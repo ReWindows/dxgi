@@ -3,6 +3,7 @@
 {"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_eFSE_Enablement_Policy@@@details@wil@@QEAA_NW4ReportingKind@3@@Z","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_eFSE_Enablement_Policy@@@details@wil@@QEAA_NW4ReportingKind@3@@Z"]}
 {"@id":"AslPathIsTemporaryInternetFile","symbol_ids":["AslPathIsTemporaryInternetFile"]}
 {"@id":"RtlUnicodeStringValidateDestWorker","symbol_ids":["RtlUnicodeStringValidateDestWorker"]}
+{"@id":"TraceLoggingUnregister_EtwEventUnregister","symbol_ids":["TraceLoggingUnregister_EtwEventUnregister"]}
 {"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$4","symbol_ids":["`CD3D12Device::CD3D12Device'::`1'::dtor$4"]}
 {"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$6","symbol_ids":["`CDXGIFactory::CDXGIFactory'::`1'::dtor$6"]}
 {"@id":"`std::_Tree_alloc<0,std::_Tree_base_types<std::pair<_LUID const ,bool>,std::allocator<std::pair<_LUID const ,bool> > > >::_Buyheadnode'::`1'::catch$0","symbol_ids":["`std::_Tree_alloc<0,std::_Tree_base_types<std::pair<_LUID const ,bool>,std::allocator<std::pair<_LUID const ,bool> > > >::_Buyheadnode'::`1'::catch$0","`std::_Tree_alloc<0,std::_Tree_base_types<std::pair<_LUID const ,int>,std::allocator<std::pair<_LUID const ,int> > > >::_Buyheadnode'::`1'::catch$0"]}

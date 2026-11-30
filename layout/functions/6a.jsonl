@@ -1,15 +1,15 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":111120,"/size":148,"@id":"??1EnabledStateManager@details@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":362720,"/size":212,"@id":"?DXGIGetDebugInterface1Impl@@YAJIAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":294420,"/size":12,"@id":"?Error@_com_error@@QEBAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":348120,"/size":212,"@id":"?GetFrameStatisticsDWMImpl@CDXGIOutput@@QEAAJPEAUDXGI_FRAME_STATISTICS_DWM@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":467780,"/size":662,"@id":"?Open@CDXGIIndirectSwapChain@@AEAAXPEAXKHPEBG0K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":166512,"/size":16,"@id":"?QueryInterface@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@WBI@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44568,"/size":28,"@id":"?ReleaseDatabase@SdbHelper@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":113104,"/size":340,"@id":"?SetBufferUsage@CDXGISwapChain@@IEAAXW4DXGI_SWAP_EFFECT@@PEBVCDDI_PRIMARY_DESC@@_NAEAUBufferUsageInfo@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":445080,"/size":128,"@id":"?StringCbPrintfA@@YAJPEAD_KPEBDZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":445264,"/size":64,"@id":"?SwapChainProxyIndexToPresent@?$CFlipPresentToDWM@UCDXGISwapChainWrapper@@@@QEAAIXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":566498,"/size":40,"@id":"AslpFileLargeGetChecksum$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":450476,"/size":148,"@id":"McTemplateU0pqqq_EtwEventWriteTransfer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":180656,"/size":12,"@id":"`CompatString'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":373822,"/size":32,"@id":"`std::vector<CDXGIFactory *,std::allocator<CDXGIFactory *> >::_Reallocate'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":306246,"/size":32,"@id":"`std::vector<CDestructionNotifier::CallbackRecord,std::allocator<CDestructionNotifier::CallbackRecord> >::_Reallocate'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":113776,"/size":148,"@id":"??1EnabledStateManager@details@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":368800,"/size":212,"@id":"?DXGIGetDebugInterface1Impl@@YAJIAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":300500,"/size":12,"@id":"?Error@_com_error@@QEBAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":354200,"/size":212,"@id":"?GetFrameStatisticsDWMImpl@CDXGIOutput@@QEAAJPEAUDXGI_FRAME_STATISTICS_DWM@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":473700,"/size":662,"@id":"?Open@CDXGIIndirectSwapChain@@AEAAXPEAXKHPEBG0K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":171456,"/size":16,"@id":"?QueryInterface@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@WBI@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47224,"/size":28,"@id":"?ReleaseDatabase@SdbHelper@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":115760,"/size":340,"@id":"?SetBufferUsage@CDXGISwapChain@@IEAAXW4DXGI_SWAP_EFFECT@@PEBVCDDI_PRIMARY_DESC@@_NAEAUBufferUsageInfo@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":451000,"/size":128,"@id":"?StringCbPrintfA@@YAJPEAD_KPEBDZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":451184,"/size":64,"@id":"?SwapChainProxyIndexToPresent@?$CFlipPresentToDWM@UCDXGISwapChainWrapper@@@@QEAAIXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":569694,"/size":40,"@id":"AslpFileLargeGetChecksum$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":456396,"/size":148,"@id":"McTemplateU0pqqq_EtwEventWriteTransfer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":185600,"/size":12,"@id":"`CompatString'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":379902,"/size":32,"@id":"`std::vector<CDXGIFactory *,std::allocator<CDXGIFactory *> >::_Reallocate'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":312326,"/size":32,"@id":"`std::vector<CDestructionNotifier::CallbackRecord,std::allocator<CDestructionNotifier::CallbackRecord> >::_Reallocate'::`1'::catch$0"}

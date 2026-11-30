@@ -6,6 +6,7 @@
 {"@id":"?RegisterAdaptersChangedEvent@CDXGIFactory@@UEAAJPEAXPEAK@Z","symbol_ids":["?RegisterAdaptersChangedEvent@CDXGIFactory@@UEAAJPEAXPEAK@Z"]}
 {"@id":"?Release@?$CUseCountedObject@VCD3D12Resource@@@@WBI@EAAKXZ","symbol_ids":["?Release@?$CUseCountedObject@VCD3D12Resource@@@@WBI@EAAKXZ"]}
 {"@id":"?Release@?$TComObject@VCD3D12Device@@@@W7EAAKXZ","symbol_ids":["?Release@?$TComObject@VCD3D12Device@@@@W7EAAKXZ"]}
+{"@id":"?get@?$static_lazy@VDirectXDatabaseHelperTelemetry@@@details@wil@@QEAAPEAVDirectXDatabaseHelperTelemetry@@P6AXXZ@Z","symbol_ids":["?get@?$static_lazy@VDirectXDatabaseHelperTelemetry@@@details@wil@@QEAAPEAVDirectXDatabaseHelperTelemetry@@P6AXXZ@Z"]}
 {"@id":"__imp_load_CoTaskMemFree","symbol_ids":["__imp_load_CoTaskMemFree"]}
 {"@id":"`CDXGIOutputDuplication::Initialize'::`1'::dtor$5","symbol_ids":["`CDXGIOutputDuplication::Initialize'::`1'::dtor$5"]}
 {"@id":"`CDXGISwapChain::CreateBuffers'::`1'::catch$1","symbol_ids":["`CDXGISwapChain::CreateBuffers'::`1'::catch$1"]}

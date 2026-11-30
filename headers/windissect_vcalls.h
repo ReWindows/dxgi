@@ -2880,6 +2880,30 @@ inline void IDXGISwapChain4_vslot_45_LUCBeginLayerDestruction_2(void* self) {
     return function_ptr(self, p0);
 }
 
+// Slot 0; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline bool DirectXDatabaseHelperLogging_vslot_0_NotifyFailure(void* self, const void* p0) {
+    using Fn = bool (*)(void*, const void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[0]));
+    return function_ptr(self, p0);
+}
+
+// Slot 2; identity_ambiguous=false; ABI-equivalent=true.
+inline void DirectXDatabaseHelperLogging_vslot_2_OnErrorReported(void* self, bool p0, const void* p1) {
+    using Fn = void (*)(void*, bool, const void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[2]));
+    function_ptr(self, p0, p1);
+}
+
+// Slot 3; identity_ambiguous=true; ABI-equivalent=true.
+[[nodiscard]] inline void* DirectXDatabaseHelperLogging_vslot_3_abi_equivalent(void* self, std::uint32_t p0) {
+    using Fn = void* (*)(void*, std::uint32_t);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[3]));
+    return function_ptr(self, p0);
+}
+
 // Slot 0; identity_ambiguous=true; ABI-equivalent=true.
 [[nodiscard]] inline void* wistd____function____base_bool___cdecl__void____uint64_t__void____uint64_t__unsigned_int_vslot_0_abi_equivalent(void* self, std::uint32_t p0) {
     using Fn = void* (*)(void*, std::uint32_t);
@@ -2918,30 +2942,6 @@ inline void IDXGISwapChain4_vslot_45_LUCBeginLayerDestruction_2(void* self) {
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[0]));
     return function_ptr(self);
-}
-
-// Slot 0; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline bool DirectXDatabaseHelperLogging_vslot_0_NotifyFailure(void* self, const void* p0) {
-    using Fn = bool (*)(void*, const void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[0]));
-    return function_ptr(self, p0);
-}
-
-// Slot 2; identity_ambiguous=false; ABI-equivalent=true.
-inline void DirectXDatabaseHelperLogging_vslot_2_OnErrorReported(void* self, bool p0, const void* p1) {
-    using Fn = void (*)(void*, bool, const void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[2]));
-    function_ptr(self, p0, p1);
-}
-
-// Slot 3; identity_ambiguous=true; ABI-equivalent=true.
-[[nodiscard]] inline void* DirectXDatabaseHelperLogging_vslot_3_abi_equivalent(void* self, std::uint32_t p0) {
-    using Fn = void* (*)(void*, std::uint32_t);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[3]));
-    return function_ptr(self, p0);
 }
 
 // Slot 0; identity_ambiguous=false; ABI-equivalent=true.
@@ -3062,6 +3062,38 @@ inline void CPublicUseCountWatcher_vslot_7_UCDestroy(void* self) {
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[1]));
     return function_ptr(self);
+}
+
+// Slot 0; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline bool wil__TraceLoggingProvider_vslot_0_NotifyFailure(void* self, const void* p0) {
+    using Fn = bool (*)(void*, const void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[0]));
+    return function_ptr(self, p0);
+}
+
+// Slot 1; identity_ambiguous=false; ABI-equivalent=true.
+inline void wil__TraceLoggingProvider_vslot_1_Initialize(void* self) {
+    using Fn = void (*)(void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[1]));
+    function_ptr(self);
+}
+
+// Slot 2; identity_ambiguous=false; ABI-equivalent=true.
+inline void wil__TraceLoggingProvider_vslot_2_OnErrorReported(void* self, bool p0, const void* p1) {
+    using Fn = void (*)(void*, bool, const void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[2]));
+    function_ptr(self, p0, p1);
+}
+
+// Slot 3; identity_ambiguous=true; ABI-equivalent=true.
+[[nodiscard]] inline void* wil__TraceLoggingProvider_vslot_3_abi_equivalent(void* self, std::uint32_t p0) {
+    using Fn = void* (*)(void*, std::uint32_t);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[3]));
+    return function_ptr(self, p0);
 }
 
 // Slot 0; identity_ambiguous=false; ABI-equivalent=true.
@@ -5102,38 +5134,6 @@ inline void IUseCounted_vslot_6_abi_equivalent(void* self) {
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[3]));
     return function_ptr(self, p0, p1, p2, p3);
-}
-
-// Slot 0; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline bool wil__TraceLoggingProvider_vslot_0_NotifyFailure(void* self, const void* p0) {
-    using Fn = bool (*)(void*, const void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[0]));
-    return function_ptr(self, p0);
-}
-
-// Slot 1; identity_ambiguous=false; ABI-equivalent=true.
-inline void wil__TraceLoggingProvider_vslot_1_Initialize(void* self) {
-    using Fn = void (*)(void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[1]));
-    function_ptr(self);
-}
-
-// Slot 2; identity_ambiguous=false; ABI-equivalent=true.
-inline void wil__TraceLoggingProvider_vslot_2_OnErrorReported(void* self, bool p0, const void* p1) {
-    using Fn = void (*)(void*, bool, const void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[2]));
-    function_ptr(self, p0, p1);
-}
-
-// Slot 3; identity_ambiguous=true; ABI-equivalent=true.
-[[nodiscard]] inline void* wil__TraceLoggingProvider_vslot_3_abi_equivalent(void* self, std::uint32_t p0) {
-    using Fn = void* (*)(void*, std::uint32_t);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[3]));
-    return function_ptr(self, p0);
 }
 
 } // namespace windissect_vcalls

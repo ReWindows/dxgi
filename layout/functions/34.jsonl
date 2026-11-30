@@ -1,17 +1,17 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":55568,"/size":363,"@id":"??0CLazyModule@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36256,"/size":228,"@id":"??0FeatureStateManager@details@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":277928,"/size":40,"@id":"??1RawUsageIndex@details_abi@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":509200,"/size":180,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_2DListQueries@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":10436,"/size":423,"@id":"?GetDirectFlipAddRefedOutput@CDXGISwapChain@@IEAA?AV?$CComPtr@UIDXGIOutput@@@ATL@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":94896,"/size":39,"@id":"?GetSize@UsageIndexProperty@details_abi@wil@@QEBA_KXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":458336,"/size":378,"@id":"?RegisterVideoMemoryBudgetChangeNotificationEvent@CDXGIAdapter@@UEAAJPEAXPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":107760,"/size":176,"@id":"?SubscribeToUsageFlush@FeatureStateManager@details@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":459120,"/size":290,"@id":"?SubsequentConfigCallback@@YAJU_WNF_STATE_NAME@@KPEAU_WNF_TYPE_ID@@PEAXPEBXK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":372816,"/size":128,"@id":"?UpdateHMDEmulationStatus@@YAJ_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50028,"/size":88,"@id":"?_Erase@?$_Tree@V?$_Tmap_traits@U_LUID@@HU?$less@U_LUID@@@std@@V?$allocator@U?$pair@$$CBU_LUID@@H@std@@@3@$0A@@std@@@std@@IEAAXPEAU?$_Tree_node@U?$pair@$$CBU_LUID@@H@std@@PEAX@2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":307280,"/size":340,"@id":"?push_back@?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@QEAAX$$QEAUSOutputDesc@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":547268,"/size":172,"@id":"AslpParsePattern"}
-{"/cfg_edges":[],"/instructions":[],"/rva":155760,"/size":18,"@id":"__imp_load_GetWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":177860,"/size":12,"@id":"`CDXGIOutput::GetDwmDescImpl'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":178214,"/size":52,"@id":"`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::catch$25"}
-{"/cfg_edges":[],"/instructions":[],"/rva":4144,"/size":25,"@id":"wil::details::`dynamic initializer for 'g_enabledStateManager''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":58224,"/size":363,"@id":"??0CLazyModule@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38912,"/size":228,"@id":"??0FeatureStateManager@details@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":282880,"/size":40,"@id":"??1RawUsageIndex@details_abi@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513412,"/size":180,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_2DListQueries@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13092,"/size":423,"@id":"?GetDirectFlipAddRefedOutput@CDXGISwapChain@@IEAA?AV?$CComPtr@UIDXGIOutput@@@ATL@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":97552,"/size":39,"@id":"?GetSize@UsageIndexProperty@details_abi@wil@@QEBA_KXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":464256,"/size":378,"@id":"?RegisterVideoMemoryBudgetChangeNotificationEvent@CDXGIAdapter@@UEAAJPEAXPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":110416,"/size":176,"@id":"?SubscribeToUsageFlush@FeatureStateManager@details@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":465040,"/size":290,"@id":"?SubsequentConfigCallback@@YAJU_WNF_STATE_NAME@@KPEAU_WNF_TYPE_ID@@PEAXPEBXK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":378896,"/size":128,"@id":"?UpdateHMDEmulationStatus@@YAJ_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52684,"/size":88,"@id":"?_Erase@?$_Tree@V?$_Tmap_traits@U_LUID@@HU?$less@U_LUID@@@std@@V?$allocator@U?$pair@$$CBU_LUID@@H@std@@@3@$0A@@std@@@std@@IEAAXPEAU?$_Tree_node@U?$pair@$$CBU_LUID@@H@std@@PEAX@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":313360,"/size":340,"@id":"?push_back@?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@QEAAX$$QEAUSOutputDesc@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":550464,"/size":172,"@id":"AslpParsePattern"}
+{"/cfg_edges":[],"/instructions":[],"/rva":158560,"/size":18,"@id":"__imp_load_GetWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":182804,"/size":12,"@id":"`CDXGIOutput::GetDwmDescImpl'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":183158,"/size":52,"@id":"`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::catch$25"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6784,"/size":25,"@id":"wil::details::`dynamic initializer for 'g_enabledStateManager''"}

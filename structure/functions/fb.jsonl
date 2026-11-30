@@ -13,3 +13,4 @@
 {"@id":"__imp_load_DwmpDxGetWindowSharedSurface","symbol_ids":["__imp_load_DwmpDxGetWindowSharedSurface"]}
 {"@id":"`CDXGIOutput::GetDisplaySurfaceDataForDIB'::`1'::dtor$1","symbol_ids":["`CDXGIOutput::GetDisplaySurfaceDataForDIB'::`1'::dtor$1"]}
 {"@id":"`CDXGISwapChain::DestroyFocusProxyWindow'::`1'::dtor$0","symbol_ids":["`CDXGISwapChain::DestroyFocusProxyWindow'::`1'::dtor$0"]}
+{"@id":"`dynamic initializer for 'g_header_init_StagingEventsInitialize''","symbol_ids":["`dynamic initializer for 'g_header_init_StagingEventsInitialize''"]}

@@ -902,6 +902,9 @@ pub struct float16 { _opaque: [u8; 0] }
 pub struct lambda_0ae89f7ca77040da3af7dd229dfecfb4 { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct lambda_120d0c6b51dc644cb63ed5c7fc62f6c3 { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct lambda_152aa9d2a3a0648fa2fa7fcef514b376 { _opaque: [u8; 0] }
 
 #[repr(C)]

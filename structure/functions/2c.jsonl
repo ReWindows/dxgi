@@ -10,7 +10,6 @@
 {"@id":"SdbpCheckRuntimePlatformV2Impl","symbol_ids":["SdbpCheckRuntimePlatformV2Impl"]}
 {"@id":"SdbpGetPermLayerKeysWithSignature","symbol_ids":["SdbpGetPermLayerKeysWithSignature"]}
 {"@id":"SdbpGetTagHeadSize","symbol_ids":["SdbpGetTagHeadSize"]}
-{"@id":"TraceLoggingRegisterEx_EventRegister_EventSetInformation","symbol_ids":["TraceLoggingRegisterEx_EventRegister_EventSetInformation"]}
 {"@id":"`CDXGIFactory::CreateSoftwareAdapter'::`1'::dtor$0","symbol_ids":["`CDXGIFactory::CreateSoftwareAdapter'::`1'::dtor$0"]}
 {"@id":"`CDXGISwapChain::SetFullscreenState'::`1'::dtor$1","symbol_ids":["`CDXGISwapChain::SetFullscreenState'::`1'::dtor$1","`CDXGISwapChain::ValidateResizeBuffers'::`1'::dtor$1","`CreateDXGIFactoryActualImpl2'::`1'::dtor$1"]}
 {"@id":"`CUseCountedObject<CD3D12Fence>::CUseCountedObject<CD3D12Fence>'::`1'::dtor$1","symbol_ids":["`CUseCountedObject<CD3D12Fence>::CUseCountedObject<CD3D12Fence>'::`1'::dtor$1"]}
