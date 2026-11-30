@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":165636,"/size":92,"@id":"??0CDXGIModeDesc@@QEAA@AEBUDXGI_MODE_DESC1@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":164500,"/size":92,"@id":"??0CDXGIModeDesc@@QEAA@AEBUDXGI_MODE_DESC1@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":31616,"/size":480,"@id":"?CreateDXGIFactoryImpl@@YAJIPEAPEAUIDXGIFactory1@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":585848,"/size":312,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_IddCx_1_11_D3d12@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":343824,"/size":32,"@id":"?GetDeviceRemovedReason@CD3D12Device@@UEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":166004,"/size":36,"@id":"?IsBlockedOutput@CDXGIOutput@@QEAA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":632928,"/size":352,"@id":"?SetPlaneFlipAwaySignals@CDXGISwapChain@@UEAAJIPEBU_DXGI_PRESENT_PLANE_FLIP_AWAY_SIGNAL@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":586120,"/size":312,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_IddCx_1_11_D3d12@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":343248,"/size":32,"@id":"?GetDeviceRemovedReason@CD3D12Device@@UEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":164868,"/size":36,"@id":"?IsBlockedOutput@CDXGIOutput@@QEAA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":633984,"/size":336,"@id":"?SetPlaneFlipAwaySignals@CDXGISwapChain@@UEAAJIPEBU_DXGI_PRESENT_PLANE_FLIP_AWAY_SIGNAL@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":43844,"/size":220,"@id":"?_Change_array@?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@AEAAXQEAUSAdapterDesc@@_K1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":27232,"/size":1495,"@id":"FullscreenWatchdogThreadWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":798592,"/size":16,"@id":"_guard_xfg_dispatch_icall_nop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":799632,"/size":16,"@id":"_guard_xfg_dispatch_icall_nop"}

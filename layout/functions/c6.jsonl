@@ -1,16 +1,16 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":464548,"/size":116,"@id":"??$WriteResultString@PEBD@details@wil@@YAPEAEPEAE0PEBDPEAPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":464100,"/size":116,"@id":"??$WriteResultString@PEBD@details@wil@@YAPEAEPEAE0PEBDPEAPEBD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":54260,"/size":164,"@id":"??0?$CComObject@VCDXGIAdapter@@@ATL@@QEAA@PEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":466788,"/size":44,"@id":"??_G?$pair@$$CB_KUapartment_variable_storage@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@std@@QEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":588976,"/size":16,"@id":"?GetLogicalSurfaceHandle@CDXGISwapChain@@WBA@EAAJPEA_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":115952,"/size":700,"@id":"?MaximizedWindowedModeFullscreenEnabled@@YA_NAEBUSAdapterDesc@@PEAVCDXGIFactory@@PEBU_LUID@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":593680,"/size":32,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WIA@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":430716,"/size":148,"@id":"?ReportJournal@CModule@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":466340,"/size":44,"@id":"??_G?$pair@$$CB_KUapartment_variable_storage@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@std@@QEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":589248,"/size":16,"@id":"?GetLogicalSurfaceHandle@CDXGISwapChain@@WBA@EAAJPEA_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":114816,"/size":700,"@id":"?MaximizedWindowedModeFullscreenEnabled@@YA_NAEBUSAdapterDesc@@PEAVCDXGIFactory@@PEBU_LUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":593952,"/size":32,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WIA@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":430268,"/size":148,"@id":"?ReportJournal@CModule@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":22144,"/size":100,"@id":"?UnregisterAdaptersChangedEvent@CDXGIFactory@@UEAAJK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":685692,"/size":260,"@id":"SdbReleaseDatabase"}
-{"/cfg_edges":[],"/instructions":[],"/rva":689612,"/size":928,"@id":"SdbResolveDatabaseEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":428992,"/size":132,"@id":"SdbpGetBinaryRuntimePlatform"}
-{"/cfg_edges":[],"/instructions":[],"/rva":456670,"/size":139,"@id":"__imp_load_CloseClipboard"}
-{"/cfg_edges":[],"/instructions":[],"/rva":819890,"/size":47,"@id":"`CD3D12Device::Flush'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":801948,"/size":12,"@id":"`CDXGISwapChain::GetContainingOutputImpl'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":814691,"/size":12,"@id":"`CLazyModule::DCompositionInfo::EnsureSprite'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":816876,"/size":12,"@id":"`std::_Hash<std::_Umap_traits<unsigned __int64,wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::apartment_variable_storage,std::_Uhash_compare<unsigned __int64,std::hash<unsigned __int64>,std::equal_to<unsigned __int64> >,std::allocator<std::pair<unsigned __int64 const ,wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::apartment_variable_storage> >,0> >::emplace<std::pair<unsigned __int64 const ,wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::apartment_variable_storage> >'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":686732,"/size":260,"@id":"SdbReleaseDatabase"}
+{"/cfg_edges":[],"/instructions":[],"/rva":690652,"/size":928,"@id":"SdbResolveDatabaseEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":428544,"/size":132,"@id":"SdbpGetBinaryRuntimePlatform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":456222,"/size":139,"@id":"__imp_load_CloseClipboard"}
+{"/cfg_edges":[],"/instructions":[],"/rva":820946,"/size":47,"@id":"`CD3D12Device::Flush'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":802988,"/size":12,"@id":"`CDXGISwapChain::GetContainingOutputImpl'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":815761,"/size":12,"@id":"`CLazyModule::DCompositionInfo::EnsureSprite'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":817932,"/size":12,"@id":"`std::_Hash<std::_Umap_traits<unsigned __int64,wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::apartment_variable_storage,std::_Uhash_compare<unsigned __int64,std::hash<unsigned __int64>,std::equal_to<unsigned __int64> >,std::allocator<std::pair<unsigned __int64 const ,wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::apartment_variable_storage> >,0> >::emplace<std::pair<unsigned __int64 const ,wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::apartment_variable_storage> >'::`1'::dtor$1"}

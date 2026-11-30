@@ -1,20 +1,20 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":296192,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_ACQUIREKEYEDMUTEX2 *)>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":568640,"/size":44,"@id":"??$_Copy_impl@UDisplayMuxAppPreference@Internal@Display@Devices@Windows@winrt@@@_Any_small_RTTI@std@@SAXQEAXQEBX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":636716,"/size":48,"@id":"??$_Get_size_of_n@$03@std@@YA_K_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":189424,"/size":44,"@id":"??1?$CDXGIUseCountedObjectImpl@UILockOwner@@UIDXGIIndirectSwapChain@@@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":383356,"/size":68,"@id":"??1?$CDelegatingUseCountedObject@VCD3D12Resource@@@@UEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":720452,"/size":36,"@id":"??1?$_Alloc_construct_ptr@V?$allocator@U?$_Tree_node@U?$pair@$$CBKV?$function@$$A6AXXZ@std@@@std@@PEAX@std@@@std@@@std@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":696536,"/size":32,"@id":"??1?$unique_ptr@VCRenderPassQuad@RenderPassDx11@@U?$default_delete@VCRenderPassQuad@RenderPassDx11@@@std@@@std@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":519428,"/size":12,"@id":"??1?$vector@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V?$allocator@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":295616,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_ACQUIREKEYEDMUTEX2 *)>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":568912,"/size":44,"@id":"??$_Copy_impl@UDisplayMuxAppPreference@Internal@Display@Devices@Windows@winrt@@@_Any_small_RTTI@std@@SAXQEAXQEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":637756,"/size":48,"@id":"??$_Get_size_of_n@$03@std@@YA_K_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":188288,"/size":44,"@id":"??1?$CDXGIUseCountedObjectImpl@UILockOwner@@UIDXGIIndirectSwapChain@@@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":382780,"/size":68,"@id":"??1?$CDelegatingUseCountedObject@VCD3D12Resource@@@@UEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":721492,"/size":36,"@id":"??1?$_Alloc_construct_ptr@V?$allocator@U?$_Tree_node@U?$pair@$$CBKV?$function@$$A6AXXZ@std@@@std@@PEAX@std@@@std@@@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":697576,"/size":32,"@id":"??1?$unique_ptr@VCRenderPassQuad@RenderPassDx11@@U?$default_delete@VCRenderPassQuad@RenderPassDx11@@@std@@@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":518980,"/size":12,"@id":"??1?$vector@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V?$allocator@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@@std@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":44436,"/size":132,"@id":"??1AdapterNotificationData@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":737852,"/size":300,"@id":"?CreateRenderTargetDescriptor@CShaderRenderPass@SREffectRenderPassDx12@@AEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":371504,"/size":48,"@id":"?GetHardwareProtection@CDXGISwapChain@@UEAAJPEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":589296,"/size":32,"@id":"?GetParent@CDXGISwapChain@@WIA@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":738892,"/size":300,"@id":"?CreateRenderTargetDescriptor@CShaderRenderPass@SREffectRenderPassDx12@@AEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":370928,"/size":48,"@id":"?GetHardwareProtection@CDXGISwapChain@@UEAAJPEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":589568,"/size":32,"@id":"?GetParent@CDXGISwapChain@@WIA@EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":36288,"/size":208,"@id":"?IsHdrEnabled@CDXGIOutput@@QEAA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":312832,"/size":2540,"@id":"?Render@CRenderPassQuad@RenderPassDx11@@QEAAJPEAUID3D11DeviceContext1@@PEAUID3D11Resource@@II1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":625872,"/size":200,"@id":"?evaluate_flags@details@tip2@@YA_NAEBVtest_state@2@PEBUtest_requirement@2@11@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":781312,"/size":24,"@id":"AslFileMappingGetViewBase"}
-{"/cfg_edges":[],"/instructions":[],"/rva":457599,"/size":133,"@id":"GetProcessHeap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":806158,"/size":30,"@id":"`CDXGIFactory::CreateIndirectSwapChainImpl'::`1'::catch$9"}
-{"/cfg_edges":[],"/instructions":[],"/rva":806744,"/size":67,"@id":"`CDXGIFactory::CreateSwapChainImpl'::`1'::catch$20"}
-{"/cfg_edges":[],"/instructions":[],"/rva":814198,"/size":12,"@id":"`winrt::impl::invoke<winrt::Windows::Foundation::AsyncActionCompletedHandler,winrt::impl::promise_base<std::experimental::coroutine_traits<winrt::Windows::Foundation::IAsyncAction,wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *>::promise_type,winrt::Windows::Foundation::IAsyncAction,void>,enum winrt::Windows::Foundation::AsyncStatus>'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":312256,"/size":2540,"@id":"?Render@CRenderPassQuad@RenderPassDx11@@QEAAJPEAUID3D11DeviceContext1@@PEAUID3D11Resource@@II1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":626932,"/size":200,"@id":"?evaluate_flags@details@tip2@@YA_NAEBVtest_state@2@PEBUtest_requirement@2@11@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":782352,"/size":24,"@id":"AslFileMappingGetViewBase"}
+{"/cfg_edges":[],"/instructions":[],"/rva":457151,"/size":133,"@id":"GetProcessHeap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":807134,"/size":30,"@id":"`CDXGIFactory::CreateIndirectSwapChainImpl'::`1'::catch$9"}
+{"/cfg_edges":[],"/instructions":[],"/rva":807720,"/size":67,"@id":"`CDXGIFactory::CreateSwapChainImpl'::`1'::catch$20"}
+{"/cfg_edges":[],"/instructions":[],"/rva":815268,"/size":12,"@id":"`winrt::impl::invoke<winrt::Windows::Foundation::AsyncActionCompletedHandler,winrt::impl::promise_base<std::experimental::coroutine_traits<winrt::Windows::Foundation::IAsyncAction,wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *>::promise_type,winrt::Windows::Foundation::IAsyncAction,void>,enum winrt::Windows::Foundation::AsyncStatus>'::`1'::dtor$0"}

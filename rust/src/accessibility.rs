@@ -49,7 +49,7 @@ pub unsafe fn ThreadAffinitizedWorkerThread_enum_ProxyWindowCommands_CleanupThre
 
 /// Dtor | PDB Internal | ABI __cdecl | ??1?$CComPtr@UIServiceProvider@@@ATL@@QEAA@XZ
 pub unsafe fn ATL_CComPtr_struct_IServiceProvider_CComPtr_struct_IServiceProvider(this: *mut ATL_CComPtr_struct_IServiceProvider) -> () {
-    let address = crate::resolve(0x4af50);
+    let address = crate::resolve(0x4ad10);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ATL_CComPtr_struct_IServiceProvider) -> () = ::core::mem::transmute(address);
     f(this)
@@ -57,7 +57,7 @@ pub unsafe fn ATL_CComPtr_struct_IServiceProvider_CComPtr_struct_IServiceProvide
 
 /// Ctor | PDB Internal | ABI __cdecl | ??0ProxyFlipInfo@CDXGISwapChain@@QEAA@XZ
 pub unsafe fn CDXGISwapChain_ProxyFlipInfo_ProxyFlipInfo_2() -> () {
-    let address = crate::resolve(0x53788);
+    let address = crate::resolve(0x53548);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn() -> () = ::core::mem::transmute(address);
     f()
@@ -65,7 +65,7 @@ pub unsafe fn CDXGISwapChain_ProxyFlipInfo_ProxyFlipInfo_2() -> () {
 
 /// Ctor | PDB Internal | ABI __cdecl | ??0CDSRProvider@SREffectRenderPassDx12@@IEAA@XZ
 pub unsafe fn SREffectRenderPassDx12_CDSRProvider_CDSRProvider() -> () {
-    let address = crate::resolve(0x58d50);
+    let address = crate::resolve(0x58b10);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn() -> () = ::core::mem::transmute(address);
     f()
@@ -73,7 +73,7 @@ pub unsafe fn SREffectRenderPassDx12_CDSRProvider_CDSRProvider() -> () {
 
 /// Dtor | PDB Internal | ABI __cdecl | ??1ProxyWindow@@QEAA@XZ
 pub unsafe fn ProxyWindow_ProxyWindow(this: *mut ProxyWindow) -> () {
-    let address = crate::resolve(0x58ef4);
+    let address = crate::resolve(0x58cb4);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ProxyWindow) -> () = ::core::mem::transmute(address);
     f(this)
@@ -81,7 +81,7 @@ pub unsafe fn ProxyWindow_ProxyWindow(this: *mut ProxyWindow) -> () {
 
 /// Method | PDB Internal | ABI __cdecl | ?InitThread@?$ThreadAffinitizedWorkerThread@W4ProxyWindowCommands@@@@IEAAJXZ
 pub unsafe fn ThreadAffinitizedWorkerThread_enum_ProxyWindowCommands_InitThread(this: *mut ThreadAffinitizedWorkerThread_enum_ProxyWindowCommands) -> i32 {
-    let address = crate::resolve(0x5ac10);
+    let address = crate::resolve(0x5a9d0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ThreadAffinitizedWorkerThread_enum_ProxyWindowCommands) -> i32 = ::core::mem::transmute(address);
     f(this)
@@ -89,7 +89,7 @@ pub unsafe fn ThreadAffinitizedWorkerThread_enum_ProxyWindowCommands_InitThread(
 
 /// Method | PDB Internal | ABI __cdecl | ?DestroyProxyWindowImpl@ProxyWindow@@AEAAXXZ
 pub unsafe fn ProxyWindow_DestroyProxyWindowImpl(this: *mut ProxyWindow) -> () {
-    let address = crate::resolve(0x5b48c);
+    let address = crate::resolve(0x5b24c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ProxyWindow) -> () = ::core::mem::transmute(address);
     f(this)
@@ -97,7 +97,7 @@ pub unsafe fn ProxyWindow_DestroyProxyWindowImpl(this: *mut ProxyWindow) -> () {
 
 /// Method | PDB Internal | ABI __cdecl | ?WorkerThread@?$ThreadAffinitizedWorkerThread@W4ProxyWindowCommands@@@@KAKPEAX@Z
 pub unsafe fn ThreadAffinitizedWorkerThread_enum_ProxyWindowCommands_WorkerThread(p0: *mut ::core::ffi::c_void) -> u32 {
-    let address = crate::resolve(0x5c5c0);
+    let address = crate::resolve(0x5c380);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void) -> u32 = ::core::mem::transmute(address);
     f(p0)
@@ -105,7 +105,7 @@ pub unsafe fn ThreadAffinitizedWorkerThread_enum_ProxyWindowCommands_WorkerThrea
 
 /// Method | PDB Internal | ABI __cdecl | ?CreateProxyWindowImpl@ProxyWindow@@AEAAJAEBUCreationParams@1@@Z
 pub unsafe fn ProxyWindow_CreateProxyWindowImpl(this: *mut ProxyWindow, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x5dd50);
+    let address = crate::resolve(0x5db10);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ProxyWindow, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -113,7 +113,7 @@ pub unsafe fn ProxyWindow_CreateProxyWindowImpl(this: *mut ProxyWindow, p0: *mut
 
 /// Dtor | PDB Internal | ABI __cdecl | ??1CDSRProvider@SREffectRenderPassDx12@@QEAA@XZ
 pub unsafe fn SREffectRenderPassDx12_CDSRProvider_CDSRProvider_2(this: *mut SREffectRenderPassDx12_CDSRProvider) -> () {
-    let address = crate::resolve(0x6623c);
+    let address = crate::resolve(0x6607c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut SREffectRenderPassDx12_CDSRProvider) -> () = ::core::mem::transmute(address);
     f(this)
@@ -121,7 +121,7 @@ pub unsafe fn SREffectRenderPassDx12_CDSRProvider_CDSRProvider_2(this: *mut SREf
 
 /// Method | PDB Internal | ABI __cdecl | ?ShouldExitThread@?$ThreadAffinitizedWorkerThread@W4ProxyWindowCommands@@@@MEAA_NXZ
 pub unsafe fn ThreadAffinitizedWorkerThread_enum_ProxyWindowCommands_ShouldExitThread(this: *mut ThreadAffinitizedWorkerThread_enum_ProxyWindowCommands) -> bool {
-    let address = crate::resolve(0x86930);
+    let address = crate::resolve(0x869f0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ThreadAffinitizedWorkerThread_enum_ProxyWindowCommands) -> bool = ::core::mem::transmute(address);
     f(this)
@@ -129,7 +129,7 @@ pub unsafe fn ThreadAffinitizedWorkerThread_enum_ProxyWindowCommands_ShouldExitT
 
 /// Method | PDB Internal | ABI __cdecl | ?PromoteWindowHelper@ProxyWindow@@AEAAJPEAUHWND__@@@Z
 pub unsafe fn ProxyWindow_PromoteWindowHelper(this: *mut ProxyWindow, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xa2f4c);
+    let address = crate::resolve(0xa335c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ProxyWindow, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -137,7 +137,7 @@ pub unsafe fn ProxyWindow_PromoteWindowHelper(this: *mut ProxyWindow, p0: *mut :
 
 /// Method | PDB Internal | ABI __cdecl | ?ShouldExitThread@ProxyWindow@@UEAA_NXZ
 pub unsafe fn ProxyWindow_ShouldExitThread(this: *mut ProxyWindow) -> bool {
-    let address = crate::resolve(0xa3080);
+    let address = crate::resolve(0xa3490);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ProxyWindow) -> bool = ::core::mem::transmute(address);
     f(this)
@@ -145,7 +145,7 @@ pub unsafe fn ProxyWindow_ShouldExitThread(this: *mut ProxyWindow) -> bool {
 
 /// Method | PDB Internal | ABI __cdecl | ?CacheExtensionDllPath@CDSRProvider@SREffectRenderPassDx12@@IEAAXXZ
 pub unsafe fn SREffectRenderPassDx12_CDSRProvider_CacheExtensionDllPath(this: *mut SREffectRenderPassDx12_CDSRProvider) -> () {
-    let address = crate::resolve(0xb2ee4);
+    let address = crate::resolve(0xb32f4);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut SREffectRenderPassDx12_CDSRProvider) -> () = ::core::mem::transmute(address);
     f(this)
@@ -153,7 +153,7 @@ pub unsafe fn SREffectRenderPassDx12_CDSRProvider_CacheExtensionDllPath(this: *m
 
 /// Method | PDB Internal | ABI __cdecl | ?CacheVariantInfo@CDSRProvider@SREffectRenderPassDx12@@IEAAJPEAUIDSRDevice@@@Z
 pub unsafe fn SREffectRenderPassDx12_CDSRProvider_CacheVariantInfo(this: *mut SREffectRenderPassDx12_CDSRProvider, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xb3134);
+    let address = crate::resolve(0xb3544);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut SREffectRenderPassDx12_CDSRProvider, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -161,7 +161,7 @@ pub unsafe fn SREffectRenderPassDx12_CDSRProvider_CacheVariantInfo(this: *mut SR
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetDSRDevice@CDSRProvider@SREffectRenderPassDx12@@QEAAJAEBU_LUID@@PEAUID3D12Device@@PEAPEAUIDSRDevice@@@Z
 pub unsafe fn SREffectRenderPassDx12_CDSRProvider_GetDSRDevice(this: *mut SREffectRenderPassDx12_CDSRProvider, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xb67c4);
+    let address = crate::resolve(0xb6bd0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut SREffectRenderPassDx12_CDSRProvider, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -169,7 +169,7 @@ pub unsafe fn SREffectRenderPassDx12_CDSRProvider_GetDSRDevice(this: *mut SREffe
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetSRDesc@CDSRProvider@SREffectRenderPassDx12@@QEAAJPEAUIDSRDevice@@AEBUSRSwapChainInfo@2@PEAUDSR_SUPERRES_VARIANT_DESC_INTERNAL@@@Z
 pub unsafe fn SREffectRenderPassDx12_CDSRProvider_GetSRDesc(this: *mut SREffectRenderPassDx12_CDSRProvider, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xb7378);
+    let address = crate::resolve(0xb7784);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut SREffectRenderPassDx12_CDSRProvider, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)

@@ -1,12 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":171528,"/size":384,"@id":"??$_Med3_unchecked@PEAUCDXGIEnumeratedMode@@U?$less@VCDXGIModeDesc@@@std@@@std@@YAXPEAUCDXGIEnumeratedMode@@00U?$less@VCDXGIModeDesc@@@0@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":518240,"/size":40,"@id":"??0hresult_wrong_thread@winrt@@QEAA@Utake_ownership_from_abi_t@1@AEBUslim_source_location@impl@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":96176,"/size":1072,"@id":"?IsColorSpaceSupported@CDXGISwapChain@@QEAA_NW4DXGI_COLOR_SPACE_TYPE@@W4DXGI_FORMAT@@_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":659168,"/size":128,"@id":"?IsXBOX@CD3D12Device@@UEAAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":357936,"/size":128,"@id":"?Release@?$CComObject@VCDXGIOutputDuplication@@@ATL@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":670960,"/size":20,"@id":"Feature_CompatPreallocatedVelocity55922070__private_IsEnabledFallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":211544,"/size":112,"@id":"McTemplateU0pp_EtwEventWriteTransfer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":684588,"/size":200,"@id":"RtlStringCchCatNW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":456634,"/size":18,"@id":"__imp_load_EmptyClipboard"}
-{"/cfg_edges":[],"/instructions":[],"/rva":817176,"/size":69,"@id":"`<lambda_90af1088b8d25291c5793fec8f4e12c6>::operator()'::`1'::catch$18"}
-{"/cfg_edges":[],"/instructions":[],"/rva":808582,"/size":19,"@id":"`CDXGISwapChain::HybridInfo::HybridInfo'::`1'::dtor$4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":813870,"/size":40,"@id":"`std::vector<CDXGIFactory *,std::allocator<CDXGIFactory *> >::_Emplace_reallocate<CDXGIFactory * const &>'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":170392,"/size":384,"@id":"??$_Med3_unchecked@PEAUCDXGIEnumeratedMode@@U?$less@VCDXGIModeDesc@@@std@@@std@@YAXPEAUCDXGIEnumeratedMode@@00U?$less@VCDXGIModeDesc@@@0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":517792,"/size":40,"@id":"??0hresult_wrong_thread@winrt@@QEAA@Utake_ownership_from_abi_t@1@AEBUslim_source_location@impl@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":224016,"/size":584,"@id":"?IsColorSpaceSupported@CDXGISwapChain@@QEAA_NW4DXGI_COLOR_SPACE_TYPE@@W4DXGI_FORMAT@@_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":660208,"/size":128,"@id":"?IsXBOX@CD3D12Device@@UEAAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":357360,"/size":128,"@id":"?Release@?$CComObject@VCDXGIOutputDuplication@@@ATL@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":559120,"/size":88,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_AutoSR_2608@@@details@wil@@QEAA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":672000,"/size":20,"@id":"Feature_CompatPreallocatedVelocity55922070__private_IsEnabledFallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209904,"/size":112,"@id":"McTemplateU0pp_EtwEventWriteTransfer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":685628,"/size":200,"@id":"RtlStringCchCatNW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":456186,"/size":18,"@id":"__imp_load_EmptyClipboard"}
+{"/cfg_edges":[],"/instructions":[],"/rva":818232,"/size":69,"@id":"`<lambda_90af1088b8d25291c5793fec8f4e12c6>::operator()'::`1'::catch$18"}
+{"/cfg_edges":[],"/instructions":[],"/rva":809679,"/size":19,"@id":"`CDXGISwapChain::HybridInfo::HybridInfo'::`1'::dtor$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":814940,"/size":40,"@id":"`std::vector<CDXGIFactory *,std::allocator<CDXGIFactory *> >::_Emplace_reallocate<CDXGIFactory * const &>'::`1'::catch$0"}

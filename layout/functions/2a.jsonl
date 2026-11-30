@@ -1,23 +1,23 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":282476,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_SUBMITCOMMAND const *)>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":463808,"/size":124,"@id":"??$ReportFailure_GetLastError@$02@details@wil@@YAKPEAXIPEBD110@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":512084,"/size":84,"@id":"??$_Find_lower_bound@K@?$_Tree@V?$_Tmap_traits@K_NU?$less@K@std@@V?$allocator@U?$pair@$$CBK_N@std@@@2@$0A@@std@@@std@@IEBA?AU?$_Tree_find_result@PEAU?$_Tree_node@U?$pair@$$CBK_N@std@@PEAX@std@@@1@AEBK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":371716,"/size":12,"@id":"??1?$CComPtr@VCD3D12Device@@@ATL@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":365840,"/size":32,"@id":"?AddRef@CLockOwner@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":316176,"/size":176,"@id":"?ClearAdapters@CDXGIFactory@@AEAAXP6AJPEBU_D3DKMT_CLOSEADAPTER@@@Z@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":661968,"/size":80,"@id":"?CreateSharedHandle@CD3D12Resource@@UEAAJPEBU_SECURITY_ATTRIBUTES@@KPEBGPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":527648,"/size":220,"@id":"?FindGameConfigFromStoreAndFeatures@@YA?AUDxgGameConfig@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":402608,"/size":2608,"@id":"?FlipPresentCore@?$CFlipPresentToDWM@UCDXGISwapChainWrapper@@@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":594720,"/size":32,"@id":"?Release@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WJA@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":594896,"/size":16,"@id":"?Release@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@WBA@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":594928,"/size":16,"@id":"?Release@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@W7EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":375864,"/size":104,"@id":"?SetPrimarySurfacePrivateData@@YAXPEAUIDXGIResource@@IAEBVCDDI_PRIMARY_DESC@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":191036,"/size":724,"@id":"?SetPrivateDataHelper@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter4@@@@IEAAJAEBU_GUID@@IPEBXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":596980,"/size":688,"@id":"?TranslateFileNameToProductNameHelper@@YAJPEBGAEAV?$unique_ptr@$$BY0A@GU?$function_deleter@P6APEAXPEAX@Z$1?LocalFree@@YAPEAX0@Z@wil@@@wistd@@PEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":622628,"/size":404,"@id":"?UpdateAppStatus@CDXGISwapChain@@AEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":281900,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_SUBMITCOMMAND const *)>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":463360,"/size":124,"@id":"??$ReportFailure_GetLastError@$02@details@wil@@YAKPEAXIPEBD110@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":511636,"/size":84,"@id":"??$_Find_lower_bound@K@?$_Tree@V?$_Tmap_traits@K_NU?$less@K@std@@V?$allocator@U?$pair@$$CBK_N@std@@@2@$0A@@std@@@std@@IEBA?AU?$_Tree_find_result@PEAU?$_Tree_node@U?$pair@$$CBK_N@std@@PEAX@std@@@1@AEBK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":371140,"/size":12,"@id":"??1?$CComPtr@VCD3D12Device@@@ATL@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":365264,"/size":32,"@id":"?AddRef@CLockOwner@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":315600,"/size":176,"@id":"?ClearAdapters@CDXGIFactory@@AEAAXP6AJPEBU_D3DKMT_CLOSEADAPTER@@@Z@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":663008,"/size":80,"@id":"?CreateSharedHandle@CD3D12Resource@@UEAAJPEBU_SECURITY_ATTRIBUTES@@KPEBGPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":527200,"/size":220,"@id":"?FindGameConfigFromStoreAndFeatures@@YA?AUDxgGameConfig@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":402080,"/size":2608,"@id":"?FlipPresentCore@?$CFlipPresentToDWM@UCDXGISwapChainWrapper@@@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":594992,"/size":32,"@id":"?Release@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WJA@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":595168,"/size":16,"@id":"?Release@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@WBA@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":595200,"/size":16,"@id":"?Release@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@W7EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":375288,"/size":104,"@id":"?SetPrimarySurfacePrivateData@@YAXPEAUIDXGIResource@@IAEBVCDDI_PRIMARY_DESC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":189900,"/size":724,"@id":"?SetPrivateDataHelper@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter4@@@@IEAAJAEBU_GUID@@IPEBXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":597252,"/size":688,"@id":"?TranslateFileNameToProductNameHelper@@YAJPEBGAEAV?$unique_ptr@$$BY0A@GU?$function_deleter@P6APEAXPEAX@Z$1?LocalFree@@YAPEAX0@Z@wil@@@wistd@@PEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":623572,"/size":404,"@id":"?UpdateAppStatus@CDXGISwapChain@@AEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":35744,"/size":76,"@id":"?reserve@?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@QEAAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":449792,"/size":176,"@id":"DetourUpdateThread"}
-{"/cfg_edges":[],"/instructions":[],"/rva":815543,"/size":12,"@id":"`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":815135,"/size":30,"@id":"`CModule::InsertFactory'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":815034,"/size":25,"@id":"`HasAnyHdrOutputPaths'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":372784,"/size":12,"@id":"`dynamic atexit destructor for 'ProxyWindowClass''"}
-{"/cfg_edges":[],"/instructions":[],"/rva":813916,"/size":52,"@id":"`std::vector<winrt::apartment_context,std::allocator<winrt::apartment_context> >::_Emplace_reallocate<winrt::apartment_context const &>'::`1'::catch$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":449344,"/size":176,"@id":"DetourUpdateThread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":816599,"/size":12,"@id":"`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":816191,"/size":30,"@id":"`CModule::InsertFactory'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":816090,"/size":25,"@id":"`HasAnyHdrOutputPaths'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":372208,"/size":12,"@id":"`dynamic atexit destructor for 'ProxyWindowClass''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":814986,"/size":52,"@id":"`std::vector<winrt::apartment_context,std::allocator<winrt::apartment_context> >::_Emplace_reallocate<winrt::apartment_context const &>'::`1'::catch$2"}

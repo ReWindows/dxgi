@@ -14,5 +14,5 @@
 {"@id":"?UnregisterHardwareContentProtectionTeardownStatus@CDXGIAdapter@@UEAAXK@Z","symbol_ids":["?UnregisterHardwareContentProtectionTeardownStatus@CDXGIAdapter@@UEAAXK@Z"]}
 {"@id":"AslpFileGetHeaderAttributesNE","symbol_ids":["AslpFileGetHeaderAttributesNE"]}
 {"@id":"`CD3D12Device::OpenFence'::`1'::catch$6","symbol_ids":["`CD3D12Device::OpenFence'::`1'::catch$6"]}
-{"@id":"`CDXGIOutput::GetDisplaySurfaceDataForDIB'::`1'::dtor$2","symbol_ids":["`CDXGIOutput::GetDisplaySurfaceDataForDIB'::`1'::dtor$2"]}
+{"@id":"`CDXGIOutput::GetDisplaySurfaceDataForDIB'::`1'::dtor$2","symbol_ids":["`CDXGIOutput::GetDisplaySurfaceDataForDIB'::`1'::dtor$2","`CDXGISwapChain::PresentMultiplaneOverlayInternal'::`1'::dtor$1"]}
 {"@id":"`dllmain_crt_process_detach'::`1'::fin$1","symbol_ids":["`dllmain_crt_process_detach'::`1'::fin$1"]}

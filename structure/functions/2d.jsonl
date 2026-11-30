@@ -15,4 +15,3 @@
 {"@id":"`dynamic initializer for 'CPaperWhiteBrightnessListener::s_Singleton''","symbol_ids":["`dynamic initializer for 'CPaperWhiteBrightnessListener::s_Singleton''"]}
 {"@id":"`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$2","symbol_ids":["`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$2"]}
 {"@id":"std::_Func_impl_no_alloc<<lambda_118ec12306b1fd365d32913d80dcee15>,void>::_Target_type","symbol_ids":["std::_Func_impl_no_alloc<<lambda_118ec12306b1fd365d32913d80dcee15>,void>::_Target_type"]}
-{"@id":"wil::details::lambda_call<<lambda_b460c24b2bb26aefceb3ff2377f03601> >::~lambda_call<<lambda_b460c24b2bb26aefceb3ff2377f03601> >","symbol_ids":["wil::details::lambda_call<<lambda_b460c24b2bb26aefceb3ff2377f03601> >::~lambda_call<<lambda_b460c24b2bb26aefceb3ff2377f03601> >"]}

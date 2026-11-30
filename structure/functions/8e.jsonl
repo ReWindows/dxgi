@@ -12,7 +12,6 @@
 {"@id":"?Log_GetLastErrorMsg@in1diag3@details@wil@@YAKPEAXIPEBD1ZZ","symbol_ids":["?Log_GetLastErrorMsg@in1diag3@details@wil@@YAKPEAXIPEBD1ZZ"]}
 {"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@W7EAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@W7EAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?RemoveAppCompatPolicy@@YAXPEAPEBGIPEBG@Z","symbol_ids":["?RemoveAppCompatPolicy@@YAXPEAPEBGIPEBG@Z"]}
-{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_UexTest7@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_UexTest7@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"?ShouldExitThread@ProxyWindow@@UEAA_NXZ","symbol_ids":["?ShouldExitThread@ProxyWindow@@UEAA_NXZ"]}
 {"@id":"?TryTakeModeChangeLock@CModule@@QEAA_NXZ","symbol_ids":["?TryTakeModeChangeLock@CModule@@QEAA_NXZ"]}
 {"@id":"AslFileMappingGetImageTypeEx","symbol_ids":["AslFileMappingGetImageTypeEx"]}

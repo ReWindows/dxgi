@@ -13,6 +13,7 @@
 {"@id":"`<lambda_071a04d8bb0df081b0465a6044f50b74>::operator()'::`1'::dtor$0","symbol_ids":["`<lambda_071a04d8bb0df081b0465a6044f50b74>::operator()'::`1'::dtor$0"]}
 {"@id":"`CDXGIAdapter::CheckInterfaceSupport'::`1'::dtor$0","symbol_ids":["`CDXGIAdapter::CheckInterfaceSupport'::`1'::dtor$0"]}
 {"@id":"`CDXGIFactory::CreateSwapChainImpl'::`1'::dtor$4","symbol_ids":["`CDXGIFactory::CreateSwapChainImpl'::`1'::dtor$4"]}
+{"@id":"`CDXGISwapChain::IsColorSpaceSupported'::`1'::catch$0","symbol_ids":["`CDXGISwapChain::IsColorSpaceSupported'::`1'::catch$0"]}
 {"@id":"`CLazyModule::DCompositionInfo::UpdateComposition'::`1'::dtor$8","symbol_ids":["`CLazyModule::DCompositionInfo::UpdateComposition'::`1'::dtor$8","`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$3"]}
 {"@id":"`std::vector<ATL::CComPtr<ID3D12Fence>,std::allocator<ATL::CComPtr<ID3D12Fence> > >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$1","symbol_ids":["`std::vector<ATL::CComPtr<ID3D12Fence>,std::allocator<ATL::CComPtr<ID3D12Fence> > >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$1"]}
 {"@id":"`std::vector<GpuPreferenceAdapterInfo,std::allocator<GpuPreferenceAdapterInfo> >::_Emplace_reallocate<GpuPreferenceAdapterInfo>'::`1'::catch$0","symbol_ids":["`std::vector<GpuPreferenceAdapterInfo,std::allocator<GpuPreferenceAdapterInfo> >::_Emplace_reallocate<GpuPreferenceAdapterInfo>'::`1'::catch$0"]}

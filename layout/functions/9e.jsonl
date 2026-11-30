@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":177892,"/size":236,"@id":"??$_Resize_reallocate@U_Value_init_tag@std@@@?$vector@EV?$allocator@E@std@@@std@@AEAAX_KAEBU_Value_init_tag@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":466464,"/size":68,"@id":"??1any@std@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":519668,"/size":12,"@id":"??1hresult_access_denied@winrt@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":606432,"/size":60,"@id":"??_E?$TComObject@VCD3D12Device@@@@UEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":666776,"/size":128,"@id":"?RegDWORD@@YA_NPEAUHKEY__@@PEBDPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":176756,"/size":236,"@id":"??$_Resize_reallocate@U_Value_init_tag@std@@@?$vector@EV?$allocator@E@std@@@std@@AEAAX_KAEBU_Value_init_tag@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":466016,"/size":68,"@id":"??1any@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":519220,"/size":12,"@id":"??1hresult_access_denied@winrt@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":606736,"/size":60,"@id":"??_E?$TComObject@VCD3D12Device@@@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":667816,"/size":128,"@id":"?RegDWORD@@YA_NPEAUHKEY__@@PEBDPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":44568,"/size":1772,"@id":"?SampleAdaptersWorker@CDXGIFactory@@AEAAJP6AJPEBU_D3DKMT_CLOSEADAPTER@@@ZP6AJPEBU_D3DKMT_ENUMADAPTERS2@@@ZP6AJPEBU_D3DKMT_QUERYADAPTERINFO@@@ZP6AJPEAU_D3DKMT_QUERYVIDEOMEMORYINFO@@@ZPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":778116,"/size":80,"@id":"AslRegistryOpenKey_UStr"}
-{"/cfg_edges":[],"/instructions":[],"/rva":205652,"/size":108,"@id":"ScopeExit<<lambda_79ce777087515479c6e1a642acdc8fa0> >::~ScopeExit<<lambda_79ce777087515479c6e1a642acdc8fa0> >"}
-{"/cfg_edges":[],"/instructions":[],"/rva":805051,"/size":12,"@id":"`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::dtor$8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":779156,"/size":80,"@id":"AslRegistryOpenKey_UStr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204936,"/size":108,"@id":"ScopeExit<<lambda_79ce777087515479c6e1a642acdc8fa0> >::~ScopeExit<<lambda_79ce777087515479c6e1a642acdc8fa0> >"}
+{"/cfg_edges":[],"/instructions":[],"/rva":806027,"/size":12,"@id":"`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::dtor$8"}

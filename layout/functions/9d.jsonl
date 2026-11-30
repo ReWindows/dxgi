@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":296040,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_OPENKEYEDMUTEX2 *)>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":487496,"/size":180,"@id":"??$StretchScanline@$0BI@$0BI@@@YAXPEAEII0II@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":421044,"/size":44,"@id":"??4?$unique_refcntptr@UID3D11PixelShader@@$0A@@@QEAAPEAUID3D11PixelShader@@PEAU1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":275916,"/size":260,"@id":"?CheckPowerState@CDXGIOutput@@QEAAJPEA_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":699180,"/size":336,"@id":"?DetermineOutputFormat@CHDRConverter@@AEAAJAEAU_LUID@@IPEAUIUnknown@@AEBW4DXGI_FORMAT@@AEBW4DXGI_COLOR_SPACE_TYPE@@AEAW44@AEAW45@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":661424,"/size":16,"@id":"?QueryInterface@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":766868,"/size":20,"@id":"Feature_261863737__private_IsEnabledFallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":458487,"/size":18,"@id":"__imp_load_D3DKMTGetPostCompositionCaps"}
-{"/cfg_edges":[],"/instructions":[],"/rva":459356,"/size":139,"@id":"__imp_load_RoGetApartmentIdentifier"}
-{"/cfg_edges":[],"/instructions":[],"/rva":807966,"/size":12,"@id":"`CDXGISwapChain::RecreateWindowedBuffers'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":799207,"/size":12,"@id":"`FindOutputCounts'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":358400,"/size":36,"@id":"`dynamic initializer for 'IDHOT_CTRL_SNAPDESKTOP''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":295464,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_OPENKEYEDMUTEX2 *)>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":487048,"/size":180,"@id":"??$StretchScanline@$0BI@$0BI@@@YAXPEAEII0II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":420596,"/size":44,"@id":"??4?$unique_refcntptr@UID3D11PixelShader@@$0A@@@QEAAPEAUID3D11PixelShader@@PEAU1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":275340,"/size":260,"@id":"?CheckPowerState@CDXGIOutput@@QEAAJPEA_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":700220,"/size":336,"@id":"?DetermineOutputFormat@CHDRConverter@@AEAAJAEAU_LUID@@IPEAUIUnknown@@AEBW4DXGI_FORMAT@@AEBW4DXGI_COLOR_SPACE_TYPE@@AEAW44@AEAW45@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":662464,"/size":16,"@id":"?QueryInterface@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":767908,"/size":20,"@id":"Feature_261863737__private_IsEnabledFallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":458039,"/size":18,"@id":"__imp_load_D3DKMTGetPostCompositionCaps"}
+{"/cfg_edges":[],"/instructions":[],"/rva":458908,"/size":139,"@id":"__imp_load_RoGetApartmentIdentifier"}
+{"/cfg_edges":[],"/instructions":[],"/rva":808574,"/size":12,"@id":"`CDXGISwapChain::RecreateWindowedBuffers'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":800247,"/size":12,"@id":"`FindOutputCounts'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":357824,"/size":36,"@id":"`dynamic initializer for 'IDHOT_CTRL_SNAPDESKTOP''"}
