@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":277532,"/size":16,"@id":"??1?$pair@U_GUID@@VCPrivateData@@@std@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":304088,"/size":104,"@id":"??1CETWEvent_IDXGIOutput_GetFrameStatistics@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":153164,"/size":916,"@id":"?CheckOcclusion@CDXGIFactory@@SAJPEAUHWND__@@0PEA_N1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":399424,"/size":64,"@id":"?GetFrameStatisticsPartner@CDXGISwapChain@@UEAAJPEAUDXGI_FRAME_STATISTICS_PARTNER@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":131468,"/size":97,"@id":"?PrepUser@CPrepWin32Sentinel@CDXGISwapChain@@AEAAJAEBUDXGI_OUTPUT_DESC@@PEBVCDXGIModeDesc@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":156876,"/size":1163,"@id":"?QueryUserGPUPreferenceForCurrentProcessImpl@@YA?AW4GENERAL_GPU_PREFERENCE@@P6AXJPEBD0H@Z@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":473528,"/size":28,"@id":"GetValidGpuPreference"}
+{"/cfg_edges":[],"/instructions":[],"/rva":277628,"/size":16,"@id":"??1?$pair@U_GUID@@VCPrivateData@@@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":304184,"/size":104,"@id":"??1CETWEvent_IDXGIOutput_GetFrameStatistics@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":153260,"/size":916,"@id":"?CheckOcclusion@CDXGIFactory@@SAJPEAUHWND__@@0PEA_N1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":399568,"/size":64,"@id":"?GetFrameStatisticsPartner@CDXGISwapChain@@UEAAJPEAUDXGI_FRAME_STATISTICS_PARTNER@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":131436,"/size":97,"@id":"?PrepUser@CPrepWin32Sentinel@CDXGISwapChain@@AEAAJAEBUDXGI_OUTPUT_DESC@@PEBVCDXGIModeDesc@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":156972,"/size":1163,"@id":"?QueryUserGPUPreferenceForCurrentProcessImpl@@YA?AW4GENERAL_GPU_PREFERENCE@@P6AXJPEBD0H@Z@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":473672,"/size":28,"@id":"GetValidGpuPreference"}
 {"/cfg_edges":[],"/instructions":[],"/rva":149408,"/size":84,"@id":"IsShell_IsLockedPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":167016,"/size":93,"@id":"__DllMainCRTStartup$filt$5"}
-{"/cfg_edges":[],"/instructions":[],"/rva":436700,"/size":12,"@id":"`CDXGIIndirectSwapChain::Create'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":444545,"/size":32,"@id":"`std::vector<unsigned int,std::allocator<unsigned int> >::resize'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":167112,"/size":93,"@id":"__DllMainCRTStartup$filt$5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":436844,"/size":12,"@id":"`CDXGIIndirectSwapChain::Create'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":444689,"/size":32,"@id":"`std::vector<unsigned int,std::allocator<unsigned int> >::resize'::`1'::catch$0"}

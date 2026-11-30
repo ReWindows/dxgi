@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":284000,"/size":16,"@id":"??$EqualDMF@$0A@@@YA_NAEBUCDXGIEnumeratedMode@@0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":132652,"/size":24,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0MAAAAAAN@@@V?$Valid@$0MAAAACLG@@@V?$Valid@$0MAAAAACC@@@V?$Valid@$0MABOADAE@@@V?$Valid@$0MABOADEC@@@V?$Valid@$0MABOADDJ@@@VNoOp@@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@@@@@YAII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":153136,"/size":16,"@id":"?AddRef@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@W7EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":154960,"/size":16,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WKA@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":155120,"/size":16,"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@WLA@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":379280,"/size":48,"@id":"?SetPrivateDataInterface@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter4@@@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":454028,"/size":12,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$12"}
-{"/cfg_edges":[],"/instructions":[],"/rva":452422,"/size":12,"@id":"`CDelegatingUseCountedObject<CD3D12Resource>::CDelegatingUseCountedObject<CD3D12Resource>'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":284096,"/size":16,"@id":"??$EqualDMF@$0A@@@YA_NAEBUCDXGIEnumeratedMode@@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132620,"/size":24,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0MAAAAAAN@@@V?$Valid@$0MAAAACLG@@@V?$Valid@$0MAAAAACC@@@V?$Valid@$0MABOADAE@@@V?$Valid@$0MABOADEC@@@V?$Valid@$0MABOADDJ@@@VNoOp@@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@@@@@YAII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":153232,"/size":16,"@id":"?AddRef@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@W7EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":155056,"/size":16,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WKA@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":155216,"/size":16,"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@WLA@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":379424,"/size":48,"@id":"?SetPrivateDataInterface@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter4@@@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":454172,"/size":12,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$12"}
+{"/cfg_edges":[],"/instructions":[],"/rva":452566,"/size":12,"@id":"`CDelegatingUseCountedObject<CD3D12Resource>::CDelegatingUseCountedObject<CD3D12Resource>'::`1'::dtor$0"}

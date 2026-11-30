@@ -1,21 +1,21 @@
-{"/rva":355368,"/size":221,"/vaddr":6442806312,"@id":"??$_Make_heap@PEAUSAdapterDesc@@_JU1@@std@@YAXPEAUSAdapterDesc@@0PEA_J0@Z"}
-{"/rva":267072,"/size":0,"/vaddr":6442718016,"@id":"??1?$CComPtr@UIDXGIIndirectSwapChain@@@ATL@@QEAA@XZ"}
-{"/rva":471672,"/size":24,"/vaddr":6442922616,"@id":"??1CRegistryWatcher@@QEAA@XZ"}
+{"/rva":355512,"/size":221,"/vaddr":6442806456,"@id":"??$_Make_heap@PEAUSAdapterDesc@@_JU1@@std@@YAXPEAUSAdapterDesc@@0PEA_J0@Z"}
+{"/rva":267168,"/size":0,"/vaddr":6442718112,"@id":"??1?$CComPtr@UIDXGIIndirectSwapChain@@@ATL@@QEAA@XZ"}
+{"/rva":471816,"/size":24,"/vaddr":6442922760,"@id":"??1CRegistryWatcher@@QEAA@XZ"}
 {"/rva":510808,"/size":0,"/vaddr":6442961752,"@id":"??_C@_0BP@GCDLJBNC@D3DKMTPresentMultiPlaneOverlay?$AA@"}
 {"/rva":559352,"/size":0,"/vaddr":6443010296,"@id":"??_C@_1DO@FGKBOGGE@?$AAI?$AAn?$AAt?$AAe?$AAr?$AAn?$AAa?$AAl?$AA?5?$AAD?$AAX?$AAG?$AAI?$AA?5?$AAC?$AAo?$AAm?$AAm?$AAa?$AAn?$AAd?$AAA?$AAl?$AAl?$AAo?$AAc?$AAa?$AAt?$AAo?$AAr?$AA?$AA@"}
 {"/rva":117600,"/size":16,"/vaddr":6442568544,"@id":"?AddRef@?$CDXGIIUnknownNotifier@XVCDXGIOutput@@@@UEAAKXZ"}
-{"/rva":385536,"/size":97,"/vaddr":6442836480,"@id":"?AddUse@?$unique_usecntptr@UIDXGIResource@@@@AEAAXPEAUIDXGIResource@@@Z"}
-{"/rva":118320,"/size":0,"/vaddr":6442569264,"@id":"?GetEvictionPriority@CD3D12Resource@@UEAAJPEAI@Z"}
-{"/rva":256872,"/size":0,"/vaddr":6442707816,"@id":"?InternalRelease@?$ComPtr@UICompositor@Composition@UI@Windows@@@WRL@Microsoft@@IEAAKXZ"}
-{"/rva":465680,"/size":1875,"/vaddr":6442916624,"@id":"?Present@CD3D12Device@@UEAAJPEBUDXGI_PRESENTSURFACE@@IPEAUIDXGIResource@@PEAXIIPEAI@Z"}
+{"/rva":385680,"/size":97,"/vaddr":6442836624,"@id":"?AddUse@?$unique_usecntptr@UIDXGIResource@@@@AEAAXPEAUIDXGIResource@@@Z"}
+{"/rva":118288,"/size":0,"/vaddr":6442569232,"@id":"?GetEvictionPriority@CD3D12Resource@@UEAAJPEAI@Z"}
+{"/rva":256968,"/size":0,"/vaddr":6442707912,"@id":"?InternalRelease@?$ComPtr@UICompositor@Composition@UI@Windows@@@WRL@Microsoft@@IEAAKXZ"}
+{"/rva":465824,"/size":1875,"/vaddr":6442916768,"@id":"?Present@CD3D12Device@@UEAAJPEBUDXGI_PRESENTSURFACE@@IPEAUIDXGIResource@@PEAXIIPEAI@Z"}
 {"/rva":77424,"/size":0,"/vaddr":6442528368,"@id":"?QueryMaximizedWindowedFullscreen@CModule@@AEAAXXZ"}
 {"/procedure_size":223,"/rva":44896,"/size":223,"/vaddr":6442495840,"@id":"CDXGIFactory::CreateSoftwareAdapter"}
 {"/procedure_size":46,"/rva":56080,"/size":46,"/vaddr":6442507024,"@id":"CETWEvent_IDXGISwapChain_GetBuffer::~CETWEvent_IDXGISwapChain_GetBuffer"}
-{"/procedure_size":43,"/rva":118432,"/size":43,"/vaddr":6442569376,"@id":"CMTUseCountedObject<CDXGISwapChainDWMClass<CDXGISwapChainDWMLegacy> >::`scalar deleting destructor'"}
+{"/procedure_size":43,"/rva":118400,"/size":43,"/vaddr":6442569344,"@id":"CMTUseCountedObject<CDXGISwapChainDWMClass<CDXGISwapChainDWMLegacy> >::`scalar deleting destructor'"}
 {"/rva":39920,"/size":160,"/vaddr":6442490864,"@id":"CreateDXGIFactory"}
 {"/rva":501792,"/size":0,"/vaddr":6442952736,"@id":"__imp_GetCurrentDpiInfo"}
 {"/rva":500752,"/size":0,"/vaddr":6442951696,"@id":"__imp_RaiseFailFastException"}
-{"/procedure_size":12,"/rva":165324,"/size":12,"/vaddr":6442616268,"@id":"`AdapterEnumWnfCallback'::`1'::dtor$2"}
-{"/procedure_size":12,"/rva":403361,"/size":12,"/vaddr":6442854305,"@id":"`CDXGISwapChain::OnPrintScreen'::`1'::dtor$0"}
-{"/procedure_size":135,"/rva":300264,"/size":135,"/vaddr":6442751208,"@id":"std::remove_if<std::_Vector_iterator<std::_Vector_val<std::_Simple_types<CDXGIEnumeratedMode> > >,<lambda_bec204ad8990658612c367a265bb9869> >"}
+{"/procedure_size":12,"/rva":165420,"/size":12,"/vaddr":6442616364,"@id":"`AdapterEnumWnfCallback'::`1'::dtor$2"}
+{"/procedure_size":12,"/rva":403505,"/size":12,"/vaddr":6442854449,"@id":"`CDXGISwapChain::OnPrintScreen'::`1'::dtor$0"}
+{"/procedure_size":135,"/rva":300360,"/size":135,"/vaddr":6442751304,"@id":"std::remove_if<std::_Vector_iterator<std::_Vector_val<std::_Simple_types<CDXGIEnumeratedMode> > >,<lambda_bec204ad8990658612c367a265bb9869> >"}
 {"/procedure_size":71,"/rva":31252,"/size":71,"/vaddr":6442482196,"@id":"wil_details_StagingConfig_AreAnyFeaturesConfigured"}

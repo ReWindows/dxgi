@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":98480,"/size":169,"@id":"?EnumOutputs2@CDXGIAdapter@@UEAAJIIPEAPEAUIDXGIOutput@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":30324,"/size":184,"@id":"?IsFeatureConfigured@details@wil@@YA_NPEAUwil_FeatureState@@I_NW4wil_FeatureStore@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":422256,"/size":300,"@id":"?UpdateEmulatedFrameStatistics@CDXGISwapChain@@QEAAJPEAUDXGI_FRAME_STATISTICS@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":422400,"/size":300,"@id":"?UpdateEmulatedFrameStatistics@CDXGISwapChain@@QEAAJPEAUDXGI_FRAME_STATISTICS@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":86336,"/size":559,"@id":"?_Insert_n@?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@IEAA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@USOutputDesc@@@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@USOutputDesc@@@std@@@std@@@2@_KAEBUSOutputDesc@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":123044,"/size":224,"@id":"?_Reallocate@?$vector@UDISPLAYCONFIG_PATH_INFO@@V?$allocator@UDISPLAYCONFIG_PATH_INFO@@@std@@@std@@IEAAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":347009,"/size":12,"@id":"`CLazyModule::DCompositionInfo::SetSwapChain'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":381057,"/size":12,"@id":"`std::vector<SAdapterDesc,std::allocator<SAdapterDesc> >::_Insert_n'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":123012,"/size":224,"@id":"?_Reallocate@?$vector@UDISPLAYCONFIG_PATH_INFO@@V?$allocator@UDISPLAYCONFIG_PATH_INFO@@@std@@@std@@IEAAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":347153,"/size":12,"@id":"`CLazyModule::DCompositionInfo::SetSwapChain'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":381201,"/size":12,"@id":"`std::vector<SAdapterDesc,std::allocator<SAdapterDesc> >::_Insert_n'::`1'::dtor$0"}

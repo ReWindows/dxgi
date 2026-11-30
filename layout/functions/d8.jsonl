@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":293944,"/size":148,"@id":"??$StretchScanline@$0FJ@$0FH@@@YAXPEAEII0II@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":382200,"/size":84,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAHAAFH@@@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAAEAAC@@@V?$Valid@$0IAAAEAAD@@@VNoOp@@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@@@V?$Valid@$0IAAHAAAO@@@V?$Valid@$0IIHGABHM@@@V?$Valid@$0IIHKAAAF@@@VNoOp@@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@@@@@YAII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":427728,"/size":64,"@id":"?CheckMultiplaneOverlaySupport@CDXGISwapChainDWMLegacy@@UEAAJIPEBUDXGI_CHECK_MULTIPLANEOVERLAYSUPPORT_PLANE_INFO@@PEAH1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":445436,"/size":220,"@id":"?LogCreateSwapChainForCompositionEvent@CDXGITelemetryHelper@@QEAAXPEAVCDXGIAdapter@@PEAUIUnknown@@PEBUDXGI_SWAP_CHAIN_DESC1@@PEAPEAUIDXGISwapChain1@@J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":350684,"/size":36,"@id":"?_Min@?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBU_LUID@@H@std@@@std@@@std@@SAPEAU?$_Tree_node@U?$pair@$$CBU_LUID@@H@std@@PEAX@2@PEAU32@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":294040,"/size":148,"@id":"??$StretchScanline@$0FJ@$0FH@@@YAXPEAEII0II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":382344,"/size":84,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAHAAFH@@@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAAEAAC@@@V?$Valid@$0IAAAEAAD@@@VNoOp@@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@@@V?$Valid@$0IAAHAAAO@@@V?$Valid@$0IIHGABHM@@@V?$Valid@$0IIHKAAAF@@@VNoOp@@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@@@@@YAII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":427872,"/size":64,"@id":"?CheckMultiplaneOverlaySupport@CDXGISwapChainDWMLegacy@@UEAAJIPEBUDXGI_CHECK_MULTIPLANEOVERLAYSUPPORT_PLANE_INFO@@PEAH1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":445580,"/size":220,"@id":"?LogCreateSwapChainForCompositionEvent@CDXGITelemetryHelper@@QEAAXPEAVCDXGIAdapter@@PEAUIUnknown@@PEBUDXGI_SWAP_CHAIN_DESC1@@PEAPEAUIDXGISwapChain1@@J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":350828,"/size":36,"@id":"?_Min@?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBU_LUID@@H@std@@@std@@@std@@SAPEAU?$_Tree_node@U?$pair@$$CBU_LUID@@H@std@@PEAX@2@PEAU32@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":150620,"/size":20,"@id":"__imp_load_ConvertStringSidToSidW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":149909,"/size":139,"@id":"__imp_load_WindowsCreateStringReference"}
-{"/cfg_edges":[],"/instructions":[],"/rva":163122,"/size":12,"@id":"`std::_Sort<SAdapterDesc * __ptr64,__int64>'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":163218,"/size":12,"@id":"`std::_Sort<SAdapterDesc * __ptr64,__int64>'::`1'::dtor$0"}

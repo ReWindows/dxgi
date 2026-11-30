@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":75128,"/size":124,"@id":"??0?$CComObject@VCDXGIOutput@@@ATL@@QEAA@PEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":303512,"/size":12,"@id":"??1?$vector@GV?$allocator@G@std@@@std@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":460640,"/size":424,"@id":"?EnsureChildDevice@CD3D12Device@@UEAAJPEAUIDXGIAdapter@@W4DXGI_INTERNAL_CHILD_DEVICE_TYPE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":151872,"/size":16,"@id":"?Release@?$CComObject@VCDXGIOutput@@@ATL@@W7EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":303608,"/size":12,"@id":"??1?$vector@GV?$allocator@G@std@@@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":460784,"/size":424,"@id":"?EnsureChildDevice@CD3D12Device@@UEAAJPEAUIDXGIAdapter@@W4DXGI_INTERNAL_CHILD_DEVICE_TYPE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":151968,"/size":16,"@id":"?Release@?$CComObject@VCDXGIOutput@@@ATL@@W7EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":25184,"/size":32,"@id":"?TakeLock@CLockedFactoryChild@@UEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":15280,"/size":115,"@id":"FindIndex<SAdapterDesc,<lambda_27c641f1d697a3e08ea8a260e8c627cb> >"}
-{"/cfg_edges":[],"/instructions":[],"/rva":465585,"/size":12,"@id":"`CD3D12Device::OpenSharedResource'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":324866,"/size":34,"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::catch$18"}
-{"/cfg_edges":[],"/instructions":[],"/rva":391033,"/size":45,"@id":"`CDXGISwapChain::CreateHybridFSSurfaces'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":361315,"/size":32,"@id":"`std::vector<SOutputDesc,std::allocator<SOutputDesc> >::operator='::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":465729,"/size":12,"@id":"`CD3D12Device::OpenSharedResource'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":324962,"/size":34,"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::catch$18"}
+{"/cfg_edges":[],"/instructions":[],"/rva":391177,"/size":45,"@id":"`CDXGISwapChain::CreateHybridFSSurfaces'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":361459,"/size":32,"@id":"`std::vector<SOutputDesc,std::allocator<SOutputDesc> >::operator='::`1'::catch$0"}

@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":360336,"/size":104,"@id":"??1CETWEvent_IDXGIFactory_CreateSwapChain@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":118112,"/size":32,"@id":"?AddRef@?$TComObject@VCD3D12Device@@@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":340416,"/size":48,"@id":"?D3DKMTQueryAdapterInfo@CDXGKernelEnumeration@@UEAAJPEBU_D3DKMT_QUERYADAPTERINFO@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":369832,"/size":184,"@id":"?ETWWrite@CDXGIFactory@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":397696,"/size":240,"@id":"?GetCachedFeatureEnabledState@?$Feature@U__WilFeatureTraits_Feature_DXGI_WindowAndDisplayMismatchShim@@@wil@@CA?AW4wil_details_CachedFeatureEnabledState@@_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":360480,"/size":104,"@id":"??1CETWEvent_IDXGIFactory_CreateSwapChain@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118080,"/size":32,"@id":"?AddRef@?$TComObject@VCD3D12Device@@@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":340528,"/size":48,"@id":"?D3DKMTQueryAdapterInfo@CDXGKernelEnumeration@@UEAAJPEBU_D3DKMT_QUERYADAPTERINFO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":369976,"/size":184,"@id":"?ETWWrite@CDXGIFactory@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":397840,"/size":240,"@id":"?GetCachedFeatureEnabledState@?$Feature@U__WilFeatureTraits_Feature_DXGI_WindowAndDisplayMismatchShim@@@wil@@CA?AW4wil_details_CachedFeatureEnabledState@@_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11632,"/size":80,"@id":"?IsWindowedStereoEnabled@CDXGIFactory@@UEAAHXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":51024,"/size":312,"@id":"?LogSwapChainStatus@CDXGITelemetryHelper@@QEAAXAEBUSwapChainStatus@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":261792,"/size":96,"@id":"?ThrowResultExceptionInternal@details@wil@@YAXAEBUFailureInfo@2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":465333,"/size":12,"@id":"`CD3D12Device::OpenSharedResource1'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":261888,"/size":96,"@id":"?ThrowResultExceptionInternal@details@wil@@YAXAEBUFailureInfo@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":465477,"/size":12,"@id":"`CD3D12Device::OpenSharedResource1'::`1'::dtor$0"}

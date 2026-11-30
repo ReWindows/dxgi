@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":114276,"/size":60,"@id":"??0CDestructionNotifier@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":305152,"/size":112,"@id":"??_ECSourceBitsDIBSection@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":305248,"/size":112,"@id":"??_ECSourceBitsDIBSection@@UEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":117600,"/size":16,"@id":"?AddRef@?$CDXGIIUnknownNotifier@VCDXGISwapChain@@VCDXGIFactory@@@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":264720,"/size":88,"@id":"?reset@?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAX$0A@$$T@details@wil@@@details@wil@@QEAAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":264816,"/size":88,"@id":"?reset@?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAX$0A@$$T@details@wil@@@details@wil@@QEAAXPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":144228,"/size":219,"@id":"__security_init_cookie"}
-{"/cfg_edges":[],"/instructions":[],"/rva":158039,"/size":24,"@id":"`QueryUserGPUPreferenceForCurrentProcessImpl'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":158135,"/size":24,"@id":"`QueryUserGPUPreferenceForCurrentProcessImpl'::`1'::dtor$0"}

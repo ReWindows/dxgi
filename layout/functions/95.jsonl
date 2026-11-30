@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":360324,"/size":12,"@id":"??1CDXGISwapChainApplicationClass@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":153104,"/size":16,"@id":"?AddRef@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WKA@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":432128,"/size":240,"@id":"?SetStereoEnabled@CDXGIFactory@@UEAAXH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":360468,"/size":12,"@id":"??1CDXGISwapChainApplicationClass@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":153200,"/size":16,"@id":"?AddRef@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WKA@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":432272,"/size":240,"@id":"?SetStereoEnabled@CDXGIFactory@@UEAAXH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":117504,"/size":16,"@id":"?_GetEntries@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGIFactory7@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":145123,"/size":139,"@id":"__imp_load_SetRect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":151074,"/size":18,"@id":"__imp_load_SetWindowLongPtrA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":266986,"/size":19,"@id":"`CDXGIOutputDuplication::CDXGIOutputDuplication'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":392512,"/size":45,"@id":"`CDXGISwapChain::CreateWindowedIntermediateProxy'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":433548,"/size":61,"@id":"`std::_Uninit_def_fill_n<ATL::CComPtr<IDXGIResource> * __ptr64,unsigned __int64,std::allocator<ATL::CComPtr<IDXGIResource> >,ATL::CComPtr<IDXGIResource> >'::`1'::catch$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":158628,"/size":12,"@id":"`wil::details_abi::FeatureStateData::RecordUsage'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":267082,"/size":19,"@id":"`CDXGIOutputDuplication::CDXGIOutputDuplication'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":392656,"/size":45,"@id":"`CDXGISwapChain::CreateWindowedIntermediateProxy'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":433692,"/size":61,"@id":"`std::_Uninit_def_fill_n<ATL::CComPtr<IDXGIResource> * __ptr64,unsigned __int64,std::allocator<ATL::CComPtr<IDXGIResource> >,ATL::CComPtr<IDXGIResource> >'::`1'::catch$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":158724,"/size":12,"@id":"`wil::details_abi::FeatureStateData::RecordUsage'::`1'::dtor$0"}

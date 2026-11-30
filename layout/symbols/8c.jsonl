@@ -1,16 +1,16 @@
-{"/rva":284016,"/size":585,"/vaddr":6442734960,"@id":"??$GetDisplayModeListImpl@UDXGI_MODE_DESC1@@@CDXGIOutput@@QEAAJW4DXGI_FORMAT@@IPEAIPEAUDXGI_MODE_DESC1@@_N@Z"}
+{"/rva":284112,"/size":585,"/vaddr":6442735056,"@id":"??$GetDisplayModeListImpl@UDXGI_MODE_DESC1@@@CDXGIOutput@@QEAAJW4DXGI_FORMAT@@IPEAIPEAUDXGI_MODE_DESC1@@_N@Z"}
 {"/rva":143528,"/size":12,"/vaddr":6442594472,"@id":"??0exception@@QEAA@AEBV0@@Z"}
-{"/rva":454492,"/size":68,"/vaddr":6442905436,"@id":"??1?$CUseCountedObject@VCD3D12Resource@@@@UEAA@XZ"}
-{"/rva":426176,"/size":64,"/vaddr":6442877120,"@id":"??_G?$TComObject@VCD3D12Device@@@@UEAAPEAXI@Z"}
-{"/rva":155888,"/size":16,"/vaddr":6442606832,"@id":"?AddRef@?$CUseCountedObject@VCD3D12Resource@@@@WBI@EAAKXZ"}
-{"/rva":256736,"/size":136,"/vaddr":6442707680,"@id":"?GetThreadLocalDataCache@details_abi@wil@@YAPEAUThreadLocalData@12@_N@Z"}
+{"/rva":454636,"/size":68,"/vaddr":6442905580,"@id":"??1?$CUseCountedObject@VCD3D12Resource@@@@UEAA@XZ"}
+{"/rva":426320,"/size":64,"/vaddr":6442877264,"@id":"??_G?$TComObject@VCD3D12Device@@@@UEAAPEAXI@Z"}
+{"/rva":155984,"/size":16,"/vaddr":6442606928,"@id":"?AddRef@?$CUseCountedObject@VCD3D12Resource@@@@WBI@EAAKXZ"}
+{"/rva":256832,"/size":136,"/vaddr":6442707776,"@id":"?GetThreadLocalDataCache@details_abi@wil@@YAPEAUThreadLocalData@12@_N@Z"}
 {"/rva":33660,"/size":0,"/vaddr":6442484604,"@id":"?Iterate@RawUsageIndex@details_abi@wil@@QEBA_NV?$function@$$A6A_NPEAX_K01I@Z@wistd@@@Z"}
 {"/rva":26908,"/size":56,"/vaddr":6442477852,"@id":"?RecordUsage@?$UsageIndex@W4wil_details_ServiceReportingKind@@I$0A@@details_abi@wil@@QEAA_NW4wil_details_ServiceReportingKind@@II@Z"}
 {"/rva":36768,"/size":0,"/vaddr":6442487712,"@id":"?_Insert_n@?$vector@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@@std@@@std@@@std@@U?$_Wrap_alloc@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@@std@@@std@@@std@@@std@@@2@@std@@IEAA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@@std@@@std@@@std@@@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@@std@@@std@@@std@@@std@@@std@@@2@_KAEBV?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@@std@@@std@@@2@@Z"}
 {"/procedure_size":746,"/rva":87920,"/size":746,"/vaddr":6442538864,"@id":"CAdjustEnumForHybrid<CDXGIFactoryWrapper>::AdjustEnumForHybrid"}
 {"/procedure_size":356,"/rva":67104,"/size":356,"/vaddr":6442518048,"@id":"CDXGIOutput::GetMultiplaneOverlayCaps"}
 {"/procedure_size":155,"/rva":65544,"/size":155,"/vaddr":6442516488,"@id":"CDXGISwapChain::CreateSurfaceInternalExtended"}
-{"/procedure_size":203,"/rva":135232,"/size":203,"/vaddr":6442586176,"@id":"CDXGISwapChain::GetFullscreenState"}
+{"/procedure_size":203,"/rva":135200,"/size":203,"/vaddr":6442586144,"@id":"CDXGISwapChain::GetFullscreenState"}
 {"/rva":550968,"/size":0,"/vaddr":6443001912,"@id":"EventFindClosestMatchingModeStop"}
 {"/rva":550760,"/size":0,"/vaddr":6443001704,"@id":"EventResizeTargetStart"}
 {"/rva":641392,"/size":0,"/vaddr":6443092336,"@id":"__hmod__ext_ms_win_rtcore_gdi_object_l1_1_0_dll"}
@@ -20,5 +20,5 @@
 {"/rva":502048,"/size":0,"/vaddr":6442952992,"@id":"__imp__vsnprintf_s"}
 {"/rva":151128,"/size":140,"/vaddr":6442602072,"@id":"__imp_load_GetCurrentApplicationUserModelId"}
 {"/rva":147804,"/size":0,"/vaddr":6442598748,"@id":"__tailMerge_ext_ms_win_ntuser_window_l1_1_0_dll"}
-{"/procedure_size":27,"/rva":158848,"/size":27,"/vaddr":6442609792,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIAdapter4>::SetPrivateDataHelper'::`1'::catch$13"}
-{"/procedure_size":32,"/rva":158918,"/size":32,"/vaddr":6442609862,"@id":"`std::vector<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo> > > >,std::_Wrap_alloc<std::allocator<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo> > > > > > >::_Insert_n'::`1'::catch$0"}
+{"/procedure_size":27,"/rva":158944,"/size":27,"/vaddr":6442609888,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIAdapter4>::SetPrivateDataHelper'::`1'::catch$13"}
+{"/procedure_size":32,"/rva":159014,"/size":32,"/vaddr":6442609958,"@id":"`std::vector<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo> > > >,std::_Wrap_alloc<std::allocator<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo> > > > > > >::_Insert_n'::`1'::catch$0"}

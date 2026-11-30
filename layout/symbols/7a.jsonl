@@ -5,10 +5,10 @@
 {"/rva":495800,"/size":0,"/vaddr":6442946744,"@id":"??_7CPublicUseCountWatcher@@6B@"}
 {"/rva":520640,"/size":0,"/vaddr":6442971584,"@id":"??_C@_0CL@HDHOMJFJ@QueryAdapterInfo?5for?5WDDM_1_2_CA@"}
 {"/rva":557352,"/size":0,"/vaddr":6443008296,"@id":"??_C@_0CP@IGPNEAAI@Leaving?5fullscreen?5due?5to?5monito@"}
-{"/rva":322112,"/size":32,"/vaddr":6442773056,"@id":"?GetDisplaySurfaceData1@CDXGIOutput@@UEAAJPEAUIDXGIResource@@@Z"}
-{"/rva":400656,"/size":32,"/vaddr":6442851600,"@id":"?GetParent@CDXGISwapChain@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":154688,"/size":16,"/vaddr":6442605632,"@id":"?QueryInterface@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":350940,"/size":181,"/vaddr":6442801884,"@id":"?_Reallocate@?$vector@_KV?$allocator@_K@std@@@std@@IEAAX_K@Z"}
+{"/rva":322208,"/size":32,"/vaddr":6442773152,"@id":"?GetDisplaySurfaceData1@CDXGIOutput@@UEAAJPEAUIDXGIResource@@@Z"}
+{"/rva":400800,"/size":32,"/vaddr":6442851744,"@id":"?GetParent@CDXGISwapChain@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":154784,"/size":16,"/vaddr":6442605728,"@id":"?QueryInterface@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":351084,"/size":181,"/vaddr":6442802028,"@id":"?_Reallocate@?$vector@_KV?$allocator@_K@std@@@std@@IEAAX_K@Z"}
 {"/rva":641496,"/size":0,"/vaddr":6443092440,"@id":"__hmod__ext_ms_win_ntuser_misc_l1_2_0_dll"}
 {"/rva":502056,"/size":0,"/vaddr":6442953000,"@id":"__imp_??0exception@@QEAA@AEBV0@@Z"}
 {"/rva":684248,"/size":0,"/vaddr":6443135192,"@id":"__imp_DwmpDxgiIsThreadDesktopComposited"}
@@ -16,4 +16,4 @@
 {"/rva":684968,"/size":0,"/vaddr":6443135912,"@id":"__imp_ReleaseDC"}
 {"/rva":641656,"/size":0,"/vaddr":6443092600,"@id":"__native_startup_state"}
 {"/rva":502704,"/size":0,"/vaddr":6442953648,"@id":"__xi_z"}
-{"/procedure_size":12,"/rva":461306,"/size":12,"/vaddr":6442912250,"@id":"`CD3D12Device::EnsureCommandList'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":461450,"/size":12,"/vaddr":6442912394,"@id":"`CD3D12Device::EnsureCommandList'::`1'::dtor$0"}

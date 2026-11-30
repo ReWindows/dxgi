@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":398592,"/size":112,"@id":"?GetCurrentBackBufferIndex@CDXGISwapChain@@UEAAIXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":470416,"/size":112,"@id":"?GetDesc@CD3D12Resource@@UEAAJPEAUDXGI_SURFACE_DESC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":398736,"/size":112,"@id":"?GetCurrentBackBufferIndex@CDXGISwapChain@@UEAAIXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":470560,"/size":112,"@id":"?GetDesc@CD3D12Resource@@UEAAJPEAUDXGI_SURFACE_DESC@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10928,"/size":80,"@id":"?QIMedia@CDXGISwapChain@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":155104,"/size":16,"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@WKI@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":155200,"/size":16,"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@WKI@EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":89296,"/size":224,"@id":"?_Reallocate@?$vector@U_D3DKMT_ADAPTERINFO@@V?$allocator@U_D3DKMT_ADAPTERINFO@@@std@@@std@@IEAAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":467567,"/size":12,"@id":"`CD3D12Device::Present'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":159784,"/size":12,"@id":"`CDXGIFactory::CreateSwapChainDWMImpl'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":280953,"/size":12,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIOutput6>::SetPrivateDataHelper'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":273300,"/size":12,"@id":"`CDXGIOutputDuplication::Initialize'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":467711,"/size":12,"@id":"`CD3D12Device::Present'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":159880,"/size":12,"@id":"`CDXGIFactory::CreateSwapChainDWMImpl'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":281049,"/size":12,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIOutput6>::SetPrivateDataHelper'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":273396,"/size":12,"@id":"`CDXGIOutputDuplication::Initialize'::`1'::dtor$3"}

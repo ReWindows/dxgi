@@ -1,24 +1,24 @@
-{"/rva":470004,"/size":284,"/vaddr":6442920948,"@id":"??1CD3D12Resource@@QEAA@XZ"}
+{"/rva":470148,"/size":284,"/vaddr":6442921092,"@id":"??1CD3D12Resource@@QEAA@XZ"}
 {"/rva":513952,"/size":0,"/vaddr":6442964896,"@id":"??_C@_09NCHNLHPG@timed_out?$AA@"}
 {"/rva":544272,"/size":0,"/vaddr":6442995216,"@id":"??_C@_09ONOCEOIH@BC3_UNORM?$AA@"}
 {"/rva":543648,"/size":0,"/vaddr":6442994592,"@id":"??_C@_0N@BFMBPJGN@R32_TYPELESS?$AA@"}
-{"/rva":427792,"/size":48,"/vaddr":6442878736,"@id":"?CheckPresentDurationSupport@CDXGISwapChainDWMLegacy@@UEAAJIPEAI0@Z"}
+{"/rva":427936,"/size":48,"/vaddr":6442878880,"@id":"?CheckPresentDurationSupport@CDXGISwapChainDWMLegacy@@UEAAJIPEAI0@Z"}
 {"/rva":7504,"/size":0,"/vaddr":6442458448,"@id":"?ConvertComputePreemptionEnum@@YA?AW4DXGI_COMPUTE_PREEMPTION_GRANULARITY@@W4_D3DKMDT_COMPUTE_PREEMPTION_GRANULARITY@@@Z"}
-{"/rva":401724,"/size":36,"/vaddr":6442852668,"@id":"?HDRMetaDataTypeToDDI@@YA?AW4_D3DDDI_HDR_METADATA_TYPE@@W4DXGI_HDR_METADATA_TYPE@@@Z"}
+{"/rva":401868,"/size":36,"/vaddr":6442852812,"@id":"?HDRMetaDataTypeToDDI@@YA?AW4_D3DDDI_HDR_METADATA_TYPE@@W4DXGI_HDR_METADATA_TYPE@@@Z"}
 {"/rva":57196,"/size":0,"/vaddr":6442508140,"@id":"?LogCreateSwapChainEvent_Worker@CDXGITelemetryHelper@@AEAAXPEAVCDXGIAdapter@@PEAUIUnknown@@PEBUDXGI_SWAP_CHAIN_DESC_INTERNAL@@1JW4DXGI_TLM_CREATE_SWAP_CHAIN_API@@@Z"}
 {"/rva":10436,"/size":272,"/vaddr":6442461380,"@id":"?LogSetMaximumFrameLatency@CDXGITelemetryHelper@@QEAAXU_LUID@@II@Z"}
-{"/rva":154752,"/size":16,"/vaddr":6442605696,"@id":"?QueryInterface@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WJA@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":426640,"/size":16,"/vaddr":6442877584,"@id":"?ResolveSharedResource@CD3D12Device@@UEAAXPEAUIDXGIResource@@@Z"}
-{"/rva":432928,"/size":112,"/vaddr":6442883872,"@id":"?UnregisterStereoStatus@CDXGIFactory@@UEAAXK@Z"}
+{"/rva":154848,"/size":16,"/vaddr":6442605792,"@id":"?QueryInterface@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WJA@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":426784,"/size":16,"/vaddr":6442877728,"@id":"?ResolveSharedResource@CD3D12Device@@UEAAXPEAUIDXGIResource@@@Z"}
+{"/rva":433072,"/size":112,"/vaddr":6442884016,"@id":"?UnregisterStereoStatus@CDXGIFactory@@UEAAXK@Z"}
 {"/rva":77184,"/size":96,"/vaddr":6442528128,"@id":"?_Buynode0@?$_List_alloc@$0A@U?$_List_base_types@PEAVCDXGIFactory@@V?$allocator@PEAVCDXGIFactory@@@std@@@std@@@std@@QEAAPEAU?$_List_node@PEAVCDXGIFactory@@PEAX@2@PEAU32@0@Z"}
 {"/rva":641820,"/size":0,"/vaddr":6443092764,"@id":"?g_AttemptReadString@@3HA"}
-{"/rva":426952,"/size":157,"/vaddr":6442877896,"@id":"?resize@?$vector@_KV?$allocator@_K@std@@@std@@QEAAX_K@Z"}
+{"/rva":427096,"/size":157,"/vaddr":6442878040,"@id":"?resize@?$vector@_KV?$allocator@_K@std@@@std@@QEAAX_K@Z"}
 {"/procedure_size":94,"/rva":71944,"/size":94,"/vaddr":6442522888,"@id":"ATL::CAtlWinModule::CAtlWinModule"}
 {"/rva":551272,"/size":0,"/vaddr":6443002216,"@id":"EventReportSwapChain"}
-{"/rva":334988,"/size":164,"/vaddr":6442785932,"@id":"McTemplateU0pqqqq"}
-{"/rva":354816,"/size":156,"/vaddr":6442805760,"@id":"McTemplateU0qdqs64"}
-{"/procedure_size":232,"/rva":472704,"/size":232,"/vaddr":6442923648,"@id":"ProxyWndProc"}
-{"/rva":151600,"/size":0,"/vaddr":6442602544,"@id":"__chkstk"}
+{"/rva":335084,"/size":164,"/vaddr":6442786028,"@id":"McTemplateU0pqqqq"}
+{"/rva":354960,"/size":156,"/vaddr":6442805904,"@id":"McTemplateU0qdqs64"}
+{"/procedure_size":232,"/rva":472848,"/size":232,"/vaddr":6442923792,"@id":"ProxyWndProc"}
+{"/rva":151696,"/size":0,"/vaddr":6442602640,"@id":"__chkstk"}
 {"/rva":501392,"/size":0,"/vaddr":6442952336,"@id":"__imp_OpenSemaphoreW"}
 {"/rva":539840,"/size":0,"/vaddr":6442990784,"@id":"__real@3f800000"}
-{"/procedure_size":32,"/rva":165398,"/size":32,"/vaddr":6442616342,"@id":"`std::vector<DISPLAYCONFIG_MODE_INFO,std::allocator<DISPLAYCONFIG_MODE_INFO> >::resize'::`1'::catch$0"}
+{"/procedure_size":32,"/rva":165494,"/size":32,"/vaddr":6442616438,"@id":"`std::vector<DISPLAYCONFIG_MODE_INFO,std::allocator<DISPLAYCONFIG_MODE_INFO> >::resize'::`1'::catch$0"}

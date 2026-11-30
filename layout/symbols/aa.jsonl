@@ -7,12 +7,12 @@
 {"/rva":518528,"/size":0,"/vaddr":6442969472,"@id":"??_C@_1CG@CGJKEFKG@?$AAC?$AAa?$AAl?$AAl?$AAC?$AAo?$AAn?$AAt?$AAe?$AAx?$AAt?$AA?3?$AA?$FL?$AA?$CF?$AAh?$AAs?$AA?$FN?$AA?5?$AA?$AA@"}
 {"/rva":65436,"/size":0,"/vaddr":6442516380,"@id":"?DXGIThrowFailure@@YAXJ@Z"}
 {"/rva":89648,"/size":16,"/vaddr":6442540592,"@id":"?EnumAdapters1@CDXGIFactory@@UEAAJIPEAPEAUIDXGIAdapter1@@@Z"}
-{"/rva":416976,"/size":96,"/vaddr":6442867920,"@id":"?SetPrimaryDesc@ProxyFlipInfo@CDXGISwapChain@@QEAAXPEBVCDDI_PRIMARY_DESC@@@Z"}
+{"/rva":417120,"/size":96,"/vaddr":6442868064,"@id":"?SetPrimaryDesc@ProxyFlipInfo@CDXGISwapChain@@QEAAXPEBVCDDI_PRIMARY_DESC@@@Z"}
 {"/rva":49652,"/size":124,"/vaddr":6442500596,"@id":"?erase@?$list@UNotificationRecord@NotificationRegistry@@V?$allocator@UNotificationRecord@NotificationRegistry@@@std@@@std@@QEAA?AV?$_List_iterator@V?$_List_val@U?$_List_simple_types@UNotificationRecord@NotificationRegistry@@@std@@@std@@@2@V?$_List_const_iterator@V?$_List_val@U?$_List_simple_types@UNotificationRecord@NotificationRegistry@@@std@@@std@@@2@@Z"}
 {"/rva":651208,"/size":0,"/vaddr":6443102152,"@id":"?g_wil_details_RecordSRUMFeatureUsage@@3P6AXIII@ZEA"}
 {"/rva":550280,"/size":0,"/vaddr":6443001224,"@id":"EventDestroyOutput"}
-{"/procedure_size":16,"/rva":453866,"/size":16,"/vaddr":6442904810,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$3"}
-{"/procedure_size":12,"/rva":376487,"/size":12,"/vaddr":6442827431,"@id":"`CDXGIFactory::OnAltEnter'::`1'::dtor$1"}
-{"/procedure_size":37,"/rva":318681,"/size":37,"/vaddr":6442769625,"@id":"`CDXGIOutput::FindClosestMatchingMode1'::`1'::catch$1"}
-{"/procedure_size":12,"/rva":418848,"/size":12,"/vaddr":6442869792,"@id":"`CDXGISwapChain::SetupIndirectSwapChain'::`1'::dtor$1"}
+{"/procedure_size":16,"/rva":454010,"/size":16,"/vaddr":6442904954,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$3"}
+{"/procedure_size":12,"/rva":376631,"/size":12,"/vaddr":6442827575,"@id":"`CDXGIFactory::OnAltEnter'::`1'::dtor$1"}
+{"/procedure_size":37,"/rva":318777,"/size":37,"/vaddr":6442769721,"@id":"`CDXGIOutput::FindClosestMatchingMode1'::`1'::catch$1"}
+{"/procedure_size":12,"/rva":418992,"/size":12,"/vaddr":6442869936,"@id":"`CDXGISwapChain::SetupIndirectSwapChain'::`1'::dtor$1"}
 {"/rva":143941,"/size":12,"/vaddr":6442594885,"@id":"memcpy"}

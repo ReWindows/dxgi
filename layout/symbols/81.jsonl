@@ -1,4 +1,4 @@
-{"/rva":156156,"/size":24,"/vaddr":6442607100,"@id":"??1?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAUHKEY__@@P6AJPEAU1@@Z$1?RegCloseKey@@YAJ0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@$0A@$$T@details@wil@@@details@wil@@@wil@@QEAA@XZ"}
+{"/rva":156252,"/size":24,"/vaddr":6442607196,"@id":"??1?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAUHKEY__@@P6AJPEAU1@@Z$1?RegCloseKey@@YAJ0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@$0A@$$T@details@wil@@@details@wil@@@wil@@QEAA@XZ"}
 {"/rva":479760,"/size":0,"/vaddr":6442930704,"@id":"??_7?$CComObject@VCDXGIOutput@@@ATL@@6BCDestructionNotifier@@@"}
 {"/rva":544712,"/size":0,"/vaddr":6442995656,"@id":"??_C@_04PIKBGFGC@NV12?$AA@"}
 {"/rva":543744,"/size":0,"/vaddr":6442994688,"@id":"??_C@_0BC@HELPDOMD@D24_UNORM_S8_UINT?$AA@"}
@@ -6,20 +6,20 @@
 {"/rva":509152,"/size":0,"/vaddr":6442960096,"@id":"??_C@_0BN@CGPPDHPJ@D3DKMTCheckMonitorPowerState?$AA@"}
 {"/rva":520136,"/size":0,"/vaddr":6442971080,"@id":"??_C@_0CJ@IIAOHMBL@RtlUnsubscribeWnfStateChangeNoti@"}
 {"/rva":552584,"/size":0,"/vaddr":6443003528,"@id":"??_C@_0CO@OPHEEHK@Unexpected?5result?5from?5WaitForMu@"}
-{"/rva":153056,"/size":0,"/vaddr":6442604000,"@id":"?AddRef@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WII@EAAKXZ"}
-{"/rva":368448,"/size":775,"/vaddr":6442819392,"@id":"?DumpObject@CDXGIFactory@@UEAAJPEAUIUnknown@@@Z"}
+{"/rva":153152,"/size":0,"/vaddr":6442604096,"@id":"?AddRef@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WII@EAAKXZ"}
+{"/rva":368592,"/size":775,"/vaddr":6442819536,"@id":"?DumpObject@CDXGIFactory@@UEAAJPEAUIUnknown@@@Z"}
 {"/rva":42004,"/size":104,"/vaddr":6442492948,"@id":"?GenerateBlockListAdapterString@CDriverBlockList@@AEBAXAEBUSAdapterDesc@@_NPEAG_K@Z"}
-{"/rva":412748,"/size":128,"/vaddr":6442863692,"@id":"?RestoreDesktopMode@CPrepWin32Sentinel@CDXGISwapChain@@AEAAXPEAVCDXGIOutput@@@Z"}
-{"/rva":334028,"/size":104,"/vaddr":6442784972,"@id":"?erase@?$vector@UDISPLAYCONFIG_PATH_INFO@@V?$allocator@UDISPLAYCONFIG_PATH_INFO@@@std@@@std@@QEAA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@UDISPLAYCONFIG_PATH_INFO@@@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@UDISPLAYCONFIG_PATH_INFO@@@std@@@std@@@2@0@Z"}
-{"/procedure_size":314,"/rva":133804,"/size":314,"/vaddr":6442584748,"@id":"CDXGISwapChain::BuildBackBufferPrimaryDescs"}
+{"/rva":412892,"/size":128,"/vaddr":6442863836,"@id":"?RestoreDesktopMode@CPrepWin32Sentinel@CDXGISwapChain@@AEAAXPEAVCDXGIOutput@@@Z"}
+{"/rva":334124,"/size":104,"/vaddr":6442785068,"@id":"?erase@?$vector@UDISPLAYCONFIG_PATH_INFO@@V?$allocator@UDISPLAYCONFIG_PATH_INFO@@@std@@@std@@QEAA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@UDISPLAYCONFIG_PATH_INFO@@@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@UDISPLAYCONFIG_PATH_INFO@@@std@@@std@@@2@0@Z"}
+{"/procedure_size":314,"/rva":133772,"/size":314,"/vaddr":6442584716,"@id":"CDXGISwapChain::BuildBackBufferPrimaryDescs"}
 {"/procedure_size":159,"/rva":56992,"/size":159,"/vaddr":6442507936,"@id":"CDXGISwapChain::InitializeSwapChainDeviceState"}
-{"/procedure_size":125,"/rva":119664,"/size":125,"/vaddr":6442570608,"@id":"CMTUseCountedObject<CDXGISwapChainDWMClass<CDXGISwapChainDWMLegacy> >::CreateInstance"}
+{"/procedure_size":125,"/rva":119632,"/size":125,"/vaddr":6442570576,"@id":"CMTUseCountedObject<CDXGISwapChainDWMClass<CDXGISwapChainDWMLegacy> >::CreateInstance"}
 {"/rva":501672,"/size":0,"/vaddr":6442952616,"@id":"__imp_GdiEntry13"}
 {"/rva":500952,"/size":0,"/vaddr":6442951896,"@id":"__imp_GetModuleHandleExA"}
 {"/rva":684432,"/size":0,"/vaddr":6443135376,"@id":"__imp_PeekMessageA"}
 {"/rva":560028,"/size":0,"/vaddr":6443010972,"@id":"__real@42c80000"}
 {"/rva":144447,"/size":12,"/vaddr":6442595391,"@id":"_initterm"}
-{"/procedure_size":12,"/rva":394909,"/size":12,"/vaddr":6442845853,"@id":"`CDXGISwapChain::EnsureChildDeviceInternal'::`1'::dtor$2"}
-{"/procedure_size":27,"/rva":158664,"/size":27,"/vaddr":6442609608,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGISwapChain4>::SetPrivateDataHelper'::`1'::catch$13"}
+{"/procedure_size":12,"/rva":395053,"/size":12,"/vaddr":6442845997,"@id":"`CDXGISwapChain::EnsureChildDeviceInternal'::`1'::dtor$2"}
+{"/procedure_size":27,"/rva":158760,"/size":27,"/vaddr":6442609704,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGISwapChain4>::SetPrivateDataHelper'::`1'::catch$13"}
 {"/procedure_size":25,"/rva":4656,"/size":25,"/vaddr":6442455600,"@id":"`dynamic initializer for 'g_Telemetry''"}
-{"/procedure_size":4,"/rva":117888,"/size":4,"/vaddr":6442568832,"@id":"wistd::forward<<lambda_f7b37d340e72d679a37983b57ebbf135> >"}
+{"/procedure_size":4,"/rva":117856,"/size":4,"/vaddr":6442568800,"@id":"wistd::forward<<lambda_f7b37d340e72d679a37983b57ebbf135> >"}

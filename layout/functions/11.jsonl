@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":449380,"/size":196,"@id":"??$_Med3@PEAU?$pair@PEBUSAdapterDesc@@I@std@@VAdapterPerfSorter@@@std@@YAXPEAU?$pair@PEBUSAdapterDesc@@I@0@00VAdapterPerfSorter@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":267336,"/size":60,"@id":"??1CThreadLock@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":438144,"/size":180,"@id":"?FinalRelease@CDXGIIndirectSwapChain@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":276316,"/size":148,"@id":"?PostCommand@?$ThreadAffinitizedWorkerThread@W4MUTEX_COMMANDS@@@@IEAAJW4MUTEX_COMMANDS@@PEBX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":155760,"/size":16,"@id":"?QueryInterface@?$CComObject@VCDXGILightweightDevice@@@ATL@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":164991,"/size":19,"@id":"`CDXGISwapChain::HybridInfo::HybridInfo'::`1'::dtor$7"}
-{"/cfg_edges":[],"/instructions":[],"/rva":163888,"/size":12,"@id":"`CDXGISwapChain::PresentImplCore'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":341952,"/size":12,"@id":"`CLazyModule::ETWRundown'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":449524,"/size":196,"@id":"??$_Med3@PEAU?$pair@PEBUSAdapterDesc@@I@std@@VAdapterPerfSorter@@@std@@YAXPEAU?$pair@PEBUSAdapterDesc@@I@0@00VAdapterPerfSorter@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":267432,"/size":60,"@id":"??1CThreadLock@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":438288,"/size":180,"@id":"?FinalRelease@CDXGIIndirectSwapChain@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":276412,"/size":148,"@id":"?PostCommand@?$ThreadAffinitizedWorkerThread@W4MUTEX_COMMANDS@@@@IEAAJW4MUTEX_COMMANDS@@PEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":155856,"/size":16,"@id":"?QueryInterface@?$CComObject@VCDXGILightweightDevice@@@ATL@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":165087,"/size":19,"@id":"`CDXGISwapChain::HybridInfo::HybridInfo'::`1'::dtor$7"}
+{"/cfg_edges":[],"/instructions":[],"/rva":163984,"/size":12,"@id":"`CDXGISwapChain::PresentImplCore'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":342064,"/size":12,"@id":"`CLazyModule::ETWRundown'::`1'::dtor$1"}

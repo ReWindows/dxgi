@@ -1,8 +1,8 @@
 {"/rva":495752,"/size":0,"/vaddr":6442946696,"@id":"??_7?$CLockedIndirectFactoryChild@VCDXGIAdapter@@@@6B@"}
 {"/rva":508080,"/size":0,"/vaddr":6442959024,"@id":"??_C@_0BC@BIKDFCBM@SdbInitDatabaseEx?$AA@"}
 {"/rva":510656,"/size":0,"/vaddr":6442961600,"@id":"??_C@_0CA@MFMGDCBA@D3DKMTOpenSynchronizationObject?$AA@"}
-{"/rva":467712,"/size":0,"/vaddr":6442918656,"@id":"?QueryInterface@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":156144,"/size":12,"/vaddr":6442607088,"@id":"?SetPrivateDataInterface@CD3D12Resource@@W7EAAJAEBU_GUID@@PEBUIUnknown@@@Z"}
+{"/rva":467856,"/size":0,"/vaddr":6442918800,"@id":"?QueryInterface@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":156240,"/size":12,"/vaddr":6442607184,"@id":"?SetPrivateDataInterface@CD3D12Resource@@W7EAAJAEBU_GUID@@PEBUIUnknown@@@Z"}
 {"/rva":546328,"/size":0,"/vaddr":6442997272,"@id":"?_TlgEvent@?5??LogDllAttachEvent@CTelemetryHelper@@QEAAXXZ@4U<unnamed-type-_TlgEvent>@?5??12@QEAAXXZ@B"}
 {"/rva":650704,"/size":0,"/vaddr":6443101648,"@id":"?id@?$numpunct@G@std@@2V0locale@2@A"}
 {"/rva":550856,"/size":0,"/vaddr":6443001800,"@id":"CreateDXGIFactory_Stop"}

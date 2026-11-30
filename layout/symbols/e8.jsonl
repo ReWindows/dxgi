@@ -1,4 +1,4 @@
-{"/rva":283760,"/size":16,"/vaddr":6442734704,"@id":"??$CopyDMF@$01@@YAXAEAVCDXGIModeDesc@@AEBV0@@Z"}
+{"/rva":283856,"/size":16,"/vaddr":6442734800,"@id":"??$CopyDMF@$01@@YAXAEAVCDXGIModeDesc@@AEBV0@@Z"}
 {"/rva":476408,"/size":0,"/vaddr":6442927352,"@id":"??_7?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@6BCDestructionNotifier@@@"}
 {"/rva":476888,"/size":0,"/vaddr":6442927832,"@id":"??_7CDXGISwapChain@@6BIDXGISwapChainTest@@@"}
 {"/rva":549968,"/size":0,"/vaddr":6443000912,"@id":"??_C@_04HCDDPBNL@TRUE?$AA@"}
@@ -9,13 +9,13 @@
 {"/rva":511848,"/size":0,"/vaddr":6442962792,"@id":"??_C@_0BM@CEEDHKI@D3DKMTFreeGpuVirtualAddress?$AA@"}
 {"/rva":60840,"/size":0,"/vaddr":6442511784,"@id":"?BindToDwm@CDXGISwapChain@@IEAAJXZ"}
 {"/rva":40736,"/size":0,"/vaddr":6442491680,"@id":"?LoadUMD@CDXGIBaseAdapter@@UEAAJW4_KMTUMDVERSION@@PEAPEAUHINSTANCE__@@@Z"}
-{"/rva":406176,"/size":384,"/vaddr":6442857120,"@id":"?Present1@?QIDXGISwapChain4@@CDXGISwapChain@@UEAAJIIPEBUDXGI_PRESENT_PARAMETERS@@@Z"}
-{"/rva":117984,"/size":32,"/vaddr":6442568928,"@id":"?UCAddUse@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@UEAAKXZ"}
-{"/rva":274496,"/size":152,"/vaddr":6442725440,"@id":"?UnMapDesktopSurface@CDXGIOutputDuplication@@UEAAJXZ"}
+{"/rva":406320,"/size":384,"/vaddr":6442857264,"@id":"?Present1@?QIDXGISwapChain4@@CDXGISwapChain@@UEAAJIIPEBUDXGI_PRESENT_PARAMETERS@@@Z"}
+{"/rva":117952,"/size":32,"/vaddr":6442568896,"@id":"?UCAddUse@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@UEAAKXZ"}
+{"/rva":274592,"/size":152,"/vaddr":6442725536,"@id":"?UnMapDesktopSurface@CDXGIOutputDuplication@@UEAAJXZ"}
 {"/rva":651528,"/size":0,"/vaddr":6443102472,"@id":"?g_bSuccessfullyLoadedDLL@@3_NA"}
 {"/rva":641704,"/size":0,"/vaddr":6443092648,"@id":"?g_pThreadFailureCallbacks@details@wil@@3PEAV?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@2@EA"}
 {"/procedure_size":215,"/rva":97884,"/size":215,"/vaddr":6442548828,"@id":"CDXGIFactory::ClearAdapters"}
-{"/procedure_size":32,"/rva":167616,"/size":32,"/vaddr":6442618560,"@id":"_IsNonwritableInCurrentImage$filt$0"}
+{"/procedure_size":32,"/rva":167712,"/size":32,"/vaddr":6442618656,"@id":"_IsNonwritableInCurrentImage$filt$0"}
 {"/rva":684624,"/size":0,"/vaddr":6443135568,"@id":"__imp_DefWindowProcA"}
 {"/rva":684848,"/size":0,"/vaddr":6443135792,"@id":"__imp_UnregisterClassA"}
 {"/rva":150736,"/size":0,"/vaddr":6442601680,"@id":"__tailMerge_ext_ms_mf_pal_l2_1_0_dll"}

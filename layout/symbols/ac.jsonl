@@ -1,15 +1,15 @@
 {"/rva":46780,"/size":0,"/vaddr":6442497724,"@id":"??I?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAUHKEY__@@P6AJPEAU1@@Z$1?RegCloseKey@@YAJ0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@$0A@$$T@details@wil@@@details@wil@@@wil@@QEAAPEAPEAUHKEY__@@XZ"}
 {"/rva":552496,"/size":0,"/vaddr":6443003440,"@id":"??_C@_0BD@OLBABOEK@vector?$DMT?$DO?5too?5long?$AA@"}
 {"/rva":555680,"/size":0,"/vaddr":6443006624,"@id":"??_C@_0ED@IODECFCH@Software?2Microsoft?2Windows?5NT?2Cu@"}
-{"/rva":470368,"/size":48,"/vaddr":6442921312,"@id":"?CreateSharedHandleInternal@CD3D12Resource@@UEAAJPEBU_SECURITY_ATTRIBUTES@@KPEBGPEAPEAX@Z"}
+{"/rva":470512,"/size":48,"/vaddr":6442921456,"@id":"?CreateSharedHandleInternal@CD3D12Resource@@UEAAJPEBU_SECURITY_ATTRIBUTES@@KPEBGPEAPEAX@Z"}
 {"/rva":10128,"/size":0,"/vaddr":6442461072,"@id":"?SetMaximumFrameLatency@CDXGISwapChain@@UEAAJI@Z"}
-{"/rva":279628,"/size":660,"/vaddr":6442730572,"@id":"?SetOrdinalAndTakeRef@CDXGIAdapter@@QEAAXIPEAVCDXGIFactory@@PEAUHINSTANCE__@@@Z"}
-{"/rva":264880,"/size":184,"/vaddr":6442715824,"@id":"?what@ResultException@wil@@UEBAPEBDXZ"}
+{"/rva":279724,"/size":660,"/vaddr":6442730668,"@id":"?SetOrdinalAndTakeRef@CDXGIAdapter@@QEAAXIPEAVCDXGIFactory@@PEAUHINSTANCE__@@@Z"}
+{"/rva":264976,"/size":184,"/vaddr":6442715920,"@id":"?what@ResultException@wil@@UEBAPEBDXZ"}
 {"/rva":145509,"/size":18,"/vaddr":6442596453,"@id":"__imp_load_GetMonitorInfoW"}
-{"/procedure_size":40,"/rva":460423,"/size":40,"/vaddr":6442911367,"@id":"`CD3D12Device::CreateSurfaceInternalExtended'::`1'::catch$11"}
-{"/procedure_size":16,"/rva":166011,"/size":16,"/vaddr":6442616955,"@id":"`CDXGISwapChain::CPrepWin32Sentinel::~CPrepWin32Sentinel'::`1'::dtor$0"}
+{"/procedure_size":40,"/rva":460567,"/size":40,"/vaddr":6442911511,"@id":"`CD3D12Device::CreateSurfaceInternalExtended'::`1'::catch$11"}
+{"/procedure_size":16,"/rva":166107,"/size":16,"/vaddr":6442617051,"@id":"`CDXGISwapChain::CPrepWin32Sentinel::~CPrepWin32Sentinel'::`1'::dtor$0"}
 {"/procedure_size":25,"/rva":4624,"/size":25,"/vaddr":6442455568,"@id":"`dynamic initializer for 'g_Module''"}
-{"/procedure_size":32,"/rva":443578,"/size":32,"/vaddr":6442894522,"@id":"`std::vector<ATL::CComPtr<IDXGIResource>,std::allocator<ATL::CComPtr<IDXGIResource> > >::_Reallocate'::`1'::catch$1"}
-{"/procedure_size":32,"/rva":353047,"/size":32,"/vaddr":6442803991,"@id":"`std::vector<unsigned short,std::allocator<unsigned short> >::resize'::`1'::catch$0"}
+{"/procedure_size":32,"/rva":443722,"/size":32,"/vaddr":6442894666,"@id":"`std::vector<ATL::CComPtr<IDXGIResource>,std::allocator<ATL::CComPtr<IDXGIResource> > >::_Reallocate'::`1'::catch$1"}
+{"/procedure_size":32,"/rva":353191,"/size":32,"/vaddr":6442804135,"@id":"`std::vector<unsigned short,std::allocator<unsigned short> >::resize'::`1'::catch$0"}
 {"/procedure_size":27,"/rva":48452,"/size":27,"/vaddr":6442499396,"@id":"std::vector<unsigned __int64,std::allocator<unsigned __int64> >::_Tidy"}
 {"/rva":684088,"/size":0,"/vaddr":6443135032,"@id":"api-ms-win-core-winrt-error-l1-1-1_NULL_THUNK_DATA_DLA"}

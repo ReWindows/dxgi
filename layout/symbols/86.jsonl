@@ -1,25 +1,25 @@
 {"/procedure_size":62,"/rva":24464,"/size":62,"/vaddr":6442475408,"@id":"<lambda_8bf76f19b201a3b3cd65fd8281b78786>::<lambda_invoker_cdecl>"}
-{"/rva":294272,"/size":16,"/vaddr":6442745216,"@id":"??$UnspecifiedDMF@$02@@YA_NAEBVCDXGIModeDesc@@@Z"}
+{"/rva":294368,"/size":16,"/vaddr":6442745312,"@id":"??$UnspecifiedDMF@$02@@YA_NAEBVCDXGIModeDesc@@@Z"}
 {"/rva":78520,"/size":232,"/vaddr":6442529464,"@id":"??0?$CComObject@VCDXGIFactory@@@ATL@@QEAA@PEAX@Z"}
-{"/rva":360440,"/size":104,"/vaddr":6442811384,"@id":"??1CETWEvent_IDXGIFactory_GetWindowAssociation@@QEAA@XZ"}
+{"/rva":360584,"/size":104,"/vaddr":6442811528,"@id":"??1CETWEvent_IDXGIFactory_GetWindowAssociation@@QEAA@XZ"}
 {"/rva":500216,"/size":0,"/vaddr":6442951160,"@id":"??_7CD3D12Resource@@6BIDXGISurface@@@"}
 {"/rva":521344,"/size":0,"/vaddr":6442972288,"@id":"??_C@_0DO@NADKGCLI@RegOpenKeyExW?5failed?5to?5open?5DXG@"}
-{"/rva":339328,"/size":12,"/vaddr":6442790272,"@id":"??_V@YAXPEAX@Z"}
-{"/rva":456800,"/size":32,"/vaddr":6442907744,"@id":"?CheckDirectFlipSupport@CD3D12Device@@UEAAJIPEAUIDXGIResource@@0PEAH@Z"}
+{"/rva":339424,"/size":12,"/vaddr":6442790368,"@id":"??_V@YAXPEAX@Z"}
+{"/rva":456944,"/size":32,"/vaddr":6442907888,"@id":"?CheckDirectFlipSupport@CD3D12Device@@UEAAJIPEAUIDXGIResource@@0PEAH@Z"}
 {"/rva":71060,"/size":0,"/vaddr":6442522004,"@id":"?DriverSupportsKernelOverlayCaps@CDXGIOutput@@QEAA_NXZ"}
 {"/rva":48752,"/size":32,"/vaddr":6442499696,"@id":"?GetParent@CDXGIOutput@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":71000,"/size":0,"/vaddr":6442521944,"@id":"?IsMPOAllowed@CDXGIOutput@@QEAA_NXZ"}
 {"/rva":117728,"/size":0,"/vaddr":6442568672,"@id":"?LUCCompleteLayerConstruction@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@UEAAJXZ"}
 {"/rva":649520,"/size":0,"/vaddr":6443100464,"@id":"?g_enabledStateManager@details@wil@@3V?$shutdown_aware_object@VEnabledStateManager@details@wil@@@2@A"}
 {"/procedure_size":35,"/rva":44456,"/size":35,"/vaddr":6442495400,"@id":"ATL::CSimpleArray<unsigned short,ATL::CSimpleArrayEqualHelper<unsigned short> >::RemoveAll"}
-{"/procedure_size":57,"/rva":383100,"/size":57,"/vaddr":6442834044,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,`CDXGISwapChain::GetSourceSize'::`2'::SAPIETWHelper>::operator="}
+{"/procedure_size":57,"/rva":383244,"/size":57,"/vaddr":6442834188,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,`CDXGISwapChain::GetSourceSize'::`2'::SAPIETWHelper>::operator="}
 {"/rva":552328,"/size":0,"/vaddr":6443003272,"@id":"EventFindClosestMatchingModeStart"}
 {"/rva":518904,"/size":0,"/vaddr":6442969848,"@id":"IDXGIAdapter_GetDesc_Stop"}
 {"/rva":550824,"/size":0,"/vaddr":6443001768,"@id":"IDXGIFactory_CreateSwapChain_Stop"}
 {"/rva":500848,"/size":0,"/vaddr":6442951792,"@id":"__imp_HeapFree"}
-{"/procedure_size":12,"/rva":379727,"/size":12,"/vaddr":6442830671,"@id":"`CDXGIFactory::TryCreateWatchdogThread'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":159748,"/size":12,"/vaddr":6442610692,"@id":"`CDXGIOutput::ReleaseOwnershipImpl'::`1'::dtor$1"}
-{"/procedure_size":12,"/rva":350280,"/size":12,"/vaddr":6442801224,"@id":"`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$7"}
-{"/procedure_size":32,"/rva":159144,"/size":32,"/vaddr":6442610088,"@id":"`std::_List_alloc<0,std::_List_base_types<std::pair<SGuid const ,CPrivateData>,std::allocator<std::pair<SGuid const ,CPrivateData> > > >::_Buynode0'::`1'::catch$0"}
+{"/procedure_size":12,"/rva":379871,"/size":12,"/vaddr":6442830815,"@id":"`CDXGIFactory::TryCreateWatchdogThread'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":159844,"/size":12,"/vaddr":6442610788,"@id":"`CDXGIOutput::ReleaseOwnershipImpl'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":350424,"/size":12,"/vaddr":6442801368,"@id":"`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$7"}
+{"/procedure_size":32,"/rva":159240,"/size":32,"/vaddr":6442610184,"@id":"`std::_List_alloc<0,std::_List_base_types<std::pair<SGuid const ,CPrivateData>,std::allocator<std::pair<SGuid const ,CPrivateData> > > >::_Buynode0'::`1'::catch$0"}
 {"/rva":500608,"/size":0,"/vaddr":6442951552,"@id":"api-ms-win-core-apiquery-l1-1-0_NULL_THUNK_DATA"}
 {"/rva":501088,"/size":0,"/vaddr":6442952032,"@id":"api-ms-win-core-psapi-l1-1-0_NULL_THUNK_DATA"}

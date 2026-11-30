@@ -35,6 +35,9 @@ pub struct ATL_CComCritSecLock_class_ATL__CComCriticalSection { _opaque: [u8; 0]
 pub struct ATL_CComCriticalSection { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct ATL_CComMultiThreadModelNoCS { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct ATL_CComObjectRootBase { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -783,6 +786,9 @@ pub struct Microsoft_WRL_ComPtr_struct_Windows__UI__Core__ICoreWindow { _opaque:
 
 #[repr(C)]
 pub struct Microsoft_WRL_DelegateTraits__1 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct Microsoft_WRL_Details { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct Microsoft_WRL_Details_DelegateArgTraits_long____cdecl_Windows_Foundation_ITypedEventHandler_impl_struct_Windows_Foundation_Internal_AggregateType_class_Windows_UI_Composition_Core_CompositorController____struct_Windows_UI_Composition_Core_ICompositorController_____struct_IInspectable_______struct_ICompositorController_UI_Composition_Core_ICompositorController____struct_IInspectable_____DelegateInvokeHelper_struct_Microsoft__WRL__Implements_struct_Microsoft__WRL__RuntimeClassFlags_2___struct_Windows__Foundation__ITypedEventHandler_class_Windows__UI__Composition__Core__CompositorController____struct_IInspectable_____class_Microsoft__WRL__FtmBase___class__lambda_72679b7fa6259225fd816e3b814ae44b______1__struct_Windows__UI__Composition__Core__ICompositorController____struct_IInspectable { _opaque: [u8; 0] }
