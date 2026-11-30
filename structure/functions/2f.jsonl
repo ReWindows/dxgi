@@ -1,5 +1,5 @@
-{"@id":"<lambda_51374124ddefb15ca8944c73701f94e5>::<lambda_invoker_cdecl><void *>","symbol_ids":["<lambda_51374124ddefb15ca8944c73701f94e5>::<lambda_invoker_cdecl><void *>"]}
 {"@id":"??0exception@std@@QEAA@AEBV01@@Z","symbol_ids":["??0exception@std@@QEAA@AEBV01@@Z"]}
+{"@id":"??1?$_List_node_emplace_op2@V?$allocator@U?$_List_node@U?$pair@$$CB_KUapartment_variable_storage@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@std@@PEAX@std@@@std@@@std@@QEAA@XZ","symbol_ids":["??1?$_List_node_emplace_op2@V?$allocator@U?$_List_node@U?$pair@$$CB_KUapartment_variable_storage@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@std@@PEAX@std@@@std@@@std@@QEAA@XZ"]}
 {"@id":"?AddRef@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WIA@EAAKXZ","symbol_ids":["?AddRef@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WIA@EAAKXZ"]}
 {"@id":"?GetFrameStatisticsImpl@CDXGIOutput@@QEAAJPEAUDXGI_FRAME_STATISTICS@@@Z","symbol_ids":["?GetFrameStatisticsImpl@CDXGIOutput@@QEAAJPEAUDXGI_FRAME_STATISTICS@@@Z"]}
 {"@id":"?IsRef@@YA_NPEAUHINSTANCE__@@@Z","symbol_ids":["?IsRef@@YA_NPEAUHINSTANCE__@@@Z"]}

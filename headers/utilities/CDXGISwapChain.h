@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 264 member(s).
+// Reconstructed from dxgi.dll by Windissect. 265 member(s).
 class CDXGISwapChain {
 public:
     class CCreateFullscreenSentinel;
@@ -9,6 +9,7 @@ public:
     class CrossAdapterFence;
     class EffectsInfo;
     class HybridInfo;
+    class PlaneFlipAwaySignal;
     class ProxyFlipInfo;
 public:
     // Category: Method | Source: PDB Internal
@@ -425,6 +426,9 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?SetMaximumFrameLatency@CDXGISwapChain@@UEAAJI@Z
     virtual long SetMaximumFrameLatency(unsigned int);
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?SetPlaneFlipAwaySignals@CDXGISwapChain@@UEAAJIPEBU_DXGI_PRESENT_PLANE_FLIP_AWAY_SIGNAL@@@Z
+    virtual long SetPlaneFlipAwaySignals(unsigned int, _DXGI_PRESENT_PLANE_FLIP_AWAY_SIGNAL const *);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?SetPresentDuration@CDXGISwapChain@@UEAAJI@Z
     virtual long SetPresentDuration(unsigned int);

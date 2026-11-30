@@ -14,3 +14,4 @@
 {"@id":"AslpFileGetImageResourceDirectoryRoot","symbol_ids":["AslpFileGetImageResourceDirectoryRoot"]}
 {"@id":"SdbpGetRegistryMatchingAttributes","symbol_ids":["SdbpGetRegistryMatchingAttributes"]}
 {"@id":"__imp_load_SetRestrictedErrorInfo","symbol_ids":["__imp_load_SetRestrictedErrorInfo"]}
+{"@id":"`wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::clear_all_apartments_async$_InitCoro$2'::`1'::dtor$1","symbol_ids":["`wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::clear_all_apartments_async$_InitCoro$2'::`1'::dtor$1"]}

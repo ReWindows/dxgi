@@ -254,6 +254,9 @@ pub struct ATL_CComPtrBase_struct_IDXGIFactory1 { _opaque: [u8; 0] }
 pub struct ATL_CComPtrBase_struct_IDXGIFenceInternal { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct ATL_CComPtrBase_struct_IDXGIFenceInternal1 { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct ATL_CComPtrBase_struct_IDXGIIndirectSwapChain { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -687,6 +690,9 @@ pub struct CDXGISwapChain_EffectsInfo { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct CDXGISwapChain_HybridInfo { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct CDXGISwapChain_PlaneFlipAwaySignal { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct CDXGISwapChain_ProxyFlipInfo { _opaque: [u8; 0] }
@@ -1277,13 +1283,13 @@ pub struct lambda_4146d786afcd68c5de756375352707a8 { _opaque: [u8; 0] }
 pub struct lambda_5035b992506f4af81a770c5842624510 { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct lambda_5a9d584c5c1711b0b2473a68e2a5f072 { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct lambda_930bbcfd942319ce1be20bd9a1fa45c9 { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct lambda_aa194dc0bf891154933407eb98fb868a { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct lambda_b688eded2a2a0d69994bebff0664f48d { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct lambda_b70241e9b5ebaad244db3e52d52cab17 { _opaque: [u8; 0] }

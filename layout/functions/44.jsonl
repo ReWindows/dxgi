@@ -1,16 +1,17 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":293284,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(D3DDDI_MAPGPUVIRTUALADDRESS *)>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":292980,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_CREATEPAGINGQUEUE *)>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":502424,"/size":108,"@id":"??1CETWEvent_IDXGIOutput_GetGammaControl@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":459072,"/size":80,"@id":"?CopyVex3@CDetourDis@@IEAAPEAEPEBUCOPYENTRY@1@PEAE1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":298724,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(D3DDDI_MAPGPUVIRTUALADDRESS *)>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":298420,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_CREATEPAGINGQUEUE *)>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":579544,"/size":72,"@id":"??0apartment_variable_storage@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@QEAA@$$QEAU0123@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":502552,"/size":108,"@id":"??1CETWEvent_IDXGIOutput_GetGammaControl@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":459200,"/size":80,"@id":"?CopyVex3@CDetourDis@@IEAAPEAEPEBUCOPYENTRY@1@PEAE1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":35408,"/size":344,"@id":"?EnumOutputs@CDXGIAdapter@@UEAAJIPEAPEAUIDXGIOutput@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":297264,"/size":1716,"@id":"?FillOutThunks@CDXGIBaseAdapter@@QEBA?AUDXGI_THUNKS_WIN9@@W4DXGI_THUNKS_VERSION@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":629976,"/size":168,"@id":"?Init@VideoMemoryBudgetModuleData@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":427056,"/size":48,"@id":"?IsWinComp@CLazyModule@@QEAA_NPEAUIUnknown@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":631244,"/size":84,"@id":"?RegisterWindowMessageA@NotificationRegistry@@QEAAJPEAUHWND__@@IPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":596624,"/size":32,"@id":"?Release@?$CComObject@VCDXGIAdapter@@@ATL@@WENA@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":621500,"/size":316,"@id":"?end_update@?$shared_data@$0A@$0A@$0A@@details@tip2@@AEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":367836,"/size":180,"@id":"?isfinitematrix@@YA_NAEBUDXGI_MATRIX_3X2_F@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":466409,"/size":18,"@id":"__imp_load_IsOneCoreTransformMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":786288,"/size":12,"@id":"`CDXGISwapChain::GetFrameStatisticsCore'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":785240,"/size":12,"@id":"`CDXGISwapChain::ScenarioResizeTarget'::`1'::dtor$4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":798859,"/size":12,"@id":"`std::function<void __cdecl(void)>::function<void __cdecl(void)>'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":302704,"/size":1716,"@id":"?FillOutThunks@CDXGIBaseAdapter@@QEBA?AUDXGI_THUNKS_WIN9@@W4DXGI_THUNKS_VERSION@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":636376,"/size":168,"@id":"?Init@VideoMemoryBudgetModuleData@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":427184,"/size":48,"@id":"?IsWinComp@CLazyModule@@QEAA_NPEAUIUnknown@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":637644,"/size":84,"@id":"?RegisterWindowMessageA@NotificationRegistry@@QEAAJPEAUHWND__@@IPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":598032,"/size":32,"@id":"?Release@?$CComObject@VCDXGIAdapter@@@ATL@@WENA@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":626972,"/size":316,"@id":"?end_update@?$shared_data@$0A@$0A@$0A@@details@tip2@@AEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":369308,"/size":180,"@id":"?isfinitematrix@@YA_NAEBUDXGI_MATRIX_3X2_F@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":466537,"/size":18,"@id":"__imp_load_IsOneCoreTransformMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":792912,"/size":12,"@id":"`CDXGISwapChain::GetFrameStatisticsCore'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":792088,"/size":12,"@id":"`CDXGISwapChain::ScenarioResizeTarget'::`1'::dtor$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":805883,"/size":12,"@id":"`std::function<void __cdecl(void)>::function<void __cdecl(void)>'::`1'::dtor$0"}

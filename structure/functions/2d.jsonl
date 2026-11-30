@@ -1,5 +1,4 @@
 {"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_SIGNALSYNCHRONIZATIONOBJECTFROMGPU2 const *)>","symbol_ids":["<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_SIGNALSYNCHRONIZATIONOBJECTFROMGPU2 const *)>"]}
-{"@id":"??$make@UApartmentObserver@?1??ensure_current_apartment_variables@?$apartment_variable_base@$0A@Uapartment_variable_platform@wil@@@details@wil@@QEAAPEAUapartment_variable_storage@345@XZ@$$V@winrt@@YA?A_PXZ","symbol_ids":["??$make@UApartmentObserver@?1??ensure_current_apartment_variables@?$apartment_variable_base@$0A@Uapartment_variable_platform@wil@@@details@wil@@QEAAPEAUapartment_variable_storage@345@XZ@$$V@winrt@@YA?A_PXZ"]}
 {"@id":"??$make_unique_hlocal_nothrow@$$BY0A@G@wil@@YA?AV?$unique_ptr@$$BY0A@GU?$function_deleter@P6APEAXPEAX@Z$1?LocalFree@@YAPEAX0@Z@wil@@@wistd@@_K@Z","symbol_ids":["??$make_unique_hlocal_nothrow@$$BY0A@G@wil@@YA?AV?$unique_ptr@$$BY0A@GU?$function_deleter@P6APEAXPEAX@Z$1?LocalFree@@YAPEAX0@Z@wil@@@wistd@@_K@Z"]}
 {"@id":"??1SemaphoreValue@details_abi@wil@@QEAA@XZ","symbol_ids":["??1SemaphoreValue@details_abi@wil@@QEAA@XZ"]}
 {"@id":"?CreateEffect@SREffect@@YAJIPEAPEAUISwapChainEffect@@@Z","symbol_ids":["?CreateEffect@SREffect@@YAJIPEAPEAUISwapChainEffect@@@Z"]}
@@ -17,3 +16,4 @@
 {"@id":"`dynamic initializer for 'CPaperWhiteBrightnessListener::s_Singleton''","symbol_ids":["`dynamic initializer for 'CPaperWhiteBrightnessListener::s_Singleton''"]}
 {"@id":"`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$2","symbol_ids":["`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$2"]}
 {"@id":"std::_Func_impl_no_alloc<<lambda_118ec12306b1fd365d32913d80dcee15>,void>::_Target_type","symbol_ids":["std::_Func_impl_no_alloc<<lambda_118ec12306b1fd365d32913d80dcee15>,void>::_Target_type"]}
+{"@id":"wil::details::lambda_call<<lambda_b460c24b2bb26aefceb3ff2377f03601> >::~lambda_call<<lambda_b460c24b2bb26aefceb3ff2377f03601> >","symbol_ids":["wil::details::lambda_call<<lambda_b460c24b2bb26aefceb3ff2377f03601> >::~lambda_call<<lambda_b460c24b2bb26aefceb3ff2377f03601> >"]}

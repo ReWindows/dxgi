@@ -23,4 +23,3 @@
 {"@id":"`CDXGIOutput::FindClosestMatchingMode'::`1'::catch$1","symbol_ids":["`CDXGIOutput::FindClosestMatchingMode'::`1'::catch$1"]}
 {"@id":"`CDXGISwapChain::GetSourceRect'::`2'::SAPIETWHelper::~SAPIETWHelper","symbol_ids":["`CDXGISwapChain::GetSourceRect'::`2'::SAPIETWHelper::~SAPIETWHelper"]}
 {"@id":"`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::dtor$3","symbol_ids":["`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::dtor$3"]}
-{"@id":"`wil::details::apartment_variable_base<0,wil::apartment_variable_platform>::clear_all_apartments_async$_ResumeCoro$1'::`1'::dtor$2","symbol_ids":["`wil::details::apartment_variable_base<0,wil::apartment_variable_platform>::clear_all_apartments_async$_ResumeCoro$1'::`1'::dtor$2"]}

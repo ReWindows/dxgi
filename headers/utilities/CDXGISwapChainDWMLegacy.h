@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 33 member(s).
+// Reconstructed from dxgi.dll by Windissect. 34 member(s).
 class CDXGISwapChainDWMLegacy {
 public:
     // Category: Method | Source: PDB Internal
@@ -91,6 +91,9 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?SetLatencyHint@CDXGISwapChainDWMLegacy@@UEAAJW4DXGI_LATENCY_HINT@@@Z
     virtual long SetLatencyHint(int);
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?SetPlaneFlipAwaySignals@CDXGISwapChainDWMLegacy@@UEAAJIPEBU_DXGI_PRESENT_PLANE_FLIP_AWAY_SIGNAL@@@Z
+    virtual long SetPlaneFlipAwaySignals(unsigned int, _DXGI_PRESENT_PLANE_FLIP_AWAY_SIGNAL const *);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?SetPrivateData@CDXGISwapChainDWMLegacy@@UEAAJAEBU_GUID@@IPEBX@Z
     virtual long SetPrivateData(_GUID const &, unsigned int, void const *);

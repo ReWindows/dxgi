@@ -18,4 +18,3 @@
 {"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$5","symbol_ids":["`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$5"]}
 {"@id":"`CDXGISwapChain::CreateFullscreenObjects'::`1'::dtor$1","symbol_ids":["`CDXGISwapChain::CreateFullscreenObjects'::`1'::dtor$1"]}
 {"@id":"``dynamic initializer for 'g_DetourCacheInfo'''::`1'::dtor$0","symbol_ids":["``dynamic initializer for 'g_DetourCacheInfo'''::`1'::dtor$0"]}
-{"@id":"`wil::details::apartment_variable_base<0,wil::apartment_variable_platform>::ensure_current_apartment_variables'::`1'::dtor$3","symbol_ids":["`wil::details::apartment_variable_base<0,wil::apartment_variable_platform>::ensure_current_apartment_variables'::`1'::dtor$3"]}

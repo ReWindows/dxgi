@@ -12,3 +12,4 @@
 {"@id":"`CDXGIAdapter::EnumOutputsImpl'::`1'::catch$6","symbol_ids":["`CDXGIAdapter::EnumOutputsImpl'::`1'::catch$6"]}
 {"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$17","symbol_ids":["`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$17"]}
 {"@id":"`CLazyModule::CLazyModule'::`1'::dtor$3","symbol_ids":["`CLazyModule::CLazyModule'::`1'::dtor$3"]}
+{"@id":"`winrt::impl::promise_base<std::experimental::coroutine_traits<winrt::Windows::Foundation::IAsyncAction,wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *>::promise_type,winrt::Windows::Foundation::IAsyncAction,void>::unhandled_exception'::`1'::catch$3","symbol_ids":["`winrt::impl::promise_base<std::experimental::coroutine_traits<winrt::Windows::Foundation::IAsyncAction,wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *>::promise_type,winrt::Windows::Foundation::IAsyncAction,void>::unhandled_exception'::`1'::catch$3"]}

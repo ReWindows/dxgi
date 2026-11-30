@@ -17,6 +17,7 @@
 {"@id":"SdbpGetMappedStringFromTable","symbol_ids":["SdbpGetMappedStringFromTable"]}
 {"@id":"SdbpValidateAndApplyCompatFlags","symbol_ids":["SdbpValidateAndApplyCompatFlags"]}
 {"@id":"TestClose","symbol_ids":["TestClose"]}
+{"@id":"`<lambda_2c737f46e25d363a9a2fba0c102ed635>::operator()'::`1'::catch$27","symbol_ids":["`<lambda_2c737f46e25d363a9a2fba0c102ed635>::operator()'::`1'::catch$27"]}
 {"@id":"`CDXGIFactory::SampleAdaptersWorker'::`1'::dtor$1","symbol_ids":["`CDXGIFactory::SampleAdaptersWorker'::`1'::dtor$1"]}
 {"@id":"`CDXGIOutputDuplication::CDXGIOutputDuplication'::`1'::dtor$0","symbol_ids":["`CDXGIOutputDuplication::CDXGIOutputDuplication'::`1'::dtor$0"]}
 {"@id":"`CDXGIOutputDuplication::CDXGIOutputDuplication'::`1'::dtor$3","symbol_ids":["`CDXGIOutputDuplication::CDXGIOutputDuplication'::`1'::dtor$3"]}

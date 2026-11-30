@@ -3,7 +3,7 @@
 {"@id":"??$_Destroy_range@V?$allocator@V?$unique_ptr@XUvirtualalloc_deleter@wil@@@wistd@@@std@@@std@@YAXPEAV?$unique_ptr@XUvirtualalloc_deleter@wil@@@wistd@@QEAV12@AEAV?$allocator@V?$unique_ptr@XUvirtualalloc_deleter@wil@@@wistd@@@0@@Z","symbol_ids":["??$_Destroy_range@V?$allocator@V?$unique_ptr@XUvirtualalloc_deleter@wil@@@wistd@@@std@@@std@@YAXPEAV?$unique_ptr@XUvirtualalloc_deleter@wil@@@wistd@@QEAV12@AEAV?$allocator@V?$unique_ptr@XUvirtualalloc_deleter@wil@@@wistd@@@0@@Z"]}
 {"@id":"??$_Reallocate_for@V<lambda_66f57f934f28d61049862f64df852ff0>@@PEBD@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEAAAEAV01@_KV<lambda_66f57f934f28d61049862f64df852ff0>@@PEBD@Z","symbol_ids":["??$_Reallocate_for@V<lambda_66f57f934f28d61049862f64df852ff0>@@PEBD@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEAAAEAV01@_KV<lambda_66f57f934f28d61049862f64df852ff0>@@PEBD@Z"]}
 {"@id":"??0CShaderResourceBuilder@SREffectRenderPassDx12@@QEAA@XZ","symbol_ids":["??0CShaderResourceBuilder@SREffectRenderPassDx12@@QEAA@XZ"]}
-{"@id":"??1?$CComPtr@UIDSRSuperResUpscaler@@@ATL@@QEAA@XZ","symbol_ids":["??1?$CComPtr@UIDSRSuperResUpscaler@@@ATL@@QEAA@XZ"]}
+{"@id":"??1?$CComPtr@UIDSRSuperResUpscaler@@@ATL@@QEAA@XZ","symbol_ids":["??1?$CComPtr@UIDSRSuperResUpscaler@@@ATL@@QEAA@XZ","??1PlaneFlipAwaySignal@CDXGISwapChain@@QEAA@XZ"]}
 {"@id":"??1FeatureStateData@details_abi@wil@@QEAA@XZ","symbol_ids":["??1FeatureStateData@details_abi@wil@@QEAA@XZ"]}
 {"@id":"??R?$unique_usecntptr_deleter@UIDXGIFenceInternal@@@@QEBAXPEAUIDXGIFenceInternal@@@Z","symbol_ids":["??R?$unique_usecntptr_deleter@UIDXGIFenceInternal@@@@QEBAXPEAUIDXGIFenceInternal@@@Z","??R?$unique_usecntptr_deleter@UIDXGIResource@@@@QEBAXPEAUIDXGIResource@@@Z"]}
 {"@id":"?AtlComPtrAssign@ATL@@YAPEAUIUnknown@@PEAPEAU2@PEAU2@@Z","symbol_ids":["?AtlComPtrAssign@ATL@@YAPEAUIUnknown@@PEAPEAU2@PEAU2@@Z"]}
@@ -19,3 +19,4 @@
 {"@id":"__imp_load_MonitorFromRect","symbol_ids":["__imp_load_MonitorFromRect"]}
 {"@id":"_get_startup_argv_mode","symbol_ids":["_get_startup_argv_mode"]}
 {"@id":"`CopySrcToStagingSurface'::`1'::dtor$1","symbol_ids":["`CopySrcToStagingSurface'::`1'::dtor$1"]}
+{"@id":"`wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::get_or_create<winrt::Windows::Devices::Display::Internal::DisplayMuxAppPreference>'::`1'::dtor$3","symbol_ids":["`wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::get_or_create<winrt::Windows::Devices::Display::Internal::DisplayMuxAppPreference>'::`1'::dtor$3"]}

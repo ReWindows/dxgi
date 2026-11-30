@@ -15,4 +15,5 @@
 {"@id":"`CDXGISwapChain::SetFullscreenState'::`1'::catch$44","symbol_ids":["`CDXGISwapChain::SetFullscreenState'::`1'::catch$44"]}
 {"@id":"`CHDRConverterDx12::Initialize'::`1'::dtor$3","symbol_ids":["`CHDRConverterDx12::Initialize'::`1'::dtor$3"]}
 {"@id":"`CopySrcToStagingSurface'::`1'::dtor$3","symbol_ids":["`CopySrcToStagingSurface'::`1'::dtor$3"]}
+{"@id":"`wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::clear_all_apartments_async$_ResumeCoro$1'::`1'::dtor$2","symbol_ids":["`wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::clear_all_apartments_async$_ResumeCoro$1'::`1'::dtor$2"]}
 {"@id":"memmove_s","symbol_ids":["memmove_s"]}

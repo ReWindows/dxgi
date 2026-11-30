@@ -18,4 +18,3 @@
 {"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$4","symbol_ids":["`CDXGIFactory::CDXGIFactory'::`1'::dtor$4"]}
 {"@id":"`CDXGISwapChain::PresentImplCore'::`1'::dtor$5","symbol_ids":["`CDXGISwapChain::PresentImplCore'::`1'::dtor$5"]}
 {"@id":"`CHDRConverter::Initialize'::`1'::dtor$0","symbol_ids":["`CHDRConverter::Initialize'::`1'::dtor$0"]}
-{"@id":"`winrt::impl::promise_base<std::experimental::coroutine_traits<winrt::Windows::Foundation::IAsyncAction,wil::details::apartment_variable_base<0,wil::apartment_variable_platform> *>::promise_type,winrt::Windows::Foundation::IAsyncAction,void>::ErrorCode'::`1'::dtor$0","symbol_ids":["`winrt::impl::promise_base<std::experimental::coroutine_traits<winrt::Windows::Foundation::IAsyncAction,wil::details::apartment_variable_base<0,wil::apartment_variable_platform> *>::promise_type,winrt::Windows::Foundation::IAsyncAction,void>::ErrorCode'::`1'::dtor$0"]}

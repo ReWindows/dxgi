@@ -17,4 +17,5 @@
 {"@id":"__imp_load_CreateCompatibleDC","symbol_ids":["__imp_load_CreateCompatibleDC"]}
 {"@id":"`CDXGIOutput::WaitForLinkConfigDone'::`1'::dtor$0","symbol_ids":["`CDXGIOutput::WaitForLinkConfigDone'::`1'::dtor$0"]}
 {"@id":"`CDXGIOutputDuplication::AcquireNextFrame'::`1'::catch$28","symbol_ids":["`CDXGIOutputDuplication::AcquireNextFrame'::`1'::catch$28"]}
+{"@id":"`dynamic atexit destructor for 'wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::s_apartmentStorage''","symbol_ids":["`dynamic atexit destructor for 'wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::s_apartmentStorage''"]}
 {"@id":"`winrt::impl::factory_cache_entry<winrt::Windows::Devices::Display::Internal::DisplayMuxAppPreference,winrt::Windows::Devices::Display::Internal::IDisplayMuxAppPreferenceFactory>::call<<lambda_930bbcfd942319ce1be20bd9a1fa45c9> &>'::`1'::dtor$3","symbol_ids":["`winrt::impl::factory_cache_entry<winrt::Windows::Devices::Display::Internal::DisplayMuxAppPreference,winrt::Windows::Devices::Display::Internal::IDisplayMuxAppPreferenceFactory>::call<<lambda_930bbcfd942319ce1be20bd9a1fa45c9> &>'::`1'::dtor$3"]}

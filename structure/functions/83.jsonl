@@ -10,6 +10,7 @@
 {"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_UxSettingTest@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_UxSettingTest@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
 {"@id":"?SetPresentDuration@CDXGISwapChain@@UEAAJI@Z","symbol_ids":["?SetPresentDuration@CDXGISwapChain@@UEAAJI@Z"]}
 {"@id":"?SupportsDeferredWait@EffectsInfo@CDXGISwapChain@@QEAA_NXZ","symbol_ids":["?SupportsDeferredWait@EffectsInfo@CDXGISwapChain@@QEAA_NXZ"]}
+{"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_DisplayBugBundle_2501@@@details@wil@@QEAA_NW4ReportingKind@3@@Z","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_DisplayBugBundle_2501@@@details@wil@@QEAA_NW4ReportingKind@3@@Z"]}
 {"@id":"InitOnceGetStringTableOffset","symbol_ids":["InitOnceGetStringTableOffset"]}
 {"@id":"`CDXGIBaseAdapter::CDXGIBaseAdapter'::`1'::dtor$4","symbol_ids":["`CDXGIBaseAdapter::CDXGIBaseAdapter'::`1'::dtor$4"]}
 {"@id":"`CDXGISwapChainDWMClass<CDXGISwapChainDWMLegacy>::_Cache'::`1'::fin$0","symbol_ids":["`CDXGISwapChainDWMClass<CDXGISwapChainDWMLegacy>::_Cache'::`1'::fin$0"]}

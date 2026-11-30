@@ -7,7 +7,6 @@
 {"@id":"?GetFrameStatistics@CDXGISwapChainDWMLegacy@@UEAAJPEAUDXGI_FRAME_STATISTICS@@@Z","symbol_ids":["?GetFrameStatistics@CDXGISwapChainDWMLegacy@@UEAAJPEAUDXGI_FRAME_STATISTICS@@@Z"]}
 {"@id":"?RetrieveKMTHandle@@YAIPEAUIUnknown@@@Z","symbol_ids":["?RetrieveKMTHandle@@YAIPEAUIUnknown@@@Z"]}
 {"@id":"?SetEffectsPassthrough@CDXGISwapChain@@AEAAX_N@Z","symbol_ids":["?SetEffectsPassthrough@CDXGISwapChain@@AEAAX_N@Z"]}
-{"@id":"?get_Completed@?$produce@Upromise_type@?$coroutine_traits@UIAsyncAction@Foundation@Windows@winrt@@PEAU?$apartment_variable_base@$0A@Uapartment_variable_platform@wil@@@details@wil@@@experimental@std@@UIAsyncAction@Foundation@Windows@winrt@@@impl@winrt@@UEAAHPEAPEAX@Z","symbol_ids":["?get_Completed@?$produce@Upromise_type@?$coroutine_traits@UIAsyncAction@Foundation@Windows@winrt@@PEAU?$apartment_variable_base@$0A@Uapartment_variable_platform@wil@@@details@wil@@@experimental@std@@UIAsyncAction@Foundation@Windows@winrt@@@impl@winrt@@UEAAHPEAPEAX@Z"]}
 {"@id":"AslFileMappingEnsure","symbol_ids":["AslFileMappingEnsure"]}
 {"@id":"AslpAllocMatchNode","symbol_ids":["AslpAllocMatchNode"]}
 {"@id":"AslpFileVerQueryBlock","symbol_ids":["AslpFileVerQueryBlock"]}

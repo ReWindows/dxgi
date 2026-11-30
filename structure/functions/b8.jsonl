@@ -18,6 +18,6 @@
 {"@id":"?evaluate_flags@details@tip2@@YA_NAEBVtest_state@2@PEBUtest_requirement@2@11@Z","symbol_ids":["?evaluate_flags@details@tip2@@YA_NAEBVtest_state@2@PEBUtest_requirement@2@11@Z"]}
 {"@id":"AslFileMappingGetViewBase","symbol_ids":["AslFileMappingGetViewBase"]}
 {"@id":"GetProcessHeap","symbol_ids":["GetProcessHeap","WINRT_IMPL_GetProcessHeap"]}
-{"@id":"`<lambda_71f8be10b1b0bfd2fa206cffc032fc1c>::operator()'::`1'::dtor$2","symbol_ids":["`<lambda_71f8be10b1b0bfd2fa206cffc032fc1c>::operator()'::`1'::dtor$2"]}
 {"@id":"`CDXGIFactory::CreateIndirectSwapChainImpl'::`1'::catch$9","symbol_ids":["`CDXGIFactory::CreateIndirectSwapChainImpl'::`1'::catch$9"]}
 {"@id":"`CDXGIFactory::CreateSwapChainImpl'::`1'::catch$20","symbol_ids":["`CDXGIFactory::CreateSwapChainImpl'::`1'::catch$20"]}
+{"@id":"`winrt::impl::invoke<winrt::Windows::Foundation::AsyncActionCompletedHandler,winrt::impl::promise_base<std::experimental::coroutine_traits<winrt::Windows::Foundation::IAsyncAction,wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *>::promise_type,winrt::Windows::Foundation::IAsyncAction,void>,enum winrt::Windows::Foundation::AsyncStatus>'::`1'::dtor$0","symbol_ids":["`winrt::impl::invoke<winrt::Windows::Foundation::AsyncActionCompletedHandler,winrt::impl::promise_base<std::experimental::coroutine_traits<winrt::Windows::Foundation::IAsyncAction,wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *>::promise_type,winrt::Windows::Foundation::IAsyncAction,void>,enum winrt::Windows::Foundation::AsyncStatus>'::`1'::dtor$0"]}

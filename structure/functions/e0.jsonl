@@ -9,4 +9,5 @@
 {"@id":"?wil_details_GetNtDllModuleHandle@@YAPEAUHINSTANCE__@@XZ","symbol_ids":["?wil_details_GetNtDllModuleHandle@@YAPEAUHINSTANCE__@@XZ"]}
 {"@id":"`CD3D12Device::CreateFence'::`1'::catch$7","symbol_ids":["`CD3D12Device::CreateFence'::`1'::catch$7"]}
 {"@id":"`CDXGIFactory::DumpObject'::`1'::dtor$2","symbol_ids":["`CDXGIFactory::DumpObject'::`1'::dtor$2"]}
+{"@id":"`winrt::impl::promise_base<std::experimental::coroutine_traits<winrt::Windows::Foundation::IAsyncAction,wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *>::promise_type,winrt::Windows::Foundation::IAsyncAction,void>::unhandled_exception'::`1'::catch$4","symbol_ids":["`winrt::impl::promise_base<std::experimental::coroutine_traits<winrt::Windows::Foundation::IAsyncAction,wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *>::promise_type,winrt::Windows::Foundation::IAsyncAction,void>::unhandled_exception'::`1'::catch$4"]}
 {"@id":"atexit","symbol_ids":["atexit"]}

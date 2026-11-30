@@ -5,6 +5,7 @@
 {"@id":"??0?$CComObject@VCDXGIFactory@@@ATL@@QEAA@PEAX@Z","symbol_ids":["??0?$CComObject@VCDXGIFactory@@@ATL@@QEAA@PEAX@Z"]}
 {"@id":"??1?$pair@$$CBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@V?$vector@KV?$allocator@K@std@@@2@@std@@QEAA@XZ","symbol_ids":["??1?$pair@$$CBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@V?$vector@KV?$allocator@K@std@@@2@@std@@QEAA@XZ"]}
 {"@id":"??1CETWEvent_IDXGIFactory_GetWindowAssociation@@QEAA@XZ","symbol_ids":["??1CETWEvent_IDXGIFactory_GetWindowAssociation@@QEAA@XZ"]}
+{"@id":"??1apartment_variable_storage@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@QEAA@XZ","symbol_ids":["??1apartment_variable_storage@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@QEAA@XZ"]}
 {"@id":"?CheckDirectFlipSupport@CD3D12Device@@UEAAJIPEAUIDXGIResource@@0PEAH@Z","symbol_ids":["?CheckDirectFlipSupport@CD3D12Device@@UEAAJIPEAUIDXGIResource@@0PEAH@Z"]}
 {"@id":"?DriverSupportsKernelOverlayCaps@CDXGIOutput@@QEAA_NXZ","symbol_ids":["?DriverSupportsKernelOverlayCaps@CDXGIOutput@@QEAA_NXZ"]}
 {"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_10_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_10_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
@@ -15,4 +16,3 @@
 {"@id":"?__private_GetVariant@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_WindowedSwapEffectUpgrade@@@details@wil@@QEAA?AW4Variant_DXGI_WindowedSwapEffectUpgrade@@W4VariantReportingKind@3@_N@Z","symbol_ids":["?__private_GetVariant@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_WindowedSwapEffectUpgrade@@@details@wil@@QEAA?AW4Variant_DXGI_WindowedSwapEffectUpgrade@@W4VariantReportingKind@3@_N@Z"]}
 {"@id":"LoadLibraryW","symbol_ids":["LoadLibraryW","WINRT_IMPL_LoadLibraryW"]}
 {"@id":"`CLazyModule::DCompositionInfo::DCompositionInfo'::`1'::dtor$2","symbol_ids":["`CLazyModule::DCompositionInfo::DCompositionInfo'::`1'::dtor$2"]}
-{"@id":"`wil::details::apartment_variable_base<0,wil::apartment_variable_platform>::apartment_variable_storage::apartment_variable_storage'::`1'::dtor$1","symbol_ids":["`wil::details::apartment_variable_base<0,wil::apartment_variable_platform>::apartment_variable_storage::apartment_variable_storage'::`1'::dtor$1"]}
