@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":154048,"/size":64,"@id":"?AddRef@?$CComCachedTearOffObject@VCDXGISwapChainDWMLegacy@@@ATL@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":311816,"/size":124,"@id":"?_Buy@?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@IEAA_N_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":294304,"/size":36,"@id":"?__clone@?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEBAXPEAV?$__base@$$A6A_NPEAX_K01I@Z@23@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":552364,"/size":220,"@id":"AslRegWildcardFindFirst"}
-{"/cfg_edges":[],"/instructions":[],"/rva":561364,"/size":564,"@id":"AslpFileGetChecksumAttributes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":499170,"/size":27,"@id":"`CD3D12Device::GetCaps'::`1'::catch$5"}
-{"/cfg_edges":[],"/instructions":[],"/rva":204248,"/size":32,"@id":"`std::_Tree_buy<std::pair<_LUID const ,bool>,std::allocator<std::pair<_LUID const ,bool> > >::_Buynode<std::pair<_LUID,bool> >'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":465556,"/size":32,"@id":"`std::_Tree_buy<std::pair<std::pair<_LUID,unsigned __int64> const ,IDXGILightweightDevice *>,std::allocator<std::pair<std::pair<_LUID,unsigned __int64> const ,IDXGILightweightDevice *> > >::_Buynode<std::pair<std::pair<_LUID,unsigned __int64>,IDXGILightweightDevice *> >'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":311864,"/size":124,"@id":"?_Buy@?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@IEAA_N_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":294352,"/size":36,"@id":"?__clone@?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEBAXPEAV?$__base@$$A6A_NPEAX_K01I@Z@23@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":552412,"/size":220,"@id":"AslRegWildcardFindFirst"}
+{"/cfg_edges":[],"/instructions":[],"/rva":561412,"/size":564,"@id":"AslpFileGetChecksumAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":499218,"/size":27,"@id":"`CD3D12Device::GetCaps'::`1'::catch$5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204296,"/size":32,"@id":"`std::_Tree_buy<std::pair<_LUID const ,bool>,std::allocator<std::pair<_LUID const ,bool> > >::_Buynode<std::pair<_LUID,bool> >'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":465604,"/size":32,"@id":"`std::_Tree_buy<std::pair<std::pair<_LUID,unsigned __int64> const ,IDXGILightweightDevice *>,std::allocator<std::pair<std::pair<_LUID,unsigned __int64> const ,IDXGILightweightDevice *> > >::_Buynode<std::pair<std::pair<_LUID,unsigned __int64>,IDXGILightweightDevice *> >'::`1'::catch$0"}

@@ -1,14 +1,14 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":314208,"/size":32,"@id":"??$CopyDMF@$03@@YAXAEAVCDXGIModeDesc@@AEBV0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":314256,"/size":32,"@id":"??$CopyDMF@$03@@YAXAEAVCDXGIModeDesc@@AEBV0@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":30228,"/size":60,"@id":"??0?$CComCritSecLock@VCComCriticalSection@ATL@@@ATL@@QEAA@AEAVCComCriticalSection@1@_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":388460,"/size":12,"@id":"??1?$CDXGIResourceImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter4@@@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":388508,"/size":12,"@id":"??1?$CDXGIResourceImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter4@@@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":21732,"/size":76,"@id":"??4?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAHAAFH@@@V?$Valid@$0IAAHAAAF@@@V?$Valid@$0IIHKAAAE@@@V?$Valid@$0IIHKAACC@@@V?$Valid@$0IIHKAACI@@@V?$Valid@$0IIHKAADC@@@VNoOp@@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@@@VDXGIContractHrBase@@@@QEAA?AV0@J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":415152,"/size":144,"@id":"?AcquireBufferDecode@CDXGISwapChain@@QEAAJI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":357920,"/size":281,"@id":"?ModifyGammaControl@CDXGIOutput@@UEAAJPEBUDXGI_RGB@@0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":463472,"/size":176,"@id":"?RegisterStereoStatusWindow@CDXGIFactory@@UEAAJPEAUHWND__@@IPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":568235,"/size":40,"@id":"AslpFileHasActiveMarkWrapper$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":572392,"/size":230,"@id":"AslpFileLargeGetChecksum"}
+{"/cfg_edges":[],"/instructions":[],"/rva":415200,"/size":144,"@id":"?AcquireBufferDecode@CDXGISwapChain@@QEAAJI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":357968,"/size":281,"@id":"?ModifyGammaControl@CDXGIOutput@@UEAAJPEBUDXGI_RGB@@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":463520,"/size":176,"@id":"?RegisterStereoStatusWindow@CDXGIFactory@@UEAAJPEAUHWND__@@IPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":568283,"/size":40,"@id":"AslpFileHasActiveMarkWrapper$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":572440,"/size":230,"@id":"AslpFileLargeGetChecksum"}
 {"/cfg_edges":[],"/instructions":[],"/rva":156272,"/size":376,"@id":"__report_gsfailure"}
 {"/cfg_edges":[],"/instructions":[],"/rva":158026,"/size":12,"@id":"_lock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":198856,"/size":77,"@id":"`CDXGIFactory::MakeWindowAssociation'::`1'::catch$9"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198904,"/size":77,"@id":"`CDXGIFactory::MakeWindowAssociation'::`1'::catch$9"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4240,"/size":44,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeResultHeader''"}
-{"/cfg_edges":[],"/instructions":[],"/rva":513220,"/size":15,"@id":"wil::details::lambda_call<<lambda_fc993dcf03fe33592c482812689c978f> >::lambda_call<<lambda_fc993dcf03fe33592c482812689c978f> >"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513268,"/size":15,"@id":"wil::details::lambda_call<<lambda_fc993dcf03fe33592c482812689c978f> >::lambda_call<<lambda_fc993dcf03fe33592c482812689c978f> >"}

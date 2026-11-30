@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":314160,"/size":16,"@id":"??$CopyDMF@$01@@YAXAEAVCDXGIModeDesc@@AEBV0@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":283900,"/size":12,"@id":"??$verify_hresult@J@wil@@YAJJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":314208,"/size":16,"@id":"??$CopyDMF@$01@@YAXAEAVCDXGIModeDesc@@AEBV0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":283948,"/size":12,"@id":"??$verify_hresult@J@wil@@YAJJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":104960,"/size":1824,"@id":"?BindToDwm@CDXGISwapChain@@IEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":72304,"/size":341,"@id":"?LoadUMD@CDXGIBaseAdapter@@UEAAJW4_KMTUMDVERSION@@PEAPEAUHINSTANCE__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":437184,"/size":384,"@id":"?Present1@?QIDXGISwapChain4@@CDXGISwapChain@@UEAAJIIPEBUDXGI_PRESENT_PARAMETERS@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":304816,"/size":148,"@id":"?UnMapDesktopSurface@CDXGIOutputDuplication@@UEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":556476,"/size":152,"@id":"AslFileMappingDelete"}
-{"/cfg_edges":[],"/instructions":[],"/rva":556836,"/size":208,"@id":"AslFileMappingEnsureMappedAs"}
-{"/cfg_edges":[],"/instructions":[],"/rva":620156,"/size":204,"@id":"SdbFindFirstStringIndexedTag"}
-{"/cfg_edges":[],"/instructions":[],"/rva":205680,"/size":32,"@id":"_IsNonwritableInCurrentImage$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":387110,"/size":12,"@id":"`std::_Unguarded_partition<SAdapterDesc *>'::`1'::dtor$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":437232,"/size":384,"@id":"?Present1@?QIDXGISwapChain4@@CDXGISwapChain@@UEAAJIIPEBUDXGI_PRESENT_PARAMETERS@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":304864,"/size":148,"@id":"?UnMapDesktopSurface@CDXGIOutputDuplication@@UEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":556524,"/size":152,"@id":"AslFileMappingDelete"}
+{"/cfg_edges":[],"/instructions":[],"/rva":556884,"/size":208,"@id":"AslFileMappingEnsureMappedAs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":620204,"/size":204,"@id":"SdbFindFirstStringIndexedTag"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205728,"/size":32,"@id":"_IsNonwritableInCurrentImage$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":387158,"/size":12,"@id":"`std::_Unguarded_partition<SAdapterDesc *>'::`1'::dtor$4"}

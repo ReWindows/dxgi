@@ -1,13 +1,13 @@
-{"/rva":490752,"/size":56,"/vaddr":6442941696,"@id":"??1?$CDelegatingUseCountedObject@VCD3D12Resource@@@@UEAA@XZ"}
-{"/rva":462352,"/size":80,"/vaddr":6442913296,"@id":"??1?$map@U_LUID@@HU?$less@U_LUID@@@std@@V?$allocator@U?$pair@$$CBU_LUID@@H@std@@@3@@std@@QEAA@XZ"}
+{"/rva":490800,"/size":56,"/vaddr":6442941744,"@id":"??1?$CDelegatingUseCountedObject@VCD3D12Resource@@@@UEAA@XZ"}
+{"/rva":462400,"/size":80,"/vaddr":6442913344,"@id":"??1?$map@U_LUID@@HU?$less@U_LUID@@@std@@V?$allocator@U?$pair@$$CBU_LUID@@H@std@@@3@@std@@QEAA@XZ"}
 {"/rva":667200,"/size":0,"/vaddr":6443118144,"@id":"??_C@_0BM@NMGMHFLK@MaximizedWindowedFullscreen@"}
-{"/rva":747760,"/size":0,"/vaddr":6443198704,"@id":"??_C@_0CB@BBOOADBN@Failed?5to?5read?5database?5id?50x?$CFl@"}
+{"/rva":748448,"/size":0,"/vaddr":6443199392,"@id":"??_C@_0CB@BBOOADBN@Failed?5to?5read?5database?5id?50x?$CFl@"}
 {"/rva":674672,"/size":0,"/vaddr":6443125616,"@id":"??_C@_0P@FNPOCJBE@protocol?5error@"}
-{"/rva":732464,"/size":0,"/vaddr":6443183408,"@id":"??_C@_1CE@EAPHGJBI@?$AAP?$AAr?$AAo?$AAg?$AAr?$AAa?$AAm?$AAF?$AAi?$AAl?$AAe?$AAs?$AA?$CI?$AAx?$AA8@"}
+{"/rva":733216,"/size":0,"/vaddr":6443184160,"@id":"??_C@_1CE@EAPHGJBI@?$AAP?$AAr?$AAo?$AAg?$AAr?$AAa?$AAm?$AAF?$AAi?$AAl?$AAe?$AAs?$AA?$CI?$AAx?$AA8@"}
 {"/rva":154112,"/size":36,"/vaddr":6442605056,"@id":"?GetHardwareProtection@CDXGISwapChain@@UEAAJPEAH@Z"}
 {"/procedure_size":153,"/rva":127888,"/size":153,"/vaddr":6442578832,"@id":"CDXGIFactory::EnumAdapters"}
 {"/procedure_size":200,"/rva":14992,"/size":200,"/vaddr":6442465936,"@id":"CDXGIOutput::CheckOverlaySupport"}
-{"/rva":648896,"/size":0,"/vaddr":6443099840,"@id":"Feature_Servicing_Dcr_23_01_NonSec__private_requiresFeatures"}
+{"/rva":648928,"/size":0,"/vaddr":6443099872,"@id":"Feature_Servicing_Dcr_23_01_NonSec__private_requiresFeatures"}
 {"/rva":856600,"/size":0,"/vaddr":6443307544,"@id":"Feature_SettingsDel__private_featureState"}
-{"/rva":861568,"/size":0,"/vaddr":6443312512,"@id":"Feature_Standalone_24_04_NonSec__private_reporting"}
-{"/procedure_size":32,"/rva":198507,"/size":32,"/vaddr":6442649451,"@id":"`std::vector<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<HWND__ * const,CLazyModule::DCompositionInfo> > > >,std::_Wrap_alloc<std::allocator<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<HWND__ * const,CLazyModule::DCompositionInfo> > > > > > >::_Insert_n'::`1'::catch$0"}
+{"/rva":861584,"/size":0,"/vaddr":6443312528,"@id":"Feature_Standalone_24_04_NonSec__private_reporting"}
+{"/procedure_size":32,"/rva":198555,"/size":32,"/vaddr":6442649499,"@id":"`std::vector<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<HWND__ * const,CLazyModule::DCompositionInfo> > > >,std::_Wrap_alloc<std::allocator<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<HWND__ * const,CLazyModule::DCompositionInfo> > > > > > >::_Insert_n'::`1'::catch$0"}

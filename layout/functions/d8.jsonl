@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":324412,"/size":148,"@id":"??$StretchScanline@$0FJ@$0FH@@@YAXPEAEII0II@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":412704,"/size":84,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAHAAFH@@@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAAEAAC@@@V?$Valid@$0IAAAEAAD@@@VNoOp@@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@@@V?$Valid@$0IAAHAAAO@@@V?$Valid@$0IIHGABHM@@@V?$Valid@$0IIHKAAAF@@@VNoOp@@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@@@@@YAII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":459344,"/size":64,"@id":"?CheckMultiplaneOverlaySupport@CDXGISwapChainDWMLegacy@@UEAAJIPEBUDXGI_CHECK_MULTIPLANEOVERLAYSUPPORT_PLANE_INFO@@PEAH1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":524976,"/size":68,"@id":"?Free@RtlNameValueArray@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":433908,"/size":52,"@id":"?IsVariableRefreshRateOverrideEligible@CDXGISwapChain@@IEAA_NI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":482916,"/size":252,"@id":"?LogCreateSwapChainForCompositionEvent@CDXGITelemetryHelper@@QEAAXPEAVCDXGIAdapter@@PEAUIUnknown@@PEBUDXGI_SWAP_CHAIN_DESC1@@PEAPEAUIDXGISwapChain1@@J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":324460,"/size":148,"@id":"??$StretchScanline@$0FJ@$0FH@@@YAXPEAEII0II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":412752,"/size":84,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAHAAFH@@@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAAEAAC@@@V?$Valid@$0IAAAEAAD@@@VNoOp@@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@@@V?$Valid@$0IAAHAAAO@@@V?$Valid@$0IIHGABHM@@@V?$Valid@$0IIHKAAAF@@@VNoOp@@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@@@@@YAII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":459392,"/size":64,"@id":"?CheckMultiplaneOverlaySupport@CDXGISwapChainDWMLegacy@@UEAAJIPEBUDXGI_CHECK_MULTIPLANEOVERLAYSUPPORT_PLANE_INFO@@PEAH1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":525024,"/size":68,"@id":"?Free@RtlNameValueArray@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":433956,"/size":52,"@id":"?IsVariableRefreshRateOverrideEligible@CDXGISwapChain@@IEAA_NI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":482964,"/size":252,"@id":"?LogCreateSwapChainForCompositionEvent@CDXGITelemetryHelper@@QEAAXPEAVCDXGIAdapter@@PEAUIUnknown@@PEBUDXGI_SWAP_CHAIN_DESC1@@PEAPEAUIDXGISwapChain1@@J@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":123304,"/size":176,"@id":"?ReportVariantUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_eFSE_Enablement_Policy@@@details@wil@@QEAAX_NW4Variant_DXGI_eFSE_Enablement_Policy@@W4VariantReportingKind@3@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":544948,"/size":664,"@id":"AslPathClean"}
+{"/cfg_edges":[],"/instructions":[],"/rva":544996,"/size":664,"@id":"AslPathClean"}
 {"/cfg_edges":[],"/instructions":[],"/rva":165164,"/size":20,"@id":"__imp_load_ConvertStringSidToSidW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":164185,"/size":139,"@id":"__imp_load_WindowsCreateStringReference"}
-{"/cfg_edges":[],"/instructions":[],"/rva":200578,"/size":32,"@id":"`std::_List_buy<CDXGIAdapter *,std::allocator<CDXGIAdapter *> >::_Buynode<CDXGIAdapter * const &>'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200626,"/size":32,"@id":"`std::_List_buy<CDXGIAdapter *,std::allocator<CDXGIAdapter *> >::_Buynode<CDXGIAdapter * const &>'::`1'::catch$0"}

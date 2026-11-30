@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":297500,"/size":104,"@id":"??1?$list@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@V?$allocator@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@2@@std@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":335400,"/size":80,"@id":"??1DXGILogMarkerHelper@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":471280,"/size":240,"@id":"?FinalConstruct@CDXGIIndirectSwapChain@@QEAAXAEBUTConstructorArgs@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":185568,"/size":16,"@id":"?QueryInterface@?$TComObject@VCD3D12Device@@@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":297548,"/size":104,"@id":"??1?$list@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@V?$allocator@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@2@@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":335448,"/size":80,"@id":"??1DXGILogMarkerHelper@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":471328,"/size":240,"@id":"?FinalConstruct@CDXGIIndirectSwapChain@@QEAAXAEBUTConstructorArgs@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":185616,"/size":16,"@id":"?QueryInterface@?$TComObject@VCD3D12Device@@@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":132848,"/size":16,"@id":"?_GetEntries@?$CDXGIResourceImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput6@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":567924,"/size":311,"@id":"AslpFileHasActiveMarkWrapper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":567972,"/size":311,"@id":"AslpFileHasActiveMarkWrapper"}
 {"/cfg_edges":[],"/instructions":[],"/rva":158108,"/size":100,"@id":"__GSHandlerCheckCommon"}
 {"/cfg_edges":[],"/instructions":[],"/rva":165703,"/size":18,"@id":"__imp_load_GetPropW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":303578,"/size":12,"@id":"`CDXGIOutputDuplication::Initialize'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":181819,"/size":25,"@id":"`FindGameConfigFromStoreAndFeatures'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":303626,"/size":12,"@id":"`CDXGIOutputDuplication::Initialize'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":181867,"/size":25,"@id":"`FindGameConfigFromStoreAndFeatures'::`1'::dtor$0"}

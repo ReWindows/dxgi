@@ -6,6 +6,7 @@
 {"@id":"?GetContainingOutput@CDXGISwapChain@@WFI@EAAJPEAPEAUIDXGIOutput@@@Z","symbol_ids":["?GetContainingOutput@CDXGISwapChain@@WFI@EAAJPEAPEAUIDXGIOutput@@@Z"]}
 {"@id":"?IsMaximizedWindowedFullscreenEnabled@CDXGISwapChain@@QEBA_NXZ","symbol_ids":["?IsMaximizedWindowedFullscreenEnabled@CDXGISwapChain@@QEBA_NXZ","CDXGISwapChain::IsMaximizedWindowedFullscreenEnabled"]}
 {"@id":"?reserve@?$vector@PEAVCDXGISwapChain@@V?$allocator@PEAVCDXGISwapChain@@@std@@@std@@QEAAX_K@Z","symbol_ids":["?reserve@?$vector@PEAVCDXGISwapChain@@V?$allocator@PEAVCDXGISwapChain@@@std@@@std@@QEAAX_K@Z"]}
+{"@id":"Feature_2802564411__private_IsEnabledDeviceUsage","symbol_ids":["Feature_2802564411__private_IsEnabledDeviceUsage"]}
 {"@id":"__DllMainCRTStartup$filt$0","symbol_ids":["__DllMainCRTStartup$filt$0"]}
 {"@id":"__imp_load_DeleteDC","symbol_ids":["__imp_load_DeleteDC"]}
 {"@id":"`CD3D12Device::CreateFence'::`1'::catch$4","symbol_ids":["`CD3D12Device::CreateFence'::`1'::catch$4"]}
