@@ -1,5 +1,6 @@
 {"@id":"??1SafeHANDLE@@QEAA@XZ","symbol_ids":["??1SafeHANDLE@@QEAA@XZ"]}
 {"@id":"?New@?$CDXGIIUnknownNotifier@VCDXGISwapChain@@VCDXGIFactory@@@@SAPEAV1@PEAVCDXGISwapChain@@PEAVCDXGIFactory@@P6AX10@Z@Z","symbol_ids":["?New@?$CDXGIIUnknownNotifier@VCDXGISwapChain@@VCDXGIFactory@@@@SAPEAV1@PEAVCDXGISwapChain@@PEAVCDXGIFactory@@P6AX10@Z@Z"]}
 {"@id":"?Release@?$CComObject@VCDXGIOutputDuplication@@@ATL@@W7EAAKXZ","symbol_ids":["?Release@?$CComObject@VCDXGIOutputDuplication@@@ATL@@W7EAAKXZ"]}
+{"@id":"?ReportUsageToService@details@wil@@YAXPEATwil_details_FeaturePropertyCache@@IPEBUFEATURE_LOGGED_TRAITS@@HW4wil_ReportingKind@@_K@Z","symbol_ids":["?ReportUsageToService@details@wil@@YAXPEATwil_details_FeaturePropertyCache@@IPEBUFEATURE_LOGGED_TRAITS@@HW4wil_ReportingKind@@_K@Z"]}
 {"@id":"?Retrieve@CPrivateData@@QEBAXPEAX@Z","symbol_ids":["?Retrieve@CPrivateData@@QEBAXPEAX@Z"]}
 {"@id":"`std::vector<unsigned __int64,std::allocator<unsigned __int64> >::resize'::`1'::catch$0","symbol_ids":["`std::vector<unsigned __int64,std::allocator<unsigned __int64> >::resize'::`1'::catch$0"]}

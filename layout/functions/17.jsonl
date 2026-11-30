@@ -1,15 +1,15 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":39052,"/size":84,"@id":"??1?$vector@U?$pair@PEBUSAdapterDesc@@I@std@@V?$allocator@U?$pair@PEBUSAdapterDesc@@I@std@@@2@@std@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":137912,"/size":25,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAB@@@V?$Valid@$0IIHKAAAE@@@VNoOp@@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@@@VDXGIContractHrBase@@@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":472692,"/size":92,"@id":"?DestroyProxyWindowImpl@ProxyWindow@@AEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":394432,"/size":20,"@id":"?EmulateXBOXBehavior@CDXGISwapChain@@UEAAXH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":373080,"/size":636,"@id":"?GetAllFrontBuffers@CDXGIFactory@@QEAAJPEAUHDC__@@0PEAUtagRECT@@AEAV?$list@PEAVCDXGIOutput@@V?$allocator@PEAVCDXGIOutput@@@std@@@std@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":117936,"/size":16,"@id":"?GetVidPnSourceId@CDXGIFactory@@UEAAIPEAUIDXGIOutput@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":56460,"/size":83,"@id":"?RegisterSwapChainInGlobalModule@CDXGISwapChain@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":417856,"/size":260,"@id":"?SetTargetRect@CDXGISwapChain@@UEAAJPEBUtagRECT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":469488,"/size":64,"@id":"?UCReleaseUse@?$CUseCountedObject@VCD3D12Fence@@@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":139000,"/size":64,"@id":"?flip_compatible@CDDI_PRIMARY_DESC@@QEBA_NAEBV1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":282516,"/size":188,"@id":"?next@OutputEnumerator@@QEAAPEBGXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":382048,"/size":214,"@id":"CDXGISwapChain::WithChildDevice<long,<lambda_72ebb1e61c294d7c0a349f4bd1d25456> >"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42520,"/size":88,"@id":"QueryIsPowerSettingsForcingPowerSavingGpuPreference"}
-{"/cfg_edges":[],"/instructions":[],"/rva":324862,"/size":12,"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":275501,"/size":32,"@id":"`std::vector<unsigned char,std::allocator<unsigned char> >::resize'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38940,"/size":84,"@id":"??1?$vector@U?$pair@PEBUSAdapterDesc@@I@std@@V?$allocator@U?$pair@PEBUSAdapterDesc@@I@std@@@2@@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":137160,"/size":25,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAB@@@V?$Valid@$0IIHKAAAE@@@VNoOp@@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@@@VDXGIContractHrBase@@@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":472388,"/size":92,"@id":"?DestroyProxyWindowImpl@ProxyWindow@@AEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":394128,"/size":20,"@id":"?EmulateXBOXBehavior@CDXGISwapChain@@UEAAXH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":372776,"/size":636,"@id":"?GetAllFrontBuffers@CDXGIFactory@@QEAAJPEAUHDC__@@0PEAUtagRECT@@AEAV?$list@PEAVCDXGIOutput@@V?$allocator@PEAVCDXGIOutput@@@std@@@std@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":117184,"/size":16,"@id":"?GetVidPnSourceId@CDXGIFactory@@UEAAIPEAUIDXGIOutput@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55708,"/size":83,"@id":"?RegisterSwapChainInGlobalModule@CDXGISwapChain@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":417552,"/size":260,"@id":"?SetTargetRect@CDXGISwapChain@@UEAAJPEBUtagRECT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":469184,"/size":64,"@id":"?UCReleaseUse@?$CUseCountedObject@VCD3D12Fence@@@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":137712,"/size":64,"@id":"?flip_compatible@CDDI_PRIMARY_DESC@@QEBA_NAEBV1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":282212,"/size":188,"@id":"?next@OutputEnumerator@@QEAAPEBGXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":381744,"/size":214,"@id":"CDXGISwapChain::WithChildDevice<long,<lambda_72ebb1e61c294d7c0a349f4bd1d25456> >"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42408,"/size":88,"@id":"QueryIsPowerSettingsForcingPowerSavingGpuPreference"}
+{"/cfg_edges":[],"/instructions":[],"/rva":324558,"/size":12,"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":275197,"/size":32,"@id":"`std::vector<unsigned char,std::allocator<unsigned char> >::resize'::`1'::catch$0"}

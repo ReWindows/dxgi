@@ -1,16 +1,16 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":287920,"/size":176,"@id":"??$StretchScanline@$0BI@$0FG@@@YAXPEAEII0II@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":359456,"/size":64,"@id":"??1?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":253640,"/size":28,"@id":"??1?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAX$0A@$$T@details@wil@@@details@wil@@@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":59628,"/size":83,"@id":"?DestroyOwnedBuffer@CDXGISwapChain@@KAXPEAUIUnknown@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":140544,"/size":96,"@id":"?GetHMonitor@CDXGIOutput@@UEAAPEAUHMONITOR__@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":428288,"/size":32,"@id":"?GetLogicalSurfaceHandle@CDXGISwapChainDWMLegacy@@UEAAJPEA_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48208,"/size":46,"@id":"?GetResourceParent@CDXGISwapChain@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":402872,"/size":56,"@id":"?IsRedirected@CDXGISwapChain@@IEBA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":472784,"/size":64,"@id":"?ProcessCommand@ProxyWindow@@UEAAJW4ProxyWindowCommands@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":265312,"/size":48,"@id":"?wil_details_SetHasNotificationStateCallback@@YAHPEATwil_details_FeaturePropertyCache@@PEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":143929,"/size":12,"@id":"_CxxThrowException"}
-{"/cfg_edges":[],"/instructions":[],"/rva":147949,"/size":139,"@id":"__imp_load_GetLayeredWindowAttributes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":148955,"/size":18,"@id":"__imp_load_UnregisterHotKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":278154,"/size":12,"@id":"`ATL::CComObject<CDXGIHMDEmulatedOutput>::CreateInstance'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":259163,"/size":12,"@id":"`wil::details_abi::FeatureStateData::ProcessShutdown'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":4480,"/size":12,"@id":"wil::details::`dynamic initializer for 'g_processLocalData''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":287616,"/size":176,"@id":"??$StretchScanline@$0BI@$0FG@@@YAXPEAEII0II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":359152,"/size":64,"@id":"??1?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":253224,"/size":28,"@id":"??1?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAX$0A@$$T@details@wil@@@details@wil@@@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":58876,"/size":83,"@id":"?DestroyOwnedBuffer@CDXGISwapChain@@KAXPEAUIUnknown@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":139280,"/size":96,"@id":"?GetHMonitor@CDXGIOutput@@UEAAPEAUHMONITOR__@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":427984,"/size":32,"@id":"?GetLogicalSurfaceHandle@CDXGISwapChainDWMLegacy@@UEAAJPEA_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47456,"/size":46,"@id":"?GetResourceParent@CDXGISwapChain@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":402568,"/size":56,"@id":"?IsRedirected@CDXGISwapChain@@IEBA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":472480,"/size":64,"@id":"?ProcessCommand@ProxyWindow@@UEAAJW4ProxyWindowCommands@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":265008,"/size":48,"@id":"?wil_details_SetHasNotificationStateCallback@@YAHPEATwil_details_FeaturePropertyCache@@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":142665,"/size":12,"@id":"_CxxThrowException"}
+{"/cfg_edges":[],"/instructions":[],"/rva":146685,"/size":139,"@id":"__imp_load_GetLayeredWindowAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":147691,"/size":18,"@id":"__imp_load_UnregisterHotKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":277850,"/size":12,"@id":"`ATL::CComObject<CDXGIHMDEmulatedOutput>::CreateInstance'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":258811,"/size":12,"@id":"`wil::details_abi::FeatureStateData::ProcessShutdown'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4464,"/size":12,"@id":"wil::details::`dynamic initializer for 'g_processLocalData''"}

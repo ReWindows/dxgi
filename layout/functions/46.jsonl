@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":450084,"/size":156,"@id":"??$_Sort_heap@PEAU?$pair@PEBUSAdapterDesc@@I@std@@VAdapterPerfSorter@@@std@@YAXPEAU?$pair@PEBUSAdapterDesc@@I@0@0VAdapterPerfSorter@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":464672,"/size":112,"@id":"?IsValidScanoutFormat@CD3D12Device@@UEAAJW4DXGI_FORMAT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":259408,"/size":28,"@id":"?RecordException@details@wil@@YAHJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":125416,"/size":113,"@id":"?_Reserve@?$vector@UDISPLAYCONFIG_MODE_INFO@@V?$allocator@UDISPLAYCONFIG_MODE_INFO@@@std@@@std@@IEAAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":282276,"/size":128,"@id":"?erase@?$_Hash@V?$_Umap_traits@USGuid@@VCPrivateData@@V?$_Uhash_compare@USGuid@@V?$hash@USGuid@@@std@@U?$equal_to@USGuid@@@3@@std@@V?$allocator@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@4@$0A@@std@@@std@@QEAA?AV?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@2@V?$_List_const_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":300597,"/size":12,"@id":"`ATL::CComObject<CDXGIOutputDuplication>::CComObject<CDXGIOutputDuplication>'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":166272,"/size":81,"@id":"`CDXGISwapChain::ScenarioResizeBuffers'::`1'::catch$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":449780,"/size":156,"@id":"??$_Sort_heap@PEAU?$pair@PEBUSAdapterDesc@@I@std@@VAdapterPerfSorter@@@std@@YAXPEAU?$pair@PEBUSAdapterDesc@@I@0@0VAdapterPerfSorter@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":464368,"/size":112,"@id":"?IsValidScanoutFormat@CD3D12Device@@UEAAJW4DXGI_FORMAT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":259056,"/size":28,"@id":"?RecordException@details@wil@@YAHJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":124664,"/size":113,"@id":"?_Reserve@?$vector@UDISPLAYCONFIG_MODE_INFO@@V?$allocator@UDISPLAYCONFIG_MODE_INFO@@@std@@@std@@IEAAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":281972,"/size":128,"@id":"?erase@?$_Hash@V?$_Umap_traits@USGuid@@VCPrivateData@@V?$_Uhash_compare@USGuid@@V?$hash@USGuid@@@std@@U?$equal_to@USGuid@@@3@@std@@V?$allocator@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@4@$0A@@std@@@std@@QEAA?AV?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@2@V?$_List_const_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":300293,"/size":12,"@id":"`ATL::CComObject<CDXGIOutputDuplication>::CComObject<CDXGIOutputDuplication>'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":166448,"/size":81,"@id":"`CDXGISwapChain::ScenarioResizeBuffers'::`1'::catch$3"}

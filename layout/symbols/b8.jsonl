@@ -1,12 +1,12 @@
-{"/procedure_size":12,"/rva":252416,"/size":12,"/vaddr":6442703360,"@id":"<lambda_694cf3250e255c878c64dabf1ae2e40c>::<lambda_invoker_cdecl>"}
-{"/rva":454384,"/size":56,"/vaddr":6442905328,"@id":"??1?$CDelegatingUseCountedObject@VCD3D12Resource@@@@UEAA@XZ"}
-{"/rva":430656,"/size":80,"/vaddr":6442881600,"@id":"??1?$map@U_LUID@@HU?$less@U_LUID@@@std@@V?$allocator@U?$pair@$$CBU_LUID@@H@std@@@3@@std@@QEAA@XZ"}
+{"/procedure_size":12,"/rva":150544,"/size":12,"/vaddr":6442601488,"@id":"<lambda_694cf3250e255c878c64dabf1ae2e40c>::<lambda_invoker_cdecl>"}
+{"/rva":454080,"/size":56,"/vaddr":6442905024,"@id":"??1?$CDelegatingUseCountedObject@VCD3D12Resource@@@@UEAA@XZ"}
+{"/rva":430352,"/size":80,"/vaddr":6442881296,"@id":"??1?$map@U_LUID@@HU?$less@U_LUID@@@std@@V?$allocator@U?$pair@$$CBU_LUID@@H@std@@@3@@std@@QEAA@XZ"}
 {"/rva":510048,"/size":0,"/vaddr":6442960992,"@id":"??_C@_0BD@CCEDDPFJ@D3DKMTCreateDevice?$AA@"}
-{"/rva":339088,"/size":0,"/vaddr":6442790032,"@id":"??_G?$DelegateInvokeHelper@U?$Implements@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$ITypedEventHandler@PEAVCompositorController@Core@Composition@UI@Windows@@PEAUIInspectable@@@Foundation@Windows@@VFtmBase@23@@WRL@Microsoft@@AEAV<lambda_72679b7fa6259225fd816e3b814ae44b>@@$0?0PEAUICompositorController@Core@Composition@UI@Windows@@PEAUIInspectable@@@?$DelegateArgTraits@P8?$ITypedEventHandler_impl@U?$AggregateType@PEAVCompositorController@Core@Composition@UI@Windows@@PEAUICompositorController@2345@@Internal@Foundation@Windows@@PEAUIInspectable@@@Foundation@Windows@@EAAJPEAUICompositorController@Core@Composition@UI@3@PEAUIInspectable@@@Z@Details@WRL@Microsoft@@UEAAPEAXI@Z"}
-{"/rva":140704,"/size":36,"/vaddr":6442591648,"@id":"?GetHardwareProtection@CDXGISwapChain@@UEAAJPEAH@Z"}
-{"/rva":154400,"/size":16,"/vaddr":6442605344,"@id":"?GetParent@CDXGISwapChain@@WIA@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":151952,"/size":16,"/vaddr":6442602896,"@id":"?Release@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@WJA@EAAKXZ"}
-{"/rva":121520,"/size":96,"/vaddr":6442572464,"@id":"?ReportUsageToService@?$Feature@U__WilFeatureTraits_Feature_DXGIOnDDisplay@@@wil@@CAX_NW4ReportingKind@2@_K@Z"}
-{"/procedure_size":153,"/rva":42608,"/size":153,"/vaddr":6442493552,"@id":"CDXGIFactory::EnumAdapters"}
-{"/procedure_size":185,"/rva":14800,"/size":185,"/vaddr":6442465744,"@id":"CDXGIOutput::CheckOverlaySupport"}
-{"/procedure_size":32,"/rva":336224,"/size":32,"/vaddr":6442787168,"@id":"`std::_List_buy<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo>,std::allocator<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo> > >::_Buynode<HWND__ * __ptr64 & __ptr64,CLazyModule::DCompositionInfo>'::`1'::catch$0"}
+{"/rva":338784,"/size":0,"/vaddr":6442789728,"@id":"??_G?$DelegateInvokeHelper@U?$Implements@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$ITypedEventHandler@PEAVCompositorController@Core@Composition@UI@Windows@@PEAUIInspectable@@@Foundation@Windows@@VFtmBase@23@@WRL@Microsoft@@AEAV<lambda_72679b7fa6259225fd816e3b814ae44b>@@$0?0PEAUICompositorController@Core@Composition@UI@Windows@@PEAUIInspectable@@@?$DelegateArgTraits@P8?$ITypedEventHandler_impl@U?$AggregateType@PEAVCompositorController@Core@Composition@UI@Windows@@PEAUICompositorController@2345@@Internal@Foundation@Windows@@PEAUIInspectable@@@Foundation@Windows@@EAAJPEAUICompositorController@Core@Composition@UI@3@PEAUIInspectable@@@Z@Details@WRL@Microsoft@@UEAAPEAXI@Z"}
+{"/rva":139440,"/size":36,"/vaddr":6442590384,"@id":"?GetHardwareProtection@CDXGISwapChain@@UEAAJPEAH@Z"}
+{"/rva":154576,"/size":16,"/vaddr":6442605520,"@id":"?GetParent@CDXGISwapChain@@WIA@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":152128,"/size":16,"/vaddr":6442603072,"@id":"?Release@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@WJA@EAAKXZ"}
+{"/rva":120768,"/size":96,"/vaddr":6442571712,"@id":"?ReportUsageToService@?$Feature@U__WilFeatureTraits_Feature_DXGIOnDDisplay@@@wil@@CAX_NW4ReportingKind@2@_K@Z"}
+{"/procedure_size":153,"/rva":42496,"/size":153,"/vaddr":6442493440,"@id":"CDXGIFactory::EnumAdapters"}
+{"/procedure_size":185,"/rva":14784,"/size":185,"/vaddr":6442465728,"@id":"CDXGIOutput::CheckOverlaySupport"}
+{"/procedure_size":32,"/rva":335920,"/size":32,"/vaddr":6442786864,"@id":"`std::_List_buy<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo>,std::allocator<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo> > >::_Buynode<HWND__ * __ptr64 & __ptr64,CLazyModule::DCompositionInfo>'::`1'::catch$0"}

@@ -1,17 +1,17 @@
-{"/rva":48628,"/size":24,"/vaddr":6442499572,"@id":"??1CDXGITelemetryHelper@@QEAA@XZ"}
+{"/rva":47876,"/size":24,"/vaddr":6442498820,"@id":"??1CDXGITelemetryHelper@@QEAA@XZ"}
 {"/rva":498808,"/size":0,"/vaddr":6442949752,"@id":"??_7?$CUseCountedObject@VCD3D12Resource@@@@6BIDXGISurface@@@"}
 {"/rva":545224,"/size":0,"/vaddr":6442996168,"@id":"??_C@_0BC@EFHICFOB@ASTC_5X4_TYPELESS?$AA@"}
 {"/rva":557160,"/size":0,"/vaddr":6443008104,"@id":"??_C@_0DI@NDIHEMGO@SetForegroundWindow?5failed?5to?5sw@"}
 {"/rva":512928,"/size":0,"/vaddr":6442963872,"@id":"??_C@_0M@MIDIAGJP@file?5exists?$AA@"}
-{"/rva":472076,"/size":184,"/vaddr":6442923020,"@id":"?CreateProxyWindow@ProxyWindow@@QEAAXPEAUHWND__@@AEBUtagRECT@@@Z"}
-{"/rva":51436,"/size":80,"/vaddr":6442502380,"@id":"?DestroyPrimarySurface@CDXGISwapChain@@IEAAXXZ"}
-{"/rva":439372,"/size":468,"/vaddr":6442890316,"@id":"?InitThunks@CDXGIIndirectSwapChain@@AEAAJXZ"}
-{"/rva":137584,"/size":100,"/vaddr":6442588528,"@id":"?QueryInterface@?$CComCachedTearOffObject@VCDXGISwapChainDWMLegacy@@@ATL@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":345136,"/size":124,"/vaddr":6442796080,"@id":"?RemoveComposition@DCompositionInfo@CLazyModule@@QEAAJ_NPEA_N@Z"}
-{"/rva":31484,"/size":0,"/vaddr":6442482428,"@id":"?wil_details_StagingConfig_Load@@YAJPEAUwil_details_StagingConfig@@W4wil_FeatureStore@@_KPEAXH@Z"}
-{"/procedure_size":617,"/rva":77424,"/size":617,"/vaddr":6442528368,"@id":"CModule::QueryMaximizedWindowedFullscreen"}
-{"/procedure_size":43,"/rva":343680,"/size":43,"/vaddr":6442794624,"@id":"Microsoft::WRL::Details::DelegateArgTraits<long (__cdecl Windows::Foundation::ITypedEventHandler_impl<Windows::Foundation::Internal::AggregateType<Windows::UI::Composition::Core::CompositorController * __ptr64,Windows::UI::Composition::Core::ICompositorController * __ptr64>,IInspectable * __ptr64>::*)(Windows::UI::Composition::Core::ICompositorController * __ptr64,IInspectable * __ptr64) __ptr64>::DelegateInvokeHelper<Microsoft::WRL::Implements<Microsoft::WRL::RuntimeClassFlags<2>,Windows::Foundation::ITypedEventHandler<Windows::UI::Composition::Core::CompositorController * __ptr64,IInspectable * __ptr64>,Microsoft::WRL::FtmBase>,<lambda_72679b7fa6259225fd816e3b814ae44b> & __ptr64,-1,Windows::UI::Composition::Core::ICompositorController * __ptr64,IInspectable * __ptr64>::Invoke"}
+{"/rva":471772,"/size":184,"/vaddr":6442922716,"@id":"?CreateProxyWindow@ProxyWindow@@QEAAXPEAUHWND__@@AEBUtagRECT@@@Z"}
+{"/rva":50684,"/size":80,"/vaddr":6442501628,"@id":"?DestroyPrimarySurface@CDXGISwapChain@@IEAAXXZ"}
+{"/rva":439068,"/size":468,"/vaddr":6442890012,"@id":"?InitThunks@CDXGIIndirectSwapChain@@AEAAJXZ"}
+{"/rva":136832,"/size":100,"/vaddr":6442587776,"@id":"?QueryInterface@?$CComCachedTearOffObject@VCDXGISwapChainDWMLegacy@@@ATL@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":344832,"/size":124,"/vaddr":6442795776,"@id":"?RemoveComposition@DCompositionInfo@CLazyModule@@QEAAJ_NPEA_N@Z"}
+{"/rva":31372,"/size":0,"/vaddr":6442482316,"@id":"?wil_details_StagingConfig_Load@@YAJPEAUwil_details_StagingConfig@@W4wil_FeatureStore@@_KPEAXH@Z"}
+{"/procedure_size":617,"/rva":76672,"/size":617,"/vaddr":6442527616,"@id":"CModule::QueryMaximizedWindowedFullscreen"}
+{"/procedure_size":43,"/rva":343376,"/size":43,"/vaddr":6442794320,"@id":"Microsoft::WRL::Details::DelegateArgTraits<long (__cdecl Windows::Foundation::ITypedEventHandler_impl<Windows::Foundation::Internal::AggregateType<Windows::UI::Composition::Core::CompositorController * __ptr64,Windows::UI::Composition::Core::ICompositorController * __ptr64>,IInspectable * __ptr64>::*)(Windows::UI::Composition::Core::ICompositorController * __ptr64,IInspectable * __ptr64) __ptr64>::DelegateInvokeHelper<Microsoft::WRL::Implements<Microsoft::WRL::RuntimeClassFlags<2>,Windows::Foundation::ITypedEventHandler<Windows::UI::Composition::Core::CompositorController * __ptr64,IInspectable * __ptr64>,Microsoft::WRL::FtmBase>,<lambda_72679b7fa6259225fd816e3b814ae44b> & __ptr64,-1,Windows::UI::Composition::Core::ICompositorController * __ptr64,IInspectable * __ptr64>::Invoke"}
 {"/rva":518896,"/size":0,"/vaddr":6442969840,"@id":"WNF_DX_MODE_CHANGE_NOTIFICATION"}
-{"/procedure_size":19,"/rva":454058,"/size":19,"/vaddr":6442905002,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$6"}
-{"/procedure_size":12,"/rva":379321,"/size":12,"/vaddr":6442830265,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGIIndirectSwapChain>::SetPrivateDataHelper'::`1'::dtor$2"}
-{"/rva":625664,"/size":0,"/vaddr":6443076608,"@id":"ext-ms-win-rtcore-ntuser-dpi-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/procedure_size":19,"/rva":453754,"/size":19,"/vaddr":6442904698,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$6"}
+{"/procedure_size":12,"/rva":379017,"/size":12,"/vaddr":6442829961,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGIIndirectSwapChain>::SetPrivateDataHelper'::`1'::dtor$2"}
+{"/rva":625568,"/size":0,"/vaddr":6443076512,"@id":"ext-ms-win-rtcore-ntuser-dpi-l1-1-0_NULL_THUNK_DATA_DLN"}

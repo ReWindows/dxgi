@@ -1,15 +1,15 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":81924,"/size":428,"@id":"??0SAdapterDesc@@QEAA@AEBU0@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":104540,"/size":46,"@id":"??1CETWEvent_IDXGIFactory_MakeWindowAssociation@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":119488,"/size":10,"@id":"??1CETWEvent_IDXGIOutput_ReleaseOwnership@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":267628,"/size":80,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAHAAFH@@@V?$Valid@$0IIHKAACG@@@V?$Valid@$0IIHKAAAD@@@V?$Valid@$0IIHKAAAB@@@VNoOp@@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@@@VDXGIContractHrBase@@@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":120384,"/size":112,"@id":"?ApplySwapChainCreationStateFullScreen@?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@UEAAJPEAUDXGI_SWAP_CHAIN_DESC_INTERNAL@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24736,"/size":313,"@id":"?AtlInternalQueryInterface@ATL@@YAJPEAXPEBU_ATL_INTMAP_ENTRY@1@AEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":154816,"/size":16,"@id":"?QueryInterface@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WIA@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":411744,"/size":880,"@id":"?ResizeBuffers1@CDXGISwapChain@@UEAAJIIIW4DXGI_FORMAT@@IPEBIPEBQEAUIUnknown@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":346372,"/size":300,"@id":"?SearchStringForValueName@@YAHAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@PEBDPEA_KPEAD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":118016,"/size":16,"@id":"?_GetEntries@?$CDXGIUseCountedObjectImpl@UILockOwner@@UIDXGIIndirectSwapChain@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":352844,"/size":124,"@id":"?push_back@?$vector@PEAVCDXGISwapChain@@V?$allocator@PEAVCDXGISwapChain@@@std@@@std@@QEAAXAEBQEAVCDXGISwapChain@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":150640,"/size":84,"@id":"IsXboxGetMultiplaneOverlayPriorityPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":415516,"/size":57,"@id":"`CDXGISwapChain::ScenarioResizeTarget'::`1'::catch$18"}
-{"/cfg_edges":[],"/instructions":[],"/rva":350448,"/size":12,"@id":"`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$9"}
-{"/cfg_edges":[],"/instructions":[],"/rva":433880,"/size":61,"@id":"`std::_Uninit_move<ATL::CComPtr<IDXGIResource> * __ptr64,ATL::CComPtr<IDXGIResource> * __ptr64,std::allocator<ATL::CComPtr<IDXGIResource> >,ATL::CComPtr<IDXGIResource> >'::`1'::catch$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":81172,"/size":428,"@id":"??0SAdapterDesc@@QEAA@AEBU0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":103788,"/size":46,"@id":"??1CETWEvent_IDXGIFactory_MakeWindowAssociation@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118736,"/size":10,"@id":"??1CETWEvent_IDXGIOutput_ReleaseOwnership@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":267324,"/size":80,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAHAAFH@@@V?$Valid@$0IIHKAACG@@@V?$Valid@$0IIHKAAAD@@@V?$Valid@$0IIHKAAAB@@@VNoOp@@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@@@VDXGIContractHrBase@@@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":119632,"/size":112,"@id":"?ApplySwapChainCreationStateFullScreen@?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@UEAAJPEAUDXGI_SWAP_CHAIN_DESC_INTERNAL@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24640,"/size":313,"@id":"?AtlInternalQueryInterface@ATL@@YAJPEAXPEBU_ATL_INTMAP_ENTRY@1@AEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":154992,"/size":16,"@id":"?QueryInterface@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WIA@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":411440,"/size":880,"@id":"?ResizeBuffers1@CDXGISwapChain@@UEAAJIIIW4DXGI_FORMAT@@IPEBIPEBQEAUIUnknown@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":346068,"/size":300,"@id":"?SearchStringForValueName@@YAHAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@PEBDPEA_KPEAD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":117264,"/size":16,"@id":"?_GetEntries@?$CDXGIUseCountedObjectImpl@UILockOwner@@UIDXGIIndirectSwapChain@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":352540,"/size":124,"@id":"?push_back@?$vector@PEAVCDXGISwapChain@@V?$allocator@PEAVCDXGISwapChain@@@std@@@std@@QEAAXAEBQEAVCDXGISwapChain@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149376,"/size":84,"@id":"IsXboxGetMultiplaneOverlayPriorityPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":415212,"/size":57,"@id":"`CDXGISwapChain::ScenarioResizeTarget'::`1'::catch$18"}
+{"/cfg_edges":[],"/instructions":[],"/rva":350144,"/size":12,"@id":"`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$9"}
+{"/cfg_edges":[],"/instructions":[],"/rva":433576,"/size":61,"@id":"`std::_Uninit_move<ATL::CComPtr<IDXGIResource> * __ptr64,ATL::CComPtr<IDXGIResource> * __ptr64,std::allocator<ATL::CComPtr<IDXGIResource> >,ATL::CComPtr<IDXGIResource> >'::`1'::catch$1"}

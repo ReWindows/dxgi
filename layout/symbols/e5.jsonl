@@ -1,22 +1,22 @@
-{"/rva":291752,"/size":260,"/vaddr":6442742696,"@id":"??$StretchScanline@$0FI@$0BI@@@YAXPEAEII0II@Z"}
+{"/rva":291448,"/size":260,"/vaddr":6442742392,"@id":"??$StretchScanline@$0FI@$0BI@@@YAXPEAEII0II@Z"}
 {"/rva":559312,"/size":0,"/vaddr":6443010256,"@id":"??_C@_1CI@LPELOEIL@?$AAI?$AAn?$AAt?$AAe?$AAr?$AAn?$AAa?$AAl?$AA?5?$AAD?$AAX?$AAG?$AAI?$AA?5?$AAF?$AAe?$AAn?$AAc?$AAe?$AA?$AA@"}
 {"/rva":517088,"/size":0,"/vaddr":6442968032,"@id":"??_C@_1EA@MBNDIBGH@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAn?$AAt?$AAu?$AAs?$AAe?$AAr?$AA?9?$AAw?$AAi?$AAn?$AAd?$AAo?$AAw?$AA?9?$AAl?$AA1?$AA?9?$AA1?$AA?9?$AA4?$AA?$AA@"}
-{"/rva":305136,"/size":0,"/vaddr":6442756080,"@id":"??_E?$CComObject@VCDXGIOutputDuplication@@@ATL@@UEAAPEAXI@Z"}
-{"/rva":378256,"/size":32,"/vaddr":6442829200,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":304832,"/size":0,"/vaddr":6442755776,"@id":"??_E?$CComObject@VCDXGIOutputDuplication@@@ATL@@UEAAPEAXI@Z"}
+{"/rva":377952,"/size":32,"/vaddr":6442828896,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":641748,"/size":0,"/vaddr":6443092692,"@id":"?s_hrErrorLast@?1??RecordFailFast@details@wil@@YAHJ@Z@4JC"}
 {"/rva":551720,"/size":0,"/vaddr":6443002664,"@id":"EventCheckMultiplaneOverlaySupportPlane"}
-{"/procedure_size":80,"/rva":8880,"/size":80,"/vaddr":6442459824,"@id":"HRESULTFromNTSTATUS"}
-{"/rva":623568,"/size":0,"/vaddr":6443074512,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_dwmapidxgi_ext_l1_1_0_dll"}
-{"/rva":629924,"/size":0,"/vaddr":6443080868,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-errorhandling-l1-1-2"}
+{"/procedure_size":80,"/rva":8864,"/size":80,"/vaddr":6442459808,"@id":"HRESULTFromNTSTATUS"}
+{"/rva":623472,"/size":0,"/vaddr":6443074416,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_dwmapidxgi_ext_l1_1_0_dll"}
+{"/rva":629828,"/size":0,"/vaddr":6443080772,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-errorhandling-l1-1-2"}
 {"/rva":641576,"/size":0,"/vaddr":6443092520,"@id":"__hmod__api_ms_win_core_winrt_string_l1_1_0_dll"}
 {"/rva":501168,"/size":0,"/vaddr":6442952112,"@id":"__imp_RegCreateKeyExA"}
-{"/rva":623552,"/size":0,"/vaddr":6443074496,"@id":"__pobjMapEntryFirst"}
+{"/rva":623456,"/size":0,"/vaddr":6443074400,"@id":"__pobjMapEntryFirst"}
 {"/rva":516160,"/size":0,"/vaddr":6442967104,"@id":"__sz_ext_ms_win_rtcore_gdi_devcaps_l1_1_0_dll"}
-{"/rva":146186,"/size":0,"/vaddr":6442597130,"@id":"__tailMerge_ext_ms_win_gdi_dc_l1_2_0_dll"}
-{"/rva":145135,"/size":0,"/vaddr":6442596079,"@id":"__tailMerge_ext_ms_win_ntuser_rectangle_ext_l1_1_0_dll"}
-{"/procedure_size":27,"/rva":159753,"/size":27,"/vaddr":6442610697,"@id":"`ATL::CComCreator<ATL::CComCachedTearOffObject<CDXGISwapChainDWMLegacy> >::CreateInstance'::`1'::catch$1"}
-{"/procedure_size":12,"/rva":163248,"/size":12,"/vaddr":6442614192,"@id":"`CDestructionNotifier::Destroy'::`1'::dtor$0"}
-{"/procedure_size":16,"/rva":160822,"/size":16,"/vaddr":6442611766,"@id":"`CDriverBlockList::CDriverBlockList'::`1'::dtor$1"}
-{"/procedure_size":12,"/rva":350376,"/size":12,"/vaddr":6442801320,"@id":"`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$3"}
-{"/rva":624744,"/size":0,"/vaddr":6443075688,"@id":"api-ms-win-core-winrt-error-l1-1-1_NULL_THUNK_DATA_DLN"}
-{"/rva":628632,"/size":0,"/vaddr":6443079576,"@id":"ext-ms-win-ntuser-keyboard-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":144922,"/size":0,"/vaddr":6442595866,"@id":"__tailMerge_ext_ms_win_gdi_dc_l1_2_0_dll"}
+{"/rva":143871,"/size":0,"/vaddr":6442594815,"@id":"__tailMerge_ext_ms_win_ntuser_rectangle_ext_l1_1_0_dll"}
+{"/procedure_size":27,"/rva":159929,"/size":27,"/vaddr":6442610873,"@id":"`ATL::CComCreator<ATL::CComCachedTearOffObject<CDXGISwapChainDWMLegacy> >::CreateInstance'::`1'::catch$1"}
+{"/procedure_size":12,"/rva":163424,"/size":12,"/vaddr":6442614368,"@id":"`CDestructionNotifier::Destroy'::`1'::dtor$0"}
+{"/procedure_size":16,"/rva":160998,"/size":16,"/vaddr":6442611942,"@id":"`CDriverBlockList::CDriverBlockList'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":350072,"/size":12,"/vaddr":6442801016,"@id":"`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$3"}
+{"/rva":624648,"/size":0,"/vaddr":6443075592,"@id":"api-ms-win-core-winrt-error-l1-1-1_NULL_THUNK_DATA_DLN"}
+{"/rva":628536,"/size":0,"/vaddr":6443079480,"@id":"ext-ms-win-ntuser-keyboard-l1-1-0_NULL_THUNK_DATA_DLB"}

@@ -1,12 +1,12 @@
 {"/rva":495752,"/size":0,"/vaddr":6442946696,"@id":"??_7?$CLockedIndirectFactoryChild@VCDXGIAdapter@@@@6B@"}
 {"/rva":508080,"/size":0,"/vaddr":6442959024,"@id":"??_C@_0BC@BIKDFCBM@SdbInitDatabaseEx?$AA@"}
 {"/rva":510656,"/size":0,"/vaddr":6442961600,"@id":"??_C@_0CA@MFMGDCBA@D3DKMTOpenSynchronizationObject?$AA@"}
-{"/rva":467856,"/size":0,"/vaddr":6442918800,"@id":"?QueryInterface@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":156240,"/size":12,"/vaddr":6442607184,"@id":"?SetPrivateDataInterface@CD3D12Resource@@W7EAAJAEBU_GUID@@PEBUIUnknown@@@Z"}
+{"/rva":467552,"/size":0,"/vaddr":6442918496,"@id":"?QueryInterface@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":156416,"/size":12,"/vaddr":6442607360,"@id":"?SetPrivateDataInterface@CD3D12Resource@@W7EAAJAEBU_GUID@@PEBUIUnknown@@@Z"}
 {"/rva":546328,"/size":0,"/vaddr":6442997272,"@id":"?_TlgEvent@?5??LogDllAttachEvent@CTelemetryHelper@@QEAAXXZ@4U<unnamed-type-_TlgEvent>@?5??12@QEAAXXZ@B"}
 {"/rva":650704,"/size":0,"/vaddr":6443101648,"@id":"?id@?$numpunct@G@std@@2V0locale@2@A"}
 {"/rva":550856,"/size":0,"/vaddr":6443001800,"@id":"CreateDXGIFactory_Stop"}
 {"/rva":550632,"/size":0,"/vaddr":6443001576,"@id":"IDXGISwapChain_SetMaximumFrameLatency_Stop"}
 {"/rva":502488,"/size":0,"/vaddr":6442953432,"@id":"__guard_check_icall_fptr"}
 {"/rva":684384,"/size":0,"/vaddr":6443135328,"@id":"__imp_UnregisterHotKey"}
-{"/rva":148623,"/size":139,"/vaddr":6442599567,"@id":"__imp_load_OpenClipboard"}
+{"/rva":147359,"/size":139,"/vaddr":6442598303,"@id":"__imp_load_OpenClipboard"}

@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":46840,"/size":88,"@id":"??1GameConfigStore@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":15404,"/size":60,"@id":"?GetAdapterLuid@CDXGIOutput@@QEBA?AU_LUID@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":118384,"/size":16,"@id":"?GetDDIHandle@CD3D12Resource@@UEAAJPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":433264,"/size":144,"@id":"?UnregisterVideoMemoryBudgetChangeNotification@CDXGIAdapter@@UEAAXK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":14368,"/size":108,"@id":"_TlgEnableCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":150048,"/size":139,"@id":"__imp_load_SetRestrictedErrorInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":269845,"/size":98,"@id":"`CDXGIOutputDuplication::AcquireNextFrame'::`1'::catch$25"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46632,"/size":88,"@id":"??1GameConfigStore@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15388,"/size":60,"@id":"?GetAdapterLuid@CDXGIOutput@@QEBA?AU_LUID@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":117632,"/size":16,"@id":"?GetDDIHandle@CD3D12Resource@@UEAAJPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":432960,"/size":144,"@id":"?UnregisterVideoMemoryBudgetChangeNotification@CDXGIAdapter@@UEAAXK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14352,"/size":108,"@id":"_TlgEnableCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":148784,"/size":139,"@id":"__imp_load_SetRestrictedErrorInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":269541,"/size":98,"@id":"`CDXGIOutputDuplication::AcquireNextFrame'::`1'::catch$25"}

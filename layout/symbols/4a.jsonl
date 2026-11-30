@@ -1,17 +1,17 @@
-{"/rva":284096,"/size":16,"/vaddr":6442735040,"@id":"??$EqualDMF@$0A@@@YA_NAEBUCDXGIEnumeratedMode@@0@Z"}
-{"/rva":132620,"/size":0,"/vaddr":6442583564,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0MAAAAAAN@@@V?$Valid@$0MAAAACLG@@@V?$Valid@$0MAAAAACC@@@V?$Valid@$0MABOADAE@@@V?$Valid@$0MABOADEC@@@V?$Valid@$0MABOADDJ@@@VNoOp@@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@@@@@YAII@Z"}
+{"/rva":283792,"/size":16,"/vaddr":6442734736,"@id":"??$EqualDMF@$0A@@@YA_NAEBUCDXGIEnumeratedMode@@0@Z"}
+{"/rva":131868,"/size":0,"/vaddr":6442582812,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0MAAAAAAN@@@V?$Valid@$0MAAAACLG@@@V?$Valid@$0MAAAAACC@@@V?$Valid@$0MABOADAE@@@V?$Valid@$0MABOADEC@@@V?$Valid@$0MABOADDJ@@@VNoOp@@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@@@@@YAII@Z"}
 {"/rva":545664,"/size":0,"/vaddr":6442996608,"@id":"??_C@_0BE@JKNEJPPI@ASTC_8X6_UNORM_SRGB?$AA@"}
 {"/rva":506888,"/size":0,"/vaddr":6442957832,"@id":"??_C@_0BF@GADNDGCJ@SetupDiGetClassDevsW?$AA@"}
-{"/rva":153232,"/size":16,"/vaddr":6442604176,"@id":"?AddRef@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@W7EAAKXZ"}
-{"/rva":155056,"/size":16,"/vaddr":6442606000,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WKA@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":155216,"/size":16,"/vaddr":6442606160,"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@WLA@EAAKXZ"}
-{"/rva":379424,"/size":48,"/vaddr":6442830368,"@id":"?SetPrivateDataInterface@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter4@@@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"}
-{"/procedure_size":97,"/rva":131436,"/size":97,"/vaddr":6442582380,"@id":"CDXGISwapChain::CPrepWin32Sentinel::PrepUser"}
+{"/rva":153408,"/size":16,"/vaddr":6442604352,"@id":"?AddRef@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@W7EAAKXZ"}
+{"/rva":155232,"/size":16,"/vaddr":6442606176,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WKA@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":155392,"/size":16,"/vaddr":6442606336,"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@WLA@EAAKXZ"}
+{"/rva":379120,"/size":48,"/vaddr":6442830064,"@id":"?SetPrivateDataInterface@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter4@@@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"}
+{"/procedure_size":97,"/rva":130684,"/size":97,"/vaddr":6442581628,"@id":"CDXGISwapChain::CPrepWin32Sentinel::PrepUser"}
 {"/rva":551848,"/size":0,"/vaddr":6443002792,"@id":"IDXGIAdapter_EnumOutputs2_Start"}
 {"/rva":519880,"/size":0,"/vaddr":6442970824,"@id":"_GUID_0ec870a6_5d7e_4c22_8cfc_5baae07616ed"}
-{"/procedure_size":12,"/rva":454172,"/size":12,"/vaddr":6442905116,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$12"}
-{"/procedure_size":37,"/rva":332638,"/size":37,"/vaddr":6442783582,"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGILightweightDevice>::SetPrivateDataHelper'::`1'::catch$14"}
-{"/procedure_size":12,"/rva":158464,"/size":12,"/vaddr":6442609408,"@id":"`CDXGISwapChain::InitializeSwapChainState'::`1'::dtor$2"}
-{"/procedure_size":12,"/rva":452566,"/size":12,"/vaddr":6442903510,"@id":"`CDelegatingUseCountedObject<CD3D12Resource>::CDelegatingUseCountedObject<CD3D12Resource>'::`1'::dtor$0"}
-{"/procedure_size":155,"/rva":66528,"/size":155,"/vaddr":6442517472,"@id":"std::map<_LUID,bool,std::less<_LUID>,std::allocator<std::pair<_LUID const ,bool> > >::operator[]"}
-{"/rva":625592,"/size":0,"/vaddr":6443076536,"@id":"ext-ms-win-rtcore-gdi-rgn-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/procedure_size":12,"/rva":453868,"/size":12,"/vaddr":6442904812,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$12"}
+{"/procedure_size":37,"/rva":332334,"/size":37,"/vaddr":6442783278,"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGILightweightDevice>::SetPrivateDataHelper'::`1'::catch$14"}
+{"/procedure_size":12,"/rva":158640,"/size":12,"/vaddr":6442609584,"@id":"`CDXGISwapChain::InitializeSwapChainState'::`1'::dtor$2"}
+{"/procedure_size":12,"/rva":452262,"/size":12,"/vaddr":6442903206,"@id":"`CDelegatingUseCountedObject<CD3D12Resource>::CDelegatingUseCountedObject<CD3D12Resource>'::`1'::dtor$0"}
+{"/procedure_size":155,"/rva":65776,"/size":155,"/vaddr":6442516720,"@id":"std::map<_LUID,bool,std::less<_LUID>,std::allocator<std::pair<_LUID const ,bool> > >::operator[]"}
+{"/rva":625496,"/size":0,"/vaddr":6443076440,"@id":"ext-ms-win-rtcore-gdi-rgn-l1-1-0_NULL_THUNK_DATA_DLN"}

@@ -1,21 +1,21 @@
-{"/rva":297732,"/size":396,"/vaddr":6442748676,"@id":"??$_Sort@PEAUCDXGIEnumeratedMode@@_JU?$less@VCDXGIModeDesc@@@std@@@std@@YAXPEAUCDXGIEnumeratedMode@@0_JU?$less@VCDXGIModeDesc@@@0@@Z"}
-{"/rva":118452,"/size":316,"/vaddr":6442569396,"@id":"??1?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@UEAA@XZ"}
+{"/rva":297428,"/size":396,"/vaddr":6442748372,"@id":"??$_Sort@PEAUCDXGIEnumeratedMode@@_JU?$less@VCDXGIModeDesc@@@std@@@std@@YAXPEAUCDXGIEnumeratedMode@@0_JU?$less@VCDXGIModeDesc@@@0@@Z"}
+{"/rva":117700,"/size":316,"/vaddr":6442568644,"@id":"??1?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@UEAA@XZ"}
 {"/rva":544704,"/size":0,"/vaddr":6442995648,"@id":"??_C@_04NPCCNEHM@Y416?$AA@"}
 {"/rva":554728,"/size":0,"/vaddr":6443005672,"@id":"??_C@_08NCLDELP@?4?4?4_HWND?$AA@"}
 {"/rva":513528,"/size":0,"/vaddr":6442964472,"@id":"??_C@_0BN@JLJNLKLK@destination_address_required?$AA@"}
-{"/rva":152912,"/size":16,"/vaddr":6442603856,"@id":"?AddRef@?$CComObject@VCDXGIAdapter@@@ATL@@WEHA@EAAKXZ"}
-{"/rva":14624,"/size":0,"/vaddr":6442465568,"@id":"?CheckHardwareCompositionSupport@CDXGIOutput@@UEAAJPEAI@Z"}
-{"/rva":428064,"/size":32,"/vaddr":6442879008,"@id":"?GetCompositionSurface@CDXGISwapChainDWMLegacy@@UEAAJPEAPEAX@Z"}
-{"/rva":399696,"/size":224,"/vaddr":6442850640,"@id":"?GetFullscreenDesc@CDXGISwapChain@@UEAAJPEAUDXGI_SWAP_CHAIN_FULLSCREEN_DESC@@@Z"}
-{"/rva":42108,"/size":0,"/vaddr":6442493052,"@id":"?StringCbPrintfW@@YAJPEAG_KPEBGZZ"}
+{"/rva":153088,"/size":16,"/vaddr":6442604032,"@id":"?AddRef@?$CComObject@VCDXGIAdapter@@@ATL@@WEHA@EAAKXZ"}
+{"/rva":14608,"/size":0,"/vaddr":6442465552,"@id":"?CheckHardwareCompositionSupport@CDXGIOutput@@UEAAJPEAI@Z"}
+{"/rva":427760,"/size":32,"/vaddr":6442878704,"@id":"?GetCompositionSurface@CDXGISwapChainDWMLegacy@@UEAAJPEAPEAX@Z"}
+{"/rva":399392,"/size":224,"/vaddr":6442850336,"@id":"?GetFullscreenDesc@CDXGISwapChain@@UEAAJPEAUDXGI_SWAP_CHAIN_FULLSCREEN_DESC@@@Z"}
+{"/rva":41996,"/size":0,"/vaddr":6442492940,"@id":"?StringCbPrintfW@@YAJPEAG_KPEBGZZ"}
 {"/rva":496656,"/size":0,"/vaddr":6442947600,"@id":"?_entries@?1??_GetEntries@CDXGIOutputDuplication@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B"}
-{"/rva":264532,"/size":44,"/vaddr":6442715476,"@id":"?length@?$char_traits@D@std@@SA_KPEBD@Z"}
+{"/rva":264228,"/size":44,"/vaddr":6442715172,"@id":"?length@?$char_traits@D@std@@SA_KPEBD@Z"}
 {"/rva":558800,"/size":0,"/vaddr":6443009744,"@id":"AE_LOG"}
-{"/procedure_size":46,"/rva":104540,"/size":46,"/vaddr":6442555484,"@id":"CETWEvent_IDXGIFactory_MakeWindowAssociation::~CETWEvent_IDXGIFactory_MakeWindowAssociation"}
+{"/procedure_size":46,"/rva":103788,"/size":46,"/vaddr":6442554732,"@id":"CETWEvent_IDXGIFactory_MakeWindowAssociation::~CETWEvent_IDXGIFactory_MakeWindowAssociation"}
 {"/rva":551752,"/size":0,"/vaddr":6443002696,"@id":"IDXGISwapChainPartner_SetDestSize_Stop"}
-{"/procedure_size":58,"/rva":136140,"/size":58,"/vaddr":6442587084,"@id":"StringCchCopyW"}
-{"/rva":141952,"/size":68,"/vaddr":6442592896,"@id":"_DllMainCRTStartup"}
+{"/procedure_size":58,"/rva":135388,"/size":58,"/vaddr":6442586332,"@id":"StringCchCopyW"}
+{"/rva":140688,"/size":68,"/vaddr":6442591632,"@id":"_DllMainCRTStartup"}
 {"/rva":551192,"/size":0,"/vaddr":6443002136,"@id":"_GUID_79b9d5f2_879e_4b89_b798_79e47598030c"}
-{"/rva":630064,"/size":0,"/vaddr":6443081008,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-registry-l1-1-0"}
-{"/procedure_size":12,"/rva":158886,"/size":12,"/vaddr":6442609830,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGISwapChain4>::SetPrivateDataHelper'::`1'::dtor$3"}
-{"/procedure_size":38,"/rva":382768,"/size":38,"/vaddr":6442833712,"@id":"wil::details::lambda_call<<lambda_7309058108ccf5c8b757d109e911d927> >::~lambda_call<<lambda_7309058108ccf5c8b757d109e911d927> >"}
+{"/rva":629968,"/size":0,"/vaddr":6443080912,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-registry-l1-1-0"}
+{"/procedure_size":12,"/rva":159062,"/size":12,"/vaddr":6442610006,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGISwapChain4>::SetPrivateDataHelper'::`1'::dtor$3"}
+{"/procedure_size":38,"/rva":382464,"/size":38,"/vaddr":6442833408,"@id":"wil::details::lambda_call<<lambda_7309058108ccf5c8b757d109e911d927> >::~lambda_call<<lambda_7309058108ccf5c8b757d109e911d927> >"}
