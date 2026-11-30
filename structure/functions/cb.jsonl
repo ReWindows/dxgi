@@ -10,4 +10,5 @@
 {"@id":"McGenEventUnregister_EtwEventUnregister","symbol_ids":["McGenEventUnregister_EtwEventUnregister"]}
 {"@id":"__imp_load_MsgWaitForMultipleObjects","symbol_ids":["__imp_load_MsgWaitForMultipleObjects"]}
 {"@id":"`CDXGIFactory::DumpObject'::`1'::dtor$0","symbol_ids":["`CDXGIFactory::DumpObject'::`1'::dtor$0","`CDXGISwapChain::CreateEffectsD3D12DeviceAndQueue'::`1'::dtor$6","`SREffectRenderPassDx12::CShaderResourceBuilder::MakeSysMemHeapAndResource'::`1'::dtor$2"]}
+{"@id":"`My_EnumDisplaySettingsExW'::`1'::dtor$0","symbol_ids":["`My_EnumDisplaySettingsExW'::`1'::dtor$0"]}
 {"@id":"`std::vector<unsigned long,std::allocator<unsigned long> >::_Emplace_reallocate<unsigned long const &>'::`1'::catch$0","symbol_ids":["`std::vector<unsigned long,std::allocator<unsigned long> >::_Emplace_reallocate<unsigned long const &>'::`1'::catch$0"]}

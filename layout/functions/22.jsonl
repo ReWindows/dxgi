@@ -1,15 +1,15 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":751924,"/size":12,"@id":"<lambda_5cc498264bf0869366fed44667e553da>::<lambda_5cc498264bf0869366fed44667e553da>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":551956,"/size":176,"@id":"??$ReportFailure_Msg@$01@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@1PEAD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":656764,"/size":296,"@id":"??$_Resize_reallocate@U_Value_init_tag@std@@@?$vector@V?$CComPtr@UID3D12Fence@@@ATL@@V?$allocator@V?$CComPtr@UID3D12Fence@@@ATL@@@std@@@std@@AEAAX_KAEBU_Value_init_tag@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":558724,"/size":84,"@id":"??4?$ComPtr@UIDCompositionDevice@@@WRL@Microsoft@@QEAAAEAV012@AEBV012@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":136816,"/size":704,"@id":"?CheckPresentDurationSupport@CDXGISwapChain@@UEAAJIPEAI0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":169168,"/size":156,"@id":"?CreateInstance@?$CUseCountedObject@VCD3D12Resource@@@@SAXAEBUTConstructorArgs@CD3D12Resource@@PEAUILockOwner@@PEAX2AEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":717600,"/size":76,"@id":"?Flush@CHDRConverter@@UEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":609168,"/size":16,"@id":"?GetBuffer@CDXGISwapChain@@WHI@EAAJIAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":633436,"/size":180,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_TIPAddUsedFeatureStates@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":179180,"/size":344,"@id":"?LogCreateSwapChainEvent@CDXGITelemetryHelper@@QEAAXPEAVCDXGIAdapter@@PEAUIUnknown@@PEBUDXGI_SWAP_CHAIN_DESC@@PEAPEAUIDXGISwapChain@@J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":122016,"/size":32,"@id":"?Unlock@CAtlModule@ATL@@UEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":70304,"/size":25,"@id":"ATL::`dynamic initializer for '_AtlBaseModule''"}
-{"/cfg_edges":[],"/instructions":[],"/rva":851204,"/size":40,"@id":"AslpFileMappingGetFileKind$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":503141,"/size":18,"@id":"__imp_load_QueryDirectXDatabase1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":830466,"/size":12,"@id":"`FullscreenWatchdogThreadWorker'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":743476,"/size":12,"@id":"<lambda_5cc498264bf0869366fed44667e553da>::<lambda_5cc498264bf0869366fed44667e553da>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":542676,"/size":176,"@id":"??$ReportFailure_Msg@$01@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@1PEAD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":647516,"/size":296,"@id":"??$_Resize_reallocate@U_Value_init_tag@std@@@?$vector@V?$CComPtr@UID3D12Fence@@@ATL@@V?$allocator@V?$CComPtr@UID3D12Fence@@@ATL@@@std@@@std@@AEAAX_KAEBU_Value_init_tag@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":549444,"/size":84,"@id":"??4?$ComPtr@UIDCompositionDevice@@@WRL@Microsoft@@QEAAAEAV012@AEBV012@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":136096,"/size":704,"@id":"?CheckPresentDurationSupport@CDXGISwapChain@@UEAAJIPEAI0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":168448,"/size":156,"@id":"?CreateInstance@?$CUseCountedObject@VCD3D12Resource@@@@SAXAEBUTConstructorArgs@CD3D12Resource@@PEAUILockOwner@@PEAX2AEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":709152,"/size":76,"@id":"?Flush@CHDRConverter@@UEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":600784,"/size":16,"@id":"?GetBuffer@CDXGISwapChain@@WHI@EAAJIAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":624480,"/size":176,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_TIPAddUsedFeatureStates@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":178460,"/size":344,"@id":"?LogCreateSwapChainEvent@CDXGITelemetryHelper@@QEAAXPEAVCDXGIAdapter@@PEAUIUnknown@@PEBUDXGI_SWAP_CHAIN_DESC@@PEAPEAUIDXGISwapChain@@J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":121296,"/size":32,"@id":"?Unlock@CAtlModule@ATL@@UEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":69584,"/size":25,"@id":"ATL::`dynamic initializer for '_AtlBaseModule''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":842760,"/size":40,"@id":"AslpFileMappingGetFileKind$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":494021,"/size":18,"@id":"__imp_load_QueryDirectXDatabase1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":822018,"/size":12,"@id":"`FullscreenWatchdogThreadWorker'::`1'::dtor$0"}

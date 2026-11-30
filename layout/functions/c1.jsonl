@@ -1,9 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":607952,"/size":352,"@id":"?EnumOutputByLuid@CDXGIFactory@@UEAAJU_LUID@@AEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":441408,"/size":144,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_IdSwapChainUserModeSync@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":22316,"/size":64,"@id":"?ThrowFailure@@YAXJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":280352,"/size":160,"@id":"?WilApiImpl_GetFeatureVariant@details@wil@@YAIIW4FEATURE_CHANGE_TIME@@PEAIPEAH2@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":260992,"/size":3096,"@id":"DXGIReportAdapterConfiguration"}
-{"/cfg_edges":[],"/instructions":[],"/rva":686908,"/size":20,"@id":"Feature_CompatPreallocatedVelocity64251980__private_IsEnabledFallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":73428,"/size":109,"@id":"GetSwapChainFromHwnd"}
-{"/cfg_edges":[],"/instructions":[],"/rva":468548,"/size":140,"@id":"McTemplateU0ppF6_EtwEventWriteTransfer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":847704,"/size":12,"@id":"`<lambda_90af1088b8d25291c5793fec8f4e12c6>::operator()'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":599568,"/size":352,"@id":"?EnumOutputByLuid@CDXGIFactory@@UEAAJU_LUID@@AEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21596,"/size":64,"@id":"?ThrowFailure@@YAXJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":272432,"/size":160,"@id":"?WilApiImpl_GetFeatureVariant@details@wil@@YAIIW4FEATURE_CHANGE_TIME@@PEAIPEAH2@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":253072,"/size":3096,"@id":"DXGIReportAdapterConfiguration"}
+{"/cfg_edges":[],"/instructions":[],"/rva":678460,"/size":20,"@id":"Feature_CompatPreallocatedVelocity64251980__private_IsEnabledFallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":72708,"/size":109,"@id":"GetSwapChainFromHwnd"}
+{"/cfg_edges":[],"/instructions":[],"/rva":459368,"/size":140,"@id":"McTemplateU0ppF6_EtwEventWriteTransfer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":839224,"/size":12,"@id":"`<lambda_90af1088b8d25291c5793fec8f4e12c6>::operator()'::`1'::dtor$2"}

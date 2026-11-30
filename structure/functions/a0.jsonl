@@ -11,7 +11,6 @@
 {"@id":"?Release@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@UEAAKXZ","symbol_ids":["?Release@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@UEAAKXZ"]}
 {"@id":"?Release@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@W7EAAKXZ","symbol_ids":["?Release@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@W7EAAKXZ"]}
 {"@id":"?WriteEffectApplicableFlag@CModule@@QEAAXW4DXGI_EFFECT_TYPE@@@Z","symbol_ids":["?WriteEffectApplicableFlag@CModule@@QEAAXW4DXGI_EFFECT_TYPE@@@Z"]}
-{"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_IddCx_1_11_D3d12@@@details@wil@@QEAA_NW4ReportingKind@3@@Z","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_IddCx_1_11_D3d12@@@details@wil@@QEAA_NW4ReportingKind@3@@Z"]}
 {"@id":"?current@slim_source_location@impl@winrt@@SA?AU123@IQEBD0@Z","symbol_ids":["?current@slim_source_location@impl@winrt@@SA?AU123@IQEBD0@Z"]}
 {"@id":"Feature_4095108409__private_IsEnabledFallback","symbol_ids":["Feature_4095108409__private_IsEnabledFallback"]}
 {"@id":"__imp_load_CreateDCW","symbol_ids":["__imp_load_CreateDCW"]}

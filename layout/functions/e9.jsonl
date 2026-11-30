@@ -1,21 +1,21 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":323128,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_WAITFORSYNCHRONIZATIONOBJECTFROMCPU const *)>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":362580,"/size":40,"@id":"??0EffectCreationInfo@CModule@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":535680,"/size":108,"@id":"??1CETWEvent_IDXGIOutput_GetDisplaySurfaceData@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":507580,"/size":64,"@id":"??1ResultException@wil@@UEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":342840,"/size":148,"@id":"??4?$CComPtr@UID3D12Fence@@@ATL@@QEAAPEAUID3D12Fence@@PEAU2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":507888,"/size":64,"@id":"??_E?$__base@$$A6AXAEBUAUTOHDR_STRENGTH_WNF@@@Z@__function@wistd@@UEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":13520,"/size":600,"@id":"?BltRegion@CDXGISwapChain@@QEAAXPEAUIDXGIResource@@0PEBUSUBRESOURCE_BLT_MAP@@PEAUHRGN__@@PEBUtagPOINT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":772000,"/size":132,"@id":"?GetAspectRatioCorrectDimensions@@YAXAEBI000PEAUtagRECT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":404352,"/size":32,"@id":"?GetMultiplaneOverlayCaps@CDXGISwapChainDWMLegacy@@UEAAJPEAUDXGI_MULTIPLANE_OVERLAY_CAPS@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":476452,"/size":128,"@id":"?LogMultiSwapChainPresentEvent@CDXGITelemetryHelper@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":614912,"/size":16,"@id":"?QueryInterface@?$CComObject@VCDXGIFactory@@@ATL@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":615568,"/size":16,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WHI@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":405444,"/size":160,"@id":"?ReleaseRedirectionSurface@CDXGISwapChain@@IEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":546672,"/size":140,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_ConfAccImp@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":577280,"/size":76,"@id":"?Resolve@?$weak_ref@$00$00@impl@winrt@@UEAAHAEBUguid@3@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":473392,"/size":180,"@id":"?ReturnCreatedFence@CD3D12Device@@AEAAJJPEAUID3D12Fence@@_NAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":584020,"/size":88,"@id":"?_Insert_new_node_before@?$_Hash@V?$_Umap_traits@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@Vany@std@@V?$_Uhash_compare@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@U?$hash@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@std@@U?$equal_to@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@5@@5@V?$allocator@U?$pair@QEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@Vany@std@@@std@@@5@$0A@@std@@@std@@IEAAPEAU?$_List_node@U?$pair@QEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@Vany@std@@@std@@PEAX@2@_KQEAU32@1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":588108,"/size":76,"@id":"?create_unique_key@reg@wil@@YA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAUHKEY__@@P6AJPEAU1@@Z$1?RegCloseKey@@YAJ0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@2@PEAUHKEY__@@PEBGW4key_access@12@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":684392,"/size":20,"@id":"Feature_CompatPreallocatedVelocity55922060__private_IsEnabledFallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":503823,"/size":18,"@id":"__imp_load_RegisterUserSettingChangedCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":844832,"/size":59,"@id":"`std::vector<winrt::apartment_context,std::allocator<winrt::apartment_context> >::_Emplace_reallocate<winrt::apartment_context const &>'::`1'::catch$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":315208,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_WAITFORSYNCHRONIZATIONOBJECTFROMCPU const *)>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":354692,"/size":40,"@id":"??0EffectCreationInfo@CModule@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":526560,"/size":108,"@id":"??1CETWEvent_IDXGIOutput_GetDisplaySurfaceData@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":498460,"/size":64,"@id":"??1ResultException@wil@@UEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":334920,"/size":148,"@id":"??4?$CComPtr@UID3D12Fence@@@ATL@@QEAAPEAUID3D12Fence@@PEAU2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":498768,"/size":64,"@id":"??_E?$__base@$$A6AXAEBUAUTOHDR_STRENGTH_WNF@@@Z@__function@wistd@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12800,"/size":600,"@id":"?BltRegion@CDXGISwapChain@@QEAAXPEAUIDXGIResource@@0PEBUSUBRESOURCE_BLT_MAP@@PEAUHRGN__@@PEBUtagPOINT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":763552,"/size":132,"@id":"?GetAspectRatioCorrectDimensions@@YAXAEBI000PEAUtagRECT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":399152,"/size":32,"@id":"?GetMultiplaneOverlayCaps@CDXGISwapChainDWMLegacy@@UEAAJPEAUDXGI_MULTIPLANE_OVERLAY_CAPS@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":467340,"/size":128,"@id":"?LogMultiSwapChainPresentEvent@CDXGITelemetryHelper@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":606528,"/size":16,"@id":"?QueryInterface@?$CComObject@VCDXGIFactory@@@ATL@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":607184,"/size":16,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WHI@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":400164,"/size":160,"@id":"?ReleaseRedirectionSurface@CDXGISwapChain@@IEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":537488,"/size":140,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_ConfAccImp@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":568816,"/size":76,"@id":"?Resolve@?$weak_ref@$00$00@impl@winrt@@UEAAHAEBUguid@3@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":464212,"/size":180,"@id":"?ReturnCreatedFence@CD3D12Device@@AEAAJJPEAUID3D12Fence@@_NAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":575716,"/size":88,"@id":"?_Insert_new_node_before@?$_Hash@V?$_Umap_traits@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@Vany@std@@V?$_Uhash_compare@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@U?$hash@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@std@@U?$equal_to@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@5@@5@V?$allocator@U?$pair@QEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@Vany@std@@@std@@@5@$0A@@std@@@std@@IEAAPEAU?$_List_node@U?$pair@QEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@Vany@std@@@std@@PEAX@2@_KQEAU32@1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":579804,"/size":76,"@id":"?create_unique_key@reg@wil@@YA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAUHKEY__@@P6AJPEAU1@@Z$1?RegCloseKey@@YAJ0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@2@PEAUHKEY__@@PEBGW4key_access@12@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":675944,"/size":20,"@id":"Feature_CompatPreallocatedVelocity55922060__private_IsEnabledFallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":494703,"/size":18,"@id":"__imp_load_RegisterUserSettingChangedCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":836192,"/size":59,"@id":"`std::vector<winrt::apartment_context,std::allocator<winrt::apartment_context> >::_Emplace_reallocate<winrt::apartment_context const &>'::`1'::catch$4"}

@@ -6593,30 +6593,6 @@ inline void CHDRConverter_vslot_7_Reset(void* self) {
 }
 
 // Slot 0; identity_ambiguous=false; ABI-equivalent=true.
-inline void std___Ref_count_obj2_class_RenderPassDx12__CGrfxPipelineState_vslot_0_Destroy(void* self) {
-    using Fn = void (*)(void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[0]));
-    function_ptr(self);
-}
-
-// Slot 1; identity_ambiguous=true; ABI-equivalent=true.
-inline void std___Ref_count_obj2_class_RenderPassDx12__CGrfxPipelineState_vslot_1_abi_equivalent(void* self) {
-    using Fn = void (*)(void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[1]));
-    function_ptr(self);
-}
-
-// Slot 2; identity_ambiguous=true; ABI-equivalent=true.
-[[nodiscard]] inline void* std___Ref_count_obj2_class_RenderPassDx12__CGrfxPipelineState_vslot_2_abi_equivalent(void* self, std::uint32_t p0) {
-    using Fn = void* (*)(void*, std::uint32_t);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[2]));
-    return function_ptr(self, p0);
-}
-
-// Slot 0; identity_ambiguous=false; ABI-equivalent=true.
 inline void std___Ref_count_obj2_class_RenderPassDx12__CShaderResourceBuilderDx12_vslot_0_Destroy(void* self) {
     using Fn = void (*)(void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
@@ -6634,6 +6610,30 @@ inline void std___Ref_count_obj2_class_RenderPassDx12__CShaderResourceBuilderDx1
 
 // Slot 2; identity_ambiguous=true; ABI-equivalent=true.
 [[nodiscard]] inline void* std___Ref_count_obj2_class_RenderPassDx12__CShaderResourceBuilderDx12_vslot_2_abi_equivalent(void* self, std::uint32_t p0) {
+    using Fn = void* (*)(void*, std::uint32_t);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[2]));
+    return function_ptr(self, p0);
+}
+
+// Slot 0; identity_ambiguous=false; ABI-equivalent=true.
+inline void std___Ref_count_obj2_class_RenderPassDx12__CGrfxPipelineState_vslot_0_Destroy(void* self) {
+    using Fn = void (*)(void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[0]));
+    function_ptr(self);
+}
+
+// Slot 1; identity_ambiguous=true; ABI-equivalent=true.
+inline void std___Ref_count_obj2_class_RenderPassDx12__CGrfxPipelineState_vslot_1_abi_equivalent(void* self) {
+    using Fn = void (*)(void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[1]));
+    function_ptr(self);
+}
+
+// Slot 2; identity_ambiguous=true; ABI-equivalent=true.
+[[nodiscard]] inline void* std___Ref_count_obj2_class_RenderPassDx12__CGrfxPipelineState_vslot_2_abi_equivalent(void* self, std::uint32_t p0) {
     using Fn = void* (*)(void*, std::uint32_t);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[2]));

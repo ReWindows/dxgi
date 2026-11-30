@@ -17,5 +17,5 @@
 {"@id":"AslRegistryBuildMachinePath","symbol_ids":["AslRegistryBuildMachinePath"]}
 {"@id":"__imp_load_RoUnregisterForApartmentShutdown","symbol_ids":["__imp_load_RoUnregisterForApartmentShutdown"]}
 {"@id":"`CDXGISwapChain::SetMaximumFrameLatency'::`2'::SAPIETWHelper::~SAPIETWHelper","symbol_ids":["`CDXGISwapChain::SetMaximumFrameLatency'::`2'::SAPIETWHelper::~SAPIETWHelper"]}
-{"@id":"`CModule::IsSystemOrNonGameProcess'::`1'::dtor$10","symbol_ids":["`CModule::IsSystemOrNonGameProcess'::`1'::dtor$10","`CModule::IsSystemOrNonGameProcess'::`1'::dtor$11","`CModule::IsSystemOrNonGameProcess'::`1'::dtor$12","`CModule::IsSystemOrNonGameProcess'::`1'::dtor$13","`CModule::IsSystemOrNonGameProcess'::`1'::dtor$8","`CModule::IsSystemOrNonGameProcess'::`1'::dtor$9","`My_EnumDisplaySettingsExW'::`1'::dtor$0"]}
+{"@id":"`CModule::IsSystemOrNonGameProcess'::`1'::dtor$10","symbol_ids":["`CModule::IsSystemOrNonGameProcess'::`1'::dtor$10","`CModule::IsSystemOrNonGameProcess'::`1'::dtor$11","`CModule::IsSystemOrNonGameProcess'::`1'::dtor$12","`CModule::IsSystemOrNonGameProcess'::`1'::dtor$13","`CModule::IsSystemOrNonGameProcess'::`1'::dtor$8","`CModule::IsSystemOrNonGameProcess'::`1'::dtor$9"]}
 {"@id":"`CopySrcToStagingSurface'::`1'::dtor$5","symbol_ids":["`CopySrcToStagingSurface'::`1'::dtor$5"]}

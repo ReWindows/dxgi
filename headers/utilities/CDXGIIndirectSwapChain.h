@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 39 member(s).
+// Reconstructed from dxgi.dll by Windissect. 38 member(s).
 class CDXGIIndirectSwapChain {
 public:
     // Category: Method | Source: PDB Internal
@@ -89,9 +89,6 @@ private:
     // Category: Method | Source: PDB Internal
     // Symbol: ?Create@CDXGIIndirectSwapChain@@AEAAXPEBU_SECURITY_ATTRIBUTES@@KPEBGKPEAPEAUIDXGIResource@@PEAXPEAPEAUID3D12Resource@@@Z
     void Create(_SECURITY_ATTRIBUTES const *, unsigned long, unsigned short const *, unsigned long, IDXGIResource * *, void *, ID3D12Resource * *);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?DoesDeviceSupportWddm2@CDXGIIndirectSwapChain@@AEAA_NXZ
-    bool DoesDeviceSupportWddm2();
     // Category: Method | Source: PDB Internal
     // Symbol: ?EnsureTextureTableSize@CDXGIIndirectSwapChain@@AEAAJI_N@Z
     long EnsureTextureTableSize(unsigned int, bool);

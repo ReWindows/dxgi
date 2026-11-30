@@ -13,6 +13,5 @@
 {"@id":"`CD3D12Device::PresentExtended'::`1'::catch$15","symbol_ids":["`CD3D12Device::PresentExtended'::`1'::catch$15"]}
 {"@id":"`CDXGIFactory::MakeWindowAssociation'::`1'::dtor$1","symbol_ids":["`CDXGIFactory::MakeWindowAssociation'::`1'::dtor$1"]}
 {"@id":"`CDXGIOutput::CheckOverlaySupport'::`1'::catch$11","symbol_ids":["`CDXGIOutput::CheckOverlaySupport'::`1'::catch$11"]}
-{"@id":"`CDXGISwapChain::BindToDwm'::`1'::dtor$0","symbol_ids":["`CDXGISwapChain::BindToDwm'::`1'::dtor$0","`CDXGISwapChain::InitCrossAdapterFence'::`1'::dtor$0"]}
 {"@id":"`CLazyModule::CLazyModule'::`1'::dtor$8","symbol_ids":["`CLazyModule::CLazyModule'::`1'::dtor$8"]}
 {"@id":"`DXGICreateLightweightDeviceForAdapter'::`1'::catch$2","symbol_ids":["`DXGICreateLightweightDeviceForAdapter'::`1'::catch$2"]}
