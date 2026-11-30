@@ -1,19 +1,19 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":330512,"/size":32,"@id":"?CloserDMF@?$CCloserDMF@$00@@UEBA_NAEBVCDXGIModeDesc@@0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":417256,"/size":820,"@id":"?CreateWindowedProxy@CDXGISwapChain@@IEAAXPEBI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":423792,"/size":108,"@id":"?GetCurrentCommandQueue@CDXGISwapChain@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":127632,"/size":16,"@id":"?GetHMonitor@CDXGIHMDEmulatedOutput@@UEAAPEAUHMONITOR__@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":126420,"/size":48,"@id":"?InitializeSwapChainCompositionState@CDXGISwapChain@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38272,"/size":76,"@id":"?IsModernApp@@YAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":166688,"/size":16,"@id":"?Release@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WFI@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":444524,"/size":180,"@id":"?ShouldTerminateOnIndirectStall@CDXGISwapChain@@AEAA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":533432,"/size":308,"@id":"AslRegistryGetKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":604836,"/size":140,"@id":"SdbpReadMappedData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":153916,"/size":18,"@id":"__imp_load_SubtractRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":338243,"/size":12,"@id":"`ATL::CComObject<CDXGIOutputDuplication>::CreateInstance'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":186051,"/size":61,"@id":"`CDXGIFactory::CreateSoftwareAdapter'::`1'::catch$6"}
-{"/cfg_edges":[],"/instructions":[],"/rva":428094,"/size":12,"@id":"`CDXGISwapChain::IsIndirectUsingPrimaries'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":182593,"/size":12,"@id":"`CDriverBlockList::IsAdapterBlocked'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":178521,"/size":12,"@id":"`NotificationRegistry::RegisterEvent'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":187568,"/size":12,"@id":"`dynamic atexit destructor for 'g_DirectXSdb''"}
-{"/cfg_edges":[],"/instructions":[],"/rva":4832,"/size":12,"@id":"`dynamic initializer for 'g_DirectXSdb''"}
-{"/cfg_edges":[],"/instructions":[],"/rva":179043,"/size":23,"@id":"`std::_Uninit_move<DISPLAYCONFIG_MODE_INFO *,DISPLAYCONFIG_MODE_INFO *,std::allocator<DISPLAYCONFIG_MODE_INFO>,DISPLAYCONFIG_MODE_INFO>'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":331184,"/size":32,"@id":"?CloserDMF@?$CCloserDMF@$00@@UEBA_NAEBVCDXGIModeDesc@@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":417928,"/size":820,"@id":"?CreateWindowedProxy@CDXGISwapChain@@IEAAXPEBI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":424464,"/size":108,"@id":"?GetCurrentCommandQueue@CDXGISwapChain@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":126896,"/size":16,"@id":"?GetHMonitor@CDXGIHMDEmulatedOutput@@UEAAPEAUHMONITOR__@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":125684,"/size":48,"@id":"?InitializeSwapChainCompositionState@CDXGISwapChain@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40128,"/size":76,"@id":"?IsModernApp@@YAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":167952,"/size":16,"@id":"?Release@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WFI@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":445196,"/size":180,"@id":"?ShouldTerminateOnIndirectStall@CDXGISwapChain@@AEAA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":534712,"/size":308,"@id":"AslRegistryGetKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":606116,"/size":140,"@id":"SdbpReadMappedData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":153068,"/size":18,"@id":"__imp_load_SubtractRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":338915,"/size":12,"@id":"`ATL::CComObject<CDXGIOutputDuplication>::CreateInstance'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":187289,"/size":61,"@id":"`CDXGIFactory::CreateSoftwareAdapter'::`1'::catch$6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":428766,"/size":12,"@id":"`CDXGISwapChain::IsIndirectUsingPrimaries'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":184257,"/size":12,"@id":"`CDriverBlockList::IsAdapterBlocked'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":179967,"/size":12,"@id":"`NotificationRegistry::RegisterEvent'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":188816,"/size":12,"@id":"`dynamic atexit destructor for 'g_DirectXSdb''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4816,"/size":32,"@id":"`dynamic initializer for 'g_DirectXSdb''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":180483,"/size":23,"@id":"`std::_Uninit_move<DISPLAYCONFIG_MODE_INFO *,DISPLAYCONFIG_MODE_INFO *,std::allocator<DISPLAYCONFIG_MODE_INFO>,DISPLAYCONFIG_MODE_INFO>'::`1'::catch$0"}

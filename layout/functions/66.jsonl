@@ -1,18 +1,18 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":310224,"/size":96,"@id":"??$Sample@$0FI@@@YAXPEAEPEAM@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36848,"/size":171,"@id":"??1?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGIFactory7@@@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":360656,"/size":40,"@id":"??1DCompositionSprite@CLazyModule@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":507960,"/size":72,"@id":"??1TraceLoggingProvider@wil@@MEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":152264,"/size":12,"@id":"??__C@YAXPEAX0_K1P6AX00@ZP6AX0@Z@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":90544,"/size":32,"@id":"?IsRemoteXddmOutput@CDXGIOutput@@QEAA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":70720,"/size":192,"@id":"?NumOutputs@CDXGIAdapter@@QEAAII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":284456,"/size":44,"@id":"?ResultStringSize@details@wil@@YA_KPEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":21672,"/size":84,"@id":"?UnregisterWilFeatureConfigurationChange@details@wil@@YAXPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":406136,"/size":164,"@id":"?push_back@?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@QEAAXAEBUSAdapterDesc@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":356980,"/size":200,"@id":"McTemplateU0pqqqqqq_EtwEventWriteTransfer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":485596,"/size":83,"@id":"ScopeExit<<lambda_cb495fc412b160a1037eb8bc6b3a731b> >::~ScopeExit<<lambda_cb495fc412b160a1037eb8bc6b3a731b> >"}
-{"/cfg_edges":[],"/instructions":[],"/rva":153934,"/size":139,"@id":"__imp_load_EnumDisplayDevicesW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":493643,"/size":12,"@id":"`CD3D12Device::GetCaps'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":411097,"/size":12,"@id":"`CDXGISwapChain::AddUseBuffer'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":177885,"/size":27,"@id":"`CDXGISwapChain::CPrepWin32Sentinel::~CPrepWin32Sentinel'::`1'::catch$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":381542,"/size":12,"@id":"`std::_Unguarded_partition<SAdapterDesc *>'::`1'::dtor$12"}
-{"/cfg_edges":[],"/instructions":[],"/rva":183168,"/size":12,"@id":"`wil::details_abi::FeatureStateData::RecordFeatureUsage'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":310896,"/size":96,"@id":"??$Sample@$0FI@@@YAXPEAEPEAM@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38704,"/size":171,"@id":"??1?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGIFactory7@@@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":361328,"/size":40,"@id":"??1DCompositionSprite@CLazyModule@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":508632,"/size":72,"@id":"??1TraceLoggingProvider@wil@@MEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":151416,"/size":12,"@id":"??__C@YAXPEAX0_K1P6AX00@ZP6AX0@Z@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":91280,"/size":32,"@id":"?IsRemoteXddmOutput@CDXGIOutput@@QEAA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":72192,"/size":192,"@id":"?NumOutputs@CDXGIAdapter@@QEAAII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":285120,"/size":44,"@id":"?ResultStringSize@details@wil@@YA_KPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21656,"/size":84,"@id":"?UnregisterWilFeatureConfigurationChange@details@wil@@YAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":406808,"/size":164,"@id":"?push_back@?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@QEAAXAEBUSAdapterDesc@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":357652,"/size":200,"@id":"McTemplateU0pqqqqqq_EtwEventWriteTransfer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":486268,"/size":83,"@id":"ScopeExit<<lambda_cb495fc412b160a1037eb8bc6b3a731b> >::~ScopeExit<<lambda_cb495fc412b160a1037eb8bc6b3a731b> >"}
+{"/cfg_edges":[],"/instructions":[],"/rva":153086,"/size":139,"@id":"__imp_load_EnumDisplayDevicesW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":494315,"/size":12,"@id":"`CD3D12Device::GetCaps'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":411769,"/size":12,"@id":"`CDXGISwapChain::AddUseBuffer'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":179149,"/size":27,"@id":"`CDXGISwapChain::CPrepWin32Sentinel::~CPrepWin32Sentinel'::`1'::catch$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":382214,"/size":12,"@id":"`std::_Unguarded_partition<SAdapterDesc *>'::`1'::dtor$12"}
+{"/cfg_edges":[],"/instructions":[],"/rva":184832,"/size":12,"@id":"`wil::details_abi::FeatureStateData::RecordFeatureUsage'::`1'::dtor$0"}

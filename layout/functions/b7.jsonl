@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":505252,"/size":20,"@id":"??$?0PEAX$$V@?$unique_any_t@V?$unique_storage@U?$handle_null_resource_policy@P6AHPEAX@Z$1?CloseHandle@@YAH0@Z@details@wil@@@details@wil@@@wil@@QEAA@$$QEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":309036,"/size":625,"@id":"??$GetDisplayModeListImpl@UDXGI_MODE_DESC@@@CDXGIOutput@@QEAAJW4DXGI_FORMAT@@IPEAIPEAUDXGI_MODE_DESC@@_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":164400,"/size":16,"@id":"?AddRef@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WHI@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":129968,"/size":630,"@id":"?FinalRelease@CDXGISwapChain@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":128432,"/size":16,"@id":"?UCAddUse@?$CUseCountedObject@VCD3D12Fence@@@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":356008,"/size":68,"@id":"?linearToGamma@@YAMM@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":161071,"/size":18,"@id":"__imp_load_GetApplicationUserModelId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":423561,"/size":12,"@id":"`CDXGISwapChain::GetContainingOutputImpl'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":505924,"/size":20,"@id":"??$?0PEAX$$V@?$unique_any_t@V?$unique_storage@U?$handle_null_resource_policy@P6AHPEAX@Z$1?CloseHandle@@YAH0@Z@details@wil@@@details@wil@@@wil@@QEAA@$$QEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":309708,"/size":625,"@id":"??$GetDisplayModeListImpl@UDXGI_MODE_DESC@@@CDXGIOutput@@QEAAJW4DXGI_FORMAT@@IPEAIPEAUDXGI_MODE_DESC@@_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":165664,"/size":16,"@id":"?AddRef@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WHI@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129232,"/size":630,"@id":"?FinalRelease@CDXGISwapChain@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127696,"/size":16,"@id":"?UCAddUse@?$CUseCountedObject@VCD3D12Fence@@@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":356680,"/size":68,"@id":"?linearToGamma@@YAMM@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":160223,"/size":18,"@id":"__imp_load_GetApplicationUserModelId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":424233,"/size":12,"@id":"`CDXGISwapChain::GetContainingOutputImpl'::`1'::dtor$3"}

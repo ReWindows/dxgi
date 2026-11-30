@@ -1,14 +1,14 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":291924,"/size":60,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAACG@@@V?$Valid@$0IIHKAAAB@@@VNoOp@@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@@@VDXGIContractHrBase@@@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":122132,"/size":92,"@id":"?FindBasicRender@CDXGIFactory@@AEAAXAEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":351168,"/size":256,"@id":"?GetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGIFactory7@@@@UEAAJAEBU_GUID@@PEAIPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45892,"/size":154,"@id":"?OpenAdapter@CDXGIAdapter@@IEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":469408,"/size":432,"@id":"?ReleaseBuffer@CDXGIIndirectSwapChain@@UEAAJIPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":116936,"/size":124,"@id":"?Set@CPrivateData@@IEAAXPEBXII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":110864,"/size":80,"@id":"?_Chain@?$CMTUseCountedObjectRootEx@UILockOwner@@@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":127536,"/size":16,"@id":"?_GetEntries@CDXGIOutput@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":373128,"/size":80,"@id":"?_Lrotate@?$_Tree@V?$_Tmap_traits@U?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@U?$less@U?$pair@U_LUID@@_K@std@@@2@V?$allocator@U?$pair@$$CBU?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@@std@@@2@$0A@@std@@@std@@IEAAXPEAU?$_Tree_node@U?$pair@$$CBU?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@@std@@PEAX@2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":564432,"/size":104,"@id":"AslpFileVerBlockGetValueOffset"}
-{"/cfg_edges":[],"/instructions":[],"/rva":575200,"/size":264,"@id":"SdbpOpenNthLocalDatabase"}
-{"/cfg_edges":[],"/instructions":[],"/rva":156958,"/size":18,"@id":"__imp_load_RemovePropW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":436814,"/size":12,"@id":"`CDXGISwapChain::ReleaseRedirectionSurface'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":182918,"/size":32,"@id":"`std::_List_buy<CDXGIOutput *,std::allocator<CDXGIOutput *> >::_Buynode<CDXGIOutput * const &>'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":292596,"/size":60,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAACG@@@V?$Valid@$0IIHKAAAB@@@VNoOp@@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@@@VDXGIContractHrBase@@@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":121396,"/size":92,"@id":"?FindBasicRender@CDXGIFactory@@AEAAXAEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":351840,"/size":256,"@id":"?GetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGIFactory7@@@@UEAAJAEBU_GUID@@PEAIPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47364,"/size":154,"@id":"?OpenAdapter@CDXGIAdapter@@IEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":470080,"/size":432,"@id":"?ReleaseBuffer@CDXGIIndirectSwapChain@@UEAAJIPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32608,"/size":124,"@id":"?Set@CPrivateData@@IEAAXPEBXII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":111696,"/size":80,"@id":"?_Chain@?$CMTUseCountedObjectRootEx@UILockOwner@@@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":126800,"/size":16,"@id":"?_GetEntries@CDXGIOutput@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":373800,"/size":80,"@id":"?_Lrotate@?$_Tree@V?$_Tmap_traits@U?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@U?$less@U?$pair@U_LUID@@_K@std@@@2@V?$allocator@U?$pair@$$CBU?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@@std@@@2@$0A@@std@@@std@@IEAAXPEAU?$_Tree_node@U?$pair@$$CBU?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@@std@@PEAX@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":565712,"/size":104,"@id":"AslpFileVerBlockGetValueOffset"}
+{"/cfg_edges":[],"/instructions":[],"/rva":576480,"/size":264,"@id":"SdbpOpenNthLocalDatabase"}
+{"/cfg_edges":[],"/instructions":[],"/rva":156110,"/size":18,"@id":"__imp_load_RemovePropW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":437486,"/size":12,"@id":"`CDXGISwapChain::ReleaseRedirectionSurface'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":184582,"/size":32,"@id":"`std::_List_buy<CDXGIOutput *,std::allocator<CDXGIOutput *> >::_Buynode<CDXGIOutput * const &>'::`1'::catch$0"}

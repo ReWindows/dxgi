@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":324288,"/size":76,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0MAAAAAAN@@@V?$Valid@$0MAAAACLG@@@V?$Valid@$0MABOAAAG@@@V?$Valid@$0MABOAAAF@@@V?$Valid@$0MABOAAAM@@@VNoOp@@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@@@@@YAII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":128484,"/size":96,"@id":"??1ProxyFlipInfo@CDXGISwapChain@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43824,"/size":57,"@id":"??2@YAPEAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":165616,"/size":16,"@id":"?GetDevice@CDXGISwapChain@@WGA@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35184,"/size":120,"@id":"?IsEnabled@?$CTelemetryThrottler@$01@@QEAA_NI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":478200,"/size":626,"@id":"?LogDXGI2FactoryCreateAttempt@CDXGITelemetryHelper@@QEAAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":366624,"/size":224,"@id":"?RecordHRESULTAlwaysLongWideMessage@@YAJJPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":156778,"/size":18,"@id":"__imp_load_DefWindowProcA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":324960,"/size":76,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0MAAAAAAN@@@V?$Valid@$0MAAAACLG@@@V?$Valid@$0MABOAAAG@@@V?$Valid@$0MABOAAAF@@@V?$Valid@$0MABOAAAM@@@VNoOp@@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@@@@@YAII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127748,"/size":96,"@id":"??1ProxyFlipInfo@CDXGISwapChain@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41288,"/size":57,"@id":"??2@YAPEAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":166880,"/size":16,"@id":"?GetDevice@CDXGISwapChain@@WGA@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37040,"/size":120,"@id":"?IsEnabled@?$CTelemetryThrottler@$01@@QEAA_NI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":478872,"/size":626,"@id":"?LogDXGI2FactoryCreateAttempt@CDXGITelemetryHelper@@QEAAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":367296,"/size":224,"@id":"?RecordHRESULTAlwaysLongWideMessage@@YAJJPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":155930,"/size":18,"@id":"__imp_load_DefWindowProcA"}

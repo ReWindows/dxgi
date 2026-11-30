@@ -4,6 +4,7 @@
 {"@id":"?DoesProcessHaveAnyAdapterBlockList@@YAHXZ","symbol_ids":["?DoesProcessHaveAnyAdapterBlockList@@YAHXZ"]}
 {"@id":"?InitMutex@CDXGIMutexInSeparateThread@@QEAAJPEBG@Z","symbol_ids":["?InitMutex@CDXGIMutexInSeparateThread@@QEAAJPEBG@Z"]}
 {"@id":"?InitializeSwapChainBuffers@CDXGISwapChain@@QEAAXAEBUTConstructorArgs@1@@Z","symbol_ids":["?InitializeSwapChainBuffers@CDXGISwapChain@@QEAAXAEBUTConstructorArgs@1@@Z","CDXGISwapChain::InitializeSwapChainBuffers"]}
+{"@id":"?lock_exclusive@srwlock@wil@@QEAA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?ReleaseSRWLockExclusive@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@2@XZ","symbol_ids":["?lock_exclusive@srwlock@wil@@QEAA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?ReleaseSRWLockExclusive@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@2@XZ"]}
 {"@id":"?name@_System_error_category@std@@UEBAPEBDXZ","symbol_ids":["?name@_System_error_category@std@@UEBAPEBDXZ"]}
 {"@id":"__imp_load_CreateCompatibleDC","symbol_ids":["__imp_load_CreateCompatibleDC"]}
 {"@id":"`ATL::CComObject<CDXGILightweightDevice>::CreateInstance'::`1'::catch$1","symbol_ids":["`ATL::CComObject<CDXGILightweightDevice>::CreateInstance'::`1'::catch$1"]}

@@ -1,16 +1,16 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":501232,"/size":304,"@id":"??1CD3D12Resource@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":453920,"/size":48,"@id":"?CheckPresentDurationSupport@CDXGISwapChainDWMLegacy@@UEAAJIPEAI0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":501904,"/size":304,"@id":"??1CD3D12Resource@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":454592,"/size":48,"@id":"?CheckPresentDurationSupport@CDXGISwapChainDWMLegacy@@UEAAJIPEAI0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":12704,"/size":39,"@id":"?ConvertComputePreemptionEnum@@YA?AW4DXGI_COMPUTE_PREEMPTION_GRANULARITY@@W4_D3DKMDT_COMPUTE_PREEMPTION_GRANULARITY@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":427188,"/size":44,"@id":"?HDRMetaDataTypeToDDI@@YA?AW4_D3DDDI_HDR_METADATA_TYPE@@W4DXGI_HDR_METADATA_TYPE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24084,"/size":481,"@id":"?LogCreateSwapChainEvent_Worker@CDXGITelemetryHelper@@AEAAXPEAVCDXGIAdapter@@PEAUIUnknown@@PEBUDXGI_SWAP_CHAIN_DESC_INTERNAL@@1JW4DXGI_TLM_CREATE_SWAP_CHAIN_API@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":452736,"/size":16,"@id":"?ResolveSharedResource@CD3D12Device@@UEAAXPEAUIDXGIResource@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":459520,"/size":112,"@id":"?UnregisterStereoStatus@CDXGIFactory@@UEAAXK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40940,"/size":100,"@id":"?_Buynode0@?$_List_alloc@$0A@U?$_List_base_types@PEAVCDXGIFactory@@V?$allocator@PEAVCDXGIFactory@@@std@@@std@@@std@@QEAAPEAU?$_List_node@PEAVCDXGIFactory@@PEAX@2@PEAU32@0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":453052,"/size":155,"@id":"?resize@?$vector@_KV?$allocator@_K@std@@@std@@QEAAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":451752,"/size":436,"@id":"McTemplateU0puuPR2ppqqqqtxPR2pxuu_EtwEventWriteTransfer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":504800,"/size":273,"@id":"ProxyWndProc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":575464,"/size":761,"@id":"SdbGetItemFromItemRef"}
-{"/cfg_edges":[],"/instructions":[],"/rva":606696,"/size":44,"@id":"SdbGetPathSystemSdb"}
-{"/cfg_edges":[],"/instructions":[],"/rva":607728,"/size":60,"@id":"SdbpCleanupUserSDBCache"}
-{"/cfg_edges":[],"/instructions":[],"/rva":162800,"/size":80,"@id":"__chkstk"}
-{"/cfg_edges":[],"/instructions":[],"/rva":178839,"/size":32,"@id":"`std::vector<DISPLAYCONFIG_MODE_INFO,std::allocator<DISPLAYCONFIG_MODE_INFO> >::resize'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":427860,"/size":44,"@id":"?HDRMetaDataTypeToDDI@@YA?AW4_D3DDDI_HDR_METADATA_TYPE@@W4DXGI_HDR_METADATA_TYPE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24068,"/size":481,"@id":"?LogCreateSwapChainEvent_Worker@CDXGITelemetryHelper@@AEAAXPEAVCDXGIAdapter@@PEAUIUnknown@@PEBUDXGI_SWAP_CHAIN_DESC_INTERNAL@@1JW4DXGI_TLM_CREATE_SWAP_CHAIN_API@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":453408,"/size":16,"@id":"?ResolveSharedResource@CD3D12Device@@UEAAXPEAUIDXGIResource@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":460192,"/size":112,"@id":"?UnregisterStereoStatus@CDXGIFactory@@UEAAXK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43256,"/size":96,"@id":"?_Buynode0@?$_List_alloc@$0A@U?$_List_base_types@PEAVCDXGIFactory@@V?$allocator@PEAVCDXGIFactory@@@std@@@std@@@std@@QEAAPEAU?$_List_node@PEAVCDXGIFactory@@PEAX@2@PEAU32@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":453724,"/size":155,"@id":"?resize@?$vector@_KV?$allocator@_K@std@@@std@@QEAAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":452424,"/size":436,"@id":"McTemplateU0puuPR2ppqqqqtxPR2pxuu_EtwEventWriteTransfer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":505472,"/size":273,"@id":"ProxyWndProc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":576744,"/size":761,"@id":"SdbGetItemFromItemRef"}
+{"/cfg_edges":[],"/instructions":[],"/rva":607976,"/size":44,"@id":"SdbGetPathSystemSdb"}
+{"/cfg_edges":[],"/instructions":[],"/rva":609008,"/size":60,"@id":"SdbpCleanupUserSDBCache"}
+{"/cfg_edges":[],"/instructions":[],"/rva":164064,"/size":80,"@id":"__chkstk"}
+{"/cfg_edges":[],"/instructions":[],"/rva":180279,"/size":32,"@id":"`std::vector<DISPLAYCONFIG_MODE_INFO,std::allocator<DISPLAYCONFIG_MODE_INFO> >::resize'::`1'::catch$0"}

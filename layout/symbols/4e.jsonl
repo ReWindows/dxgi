@@ -1,19 +1,19 @@
-{"/rva":697032,"/size":0,"/vaddr":6443147976,"@id":"??_C@_0BC@HELPDOMD@D24_UNORM_S8_UINT@"}
+{"/rva":697384,"/size":0,"/vaddr":6443148328,"@id":"??_C@_0BC@HELPDOMD@D24_UNORM_S8_UINT@"}
 {"/rva":664880,"/size":0,"/vaddr":6443115824,"@id":"??_C@_0BE@MPJPGCEO@bad?5file?5descriptor@"}
-{"/rva":732856,"/size":0,"/vaddr":6443183800,"@id":"??_C@_0BK@FFANNGGM@Failed?5to?5read?5value?5type@"}
-{"/rva":726376,"/size":0,"/vaddr":6443177320,"@id":"??_C@_0BO@GDMLKCJC@AslpFileQuery16BitDescription@"}
-{"/rva":741152,"/size":0,"/vaddr":6443192096,"@id":"??_C@_0BP@IONBCGJP@AslPathGetLongFileNameLongpath@"}
-{"/rva":723168,"/size":0,"/vaddr":6443174112,"@id":"??_C@_0CH@FEFABNLE@RtlNtPathNameToDosPathName?5fail@"}
-{"/rva":386684,"/size":116,"/vaddr":6442837628,"@id":"?CloseAdapters@CDXGIFactory@@AEAAXAEAU_D3DKMT_ENUMADAPTERS2@@P6AJPEBU_D3DKMT_CLOSEADAPTER@@@Z@Z"}
-{"/rva":68928,"/size":0,"/vaddr":6442519872,"@id":"?NTStatusToHResult@@YAJJ@Z"}
-{"/rva":104232,"/size":248,"/vaddr":6442555176,"@id":"?NonCachedIsRemoteDevice@@YA_JXZ"}
-{"/rva":353884,"/size":0,"/vaddr":6442804828,"@id":"?SetPrivateDataHelper@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGIFactory7@@@@IEAAJAEBU_GUID@@IPEBXI@Z"}
-{"/rva":446164,"/size":344,"/vaddr":6442897108,"@id":"?TransformDirtyRegions@CDXGISwapChain@@QEAAXAEAU_D3DKMT_DIRTYREGIONS@@PEBUtagRECT@@@Z"}
-{"/procedure_size":58,"/rva":125712,"/size":58,"/vaddr":6442576656,"@id":"CDXGISwapChain::GetMultiplaneOverlayCaps"}
-{"/procedure_size":129,"/rva":41040,"/size":129,"/vaddr":6442491984,"@id":"CompatValue"}
-{"/rva":706400,"/size":0,"/vaddr":6443157344,"@id":"IDXGISwapChain_GetDesc_Start"}
-{"/procedure_size":27,"/rva":354546,"/size":27,"/vaddr":6442805490,"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIFactory7>::SetPrivateDataHelper'::`1'::catch$13"}
-{"/procedure_size":12,"/rva":422844,"/size":12,"/vaddr":6442873788,"@id":"`GetContainedOutputHwnd'::`1'::dtor$0"}
-{"/procedure_size":78,"/rva":180167,"/size":78,"/vaddr":6442631111,"@id":"`std::_Uninit_move<SAdapterDesc *,SAdapterDesc *,std::allocator<SAdapterDesc>,SAdapterDesc>'::`1'::catch$1"}
-{"/rva":162678,"/size":12,"/vaddr":6442613622,"@id":"ceilf"}
-{"/rva":152429,"/size":19,"/vaddr":6442603373,"@id":"memmove"}
+{"/rva":732808,"/size":0,"/vaddr":6443183752,"@id":"??_C@_0BK@FFANNGGM@Failed?5to?5read?5value?5type@"}
+{"/rva":726440,"/size":0,"/vaddr":6443177384,"@id":"??_C@_0BO@GDMLKCJC@AslpFileQuery16BitDescription@"}
+{"/rva":741224,"/size":0,"/vaddr":6443192168,"@id":"??_C@_0BP@IONBCGJP@AslPathGetLongFileNameLongpath@"}
+{"/rva":723104,"/size":0,"/vaddr":6443174048,"@id":"??_C@_0CH@FEFABNLE@RtlNtPathNameToDosPathName?5fail@"}
+{"/rva":387356,"/size":116,"/vaddr":6442838300,"@id":"?CloseAdapters@CDXGIFactory@@AEAAXAEAU_D3DKMT_ENUMADAPTERS2@@P6AJPEBU_D3DKMT_CLOSEADAPTER@@@Z@Z"}
+{"/rva":70400,"/size":0,"/vaddr":6442521344,"@id":"?NTStatusToHResult@@YAJJ@Z"}
+{"/rva":105064,"/size":248,"/vaddr":6442556008,"@id":"?NonCachedIsRemoteDevice@@YA_JXZ"}
+{"/rva":354556,"/size":0,"/vaddr":6442805500,"@id":"?SetPrivateDataHelper@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGIFactory7@@@@IEAAJAEBU_GUID@@IPEBXI@Z"}
+{"/rva":446836,"/size":344,"/vaddr":6442897780,"@id":"?TransformDirtyRegions@CDXGISwapChain@@QEAAXAEAU_D3DKMT_DIRTYREGIONS@@PEBUtagRECT@@@Z"}
+{"/procedure_size":58,"/rva":124976,"/size":58,"/vaddr":6442575920,"@id":"CDXGISwapChain::GetMultiplaneOverlayCaps"}
+{"/procedure_size":129,"/rva":43744,"/size":129,"/vaddr":6442494688,"@id":"CompatValue"}
+{"/rva":706752,"/size":0,"/vaddr":6443157696,"@id":"IDXGISwapChain_GetDesc_Start"}
+{"/procedure_size":27,"/rva":355218,"/size":27,"/vaddr":6442806162,"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIFactory7>::SetPrivateDataHelper'::`1'::catch$13"}
+{"/procedure_size":12,"/rva":423516,"/size":12,"/vaddr":6442874460,"@id":"`GetContainedOutputHwnd'::`1'::dtor$0"}
+{"/procedure_size":78,"/rva":182185,"/size":78,"/vaddr":6442633129,"@id":"`std::_Uninit_move<SAdapterDesc *,SAdapterDesc *,std::allocator<SAdapterDesc>,SAdapterDesc>'::`1'::catch$1"}
+{"/rva":163942,"/size":12,"/vaddr":6442614886,"@id":"ceilf"}
+{"/rva":151581,"/size":19,"/vaddr":6442602525,"@id":"memmove"}

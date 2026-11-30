@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 8 member(s).
+// Reconstructed from dxgi.dll by Windissect. 9 member(s).
 class SdbHelper {
 public:
     // Category: Accessor | Source: PDB Internal
@@ -22,6 +22,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?ReleaseDatabase@SdbHelper@@QEAAXXZ
     void ReleaseDatabase();
+    // Category: Ctor | Source: PDB Internal
+    // Symbol: ??0SdbHelper@@QEAA@XZ
+    SdbHelper();
 private:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetDirectXDatabaseFullPath@SdbHelper@@AEAAJW4DX_DB_SOURCE@@PEAGIP6AXJPEBD2H@Z@Z
