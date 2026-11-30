@@ -5,7 +5,6 @@
 {"@id":"?MonitorEnumProc@CDXGIOutput@@CAHPEAUHMONITOR__@@PEAUHDC__@@PEAUtagRECT@@_J@Z","symbol_ids":["?MonitorEnumProc@CDXGIOutput@@CAHPEAUHMONITOR__@@PEAUHDC__@@PEAUtagRECT@@_J@Z"]}
 {"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_eFSE_OnByDefaultWithPromotion@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_eFSE_OnByDefaultWithPromotion@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
-{"@id":"?wil_details_FeatureReporting_RecordUsageInCache@@YA?AUwil_details_RecordUsageResult@@PEAUwil_details_FeatureReportingCache@@W4wil_details_ServiceReportingKind@@II@Z","symbol_ids":["?wil_details_FeatureReporting_RecordUsageInCache@@YA?AUwil_details_RecordUsageResult@@PEAUwil_details_FeatureReportingCache@@W4wil_details_ServiceReportingKind@@II@Z","wil_details_FeatureReporting_RecordUsageInCache"]}
 {"@id":"AslFileMappingGetImageTypeEx$filt$0","symbol_ids":["AslFileMappingGetImageTypeEx$filt$0"]}
 {"@id":"SdbpResolveMatchingFile","symbol_ids":["SdbpResolveMatchingFile"]}
 {"@id":"`CD3D12Device::PresentExtended'::`1'::dtor$2","symbol_ids":["`CD3D12Device::PresentExtended'::`1'::dtor$2"]}

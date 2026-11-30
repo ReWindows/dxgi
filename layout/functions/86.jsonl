@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":316592,"/size":16,"@id":"??$UnspecifiedDMF@$02@@YA_NAEBVCDXGIModeDesc@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44328,"/size":232,"@id":"??0?$CComObject@VCDXGIFactory@@@ATL@@QEAA@PEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":382096,"/size":108,"@id":"??1CETWEvent_IDXGIFactory_GetWindowAssociation@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":486000,"/size":36,"@id":"?CheckDirectFlipSupport@CD3D12Device@@UEAAJIPEAUIDXGIResource@@0PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":86268,"/size":164,"@id":"?DriverSupportsKernelOverlayCaps@CDXGIOutput@@QEAA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":133504,"/size":24,"@id":"?GetParent@CDXGIOutput@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":86440,"/size":55,"@id":"?IsMPOAllowed@CDXGIOutput@@QEAA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":496874,"/size":12,"@id":"`CD3D12Device::PresentExtended'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":402296,"/size":12,"@id":"`CDXGIFactory::TryCreateWatchdogThread'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":185876,"/size":12,"@id":"`CDXGIOutput::ReleaseOwnershipImpl'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":370494,"/size":12,"@id":"`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$7"}
-{"/cfg_edges":[],"/instructions":[],"/rva":188240,"/size":32,"@id":"`std::_List_alloc<0,std::_List_base_types<std::pair<SGuid const ,CPrivateData>,std::allocator<std::pair<SGuid const ,CPrivateData> > > >::_Buynode0'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":317104,"/size":16,"@id":"??$UnspecifiedDMF@$02@@YA_NAEBVCDXGIModeDesc@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44136,"/size":232,"@id":"??0?$CComObject@VCDXGIFactory@@@ATL@@QEAA@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":382144,"/size":108,"@id":"??1CETWEvent_IDXGIFactory_GetWindowAssociation@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":486032,"/size":36,"@id":"?CheckDirectFlipSupport@CD3D12Device@@UEAAJIPEAUIDXGIResource@@0PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":84556,"/size":164,"@id":"?DriverSupportsKernelOverlayCaps@CDXGIOutput@@QEAA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132112,"/size":24,"@id":"?GetParent@CDXGIOutput@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":84728,"/size":55,"@id":"?IsMPOAllowed@CDXGIOutput@@QEAA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":496906,"/size":12,"@id":"`CD3D12Device::PresentExtended'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":402344,"/size":12,"@id":"`CDXGIFactory::TryCreateWatchdogThread'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":188644,"/size":12,"@id":"`CDXGIOutput::ReleaseOwnershipImpl'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":371006,"/size":12,"@id":"`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$7"}
+{"/cfg_edges":[],"/instructions":[],"/rva":191152,"/size":32,"@id":"`std::_List_alloc<0,std::_List_base_types<std::pair<SGuid const ,CPrivateData>,std::allocator<std::pair<SGuid const ,CPrivateData> > > >::_Buynode0'::`1'::catch$0"}

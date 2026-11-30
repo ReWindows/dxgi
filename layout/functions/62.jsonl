@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":152220,"/size":132,"@id":"??0?$CComCachedTearOffObject@VCDXGISwapChainDWMLegacy@@@ATL@@QEAA@PEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":53856,"/size":558,"@id":"??4SAdapterDesc@@QEAAAEAU0@$$QEAU0@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":484672,"/size":64,"@id":"??_E?$CUseCountedObject@VCD3D12Fence@@@@UEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":129328,"/size":153,"@id":"?EnumAdapters@CDXGIFactory@@UEAAJIPEAPEAUIDXGIAdapter@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":173584,"/size":16,"@id":"?GetBuffer@CDXGISwapChain@@WFI@EAAJIAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":84932,"/size":88,"@id":"?OnTimer@EnabledStateManager@details@wil@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":68560,"/size":84,"@id":"?PerfClass@SAdapterDesc@@QEBA?AW4ADAPTER_PERFORMANCE_CLASS@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":450432,"/size":32,"@id":"?QueryInterface@?$TComObject@VCD3D12Device@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":151852,"/size":132,"@id":"??0?$CComCachedTearOffObject@VCDXGISwapChainDWMLegacy@@@ATL@@QEAA@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":53664,"/size":558,"@id":"??4SAdapterDesc@@QEAAAEAU0@$$QEAU0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":484704,"/size":64,"@id":"??_E?$CUseCountedObject@VCD3D12Fence@@@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127856,"/size":153,"@id":"?EnumAdapters@CDXGIFactory@@UEAAJIPEAPEAUIDXGIAdapter@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":176352,"/size":16,"@id":"?GetBuffer@CDXGISwapChain@@WFI@EAAJIAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":77996,"/size":88,"@id":"?OnTimer@EnabledStateManager@details@wil@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":68368,"/size":84,"@id":"?PerfClass@SAdapterDesc@@QEBA?AW4ADAPTER_PERFORMANCE_CLASS@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":450464,"/size":32,"@id":"?QueryInterface@?$TComObject@VCD3D12Device@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"}

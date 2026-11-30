@@ -1,6 +1,6 @@
 {"@id":"??0CLazyModule@@QEAA@XZ","symbol_ids":["??0CLazyModule@@QEAA@XZ","CLazyModule::CLazyModule"]}
 {"@id":"??0FeatureStateManager@details@wil@@QEAA@XZ","symbol_ids":["??0FeatureStateManager@details@wil@@QEAA@XZ"]}
-{"@id":"??1RawUsageIndex@details_abi@wil@@QEAA@XZ","symbol_ids":["??1RawUsageIndex@details_abi@wil@@QEAA@XZ"]}
+{"@id":"??1RawUsageIndex@details_abi@wil@@QEAA@XZ","symbol_ids":["??1RawUsageIndex@details_abi@wil@@QEAA@XZ","wil::details_abi::RawUsageIndex::~RawUsageIndex"]}
 {"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_2DListQueries@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_2DListQueries@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
 {"@id":"?GetDirectFlipAddRefedOutput@CDXGISwapChain@@IEAA?AV?$CComPtr@UIDXGIOutput@@@ATL@@XZ","symbol_ids":["?GetDirectFlipAddRefedOutput@CDXGISwapChain@@IEAA?AV?$CComPtr@UIDXGIOutput@@@ATL@@XZ","CDXGISwapChain::GetDirectFlipAddRefedOutput"]}
 {"@id":"?GetSize@UsageIndexProperty@details_abi@wil@@QEBA_KXZ","symbol_ids":["?GetSize@UsageIndexProperty@details_abi@wil@@QEBA_KXZ","wil::details_abi::UsageIndexProperty::GetSize"]}

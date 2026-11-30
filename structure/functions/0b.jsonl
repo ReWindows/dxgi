@@ -1,6 +1,5 @@
 {"@id":"??$StretchScanline@$0FH@$0FH@@@YAXPEAEII0II@Z","symbol_ids":["??$StretchScanline@$0FH@$0FH@@@YAXPEAEII0II@Z","??$StretchScanline@$0FH@$0FI@@@YAXPEAEII0II@Z","??$StretchScanline@$0FH@$0FL@@@YAXPEAEII0II@Z","??$StretchScanline@$0FL@$0FH@@@YAXPEAEII0II@Z","??$StretchScanline@$0FL@$0FI@@@YAXPEAEII0II@Z","??$StretchScanline@$0FL@$0FL@@@YAXPEAEII0II@Z"]}
 {"@id":"?CreateReference@HStringReference@Wrappers@WRL@Microsoft@@AEAAXPEBGII@Z","symbol_ids":["?CreateReference@HStringReference@Wrappers@WRL@Microsoft@@AEAAXPEBGII@Z"]}
-{"@id":"?wil_RtlStagingConfig_RecordFeatureUsage@@YAJIIH@Z","symbol_ids":["?wil_RtlStagingConfig_RecordFeatureUsage@@YAJIIH@Z"]}
 {"@id":"RtlStringCbCopyNW","symbol_ids":["RtlStringCbCopyNW"]}
 {"@id":"`CDXGIOutput::GetOwnerDevice'::`1'::dtor$0","symbol_ids":["`CDXGIOutput::GetOwnerDevice'::`1'::dtor$0"]}
 {"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGISwapChain4>::SetPrivateDataHelper'::`1'::catch$14","symbol_ids":["`CDXGIUseCountedObjectImpl<ILockOwner,IDXGISwapChain4>::SetPrivateDataHelper'::`1'::catch$14"]}

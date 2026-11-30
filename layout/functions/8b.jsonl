@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":324292,"/size":240,"@id":"??0CETWEvent_IDXGIOutput_GetGammaControl@@QEAA@PEAXPEBUDXGI_GAMMA_CONTROL@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":133824,"/size":32,"@id":"?AddRef@?$CComObject@VCDXGIAdapter@@@ATL@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":174320,"/size":16,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":445144,"/size":792,"@id":"?UpdateDirectScanoutEligibilityInfo@CDXGISwapChain@@IEAAXUtagRECT@@W4DXGI_MODE_ROTATION@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":156120,"/size":48,"@id":"?_Syserror_map@std@@YAPEBDH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":604052,"/size":68,"@id":"SdbpCheckFromVersion"}
-{"/cfg_edges":[],"/instructions":[],"/rva":496938,"/size":12,"@id":"`CD3D12Device::PresentExtended'::`1'::dtor$3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":190538,"/size":86,"@id":"`CDXGIFactory::SampleAdaptersWorker'::`1'::catch$8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":190768,"/size":12,"@id":"`CDXGISwapChain::GetFrameStatisticsCore'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":188184,"/size":32,"@id":"`std::_List_buy<std::pair<SGuid const ,CPrivateData>,std::allocator<std::pair<SGuid const ,CPrivateData> > >::_Buynode<std::pair<_GUID,CPrivateData> >'::`1'::catch$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":324804,"/size":240,"@id":"??0CETWEvent_IDXGIOutput_GetGammaControl@@QEAA@PEAXPEBUDXGI_GAMMA_CONTROL@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132432,"/size":32,"@id":"?AddRef@?$CComObject@VCDXGIAdapter@@@ATL@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":177088,"/size":16,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":445176,"/size":792,"@id":"?UpdateDirectScanoutEligibilityInfo@CDXGISwapChain@@IEAAXUtagRECT@@W4DXGI_MODE_ROTATION@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":154712,"/size":48,"@id":"?_Syserror_map@std@@YAPEBDH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":603988,"/size":68,"@id":"SdbpCheckFromVersion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":496970,"/size":12,"@id":"`CD3D12Device::PresentExtended'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":193450,"/size":86,"@id":"`CDXGIFactory::SampleAdaptersWorker'::`1'::catch$8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":193680,"/size":12,"@id":"`CDXGISwapChain::GetFrameStatisticsCore'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":191096,"/size":32,"@id":"`std::_List_buy<std::pair<SGuid const ,CPrivateData>,std::allocator<std::pair<SGuid const ,CPrivateData> > >::_Buynode<std::pair<_GUID,CPrivateData> >'::`1'::catch$2"}

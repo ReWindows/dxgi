@@ -12,3 +12,4 @@
 {"@id":"SdbpCleanupForExclusiveMatch","symbol_ids":["SdbpCleanupForExclusiveMatch"]}
 {"@id":"__imp_load_GetWindowDisplayAffinity","symbol_ids":["__imp_load_GetWindowDisplayAffinity"]}
 {"@id":"`CDXGIFactory::CreateSoftwareAdapter'::`1'::dtor$1","symbol_ids":["`CDXGIFactory::CreateSoftwareAdapter'::`1'::dtor$1","`CDXGIFactory::MakeWindowAssociation'::`1'::dtor$2"]}
+{"@id":"wil_details_RtlSubscribeWnfStateChangeNotification","symbol_ids":["wil_details_RtlSubscribeWnfStateChangeNotification"]}

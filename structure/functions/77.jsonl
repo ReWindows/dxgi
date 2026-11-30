@@ -9,3 +9,4 @@
 {"@id":"SdbpCleanupLocalDatabaseSupport","symbol_ids":["SdbpCleanupLocalDatabaseSupport"]}
 {"@id":"`CD3D12Device::OpenSharedResource1'::`1'::dtor$0","symbol_ids":["`CD3D12Device::OpenSharedResource1'::`1'::dtor$0"]}
 {"@id":"`CDXGISwapChain::ValidateResizeBuffers'::`1'::dtor$3","symbol_ids":["`CDXGISwapChain::ValidateResizeBuffers'::`1'::dtor$3"]}
+{"@id":"wil_details_StagingConfig_Free","symbol_ids":["wil_details_StagingConfig_Free"]}

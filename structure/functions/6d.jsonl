@@ -2,6 +2,7 @@
 {"@id":"??0CETWEvent_IDXGIFactory_CreateSwapChain@@QEAA@PEAXPEBUIUnknown@@PEBUDXGI_SWAP_CHAIN_DESC@@PEBQEAUIDXGISwapChain@@@Z","symbol_ids":["??0CETWEvent_IDXGIFactory_CreateSwapChain@@QEAA@PEAXPEBUIUnknown@@PEBUDXGI_SWAP_CHAIN_DESC@@PEBQEAUIDXGISwapChain@@@Z"]}
 {"@id":"??1CD3D12Device@@QEAA@XZ","symbol_ids":["??1CD3D12Device@@QEAA@XZ"]}
 {"@id":"??1CPrivateData@@QEAA@XZ","symbol_ids":["??1CPrivateData@@QEAA@XZ","CPrivateData::~CPrivateData"]}
+{"@id":"?AcquireBufferNormal@CDXGISwapChain@@QEAAXXZ","symbol_ids":["?AcquireBufferNormal@CDXGISwapChain@@QEAAXXZ","CDXGISwapChain::AcquireBufferNormal"]}
 {"@id":"?AddRef@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WFI@EAAKXZ","symbol_ids":["?AddRef@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WFI@EAAKXZ","?AddRef@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WFI@EAAKXZ"]}
 {"@id":"?Blt@CDXGISwapChainWrapper@@QEAAXPEAUIDXGIDeviceInternal3@@PEAUIDXGIResource@@1K@Z","symbol_ids":["?Blt@CDXGISwapChainWrapper@@QEAAXPEAUIDXGIDeviceInternal3@@PEAUIDXGIResource@@1K@Z"]}
 {"@id":"?CheckFlipRedirected@CDXGISwapChain@@QEAAXXZ","symbol_ids":["?CheckFlipRedirected@CDXGISwapChain@@QEAAXXZ","CDXGISwapChain::CheckFlipRedirected"]}

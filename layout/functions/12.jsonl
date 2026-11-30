@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":317232,"/size":144,"@id":"??$WritePixel@$0FF@@@YAXPEAEPEBM@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":289612,"/size":80,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAHAAFH@@@V?$Valid@$0IIHKAACG@@@V?$Valid@$0IIHKAAAB@@@V?$Valid@$0IIHKAAAE@@@VNoOp@@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@@@VDXGIContractHrBase@@@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":359064,"/size":184,"@id":"?AcquireExclusiveModeMutex@CModule@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":78864,"/size":133,"@id":"?Record@UsageIndexes@details_abi@wil@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":302544,"/size":28,"@id":"?SetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput6@@@@UEAAJAEBU_GUID@@IPEBX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":195584,"/size":5,"@id":"ATL::`dynamic atexit destructor for '_AtlWinModule''"}
-{"/cfg_edges":[],"/instructions":[],"/rva":532740,"/size":232,"@id":"AslRegistryGetUInt32_UStr"}
-{"/cfg_edges":[],"/instructions":[],"/rva":160557,"/size":18,"@id":"__imp_load_EnumDisplaySettingsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":317744,"/size":144,"@id":"??$WritePixel@$0FF@@@YAXPEAEPEBM@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":290124,"/size":80,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAHAAFH@@@V?$Valid@$0IIHKAACG@@@V?$Valid@$0IIHKAAAB@@@V?$Valid@$0IIHKAAAE@@@VNoOp@@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@@@VDXGIContractHrBase@@@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":359576,"/size":184,"@id":"?AcquireExclusiveModeMutex@CModule@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":76780,"/size":133,"@id":"?Record@UsageIndexes@details_abi@wil@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":303056,"/size":28,"@id":"?SetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput6@@@@UEAAJAEBU_GUID@@IPEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198368,"/size":5,"@id":"ATL::`dynamic atexit destructor for '_AtlWinModule''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":532676,"/size":232,"@id":"AslRegistryGetUInt32_UStr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":159149,"/size":18,"@id":"__imp_load_EnumDisplaySettingsW"}

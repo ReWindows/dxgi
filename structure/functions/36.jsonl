@@ -12,3 +12,4 @@
 {"@id":"`CDXGIOutput::FillModeDescFromDesktopWithQDC'::`1'::dtor$0","symbol_ids":["`CDXGIOutput::FillModeDescFromDesktopWithQDC'::`1'::dtor$0"]}
 {"@id":"`CDXGISwapChain::BindToDwm'::`1'::dtor$1","symbol_ids":["`CDXGISwapChain::BindToDwm'::`1'::dtor$1"]}
 {"@id":"`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::dtor$6","symbol_ids":["`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::dtor$6"]}
+{"@id":"`wil::details_abi::heap_buffer::ensure'::`1'::dtor$0","symbol_ids":["`wil::details_abi::heap_buffer::ensure'::`1'::dtor$0"]}

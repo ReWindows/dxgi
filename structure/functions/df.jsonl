@@ -5,7 +5,6 @@
 {"@id":"?GetSourceRect@CDXGISwapChain@@UEAAJPEAUtagRECT@@@Z","symbol_ids":["?GetSourceRect@CDXGISwapChain@@UEAAJPEAUtagRECT@@@Z"]}
 {"@id":"?ReportFailure_Win32@details@wil@@YAJPEAXIPEBD110W4FailureType@2@K@Z","symbol_ids":["?ReportFailure_Win32@details@wil@@YAJPEAXIPEBD110W4FailureType@2@K@Z"]}
 {"@id":"?SetMetaData@CDXGIIndirectSwapChain@@UEAAJIPEAXH@Z","symbol_ids":["?SetMetaData@CDXGIIndirectSwapChain@@UEAAJIPEAXH@Z"]}
-{"@id":"?wil_details_NtUpdateWnfStateData@@YAJPEBU__WIL__WNF_STATE_NAME@@PEBXKPEBU__WIL__WNF_TYPE_ID@@1KK@Z","symbol_ids":["?wil_details_NtUpdateWnfStateData@@YAJPEBU__WIL__WNF_STATE_NAME@@PEBXKPEBU__WIL__WNF_TYPE_ID@@1KK@Z"]}
 {"@id":"RtlStringCopyWorkerW","symbol_ids":["RtlStringCopyWorkerW"]}
 {"@id":"RtlUShortAdd","symbol_ids":["RtlUShortAdd"]}
 {"@id":"__DllMainCRTStartup$filt$7","symbol_ids":["__DllMainCRTStartup$filt$7"]}

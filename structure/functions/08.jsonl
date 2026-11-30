@@ -13,3 +13,4 @@
 {"@id":"`AdapterEnumWnfCallback'::`1'::dtor$2","symbol_ids":["`AdapterEnumWnfCallback'::`1'::dtor$2"]}
 {"@id":"`CDXGISwapChain::OnPrintScreen'::`1'::dtor$0","symbol_ids":["`CDXGISwapChain::OnPrintScreen'::`1'::dtor$0"]}
 {"@id":"std::remove_if<std::_Vector_iterator<std::_Vector_val<std::_Simple_types<CDXGIEnumeratedMode> > >,<lambda_bec204ad8990658612c367a265bb9869> >","symbol_ids":["std::remove_if<std::_Vector_iterator<std::_Vector_val<std::_Simple_types<CDXGIEnumeratedMode> > >,<lambda_bec204ad8990658612c367a265bb9869> >"]}
+{"@id":"wil_details_StagingConfig_AreAnyFeaturesConfigured","symbol_ids":["wil_details_StagingConfig_AreAnyFeaturesConfigured"]}

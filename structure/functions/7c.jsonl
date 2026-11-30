@@ -11,3 +11,4 @@
 {"@id":"__imp_load_PeekMessageA","symbol_ids":["__imp_load_PeekMessageA"]}
 {"@id":"__security_check_cookie","symbol_ids":["__security_check_cookie"]}
 {"@id":"`CDXGIFactory::CreateSwapChainImpl'::`1'::dtor$6","symbol_ids":["`CDXGIFactory::CreateSwapChainImpl'::`1'::dtor$6"]}
+{"@id":"wil_RtlStagingConfig_QueryFeatureState","symbol_ids":["wil_RtlStagingConfig_QueryFeatureState"]}

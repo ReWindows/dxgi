@@ -1,15 +1,15 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":479492,"/size":660,"@id":"??$_Unguarded_partition@PEAU?$pair@PEBUSAdapterDesc@@I@std@@VAdapterPerfSorter@@@std@@YA?AU?$pair@PEAU?$pair@PEBUSAdapterDesc@@I@std@@PEAU12@@0@PEAU?$pair@PEBUSAdapterDesc@@I@0@0VAdapterPerfSorter@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":405712,"/size":108,"@id":"??1CETWEvent_IDXGISwapChain_GetFrameStatistics@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":154612,"/size":108,"@id":"??8@YA_NAEBUDXGI_DDI_MODE_DESC@@0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":277748,"/size":628,"@id":"?GetFailureLogString@wil@@YAJPEAG_KAEBUFailureInfo@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":147048,"/size":92,"@id":"?IsFullscreenDDAAllowed@CDXGISwapChain@@IEAA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":397668,"/size":80,"@id":"?IsWindowCloaked@@YAHPEAUHWND__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":295776,"/size":336,"@id":"?MapDesktopSurface@CDXGIOutputDuplication@@UEAAJPEAUDXGI_MAPPED_RECT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":283608,"/size":280,"@id":"?SetLastError@ThreadLocalData@details_abi@wil@@QEAAXAEBUFailureInfo@3@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":131984,"/size":52,"@id":"?Unlock@ObjectLock@?$CMTUseCountedObjectRootEx@UILockOwner@@@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":616680,"/size":352,"@id":"AslPathIsOnRemovableMedia"}
-{"/cfg_edges":[],"/instructions":[],"/rva":571812,"/size":468,"@id":"SdbpGetPermLayersInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":291739,"/size":12,"@id":"`CDXGIOutputDuplication::AcquireNextFrame'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":429482,"/size":12,"@id":"`CDXGISwapChain::PrepareWindowedBltPresent'::`1'::dtor$3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":190786,"/size":19,"@id":"`SAdapterDesc::SAdapterDesc'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":377399,"/size":12,"@id":"`std::_Med3<SAdapterDesc *>'::`1'::dtor$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":479524,"/size":660,"@id":"??$_Unguarded_partition@PEAU?$pair@PEBUSAdapterDesc@@I@std@@VAdapterPerfSorter@@@std@@YA?AU?$pair@PEAU?$pair@PEBUSAdapterDesc@@I@std@@PEAU12@@0@PEAU?$pair@PEBUSAdapterDesc@@I@0@0VAdapterPerfSorter@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":405760,"/size":108,"@id":"??1CETWEvent_IDXGISwapChain_GetFrameStatistics@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":153204,"/size":108,"@id":"??8@YA_NAEBUDXGI_DDI_MODE_DESC@@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":279316,"/size":628,"@id":"?GetFailureLogString@wil@@YAJPEAG_KAEBUFailureInfo@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":147860,"/size":92,"@id":"?IsFullscreenDDAAllowed@CDXGISwapChain@@IEAA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":397716,"/size":80,"@id":"?IsWindowCloaked@@YAHPEAUHWND__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":296288,"/size":336,"@id":"?MapDesktopSurface@CDXGIOutputDuplication@@UEAAJPEAUDXGI_MAPPED_RECT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":285192,"/size":280,"@id":"?SetLastError@ThreadLocalData@details_abi@wil@@QEAAXAEBUFailureInfo@3@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":130688,"/size":52,"@id":"?Unlock@ObjectLock@?$CMTUseCountedObjectRootEx@UILockOwner@@@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":616616,"/size":352,"@id":"AslPathIsOnRemovableMedia"}
+{"/cfg_edges":[],"/instructions":[],"/rva":571748,"/size":468,"@id":"SdbpGetPermLayersInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":292251,"/size":12,"@id":"`CDXGIOutputDuplication::AcquireNextFrame'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":429514,"/size":12,"@id":"`CDXGISwapChain::PrepareWindowedBltPresent'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":193698,"/size":19,"@id":"`SAdapterDesc::SAdapterDesc'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":377447,"/size":12,"@id":"`std::_Med3<SAdapterDesc *>'::`1'::dtor$4"}

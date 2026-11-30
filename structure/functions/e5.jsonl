@@ -9,3 +9,4 @@
 {"@id":"`CDestructionNotifier::Destroy'::`1'::dtor$0","symbol_ids":["`CDestructionNotifier::Destroy'::`1'::dtor$0"]}
 {"@id":"`CDriverBlockList::CDriverBlockList'::`1'::dtor$1","symbol_ids":["`CDriverBlockList::CDriverBlockList'::`1'::dtor$1"]}
 {"@id":"`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$3","symbol_ids":["`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$3"]}
+{"@id":"wil_details_RtlRegisterFeatureConfigurationChangeNotification","symbol_ids":["wil_details_RtlRegisterFeatureConfigurationChangeNotification"]}

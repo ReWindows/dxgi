@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":316252,"/size":148,"@id":"??$StretchScanline@$0FJ@$0FH@@@YAXPEAEII0II@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":405008,"/size":84,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAHAAFH@@@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAAEAAC@@@V?$Valid@$0IAAAEAAD@@@VNoOp@@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@@@V?$Valid@$0IAAHAAAO@@@V?$Valid@$0IIHGABHM@@@V?$Valid@$0IIHKAAAF@@@VNoOp@@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@@@@@YAII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":451664,"/size":64,"@id":"?CheckMultiplaneOverlaySupport@CDXGISwapChainDWMLegacy@@UEAAJIPEBUDXGI_CHECK_MULTIPLANEOVERLAYSUPPORT_PLANE_INFO@@PEAH1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":517392,"/size":68,"@id":"?Free@RtlNameValueArray@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":426228,"/size":52,"@id":"?IsVariableRefreshRateOverrideEligible@CDXGISwapChain@@IEAA_NI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":475236,"/size":252,"@id":"?LogCreateSwapChainForCompositionEvent@CDXGITelemetryHelper@@QEAAXPEAVCDXGIAdapter@@PEAUIUnknown@@PEBUDXGI_SWAP_CHAIN_DESC1@@PEAPEAUIDXGISwapChain1@@J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":124776,"/size":176,"@id":"?ReportVariantUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_eFSE_Enablement_Policy@@@details@wil@@QEAAX_NW4Variant_DXGI_eFSE_Enablement_Policy@@W4VariantReportingKind@3@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":537056,"/size":560,"@id":"AslPathClean"}
-{"/cfg_edges":[],"/instructions":[],"/rva":166540,"/size":20,"@id":"__imp_load_ConvertStringSidToSidW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":165561,"/size":139,"@id":"__imp_load_WindowsCreateStringReference"}
-{"/cfg_edges":[],"/instructions":[],"/rva":190098,"/size":32,"@id":"`std::_List_buy<CDXGIAdapter *,std::allocator<CDXGIAdapter *> >::_Buynode<CDXGIAdapter * const &>'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":316764,"/size":148,"@id":"??$StretchScanline@$0FJ@$0FH@@@YAXPEAEII0II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":405056,"/size":84,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAHAAFH@@@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAAEAAC@@@V?$Valid@$0IAAAEAAD@@@VNoOp@@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@@@V?$Valid@$0IAAHAAAO@@@V?$Valid@$0IIHGABHM@@@V?$Valid@$0IIHKAAAF@@@VNoOp@@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@@@@@YAII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":451696,"/size":64,"@id":"?CheckMultiplaneOverlaySupport@CDXGISwapChainDWMLegacy@@UEAAJIPEBUDXGI_CHECK_MULTIPLANEOVERLAYSUPPORT_PLANE_INFO@@PEAH1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":517328,"/size":68,"@id":"?Free@RtlNameValueArray@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":426260,"/size":52,"@id":"?IsVariableRefreshRateOverrideEligible@CDXGISwapChain@@IEAA_NI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":475268,"/size":252,"@id":"?LogCreateSwapChainForCompositionEvent@CDXGITelemetryHelper@@QEAAXPEAVCDXGIAdapter@@PEAUIUnknown@@PEBUDXGI_SWAP_CHAIN_DESC1@@PEAPEAUIDXGISwapChain1@@J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":123272,"/size":176,"@id":"?ReportVariantUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_eFSE_Enablement_Policy@@@details@wil@@QEAAX_NW4Variant_DXGI_eFSE_Enablement_Policy@@W4VariantReportingKind@3@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":536992,"/size":560,"@id":"AslPathClean"}
+{"/cfg_edges":[],"/instructions":[],"/rva":165132,"/size":20,"@id":"__imp_load_ConvertStringSidToSidW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":164153,"/size":139,"@id":"__imp_load_WindowsCreateStringReference"}
+{"/cfg_edges":[],"/instructions":[],"/rva":193010,"/size":32,"@id":"`std::_List_buy<CDXGIAdapter *,std::allocator<CDXGIAdapter *> >::_Buynode<CDXGIAdapter * const &>'::`1'::catch$0"}

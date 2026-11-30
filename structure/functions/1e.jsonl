@@ -7,3 +7,4 @@
 {"@id":"PiiFilterExecute","symbol_ids":["PiiFilterExecute"]}
 {"@id":"_onexit","symbol_ids":["_onexit"]}
 {"@id":"`CDXGITelemetryHelper::LogDXGI2FactoryCreateAttempt'::`1'::dtor$0","symbol_ids":["`CDXGITelemetryHelper::LogDXGI2FactoryCreateAttempt'::`1'::dtor$0"]}
+{"@id":"wil_details_FeatureReporting_RecordUsageInCache","symbol_ids":["wil_details_FeatureReporting_RecordUsageInCache"]}

@@ -5,8 +5,6 @@
 {"@id":"?Release@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@UEAAKXZ","symbol_ids":["?Release@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@UEAAKXZ"]}
 {"@id":"?ReleaseOwnershipImpl@CDXGIOutput@@QEAAX_N@Z","symbol_ids":["?ReleaseOwnershipImpl@CDXGIOutput@@QEAAX_N@Z","CDXGIOutput::ReleaseOwnershipImpl"]}
 {"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGIOnDDisplay@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGIOnDDisplay@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
-{"@id":"?wil_StagingConfig_QueryFeatureState@@YAHW4wil_FeatureStore@@PEAUwil_FeatureState@@IHPEAH@Z","symbol_ids":["?wil_StagingConfig_QueryFeatureState@@YAHW4wil_FeatureStore@@PEAUwil_FeatureState@@IHPEAH@Z","wil_StagingConfig_QueryFeatureState"]}
-{"@id":"?wil_StagingConfig_RecordFeatureUsage@@YAJIIH@Z","symbol_ids":["?wil_StagingConfig_RecordFeatureUsage@@YAJIIH@Z"]}
 {"@id":"McTemplateU0pqqZRZR_EtwEventWriteTransfer","symbol_ids":["McTemplateU0pqqZRZR_EtwEventWriteTransfer"]}
 {"@id":"McTemplateU0ptpppuq_EtwEventWriteTransfer","symbol_ids":["McTemplateU0ptpppuq_EtwEventWriteTransfer"]}
 {"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$5","symbol_ids":["`CD3D12Device::CD3D12Device'::`1'::dtor$5"]}

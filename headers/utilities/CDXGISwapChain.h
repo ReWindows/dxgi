@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 237 member(s).
+// Reconstructed from dxgi.dll by Windissect. 238 member(s).
 class CDXGISwapChain {
 public:
     class CCreateFullscreenSentinel;
@@ -16,6 +16,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?AcquireBufferDecode@CDXGISwapChain@@QEAAJI@Z
     long AcquireBufferDecode(unsigned int);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?AcquireBufferNormal@CDXGISwapChain@@QEAAXXZ
+    void AcquireBufferNormal();
     // Category: Method | Source: PDB Internal
     // Symbol: ?AppPreventedFlip@CDXGISwapChain@@QEBAXXZ
     void AppPreventedFlip() const;

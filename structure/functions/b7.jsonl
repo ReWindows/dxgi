@@ -6,3 +6,4 @@
 {"@id":"?linearToGamma@@YAMM@Z","symbol_ids":["?linearToGamma@@YAMM@Z"]}
 {"@id":"__imp_load_GetApplicationUserModelId","symbol_ids":["__imp_load_GetApplicationUserModelId"]}
 {"@id":"`CDXGISwapChain::GetContainingOutputImpl'::`1'::dtor$3","symbol_ids":["`CDXGISwapChain::GetContainingOutputImpl'::`1'::dtor$3"]}
+{"@id":"wil_StagingConfig_RecordFeatureUsage","symbol_ids":["wil_StagingConfig_RecordFeatureUsage"]}

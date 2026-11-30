@@ -15,3 +15,4 @@
 {"@id":"`CDXGIFactory::FinalRelease'::`1'::dtor$1","symbol_ids":["`CDXGIFactory::FinalRelease'::`1'::dtor$1"]}
 {"@id":"`CDXGIOutput::FindClosestMatchingMode'::`1'::dtor$0","symbol_ids":["`CDXGIOutput::FindClosestMatchingMode'::`1'::dtor$0"]}
 {"@id":"`dynamic atexit destructor for 'std::_Error_objects<int>::_Iostream_object''","symbol_ids":["`dynamic atexit destructor for 'std::_Error_objects<int>::_Iostream_object''"]}
+{"@id":"wil_details_StagingConfigFeature_HasUniqueState","symbol_ids":["wil_details_StagingConfigFeature_HasUniqueState"]}

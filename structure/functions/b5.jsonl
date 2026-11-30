@@ -4,7 +4,6 @@
 {"@id":"?D3DFMT_To_DXGIFMT@@YA?AW4DXGI_FORMAT@@W4_D3DFORMAT@@@Z","symbol_ids":["?D3DFMT_To_DXGIFMT@@YA?AW4DXGI_FORMAT@@W4_D3DFORMAT@@@Z"]}
 {"@id":"?IsXBOX@CD3D12Device@@UEAAHXZ","symbol_ids":["?IsXBOX@CD3D12Device@@UEAAHXZ"]}
 {"@id":"?Release@?$CComObject@VCDXGIOutputDuplication@@@ATL@@UEAAKXZ","symbol_ids":["?Release@?$CComObject@VCDXGIOutputDuplication@@@ATL@@UEAAKXZ"]}
-{"@id":"?wil_details_StagingConfigFeature_HasUniqueState@@YAHPEBUwil_details_StagingConfigFeature@@@Z","symbol_ids":["?wil_details_StagingConfigFeature_HasUniqueState@@YAHPEBUwil_details_StagingConfigFeature@@@Z"]}
 {"@id":"McTemplateU0pp_EtwEventWriteTransfer","symbol_ids":["McTemplateU0pp_EtwEventWriteTransfer"]}
 {"@id":"__imp_load_EmptyClipboard","symbol_ids":["__imp_load_EmptyClipboard"]}
 {"@id":"`CDXGISwapChain::HybridInfo::HybridInfo'::`1'::dtor$4","symbol_ids":["`CDXGISwapChain::HybridInfo::HybridInfo'::`1'::dtor$4"]}
