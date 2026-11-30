@@ -1,16 +1,17 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":193920,"/size":32,"@id":"?AddRef@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WGI@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":106208,"/size":75,"@id":"?DestroyWindowedProxy@CDXGISwapChain@@IEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":154976,"/size":641,"@id":"?EnumOutputsImpl@CDXGIAdapter@@IEAAJIIPEAPEAUIDXGIOutput@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":539104,"/size":38,"@id":"?Flush@CD3D12Device@@UEAAHI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":195440,"/size":32,"@id":"?GetDevice@CDXGISwapChain@@WGI@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":478584,"/size":226,"@id":"?IsIndirectUsingPrimaries@CDXGISwapChain@@AEAA_NPEAUIDXGIOutput@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":599056,"/size":248,"@id":"?NotifyPaperWhiteBrightnessChange@CPaperWhiteBrightnessListener@@AEAAXW4NotificationType@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":580192,"/size":240,"@id":"?ReadAutoHDRRegConfig@CHDRConverter@@AEAAXPEA_NPEAW4MAXTVNITS@@PEAUSCREEN_SPLIT_MODES_VALUE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":579168,"/size":34,"@id":"IsValueInRange"}
-{"/cfg_edges":[],"/instructions":[],"/rva":185346,"/size":18,"@id":"__imp_load_AdjustWindowRectEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":185364,"/size":139,"@id":"__imp_load_GetWindowLongA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":201440,"/size":12,"@id":"`ATL::CComObject<CDXGIAdapter>::CreateInstance'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":201888,"/size":40,"@id":"`CDXGIFactory::FinalConstruct'::`1'::catch$7"}
-{"/cfg_edges":[],"/instructions":[],"/rva":446319,"/size":62,"@id":"`CDXGIFactory::GetListOfNotPresentingFullscreenSwapChains'::`1'::catch$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":506242,"/size":12,"@id":"`NotificationRegistry::RegisterWindowMessageA'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":456876,"/size":48,"@id":"wil::details::lambda_call<<lambda_935c178b36fb44754034cb3e78593c84> >::~lambda_call<<lambda_935c178b36fb44754034cb3e78593c84> >"}
+{"/cfg_edges":[],"/instructions":[],"/rva":195280,"/size":32,"@id":"?AddRef@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WGI@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":106308,"/size":75,"@id":"?DestroyWindowedProxy@CDXGISwapChain@@IEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":155072,"/size":641,"@id":"?EnumOutputsImpl@CDXGIAdapter@@IEAAJIIPEAPEAUIDXGIOutput@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":540368,"/size":38,"@id":"?Flush@CD3D12Device@@UEAAHI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":191316,"/size":208,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_AutoHDR_36716502@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196800,"/size":32,"@id":"?GetDevice@CDXGISwapChain@@WGI@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":479896,"/size":226,"@id":"?IsIndirectUsingPrimaries@CDXGISwapChain@@AEAA_NPEAUIDXGIOutput@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":600544,"/size":248,"@id":"?NotifyPaperWhiteBrightnessChange@CPaperWhiteBrightnessListener@@AEAAXW4NotificationType@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":581680,"/size":240,"@id":"?ReadAutoHDRRegConfig@CHDRConverter@@AEAAXPEA_NPEAW4MAXTVNITS@@PEAUSCREEN_SPLIT_MODES_VALUE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":580600,"/size":34,"@id":"IsValueInRange"}
+{"/cfg_edges":[],"/instructions":[],"/rva":185442,"/size":18,"@id":"__imp_load_AdjustWindowRectEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":185460,"/size":139,"@id":"__imp_load_GetWindowLongA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202800,"/size":12,"@id":"`ATL::CComObject<CDXGIAdapter>::CreateInstance'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203248,"/size":40,"@id":"`CDXGIFactory::FinalConstruct'::`1'::catch$7"}
+{"/cfg_edges":[],"/instructions":[],"/rva":447631,"/size":62,"@id":"`CDXGIFactory::GetListOfNotPresentingFullscreenSwapChains'::`1'::catch$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":507506,"/size":12,"@id":"`NotificationRegistry::RegisterWindowMessageA'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":458188,"/size":48,"@id":"wil::details::lambda_call<<lambda_935c178b36fb44754034cb3e78593c84> >::~lambda_call<<lambda_935c178b36fb44754034cb3e78593c84> >"}

@@ -1,22 +1,22 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":99172,"/size":84,"@id":"??$_Buynode@U?$pair@U_GUID@@VCPrivateData@@@std@@@?$_List_buy@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@V?$allocator@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@2@@std@@QEAAPEAU?$_List_node@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@PEAX@1@PEAU21@0$$QEAU?$pair@U_GUID@@VCPrivateData@@@1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":74896,"/size":64,"@id":"??$_Uninit_def_fill_n@PEAU_D3DKMT_ADAPTERINFO@@_KV?$allocator@U_D3DKMT_ADAPTERINFO@@@std@@U1@@std@@YAXPEAU_D3DKMT_ADAPTERINFO@@_KAEAU?$_Wrap_alloc@V?$allocator@U_D3DKMT_ADAPTERINFO@@@std@@@0@0U_Nonscalar_ptr_iterator_tag@0@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":336752,"/size":112,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0MAAAAAAN@@@V?$Valid@$0MAAAACLG@@@V?$Valid@$0MAAAAABH@@@V?$Valid@$0MAAAAAKL@@@V?$Valid@$0MAAAAACC@@@V?$Valid@$0MAAAAALL@@@V?$Valid@$0IAAAAACF@@@V?$Valid@$0MAAAAHBI@@@V?$Valid@$0MABOADED@@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@@@@@YAII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":373792,"/size":128,"@id":"??1CDXGIOutputDuplication@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":582436,"/size":92,"@id":"?Cleanup@WaitableFence@RenderPassDx12@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":195728,"/size":16,"@id":"?GetPrivateData@CDXGISwapChain@@WGI@EAAJAEBU_GUID@@PEAIPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":158688,"/size":16,"@id":"?GetSharedHandleInternal@CD3D12Resource@@UEAAPEAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":338064,"/size":112,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0MAAAAAAN@@@V?$Valid@$0MAAAACLG@@@V?$Valid@$0MAAAAABH@@@V?$Valid@$0MAAAAAKL@@@V?$Valid@$0MAAAAACC@@@V?$Valid@$0MAAAAALL@@@V?$Valid@$0IAAAAACF@@@V?$Valid@$0MAAAAHBI@@@V?$Valid@$0MABOADED@@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@@@@@YAII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":375104,"/size":128,"@id":"??1CDXGIOutputDuplication@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":583924,"/size":92,"@id":"?Cleanup@WaitableFence@RenderPassDx12@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197088,"/size":16,"@id":"?GetPrivateData@CDXGISwapChain@@WGI@EAAJAEBU_GUID@@PEAIPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":158784,"/size":16,"@id":"?GetSharedHandleInternal@CD3D12Resource@@UEAAPEAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":88164,"/size":397,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_WindowedSwapEffectUpgradeToggle@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":581080,"/size":72,"@id":"?_Tidy@?$_Func_class@XU_Nil@std@@U12@U12@U12@U12@U12@U12@@std@@IEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":210368,"/size":12,"@id":"ATL::`dynamic atexit destructor for '_AtlComModule''"}
-{"/cfg_edges":[],"/instructions":[],"/rva":620364,"/size":213,"@id":"AslpFileGetChecksum"}
-{"/cfg_edges":[],"/instructions":[],"/rva":500060,"/size":116,"@id":"McTemplateU0pt_EtwEventWriteTransfer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":569464,"/size":160,"@id":"SdbReadQWORDTag"}
+{"/cfg_edges":[],"/instructions":[],"/rva":582568,"/size":72,"@id":"?_Tidy@?$_Func_class@XU_Nil@std@@U12@U12@U12@U12@U12@U12@@std@@IEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211728,"/size":12,"@id":"ATL::`dynamic atexit destructor for '_AtlComModule''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":621852,"/size":213,"@id":"AslpFileGetChecksum"}
+{"/cfg_edges":[],"/instructions":[],"/rva":501324,"/size":116,"@id":"McTemplateU0pt_EtwEventWriteTransfer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":570744,"/size":160,"@id":"SdbReadQWORDTag"}
 {"/cfg_edges":[],"/instructions":[],"/rva":18640,"/size":240,"@id":"SdbpGetStringTableItemFromStringRef"}
-{"/cfg_edges":[],"/instructions":[],"/rva":181900,"/size":139,"@id":"__imp_load_DCompositionCreateSurfaceHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":183229,"/size":139,"@id":"__imp_load_GetDeviceCaps"}
-{"/cfg_edges":[],"/instructions":[],"/rva":437465,"/size":54,"@id":"`CDXGIFactory::CreateOutputFromHandle'::`1'::catch$9"}
-{"/cfg_edges":[],"/instructions":[],"/rva":449113,"/size":12,"@id":"`CDXGIFactory::OnAltEnter'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":351829,"/size":12,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIOutput6>::SetPrivateDataHelper'::`1'::dtor$3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":384872,"/size":12,"@id":"`CDXGIOutput::DuplicateOutputInternal'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":207220,"/size":12,"@id":"`CMTUseCountedObject<CDXGISwapChainDWMClass<CDXGISwapChainDWMLegacy> >::CMTUseCountedObject<CDXGISwapChainDWMClass<CDXGISwapChainDWMLegacy> >'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":200640,"/size":23,"@id":"`std::_Uninit_copy<std::_Vector_const_iterator<std::_Vector_val<std::_Simple_types<SOutputDesc> > >,SOutputDesc *,std::allocator<SOutputDesc> >'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":181996,"/size":139,"@id":"__imp_load_DCompositionCreateSurfaceHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":183325,"/size":139,"@id":"__imp_load_GetDeviceCaps"}
+{"/cfg_edges":[],"/instructions":[],"/rva":438777,"/size":54,"@id":"`CDXGIFactory::CreateOutputFromHandle'::`1'::catch$9"}
+{"/cfg_edges":[],"/instructions":[],"/rva":450425,"/size":12,"@id":"`CDXGIFactory::OnAltEnter'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":353141,"/size":12,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIOutput6>::SetPrivateDataHelper'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":386184,"/size":12,"@id":"`CDXGIOutput::DuplicateOutputInternal'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208580,"/size":12,"@id":"`CMTUseCountedObject<CDXGISwapChainDWMClass<CDXGISwapChainDWMLegacy> >::CMTUseCountedObject<CDXGISwapChainDWMClass<CDXGISwapChainDWMLegacy> >'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202000,"/size":23,"@id":"`std::_Uninit_copy<std::_Vector_const_iterator<std::_Vector_val<std::_Simple_types<SOutputDesc> > >,SOutputDesc *,std::allocator<SOutputDesc> >'::`1'::catch$0"}

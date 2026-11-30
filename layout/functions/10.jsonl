@@ -1,18 +1,18 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":361092,"/size":276,"@id":"??$StretchScanline@$0FH@$0BM@@@YAXPEAEII0II@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":111204,"/size":84,"@id":"??$_Uninit_def_fill_n@PEAUDISPLAYCONFIG_MODE_INFO@@_KV?$allocator@UDISPLAYCONFIG_MODE_INFO@@@std@@U1@@std@@YAXPEAUDISPLAYCONFIG_MODE_INFO@@_KAEAU?$_Wrap_alloc@V?$allocator@UDISPLAYCONFIG_MODE_INFO@@@std@@@0@0U_Nonscalar_ptr_iterator_tag@0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":362404,"/size":276,"@id":"??$StretchScanline@$0FH@$0BM@@@YAXPEAEII0II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":111300,"/size":84,"@id":"??$_Uninit_def_fill_n@PEAUDISPLAYCONFIG_MODE_INFO@@_KV?$allocator@UDISPLAYCONFIG_MODE_INFO@@@std@@U1@@std@@YAXPEAUDISPLAYCONFIG_MODE_INFO@@_KAEAU?$_Wrap_alloc@V?$allocator@UDISPLAYCONFIG_MODE_INFO@@@std@@@0@0U_Nonscalar_ptr_iterator_tag@0@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":81288,"/size":632,"@id":"??0SAdapterDesc@@QEAA@$$QEAU0@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":149932,"/size":30,"@id":"?CloseHandle@details@wil@@YAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":150028,"/size":30,"@id":"?CloseHandle@details@wil@@YAXPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":94804,"/size":284,"@id":"?GetModuleInfo@@YA_NPEADPEA_K1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":40000,"/size":166,"@id":"?Read@UsageIndexProperty@details_abi@wil@@QEAA_NAEAPEAEPEAE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":49920,"/size":489,"@id":"?WilApiImpl_RecordFeatureUsage@details@wil@@YAXIIIPEBD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":99388,"/size":84,"@id":"?_Buynode0@?$_List_alloc@$0A@U?$_List_base_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@V?$allocator@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@2@@std@@@std@@QEAAPEAU?$_List_node@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@PEAX@2@PEAU32@0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":352400,"/size":68,"@id":"?_Hashval@?$_Hash@V?$_Umap_traits@USGuid@@VCPrivateData@@V?$_Uhash_compare@USGuid@@V?$hash@USGuid@@@std@@U?$equal_to@USGuid@@@3@@std@@V?$allocator@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@4@$0A@@std@@@std@@IEBA_KAEBUSGuid@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":333768,"/size":72,"@id":"?_Inside@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAA_NPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":353712,"/size":68,"@id":"?_Hashval@?$_Hash@V?$_Umap_traits@USGuid@@VCPrivateData@@V?$_Uhash_compare@USGuid@@V?$hash@USGuid@@@std@@U?$equal_to@USGuid@@@3@@std@@V?$allocator@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@4@$0A@@std@@@std@@IEBA_KAEBUSGuid@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":335080,"/size":72,"@id":"?_Inside@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAA_NPEBD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":20116,"/size":92,"@id":"RtlStringCchLengthW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":178060,"/size":612,"@id":"_CRT_INIT"}
-{"/cfg_edges":[],"/instructions":[],"/rva":188552,"/size":18,"@id":"__imp_load_D3DKMTDispMgrSourceOperation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":202496,"/size":19,"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$7"}
-{"/cfg_edges":[],"/instructions":[],"/rva":202748,"/size":90,"@id":"`CDXGIFactory::MakeWindowAssociation'::`1'::catch$17"}
-{"/cfg_edges":[],"/instructions":[],"/rva":208359,"/size":16,"@id":"`CDXGISwapChain::CPrepWin32Sentinel::CPrepWin32Sentinel'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":404312,"/size":40,"@id":"`std::_Hash<std::_Umap_traits<HWND__ *,CLazyModule::DCompositionInfo,std::_Uhash_compare<HWND__ *,std::hash<HWND__ *>,std::equal_to<HWND__ *> >,std::allocator<std::pair<HWND__ * const,CLazyModule::DCompositionInfo> >,0> >::_Insert<std::pair<HWND__ * const,CLazyModule::DCompositionInfo> &,std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<HWND__ * const,CLazyModule::DCompositionInfo> > > > >'::`1'::catch$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":430513,"/size":12,"@id":"`std::_Unguarded_partition<SAdapterDesc *>'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":178156,"/size":612,"@id":"_CRT_INIT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":188648,"/size":18,"@id":"__imp_load_D3DKMTDispMgrSourceOperation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203856,"/size":19,"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$7"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204108,"/size":90,"@id":"`CDXGIFactory::MakeWindowAssociation'::`1'::catch$17"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209719,"/size":16,"@id":"`CDXGISwapChain::CPrepWin32Sentinel::CPrepWin32Sentinel'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":405624,"/size":40,"@id":"`std::_Hash<std::_Umap_traits<HWND__ *,CLazyModule::DCompositionInfo,std::_Uhash_compare<HWND__ *,std::hash<HWND__ *>,std::equal_to<HWND__ *> >,std::allocator<std::pair<HWND__ * const,CLazyModule::DCompositionInfo> >,0> >::_Insert<std::pair<HWND__ * const,CLazyModule::DCompositionInfo> &,std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<HWND__ * const,CLazyModule::DCompositionInfo> > > > >'::`1'::catch$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":431825,"/size":12,"@id":"`std::_Unguarded_partition<SAdapterDesc *>'::`1'::dtor$2"}

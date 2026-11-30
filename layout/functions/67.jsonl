@@ -1,13 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":143856,"/size":155,"@id":"??$IsCaptureEnabled@$$A6AJAEBU_GUID@@PEAPEAX@Z@DXCapture@@YAP6AJAEBU_GUID@@PEAPEAX@ZP6AJ01@ZPEBD3@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":598576,"/size":432,"@id":"??$make_wnf_subscription_state@Uempty_wnf_state@details@wil@@@details@wil@@YAJAEBU_WNF_STATE_NAME@@$$QEAV?$function@$$A6AXXZ@wistd@@KPEAPEAU?$wnf_subscription_state@Uempty_wnf_state@details@wil@@@01@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":151872,"/size":198,"@id":"??0CDDI_PRIMARY_DESC@@QEAA@IAEBUDXGI_MODE_DESC1@@W4DXGI_MODE_ROTATION@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":373920,"/size":108,"@id":"??1CETWEvent_IDXGIOutput_FindClosestMatchingMode@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":163268,"/size":47,"@id":"??4?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAHAAFH@@@V?$Valid@$0IAAHAAAO@@@V?$Valid@$0IIHKAAAB@@@V?$Valid@$0IIHKAAAF@@@V?$Valid@$0IIHGABHM@@@V?$Valid@$0IIHLAAAC@@@V?$Valid@$0IIHKAACC@@@V?$Valid@$0IIHGAIGK@@@V?$Valid@$0IIHGAIHK@@@V?$Valid@$0IIHKAACF@@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@@@VDXGIContractHrBase@@@@QEAA?AV0@J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":169084,"/size":749,"@id":"?CreateFullscreenObjects@CDXGISwapChain@@IEAAXPEAVCDXGIOutput@@PEBUCDXGIEnumeratedMode@@IIPEBI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":539424,"/size":542,"@id":"?GetCaps@CD3D12Device@@UEAA?AUDXGI_INTERNAL_DEVICE_CAPS@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":158880,"/size":16,"@id":"?SetEvictionPriority@CD3D12Resource@@UEAAJI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":157968,"/size":32,"@id":"?UCAddUse@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":495136,"/size":48,"@id":"?UCEstablishCyclicReferences@CDXGIIndirectSwapChain@@UEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":623308,"/size":624,"@id":"AslpFileGetHeaderAttributesPE"}
-{"/cfg_edges":[],"/instructions":[],"/rva":559616,"/size":80,"@id":"SdbpCheckOSKind"}
-{"/cfg_edges":[],"/instructions":[],"/rva":591863,"/size":32,"@id":"`std::vector<std::unique_ptr<RenderPassDx12::CRenderPassQuad,std::default_delete<RenderPassDx12::CRenderPassQuad> >,std::allocator<std::unique_ptr<RenderPassDx12::CRenderPassQuad,std::default_delete<RenderPassDx12::CRenderPassQuad> > > >::_Reallocate'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":143952,"/size":155,"@id":"??$IsCaptureEnabled@$$A6AJAEBU_GUID@@PEAPEAX@Z@DXCapture@@YAP6AJAEBU_GUID@@PEAPEAX@ZP6AJ01@ZPEBD3@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":600064,"/size":432,"@id":"??$make_wnf_subscription_state@Uempty_wnf_state@details@wil@@@details@wil@@YAJAEBU_WNF_STATE_NAME@@$$QEAV?$function@$$A6AXXZ@wistd@@KPEAPEAU?$wnf_subscription_state@Uempty_wnf_state@details@wil@@@01@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":151968,"/size":198,"@id":"??0CDDI_PRIMARY_DESC@@QEAA@IAEBUDXGI_MODE_DESC1@@W4DXGI_MODE_ROTATION@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":375232,"/size":108,"@id":"??1CETWEvent_IDXGIOutput_FindClosestMatchingMode@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":163364,"/size":47,"@id":"??4?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAHAAFH@@@V?$Valid@$0IAAHAAAO@@@V?$Valid@$0IIHKAAAB@@@V?$Valid@$0IIHKAAAF@@@V?$Valid@$0IIHGABHM@@@V?$Valid@$0IIHLAAAC@@@V?$Valid@$0IIHKAACC@@@V?$Valid@$0IIHGAIGK@@@V?$Valid@$0IIHGAIHK@@@V?$Valid@$0IIHKAACF@@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@@@VDXGIContractHrBase@@@@QEAA?AV0@J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":169180,"/size":749,"@id":"?CreateFullscreenObjects@CDXGISwapChain@@IEAAXPEAVCDXGIOutput@@PEBUCDXGIEnumeratedMode@@IIPEBI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":540688,"/size":542,"@id":"?GetCaps@CD3D12Device@@UEAA?AUDXGI_INTERNAL_DEVICE_CAPS@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":158976,"/size":16,"@id":"?SetEvictionPriority@CD3D12Resource@@UEAAJI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":158064,"/size":32,"@id":"?UCAddUse@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":496400,"/size":48,"@id":"?UCEstablishCyclicReferences@CDXGIIndirectSwapChain@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":624796,"/size":624,"@id":"AslpFileGetHeaderAttributesPE"}
+{"/cfg_edges":[],"/instructions":[],"/rva":560896,"/size":80,"@id":"SdbpCheckOSKind"}
+{"/cfg_edges":[],"/instructions":[],"/rva":593351,"/size":32,"@id":"`std::vector<std::unique_ptr<RenderPassDx12::CRenderPassQuad,std::default_delete<RenderPassDx12::CRenderPassQuad> >,std::allocator<std::unique_ptr<RenderPassDx12::CRenderPassQuad,std::default_delete<RenderPassDx12::CRenderPassQuad> > > >::_Reallocate'::`1'::catch$0"}

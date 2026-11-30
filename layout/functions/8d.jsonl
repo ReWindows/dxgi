@@ -1,17 +1,17 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":574660,"/size":28,"@id":"??1wnf_subscription_state_base@details@wil@@UEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":159904,"/size":175,"@id":"?CheckDwmVidPnOwnership@CDXGISwapChain@@UEAAJPEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":465348,"/size":572,"@id":"?CreateWindowedIntermediateProxy@CDXGISwapChain@@IEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":149968,"/size":192,"@id":"?DescToInternalDesc@CDXGISwapChain@@SA?AUDXGI_SWAP_CHAIN_DESC_INTERNAL@@W4ESwapChainType@@PEBUDXGI_SWAP_CHAIN_DESC1@@PEBUDXGI_SWAP_CHAIN_FULLSCREEN_DESC@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":502416,"/size":48,"@id":"?GetDevice@CDXGISwapChainDWMLegacy@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":192136,"/size":791,"@id":"?HasAnyHdrOutputPaths@@YA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":329952,"/size":140,"@id":"?OnStateChange@EnabledStateManager@details@wil@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":331060,"/size":32,"@id":"?Return_GetLastError@in1diag3@details@wil@@YAJPEAXIPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":575972,"/size":28,"@id":"??1wnf_subscription_state_base@details@wil@@UEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":160000,"/size":175,"@id":"?CheckDwmVidPnOwnership@CDXGISwapChain@@UEAAJPEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":466660,"/size":572,"@id":"?CreateWindowedIntermediateProxy@CDXGISwapChain@@IEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":150064,"/size":192,"@id":"?DescToInternalDesc@CDXGISwapChain@@SA?AUDXGI_SWAP_CHAIN_DESC_INTERNAL@@W4ESwapChainType@@PEBUDXGI_SWAP_CHAIN_DESC1@@PEBUDXGI_SWAP_CHAIN_FULLSCREEN_DESC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":503680,"/size":48,"@id":"?GetDevice@CDXGISwapChainDWMLegacy@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":193496,"/size":791,"@id":"?HasAnyHdrOutputPaths@@YA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":331264,"/size":140,"@id":"?OnStateChange@EnabledStateManager@details@wil@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":332372,"/size":32,"@id":"?Return_GetLastError@in1diag3@details@wil@@YAJPEAXIPEBD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":96760,"/size":98,"@id":"?SetDWORDWatch@CRegistryWatcher@@QEAAJPEAUHKEY__@@PEBD1_NP6AX2KPEAX@Z3@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":622556,"/size":204,"@id":"AslpFileGetExportName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":571228,"/size":472,"@id":"SdbpOpenCompressedDatabase"}
-{"/cfg_edges":[],"/instructions":[],"/rva":187803,"/size":139,"@id":"__imp_load_D3DKMTSetProcessDeviceRemovalSupport"}
-{"/cfg_edges":[],"/instructions":[],"/rva":187471,"/size":18,"@id":"__imp_load_QueryServiceConfigA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":543291,"/size":12,"@id":"`CD3D12Device::OpenFence'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":204084,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$5"}
-{"/cfg_edges":[],"/instructions":[],"/rva":208507,"/size":39,"@id":"`CDXGISwapChain::CreateFullscreenObjects'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":206116,"/size":32,"@id":"`std::vector<unsigned char,std::allocator<unsigned char> >::_Reallocate'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":624044,"/size":204,"@id":"AslpFileGetExportName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":572508,"/size":472,"@id":"SdbpOpenCompressedDatabase"}
+{"/cfg_edges":[],"/instructions":[],"/rva":187899,"/size":139,"@id":"__imp_load_D3DKMTSetProcessDeviceRemovalSupport"}
+{"/cfg_edges":[],"/instructions":[],"/rva":187567,"/size":18,"@id":"__imp_load_QueryServiceConfigA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":544555,"/size":12,"@id":"`CD3D12Device::OpenFence'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205444,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209867,"/size":39,"@id":"`CDXGISwapChain::CreateFullscreenObjects'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207476,"/size":32,"@id":"`std::vector<unsigned char,std::allocator<unsigned char> >::_Reallocate'::`1'::catch$0"}

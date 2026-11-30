@@ -81,7 +81,7 @@ pub unsafe fn ATL_CComPtrBase_struct_ID3D12GraphicsCommandList_CComPtrBase_struc
 
 /// Ctor | PDB Internal | ABI __cdecl | ??0CPaperWhiteBrightnessListener@@AEAA@XZ
 pub unsafe fn CPaperWhiteBrightnessListener_CPaperWhiteBrightnessListener() -> () {
-    let address = crate::resolve(0x22e18);
+    let address = crate::resolve(0x22e78);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn() -> () = ::core::mem::transmute(address);
     f()
@@ -89,7 +89,7 @@ pub unsafe fn CPaperWhiteBrightnessListener_CPaperWhiteBrightnessListener() -> (
 
 /// Dtor | PDB Internal | ABI __cdecl | ??1CPaperWhiteBrightnessListener@@AEAA@XZ
 pub unsafe fn CPaperWhiteBrightnessListener_CPaperWhiteBrightnessListener_2(this: *mut CPaperWhiteBrightnessListener) -> () {
-    let address = crate::resolve(0x23a1c);
+    let address = crate::resolve(0x23a7c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CPaperWhiteBrightnessListener) -> () = ::core::mem::transmute(address);
     f(this)
@@ -97,7 +97,7 @@ pub unsafe fn CPaperWhiteBrightnessListener_CPaperWhiteBrightnessListener_2(this
 
 /// Dtor | PDB Internal | ABI __cdecl | ??1?$CComPtr@UID3D11Texture2D@@@ATL@@QEAA@XZ
 pub unsafe fn ATL_CComPtr_struct_ID3D11Texture2D_CComPtr_struct_ID3D11Texture2D(this: *mut ATL_CComPtr_struct_ID3D11Texture2D) -> () {
-    let address = crate::resolve(0x526b0);
+    let address = crate::resolve(0x52bd0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ATL_CComPtr_struct_ID3D11Texture2D) -> () = ::core::mem::transmute(address);
     f(this)
@@ -105,7 +105,7 @@ pub unsafe fn ATL_CComPtr_struct_ID3D11Texture2D_CComPtr_struct_ID3D11Texture2D(
 
 /// Dtor | PDB Internal | ABI __cdecl | ??1?$CComPtr@UID3D12CommandListPresent_RS5@@@ATL@@QEAA@XZ
 pub unsafe fn ATL_CComPtr_struct_ID3D12CommandListPresent_RS5_CComPtr_struct_ID3D12CommandListPresent_RS5(this: *mut ATL_CComPtr_struct_ID3D12CommandListPresent_RS5) -> () {
-    let address = crate::resolve(0x526b0);
+    let address = crate::resolve(0x52bd0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ATL_CComPtr_struct_ID3D12CommandListPresent_RS5) -> () = ::core::mem::transmute(address);
     f(this)
@@ -113,7 +113,7 @@ pub unsafe fn ATL_CComPtr_struct_ID3D12CommandListPresent_RS5_CComPtr_struct_ID3
 
 /// Dtor | PDB Internal | ABI __cdecl | ??1CETWEvent_IDXGIOutput_GetDisplayModeList@@QEAA@XZ
 pub unsafe fn CETWEvent_IDXGIOutput_GetDisplayModeList_CETWEvent_IDXGIOutput_GetDisplayModeList(this: *mut CETWEvent_IDXGIOutput_GetDisplayModeList) -> () {
-    let address = crate::resolve(0x5b50c);
+    let address = crate::resolve(0x5ba2c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CETWEvent_IDXGIOutput_GetDisplayModeList) -> () = ::core::mem::transmute(address);
     f(this)
@@ -121,7 +121,7 @@ pub unsafe fn CETWEvent_IDXGIOutput_GetDisplayModeList_CETWEvent_IDXGIOutput_Get
 
 /// Dtor | PDB Internal | ABI __cdecl | ??1CDriverBlockList@@QEAA@XZ
 pub unsafe fn CDriverBlockList_CDriverBlockList(this: *mut CDriverBlockList) -> () {
-    let address = crate::resolve(0x632a4);
+    let address = crate::resolve(0x637c4);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CDriverBlockList) -> () = ::core::mem::transmute(address);
     f(this)

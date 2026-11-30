@@ -1,17 +1,17 @@
-{"/procedure_size":197,"/rva":434236,"/size":197,"/vaddr":6442885180,"@id":"<lambda_f64cec922c4038b7541aaa25ba1fc1b0>::operator()"}
-{"/rva":360400,"/size":0,"/vaddr":6442811344,"@id":"??$StretchScanline@$0BM@$0FJ@@@YAXPEAEII0II@Z"}
-{"/rva":431832,"/size":12,"/vaddr":6442882776,"@id":"??1?$CComPtr@VCDXGIFactory@@@ATL@@QEAA@XZ"}
-{"/rva":693056,"/size":0,"/vaddr":6443144000,"@id":"??_C@_08ILLALEIN@R1_UNORM@"}
-{"/rva":747144,"/size":0,"/vaddr":6443198088,"@id":"??_C@_0CK@IADOKJDF@AslpFileMappingGetFileKind?5fail@"}
-{"/rva":709072,"/size":0,"/vaddr":6443160016,"@id":"??_C@_0EK@BABOHNAK@Indirect?5FS?5transition?3?5indirec@"}
+{"/procedure_size":197,"/rva":435548,"/size":197,"/vaddr":6442886492,"@id":"<lambda_f64cec922c4038b7541aaa25ba1fc1b0>::operator()"}
+{"/rva":361712,"/size":0,"/vaddr":6442812656,"@id":"??$StretchScanline@$0BM@$0FJ@@@YAXPEAEII0II@Z"}
+{"/rva":433144,"/size":12,"/vaddr":6442884088,"@id":"??1?$CComPtr@VCDXGIFactory@@@ATL@@QEAA@XZ"}
+{"/rva":699808,"/size":0,"/vaddr":6443150752,"@id":"??_C@_08ILLALEIN@R1_UNORM@"}
+{"/rva":747216,"/size":0,"/vaddr":6443198160,"@id":"??_C@_0CK@IADOKJDF@AslpFileMappingGetFileKind?5fail@"}
+{"/rva":715616,"/size":0,"/vaddr":6443166560,"@id":"??_C@_0EK@BABOHNAK@Indirect?5FS?5transition?3?5indirec@"}
 {"/rva":83020,"/size":0,"/vaddr":6442533964,"@id":"?CompatValueImpl@@YAHPEBDPEA_K_N@Z"}
-{"/rva":550412,"/size":228,"/vaddr":6443001356,"@id":"?CreateProxyWindow@ProxyWindow@@QEAAJPEAUHWND__@@AEBUtagRECT@@W4ProxyWindowBehavior@@@Z"}
-{"/rva":120020,"/size":0,"/vaddr":6442570964,"@id":"?InsertSwapChain@CDXGIFactory@@QEAAXPEAVCDXGISwapChain@@@Z"}
-{"/rva":505056,"/size":208,"/vaddr":6442956000,"@id":"?RegisterOcclusionStatusWindow@CDXGIFactory@@UEAAJPEAUHWND__@@IPEAK@Z"}
+{"/rva":551676,"/size":228,"/vaddr":6443002620,"@id":"?CreateProxyWindow@ProxyWindow@@QEAAJPEAUHWND__@@AEBUtagRECT@@W4ProxyWindowBehavior@@@Z"}
+{"/rva":120116,"/size":0,"/vaddr":6442571060,"@id":"?InsertSwapChain@CDXGIFactory@@QEAAXPEAVCDXGISwapChain@@@Z"}
+{"/rva":506320,"/size":208,"/vaddr":6442957264,"@id":"?RegisterOcclusionStatusWindow@CDXGIFactory@@UEAAJPEAUHWND__@@IPEAK@Z"}
 {"/rva":91268,"/size":0,"/vaddr":6442542212,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_BufferUpgrades@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
-{"/rva":550180,"/size":208,"/vaddr":6443001124,"@id":"?WaitWorker@@YAXPEAVCRegistryWatcher@@PEAU_TP_WAIT@@@Z"}
-{"/rva":630456,"/size":180,"/vaddr":6443081400,"@id":"AslpFileVerStringBlockGetValue"}
-{"/procedure_size":59,"/rva":406624,"/size":59,"/vaddr":6442857568,"@id":"Microsoft::WRL::Details::DelegateArgTraits<long (__cdecl Windows::Foundation::ITypedEventHandler_impl<Windows::Foundation::Internal::AggregateType<Windows::UI::Composition::Core::CompositorController *,Windows::UI::Composition::Core::ICompositorController *>,IInspectable *>::*)(Windows::UI::Composition::Core::ICompositorController *,IInspectable *)>::DelegateInvokeHelper<Microsoft::WRL::Implements<Microsoft::WRL::RuntimeClassFlags<2>,Windows::Foundation::ITypedEventHandler<Windows::UI::Composition::Core::CompositorController *,IInspectable *>,Microsoft::WRL::FtmBase>,<lambda_2fb88d9e1efb7a932300a94effb7b3bb> &,-1,Windows::UI::Composition::Core::ICompositorController *,IInspectable *>::`scalar deleting destructor'"}
+{"/rva":551444,"/size":208,"/vaddr":6443002388,"@id":"?WaitWorker@@YAXPEAVCRegistryWatcher@@PEAU_TP_WAIT@@@Z"}
+{"/rva":631944,"/size":180,"/vaddr":6443082888,"@id":"AslpFileVerStringBlockGetValue"}
+{"/procedure_size":59,"/rva":407936,"/size":59,"/vaddr":6442858880,"@id":"Microsoft::WRL::Details::DelegateArgTraits<long (__cdecl Windows::Foundation::ITypedEventHandler_impl<Windows::Foundation::Internal::AggregateType<Windows::UI::Composition::Core::CompositorController *,Windows::UI::Composition::Core::ICompositorController *>,IInspectable *>::*)(Windows::UI::Composition::Core::ICompositorController *,IInspectable *)>::DelegateInvokeHelper<Microsoft::WRL::Implements<Microsoft::WRL::RuntimeClassFlags<2>,Windows::Foundation::ITypedEventHandler<Windows::UI::Composition::Core::CompositorController *,IInspectable *>,Microsoft::WRL::FtmBase>,<lambda_2fb88d9e1efb7a932300a94effb7b3bb> &,-1,Windows::UI::Composition::Core::ICompositorController *,IInspectable *>::`scalar deleting destructor'"}
 {"/rva":663704,"/size":0,"/vaddr":6443114648,"@id":"__imp_??0exception@@QEAA@AEBQEBD@Z"}
-{"/rva":188709,"/size":139,"/vaddr":6442639653,"@id":"__imp_load_ConvertStringSecurityDescriptorToSecurityDescriptorW"}
-{"/procedure_size":30,"/rva":208417,"/size":30,"/vaddr":6442659361,"@id":"`CDXGISwapChain::CCreateFullscreenSentinel::~CCreateFullscreenSentinel'::`1'::catch$2"}
+{"/rva":188805,"/size":139,"/vaddr":6442639749,"@id":"__imp_load_ConvertStringSecurityDescriptorToSecurityDescriptorW"}
+{"/procedure_size":30,"/rva":209777,"/size":30,"/vaddr":6442660721,"@id":"`CDXGISwapChain::CCreateFullscreenSentinel::~CCreateFullscreenSentinel'::`1'::catch$2"}
