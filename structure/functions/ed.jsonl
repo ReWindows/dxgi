@@ -9,6 +9,7 @@
 {"@id":"?LoadEffects@CDXGIFactory@@UEAAJPEBG@Z","symbol_ids":["?LoadEffects@CDXGIFactory@@UEAAJPEBG@Z"]}
 {"@id":"?Log_HrMsg@in1diag3@details@wil@@YAJPEAXIPEBDJ1ZZ","symbol_ids":["?Log_HrMsg@in1diag3@details@wil@@YAJPEAXIPEBDJ1ZZ"]}
 {"@id":"?_Tidy_deallocate@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEAAXXZ","symbol_ids":["?_Tidy_deallocate@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEAAXXZ"]}
+{"@id":"?begin_update@?$shared_data@$0A@$0A@$0A@@details@tip2@@AEAA_NXZ","symbol_ids":["?begin_update@?$shared_data@$0A@$0A@$0A@@details@tip2@@AEAA_NXZ"]}
 {"@id":"AslpPathWildcardFreeMatchNode","symbol_ids":["AslpPathWildcardFreeMatchNode"]}
 {"@id":"__stdio_common_vsprintf","symbol_ids":["__stdio_common_vsprintf","_o___stdio_common_vsprintf"]}
 {"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$4","symbol_ids":["`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$4"]}

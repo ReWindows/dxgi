@@ -9,7 +9,7 @@
 {"@id":"DetourIsHelperProcess","symbol_ids":["DetourIsHelperProcess"]}
 {"@id":"SdbpOpenLocalDatabaseEx","symbol_ids":["SdbpOpenLocalDatabaseEx"]}
 {"@id":"ULongLongMult","symbol_ids":["ULongLongMult"]}
-{"@id":"`CDXGIFactory::OnPrintScreen'::`1'::dtor$1","symbol_ids":["`CDXGIFactory::OnPrintScreen'::`1'::dtor$1"]}
+{"@id":"`CDXGIFactory::OnPrintScreen'::`1'::dtor$1","symbol_ids":["`CDXGIFactory::OnPrintScreen'::`1'::dtor$1","`CDXGISwapChain::PresentMultiplaneOverlayInternal'::`1'::dtor$1"]}
 {"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$12","symbol_ids":["`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$12"]}
 {"@id":"`FullscreenWatchdogThreadWorker'::`1'::dtor$2","symbol_ids":["`FullscreenWatchdogThreadWorker'::`1'::dtor$2"]}
 {"@id":"`HasAnyHdrOutputPaths'::`1'::dtor$1","symbol_ids":["`HasAnyHdrOutputPaths'::`1'::dtor$1"]}

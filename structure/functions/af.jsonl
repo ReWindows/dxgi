@@ -1,4 +1,5 @@
 {"@id":"<lambda_2285331601a52a3af3b4acdf06f89179>::<lambda_invoker_cdecl><void *>","symbol_ids":["<lambda_2285331601a52a3af3b4acdf06f89179>::<lambda_invoker_cdecl><void *>"]}
+{"@id":"??1?$tip_test@V?$merged_data@U_tip_DxgiSrPerfModeTest@DxgiTipTests@@U12@@details@tip2@@@tip2@@QEAA@XZ","symbol_ids":["??1?$tip_test@V?$merged_data@U_tip_DxgiSrPerfModeTest@DxgiTipTests@@U12@@details@tip2@@@tip2@@QEAA@XZ"]}
 {"@id":"?EnumAdapterByGpuPreference@CDXGIFactory@@UEAAJIW4DXGI_GPU_PREFERENCE@@AEBU_GUID@@PEAPEAX@Z","symbol_ids":["?EnumAdapterByGpuPreference@CDXGIFactory@@UEAAJIW4DXGI_GPU_PREFERENCE@@AEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?GetPrivateData@CD3D12Resource@@W7EAAJAEBU_GUID@@PEAIPEAX@Z","symbol_ids":["?GetPrivateData@CD3D12Resource@@W7EAAJAEBU_GUID@@PEAIPEAX@Z"]}
 {"@id":"?InsertImplicitSync@CD3D12Device@@UEAAJXZ","symbol_ids":["?InsertImplicitSync@CD3D12Device@@UEAAJXZ"]}

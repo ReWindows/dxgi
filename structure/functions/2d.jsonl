@@ -10,6 +10,8 @@
 {"@id":"?QueryInterface@?$CComCachedTearOffObject@VCDXGISwapChainDWMLegacy@@@ATL@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@?$CComCachedTearOffObject@VCDXGISwapChainDWMLegacy@@@ATL@@UEAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?Release@CSREffect@@UEAAKXZ","symbol_ids":["?Release@CSREffect@@UEAAKXZ"]}
 {"@id":"?RemoveComposition@DCompositionInfo@CLazyModule@@QEAAJ_NPEA_N@Z","symbol_ids":["?RemoveComposition@DCompositionInfo@CLazyModule@@QEAAJ_NPEA_N@Z"]}
+{"@id":"?ensure_data@?$tip_test@V?$merged_data@U_tip_DxgiSrPerfModeTest@DxgiTipTests@@U12@@details@tip2@@@tip2@@AEBAAEAV?$com_ptr_t@V?$merged_data@U_tip_DxgiSrPerfModeTest@DxgiTipTests@@U12@@details@tip2@@Uerr_returncode_policy@wil@@@wil@@XZ","symbol_ids":["?ensure_data@?$tip_test@V?$merged_data@U_tip_DxgiSrPerfModeTest@DxgiTipTests@@U12@@details@tip2@@@tip2@@AEBAAEAV?$com_ptr_t@V?$merged_data@U_tip_DxgiSrPerfModeTest@DxgiTipTests@@U12@@details@tip2@@Uerr_returncode_policy@wil@@@wil@@XZ"]}
+{"@id":"?finishNode@input_archive@tson@@QEAAXXZ","symbol_ids":["?finishNode@input_archive@tson@@QEAAXXZ"]}
 {"@id":"CoCreateFreeThreadedMarshaler","symbol_ids":["CoCreateFreeThreadedMarshaler","WINRT_IMPL_CoCreateFreeThreadedMarshaler"]}
 {"@id":"SdbpCheckMatchingWildcardRegistryEntry","symbol_ids":["SdbpCheckMatchingWildcardRegistryEntry"]}
 {"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$6","symbol_ids":["`CD3D12Device::CD3D12Device'::`1'::dtor$6"]}
@@ -18,4 +20,3 @@
 {"@id":"`dynamic initializer for 'CPaperWhiteBrightnessListener::s_Singleton''","symbol_ids":["`dynamic initializer for 'CPaperWhiteBrightnessListener::s_Singleton''"]}
 {"@id":"`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$2","symbol_ids":["`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$2"]}
 {"@id":"std::_Func_impl_no_alloc<<lambda_118ec12306b1fd365d32913d80dcee15>,void>::_Target_type","symbol_ids":["std::_Func_impl_no_alloc<<lambda_118ec12306b1fd365d32913d80dcee15>,void>::_Target_type"]}
-{"@id":"wil::details::lambda_call<<lambda_b460c24b2bb26aefceb3ff2377f03601> >::~lambda_call<<lambda_b460c24b2bb26aefceb3ff2377f03601> >","symbol_ids":["wil::details::lambda_call<<lambda_b460c24b2bb26aefceb3ff2377f03601> >::~lambda_call<<lambda_b460c24b2bb26aefceb3ff2377f03601> >"]}

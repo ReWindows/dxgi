@@ -7,6 +7,7 @@
 {"@id":"?IsPresentEffectsDeviceApplicable@CModule@@QEAA_NW4DXGI_EFFECT_TYPE@@@Z","symbol_ids":["?IsPresentEffectsDeviceApplicable@CModule@@QEAA_NW4DXGI_EFFECT_TYPE@@@Z"]}
 {"@id":"?_Change_array@?$vector@UGpuPreferenceAdapterInfo@@V?$allocator@UGpuPreferenceAdapterInfo@@@std@@@std@@AEAAXQEAUGpuPreferenceAdapterInfo@@_K1@Z","symbol_ids":["?_Change_array@?$vector@UGpuPreferenceAdapterInfo@@V?$allocator@UGpuPreferenceAdapterInfo@@@std@@@std@@AEAAXQEAUGpuPreferenceAdapterInfo@@_K1@Z"]}
 {"@id":"?consume_expected_marker@input_archive@tson@@AEAA_NW4archive_marker@details@2@J@Z","symbol_ids":["?consume_expected_marker@input_archive@tson@@AEAA_NW4archive_marker@details@2@J@Z"]}
+{"@id":"?evaluate@?$shared_data@$0A@$0A@$0A@@details@tip2@@AEAAXXZ","symbol_ids":["?evaluate@?$shared_data@$0A@$0A@$0A@@details@tip2@@AEAAXXZ"]}
 {"@id":"DetourTransactionCommitEx","symbol_ids":["DetourTransactionCommitEx"]}
 {"@id":"RtlDownlevelGetNtSystemRoot","symbol_ids":["RtlDownlevelGetNtSystemRoot"]}
 {"@id":"__security_init_cookie","symbol_ids":["__security_init_cookie"]}

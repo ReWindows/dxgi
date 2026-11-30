@@ -1,13 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":300740,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_PINDIRECTFLIPRESOURCES const *)>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":493476,"/size":148,"@id":"??$StretchScanline@$0FJ@$0BI@@@YAXPEAEII0II@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":495140,"/size":176,"@id":"??$_Make_heap_unchecked@PEAUCDXGIEnumeratedMode@@U?$less@VCDXGIModeDesc@@@std@@@std@@YAXPEAUCDXGIEnumeratedMode@@0U?$less@VCDXGIModeDesc@@@0@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":465528,"/size":44,"@id":"??1?$list@U?$pair@QEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@Vany@std@@@std@@V?$allocator@U?$pair@QEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@Vany@std@@@std@@@2@@std@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":378940,"/size":40,"@id":"??1DynamicSwitchPreferenceData@CModule@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":656272,"/size":140,"@id":"?FlushDevice@CDXGIIndirectSwapChain@@AEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":768008,"/size":184,"@id":"?GetExtensionPackagePath@@YAJAEAV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEAUPACKAGE_VERSION@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":553052,"/size":144,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_AutoSR_NotificationsConfig@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":396320,"/size":28,"@id":"?SetPlaneFlipAwaySignals@CDXGISwapChainDWMLegacy@@UEAAJIPEBU_DXGI_PRESENT_PLANE_FLIP_AWAY_SIGNAL@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":610636,"/size":88,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_UxAccOptimization@@@details@wil@@QEAA_NW4ReportingKind@3@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":457238,"/size":133,"@id":"FreeLibrary"}
-{"/cfg_edges":[],"/instructions":[],"/rva":454439,"/size":18,"@id":"__imp_load_GetDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":828791,"/size":30,"@id":"`CModule::SDKLoadLibraryW'::`1'::catch$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":297892,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_PINDIRECTFLIPRESOURCES const *)>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":491828,"/size":148,"@id":"??$StretchScanline@$0FJ@$0BI@@@YAXPEAEII0II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":493492,"/size":176,"@id":"??$_Make_heap_unchecked@PEAUCDXGIEnumeratedMode@@U?$less@VCDXGIModeDesc@@@std@@@std@@YAXPEAUCDXGIEnumeratedMode@@0U?$less@VCDXGIModeDesc@@@0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":463880,"/size":44,"@id":"??1?$list@U?$pair@QEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@Vany@std@@@std@@V?$allocator@U?$pair@QEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@Vany@std@@@std@@@2@@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":377340,"/size":40,"@id":"??1DynamicSwitchPreferenceData@CModule@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":656448,"/size":140,"@id":"?FlushDevice@CDXGIIndirectSwapChain@@AEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":769484,"/size":184,"@id":"?GetExtensionPackagePath@@YAJAEAV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEAUPACKAGE_VERSION@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":552460,"/size":144,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_AutoSR_NotificationsConfig@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":394768,"/size":28,"@id":"?SetPlaneFlipAwaySignals@CDXGISwapChainDWMLegacy@@UEAAJIPEBU_DXGI_PRESENT_PLANE_FLIP_AWAY_SIGNAL@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":509224,"/size":88,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_UxAccOptimization@@@details@wil@@QEAA_NW4ReportingKind@3@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":455590,"/size":133,"@id":"FreeLibrary"}
+{"/cfg_edges":[],"/instructions":[],"/rva":452791,"/size":18,"@id":"__imp_load_GetDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":831469,"/size":30,"@id":"`CModule::SDKLoadLibraryW'::`1'::catch$1"}

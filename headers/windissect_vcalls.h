@@ -6384,6 +6384,14 @@ inline void CLockOwner_vslot_4_LOLeave(void* self) {
     return function_ptr(self);
 }
 
+// Slot 4; identity_ambiguous=false; ABI-equivalent=true.
+inline void tip2__details__test_data_interface_vslot_4_enhance_reporting(void* self, void* p0) {
+    using Fn = void (*)(void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[4]));
+    function_ptr(self, p0);
+}
+
 // Slot 0; identity_ambiguous=false; ABI-equivalent=true.
 inline void tip2__details__merged_data_struct_DxgiTipTests___tip_DxgiEffectsTipTest__struct_4ab022fbb827738a_vslot_0_evaluate(void* self) {
     using Fn = void (*)(void*);
@@ -6401,11 +6409,19 @@ inline void tip2__details__merged_data_struct_DxgiTipTests___tip_DxgiEffectsTipT
 }
 
 // Slot 3; identity_ambiguous=false; ABI-equivalent=true.
-inline void tip2__details__merged_data_struct_DxgiTipTests___tip_DxgiEffectsTipTest__struct_4ab022fbb827738a_vslot_3_on_result(void* self, const void* p0) {
-    using Fn = void (*)(void*, const void*);
+[[nodiscard]] inline std::int32_t CDestructionNotifier_vslot_3_RegisterDestructionCallback_10(void* self, void* p0, void* p1, void* p2) {
+    using Fn = std::int32_t (*)(void*, void*, void*, void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[3]));
-    function_ptr(self, p0);
+    return function_ptr(self, p0, p1, p2);
+}
+
+// Slot 4; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t CDestructionNotifier_vslot_4_UnregisterDestructionCallback_10(void* self, std::uint32_t p0) {
+    using Fn = std::int32_t (*)(void*, std::uint32_t);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[4]));
+    return function_ptr(self, p0);
 }
 
 // Slot 0; identity_ambiguous=false; ABI-equivalent=true.
@@ -6461,22 +6477,6 @@ inline void IDXGILightweightDevice_vslot_9_ReleaseFromSwapChain(void* self) {
     using Fn = void* (*)(void*, std::uint32_t);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[10]));
-    return function_ptr(self, p0);
-}
-
-// Slot 3; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t CDestructionNotifier_vslot_3_RegisterDestructionCallback_10(void* self, void* p0, void* p1, void* p2) {
-    using Fn = std::int32_t (*)(void*, void*, void*, void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[3]));
-    return function_ptr(self, p0, p1, p2);
-}
-
-// Slot 4; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t CDestructionNotifier_vslot_4_UnregisterDestructionCallback_10(void* self, std::uint32_t p0) {
-    using Fn = std::int32_t (*)(void*, std::uint32_t);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[4]));
     return function_ptr(self, p0);
 }
 
@@ -6897,27 +6897,19 @@ inline void CSREffect_vslot_7_Reset(void* self) {
 }
 
 // Slot 0; identity_ambiguous=false; ABI-equivalent=true.
-inline void std___Ref_count_obj2_class_SREffectRenderPassDx12__CShaderResourceBuilder_vslot_0_Destroy(void* self) {
+inline void tip2__details__merged_data_struct_DxgiTipTests___tip_DxgiSrPerfModeTest__struct_7b3a396d5fb6d666_vslot_0_evaluate(void* self) {
     using Fn = void (*)(void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[0]));
     function_ptr(self);
 }
 
-// Slot 1; identity_ambiguous=false; ABI-equivalent=true.
-inline void std___Ref_count_obj2_class_SREffectRenderPassDx12__CShaderResourceBuilder_vslot_1_Delete_this(void* self) {
-    using Fn = void (*)(void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[1]));
-    function_ptr(self);
-}
-
-// Slot 2; identity_ambiguous=true; ABI-equivalent=true.
-[[nodiscard]] inline void* std___Ref_count_obj2_class_SREffectRenderPassDx12__CShaderResourceBuilder_vslot_2_abi_equivalent(void* self, std::uint32_t p0) {
-    using Fn = void* (*)(void*, std::uint32_t);
+// Slot 2; identity_ambiguous=false; ABI-equivalent=true.
+inline void tip2__details__merged_data_struct_DxgiTipTests___tip_DxgiSrPerfModeTest__struct_7b3a396d5fb6d666_vslot_2_deserialize(void* self, void* p0) {
+    using Fn = void (*)(void*, void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[2]));
-    return function_ptr(self, p0);
+    function_ptr(self, p0);
 }
 
 // Slot 0; identity_ambiguous=false; ABI-equivalent=true.
@@ -6938,6 +6930,30 @@ inline void std___Ref_count_obj2_class_SREffectRenderPassDx12__CGrfxPipelineStat
 
 // Slot 2; identity_ambiguous=true; ABI-equivalent=true.
 [[nodiscard]] inline void* std___Ref_count_obj2_class_SREffectRenderPassDx12__CGrfxPipelineState_vslot_2_abi_equivalent(void* self, std::uint32_t p0) {
+    using Fn = void* (*)(void*, std::uint32_t);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[2]));
+    return function_ptr(self, p0);
+}
+
+// Slot 0; identity_ambiguous=false; ABI-equivalent=true.
+inline void std___Ref_count_obj2_class_SREffectRenderPassDx12__CShaderResourceBuilder_vslot_0_Destroy(void* self) {
+    using Fn = void (*)(void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[0]));
+    function_ptr(self);
+}
+
+// Slot 1; identity_ambiguous=false; ABI-equivalent=true.
+inline void std___Ref_count_obj2_class_SREffectRenderPassDx12__CShaderResourceBuilder_vslot_1_Delete_this(void* self) {
+    using Fn = void (*)(void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[1]));
+    function_ptr(self);
+}
+
+// Slot 2; identity_ambiguous=true; ABI-equivalent=true.
+[[nodiscard]] inline void* std___Ref_count_obj2_class_SREffectRenderPassDx12__CShaderResourceBuilder_vslot_2_abi_equivalent(void* self, std::uint32_t p0) {
     using Fn = void* (*)(void*, std::uint32_t);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[2]));

@@ -9,6 +9,7 @@
 {"@id":"?SetSyncRefreshCountWaitTarget@CDXGIOutput@@UEAAJI@Z","symbol_ids":["?SetSyncRefreshCountWaitTarget@CDXGIOutput@@UEAAJI@Z"]}
 {"@id":"?_GetEntries@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter5@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ","symbol_ids":["?_GetEntries@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter5@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ"]}
 {"@id":"?await_suspend@apartment_awaiter@impl@winrt@@QEAA_NU?$coroutine_handle@X@experimental@std@@@Z","symbol_ids":["?await_suspend@apartment_awaiter@impl@winrt@@QEAA_NU?$coroutine_handle@X@experimental@std@@@Z"]}
+{"@id":"?complete_without_lock@?$shared_data@$0A@$0A@$0A@@details@tip2@@AEAAXXZ","symbol_ids":["?complete_without_lock@?$shared_data@$0A@$0A@$0A@@details@tip2@@AEAAXXZ"]}
 {"@id":"HeapAlloc","symbol_ids":["HeapAlloc","WINRT_IMPL_HeapAlloc"]}
 {"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$4","symbol_ids":["`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$4"]}
 {"@id":"`CModule::ShouldShowNotification'::`1'::dtor$0","symbol_ids":["`CModule::ShouldShowNotification'::`1'::dtor$0"]}

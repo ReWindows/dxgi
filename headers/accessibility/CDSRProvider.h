@@ -9,8 +9,8 @@ public:
     // Symbol: ?GetDSRDevice@CDSRProvider@SREffectRenderPassDx12@@QEAAJAEBU_LUID@@PEAUID3D12Device@@PEAPEAUIDSRDevice@@@Z
     long GetDSRDevice(_LUID const &, ID3D12Device *, IDSRDevice * *);
     // Category: Accessor | Source: PDB Internal
-    // Symbol: ?GetSRDesc@CDSRProvider@SREffectRenderPassDx12@@QEAAJPEAUIDSRDevice@@AEBUSRSwapChainInfo@2@PEAUDSR_SUPERRES_VARIANT_DESC_INTERNAL@@@Z
-    long GetSRDesc(IDSRDevice *, ::SREffectRenderPassDx12::SRSwapChainInfo const &, DSR_SUPERRES_VARIANT_DESC_INTERNAL *);
+    // Symbol: ?GetSRDesc@CDSRProvider@SREffectRenderPassDx12@@QEAAJPEAUIDSRDevice@@AEBUSRSwapChainInfo@2@PEAUDSR_SUPERRES_VARIANT_DESC_INTERNAL@@PEA_N@Z
+    long GetSRDesc(IDSRDevice *, ::SREffectRenderPassDx12::SRSwapChainInfo const &, DSR_SUPERRES_VARIANT_DESC_INTERNAL *, bool *);
     // Category: Dtor | Source: PDB Internal
     // Symbol: ??1CDSRProvider@SREffectRenderPassDx12@@QEAA@XZ
     ~CDSRProvider();
