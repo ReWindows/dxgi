@@ -1,0 +1,10 @@
+{"@id":"??_E?$CDelegatingUseCountedObject@VCD3D12Resource@@@@UEAAPEAXI@Z","symbol_ids":["??_E?$CDelegatingUseCountedObject@VCD3D12Resource@@@@UEAAPEAXI@Z","??_G?$CDelegatingUseCountedObject@VCD3D12Resource@@@@UEAAPEAXI@Z"]}
+{"@id":"?AddRef@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@W7EAAKXZ","symbol_ids":["?AddRef@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@W7EAAKXZ"]}
+{"@id":"?AdjustEnumForHybrid@CDXGIFactory@@AEAAXXZ","symbol_ids":["?AdjustEnumForHybrid@CDXGIFactory@@AEAAXXZ","CDXGIFactory::AdjustEnumForHybrid"]}
+{"@id":"?GetKernelContextHandle@CDXGILightweightDevice@@UEAAPEAXXZ","symbol_ids":["?GetKernelContextHandle@CDXGILightweightDevice@@UEAAPEAXXZ"]}
+{"@id":"?IsCompatibleWithDevice@@YA_NPEAUIUnknown@@PEAUIDXGIDeviceSubObject@@@Z","symbol_ids":["?IsCompatibleWithDevice@@YA_NPEAUIUnknown@@PEAUIDXGIDeviceSubObject@@@Z"]}
+{"@id":"?copy@?$char_traits@D@std@@SAPEADPEADPEBD_K@Z","symbol_ids":["?copy@?$char_traits@D@std@@SAPEADPEADPEBD_K@Z"]}
+{"@id":"__imp_load_BindCompositionSurface","symbol_ids":["__imp_load_BindCompositionSurface"]}
+{"@id":"`CDXGIFactory::SampleAdapters'::`1'::dtor$1","symbol_ids":["`CDXGIFactory::SampleAdapters'::`1'::dtor$1"]}
+{"@id":"`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$4","symbol_ids":["`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$4"]}
+{"@id":"`std::vector<DISPLAYCONFIG_MODE_INFO,std::allocator<DISPLAYCONFIG_MODE_INFO> >::_Reallocate'::`1'::catch$0","symbol_ids":["`std::vector<DISPLAYCONFIG_MODE_INFO,std::allocator<DISPLAYCONFIG_MODE_INFO> >::_Reallocate'::`1'::catch$0"]}

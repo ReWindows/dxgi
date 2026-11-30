@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":49328,"/size":112,"@id":"?GetAdapterCapabilities@CDXGIBaseAdapter@@UEAAXPEAUDXGI_ADAPTER_CAPABILITIES@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":251652,"/size":2551,"@id":"?GetDisplaySurfaceDataCore@CDXGIOutput@@AEAAJW4DXGI_GETDISPLAYSURFACEDATA_VERSION@@IPEAUIDXGIResource@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128224,"/size":16,"@id":"?GetHardwareProtectionCaps@CD3D12Device@@UEAAXPEAH0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132711,"/size":12,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIAdapter3>::SetPrivateDataHelper'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132156,"/size":27,"@id":"`CDXGIOutput::StereoModesPresent'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":301753,"/size":12,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGIIndirectSwapChain>::SetPrivateDataHelper'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":303581,"/size":101,"@id":"`std::vector<SAdapterDesc,std::allocator<SAdapterDesc> >::_Insert_n'::`1'::catch$0"}

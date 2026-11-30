@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":240480,"/size":32,"@id":"?CloserDMF@?$CCloserDMF@$00@@UEBA_NAEBVCDXGIModeDesc@@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":319376,"/size":144,"@id":"?GetCurrentCommandQueue@CDXGISwapChain@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39532,"/size":64,"@id":"?IsModernApp@@YAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":337132,"/size":160,"@id":"?ShouldTerminateOnIndirectStall@CDXGISwapChain@@AEAA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":61376,"/size":120,"@id":"?push_back@?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@QEAAXAEBUSOutputDesc@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":248623,"/size":12,"@id":"`ATL::CComObject<CDXGIOutputDuplication>::CreateInstance'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":219079,"/size":27,"@id":"`CDXGIBaseAdapter::GetUMDDeviceSize'::`1'::catch$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":352072,"/size":12,"@id":"`CDXGIFactory::CreateSwapPoolInternal'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133281,"/size":12,"@id":"`CDriverBlockList::IsAdapterBlocked'::`1'::dtor$1"}

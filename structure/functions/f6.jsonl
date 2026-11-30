@@ -1,0 +1,8 @@
+{"@id":"??$StretchScanline@$0BM@$0BI@@@YAXPEAEII0II@Z","symbol_ids":["??$StretchScanline@$0BM@$0BI@@@YAXPEAEII0II@Z","??$StretchScanline@$0BN@$0BI@@@YAXPEAEII0II@Z"]}
+{"@id":"??$_Uninit_copy@PEAUSOutputDesc@@PEAU1@V?$allocator@USOutputDesc@@@std@@@std@@YAPEAUSOutputDesc@@PEAU1@00AEAU?$_Wrap_alloc@V?$allocator@USOutputDesc@@@std@@@0@U_Nonscalar_ptr_iterator_tag@0@@Z","symbol_ids":["??$_Uninit_copy@PEAUSOutputDesc@@PEAU1@V?$allocator@USOutputDesc@@@std@@@std@@YAPEAUSOutputDesc@@PEAU1@00AEAU?$_Wrap_alloc@V?$allocator@USOutputDesc@@@std@@@0@U_Nonscalar_ptr_iterator_tag@0@@Z"]}
+{"@id":"?GetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput4@@@@UEAAJAEBU_GUID@@PEAIPEAX@Z","symbol_ids":["?GetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput4@@@@UEAAJAEBU_GUID@@PEAIPEAX@Z"]}
+{"@id":"?SetHandleIntegrityLevel@@YAJPEAX0@Z","symbol_ids":["?SetHandleIntegrityLevel@@YAJPEAX0@Z"]}
+{"@id":"_FindPESection","symbol_ids":["_FindPESection"]}
+{"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIOutput4>::SetPrivateDataHelper'::`1'::catch$1","symbol_ids":["`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIOutput4>::SetPrivateDataHelper'::`1'::catch$1"]}
+{"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$1","symbol_ids":["`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$1"]}
+{"@id":"`CDXGISwapChain::ScenarioResizeTarget'::`1'::catch$1","symbol_ids":["`CDXGISwapChain::ScenarioResizeTarget'::`1'::catch$1"]}

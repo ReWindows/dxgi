@@ -1,0 +1,7 @@
+{"@id":"??$Sample@$0FI@@@YAXPEAEPEAM@Z","symbol_ids":["??$Sample@$0FI@@@YAXPEAEPEAM@Z"]}
+{"@id":"??$_Uninit_move@PEAU_D3DKMT_SCATTERBLT@@PEAU1@V?$allocator@U_D3DKMT_SCATTERBLT@@@std@@U1@@std@@YAPEAU_D3DKMT_SCATTERBLT@@PEAU1@00AEAU?$_Wrap_alloc@V?$allocator@U_D3DKMT_SCATTERBLT@@@std@@@0@0U_Nonscalar_ptr_iterator_tag@0@@Z","symbol_ids":["??$_Uninit_move@PEAU_D3DKMT_SCATTERBLT@@PEAU1@V?$allocator@U_D3DKMT_SCATTERBLT@@@std@@U1@@std@@YAPEAU_D3DKMT_SCATTERBLT@@PEAU1@00AEAU?$_Wrap_alloc@V?$allocator@U_D3DKMT_SCATTERBLT@@@std@@@0@0U_Nonscalar_ptr_iterator_tag@0@@Z"]}
+{"@id":"??1?$auto_ptr@UCSwapBuffer@@@std@@QEAA@XZ","symbol_ids":["??1?$auto_ptr@UCSwapBuffer@@@std@@QEAA@XZ"]}
+{"@id":"?NumOutputs@CDXGIAdapter@@QEAAII@Z","symbol_ids":["?NumOutputs@CDXGIAdapter@@QEAAII@Z","CDXGIAdapter::NumOutputs"]}
+{"@id":"?push_back@?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@QEAAXAEBUSAdapterDesc@@@Z","symbol_ids":["?push_back@?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@QEAAXAEBUSAdapterDesc@@@Z","std::vector<SAdapterDesc,std::allocator<SAdapterDesc> >::push_back"]}
+{"@id":"`CDXGIFactory::CreateSwapPoolInternal'::`1'::dtor$2","symbol_ids":["`CDXGIFactory::CreateSwapPoolInternal'::`1'::dtor$2"]}
+{"@id":"`CDXGISwapChain::AddUseBuffer'::`1'::dtor$0","symbol_ids":["`CDXGISwapChain::AddUseBuffer'::`1'::dtor$0"]}

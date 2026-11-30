@@ -1,0 +1,20 @@
+{"/rva":26576,"/size":0,"/vaddr":6442477520,"@id":"??0?$CComObject@VCDXGIOutput@@@ATL@@QEAA@PEAX@Z"}
+{"/rva":208500,"/size":0,"/vaddr":6442659444,"@id":"??1?$vector@GV?$allocator@G@std@@@std@@QEAA@XZ"}
+{"/rva":426608,"/size":0,"/vaddr":6442877552,"@id":"??_7?$CCloserDMF@$00@@6B@"}
+{"/rva":437616,"/size":0,"/vaddr":6442888560,"@id":"??_C@_08PAPNDGEF@L8_UNORM?$AA@"}
+{"/rva":364912,"/size":528,"/vaddr":6442815856,"@id":"?EnsureChildDevice@CD3D12Device@@UEAAJPEAUIDXGIAdapter@@W4DXGI_INTERNAL_CHILD_DEVICE_TYPE@@@Z"}
+{"/rva":129472,"/size":16,"/vaddr":6442580416,"@id":"?Release@?$CMTUseCountedObject@VCDXGISwapPool@@@@WDA@EAAKXZ"}
+{"/rva":55328,"/size":32,"/vaddr":6442506272,"@id":"?TakeLock@CLockedFactoryChild@@UEAAXXZ"}
+{"/procedure_size":119,"/rva":69816,"/size":119,"/vaddr":6442520760,"@id":"CDXGIFactory::InsertSwapChain"}
+{"/procedure_size":379,"/rva":89360,"/size":379,"/vaddr":6442540304,"@id":"CDXGISwapChain::ResizeBuffers"}
+{"/rva":426008,"/size":0,"/vaddr":6442876952,"@id":"IDXGIOutput_GetDisplaySurfaceData_Start"}
+{"/rva":424728,"/size":0,"/vaddr":6442875672,"@id":"IDXGIOutput_ReleaseOwnership_Stop"}
+{"/rva":424536,"/size":0,"/vaddr":6442875480,"@id":"IDXGISwapChainPartner_CheckPresentDurationSupport_Start"}
+{"/rva":496216,"/size":0,"/vaddr":6442947160,"@id":"_TI2?AVbad_alloc@std@@"}
+{"/rva":381240,"/size":0,"/vaddr":6442832184,"@id":"__imp_ApiSetQueryApiSetPresence"}
+{"/rva":540712,"/size":0,"/vaddr":6442991656,"@id":"__imp_CombineRgn"}
+{"/rva":382272,"/size":0,"/vaddr":6442833216,"@id":"__imp__amsg_exit"}
+{"/procedure_size":16,"/rva":371902,"/size":16,"/vaddr":6442822846,"@id":"`CDXGIIndirectSwapChain::CDXGIIndirectSwapChain'::`1'::dtor$1"}
+{"/procedure_size":45,"/rva":313104,"/size":45,"/vaddr":6442764048,"@id":"`CDXGISwapChain::CreateHybridFSSurfaces'::`1'::dtor$0"}
+{"/procedure_size":32,"/rva":133547,"/size":32,"/vaddr":6442584491,"@id":"`std::vector<SOutputDesc,std::allocator<SOutputDesc> >::operator='::`1'::catch$0"}
+{"/rva":498448,"/size":0,"/vaddr":6442949392,"@id":"ext-ms-win-ntuser-window-l1-1-1_NULL_THUNK_DATA_DLB"}

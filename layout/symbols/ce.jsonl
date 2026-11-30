@@ -1,0 +1,14 @@
+{"/rva":54916,"/size":120,"/vaddr":6442505860,"@id":"??1CDXGIBaseAdapter@@QEAA@XZ"}
+{"/rva":436704,"/size":0,"/vaddr":6442887648,"@id":"??_C@_07NGPGBPAM@R8_SINT?$AA@"}
+{"/rva":438024,"/size":0,"/vaddr":6442888968,"@id":"??_C@_0BC@DJDMJGOP@ASTC_6X5_TYPELESS?$AA@"}
+{"/rva":391592,"/size":0,"/vaddr":6442842536,"@id":"??_C@_0BL@GOGGAKFH@D3DKMTQueryVideoMemoryInfo?$AA@"}
+{"/rva":437888,"/size":0,"/vaddr":6442888832,"@id":"??_C@_0P@KEJMDBJE@ASTC_5X4_UNORM?$AA@"}
+{"/rva":373136,"/size":0,"/vaddr":6442824080,"@id":"??_E?$CComObject@VCDXGILightweightDevice@@@ATL@@UEAAPEAXI@Z"}
+{"/rva":76976,"/size":0,"/vaddr":6442527920,"@id":"?AcquireBuffer@CDXGISwapChain@@UEAAJPEAUIDXGIResource@@I@Z"}
+{"/rva":4944,"/size":128,"/vaddr":6442455888,"@id":"?UnregisterHardwareContentProtectionTeardownStatus@CDXGIAdapter@@UEAAXK@Z"}
+{"/rva":423040,"/size":0,"/vaddr":6442873984,"@id":"?_entries@?1??_GetEntries@CDXGIOutput@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B"}
+{"/procedure_size":271,"/rva":33040,"/size":271,"/vaddr":6442483984,"@id":"CDXGIOutput::FillModeDescFromDesktopWithKernel"}
+{"/procedure_size":357,"/rva":74224,"/size":357,"/vaddr":6442525168,"@id":"CDXGISwapChain::GetDesc"}
+{"/rva":382408,"/size":0,"/vaddr":6442833352,"@id":"__imp_memset"}
+{"/procedure_size":12,"/rva":255338,"/size":12,"/vaddr":6442706282,"@id":"`CDXGIOutput::GetDisplaySurfaceDataForDIB'::`1'::dtor$2"}
+{"/rva":381264,"/size":0,"/vaddr":6442832208,"@id":"api-ms-win-core-atoms-l1-1-0_NULL_THUNK_DATA"}

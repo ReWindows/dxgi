@@ -1,0 +1,14 @@
+{"@id":"??$_Allocate@D@std@@YAPEAD_KPEAD@Z","symbol_ids":["??$_Allocate@D@std@@YAPEAD_KPEAD@Z"]}
+{"@id":"??1ADAPTER_HANDLE@@QEAA@XZ","symbol_ids":["??1ADAPTER_HANDLE@@QEAA@XZ"]}
+{"@id":"??1CETWEvent_IDXGIAdapter_CheckInterfaceSupport@@QEAA@XZ","symbol_ids":["??1CETWEvent_IDXGIAdapter_CheckInterfaceSupport@@QEAA@XZ","CETWEvent_IDXGIAdapter_CheckInterfaceSupport::~CETWEvent_IDXGIAdapter_CheckInterfaceSupport"]}
+{"@id":"?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WHI@EAAKXZ","symbol_ids":["?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WHI@EAAKXZ"]}
+{"@id":"?EnsureChildDeviceInternal@CDXGISwapChain@@QEAAJPEAUIDXGIAdapter@@W4DXGI_INTERNAL_CHILD_DEVICE_TYPE@@@Z","symbol_ids":["?EnsureChildDeviceInternal@CDXGISwapChain@@QEAAJPEAUIDXGIAdapter@@W4DXGI_INTERNAL_CHILD_DEVICE_TYPE@@@Z"]}
+{"@id":"?Release@?$CComObject@VCDXGIOutput@@@ATL@@UEAAKXZ","symbol_ids":["?Release@?$CComObject@VCDXGIOutput@@@ATL@@UEAAKXZ","ATL::CComObject<CDXGIOutput>::Release"]}
+{"@id":"?SetDisplaySurface@CDXGIOutput@@UEAAJPEAUIDXGISurface@@@Z","symbol_ids":["?SetDisplaySurface@CDXGIOutput@@UEAAJPEAUIDXGISurface@@@Z"]}
+{"@id":"?_Tidy@?$vector@EV?$allocator@E@std@@@std@@IEAAXXZ","symbol_ids":["?_Tidy@?$vector@EV?$allocator@E@std@@@std@@IEAAXXZ","?_Tidy@?$vector@_KV?$allocator@_K@std@@@std@@IEAAXXZ","std::vector<unsigned __int64,std::allocator<unsigned __int64> >::_Tidy","std::vector<unsigned char,std::allocator<unsigned char> >::_Tidy"]}
+{"@id":"Template_pqqqqqqqtpp","symbol_ids":["Template_pqqqqqqqtpp"]}
+{"@id":"__imp_load_SetForegroundWindow","symbol_ids":["__imp_load_SetForegroundWindow"]}
+{"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$0","symbol_ids":["`CDXGIFactory::CDXGIFactory'::`1'::dtor$0"]}
+{"@id":"`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC>'::`1'::catch$1","symbol_ids":["`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC>'::`1'::catch$1"]}
+{"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$2","symbol_ids":["`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$2"]}
+{"@id":"`CDXGISwapChain::HybridInfo::~HybridInfo'::`1'::dtor$3","symbol_ids":["`CDXGISwapChain::HybridInfo::~HybridInfo'::`1'::dtor$3"]}

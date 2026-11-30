@@ -1,0 +1,18 @@
+{"/rva":231216,"/size":0,"/vaddr":6442682160,"@id":"??$StretchScanline@$0FH@$09@@YAXPEAEII0II@Z"}
+{"/rva":14256,"/size":0,"/vaddr":6442465200,"@id":"??1?$vector@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@std@@U?$_Wrap_alloc@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@std@@@std@@@2@@std@@QEAA@XZ"}
+{"/rva":209360,"/size":60,"/vaddr":6442660304,"@id":"??1AutoHSDB@@QEAA@XZ"}
+{"/rva":391520,"/size":0,"/vaddr":6442842464,"@id":"??_7?$CComObject@VCDXGIFactory@@@ATL@@6BCLockedObject@@@"}
+{"/rva":395056,"/size":0,"/vaddr":6442846000,"@id":"??_C@_0BC@CIJDGCDI@permission?5denied?$AA@"}
+{"/rva":435840,"/size":0,"/vaddr":6442886784,"@id":"??_C@_0N@NLLJGLAL@R32G32_FLOAT?$AA@"}
+{"/rva":307700,"/size":88,"/vaddr":6442758644,"@id":"?Attach@?$CComPtrBase@UIDXGIResource@@@ATL@@QEAAXPEAUIDXGIResource@@@Z"}
+{"/rva":118428,"/size":0,"/vaddr":6442569372,"@id":"?DXGI_SDK_MSG@@YAXPEAVCDXGIFactory@@W4DXGI_Message_Id@@ZZ"}
+{"/rva":207992,"/size":128,"/vaddr":6442658936,"@id":"?IsDesktopAccessible@CDXGIAdapter@@QEBAHI@Z"}
+{"/rva":111904,"/size":0,"/vaddr":6442562848,"@id":"?PrepWin32AndReturnAddRefedOutput@CPrepWin32Sentinel@CDXGISwapChain@@AEAAXPEAVCDXGIOutput@@PEBUDXGI_MODE_DESC1@@PEAUCDXGIEnumeratedMode@@II_NPEAPEAV3@@Z"}
+{"/rva":339104,"/size":56,"/vaddr":6442790048,"@id":"?SyncIntervalToDDIFlipInterval@@YA?AW4D3DDDI_FLIPINTERVAL_TYPE@@I@Z"}
+{"/rva":263324,"/size":188,"/vaddr":6442714268,"@id":"?push_back@?$vector@UCDXGIEnumeratedMode@@V?$allocator@UCDXGIEnumeratedMode@@@std@@@std@@QEAAX$$QEAUCDXGIEnumeratedMode@@@Z"}
+{"/procedure_size":86,"/rva":44300,"/size":86,"/vaddr":6442495244,"@id":"CPrivateData::Retrieve"}
+{"/rva":424376,"/size":0,"/vaddr":6442875320,"@id":"IDXGIOutput_TakeOwnership_Start"}
+{"/procedure_size":46,"/rva":136472,"/size":46,"/vaddr":6442587416,"@id":"`CDXGISwapChain::CreateBuffers'::`1'::catch$0"}
+{"/procedure_size":12,"/rva":357108,"/size":12,"/vaddr":6442808052,"@id":"`CUseCountedObject<CD3D12Resource>::CUseCountedObject<CD3D12Resource>'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":248393,"/size":12,"/vaddr":6442699337,"@id":"`CopySrcToStagingSurface'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":279983,"/size":12,"/vaddr":6442730927,"@id":"`std::_Unguarded_partition<SAdapterDesc * __ptr64>'::`1'::dtor$4"}

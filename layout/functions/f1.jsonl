@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":374136,"/size":255,"@id":"?CreateForAdapter@CDXGILightweightDevice@@SAXPEAUIDXGIAdapter@@PEAPEAUIDXGILightweightDevice@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":377456,"/size":160,"@id":"?Release@?$CComObject@VCDXGILightweightDevice@@@ATL@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20144,"/size":426,"@id":"?SetPrivateDataHelper@?$CDXGIUseCountedObjectImpl@UILockOwner@@UIDXGISwapChain3@@@@IEAAJAEBU_GUID@@IPEBXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":340780,"/size":100,"@id":"?Validate@?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAB@@@V?$Valid@$0IAAHAAFH@@@V?$Valid@$0IHKAAAB@@@V?$Valid@$0IHKAAAJ@@@V?$Valid@$0IHKAAAF@@@V?$Valid@$0IHKAAAH@@@V?$Valid@$0IIHKAAAF@@@V?$Valid@$0IIHKAACK@@@V?$Valid@$0IAAHAAAO@@@V?$Valid@$0IIHGABHM@@@V?$Valid@$0IIHKAAAE@@@V?$Valid@$0IIHKAACC@@@V?$Valid@$0IIHKAAAK@@@V?$Valid@$0IHKAAAK@@@V?$Valid@$0IHKAACP@@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@@@SA_NI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":107000,"/size":100,"@id":"?_Buynode0@?$_List_alloc@$0A@U?$_List_base_types@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@V?$allocator@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@@2@@std@@@std@@QEAAPEAU?$_List_node@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@PEAX@2@PEAU32@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":341080,"/size":112,"@id":"?_Reserve@?$vector@EV?$allocator@E@std@@@std@@IEAAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10456,"/size":200,"@id":"DXGIInitializeDevMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133148,"/size":12,"@id":"`CDXGIBaseAdapter::CDXGIBaseAdapter'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":249286,"/size":12,"@id":"`CDXGIOutput::DuplicateOutput'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":131946,"/size":87,"@id":"`CDXGIOutput::FindClosestMatchingModeImpl'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":238498,"/size":12,"@id":"`CSourceBitsDIBSection::CSourceBitsDIBSection'::`1'::dtor$0"}

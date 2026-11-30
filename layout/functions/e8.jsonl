@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":221552,"/size":16,"@id":"??$CopyDMF@$01@@YAXAEAVCDXGIModeDesc@@AEBV0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":94704,"/size":1303,"@id":"?BindToDwm@CDXGISwapChain@@IEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":53664,"/size":395,"@id":"?LoadUMD@CDXGIBaseAdapter@@UEAAJW4_KMTUMDVERSION@@PEAPEAUHINSTANCE__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":216464,"/size":296,"@id":"?UnMapDesktopSurface@CDXGIOutputDuplication@@UEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":342972,"/size":448,"@id":"Template_pqccPR3ppqqqqtxPR3PR3pxc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138656,"/size":32,"@id":"_IsNonwritableInCurrentImage$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":351348,"/size":12,"@id":"`CDXGISwapPool::CreateSwapBuffer'::`1'::dtor$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":136958,"/size":12,"@id":"`MaximizedWindowedFullscreenGame'::`1'::dtor$1"}

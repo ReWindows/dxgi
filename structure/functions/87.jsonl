@@ -1,0 +1,5 @@
+{"@id":"??_E?$CMTUseCountedObject@VCDXGISwapChain@@@@UEAAPEAXI@Z","symbol_ids":["??_E?$CMTUseCountedObject@VCDXGISwapChain@@@@UEAAPEAXI@Z","??_G?$CMTUseCountedObject@VCDXGISwapChain@@@@UEAAPEAXI@Z","CMTUseCountedObject<CDXGISwapChain>::`scalar deleting destructor'"]}
+{"@id":"?AddRef@?$CMTUseCountedObject@VCDXGISwapChain@@@@WEA@EAAKXZ","symbol_ids":["?AddRef@?$CMTUseCountedObject@VCDXGISwapChain@@@@WEA@EAAKXZ"]}
+{"@id":"?GetBindId@CSwapBuffer@@UEAA_KXZ","symbol_ids":["?GetBindId@CSwapBuffer@@UEAA_KXZ"]}
+{"@id":"?Present@CDXGISwapChain@@WCI@EAAJII@Z","symbol_ids":["?Present@CDXGISwapChain@@WCI@EAAJII@Z"]}
+{"@id":"?_Reserve@?$vector@GV?$allocator@G@std@@@std@@IEAAX_K@Z","symbol_ids":["?_Reserve@?$vector@GV?$allocator@G@std@@@std@@IEAAX_K@Z"]}

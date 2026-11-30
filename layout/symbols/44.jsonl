@@ -1,0 +1,18 @@
+{"/rva":224336,"/size":156,"/vaddr":6442675280,"@id":"??$StretchScanline@$09$0BN@@@YAXPEAEII0II@Z"}
+{"/rva":239284,"/size":104,"/vaddr":6442690228,"@id":"??1CETWEvent_IDXGIOutput_GetGammaControl@@QEAA@XZ"}
+{"/rva":398568,"/size":0,"/vaddr":6442849512,"@id":"??_C@_09KJPPMAOI@timed?5out?$AA@"}
+{"/rva":48096,"/size":0,"/vaddr":6442499040,"@id":"?EnumOutputs@CDXGIAdapter@@UEAAJIPEAPEAUIDXGIOutput@@@Z"}
+{"/rva":49900,"/size":0,"/vaddr":6442500844,"@id":"?FillOutThunks@CDXGIBaseAdapter@@QEBA?AUDXGI_THUNKS_WIN9@@W4DXGI_THUNKS_VERSION@@@Z"}
+{"/rva":345852,"/size":208,"/vaddr":6442796796,"@id":"?Init@VideoMemoryBudgetModuleData@@QEAAJXZ"}
+{"/rva":347120,"/size":80,"/vaddr":6442798064,"@id":"?RegisterWindowMessageA@NotificationRegistry@@QEAAJPEAUHWND__@@IPEAK@Z"}
+{"/rva":78596,"/size":120,"/vaddr":6442529540,"@id":"?ResetBlitParameters@CDXGISwapChain@@IEAAXXZ"}
+{"/rva":43376,"/size":28,"/vaddr":6442494320,"@id":"?SetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter3@@@@UEAAJAEBU_GUID@@IPEBX@Z"}
+{"/rva":275772,"/size":72,"/vaddr":6442726716,"@id":"?find@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEBA_KPEBD_K@Z"}
+{"/rva":19480,"/size":148,"/vaddr":6442470424,"@id":"?isfinitematrix@@YA_NAEBUDXGI_MATRIX_3X2_F@@@Z"}
+{"/rva":496480,"/size":0,"/vaddr":6442947424,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_dc_create_l1_1_1_dll"}
+{"/rva":381000,"/size":0,"/vaddr":6442831944,"@id":"__imp_CloseClipboard"}
+{"/rva":382248,"/size":0,"/vaddr":6442833192,"@id":"__imp_DuplicateTokenEx"}
+{"/procedure_size":12,"/rva":130000,"/size":12,"/vaddr":6442580944,"@id":"`CDXGISwapChain::GetFrameStatisticsCore'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":333100,"/size":12,"/vaddr":6442784044,"@id":"`CDXGISwapChain::ScenarioResizeTarget'::`1'::dtor$4"}
+{"/procedure_size":16,"/rva":135824,"/size":16,"/vaddr":6442586768,"@id":"`CDXGISwapChain::~CDXGISwapChain'::`1'::dtor$1"}
+{"/procedure_size":30,"/rva":14704,"/size":30,"/vaddr":6442465648,"@id":"std::_Uninit_move<_D3DKMT_ADAPTERINFO * __ptr64,_D3DKMT_ADAPTERINFO * __ptr64,std::allocator<_D3DKMT_ADAPTERINFO>,_D3DKMT_ADAPTERINFO>"}

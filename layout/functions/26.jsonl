@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":121904,"/size":64,"@id":"??_Etype_info@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128256,"/size":16,"@id":"?GetParent@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGILightweightDevice@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55964,"/size":293,"@id":"?IsAdapterBlocked@CDriverBlockList@@QEAA_NAEBUSAdapterDesc@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":367088,"/size":224,"@id":"?OpenSharedResource1@CD3D12Device@@UEAAJPEAXAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129024,"/size":16,"@id":"?ResizeBuffers@CDXGISwapChain@@WCI@EAAJIIIW4DXGI_FORMAT@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":125552,"/size":32,"@id":"__imp_load_CreateDIBSection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":134153,"/size":12,"@id":"`CDXGIFactory::ValidateSwapChainSource'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":131125,"/size":12,"@id":"`CDXGIOutput::CheckOverlayColorSpaceSupport'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":222424,"/size":12,"@id":"`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC1>'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":137271,"/size":38,"@id":"`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":268033,"/size":12,"@id":"`DXGIGetDebugInterface1Impl'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":130862,"/size":12,"@id":"`RetrieveKMTHandle'::`1'::dtor$0"}

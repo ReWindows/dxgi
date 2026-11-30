@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":280332,"/size":264,"@id":"??0?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@QEAA@PEAXAEBUTConstructorArgs@CDXGIIndirectSwapChain@@PEAUILockOwner@@AEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":112616,"/size":88,"@id":"?FindClosestMatchingModeDwm@CDXGIOutput@@QEAAJAEBUDXGI_MODE_DESC1@@AEAUCDXGIEnumeratedMode@@PEAUIUnknown@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":355648,"/size":301,"@id":"?SyncPresent@CDXGISwapPool@@UEAAJIPEBQEAUIDXGISwapBuffer@@I0PEBUtagPOINT@@0PEBUtagRECT@@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":263692,"/size":230,"@id":"?resize@?$vector@UDISPLAYCONFIG_PATH_INFO@@V?$allocator@UDISPLAYCONFIG_PATH_INFO@@@std@@@std@@QEAAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":122864,"/size":16,"@id":"_amsg_exit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":333076,"/size":12,"@id":"`CDXGISwapChain::ScenarioResizeTarget'::`1'::dtor$2"}

@@ -1,0 +1,20 @@
+{"/rva":225968,"/size":176,"/vaddr":6442676912,"@id":"??$StretchScanline@$0BI@$0FJ@@@YAXPEAEII0II@Z"}
+{"/rva":69944,"/size":408,"/vaddr":6442520888,"@id":"??0CDXGIFactory@@QEAA@XZ"}
+{"/rva":392400,"/size":0,"/vaddr":6442843344,"@id":"??_C@_0CE@CPBPFGKP@D3DKMTOpenAdapterFromGdiDisplayN@"}
+{"/rva":118688,"/size":0,"/vaddr":6442569632,"@id":"??_Eout_of_range@std@@UEAAPEAXI@Z"}
+{"/rva":268504,"/size":684,"/vaddr":6442719448,"@id":"?ETWRundown@CLazyModule@@QEAAXXZ"}
+{"/rva":323220,"/size":284,"/vaddr":6442774164,"@id":"?InternalUCQueryInterface@@YAJPEAXPEBU_ATL_INTMAP_ENTRY@ATL@@KAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":216336,"/size":64,"/vaddr":6442667280,"@id":"?ReleaseLock@?$CLockedIndirectFactoryChild@VCDXGIOutput@@@@UEAAXXZ"}
+{"/rva":260752,"/size":28,"/vaddr":6442711696,"@id":"?SetPrivateData@CDXGIFactory@@UEAAJAEBU_GUID@@IPEBX@Z"}
+{"/rva":218128,"/size":92,"/vaddr":6442669072,"@id":"?WorkerThread@CDXGIMutexInSeparateThread@@KAKPEAX@Z"}
+{"/procedure_size":185,"/rva":26576,"/size":185,"/vaddr":6442477520,"@id":"ATL::CComObject<CDXGIOutput>::CComObject<CDXGIOutput>"}
+{"/procedure_size":1043,"/rva":66452,"/size":1043,"/vaddr":6442517396,"@id":"CDXGIFactory::SampleAdaptersWorker"}
+{"/rva":122852,"/size":12,"/vaddr":6442573796,"@id":"_XcptFilter"}
+{"/rva":541112,"/size":0,"/vaddr":6442992056,"@id":"__imp_AdjustWindowRectEx"}
+{"/rva":381904,"/size":0,"/vaddr":6442832848,"@id":"__imp_ReleaseSRWLockShared"}
+{"/rva":382576,"/size":0,"/vaddr":6442833520,"@id":"__imp_RtlVirtualUnwind"}
+{"/rva":382712,"/size":0,"/vaddr":6442833656,"@id":"__imp_WinSqmAddToStreamEx"}
+{"/procedure_size":40,"/rva":132881,"/size":40,"/vaddr":6442583825,"@id":"`CDXGIAdapter::CheckInterfaceSupport'::`1'::catch$0"}
+{"/procedure_size":86,"/rva":135338,"/size":86,"/vaddr":6442586282,"@id":"`CDXGISwapChain::ScenarioResizeBuffers'::`1'::catch$1"}
+{"/procedure_size":12,"/rva":130874,"/size":12,"/vaddr":6442581818,"@id":"`RetrieveKMTHandle'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":138784,"/size":12,"/vaddr":6442589728,"@id":"`dynamic atexit destructor for 'g_CompatStringCache''"}

@@ -1,0 +1,10 @@
+{"@id":"??$_Push_heap@PEAUSAdapterDesc@@_JU1@@std@@YAXPEAUSAdapterDesc@@_J1$$QEAU1@@Z","symbol_ids":["??$_Push_heap@PEAUSAdapterDesc@@_JU1@@std@@YAXPEAUSAdapterDesc@@_J1$$QEAU1@@Z"]}
+{"@id":"?Release@?$CComObject@VCDXGIAdapter@@@ATL@@UEAAKXZ","symbol_ids":["?Release@?$CComObject@VCDXGIAdapter@@@ATL@@UEAAKXZ","ATL::CComObject<CDXGIAdapter>::Release"]}
+{"@id":"?SetDestSize@CDXGISwapChain@@UEAAJII@Z","symbol_ids":["?SetDestSize@CDXGISwapChain@@UEAAJII@Z"]}
+{"@id":"?SetPrivateDataInterface@CDXGISwapChain@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z","symbol_ids":["?SetPrivateDataInterface@CDXGISwapChain@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"]}
+{"@id":"ATL::`dynamic atexit destructor for '_AtlBaseModule''","symbol_ids":["ATL::`dynamic atexit destructor for '_AtlBaseModule''"]}
+{"@id":"__imp_load_DeleteObject","symbol_ids":["__imp_load_DeleteObject"]}
+{"@id":"__imp_load_DwmpDxGetWindowSharedSurface","symbol_ids":["__imp_load_DwmpDxGetWindowSharedSurface"]}
+{"@id":"`CDXGIFactory::ValidateSwapChainSource'::`1'::dtor$0","symbol_ids":["`CDXGIFactory::ValidateSwapChainSource'::`1'::dtor$0"]}
+{"@id":"`CDXGIOutput::GetDisplaySurfaceDataForDIB'::`1'::dtor$1","symbol_ids":["`CDXGIOutput::GetDisplaySurfaceDataForDIB'::`1'::dtor$1"]}
+{"@id":"`DXGICreateLightweightDeviceForAdapter'::`1'::catch$0","symbol_ids":["`DXGICreateLightweightDeviceForAdapter'::`1'::catch$0"]}

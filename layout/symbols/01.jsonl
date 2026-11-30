@@ -1,0 +1,16 @@
+{"/rva":436864,"/size":0,"/vaddr":6442887808,"@id":"??_C@_09CBEIEOBJ@BC2_UNORM?$AA@"}
+{"/rva":391736,"/size":0,"/vaddr":6442842680,"@id":"??_C@_0BN@KPNNOOOA@D3DKMTOutputDuplReleaseFrame?$AA@"}
+{"/rva":359488,"/size":0,"/vaddr":6442810432,"@id":"??_E?$CDelegatingUseCountedObject@VCD3D12Resource@@@@UEAAPEAXI@Z"}
+{"/rva":129568,"/size":16,"/vaddr":6442580512,"@id":"?AddRef@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@W7EAAKXZ"}
+{"/rva":65780,"/size":0,"/vaddr":6442516724,"@id":"?AdjustEnumForHybrid@CDXGIFactory@@AEAAXXZ"}
+{"/rva":129920,"/size":22,"/vaddr":6442580864,"@id":"?GetKernelContextHandle@CDXGILightweightDevice@@UEAAPEAXXZ"}
+{"/rva":258120,"/size":215,"/vaddr":6442709064,"@id":"?IsCompatibleWithDevice@@YA_NPEAUIUnknown@@PEAUIDXGIDeviceSubObject@@@Z"}
+{"/rva":274980,"/size":36,"/vaddr":6442725924,"@id":"?copy@?$char_traits@D@std@@SAPEADPEADPEBD_K@Z"}
+{"/procedure_size":313,"/rva":4624,"/size":313,"/vaddr":6442455568,"@id":"CDXGIFactory::CreateSwapChainForCompositionSurfaceHandle"}
+{"/rva":499992,"/size":0,"/vaddr":6442950936,"@id":"__IMPORT_DESCRIPTOR_USER32"}
+{"/rva":126736,"/size":32,"/vaddr":6442577680,"@id":"__imp_load_BindCompositionSurface"}
+{"/rva":399280,"/size":0,"/vaddr":6442850224,"@id":"__sz_ext_ms_win_gdi_dc_create_l1_1_1_dll"}
+{"/procedure_size":12,"/rva":134264,"/size":12,"/vaddr":6442585208,"@id":"`CDXGIFactory::SampleAdapters'::`1'::dtor$1"}
+{"/procedure_size":37,"/rva":261472,"/size":37,"/vaddr":6442712416,"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGILightweightDevice>::SetPrivateDataHelper'::`1'::catch$1"}
+{"/procedure_size":12,"/rva":273295,"/size":12,"/vaddr":6442724239,"@id":"`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$4"}
+{"/procedure_size":32,"/rva":262184,"/size":32,"/vaddr":6442713128,"@id":"`std::vector<DISPLAYCONFIG_MODE_INFO,std::allocator<DISPLAYCONFIG_MODE_INFO> >::_Reallocate'::`1'::catch$0"}

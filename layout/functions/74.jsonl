@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":225116,"/size":148,"@id":"??$StretchScanline@$0BI@$09@@YAXPEAEII0II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":361076,"/size":262,"@id":"?CommandListSubmitted@CD3D12Device@@AEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32788,"/size":245,"@id":"?FillModeDescFromDesktop@CDXGIOutput@@QEAAXAEAVCDXGIModeDesc@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":76592,"/size":365,"@id":"?GetMultiplaneOverlayCaps@CDXGISwapChain@@UEAAJPEAUDXGI_MULTIPLANE_OVERLAY_CAPS@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11916,"/size":300,"@id":"?QueryBlockListDatabase@CDriverBlockList@@AEBA_NPEBGQEAGPEAKPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":302044,"/size":295,"@id":"?TryCreateWatchdogThread@CDXGIFactory@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":274772,"/size":24,"@id":"?_Xlen@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEBAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118896,"/size":276,"@id":"?assign@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAAEAV12@AEBV12@_K1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":103868,"/size":56,"@id":"McGenEventRegister"}
+{"/cfg_edges":[],"/instructions":[],"/rva":137884,"/size":84,"@id":"__DllMainCRTStartup$filt$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":374391,"/size":12,"@id":"`CDXGILightweightDevice::CreateForAdapter'::`1'::dtor$0"}

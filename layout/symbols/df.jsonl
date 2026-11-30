@@ -1,0 +1,19 @@
+{"/rva":432800,"/size":0,"/vaddr":6442883744,"@id":"??_C@_0BN@ENIMLBKD@Now?5checking?5proxy?5window?$DP?$CB?$DP?$AA@"}
+{"/rva":393664,"/size":0,"/vaddr":6442844608,"@id":"??_C@_0O@BFJCFAAK@unknown?5error?$AA@"}
+{"/rva":433744,"/size":0,"/vaddr":6442884688,"@id":"??_C@_0O@NGMJCAIB@GetClientRect?$AA@"}
+{"/rva":322448,"/size":208,"/vaddr":6442773392,"@id":"?GetSourceRect@CDXGISwapChain@@UEAAJPEAUtagRECT@@@Z"}
+{"/rva":378636,"/size":212,"/vaddr":6442829580,"@id":"?LogCreateSwapChainEvent@CDXGITelemetryHelper@@QEAAXPEBUDXGI_SWAP_CHAIN_DESC@@PEAPEAUIDXGISwapChain@@J@Z"}
+{"/rva":352576,"/size":76,"/vaddr":6442803520,"@id":"?Present@CDXGISwapPool@@UEAAJIPEBQEAUIDXGISwapBuffer@@I0PEBUtagPOINT@@0PEBUtagRECT@@@Z"}
+{"/rva":326096,"/size":1680,"/vaddr":6442777040,"@id":"?PresentMultiplaneOverlayInternal@CDXGISwapChain@@UEAAJIIIPEBU_DXGI_PRESENT_MULTIPLANE_OVERLAY@@@Z"}
+{"/procedure_size":53,"/rva":7436,"/size":53,"/vaddr":6442458380,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,`CDXGISwapChain::CheckPresentDurationSupport'::`2'::SAPIETWHelper>::operator="}
+{"/procedure_size":27,"/rva":7400,"/size":27,"/vaddr":6442458344,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,Valid<2147942487>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,DXGIContractHrBase>::operator long"}
+{"/rva":426248,"/size":0,"/vaddr":6442877192,"@id":"IDXGIOutput_GetDisplaySurfaceData_Stop"}
+{"/rva":342112,"/size":128,"/vaddr":6442793056,"@id":"Template_ppD4"}
+{"/rva":392496,"/size":0,"/vaddr":6442843440,"@id":"_GUID_54ec77fa_1377_44e6_8c32_88fd5f44c84c"}
+{"/rva":496080,"/size":0,"/vaddr":6442947024,"@id":"_TI1?AV_com_error@@"}
+{"/procedure_size":93,"/rva":138313,"/size":93,"/vaddr":6442589257,"@id":"__DllMainCRTStartup$filt$7"}
+{"/rva":540872,"/size":0,"/vaddr":6442991816,"@id":"__imp_DCompositionEnableDDASupport"}
+{"/rva":541120,"/size":0,"/vaddr":6442992064,"@id":"__imp_DestroyWindow"}
+{"/rva":125616,"/size":32,"/vaddr":6442576560,"@id":"__imp_load_SelectObject"}
+{"/procedure_size":19,"/rva":359055,"/size":19,"/vaddr":6442809999,"@id":"`CD3D12Device::~CD3D12Device'::`1'::dtor$6"}
+{"/procedure_size":32,"/rva":131575,"/size":32,"/vaddr":6442582519,"@id":"`std::_List_buy<std::pair<SGuid const ,CPrivateData>,std::allocator<std::pair<SGuid const ,CPrivateData> > >::_Buynode<std::pair<_GUID,CPrivateData> >'::`1'::catch$0"}

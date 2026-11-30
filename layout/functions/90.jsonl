@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":225616,"/size":176,"@id":"??$StretchScanline@$0BI@$0FF@@@YAXPEAEII0II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":226320,"/size":148,"@id":"??$StretchScanline@$0BM@$09@@YAXPEAEII0II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42368,"/size":64,"@id":"??_E?$CComObject@VCDXGIFactory@@@ATL@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13120,"/size":324,"@id":"?CheckOverlayColorSpaceSupport@CDXGIOutput@@UEAAJW4DXGI_FORMAT@@W4DXGI_COLOR_SPACE_TYPE@@PEAUIUnknown@@PEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":286880,"/size":400,"@id":"?CreateSwapChainForCoreWindow@CDXGIFactory@@UEAAJPEAUIUnknown@@0PEBUDXGI_SWAP_CHAIN_DESC1@@PEAUIDXGIOutput@@PEAPEAUIDXGISwapChain1@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":219200,"/size":32,"@id":"?MismatchedVendorLda@CDXGIBaseAdapter@@UEAA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":258840,"/size":136,"@id":"?Pack@R8G8B8A8_UINT@@QEAAXIIII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43180,"/size":120,"@id":"?insert@?$list@UNotificationRecord@NotificationRegistry@@V?$allocator@UNotificationRecord@NotificationRegistry@@@std@@@std@@QEAA?AV?$_List_iterator@V?$_List_val@U?$_List_simple_types@UNotificationRecord@NotificationRegistry@@@std@@@std@@@2@V?$_List_const_iterator@V?$_List_val@U?$_List_simple_types@UNotificationRecord@NotificationRegistry@@@std@@@std@@@2@AEBUNotificationRecord@NotificationRegistry@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133620,"/size":23,"@id":"`std::vector<SOutputDesc,std::allocator<SOutputDesc> >::_Insert_n'::`1'::catch$1"}

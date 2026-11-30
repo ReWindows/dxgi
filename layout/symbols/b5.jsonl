@@ -1,0 +1,16 @@
+{"/rva":7400,"/size":0,"/vaddr":6442458344,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAB@@@V?$Valid@$0IAAHAAFH@@@VNoOp@@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@@@VDXGIContractHrBase@@@@QEAAJXZ"}
+{"/rva":395520,"/size":0,"/vaddr":6442846464,"@id":"??_C@_0BN@LCBDHODA@address_family_not_supported?$AA@"}
+{"/rva":387440,"/size":0,"/vaddr":6442838384,"@id":"??_C@_0BP@MPEHDPCO@D3DKMTGetMultisampleMethodList?$AA@"}
+{"/rva":436104,"/size":0,"/vaddr":6442887048,"@id":"??_C@_0P@KJCDHMJB@R8G8B8A8_UNORM?$AA@"}
+{"/rva":118640,"/size":0,"/vaddr":6442569584,"@id":"??_E_Generic_error_category@std@@UEAAPEAXI@Z"}
+{"/rva":22688,"/size":44,"/vaddr":6442473632,"@id":"?D3DFMT_To_DXGIFMT@@YA?AW4DXGI_FORMAT@@W4_D3DFORMAT@@@Z"}
+{"/rva":297328,"/size":64,"/vaddr":6442748272,"@id":"?IsXBOX@CD3D12Device@@UEAAHXZ"}
+{"/rva":102544,"/size":0,"/vaddr":6442553488,"@id":"?RecordJournal@CModule@@QEAAXIPEBD_N@Z"}
+{"/rva":259008,"/size":160,"/vaddr":6442709952,"@id":"?Release@?$CComObject@VCDXGIOutputDuplication@@@ATL@@UEAAKXZ"}
+{"/rva":333768,"/size":88,"/vaddr":6442784712,"@id":"?SetBltRedirected@CDXGISwapChain@@IEAAX_N@Z"}
+{"/rva":23304,"/size":88,"/vaddr":6442474248,"@id":"?_Init@?$_Hash@V?$_Umap_traits@USGuid@@VCPrivateData@@V?$_Uhash_compare@USGuid@@V?$hash@USGuid@@@std@@U?$equal_to@USGuid@@@3@@std@@V?$allocator@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@4@$0A@@std@@@std@@IEAAX_K@Z"}
+{"/rva":499692,"/size":0,"/vaddr":6442950636,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-libraryloader-l1-2-0"}
+{"/procedure_size":12,"/rva":136340,"/size":12,"/vaddr":6442587284,"@id":"`CDXGISwapChain::FinalConstruct'::`1'::dtor$3"}
+{"/procedure_size":49,"/rva":130506,"/size":49,"/vaddr":6442581450,"@id":"`CDXGISwapChain::HybridInfo::HybridInfo'::`1'::dtor$4"}
+{"/procedure_size":12,"/rva":284906,"/size":12,"/vaddr":6442735850,"@id":"`CMTUseCountedObject<CDXGIIndirectSwapChain>::CreateInstance'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":350338,"/size":12,"/vaddr":6442801282,"@id":"`CMTUseCountedObject<CDXGISwapPool>::CreateInstance'::`1'::dtor$0"}

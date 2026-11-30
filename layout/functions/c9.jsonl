@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":357152,"/size":515,"@id":"??0CD3D12Device@@QEAA@AEBUTConstructorArgs@0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6080,"/size":205,"@id":"?CheckDirectFlipSupport@CDXGISwapChain@@UEAAJIPEAUIDXGIResource@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":362236,"/size":2332,"@id":"?CreateSurfaceInternalExtended@CD3D12Device@@QEAAJPEAUIDXGISwapChainInternal@@PEAUIUseCounted2@@PEAUIDXGISwapBufferInternal@@PEBUDXGI_SURFACE_DESC@@IIIIPEAXPEBIPEAPEAUIDXGIResource@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129312,"/size":16,"@id":"?GetDesc@CSwapBuffer@@UEAAXPEAUDXGI_SWAP_BUFFER_DESC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129456,"/size":16,"@id":"?Release@?$CMTUseCountedObject@VCDXGISwapPool@@@@WCI@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":271712,"/size":64,"@id":"?SetAppCompatStringPointer@@YAX_KPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":136388,"/size":12,"@id":"`CDXGISwapChain::FinalConstruct'::`1'::dtor$7"}
+{"/cfg_edges":[],"/instructions":[],"/rva":301829,"/size":27,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGIIndirectSwapChain>::SetPrivateDataHelper'::`1'::catch$0"}

@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":21024,"/size":16,"@id":"??$UnspecifiedDMF@$00@@YA_NAEBVCDXGIModeDesc@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208216,"/size":36,"@id":"??1?$CComObjectRootExDxgi@VCComMultiThreadModelDxgi@@@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208512,"/size":28,"@id":"??1CLockedDLLGlobals@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":359696,"/size":32,"@id":"?AcquireResource@CD3D12Device@@UEAAXPEAUIDXGIResource@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":240928,"/size":28,"@id":"?CloserDMF@?$CCloserDMF@$0A@@@UEBA_NAEBVCDXGIModeDesc@@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129280,"/size":16,"@id":"?GetCompositionSurface@CSwapBuffer@@UEAAPEAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127552,"/size":16,"@id":"?GetDesc@CSourceBitsDIBSection@@UEAAXPEAUDXGI_SURFACE_DESC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13680,"/size":80,"@id":"?UCAddUse@CPublicUseCountWatcher@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55384,"/size":104,"@id":"?remove@?$list@PEAVCDXGIAdapter@@V?$allocator@PEAVCDXGIAdapter@@@std@@@std@@QEAAXAEBQEAVCDXGIAdapter@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24368,"/size":112,"@id":"CreateDXGIFactory2"}

@@ -1,0 +1,18 @@
+{"/rva":55488,"/size":60,"/vaddr":6442506432,"@id":"??0SOutputDesc@@QEAA@IPEBG_N1@Z"}
+{"/rva":266728,"/size":104,"/vaddr":6442717672,"@id":"??0_com_error@@QEAA@AEBV0@@Z"}
+{"/rva":208120,"/size":40,"/vaddr":6442659064,"@id":"??1?$CDXGIResourceImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter3@@@@QEAA@XZ"}
+{"/rva":438736,"/size":0,"/vaddr":6442889680,"@id":"??_C@_0BB@FGGDOPNA@ASTC_10X10_FLOAT?$AA@"}
+{"/rva":398536,"/size":0,"/vaddr":6442849480,"@id":"??_C@_0P@DIIFGFCG@stream?5timeout?$AA@"}
+{"/rva":128192,"/size":16,"/vaddr":6442579136,"@id":"?GetDevice@CDXGISwapChain@@WDI@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":331848,"/size":1204,"/vaddr":6442782792,"@id":"?ScenarioResizeTarget@CDXGISwapChain@@IEAAJPEBUDXGI_MODE_DESC1@@@Z"}
+{"/rva":14796,"/size":0,"/vaddr":6442465740,"@id":"?_Insert_n@?$vector@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@std@@U?$_Wrap_alloc@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@std@@@std@@@2@@std@@IEAA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@std@@@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@std@@@std@@@std@@@2@_KAEBV?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@2@@Z"}
+{"/procedure_size":898,"/rva":29712,"/size":898,"/vaddr":6442480656,"@id":"CDXGIOutput::TakeOwnershipImpl"}
+{"/rva":540944,"/size":0,"/vaddr":6442991888,"@id":"__imp_CreateDCW"}
+{"/rva":540800,"/size":0,"/vaddr":6442991744,"@id":"__imp_DeleteObject"}
+{"/rva":382688,"/size":0,"/vaddr":6442833632,"@id":"__imp_EtwEventSetInformation"}
+{"/rva":123696,"/size":32,"/vaddr":6442574640,"@id":"__imp_load_PostMessageA"}
+{"/rva":126800,"/size":20,"/vaddr":6442577744,"@id":"__imp_load_QueryCompositionSurfaceStatistics"}
+{"/rva":123358,"/size":12,"/vaddr":6442574302,"@id":"_unlock"}
+{"/procedure_size":12,"/rva":134346,"/size":12,"/vaddr":6442585290,"@id":"`CDXGIFactory::SampleAdaptersWorker'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":279935,"/size":12,"/vaddr":6442730879,"@id":"`std::_Unguarded_partition<SAdapterDesc * __ptr64>'::`1'::dtor$0"}
+{"/procedure_size":247,"/rva":55548,"/size":247,"/vaddr":6442506492,"@id":"std::_Insertion_sort1<SAdapterDesc * __ptr64,SAdapterDesc>"}

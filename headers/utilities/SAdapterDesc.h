@@ -1,0 +1,25 @@
+#pragma once
+#include "../windissect_forwards.h"
+
+// Reconstructed from dxgi.dll by Windissect. 7 member(s).
+class SAdapterDesc {
+public:
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?Class@SAdapterDesc@@QEBA?AW4ADAPTER_CLASS@@XZ
+    int Class() const;
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?FillInDesc@SAdapterDesc@@QEAAXAEBU_DISPLAYCONFIG_GET_DISPLAY_INFO@@AEBU_D3DKMT_ADAPTERINFO@@P6AJPEBU_D3DKMT_QUERYADAPTERINFO@@@Z@Z
+    void FillInDesc(_DISPLAYCONFIG_GET_DISPLAY_INFO const &, _D3DKMT_ADAPTERINFO const &, long ( *)(_D3DKMT_QUERYADAPTERINFO const *));
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?IsSoftware@SAdapterDesc@@QEBA_NXZ
+    bool IsSoftware() const;
+    // Category: Ctor | Source: PDB Internal
+    // Symbol: ??0SAdapterDesc@@QEAA@AEBU0@@Z
+    SAdapterDesc(SAdapterDesc const &);
+    // Category: Ctor | Source: PDB Internal
+    // Symbol: ??0SAdapterDesc@@QEAA@XZ
+    SAdapterDesc();
+    // Category: Dtor | Source: PDB Internal
+    // Symbol: ??1SAdapterDesc@@QEAA@XZ
+    ~SAdapterDesc();
+};

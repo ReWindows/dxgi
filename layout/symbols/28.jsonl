@@ -1,0 +1,18 @@
+{"/rva":210148,"/size":76,"/vaddr":6442661092,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAACG@@@V?$Valid@$0IIHKAAAB@@@VNoOp@@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@@@VDXGIContractHrBase@@@@QEAAJXZ"}
+{"/rva":426376,"/size":0,"/vaddr":6442877320,"@id":"??_7?$CComObject@VCDXGIOutputDuplication@@@ATL@@6B?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGIOutputDuplication@@@@@"}
+{"/rva":397800,"/size":0,"/vaddr":6442848744,"@id":"??_C@_0BB@DHFDFGDM@host?5unreachable?$AA@"}
+{"/rva":392528,"/size":0,"/vaddr":6442843472,"@id":"??_C@_0BG@CDNFDJGI@Non?9zero?5return?5value?$AA@"}
+{"/rva":393312,"/size":0,"/vaddr":6442844256,"@id":"??_C@_1BI@CJGIOPAN@?$AAP?$AAr?$AAo?$AAd?$AAu?$AAc?$AAt?$AAN?$AAa?$AAm?$AAe?$AA?$AA@"}
+{"/rva":118640,"/size":0,"/vaddr":6442569584,"@id":"??_G_Generic_error_category@std@@UEAAPEAXI@Z"}
+{"/rva":292336,"/size":112,"/vaddr":6442743280,"@id":"?FindBasicRender@CDXGIFactory@@AEAAXAEAI@Z"}
+{"/rva":46428,"/size":0,"/vaddr":6442497372,"@id":"?OpenAdapter@CDXGIAdapter@@IEAAXXZ"}
+{"/rva":128592,"/size":16,"/vaddr":6442579536,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChain@@@@WCI@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":377840,"/size":120,"/vaddr":6442828784,"@id":"?ReleaseBuffer@CDXGIIndirectSwapChain@@UEAAJIPEAX@Z"}
+{"/rva":44092,"/size":0,"/vaddr":6442495036,"@id":"?Set@CPrivateData@@IEAAXPEBXII@Z"}
+{"/rva":301104,"/size":32,"/vaddr":6442752048,"@id":"?SetPrivateData@CDXGISwapPool@@UEAAJAEBU_GUID@@IPEBX@Z"}
+{"/rva":304136,"/size":128,"/vaddr":6442755080,"@id":"?_Reserve@?$vector@_KV?$allocator@_K@std@@@std@@IEAAX_K@Z"}
+{"/procedure_size":83,"/rva":25112,"/size":83,"/vaddr":6442476056,"@id":"StereoModuleData::DeInit"}
+{"/rva":380960,"/size":0,"/vaddr":6442831904,"@id":"__imp_GetClassNameA"}
+{"/rva":382112,"/size":0,"/vaddr":6442833056,"@id":"__imp_GetFileVersionInfoSizeExW"}
+{"/procedure_size":19,"/rva":359074,"/size":19,"/vaddr":6442810018,"@id":"`CD3D12Device::~CD3D12Device'::`1'::dtor$7"}
+{"/procedure_size":144,"/rva":22916,"/size":144,"/vaddr":6442473860,"@id":"std::_Hash<std::_Umap_traits<SGuid,CPrivateData,std::_Uhash_compare<SGuid,std::hash<SGuid>,std::equal_to<SGuid> >,std::allocator<std::pair<SGuid const ,CPrivateData> >,0> >::insert<std::pair<_GUID,CPrivateData> >"}

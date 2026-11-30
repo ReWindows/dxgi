@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":267792,"/size":241,"@id":"?DXGIGetDebugInterface1Impl@@YAJIAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207344,"/size":224,"@id":"?GetFrameStatisticsDWMImpl@CDXGIOutput@@QEAAJPEAUDXGI_FRAME_STATISTICS_DWM@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":297488,"/size":72,"@id":"?LogDroppedAPICallIfEnabled@CD3D12Device@@UEAAXW4DXGI_INTERNAL_MARKER_OP@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":376752,"/size":649,"@id":"?Open@CDXGIIndirectSwapChain@@AEAAXPEAXKHPEBG0K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128656,"/size":16,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChain@@@@WEI@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":271776,"/size":160,"@id":"?ShimCompatValue@@YAHPEBDPEA_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":338180,"/size":124,"@id":"?StringCbPrintfA@@YAJPEAD_KPEBDZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132723,"/size":12,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIAdapter3>::SetPrivateDataHelper'::`1'::dtor$6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":131036,"/size":12,"@id":"`CDXGIOutput::CheckOverlaySupport'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":131373,"/size":37,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGISwapChain3>::SetPrivateDataHelper'::`1'::catch$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":136704,"/size":12,"@id":"`CompatString'::`1'::dtor$0"}

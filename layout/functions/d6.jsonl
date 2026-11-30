@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":222528,"/size":716,"@id":"??$GetDisplayModeListImpl@UDXGI_MODE_DESC@@@CDXGIOutput@@QEAAJW4DXGI_FORMAT@@IPEAIPEAUDXGI_MODE_DESC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":235436,"/size":84,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0MAAAAAAN@@@V?$Valid@$0MAAAACLG@@@V?$Valid@$0MABOAAAG@@@V?$Valid@$0MABOAAAF@@@V?$Valid@$0MABOAAAM@@@VNoOp@@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@@@@@YAII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18904,"/size":32,"@id":"??1ProxyFlipInfo@CDXGISwapChain@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39924,"/size":44,"@id":"??2@YAPEAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":321880,"/size":267,"@id":"?GetPresentViaGdiSrc@CDXGISwapChain@@AEAA?AV?$CComPtr@UIDXGISurface1@@@ATL@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":220192,"/size":48,"@id":"?SetPrivateDataInterface@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput4@@@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18772,"/size":28,"@id":"?SwapEffectSequential@@YA_NW4DXGI_SWAP_EFFECT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":124672,"/size":32,"@id":"__imp_load_DefWindowProcA"}

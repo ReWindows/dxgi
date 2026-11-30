@@ -1,0 +1,13 @@
+{"@id":"??$StretchScanline@$0FJ@$09@@YAXPEAEII0II@Z","symbol_ids":["??$StretchScanline@$0FJ@$09@@YAXPEAEII0II@Z"]}
+{"@id":"??1?$CComPtr@UID3D12CommandQueue@@@ATL@@QEAA@XZ","symbol_ids":["??1?$CComPtr@UID3D12CommandQueue@@@ATL@@QEAA@XZ","ATL::CComPtr<ID3D12CommandQueue>::~CComPtr<ID3D12CommandQueue>"]}
+{"@id":"??1CAtlComModule@ATL@@QEAA@XZ","symbol_ids":["??1CAtlComModule@ATL@@QEAA@XZ","ATL::CAtlComModule::~CAtlComModule"]}
+{"@id":"?ReleaseLock@CDXGIFactory@@UEAAXXZ","symbol_ids":["?ReleaseLock@CDXGIFactory@@UEAAXXZ"]}
+{"@id":"?_Reallocate@?$vector@U_D3DKMT_SCATTERBLT@@V?$allocator@U_D3DKMT_SCATTERBLT@@@std@@@std@@IEAAX_K@Z","symbol_ids":["?_Reallocate@?$vector@U_D3DKMT_SCATTERBLT@@V?$allocator@U_D3DKMT_SCATTERBLT@@@std@@@std@@IEAAX_K@Z"]}
+{"@id":"?erase@?$vector@EV?$allocator@E@std@@@std@@QEAA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@E@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@E@std@@@std@@@2@0@Z","symbol_ids":["?erase@?$vector@EV?$allocator@E@std@@@std@@QEAA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@E@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@E@std@@@std@@@2@0@Z"]}
+{"@id":"Template_ppp","symbol_ids":["Template_ppp"]}
+{"@id":"__dllonexit","symbol_ids":["__dllonexit"]}
+{"@id":"__imp_load_SetProcessDpiAwarenessInternal","symbol_ids":["__imp_load_SetProcessDpiAwarenessInternal"]}
+{"@id":"`CD3D12Device::~CD3D12Device'::`1'::dtor$3","symbol_ids":["`CD3D12Device::~CD3D12Device'::`1'::dtor$3"]}
+{"@id":"`CDXGIAdapter::EnumOutputsImpl'::`1'::catch$1","symbol_ids":["`CDXGIAdapter::EnumOutputsImpl'::`1'::catch$1"]}
+{"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIOutput4>::SetPrivateDataHelper'::`1'::catch$0","symbol_ids":["`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIOutput4>::SetPrivateDataHelper'::`1'::catch$0"]}
+{"@id":"`CDXGIOutputDuplication::Initialize'::`1'::catch$0","symbol_ids":["`CDXGIOutputDuplication::Initialize'::`1'::catch$0"]}

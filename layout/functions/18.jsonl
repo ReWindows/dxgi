@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":310004,"/size":396,"@id":"?ConvertToKMT@CDXGISwapChain@@SAXPEBUDXGI_MULTIPLANE_OVERLAY_ATTRIBUTES@@PEAU_D3DKMT_MULTIPLANE_OVERLAY_ATTRIBUTES2@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":320928,"/size":264,"@id":"?GetMaximumFrameLatency@CDXGISwapChain@@UEAAJPEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":77164,"/size":36,"@id":"?IsYUVSwapChain@CDXGISwapChain@@QEBA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":284643,"/size":12,"@id":"`CDXGIFactory::CreateIndirectSwapChainImpl'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133947,"/size":55,"@id":"`CDXGIFactory::CreateSwapChainImpl'::`1'::catch$0"}

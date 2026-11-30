@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":305664,"/size":146,"@id":"??1?$AutoHDC@V?$CComPtr@UIDXGISurface1@@@ATL@@@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":305832,"/size":32,"@id":"??1AutoSecurityDescriptor@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127680,"/size":16,"@id":"?AddRef@?$CComObject@VCDXGIAdapter@@@ATL@@WECA@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":378128,"/size":16,"@id":"?SetGlobalMetaData@CDXGIIndirectSwapChain@@UEAAJIPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":342504,"/size":468,"@id":"Template_ppqqqqqqqqqqqqqqqqq"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132751,"/size":12,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIAdapter3>::SetPrivateDataHelper'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":131012,"/size":12,"@id":"`CDXGIOutput::CheckOverlaySupport'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":300199,"/size":12,"@id":"`QueryHybridDiscreteList'::`1'::dtor$0"}

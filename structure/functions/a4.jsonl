@@ -1,0 +1,9 @@
+{"@id":"??$StretchScanline@$0FH@$0FF@@@YAXPEAEII0II@Z","symbol_ids":["??$StretchScanline@$0FH@$0FF@@@YAXPEAEII0II@Z","??$StretchScanline@$0FL@$0FF@@@YAXPEAEII0II@Z"]}
+{"@id":"??1?$auto_ptr@X@std@@QEAA@XZ","symbol_ids":["??1?$auto_ptr@X@std@@QEAA@XZ","std::auto_ptr<void>::~auto_ptr<void>"]}
+{"@id":"??R?$unary_negate@V?$binder2nd@V?$pointer_to_binary_function@VCDXGIModeDesc@@V1@_NP6A_NAEBV1@0@Z@std@@@std@@@std@@QEBA_NAEBVCDXGIModeDesc@@@Z","symbol_ids":["??R?$unary_negate@V?$binder2nd@V?$pointer_to_binary_function@VCDXGIModeDesc@@V1@_NP6A_NAEBV1@0@Z@std@@@std@@@std@@QEBA_NAEBVCDXGIModeDesc@@@Z"]}
+{"@id":"?QueryInterface@?$CComObject@VCDXGIAdapter@@@ATL@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@?$CComObject@VCDXGIAdapter@@@ATL@@UEAAJAEBU_GUID@@PEAPEAX@Z"]}
+{"@id":"`CDXGISwapChain::CreateHybridFSSurfaces'::`1'::dtor$1","symbol_ids":["`CDXGISwapChain::CreateHybridFSSurfaces'::`1'::dtor$1"]}
+{"@id":"`CModule::SDKLoadLibraryW'::`1'::dtor$0","symbol_ids":["`CModule::SDKLoadLibraryW'::`1'::dtor$0"]}
+{"@id":"`FullscreenWatchdogThreadWorker'::`1'::dtor$3","symbol_ids":["`FullscreenWatchdogThreadWorker'::`1'::dtor$3"]}
+{"@id":"`IsCompatibleWithDevice'::`1'::dtor$1","symbol_ids":["`IsCompatibleWithDevice'::`1'::dtor$1"]}
+{"@id":"`dynamic initializer for 'std::_Error_objects<int>::_System_object''","symbol_ids":["`dynamic initializer for 'std::_Error_objects<int>::_System_object''"]}

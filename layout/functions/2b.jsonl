@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":234432,"/size":120,"@id":"??$_Remove_if@PEAUCDXGIEnumeratedMode@@V?$unary_negate@V?$binder2nd@V?$pointer_to_binary_function@VCDXGIModeDesc@@V1@_NP6A_NAEBV1@0@Z@std@@@std@@@std@@@std@@YAPEAUCDXGIEnumeratedMode@@PEAU1@0V?$unary_negate@V?$binder2nd@V?$pointer_to_binary_function@VCDXGIModeDesc@@V1@_NP6A_NAEBV1@0@Z@std@@@std@@@0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":236784,"/size":176,"@id":"??0CETWEvent_IDXGIOutput_GetDisplaySurfaceData@@QEAA@PEAXPEAUIDXGISurface@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33040,"/size":271,"@id":"?FillModeDescFromDesktopWithKernel@CDXGIOutput@@QEAAXPEAUDXGI_MODE_DESC1@@PEAW4DXGI_MODE_ROTATION@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34160,"/size":162,"@id":"?WaitForVBlank@CDXGIOutput@@UEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":119584,"/size":112,"@id":"?equivalent@error_category@std@@UEBA_NHAEBVerror_condition@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":343420,"/size":140,"@id":"Template_pqpp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":105592,"/size":60,"@id":"_TlgCreateWsz"}

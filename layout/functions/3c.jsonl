@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":218376,"/size":128,"@id":"?AtlComPtrAssign@ATL@@YAPEAUIUnknown@@PEAPEAU2@PEAU2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":106960,"/size":40,"@id":"?Init@CComCriticalSection@ATL@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127600,"/size":16,"@id":"?Rotation@CSourceBits@@UEAA?AW4DXGI_MODE_ROTATION@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":344928,"/size":172,"@id":"Template_ptttq"}
+{"/cfg_edges":[],"/instructions":[],"/rva":254303,"/size":34,"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::catch$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":318187,"/size":12,"@id":"`CDXGISwapChain::FlipHybridPrimary'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":355961,"/size":27,"@id":"`CDXGISwapPool::SyncPresent'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":248405,"/size":12,"@id":"`CopySrcToStagingSurface'::`1'::dtor$1"}

@@ -1,0 +1,8 @@
+{"@id":"??0?$CComObject@VCDXGIOutput@@@ATL@@QEAA@PEAX@Z","symbol_ids":["??0?$CComObject@VCDXGIOutput@@@ATL@@QEAA@PEAX@Z","ATL::CComObject<CDXGIOutput>::CComObject<CDXGIOutput>"]}
+{"@id":"??1?$vector@GV?$allocator@G@std@@@std@@QEAA@XZ","symbol_ids":["??1?$vector@GV?$allocator@G@std@@@std@@QEAA@XZ","??1?$vector@UDISPLAYCONFIG_MODE_INFO@@V?$allocator@UDISPLAYCONFIG_MODE_INFO@@@std@@@std@@QEAA@XZ","??1?$vector@UDISPLAYCONFIG_PATH_INFO@@V?$allocator@UDISPLAYCONFIG_PATH_INFO@@@std@@@std@@QEAA@XZ","??1?$vector@U_D3DKMT_ADAPTERINFO@@V?$allocator@U_D3DKMT_ADAPTERINFO@@@std@@@std@@QEAA@XZ"]}
+{"@id":"?EnsureChildDevice@CD3D12Device@@UEAAJPEAUIDXGIAdapter@@W4DXGI_INTERNAL_CHILD_DEVICE_TYPE@@@Z","symbol_ids":["?EnsureChildDevice@CD3D12Device@@UEAAJPEAUIDXGIAdapter@@W4DXGI_INTERNAL_CHILD_DEVICE_TYPE@@@Z"]}
+{"@id":"?Release@?$CMTUseCountedObject@VCDXGISwapPool@@@@WDA@EAAKXZ","symbol_ids":["?Release@?$CMTUseCountedObject@VCDXGISwapPool@@@@WDA@EAAKXZ"]}
+{"@id":"?TakeLock@CLockedFactoryChild@@UEAAXXZ","symbol_ids":["?TakeLock@CLockedFactoryChild@@UEAAXXZ"]}
+{"@id":"`CDXGIIndirectSwapChain::CDXGIIndirectSwapChain'::`1'::dtor$1","symbol_ids":["`CDXGIIndirectSwapChain::CDXGIIndirectSwapChain'::`1'::dtor$1"]}
+{"@id":"`CDXGISwapChain::CreateHybridFSSurfaces'::`1'::dtor$0","symbol_ids":["`CDXGISwapChain::CreateHybridFSSurfaces'::`1'::dtor$0"]}
+{"@id":"`std::vector<SOutputDesc,std::allocator<SOutputDesc> >::operator='::`1'::catch$0","symbol_ids":["`std::vector<SOutputDesc,std::allocator<SOutputDesc> >::operator='::`1'::catch$0"]}

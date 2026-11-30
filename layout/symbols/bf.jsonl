@@ -1,0 +1,19 @@
+{"/rva":236960,"/size":196,"/vaddr":6442687904,"@id":"??0CETWEvent_IDXGIOutput_GetFrameStatistics@@QEAA@PEAXPEBUDXGI_FRAME_STATISTICS@@@Z"}
+{"/rva":112464,"/size":152,"/vaddr":6442563408,"@id":"??0CPrepWin32Sentinel@CDXGISwapChain@@QEAA@PEAV1@PEAVCDXGIOutput@@PEBUDXGI_MODE_DESC1@@PEAUCDXGIEnumeratedMode@@II_N@Z"}
+{"/rva":98820,"/size":0,"/vaddr":6442549764,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAHAAFH@@@V?$Valid@$0IAAHAAAO@@@V?$Valid@$0IIHKAAAB@@@V?$Valid@$0IIHKAAAF@@@V?$Valid@$0IIHGABHM@@@V?$Valid@$0IIHLAAAC@@@V?$Valid@$0IIHKAACC@@@V?$Valid@$0IIHGAIGK@@@V?$Valid@$0IIHGAIHK@@@V?$Valid@$0IIHKAACF@@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@@@VDXGIContractHrBase@@@@QEAAJXZ"}
+{"/rva":395728,"/size":0,"/vaddr":6442846672,"@id":"??_C@_0BB@KKNHPPIN@host_unreachable?$AA@"}
+{"/rva":429816,"/size":0,"/vaddr":6442880760,"@id":"??_C@_0BB@MOGOBHAF@list?$DMT?$DO?5too?5long?$AA@"}
+{"/rva":437232,"/size":0,"/vaddr":6442888176,"@id":"??_C@_0O@IGGGPHEM@BC6H_TYPELESS?$AA@"}
+{"/rva":309740,"/size":196,"/vaddr":6442760684,"@id":"?CheckTokenForXboxCapability@@YAJPEAXW4_XboxCapability@@PEAH2@Z"}
+{"/rva":127440,"/size":0,"/vaddr":6442578384,"@id":"?GetDevice@?$CDXGIDeviceSubObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter3@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":55236,"/size":52,"/vaddr":6442506180,"@id":"?IsMultiSession0@@YAHXZ"}
+{"/rva":127616,"/size":16,"/vaddr":6442578560,"@id":"?Rotation@CSourceBitsExistingDXGISurface@@UEAA?AW4DXGI_MODE_ROTATION@@XZ"}
+{"/rva":78716,"/size":0,"/vaddr":6442529660,"@id":"?ScenarioResizeBuffers@CDXGISwapChain@@IEAAJIPEBIPEBQEAUIUnknown@@@Z"}
+{"/procedure_size":554,"/rva":47532,"/size":554,"/vaddr":6442498476,"@id":"CDXGIAdapter::EnumOutputsImpl"}
+{"/procedure_size":149,"/rva":107464,"/size":149,"/vaddr":6442558408,"@id":"GameConfigStore::GameConfigStore"}
+{"/rva":425064,"/size":0,"/vaddr":6442876008,"@id":"IDXGISwapChain_GetContainingOutput_Stop"}
+{"/procedure_size":12,"/rva":371890,"/size":12,"/vaddr":6442822834,"@id":"`CDXGIIndirectSwapChain::CDXGIIndirectSwapChain'::`1'::dtor$0"}
+{"/procedure_size":76,"/rva":216254,"/size":76,"/vaddr":6442667198,"@id":"`CDXGIOutputDuplication::ReleaseFrame'::`1'::catch$0"}
+{"/procedure_size":16,"/rva":136584,"/size":16,"/vaddr":6442587528,"@id":"`CLazyModule::CLazyModule'::`1'::dtor$2"}
+{"/procedure_size":12,"/rva":278077,"/size":12,"/vaddr":6442729021,"@id":"`std::_Make_heap<SAdapterDesc * __ptr64,__int64,SAdapterDesc>'::`1'::dtor$0"}
+{"/rva":382064,"/size":0,"/vaddr":6442833008,"@id":"api-ms-win-core-sysinfo-l1-2-1_NULL_THUNK_DATA"}

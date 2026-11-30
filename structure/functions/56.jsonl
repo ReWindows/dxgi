@@ -1,0 +1,11 @@
+{"@id":"??0CLockedDLLWatchdogThread@@QEAA@XZ","symbol_ids":["??0CLockedDLLWatchdogThread@@QEAA@XZ"]}
+{"@id":"?CloserDMF@?$CCloserDMF@$03@@UEBA_NAEBVCDXGIModeDesc@@0@Z","symbol_ids":["?CloserDMF@?$CCloserDMF@$03@@UEBA_NAEBVCDXGIModeDesc@@0@Z"]}
+{"@id":"?CreateSwapChainDWM@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC1@@PEAUDXGI_SWAP_CHAIN_FULLSCREEN_DESC@@PEAUIDXGIOutput@@PEAPEAUIDXGISwapChainDWM@@@Z","symbol_ids":["?CreateSwapChainDWM@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC1@@PEAUDXGI_SWAP_CHAIN_FULLSCREEN_DESC@@PEAUIDXGIOutput@@PEAPEAUIDXGISwapChainDWM@@@Z","CDXGIFactory::CreateSwapChainDWM"]}
+{"@id":"?GetAppCompatString@@YAHPEA_KPEAD_N@Z","symbol_ids":["?GetAppCompatString@@YAHPEA_KPEAD_N@Z","GetAppCompatString"]}
+{"@id":"?IsWindowedInternal@CDXGISwapChain@@QEBA_NXZ","symbol_ids":["?IsWindowedInternal@CDXGISwapChain@@QEBA_NXZ"]}
+{"@id":"?MaximizedWindowedModeFullscreenEnabledForGameDVR@CModule@@QEBA_NPEAVCDXGIAdapter@@@Z","symbol_ids":["?MaximizedWindowedModeFullscreenEnabledForGameDVR@CModule@@QEBA_NPEAVCDXGIAdapter@@@Z","CModule::MaximizedWindowedModeFullscreenEnabledForGameDVR"]}
+{"@id":"?UpdatePrintScreenHandling@CDXGISwapChain@@IEAAXXZ","symbol_ids":["?UpdatePrintScreenHandling@CDXGISwapChain@@IEAAXXZ"]}
+{"@id":"_guard_dispatch_icall_nop","symbol_ids":["_guard_dispatch_icall_nop"]}
+{"@id":"`CDXGIFactory::CreateIndirectSwapChainImpl'::`1'::dtor$1","symbol_ids":["`CDXGIFactory::CreateIndirectSwapChainImpl'::`1'::dtor$1"]}
+{"@id":"`CDXGILightweightDevice::~CDXGILightweightDevice'::`1'::dtor$0","symbol_ids":["`CDXGILightweightDevice::~CDXGILightweightDevice'::`1'::dtor$0"]}
+{"@id":"`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::dtor$0","symbol_ids":["`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::dtor$0"]}

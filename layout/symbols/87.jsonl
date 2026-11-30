@@ -1,0 +1,12 @@
+{"/rva":233232,"/size":0,"/vaddr":6442684176,"@id":"??$WritePixel@$0FI@@@YAXPEAEPEBM@Z"}
+{"/rva":440520,"/size":0,"/vaddr":6442891464,"@id":"??_C@_0CM@EIEFNHPP@Invalid?5state?5data?5for?5stereo?5co@"}
+{"/rva":431776,"/size":0,"/vaddr":6442882720,"@id":"??_C@_0M@IMGMGFCB@OpenAdapter?$AA@"}
+{"/rva":436224,"/size":0,"/vaddr":6442887168,"@id":"??_C@_0N@FHAFDHAO@R16G16_UNORM?$AA@"}
+{"/rva":41136,"/size":0,"/vaddr":6442492080,"@id":"??_E?$CMTUseCountedObject@VCDXGISwapChain@@@@UEAAPEAXI@Z"}
+{"/rva":127936,"/size":16,"/vaddr":6442578880,"@id":"?AddRef@?$CMTUseCountedObject@VCDXGISwapChain@@@@WEA@EAAKXZ"}
+{"/rva":129264,"/size":16,"/vaddr":6442580208,"@id":"?GetBindId@CSwapBuffer@@UEAA_KXZ"}
+{"/rva":127424,"/size":0,"/vaddr":6442578368,"@id":"?GetDDIHandle@?$CDXGIResourceImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter3@@@@UEAAJPEA_K@Z"}
+{"/rva":128368,"/size":16,"/vaddr":6442579312,"@id":"?Present@CDXGISwapChain@@WCI@EAAJII@Z"}
+{"/rva":330052,"/size":60,"/vaddr":6442780996,"@id":"?Release@?$CComPtrBase@UIDXGILightweightDevice@@@ATL@@QEAAXXZ"}
+{"/rva":274440,"/size":124,"/vaddr":6442725384,"@id":"?_Reserve@?$vector@GV?$allocator@G@std@@@std@@IEAAX_K@Z"}
+{"/rva":381880,"/size":0,"/vaddr":6442832824,"@id":"__imp_InitOnceComplete"}

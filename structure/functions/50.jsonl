@@ -1,0 +1,6 @@
+{"@id":"??0CLockedDLLGlobals@@QEAA@XZ","symbol_ids":["??0CLockedDLLGlobals@@QEAA@XZ"]}
+{"@id":"?SetPrivateDataInterface@CDXGIFactory@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z","symbol_ids":["?SetPrivateDataInterface@CDXGIFactory@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"]}
+{"@id":"DXGIGetDebugInterface1","symbol_ids":["DXGIGetDebugInterface1"]}
+{"@id":"`CDXGIFactory::FinalConstruct'::`1'::catch$1","symbol_ids":["`CDXGIFactory::FinalConstruct'::`1'::catch$1"]}
+{"@id":"`CLazyModule::InsertSwapChain'::`1'::catch$0","symbol_ids":["`CLazyModule::InsertSwapChain'::`1'::catch$0"]}
+{"@id":"`dynamic atexit destructor for 'g_Module''","symbol_ids":["`dynamic atexit destructor for 'g_Module''"]}

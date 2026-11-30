@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":108272,"/size":24,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAHAAAO@@@V?$Valid@$0IAAHAAAF@@@VNoOp@@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@@@@@YAII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21088,"/size":96,"@id":"??0CDXGIModeDesc@@QEAA@AEBUDXGI_MODE_DESC1@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39596,"/size":199,"@id":"?CreateDXGIFactoryImpl@@YAJIPEAPEAUIDXGIFactory1@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":365968,"/size":64,"@id":"?GetDeviceRemovedReason@CD3D12Device@@UEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127504,"/size":16,"@id":"?Release@?$CComObject@VCDXGIOutput@@@ATL@@WEA@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":72808,"/size":305,"@id":"?UnbindFromDwm@CDXGISwapChain@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":292448,"/size":1241,"@id":"FullscreenWatchdogThreadWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":358194,"/size":16,"@id":"`CD3D12Resource::CD3D12Resource'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":216242,"/size":12,"@id":"`CDXGIOutputDuplication::ReleaseFrame'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":136442,"/size":12,"@id":"`CDXGISwapChain::BindToDwm'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":333052,"/size":12,"@id":"`CDXGISwapChain::ScenarioResizeTarget'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":293824,"/size":12,"@id":"`FullscreenWatchdogThreadWorker'::`1'::dtor$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":356359,"/size":32,"@id":"`std::vector<_D3DKMT_SCATTERBLT,std::allocator<_D3DKMT_SCATTERBLT> >::_Reallocate'::`1'::catch$0"}

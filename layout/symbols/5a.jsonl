@@ -1,0 +1,19 @@
+{"/rva":226996,"/size":0,"/vaddr":6442677940,"@id":"??$StretchScanline@$0BM@$0BN@@@YAXPEAEII0II@Z"}
+{"/rva":267248,"/size":68,"/vaddr":6442718192,"@id":"?AddCommonRGSReplacements@?$CAtlModuleT@VCModule@@@ATL@@UEAAJPEAUIRegistrarBase@@@Z"}
+{"/rva":127696,"/size":0,"/vaddr":6442578640,"@id":"?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@UEAAKXZ"}
+{"/rva":110800,"/size":0,"/vaddr":6442561744,"@id":"?CreateSwapChain@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC@@PEAUIDXGIOutput@@PEAPEAUIDXGISwapChainDWM@@@Z"}
+{"/rva":324036,"/size":40,"/vaddr":6442774980,"@id":"?IsTemporaryMonoSupportedImpl@CDXGISwapChain@@QEAAHXZ"}
+{"/rva":129360,"/size":0,"/vaddr":6442580304,"@id":"?PIXEndCapture@@YAJH@Z"}
+{"/rva":78976,"/size":0,"/vaddr":6442529920,"@id":"?PrepareResizeBuffers@CDXGISwapChain@@QEAAXIIIW4DXGI_FORMAT@@@Z"}
+{"/rva":412576,"/size":0,"/vaddr":6442863520,"@id":"?s_FormatDetail@CD3D11FormatHelper@@0QBUFORMAT_DETAIL@1@B"}
+{"/procedure_size":461,"/rva":71252,"/size":461,"/vaddr":6442522196,"@id":"CDXGISwapChain::InitDirectFlip"}
+{"/rva":426232,"/size":0,"/vaddr":6442877176,"@id":"IDXGIOutput_FindClosestMatchingMode_Stop"}
+{"/rva":426216,"/size":0,"/vaddr":6442877160,"@id":"IDXGISwapChainPartner_SetSourceRect_Start"}
+{"/rva":344308,"/size":136,"/vaddr":6442795252,"@id":"Template_pqt"}
+{"/rva":382224,"/size":0,"/vaddr":6442833168,"@id":"__imp_GetTokenInformation"}
+{"/rva":124880,"/size":32,"/vaddr":6442575824,"@id":"__imp_load_GetAncestor"}
+{"/procedure_size":12,"/rva":377401,"/size":12,"/vaddr":6442828345,"@id":"`CDXGIIndirectSwapChain::Open'::`1'::dtor$0"}
+{"/procedure_size":49,"/rva":136154,"/size":49,"/vaddr":6442587098,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$7"}
+{"/procedure_size":12,"/rva":337100,"/size":12,"/vaddr":6442788044,"@id":"`CDXGISwapChain::SetupIndirectSwapChain'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":131438,"/size":12,"/vaddr":6442582382,"@id":"`SubsequentConfigCallback'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":278413,"/size":12,"/vaddr":6442729357,"@id":"`std::_Med3<SAdapterDesc * __ptr64>'::`1'::dtor$2"}

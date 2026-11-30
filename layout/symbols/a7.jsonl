@@ -1,0 +1,15 @@
+{"/rva":436816,"/size":0,"/vaddr":6442887760,"@id":"??_C@_09KPMHEJPK@BC1_UNORM?$AA@"}
+{"/rva":386224,"/size":0,"/vaddr":6442837168,"@id":"??_C@_0BA@HDCMPNLF@EnumWARPOutputs?$AA@"}
+{"/rva":386864,"/size":0,"/vaddr":6442837808,"@id":"??_C@_0CE@BFFMGIAO@D3DKMTQueryResourceInfoFromNtHan@"}
+{"/rva":39976,"/size":0,"/vaddr":6442490920,"@id":"?CreateInstance@?$CComObject@VCDXGIFactory@@@ATL@@SAJPEAPEAV12@@Z"}
+{"/rva":250368,"/size":128,"/vaddr":6442701312,"@id":"?FindClosestMatchingMode1@CDXGIOutput@@UEAAJPEBUDXGI_MODE_DESC1@@PEAU2@PEAUIUnknown@@@Z"}
+{"/rva":322656,"/size":336,"/vaddr":6442773600,"@id":"?GetSourceSize@CDXGISwapChain@@UEAAJPEAI0@Z"}
+{"/rva":129360,"/size":0,"/vaddr":6442580304,"@id":"?RotateResourceIdentities@CD3D12Device@@UEAAJPEAUIDXGIResource@@PEBQEAU2@I@Z"}
+{"/rva":371200,"/size":16,"/vaddr":6442822144,"@id":"?UCDestroy@?$CUseCountedObject@VCD3D12Resource@@@@UEAAXXZ"}
+{"/rva":11172,"/size":64,"/vaddr":6442462116,"@id":"?lower_bound@?$_Tree@V?$_Tmap_traits@U_LUID@@_NU?$less@U_LUID@@@std@@V?$allocator@U?$pair@$$CBU_LUID@@_N@std@@@3@$0A@@std@@@std@@QEAA?AV?$_Tree_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBU_LUID@@_N@std@@@std@@@std@@@2@AEBU_LUID@@@Z"}
+{"/procedure_size":265,"/rva":89940,"/size":265,"/vaddr":6442540884,"@id":"CDXGISwapChain::~CDXGISwapChain"}
+{"/procedure_size":199,"/rva":99252,"/size":199,"/vaddr":6442550196,"@id":"CLazyModule::InsertSwapChain"}
+{"/procedure_size":216,"/rva":59916,"/size":216,"/vaddr":6442510860,"@id":"CUMDAdapter::NTStatusToHResult"}
+{"/procedure_size":12,"/rva":348283,"/size":12,"/vaddr":6442799227,"@id":"`CMTUseCountedObject<CDXGISwapPool>::CMTUseCountedObject<CDXGISwapPool>'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":137034,"/size":12,"/vaddr":6442587978,"@id":"`GameConfigStore::GameConfigStore'::`1'::dtor$0"}
+{"/procedure_size":23,"/rva":130316,"/size":23,"/vaddr":6442581260,"@id":"`std::vector<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo> > > >,std::_Wrap_alloc<std::allocator<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo> > > > > > >::_Insert_n'::`1'::catch$1"}

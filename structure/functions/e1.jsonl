@@ -1,0 +1,7 @@
+{"@id":"?CreateSwapChain@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC@@PEAPEAUIDXGISwapChain@@@Z","symbol_ids":["?CreateSwapChain@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC@@PEAPEAUIDXGISwapChain@@@Z"]}
+{"@id":"?GetParent@CDXGISwapChain@@WDI@EAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?GetParent@CDXGISwapChain@@WDI@EAAJAEBU_GUID@@PEAPEAX@Z"]}
+{"@id":"?OpenSharedResource@CD3D12Device@@UEAAJPEAXHAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?OpenSharedResource@CD3D12Device@@UEAAJPEAXHAEBU_GUID@@PEAPEAX@Z"]}
+{"@id":"?UCReleaseUse@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@UEAAKXZ","symbol_ids":["?UCReleaseUse@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@UEAAKXZ"]}
+{"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGISwapChain3>::SetPrivateDataHelper'::`1'::dtor$2","symbol_ids":["`CDXGIUseCountedObjectImpl<ILockOwner,IDXGISwapChain3>::SetPrivateDataHelper'::`1'::dtor$2"]}
+{"@id":"`SwapChainWindowEventHook'::`1'::dtor$0","symbol_ids":["`SwapChainWindowEventHook'::`1'::dtor$0"]}
+{"@id":"`std::_Uninit_move<DISPLAYCONFIG_MODE_INFO * __ptr64,DISPLAYCONFIG_MODE_INFO * __ptr64,std::allocator<DISPLAYCONFIG_MODE_INFO>,DISPLAYCONFIG_MODE_INFO>'::`1'::catch$0","symbol_ids":["`std::_Uninit_move<DISPLAYCONFIG_MODE_INFO * __ptr64,DISPLAYCONFIG_MODE_INFO * __ptr64,std::allocator<DISPLAYCONFIG_MODE_INFO>,DISPLAYCONFIG_MODE_INFO>'::`1'::catch$0"]}

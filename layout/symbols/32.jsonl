@@ -1,0 +1,16 @@
+{"/rva":209000,"/size":80,"/vaddr":6442659944,"@id":"??1?$CComPtr@VCDXGIAdapter@@@ATL@@QEAA@XZ"}
+{"/rva":388360,"/size":0,"/vaddr":6442839304,"@id":"??_C@_0BI@CEGKHHPC@D3DKMTQueryResourceInfo?$AA@"}
+{"/rva":396016,"/size":0,"/vaddr":6442846960,"@id":"??_C@_0N@IMHKKLEM@not_a_socket?$AA@"}
+{"/rva":251088,"/size":96,"/vaddr":6442702032,"@id":"?GetDisplayModeList1@CDXGIOutput@@UEAAJW4DXGI_FORMAT@@IPEAIPEAUDXGI_MODE_DESC1@@@Z"}
+{"/rva":129824,"/size":16,"/vaddr":6442580768,"@id":"?Release@?$CUseCountedObject@VCD3D12Resource@@@@WBA@EAAKXZ"}
+{"/rva":129488,"/size":16,"/vaddr":6442580432,"@id":"?SetPrivateData@CDXGISwapPool@@WCI@EAAJAEBU_GUID@@IPEBX@Z"}
+{"/procedure_size":10,"/rva":19956,"/size":10,"/vaddr":6442470900,"@id":"DXGI_SDK_MSG_SWAPCHAIN"}
+{"/rva":425192,"/size":0,"/vaddr":6442876136,"@id":"IDXGIOutput_GetDisplayModeList_Start"}
+{"/rva":499772,"/size":0,"/vaddr":6442950716,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-version-l1-1-0"}
+{"/rva":381184,"/size":0,"/vaddr":6442832128,"@id":"__imp_ChangeDisplaySettingsExW"}
+{"/rva":124816,"/size":32,"/vaddr":6442575760,"@id":"__imp_load_GetWindowDisplayAffinity"}
+{"/procedure_size":12,"/rva":285989,"/size":12,"/vaddr":6442736933,"@id":"`CDXGIFactory::CreateSoftwareAdapter'::`1'::dtor$1"}
+{"/procedure_size":37,"/rva":352135,"/size":37,"/vaddr":6442803079,"@id":"`CDXGIFactory::CreateSwapPoolInternal'::`1'::catch$1"}
+{"/procedure_size":40,"/rva":355988,"/size":40,"/vaddr":6442806932,"@id":"`CDXGISwapPool::SyncPresent'::`1'::catch$1"}
+{"/procedure_size":12,"/rva":278401,"/size":12,"/vaddr":6442729345,"@id":"`std::_Med3<SAdapterDesc * __ptr64>'::`1'::dtor$1"}
+{"/rva":540824,"/size":0,"/vaddr":6442991768,"@id":"GDI32_NULL_THUNK_DATA_DLA"}

@@ -1,0 +1,14 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":104576,"/size":84,"@id":"??0CDXGITelemetryHelper@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57424,"/size":94,"@id":"?GetAdapterAndSourceInfo@@YAJPEAUDISPLAYCONFIG_DEVICE_INFO_HEADER@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":251376,"/size":276,"@id":"?GetDisplaySurfaceData@CDXGIOutput@@UEAAJPEAUIDXGISurface@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207568,"/size":392,"@id":"?GetFrameStatisticsDWM@CDXGIOutput@@UEAAJPEAUDXGI_FRAME_STATISTICS_DWM@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":297456,"/size":32,"@id":"?LOTryEnter@CDXGIFactory@@UEAAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127456,"/size":16,"@id":"?QueryInterface@?$CComObject@VCDXGIOutput@@@ATL@@WDI@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128992,"/size":16,"@id":"?Release@?$CMTUseCountedObject@VCDXGISwapChain@@@@WFA@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":115244,"/size":1085,"@id":"?ScenarioEnterOrLeaveFullscreen@CDXGISwapChain@@QEAAJPEAVCDXGIOutput@@_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40768,"/size":48,"@id":"?UCReleaseUse@?$CMTUseCountedObject@VCDXGISwapChain@@@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":120160,"/size":16,"@id":"?name@_Generic_error_category@std@@UEBAPEBDXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":125424,"/size":128,"@id":"__tailMerge_GDI32_dll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":134358,"/size":12,"@id":"`CDXGIFactory::SampleAdaptersWorker'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":136304,"/size":12,"@id":"`CDXGISwapChain::FinalConstruct'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":274312,"/size":32,"@id":"`std::vector<unsigned short,std::allocator<unsigned short> >::_Reallocate'::`1'::catch$0"}

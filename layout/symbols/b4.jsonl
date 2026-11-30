@@ -1,0 +1,11 @@
+{"/rva":223664,"/size":0,"/vaddr":6442674608,"@id":"??$Sample@$0BM@@@YAXPEAEPEAM@Z"}
+{"/rva":395200,"/size":0,"/vaddr":6442846144,"@id":"??_C@_0BB@FCMFBGOM@invalid?5argument?$AA@"}
+{"/rva":393496,"/size":0,"/vaddr":6442844440,"@id":"??_C@_0BO@KHIJPDMA@DisableProcessWindowsGhosting?$AA@"}
+{"/rva":432472,"/size":0,"/vaddr":6442883416,"@id":"??_C@_0O@DDGAJDPF@?4?4?4_STRETCHED?$AA@"}
+{"/rva":300256,"/size":0,"/vaddr":6442751200,"@id":"?QueryInterface@?$CDXGIIUnknownNotifier@VCDXGISwapChain@@VCDXGIFactory@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":128624,"/size":16,"/vaddr":6442579568,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChain@@@@WDI@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":17808,"/size":0,"/vaddr":6442468752,"@id":"?Release@?$CDXGIIUnknownNotifier@VCDXGISwapChain@@VCDXGIFactory@@@@UEAAKXZ"}
+{"/procedure_size":165,"/rva":38168,"/size":165,"/vaddr":6442489112,"@id":"CDXGIEnumeratedMode::CDXGIEnumeratedMode"}
+{"/procedure_size":93,"/rva":13452,"/size":93,"/vaddr":6442464396,"@id":"CDXGISwapChain::IsValidSwapChainColorSpace"}
+{"/rva":127024,"/size":16,"/vaddr":6442577968,"@id":"DelayLoadFailureHook"}
+{"/rva":424904,"/size":0,"/vaddr":6442875848,"@id":"EventResizeBuffersStop"}

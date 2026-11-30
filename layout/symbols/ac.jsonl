@@ -1,0 +1,14 @@
+{"/rva":235788,"/size":32,"/vaddr":6442686732,"@id":"??$not1@V?$binder2nd@V?$pointer_to_binary_function@VCDXGIModeDesc@@V1@_NP6A_NAEBV1@0@Z@std@@@std@@@std@@YA?AV?$unary_negate@V?$binder2nd@V?$pointer_to_binary_function@VCDXGIModeDesc@@V1@_NP6A_NAEBV1@0@Z@std@@@std@@@0@AEBV?$binder2nd@V?$pointer_to_binary_function@VCDXGIModeDesc@@V1@_NP6A_NAEBV1@0@Z@std@@@0@@Z"}
+{"/rva":19692,"/size":0,"/vaddr":6442470636,"@id":"??1CFinalReleaseSentinel@?$CMTUseCountedObject@VCDXGISwapChain@@@@QEAA@XZ"}
+{"/rva":429696,"/size":0,"/vaddr":6442880640,"@id":"??_C@_0BD@OLBABOEK@vector?$DMT?$DO?5too?5long?$AA@"}
+{"/rva":433200,"/size":0,"/vaddr":6442884144,"@id":"??_C@_0ED@IODECFCH@Software?2Microsoft?2Windows?5NT?2Cu@"}
+{"/rva":58820,"/size":0,"/vaddr":6442509764,"@id":"?FillInDesc@SAdapterDesc@@QEAAXAEBU_DISPLAYCONFIG_GET_DISPLAY_INFO@@AEBU_D3DKMT_ADAPTERINFO@@P6AJPEBU_D3DKMT_QUERYADAPTERINFO@@@Z@Z"}
+{"/rva":88404,"/size":0,"/vaddr":6442539348,"@id":"?PresentFullscreenFlip@CDXGISwapChain@@AEAAJPEAUIDXGIResource@@0W4DXGI_INTERNAL_PRESENT_FLAGS@@IPEAU_D3DKMT_PRESENT@@@Z"}
+{"/rva":335056,"/size":304,"/vaddr":6442786000,"@id":"?SetMaximumFrameLatency@CDXGISwapChain@@UEAAJI@Z"}
+{"/rva":45860,"/size":0,"/vaddr":6442496804,"@id":"?SetOrdinalAndTakeRef@CDXGIAdapter@@QEAAXIPEAVCDXGIFactory@@PEAUHINSTANCE__@@@Z"}
+{"/procedure_size":27,"/rva":352108,"/size":27,"/vaddr":6442803052,"@id":"`CDXGIFactory::CreateSwapPoolInternal'::`1'::catch$0"}
+{"/procedure_size":16,"/rva":137070,"/size":16,"/vaddr":6442588014,"@id":"`CDXGISwapChain::CPrepWin32Sentinel::~CPrepWin32Sentinel'::`1'::dtor$0"}
+{"/procedure_size":157,"/rva":269236,"/size":157,"/vaddr":6442720180,"@id":"`CLazyModule::ETWRundown'::`1'::catch$0"}
+{"/procedure_size":25,"/rva":4192,"/size":25,"/vaddr":6442455136,"@id":"`dynamic initializer for 'g_Module''"}
+{"/procedure_size":32,"/rva":276216,"/size":32,"/vaddr":6442727160,"@id":"`std::vector<unsigned short,std::allocator<unsigned short> >::resize'::`1'::catch$0"}
+{"/procedure_size":27,"/rva":19852,"/size":27,"/vaddr":6442470796,"@id":"std::vector<unsigned __int64,std::allocator<unsigned __int64> >::_Tidy"}

@@ -1,0 +1,15 @@
+{"/rva":21072,"/size":16,"/vaddr":6442472016,"@id":"??$UnspecifiedDMF@$03@@YA_NAEBVCDXGIModeDesc@@@Z"}
+{"/rva":27968,"/size":0,"/vaddr":6442478912,"@id":"??$_Insertion_sort1@PEAUCDXGIEnumeratedMode@@U?$less@VCDXGIModeDesc@@@std@@U1@@std@@YAXPEAUCDXGIEnumeratedMode@@0U?$less@VCDXGIModeDesc@@@0@0@Z"}
+{"/rva":234900,"/size":71,"/vaddr":6442685844,"@id":"??$_Uninit_def_fill_n@PEAUDISPLAYCONFIG_PATH_INFO@@_KV?$allocator@UDISPLAYCONFIG_PATH_INFO@@@std@@U1@@std@@YAXPEAUDISPLAYCONFIG_PATH_INFO@@_KAEAU?$_Wrap_alloc@V?$allocator@UDISPLAYCONFIG_PATH_INFO@@@std@@@0@0U_Nonscalar_ptr_iterator_tag@0@@Z"}
+{"/rva":208944,"/size":0,"/vaddr":6442659888,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAB@@@VNoOp@@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@@@USAPIETWHelper@?1??GetMatrixTransform@CDXGISwapChain@@UEAAJPEAUDXGI_MATRIX_3X2_F@@@Z@@@QEAAJXZ"}
+{"/rva":389936,"/size":0,"/vaddr":6442840880,"@id":"??_7?$CMTUseCountedObject@VCDXGISwapChain@@@@6BIDXGISwapChainTest@@@"}
+{"/rva":301952,"/size":48,"/vaddr":6442752896,"@id":"?SetPrivateDataInterface@?$CDXGIUseCountedObjectImpl@UILockOwner@@UIDXGIIndirectSwapChain@@@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"}
+{"/rva":355600,"/size":48,"/vaddr":6442806544,"@id":"?SetPrivateDataInterface@CDXGISwapPool@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"}
+{"/rva":424472,"/size":0,"/vaddr":6442875416,"@id":"IDXGIFactory_MakeWindowAssociation_Stop"}
+{"/rva":509952,"/size":0,"/vaddr":6442960896,"@id":"__hmod__ext_ms_win_dwmapidxgi_ext_l1_1_0_dll"}
+{"/rva":382544,"/size":0,"/vaddr":6442833488,"@id":"__imp_?what@exception@@UEBAPEBDXZ"}
+{"/rva":382288,"/size":0,"/vaddr":6442833232,"@id":"__imp__initterm"}
+{"/procedure_size":12,"/rva":371706,"/size":12,"/vaddr":6442822650,"@id":"`ATL::CComObject<CDXGILightweightDevice>::CComObject<CDXGILightweightDevice>'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":288460,"/size":12,"/vaddr":6442739404,"@id":"`CDXGIFactory::CreateSwapChainForHwndImpl'::`1'::dtor$2"}
+{"/procedure_size":64,"/rva":333124,"/size":64,"/vaddr":6442784068,"@id":"`CDXGISwapChain::ScenarioResizeTarget'::`1'::catch$0"}
+{"/procedure_size":12,"/rva":280596,"/size":12,"/vaddr":6442731540,"@id":"`CMTUseCountedObject<CDXGIIndirectSwapChain>::CMTUseCountedObject<CDXGIIndirectSwapChain>'::`1'::dtor$0"}

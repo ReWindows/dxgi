@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":108856,"/size":52,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@VNoOp@@V2@V2@V2@V2@V2@V2@V2@V2@V2@V2@V2@V2@V2@V2@V2@V2@V2@V2@@@@@YAII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":108944,"/size":192,"@id":"?DescToInternalDesc@CDXGISwapChain@@SA?AUDXGI_SWAP_CHAIN_DESC_INTERNAL@@W4ESwapChainType@@PEBUDXGI_SWAP_CHAIN_DESC1@@PEBUDXGI_SWAP_CHAIN_FULLSCREEN_DESC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129954,"/size":27,"@id":"`CDXGIAdapter::RegisterHardwareContentProtectionTeardownStatusEvent'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":136086,"/size":49,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":137153,"/size":38,"@id":"`CDXGISwapChain::CreateFullscreenObjects'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":136328,"/size":12,"@id":"`CDXGISwapChain::FinalConstruct'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":348996,"/size":12,"@id":"`CDXGISwapPool::CDXGISwapPool'::`1'::dtor$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":341041,"/size":32,"@id":"`std::vector<unsigned char,std::allocator<unsigned char> >::_Reallocate'::`1'::catch$0"}

@@ -1,0 +1,8 @@
+{"@id":"?AtlComPtrAssign@ATL@@YAPEAUIUnknown@@PEAPEAU2@PEAU2@@Z","symbol_ids":["?AtlComPtrAssign@ATL@@YAPEAUIUnknown@@PEAPEAU2@PEAU2@@Z"]}
+{"@id":"?Init@CComCriticalSection@ATL@@QEAAJXZ","symbol_ids":["?Init@CComCriticalSection@ATL@@QEAAJXZ"]}
+{"@id":"?Rotation@CSourceBits@@UEAA?AW4DXGI_MODE_ROTATION@@XZ","symbol_ids":["?Rotation@CSourceBits@@UEAA?AW4DXGI_MODE_ROTATION@@XZ"]}
+{"@id":"Template_ptttq","symbol_ids":["Template_ptttq"]}
+{"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::catch$1","symbol_ids":["`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::catch$1"]}
+{"@id":"`CDXGISwapChain::FlipHybridPrimary'::`1'::dtor$3","symbol_ids":["`CDXGISwapChain::FlipHybridPrimary'::`1'::dtor$3"]}
+{"@id":"`CDXGISwapPool::SyncPresent'::`1'::catch$0","symbol_ids":["`CDXGISwapPool::SyncPresent'::`1'::catch$0"]}
+{"@id":"`CopySrcToStagingSurface'::`1'::dtor$1","symbol_ids":["`CopySrcToStagingSurface'::`1'::dtor$1"]}

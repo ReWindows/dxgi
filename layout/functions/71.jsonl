@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":56264,"/size":299,"@id":"??0CDriverBlockList@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":238704,"/size":143,"@id":"??1?$CComObject@VCDXGIOutputDuplication@@@ATL@@UEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207960,"/size":32,"@id":"??1CDXGIOutput@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":239596,"/size":104,"@id":"??1CETWEvent_IDXGIOutput_SetGammaControl@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127968,"/size":16,"@id":"?AddRef@?$CMTUseCountedObject@VCDXGISwapChain@@@@WFA@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":137141,"/size":12,"@id":"`CDXGISwapChain::CreateFullscreenObjects'::`1'::dtor$0"}

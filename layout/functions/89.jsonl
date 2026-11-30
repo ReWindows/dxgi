@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":106388,"/size":57,"@id":"?ExecuteObjectMain@CAtlComModule@ATL@@QEAAX_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128960,"/size":16,"@id":"?Release@?$CMTUseCountedObject@VCDXGISwapChain@@@@WEA@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":300624,"/size":96,"@id":"?Release@?$TComObject@VCD3D12Device@@@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":125744,"/size":32,"@id":"__imp_load_DrvQueryAdapterPopulationUniqueness"}
+{"/cfg_edges":[],"/instructions":[],"/rva":124224,"/size":32,"@id":"__imp_load_IsWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132479,"/size":27,"@id":"`ATL::CComObject<CDXGIAdapter>::CreateInstance'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":220041,"/size":12,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIOutput4>::SetPrivateDataHelper'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":255390,"/size":34,"@id":"`CDXGIOutput::GetDisplaySurfaceDataForDIB'::`1'::catch$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":131874,"/size":12,"@id":"`CDXGIOutput::SetDisplaySurfaceInternal'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":339071,"/size":12,"@id":"`SwapChainWindowEventHook'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133493,"/size":23,"@id":"`std::_Uninit_move<SOutputDesc * __ptr64,SOutputDesc * __ptr64,std::allocator<SOutputDesc>,SOutputDesc>'::`1'::catch$0"}

@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":7400,"/size":27,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAB@@@V?$Valid@$0IAAHAAFH@@@VNoOp@@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@@@VDXGIContractHrBase@@@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118640,"/size":48,"@id":"??_E_Generic_error_category@std@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22688,"/size":44,"@id":"?D3DFMT_To_DXGIFMT@@YA?AW4DXGI_FORMAT@@W4_D3DFORMAT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":297328,"/size":64,"@id":"?IsXBOX@CD3D12Device@@UEAAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":102544,"/size":411,"@id":"?RecordJournal@CModule@@QEAAXIPEBD_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":259008,"/size":160,"@id":"?Release@?$CComObject@VCDXGIOutputDuplication@@@ATL@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":333768,"/size":88,"@id":"?SetBltRedirected@CDXGISwapChain@@IEAAX_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":136340,"/size":12,"@id":"`CDXGISwapChain::FinalConstruct'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":130506,"/size":49,"@id":"`CDXGISwapChain::HybridInfo::HybridInfo'::`1'::dtor$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":284906,"/size":12,"@id":"`CMTUseCountedObject<CDXGIIndirectSwapChain>::CreateInstance'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":350338,"/size":12,"@id":"`CMTUseCountedObject<CDXGISwapPool>::CreateInstance'::`1'::dtor$0"}

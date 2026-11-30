@@ -1,0 +1,8 @@
+{"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAHAAAO@@@V?$Valid@$0IIHKAAAB@@@VNoOp@@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@@@VDXGIContractHrBase@@@@QEAAJXZ","symbol_ids":["??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAHAAAO@@@V?$Valid@$0IIHKAAAB@@@VNoOp@@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@@@VDXGIContractHrBase@@@@QEAAJXZ","DXGIContractHr<DXGIContract<Valid<0>,Valid<2147942414>,Valid<2289696769>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,DXGIContractHrBase>::operator long"]}
+{"@id":"?FormatExists@CD3D11FormatHelper@@SA_NW4DXGI_FORMAT@@W4D3D_FEATURE_LEVEL@@W4eExtendedFormatFeatures@1@@Z","symbol_ids":["?FormatExists@CD3D11FormatHelper@@SA_NW4DXGI_FORMAT@@W4D3D_FEATURE_LEVEL@@W4eExtendedFormatFeatures@1@@Z"]}
+{"@id":"?IsBltRedirected@CDXGISwapChain@@IEBA_NXZ","symbol_ids":["?IsBltRedirected@CDXGISwapChain@@IEBA_NXZ"]}
+{"@id":"?RemoveOutput@CDXGIAdapter@@QEAAXPEAVCDXGIOutput@@@Z","symbol_ids":["?RemoveOutput@CDXGIAdapter@@QEAAXPEAVCDXGIOutput@@@Z","CDXGIAdapter::RemoveOutput"]}
+{"@id":"Template_ppppccPR5ppqqqqqqqqqqptqqtxxPR5PR5pxcq","symbol_ids":["Template_ppppccPR5ppqqqqqqqqqqptqqtxxPR5PR5pxcq"]}
+{"@id":"`CDXGISwapChain::CCreateFullscreenSentinel::~CCreateFullscreenSentinel'::`1'::catch$0","symbol_ids":["`CDXGISwapChain::CCreateFullscreenSentinel::~CCreateFullscreenSentinel'::`1'::catch$0"]}
+{"@id":"`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$2","symbol_ids":["`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$2"]}
+{"@id":"`dynamic atexit destructor for 'g_Telemetry''","symbol_ids":["`dynamic atexit destructor for 'g_Telemetry''"]}

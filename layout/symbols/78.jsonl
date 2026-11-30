@@ -1,0 +1,17 @@
+{"/rva":359328,"/size":100,"/vaddr":6442810272,"@id":"??1CommandListWrapper@@QEAA@XZ"}
+{"/rva":429904,"/size":0,"/vaddr":6442880848,"@id":"??_C@_0BH@KJGIKKIM@OsThunkDDISetGammaRamp?$AA@"}
+{"/rva":388832,"/size":0,"/vaddr":6442839776,"@id":"??_C@_0N@DNFCPEFC@D3DKMTRender?$AA@"}
+{"/rva":240304,"/size":0,"/vaddr":6442691248,"@id":"??_ECSourceBitsDIBSection@@UEAAPEAXI@Z"}
+{"/rva":127856,"/size":0,"/vaddr":6442578800,"@id":"?AddRef@?$CDXGIIUnknownNotifier@VCDXGISwapChain@@VCDXGIFactory@@@@UEAAKXZ"}
+{"/rva":240956,"/size":44,"/vaddr":6442691900,"@id":"?ClosestMatch@CClosestMMHelper@@QEBA?AUCDXGIEnumeratedMode@@XZ"}
+{"/rva":274564,"/size":124,"/vaddr":6442725508,"@id":"?_Reserve@?$vector@PEAVCDXGISwapChain@@V?$allocator@PEAVCDXGISwapChain@@@std@@@std@@IEAAX_K@Z"}
+{"/procedure_size":140,"/rva":46428,"/size":140,"/vaddr":6442497372,"@id":"CDXGIAdapter::OpenAdapter"}
+{"/procedure_size":746,"/rva":114088,"/size":746,"/vaddr":6442565032,"@id":"CDXGISwapChain::CreateDriverCompatiblePrimary"}
+{"/procedure_size":166,"/rva":113056,"/size":166,"/vaddr":6442564000,"@id":"CDXGISwapChain::GetContainingOutput"}
+{"/rva":400448,"/size":0,"/vaddr":6442851392,"@id":"EventCreateFactory"}
+{"/procedure_size":374,"/rva":25644,"/size":374,"/vaddr":6442476588,"@id":"StereoModuleData::Init"}
+{"/rva":499532,"/size":0,"/vaddr":6442950476,"@id":"__IMPORT_DESCRIPTOR_msvcrt"}
+{"/rva":380928,"/size":0,"/vaddr":6442831872,"@id":"__imp_BaseFormatObjectAttributes"}
+{"/rva":381528,"/size":0,"/vaddr":6442832472,"@id":"__imp_GetModuleHandleW"}
+{"/rva":123108,"/size":214,"/vaddr":6442574052,"@id":"__security_init_cookie"}
+{"/rva":381792,"/size":0,"/vaddr":6442832736,"@id":"api-ms-win-core-registry-l1-1-0_NULL_THUNK_DATA"}

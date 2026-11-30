@@ -1,0 +1,4 @@
+{"@id":"?Delete@?$CUseCountedObject@VCD3D12Resource@@@@SAXPEAV1@@Z","symbol_ids":["?Delete@?$CUseCountedObject@VCD3D12Resource@@@@SAXPEAV1@@Z","?UCDestroy@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@UEAAXXZ"]}
+{"@id":"?GetSummaryInfoQueueMessageID@CDXGIFactory@@UEAAXPEAH@Z","symbol_ids":["?GetSummaryInfoQueueMessageID@CDXGIFactory@@UEAAXPEAH@Z"]}
+{"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$8","symbol_ids":["`CDXGIFactory::CDXGIFactory'::`1'::dtor$8"]}
+{"@id":"`CDXGISwapChain::HybridInfo::~HybridInfo'::`1'::dtor$2","symbol_ids":["`CDXGISwapChain::HybridInfo::~HybridInfo'::`1'::dtor$2"]}

@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":361356,"/size":180,"@id":"?ConvertD3D11Usage@CD3DX11ON12_HEAP_PROPERTIES_FROM11@@SA?AUCD3DX12_HEAP_PROPERTIES@@W4D3D11_USAGE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":298260,"/size":1301,"@id":"?OnPrintScreen@CDXGIFactory@@QEAAH_KPEAUHWND__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206412,"/size":501,"@id":"?PresentImpl@CDXGISwapChain@@QEAAJPEBUSPresentArgs@@IIIPEBUtagRECT@@IPEBUDXGI_SCROLL_RECT@@PEAUIDXGIResource@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":83136,"/size":5259,"@id":"?PresentImplCore@CDXGISwapChain@@QEAAJPEBUSPresentArgs@@IIIPEBUtagRECT@@IPEBUDXGI_SCROLL_RECT@@PEAUIDXGIResource@@AEA_N44@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":264324,"/size":168,"@id":"Template_pqqqq"}

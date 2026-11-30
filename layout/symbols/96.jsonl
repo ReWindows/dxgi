@@ -1,0 +1,16 @@
+{"/rva":38352,"/size":0,"/vaddr":6442489296,"@id":"??1?$CUseCountedObjectRootEx@UID3D12LayeredDevice@@@@QEAA@XZ"}
+{"/rva":438664,"/size":0,"/vaddr":6442889608,"@id":"??_C@_0BE@DPIIPLBM@ASTC_10X10_TYPELESS?$AA@"}
+{"/rva":386472,"/size":0,"/vaddr":6442837416,"@id":"??_C@_0CK@FIAHEAHF@D3DKMTSignalSynchronizationObjec@"}
+{"/rva":438288,"/size":0,"/vaddr":6442889232,"@id":"??_C@_0P@BDEHLNFJ@ASTC_8X6_UNORM?$AA@"}
+{"/rva":392440,"/size":0,"/vaddr":6442843384,"@id":"??_C@_1BE@BCGFHNLP@?$AAg?$AAd?$AAi?$AA3?$AA2?$AA?4?$AAd?$AAl?$AAl?$AA?$AA@"}
+{"/rva":359792,"/size":80,"/vaddr":6442810736,"@id":"?AddRef@?$CUseCountedObject@VCD3D12Resource@@@@UEAAKXZ"}
+{"/rva":128144,"/size":16,"/vaddr":6442579088,"@id":"?GetDesc@CDXGISwapChain@@WCI@EAAJPEAUDXGI_SWAP_CHAIN_DESC@@@Z"}
+{"/rva":255440,"/size":400,"/vaddr":6442706384,"@id":"?GetFrameStatistics@CDXGIOutput@@UEAAJPEAUDXGI_FRAME_STATISTICS@@@Z"}
+{"/rva":302608,"/size":88,"/vaddr":6442753552,"@id":"?_Grow_to@?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@IEBA_K_K@Z"}
+{"/rva":518952,"/size":0,"/vaddr":6442969896,"@id":"__@@_PchSym_@00@UgsOlyqOznwGEuivUvmwfhviUexPyrmzirvhUhixUzgoHBUzgohUivgzroUlyquivUznwGEUhgwzucOlyq@atls"}
+{"/rva":381424,"/size":0,"/vaddr":6442832368,"@id":"__imp_HeapReAlloc"}
+{"/rva":382648,"/size":0,"/vaddr":6442833592,"@id":"__imp_RtlInitUnicodeString"}
+{"/procedure_size":12,"/rva":135082,"/size":12,"/vaddr":6442586026,"@id":"`ATL::CComObject<CDXGIAdapter>::CComObject<CDXGIAdapter>'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":129942,"/size":12,"/vaddr":6442580886,"@id":"`CDXGIAdapter::RegisterHardwareContentProtectionTeardownStatusEvent'::`1'::dtor$0"}
+{"/procedure_size":16,"/rva":136540,"/size":16,"/vaddr":6442587484,"@id":"`CLazyModule::CLazyModule'::`1'::dtor$1"}
+{"/procedure_size":40,"/rva":131489,"/size":40,"/vaddr":6442582433,"@id":"`std::_Hash<std::_Umap_traits<SGuid,CPrivateData,std::_Uhash_compare<SGuid,std::hash<SGuid>,std::equal_to<SGuid> >,std::allocator<std::pair<SGuid const ,CPrivateData> >,0> >::_Insert<std::pair<SGuid const ,CPrivateData> & __ptr64,std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<SGuid const ,CPrivateData> > > > >'::`1'::catch$0"}

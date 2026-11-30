@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":41136,"/size":43,"@id":"??_E?$CMTUseCountedObject@VCDXGISwapChain@@@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127936,"/size":16,"@id":"?AddRef@?$CMTUseCountedObject@VCDXGISwapChain@@@@WEA@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129264,"/size":16,"@id":"?GetBindId@CSwapBuffer@@UEAA_KXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128368,"/size":16,"@id":"?Present@CDXGISwapChain@@WCI@EAAJII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":274440,"/size":124,"@id":"?_Reserve@?$vector@GV?$allocator@G@std@@@std@@IEAAX_K@Z"}

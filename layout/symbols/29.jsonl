@@ -1,0 +1,9 @@
+{"/rva":41824,"/size":0,"/vaddr":6442492768,"@id":"??1?$list@PEAVCDXGIOutput@@V?$allocator@PEAVCDXGIOutput@@@std@@@std@@QEAA@XZ"}
+{"/rva":281928,"/size":44,"/vaddr":6442732872,"@id":"??1CFinalReleaseSentinel@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@QEAA@XZ"}
+{"/rva":306748,"/size":506,"/vaddr":6442757692,"@id":"?AddAppCompatHighDPIAwareRegKey@@YAXXZ"}
+{"/rva":115048,"/size":0,"/vaddr":6442565992,"@id":"?ChooseAndAddRefTargetOutput@CDXGISwapChain@@IEAAXPEAVCDXGIOutput@@PEAPEAV2@@Z"}
+{"/rva":72544,"/size":0,"/vaddr":6442523488,"@id":"?DestroyBackBuffers@CDXGISwapChain@@IEAAXXZ"}
+{"/rva":369600,"/size":224,"/vaddr":6442820544,"@id":"?Release@?$CUseCountedObject@VCD3D12Resource@@@@UEAAKXZ"}
+{"/rva":330112,"/size":100,"/vaddr":6442781056,"@id":"?ReleaseLastIndirectBuffer@CDXGISwapChain@@AEAAJIPEAX@Z"}
+{"/rva":381112,"/size":0,"/vaddr":6442832056,"@id":"__imp_EnumDisplayMonitors"}
+{"/procedure_size":12,"/rva":261381,"/size":12,"/vaddr":6442712325,"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGILightweightDevice>::SetPrivateDataHelper'::`1'::dtor$6"}

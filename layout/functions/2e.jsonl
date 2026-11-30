@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":309936,"/size":68,"@id":"?Combine@AutoHRGN@@QEAAHPEAUHRGN__@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128080,"/size":16,"@id":"?GetBuffer@CDXGISwapChain@@WCI@EAAJIAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128240,"/size":16,"@id":"?GetLastPresentCount@CDXGISwapChain@@WCI@EAAJPEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":261728,"/size":80,"@id":"?Unmap@CSourceBitsExistingDXGISurface@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":347584,"/size":64,"@id":"?UnregisterStereoStatusWinRTDisplayPropertiesCB@CDXGIFactory@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":292142,"/size":37,"@id":"`CDXGIFactory::EnumWarpAdapter'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":301777,"/size":16,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGIIndirectSwapChain>::SetPrivateDataHelper'::`1'::dtor$7"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127218,"/size":12,"@id":"memcmp"}

@@ -1,0 +1,6 @@
+{"@id":"??1_com_error@@UEAA@XZ","symbol_ids":["??1_com_error@@UEAA@XZ","_com_error::~_com_error"]}
+{"@id":"?BackBufferSizedRect@CDXGISwapChain@@QEBA?AUtagRECT@@XZ","symbol_ids":["?BackBufferSizedRect@CDXGISwapChain@@QEBA?AUtagRECT@@XZ"]}
+{"@id":"?CheckPowerState@CDXGIOutput@@QEAAJXZ","symbol_ids":["?CheckPowerState@CDXGIOutput@@QEAAJXZ"]}
+{"@id":"__imp_load_GetWindowRect","symbol_ids":["__imp_load_GetWindowRect"]}
+{"@id":"`CDXGISwapChain::SetDecodeBuffer'::`1'::dtor$0","symbol_ids":["`CDXGISwapChain::SetDecodeBuffer'::`1'::dtor$0"]}
+{"@id":"`CDXGISwapChain::UnbindFromDwm'::`1'::dtor$1","symbol_ids":["`CDXGISwapChain::UnbindFromDwm'::`1'::dtor$1"]}

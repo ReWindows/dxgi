@@ -1,0 +1,13 @@
+{"/rva":98948,"/size":0,"/vaddr":6442549892,"@id":"??0CLazyModule@@QEAA@XZ"}
+{"/rva":392024,"/size":0,"/vaddr":6442842968,"@id":"??_C@_0BK@DCIDCCLM@D3DKMTDestroyDCFromMemory?$AA@"}
+{"/rva":430464,"/size":0,"/vaddr":6442881408,"@id":"??_C@_0CE@NFJNIMIL@GetRealPtrPtrDXGIGetDebugInterfa@"}
+{"/rva":118640,"/size":48,"/vaddr":6442569584,"@id":"??_Gerror_category@std@@UEAAPEAXI@Z"}
+{"/rva":257856,"/size":0,"/vaddr":6442708800,"@id":"?GetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGIFactory4@@@@UEAAJAEBU_GUID@@PEAIPEAX@Z"}
+{"/rva":346720,"/size":355,"/vaddr":6442797664,"@id":"?RegisterVideoMemoryBudgetChangeNotificationEvent@CDXGIAdapter@@UEAAJPEAXPEAK@Z"}
+{"/rva":21760,"/size":0,"/vaddr":6442472704,"@id":"?SubsequentConfigCallback@@YAJU_WNF_STATE_NAME@@KPEAU_WNF_TYPE_ID@@PEAXPEBXK@Z"}
+{"/rva":220908,"/size":228,"/vaddr":6442671852,"@id":"?push_back@?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@QEAAX$$QEAUSOutputDesc@@@Z"}
+{"/rva":425672,"/size":0,"/vaddr":6442876616,"@id":"IDXGIOutput_GetFrameStatistics_Stop"}
+{"/rva":541040,"/size":0,"/vaddr":6442991984,"@id":"__imp_UnhookWindowsHookEx"}
+{"/rva":124512,"/size":32,"/vaddr":6442575456,"@id":"__imp_load_GetWindow"}
+{"/rva":441364,"/size":0,"/vaddr":6442892308,"@id":"__real@41f80000"}
+{"/procedure_size":12,"/rva":132599,"/size":12,"/vaddr":6442583543,"@id":"`CMTUseCountedObject<CDXGISwapChain>::~CMTUseCountedObject<CDXGISwapChain>'::`1'::dtor$0"}

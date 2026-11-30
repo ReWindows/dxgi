@@ -1,0 +1,18 @@
+{"/rva":108236,"/size":0,"/vaddr":6442559180,"@id":"??1NotificationRegistry@@QEAA@XZ"}
+{"/rva":390256,"/size":0,"/vaddr":6442841200,"@id":"??_7_com_error@@6B@"}
+{"/rva":437440,"/size":0,"/vaddr":6442888384,"@id":"??_C@_04BCPCDLBO@A8P8?$AA@"}
+{"/rva":116336,"/size":0,"/vaddr":6442567280,"@id":"?GetContainingOutputImpl@CDXGISwapChain@@QEAAJPEAPEAUIDXGIOutput@@@Z"}
+{"/rva":328252,"/size":644,"/vaddr":6442779196,"@id":"?ReCreateSwapchainBufferForProtection@CDXGISwapChain@@IEAAJPEAUIDXGIResource@@@Z"}
+{"/rva":88720,"/size":0,"/vaddr":6442539664,"@id":"?ValidatePresent@CDXGISwapChain@@QEAAJW4EPresentEntryPoint@@IIIPEBUtagRECT@@IPEBUDXGI_SCROLL_RECT@@AEBUDXGI_INTERNAL_CONTENT_PROTECTION@@PEAUIDXGIResource@@AEA_N@Z"}
+{"/rva":302512,"/size":96,"/vaddr":6442753456,"@id":"?_Delegate@CComObjectRootBase@ATL@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z"}
+{"/procedure_size":10,"/rva":109664,"/size":10,"/vaddr":6442560608,"@id":"CETWEvent_IDXGIOutput_ReleaseOwnership::~CETWEvent_IDXGIOutput_ReleaseOwnership"}
+{"/rva":431368,"/size":0,"/vaddr":6442882312,"@id":"_GUID_17426d54_b74a_425d_ac5e_220c7b9e4079"}
+{"/rva":431432,"/size":0,"/vaddr":6442882376,"@id":"_GUID_8f0f30db_446a_4282_9fa2_28f75c1f39ad"}
+{"/procedure_size":12,"/rva":369362,"/size":12,"/vaddr":6442820306,"@id":"`CD3D12Device::PresentExtended'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":134111,"/size":12,"/vaddr":6442585055,"@id":"`CDXGIFactory::CreateSwapChainValidate'::`1'::dtor$3"}
+{"/procedure_size":12,"/rva":295587,"/size":12,"/vaddr":6442746531,"@id":"`CDXGIFactory::GetOutput'::`1'::dtor$0"}
+{"/procedure_size":37,"/rva":222482,"/size":37,"/vaddr":6442673426,"@id":"`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC1>'::`1'::catch$1"}
+{"/procedure_size":12,"/rva":137374,"/size":12,"/vaddr":6442588318,"@id":"`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::dtor$7"}
+{"/procedure_size":12,"/rva":137539,"/size":12,"/vaddr":6442588483,"@id":"`CDXGISwapChain::SetFullscreenState'::`1'::dtor$2"}
+{"/procedure_size":49,"/rva":135946,"/size":49,"/vaddr":6442586890,"@id":"`CDXGISwapChain::~CDXGISwapChain'::`1'::dtor$6"}
+{"/procedure_size":168,"/rva":37932,"/size":168,"/vaddr":6442488876,"@id":"std::vector<CDXGIEnumeratedMode,std::allocator<CDXGIEnumeratedMode> >::_Reserve"}

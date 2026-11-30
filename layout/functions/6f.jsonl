@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":128128,"/size":16,"@id":"?GetCreationFlags@CDXGIFactory@@UEAAIXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41744,"/size":80,"@id":"?QIAdapterDwm@CDXGIAdapter@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":260128,"/size":472,"@id":"?SetGammaControl@CDXGIOutput@@UEAAJPEBUDXGI_GAMMA_CONTROL@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":335024,"/size":32,"@id":"?SetLatencyHint@CDXGISwapChain@@UEAAJW4DXGI_LATENCY_HINT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118744,"/size":40,"@id":"?_Xbad_alloc@std@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":221304,"/size":144,"@id":"Template_pqqp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":328103,"/size":12,"@id":"`CDXGISwapChain::PresentViaGDI'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":361721,"/size":12,"@id":"`CDelegatingUseCountedObject<CD3D12Resource>::CreateInstance'::`1'::dtor$0"}

@@ -1,0 +1,21 @@
+{"/rva":224804,"/size":156,"/vaddr":6442675748,"@id":"??$StretchScanline@$09$0FJ@@@YAXPEAEII0II@Z"}
+{"/rva":226644,"/size":0,"/vaddr":6442677588,"@id":"??$StretchScanline@$0BM@$0FF@@@YAXPEAEII0II@Z"}
+{"/rva":21008,"/size":16,"/vaddr":6442471952,"@id":"??$UnspecifiedDMF@$0A@@@YA_NAEBVCDXGIModeDesc@@@Z"}
+{"/rva":359224,"/size":28,"/vaddr":6442810168,"@id":"??1CFinalReleaseSentinel@?$CUseCountedObject@VCD3D12Resource@@@@QEAA@XZ"}
+{"/rva":127528,"/size":24,"/vaddr":6442578472,"@id":"??1CSourceBits@@UEAA@XZ"}
+{"/rva":393544,"/size":0,"/vaddr":6442844488,"@id":"??_7out_of_range@std@@6B@"}
+{"/rva":127712,"/size":16,"/vaddr":6442578656,"@id":"?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WEI@EAAKXZ"}
+{"/rva":73856,"/size":0,"/vaddr":6442524800,"@id":"?GetBuffer@CDXGISwapChain@@UEAAJIAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":379296,"/size":134,"/vaddr":6442830240,"@id":"?GetUnderlyingHwnd@@YAPEAUHWND__@@PEAUIUnknown@@@Z"}
+{"/rva":112720,"/size":120,"/vaddr":6442563664,"@id":"?GetVBlankEvent@CDXGIOutput@@UEAAJPEAPEAX@Z"}
+{"/procedure_size":645,"/rva":75936,"/size":645,"/vaddr":6442526880,"@id":"CDXGISwapChain::GetFrameStatisticsDWM"}
+{"/rva":425448,"/size":0,"/vaddr":6442876392,"@id":"CreateDXGIFactory1_Start"}
+{"/rva":400528,"/size":0,"/vaddr":6442851472,"@id":"EventGetFrameStatistics"}
+{"/rva":123940,"/size":92,"/vaddr":6442574884,"@id":"IsPostMessageAPresent"}
+{"/rva":499812,"/size":0,"/vaddr":6442950756,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-debug-l1-1-1"}
+{"/rva":540792,"/size":0,"/vaddr":6442991736,"@id":"__imp_StretchBlt"}
+{"/rva":382104,"/size":0,"/vaddr":6442833048,"@id":"__imp_VerQueryValueW"}
+{"/procedure_size":40,"/rva":369386,"/size":40,"/vaddr":6442820330,"@id":"`CD3D12Device::PresentExtended'::`1'::catch$0"}
+{"/procedure_size":12,"/rva":223244,"/size":12,"/vaddr":6442674188,"@id":"`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC>'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":348972,"/size":12,"/vaddr":6442799916,"@id":"`CDXGISwapPool::CDXGISwapPool'::`1'::dtor$2"}
+{"/procedure_size":32,"/rva":303954,"/size":32,"/vaddr":6442754898,"@id":"`std::vector<CDXGISwapChain * __ptr64,std::allocator<CDXGISwapChain * __ptr64> >::_Reallocate'::`1'::catch$0"}

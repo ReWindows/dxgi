@@ -1,0 +1,6 @@
+{"@id":"?FinalRelease@CDXGIBaseAdapter@@QEAAXXZ","symbol_ids":["?FinalRelease@CDXGIBaseAdapter@@QEAAXXZ","CDXGIBaseAdapter::FinalRelease"]}
+{"@id":"?SetPrivateDataHelper@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter3@@@@IEAAJAEBU_GUID@@IPEBXI@Z","symbol_ids":["?SetPrivateDataHelper@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter3@@@@IEAAJAEBU_GUID@@IPEBXI@Z","CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIAdapter3>::SetPrivateDataHelper"]}
+{"@id":"?_Winerror_map@std@@YAPEBDH@Z","symbol_ids":["?_Winerror_map@std@@YAPEBDH@Z"]}
+{"@id":"_TlgKeywordOn","symbol_ids":["_TlgKeywordOn"]}
+{"@id":"`CDXGISwapChain::PresentImplCore'::`1'::dtor$3","symbol_ids":["`CDXGISwapChain::PresentImplCore'::`1'::dtor$3"]}
+{"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGISwapChain3>::SetPrivateDataHelper'::`1'::dtor$3","symbol_ids":["`CDXGIUseCountedObjectImpl<ILockOwner,IDXGISwapChain3>::SetPrivateDataHelper'::`1'::dtor$3"]}

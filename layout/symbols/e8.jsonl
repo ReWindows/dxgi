@@ -1,0 +1,18 @@
+{"/rva":221552,"/size":16,"/vaddr":6442672496,"@id":"??$CopyDMF@$01@@YAXAEAVCDXGIModeDesc@@AEBV0@@Z"}
+{"/rva":432704,"/size":0,"/vaddr":6442883648,"@id":"??_C@_04HCDDPBNL@TRUE?$AA@"}
+{"/rva":436336,"/size":0,"/vaddr":6442887280,"@id":"??_C@_08DOAILHPA@R32_UINT?$AA@"}
+{"/rva":395792,"/size":0,"/vaddr":6442846736,"@id":"??_C@_0BB@FFIHMIPJ@invalid_argument?$AA@"}
+{"/rva":432664,"/size":0,"/vaddr":6442883608,"@id":"??_C@_0BC@FHNEDIBK@?4?4?4_PREMULTIPLIED?$AA@"}
+{"/rva":436016,"/size":0,"/vaddr":6442886960,"@id":"??_C@_0BC@PCMDHHOE@R10G10B10A2_UNORM?$AA@"}
+{"/rva":387792,"/size":0,"/vaddr":6442838736,"@id":"??_C@_0BM@CEEDHKI@D3DKMTFreeGpuVirtualAddress?$AA@"}
+{"/rva":94704,"/size":0,"/vaddr":6442545648,"@id":"?BindToDwm@CDXGISwapChain@@IEAAJXZ"}
+{"/rva":53664,"/size":0,"/vaddr":6442504608,"@id":"?LoadUMD@CDXGIBaseAdapter@@UEAAJW4_KMTUMDVERSION@@PEAPEAUHINSTANCE__@@@Z"}
+{"/rva":216464,"/size":296,"/vaddr":6442667408,"@id":"?UnMapDesktopSurface@CDXGIOutputDuplication@@UEAAJXZ"}
+{"/rva":518916,"/size":0,"/vaddr":6442969860,"@id":"?g_bSuccessfullyLoadedDLL@@3_NA"}
+{"/rva":342972,"/size":448,"/vaddr":6442793916,"@id":"Template_pqccPR3ppqqqqtxPR3PR3pxc"}
+{"/procedure_size":32,"/rva":138656,"/size":32,"/vaddr":6442589600,"@id":"_IsNonwritableInCurrentImage$filt$0"}
+{"/rva":541048,"/size":0,"/vaddr":6442991992,"@id":"__imp_DefWindowProcA"}
+{"/rva":381200,"/size":0,"/vaddr":6442832144,"@id":"__imp_UnregisterClassA"}
+{"/procedure_size":12,"/rva":351348,"/size":12,"/vaddr":6442802292,"@id":"`CDXGISwapPool::CreateSwapBuffer'::`1'::dtor$4"}
+{"/procedure_size":12,"/rva":136958,"/size":12,"/vaddr":6442587902,"@id":"`MaximizedWindowedFullscreenGame'::`1'::dtor$1"}
+{"/procedure_size":61,"/rva":41824,"/size":61,"/vaddr":6442492768,"@id":"std::list<CDXGIAdapter * __ptr64,std::allocator<CDXGIAdapter * __ptr64> >::~list<CDXGIAdapter * __ptr64,std::allocator<CDXGIAdapter * __ptr64> >"}

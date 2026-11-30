@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":129760,"/size":16,"@id":"?QueryInterface@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128912,"/size":16,"@id":"?Release@?$CMTUseCountedObject@VCDXGISwapChain@@@@WCI@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":336340,"/size":760,"@id":"?SetupIndirectSwapChain@CDXGISwapChain@@AEAAJHPEAVCDXGIOutput@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":299561,"/size":12,"@id":"`CDXGIFactory::OnPrintScreen'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":313209,"/size":12,"@id":"`CDXGISwapChain::CreateHybridFSSurfaces'::`1'::dtor$6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":314452,"/size":12,"@id":"`CDXGISwapChain::CreateProxyFlipHelper'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":315738,"/size":12,"@id":"`CDXGISwapChain::EnsureChildDeviceInternal'::`1'::dtor$0"}

@@ -1,0 +1,12 @@
+{"/rva":223936,"/size":96,"/vaddr":6442674880,"@id":"??$Sample@$0FL@@@YAXPEAEPEAM@Z"}
+{"/rva":233424,"/size":244,"/vaddr":6442684368,"@id":"??$WritePixel@$0FJ@@@YAXPEAEPEBM@Z"}
+{"/rva":371724,"/size":166,"/vaddr":6442822668,"@id":"??0CDXGIIndirectSwapChain@@QEAA@AEBUTConstructorArgs@0@PEAUILockOwner@@@Z"}
+{"/rva":208160,"/size":0,"/vaddr":6442659104,"@id":"??1?$CComPtr@UIDXGILightweightDevice@@@ATL@@QEAA@XZ"}
+{"/rva":437360,"/size":0,"/vaddr":6442888304,"@id":"??_C@_04LAKIGNM@P010?$AA@"}
+{"/rva":400776,"/size":0,"/vaddr":6442851720,"@id":"??_C@_0BJ@ICLKOEPE@OsThunkDDIGetDeviceState?$AA@"}
+{"/rva":387984,"/size":0,"/vaddr":6442838928,"@id":"??_C@_0BJ@OLGCIBFB@D3DKMTReclaimAllocations?$AA@"}
+{"/rva":128016,"/size":16,"/vaddr":6442578960,"@id":"?CheckMultiPlaneOverlayColorSpaceSupport@CD3D12Device@@UEAAXIW4DXGI_FORMAT@@W4DXGI_COLOR_SPACE_TYPE@@PEAH@Z"}
+{"/rva":129760,"/size":16,"/vaddr":6442580704,"@id":"?QueryInterface@?$CUseCountedObject@VCD3D12Resource@@@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":98856,"/size":0,"/vaddr":6442549800,"@id":"?UpgradeBufferCount@@YAIW4DXGI_SWAP_EFFECT@@0AEBUDXGI_SWAP_CHAIN_DESC_INTERNAL@@@Z"}
+{"/procedure_size":162,"/rva":5904,"/size":162,"/vaddr":6442456848,"@id":"CDXGISwapChain::SetRotation"}
+{"/rva":424712,"/size":0,"/vaddr":6442875656,"@id":"IDXGISwapChainPartner_SetColorSpace_Start"}

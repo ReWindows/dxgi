@@ -1,0 +1,11 @@
+{"/rva":281720,"/size":104,"/vaddr":6442732664,"@id":"??1CETWEvent_IDXGIFactory_CreateSwapChain@@QEAA@XZ"}
+{"/rva":437664,"/size":0,"/vaddr":6442888608,"@id":"??_C@_0BH@MKCKCMMO@R10G10B10A2_UNORM_SRGB?$AA@"}
+{"/rva":127696,"/size":16,"/vaddr":6442578640,"@id":"?AddRef@?$TComObject@VCD3D12Device@@@@UEAAKXZ"}
+{"/rva":291272,"/size":312,"/vaddr":6442742216,"@id":"?ETWWrite@CDXGIFactory@@QEAAXXZ"}
+{"/rva":4400,"/size":80,"/vaddr":6442455344,"@id":"?IsWindowedStereoEnabled@CDXGIFactory@@UEAAHXZ"}
+{"/rva":128672,"/size":16,"/vaddr":6442579616,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChain@@@@WFA@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":127424,"/size":0,"/vaddr":6442578368,"@id":"?SetHardwareProtection@CD3D12Device@@UEAAJPEAUIDXGIResource@@H@Z"}
+{"/rva":400896,"/size":0,"/vaddr":6442851840,"@id":"_GUID_189819f1_1db6_4b57_be54_1821339b85f7"}
+{"/rva":382344,"/size":0,"/vaddr":6442833288,"@id":"__imp___CxxFrameHandler3"}
+{"/procedure_size":12,"/rva":220053,"/size":12,"/vaddr":6442670997,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIOutput4>::SetPrivateDataHelper'::`1'::dtor$6"}
+{"/procedure_size":23,"/rva":130795,"/size":23,"/vaddr":6442581739,"@id":"`std::_Uninit_fill_n<SOutputDesc * __ptr64,unsigned __int64,SOutputDesc,std::allocator<SOutputDesc>,SOutputDesc>'::`1'::catch$0"}

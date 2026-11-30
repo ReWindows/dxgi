@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":235220,"/size":40,"@id":"??$bind2nd@V?$pointer_to_binary_function@VCDXGIModeDesc@@V1@_NP6A_NAEBV1@0@Z@std@@UCDXGIEnumeratedMode@@@std@@YA?AV?$binder2nd@V?$pointer_to_binary_function@VCDXGIModeDesc@@V1@_NP6A_NAEBV1@0@Z@std@@@0@AEBV?$pointer_to_binary_function@VCDXGIModeDesc@@V1@_NP6A_NAEBV1@0@Z@0@AEBUCDXGIEnumeratedMode@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":71720,"/size":634,"@id":"?FinalRelease@CDXGISwapChain@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":371200,"/size":16,"@id":"?UCDestroy@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":263072,"/size":68,"@id":"?linearToGamma@@YAMM@Z"}

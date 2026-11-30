@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":221664,"/size":16,"@id":"??$EqualDMF@$01@@YA_NAEBVCDXGIModeDesc@@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127792,"/size":16,"@id":"?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WHA@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":345712,"/size":140,"@id":"?HardwareContentProtectionTeardownCallback@@YAJU_WNF_STATE_NAME@@KPEAU_WNF_TYPE_ID@@PEAXPEBXK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":366508,"/size":436,"@id":"?InitCommandList@CD3D12Device@@AEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44960,"/size":167,"@id":"?OpenKernelHandle@CDXGIAdapter@@UEAAJPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":134912,"/size":19,"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":288484,"/size":12,"@id":"`CDXGIFactory::CreateSwapChainForHwndImpl'::`1'::dtor$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133887,"/size":12,"@id":"`CDXGIFactory::CreateSwapChainImpl'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":134276,"/size":27,"@id":"`CDXGIFactory::SampleAdapters'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":261409,"/size":12,"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIFactory4>::SetPrivateDataHelper'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":137386,"/size":64,"@id":"`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":279947,"/size":12,"@id":"`std::_Unguarded_partition<SAdapterDesc * __ptr64>'::`1'::dtor$1"}

@@ -1,0 +1,8 @@
+{"/rva":349140,"/size":68,"/vaddr":6442800084,"@id":"??1?$CMTUseCountedObject@VCDXGISwapPool@@@@UEAA@XZ"}
+{"/rva":430432,"/size":0,"/vaddr":6442881376,"@id":"??_C@_0CA@GKEEKOLD@DXGIGetDebugInterface1Generated?$AA@"}
+{"/rva":432648,"/size":0,"/vaddr":6442883592,"@id":"??_C@_0L@NCHPIEFJ@?4?4?4_IGNORE?$AA@"}
+{"/rva":430224,"/size":0,"/vaddr":6442881168,"@id":"??_C@_0N@FDJGKJEO@D3DBehaviors?$AA@"}
+{"/rva":69008,"/size":0,"/vaddr":6442519952,"@id":"?RemoveAdapter@CDXGIFactory@@QEAAXPEAVCDXGIAdapter@@@Z"}
+{"/procedure_size":344,"/rva":61876,"/size":344,"/vaddr":6442512820,"@id":"CDXGIFactory::~CDXGIFactory"}
+{"/procedure_size":12,"/rva":136946,"/size":12,"/vaddr":6442587890,"@id":"`MaximizedWindowedFullscreenGame'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":339083,"/size":12,"/vaddr":6442790027,"@id":"`SwapChainWindowEventHook'::`1'::dtor$2"}

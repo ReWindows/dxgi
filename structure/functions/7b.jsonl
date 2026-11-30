@@ -1,0 +1,6 @@
+{"@id":"??1?$vector@EV?$allocator@E@std@@@std@@QEAA@XZ","symbol_ids":["??1?$vector@EV?$allocator@E@std@@@std@@QEAA@XZ","??1?$vector@_KV?$allocator@_K@std@@@std@@QEAA@XZ"]}
+{"@id":"?InsertSwapChain@CLazyModule@@QEAAJPEAVCDXGISwapChain@@@Z","symbol_ids":["?InsertSwapChain@CLazyModule@@QEAAJPEAVCDXGISwapChain@@@Z","CLazyModule::InsertSwapChain"]}
+{"@id":"?IsCurrent@CDXGIFactory@@UEAAHXZ","symbol_ids":["?IsCurrent@CDXGIFactory@@UEAAHXZ"]}
+{"@id":"?ReleaseFrame@CDXGIOutputDuplication@@UEAAJXZ","symbol_ids":["?ReleaseFrame@CDXGIOutputDuplication@@UEAAJXZ"]}
+{"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$3","symbol_ids":["`CDXGIFactory::CDXGIFactory'::`1'::dtor$3"]}
+{"@id":"`CDXGIOutput::StereoModesPresent'::`1'::dtor$0","symbol_ids":["`CDXGIOutput::StereoModesPresent'::`1'::dtor$0"]}

@@ -1,0 +1,11 @@
+{"/rva":305644,"/size":20,"/vaddr":6442756588,"@id":"??1?$AutoHDC@PEAUHWND__@@@@QEAA@XZ"}
+{"/rva":118220,"/size":0,"/vaddr":6442569164,"@id":"??1CCreateFullscreenSentinel@CDXGISwapChain@@QEAA@XZ"}
+{"/rva":267024,"/size":64,"/vaddr":6442717968,"@id":"??_Gbad_alloc@std@@UEAAPEAXI@Z"}
+{"/rva":333424,"/size":268,"/vaddr":6442784368,"@id":"?SetBackgroundColor@CDXGISwapChain@@UEAAJPEBU_D3DCOLORVALUE@@@Z"}
+{"/rva":275016,"/size":184,"/vaddr":6442725960,"@id":"?equal_range@?$_Hash@V?$_Umap_traits@PEAUHWND__@@UDCompositionInfo@CLazyModule@@V?$_Uhash_compare@PEAUHWND__@@U?$hash@PEAUHWND__@@@std@@U?$equal_to@PEAUHWND__@@@3@@std@@V?$allocator@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@@5@$0A@@std@@@std@@QEAA?AU?$pair@V?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@@std@@@std@@@std@@V12@@2@AEBQEAUHWND__@@@Z"}
+{"/procedure_size":716,"/rva":73120,"/size":716,"/vaddr":6442524064,"@id":"CDXGISwapChain::Present"}
+{"/rva":341480,"/size":96,"/vaddr":6442792424,"@id":"Template_p"}
+{"/rva":221448,"/size":104,"/vaddr":6442672392,"@id":"Template_q"}
+{"/rva":124544,"/size":32,"/vaddr":6442575488,"@id":"__imp_load_IsWindowVisible"}
+{"/procedure_size":49,"/rva":364658,"/size":49,"/vaddr":6442815602,"@id":"`CD3D12Device::CreateSurfaceInternalExtended'::`1'::catch$1"}
+{"/procedure_size":49,"/rva":135897,"/size":49,"/vaddr":6442586841,"@id":"`CDXGISwapChain::~CDXGISwapChain'::`1'::dtor$5"}

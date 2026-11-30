@@ -1,0 +1,5 @@
+{"@id":"??1CDXGIBaseAdapter@@QEAA@XZ","symbol_ids":["??1CDXGIBaseAdapter@@QEAA@XZ"]}
+{"@id":"??_E?$CComObject@VCDXGILightweightDevice@@@ATL@@UEAAPEAXI@Z","symbol_ids":["??_E?$CComObject@VCDXGILightweightDevice@@@ATL@@UEAAPEAXI@Z","??_G?$CComObject@VCDXGILightweightDevice@@@ATL@@UEAAPEAXI@Z"]}
+{"@id":"?AcquireBuffer@CDXGISwapChain@@UEAAJPEAUIDXGIResource@@I@Z","symbol_ids":["?AcquireBuffer@CDXGISwapChain@@UEAAJPEAUIDXGIResource@@I@Z","CDXGISwapChain::AcquireBuffer"]}
+{"@id":"?UnregisterHardwareContentProtectionTeardownStatus@CDXGIAdapter@@UEAAXK@Z","symbol_ids":["?UnregisterHardwareContentProtectionTeardownStatus@CDXGIAdapter@@UEAAXK@Z"]}
+{"@id":"`CDXGIOutput::GetDisplaySurfaceDataForDIB'::`1'::dtor$2","symbol_ids":["`CDXGIOutput::GetDisplaySurfaceDataForDIB'::`1'::dtor$2"]}

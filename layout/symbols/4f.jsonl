@@ -1,0 +1,16 @@
+{"/rva":208160,"/size":0,"/vaddr":6442659104,"@id":"??1?$CComPtr@UIDXGIDevice@@@ATL@@QEAA@XZ"}
+{"/rva":436552,"/size":0,"/vaddr":6442887496,"@id":"??_C@_09CGBLLNDM@R16_FLOAT?$AA@"}
+{"/rva":386704,"/size":0,"/vaddr":6442837648,"@id":"??_C@_0CF@CBPHPBJO@D3DKMTOpenSyncObjectNtHandleFrom@"}
+{"/rva":289600,"/size":64,"/vaddr":6442740544,"@id":"?DriverSupportsOverlays@CD3D12Device@@UEAAHXZ"}
+{"/rva":291920,"/size":210,"/vaddr":6442742864,"@id":"?EnumWarpAdapter@CDXGIFactory@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":250992,"/size":96,"/vaddr":6442701936,"@id":"?GetDesc@CSourceBitsExistingDXGISurface@@UEAAXPEAUDXGI_SURFACE_DESC@@@Z"}
+{"/rva":29600,"/size":112,"/vaddr":6442480544,"@id":"?GetHMonitor@CDXGIOutput@@QEAAPEAUHMONITOR__@@XZ"}
+{"/procedure_size":88,"/rva":112616,"/size":88,"/vaddr":6442563560,"@id":"CDXGIOutput::FindClosestMatchingModeDwm"}
+{"/procedure_size":1382,"/rva":90280,"/size":1382,"/vaddr":6442541224,"@id":"CDXGISwapChain::CDXGISwapChain"}
+{"/rva":440976,"/size":0,"/vaddr":6442891920,"@id":"_GUID_b4ef5cd1_53f9_4181_8d8a_eca4dfdc59df"}
+{"/rva":540784,"/size":0,"/vaddr":6442991728,"@id":"__imp_D3DKMTAdjustFullscreenGamma"}
+{"/rva":381304,"/size":0,"/vaddr":6442832248,"@id":"__imp_ResolveDelayLoadedAPI"}
+{"/rva":123920,"/size":20,"/vaddr":6442574864,"@id":"__imp_load_DispatchMessageA"}
+{"/procedure_size":12,"/rva":134204,"/size":12,"/vaddr":6442585148,"@id":"`CDXGIFactory::GetDeviceAdapter'::`1'::dtor$1"}
+{"/procedure_size":23,"/rva":130345,"/size":23,"/vaddr":6442581289,"@id":"`std::_Uninit_move<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<SGuid const ,CPrivateData> > > > * __ptr64,std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<SGuid const ,CPrivateData> > > > * __ptr64,std::_Wrap_alloc<std::allocator<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<SGuid const ,CPrivateData> > > > > >,std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<SGuid const ,CPrivateData> > > > >'::`1'::catch$0"}
+{"/procedure_size":57,"/rva":303694,"/size":57,"/vaddr":6442754638,"@id":"`std::vector<SAdapterDesc,std::allocator<SAdapterDesc> >::_Insert_n'::`1'::catch$1"}

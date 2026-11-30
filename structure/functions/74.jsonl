@@ -1,0 +1,11 @@
+{"@id":"??$StretchScanline@$0BI@$09@@YAXPEAEII0II@Z","symbol_ids":["??$StretchScanline@$0BI@$09@@YAXPEAEII0II@Z"]}
+{"@id":"?CommandListSubmitted@CD3D12Device@@AEAAXXZ","symbol_ids":["?CommandListSubmitted@CD3D12Device@@AEAAXXZ"]}
+{"@id":"?FillModeDescFromDesktop@CDXGIOutput@@QEAAXAEAVCDXGIModeDesc@@K@Z","symbol_ids":["?FillModeDescFromDesktop@CDXGIOutput@@QEAAXAEAVCDXGIModeDesc@@K@Z","CDXGIOutput::FillModeDescFromDesktop"]}
+{"@id":"?GetMultiplaneOverlayCaps@CDXGISwapChain@@UEAAJPEAUDXGI_MULTIPLANE_OVERLAY_CAPS@@@Z","symbol_ids":["?GetMultiplaneOverlayCaps@CDXGISwapChain@@UEAAJPEAUDXGI_MULTIPLANE_OVERLAY_CAPS@@@Z","CDXGISwapChain::GetMultiplaneOverlayCaps"]}
+{"@id":"?QueryBlockListDatabase@CDriverBlockList@@AEBA_NPEBGQEAGPEAKPEAX@Z","symbol_ids":["?QueryBlockListDatabase@CDriverBlockList@@AEBA_NPEBGQEAGPEAKPEAX@Z"]}
+{"@id":"?TryCreateWatchdogThread@CDXGIFactory@@QEAAXXZ","symbol_ids":["?TryCreateWatchdogThread@CDXGIFactory@@QEAAXXZ"]}
+{"@id":"?_Xlen@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEBAXXZ","symbol_ids":["?_Xlen@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEBAXXZ"]}
+{"@id":"?assign@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAAEAV12@AEBV12@_K1@Z","symbol_ids":["?assign@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAAEAV12@AEBV12@_K1@Z"]}
+{"@id":"McGenEventRegister","symbol_ids":["McGenEventRegister"]}
+{"@id":"__DllMainCRTStartup$filt$2","symbol_ids":["__DllMainCRTStartup$filt$2"]}
+{"@id":"`CDXGILightweightDevice::CreateForAdapter'::`1'::dtor$0","symbol_ids":["`CDXGILightweightDevice::CreateForAdapter'::`1'::dtor$0"]}

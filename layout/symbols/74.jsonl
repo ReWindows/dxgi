@@ -1,0 +1,15 @@
+{"/rva":225116,"/size":148,"/vaddr":6442676060,"@id":"??$StretchScanline@$0BI@$09@@YAXPEAEII0II@Z"}
+{"/rva":361076,"/size":262,"/vaddr":6442812020,"@id":"?CommandListSubmitted@CD3D12Device@@AEAAXXZ"}
+{"/rva":32788,"/size":0,"/vaddr":6442483732,"@id":"?FillModeDescFromDesktop@CDXGIOutput@@QEAAXAEAVCDXGIModeDesc@@K@Z"}
+{"/rva":76592,"/size":0,"/vaddr":6442527536,"@id":"?GetMultiplaneOverlayCaps@CDXGISwapChain@@UEAAJPEAUDXGI_MULTIPLANE_OVERLAY_CAPS@@@Z"}
+{"/rva":510064,"/size":0,"/vaddr":6442961008,"@id":"?Journal@@3PAUSJournalEntry@@A"}
+{"/rva":11916,"/size":300,"/vaddr":6442462860,"@id":"?QueryBlockListDatabase@CDriverBlockList@@AEBA_NPEBGQEAGPEAKPEAX@Z"}
+{"/rva":302044,"/size":295,"/vaddr":6442752988,"@id":"?TryCreateWatchdogThread@CDXGIFactory@@QEAAXXZ"}
+{"/rva":274772,"/size":24,"/vaddr":6442725716,"@id":"?_Xlen@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEBAXXZ"}
+{"/rva":118896,"/size":276,"/vaddr":6442569840,"@id":"?assign@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAAEAV12@AEBV12@_K1@Z"}
+{"/rva":425528,"/size":0,"/vaddr":6442876472,"@id":"IID_IDXGIAdapter"}
+{"/rva":103868,"/size":56,"/vaddr":6442554812,"@id":"McGenEventRegister"}
+{"/rva":495776,"/size":0,"/vaddr":6442946720,"@id":"_CT??_R0?AVlogic_error@std@@@8??0logic_error@std@@QEAA@AEBV01@@Z24"}
+{"/procedure_size":84,"/rva":137884,"/size":84,"/vaddr":6442588828,"@id":"__DllMainCRTStartup$filt$2"}
+{"/rva":541000,"/size":0,"/vaddr":6442991944,"@id":"__imp_PostMessageA"}
+{"/procedure_size":12,"/rva":374391,"/size":12,"/vaddr":6442825335,"@id":"`CDXGILightweightDevice::CreateForAdapter'::`1'::dtor$0"}

@@ -1,0 +1,8 @@
+{"@id":"??$StretchScanline@$09$0BM@@@YAXPEAEII0II@Z","symbol_ids":["??$StretchScanline@$09$0BM@@@YAXPEAEII0II@Z","??$StretchScanline@$09$0BN@@@YAXPEAEII0II@Z"]}
+{"@id":"??$_Make_heap@PEAUCDXGIEnumeratedMode@@_JU1@U?$less@VCDXGIModeDesc@@@std@@@std@@YAXPEAUCDXGIEnumeratedMode@@0U?$less@VCDXGIModeDesc@@@0@PEA_J0@Z","symbol_ids":["??$_Make_heap@PEAUCDXGIEnumeratedMode@@_JU1@U?$less@VCDXGIModeDesc@@@std@@@std@@YAXPEAUCDXGIEnumeratedMode@@0U?$less@VCDXGIModeDesc@@@0@PEA_J0@Z"]}
+{"@id":"??$_Uninit_move@PEAUSAdapterDesc@@PEAU1@V?$allocator@USAdapterDesc@@@std@@U1@@std@@YAPEAUSAdapterDesc@@PEAU1@00AEAU?$_Wrap_alloc@V?$allocator@USAdapterDesc@@@std@@@0@0U_Nonscalar_ptr_iterator_tag@0@@Z","symbol_ids":["??$_Uninit_move@PEAUSAdapterDesc@@PEAU1@V?$allocator@USAdapterDesc@@@std@@U1@@std@@YAPEAUSAdapterDesc@@PEAU1@00AEAU?$_Wrap_alloc@V?$allocator@USAdapterDesc@@@std@@@0@0U_Nonscalar_ptr_iterator_tag@0@@Z","std::_Uninit_move<SAdapterDesc * __ptr64,SAdapterDesc * __ptr64,std::allocator<SAdapterDesc>,SAdapterDesc>"]}
+{"@id":"?CreateFocusProxyWindow@CDXGISwapChain@@QEAAXAEBUtagRECT@@@Z","symbol_ids":["?CreateFocusProxyWindow@CDXGISwapChain@@QEAAXAEBUtagRECT@@@Z"]}
+{"@id":"?assign@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAAEAV12@PEBD_K@Z","symbol_ids":["?assign@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAAEAV12@PEBD_K@Z"]}
+{"@id":"__tailMerge_api_ms_win_security_sddl_l1_1_0_dll","symbol_ids":["__tailMerge_api_ms_win_security_sddl_l1_1_0_dll"]}
+{"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$8","symbol_ids":["`CD3D12Device::CD3D12Device'::`1'::dtor$8"]}
+{"@id":"`CDXGISwapChain::ReleaseUseBuffer'::`1'::dtor$1","symbol_ids":["`CDXGISwapChain::ReleaseUseBuffer'::`1'::dtor$1"]}

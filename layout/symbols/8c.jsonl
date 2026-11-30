@@ -1,0 +1,13 @@
+{"/rva":122024,"/size":12,"/vaddr":6442572968,"@id":"??0exception@@QEAA@AEBV0@@Z"}
+{"/rva":358480,"/size":56,"/vaddr":6442809424,"@id":"??1?$CUseCountedObject@VCD3D12Resource@@@@UEAA@XZ"}
+{"/rva":208944,"/size":56,"/vaddr":6442659888,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAB@@@VNoOp@@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@@@USAPIETWHelper@?1??SetTargetRect@CDXGISwapChain@@UEAAJPEBUtagRECT@@@Z@@@QEAAJXZ"}
+{"/rva":282064,"/size":64,"/vaddr":6442733008,"@id":"??_G?$TComObject@VCD3D12Device@@@@UEAAPEAXI@Z"}
+{"/rva":356048,"/size":48,"/vaddr":6442806992,"@id":"?UCQueryInterface@CDXGISwapPool@@UEAAJKAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":14796,"/size":0,"/vaddr":6442465740,"@id":"?_Insert_n@?$vector@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@@std@@@std@@@std@@U?$_Wrap_alloc@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@@std@@@std@@@std@@@std@@@2@@std@@IEAA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@@std@@@std@@@std@@@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@@std@@@std@@@std@@@std@@@std@@@2@_KAEBV?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@@std@@@std@@@2@@Z"}
+{"/procedure_size":208,"/rva":77452,"/size":208,"/vaddr":6442528396,"@id":"CDXGISwapChain::CreateSurfaceInternalExtended"}
+{"/procedure_size":229,"/rva":117232,"/size":229,"/vaddr":6442568176,"@id":"CDXGISwapChain::GetFullscreenState"}
+{"/rva":426312,"/size":0,"/vaddr":6442877256,"@id":"EventFindClosestMatchingModeStop"}
+{"/rva":424936,"/size":0,"/vaddr":6442875880,"@id":"EventResizeTargetStart"}
+{"/rva":381616,"/size":0,"/vaddr":6442832560,"@id":"__imp_TerminateProcess"}
+{"/rva":381968,"/size":0,"/vaddr":6442832912,"@id":"__imp_WaitForSingleObject"}
+{"/procedure_size":35,"/rva":130281,"/size":35,"/vaddr":6442581225,"@id":"`std::vector<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo> > > >,std::_Wrap_alloc<std::allocator<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo> > > > > > >::_Insert_n'::`1'::catch$0"}

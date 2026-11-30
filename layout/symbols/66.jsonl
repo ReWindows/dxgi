@@ -1,0 +1,13 @@
+{"/rva":223712,"/size":80,"/vaddr":6442674656,"@id":"??$Sample@$0FI@@@YAXPEAEPEAM@Z"}
+{"/rva":347900,"/size":66,"/vaddr":6442798844,"@id":"??$_Uninit_move@PEAU_D3DKMT_SCATTERBLT@@PEAU1@V?$allocator@U_D3DKMT_SCATTERBLT@@@std@@U1@@std@@YAPEAU_D3DKMT_SCATTERBLT@@PEAU1@00AEAU?$_Wrap_alloc@V?$allocator@U_D3DKMT_SCATTERBLT@@@std@@@0@0U_Nonscalar_ptr_iterator_tag@0@@Z"}
+{"/rva":349208,"/size":28,"/vaddr":6442800152,"@id":"??1?$auto_ptr@UCSwapBuffer@@@std@@QEAA@XZ"}
+{"/rva":398104,"/size":0,"/vaddr":6442849048,"@id":"??_C@_0BD@EAMBFIDF@no?5protocol?5option?$AA@"}
+{"/rva":441192,"/size":0,"/vaddr":6442892136,"@id":"??_C@_0CP@EHMAOBBM@CDXGILightweightDevice?3?3GetDevic@"}
+{"/rva":437056,"/size":0,"/vaddr":6442888000,"@id":"??_C@_0P@IAFDMGDL@B5G5R5A1_UNORM?$AA@"}
+{"/rva":44572,"/size":0,"/vaddr":6442495516,"@id":"?NumOutputs@CDXGIAdapter@@QEAAII@Z"}
+{"/rva":57032,"/size":0,"/vaddr":6442507976,"@id":"?push_back@?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@QEAAXAEBUSAdapterDesc@@@Z"}
+{"/procedure_size":204,"/rva":18032,"/size":204,"/vaddr":6442468976,"@id":"CDXGIOutput::ForgetThisPrimary"}
+{"/rva":382200,"/size":0,"/vaddr":6442833144,"@id":"__imp_InitializeSecurityDescriptor"}
+{"/rva":540816,"/size":0,"/vaddr":6442991760,"@id":"__imp_SetStretchBltMode"}
+{"/procedure_size":12,"/rva":352096,"/size":12,"/vaddr":6442803040,"@id":"`CDXGIFactory::CreateSwapPoolInternal'::`1'::dtor$2"}
+{"/procedure_size":12,"/rva":307443,"/size":12,"/vaddr":6442758387,"@id":"`CDXGISwapChain::AddUseBuffer'::`1'::dtor$0"}

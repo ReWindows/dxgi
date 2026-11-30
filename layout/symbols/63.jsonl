@@ -1,0 +1,20 @@
+{"/rva":359120,"/size":104,"/vaddr":6442810064,"@id":"??1CD3D12Resource@@QEAA@XZ"}
+{"/rva":396104,"/size":0,"/vaddr":6442847048,"@id":"??_C@_09NCHNLHPG@timed_out?$AA@"}
+{"/rva":436912,"/size":0,"/vaddr":6442887856,"@id":"??_C@_09ONOCEOIH@BC3_UNORM?$AA@"}
+{"/rva":436288,"/size":0,"/vaddr":6442887232,"@id":"??_C@_0N@BFMBPJGN@R32_TYPELESS?$AA@"}
+{"/rva":127664,"/size":16,"/vaddr":6442578608,"@id":"?AddRef@?$CComObject@VCDXGIOutput@@@ATL@@WDI@EAAKXZ"}
+{"/rva":127872,"/size":16,"/vaddr":6442578816,"@id":"?AddRef@?$CMTUseCountedObject@VCDXGISwapChain@@@@W7EAAKXZ"}
+{"/rva":56700,"/size":0,"/vaddr":6442507644,"@id":"?ConvertComputePreemptionEnum@@YA?AW4DXGI_COMPUTE_PREEMPTION_GRANULARITY@@W4_D3DKMDT_COMPUTE_PREEMPTION_GRANULARITY@@@Z"}
+{"/rva":78092,"/size":0,"/vaddr":6442529036,"@id":"?GetDirectFlipAddRefedOutput@CDXGISwapChain@@IEAAPEAVCDXGIOutput@@H@Z"}
+{"/rva":347488,"/size":96,"/vaddr":6442798432,"@id":"?UnregisterStereoStatus@CDXGIFactory@@UEAAXK@Z"}
+{"/rva":103764,"/size":104,"/vaddr":6442554708,"@id":"?_Buynode0@?$_List_alloc@$0A@U?$_List_base_types@PEAVCDXGIFactory@@V?$allocator@PEAVCDXGIFactory@@@std@@@std@@@std@@QEAAPEAU?$_List_node@PEAVCDXGIFactory@@PEAX@2@PEAU32@0@Z"}
+{"/rva":510048,"/size":0,"/vaddr":6442960992,"@id":"?g_AttemptReadString@@3HA"}
+{"/rva":304456,"/size":154,"/vaddr":6442755400,"@id":"?resize@?$vector@_KV?$allocator@_K@std@@@std@@QEAAX_K@Z"}
+{"/procedure_size":94,"/rva":106172,"/size":94,"/vaddr":6442557116,"@id":"ATL::CAtlWinModule::CAtlWinModule"}
+{"/rva":424664,"/size":0,"/vaddr":6442875608,"@id":"EventReportSwapChain"}
+{"/rva":127296,"/size":0,"/vaddr":6442578240,"@id":"__chkstk"}
+{"/rva":382016,"/size":0,"/vaddr":6442832960,"@id":"__imp_OpenSemaphoreW"}
+{"/rva":441332,"/size":0,"/vaddr":6442892276,"@id":"__real@3f800000"}
+{"/procedure_size":40,"/rva":318199,"/size":40,"/vaddr":6442769143,"@id":"`CDXGISwapChain::FlipHybridPrimary'::`1'::catch$0"}
+{"/procedure_size":41,"/rva":322147,"/size":41,"/vaddr":6442773091,"@id":"`CDXGISwapChain::GetPresentViaGdiSrc'::`1'::dtor$0"}
+{"/procedure_size":32,"/rva":263652,"/size":32,"/vaddr":6442714596,"@id":"`std::vector<DISPLAYCONFIG_MODE_INFO,std::allocator<DISPLAYCONFIG_MODE_INFO> >::resize'::`1'::catch$0"}

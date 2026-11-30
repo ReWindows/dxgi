@@ -1,0 +1,13 @@
+{"@id":"??$EqualDMF@$00@@YA_NAEBVCDXGIModeDesc@@0@Z","symbol_ids":["??$EqualDMF@$00@@YA_NAEBVCDXGIModeDesc@@0@Z"]}
+{"@id":"??$StretchScanline@$0BM@$0FH@@@YAXPEAEII0II@Z","symbol_ids":["??$StretchScanline@$0BM@$0FH@@@YAXPEAEII0II@Z","??$StretchScanline@$0BM@$0FI@@@YAXPEAEII0II@Z","??$StretchScanline@$0BM@$0FL@@@YAXPEAEII0II@Z","??$StretchScanline@$0BN@$0FH@@@YAXPEAEII0II@Z","??$StretchScanline@$0BN@$0FI@@@YAXPEAEII0II@Z","??$StretchScanline@$0BN@$0FL@@@YAXPEAEII0II@Z"]}
+{"@id":"??1AutoHRGN@@QEAA@XZ","symbol_ids":["??1AutoHRGN@@QEAA@XZ"]}
+{"@id":"?AcquireMutex@CDXGIMutexInSeparateThread@@QEAAJXZ","symbol_ids":["?AcquireMutex@CDXGIMutexInSeparateThread@@QEAAJXZ"]}
+{"@id":"?AddRef@?$CMTUseCountedObject@VCDXGISwapChain@@@@WEI@EAAKXZ","symbol_ids":["?AddRef@?$CMTUseCountedObject@VCDXGISwapChain@@@@WEI@EAAKXZ"]}
+{"@id":"?CheckPresentDurationSupport@CD3D12Device@@UEAAJIIPEAI0@Z","symbol_ids":["?CheckPresentDurationSupport@CD3D12Device@@UEAAJIIPEAI0@Z"]}
+{"@id":"?GetGammaControlCapabilities@CDXGIOutput@@UEAAJPEAUDXGI_GAMMA_CONTROL_CAPABILITIES@@@Z","symbol_ids":["?GetGammaControlCapabilities@CDXGIOutput@@UEAAJPEAUDXGI_GAMMA_CONTROL_CAPABILITIES@@@Z"]}
+{"@id":"?GetLastPresentCount@CDXGISwapChain@@UEAAJPEAI@Z","symbol_ids":["?GetLastPresentCount@CDXGISwapChain@@UEAAJPEAI@Z","CDXGISwapChain::GetLastPresentCount"]}
+{"@id":"?IsValidWindowMessage@NotificationRecord@NotificationRegistry@@QEBA_NXZ","symbol_ids":["?IsValidWindowMessage@NotificationRecord@NotificationRegistry@@QEBA_NXZ"]}
+{"@id":"?QIXAML@CDXGISwapChain@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z","symbol_ids":["?QIXAML@CDXGISwapChain@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z"]}
+{"@id":"?_Tidy@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAX_N_K@Z","symbol_ids":["?_Tidy@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAX_N_K@Z","std::basic_string<char,std::char_traits<char>,std::allocator<char> >::_Tidy"]}
+{"@id":"`CDXGIAdapter::RegisterVideoMemoryBudgetChangeNotificationEvent'::`1'::catch$0","symbol_ids":["`CDXGIAdapter::RegisterVideoMemoryBudgetChangeNotificationEvent'::`1'::catch$0"]}
+{"@id":"`CUseCountedObject<CD3D12Resource>::CreateInstance'::`1'::dtor$2","symbol_ids":["`CUseCountedObject<CD3D12Resource>::CreateInstance'::`1'::dtor$2"]}

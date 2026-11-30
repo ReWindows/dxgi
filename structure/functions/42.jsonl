@@ -1,0 +1,14 @@
+{"@id":"??_M@YAXPEAX_KHP6AX0@Z@Z","symbol_ids":["??_M@YAXPEAX_KHP6AX0@Z@Z"]}
+{"@id":"?AddRef@?$CUseCountedObject@VCD3D12Resource@@@@W7EAAKXZ","symbol_ids":["?AddRef@?$CUseCountedObject@VCD3D12Resource@@@@W7EAAKXZ"]}
+{"@id":"?AddRef@CPublicUseCountWatcher@@UEAAKXZ","symbol_ids":["?AddRef@CPublicUseCountWatcher@@UEAAKXZ"]}
+{"@id":"?Class@SAdapterDesc@@QEBA?AW4ADAPTER_CLASS@@XZ","symbol_ids":["?Class@SAdapterDesc@@QEBA?AW4ADAPTER_CLASS@@XZ","SAdapterDesc::Class"]}
+{"@id":"?CreateProxiesAndActivateFlip@CDXGISwapChain@@IEAAXPEBI_N1@Z","symbol_ids":["?CreateProxiesAndActivateFlip@CDXGISwapChain@@IEAAXPEBI_N1@Z","CDXGISwapChain::CreateProxiesAndActivateFlip"]}
+{"@id":"?DXGIRevertToSxS@@YAHXZ","symbol_ids":["?DXGIRevertToSxS@@YAHXZ","DXGIRevertToSxS"]}
+{"@id":"?FindClosestMatchingModeValidate@CDXGIOutput@@QEAAXPEBXPEAX@Z","symbol_ids":["?FindClosestMatchingModeValidate@CDXGIOutput@@QEAAXPEBXPEAX@Z","CDXGIOutput::FindClosestMatchingModeValidate"]}
+{"@id":"?GetPrivateData@?$CDXGIUseCountedObjectImpl@UILockOwner@@UIDXGIIndirectSwapChain@@@@UEAAJAEBU_GUID@@PEAIPEAX@Z","symbol_ids":["?GetPrivateData@?$CDXGIUseCountedObjectImpl@UILockOwner@@UIDXGIIndirectSwapChain@@@@UEAAJAEBU_GUID@@PEAIPEAX@Z","?GetPrivateData@?$CDXGIUseCountedObjectImpl@UILockOwner@@UIDXGISwapChain3@@@@UEAAJAEBU_GUID@@PEAIPEAX@Z","?GetPrivateData@?$CDXGIUseCountedObjectImpl@UILockOwner@@UIDXGISwapPool@@@@UEAAJAEBU_GUID@@PEAIPEAX@Z"]}
+{"@id":"?PresentExtended@CD3D12Device@@QEAAJPEBUDXGI_PRESENTSURFACE@@PEBQEAUIDXGIResource@@IPEAU3@PEAXIIPEAHPEAI@Z","symbol_ids":["?PresentExtended@CD3D12Device@@QEAAJPEBUDXGI_PRESENTSURFACE@@PEBQEAUIDXGIResource@@IPEAU3@PEAXIIPEAHPEAI@Z"]}
+{"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChain@@@@WEA@EAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChain@@@@WEA@EAAJAEBU_GUID@@PEAPEAX@Z"]}
+{"@id":"?SetMatrixTransform@CDXGISwapChain@@UEAAJPEBUDXGI_MATRIX_3X2_F@@@Z","symbol_ids":["?SetMatrixTransform@CDXGISwapChain@@UEAAJPEBUDXGI_MATRIX_3X2_F@@@Z","CDXGISwapChain::SetMatrixTransform"]}
+{"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$2","symbol_ids":["`CD3D12Device::CD3D12Device'::`1'::dtor$2"]}
+{"@id":"`CModule::SDKLoadLibraryW'::`1'::catch$0","symbol_ids":["`CModule::SDKLoadLibraryW'::`1'::catch$0"]}
+{"@id":"`dynamic atexit destructor for 'std::_Error_objects<int>::_Generic_object''","symbol_ids":["`dynamic atexit destructor for 'std::_Error_objects<int>::_Generic_object''"]}

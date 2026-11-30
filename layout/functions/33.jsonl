@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":235104,"/size":86,"@id":"??$_Uninit_move@PEAUDISPLAYCONFIG_PATH_INFO@@PEAU1@V?$allocator@UDISPLAYCONFIG_PATH_INFO@@@std@@U1@@std@@YAPEAUDISPLAYCONFIG_PATH_INFO@@PEAU1@00AEAU?$_Wrap_alloc@V?$allocator@UDISPLAYCONFIG_PATH_INFO@@@std@@@0@0U_Nonscalar_ptr_iterator_tag@0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":268364,"/size":140,"@id":"?DXGI_SDK_MSG_CORE@@YAXPEAUIDXGIDebugProducer@@W4DXGI_Message_Id@@PEAD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":68300,"/size":512,"@id":"?FinalRelease@CDXGIFactory@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35692,"/size":36,"@id":"?GetAdapterHandle@CDXGIOutput@@QEAAIXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":297116,"/size":212,"@id":"?IsWindowTransparent@@YAHPEAUHWND__@@PEAUtagWINDOWINFO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19088,"/size":56,"@id":"__delayLoadHelper2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":120304,"/size":52,"@id":"pre_c_init"}

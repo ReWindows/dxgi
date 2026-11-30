@@ -1,0 +1,5 @@
+{"@id":"??0CAtlComModule@ATL@@QEAA@XZ","symbol_ids":["??0CAtlComModule@ATL@@QEAA@XZ"]}
+{"@id":"??1bad_alloc@std@@UEAA@XZ","symbol_ids":["??1bad_alloc@std@@UEAA@XZ"]}
+{"@id":"?Init@OcclusionModuleData@@QEAAXXZ","symbol_ids":["?Init@OcclusionModuleData@@QEAAXXZ","OcclusionModuleData::Init"]}
+{"@id":"?Release@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@W7EAAKXZ","symbol_ids":["?Release@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@W7EAAKXZ"]}
+{"@id":"?SetPrivateDataInterface@CDXGISwapChain@@WDI@EAAJAEBU_GUID@@PEBUIUnknown@@@Z","symbol_ids":["?SetPrivateDataInterface@CDXGISwapChain@@WDI@EAAJAEBU_GUID@@PEBUIUnknown@@@Z"]}

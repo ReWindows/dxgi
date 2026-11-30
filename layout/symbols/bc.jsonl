@@ -1,0 +1,16 @@
+{"/rva":304892,"/size":72,"/vaddr":6442755836,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAAEAAB@@@V?$Valid@$0IAAHAAFH@@@V?$Valid@$0IIHKAAAB@@@VNoOp@@V5@V5@V5@V5@V5@V5@V5@V5@V5@V5@V5@V5@V5@V5@V5@@@@@YAII@Z"}
+{"/rva":235316,"/size":120,"/vaddr":6442686260,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0MAAAAAAN@@@V?$Valid@$0MAAAACLG@@@V?$Valid@$0MAAAAABH@@@V?$Valid@$0MAAAAAAB@@@V?$Valid@$0MABOAAAC@@@V?$Valid@$0MABOADDF@@@V?$Valid@$0MABOADFM@@@V?$Valid@$0EABOADEM@@@V?$Valid@$0MABOADDJ@@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@@@@@YAII@Z"}
+{"/rva":431792,"/size":0,"/vaddr":6442882736,"@id":"??_C@_0BA@JNCOHOFL@OpenAdapter10_2?$AA@"}
+{"/rva":440472,"/size":0,"/vaddr":6442891416,"@id":"??_C@_0BG@KGAIEIAH@MostRecentApplication?$AA@"}
+{"/rva":390136,"/size":0,"/vaddr":6442841080,"@id":"??_C@_0N@EFODDGPB@SdbQueryData?$AA@"}
+{"/rva":386064,"/size":0,"/vaddr":6442837008,"@id":"??_C@_1DE@NHMBIJHP@?$AAD?$AAX?$AAG?$AA?3?$AAP?$AAC?$AAI?$AA_?$AAV?$AAE?$AAN?$AA_?$AA?$CF?$AA0?$AA4?$AAX?$AA?$CG?$AAD?$AAE?$AAV?$AA_?$AA?$CF?$AA0?$AA4?$AAX?$AA?$AA@"}
+{"/rva":18032,"/size":0,"/vaddr":6442468976,"@id":"?ForgetThisPrimary@CDXGIOutput@@SAXPEAV1@PEAX@Z"}
+{"/rva":128480,"/size":16,"/vaddr":6442579424,"@id":"?QueryInterface@?$CComObject@VCDXGIFactory@@@ATL@@WGI@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":346432,"/size":112,"/vaddr":6442797376,"@id":"?RegisterStereoStatusWinRTDisplayPropertiesCB@CDXGIFactory@@UEAAXPEAX0@Z"}
+{"/rva":331408,"/size":292,"/vaddr":6442782352,"@id":"?ResizeTarget@CDXGISwapChain@@UEAAJPEBUDXGI_MODE_DESC@@@Z"}
+{"/rva":335456,"/size":256,"/vaddr":6442786400,"@id":"?SetSourceRect@CDXGISwapChain@@UEAAJPEBUtagRECT@@@Z"}
+{"/rva":38352,"/size":0,"/vaddr":6442489296,"@id":"?UCEstablishCyclicReferences@CD3D12Resource@@UEAAXXZ"}
+{"/rva":24960,"/size":152,"/vaddr":6442475904,"@id":"CreateDXGIFactory1"}
+{"/rva":400384,"/size":0,"/vaddr":6442851328,"@id":"IDXGIOutput_WaitForVBlank_Stop"}
+{"/rva":412400,"/size":0,"/vaddr":6442863344,"@id":"_load_config_used"}
+{"/procedure_size":27,"/rva":261445,"/size":27,"/vaddr":6442712389,"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIFactory4>::SetPrivateDataHelper'::`1'::catch$0"}

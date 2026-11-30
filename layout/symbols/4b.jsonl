@@ -1,0 +1,18 @@
+{"/rva":235596,"/size":64,"/vaddr":6442686540,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0MAAAAAAN@@@V?$Valid@$0MAAAACLG@@@VNoOp@@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@@@@@YAII@Z"}
+{"/rva":15984,"/size":76,"/vaddr":6442466928,"@id":"??0?$CComPtrBase@VCDXGIOutput@@@ATL@@IEAA@PEAVCDXGIOutput@@@Z"}
+{"/rva":236512,"/size":272,"/vaddr":6442687456,"@id":"??0CETWEvent_IDXGIOutput_GetDisplayModeList@@QEAA@PEAXW4DXGI_FORMAT@@IPEBIPEBUDXGI_MODE_DESC@@@Z"}
+{"/rva":306116,"/size":0,"/vaddr":6442757060,"@id":"??4?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAB@@@VNoOp@@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@@@USAPIETWHelper@?1??SetDestSize@CDXGISwapChain@@UEAAJII@Z@@@QEAA?AV0@J@Z"}
+{"/rva":313228,"/size":216,"/vaddr":6442764172,"@id":"?CreatePresentLimitSemaphore@@YAJPEAPEAX@Z"}
+{"/rva":291832,"/size":88,"/vaddr":6442742776,"@id":"?EnumAdapterFromHandle@CDXGIFactory@@QEAAJIPEAPEAUIDXGIAdapter@@@Z"}
+{"/rva":376272,"/size":0,"/vaddr":6442827216,"@id":"?GetDevice@CDXGISwapChain@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/procedure_size":184,"/rva":26384,"/size":184,"/vaddr":6442477328,"@id":"ATL::CComObject<CDXGIOutput>::Release"}
+{"/procedure_size":158,"/rva":110800,"/size":158,"/vaddr":6442561744,"@id":"CDXGIFactory::CreateSwapChain"}
+{"/procedure_size":295,"/rva":62784,"/size":295,"/vaddr":6442513728,"@id":"CDXGIFactory::CreateSwapChainForComposition"}
+{"/rva":122828,"/size":12,"/vaddr":6442573772,"@id":"__CxxFrameHandler3"}
+{"/rva":382728,"/size":0,"/vaddr":6442833672,"@id":"__imp_EtwEventWrite"}
+{"/procedure_size":12,"/rva":137350,"/size":12,"/vaddr":6442588294,"@id":"`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::dtor$5"}
+{"/procedure_size":12,"/rva":135776,"/size":12,"/vaddr":6442586720,"@id":"`CDXGISwapChain::ValidatePresent'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":269188,"/size":12,"/vaddr":6442720132,"@id":"`CLazyModule::ETWRundown'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":280620,"/size":12,"/vaddr":6442731564,"@id":"`CMTUseCountedObject<CDXGIIndirectSwapChain>::CMTUseCountedObject<CDXGIIndirectSwapChain>'::`1'::dtor$2"}
+{"/procedure_size":12,"/rva":279995,"/size":12,"/vaddr":6442730939,"@id":"`std::_Unguarded_partition<SAdapterDesc * __ptr64>'::`1'::dtor$5"}
+{"/procedure_size":28,"/rva":280244,"/size":28,"/vaddr":6442731188,"@id":"`std::_Uninit_fill_n<SAdapterDesc * __ptr64,unsigned __int64,SAdapterDesc,std::allocator<SAdapterDesc>,SAdapterDesc>'::`1'::dtor$0"}

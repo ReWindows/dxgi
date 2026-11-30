@@ -1,0 +1,7 @@
+{"@id":"??0?$CComObject@VCDXGIOutputDuplication@@@ATL@@QEAA@PEAX@Z","symbol_ids":["??0?$CComObject@VCDXGIOutputDuplication@@@ATL@@QEAA@PEAX@Z"]}
+{"@id":"?BitsPerPixel@CDXGIFormat@@SAIW4DXGI_FORMAT@@@Z","symbol_ids":["?BitsPerPixel@CDXGIFormat@@SAIW4DXGI_FORMAT@@@Z"]}
+{"@id":"?CreateSwapPoolInternal@CDXGIFactory@@UEAAJPEAUIUnknown@@PEBUDXGI_SWAP_POOL_DESC@@PEAPEAUIDXGISwapPool@@@Z","symbol_ids":["?CreateSwapPoolInternal@CDXGIFactory@@UEAAJPEAUIUnknown@@PEBUDXGI_SWAP_POOL_DESC@@PEAPEAUIDXGISwapPool@@@Z"]}
+{"@id":"?GetSwapChain@CLazyModule@@QEAAPEAVCDXGISwapChain@@PEAUHWND__@@@Z","symbol_ids":["?GetSwapChain@CLazyModule@@QEAAPEAVCDXGISwapChain@@PEAUHWND__@@@Z"]}
+{"@id":"?InitialConfigCallback@@YAJU_WNF_STATE_NAME@@KPEAU_WNF_TYPE_ID@@PEAXPEBXK@Z","symbol_ids":["?InitialConfigCallback@@YAJU_WNF_STATE_NAME@@KPEAU_WNF_TYPE_ID@@PEAXPEBXK@Z"]}
+{"@id":"`CDXGISwapChain::GetMonitorRect'::`1'::dtor$0","symbol_ids":["`CDXGISwapChain::GetMonitorRect'::`1'::dtor$0"]}
+{"@id":"powf","symbol_ids":["powf"]}

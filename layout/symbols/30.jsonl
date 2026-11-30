@@ -1,0 +1,20 @@
+{"/rva":281552,"/size":64,"/vaddr":6442732496,"@id":"??1CDXGISurfaceDIBSection@@QEAA@XZ"}
+{"/rva":436568,"/size":0,"/vaddr":6442887512,"@id":"??_C@_09HGEJNLPH@D16_UNORM?$AA@"}
+{"/rva":441160,"/size":0,"/vaddr":6442892104,"@id":"??_C@_0BO@IMKBDLAF@D3DKMTSetDodIndirectSwapchain?$AA@"}
+{"/rva":436832,"/size":0,"/vaddr":6442887776,"@id":"??_C@_0P@NBCABHK@BC1_UNORM_SRGB?$AA@"}
+{"/rva":41520,"/size":0,"/vaddr":6442492464,"@id":"?AddRef@?$CMTUseCountedObject@VCDXGISwapChain@@@@UEAAKXZ"}
+{"/rva":77452,"/size":0,"/vaddr":6442528396,"@id":"?CreateSurfaceInternalExtended@CDXGISwapChain@@QEAAJPEAUIDXGISwapChainInternal@@PEAUIUseCounted2@@PEAUIDXGISwapBufferInternal@@PEBUDXGI_SURFACE_DESC@@IIIIPEAXPEBIPEAPEAUIDXGIResource@@_N@Z"}
+{"/rva":328160,"/size":92,"/vaddr":6442779104,"@id":"?QueryInterface@CPublicUseCountWatcher@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/procedure_size":3755,"/rva":49900,"/size":3755,"/vaddr":6442500844,"@id":"CDXGIBaseAdapter::FillOutThunks"}
+{"/procedure_size":426,"/rva":43404,"/size":426,"/vaddr":6442494348,"@id":"CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIAdapter3>::SetPrivateDataHelper"}
+{"/procedure_size":86,"/rva":19276,"/size":86,"/vaddr":6442470220,"@id":"CETWEvent_IDXGISwapChain_ResizeBuffers::CETWEvent_IDXGISwapChain_ResizeBuffers"}
+{"/procedure_size":180,"/rva":17112,"/size":180,"/vaddr":6442468056,"@id":"RetrieveKMTHandle"}
+{"/rva":264128,"/size":196,"/vaddr":6442715072,"@id":"Template_ppqz"}
+{"/rva":304648,"/size":160,"/vaddr":6442755592,"@id":"Template_pqqZRZR"}
+{"/rva":390296,"/size":0,"/vaddr":6442841240,"@id":"_GUID_f74ee86f_7270_48e8_9d63_38af75f22d57"}
+{"/rva":124784,"/size":32,"/vaddr":6442575728,"@id":"__imp_load_SetWindowDisplayAffinity"}
+{"/procedure_size":12,"/rva":133923,"/size":12,"/vaddr":6442584867,"@id":"`CDXGIFactory::CreateSwapChainImpl'::`1'::dtor$3"}
+{"/procedure_size":12,"/rva":131904,"/size":12,"/vaddr":6442582848,"@id":"`CDXGIOutput::TakeOwnershipImpl'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":136430,"/size":12,"/vaddr":6442587374,"@id":"`CDXGISwapChain::BindToDwm'::`1'::dtor$2"}
+{"/procedure_size":38,"/rva":137191,"/size":38,"/vaddr":6442588135,"@id":"`CDXGISwapChain::CreateFullscreenObjects'::`1'::dtor$2"}
+{"/procedure_size":23,"/rva":347966,"/size":23,"/vaddr":6442798910,"@id":"`std::_Uninit_move<_D3DKMT_SCATTERBLT * __ptr64,_D3DKMT_SCATTERBLT * __ptr64,std::allocator<_D3DKMT_SCATTERBLT>,_D3DKMT_SCATTERBLT>'::`1'::catch$0"}

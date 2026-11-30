@@ -1,0 +1,10 @@
+{"/rva":437388,"/size":0,"/vaddr":6442888332,"@id":"??_C@_04HOBABLIG@YUY2?$AA@"}
+{"/rva":316372,"/size":1791,"/vaddr":6442767316,"@id":"?FlipHybridPrimary@CDXGISwapChain@@AEAAJPEAUIDXGIResource@@IPEAU_D3DKMT_PRESENT@@@Z"}
+{"/rva":54068,"/size":44,"/vaddr":6442505012,"@id":"?InternalGetAdapterDesc@CDXGIBaseAdapter@@QEAAAEBUSAdapterDesc@@XZ"}
+{"/rva":42704,"/size":0,"/vaddr":6442493648,"@id":"?QIFactory@CDXGIFactory@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z"}
+{"/rva":423264,"/size":0,"/vaddr":6442874208,"@id":"?_entries@?1??_GetEntries@CDXGISwapChain@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B"}
+{"/rva":271712,"/size":64,"/vaddr":6442722656,"@id":"SetAppCompatStringPointer"}
+{"/rva":380976,"/size":0,"/vaddr":6442831920,"@id":"__imp_GetWindowLongA"}
+{"/procedure_size":12,"/rva":133911,"/size":12,"/vaddr":6442584855,"@id":"`CDXGIFactory::CreateSwapChainImpl'::`1'::dtor$5"}
+{"/procedure_size":12,"/rva":353574,"/size":12,"/vaddr":6442804518,"@id":"`CDXGISwapPool::PresentBlits'::`1'::dtor$2"}
+{"/procedure_size":34,"/rva":130904,"/size":34,"/vaddr":6442581848,"@id":"`CMTUseCountedObject<CDXGISwapChain>::CreateInstance'::`1'::dtor$2"}

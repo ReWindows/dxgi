@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":228572,"/size":260,"@id":"??$StretchScanline@$0FI@$0BI@@@YAXPEAEII0II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":349236,"/size":167,"@id":"??1CDXGISwapPool@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":240192,"/size":64,"@id":"??_E?$CComObject@VCDXGIOutputDuplication@@@ATL@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":378412,"/size":224,"@id":"?LogCreateSwapChainDDAEvent@CDXGITelemetryHelper@@QEAAXPEBUDXGI_SWAP_CHAIN_DESC1@@PEAPEAUIDXGISwapChainDWM1@@J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":300288,"/size":32,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":134596,"/size":27,"@id":"`CDXGIFactory::FinalConstruct'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":298192,"/size":60,"@id":"`CDXGIFactory::OnAltEnter'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":131862,"/size":12,"@id":"`CDXGIOutput::SetDisplaySurfaceInternal'::`1'::dtor$5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":353562,"/size":12,"@id":"`CDXGISwapPool::PresentBlits'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133342,"/size":16,"@id":"`CDriverBlockList::CDriverBlockList'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":273283,"/size":12,"@id":"`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$3"}

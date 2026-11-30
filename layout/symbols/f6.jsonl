@@ -1,0 +1,13 @@
+{"/rva":226468,"/size":0,"/vaddr":6442677412,"@id":"??$StretchScanline@$0BM@$0BI@@@YAXPEAEII0II@Z"}
+{"/rva":280028,"/size":93,"/vaddr":6442730972,"@id":"??$_Uninit_copy@PEAUSOutputDesc@@PEAU1@V?$allocator@USOutputDesc@@@std@@@std@@YAPEAUSOutputDesc@@PEAU1@00AEAU?$_Wrap_alloc@V?$allocator@USOutputDesc@@@std@@@0@U_Nonscalar_ptr_iterator_tag@0@@Z"}
+{"/rva":435584,"/size":0,"/vaddr":6442886528,"@id":"??_C@_0BC@MIIDCLGE@R32G32B32A32_SINT?$AA@"}
+{"/rva":218672,"/size":272,"/vaddr":6442669616,"@id":"?GetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput4@@@@UEAAJAEBU_GUID@@PEAIPEAX@Z"}
+{"/rva":217952,"/size":176,"/vaddr":6442668896,"@id":"?SetHandleIntegrityLevel@@YAJPEAX0@Z"}
+{"/rva":122880,"/size":80,"/vaddr":6442573824,"@id":"_FindPESection"}
+{"/rva":500052,"/size":0,"/vaddr":6442950996,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-apiquery-l1-1-0"}
+{"/rva":499672,"/size":0,"/vaddr":6442950616,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-l2-1-0"}
+{"/rva":382376,"/size":0,"/vaddr":6442833320,"@id":"__imp__CxxThrowException"}
+{"/rva":382440,"/size":0,"/vaddr":6442833384,"@id":"__imp__finite"}
+{"/procedure_size":37,"/rva":220144,"/size":37,"/vaddr":6442671088,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIOutput4>::SetPrivateDataHelper'::`1'::catch$1"}
+{"/procedure_size":16,"/rva":136013,"/size":16,"/vaddr":6442586957,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$1"}
+{"/procedure_size":59,"/rva":333188,"/size":59,"/vaddr":6442784132,"@id":"`CDXGISwapChain::ScenarioResizeTarget'::`1'::catch$1"}

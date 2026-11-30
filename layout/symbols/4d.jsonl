@@ -1,0 +1,20 @@
+{"/rva":209644,"/size":92,"/vaddr":6442660588,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0MAAAAAAN@@@V?$Valid@$0MAAAACLG@@@V?$Valid@$0MAAAAABH@@@V?$Valid@$0MAAAACCF@@@V?$Valid@$0MAAAAACD@@@V?$Valid@$0MAAAAALL@@@VNoOp@@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@@@@@YAII@Z"}
+{"/rva":107464,"/size":0,"/vaddr":6442558408,"@id":"??0GameConfigStore@@QEAA@XZ"}
+{"/rva":305968,"/size":80,"/vaddr":6442756912,"@id":"??1CMapHelper@@QEAA@XZ"}
+{"/rva":438464,"/size":0,"/vaddr":6442889408,"@id":"??_C@_0BF@PJEMCFEG@ASTC_10X5_UNORM_SRGB?$AA@"}
+{"/rva":392184,"/size":0,"/vaddr":6442843128,"@id":"??_C@_0BH@KJKPNIBA@D3DKMTQueryAdapterInfo?$AA@"}
+{"/rva":393400,"/size":0,"/vaddr":6442844344,"@id":"??_C@_0CB@GELMIPNC@DisableMaximizedWindowedUpgrades@"}
+{"/rva":398232,"/size":0,"/vaddr":6442849176,"@id":"??_C@_0N@LGAPMMPI@not?5a?5stream?$AA@"}
+{"/rva":433168,"/size":0,"/vaddr":6442884112,"@id":"??_C@_1BO@OJOELKJE@?$AAe?$AAr?$AAa?$AAA?$AAp?$AAp?$AAl?$AAi?$AAc?$AAa?$AAt?$AAi?$AAo?$AAn?$AA?$AA@"}
+{"/rva":349616,"/size":0,"/vaddr":6442800560,"@id":"??_E?$CMTUseCountedObject@VCDXGISwapPool@@@@UEAAPEAXI@Z"}
+{"/rva":118688,"/size":0,"/vaddr":6442569632,"@id":"??_Glength_error@std@@UEAAPEAXI@Z"}
+{"/rva":284192,"/size":236,"/vaddr":6442735136,"@id":"?CreateIndirectSwapChain@CDXGIFactory@@UEAAJPEAUIDXGIDevice@@KPEAPEAUIDXGIResource@@PEAXW4DXGI_INTERNAL_INDIRECT_SWAP_CHAIN_FLAG@@PEBU_SECURITY_ATTRIBUTES@@KPEBGPEAPEAXPEAPEAUIDXGIIndirectSwapChain@@@Z"}
+{"/rva":354576,"/size":614,"/vaddr":6442805520,"@id":"?PresentValidate@CDXGISwapPool@@QEAAXIPEBQEAUIDXGISwapBuffer@@I0PEBUtagPOINT@@0PEBUtagRECT@@@Z"}
+{"/rva":271192,"/size":417,"/vaddr":6442722136,"@id":"?SDKLoadLibraryW@CModule@@QEAAPEAUHINSTANCE__@@PEBG@Z"}
+{"/rva":377960,"/size":168,"/vaddr":6442828904,"@id":"?SetForOutput@CDXGIIndirectSwapChain@@QEAAJPEAUIDXGIOutput@@PEAUIUnknown@@@Z"}
+{"/rva":431208,"/size":0,"/vaddr":6442882152,"@id":"_GUID_8c803e30_9e41_4ddf_b206_46f28e90e405"}
+{"/rva":382464,"/size":0,"/vaddr":6442833408,"@id":"__imp_swscanf_s"}
+{"/procedure_size":27,"/rva":131799,"/size":27,"/vaddr":6442582743,"@id":"`ATL::CComObject<CDXGIOutput>::CreateInstance'::`1'::catch$0"}
+{"/procedure_size":12,"/rva":273259,"/size":12,"/vaddr":6442724203,"@id":"`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$1"}
+{"/procedure_size":23,"/rva":130252,"/size":23,"/vaddr":6442581196,"@id":"`std::_Uninit_def_fill_n<_D3DKMT_ADAPTERINFO * __ptr64,unsigned __int64,std::allocator<_D3DKMT_ADAPTERINFO>,_D3DKMT_ADAPTERINFO>'::`1'::catch$0"}
+{"/procedure_size":33,"/rva":108396,"/size":33,"/vaddr":6442559340,"@id":"dxgi_check<DXGIContract<Valid<0>,Valid<3221225485>,Valid<3221226166>,Valid<3221225506>,Valid<3223192324>,Valid<3223192386>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp> >"}

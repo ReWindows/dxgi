@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":106452,"/size":124,"@id":"??0CAtlComModule@ATL@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":266936,"/size":24,"@id":"??1bad_alloc@std@@UEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":109908,"/size":136,"@id":"?Init@OcclusionModuleData@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128880,"/size":16,"@id":"?Release@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@W7EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129136,"/size":16,"@id":"?SetPrivateDataInterface@CDXGISwapChain@@WDI@EAAJAEBU_GUID@@PEBUIUnknown@@@Z"}

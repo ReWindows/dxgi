@@ -1,0 +1,9 @@
+{"/rva":391624,"/size":0,"/vaddr":6442842568,"@id":"??_C@_0CE@HJAFEAFG@D3DKMTSetSyncRefreshCountWaitTar@"}
+{"/rva":219452,"/size":589,"/vaddr":6442670396,"@id":"?SetPrivateDataHelper@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput4@@@@IEAAJAEBU_GUID@@IPEBXI@Z"}
+{"/rva":347200,"/size":288,"/vaddr":6442798144,"@id":"?SetStereoEnabled@CDXGIFactory@@UEAAXH@Z"}
+{"/rva":15188,"/size":0,"/vaddr":6442466132,"@id":"?_Ufill@?$vector@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@std@@U?$_Wrap_alloc@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@std@@@std@@@2@@std@@IEAAPEAV?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@2@PEAV32@_KPEBV32@@Z"}
+{"/procedure_size":305,"/rva":108544,"/size":305,"/vaddr":6442559488,"@id":"CDXGIFactory::SwapChainDeath"}
+{"/procedure_size":1388,"/rva":31392,"/size":1388,"/vaddr":6442482336,"@id":"CDXGIOutput::GetModeList"}
+{"/rva":424584,"/size":0,"/vaddr":6442875528,"@id":"IDXGIFactory_EnumAdapters_Start"}
+{"/rva":541056,"/size":0,"/vaddr":6442992000,"@id":"__imp_CreateWindowExA"}
+{"/procedure_size":12,"/rva":137551,"/size":12,"/vaddr":6442588495,"@id":"`CDXGISwapChain::SetFullscreenState'::`1'::dtor$3"}

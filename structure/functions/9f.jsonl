@@ -1,0 +1,4 @@
+{"@id":"??0?$CComPtr@UID3D12CommandAllocator@@@ATL@@QEAA@XZ","symbol_ids":["??0?$CComPtr@UID3D12CommandAllocator@@@ATL@@QEAA@XZ","??0?$CComPtr@UID3D12CommandQueue@@@ATL@@QEAA@XZ","??0?$CComPtr@UIDXGIResource@@@ATL@@QEAA@XZ","??0?$CComPtr@UIUseCounted@@@ATL@@QEAA@XZ"]}
+{"@id":"??1CLazyModule@@QEAA@XZ","symbol_ids":["??1CLazyModule@@QEAA@XZ","CLazyModule::~CLazyModule"]}
+{"@id":"?GetColorSpace@CDXGISwapChain@@UEAA?AW4DXGI_MULTIPLANE_OVERLAY_YCbCr_FLAGS@@XZ","symbol_ids":["?GetColorSpace@CDXGISwapChain@@UEAA?AW4DXGI_MULTIPLANE_OVERLAY_YCbCr_FLAGS@@XZ"]}
+{"@id":"?GetPrimaryVidPnSourceId@CDXGIBaseAdapter@@UEAAIXZ","symbol_ids":["?GetPrimaryVidPnSourceId@CDXGIBaseAdapter@@UEAAIXZ"]}

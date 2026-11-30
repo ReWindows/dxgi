@@ -1,0 +1,5 @@
+{"@id":"?ConvertToKMT@CDXGISwapChain@@SAXPEBUDXGI_MULTIPLANE_OVERLAY_ATTRIBUTES@@PEAU_D3DKMT_MULTIPLANE_OVERLAY_ATTRIBUTES2@@@Z","symbol_ids":["?ConvertToKMT@CDXGISwapChain@@SAXPEBUDXGI_MULTIPLANE_OVERLAY_ATTRIBUTES@@PEAU_D3DKMT_MULTIPLANE_OVERLAY_ATTRIBUTES2@@@Z"]}
+{"@id":"?GetMaximumFrameLatency@CDXGISwapChain@@UEAAJPEAI@Z","symbol_ids":["?GetMaximumFrameLatency@CDXGISwapChain@@UEAAJPEAI@Z"]}
+{"@id":"?IsYUVSwapChain@CDXGISwapChain@@QEBA_NXZ","symbol_ids":["?IsYUVSwapChain@CDXGISwapChain@@QEBA_NXZ"]}
+{"@id":"`CDXGIFactory::CreateIndirectSwapChainImpl'::`1'::dtor$0","symbol_ids":["`CDXGIFactory::CreateIndirectSwapChainImpl'::`1'::dtor$0"]}
+{"@id":"`CDXGIFactory::CreateSwapChainImpl'::`1'::catch$0","symbol_ids":["`CDXGIFactory::CreateSwapChainImpl'::`1'::catch$0"]}

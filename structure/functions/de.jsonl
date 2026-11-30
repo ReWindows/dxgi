@@ -1,0 +1,6 @@
+{"@id":"??1ObjectLock@CD3D12Device@@QEAA@XZ","symbol_ids":["??1ObjectLock@CD3D12Device@@QEAA@XZ"]}
+{"@id":"?GetGammaControl@CDXGIOutput@@UEAAJPEAUDXGI_GAMMA_CONTROL@@@Z","symbol_ids":["?GetGammaControl@CDXGIOutput@@UEAAJPEAUDXGI_GAMMA_CONTROL@@@Z"]}
+{"@id":"?InsertNotificationRecord@NotificationRegistry@@AEAAJPEAUNotificationRecord@1@_N@Z","symbol_ids":["?InsertNotificationRecord@NotificationRegistry@@AEAAJPEAUNotificationRecord@1@_N@Z","NotificationRegistry::InsertNotificationRecord"]}
+{"@id":"?ReparentOutputs@@YAXPEAUSAdapterDesc@@0@Z","symbol_ids":["?ReparentOutputs@@YAXPEAUSAdapterDesc@@0@Z"]}
+{"@id":"_ValidateImageBase","symbol_ids":["_ValidateImageBase"]}
+{"@id":"`CUseCountedObject<CD3D12Resource>::CUseCountedObject<CD3D12Resource>'::`1'::dtor$1","symbol_ids":["`CUseCountedObject<CD3D12Resource>::CUseCountedObject<CD3D12Resource>'::`1'::dtor$1"]}

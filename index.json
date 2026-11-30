@@ -1,0 +1,12 @@
+{
+  "binaries": [
+    {
+      "analysis": 3,
+      "first_windows": "10.0.10240.0",
+      "key": "1436498218-A8C103F9D20940F9A390E2A087612E61-1",
+      "sha256": "f9e6710f063dd3ed0e12878dad2e6fca9836f0ea7657c0f7fa02563cb38995e7"
+    }
+  ],
+  "format": 2,
+  "module": "dxgi"
+}

@@ -1,0 +1,9 @@
+{"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAE@@@VNoOp@@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@@@@@YAII@Z","symbol_ids":["??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAE@@@VNoOp@@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@@@@@YAII@Z"]}
+{"@id":"??_E?$CUseCountedObject@VCD3D12Resource@@@@UEAAPEAXI@Z","symbol_ids":["??_E?$CUseCountedObject@VCD3D12Resource@@@@UEAAPEAXI@Z","??_G?$CUseCountedObject@VCD3D12Resource@@@@UEAAPEAXI@Z"]}
+{"@id":"?CreateDXGIFactoryActualImpl@@YAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?CreateDXGIFactoryActualImpl@@YAJAEBU_GUID@@PEAPEAX@Z","CreateDXGIFactoryActualImpl"]}
+{"@id":"?FindAppRegKey@@YA_NPEBDPEADPEA_KPEA_N0I@Z","symbol_ids":["?FindAppRegKey@@YA_NPEBDPEADPEA_KPEA_N0I@Z","FindAppRegKey"]}
+{"@id":"?GetNumericFileVersion@@YAXPEBEPEAUtagFILEVERSION@@@Z","symbol_ids":["?GetNumericFileVersion@@YAXPEBEPEAUtagFILEVERSION@@@Z"]}
+{"@id":"?RetrieveKMTHandle@@YAIPEAUIUnknown@@@Z","symbol_ids":["?RetrieveKMTHandle@@YAIPEAUIUnknown@@@Z","RetrieveKMTHandle"]}
+{"@id":"__imp_load_UnBindCompositionSurface","symbol_ids":["__imp_load_UnBindCompositionSurface"]}
+{"@id":"`CD3D12Device::~CD3D12Device'::`1'::dtor$5","symbol_ids":["`CD3D12Device::~CD3D12Device'::`1'::dtor$5"]}
+{"@id":"`std::_Uninit_def_fill_n<DISPLAYCONFIG_MODE_INFO * __ptr64,unsigned __int64,std::allocator<DISPLAYCONFIG_MODE_INFO>,DISPLAYCONFIG_MODE_INFO>'::`1'::catch$0","symbol_ids":["`std::_Uninit_def_fill_n<DISPLAYCONFIG_MODE_INFO * __ptr64,unsigned __int64,std::allocator<DISPLAYCONFIG_MODE_INFO>,DISPLAYCONFIG_MODE_INFO>'::`1'::catch$0"]}

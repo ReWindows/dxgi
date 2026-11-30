@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":100960,"/size":148,"@id":"??1CModule@@UEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129152,"/size":8,"@id":"??_FAutoHRGN@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":373200,"/size":208,"@id":"?AcquireBuffer@CDXGIIndirectSwapChain@@UEAAJPEAIPEAPEAUIDXGIResource@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":217120,"/size":364,"@id":"?DxSecurityAttributesCreate@@YAXPEAU_DX_SECURITY_ATTRIBUTES@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128112,"/size":16,"@id":"?GetContainingOutput@CDXGISwapChain@@WCI@EAAJPEAPEAUIDXGIOutput@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":365872,"/size":96,"@id":"?GetDevice@CD3D12Resource@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34336,"/size":218,"@id":"?HasDDAClient@CDXGIOutput@@UEAAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":61744,"/size":32,"@id":"?TakeLock@CDXGIFactory@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":339904,"/size":64,"@id":"?UCBreakCyclicReferences@CPublicUseCountWatcher@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138569,"/size":27,"@id":"_onexit$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132921,"/size":34,"@id":"`CDXGIAdapter::CheckInterfaceSupport'::`1'::catch$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":372732,"/size":16,"@id":"`CDXGIIndirectSwapChain::~CDXGIIndirectSwapChain'::`1'::dtor$1"}

@@ -1,0 +1,11 @@
+{"@id":"?ExecuteObjectMain@CAtlComModule@ATL@@QEAAX_N@Z","symbol_ids":["?ExecuteObjectMain@CAtlComModule@ATL@@QEAAX_N@Z","ATL::CAtlComModule::ExecuteObjectMain"]}
+{"@id":"?Release@?$CMTUseCountedObject@VCDXGISwapChain@@@@WEA@EAAKXZ","symbol_ids":["?Release@?$CMTUseCountedObject@VCDXGISwapChain@@@@WEA@EAAKXZ"]}
+{"@id":"?Release@?$TComObject@VCD3D12Device@@@@UEAAKXZ","symbol_ids":["?Release@?$TComObject@VCD3D12Device@@@@UEAAKXZ"]}
+{"@id":"__imp_load_DrvQueryAdapterPopulationUniqueness","symbol_ids":["__imp_load_DrvQueryAdapterPopulationUniqueness"]}
+{"@id":"__imp_load_IsWindow","symbol_ids":["__imp_load_IsWindow"]}
+{"@id":"`ATL::CComObject<CDXGIAdapter>::CreateInstance'::`1'::catch$0","symbol_ids":["`ATL::CComObject<CDXGIAdapter>::CreateInstance'::`1'::catch$0"]}
+{"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIOutput4>::SetPrivateDataHelper'::`1'::dtor$0","symbol_ids":["`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIOutput4>::SetPrivateDataHelper'::`1'::dtor$0"]}
+{"@id":"`CDXGIOutput::GetDisplaySurfaceDataForDIB'::`1'::catch$1","symbol_ids":["`CDXGIOutput::GetDisplaySurfaceDataForDIB'::`1'::catch$1"]}
+{"@id":"`CDXGIOutput::SetDisplaySurfaceInternal'::`1'::dtor$2","symbol_ids":["`CDXGIOutput::SetDisplaySurfaceInternal'::`1'::dtor$2"]}
+{"@id":"`SwapChainWindowEventHook'::`1'::dtor$1","symbol_ids":["`SwapChainWindowEventHook'::`1'::dtor$1"]}
+{"@id":"`std::_Uninit_move<SOutputDesc * __ptr64,SOutputDesc * __ptr64,std::allocator<SOutputDesc>,SOutputDesc>'::`1'::catch$0","symbol_ids":["`std::_Uninit_move<SOutputDesc * __ptr64,SOutputDesc * __ptr64,std::allocator<SOutputDesc>,SOutputDesc>'::`1'::catch$0"]}

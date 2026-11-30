@@ -1,0 +1,7 @@
+{"@id":"?ConvertNTStatusToHResult@CDXGIOutputDuplication@@AEAAJJ@Z","symbol_ids":["?ConvertNTStatusToHResult@CDXGIOutputDuplication@@AEAAJJ@Z"]}
+{"@id":"?GetParent@CDXGIBaseAdapter@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?GetParent@CDXGIBaseAdapter@@UEAAJAEBU_GUID@@PEAPEAX@Z","CDXGIBaseAdapter::GetParent"]}
+{"@id":"?Release@?$CComObject@VCDXGIOutput@@@ATL@@WDI@EAAKXZ","symbol_ids":["?Release@?$CComObject@VCDXGIOutput@@@ATL@@WDI@EAAKXZ"]}
+{"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIFactory4>::SetPrivateDataHelper'::`1'::dtor$2","symbol_ids":["`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIFactory4>::SetPrivateDataHelper'::`1'::dtor$2","`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGILightweightDevice>::SetPrivateDataHelper'::`1'::dtor$2","`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIOutputDuplication>::SetPrivateDataHelper'::`1'::dtor$2"]}
+{"@id":"`CDXGISwapPool::PresentBlits'::`1'::dtor$0","symbol_ids":["`CDXGISwapPool::PresentBlits'::`1'::dtor$0"]}
+{"@id":"``eh vector destructor iterator''::`1'::fin$0","symbol_ids":["``eh vector destructor iterator''::`1'::fin$0"]}
+{"@id":"`std::_List_alloc<0,std::_List_base_types<CDXGIFactory * __ptr64,std::allocator<CDXGIFactory * __ptr64> > >::_Buynode0'::`1'::catch$0","symbol_ids":["`std::_List_alloc<0,std::_List_base_types<CDXGIFactory * __ptr64,std::allocator<CDXGIFactory * __ptr64> > >::_Buynode0'::`1'::catch$0"]}

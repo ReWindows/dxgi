@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":70544,"/size":203,"@id":"??0?$CComObject@VCDXGIAdapter@@@ATL@@QEAA@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":373056,"/size":80,"@id":"??1DEVICE_HANDLE@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19712,"/size":32,"@id":"?GetImmersiveMonitorCallback@@YAJU_WNF_STATE_NAME@@KPEAU_WNF_TYPE_ID@@PEAXPEBXK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":122000,"/size":12,"@id":"?what@exception@@UEBAPEBDXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":365478,"/size":75,"@id":"`CD3D12Device::Flush'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":313161,"/size":12,"@id":"`CDXGISwapChain::CreateHybridFSSurfaces'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":135794,"/size":12,"@id":"`CDXGISwapChain::GetContainingOutputImpl'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132557,"/size":12,"@id":"`CMTUseCountedObject<CDXGISwapChain>::CMTUseCountedObject<CDXGISwapChain>'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":131669,"/size":12,"@id":"`CreateDXGIFactoryActualImpl2'::`1'::dtor$0"}

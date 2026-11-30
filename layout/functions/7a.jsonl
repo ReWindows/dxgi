@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":44228,"/size":72,"@id":"??0CPrivateData@@QEAA@AEBV0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":352180,"/size":60,"@id":"?Delete@?$CMTUseCountedObject@VCDXGISwapPool@@@@SAXPEAV1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":251344,"/size":32,"@id":"?GetDisplaySurfaceData1@CDXGIOutput@@UEAAJPEAUIDXGIResource@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":321792,"/size":88,"@id":"?GetParent@CDXGISwapChain@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128576,"/size":16,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChain@@@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":286132,"/size":64,"@id":"`CDXGIFactory::CreateSoftwareAdapter'::`1'::catch$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":349403,"/size":12,"@id":"`CDXGISwapPool::~CDXGISwapPool'::`1'::dtor$0"}

@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":225440,"/size":176,"@id":"??$StretchScanline@$0BI@$0BM@@@YAXPEAEII0II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":278632,"/size":184,"@id":"??$_Pop_heap_0@PEAUSAdapterDesc@@U1@@std@@YAXPEAUSAdapterDesc@@00@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19928,"/size":22,"@id":"?GetConfigValueFromBuffer@@YAIPEBXK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7496,"/size":180,"@id":"?LogSetRotationEvent@CDXGITelemetryHelper@@QEAAXW4DXGI_MODE_ROTATION@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":324624,"/size":384,"@id":"?Present1@?QIDXGISwapChain3@@CDXGISwapChain@@UEAAJIIPEBUDXGI_PRESENT_PARAMETERS@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129872,"/size":16,"@id":"?SetPrivateData@CD3D12Resource@@W7EAAJAEBU_GUID@@IPEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":124256,"/size":128,"@id":"__tailMerge_ext_ms_win_ntuser_window_l1_1_1_dll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":130487,"/size":19,"@id":"`CDXGISwapChain::HybridInfo::HybridInfo'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":130892,"/size":12,"@id":"`CMTUseCountedObject<CDXGISwapChain>::CreateInstance'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":131651,"/size":12,"@id":"`CreateDXGIFactoryActualImpl'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":136970,"/size":58,"@id":"`MaximizedWindowedFullscreenGame'::`1'::catch$0"}

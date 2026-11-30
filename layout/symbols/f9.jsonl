@@ -1,0 +1,17 @@
+{"/rva":227524,"/size":272,"/vaddr":6442678468,"@id":"??$StretchScanline@$0FL@$0BI@@@YAXPEAEII0II@Z"}
+{"/rva":108272,"/size":0,"/vaddr":6442559216,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAHAAAO@@@V?$Valid@$0IAAHAAAF@@@VNoOp@@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@@@@@YAII@Z"}
+{"/rva":21088,"/size":96,"/vaddr":6442472032,"@id":"??0CDXGIModeDesc@@QEAA@AEBUDXGI_MODE_DESC1@@@Z"}
+{"/rva":430528,"/size":0,"/vaddr":6442881472,"@id":"??_C@_17CLBJPDGM@?$AA?5?$AA?7?$AA?6?$AA?$AA@"}
+{"/rva":39596,"/size":0,"/vaddr":6442490540,"@id":"?CreateDXGIFactoryImpl@@YAJIPEAPEAUIDXGIFactory1@@@Z"}
+{"/rva":365968,"/size":64,"/vaddr":6442816912,"@id":"?GetDeviceRemovedReason@CD3D12Device@@UEAAJXZ"}
+{"/rva":127504,"/size":16,"/vaddr":6442578448,"@id":"?Release@?$CComObject@VCDXGIOutput@@@ATL@@WEA@EAAKXZ"}
+{"/rva":72808,"/size":0,"/vaddr":6442523752,"@id":"?UnbindFromDwm@CDXGISwapChain@@QEAAXXZ"}
+{"/procedure_size":1241,"/rva":292448,"/size":1241,"/vaddr":6442743392,"@id":"FullscreenWatchdogThreadWorker"}
+{"/rva":390048,"/size":0,"/vaddr":6442840992,"@id":"_GUID_db6f6ddb_ac77_4e88_8253_819df9bbf140"}
+{"/procedure_size":16,"/rva":358194,"/size":16,"/vaddr":6442809138,"@id":"`CD3D12Resource::CD3D12Resource'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":216242,"/size":12,"/vaddr":6442667186,"@id":"`CDXGIOutputDuplication::ReleaseFrame'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":136442,"/size":12,"/vaddr":6442587386,"@id":"`CDXGISwapChain::BindToDwm'::`1'::dtor$3"}
+{"/procedure_size":12,"/rva":333052,"/size":12,"/vaddr":6442783996,"@id":"`CDXGISwapChain::ScenarioResizeTarget'::`1'::dtor$0"}
+{"/procedure_size":37,"/rva":301856,"/size":37,"/vaddr":6442752800,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGISwapPool>::SetPrivateDataHelper'::`1'::catch$1"}
+{"/procedure_size":12,"/rva":293824,"/size":12,"/vaddr":6442744768,"@id":"`FullscreenWatchdogThreadWorker'::`1'::dtor$4"}
+{"/procedure_size":32,"/rva":356359,"/size":32,"/vaddr":6442807303,"@id":"`std::vector<_D3DKMT_SCATTERBLT,std::allocator<_D3DKMT_SCATTERBLT> >::_Reallocate'::`1'::catch$0"}
