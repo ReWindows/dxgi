@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":342816,"/size":96,"@id":"??4?$ComPtr@UIDCompositionDevice@@@WRL@Microsoft@@QEAAAEAV012@AEBV012@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":342704,"/size":96,"@id":"??4?$ComPtr@UIDCompositionDevice@@@WRL@Microsoft@@QEAAAEAV012@AEBV012@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":14416,"/size":164,"@id":"?CheckPresentDurationSupport@CDXGISwapChain@@UEAAJIPEAI0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":465504,"/size":155,"@id":"?CreateInstance@?$CUseCountedObject@VCD3D12Resource@@@@SAXAEBUTConstructorArgs@CD3D12Resource@@PEAUILockOwner@@PEAX2AEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":162752,"/size":16,"@id":"?GetBuffer@CDXGISwapChain@@WHI@EAAJIAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":452648,"/size":248,"@id":"?LogCreateSwapChainEvent@CDXGITelemetryHelper@@QEAAXPEAVCDXGIAdapter@@PEAUIUnknown@@PEBUDXGI_SWAP_CHAIN_DESC@@PEAPEAUIDXGISwapChain@@J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":465392,"/size":155,"@id":"?CreateInstance@?$CUseCountedObject@VCD3D12Resource@@@@SAXAEBUTConstructorArgs@CD3D12Resource@@PEAUILockOwner@@PEAX2AEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":163680,"/size":16,"@id":"?GetBuffer@CDXGISwapChain@@WHI@EAAJIAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":452536,"/size":248,"@id":"?LogCreateSwapChainEvent@CDXGITelemetryHelper@@QEAAXPEAVCDXGIAdapter@@PEAUIUnknown@@PEBUDXGI_SWAP_CHAIN_DESC@@PEAPEAUIDXGISwapChain@@J@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":44656,"/size":36,"@id":"?QueryHybridVetoList@@YAHXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":130240,"/size":32,"@id":"?Unlock@CAtlModule@ATL@@UEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4720,"/size":25,"@id":"ATL::`dynamic initializer for '_AtlBaseModule''"}
-{"/cfg_edges":[],"/instructions":[],"/rva":520907,"/size":40,"@id":"AslpFileMappingGetFileKind$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":431064,"/size":300,"@id":"McTemplateU0pqqqqqqqtppu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":547184,"/size":180,"@id":"SdbCheckForChildRuntimePlatform"}
-{"/cfg_edges":[],"/instructions":[],"/rva":376848,"/size":12,"@id":"`FullscreenWatchdogThreadWorker'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":520795,"/size":40,"@id":"AslpFileMappingGetFileKind$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":430952,"/size":300,"@id":"McTemplateU0pqqqqqqqtppu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":547072,"/size":180,"@id":"SdbCheckForChildRuntimePlatform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":376736,"/size":12,"@id":"`FullscreenWatchdogThreadWorker'::`1'::dtor$0"}

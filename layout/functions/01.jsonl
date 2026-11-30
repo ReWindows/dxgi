@@ -1,17 +1,17 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":463088,"/size":64,"@id":"??_E?$CDelegatingUseCountedObject@VCD3D12Resource@@@@UEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":164480,"/size":16,"@id":"?AddRef@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@W7EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":462976,"/size":64,"@id":"??_E?$CDelegatingUseCountedObject@VCD3D12Resource@@@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":165408,"/size":16,"@id":"?AddRef@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@W7EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":73448,"/size":175,"@id":"?GetCachedFeatureEnabledState@?$Feature@U__WilFeatureTraits_Feature_DXGI_eFSE_OnByDefaultWithPromotion@@@wil@@CA?AW4wil_details_CachedFeatureEnabledState@@_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":130672,"/size":16,"@id":"?GetKernelContextHandle@CDXGILightweightDevice@@UEAAPEAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":34864,"/size":48,"@id":"?GetUsersAppGPUPreference@CModule@@SA?AW4DXGI_GPU_PREFERENCE@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":333420,"/size":165,"@id":"?IsCompatibleWithDevice@@YA_NPEAUIUnknown@@PEAUIDXGIDeviceSubObject@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":472280,"/size":88,"@id":"?NodeIndexFromQueue@@YAIPEAUID3D12CommandQueue@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":480012,"/size":310,"@id":"?PromoteWindowHelper@ProxyWindow@@AEAAJPEAUHWND__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":449216,"/size":188,"@id":"?RemoveBuffer@CDXGIIndirectSwapChain@@UEAAJPEAUIDXGIResource@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":153849,"/size":139,"@id":"__imp_load_GetProcessUIContextInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":171890,"/size":40,"@id":"`CDXGIAdapter::CheckInterfaceSupport'::`1'::catch$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":170557,"/size":12,"@id":"`CDXGIFactory::SampleAdapters'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":323079,"/size":40,"@id":"`CDXGIOutput::FindClosestMatchingModeFromDesktop'::`1'::catch$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":354247,"/size":12,"@id":"`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":465475,"/size":12,"@id":"`CUseCountedObject<CD3D12Fence>::CreateInstance'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":359962,"/size":12,"@id":"`std::_Med3<SAdapterDesc *>'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":174141,"/size":32,"@id":"`std::vector<DISPLAYCONFIG_MODE_INFO,std::allocator<DISPLAYCONFIG_MODE_INFO> >::_Reallocate'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":333228,"/size":165,"@id":"?IsCompatibleWithDevice@@YA_NPEAUIUnknown@@PEAUIDXGIDeviceSubObject@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":472168,"/size":88,"@id":"?NodeIndexFromQueue@@YAIPEAUID3D12CommandQueue@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":479900,"/size":310,"@id":"?PromoteWindowHelper@ProxyWindow@@AEAAJPEAUHWND__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":449104,"/size":188,"@id":"?RemoveBuffer@CDXGIIndirectSwapChain@@UEAAJPEAUIDXGIResource@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":154777,"/size":139,"@id":"__imp_load_GetProcessUIContextInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":172818,"/size":40,"@id":"`CDXGIAdapter::CheckInterfaceSupport'::`1'::catch$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":171485,"/size":12,"@id":"`CDXGIFactory::SampleAdapters'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":322887,"/size":40,"@id":"`CDXGIOutput::FindClosestMatchingModeFromDesktop'::`1'::catch$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":354135,"/size":12,"@id":"`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":465363,"/size":12,"@id":"`CUseCountedObject<CD3D12Fence>::CreateInstance'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":359850,"/size":12,"@id":"`std::_Med3<SAdapterDesc *>'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":175069,"/size":32,"@id":"`std::vector<DISPLAYCONFIG_MODE_INFO,std::allocator<DISPLAYCONFIG_MODE_INFO> >::_Reallocate'::`1'::catch$0"}

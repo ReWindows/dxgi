@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":291072,"/size":176,"@id":"??$StretchScanline@$0BI@$0BI@@@YAXPEAEII0II@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":164640,"/size":16,"@id":"?QueryInterface@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":487744,"/size":168,"@id":"?SanitizeProcessName@DirectXDatabaseHelperTelemetry@@SAPEBGPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":278696,"/size":154,"@id":"?_Reallocate@?$vector@EV?$allocator@E@std@@@std@@IEAAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":279124,"/size":121,"@id":"?resize@?$vector@EV?$allocator@E@std@@@std@@QEAAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":429600,"/size":92,"@id":"McTemplateU0p"}
-{"/cfg_edges":[],"/instructions":[],"/rva":417588,"/size":12,"@id":"`CDXGISwapChain::RecreateWindowedBuffers'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":173957,"/size":12,"@id":"`FindOutputCounts'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":290880,"/size":176,"@id":"??$StretchScanline@$0BI@$0BI@@@YAXPEAEII0II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":165568,"/size":16,"@id":"?QueryInterface@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":487632,"/size":168,"@id":"?SanitizeProcessName@DirectXDatabaseHelperTelemetry@@SAPEBGPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":278504,"/size":154,"@id":"?_Reallocate@?$vector@EV?$allocator@E@std@@@std@@IEAAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":278932,"/size":121,"@id":"?resize@?$vector@EV?$allocator@E@std@@@std@@QEAAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":429488,"/size":92,"@id":"McTemplateU0p"}
+{"/cfg_edges":[],"/instructions":[],"/rva":417476,"/size":12,"@id":"`CDXGISwapChain::RecreateWindowedBuffers'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174885,"/size":12,"@id":"`FindOutputCounts'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4688,"/size":29,"@id":"`dynamic initializer for 'IDHOT_CTRL_SNAPDESKTOP''"}
-{"/cfg_edges":[],"/instructions":[],"/rva":337677,"/size":32,"@id":"`std::vector<CDXGIEnumeratedMode,std::allocator<CDXGIEnumeratedMode> >::_Reallocate'::`1'::catch$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":170786,"/size":32,"@id":"`std::vector<std::pair<SAdapterDesc const *,unsigned int>,std::allocator<std::pair<SAdapterDesc const *,unsigned int> > >::_Reallocate'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":337565,"/size":32,"@id":"`std::vector<CDXGIEnumeratedMode,std::allocator<CDXGIEnumeratedMode> >::_Reallocate'::`1'::catch$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":171714,"/size":32,"@id":"`std::vector<std::pair<SAdapterDesc const *,unsigned int>,std::allocator<std::pair<SAdapterDesc const *,unsigned int> > >::_Reallocate'::`1'::catch$0"}

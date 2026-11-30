@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":111232,"/size":152,"@id":"??$_Uninit_copy@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@USOutputDesc@@@std@@@std@@@std@@PEAUSOutputDesc@@V?$allocator@USOutputDesc@@@2@@std@@YAPEAUSOutputDesc@@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@USOutputDesc@@@std@@@std@@@0@0PEAU1@AEAU?$_Wrap_alloc@V?$allocator@USOutputDesc@@@std@@@0@U_Nonscalar_ptr_iterator_tag@0@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":151956,"/size":117,"@id":"??__C@YAXPEAX0_KHP6AX00@ZP6AX0@Z@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":374576,"/size":413,"@id":"?EnumOutputByLuid@CDXGIFactory@@UEAAJU_LUID@@AEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":163872,"/size":16,"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@WNI@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":425600,"/size":196,"@id":"?StringCbCatA@@YAJPEAD_KPEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":337716,"/size":192,"@id":"?_Reserve@?$vector@UCDXGIEnumeratedMode@@V?$allocator@UCDXGIEnumeratedMode@@@std@@@std@@IEAAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":152884,"/size":117,"@id":"??__C@YAXPEAX0_KHP6AX00@ZP6AX0@Z@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":374464,"/size":413,"@id":"?EnumOutputByLuid@CDXGIFactory@@UEAAJU_LUID@@AEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":164800,"/size":16,"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@WNI@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":425488,"/size":196,"@id":"?StringCbCatA@@YAJPEAD_KPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":337604,"/size":192,"@id":"?_Reserve@?$vector@UCDXGIEnumeratedMode@@V?$allocator@UCDXGIEnumeratedMode@@@std@@@std@@IEAAX_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10704,"/size":1240,"@id":"DXGIReportAdapterConfiguration"}
-{"/cfg_edges":[],"/instructions":[],"/rva":332674,"/size":32,"@id":"`CDXGIOutput::GetModeList'::`1'::catch$6"}
-{"/cfg_edges":[],"/instructions":[],"/rva":332706,"/size":32,"@id":"`CDXGIOutput::GetModeList'::`1'::catch$7"}
+{"/cfg_edges":[],"/instructions":[],"/rva":332482,"/size":32,"@id":"`CDXGIOutput::GetModeList'::`1'::catch$6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":332514,"/size":32,"@id":"`CDXGIOutput::GetModeList'::`1'::catch$7"}

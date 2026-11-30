@@ -1,15 +1,15 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":290196,"/size":148,"@id":"??$StretchScanline@$09$0BM@@@YAXPEAEII0II@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":300216,"/size":192,"@id":"??$_Make_heap@PEAUCDXGIEnumeratedMode@@_JU1@U?$less@VCDXGIModeDesc@@@std@@@std@@YAXPEAUCDXGIEnumeratedMode@@0U?$less@VCDXGIModeDesc@@@0@PEA_J0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":290004,"/size":148,"@id":"??$StretchScanline@$09$0BM@@@YAXPEAEII0II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":300024,"/size":192,"@id":"??$_Make_heap@PEAUCDXGIEnumeratedMode@@_JU1@U?$less@VCDXGIModeDesc@@@std@@@std@@YAXPEAUCDXGIEnumeratedMode@@0U?$less@VCDXGIModeDesc@@@0@PEA_J0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":88300,"/size":56,"@id":"??$_Uninit_move@PEAUSAdapterDesc@@PEAU1@V?$allocator@USAdapterDesc@@@std@@U1@@std@@YAPEAUSAdapterDesc@@PEAU1@00AEAU?$_Wrap_alloc@V?$allocator@USAdapterDesc@@@std@@@0@0U_Nonscalar_ptr_iterator_tag@0@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":388884,"/size":60,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IHKAAAF@@@V?$Valid@$0IHKAAAB@@@VNoOp@@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@@@VDXGIContractHrBase@@@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":388772,"/size":60,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IHKAAAF@@@V?$Valid@$0IHKAAAB@@@VNoOp@@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@@@VDXGIContractHrBase@@@@QEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":131452,"/size":84,"@id":"??_G?$CComCachedTearOffObject@VCDXGISwapChainDWMLegacy@@@ATL@@QEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":394468,"/size":265,"@id":"?CreateFocusProxyWindow@CDXGISwapChain@@QEAAXAEBUtagRECT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":162816,"/size":16,"@id":"?GetDesc@CDXGISwapChain@@WHI@EAAJPEAUDXGI_SWAP_CHAIN_DESC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":394356,"/size":265,"@id":"?CreateFocusProxyWindow@CDXGISwapChain@@QEAAXAEBUtagRECT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":163744,"/size":16,"@id":"?GetDesc@CDXGISwapChain@@WHI@EAAJPEAUDXGI_SWAP_CHAIN_DESC@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":75040,"/size":196,"@id":"?RecordFeatureUsage@FeatureStateManager@details@wil@@QEAAXIW4wil_details_ServiceReportingKind@@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":267452,"/size":176,"@id":"?assign@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAAEAV12@PEBD_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":529732,"/size":272,"@id":"AslpFileMakeBinVersionAttributes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":461342,"/size":19,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":284765,"/size":12,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIOutput6>::SetPrivateDataHelper'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":418119,"/size":12,"@id":"`CDXGISwapChain::ReleaseUseBuffer'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":340989,"/size":32,"@id":"`std::_Tree<std::_Tmap_traits<_LUID,bool,std::less<_LUID>,std::allocator<std::pair<_LUID const ,bool> >,0> >::_Insert_nohint<std::pair<_LUID const ,bool> &,std::_Tree_node<std::pair<_LUID const ,bool>,void *> *>'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":151932,"/size":12,"@id":"wcsspn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":267260,"/size":176,"@id":"?assign@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAAEAV12@PEBD_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":529620,"/size":272,"@id":"AslpFileMakeBinVersionAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":461230,"/size":19,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":284573,"/size":12,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIOutput6>::SetPrivateDataHelper'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":418007,"/size":12,"@id":"`CDXGISwapChain::ReleaseUseBuffer'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":340877,"/size":32,"@id":"`std::_Tree<std::_Tmap_traits<_LUID,bool,std::less<_LUID>,std::allocator<std::pair<_LUID const ,bool> >,0> >::_Insert_nohint<std::pair<_LUID const ,bool> &,std::_Tree_node<std::pair<_LUID const ,bool>,void *> *>'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":152860,"/size":12,"@id":"wcsspn"}

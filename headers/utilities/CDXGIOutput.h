@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 77 member(s).
+// Reconstructed from dxgi.dll by Windissect. 78 member(s).
 class CDXGIOutput {
 public:
     // Category: Ctor | Source: PDB Internal
@@ -154,6 +154,9 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsRemoteXddmOutput@CDXGIOutput@@QEAA_NXZ
     bool IsRemoteXddmOutput();
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?ModeRotation@CDXGIOutput@@QEAA?AW4DXGI_MODE_ROTATION@@XZ
+    int ModeRotation();
     // Category: Method | Source: PDB Internal
     // Symbol: ?ModifyGammaControl@CDXGIOutput@@UEAAJPEBUDXGI_RGB@@0@Z
     virtual long ModifyGammaControl(DXGI_RGB const *, DXGI_RGB const *);

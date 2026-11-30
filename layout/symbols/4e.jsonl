@@ -1,21 +1,21 @@
-{"/rva":661704,"/size":0,"/vaddr":6443112648,"@id":"??_C@_0BC@HELPDOMD@D24_UNORM_S8_UINT@"}
+{"/rva":661848,"/size":0,"/vaddr":6443112792,"@id":"??_C@_0BC@HELPDOMD@D24_UNORM_S8_UINT@"}
 {"/rva":631544,"/size":0,"/vaddr":6443082488,"@id":"??_C@_0BE@MPJPGCEO@bad?5file?5descriptor@"}
-{"/rva":696568,"/size":0,"/vaddr":6443147512,"@id":"??_C@_0BK@FFANNGGM@Failed?5to?5read?5value?5type@"}
-{"/rva":691272,"/size":0,"/vaddr":6443142216,"@id":"??_C@_0BO@GDMLKCJC@AslpFileQuery16BitDescription@"}
-{"/rva":706048,"/size":0,"/vaddr":6443156992,"@id":"??_C@_0BP@IONBCGJP@AslPathGetLongFileNameLongpath@"}
-{"/rva":687632,"/size":0,"/vaddr":6443138576,"@id":"??_C@_0CH@FEFABNLE@RtlNtPathNameToDosPathName?5fail@"}
+{"/rva":696680,"/size":0,"/vaddr":6443147624,"@id":"??_C@_0BK@FFANNGGM@Failed?5to?5read?5value?5type@"}
+{"/rva":691368,"/size":0,"/vaddr":6443142312,"@id":"??_C@_0BO@GDMLKCJC@AslpFileQuery16BitDescription@"}
+{"/rva":706152,"/size":0,"/vaddr":6443157096,"@id":"??_C@_0BP@IONBCGJP@AslPathGetLongFileNameLongpath@"}
+{"/rva":687600,"/size":0,"/vaddr":6443138544,"@id":"??_C@_0CH@FEFABNLE@RtlNtPathNameToDosPathName?5fail@"}
 {"/rva":636144,"/size":0,"/vaddr":6443087088,"@id":"??_C@_0M@NMJHHMC@WilError_02@"}
-{"/rva":366844,"/size":100,"/vaddr":6442817788,"@id":"?CloseAdapters@CDXGIFactory@@AEAAXAEAU_D3DKMT_ENUMADAPTERS2@@P6AJPEBU_D3DKMT_CLOSEADAPTER@@@Z@Z"}
+{"/rva":366732,"/size":100,"/vaddr":6442817676,"@id":"?CloseAdapters@CDXGIFactory@@AEAAXAEAU_D3DKMT_ENUMADAPTERS2@@P6AJPEBU_D3DKMT_CLOSEADAPTER@@@Z@Z"}
 {"/rva":111080,"/size":0,"/vaddr":6442562024,"@id":"?NTStatusToHResult@@YAJJ@Z"}
 {"/rva":40904,"/size":220,"/vaddr":6442491848,"@id":"?NonCachedIsRemoteDevice@@YA_JXZ"}
-{"/rva":165596,"/size":340,"/vaddr":6442616540,"@id":"?QueryUserSettings@@YAJW4DX_DATABASE_QUERY_TYPE@@PEAGIPEBGP6AXJPEBD3H@Z@Z"}
-{"/rva":335804,"/size":0,"/vaddr":6442786748,"@id":"?SetPrivateDataHelper@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGIFactory7@@@@IEAAJAEBU_GUID@@IPEBXI@Z"}
-{"/rva":426964,"/size":344,"/vaddr":6442877908,"@id":"?TransformDirtyRegions@CDXGISwapChain@@QEAAXAEAU_D3DKMT_DIRTYREGIONS@@PEBUtagRECT@@@Z"}
+{"/rva":166524,"/size":340,"/vaddr":6442617468,"@id":"?QueryUserSettings@@YAJW4DX_DATABASE_QUERY_TYPE@@PEAGIPEBGP6AXJPEBD3H@Z@Z"}
+{"/rva":335692,"/size":0,"/vaddr":6442786636,"@id":"?SetPrivateDataHelper@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGIFactory7@@@@IEAAJAEBU_GUID@@IPEBXI@Z"}
+{"/rva":426852,"/size":344,"/vaddr":6442877796,"@id":"?TransformDirtyRegions@CDXGISwapChain@@QEAAXAEAU_D3DKMT_DIRTYREGIONS@@PEBUtagRECT@@@Z"}
 {"/procedure_size":88,"/rva":47040,"/size":88,"/vaddr":6442497984,"@id":"CDXGISwapChain::GetMultiplaneOverlayCaps"}
 {"/procedure_size":128,"/rva":88528,"/size":128,"/vaddr":6442539472,"@id":"CompatValue"}
-{"/rva":670888,"/size":0,"/vaddr":6443121832,"@id":"IDXGISwapChain_GetDesc_Start"}
-{"/procedure_size":27,"/rva":336483,"/size":27,"/vaddr":6442787427,"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIFactory7>::SetPrivateDataHelper'::`1'::catch$13"}
-{"/procedure_size":12,"/rva":404717,"/size":12,"/vaddr":6442855661,"@id":"`GetContainedOutputHwnd'::`1'::dtor$0"}
-{"/procedure_size":78,"/rva":169448,"/size":78,"/vaddr":6442620392,"@id":"`std::_Uninit_move<SAdapterDesc *,SAdapterDesc *,std::allocator<SAdapterDesc>,SAdapterDesc>'::`1'::catch$1"}
-{"/rva":160102,"/size":12,"/vaddr":6442611046,"@id":"ceilf"}
-{"/rva":152109,"/size":12,"/vaddr":6442603053,"@id":"memmove"}
+{"/rva":671032,"/size":0,"/vaddr":6443121976,"@id":"IDXGISwapChain_GetDesc_Start"}
+{"/procedure_size":27,"/rva":336371,"/size":27,"/vaddr":6442787315,"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIFactory7>::SetPrivateDataHelper'::`1'::catch$13"}
+{"/procedure_size":12,"/rva":404605,"/size":12,"/vaddr":6442855549,"@id":"`GetContainedOutputHwnd'::`1'::dtor$0"}
+{"/procedure_size":78,"/rva":170376,"/size":78,"/vaddr":6442621320,"@id":"`std::_Uninit_move<SAdapterDesc *,SAdapterDesc *,std::allocator<SAdapterDesc>,SAdapterDesc>'::`1'::catch$1"}
+{"/rva":161030,"/size":12,"/vaddr":6442611974,"@id":"ceilf"}
+{"/rva":153037,"/size":12,"/vaddr":6442603981,"@id":"memmove"}

@@ -1,29 +1,29 @@
-{"/rva":287664,"/size":32,"/vaddr":6442738608,"@id":"??$EqualDMF@$01@@YA_NAEBUCDXGIEnumeratedMode@@0@Z"}
-{"/rva":270928,"/size":0,"/vaddr":6442721872,"@id":"??1?$CComPtr@UIUseCounted2@@@ATL@@QEAA@XZ"}
+{"/rva":287472,"/size":32,"/vaddr":6442738416,"@id":"??$EqualDMF@$01@@YA_NAEBUCDXGIEnumeratedMode@@0@Z"}
+{"/rva":270736,"/size":0,"/vaddr":6442721680,"@id":"??1?$CComPtr@UIUseCounted2@@@ATL@@QEAA@XZ"}
 {"/rva":17508,"/size":104,"/vaddr":6442468452,"@id":"??R?$unique_usecntptr_deleter@UIDXGIFenceInternal@@@@QEBAXPEAUIDXGIFenceInternal@@@Z"}
 {"/rva":595752,"/size":0,"/vaddr":6443046696,"@id":"??_7?$CComObject@VCDXGIAdapter@@@ATL@@6BIDXGIAdapter4@@@"}
-{"/rva":701168,"/size":0,"/vaddr":6443152112,"@id":"??_C@_0BF@OOLJGFD@SdbpFindMatchingName@"}
+{"/rva":701112,"/size":0,"/vaddr":6443152056,"@id":"??_C@_0BF@OOLJGFD@SdbpFindMatchingName@"}
 {"/rva":626432,"/size":0,"/vaddr":6443077376,"@id":"??_C@_0BJ@IANLECAO@D3DKMTDestroyPagingQueue@"}
-{"/rva":680200,"/size":0,"/vaddr":6443131144,"@id":"??_C@_0DH@LJHFJNG@QueryUserGlobalSettings?5called?5@"}
-{"/rva":674112,"/size":0,"/vaddr":6443125056,"@id":"??_C@_0DN@HLLAFLFA@Factory?5creation?5failed?3?5DXGIDe@"}
-{"/rva":661464,"/size":0,"/vaddr":6443112408,"@id":"??_C@_0O@FNPAAKMJ@R8G8B8A8_UINT@"}
+{"/rva":680216,"/size":0,"/vaddr":6443131160,"@id":"??_C@_0DH@LJHFJNG@QueryUserGlobalSettings?5called?5@"}
+{"/rva":674256,"/size":0,"/vaddr":6443125200,"@id":"??_C@_0DN@HLLAFLFA@Factory?5creation?5failed?3?5DXGIDe@"}
+{"/rva":661608,"/size":0,"/vaddr":6443112552,"@id":"??_C@_0O@FNPAAKMJ@R8G8B8A8_UINT@"}
 {"/rva":45792,"/size":92,"/vaddr":6442496736,"@id":"?AtlComPtrAssign@ATL@@YAPEAUIUnknown@@PEAPEAU2@PEAU2@@Z"}
 {"/rva":87468,"/size":52,"/vaddr":6442538412,"@id":"?Init@CComCriticalSection@ATL@@QEAAJXZ"}
-{"/rva":275148,"/size":1947,"/vaddr":6442726092,"@id":"?Initialize@CDXGIOutputDuplication@@QEAAJPEAUIUnknown@@PEAVCDXGIBaseAdapter@@PEAVCDXGIOutput@@AEBUDXGI_OUTDUPL_DESC@@IPEBW4DXGI_FORMAT@@I@Z"}
-{"/rva":456892,"/size":196,"/vaddr":6442907836,"@id":"?LogTakeOwnershipCall@CDXGITelemetryHelper@@QEAAXXZ"}
-{"/rva":410928,"/size":1716,"/vaddr":6442861872,"@id":"?PrepareWindowedBltPresent@CDXGISwapChain@@QEAA?AW4PresentPath@1@_N0IAEAV?$DXGITrack@J@@AEA_K@Z"}
+{"/rva":274956,"/size":1947,"/vaddr":6442725900,"@id":"?Initialize@CDXGIOutputDuplication@@QEAAJPEAUIUnknown@@PEAVCDXGIBaseAdapter@@PEAVCDXGIOutput@@AEBUDXGI_OUTDUPL_DESC@@IPEBW4DXGI_FORMAT@@I@Z"}
+{"/rva":456780,"/size":196,"/vaddr":6442907724,"@id":"?LogTakeOwnershipCall@CDXGITelemetryHelper@@QEAAXXZ"}
+{"/rva":410816,"/size":1716,"/vaddr":6442861760,"@id":"?PrepareWindowedBltPresent@CDXGISwapChain@@QEAA?AW4PresentPath@1@_N0IAEAV?$DXGITrack@J@@AEA_K@Z"}
 {"/rva":130096,"/size":16,"/vaddr":6442581040,"@id":"?Rotation@CSourceBits@@UEAA?AW4DXGI_MODE_ROTATION@@XZ"}
-{"/rva":351024,"/size":44,"/vaddr":6442801968,"@id":"?UnmarshalInterface@FtmBase@WRL@Microsoft@@UEAAJPEAUIStream@@AEBU_GUID@@PEAPEAX@Z"}
+{"/rva":350912,"/size":44,"/vaddr":6442801856,"@id":"?UnmarshalInterface@FtmBase@WRL@Microsoft@@UEAAJPEAUIStream@@AEBU_GUID@@PEAPEAX@Z"}
 {"/rva":129888,"/size":16,"/vaddr":6442580832,"@id":"?_GetEntries@?$CDXGIDeviceSubObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput6@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ"}
 {"/rva":72940,"/size":52,"/vaddr":6442523884,"@id":"?__private_GetVariant@?$Feature@U__WilFeatureTraits_Feature_DXGI_eFSE_Enablement_Policy@@@wil@@SA?AW4Variant_DXGI_eFSE_Enablement_Policy@@W4VariantReportingKind@2@_N@Z"}
 {"/procedure_size":222,"/rva":21312,"/size":222,"/vaddr":6442472256,"@id":"CDXGISwapChain::FlipPresentHandleTransform"}
 {"/rva":848128,"/size":0,"/vaddr":6443299072,"@id":"__imp_DwmpDxGetWindowSharedSurface"}
-{"/rva":153813,"/size":18,"/vaddr":6442604757,"@id":"__imp_load_MonitorFromRect"}
-{"/rva":154956,"/size":0,"/vaddr":6442605900,"@id":"__tailMerge_ext_ms_win_rtcore_gdi_object_l1_1_0_dll"}
-{"/procedure_size":12,"/rva":403215,"/size":12,"/vaddr":6442854159,"@id":"`CDXGISwapChain::FlipHybridPrimary'::`1'::dtor$3"}
-{"/procedure_size":12,"/rva":319924,"/size":12,"/vaddr":6442770868,"@id":"`CopySrcToStagingSurface'::`1'::dtor$1"}
-{"/procedure_size":32,"/rva":355181,"/size":32,"/vaddr":6442806125,"@id":"`std::vector<IDXGIResource *,std::allocator<IDXGIResource *> >::_Reallocate'::`1'::catch$0"}
+{"/rva":154741,"/size":18,"/vaddr":6442605685,"@id":"__imp_load_MonitorFromRect"}
+{"/rva":155884,"/size":0,"/vaddr":6442606828,"@id":"__tailMerge_ext_ms_win_rtcore_gdi_object_l1_1_0_dll"}
+{"/procedure_size":12,"/rva":403103,"/size":12,"/vaddr":6442854047,"@id":"`CDXGISwapChain::FlipHybridPrimary'::`1'::dtor$3"}
+{"/procedure_size":12,"/rva":319732,"/size":12,"/vaddr":6442770676,"@id":"`CopySrcToStagingSurface'::`1'::dtor$1"}
+{"/procedure_size":32,"/rva":355069,"/size":32,"/vaddr":6442806013,"@id":"`std::vector<IDXGIResource *,std::allocator<IDXGIResource *> >::_Reallocate'::`1'::catch$0"}
 {"/procedure_size":94,"/rva":54032,"/size":94,"/vaddr":6442504976,"@id":"std::_List_alloc<0,std::_List_base_types<NotificationRegistry::NotificationRecord,std::allocator<NotificationRegistry::NotificationRecord> > >::_Buynode0"}
-{"/procedure_size":30,"/rva":143980,"/size":30,"/vaddr":6442594924,"@id":"std::_Uninit_move<DISPLAYCONFIG_PATH_INFO *,DISPLAYCONFIG_PATH_INFO *,std::allocator<DISPLAYCONFIG_PATH_INFO>,DISPLAYCONFIG_PATH_INFO>"}
+{"/procedure_size":30,"/rva":144908,"/size":30,"/vaddr":6442595852,"@id":"std::_Uninit_move<DISPLAYCONFIG_PATH_INFO *,DISPLAYCONFIG_PATH_INFO *,std::allocator<DISPLAYCONFIG_PATH_INFO>,DISPLAYCONFIG_PATH_INFO>"}
 {"/procedure_size":132,"/rva":68996,"/size":132,"/vaddr":6442519940,"@id":"wil::details_abi::UsageIndexes::Record"}
-{"/procedure_size":38,"/rva":262496,"/size":38,"/vaddr":6442713440,"@id":"wistd::__function::__func<<lambda_8db0ce862824541f40dfb767113f1e28>,bool __cdecl(void *,unsigned __int64,void *,unsigned __int64,unsigned int)>::`scalar deleting destructor'"}
+{"/procedure_size":38,"/rva":262304,"/size":38,"/vaddr":6442713248,"@id":"wistd::__function::__func<<lambda_8db0ce862824541f40dfb767113f1e28>,bool __cdecl(void *,unsigned __int64,void *,unsigned __int64,unsigned int)>::`scalar deleting destructor'"}
