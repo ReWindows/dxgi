@@ -1,21 +1,21 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":276704,"/size":48,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0MAAAAAAN@@@V?$Valid@$0MAAAACLG@@@V?$Valid@$0MAAAAABH@@@V?$Valid@$0MAAAAAKL@@@V?$Valid@$0MAAAAACC@@@V?$Valid@$0MAAAAALL@@@V?$Valid@$0IAAAAACF@@@V?$Valid@$0MAAAAHBI@@@V?$Valid@$0MABOADED@@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@@@@@YAII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":649552,"/size":40,"@id":"??1?$CComPtrBase@UIDSRSuperResUpscaler@@@ATL@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":434068,"/size":168,"@id":"??1CDXGIOutputDuplication@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":548768,"/size":32,"@id":"?QueryInterface@?$CComObject@VCDXGIAdapter@@@ATL@@WENA@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":651024,"/size":40,"@id":"??1?$CComPtrBase@UIDSRSuperResUpscaler@@@ATL@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":434004,"/size":168,"@id":"??1CDXGIOutputDuplication@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":548704,"/size":32,"@id":"?QueryInterface@?$CComObject@VCDXGIAdapter@@@ATL@@WENA@EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":263460,"/size":136,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_WindowedSwapEffectUpgradeToggle@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":341940,"/size":108,"@id":"?_Tidy@?$vector@UDISPLAYCONFIG_MODE_INFO@@V?$allocator@UDISPLAYCONFIG_MODE_INFO@@@std@@@std@@AEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":397728,"/size":12,"@id":"ATL::`dynamic atexit destructor for '_AtlComModule''"}
-{"/cfg_edges":[],"/instructions":[],"/rva":700264,"/size":220,"@id":"AslpFileGetChecksum"}
-{"/cfg_edges":[],"/instructions":[],"/rva":290760,"/size":160,"@id":"SdbReadQWORDTag"}
-{"/cfg_edges":[],"/instructions":[],"/rva":286560,"/size":400,"@id":"SdbpGetStringTableItemFromStringRef"}
-{"/cfg_edges":[],"/instructions":[],"/rva":467797,"/size":12,"@id":"SysAllocString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":458505,"/size":139,"@id":"__imp_load_DCompositionCreateSurfaceHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":459834,"/size":139,"@id":"__imp_load_GetDeviceCaps"}
-{"/cfg_edges":[],"/instructions":[],"/rva":444364,"/size":64,"@id":"__scrt_initialize_crt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":730355,"/size":54,"@id":"`CDXGIFactory::CreateOutputFromHandle'::`1'::catch$9"}
-{"/cfg_edges":[],"/instructions":[],"/rva":730659,"/size":12,"@id":"`CDXGIFactory::OnAltEnter'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":728606,"/size":12,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIOutput6>::SetPrivateDataHelper'::`1'::dtor$3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":729639,"/size":16,"@id":"`CLazyModule::DCompositionInfo::DCompositionInfo'::`1'::dtor$8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":724620,"/size":12,"@id":"`CMTUseCountedObject<CDXGISwapChainDWMClass<CDXGISwapChainDWMLegacy> >::CMTUseCountedObject<CDXGISwapChainDWMClass<CDXGISwapChainDWMLegacy> >'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":719202,"/size":39,"@id":"`GetSwapChainFromHwnd'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":730993,"/size":12,"@id":"`std::_Tree<std::_Tmap_traits<std::pair<_LUID,unsigned __int64>,IDXGILightweightDevice *,std::less<std::pair<_LUID,unsigned __int64> >,std::allocator<std::pair<std::pair<_LUID,unsigned __int64> const ,IDXGILightweightDevice *> >,0> >::_Emplace<std::pair<std::pair<_LUID,unsigned __int64>,IDXGILightweightDevice *> >'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":341700,"/size":108,"@id":"?_Tidy@?$vector@UDISPLAYCONFIG_MODE_INFO@@V?$allocator@UDISPLAYCONFIG_MODE_INFO@@@std@@@std@@AEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":397488,"/size":12,"@id":"ATL::`dynamic atexit destructor for '_AtlComModule''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":701736,"/size":220,"@id":"AslpFileGetChecksum"}
+{"/cfg_edges":[],"/instructions":[],"/rva":292036,"/size":160,"@id":"SdbReadQWORDTag"}
+{"/cfg_edges":[],"/instructions":[],"/rva":287944,"/size":400,"@id":"SdbpGetStringTableItemFromStringRef"}
+{"/cfg_edges":[],"/instructions":[],"/rva":467733,"/size":12,"@id":"SysAllocString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":458441,"/size":139,"@id":"__imp_load_DCompositionCreateSurfaceHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":459770,"/size":139,"@id":"__imp_load_GetDeviceCaps"}
+{"/cfg_edges":[],"/instructions":[],"/rva":444300,"/size":64,"@id":"__scrt_initialize_crt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":731827,"/size":54,"@id":"`CDXGIFactory::CreateOutputFromHandle'::`1'::catch$9"}
+{"/cfg_edges":[],"/instructions":[],"/rva":732131,"/size":12,"@id":"`CDXGIFactory::OnAltEnter'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":730078,"/size":12,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIOutput6>::SetPrivateDataHelper'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":731111,"/size":16,"@id":"`CLazyModule::DCompositionInfo::DCompositionInfo'::`1'::dtor$8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":726092,"/size":12,"@id":"`CMTUseCountedObject<CDXGISwapChainDWMClass<CDXGISwapChainDWMLegacy> >::CMTUseCountedObject<CDXGISwapChainDWMClass<CDXGISwapChainDWMLegacy> >'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":720674,"/size":39,"@id":"`GetSwapChainFromHwnd'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":732465,"/size":12,"@id":"`std::_Tree<std::_Tmap_traits<std::pair<_LUID,unsigned __int64>,IDXGILightweightDevice *,std::less<std::pair<_LUID,unsigned __int64> >,std::allocator<std::pair<std::pair<_LUID,unsigned __int64> const ,IDXGILightweightDevice *> >,0> >::_Emplace<std::pair<std::pair<_LUID,unsigned __int64>,IDXGILightweightDevice *> >'::`1'::dtor$2"}

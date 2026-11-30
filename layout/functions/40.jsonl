@@ -1,15 +1,15 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":303212,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_OPENSYNCOBJECTFROMNTHANDLE2 *)>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":300628,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_UNLOCK2 const *)>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":302972,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_OPENSYNCOBJECTFROMNTHANDLE2 *)>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":300388,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_UNLOCK2 const *)>"}
 {"/cfg_edges":[],"/instructions":[],"/rva":89884,"/size":100,"@id":"??$_Move_backward_unchecked@PEAUSAdapterDesc@@PEAU1@@std@@YAPEAUSAdapterDesc@@PEAU1@00@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":440744,"/size":56,"@id":"??1?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGILightweightDevice@@@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":391860,"/size":16,"@id":"??1?$pair@U_GUID@@VCPrivateData@@@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":440680,"/size":56,"@id":"??1?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGILightweightDevice@@@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":391620,"/size":16,"@id":"??1?$pair@U_GUID@@VCPrivateData@@@std@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":223316,"/size":108,"@id":"??1CETWEvent_IDXGIOutput_GetFrameStatistics@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":378884,"/size":20,"@id":"??A?$vector@UDISPLAYCONFIG_MODE_INFO@@V?$allocator@UDISPLAYCONFIG_MODE_INFO@@@std@@@std@@QEAAAEAUDISPLAYCONFIG_MODE_INFO@@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":538248,"/size":1144,"@id":"?CheckOcclusion@CDXGIFactory@@SAJPEAUHWND__@@0PEA_N1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":561680,"/size":64,"@id":"?GetFrameStatisticsPartner@CDXGISwapChain@@UEAAJPEAUDXGI_FRAME_STATISTICS_PARTNER@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":378644,"/size":20,"@id":"??A?$vector@UDISPLAYCONFIG_MODE_INFO@@V?$allocator@UDISPLAYCONFIG_MODE_INFO@@@std@@@std@@QEAAAEAUDISPLAYCONFIG_MODE_INFO@@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":538184,"/size":1144,"@id":"?CheckOcclusion@CDXGIFactory@@SAJPEAUHWND__@@0PEA_N1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":561616,"/size":64,"@id":"?GetFrameStatisticsPartner@CDXGISwapChain@@UEAAJPEAUDXGI_FRAME_STATISTICS_PARTNER@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":183948,"/size":596,"@id":"?PrepUser@CPrepWin32Sentinel@CDXGISwapChain@@AEAAJAEBUDXGI_OUTPUT_DESC@@PEBVCDXGIModeDesc@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":553472,"/size":104,"@id":"?fallback_RoOriginateLanguageException@hresult_error@winrt@@CAHHPEAX0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":462984,"/size":84,"@id":"IsShell_IsLockedPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":724455,"/size":12,"@id":"`CDXGIIndirectSwapChain::Create'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":725029,"/size":65,"@id":"`CDXGIOutput::DuplicateOutputInternal'::`1'::catch$5"}
-{"/cfg_edges":[],"/instructions":[],"/rva":724509,"/size":40,"@id":"`std::vector<HDRConvertCb *,std::allocator<HDRConvertCb *> >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":553408,"/size":104,"@id":"?fallback_RoOriginateLanguageException@hresult_error@winrt@@CAHHPEAX0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":462920,"/size":84,"@id":"IsShell_IsLockedPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":725927,"/size":12,"@id":"`CDXGIIndirectSwapChain::Create'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":726501,"/size":65,"@id":"`CDXGIOutput::DuplicateOutputInternal'::`1'::catch$5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":725981,"/size":40,"@id":"`std::vector<HDRConvertCb *,std::allocator<HDRConvertCb *> >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$0"}

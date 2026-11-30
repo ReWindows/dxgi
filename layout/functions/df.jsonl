@@ -1,16 +1,16 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":315560,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_OPENSYNCOBJECTFROMNTHANDLE *)>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":315320,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_OPENSYNCOBJECTFROMNTHANDLE *)>"}
 {"/cfg_edges":[],"/instructions":[],"/rva":277084,"/size":264,"@id":"??0CDXGIOutputDuplication@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":510256,"/size":80,"@id":"??_E?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$Implements@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$ITypedEventHandler@PEAVCompositorController@Core@Composition@UI@Windows@@PEAUIInspectable@@@Foundation@Windows@@VFtmBase@23@@23@@WRL@Microsoft@@UEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":537648,"/size":16,"@id":"?AddRef@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@WBA@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":441160,"/size":88,"@id":"?GetDeviceFlipExSemaphoreHandle@CDXGISwapChain@@QEAAPEAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":563152,"/size":192,"@id":"?GetSourceRect@CDXGISwapChain@@UEAAJPEAUtagRECT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":419156,"/size":92,"@id":"?InitializeDX12InterfaceSupport@CDXGISwapChain@@AEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":550928,"/size":32,"@id":"?Release@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WKI@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":394672,"/size":64,"@id":"?SetEffectTypeUserMode@DXGI_EFFECT_STATE@@QEAAXEW4DXGI_EFFECT_MODE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":510192,"/size":80,"@id":"??_E?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$Implements@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$ITypedEventHandler@PEAVCompositorController@Core@Composition@UI@Windows@@PEAUIInspectable@@@Foundation@Windows@@VFtmBase@23@@23@@WRL@Microsoft@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":537584,"/size":16,"@id":"?AddRef@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@WBA@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":441096,"/size":88,"@id":"?GetDeviceFlipExSemaphoreHandle@CDXGISwapChain@@QEAAPEAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":563088,"/size":192,"@id":"?GetSourceRect@CDXGISwapChain@@UEAAJPEAUtagRECT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":418916,"/size":92,"@id":"?InitializeDX12InterfaceSupport@CDXGISwapChain@@AEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":550864,"/size":32,"@id":"?Release@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WKI@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":394432,"/size":64,"@id":"?SetEffectTypeUserMode@DXGI_EFFECT_STATE@@QEAAXEW4DXGI_EFFECT_MODE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":164656,"/size":128,"@id":"?SetMetaData@CDXGIIndirectSwapChain@@UEAAJIPEAXH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":426416,"/size":304,"@id":"?WaitForIdle@EffectsInfo@CDXGISwapChain@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":440800,"/size":56,"@id":"AslPathGetFileNamePart"}
-{"/cfg_edges":[],"/instructions":[],"/rva":281896,"/size":83,"@id":"RtlStringCopyWorkerW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":693948,"/size":40,"@id":"RtlUShortAdd"}
-{"/cfg_edges":[],"/instructions":[],"/rva":459695,"/size":139,"@id":"__imp_load_SelectObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":728438,"/size":44,"@id":"`std::vector<CDestructionNotifier::CallbackRecord,std::allocator<CDestructionNotifier::CallbackRecord> >::_Emplace_reallocate<CDestructionNotifier::CallbackRecord>'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":426356,"/size":300,"@id":"?WaitForIdle@EffectsInfo@CDXGISwapChain@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":440736,"/size":56,"@id":"AslPathGetFileNamePart"}
+{"/cfg_edges":[],"/instructions":[],"/rva":292672,"/size":83,"@id":"RtlStringCopyWorkerW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":695420,"/size":40,"@id":"RtlUShortAdd"}
+{"/cfg_edges":[],"/instructions":[],"/rva":459631,"/size":139,"@id":"__imp_load_SelectObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":729910,"/size":44,"@id":"`std::vector<CDestructionNotifier::CallbackRecord,std::allocator<CDestructionNotifier::CallbackRecord> >::_Emplace_reallocate<CDestructionNotifier::CallbackRecord>'::`1'::catch$0"}

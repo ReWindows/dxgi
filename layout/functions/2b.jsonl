@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":494780,"/size":184,"@id":"??0CETWEvent_IDXGIOutput_GetDisplaySurfaceData@@QEAA@PEAXPEAUIDXGISurface@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":457296,"/size":32,"@id":"?CopyF7@CDetourDis@@IEAAPEAEPEBUCOPYENTRY@1@PEAE1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":494716,"/size":184,"@id":"??0CETWEvent_IDXGIOutput_GetDisplaySurfaceData@@QEAA@PEAXPEAUIDXGISurface@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":457232,"/size":32,"@id":"?CopyF7@CDetourDis@@IEAAPEAEPEBUCOPYENTRY@1@PEAE1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":17568,"/size":624,"@id":"?FillModeDescFromDesktopWithKernel@CDXGIOutput@@QEAAXPEAUDXGI_MODE_DESC1@@PEAW4DXGI_MODE_ROTATION@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":545392,"/size":16,"@id":"?GetFrameStatistics@CDXGISwapChain@@WHI@EAAJPEAUDXGI_FRAME_STATISTICS@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":545328,"/size":16,"@id":"?GetFrameStatistics@CDXGISwapChain@@WHI@EAAJPEAUDXGI_FRAME_STATISTICS@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":138836,"/size":88,"@id":"?GetPathId@CDXGIOutput@@QEAAIXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":550368,"/size":32,"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@WMI@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":550304,"/size":32,"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@WMI@EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":224000,"/size":336,"@id":"?WaitForVBlank@CDXGIOutput@@UEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":409840,"/size":272,"@id":"?WorkerThread@?$ThreadAffinitizedWorkerThread@W4MUTEX_COMMANDS@@@@KAKPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":370000,"/size":112,"@id":"?wil_details_GetKernelBaseProcAddress@@YAP6A_JXZPEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":733523,"/size":12,"@id":"`CSREffectDx12::InitializeSREngine'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":409600,"/size":272,"@id":"?WorkerThread@?$ThreadAffinitizedWorkerThread@W4MUTEX_COMMANDS@@@@KAKPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":369760,"/size":112,"@id":"?wil_details_GetKernelBaseProcAddress@@YAP6A_JXZPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":734995,"/size":12,"@id":"`CSREffectDx12::InitializeSREngine'::`1'::dtor$0"}

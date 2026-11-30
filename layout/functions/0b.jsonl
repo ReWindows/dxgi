@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":489680,"/size":276,"@id":"??$StretchScanline@$0FH@$0FH@@@YAXPEAEII0II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":489616,"/size":276,"@id":"??$StretchScanline@$0FH@$0FH@@@YAXPEAEII0II@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":61872,"/size":32,"@id":"?IsIndirectOutput@CDXGIOutput@@QEAA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":693828,"/size":120,"@id":"RtlStringCbCopyNW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":722470,"/size":12,"@id":"`CDXGIOutput::GetOwnerDevice'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":371104,"/size":35,"@id":"`dynamic initializer for 's_ConstantBuffer''"}
-{"/cfg_edges":[],"/instructions":[],"/rva":733237,"/size":56,"@id":"`std::vector<wistd::unique_ptr<void,wil::virtualalloc_deleter>,std::allocator<wistd::unique_ptr<void,wil::virtualalloc_deleter> > >::_Emplace_reallocate<wistd::unique_ptr<void,wil::virtualalloc_deleter> >'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":447632,"/size":12,"@id":"memset"}
+{"/cfg_edges":[],"/instructions":[],"/rva":695300,"/size":120,"@id":"RtlStringCbCopyNW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":723942,"/size":12,"@id":"`CDXGIOutput::GetOwnerDevice'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":370864,"/size":35,"@id":"`dynamic initializer for 's_ConstantBuffer''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":734709,"/size":56,"@id":"`std::vector<wistd::unique_ptr<void,wil::virtualalloc_deleter>,std::allocator<wistd::unique_ptr<void,wil::virtualalloc_deleter> > >::_Emplace_reallocate<wistd::unique_ptr<void,wil::virtualalloc_deleter> >'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":447568,"/size":12,"@id":"memset"}

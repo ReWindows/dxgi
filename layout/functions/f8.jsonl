@@ -1,17 +1,17 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":301996,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(D3DDDI_RESERVEGPUVIRTUALADDRESS *)>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":347756,"/size":44,"@id":"??0ModuleLockHelper@ATL@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":346524,"/size":220,"@id":"??1?$CComObject@VCDXGIFactory@@@ATL@@UEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":301756,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(D3DDDI_RESERVEGPUVIRTUALADDRESS *)>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":347516,"/size":44,"@id":"??0ModuleLockHelper@ATL@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":346284,"/size":220,"@id":"??1?$CComObject@VCDXGIFactory@@@ATL@@UEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":28224,"/size":72,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAHAAFH@@@V?$Valid@$0IIHKAACG@@@V?$Valid@$0IIHKAACH@@@V?$Valid@$0IIHKAAAB@@@VNoOp@@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@@@VDXGIContractHrBase@@@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":481104,"/size":64,"@id":"??_E?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":481040,"/size":64,"@id":"??_E?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@UEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":234704,"/size":64,"@id":"??_E?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@UEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":232320,"/size":48,"@id":"?ConvertInvalidPresentCountToZero@CDXGISwapChain@@IEBAII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":395696,"/size":276,"@id":"?FindClosestMatchingMode@CDXGIOutput@@UEAAJPEBUDXGI_MODE_DESC@@PEAU2@PEAUIUnknown@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":591696,"/size":160,"@id":"?GetPrivateData@CD3D12Resource@@UEAAJAEBU_GUID@@PEAIPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":677824,"/size":720,"@id":"?InitializeSREngine@CSREffectDx12@@AEAAJAEBUDXGI_EFFECT_DATA_UPSCALER_IN@@AEAUDXGI_EFFECT_DATA_UPSCALER_OUT@@PEAPEAUIDSRSuperResEngine@@PEAPEAUIDSRSuperResUpscaler@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":581400,"/size":228,"@id":"?LogHighDpiCompatShimEvent_Worker@CDXGITelemetryHelper@@AEAAXW4DXGI_TLM_HIGH_DPI_SHIM_API@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":395456,"/size":276,"@id":"?FindClosestMatchingMode@CDXGIOutput@@UEAAJPEBUDXGI_MODE_DESC@@PEAU2@PEAUIUnknown@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":591632,"/size":160,"@id":"?GetPrivateData@CD3D12Resource@@UEAAJAEBU_GUID@@PEAIPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":679296,"/size":720,"@id":"?InitializeSREngine@CSREffectDx12@@AEAAJAEBUDXGI_EFFECT_DATA_UPSCALER_IN@@AEAUDXGI_EFFECT_DATA_UPSCALER_OUT@@PEAPEAUIDSRSuperResEngine@@PEAPEAUIDSRSuperResUpscaler@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":581336,"/size":228,"@id":"?LogHighDpiCompatShimEvent_Worker@CDXGITelemetryHelper@@AEAAXW4DXGI_TLM_HIGH_DPI_SHIM_API@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":25488,"/size":584,"@id":"?PresentFullscreenFlip@CDXGISwapChain@@AEAAJPEAUIDXGIResource@@0IIPEAU_D3DKMT_PRESENT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":339840,"/size":16,"@id":"?RecordHRESULTAlways@@YAXJPEBD0H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":683196,"/size":312,"@id":"AslEnvGetSysNativeDirPathForGuestBuf"}
-{"/cfg_edges":[],"/instructions":[],"/rva":465375,"/size":139,"@id":"__imp_load_RoGetMatchingRestrictedErrorInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":447832,"/size":104,"@id":"_vsnprintf"}
-{"/cfg_edges":[],"/instructions":[],"/rva":731588,"/size":19,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$10"}
+{"/cfg_edges":[],"/instructions":[],"/rva":339600,"/size":16,"@id":"?RecordHRESULTAlways@@YAXJPEBD0H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":684668,"/size":312,"@id":"AslEnvGetSysNativeDirPathForGuestBuf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":465311,"/size":139,"@id":"__imp_load_RoGetMatchingRestrictedErrorInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":447768,"/size":104,"@id":"_vsnprintf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":733060,"/size":19,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$10"}

@@ -1,17 +1,17 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":484880,"/size":96,"@id":"??$Sample@$0FI@@@YAXPEAEPEAM@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":399344,"/size":224,"@id":"??0CETWEvent_IDXGISwapChain_SetFullscreenState@@QEAA@PEAXHPEAUIDXGIOutput@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":484816,"/size":96,"@id":"??$Sample@$0FI@@@YAXPEAEPEAM@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":399104,"/size":224,"@id":"??0CETWEvent_IDXGISwapChain_SetFullscreenState@@QEAA@PEAXHPEAUIDXGIOutput@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":238164,"/size":60,"@id":"??1?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGIFactory7@@@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":509776,"/size":40,"@id":"??1DCompositionSprite@CLazyModule@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":445192,"/size":116,"@id":"??__C@YAXPEAX0_K1P6AX00@ZP6AX0@Z@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":509712,"/size":40,"@id":"??1DCompositionSprite@CLazyModule@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":445128,"/size":116,"@id":"??__C@YAXPEAX0_K1P6AX00@ZP6AX0@Z@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":229504,"/size":2296,"@id":"?CheckMultiplaneOverlaySupportInternal@CDXGISwapChain@@QEAAJPEAUIDXGIDeviceInternal3@@IPEBUDXGI_CHECK_MULTIPLANEOVERLAYSUPPORT_PLANE_INFO@@PEAH22@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":56932,"/size":32,"@id":"?IsRemoteXddmOutput@CDXGIOutput@@QEAA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":521556,"/size":716,"@id":"?LoadEffects@CModule@@QEAAJPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":330644,"/size":184,"@id":"?NumOutputs@CDXGIAdapter@@QEAAII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":474324,"/size":44,"@id":"?ResultStringSize@details@wil@@YA_KPEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":380252,"/size":200,"@id":"McTemplateU0pqqqqqq_EtwEventWriteTransfer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":347572,"/size":52,"@id":"ScopeExit<<lambda_cb495fc412b160a1037eb8bc6b3a731b> >::~ScopeExit<<lambda_cb495fc412b160a1037eb8bc6b3a731b> >"}
-{"/cfg_edges":[],"/instructions":[],"/rva":458891,"/size":18,"@id":"__imp_load_EnumDisplayDevicesW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":446140,"/size":16,"@id":"__scrt_get_dyn_tls_init_callback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":727256,"/size":12,"@id":"`CD3D12Device::GetCaps'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":723587,"/size":30,"@id":"`CDXGISwapChain::CPrepWin32Sentinel::~CPrepWin32Sentinel'::`1'::catch$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":721727,"/size":12,"@id":"`std::_Hash<std::_Umap_traits<SGuid,CPrivateData,std::_Uhash_compare<SGuid,std::hash<SGuid>,std::equal_to<SGuid> >,std::allocator<std::pair<SGuid const ,CPrivateData> >,0> >::emplace<std::pair<_GUID,CPrivateData> >'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":521492,"/size":716,"@id":"?LoadEffects@CModule@@QEAAJPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":330404,"/size":184,"@id":"?NumOutputs@CDXGIAdapter@@QEAAII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":474260,"/size":44,"@id":"?ResultStringSize@details@wil@@YA_KPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":380012,"/size":200,"@id":"McTemplateU0pqqqqqq_EtwEventWriteTransfer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":347332,"/size":52,"@id":"ScopeExit<<lambda_cb495fc412b160a1037eb8bc6b3a731b> >::~ScopeExit<<lambda_cb495fc412b160a1037eb8bc6b3a731b> >"}
+{"/cfg_edges":[],"/instructions":[],"/rva":458827,"/size":18,"@id":"__imp_load_EnumDisplayDevicesW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":446076,"/size":16,"@id":"__scrt_get_dyn_tls_init_callback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":728728,"/size":12,"@id":"`CD3D12Device::GetCaps'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":725059,"/size":30,"@id":"`CDXGISwapChain::CPrepWin32Sentinel::~CPrepWin32Sentinel'::`1'::catch$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":723199,"/size":12,"@id":"`std::_Hash<std::_Umap_traits<SGuid,CPrivateData,std::_Uhash_compare<SGuid,std::hash<SGuid>,std::equal_to<SGuid> >,std::allocator<std::pair<SGuid const ,CPrivateData> >,0> >::emplace<std::pair<_GUID,CPrivateData> >'::`1'::dtor$1"}

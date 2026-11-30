@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":309212,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_GETCONTEXTSCHEDULINGPRIORITY *)>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":303820,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_REGISTERTRIMNOTIFICATION *)>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":556032,"/size":16,"@id":"?AddRef@?$TComObject@VCD3D12Device@@@@W7EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":633376,"/size":72,"@id":"?Cleanup@WaitableFence@RenderPassDx12@@QEAAX_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":502688,"/size":224,"@id":"?GetOwnerDevice@CDXGIOutput@@AEAAJPEAPEAUIDXGIDeviceInternal3@@PEAPEAUILockOwner@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":308972,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_GETCONTEXTSCHEDULINGPRIORITY *)>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":303580,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_REGISTERTRIMNOTIFICATION *)>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":555968,"/size":16,"@id":"?AddRef@?$TComObject@VCD3D12Device@@@@W7EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":634848,"/size":72,"@id":"?Cleanup@WaitableFence@RenderPassDx12@@QEAAX_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":502624,"/size":224,"@id":"?GetOwnerDevice@CDXGIOutput@@AEAAJPEAPEAUIDXGIDeviceInternal3@@PEAPEAUILockOwner@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":94380,"/size":68,"@id":"?Release@CrossAdapterFence@CDXGISwapChain@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":251256,"/size":248,"@id":"?ReportVariantUsageToService@details@wil@@YAXPEAUwil_details_FeatureReportingCache@@IHHPEBUFEATURE_LOGGED_TRAITS@@HEIW4wil_VariantReportingKind@@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":476604,"/size":100,"@id":"?reset@shared_buffer@details@wil@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":714812,"/size":108,"@id":"AslpFileLargeMapDelete"}
-{"/cfg_edges":[],"/instructions":[],"/rva":729227,"/size":40,"@id":"`CDXGIOutput::ModifyGammaControl'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":733577,"/size":12,"@id":"`WriteResourceToDisk'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":716966,"/size":40,"@id":"`std::vector<DISPLAYCONFIG_MODE_INFO,std::allocator<DISPLAYCONFIG_MODE_INFO> >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":476540,"/size":100,"@id":"?reset@shared_buffer@details@wil@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":716284,"/size":108,"@id":"AslpFileLargeMapDelete"}
+{"/cfg_edges":[],"/instructions":[],"/rva":730699,"/size":40,"@id":"`CDXGIOutput::ModifyGammaControl'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":735049,"/size":12,"@id":"`WriteResourceToDisk'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":718438,"/size":40,"@id":"`std::vector<DISPLAYCONFIG_MODE_INFO,std::allocator<DISPLAYCONFIG_MODE_INFO> >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$0"}

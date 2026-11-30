@@ -21,3 +21,4 @@
 {"@id":"DetourAttachEx","symbol_ids":["DetourAttachEx"]}
 {"@id":"_configure_narrow_argv","symbol_ids":["_configure_narrow_argv","_o__configure_narrow_argv"]}
 {"@id":"`CDXGIFactory::MakeWindowAssociation'::`1'::catch$8","symbol_ids":["`CDXGIFactory::MakeWindowAssociation'::`1'::catch$8"]}
+{"@id":"wil_details_FeatureStateCache_ReevaluateCachedFeatureEnabledState","symbol_ids":["wil_details_FeatureStateCache_ReevaluateCachedFeatureEnabledState"]}

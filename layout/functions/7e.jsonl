@@ -1,19 +1,19 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":493232,"/size":176,"@id":"??$WritePixel@$0BI@@@YAXPEAEPEBM@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":440224,"/size":40,"@id":"??1ScopedD3D12InternalDeviceChildCreation@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":497428,"/size":408,"@id":"?ConvertingRotatingStretchBlt@@YAXPEAVCSourceBits@@PEAUIDXGIResource@@PEBUSUBRESOURCE_BLT_MAP@@PEAUIDXGIFactory@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":493168,"/size":176,"@id":"??$WritePixel@$0BI@@@YAXPEAEPEBM@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":440160,"/size":40,"@id":"??1ScopedD3D12InternalDeviceChildCreation@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":497364,"/size":408,"@id":"?ConvertingRotatingStretchBlt@@YAXPEAVCSourceBits@@PEAUIDXGIResource@@PEBUSUBRESOURCE_BLT_MAP@@PEAUIDXGIFactory@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":253180,"/size":240,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_PresentationEffects@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":570512,"/size":32,"@id":"?GetPrivateData@CDXGISwapChainDWMLegacy@@UEAAJAEBU_GUID@@PEAIPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":369872,"/size":32,"@id":"?LOLeave@CLockOwner@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":570448,"/size":32,"@id":"?GetPrivateData@CDXGISwapChainDWMLegacy@@UEAAJAEBU_GUID@@PEAIPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":369632,"/size":32,"@id":"?LOLeave@CLockOwner@@UEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":13392,"/size":1024,"@id":"?PresentDWM@CDXGISwapChain@@UEAAJIIIPEBUtagRECT@@IPEBUDXGI_SCROLL_RECT@@PEAUIDXGIResource@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":250708,"/size":216,"@id":"?ReportVariantUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_WindowedSwapEffectUpgrade@@@details@wil@@QEAAX_NW4Variant_DXGI_WindowedSwapEffectUpgrade@@W4VariantReportingKind@3@_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":241464,"/size":240,"@id":"?SendStatusTelemetry@CDXGISwapChain@@IEBAX_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":681680,"/size":32,"@id":"?_Log_GetLastError@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":709260,"/size":524,"@id":"AslpFileMakeStringVersionAttributes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":717160,"/size":39,"@id":"`CDXGISwapChain::GetContainingOutputImpl'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":723366,"/size":12,"@id":"`CDXGISwapChain::ScenarioResizeTarget'::`1'::dtor$3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":333600,"/size":32,"@id":"`dynamic atexit destructor for 'SREffectRenderPassDx12::CDSRProvider::s_Instance''"}
-{"/cfg_edges":[],"/instructions":[],"/rva":716640,"/size":40,"@id":"`std::vector<SOutputDesc,std::allocator<SOutputDesc> >::_Emplace_reallocate<SOutputDesc const &>'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":716594,"/size":40,"@id":"`std::vector<std::pair<SAdapterDesc const *,unsigned int>,std::allocator<std::pair<SAdapterDesc const *,unsigned int> > >::_Emplace_reallocate<std::pair<SAdapterDesc const *,unsigned int> >'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":733175,"/size":56,"@id":"`std::vector<std::unique_ptr<SREffectRenderPassDx12::CShaderRenderPass,std::default_delete<SREffectRenderPassDx12::CShaderRenderPass> >,std::allocator<std::unique_ptr<SREffectRenderPassDx12::CShaderRenderPass,std::default_delete<SREffectRenderPassDx12::CShaderRenderPass> > > >::_Emplace_reallocate<std::unique_ptr<SREffectRenderPassDx12::CShaderRenderPass,std::default_delete<SREffectRenderPassDx12::CShaderRenderPass> > >'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":443168,"/size":128,"@id":"dllmain_crt_process_detach"}
-{"/cfg_edges":[],"/instructions":[],"/rva":653760,"/size":20,"@id":"wistd::__function::__func<<lambda_b326a604cb4376426c9e92a5480c926f>,void __cdecl(DXGI_EFFECT_CONFIG const &)>::__clone"}
+{"/cfg_edges":[],"/instructions":[],"/rva":683152,"/size":32,"@id":"?_Log_GetLastError@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":710732,"/size":524,"@id":"AslpFileMakeStringVersionAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":718632,"/size":39,"@id":"`CDXGISwapChain::GetContainingOutputImpl'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":724838,"/size":12,"@id":"`CDXGISwapChain::ScenarioResizeTarget'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":333360,"/size":32,"@id":"`dynamic atexit destructor for 'SREffectRenderPassDx12::CDSRProvider::s_Instance''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":718112,"/size":40,"@id":"`std::vector<SOutputDesc,std::allocator<SOutputDesc> >::_Emplace_reallocate<SOutputDesc const &>'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":718066,"/size":40,"@id":"`std::vector<std::pair<SAdapterDesc const *,unsigned int>,std::allocator<std::pair<SAdapterDesc const *,unsigned int> > >::_Emplace_reallocate<std::pair<SAdapterDesc const *,unsigned int> >'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":734647,"/size":56,"@id":"`std::vector<std::unique_ptr<SREffectRenderPassDx12::CShaderRenderPass,std::default_delete<SREffectRenderPassDx12::CShaderRenderPass> >,std::allocator<std::unique_ptr<SREffectRenderPassDx12::CShaderRenderPass,std::default_delete<SREffectRenderPassDx12::CShaderRenderPass> > > >::_Emplace_reallocate<std::unique_ptr<SREffectRenderPassDx12::CShaderRenderPass,std::default_delete<SREffectRenderPassDx12::CShaderRenderPass> > >'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":443104,"/size":128,"@id":"dllmain_crt_process_detach"}
+{"/cfg_edges":[],"/instructions":[],"/rva":655232,"/size":20,"@id":"wistd::__function::__func<<lambda_b326a604cb4376426c9e92a5480c926f>,void __cdecl(DXGI_EFFECT_CONFIG const &)>::__clone"}

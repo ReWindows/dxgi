@@ -1,18 +1,18 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":42448,"/size":140,"@id":"??$_Allocate@$0BA@U_Default_allocate_traits@std@@$0A@@std@@YAPEAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":508168,"/size":236,"@id":"??$_Try_emplace@AEBQEAUHWND__@@$$V@?$map@PEAUHWND__@@_NU?$less@PEAUHWND__@@@std@@V?$allocator@U?$pair@QEAUHWND__@@_N@std@@@3@@std@@AEAA?AU?$pair@PEAU?$_Tree_node@U?$pair@QEAUHWND__@@_N@std@@PEAX@std@@_N@1@AEBQEAUHWND__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":404628,"/size":768,"@id":"?Convert@CDXGISwapChainWrapper@@QEAAXPEAUIDXGIResource@@0PEAUISwapChainEffect@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":639648,"/size":176,"@id":"?Initialize@WaitableFence@RenderPassDx12@@QEAAJPEAUID3D12Device4@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":477928,"/size":152,"@id":"?IsEqualObject@?$CComPtrBase@UIDXGISurface@@@ATL@@QEAA_NPEAUIUnknown@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":322264,"/size":40,"@id":"?IsSoftware@SAdapterDesc@@QEBA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":508104,"/size":236,"@id":"??$_Try_emplace@AEBQEAUHWND__@@$$V@?$map@PEAUHWND__@@_NU?$less@PEAUHWND__@@@std@@V?$allocator@U?$pair@QEAUHWND__@@_N@std@@@3@@std@@AEAA?AU?$pair@PEAU?$_Tree_node@U?$pair@QEAUHWND__@@_N@std@@PEAX@std@@_N@1@AEBQEAUHWND__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":404388,"/size":768,"@id":"?Convert@CDXGISwapChainWrapper@@QEAAXPEAUIDXGIResource@@0PEAUISwapChainEffect@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":641120,"/size":176,"@id":"?Initialize@WaitableFence@RenderPassDx12@@QEAAJPEAUID3D12Device4@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477864,"/size":152,"@id":"?IsEqualObject@?$CComPtrBase@UIDXGISurface@@@ATL@@QEAA_NPEAUIUnknown@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":322024,"/size":40,"@id":"?IsSoftware@SAdapterDesc@@QEBA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":238872,"/size":88,"@id":"?RemoveObjectFromDebug@?$CLockedIndirectFactoryChild@VCDXGIAdapter@@@@IEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":390656,"/size":16,"@id":"?RetireUsage@CDXGIBaseAdapter@@UEAAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":688144,"/size":2972,"@id":"AslPathWildcardFindNext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":618000,"/size":192,"@id":"SdbpGetPathSystem"}
-{"/cfg_edges":[],"/instructions":[],"/rva":465900,"/size":18,"@id":"__imp_load_D3DKMTSetVidPnSourceHwProtection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":462948,"/size":18,"@id":"__imp_load_GetProcessDpiAwarenessInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":727238,"/size":12,"@id":"`CD3D12Device::GetAdapterKernelHandle'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":719478,"/size":12,"@id":"`CDXGIAdapter::RegisterHardwareContentProtectionTeardownStatusEvent'::`1'::dtor$4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":716711,"/size":12,"@id":"`CDXGIAdapter::SetOrdinalAndTakeRef'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":451792,"/size":118,"@id":"detour_is_imported"}
-{"/cfg_edges":[],"/instructions":[],"/rva":657004,"/size":25,"@id":"wil::details::lambda_call<<lambda_84b814b2e64ebfc89cbcb598b57c6b49> >::~lambda_call<<lambda_84b814b2e64ebfc89cbcb598b57c6b49> >"}
-{"/cfg_edges":[],"/instructions":[],"/rva":610584,"/size":132,"@id":"wil_details_FeatureReporting_ReportUsageToService"}
+{"/cfg_edges":[],"/instructions":[],"/rva":390416,"/size":16,"@id":"?RetireUsage@CDXGIBaseAdapter@@UEAAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":689616,"/size":2972,"@id":"AslPathWildcardFindNext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":619472,"/size":192,"@id":"SdbpGetPathSystem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":465836,"/size":18,"@id":"__imp_load_D3DKMTSetVidPnSourceHwProtection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":462884,"/size":18,"@id":"__imp_load_GetProcessDpiAwarenessInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":728710,"/size":12,"@id":"`CD3D12Device::GetAdapterKernelHandle'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":720950,"/size":12,"@id":"`CDXGIAdapter::RegisterHardwareContentProtectionTeardownStatusEvent'::`1'::dtor$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":718183,"/size":12,"@id":"`CDXGIAdapter::SetOrdinalAndTakeRef'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":451728,"/size":118,"@id":"detour_is_imported"}
+{"/cfg_edges":[],"/instructions":[],"/rva":658476,"/size":25,"@id":"wil::details::lambda_call<<lambda_84b814b2e64ebfc89cbcb598b57c6b49> >::~lambda_call<<lambda_84b814b2e64ebfc89cbcb598b57c6b49> >"}
+{"/cfg_edges":[],"/instructions":[],"/rva":610520,"/size":132,"@id":"wil_details_FeatureReporting_ReportUsageToService"}

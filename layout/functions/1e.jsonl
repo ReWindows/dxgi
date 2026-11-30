@@ -1,18 +1,18 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":306100,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_UNPINDIRECTFLIPRESOURCES const *)>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":305860,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_UNPINDIRECTFLIPRESOURCES const *)>"}
 {"/cfg_edges":[],"/instructions":[],"/rva":273120,"/size":48,"@id":"?<lambda_invoker_cdecl>@<lambda_1ad7ecfab602a777ecf020873216a663>@@CA@PEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":431296,"/size":160,"@id":"??$WritePixel@$0FH@@@YAXPEAEPEBM@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":593036,"/size":184,"@id":"??$_Find_lower_bound@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@?$_Tree@V?$_Tmap_traits@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V?$vector@KV?$allocator@K@std@@@2@U?$less@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@V?$allocator@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V?$vector@KV?$allocator@K@std@@@2@@std@@@2@$0A@@std@@@std@@IEBA?AU?$_Tree_find_result@PEAU?$_Tree_node@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V?$vector@KV?$allocator@K@std@@@2@@std@@PEAX@std@@@1@AEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":335148,"/size":68,"@id":"??$_Free_non_head@V?$allocator@U?$_List_node@UNotificationRecord@NotificationRegistry@@PEAX@std@@@std@@@?$_List_node@UNotificationRecord@NotificationRegistry@@PEAX@std@@SAXAEAV?$allocator@U?$_List_node@UNotificationRecord@NotificationRegistry@@PEAX@std@@@1@PEAU01@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":394544,"/size":32,"@id":"??1ProxyWindow@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":632544,"/size":52,"@id":"??_E?$_Ref_count_obj2@VCShaderResourceBuilderDx12@RenderPassDx12@@@std@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":431232,"/size":160,"@id":"??$WritePixel@$0FH@@@YAXPEAEPEBM@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":592972,"/size":184,"@id":"??$_Find_lower_bound@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@?$_Tree@V?$_Tmap_traits@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V?$vector@KV?$allocator@K@std@@@2@U?$less@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@V?$allocator@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V?$vector@KV?$allocator@K@std@@@2@@std@@@2@$0A@@std@@@std@@IEBA?AU?$_Tree_find_result@PEAU?$_Tree_node@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V?$vector@KV?$allocator@K@std@@@2@@std@@PEAX@std@@@1@AEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":334908,"/size":68,"@id":"??$_Free_non_head@V?$allocator@U?$_List_node@UNotificationRecord@NotificationRegistry@@PEAX@std@@@std@@@?$_List_node@UNotificationRecord@NotificationRegistry@@PEAX@std@@SAXAEAV?$allocator@U?$_List_node@UNotificationRecord@NotificationRegistry@@PEAX@std@@@1@PEAU01@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":394304,"/size":32,"@id":"??1ProxyWindow@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":634016,"/size":52,"@id":"??_E?$_Ref_count_obj2@VCShaderResourceBuilderDx12@RenderPassDx12@@@std@@UEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":120056,"/size":124,"@id":"?CreateInstance@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@SAXAEBUTConstructorArgs@CDXGISwapChain@@PEAUILockOwner@@PEAX2AEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":670188,"/size":176,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_DXGI_AutoSRVerticalTearing@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":545904,"/size":32,"@id":"?GetPrivateData@CDXGISwapChain@@WIA@EAAJAEBU_GUID@@PEAIPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":565456,"/size":136,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGIEnableFullScreenInRemoteSession@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":392032,"/size":36,"@id":"?UnRegister@CTelemetryHelper@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":671660,"/size":176,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_DXGI_AutoSRVerticalTearing@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":545840,"/size":32,"@id":"?GetPrivateData@CDXGISwapChain@@WIA@EAAJAEBU_GUID@@PEAIPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":565392,"/size":136,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGIEnableFullScreenInRemoteSession@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":391792,"/size":36,"@id":"?UnRegister@CTelemetryHelper@@UEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":202432,"/size":240,"@id":"?ValidModeDesc@@YA_NPEAUDXGI_MODE_DESC1@@PEAUIDXGIDeviceInternal3@@PEBDPEAUIDXGIFactory@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":529632,"/size":32,"@id":"?_Throw_tree_length_error@std@@YAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":360200,"/size":60,"@id":"?find@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEBA_KQEBD_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":732560,"/size":22,"@id":"SdbInitDatabaseEx$filt$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":444828,"/size":64,"@id":"_onexit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":529568,"/size":32,"@id":"?_Throw_tree_length_error@std@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":359960,"/size":60,"@id":"?find@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEBA_KQEBD_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":734032,"/size":22,"@id":"SdbInitDatabaseEx$filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":444764,"/size":64,"@id":"_onexit"}
 {"/cfg_edges":[],"/instructions":[],"/rva":263060,"/size":400,"@id":"wil_details_FeatureReporting_RecordUsageInCache"}

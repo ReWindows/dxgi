@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":543168,"/size":352,"@id":"?EnumOutputByLuid@CDXGIFactory@@UEAAJU_LUID@@AEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":543104,"/size":352,"@id":"?EnumOutputByLuid@CDXGIFactory@@UEAAJU_LUID@@AEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":265196,"/size":428,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_BufferUpgrades_DX12LDA@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":252556,"/size":192,"@id":"?GetCurrentVariantState@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_PresentationEffects@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":154888,"/size":64,"@id":"?ThrowFailure@@YAXJ@Z"}
@@ -6,5 +6,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":252428,"/size":72,"@id":"?__private_GetVariant@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_PresentationEffects@@@details@wil@@QEAA?AW4Variant_DXGI_PresentationEffects@@W4VariantReportingKind@3@_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":206944,"/size":3096,"@id":"DXGIReportAdapterConfiguration"}
 {"/cfg_edges":[],"/instructions":[],"/rva":92372,"/size":109,"@id":"GetSwapChainFromHwnd"}
-{"/cfg_edges":[],"/instructions":[],"/rva":434620,"/size":140,"@id":"McTemplateU0ppF6_EtwEventWriteTransfer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":730235,"/size":78,"@id":"`<lambda_c4e744bf58a35be5cf99c2ac25b6b249>::operator()'::`1'::catch$19"}
+{"/cfg_edges":[],"/instructions":[],"/rva":434556,"/size":140,"@id":"McTemplateU0ppF6_EtwEventWriteTransfer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":731707,"/size":78,"@id":"`<lambda_c4e744bf58a35be5cf99c2ac25b6b249>::operator()'::`1'::catch$19"}

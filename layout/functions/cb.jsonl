@@ -1,13 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":492888,"/size":152,"@id":"??$StretchScanline@$0FJ@$0FJ@@@YAXPEAEII0II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":492824,"/size":152,"@id":"??$StretchScanline@$0FJ@$0FJ@@@YAXPEAEII0II@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":183500,"/size":164,"@id":"??0CETWEvent_IDXGIOutput_ReleaseOwnership@@QEAA@PEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":352808,"/size":104,"@id":"?AtlComQIPtrAssign@ATL@@YAPEAUIUnknown@@PEAPEAU2@PEAU2@AEBU_GUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":352568,"/size":104,"@id":"?AtlComQIPtrAssign@ATL@@YAPEAUIUnknown@@PEAPEAU2@PEAU2@AEBU_GUID@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":42640,"/size":468,"@id":"?CompatString@@YAHPEBDPEA_KPEAD_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":361344,"/size":584,"@id":"?Convert@CHDRConverterDx12@@UEAAJPEAUIUnknown@@PEAUIDXGIResource@@II1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":327296,"/size":464,"@id":"?HrToNtStatus@details@wil@@YAJJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":481936,"/size":32,"@id":"?QueryInterface@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@WIA@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":564768,"/size":16,"@id":"?QueryInterface@?$TComObject@VCD3D12Device@@@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":281508,"/size":192,"@id":"AslPathToSystemPathBuf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":361104,"/size":584,"@id":"?Convert@CHDRConverterDx12@@UEAAJPEAUIUnknown@@PEAUIDXGIResource@@II1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":327056,"/size":464,"@id":"?HrToNtStatus@details@wil@@YAJJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":481872,"/size":32,"@id":"?QueryInterface@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@WIA@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":564704,"/size":16,"@id":"?QueryInterface@?$TComObject@VCD3D12Device@@@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":292764,"/size":192,"@id":"AslPathToSystemPathBuf"}
 {"/cfg_edges":[],"/instructions":[],"/rva":101808,"/size":52,"@id":"McGenEventUnregister_EtwEventUnregister"}
-{"/cfg_edges":[],"/instructions":[],"/rva":463412,"/size":139,"@id":"__imp_load_MsgWaitForMultipleObjects"}
-{"/cfg_edges":[],"/instructions":[],"/rva":732520,"/size":12,"@id":"`My_EnumDisplaySettingsExW'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":732402,"/size":40,"@id":"`std::vector<unsigned long,std::allocator<unsigned long> >::_Emplace_reallocate<unsigned long const &>'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":463348,"/size":139,"@id":"__imp_load_MsgWaitForMultipleObjects"}
+{"/cfg_edges":[],"/instructions":[],"/rva":733992,"/size":12,"@id":"`My_EnumDisplaySettingsExW'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":733874,"/size":40,"@id":"`std::vector<unsigned long,std::allocator<unsigned long> >::_Emplace_reallocate<unsigned long const &>'::`1'::catch$0"}

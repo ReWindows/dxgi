@@ -1,17 +1,17 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":369696,"/size":92,"@id":"??$_Erase_tree@V?$allocator@U?$_Tree_node@U?$pair@$$CBU_LUID@@H@std@@PEAX@std@@@std@@@?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBU_LUID@@H@std@@@std@@@std@@QEAAXAEAV?$allocator@U?$_Tree_node@U?$pair@$$CBU_LUID@@H@std@@PEAX@std@@@1@PEAU?$_Tree_node@U?$pair@$$CBU_LUID@@H@std@@PEAX@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":341148,"/size":208,"@id":"??$_Try_emplace@AEBU_LUID@@$$V@?$map@U_LUID@@HU?$less@U_LUID@@@std@@V?$allocator@U?$pair@$$CBU_LUID@@H@std@@@3@@std@@AEAA?AU?$pair@PEAU?$_Tree_node@U?$pair@$$CBU_LUID@@H@std@@PEAX@std@@_N@1@AEBU_LUID@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":533476,"/size":76,"@id":"??$get_activation_factory@UIDisplayMuxAppPreferenceFactory@Internal@Display@Devices@Windows@winrt@@@winrt@@YA?AUIDisplayMuxAppPreferenceFactory@Internal@Display@Devices@Windows@0@AEBUhstring@param@0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":369456,"/size":92,"@id":"??$_Erase_tree@V?$allocator@U?$_Tree_node@U?$pair@$$CBU_LUID@@H@std@@PEAX@std@@@std@@@?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBU_LUID@@H@std@@@std@@@std@@QEAAXAEAV?$allocator@U?$_Tree_node@U?$pair@$$CBU_LUID@@H@std@@PEAX@std@@@1@PEAU?$_Tree_node@U?$pair@$$CBU_LUID@@H@std@@PEAX@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":340908,"/size":208,"@id":"??$_Try_emplace@AEBU_LUID@@$$V@?$map@U_LUID@@HU?$less@U_LUID@@@std@@V?$allocator@U?$pair@$$CBU_LUID@@H@std@@@3@@std@@AEAA?AU?$pair@PEAU?$_Tree_node@U?$pair@$$CBU_LUID@@H@std@@PEAX@std@@_N@1@AEBU_LUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":533412,"/size":76,"@id":"??$get_activation_factory@UIDisplayMuxAppPreferenceFactory@Internal@Display@Devices@Windows@winrt@@@winrt@@YA?AUIDisplayMuxAppPreferenceFactory@Internal@Display@Devices@Windows@0@AEBUhstring@param@0@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":197144,"/size":196,"@id":"??0CDXGIModeDesc@@QEAA@AEBU_devicemodeW@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":537072,"/size":32,"@id":"?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WJI@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":379568,"/size":64,"@id":"?CreateCompositionSurface@CDXGISwapChain@@IEAAJPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":414320,"/size":48,"@id":"?Delete@?$CUseCountedObject@VCD3D12Fence@@@@SAXPEAV1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":330828,"/size":168,"@id":"?ETWWrite@CDXGIAdapter@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":317380,"/size":388,"@id":"?NotifyPerformanceMonitor@GPMHelper@@QEAAXPEBU_tlgProvider_t@@IU_LUID@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":331364,"/size":364,"@id":"?PrepareIndirectPresent@CDXGISwapChain@@AEAAJI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":537008,"/size":32,"@id":"?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WJI@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":379328,"/size":64,"@id":"?CreateCompositionSurface@CDXGISwapChain@@IEAAJPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":414080,"/size":48,"@id":"?Delete@?$CUseCountedObject@VCD3D12Fence@@@@SAXPEAV1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":330588,"/size":168,"@id":"?ETWWrite@CDXGIAdapter@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":317140,"/size":388,"@id":"?NotifyPerformanceMonitor@GPMHelper@@QEAAXPEBU_tlgProvider_t@@IU_LUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":331124,"/size":364,"@id":"?PrepareIndirectPresent@CDXGISwapChain@@AEAAJI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":255996,"/size":288,"@id":"?SetBuffer@RawUsageIndex@details_abi@wil@@QEAAXPEAX_K1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":506240,"/size":48,"@id":"?SetPrivateDataInterface@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGILightweightDevice@@@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":345484,"/size":756,"@id":"?SetupRenderState@CRenderPassQuad@RenderPassDx11@@AEAAJPEAUID3D11DeviceContext1@@IIPEAPEAUID3DDeviceContextState@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":520992,"/size":43,"@id":"Microsoft::WRL::Details::DelegateArgTraits<long (__cdecl Windows::Foundation::ITypedEventHandler_impl<Windows::Foundation::Internal::AggregateType<Windows::UI::Composition::Core::CompositorController *,Windows::UI::Composition::Core::ICompositorController *>,IInspectable *>::*)(Windows::UI::Composition::Core::ICompositorController *,IInspectable *)>::DelegateInvokeHelper<Microsoft::WRL::Implements<Microsoft::WRL::RuntimeClassFlags<2>,Windows::Foundation::ITypedEventHandler<Windows::UI::Composition::Core::CompositorController *,IInspectable *>,Microsoft::WRL::FtmBase>,<lambda_2fb88d9e1efb7a932300a94effb7b3bb> &,-1,Windows::UI::Composition::Core::ICompositorController *,IInspectable *>::Invoke"}
-{"/cfg_edges":[],"/instructions":[],"/rva":462513,"/size":18,"@id":"__imp_load_RegisterHotKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":447560,"/size":12,"@id":"_o_powf"}
-{"/cfg_edges":[],"/instructions":[],"/rva":720193,"/size":19,"@id":"`CDXGISwapChain::HybridInfo::HybridInfo'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":506176,"/size":48,"@id":"?SetPrivateDataInterface@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGILightweightDevice@@@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":345244,"/size":756,"@id":"?SetupRenderState@CRenderPassQuad@RenderPassDx11@@AEAAJPEAUID3D11DeviceContext1@@IIPEAPEAUID3DDeviceContextState@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":520928,"/size":43,"@id":"Microsoft::WRL::Details::DelegateArgTraits<long (__cdecl Windows::Foundation::ITypedEventHandler_impl<Windows::Foundation::Internal::AggregateType<Windows::UI::Composition::Core::CompositorController *,Windows::UI::Composition::Core::ICompositorController *>,IInspectable *>::*)(Windows::UI::Composition::Core::ICompositorController *,IInspectable *)>::DelegateInvokeHelper<Microsoft::WRL::Implements<Microsoft::WRL::RuntimeClassFlags<2>,Windows::Foundation::ITypedEventHandler<Windows::UI::Composition::Core::CompositorController *,IInspectable *>,Microsoft::WRL::FtmBase>,<lambda_2fb88d9e1efb7a932300a94effb7b3bb> &,-1,Windows::UI::Composition::Core::ICompositorController *,IInspectable *>::Invoke"}
+{"/cfg_edges":[],"/instructions":[],"/rva":462449,"/size":18,"@id":"__imp_load_RegisterHotKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":447496,"/size":12,"@id":"_o_powf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":721665,"/size":19,"@id":"`CDXGISwapChain::HybridInfo::HybridInfo'::`1'::dtor$1"}

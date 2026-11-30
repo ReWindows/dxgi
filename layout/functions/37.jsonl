@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":623280,"/size":56,"@id":"??1WaitableFence@RenderPassDx12@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":409776,"/size":52,"@id":"?AddRef@?$CUseCountedObject@VCD3D12Fence@@@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":511648,"/size":124,"@id":"?AtlCallTermFunc@ATL@@YAXPEAU_ATL_MODULE70@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":428608,"/size":32,"@id":"?QueryInterface@?$CComObject@VCDXGIOutputDuplication@@@ATL@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":624752,"/size":56,"@id":"??1WaitableFence@RenderPassDx12@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":409536,"/size":52,"@id":"?AddRef@?$CUseCountedObject@VCD3D12Fence@@@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":511584,"/size":124,"@id":"?AtlCallTermFunc@ATL@@YAXPEAU_ATL_MODULE70@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":428544,"/size":32,"@id":"?QueryInterface@?$CComObject@VCDXGIOutputDuplication@@@ATL@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":9136,"/size":416,"@id":"?SetColorSpace1@CDXGISwapChain@@UEAAJW4DXGI_COLOR_SPACE_TYPE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":505664,"/size":28,"@id":"?SetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGILightweightDevice@@@@UEAAJAEBU_GUID@@IPEBX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":368488,"/size":172,"@id":"McTemplateU0pqqZRZRx_EtwEventWriteTransfer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":466626,"/size":139,"@id":"__imp_load_QueryDirectXDatabaseConfig"}
-{"/cfg_edges":[],"/instructions":[],"/rva":730787,"/size":47,"@id":"`CDXGIFactory::OnPrintScreen'::`1'::catch$7"}
-{"/cfg_edges":[],"/instructions":[],"/rva":732969,"/size":12,"@id":"`std::_Tree_temp_node<std::allocator<std::_Tree_node<std::pair<unsigned long const ,std::function<void __cdecl(void)> >,void *> > >::_Tree_temp_node<std::allocator<std::_Tree_node<std::pair<unsigned long const ,std::function<void __cdecl(void)> >,void *> > ><std::pair<unsigned long,std::function<void __cdecl(void)> > >'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":505600,"/size":28,"@id":"?SetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGILightweightDevice@@@@UEAAJAEBU_GUID@@IPEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":368248,"/size":172,"@id":"McTemplateU0pqqZRZRx_EtwEventWriteTransfer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":466562,"/size":139,"@id":"__imp_load_QueryDirectXDatabaseConfig"}
+{"/cfg_edges":[],"/instructions":[],"/rva":732259,"/size":47,"@id":"`CDXGIFactory::OnPrintScreen'::`1'::catch$7"}
+{"/cfg_edges":[],"/instructions":[],"/rva":734441,"/size":12,"@id":"`std::_Tree_temp_node<std::allocator<std::_Tree_node<std::pair<unsigned long const ,std::function<void __cdecl(void)> >,void *> > >::_Tree_temp_node<std::allocator<std::_Tree_node<std::pair<unsigned long const ,std::function<void __cdecl(void)> >,void *> > ><std::pair<unsigned long,std::function<void __cdecl(void)> > >'::`1'::dtor$1"}
