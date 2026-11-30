@@ -8,6 +8,6 @@
 {"/rva":501684,"/size":0,"/vaddr":6442952628,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-version-l1-1-0"}
 {"/rva":549736,"/size":0,"/vaddr":6443000680,"@id":"__imp_ChangeDisplaySettingsExW"}
 {"/rva":129664,"/size":32,"/vaddr":6442580608,"@id":"__imp_load_GetWindowDisplayAffinity"}
-{"/procedure_size":12,"/rva":137790,"/size":12,"/vaddr":6442588734,"@id":"`CDXGIFactory::CreateSoftwareAdapter'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":137470,"/size":12,"/vaddr":6442588414,"@id":"`CDXGIFactory::CreateSoftwareAdapter'::`1'::dtor$1"}
 {"/procedure_size":16,"/rva":243763,"/size":16,"/vaddr":6442694707,"@id":"`CSourceBitsExistingDXGISurface::`scalar deleting destructor''::`1'::dtor$2"}
-{"/procedure_size":12,"/rva":285693,"/size":12,"/vaddr":6442736637,"@id":"`std::_Med3<SAdapterDesc * __ptr64>'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":285485,"/size":12,"/vaddr":6442736429,"@id":"`std::_Med3<SAdapterDesc * __ptr64>'::`1'::dtor$1"}

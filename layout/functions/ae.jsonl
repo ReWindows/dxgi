@@ -4,8 +4,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":115884,"/size":100,"@id":"?DescToDesc1@CDXGISwapChain@@SAXPEBUDXGI_SWAP_CHAIN_DESC@@PEAUDXGI_SWAP_CHAIN_DESC1@@PEAUDXGI_SWAP_CHAIN_FULLSCREEN_DESC@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":86212,"/size":1401,"@id":"?FinalConstruct@CDXGISwapChain@@QEAAXAEBUTConstructorArgs@1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":45072,"/size":48,"@id":"?IsWARP@CDXGIBaseAdapter@@UEAA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":133696,"/size":16,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChain@@@@WIA@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":350880,"/size":336,"@id":"?SetSourceSize@CDXGISwapChain@@UEAAJII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":281132,"/size":80,"@id":"?_Lrotate@?$_Tree@V?$_Tmap_traits@U_LUID@@_NU?$less@U_LUID@@@std@@V?$allocator@U?$pair@$$CBU_LUID@@_N@std@@@3@$0A@@std@@@std@@IEAAXPEAU?$_Tree_node@U?$pair@$$CBU_LUID@@_N@std@@PEAX@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133712,"/size":16,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChain@@@@WIA@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":350928,"/size":336,"@id":"?SetSourceSize@CDXGISwapChain@@UEAAJII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":280924,"/size":80,"@id":"?_Lrotate@?$_Tree@V?$_Tmap_traits@U_LUID@@_NU?$less@U_LUID@@@std@@V?$allocator@U?$pair@$$CBU_LUID@@_N@std@@@3@$0A@@std@@@std@@IEAAXPEAU?$_Tree_node@U?$pair@$$CBU_LUID@@_N@std@@PEAX@2@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":221948,"/size":34,"@id":"`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC1>'::`1'::catch$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":134911,"/size":32,"@id":"`std::_List_buy<CDXGIAdapter * __ptr64,std::allocator<CDXGIAdapter * __ptr64> >::_Buynode<CDXGIAdapter * __ptr64 const & __ptr64>'::`1'::catch$0"}

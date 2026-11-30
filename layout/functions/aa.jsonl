@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":52032,"/size":17,"@id":"?DXGIThrowFailure@@YAXJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":65744,"/size":544,"@id":"?EnumAdapters1@CDXGIFactory@@UEAAJIPEAPEAUIDXGIAdapter1@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":315220,"/size":12,"@id":"`CDXGIFactory::OnAltEnter'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":64256,"/size":544,"@id":"?EnumAdapters1@CDXGIFactory@@UEAAJIPEAPEAUIDXGIAdapter1@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":315268,"/size":12,"@id":"`CDXGIFactory::OnAltEnter'::`1'::dtor$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":140488,"/size":46,"@id":"`CDXGISwapChain::HybridInfo::~HybridInfo'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":352184,"/size":12,"@id":"`CDXGISwapChain::SetupIndirectSwapChain'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":352232,"/size":12,"@id":"`CDXGISwapChain::SetupIndirectSwapChain'::`1'::dtor$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":141116,"/size":37,"@id":"`CFlipPresentToDWM<CDXGISwapChainWrapper>::FlipPresentCore'::`1'::catch$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":123878,"/size":12,"@id":"memcpy"}

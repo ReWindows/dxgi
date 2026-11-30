@@ -3,9 +3,9 @@
 {"/rva":409352,"/size":0,"/vaddr":6442860296,"@id":"??_C@_0M@KGHGGJGL@bad?5address?$AA@"}
 {"/rva":215088,"/size":272,"/vaddr":6442666032,"@id":"?CreateMandatoryAcl@@YAJPEAXPEAPEAU_ACL@@@Z"}
 {"/rva":37860,"/size":0,"/vaddr":6442488804,"@id":"?EnumOutputsImpl@CDXGIAdapter@@IEAAJIIPEAPEAUIDXGIOutput@@@Z"}
-{"/rva":342352,"/size":224,"/vaddr":6442793296,"@id":"?IsIndirectUsingPrimaries@CDXGISwapChain@@AEAA_NPEAUIDXGIOutput@@@Z"}
+{"/rva":342400,"/size":224,"/vaddr":6442793344,"@id":"?IsIndirectUsingPrimaries@CDXGISwapChain@@AEAA_NPEAUIDXGIOutput@@@Z"}
 {"/rva":213984,"/size":32,"/vaddr":6442664928,"@id":"?TakeLock@?$CLockedIndirectFactoryChild@VCDXGIOutput@@@@UEAAXXZ"}
-{"/rva":323216,"/size":48,"/vaddr":6442774160,"@id":"?UCDestroy@?$CDelegatingUseCountedObject@V?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@UEAAXXZ"}
+{"/rva":323264,"/size":48,"/vaddr":6442774208,"@id":"?UCDestroy@?$CDelegatingUseCountedObject@V?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@UEAAXXZ"}
 {"/rva":522896,"/size":0,"/vaddr":6442973840,"@id":"?_AtlBaseModule@ATL@@3VCAtlBaseModule@1@A"}
 {"/rva":32496,"/size":160,"/vaddr":6442483440,"@id":"?_Chain@CComObjectRootBase@ATL@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z"}
 {"/rva":429920,"/size":0,"/vaddr":6442880864,"@id":"CreateDXGIFactory1_Stop"}
@@ -17,5 +17,5 @@
 {"/rva":129792,"/size":20,"/vaddr":6442580736,"@id":"__imp_load_AdjustWindowRectEx"}
 {"/rva":129936,"/size":32,"/vaddr":6442580880,"@id":"__imp_load_GetWindowLongA"}
 {"/procedure_size":12,"/rva":136204,"/size":12,"/vaddr":6442587148,"@id":"`ATL::CComObject<CDXGIAdapter>::CreateInstance'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":287299,"/size":12,"/vaddr":6442738243,"@id":"`std::_Unguarded_partition<SAdapterDesc * __ptr64>'::`1'::dtor$6"}
+{"/procedure_size":12,"/rva":287091,"/size":12,"/vaddr":6442738035,"@id":"`std::_Unguarded_partition<SAdapterDesc * __ptr64>'::`1'::dtor$6"}
 {"/procedure_size":23,"/rva":237359,"/size":23,"/vaddr":6442688303,"@id":"`std::_Uninit_def_fill_n<DISPLAYCONFIG_PATH_INFO * __ptr64,unsigned __int64,std::allocator<DISPLAYCONFIG_PATH_INFO>,DISPLAYCONFIG_PATH_INFO>'::`1'::catch$0"}

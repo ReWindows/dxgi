@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":205348,"/size":92,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0MAAAAAAN@@@V?$Valid@$0MAAAACLG@@@V?$Valid@$0MAAAAABH@@@V?$Valid@$0MAAAACCF@@@V?$Valid@$0MAAAAAAB@@@V?$Valid@$0MAAAAACD@@@V?$Valid@$0MAAAAALL@@@VNoOp@@V9@V9@V9@V9@V9@V9@V9@V9@V9@V9@V9@@@@@YAII@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":102796,"/size":164,"@id":"??0CAtlBaseModule@ATL@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":348928,"/size":32,"@id":"?SetAlphaMode@CDXGISwapChain@@UEAAXW4DXGI_ALPHA_MODE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":282480,"/size":136,"@id":"?erase@?$vector@GV?$allocator@G@std@@@std@@QEAA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@G@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@G@std@@@std@@@2@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":348976,"/size":32,"@id":"?SetAlphaMode@CDXGISwapChain@@UEAAXW4DXGI_ALPHA_MODE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":282272,"/size":136,"@id":"?erase@?$vector@GV?$allocator@G@std@@@std@@QEAA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@G@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@G@std@@@std@@@2@0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":136696,"/size":12,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIAdapter3>::SetPrivateDataHelper'::`1'::dtor$2"}

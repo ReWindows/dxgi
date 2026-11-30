@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":327064,"/size":68,"@id":"??4?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAB@@@VNoOp@@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@@@USAPIETWHelper@?1??GetDestSize@CDXGISwapChain@@UEAAJPEAI0@Z@@@QEAA?AV0@J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":275176,"/size":116,"@id":"?AtlCallTermFunc@ATL@@YAXPEAU_ATL_MODULE70@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":266464,"/size":32,"@id":"?QueryInterface@?$CComObject@VCDXGIOutputDuplication@@@ATL@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":327112,"/size":68,"@id":"??4?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAB@@@VNoOp@@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@@@USAPIETWHelper@?1??GetDestSize@CDXGISwapChain@@UEAAJPEAI0@Z@@@QEAA?AV0@J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":274968,"/size":116,"@id":"?AtlCallTermFunc@ATL@@YAXPEAU_ATL_MODULE70@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":266208,"/size":32,"@id":"?QueryInterface@?$CComObject@VCDXGIOutputDuplication@@@ATL@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10544,"/size":68,"@id":"?SetColorSpace1@CDXGISwapChain@@UEAAJW4DXGI_COLOR_SPACE_TYPE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":321216,"/size":32,"@id":"?SetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGILightweightDevice@@@@UEAAJAEBU_GUID@@IPEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":321264,"/size":32,"@id":"?SetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGILightweightDevice@@@@UEAAJAEBU_GUID@@IPEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":131536,"/size":128,"@id":"__tailMerge_api_ms_win_rtcore_ntuser_synch_l1_1_0_dll"}

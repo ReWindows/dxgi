@@ -1,13 +1,13 @@
-{"/rva":326116,"/size":64,"/vaddr":6442777060,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAAEAAB@@@V?$Valid@$0IAAHAAFH@@@V?$Valid@$0IIHKAAAB@@@VNoOp@@V5@V5@V5@V5@V5@V5@V5@V5@V5@V5@V5@V5@V5@V5@V5@@@@@YAII@Z"}
+{"/rva":326164,"/size":64,"/vaddr":6442777108,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAAEAAB@@@V?$Valid@$0IAAHAAFH@@@V?$Valid@$0IIHKAAAB@@@VNoOp@@V5@V5@V5@V5@V5@V5@V5@V5@V5@V5@V5@V5@V5@V5@V5@@@@@YAII@Z"}
 {"/rva":237796,"/size":112,"/vaddr":6442688740,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0MAAAAAAN@@@V?$Valid@$0MAAAACLG@@@V?$Valid@$0MAAAAABH@@@V?$Valid@$0MAAAAAAB@@@V?$Valid@$0MABOAAAC@@@V?$Valid@$0MABOADDF@@@V?$Valid@$0MABOADFM@@@V?$Valid@$0EABOADEM@@@V?$Valid@$0MABOADDJ@@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@@@@@YAII@Z"}
 {"/rva":407736,"/size":0,"/vaddr":6442858680,"@id":"??_C@_0BA@JNCOHOFL@OpenAdapter10_2?$AA@"}
 {"/rva":440056,"/size":0,"/vaddr":6442891000,"@id":"??_C@_0BG@KGAIEIAH@MostRecentApplication?$AA@"}
 {"/rva":402432,"/size":0,"/vaddr":6442853376,"@id":"??_C@_0N@EFODDGPB@SdbQueryData?$AA@"}
 {"/rva":405632,"/size":0,"/vaddr":6442856576,"@id":"??_C@_1DE@NHMBIJHP@?$AAD?$AAX?$AAG?$AA?3?$AAP?$AAC?$AAI?$AA_?$AAV?$AAE?$AAN?$AA_?$AA?$CF?$AA0?$AA4?$AAX?$AA?$CG?$AAD?$AAE?$AAV?$AA_?$AA?$CF?$AA0?$AA4?$AAX?$AA?$AA@"}
 {"/rva":106064,"/size":0,"/vaddr":6442557008,"@id":"?ForgetThisPrimary@CDXGIOutput@@SAXPEAV1@PEAX@Z"}
-{"/rva":359296,"/size":112,"/vaddr":6442810240,"@id":"?RegisterStereoStatusWinRTDisplayPropertiesCB@CDXGIFactory@@UEAAXPEAX0@Z"}
-{"/rva":347168,"/size":284,"/vaddr":6442798112,"@id":"?ResizeTarget@CDXGISwapChain@@UEAAJPEBUDXGI_MODE_DESC@@@Z"}
-{"/rva":350624,"/size":256,"/vaddr":6442801568,"@id":"?SetSourceRect@CDXGISwapChain@@UEAAJPEBUtagRECT@@@Z"}
+{"/rva":359344,"/size":112,"/vaddr":6442810288,"@id":"?RegisterStereoStatusWinRTDisplayPropertiesCB@CDXGIFactory@@UEAAXPEAX0@Z"}
+{"/rva":347216,"/size":284,"/vaddr":6442798160,"@id":"?ResizeTarget@CDXGISwapChain@@UEAAJPEBUDXGI_MODE_DESC@@@Z"}
+{"/rva":350672,"/size":256,"/vaddr":6442801616,"@id":"?SetSourceRect@CDXGISwapChain@@UEAAJPEBUtagRECT@@@Z"}
 {"/rva":132208,"/size":0,"/vaddr":6442583152,"@id":"?_GetEntries@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGIOutputDuplication@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ"}
 {"/rva":28720,"/size":160,"/vaddr":6442479664,"@id":"CreateDXGIFactory1"}
 {"/rva":412528,"/size":0,"/vaddr":6442863472,"@id":"IDXGIOutput_WaitForVBlank_Stop"}

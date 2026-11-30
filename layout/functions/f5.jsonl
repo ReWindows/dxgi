@@ -5,6 +5,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":106380,"/size":96,"@id":"?IsRemoteDevice@@YAHXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":133888,"/size":16,"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@WJI@EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":127792,"/size":32,"@id":"__imp_load_SetStretchBltMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":321898,"/size":12,"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIFactory5>::SetPrivateDataHelper'::`1'::dtor$6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":321946,"/size":12,"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIFactory5>::SetPrivateDataHelper'::`1'::dtor$6"}
 {"/cfg_edges":[],"/instructions":[],"/rva":135383,"/size":27,"@id":"`CompatString'::`1'::catch$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":269681,"/size":32,"@id":"`std::vector<DISPLAYCONFIG_PATH_INFO,std::allocator<DISPLAYCONFIG_PATH_INFO> >::_Reallocate'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":269473,"/size":32,"@id":"`std::vector<DISPLAYCONFIG_PATH_INFO,std::allocator<DISPLAYCONFIG_PATH_INFO> >::_Reallocate'::`1'::catch$0"}

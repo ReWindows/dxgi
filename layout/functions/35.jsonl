@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":229496,"/size":156,"@id":"??$StretchScanline@$0FJ@$0BI@@@YAXPEAEII0II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":229740,"/size":156,"@id":"??$StretchScanline@$0FJ@$0BI@@@YAXPEAEII0II@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":107376,"/size":124,"@id":"?FlushDevice@CDXGIIndirectSwapChain@@AEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":372800,"/size":112,"@id":"?Release@?$CComObject@VCDXGI2Enumeration@@@ATL@@UEAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":128368,"/size":32,"@id":"__imp_load_GetDC"}

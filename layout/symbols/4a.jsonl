@@ -1,13 +1,13 @@
-{"/rva":288980,"/size":157,"/vaddr":6442739924,"@id":"??0?$CUseCountedObject@V?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@QEAA@PEAXAEBUTConstructorArgs@?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@PEAUILockOwner@@AEBU_GUID@@PEAPEAX@Z"}
-{"/rva":290152,"/size":132,"/vaddr":6442741096,"@id":"??0SPerQueueTypeData@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@QEAA@XZ"}
+{"/rva":288772,"/size":157,"/vaddr":6442739716,"@id":"??0?$CUseCountedObject@V?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@QEAA@PEAXAEBUTConstructorArgs@?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@PEAUILockOwner@@AEBU_GUID@@PEAPEAX@Z"}
+{"/rva":289944,"/size":132,"/vaddr":6442740888,"@id":"??0SPerQueueTypeData@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@QEAA@XZ"}
 {"/rva":438920,"/size":0,"/vaddr":6442889864,"@id":"??_C@_0BE@JKNEJPPI@ASTC_8X6_UNORM_SRGB?$AA@"}
 {"/rva":405512,"/size":0,"/vaddr":6442856456,"@id":"??_C@_0BF@GADNDGCJ@SetupDiGetClassDevsW?$AA@"}
-{"/rva":293072,"/size":0,"/vaddr":6442744016,"@id":"??_E?$CUseCountedObject@V?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@UEAAPEAXI@Z"}
+{"/rva":292864,"/size":0,"/vaddr":6442743808,"@id":"??_E?$CUseCountedObject@V?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@UEAAPEAXI@Z"}
 {"/rva":132672,"/size":16,"/vaddr":6442583616,"@id":"?AddRef@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@W7EAAKXZ"}
 {"/rva":133056,"/size":0,"/vaddr":6442584000,"@id":"?GetUsage@?$CDXGIResourceImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter3@@@@UEAAJPEAI@Z"}
 {"/rva":522880,"/size":0,"/vaddr":6442973824,"@id":"?IDHOT_CTRL_SNAPDESKTOP@@3HB"}
 {"/rva":133936,"/size":16,"/vaddr":6442584880,"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@WLA@EAAKXZ"}
-{"/rva":319840,"/size":208,"/vaddr":6442770784,"@id":"?Release@?$CUseCountedObject@V?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@UEAAKXZ"}
+{"/rva":319888,"/size":208,"/vaddr":6442770832,"@id":"?Release@?$CUseCountedObject@V?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@UEAAKXZ"}
 {"/procedure_size":549,"/rva":36152,"/size":549,"/vaddr":6442487096,"@id":"CDXGIAdapter::SetOrdinalAndTakeRef"}
 {"/procedure_size":100,"/rva":108244,"/size":100,"/vaddr":6442559188,"@id":"CDXGISwapChain::CPrepWin32Sentinel::PrepUser"}
 {"/rva":429600,"/size":0,"/vaddr":6442880544,"@id":"IDXGIAdapter_EnumOutputs2_Start"}

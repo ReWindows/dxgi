@@ -1,13 +1,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":368916,"/size":86,"@id":"??1?$CComObject@VCDXGI2Factory@@@ATL@@UEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":275136,"/size":40,"@id":"?AddCommonRGSReplacements@?$CAtlModuleT@VCModule@@@ATL@@UEAAJPEAUIRegistrarBase@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":274928,"/size":40,"@id":"?AddCommonRGSReplacements@?$CAtlModuleT@VCModule@@@ATL@@UEAAJPEAUIRegistrarBase@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":374196,"/size":148,"@id":"?CreateProxyWindow@ProxyWindow@@QEAAXAEBUtagRECT@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":114784,"/size":158,"@id":"?CreateSwapChain@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC@@PEAUIDXGIOutput@@PEAPEAUIDXGISwapChainDWM@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":342808,"/size":40,"@id":"?IsTemporaryMonoSupportedImpl@CDXGISwapChain@@QEAAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":342856,"/size":40,"@id":"?IsTemporaryMonoSupportedImpl@CDXGISwapChain@@QEAAHXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":71564,"/size":127,"@id":"?PrepareResizeBuffers@CDXGISwapChain@@QEAAXIIIW4DXGI_FORMAT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":357368,"/size":136,"@id":"Template_pqt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":357536,"/size":136,"@id":"Template_pqt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":129728,"/size":32,"@id":"__imp_load_GetAncestor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":365993,"/size":12,"@id":"`CDXGIIndirectSwapChain::Open'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":366041,"/size":12,"@id":"`CDXGIIndirectSwapChain::Open'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":139900,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$7"}
-{"/cfg_edges":[],"/instructions":[],"/rva":352172,"/size":12,"@id":"`CDXGISwapChain::SetupIndirectSwapChain'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":352220,"/size":12,"@id":"`CDXGISwapChain::SetupIndirectSwapChain'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":141159,"/size":12,"@id":"`SubsequentConfigCallback'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":285705,"/size":12,"@id":"`std::_Med3<SAdapterDesc * __ptr64>'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":285497,"/size":12,"@id":"`std::_Med3<SAdapterDesc * __ptr64>'::`1'::dtor$2"}

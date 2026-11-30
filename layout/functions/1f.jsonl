@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":353512,"/size":328,"@id":"?SynchronizeCurrentDisplayProperties@CDXGISwapChain@@IEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":353560,"/size":328,"@id":"?SynchronizeCurrentDisplayProperties@CDXGISwapChain@@IEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":21088,"/size":100,"@id":"?_Buynode0@?$_List_alloc@$0A@U?$_List_base_types@PEAVCDXGIAdapter@@V?$allocator@PEAVCDXGIAdapter@@@std@@@std@@@std@@QEAAPEAU?$_List_node@PEAVCDXGIAdapter@@PEAX@2@PEAU32@0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":136249,"/size":12,"@id":"`ATL::CComObject<CDXGIAdapter>::CComObject<CDXGIAdapter>'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":333407,"/size":12,"@id":"`CDXGISwapChain::CreateHybridFSSurfaces'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":333455,"/size":12,"@id":"`CDXGISwapChain::CreateHybridFSSurfaces'::`1'::dtor$3"}
 {"/cfg_edges":[],"/instructions":[],"/rva":140466,"/size":16,"@id":"`CDXGISwapChain::ObjectLock::ObjectLock'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":201867,"/size":12,"@id":"`CDXGISwapChain::PresentFullscreenFlip'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":297733,"/size":31,"@id":"`CUseCountedObject<CD3D12ResourceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList> >::CreateInstance'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":297525,"/size":31,"@id":"`CUseCountedObject<CD3D12ResourceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList> >::CreateInstance'::`1'::dtor$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":135622,"/size":12,"@id":"`CreateDXGIFactoryActualImpl2'::`1'::dtor$1"}

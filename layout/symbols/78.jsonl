@@ -4,7 +4,7 @@
 {"/rva":243488,"/size":0,"/vaddr":6442694432,"@id":"??_ECSourceBitsDIBSection@@UEAAPEAXI@Z"}
 {"/rva":132880,"/size":0,"/vaddr":6442583824,"@id":"?AddRef@?$CDXGIIUnknownNotifier@VCDXGISwapChain@@VCDXGIFactory@@@@UEAAKXZ"}
 {"/rva":245148,"/size":44,"/vaddr":6442696092,"@id":"?ClosestMatch@CClosestMMHelper@@QEBA?AUCDXGIEnumeratedMode@@XZ"}
-{"/rva":281556,"/size":124,"/vaddr":6442732500,"@id":"?_Reserve@?$vector@PEAVCDXGISwapChain@@V?$allocator@PEAVCDXGISwapChain@@@std@@@std@@IEAAX_K@Z"}
+{"/rva":281348,"/size":124,"/vaddr":6442732292,"@id":"?_Reserve@?$vector@PEAVCDXGISwapChain@@V?$allocator@PEAVCDXGISwapChain@@@std@@@std@@IEAAX_K@Z"}
 {"/procedure_size":146,"/rva":36708,"/size":146,"/vaddr":6442487652,"@id":"CDXGIAdapter::OpenAdapter"}
 {"/procedure_size":739,"/rva":110576,"/size":739,"/vaddr":6442561520,"@id":"CDXGISwapChain::CreateDriverCompatiblePrimary"}
 {"/procedure_size":166,"/rva":113424,"/size":166,"/vaddr":6442564368,"@id":"CDXGISwapChain::GetContainingOutput"}

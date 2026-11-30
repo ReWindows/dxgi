@@ -1,8 +1,8 @@
 {"/rva":223424,"/size":0,"/vaddr":6442674368,"@id":"??$Sample@$0FH@@@YAXPEAEPEAM@Z"}
-{"/rva":289332,"/size":220,"/vaddr":6442740276,"@id":"??0CD3DX11ON12_RESOURCE_DESC_FROM11@@QEAA@AEBUD3D11_TEXTURE2D_DESC@@@Z"}
+{"/rva":289124,"/size":220,"/vaddr":6442740068,"@id":"??0CD3DX11ON12_RESOURCE_DESC_FROM11@@QEAA@AEBUD3D11_TEXTURE2D_DESC@@@Z"}
 {"/rva":99448,"/size":320,"/vaddr":6442550392,"@id":"??1HybridInfo@CDXGISwapChain@@QEAA@XZ"}
 {"/rva":437264,"/size":0,"/vaddr":6442888208,"@id":"??_C@_0M@FJOOIDFJ@R8_TYPELESS?$AA@"}
-{"/rva":275292,"/size":190,"/vaddr":6442726236,"@id":"?CheckDxgiDebugDll@@YAXXZ"}
+{"/rva":275084,"/size":190,"/vaddr":6442726028,"@id":"?CheckDxgiDebugDll@@YAXXZ"}
 {"/rva":35424,"/size":0,"/vaddr":6442486368,"@id":"?CheckInterfaceSupport@CDXGIAdapter@@UEAAJAEBU_GUID@@PEAT_LARGE_INTEGER@@@Z"}
 {"/rva":430176,"/size":0,"/vaddr":6442881120,"@id":"IDXGIOutput_SetGammaControl_Stop"}
 {"/rva":496728,"/size":0,"/vaddr":6442947672,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_rtcore_gdi_rgn_l1_1_0_dll"}
@@ -10,10 +10,10 @@
 {"/rva":514288,"/size":0,"/vaddr":6442965232,"@id":"__hmod__ext_ms_win_gdi_dc_l1_2_0_dll"}
 {"/rva":398760,"/size":0,"/vaddr":6442849704,"@id":"__imp_InitializeSid"}
 {"/rva":397976,"/size":0,"/vaddr":6442848920,"@id":"__imp_LoadLibraryExW"}
-{"/procedure_size":12,"/rva":138505,"/size":12,"/vaddr":6442589449,"@id":"`CDXGIFactory::MakeWindowAssociation'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":138185,"/size":12,"/vaddr":6442589129,"@id":"`CDXGIFactory::MakeWindowAssociation'::`1'::dtor$1"}
 {"/procedure_size":12,"/rva":140246,"/size":12,"/vaddr":6442591190,"@id":"`CDXGISwapChain::BindToDwm'::`1'::dtor$0"}
 {"/procedure_size":19,"/rva":140534,"/size":19,"/vaddr":6442591478,"@id":"`CDXGISwapChain::HybridInfo::~HybridInfo'::`1'::dtor$1"}
 {"/procedure_size":12,"/rva":134790,"/size":12,"/vaddr":6442585734,"@id":"`CLazyModule::CLazyModule'::`1'::dtor$8"}
-{"/procedure_size":12,"/rva":297721,"/size":12,"/vaddr":6442748665,"@id":"`CUseCountedObject<CD3D12ResourceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList> >::CreateInstance'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":297513,"/size":12,"/vaddr":6442748457,"@id":"`CUseCountedObject<CD3D12ResourceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList> >::CreateInstance'::`1'::dtor$0"}
 {"/procedure_size":32,"/rva":135223,"/size":32,"/vaddr":6442586167,"@id":"`std::_List_alloc<0,std::_List_base_types<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo>,std::allocator<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo> > > >::_Buynode0'::`1'::catch$0"}
 {"/rva":399320,"/size":0,"/vaddr":6442850264,"@id":"win32u_NULL_THUNK_DATA"}

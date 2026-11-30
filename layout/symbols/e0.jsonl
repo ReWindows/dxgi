@@ -2,14 +2,14 @@
 {"/rva":20960,"/size":0,"/vaddr":6442471904,"@id":"??1?$list@PEAVCDXGIAdapter@@V?$allocator@PEAVCDXGIAdapter@@@std@@@std@@QEAA@XZ"}
 {"/rva":431720,"/size":0,"/vaddr":6442882664,"@id":"??_C@_0CF@IFOGLCOI@IDXGIOutput?3?3FindClosestMatching@"}
 {"/rva":408840,"/size":0,"/vaddr":6442859784,"@id":"??_C@_0M@EGEKIIMP@interrupted?$AA@"}
-{"/rva":341088,"/size":192,"/vaddr":6442792032,"@id":"?GetRotation@CDXGISwapChain@@UEAAJPEAW4DXGI_MODE_ROTATION@@@Z"}
-{"/rva":63144,"/size":0,"/vaddr":6442514088,"@id":"?SampleAdaptersWorker@CDXGIFactory@@AEAAJP6AJPEBU_D3DKMT_CLOSEADAPTER@@@ZP6AJPEBU_D3DKMT_ENUMADAPTERS2@@@ZP6AJPEBU_D3DKMT_QUERYADAPTERINFO@@@ZPEAPEAX@Z"}
+{"/rva":341136,"/size":192,"/vaddr":6442792080,"@id":"?GetRotation@CDXGISwapChain@@UEAAJPEAW4DXGI_MODE_ROTATION@@@Z"}
+{"/rva":69112,"/size":0,"/vaddr":6442520056,"@id":"?SampleAdaptersWorker@CDXGIFactory@@AEAAJP6AJPEBU_D3DKMT_CLOSEADAPTER@@@ZP6AJPEBU_D3DKMT_ENUMADAPTERS2@@@ZP6AJPEBU_D3DKMT_QUERYADAPTERINFO@@@ZPEAPEAX@Z"}
 {"/rva":19176,"/size":0,"/vaddr":6442470120,"@id":"?_Erase@?$_Tree@V?$_Tmap_traits@U_LUID@@_NU?$less@U_LUID@@@std@@V?$allocator@U?$pair@$$CBU_LUID@@_N@std@@@3@$0A@@std@@@std@@IEAAXPEAU?$_Tree_node@U?$pair@$$CBU_LUID@@_N@std@@PEAX@2@@Z"}
 {"/procedure_size":159,"/rva":35152,"/size":159,"/vaddr":6442486096,"@id":"CDXGIAdapter::OpenKernelHandle"}
-{"/rva":356956,"/size":132,"/vaddr":6442807900,"@id":"Template_pqqq"}
+{"/rva":357124,"/size":132,"/vaddr":6442808068,"@id":"Template_pqqq"}
 {"/rva":398824,"/size":0,"/vaddr":6442849768,"@id":"__imp__XcptFilter"}
 {"/procedure_size":27,"/rva":136072,"/size":27,"/vaddr":6442587016,"@id":"`ATL::CComObject<CDXGIFactory>::CreateInstance'::`1'::catch$0"}
-{"/procedure_size":12,"/rva":304902,"/size":12,"/vaddr":6442755846,"@id":"`CDXGIFactory::DumpObject'::`1'::dtor$2"}
+{"/procedure_size":12,"/rva":304694,"/size":12,"/vaddr":6442755638,"@id":"`CDXGIFactory::DumpObject'::`1'::dtor$2"}
 {"/procedure_size":40,"/rva":261798,"/size":40,"/vaddr":6442712742,"@id":"`CDXGIOutput::GetDisplaySurfaceDataForDIB'::`1'::catch$0"}
 {"/procedure_size":12,"/rva":212443,"/size":12,"/vaddr":6442663387,"@id":"`CDXGIOutputDuplication::Initialize'::`1'::dtor$6"}
 {"/procedure_size":32,"/rva":137158,"/size":32,"/vaddr":6442588102,"@id":"`std::vector<SOutputDesc,std::allocator<SOutputDesc> >::_Reallocate'::`1'::catch$0"}

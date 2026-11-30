@@ -1,4 +1,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":103300,"/size":110,"@id":"??$_Sort@PEAUSAdapterDesc@@_J@std@@YAXPEAUSAdapterDesc@@0_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":329524,"/size":60,"@id":"?CheckMonitorPowerAndVidPnOwnership@CDXGISwapChain@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":362504,"/size":626,"@id":"?Create@CDXGIIndirectSwapChain@@AEAAXPEBU_SECURITY_ATTRIBUTES@@KPEBGKPEAPEAUIDXGIResource@@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":329572,"/size":60,"@id":"?CheckMonitorPowerAndVidPnOwnership@CDXGISwapChain@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":362552,"/size":626,"@id":"?Create@CDXGIIndirectSwapChain@@AEAAXPEBU_SECURITY_ATTRIBUTES@@KPEBGKPEAPEAUIDXGIResource@@PEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":135738,"/size":28,"@id":"`std::_List_buy<std::pair<SGuid const ,CPrivateData>,std::allocator<std::pair<SGuid const ,CPrivateData> > >::_Buynode<std::pair<_GUID,CPrivateData> >'::`1'::dtor$0"}

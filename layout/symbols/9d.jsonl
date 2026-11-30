@@ -5,9 +5,9 @@
 {"/rva":214488,"/size":161,"/vaddr":6442665432,"@id":"?_Reallocate@?$vector@EV?$allocator@E@std@@@std@@IEAAX_K@Z"}
 {"/rva":512688,"/size":0,"/vaddr":6442963632,"@id":"?g_CompatStringCache@@3V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@A"}
 {"/rva":214928,"/size":121,"/vaddr":6442665872,"@id":"?resize@?$vector@EV?$allocator@E@std@@@std@@QEAAX_K@Z"}
-{"/procedure_size":180,"/rva":65324,"/size":180,"/vaddr":6442516268,"@id":"CDXGIFactory::FinalConstruct"}
+{"/procedure_size":180,"/rva":63836,"/size":180,"/vaddr":6442514780,"@id":"CDXGIFactory::FinalConstruct"}
 {"/rva":440040,"/size":0,"/vaddr":6442890984,"@id":"_GUID_45d64a29_a63e_4cb6_b498_5781d298cb4f"}
 {"/rva":399168,"/size":0,"/vaddr":6442850112,"@id":"__imp_RtlLookupFunctionEntry"}
-{"/procedure_size":34,"/rva":297927,"/size":34,"/vaddr":6442748871,"@id":"`TComObject<CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList> >::CreateInstance'::`1'::dtor$2"}
+{"/procedure_size":34,"/rva":297719,"/size":34,"/vaddr":6442748663,"@id":"`TComObject<CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList> >::CreateInstance'::`1'::dtor$2"}
 {"/procedure_size":31,"/rva":4256,"/size":31,"/vaddr":6442455200,"@id":"`dynamic initializer for 'IDHOT_CTRL_SNAPDESKTOP''"}
 {"/procedure_size":32,"/rva":137316,"/size":32,"/vaddr":6442588260,"@id":"`std::vector<SAdapterDesc,std::allocator<SAdapterDesc> >::_Reallocate'::`1'::catch$0"}

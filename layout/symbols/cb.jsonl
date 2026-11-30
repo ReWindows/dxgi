@@ -1,4 +1,4 @@
-{"/rva":230120,"/size":156,"/vaddr":6442681064,"@id":"??$StretchScanline@$0FJ@$0FJ@@@YAXPEAEII0II@Z"}
+{"/rva":230520,"/size":156,"/vaddr":6442681464,"@id":"??$StretchScanline@$0FJ@$0FJ@@@YAXPEAEII0II@Z"}
 {"/rva":237488,"/size":75,"/vaddr":6442688432,"@id":"??$_Uninit_move@PEAUDISPLAYCONFIG_MODE_INFO@@PEAU1@V?$allocator@UDISPLAYCONFIG_MODE_INFO@@@std@@U1@@std@@YAPEAUDISPLAYCONFIG_MODE_INFO@@PEAU1@00AEAU?$_Wrap_alloc@V?$allocator@UDISPLAYCONFIG_MODE_INFO@@@std@@@0@0U_Nonscalar_ptr_iterator_tag@0@@Z"}
 {"/rva":438044,"/size":0,"/vaddr":6442888988,"@id":"??_C@_04NHNOLDDJ@IA44?$AA@"}
 {"/rva":439160,"/size":0,"/vaddr":6442890104,"@id":"??_C@_0BF@EEIGEJII@ASTC_10X6_UNORM_SRGB?$AA@"}
@@ -7,8 +7,8 @@
 {"/rva":133216,"/size":16,"/vaddr":6442584160,"@id":"?GetParent@?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":133344,"/size":0,"/vaddr":6442584288,"@id":"?GetRdpAdapter@CDXGIAdapter@@UEAAPEAUIDXGIAdapter1@@XZ"}
 {"/rva":133056,"/size":0,"/vaddr":6442584000,"@id":"?Unmap@?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAJXZ"}
-{"/rva":354760,"/size":28,"/vaddr":6442805704,"@id":"?ValidYuvFlipFormat@@YA_NW4DXGI_FORMAT@@@Z"}
-{"/rva":283124,"/size":156,"/vaddr":6442734068,"@id":"?resize@?$vector@GV?$allocator@G@std@@@std@@QEAAX_K@Z"}
+{"/rva":354808,"/size":28,"/vaddr":6442805752,"@id":"?ValidYuvFlipFormat@@YA_NW4DXGI_FORMAT@@@Z"}
+{"/rva":282916,"/size":156,"/vaddr":6442733860,"@id":"?resize@?$vector@GV?$allocator@G@std@@@std@@QEAAX_K@Z"}
 {"/procedure_size":55,"/rva":28440,"/size":55,"/vaddr":6442479384,"@id":"CPrivateData::~CPrivateData"}
 {"/rva":429904,"/size":0,"/vaddr":6442880848,"@id":"IDXGISwapChainPartner_GetTargetRect_Start"}
 {"/rva":430432,"/size":0,"/vaddr":6442881376,"@id":"IDXGISwapChain_GetBuffer_Start"}
@@ -17,5 +17,5 @@
 {"/rva":398448,"/size":0,"/vaddr":6442849392,"@id":"__imp_ReleaseMutex"}
 {"/rva":131504,"/size":32,"/vaddr":6442582448,"@id":"__imp_load_MsgWaitForMultipleObjects"}
 {"/rva":440152,"/size":0,"/vaddr":6442891096,"@id":"__real@40400000"}
-{"/procedure_size":12,"/rva":304878,"/size":12,"/vaddr":6442755822,"@id":"`CDXGIFactory::DumpObject'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":304670,"/size":12,"/vaddr":6442755614,"@id":"`CDXGIFactory::DumpObject'::`1'::dtor$0"}
 {"/rva":398576,"/size":0,"/vaddr":6442849520,"@id":"api-ms-win-core-util-l1-1-0_NULL_THUNK_DATA"}

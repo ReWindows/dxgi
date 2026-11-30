@@ -1,4 +1,4 @@
-{"/rva":288668,"/size":267,"/vaddr":6442739612,"@id":"??0?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@QEAA@PEAXAEBUTConstructorArgs@CDXGIIndirectSwapChain@@PEAUILockOwner@@AEBU_GUID@@PEAPEAX@Z"}
+{"/rva":288460,"/size":267,"/vaddr":6442739404,"@id":"??0?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@QEAA@PEAXAEBUTConstructorArgs@CDXGIIndirectSwapChain@@PEAUILockOwner@@AEBU_GUID@@PEAPEAX@Z"}
 {"/rva":203744,"/size":0,"/vaddr":6442654688,"@id":"??1?$CComPtr@UIDXGIObject@@@ATL@@QEAA@XZ"}
 {"/rva":438052,"/size":0,"/vaddr":6442888996,"@id":"??_C@_02HLJNLEKG@P8?$AA@"}
 {"/rva":436440,"/size":0,"/vaddr":6442887384,"@id":"??_C@_0BA@IHLNEHMF@R32G32_TYPELESS?$AA@"}
@@ -6,9 +6,9 @@
 {"/rva":120256,"/size":0,"/vaddr":6442571200,"@id":"??_Elogic_error@std@@UEAAPEAXI@Z"}
 {"/rva":109184,"/size":0,"/vaddr":6442560128,"@id":"?FindClosestMatchingModeDwm@CDXGIOutput@@QEAAJAEBUDXGI_MODE_DESC1@@AEAUCDXGIEnumeratedMode@@PEAUIUnknown@@@Z"}
 {"/rva":4432,"/size":0,"/vaddr":6442455376,"@id":"?GetFrameStatisticsCore@CDXGISwapChain@@QEAAJPEAUDXGI_FRAME_STATISTICS@@PEAUDXGI_FRAME_STATISTICS_MEDIA@@PEAUDXGI_FRAME_STATISTICS_PARTNER@@PEAUDXGI_FRAME_STATISTICS_TEST@@W4FrameStatOptions@1@@Z"}
-{"/rva":271228,"/size":230,"/vaddr":6442722172,"@id":"?resize@?$vector@UDISPLAYCONFIG_PATH_INFO@@V?$allocator@UDISPLAYCONFIG_PATH_INFO@@@std@@@std@@QEAAX_K@Z"}
+{"/rva":271020,"/size":230,"/vaddr":6442721964,"@id":"?resize@?$vector@UDISPLAYCONFIG_PATH_INFO@@V?$allocator@UDISPLAYCONFIG_PATH_INFO@@@std@@@std@@QEAAX_K@Z"}
 {"/rva":514384,"/size":0,"/vaddr":6442965328,"@id":"__hmod__ext_ms_win_ntuser_misc_l1_5_1_dll"}
 {"/rva":123902,"/size":18,"/vaddr":6442574846,"@id":"_amsg_exit"}
-{"/procedure_size":12,"/rva":348752,"/size":12,"/vaddr":6442799696,"@id":"`CDXGISwapChain::ScenarioResizeTarget'::`1'::dtor$2"}
+{"/procedure_size":12,"/rva":348800,"/size":12,"/vaddr":6442799744,"@id":"`CDXGISwapChain::ScenarioResizeTarget'::`1'::dtor$2"}
 {"/procedure_size":12,"/rva":135894,"/size":12,"/vaddr":6442586838,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGISwapChain4>::SetPrivateDataHelper'::`1'::dtor$1"}
 {"/procedure_size":50,"/rva":19176,"/size":50,"/vaddr":6442470120,"@id":"std::_Tree<std::_Tmap_traits<GDIDeviceMapKey,SAdapterHandle,std::less<GDIDeviceMapKey>,std::allocator<std::pair<GDIDeviceMapKey const ,SAdapterHandle> >,1> >::_Erase"}

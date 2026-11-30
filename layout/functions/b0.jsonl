@@ -5,10 +5,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":31856,"/size":509,"@id":"?AtlInternalQueryInterface@ATL@@YAJPEAXPEBU_ATL_INTMAP_ENTRY@1@AEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":24516,"/size":153,"@id":"?CreateInstance@?$CMTUseCountedObject@VCDXGISwapChain@@@@SAXAEBUTConstructorArgs@CDXGISwapChain@@PEAUILockOwner@@PEAX2AEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":73712,"/size":9664,"@id":"?PresentImplCore@CDXGISwapChain@@QEAAJPEBUSPresentArgs@@IPEBUtagRECT@@IPEBUDXGI_SCROLL_RECT@@PEAUIDXGIResource@@AEA_N44@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":346368,"/size":800,"@id":"?ResizeBuffers1@CDXGISwapChain@@UEAAJIIIW4DXGI_FORMAT@@IPEBIPEBQEAUIUnknown@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":346416,"/size":800,"@id":"?ResizeBuffers1@CDXGISwapChain@@UEAAJIIIW4DXGI_FORMAT@@IPEBIPEBQEAUIUnknown@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":134512,"/size":16,"@id":"?_GetEntries@?$CDXGIUseCountedObjectImpl@UILockOwner@@UIDXGIIndirectSwapChain@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":282940,"/size":120,"@id":"?push_back@?$vector@PEAVCDXGISwapChain@@V?$allocator@PEAVCDXGISwapChain@@@std@@@std@@QEAAXAEBQEAVCDXGISwapChain@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":282732,"/size":120,"@id":"?push_back@?$vector@PEAVCDXGISwapChain@@V?$allocator@PEAVCDXGISwapChain@@@std@@@std@@QEAAXAEBQEAVCDXGISwapChain@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":131256,"/size":88,"@id":"IsXboxGetMultiplaneOverlayPriorityPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":130256,"/size":128,"@id":"__tailMerge_ext_ms_win_ntuser_misc_l1_5_1_dll"}
 {"/cfg_edges":[],"/instructions":[],"/rva":128400,"/size":128,"@id":"__tailMerge_ext_ms_win_rtcore_ntuser_dc_access_l1_1_0_dll"}
-{"/cfg_edges":[],"/instructions":[],"/rva":319097,"/size":40,"@id":"`CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList>::PresentExtended'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":319145,"/size":40,"@id":"`CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList>::PresentExtended'::`1'::catch$0"}

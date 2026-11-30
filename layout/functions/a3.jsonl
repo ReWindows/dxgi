@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":12752,"/size":298,"@id":"?CreateSwapChainForComposition@CDXGIFactory@@UEAAJPEAUIUnknown@@PEBUDXGI_SWAP_CHAIN_DESC1@@PEAUIDXGIOutput@@PEAPEAUIDXGISwapChain1@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":95272,"/size":66,"@id":"?DestroyFocusProxyWindow@CDXGISwapChain@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":13824,"/size":292,"@id":"?RegisterHardwareContentProtectionTeardownStatusEvent@CDXGIAdapter@@UEAAJPEAXPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":266640,"/size":16,"@id":"?ReleaseOwnership@CDXGIOutput@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":266384,"/size":16,"@id":"?ReleaseOwnership@CDXGIOutput@@UEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":21456,"/size":140,"@id":"?_Init@?$_Hash@V?$_Umap_traits@PEAUHWND__@@UDCompositionInfo@CLazyModule@@V?$_Uhash_compare@PEAUHWND__@@U?$hash@PEAUHWND__@@@std@@U?$equal_to@PEAUHWND__@@@3@@std@@V?$allocator@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@@5@$0A@@std@@@std@@IEAAX_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":128080,"/size":32,"@id":"__imp_load_CreateRectRgnIndirect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":208634,"/size":12,"@id":"`CDXGIOutputDuplication::AcquireNextFrame'::`1'::dtor$4"}

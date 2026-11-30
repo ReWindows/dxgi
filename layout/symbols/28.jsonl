@@ -2,12 +2,12 @@
 {"/rva":409600,"/size":0,"/vaddr":6442860544,"@id":"??_C@_0BB@DHFDFGDM@host?5unreachable?$AA@"}
 {"/rva":405216,"/size":0,"/vaddr":6442856160,"@id":"??_C@_0BG@CDNFDJGI@Non?9zero?5return?5value?$AA@"}
 {"/rva":120208,"/size":0,"/vaddr":6442571152,"@id":"??_G_Generic_error_category@std@@UEAAPEAXI@Z"}
-{"/rva":63856,"/size":100,"/vaddr":6442514800,"@id":"?FindBasicRender@CDXGIFactory@@AEAAXAEAI@Z"}
+{"/rva":69824,"/size":100,"/vaddr":6442520768,"@id":"?FindBasicRender@CDXGIFactory@@AEAAXAEAI@Z"}
 {"/rva":36708,"/size":0,"/vaddr":6442487652,"@id":"?OpenAdapter@CDXGIAdapter@@IEAAXXZ"}
 {"/rva":119600,"/size":144,"/vaddr":6442570544,"@id":"?ReleaseBuffer@CDXGIIndirectSwapChain@@UEAAJIPEAX@Z"}
 {"/rva":28504,"/size":0,"/vaddr":6442479448,"@id":"?Set@CPrivateData@@IEAAXPEBXII@Z"}
 {"/rva":32384,"/size":96,"/vaddr":6442483328,"@id":"?_Chain@?$CMTUseCountedObjectRootEx@UILockOwner@@@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z"}
-{"/rva":325364,"/size":128,"/vaddr":6442776308,"@id":"?_Reserve@?$vector@_KV?$allocator@_K@std@@@std@@IEAAX_K@Z"}
+{"/rva":325412,"/size":128,"/vaddr":6442776356,"@id":"?_Reserve@?$vector@_KV?$allocator@_K@std@@@std@@IEAAX_K@Z"}
 {"/procedure_size":82,"/rva":61768,"/size":82,"/vaddr":6442512712,"@id":"StereoModuleData::DeInit"}
 {"/rva":549504,"/size":0,"/vaddr":6443000448,"@id":"__imp_GetClassNameA"}
 {"/rva":398584,"/size":0,"/vaddr":6442849528,"@id":"__imp_GetFileVersionInfoSizeExW"}

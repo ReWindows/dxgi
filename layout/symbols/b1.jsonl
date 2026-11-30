@@ -1,4 +1,4 @@
-{"/rva":274620,"/size":40,"/vaddr":6442725564,"@id":"??0bad_alloc@std@@QEAA@AEBV01@@Z"}
+{"/rva":274412,"/size":40,"/vaddr":6442725356,"@id":"??0bad_alloc@std@@QEAA@AEBV01@@Z"}
 {"/rva":202996,"/size":64,"/vaddr":6442653940,"@id":"??0bad_alloc@std@@QEAA@XZ"}
 {"/rva":203060,"/size":12,"/vaddr":6442654004,"@id":"??1?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@QEAA@XZ"}
 {"/rva":434384,"/size":0,"/vaddr":6442885328,"@id":"??_C@_07OEMBLKFN@?4?4?4_DDA?$AA@"}
@@ -7,12 +7,12 @@
 {"/rva":409040,"/size":0,"/vaddr":6442859984,"@id":"??_C@_0BD@JHIHCGKP@no_protocol_option?$AA@"}
 {"/rva":209888,"/size":80,"/vaddr":6442660832,"@id":"?GetFrameMoveRects@CDXGIOutputDuplication@@UEAAJIPEAUDXGI_OUTDUPL_MOVE_RECT@@PEAI@Z"}
 {"/rva":116292,"/size":28,"/vaddr":6442567236,"@id":"?HasTransparency@@YA_NW4DXGI_ALPHA_MODE@@@Z"}
-{"/rva":133792,"/size":16,"/vaddr":6442584736,"@id":"?QueryInterface@?$CUseCountedObject@V?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":133616,"/size":16,"/vaddr":6442584560,"@id":"?QueryInterface@?$CUseCountedObject@V?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":57332,"/size":0,"/vaddr":6442508276,"@id":"?_Reserve@?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@IEAAX_K@Z"}
 {"/procedure_size":240,"/rva":9392,"/size":240,"/vaddr":6442460336,"@id":"CDXGISwapChain::[IDXGISwapChain4]::Present1"}
 {"/rva":548944,"/size":0,"/vaddr":6442999888,"@id":"__imp_DCompositionCreateDevice2"}
 {"/rva":398984,"/size":0,"/vaddr":6442849928,"@id":"__imp__purecall"}
-{"/procedure_size":54,"/rva":294055,"/size":54,"/vaddr":6442744999,"@id":"`CDXGIFactory::ApplicationPresentationMode'::`1'::catch$0"}
-{"/procedure_size":12,"/rva":138817,"/size":12,"/vaddr":6442589761,"@id":"`CDXGIFactory::CreateSwapChainValidate'::`1'::dtor$0"}
+{"/procedure_size":54,"/rva":293847,"/size":54,"/vaddr":6442744791,"@id":"`CDXGIFactory::ApplicationPresentationMode'::`1'::catch$0"}
+{"/procedure_size":12,"/rva":138497,"/size":12,"/vaddr":6442589441,"@id":"`CDXGIFactory::CreateSwapChainValidate'::`1'::dtor$0"}
 {"/procedure_size":12,"/rva":137116,"/size":12,"/vaddr":6442588060,"@id":"`CDXGIOutput::TakeOwnershipImpl'::`1'::dtor$0"}
 {"/procedure_size":19,"/rva":134834,"/size":19,"/vaddr":6442585778,"@id":"`CLazyModule::CLazyModule'::`1'::dtor$3"}

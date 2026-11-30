@@ -9,8 +9,8 @@
 {"/procedure_size":494,"/rva":36864,"/size":494,"/vaddr":6442487808,"@id":"CDXGIAdapter::GetDesc2"}
 {"/rva":429440,"/size":0,"/vaddr":6442880384,"@id":"EventCheckMultiplaneOverlaySupportFail"}
 {"/rva":127824,"/size":32,"/vaddr":6442578768,"@id":"__imp_load_StretchBlt"}
-{"/procedure_size":12,"/rva":307044,"/size":12,"/vaddr":6442757988,"@id":"`CDXGIFactory::EnumAdapterByLuid'::`1'::dtor$0"}
-{"/procedure_size":19,"/rva":362345,"/size":19,"/vaddr":6442813289,"@id":"`CDXGILightweightDevice::~CDXGILightweightDevice'::`1'::dtor$2"}
+{"/procedure_size":12,"/rva":306836,"/size":12,"/vaddr":6442757780,"@id":"`CDXGIFactory::EnumAdapterByLuid'::`1'::dtor$0"}
+{"/procedure_size":19,"/rva":362393,"/size":19,"/vaddr":6442813337,"@id":"`CDXGILightweightDevice::~CDXGILightweightDevice'::`1'::dtor$2"}
 {"/procedure_size":16,"/rva":142189,"/size":16,"/vaddr":6442593133,"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIFactory5>::~CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIFactory5>'::`1'::dtor$0"}
 {"/procedure_size":27,"/rva":140940,"/size":27,"/vaddr":6442591884,"@id":"`NotificationRegistry::InsertNotificationRecord'::`1'::catch$0"}
 {"/rva":398064,"/size":0,"/vaddr":6442849008,"@id":"api-ms-win-core-libraryloader-l1-2-2_NULL_THUNK_DATA"}

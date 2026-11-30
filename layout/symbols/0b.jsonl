@@ -10,6 +10,6 @@
 {"/rva":501804,"/size":0,"/vaddr":6442952748,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-util-l1-1-0"}
 {"/rva":514320,"/size":0,"/vaddr":6442965264,"@id":"__hmod__ext_ms_win_rtcore_gdi_rgn_l1_1_0_dll"}
 {"/procedure_size":12,"/rva":265370,"/size":12,"/vaddr":6442716314,"@id":"`CDXGIOutput::GetOwnerDevice'::`1'::dtor$0"}
-{"/procedure_size":32,"/rva":269217,"/size":32,"/vaddr":6442720161,"@id":"`std::vector<CDXGIEnumeratedMode,std::allocator<CDXGIEnumeratedMode> >::_Reallocate'::`1'::catch$0"}
-{"/procedure_size":32,"/rva":271458,"/size":32,"/vaddr":6442722402,"@id":"`std::vector<DISPLAYCONFIG_PATH_INFO,std::allocator<DISPLAYCONFIG_PATH_INFO> >::resize'::`1'::catch$0"}
+{"/procedure_size":32,"/rva":269009,"/size":32,"/vaddr":6442719953,"@id":"`std::vector<CDXGIEnumeratedMode,std::allocator<CDXGIEnumeratedMode> >::_Reallocate'::`1'::catch$0"}
+{"/procedure_size":32,"/rva":271250,"/size":32,"/vaddr":6442722194,"@id":"`std::vector<DISPLAYCONFIG_PATH_INFO,std::allocator<DISPLAYCONFIG_PATH_INFO> >::resize'::`1'::catch$0"}
 {"/rva":123830,"/size":12,"/vaddr":6442574774,"@id":"memset"}

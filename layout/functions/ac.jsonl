@@ -7,6 +7,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":126432,"/size":32,"@id":"__imp_load_GetMonitorInfoW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":242083,"/size":19,"@id":"`CDXGIOutputDuplication::~CDXGIOutputDuplication'::`1'::dtor$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":141195,"/size":16,"@id":"`CDXGISwapChain::CPrepWin32Sentinel::~CPrepWin32Sentinel'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":277004,"/size":133,"@id":"`CLazyModule::ETWRundown'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":276796,"/size":133,"@id":"`CLazyModule::ETWRundown'::`1'::catch$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4192,"/size":25,"@id":"`dynamic initializer for 'g_Module''"}
-{"/cfg_edges":[],"/instructions":[],"/rva":283280,"/size":32,"@id":"`std::vector<unsigned short,std::allocator<unsigned short> >::resize'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":283072,"/size":32,"@id":"`std::vector<unsigned short,std::allocator<unsigned short> >::resize'::`1'::catch$0"}

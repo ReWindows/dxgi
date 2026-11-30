@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":47720,"/size":100,"@id":"??$_Uninit_copy@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@USOutputDesc@@@std@@@std@@@std@@PEAUSOutputDesc@@V?$allocator@USOutputDesc@@@2@@std@@YAPEAUSOutputDesc@@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@USOutputDesc@@@std@@@std@@@0@0PEAU1@AEAU?$_Wrap_alloc@V?$allocator@USOutputDesc@@@std@@@0@U_Nonscalar_ptr_iterator_tag@0@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":293136,"/size":64,"@id":"??_E?$TComObject@V?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":292928,"/size":64,"@id":"??_E?$TComObject@V?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@UEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":134016,"/size":16,"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@WNI@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":320180,"/size":204,"@id":"?ReleaseSurfaces@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@QEAAXPEBQEAUIDXGIResource@@IPEAU2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":353064,"/size":200,"@id":"?StringCbCatA@@YAJPEAD_KPEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":269720,"/size":184,"@id":"?_Reserve@?$vector@UCDXGIEnumeratedMode@@V?$allocator@UCDXGIEnumeratedMode@@@std@@@std@@IEAAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":320228,"/size":204,"@id":"?ReleaseSurfaces@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@QEAAXPEBQEAUIDXGIResource@@IPEAU2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":353112,"/size":200,"@id":"?StringCbCatA@@YAJPEAD_KPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":269512,"/size":184,"@id":"?_Reserve@?$vector@UCDXGIEnumeratedMode@@V?$allocator@UCDXGIEnumeratedMode@@@std@@@std@@IEAAX_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":14528,"/size":1248,"@id":"DXGIReportAdapterConfiguration"}

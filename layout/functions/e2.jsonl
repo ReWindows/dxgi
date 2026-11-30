@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":284848,"/size":16,"@id":"??$MakeScopeExit@V<lambda_078b72dd94abf7d63532289aa0d2321f>@@@@YA?AU?$ScopeExit@V<lambda_078b72dd94abf7d63532289aa0d2321f>@@@@$$QEAV<lambda_078b72dd94abf7d63532289aa0d2321f>@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":326716,"/size":111,"@id":"??1?$AutoHDC@V?$CComPtr@UIDXGISurface1@@@ATL@@@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":290600,"/size":88,"@id":"??1?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":284640,"/size":16,"@id":"??$MakeScopeExit@V<lambda_078b72dd94abf7d63532289aa0d2321f>@@@@YA?AU?$ScopeExit@V<lambda_078b72dd94abf7d63532289aa0d2321f>@@@@$$QEAV<lambda_078b72dd94abf7d63532289aa0d2321f>@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":326764,"/size":111,"@id":"??1?$AutoHDC@V?$CComPtr@UIDXGISurface1@@@ATL@@@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":290392,"/size":88,"@id":"??1?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":15972,"/size":44,"@id":"??1AutoSecurityDescriptor@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":366592,"/size":16,"@id":"?SetGlobalMetaData@CDXGIIndirectSwapChain@@UEAAJIPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":355792,"/size":468,"@id":"Template_ppqqqqqqqqqqqqqqqqq"}
+{"/cfg_edges":[],"/instructions":[],"/rva":366640,"/size":16,"@id":"?SetGlobalMetaData@CDXGIIndirectSwapChain@@UEAAJIPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":355840,"/size":468,"@id":"Template_ppqqqqqqqqqqqqqqqqq"}
 {"/cfg_edges":[],"/instructions":[],"/rva":136684,"/size":12,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIAdapter3>::SetPrivateDataHelper'::`1'::dtor$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":244545,"/size":12,"@id":"`CDXGIOutput::CheckOverlaySupport'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":319325,"/size":12,"@id":"`QueryHybridDiscreteList'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":319373,"/size":12,"@id":"`QueryHybridDiscreteList'::`1'::dtor$0"}

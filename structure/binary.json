@@ -8,8 +8,8 @@
   "file": "dxgi.dll",
   "machine": "0x8664",
   "pdb_age": 1,
-  "pdb_guid": "C3EEAD168CF5492CA8119089A6749850",
+  "pdb_guid": "083A0000548544D8903DF174A87DB9FB",
   "pdb_name": "dxgi.pdb",
-  "sha256": "ed26dbb9c3656767ca25887cdc3b45cf978afc75e064ff5457a36c7a69e55223",
-  "timestamp": "1534995396"
+  "sha256": "843f42ce8d28816a990adb0b9393592703f8ce5a4008e5f5513815a2886f973f",
+  "timestamp": "1652584854"
 }

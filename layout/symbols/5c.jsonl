@@ -8,13 +8,13 @@
 {"/rva":55632,"/size":160,"/vaddr":6442506576,"@id":"?HasDDAClient@CDXGIOutput@@UEAAHXZ"}
 {"/rva":134624,"/size":16,"/vaddr":6442585568,"@id":"?Release@?$CComObject@VCDXGILightweightDevice@@@ATL@@W7EAAKXZ"}
 {"/rva":23936,"/size":0,"/vaddr":6442474880,"@id":"?SwapChainDeath@CDXGIFactory@@SAXPEAV1@PEAVCDXGISwapChain@@@Z"}
-{"/rva":62768,"/size":20,"/vaddr":6442513712,"@id":"?TakeLock@CDXGIFactory@@UEAAXXZ"}
-{"/rva":353840,"/size":32,"/vaddr":6442804784,"@id":"?UCBreakCyclicReferences@CPublicUseCountWatcher@@UEAAXXZ"}
+{"/rva":62768,"/size":32,"/vaddr":6442513712,"@id":"?TakeLock@CDXGIFactory@@UEAAXXZ"}
+{"/rva":353888,"/size":32,"/vaddr":6442804832,"@id":"?UCBreakCyclicReferences@CPublicUseCountWatcher@@UEAAXXZ"}
 {"/rva":134512,"/size":16,"/vaddr":6442585456,"@id":"?_GetEntries@?$CDXGIUseCountedObjectImpl@UILockOwner@@UIDXGISwapChain4@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ"}
-{"/rva":282332,"/size":148,"/vaddr":6442733276,"@id":"?erase@?$_Hash@V?$_Umap_traits@PEAUHWND__@@UDCompositionInfo@CLazyModule@@V?$_Uhash_compare@PEAUHWND__@@U?$hash@PEAUHWND__@@@std@@U?$equal_to@PEAUHWND__@@@3@@std@@V?$allocator@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@@5@$0A@@std@@@std@@QEAA_KAEBQEAUHWND__@@@Z"}
+{"/rva":282124,"/size":148,"/vaddr":6442733068,"@id":"?erase@?$_Hash@V?$_Umap_traits@PEAUHWND__@@UDCompositionInfo@CLazyModule@@V?$_Uhash_compare@PEAUHWND__@@U?$hash@PEAUHWND__@@@std@@U?$equal_to@PEAUHWND__@@@3@@std@@V?$allocator@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@@5@$0A@@std@@@std@@QEAA_KAEBQEAUHWND__@@@Z"}
 {"/procedure_size":148,"/rva":58400,"/size":148,"/vaddr":6442509344,"@id":"GetAdapterAndSourceInfo"}
 {"/rva":430688,"/size":0,"/vaddr":6442881632,"@id":"IDXGISwapChain_GetBuffer_Stop"}
 {"/procedure_size":27,"/rva":143622,"/size":27,"/vaddr":6442594566,"@id":"_onexit$fin$0"}
 {"/procedure_size":34,"/rva":136399,"/size":34,"/vaddr":6442587343,"@id":"`CDXGIAdapter::CheckInterfaceSupport'::`1'::catch$1"}
-{"/procedure_size":19,"/rva":362035,"/size":19,"/vaddr":6442812979,"@id":"`CDXGIIndirectSwapChain::~CDXGIIndirectSwapChain'::`1'::dtor$1"}
+{"/procedure_size":19,"/rva":362083,"/size":19,"/vaddr":6442813027,"@id":"`CDXGIIndirectSwapChain::~CDXGIIndirectSwapChain'::`1'::dtor$1"}
 {"/rva":499880,"/size":0,"/vaddr":6442950824,"@id":"api-ms-win-dwmapi-l1-1-0_NULL_THUNK_DATA_DLB"}

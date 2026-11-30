@@ -7,7 +7,7 @@
 {"/rva":36864,"/size":0,"/vaddr":6442487808,"@id":"?GetDesc2@CDXGIAdapter@@UEAAJPEAUDXGI_ADAPTER_DESC2@@@Z"}
 {"/rva":133152,"/size":16,"/vaddr":6442584096,"@id":"?GetDevice@CDXGISwapChain@@WII@EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":83376,"/size":0,"/vaddr":6442534320,"@id":"?ValidatePresent@CDXGISwapChain@@QEAAJPEBUSPresentArgs@@IPEBUtagRECT@@IPEBUDXGI_SCROLL_RECT@@AEBUDXGI_INTERNAL_CONTENT_PROTECTION@@PEAUIDXGIResource@@AEA_N@Z"}
-{"/rva":280916,"/size":128,"/vaddr":6442731860,"@id":"?_Grow@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAA_N_K_N@Z"}
+{"/rva":280708,"/size":128,"/vaddr":6442731652,"@id":"?_Grow@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAA_N_K_N@Z"}
 {"/rva":219928,"/size":120,"/vaddr":6442670872,"@id":"?erase@?$list@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@V?$allocator@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@2@@std@@QEAA?AV?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@2@V?$_List_const_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@2@@Z"}
 {"/procedure_size":25,"/rva":4352,"/size":25,"/vaddr":6442455296,"@id":"ATL::`dynamic initializer for '_AtlComModule''"}
 {"/procedure_size":109,"/rva":32656,"/size":109,"/vaddr":6442483600,"@id":"CDXGIFactory::QIFactory"}

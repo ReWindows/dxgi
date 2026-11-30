@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":132464,"/size":16,"@id":"?AddRef@?$CComObject@VCDXGIAdapter@@@ATL@@WII@EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":257696,"/size":96,"@id":"?GetDisplayModeList1@CDXGIOutput@@UEAAJW4DXGI_FORMAT@@IPEAIPEAUDXGI_MODE_DESC1@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":129664,"/size":32,"@id":"__imp_load_GetWindowDisplayAffinity"}
-{"/cfg_edges":[],"/instructions":[],"/rva":137790,"/size":12,"@id":"`CDXGIFactory::CreateSoftwareAdapter'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":137470,"/size":12,"@id":"`CDXGIFactory::CreateSoftwareAdapter'::`1'::dtor$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":243763,"/size":16,"@id":"`CSourceBitsExistingDXGISurface::`scalar deleting destructor''::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":285693,"/size":12,"@id":"`std::_Med3<SAdapterDesc * __ptr64>'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":285485,"/size":12,"@id":"`std::_Med3<SAdapterDesc * __ptr64>'::`1'::dtor$1"}

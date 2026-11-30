@@ -4,12 +4,12 @@
 {"/rva":407008,"/size":0,"/vaddr":6442857952,"@id":"??_C@_0BI@JGOLBODG@D3DKMTOutputDuplPresent?$AA@"}
 {"/rva":438264,"/size":0,"/vaddr":6442889208,"@id":"??_C@_0L@CLEKDNLE@L8A8_UNORM?$AA@"}
 {"/rva":52032,"/size":0,"/vaddr":6442502976,"@id":"?DXGIThrowFailure@@YAXJ@Z"}
-{"/rva":65744,"/size":0,"/vaddr":6442516688,"@id":"?EnumAdapters1@CDXGIFactory@@UEAAJIPEAPEAUIDXGIAdapter1@@@Z"}
+{"/rva":64256,"/size":0,"/vaddr":6442515200,"@id":"?EnumAdapters1@CDXGIFactory@@UEAAJIPEAPEAUIDXGIAdapter1@@@Z"}
 {"/rva":20864,"/size":96,"/vaddr":6442471808,"@id":"?erase@?$list@UNotificationRecord@NotificationRegistry@@V?$allocator@UNotificationRecord@NotificationRegistry@@@std@@@std@@QEAA?AV?$_List_iterator@V?$_List_val@U?$_List_simple_types@UNotificationRecord@NotificationRegistry@@@std@@@std@@@2@V?$_List_const_iterator@V?$_List_val@U?$_List_simple_types@UNotificationRecord@NotificationRegistry@@@std@@@std@@@2@@Z"}
-{"/procedure_size":292,"/rva":69944,"/size":292,"/vaddr":6442520888,"@id":"CDXGIFactory::AdjustEnumForHybrid"}
+{"/procedure_size":292,"/rva":68456,"/size":292,"/vaddr":6442519400,"@id":"CDXGIFactory::AdjustEnumForHybrid"}
 {"/rva":430240,"/size":0,"/vaddr":6442881184,"@id":"EventDestroyOutput"}
-{"/procedure_size":12,"/rva":315220,"/size":12,"/vaddr":6442766164,"@id":"`CDXGIFactory::OnAltEnter'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":315268,"/size":12,"/vaddr":6442766212,"@id":"`CDXGIFactory::OnAltEnter'::`1'::dtor$1"}
 {"/procedure_size":46,"/rva":140488,"/size":46,"/vaddr":6442591432,"@id":"`CDXGISwapChain::HybridInfo::~HybridInfo'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":352184,"/size":12,"/vaddr":6442803128,"@id":"`CDXGISwapChain::SetupIndirectSwapChain'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":352232,"/size":12,"/vaddr":6442803176,"@id":"`CDXGISwapChain::SetupIndirectSwapChain'::`1'::dtor$1"}
 {"/procedure_size":37,"/rva":141116,"/size":37,"/vaddr":6442592060,"@id":"`CFlipPresentToDWM<CDXGISwapChainWrapper>::FlipPresentCore'::`1'::catch$0"}
 {"/rva":123878,"/size":12,"/vaddr":6442574822,"@id":"memcpy"}

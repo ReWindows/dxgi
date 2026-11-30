@@ -4,11 +4,11 @@
 {"/rva":413112,"/size":0,"/vaddr":6442864056,"@id":"??_C@_0O@NGMJCAIB@GetClientRect?$AA@"}
 {"/rva":132688,"/size":16,"/vaddr":6442583632,"@id":"?AddRef@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@WBA@EAAKXZ"}
 {"/rva":132800,"/size":16,"/vaddr":6442583744,"@id":"?AddRef@?$CMTUseCountedObject@VCDXGISwapChain@@@@WJI@EAAKXZ"}
-{"/rva":341280,"/size":208,"/vaddr":6442792224,"@id":"?GetSourceRect@CDXGISwapChain@@UEAAJPEAUtagRECT@@@Z"}
+{"/rva":341328,"/size":208,"/vaddr":6442792272,"@id":"?GetSourceRect@CDXGISwapChain@@UEAAJPEAUtagRECT@@@Z"}
 {"/procedure_size":53,"/rva":12252,"/size":53,"/vaddr":6442463196,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,`CDXGISwapChain::CheckPresentDurationSupport'::`2'::SAPIETWHelper>::operator="}
 {"/procedure_size":27,"/rva":12312,"/size":27,"/vaddr":6442463256,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,Valid<2147942487>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,DXGIContractHrBase>::operator long"}
 {"/rva":430064,"/size":0,"/vaddr":6442881008,"@id":"IDXGIOutput_GetDisplaySurfaceData_Stop"}
-{"/rva":355400,"/size":128,"/vaddr":6442806344,"@id":"Template_ppD4"}
+{"/rva":355448,"/size":128,"/vaddr":6442806392,"@id":"Template_ppD4"}
 {"/rva":405336,"/size":0,"/vaddr":6442856280,"@id":"_GUID_54ec77fa_1377_44e6_8c32_88fd5f44c84c"}
 {"/rva":496208,"/size":0,"/vaddr":6442947152,"@id":"_TI1?AV_com_error@@"}
 {"/procedure_size":102,"/rva":143307,"/size":102,"/vaddr":6442594251,"@id":"__DllMainCRTStartup$filt$7"}

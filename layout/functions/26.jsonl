@@ -9,5 +9,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":142543,"/size":12,"@id":"`CDXGIOutput::CheckOverlayColorSpaceSupport'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":221924,"/size":12,"@id":"`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC1>'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":141414,"/size":38,"@id":"`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::dtor$3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":275866,"/size":12,"@id":"`DXGIGetDebugInterface1Impl'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":275658,"/size":12,"@id":"`DXGIGetDebugInterface1Impl'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":142316,"/size":12,"@id":"`RetrieveKMTHandle'::`1'::dtor$0"}

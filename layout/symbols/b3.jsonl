@@ -5,7 +5,7 @@
 {"/rva":410016,"/size":0,"/vaddr":6442860960,"@id":"??_C@_0N@POEIPGGF@not?5a?5socket?$AA@"}
 {"/rva":72784,"/size":0,"/vaddr":6442523728,"@id":"?ComposePartialPresentation@CDXGISwapChain@@QEAAJAEAU_D3DKMT_DIRTYREGIONS@@KAEAIIPEBUtagRECT@@PEBUDXGI_SCROLL_RECT@@@Z"}
 {"/rva":61132,"/size":60,"/vaddr":6442512076,"@id":"?ConvertGraphicsPreemptionEnum@@YA?AW4DXGI_GRAPHICS_PREEMPTION_GRANULARITY@@W4_D3DKMDT_GRAPHICS_PREEMPTION_GRANULARITY@@@Z"}
-{"/rva":364060,"/size":32,"/vaddr":6442815004,"@id":"?DXGICreateLightweightDeviceForAdapter@@YAJPEAUIDXGIAdapter@@PEAPEAUIDXGILightweightDevice@@@Z"}
+{"/rva":364108,"/size":32,"/vaddr":6442815052,"@id":"?DXGICreateLightweightDeviceForAdapter@@YAJPEAUIDXGIAdapter@@PEAPEAUIDXGILightweightDevice@@@Z"}
 {"/rva":9200,"/size":0,"/vaddr":6442460144,"@id":"?GetDesc1@CDXGISwapChain@@UEAAJPEAUDXGI_SWAP_CHAIN_DESC1@@@Z"}
 {"/rva":10064,"/size":0,"/vaddr":6442461008,"@id":"?GetFrameLatencyWaitableObject@CDXGISwapChain@@UEAAPEAXXZ"}
 {"/rva":264848,"/size":208,"/vaddr":6442715792,"@id":"?GetMonitorRect@CDXGIOutput@@QEAAXPEAUtagRECT@@@Z"}
@@ -15,7 +15,7 @@
 {"/rva":398464,"/size":0,"/vaddr":6442849408,"@id":"__imp_CreateSemaphoreExW"}
 {"/rva":397904,"/size":0,"/vaddr":6442848848,"@id":"__imp_GetProcessHeap"}
 {"/procedure_size":37,"/rva":136747,"/size":37,"/vaddr":6442587691,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIAdapter3>::SetPrivateDataHelper'::`1'::catch$1"}
-{"/procedure_size":12,"/rva":276980,"/size":12,"/vaddr":6442727924,"@id":"`CLazyModule::ETWRundown'::`1'::dtor$2"}
+{"/procedure_size":12,"/rva":276772,"/size":12,"/vaddr":6442727716,"@id":"`CLazyModule::ETWRundown'::`1'::dtor$2"}
 {"/procedure_size":12,"/rva":245580,"/size":12,"/vaddr":6442696524,"@id":"`ConvertingRotatingStretchBlt'::`1'::dtor$0"}
 {"/procedure_size":172,"/rva":101272,"/size":172,"/vaddr":6442552216,"@id":"std::vector<_D3DKMT_ADAPTERINFO,std::allocator<_D3DKMT_ADAPTERINFO> >::_Reserve"}
 {"/rva":398040,"/size":0,"/vaddr":6442848984,"@id":"api-ms-win-core-libraryloader-l1-2-0_NULL_THUNK_DATA"}

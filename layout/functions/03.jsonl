@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":229348,"/size":148,"@id":"??$StretchScanline@$0FJ@$09@@YAXPEAEII0II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":229592,"/size":148,"@id":"??$StretchScanline@$0FJ@$09@@YAXPEAEII0II@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":98832,"/size":13,"@id":"??1?$CComPtr@UID3D12CommandQueue@@@ATL@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":102716,"/size":73,"@id":"??1CAtlComModule@ATL@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":66912,"/size":20,"@id":"?ReleaseLock@CDXGIFactory@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":65424,"/size":20,"@id":"?ReleaseLock@CDXGIFactory@@UEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":214800,"/size":128,"@id":"?erase@?$vector@EV?$allocator@E@std@@@std@@QEAA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@E@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@E@std@@@std@@@2@0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":355664,"/size":128,"@id":"Template_ppp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":355712,"/size":128,"@id":"Template_ppp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":124848,"/size":24,"@id":"__dllonexit"}
 {"/cfg_edges":[],"/instructions":[],"/rva":131152,"/size":20,"@id":"__imp_load_SetProcessDpiAwarenessInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":368363,"/size":12,"@id":"`ATL::CComObject<CDXGI2Display>::CComObject<CDXGI2Display>'::`1'::dtor$0"}

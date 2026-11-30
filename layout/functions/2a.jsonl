@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":291240,"/size":28,"@id":"??1CFinalReleaseSentinel@?$CUseCountedObject@V?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":63956,"/size":133,"@id":"?ClearAdapters@CDXGIFactory@@AEAAXP6AJPEBU_D3DKMT_CLOSEADAPTER@@@Z@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":291032,"/size":28,"@id":"??1CFinalReleaseSentinel@?$CUseCountedObject@V?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":69924,"/size":133,"@id":"?ClearAdapters@CDXGIFactory@@AEAAXP6AJPEBU_D3DKMT_CLOSEADAPTER@@@Z@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11232,"/size":625,"@id":"?FlipPresentCore@?$CFlipPresentToDWM@UCDXGISwapChainWrapper@@@@QEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":134080,"/size":16,"@id":"?Release@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@WBA@EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":113684,"/size":108,"@id":"?SetPrimarySurfacePrivateData@@YAXPEAUIDXGIResource@@IAEBVCDDI_PRIMARY_DESC@@@Z"}
@@ -7,5 +7,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":126304,"/size":128,"@id":"__tailMerge_ext_ms_win_rtcore_ntuser_sysparams_l1_1_0_dll"}
 {"/cfg_edges":[],"/instructions":[],"/rva":136105,"/size":12,"@id":"`ATL::CComObject<CDXGIFactory>::CComObject<CDXGIFactory>'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":140640,"/size":19,"@id":"`CDXGISwapChain::HybridInfo::~HybridInfo'::`1'::dtor$5"}
-{"/cfg_edges":[],"/instructions":[],"/rva":280457,"/size":12,"@id":"`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":280249,"/size":12,"@id":"`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":137298,"/size":12,"@id":"`CModule::InsertFactory'::`1'::dtor$0"}

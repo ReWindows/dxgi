@@ -5,12 +5,12 @@
 {"/rva":437120,"/size":0,"/vaddr":6442888064,"@id":"??_C@_0L@HCIJEIOO@R8G8_SNORM?$AA@"}
 {"/rva":436872,"/size":0,"/vaddr":6442887816,"@id":"??_C@_0N@IBFMNEBD@R16G16_SNORM?$AA@"}
 {"/rva":407416,"/size":0,"/vaddr":6442858360,"@id":"??_C@_1BE@FHHGECGN@?$AAd?$AA3?$AAd?$AA1?$AA1?$AA?4?$AAd?$AAl?$AAl?$AA?$AA@"}
-{"/rva":293136,"/size":0,"/vaddr":6442744080,"@id":"??_E?$TComObject@V?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@UEAAPEAXI@Z"}
+{"/rva":292928,"/size":0,"/vaddr":6442743872,"@id":"??_E?$TComObject@V?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@UEAAPEAXI@Z"}
 {"/rva":133056,"/size":0,"/vaddr":6442584000,"@id":"?GetSharedHandle@?$CDXGIResourceImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter3@@@@UEAAJPEA_K@Z"}
 {"/rva":134016,"/size":16,"/vaddr":6442584960,"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@WNI@EAAKXZ"}
-{"/rva":320180,"/size":204,"/vaddr":6442771124,"@id":"?ReleaseSurfaces@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@QEAAXPEBQEAUIDXGIResource@@IPEAU2@@Z"}
-{"/rva":353064,"/size":200,"/vaddr":6442804008,"@id":"?StringCbCatA@@YAJPEAD_KPEBD@Z"}
-{"/rva":269720,"/size":184,"/vaddr":6442720664,"@id":"?_Reserve@?$vector@UCDXGIEnumeratedMode@@V?$allocator@UCDXGIEnumeratedMode@@@std@@@std@@IEAAX_K@Z"}
+{"/rva":320228,"/size":204,"/vaddr":6442771172,"@id":"?ReleaseSurfaces@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@QEAAXPEBQEAUIDXGIResource@@IPEAU2@@Z"}
+{"/rva":353112,"/size":200,"/vaddr":6442804056,"@id":"?StringCbCatA@@YAJPEAD_KPEBD@Z"}
+{"/rva":269512,"/size":184,"/vaddr":6442720456,"@id":"?_Reserve@?$vector@UCDXGIEnumeratedMode@@V?$allocator@UCDXGIEnumeratedMode@@@std@@@std@@IEAAX_K@Z"}
 {"/procedure_size":53,"/rva":52416,"/size":53,"/vaddr":6442503360,"@id":"CDXGIOutput::IsMPOAllowed"}
 {"/rva":14528,"/size":1248,"/vaddr":6442465472,"@id":"DXGIReportAdapterConfiguration"}
 {"/rva":549656,"/size":0,"/vaddr":6443000600,"@id":"__imp_SetProcessDpiAwarenessInternal"}

@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":224448,"/size":156,"@id":"??$StretchScanline@$09$0FH@@@YAXPEAEII0II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":224292,"/size":156,"@id":"??$StretchScanline@$09$0FH@@@YAXPEAEII0II@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":115632,"/size":252,"@id":"?LogCreateSwapChainEvent@CDXGITelemetryHelper@@QEAAXPEBUDXGI_SWAP_CHAIN_DESC@@PEAPEAUIDXGISwapChainDWM@@J@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8512,"/size":673,"@id":"?Present@CDXGISwapChain@@UEAAJII@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":32480,"/size":16,"@id":"?_GetEntries@?$CDXGIUseCountedDeviceSubObjectImpl@UIDXGISwapChain4@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":27424,"/size":223,"@id":"?lower_bound@?$_Hash@V?$_Umap_traits@USGuid@@VCPrivateData@@V?$_Uhash_compare@USGuid@@V?$hash@USGuid@@@std@@U?$equal_to@USGuid@@@3@@std@@V?$allocator@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@4@$0A@@std@@@std@@QEAA?AV?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@2@AEBUSGuid@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":143205,"/size":102,"@id":"__DllMainCRTStartup$filt$6"}
 {"/cfg_edges":[],"/instructions":[],"/rva":128240,"/size":32,"@id":"__imp_load_SetRectRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":138907,"/size":12,"@id":"`CDXGIFactory::GetDeviceAdapter'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":137588,"/size":12,"@id":"`CDXGIFactory::SampleAdaptersWorker'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138587,"/size":12,"@id":"`CDXGIFactory::GetDeviceAdapter'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138753,"/size":12,"@id":"`CDXGIFactory::SampleAdaptersWorker'::`1'::dtor$3"}

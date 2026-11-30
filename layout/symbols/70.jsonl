@@ -5,9 +5,9 @@
 {"/rva":406760,"/size":0,"/vaddr":6442857704,"@id":"??_C@_0BK@PBPHFHJC@D3DKMTReclaimAllocations2?$AA@"}
 {"/rva":402728,"/size":0,"/vaddr":6442853672,"@id":"??_C@_0BP@IFGNNDCL@GetRealPtrPtrCreateDXGIFactory?$AA@"}
 {"/rva":407232,"/size":0,"/vaddr":6442858176,"@id":"??_C@_0M@ELMKLKEM@D3DKMTLock2?$AA@"}
-{"/rva":302864,"/size":1024,"/vaddr":6442753808,"@id":"?CreateSwapChain_SDK_MSG@@YAXPEAVCDXGIFactory@@W4DXGI_Message_Id@@PEBUDXGI_SWAP_CHAIN_DESC_INTERNAL@@@Z"}
+{"/rva":302656,"/size":1024,"/vaddr":6442753600,"@id":"?CreateSwapChain_SDK_MSG@@YAXPEAVCDXGIFactory@@W4DXGI_Message_Id@@PEBUDXGI_SWAP_CHAIN_DESC_INTERNAL@@@Z"}
 {"/rva":255168,"/size":133,"/vaddr":6442706112,"@id":"?FindClosestMatchingModeFromDesktop@CDXGIOutput@@UEAAJPEBUDXGI_MODE_DESC1@@PEAU2@PEAUIUnknown@@@Z"}
-{"/rva":265392,"/size":256,"/vaddr":6442716336,"@id":"?GetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGIOutputDuplication@@@@UEAAJAEBU_GUID@@PEAIPEAX@Z"}
+{"/rva":311760,"/size":256,"/vaddr":6442762704,"@id":"?GetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGIOutputDuplication@@@@UEAAJAEBU_GUID@@PEAIPEAX@Z"}
 {"/rva":94124,"/size":0,"/vaddr":6442545068,"@id":"?InitDirectFlip@CDXGISwapChain@@IEAAXXZ"}
 {"/rva":16620,"/size":100,"/vaddr":6442467564,"@id":"?_Buynode0@?$_Tree_buy@U?$pair@$$CBU_LUID@@_N@std@@V?$allocator@U?$pair@$$CBU_LUID@@_N@std@@@2@@std@@QEAAPEAU?$_Tree_node@U?$pair@$$CBU_LUID@@_N@std@@PEAX@2@XZ"}
 {"/rva":134496,"/size":16,"/vaddr":6442585440,"@id":"?_GetEntries@?$CDXGIUseCountedDeviceSubObjectImpl@UIDXGIIndirectSwapChain@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ"}

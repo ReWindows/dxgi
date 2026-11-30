@@ -2,6 +2,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":208996,"/size":396,"@id":"?FinalRelease@CDXGIOutputDuplication@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":56704,"/size":161,"@id":"?IsIndependentFlipSupported@CDXGIOutput@@UEAAHXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":103504,"/size":152,"@id":"?MonitorEnumProc@CDXGIOutputBase@@KAHPEAUHMONITOR__@@PEAUHDC__@@PEAUtagRECT@@_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":281044,"/size":88,"@id":"?_Hashval@?$_Hash@V?$_Umap_traits@PEAUHWND__@@UDCompositionInfo@CLazyModule@@V?$_Uhash_compare@PEAUHWND__@@U?$hash@PEAUHWND__@@@std@@U?$equal_to@PEAUHWND__@@@3@@std@@V?$allocator@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@@5@$0A@@std@@@std@@IEBA_KAEBQEAUHWND__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":280836,"/size":88,"@id":"?_Hashval@?$_Hash@V?$_Umap_traits@PEAUHWND__@@UDCompositionInfo@CLazyModule@@V?$_Uhash_compare@PEAUHWND__@@U?$hash@PEAUHWND__@@@std@@U?$equal_to@PEAUHWND__@@@3@@std@@V?$allocator@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@@5@$0A@@std@@@std@@IEBA_KAEBQEAUHWND__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":121488,"/size":80,"@id":"?message@_Iostream_error_category@std@@UEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@2@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":138841,"/size":12,"@id":"`CDXGIFactory::CreateSwapChainValidate'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138521,"/size":12,"@id":"`CDXGIFactory::CreateSwapChainValidate'::`1'::dtor$2"}

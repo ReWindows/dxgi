@@ -9,5 +9,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":125888,"/size":32,"@id":"__imp_load_DCompositionCreateSurfaceHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":127472,"/size":32,"@id":"__imp_load_GetDeviceCaps"}
 {"/cfg_edges":[],"/instructions":[],"/rva":136279,"/size":12,"@id":"`ATL::CComObject<CDXGIAdapter>::~CComObject<CDXGIAdapter>'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":297015,"/size":27,"@id":"`CDXGIFactory::CreateIndirectSwapChainImpl'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":315208,"/size":12,"@id":"`CDXGIFactory::OnAltEnter'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":296807,"/size":27,"@id":"`CDXGIFactory::CreateIndirectSwapChainImpl'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":315256,"/size":12,"@id":"`CDXGIFactory::OnAltEnter'::`1'::dtor$0"}

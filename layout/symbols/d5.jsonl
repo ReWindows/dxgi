@@ -4,7 +4,7 @@
 {"/rva":407992,"/size":0,"/vaddr":6442858936,"@id":"??_C@_0BN@FGDADKCC@Proxy?5window?5is?5NOT?5top?5most?$AA@"}
 {"/rva":406504,"/size":0,"/vaddr":6442857448,"@id":"??_C@_0BO@KINNAICC@D3DKMTUpdateGpuVirtualAddress?$AA@"}
 {"/rva":35072,"/size":80,"/vaddr":6442486016,"@id":"?CloseKernelHandle@CDXGIAdapter@@UEAAJPEAX@Z"}
-{"/rva":363680,"/size":380,"/vaddr":6442814624,"@id":"?CreateInternalDevice@CDXGILightweightDevice@@IEAAXU_LUID@@@Z"}
+{"/rva":363728,"/size":380,"/vaddr":6442814672,"@id":"?CreateInternalDevice@CDXGILightweightDevice@@IEAAXU_LUID@@@Z"}
 {"/rva":9648,"/size":0,"/vaddr":6442460592,"@id":"?GetRestrictToOutput@CDXGISwapChain@@UEAAJPEAPEAUIDXGIOutput@@@Z"}
 {"/rva":13384,"/size":220,"/vaddr":6442464328,"@id":"?LogCreateSwapChainForCompositionSurfaceHandleEvent@CDXGITelemetryHelper@@QEAAXPEBUDXGI_SWAP_CHAIN_DESC1@@PEAPEAUIDXGISwapChain1@@J@Z"}
 {"/rva":84236,"/size":0,"/vaddr":6442535180,"@id":"?MakeWindowAssociation@CDXGISwapChain@@QEAAXI@Z"}

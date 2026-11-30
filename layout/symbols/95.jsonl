@@ -1,5 +1,5 @@
 {"/rva":404280,"/size":0,"/vaddr":6442855224,"@id":"??_C@_0CE@HJAFEAFG@D3DKMTSetSyncRefreshCountWaitTar@"}
-{"/rva":360064,"/size":256,"/vaddr":6442811008,"@id":"?SetStereoEnabled@CDXGIFactory@@UEAAXH@Z"}
+{"/rva":360112,"/size":256,"/vaddr":6442811056,"@id":"?SetStereoEnabled@CDXGIFactory@@UEAAXH@Z"}
 {"/rva":21604,"/size":0,"/vaddr":6442472548,"@id":"?_Ufill@?$vector@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@std@@U?$_Wrap_alloc@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@std@@@std@@@2@@std@@IEAAPEAV?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@2@PEAV32@_KPEBV32@@Z"}
 {"/procedure_size":308,"/rva":23936,"/size":308,"/vaddr":6442474880,"@id":"CDXGIFactory::SwapChainDeath"}
 {"/rva":429232,"/size":0,"/vaddr":6442880176,"@id":"IDXGIFactory_EnumAdapters_Start"}

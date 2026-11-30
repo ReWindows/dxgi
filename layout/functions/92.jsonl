@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":225280,"/size":176,"@id":"??$StretchScanline@$0BI@$0FG@@@YAXPEAEII0II@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":98880,"/size":83,"@id":"?DestroyOwnedBuffer@CDXGISwapChain@@KAXPEAUIUnknown@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":98640,"/size":62,"@id":"?GetResourceParent@CDXGISwapChain@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":342692,"/size":60,"@id":"?IsRedirected@CDXGISwapChain@@IEBA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":342740,"/size":60,"@id":"?IsRedirected@CDXGISwapChain@@IEBA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":374880,"/size":80,"@id":"?ProcessCommand@ProxyWindow@@UEAAJW4ProxyWindowCommands@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":20864,"/size":96,"@id":"?erase@?$list@PEAVCDXGISwapChain@@V?$allocator@PEAVCDXGISwapChain@@@std@@@std@@QEAA?AV?$_List_iterator@V?$_List_val@U?$_List_simple_types@PEAVCDXGISwapChain@@@std@@@std@@@2@V?$_List_const_iterator@V?$_List_val@U?$_List_simple_types@PEAVCDXGISwapChain@@@std@@@std@@@2@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":123854,"/size":12,"@id":"_CxxThrowException"}

@@ -6,9 +6,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":55632,"/size":160,"@id":"?HasDDAClient@CDXGIOutput@@UEAAHXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":134624,"/size":16,"@id":"?Release@?$CComObject@VCDXGILightweightDevice@@@ATL@@W7EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":23936,"/size":308,"@id":"?SwapChainDeath@CDXGIFactory@@SAXPEAV1@PEAVCDXGISwapChain@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":62768,"/size":20,"@id":"?TakeLock@CDXGIFactory@@UEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":353840,"/size":32,"@id":"?UCBreakCyclicReferences@CPublicUseCountWatcher@@UEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":282332,"/size":148,"@id":"?erase@?$_Hash@V?$_Umap_traits@PEAUHWND__@@UDCompositionInfo@CLazyModule@@V?$_Uhash_compare@PEAUHWND__@@U?$hash@PEAUHWND__@@@std@@U?$equal_to@PEAUHWND__@@@3@@std@@V?$allocator@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@@5@$0A@@std@@@std@@QEAA_KAEBQEAUHWND__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":62768,"/size":32,"@id":"?TakeLock@CDXGIFactory@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":353888,"/size":32,"@id":"?UCBreakCyclicReferences@CPublicUseCountWatcher@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":282124,"/size":148,"@id":"?erase@?$_Hash@V?$_Umap_traits@PEAUHWND__@@UDCompositionInfo@CLazyModule@@V?$_Uhash_compare@PEAUHWND__@@U?$hash@PEAUHWND__@@@std@@U?$equal_to@PEAUHWND__@@@3@@std@@V?$allocator@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@@5@$0A@@std@@@std@@QEAA_KAEBQEAUHWND__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":143622,"/size":27,"@id":"_onexit$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":136399,"/size":34,"@id":"`CDXGIAdapter::CheckInterfaceSupport'::`1'::catch$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":362035,"/size":19,"@id":"`CDXGIIndirectSwapChain::~CDXGIIndirectSwapChain'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":362083,"/size":19,"@id":"`CDXGIIndirectSwapChain::~CDXGIIndirectSwapChain'::`1'::dtor$1"}

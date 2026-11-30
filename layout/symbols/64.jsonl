@@ -2,9 +2,9 @@
 {"/rva":405584,"/size":0,"/vaddr":6442856528,"@id":"??_C@_0BE@EKHPPEOE@D3DKMTEnumAdapters2?$AA@"}
 {"/rva":439696,"/size":0,"/vaddr":6442890640,"@id":"??_C@_0BH@MOPODJFJ@D3DKMTReleaseSwapChain?$AA@"}
 {"/rva":107168,"/size":48,"/vaddr":6442558112,"@id":"?DXGI_SDK_MSG_SWAPCHAIN@@YAXPEAUIDXGIDebugProducer@@W4DXGI_Message_Id@@ZZ"}
-{"/rva":339104,"/size":48,"/vaddr":6442790048,"@id":"?GetCurrentProxySurface@CDXGISwapChain@@IEAAPEAUIDXGIResource@@XZ"}
+{"/rva":339152,"/size":48,"/vaddr":6442790096,"@id":"?GetCurrentProxySurface@CDXGISwapChain@@IEAAPEAUIDXGIResource@@XZ"}
 {"/rva":217776,"/size":48,"/vaddr":6442668720,"@id":"?IsLda@CDXGIBaseAdapter@@UEAA_NXZ"}
-{"/rva":279092,"/size":60,"/vaddr":6442730036,"@id":"?SafeAddUse@?$CMTUseCountedObjectRootEx@UILockOwner@@@@QEAAHXZ"}
+{"/rva":278884,"/size":60,"/vaddr":6442729828,"@id":"?SafeAddUse@?$CMTUseCountedObjectRootEx@UILockOwner@@@@QEAAHXZ"}
 {"/rva":219184,"/size":172,"/vaddr":6442670128,"@id":"?UnregisterDestructionCallback@CDestructionNotifier@@UEAAJI@Z"}
 {"/procedure_size":625,"/rva":11232,"/size":625,"/vaddr":6442462176,"@id":"CFlipPresentToDWM<CDXGISwapChainWrapper>::FlipPresentCore"}
 {"/rva":412608,"/size":0,"/vaddr":6442863552,"@id":"IDXGIAdapter_GetDesc_Start"}

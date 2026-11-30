@@ -5,7 +5,7 @@
 {"/rva":433696,"/size":0,"/vaddr":6442884640,"@id":"??_C@_0DN@HLLAFLFA@Factory?5creation?5failed?3?5DXGIDeb@"}
 {"/rva":132480,"/size":0,"/vaddr":6442583424,"@id":"?AddRef@?$CComObject@VCDXGIAdapter@@@ATL@@UEAAKXZ"}
 {"/rva":133200,"/size":16,"/vaddr":6442584144,"@id":"?GetLastPresentCount@CDXGISwapChain@@WHI@EAAJPEAI@Z"}
-{"/rva":133632,"/size":16,"/vaddr":6442584576,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":133648,"/size":16,"/vaddr":6442584592,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":121728,"/size":48,"/vaddr":6442572672,"@id":"?_Syserror_map@std@@YAPEBDH@Z"}
 {"/rva":430224,"/size":0,"/vaddr":6442881168,"@id":"EventGetMultiplaneOverlayCaps"}
 {"/rva":398000,"/size":0,"/vaddr":6442848944,"@id":"__imp_FreeLibrary"}

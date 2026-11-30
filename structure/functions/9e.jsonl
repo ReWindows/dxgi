@@ -2,5 +2,5 @@
 {"@id":"??0?$TComObject@V?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@QEAA@PEAXAEBUTConstructorArgs@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@AEBU_GUID@@PEAPEAX@Z","symbol_ids":["??0?$TComObject@V?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@QEAA@PEAXAEBUTConstructorArgs@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@AEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"??0CDXGIEnumeratedMode@@QEAA@AEBU_D3DKMT_DISPLAYMODE@@W4DXGI_FORMAT@@@Z","symbol_ids":["??0CDXGIEnumeratedMode@@QEAA@AEBU_D3DKMT_DISPLAYMODE@@W4DXGI_FORMAT@@@Z","CDXGIEnumeratedMode::CDXGIEnumeratedMode"]}
 {"@id":"??_Elength_error@std@@UEAAPEAXI@Z","symbol_ids":["??_Elength_error@std@@UEAAPEAXI@Z","??_Elogic_error@std@@UEAAPEAXI@Z","??_Eout_of_range@std@@UEAAPEAXI@Z","??_Glength_error@std@@UEAAPEAXI@Z","??_Glogic_error@std@@UEAAPEAXI@Z","??_Gout_of_range@std@@UEAAPEAXI@Z"]}
-{"@id":"?RegDWORD@@YA_NPEAUHKEY__@@PEBDPEAK@Z","symbol_ids":["?RegDWORD@@YA_NPEAUHKEY__@@PEBDPEAK@Z","RegDWORD"]}
+{"@id":"?RegDWORD@@YA_NPEAUHKEY__@@PEBDPEAK@Z","symbol_ids":["?RegDWORD@@YA_NPEAUHKEY__@@PEBDPEAK@Z"]}
 {"@id":"`CDXGIFactory::CreateSwapChainValidate'::`1'::dtor$1","symbol_ids":["`CDXGIFactory::CreateSwapChainValidate'::`1'::dtor$1"]}

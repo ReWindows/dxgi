@@ -6,7 +6,7 @@
 {"/rva":410416,"/size":0,"/vaddr":6442861360,"@id":"??_C@_0P@HCOMKFCC@too?5many?5links?$AA@"}
 {"/rva":116164,"/size":72,"/vaddr":6442567108,"@id":"?BlitOcclusionWarn@CLazyModule@@QEAAXPEAVCDXGIFactory@@@Z"}
 {"/rva":70852,"/size":0,"/vaddr":6442521796,"@id":"?CreateAdditionalBackBuffer@CDXGISwapChain@@IEAAXPEBI@Z"}
-{"/rva":297340,"/size":158,"/vaddr":6442748284,"@id":"?CreateInstance@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@SAXAEBUTConstructorArgs@CDXGIIndirectSwapChain@@PEAUILockOwner@@PEAX2AEBU_GUID@@PEAPEAX@Z"}
+{"/rva":297132,"/size":158,"/vaddr":6442748076,"@id":"?CreateInstance@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@SAXAEBUTConstructorArgs@CDXGIIndirectSwapChain@@PEAUILockOwner@@PEAX2AEBU_GUID@@PEAPEAX@Z"}
 {"/rva":210464,"/size":28,"/vaddr":6442661408,"@id":"?GetParent@CDXGIOutputDuplication@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":17164,"/size":0,"/vaddr":6442468108,"@id":"?IsAdapterDriverVersionBlocked@CDriverBlockList@@AEBA_NAEBUSAdapterDesc@@PEAX@Z"}
 {"/rva":383392,"/size":0,"/vaddr":6442834336,"@id":"?_entries@?1??_GetEntries@?$CDXGIUseCountedObjectImpl@UILockOwner@@UIDXGIIndirectSwapChain@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B"}
@@ -20,6 +20,6 @@
 {"/rva":129312,"/size":32,"/vaddr":6442580256,"@id":"__imp_load_GetClientRect"}
 {"/rva":123584,"/size":12,"/vaddr":6442574528,"@id":"_purecall"}
 {"/procedure_size":12,"/rva":139151,"/size":12,"/vaddr":6442590095,"@id":"`CDXGISwapChain::ValidateResizeBuffers'::`1'::dtor$1"}
-{"/procedure_size":12,"/rva":280529,"/size":12,"/vaddr":6442731473,"@id":"`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$6"}
+{"/procedure_size":12,"/rva":280321,"/size":12,"/vaddr":6442731265,"@id":"`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$6"}
 {"/procedure_size":140,"/rva":21456,"/size":140,"/vaddr":6442472400,"@id":"std::_Hash<std::_Umap_traits<SGuid,CPrivateData,std::_Uhash_compare<SGuid,std::hash<SGuid>,std::equal_to<SGuid> >,std::allocator<std::pair<SGuid const ,CPrivateData> >,0> >::_Init"}
 {"/rva":500304,"/size":0,"/vaddr":6442951248,"@id":"ext-ms-win-rtcore-ntuser-dc-access-l1-1-0_NULL_THUNK_DATA_DLB"}

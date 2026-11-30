@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":221152,"/size":16,"@id":"??$EqualDMF@$00@@YA_NAEBVCDXGIModeDesc@@0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":226836,"/size":176,"@id":"??$StretchScanline@$0BM@$0FH@@@YAXPEAEII0II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":226160,"/size":176,"@id":"??$StretchScanline@$0BM@$0FH@@@YAXPEAEII0II@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":104912,"/size":24,"@id":"??1AutoHRGN@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":262976,"/size":648,"@id":"?GetGammaControlCapabilities@CDXGIOutput@@UEAAJPEAUDXGI_GAMMA_CONTROL_CAPABILITIES@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":96768,"/size":229,"@id":"?GetLastPresentCount@CDXGISwapChain@@UEAAJPEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":359020,"/size":84,"@id":"?IsValidWindowMessage@NotificationRecord@NotificationRegistry@@QEBA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":359068,"/size":84,"@id":"?IsValidWindowMessage@NotificationRecord@NotificationRegistry@@QEBA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":17728,"/size":80,"@id":"?QIXAML@CDXGISwapChain@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":104964,"/size":68,"@id":"?_Tidy@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAX_N_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":359949,"/size":27,"@id":"`CDXGIAdapter::RegisterVideoMemoryBudgetChangeNotificationEvent'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":359997,"/size":27,"@id":"`CDXGIAdapter::RegisterVideoMemoryBudgetChangeNotificationEvent'::`1'::catch$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":142525,"/size":12,"@id":"`CDXGIOutput::ReleaseOwnershipImpl'::`1'::dtor$2"}

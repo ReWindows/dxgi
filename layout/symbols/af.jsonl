@@ -1,10 +1,10 @@
 {"/rva":393064,"/size":0,"/vaddr":6442844008,"@id":"??_7?$CCloserDMF@$03@@6B@"}
-{"/rva":342596,"/size":96,"/vaddr":6442793540,"@id":"?IsRectInSize@@YA_NPEBUtagRECT@@II@Z"}
+{"/rva":342644,"/size":96,"/vaddr":6442793588,"@id":"?IsRectInSize@@YA_NPEBUtagRECT@@II@Z"}
 {"/rva":100520,"/size":0,"/vaddr":6442551464,"@id":"?Notify@NotificationRecord@NotificationRegistry@@QEBA_NXZ"}
 {"/rva":20044,"/size":112,"/vaddr":6442470988,"@id":"?StringCchCopyA@@YAJPEAD_KPEBD@Z"}
-{"/rva":280548,"/size":230,"/vaddr":6442731492,"@id":"?_Copy@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAX_K0@Z"}
+{"/rva":280340,"/size":230,"/vaddr":6442731284,"@id":"?_Copy@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAX_K0@Z"}
 {"/rva":382944,"/size":0,"/vaddr":6442833888,"@id":"?_entries@?1??_GetEntries@?$CDXGIDeviceSubObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput5@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B"}
-{"/rva":270544,"/size":60,"/vaddr":6442721488,"@id":"?gammaToLinear@@YAMM@Z"}
+{"/rva":270336,"/size":60,"/vaddr":6442721280,"@id":"?gammaToLinear@@YAMM@Z"}
 {"/procedure_size":27,"/rva":14124,"/size":27,"/vaddr":6442465068,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2147942414>,Valid<2289696769>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,DXGIContractHrBase>::operator long"}
 {"/rva":433320,"/size":0,"/vaddr":6442884264,"@id":"_GUID_41e7d1f2_a591_4f7b_a2e5_fa9c843e1c12"}
 {"/rva":431504,"/size":0,"/vaddr":6442882448,"@id":"_GUID_dc7dca35_2196_414d_9f53_617884032a60"}

@@ -2,11 +2,11 @@
 {"/rva":30400,"/size":0,"/vaddr":6442481344,"@id":"??0?$CComPtrBase@UIDXGIResource@@@ATL@@IEAA@PEAUIDXGIResource@@@Z"}
 {"/rva":34360,"/size":0,"/vaddr":6442485304,"@id":"??1?$CComObject@VCDXGIAdapter@@@ATL@@UEAA@XZ"}
 {"/rva":203256,"/size":96,"/vaddr":6442654200,"@id":"??1?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@QEAA@XZ"}
-{"/rva":291348,"/size":88,"/vaddr":6442742292,"@id":"??1InterfaceAndModuleRef@@UEAA@XZ"}
+{"/rva":291140,"/size":88,"/vaddr":6442742084,"@id":"??1InterfaceAndModuleRef@@UEAA@XZ"}
 {"/rva":413016,"/size":0,"/vaddr":6442863960,"@id":"??_C@_0CA@DIDMJCOM@DCompositionCreateSurfaceHandle?$AA@"}
 {"/rva":409240,"/size":0,"/vaddr":6442860184,"@id":"??_C@_0P@LDMLAFHI@address?5in?5use?$AA@"}
 {"/rva":123396,"/size":124,"/vaddr":6442574340,"@id":"??_L@YAXPEAX_KHP6AX0@Z2@Z"}
-{"/rva":265392,"/size":0,"/vaddr":6442716336,"@id":"?GetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGIFactory5@@@@UEAAJAEBU_GUID@@PEAIPEAX@Z"}
+{"/rva":311760,"/size":0,"/vaddr":6442762704,"@id":"?GetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGIFactory5@@@@UEAAJAEBU_GUID@@PEAIPEAX@Z"}
 {"/rva":134160,"/size":16,"/vaddr":6442585104,"@id":"?Release@?$CMTUseCountedObject@VCDXGISwapChain@@@@WII@EAAKXZ"}
 {"/rva":104704,"/size":132,"/vaddr":6442555648,"@id":"?Set@AutoHRGN@@QEAAAEAV1@PEBUtagRECT@@@Z"}
 {"/procedure_size":161,"/rva":114608,"/size":161,"/vaddr":6442565552,"@id":"CDXGIFactory::RegisterOcclusionStatusEvent"}
@@ -15,4 +15,4 @@
 {"/procedure_size":12,"/rva":140394,"/size":12,"/vaddr":6442591338,"@id":"`CDXGISwapChain::DestroyBackBuffers'::`1'::dtor$0"}
 {"/procedure_size":47,"/rva":139284,"/size":47,"/vaddr":6442590228,"@id":"`CDXGISwapChain::PresentImplCore'::`1'::dtor$2"}
 {"/procedure_size":12,"/rva":141659,"/size":12,"/vaddr":6442592603,"@id":"`CDXGISwapChain::SetFullscreenState'::`1'::dtor$0"}
-{"/procedure_size":40,"/rva":274014,"/size":40,"/vaddr":6442724958,"@id":"`std::_Hash<std::_Umap_traits<HWND__ * __ptr64,CLazyModule::DCompositionInfo,std::_Uhash_compare<HWND__ * __ptr64,std::hash<HWND__ * __ptr64>,std::equal_to<HWND__ * __ptr64> >,std::allocator<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo> >,0> >::_Insert<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo> & __ptr64,std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo> > > > >'::`1'::catch$0"}
+{"/procedure_size":40,"/rva":273806,"/size":40,"/vaddr":6442724750,"@id":"`std::_Hash<std::_Umap_traits<HWND__ * __ptr64,CLazyModule::DCompositionInfo,std::_Uhash_compare<HWND__ * __ptr64,std::hash<HWND__ * __ptr64>,std::equal_to<HWND__ * __ptr64> >,std::allocator<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo> >,0> >::_Insert<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo> & __ptr64,std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo> > > > >'::`1'::catch$0"}

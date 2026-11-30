@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":293200,"/size":64,"@id":"??_EInterfaceAndModuleRef@@UEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":336436,"/size":1592,"@id":"?FlipHybridPrimary@CDXGISwapChain@@AEAAJPEAUIDXGIResource@@IPEAU_D3DKMT_PRESENT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":292992,"/size":64,"@id":"??_EInterfaceAndModuleRef@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":336484,"/size":1592,"@id":"?FlipHybridPrimary@CDXGISwapChain@@AEAAJPEAUIDXGIResource@@IPEAU_D3DKMT_PRESENT@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":45016,"/size":56,"@id":"?InternalGetAdapterDesc@CDXGIBaseAdapter@@QEAAAEBUSAdapterDesc@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5204,"/size":29,"@id":"?IsHwndBinding@CDXGISwapChain@@QEBA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":32656,"/size":109,"@id":"?QIFactory@CDXGIFactory@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z"}

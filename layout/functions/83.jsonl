@@ -3,9 +3,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":243440,"/size":48,"@id":"??_ECSourceBits@@UEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":123172,"/size":12,"@id":"??_M@YAXPEAX_K1P6AX0@Z@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":46632,"/size":184,"@id":"?AdapterSupportsMaximizedWindowedModeForGameDVR@@YA_NIP6AJPEBU_D3DKMT_QUERYADAPTERINFO@@@Z@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":304032,"/size":32,"@id":"?DriverSupportsOverlays@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":350528,"/size":96,"@id":"?SetPresentDuration@CDXGISwapChain@@UEAAJI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":322768,"/size":32,"@id":"?SetPrivateDataInterface@?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":303824,"/size":32,"@id":"?DriverSupportsOverlays@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":350576,"/size":96,"@id":"?SetPresentDuration@CDXGISwapChain@@UEAAJI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":322816,"/size":32,"@id":"?SetPrivateDataInterface@?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":127040,"/size":128,"@id":"__tailMerge_ext_ms_win_gdi_dc_create_l1_1_1_dll"}
 {"/cfg_edges":[],"/instructions":[],"/rva":136626,"/size":12,"@id":"`CDXGIBaseAdapter::CDXGIBaseAdapter'::`1'::dtor$4"}
 {"/cfg_edges":[],"/instructions":[],"/rva":140436,"/size":12,"@id":"`CDXGISwapChain::UnbindFromDwm'::`1'::dtor$0"}

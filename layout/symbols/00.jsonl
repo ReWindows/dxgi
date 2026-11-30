@@ -5,7 +5,7 @@
 {"/rva":437560,"/size":0,"/vaddr":6442888504,"@id":"??_C@_0N@GNDJBEAA@BC4_TYPELESS?$AA@"}
 {"/rva":25248,"/size":0,"/vaddr":6442476192,"@id":"?LogCreateSwapChainEvent_Worker@CDXGITelemetryHelper@@AEAAXV?$CComPtr@VCDXGIAdapter@@@ATL@@PEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC_INTERNAL@@1JW4DXGI_TLM_CREATE_SWAP_CHAIN_API@@@Z"}
 {"/rva":116320,"/size":1680,"/vaddr":6442567264,"@id":"?PresentMultiplaneOverlayInternal@CDXGISwapChain@@QEAAJPEBUSPresentArgs@@W4DXGI_HDR_METADATA_TYPE@@PEBXIPEBU_DXGI_PRESENT_MULTIPLANE_OVERLAY@@@Z"}
-{"/rva":360624,"/size":128,"/vaddr":6442811568,"@id":"?UnregisterVideoMemoryBudgetChangeNotification@CDXGIAdapter@@UEAAXK@Z"}
+{"/rva":360672,"/size":128,"/vaddr":6442811616,"@id":"?UnregisterVideoMemoryBudgetChangeNotification@CDXGIAdapter@@UEAAXK@Z"}
 {"/rva":30368,"/size":16,"/vaddr":6442481312,"@id":"?_GetEntries@?$CDXGIResourceImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter3@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ"}
 {"/procedure_size":1043,"/rva":111428,"/size":1043,"/vaddr":6442562372,"@id":"CDXGISwapChain::ScenarioEnterOrLeaveFullscreen"}
 {"/procedure_size":17,"/rva":52032,"/size":17,"/vaddr":6442502976,"@id":"DXGIThrowFailure"}

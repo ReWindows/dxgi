@@ -1,8 +1,8 @@
 {"/rva":120096,"/size":40,"/vaddr":6442571040,"@id":"??0out_of_range@std@@QEAA@AEBV01@@Z"}
 {"/rva":70256,"/size":12,"/vaddr":6442521200,"@id":"??8?$DXGITrack@J@@QEAA_NJ@Z"}
 {"/rva":408160,"/size":0,"/vaddr":6442859104,"@id":"??_C@_0P@FDINDDOK@no?5such?5device?$AA@"}
-{"/rva":69712,"/size":0,"/vaddr":6442520656,"@id":"?GetDeviceAdapter@CDXGIFactory@@QEAA?AV?$CComPtr@VCDXGIAdapter@@@ATL@@PEAUIUnknown@@@Z"}
-{"/rva":272028,"/size":208,"/vaddr":6442722972,"@id":"Template_pqqqqqq"}
+{"/rva":68224,"/size":0,"/vaddr":6442519168,"@id":"?GetDeviceAdapter@CDXGIFactory@@QEAA?AV?$CComPtr@VCDXGIAdapter@@@ATL@@PEAUIUnknown@@@Z"}
+{"/rva":271820,"/size":208,"/vaddr":6442722764,"@id":"Template_pqqqqqq"}
 {"/rva":432568,"/size":0,"/vaddr":6442883512,"@id":"_GUID_167c3e80_87d1_4ddd_92ba_dc5394456fe5"}
 {"/rva":549752,"/size":0,"/vaddr":6443000696,"@id":"__imp_QueryDisplayConfig"}
 {"/procedure_size":12,"/rva":212431,"/size":12,"/vaddr":6442663375,"@id":"`CDXGIOutputDuplication::Initialize'::`1'::dtor$5"}

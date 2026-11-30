@@ -4,13 +4,13 @@
 {"/rva":402552,"/size":0,"/vaddr":6442853496,"@id":"??_C@_0BM@IHHDGEAJ@Software?2Microsoft?2Direct3D?$AA@"}
 {"/rva":436824,"/size":0,"/vaddr":6442887768,"@id":"??_C@_0N@CNOHKAGK@R16G16_FLOAT?$AA@"}
 {"/rva":94576,"/size":0,"/vaddr":6442545520,"@id":"?FinalRelease@CDXGISwapChain@@QEAAXXZ"}
-{"/rva":313056,"/size":1024,"/vaddr":6442764000,"@id":"?InitCommandList@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@AEAAXIW4QueueType@1@@Z"}
-{"/rva":323264,"/size":0,"/vaddr":6442774208,"@id":"?UCDestroy@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@UEAAXXZ"}
+{"/rva":313104,"/size":1024,"/vaddr":6442764048,"@id":"?InitCommandList@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@AEAAXIW4QueueType@1@@Z"}
+{"/rva":323312,"/size":0,"/vaddr":6442774256,"@id":"?UCDestroy@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@UEAAXXZ"}
 {"/rva":383312,"/size":0,"/vaddr":6442834256,"@id":"?_entries@?1??_GetEntries@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGIFactory5@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B"}
-{"/rva":270604,"/size":68,"/vaddr":6442721548,"@id":"?linearToGamma@@YAMM@Z"}
+{"/rva":270396,"/size":68,"/vaddr":6442721340,"@id":"?linearToGamma@@YAMM@Z"}
 {"/rva":430048,"/size":0,"/vaddr":6442880992,"@id":"IDXGISwapChain_GetSourceSize_Stop"}
 {"/rva":398712,"/size":0,"/vaddr":6442849656,"@id":"__imp_AllocateAndInitializeSid"}
 {"/rva":397816,"/size":0,"/vaddr":6442848760,"@id":"__imp_RaiseException"}
 {"/rva":398832,"/size":0,"/vaddr":6442849776,"@id":"__imp__vsnwprintf"}
-{"/procedure_size":49,"/rva":300509,"/size":49,"/vaddr":6442751453,"@id":"`CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList>::CreateSurfaceInternalExtended'::`1'::catch$1"}
+{"/procedure_size":49,"/rva":300301,"/size":49,"/vaddr":6442751245,"@id":"`CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList>::CreateSurfaceInternalExtended'::`1'::catch$1"}
 {"/rva":497264,"/size":0,"/vaddr":6442948208,"@id":"ext-ms-onecore-dcomp-l1-1-0_NULL_THUNK_DATA_DLN"}

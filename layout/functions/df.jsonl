@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":205680,"/size":267,"@id":"??0CDXGIOutputDuplication@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":132688,"/size":16,"@id":"?AddRef@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@WBA@EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":132800,"/size":16,"@id":"?AddRef@?$CMTUseCountedObject@VCDXGISwapChain@@@@WJI@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":341280,"/size":208,"@id":"?GetSourceRect@CDXGISwapChain@@UEAAJPEAUtagRECT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":355400,"/size":128,"@id":"Template_ppD4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":341328,"/size":208,"@id":"?GetSourceRect@CDXGISwapChain@@UEAAJPEAUtagRECT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":355448,"/size":128,"@id":"Template_ppD4"}
 {"/cfg_edges":[],"/instructions":[],"/rva":143307,"/size":102,"@id":"__DllMainCRTStartup$filt$7"}
 {"/cfg_edges":[],"/instructions":[],"/rva":127312,"/size":32,"@id":"__imp_load_SelectObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":135778,"/size":32,"@id":"`std::_List_buy<std::pair<SGuid const ,CPrivateData>,std::allocator<std::pair<SGuid const ,CPrivateData> > >::_Buynode<std::pair<_GUID,CPrivateData> >'::`1'::catch$0"}

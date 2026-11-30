@@ -3,10 +3,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":132848,"/size":16,"@id":"?AddRef@?$CUseCountedObject@V?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@W7EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":30832,"/size":68,"@id":"?Cached_WinSqmIsOptedIn@@YAHXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":217140,"/size":172,"@id":"?ETWWrite@CDXGIAdapter@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":342848,"/size":304,"@id":"?PrepareIndirectPresent@CDXGISwapChain@@AEAAJI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":366800,"/size":44,"@id":"?SetPrivateDataInterface@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGILightweightDevice@@@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":342896,"/size":304,"@id":"?PrepareIndirectPresent@CDXGISwapChain@@AEAAJI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":267920,"/size":48,"@id":"?SetPrivateDataInterface@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGILightweightDevice@@@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":103192,"/size":88,"@id":"?_Buyheadnode@?$_Tree_alloc@$0A@U?$_Tree_base_types@U?$pair@$$CBVGDIDeviceMapKey@@USAdapterHandle@@@std@@V?$allocator@U?$pair@$$CBVGDIDeviceMapKey@@USAdapterHandle@@@std@@@2@@std@@@std@@QEAAPEAU?$_Tree_node@U?$pair@$$CBVGDIDeviceMapKey@@USAdapterHandle@@@std@@PEAX@2@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":130480,"/size":32,"@id":"__imp_load_RegisterHotKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":328214,"/size":27,"@id":"`AddAppCompatHighDPIAwareRegKey'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":328262,"/size":27,"@id":"`AddAppCompatHighDPIAwareRegKey'::`1'::catch$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":140760,"/size":19,"@id":"`CDXGISwapChain::HybridInfo::HybridInfo'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":344201,"/size":37,"@id":"`CDXGISwapChain::PresentViaGDI'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":344249,"/size":37,"@id":"`CDXGISwapChain::PresentViaGDI'::`1'::catch$0"}

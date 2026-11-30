@@ -2,8 +2,8 @@
 {"/rva":408368,"/size":0,"/vaddr":6442859312,"@id":"??_C@_0BC@NJECKMKE@no?5lock?5available?$AA@"}
 {"/rva":407464,"/size":0,"/vaddr":6442858408,"@id":"??_C@_0BO@DGIGPKCK@OsThunkDDISetVIDPnSourceOwner?$AA@"}
 {"/rva":244704,"/size":144,"/vaddr":6442695648,"@id":"?CloserDMF@?$CCloserDMF@$01@@UEBA_NAEBVCDXGIModeDesc@@0@Z"}
-{"/rva":339840,"/size":272,"/vaddr":6442790784,"@id":"?GetMatrixTransform@CDXGISwapChain@@UEAAJPEAUDXGI_MATRIX_3X2_F@@@Z"}
-{"/rva":350288,"/size":208,"/vaddr":6442801232,"@id":"?SetHardwareProtection@CDXGISwapChain@@UEAAJH@Z"}
+{"/rva":339888,"/size":272,"/vaddr":6442790832,"@id":"?GetMatrixTransform@CDXGISwapChain@@UEAAJPEAUDXGI_MATRIX_3X2_F@@@Z"}
+{"/rva":350336,"/size":208,"/vaddr":6442801280,"@id":"?SetHardwareProtection@CDXGISwapChain@@UEAAJH@Z"}
 {"/rva":383312,"/size":0,"/vaddr":6442834256,"@id":"?_entries@?1??_GetEntries@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGIOutputDuplication@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B"}
 {"/rva":383088,"/size":0,"/vaddr":6442834032,"@id":"?_entries@?1??_GetEntries@?$CDXGIResourceImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter3@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B"}
 {"/procedure_size":39,"/rva":84236,"/size":39,"/vaddr":6442535180,"@id":"CDXGISwapChain::MakeWindowAssociation"}
@@ -11,5 +11,5 @@
 {"/rva":397888,"/size":0,"/vaddr":6442848832,"@id":"__imp_GetHandleInformation"}
 {"/procedure_size":27,"/rva":135356,"/size":27,"/vaddr":6442586300,"@id":"`CompatString'::`1'::catch$0"}
 {"/procedure_size":12,"/rva":137428,"/size":12,"/vaddr":6442588372,"@id":"`StereoModuleData::EvalAvailability'::`1'::dtor$1"}
-{"/procedure_size":37,"/rva":280827,"/size":37,"/vaddr":6442731771,"@id":"`std::basic_string<char,std::char_traits<char>,std::allocator<char> >::_Copy'::`1'::catch$0"}
+{"/procedure_size":37,"/rva":280619,"/size":37,"/vaddr":6442731563,"@id":"`std::basic_string<char,std::char_traits<char>,std::allocator<char> >::_Copy'::`1'::catch$0"}
 {"/procedure_size":106,"/rva":57684,"/size":106,"/vaddr":6442508628,"@id":"std::vector<SOutputDesc,std::allocator<SOutputDesc> >::push_back"}

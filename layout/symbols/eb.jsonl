@@ -1,6 +1,6 @@
-{"/rva":284936,"/size":228,"/vaddr":6442735880,"@id":"??$_Adjust_heap@PEAUSAdapterDesc@@_JU1@@std@@YAXPEAUSAdapterDesc@@_J1$$QEAU1@@Z"}
+{"/rva":284728,"/size":228,"/vaddr":6442735672,"@id":"??$_Adjust_heap@PEAUSAdapterDesc@@_JU1@@std@@YAXPEAUSAdapterDesc@@_J1$$QEAU1@@Z"}
 {"/rva":241520,"/size":113,"/vaddr":6442692464,"@id":"??0CSourceBitsExistingDXGISurface@@QEAA@PEAUIDXGIResource@@W4DXGI_MODE_ROTATION@@@Z"}
-{"/rva":290360,"/size":240,"/vaddr":6442741304,"@id":"??1?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@QEAA@XZ"}
+{"/rva":290152,"/size":240,"/vaddr":6442741096,"@id":"??1?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@QEAA@XZ"}
 {"/rva":378232,"/size":0,"/vaddr":6442829176,"@id":"??_7?$CComObject@VCDXGIFactory@@@ATL@@6BIDXGIFactoryDWM2@@@"}
 {"/rva":437800,"/size":0,"/vaddr":6442888744,"@id":"??_C@_0BC@IEBKMPEL@B8G8R8X8_TYPELESS?$AA@"}
 {"/rva":402936,"/size":0,"/vaddr":6442853880,"@id":"??_C@_0BM@PGGEAKB@CreateDXGIFactory1Generated?$AA@"}

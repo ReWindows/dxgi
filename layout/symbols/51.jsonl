@@ -1,6 +1,6 @@
 {"/rva":402408,"/size":0,"/vaddr":6442853352,"@id":"??_C@_0BC@BIKDFCBM@SdbInitDatabaseEx?$AA@"}
 {"/rva":403232,"/size":0,"/vaddr":6442854176,"@id":"??_C@_0CA@MFMGDCBA@D3DKMTOpenSynchronizationObject?$AA@"}
-{"/rva":310016,"/size":128,"/vaddr":6442760960,"@id":"?GetDesc@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAJPEAUIDXGIResource@@PEAUDXGI_SURFACE_DESC@@PEAI@Z"}
+{"/rva":309808,"/size":128,"/vaddr":6442760752,"@id":"?GetDesc@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAJPEAUIDXGIResource@@PEAUDXGI_SURFACE_DESC@@PEAI@Z"}
 {"/rva":428160,"/size":0,"/vaddr":6442879104,"@id":"?_TlgEvent@?5??LogDllAttachEvent@CTelemetryHelper@@QEAAXXZ@4U<unnamed-type-_TlgEvent>@?5??12@QEAAXXZ@B"}
 {"/procedure_size":15,"/rva":5240,"/size":15,"/vaddr":6442456184,"@id":"CDXGISwapChain::HybridDirectFlipMode"}
 {"/rva":430800,"/size":0,"/vaddr":6442881744,"@id":"CreateDXGIFactory_Stop"}

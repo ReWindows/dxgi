@@ -4,7 +4,7 @@
 {"/rva":405096,"/size":0,"/vaddr":6442856040,"@id":"??_C@_1BE@BCGFHNLP@?$AAg?$AAd?$AAi?$AA3?$AA2?$AA?4?$AAd?$AAl?$AAl?$AA?$AA@"}
 {"/rva":261888,"/size":380,"/vaddr":6442712832,"@id":"?GetFrameStatistics@CDXGIOutput@@UEAAJPEAUDXGI_FRAME_STATISTICS@@@Z"}
 {"/rva":133952,"/size":16,"/vaddr":6442584896,"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@WLI@EAAKXZ"}
-{"/rva":323836,"/size":88,"/vaddr":6442774780,"@id":"?_Grow_to@?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@IEBA_K_K@Z"}
+{"/rva":323884,"/size":88,"/vaddr":6442774828,"@id":"?_Grow_to@?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@IEBA_K_K@Z"}
 {"/rva":496632,"/size":0,"/vaddr":6442947576,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_rtcore_gdi_devcaps_l1_1_0_dll"}
 {"/rva":501924,"/size":0,"/vaddr":6442952868,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-gdi-dpiinfo-l1-1-0"}
 {"/rva":397912,"/size":0,"/vaddr":6442848856,"@id":"__imp_HeapReAlloc"}

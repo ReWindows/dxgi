@@ -12,7 +12,7 @@
 {"/rva":383312,"/size":0,"/vaddr":6442834256,"@id":"?_entries@?1??_GetEntries@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter3@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B"}
 {"/rva":512184,"/size":0,"/vaddr":6442963128,"@id":"?data@?$_CComChainData@V?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput5@@@@V?$CDXGIDeviceSubObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput5@@@@@ATL@@2U_ATL_CHAINDATA@2@A"}
 {"/rva":523396,"/size":0,"/vaddr":6442974340,"@id":"?g_bSuccessfullyLoadedDLL@@3_NA"}
-{"/procedure_size":133,"/rva":63956,"/size":133,"/vaddr":6442514900,"@id":"CDXGIFactory::ClearAdapters"}
+{"/procedure_size":133,"/rva":69924,"/size":133,"/vaddr":6442520868,"@id":"CDXGIFactory::ClearAdapters"}
 {"/procedure_size":32,"/rva":143664,"/size":32,"/vaddr":6442594608,"@id":"_IsNonwritableInCurrentImage$filt$0"}
 {"/rva":549376,"/size":0,"/vaddr":6443000320,"@id":"__imp_DefWindowProcA"}
 {"/rva":549480,"/size":0,"/vaddr":6443000424,"@id":"__imp_UnregisterClassA"}

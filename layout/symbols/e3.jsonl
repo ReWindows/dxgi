@@ -1,4 +1,4 @@
-{"/rva":224448,"/size":0,"/vaddr":6442675392,"@id":"??$StretchScanline@$09$0FH@@@YAXPEAEII0II@Z"}
+{"/rva":224292,"/size":0,"/vaddr":6442675236,"@id":"??$StretchScanline@$09$0FH@@@YAXPEAEII0II@Z"}
 {"/rva":392728,"/size":0,"/vaddr":6442843672,"@id":"??_7?$CComObject@VCDXGIOutputDuplication@@@ATL@@6B@"}
 {"/rva":440096,"/size":0,"/vaddr":6442891040,"@id":"??_C@_04FABLJDN@Name?$AA@"}
 {"/rva":433840,"/size":0,"/vaddr":6442884784,"@id":"??_C@_0BK@LKBFBMMP@QueryDListForApplication1?$AA@"}
@@ -12,5 +12,5 @@
 {"/procedure_size":102,"/rva":143205,"/size":102,"/vaddr":6442594149,"@id":"__DllMainCRTStartup$filt$6"}
 {"/rva":501864,"/size":0,"/vaddr":6442952808,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-atoms-l1-1-0"}
 {"/rva":128240,"/size":32,"/vaddr":6442579184,"@id":"__imp_load_SetRectRgn"}
-{"/procedure_size":12,"/rva":138907,"/size":12,"/vaddr":6442589851,"@id":"`CDXGIFactory::GetDeviceAdapter'::`1'::dtor$2"}
-{"/procedure_size":12,"/rva":137588,"/size":12,"/vaddr":6442588532,"@id":"`CDXGIFactory::SampleAdaptersWorker'::`1'::dtor$3"}
+{"/procedure_size":12,"/rva":138587,"/size":12,"/vaddr":6442589531,"@id":"`CDXGIFactory::GetDeviceAdapter'::`1'::dtor$2"}
+{"/procedure_size":12,"/rva":138753,"/size":12,"/vaddr":6442589697,"@id":"`CDXGIFactory::SampleAdaptersWorker'::`1'::dtor$3"}

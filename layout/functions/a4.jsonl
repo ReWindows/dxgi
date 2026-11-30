@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":227284,"/size":272,"@id":"??$StretchScanline@$0FH@$0FF@@@YAXPEAEII0II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":230676,"/size":272,"@id":"??$StretchScanline@$0FH@$0FF@@@YAXPEAEII0II@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":24676,"/size":10,"@id":"??1?$auto_ptr@X@std@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":243264,"/size":112,"@id":"??R?$unary_negate@V?$binder2nd@V?$pointer_to_binary_function@VCDXGIModeDesc@@V1@_NP6A_NAEBV1@0@Z@std@@@std@@@std@@QEBA_NAEBVCDXGIModeDesc@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":34592,"/size":32,"@id":"?QueryInterface@?$CComObject@VCDXGIAdapter@@@ATL@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":133520,"/size":16,"@id":"?QueryInterface@?$CComObject@VCDXGIFactory@@@ATL@@WLA@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":133792,"/size":16,"@id":"?QueryInterface@?$CDelegatingUseCountedObject@V?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":333383,"/size":12,"@id":"`CDXGISwapChain::CreateHybridFSSurfaces'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":279045,"/size":12,"@id":"`CModule::SDKLoadLibraryW'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":309191,"/size":12,"@id":"`FullscreenWatchdogThreadWorker'::`1'::dtor$3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":265864,"/size":12,"@id":"`IsCompatibleWithDevice'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133616,"/size":16,"@id":"?QueryInterface@?$CDelegatingUseCountedObject@V?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":333431,"/size":12,"@id":"`CDXGISwapChain::CreateHybridFSSurfaces'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":278837,"/size":12,"@id":"`CModule::SDKLoadLibraryW'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":308983,"/size":12,"@id":"`FullscreenWatchdogThreadWorker'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":265604,"/size":12,"@id":"`IsCompatibleWithDevice'::`1'::dtor$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4128,"/size":12,"@id":"`dynamic initializer for 'std::_Error_objects<int>::_System_object''"}

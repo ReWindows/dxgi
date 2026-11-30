@@ -3,7 +3,7 @@
 {"/rva":208996,"/size":396,"/vaddr":6442659940,"@id":"?FinalRelease@CDXGIOutputDuplication@@QEAAXXZ"}
 {"/rva":56704,"/size":0,"/vaddr":6442507648,"@id":"?IsIndependentFlipSupported@CDXGIOutput@@UEAAHXZ"}
 {"/rva":103504,"/size":152,"/vaddr":6442554448,"@id":"?MonitorEnumProc@CDXGIOutputBase@@KAHPEAUHMONITOR__@@PEAUHDC__@@PEAUtagRECT@@_J@Z"}
-{"/rva":281044,"/size":88,"/vaddr":6442731988,"@id":"?_Hashval@?$_Hash@V?$_Umap_traits@PEAUHWND__@@UDCompositionInfo@CLazyModule@@V?$_Uhash_compare@PEAUHWND__@@U?$hash@PEAUHWND__@@@std@@U?$equal_to@PEAUHWND__@@@3@@std@@V?$allocator@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@@5@$0A@@std@@@std@@IEBA_KAEBQEAUHWND__@@@Z"}
+{"/rva":280836,"/size":88,"/vaddr":6442731780,"@id":"?_Hashval@?$_Hash@V?$_Umap_traits@PEAUHWND__@@UDCompositionInfo@CLazyModule@@V?$_Uhash_compare@PEAUHWND__@@U?$hash@PEAUHWND__@@@std@@U?$equal_to@PEAUHWND__@@@3@@std@@V?$allocator@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@@5@$0A@@std@@@std@@IEBA_KAEBQEAUHWND__@@@Z"}
 {"/rva":121488,"/size":80,"/vaddr":6442572432,"@id":"?message@_Iostream_error_category@std@@UEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@2@H@Z"}
 {"/procedure_size":961,"/rva":52932,"/size":961,"/vaddr":6442503876,"@id":"CDXGIOutput::SetDisplaySurfaceInternal"}
 {"/procedure_size":178,"/rva":23248,"/size":178,"/vaddr":6442474192,"@id":"CompatString"}
@@ -12,5 +12,5 @@
 {"/rva":514256,"/size":0,"/vaddr":6442965200,"@id":"__hmod__ext_ms_win_ntuser_uicontext_ext_l1_1_0_dll"}
 {"/rva":411232,"/size":0,"/vaddr":6442862176,"@id":"__sz_ext_ms_win_gdi_dc_l1_2_0_dll"}
 {"/rva":411744,"/size":0,"/vaddr":6442862688,"@id":"__sz_ext_ms_win_ntuser_window_l1_1_1_dll"}
-{"/procedure_size":12,"/rva":138841,"/size":12,"/vaddr":6442589785,"@id":"`CDXGIFactory::CreateSwapChainValidate'::`1'::dtor$2"}
+{"/procedure_size":12,"/rva":138521,"/size":12,"/vaddr":6442589465,"@id":"`CDXGIFactory::CreateSwapChainValidate'::`1'::dtor$2"}
 {"/rva":549592,"/size":0,"/vaddr":6443000536,"@id":"ext-ms-win-rtcore-gdi-rgn-l1-1-0_NULL_THUNK_DATA_DLA"}

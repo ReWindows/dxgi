@@ -18,7 +18,7 @@
 {"/rva":428104,"/size":0,"/vaddr":6442879048,"@id":"Microsoft_Windows_DXGIKeywords"}
 {"/rva":397824,"/size":0,"/vaddr":6442848768,"@id":"__imp_SetUnhandledExceptionFilter"}
 {"/rva":127792,"/size":32,"/vaddr":6442578736,"@id":"__imp_load_SetStretchBltMode"}
-{"/procedure_size":12,"/rva":321898,"/size":12,"/vaddr":6442772842,"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIFactory5>::SetPrivateDataHelper'::`1'::dtor$6"}
+{"/procedure_size":12,"/rva":321946,"/size":12,"/vaddr":6442772890,"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIFactory5>::SetPrivateDataHelper'::`1'::dtor$6"}
 {"/procedure_size":27,"/rva":135383,"/size":27,"/vaddr":6442586327,"@id":"`CompatString'::`1'::catch$1"}
-{"/procedure_size":32,"/rva":269681,"/size":32,"/vaddr":6442720625,"@id":"`std::vector<DISPLAYCONFIG_PATH_INFO,std::allocator<DISPLAYCONFIG_PATH_INFO> >::_Reallocate'::`1'::catch$0"}
+{"/procedure_size":32,"/rva":269473,"/size":32,"/vaddr":6442720417,"@id":"`std::vector<DISPLAYCONFIG_PATH_INFO,std::allocator<DISPLAYCONFIG_PATH_INFO> >::_Reallocate'::`1'::catch$0"}
 {"/rva":397896,"/size":0,"/vaddr":6442848840,"@id":"api-ms-win-core-handle-l1-1-0_NULL_THUNK_DATA"}

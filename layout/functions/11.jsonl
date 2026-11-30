@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":203780,"/size":104,"@id":"??1CThreadLock@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":364392,"/size":232,"@id":"?FinalRelease@CDXGIIndirectSwapChain@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":364440,"/size":232,"@id":"?FinalRelease@CDXGIIndirectSwapChain@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":216232,"/size":136,"@id":"?PostCommand@?$ThreadAffinitizedWorkerThread@W4MUTEX_COMMANDS@@@@IEAAJW4MUTEX_COMMANDS@@PEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":134608,"/size":16,"@id":"?QueryInterface@?$CComObject@VCDXGILightweightDevice@@@ATL@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":139248,"/size":12,"@id":"`CDXGISwapChain::PresentImplCore'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":276968,"/size":12,"@id":"`CLazyModule::ETWRundown'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":276760,"/size":12,"@id":"`CLazyModule::ETWRundown'::`1'::dtor$1"}

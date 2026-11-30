@@ -5,8 +5,8 @@
 {"/rva":408048,"/size":0,"/vaddr":6442858992,"@id":"??_C@_08LLGCOLLL@iostream?$AA@"}
 {"/rva":406536,"/size":0,"/vaddr":6442857480,"@id":"??_C@_0BN@MLHCIMAI@D3DKMTPinDirectFlipResources?$AA@"}
 {"/rva":120208,"/size":0,"/vaddr":6442571152,"@id":"??_G_Iostream_error_category@std@@UEAAPEAXI@Z"}
-{"/rva":348928,"/size":32,"/vaddr":6442799872,"@id":"?SetAlphaMode@CDXGISwapChain@@UEAAXW4DXGI_ALPHA_MODE@@@Z"}
-{"/rva":282480,"/size":136,"/vaddr":6442733424,"@id":"?erase@?$vector@GV?$allocator@G@std@@@std@@QEAA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@G@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@G@std@@@std@@@2@0@Z"}
+{"/rva":348976,"/size":32,"/vaddr":6442799920,"@id":"?SetAlphaMode@CDXGISwapChain@@UEAAXW4DXGI_ALPHA_MODE@@@Z"}
+{"/rva":282272,"/size":136,"/vaddr":6442733216,"@id":"?erase@?$vector@GV?$allocator@G@std@@@std@@QEAA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@G@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@G@std@@@std@@@2@0@Z"}
 {"/procedure_size":178,"/rva":9200,"/size":178,"/vaddr":6442460144,"@id":"CDXGISwapChain::GetDesc1"}
 {"/procedure_size":254,"/rva":71304,"/size":254,"/vaddr":6442522248,"@id":"CDXGISwapChain::ScenarioResizeBuffers"}
 {"/rva":429824,"/size":0,"/vaddr":6442880768,"@id":"EventSetFullscreenStateStop"}

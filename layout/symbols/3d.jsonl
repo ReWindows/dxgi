@@ -3,10 +3,10 @@
 {"/rva":407864,"/size":0,"/vaddr":6442858808,"@id":"??_C@_0CB@DNCHCCOL@Occluder?5wnd?5?$CI?8Code?8?5is?5HWND?$CJ?3?$CFs@"}
 {"/rva":438424,"/size":0,"/vaddr":6442889368,"@id":"??_C@_0P@ELFOFKKK@ASTC_4X4_UNORM?$AA@"}
 {"/rva":412208,"/size":0,"/vaddr":6442863152,"@id":"??_C@_1EK@MHBPMABG@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAo?$AAn?$AAe?$AAc?$AAo?$AAr?$AAe?$AA?9?$AAs?$AAh?$AAe?$AAl?$AAl?$AAc?$AAh?$AAr?$AAo?$AAm?$AAe?$AAa?$AAp?$AAi?$AA?9?$AAl?$AA1@"}
-{"/rva":339760,"/size":80,"/vaddr":6442790704,"@id":"?GetHwnd@CDXGISwapChain@@UEAAJPEAPEAUHWND__@@@Z"}
+{"/rva":339808,"/size":80,"/vaddr":6442790752,"@id":"?GetHwnd@CDXGISwapChain@@UEAAJPEAPEAUHWND__@@@Z"}
 {"/rva":367272,"/size":312,"/vaddr":6442818216,"@id":"?LogCreateSwapChainEvent@CDXGITelemetryHelper@@QEAAXV?$CComPtr@VCDXGIAdapter@@@ATL@@PEAUIUnknown@@PEBUDXGI_SWAP_CHAIN_DESC@@PEAPEAUIDXGISwapChain@@J@Z"}
 {"/rva":52932,"/size":0,"/vaddr":6442503876,"@id":"?SetDisplaySurfaceInternal@CDXGIOutput@@QEAAJPEAUIDXGIResource@@@Z"}
-{"/rva":281788,"/size":184,"/vaddr":6442732732,"@id":"?append@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAAEAV12@_KD@Z"}
+{"/rva":281580,"/size":184,"/vaddr":6442732524,"@id":"?append@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAAEAV12@_KD@Z"}
 {"/rva":19268,"/size":0,"/vaddr":6442470212,"@id":"?clear@?$list@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@V?$allocator@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@@2@@std@@QEAAXXZ"}
 {"/rva":523304,"/size":0,"/vaddr":6442974248,"@id":"?g_ShimmedAppCompatStringBufferLength@@3_KA"}
 {"/rva":501824,"/size":0,"/vaddr":6442952768,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-profile-l1-1-0"}

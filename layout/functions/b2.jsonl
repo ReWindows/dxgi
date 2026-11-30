@@ -2,12 +2,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":240376,"/size":176,"@id":"??0CETWEvent_IDXGIOutput_GetGammaControlCapabilities@@QEAA@PEAXPEAUDXGI_GAMMA_CONTROL_CAPABILITIES@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":204424,"/size":68,"@id":"??1?$unordered_map@PEAUHWND__@@UDCompositionInfo@CLazyModule@@U?$hash@PEAUHWND__@@@std@@U?$equal_to@PEAUHWND__@@@5@V?$allocator@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@@5@@std@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":242248,"/size":104,"@id":"??1CETWEvent_IDXGIOutput_GetDisplayModeList@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":328376,"/size":236,"@id":"?AppPreventedFlip@CDXGISwapChain@@QEBAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":307440,"/size":128,"@id":"?EscapeCB@@YAJPEAXPEBU_D3DDDICB_ESCAPE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":328424,"/size":236,"@id":"?AppPreventedFlip@CDXGISwapChain@@QEBAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":307232,"/size":128,"@id":"?EscapeCB@@YAJPEAXPEBU_D3DDDICB_ESCAPE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":113200,"/size":177,"@id":"?GetFullscreenState@CDXGISwapChain@@UEAAJPEAHPEAPEAUIDXGIOutput@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":71700,"/size":538,"@id":"?ValidateResizeBuffers@CDXGISwapChain@@QEBAJW4EResizeEntryPoint@@IIIW4DXGI_FORMAT@@IPEBIPEBQEAUIUnknown@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":120396,"/size":44,"@id":"?_Xout_of_range@std@@YAXPEBD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":125728,"/size":32,"@id":"__imp_load_DCompositionCreateDevice2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":137600,"/size":12,"@id":"`CDXGIFactory::SampleAdaptersWorker'::`1'::dtor$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138765,"/size":12,"@id":"`CDXGIFactory::SampleAdaptersWorker'::`1'::dtor$4"}
 {"/cfg_edges":[],"/instructions":[],"/rva":140168,"/size":12,"@id":"`CDXGISwapChain::FinalConstruct'::`1'::dtor$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":141452,"/size":38,"@id":"`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::dtor$4"}

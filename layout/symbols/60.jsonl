@@ -5,11 +5,11 @@
 {"/rva":438216,"/size":0,"/vaddr":6442889160,"@id":"??_C@_0P@CBLIPKFC@B4G4R4X4_UNORM?$AA@"}
 {"/rva":432592,"/size":0,"/vaddr":6442883536,"@id":"??_C@_1M@PPPPCDEP@?$AAA?$AAP?$AAP?$AAI?$AAD?$AA?$AA@"}
 {"/rva":244672,"/size":32,"/vaddr":6442695616,"@id":"?CloserDMF@?$CCloserDMF@$00@@UEBA_NAEBVCDXGIModeDesc@@0@Z"}
-{"/rva":309888,"/size":80,"/vaddr":6442760832,"@id":"?GetCaps@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAA?AUDXGI_INTERNAL_DEVICE_CAPS@@XZ"}
-{"/rva":338992,"/size":112,"/vaddr":6442789936,"@id":"?GetCurrentCommandQueue@CDXGISwapChain@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":309680,"/size":80,"/vaddr":6442760624,"@id":"?GetCaps@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAA?AUDXGI_INTERNAL_DEVICE_CAPS@@XZ"}
+{"/rva":339040,"/size":112,"/vaddr":6442789984,"@id":"?GetCurrentCommandQueue@CDXGISwapChain@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":30560,"/size":64,"/vaddr":6442481504,"@id":"?IsModernApp@@YAHXZ"}
 {"/rva":106784,"/size":0,"/vaddr":6442557728,"@id":"?ReleaseResource@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAXPEAUIDXGIResource@@@Z"}
-{"/rva":352204,"/size":160,"/vaddr":6442803148,"@id":"?ShouldTerminateOnIndirectStall@CDXGISwapChain@@AEAA_NXZ"}
+{"/rva":352252,"/size":160,"/vaddr":6442803196,"@id":"?ShouldTerminateOnIndirectStall@CDXGISwapChain@@AEAA_NXZ"}
 {"/rva":57684,"/size":0,"/vaddr":6442508628,"@id":"?push_back@?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@QEAAXAEBUSOutputDesc@@@Z"}
 {"/procedure_size":257,"/rva":17164,"/size":257,"/vaddr":6442468108,"@id":"CDriverBlockList::IsAdapterDriverVersionBlocked"}
 {"/rva":432904,"/size":0,"/vaddr":6442883848,"@id":"_GUID_0a753dcf_c4d8_4b91_adf6_be5a60d95a76"}
@@ -18,5 +18,5 @@
 {"/rva":126240,"/size":32,"/vaddr":6442577184,"@id":"__imp_load_SubtractRect"}
 {"/procedure_size":12,"/rva":252476,"/size":12,"/vaddr":6442703420,"@id":"`ATL::CComObject<CDXGIOutputDuplication>::CreateInstance'::`1'::dtor$0"}
 {"/procedure_size":27,"/rva":217692,"/size":27,"/vaddr":6442668636,"@id":"`CDXGIBaseAdapter::GetUMDDeviceSize'::`1'::catch$1"}
-{"/procedure_size":12,"/rva":342576,"/size":12,"/vaddr":6442793520,"@id":"`CDXGISwapChain::IsIndirectUsingPrimaries'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":342624,"/size":12,"/vaddr":6442793568,"@id":"`CDXGISwapChain::IsIndirectUsingPrimaries'::`1'::dtor$0"}
 {"/procedure_size":12,"/rva":135261,"/size":12,"/vaddr":6442586205,"@id":"`CDriverBlockList::IsAdapterBlocked'::`1'::dtor$1"}

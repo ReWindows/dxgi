@@ -3,15 +3,15 @@
 {"/rva":120208,"/size":0,"/vaddr":6442571152,"@id":"??_G_System_error_category@std@@UEAAPEAXI@Z"}
 {"/rva":133296,"/size":16,"/vaddr":6442584240,"@id":"?GetPrivateData@CDXGISwapChain@@WHI@EAAJAEBU_GUID@@PEAIPEAX@Z"}
 {"/rva":20448,"/size":0,"/vaddr":6442471392,"@id":"?InsertSwapChain@CLazyModule@@QEAAJPEAVCDXGISwapChain@@@Z"}
-{"/rva":64448,"/size":144,"/vaddr":6442515392,"@id":"?IsCurrent@CDXGIFactory@@UEAAHXZ"}
-{"/rva":345972,"/size":0,"/vaddr":6442796916,"@id":"?Release@?$CComPtrBase@UIDXGIIndirectSwapChain@@@ATL@@QEAAXXZ"}
+{"/rva":62960,"/size":144,"/vaddr":6442513904,"@id":"?IsCurrent@CDXGIFactory@@UEAAHXZ"}
+{"/rva":346020,"/size":0,"/vaddr":6442796964,"@id":"?Release@?$CComPtrBase@UIDXGIIndirectSwapChain@@@ATL@@QEAAXXZ"}
 {"/rva":213200,"/size":663,"/vaddr":6442664144,"@id":"?ReleaseFrame@CDXGIOutputDuplication@@UEAAJXZ"}
 {"/rva":430192,"/size":0,"/vaddr":6442881136,"@id":"IDXGIOutput_GetDisplayModeList_Stop"}
 {"/rva":433160,"/size":0,"/vaddr":6442884104,"@id":"_GUID_dd95b90b_f05f_4f6a_bd65_25bfb264bd84"}
 {"/rva":399032,"/size":0,"/vaddr":6442849976,"@id":"__imp__lock"}
 {"/rva":130704,"/size":128,"/vaddr":6442581648,"@id":"__tailMerge_ext_ms_win_ntuser_gui_l1_3_0_dll"}
-{"/procedure_size":12,"/rva":306547,"/size":12,"/vaddr":6442757491,"@id":"`CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList>::EnsureChildDevice'::`1'::dtor$2"}
-{"/procedure_size":19,"/rva":138351,"/size":19,"/vaddr":6442589295,"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$3"}
+{"/procedure_size":12,"/rva":306339,"/size":12,"/vaddr":6442757283,"@id":"`CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList>::EnsureChildDevice'::`1'::dtor$2"}
+{"/procedure_size":19,"/rva":138031,"/size":19,"/vaddr":6442588975,"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$3"}
 {"/procedure_size":207,"/rva":57468,"/size":207,"/vaddr":6442508412,"@id":"std::vector<SOutputDesc,std::allocator<SOutputDesc> >::vector<SOutputDesc,std::allocator<SOutputDesc> >"}
 {"/rva":549464,"/size":0,"/vaddr":6443000408,"@id":"ext-ms-win-ntuser-window-l1-1-1_NULL_THUNK_DATA_DLA"}
 {"/rva":500240,"/size":0,"/vaddr":6442951184,"@id":"ext-ms-win-rtcore-gdi-object-l1-1-0_NULL_THUNK_DATA_DLB"}

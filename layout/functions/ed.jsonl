@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":225632,"/size":176,"@id":"??$StretchScanline@$0BI@$0FH@@@YAXPEAEII0II@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":240728,"/size":232,"@id":"??0CETWEvent_IDXGIOutput_SetGammaControl@@QEAA@PEAXPEBUDXGI_GAMMA_CONTROL@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":290732,"/size":87,"@id":"??1?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@UEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":290524,"/size":87,"@id":"??1?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@UEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":204592,"/size":16,"@id":"??1?$auto_ptr@V?$CDXGIIUnknownNotifier@VCDXGISwapChain@@VCDXGIFactory@@@@@std@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":134128,"/size":16,"@id":"?Release@?$CMTUseCountedObject@VCDXGISwapChain@@@@WHI@EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":260793,"/size":12,"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$4"}
 {"/cfg_edges":[],"/instructions":[],"/rva":140074,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$13"}
-{"/cfg_edges":[],"/instructions":[],"/rva":297510,"/size":34,"@id":"`CMTUseCountedObject<CDXGIIndirectSwapChain>::CreateInstance'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":297302,"/size":34,"@id":"`CMTUseCountedObject<CDXGIIndirectSwapChain>::CreateInstance'::`1'::dtor$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":368231,"/size":23,"@id":"`std::_Uninit_move<std::pair<unsigned int,SOutputDesc> * __ptr64,std::pair<unsigned int,SOutputDesc> * __ptr64,std::allocator<std::pair<unsigned int,SOutputDesc> >,std::pair<unsigned int,SOutputDesc> >'::`1'::catch$0"}

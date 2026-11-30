@@ -4,12 +4,12 @@
 {"/rva":409648,"/size":0,"/vaddr":6442860592,"@id":"??_C@_0BG@CDNPAGJK@illegal?5byte?5sequence?$AA@"}
 {"/rva":436888,"/size":0,"/vaddr":6442887832,"@id":"??_C@_0M@CAOABGPB@R16G16_SINT?$AA@"}
 {"/rva":132064,"/size":16,"/vaddr":6442583008,"@id":"?AddRef@?$CComObject@VCDXGIOutput@@@ATL@@WJA@EAAKXZ"}
-{"/rva":312416,"/size":16,"/vaddr":6442763360,"@id":"?GetSummaryInfoQueueMessageID@CDXGIFactory@@UEAAXPEAH@Z"}
-{"/rva":132304,"/size":16,"/vaddr":6442583248,"@id":"?QueryInterface@?$CComObject@VCDXGIOutputDuplication@@@ATL@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":266496,"/size":32,"/vaddr":6442717440,"@id":"?QueryInterface@?$CDXGIIUnknownNotifier@XVCDXGIOutput@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":312464,"/size":16,"/vaddr":6442763408,"@id":"?GetSummaryInfoQueueMessageID@CDXGIFactory@@UEAAXPEAH@Z"}
+{"/rva":132288,"/size":16,"/vaddr":6442583232,"@id":"?QueryInterface@?$CComObject@VCDXGIOutputDuplication@@@ATL@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":266240,"/size":32,"/vaddr":6442717184,"@id":"?QueryInterface@?$CDXGIIUnknownNotifier@XVCDXGIOutput@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":398224,"/size":0,"/vaddr":6442849168,"@id":"__imp_RegGetValueA"}
 {"/procedure_size":27,"/rva":370489,"/size":27,"/vaddr":6442821433,"@id":"`ATL::CComObject<CDXGI2Display>::CreateInstance'::`1'::catch$0"}
-{"/procedure_size":19,"/rva":138446,"/size":19,"/vaddr":6442589390,"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$8"}
-{"/procedure_size":12,"/rva":321938,"/size":12,"/vaddr":6442772882,"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIOutputDuplication>::SetPrivateDataHelper'::`1'::dtor$2"}
+{"/procedure_size":19,"/rva":138126,"/size":19,"/vaddr":6442589070,"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$8"}
+{"/procedure_size":12,"/rva":321986,"/size":12,"/vaddr":6442772930,"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIOutputDuplication>::SetPrivateDataHelper'::`1'::dtor$2"}
 {"/procedure_size":19,"/rva":140553,"/size":19,"/vaddr":6442591497,"@id":"`CDXGISwapChain::HybridInfo::~HybridInfo'::`1'::dtor$2"}
 {"/rva":500688,"/size":0,"/vaddr":6442951632,"@id":"ext-ms-win-ntuser-private-l1-3-1_NULL_THUNK_DATA_DLB"}

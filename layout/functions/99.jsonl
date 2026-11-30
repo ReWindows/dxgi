@@ -4,5 +4,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":132784,"/size":16,"@id":"?AddRef@?$CMTUseCountedObject@VCDXGISwapChain@@@@WJA@EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":209968,"/size":496,"@id":"?GetFramePointerShape@CDXGIOutputDuplication@@UEAAJIPEAXPEAIPEAUDXGI_OUTDUPL_POINTER_SHAPE_INFO@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7852,"/size":641,"@id":"?PresentImpl@CDXGISwapChain@@QEAAJPEBUSPresentArgs@@IPEBUtagRECT@@IPEBUDXGI_SCROLL_RECT@@PEAUIDXGIResource@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":309100,"/size":12,"@id":"`FullscreenWatchdogThreadWorker'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":308892,"/size":12,"@id":"`FullscreenWatchdogThreadWorker'::`1'::dtor$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":137416,"/size":12,"@id":"`StereoModuleData::EvalAvailability'::`1'::dtor$0"}

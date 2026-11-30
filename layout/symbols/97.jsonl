@@ -4,7 +4,7 @@
 {"/rva":243792,"/size":753,"/vaddr":6442694736,"@id":"?CheckOverlaySupport@CDXGIOutput@@UEAAJW4DXGI_FORMAT@@PEAUIUnknown@@PEAI@Z"}
 {"/procedure_size":52,"/rva":102960,"/size":52,"/vaddr":6442553904,"@id":"ATL::CAtlBaseModule::~CAtlBaseModule"}
 {"/procedure_size":165,"/rva":30900,"/size":165,"/vaddr":6442481844,"@id":"ATL::CComObject<CDXGIFactory>::CreateInstance"}
-{"/procedure_size":183,"/rva":64096,"/size":183,"/vaddr":6442515040,"@id":"CDXGIFactory::Initialize"}
+{"/procedure_size":183,"/rva":70064,"/size":183,"/vaddr":6442521008,"@id":"CDXGIFactory::Initialize"}
 {"/procedure_size":91,"/rva":70268,"/size":91,"/vaddr":6442521212,"@id":"CDXGISwapChain::IsFullscreenDDAAllowed"}
 {"/procedure_size":12,"/rva":135574,"/size":12,"/vaddr":6442586518,"@id":"`CDXGITelemetryHelper::LogCreateSwapChainEvent_Worker'::`1'::dtor$2"}
 {"/procedure_size":12,"/rva":136961,"/size":12,"/vaddr":6442587905,"@id":"`std::_Insertion_sort1<SAdapterDesc * __ptr64,SAdapterDesc>'::`1'::dtor$0"}

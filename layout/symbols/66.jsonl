@@ -10,5 +10,5 @@
 {"/rva":398784,"/size":0,"/vaddr":6442849728,"@id":"__imp_InitializeSecurityDescriptor"}
 {"/rva":549048,"/size":0,"/vaddr":6442999992,"@id":"__imp_SetStretchBltMode"}
 {"/rva":126272,"/size":32,"/vaddr":6442577216,"@id":"__imp_load_EnumDisplayDevicesW"}
-{"/procedure_size":12,"/rva":328356,"/size":12,"/vaddr":6442779300,"@id":"`CDXGISwapChain::AddUseBuffer'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":328404,"/size":12,"/vaddr":6442779348,"@id":"`CDXGISwapChain::AddUseBuffer'::`1'::dtor$0"}
 {"/procedure_size":32,"/rva":135127,"/size":32,"/vaddr":6442586071,"@id":"`std::vector<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo> > > >,std::_Wrap_alloc<std::allocator<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo> > > > > > >::_Reallocate'::`1'::catch$0"}

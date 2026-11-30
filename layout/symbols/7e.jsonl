@@ -4,7 +4,7 @@
 {"/rva":377280,"/size":0,"/vaddr":6442828224,"@id":"??_7?$CMTUseCountedObject@VCDXGISwapChain@@@@6BCDestructionNotifier@@@"}
 {"/rva":132752,"/size":16,"/vaddr":6442583696,"@id":"?AddRef@?$CMTUseCountedObject@VCDXGISwapChain@@@@WIA@EAAKXZ"}
 {"/rva":245192,"/size":388,"/vaddr":6442696136,"@id":"?ConvertingRotatingStretchBlt@@YAXPEAVCSourceBits@@PEAUIDXGIResource@@PEBUSUBRESOURCE_BLT_MAP@@PEAUIDXGIFactory@@@Z"}
-{"/rva":297968,"/size":80,"/vaddr":6442748912,"@id":"?CreateSharedHandle@?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAJPEBU_SECURITY_ATTRIBUTES@@KPEBGPEAPEAX@Z"}
+{"/rva":297760,"/size":80,"/vaddr":6442748704,"@id":"?CreateSharedHandle@?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAJPEBU_SECURITY_ATTRIBUTES@@KPEBGPEAPEAX@Z"}
 {"/rva":133344,"/size":0,"/vaddr":6442584288,"@id":"?LUCCompleteLayerConstruction@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@UEAAJXZ"}
 {"/rva":97008,"/size":0,"/vaddr":6442547952,"@id":"?PresentDWM@CDXGISwapChain@@UEAAJIIIPEBUtagRECT@@IPEBUDXGI_SCROLL_RECT@@PEAUIDXGIResource@@I@Z"}
 {"/rva":512584,"/size":0,"/vaddr":6442963528,"@id":"?data@?$_CComChainData@V?$CDXGIUseCountedDeviceSubObjectImpl@UIDXGIIndirectSwapChain@@@@VCDXGIIndirectSwapChain@@@ATL@@2U_ATL_CHAINDATA@2@A"}
@@ -12,6 +12,6 @@
 {"/rva":399208,"/size":0,"/vaddr":6442850152,"@id":"__imp_RtlSubscribeWnfStateChangeNotification"}
 {"/rva":399112,"/size":0,"/vaddr":6442850056,"@id":"__imp_powf"}
 {"/procedure_size":12,"/rva":136186,"/size":12,"/vaddr":6442587130,"@id":"`ATL::CComObject<CDXGIOutput>::~CComObject<CDXGIOutput>'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":348764,"/size":12,"/vaddr":6442799708,"@id":"`CDXGISwapChain::ScenarioResizeTarget'::`1'::dtor$3"}
+{"/procedure_size":12,"/rva":348812,"/size":12,"/vaddr":6442799756,"@id":"`CDXGISwapChain::ScenarioResizeTarget'::`1'::dtor$3"}
 {"/procedure_size":16,"/rva":241645,"/size":16,"/vaddr":6442692589,"@id":"`CSourceBitsExistingDXGISurface::CSourceBitsExistingDXGISurface'::`1'::dtor$1"}
 {"/procedure_size":32,"/rva":141969,"/size":32,"/vaddr":6442592913,"@id":"`std::_Tree_buy<std::pair<_LUID const ,bool>,std::allocator<std::pair<_LUID const ,bool> > >::_Buynode0'::`1'::catch$0"}
