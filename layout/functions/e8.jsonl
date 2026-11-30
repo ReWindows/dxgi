@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":308752,"/size":16,"@id":"??$CopyDMF@$01@@YAXAEAVCDXGIModeDesc@@AEBV0@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":277340,"/size":12,"@id":"??$verify_hresult@J@wil@@YAJJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":97136,"/size":1430,"@id":"?BindToDwm@CDXGISwapChain@@IEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":76304,"/size":341,"@id":"?LoadUMD@CDXGIBaseAdapter@@UEAAJW4_KMTUMDVERSION@@PEAPEAUHINSTANCE__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":432368,"/size":384,"@id":"?Present1@?QIDXGISwapChain4@@CDXGISwapChain@@UEAAJIIPEBUDXGI_PRESENT_PARAMETERS@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":299408,"/size":148,"@id":"?UnMapDesktopSurface@CDXGIOutputDuplication@@UEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":551984,"/size":152,"@id":"AslFileMappingDelete"}
-{"/cfg_edges":[],"/instructions":[],"/rva":552344,"/size":208,"@id":"AslFileMappingEnsureMappedAs"}
-{"/cfg_edges":[],"/instructions":[],"/rva":614140,"/size":204,"@id":"SdbFindFirstStringIndexedTag"}
-{"/cfg_edges":[],"/instructions":[],"/rva":188512,"/size":32,"@id":"_IsNonwritableInCurrentImage$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":382166,"/size":12,"@id":"`std::_Unguarded_partition<SAdapterDesc *>'::`1'::dtor$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":307312,"/size":16,"@id":"??$CopyDMF@$01@@YAXAEAVCDXGIModeDesc@@AEBV0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":275948,"/size":12,"@id":"??$verify_hresult@J@wil@@YAJJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":62504,"/size":1864,"@id":"?BindToDwm@CDXGISwapChain@@IEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":110496,"/size":341,"@id":"?LoadUMD@CDXGIBaseAdapter@@UEAAJW4_KMTUMDVERSION@@PEAPEAUHINSTANCE__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":430816,"/size":384,"@id":"?Present1@?QIDXGISwapChain4@@CDXGISwapChain@@UEAAJIIPEBUDXGI_PRESENT_PARAMETERS@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":297968,"/size":148,"@id":"?UnMapDesktopSurface@CDXGIOutputDuplication@@UEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":550432,"/size":152,"@id":"AslFileMappingDelete"}
+{"/cfg_edges":[],"/instructions":[],"/rva":550792,"/size":208,"@id":"AslFileMappingEnsureMappedAs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":612588,"/size":204,"@id":"SdbFindFirstStringIndexedTag"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196512,"/size":32,"@id":"_IsNonwritableInCurrentImage$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":380726,"/size":12,"@id":"`std::_Unguarded_partition<SAdapterDesc *>'::`1'::dtor$4"}

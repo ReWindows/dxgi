@@ -1,15 +1,15 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":291584,"/size":258,"@id":"??0CDXGIOutputDuplication@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":361600,"/size":80,"@id":"??_E?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$Implements@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$ITypedEventHandler@PEAVCompositorController@Core@Composition@UI@Windows@@PEAUIInspectable@@@Foundation@Windows@@VFtmBase@23@@23@@WRL@Microsoft@@UEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":165728,"/size":16,"@id":"?AddRef@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@WBA@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":19852,"/size":48,"@id":"?GetDeviceFlipExSemaphoreHandle@CDXGISwapChain@@QEAAPEAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":427104,"/size":224,"@id":"?GetSourceRect@CDXGISwapChain@@UEAAJPEAUtagRECT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":511800,"/size":88,"@id":"?ReportFailure_Win32@details@wil@@YAJPEAXIPEBD110W4FailureType@2@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":471280,"/size":128,"@id":"?SetMetaData@CDXGIIndirectSwapChain@@UEAAJIPEAXH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":289992,"/size":156,"@id":"?wil_details_NtUpdateWnfStateData@@YAJPEBU__WIL__WNF_STATE_NAME@@PEBXKPEBU__WIL__WNF_TYPE_ID@@1KK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":533048,"/size":83,"@id":"RtlStringCopyWorkerW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":540536,"/size":40,"@id":"RtlUShortAdd"}
-{"/cfg_edges":[],"/instructions":[],"/rva":188098,"/size":102,"@id":"__DllMainCRTStartup$filt$7"}
-{"/cfg_edges":[],"/instructions":[],"/rva":153890,"/size":139,"@id":"__imp_load_SelectObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":395545,"/size":12,"@id":"`CDXGIFactory::EnumOutputByLuid'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":184064,"/size":12,"@id":"`CDXGISwapChain::PresentImplCore'::`1'::dtor$10"}
-{"/cfg_edges":[],"/instructions":[],"/rva":182307,"/size":32,"@id":"`std::_List_alloc<0,std::_List_base_types<CDXGIFactory *,std::allocator<CDXGIFactory *> > >::_Buynode0'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":290192,"/size":258,"@id":"??0CDXGIOutputDuplication@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":360160,"/size":80,"@id":"??_E?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$Implements@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$ITypedEventHandler@PEAVCompositorController@Core@Composition@UI@Windows@@PEAUIInspectable@@@Foundation@Windows@@VFtmBase@23@@23@@WRL@Microsoft@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":173664,"/size":16,"@id":"?AddRef@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@WBA@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14700,"/size":48,"@id":"?GetDeviceFlipExSemaphoreHandle@CDXGISwapChain@@QEAAPEAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":425552,"/size":224,"@id":"?GetSourceRect@CDXGISwapChain@@UEAAJPEAUtagRECT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":510248,"/size":88,"@id":"?ReportFailure_Win32@details@wil@@YAJPEAXIPEBD110W4FailureType@2@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":469728,"/size":128,"@id":"?SetMetaData@CDXGIIndirectSwapChain@@UEAAJIPEAXH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":288600,"/size":156,"@id":"?wil_details_NtUpdateWnfStateData@@YAJPEBU__WIL__WNF_STATE_NAME@@PEBXKPEBU__WIL__WNF_TYPE_ID@@1KK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":531496,"/size":83,"@id":"RtlStringCopyWorkerW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":538984,"/size":40,"@id":"RtlUShortAdd"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196107,"/size":102,"@id":"__DllMainCRTStartup$filt$7"}
+{"/cfg_edges":[],"/instructions":[],"/rva":161234,"/size":139,"@id":"__imp_load_SelectObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":394105,"/size":12,"@id":"`CDXGIFactory::EnumOutputByLuid'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":188288,"/size":12,"@id":"`CDXGISwapChain::PresentImplCore'::`1'::dtor$10"}
+{"/cfg_edges":[],"/instructions":[],"/rva":191075,"/size":32,"@id":"`std::_List_alloc<0,std::_List_base_types<CDXGIFactory *,std::allocator<CDXGIFactory *> > >::_Buynode0'::`1'::catch$0"}

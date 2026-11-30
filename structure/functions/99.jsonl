@@ -12,4 +12,3 @@
 {"@id":"`CDXGIFactory::CreateOutputFromHandle'::`1'::dtor$2","symbol_ids":["`CDXGIFactory::CreateOutputFromHandle'::`1'::dtor$2"]}
 {"@id":"`CDXGIOutput::CheckOverlaySupport'::`1'::catch$7","symbol_ids":["`CDXGIOutput::CheckOverlaySupport'::`1'::catch$7"]}
 {"@id":"`FullscreenWatchdogThreadWorker'::`1'::dtor$1","symbol_ids":["`FullscreenWatchdogThreadWorker'::`1'::dtor$1"]}
-{"@id":"`StereoModuleData::EvalAvailability'::`1'::dtor$0","symbol_ids":["`StereoModuleData::EvalAvailability'::`1'::dtor$0"]}

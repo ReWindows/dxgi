@@ -1,18 +1,18 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":484364,"/size":211,"@id":"??0?$CUseCountedObject@VCD3D12Fence@@@@QEAA@PEAXAEBUTConstructorArgs@CD3D12Fence@@PEAUILockOwner@@AEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":126256,"/size":12,"@id":"??1?$CComObjectRootEx@VCComMultiThreadModelNoCS@ATL@@@ATL@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":151132,"/size":12,"@id":"??1exception@@UEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":165440,"/size":16,"@id":"?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WIA@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":453008,"/size":12,"@id":"?ApplySwapChainCreationStateFullScreen@CDXGISwapChainApplicationClass@@UEAAJPEAUDXGI_SWAP_CHAIN_DESC_INTERNAL@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":15292,"/size":287,"@id":"?EvalAvailability@StereoModuleData@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":127600,"/size":16,"@id":"?GetChildDevice@CD3D12Device@@UEAAPEAUIDXGIDeviceInternal3@@W4DXGI_INTERNAL_CHILD_DEVICE_TYPE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":510236,"/size":172,"@id":"?GetCurrentVariantState@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_2DListQueries@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":400880,"/size":24,"@id":"?LOTryEnter@CLockOwner@@UEAAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":304224,"/size":32,"@id":"?QueryInterface@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":367980,"/size":444,"@id":"?RemoveGlobalDCompositionInfo@CLazyModule@@QEAAXPEAUHWND__@@PEAUIUnknown@@_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":353312,"/size":473,"@id":"?ResolvingNonConvertingCopy@@YAXPEAUIDXGIDeviceInternal3@@PEAUIDXGIResource@@1PEBUSUBRESOURCE_BLT_MAP@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":306112,"/size":96,"@id":"?SetVideoMemoryReservation@CDXGIAdapter@@UEAAJIW4DXGI_MEMORY_SEGMENT_GROUP@@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":186963,"/size":27,"@id":"`CDXGIAdapter::RegisterHardwareContentProtectionTeardownStatusEvent'::`1'::catch$4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":182576,"/size":107,"@id":"`CDXGIFactory::EnumAdapterImpl'::`1'::catch$5"}
-{"/cfg_edges":[],"/instructions":[],"/rva":397507,"/size":70,"@id":"`FullscreenWatchdogThreadWorker'::`1'::catch$17"}
-{"/cfg_edges":[],"/instructions":[],"/rva":382178,"/size":12,"@id":"`std::_Unguarded_partition<SAdapterDesc *>'::`1'::dtor$6"}
-{"/cfg_edges":[],"/instructions":[],"/rva":184922,"/size":12,"@id":"`wil::details_abi::RecordWnfUsageIndex'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":482812,"/size":211,"@id":"??0?$CUseCountedObject@VCD3D12Fence@@@@QEAA@PEAXAEBUTConstructorArgs@CD3D12Fence@@PEAUILockOwner@@AEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42912,"/size":12,"@id":"??1?$CComObjectRootEx@VCComMultiThreadModelNoCS@ATL@@@ATL@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":158476,"/size":12,"@id":"??1exception@@UEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":173376,"/size":16,"@id":"?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WIA@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":451456,"/size":12,"@id":"?ApplySwapChainCreationStateFullScreen@CDXGISwapChainApplicationClass@@UEAAJPEAUDXGI_SWAP_CHAIN_DESC_INTERNAL@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9932,"/size":287,"@id":"?EvalAvailability@StereoModuleData@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":134944,"/size":16,"@id":"?GetChildDevice@CD3D12Device@@UEAAPEAUIDXGIDeviceInternal3@@W4DXGI_INTERNAL_CHILD_DEVICE_TYPE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":508684,"/size":172,"@id":"?GetCurrentVariantState@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_2DListQueries@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":399440,"/size":24,"@id":"?LOTryEnter@CLockOwner@@UEAAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":302784,"/size":32,"@id":"?QueryInterface@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":366540,"/size":444,"@id":"?RemoveGlobalDCompositionInfo@CLazyModule@@QEAAXPEAUHWND__@@PEAUIUnknown@@_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":351872,"/size":473,"@id":"?ResolvingNonConvertingCopy@@YAXPEAUIDXGIDeviceInternal3@@PEAUIDXGIResource@@1PEBUSUBRESOURCE_BLT_MAP@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":304672,"/size":96,"@id":"?SetVideoMemoryReservation@CDXGIAdapter@@UEAAJIW4DXGI_MEMORY_SEGMENT_GROUP@@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":186898,"/size":27,"@id":"`CDXGIAdapter::RegisterHardwareContentProtectionTeardownStatusEvent'::`1'::catch$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":191312,"/size":107,"@id":"`CDXGIFactory::EnumAdapterImpl'::`1'::catch$5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":396067,"/size":70,"@id":"`FullscreenWatchdogThreadWorker'::`1'::catch$17"}
+{"/cfg_edges":[],"/instructions":[],"/rva":380738,"/size":12,"@id":"`std::_Unguarded_partition<SAdapterDesc *>'::`1'::dtor$6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":193124,"/size":12,"@id":"`wil::details_abi::RecordWnfUsageIndex'::`1'::dtor$0"}

@@ -1,15 +1,15 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":50364,"/size":122,"@id":"??$_Sort@PEAUSAdapterDesc@@_J@std@@YAXPEAUSAdapterDesc@@0_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":412712,"/size":52,"@id":"?CheckMonitorPowerAndVidPnOwnership@CDXGISwapChain@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":464472,"/size":645,"@id":"?Create@CDXGIIndirectSwapChain@@AEAAXPEBU_SECURITY_ATTRIBUTES@@KPEBGKPEAPEAUIDXGIResource@@PEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":388876,"/size":595,"@id":"?CreateOutputFromHandle@CDXGIFactory@@QEAAJPEAUIUnknown@@PEAXPEAPEAUIDXGIOutput@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":122304,"/size":176,"@id":"?MonitorEnumProc@CDXGIOutput@@CAHPEAUHMONITOR__@@PEAUHDC__@@PEAUtagRECT@@_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":167568,"/size":16,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45224,"/size":148,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_eFSE_OnByDefaultWithPromotion@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":119944,"/size":209,"@id":"?wil_details_FeatureReporting_RecordUsageInCache@@YA?AUwil_details_RecordUsageResult@@PEAUwil_details_FeatureReportingCache@@W4wil_details_ServiceReportingKind@@II@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":553591,"/size":40,"@id":"AslFileMappingGetImageTypeEx$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":596780,"/size":832,"@id":"SdbpResolveMatchingFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":499790,"/size":12,"@id":"`CD3D12Device::PresentExtended'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":401399,"/size":48,"@id":"`CDXGIFactory::OnAltEnter'::`1'::catch$6"}
-{"/cfg_edges":[],"/instructions":[],"/rva":479510,"/size":12,"@id":"`CDXGITelemetryHelper::LogDXGI2FactoryCreateAttempt'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":180894,"/size":12,"@id":"`std::_List_buy<std::pair<SGuid const ,CPrivateData>,std::allocator<std::pair<SGuid const ,CPrivateData> > >::_Buynode<std::pair<_GUID,CPrivateData> >'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":184868,"/size":12,"@id":"`wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData>::Acquire'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":91660,"/size":122,"@id":"??$_Sort@PEAUSAdapterDesc@@_J@std@@YAXPEAUSAdapterDesc@@0_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":411160,"/size":52,"@id":"?CheckMonitorPowerAndVidPnOwnership@CDXGISwapChain@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":462920,"/size":645,"@id":"?Create@CDXGIIndirectSwapChain@@AEAAXPEBU_SECURITY_ATTRIBUTES@@KPEBGKPEAPEAUIDXGIResource@@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":387436,"/size":595,"@id":"?CreateOutputFromHandle@CDXGIFactory@@QEAAJPEAUIUnknown@@PEAXPEAPEAUIDXGIOutput@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38400,"/size":176,"@id":"?MonitorEnumProc@CDXGIOutput@@CAHPEAUHMONITOR__@@PEAUHDC__@@PEAUtagRECT@@_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":175504,"/size":16,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":86520,"/size":148,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_eFSE_OnByDefaultWithPromotion@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35676,"/size":209,"@id":"?wil_details_FeatureReporting_RecordUsageInCache@@YA?AUwil_details_RecordUsageResult@@PEAUwil_details_FeatureReportingCache@@W4wil_details_ServiceReportingKind@@II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":552039,"/size":40,"@id":"AslFileMappingGetImageTypeEx$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":595228,"/size":832,"@id":"SdbpResolveMatchingFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":498238,"/size":12,"@id":"`CD3D12Device::PresentExtended'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":399959,"/size":48,"@id":"`CDXGIFactory::OnAltEnter'::`1'::catch$6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477958,"/size":12,"@id":"`CDXGITelemetryHelper::LogDXGI2FactoryCreateAttempt'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":189665,"/size":12,"@id":"`std::_List_buy<std::pair<SGuid const ,CPrivateData>,std::allocator<std::pair<SGuid const ,CPrivateData> > >::_Buynode<std::pair<_GUID,CPrivateData> >'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":193070,"/size":12,"@id":"`wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData>::Acquire'::`1'::dtor$0"}

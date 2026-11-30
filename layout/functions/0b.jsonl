@@ -1,9 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":315936,"/size":276,"@id":"??$StretchScanline@$0FH@$0FH@@@YAXPEAEII0II@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":362768,"/size":96,"@id":"?CreateReference@HStringReference@Wrappers@WRL@Microsoft@@AEAAXPEBGII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":88952,"/size":16,"@id":"?IsIndirectOutput@CDXGIOutput@@QEAA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":289704,"/size":112,"@id":"?wil_RtlStagingConfig_RecordFeatureUsage@@YAJIIH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":540032,"/size":152,"@id":"RtlStringCbCopyNW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":351820,"/size":12,"@id":"`CDXGIOutput::GetOwnerDevice'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":179812,"/size":37,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGISwapChain4>::SetPrivateDataHelper'::`1'::catch$14"}
-{"/cfg_edges":[],"/instructions":[],"/rva":180317,"/size":32,"@id":"`std::vector<DISPLAYCONFIG_PATH_INFO,std::allocator<DISPLAYCONFIG_PATH_INFO> >::resize'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":163978,"/size":12,"@id":"memset"}
+{"/cfg_edges":[],"/instructions":[],"/rva":314496,"/size":276,"@id":"??$StretchScanline@$0FH@$0FH@@@YAXPEAEII0II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":361328,"/size":96,"@id":"?CreateReference@HStringReference@Wrappers@WRL@Microsoft@@AEAAXPEBGII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":288312,"/size":112,"@id":"?wil_RtlStagingConfig_RecordFeatureUsage@@YAJIIH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":538480,"/size":152,"@id":"RtlStringCbCopyNW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":350380,"/size":12,"@id":"`CDXGIOutput::GetOwnerDevice'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":188643,"/size":37,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGISwapChain4>::SetPrivateDataHelper'::`1'::catch$14"}
+{"/cfg_edges":[],"/instructions":[],"/rva":189149,"/size":32,"@id":"`std::vector<DISPLAYCONFIG_PATH_INFO,std::allocator<DISPLAYCONFIG_PATH_INFO> >::resize'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":171914,"/size":12,"@id":"memset"}

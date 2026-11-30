@@ -1,30 +1,30 @@
-{"/rva":312476,"/size":180,"/vaddr":6442763420,"@id":"??$StretchScanline@$0BI@$0BN@@@YAXPEAEII0II@Z"}
-{"/rva":291968,"/size":0,"/vaddr":6442742912,"@id":"??1?$CComPtr@UIDXGISwapChain@@@ATL@@QEAA@XZ"}
-{"/rva":361428,"/size":92,"/vaddr":6442812372,"@id":"??4?$ComPtr@UIDCompositionVisual@@@WRL@Microsoft@@QEAAAEAV012@AEBV012@@Z"}
-{"/rva":664328,"/size":0,"/vaddr":6443115272,"@id":"??_C@_0BG@DJGBJIIK@operation_in_progress@"}
-{"/rva":723144,"/size":0,"/vaddr":6443174088,"@id":"??_C@_0CJ@LBFEAJKD@RtlAppendUnicodeStringBuffer?5fa@"}
-{"/rva":672680,"/size":0,"/vaddr":6443123624,"@id":"??_C@_0DP@GBOBBJII@QueryFinalGPUPreferenceDecision@"}
-{"/rva":667760,"/size":0,"/vaddr":6443118704,"@id":"??_C@_1EA@OELINOLL@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAn?$AAt?$AAu?$AAs@"}
-{"/rva":351840,"/size":0,"/vaddr":6442802784,"@id":"?GetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGILightweightDevice@@@@UEAAJAEBU_GUID@@PEAIPEAX@Z"}
-{"/rva":303760,"/size":248,"/vaddr":6442754704,"@id":"?GetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput6@@@@UEAAJAEBU_GUID@@PEAIPEAX@Z"}
-{"/rva":24008,"/size":24,"/vaddr":6442474952,"@id":"?IsGameConfigStoreApplication@@YA_NUDxgGameConfig@@@Z"}
-{"/rva":126256,"/size":0,"/vaddr":6442577200,"@id":"?LUCBeginLayerDestruction@?$CUseCountedObject@VCD3D12Resource@@@@UEAAXXZ"}
-{"/rva":404656,"/size":48,"/vaddr":6442855600,"@id":"?SetPrivateDataInterface@CDXGIFactory@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"}
-{"/rva":374136,"/size":0,"/vaddr":6442825080,"@id":"?_Reallocate@?$vector@PEAXV?$allocator@PEAX@std@@@std@@IEAAX_K@Z"}
-{"/procedure_size":28,"/rva":132588,"/size":28,"/vaddr":6442583532,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,Valid<2289696802>,Valid<142213128>,Valid<2289696805>,Valid<2289696772>,Valid<2289696770>,Valid<2147942414>,Valid<2147500037>,Valid<2289696773>,Valid<2289435004>,Valid<2289762306>,Valid<2147942487>,Valid<2289436778>,Valid<2289436794>,NoOp,NoOp,NoOp,NoOp,NoOp>,DXGIContractHrBase>::operator long"}
-{"/rva":377616,"/size":96,"/vaddr":6442828560,"@id":"DXGIGetDebugInterface1"}
-{"/rva":707264,"/size":0,"/vaddr":6443158208,"@id":"EventDestroyFactory"}
-{"/rva":706160,"/size":0,"/vaddr":6443157104,"@id":"IDXGIFactory_CreateSoftwareAdapter_Stop"}
-{"/rva":155424,"/size":84,"/vaddr":6442606368,"@id":"IsIsWindowPresent"}
-{"/rva":553968,"/size":124,"/vaddr":6443004912,"@id":"RtlFileMapFree"}
-{"/rva":707968,"/size":0,"/vaddr":6443158912,"@id":"_GUID_9d8e1289_d7b3_465f_8126_250e349af85d"}
-{"/rva":812552,"/size":0,"/vaddr":6443263496,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntuser_misc_l1_2_0_dll"}
+{"/rva":311036,"/size":180,"/vaddr":6442761980,"@id":"??$StretchScanline@$0BI@$0BN@@@YAXPEAEII0II@Z"}
+{"/rva":42976,"/size":0,"/vaddr":6442493920,"@id":"??1?$CComPtr@UIDXGISwapChain@@@ATL@@QEAA@XZ"}
+{"/rva":359988,"/size":92,"/vaddr":6442810932,"@id":"??4?$ComPtr@UIDCompositionVisual@@@WRL@Microsoft@@QEAAAEAV012@AEBV012@@Z"}
+{"/rva":664312,"/size":0,"/vaddr":6443115256,"@id":"??_C@_0BG@DJGBJIIK@operation_in_progress@"}
+{"/rva":723024,"/size":0,"/vaddr":6443173968,"@id":"??_C@_0CJ@LBFEAJKD@RtlAppendUnicodeStringBuffer?5fa@"}
+{"/rva":672920,"/size":0,"/vaddr":6443123864,"@id":"??_C@_0DP@GBOBBJII@QueryFinalGPUPreferenceDecision@"}
+{"/rva":667744,"/size":0,"/vaddr":6443118688,"@id":"??_C@_1EA@OELINOLL@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAn?$AAt?$AAu?$AAs@"}
+{"/rva":350400,"/size":0,"/vaddr":6442801344,"@id":"?GetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGILightweightDevice@@@@UEAAJAEBU_GUID@@PEAIPEAX@Z"}
+{"/rva":302320,"/size":248,"/vaddr":6442753264,"@id":"?GetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput6@@@@UEAAJAEBU_GUID@@PEAIPEAX@Z"}
+{"/rva":129972,"/size":24,"/vaddr":6442580916,"@id":"?IsGameConfigStoreApplication@@YA_NUDxgGameConfig@@@Z"}
+{"/rva":42912,"/size":0,"/vaddr":6442493856,"@id":"?LUCBeginLayerDestruction@?$CUseCountedObject@VCD3D12Resource@@@@UEAAXXZ"}
+{"/rva":403216,"/size":48,"/vaddr":6442854160,"@id":"?SetPrivateDataInterface@CDXGIFactory@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"}
+{"/rva":372696,"/size":0,"/vaddr":6442823640,"@id":"?_Reallocate@?$vector@PEAXV?$allocator@PEAX@std@@@std@@IEAAX_K@Z"}
+{"/procedure_size":28,"/rva":150932,"/size":28,"/vaddr":6442601876,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,Valid<2289696802>,Valid<142213128>,Valid<2289696805>,Valid<2289696772>,Valid<2289696770>,Valid<2147942414>,Valid<2147500037>,Valid<2289696773>,Valid<2289435004>,Valid<2289762306>,Valid<2147942487>,Valid<2289436778>,Valid<2289436794>,NoOp,NoOp,NoOp,NoOp,NoOp>,DXGIContractHrBase>::operator long"}
+{"/rva":376176,"/size":96,"/vaddr":6442827120,"@id":"DXGIGetDebugInterface1"}
+{"/rva":707504,"/size":0,"/vaddr":6443158448,"@id":"EventDestroyFactory"}
+{"/rva":706400,"/size":0,"/vaddr":6443157344,"@id":"IDXGIFactory_CreateSoftwareAdapter_Stop"}
+{"/rva":162768,"/size":84,"/vaddr":6442613712,"@id":"IsIsWindowPresent"}
+{"/rva":552416,"/size":124,"/vaddr":6443003360,"@id":"RtlFileMapFree"}
+{"/rva":708192,"/size":0,"/vaddr":6443159136,"@id":"_GUID_9d8e1289_d7b3_465f_8126_250e349af85d"}
+{"/rva":812384,"/size":0,"/vaddr":6443263328,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntuser_misc_l1_2_0_dll"}
 {"/rva":651640,"/size":0,"/vaddr":6443102584,"@id":"__xc_a"}
-{"/procedure_size":12,"/rva":182944,"/size":12,"/vaddr":6442633888,"@id":"`ATL::CComObject<CDXGIAdapter>::CreateInstance'::`1'::dtor$1"}
-{"/procedure_size":12,"/rva":183296,"/size":12,"/vaddr":6442634240,"@id":"`CAdjustEnumForHybrid<CDXGIFactoryWrapper>::AdjustEnumForHybrid'::`1'::dtor$1"}
-{"/procedure_size":12,"/rva":347168,"/size":12,"/vaddr":6442798112,"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$5"}
-{"/procedure_size":27,"/rva":185751,"/size":27,"/vaddr":6442636695,"@id":"`CLazyModule::InsertSwapChain'::`1'::catch$0"}
-{"/procedure_size":12,"/rva":188720,"/size":12,"/vaddr":6442639664,"@id":"`dynamic atexit destructor for 'g_Module''"}
-{"/procedure_size":32,"/rva":356194,"/size":32,"/vaddr":6442807138,"@id":"`std::vector<GpuPreferenceAdapterInfo,std::allocator<GpuPreferenceAdapterInfo> >::_Reallocate'::`1'::catch$0"}
+{"/procedure_size":12,"/rva":191680,"/size":12,"/vaddr":6442642624,"@id":"`ATL::CComObject<CDXGIAdapter>::CreateInstance'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":192624,"/size":12,"/vaddr":6442643568,"@id":"`CAdjustEnumForHybrid<CDXGIFactoryWrapper>::AdjustEnumForHybrid'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":345728,"/size":12,"/vaddr":6442796672,"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$5"}
+{"/procedure_size":27,"/rva":188478,"/size":27,"/vaddr":6442639422,"@id":"`CLazyModule::InsertSwapChain'::`1'::catch$0"}
+{"/procedure_size":12,"/rva":196720,"/size":12,"/vaddr":6442647664,"@id":"`dynamic atexit destructor for 'g_Module''"}
+{"/procedure_size":32,"/rva":354754,"/size":32,"/vaddr":6442805698,"@id":"`std::vector<GpuPreferenceAdapterInfo,std::allocator<GpuPreferenceAdapterInfo> >::_Reallocate'::`1'::catch$0"}
 {"/rva":832628,"/size":0,"/vaddr":6443283572,"@id":"g_header_init_InitializeResultExceptions"}
-{"/procedure_size":60,"/rva":32236,"/size":60,"/vaddr":6442483180,"@id":"std::_Uninit_move<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<SGuid const ,CPrivateData> > > > *,std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<SGuid const ,CPrivateData> > > > *,std::_Wrap_alloc<std::allocator<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<SGuid const ,CPrivateData> > > > > >,std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<SGuid const ,CPrivateData> > > > >"}
+{"/procedure_size":60,"/rva":73420,"/size":60,"/vaddr":6442524364,"@id":"std::_Uninit_move<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<SGuid const ,CPrivateData> > > > *,std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<SGuid const ,CPrivateData> > > > *,std::_Wrap_alloc<std::allocator<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<SGuid const ,CPrivateData> > > > > >,std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<SGuid const ,CPrivateData> > > > >"}

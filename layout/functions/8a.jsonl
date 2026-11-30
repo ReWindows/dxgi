@@ -1,13 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":116240,"/size":50,"@id":"<lambda_6713004d21bd524f640f4a7502b4b1a0>::operator()"}
-{"/cfg_edges":[],"/instructions":[],"/rva":308768,"/size":32,"@id":"??$CopyDMF@$02@@YAXAEAVCDXGIModeDesc@@AEBV0@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":311268,"/size":148,"@id":"??$StretchScanline@$09$0BI@@@YAXPEAEII0II@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":360656,"/size":12,"@id":"??1?$ComPtr@UIActivationFactory@@@WRL@Microsoft@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43744,"/size":129,"@id":"?CompatValue@@YAHPEBDPEA_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26116,"/size":120,"@id":"?Dupe@NotificationRecord@NotificationRegistry@@QEAA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27104,"/size":157,"@id":"?IsStereoEnabled@CDXGIFactory@@UEAAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":511680,"/size":120,"@id":"?ReportFailure_NtStatus@details@wil@@YAJPEAXIPEBD110W4FailureType@2@J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":472032,"/size":36,"@id":"?_Break@CComObjectRootBase@ATL@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":572596,"/size":108,"@id":"SdbTagIDToTagRef"}
-{"/cfg_edges":[],"/instructions":[],"/rva":153050,"/size":18,"@id":"__imp_load_OffsetRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":492476,"/size":42,"@id":"`CD3D12Device::CreateSurfaceInternalExtended'::`1'::dtor$3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":188832,"/size":30,"@id":"`dynamic atexit destructor for 'DirectXDatabaseHelperTelemetry::m_piiFilter''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":124608,"/size":50,"@id":"<lambda_6713004d21bd524f640f4a7502b4b1a0>::operator()"}
+{"/cfg_edges":[],"/instructions":[],"/rva":307328,"/size":32,"@id":"??$CopyDMF@$02@@YAXAEAVCDXGIModeDesc@@AEBV0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":309828,"/size":148,"@id":"??$StretchScanline@$09$0BI@@@YAXPEAEII0II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":359216,"/size":12,"@id":"??1?$ComPtr@UIActivationFactory@@@WRL@Microsoft@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":85040,"/size":129,"@id":"?CompatValue@@YAHPEBDPEA_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":67620,"/size":120,"@id":"?Dupe@NotificationRecord@NotificationRegistry@@QEAA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":68608,"/size":157,"@id":"?IsStereoEnabled@CDXGIFactory@@UEAAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":510128,"/size":120,"@id":"?ReportFailure_NtStatus@details@wil@@YAJPEAXIPEBD110W4FailureType@2@J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":470480,"/size":36,"@id":"?_Break@CComObjectRootBase@ATL@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":571044,"/size":108,"@id":"SdbTagIDToTagRef"}
+{"/cfg_edges":[],"/instructions":[],"/rva":160394,"/size":18,"@id":"__imp_load_OffsetRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":490924,"/size":42,"@id":"`CD3D12Device::CreateSurfaceInternalExtended'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196832,"/size":30,"@id":"`dynamic atexit destructor for 'DirectXDatabaseHelperTelemetry::m_piiFilter''"}

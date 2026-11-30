@@ -11,5 +11,5 @@
 {"@id":"__DllMainCRTStartup$filt$7","symbol_ids":["__DllMainCRTStartup$filt$7"]}
 {"@id":"__imp_load_SelectObject","symbol_ids":["__imp_load_SelectObject"]}
 {"@id":"`CDXGIFactory::EnumOutputByLuid'::`1'::dtor$1","symbol_ids":["`CDXGIFactory::EnumOutputByLuid'::`1'::dtor$1"]}
-{"@id":"`CDXGISwapChain::PresentImplCore'::`1'::dtor$10","symbol_ids":["`CDXGISwapChain::PresentImplCore'::`1'::dtor$10","`CDXGISwapChain::PresentImplCore'::`1'::dtor$7"]}
+{"@id":"`CDXGISwapChain::PresentImplCore'::`1'::dtor$10","symbol_ids":["`CDXGISwapChain::PresentImplCore'::`1'::dtor$10"]}
 {"@id":"`std::_List_alloc<0,std::_List_base_types<CDXGIFactory *,std::allocator<CDXGIFactory *> > >::_Buynode0'::`1'::catch$0","symbol_ids":["`std::_List_alloc<0,std::_List_base_types<CDXGIFactory *,std::allocator<CDXGIFactory *> > >::_Buynode0'::`1'::catch$0"]}

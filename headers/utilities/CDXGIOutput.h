@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 78 member(s).
+// Reconstructed from dxgi.dll by Windissect. 77 member(s).
 class CDXGIOutput {
 public:
     // Category: Ctor | Source: PDB Internal
@@ -77,11 +77,11 @@ public:
     // Symbol: ?GetAdapterLuid@CDXGIOutput@@QEBA?AU_LUID@@XZ
     _LUID GetAdapterLuid() const;
     // Category: Accessor | Source: PDB Internal
-    // Symbol: ?GetDesc@CDXGIOutput@@UEAAJPEAUDXGI_OUTPUT_DWM_DESC@@@Z
-    virtual long GetDesc(DXGI_OUTPUT_DWM_DESC *);
-    // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetDesc@CDXGIOutput@@UEAAJPEAUDXGI_OUTPUT_DESC@@@Z
     virtual long GetDesc(DXGI_OUTPUT_DESC *);
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?GetDesc@CDXGIOutput@@UEAAJPEAUDXGI_OUTPUT_DWM_DESC@@@Z
+    virtual long GetDesc(DXGI_OUTPUT_DWM_DESC *);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetDesc1@CDXGIOutput@@UEAAJPEAUDXGI_OUTPUT_DESC1@@@Z
     virtual long GetDesc1(DXGI_OUTPUT_DESC1*);
@@ -148,9 +148,6 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsIndependentFlipSupported@CDXGIOutput@@UEAAHXZ
     virtual int IsIndependentFlipSupported();
-    // Category: Accessor | Source: PDB Internal
-    // Symbol: ?IsIndirectOutput@CDXGIOutput@@QEAA_NXZ
-    bool IsIndirectOutput();
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsMPOAllowed@CDXGIOutput@@QEAA_NXZ
     bool IsMPOAllowed();

@@ -1,10 +1,10 @@
-{"/rva":485936,"/size":56,"/vaddr":6442936880,"@id":"??1?$CDelegatingUseCountedObject@VCD3D12Resource@@@@UEAA@XZ"}
-{"/rva":457536,"/size":80,"/vaddr":6442908480,"@id":"??1?$map@U_LUID@@HU?$less@U_LUID@@@std@@V?$allocator@U?$pair@$$CBU_LUID@@H@std@@@3@@std@@QEAA@XZ"}
-{"/rva":657840,"/size":0,"/vaddr":6443108784,"@id":"??_C@_0BM@NMGMHFLK@MaximizedWindowedFullscreen@"}
+{"/rva":484384,"/size":56,"/vaddr":6442935328,"@id":"??1?$CDelegatingUseCountedObject@VCD3D12Resource@@@@UEAA@XZ"}
+{"/rva":455984,"/size":80,"/vaddr":6442906928,"@id":"??1?$map@U_LUID@@HU?$less@U_LUID@@@std@@V?$allocator@U?$pair@$$CBU_LUID@@H@std@@@3@@std@@QEAA@XZ"}
+{"/rva":661792,"/size":0,"/vaddr":6443112736,"@id":"??_C@_0BM@NMGMHFLK@MaximizedWindowedFullscreen@"}
 {"/rva":736208,"/size":0,"/vaddr":6443187152,"@id":"??_C@_0CB@BBOOADBN@Failed?5to?5read?5database?5id?50x?$CFl@"}
-{"/rva":665704,"/size":0,"/vaddr":6443116648,"@id":"??_C@_0P@FNPOCJBE@protocol?5error@"}
-{"/rva":718240,"/size":0,"/vaddr":6443169184,"@id":"??_C@_1CE@EAPHGJBI@?$AAP?$AAr?$AAo?$AAg?$AAr?$AAa?$AAm?$AAF?$AAi?$AAl?$AAe?$AAs?$AA?$CI?$AAx?$AA8@"}
-{"/rva":148192,"/size":36,"/vaddr":6442599136,"@id":"?GetHardwareProtection@CDXGISwapChain@@UEAAJPEAH@Z"}
-{"/procedure_size":153,"/rva":122000,"/size":153,"/vaddr":6442572944,"@id":"CDXGIFactory::EnumAdapters"}
-{"/procedure_size":200,"/rva":14720,"/size":200,"/vaddr":6442465664,"@id":"CDXGIOutput::CheckOverlaySupport"}
-{"/procedure_size":32,"/rva":180699,"/size":32,"/vaddr":6442631643,"@id":"`std::vector<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<HWND__ * const,CLazyModule::DCompositionInfo> > > >,std::_Wrap_alloc<std::allocator<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<HWND__ * const,CLazyModule::DCompositionInfo> > > > > > >::_Insert_n'::`1'::catch$0"}
+{"/rva":665688,"/size":0,"/vaddr":6443116632,"@id":"??_C@_0P@FNPOCJBE@protocol?5error@"}
+{"/rva":718152,"/size":0,"/vaddr":6443169096,"@id":"??_C@_1CE@EAPHGJBI@?$AAP?$AAr?$AAo?$AAg?$AAr?$AAa?$AAm?$AAF?$AAi?$AAl?$AAe?$AAs?$AA?$CI?$AAx?$AA8@"}
+{"/rva":155536,"/size":36,"/vaddr":6442606480,"@id":"?GetHardwareProtection@CDXGISwapChain@@UEAAJPEAH@Z"}
+{"/procedure_size":153,"/rva":38096,"/size":153,"/vaddr":6442489040,"@id":"CDXGIFactory::EnumAdapters"}
+{"/procedure_size":200,"/rva":10672,"/size":200,"/vaddr":6442461616,"@id":"CDXGIOutput::CheckOverlaySupport"}
+{"/procedure_size":32,"/rva":189470,"/size":32,"/vaddr":6442640414,"@id":"`std::vector<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<HWND__ * const,CLazyModule::DCompositionInfo> > > >,std::_Wrap_alloc<std::allocator<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<HWND__ * const,CLazyModule::DCompositionInfo> > > > > > >::_Insert_n'::`1'::catch$0"}
