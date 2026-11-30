@@ -1,5 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":308512,"/size":48,"@id":"??$Sample@$0BM@@@YAXPEAEPEAM@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":350896,"/size":32,"@id":"?QueryInterface@?$CDXGIIUnknownNotifier@VCDXGISwapChain@@VCDXGIFactory@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":137856,"/size":80,"@id":"?Release@?$CDXGIIUnknownNotifier@VCDXGISwapChain@@VCDXGIFactory@@@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":82824,"/size":92,"@id":"?TryGetPointer@SemaphoreValue@details_abi@wil@@SAJPEBGPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":356890,"/size":40,"@id":"`std::_Hash<std::_Umap_traits<HWND__ *,CLazyModule::DCompositionInfo,std::_Uhash_compare<HWND__ *,std::hash<HWND__ *>,std::equal_to<HWND__ *> >,std::allocator<std::pair<HWND__ * const,CLazyModule::DCompositionInfo> >,0> >::_Insert<std::pair<HWND__ * const,CLazyModule::DCompositionInfo> &,std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<HWND__ * const,CLazyModule::DCompositionInfo> > > > >'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":315856,"/size":48,"@id":"??$Sample@$0BM@@@YAXPEAEPEAM@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":358240,"/size":32,"@id":"?QueryInterface@?$CDXGIIUnknownNotifier@VCDXGISwapChain@@VCDXGIFactory@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":137888,"/size":80,"@id":"?Release@?$CDXGIIUnknownNotifier@VCDXGISwapChain@@VCDXGIFactory@@@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":82856,"/size":92,"@id":"?TryGetPointer@SemaphoreValue@details_abi@wil@@SAJPEBGPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":177727,"/size":40,"@id":"AslpFileQueryExportName_Mn$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":364234,"/size":40,"@id":"`std::_Hash<std::_Umap_traits<HWND__ *,CLazyModule::DCompositionInfo,std::_Uhash_compare<HWND__ *,std::hash<HWND__ *>,std::equal_to<HWND__ *> >,std::allocator<std::pair<HWND__ * const,CLazyModule::DCompositionInfo> >,0> >::_Insert<std::pair<HWND__ * const,CLazyModule::DCompositionInfo> &,std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<HWND__ * const,CLazyModule::DCompositionInfo> > > > >'::`1'::catch$0"}

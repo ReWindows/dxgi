@@ -13,6 +13,7 @@
 {"@id":"?ReleaseLock@CDXGIFactory@@UEAAXXZ","symbol_ids":["?ReleaseLock@CDXGIFactory@@UEAAXXZ"]}
 {"@id":"?erase@?$vector@EV?$allocator@E@std@@@std@@QEAA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@E@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@E@std@@@std@@@2@0@Z","symbol_ids":["?erase@?$vector@EV?$allocator@E@std@@@std@@QEAA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@E@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@E@std@@@std@@@2@0@Z"]}
 {"@id":"?reset@?$unique_usecntptr@UIDXGIFenceInternal@@@@QEAAXPEAUIDXGIFenceInternal@@@Z","symbol_ids":["?reset@?$unique_usecntptr@UIDXGIFenceInternal@@@@QEAAXPEAUIDXGIFenceInternal@@@Z"]}
+{"@id":"AslpFileQueryExportName_Vb$filt$0","symbol_ids":["AslpFileQueryExportName_Vb$filt$0"]}
 {"@id":"McTemplateU0pqq_EtwEventWriteTransfer","symbol_ids":["McTemplateU0pqq_EtwEventWriteTransfer"]}
 {"@id":"__dllonexit","symbol_ids":["__dllonexit"]}
 {"@id":"__imp_load_SetProcessDpiAwarenessInternal","symbol_ids":["__imp_load_SetProcessDpiAwarenessInternal"]}

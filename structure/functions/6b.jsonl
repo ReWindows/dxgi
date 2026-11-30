@@ -7,6 +7,7 @@
 {"@id":"?StringCbPrintfW@@YAJPEAG_KPEBGZZ","symbol_ids":["?StringCbPrintfW@@YAJPEAG_KPEBGZZ","StringCbPrintfW"]}
 {"@id":"?length@?$char_traits@D@std@@SA_KPEBD@Z","symbol_ids":["?length@?$char_traits@D@std@@SA_KPEBD@Z"]}
 {"@id":"AslRegistryOpenKey","symbol_ids":["AslRegistryOpenKey"]}
+{"@id":"AslpMemoryCheckBounds","symbol_ids":["AslpMemoryCheckBounds"]}
 {"@id":"SdbpCheckForMatch","symbol_ids":["SdbpCheckForMatch"]}
 {"@id":"SdbpReadStringRef","symbol_ids":["SdbpReadStringRef"]}
 {"@id":"_DllMainCRTStartup","symbol_ids":["_DllMainCRTStartup"]}

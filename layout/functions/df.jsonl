@@ -1,14 +1,14 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":289400,"/size":258,"@id":"??0CDXGIOutputDuplication@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":359360,"/size":80,"@id":"??_E?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$Implements@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$ITypedEventHandler@PEAVCompositorController@Core@Composition@UI@Windows@@PEAUIInspectable@@@Foundation@Windows@@VFtmBase@23@@23@@WRL@Microsoft@@UEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":175296,"/size":16,"@id":"?AddRef@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@WBA@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":20092,"/size":48,"@id":"?GetDeviceFlipExSemaphoreHandle@CDXGISwapChain@@QEAAPEAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":424272,"/size":224,"@id":"?GetSourceRect@CDXGISwapChain@@UEAAJPEAUtagRECT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":508888,"/size":88,"@id":"?ReportFailure_Win32@details@wil@@YAJPEAXIPEBD110W4FailureType@2@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":468448,"/size":128,"@id":"?SetMetaData@CDXGIIndirectSwapChain@@UEAAJIPEAXH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":529464,"/size":83,"@id":"RtlStringCopyWorkerW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":536952,"/size":40,"@id":"RtlUShortAdd"}
-{"/cfg_edges":[],"/instructions":[],"/rva":197700,"/size":102,"@id":"__DllMainCRTStartup$filt$7"}
-{"/cfg_edges":[],"/instructions":[],"/rva":159778,"/size":139,"@id":"__imp_load_SelectObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":392841,"/size":12,"@id":"`CDXGIFactory::EnumOutputByLuid'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":195104,"/size":12,"@id":"`CDXGISwapChain::PresentImplCore'::`1'::dtor$10"}
-{"/cfg_edges":[],"/instructions":[],"/rva":192547,"/size":32,"@id":"`std::_List_alloc<0,std::_List_base_types<CDXGIFactory *,std::allocator<CDXGIFactory *> > >::_Buynode0'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":296744,"/size":258,"@id":"??0CDXGIOutputDuplication@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":366704,"/size":80,"@id":"??_E?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$Implements@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$ITypedEventHandler@PEAVCompositorController@Core@Composition@UI@Windows@@PEAUIInspectable@@@Foundation@Windows@@VFtmBase@23@@23@@WRL@Microsoft@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":182560,"/size":16,"@id":"?AddRef@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@WBA@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20124,"/size":48,"@id":"?GetDeviceFlipExSemaphoreHandle@CDXGISwapChain@@QEAAPEAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":431616,"/size":224,"@id":"?GetSourceRect@CDXGISwapChain@@UEAAJPEAUtagRECT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":516232,"/size":88,"@id":"?ReportFailure_Win32@details@wil@@YAJPEAXIPEBD110W4FailureType@2@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":475792,"/size":128,"@id":"?SetMetaData@CDXGIIndirectSwapChain@@UEAAJIPEAXH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":536808,"/size":83,"@id":"RtlStringCopyWorkerW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":544576,"/size":40,"@id":"RtlUShortAdd"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204964,"/size":102,"@id":"__DllMainCRTStartup$filt$7"}
+{"/cfg_edges":[],"/instructions":[],"/rva":159810,"/size":139,"@id":"__imp_load_SelectObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":400185,"/size":12,"@id":"`CDXGIFactory::EnumOutputByLuid'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202368,"/size":12,"@id":"`CDXGISwapChain::PresentImplCore'::`1'::dtor$10"}
+{"/cfg_edges":[],"/instructions":[],"/rva":199811,"/size":32,"@id":"`std::_List_alloc<0,std::_List_base_types<CDXGIFactory *,std::allocator<CDXGIFactory *> > >::_Buynode0'::`1'::catch$0"}

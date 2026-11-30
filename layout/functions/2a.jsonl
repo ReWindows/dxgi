@@ -1,14 +1,14 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":458752,"/size":57,"@id":"??$_Uninit_def_fill_n@PEAV?$CComPtr@UIDXGIResource@@@ATL@@_KV?$allocator@V?$CComPtr@UIDXGIResource@@@ATL@@@std@@V12@@std@@YAXPEAV?$CComPtr@UIDXGIResource@@@ATL@@_KAEAU?$_Wrap_alloc@V?$allocator@V?$CComPtr@UIDXGIResource@@@ATL@@@std@@@0@0U_Nonscalar_ptr_iterator_tag@0@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":300700,"/size":160,"@id":"??1CDXGIHMDEmulatedOutput@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":133120,"/size":32,"@id":"?AddRef@CLockOwner@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39840,"/size":216,"@id":"?ClearAdapters@CDXGIFactory@@AEAAXP6AJPEBU_D3DKMT_CLOSEADAPTER@@@Z@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":499376,"/size":80,"@id":"?CreateSharedHandle@CD3D12Resource@@UEAAJPEBU_SECURITY_ATTRIBUTES@@KPEBGPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":174060,"/size":191,"@id":"?FindGameConfigFromStoreAndFeatures@@YA?AUDxgGameConfig@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":9152,"/size":758,"@id":"?FlipPresentCore@?$CFlipPresentToDWM@UCDXGISwapChainWrapper@@@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":177648,"/size":16,"@id":"?Release@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@WBA@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":177680,"/size":16,"@id":"?Release@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@W7EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":148784,"/size":104,"@id":"?SetPrimarySurfacePrivateData@@YAXPEAUIDXGIResource@@IAEBVCDDI_PRIMARY_DESC@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33740,"/size":434,"@id":"?SetPrivateDataHelper@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter4@@@@IEAAJAEBU_GUID@@IPEBXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":191867,"/size":12,"@id":"`ATL::CComObject<CDXGIFactory>::CComObject<CDXGIFactory>'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":370946,"/size":12,"@id":"`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":198400,"/size":5,"@id":"`dynamic atexit destructor for 'ProxyWindowClass''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":466096,"/size":57,"@id":"??$_Uninit_def_fill_n@PEAV?$CComPtr@UIDXGIResource@@@ATL@@_KV?$allocator@V?$CComPtr@UIDXGIResource@@@ATL@@@std@@V12@@std@@YAXPEAV?$CComPtr@UIDXGIResource@@@ATL@@_KAEAU?$_Wrap_alloc@V?$allocator@V?$CComPtr@UIDXGIResource@@@ATL@@@std@@@0@0U_Nonscalar_ptr_iterator_tag@0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":308044,"/size":160,"@id":"??1CDXGIHMDEmulatedOutput@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133152,"/size":32,"@id":"?AddRef@CLockOwner@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39872,"/size":216,"@id":"?ClearAdapters@CDXGIFactory@@AEAAXP6AJPEBU_D3DKMT_CLOSEADAPTER@@@Z@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":506720,"/size":80,"@id":"?CreateSharedHandle@CD3D12Resource@@UEAAJPEBU_SECURITY_ATTRIBUTES@@KPEBGPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":181324,"/size":191,"@id":"?FindGameConfigFromStoreAndFeatures@@YA?AUDxgGameConfig@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9184,"/size":758,"@id":"?FlipPresentCore@?$CFlipPresentToDWM@UCDXGISwapChainWrapper@@@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":184912,"/size":16,"@id":"?Release@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@WBA@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":184944,"/size":16,"@id":"?Release@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@W7EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":148816,"/size":104,"@id":"?SetPrimarySurfacePrivateData@@YAXPEAUIDXGIResource@@IAEBVCDDI_PRIMARY_DESC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33772,"/size":434,"@id":"?SetPrivateDataHelper@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter4@@@@IEAAJAEBU_GUID@@IPEBXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":199131,"/size":12,"@id":"`ATL::CComObject<CDXGIFactory>::CComObject<CDXGIFactory>'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":378290,"/size":12,"@id":"`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205664,"/size":5,"@id":"`dynamic atexit destructor for 'ProxyWindowClass''"}

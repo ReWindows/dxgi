@@ -1,12 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":306624,"/size":32,"@id":"??$EqualDMF@$00@@YA_NAEBUCDXGIEnumeratedMode@@0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":323432,"/size":223,"@id":"??0CClosestMMHelper@@QEAA@AEBUDXGI_MODE_DESC1@@AEBVCDXGIModeDesc@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39224,"/size":60,"@id":"??3@YAXPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":328144,"/size":48,"@id":"??_ECSourceBits@@UEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":156616,"/size":12,"@id":"??_M@YAXPEAX_K1P6AX0@Z@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":440560,"/size":96,"@id":"?SetPresentDuration@CDXGISwapChain@@UEAAJI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":16560,"/size":26,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,`CDXGISwapChain::GetMaximumFrameLatency'::`2'::SAPIETWHelper>::operator long"}
-{"/cfg_edges":[],"/instructions":[],"/rva":576944,"/size":176,"@id":"InitOnceGetStringTableOffset"}
-{"/cfg_edges":[],"/instructions":[],"/rva":393112,"/size":37,"@id":"`CDXGIFactory::EnumWarpAdapter'::`1'::catch$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":197042,"/size":37,"@id":"`CDXGISwapChainDWMClass<CDXGISwapChainDWMLegacy>::_Cache'::`1'::fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":193056,"/size":32,"@id":"`std::_List_alloc<0,std::_List_base_types<CDXGIAdapter *,std::allocator<CDXGIAdapter *> > >::_Buynode0'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":190380,"/size":23,"@id":"`std::_Uninit_move<DISPLAYCONFIG_PATH_INFO *,DISPLAYCONFIG_PATH_INFO *,std::allocator<DISPLAYCONFIG_PATH_INFO>,DISPLAYCONFIG_PATH_INFO>'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":313968,"/size":32,"@id":"??$EqualDMF@$00@@YA_NAEBUCDXGIEnumeratedMode@@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":330776,"/size":223,"@id":"??0CClosestMMHelper@@QEAA@AEBUDXGI_MODE_DESC1@@AEBVCDXGIModeDesc@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39256,"/size":60,"@id":"??3@YAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":335488,"/size":48,"@id":"??_ECSourceBits@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":156648,"/size":12,"@id":"??_M@YAXPEAX_K1P6AX0@Z@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":447904,"/size":96,"@id":"?SetPresentDuration@CDXGISwapChain@@UEAAJI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":537544,"/size":24,"@id":"AslFileResourceNotFound"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16592,"/size":26,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,`CDXGISwapChain::GetMaximumFrameLatency'::`2'::SAPIETWHelper>::operator long"}
+{"/cfg_edges":[],"/instructions":[],"/rva":585168,"/size":176,"@id":"InitOnceGetStringTableOffset"}
+{"/cfg_edges":[],"/instructions":[],"/rva":400456,"/size":37,"@id":"`CDXGIFactory::EnumWarpAdapter'::`1'::catch$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204306,"/size":37,"@id":"`CDXGISwapChainDWMClass<CDXGISwapChainDWMLegacy>::_Cache'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200320,"/size":32,"@id":"`std::_List_alloc<0,std::_List_base_types<CDXGIAdapter *,std::allocator<CDXGIAdapter *> > >::_Buynode0'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197644,"/size":23,"@id":"`std::_Uninit_move<DISPLAYCONFIG_PATH_INFO *,DISPLAYCONFIG_PATH_INFO *,std::allocator<DISPLAYCONFIG_PATH_INFO>,DISPLAYCONFIG_PATH_INFO>'::`1'::catch$0"}

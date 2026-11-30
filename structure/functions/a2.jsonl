@@ -10,4 +10,5 @@
 {"@id":"__imp_load_XboxGetMultiplaneOverlayPriority","symbol_ids":["__imp_load_XboxGetMultiplaneOverlayPriority"]}
 {"@id":"`CD3D12Device::PresentExtended'::`1'::catch$8","symbol_ids":["`CD3D12Device::PresentExtended'::`1'::catch$8"]}
 {"@id":"`CDXGISwapChain::PresentImplCore'::`1'::dtor$3","symbol_ids":["`CDXGISwapChain::PresentImplCore'::`1'::dtor$3"]}
+{"@id":"wil_details_FeatureReporting_ReportUsageToServiceDirect","symbol_ids":["wil_details_FeatureReporting_ReportUsageToServiceDirect"]}
 {"@id":"wil_details_MapReportingKind","symbol_ids":["wil_details_MapReportingKind"]}

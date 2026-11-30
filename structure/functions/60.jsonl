@@ -7,6 +7,7 @@
 {"@id":"?Release@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WFI@EAAKXZ","symbol_ids":["?Release@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WFI@EAAKXZ"]}
 {"@id":"?ShouldTerminateOnIndirectStall@CDXGISwapChain@@AEAA_NXZ","symbol_ids":["?ShouldTerminateOnIndirectStall@CDXGISwapChain@@AEAA_NXZ"]}
 {"@id":"AslRegistryGetKey","symbol_ids":["AslRegistryGetKey"]}
+{"@id":"AslpFileGetPeExportNameAttribute","symbol_ids":["AslpFileGetPeExportNameAttribute"]}
 {"@id":"SdbpReadMappedData","symbol_ids":["SdbpReadMappedData"]}
 {"@id":"__imp_load_SubtractRect","symbol_ids":["__imp_load_SubtractRect"]}
 {"@id":"`ATL::CComObject<CDXGIOutputDuplication>::CreateInstance'::`1'::dtor$0","symbol_ids":["`ATL::CComObject<CDXGIOutputDuplication>::CreateInstance'::`1'::dtor$0"]}

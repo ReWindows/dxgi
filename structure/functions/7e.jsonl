@@ -9,6 +9,7 @@
 {"@id":"?PresentDWM@CDXGISwapChain@@UEAAJIIIPEBUtagRECT@@IPEBUDXGI_SCROLL_RECT@@PEAUIDXGIResource@@I@Z","symbol_ids":["?PresentDWM@CDXGISwapChain@@UEAAJIIIPEBUtagRECT@@IPEBUDXGI_SCROLL_RECT@@PEAUIDXGIResource@@I@Z","CDXGISwapChain::PresentDWM"]}
 {"@id":"?SendStatusTelemetry@CDXGISwapChain@@IEBAX_N@Z","symbol_ids":["?SendStatusTelemetry@CDXGISwapChain@@IEBAX_N@Z","CDXGISwapChain::SendStatusTelemetry"]}
 {"@id":"AslpFileMakeStringVersionAttributes","symbol_ids":["AslpFileMakeStringVersionAttributes"]}
+{"@id":"AslpFileQueryExportName_Mn","symbol_ids":["AslpFileQueryExportName_Mn"]}
 {"@id":"`CDXGISwapChain::GetContainingOutputImpl'::`1'::dtor$1","symbol_ids":["`CDXGISwapChain::GetContainingOutputImpl'::`1'::dtor$1"]}
 {"@id":"`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::catch$24","symbol_ids":["`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::catch$24"]}
 {"@id":"`CDXGISwapChain::ScenarioResizeTarget'::`1'::dtor$3","symbol_ids":["`CDXGISwapChain::ScenarioResizeTarget'::`1'::dtor$3"]}

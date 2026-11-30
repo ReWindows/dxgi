@@ -1,9 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":321080,"/size":1376,"@id":"??$_Unguarded_partition@PEAUCDXGIEnumeratedMode@@U?$less@VCDXGIModeDesc@@@std@@@std@@YA?AU?$pair@PEAUCDXGIEnumeratedMode@@PEAU1@@0@PEAUCDXGIEnumeratedMode@@0U?$less@VCDXGIModeDesc@@@0@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":381376,"/size":148,"@id":"??1?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":157140,"/size":115,"@id":"??_L@YAXPEAX_KHP6AX0@Z2@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":177376,"/size":16,"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@WII@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":439184,"/size":160,"@id":"?Set@AutoHRGN@@QEAAAEAV1@PEBUtagRECT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":599112,"/size":120,"@id":"SdbFindFirstTag"}
-{"/cfg_edges":[],"/instructions":[],"/rva":194928,"/size":42,"@id":"`CDXGISwapChain::PresentImplCore'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":188824,"/size":12,"@id":"`CDXGISwapChain::SetFullscreenState'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":458712,"/size":32,"@id":"`std::_Tree<std::_Tmap_traits<std::pair<_LUID,unsigned __int64>,IDXGILightweightDevice *,std::less<std::pair<_LUID,unsigned __int64> >,std::allocator<std::pair<std::pair<_LUID,unsigned __int64> const ,IDXGILightweightDevice *> >,0> >::_Insert_nohint<std::pair<std::pair<_LUID,unsigned __int64> const ,IDXGILightweightDevice *> &,std::_Tree_node<std::pair<std::pair<_LUID,unsigned __int64> const ,IDXGILightweightDevice *>,void *> *>'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":328424,"/size":1376,"@id":"??$_Unguarded_partition@PEAUCDXGIEnumeratedMode@@U?$less@VCDXGIModeDesc@@@std@@@std@@YA?AU?$pair@PEAUCDXGIEnumeratedMode@@PEAU1@@0@PEAUCDXGIEnumeratedMode@@0U?$less@VCDXGIModeDesc@@@0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":388720,"/size":148,"@id":"??1?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":157172,"/size":115,"@id":"??_L@YAXPEAX_KHP6AX0@Z2@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":184640,"/size":16,"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@WII@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":446528,"/size":160,"@id":"?Set@AutoHRGN@@QEAAAEAV1@PEBUtagRECT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":608116,"/size":120,"@id":"SdbFindFirstTag"}
+{"/cfg_edges":[],"/instructions":[],"/rva":178448,"/size":752,"@id":"SdbpCheckApplicationTypeAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202192,"/size":42,"@id":"`CDXGISwapChain::PresentImplCore'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196088,"/size":12,"@id":"`CDXGISwapChain::SetFullscreenState'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":466056,"/size":32,"@id":"`std::_Tree<std::_Tmap_traits<std::pair<_LUID,unsigned __int64>,IDXGILightweightDevice *,std::less<std::pair<_LUID,unsigned __int64> >,std::allocator<std::pair<std::pair<_LUID,unsigned __int64> const ,IDXGILightweightDevice *> >,0> >::_Insert_nohint<std::pair<std::pair<_LUID,unsigned __int64> const ,IDXGILightweightDevice *> &,std::_Tree_node<std::pair<std::pair<_LUID,unsigned __int64> const ,IDXGILightweightDevice *>,void *> *>'::`1'::catch$0"}

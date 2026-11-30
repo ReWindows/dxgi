@@ -4,6 +4,7 @@
 {"@id":"?GetDDIHandle@CD3D12Resource@@UEAAJPEAPEAX@Z","symbol_ids":["?GetDDIHandle@CD3D12Resource@@UEAAJPEAPEAX@Z"]}
 {"@id":"?UnregisterVideoMemoryBudgetChangeNotification@CDXGIAdapter@@UEAAXK@Z","symbol_ids":["?UnregisterVideoMemoryBudgetChangeNotification@CDXGIAdapter@@UEAAXK@Z"]}
 {"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_DxDb_Reparenting_Custom@@@details@wil@@QEAA_NXZ","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_DxDb_Reparenting_Custom@@@details@wil@@QEAA_NXZ"]}
+{"@id":"AslpFileGetImageResourceDirectoryRoot","symbol_ids":["AslpFileGetImageResourceDirectoryRoot"]}
 {"@id":"SdbpGetRegistryMatchingAttributes","symbol_ids":["SdbpGetRegistryMatchingAttributes"]}
 {"@id":"__imp_load_SetRestrictedErrorInfo","symbol_ids":["__imp_load_SetRestrictedErrorInfo"]}
 {"@id":"`CDXGIOutputDuplication::AcquireNextFrame'::`1'::catch$25","symbol_ids":["`CDXGIOutputDuplication::AcquireNextFrame'::`1'::catch$25"]}

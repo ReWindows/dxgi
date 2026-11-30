@@ -9,6 +9,7 @@
 {"@id":"?RecordFeatureUsage@FeatureStateManager@details@wil@@QEAAXIW4wil_details_ServiceReportingKind@@_K@Z","symbol_ids":["?RecordFeatureUsage@FeatureStateManager@details@wil@@QEAAXIW4wil_details_ServiceReportingKind@@_K@Z"]}
 {"@id":"?assign@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAAEAV12@PEBD_K@Z","symbol_ids":["?assign@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAAEAV12@PEBD_K@Z"]}
 {"@id":"AslpFileMakeBinVersionAttributes","symbol_ids":["AslpFileMakeBinVersionAttributes"]}
+{"@id":"AslpFileQueryExportName_Vb","symbol_ids":["AslpFileQueryExportName_Vb"]}
 {"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$8","symbol_ids":["`CD3D12Device::CD3D12Device'::`1'::dtor$8"]}
 {"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIOutput6>::SetPrivateDataHelper'::`1'::dtor$1","symbol_ids":["`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIOutput6>::SetPrivateDataHelper'::`1'::dtor$1"]}
 {"@id":"`CDXGISwapChain::ReleaseUseBuffer'::`1'::dtor$1","symbol_ids":["`CDXGISwapChain::ReleaseUseBuffer'::`1'::dtor$1"]}

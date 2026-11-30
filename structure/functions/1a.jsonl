@@ -6,6 +6,7 @@
 {"@id":"?SetPrivateDataHelper@?$CDXGIUseCountedObjectImpl@UILockOwner@@UIDXGIIndirectSwapChain@@@@IEAAJAEBU_GUID@@IPEBXI@Z","symbol_ids":["?SetPrivateDataHelper@?$CDXGIUseCountedObjectImpl@UILockOwner@@UIDXGIIndirectSwapChain@@@@IEAAJAEBU_GUID@@IPEBXI@Z"]}
 {"@id":"?erase@?$vector@UCDXGIEnumeratedMode@@V?$allocator@UCDXGIEnumeratedMode@@@std@@@std@@QEAA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@UCDXGIEnumeratedMode@@@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@UCDXGIEnumeratedMode@@@std@@@std@@@2@0@Z","symbol_ids":["?erase@?$vector@UCDXGIEnumeratedMode@@V?$allocator@UCDXGIEnumeratedMode@@@std@@@std@@QEAA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@UCDXGIEnumeratedMode@@@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@UCDXGIEnumeratedMode@@@std@@@std@@@2@0@Z"]}
 {"@id":"SdbGetIndex","symbol_ids":["SdbGetIndex"]}
+{"@id":"SdbpIsSdbCapabilityPresent","symbol_ids":["SdbpIsSdbCapabilityPresent"]}
 {"@id":"SdbpReleaseSearchDBContext","symbol_ids":["SdbpReleaseSearchDBContext"]}
 {"@id":"`CDXGILightweightDevice::ReleaseFromSwapChain'::`1'::dtor$0","symbol_ids":["`CDXGILightweightDevice::ReleaseFromSwapChain'::`1'::dtor$0"]}
 {"@id":"`CLazyModule::CLazyModule'::`1'::dtor$4","symbol_ids":["`CLazyModule::CLazyModule'::`1'::dtor$4"]}

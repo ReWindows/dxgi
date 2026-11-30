@@ -7,5 +7,6 @@
 {"@id":"?message@_Iostream_error_category@std@@UEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@2@H@Z","symbol_ids":["?message@_Iostream_error_category@std@@UEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@2@H@Z"]}
 {"@id":"?reset@?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@QEAAXPEAX@Z","symbol_ids":["?reset@?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@QEAAXPEAX@Z"]}
 {"@id":"AslpFileGetExeWrapper","symbol_ids":["AslpFileGetExeWrapper"]}
+{"@id":"AslpFileGetVersionBlockFromResourceRoot","symbol_ids":["AslpFileGetVersionBlockFromResourceRoot"]}
 {"@id":"QueryDirectXDatabase","symbol_ids":["QueryDirectXDatabase"]}
 {"@id":"`CLazyModule::CLazyModule'::`1'::dtor$10","symbol_ids":["`CLazyModule::CLazyModule'::`1'::dtor$10"]}

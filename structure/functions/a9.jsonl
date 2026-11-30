@@ -14,3 +14,4 @@
 {"@id":"`CD3D12Device::OpenSharedResource1'::`1'::catch$2","symbol_ids":["`CD3D12Device::OpenSharedResource1'::`1'::catch$2"]}
 {"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIAdapter4>::SetPrivateDataHelper'::`1'::dtor$6","symbol_ids":["`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIAdapter4>::SetPrivateDataHelper'::`1'::dtor$6","`CDXGIUseCountedObjectImpl<ILockOwner,IDXGISwapChain4>::SetPrivateDataHelper'::`1'::dtor$6"]}
 {"@id":"`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$5","symbol_ids":["`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$5"]}
+{"@id":"wil_details_FeatureReporting_ReportUsageToService","symbol_ids":["wil_details_FeatureReporting_ReportUsageToService"]}

@@ -1,18 +1,18 @@
-{"/rva":172016,"/size":340,"/vaddr":6442622960,"@id":"??$QueryDirectXDatabaseTyped@W4GENERAL_DRIVER_PREFERENCE@@$0?IAAAAAAA@@@YAJPEAVSdbHelper@@W4DX_DATABASE_QUERY_TYPE@@PEBGP6AXJPEBD3H@Z_N55AEAW4GENERAL_DRIVER_PREFERENCE@@@Z"}
-{"/rva":17504,"/size":0,"/vaddr":6442468448,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAHAAAO@@@V?$Valid@$0IIHKAAAB@@@VNoOp@@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@@@VDXGIContractHrBase@@@@QEAAJXZ"}
-{"/rva":654560,"/size":0,"/vaddr":6443105504,"@id":"??_C@_0BD@LIAIMLDI@D3DKMTCloseAdapter@"}
-{"/rva":660864,"/size":0,"/vaddr":6443111808,"@id":"??_C@_0N@IFLPBIOP@message?5size@"}
-{"/rva":151632,"/size":0,"/vaddr":6442602576,"@id":"?CreateInstance@?$CComCreator@V?$CComCachedTearOffObject@VCDXGISwapChainDWMLegacy@@@ATL@@@ATL@@SAJPEAXAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":42560,"/size":208,"/vaddr":6442493504,"@id":"?RemoveOutput@CDXGIAdapter@@QEAAXPEAVCDXGIOutput@@@Z"}
-{"/rva":132240,"/size":0,"/vaddr":6442583184,"@id":"?Unmap@CSourceBitsDIBSection@@UEAAXXZ"}
-{"/rva":703848,"/size":0,"/vaddr":6443154792,"@id":"EventCreateSwapChain"}
-{"/procedure_size":33,"/rva":131588,"/size":33,"/vaddr":6442582532,"@id":"WindowClass::~WindowClass"}
-{"/rva":645400,"/size":0,"/vaddr":6443096344,"@id":"__imp_CloseHandle"}
-{"/rva":880696,"/size":0,"/vaddr":6443331640,"@id":"__imp_CoTaskMemFree"}
-{"/rva":646400,"/size":0,"/vaddr":6443097344,"@id":"__imp_GetSidSubAuthority"}
-{"/procedure_size":40,"/rva":345779,"/size":40,"/vaddr":6442796723,"@id":"`CDXGIOutput::GetDisplaySurfaceDataForDIB'::`1'::catch$8"}
-{"/procedure_size":12,"/rva":367726,"/size":12,"/vaddr":6442818670,"@id":"`CLazyModule::DCompositionInfo::SetSwapChain'::`1'::dtor$2"}
-{"/procedure_size":16,"/rva":198336,"/size":16,"/vaddr":6442649280,"@id":"`dynamic atexit destructor for 'g_Telemetry''"}
-{"/procedure_size":32,"/rva":190463,"/size":32,"/vaddr":6442641407,"@id":"`std::_Tree_alloc<0,std::_Tree_base_types<std::pair<_LUID const ,int>,std::allocator<std::pair<_LUID const ,int> > > >::_Buyheadnode'::`1'::catch$0"}
-{"/rva":844544,"/size":0,"/vaddr":6443295488,"@id":"g_wil_details_internalGetFeatureVariant"}
-{"/rva":645288,"/size":0,"/vaddr":6443096232,"@id":"api-ms-win-core-errorhandling-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":172048,"/size":340,"/vaddr":6442622992,"@id":"??$QueryDirectXDatabaseTyped@W4GENERAL_DRIVER_PREFERENCE@@$0?IAAAAAAA@@@YAJPEAVSdbHelper@@W4DX_DATABASE_QUERY_TYPE@@PEBGP6AXJPEBD3H@Z_N55AEAW4GENERAL_DRIVER_PREFERENCE@@@Z"}
+{"/rva":17536,"/size":0,"/vaddr":6442468480,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAHAAAO@@@V?$Valid@$0IIHKAAAB@@@VNoOp@@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@@@VDXGIContractHrBase@@@@QEAAJXZ"}
+{"/rva":667392,"/size":0,"/vaddr":6443118336,"@id":"??_C@_0BD@LIAIMLDI@D3DKMTCloseAdapter@"}
+{"/rva":673696,"/size":0,"/vaddr":6443124640,"@id":"??_C@_0N@IFLPBIOP@message?5size@"}
+{"/rva":151664,"/size":0,"/vaddr":6442602608,"@id":"?CreateInstance@?$CComCreator@V?$CComCachedTearOffObject@VCDXGISwapChainDWMLegacy@@@ATL@@@ATL@@SAJPEAXAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":42592,"/size":208,"/vaddr":6442493536,"@id":"?RemoveOutput@CDXGIAdapter@@QEAAXPEAVCDXGIOutput@@@Z"}
+{"/rva":132272,"/size":0,"/vaddr":6442583216,"@id":"?Unmap@CSourceBitsDIBSection@@UEAAXXZ"}
+{"/rva":720952,"/size":0,"/vaddr":6443171896,"@id":"EventCreateSwapChain"}
+{"/procedure_size":33,"/rva":131620,"/size":33,"/vaddr":6442582564,"@id":"WindowClass::~WindowClass"}
+{"/rva":658200,"/size":0,"/vaddr":6443109144,"@id":"__imp_CloseHandle"}
+{"/rva":892984,"/size":0,"/vaddr":6443343928,"@id":"__imp_CoTaskMemFree"}
+{"/rva":659264,"/size":0,"/vaddr":6443110208,"@id":"__imp_GetSidSubAuthority"}
+{"/procedure_size":40,"/rva":353123,"/size":40,"/vaddr":6442804067,"@id":"`CDXGIOutput::GetDisplaySurfaceDataForDIB'::`1'::catch$8"}
+{"/procedure_size":12,"/rva":375070,"/size":12,"/vaddr":6442826014,"@id":"`CLazyModule::DCompositionInfo::SetSwapChain'::`1'::dtor$2"}
+{"/procedure_size":16,"/rva":205600,"/size":16,"/vaddr":6442656544,"@id":"`dynamic atexit destructor for 'g_Telemetry''"}
+{"/procedure_size":32,"/rva":197727,"/size":32,"/vaddr":6442648671,"@id":"`std::_Tree_alloc<0,std::_Tree_base_types<std::pair<_LUID const ,int>,std::allocator<std::pair<_LUID const ,int> > > >::_Buyheadnode'::`1'::catch$0"}
+{"/rva":856952,"/size":0,"/vaddr":6443307896,"@id":"g_wil_details_internalGetFeatureVariant"}
+{"/rva":658088,"/size":0,"/vaddr":6443109032,"@id":"api-ms-win-core-errorhandling-l1-1-0_NULL_THUNK_DATA"}

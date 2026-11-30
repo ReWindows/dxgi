@@ -1,19 +1,19 @@
-{"/rva":132240,"/size":0,"/vaddr":6442583184,"@id":"??1?$CUseCountedObjectRootEx@UILockOwner@@@@QEAA@XZ"}
-{"/rva":705576,"/size":0,"/vaddr":6443156520,"@id":"??_C@_0BE@NGOIOOF@LazyAttachToMonitor@"}
-{"/rva":710856,"/size":0,"/vaddr":6443161800,"@id":"??_C@_0BO@IMKBDLAF@D3DKMTSetDodIndirectSwapchain@"}
-{"/rva":660880,"/size":0,"/vaddr":6443111824,"@id":"??_C@_0N@KIIEAAIO@network?5down@"}
-{"/rva":484768,"/size":64,"/vaddr":6442935712,"@id":"??_G?$CUseCountedObject@VCD3D12Resource@@@@UEAAPEAXI@Z"}
-{"/rva":175152,"/size":0,"/vaddr":6442626096,"@id":"?AddRef@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WBA@EAAKXZ"}
-{"/rva":486068,"/size":412,"/vaddr":6442937012,"@id":"?CloseAndSubmitCommandList@CD3D12Device@@AEAAXIW4QueueType@1@@Z"}
-{"/rva":292520,"/size":156,"/vaddr":6442743464,"@id":"?ConvertNTStatusToHResult@CDXGIOutputDuplication@@AEAAJJ@Z"}
-{"/rva":128608,"/size":144,"/vaddr":6442579552,"@id":"?GetParent@CDXGIBaseAdapter@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":177744,"/size":16,"/vaddr":6442628688,"@id":"?Release@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WGI@EAAKXZ"}
-{"/rva":510652,"/size":36,"/vaddr":6442961596,"@id":"?__private_ReportVariantDisabled@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_2DListQueries@@@details@wil@@QEAA_NW4Variant_DXGI_2DListQueries@@W4VariantReportingKind@3@@Z"}
-{"/rva":533604,"/size":216,"/vaddr":6442984548,"@id":"AslGuidToString"}
-{"/procedure_size":184,"/rva":121856,"/size":184,"/vaddr":6442572800,"@id":"CDXGIAdapter::GetDesc1"}
-{"/procedure_size":98,"/rva":39608,"/size":98,"/vaddr":6442490552,"@id":"CDXGITelemetryHelper::LogGpuPreferenceInfo"}
-{"/rva":446824,"/size":92,"/vaddr":6442897768,"@id":"McTemplateU0p_EtwEventWriteTransfer"}
-{"/rva":646752,"/size":0,"/vaddr":6443097696,"@id":"__imp_??1exception@@UEAA@XZ"}
-{"/procedure_size":93,"/rva":292323,"/size":93,"/vaddr":6442743267,"@id":"`CDXGIOutputDuplication::AcquireNextFrame'::`1'::catch$24"}
-{"/procedure_size":44,"/rva":197843,"/size":44,"/vaddr":6442648787,"@id":"``eh vector destructor iterator''::`1'::fin$0"}
-{"/procedure_size":115,"/rva":320312,"/size":115,"/vaddr":6442771256,"@id":"std::_Remove_if<CDXGIEnumeratedMode *,<lambda_bec204ad8990658612c367a265bb9869> >"}
+{"/rva":132272,"/size":0,"/vaddr":6442583216,"@id":"??1?$CUseCountedObjectRootEx@UILockOwner@@@@QEAA@XZ"}
+{"/rva":722680,"/size":0,"/vaddr":6443173624,"@id":"??_C@_0BE@NGOIOOF@LazyAttachToMonitor@"}
+{"/rva":727960,"/size":0,"/vaddr":6443178904,"@id":"??_C@_0BO@IMKBDLAF@D3DKMTSetDodIndirectSwapchain@"}
+{"/rva":673712,"/size":0,"/vaddr":6443124656,"@id":"??_C@_0N@KIIEAAIO@network?5down@"}
+{"/rva":492112,"/size":64,"/vaddr":6442943056,"@id":"??_G?$CUseCountedObject@VCD3D12Resource@@@@UEAAPEAXI@Z"}
+{"/rva":182416,"/size":0,"/vaddr":6442633360,"@id":"?AddRef@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WBA@EAAKXZ"}
+{"/rva":493412,"/size":412,"/vaddr":6442944356,"@id":"?CloseAndSubmitCommandList@CD3D12Device@@AEAAXIW4QueueType@1@@Z"}
+{"/rva":299864,"/size":156,"/vaddr":6442750808,"@id":"?ConvertNTStatusToHResult@CDXGIOutputDuplication@@AEAAJJ@Z"}
+{"/rva":128640,"/size":144,"/vaddr":6442579584,"@id":"?GetParent@CDXGIBaseAdapter@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":185008,"/size":16,"/vaddr":6442635952,"@id":"?Release@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WGI@EAAKXZ"}
+{"/rva":517996,"/size":36,"/vaddr":6442968940,"@id":"?__private_ReportVariantDisabled@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_2DListQueries@@@details@wil@@QEAA_NW4Variant_DXGI_2DListQueries@@W4VariantReportingKind@3@@Z"}
+{"/rva":541012,"/size":216,"/vaddr":6442991956,"@id":"AslGuidToString"}
+{"/procedure_size":184,"/rva":121888,"/size":184,"/vaddr":6442572832,"@id":"CDXGIAdapter::GetDesc1"}
+{"/procedure_size":98,"/rva":39640,"/size":98,"/vaddr":6442490584,"@id":"CDXGITelemetryHelper::LogGpuPreferenceInfo"}
+{"/rva":454168,"/size":92,"/vaddr":6442905112,"@id":"McTemplateU0p_EtwEventWriteTransfer"}
+{"/rva":659592,"/size":0,"/vaddr":6443110536,"@id":"__imp_??1exception@@UEAA@XZ"}
+{"/procedure_size":93,"/rva":299667,"/size":93,"/vaddr":6442750611,"@id":"`CDXGIOutputDuplication::AcquireNextFrame'::`1'::catch$24"}
+{"/procedure_size":44,"/rva":205107,"/size":44,"/vaddr":6442656051,"@id":"``eh vector destructor iterator''::`1'::fin$0"}
+{"/procedure_size":115,"/rva":327656,"/size":115,"/vaddr":6442778600,"@id":"std::_Remove_if<CDXGIEnumeratedMode *,<lambda_bec204ad8990658612c367a265bb9869> >"}

@@ -16,3 +16,4 @@
 {"@id":"SdbGetTagFromTagID","symbol_ids":["SdbGetTagFromTagID"]}
 {"@id":"`<lambda_d254e9632de685c8c421165889285038>::operator()'::`1'::dtor$2","symbol_ids":["`<lambda_d254e9632de685c8c421165889285038>::operator()'::`1'::dtor$2"]}
 {"@id":"`TComObject<CD3D12Device>::CreateInstance'::`1'::dtor$2","symbol_ids":["`TComObject<CD3D12Device>::CreateInstance'::`1'::dtor$2"]}
+{"@id":"wil_details_FeatureStateCache_TryEnableDeviceUsageFastPath","symbol_ids":["wil_details_FeatureStateCache_TryEnableDeviceUsageFastPath"]}

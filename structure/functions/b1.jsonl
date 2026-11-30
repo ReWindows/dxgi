@@ -5,6 +5,7 @@
 {"@id":"?HasTransparency@@YA_NW4DXGI_ALPHA_MODE@@@Z","symbol_ids":["?HasTransparency@@YA_NW4DXGI_ALPHA_MODE@@@Z"]}
 {"@id":"?_Reserve@?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@IEAAX_K@Z","symbol_ids":["?_Reserve@?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@IEAAX_K@Z"]}
 {"@id":"AslDoesDirectoryExistNtPath","symbol_ids":["AslDoesDirectoryExistNtPath"]}
+{"@id":"AslFree","symbol_ids":["AslFree"]}
 {"@id":"AslStringPatternMatchW","symbol_ids":["AslStringPatternMatchW"]}
 {"@id":"AslpFileGetImageNtHeader$filt$0","symbol_ids":["AslpFileGetImageNtHeader$filt$0"]}
 {"@id":"SdbFindNextStringIndexedTag","symbol_ids":["SdbFindNextStringIndexedTag"]}
