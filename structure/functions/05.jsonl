@@ -6,7 +6,3 @@
 {"@id":"?_Insert_n@?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@IEAA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@USAdapterDesc@@@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@USAdapterDesc@@@std@@@std@@@2@_KAEBUSAdapterDesc@@@Z","symbol_ids":["?_Insert_n@?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@IEAA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@USAdapterDesc@@@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@USAdapterDesc@@@std@@@std@@@2@_KAEBUSAdapterDesc@@@Z"]}
 {"@id":"?make@float16@@SA?AV1@PEBM@Z","symbol_ids":["?make@float16@@SA?AV1@PEBM@Z"]}
 {"@id":"DllMain","symbol_ids":["DllMain"]}
-{"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIAdapter3>::SetPrivateDataHelper'::`1'::dtor$7","symbol_ids":["`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIAdapter3>::SetPrivateDataHelper'::`1'::dtor$7"]}
-{"@id":"`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::catch$1","symbol_ids":["`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::catch$1"]}
-{"@id":"`CDestructionNotifier::~CDestructionNotifier'::`1'::dtor$1","symbol_ids":["`CDestructionNotifier::~CDestructionNotifier'::`1'::dtor$1"]}
-{"@id":"`std::_Uninit_move<CDXGIEnumeratedMode * __ptr64,CDXGIEnumeratedMode * __ptr64,std::allocator<CDXGIEnumeratedMode>,CDXGIEnumeratedMode>'::`1'::catch$0","symbol_ids":["`std::_Uninit_move<CDXGIEnumeratedMode * __ptr64,CDXGIEnumeratedMode * __ptr64,std::allocator<CDXGIEnumeratedMode>,CDXGIEnumeratedMode>'::`1'::catch$0"]}

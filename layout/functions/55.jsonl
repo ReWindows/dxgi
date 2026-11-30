@@ -1,3 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":232992,"/size":244,"@id":"??$WritePixel@$0FJ@@@YAXPEAEPEBM@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":360944,"/size":232,"@id":"??0CDXGIIndirectSwapChain@@QEAA@AEBUTConstructorArgs@0@PEAUILockOwner@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":105056,"/size":82,"@id":"?UpgradeBufferCount@@YAIW4DXGI_SWAP_EFFECT@@0AEBUDXGI_SWAP_CHAIN_DESC_INTERNAL@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":248944,"/size":232,"@id":"??$WritePixel@$0FJ@@@YAXPEAEPEBM@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":102716,"/size":168,"@id":"??0?$CFinalConstructHybridInfo@UCDXGISwapChainWrapper@@@@QEAA@PEAUCDXGISwapChainWrapper@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":375152,"/size":284,"@id":"??0CDXGIIndirectSwapChain@@QEAA@AEBUTConstructorArgs@0@PEAUILockOwner@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":93860,"/size":84,"@id":"?UpgradeBufferCount@@YAIW4DXGI_SWAP_EFFECT@@0AEBUDXGI_SWAP_CHAIN_DESC_INTERNAL@@@Z"}

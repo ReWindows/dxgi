@@ -1,4 +1,3 @@
 {"@id":"?ConvertD3D11Usage@CD3DX11ON12_HEAP_PROPERTIES_FROM11@@SA?AUCD3DX12_HEAP_PROPERTIES@@W4D3D11_USAGE@@I@Z","symbol_ids":["?ConvertD3D11Usage@CD3DX11ON12_HEAP_PROPERTIES_FROM11@@SA?AUCD3DX12_HEAP_PROPERTIES@@W4D3D11_USAGE@@I@Z"]}
 {"@id":"?OnPrintScreen@CDXGIFactory@@QEAAH_KPEAUHWND__@@@Z","symbol_ids":["?OnPrintScreen@CDXGIFactory@@QEAAH_KPEAUHWND__@@@Z"]}
 {"@id":"Template_pqqqq","symbol_ids":["Template_pqqqq"]}
-{"@id":"`CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList>::EnsureCommandList'::`1'::dtor$0","symbol_ids":["`CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList>::EnsureCommandList'::`1'::dtor$0"]}

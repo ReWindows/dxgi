@@ -1,5 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":26488,"/size":152,"@id":"??$IsCaptureEnabled@$$A6AJAEBU_GUID@@PEAPEAX@Z@DXCapture@@YAP6AJAEBU_GUID@@PEAPEAX@ZP6AJ01@ZPEBD3@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":114168,"/size":187,"@id":"??0CDDI_PRIMARY_DESC@@QEAA@IAEBUDXGI_MODE_DESC1@@W4DXGI_MODE_ROTATION@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":242144,"/size":104,"@id":"??1CETWEvent_IDXGIOutput_FindClosestMatchingMode@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":109808,"/size":762,"@id":"?CreateFullscreenObjects@CDXGISwapChain@@IEAAXPEAVCDXGIOutput@@PEBUCDXGIEnumeratedMode@@IIPEBI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":202176,"/size":24,"@id":"?UCEstablishCyclicReferences@CDXGIIndirectSwapChain@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24508,"/size":144,"@id":"??$IsCaptureEnabled@$$A6AJAEBU_GUID@@PEAPEAX@Z@DXCapture@@YAP6AJAEBU_GUID@@PEAPEAX@ZP6AJ01@ZPEBD3@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":110992,"/size":188,"@id":"??0CDDI_PRIMARY_DESC@@QEAA@IAEBUDXGI_MODE_DESC1@@W4DXGI_MODE_ROTATION@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":257872,"/size":96,"@id":"??1CETWEvent_IDXGIOutput_FindClosestMatchingMode@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":110492,"/size":48,"@id":"??4?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAHAAFH@@@V?$Valid@$0IAAHAAAO@@@V?$Valid@$0IIHKAAAB@@@V?$Valid@$0IIHKAAAF@@@V?$Valid@$0IIHGABHM@@@V?$Valid@$0IIHLAAAC@@@V?$Valid@$0IIHKAACC@@@V?$Valid@$0IIHGAIGK@@@V?$Valid@$0IIHGAIHK@@@V?$Valid@$0IIHKAACF@@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@@@VDXGIContractHrBase@@@@QEAA?AV0@J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":106468,"/size":756,"@id":"?CreateFullscreenObjects@CDXGISwapChain@@IEAAXPEAVCDXGIOutput@@PEBUCDXGIEnumeratedMode@@IIPEBI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":217344,"/size":20,"@id":"?UCEstablishCyclicReferences@CDXGIIndirectSwapChain@@UEAAXXZ"}

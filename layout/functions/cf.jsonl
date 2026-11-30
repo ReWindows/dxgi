@@ -1,6 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":265056,"/size":314,"@id":"?GetOwnerDevice@CDXGIOutput@@AEAAJPEAPEAUIDXGIDeviceInternal3@@PEAPEAUILockOwner@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":133776,"/size":16,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChain@@@@WKA@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":135480,"/size":12,"@id":"`CDXGIIUnknownNotifier<CDXGISwapChain,CDXGIFactory>::New'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":266032,"/size":37,"@id":"`CDXGIOutput::ModifyGammaControl'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":322772,"/size":37,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGIIndirectSwapChain>::SetPrivateDataHelper'::`1'::catch$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":287055,"/size":12,"@id":"`std::_Unguarded_partition<SAdapterDesc * __ptr64>'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":280792,"/size":328,"@id":"?GetOwnerDevice@CDXGIOutput@@AEAAJPEAPEAUIDXGIDeviceInternal3@@PEAPEAUILockOwner@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127904,"/size":16,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChain@@@@WKA@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":93372,"/size":60,"@id":"?Release@CrossAdapterFence@CDXGISwapChain@@QEAAXXZ"}

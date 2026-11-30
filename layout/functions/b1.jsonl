@@ -1,10 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":274412,"/size":40,"@id":"??0bad_alloc@std@@QEAA@AEBV01@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":202996,"/size":64,"@id":"??0bad_alloc@std@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":203060,"/size":12,"@id":"??1?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":209888,"/size":80,"@id":"?GetFrameMoveRects@CDXGIOutputDuplication@@UEAAJIPEAUDXGI_OUTDUPL_MOVE_RECT@@PEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":116292,"/size":28,"@id":"?HasTransparency@@YA_NW4DXGI_ALPHA_MODE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":57332,"/size":127,"@id":"?_Reserve@?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@IEAAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":293847,"/size":54,"@id":"`CDXGIFactory::ApplicationPresentationMode'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":138497,"/size":12,"@id":"`CDXGIFactory::CreateSwapChainValidate'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":137116,"/size":12,"@id":"`CDXGIOutput::TakeOwnershipImpl'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":134834,"/size":19,"@id":"`CLazyModule::CLazyModule'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":290184,"/size":36,"@id":"??0bad_alloc@std@@QEAA@AEBV01@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":218688,"/size":60,"@id":"??0bad_alloc@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":218748,"/size":8,"@id":"??1?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":225872,"/size":64,"@id":"?GetFrameMoveRects@CDXGIOutputDuplication@@UEAAJIPEAUDXGI_OUTDUPL_MOVE_RECT@@PEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":112488,"/size":20,"@id":"?HasTransparency@@YA_NW4DXGI_ALPHA_MODE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127952,"/size":16,"@id":"?Release@?$CComObject@VCDXGIAdapter@@@ATL@@WEII@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52868,"/size":180,"@id":"?_Reserve@?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@IEAAX_K@Z"}

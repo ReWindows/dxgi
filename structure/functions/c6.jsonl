@@ -4,8 +4,3 @@
 {"@id":"?Release@?$CMTUseCountedObject@VCDXGISwapChain@@@@WJA@EAAKXZ","symbol_ids":["?Release@?$CMTUseCountedObject@VCDXGISwapChain@@@@WJA@EAAKXZ"]}
 {"@id":"?what@exception@@UEBAPEBDXZ","symbol_ids":["?what@exception@@UEBAPEBDXZ"]}
 {"@id":"__imp_load_CloseClipboard","symbol_ids":["__imp_load_CloseClipboard"]}
-{"@id":"`CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList>::CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList>'::`1'::dtor$2","symbol_ids":["`CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList>::CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList>'::`1'::dtor$2"]}
-{"@id":"`CDXGISwapChain::CreateHybridFSSurfaces'::`1'::dtor$2","symbol_ids":["`CDXGISwapChain::CreateHybridFSSurfaces'::`1'::dtor$2"]}
-{"@id":"`CDXGISwapChain::GetContainingOutputImpl'::`1'::dtor$0","symbol_ids":["`CDXGISwapChain::GetContainingOutputImpl'::`1'::dtor$0"]}
-{"@id":"`CMTUseCountedObject<CDXGISwapChain>::CMTUseCountedObject<CDXGISwapChain>'::`1'::dtor$0","symbol_ids":["`CMTUseCountedObject<CDXGISwapChain>::CMTUseCountedObject<CDXGISwapChain>'::`1'::dtor$0"]}
-{"@id":"`CreateDXGIFactoryActualImpl2'::`1'::dtor$0","symbol_ids":["`CreateDXGIFactoryActualImpl2'::`1'::dtor$0"]}

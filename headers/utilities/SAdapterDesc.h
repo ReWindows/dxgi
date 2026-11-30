@@ -7,9 +7,6 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?Class@SAdapterDesc@@QEBA?AW4ADAPTER_CLASS@@XZ
     int Class() const;
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?FillInDesc@SAdapterDesc@@QEAAXAEBU_DISPLAYCONFIG_GET_DISPLAY_INFO@@AEBU_D3DKMT_ADAPTERINFO@@P6AJPEBU_D3DKMT_QUERYADAPTERINFO@@@Z@Z
-    void FillInDesc(_DISPLAYCONFIG_GET_DISPLAY_INFO const &, _D3DKMT_ADAPTERINFO const &, long ( *)(_D3DKMT_QUERYADAPTERINFO const *));
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsSoftware@SAdapterDesc@@QEBA_NXZ
     bool IsSoftware() const;
@@ -25,4 +22,8 @@ public:
     // Category: Dtor | Source: PDB Internal
     // Symbol: ??1SAdapterDesc@@QEAA@XZ
     ~SAdapterDesc();
+private:
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?FillInDesc@SAdapterDesc@@AEAAXAEBU_DISPLAYCONFIG_GET_DISPLAY_INFO@@AEBU_D3DKMT_ADAPTERINFO@@P6AJPEBU_D3DKMT_QUERYADAPTERINFO@@@Z@Z
+    void FillInDesc(_DISPLAYCONFIG_GET_DISPLAY_INFO const &, _D3DKMT_ADAPTERINFO const &, long ( *)(_D3DKMT_QUERYADAPTERINFO const *));
 };

@@ -1,5 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":252280,"/size":196,"@id":"?CreateInstance@?$CComObject@VCDXGIOutputDuplication@@@ATL@@SAJPEAPEAV12@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":133504,"/size":16,"@id":"?QueryInterface@?$CComObject@VCDXGIFactory@@@ATL@@WKI@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":61736,"/size":32,"@id":"?SwapEffectFlip@@YA_NW4DXGI_SWAP_EFFECT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":107344,"/size":16,"@id":"?_GetEntries@?$CDXGIResourceImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput5@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":125328,"/size":96,"@id":"IsDwmpDxgiIsThreadDesktopCompositedPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":219788,"/size":24,"@id":"??1?$unique_ptr@UIDXGIFenceInternal@@U?$unique_usecntptr_deleter@UIDXGIFenceInternal@@@@@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":267756,"/size":236,"@id":"?CreateInstance@?$CComObject@VCDXGIOutputDuplication@@@ATL@@SAJPEAPEAV12@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":382180,"/size":228,"@id":"?LogCreateSwapChainForCoreWindowEvent@CDXGITelemetryHelper@@QEAAXPEAVCDXGIAdapter@@PEAUIUnknown@@PEBUDXGI_SWAP_CHAIN_DESC1@@PEAPEAUIDXGISwapChain1@@J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127616,"/size":16,"@id":"?QueryInterface@?$CComObject@VCDXGIFactory@@@ATL@@WKI@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":93944,"/size":24,"@id":"?SwapEffectFlip@@YA_NW4DXGI_SWAP_EFFECT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8096,"/size":108,"@id":"?find@?$_Tree@V?$_Tmap_traits@U_LUID@@_NU?$less@U_LUID@@@std@@V?$allocator@U?$pair@$$CBU_LUID@@_N@std@@@3@$0A@@std@@@std@@QEAA?AV?$_Tree_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBU_LUID@@_N@std@@@std@@@std@@@2@AEBU_LUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":120516,"/size":78,"@id":"IsDwmpDxgiIsThreadDesktopCompositedPresent"}

@@ -1,11 +1,8 @@
 {"@id":"?CloserDMF@?$CCloserDMF@$00@@UEBA_NAEBVCDXGIModeDesc@@0@Z","symbol_ids":["?CloserDMF@?$CCloserDMF@$00@@UEBA_NAEBVCDXGIModeDesc@@0@Z"]}
 {"@id":"?GetCaps@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAA?AUDXGI_INTERNAL_DEVICE_CAPS@@XZ","symbol_ids":["?GetCaps@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAA?AUDXGI_INTERNAL_DEVICE_CAPS@@XZ"]}
 {"@id":"?GetCurrentCommandQueue@CDXGISwapChain@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?GetCurrentCommandQueue@CDXGISwapChain@@UEAAJAEBU_GUID@@PEAPEAX@Z"]}
+{"@id":"?GetHMonitor@CDXGIHMDEmulatedOutput@@UEAAPEAUHMONITOR__@@XZ","symbol_ids":["?GetHMonitor@CDXGIHMDEmulatedOutput@@UEAAPEAUHMONITOR__@@XZ"]}
 {"@id":"?IsModernApp@@YAHXZ","symbol_ids":["?IsModernApp@@YAHXZ"]}
 {"@id":"?ShouldTerminateOnIndirectStall@CDXGISwapChain@@AEAA_NXZ","symbol_ids":["?ShouldTerminateOnIndirectStall@CDXGISwapChain@@AEAA_NXZ"]}
-{"@id":"?push_back@?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@QEAAXAEBUSOutputDesc@@@Z","symbol_ids":["?push_back@?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@QEAAXAEBUSOutputDesc@@@Z","std::vector<SOutputDesc,std::allocator<SOutputDesc> >::push_back"]}
+{"@id":"?push_back@?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@QEAAXAEBUSOutputDesc@@@Z","symbol_ids":["?push_back@?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@QEAAXAEBUSOutputDesc@@@Z"]}
 {"@id":"__imp_load_SubtractRect","symbol_ids":["__imp_load_SubtractRect"]}
-{"@id":"`ATL::CComObject<CDXGIOutputDuplication>::CreateInstance'::`1'::dtor$0","symbol_ids":["`ATL::CComObject<CDXGIOutputDuplication>::CreateInstance'::`1'::dtor$0"]}
-{"@id":"`CDXGIBaseAdapter::GetUMDDeviceSize'::`1'::catch$1","symbol_ids":["`CDXGIBaseAdapter::GetUMDDeviceSize'::`1'::catch$1"]}
-{"@id":"`CDXGISwapChain::IsIndirectUsingPrimaries'::`1'::dtor$0","symbol_ids":["`CDXGISwapChain::IsIndirectUsingPrimaries'::`1'::dtor$0"]}
-{"@id":"`CDriverBlockList::IsAdapterBlocked'::`1'::dtor$1","symbol_ids":["`CDriverBlockList::IsAdapterBlocked'::`1'::dtor$1"]}

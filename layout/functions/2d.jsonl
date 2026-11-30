@@ -1,6 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":95208,"/size":64,"@id":"?DestroyPrimarySurface@CDXGISwapChain@@IEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":365108,"/size":308,"@id":"?InitThunks@CDXGIIndirectSwapChain@@AEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":101272,"/size":172,"@id":"?_Reserve@?$vector@U_D3DKMT_ADAPTERINFO@@V?$allocator@U_D3DKMT_ADAPTERINFO@@@std@@@std@@IEAAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":218865,"/size":16,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIOutput5>::SetPrivateDataHelper'::`1'::dtor$7"}
-{"/cfg_edges":[],"/instructions":[],"/rva":260817,"/size":40,"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":322721,"/size":12,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGIIndirectSwapChain>::SetPrivateDataHelper'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":82924,"/size":56,"@id":"?DestroyPrimarySurface@CDXGISwapChain@@IEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":379288,"/size":304,"@id":"?InitThunks@CDXGIIndirectSwapChain@@AEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":99276,"/size":184,"@id":"?_Reserve@?$vector@U_D3DKMT_ADAPTERINFO@@V?$allocator@U_D3DKMT_ADAPTERINFO@@@std@@@std@@IEAAX_K@Z"}

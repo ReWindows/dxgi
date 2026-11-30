@@ -4,7 +4,3 @@
 {"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChain@@@@WHI@EAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChain@@@@WHI@EAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChain@@@@WJI@EAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChain@@@@WJI@EAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?StringCbPrintfA@@YAJPEAD_KPEBDZZ","symbol_ids":["?StringCbPrintfA@@YAJPEAD_KPEBDZZ","?StringCchPrintfA@@YAJPEAD_KPEBDZZ"]}
-{"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIAdapter3>::SetPrivateDataHelper'::`1'::dtor$6","symbol_ids":["`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIAdapter3>::SetPrivateDataHelper'::`1'::dtor$6"]}
-{"@id":"`CDXGIOutput::CheckOverlaySupport'::`1'::dtor$2","symbol_ids":["`CDXGIOutput::CheckOverlaySupport'::`1'::dtor$2"]}
-{"@id":"`CompatString'::`1'::dtor$0","symbol_ids":["`CompatString'::`1'::dtor$0"]}
-{"@id":"`std::vector<CDestructionNotifier::CallbackRecord,std::allocator<CDestructionNotifier::CallbackRecord> >::_Reallocate'::`1'::catch$0","symbol_ids":["`std::vector<CDestructionNotifier::CallbackRecord,std::allocator<CDestructionNotifier::CallbackRecord> >::_Reallocate'::`1'::catch$0"]}

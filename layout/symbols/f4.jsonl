@@ -1,12 +1,10 @@
-{"/rva":406440,"/size":0,"/vaddr":6442857384,"@id":"??_C@_0BP@IBBILBEC@D3DKMTOpenResourceFromNtHandle?$AA@"}
-{"/rva":404352,"/size":0,"/vaddr":6442855296,"@id":"??_C@_0CB@GKCGDMFP@D3DKMTWaitForVerticalBlankEvent2@"}
-{"/rva":512320,"/size":0,"/vaddr":6442963264,"@id":"??_R0?AVout_of_range@std@@@8"}
-{"/rva":325048,"/size":0,"/vaddr":6442775992,"@id":"?_Reallocate@?$vector@PEAVCDXGIFactory@@V?$allocator@PEAVCDXGIFactory@@@std@@@std@@IEAAX_K@Z"}
-{"/rva":413344,"/size":0,"/vaddr":6442864288,"@id":"WNF_DX_STEREO_CONFIG"}
-{"/rva":495808,"/size":0,"/vaddr":6442946752,"@id":"_TI3?AVlength_error@std@@"}
-{"/rva":128720,"/size":32,"/vaddr":6442579664,"@id":"__imp_load_TranslateMessage"}
-{"/rva":398920,"/size":0,"/vaddr":6442849864,"@id":"__imp_malloc"}
-{"/rva":440180,"/size":0,"/vaddr":6442891124,"@id":"__real@437f0000"}
-{"/rva":127504,"/size":128,"/vaddr":6442578448,"@id":"__tailMerge_ext_ms_win_rtcore_gdi_devcaps_l1_1_0_dll"}
-{"/procedure_size":32,"/rva":264778,"/size":32,"/vaddr":6442715722,"@id":"`CDXGIOutput::GetModeList'::`1'::catch$0"}
-{"/procedure_size":23,"/rva":135098,"/size":23,"/vaddr":6442586042,"@id":"`std::vector<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<SGuid const ,CPrivateData> > > >,std::_Wrap_alloc<std::allocator<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<SGuid const ,CPrivateData> > > > > > >::_Insert_n'::`1'::catch$1"}
+{"/rva":422272,"/size":0,"/vaddr":6442873216,"@id":"??_C@_0BP@IBBILBEC@D3DKMTOpenResourceFromNtHandle?$AA@"}
+{"/rva":424416,"/size":0,"/vaddr":6442875360,"@id":"??_C@_0CB@GKCGDMFP@D3DKMTWaitForVerticalBlankEvent2@"}
+{"/rva":532816,"/size":0,"/vaddr":6442983760,"@id":"??_R0?AVout_of_range@std@@@8"}
+{"/rva":297028,"/size":0,"/vaddr":6442747972,"@id":"?_Reallocate@?$vector@PEAVCDXGIFactory@@V?$allocator@PEAVCDXGIFactory@@@std@@@std@@IEAAX_K@Z"}
+{"/rva":430568,"/size":0,"/vaddr":6442881512,"@id":"WNF_DX_STEREO_CONFIG"}
+{"/rva":517704,"/size":0,"/vaddr":6442968648,"@id":"_TI3?AVlength_error@std@@"}
+{"/rva":122909,"/size":12,"/vaddr":6442573853,"@id":"__imp_load_TranslateMessage"}
+{"/rva":415760,"/size":0,"/vaddr":6442866704,"@id":"__imp_malloc"}
+{"/rva":459696,"/size":0,"/vaddr":6442910640,"@id":"__real@437f0000"}
+{"/rva":122015,"/size":0,"/vaddr":6442572959,"@id":"__tailMerge_ext_ms_win_rtcore_gdi_devcaps_l1_1_0_dll"}

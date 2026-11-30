@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":291060,"/size":24,"@id":"??1CFinalReleaseSentinel@?$TComObject@V?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":123628,"/size":12,"@id":"??1exception@@UEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":61856,"/size":478,"@id":"?EvalAvailability@StereoModuleData@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":346020,"/size":44,"@id":"?Release@?$CComPtrBase@UIDXGIDeviceInternal3@@@ATL@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":277948,"/size":452,"@id":"?RemoveGlobalDCompositionInfo@CLazyModule@@QEAAXPEAUHWND__@@PEAUIUnknown@@_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":266400,"/size":475,"@id":"?ResolvingNonConvertingCopy@@YAXPEAUIDXGIDeviceInternal3@@PEAUIDXGIResource@@1PEBUSUBRESOURCE_BLT_MAP@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":219040,"/size":144,"@id":"?SetVideoMemoryReservation@CDXGIAdapter@@UEAAJIW4DXGI_MEMORY_SEGMENT_GROUP@@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":354788,"/size":12,"@id":"`CDXGISwapChain::UseCrossAdapterFlip'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":306808,"/size":16,"@id":"??1CFinalReleaseSentinel@?$TComObject@V?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":119030,"/size":6,"@id":"??1exception@@UEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21172,"/size":492,"@id":"?EvalAvailability@StereoModuleData@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":233952,"/size":32,"@id":"?QueryInterface@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":361072,"/size":40,"@id":"?Release@?$CComPtrBase@UIDXGIDeviceInternal3@@@ATL@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":293716,"/size":464,"@id":"?RemoveGlobalDCompositionInfo@CLazyModule@@QEAAXPEAUHWND__@@PEAUIUnknown@@_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":282216,"/size":488,"@id":"?ResolvingNonConvertingCopy@@YAXPEAUIDXGIDeviceInternal3@@PEAUIDXGIResource@@1PEBUSUBRESOURCE_BLT_MAP@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":235040,"/size":136,"@id":"?SetVideoMemoryReservation@CDXGIAdapter@@UEAAJIW4DXGI_MEMORY_SEGMENT_GROUP@@_K@Z"}

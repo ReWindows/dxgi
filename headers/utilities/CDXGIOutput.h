@@ -1,12 +1,18 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 61 member(s).
+// Reconstructed from dxgi.dll by Windissect. 72 member(s).
 class CDXGIOutput {
 public:
+    // Category: Ctor | Source: PDB Internal
+    // Symbol: ??0CDXGIOutput@@QEAA@XZ
+    CDXGIOutput();
     // Category: Method | Source: PDB Internal
     // Symbol: ?CheckExclusiveOwnership@CDXGIOutput@@QEAAJXZ
     long CheckExclusiveOwnership();
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?CheckHardwareCompositionSupport@CDXGIOutput@@UEAAJPEAI@Z
+    virtual long CheckHardwareCompositionSupport(unsigned int *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?CheckOverlayColorSpaceSupport@CDXGIOutput@@UEAAJW4DXGI_FORMAT@@W4DXGI_COLOR_SPACE_TYPE@@PEAUIUnknown@@PEAI@Z
     virtual long CheckOverlayColorSpaceSupport(int, int, IUnknown *, unsigned int *);
@@ -20,11 +26,17 @@ public:
     // Symbol: ?DestroyAllDuplicateOutputKernelContexts@CDXGIOutput@@QEAAXXZ
     void DestroyAllDuplicateOutputKernelContexts();
     // Category: Method | Source: PDB Internal
+    // Symbol: ?DriverSupportsKernelOverlayCaps@CDXGIOutput@@QEAA_NXZ
+    bool DriverSupportsKernelOverlayCaps();
+    // Category: Method | Source: PDB Internal
     // Symbol: ?DuplicateOutput@CDXGIOutput@@UEAAJPEAUIUnknown@@PEAPEAUIDXGIOutputDuplication@@@Z
     virtual long DuplicateOutput(IUnknown *, IDXGIOutputDuplication * *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?DuplicateOutput1@CDXGIOutput@@UEAAJPEAUIUnknown@@IIPEBW4DXGI_FORMAT@@PEAPEAUIDXGIOutputDuplication@@@Z
     virtual long DuplicateOutput1(IUnknown *, unsigned int, unsigned int, int const *, IDXGIOutputDuplication * *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?DuplicateOutputInternal@CDXGIOutput@@QEAAJPEAUIUnknown@@IIPEBW4DXGI_FORMAT@@_NPEAPEAUIDXGIOutputDuplication@@@Z
+    long DuplicateOutputInternal(IUnknown *, unsigned int, unsigned int, int const *, bool, IDXGIOutputDuplication * *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?FillModeDescFromDesktop@CDXGIOutput@@QEAAXAEAVCDXGIModeDesc@@K@Z
     void FillModeDescFromDesktop(CDXGIModeDesc &, unsigned long);
@@ -37,6 +49,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?FillModeDescFromRemoteDesktop@CDXGIOutput@@QEAAXPEAUDXGI_MODE_DESC1@@PEAW4DXGI_MODE_ROTATION@@@Z
     void FillModeDescFromRemoteDesktop(DXGI_MODE_DESC1*, int *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?FinalRelease@CDXGIOutput@@QEAAXXZ
+    void FinalRelease();
     // Category: Method | Source: PDB Internal
     // Symbol: ?FindClosestMatchingMode@CDXGIOutput@@UEAAJPEBUDXGI_MODE_DESC@@PEAU2@PEAUIUnknown@@@Z
     virtual long FindClosestMatchingMode(DXGI_MODE_DESC const *, DXGI_MODE_DESC *, IUnknown *);
@@ -59,14 +74,17 @@ public:
     // Symbol: ?ForgetThisPrimary@CDXGIOutput@@SAXPEAV1@PEAX@Z
     static void ForgetThisPrimary(CDXGIOutput *, void *);
     // Category: Accessor | Source: PDB Internal
-    // Symbol: ?GetAdapterHandle@CDXGIOutput@@QEAAIXZ
-    unsigned int GetAdapterHandle();
+    // Symbol: ?GetAdapterLuid@CDXGIOutput@@QEAA?AU_LUID@@XZ
+    _LUID GetAdapterLuid();
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?GetDesc@CDXGIOutput@@UEAAJPEAUDXGI_OUTPUT_DWM_DESC@@@Z
+    virtual long GetDesc(DXGI_OUTPUT_DWM_DESC *);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetDesc@CDXGIOutput@@UEAAJPEAUDXGI_OUTPUT_DESC@@@Z
     virtual long GetDesc(DXGI_OUTPUT_DESC *);
     // Category: Accessor | Source: PDB Internal
-    // Symbol: ?GetDesc@CDXGIOutput@@UEAAJPEAUDXGI_OUTPUT_DWM_DESC@@@Z
-    virtual long GetDesc(DXGI_OUTPUT_DWM_DESC *);
+    // Symbol: ?GetDesc1@CDXGIOutput@@UEAAJPEAUDXGI_OUTPUT_DESC1@@@Z
+    virtual long GetDesc1(DXGI_OUTPUT_DESC1*);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetDisplayModeList@CDXGIOutput@@UEAAJW4DXGI_FORMAT@@IPEAIPEAUDXGI_MODE_DESC@@@Z
     virtual long GetDisplayModeList(int, unsigned int, unsigned int *, DXGI_MODE_DESC *);
@@ -101,14 +119,17 @@ public:
     // Symbol: ?GetGammaControlCapabilities@CDXGIOutput@@UEAAJPEAUDXGI_GAMMA_CONTROL_CAPABILITIES@@@Z
     virtual long GetGammaControlCapabilities(DXGI_GAMMA_CONTROL_CAPABILITIES *);
     // Category: Accessor | Source: PDB Internal
-    // Symbol: ?GetHMonitor@CDXGIOutput@@QEAAPEAUHMONITOR__@@XZ
-    HMONITOR__* GetHMonitor();
+    // Symbol: ?GetHMonitor@CDXGIOutput@@UEAAPEAUHMONITOR__@@XZ
+    virtual HMONITOR__* GetHMonitor();
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetMonitorRect@CDXGIOutput@@QEAAXPEAUtagRECT@@@Z
     void GetMonitorRect(tagRECT *);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetMultiplaneOverlayCaps@CDXGIOutput@@UEAAJPEAUIUnknown@@PEAUDXGI_MULTIPLANE_OVERLAY_CAPS@@@Z
     virtual long GetMultiplaneOverlayCaps(IUnknown *, DXGI_MULTIPLANE_OVERLAY_CAPS *);
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?GetMultiplaneOverlayCapsInternal@CDXGIOutput@@QEAAJPEAUIUnknown@@PEAHPEAUDXGI_MULTIPLANE_OVERLAY_CAPS@@@Z
+    long GetMultiplaneOverlayCapsInternal(IUnknown *, int *, DXGI_MULTIPLANE_OVERLAY_CAPS *);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetParent@CDXGIOutput@@UEAAJAEBU_GUID@@PEAPEAX@Z
     virtual long GetParent(_GUID const &, void * *);
@@ -149,6 +170,9 @@ public:
     // Symbol: ?SetHudSupported@CDXGIOutput@@QEBAX_N@Z
     void SetHudSupported(bool) const;
     // Category: Accessor | Source: PDB Internal
+    // Symbol: ?SetStretchSupported@CDXGIOutput@@QEBAX_N@Z
+    void SetStretchSupported(bool) const;
+    // Category: Accessor | Source: PDB Internal
     // Symbol: ?SetSyncRefreshCountWaitTarget@CDXGIOutput@@UEAAJI@Z
     virtual long SetSyncRefreshCountWaitTarget(unsigned int);
     // Category: Method | Source: PDB Internal
@@ -169,6 +193,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?WaitForVBlankOrObjects@CDXGIOutput@@UEAAJIPEBQEAX@Z
     virtual long WaitForVBlankOrObjects(unsigned int, void * const *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?_GetEntries@CDXGIOutput@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ
+    static ::ATL::_ATL_INTMAP_ENTRY const * _GetEntries();
     // Category: Dtor | Source: PDB Internal
     // Symbol: ??1CDXGIOutput@@QEAA@XZ
     ~CDXGIOutput();
@@ -178,9 +205,15 @@ protected:
     long SetGamma(unsigned int);
 private:
     // Category: Accessor | Source: PDB Internal
+    // Symbol: ?GetDescImpl@CDXGIOutput@@AEAAJAEAY0CA@$$CBGPEAUDXGI_OUTPUT_DESC1@@@Z
+    long GetDescImpl(unsigned short const (&)[32], DXGI_OUTPUT_DESC1*);
+    // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetDisplaySurfaceDataCore@CDXGIOutput@@AEAAJW4DXGI_GETDISPLAYSURFACEDATA_VERSION@@IPEAUIDXGIResource@@@Z
     long GetDisplaySurfaceDataCore(int, unsigned int, IDXGIResource *);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetOwnerDevice@CDXGIOutput@@AEAAJPEAPEAUIDXGIDeviceInternal3@@PEAPEAUILockOwner@@@Z
     long GetOwnerDevice(IDXGIDeviceInternal3* *, ILockOwner * *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?MonitorEnumProc@CDXGIOutput@@CAHPEAUHMONITOR__@@PEAUHDC__@@PEAUtagRECT@@_J@Z
+    static int MonitorEnumProc(HMONITOR__*, HDC__*, tagRECT *, int64_t);
 };

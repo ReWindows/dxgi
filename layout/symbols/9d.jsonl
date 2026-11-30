@@ -1,13 +1,9 @@
-{"/rva":224752,"/size":176,"/vaddr":6442675696,"@id":"??$StretchScanline@$0BI@$0BI@@@YAXPEAEII0II@Z"}
-{"/rva":431960,"/size":0,"/vaddr":6442882904,"@id":"??_C@_0CG@KHGPOPBI@DXGI?5Error?5?$CF08x?3?5?$CI?$CFd?$EA?$CFd?$CJ?5at?5?$CFp?5?9@"}
-{"/rva":436760,"/size":0,"/vaddr":6442887704,"@id":"??_C@_0O@FNPAAKMJ@R8G8B8A8_UINT?$AA@"}
-{"/rva":132208,"/size":8,"/vaddr":6442583152,"@id":"?_GetEntries@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput5@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ"}
-{"/rva":214488,"/size":161,"/vaddr":6442665432,"@id":"?_Reallocate@?$vector@EV?$allocator@E@std@@@std@@IEAAX_K@Z"}
-{"/rva":512688,"/size":0,"/vaddr":6442963632,"@id":"?g_CompatStringCache@@3V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@A"}
-{"/rva":214928,"/size":121,"/vaddr":6442665872,"@id":"?resize@?$vector@EV?$allocator@E@std@@@std@@QEAAX_K@Z"}
-{"/procedure_size":180,"/rva":63836,"/size":180,"/vaddr":6442514780,"@id":"CDXGIFactory::FinalConstruct"}
-{"/rva":440040,"/size":0,"/vaddr":6442890984,"@id":"_GUID_45d64a29_a63e_4cb6_b498_5781d298cb4f"}
-{"/rva":399168,"/size":0,"/vaddr":6442850112,"@id":"__imp_RtlLookupFunctionEntry"}
-{"/procedure_size":34,"/rva":297719,"/size":34,"/vaddr":6442748663,"@id":"`TComObject<CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList> >::CreateInstance'::`1'::dtor$2"}
-{"/procedure_size":31,"/rva":4256,"/size":31,"/vaddr":6442455200,"@id":"`dynamic initializer for 'IDHOT_CTRL_SNAPDESKTOP''"}
-{"/procedure_size":32,"/rva":137316,"/size":32,"/vaddr":6442588260,"@id":"`std::vector<SAdapterDesc,std::allocator<SAdapterDesc> >::_Reallocate'::`1'::catch$0"}
+{"/rva":240912,"/size":172,"/vaddr":6442691856,"@id":"??$StretchScanline@$0BI@$0BI@@@YAXPEAEII0II@Z"}
+{"/rva":450296,"/size":0,"/vaddr":6442901240,"@id":"??_C@_0CG@KHGPOPBI@DXGI?5Error?5?$CF08x?3?5?$CI?$CFd?$EA?$CFd?$CJ?5at?5?$CFp?5?9@"}
+{"/rva":456232,"/size":0,"/vaddr":6442907176,"@id":"??_C@_0O@FNPAAKMJ@R8G8B8A8_UINT?$AA@"}
+{"/rva":230456,"/size":188,"/vaddr":6442681400,"@id":"?_Reallocate@?$vector@EV?$allocator@E@std@@@std@@IEAAX_K@Z"}
+{"/rva":533184,"/size":0,"/vaddr":6442984128,"@id":"?g_CompatStringCache@@3V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@A"}
+{"/rva":230872,"/size":156,"/vaddr":6442681816,"@id":"?resize@?$vector@EV?$allocator@E@std@@@std@@QEAAX_K@Z"}
+{"/rva":459544,"/size":0,"/vaddr":6442910488,"@id":"_GUID_45d64a29_a63e_4cb6_b498_5781d298cb4f"}
+{"/rva":518720,"/size":0,"/vaddr":6442969664,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_rtcore_ntuser_cursor_l1_1_1_dll"}
+{"/rva":415920,"/size":0,"/vaddr":6442866864,"@id":"__imp_RtlLookupFunctionEntry"}

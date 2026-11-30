@@ -2,10 +2,7 @@
 {"@id":"??1ObjectLock@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@QEAA@XZ","symbol_ids":["??1ObjectLock@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@QEAA@XZ"]}
 {"@id":"?DXGI_SDK_MSG_CORE@@YAXPEAUIDXGIDebugProducer@@W4DXGI_Message_Id@@PEAD@Z","symbol_ids":["?DXGI_SDK_MSG_CORE@@YAXPEAUIDXGIDebugProducer@@W4DXGI_Message_Id@@PEAD@Z"]}
 {"@id":"?FinalConstruct@CDXGI2Enumeration@@QEAAJXZ","symbol_ids":["?FinalConstruct@CDXGI2Enumeration@@QEAAJXZ"]}
-{"@id":"?FinalRelease@CDXGIFactory@@QEAAXXZ","symbol_ids":["?FinalRelease@CDXGIFactory@@QEAAXXZ","CDXGIFactory::FinalRelease"]}
-{"@id":"?GetAdapterHandle@CDXGIOutput@@QEAAIXZ","symbol_ids":["?GetAdapterHandle@CDXGIOutput@@QEAAIXZ"]}
+{"@id":"?FinalRelease@CDXGIFactory@@QEAAXXZ","symbol_ids":["?FinalRelease@CDXGIFactory@@QEAAXXZ"]}
 {"@id":"?IsWindowTransparent@@YAHPEAUHWND__@@PEAUtagWINDOWINFO@@@Z","symbol_ids":["?IsWindowTransparent@@YAHPEAUHWND__@@PEAUtagWINDOWINFO@@@Z"]}
 {"@id":"__delayLoadHelper2","symbol_ids":["__delayLoadHelper2"]}
 {"@id":"__imp_load_UnregisterClassA","symbol_ids":["__imp_load_UnregisterClassA"]}
-{"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIFactory5>::SetPrivateDataHelper'::`1'::catch$0","symbol_ids":["`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIFactory5>::SetPrivateDataHelper'::`1'::catch$0","`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGILightweightDevice>::SetPrivateDataHelper'::`1'::catch$0","`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIOutputDuplication>::SetPrivateDataHelper'::`1'::catch$0"]}
-{"@id":"pre_c_init","symbol_ids":["pre_c_init"]}

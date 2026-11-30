@@ -1,14 +1,13 @@
-{"/rva":223200,"/size":80,"/vaddr":6442674144,"@id":"??$Sample@$0FI@@@YAXPEAEPEAM@Z"}
-{"/rva":409904,"/size":0,"/vaddr":6442860848,"@id":"??_C@_0BD@EAMBFIDF@no?5protocol?5option?$AA@"}
-{"/rva":439808,"/size":0,"/vaddr":6442890752,"@id":"??_C@_0CP@EHMAOBBM@CDXGILightweightDevice?3?3GetDevic@"}
-{"/rva":437672,"/size":0,"/vaddr":6442888616,"@id":"??_C@_0P@IAFDMGDL@B5G5R5A1_UNORM?$AA@"}
-{"/rva":34904,"/size":0,"/vaddr":6442485848,"@id":"?NumOutputs@CDXGIAdapter@@QEAAII@Z"}
-{"/rva":372656,"/size":32,"/vaddr":6442823600,"@id":"?QueryInterface@?$CComObject@VCDXGI2Factory@@@ATL@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":512616,"/size":0,"/vaddr":6442963560,"@id":"?data@?$_CComChainData@V?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGIFactory5@@@@VCDXGIFactory@@@ATL@@2U_ATL_CHAINDATA@2@A"}
-{"/rva":61484,"/size":0,"/vaddr":6442512428,"@id":"?push_back@?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@QEAAXAEBUSAdapterDesc@@@Z"}
-{"/procedure_size":198,"/rva":106064,"/size":198,"/vaddr":6442557008,"@id":"CDXGIOutput::ForgetThisPrimary"}
-{"/rva":398784,"/size":0,"/vaddr":6442849728,"@id":"__imp_InitializeSecurityDescriptor"}
-{"/rva":549048,"/size":0,"/vaddr":6442999992,"@id":"__imp_SetStretchBltMode"}
-{"/rva":126272,"/size":32,"/vaddr":6442577216,"@id":"__imp_load_EnumDisplayDevicesW"}
-{"/procedure_size":12,"/rva":328404,"/size":12,"/vaddr":6442779348,"@id":"`CDXGISwapChain::AddUseBuffer'::`1'::dtor$0"}
-{"/procedure_size":32,"/rva":135127,"/size":32,"/vaddr":6442586071,"@id":"`std::vector<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo> > > >,std::_Wrap_alloc<std::allocator<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo> > > > > > >::_Reallocate'::`1'::catch$0"}
+{"/rva":239488,"/size":80,"/vaddr":6442690432,"@id":"??$Sample@$0FI@@@YAXPEAEPEAM@Z"}
+{"/rva":426976,"/size":0,"/vaddr":6442877920,"@id":"??_C@_0BD@EAMBFIDF@no?5protocol?5option?$AA@"}
+{"/rva":459312,"/size":0,"/vaddr":6442910256,"@id":"??_C@_0CP@EHMAOBBM@CDXGILightweightDevice?3?3GetDevic@"}
+{"/rva":457144,"/size":0,"/vaddr":6442908088,"@id":"??_C@_0P@IAFDMGDL@B5G5R5A1_UNORM?$AA@"}
+{"/rva":125632,"/size":0,"/vaddr":6442576576,"@id":"?AddRef@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@W7EAAKXZ"}
+{"/rva":103856,"/size":0,"/vaddr":6442554800,"@id":"?GetDDIHandle@?$CDXGIResourceImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput6@@@@UEAAJPEA_K@Z"}
+{"/rva":41048,"/size":152,"/vaddr":6442491992,"@id":"?NumOutputs@CDXGIAdapter@@QEAAII@Z"}
+{"/rva":387776,"/size":32,"/vaddr":6442838720,"@id":"?QueryInterface@?$CComObject@VCDXGI2Factory@@@ATL@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":533112,"/size":0,"/vaddr":6442984056,"@id":"?data@?$_CComChainData@V?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGIFactory5@@@@VCDXGIFactory@@@ATL@@2U_ATL_CHAINDATA@2@A"}
+{"/rva":56904,"/size":104,"/vaddr":6442507848,"@id":"?push_back@?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@QEAAXAEBUSAdapterDesc@@@Z"}
+{"/rva":415504,"/size":0,"/vaddr":6442866448,"@id":"__imp_InitializeSecurityDescriptor"}
+{"/rva":569528,"/size":0,"/vaddr":6443020472,"@id":"__imp_SetStretchBltMode"}
+{"/rva":121168,"/size":133,"/vaddr":6442572112,"@id":"__imp_load_EnumDisplayDevicesW"}

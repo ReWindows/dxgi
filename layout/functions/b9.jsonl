@@ -1,3 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":64024,"/size":213,"@id":"?RemoveAdapter@CDXGIFactory@@QEAAXPEAVCDXGIAdapter@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":142346,"/size":12,"@id":"`MaximizedWindowedFullscreenGame'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":142674,"/size":12,"@id":"`SwapChainWindowEventHook'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":90772,"/size":156,"@id":"??0CDXGIOutput@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57132,"/size":228,"@id":"?RemoveAdapter@CDXGIFactory@@QEAAXPEAVCDXGIAdapter@@@Z"}

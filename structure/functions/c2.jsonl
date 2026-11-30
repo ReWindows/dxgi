@@ -1,10 +1,7 @@
-{"@id":"??0CETWEvent_IDXGISwapChain_ResizeBuffers@@QEAA@PEAXIIIW4DXGI_FORMAT@@I@Z","symbol_ids":["??0CETWEvent_IDXGISwapChain_ResizeBuffers@@QEAA@PEAXIIIW4DXGI_FORMAT@@I@Z","CETWEvent_IDXGISwapChain_ResizeBuffers::CETWEvent_IDXGISwapChain_ResizeBuffers"]}
-{"@id":"??0logic_error@std@@QEAA@AEBV01@@Z","symbol_ids":["??0logic_error@std@@QEAA@AEBV01@@Z"]}
+{"@id":"??0CETWEvent_IDXGISwapChain_ResizeBuffers@@QEAA@PEAXIIIW4DXGI_FORMAT@@I@Z","symbol_ids":["??0CETWEvent_IDXGISwapChain_ResizeBuffers@@QEAA@PEAXIIIW4DXGI_FORMAT@@I@Z"]}
 {"@id":"??_E?$CComObject@VCDXGIOutput@@@ATL@@UEAAPEAXI@Z","symbol_ids":["??_E?$CComObject@VCDXGIOutput@@@ATL@@UEAAPEAXI@Z","??_G?$CComObject@VCDXGIOutput@@@ATL@@UEAAPEAXI@Z"]}
-{"@id":"?CreateInstance@?$CComObject@VCDXGIAdapter@@@ATL@@SAJPEAPEAV12@@Z","symbol_ids":["?CreateInstance@?$CComObject@VCDXGIAdapter@@@ATL@@SAJPEAPEAV12@@Z","ATL::CComObject<CDXGIAdapter>::CreateInstance"]}
-{"@id":"?LoadThunks@CDXGIBaseAdapter@@IEAA_NXZ","symbol_ids":["?LoadThunks@CDXGIBaseAdapter@@IEAA_NXZ","CDXGIBaseAdapter::LoadThunks"]}
+{"@id":"?CreateInstance@?$CComObject@VCDXGIAdapter@@@ATL@@SAJPEAPEAV12@@Z","symbol_ids":["?CreateInstance@?$CComObject@VCDXGIAdapter@@@ATL@@SAJPEAPEAV12@@Z"]}
+{"@id":"?LoadThunks@CDXGIBaseAdapter@@IEAA_NXZ","symbol_ids":["?LoadThunks@CDXGIBaseAdapter@@IEAA_NXZ"]}
 {"@id":"?SetMarkerIfRenderInstrumentationEnabled@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAXW4DXGI_INTERNAL_MARKER_OP@@@Z","symbol_ids":["?SetMarkerIfRenderInstrumentationEnabled@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAXW4DXGI_INTERNAL_MARKER_OP@@@Z"]}
 {"@id":"?SwapChainIndexToPresent@?$CFlipPresentToDWM@UCDXGISwapChainWrapper@@@@QEAAIXZ","symbol_ids":["?SwapChainIndexToPresent@?$CFlipPresentToDWM@UCDXGISwapChainWrapper@@@@QEAAIXZ"]}
 {"@id":"__raise_securityfailure","symbol_ids":["__raise_securityfailure"]}
-{"@id":"__tailMerge_ext_ms_win_ntuser_uicontext_ext_l1_1_0_dll","symbol_ids":["__tailMerge_ext_ms_win_ntuser_uicontext_ext_l1_1_0_dll"]}
-{"@id":"`CDXGIFactory::GetAllFrontBuffers'::`1'::dtor$0","symbol_ids":["`CDXGIFactory::GetAllFrontBuffers'::`1'::dtor$0"]}

@@ -4,7 +4,4 @@
 {"@id":"?Unmap@CSourceBitsExistingDXGISurface@@UEAAXXZ","symbol_ids":["?Unmap@CSourceBitsExistingDXGISurface@@UEAAXXZ"]}
 {"@id":"?UnregisterStereoStatusWinRTDisplayPropertiesCB@CDXGIFactory@@UEAAXXZ","symbol_ids":["?UnregisterStereoStatusWinRTDisplayPropertiesCB@CDXGIFactory@@UEAAXXZ"]}
 {"@id":"__imp_load_GetWindowCompositionAttribute","symbol_ids":["__imp_load_GetWindowCompositionAttribute"]}
-{"@id":"`CDXGIFactory::EnumWarpAdapter'::`1'::catch$0","symbol_ids":["`CDXGIFactory::EnumWarpAdapter'::`1'::catch$0"]}
-{"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGIIndirectSwapChain>::SetPrivateDataHelper'::`1'::dtor$7","symbol_ids":["`CDXGIUseCountedObjectImpl<ILockOwner,IDXGIIndirectSwapChain>::SetPrivateDataHelper'::`1'::dtor$7"]}
-{"@id":"`std::_Hash<std::_Umap_traits<SGuid,CPrivateData,std::_Uhash_compare<SGuid,std::hash<SGuid>,std::equal_to<SGuid> >,std::allocator<std::pair<SGuid const ,CPrivateData> >,0> >::_Insert<std::pair<SGuid const ,CPrivateData> & __ptr64,std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<SGuid const ,CPrivateData> > > > >'::`1'::catch$1","symbol_ids":["`std::_Hash<std::_Umap_traits<SGuid,CPrivateData,std::_Uhash_compare<SGuid,std::hash<SGuid>,std::equal_to<SGuid> >,std::allocator<std::pair<SGuid const ,CPrivateData> >,0> >::_Insert<std::pair<SGuid const ,CPrivateData> & __ptr64,std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<SGuid const ,CPrivateData> > > > >'::`1'::catch$1"]}
 {"@id":"memcmp","symbol_ids":["memcmp"]}

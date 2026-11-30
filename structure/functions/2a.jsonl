@@ -1,11 +1,6 @@
 {"@id":"??1CFinalReleaseSentinel@?$CUseCountedObject@V?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@QEAA@XZ","symbol_ids":["??1CFinalReleaseSentinel@?$CUseCountedObject@V?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@QEAA@XZ"]}
-{"@id":"?ClearAdapters@CDXGIFactory@@AEAAXP6AJPEBU_D3DKMT_CLOSEADAPTER@@@Z@Z","symbol_ids":["?ClearAdapters@CDXGIFactory@@AEAAXP6AJPEBU_D3DKMT_CLOSEADAPTER@@@Z@Z","CDXGIFactory::ClearAdapters"]}
-{"@id":"?FlipPresentCore@?$CFlipPresentToDWM@UCDXGISwapChainWrapper@@@@QEAAJXZ","symbol_ids":["?FlipPresentCore@?$CFlipPresentToDWM@UCDXGISwapChainWrapper@@@@QEAAJXZ","CFlipPresentToDWM<CDXGISwapChainWrapper>::FlipPresentCore"]}
+{"@id":"?ClearAdapters@CDXGIFactory@@AEAAXP6AJPEBU_D3DKMT_CLOSEADAPTER@@@Z@Z","symbol_ids":["?ClearAdapters@CDXGIFactory@@AEAAXP6AJPEBU_D3DKMT_CLOSEADAPTER@@@Z@Z"]}
+{"@id":"?FlipPresentCore@?$CFlipPresentToDWM@UCDXGISwapChainWrapper@@@@QEAAJXZ","symbol_ids":["?FlipPresentCore@?$CFlipPresentToDWM@UCDXGISwapChainWrapper@@@@QEAAJXZ"]}
 {"@id":"?Release@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@WBA@EAAKXZ","symbol_ids":["?Release@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@WBA@EAAKXZ"]}
 {"@id":"?SetPrimarySurfacePrivateData@@YAXPEAUIDXGIResource@@IAEBVCDDI_PRIMARY_DESC@@@Z","symbol_ids":["?SetPrimarySurfacePrivateData@@YAXPEAUIDXGIResource@@IAEBVCDDI_PRIMARY_DESC@@@Z"]}
-{"@id":"?reserve@?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@QEAAX_K@Z","symbol_ids":["?reserve@?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@QEAAX_K@Z"]}
-{"@id":"__tailMerge_ext_ms_win_rtcore_ntuser_sysparams_l1_1_0_dll","symbol_ids":["__tailMerge_ext_ms_win_rtcore_ntuser_sysparams_l1_1_0_dll"]}
-{"@id":"`ATL::CComObject<CDXGIFactory>::CComObject<CDXGIFactory>'::`1'::dtor$0","symbol_ids":["`ATL::CComObject<CDXGIFactory>::CComObject<CDXGIFactory>'::`1'::dtor$0","`ATL::CComObject<CDXGIFactory>::~CComObject<CDXGIFactory>'::`1'::dtor$0"]}
-{"@id":"`CDXGISwapChain::HybridInfo::~HybridInfo'::`1'::dtor$5","symbol_ids":["`CDXGISwapChain::HybridInfo::~HybridInfo'::`1'::dtor$5"]}
-{"@id":"`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$0","symbol_ids":["`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$0"]}
-{"@id":"`CModule::InsertFactory'::`1'::dtor$0","symbol_ids":["`CModule::InsertFactory'::`1'::dtor$0"]}
+{"@id":"?SetPrivateDataHelper@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter4@@@@IEAAJAEBU_GUID@@IPEBXI@Z","symbol_ids":["?SetPrivateDataHelper@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter4@@@@IEAAJAEBU_GUID@@IPEBXI@Z"]}

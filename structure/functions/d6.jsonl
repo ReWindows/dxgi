@@ -1,7 +1,6 @@
-{"@id":"??$GetDisplayModeListImpl@UDXGI_MODE_DESC@@@CDXGIOutput@@QEAAJW4DXGI_FORMAT@@IPEAIPEAUDXGI_MODE_DESC@@@Z","symbol_ids":["??$GetDisplayModeListImpl@UDXGI_MODE_DESC@@@CDXGIOutput@@QEAAJW4DXGI_FORMAT@@IPEAIPEAUDXGI_MODE_DESC@@@Z"]}
-{"@id":"??1?$ScopeExit@V<lambda_078b72dd94abf7d63532289aa0d2321f>@@@@QEAA@XZ","symbol_ids":["??1?$ScopeExit@V<lambda_078b72dd94abf7d63532289aa0d2321f>@@@@QEAA@XZ"]}
+{"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0MAAAAAAN@@@V?$Valid@$0MAAAACLG@@@V?$Valid@$0MABOAAAG@@@V?$Valid@$0MABOAAAF@@@V?$Valid@$0MABOAAAM@@@VNoOp@@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@@@@@YAII@Z","symbol_ids":["??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0MAAAAAAN@@@V?$Valid@$0MAAAACLG@@@V?$Valid@$0MABOAAAG@@@V?$Valid@$0MABOAAAF@@@V?$Valid@$0MABOAAAM@@@VNoOp@@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@@@@@YAII@Z"]}
 {"@id":"??1ProxyFlipInfo@CDXGISwapChain@@QEAA@XZ","symbol_ids":["??1ProxyFlipInfo@CDXGISwapChain@@QEAA@XZ"]}
-{"@id":"??2@YAPEAX_K@Z","symbol_ids":["??2@YAPEAX_K@Z","operator new"]}
+{"@id":"??2@YAPEAX_K@Z","symbol_ids":["??2@YAPEAX_K@Z"]}
 {"@id":"?GetPresentViaGdiSrc@CDXGISwapChain@@AEAA?AV?$CComPtr@UIDXGISurface1@@@ATL@@XZ","symbol_ids":["?GetPresentViaGdiSrc@CDXGISwapChain@@AEAA?AV?$CComPtr@UIDXGISurface1@@@ATL@@XZ"]}
 {"@id":"?SwapEffectSequential@@YA_NW4DXGI_SWAP_EFFECT@@@Z","symbol_ids":["?SwapEffectSequential@@YA_NW4DXGI_SWAP_EFFECT@@@Z"]}
 {"@id":"__imp_load_DefWindowProcA","symbol_ids":["__imp_load_DefWindowProcA"]}

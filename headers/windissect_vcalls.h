@@ -8,6 +8,62 @@
 
 namespace windissect_vcalls {
 
+// Slot 0; identity_ambiguous=true; ABI-equivalent=true.
+[[nodiscard]] inline void* CModule_vslot_0_abi_equivalent(void* self, std::uint32_t p0) {
+    using Fn = void* (*)(void*, std::uint32_t);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[0]));
+    return function_ptr(self, p0);
+}
+
+// Slot 1; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t CModule_vslot_1_Lock(void* self) {
+    using Fn = std::int32_t (*)(void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[1]));
+    return function_ptr(self);
+}
+
+// Slot 2; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t CModule_vslot_2_Unlock(void* self) {
+    using Fn = std::int32_t (*)(void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[2]));
+    return function_ptr(self);
+}
+
+// Slot 3; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t CModule_vslot_3_GetLockCount(void* self) {
+    using Fn = std::int32_t (*)(void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[3]));
+    return function_ptr(self);
+}
+
+// Slot 4; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t CModule_vslot_4_GetGITPtr(void* self, void* p0) {
+    using Fn = std::int32_t (*)(void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[4]));
+    return function_ptr(self, p0);
+}
+
+// Slot 5; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t CModule_vslot_5_AddCommonRGSReplacements(void* self, void* p0) {
+    using Fn = std::int32_t (*)(void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[5]));
+    return function_ptr(self, p0);
+}
+
+// Slot 1; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline bool ThreadAffinitizedWorkerThread_enum_MUTEX_COMMANDS_vslot_1_ShouldExitThread(void* self) {
+    using Fn = bool (*)(void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[1]));
+    return function_ptr(self);
+}
+
 // Slot 0; identity_ambiguous=false; ABI-equivalent=true.
 [[nodiscard]] inline std::int32_t CDXGIIUnknownNotifier_class_CDXGISwapChain__class_CDXGIFactory_vslot_0_QueryInterface(void* self, const void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, const void*, void*);
@@ -30,422 +86,6 @@ namespace windissect_vcalls {
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[2]));
     return function_ptr(self);
-}
-
-// Slot 0; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t IDXGISwapChain4_vslot_0_QueryInterface(void* self, const void* p0, void* p1) {
-    using Fn = std::int32_t (*)(void*, const void*, void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[0]));
-    return function_ptr(self, p0, p1);
-}
-
-// Slot 1; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::uint32_t IDXGISwapChain4_vslot_1_AddRef(void* self) {
-    using Fn = std::uint32_t (*)(void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[1]));
-    return function_ptr(self);
-}
-
-// Slot 2; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::uint32_t IDXGISwapChain4_vslot_2_Release(void* self) {
-    using Fn = std::uint32_t (*)(void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[2]));
-    return function_ptr(self);
-}
-
-// Slot 3; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t IDXGISwapChain4_vslot_3_SetPrivateData(void* self, const void* p0, std::uint32_t p1, const void* p2) {
-    using Fn = std::int32_t (*)(void*, const void*, std::uint32_t, const void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[3]));
-    return function_ptr(self, p0, p1, p2);
-}
-
-// Slot 4; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t IDXGISwapChain4_vslot_4_SetPrivateDataInterface(void* self, const void* p0, const void* p1) {
-    using Fn = std::int32_t (*)(void*, const void*, const void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[4]));
-    return function_ptr(self, p0, p1);
-}
-
-// Slot 5; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t IDXGISwapChain4_vslot_5_GetPrivateData(void* self, const void* p0, void* p1, void* p2) {
-    using Fn = std::int32_t (*)(void*, const void*, void*, void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[5]));
-    return function_ptr(self, p0, p1, p2);
-}
-
-// Slot 6; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t IDXGISwapChain4_vslot_6_GetParent(void* self, const void* p0, void* p1) {
-    using Fn = std::int32_t (*)(void*, const void*, void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[6]));
-    return function_ptr(self, p0, p1);
-}
-
-// Slot 14; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t IDXGISwapChain4_vslot_14_ResizeTarget(void* self, const void* p0) {
-    using Fn = std::int32_t (*)(void*, const void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[14]));
-    return function_ptr(self, p0);
-}
-
-// Slot 16; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t IDXGISwapChain4_vslot_16_GetFrameStatistics(void* self, void* p0) {
-    using Fn = std::int32_t (*)(void*, void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[16]));
-    return function_ptr(self, p0);
-}
-
-// Slot 19; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t IDXGISwapChain4_vslot_19_GetFullscreenDesc(void* self, void* p0) {
-    using Fn = std::int32_t (*)(void*, void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[19]));
-    return function_ptr(self, p0);
-}
-
-// Slot 20; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t IDXGISwapChain4_vslot_20_GetHwnd(void* self, void* p0) {
-    using Fn = std::int32_t (*)(void*, void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[20]));
-    return function_ptr(self, p0);
-}
-
-// Slot 21; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t IDXGISwapChain4_vslot_21_GetCoreWindow(void* self, const void* p0, void* p1) {
-    using Fn = std::int32_t (*)(void*, const void*, void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[21]));
-    return function_ptr(self, p0, p1);
-}
-
-// Slot 23; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t IDXGISwapChain4_vslot_23_IsTemporaryMonoSupported(void* self) {
-    using Fn = std::int32_t (*)(void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[23]));
-    return function_ptr(self);
-}
-
-// Slot 25; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t IDXGISwapChain4_vslot_25_SetBackgroundColor(void* self, const void* p0) {
-    using Fn = std::int32_t (*)(void*, const void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[25]));
-    return function_ptr(self, p0);
-}
-
-// Slot 26; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t IDXGISwapChain4_vslot_26_GetBackgroundColor(void* self, void* p0) {
-    using Fn = std::int32_t (*)(void*, void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[26]));
-    return function_ptr(self, p0);
-}
-
-// Slot 28; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t IDXGISwapChain4_vslot_28_GetRotation(void* self, void* p0) {
-    using Fn = std::int32_t (*)(void*, void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[28]));
-    return function_ptr(self, p0);
-}
-
-// Slot 29; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t IDXGISwapChain4_vslot_29_SetSourceSize(void* self, std::uint32_t p0, std::uint32_t p1) {
-    using Fn = std::int32_t (*)(void*, std::uint32_t, std::uint32_t);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[29]));
-    return function_ptr(self, p0, p1);
-}
-
-// Slot 30; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t IDXGISwapChain4_vslot_30_GetSourceSize(void* self, void* p0, void* p1) {
-    using Fn = std::int32_t (*)(void*, void*, void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[30]));
-    return function_ptr(self, p0, p1);
-}
-
-// Slot 32; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t IDXGISwapChain4_vslot_32_GetMaximumFrameLatency(void* self, void* p0) {
-    using Fn = std::int32_t (*)(void*, void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[32]));
-    return function_ptr(self, p0);
-}
-
-// Slot 35; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t IDXGISwapChain4_vslot_35_GetMatrixTransform(void* self, void* p0) {
-    using Fn = std::int32_t (*)(void*, void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[35]));
-    return function_ptr(self, p0);
-}
-
-// Slot 36; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::uint32_t IDXGISwapChain4_vslot_36_GetCurrentBackBufferIndex(void* self) {
-    using Fn = std::uint32_t (*)(void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[36]));
-    return function_ptr(self);
-}
-
-// Slot 41; identity_ambiguous=true; ABI-equivalent=true.
-[[nodiscard]] inline void* IDXGISwapChain4_vslot_41_abi_equivalent(void* self, std::uint32_t p0) {
-    using Fn = void* (*)(void*, std::uint32_t);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[41]));
-    return function_ptr(self, p0);
-}
-
-// Slot 42; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t IDXGISwapChain4_vslot_42_LUCCompleteLayerConstruction(void* self) {
-    using Fn = std::int32_t (*)(void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[42]));
-    return function_ptr(self);
-}
-
-// Slot 43; identity_ambiguous=false; ABI-equivalent=true.
-inline void IDXGISwapChain4_vslot_43_LUCBeginLayerDestruction(void* self) {
-    using Fn = void (*)(void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[43]));
-    function_ptr(self);
-}
-
-// Slot 3; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::uint32_t IUseCounted2_vslot_3_UCAddUse(void* self) {
-    using Fn = std::uint32_t (*)(void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[3]));
-    return function_ptr(self);
-}
-
-// Slot 4; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::uint32_t IUseCounted2_vslot_4_UCReleaseUse(void* self) {
-    using Fn = std::uint32_t (*)(void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[4]));
-    return function_ptr(self);
-}
-
-// Slot 7; identity_ambiguous=false; ABI-equivalent=true.
-inline void IUseCounted2_vslot_7_UCDestroy(void* self) {
-    using Fn = void (*)(void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[7]));
-    function_ptr(self);
-}
-
-// Slot 8; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t IUseCounted2_vslot_8_UCQueryInterface(void* self, std::uint32_t p0, const void* p1, void* p2) {
-    using Fn = std::int32_t (*)(void*, std::uint32_t, const void*, void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[8]));
-    return function_ptr(self, p0, p1, p2);
-}
-
-// Slot 3; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t CDestructionNotifier_vslot_3_RegisterDestructionCallback(void* self, void* p0, void* p1, void* p2) {
-    using Fn = std::int32_t (*)(void*, void*, void*, void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[3]));
-    return function_ptr(self, p0, p1, p2);
-}
-
-// Slot 4; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t CDestructionNotifier_vslot_4_UnregisterDestructionCallback(void* self, std::uint32_t p0) {
-    using Fn = std::int32_t (*)(void*, std::uint32_t);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[4]));
-    return function_ptr(self, p0);
-}
-
-// Slot 17; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t IDXGISwapChainDWM1_vslot_17_GetLogicalSurfaceHandle(void* self, void* p0) {
-    using Fn = std::int32_t (*)(void*, void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[17]));
-    return function_ptr(self, p0);
-}
-
-// Slot 18; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t IDXGISwapChainDWM1_vslot_18_CheckDirectFlipSupport(void* self, std::uint32_t p0, void* p1, void* p2) {
-    using Fn = std::int32_t (*)(void*, std::uint32_t, void*, void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[18]));
-    return function_ptr(self, p0, p1, p2);
-}
-
-// Slot 19; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t IDXGISwapChainDWM1_vslot_19_GetCompositionSurface(void* self, void* p0) {
-    using Fn = std::int32_t (*)(void*, void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[19]));
-    return function_ptr(self, p0);
-}
-
-// Slot 22; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t IDXGISwapChainDWM1_vslot_22_CheckMultiplaneOverlaySupport(void* self, std::uint32_t p0, const void* p1, void* p2, void* p3) {
-    using Fn = std::int32_t (*)(void*, std::uint32_t, const void*, void*, void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[22]));
-    return function_ptr(self, p0, p1, p2, p3);
-}
-
-// Slot 25; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t IDXGISwapChainDWM1_vslot_25_SetPrivateFrameDuration(void* self, std::uint32_t p0) {
-    using Fn = std::int32_t (*)(void*, std::uint32_t);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[25]));
-    return function_ptr(self, p0);
-}
-
-// Slot 26; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t IDXGISwapChainDWM1_vslot_26_SetHardwareProtection(void* self, std::int32_t p0) {
-    using Fn = std::int32_t (*)(void*, std::int32_t);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[26]));
-    return function_ptr(self, p0);
-}
-
-// Slot 27; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t IDXGISwapChainDWM1_vslot_27_GetHardwareProtection(void* self, void* p0) {
-    using Fn = std::int32_t (*)(void*, void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[27]));
-    return function_ptr(self, p0);
-}
-
-// Slot 29; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t IDXGISwapChainDWM1_vslot_29_SwapBuffers(void* self, std::uint32_t p0, std::uint32_t p1) {
-    using Fn = std::int32_t (*)(void*, std::uint32_t, std::uint32_t);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[29]));
-    return function_ptr(self, p0, p1);
-}
-
-// Slot 10; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t IDXGISwapChainPartner_vslot_10_GetFrameStatisticsPartner(void* self, void* p0) {
-    using Fn = std::int32_t (*)(void*, void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[10]));
-    return function_ptr(self, p0);
-}
-
-// Slot 3; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t IDXGISwapChainMedia_vslot_3_GetFrameStatisticsMedia(void* self, void* p0) {
-    using Fn = std::int32_t (*)(void*, void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[3]));
-    return function_ptr(self, p0);
-}
-
-// Slot 4; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t IDXGISwapChainMedia_vslot_4_SetPresentDuration(void* self, std::uint32_t p0) {
-    using Fn = std::int32_t (*)(void*, std::uint32_t);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[4]));
-    return function_ptr(self, p0);
-}
-
-// Slot 5; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t IDXGISwapChainInternal_vslot_5_GetCurrentCommandQueue(void* self, const void* p0, void* p1) {
-    using Fn = std::int32_t (*)(void*, const void*, void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[5]));
-    return function_ptr(self, p0, p1);
-}
-
-// Slot 3; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t IDXGIDecodeSwapChain_vslot_3_PresentBuffer(void* self, std::uint32_t p0, std::uint32_t p1, std::uint32_t p2) {
-    using Fn = std::int32_t (*)(void*, std::uint32_t, std::uint32_t, std::uint32_t);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[3]));
-    return function_ptr(self, p0, p1, p2);
-}
-
-// Slot 4; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t IDXGIDecodeSwapChain_vslot_4_SetSourceRect(void* self, const void* p0) {
-    using Fn = std::int32_t (*)(void*, const void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[4]));
-    return function_ptr(self, p0);
-}
-
-// Slot 5; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t IDXGIDecodeSwapChain_vslot_5_SetTargetRect(void* self, const void* p0) {
-    using Fn = std::int32_t (*)(void*, const void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[5]));
-    return function_ptr(self, p0);
-}
-
-// Slot 6; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t IDXGIDecodeSwapChain_vslot_6_SetDestSize(void* self, std::uint32_t p0, std::uint32_t p1) {
-    using Fn = std::int32_t (*)(void*, std::uint32_t, std::uint32_t);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[6]));
-    return function_ptr(self, p0, p1);
-}
-
-// Slot 7; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t IDXGIDecodeSwapChain_vslot_7_GetSourceRect(void* self, void* p0) {
-    using Fn = std::int32_t (*)(void*, void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[7]));
-    return function_ptr(self, p0);
-}
-
-// Slot 8; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t IDXGIDecodeSwapChain_vslot_8_GetTargetRect(void* self, void* p0) {
-    using Fn = std::int32_t (*)(void*, void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[8]));
-    return function_ptr(self, p0);
-}
-
-// Slot 9; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t IDXGIDecodeSwapChain_vslot_9_GetDestSize(void* self, void* p0, void* p1) {
-    using Fn = std::int32_t (*)(void*, void*, void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[9]));
-    return function_ptr(self, p0, p1);
-}
-
-// Slot 3; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t IDXGISwapChainTest_vslot_3_HasProxyFrontBufferSurface(void* self) {
-    using Fn = std::int32_t (*)(void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[3]));
-    return function_ptr(self);
-}
-
-// Slot 4; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t IDXGISwapChainTest_vslot_4_GetFrameStatisticsTest(void* self, void* p0) {
-    using Fn = std::int32_t (*)(void*, void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[4]));
-    return function_ptr(self, p0);
-}
-
-// Slot 5; identity_ambiguous=false; ABI-equivalent=true.
-inline void IDXGISwapChainTest_vslot_5_EmulateXBOXBehavior(void* self, std::int32_t p0) {
-    using Fn = void (*)(void*, std::int32_t);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[5]));
-    function_ptr(self, p0);
 }
 
 // Slot 0; identity_ambiguous=false; ABI-equivalent=true.
@@ -544,12 +184,36 @@ inline void IDXGIDebugProducer_vslot_5_GetSummaryInfoQueueMessageID(void* self, 
     function_ptr(self, p0);
 }
 
+// Slot 3; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGIFactoryDWM_vslot_3_CreateSwapChain(void* self, void* p0, void* p1, void* p2, void* p3) {
+    using Fn = std::int32_t (*)(void*, void*, void*, void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[3]));
+    return function_ptr(self, p0, p1, p2, p3);
+}
+
+// Slot 3; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGIFactoryDWM2_vslot_3_CreateSwapChainDWM(void* self, void* p0, void* p1, void* p2, void* p3, void* p4) {
+    using Fn = std::int32_t (*)(void*, void*, void*, void*, void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[3]));
+    return function_ptr(self, p0, p1, p2, p3, p4);
+}
+
 // Slot 4; identity_ambiguous=false; ABI-equivalent=true.
 [[nodiscard]] inline std::int32_t IDXGIFactoryDWM2_vslot_4_CreateSwapChainDDA(void* self, void* p0, void* p1, void* p2, void* p3) {
     using Fn = std::int32_t (*)(void*, void*, void*, void*, void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[4]));
     return function_ptr(self, p0, p1, p2, p3);
+}
+
+// Slot 3; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGIFactoryMedia_vslot_3_CreateSwapChainForCompositionSurfaceHandle(void* self, void* p0, void* p1, const void* p2, void* p3, void* p4) {
+    using Fn = std::int32_t (*)(void*, void*, void*, const void*, void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[3]));
+    return function_ptr(self, p0, p1, p2, p3, p4);
 }
 
 // Slot 4; identity_ambiguous=false; ABI-equivalent=true.
@@ -585,7 +249,7 @@ inline void IDXGIFactoryInternal_vslot_5_UnregisterStereoStatusWinRTDisplayPrope
 }
 
 // Slot 3; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t CDestructionNotifier_vslot_3_RegisterDestructionCallback_2(void* self, void* p0, void* p1, void* p2) {
+[[nodiscard]] inline std::int32_t CDestructionNotifier_vslot_3_RegisterDestructionCallback(void* self, void* p0, void* p1, void* p2) {
     using Fn = std::int32_t (*)(void*, void*, void*, void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[3]));
@@ -593,7 +257,7 @@ inline void IDXGIFactoryInternal_vslot_5_UnregisterStereoStatusWinRTDisplayPrope
 }
 
 // Slot 4; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t CDestructionNotifier_vslot_4_UnregisterDestructionCallback_2(void* self, std::uint32_t p0) {
+[[nodiscard]] inline std::int32_t CDestructionNotifier_vslot_4_UnregisterDestructionCallback(void* self, std::uint32_t p0) {
     using Fn = std::int32_t (*)(void*, std::uint32_t);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[4]));
@@ -640,6 +304,22 @@ inline void IDXGIFactoryInternal_vslot_5_UnregisterStereoStatusWinRTDisplayPrope
     return function_ptr(self, p0, p1, p2);
 }
 
+// Slot 7; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGIFactory5_vslot_7_EnumAdapters(void* self, std::uint32_t p0, void* p1) {
+    using Fn = std::int32_t (*)(void*, std::uint32_t, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[7]));
+    return function_ptr(self, p0, p1);
+}
+
+// Slot 8; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGIFactory5_vslot_8_MakeWindowAssociation(void* self, void* p0, std::uint32_t p1) {
+    using Fn = std::int32_t (*)(void*, void*, std::uint32_t);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[8]));
+    return function_ptr(self, p0, p1);
+}
+
 // Slot 9; identity_ambiguous=false; ABI-equivalent=true.
 [[nodiscard]] inline std::int32_t IDXGIFactory5_vslot_9_GetWindowAssociation(void* self, void* p0) {
     using Fn = std::int32_t (*)(void*, void*);
@@ -654,6 +334,22 @@ inline void IDXGIFactoryInternal_vslot_5_UnregisterStereoStatusWinRTDisplayPrope
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[10]));
     return function_ptr(self, p0, p1, p2);
+}
+
+// Slot 11; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGIFactory5_vslot_11_CreateSoftwareAdapter(void* self, void* p0, void* p1) {
+    using Fn = std::int32_t (*)(void*, void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[11]));
+    return function_ptr(self, p0, p1);
+}
+
+// Slot 12; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGIFactory5_vslot_12_EnumAdapters1(void* self, std::uint32_t p0, void* p1) {
+    using Fn = std::int32_t (*)(void*, std::uint32_t, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[12]));
+    return function_ptr(self, p0, p1);
 }
 
 // Slot 13; identity_ambiguous=false; ABI-equivalent=true.
@@ -704,6 +400,14 @@ inline void IDXGIFactoryInternal_vslot_5_UnregisterStereoStatusWinRTDisplayPrope
     return function_ptr(self, p0, p1, p2);
 }
 
+// Slot 19; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGIFactory5_vslot_19_RegisterStereoStatusEvent(void* self, void* p0, void* p1) {
+    using Fn = std::int32_t (*)(void*, void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[19]));
+    return function_ptr(self, p0, p1);
+}
+
 // Slot 20; identity_ambiguous=false; ABI-equivalent=true.
 inline void IDXGIFactory5_vslot_20_UnregisterStereoStatus(void* self, std::uint32_t p0) {
     using Fn = void (*)(void*, std::uint32_t);
@@ -718,6 +422,30 @@ inline void IDXGIFactory5_vslot_20_UnregisterStereoStatus(void* self, std::uint3
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[21]));
     return function_ptr(self, p0, p1, p2);
+}
+
+// Slot 22; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGIFactory5_vslot_22_RegisterOcclusionStatusEvent(void* self, void* p0, void* p1) {
+    using Fn = std::int32_t (*)(void*, void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[22]));
+    return function_ptr(self, p0, p1);
+}
+
+// Slot 23; identity_ambiguous=false; ABI-equivalent=true.
+inline void IDXGIFactory5_vslot_23_UnregisterOcclusionStatus(void* self, std::uint32_t p0) {
+    using Fn = void (*)(void*, std::uint32_t);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[23]));
+    function_ptr(self, p0);
+}
+
+// Slot 24; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGIFactory5_vslot_24_CreateSwapChainForComposition(void* self, void* p0, const void* p1, void* p2, void* p3) {
+    using Fn = std::int32_t (*)(void*, void*, const void*, void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[24]));
+    return function_ptr(self, p0, p1, p2, p3);
 }
 
 // Slot 25; identity_ambiguous=false; ABI-equivalent=true.
@@ -760,6 +488,14 @@ inline void IDXGIFactory5_vslot_20_UnregisterStereoStatus(void* self, std::uint3
     return function_ptr(self);
 }
 
+// Slot 4; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGIOutputDWM_vslot_4_GetDesc(void* self, void* p0) {
+    using Fn = std::int32_t (*)(void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[4]));
+    return function_ptr(self, p0);
+}
+
 // Slot 5; identity_ambiguous=false; ABI-equivalent=true.
 [[nodiscard]] inline std::int32_t IDXGIOutputDWM_vslot_5_FindClosestMatchingModeFromDesktop(void* self, const void* p0, void* p1, void* p2) {
     using Fn = std::int32_t (*)(void*, const void*, void*, void*);
@@ -776,6 +512,14 @@ inline void IDXGIFactory5_vslot_20_UnregisterStereoStatus(void* self, std::uint3
     return function_ptr(self, p0, p1);
 }
 
+// Slot 7; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGIOutputDWM_vslot_7_SetSyncRefreshCountWaitTarget(void* self, std::uint32_t p0) {
+    using Fn = std::int32_t (*)(void*, std::uint32_t);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[7]));
+    return function_ptr(self, p0);
+}
+
 // Slot 8; identity_ambiguous=false; ABI-equivalent=true.
 [[nodiscard]] inline std::int32_t IDXGIOutputDWM_vslot_8_GetFrameStatisticsDWM(void* self, void* p0) {
     using Fn = std::int32_t (*)(void*, void*);
@@ -790,6 +534,22 @@ inline void IDXGIFactory5_vslot_20_UnregisterStereoStatus(void* self, std::uint3
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[9]));
     return function_ptr(self, p0);
+}
+
+// Slot 10; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGIOutputDWM_vslot_10_IsIndependentFlipSupported(void* self) {
+    using Fn = std::int32_t (*)(void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[10]));
+    return function_ptr(self);
+}
+
+// Slot 11; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGIOutputDWM_vslot_11_GetMultiplaneOverlayCaps(void* self, void* p0, void* p1) {
+    using Fn = std::int32_t (*)(void*, void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[11]));
+    return function_ptr(self, p0, p1);
 }
 
 // Slot 0; identity_ambiguous=false; ABI-equivalent=true.
@@ -809,7 +569,7 @@ inline void CLockedIndirectFactoryChild_class_CDXGIAdapter_vslot_1_ReleaseLock(v
 }
 
 // Slot 3; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t CDestructionNotifier_vslot_3_RegisterDestructionCallback_3(void* self, void* p0, void* p1, void* p2) {
+[[nodiscard]] inline std::int32_t CDestructionNotifier_vslot_3_RegisterDestructionCallback_2(void* self, void* p0, void* p1, void* p2) {
     using Fn = std::int32_t (*)(void*, void*, void*, void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[3]));
@@ -817,7 +577,7 @@ inline void CLockedIndirectFactoryChild_class_CDXGIAdapter_vslot_1_ReleaseLock(v
 }
 
 // Slot 4; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t CDestructionNotifier_vslot_4_UnregisterDestructionCallback_3(void* self, std::uint32_t p0) {
+[[nodiscard]] inline std::int32_t CDestructionNotifier_vslot_4_UnregisterDestructionCallback_2(void* self, std::uint32_t p0) {
     using Fn = std::int32_t (*)(void*, std::uint32_t);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[4]));
@@ -825,7 +585,7 @@ inline void CLockedIndirectFactoryChild_class_CDXGIAdapter_vslot_1_ReleaseLock(v
 }
 
 // Slot 0; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t IDXGIOutput5_vslot_0_QueryInterface(void* self, const void* p0, void* p1) {
+[[nodiscard]] inline std::int32_t IDXGIOutput6_vslot_0_QueryInterface(void* self, const void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, const void*, void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[0]));
@@ -833,7 +593,7 @@ inline void CLockedIndirectFactoryChild_class_CDXGIAdapter_vslot_1_ReleaseLock(v
 }
 
 // Slot 1; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::uint32_t IDXGIOutput5_vslot_1_AddRef(void* self) {
+[[nodiscard]] inline std::uint32_t IDXGIOutput6_vslot_1_AddRef(void* self) {
     using Fn = std::uint32_t (*)(void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[1]));
@@ -841,7 +601,7 @@ inline void CLockedIndirectFactoryChild_class_CDXGIAdapter_vslot_1_ReleaseLock(v
 }
 
 // Slot 2; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::uint32_t IDXGIOutput5_vslot_2_Release(void* self) {
+[[nodiscard]] inline std::uint32_t IDXGIOutput6_vslot_2_Release(void* self) {
     using Fn = std::uint32_t (*)(void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[2]));
@@ -849,7 +609,7 @@ inline void CLockedIndirectFactoryChild_class_CDXGIAdapter_vslot_1_ReleaseLock(v
 }
 
 // Slot 3; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t IDXGIOutput5_vslot_3_SetPrivateData(void* self, const void* p0, std::uint32_t p1, const void* p2) {
+[[nodiscard]] inline std::int32_t IDXGIOutput6_vslot_3_SetPrivateData(void* self, const void* p0, std::uint32_t p1, const void* p2) {
     using Fn = std::int32_t (*)(void*, const void*, std::uint32_t, const void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[3]));
@@ -857,7 +617,7 @@ inline void CLockedIndirectFactoryChild_class_CDXGIAdapter_vslot_1_ReleaseLock(v
 }
 
 // Slot 4; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t IDXGIOutput5_vslot_4_SetPrivateDataInterface(void* self, const void* p0, const void* p1) {
+[[nodiscard]] inline std::int32_t IDXGIOutput6_vslot_4_SetPrivateDataInterface(void* self, const void* p0, const void* p1) {
     using Fn = std::int32_t (*)(void*, const void*, const void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[4]));
@@ -865,7 +625,7 @@ inline void CLockedIndirectFactoryChild_class_CDXGIAdapter_vslot_1_ReleaseLock(v
 }
 
 // Slot 5; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t IDXGIOutput5_vslot_5_GetPrivateData(void* self, const void* p0, void* p1, void* p2) {
+[[nodiscard]] inline std::int32_t IDXGIOutput6_vslot_5_GetPrivateData(void* self, const void* p0, void* p1, void* p2) {
     using Fn = std::int32_t (*)(void*, const void*, void*, void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[5]));
@@ -873,23 +633,39 @@ inline void CLockedIndirectFactoryChild_class_CDXGIAdapter_vslot_1_ReleaseLock(v
 }
 
 // Slot 6; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t IDXGIOutput5_vslot_6_GetParent(void* self, const void* p0, void* p1) {
+[[nodiscard]] inline std::int32_t IDXGIOutput6_vslot_6_GetParent(void* self, const void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, const void*, void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[6]));
     return function_ptr(self, p0, p1);
 }
 
+// Slot 7; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGIOutput6_vslot_7_GetDesc(void* self, void* p0) {
+    using Fn = std::int32_t (*)(void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[7]));
+    return function_ptr(self, p0);
+}
+
 // Slot 9; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t IDXGIOutput5_vslot_9_FindClosestMatchingMode(void* self, const void* p0, void* p1, void* p2) {
+[[nodiscard]] inline std::int32_t IDXGIOutput6_vslot_9_FindClosestMatchingMode(void* self, const void* p0, void* p1, void* p2) {
     using Fn = std::int32_t (*)(void*, const void*, void*, void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[9]));
     return function_ptr(self, p0, p1, p2);
 }
 
+// Slot 10; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGIOutput6_vslot_10_WaitForVBlank(void* self) {
+    using Fn = std::int32_t (*)(void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[10]));
+    return function_ptr(self);
+}
+
 // Slot 11; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t IDXGIOutput5_vslot_11_TakeOwnership(void* self, void* p0, std::int32_t p1) {
+[[nodiscard]] inline std::int32_t IDXGIOutput6_vslot_11_TakeOwnership(void* self, void* p0, std::int32_t p1) {
     using Fn = std::int32_t (*)(void*, void*, std::int32_t);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[11]));
@@ -897,7 +673,7 @@ inline void CLockedIndirectFactoryChild_class_CDXGIAdapter_vslot_1_ReleaseLock(v
 }
 
 // Slot 12; identity_ambiguous=false; ABI-equivalent=true.
-inline void IDXGIOutput5_vslot_12_ReleaseOwnership(void* self) {
+inline void IDXGIOutput6_vslot_12_ReleaseOwnership(void* self) {
     using Fn = void (*)(void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[12]));
@@ -905,7 +681,7 @@ inline void IDXGIOutput5_vslot_12_ReleaseOwnership(void* self) {
 }
 
 // Slot 13; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t IDXGIOutput5_vslot_13_GetGammaControlCapabilities(void* self, void* p0) {
+[[nodiscard]] inline std::int32_t IDXGIOutput6_vslot_13_GetGammaControlCapabilities(void* self, void* p0) {
     using Fn = std::int32_t (*)(void*, void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[13]));
@@ -913,7 +689,7 @@ inline void IDXGIOutput5_vslot_12_ReleaseOwnership(void* self) {
 }
 
 // Slot 14; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t IDXGIOutput5_vslot_14_SetGammaControl(void* self, const void* p0) {
+[[nodiscard]] inline std::int32_t IDXGIOutput6_vslot_14_SetGammaControl(void* self, const void* p0) {
     using Fn = std::int32_t (*)(void*, const void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[14]));
@@ -921,7 +697,7 @@ inline void IDXGIOutput5_vslot_12_ReleaseOwnership(void* self) {
 }
 
 // Slot 15; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t IDXGIOutput5_vslot_15_GetGammaControl(void* self, void* p0) {
+[[nodiscard]] inline std::int32_t IDXGIOutput6_vslot_15_GetGammaControl(void* self, void* p0) {
     using Fn = std::int32_t (*)(void*, void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[15]));
@@ -929,7 +705,7 @@ inline void IDXGIOutput5_vslot_12_ReleaseOwnership(void* self) {
 }
 
 // Slot 16; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t IDXGIOutput5_vslot_16_SetDisplaySurface(void* self, void* p0) {
+[[nodiscard]] inline std::int32_t IDXGIOutput6_vslot_16_SetDisplaySurface(void* self, void* p0) {
     using Fn = std::int32_t (*)(void*, void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[16]));
@@ -937,7 +713,7 @@ inline void IDXGIOutput5_vslot_12_ReleaseOwnership(void* self) {
 }
 
 // Slot 17; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t IDXGIOutput5_vslot_17_GetDisplaySurfaceData(void* self, void* p0) {
+[[nodiscard]] inline std::int32_t IDXGIOutput6_vslot_17_GetDisplaySurfaceData(void* self, void* p0) {
     using Fn = std::int32_t (*)(void*, void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[17]));
@@ -945,7 +721,7 @@ inline void IDXGIOutput5_vslot_12_ReleaseOwnership(void* self) {
 }
 
 // Slot 18; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t IDXGIOutput5_vslot_18_GetFrameStatistics(void* self, void* p0) {
+[[nodiscard]] inline std::int32_t IDXGIOutput6_vslot_18_GetFrameStatistics(void* self, void* p0) {
     using Fn = std::int32_t (*)(void*, void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[18]));
@@ -953,7 +729,7 @@ inline void IDXGIOutput5_vslot_12_ReleaseOwnership(void* self) {
 }
 
 // Slot 20; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t IDXGIOutput5_vslot_20_FindClosestMatchingMode1(void* self, const void* p0, void* p1, void* p2) {
+[[nodiscard]] inline std::int32_t IDXGIOutput6_vslot_20_FindClosestMatchingMode1(void* self, const void* p0, void* p1, void* p2) {
     using Fn = std::int32_t (*)(void*, const void*, void*, void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[20]));
@@ -961,7 +737,7 @@ inline void IDXGIOutput5_vslot_12_ReleaseOwnership(void* self) {
 }
 
 // Slot 21; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t IDXGIOutput5_vslot_21_GetDisplaySurfaceData1(void* self, void* p0) {
+[[nodiscard]] inline std::int32_t IDXGIOutput6_vslot_21_GetDisplaySurfaceData1(void* self, void* p0) {
     using Fn = std::int32_t (*)(void*, void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[21]));
@@ -969,7 +745,7 @@ inline void IDXGIOutput5_vslot_12_ReleaseOwnership(void* self) {
 }
 
 // Slot 22; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t IDXGIOutput5_vslot_22_DuplicateOutput(void* self, void* p0, void* p1) {
+[[nodiscard]] inline std::int32_t IDXGIOutput6_vslot_22_DuplicateOutput(void* self, void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, void*, void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[22]));
@@ -977,7 +753,7 @@ inline void IDXGIOutput5_vslot_12_ReleaseOwnership(void* self) {
 }
 
 // Slot 23; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t IDXGIOutput5_vslot_23_SupportsOverlays(void* self) {
+[[nodiscard]] inline std::int32_t IDXGIOutput6_vslot_23_SupportsOverlays(void* self) {
     using Fn = std::int32_t (*)(void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[23]));
@@ -985,27 +761,67 @@ inline void IDXGIOutput5_vslot_12_ReleaseOwnership(void* self) {
 }
 
 // Slot 26; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t IDXGIOutput5_vslot_26_DuplicateOutput1(void* self, void* p0, std::uint32_t p1, std::uint32_t p2, const void* p3, void* p4) {
+[[nodiscard]] inline std::int32_t IDXGIOutput6_vslot_26_DuplicateOutput1(void* self, void* p0, std::uint32_t p1, std::uint32_t p2, const void* p3, void* p4) {
     using Fn = std::int32_t (*)(void*, void*, std::uint32_t, std::uint32_t, const void*, void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[26]));
     return function_ptr(self, p0, p1, p2, p3, p4);
 }
 
-// Slot 31; identity_ambiguous=true; ABI-equivalent=true.
-[[nodiscard]] inline void* IDXGIOutput5_vslot_31_abi_equivalent(void* self, std::uint32_t p0) {
+// Slot 27; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGIOutput6_vslot_27_GetDesc1(void* self, void* p0) {
+    using Fn = std::int32_t (*)(void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[27]));
+    return function_ptr(self, p0);
+}
+
+// Slot 28; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGIOutput6_vslot_28_CheckHardwareCompositionSupport(void* self, void* p0) {
+    using Fn = std::int32_t (*)(void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[28]));
+    return function_ptr(self, p0);
+}
+
+// Slot 33; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline void* IDXGIOutput6_vslot_33_GetHMonitor(void* self) {
+    using Fn = void* (*)(void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[33]));
+    return function_ptr(self);
+}
+
+// Slot 34; identity_ambiguous=true; ABI-equivalent=true.
+[[nodiscard]] inline void* IDXGIOutput6_vslot_34_abi_equivalent(void* self, std::uint32_t p0) {
     using Fn = void* (*)(void*, std::uint32_t);
     auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[31]));
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[34]));
+    return function_ptr(self, p0);
+}
+
+// Slot 3; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGIAdapterDWM_vslot_3_OpenKernelHandle(void* self, void* p0) {
+    using Fn = std::int32_t (*)(void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[3]));
     return function_ptr(self, p0);
 }
 
 // Slot 4; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t ATL__CComObject_class_CDXGIAdapter_vslot_4_CloseKernelHandle(void* self, void* p0) {
+[[nodiscard]] inline std::int32_t IDXGIAdapterDWM_vslot_4_CloseKernelHandle(void* self, void* p0) {
     using Fn = std::int32_t (*)(void*, void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[4]));
     return function_ptr(self, p0);
+}
+
+// Slot 5; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGIAdapterDWM_vslot_5_EnumOutputs2(void* self, std::uint32_t p0, std::uint32_t p1, void* p2) {
+    using Fn = std::int32_t (*)(void*, std::uint32_t, std::uint32_t, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[5]));
+    return function_ptr(self, p0, p1, p2);
 }
 
 // Slot 6; identity_ambiguous=false; ABI-equivalent=true.
@@ -1081,6 +897,398 @@ inline void CLockedFactoryChild_vslot_1_ReleaseLock(void* self) {
 }
 
 // Slot 3; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t CDestructionNotifier_vslot_3_RegisterDestructionCallback_3(void* self, void* p0, void* p1, void* p2) {
+    using Fn = std::int32_t (*)(void*, void*, void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[3]));
+    return function_ptr(self, p0, p1, p2);
+}
+
+// Slot 4; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t CDestructionNotifier_vslot_4_UnregisterDestructionCallback_3(void* self, std::uint32_t p0) {
+    using Fn = std::int32_t (*)(void*, std::uint32_t);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[4]));
+    return function_ptr(self, p0);
+}
+
+// Slot 0; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGIAdapter4_vslot_0_QueryInterface(void* self, const void* p0, void* p1) {
+    using Fn = std::int32_t (*)(void*, const void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[0]));
+    return function_ptr(self, p0, p1);
+}
+
+// Slot 1; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::uint32_t IDXGIAdapter4_vslot_1_AddRef(void* self) {
+    using Fn = std::uint32_t (*)(void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[1]));
+    return function_ptr(self);
+}
+
+// Slot 2; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::uint32_t IDXGIAdapter4_vslot_2_Release(void* self) {
+    using Fn = std::uint32_t (*)(void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[2]));
+    return function_ptr(self);
+}
+
+// Slot 3; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGIAdapter4_vslot_3_SetPrivateData(void* self, const void* p0, std::uint32_t p1, const void* p2) {
+    using Fn = std::int32_t (*)(void*, const void*, std::uint32_t, const void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[3]));
+    return function_ptr(self, p0, p1, p2);
+}
+
+// Slot 4; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGIAdapter4_vslot_4_SetPrivateDataInterface(void* self, const void* p0, const void* p1) {
+    using Fn = std::int32_t (*)(void*, const void*, const void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[4]));
+    return function_ptr(self, p0, p1);
+}
+
+// Slot 5; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGIAdapter4_vslot_5_GetPrivateData(void* self, const void* p0, void* p1, void* p2) {
+    using Fn = std::int32_t (*)(void*, const void*, void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[5]));
+    return function_ptr(self, p0, p1, p2);
+}
+
+// Slot 6; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGIAdapter4_vslot_6_GetParent(void* self, const void* p0, void* p1) {
+    using Fn = std::int32_t (*)(void*, const void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[6]));
+    return function_ptr(self, p0, p1);
+}
+
+// Slot 7; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGIAdapter4_vslot_7_EnumOutputs(void* self, std::uint32_t p0, void* p1) {
+    using Fn = std::int32_t (*)(void*, std::uint32_t, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[7]));
+    return function_ptr(self, p0, p1);
+}
+
+// Slot 8; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGIAdapter4_vslot_8_GetDesc(void* self, void* p0) {
+    using Fn = std::int32_t (*)(void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[8]));
+    return function_ptr(self, p0);
+}
+
+// Slot 9; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGIAdapter4_vslot_9_CheckInterfaceSupport(void* self, const void* p0, void* p1) {
+    using Fn = std::int32_t (*)(void*, const void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[9]));
+    return function_ptr(self, p0, p1);
+}
+
+// Slot 10; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGIAdapter4_vslot_10_GetDesc1(void* self, void* p0) {
+    using Fn = std::int32_t (*)(void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[10]));
+    return function_ptr(self, p0);
+}
+
+// Slot 11; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGIAdapter4_vslot_11_GetDesc2(void* self, void* p0) {
+    using Fn = std::int32_t (*)(void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[11]));
+    return function_ptr(self, p0);
+}
+
+// Slot 12; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGIAdapter4_vslot_12_RegisterHardwareContentProtectionTeardownStatusEvent(void* self, void* p0, void* p1) {
+    using Fn = std::int32_t (*)(void*, void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[12]));
+    return function_ptr(self, p0, p1);
+}
+
+// Slot 13; identity_ambiguous=false; ABI-equivalent=true.
+inline void IDXGIAdapter4_vslot_13_UnregisterHardwareContentProtectionTeardownStatus(void* self, std::uint32_t p0) {
+    using Fn = void (*)(void*, std::uint32_t);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[13]));
+    function_ptr(self, p0);
+}
+
+// Slot 16; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGIAdapter4_vslot_16_RegisterVideoMemoryBudgetChangeNotificationEvent(void* self, void* p0, void* p1) {
+    using Fn = std::int32_t (*)(void*, void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[16]));
+    return function_ptr(self, p0, p1);
+}
+
+// Slot 17; identity_ambiguous=false; ABI-equivalent=true.
+inline void IDXGIAdapter4_vslot_17_UnregisterVideoMemoryBudgetChangeNotification(void* self, std::uint32_t p0) {
+    using Fn = void (*)(void*, std::uint32_t);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[17]));
+    function_ptr(self, p0);
+}
+
+// Slot 18; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGIAdapter4_vslot_18_GetDesc3(void* self, void* p0) {
+    using Fn = std::int32_t (*)(void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[18]));
+    return function_ptr(self, p0);
+}
+
+// Slot 24; identity_ambiguous=true; ABI-equivalent=true.
+[[nodiscard]] inline void* IDXGIAdapter4_vslot_24_abi_equivalent(void* self, std::uint32_t p0) {
+    using Fn = void* (*)(void*, std::uint32_t);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[24]));
+    return function_ptr(self, p0);
+}
+
+// Slot 3; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGISwapChainTest_vslot_3_HasProxyFrontBufferSurface(void* self) {
+    using Fn = std::int32_t (*)(void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[3]));
+    return function_ptr(self);
+}
+
+// Slot 4; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGISwapChainTest_vslot_4_GetFrameStatisticsTest(void* self, void* p0) {
+    using Fn = std::int32_t (*)(void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[4]));
+    return function_ptr(self, p0);
+}
+
+// Slot 5; identity_ambiguous=false; ABI-equivalent=true.
+inline void IDXGISwapChainTest_vslot_5_EmulateXBOXBehavior(void* self, std::int32_t p0) {
+    using Fn = void (*)(void*, std::int32_t);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[5]));
+    function_ptr(self, p0);
+}
+
+// Slot 3; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGIDecodeSwapChain_vslot_3_PresentBuffer(void* self, std::uint32_t p0, std::uint32_t p1, std::uint32_t p2) {
+    using Fn = std::int32_t (*)(void*, std::uint32_t, std::uint32_t, std::uint32_t);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[3]));
+    return function_ptr(self, p0, p1, p2);
+}
+
+// Slot 4; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGIDecodeSwapChain_vslot_4_SetSourceRect(void* self, const void* p0) {
+    using Fn = std::int32_t (*)(void*, const void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[4]));
+    return function_ptr(self, p0);
+}
+
+// Slot 5; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGIDecodeSwapChain_vslot_5_SetTargetRect(void* self, const void* p0) {
+    using Fn = std::int32_t (*)(void*, const void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[5]));
+    return function_ptr(self, p0);
+}
+
+// Slot 6; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGIDecodeSwapChain_vslot_6_SetDestSize(void* self, std::uint32_t p0, std::uint32_t p1) {
+    using Fn = std::int32_t (*)(void*, std::uint32_t, std::uint32_t);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[6]));
+    return function_ptr(self, p0, p1);
+}
+
+// Slot 7; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGIDecodeSwapChain_vslot_7_GetSourceRect(void* self, void* p0) {
+    using Fn = std::int32_t (*)(void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[7]));
+    return function_ptr(self, p0);
+}
+
+// Slot 8; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGIDecodeSwapChain_vslot_8_GetTargetRect(void* self, void* p0) {
+    using Fn = std::int32_t (*)(void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[8]));
+    return function_ptr(self, p0);
+}
+
+// Slot 9; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGIDecodeSwapChain_vslot_9_GetDestSize(void* self, void* p0, void* p1) {
+    using Fn = std::int32_t (*)(void*, void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[9]));
+    return function_ptr(self, p0, p1);
+}
+
+// Slot 3; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGISwapChainInternal_vslot_3_AcquireBuffer(void* self, void* p0, std::uint32_t p1) {
+    using Fn = std::int32_t (*)(void*, void*, std::uint32_t);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[3]));
+    return function_ptr(self, p0, p1);
+}
+
+// Slot 4; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGISwapChainInternal_vslot_4_GetResourceParent(void* self, const void* p0, void* p1) {
+    using Fn = std::int32_t (*)(void*, const void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[4]));
+    return function_ptr(self, p0, p1);
+}
+
+// Slot 5; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGISwapChainInternal_vslot_5_GetCurrentCommandQueue(void* self, const void* p0, void* p1) {
+    using Fn = std::int32_t (*)(void*, const void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[5]));
+    return function_ptr(self, p0, p1);
+}
+
+// Slot 3; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGISwapChainMedia_vslot_3_GetFrameStatisticsMedia(void* self, void* p0) {
+    using Fn = std::int32_t (*)(void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[3]));
+    return function_ptr(self, p0);
+}
+
+// Slot 4; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGISwapChainMedia_vslot_4_SetPresentDuration(void* self, std::uint32_t p0) {
+    using Fn = std::int32_t (*)(void*, std::uint32_t);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[4]));
+    return function_ptr(self, p0);
+}
+
+// Slot 10; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGISwapChainPartner_vslot_10_GetFrameStatisticsPartner(void* self, void* p0) {
+    using Fn = std::int32_t (*)(void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[10]));
+    return function_ptr(self, p0);
+}
+
+// Slot 16; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGISwapChainDWM1_vslot_16_PresentDWM(void* self, std::uint32_t p0, std::uint32_t p1, std::uint32_t p2, const void* p3, std::uint32_t p4, const void* p5, void* p6, std::uint32_t p7) {
+    using Fn = std::int32_t (*)(void*, std::uint32_t, std::uint32_t, std::uint32_t, const void*, std::uint32_t, const void*, void*, std::uint32_t);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[16]));
+    return function_ptr(self, p0, p1, p2, p3, p4, p5, p6, p7);
+}
+
+// Slot 17; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGISwapChainDWM1_vslot_17_GetLogicalSurfaceHandle(void* self, void* p0) {
+    using Fn = std::int32_t (*)(void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[17]));
+    return function_ptr(self, p0);
+}
+
+// Slot 18; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGISwapChainDWM1_vslot_18_CheckDirectFlipSupport(void* self, std::uint32_t p0, void* p1, void* p2) {
+    using Fn = std::int32_t (*)(void*, std::uint32_t, void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[18]));
+    return function_ptr(self, p0, p1, p2);
+}
+
+// Slot 19; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGISwapChainDWM1_vslot_19_GetCompositionSurface(void* self, void* p0) {
+    using Fn = std::int32_t (*)(void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[19]));
+    return function_ptr(self, p0);
+}
+
+// Slot 20; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGISwapChainDWM1_vslot_20_GetFrameStatisticsDWM(void* self, void* p0) {
+    using Fn = std::int32_t (*)(void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[20]));
+    return function_ptr(self, p0);
+}
+
+// Slot 21; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGISwapChainDWM1_vslot_21_GetMultiplaneOverlayCaps(void* self, void* p0) {
+    using Fn = std::int32_t (*)(void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[21]));
+    return function_ptr(self, p0);
+}
+
+// Slot 22; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGISwapChainDWM1_vslot_22_CheckMultiplaneOverlaySupport(void* self, std::uint32_t p0, const void* p1, void* p2, void* p3) {
+    using Fn = std::int32_t (*)(void*, std::uint32_t, const void*, void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[22]));
+    return function_ptr(self, p0, p1, p2, p3);
+}
+
+// Slot 24; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGISwapChainDWM1_vslot_24_CheckPresentDurationSupport(void* self, std::uint32_t p0, void* p1, void* p2) {
+    using Fn = std::int32_t (*)(void*, std::uint32_t, void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[24]));
+    return function_ptr(self, p0, p1, p2);
+}
+
+// Slot 25; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGISwapChainDWM1_vslot_25_SetPrivateFrameDuration(void* self, std::uint32_t p0) {
+    using Fn = std::int32_t (*)(void*, std::uint32_t);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[25]));
+    return function_ptr(self, p0);
+}
+
+// Slot 26; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGISwapChainDWM1_vslot_26_SetHardwareProtection(void* self, std::int32_t p0) {
+    using Fn = std::int32_t (*)(void*, std::int32_t);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[26]));
+    return function_ptr(self, p0);
+}
+
+// Slot 27; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGISwapChainDWM1_vslot_27_GetHardwareProtection(void* self, void* p0) {
+    using Fn = std::int32_t (*)(void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[27]));
+    return function_ptr(self, p0);
+}
+
+// Slot 29; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGISwapChainDWM1_vslot_29_SwapBuffers(void* self, std::uint32_t p0, std::uint32_t p1) {
+    using Fn = std::int32_t (*)(void*, std::uint32_t, std::uint32_t);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[29]));
+    return function_ptr(self, p0, p1);
+}
+
+// Slot 30; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGISwapChainDWM1_vslot_30_CheckDwmVidPnOwnership(void* self, void* p0) {
+    using Fn = std::int32_t (*)(void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[30]));
+    return function_ptr(self, p0);
+}
+
+// Slot 3; identity_ambiguous=false; ABI-equivalent=true.
 [[nodiscard]] inline std::int32_t CDestructionNotifier_vslot_3_RegisterDestructionCallback_4(void* self, void* p0, void* p1, void* p2) {
     using Fn = std::int32_t (*)(void*, void*, void*, void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
@@ -1096,8 +1304,40 @@ inline void CLockedFactoryChild_vslot_1_ReleaseLock(void* self) {
     return function_ptr(self, p0);
 }
 
+// Slot 3; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::uint32_t IUseCounted2_vslot_3_UCAddUse(void* self) {
+    using Fn = std::uint32_t (*)(void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[3]));
+    return function_ptr(self);
+}
+
+// Slot 4; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::uint32_t IUseCounted2_vslot_4_UCReleaseUse(void* self) {
+    using Fn = std::uint32_t (*)(void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[4]));
+    return function_ptr(self);
+}
+
+// Slot 7; identity_ambiguous=false; ABI-equivalent=true.
+inline void IUseCounted2_vslot_7_UCDestroy(void* self) {
+    using Fn = void (*)(void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[7]));
+    function_ptr(self);
+}
+
+// Slot 8; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IUseCounted2_vslot_8_UCQueryInterface(void* self, std::uint32_t p0, const void* p1, void* p2) {
+    using Fn = std::int32_t (*)(void*, std::uint32_t, const void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[8]));
+    return function_ptr(self, p0, p1, p2);
+}
+
 // Slot 0; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t IDXGIAdapter3_vslot_0_QueryInterface(void* self, const void* p0, void* p1) {
+[[nodiscard]] inline std::int32_t IDXGISwapChain4_vslot_0_QueryInterface(void* self, const void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, const void*, void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[0]));
@@ -1105,7 +1345,7 @@ inline void CLockedFactoryChild_vslot_1_ReleaseLock(void* self) {
 }
 
 // Slot 1; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::uint32_t IDXGIAdapter3_vslot_1_AddRef(void* self) {
+[[nodiscard]] inline std::uint32_t IDXGISwapChain4_vslot_1_AddRef(void* self) {
     using Fn = std::uint32_t (*)(void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[1]));
@@ -1113,7 +1353,7 @@ inline void CLockedFactoryChild_vslot_1_ReleaseLock(void* self) {
 }
 
 // Slot 2; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::uint32_t IDXGIAdapter3_vslot_2_Release(void* self) {
+[[nodiscard]] inline std::uint32_t IDXGISwapChain4_vslot_2_Release(void* self) {
     using Fn = std::uint32_t (*)(void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[2]));
@@ -1121,7 +1361,7 @@ inline void CLockedFactoryChild_vslot_1_ReleaseLock(void* self) {
 }
 
 // Slot 3; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t IDXGIAdapter3_vslot_3_SetPrivateData(void* self, const void* p0, std::uint32_t p1, const void* p2) {
+[[nodiscard]] inline std::int32_t IDXGISwapChain4_vslot_3_SetPrivateData(void* self, const void* p0, std::uint32_t p1, const void* p2) {
     using Fn = std::int32_t (*)(void*, const void*, std::uint32_t, const void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[3]));
@@ -1129,107 +1369,267 @@ inline void CLockedFactoryChild_vslot_1_ReleaseLock(void* self) {
 }
 
 // Slot 4; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t IDXGIAdapter3_vslot_4_SetPrivateDataInterface(void* self, const void* p0, const void* p1) {
+[[nodiscard]] inline std::int32_t IDXGISwapChain4_vslot_4_SetPrivateDataInterface(void* self, const void* p0, const void* p1) {
     using Fn = std::int32_t (*)(void*, const void*, const void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[4]));
     return function_ptr(self, p0, p1);
 }
 
-// Slot 13; identity_ambiguous=false; ABI-equivalent=true.
-inline void IDXGIAdapter3_vslot_13_UnregisterHardwareContentProtectionTeardownStatus(void* self, std::uint32_t p0) {
-    using Fn = void (*)(void*, std::uint32_t);
+// Slot 5; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGISwapChain4_vslot_5_GetPrivateData(void* self, const void* p0, void* p1, void* p2) {
+    using Fn = std::int32_t (*)(void*, const void*, void*, void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[13]));
-    function_ptr(self, p0);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[5]));
+    return function_ptr(self, p0, p1, p2);
 }
 
-// Slot 16; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t IDXGIAdapter3_vslot_16_RegisterVideoMemoryBudgetChangeNotificationEvent(void* self, void* p0, void* p1) {
-    using Fn = std::int32_t (*)(void*, void*, void*);
+// Slot 6; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGISwapChain4_vslot_6_GetParent(void* self, const void* p0, void* p1) {
+    using Fn = std::int32_t (*)(void*, const void*, void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[16]));
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[6]));
     return function_ptr(self, p0, p1);
 }
 
+// Slot 8; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGISwapChain4_vslot_8_Present(void* self, std::uint32_t p0, std::uint32_t p1) {
+    using Fn = std::int32_t (*)(void*, std::uint32_t, std::uint32_t);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[8]));
+    return function_ptr(self, p0, p1);
+}
+
+// Slot 9; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGISwapChain4_vslot_9_GetBuffer(void* self, std::uint32_t p0, const void* p1, void* p2) {
+    using Fn = std::int32_t (*)(void*, std::uint32_t, const void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[9]));
+    return function_ptr(self, p0, p1, p2);
+}
+
+// Slot 10; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGISwapChain4_vslot_10_SetFullscreenState(void* self, std::int32_t p0, void* p1) {
+    using Fn = std::int32_t (*)(void*, std::int32_t, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[10]));
+    return function_ptr(self, p0, p1);
+}
+
+// Slot 11; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGISwapChain4_vslot_11_GetFullscreenState(void* self, void* p0, void* p1) {
+    using Fn = std::int32_t (*)(void*, void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[11]));
+    return function_ptr(self, p0, p1);
+}
+
+// Slot 12; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGISwapChain4_vslot_12_GetDesc(void* self, void* p0) {
+    using Fn = std::int32_t (*)(void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[12]));
+    return function_ptr(self, p0);
+}
+
+// Slot 14; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGISwapChain4_vslot_14_ResizeTarget(void* self, const void* p0) {
+    using Fn = std::int32_t (*)(void*, const void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[14]));
+    return function_ptr(self, p0);
+}
+
+// Slot 15; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGISwapChain4_vslot_15_GetContainingOutput(void* self, void* p0) {
+    using Fn = std::int32_t (*)(void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[15]));
+    return function_ptr(self, p0);
+}
+
+// Slot 16; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGISwapChain4_vslot_16_GetFrameStatistics(void* self, void* p0) {
+    using Fn = std::int32_t (*)(void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[16]));
+    return function_ptr(self, p0);
+}
+
 // Slot 17; identity_ambiguous=false; ABI-equivalent=true.
-inline void IDXGIAdapter3_vslot_17_UnregisterVideoMemoryBudgetChangeNotification(void* self, std::uint32_t p0) {
-    using Fn = void (*)(void*, std::uint32_t);
+[[nodiscard]] inline std::int32_t IDXGISwapChain4_vslot_17_GetLastPresentCount(void* self, void* p0) {
+    using Fn = std::int32_t (*)(void*, void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[17]));
-    function_ptr(self, p0);
+    return function_ptr(self, p0);
 }
 
-// Slot 23; identity_ambiguous=true; ABI-equivalent=true.
-[[nodiscard]] inline void* IDXGIAdapter3_vslot_23_abi_equivalent(void* self, std::uint32_t p0) {
-    using Fn = void* (*)(void*, std::uint32_t);
+// Slot 18; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGISwapChain4_vslot_18_GetDesc1(void* self, void* p0) {
+    using Fn = std::int32_t (*)(void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[18]));
+    return function_ptr(self, p0);
+}
+
+// Slot 19; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGISwapChain4_vslot_19_GetFullscreenDesc(void* self, void* p0) {
+    using Fn = std::int32_t (*)(void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[19]));
+    return function_ptr(self, p0);
+}
+
+// Slot 20; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGISwapChain4_vslot_20_GetHwnd(void* self, void* p0) {
+    using Fn = std::int32_t (*)(void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[20]));
+    return function_ptr(self, p0);
+}
+
+// Slot 21; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGISwapChain4_vslot_21_GetCoreWindow(void* self, const void* p0, void* p1) {
+    using Fn = std::int32_t (*)(void*, const void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[21]));
+    return function_ptr(self, p0, p1);
+}
+
+// Slot 22; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGISwapChain4_vslot_22_Present1(void* self, std::uint32_t p0, std::uint32_t p1, const void* p2) {
+    using Fn = std::int32_t (*)(void*, std::uint32_t, std::uint32_t, const void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[22]));
+    return function_ptr(self, p0, p1, p2);
+}
+
+// Slot 23; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGISwapChain4_vslot_23_IsTemporaryMonoSupported(void* self) {
+    using Fn = std::int32_t (*)(void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[23]));
+    return function_ptr(self);
+}
+
+// Slot 24; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGISwapChain4_vslot_24_GetRestrictToOutput(void* self, void* p0) {
+    using Fn = std::int32_t (*)(void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[24]));
     return function_ptr(self, p0);
 }
 
-// Slot 0; identity_ambiguous=true; ABI-equivalent=true.
-[[nodiscard]] inline void* CModule_vslot_0_abi_equivalent(void* self, std::uint32_t p0) {
+// Slot 25; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGISwapChain4_vslot_25_SetBackgroundColor(void* self, const void* p0) {
+    using Fn = std::int32_t (*)(void*, const void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[25]));
+    return function_ptr(self, p0);
+}
+
+// Slot 26; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGISwapChain4_vslot_26_GetBackgroundColor(void* self, void* p0) {
+    using Fn = std::int32_t (*)(void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[26]));
+    return function_ptr(self, p0);
+}
+
+// Slot 28; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGISwapChain4_vslot_28_GetRotation(void* self, void* p0) {
+    using Fn = std::int32_t (*)(void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[28]));
+    return function_ptr(self, p0);
+}
+
+// Slot 29; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGISwapChain4_vslot_29_SetSourceSize(void* self, std::uint32_t p0, std::uint32_t p1) {
+    using Fn = std::int32_t (*)(void*, std::uint32_t, std::uint32_t);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[29]));
+    return function_ptr(self, p0, p1);
+}
+
+// Slot 30; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGISwapChain4_vslot_30_GetSourceSize(void* self, void* p0, void* p1) {
+    using Fn = std::int32_t (*)(void*, void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[30]));
+    return function_ptr(self, p0, p1);
+}
+
+// Slot 31; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGISwapChain4_vslot_31_SetMaximumFrameLatency(void* self, std::uint32_t p0) {
+    using Fn = std::int32_t (*)(void*, std::uint32_t);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[31]));
+    return function_ptr(self, p0);
+}
+
+// Slot 32; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGISwapChain4_vslot_32_GetMaximumFrameLatency(void* self, void* p0) {
+    using Fn = std::int32_t (*)(void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[32]));
+    return function_ptr(self, p0);
+}
+
+// Slot 33; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline void* IDXGISwapChain4_vslot_33_GetFrameLatencyWaitableObject(void* self) {
+    using Fn = void* (*)(void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[33]));
+    return function_ptr(self);
+}
+
+// Slot 34; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGISwapChain4_vslot_34_SetMatrixTransform(void* self, const void* p0) {
+    using Fn = std::int32_t (*)(void*, const void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[34]));
+    return function_ptr(self, p0);
+}
+
+// Slot 35; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGISwapChain4_vslot_35_GetMatrixTransform(void* self, void* p0) {
+    using Fn = std::int32_t (*)(void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[35]));
+    return function_ptr(self, p0);
+}
+
+// Slot 36; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::uint32_t IDXGISwapChain4_vslot_36_GetCurrentBackBufferIndex(void* self) {
+    using Fn = std::uint32_t (*)(void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[36]));
+    return function_ptr(self);
+}
+
+// Slot 41; identity_ambiguous=true; ABI-equivalent=true.
+[[nodiscard]] inline void* IDXGISwapChain4_vslot_41_abi_equivalent(void* self, std::uint32_t p0) {
     using Fn = void* (*)(void*, std::uint32_t);
     auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[0]));
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[41]));
     return function_ptr(self, p0);
 }
 
-// Slot 1; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t CModule_vslot_1_Lock(void* self) {
+// Slot 42; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGISwapChain4_vslot_42_LUCCompleteLayerConstruction(void* self) {
     using Fn = std::int32_t (*)(void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[1]));
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[42]));
     return function_ptr(self);
 }
 
-// Slot 2; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t CModule_vslot_2_Unlock(void* self) {
-    using Fn = std::int32_t (*)(void*);
+// Slot 43; identity_ambiguous=false; ABI-equivalent=true.
+inline void IDXGISwapChain4_vslot_43_LUCBeginLayerDestruction(void* self) {
+    using Fn = void (*)(void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[2]));
-    return function_ptr(self);
-}
-
-// Slot 3; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t CModule_vslot_3_GetLockCount(void* self) {
-    using Fn = std::int32_t (*)(void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[3]));
-    return function_ptr(self);
-}
-
-// Slot 4; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t CModule_vslot_4_GetGITPtr(void* self, void* p0) {
-    using Fn = std::int32_t (*)(void*, void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[4]));
-    return function_ptr(self, p0);
-}
-
-// Slot 5; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t CModule_vslot_5_AddCommonRGSReplacements(void* self, void* p0) {
-    using Fn = std::int32_t (*)(void*, void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[5]));
-    return function_ptr(self, p0);
-}
-
-// Slot 1; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline bool ThreadAffinitizedWorkerThread_enum_ProxyWindowCommands_vslot_1_ShouldExitThread(void* self) {
-    using Fn = bool (*)(void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[1]));
-    return function_ptr(self);
-}
-
-// Slot 1; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline bool ThreadAffinitizedWorkerThread_enum_MUTEX_COMMANDS_vslot_1_ShouldExitThread(void* self) {
-    using Fn = bool (*)(void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[1]));
-    return function_ptr(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[43]));
+    function_ptr(self);
 }
 
 // Slot 0; identity_ambiguous=false; ABI-equivalent=true.
@@ -1265,22 +1665,6 @@ inline void IDXGIAdapter3_vslot_17_UnregisterVideoMemoryBudgetChangeNotification
 }
 
 // Slot 0; identity_ambiguous=true; ABI-equivalent=true.
-[[nodiscard]] inline void* std__logic_error_vslot_0_abi_equivalent(void* self, std::uint32_t p0) {
-    using Fn = void* (*)(void*, std::uint32_t);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[0]));
-    return function_ptr(self, p0);
-}
-
-// Slot 1; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline const void* std__logic_error_vslot_1_what(const void* self) {
-    using Fn = const void* (*)(const void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[1]));
-    return function_ptr(self);
-}
-
-// Slot 0; identity_ambiguous=true; ABI-equivalent=true.
 [[nodiscard]] inline void* std__length_error_vslot_0_abi_equivalent(void* self, std::uint32_t p0) {
     using Fn = void* (*)(void*, std::uint32_t);
     auto table = *reinterpret_cast<const void* const* const*>(self);
@@ -1290,22 +1674,6 @@ inline void IDXGIAdapter3_vslot_17_UnregisterVideoMemoryBudgetChangeNotification
 
 // Slot 1; identity_ambiguous=false; ABI-equivalent=true.
 [[nodiscard]] inline const void* std__length_error_vslot_1_what(const void* self) {
-    using Fn = const void* (*)(const void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[1]));
-    return function_ptr(self);
-}
-
-// Slot 0; identity_ambiguous=true; ABI-equivalent=true.
-[[nodiscard]] inline void* std__out_of_range_vslot_0_abi_equivalent(void* self, std::uint32_t p0) {
-    using Fn = void* (*)(void*, std::uint32_t);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[0]));
-    return function_ptr(self, p0);
-}
-
-// Slot 1; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline const void* std__out_of_range_vslot_1_what(const void* self) {
     using Fn = const void* (*)(const void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[1]));
@@ -1481,19 +1849,211 @@ inline void IDXGIAdapter3_vslot_17_UnregisterVideoMemoryBudgetChangeNotification
 }
 
 // Slot 0; identity_ambiguous=false; ABI-equivalent=true.
-inline void CLockedFactoryChild_vslot_0_TakeLock_2(void* self) {
-    using Fn = void (*)(void*);
+[[nodiscard]] inline std::int32_t TComObject_class_CD3D12DeviceTemplate_struct_ID3D12Device__struct_ID3D12DeviceT_ce79ff0bf97dbf82_vslot_0_QueryInterface(void* self, const void* p0, void* p1) {
+    using Fn = std::int32_t (*)(void*, const void*, void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[0]));
-    function_ptr(self);
+    return function_ptr(self, p0, p1);
 }
 
 // Slot 1; identity_ambiguous=false; ABI-equivalent=true.
-inline void CLockedFactoryChild_vslot_1_ReleaseLock_2(void* self) {
-    using Fn = void (*)(void*);
+[[nodiscard]] inline std::uint32_t TComObject_class_CD3D12DeviceTemplate_struct_ID3D12Device__struct_ID3D12DeviceT_ce79ff0bf97dbf82_vslot_1_AddRef(void* self) {
+    using Fn = std::uint32_t (*)(void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[1]));
-    function_ptr(self);
+    return function_ptr(self);
+}
+
+// Slot 2; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::uint32_t TComObject_class_CD3D12DeviceTemplate_struct_ID3D12Device__struct_ID3D12DeviceT_ce79ff0bf97dbf82_vslot_2_Release(void* self) {
+    using Fn = std::uint32_t (*)(void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[2]));
+    return function_ptr(self);
+}
+
+// Slot 3; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t TComObject_class_CD3D12DeviceTemplate_struct_ID3D12Device__struct_ID3D12DeviceT_ce79ff0bf97dbf82_vslot_3_Present(void* self, const void* p0, std::uint32_t p1, void* p2, void* p3, std::uint32_t p4, std::uint32_t p5, void* p6) {
+    using Fn = std::int32_t (*)(void*, const void*, std::uint32_t, void*, void*, std::uint32_t, std::uint32_t, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[3]));
+    return function_ptr(self, p0, p1, p2, p3, p4, p5, p6);
+}
+
+// Slot 6; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t TComObject_class_CD3D12DeviceTemplate_struct_ID3D12Device__struct_ID3D12DeviceT_ce79ff0bf97dbf82_vslot_6_CreateSurfaceInternal(void* self, void* p0, void* p1, void* p2, const void* p3, std::uint32_t p4, std::uint32_t p5, std::uint32_t p6, std::uint32_t p7, void* p8, void* p9) {
+    using Fn = std::int32_t (*)(void*, void*, void*, void*, const void*, std::uint32_t, std::uint32_t, std::uint32_t, std::uint32_t, void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[6]));
+    return function_ptr(self, p0, p1, p2, p3, p4, p5, p6, p7, p8, p9);
+}
+
+// Slot 8; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t TComObject_class_CD3D12DeviceTemplate_struct_ID3D12Device__struct_ID3D12DeviceT_ce79ff0bf97dbf82_vslot_8_SetDisplayMode(void* self, void* p0) {
+    using Fn = std::int32_t (*)(void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[8]));
+    return function_ptr(self, p0);
+}
+
+// Slot 9; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t TComObject_class_CD3D12DeviceTemplate_struct_ID3D12Device__struct_ID3D12DeviceT_ce79ff0bf97dbf82_vslot_9_GetGammaCaps(void* self, void* p0) {
+    using Fn = std::int32_t (*)(void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[9]));
+    return function_ptr(self, p0);
+}
+
+// Slot 10; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t TComObject_class_CD3D12DeviceTemplate_struct_ID3D12Device__struct_ID3D12DeviceT_ce79ff0bf97dbf82_vslot_10_OpenSharedResource(void* self, void* p0, std::int32_t p1, const void* p2, void* p3) {
+    using Fn = std::int32_t (*)(void*, void*, std::int32_t, const void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[10]));
+    return function_ptr(self, p0, p1, p2, p3);
+}
+
+// Slot 14; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t TComObject_class_CD3D12DeviceTemplate_struct_ID3D12Device__struct_ID3D12DeviceT_ce79ff0bf97dbf82_vslot_14_Flush(void* self, std::uint32_t p0) {
+    using Fn = std::int32_t (*)(void*, std::uint32_t);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[14]));
+    return function_ptr(self, p0);
+}
+
+// Slot 15; identity_ambiguous=false; ABI-equivalent=true.
+inline void TComObject_class_CD3D12DeviceTemplate_struct_ID3D12Device__struct_ID3D12DeviceT_ce79ff0bf97dbf82_vslot_15_AcquireResource(void* self, void* p0) {
+    using Fn = void (*)(void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[15]));
+    function_ptr(self, p0);
+}
+
+// Slot 18; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t TComObject_class_CD3D12DeviceTemplate_struct_ID3D12Device__struct_ID3D12DeviceT_ce79ff0bf97dbf82_vslot_18_GetDesc(void* self, void* p0, void* p1, void* p2) {
+    using Fn = std::int32_t (*)(void*, void*, void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[18]));
+    return function_ptr(self, p0, p1, p2);
+}
+
+// Slot 21; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t TComObject_class_CD3D12DeviceTemplate_struct_ID3D12Device__struct_ID3D12DeviceT_ce79ff0bf97dbf82_vslot_21_CheckDirectFlipSupport(void* self, std::uint32_t p0, void* p1, void* p2, void* p3) {
+    using Fn = std::int32_t (*)(void*, std::uint32_t, void*, void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[21]));
+    return function_ptr(self, p0, p1, p2, p3);
+}
+
+// Slot 22; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t TComObject_class_CD3D12DeviceTemplate_struct_ID3D12Device__struct_ID3D12DeviceT_ce79ff0bf97dbf82_vslot_22_GetDeviceRemovedReason(void* self) {
+    using Fn = std::int32_t (*)(void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[22]));
+    return function_ptr(self);
+}
+
+// Slot 23; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline void* TComObject_class_CD3D12DeviceTemplate_struct_ID3D12Device__struct_ID3D12DeviceT_ce79ff0bf97dbf82_vslot_23_GetFlipExSemaphoreHandle(void* self) {
+    using Fn = void* (*)(void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[23]));
+    return function_ptr(self);
+}
+
+// Slot 27; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t TComObject_class_CD3D12DeviceTemplate_struct_ID3D12Device__struct_ID3D12DeviceT_ce79ff0bf97dbf82_vslot_27_GetMultiplaneOverlayCaps(void* self, std::uint32_t p0, void* p1, void* p2) {
+    using Fn = std::int32_t (*)(void*, std::uint32_t, void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[27]));
+    return function_ptr(self, p0, p1, p2);
+}
+
+// Slot 28; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t TComObject_class_CD3D12DeviceTemplate_struct_ID3D12Device__struct_ID3D12DeviceT_ce79ff0bf97dbf82_vslot_28_GetMultiplaneOverlayGroupCaps(void* self, std::uint32_t p0, std::uint32_t p1, void* p2) {
+    using Fn = std::int32_t (*)(void*, std::uint32_t, std::uint32_t, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[28]));
+    return function_ptr(self, p0, p1, p2);
+}
+
+// Slot 29; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t TComObject_class_CD3D12DeviceTemplate_struct_ID3D12Device__struct_ID3D12DeviceT_ce79ff0bf97dbf82_vslot_29_CheckMultiplaneOverlaySupport(void* self, void* p0, std::uint32_t p1, const void* p2, void* p3, void* p4, void* p5) {
+    using Fn = std::int32_t (*)(void*, void*, std::uint32_t, const void*, void*, void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[29]));
+    return function_ptr(self, p0, p1, p2, p3, p4, p5);
+}
+
+// Slot 31; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t TComObject_class_CD3D12DeviceTemplate_struct_ID3D12Device__struct_ID3D12DeviceT_ce79ff0bf97dbf82_vslot_31_OpenSharedResource1(void* self, void* p0, const void* p1, void* p2) {
+    using Fn = std::int32_t (*)(void*, void*, const void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[31]));
+    return function_ptr(self, p0, p1, p2);
+}
+
+// Slot 32; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t TComObject_class_CD3D12DeviceTemplate_struct_ID3D12Device__struct_ID3D12DeviceT_ce79ff0bf97dbf82_vslot_32_CheckPresentDurationSupport(void* self, std::uint32_t p0, std::uint32_t p1, void* p2, void* p3) {
+    using Fn = std::int32_t (*)(void*, std::uint32_t, std::uint32_t, void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[32]));
+    return function_ptr(self, p0, p1, p2, p3);
+}
+
+// Slot 33; identity_ambiguous=false; ABI-equivalent=true.
+inline void TComObject_class_CD3D12DeviceTemplate_struct_ID3D12Device__struct_ID3D12DeviceT_ce79ff0bf97dbf82_vslot_33_RemoveDevice(void* self, std::int32_t p0) {
+    using Fn = void (*)(void*, std::int32_t);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[33]));
+    function_ptr(self, p0);
+}
+
+// Slot 36; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t TComObject_class_CD3D12DeviceTemplate_struct_ID3D12Device__struct_ID3D12DeviceT_ce79ff0bf97dbf82_vslot_36_DriverSupportsOverlays(void* self) {
+    using Fn = std::int32_t (*)(void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[36]));
+    return function_ptr(self);
+}
+
+// Slot 41; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t TComObject_class_CD3D12DeviceTemplate_struct_ID3D12Device__struct_ID3D12DeviceT_ce79ff0bf97dbf82_vslot_41_IsXBOX(void* self) {
+    using Fn = std::int32_t (*)(void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[41]));
+    return function_ptr(self);
+}
+
+// Slot 42; identity_ambiguous=false; ABI-equivalent=true.
+inline void TComObject_class_CD3D12DeviceTemplate_struct_ID3D12Device__struct_ID3D12DeviceT_ce79ff0bf97dbf82_vslot_42_GetHardwareProtectionCaps(void* self, void* p0, void* p1) {
+    using Fn = void (*)(void*, void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[42]));
+    function_ptr(self, p0, p1);
+}
+
+// Slot 44; identity_ambiguous=false; ABI-equivalent=true.
+inline void TComObject_class_CD3D12DeviceTemplate_struct_ID3D12Device__struct_ID3D12DeviceT_ce79ff0bf97dbf82_vslot_44_ResolveSharedResource(void* self, void* p0) {
+    using Fn = void (*)(void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[44]));
+    function_ptr(self, p0);
+}
+
+// Slot 47; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t TComObject_class_CD3D12DeviceTemplate_struct_ID3D12Device__struct_ID3D12DeviceT_ce79ff0bf97dbf82_vslot_47_OpenFence(void* self, void* p0, void* p1) {
+    using Fn = std::int32_t (*)(void*, void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[47]));
+    return function_ptr(self, p0, p1);
+}
+
+// Slot 50; identity_ambiguous=true; ABI-equivalent=true.
+[[nodiscard]] inline void* TComObject_class_CD3D12DeviceTemplate_struct_ID3D12Device__struct_ID3D12DeviceT_ce79ff0bf97dbf82_vslot_50_abi_equivalent(void* self, std::uint32_t p0) {
+    using Fn = void* (*)(void*, std::uint32_t);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[50]));
+    return function_ptr(self, p0);
 }
 
 // Slot 0; identity_ambiguous=false; ABI-equivalent=true.
@@ -1568,6 +2128,342 @@ inline void CPublicUseCountWatcher_vslot_7_UCDestroy(void* self) {
     return function_ptr(self, p0, p1, p2);
 }
 
+// Slot 0; identity_ambiguous=false; ABI-equivalent=true.
+inline void CLockedFactoryChild_vslot_0_TakeLock_2(void* self) {
+    using Fn = void (*)(void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[0]));
+    function_ptr(self);
+}
+
+// Slot 1; identity_ambiguous=false; ABI-equivalent=true.
+inline void CLockedFactoryChild_vslot_1_ReleaseLock_2(void* self) {
+    using Fn = void (*)(void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[1]));
+    function_ptr(self);
+}
+
+// Slot 0; identity_ambiguous=false; ABI-equivalent=true.
+inline void CLockedIndirectFactoryChild_class_CDXGIAdapter_vslot_0_TakeLock_2(void* self) {
+    using Fn = void (*)(void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[0]));
+    function_ptr(self);
+}
+
+// Slot 1; identity_ambiguous=false; ABI-equivalent=true.
+inline void CLockedIndirectFactoryChild_class_CDXGIAdapter_vslot_1_ReleaseLock_2(void* self) {
+    using Fn = void (*)(void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[1]));
+    function_ptr(self);
+}
+
+// Slot 3; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGIOutputPartner_vslot_3_ModifyGammaControl_2(void* self, const void* p0, const void* p1) {
+    using Fn = std::int32_t (*)(void*, const void*, const void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[3]));
+    return function_ptr(self, p0, p1);
+}
+
+// Slot 3; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGIOutputDWM_vslot_3_HasDDAClient_2(void* self) {
+    using Fn = std::int32_t (*)(void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[3]));
+    return function_ptr(self);
+}
+
+// Slot 4; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGIOutputDWM_vslot_4_GetDesc_2(void* self, void* p0) {
+    using Fn = std::int32_t (*)(void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[4]));
+    return function_ptr(self, p0);
+}
+
+// Slot 5; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGIOutputDWM_vslot_5_FindClosestMatchingModeFromDesktop_2(void* self, const void* p0, void* p1, void* p2) {
+    using Fn = std::int32_t (*)(void*, const void*, void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[5]));
+    return function_ptr(self, p0, p1, p2);
+}
+
+// Slot 6; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGIOutputDWM_vslot_6_WaitForVBlankOrObjects_2(void* self, std::uint32_t p0, const void* p1) {
+    using Fn = std::int32_t (*)(void*, std::uint32_t, const void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[6]));
+    return function_ptr(self, p0, p1);
+}
+
+// Slot 7; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGIOutputDWM_vslot_7_SetSyncRefreshCountWaitTarget_2(void* self, std::uint32_t p0) {
+    using Fn = std::int32_t (*)(void*, std::uint32_t);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[7]));
+    return function_ptr(self, p0);
+}
+
+// Slot 8; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGIOutputDWM_vslot_8_GetFrameStatisticsDWM_2(void* self, void* p0) {
+    using Fn = std::int32_t (*)(void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[8]));
+    return function_ptr(self, p0);
+}
+
+// Slot 9; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGIOutputDWM_vslot_9_GetVBlankEvent_2(void* self, void* p0) {
+    using Fn = std::int32_t (*)(void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[9]));
+    return function_ptr(self, p0);
+}
+
+// Slot 10; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGIOutputDWM_vslot_10_IsIndependentFlipSupported_2(void* self) {
+    using Fn = std::int32_t (*)(void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[10]));
+    return function_ptr(self);
+}
+
+// Slot 11; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGIOutputDWM_vslot_11_GetMultiplaneOverlayCaps_2(void* self, void* p0, void* p1) {
+    using Fn = std::int32_t (*)(void*, void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[11]));
+    return function_ptr(self, p0, p1);
+}
+
+// Slot 3; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t CDestructionNotifier_vslot_3_RegisterDestructionCallback_5(void* self, void* p0, void* p1, void* p2) {
+    using Fn = std::int32_t (*)(void*, void*, void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[3]));
+    return function_ptr(self, p0, p1, p2);
+}
+
+// Slot 4; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t CDestructionNotifier_vslot_4_UnregisterDestructionCallback_5(void* self, std::uint32_t p0) {
+    using Fn = std::int32_t (*)(void*, std::uint32_t);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[4]));
+    return function_ptr(self, p0);
+}
+
+// Slot 0; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGIOutput6_vslot_0_QueryInterface_2(void* self, const void* p0, void* p1) {
+    using Fn = std::int32_t (*)(void*, const void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[0]));
+    return function_ptr(self, p0, p1);
+}
+
+// Slot 1; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::uint32_t IDXGIOutput6_vslot_1_AddRef_2(void* self) {
+    using Fn = std::uint32_t (*)(void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[1]));
+    return function_ptr(self);
+}
+
+// Slot 2; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::uint32_t IDXGIOutput6_vslot_2_Release_2(void* self) {
+    using Fn = std::uint32_t (*)(void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[2]));
+    return function_ptr(self);
+}
+
+// Slot 3; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGIOutput6_vslot_3_SetPrivateData_2(void* self, const void* p0, std::uint32_t p1, const void* p2) {
+    using Fn = std::int32_t (*)(void*, const void*, std::uint32_t, const void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[3]));
+    return function_ptr(self, p0, p1, p2);
+}
+
+// Slot 4; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGIOutput6_vslot_4_SetPrivateDataInterface_2(void* self, const void* p0, const void* p1) {
+    using Fn = std::int32_t (*)(void*, const void*, const void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[4]));
+    return function_ptr(self, p0, p1);
+}
+
+// Slot 5; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGIOutput6_vslot_5_GetPrivateData_2(void* self, const void* p0, void* p1, void* p2) {
+    using Fn = std::int32_t (*)(void*, const void*, void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[5]));
+    return function_ptr(self, p0, p1, p2);
+}
+
+// Slot 6; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGIOutput6_vslot_6_GetParent_2(void* self, const void* p0, void* p1) {
+    using Fn = std::int32_t (*)(void*, const void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[6]));
+    return function_ptr(self, p0, p1);
+}
+
+// Slot 7; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGIOutput6_vslot_7_GetDesc_2(void* self, void* p0) {
+    using Fn = std::int32_t (*)(void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[7]));
+    return function_ptr(self, p0);
+}
+
+// Slot 9; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGIOutput6_vslot_9_FindClosestMatchingMode_2(void* self, const void* p0, void* p1, void* p2) {
+    using Fn = std::int32_t (*)(void*, const void*, void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[9]));
+    return function_ptr(self, p0, p1, p2);
+}
+
+// Slot 10; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGIOutput6_vslot_10_WaitForVBlank_2(void* self) {
+    using Fn = std::int32_t (*)(void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[10]));
+    return function_ptr(self);
+}
+
+// Slot 11; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGIOutput6_vslot_11_TakeOwnership_2(void* self, void* p0, std::int32_t p1) {
+    using Fn = std::int32_t (*)(void*, void*, std::int32_t);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[11]));
+    return function_ptr(self, p0, p1);
+}
+
+// Slot 12; identity_ambiguous=false; ABI-equivalent=true.
+inline void IDXGIOutput6_vslot_12_ReleaseOwnership_2(void* self) {
+    using Fn = void (*)(void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[12]));
+    function_ptr(self);
+}
+
+// Slot 13; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGIOutput6_vslot_13_GetGammaControlCapabilities_2(void* self, void* p0) {
+    using Fn = std::int32_t (*)(void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[13]));
+    return function_ptr(self, p0);
+}
+
+// Slot 14; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGIOutput6_vslot_14_SetGammaControl_2(void* self, const void* p0) {
+    using Fn = std::int32_t (*)(void*, const void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[14]));
+    return function_ptr(self, p0);
+}
+
+// Slot 15; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGIOutput6_vslot_15_GetGammaControl_2(void* self, void* p0) {
+    using Fn = std::int32_t (*)(void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[15]));
+    return function_ptr(self, p0);
+}
+
+// Slot 16; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGIOutput6_vslot_16_SetDisplaySurface_2(void* self, void* p0) {
+    using Fn = std::int32_t (*)(void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[16]));
+    return function_ptr(self, p0);
+}
+
+// Slot 17; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGIOutput6_vslot_17_GetDisplaySurfaceData_2(void* self, void* p0) {
+    using Fn = std::int32_t (*)(void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[17]));
+    return function_ptr(self, p0);
+}
+
+// Slot 18; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGIOutput6_vslot_18_GetFrameStatistics_2(void* self, void* p0) {
+    using Fn = std::int32_t (*)(void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[18]));
+    return function_ptr(self, p0);
+}
+
+// Slot 20; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGIOutput6_vslot_20_FindClosestMatchingMode1_2(void* self, const void* p0, void* p1, void* p2) {
+    using Fn = std::int32_t (*)(void*, const void*, void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[20]));
+    return function_ptr(self, p0, p1, p2);
+}
+
+// Slot 21; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGIOutput6_vslot_21_GetDisplaySurfaceData1_2(void* self, void* p0) {
+    using Fn = std::int32_t (*)(void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[21]));
+    return function_ptr(self, p0);
+}
+
+// Slot 22; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGIOutput6_vslot_22_DuplicateOutput_2(void* self, void* p0, void* p1) {
+    using Fn = std::int32_t (*)(void*, void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[22]));
+    return function_ptr(self, p0, p1);
+}
+
+// Slot 26; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGIOutput6_vslot_26_DuplicateOutput1_2(void* self, void* p0, std::uint32_t p1, std::uint32_t p2, const void* p3, void* p4) {
+    using Fn = std::int32_t (*)(void*, void*, std::uint32_t, std::uint32_t, const void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[26]));
+    return function_ptr(self, p0, p1, p2, p3, p4);
+}
+
+// Slot 27; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGIOutput6_vslot_27_GetDesc1_2(void* self, void* p0) {
+    using Fn = std::int32_t (*)(void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[27]));
+    return function_ptr(self, p0);
+}
+
+// Slot 28; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGIOutput6_vslot_28_CheckHardwareCompositionSupport_2(void* self, void* p0) {
+    using Fn = std::int32_t (*)(void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[28]));
+    return function_ptr(self, p0);
+}
+
+// Slot 33; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline void* IDXGIOutput6_vslot_33_GetHMonitor_2(void* self) {
+    using Fn = void* (*)(void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[33]));
+    return function_ptr(self);
+}
+
+// Slot 34; identity_ambiguous=true; ABI-equivalent=true.
+[[nodiscard]] inline void* IDXGIOutput6_vslot_34_abi_equivalent_2(void* self, std::uint32_t p0) {
+    using Fn = void* (*)(void*, std::uint32_t);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[34]));
+    return function_ptr(self, p0);
+}
+
 // Slot 0; identity_ambiguous=true; ABI-equivalent=true.
 [[nodiscard]] inline void* com_error_vslot_0_abi_equivalent(void* self, std::uint32_t p0) {
     using Fn = void* (*)(void*, std::uint32_t);
@@ -1593,7 +2489,7 @@ inline void ATL__CComObject_class_CDXGIOutputDuplication_vslot_1_ReleaseLock(voi
 }
 
 // Slot 3; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t CDestructionNotifier_vslot_3_RegisterDestructionCallback_5(void* self, void* p0, void* p1, void* p2) {
+[[nodiscard]] inline std::int32_t CDestructionNotifier_vslot_3_RegisterDestructionCallback_6(void* self, void* p0, void* p1, void* p2) {
     using Fn = std::int32_t (*)(void*, void*, void*, void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[3]));
@@ -1601,7 +2497,7 @@ inline void ATL__CComObject_class_CDXGIOutputDuplication_vslot_1_ReleaseLock(voi
 }
 
 // Slot 4; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t CDestructionNotifier_vslot_4_UnregisterDestructionCallback_5(void* self, std::uint32_t p0) {
+[[nodiscard]] inline std::int32_t CDestructionNotifier_vslot_4_UnregisterDestructionCallback_6(void* self, std::uint32_t p0) {
     using Fn = std::int32_t (*)(void*, std::uint32_t);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[4]));
@@ -1856,140 +2752,140 @@ inline void CSourceBitsExistingDXGISurface_vslot_3_GetDesc(void* self, void* p0)
     return function_ptr(self, p0, p1, p2, p3);
 }
 
-// Slot 16; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t CD3D12DeviceTemplate_struct_ID3D12Device__struct_ID3D12DeviceTest__struct_ID3D1_cfb5482dbd84d94a_vslot_16_DestroyTrackedFence(void* self, void* p0) {
-    using Fn = std::int32_t (*)(void*, void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[16]));
-    return function_ptr(self, p0);
-}
-
-// Slot 17; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t CD3D12DeviceTemplate_struct_ID3D12Device__struct_ID3D12DeviceTest__struct_ID3D1_cfb5482dbd84d94a_vslot_17_Flush(void* self, std::uint32_t p0) {
+// Slot 14; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t CD3D12DeviceTemplate_struct_ID3D12Device__struct_ID3D12DeviceTest__struct_ID3D1_cfb5482dbd84d94a_vslot_14_Flush(void* self, std::uint32_t p0) {
     using Fn = std::int32_t (*)(void*, std::uint32_t);
     auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[17]));
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[14]));
     return function_ptr(self, p0);
 }
 
-// Slot 18; identity_ambiguous=false; ABI-equivalent=true.
-inline void CD3D12DeviceTemplate_struct_ID3D12Device__struct_ID3D12DeviceTest__struct_ID3D1_cfb5482dbd84d94a_vslot_18_AcquireResource(void* self, void* p0) {
+// Slot 15; identity_ambiguous=false; ABI-equivalent=true.
+inline void CD3D12DeviceTemplate_struct_ID3D12Device__struct_ID3D12DeviceTest__struct_ID3D1_cfb5482dbd84d94a_vslot_15_AcquireResource(void* self, void* p0) {
     using Fn = void (*)(void*, void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[18]));
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[15]));
     function_ptr(self, p0);
 }
 
-// Slot 21; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t CD3D12DeviceTemplate_struct_ID3D12Device__struct_ID3D12DeviceTest__struct_ID3D1_cfb5482dbd84d94a_vslot_21_GetDesc(void* self, void* p0, void* p1, void* p2) {
+// Slot 18; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t CD3D12DeviceTemplate_struct_ID3D12Device__struct_ID3D12DeviceTest__struct_ID3D1_cfb5482dbd84d94a_vslot_18_GetDesc(void* self, void* p0, void* p1, void* p2) {
     using Fn = std::int32_t (*)(void*, void*, void*, void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[21]));
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[18]));
     return function_ptr(self, p0, p1, p2);
 }
 
-// Slot 24; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t CD3D12DeviceTemplate_struct_ID3D12Device__struct_ID3D12DeviceTest__struct_ID3D1_cfb5482dbd84d94a_vslot_24_CheckDirectFlipSupport(void* self, std::uint32_t p0, void* p1, void* p2, void* p3) {
+// Slot 21; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t CD3D12DeviceTemplate_struct_ID3D12Device__struct_ID3D12DeviceTest__struct_ID3D1_cfb5482dbd84d94a_vslot_21_CheckDirectFlipSupport(void* self, std::uint32_t p0, void* p1, void* p2, void* p3) {
     using Fn = std::int32_t (*)(void*, std::uint32_t, void*, void*, void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[24]));
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[21]));
     return function_ptr(self, p0, p1, p2, p3);
 }
 
-// Slot 25; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t CD3D12DeviceTemplate_struct_ID3D12Device__struct_ID3D12DeviceTest__struct_ID3D1_cfb5482dbd84d94a_vslot_25_GetDeviceRemovedReason(void* self) {
+// Slot 22; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t CD3D12DeviceTemplate_struct_ID3D12Device__struct_ID3D12DeviceTest__struct_ID3D1_cfb5482dbd84d94a_vslot_22_GetDeviceRemovedReason(void* self) {
     using Fn = std::int32_t (*)(void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[25]));
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[22]));
     return function_ptr(self);
 }
 
-// Slot 26; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline void* CD3D12DeviceTemplate_struct_ID3D12Device__struct_ID3D12DeviceTest__struct_ID3D1_cfb5482dbd84d94a_vslot_26_GetFlipExSemaphoreHandle(void* self) {
+// Slot 23; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline void* CD3D12DeviceTemplate_struct_ID3D12Device__struct_ID3D12DeviceTest__struct_ID3D1_cfb5482dbd84d94a_vslot_23_GetFlipExSemaphoreHandle(void* self) {
     using Fn = void* (*)(void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[26]));
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[23]));
     return function_ptr(self);
 }
 
-// Slot 30; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t CD3D12DeviceTemplate_struct_ID3D12Device__struct_ID3D12DeviceTest__struct_ID3D1_cfb5482dbd84d94a_vslot_30_GetMultiplaneOverlayCaps(void* self, std::uint32_t p0, void* p1, void* p2) {
+// Slot 27; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t CD3D12DeviceTemplate_struct_ID3D12Device__struct_ID3D12DeviceTest__struct_ID3D1_cfb5482dbd84d94a_vslot_27_GetMultiplaneOverlayCaps(void* self, std::uint32_t p0, void* p1, void* p2) {
     using Fn = std::int32_t (*)(void*, std::uint32_t, void*, void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[30]));
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[27]));
     return function_ptr(self, p0, p1, p2);
 }
 
-// Slot 31; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t CD3D12DeviceTemplate_struct_ID3D12Device__struct_ID3D12DeviceTest__struct_ID3D1_cfb5482dbd84d94a_vslot_31_GetMultiplaneOverlayGroupCaps(void* self, std::uint32_t p0, std::uint32_t p1, void* p2) {
+// Slot 28; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t CD3D12DeviceTemplate_struct_ID3D12Device__struct_ID3D12DeviceTest__struct_ID3D1_cfb5482dbd84d94a_vslot_28_GetMultiplaneOverlayGroupCaps(void* self, std::uint32_t p0, std::uint32_t p1, void* p2) {
     using Fn = std::int32_t (*)(void*, std::uint32_t, std::uint32_t, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[28]));
+    return function_ptr(self, p0, p1, p2);
+}
+
+// Slot 29; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t CD3D12DeviceTemplate_struct_ID3D12Device__struct_ID3D12DeviceTest__struct_ID3D1_cfb5482dbd84d94a_vslot_29_CheckMultiplaneOverlaySupport(void* self, void* p0, std::uint32_t p1, const void* p2, void* p3, void* p4, void* p5) {
+    using Fn = std::int32_t (*)(void*, void*, std::uint32_t, const void*, void*, void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[29]));
+    return function_ptr(self, p0, p1, p2, p3, p4, p5);
+}
+
+// Slot 31; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t CD3D12DeviceTemplate_struct_ID3D12Device__struct_ID3D12DeviceTest__struct_ID3D1_cfb5482dbd84d94a_vslot_31_OpenSharedResource1(void* self, void* p0, const void* p1, void* p2) {
+    using Fn = std::int32_t (*)(void*, void*, const void*, void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[31]));
     return function_ptr(self, p0, p1, p2);
 }
 
 // Slot 32; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t CD3D12DeviceTemplate_struct_ID3D12Device__struct_ID3D12DeviceTest__struct_ID3D1_cfb5482dbd84d94a_vslot_32_CheckMultiplaneOverlaySupport(void* self, void* p0, std::uint32_t p1, const void* p2, void* p3, void* p4, void* p5) {
-    using Fn = std::int32_t (*)(void*, void*, std::uint32_t, const void*, void*, void*, void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[32]));
-    return function_ptr(self, p0, p1, p2, p3, p4, p5);
-}
-
-// Slot 34; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t CD3D12DeviceTemplate_struct_ID3D12Device__struct_ID3D12DeviceTest__struct_ID3D1_cfb5482dbd84d94a_vslot_34_OpenSharedResource1(void* self, void* p0, const void* p1, void* p2) {
-    using Fn = std::int32_t (*)(void*, void*, const void*, void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[34]));
-    return function_ptr(self, p0, p1, p2);
-}
-
-// Slot 36; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t CD3D12DeviceTemplate_struct_ID3D12Device__struct_ID3D12DeviceTest__struct_ID3D1_cfb5482dbd84d94a_vslot_36_CheckPresentDurationSupport(void* self, std::uint32_t p0, std::uint32_t p1, void* p2, void* p3) {
+[[nodiscard]] inline std::int32_t CD3D12DeviceTemplate_struct_ID3D12Device__struct_ID3D12DeviceTest__struct_ID3D1_cfb5482dbd84d94a_vslot_32_CheckPresentDurationSupport(void* self, std::uint32_t p0, std::uint32_t p1, void* p2, void* p3) {
     using Fn = std::int32_t (*)(void*, std::uint32_t, std::uint32_t, void*, void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[36]));
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[32]));
     return function_ptr(self, p0, p1, p2, p3);
 }
 
-// Slot 37; identity_ambiguous=false; ABI-equivalent=true.
-inline void CD3D12DeviceTemplate_struct_ID3D12Device__struct_ID3D12DeviceTest__struct_ID3D1_cfb5482dbd84d94a_vslot_37_RemoveDevice(void* self, std::int32_t p0) {
+// Slot 33; identity_ambiguous=false; ABI-equivalent=true.
+inline void CD3D12DeviceTemplate_struct_ID3D12Device__struct_ID3D12DeviceTest__struct_ID3D1_cfb5482dbd84d94a_vslot_33_RemoveDevice(void* self, std::int32_t p0) {
     using Fn = void (*)(void*, std::int32_t);
     auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[37]));
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[33]));
     function_ptr(self, p0);
 }
 
-// Slot 40; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t CD3D12DeviceTemplate_struct_ID3D12Device__struct_ID3D12DeviceTest__struct_ID3D1_cfb5482dbd84d94a_vslot_40_DriverSupportsOverlays(void* self) {
+// Slot 36; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t CD3D12DeviceTemplate_struct_ID3D12Device__struct_ID3D12DeviceTest__struct_ID3D1_cfb5482dbd84d94a_vslot_36_DriverSupportsOverlays(void* self) {
     using Fn = std::int32_t (*)(void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[40]));
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[36]));
     return function_ptr(self);
 }
 
-// Slot 45; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t CD3D12DeviceTemplate_struct_ID3D12Device__struct_ID3D12DeviceTest__struct_ID3D1_cfb5482dbd84d94a_vslot_45_IsXBOX(void* self) {
+// Slot 41; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t CD3D12DeviceTemplate_struct_ID3D12Device__struct_ID3D12DeviceTest__struct_ID3D1_cfb5482dbd84d94a_vslot_41_IsXBOX(void* self) {
     using Fn = std::int32_t (*)(void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[45]));
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[41]));
     return function_ptr(self);
 }
 
-// Slot 46; identity_ambiguous=false; ABI-equivalent=true.
-inline void CD3D12DeviceTemplate_struct_ID3D12Device__struct_ID3D12DeviceTest__struct_ID3D1_cfb5482dbd84d94a_vslot_46_GetHardwareProtectionCaps(void* self, void* p0, void* p1) {
+// Slot 42; identity_ambiguous=false; ABI-equivalent=true.
+inline void CD3D12DeviceTemplate_struct_ID3D12Device__struct_ID3D12DeviceTest__struct_ID3D1_cfb5482dbd84d94a_vslot_42_GetHardwareProtectionCaps(void* self, void* p0, void* p1) {
     using Fn = void (*)(void*, void*, void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[46]));
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[42]));
     function_ptr(self, p0, p1);
 }
 
-// Slot 48; identity_ambiguous=false; ABI-equivalent=true.
-inline void CD3D12DeviceTemplate_struct_ID3D12Device__struct_ID3D12DeviceTest__struct_ID3D1_cfb5482dbd84d94a_vslot_48_ResolveSharedResource(void* self, void* p0) {
+// Slot 44; identity_ambiguous=false; ABI-equivalent=true.
+inline void CD3D12DeviceTemplate_struct_ID3D12Device__struct_ID3D12DeviceTest__struct_ID3D1_cfb5482dbd84d94a_vslot_44_ResolveSharedResource(void* self, void* p0) {
     using Fn = void (*)(void*, void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[48]));
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[44]));
     function_ptr(self, p0);
+}
+
+// Slot 47; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t CD3D12DeviceTemplate_struct_ID3D12Device__struct_ID3D12DeviceTest__struct_ID3D1_cfb5482dbd84d94a_vslot_47_OpenFence(void* self, void* p0, void* p1) {
+    using Fn = std::int32_t (*)(void*, void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[47]));
+    return function_ptr(self, p0, p1);
 }
 
 // Slot 0; identity_ambiguous=false; ABI-equivalent=true.
@@ -2152,6 +3048,14 @@ inline void IUseCounted_vslot_10_LUCBeginLayerDestruction(void* self) {
     return function_ptr(self, p0, p1);
 }
 
+// Slot 8; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGIResource1_vslot_8_GetSharedHandle(void* self, void* p0) {
+    using Fn = std::int32_t (*)(void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[8]));
+    return function_ptr(self, p0);
+}
+
 // Slot 13; identity_ambiguous=false; ABI-equivalent=true.
 [[nodiscard]] inline std::int32_t IDXGIResource1_vslot_13_CreateSharedHandle(void* self, const void* p0, std::uint32_t p1, const void* p2, void* p3) {
     using Fn = std::int32_t (*)(void*, const void*, std::uint32_t, const void*, void*);
@@ -2296,6 +3200,14 @@ inline void IUseCounted_vslot_10_LUCBeginLayerDestruction_2(void* self) {
     return function_ptr(self, p0, p1);
 }
 
+// Slot 8; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGIResource1_vslot_8_GetSharedHandle_2(void* self, void* p0) {
+    using Fn = std::int32_t (*)(void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[8]));
+    return function_ptr(self, p0);
+}
+
 // Slot 13; identity_ambiguous=false; ABI-equivalent=true.
 [[nodiscard]] inline std::int32_t IDXGIResource1_vslot_13_CreateSharedHandle_2(void* self, const void* p0, std::uint32_t p1, const void* p2, void* p3) {
     using Fn = std::int32_t (*)(void*, const void*, std::uint32_t, const void*, void*);
@@ -2360,6 +3272,14 @@ inline void IUseCounted_vslot_6_abi_equivalent(void* self) {
     return function_ptr(self, p0, p1);
 }
 
+// Slot 8; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGIResource1_vslot_8_GetSharedHandle_3(void* self, void* p0) {
+    using Fn = std::int32_t (*)(void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[8]));
+    return function_ptr(self, p0);
+}
+
 // Slot 9; identity_ambiguous=true; ABI-equivalent=true.
 [[nodiscard]] inline std::int32_t IDXGIResource1_vslot_9_abi_equivalent(void* self, void* p0) {
     using Fn = std::int32_t (*)(void*, void*);
@@ -2400,216 +3320,8 @@ inline void IUseCounted_vslot_6_abi_equivalent(void* self) {
     return function_ptr(self, p0);
 }
 
-// Slot 0; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t TComObject_class_CD3D12DeviceTemplate_struct_ID3D12Device__struct_ID3D12DeviceT_ce79ff0bf97dbf82_vslot_0_QueryInterface(void* self, const void* p0, void* p1) {
-    using Fn = std::int32_t (*)(void*, const void*, void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[0]));
-    return function_ptr(self, p0, p1);
-}
-
-// Slot 1; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::uint32_t TComObject_class_CD3D12DeviceTemplate_struct_ID3D12Device__struct_ID3D12DeviceT_ce79ff0bf97dbf82_vslot_1_AddRef(void* self) {
-    using Fn = std::uint32_t (*)(void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[1]));
-    return function_ptr(self);
-}
-
-// Slot 2; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::uint32_t TComObject_class_CD3D12DeviceTemplate_struct_ID3D12Device__struct_ID3D12DeviceT_ce79ff0bf97dbf82_vslot_2_Release(void* self) {
-    using Fn = std::uint32_t (*)(void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[2]));
-    return function_ptr(self);
-}
-
 // Slot 3; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t TComObject_class_CD3D12DeviceTemplate_struct_ID3D12Device__struct_ID3D12DeviceT_ce79ff0bf97dbf82_vslot_3_Present(void* self, const void* p0, std::uint32_t p1, void* p2, void* p3, std::uint32_t p4, std::uint32_t p5, void* p6) {
-    using Fn = std::int32_t (*)(void*, const void*, std::uint32_t, void*, void*, std::uint32_t, std::uint32_t, void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[3]));
-    return function_ptr(self, p0, p1, p2, p3, p4, p5, p6);
-}
-
-// Slot 6; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t TComObject_class_CD3D12DeviceTemplate_struct_ID3D12Device__struct_ID3D12DeviceT_ce79ff0bf97dbf82_vslot_6_CreateSurfaceInternal(void* self, void* p0, void* p1, void* p2, const void* p3, std::uint32_t p4, std::uint32_t p5, std::uint32_t p6, std::uint32_t p7, void* p8, void* p9) {
-    using Fn = std::int32_t (*)(void*, void*, void*, void*, const void*, std::uint32_t, std::uint32_t, std::uint32_t, std::uint32_t, void*, void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[6]));
-    return function_ptr(self, p0, p1, p2, p3, p4, p5, p6, p7, p8, p9);
-}
-
-// Slot 8; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t TComObject_class_CD3D12DeviceTemplate_struct_ID3D12Device__struct_ID3D12DeviceT_ce79ff0bf97dbf82_vslot_8_SetDisplayMode(void* self, void* p0) {
-    using Fn = std::int32_t (*)(void*, void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[8]));
-    return function_ptr(self, p0);
-}
-
-// Slot 9; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t TComObject_class_CD3D12DeviceTemplate_struct_ID3D12Device__struct_ID3D12DeviceT_ce79ff0bf97dbf82_vslot_9_GetGammaCaps(void* self, void* p0) {
-    using Fn = std::int32_t (*)(void*, void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[9]));
-    return function_ptr(self, p0);
-}
-
-// Slot 10; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t TComObject_class_CD3D12DeviceTemplate_struct_ID3D12Device__struct_ID3D12DeviceT_ce79ff0bf97dbf82_vslot_10_OpenSharedResource(void* self, void* p0, std::int32_t p1, const void* p2, void* p3) {
-    using Fn = std::int32_t (*)(void*, void*, std::int32_t, const void*, void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[10]));
-    return function_ptr(self, p0, p1, p2, p3);
-}
-
-// Slot 16; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t TComObject_class_CD3D12DeviceTemplate_struct_ID3D12Device__struct_ID3D12DeviceT_ce79ff0bf97dbf82_vslot_16_DestroyTrackedFence(void* self, void* p0) {
-    using Fn = std::int32_t (*)(void*, void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[16]));
-    return function_ptr(self, p0);
-}
-
-// Slot 17; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t TComObject_class_CD3D12DeviceTemplate_struct_ID3D12Device__struct_ID3D12DeviceT_ce79ff0bf97dbf82_vslot_17_Flush(void* self, std::uint32_t p0) {
-    using Fn = std::int32_t (*)(void*, std::uint32_t);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[17]));
-    return function_ptr(self, p0);
-}
-
-// Slot 18; identity_ambiguous=false; ABI-equivalent=true.
-inline void TComObject_class_CD3D12DeviceTemplate_struct_ID3D12Device__struct_ID3D12DeviceT_ce79ff0bf97dbf82_vslot_18_AcquireResource(void* self, void* p0) {
-    using Fn = void (*)(void*, void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[18]));
-    function_ptr(self, p0);
-}
-
-// Slot 21; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t TComObject_class_CD3D12DeviceTemplate_struct_ID3D12Device__struct_ID3D12DeviceT_ce79ff0bf97dbf82_vslot_21_GetDesc(void* self, void* p0, void* p1, void* p2) {
-    using Fn = std::int32_t (*)(void*, void*, void*, void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[21]));
-    return function_ptr(self, p0, p1, p2);
-}
-
-// Slot 24; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t TComObject_class_CD3D12DeviceTemplate_struct_ID3D12Device__struct_ID3D12DeviceT_ce79ff0bf97dbf82_vslot_24_CheckDirectFlipSupport(void* self, std::uint32_t p0, void* p1, void* p2, void* p3) {
-    using Fn = std::int32_t (*)(void*, std::uint32_t, void*, void*, void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[24]));
-    return function_ptr(self, p0, p1, p2, p3);
-}
-
-// Slot 25; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t TComObject_class_CD3D12DeviceTemplate_struct_ID3D12Device__struct_ID3D12DeviceT_ce79ff0bf97dbf82_vslot_25_GetDeviceRemovedReason(void* self) {
-    using Fn = std::int32_t (*)(void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[25]));
-    return function_ptr(self);
-}
-
-// Slot 26; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline void* TComObject_class_CD3D12DeviceTemplate_struct_ID3D12Device__struct_ID3D12DeviceT_ce79ff0bf97dbf82_vslot_26_GetFlipExSemaphoreHandle(void* self) {
-    using Fn = void* (*)(void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[26]));
-    return function_ptr(self);
-}
-
-// Slot 30; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t TComObject_class_CD3D12DeviceTemplate_struct_ID3D12Device__struct_ID3D12DeviceT_ce79ff0bf97dbf82_vslot_30_GetMultiplaneOverlayCaps(void* self, std::uint32_t p0, void* p1, void* p2) {
-    using Fn = std::int32_t (*)(void*, std::uint32_t, void*, void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[30]));
-    return function_ptr(self, p0, p1, p2);
-}
-
-// Slot 31; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t TComObject_class_CD3D12DeviceTemplate_struct_ID3D12Device__struct_ID3D12DeviceT_ce79ff0bf97dbf82_vslot_31_GetMultiplaneOverlayGroupCaps(void* self, std::uint32_t p0, std::uint32_t p1, void* p2) {
-    using Fn = std::int32_t (*)(void*, std::uint32_t, std::uint32_t, void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[31]));
-    return function_ptr(self, p0, p1, p2);
-}
-
-// Slot 32; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t TComObject_class_CD3D12DeviceTemplate_struct_ID3D12Device__struct_ID3D12DeviceT_ce79ff0bf97dbf82_vslot_32_CheckMultiplaneOverlaySupport(void* self, void* p0, std::uint32_t p1, const void* p2, void* p3, void* p4, void* p5) {
-    using Fn = std::int32_t (*)(void*, void*, std::uint32_t, const void*, void*, void*, void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[32]));
-    return function_ptr(self, p0, p1, p2, p3, p4, p5);
-}
-
-// Slot 34; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t TComObject_class_CD3D12DeviceTemplate_struct_ID3D12Device__struct_ID3D12DeviceT_ce79ff0bf97dbf82_vslot_34_OpenSharedResource1(void* self, void* p0, const void* p1, void* p2) {
-    using Fn = std::int32_t (*)(void*, void*, const void*, void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[34]));
-    return function_ptr(self, p0, p1, p2);
-}
-
-// Slot 36; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t TComObject_class_CD3D12DeviceTemplate_struct_ID3D12Device__struct_ID3D12DeviceT_ce79ff0bf97dbf82_vslot_36_CheckPresentDurationSupport(void* self, std::uint32_t p0, std::uint32_t p1, void* p2, void* p3) {
-    using Fn = std::int32_t (*)(void*, std::uint32_t, std::uint32_t, void*, void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[36]));
-    return function_ptr(self, p0, p1, p2, p3);
-}
-
-// Slot 37; identity_ambiguous=false; ABI-equivalent=true.
-inline void TComObject_class_CD3D12DeviceTemplate_struct_ID3D12Device__struct_ID3D12DeviceT_ce79ff0bf97dbf82_vslot_37_RemoveDevice(void* self, std::int32_t p0) {
-    using Fn = void (*)(void*, std::int32_t);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[37]));
-    function_ptr(self, p0);
-}
-
-// Slot 40; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t TComObject_class_CD3D12DeviceTemplate_struct_ID3D12Device__struct_ID3D12DeviceT_ce79ff0bf97dbf82_vslot_40_DriverSupportsOverlays(void* self) {
-    using Fn = std::int32_t (*)(void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[40]));
-    return function_ptr(self);
-}
-
-// Slot 45; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t TComObject_class_CD3D12DeviceTemplate_struct_ID3D12Device__struct_ID3D12DeviceT_ce79ff0bf97dbf82_vslot_45_IsXBOX(void* self) {
-    using Fn = std::int32_t (*)(void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[45]));
-    return function_ptr(self);
-}
-
-// Slot 46; identity_ambiguous=false; ABI-equivalent=true.
-inline void TComObject_class_CD3D12DeviceTemplate_struct_ID3D12Device__struct_ID3D12DeviceT_ce79ff0bf97dbf82_vslot_46_GetHardwareProtectionCaps(void* self, void* p0, void* p1) {
-    using Fn = void (*)(void*, void*, void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[46]));
-    function_ptr(self, p0, p1);
-}
-
-// Slot 48; identity_ambiguous=false; ABI-equivalent=true.
-inline void TComObject_class_CD3D12DeviceTemplate_struct_ID3D12Device__struct_ID3D12DeviceT_ce79ff0bf97dbf82_vslot_48_ResolveSharedResource(void* self, void* p0) {
-    using Fn = void (*)(void*, void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[48]));
-    function_ptr(self, p0);
-}
-
-// Slot 49; identity_ambiguous=true; ABI-equivalent=true.
-[[nodiscard]] inline void* TComObject_class_CD3D12DeviceTemplate_struct_ID3D12Device__struct_ID3D12DeviceT_ce79ff0bf97dbf82_vslot_49_abi_equivalent(void* self, std::uint32_t p0) {
-    using Fn = void* (*)(void*, std::uint32_t);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[49]));
-    return function_ptr(self, p0);
-}
-
-// Slot 3; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t CDestructionNotifier_vslot_3_RegisterDestructionCallback_6(void* self, void* p0, void* p1, void* p2) {
+[[nodiscard]] inline std::int32_t CDestructionNotifier_vslot_3_RegisterDestructionCallback_7(void* self, void* p0, void* p1, void* p2) {
     using Fn = std::int32_t (*)(void*, void*, void*, void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[3]));
@@ -2617,7 +3329,7 @@ inline void TComObject_class_CD3D12DeviceTemplate_struct_ID3D12Device__struct_ID
 }
 
 // Slot 4; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t CDestructionNotifier_vslot_4_UnregisterDestructionCallback_6(void* self, std::uint32_t p0) {
+[[nodiscard]] inline std::int32_t CDestructionNotifier_vslot_4_UnregisterDestructionCallback_7(void* self, std::uint32_t p0) {
     using Fn = std::int32_t (*)(void*, std::uint32_t);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[4]));
@@ -2696,6 +3408,14 @@ inline void IUseCounted2_vslot_7_UCDestroy_2(void* self) {
     return function_ptr(self, p0, p1);
 }
 
+// Slot 7; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGIIndirectSwapChain_vslot_7_AcquireBuffer(void* self, void* p0, void* p1) {
+    using Fn = std::int32_t (*)(void*, void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[7]));
+    return function_ptr(self, p0, p1);
+}
+
 // Slot 8; identity_ambiguous=false; ABI-equivalent=true.
 [[nodiscard]] inline std::int32_t IDXGIIndirectSwapChain_vslot_8_ReleaseBuffer(void* self, std::uint32_t p0, void* p1) {
     using Fn = std::int32_t (*)(void*, std::uint32_t, void*);
@@ -2761,7 +3481,7 @@ inline void IDXGIIndirectSwapChain_vslot_16_LUCBeginLayerDestruction(void* self)
 }
 
 // Slot 3; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t CDestructionNotifier_vslot_3_RegisterDestructionCallback_7(void* self, void* p0, void* p1, void* p2) {
+[[nodiscard]] inline std::int32_t CDestructionNotifier_vslot_3_RegisterDestructionCallback_8(void* self, void* p0, void* p1, void* p2) {
     using Fn = std::int32_t (*)(void*, void*, void*, void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[3]));
@@ -2769,7 +3489,7 @@ inline void IDXGIIndirectSwapChain_vslot_16_LUCBeginLayerDestruction(void* self)
 }
 
 // Slot 4; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t CDestructionNotifier_vslot_4_UnregisterDestructionCallback_7(void* self, std::uint32_t p0) {
+[[nodiscard]] inline std::int32_t CDestructionNotifier_vslot_4_UnregisterDestructionCallback_8(void* self, std::uint32_t p0) {
     using Fn = std::int32_t (*)(void*, std::uint32_t);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[4]));
@@ -2825,7 +3545,7 @@ inline void IDXGIIndirectSwapChain_vslot_16_LUCBeginLayerDestruction(void* self)
 }
 
 // Slot 3; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t CDestructionNotifier_vslot_3_RegisterDestructionCallback_8(void* self, void* p0, void* p1, void* p2) {
+[[nodiscard]] inline std::int32_t CDestructionNotifier_vslot_3_RegisterDestructionCallback_9(void* self, void* p0, void* p1, void* p2) {
     using Fn = std::int32_t (*)(void*, void*, void*, void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[3]));
@@ -2833,7 +3553,7 @@ inline void IDXGIIndirectSwapChain_vslot_16_LUCBeginLayerDestruction(void* self)
 }
 
 // Slot 4; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t CDestructionNotifier_vslot_4_UnregisterDestructionCallback_8(void* self, std::uint32_t p0) {
+[[nodiscard]] inline std::int32_t CDestructionNotifier_vslot_4_UnregisterDestructionCallback_9(void* self, std::uint32_t p0) {
     using Fn = std::int32_t (*)(void*, std::uint32_t);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[4]));

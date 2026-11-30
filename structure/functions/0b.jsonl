@@ -1,7 +1,4 @@
 {"@id":"??$StretchScanline@$0FH@$0FH@@@YAXPEAEII0II@Z","symbol_ids":["??$StretchScanline@$0FH@$0FH@@@YAXPEAEII0II@Z","??$StretchScanline@$0FH@$0FI@@@YAXPEAEII0II@Z","??$StretchScanline@$0FH@$0FL@@@YAXPEAEII0II@Z","??$StretchScanline@$0FL@$0FH@@@YAXPEAEII0II@Z","??$StretchScanline@$0FL@$0FI@@@YAXPEAEII0II@Z","??$StretchScanline@$0FL@$0FL@@@YAXPEAEII0II@Z"]}
 {"@id":"??1?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGIFactory5@@@@QEAA@XZ","symbol_ids":["??1?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGIFactory5@@@@QEAA@XZ"]}
 {"@id":"?CopyTo@?$CComPtrBase@UIDXGIResource@@@ATL@@QEAAJPEAPEAUIDXGIResource@@@Z","symbol_ids":["?CopyTo@?$CComPtrBase@UIDXGIResource@@@ATL@@QEAAJPEAPEAUIDXGIResource@@@Z"]}
-{"@id":"`CDXGIOutput::GetOwnerDevice'::`1'::dtor$0","symbol_ids":["`CDXGIOutput::GetOwnerDevice'::`1'::dtor$0"]}
-{"@id":"`std::vector<CDXGIEnumeratedMode,std::allocator<CDXGIEnumeratedMode> >::_Reallocate'::`1'::catch$0","symbol_ids":["`std::vector<CDXGIEnumeratedMode,std::allocator<CDXGIEnumeratedMode> >::_Reallocate'::`1'::catch$0"]}
-{"@id":"`std::vector<DISPLAYCONFIG_PATH_INFO,std::allocator<DISPLAYCONFIG_PATH_INFO> >::resize'::`1'::catch$0","symbol_ids":["`std::vector<DISPLAYCONFIG_PATH_INFO,std::allocator<DISPLAYCONFIG_PATH_INFO> >::resize'::`1'::catch$0"]}
 {"@id":"memset","symbol_ids":["memset"]}

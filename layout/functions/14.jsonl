@@ -1,11 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":119960,"/size":40,"@id":"??0length_error@std@@QEAA@AEBV01@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":362128,"/size":234,"@id":"??1CDXGILightweightDevice@@IEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":294916,"/size":384,"@id":"?CloseAndSubmitCommandList@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@AEAAXIW4QueueType@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":312288,"/size":16,"@id":"?GetPrivateData@CDXGISwapChain@@UEAAJAEBU_GUID@@PEAIPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":129812,"/size":92,"@id":"IsGetClientRectPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":126176,"/size":32,"@id":"__imp_load_IsRectEmpty"}
-{"/cfg_edges":[],"/instructions":[],"/rva":138674,"/size":37,"@id":"`CDXGIFactory::SampleAdapters'::`1'::catch$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":266005,"/size":27,"@id":"`CDXGIOutput::ModifyGammaControl'::`1'::catch$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":322709,"/size":12,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGIIndirectSwapChain>::SetPrivateDataHelper'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":136024,"/size":12,"@id":"`CMTUseCountedObject<CDXGISwapChain>::CMTUseCountedObject<CDXGISwapChain>'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":243747,"/size":16,"@id":"`CSourceBitsExistingDXGISurface::`scalar deleting destructor''::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":115664,"/size":36,"@id":"??0length_error@std@@QEAA@AEBV01@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":376392,"/size":300,"@id":"??1CDXGILightweightDevice@@IEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":310552,"/size":380,"@id":"?CloseAndSubmitCommandList@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@AEAAXIW4QueueType@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32208,"/size":208,"@id":"?GetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter4@@@@UEAAJAEBU_GUID@@PEAIPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":328416,"/size":16,"@id":"?GetPrivateData@CDXGISwapChain@@UEAAJAEBU_GUID@@PEAIPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":123172,"/size":78,"@id":"IsGetClientRectPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":121132,"/size":12,"@id":"__imp_load_IsRectEmpty"}

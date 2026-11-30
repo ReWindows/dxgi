@@ -1,7 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":52480,"/size":197,"@id":"?CheckExclusiveOwnership@CDXGIOutput@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":123296,"/size":88,"@id":"?__ArrayUnwind@@YAXPEAX_KHP6AX0@Z@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":121088,"/size":32,"@id":"?default_error_condition@error_category@std@@UEBA?AVerror_condition@2@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":129696,"/size":32,"@id":"__imp_load_CallNextHookEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":127664,"/size":128,"@id":"__tailMerge_ext_ms_win_gdi_draw_l1_1_1_dll"}
-{"/cfg_edges":[],"/instructions":[],"/rva":306351,"/size":12,"@id":"`CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList>::EnsureChildDevice'::`1'::dtor$3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":138424,"/size":67,"@id":"`CDXGIFactory::CreateSwapChainImpl'::`1'::catch$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":217404,"/size":160,"@id":"?CheckExclusiveOwnership@CDXGIOutput@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118736,"/size":84,"@id":"?__ArrayUnwind@@YAXPEAX_KHP6AX0@Z@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":116576,"/size":16,"@id":"?default_error_condition@error_category@std@@UEBA?AVerror_condition@2@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":123564,"/size":12,"@id":"__imp_load_CallNextHookEx"}

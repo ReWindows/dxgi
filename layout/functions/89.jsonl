@@ -1,10 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":289920,"/size":24,"@id":"??0SPerNodeData@SPerQueueTypeData@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":132656,"/size":16,"@id":"?AddRef@?$CDelegatingUseCountedObject@V?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@WBA@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":102536,"/size":47,"@id":"?ExecuteObjectMain@CAtlComModule@ATL@@QEAAX_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":105844,"/size":140,"@id":"?New@?$CDXGIIUnknownNotifier@XVCDXGIOutput@@@@SAPEAV1@PEAXPEAVCDXGIOutput@@P6AX10@Z@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":129088,"/size":32,"@id":"__imp_load_IsWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":136216,"/size":27,"@id":"`ATL::CComObject<CDXGIAdapter>::CreateInstance'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":261838,"/size":34,"@id":"`CDXGIOutput::GetDisplaySurfaceDataForDIB'::`1'::catch$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":137098,"/size":12,"@id":"`CDXGIOutput::SetDisplaySurfaceInternal'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":142662,"/size":12,"@id":"`SwapChainWindowEventHook'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":136875,"/size":23,"@id":"`std::_Uninit_move<SOutputDesc * __ptr64,SOutputDesc * __ptr64,std::allocator<SOutputDesc>,SOutputDesc>'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":305616,"/size":20,"@id":"??0SPerNodeData@SPerQueueTypeData@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":126096,"/size":16,"@id":"?AddRef@?$CDelegatingUseCountedObject@V?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@WBA@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31056,"/size":48,"@id":"?ExecuteObjectMain@CAtlComModule@ATL@@QEAAX_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":102000,"/size":128,"@id":"?New@?$CDXGIIUnknownNotifier@XVCDXGIOutput@@@@SAPEAV1@PEAXPEAVCDXGIOutput@@P6AX10@Z@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":123250,"/size":133,"@id":"__imp_load_IsWindow"}

@@ -1,6 +1,1 @@
-{"@id":"?DeInit@StereoModuleData@@QEAAXXZ","symbol_ids":["?DeInit@StereoModuleData@@QEAAXXZ","StereoModuleData::DeInit"]}
-{"@id":"`CDXGIBaseAdapter::GetUMDDeviceSize'::`1'::catch$0","symbol_ids":["`CDXGIBaseAdapter::GetUMDDeviceSize'::`1'::catch$0"]}
-{"@id":"`CDXGIFactory::OnPrintScreen'::`1'::dtor$1","symbol_ids":["`CDXGIFactory::OnPrintScreen'::`1'::dtor$1"]}
-{"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$12","symbol_ids":["`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$12"]}
-{"@id":"`FullscreenWatchdogThreadWorker'::`1'::dtor$2","symbol_ids":["`FullscreenWatchdogThreadWorker'::`1'::dtor$2"]}
-{"@id":"`std::vector<_D3DKMT_ADAPTERINFO,std::allocator<_D3DKMT_ADAPTERINFO> >::_Reallocate'::`1'::catch$0","symbol_ids":["`std::vector<_D3DKMT_ADAPTERINFO,std::allocator<_D3DKMT_ADAPTERINFO> >::_Reallocate'::`1'::catch$0"]}
+{"@id":"?DeInit@StereoModuleData@@QEAAXXZ","symbol_ids":["?DeInit@StereoModuleData@@QEAAXXZ"]}

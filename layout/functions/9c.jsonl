@@ -1,11 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":47820,"/size":30,"@id":"??$_Uninit_move@PEAUSOutputDesc@@PEAU1@V?$allocator@USOutputDesc@@@std@@U1@@std@@YAPEAUSOutputDesc@@PEAU1@00AEAU?$_Wrap_alloc@V?$allocator@USOutputDesc@@@std@@@0@0U_Nonscalar_ptr_iterator_tag@0@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46052,"/size":312,"@id":"??0CDXGIBaseAdapter@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":203884,"/size":28,"@id":"??1?$unique_ptr@UIDXGIResource@@U?$unique_usecntptr_deleter@UIDXGIResource@@@@@std@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":201000,"/size":48,"@id":"?SetPreviousBackBufferInitialized@CDXGISwapChain@@IEAAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":360800,"/size":144,"@id":"?VideoMemoryBudgetCallback@@YAJU_WNF_STATE_NAME@@KPEAU_WNF_TYPE_ID@@PEAXPEBXK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":121120,"/size":32,"@id":"?equivalent@error_category@std@@UEBA_NAEBVerror_code@2@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":128112,"/size":128,"@id":"__tailMerge_ext_ms_win_rtcore_gdi_rgn_l1_1_0_dll"}
-{"/cfg_edges":[],"/instructions":[],"/rva":293835,"/size":12,"@id":"`CDXGIFactory::ApplicationPresentationMode'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":254316,"/size":12,"@id":"`CDXGIOutput::FillModeDescFromDesktopWithQDC'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":141707,"/size":68,"@id":"`CDXGISwapChain::SetFullscreenState'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":285900,"/size":12,"@id":"`std::_Pop_heap_0<SAdapterDesc * __ptr64,SAdapterDesc>'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48840,"/size":164,"@id":"??$_Uninit_move@PEAUSOutputDesc@@PEAU1@V?$allocator@USOutputDesc@@@std@@U1@@std@@YAPEAUSOutputDesc@@PEAU1@00AEAU?$_Wrap_alloc@V?$allocator@USOutputDesc@@@std@@@0@0U_Nonscalar_ptr_iterator_tag@0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47716,"/size":316,"@id":"??0CDXGIBaseAdapter@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":219812,"/size":24,"@id":"??1?$unique_ptr@UIDXGIResource@@U?$unique_usecntptr_deleter@UIDXGIResource@@@@@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":216152,"/size":44,"@id":"?SetPreviousBackBufferInitialized@CDXGISwapChain@@IEAAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":375008,"/size":144,"@id":"?VideoMemoryBudgetCallback@@YAJU_WNF_STATE_NAME@@KPEAU_WNF_TYPE_ID@@PEAXPEBXK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":116592,"/size":32,"@id":"?equivalent@error_category@std@@UEBA_NAEBVerror_code@2@H@Z"}

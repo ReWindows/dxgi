@@ -1,10 +1,5 @@
 {"@id":"??0SPerNodeData@SPerQueueTypeData@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@QEAA@XZ","symbol_ids":["??0SPerNodeData@SPerQueueTypeData@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@QEAA@XZ"]}
 {"@id":"?AddRef@?$CDelegatingUseCountedObject@V?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@WBA@EAAKXZ","symbol_ids":["?AddRef@?$CDelegatingUseCountedObject@V?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@WBA@EAAKXZ"]}
-{"@id":"?ExecuteObjectMain@CAtlComModule@ATL@@QEAAX_N@Z","symbol_ids":["?ExecuteObjectMain@CAtlComModule@ATL@@QEAAX_N@Z","ATL::CAtlComModule::ExecuteObjectMain"]}
+{"@id":"?ExecuteObjectMain@CAtlComModule@ATL@@QEAAX_N@Z","symbol_ids":["?ExecuteObjectMain@CAtlComModule@ATL@@QEAAX_N@Z"]}
 {"@id":"?New@?$CDXGIIUnknownNotifier@XVCDXGIOutput@@@@SAPEAV1@PEAXPEAVCDXGIOutput@@P6AX10@Z@Z","symbol_ids":["?New@?$CDXGIIUnknownNotifier@XVCDXGIOutput@@@@SAPEAV1@PEAXPEAVCDXGIOutput@@P6AX10@Z@Z"]}
 {"@id":"__imp_load_IsWindow","symbol_ids":["__imp_load_IsWindow"]}
-{"@id":"`ATL::CComObject<CDXGIAdapter>::CreateInstance'::`1'::catch$0","symbol_ids":["`ATL::CComObject<CDXGIAdapter>::CreateInstance'::`1'::catch$0"]}
-{"@id":"`CDXGIOutput::GetDisplaySurfaceDataForDIB'::`1'::catch$1","symbol_ids":["`CDXGIOutput::GetDisplaySurfaceDataForDIB'::`1'::catch$1"]}
-{"@id":"`CDXGIOutput::SetDisplaySurfaceInternal'::`1'::dtor$2","symbol_ids":["`CDXGIOutput::SetDisplaySurfaceInternal'::`1'::dtor$2"]}
-{"@id":"`SwapChainWindowEventHook'::`1'::dtor$1","symbol_ids":["`SwapChainWindowEventHook'::`1'::dtor$1"]}
-{"@id":"`std::_Uninit_move<SOutputDesc * __ptr64,SOutputDesc * __ptr64,std::allocator<SOutputDesc>,SOutputDesc>'::`1'::catch$0","symbol_ids":["`std::_Uninit_move<SOutputDesc * __ptr64,SOutputDesc * __ptr64,std::allocator<SOutputDesc>,SOutputDesc>'::`1'::catch$0"]}

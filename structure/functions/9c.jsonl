@@ -1,11 +1,6 @@
-{"@id":"??$_Uninit_move@PEAUSOutputDesc@@PEAU1@V?$allocator@USOutputDesc@@@std@@U1@@std@@YAPEAUSOutputDesc@@PEAU1@00AEAU?$_Wrap_alloc@V?$allocator@USOutputDesc@@@std@@@0@0U_Nonscalar_ptr_iterator_tag@0@@Z","symbol_ids":["??$_Uninit_move@PEAUSOutputDesc@@PEAU1@V?$allocator@USOutputDesc@@@std@@U1@@std@@YAPEAUSOutputDesc@@PEAU1@00AEAU?$_Wrap_alloc@V?$allocator@USOutputDesc@@@std@@@0@0U_Nonscalar_ptr_iterator_tag@0@@Z","std::_Uninit_move<SOutputDesc * __ptr64,SOutputDesc * __ptr64,std::allocator<SOutputDesc>,SOutputDesc>"]}
+{"@id":"??$_Uninit_move@PEAUSOutputDesc@@PEAU1@V?$allocator@USOutputDesc@@@std@@U1@@std@@YAPEAUSOutputDesc@@PEAU1@00AEAU?$_Wrap_alloc@V?$allocator@USOutputDesc@@@std@@@0@0U_Nonscalar_ptr_iterator_tag@0@@Z","symbol_ids":["??$_Uninit_move@PEAUSOutputDesc@@PEAU1@V?$allocator@USOutputDesc@@@std@@U1@@std@@YAPEAUSOutputDesc@@PEAU1@00AEAU?$_Wrap_alloc@V?$allocator@USOutputDesc@@@std@@@0@0U_Nonscalar_ptr_iterator_tag@0@@Z"]}
 {"@id":"??0CDXGIBaseAdapter@@QEAA@XZ","symbol_ids":["??0CDXGIBaseAdapter@@QEAA@XZ"]}
 {"@id":"??1?$unique_ptr@UIDXGIResource@@U?$unique_usecntptr_deleter@UIDXGIResource@@@@@std@@QEAA@XZ","symbol_ids":["??1?$unique_ptr@UIDXGIResource@@U?$unique_usecntptr_deleter@UIDXGIResource@@@@@std@@QEAA@XZ"]}
 {"@id":"?SetPreviousBackBufferInitialized@CDXGISwapChain@@IEAAXI@Z","symbol_ids":["?SetPreviousBackBufferInitialized@CDXGISwapChain@@IEAAXI@Z"]}
 {"@id":"?VideoMemoryBudgetCallback@@YAJU_WNF_STATE_NAME@@KPEAU_WNF_TYPE_ID@@PEAXPEBXK@Z","symbol_ids":["?VideoMemoryBudgetCallback@@YAJU_WNF_STATE_NAME@@KPEAU_WNF_TYPE_ID@@PEAXPEBXK@Z"]}
 {"@id":"?equivalent@error_category@std@@UEBA_NAEBVerror_code@2@H@Z","symbol_ids":["?equivalent@error_category@std@@UEBA_NAEBVerror_code@2@H@Z"]}
-{"@id":"__tailMerge_ext_ms_win_rtcore_gdi_rgn_l1_1_0_dll","symbol_ids":["__tailMerge_ext_ms_win_rtcore_gdi_rgn_l1_1_0_dll"]}
-{"@id":"`CDXGIFactory::ApplicationPresentationMode'::`1'::dtor$0","symbol_ids":["`CDXGIFactory::ApplicationPresentationMode'::`1'::dtor$0"]}
-{"@id":"`CDXGIOutput::FillModeDescFromDesktopWithQDC'::`1'::dtor$1","symbol_ids":["`CDXGIOutput::FillModeDescFromDesktopWithQDC'::`1'::dtor$1"]}
-{"@id":"`CDXGISwapChain::SetFullscreenState'::`1'::catch$0","symbol_ids":["`CDXGISwapChain::SetFullscreenState'::`1'::catch$0"]}
-{"@id":"`std::_Pop_heap_0<SAdapterDesc * __ptr64,SAdapterDesc>'::`1'::dtor$0","symbol_ids":["`std::_Pop_heap_0<SAdapterDesc * __ptr64,SAdapterDesc>'::`1'::dtor$0"]}

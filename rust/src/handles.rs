@@ -47,6 +47,9 @@ pub struct ATL_CComObject_class_CDXGIAdapter { _opaque: [u8; 0] }
 pub struct ATL_CComObject_class_CDXGIFactory { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct ATL_CComObject_class_CDXGIHMDEmulatedOutput { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct ATL_CComObject_class_CDXGILightweightDevice { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -54,9 +57,6 @@ pub struct ATL_CComObject_class_CDXGIOutput { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct ATL_CComObject_class_CDXGIOutputDuplication { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct ATL_CComPtrBase_class_CDXGIAdapter { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct ATL_CComPtrBase_class_CDXGIOutput { _opaque: [u8; 0] }
@@ -110,6 +110,9 @@ pub struct ATL_CComPtr_struct_ID3D12CommandQueue { _opaque: [u8; 0] }
 pub struct ATL_CComPtr_struct_ID3D12CommandQueueInternal { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct ATL_CComPtr_struct_ID3D12DebugDeviceInternal { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct ATL_CComPtr_struct_ID3D12Device { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -152,9 +155,6 @@ pub struct ATL_CComPtr_struct_IDXGIDevice1 { _opaque: [u8; 0] }
 pub struct ATL_CComPtr_struct_IDXGIDevice2 { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct ATL_CComPtr_struct_IDXGIDeviceDWM { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct ATL_CComPtr_struct_IDXGIDeviceInternal3 { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -162,6 +162,9 @@ pub struct ATL_CComPtr_struct_IDXGIFactory { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct ATL_CComPtr_struct_IDXGIFactory1 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct ATL_CComPtr_struct_IDXGIFenceInternal { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct ATL_CComPtr_struct_IDXGIIndirectSwapChain { _opaque: [u8; 0] }
@@ -228,9 +231,6 @@ pub struct AutoHRGN { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct AutoHSDB { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct AutoSecurityDescriptor { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct AutoUnbindFromDWM { _opaque: [u8; 0] }
@@ -314,10 +314,10 @@ pub struct CDXGIBaseAdapter { _opaque: [u8; 0] }
 pub struct CDXGIColorSpaceHelper { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct CDXGIDeviceSubObjectImpl_class_ATL__CComMultiThreadModelNoCS__struct_IDXGIAdapter3 { _opaque: [u8; 0] }
+pub struct CDXGIDeviceSubObjectImpl_class_ATL__CComMultiThreadModelNoCS__struct_IDXGIAdapter4 { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct CDXGIDeviceSubObjectImpl_class_ATL__CComMultiThreadModelNoCS__struct_IDXGIOutput5 { _opaque: [u8; 0] }
+pub struct CDXGIDeviceSubObjectImpl_class_ATL__CComMultiThreadModelNoCS__struct_IDXGIOutput6 { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct CDXGIEnumeratedMode { _opaque: [u8; 0] }
@@ -327,6 +327,9 @@ pub struct CDXGIFactory { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct CDXGIFormat { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct CDXGIHMDEmulatedOutput { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct CDXGIIUnknownNotifier_class_CDXGISwapChain__class_CDXGIFactory { _opaque: [u8; 0] }
@@ -350,10 +353,10 @@ pub struct CDXGIModeDesc { _opaque: [u8; 0] }
 pub struct CDXGIMutexInSeparateThread { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct CDXGIObjectImpl_class_ATL__CComMultiThreadModelNoCS__struct_IDXGIAdapter3 { _opaque: [u8; 0] }
+pub struct CDXGIObjectImpl_class_ATL__CComMultiThreadModelNoCS__struct_IDXGIAdapter4 { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct CDXGIObjectImpl_class_ATL__CComMultiThreadModelNoCS__struct_IDXGIOutput5 { _opaque: [u8; 0] }
+pub struct CDXGIObjectImpl_class_ATL__CComMultiThreadModelNoCS__struct_IDXGIOutput6 { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct CDXGIObjectImpl_class_CComMultiThreadModelDxgi__struct_IDXGIFactory5 { _opaque: [u8; 0] }
@@ -368,16 +371,13 @@ pub struct CDXGIObjectImpl_class_CComMultiThreadModelDxgi__struct_IDXGIOutputDup
 pub struct CDXGIOutput { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct CDXGIOutputBase { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct CDXGIOutputDuplication { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct CDXGIResourceImpl_class_ATL__CComMultiThreadModelNoCS__struct_IDXGIAdapter3 { _opaque: [u8; 0] }
+pub struct CDXGIResourceImpl_class_ATL__CComMultiThreadModelNoCS__struct_IDXGIAdapter4 { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct CDXGIResourceImpl_class_ATL__CComMultiThreadModelNoCS__struct_IDXGIOutput5 { _opaque: [u8; 0] }
+pub struct CDXGIResourceImpl_class_ATL__CComMultiThreadModelNoCS__struct_IDXGIOutput6 { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct CDXGISurfaceDIBSection { _opaque: [u8; 0] }
@@ -393,6 +393,9 @@ pub struct CDXGISwapChain_CCreateFullscreenSentinel { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct CDXGISwapChain_CPrepWin32Sentinel { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct CDXGISwapChain_CrossAdapterFence { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct CDXGISwapChain_HybridInfo { _opaque: [u8; 0] }
@@ -500,6 +503,9 @@ pub struct CETWEvent_IDXGISwapChain_ResizeTarget { _opaque: [u8; 0] }
 pub struct CETWEvent_IDXGISwapChain_SetFullscreenState { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct CFinalConstructHybridInfo_struct_CDXGISwapChainWrapper { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct CFlipPresentToDWM_struct_CDXGISwapChainWrapper { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -507,9 +513,6 @@ pub struct CLazyModule { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct CLockedDLLGlobals { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct CLockedDLLWatchdogThread { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct CLockedFactoryChild { _opaque: [u8; 0] }
@@ -557,6 +560,9 @@ pub struct CPrivateData { _opaque: [u8; 0] }
 pub struct CPublicUseCountWatcher { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct CRegistryWatcher { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct CRotateBackBufferIdentities_struct_CDXGISwapChainWrapper { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -596,55 +602,13 @@ pub struct DEVICE_HANDLE { _opaque: [u8; 0] }
 pub struct DXGIContractHr_class_DXGIContract_class_Valid_0___class_Valid_142213121___class_Valid__2005270527___class_Valid__2005270523___class_Valid__2005270517___class_Valid__2005270524___class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp___class_DXGIContractHrBase { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct DXGIContractHr_class_DXGIContract_class_Valid_0___class_Valid_142213125___class_Valid_142213121___class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp___class_DXGIContractHrBase { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct DXGIContractHr_class_DXGIContract_class_Valid_0___class_Valid__2005270490___class_Valid__2005270527___class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp___class_DXGIContractHrBase { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct DXGIContractHr_class_DXGIContract_class_Valid_0___class_Valid__2005270527___class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp___class_DXGIContractHrBase { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct DXGIContractHr_class_DXGIContract_class_Valid_0___class_Valid__2005270527___class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp___struct__public__virtual_long___cdecl_CDXGISwapChain__CheckPresentDurationSupport_unsigned_int__unsigned_int____class_DXGIContract_class_Valid_0___class_Valid__2005270527___class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp______2___SAPIETWHelper { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct DXGIContractHr_class_DXGIContract_class_Valid_0___class_Valid__2005270527___class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp___struct__public__virtual_long___cdecl_CDXGISwapChain__GetDestSize_unsigned_int____class_DXGIContract_class_Valid_0___class_Valid__2005270527___class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp______2___SAPIETWHelper { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct DXGIContractHr_class_DXGIContract_class_Valid_0___class_Valid__2005270527___class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp___struct__public__virtual_long___cdecl_CDXGISwapChain__GetLastPresentCount_unsigned_int_______2___SAPIETWHelper { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct DXGIContractHr_class_DXGIContract_class_Valid_0___class_Valid__2005270527___class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp___struct__public__virtual_long___cdecl_CDXGISwapChain__GetMatrixTransform_struct_DXGI_MATRIX_3X2_F_______2___SAPIETWHelper { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct DXGIContractHr_class_DXGIContract_class_Valid_0___class_Valid__2005270527___class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp___struct__public__virtual_long___cdecl_CDXGISwapChain__GetMaximumFrameLatency_unsigned_int_______2___SAPIETWHelper { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct DXGIContractHr_class_DXGIContract_class_Valid_0___class_Valid__2005270527___class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp___struct__public__virtual_long___cdecl_CDXGISwapChain__GetSourceRect_struct_tagRECT_______2___SAPIETWHelper { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct DXGIContractHr_class_DXGIContract_class_Valid_0___class_Valid__2005270527___class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp___struct__public__virtual_long___cdecl_CDXGISwapChain__GetSourceSize_unsigned_int____class_DXGIContract_class_Valid_0___class_Valid__2005270527___class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp______2___SAPIETWHelper { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct DXGIContractHr_class_DXGIContract_class_Valid_0___class_Valid__2005270527___class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp___struct__public__virtual_long___cdecl_CDXGISwapChain__GetTargetRect_struct_tagRECT_______2___SAPIETWHelper { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct DXGIContractHr_class_DXGIContract_class_Valid_0___class_Valid__2005270527___class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp___struct__public__virtual_long___cdecl_CDXGISwapChain__SetColorSpace_enum_DXGI_MULTIPLANE_OVERLAY_YCbCr_FLAGS_____2___SAPIETWHelper { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct DXGIContractHr_class_DXGIContract_class_Valid_0___class_Valid__2005270527___class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp___struct__public__virtual_long___cdecl_CDXGISwapChain__SetDestSize_unsigned_int__unsigned_int_____2___SAPIETWHelper { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct DXGIContractHr_class_DXGIContract_class_Valid_0___class_Valid__2005270527___class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp___struct__public__virtual_long___cdecl_CDXGISwapChain__SetMatrixTransform_struct_DXGI_MATRIX_3X2_F_const_______2___SAPIETWHelper { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct DXGIContractHr_class_DXGIContract_class_Valid_0___class_Valid__2005270527___class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp___struct__public__virtual_long___cdecl_CDXGISwapChain__SetMaximumFrameLatency_unsigned_int_____2___SAPIETWHelper { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct DXGIContractHr_class_DXGIContract_class_Valid_0___class_Valid__2005270527___class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp___struct__public__virtual_long___cdecl_CDXGISwapChain__SetSourceRect_struct_tagRECT_const_______2___SAPIETWHelper { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct DXGIContractHr_class_DXGIContract_class_Valid_0___class_Valid__2005270527___class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp___struct__public__virtual_long___cdecl_CDXGISwapChain__SetSourceSize_unsigned_int__unsigned_int_____2___SAPIETWHelper { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct DXGIContractHr_class_DXGIContract_class_Valid_0___class_Valid__2005270527___class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp___struct__public__virtual_long___cdecl_CDXGISwapChain__SetTargetRect_struct_tagRECT_const_______2___SAPIETWHelper { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct DXGIContractHr_class_DXGIContract_class_Valid_0___class_Valid__2005270527___class_Valid_142213128___class_Valid__2005270523___class_Valid__2005532292___class_Valid__2005204990___class_Valid__2005270494___class_Valid__2005530518___class_Valid__2005530502___class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp___class_DXGIContractHrBase { _opaque: [u8; 0] }
@@ -665,9 +629,6 @@ pub struct DXGIContractHr_class_DXGIContract_class_Valid_0___class_Valid__200527
 pub struct DXGIContractHr_class_DXGIContract_class_Valid_0___class_Valid__2005270527___class_Valid__2147024809___class_Valid_142213121___class_Valid_142213129___class_Valid_142213125___class_Valid_142213127___class_Valid__2005270523___class_Valid__2005270486___class_Valid__2147024882___class_Valid__2005532292___class_Valid__2005270524___class_Valid__2005270494___class_Valid__2005270518___class_Valid_142213130___class_Valid_142213167___class_NoOp__class_NoOp__class_NoOp__class_NoOp___class_DXGIContractHrBase { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct DXGIContractHr_class_DXGIContract_class_Valid_0___class_Valid__2005270527___class_Valid__2147024809___class_Valid_142213121___class_Valid_142213129___class_Valid_142213125___class_Valid_142213127___class_Valid__2005270523___class_Valid__2005270486___class_Valid__2147024882___class_Valid__2005532292___class_Valid__2005270524___class_Valid__2005270494___class_Valid__2005270518___class_Valid_142213130___class_Valid_142213167___class_NoOp__class_NoOp__class_NoOp__class_NoOp___struct__public__virtual_long___cdecl_CDXGISwapChain__PresentBuffer_unsigned_int__unsigned_int__unsigned_int_____2___SAPIETWHelper { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct DXGIContractHr_class_DXGIContract_class_Valid_0___class_Valid__2005270527___class_Valid__2147467262___class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp___class_DXGIContractHrBase { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -680,13 +641,10 @@ pub struct DXGIContractHr_class_DXGIContract_class_Valid_0___class_Valid__214702
 pub struct DXGIContractHr_class_DXGIContract_class_Valid_0___class_Valid__2147024809___class_Valid__2005270490___class_Valid__2005270527___class_Valid__2005270524___class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp___class_DXGIContractHrBase { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct DXGIContractHr_class_DXGIContract_class_Valid_0___class_Valid__2147024809___class_Valid__2147024882___class_Valid__2005270526___class_Valid__2005270494___class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp___struct__public__virtual_long___cdecl_CDXGIAdapter__EnumOutputs2_unsigned_int__unsigned_int__struct_IDXGIOutput_________2___SAPIETWHelper { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct DXGIContractHr_class_DXGIContract_class_Valid_0___class_Valid__2147024809___class_Valid__2147024882___class_Valid__2005270527___class_Valid__2005270523___class_Valid__2005532292___class_Valid__2005204990___class_Valid__2005270494___class_Valid__2005530518___class_Valid__2005530502___class_Valid__2005270491___class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp___class_DXGIContractHrBase { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct DXGIContractHr_class_DXGIContract_class_Valid_0___class_Valid__2147024809___class_Valid__2147024891___class_Valid__2005270524___class_Valid__2005270494___class_Valid__2005270488___class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp___class_DXGIContractHrBase { _opaque: [u8; 0] }
+pub struct DXGIContractHr_class_DXGIContract_class_Valid_0___class_Valid__2147024809___class_Valid__2147024891___class_Valid__2005270524___class_Valid__2005270494___class_Valid__2005270488___class_Valid__2005270478___class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp___class_DXGIContractHrBase { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct DXGIContractHr_class_DXGIContract_class_Valid_0___class_Valid__2147024882___class_Valid__2005270527___class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp___class_DXGIContractHrBase { _opaque: [u8; 0] }
@@ -696,9 +654,6 @@ pub struct DXGIContractHr_class_DXGIContract_class_Valid_0___class_Valid__214702
 
 #[repr(C)]
 pub struct DXGILogMarkerHelper { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct DXGITrack_long { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct GDI_THUNKS { _opaque: [u8; 0] }
@@ -722,6 +677,9 @@ pub struct NotificationRegistry { _opaque: [u8; 0] }
 pub struct NotificationRegistry_NotificationRecord { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct OcclusionFactoryData { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct OcclusionModuleData { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -731,19 +689,19 @@ pub struct OutputEnumerator { _opaque: [u8; 0] }
 pub struct ProxyWindow { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct R8G8B8A8_UINT { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct SAdapterDesc { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct SGuid { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct SOutputDesc { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct SafeHANDLE { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct ScopeExit_class__lambda_078b72dd94abf7d63532289aa0d2321f { _opaque: [u8; 0] }
+pub struct ScopedD3D12InternalDeviceChildCreation { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct StereoFactoryData { _opaque: [u8; 0] }
@@ -782,7 +740,13 @@ pub struct float16 { _opaque: [u8; 0] }
 pub struct type_info { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct unique_usecntptr_deleter_struct_IDXGIFenceInternal { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct unique_usecntptr_deleter_struct_IDXGIResource { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct unique_usecntptr_struct_IDXGIFenceInternal { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct unique_usecntptr_struct_IDXGIResource { _opaque: [u8; 0] }

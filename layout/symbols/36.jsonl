@@ -1,19 +1,15 @@
-{"/rva":285516,"/size":200,"/vaddr":6442736460,"@id":"??$_Median@PEAUSAdapterDesc@@@std@@YAXPEAUSAdapterDesc@@00@Z"}
-{"/rva":287408,"/size":454,"/vaddr":6442738352,"@id":"??0?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@QEAA@AEBUTConstructorArgs@0@@Z"}
-{"/rva":204492,"/size":60,"/vaddr":6442655436,"@id":"??1?$CComPtr@UIDXGIOutput@@@ATL@@QEAA@XZ"}
-{"/rva":379816,"/size":0,"/vaddr":6442830760,"@id":"??_7_System_error_category@std@@6B@"}
-{"/rva":437592,"/size":0,"/vaddr":6442888536,"@id":"??_C@_09DBHOKEID@BC4_SNORM?$AA@"}
-{"/rva":439472,"/size":0,"/vaddr":6442890416,"@id":"??_C@_0BE@IGIKIGHA@ASTC_12X12_TYPELESS?$AA@"}
-{"/rva":436792,"/size":0,"/vaddr":6442887736,"@id":"??_C@_0O@NCLAPPGJ@R8G8B8A8_SINT?$AA@"}
-{"/rva":434424,"/size":0,"/vaddr":6442885368,"@id":"??_C@_0P@BNDAFDPD@?4?4?4_CoreWindow?$AA@"}
-{"/rva":63104,"/size":0,"/vaddr":6442514048,"@id":"?CreateSoftwareAdapter@CDXGIFactory@@UEAAJPEAUHINSTANCE__@@PEAPEAUIDXGIAdapter@@@Z"}
-{"/rva":364908,"/size":200,"/vaddr":6442815852,"@id":"?GetMetaDataInternal@CDXGIIndirectSwapChain@@AEAAJIPEAXPEAI_N@Z"}
-{"/rva":5464,"/size":0,"/vaddr":6442456408,"@id":"?IsColorSpaceSupported@CDXGISwapChain@@QEAA_NW4DXGI_COLOR_SPACE_TYPE@@@Z"}
-{"/rva":321296,"/size":28,"/vaddr":6442772240,"@id":"?SetPrivateData@CDXGISwapChain@@UEAAJAEBU_GUID@@IPEBX@Z"}
-{"/procedure_size":213,"/rva":64024,"/size":213,"/vaddr":6442514968,"@id":"CDXGIFactory::RemoveAdapter"}
-{"/procedure_size":36,"/rva":100772,"/size":36,"/vaddr":6442551716,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2147942487>,Valid<2147942414>,Valid<2289696770>,Valid<2289696802>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,`CDXGIAdapter::EnumOutputs2'::`2'::SAPIETWHelper>::operator long"}
-{"/rva":428144,"/size":0,"/vaddr":6442879088,"@id":"_TraceLoggingMetadata"}
-{"/procedure_size":12,"/rva":254304,"/size":12,"/vaddr":6442705248,"@id":"`CDXGIOutput::FillModeDescFromDesktopWithQDC'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":140258,"/size":12,"/vaddr":6442591202,"@id":"`CDXGISwapChain::BindToDwm'::`1'::dtor$1"}
-{"/procedure_size":12,"/rva":141502,"/size":12,"/vaddr":6442592446,"@id":"`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::dtor$6"}
-{"/procedure_size":12,"/rva":135766,"/size":12,"/vaddr":6442586710,"@id":"`std::_List_buy<std::pair<SGuid const ,CPrivateData>,std::allocator<std::pair<SGuid const ,CPrivateData> > >::_Buynode<std::pair<_GUID,CPrivateData> >'::`1'::dtor$1"}
+{"/rva":301172,"/size":196,"/vaddr":6442752116,"@id":"??$_Median@PEAUSAdapterDesc@@@std@@YAXPEAUSAdapterDesc@@00@Z"}
+{"/rva":303056,"/size":716,"/vaddr":6442754000,"@id":"??0?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@QEAA@AEBUTConstructorArgs@0@@Z"}
+{"/rva":220628,"/size":52,"/vaddr":6442671572,"@id":"??1?$CComPtr@UIDXGIOutput@@@ATL@@QEAA@XZ"}
+{"/rva":396504,"/size":0,"/vaddr":6442847448,"@id":"??_7_System_error_category@std@@6B@"}
+{"/rva":457064,"/size":0,"/vaddr":6442908008,"@id":"??_C@_09DBHOKEID@BC4_SNORM?$AA@"}
+{"/rva":458944,"/size":0,"/vaddr":6442909888,"@id":"??_C@_0BE@IGIKIGHA@ASTC_12X12_TYPELESS?$AA@"}
+{"/rva":456264,"/size":0,"/vaddr":6442907208,"@id":"??_C@_0O@NCLAPPGJ@R8G8B8A8_SINT?$AA@"}
+{"/rva":451736,"/size":0,"/vaddr":6442902680,"@id":"??_C@_0P@BNDAFDPD@?4?4?4_CoreWindow?$AA@"}
+{"/rva":232996,"/size":172,"/vaddr":6442683940,"@id":"?CreateInstance@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@SAJPEAPEAV12@@Z"}
+{"/rva":64496,"/size":220,"/vaddr":6442515440,"@id":"?CreateSoftwareAdapter@CDXGIFactory@@UEAAJPEAUHINSTANCE__@@PEAPEAUIDXGIAdapter@@@Z"}
+{"/rva":273128,"/size":56,"/vaddr":6442724072,"@id":"?GetAdapterLuid@CDXGIOutput@@QEAA?AU_LUID@@XZ"}
+{"/rva":379092,"/size":196,"/vaddr":6442830036,"@id":"?GetMetaDataInternal@CDXGIIndirectSwapChain@@AEAAJIPEAXPEAI_N@Z"}
+{"/rva":10876,"/size":80,"/vaddr":6442461820,"@id":"?IsColorSpaceSupported@CDXGISwapChain@@QEAA_NW4DXGI_COLOR_SPACE_TYPE@@@Z"}
+{"/rva":337488,"/size":20,"/vaddr":6442788432,"@id":"?SetPrivateData@CDXGISwapChain@@UEAAJAEBU_GUID@@IPEBX@Z"}
+{"/rva":445912,"/size":0,"/vaddr":6442896856,"@id":"_TraceLoggingMetadata"}

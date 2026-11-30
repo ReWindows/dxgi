@@ -1,8 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":216060,"/size":172,"@id":"?InitThread@?$ThreadAffinitizedWorkerThread@W4MUTEX_COMMANDS@@@@IEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":314592,"/size":32,"@id":"?LOLeave@CDXGIFactory@@UEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":133792,"/size":16,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChain@@@@WKI@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":114608,"/size":161,"@id":"?RegisterOcclusionStatusEvent@CDXGIFactory@@UEAAJPEAXPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":272248,"/size":240,"@id":"Template_pqqqqqqqq"}
-{"/cfg_edges":[],"/instructions":[],"/rva":368742,"/size":12,"@id":"`ATL::CComObject<CDXGI2Display>::~CComObject<CDXGI2Display>'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":138209,"/size":72,"@id":"`CDXGIFactory::MakeWindowAssociation'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":333467,"/size":12,"@id":"`CDXGISwapChain::CreateHybridFSSurfaces'::`1'::dtor$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":232452,"/size":132,"@id":"??0?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@QEAA@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":390444,"/size":180,"@id":"?InitThread@?$ThreadAffinitizedWorkerThread@W4MUTEX_COMMANDS@@@@IEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":330864,"/size":16,"@id":"?LOLeave@CDXGIFactory@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127920,"/size":16,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChain@@@@WKI@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":58368,"/size":176,"@id":"?RegisterOcclusionStatusEvent@CDXGIFactory@@UEAAJPEAXPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":288532,"/size":236,"@id":"Template_pqqqqqqqq"}

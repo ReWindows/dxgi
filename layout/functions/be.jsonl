@@ -1,8 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":242664,"/size":104,"@id":"??1CETWEvent_IDXGIOutput_GetGammaControlCapabilities@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":100700,"/size":72,"@id":"??4?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAHAAFH@@@V?$Valid@$0IAAHAAAO@@@V?$Valid@$0IIHKAAAC@@@V?$Valid@$0IIHKAACC@@@VNoOp@@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@@@USAPIETWHelper@?1??EnumOutputs2@CDXGIAdapter@@UEAAJIIPEAPEAUIDXGIOutput@@@Z@@@QEAA?AV0@J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":23824,"/size":36,"@id":"?DoesProcessHaveAnyAdapterBlockList@@YAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":215720,"/size":340,"@id":"?InitMutex@CDXGIMutexInSeparateThread@@QEAAJPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":372912,"/size":352,"@id":"?UpdateModeAndSource@CDXGI2Display@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":121712,"/size":16,"@id":"?name@_System_error_category@std@@UEBAPEBDXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":127008,"/size":32,"@id":"__imp_load_CreateCompatibleDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":212383,"/size":12,"@id":"`CDXGIOutputDuplication::Initialize'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":92968,"/size":56,"@id":"??$_Buynode@AEBQEAVCDXGIOutput@@@?$_List_buy@PEAVCDXGIOutput@@V?$allocator@PEAVCDXGIOutput@@@std@@@std@@QEAAPEAU?$_List_node@PEAVCDXGIOutput@@PEAX@1@PEAU21@0AEBQEAVCDXGIOutput@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":258352,"/size":96,"@id":"??1CETWEvent_IDXGIOutput_GetGammaControlCapabilities@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28088,"/size":32,"@id":"?DoesProcessHaveAnyAdapterBlockList@@YAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":231656,"/size":336,"@id":"?InitMutex@CDXGIMutexInSeparateThread@@QEAAJPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":388024,"/size":344,"@id":"?UpdateModeAndSource@CDXGI2Display@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":117184,"/size":8,"@id":"?name@_System_error_category@std@@UEBAPEBDXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":121634,"/size":133,"@id":"__imp_load_CreateCompatibleDC"}

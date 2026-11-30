@@ -1,11 +1,7 @@
 {"@id":"??1CDXGISurfaceDIBSection@@QEAA@XZ","symbol_ids":["??1CDXGISurfaceDIBSection@@QEAA@XZ"]}
-{"@id":"?AddRef@?$CMTUseCountedObject@VCDXGISwapChain@@@@UEAAKXZ","symbol_ids":["?AddRef@?$CMTUseCountedObject@VCDXGISwapChain@@@@UEAAKXZ","CMTUseCountedObject<CDXGISwapChain>::AddRef"]}
-{"@id":"?CreateSurfaceInternalExtended@CDXGISwapChain@@QEAAJPEAUIDXGISwapChainInternal@@PEAUIUseCounted2@@PEAUIDXGISwapBufferInternal@@PEBUDXGI_SURFACE_DESC@@IIIIPEAXPEBIPEAPEAUIDXGIResource@@_N@Z","symbol_ids":["?CreateSurfaceInternalExtended@CDXGISwapChain@@QEAAJPEAUIDXGISwapChainInternal@@PEAUIUseCounted2@@PEAUIDXGISwapBufferInternal@@PEBUDXGI_SURFACE_DESC@@IIIIPEAXPEBIPEAPEAUIDXGIResource@@_N@Z","CDXGISwapChain::CreateSurfaceInternalExtended"]}
+{"@id":"?AddRef@?$CMTUseCountedObject@VCDXGISwapChain@@@@UEAAKXZ","symbol_ids":["?AddRef@?$CMTUseCountedObject@VCDXGISwapChain@@@@UEAAKXZ"]}
+{"@id":"?CreateSurfaceInternalExtended@CDXGISwapChain@@QEAAJPEAUIDXGISwapChainInternal@@PEAUIUseCounted2@@PEAUIDXGISwapBufferInternal@@PEBUDXGI_SURFACE_DESC@@IIIIPEAXPEBIPEAPEAUIDXGIResource@@_N@Z","symbol_ids":["?CreateSurfaceInternalExtended@CDXGISwapChain@@QEAAJPEAUIDXGISwapChainInternal@@PEAUIUseCounted2@@PEAUIDXGISwapBufferInternal@@PEBUDXGI_SURFACE_DESC@@IIIIPEAXPEBIPEAPEAUIDXGIResource@@_N@Z"]}
 {"@id":"?QueryInterface@CPublicUseCountWatcher@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@CPublicUseCountWatcher@@UEAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"Template_ppqz","symbol_ids":["Template_ppqz"]}
 {"@id":"Template_pqqZRZR","symbol_ids":["Template_pqqZRZR"]}
 {"@id":"__imp_load_SetWindowDisplayAffinity","symbol_ids":["__imp_load_SetWindowDisplayAffinity"]}
-{"@id":"`CDXGIFactory::CreateSwapChainImpl'::`1'::dtor$3","symbol_ids":["`CDXGIFactory::CreateSwapChainImpl'::`1'::dtor$3"]}
-{"@id":"`CDXGIOutput::TakeOwnershipImpl'::`1'::dtor$1","symbol_ids":["`CDXGIOutput::TakeOwnershipImpl'::`1'::dtor$1"]}
-{"@id":"`CDXGISwapChain::BindToDwm'::`1'::dtor$2","symbol_ids":["`CDXGISwapChain::BindToDwm'::`1'::dtor$2"]}
-{"@id":"`CDXGISwapChain::CreateFullscreenObjects'::`1'::dtor$2","symbol_ids":["`CDXGISwapChain::CreateFullscreenObjects'::`1'::dtor$2"]}

@@ -4,8 +4,3 @@
 {"@id":"?GetParent@?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?GetParent@?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?erase@?$vector@_KV?$allocator@_K@std@@@std@@QEAA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@_K@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@_K@std@@@std@@@2@0@Z","symbol_ids":["?erase@?$vector@_KV?$allocator@_K@std@@@std@@QEAA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@_K@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@_K@std@@@std@@@2@0@Z"]}
 {"@id":"?toFloat32_AsUINT32Bits@float16@@QEBAIXZ","symbol_ids":["?toFloat32_AsUINT32Bits@float16@@QEBAIXZ"]}
-{"@id":"`CDXGISwapChain::GetFrameStatisticsCore'::`1'::dtor$3","symbol_ids":["`CDXGISwapChain::GetFrameStatisticsCore'::`1'::dtor$3"]}
-{"@id":"`CDXGISwapChain::ScenarioResizeBuffers'::`1'::catch$0","symbol_ids":["`CDXGISwapChain::ScenarioResizeBuffers'::`1'::catch$0"]}
-{"@id":"`CDriverBlockList::CDriverBlockList'::`1'::dtor$0","symbol_ids":["`CDriverBlockList::CDriverBlockList'::`1'::dtor$0"]}
-{"@id":"`StereoModuleData::EvalAvailability'::`1'::dtor$2","symbol_ids":["`StereoModuleData::EvalAvailability'::`1'::dtor$2"]}
-{"@id":"`std::_Tree_alloc<0,std::_Tree_base_types<std::pair<GDIDeviceMapKey const ,SAdapterHandle>,std::allocator<std::pair<GDIDeviceMapKey const ,SAdapterHandle> > > >::_Buyheadnode'::`1'::catch$0","symbol_ids":["`std::_Tree_alloc<0,std::_Tree_base_types<std::pair<GDIDeviceMapKey const ,SAdapterHandle>,std::allocator<std::pair<GDIDeviceMapKey const ,SAdapterHandle> > > >::_Buyheadnode'::`1'::catch$0"]}

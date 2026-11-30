@@ -1,10 +1,7 @@
 {"@id":"??$StretchScanline@$0FJ@$0BM@@@YAXPEAEII0II@Z","symbol_ids":["??$StretchScanline@$0FJ@$0BM@@@YAXPEAEII0II@Z","??$StretchScanline@$0FJ@$0BN@@@YAXPEAEII0II@Z"]}
+{"@id":"??0ScopedD3D12InternalDeviceChildCreation@@QEAA@PEAUID3D12DebugDeviceInternal@@@Z","symbol_ids":["??0ScopedD3D12InternalDeviceChildCreation@@QEAA@PEAUID3D12DebugDeviceInternal@@@Z"]}
 {"@id":"?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WMA@EAAKXZ","symbol_ids":["?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WMA@EAAKXZ"]}
 {"@id":"?CreateDisplaySwapChainInternal@CDXGIFactory@@QEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC_INTERNAL@@PEAVCDXGIOutput@@AEBU_GUID@@PEAPEAX@Z","symbol_ids":["?CreateDisplaySwapChainInternal@CDXGIFactory@@QEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC_INTERNAL@@PEAVCDXGIOutput@@AEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?FillModeDescFromRemoteDesktop@CDXGIOutput@@QEAAXPEAUDXGI_MODE_DESC1@@PEAW4DXGI_MODE_ROTATION@@@Z","symbol_ids":["?FillModeDescFromRemoteDesktop@CDXGIOutput@@QEAAXPEAUDXGI_MODE_DESC1@@PEAW4DXGI_MODE_ROTATION@@@Z"]}
 {"@id":"?GetDesc@CDXGIOutputDuplication@@UEAAXPEAUDXGI_OUTDUPL_DESC@@@Z","symbol_ids":["?GetDesc@CDXGIOutputDuplication@@UEAAXPEAUDXGI_OUTDUPL_DESC@@@Z"]}
 {"@id":"__imp_load_CombineRgn","symbol_ids":["__imp_load_CombineRgn"]}
-{"@id":"`CDXGI2Factory::CreateDisplaySwapChain'::`1'::catch$1","symbol_ids":["`CDXGI2Factory::CreateDisplaySwapChain'::`1'::catch$1"]}
-{"@id":"`CDXGIBaseAdapter::InstanceThunks'::`1'::catch$0","symbol_ids":["`CDXGIBaseAdapter::InstanceThunks'::`1'::catch$0"]}
-{"@id":"`CDXGIOutput::FindClosestMatchingMode'::`1'::catch$0","symbol_ids":["`CDXGIOutput::FindClosestMatchingMode'::`1'::catch$0"]}
-{"@id":"`CUseCountedObject<CD3D12ResourceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList> >::CUseCountedObject<CD3D12ResourceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList> >'::`1'::dtor$2","symbol_ids":["`CUseCountedObject<CD3D12ResourceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList> >::CUseCountedObject<CD3D12ResourceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList> >'::`1'::dtor$2"]}

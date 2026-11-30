@@ -1,12 +1,15 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 78 member(s).
+// Reconstructed from dxgi.dll by Windissect. 81 member(s).
 class CDXGIFactory {
 public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?ApplicationPresentationMode@CDXGIFactory@@UEAAJPEAUHWND__@@PEAXPEAW4DXGI_APPLICATION_PRESENT_MODE@@AEBU_GUID@@PEAPEAX@Z
     virtual long ApplicationPresentationMode(HWND__*, void *, int *, _GUID const &, void * *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?ApplicationPresentationModeImpl@CDXGIFactory@@QEAAJPEAUHWND__@@PEAXPEAW4DXGI_APPLICATION_PRESENT_MODE@@AEBU_GUID@@PEAPEAX@Z
+    long ApplicationPresentationModeImpl(HWND__*, void *, int *, _GUID const &, void * *);
     // Category: Ctor | Source: PDB Internal
     // Symbol: ??0CDXGIFactory@@QEAA@XZ
     CDXGIFactory();
@@ -68,14 +71,14 @@ public:
     // Symbol: ?EnumAdapterByLuid@CDXGIFactory@@UEAAJU_LUID@@AEBU_GUID@@PEAPEAX@Z
     virtual long EnumAdapterByLuid(_LUID, _GUID const &, void * *);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?EnumAdapterFromHandle@CDXGIFactory@@QEAAJIPEAPEAUIDXGIAdapter@@@Z
-    long EnumAdapterFromHandle(unsigned int, IDXGIAdapter * *);
-    // Category: Method | Source: PDB Internal
     // Symbol: ?EnumAdapters@CDXGIFactory@@UEAAJIPEAPEAUIDXGIAdapter@@@Z
     virtual long EnumAdapters(unsigned int, IDXGIAdapter * *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?EnumAdapters1@CDXGIFactory@@UEAAJIPEAPEAUIDXGIAdapter1@@@Z
     virtual long EnumAdapters1(unsigned int, IDXGIAdapter1* *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?EnumOutputByLuid@CDXGIFactory@@UEAAJU_LUID@@AEBU_GUID@@PEAPEAX@Z
+    virtual long EnumOutputByLuid(_LUID, _GUID const &, void * *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?EnumWarpAdapter@CDXGIFactory@@UEAAJAEBU_GUID@@PEAPEAX@Z
     virtual long EnumWarpAdapter(_GUID const &, void * *);
@@ -167,6 +170,9 @@ public:
     // Symbol: ?RegisterStereoStatusWindow@CDXGIFactory@@UEAAJPEAUHWND__@@IPEAK@Z
     virtual long RegisterStereoStatusWindow(HWND__*, unsigned int, unsigned long *);
     // Category: Method | Source: PDB Internal
+    // Symbol: ?RegistryAppOnHMDChangedCallback@CDXGIFactory@@SAX_NKPEAX@Z
+    static void RegistryAppOnHMDChangedCallback(bool, unsigned long, void *);
+    // Category: Method | Source: PDB Internal
     // Symbol: ?ReleaseLock@CDXGIFactory@@UEAAXXZ
     virtual void ReleaseLock();
     // Category: Method | Source: PDB Internal
@@ -209,6 +215,9 @@ public:
     // Symbol: ??1CDXGIFactory@@QEAA@XZ
     ~CDXGIFactory();
 protected:
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?CreateSwapChainDWMImpl@CDXGIFactory@@IEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC_INTERNAL@@PEAPEAUIDXGISwapChainDWM@@@Z
+    long CreateSwapChainDWMImpl(IUnknown *, DXGI_SWAP_CHAIN_DESC_INTERNAL *, IDXGISwapChainDWM * *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?CreateSwapChainForHwndImpl@CDXGIFactory@@IEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC_INTERNAL@@_NPEAUIDXGIOutput@@PEAPEAUIDXGISwapChain1@@@Z
     long CreateSwapChainForHwndImpl(IUnknown *, DXGI_SWAP_CHAIN_DESC_INTERNAL *, bool, IDXGIOutput *, IDXGISwapChain1* *);

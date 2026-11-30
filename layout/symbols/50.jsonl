@@ -1,17 +1,14 @@
-{"/rva":224928,"/size":176,"/vaddr":6442675872,"@id":"??$StretchScanline@$0BI@$0BN@@@YAXPEAEII0II@Z"}
-{"/rva":100652,"/size":48,"/vaddr":6442551596,"@id":"??0CLockedDLLGlobals@@QEAA@XZ"}
-{"/rva":204608,"/size":60,"/vaddr":6442655552,"@id":"??1?$CComPtr@UIDXGISwapChain@@@ATL@@QEAA@XZ"}
-{"/rva":409928,"/size":0,"/vaddr":6442860872,"@id":"??_C@_0BE@MKFDAFMP@no?5stream?5resources?$AA@"}
-{"/rva":311760,"/size":0,"/vaddr":6442762704,"@id":"?GetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGILightweightDevice@@@@UEAAJAEBU_GUID@@PEAIPEAX@Z"}
-{"/rva":322944,"/size":44,"/vaddr":6442773888,"@id":"?SetPrivateDataInterface@CDXGIFactory@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"}
-{"/rva":134480,"/size":16,"/vaddr":6442585424,"@id":"?UCAddUse@?$CUseCountedObject@V?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@UEAAKXZ"}
-{"/procedure_size":27,"/rva":114564,"/size":27,"/vaddr":6442565508,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,Valid<2289696802>,Valid<142213128>,Valid<2289696805>,Valid<2289696772>,Valid<2289696770>,Valid<2147942414>,Valid<2147500037>,Valid<2289696773>,Valid<2289435004>,Valid<2289762306>,Valid<2147942487>,Valid<2289436778>,Valid<2289436794>,NoOp,NoOp,NoOp,NoOp,NoOp>,DXGIContractHrBase>::operator long"}
-{"/rva":283136,"/size":88,"/vaddr":6442734080,"@id":"DXGIGetDebugInterface1"}
-{"/rva":429584,"/size":0,"/vaddr":6442880528,"@id":"EventDestroyFactory"}
-{"/rva":430672,"/size":0,"/vaddr":6442881616,"@id":"IDXGIFactory_CreateSoftwareAdapter_Stop"}
-{"/rva":431096,"/size":0,"/vaddr":6442882040,"@id":"_GUID_9d8e1289_d7b3_465f_8126_250e349af85d"}
-{"/rva":399344,"/size":0,"/vaddr":6442850288,"@id":"__xc_a"}
-{"/procedure_size":37,"/rva":137728,"/size":37,"/vaddr":6442588672,"@id":"`CDXGIFactory::FinalConstruct'::`1'::catch$1"}
-{"/procedure_size":12,"/rva":260805,"/size":12,"/vaddr":6442711749,"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$5"}
-{"/procedure_size":27,"/rva":134878,"/size":27,"/vaddr":6442585822,"@id":"`CLazyModule::InsertSwapChain'::`1'::catch$0"}
-{"/procedure_size":12,"/rva":143808,"/size":12,"/vaddr":6442594752,"@id":"`dynamic atexit destructor for 'g_Module''"}
+{"/rva":241084,"/size":172,"/vaddr":6442692028,"@id":"??$StretchScanline@$0BI@$0BN@@@YAXPEAEII0II@Z"}
+{"/rva":220724,"/size":52,"/vaddr":6442671668,"@id":"??1?$CComPtr@UIDXGISwapChain@@@ATL@@QEAA@XZ"}
+{"/rva":427000,"/size":0,"/vaddr":6442877944,"@id":"??_C@_0BE@MKFDAFMP@no?5stream?5resources?$AA@"}
+{"/rva":281120,"/size":0,"/vaddr":6442732064,"@id":"?GetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGILightweightDevice@@@@UEAAJAEBU_GUID@@PEAIPEAX@Z"}
+{"/rva":233408,"/size":256,"/vaddr":6442684352,"@id":"?GetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput6@@@@UEAAJAEBU_GUID@@PEAIPEAX@Z"}
+{"/rva":338368,"/size":40,"/vaddr":6442789312,"@id":"?SetPrivateDataInterface@CDXGIFactory@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"}
+{"/rva":103840,"/size":16,"/vaddr":6442554784,"@id":"?UCAddUse@?$CUseCountedObject@V?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@UEAAKXZ"}
+{"/rva":299088,"/size":80,"/vaddr":6442750032,"@id":"DXGIGetDebugInterface1"}
+{"/rva":448296,"/size":0,"/vaddr":6442899240,"@id":"EventDestroyFactory"}
+{"/rva":447320,"/size":0,"/vaddr":6442898264,"@id":"IDXGIFactory_CreateSoftwareAdapter_Stop"}
+{"/rva":123172,"/size":78,"/vaddr":6442574116,"@id":"IsIsWindowPresent"}
+{"/rva":449264,"/size":0,"/vaddr":6442900208,"@id":"_GUID_9d8e1289_d7b3_465f_8126_250e349af85d"}
+{"/rva":416088,"/size":0,"/vaddr":6442867032,"@id":"__xc_a"}
+{"/rva":519344,"/size":0,"/vaddr":6442970288,"@id":"ext-ms-win-ntuser-gui-l1-3-1_NULL_THUNK_DATA_DLN"}

@@ -1,13 +1,9 @@
-{"/rva":203744,"/size":0,"/vaddr":6442654688,"@id":"??1?$CComPtr@UID3D11Texture2D@@@ATL@@QEAA@XZ"}
-{"/rva":290632,"/size":56,"/vaddr":6442741576,"@id":"??1?$CUseCountedObject@V?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@UEAA@XZ"}
-{"/rva":242976,"/size":104,"/vaddr":6442693920,"@id":"??1CETWEvent_IDXGIOutput_TakeOwnership@@QEAA@XZ"}
-{"/rva":354000,"/size":36,"/vaddr":6442804944,"@id":"?UCQueryInterface@CPublicUseCountWatcher@@UEAAJKAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":395728,"/size":0,"/vaddr":6442846672,"@id":"?_entries@?1??_GetEntries@CDXGILightweightDevice@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B"}
-{"/procedure_size":13,"/rva":24860,"/size":13,"/vaddr":6442475804,"@id":"CMTUseCountedObject<CDXGISwapChain>::CFinalReleaseSentinel::~CFinalReleaseSentinel"}
-{"/rva":496536,"/size":0,"/vaddr":6442947480,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntuser_uicontext_ext_l1_1_0_dll"}
-{"/rva":501544,"/size":0,"/vaddr":6442952488,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-errorhandling-l1-1-1"}
-{"/rva":549520,"/size":0,"/vaddr":6443000464,"@id":"__imp_GetDeviceCaps"}
-{"/procedure_size":12,"/rva":359985,"/size":12,"/vaddr":6442810929,"@id":"`CDXGIAdapter::RegisterVideoMemoryBudgetChangeNotificationEvent'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":289105,"/size":12,"/vaddr":6442740049,"@id":"`TComObject<CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList> >::TComObject<CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList> >'::`1'::dtor$1"}
-{"/procedure_size":15,"/rva":143776,"/size":15,"/vaddr":6442594720,"@id":"`dynamic atexit destructor for 'std::_Error_objects<int>::_System_object''"}
-{"/procedure_size":225,"/rva":27092,"/size":225,"/vaddr":6442478036,"@id":"std::_Hash<std::_Umap_traits<SGuid,CPrivateData,std::_Uhash_compare<SGuid,std::hash<SGuid>,std::equal_to<SGuid> >,std::allocator<std::pair<SGuid const ,CPrivateData> >,0> >::_Insert<std::pair<SGuid const ,CPrivateData> & __ptr64,std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<SGuid const ,CPrivateData> > > > >"}
+{"/rva":219568,"/size":0,"/vaddr":6442670512,"@id":"??1?$CComPtr@UID3D11Texture2D@@@ATL@@QEAA@XZ"}
+{"/rva":306380,"/size":124,"/vaddr":6442757324,"@id":"??1?$CUseCountedObject@V?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@UEAA@XZ"}
+{"/rva":258640,"/size":96,"/vaddr":6442709584,"@id":"??1CETWEvent_IDXGIOutput_TakeOwnership@@QEAA@XZ"}
+{"/rva":368832,"/size":32,"/vaddr":6442819776,"@id":"?UCQueryInterface@CPublicUseCountWatcher@@UEAAJKAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":412400,"/size":0,"/vaddr":6442863344,"@id":"?_entries@?1??_GetEntries@CDXGILightweightDevice@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B"}
+{"/rva":518432,"/size":0,"/vaddr":6442969376,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntuser_uicontext_ext_l1_1_0_dll"}
+{"/rva":523580,"/size":0,"/vaddr":6442974524,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-errorhandling-l1-1-1"}
+{"/rva":570024,"/size":0,"/vaddr":6443020968,"@id":"__imp_GetDeviceCaps"}
+{"/rva":459628,"/size":0,"/vaddr":6442910572,"@id":"__real@3d000000"}

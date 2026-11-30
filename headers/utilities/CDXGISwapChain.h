@@ -1,11 +1,12 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 212 member(s).
+// Reconstructed from dxgi.dll by Windissect. 215 member(s).
 class CDXGISwapChain {
 public:
     class CCreateFullscreenSentinel;
     class CPrepWin32Sentinel;
+    class CrossAdapterFence;
     class HybridInfo;
     class ObjectLock;
     class ProxyFlipInfo;
@@ -14,8 +15,8 @@ public:
     // Symbol: ?AcquireBuffer@CDXGISwapChain@@UEAAJPEAUIDXGIResource@@I@Z
     virtual long AcquireBuffer(IDXGIResource *, unsigned int);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?AcquireBufferDecode@CDXGISwapChain@@QEAAJPEAUIDXGIResource@@I@Z
-    long AcquireBufferDecode(IDXGIResource *, unsigned int);
+    // Symbol: ?AcquireBufferDecode@CDXGISwapChain@@QEAAJI@Z
+    long AcquireBufferDecode(unsigned int);
     // Category: Method | Source: PDB Internal
     // Symbol: ?AdjustColorSpaceForXBOX@CDXGISwapChain@@QEAAXPEAW4DXGI_COLOR_SPACE_TYPE@@@Z
     void AdjustColorSpaceForXBOX(int *);
@@ -34,6 +35,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?CheckDirectFlipSupport@CDXGISwapChain@@UEAAJIPEAUIDXGIResource@@PEAH@Z
     virtual long CheckDirectFlipSupport(unsigned int, IDXGIResource *, int *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?CheckDwmVidPnOwnership@CDXGISwapChain@@UEAAJPEAH@Z
+    virtual long CheckDwmVidPnOwnership(int *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?CheckMonitorPowerAndVidPnOwnership@CDXGISwapChain@@QEAAJXZ
     long CheckMonitorPowerAndVidPnOwnership();
@@ -65,8 +69,8 @@ public:
     // Symbol: ?CreateSurfaceInternalExtended@CDXGISwapChain@@QEAAJPEAUIDXGISwapChainInternal@@PEAUIUseCounted2@@PEAUIDXGISwapBufferInternal@@PEBUDXGI_SURFACE_DESC@@IIIIPEAXPEBIPEAPEAUIDXGIResource@@_N@Z
     long CreateSurfaceInternalExtended(IDXGISwapChainInternal *, IUseCounted2*, IDXGISwapBufferInternal *, DXGI_SURFACE_DESC const *, unsigned int, unsigned int, unsigned int, unsigned int, void *, unsigned int const *, IDXGIResource * *, bool);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?CreateTrackedFenceExtended@CDXGISwapChain@@QEAAJ_KPEBU_SECURITY_ATTRIBUTES@@KIPEAPEAUDXGI_INTERNAL_TRACKED_FENCE@@PEAPEAX_N@Z
-    long CreateTrackedFenceExtended(uint64_t, _SECURITY_ATTRIBUTES const *, unsigned long, unsigned int, DXGI_INTERNAL_TRACKED_FENCE * *, void * *, bool);
+    // Symbol: ?CreateTrackedFenceExtended@CDXGISwapChain@@QEAAJ_KPEBU_SECURITY_ATTRIBUTES@@KIPEAPEAUIDXGIFenceInternal@@PEAPEAX_N@Z
+    long CreateTrackedFenceExtended(uint64_t, _SECURITY_ATTRIBUTES const *, unsigned long, unsigned int, IDXGIFenceInternal * *, void * *, bool);
     // Category: Method | Source: PDB Internal
     // Symbol: ?DescToDesc1@CDXGISwapChain@@SAXPEBUDXGI_SWAP_CHAIN_DESC@@PEAUDXGI_SWAP_CHAIN_DESC1@@PEAUDXGI_SWAP_CHAIN_FULLSCREEN_DESC@@@Z
     static void DescToDesc1(DXGI_SWAP_CHAIN_DESC const *, DXGI_SWAP_CHAIN_DESC1*, DXGI_SWAP_CHAIN_FULLSCREEN_DESC *);
@@ -142,6 +146,9 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetDevice@CDXGISwapChain@@UEAAJAEBU_GUID@@PEAPEAX@Z
     virtual long GetDevice(_GUID const &, void * *);
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?GetDeviceFlipExSemaphoreHandle@CDXGISwapChain@@QEAAPEAXXZ
+    void * GetDeviceFlipExSemaphoreHandle();
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetFrameLatencyWaitableObject@CDXGISwapChain@@UEAAPEAXXZ
     virtual void * GetFrameLatencyWaitableObject();
@@ -447,6 +454,9 @@ protected:
     // Symbol: ?DeviceInternalPresent@CDXGISwapChain@@IEAAJPEBUDXGI_PRESENTSURFACE@@PEBQEAUIDXGIResource@@IPEAU3@PEAXII@Z
     long DeviceInternalPresent(DXGI_PRESENTSURFACE const *, IDXGIResource * const *, unsigned int, IDXGIResource *, void *, unsigned int, unsigned int);
     // Category: Method | Source: PDB Internal
+    // Symbol: ?EnableRedirection@CDXGISwapChain@@IEAAXXZ
+    void EnableRedirection();
+    // Category: Method | Source: PDB Internal
     // Symbol: ?ExplicitSynch@CDXGISwapChain@@IEAAXI@Z
     void ExplicitSynch(unsigned int);
     // Category: Method | Source: PDB Internal
@@ -515,9 +525,6 @@ protected:
     // Category: Method | Source: PDB Internal
     // Symbol: ?UpdatePrintScreenHandling@CDXGISwapChain@@IEAAXXZ
     void UpdatePrintScreenHandling();
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?UseCrossAdapterFlip@CDXGISwapChain@@IEAA_NXZ
-    bool UseCrossAdapterFlip();
 private:
     // Category: Method | Source: PDB Internal
     // Symbol: ?AcquireNextIndirectBuffer@CDXGISwapChain@@AEAAJXZ
@@ -535,11 +542,17 @@ private:
     // Symbol: ?FlipHybridPrimary@CDXGISwapChain@@AEAAJPEAUIDXGIResource@@IPEAU_D3DKMT_PRESENT@@@Z
     long FlipHybridPrimary(IDXGIResource *, unsigned int, _D3DKMT_PRESENT *);
     // Category: Accessor | Source: PDB Internal
+    // Symbol: ?GetCrossAdapterFenceFlags@CDXGISwapChain@@AEAAIXZ
+    unsigned int GetCrossAdapterFenceFlags();
+    // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetPresentViaGdiSrc@CDXGISwapChain@@AEAA?AV?$CComPtr@UIDXGISurface1@@@ATL@@XZ
     WindissectOpaque GetPresentViaGdiSrc();
     // Category: Method | Source: PDB Internal
     // Symbol: ?HybridDirectFlipMode@CDXGISwapChain@@AEAA?AW4HYBRID_DFLIP_MODE@@XZ
     int HybridDirectFlipMode();
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?InitCrossAdapterFence@CDXGISwapChain@@AEAAJAEAUCrossAdapterFence@1@@Z
+    long InitCrossAdapterFence(WindissectOpaque &);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsDWMPlane@CDXGISwapChain@@AEBA_NI@Z
     bool IsDWMPlane(unsigned int) const;

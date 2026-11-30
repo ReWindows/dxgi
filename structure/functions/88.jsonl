@@ -1,8 +1,3 @@
 {"@id":"??$StretchScanline@$0BM@$0BM@@@YAXPEAEII0II@Z","symbol_ids":["??$StretchScanline@$0BM@$0BM@@@YAXPEAEII0II@Z","??$StretchScanline@$0BM@$0BN@@@YAXPEAEII0II@Z","??$StretchScanline@$0BN@$0BM@@@YAXPEAEII0II@Z","??$StretchScanline@$0BN@$0BN@@@YAXPEAEII0II@Z"]}
 {"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChain@@@@WII@EAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChain@@@@WII@EAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?message@_Generic_error_category@std@@UEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@2@H@Z","symbol_ids":["?message@_Generic_error_category@std@@UEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@2@H@Z"]}
-{"@id":"__DllMainCRTStartup$fin$8","symbol_ids":["__DllMainCRTStartup$fin$8"]}
-{"@id":"`ATL::CComObject<CDXGIOutput>::CreateInstance'::`1'::dtor$0","symbol_ids":["`ATL::CComObject<CDXGIOutput>::CreateInstance'::`1'::dtor$0"]}
-{"@id":"`CDXGIFactory::MakeWindowAssociation'::`1'::catch$1","symbol_ids":["`CDXGIFactory::MakeWindowAssociation'::`1'::catch$1"]}
-{"@id":"`CMTUseCountedObject<CDXGIIndirectSwapChain>::CMTUseCountedObject<CDXGIIndirectSwapChain>'::`1'::dtor$1","symbol_ids":["`CMTUseCountedObject<CDXGIIndirectSwapChain>::CMTUseCountedObject<CDXGIIndirectSwapChain>'::`1'::dtor$1"]}
-{"@id":"`std::basic_string<char,std::char_traits<char>,std::allocator<char> >::_Copy'::`1'::catch$1","symbol_ids":["`std::basic_string<char,std::char_traits<char>,std::allocator<char> >::_Copy'::`1'::catch$1"]}

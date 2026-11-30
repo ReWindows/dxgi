@@ -1,13 +1,10 @@
-{"/rva":393064,"/size":0,"/vaddr":6442844008,"@id":"??_7?$CCloserDMF@$03@@6B@"}
-{"/rva":342644,"/size":96,"/vaddr":6442793588,"@id":"?IsRectInSize@@YA_NPEBUtagRECT@@II@Z"}
-{"/rva":100520,"/size":0,"/vaddr":6442551464,"@id":"?Notify@NotificationRecord@NotificationRegistry@@QEBA_NXZ"}
-{"/rva":20044,"/size":112,"/vaddr":6442470988,"@id":"?StringCchCopyA@@YAJPEAD_KPEBD@Z"}
-{"/rva":280340,"/size":230,"/vaddr":6442731284,"@id":"?_Copy@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAX_K0@Z"}
-{"/rva":382944,"/size":0,"/vaddr":6442833888,"@id":"?_entries@?1??_GetEntries@?$CDXGIDeviceSubObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput5@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B"}
-{"/rva":270336,"/size":60,"/vaddr":6442721280,"@id":"?gammaToLinear@@YAMM@Z"}
-{"/procedure_size":27,"/rva":14124,"/size":27,"/vaddr":6442465068,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2147942414>,Valid<2289696769>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,DXGIContractHrBase>::operator long"}
-{"/rva":433320,"/size":0,"/vaddr":6442884264,"@id":"_GUID_41e7d1f2_a591_4f7b_a2e5_fa9c843e1c12"}
-{"/rva":431504,"/size":0,"/vaddr":6442882448,"@id":"_GUID_dc7dca35_2196_414d_9f53_617884032a60"}
-{"/rva":398528,"/size":0,"/vaddr":6442849472,"@id":"__imp_GetSystemDirectoryW"}
-{"/rva":549440,"/size":0,"/vaddr":6443000384,"@id":"__imp_IsWindowVisible"}
-{"/procedure_size":12,"/rva":212419,"/size":12,"/vaddr":6442663363,"@id":"`CDXGIOutputDuplication::Initialize'::`1'::dtor$4"}
+{"/rva":410120,"/size":0,"/vaddr":6442861064,"@id":"??_7?$CCloserDMF@$03@@6B@"}
+{"/rva":357628,"/size":92,"/vaddr":6442808572,"@id":"?IsRectInSize@@YA_NPEBUtagRECT@@II@Z"}
+{"/rva":21040,"/size":48,"/vaddr":6442471984,"@id":"?Notify@NotificationRecord@NotificationRegistry@@QEBA_NXZ"}
+{"/rva":28820,"/size":104,"/vaddr":6442479764,"@id":"?StringCchCopyA@@YAJPEAD_KPEBD@Z"}
+{"/rva":296176,"/size":324,"/vaddr":6442747120,"@id":"?_Copy@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAX_K0@Z"}
+{"/rva":286664,"/size":52,"/vaddr":6442737608,"@id":"?gammaToLinear@@YAMM@Z"}
+{"/rva":452848,"/size":0,"/vaddr":6442903792,"@id":"_GUID_41e7d1f2_a591_4f7b_a2e5_fa9c843e1c12"}
+{"/rva":445520,"/size":0,"/vaddr":6442896464,"@id":"_GUID_dc7dca35_2196_414d_9f53_617884032a60"}
+{"/rva":415216,"/size":0,"/vaddr":6442866160,"@id":"__imp_GetSystemDirectoryW"}
+{"/rva":569912,"/size":0,"/vaddr":6443020856,"@id":"__imp_IsWindowVisible"}

@@ -1,11 +1,9 @@
-{"/rva":290780,"/size":104,"/vaddr":6442741724,"@id":"??1CETWEvent_IDXGIFactory_CreateSwapChain@@QEAA@XZ"}
-{"/rva":438280,"/size":0,"/vaddr":6442889224,"@id":"??_C@_0BH@MKCKCMMO@R10G10B10A2_UNORM_SRGB?$AA@"}
-{"/rva":297564,"/size":143,"/vaddr":6442748508,"@id":"?CreateInstance@?$TComObject@V?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@SAXAEBUTConstructorArgs@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@PEAX1AEBU_GUID@@PEAPEAX@Z"}
-{"/rva":305272,"/size":280,"/vaddr":6442756216,"@id":"?ETWWrite@CDXGIFactory@@QEAAXXZ"}
-{"/rva":12528,"/size":80,"/vaddr":6442463472,"@id":"?IsWindowedStereoEnabled@CDXGIFactory@@UEAAHXZ"}
-{"/rva":397560,"/size":0,"/vaddr":6442848504,"@id":"?_entries@?1??_GetEntries@CDXGI2Enumeration@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B"}
-{"/rva":407288,"/size":0,"/vaddr":6442858232,"@id":"_GUID_189819f1_1db6_4b57_be54_1821339b85f7"}
-{"/rva":398856,"/size":0,"/vaddr":6442849800,"@id":"__imp___CxxFrameHandler3"}
-{"/procedure_size":40,"/rva":319197,"/size":40,"/vaddr":6442770141,"@id":"`CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList>::PresentExtended'::`1'::catch$1"}
-{"/procedure_size":12,"/rva":139175,"/size":12,"/vaddr":6442590119,"@id":"`CDXGISwapChain::ValidateResizeBuffers'::`1'::dtor$3"}
-{"/procedure_size":23,"/rva":142287,"/size":23,"/vaddr":6442593231,"@id":"`std::_Uninit_fill_n<SOutputDesc * __ptr64,unsigned __int64,SOutputDesc,std::allocator<SOutputDesc>,SOutputDesc>'::`1'::catch$0"}
+{"/rva":306560,"/size":96,"/vaddr":6442757504,"@id":"??1CETWEvent_IDXGIFactory_CreateSwapChain@@QEAA@XZ"}
+{"/rva":457752,"/size":0,"/vaddr":6442908696,"@id":"??_C@_0BH@MKCKCMMO@R10G10B10A2_UNORM_SRGB?$AA@"}
+{"/rva":313156,"/size":204,"/vaddr":6442764100,"@id":"?CreateInstance@?$TComObject@V?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@SAXAEBUTConstructorArgs@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@PEAX1AEBU_GUID@@PEAPEAX@Z"}
+{"/rva":321232,"/size":288,"/vaddr":6442772176,"@id":"?ETWWrite@CDXGIFactory@@QEAAXXZ"}
+{"/rva":5792,"/size":76,"/vaddr":6442456736,"@id":"?IsWindowedStereoEnabled@CDXGIFactory@@UEAAHXZ"}
+{"/rva":22224,"/size":276,"/vaddr":6442473168,"@id":"?LogSwapChainStatus@CDXGITelemetryHelper@@QEAAXAEBUSwapChainStatus@1@@Z"}
+{"/rva":414232,"/size":0,"/vaddr":6442865176,"@id":"?_entries@?1??_GetEntries@CDXGI2Enumeration@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B"}
+{"/rva":420104,"/size":0,"/vaddr":6442871048,"@id":"_GUID_189819f1_1db6_4b57_be54_1821339b85f7"}
+{"/rva":415816,"/size":0,"/vaddr":6442866760,"@id":"__imp___CxxFrameHandler3"}

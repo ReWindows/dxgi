@@ -1,17 +1,13 @@
-{"/rva":205244,"/size":104,"/vaddr":6442656188,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0MAAAAAAN@@@V?$Valid@$0MAAAACLG@@@V?$Valid@$0MAAAAABH@@@V?$Valid@$0MAAAAAKL@@@V?$Valid@$0MAAAAACC@@@V?$Valid@$0MAAAAALL@@@V?$Valid@$0IAAAAACF@@@V?$Valid@$0MAAAAHBI@@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@@@@@YAII@Z"}
-{"/rva":120192,"/size":0,"/vaddr":6442571136,"@id":"??1length_error@std@@UEAA@XZ"}
-{"/rva":393984,"/size":0,"/vaddr":6442844928,"@id":"??_7?$CUseCountedObject@V?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@6BIDXGIResource1@@@"}
-{"/rva":439120,"/size":0,"/vaddr":6442890064,"@id":"??_C@_0BD@HBCICEFI@ASTC_10X6_TYPELESS?$AA@"}
-{"/rva":107216,"/size":0,"/vaddr":6442558160,"@id":"?ConvertToKMT@CDXGISwapChain@@SAXPEBUDXGI_MULTIPLANE_OVERLAY_ATTRIBUTES@@PEAU_D3DKMT_MULTIPLANE_OVERLAY_ATTRIBUTES3@@@Z"}
-{"/rva":338208,"/size":84,"/vaddr":6442789152,"@id":"?GetBackgroundColor@CDXGISwapChain@@UEAAJPEAU_D3DCOLORVALUE@@@Z"}
-{"/rva":217568,"/size":97,"/vaddr":6442668512,"@id":"?GetUMDDeviceSize@CDXGIBaseAdapter@@UEAA_KIII@Z"}
-{"/rva":28880,"/size":64,"/vaddr":6442479824,"@id":"?UCReleaseUse@CPublicUseCountWatcher@@UEAAKXZ"}
-{"/rva":99128,"/size":0,"/vaddr":6442550072,"@id":"?Unlock@ObjectLock@CDXGISwapChain@@QEAAXXZ"}
-{"/procedure_size":45,"/rva":100520,"/size":45,"/vaddr":6442551464,"@id":"NotificationRegistry::NotificationRecord::Notify"}
-{"/rva":126080,"/size":32,"/vaddr":6442577024,"@id":"__imp_load_IntersectRect"}
-{"/rva":129600,"/size":32,"/vaddr":6442580544,"@id":"__imp_load_SetWindowPos"}
-{"/rva":512672,"/size":0,"/vaddr":6442963616,"@id":"__security_cookie"}
-{"/procedure_size":12,"/rva":138943,"/size":12,"/vaddr":6442589887,"@id":"`CDXGISwapChain::CreateSurfaceInternalExtended'::`1'::dtor$0"}
-{"/procedure_size":16,"/rva":141080,"/size":16,"/vaddr":6442592024,"@id":"`CDXGISwapChain::PresentImpl'::`1'::dtor$3"}
-{"/procedure_size":44,"/rva":143572,"/size":44,"/vaddr":6442594516,"@id":"``eh vector constructor iterator''::`1'::fin$0"}
-{"/procedure_size":32,"/rva":136297,"/size":32,"/vaddr":6442587241,"@id":"`std::_List_alloc<0,std::_List_base_types<NotificationRegistry::NotificationRecord,std::allocator<NotificationRegistry::NotificationRecord> > >::_Buynode0'::`1'::catch$0"}
+{"/rva":115748,"/size":0,"/vaddr":6442566692,"@id":"??1length_error@std@@UEAA@XZ"}
+{"/rva":411048,"/size":0,"/vaddr":6442861992,"@id":"??_7?$CUseCountedObject@V?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@6BIDXGIResource1@@@"}
+{"/rva":458592,"/size":0,"/vaddr":6442909536,"@id":"??_C@_0BD@HBCICEFI@ASTC_10X6_TYPELESS?$AA@"}
+{"/rva":103536,"/size":116,"/vaddr":6442554480,"@id":"?ConvertToKMT@CDXGISwapChain@@SAXPEBUDXGI_MULTIPLANE_OVERLAY_ATTRIBUTES@@PEAU_D3DKMT_MULTIPLANE_OVERLAY_ATTRIBUTES3@@@Z"}
+{"/rva":353248,"/size":76,"/vaddr":6442804192,"@id":"?GetBackgroundColor@CDXGISwapChain@@UEAAJPEAU_D3DCOLORVALUE@@@Z"}
+{"/rva":233664,"/size":152,"/vaddr":6442684608,"@id":"?GetUMDDeviceSize@CDXGIBaseAdapter@@UEAA_KIII@Z"}
+{"/rva":125712,"/size":16,"/vaddr":6442576656,"@id":"?QueryInterface@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@WJA@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":94016,"/size":48,"/vaddr":6442544960,"@id":"?UCReleaseUse@CPublicUseCountWatcher@@UEAAKXZ"}
+{"/rva":93588,"/size":56,"/vaddr":6442544532,"@id":"?Unlock@ObjectLock@CDXGISwapChain@@QEAAXXZ"}
+{"/rva":415240,"/size":0,"/vaddr":6442866184,"@id":"__imp_CloseThreadpoolWait"}
+{"/rva":121096,"/size":12,"/vaddr":6442572040,"@id":"__imp_load_IntersectRect"}
+{"/rva":123528,"/size":12,"/vaddr":6442574472,"@id":"__imp_load_SetWindowPos"}
+{"/rva":533160,"/size":0,"/vaddr":6442984104,"@id":"__security_cookie"}

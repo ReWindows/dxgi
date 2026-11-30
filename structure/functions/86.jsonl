@@ -1,11 +1,8 @@
 {"@id":"??$UnspecifiedDMF@$02@@YA_NAEBVCDXGIModeDesc@@@Z","symbol_ids":["??$UnspecifiedDMF@$02@@YA_NAEBVCDXGIModeDesc@@@Z"]}
 {"@id":"??0?$CComObject@VCDXGIFactory@@@ATL@@QEAA@PEAX@Z","symbol_ids":["??0?$CComObject@VCDXGIFactory@@@ATL@@QEAA@PEAX@Z"]}
-{"@id":"??0SAdapterDesc@@QEAA@PEAU_D3DKMT_ADAPTERINFO@@_NP6AJPEBU_D3DKMT_QUERYADAPTERINFO@@@Z@Z","symbol_ids":["??0SAdapterDesc@@QEAA@PEAU_D3DKMT_ADAPTERINFO@@_NP6AJPEBU_D3DKMT_QUERYADAPTERINFO@@@Z@Z","SAdapterDesc::SAdapterDesc"]}
+{"@id":"??0SAdapterDesc@@QEAA@PEAU_D3DKMT_ADAPTERINFO@@_NP6AJPEBU_D3DKMT_QUERYADAPTERINFO@@@Z@Z","symbol_ids":["??0SAdapterDesc@@QEAA@PEAU_D3DKMT_ADAPTERINFO@@_NP6AJPEBU_D3DKMT_QUERYADAPTERINFO@@@Z@Z"]}
 {"@id":"??1CETWEvent_IDXGIFactory_GetWindowAssociation@@QEAA@XZ","symbol_ids":["??1CETWEvent_IDXGIFactory_GetWindowAssociation@@QEAA@XZ"]}
 {"@id":"??_V@YAXPEAX@Z","symbol_ids":["??_V@YAXPEAX@Z"]}
+{"@id":"?DriverSupportsKernelOverlayCaps@CDXGIOutput@@QEAA_NXZ","symbol_ids":["?DriverSupportsKernelOverlayCaps@CDXGIOutput@@QEAA_NXZ"]}
 {"@id":"?GetParent@CDXGIOutput@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?GetParent@CDXGIOutput@@UEAAJAEBU_GUID@@PEAPEAX@Z"]}
-{"@id":"?IsMPOAllowed@CDXGIOutput@@QEAA_NXZ","symbol_ids":["?IsMPOAllowed@CDXGIOutput@@QEAA_NXZ","CDXGIOutput::IsMPOAllowed"]}
-{"@id":"`CDXGIFactory::TryCreateWatchdogThread'::`1'::dtor$0","symbol_ids":["`CDXGIFactory::TryCreateWatchdogThread'::`1'::dtor$0"]}
-{"@id":"`CDXGIOutput::ReleaseOwnershipImpl'::`1'::dtor$1","symbol_ids":["`CDXGIOutput::ReleaseOwnershipImpl'::`1'::dtor$1"]}
-{"@id":"`CDXGIOutputDuplication::AcquireNextFrame'::`1'::catch$1","symbol_ids":["`CDXGIOutputDuplication::AcquireNextFrame'::`1'::catch$1"]}
-{"@id":"`std::_List_alloc<0,std::_List_base_types<std::pair<SGuid const ,CPrivateData>,std::allocator<std::pair<SGuid const ,CPrivateData> > > >::_Buynode0'::`1'::catch$0","symbol_ids":["`std::_List_alloc<0,std::_List_base_types<std::pair<SGuid const ,CPrivateData>,std::allocator<std::pair<SGuid const ,CPrivateData> > > >::_Buynode0'::`1'::catch$0"]}
+{"@id":"?IsMPOAllowed@CDXGIOutput@@QEAA_NXZ","symbol_ids":["?IsMPOAllowed@CDXGIOutput@@QEAA_NXZ"]}
