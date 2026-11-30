@@ -6,10 +6,10 @@
 {"/rva":866384,"/size":0,"/vaddr":6443317328,"@id":"??_7?$CComObject@VCDXGIFactory@@@ATL@@6BIDXGIDebugProducer@@@"}
 {"/rva":905760,"/size":0,"/vaddr":6443356704,"@id":"??_C@_0BA@FHBLEDFD@?4?4?4_PROGRESSIVE@"}
 {"/rva":909040,"/size":0,"/vaddr":6443359984,"@id":"??_C@_0BD@MJHGMCAF@SdbpGetTagHeadSize@"}
-{"/rva":969768,"/size":0,"/vaddr":6443420712,"@id":"??_C@_0BI@IPNNIMCB@Model?5package?5not?5found@"}
-{"/rva":999784,"/size":0,"/vaddr":6443450728,"@id":"??_C@_0CC@HLMBHAHE@AslpFileGetClrVersion?5failed?5?$FL?$CF@"}
-{"/rva":938984,"/size":0,"/vaddr":6443389928,"@id":"??_C@_0CL@CODINPLA@Failed?5to?5get?5the?5string?5from?5t@"}
-{"/rva":932224,"/size":0,"/vaddr":6443383168,"@id":"??_C@_0P@HMCPDIAP@ASTC_8X8_FLOAT@"}
+{"/rva":969608,"/size":0,"/vaddr":6443420552,"@id":"??_C@_0BI@IPNNIMCB@Model?5package?5not?5found@"}
+{"/rva":999888,"/size":0,"/vaddr":6443450832,"@id":"??_C@_0CC@HLMBHAHE@AslpFileGetClrVersion?5failed?5?$FL?$CF@"}
+{"/rva":938968,"/size":0,"/vaddr":6443389912,"@id":"??_C@_0CL@CODINPLA@Failed?5to?5get?5the?5string?5from?5t@"}
+{"/rva":932256,"/size":0,"/vaddr":6443383200,"@id":"??_C@_0P@HMCPDIAP@ASTC_8X8_FLOAT@"}
 {"/rva":469184,"/size":0,"/vaddr":6442920128,"@id":"??_Einvalid_argument@std@@UEAAPEAXI@Z"}
 {"/rva":501552,"/size":64,"/vaddr":6442952496,"@id":"?CheckOverlaySupport@CDXGIHMDEmulatedOutput@@UEAAJW4DXGI_FORMAT@@PEAUIUnknown@@PEAI@Z"}
 {"/rva":597088,"/size":496,"/vaddr":6443048032,"@id":"?CreateSwapChainForHwnd1@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAUHWND__@@PEBUDXGI_SWAP_CHAIN_DESC2@@PEBUDXGI_SWAP_CHAIN_FULLSCREEN_DESC@@PEAUIDXGIOutput@@PEAPEAUIDXGISwapChain5@@@Z"}
@@ -27,7 +27,7 @@
 {"/rva":188848,"/size":960,"/vaddr":6442639792,"@id":"CompatString"}
 {"/rva":689988,"/size":20,"/vaddr":6443140932,"@id":"Feature_CompatPreallocatedVelocity55922054__private_IsEnabledFallback"}
 {"/rva":1108600,"/size":0,"/vaddr":6443559544,"@id":"Feature_IdSwapChainUserModeSync__private_cppFeatureState"}
-{"/rva":940584,"/size":0,"/vaddr":6443391528,"@id":"Feature_UexTest7_logged_traits"}
+{"/rva":940568,"/size":0,"/vaddr":6443391512,"@id":"Feature_UexTest7_logged_traits"}
 {"/rva":895280,"/size":0,"/vaddr":6443346224,"@id":"_GUID_00cddea8_939b_4b83_a340_a685226666cc"}
 {"/rva":982696,"/size":0,"/vaddr":6443433640,"@id":"_GUID_f343d1a0_afe3_439f_b13d_cd87a43b70ca"}
 {"/rva":1086744,"/size":0,"/vaddr":6443537688,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-handle-l1-1-0"}

@@ -9,11 +9,11 @@
 {"/rva":386468,"/size":28,"/vaddr":6442837412,"@id":"??1CCriticalSection@@QEAA@XZ"}
 {"/rva":284784,"/size":96,"/vaddr":6442735728,"@id":"??4?$unique_ptr@XU?$default_delete@X@std@@@std@@QEAAAEAV01@AEBV01@@Z"}
 {"/rva":931228,"/size":0,"/vaddr":6443382172,"@id":"??_C@_04KMBDCMCG@Y210@"}
-{"/rva":934876,"/size":0,"/vaddr":6443385820,"@id":"??_C@_04MLLLIHIP@null@"}
+{"/rva":934820,"/size":0,"/vaddr":6443385764,"@id":"??_C@_04MLLLIHIP@null@"}
 {"/rva":905624,"/size":0,"/vaddr":6443356568,"@id":"??_C@_0BA@IGPPDEPO@?4?4?4_UNSPECIFIED@"}
-{"/rva":971592,"/size":0,"/vaddr":6443422536,"@id":"??_C@_0BH@FDCKGGDI@Cross?5adapter?5RT?5?$DP?5Yes@"}
+{"/rva":971712,"/size":0,"/vaddr":6443422656,"@id":"??_C@_0BH@FDCKGGDI@Cross?5adapter?5RT?5?$DP?5Yes@"}
 {"/rva":916376,"/size":0,"/vaddr":6443367320,"@id":"??_C@_0BJ@JLKDKHFJ@WilFailureNotifyWatchers@"}
-{"/rva":939752,"/size":0,"/vaddr":6443390696,"@id":"??_C@_0DD@OJKICILA@The?5entry?50x?$CFx?5does?5not?5have?5va@"}
+{"/rva":939736,"/size":0,"/vaddr":6443390680,"@id":"??_C@_0DD@OJKICILA@The?5entry?50x?$CFx?5does?5not?5have?5va@"}
 {"/rva":916176,"/size":0,"/vaddr":6443367120,"@id":"??_C@_1CG@CGJKEFKG@?$AAC?$AAa?$AAl?$AAl?$AAC?$AAo?$AAn?$AAt?$AAe?$AAx?$AAt?$AA?3?$AA?$FL?$AA?$CF?$AAh@"}
 {"/rva":1104192,"/size":0,"/vaddr":6443555136,"@id":"??_R0?AUhresult_canceled@winrt@@@8"}
 {"/rva":397328,"/size":220,"/vaddr":6442848272,"@id":"?CheckColorSpaceSupport@CDXGISwapChain@@UEAAJW4DXGI_COLOR_SPACE_TYPE@@PEAI@Z"}
@@ -28,7 +28,7 @@
 {"/rva":570344,"/size":60,"/vaddr":6443021288,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_TestLoc02@@@details@wil@@QEAA_NW4ReportingKind@3@@Z"}
 {"/rva":1111784,"/size":0,"/vaddr":6443562728,"@id":"?g_bCompatStringExists@@3HA"}
 {"/rva":823576,"/size":536,"/vaddr":6443274520,"@id":"AslpFileLargeGetCrcChecksum"}
-{"/rva":940592,"/size":0,"/vaddr":6443391536,"@id":"Feature_ValLabTest_logged_traits"}
+{"/rva":940576,"/size":0,"/vaddr":6443391520,"@id":"Feature_ValLabTest_logged_traits"}
 {"/rva":716572,"/size":588,"/vaddr":6443167516,"@id":"SdbpCheckAttribute"}
 {"/rva":901152,"/size":0,"/vaddr":6443352096,"@id":"_GUID_25483823_cd46_4c7d_86ca_47aa95b837bd"}
 {"/rva":1164976,"/size":0,"/vaddr":6443615920,"@id":"__imp_GetDisplayConfigBufferSizes"}

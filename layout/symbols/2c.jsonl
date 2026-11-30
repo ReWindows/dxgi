@@ -5,11 +5,11 @@
 {"/rva":113804,"/size":88,"/vaddr":6442564748,"@id":"??4?$CComPtrEx@VCDXGIOutput@@@@QEAAPEAVCDXGIOutput@@PEAV1@@Z"}
 {"/rva":918256,"/size":0,"/vaddr":6443369200,"@id":"??_C@_0BA@POIIDFFN@ReplaceVendorID@"}
 {"/rva":906832,"/size":0,"/vaddr":6443357776,"@id":"??_C@_0BK@MJKPLLNF@D3DKMTSetVidPnSourceOwner@"}
-{"/rva":999256,"/size":0,"/vaddr":6443450200,"@id":"??_C@_0BN@LNMNHIOO@AslpFileQuery16BitModuleName@"}
+{"/rva":999408,"/size":0,"/vaddr":6443450352,"@id":"??_C@_0BN@LNMNHIOO@AslpFileQuery16BitModuleName@"}
 {"/rva":900096,"/size":0,"/vaddr":6443351040,"@id":"??_C@_0CA@GOHGEPCI@SdbpGetManifestedMergeStubAlloc@"}
-{"/rva":995384,"/size":0,"/vaddr":6443446328,"@id":"??_C@_0CD@IHFHAFLL@AslpFileIsArm64XBinary?5failed?5?$FL@"}
-{"/rva":946560,"/size":0,"/vaddr":6443397504,"@id":"??_C@_0DN@KMAJDPML@SDB?5compression?5algorithm?5does?5@"}
-{"/rva":930096,"/size":0,"/vaddr":6443381040,"@id":"??_C@_0M@CAOABGPB@R16G16_SINT@"}
+{"/rva":995552,"/size":0,"/vaddr":6443446496,"@id":"??_C@_0CD@IHFHAFLL@AslpFileIsArm64XBinary?5failed?5?$FL@"}
+{"/rva":946568,"/size":0,"/vaddr":6443397512,"@id":"??_C@_0DN@KMAJDPML@SDB?5compression?5algorithm?5does?5@"}
+{"/rva":930112,"/size":0,"/vaddr":6443381056,"@id":"??_C@_0M@CAOABGPB@R16G16_SINT@"}
 {"/rva":924128,"/size":0,"/vaddr":6443375072,"@id":"??_C@_0N@LPBABFEB@IDXGIFactory@"}
 {"/rva":916216,"/size":0,"/vaddr":6443367160,"@id":"??_C@_1BI@PKOCHLJN@?$AA?$FL?$AA?$CF?$AAh?$AAs?$AA?$CI?$AA?$CF?$AAh?$AAs?$AA?$CJ?$AA?$FN?$AA?6@"}
 {"/rva":1104288,"/size":0,"/vaddr":6443555232,"@id":"??_R0?AUDisplayMuxAppPreference@Internal@Display@Devices@Windows@winrt@@@8"}
@@ -36,7 +36,7 @@
 {"/rva":881880,"/size":0,"/vaddr":6443332824,"@id":"__imp_SuspendThread"}
 {"/rva":882928,"/size":0,"/vaddr":6443333872,"@id":"__imp___current_exception"}
 {"/rva":461851,"/size":139,"/vaddr":6442912795,"@id":"__imp_load_AssocQueryStringW"}
-{"/rva":1001016,"/size":0,"/vaddr":6443451960,"@id":"__real@43af0000"}
+{"/rva":1000984,"/size":0,"/vaddr":6443451928,"@id":"__real@43af0000"}
 {"/procedure_size":12,"/rva":834900,"/size":12,"/vaddr":6443285844,"@id":"`CDXGIFactory::CreateSoftwareAdapter'::`1'::dtor$0"}
 {"/procedure_size":12,"/rva":829846,"/size":12,"/vaddr":6443280790,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIAdapter5>::SetPrivateDataHelper'::`1'::dtor$1"}
 {"/procedure_size":12,"/rva":833871,"/size":12,"/vaddr":6443284815,"@id":"`CDXGISwapChain::SetFullscreenState'::`1'::dtor$1"}

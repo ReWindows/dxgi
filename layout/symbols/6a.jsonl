@@ -3,10 +3,10 @@
 {"/rva":416572,"/size":0,"/vaddr":6442867516,"@id":"??1?$ComPtr@UICompositionSurfaceBrush@Composition@UI@Windows@@@WRL@Microsoft@@QEAA@XZ"}
 {"/rva":265360,"/size":132,"/vaddr":6442716304,"@id":"??1EnabledStateManager@details@wil@@QEAA@XZ"}
 {"/rva":302972,"/size":68,"/vaddr":6442753916,"@id":"??4?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAACG@@@V?$Valid@$0IIHKAAAB@@@VNoOp@@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@@@VDXGIContractHrBase@@@@QEAA?AV0@J@Z"}
-{"/rva":944360,"/size":0,"/vaddr":6443395304,"@id":"??_C@_0BL@IPDIPDIN@AslPathCombine?5failed?5?$FL?$CFx?$FN@"}
+{"/rva":944352,"/size":0,"/vaddr":6443395296,"@id":"??_C@_0BL@IPDIPDIN@AslPathCombine?5failed?5?$FL?$CFx?$FN@"}
 {"/rva":919568,"/size":0,"/vaddr":6443370512,"@id":"??_C@_0BN@NGFGGEM@PresentFx?4InternalDeviceList@"}
 {"/rva":901616,"/size":0,"/vaddr":6443352560,"@id":"??_C@_0CF@LGEFNLIA@D3DKMTCheckMultiPlaneOverlaySup@"}
-{"/rva":935200,"/size":0,"/vaddr":6443386144,"@id":"??_C@_0CL@DJOBGDJB@DetourTransactionAbort?5failed?5u@"}
+{"/rva":935088,"/size":0,"/vaddr":6443386032,"@id":"??_C@_0CL@DJOBGDJB@DetourTransactionAbort?5failed?5u@"}
 {"/rva":919472,"/size":0,"/vaddr":6443370416,"@id":"??_C@_0CO@FPJBFKIG@Unexpected?5failure?5for?5per?9app?5@"}
 {"/rva":892648,"/size":0,"/vaddr":6443343592,"@id":"??_C@_0DH@GCFOKFCL@QueryAdapterInfo?5for?5paravirtua@"}
 {"/rva":529040,"/size":304,"/vaddr":6442979984,"@id":"?AddAppCompatPolicyForModeChangeOnLaunch@@YAXXZ"}

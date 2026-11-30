@@ -6,10 +6,10 @@
 {"/rva":527416,"/size":0,"/vaddr":6442978360,"@id":"??1hresult_invalid_argument@winrt@@QEAA@XZ"}
 {"/rva":464468,"/size":84,"/vaddr":6442915412,"@id":"??2@YAPEAX_KW4align_val_t@std@@@Z"}
 {"/rva":906768,"/size":0,"/vaddr":6443357712,"@id":"??_C@_0BF@LHPGOMGF@D3DKMTSetDisplayMode@"}
-{"/rva":991600,"/size":0,"/vaddr":6443442544,"@id":"??_C@_0BJ@POLBNGJH@AslPathWildcardFindFirst@"}
+{"/rva":991728,"/size":0,"/vaddr":6443442672,"@id":"??_C@_0BJ@POLBNGJH@AslPathWildcardFindFirst@"}
 {"/rva":919376,"/size":0,"/vaddr":6443370320,"@id":"??_C@_0CA@OOHGOLAG@Failed?5to?5write?5applicable?5flag@"}
-{"/rva":931512,"/size":0,"/vaddr":6443382456,"@id":"??_C@_0L@CLEKDNLE@L8A8_UNORM@"}
-{"/rva":931904,"/size":0,"/vaddr":6443382848,"@id":"??_C@_0P@PJODBNGN@ASTC_6X5_FLOAT@"}
+{"/rva":931456,"/size":0,"/vaddr":6443382400,"@id":"??_C@_0L@CLEKDNLE@L8A8_UNORM@"}
+{"/rva":931936,"/size":0,"/vaddr":6443382880,"@id":"??_C@_0P@PJODBNGN@ASTC_6X5_FLOAT@"}
 {"/rva":622000,"/size":60,"/vaddr":6443072944,"@id":"??_G?$TComObject@VCD3D12Device@@@@UEAAPEAXI@Z"}
 {"/rva":677344,"/size":16,"/vaddr":6443128288,"@id":"?AddRef@?$CUseCountedObject@VCD3D12Resource@@@@WBI@EAAKXZ"}
 {"/rva":762900,"/size":700,"/vaddr":6443213844,"@id":"?CreateResources@CShaderResourceBuilder@SREffectRenderPassDx12@@AEAAJI@Z"}
@@ -23,7 +23,7 @@
 {"/rva":889968,"/size":0,"/vaddr":6443340912,"@id":"EventFindClosestMatchingModeStop"}
 {"/rva":914536,"/size":0,"/vaddr":6443365480,"@id":"EventResizeTargetStart"}
 {"/rva":690728,"/size":52,"/vaddr":6443141672,"@id":"Feature_CompatPreallocatedVelocity55922067__private_IsEnabledDeviceUsageNoInline"}
-{"/rva":940392,"/size":0,"/vaddr":6443391336,"@id":"Feature_CompatPreallocatedVelocity55922068_logged_traits"}
+{"/rva":940376,"/size":0,"/vaddr":6443391320,"@id":"Feature_CompatPreallocatedVelocity55922068_logged_traits"}
 {"/rva":1076264,"/size":0,"/vaddr":6443527208,"@id":"Feature_TestLoc02__private_descriptor"}
 {"/rva":459768,"/size":12,"/vaddr":6442910712,"@id":"WINRT_IMPL_ReleaseSRWLockExclusive"}
 {"/rva":1107568,"/size":0,"/vaddr":6443558512,"@id":"__hmod__ext_ms_win_rtcore_gdi_object_l1_1_0_dll"}

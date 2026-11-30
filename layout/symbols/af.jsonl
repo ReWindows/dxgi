@@ -2,10 +2,10 @@
 {"/rva":416572,"/size":0,"/vaddr":6442867516,"@id":"??1?$ComPtr@UIDCompositionVisualPartner@@@WRL@Microsoft@@QEAA@XZ"}
 {"/rva":859896,"/size":0,"/vaddr":6443310840,"@id":"??_7?$CCloserDMF@$03@@6B@"}
 {"/rva":872888,"/size":0,"/vaddr":6443323832,"@id":"??_7?$TComObject@VCD3D12Device@@@@6BID3D12LifetimeOwner@@@"}
-{"/rva":943736,"/size":0,"/vaddr":6443394680,"@id":"??_C@_0BM@NGACCMAM@Reading?5from?5unfinished?5tag@"}
+{"/rva":943712,"/size":0,"/vaddr":6443394656,"@id":"??_C@_0BM@NGACCMAM@Reading?5from?5unfinished?5tag@"}
 {"/rva":904488,"/size":0,"/vaddr":6443355432,"@id":"??_C@_0BM@PGGEAKB@CreateDXGIFactory1Generated@"}
 {"/rva":906256,"/size":0,"/vaddr":6443357200,"@id":"??_C@_0CA@JHAENPOO@D3DKMTCheckSharedResourceAccess@"}
-{"/rva":938280,"/size":0,"/vaddr":6443389224,"@id":"??_C@_0CG@LLJENOG@Failed?5to?5get?5text?5size?5to?5matc@"}
+{"/rva":938264,"/size":0,"/vaddr":6443389208,"@id":"??_C@_0CG@LLJENOG@Failed?5to?5get?5text?5size?5to?5matc@"}
 {"/rva":900656,"/size":0,"/vaddr":6443351600,"@id":"??_C@_1BI@HCAFFIGB@?$AAd?$AAr?$AAv?$AAm?$AAa?$AAi?$AAn?$AA?4?$AAs?$AAd?$AAb@"}
 {"/rva":156864,"/size":520,"/vaddr":6442607808,"@id":"?EnumAdapterByGpuPreference@CDXGIFactory@@UEAAJIW4DXGI_GPU_PREFERENCE@@AEBU_GUID@@PEAPEAX@Z"}
 {"/rva":505960,"/size":256,"/vaddr":6442956904,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_AutoSR_2603@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}

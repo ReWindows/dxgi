@@ -6,13 +6,13 @@
 {"/rva":304832,"/size":0,"/vaddr":6442755776,"@id":"??1OcclusionFactoryData@@QEAA@XZ"}
 {"/rva":852008,"/size":0,"/vaddr":6443302952,"@id":"??_7?$CComObject@VCDXGIOutputDuplication@@@ATL@@6BIDXGIOutputDuplication@@@"}
 {"/rva":862504,"/size":0,"/vaddr":6443313448,"@id":"??_7?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@6BIDXGISwapChainPartner@@@"}
-{"/rva":934976,"/size":0,"/vaddr":6443385920,"@id":"??_C@_05EFCIJCKE@GetDC@"}
+{"/rva":934900,"/size":0,"/vaddr":6443385844,"@id":"??_C@_05EFCIJCKE@GetDC@"}
 {"/rva":924328,"/size":0,"/vaddr":6443375272,"@id":"??_C@_08PKNMCIHL@AppOnHMD@"}
-{"/rva":932696,"/size":0,"/vaddr":6443383640,"@id":"??_C@_0BB@DGMIMGAI@ASTC_12X12_UNORM@"}
-{"/rva":992208,"/size":0,"/vaddr":6443443152,"@id":"??_C@_0CA@NNDPHLIO@FilePath?3?5?8?$CFws?8?5?5Pattern?3?5?8?$CFws?8@"}
-{"/rva":998024,"/size":0,"/vaddr":6443448968,"@id":"??_C@_0CH@FAEAGNAP@AslpFileQueryVersionString?5fail@"}
+{"/rva":932728,"/size":0,"/vaddr":6443383672,"@id":"??_C@_0BB@DGMIMGAI@ASTC_12X12_UNORM@"}
+{"/rva":992040,"/size":0,"/vaddr":6443442984,"@id":"??_C@_0CA@NNDPHLIO@FilePath?3?5?8?$CFws?8?5?5Pattern?3?5?8?$CFws?8@"}
+{"/rva":997864,"/size":0,"/vaddr":6443448808,"@id":"??_C@_0CH@FAEAGNAP@AslpFileQueryVersionString?5fail@"}
 {"/rva":893136,"/size":0,"/vaddr":6443344080,"@id":"??_C@_0CL@PMMBPIOK@D3DKMTQueryVidPnExclusiveOwners@"}
-{"/rva":935984,"/size":0,"/vaddr":6443386928,"@id":"??_C@_0DL@CHKJMHHK@SdbpResolveInitSdbPath?5failed?5t@"}
+{"/rva":935968,"/size":0,"/vaddr":6443386912,"@id":"??_C@_0DL@CHKJMHHK@SdbpResolveInitSdbPath?5failed?5t@"}
 {"/rva":759600,"/size":704,"/vaddr":6443210544,"@id":"?CheckSupport@CSREffectDx12@@SAJW4DXGI_EFFECT_TYPE@@QEAX_KPEAX2@Z"}
 {"/rva":651040,"/size":32,"/vaddr":6443101984,"@id":"?GetParent@CDXGISwapChainDWMLegacy@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":383124,"/size":216,"/vaddr":6442834068,"@id":"?InitThread@?$ThreadAffinitizedWorkerThread@W4MUTEX_COMMANDS@@@@IEAAJXZ"}
@@ -31,7 +31,7 @@
 {"/rva":1086884,"/size":0,"/vaddr":6443537828,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-libraryloader-l1-2-1"}
 {"/rva":1086444,"/size":0,"/vaddr":6443537388,"@id":"__IMPORT_DESCRIPTOR_msvcp_win"}
 {"/rva":884056,"/size":0,"/vaddr":6443335000,"@id":"__guard_xfg_dispatch_icall_fptr"}
-{"/rva":1001004,"/size":0,"/vaddr":6443451948,"@id":"__real@427c0000"}
+{"/rva":1000972,"/size":0,"/vaddr":6443451916,"@id":"__real@427c0000"}
 {"/procedure_size":12,"/rva":835633,"/size":12,"/vaddr":6443286577,"@id":"`CModule::CModule'::`1'::dtor$10"}
 {"/procedure_size":30,"/rva":845830,"/size":30,"/vaddr":6443296774,"@id":"`CSREffectDx12::InitializeCommon'::`1'::catch$12"}
 {"/procedure_size":71,"/rva":838940,"/size":71,"/vaddr":6443289884,"@id":"`wil::details::ResultFromCaughtException_CppWinRt'::`1'::catch$5"}

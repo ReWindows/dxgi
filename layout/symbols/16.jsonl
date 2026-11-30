@@ -7,10 +7,10 @@
 {"/rva":899368,"/size":0,"/vaddr":6443350312,"@id":"??_C@_0BD@COEPMOEJ@SdbGetStringTagPtr@"}
 {"/rva":920096,"/size":0,"/vaddr":6443371040,"@id":"??_C@_0BF@PJMOHMGO@HdrToSdrShimOverride@"}
 {"/rva":927032,"/size":0,"/vaddr":6443377976,"@id":"??_C@_0BP@IEFFFDEG@Failed?5to?5create?5shared?5handle@"}
-{"/rva":944624,"/size":0,"/vaddr":6443395568,"@id":"??_C@_0CI@KLEGFALM@AslEnvGetSystem32DirPathBuf?5fai@"}
-{"/rva":996968,"/size":0,"/vaddr":6443447912,"@id":"??_C@_0CO@FENABNDG@Found?5resource?5data?5entry?5out?5o@"}
+{"/rva":944616,"/size":0,"/vaddr":6443395560,"@id":"??_C@_0CI@KLEGFALM@AslEnvGetSystem32DirPathBuf?5fai@"}
+{"/rva":997136,"/size":0,"/vaddr":6443448080,"@id":"??_C@_0CO@FENABNDG@Found?5resource?5data?5entry?5out?5o@"}
 {"/rva":926624,"/size":0,"/vaddr":6443377568,"@id":"??_C@_0DP@FLODIKMP@SetColorSpace?5called?5when?5an?5ef@"}
-{"/rva":930392,"/size":0,"/vaddr":6443381336,"@id":"??_C@_0N@EJCDBEHA@R16_TYPELESS@"}
+{"/rva":930344,"/size":0,"/vaddr":6443381288,"@id":"??_C@_0N@EJCDBEHA@R16_TYPELESS@"}
 {"/rva":530216,"/size":60,"/vaddr":6442981160,"@id":"?Attach@?$ComPtr@UIDCompositionVisual@@@WRL@Microsoft@@QEAAXPEAUIDCompositionVisual@@@Z"}
 {"/rva":306720,"/size":120,"/vaddr":6442757664,"@id":"?GetCurrentBackBufferIndex@CDXGISwapChain@@UEAAIXZ"}
 {"/rva":681776,"/size":96,"/vaddr":6443132720,"@id":"?GetDesc@CD3D12Resource@@UEAAJPEAUDXGI_SURFACE_DESC@@@Z"}

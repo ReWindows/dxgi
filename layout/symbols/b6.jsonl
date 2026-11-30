@@ -2,12 +2,12 @@
 {"/rva":416420,"/size":0,"/vaddr":6442867364,"@id":"??$_Find_last@PEAUHWND__@@@?$_Hash@V?$_Umap_traits@PEAUHWND__@@UDCompositionInfo@CLazyModule@@V?$_Uhash_compare@PEAUHWND__@@U?$hash@PEAUHWND__@@@std@@U?$equal_to@PEAUHWND__@@@3@@std@@V?$allocator@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@@5@$0A@@std@@@std@@IEBA?AU?$_Hash_find_last_result@PEAU?$_List_node@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@PEAX@std@@@1@AEBQEAUHWND__@@_K@Z"}
 {"/rva":719732,"/size":80,"/vaddr":6443170676,"@id":"??1?$wnf_subscription_state@Uempty_wnf_state@details@wil@@@details@wil@@UEAA@XZ"}
 {"/rva":922856,"/size":0,"/vaddr":6443373800,"@id":"??_C@_0BB@GCADKGJO@map?1set?5too?5long@"}
-{"/rva":929856,"/size":0,"/vaddr":6443380800,"@id":"??_C@_0BF@EMHOOJAB@R10G10B10A2_TYPELESS@"}
-{"/rva":997656,"/size":0,"/vaddr":6443448600,"@id":"??_C@_0BL@FACOOBH@Version?5block?5out?5of?5range@"}
-{"/rva":945544,"/size":0,"/vaddr":6443396488,"@id":"??_C@_0CB@HAJBCKAO@Failed?5to?5get?5database?5type?5?$FL?$CFx@"}
+{"/rva":929792,"/size":0,"/vaddr":6443380736,"@id":"??_C@_0BF@EMHOOJAB@R10G10B10A2_TYPELESS@"}
+{"/rva":997632,"/size":0,"/vaddr":6443448576,"@id":"??_C@_0BL@FACOOBH@Version?5block?5out?5of?5range@"}
+{"/rva":945528,"/size":0,"/vaddr":6443396472,"@id":"??_C@_0CB@HAJBCKAO@Failed?5to?5get?5database?5type?5?$FL?$CFx@"}
 {"/rva":904056,"/size":0,"/vaddr":6443355000,"@id":"??_C@_0DD@GONHIDAN@SOFTWARE?2Microsoft?2Windows?2Curr@"}
 {"/rva":902256,"/size":0,"/vaddr":6443353200,"@id":"??_C@_0M@ELMKLKEM@D3DKMTLock2@"}
-{"/rva":998144,"/size":0,"/vaddr":6443449088,"@id":"??_C@_1DE@NNMFAEGC@?$AA?2?$AAS?$AAt?$AAr?$AAi?$AAn?$AAg?$AAF?$AAi?$AAl?$AAe?$AAI?$AAn?$AAf?$AAo@"}
+{"/rva":998128,"/size":0,"/vaddr":6443449072,"@id":"??_C@_1DE@NNMFAEGC@?$AA?2?$AAS?$AAt?$AAr?$AAi?$AAn?$AAg?$AAF?$AAi?$AAl?$AAe?$AAI?$AAn?$AAf?$AAo@"}
 {"/rva":1001504,"/size":0,"/vaddr":6443452448,"@id":"??_R3exception@std@@8"}
 {"/rva":589056,"/size":32,"/vaddr":6443040000,"@id":"?AddRef@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WLI@EAAKXZ"}
 {"/rva":760856,"/size":380,"/vaddr":6443211800,"@id":"?Cleanup@CShaderResourceBuilder@SREffectRenderPassDx12@@QEAAX_N@Z"}
@@ -28,7 +28,7 @@
 {"/rva":881456,"/size":0,"/vaddr":6443332400,"@id":"__imp_GetFileSize"}
 {"/rva":881504,"/size":0,"/vaddr":6443332448,"@id":"__imp_GetHandleInformation"}
 {"/rva":882976,"/size":0,"/vaddr":6443333920,"@id":"__imp___std_type_info_destroy_list"}
-{"/rva":1000920,"/size":0,"/vaddr":6443451864,"@id":"__real@0000000000000000"}
+{"/rva":1000888,"/size":0,"/vaddr":6443451832,"@id":"__real@0000000000000000"}
 {"/rva":459973,"/size":0,"/vaddr":6442910917,"@id":"__tailMerge_api_ms_win_core_winrt_l1_1_0_dll"}
 {"/rva":443874,"/size":12,"/vaddr":6442894818,"@id":"_o__crt_atexit"}
 {"/procedure_size":37,"/rva":834407,"/size":37,"/vaddr":6443285351,"@id":"`CDXGIAdapter::CheckInterfaceSupport'::`1'::catch$3"}

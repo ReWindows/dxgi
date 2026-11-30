@@ -8,13 +8,13 @@
 {"/rva":198796,"/size":0,"/vaddr":6442649740,"@id":"??1?$CComPtr@UID3D11Device5@@@ATL@@QEAA@XZ"}
 {"/rva":37900,"/size":0,"/vaddr":6442488844,"@id":"??1?$CComPtrBase@UID3D12Resource@@@ATL@@QEAA@XZ"}
 {"/rva":527296,"/size":0,"/vaddr":6442978240,"@id":"??1_Reallocation_guard@?$vector@PEAUIDXGIResource@@V?$allocator@PEAUIDXGIResource@@@std@@@std@@QEAA@XZ"}
-{"/rva":932480,"/size":0,"/vaddr":6443383424,"@id":"??_C@_0BF@LOGAEFDI@ASTC_10X8_UNORM_SRGB@"}
+{"/rva":932432,"/size":0,"/vaddr":6443383376,"@id":"??_C@_0BF@LOGAEFDI@ASTC_10X8_UNORM_SRGB@"}
 {"/rva":917176,"/size":0,"/vaddr":6443368120,"@id":"??_C@_0BK@KCCCKDGG@IsInternalTopology?5failed@"}
-{"/rva":935720,"/size":0,"/vaddr":6443386664,"@id":"??_C@_0BN@HINDECJ@SdbpGetBinaryRuntimePlatform@"}
+{"/rva":935704,"/size":0,"/vaddr":6443386648,"@id":"??_C@_0BN@HINDECJ@SdbpGetBinaryRuntimePlatform@"}
 {"/rva":890768,"/size":0,"/vaddr":6443341712,"@id":"??_C@_0BN@OEIKNGKM@OsThunkDDIGetDisplayModeList@"}
-{"/rva":945152,"/size":0,"/vaddr":6443396096,"@id":"??_C@_0BP@KPCJCHPL@AslStringDuplicate?5failed?5?$FL?$CFx?$FN@"}
+{"/rva":945144,"/size":0,"/vaddr":6443396088,"@id":"??_C@_0BP@KPCJCHPL@AslStringDuplicate?5failed?5?$FL?$CFx?$FN@"}
 {"/rva":916488,"/size":0,"/vaddr":6443367432,"@id":"??_C@_0CH@HELKHJEI@onecore?2internal?2sdk?2inc?2wil?1St@"}
-{"/rva":937504,"/size":0,"/vaddr":6443388448,"@id":"??_C@_1CM@EHGFELKK@?$AAd?$AAb?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AAD?$AAe?$AAf?$AAa?$AAu@"}
+{"/rva":937488,"/size":0,"/vaddr":6443388432,"@id":"??_C@_1CM@EHGFELKK@?$AAd?$AAb?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AAD?$AAe?$AAf?$AAa?$AAu@"}
 {"/rva":748304,"/size":64,"/vaddr":6443199248,"@id":"??_GCSREffectImpl@@UEAAPEAXI@Z"}
 {"/rva":529496,"/size":0,"/vaddr":6442980440,"@id":"?AddRef@?$root_implements@UApartmentObserver@?1??ensure_current_apartment_variables@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@QEAAPEAUapartment_variable_storage@345@XZ@UIApartmentShutdown@@@impl@winrt@@QEAAIXZ"}
 {"/rva":453216,"/size":64,"/vaddr":6442904160,"@id":"?CopyBytesSegment@CDetourDis@@IEAAPEAEPEBUCOPYENTRY@1@PEAE1@Z"}

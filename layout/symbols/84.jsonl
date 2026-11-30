@@ -2,12 +2,12 @@
 {"/rva":333188,"/size":552,"/vaddr":6442784132,"@id":"??$IsCaptureEnabled@$$A6AJIAEBU_GUID@@PEAPEAX@Z@DXCapture@@YAP6AJIAEBU_GUID@@PEAPEAX@ZP6AJI01@ZPEBD3@Z"}
 {"/rva":354620,"/size":212,"/vaddr":6442805564,"@id":"??0CETWEvent_IDXGIFactory_GetWindowAssociation@@QEAA@PEAXPEBQEAUHWND__@@@Z"}
 {"/rva":37900,"/size":0,"/vaddr":6442488844,"@id":"??1?$CComPtrBase@UIDXGIAdapter1@@@ATL@@QEAA@XZ"}
-{"/rva":931260,"/size":0,"/vaddr":6443382204,"@id":"??_C@_04NHNOLDDJ@IA44@"}
-{"/rva":930672,"/size":0,"/vaddr":6443381616,"@id":"??_C@_09KPMHEJPK@BC1_UNORM@"}
+{"/rva":931256,"/size":0,"/vaddr":6443382200,"@id":"??_C@_04NHNOLDDJ@IA44@"}
+{"/rva":930624,"/size":0,"/vaddr":6443381568,"@id":"??_C@_09KPMHEJPK@BC1_UNORM@"}
 {"/rva":909744,"/size":0,"/vaddr":6443360688,"@id":"??_C@_0BF@HDEFKILG@ImagehlpApiVersionEx@"}
 {"/rva":953848,"/size":0,"/vaddr":6443404792,"@id":"??_C@_0BM@FFPIANAM@D3D12SerializeRootSignature@"}
 {"/rva":893064,"/size":0,"/vaddr":6443344008,"@id":"??_C@_0CD@LPDCHOLJ@DisplayConfigGetDeviceInfo?5fail@"}
-{"/rva":929488,"/size":0,"/vaddr":6443380432,"@id":"??_C@_0P@CDKKFKKH@R32G32B32_SINT@"}
+{"/rva":929512,"/size":0,"/vaddr":6443380456,"@id":"??_C@_0P@CDKKFKKH@R32G32B32_SINT@"}
 {"/rva":139752,"/size":132,"/vaddr":6442590696,"@id":"?IsDriverUpdateInProgress@CDXGIBaseAdapter@@QEAAJAEA_N@Z"}
 {"/rva":205408,"/size":48,"/vaddr":6442656352,"@id":"?Register@CDXGITelemetryHelper@@UEAAJXZ"}
 {"/rva":557748,"/size":220,"/vaddr":6443008692,"@id":"?RemoveAllComposition@DCompositionInfo@CLazyModule@@QEAAXXZ"}

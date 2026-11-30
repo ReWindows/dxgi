@@ -4,11 +4,11 @@
 {"/rva":317360,"/size":0,"/vaddr":6442768304,"@id":"??1?$CComPtr@UID3D11On12ResourceInternal@@@ATL@@QEAA@XZ"}
 {"/rva":468552,"/size":36,"/vaddr":6442919496,"@id":"??1?$unique_storage@U?$resource_policy@PEAUAPARTMENT_SHUTDOWN_REGISTRATION_COOKIE__@@P6AJPEAU1@@Z$1?RoUnregisterForApartmentShutdown@@YAJ0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAA@XZ"}
 {"/rva":756968,"/size":60,"/vaddr":6443207912,"@id":"??1_Reallocation_guard@?$vector@V?$unique_ptr@VCShaderRenderPass@SREffectRenderPassDx12@@U?$default_delete@VCShaderRenderPass@SREffectRenderPassDx12@@@std@@@std@@V?$allocator@V?$unique_ptr@VCShaderRenderPass@SREffectRenderPassDx12@@U?$default_delete@VCShaderRenderPass@SREffectRenderPassDx12@@@std@@@std@@@2@@std@@QEAA@XZ"}
-{"/rva":992592,"/size":0,"/vaddr":6443443536,"@id":"??_C@_0BI@LPPODAJD@Failed?5to?5open?5dir?5?$FL?$CFx?$FN@"}
-{"/rva":968800,"/size":0,"/vaddr":6443419744,"@id":"??_C@_0CC@HLHEDBHE@Failed?5to?5subscribe?5to?5slider?5W@"}
+{"/rva":992488,"/size":0,"/vaddr":6443443432,"@id":"??_C@_0BI@LPPODAJD@Failed?5to?5open?5dir?5?$FL?$CFx?$FN@"}
+{"/rva":968784,"/size":0,"/vaddr":6443419728,"@id":"??_C@_0CC@HLHEDBHE@Failed?5to?5subscribe?5to?5slider?5W@"}
 {"/rva":903048,"/size":0,"/vaddr":6443353992,"@id":"??_C@_0CC@IOHNCFKB@D3DKMTCreateSynchronizationObje@"}
-{"/rva":1000528,"/size":0,"/vaddr":6443451472,"@id":"??_C@_0CE@GMBEPIJD@AslpFileLargeEnsureLargeFileMap@"}
-{"/rva":995968,"/size":0,"/vaddr":6443446912,"@id":"??_C@_0DA@JAHKPBMF@AslpFileMakeStringVersionAttrib@"}
+{"/rva":1000368,"/size":0,"/vaddr":6443451312,"@id":"??_C@_0CE@GMBEPIJD@AslpFileLargeEnsureLargeFileMap@"}
+{"/rva":995776,"/size":0,"/vaddr":6443446720,"@id":"??_C@_0DA@JAHKPBMF@AslpFileMakeStringVersionAttrib@"}
 {"/rva":925440,"/size":0,"/vaddr":6443376384,"@id":"??_C@_0DO@CABHNGJK@CheckMultiplaneOverlaySupportIn@"}
 {"/rva":314416,"/size":0,"/vaddr":6442765360,"@id":"?AddRef@?$CComObject@VCDXGIAdapter@@@ATL@@UEAAKXZ"}
 {"/rva":721552,"/size":388,"/vaddr":6443172496,"@id":"?CheckSupport@CHDRConverter@@SAJPEAUDXGI_EFFECT_DATA_TONEMAPPER_IN@@PEAUDXGI_EFFECT_DATA_TONEMAPPER_OUT@@PEAI@Z"}

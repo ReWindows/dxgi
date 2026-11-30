@@ -9,7 +9,7 @@
 {"/rva":500888,"/size":20,"/vaddr":6442951832,"@id":"??1CSourceBits@@UEAA@XZ"}
 {"/rva":901688,"/size":0,"/vaddr":6443352632,"@id":"??_C@_0CK@NLBGMFII@D3DKMTGetResourcePresentPrivate@"}
 {"/rva":926760,"/size":0,"/vaddr":6443377704,"@id":"??_C@_0CL@NIMJMAHF@Failed?5to?5take?5indirect?5display@"}
-{"/rva":999992,"/size":0,"/vaddr":6443450936,"@id":"??_C@_0DD@KHMBBCFA@Invalid?5COM?5Descriptor?5virtual?5@"}
+{"/rva":999800,"/size":0,"/vaddr":6443450744,"@id":"??_C@_0DD@KHMBBCFA@Invalid?5COM?5Descriptor?5virtual?5@"}
 {"/rva":589568,"/size":32,"/vaddr":6443040512,"@id":"?AddRef@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WMI@EAAKXZ"}
 {"/rva":144920,"/size":120,"/vaddr":6442595864,"@id":"?ConstructSwapChain@CDXGISwapChainDWMLegacy@@QEAAXAEBUTConstructorArgs@CDXGISwapChain@@@Z"}
 {"/rva":225344,"/size":952,"/vaddr":6442676288,"@id":"?GetBuffer@CDXGISwapChain@@UEAAJIAEBU_GUID@@PEAPEAX@Z"}

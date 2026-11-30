@@ -3,11 +3,11 @@
 {"/rva":23664,"/size":288,"/vaddr":6442474608,"@id":"??$_Sort_unchecked@PEAUCDXGIEnumeratedMode@@U?$less@VCDXGIModeDesc@@@std@@@std@@YAXPEAUCDXGIEnumeratedMode@@0_JU?$less@VCDXGIModeDesc@@@0@@Z"}
 {"/rva":172380,"/size":100,"/vaddr":6442623324,"@id":"??$_Uninitialized_move@PEAUSOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@YAPEAUSOutputDesc@@QEAU1@0PEAU1@AEAV?$allocator@USOutputDesc@@@0@@Z"}
 {"/rva":317360,"/size":0,"/vaddr":6442768304,"@id":"??1?$CComPtr@UID3D12CommandListPresent_RS5@@@ATL@@QEAA@XZ"}
-{"/rva":932424,"/size":0,"/vaddr":6443383368,"@id":"??_C@_0BA@OFIJPJJJ@ASTC_10X8_UNORM@"}
+{"/rva":932456,"/size":0,"/vaddr":6443383400,"@id":"??_C@_0BA@OFIJPJJJ@ASTC_10X8_UNORM@"}
 {"/rva":908656,"/size":0,"/vaddr":6443359600,"@id":"??_C@_0BK@GNGFOLFG@DisableFullscreenWatchdog@"}
 {"/rva":921000,"/size":0,"/vaddr":6443371944,"@id":"??_C@_0CK@GPPIFEND@AutoSR?5notifications?5disabled?5b@"}
 {"/rva":922336,"/size":0,"/vaddr":6443373280,"@id":"??_C@_0DA@HOMGNGGI@onecoreuap?2windows?2DirectX?2dxg?2@"}
-{"/rva":930192,"/size":0,"/vaddr":6443381136,"@id":"??_C@_0P@MKDEIODO@R24G8_TYPELESS@"}
+{"/rva":930216,"/size":0,"/vaddr":6443381160,"@id":"??_C@_0P@MKDEIODO@R24G8_TYPELESS@"}
 {"/rva":916048,"/size":0,"/vaddr":6443366992,"@id":"??_C@_1BM@EAHLIJPA@?$AA?$CI?$AAc?$AAa?$AAl?$AAl?$AAe?$AAr?$AA?3?$AA?5?$AA?$CF?$AAp?$AA?$CJ?$AA?5@"}
 {"/rva":721312,"/size":0,"/vaddr":6443172256,"@id":"??_Ewnf_subscription_state_base@details@wil@@UEAAPEAXI@Z"}
 {"/rva":468960,"/size":0,"/vaddr":6442919904,"@id":"??_G?$__base@$$A6AXAEBUDXGI_EFFECT_CONFIG@@@Z@__function@wistd@@UEAAPEAXI@Z"}

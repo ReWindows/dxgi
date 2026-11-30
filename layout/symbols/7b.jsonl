@@ -4,8 +4,8 @@
 {"/rva":367876,"/size":0,"/vaddr":6442818820,"@id":"??1?$vector@EV?$allocator@E@std@@@std@@QEAA@XZ"}
 {"/rva":468908,"/size":52,"/vaddr":6442919852,"@id":"??Fatomic_ref_count@impl@winrt@@QEAAIXZ"}
 {"/rva":953832,"/size":0,"/vaddr":6443404776,"@id":"??_C@_09ICPCIOEL@d3d12?4dll@"}
-{"/rva":930312,"/size":0,"/vaddr":6443381256,"@id":"??_C@_09MDENFGED@R8G8_UINT@"}
-{"/rva":994592,"/size":0,"/vaddr":6443445536,"@id":"??_C@_0CJ@FKBOKAKO@Ansi?5string?5is?5too?5long?5to?5conv@"}
+{"/rva":930328,"/size":0,"/vaddr":6443381272,"@id":"??_C@_09MDENFGED@R8G8_UINT@"}
+{"/rva":994544,"/size":0,"/vaddr":6443445488,"@id":"??_C@_0CJ@FKBOKAKO@Ansi?5string?5is?5too?5long?5to?5conv@"}
 {"/rva":900680,"/size":0,"/vaddr":6443351624,"@id":"??_C@_1BI@KKFMLODM@?$AAm?$AAs?$AAi?$AAm?$AAa?$AAi?$AAn?$AA?4?$AAs?$AAd?$AAb@"}
 {"/rva":454112,"/size":48,"/vaddr":6442905056,"@id":"?CopyVex2@CDetourDis@@IEAAPEAEPEBUCOPYENTRY@1@PEAE1@Z"}
 {"/rva":93396,"/size":212,"/vaddr":6442544340,"@id":"?InsertSwapChain@CLazyModule@@QEAAJPEAVCDXGISwapChain@@@Z"}

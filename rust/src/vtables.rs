@@ -145,14 +145,14 @@ pub static VTABLES: &[VTableInfo] = &[
     VTableInfo { name: "const winrt::impl::produce<struct std::experimental::coroutine_traits<struct winrt::Windows::Foundation::IAsyncAction, struct wil::details::apartment_variable_base<1, struct wil::apartment_variable_platform> *>::promise_type, struct winrt::Windows::Foundation::IAsyncInfo>::`vftable'", rva: 0xD5BC0, first_slot: 1357, slot_count: 11, confidence: "likely" },
     VTableInfo { name: "const winrt::implements<struct std::experimental::coroutine_traits<struct winrt::Windows::Foundation::IAsyncAction, struct wil::details::apartment_variable_base<1, struct wil::apartment_variable_platform> *>::promise_type, struct winrt::Windows::Foundation::IAsyncAction, struct winrt::Windows::Foundation::IAsyncInfo>::`vftable'", rva: 0xD5C18, first_slot: 1368, slot_count: 8, confidence: "likely" },
     VTableInfo { name: "const winrt::impl::promise_base<struct std::experimental::coroutine_traits<struct winrt::Windows::Foundation::IAsyncAction, struct wil::details::apartment_variable_base<1, struct wil::apartment_variable_platform> *>::promise_type, struct winrt::Windows::Foundation::IAsyncAction, void>::`vftable'", rva: 0xD5C58, first_slot: 1376, slot_count: 11, confidence: "likely" },
-    VTableInfo { name: "const winrt::impl::heap_implements<struct `public: struct wil::details::apartment_variable_base<1, struct wil::apartment_variable_platform>::apartment_variable_storage * __cdecl wil::details::apartment_variable_base<1, struct wil::apartment_variable_platform>::ensure_current_apartment_variables(void)'::`2'::ApartmentObserver>::`vftable'{for `winrt::impl::root_implements<struct `public: struct wil::details::apartment_variable_base<1, struct wil::apartment_variable_platform>::apartment_variable_storage * __cdecl wil::details::apartment_variable_base<1, struct wil::apartment_variable_platform>::ensure_current_apartment_variables(void)'::`2'::ApartmentObserver, struct IApartmentShutdown>'}", rva: 0xD5CB0, first_slot: 1387, slot_count: 8, confidence: "likely" },
-    VTableInfo { name: "const winrt::impl::heap_implements<struct `public: struct wil::details::apartment_variable_base<1, struct wil::apartment_variable_platform>::apartment_variable_storage * __cdecl wil::details::apartment_variable_base<1, struct wil::apartment_variable_platform>::ensure_current_apartment_variables(void)'::`2'::ApartmentObserver>::`vftable'{for `winrt::impl::producers_base<struct `public: struct wil::details::apartment_variable_base<1, struct wil::apartment_variable_platform>::apartment_variable_storage * __cdecl wil::details::apartment_variable_base<1, struct wil::apartment_variable_platform>::ensure_current_apartment_variables(void)'::`2'::ApartmentObserver, class std::tuple<struct IApartmentShutdown> >'}", rva: 0xD5CF0, first_slot: 1395, slot_count: 4, confidence: "likely" },
+    VTableInfo { name: "const winrt::impl::heap_implements<struct `public: struct wil::details::apartment_variable_base<1, struct wil::apartment_variable_platform>::apartment_variable_storage * __cdecl wil::details::apartment_variable_base<1, struct wil::apartment_variable_platform>::ensure_current_apartment_variables(void)'::`2'::ApartmentObserver>::`vftable'{for `winrt::impl::producers_base<struct `public: struct wil::details::apartment_variable_base<1, struct wil::apartment_variable_platform>::apartment_variable_storage * __cdecl wil::details::apartment_variable_base<1, struct wil::apartment_variable_platform>::ensure_current_apartment_variables(void)'::`2'::ApartmentObserver, class std::tuple<struct IApartmentShutdown> >'}", rva: 0xD5CB0, first_slot: 1387, slot_count: 4, confidence: "likely" },
+    VTableInfo { name: "const winrt::impl::heap_implements<struct `public: struct wil::details::apartment_variable_base<1, struct wil::apartment_variable_platform>::apartment_variable_storage * __cdecl wil::details::apartment_variable_base<1, struct wil::apartment_variable_platform>::ensure_current_apartment_variables(void)'::`2'::ApartmentObserver>::`vftable'{for `winrt::impl::root_implements<struct `public: struct wil::details::apartment_variable_base<1, struct wil::apartment_variable_platform>::apartment_variable_storage * __cdecl wil::details::apartment_variable_base<1, struct wil::apartment_variable_platform>::ensure_current_apartment_variables(void)'::`2'::ApartmentObserver, struct IApartmentShutdown>'}", rva: 0xD5CD0, first_slot: 1391, slot_count: 8, confidence: "likely" },
     VTableInfo { name: "const std::bad_any_cast::`vftable'", rva: 0xD5D10, first_slot: 1399, slot_count: 2, confidence: "likely" },
     VTableInfo { name: "const CLockOwner::`vftable'", rva: 0xD5D50, first_slot: 1401, slot_count: 6, confidence: "likely" },
     VTableInfo { name: "const tip2::details::merged_data<struct DxgiTipTests::_tip_DxgiEffectsTipTest, struct DxgiTipTests::_tip_DxgiEffectsTipTest>::`vftable'", rva: 0xD5D80, first_slot: 1407, slot_count: 4, confidence: "likely" },
-    VTableInfo { name: "const IDXGILightweightDevice::`vftable'", rva: 0xD5DA0, first_slot: 1411, slot_count: 10, confidence: "likely" },
-    VTableInfo { name: "const ATL::CComObject<class CDXGILightweightDevice>::`vftable'{for `IDXGILightweightDevice'}", rva: 0xD5DF0, first_slot: 1421, slot_count: 11, confidence: "likely" },
-    VTableInfo { name: "const ATL::CComObject<class CDXGILightweightDevice>::`vftable'{for `CDestructionNotifier'}", rva: 0xD5E48, first_slot: 1432, slot_count: 5, confidence: "likely" },
+    VTableInfo { name: "const ATL::CComObject<class CDXGILightweightDevice>::`vftable'{for `CDestructionNotifier'}", rva: 0xD5DA0, first_slot: 1411, slot_count: 5, confidence: "likely" },
+    VTableInfo { name: "const IDXGILightweightDevice::`vftable'", rva: 0xD5DC8, first_slot: 1416, slot_count: 10, confidence: "likely" },
+    VTableInfo { name: "const ATL::CComObject<class CDXGILightweightDevice>::`vftable'{for `IDXGILightweightDevice'}", rva: 0xD5E18, first_slot: 1426, slot_count: 11, confidence: "likely" },
     VTableInfo { name: "const CDXGILightweightDevice::`vftable'{for `IDXGILightweightDevice'}", rva: 0xD5E70, first_slot: 1437, slot_count: 10, confidence: "likely" },
     VTableInfo { name: "const SwapChainAssistant::`vftable'", rva: 0xD5F68, first_slot: 1447, slot_count: 7, confidence: "likely" },
     VTableInfo { name: "const wil::details::wnf_subscription_state<struct AUTOHDR_STRENGTH_WNF>::`vftable'", rva: 0xD6140, first_slot: 1454, slot_count: 12, confidence: "likely" },
@@ -161,8 +161,8 @@ pub static VTABLES: &[VTableInfo] = &[
     VTableInfo { name: "const CHDRConverter::`vftable'", rva: 0xD6200, first_slot: 1478, slot_count: 10, confidence: "likely" },
     VTableInfo { name: "const CHDRConverterImpl::`vftable'", rva: 0xD6250, first_slot: 1488, slot_count: 6, confidence: "likely" },
     VTableInfo { name: "const wil::details::wnf_subscription_state_base::`vftable'", rva: 0xD6280, first_slot: 1494, slot_count: 1, confidence: "likely" },
-    VTableInfo { name: "const std::_Ref_count_obj2<class RenderPassDx12::CGrfxPipelineState>::`vftable'", rva: 0xD6288, first_slot: 1495, slot_count: 4, confidence: "likely" },
-    VTableInfo { name: "const std::_Ref_count_obj2<class RenderPassDx12::CShaderResourceBuilderDx12>::`vftable'", rva: 0xD62A8, first_slot: 1499, slot_count: 14, confidence: "likely" },
+    VTableInfo { name: "const std::_Ref_count_obj2<class RenderPassDx12::CShaderResourceBuilderDx12>::`vftable'", rva: 0xD6288, first_slot: 1495, slot_count: 4, confidence: "likely" },
+    VTableInfo { name: "const std::_Ref_count_obj2<class RenderPassDx12::CGrfxPipelineState>::`vftable'", rva: 0xD62A8, first_slot: 1499, slot_count: 14, confidence: "likely" },
     VTableInfo { name: "const CSREffectDx12::`vftable'", rva: 0xD6318, first_slot: 1513, slot_count: 12, confidence: "likely" },
     VTableInfo { name: "const CSREffect::`vftable'", rva: 0xD6378, first_slot: 1525, slot_count: 10, confidence: "likely" },
     VTableInfo { name: "const CSREffectImpl::`vftable'", rva: 0xD63C8, first_slot: 1535, slot_count: 12, confidence: "likely" },
@@ -1558,18 +1558,18 @@ pub static VTABLE_SLOTS: &[VTableSlot] = &[
     VTableSlot { table_rva: 0xD5C58, slot: 8, byte_offset: 64, target_rva: 0x65800, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
     VTableSlot { table_rva: 0xD5C58, slot: 9, byte_offset: 72, target_rva: 0x8D7B0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
     VTableSlot { table_rva: 0xD5C58, slot: 10, byte_offset: 80, target_rva: 0x8DA30, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD5CB0, slot: 0, byte_offset: 0, target_rva: 0x8C870, target_id: Some("?query_interface_tearoff@?$root_implements@UApartmentObserver@?1??ensure_current_apartment_variables@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@QEAAPEAUapartment_variable_storage@345@XZ@UIApartmentShutdown@@@impl@winrt@@MEBAHAEBUguid@3@PEAPEAX@Z"), target_name: Some("protected: virtual int __cdecl winrt::impl::root_implements<struct `public: struct wil::details::apartment_variable_base<1, struct wil::apartment_variable_platform>::apartment_variable_storage * __cdecl wil::details::apartment_variable_base<1, struct wil::apartment_variable_platform>::ensure_current_apartment_variables(void)'::`2'::ApartmentObserver, struct IApartmentShutdown>::query_interface_tearoff(struct winrt::guid const &, void * *) const"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD5CB0, slot: 1, byte_offset: 8, target_rva: 0x8FAF0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD5CB0, slot: 2, byte_offset: 16, target_rva: 0x61EB0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD5CB0, slot: 3, byte_offset: 24, target_rva: 0x96A10, target_id: Some("?get_unknown@?$implements@UApartmentObserver@?1??ensure_current_apartment_variables@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@QEAAPEAUapartment_variable_storage@345@XZ@UIApartmentShutdown@@@winrt@@EEBAPEAUtype@?$abi@UIUnknown@Foundation@Windows@winrt@@X@impl@2@XZ"), target_name: Some("private: virtual struct winrt::impl::abi<struct winrt::Windows::Foundation::IUnknown, void>::type * __cdecl winrt::implements<struct `public: struct wil::details::apartment_variable_base<1, struct wil::apartment_variable_platform>::apartment_variable_storage * __cdecl wil::details::apartment_variable_base<1, struct wil::apartment_variable_platform>::ensure_current_apartment_variables(void)'::`2'::ApartmentObserver, struct IApartmentShutdown>::get_unknown(void) const"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD5CB0, slot: 4, byte_offset: 32, target_rva: 0x969F0, target_id: Some("?get_local_iids@?$implements@UApartmentObserver@?1??ensure_current_apartment_variables@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@QEAAPEAUapartment_variable_storage@345@XZ@UIApartmentShutdown@@@winrt@@UEBA?AU?$pair@IPEBUguid@winrt@@@std@@XZ"), target_name: Some("public: virtual struct std::pair<unsigned int, struct winrt::guid const *> __cdecl winrt::implements<struct `public: struct wil::details::apartment_variable_base<1, struct wil::apartment_variable_platform>::apartment_variable_storage * __cdecl wil::details::apartment_variable_base<1, struct wil::apartment_variable_platform>::ensure_current_apartment_variables(void)'::`2'::ApartmentObserver, struct IApartmentShutdown>::get_local_iids(void) const"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD5CB0, slot: 5, byte_offset: 40, target_rva: 0x93840, target_id: Some("?GetRuntimeClassName@?$implements@UApartmentObserver@?1??ensure_current_apartment_variables@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@QEAAPEAUapartment_variable_storage@345@XZ@UIApartmentShutdown@@@winrt@@EEBA?AUhstring@2@XZ"), target_name: Some("private: virtual struct winrt::hstring __cdecl winrt::implements<struct `public: struct wil::details::apartment_variable_base<1, struct wil::apartment_variable_platform>::apartment_variable_storage * __cdecl wil::details::apartment_variable_base<1, struct wil::apartment_variable_platform>::ensure_current_apartment_variables(void)'::`2'::ApartmentObserver, struct IApartmentShutdown>::GetRuntimeClassName(void) const"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD5CB0, slot: 6, byte_offset: 48, target_rva: 0x96930, target_id: Some("?find_interface@?$implements@UApartmentObserver@?1??ensure_current_apartment_variables@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@QEAAPEAUapartment_variable_storage@345@XZ@UIApartmentShutdown@@@winrt@@UEBAPEAXAEBUguid@2@@Z"), target_name: Some("public: virtual void * __cdecl winrt::implements<struct `public: struct wil::details::apartment_variable_base<1, struct wil::apartment_variable_platform>::apartment_variable_storage * __cdecl wil::details::apartment_variable_base<1, struct wil::apartment_variable_platform>::ensure_current_apartment_variables(void)'::`2'::ApartmentObserver, struct IApartmentShutdown>::find_interface(struct winrt::guid const &) const"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD5CB0, slot: 7, byte_offset: 56, target_rva: 0x61EB0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD5CF0, slot: 0, byte_offset: 0, target_rva: 0x94A80, target_id: Some("?QueryInterface@?$implements@UApartmentObserver@?1??ensure_current_apartment_variables@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@QEAAPEAUapartment_variable_storage@345@XZ@UIApartmentShutdown@@@winrt@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl winrt::implements<struct `public: struct wil::details::apartment_variable_base<1, struct wil::apartment_variable_platform>::apartment_variable_storage * __cdecl wil::details::apartment_variable_base<1, struct wil::apartment_variable_platform>::ensure_current_apartment_variables(void)'::`2'::ApartmentObserver, struct IApartmentShutdown>::QueryInterface(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD5CF0, slot: 1, byte_offset: 8, target_rva: 0x8FFA0, target_id: Some("?AddRef@?$implements@UApartmentObserver@?1??ensure_current_apartment_variables@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@QEAAPEAUapartment_variable_storage@345@XZ@UIApartmentShutdown@@@winrt@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl winrt::implements<struct `public: struct wil::details::apartment_variable_base<1, struct wil::apartment_variable_platform>::apartment_variable_storage * __cdecl wil::details::apartment_variable_base<1, struct wil::apartment_variable_platform>::ensure_current_apartment_variables(void)'::`2'::ApartmentObserver, struct IApartmentShutdown>::AddRef(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD5CF0, slot: 2, byte_offset: 16, target_rva: 0x95080, target_id: Some("?Release@?$implements@UApartmentObserver@?1??ensure_current_apartment_variables@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@QEAAPEAUapartment_variable_storage@345@XZ@UIApartmentShutdown@@@winrt@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl winrt::implements<struct `public: struct wil::details::apartment_variable_base<1, struct wil::apartment_variable_platform>::apartment_variable_storage * __cdecl wil::details::apartment_variable_base<1, struct wil::apartment_variable_platform>::ensure_current_apartment_variables(void)'::`2'::ApartmentObserver, struct IApartmentShutdown>::Release(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD5CF0, slot: 3, byte_offset: 24, target_rva: 0x94270, target_id: Some("?OnUninitialize@ApartmentObserver@?1??ensure_current_apartment_variables@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@QEAAPEAUapartment_variable_storage@345@XZ@UEAAX_K@Z"), target_name: Some("public: virtual void __cdecl `public: struct wil::details::apartment_variable_base<1, struct wil::apartment_variable_platform>::apartment_variable_storage * __cdecl wil::details::apartment_variable_base<1, struct wil::apartment_variable_platform>::ensure_current_apartment_variables(void)'::`2'::ApartmentObserver::OnUninitialize(uint64_t)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD5CB0, slot: 0, byte_offset: 0, target_rva: 0x94A80, target_id: Some("?QueryInterface@?$implements@UApartmentObserver@?1??ensure_current_apartment_variables@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@QEAAPEAUapartment_variable_storage@345@XZ@UIApartmentShutdown@@@winrt@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl winrt::implements<struct `public: struct wil::details::apartment_variable_base<1, struct wil::apartment_variable_platform>::apartment_variable_storage * __cdecl wil::details::apartment_variable_base<1, struct wil::apartment_variable_platform>::ensure_current_apartment_variables(void)'::`2'::ApartmentObserver, struct IApartmentShutdown>::QueryInterface(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD5CB0, slot: 1, byte_offset: 8, target_rva: 0x8FFA0, target_id: Some("?AddRef@?$implements@UApartmentObserver@?1??ensure_current_apartment_variables@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@QEAAPEAUapartment_variable_storage@345@XZ@UIApartmentShutdown@@@winrt@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl winrt::implements<struct `public: struct wil::details::apartment_variable_base<1, struct wil::apartment_variable_platform>::apartment_variable_storage * __cdecl wil::details::apartment_variable_base<1, struct wil::apartment_variable_platform>::ensure_current_apartment_variables(void)'::`2'::ApartmentObserver, struct IApartmentShutdown>::AddRef(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD5CB0, slot: 2, byte_offset: 16, target_rva: 0x95080, target_id: Some("?Release@?$implements@UApartmentObserver@?1??ensure_current_apartment_variables@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@QEAAPEAUapartment_variable_storage@345@XZ@UIApartmentShutdown@@@winrt@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl winrt::implements<struct `public: struct wil::details::apartment_variable_base<1, struct wil::apartment_variable_platform>::apartment_variable_storage * __cdecl wil::details::apartment_variable_base<1, struct wil::apartment_variable_platform>::ensure_current_apartment_variables(void)'::`2'::ApartmentObserver, struct IApartmentShutdown>::Release(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD5CB0, slot: 3, byte_offset: 24, target_rva: 0x94270, target_id: Some("?OnUninitialize@ApartmentObserver@?1??ensure_current_apartment_variables@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@QEAAPEAUapartment_variable_storage@345@XZ@UEAAX_K@Z"), target_name: Some("public: virtual void __cdecl `public: struct wil::details::apartment_variable_base<1, struct wil::apartment_variable_platform>::apartment_variable_storage * __cdecl wil::details::apartment_variable_base<1, struct wil::apartment_variable_platform>::ensure_current_apartment_variables(void)'::`2'::ApartmentObserver::OnUninitialize(uint64_t)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD5CD0, slot: 0, byte_offset: 0, target_rva: 0x8C870, target_id: Some("?query_interface_tearoff@?$root_implements@UApartmentObserver@?1??ensure_current_apartment_variables@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@QEAAPEAUapartment_variable_storage@345@XZ@UIApartmentShutdown@@@impl@winrt@@MEBAHAEBUguid@3@PEAPEAX@Z"), target_name: Some("protected: virtual int __cdecl winrt::impl::root_implements<struct `public: struct wil::details::apartment_variable_base<1, struct wil::apartment_variable_platform>::apartment_variable_storage * __cdecl wil::details::apartment_variable_base<1, struct wil::apartment_variable_platform>::ensure_current_apartment_variables(void)'::`2'::ApartmentObserver, struct IApartmentShutdown>::query_interface_tearoff(struct winrt::guid const &, void * *) const"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD5CD0, slot: 1, byte_offset: 8, target_rva: 0x8FAF0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD5CD0, slot: 2, byte_offset: 16, target_rva: 0x61EB0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD5CD0, slot: 3, byte_offset: 24, target_rva: 0x96A10, target_id: Some("?get_unknown@?$implements@UApartmentObserver@?1??ensure_current_apartment_variables@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@QEAAPEAUapartment_variable_storage@345@XZ@UIApartmentShutdown@@@winrt@@EEBAPEAUtype@?$abi@UIUnknown@Foundation@Windows@winrt@@X@impl@2@XZ"), target_name: Some("private: virtual struct winrt::impl::abi<struct winrt::Windows::Foundation::IUnknown, void>::type * __cdecl winrt::implements<struct `public: struct wil::details::apartment_variable_base<1, struct wil::apartment_variable_platform>::apartment_variable_storage * __cdecl wil::details::apartment_variable_base<1, struct wil::apartment_variable_platform>::ensure_current_apartment_variables(void)'::`2'::ApartmentObserver, struct IApartmentShutdown>::get_unknown(void) const"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD5CD0, slot: 4, byte_offset: 32, target_rva: 0x969F0, target_id: Some("?get_local_iids@?$implements@UApartmentObserver@?1??ensure_current_apartment_variables@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@QEAAPEAUapartment_variable_storage@345@XZ@UIApartmentShutdown@@@winrt@@UEBA?AU?$pair@IPEBUguid@winrt@@@std@@XZ"), target_name: Some("public: virtual struct std::pair<unsigned int, struct winrt::guid const *> __cdecl winrt::implements<struct `public: struct wil::details::apartment_variable_base<1, struct wil::apartment_variable_platform>::apartment_variable_storage * __cdecl wil::details::apartment_variable_base<1, struct wil::apartment_variable_platform>::ensure_current_apartment_variables(void)'::`2'::ApartmentObserver, struct IApartmentShutdown>::get_local_iids(void) const"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD5CD0, slot: 5, byte_offset: 40, target_rva: 0x93840, target_id: Some("?GetRuntimeClassName@?$implements@UApartmentObserver@?1??ensure_current_apartment_variables@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@QEAAPEAUapartment_variable_storage@345@XZ@UIApartmentShutdown@@@winrt@@EEBA?AUhstring@2@XZ"), target_name: Some("private: virtual struct winrt::hstring __cdecl winrt::implements<struct `public: struct wil::details::apartment_variable_base<1, struct wil::apartment_variable_platform>::apartment_variable_storage * __cdecl wil::details::apartment_variable_base<1, struct wil::apartment_variable_platform>::ensure_current_apartment_variables(void)'::`2'::ApartmentObserver, struct IApartmentShutdown>::GetRuntimeClassName(void) const"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD5CD0, slot: 6, byte_offset: 48, target_rva: 0x96930, target_id: Some("?find_interface@?$implements@UApartmentObserver@?1??ensure_current_apartment_variables@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@QEAAPEAUapartment_variable_storage@345@XZ@UIApartmentShutdown@@@winrt@@UEBAPEAXAEBUguid@2@@Z"), target_name: Some("public: virtual void * __cdecl winrt::implements<struct `public: struct wil::details::apartment_variable_base<1, struct wil::apartment_variable_platform>::apartment_variable_storage * __cdecl wil::details::apartment_variable_base<1, struct wil::apartment_variable_platform>::ensure_current_apartment_variables(void)'::`2'::ApartmentObserver, struct IApartmentShutdown>::find_interface(struct winrt::guid const &) const"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD5CD0, slot: 7, byte_offset: 56, target_rva: 0x61EB0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
     VTableSlot { table_rva: 0xD5D10, slot: 0, byte_offset: 0, target_rva: 0x728C0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
     VTableSlot { table_rva: 0xD5D10, slot: 1, byte_offset: 8, target_rva: 0x96C50, target_id: Some("?what@bad_any_cast@std@@UEBAPEBDXZ"), target_name: Some("public: virtual char const * __cdecl std::bad_any_cast::what(void) const"), ambiguous: false, this_adjustment: None },
     VTableSlot { table_rva: 0xD5D50, slot: 0, byte_offset: 0, target_rva: 0x94B00, target_id: Some("?QueryInterface@CLockOwner@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CLockOwner::QueryInterface(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
@@ -1582,32 +1582,32 @@ pub static VTABLE_SLOTS: &[VTableSlot] = &[
     VTableSlot { table_rva: 0xD5D80, slot: 1, byte_offset: 8, target_rva: 0x9E1D0, target_id: Some("?serialize@?$merged_data@U_tip_DxgiEffectsTipTest@DxgiTipTests@@U12@@details@tip2@@EEAAXAEAVoutput_archive@tson@@W4serialize_options@23@@Z"), target_name: Some("private: virtual void __cdecl tip2::details::merged_data<struct DxgiTipTests::_tip_DxgiEffectsTipTest, struct DxgiTipTests::_tip_DxgiEffectsTipTest>::serialize(class tson::output_archive &, enum tip2::details::serialize_options)"), ambiguous: false, this_adjustment: None },
     VTableSlot { table_rva: 0xD5D80, slot: 2, byte_offset: 16, target_rva: 0x9D000, target_id: Some("?deserialize@?$merged_data@U_tip_DxgiEffectsTipTest@DxgiTipTests@@U12@@details@tip2@@EEAAXAEAVinput_archive@tson@@@Z"), target_name: Some("private: virtual void __cdecl tip2::details::merged_data<struct DxgiTipTests::_tip_DxgiEffectsTipTest, struct DxgiTipTests::_tip_DxgiEffectsTipTest>::deserialize(class tson::input_archive &)"), ambiguous: false, this_adjustment: None },
     VTableSlot { table_rva: 0xD5D80, slot: 3, byte_offset: 24, target_rva: 0x5D830, target_id: Some("?on_result@?$merged_data@U_tip_DxgiEffectsTipTest@DxgiTipTests@@U12@@details@tip2@@EEAAXAEBUTipReportingInfo@@@Z"), target_name: Some("private: virtual void __cdecl tip2::details::merged_data<struct DxgiTipTests::_tip_DxgiEffectsTipTest, struct DxgiTipTests::_tip_DxgiEffectsTipTest>::on_result(struct TipReportingInfo const &)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD5DA0, slot: 0, byte_offset: 0, target_rva: 0x6C620, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD5DA0, slot: 1, byte_offset: 8, target_rva: 0x6C620, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD5DA0, slot: 2, byte_offset: 16, target_rva: 0x6C620, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD5DA0, slot: 3, byte_offset: 24, target_rva: 0x6C620, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD5DA0, slot: 4, byte_offset: 32, target_rva: 0x6C620, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD5DA0, slot: 5, byte_offset: 40, target_rva: 0x6C620, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD5DA0, slot: 6, byte_offset: 48, target_rva: 0x6C620, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD5DA0, slot: 7, byte_offset: 56, target_rva: 0x6C620, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD5DA0, slot: 8, byte_offset: 64, target_rva: 0x6C620, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD5DA0, slot: 9, byte_offset: 72, target_rva: 0x6C620, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD5DF0, slot: 0, byte_offset: 0, target_rva: 0xA2450, target_id: Some("?QueryInterface@?$CComObject@VCDXGILightweightDevice@@@ATL@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl ATL::CComObject<class CDXGILightweightDevice>::QueryInterface(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD5DF0, slot: 1, byte_offset: 8, target_rva: 0x4CC30, target_id: Some("?AddRef@?$CComObject@VCDXGILightweightDevice@@@ATL@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl ATL::CComObject<class CDXGILightweightDevice>::AddRef(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD5DF0, slot: 2, byte_offset: 16, target_rva: 0x61A80, target_id: Some("?Release@?$CComObject@VCDXGILightweightDevice@@@ATL@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl ATL::CComObject<class CDXGILightweightDevice>::Release(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD5DF0, slot: 3, byte_offset: 24, target_rva: 0x7DC30, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD5DF0, slot: 4, byte_offset: 32, target_rva: 0x7DE80, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD5DF0, slot: 5, byte_offset: 40, target_rva: 0x7CC50, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD5DF0, slot: 6, byte_offset: 48, target_rva: 0x93750, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD5DF0, slot: 7, byte_offset: 56, target_rva: 0xA1F50, target_id: Some("?GetDeviceRemovedReason@CDXGILightweightDevice@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl CDXGILightweightDevice::GetDeviceRemovedReason(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD5DF0, slot: 8, byte_offset: 64, target_rva: 0x553E0, target_id: Some("?GetKernelContextHandle@CDXGILightweightDevice@@UEAAPEAXXZ"), target_name: Some("public: virtual void * __cdecl CDXGILightweightDevice::GetKernelContextHandle(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD5DF0, slot: 9, byte_offset: 72, target_rva: 0xA2B30, target_id: Some("?ReleaseFromSwapChain@CDXGILightweightDevice@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CDXGILightweightDevice::ReleaseFromSwapChain(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD5DF0, slot: 10, byte_offset: 80, target_rva: 0xA06D0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD5E48, slot: 0, byte_offset: 0, target_rva: 0xA2470, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD5E48, slot: 1, byte_offset: 8, target_rva: 0x75ED0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD5E48, slot: 2, byte_offset: 16, target_rva: 0xA2480, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD5E48, slot: 3, byte_offset: 24, target_rva: 0x76750, target_id: Some("?RegisterDestructionCallback@CDestructionNotifier@@UEAAJP6AXPEAX@Z0PEAI@Z"), target_name: Some("public: virtual long __cdecl CDestructionNotifier::RegisterDestructionCallback(void (__cdecl *)(void *), void *, unsigned int *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD5E48, slot: 4, byte_offset: 32, target_rva: 0x76DC0, target_id: Some("?UnregisterDestructionCallback@CDestructionNotifier@@UEAAJI@Z"), target_name: Some("public: virtual long __cdecl CDestructionNotifier::UnregisterDestructionCallback(unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD5DA0, slot: 0, byte_offset: 0, target_rva: 0xA2470, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD5DA0, slot: 1, byte_offset: 8, target_rva: 0x75ED0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD5DA0, slot: 2, byte_offset: 16, target_rva: 0xA2480, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD5DA0, slot: 3, byte_offset: 24, target_rva: 0x76750, target_id: Some("?RegisterDestructionCallback@CDestructionNotifier@@UEAAJP6AXPEAX@Z0PEAI@Z"), target_name: Some("public: virtual long __cdecl CDestructionNotifier::RegisterDestructionCallback(void (__cdecl *)(void *), void *, unsigned int *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD5DA0, slot: 4, byte_offset: 32, target_rva: 0x76DC0, target_id: Some("?UnregisterDestructionCallback@CDestructionNotifier@@UEAAJI@Z"), target_name: Some("public: virtual long __cdecl CDestructionNotifier::UnregisterDestructionCallback(unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD5DC8, slot: 0, byte_offset: 0, target_rva: 0x6C620, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD5DC8, slot: 1, byte_offset: 8, target_rva: 0x6C620, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD5DC8, slot: 2, byte_offset: 16, target_rva: 0x6C620, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD5DC8, slot: 3, byte_offset: 24, target_rva: 0x6C620, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD5DC8, slot: 4, byte_offset: 32, target_rva: 0x6C620, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD5DC8, slot: 5, byte_offset: 40, target_rva: 0x6C620, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD5DC8, slot: 6, byte_offset: 48, target_rva: 0x6C620, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD5DC8, slot: 7, byte_offset: 56, target_rva: 0x6C620, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD5DC8, slot: 8, byte_offset: 64, target_rva: 0x6C620, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD5DC8, slot: 9, byte_offset: 72, target_rva: 0x6C620, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD5E18, slot: 0, byte_offset: 0, target_rva: 0xA2450, target_id: Some("?QueryInterface@?$CComObject@VCDXGILightweightDevice@@@ATL@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl ATL::CComObject<class CDXGILightweightDevice>::QueryInterface(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD5E18, slot: 1, byte_offset: 8, target_rva: 0x4CC30, target_id: Some("?AddRef@?$CComObject@VCDXGILightweightDevice@@@ATL@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl ATL::CComObject<class CDXGILightweightDevice>::AddRef(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD5E18, slot: 2, byte_offset: 16, target_rva: 0x61A80, target_id: Some("?Release@?$CComObject@VCDXGILightweightDevice@@@ATL@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl ATL::CComObject<class CDXGILightweightDevice>::Release(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD5E18, slot: 3, byte_offset: 24, target_rva: 0x7DC30, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD5E18, slot: 4, byte_offset: 32, target_rva: 0x7DE80, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD5E18, slot: 5, byte_offset: 40, target_rva: 0x7CC50, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD5E18, slot: 6, byte_offset: 48, target_rva: 0x93750, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD5E18, slot: 7, byte_offset: 56, target_rva: 0xA1F50, target_id: Some("?GetDeviceRemovedReason@CDXGILightweightDevice@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl CDXGILightweightDevice::GetDeviceRemovedReason(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD5E18, slot: 8, byte_offset: 64, target_rva: 0x553E0, target_id: Some("?GetKernelContextHandle@CDXGILightweightDevice@@UEAAPEAXXZ"), target_name: Some("public: virtual void * __cdecl CDXGILightweightDevice::GetKernelContextHandle(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD5E18, slot: 9, byte_offset: 72, target_rva: 0xA2B30, target_id: Some("?ReleaseFromSwapChain@CDXGILightweightDevice@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CDXGILightweightDevice::ReleaseFromSwapChain(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD5E18, slot: 10, byte_offset: 80, target_rva: 0xA06D0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
     VTableSlot { table_rva: 0xD5E70, slot: 0, byte_offset: 0, target_rva: 0x6C620, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
     VTableSlot { table_rva: 0xD5E70, slot: 1, byte_offset: 8, target_rva: 0x6C620, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
     VTableSlot { table_rva: 0xD5E70, slot: 2, byte_offset: 16, target_rva: 0x6C620, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
@@ -1666,13 +1666,13 @@ pub static VTABLE_SLOTS: &[VTableSlot] = &[
     VTableSlot { table_rva: 0xD6250, slot: 4, byte_offset: 32, target_rva: 0x6C620, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
     VTableSlot { table_rva: 0xD6250, slot: 5, byte_offset: 40, target_rva: 0x6C620, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
     VTableSlot { table_rva: 0xD6280, slot: 0, byte_offset: 0, target_rva: 0xB01A0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD6288, slot: 0, byte_offset: 0, target_rva: 0xB4310, target_id: Some("?_Destroy@?$_Ref_count_obj2@VCGrfxPipelineState@RenderPassDx12@@@std@@EEAAXXZ"), target_name: Some("private: virtual void __cdecl std::_Ref_count_obj2<class RenderPassDx12::CGrfxPipelineState>::_Destroy(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD6288, slot: 1, byte_offset: 8, target_rva: 0xB42E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD6288, slot: 2, byte_offset: 16, target_rva: 0xB23E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD6288, slot: 0, byte_offset: 0, target_rva: 0xB4320, target_id: Some("?_Destroy@?$_Ref_count_obj2@VCShaderResourceBuilderDx12@RenderPassDx12@@@std@@EEAAXXZ"), target_name: Some("private: virtual void __cdecl std::_Ref_count_obj2<class RenderPassDx12::CShaderResourceBuilderDx12>::_Destroy(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD6288, slot: 1, byte_offset: 8, target_rva: 0xB42E0, target_id: Some("?_Delete_this@?$_Ref_count_obj2@VCShaderResourceBuilderDx12@RenderPassDx12@@@std@@EEAAXXZ"), target_name: Some("private: virtual void __cdecl std::_Ref_count_obj2<class RenderPassDx12::CShaderResourceBuilderDx12>::_Delete_this(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD6288, slot: 2, byte_offset: 16, target_rva: 0xB2420, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
     VTableSlot { table_rva: 0xD6288, slot: 3, byte_offset: 24, target_rva: 0x61EB0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD62A8, slot: 0, byte_offset: 0, target_rva: 0xB4320, target_id: Some("?_Destroy@?$_Ref_count_obj2@VCShaderResourceBuilderDx12@RenderPassDx12@@@std@@EEAAXXZ"), target_name: Some("private: virtual void __cdecl std::_Ref_count_obj2<class RenderPassDx12::CShaderResourceBuilderDx12>::_Destroy(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD62A8, slot: 1, byte_offset: 8, target_rva: 0xB42E0, target_id: Some("?_Delete_this@?$_Ref_count_obj2@VCShaderResourceBuilderDx12@RenderPassDx12@@@std@@EEAAXXZ"), target_name: Some("private: virtual void __cdecl std::_Ref_count_obj2<class RenderPassDx12::CShaderResourceBuilderDx12>::_Delete_this(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD62A8, slot: 2, byte_offset: 16, target_rva: 0xB2420, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD62A8, slot: 0, byte_offset: 0, target_rva: 0xB4310, target_id: Some("?_Destroy@?$_Ref_count_obj2@VCGrfxPipelineState@RenderPassDx12@@@std@@EEAAXXZ"), target_name: Some("private: virtual void __cdecl std::_Ref_count_obj2<class RenderPassDx12::CGrfxPipelineState>::_Destroy(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD62A8, slot: 1, byte_offset: 8, target_rva: 0xB42E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD62A8, slot: 2, byte_offset: 16, target_rva: 0xB23E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
     VTableSlot { table_rva: 0xD62A8, slot: 3, byte_offset: 24, target_rva: 0x61EB0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
     VTableSlot { table_rva: 0xD62A8, slot: 4, byte_offset: 32, target_rva: 0xB0060, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
     VTableSlot { table_rva: 0xD62A8, slot: 5, byte_offset: 40, target_rva: 0xB6380, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
@@ -11126,6 +11126,42 @@ pub unsafe fn winrt__impl__promise_base_struct_std__experimental__coroutine_trai
     unsafe { function(this, p0) }
 }
 
+/// Slot 0: public: virtual long __cdecl winrt::implements<struct `public: struct wil::details::apartment_variable_base<1, struct wil::apartment_variable_platform>::apartment_variable_storage * __cdecl wil::details::apartment_variable_base<1, struct wil::apartment_variable_platform>::ensure_current_apartment_variables(void)'::`2'::ApartmentObserver, struct IApartmentShutdown>::QueryInterface(struct _GUID const &, void * *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn winrt__impl__producers_base_struct__public__struct_wil__details__apartment_variable_base_1__struct_wil__apartment_variable_platform___apartment_variable_storage_____cdecl_wil__details__apartment_variable_base_1__struct_wil__apartment_variable_platform___ensure_current_apartment_variables_void_____2___ApartmentObserver__class_std__tuple_struct_IApartmentShutdown_vslot_0_QueryInterface(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 0) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0, p1) }
+}
+
+/// Slot 1: public: virtual unsigned long __cdecl winrt::implements<struct `public: struct wil::details::apartment_variable_base<1, struct wil::apartment_variable_platform>::apartment_variable_storage * __cdecl wil::details::apartment_variable_base<1, struct wil::apartment_variable_platform>::ensure_current_apartment_variables(void)'::`2'::ApartmentObserver, struct IApartmentShutdown>::AddRef(void)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn winrt__impl__producers_base_struct__public__struct_wil__details__apartment_variable_base_1__struct_wil__apartment_variable_platform___apartment_variable_storage_____cdecl_wil__details__apartment_variable_base_1__struct_wil__apartment_variable_platform___ensure_current_apartment_variables_void_____2___ApartmentObserver__class_std__tuple_struct_IApartmentShutdown_vslot_1_AddRef(this: *mut c_void) -> u32 {
+    let target = unsafe { raw_object_slot(this.cast(), 1) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void) -> u32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this) }
+}
+
+/// Slot 2: public: virtual unsigned long __cdecl winrt::implements<struct `public: struct wil::details::apartment_variable_base<1, struct wil::apartment_variable_platform>::apartment_variable_storage * __cdecl wil::details::apartment_variable_base<1, struct wil::apartment_variable_platform>::ensure_current_apartment_variables(void)'::`2'::ApartmentObserver, struct IApartmentShutdown>::Release(void)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn winrt__impl__producers_base_struct__public__struct_wil__details__apartment_variable_base_1__struct_wil__apartment_variable_platform___apartment_variable_storage_____cdecl_wil__details__apartment_variable_base_1__struct_wil__apartment_variable_platform___ensure_current_apartment_variables_void_____2___ApartmentObserver__class_std__tuple_struct_IApartmentShutdown_vslot_2_Release(this: *mut c_void) -> u32 {
+    let target = unsafe { raw_object_slot(this.cast(), 2) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void) -> u32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this) }
+}
+
 /// Slot 0: protected: virtual int __cdecl winrt::impl::root_implements<struct `public: struct wil::details::apartment_variable_base<1, struct wil::apartment_variable_platform>::apartment_variable_storage * __cdecl wil::details::apartment_variable_base<1, struct wil::apartment_variable_platform>::ensure_current_apartment_variables(void)'::`2'::ApartmentObserver, struct IApartmentShutdown>::query_interface_tearoff(struct winrt::guid const &, void * *) const
 /// Identity ambiguity: false; ABI-equivalent candidates: true.
 ///
@@ -11172,42 +11208,6 @@ pub unsafe fn winrt__impl__root_implements_struct__public__struct_wil__details__
     let target = unsafe { raw_object_slot(this.cast(), 6) }.expect("null object or vftable slot");
     let function: unsafe extern "C" fn(*const c_void, *mut ::core::ffi::c_void) -> *mut ::core::ffi::c_void = unsafe { core::mem::transmute(target) };
     unsafe { function(this, p0) }
-}
-
-/// Slot 0: public: virtual long __cdecl winrt::implements<struct `public: struct wil::details::apartment_variable_base<1, struct wil::apartment_variable_platform>::apartment_variable_storage * __cdecl wil::details::apartment_variable_base<1, struct wil::apartment_variable_platform>::ensure_current_apartment_variables(void)'::`2'::ApartmentObserver, struct IApartmentShutdown>::QueryInterface(struct _GUID const &, void * *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn winrt__impl__producers_base_struct__public__struct_wil__details__apartment_variable_base_1__struct_wil__apartment_variable_platform___apartment_variable_storage_____cdecl_wil__details__apartment_variable_base_1__struct_wil__apartment_variable_platform___ensure_current_apartment_variables_void_____2___ApartmentObserver__class_std__tuple_struct_IApartmentShutdown_vslot_0_QueryInterface(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 0) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0, p1) }
-}
-
-/// Slot 1: public: virtual unsigned long __cdecl winrt::implements<struct `public: struct wil::details::apartment_variable_base<1, struct wil::apartment_variable_platform>::apartment_variable_storage * __cdecl wil::details::apartment_variable_base<1, struct wil::apartment_variable_platform>::ensure_current_apartment_variables(void)'::`2'::ApartmentObserver, struct IApartmentShutdown>::AddRef(void)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn winrt__impl__producers_base_struct__public__struct_wil__details__apartment_variable_base_1__struct_wil__apartment_variable_platform___apartment_variable_storage_____cdecl_wil__details__apartment_variable_base_1__struct_wil__apartment_variable_platform___ensure_current_apartment_variables_void_____2___ApartmentObserver__class_std__tuple_struct_IApartmentShutdown_vslot_1_AddRef(this: *mut c_void) -> u32 {
-    let target = unsafe { raw_object_slot(this.cast(), 1) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void) -> u32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this) }
-}
-
-/// Slot 2: public: virtual unsigned long __cdecl winrt::implements<struct `public: struct wil::details::apartment_variable_base<1, struct wil::apartment_variable_platform>::apartment_variable_storage * __cdecl wil::details::apartment_variable_base<1, struct wil::apartment_variable_platform>::ensure_current_apartment_variables(void)'::`2'::ApartmentObserver, struct IApartmentShutdown>::Release(void)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn winrt__impl__producers_base_struct__public__struct_wil__details__apartment_variable_base_1__struct_wil__apartment_variable_platform___apartment_variable_storage_____cdecl_wil__details__apartment_variable_base_1__struct_wil__apartment_variable_platform___ensure_current_apartment_variables_void_____2___ApartmentObserver__class_std__tuple_struct_IApartmentShutdown_vslot_2_Release(this: *mut c_void) -> u32 {
-    let target = unsafe { raw_object_slot(this.cast(), 2) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void) -> u32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this) }
 }
 
 /// Slot 0: multiple names share this proven ABI signature
@@ -11342,6 +11342,30 @@ pub unsafe fn tip2__details__merged_data_struct_DxgiTipTests___tip_DxgiEffectsTi
     unsafe { function(this, p0) }
 }
 
+/// Slot 3: public: virtual long __cdecl CDestructionNotifier::RegisterDestructionCallback(void (__cdecl *)(void *), void *, unsigned int *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn CDestructionNotifier_vslot_3_RegisterDestructionCallback_10(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 3) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0, p1, p2) }
+}
+
+/// Slot 4: public: virtual long __cdecl CDestructionNotifier::UnregisterDestructionCallback(unsigned int)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn CDestructionNotifier_vslot_4_UnregisterDestructionCallback_10(this: *mut c_void, p0: u32) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 4) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, u32) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0) }
+}
+
 /// Slot 0: public: virtual long __cdecl ATL::CComObject<class CDXGILightweightDevice>::QueryInterface(struct _GUID const &, void * *)
 /// Identity ambiguity: false; ABI-equivalent candidates: true.
 ///
@@ -11423,30 +11447,6 @@ pub unsafe fn IDXGILightweightDevice_vslot_9_ReleaseFromSwapChain(this: *mut c_v
 pub unsafe fn IDXGILightweightDevice_vslot_10_abi_equivalent(this: *mut c_void, p0: u32) -> *mut ::core::ffi::c_void {
     let target = unsafe { raw_object_slot(this.cast(), 10) }.expect("null object or vftable slot");
     let function: unsafe extern "C" fn(*mut c_void, u32) -> *mut ::core::ffi::c_void = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0) }
-}
-
-/// Slot 3: public: virtual long __cdecl CDestructionNotifier::RegisterDestructionCallback(void (__cdecl *)(void *), void *, unsigned int *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn CDestructionNotifier_vslot_3_RegisterDestructionCallback_10(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 3) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0, p1, p2) }
-}
-
-/// Slot 4: public: virtual long __cdecl CDestructionNotifier::UnregisterDestructionCallback(unsigned int)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn CDestructionNotifier_vslot_4_UnregisterDestructionCallback_10(this: *mut c_void, p0: u32) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 4) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, u32) -> i32 = unsafe { core::mem::transmute(target) };
     unsafe { function(this, p0) }
 }
 
@@ -11774,42 +11774,6 @@ pub unsafe fn wil__details__wnf_subscription_state_base_vslot_0_abi_equivalent(t
     unsafe { function(this, p0) }
 }
 
-/// Slot 0: private: virtual void __cdecl std::_Ref_count_obj2<class RenderPassDx12::CGrfxPipelineState>::_Destroy(void)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn std___Ref_count_obj2_class_RenderPassDx12__CGrfxPipelineState_vslot_0_Destroy(this: *mut c_void) -> () {
-    let target = unsafe { raw_object_slot(this.cast(), 0) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void) -> () = unsafe { core::mem::transmute(target) };
-    unsafe { function(this) }
-}
-
-/// Slot 1: multiple names share this proven ABI signature
-/// Identity ambiguity: true; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn std___Ref_count_obj2_class_RenderPassDx12__CGrfxPipelineState_vslot_1_abi_equivalent(this: *mut c_void) -> () {
-    let target = unsafe { raw_object_slot(this.cast(), 1) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void) -> () = unsafe { core::mem::transmute(target) };
-    unsafe { function(this) }
-}
-
-/// Slot 2: multiple names share this proven ABI signature
-/// Identity ambiguity: true; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn std___Ref_count_obj2_class_RenderPassDx12__CGrfxPipelineState_vslot_2_abi_equivalent(this: *mut c_void, p0: u32) -> *mut ::core::ffi::c_void {
-    let target = unsafe { raw_object_slot(this.cast(), 2) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, u32) -> *mut ::core::ffi::c_void = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0) }
-}
-
 /// Slot 0: private: virtual void __cdecl std::_Ref_count_obj2<class RenderPassDx12::CShaderResourceBuilderDx12>::_Destroy(void)
 /// Identity ambiguity: false; ABI-equivalent candidates: true.
 ///
@@ -11841,6 +11805,42 @@ pub unsafe fn std___Ref_count_obj2_class_RenderPassDx12__CShaderResourceBuilderD
 /// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
 #[inline]
 pub unsafe fn std___Ref_count_obj2_class_RenderPassDx12__CShaderResourceBuilderDx12_vslot_2_abi_equivalent(this: *mut c_void, p0: u32) -> *mut ::core::ffi::c_void {
+    let target = unsafe { raw_object_slot(this.cast(), 2) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, u32) -> *mut ::core::ffi::c_void = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0) }
+}
+
+/// Slot 0: private: virtual void __cdecl std::_Ref_count_obj2<class RenderPassDx12::CGrfxPipelineState>::_Destroy(void)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn std___Ref_count_obj2_class_RenderPassDx12__CGrfxPipelineState_vslot_0_Destroy(this: *mut c_void) -> () {
+    let target = unsafe { raw_object_slot(this.cast(), 0) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void) -> () = unsafe { core::mem::transmute(target) };
+    unsafe { function(this) }
+}
+
+/// Slot 1: multiple names share this proven ABI signature
+/// Identity ambiguity: true; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn std___Ref_count_obj2_class_RenderPassDx12__CGrfxPipelineState_vslot_1_abi_equivalent(this: *mut c_void) -> () {
+    let target = unsafe { raw_object_slot(this.cast(), 1) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void) -> () = unsafe { core::mem::transmute(target) };
+    unsafe { function(this) }
+}
+
+/// Slot 2: multiple names share this proven ABI signature
+/// Identity ambiguity: true; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn std___Ref_count_obj2_class_RenderPassDx12__CGrfxPipelineState_vslot_2_abi_equivalent(this: *mut c_void, p0: u32) -> *mut ::core::ffi::c_void {
     let target = unsafe { raw_object_slot(this.cast(), 2) }.expect("null object or vftable slot");
     let function: unsafe extern "C" fn(*mut c_void, u32) -> *mut ::core::ffi::c_void = unsafe { core::mem::transmute(target) };
     unsafe { function(this, p0) }

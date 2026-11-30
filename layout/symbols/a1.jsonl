@@ -9,8 +9,8 @@
 {"/rva":37900,"/size":0,"/vaddr":6442488844,"@id":"??1?$CComPtrBase@UID3D12DSRDeviceFactory@@@ATL@@QEAA@XZ"}
 {"/rva":37900,"/size":0,"/vaddr":6442488844,"@id":"??1?$CComPtrBase@UID3D12PipelineState@@@ATL@@QEAA@XZ"}
 {"/rva":213680,"/size":684,"/vaddr":6442664624,"@id":"??1CDXGISwapChain@@QEAA@XZ"}
-{"/rva":936856,"/size":0,"/vaddr":6443387800,"@id":"??_C@_0BK@MOBDPHHJ@Invalid?5match?5file?5length@"}
-{"/rva":939232,"/size":0,"/vaddr":6443390176,"@id":"??_C@_0CA@GEALLKGN@Failed?5to?5resolve?5matching?5file@"}
+{"/rva":936840,"/size":0,"/vaddr":6443387784,"@id":"??_C@_0BK@MOBDPHHJ@Invalid?5match?5file?5length@"}
+{"/rva":939216,"/size":0,"/vaddr":6443390160,"@id":"??_C@_0CA@GEALLKGN@Failed?5to?5resolve?5matching?5file@"}
 {"/rva":901360,"/size":0,"/vaddr":6443352304,"@id":"??_C@_0O@GMGODMIH@D3DKMTUnlock2@"}
 {"/rva":721120,"/size":0,"/vaddr":6443172064,"@id":"??_ECHDRConverterDx11@@UEAAPEAXI@Z"}
 {"/rva":453936,"/size":176,"/vaddr":6442904880,"@id":"?CopyFF@CDetourDis@@IEAAPEAEPEBUCOPYENTRY@1@PEAE1@Z"}
@@ -30,7 +30,7 @@
 {"/rva":1072768,"/size":0,"/vaddr":6443523712,"@id":"_TI2?AUhresult_class_not_available@winrt@@"}
 {"/rva":444128,"/size":12,"/vaddr":6442895072,"@id":"__current_exception"}
 {"/rva":883744,"/size":0,"/vaddr":6443334688,"@id":"__imp_RtlDosPathNameToNtPathName_U_WithStatus"}
-{"/rva":1000996,"/size":0,"/vaddr":6443451940,"@id":"__real@414eb852"}
+{"/rva":1000964,"/size":0,"/vaddr":6443451908,"@id":"__real@414eb852"}
 {"/rva":913584,"/size":0,"/vaddr":6443364528,"@id":"__sz_ext_ms_win_dx_dxdbhelper_l1_1_0_dll"}
 {"/procedure_size":30,"/rva":833301,"/size":30,"/vaddr":6443284245,"@id":"`CDXGIAdapter::RegisterHardwareContentProtectionTeardownStatusEvent'::`1'::catch$7"}
 {"/procedure_size":12,"/rva":827056,"/size":12,"/vaddr":6443278000,"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$0"}

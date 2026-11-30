@@ -3,11 +3,11 @@
 {"/rva":656996,"/size":0,"/vaddr":6443107940,"@id":"??1_Reallocation_guard@?$vector@IV?$allocator@I@std@@@std@@QEAA@XZ"}
 {"/rva":902816,"/size":0,"/vaddr":6443353760,"@id":"??_C@_0BF@PGPKKCMN@D3DKMTDestroyContext@"}
 {"/rva":902840,"/size":0,"/vaddr":6443353784,"@id":"??_C@_0BI@PHINGOJ@D3DKMTDestroyKeyedMutex@"}
-{"/rva":970888,"/size":0,"/vaddr":6443421832,"@id":"??_C@_0BL@BGKPALHK@?5?5CopyToInput?50x?$CFp?5?9?$DO?50x?$CFp@"}
+{"/rva":970720,"/size":0,"/vaddr":6443421664,"@id":"??_C@_0BL@BGKPALHK@?5?5CopyToInput?50x?$CFp?5?9?$DO?50x?$CFp@"}
 {"/rva":920176,"/size":0,"/vaddr":6443371120,"@id":"??_C@_0CE@DBAAKCLM@AutoSR?5disallowed?5by?5device?5con@"}
-{"/rva":933824,"/size":0,"/vaddr":6443384768,"@id":"??_C@_0CM@EIEFNHPP@Invalid?5state?5data?5for?5stereo?5c@"}
-{"/rva":990168,"/size":0,"/vaddr":6443441112,"@id":"??_C@_0DL@ECPNLKFD@AslpEnvResolveVars?5failed?5to?5fa@"}
-{"/rva":991040,"/size":0,"/vaddr":6443441984,"@id":"??_C@_1BE@JPDJANBF@?$AA?2?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AA3?$AA2@"}
+{"/rva":933808,"/size":0,"/vaddr":6443384752,"@id":"??_C@_0CM@EIEFNHPP@Invalid?5state?5data?5for?5stereo?5c@"}
+{"/rva":990136,"/size":0,"/vaddr":6443441080,"@id":"??_C@_0DL@ECPNLKFD@AslpEnvResolveVars?5failed?5to?5fa@"}
+{"/rva":991008,"/size":0,"/vaddr":6443441952,"@id":"??_C@_1BE@JPDJANBF@?$AA?2?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AA3?$AA2@"}
 {"/rva":1001808,"/size":0,"/vaddr":6443452752,"@id":"??_R4bad_alloc@std@@6B@"}
 {"/rva":721940,"/size":220,"/vaddr":6443172884,"@id":"?Cleanup@CHDRConverter@@AEAAX_N@Z"}
 {"/rva":224000,"/size":240,"/vaddr":6442674944,"@id":"?ConvertToKMT@CDXGISwapChain@@SAXPEBUDXGI_MULTIPLANE_OVERLAY_ATTRIBUTES@@PEAU_D3DKMT_MULTIPLANE_OVERLAY_ATTRIBUTES3@@@Z"}
@@ -19,7 +19,7 @@
 {"/rva":309008,"/size":36,"/vaddr":6442759952,"@id":"?UCReleaseUse@CPublicUseCountWatcher@@UEAAKXZ"}
 {"/rva":790028,"/size":456,"/vaddr":6443240972,"@id":"AslEnvExpandStrings"}
 {"/rva":690492,"/size":20,"/vaddr":6443141436,"@id":"Feature_CompatPreallocatedVelocity55922062__private_IsEnabledFallback"}
-{"/rva":940432,"/size":0,"/vaddr":6443391376,"@id":"Feature_CompatPreallocatedVelocity55922062_logged_traits"}
+{"/rva":940416,"/size":0,"/vaddr":6443391360,"@id":"Feature_CompatPreallocatedVelocity55922062_logged_traits"}
 {"/rva":1074024,"/size":0,"/vaddr":6443524968,"@id":"Feature_IddCx_1_11_D3d12__descriptor"}
 {"/rva":883456,"/size":0,"/vaddr":6443334400,"@id":"__imp_?__ExceptionPtrCreate@@YAXPEAX@Z"}
 {"/rva":882584,"/size":0,"/vaddr":6443333528,"@id":"__imp_CloseThreadpoolWait"}

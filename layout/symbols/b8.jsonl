@@ -11,7 +11,7 @@
 {"/rva":526884,"/size":12,"/vaddr":6442977828,"@id":"??1?$vector@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V?$allocator@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@@std@@QEAA@XZ"}
 {"/rva":169172,"/size":140,"/vaddr":6442620116,"@id":"??1AdapterNotificationData@@QEAA@XZ"}
 {"/rva":918096,"/size":0,"/vaddr":6443369040,"@id":"??_C@_0BM@NMGMHFLK@MaximizedWindowedFullscreen@"}
-{"/rva":940920,"/size":0,"/vaddr":6443391864,"@id":"??_C@_0CB@BBOOADBN@Failed?5to?5read?5database?5id?50x?$CFl@"}
+{"/rva":940872,"/size":0,"/vaddr":6443391816,"@id":"??_C@_0CB@BBOOADBN@Failed?5to?5read?5database?5id?50x?$CFl@"}
 {"/rva":528208,"/size":0,"/vaddr":6442979152,"@id":"??_E?$implements@Upromise_type@?$coroutine_traits@UIAsyncAction@Foundation@Windows@winrt@@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@experimental@std@@UIAsyncAction@Foundation@Windows@winrt@@UIAsyncInfo@678@@winrt@@UEAAPEAXI@Z"}
 {"/rva":589536,"/size":32,"/vaddr":6443040480,"@id":"?AddRef@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WMA@EAAKXZ"}
 {"/rva":762596,"/size":304,"/vaddr":6443213540,"@id":"?CreateRenderTargetDescriptor@CShaderRenderPass@SREffectRenderPassDx12@@AEAAJXZ"}

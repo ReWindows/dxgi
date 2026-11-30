@@ -2,9 +2,9 @@
 {"/rva":213348,"/size":60,"/vaddr":6442664292,"@id":"??1CFinalReleaseSentinel@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@QEAA@XZ"}
 {"/rva":657036,"/size":0,"/vaddr":6443107980,"@id":"??1_Reallocation_guard@?$vector@V?$CComPtr@UID3D12Resource@@@ATL@@V?$allocator@V?$CComPtr@UID3D12Resource@@@ATL@@@std@@@std@@QEAA@XZ"}
 {"/rva":527416,"/size":0,"/vaddr":6442978360,"@id":"??1hresult_canceled@winrt@@QEAA@XZ"}
-{"/rva":938104,"/size":0,"/vaddr":6443389048,"@id":"??_C@_0BK@HKIGDGDG@SdbpCheckMatchingRegistry@"}
+{"/rva":938088,"/size":0,"/vaddr":6443389032,"@id":"??_C@_0BK@HKIGDGDG@SdbpCheckMatchingRegistry@"}
 {"/rva":901584,"/size":0,"/vaddr":6443352528,"@id":"??_C@_0BM@FDHGAEJK@D3DKMTQueryClockCalibration@"}
-{"/rva":938320,"/size":0,"/vaddr":6443389264,"@id":"??_C@_0CB@NCGBPGGF@Failed?5to?5get?5text?5to?5match?5blo@"}
+{"/rva":938304,"/size":0,"/vaddr":6443389248,"@id":"??_C@_0CB@NCGBPGGF@Failed?5to?5get?5text?5to?5match?5blo@"}
 {"/rva":121360,"/size":368,"/vaddr":6442572304,"@id":"?CreateSwapChainDDA@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC1@@PEAUIDXGIOutput@@PEAPEAUIDXGISwapChainDWM1@@@Z"}
 {"/rva":374304,"/size":60,"/vaddr":6442825248,"@id":"?GetAdapterRole@CDXGIAdapter@@UEAA?AW4DXGI_INTERNAL_ADAPTER_ROLES@@XZ"}
 {"/rva":775308,"/size":96,"/vaddr":6443226252,"@id":"?GetInputResNoRef@CShaderResourceBuilder@SREffectRenderPassDx12@@QEAAJIIPEAPEAUID3D12Resource@@@Z"}
@@ -14,7 +14,7 @@
 {"/rva":79712,"/size":300,"/vaddr":6442530656,"@id":"?UseProxyFlipCore@CDXGISwapChain@@AEBA_NPEBVCDDI_PRIMARY_DESC@@@Z"}
 {"/rva":573176,"/size":68,"/vaddr":6443024120,"@id":"?find@?$_Tree@V?$_Tmap_traits@PEAUHWND__@@_NU?$less@PEAUHWND__@@@std@@V?$allocator@U?$pair@QEAUHWND__@@_N@std@@@3@$0A@@std@@@std@@QEAA?AV?$_Tree_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAUHWND__@@_N@std@@@std@@@std@@@2@AEBQEAUHWND__@@@Z"}
 {"/rva":915544,"/size":0,"/vaddr":6443366488,"@id":"EventDXGIUnBindBackBuffersFromDwm"}
-{"/rva":940608,"/size":0,"/vaddr":6443391552,"@id":"Feature_TestConfVar_logged_traits"}
+{"/rva":940592,"/size":0,"/vaddr":6443391536,"@id":"Feature_TestConfVar_logged_traits"}
 {"/rva":1076152,"/size":0,"/vaddr":6443527096,"@id":"Feature_UxAccOptimization__private_descriptor"}
 {"/rva":895408,"/size":0,"/vaddr":6443346352,"@id":"_GUID_bbfeb1e3_6f00_4ad0_a003_dc3c98c415e8"}
 {"/rva":883376,"/size":0,"/vaddr":6443334320,"@id":"__imp_SetSecurityDescriptorDacl"}

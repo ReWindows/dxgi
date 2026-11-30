@@ -8,7 +8,7 @@
 {"/rva":877336,"/size":0,"/vaddr":6443328280,"@id":"??_7CSREffectDx12@@6B@"}
 {"/rva":903176,"/size":0,"/vaddr":6443354120,"@id":"??_C@_0BI@IHIPINJM@D3DKMTReleaseKeyedMutex@"}
 {"/rva":923000,"/size":0,"/vaddr":6443373944,"@id":"??_C@_0BI@MDPEMFCK@AllowModeChangeOnLaunch@"}
-{"/rva":970920,"/size":0,"/vaddr":6443421864,"@id":"??_C@_0BK@HOCMAJFA@?5?5SR?5Execute?50x?$CFp?5?9?$DO?50x?$CFp@"}
+{"/rva":970912,"/size":0,"/vaddr":6443421856,"@id":"??_C@_0BK@HOCMAJFA@?5?5SR?5Execute?50x?$CFp?5?9?$DO?50x?$CFp@"}
 {"/rva":469184,"/size":0,"/vaddr":6442920128,"@id":"??_Gbad_alloc@std@@UEAAPEAXI@Z"}
 {"/rva":588640,"/size":32,"/vaddr":6443039584,"@id":"?AddRef@?$CComObject@VCDXGIAdapter@@@ATL@@WFBA@EAAKXZ"}
 {"/rva":263164,"/size":52,"/vaddr":6442714108,"@id":"?FreeProcessHeap@details@wil@@YAXPEAX@Z"}

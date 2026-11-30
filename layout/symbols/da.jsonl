@@ -3,9 +3,9 @@
 {"/rva":525236,"/size":24,"/vaddr":6442976180,"@id":"??0atomic_ref_count@impl@winrt@@QEAA@I@Z"}
 {"/rva":317360,"/size":0,"/vaddr":6442768304,"@id":"??1?$CComPtr@VIWarpPrivateAPI@@@ATL@@QEAA@XZ"}
 {"/rva":865184,"/size":0,"/vaddr":6443316128,"@id":"??_7?$CComObject@VCDXGIAdapter@@@ATL@@6BIDXGIAdapterDWM@@@"}
-{"/rva":999688,"/size":0,"/vaddr":6443450632,"@id":"??_C@_0BE@CENIDAKN@AslpFileGetChecksum@"}
-{"/rva":971640,"/size":0,"/vaddr":6443422584,"@id":"??_C@_0BH@CFACNGCL@DSRExAllocateDeviceMem@"}
-{"/rva":940000,"/size":0,"/vaddr":6443390944,"@id":"??_C@_1CO@KPOKBNLL@?$AAC?$AAa?$AAp?$AAa?$AAb?$AAi?$AAl?$AAi?$AAt?$AAy?$AAA?$AAl?$AAw?$AAa?$AAy@"}
+{"/rva":999480,"/size":0,"/vaddr":6443450424,"@id":"??_C@_0BE@CENIDAKN@AslpFileGetChecksum@"}
+{"/rva":971504,"/size":0,"/vaddr":6443422448,"@id":"??_C@_0BH@CFACNGCL@DSRExAllocateDeviceMem@"}
+{"/rva":939984,"/size":0,"/vaddr":6443390928,"@id":"??_C@_1CO@KPOKBNLL@?$AAC?$AAa?$AAp?$AAa?$AAb?$AAi?$AAl?$AAi?$AAt?$AAy?$AAA?$AAl?$AAw?$AAa?$AAy@"}
 {"/rva":386400,"/size":68,"/vaddr":6442837344,"@id":"?CreateSharedHandle@CD3D12Fence@@UEAAJPEBU_SECURITY_ATTRIBUTES@@KPEBGPEAPEAX@Z"}
 {"/rva":504096,"/size":332,"/vaddr":6442955040,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_25_11_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
 {"/rva":416720,"/size":0,"/vaddr":6442867664,"@id":"?InternalRelease@?$ComPtr@UICompositionTargetHostPartner@Composition@UI@Windows@@@WRL@Microsoft@@IEAAKXZ"}

@@ -8,10 +8,10 @@
 {"/rva":895688,"/size":0,"/vaddr":6443346632,"@id":"??_C@_0BM@NCADCKIN@SetupDiEnumDeviceInterfaces@"}
 {"/rva":918160,"/size":0,"/vaddr":6443369104,"@id":"??_C@_0BP@JNOHIJEG@FullscreenProxyWindowPromotion@"}
 {"/rva":922176,"/size":0,"/vaddr":6443373120,"@id":"??_C@_0CG@JBHOOCIB@Failed?5to?5apply?5mode?5change?5on?5@"}
-{"/rva":995160,"/size":0,"/vaddr":6443446104,"@id":"??_C@_0CJ@PBGCEEG@AslFileMappingGetImageTypeEx?5fa@"}
+{"/rva":995072,"/size":0,"/vaddr":6443446016,"@id":"??_C@_0CJ@PBGCEEG@AslFileMappingGetImageTypeEx?5fa@"}
 {"/rva":901824,"/size":0,"/vaddr":6443352768,"@id":"??_C@_0CK@FIAHEAHF@D3DKMTSignalSynchronizationObje@"}
 {"/rva":900768,"/size":0,"/vaddr":6443351712,"@id":"??_C@_1BK@CGLLGGOK@?$AAd?$AAr?$AAv?$AAM?$AAe?$AAr?$AAg?$AAe?$AA?4?$AAs?$AAd?$AAb@"}
-{"/rva":934624,"/size":0,"/vaddr":6443385568,"@id":"??_C@_1DG@DGGODPIP@?$AAI?$AAn?$AAt?$AAe?$AAr?$AAn?$AAa?$AAl?$AA?5?$AAD?$AAX?$AAG?$AAI?$AA?5?$AAC@"}
+{"/rva":934608,"/size":0,"/vaddr":6443385552,"@id":"??_C@_1DG@DGGODPIP@?$AAI?$AAn?$AAt?$AAe?$AAr?$AAn?$AAa?$AAl?$AA?5?$AAD?$AAX?$AAG?$AAI?$AA?5?$AAC@"}
 {"/rva":757408,"/size":0,"/vaddr":6443208352,"@id":"??_E?$_Ref_count_obj2@VCShaderResourceBuilder@SREffectRenderPassDx12@@@std@@UEAAPEAXI@Z"}
 {"/rva":529648,"/size":20,"/vaddr":6442980592,"@id":"?AddRef@marshaler@?1??make_marshaler@impl@winrt@@YAHPEAUtype@?$abi@UIUnknown@Foundation@Windows@winrt@@X@34@PEAPEAX@Z@UEAAIXZ"}
 {"/rva":530864,"/size":112,"/vaddr":6442981808,"@id":"?CompatShimExists@CModule@@AEAA_NPEBD@Z"}
@@ -29,7 +29,7 @@
 {"/rva":199308,"/size":104,"/vaddr":6442650252,"@id":"?reset@?$unique_ptr@UIDXGIResource@@U?$unique_usecntptr_deleter@UIDXGIResource@@@@@std@@QEAAXPEAUIDXGIResource@@@Z"}
 {"/rva":823324,"/size":252,"/vaddr":6443274268,"@id":"AslpFileLargeGetChecksumAttributes"}
 {"/rva":1108456,"/size":0,"/vaddr":6443559400,"@id":"Feature_AutoSR_2604__private_cppFeatureState"}
-{"/rva":940416,"/size":0,"/vaddr":6443391360,"@id":"Feature_CompatPreallocatedVelocity55922064_logged_traits"}
+{"/rva":940400,"/size":0,"/vaddr":6443391344,"@id":"Feature_CompatPreallocatedVelocity55922064_logged_traits"}
 {"/rva":1121504,"/size":0,"/vaddr":6443572448,"@id":"Feature_UxLabTest__private_featureState"}
 {"/rva":898648,"/size":0,"/vaddr":6443349592,"@id":"IDXGISwapChain_GetFrameStatistics_Start"}
 {"/rva":712944,"/size":144,"/vaddr":6443163888,"@id":"SdbpGetCustomSdbFileName"}

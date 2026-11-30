@@ -4,7 +4,7 @@
 {"/rva":468636,"/size":64,"/vaddr":6442919580,"@id":"??1ResultException@wil@@UEAA@XZ"}
 {"/rva":316180,"/size":92,"/vaddr":6442767124,"@id":"??4?$CComPtr@UID3D12Fence@@@ATL@@QEAAPEAUID3D12Fence@@PEAU2@@Z"}
 {"/rva":900224,"/size":0,"/vaddr":6443351168,"@id":"??_C@_0BL@OFGAADAD@Flags?3?$CFd?$DL?5DatabasePath?3?$CFws@"}
-{"/rva":941008,"/size":0,"/vaddr":6443391952,"@id":"??_C@_0BP@JFGAILMH@SdbpGetDatabaseRuntimePlatform@"}
+{"/rva":940992,"/size":0,"/vaddr":6443391936,"@id":"??_C@_0BP@JFGAILMH@SdbpGetDatabaseRuntimePlatform@"}
 {"/rva":903496,"/size":0,"/vaddr":6443354440,"@id":"??_C@_0BP@MPEHDPCO@D3DKMTGetMultisampleMethodList@"}
 {"/rva":918568,"/size":0,"/vaddr":6443369512,"@id":"??_C@_0CG@PECJNIOE@Failed?5to?5query?5effects?5device?5@"}
 {"/rva":921088,"/size":0,"/vaddr":6443372032,"@id":"??_C@_0CH@MCDBOGHK@Failed?5to?5write?5notification?5ET@"}

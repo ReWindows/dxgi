@@ -7,13 +7,13 @@
 {"/rva":524216,"/size":148,"/vaddr":6442975160,"@id":"??0?$promise_base@Upromise_type@?$coroutine_traits@UIAsyncAction@Foundation@Windows@winrt@@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@experimental@std@@UIAsyncAction@Foundation@Windows@winrt@@X@impl@winrt@@QEAA@XZ"}
 {"/rva":525296,"/size":0,"/vaddr":6442976240,"@id":"??0hresult_canceled@winrt@@QEAA@AEBU01@@Z"}
 {"/rva":416572,"/size":0,"/vaddr":6442867516,"@id":"??1?$ComPtr@UICompositionSurface@Composition@UI@Windows@@@WRL@Microsoft@@QEAA@XZ"}
-{"/rva":931104,"/size":0,"/vaddr":6443382048,"@id":"??_C@_09EKICPNJI@BC6H_UF16@"}
+{"/rva":931056,"/size":0,"/vaddr":6443382000,"@id":"??_C@_09EKICPNJI@BC6H_UF16@"}
 {"/rva":895584,"/size":0,"/vaddr":6443346528,"@id":"??_C@_0BN@PLKAPGAL@SetupDiDestroyDeviceInfoList@"}
 {"/rva":904352,"/size":0,"/vaddr":6443355296,"@id":"??_C@_0BP@IFGNNDCL@GetRealPtrPtrCreateDXGIFactory@"}
 {"/rva":908232,"/size":0,"/vaddr":6443359176,"@id":"??_C@_0CI@LIDONEJP@DXGIDisableVBlankVirtualization@"}
 {"/rva":892864,"/size":0,"/vaddr":6443343808,"@id":"??_C@_0CJ@MDAFCIPD@QueryAdapterInfo?5for?5segment?5si@"}
-{"/rva":995664,"/size":0,"/vaddr":6443446608,"@id":"??_C@_0CN@FLLFNPAO@AslpFileGetPeExportNameAttribut@"}
-{"/rva":942496,"/size":0,"/vaddr":6443393440,"@id":"??_C@_0FA@ICPFAKIO@Merge?5target?5is?5too?5high?5of?5a?5v@"}
+{"/rva":995456,"/size":0,"/vaddr":6443446400,"@id":"??_C@_0CN@FLLFNPAO@AslpFileGetPeExportNameAttribut@"}
+{"/rva":942544,"/size":0,"/vaddr":6443393488,"@id":"??_C@_0FA@ICPFAKIO@Merge?5target?5is?5too?5high?5of?5a?5v@"}
 {"/rva":248800,"/size":80,"/vaddr":6442699744,"@id":"?AddRef@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@UEAAKXZ"}
 {"/rva":239464,"/size":52,"/vaddr":6442690408,"@id":"?QueryPerformanceCounter@?$CTelemetryThrottler@$01@@QEAA_JXZ"}
 {"/rva":248592,"/size":128,"/vaddr":6442699536,"@id":"?Release@?$CComObject@VCDXGIAdapter@@@ATL@@UEAAKXZ"}
@@ -28,7 +28,7 @@
 {"/rva":1074440,"/size":0,"/vaddr":6443525384,"@id":"Feature_DXGI_CompatShimLogging__descriptor"}
 {"/rva":310716,"/size":200,"/vaddr":6442761660,"@id":"McTemplateU0ppqz_EtwEventWriteTransfer"}
 {"/procedure_size":65,"/rva":373368,"/size":65,"/vaddr":6442824312,"@id":"RtlStringLengthWorkerW#1"}
-{"/rva":929328,"/size":0,"/vaddr":6443380272,"@id":"_GUID_51ca4f56_3388_47ef_81ac_1678752187e1"}
+{"/rva":929312,"/size":0,"/vaddr":6443380256,"@id":"_GUID_51ca4f56_3388_47ef_81ac_1678752187e1"}
 {"/rva":1086724,"/size":0,"/vaddr":6443537668,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-debug-l1-1-0"}
 {"/rva":883552,"/size":0,"/vaddr":6443334496,"@id":"__imp_NtQueryInformationFile"}
 {"/rva":1164376,"/size":0,"/vaddr":6443615320,"@id":"__imp_SetClipboardData"}

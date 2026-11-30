@@ -5,7 +5,7 @@
 {"/rva":336896,"/size":64,"/vaddr":6442787840,"@id":"??0LockOwnerLock@@QEAA@PEAUILockOwner@@@Z"}
 {"/rva":719696,"/size":36,"/vaddr":6443170640,"@id":"??1?$unique_storage@U?$resource_policy@PEAU_WNF_USER_SUBSCRIPTION@@P6AJPEAU1@@Z$1?RtlUnsubscribeWnfStateChangeNotification@@YAJ0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAA@XZ"}
 {"/rva":216512,"/size":36,"/vaddr":6442667456,"@id":"??1AutoHRGN@@QEAA@XZ"}
-{"/rva":939488,"/size":0,"/vaddr":6443390432,"@id":"??_C@_0CC@OFOIMCFC@The?5entry?50x?$CFx?5contains?5NULL?5na@"}
+{"/rva":939472,"/size":0,"/vaddr":6443390416,"@id":"??_C@_0CC@OFOIMCFC@The?5entry?50x?$CFx?5contains?5NULL?5na@"}
 {"/rva":924416,"/size":0,"/vaddr":6443375360,"@id":"??_C@_0P@BNDAFDPD@?4?4?4_CoreWindow@"}
 {"/rva":923024,"/size":0,"/vaddr":6443373968,"@id":"??_C@_1IG@FGFNFAKK@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs@"}
 {"/rva":677408,"/size":32,"/vaddr":6443128352,"@id":"?CheckPresentDurationSupport@CD3D12Device@@UEAAJIIPEAI0@Z"}

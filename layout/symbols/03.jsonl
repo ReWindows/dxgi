@@ -8,12 +8,12 @@
 {"/rva":304832,"/size":84,"/vaddr":6442755776,"@id":"??1StereoFactoryData@@QEAA@XZ"}
 {"/rva":327576,"/size":0,"/vaddr":6442778520,"@id":"??1_List_node_remove_op@?$list@PEAVCDXGIFactory@@V?$allocator@PEAVCDXGIFactory@@@std@@@std@@QEAA@XZ"}
 {"/rva":650864,"/size":64,"/vaddr":6443101808,"@id":"??1_Reallocation_guard@?$vector@UPlaneFlipAwaySignal@CDXGISwapChain@@V?$allocator@UPlaneFlipAwaySignal@CDXGISwapChain@@@std@@@std@@QEAA@XZ"}
-{"/rva":929448,"/size":0,"/vaddr":6443380392,"@id":"??_C@_0BA@KPOMBOOH@R32G32B32_FLOAT@"}
-{"/rva":931376,"/size":0,"/vaddr":6443382320,"@id":"??_C@_0BF@HAPHBHDE@X16_TYPELESS_G8_UINT@"}
+{"/rva":929472,"/size":0,"/vaddr":6443380416,"@id":"??_C@_0BA@KPOMBOOH@R32G32B32_FLOAT@"}
+{"/rva":931400,"/size":0,"/vaddr":6443382344,"@id":"??_C@_0BF@HAPHBHDE@X16_TYPELESS_G8_UINT@"}
 {"/rva":918512,"/size":0,"/vaddr":6443369456,"@id":"??_C@_0BF@MMGBGMDE@GameMetadataOverride@"}
 {"/rva":903984,"/size":0,"/vaddr":6443354928,"@id":"??_C@_0BI@JGOLBODG@D3DKMTOutputDuplPresent@"}
-{"/rva":932864,"/size":0,"/vaddr":6443383808,"@id":"??_C@_0P@GHGFMBCP@A4B4G4R4_UNORM@"}
-{"/rva":990608,"/size":0,"/vaddr":6443441552,"@id":"??_C@_1DI@GAAGMOFG@?$AA?$CF?$AAs?$AAy?$AAs?$AAt?$AAe?$AAm?$AAd?$AAr?$AAi?$AAv?$AAe?$AA?$CF?$AA?2?$AAP@"}
+{"/rva":932808,"/size":0,"/vaddr":6443383752,"@id":"??_C@_0P@GHGFMBCP@A4B4G4R4_UNORM@"}
+{"/rva":990688,"/size":0,"/vaddr":6443441632,"@id":"??_C@_1DI@GAAGMOFG@?$AA?$CF?$AAs?$AAy?$AAs?$AAt?$AAe?$AAm?$AAd?$AAr?$AAi?$AAv?$AAe?$AA?$CF?$AA?2?$AAP@"}
 {"/rva":591940,"/size":216,"/vaddr":6443042884,"@id":"?CreateInstance2@?$consume_Windows_Devices_Display_Internal_IDisplayMuxAppPreferenceFactory2@UIDisplayMuxAppPreferenceFactory2@Internal@Display@Devices@Windows@winrt@@@impl@winrt@@QEBA@AEBUguid@3@AEBUhstring@param@3@AEBW4DisplayMuxAppPreferenceKind@Internal@Display@Devices@Windows@3@AEBW4DisplayMuxAppPreferenceOptions@89Devices@Windows@3@AEBUProcessHandle@8Handles@Foundation@Windows@3@AEBW4DisplayMuxAppPreferenceClientType@89Devices@Windows@3@AEBV?$duration@_JU?$ratio@$00$0JIJGIA@@std@@@chrono@std@@@Z"}
 {"/rva":379424,"/size":24,"/vaddr":6442830368,"@id":"?GetContainingOutput@CDXGISwapChainDWMLegacy@@UEAAJPEAPEAUIDXGIOutput@@@Z"}
 {"/rva":18732,"/size":452,"/vaddr":6442469676,"@id":"?GetDescImplFromGDI@CDXGIOutput@@AEAAXAEAY0CA@$$CBGPEAUDXGI_OUTPUT_DESC1@@@Z"}

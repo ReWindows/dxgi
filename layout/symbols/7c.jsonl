@@ -3,11 +3,11 @@
 {"/rva":527416,"/size":0,"/vaddr":6442978360,"@id":"??1hresult_not_implemented@winrt@@QEAA@XZ"}
 {"/rva":915904,"/size":0,"/vaddr":6443366848,"@id":"??_C@_09FBNMMHMJ@Exception@"}
 {"/rva":926928,"/size":0,"/vaddr":6443377872,"@id":"??_C@_0BC@OOAMCEEI@D3D12CreateDevice@"}
-{"/rva":944688,"/size":0,"/vaddr":6443395632,"@id":"??_C@_0BH@LKDDBBBN@SdbpGetPathMergeSource@"}
-{"/rva":938856,"/size":0,"/vaddr":6443389800,"@id":"??_C@_0CD@LALAIDGB@No?5device?5query?5callback?5specif@"}
+{"/rva":944680,"/size":0,"/vaddr":6443395624,"@id":"??_C@_0BH@LKDDBBBN@SdbpGetPathMergeSource@"}
+{"/rva":938840,"/size":0,"/vaddr":6443389784,"@id":"??_C@_0CD@LALAIDGB@No?5device?5query?5callback?5specif@"}
 {"/rva":902952,"/size":0,"/vaddr":6443353896,"@id":"??_C@_0N@KAHODLNE@D3DKMTUnlock@"}
-{"/rva":990296,"/size":0,"/vaddr":6443441240,"@id":"??_C@_1BG@IBFJLDBC@?$AA?$CF?$AAs?$AAy?$AAs?$AAt?$AAe?$AAm?$AA3?$AA2?$AA?$CF@"}
-{"/rva":934520,"/size":0,"/vaddr":6443385464,"@id":"??_C@_1DO@FGKBOGGE@?$AAI?$AAn?$AAt?$AAe?$AAr?$AAn?$AAa?$AAl?$AA?5?$AAD?$AAX?$AAG?$AAI?$AA?5?$AAC@"}
+{"/rva":990280,"/size":0,"/vaddr":6443441224,"@id":"??_C@_1BG@IBFJLDBC@?$AA?$CF?$AAs?$AAy?$AAs?$AAt?$AAe?$AAm?$AA3?$AA2?$AA?$CF@"}
+{"/rva":934504,"/size":0,"/vaddr":6443385448,"@id":"??_C@_1DO@FGKBOGGE@?$AAI?$AAn?$AAt?$AAe?$AAr?$AAn?$AAa?$AAl?$AA?5?$AAD?$AAX?$AAG?$AAI?$AA?5?$AAC@"}
 {"/rva":268584,"/size":140,"/vaddr":6442719528,"@id":"?EnsureSubscribedToUsageFlush@EnabledStateManager@details@wil@@QEAAXP6AXPEAX@Z@Z"}
 {"/rva":601764,"/size":180,"/vaddr":6443052708,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_1_7_API@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
 {"/rva":137648,"/size":304,"/vaddr":6442588592,"@id":"?GetDestSize@CDXGISwapChain@@UEAAJPEAI0@Z"}
@@ -30,7 +30,7 @@
 {"/rva":464822,"/size":18,"/vaddr":6442915766,"@id":"__imp_load_LoadCursorW"}
 {"/rva":457476,"/size":18,"/vaddr":6442908420,"@id":"__imp_load_PeekMessageA"}
 {"/rva":463573,"/size":18,"/vaddr":6442914517,"@id":"__imp_load_QueryUserSettings"}
-{"/rva":990112,"/size":0,"/vaddr":6443441056,"@id":"__pfnDefaultDliFailureHook2"}
+{"/rva":990104,"/size":0,"/vaddr":6443441048,"@id":"__pfnDefaultDliFailureHook2"}
 {"/rva":439280,"/size":36,"/vaddr":6442890224,"@id":"__security_check_cookie"}
 {"/procedure_size":47,"/rva":842034,"/size":47,"/vaddr":6443292978,"@id":"`winrt::to_hresult'::`1'::catch$13"}
 {"/rva":263828,"/size":300,"/vaddr":6442714772,"@id":"wil_RtlStagingConfig_QueryFeatureState"}

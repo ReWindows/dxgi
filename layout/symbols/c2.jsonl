@@ -8,8 +8,8 @@
 {"/rva":527848,"/size":68,"/vaddr":6442978792,"@id":"??4IUnknown@Foundation@Windows@winrt@@QEAAAEAU0123@$$QEAU0123@@Z"}
 {"/rva":902584,"/size":0,"/vaddr":6443353528,"@id":"??_C@_09HDGMBNAP@gdi32?4dll@"}
 {"/rva":895720,"/size":0,"/vaddr":6443346664,"@id":"??_C@_0BF@GADNDGCJ@SetupDiGetClassDevsW@"}
-{"/rva":942208,"/size":0,"/vaddr":6443393152,"@id":"??_C@_0CB@KIOCNNM@SdbpGetMergeRedirectPathInterna@"}
-{"/rva":971688,"/size":0,"/vaddr":6443422632,"@id":"??_C@_0CJ@CILPBMH@Input?5res?5?$CFdx?$CFd?5exceeds?5target?5@"}
+{"/rva":942272,"/size":0,"/vaddr":6443393216,"@id":"??_C@_0CB@KIOCNNM@SdbpGetMergeRedirectPathInterna@"}
+{"/rva":971888,"/size":0,"/vaddr":6443422832,"@id":"??_C@_0CJ@CILPBMH@Input?5res?5?$CFdx?$CFd?5exceeds?5target?5@"}
 {"/rva":902104,"/size":0,"/vaddr":6443353048,"@id":"??_C@_0CK@MOBMJIOF@D3DKMTWaitForSynchronizationObj@"}
 {"/rva":926688,"/size":0,"/vaddr":6443377632,"@id":"??_C@_0ED@FBLLLKCG@FillModeDescFromDesktopWithKern@"}
 {"/rva":165936,"/size":0,"/vaddr":6442616880,"@id":"??_E?$CComObject@VCDXGIOutput@@@ATL@@UEAAPEAXI@Z"}

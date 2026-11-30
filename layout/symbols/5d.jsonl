@@ -9,13 +9,13 @@
 {"/rva":344204,"/size":36,"/vaddr":6442795148,"@id":"??1AutoHSDB@@QEAA@XZ"}
 {"/rva":866432,"/size":0,"/vaddr":6443317376,"@id":"??_7?$CComObject@VCDXGIFactory@@@ATL@@6BCLockedObject@@@"}
 {"/rva":866736,"/size":0,"/vaddr":6443317680,"@id":"??_7CDXGIMutexInSeparateThread@@6B@"}
-{"/rva":932464,"/size":0,"/vaddr":6443383408,"@id":"??_C@_0BA@JPGLGOPN@ASTC_10X8_FLOAT@"}
-{"/rva":931840,"/size":0,"/vaddr":6443382784,"@id":"??_C@_0BE@NLBAIBDK@ASTC_5X5_UNORM_SRGB@"}
-{"/rva":945280,"/size":0,"/vaddr":6443396224,"@id":"??_C@_0BF@OLFGCMLN@SdbResolveDatabaseEx@"}
+{"/rva":932496,"/size":0,"/vaddr":6443383440,"@id":"??_C@_0BA@JPGLGOPN@ASTC_10X8_FLOAT@"}
+{"/rva":931792,"/size":0,"/vaddr":6443382736,"@id":"??_C@_0BE@NLBAIBDK@ASTC_5X5_UNORM_SRGB@"}
+{"/rva":945272,"/size":0,"/vaddr":6443396216,"@id":"??_C@_0BF@OLFGCMLN@SdbResolveDatabaseEx@"}
 {"/rva":917008,"/size":0,"/vaddr":6443367952,"@id":"??_C@_0BK@OGNNAFAB@invalid?5hash?5bucket?5count@"}
-{"/rva":992552,"/size":0,"/vaddr":6443443496,"@id":"??_C@_0CB@ICACCOAC@RtlUnicodeStringCopy?5failed?5?$FL?$CFx@"}
+{"/rva":992360,"/size":0,"/vaddr":6443443304,"@id":"??_C@_0CB@ICACCOAC@RtlUnicodeStringCopy?5failed?5?$FL?$CFx@"}
 {"/rva":892944,"/size":0,"/vaddr":6443343888,"@id":"??_C@_0CM@NLIPPFAD@Hybrid?5present?3?5iGPU?5removed?0?5r@"}
-{"/rva":993024,"/size":0,"/vaddr":6443443968,"@id":"??_C@_0CO@GEKPADOP@AslRegistryBuildMachinePath?5fai@"}
+{"/rva":993000,"/size":0,"/vaddr":6443443944,"@id":"??_C@_0CO@GEKPADOP@AslRegistryBuildMachinePath?5fai@"}
 {"/rva":530216,"/size":0,"/vaddr":6442981160,"@id":"?Attach@?$CComPtrBase@UIDXGIResource@@@ATL@@QEAAXPEAUIDXGIResource@@@Z"}
 {"/rva":595500,"/size":276,"/vaddr":6443046444,"@id":"?CreateSwapChainForCompositionSurfaceHandleImpl@CDXGIFactory@@IEAAJPEAUIUnknown@@PEAXPEAUDXGI_SWAP_CHAIN_DESC_INTERNAL@@PEAUIDXGIOutput@@PEAPEAUIDXGISwapChain1@@@Z"}
 {"/rva":58988,"/size":84,"/vaddr":6442509932,"@id":"?DXGI_SDK_MSG@@YAXPEAVCDXGIFactory@@W4DXGI_Message_Id@@ZZ"}
@@ -37,7 +37,7 @@
 {"/rva":700480,"/size":108,"/vaddr":6443151424,"@id":"SdbpCheckRuntimePlatform"}
 {"/rva":1108448,"/size":0,"/vaddr":6443559392,"@id":"_Avx2WmemEnabled"}
 {"/rva":908408,"/size":0,"/vaddr":6443359352,"@id":"_GUID_3fd03d36_4eb1_424a_a582_494ecb8ba813"}
-{"/rva":1000984,"/size":0,"/vaddr":6443451928,"@id":"__real@4059000000000000"}
+{"/rva":1000952,"/size":0,"/vaddr":6443451896,"@id":"__real@4059000000000000"}
 {"/rva":847888,"/size":4080,"/vaddr":6443298832,"@id":"_guard_dispatch_icall$thunk$10345483385596137414"}
 {"/procedure_size":19,"/rva":835465,"/size":19,"/vaddr":6443286409,"@id":"`CModule::CModule'::`1'::dtor$3"}
 {"/procedure_size":12,"/rva":834090,"/size":12,"/vaddr":6443285034,"@id":"`CUseCountedObject<CD3D12Resource>::CUseCountedObject<CD3D12Resource>'::`1'::dtor$0"}

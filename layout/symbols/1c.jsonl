@@ -3,12 +3,12 @@
 {"/rva":921736,"/size":0,"/vaddr":6443372680,"@id":"??$guid_v@UAsyncActionCompletedHandler@Foundation@Windows@winrt@@@impl@winrt@@3Uguid@2@B"}
 {"/rva":162464,"/size":92,"/vaddr":6442613408,"@id":"??1?$_Hash@V?$_Umap_traits@USGuid@@VCPrivateData@@V?$_Uhash_compare@USGuid@@V?$hash@USGuid@@@std@@U?$equal_to@USGuid@@@3@@std@@V?$allocator@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@4@$0A@@std@@@std@@QEAA@XZ"}
 {"/rva":248720,"/size":80,"/vaddr":6442699664,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAB@@@V?$Valid@$0IIHKAAAF@@@V?$Valid@$0IIHKAAAL@@@V?$Valid@$0IIHKAAAE@@@VNoOp@@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@@@VDXGIContractHrBase@@@@QEAAJXZ"}
-{"/rva":941968,"/size":0,"/vaddr":6443392912,"@id":"??_C@_0BF@PMGCDKMO@SdbpGetFileTimestamp@"}
-{"/rva":1000592,"/size":0,"/vaddr":6443451536,"@id":"??_C@_0BJ@HBFAEJPP@AslpFileLargeGetChecksum@"}
-{"/rva":999904,"/size":0,"/vaddr":6443450848,"@id":"??_C@_0CN@DHBHKMFP@Invalid?5COR20?5Metadata?5signatur@"}
+{"/rva":941888,"/size":0,"/vaddr":6443392832,"@id":"??_C@_0BF@PMGCDKMO@SdbpGetFileTimestamp@"}
+{"/rva":1000696,"/size":0,"/vaddr":6443451640,"@id":"??_C@_0BJ@HBFAEJPP@AslpFileLargeGetChecksum@"}
+{"/rva":1000072,"/size":0,"/vaddr":6443451016,"@id":"??_C@_0CN@DHBHKMFP@Invalid?5COR20?5Metadata?5signatur@"}
 {"/rva":925256,"/size":0,"/vaddr":6443376200,"@id":"??_C@_0DF@MOPOFMHC@onecoreuap?2windows?2directx?2dxg?2@"}
 {"/rva":907792,"/size":0,"/vaddr":6443358736,"@id":"??_C@_0M@IMGMGFCB@OpenAdapter@"}
-{"/rva":942128,"/size":0,"/vaddr":6443393072,"@id":"??_C@_1BG@MHFKHKPF@?$AA?2?$AAA?$AAp?$AAp?$AAP?$AAa?$AAt?$AAc?$AAh?$AA?2@"}
+{"/rva":942216,"/size":0,"/vaddr":6443393160,"@id":"??_C@_1BG@MHFKHKPF@?$AA?2?$AAA?$AAp?$AAp?$AAP?$AAa?$AAt?$AAc?$AAh?$AA?2@"}
 {"/rva":530216,"/size":0,"/vaddr":6442981160,"@id":"?Attach@?$CComPtrBase@UID3D12Fence@@@ATL@@QEAAXPEAUID3D12Fence@@@Z"}
 {"/rva":603164,"/size":308,"/vaddr":6443054108,"@id":"?GetCurrentProcessProductName@@YAJAEAV?$unique_ptr@$$BY0A@GU?$function_deleter@P6APEAXPEAX@Z$1?LocalFree@@YAPEAX0@Z@wil@@@wistd@@PEAI_N@Z"}
 {"/rva":402656,"/size":368,"/vaddr":6442853600,"@id":"?GetDesc1@CDXGIAdapter@@UEAAJPEAUDXGI_ADAPTER_DESC1@@@Z"}

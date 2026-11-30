@@ -4,7 +4,7 @@
 {"/rva":416572,"/size":0,"/vaddr":6442867516,"@id":"??1?$ComPtr@UIClosable@Foundation@Windows@@@WRL@Microsoft@@QEAA@XZ"}
 {"/rva":418060,"/size":40,"/vaddr":6442869004,"@id":"??1?$com_ptr_t@UIProcessHandleWrapperFactory@Internal@Handles@Foundation@Windows@@Uerr_exception_policy@wil@@@wil@@QEAA@XZ"}
 {"/rva":167836,"/size":676,"/vaddr":6442618780,"@id":"??4SAdapterDesc@@QEAAAEAU0@$$QEAU0@@Z"}
-{"/rva":876104,"/size":0,"/vaddr":6443327048,"@id":"??_7?$CComObject@VCDXGILightweightDevice@@@ATL@@6BCDestructionNotifier@@@"}
+{"/rva":875936,"/size":0,"/vaddr":6443326880,"@id":"??_7?$CComObject@VCDXGILightweightDevice@@@ATL@@6BCDestructionNotifier@@@"}
 {"/rva":896232,"/size":0,"/vaddr":6443347176,"@id":"??_C@_0BH@GFAEMOML@D3DKMTSetStereoEnabled@"}
 {"/rva":924496,"/size":0,"/vaddr":6443375440,"@id":"??_C@_0N@MCPMONHO@?4?4?4_CENTERED@"}
 {"/rva":313872,"/size":0,"/vaddr":6442764816,"@id":"??_E?$CUseCountedObject@VCD3D12Fence@@@@UEAAPEAXI@Z"}

@@ -7,7 +7,7 @@
 {"/rva":924704,"/size":0,"/vaddr":6443375648,"@id":"??_C@_0BD@GFFFIPKB@Lock?5screen?5active@"}
 {"/rva":920496,"/size":0,"/vaddr":6443371440,"@id":"??_C@_0BF@BEOEEHGH@VBlankVirtualization@"}
 {"/rva":896072,"/size":0,"/vaddr":6443347016,"@id":"??_C@_0CG@BJKEIKMJ@MaximizedWindowedSwapEffectTran@"}
-{"/rva":943216,"/size":0,"/vaddr":6443394160,"@id":"??_C@_0GI@KBDAAJGM@Handled?5Error?3?5MergeSdb?5staged?5@"}
+{"/rva":943072,"/size":0,"/vaddr":6443394016,"@id":"??_C@_0GI@KBDAAJGM@Handled?5Error?3?5MergeSdb?5staged?5@"}
 {"/rva":390600,"/size":56,"/vaddr":6442841544,"@id":"??_G?$CComCachedTearOffObject@VCDXGISwapChainDWMLegacy@@@ATL@@QEAAPEAXI@Z"}
 {"/rva":624100,"/size":264,"/vaddr":6443075044,"@id":"?CreateFocusProxyWindow@CDXGISwapChain@@QEAAXAEBUtagRECT@@@Z"}
 {"/rva":660996,"/size":104,"/vaddr":6443111940,"@id":"?DoesDeviceSupportWddm2@CDXGIIndirectSwapChain@@AEAA_NXZ"}

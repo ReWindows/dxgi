@@ -7,7 +7,7 @@
 {"/rva":199276,"/size":32,"/vaddr":6442650220,"@id":"??1?$unique_ptr@UIDXGIFenceInternal@@U?$unique_usecntptr_deleter@UIDXGIFenceInternal@@@@@std@@QEAA@XZ"}
 {"/rva":859888,"/size":0,"/vaddr":6443310832,"@id":"??_7?$CCloserDMF@$02@@6B@"}
 {"/rva":868080,"/size":0,"/vaddr":6443319024,"@id":"??_7?$CDelegatingUseCountedObject@VCD3D12Resource@@@@6BIDXGIResource1@@@"}
-{"/rva":1000624,"/size":0,"/vaddr":6443451568,"@id":"??_C@_0BG@PJIIIGBK@FileSize?5?5?5?5?5?5?3?5?$CFI64u@"}
+{"/rva":1000600,"/size":0,"/vaddr":6443451544,"@id":"??_C@_0BG@PJIIIGBK@FileSize?5?5?5?5?5?5?3?5?$CFI64u@"}
 {"/rva":899760,"/size":0,"/vaddr":6443350704,"@id":"??_C@_1IO@MNPCHKFL@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs@"}
 {"/rva":13812,"/size":252,"/vaddr":6442464756,"@id":"?CreateInstance@?$CComObject@VCDXGIOutputDuplication@@@ATL@@SAJPEAPEAV12@@Z"}
 {"/rva":601552,"/size":128,"/vaddr":6443052496,"@id":"?GetCompatShimInfo@CDXGIFactory@@UEAAXPEAUDXGI_COMPATSHIM_INFO@@@Z"}

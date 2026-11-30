@@ -11,9 +11,9 @@
 {"/rva":875352,"/size":0,"/vaddr":6443326296,"@id":"??_7?$weak_ref@$00$00@impl@winrt@@6B@"}
 {"/rva":876392,"/size":0,"/vaddr":6443327336,"@id":"??_7SwapChainAssistant@@6B@"}
 {"/rva":918920,"/size":0,"/vaddr":6443369864,"@id":"??_C@_0CC@GPOPDIOA@WindowedSwapEffectUpgradeOverri@"}
-{"/rva":969128,"/size":0,"/vaddr":6443420072,"@id":"??_C@_0CK@FANPPCPL@?$CFs?3?5arbitrary?5resources?5not?5sup@"}
-{"/rva":939368,"/size":0,"/vaddr":6443390312,"@id":"??_C@_0CM@KNENAJOM@Failed?5to?5find?5Attribute?5to?5use@"}
-{"/rva":969608,"/size":0,"/vaddr":6443420552,"@id":"??_C@_0DA@HNDLLBOB@Model?5package?5version?5requireme@"}
+{"/rva":969208,"/size":0,"/vaddr":6443420152,"@id":"??_C@_0CK@FANPPCPL@?$CFs?3?5arbitrary?5resources?5not?5sup@"}
+{"/rva":939352,"/size":0,"/vaddr":6443390296,"@id":"??_C@_0CM@KNENAJOM@Failed?5to?5find?5Attribute?5to?5use@"}
+{"/rva":969440,"/size":0,"/vaddr":6443420384,"@id":"??_C@_0DA@HNDLLBOB@Model?5package?5version?5requireme@"}
 {"/rva":913480,"/size":0,"/vaddr":6443364424,"@id":"??_C@_1CK@CBPMMHFK@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAm?$AAf?$AA?9?$AAp?$AAa?$AAl?$AA?9?$AAl@"}
 {"/rva":469184,"/size":0,"/vaddr":6442920128,"@id":"??_Ebad_cast@std@@UEAAPEAXI@Z"}
 {"/rva":483024,"/size":0,"/vaddr":6442933968,"@id":"?AddRef@?$CComObject@VCDXGIAdapter@@@ATL@@W7EAAKXZ"}
@@ -37,7 +37,7 @@
 {"/rva":1163608,"/size":0,"/vaddr":6443614552,"@id":"__imp_D3DKMTQueryVidPnExclusiveOwnership"}
 {"/rva":883040,"/size":0,"/vaddr":6443333984,"@id":"__imp___C_specific_handler"}
 {"/rva":461344,"/size":18,"/vaddr":6442912288,"@id":"__imp_load_OpenSCManagerA"}
-{"/rva":1001152,"/size":0,"/vaddr":6443452096,"@id":"__xmm@3f800000000000000000000000000000"}
+{"/rva":1001120,"/size":0,"/vaddr":6443452064,"@id":"__xmm@3f800000000000000000000000000000"}
 {"/procedure_size":12,"/rva":843069,"/size":12,"/vaddr":6443294013,"@id":"`<lambda_90af1088b8d25291c5793fec8f4e12c6>::operator()'::`1'::dtor$4"}
 {"/procedure_size":12,"/rva":825673,"/size":12,"/vaddr":6443276617,"@id":"`CDXGIFactory::CreateSwapChainImpl'::`1'::dtor$1"}
 {"/procedure_size":12,"/rva":831768,"/size":12,"/vaddr":6443282712,"@id":"`CDXGIFactory::OnAltEnter'::`1'::dtor$3"}

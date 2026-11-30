@@ -7,12 +7,12 @@
 {"/rva":373032,"/size":48,"/vaddr":6442823976,"@id":"??1?$_Tree@V?$_Tmap_traits@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V?$vector@KV?$allocator@K@std@@@2@U?$less@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@V?$allocator@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V?$vector@KV?$allocator@K@std@@@2@@std@@@2@$0A@@std@@@std@@QEAA@XZ"}
 {"/rva":415708,"/size":0,"/vaddr":6442866652,"@id":"??1?$delegate@$$V@winrt@@QEAA@XZ"}
 {"/rva":875160,"/size":0,"/vaddr":6443326104,"@id":"??_7?$produce@Upromise_type@?$coroutine_traits@UIAsyncAction@Foundation@Windows@winrt@@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@experimental@std@@UIAsyncAction@Foundation@Windows@winrt@@@impl@winrt@@6B@"}
-{"/rva":930440,"/size":0,"/vaddr":6443381384,"@id":"??_C@_09IKKAMJEF@R16_SNORM@"}
+{"/rva":930456,"/size":0,"/vaddr":6443381400,"@id":"??_C@_09IKKAMJEF@R16_SNORM@"}
 {"/rva":898824,"/size":0,"/vaddr":6443349768,"@id":"??_C@_0BC@OLOFFDGE@SdbOpenDatabaseEx@"}
 {"/rva":900160,"/size":0,"/vaddr":6443351104,"@id":"??_C@_0BI@LALNJILA@Error?5getting?5StringRef@"}
 {"/rva":906912,"/size":0,"/vaddr":6443357856,"@id":"??_C@_0CA@FOMLPMJB@D3DKMTWaitForVerticalBlankEvent@"}
-{"/rva":999464,"/size":0,"/vaddr":6443450408,"@id":"??_C@_0CD@DBMMOIOF@AslpFileGetCrcChecksum?5failed?5?$FL@"}
-{"/rva":998600,"/size":0,"/vaddr":6443449544,"@id":"??_C@_0CJ@OLKHAPFK@AslpFileHasActiveMarkWrapper?5fa@"}
+{"/rva":999440,"/size":0,"/vaddr":6443450384,"@id":"??_C@_0CD@DBMMOIOF@AslpFileGetCrcChecksum?5failed?5?$FL@"}
+{"/rva":998520,"/size":0,"/vaddr":6443449464,"@id":"??_C@_0CJ@OLKHAPFK@AslpFileHasActiveMarkWrapper?5fa@"}
 {"/rva":908424,"/size":0,"/vaddr":6443359368,"@id":"??_C@_1BE@MMECJMEH@?$AA?2?$AAA?$AAp?$AAp?$AAP?$AAa?$AAt?$AAc?$AAh@"}
 {"/rva":529440,"/size":32,"/vaddr":6442980384,"@id":"?AddRef@?$produce_base@Upromise_type@?$coroutine_traits@UIAsyncAction@Foundation@Windows@winrt@@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@experimental@std@@UIAsyncAction@Foundation@Windows@winrt@@X@impl@winrt@@UEAAIXZ"}
 {"/rva":650448,"/size":12,"/vaddr":6443101392,"@id":"?ApplySwapChainCreationStateFullScreen@CDXGISwapChainApplicationClass@@UEAAJPEAUDXGI_SWAP_CHAIN_DESC_INTERNAL@@@Z"}

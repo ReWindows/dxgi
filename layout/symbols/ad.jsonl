@@ -5,7 +5,7 @@
 {"/rva":164420,"/size":92,"/vaddr":6442615364,"@id":"??1?$vector@UDISPLAYCONFIG_PATH_INFO@@V?$allocator@UDISPLAYCONFIG_PATH_INFO@@@std@@@std@@QEAA@XZ"}
 {"/rva":205140,"/size":56,"/vaddr":6442656084,"@id":"??1CDXGIMutexInSeparateThread@@QEAA@XZ"}
 {"/rva":527296,"/size":40,"/vaddr":6442978240,"@id":"??1_Simple_reallocation_guard@?$vector@PEAVCDXGISwapChain@@V?$allocator@PEAVCDXGISwapChain@@@std@@@std@@QEAA@XZ"}
-{"/rva":994904,"/size":0,"/vaddr":6443445848,"@id":"??_C@_0BF@GCAEIEGC@AslFileMappingEnsure@"}
+{"/rva":994832,"/size":0,"/vaddr":6443445776,"@id":"??_C@_0BF@GCAEIEGC@AslFileMappingEnsure@"}
 {"/rva":891984,"/size":0,"/vaddr":6443342928,"@id":"??_C@_0BG@CDNFDJGI@Non?9zero?5return?5value@"}
 {"/rva":903152,"/size":0,"/vaddr":6443354096,"@id":"??_C@_0BH@IMNNIPOD@D3DKMTCreateAllocation@"}
 {"/rva":903088,"/size":0,"/vaddr":6443354032,"@id":"??_C@_0CD@EMCPLKCK@D3DKMTCreateSynchronizationObje@"}

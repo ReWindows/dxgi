@@ -10,11 +10,11 @@
 {"/rva":468812,"/size":56,"/vaddr":6442919756,"@id":"??1apartment_variable_storage@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@QEAA@XZ"}
 {"/rva":868744,"/size":0,"/vaddr":6443319688,"@id":"??_7CD3D12Resource@@6BIDXGISurface@@@"}
 {"/rva":928088,"/size":0,"/vaddr":6443379032,"@id":"??_C@_05GECEPKB@flags@"}
-{"/rva":932600,"/size":0,"/vaddr":6443383544,"@id":"??_C@_0BB@HEONMBHF@ASTC_12X10_UNORM@"}
+{"/rva":932632,"/size":0,"/vaddr":6443383576,"@id":"??_C@_0BB@HEONMBHF@ASTC_12X10_UNORM@"}
 {"/rva":906744,"/size":0,"/vaddr":6443357688,"@id":"??_C@_0BF@EOCIKFLL@D3DKMTGetDeviceState@"}
 {"/rva":902928,"/size":0,"/vaddr":6443353872,"@id":"??_C@_0BI@NEPPDKDM@D3DKMTCreateAllocation2@"}
 {"/rva":904384,"/size":0,"/vaddr":6443355328,"@id":"??_C@_0BL@HOPAKHIE@CreateDXGIFactoryGenerated@"}
-{"/rva":996784,"/size":0,"/vaddr":6443447728,"@id":"??_C@_0DD@NHFFGDOI@Found?5resource?5directory?5entry?5@"}
+{"/rva":996760,"/size":0,"/vaddr":6443447704,"@id":"??_C@_0DD@NHFFGDOI@Found?5resource?5directory?5entry?5@"}
 {"/rva":922384,"/size":0,"/vaddr":6443373328,"@id":"??_C@_1BI@GOFOEOMC@?$AAs?$AAv?$AAc?$AAh?$AAo?$AAs?$AAt?$AA?4?$AAe?$AAx?$AAe@"}
 {"/rva":917584,"/size":0,"/vaddr":6443368528,"@id":"??_C@_1DG@EKCCNPEM@?$AAD?$AAX?$AAA?$AAL?$AAL?$AAO?$AAW?$AAM?$AAO?$AAD?$AAE?$AAC?$AAH?$AAA?$AAN@"}
 {"/rva":677360,"/size":48,"/vaddr":6443128304,"@id":"?CheckDirectFlipSupport@CD3D12Device@@UEAAJIPEAUIDXGIResource@@0PEAH@Z"}

@@ -12,9 +12,9 @@
 {"/rva":877608,"/size":0,"/vaddr":6443328552,"@id":"??_7?$_Ref_count_obj2@VCShaderResourceBuilder@SREffectRenderPassDx12@@@std@@6B@"}
 {"/rva":906320,"/size":0,"/vaddr":6443357264,"@id":"??_C@_0BG@OOKBJFEB@D3DKMTGetThunkVersion@"}
 {"/rva":903736,"/size":0,"/vaddr":6443354680,"@id":"??_C@_0BJ@BLGICMLF@D3DKMTAcquireKeyedMutex2@"}
-{"/rva":941608,"/size":0,"/vaddr":6443392552,"@id":"??_C@_0BO@NLDKDFDD@Failed?5to?5query?5partial?5info?4@"}
+{"/rva":941640,"/size":0,"/vaddr":6443392584,"@id":"??_C@_0BO@NLDKDFDD@Failed?5to?5query?5partial?5info?4@"}
 {"/rva":926216,"/size":0,"/vaddr":6443377160,"@id":"??_C@_0DC@BIPOLLDC@Hybrid?5FS?5transition?3?5iGPU?5remo@"}
-{"/rva":930064,"/size":0,"/vaddr":6443381008,"@id":"??_C@_0M@KPKAODFB@R16G16_UINT@"}
+{"/rva":930080,"/size":0,"/vaddr":6443381024,"@id":"??_C@_0M@KPKAODFB@R16G16_UINT@"}
 {"/rva":909784,"/size":0,"/vaddr":6443360728,"@id":"??_C@_0O@LIDFOEPH@SymSetOptions@"}
 {"/rva":971344,"/size":0,"/vaddr":6443422288,"@id":"??_C@_1BM@MLKIDBEF@?$AAD?$AAX?$AAG?$AAI?$AA?5?$AAS?$AAR?$AA?5?$AAI?$AAn?$AAp?$AAu?$AAt@"}
 {"/rva":440512,"/size":44,"/vaddr":6442891456,"@id":"??_Gtype_info@@UEAAPEAXI@Z"}

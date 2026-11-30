@@ -4,7 +4,7 @@
 {"/rva":37900,"/size":0,"/vaddr":6442488844,"@id":"??1?$CComPtrBase@UID3D12Heap@@@ATL@@QEAA@XZ"}
 {"/rva":587132,"/size":88,"/vaddr":6443038076,"@id":"??R<lambda_3064d8def775c34a153ac9d1100e8714>@@QEBA@AEBUIDisplayMuxAppPreferenceFactory2@Internal@Display@Devices@Windows@winrt@@@Z"}
 {"/rva":894264,"/size":0,"/vaddr":6443345208,"@id":"??_C@_0BI@OBHODKML@MaxFrameLatencyIncrease@"}
-{"/rva":970016,"/size":0,"/vaddr":6443420960,"@id":"??_C@_0EE@FNFDLKEJ@Package?5preference?5data?3?5Versio@"}
+{"/rva":970000,"/size":0,"/vaddr":6443420944,"@id":"??_C@_0EE@FNFDLKEJ@Package?5preference?5data?3?5Versio@"}
 {"/rva":453904,"/size":32,"/vaddr":6442904848,"@id":"?CopyF7@CDetourDis@@IEAAPEAEPEBUCOPYENTRY@1@PEAE1@Z"}
 {"/rva":63968,"/size":592,"/vaddr":6442514912,"@id":"?FillModeDescFromDesktopWithKernel@CDXGIOutput@@QEAAXPEAUDXGI_MODE_DESC1@@PEAW4DXGI_MODE_ROTATION@@@Z"}
 {"/rva":85820,"/size":88,"/vaddr":6442536764,"@id":"?GetPathId@CDXGIOutput@@QEAAIXZ"}

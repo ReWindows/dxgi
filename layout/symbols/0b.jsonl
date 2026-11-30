@@ -5,7 +5,7 @@
 {"/rva":875856,"/size":0,"/vaddr":6443326800,"@id":"??_7CLockOwner@@6B@"}
 {"/rva":924768,"/size":0,"/vaddr":6443375712,"@id":"??_C@_0BA@DGGOEOBA@Snapped?5Desktop@"}
 {"/rva":917064,"/size":0,"/vaddr":6443368008,"@id":"??_C@_0BH@KJGIKKIM@OsThunkDDISetGammaRamp@"}
-{"/rva":940864,"/size":0,"/vaddr":6443391808,"@id":"??_C@_0BO@BKONLPA@Failed?5to?5get?5the?5database?5id@"}
+{"/rva":940912,"/size":0,"/vaddr":6443391856,"@id":"??_C@_0BO@BKONLPA@Failed?5to?5get?5the?5database?5id@"}
 {"/rva":531512,"/size":88,"/vaddr":6442982456,"@id":"?CreateReference@HStringReference@Wrappers@WRL@Microsoft@@AEAAXPEBGII@Z"}
 {"/rva":41664,"/size":32,"/vaddr":6442492608,"@id":"?IsIndirectOutput@CDXGIOutput@@QEAA_NXZ"}
 {"/rva":563744,"/size":52,"/vaddr":6443014688,"@id":"?UnmarshalInterface@marshaler@?1??make_marshaler@impl@winrt@@YAHPEAUtype@?$abi@UIUnknown@Foundation@Windows@winrt@@X@34@PEAPEAX@Z@UEAAHPEAXAEBUguid@4@1@Z"}

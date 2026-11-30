@@ -18,7 +18,7 @@
 {"/rva":901552,"/size":0,"/vaddr":6443352496,"@id":"??_C@_0BM@HDDGNAAE@D3DKMTGetAllocationPriority@"}
 {"/rva":903832,"/size":0,"/vaddr":6443354776,"@id":"??_C@_0CB@CLBOFFJO@D3DKMTOpenSyncObjectFromNtHandl@"}
 {"/rva":917752,"/size":0,"/vaddr":6443368696,"@id":"??_C@_0CH@DOEBJMDJ@QueryDisplayConfig?5failed?5unexp@"}
-{"/rva":930736,"/size":0,"/vaddr":6443381680,"@id":"??_C@_0P@LANIGNLE@BC2_UNORM_SRGB@"}
+{"/rva":930688,"/size":0,"/vaddr":6443381632,"@id":"??_C@_0P@LANIGNLE@BC2_UNORM_SRGB@"}
 {"/rva":453744,"/size":64,"/vaddr":6442904688,"@id":"?CopyF2@CDetourDis@@IEAAPEAEPEBUCOPYENTRY@1@PEAE1@Z"}
 {"/rva":206932,"/size":680,"/vaddr":6442657876,"@id":"?EnsureChildDeviceInternal@CDXGISwapChain@@QEAAJPEAUIDXGIAdapter@@W4DXGI_INTERNAL_CHILD_DEVICE_TYPE@@@Z"}
 {"/rva":669788,"/size":1320,"/vaddr":6443120732,"@id":"?LogEffectCreation@CDXGITelemetryHelper@@QEAAXAEBU_LUID@@AEBUDXGI_EFFECT_DESC@@W4DXGI_FORMAT@@2W4DXGI_COLOR_SPACE_TYPE@@3IIIIUPACKAGE_VERSION@@GGIIUSysConfigTelemetryInfo@@W4DXGI_EFFECT_FAIL_REASON@@J@Z"}

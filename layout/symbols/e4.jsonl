@@ -5,7 +5,7 @@
 {"/rva":873968,"/size":0,"/vaddr":6443324912,"@id":"??_7bad_alloc@std@@6B@"}
 {"/rva":901528,"/size":0,"/vaddr":6443352472,"@id":"??_C@_0BE@ILNEDMHP@D3DKMTSubmitCommand@"}
 {"/rva":898760,"/size":0,"/vaddr":6443349704,"@id":"??_C@_0BE@NPPFHNHD@AslPathToSystemPath@"}
-{"/rva":946624,"/size":0,"/vaddr":6443397568,"@id":"??_C@_0BG@FJABMDMA@SDB?5is?5not?5compressed@"}
+{"/rva":946512,"/size":0,"/vaddr":6443397456,"@id":"??_C@_0BG@FJABMDMA@SDB?5is?5not?5compressed@"}
 {"/rva":928000,"/size":0,"/vaddr":6443378944,"@id":"??_C@_0DC@OMMEHFMF@Failed?5to?5register?5for?5power?5ch@"}
 {"/rva":892176,"/size":0,"/vaddr":6443343120,"@id":"??_C@_0JJ@KMDAEFOI@DXGI_SWAP_CHAIN_DESC?3?3BufferDes@"}
 {"/rva":903408,"/size":0,"/vaddr":6443354352,"@id":"??_C@_0O@IDGMJKKG@D3DKMTPresent@"}

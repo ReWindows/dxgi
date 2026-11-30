@@ -5,8 +5,8 @@
 {"/rva":302972,"/size":0,"/vaddr":6442753916,"@id":"??4?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IHKAAAB@@@V?$Valid@$0IIHKAAAB@@@V?$Valid@$0IIHKAAAF@@@V?$Valid@$0IIHKAAAL@@@V?$Valid@$0IIHKAAAE@@@VNoOp@@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@@@VDXGIContractHrBase@@@@QEAA?AV0@J@Z"}
 {"/rva":864560,"/size":0,"/vaddr":6443315504,"@id":"??_7?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@6BCDestructionNotifier@@@"}
 {"/rva":919408,"/size":0,"/vaddr":6443370352,"@id":"??_C@_0BC@IOCHFFKK@PresentFxOverride@"}
-{"/rva":939440,"/size":0,"/vaddr":6443390384,"@id":"??_C@_0CM@BLDCDNK@The?5entry?50x?$CFx?5does?5not?5appear?5@"}
-{"/rva":998088,"/size":0,"/vaddr":6443449032,"@id":"??_C@_1DE@EMJBEPGN@?$AA?2?$AAS?$AAt?$AAr?$AAi?$AAn?$AAg?$AAF?$AAi?$AAl?$AAe?$AAI?$AAn?$AAf?$AAo@"}
+{"/rva":939424,"/size":0,"/vaddr":6443390368,"@id":"??_C@_0CM@BLDCDNK@The?5entry?50x?$CFx?5does?5not?5appear?5@"}
+{"/rva":998272,"/size":0,"/vaddr":6443449216,"@id":"??_C@_1DE@EMJBEPGN@?$AA?2?$AAS?$AAt?$AAr?$AAi?$AAn?$AAg?$AAF?$AAi?$AAl?$AAe?$AAI?$AAn?$AAf?$AAo@"}
 {"/rva":1103656,"/size":0,"/vaddr":6443554600,"@id":"??_R0?AUhresult_invalid_argument@winrt@@@8"}
 {"/rva":591136,"/size":320,"/vaddr":6443042080,"@id":"?CreateExclusiveWindowlessSwapChain@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC1@@PEAUDXGI_SWAP_CHAIN_FULLSCREEN_DESC@@PEAUIDXGIOutput@@PEAPEAUIDXGISwapChainDWM@@@Z"}
 {"/rva":206164,"/size":72,"/vaddr":6442657108,"@id":"?DeInit@OcclusionModuleData@@QEAAXXZ"}
@@ -21,7 +21,7 @@
 {"/rva":813884,"/size":348,"/vaddr":6443264828,"@id":"AslpFileGetNtHeaderAttributes"}
 {"/rva":1119872,"/size":0,"/vaddr":6443570816,"@id":"Feature_CompatPreallocatedVelocity55922056__private_reporting"}
 {"/rva":1119864,"/size":0,"/vaddr":6443570808,"@id":"Feature_CompatPreallocatedVelocity55922057__private_reporting"}
-{"/rva":940512,"/size":0,"/vaddr":6443391456,"@id":"Feature_EnsureVerBlockCanHoldFixedInfo_logged_traits"}
+{"/rva":940496,"/size":0,"/vaddr":6443391440,"@id":"Feature_EnsureVerBlockCanHoldFixedInfo_logged_traits"}
 {"/rva":459756,"/size":0,"/vaddr":6442910700,"@id":"GetLastError"}
 {"/rva":907232,"/size":0,"/vaddr":6443358176,"@id":"IDXGIFactory_CreateSoftwareAdapter_Start"}
 {"/rva":695996,"/size":516,"/vaddr":6443146940,"@id":"SdbpCheckMatchingRegistryEntry"}

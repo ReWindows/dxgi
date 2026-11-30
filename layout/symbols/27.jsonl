@@ -6,12 +6,12 @@
 {"/rva":216648,"/size":36,"/vaddr":6442667592,"@id":"??1UniqueHMODULE@@QEAA@XZ"}
 {"/rva":874008,"/size":0,"/vaddr":6443324952,"@id":"??_7logic_error@std@@6B@"}
 {"/rva":924392,"/size":0,"/vaddr":6443375336,"@id":"??_C@_07OEMBLKFN@?4?4?4_DDA@"}
-{"/rva":930424,"/size":0,"/vaddr":6443381368,"@id":"??_C@_09HGEJNLPH@D16_UNORM@"}
+{"/rva":930376,"/size":0,"/vaddr":6443381320,"@id":"??_C@_09HGEJNLPH@D16_UNORM@"}
 {"/rva":909320,"/size":0,"/vaddr":6443360264,"@id":"??_C@_0BE@GHDFKEEC@SdbGetBinaryTagData@"}
 {"/rva":894776,"/size":0,"/vaddr":6443345720,"@id":"??_C@_0BM@KLBJOIJO@Driver?5upgrade?5in?5progress?4@"}
-{"/rva":936816,"/size":0,"/vaddr":6443387760,"@id":"??_C@_0CD@BOEHPKLM@Failed?5to?5retrieve?5process?5hist@"}
+{"/rva":936800,"/size":0,"/vaddr":6443387744,"@id":"??_C@_0CD@BOEHPKLM@Failed?5to?5retrieve?5process?5hist@"}
 {"/rva":896024,"/size":0,"/vaddr":6443346968,"@id":"??_C@_0CN@DLIJEPOF@DisableMaximizedWindowedSwapEff@"}
-{"/rva":945776,"/size":0,"/vaddr":6443396720,"@id":"??_C@_0P@FPAMPNAO@SdbFindNextTag@"}
+{"/rva":945792,"/size":0,"/vaddr":6443396736,"@id":"??_C@_0P@FPAMPNAO@SdbFindNextTag@"}
 {"/rva":904592,"/size":0,"/vaddr":6443355536,"@id":"??_C@_1DG@BHGGJDII@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs@"}
 {"/rva":910248,"/size":0,"/vaddr":6443361192,"@id":"??_C@_1DK@GAHHFCMN@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAd?$AAw?$AAm?$AAa@"}
 {"/rva":433660,"/size":60,"/vaddr":6442884604,"@id":"?Attach@?$CComPtrBase@VCD3D12Device@@@ATL@@QEAAXPEAVCD3D12Device@@@Z"}

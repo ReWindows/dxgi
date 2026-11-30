@@ -9,7 +9,7 @@
 {"/rva":105536,"/size":120,"/vaddr":6442556480,"@id":"??4?$unique_usecntptr@UIDXGIResource@@@@QEAAAEAU0@$$QEAU0@@Z"}
 {"/rva":876864,"/size":0,"/vaddr":6443327808,"@id":"??_7?$wnf_subscription_state@UDXGI_EFFECT_CONFIG@@@details@wil@@6B@"}
 {"/rva":903472,"/size":0,"/vaddr":6443354416,"@id":"??_C@_0BD@FIMFKKGN@D3DKMTOpenResource@"}
-{"/rva":941856,"/size":0,"/vaddr":6443392800,"@id":"??_C@_0CD@CILKKMBD@Failed?5to?5get?5manifested?5stub?5?$FL@"}
+{"/rva":941792,"/size":0,"/vaddr":6443392736,"@id":"??_C@_0CD@CILKKMBD@Failed?5to?5get?5manifested?5stub?5?$FL@"}
 {"/rva":907680,"/size":0,"/vaddr":6443358624,"@id":"??_C@_0N@FAPOJBGA@DList?5Escape@"}
 {"/rva":917640,"/size":0,"/vaddr":6443368584,"@id":"??_C@_1DK@KKEFKGBN@?$AAD?$AAX?$AAA?$AAL?$AAL?$AAO?$AAW?$AAM?$AAO?$AAD?$AAE?$AAC?$AAH?$AAA?$AAN@"}
 {"/rva":593712,"/size":560,"/vaddr":6443044656,"@id":"?CreateSwapChainForComposition@CDXGIFactory@@UEAAJPEAUIUnknown@@PEBUDXGI_SWAP_CHAIN_DESC1@@PEAUIDXGIOutput@@PEAPEAUIDXGISwapChain1@@@Z"}

@@ -3,8 +3,8 @@
 {"/rva":430588,"/size":136,"/vaddr":6442881532,"@id":"??1CFinalReleaseSentinel@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@QEAA@XZ"}
 {"/rva":385248,"/size":80,"/vaddr":6442836192,"@id":"??E?$_Tree_unchecked_const_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBU?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@@std@@@std@@@std@@U_Iterator_base0@2@@std@@QEAAAEAV01@XZ"}
 {"/rva":868832,"/size":0,"/vaddr":6443319776,"@id":"??_7CD3D12Resource@@6BIUseCounted@@@"}
-{"/rva":998440,"/size":0,"/vaddr":6443449384,"@id":"??_C@_0BO@DHLGHIEN@AslpFileGetNtHeaderAttributes@"}
-{"/rva":996096,"/size":0,"/vaddr":6443447040,"@id":"??_C@_0BP@PMJGBMEO@LdrResFindResource?5failed?5?$FL?$CFx?$FN@"}
+{"/rva":998488,"/size":0,"/vaddr":6443449432,"@id":"??_C@_0BO@DHLGHIEN@AslpFileGetNtHeaderAttributes@"}
+{"/rva":996032,"/size":0,"/vaddr":6443446976,"@id":"??_C@_0BP@PMJGBMEO@LdrResFindResource?5failed?5?$FL?$CFx?$FN@"}
 {"/rva":898784,"/size":0,"/vaddr":6443349728,"@id":"??_C@_0CD@JEFPKOCA@AslPathToSystemPathBuf?5failed?5?$FL@"}
 {"/rva":924176,"/size":0,"/vaddr":6443375120,"@id":"??_C@_0M@PODLMGBA@IDXGIOutput@"}
 {"/rva":898280,"/size":0,"/vaddr":6443349224,"@id":"??_C@_1CM@DFICJNGJ@?$AAL?$AAo?$AAc?$AAa?$AAl?$AA?2?$AAS?$AAM?$AA0?$AA?3?$AA?$CF?$AAl?$AAu?$AA?3?$AA?$CF@"}

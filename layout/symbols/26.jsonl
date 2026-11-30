@@ -4,10 +4,10 @@
 {"/rva":111220,"/size":12,"/vaddr":6442562164,"@id":"??1?$CComPtrEx@VCDXGIOutput@@@@QEAA@XZ"}
 {"/rva":335824,"/size":32,"/vaddr":6442786768,"@id":"??1CLock@CCriticalSection@@QEAA@XZ"}
 {"/rva":895880,"/size":0,"/vaddr":6443346824,"@id":"??_C@_0BA@HDCMPNLF@EnumWARPOutputs@"}
-{"/rva":993072,"/size":0,"/vaddr":6443444016,"@id":"??_C@_0BC@FAHHPEFC@AslRegistryGetKey@"}
-{"/rva":946144,"/size":0,"/vaddr":6443397088,"@id":"??_C@_0BN@JIAHKIEA@InitOnceGetStringTableOffset@"}
+{"/rva":993048,"/size":0,"/vaddr":6443443992,"@id":"??_C@_0BC@FAHHPEFC@AslRegistryGetKey@"}
+{"/rva":946008,"/size":0,"/vaddr":6443396952,"@id":"??_C@_0BN@JIAHKIEA@InitOnceGetStringTableOffset@"}
 {"/rva":947728,"/size":0,"/vaddr":6443398672,"@id":"??_C@_0EM@BCHIMNNC@onecoreuap?2windows?2directx?2dxg?2@"}
-{"/rva":945896,"/size":0,"/vaddr":6443396840,"@id":"??_C@_0P@KECMDAMD@SdbReadWORDTag@"}
+{"/rva":945880,"/size":0,"/vaddr":6443396824,"@id":"??_C@_0P@KECMDAMD@SdbReadWORDTag@"}
 {"/rva":440512,"/size":0,"/vaddr":6442891456,"@id":"??_Etype_info@@UEAAPEAXI@Z"}
 {"/rva":380420,"/size":124,"/vaddr":6442831364,"@id":"?GetAdapterKernelHandle@CD3D12Device@@AEAAJPEAI@Z"}
 {"/rva":603984,"/size":0,"/vaddr":6443054928,"@id":"?GetParent@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGILightweightDevice@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"}

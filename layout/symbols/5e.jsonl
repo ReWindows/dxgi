@@ -6,8 +6,8 @@
 {"/rva":434376,"/size":56,"/vaddr":6442885320,"@id":"??1?$unique_storage@U?$handle_null_resource_policy@P6AHPEAX@Z$1?CloseHandle@@YAH0@Z@details@wil@@@details@wil@@QEAA@XZ"}
 {"/rva":464648,"/size":11,"/vaddr":6442915592,"@id":"??3@YAXPEAXW4align_val_t@std@@@Z"}
 {"/rva":863704,"/size":0,"/vaddr":6443314648,"@id":"??_7?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@6BIDXGISwapChainXAML@@@"}
-{"/rva":939056,"/size":0,"/vaddr":6443390000,"@id":"??_C@_0BH@PEIOPMEE@SdbpCheckSdbCapability@"}
-{"/rva":969424,"/size":0,"/vaddr":6443420368,"@id":"??_C@_0BP@JDEGCJJG@No?5variants?5available?5in?5cache@"}
+{"/rva":939040,"/size":0,"/vaddr":6443389984,"@id":"??_C@_0BH@PEIOPMEE@SdbpCheckSdbCapability@"}
+{"/rva":969408,"/size":0,"/vaddr":6443420352,"@id":"??_C@_0BP@JDEGCJJG@No?5variants?5available?5in?5cache@"}
 {"/rva":899248,"/size":0,"/vaddr":6443350192,"@id":"??_C@_0ED@DCMDCLGF@RtlRunOnceExecuteOnce?5failed?5fo@"}
 {"/rva":911168,"/size":0,"/vaddr":6443362112,"@id":"??_C@_1EC@KKIIOCKE@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAn?$AAt?$AAu?$AAs@"}
 {"/rva":203820,"/size":1320,"/vaddr":6442654764,"@id":"?DllMainInt@CModule@@QEAAHPEAUHINSTANCE__@@KPEAX@Z"}

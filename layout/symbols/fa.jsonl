@@ -1,7 +1,7 @@
 {"/rva":165372,"/size":564,"/vaddr":6442616316,"@id":"??$_Insertion_sort_unchecked@PEAUSAdapterDesc@@U?$less@X@std@@@std@@YAPEAUSAdapterDesc@@QEAU1@0U?$less@X@0@@Z"}
 {"/rva":747052,"/size":156,"/vaddr":6443197996,"@id":"??0CSREffect@@QEAA@_N@Z"}
 {"/rva":909128,"/size":0,"/vaddr":6443360072,"@id":"??_C@_09FLKFJBLM@ntdll?4dll@"}
-{"/rva":935480,"/size":0,"/vaddr":6443386424,"@id":"??_C@_1DC@CMOOKKCG@?$AAT?$AAr?$AAe?$AAa?$AAt?$AAA?$AAs?$AAD?$AAe?$AAs?$AAk?$AAt?$AAo?$AAp?$AAF@"}
+{"/rva":935416,"/size":0,"/vaddr":6443386360,"@id":"??_C@_1DC@CMOOKKCG@?$AAT?$AAr?$AAe?$AAa?$AAt?$AAA?$AAs?$AAD?$AAe?$AAs?$AAk?$AAt?$AAo?$AAp?$AAF@"}
 {"/rva":394804,"/size":696,"/vaddr":6442845748,"@id":"?CreateProxyWindowImpl@ProxyWindow@@AEAAJAEBUCreationParams@1@@Z"}
 {"/rva":505756,"/size":204,"/vaddr":6442956700,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_AutoSR_2602@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
 {"/rva":31936,"/size":68,"/vaddr":6442482880,"@id":"?GetFrameDirtyRects@CDXGIOutputDuplication@@UEAAJIPEAUtagRECT@@PEAI@Z"}

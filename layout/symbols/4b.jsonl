@@ -1,6 +1,6 @@
 {"/rva":168512,"/size":60,"/vaddr":6442619456,"@id":"??$_Destroy_range@V?$allocator@USAdapterDesc@@@std@@@std@@YAXPEAUSAdapterDesc@@QEAU1@AEAV?$allocator@USAdapterDesc@@@0@@Z"}
 {"/rva":396072,"/size":0,"/vaddr":6442847016,"@id":"??$_Uninitialized_move@PEAPEAVCDXGIFactory@@V?$allocator@PEAVCDXGIFactory@@@std@@@std@@YAPEAPEAVCDXGIFactory@@QEAPEAV1@0PEAPEAV1@AEAV?$allocator@PEAVCDXGIFactory@@@0@@Z"}
-{"/rva":923728,"/size":0,"/vaddr":6443374672,"@id":"??$guid_v@UIDisplayMuxAppPreferenceFactory2@Internal@Display@Devices@Windows@winrt@@@impl@winrt@@3Uguid@2@B"}
+{"/rva":923720,"/size":0,"/vaddr":6443374664,"@id":"??$guid_v@UIDisplayMuxAppPreferenceFactory2@Internal@Display@Devices@Windows@winrt@@@impl@winrt@@3Uguid@2@B"}
 {"/rva":618840,"/size":204,"/vaddr":6443069784,"@id":"??$process@AEAU_tip_DxgiEffectsTipTest@DxgiTipTests@@@input_archive@tson@@AEAAXAEAU_tip_DxgiEffectsTipTest@DxgiTipTests@@@Z"}
 {"/rva":334832,"/size":48,"/vaddr":6442785776,"@id":"??0?$CComPtrBase@VCDXGIOutput@@@ATL@@IEAA@PEAVCDXGIOutput@@@Z"}
 {"/rva":364700,"/size":276,"/vaddr":6442815644,"@id":"??0CETWEvent_IDXGIOutput_GetDisplayModeList@@QEAA@PEAXW4DXGI_FORMAT@@IPEBIPEBUDXGI_MODE_DESC@@@Z"}
@@ -11,8 +11,8 @@
 {"/rva":418100,"/size":0,"/vaddr":6442869044,"@id":"??1?$unique_refcntptr@UID3D11InputLayout@@$0A@@@QEAA@XZ"}
 {"/rva":899168,"/size":0,"/vaddr":6443350112,"@id":"??_C@_0BA@MLBCOPLJ@SdbpReadTagData@"}
 {"/rva":903872,"/size":0,"/vaddr":6443354816,"@id":"??_C@_0BD@MPBBEOLM@D3DKMTShareObjects@"}
-{"/rva":931944,"/size":0,"/vaddr":6443382888,"@id":"??_C@_0P@NIOINOK@ASTC_6X6_UNORM@"}
-{"/rva":997728,"/size":0,"/vaddr":6443448672,"@id":"??_C@_1BK@OCJLMIBB@?$AAI?$AAn?$AAt?$AAe?$AAr?$AAn?$AAa?$AAl?$AAN?$AAa?$AAm?$AAe@"}
+{"/rva":931976,"/size":0,"/vaddr":6443382920,"@id":"??_C@_0P@NIOINOK@ASTC_6X6_UNORM@"}
+{"/rva":997696,"/size":0,"/vaddr":6443448640,"@id":"??_C@_1BK@OCJLMIBB@?$AAI?$AAn?$AAt?$AAe?$AAr?$AAn?$AAa?$AAl?$AAN?$AAa?$AAm?$AAe@"}
 {"/rva":366744,"/size":312,"/vaddr":6442817688,"@id":"?CreatePresentLimitSemaphore@@YAJPEAPEAX@Z"}
 {"/rva":200352,"/size":464,"/vaddr":6442651296,"@id":"?DetachDetours@@YAJAEBV?$vector@W4DXGI_DETOUR_CALL_ID@@V?$allocator@W4DXGI_DETOUR_CALL_ID@@@std@@@std@@@Z"}
 {"/rva":662904,"/size":236,"/vaddr":6443113848,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_IdSwapChainUserModeSync@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}

@@ -3,11 +3,11 @@
 {"/rva":191492,"/size":364,"/vaddr":6442642436,"@id":"??0CLazyModule@@QEAA@XZ"}
 {"/rva":262604,"/size":44,"/vaddr":6442713548,"@id":"??1RawUsageIndex@details_abi@wil@@QEAA@XZ"}
 {"/rva":739624,"/size":0,"/vaddr":6443190568,"@id":"??4?$unique_refcntptr@UID3D11PixelShader@@$0A@@@QEAAPEAUID3D11PixelShader@@AEAV?$CComPtr@UID3D11PixelShader@@@ATL@@@Z"}
-{"/rva":993096,"/size":0,"/vaddr":6443444040,"@id":"??_C@_0BM@NAPNPPEH@NtOpenKey?5failed?5?$CFx?5for?5?$CFws@"}
-{"/rva":999432,"/size":0,"/vaddr":6443450376,"@id":"??_C@_0CA@ECIAAMCP@AslpFileGetChecksum?5failed?5?$FL?$CFx?$FN@"}
-{"/rva":946776,"/size":0,"/vaddr":6443397720,"@id":"??_C@_0DL@BADHBGPO@RtlDosPathNameToNtPathName_U_Wi@"}
-{"/rva":930896,"/size":0,"/vaddr":6443381840,"@id":"??_C@_0N@CNECHDLM@B5G6R5_UNORM@"}
-{"/rva":931048,"/size":0,"/vaddr":6443381992,"@id":"??_C@_0O@IGGGPHEM@BC6H_TYPELESS@"}
+{"/rva":993072,"/size":0,"/vaddr":6443444016,"@id":"??_C@_0BM@NAPNPPEH@NtOpenKey?5failed?5?$CFx?5for?5?$CFws@"}
+{"/rva":999552,"/size":0,"/vaddr":6443450496,"@id":"??_C@_0CA@ECIAAMCP@AslpFileGetChecksum?5failed?5?$FL?$CFx?$FN@"}
+{"/rva":946752,"/size":0,"/vaddr":6443397696,"@id":"??_C@_0DL@BADHBGPO@RtlDosPathNameToNtPathName_U_Wi@"}
+{"/rva":930848,"/size":0,"/vaddr":6443381792,"@id":"??_C@_0N@CNECHDLM@B5G6R5_UNORM@"}
+{"/rva":931072,"/size":0,"/vaddr":6443382016,"@id":"??_C@_0O@IGGGPHEM@BC6H_TYPELESS@"}
 {"/rva":920872,"/size":0,"/vaddr":6443371816,"@id":"??_C@_19BDAJEHDN@?$AAo?$AAp?$AAe?$AAn@"}
 {"/rva":904520,"/size":0,"/vaddr":6443355464,"@id":"??_C@_1CA@FACHHHED@?$AAD?$AAX?$AAE?$AAn?$AAa?$AAb?$AAl?$AAe?$AAC?$AAa?$AAp?$AAt?$AAu?$AAr?$AAe@"}
 {"/rva":87272,"/size":648,"/vaddr":6442538216,"@id":"?GetDirectFlipAddRefedOutput@CDXGISwapChain@@IEAA?AV?$CComPtr@UIDXGIOutput@@@ATL@@XZ"}
@@ -32,7 +32,7 @@
 {"/rva":882248,"/size":0,"/vaddr":6443333192,"@id":"__imp_CreateEventExW"}
 {"/rva":1164576,"/size":0,"/vaddr":6443615520,"@id":"__imp_UnhookWindowsHookEx"}
 {"/rva":458328,"/size":18,"/vaddr":6442909272,"@id":"__imp_load_GetWindow"}
-{"/rva":1001000,"/size":0,"/vaddr":6443451944,"@id":"__real@41f80000"}
+{"/rva":1000968,"/size":0,"/vaddr":6443451912,"@id":"__real@41f80000"}
 {"/rva":439724,"/size":28,"/vaddr":6442890668,"@id":"__scrt_dllmain_crt_thread_detach"}
 {"/rva":912832,"/size":0,"/vaddr":6443363776,"@id":"__sz_api_ms_win_dx_d3dkmt_l1_1_7_dll"}
 {"/procedure_size":12,"/rva":830798,"/size":12,"/vaddr":6443281742,"@id":"`CDXGIOutput::GetDwmDescImpl'::`1'::dtor$1"}

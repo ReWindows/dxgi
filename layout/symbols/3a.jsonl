@@ -2,9 +2,9 @@
 {"/rva":865416,"/size":0,"/vaddr":6443316360,"@id":"??_7?$CComObject@VCDXGIAdapter@@@ATL@@6BCLockedFactoryChild@@@"}
 {"/rva":862696,"/size":0,"/vaddr":6443313640,"@id":"??_7?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@6BIDXGISwapChain5@@@"}
 {"/rva":874928,"/size":0,"/vaddr":6443325872,"@id":"??_7?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$Implements@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$ITypedEventHandler@PEAVCompositorController@Core@Composition@UI@Windows@@PEAUIInspectable@@@Foundation@Windows@@VFtmBase@23@@23@@WRL@Microsoft@@6B?$ITypedEventHandler@PEAVCompositorController@Core@Composition@UI@Windows@@PEAUIInspectable@@@Foundation@Windows@@@"}
-{"/rva":931200,"/size":0,"/vaddr":6443382144,"@id":"??_C@_04PIKBGFGC@NV12@"}
-{"/rva":999376,"/size":0,"/vaddr":6443450320,"@id":"??_C@_0BF@KONLMBL@File?5mapping?5invalid@"}
-{"/rva":934072,"/size":0,"/vaddr":6443385016,"@id":"??_C@_0BK@NAPJEBPJ@D3DKMTOpenAdapterFromLuid@"}
+{"/rva":931164,"/size":0,"/vaddr":6443382108,"@id":"??_C@_04PIKBGFGC@NV12@"}
+{"/rva":999160,"/size":0,"/vaddr":6443450104,"@id":"??_C@_0BF@KONLMBL@File?5mapping?5invalid@"}
+{"/rva":934104,"/size":0,"/vaddr":6443385048,"@id":"??_C@_0BK@NAPJEBPJ@D3DKMTOpenAdapterFromLuid@"}
 {"/rva":897552,"/size":0,"/vaddr":6443348496,"@id":"??_C@_0HB@JCFNLBKN@CheckMultiplaneOverlaySupportIn@"}
 {"/rva":909536,"/size":0,"/vaddr":6443360480,"@id":"??_C@_1EC@JIJBPKFM@?$AAa?$AAp?$AAi?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAc?$AAo?$AAr?$AAe@"}
 {"/rva":139312,"/size":352,"/vaddr":6442590256,"@id":"?EnumOutputs2@CDXGIAdapter@@UEAAJIIPEAPEAUIDXGIOutput@@@Z"}

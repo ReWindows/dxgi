@@ -2,7 +2,7 @@
 {"/rva":923392,"/size":0,"/vaddr":6443374336,"@id":"??$guid_v@UIApartmentShutdown@@@impl@winrt@@3Uguid@2@B"}
 {"/rva":416572,"/size":0,"/vaddr":6442867516,"@id":"??1?$ComPtr@UIVisual2@Composition@UI@Windows@@@WRL@Microsoft@@QEAA@XZ"}
 {"/rva":526444,"/size":52,"/vaddr":6442977388,"@id":"??1?$implements_delegate@UAsyncActionCompletedHandler@Foundation@Windows@winrt@@V<lambda_dc4921c5914f1dac0ac69065375e73ef>@@@impl@winrt@@QEAA@XZ"}
-{"/rva":931680,"/size":0,"/vaddr":6443382624,"@id":"??_C@_0BE@LPHNIDFH@ASTC_4X4_UNORM_SRGB@"}
+{"/rva":931632,"/size":0,"/vaddr":6443382576,"@id":"??_C@_0BE@LPHNIDFH@ASTC_4X4_UNORM_SRGB@"}
 {"/rva":894216,"/size":0,"/vaddr":6443345160,"@id":"??_C@_0CO@BMBOKJAJ@Unexpected?5error?5while?5querying@"}
 {"/rva":898344,"/size":0,"/vaddr":6443349288,"@id":"??_C@_0DE@CJFIKLJI@RtlUnregisterFeatureConfigurati@"}
 {"/rva":908064,"/size":0,"/vaddr":6443359008,"@id":"??_C@_1EM@HAHCIFAE@?$AAD?$AAX?$AAG?$AA?3?$AAP?$AAC?$AAI?$AA_?$AAV?$AAE?$AAN?$AA_?$AA?$CF?$AA0?$AA4@"}

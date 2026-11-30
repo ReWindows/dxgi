@@ -29,7 +29,7 @@
 {"/rva":904040,"/size":0,"/vaddr":6443354984,"@id":"IDXGISwapChain_GetFrameStatistics_Stop"}
 {"/rva":898216,"/size":0,"/vaddr":6443349160,"@id":"IDXGISwapChain_GetFullscreenState_Stop"}
 {"/rva":479400,"/size":512,"/vaddr":6442930344,"@id":"TargetStatsFromFrameId"}
-{"/rva":934152,"/size":0,"/vaddr":6443385096,"@id":"_GUID_6007896c_3244_4afd_bf18_a6d3beda5023"}
+{"/rva":934136,"/size":0,"/vaddr":6443385080,"@id":"_GUID_6007896c_3244_4afd_bf18_a6d3beda5023"}
 {"/rva":443036,"/size":68,"/vaddr":6442893980,"@id":"_RTC_Initialize"}
 {"/rva":1077976,"/size":0,"/vaddr":6443528920,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_shlwapi_winrt_storage_l1_1_1_dll"}
 {"/rva":1086564,"/size":0,"/vaddr":6443537508,"@id":"__IMPORT_DESCRIPTOR_win32u"}

@@ -5,8 +5,8 @@
 {"/rva":317360,"/size":0,"/vaddr":6442768304,"@id":"??1?$CComPtr@UIDXGISwapChain@@@ATL@@QEAA@XZ"}
 {"/rva":527604,"/size":84,"/vaddr":6442978548,"@id":"??4?$ComPtr@UIDCompositionVisual@@@WRL@Microsoft@@QEAAAEAV012@AEBV012@@Z"}
 {"/rva":416512,"/size":16,"/vaddr":6442867456,"@id":"??R?$_Conditionally_enabled_hash@_K$00@std@@SA_KAEB_K@Z"}
-{"/rva":992240,"/size":0,"/vaddr":6443443184,"@id":"??_C@_0CJ@LBFEAJKD@RtlAppendUnicodeStringBuffer?5fa@"}
-{"/rva":942800,"/size":0,"/vaddr":6443393744,"@id":"??_C@_0CM@KOHDMKOG@SdbpGetMergeRedirectPathInterna@"}
+{"/rva":992400,"/size":0,"/vaddr":6443443344,"@id":"??_C@_0CJ@LBFEAJKD@RtlAppendUnicodeStringBuffer?5fa@"}
+{"/rva":942744,"/size":0,"/vaddr":6443393688,"@id":"??_C@_0CM@KOHDMKOG@SdbpGetMergeRedirectPathInterna@"}
 {"/rva":911712,"/size":0,"/vaddr":6443362656,"@id":"??_C@_1EA@OELINOLL@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAn?$AAt?$AAu?$AAs@"}
 {"/rva":750416,"/size":48,"/vaddr":6443201360,"@id":"?GetDescExt@CSREffectDx12@@UEBA?AUDIRECTSR_EXT_EXTENDED_DESC@@XZ"}
 {"/rva":511056,"/size":0,"/vaddr":6442962000,"@id":"?GetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGILightweightDevice@@@@UEAAJAEBU_GUID@@PEAIPEAX@Z"}

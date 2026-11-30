@@ -4,7 +4,7 @@
 {"/rva":468868,"/size":28,"/vaddr":6442919812,"@id":"??1invalid_argument@std@@UEAA@XZ"}
 {"/rva":527524,"/size":12,"/vaddr":6442978468,"@id":"??1promise_type@?$coroutine_traits@UIAsyncAction@Foundation@Windows@winrt@@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@experimental@std@@UEAA@XZ"}
 {"/rva":865576,"/size":0,"/vaddr":6443316520,"@id":"??_7?$CComObject@VCDXGIOutput@@@ATL@@6B?$CLockedIndirectFactoryChild@VCDXGIAdapter@@@@@"}
-{"/rva":968704,"/size":0,"/vaddr":6443419648,"@id":"??_C@_0BF@HKCMDECO@AutoSR?4LoadTestSRExt@"}
+{"/rva":968760,"/size":0,"/vaddr":6443419704,"@id":"??_C@_0BF@HKCMDECO@AutoSR?4LoadTestSRExt@"}
 {"/rva":925664,"/size":0,"/vaddr":6443376608,"@id":"??_C@_0FC@OGNDPHJB@CheckMultiplaneOverlaySupportIn@"}
 {"/rva":911248,"/size":0,"/vaddr":6443362192,"@id":"??_C@_1EC@BCDEIFMB@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAn?$AAt?$AAu?$AAs@"}
 {"/rva":385200,"/size":48,"/vaddr":6442836144,"@id":"?AddRef@?$CComCachedTearOffObject@VCDXGISwapChainDWMLegacy@@@ATL@@UEAAKXZ"}

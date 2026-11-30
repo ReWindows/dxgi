@@ -6,7 +6,7 @@
 {"/rva":917040,"/size":0,"/vaddr":6443367984,"@id":"??_C@_0BG@JNNEFMPH@HDR?9SDR?5quirk?5applied@"}
 {"/rva":922264,"/size":0,"/vaddr":6443373208,"@id":"??_C@_17LGGGMOOB@?$AA?$CF?$AAh?$AAs@"}
 {"/rva":900856,"/size":0,"/vaddr":6443351800,"@id":"??_C@_1BE@LPJLIEJJ@?$AAa?$AAc?$AAr?$AAe?$AAs?$AA?4?$AAd?$AAl?$AAl@"}
-{"/rva":990992,"/size":0,"/vaddr":6443441936,"@id":"??_C@_1BE@MJECBGNO@?$AA?2?$AAS?$AAy?$AAs?$AAW?$AAO?$AAW?$AA6?$AA4@"}
+{"/rva":991032,"/size":0,"/vaddr":6443441976,"@id":"??_C@_1BE@MJECBGNO@?$AA?2?$AAS?$AAy?$AAs?$AAW?$AAO?$AAW?$AA6?$AA4@"}
 {"/rva":898848,"/size":0,"/vaddr":6443349792,"@id":"??_C@_1CE@NMBJJGCH@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
 {"/rva":528128,"/size":80,"/vaddr":6442979072,"@id":"??_G?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$Implements@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$ITypedEventHandler@PEAVCompositorController@Core@Composition@UI@Windows@@PEAUIInspectable@@@Foundation@Windows@@VFtmBase@23@@23@@WRL@Microsoft@@UEAAPEAXI@Z"}
 {"/rva":532576,"/size":48,"/vaddr":6442983520,"@id":"?DisconnectObject@FtmBase@WRL@Microsoft@@UEAAJK@Z"}
@@ -26,7 +26,7 @@
 {"/rva":882240,"/size":0,"/vaddr":6443333184,"@id":"__imp_InitializeCriticalSection"}
 {"/rva":883952,"/size":0,"/vaddr":6443334896,"@id":"__imp_RtlInitString"}
 {"/rva":882824,"/size":0,"/vaddr":6443333768,"@id":"__imp__o_free"}
-{"/rva":1000948,"/size":0,"/vaddr":6443451892,"@id":"__real@3f000000"}
+{"/rva":1000916,"/size":0,"/vaddr":6443451860,"@id":"__real@3f000000"}
 {"/procedure_size":12,"/rva":829774,"/size":12,"/vaddr":6443280718,"@id":"`CDXGIFactory::CreateOutputFromHandle'::`1'::dtor$1"}
 {"/procedure_size":19,"/rva":830140,"/size":19,"/vaddr":6443281084,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$3"}
 {"/procedure_size":12,"/rva":827979,"/size":12,"/vaddr":6443278923,"@id":"`CLazyModule::InsertSwapChain'::`1'::dtor$1"}
