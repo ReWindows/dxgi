@@ -1,10 +1,13 @@
 {"@id":"??$_Erase_tree@V?$allocator@U?$_Tree_node@U?$pair@$$CBKV?$function@$$A6AXXZ@std@@@std@@PEAX@std@@@std@@@?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBKV?$function@$$A6AXXZ@std@@@std@@@std@@@std@@QEAAXAEAV?$allocator@U?$_Tree_node@U?$pair@$$CBKV?$function@$$A6AXXZ@std@@@std@@PEAX@std@@@1@PEAU?$_Tree_node@U?$pair@$$CBKV?$function@$$A6AXXZ@std@@@std@@PEAX@1@@Z","symbol_ids":["??$_Erase_tree@V?$allocator@U?$_Tree_node@U?$pair@$$CBKV?$function@$$A6AXXZ@std@@@std@@PEAX@std@@@std@@@?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBKV?$function@$$A6AXXZ@std@@@std@@@std@@@std@@QEAAXAEAV?$allocator@U?$_Tree_node@U?$pair@$$CBKV?$function@$$A6AXXZ@std@@@std@@PEAX@std@@@1@PEAU?$_Tree_node@U?$pair@$$CBKV?$function@$$A6AXXZ@std@@@std@@PEAX@1@@Z"]}
-{"@id":"?AddRef@?$CComObject@VCDXGIAdapter@@@ATL@@WLA@EAAKXZ","symbol_ids":["?AddRef@?$CComObject@VCDXGIAdapter@@@ATL@@WLA@EAAKXZ","?AddRef@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@WLA@EAAKXZ","?AddRef@?$CComObject@VCDXGIOutput@@@ATL@@WLA@EAAKXZ"]}
+{"@id":"?ClearResolutionFilterQuirks@CModule@@QEAAJXZ","symbol_ids":["?ClearResolutionFilterQuirks@CModule@@QEAAJXZ"]}
 {"@id":"?CreateSharedHandleInternal@CD3D12Resource@@UEAAJPEBU_SECURITY_ATTRIBUTES@@KPEBGPEAPEAX@Z","symbol_ids":["?CreateSharedHandleInternal@CD3D12Resource@@UEAAJPEBU_SECURITY_ATTRIBUTES@@KPEBGPEAPEAX@Z"]}
 {"@id":"?SetMaximumFrameLatency@CDXGISwapChain@@UEAAJI@Z","symbol_ids":["?SetMaximumFrameLatency@CDXGISwapChain@@UEAAJI@Z"]}
 {"@id":"?SetOrdinalAndTakeRef@CDXGIAdapter@@QEAAXIPEAVCDXGIFactory@@PEAUHINSTANCE__@@@Z","symbol_ids":["?SetOrdinalAndTakeRef@CDXGIAdapter@@QEAAXIPEAVCDXGIFactory@@PEAUHINSTANCE__@@@Z"]}
 {"@id":"?what@ResultException@wil@@UEBAPEBDXZ","symbol_ids":["?what@ResultException@wil@@UEBAPEBDXZ"]}
+{"@id":"DetourTransactionCommit","symbol_ids":["DetourTransactionCommit"]}
 {"@id":"SdbpGetMappedTagData","symbol_ids":["SdbpGetMappedTagData"]}
 {"@id":"SdbpGetPathAppPatch","symbol_ids":["SdbpGetPathAppPatch"]}
 {"@id":"__imp_load_GetMonitorInfoW","symbol_ids":["__imp_load_GetMonitorInfoW"]}
+{"@id":"__imp_load_GetPackageInfo","symbol_ids":["__imp_load_GetPackageInfo"]}
+{"@id":"_guard_dispatch_icall","symbol_ids":["_guard_dispatch_icall"]}
 {"@id":"`dynamic initializer for 'g_Module''","symbol_ids":["`dynamic initializer for 'g_Module''"]}

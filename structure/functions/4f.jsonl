@@ -1,5 +1,8 @@
-{"@id":"<lambda_bec204ad8990658612c367a265bb9869>::operator()","symbol_ids":["<lambda_bec204ad8990658612c367a265bb9869>::operator()"]}
+{"@id":"??$_Construct@$01PEBG@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEAAXQEBG_K@Z","symbol_ids":["??$_Construct@$01PEBG@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEAAXQEBG_K@Z"]}
+{"@id":"??$_Emplace_reallocate@W4DXGI_DETOUR_CALL_ID@@@?$vector@W4DXGI_DETOUR_CALL_ID@@V?$allocator@W4DXGI_DETOUR_CALL_ID@@@std@@@std@@AEAAPEAW4DXGI_DETOUR_CALL_ID@@QEAW42@$$QEAW42@@Z","symbol_ids":["??$_Emplace_reallocate@W4DXGI_DETOUR_CALL_ID@@@?$vector@W4DXGI_DETOUR_CALL_ID@@V?$allocator@W4DXGI_DETOUR_CALL_ID@@@std@@@std@@AEAAPEAW4DXGI_DETOUR_CALL_ID@@QEAW42@$$QEAW42@@Z"]}
+{"@id":"??0CETWEvent_IDXGIAdapter_CheckInterfaceSupport@@QEAA@PEAXAEBU_GUID@@PEB_J@Z","symbol_ids":["??0CETWEvent_IDXGIAdapter_CheckInterfaceSupport@@QEAA@PEAXAEBU_GUID@@PEB_J@Z"]}
 {"@id":"??0CETWEvent_IDXGISwapChain_GetContainingOutput@@QEAA@PEAXPEBQEAUIDXGIOutput@@@Z","symbol_ids":["??0CETWEvent_IDXGISwapChain_GetContainingOutput@@QEAA@PEAXPEBQEAUIDXGIOutput@@@Z"]}
+{"@id":"??1?$unique_ptr@XUvirtualalloc_deleter@wil@@@wistd@@QEAA@XZ","symbol_ids":["??1?$unique_ptr@XUvirtualalloc_deleter@wil@@@wistd@@QEAA@XZ"]}
 {"@id":"?DriverSupportsOverlays@CD3D12Device@@UEAAHXZ","symbol_ids":["?DriverSupportsOverlays@CD3D12Device@@UEAAHXZ"]}
 {"@id":"?EnumWarpAdapter@CDXGIFactory@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?EnumWarpAdapter@CDXGIFactory@@UEAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?GetDesc@CSourceBitsExistingDXGISurface@@UEAAXPEAUDXGI_SURFACE_DESC@@@Z","symbol_ids":["?GetDesc@CSourceBitsExistingDXGISurface@@UEAAXPEAUDXGI_SURFACE_DESC@@@Z"]}
@@ -7,6 +10,4 @@
 {"@id":"SdbpCheckMatchingWildcardFiles","symbol_ids":["SdbpCheckMatchingWildcardFiles"]}
 {"@id":"__imp_load_DispatchMessageA","symbol_ids":["__imp_load_DispatchMessageA"]}
 {"@id":"__scrt_fastfail","symbol_ids":["__scrt_fastfail"]}
-{"@id":"`CDXGIAdapter::RegisterHardwareContentProtectionTeardownStatusEvent'::`1'::dtor$6","symbol_ids":["`CDXGIAdapter::RegisterHardwareContentProtectionTeardownStatusEvent'::`1'::dtor$6"]}
-{"@id":"`CDXGIFactory::GetDeviceAdapter'::`1'::dtor$1","symbol_ids":["`CDXGIFactory::GetDeviceAdapter'::`1'::dtor$1","`RetrieveKMTHandle'::`1'::dtor$1"]}
 {"@id":"`TComObject<CD3D12Device>::CreateInstance'::`1'::dtor$3","symbol_ids":["`TComObject<CD3D12Device>::CreateInstance'::`1'::dtor$3"]}

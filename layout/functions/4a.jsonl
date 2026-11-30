@@ -1,9 +1,15 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":338320,"/size":20,"@id":"??$EqualDMF@$0A@@@YA_NAEBUCDXGIEnumeratedMode@@0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":142716,"/size":34,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0MAAAAAAN@@@V?$Valid@$0MAAAACLG@@@V?$Valid@$0MAAAAACC@@@V?$Valid@$0MABOADAE@@@V?$Valid@$0MABOADEC@@@V?$Valid@$0MABOADDJ@@@VNoOp@@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@@@@@YAII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":186432,"/size":32,"@id":"?AddRef@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@W7EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":441248,"/size":48,"@id":"?SetPrivateDataInterface@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter4@@@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":529066,"/size":12,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$12"}
-{"/cfg_edges":[],"/instructions":[],"/rva":424555,"/size":49,"@id":"`CDXGIFactory::CreateIndirectSwapChainImpl'::`1'::catch$10"}
-{"/cfg_edges":[],"/instructions":[],"/rva":194322,"/size":12,"@id":"`CPaperWhiteBrightnessListener::CPaperWhiteBrightnessListener'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":201504,"/size":12,"@id":"`dynamic atexit destructor for 'CPaperWhiteBrightnessListener::s_Singleton''"}
-{"/cfg_edges":[],"/instructions":[],"/rva":350670,"/size":44,"@id":"`std::vector<CDXGIEnumeratedMode,std::allocator<CDXGIEnumeratedMode> >::_Emplace_reallocate<CDXGIEnumeratedMode>'::`1'::catch$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":369440,"/size":20,"@id":"??$EqualDMF@$0A@@@YA_NAEBUCDXGIEnumeratedMode@@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":355252,"/size":60,"@id":"??$_Uninitialized_value_construct_n@V?$allocator@U_D3DKMT_ADAPTERINFO@@@std@@@std@@YAPEAU_D3DKMT_ADAPTERINFO@@PEAU1@_KAEAV?$allocator@U_D3DKMT_ADAPTERINFO@@@0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":190812,"/size":92,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0MAAAAAAN@@@V?$Valid@$0MAAAACLG@@@V?$Valid@$0MAAAAACC@@@V?$Valid@$0MABOADAE@@@V?$Valid@$0MABOADEC@@@V?$Valid@$0MABOADDJ@@@VNoOp@@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@@@@@YAII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":537344,"/size":16,"@id":"?AddRef@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@W7EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":457488,"/size":48,"@id":"?CopyBytesPrefix@CDetourDis@@IEAAPEAEPEBUCOPYENTRY@1@PEAE1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":677964,"/size":164,"@id":"?LogOnceRenderMode@CShaderRenderPass@SREffectRenderPassDx12@@AEAAXW4AUTOSR_RENDER_MODE@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":549312,"/size":32,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WKA@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":549984,"/size":32,"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@WLA@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":551536,"/size":48,"@id":"?SetPrivateDataInterface@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter4@@@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":467663,"/size":139,"@id":"__imp_load_WriteUserGlobalSetting"}
+{"/cfg_edges":[],"/instructions":[],"/rva":730950,"/size":19,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$12"}
+{"/cfg_edges":[],"/instructions":[],"/rva":727936,"/size":30,"@id":"`CDXGIAdapter::RegisterVideoMemoryBudgetChangeNotificationEvent'::`1'::catch$6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":725147,"/size":46,"@id":"`CDXGIFactory::CreateIndirectSwapChainImpl'::`1'::catch$10"}
+{"/cfg_edges":[],"/instructions":[],"/rva":724884,"/size":12,"@id":"`CDelegatingUseCountedObject<CD3D12Resource>::CDelegatingUseCountedObject<CD3D12Resource>'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":391808,"/size":12,"@id":"`dynamic atexit destructor for 'CPaperWhiteBrightnessListener::s_Singleton''"}

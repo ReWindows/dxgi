@@ -1,13 +1,11 @@
 {"@id":"??$UnspecifiedDMF@$03@@YA_NAEBVCDXGIModeDesc@@@Z","symbol_ids":["??$UnspecifiedDMF@$03@@YA_NAEBVCDXGIModeDesc@@@Z"]}
 {"@id":"??1LockOwnerLock@@QEAA@XZ","symbol_ids":["??1LockOwnerLock@@QEAA@XZ"]}
-{"@id":"?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WNI@EAAKXZ","symbol_ids":["?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WNI@EAAKXZ"]}
 {"@id":"?CreateFence@CD3D12Device@@UEAAJ_KIPEAPEAUIDXGIFenceInternal@@@Z","symbol_ids":["?CreateFence@CD3D12Device@@UEAAJ_KIPEAPEAUIDXGIFenceInternal@@@Z"]}
-{"@id":"?SetPrivateData@CDXGISwapChain@@WKI@EAAJAEBU_GUID@@IPEBX@Z","symbol_ids":["?SetPrivateData@CDXGISwapChain@@WKI@EAAJAEBU_GUID@@IPEBX@Z"]}
-{"@id":"?SetPrivateDataHelper@?$CDXGIUseCountedObjectImpl@UILockOwner@@UIDXGISwapChain4@@@@IEAAJAEBU_GUID@@IPEBXI@Z","symbol_ids":["?SetPrivateDataHelper@?$CDXGIUseCountedObjectImpl@UILockOwner@@UIDXGISwapChain4@@@@IEAAJAEBU_GUID@@IPEBXI@Z","CDXGIUseCountedObjectImpl<ILockOwner,IDXGISwapChain4>::SetPrivateDataHelper"]}
+{"@id":"?Log_GetLastErrorIfFalseMsg@in1diag3@details@wil@@YA_NPEAXIPEBD_N1ZZ","symbol_ids":["?Log_GetLastErrorIfFalseMsg@in1diag3@details@wil@@YA_NPEAXIPEBD_N1ZZ"]}
+{"@id":"?SetPrivateDataHelper@?$CDXGIUseCountedObjectImpl@UILockOwner@@UIDXGISwapChain4@@@@IEAAJAEBU_GUID@@IPEBXI@Z","symbol_ids":["?SetPrivateDataHelper@?$CDXGIUseCountedObjectImpl@UILockOwner@@UIDXGISwapChain4@@@@IEAAJAEBU_GUID@@IPEBXI@Z"]}
 {"@id":"?SetPrivateDataInterface@?$CDXGIUseCountedObjectImpl@UILockOwner@@UIDXGIIndirectSwapChain@@@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z","symbol_ids":["?SetPrivateDataInterface@?$CDXGIUseCountedObjectImpl@UILockOwner@@UIDXGIIndirectSwapChain@@@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"]}
 {"@id":"?_FailFast_GetLastError@in1diag3@details@wil@@YAXPEAXIPEBD@Z","symbol_ids":["?_FailFast_GetLastError@in1diag3@details@wil@@YAXPEAXIPEBD@Z"]}
+{"@id":"DetourAttach","symbol_ids":["DetourAttach"]}
 {"@id":"_aligned_malloc","symbol_ids":["_aligned_malloc","_o__aligned_malloc"]}
-{"@id":"`CDXGIFactory::CreateSwapChainForHwndImpl'::`1'::dtor$2","symbol_ids":["`CDXGIFactory::CreateSwapChainForHwndImpl'::`1'::dtor$2"]}
 {"@id":"`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::catch$27","symbol_ids":["`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::catch$27"]}
-{"@id":"`CLazyModule::DCompositionInfo::UpdateComposition'::`1'::dtor$3","symbol_ids":["`CLazyModule::DCompositionInfo::UpdateComposition'::`1'::dtor$3"]}
 {"@id":"`CMTUseCountedObject<CDXGIIndirectSwapChain>::CMTUseCountedObject<CDXGIIndirectSwapChain>'::`1'::dtor$0","symbol_ids":["`CMTUseCountedObject<CDXGIIndirectSwapChain>::CMTUseCountedObject<CDXGIIndirectSwapChain>'::`1'::dtor$0"]}

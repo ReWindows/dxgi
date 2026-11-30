@@ -1,9 +1,11 @@
+{"@id":"<lambda_7d08c9e141bab4f1070d8a6da5c829f1>::operator()","symbol_ids":["<lambda_7d08c9e141bab4f1070d8a6da5c829f1>::operator()"]}
 {"@id":"??$StretchScanline@$0BM@$0BM@@@YAXPEAEII0II@Z","symbol_ids":["??$StretchScanline@$0BM@$0BM@@@YAXPEAEII0II@Z","??$StretchScanline@$0BM@$0BN@@@YAXPEAEII0II@Z","??$StretchScanline@$0BN@$0BM@@@YAXPEAEII0II@Z","??$StretchScanline@$0BN@$0BN@@@YAXPEAEII0II@Z"]}
 {"@id":"??$_Resize_reallocate@I@?$vector@IV?$allocator@I@std@@@std@@AEAAX_KAEBI@Z","symbol_ids":["??$_Resize_reallocate@I@?$vector@IV?$allocator@I@std@@@std@@AEAAX_KAEBI@Z"]}
-{"@id":"??1CETWEvent_IDXGISwapChain_GetDesc@@QEAA@XZ","symbol_ids":["??1CETWEvent_IDXGISwapChain_GetDesc@@QEAA@XZ","CETWEvent_IDXGISwapChain_GetDesc::~CETWEvent_IDXGISwapChain_GetDesc"]}
-{"@id":"??1heap_buffer@details_abi@wil@@QEAA@XZ","symbol_ids":["??1heap_buffer@details_abi@wil@@QEAA@XZ"]}
+{"@id":"??1CETWEvent_IDXGISwapChain_GetDesc@@QEAA@XZ","symbol_ids":["??1CETWEvent_IDXGISwapChain_GetDesc@@QEAA@XZ"]}
 {"@id":"?IsNonSequenceConsumer@CDXGIIndirectSwapChain@@AEAA_NXZ","symbol_ids":["?IsNonSequenceConsumer@CDXGIIndirectSwapChain@@AEAA_NXZ"]}
-{"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@WKI@EAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@WKI@EAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"SdbGuestHostArchsToRuntimePlatformFlag","symbol_ids":["SdbGuestHostArchsToRuntimePlatformFlag"]}
+{"@id":"SysStringLen","symbol_ids":["SysStringLen","WINRT_IMPL_SysStringLen"]}
 {"@id":"__scrt_stub_for_is_c_termination_complete","symbol_ids":["__scrt_stub_for_is_c_termination_complete","_is_c_termination_complete"]}
+{"@id":"`CDXGIFactory::FinalConstruct'::`1'::catch$5","symbol_ids":["`CDXGIFactory::FinalConstruct'::`1'::catch$5"]}
 {"@id":"`CMTUseCountedObject<CDXGIIndirectSwapChain>::CMTUseCountedObject<CDXGIIndirectSwapChain>'::`1'::dtor$1","symbol_ids":["`CMTUseCountedObject<CDXGIIndirectSwapChain>::CMTUseCountedObject<CDXGIIndirectSwapChain>'::`1'::dtor$1"]}
+{"@id":"`FullscreenWatchdogThreadWorker'::`1'::dtor$8","symbol_ids":["`FullscreenWatchdogThreadWorker'::`1'::dtor$8"]}

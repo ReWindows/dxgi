@@ -1,7 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":332532,"/size":92,"@id":"??1_com_error@@UEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":184080,"/size":32,"@id":"?QueryInterface@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@WLA@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":171723,"/size":139,"@id":"__imp_load_CoCreateFreeThreadedMarshaler"}
-{"/cfg_edges":[],"/instructions":[],"/rva":168386,"/size":18,"@id":"__imp_load_GetWindowRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":482727,"/size":12,"@id":"`CDXGISwapChain::SetDecodeBuffer'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":198220,"/size":12,"@id":"`CDXGISwapChain::UnbindFromDwm'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":405646,"/size":30,"@id":"`CModule::SDKLoadLibraryW'::`1'::catch$74"}
+{"/cfg_edges":[],"/instructions":[],"/rva":95136,"/size":36,"@id":"??1?$unique_storage@U?$resource_policy@PEAUHINSTANCE__@@P6AHPEAU1@@Z$1?FreeLibrary@@YAH0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":631836,"/size":60,"@id":"??1?$vector@_NV?$allocator@_N@std@@@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":408164,"/size":84,"@id":"??1_com_error@@UEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":652144,"/size":32,"@id":"?GetDesc@CSREffect@@UEAA?AUDXGI_EFFECT_DESC@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":674920,"/size":1668,"@id":"?Initialize@CShaderResourceBuilder@SREffectRenderPassDx12@@QEAAJPEAUID3D12Device4@@PEAUID3D12CommandQueue@@W4DXGI_FORMAT@@IAEBUDSR_SIZE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":482896,"/size":32,"@id":"?QueryInterface@?$CComObject@VCDXGIOutput@@@ATL@@WIA@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":326900,"/size":152,"@id":"?remove@?$list@PEAVCDXGIAdapter@@V?$allocator@PEAVCDXGIAdapter@@@std@@@std@@QEAA@AEBQEAVCDXGIAdapter@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":466394,"/size":18,"@id":"__imp_load_CoCreateFreeThreadedMarshaler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":462526,"/size":18,"@id":"__imp_load_GetWindowRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":724233,"/size":12,"@id":"`CDXGISwapChain::UnbindFromDwm'::`1'::dtor$1"}

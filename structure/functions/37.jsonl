@@ -1,12 +1,10 @@
-{"@id":"??0RawUsageIndex@details_abi@wil@@QEAA@GGW4CountSize@12@G0@Z","symbol_ids":["??0RawUsageIndex@details_abi@wil@@QEAA@GGW4CountSize@12@G0@Z"]}
-{"@id":"??1?$_Hash_vec@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@@std@@@std@@@std@@@std@@@std@@QEAA@XZ","symbol_ids":["??1?$_Hash_vec@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@@std@@@std@@@std@@@std@@@std@@QEAA@XZ"]}
 {"@id":"??1WaitableFence@RenderPassDx12@@QEAA@XZ","symbol_ids":["??1WaitableFence@RenderPassDx12@@QEAA@XZ"]}
-{"@id":"??1WindowClass@@QEAA@XZ","symbol_ids":["??1WindowClass@@QEAA@XZ","WindowClass::~WindowClass"]}
 {"@id":"?AddRef@?$CUseCountedObject@VCD3D12Fence@@@@UEAAKXZ","symbol_ids":["?AddRef@?$CUseCountedObject@VCD3D12Fence@@@@UEAAKXZ"]}
 {"@id":"?AtlCallTermFunc@ATL@@YAXPEAU_ATL_MODULE70@1@@Z","symbol_ids":["?AtlCallTermFunc@ATL@@YAXPEAU_ATL_MODULE70@1@@Z"]}
-{"@id":"?PIXBeginCapture@@YAJIPEAX@Z","symbol_ids":["?PIXBeginCapture@@YAJIPEAX@Z","PIXBeginCapture"]}
 {"@id":"?QueryInterface@?$CComObject@VCDXGIOutputDuplication@@@ATL@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@?$CComObject@VCDXGIOutputDuplication@@@ATL@@UEAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?SetColorSpace1@CDXGISwapChain@@UEAAJW4DXGI_COLOR_SPACE_TYPE@@@Z","symbol_ids":["?SetColorSpace1@CDXGISwapChain@@UEAAJW4DXGI_COLOR_SPACE_TYPE@@@Z"]}
 {"@id":"?SetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGILightweightDevice@@@@UEAAJAEBU_GUID@@IPEBX@Z","symbol_ids":["?SetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGILightweightDevice@@@@UEAAJAEBU_GUID@@IPEBX@Z","?SetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGIOutputDuplication@@@@UEAAJAEBU_GUID@@IPEBX@Z","?SetPrivateData@CDXGIFactory@@UEAAJAEBU_GUID@@IPEBX@Z"]}
-{"@id":"`CDXGIFactory::OnAltEnter'::`1'::dtor$15","symbol_ids":["`CDXGIFactory::OnAltEnter'::`1'::dtor$15"]}
+{"@id":"McTemplateU0pqqZRZRx_EtwEventWriteTransfer","symbol_ids":["McTemplateU0pqqZRZRx_EtwEventWriteTransfer"]}
+{"@id":"__imp_load_QueryDirectXDatabaseConfig","symbol_ids":["__imp_load_QueryDirectXDatabaseConfig"]}
+{"@id":"`CDXGIFactory::OnPrintScreen'::`1'::catch$7","symbol_ids":["`CDXGIFactory::OnPrintScreen'::`1'::catch$7"]}
 {"@id":"`std::_Tree_temp_node<std::allocator<std::_Tree_node<std::pair<unsigned long const ,std::function<void __cdecl(void)> >,void *> > >::_Tree_temp_node<std::allocator<std::_Tree_node<std::pair<unsigned long const ,std::function<void __cdecl(void)> >,void *> > ><std::pair<unsigned long,std::function<void __cdecl(void)> > >'::`1'::dtor$1","symbol_ids":["`std::_Tree_temp_node<std::allocator<std::_Tree_node<std::pair<unsigned long const ,std::function<void __cdecl(void)> >,void *> > >::_Tree_temp_node<std::allocator<std::_Tree_node<std::pair<unsigned long const ,std::function<void __cdecl(void)> >,void *> > ><std::pair<unsigned long,std::function<void __cdecl(void)> > >'::`1'::dtor$1"]}

@@ -1,13 +1,16 @@
-{"/rva":345328,"/size":0,"/vaddr":6442796272,"@id":"??$StretchScanline@$0FH@$0FH@@@YAXPEAEII0II@Z"}
-{"/rva":675992,"/size":0,"/vaddr":6443126936,"@id":"??_7CLockOwner@@6B@"}
-{"/rva":701624,"/size":0,"/vaddr":6443152568,"@id":"??_C@_0BA@DGGOEOBA@Snapped?5Desktop@"}
-{"/rva":726304,"/size":0,"/vaddr":6443177248,"@id":"??_C@_0BH@KJGIKKIM@OsThunkDDISetGammaRamp@"}
-{"/rva":739336,"/size":0,"/vaddr":6443190280,"@id":"??_C@_0BO@BKONLPA@Failed?5to?5get?5the?5database?5id@"}
-{"/procedure_size":158,"/rva":154096,"/size":158,"/vaddr":6442605040,"@id":"CDXGISwapChain::ReleaseHybridFSSurfaces"}
-{"/rva":628416,"/size":120,"/vaddr":6443079360,"@id":"RtlStringCbCopyNW"}
-{"/rva":829672,"/size":0,"/vaddr":6443280616,"@id":"_CTA2?AVbad_alloc@std@@"}
-{"/rva":838160,"/size":0,"/vaddr":6443289104,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-util-l1-1-0"}
-{"/rva":851264,"/size":0,"/vaddr":6443302208,"@id":"__hmod__ext_ms_win_rtcore_gdi_rgn_l1_1_0_dll"}
-{"/rva":897024,"/size":0,"/vaddr":6443347968,"@id":"__imp_CoCreateInstance"}
-{"/procedure_size":12,"/rva":382099,"/size":12,"/vaddr":6442833043,"@id":"`CDXGIOutput::GetOwnerDevice'::`1'::dtor$0"}
-{"/rva":164436,"/size":12,"/vaddr":6442615380,"@id":"memset"}
+{"/rva":490560,"/size":0,"/vaddr":6442941504,"@id":"??$StretchScanline@$0FH@$0FH@@@YAXPEAEII0II@Z"}
+{"/rva":759048,"/size":0,"/vaddr":6443209992,"@id":"??_7CLockOwner@@6B@"}
+{"/rva":802592,"/size":0,"/vaddr":6443253536,"@id":"??_C@_0BA@DGGOEOBA@Snapped?5Desktop@"}
+{"/rva":798728,"/size":0,"/vaddr":6443249672,"@id":"??_C@_0BH@KJGIKKIM@OsThunkDDISetGammaRamp@"}
+{"/rva":817936,"/size":0,"/vaddr":6443268880,"@id":"??_C@_0BO@BKONLPA@Failed?5to?5get?5the?5database?5id@"}
+{"/rva":61872,"/size":32,"/vaddr":6442512816,"@id":"?IsIndirectOutput@CDXGIOutput@@QEAA_NXZ"}
+{"/rva":952448,"/size":0,"/vaddr":6443403392,"@id":"?winrt_activation_handler@@3P6AHPEAXAEBUguid@winrt@@PEAPEAX@_EEA"}
+{"/rva":693148,"/size":120,"/vaddr":6443144092,"@id":"RtlStringCbCopyNW"}
+{"/rva":923640,"/size":0,"/vaddr":6443374584,"@id":"_CTA2?AVbad_alloc@std@@"}
+{"/rva":934836,"/size":0,"/vaddr":6443385780,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-util-l1-1-0"}
+{"/rva":951576,"/size":0,"/vaddr":6443402520,"@id":"__hmod__ext_ms_win_rtcore_gdi_rgn_l1_1_0_dll"}
+{"/rva":1003640,"/size":0,"/vaddr":6443454584,"@id":"__imp_CoCreateInstance"}
+{"/procedure_size":12,"/rva":721782,"/size":12,"/vaddr":6443172726,"@id":"`CDXGIOutput::GetOwnerDevice'::`1'::dtor$0"}
+{"/procedure_size":35,"/rva":371104,"/size":35,"/vaddr":6442822048,"@id":"`dynamic initializer for 's_ConstantBuffer''"}
+{"/procedure_size":56,"/rva":732549,"/size":56,"/vaddr":6443183493,"@id":"`std::vector<wistd::unique_ptr<void,wil::virtualalloc_deleter>,std::allocator<wistd::unique_ptr<void,wil::virtualalloc_deleter> > >::_Emplace_reallocate<wistd::unique_ptr<void,wil::virtualalloc_deleter> >'::`1'::catch$0"}
+{"/rva":448512,"/size":12,"/vaddr":6442899456,"@id":"memset"}

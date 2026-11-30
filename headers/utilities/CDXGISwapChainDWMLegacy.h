@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 32 member(s).
+// Reconstructed from dxgi.dll by Windissect. 33 member(s).
 class CDXGISwapChainDWMLegacy {
 public:
     // Category: Method | Source: PDB Internal
@@ -16,6 +16,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?CheckPresentDurationSupport@CDXGISwapChainDWMLegacy@@UEAAJIPEAI0@Z
     virtual long CheckPresentDurationSupport(unsigned int, unsigned int *, unsigned int *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?ConstructSwapChain@CDXGISwapChainDWMLegacy@@QEAAXAEBUTConstructorArgs@CDXGISwapChain@@@Z
+    void ConstructSwapChain(WindissectOpaque const &);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetBackBufferImplicitRotationCount@CDXGISwapChainDWMLegacy@@UEAAIXZ
     virtual unsigned int GetBackBufferImplicitRotationCount();
@@ -28,7 +31,7 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetContainingOutput@CDXGISwapChainDWMLegacy@@UEAAJPEAPEAUIDXGIOutput@@@Z
     virtual long GetContainingOutput(IDXGIOutput * *);
-    // Category: Accessor | Source: PDB Internal
+    // Category: Accessor | Source: PE Export
     // Symbol: ?GetCurrentBackBufferIndex@CDXGISwapChainDWMLegacy@@UEAAIXZ
     virtual unsigned int GetCurrentBackBufferIndex();
     // Category: Accessor | Source: PDB Internal

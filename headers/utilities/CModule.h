@@ -1,24 +1,52 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 20 member(s).
+// Reconstructed from dxgi.dll by Windissect. 43 member(s).
 class CModule {
+public:
+    class DetourInfo;
+    class DynamicSwitchPreferenceData;
+    class EffectCreationInfo;
 public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?AcquireExclusiveModeMutex@CModule@@QEAAJXZ
     long AcquireExclusiveModeMutex();
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?ApplyModeChangeOnLaunch@CModule@@QEAAJXZ
+    long ApplyModeChangeOnLaunch();
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?ApplyResolutionFilterQuirks@CModule@@QEAAJXZ
+    long ApplyResolutionFilterQuirks();
     // Category: Ctor | Source: PDB Internal
     // Symbol: ??0CModule@@QEAA@XZ
     CModule();
     // Category: Method | Source: PDB Internal
+    // Symbol: ?ClearAllDetours@CModule@@QEAAJXZ
+    long ClearAllDetours();
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?ClearDetour@CModule@@QEAAJW4DXGI_DETOUR_CALL_ID@@@Z
+    long ClearDetour(int);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?ClearResolutionFilterQuirks@CModule@@QEAAJXZ
+    long ClearResolutionFilterQuirks();
+    // Category: Method | Source: PDB Internal
     // Symbol: ?DllMainInt@CModule@@QEAAHPEAUHINSTANCE__@@KPEAX@Z
     int DllMainInt(HINSTANCE__*, unsigned long, void *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?EnsureDetour@CModule@@QEAAJW4DXGI_DETOUR_CALL_ID@@@Z
+    long EnsureDetour(int);
     // Category: Method | Source: PDB Internal
     // Symbol: ?EvaluateBufferUpgradeEligibility@CModule@@QEAA_N_N@Z
     bool EvaluateBufferUpgradeEligibility(bool);
     // Category: Accessor | Source: PDB Internal
+    // Symbol: ?GetPresentEffectsPackageVersion@CModule@@QEAA?AUPACKAGE_VERSION@@XZ
+    PACKAGE_VERSION GetPresentEffectsPackageVersion();
+    // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetUsersAppGPUPreference@CModule@@SA?AW4DXGI_GPU_PREFERENCE@@XZ
     static int GetUsersAppGPUPreference();
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?HandleWindowedSwapEffectUpgradeCompatIssue@CModule@@QEAAXW4WINDOWEDSWAPEFFECTUPGRADE_REASON@@@Z
+    void HandleWindowedSwapEffectUpgradeCompatIssue(int);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?HasAnyHdrOutput@CModule@@QEAA_NXZ
     bool HasAnyHdrOutput();
@@ -26,14 +54,35 @@ public:
     // Symbol: ?InitBufferUpgradeEligibility@CModule@@QEAAXXZ
     void InitBufferUpgradeEligibility();
     // Category: Method | Source: PDB Internal
+    // Symbol: ?InitBuiltInEffects@CModule@@QEAAXXZ
+    void InitBuiltInEffects();
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?InitPresentEffectsDeviceApplicability@CModule@@QEAAXXZ
+    void InitPresentEffectsDeviceApplicability();
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?InitPresentEffectsEligibility@CModule@@QEAAXXZ
+    void InitPresentEffectsEligibility();
+    // Category: Method | Source: PDB Internal
     // Symbol: ?InitWindowedSwapEffectUpgrade@CModule@@QEAAXXZ
     void InitWindowedSwapEffectUpgrade();
     // Category: Method | Source: PDB Internal
-    // Symbol: ?MaximizedWindowedModeFullscreenEnabled@CModule@@QEBA_NAEBUSAdapterDesc@@_N@Z
-    bool MaximizedWindowedModeFullscreenEnabled(SAdapterDesc const &, bool) const;
+    // Symbol: ?InsertFactory@CModule@@QEAAXPEAVCDXGIFactory@@@Z
+    void InsertFactory(CDXGIFactory *);
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?IsPresentEffectsDeviceApplicable@CModule@@QEAA_NW4DXGI_EFFECT_TYPE@@@Z
+    bool IsPresentEffectsDeviceApplicable(int);
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?IsPresentEffectsEnabled@CModule@@QEAA_NW4DXGI_EFFECT_TYPE@@@Z
+    bool IsPresentEffectsEnabled(int);
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?IsPresentEffectsPackagePresent@CModule@@QEBA_NXZ
+    bool IsPresentEffectsPackagePresent() const;
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?IsWindowedSwapEffectUpgradeRequired@CModule@@QEAA_NXZ
+    bool IsWindowedSwapEffectUpgradeRequired();
     // Category: Method | Source: PDB Internal
-    // Symbol: ?MaximizedWindowedModeFullscreenEnabledForGameDVR@CModule@@QEBA_NAEBUSAdapterDesc@@_N@Z
-    bool MaximizedWindowedModeFullscreenEnabledForGameDVR(SAdapterDesc const &, bool) const;
+    // Symbol: ?LoadEffects@CModule@@QEAAJPEBG@Z
+    long LoadEffects(unsigned short const *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?MaximizedWindowedSwapEffectTransition@CModule@@QEBA_NAEBUSAdapterDesc@@@Z
     bool MaximizedWindowedSwapEffectTransition(SAdapterDesc const &) const;
@@ -41,17 +90,41 @@ public:
     // Symbol: ?RecordJournalImpl@CModule@@QEAAXIPEBD_N@Z
     void RecordJournalImpl(unsigned int, char const *, bool);
     // Category: Method | Source: PDB Internal
+    // Symbol: ?RegisterDetourCall@CModule@@QEAAXAEBUDetourCallInfo@@@Z
+    void RegisterDetourCall(DetourCallInfo const &);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?ReleaseModeChangeLock@CModule@@QEAAXXZ
+    void ReleaseModeChangeLock();
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?RemoveFactory@CModule@@QEAAXPEAVCDXGIFactory@@AEA_N@Z
+    void RemoveFactory(CDXGIFactory *, bool &);
+    // Category: Method | Source: PDB Internal
     // Symbol: ?ReportJournal@CModule@@QEAAXXZ
     void ReportJournal();
     // Category: Method | Source: PDB Internal
+    // Symbol: ?RestoreOriginalMode@CModule@@QEAAXXZ
+    void RestoreOriginalMode();
+    // Category: Method | Source: PDB Internal
     // Symbol: ?SDKLoadLibraryW@CModule@@QEAAPEAUHINSTANCE__@@PEBG@Z
     HINSTANCE__* SDKLoadLibraryW(unsigned short const *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?ShouldActivateGraphicsPerformanceMonitor@CModule@@QEBA_NXZ
+    bool ShouldActivateGraphicsPerformanceMonitor() const;
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?TryTakeModeChangeLock@CModule@@QEAA_NXZ
+    bool TryTakeModeChangeLock();
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?UpdateWindowedSwapEffectUpgrade@CModule@@QEAAXPEAUHWND__@@@Z
+    void UpdateWindowedSwapEffectUpgrade(HWND__*);
     // Category: Method | Source: PDB Internal
     // Symbol: ?WindowedSwapEffectUpgradePerAppDisabled@CModule@@QEBA_NXZ
     bool WindowedSwapEffectUpgradePerAppDisabled() const;
     // Category: Method | Source: PDB Internal
     // Symbol: ?WindowedSwapEffectUpgradeWriteApplicableFlag@CModule@@QEAAXXZ
     void WindowedSwapEffectUpgradeWriteApplicableFlag();
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?WriteEffectApplicableFlag@CModule@@QEAAXW4DXGI_EFFECT_TYPE@@@Z
+    void WriteEffectApplicableFlag(int);
     // Category: Dtor | Source: PDB Internal
     // Symbol: ??1CModule@@UEAA@XZ
     virtual ~CModule();

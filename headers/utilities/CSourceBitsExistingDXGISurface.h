@@ -1,12 +1,9 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 8 member(s).
+// Reconstructed from dxgi.dll by Windissect. 7 member(s).
 class CSourceBitsExistingDXGISurface {
 public:
-    // Category: Ctor | Source: PDB Internal
-    // Symbol: ??0CSourceBitsExistingDXGISurface@@QEAA@PEAUIDXGIResource@@W4DXGI_MODE_ROTATION@@@Z
-    CSourceBitsExistingDXGISurface(IDXGIResource *, int);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetDesc@CSourceBitsExistingDXGISurface@@UEAAXPEAUDXGI_SURFACE_DESC@@@Z
     virtual void GetDesc(DXGI_SURFACE_DESC *);

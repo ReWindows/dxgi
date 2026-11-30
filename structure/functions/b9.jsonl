@@ -1,12 +1,19 @@
 {"@id":"<lambda_d254e9632de685c8c421165889285038>::operator()","symbol_ids":["<lambda_d254e9632de685c8c421165889285038>::operator()"]}
 {"@id":"??$Write@U?$_tlgWrapperByVal@$07@@U?$_tlgWrapperByVal@$03@@U?$_tlgWrapperByVal@$00@@U1@U2@U2@U2@U2@U2@U2@U2@U2@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EtwEventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$07@@AEBU?$_tlgWrapperByVal@$03@@AEBU?$_tlgWrapperByVal@$00@@344444444@Z","symbol_ids":["??$Write@U?$_tlgWrapperByVal@$07@@U?$_tlgWrapperByVal@$03@@U?$_tlgWrapperByVal@$00@@U1@U2@U2@U2@U2@U2@U2@U2@U2@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EtwEventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$07@@AEBU?$_tlgWrapperByVal@$03@@AEBU?$_tlgWrapperByVal@$00@@344444444@Z"]}
+{"@id":"??$_Emplace_back_with_unused_capacity@AEBUSAdapterDesc@@@?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@AEAAAEAUSAdapterDesc@@AEBU2@@Z","symbol_ids":["??$_Emplace_back_with_unused_capacity@AEBUSAdapterDesc@@@?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@AEAAAEAUSAdapterDesc@@AEBU2@@Z"]}
 {"@id":"??$_Med3_unchecked@PEAUSAdapterDesc@@U?$less@X@std@@@std@@YAXPEAUSAdapterDesc@@00U?$less@X@0@@Z","symbol_ids":["??$_Med3_unchecked@PEAUSAdapterDesc@@U?$less@X@std@@@std@@YAXPEAUSAdapterDesc@@00U?$less@X@0@@Z"]}
 {"@id":"??0CDXGIOutput@@QEAA@XZ","symbol_ids":["??0CDXGIOutput@@QEAA@XZ"]}
+{"@id":"??1?$CComPtr@UID3D11Device5@@@ATL@@QEAA@XZ","symbol_ids":["??1?$CComPtr@UID3D11Device5@@@ATL@@QEAA@XZ","??1?$CComPtr@UID3D11DeviceContext5@@@ATL@@QEAA@XZ","??1?$CComPtr@UID3D11DeviceContext@@@ATL@@QEAA@XZ","??1?$CComPtr@UID3D12DSRDeviceFactory@@@ATL@@QEAA@XZ","??1?$CComPtr@UID3D12Device3@@@ATL@@QEAA@XZ","??1?$CComPtr@UID3D12Heap@@@ATL@@QEAA@XZ","??1?$CComPtr@UIDSRDevice@@@ATL@@QEAA@XZ","??1?$CComPtr@UIDSRDeviceInternal@@@ATL@@QEAA@XZ","??1?$CComPtr@UIDSRSuperResEngine@@@ATL@@QEAA@XZ","??1?$CComPtr@UIDXGIAdapter@@@ATL@@QEAA@XZ","??1?$CComPtr@UIDXGIFenceInternal@@@ATL@@QEAA@XZ","??1?$CComPtr@UISwapChainEffect@@@ATL@@QEAA@XZ"]}
+{"@id":"?CopyBytesSegment@CDetourDis@@IEAAPEAEPEBUCOPYENTRY@1@PEAE1@Z","symbol_ids":["?CopyBytesSegment@CDetourDis@@IEAAPEAEPEBUCOPYENTRY@1@PEAE1@Z"]}
+{"@id":"?InferBackbufferDimensions@CDXGISwapChain@@IEAAXPEAUHWND__@@PEAI1_N@Z","symbol_ids":["?InferBackbufferDimensions@CDXGISwapChain@@IEAAXPEAUHWND__@@PEAI1_N@Z"]}
+{"@id":"?Initialize@CHDRConverter@@UEAAJQEAX_KPEAX1@Z","symbol_ids":["?Initialize@CHDRConverter@@UEAAJQEAX_KPEAX1@Z"]}
+{"@id":"?LowerBound@RawUsageIndex@details_abi@wil@@AEAAPEAEPEAE_KPEAX1@Z","symbol_ids":["?LowerBound@RawUsageIndex@details_abi@wil@@AEAAPEAEPEAE_KPEAX1@Z"]}
 {"@id":"?SwapBuffers@CDXGISwapChainDWMLegacy@@UEAAJII@Z","symbol_ids":["?SwapBuffers@CDXGISwapChainDWMLegacy@@UEAAJII@Z"]}
 {"@id":"?WilDynamicLoadRaiseFailFastException@details@wil@@YAXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z","symbol_ids":["?WilDynamicLoadRaiseFailFastException@details@wil@@YAXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z"]}
 {"@id":"?ensure@heap_buffer@details_abi@wil@@QEAA_N_K@Z","symbol_ids":["?ensure@heap_buffer@details_abi@wil@@QEAA_N_K@Z"]}
 {"@id":"McTemplateU0pqtpppuq_EtwEventWriteTransfer","symbol_ids":["McTemplateU0pqtpppuq_EtwEventWriteTransfer"]}
 {"@id":"RtlStringCbLengthW","symbol_ids":["RtlStringCbLengthW"]}
 {"@id":"SdbpCheckMatchingRegistry","symbol_ids":["SdbpCheckMatchingRegistry"]}
-{"@id":"`CD3D12Device::InitCommandList'::`1'::dtor$2","symbol_ids":["`CD3D12Device::InitCommandList'::`1'::dtor$2"]}
+{"@id":"SdbpGetPathMergeSource","symbol_ids":["SdbpGetPathMergeSource"]}
+{"@id":"`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC>'::`1'::catch$3","symbol_ids":["`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC>'::`1'::catch$3"]}
 {"@id":"wil::details::`dynamic atexit destructor for 'g_enabledStateManager''","symbol_ids":["wil::details::`dynamic atexit destructor for 'g_enabledStateManager''"]}

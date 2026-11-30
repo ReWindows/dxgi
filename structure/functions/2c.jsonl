@@ -1,18 +1,20 @@
+{"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(D3DDDI_DESTROYPAGINGQUEUE *)>","symbol_ids":["<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(D3DDDI_DESTROYPAGINGQUEUE *)>"]}
+{"@id":"??$_Reallocate_grow_by@V<lambda_9013ee9e23efe4882b67eff5b0ecf103>@@$$V@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEAAAEAV01@_KV<lambda_9013ee9e23efe4882b67eff5b0ecf103>@@@Z","symbol_ids":["??$_Reallocate_grow_by@V<lambda_9013ee9e23efe4882b67eff5b0ecf103>@@$$V@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEAAAEAV01@_KV<lambda_9013ee9e23efe4882b67eff5b0ecf103>@@@Z"]}
+{"@id":"??1IDisplayMuxAppPreferenceFactory@Internal@Display@Devices@Windows@winrt@@QEAA@XZ","symbol_ids":["??1IDisplayMuxAppPreferenceFactory@Internal@Display@Devices@Windows@winrt@@QEAA@XZ"]}
 {"@id":"??4?$CComPtrEx@VCDXGIOutput@@@@QEAAPEAVCDXGIOutput@@PEAV1@@Z","symbol_ids":["??4?$CComPtrEx@VCDXGIOutput@@@@QEAAPEAVCDXGIOutput@@PEAV1@@Z"]}
-{"@id":"?AdjustEnumForHybrid@?$CAdjustEnumForHybrid@UCDXGIFactoryWrapper@@@@QEAAXXZ","symbol_ids":["?AdjustEnumForHybrid@?$CAdjustEnumForHybrid@UCDXGIFactoryWrapper@@@@QEAAXXZ","CAdjustEnumForHybrid<CDXGIFactoryWrapper>::AdjustEnumForHybrid"]}
+{"@id":"?GetCurrentBackBufferIndex@CDXGISwapChain@@WHI@EAAIXZ","symbol_ids":["?GetCurrentBackBufferIndex@CDXGISwapChain@@WHI@EAAIXZ"]}
 {"@id":"?GetDesc@CDXGIOutput@@UEAAJPEAUDXGI_OUTPUT_DWM_DESC@@@Z","symbol_ids":["?GetDesc@CDXGIOutput@@UEAAJPEAUDXGI_OUTPUT_DWM_DESC@@@Z"]}
+{"@id":"?GetHelpContext@error_info_fallback@impl@winrt@@UEAAHPEAI@Z","symbol_ids":["?GetHelpContext@error_info_fallback@impl@winrt@@UEAAHPEAI@Z"]}
 {"@id":"?Swap@RawUsageIndex@details_abi@wil@@QEAAXAEAV123@@Z","symbol_ids":["?Swap@RawUsageIndex@details_abi@wil@@QEAAXAEAV123@@Z"]}
-{"@id":"?TakeRef@CDXGIOutput@@QEAAXAEBUSOutputDesc@@PEAVCDXGIAdapter@@@Z","symbol_ids":["?TakeRef@CDXGIOutput@@QEAAXAEBUSOutputDesc@@PEAVCDXGIAdapter@@@Z","CDXGIOutput::TakeRef"]}
-{"@id":"?_FailFastImmediate_Unexpected@in1diag3@details@wil@@YAXXZ","symbol_ids":["?_FailFastImmediate_Unexpected@in1diag3@details@wil@@YAXXZ","?__throw_bad_function_call@wistd@@YAXXZ"]}
+{"@id":"?TakeRef@CDXGIOutput@@QEAAXAEBUSOutputDesc@@PEAVCDXGIAdapter@@@Z","symbol_ids":["?TakeRef@CDXGIOutput@@QEAAXAEBUSOutputDesc@@PEAVCDXGIAdapter@@@Z"]}
+{"@id":"?_FailFastImmediate_Unexpected@in1diag3@details@wil@@YAXXZ","symbol_ids":["?_FailFastImmediate_Unexpected@in1diag3@details@wil@@YAXXZ"]}
 {"@id":"AslGuidToString_UStr","symbol_ids":["AslGuidToString_UStr"]}
 {"@id":"AslRegistryGetUInt32","symbol_ids":["AslRegistryGetUInt32"]}
 {"@id":"SdbpCheckMatchingRegistryValue","symbol_ids":["SdbpCheckMatchingRegistryValue"]}
-{"@id":"SdbpCheckRuntimePlatformV2Impl","symbol_ids":["SdbpCheckRuntimePlatformV2Impl"]}
 {"@id":"SdbpGetTagHeadSize","symbol_ids":["SdbpGetTagHeadSize"]}
-{"@id":"`CD3D12Device::Blt'::`1'::catch$3","symbol_ids":["`CD3D12Device::Blt'::`1'::catch$3"]}
 {"@id":"`CDXGIFactory::CreateSoftwareAdapter'::`1'::dtor$0","symbol_ids":["`CDXGIFactory::CreateSoftwareAdapter'::`1'::dtor$0"]}
 {"@id":"`CDXGISwapChain::SetFullscreenState'::`1'::dtor$1","symbol_ids":["`CDXGISwapChain::SetFullscreenState'::`1'::dtor$1"]}
-{"@id":"`CDXGISwapChain::ValidatePresent'::`1'::dtor$1","symbol_ids":["`CDXGISwapChain::ValidatePresent'::`1'::dtor$1"]}
 {"@id":"`CUseCountedObject<CD3D12Fence>::CUseCountedObject<CD3D12Fence>'::`1'::dtor$1","symbol_ids":["`CUseCountedObject<CD3D12Fence>::CUseCountedObject<CD3D12Fence>'::`1'::dtor$1"]}
 {"@id":"`std::_Hash<std::_Umap_traits<SGuid,CPrivateData,std::_Uhash_compare<SGuid,std::hash<SGuid>,std::equal_to<SGuid> >,std::allocator<std::pair<SGuid const ,CPrivateData> >,0> >::_Hash<std::_Umap_traits<SGuid,CPrivateData,std::_Uhash_compare<SGuid,std::hash<SGuid>,std::equal_to<SGuid> >,std::allocator<std::pair<SGuid const ,CPrivateData> >,0> >'::`1'::dtor$1","symbol_ids":["`std::_Hash<std::_Umap_traits<SGuid,CPrivateData,std::_Uhash_compare<SGuid,std::hash<SGuid>,std::equal_to<SGuid> >,std::allocator<std::pair<SGuid const ,CPrivateData> >,0> >::_Hash<std::_Umap_traits<SGuid,CPrivateData,std::_Uhash_compare<SGuid,std::hash<SGuid>,std::equal_to<SGuid> >,std::allocator<std::pair<SGuid const ,CPrivateData> >,0> >'::`1'::dtor$1"]}
-{"@id":"`std::vector<unsigned int,std::allocator<unsigned int> >::_Resize_reallocate<unsigned int>'::`1'::catch$7","symbol_ids":["`std::vector<unsigned int,std::allocator<unsigned int> >::_Resize_reallocate<unsigned int>'::`1'::catch$7"]}
+{"@id":"std::find_if<CDXGIEnumeratedMode *,std::_Ref_fn<<lambda_bec204ad8990658612c367a265bb9869> > >","symbol_ids":["std::find_if<CDXGIEnumeratedMode *,std::_Ref_fn<<lambda_bec204ad8990658612c367a265bb9869> > >"]}
+{"@id":"std::thread::_Invoke<std::tuple<<lambda_c4e744bf58a35be5cf99c2ac25b6b249> >,0>","symbol_ids":["std::thread::_Invoke<std::tuple<<lambda_c4e744bf58a35be5cf99c2ac25b6b249> >,0>"]}

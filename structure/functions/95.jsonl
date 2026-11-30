@@ -1,11 +1,12 @@
 {"@id":"??1?$_Tree_temp_node@V?$allocator@U?$_Tree_node@U?$pair@$$CBKV?$function@$$A6AXXZ@std@@@std@@PEAX@std@@@std@@@std@@QEAA@XZ","symbol_ids":["??1?$_Tree_temp_node@V?$allocator@U?$_Tree_node@U?$pair@$$CBKV?$function@$$A6AXXZ@std@@@std@@PEAX@std@@@std@@@std@@QEAA@XZ"]}
 {"@id":"??1CDXGISwapChainApplicationClass@@QEAA@XZ","symbol_ids":["??1CDXGISwapChainApplicationClass@@QEAA@XZ"]}
+{"@id":"?AddRef@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WKA@EAAKXZ","symbol_ids":["?AddRef@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WKA@EAAKXZ"]}
 {"@id":"?SetStereoEnabled@CDXGIFactory@@UEAAXH@Z","symbol_ids":["?SetStereoEnabled@CDXGIFactory@@UEAAXH@Z"]}
 {"@id":"?_GetEntries@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGIFactory7@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ","symbol_ids":["?_GetEntries@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGIFactory7@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ","?_GetEntries@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGILightweightDevice@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ","?_GetEntries@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGIOutputDuplication@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ","?_GetEntries@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter4@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ","?_GetEntries@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput6@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ"]}
 {"@id":"AslpFilePartialViewFree","symbol_ids":["AslpFilePartialViewFree"]}
+{"@id":"__imp_load_ChangeDisplaySettingsW","symbol_ids":["__imp_load_ChangeDisplaySettingsW"]}
 {"@id":"__imp_load_SetRect","symbol_ids":["__imp_load_SetRect"]}
 {"@id":"__imp_load_SetWindowLongPtrA","symbol_ids":["__imp_load_SetWindowLongPtrA"]}
 {"@id":"`CDXGIOutputDuplication::CDXGIOutputDuplication'::`1'::dtor$2","symbol_ids":["`CDXGIOutputDuplication::CDXGIOutputDuplication'::`1'::dtor$2"]}
 {"@id":"`CDXGISwapChain::CreateWindowedIntermediateProxy'::`1'::dtor$0","symbol_ids":["`CDXGISwapChain::CreateWindowedIntermediateProxy'::`1'::dtor$0"]}
-{"@id":"`CDXGISwapChain::SetFullscreenState'::`1'::dtor$3","symbol_ids":["`CDXGISwapChain::SetFullscreenState'::`1'::dtor$3"]}
-{"@id":"`wil::details_abi::FeatureStateData::RecordUsage'::`1'::dtor$0","symbol_ids":["`wil::details_abi::FeatureStateData::RecordUsage'::`1'::dtor$0"]}
+{"@id":"`CModule::CModule'::`1'::dtor$1","symbol_ids":["`CModule::CModule'::`1'::dtor$1"]}

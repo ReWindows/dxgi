@@ -1,12 +1,9 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 7 member(s).
+// Reconstructed from dxgi.dll by Windissect. 5 member(s).
 class CDXGKernelEnumeration {
 public:
-    // Category: Ctor | Source: PDB Internal
-    // Symbol: ??0CDXGKernelEnumeration@@QEAA@XZ
-    CDXGKernelEnumeration();
     // Category: Method | Source: PDB Internal
     // Symbol: ?D3DKMTCacheHybridQueryValue@CDXGKernelEnumeration@@UEAAJPEAU_D3DKMT_HYBRID_LIST@@@Z
     virtual long D3DKMTCacheHybridQueryValue(_D3DKMT_HYBRID_LIST *);
@@ -22,7 +19,4 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?DisplayConfigGetDeviceInfo@CDXGKernelEnumeration@@UEAAJPEAUDISPLAYCONFIG_DEVICE_INFO_HEADER@@@Z
     virtual long DisplayConfigGetDeviceInfo(DISPLAYCONFIG_DEVICE_INFO_HEADER *);
-    // Category: Dtor | Source: PDB Internal
-    // Symbol: ??1CDXGKernelEnumeration@@QEAA@XZ
-    ~CDXGKernelEnumeration();
 };

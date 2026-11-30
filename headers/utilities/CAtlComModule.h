@@ -5,9 +5,9 @@
 namespace ATL {
 class CAtlComModule {
 public:
-    // Category: Ctor | Source: PDB Internal
-    // Symbol: ??0CAtlComModule@ATL@@QEAA@XZ
-    CAtlComModule();
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?ExecuteObjectMain@CAtlComModule@ATL@@QEAAX_N@Z
+    void ExecuteObjectMain(bool);
     // Category: Dtor | Source: PDB Internal
     // Symbol: ??1CAtlComModule@ATL@@QEAA@XZ
     ~CAtlComModule();

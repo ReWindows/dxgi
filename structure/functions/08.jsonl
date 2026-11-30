@@ -1,16 +1,14 @@
-{"@id":"??$Write@U?$_tlgWrapperByVal@$03@@U?$_tlgWrapperByVal@$00@@U?$_tlgWrapperByVal@$07@@U3@U3@U1@U3@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U2@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EtwEventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$03@@AEBU?$_tlgWrapperByVal@$00@@AEBU?$_tlgWrapperByVal@$07@@55353333333333333333333333333333333334333333333333333333333333@Z","symbol_ids":["??$Write@U?$_tlgWrapperByVal@$03@@U?$_tlgWrapperByVal@$00@@U?$_tlgWrapperByVal@$07@@U3@U3@U1@U3@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U2@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EtwEventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$03@@AEBU?$_tlgWrapperByVal@$00@@AEBU?$_tlgWrapperByVal@$07@@55353333333333333333333333333333333334333333333333333333333333@Z"]}
+{"@id":"??$?RUSGuid@@@?$_Uhash_compare@USGuid@@V?$hash@USGuid@@@std@@U?$equal_to@USGuid@@@3@@std@@QEBA_KAEBUSGuid@@@Z","symbol_ids":["??$?RUSGuid@@@?$_Uhash_compare@USGuid@@V?$hash@USGuid@@@std@@U?$equal_to@USGuid@@@3@@std@@QEBA_KAEBUSGuid@@@Z"]}
 {"@id":"??1CRegistryWatcher@@QEAA@XZ","symbol_ids":["??1CRegistryWatcher@@QEAA@XZ"]}
 {"@id":"?Abandon@CDXGIIndirectSwapChain@@UEAAJXZ","symbol_ids":["?Abandon@CDXGIIndirectSwapChain@@UEAAJXZ"]}
-{"@id":"?AddUse@?$unique_usecntptr@UIDXGIResource@@@@AEAAXPEAUIDXGIResource@@@Z","symbol_ids":["?AddUse@?$unique_usecntptr@UIDXGIResource@@@@AEAAXPEAUIDXGIResource@@@Z"]}
-{"@id":"?GetEvictionPriority@CD3D12Resource@@UEAAJPEAI@Z","symbol_ids":["?GetEvictionPriority@CD3D12Resource@@UEAAJPEAI@Z"]}
+{"@id":"?GetEvictionPriority@CD3D12Resource@@UEAAJPEAI@Z","symbol_ids":["?GetEvictionPriority@CD3D12Resource@@UEAAJPEAI@Z","?GetUsage@CD3D12Resource@@UEAAJPEAI@Z"]}
+{"@id":"?My_GetDC@@YAPEAUHDC__@@PEAUHWND__@@@Z","symbol_ids":["?My_GetDC@@YAPEAUHDC__@@PEAUHWND__@@@Z"]}
 {"@id":"?Present@CD3D12Device@@UEAAJPEBUDXGI_PRESENTSURFACE@@IPEAUIDXGIResource@@PEAXIIPEAI@Z","symbol_ids":["?Present@CD3D12Device@@UEAAJPEBUDXGI_PRESENTSURFACE@@IPEAUIDXGIResource@@PEAXIIPEAI@Z"]}
-{"@id":"?QueryMaximizedWindowedFullscreen@CModule@@AEAAXXZ","symbol_ids":["?QueryMaximizedWindowedFullscreen@CModule@@AEAAXXZ","CModule::QueryMaximizedWindowedFullscreen"]}
+{"@id":"?QueryMaximizedWindowedFullscreen@CModule@@AEAAXXZ","symbol_ids":["?QueryMaximizedWindowedFullscreen@CModule@@AEAAXXZ"]}
 {"@id":"?UpdateHDRConvertCB@CHDRConverterDx12@@UEAAJ_NPEBUHDRConvertCb@@@Z","symbol_ids":["?UpdateHDRConvertCB@CHDRConverterDx12@@UEAAJ_NPEBUHDRConvertCb@@@Z"]}
+{"@id":"?_InternalQueryInterface@CDXGIOutput@@QEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?_InternalQueryInterface@CDXGIOutput@@QEAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"CreateDXGIFactory","symbol_ids":["CreateDXGIFactory"]}
 {"@id":"McTemplateU0pqqqqqqqq_EtwEventWriteTransfer","symbol_ids":["McTemplateU0pqqqqqqqq_EtwEventWriteTransfer"]}
 {"@id":"SdbReadBinaryTag","symbol_ids":["SdbReadBinaryTag"]}
 {"@id":"_vsnwprintf","symbol_ids":["_vsnwprintf"]}
 {"@id":"`AdapterEnumWnfCallback'::`1'::dtor$2","symbol_ids":["`AdapterEnumWnfCallback'::`1'::dtor$2"]}
-{"@id":"`CDXGISwapChain::OnPrintScreen'::`1'::dtor$0","symbol_ids":["`CDXGISwapChain::OnPrintScreen'::`1'::dtor$0"]}
-{"@id":"std::remove_if<std::_Vector_iterator<std::_Vector_val<std::_Simple_types<CDXGIEnumeratedMode> > >,<lambda_bec204ad8990658612c367a265bb9869> >","symbol_ids":["std::remove_if<std::_Vector_iterator<std::_Vector_val<std::_Simple_types<CDXGIEnumeratedMode> > >,<lambda_bec204ad8990658612c367a265bb9869> >"]}
-{"@id":"wistd::__function::__func<<lambda_48a931fcc893f118b9e5b9b355fe0f6a>,void __cdecl(void)>::__move","symbol_ids":["wistd::__function::__func<<lambda_48a931fcc893f118b9e5b9b355fe0f6a>,void __cdecl(void)>::__move","wistd::__function::__func<<lambda_67ce6895419849e590f732c0a7bf86e7>,void __cdecl(void)>::__move"]}

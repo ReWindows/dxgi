@@ -1,11 +1,11 @@
+{"@id":"<lambda_a97ec2a7b555b20d8095acaf4f586448>::operator()","symbol_ids":["<lambda_a97ec2a7b555b20d8095acaf4f586448>::operator()"]}
 {"@id":"??$ReportFailure_Base@$02$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z","symbol_ids":["??$ReportFailure_Base@$02$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"]}
-{"@id":"??4?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAB@@@V?$Valid@$0IAAHAAFH@@@VNoOp@@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@@@VDXGIContractHrBase@@@@QEAA?AV0@J@Z","symbol_ids":["??4?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAB@@@V?$Valid@$0IAAHAAFH@@@VNoOp@@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@@@VDXGIContractHrBase@@@@QEAA?AV0@J@Z"]}
-{"@id":"?FlipPresentHandleTransform@CDXGISwapChain@@IEAAXAEAU_D3DKMT_FLIPMODEL_PRESENTHISTORYTOKEN@@@Z","symbol_ids":["?FlipPresentHandleTransform@CDXGISwapChain@@IEAAXAEAU_D3DKMT_FLIPMODEL_PRESENTHISTORYTOKEN@@@Z","CDXGISwapChain::FlipPresentHandleTransform"]}
+{"@id":"?AdjustEnumForIndirect@CDXGIFactory@@AEAAXAEAV?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@@Z","symbol_ids":["?AdjustEnumForIndirect@CDXGIFactory@@AEAAXAEAV?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@@Z"]}
 {"@id":"?GetOutput@CDXGIFactory@@AEAA?AV?$CComPtr@UIDXGIOutput@@@ATL@@AEBU_LUID@@I@Z","symbol_ids":["?GetOutput@CDXGIFactory@@AEAA?AV?$CComPtr@UIDXGIOutput@@@ATL@@AEBU_LUID@@I@Z"]}
-{"@id":"?GetSwapChainObject@SwapChainAssistant@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?GetSwapChainObject@SwapChainAssistant@@UEAAJAEBU_GUID@@PEAPEAX@Z"]}
-{"@id":"?InstanceThunks@CDXGIBaseAdapter@@UEAAJW4DXGI_THUNKS_VERSION@@PEAIIPEAX@Z","symbol_ids":["?InstanceThunks@CDXGIBaseAdapter@@UEAAJW4DXGI_THUNKS_VERSION@@PEAIIPEAX@Z","CDXGIBaseAdapter::InstanceThunks"]}
+{"@id":"?InstanceThunks@CDXGIBaseAdapter@@UEAAJW4DXGI_THUNKS_VERSION@@PEAIIPEAX@Z","symbol_ids":["?InstanceThunks@CDXGIBaseAdapter@@UEAAJW4DXGI_THUNKS_VERSION@@PEAIIPEAX@Z"]}
 {"@id":"?RegisterStereoStatusEvent@CDXGIFactory@@UEAAJPEAXPEAK@Z","symbol_ids":["?RegisterStereoStatusEvent@CDXGIFactory@@UEAAJPEAXPEAK@Z"]}
-{"@id":"?RemoveAll@?$CSimpleArray@GV?$CSimpleArrayEqualHelper@G@ATL@@@ATL@@QEAAXXZ","symbol_ids":["?RemoveAll@?$CSimpleArray@GV?$CSimpleArrayEqualHelper@G@ATL@@@ATL@@QEAAXXZ","ATL::CSimpleArray<unsigned short,ATL::CSimpleArrayEqualHelper<unsigned short> >::RemoveAll"]}
+{"@id":"?RemoveAll@?$CSimpleArray@GV?$CSimpleArrayEqualHelper@G@ATL@@@ATL@@QEAAXXZ","symbol_ids":["?RemoveAll@?$CSimpleArray@GV?$CSimpleArrayEqualHelper@G@ATL@@@ATL@@QEAAXXZ"]}
+{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_CDSVirtualMode@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_CDSVirtualMode@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"?SetHudSupported@CDXGIOutput@@QEBAX_N@Z","symbol_ids":["?SetHudSupported@CDXGIOutput@@QEBAX_N@Z"]}
 {"@id":"?SetPresentPostSignal@CD3D12Device@@UEAAXPEAUIDXGIFenceInternal@@_KH@Z","symbol_ids":["?SetPresentPostSignal@CD3D12Device@@UEAAXPEAUIDXGIFenceInternal@@_KH@Z"]}
 {"@id":"?UCAddUse@?$CUseCountedObject@VCD3D12Resource@@@@UEAAKXZ","symbol_ids":["?UCAddUse@?$CUseCountedObject@VCD3D12Resource@@@@UEAAKXZ"]}
@@ -13,3 +13,5 @@
 {"@id":"ShimExceptionHandler","symbol_ids":["ShimExceptionHandler"]}
 {"@id":"__imp_load_DestroyWindow","symbol_ids":["__imp_load_DestroyWindow"]}
 {"@id":"__imp_load_LoadIconA","symbol_ids":["__imp_load_LoadIconA"]}
+{"@id":"`CDXGIAdapter::RegisterVideoMemoryBudgetChangeNotificationEvent'::`1'::dtor$3","symbol_ids":["`CDXGIAdapter::RegisterVideoMemoryBudgetChangeNotificationEvent'::`1'::dtor$3","`CDXGIFactory::GetListOfNotPresentingFullscreenSwapChains'::`1'::dtor$1","`CDXGIFactory::InsertSwapChain'::`1'::dtor$1","`CDXGIOutput::OverwriteRef'::`1'::dtor$1","`CLazyModule::InsertSwapChain'::`1'::dtor$1","`CModule::InsertFactory'::`1'::dtor$2"]}
+{"@id":"`CLazyModule::ETWRundown'::`1'::catch$6","symbol_ids":["`CLazyModule::ETWRundown'::`1'::catch$6"]}

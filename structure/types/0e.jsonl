@@ -1,0 +1,1 @@
+{"@id":"CSREffect","confidence":"certain","evidence_symbol":"?CreateEffect@SREffect@@YAJIPEAPEAUISwapChainEffect@@@Z","identity":"vftable","kind":"allocation-size-evidence","name":"CSREffect","size":768,"source":"pe-allocation-vftable-dataflow"}

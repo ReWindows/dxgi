@@ -1,0 +1,31 @@
+#pragma once
+#include "../windissect_forwards.h"
+
+// Reconstructed from dxgi.dll by Windissect. 7 member(s).
+namespace SREffectRenderPassDx12 {
+class CShaderResourceBuilder {
+public:
+    // Category: Ctor | Source: PDB Internal
+    // Symbol: ??0CShaderResourceBuilder@SREffectRenderPassDx12@@QEAA@XZ
+    CShaderResourceBuilder();
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?Cleanup@CShaderResourceBuilder@SREffectRenderPassDx12@@QEAAX_N@Z
+    void Cleanup(bool);
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?GetInputResNoRef@CShaderResourceBuilder@SREffectRenderPassDx12@@QEAAJIIPEAPEAUID3D12Resource@@@Z
+    long GetInputResNoRef(unsigned int, unsigned int, ID3D12Resource * *);
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?GetOutputResNoRef@CShaderResourceBuilder@SREffectRenderPassDx12@@QEAAJIIPEAPEAUID3D12Resource@@@Z
+    long GetOutputResNoRef(unsigned int, unsigned int, ID3D12Resource * *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?Initialize@CShaderResourceBuilder@SREffectRenderPassDx12@@QEAAJPEAUID3D12Device4@@PEAUID3D12CommandQueue@@W4DXGI_FORMAT@@IAEBUDSR_SIZE@@@Z
+    long Initialize(ID3D12Device4*, ID3D12CommandQueue *, int, unsigned int, DSR_SIZE const &);
+    // Category: Dtor | Source: PDB Internal
+    // Symbol: ??1CShaderResourceBuilder@SREffectRenderPassDx12@@QEAA@XZ
+    ~CShaderResourceBuilder();
+private:
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?CreateResources@CShaderResourceBuilder@SREffectRenderPassDx12@@AEAAJI@Z
+    long CreateResources(unsigned int);
+};
+} // namespace SREffectRenderPassDx12

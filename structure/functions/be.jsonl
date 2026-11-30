@@ -2,13 +2,14 @@
 {"@id":"??1CD3D12Fence@@QEAA@XZ","symbol_ids":["??1CD3D12Fence@@QEAA@XZ"]}
 {"@id":"??1CETWEvent_IDXGIOutput_GetGammaControlCapabilities@@QEAA@XZ","symbol_ids":["??1CETWEvent_IDXGIOutput_GetGammaControlCapabilities@@QEAA@XZ"]}
 {"@id":"?Cleanup@CHDRConverterDx12@@UEAAX_N@Z","symbol_ids":["?Cleanup@CHDRConverterDx12@@UEAAX_N@Z"]}
+{"@id":"?CopyVexCommon@CDetourDis@@IEAAPEAEEPEAE0@Z","symbol_ids":["?CopyVexCommon@CDetourDis@@IEAAPEAEEPEAE0@Z"]}
 {"@id":"?DoesProcessHaveAnyAdapterBlockList@@YAHXZ","symbol_ids":["?DoesProcessHaveAnyAdapterBlockList@@YAHXZ"]}
+{"@id":"?GetEnabledMask@EffectsInfo@CDXGISwapChain@@QEBAIXZ","symbol_ids":["?GetEnabledMask@EffectsInfo@CDXGISwapChain@@QEBAIXZ"]}
+{"@id":"?GetPresentationEffectsInfo@CDXGISwapChain@@UEAAXPEAUDXGI_PRESENT_EFFECTS_INFO@@@Z","symbol_ids":["?GetPresentationEffectsInfo@CDXGISwapChain@@UEAAXPEAUDXGI_PRESENT_EFFECTS_INFO@@@Z"]}
 {"@id":"?InitMutex@CDXGIMutexInSeparateThread@@QEAAJPEBG@Z","symbol_ids":["?InitMutex@CDXGIMutexInSeparateThread@@QEAAJPEBG@Z"]}
-{"@id":"?InitializeSwapChainBuffers@CDXGISwapChain@@QEAAXAEBUTConstructorArgs@1@@Z","symbol_ids":["?InitializeSwapChainBuffers@CDXGISwapChain@@QEAAXAEBUTConstructorArgs@1@@Z","CDXGISwapChain::InitializeSwapChainBuffers"]}
+{"@id":"?InitializeSwapChainBuffers@CDXGISwapChain@@QEAAXAEBUTConstructorArgs@1@@Z","symbol_ids":["?InitializeSwapChainBuffers@CDXGISwapChain@@QEAAXAEBUTConstructorArgs@1@@Z"]}
+{"@id":"?resize@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAX_KG@Z","symbol_ids":["?resize@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAX_KG@Z"]}
 {"@id":"__imp_load_CreateCompatibleDC","symbol_ids":["__imp_load_CreateCompatibleDC"]}
-{"@id":"`ATL::CComObject<CDXGIAdapter>::CreateInstance'::`1'::dtor$5","symbol_ids":["`ATL::CComObject<CDXGIAdapter>::CreateInstance'::`1'::dtor$5"]}
-{"@id":"`ATL::CComObject<CDXGILightweightDevice>::CreateInstance'::`1'::catch$1","symbol_ids":["`ATL::CComObject<CDXGILightweightDevice>::CreateInstance'::`1'::catch$1"]}
-{"@id":"`CDXGIFactory::EnumAdapterByLuid'::`1'::catch$3","symbol_ids":["`CDXGIFactory::EnumAdapterByLuid'::`1'::catch$3"]}
 {"@id":"`CDXGIOutput::WaitForLinkConfigDone'::`1'::dtor$0","symbol_ids":["`CDXGIOutput::WaitForLinkConfigDone'::`1'::dtor$0"]}
-{"@id":"`CDXGIOutputDuplication::Initialize'::`1'::dtor$1","symbol_ids":["`CDXGIOutputDuplication::Initialize'::`1'::dtor$1"]}
-{"@id":"`ProxyWindow::PromoteWindowHelper'::`1'::dtor$1","symbol_ids":["`ProxyWindow::PromoteWindowHelper'::`1'::dtor$1"]}
+{"@id":"`CDXGIOutputDuplication::AcquireNextFrame'::`1'::catch$28","symbol_ids":["`CDXGIOutputDuplication::AcquireNextFrame'::`1'::catch$28"]}
+{"@id":"`winrt::impl::factory_cache_entry<winrt::Windows::Devices::Display::Internal::DisplayMuxAppPreference,winrt::Windows::Devices::Display::Internal::IDisplayMuxAppPreferenceFactory>::call<<lambda_930bbcfd942319ce1be20bd9a1fa45c9> &>'::`1'::dtor$3","symbol_ids":["`winrt::impl::factory_cache_entry<winrt::Windows::Devices::Display::Internal::DisplayMuxAppPreference,winrt::Windows::Devices::Display::Internal::IDisplayMuxAppPreferenceFactory>::call<<lambda_930bbcfd942319ce1be20bd9a1fa45c9> &>'::`1'::dtor$3"]}

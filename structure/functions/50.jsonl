@@ -1,11 +1,12 @@
-{"@id":"??$_Emplace_reallocate@U?$pair@PEBUSAdapterDesc@@I@std@@@?$vector@U?$pair@PEBUSAdapterDesc@@I@std@@V?$allocator@U?$pair@PEBUSAdapterDesc@@I@std@@@2@@std@@QEAAPEAU?$pair@PEBUSAdapterDesc@@I@1@QEAU21@$$QEAU21@@Z","symbol_ids":["??$_Emplace_reallocate@U?$pair@PEBUSAdapterDesc@@I@std@@@?$vector@U?$pair@PEBUSAdapterDesc@@I@std@@V?$allocator@U?$pair@PEBUSAdapterDesc@@I@std@@@2@@std@@QEAAPEAU?$pair@PEBUSAdapterDesc@@I@1@QEAU21@$$QEAU21@@Z","std::vector<std::pair<SAdapterDesc const *,unsigned int>,std::allocator<std::pair<SAdapterDesc const *,unsigned int> > >::_Emplace_reallocate<std::pair<SAdapterDesc const *,unsigned int> >"]}
-{"@id":"??$make_shared@VCGrfxPipelineState@RenderPassDx12@@$$V@std@@YA?AV?$shared_ptr@VCGrfxPipelineState@RenderPassDx12@@@0@XZ","symbol_ids":["??$make_shared@VCGrfxPipelineState@RenderPassDx12@@$$V@std@@YA?AV?$shared_ptr@VCGrfxPipelineState@RenderPassDx12@@@0@XZ"]}
+{"@id":"??$make_shared@VCGrfxPipelineState@RenderPassDx12@@$$V@std@@YA?AV?$shared_ptr@VCGrfxPipelineState@RenderPassDx12@@@0@XZ","symbol_ids":["??$make_shared@VCGrfxPipelineState@RenderPassDx12@@$$V@std@@YA?AV?$shared_ptr@VCGrfxPipelineState@RenderPassDx12@@@0@XZ","??$make_shared@VCGrfxPipelineState@SREffectRenderPassDx12@@$$V@std@@YA?AV?$shared_ptr@VCGrfxPipelineState@SREffectRenderPassDx12@@@0@XZ"]}
+{"@id":"??0CLockedDLLGlobals@@QEAA@XZ","symbol_ids":["??0CLockedDLLGlobals@@QEAA@XZ"]}
 {"@id":"?GetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput6@@@@UEAAJAEBU_GUID@@PEAIPEAX@Z","symbol_ids":["?GetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput6@@@@UEAAJAEBU_GUID@@PEAIPEAX@Z"]}
 {"@id":"?IsGameConfigStoreApplication@@YA_NUDxgGameConfig@@@Z","symbol_ids":["?IsGameConfigStoreApplication@@YA_NUDxgGameConfig@@@Z"]}
 {"@id":"?SetPrivateDataInterface@CDXGIFactory@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z","symbol_ids":["?SetPrivateDataInterface@CDXGIFactory@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"]}
 {"@id":"DXGIGetDebugInterface1","symbol_ids":["DXGIGetDebugInterface1"]}
 {"@id":"RtlFileMapFree","symbol_ids":["RtlFileMapFree"]}
-{"@id":"`ATL::CComObject<CDXGIAdapter>::CreateInstance'::`1'::dtor$15","symbol_ids":["`ATL::CComObject<CDXGIAdapter>::CreateInstance'::`1'::dtor$15"]}
 {"@id":"`CAdjustEnumForHybrid<CDXGIFactoryWrapper>::AdjustEnumForHybrid'::`1'::dtor$1","symbol_ids":["`CAdjustEnumForHybrid<CDXGIFactoryWrapper>::AdjustEnumForHybrid'::`1'::dtor$1"]}
 {"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$5","symbol_ids":["`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$5"]}
+{"@id":"`CFlipPresentToDWM<CDXGISwapChainWrapper>::FlipPresentCore'::`1'::catch$6","symbol_ids":["`CFlipPresentToDWM<CDXGISwapChainWrapper>::FlipPresentCore'::`1'::catch$6"]}
 {"@id":"`dynamic atexit destructor for 'g_Module''","symbol_ids":["`dynamic atexit destructor for 'g_Module''"]}
+{"@id":"sprintf_s","symbol_ids":["sprintf_s"]}

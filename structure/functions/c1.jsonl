@@ -1,11 +1,10 @@
-{"@id":"?AddRef@?$CComObject@VCDXGIAdapter@@@ATL@@WEPI@EAAKXZ","symbol_ids":["?AddRef@?$CComObject@VCDXGIAdapter@@@ATL@@WEPI@EAAKXZ"]}
 {"@id":"?EnumOutputByLuid@CDXGIFactory@@UEAAJU_LUID@@AEBU_GUID@@PEAPEAX@Z","symbol_ids":["?EnumOutputByLuid@CDXGIFactory@@UEAAJU_LUID@@AEBU_GUID@@PEAPEAX@Z"]}
-{"@id":"?GetActivePathAndMode@CDXGIOutput@@AEAAJAEAUDISPLAYCONFIG_PATH_INFO@@AEAUDISPLAYCONFIG_MODE_INFO@@@Z","symbol_ids":["?GetActivePathAndMode@CDXGIOutput@@AEAAJAEAUDISPLAYCONFIG_PATH_INFO@@AEAUDISPLAYCONFIG_MODE_INFO@@@Z","CDXGIOutput::GetActivePathAndMode"]}
-{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_BufferUpgrades_DX12LDA@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_BufferUpgrades_DX12LDA@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","wil::details::FeatureImpl<__WilFeatureTraits_Feature_DXGI_BufferUpgrades_DX12LDA>::GetCachedFeatureEnabledState"]}
-{"@id":"?QueryScanoutCaps@CD3D12Device@@UEAAJPEAUIDXGIResource@@IIIPEAW4DXGI_INTERNAL_SCANOUT_FLAGS@@@Z","symbol_ids":["?QueryScanoutCaps@CD3D12Device@@UEAAJPEAUIDXGIResource@@IIIPEAW4DXGI_INTERNAL_SCANOUT_FLAGS@@@Z"]}
-{"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@WNI@EAAKXZ","symbol_ids":["?Release@?$CComObject@VCDXGIFactory@@@ATL@@WNI@EAAKXZ"]}
-{"@id":"?StringCbCatA@@YAJPEAD_KPEBD@Z","symbol_ids":["?StringCbCatA@@YAJPEAD_KPEBD@Z"]}
-{"@id":"?WilApiImpl_GetFeatureVariant@details@wil@@YAIIW4FEATURE_CHANGE_TIME@@PEAIPEAH2@Z","symbol_ids":["?WilApiImpl_GetFeatureVariant@details@wil@@YAIIW4FEATURE_CHANGE_TIME@@PEAIPEAH2@Z","wil::details::WilApiImpl_GetFeatureVariant"]}
+{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_BufferUpgrades_DX12LDA@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_BufferUpgrades_DX12LDA@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
+{"@id":"?GetCurrentVariantState@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_PresentationEffects@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentVariantState@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_PresentationEffects@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
+{"@id":"?ThrowFailure@@YAXJ@Z","symbol_ids":["?ThrowFailure@@YAXJ@Z"]}
+{"@id":"?WilApiImpl_GetFeatureVariant@details@wil@@YAIIW4FEATURE_CHANGE_TIME@@PEAIPEAH2@Z","symbol_ids":["?WilApiImpl_GetFeatureVariant@details@wil@@YAIIW4FEATURE_CHANGE_TIME@@PEAIPEAH2@Z"]}
+{"@id":"?__private_GetVariant@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_PresentationEffects@@@details@wil@@QEAA?AW4Variant_DXGI_PresentationEffects@@W4VariantReportingKind@3@_N@Z","symbol_ids":["?__private_GetVariant@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_PresentationEffects@@@details@wil@@QEAA?AW4Variant_DXGI_PresentationEffects@@W4VariantReportingKind@3@_N@Z"]}
 {"@id":"DXGIReportAdapterConfiguration","symbol_ids":["DXGIReportAdapterConfiguration"]}
 {"@id":"GetSwapChainFromHwnd","symbol_ids":["GetSwapChainFromHwnd"]}
 {"@id":"McTemplateU0ppF6_EtwEventWriteTransfer","symbol_ids":["McTemplateU0ppF6_EtwEventWriteTransfer"]}
+{"@id":"`<lambda_c4e744bf58a35be5cf99c2ac25b6b249>::operator()'::`1'::catch$19","symbol_ids":["`<lambda_c4e744bf58a35be5cf99c2ac25b6b249>::operator()'::`1'::catch$19"]}

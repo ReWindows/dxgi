@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 24 member(s).
+// Reconstructed from dxgi.dll by Windissect. 26 member(s).
 class CDXGIAdapter {
 public:
     // Category: Method | Source: PDB Internal
@@ -34,9 +34,12 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetDesc3@CDXGIAdapter@@UEAAJPEAUDXGI_ADAPTER_DESC3@@@Z
     virtual long GetDesc3(DXGI_ADAPTER_DESC3*);
-    // Category: Accessor | Source: PDB Internal
+    // Category: Accessor | Source: PE Export
     // Symbol: ?GetRdpAdapter@CDXGIAdapter@@UEAAPEAUIDXGIAdapter1@@XZ
     virtual IDXGIAdapter1* GetRdpAdapter();
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?IsDesktopAccessible@CDXGIAdapter@@QEBAHI@Z
+    int IsDesktopAccessible(unsigned int) const;
     // Category: Method | Source: PDB Internal
     // Symbol: ?NumOutputs@CDXGIAdapter@@QEAAII@Z
     unsigned int NumOutputs(unsigned int);
@@ -70,6 +73,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?UnregisterVideoMemoryBudgetChangeNotification@CDXGIAdapter@@UEAAXK@Z
     virtual void UnregisterVideoMemoryBudgetChangeNotification(unsigned long);
+    // Category: Dtor | Source: PDB Internal
+    // Symbol: ??1CDXGIAdapter@@QEAA@XZ
+    ~CDXGIAdapter();
 protected:
     // Category: Method | Source: PDB Internal
     // Symbol: ?EnumOutputsImpl@CDXGIAdapter@@IEAAJIIPEAPEAUIDXGIOutput@@@Z

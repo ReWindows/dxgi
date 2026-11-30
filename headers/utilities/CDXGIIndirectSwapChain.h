@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 33 member(s).
+// Reconstructed from dxgi.dll by Windissect. 32 member(s).
 class CDXGIIndirectSwapChain {
 public:
     // Category: Method | Source: PDB Internal
@@ -86,9 +86,6 @@ private:
     // Category: Method | Source: PDB Internal
     // Symbol: ?FreeTableSlot@CDXGIIndirectSwapChain@@AEAAXI@Z
     void FreeTableSlot(unsigned int);
-    // Category: Accessor | Source: PDB Internal
-    // Symbol: ?GetMetaDataInternal@CDXGIIndirectSwapChain@@AEAAJIPEAXPEAI_N@Z
-    long GetMetaDataInternal(unsigned int, void *, unsigned int *, bool);
     // Category: Method | Source: PDB Internal
     // Symbol: ?HResultFromNT@CDXGIIndirectSwapChain@@CAJJ@Z
     static long HResultFromNT(long);

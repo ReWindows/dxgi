@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 79 member(s).
+// Reconstructed from dxgi.dll by Windissect. 86 member(s).
 class CDXGIOutput {
 public:
     // Category: Ctor | Source: PDB Internal
@@ -74,6 +74,9 @@ public:
     // Symbol: ?ForgetThisPrimary@CDXGIOutput@@SAXPEAV1@PEAX@Z
     static void ForgetThisPrimary(CDXGIOutput *, void *);
     // Category: Accessor | Source: PDB Internal
+    // Symbol: ?GetActivePathAndMode@CDXGIOutput@@QEAAJAEAUDISPLAYCONFIG_PATH_INFO@@AEAUDISPLAYCONFIG_MODE_INFO@@@Z
+    long GetActivePathAndMode(DISPLAYCONFIG_PATH_INFO &, DISPLAYCONFIG_MODE_INFO &);
+    // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetAdapterHandle@CDXGIOutput@@QEBAIXZ
     unsigned int GetAdapterHandle() const;
     // Category: Accessor | Source: PDB Internal
@@ -110,9 +113,6 @@ public:
     // Symbol: ?GetFrameStatisticsDWM@CDXGIOutput@@UEAAJPEAUDXGI_FRAME_STATISTICS_DWM@@@Z
     virtual long GetFrameStatisticsDWM(DXGI_FRAME_STATISTICS_DWM *);
     // Category: Accessor | Source: PDB Internal
-    // Symbol: ?GetFrameStatisticsDWMImpl@CDXGIOutput@@QEAAJPEAUDXGI_FRAME_STATISTICS_DWM@@@Z
-    long GetFrameStatisticsDWMImpl(DXGI_FRAME_STATISTICS_DWM *);
-    // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetFrameStatisticsImpl@CDXGIOutput@@QEAAJPEAUDXGI_FRAME_STATISTICS@@@Z
     long GetFrameStatisticsImpl(DXGI_FRAME_STATISTICS *);
     // Category: Accessor | Source: PDB Internal
@@ -137,6 +137,9 @@ public:
     // Symbol: ?GetParent@CDXGIOutput@@UEAAJAEBU_GUID@@PEAPEAX@Z
     virtual long GetParent(_GUID const &, void * *);
     // Category: Accessor | Source: PDB Internal
+    // Symbol: ?GetPathId@CDXGIOutput@@QEAAIXZ
+    unsigned int GetPathId();
+    // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetStereoCaps@CDXGIOutput@@UEAAJPEAK@Z
     virtual long GetStereoCaps(unsigned long *);
     // Category: Accessor | Source: PDB Internal
@@ -146,20 +149,32 @@ public:
     // Symbol: ?HasDDAClient@CDXGIOutput@@UEAAHXZ
     virtual int HasDDAClient();
     // Category: Accessor | Source: PDB Internal
+    // Symbol: ?IsBlockedOutput@CDXGIOutput@@QEAA_NXZ
+    bool IsBlockedOutput();
+    // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsGetDescCacheDirty@CDXGIOutput@@SA_NKKAEAUDXGI_OUTPUT_DESC1@@@Z
     static bool IsGetDescCacheDirty(unsigned long, unsigned long, DXGI_OUTPUT_DESC1&);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsHdrEnabled@CDXGIOutput@@QEAA_NXZ
     bool IsHdrEnabled();
     // Category: Accessor | Source: PDB Internal
+    // Symbol: ?IsIFlipAllowed@CDXGIOutput@@QEAA_NXZ
+    bool IsIFlipAllowed();
+    // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsIndependentFlipSupported@CDXGIOutput@@UEAAHXZ
     virtual int IsIndependentFlipSupported();
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?IsIndirectOutput@CDXGIOutput@@QEAA_NXZ
+    bool IsIndirectOutput();
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsMPOAllowed@CDXGIOutput@@QEAA_NXZ
     bool IsMPOAllowed();
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsRemoteXddmOutput@CDXGIOutput@@QEAA_NXZ
     bool IsRemoteXddmOutput();
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?ModeRotation@CDXGIOutput@@QEAA?AW4DXGI_MODE_ROTATION@@XZ
+    int ModeRotation();
     // Category: Method | Source: PDB Internal
     // Symbol: ?ModifyGammaControl@CDXGIOutput@@UEAAJPEBUDXGI_RGB@@0@Z
     virtual long ModifyGammaControl(DXGI_RGB const *, DXGI_RGB const *);
@@ -217,14 +232,20 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?_GetEntries@CDXGIOutput@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ
     static ::ATL::_ATL_INTMAP_ENTRY const * _GetEntries();
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?_InternalQueryInterface@CDXGIOutput@@QEAAJAEBU_GUID@@PEAPEAX@Z
+    long _InternalQueryInterface(_GUID const &, void * *);
 protected:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?SetGamma@CDXGIOutput@@IEAAJI@Z
     long SetGamma(unsigned int);
 private:
     // Category: Accessor | Source: PDB Internal
-    // Symbol: ?GetActivePathAndMode@CDXGIOutput@@AEAAJAEAUDISPLAYCONFIG_PATH_INFO@@AEAUDISPLAYCONFIG_MODE_INFO@@@Z
-    long GetActivePathAndMode(DISPLAYCONFIG_PATH_INFO &, DISPLAYCONFIG_MODE_INFO &);
+    // Symbol: ?GetDescImpl@CDXGIOutput@@AEAAJAEAY0CA@$$CBGPEAUDXGI_OUTPUT_DESC1@@@Z
+    long GetDescImpl(unsigned short const (&)[32], DXGI_OUTPUT_DESC1*);
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?GetDescImplFromGDI@CDXGIOutput@@AEAAXAEAY0CA@$$CBGPEAUDXGI_OUTPUT_DESC1@@@Z
+    void GetDescImplFromGDI(unsigned short const (&)[32], DXGI_OUTPUT_DESC1*);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetDisplaySurfaceDataCore@CDXGIOutput@@AEAAJW4DXGI_GETDISPLAYSURFACEDATA_VERSION@@IPEAUIDXGIResource@@@Z
     long GetDisplaySurfaceDataCore(int, unsigned int, IDXGIResource *);

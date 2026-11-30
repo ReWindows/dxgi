@@ -1,7 +1,10 @@
+{"@id":"??1?$unique_storage@U?$resource_policy@PEAUHINSTANCE__@@P6AHPEAU1@@Z$1?FreeLibrary@@YAH0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAA@XZ","symbol_ids":["??1?$unique_storage@U?$resource_policy@PEAUHINSTANCE__@@P6AHPEAU1@@Z$1?FreeLibrary@@YAH0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAA@XZ","??1UniqueHMODULE@@QEAA@XZ"]}
+{"@id":"??1?$vector@_NV?$allocator@_N@std@@@std@@QEAA@XZ","symbol_ids":["??1?$vector@_NV?$allocator@_N@std@@@std@@QEAA@XZ"]}
 {"@id":"??1_com_error@@UEAA@XZ","symbol_ids":["??1_com_error@@UEAA@XZ"]}
-{"@id":"?QueryInterface@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@WLA@EAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@WLA@EAAJAEBU_GUID@@PEAPEAX@Z"]}
+{"@id":"?GetDesc@CSREffect@@UEAA?AUDXGI_EFFECT_DESC@@XZ","symbol_ids":["?GetDesc@CSREffect@@UEAA?AUDXGI_EFFECT_DESC@@XZ"]}
+{"@id":"?Initialize@CShaderResourceBuilder@SREffectRenderPassDx12@@QEAAJPEAUID3D12Device4@@PEAUID3D12CommandQueue@@W4DXGI_FORMAT@@IAEBUDSR_SIZE@@@Z","symbol_ids":["?Initialize@CShaderResourceBuilder@SREffectRenderPassDx12@@QEAAJPEAUID3D12Device4@@PEAUID3D12CommandQueue@@W4DXGI_FORMAT@@IAEBUDSR_SIZE@@@Z"]}
+{"@id":"?QueryInterface@?$CComObject@VCDXGIOutput@@@ATL@@WIA@EAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@?$CComObject@VCDXGIOutput@@@ATL@@WIA@EAAJAEBU_GUID@@PEAPEAX@Z"]}
+{"@id":"?remove@?$list@PEAVCDXGIAdapter@@V?$allocator@PEAVCDXGIAdapter@@@std@@@std@@QEAA@AEBQEAVCDXGIAdapter@@@Z","symbol_ids":["?remove@?$list@PEAVCDXGIAdapter@@V?$allocator@PEAVCDXGIAdapter@@@std@@@std@@QEAA@AEBQEAVCDXGIAdapter@@@Z","?remove@?$list@PEAVCDXGISwapChain@@V?$allocator@PEAVCDXGISwapChain@@@std@@@std@@QEAA@AEBQEAVCDXGISwapChain@@@Z"]}
 {"@id":"__imp_load_CoCreateFreeThreadedMarshaler","symbol_ids":["__imp_load_CoCreateFreeThreadedMarshaler"]}
 {"@id":"__imp_load_GetWindowRect","symbol_ids":["__imp_load_GetWindowRect"]}
-{"@id":"`CDXGISwapChain::SetDecodeBuffer'::`1'::dtor$0","symbol_ids":["`CDXGISwapChain::SetDecodeBuffer'::`1'::dtor$0"]}
 {"@id":"`CDXGISwapChain::UnbindFromDwm'::`1'::dtor$1","symbol_ids":["`CDXGISwapChain::UnbindFromDwm'::`1'::dtor$1"]}
-{"@id":"`CModule::SDKLoadLibraryW'::`1'::catch$74","symbol_ids":["`CModule::SDKLoadLibraryW'::`1'::catch$74"]}

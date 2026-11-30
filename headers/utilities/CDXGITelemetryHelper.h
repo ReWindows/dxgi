@@ -1,15 +1,18 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 21 member(s).
+// Reconstructed from dxgi.dll by Windissect. 26 member(s).
 class CDXGITelemetryHelper {
 public:
-    // Category: Ctor | Source: PDB Internal
-    // Symbol: ??0CDXGITelemetryHelper@@QEAA@XZ
-    CDXGITelemetryHelper();
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?LogCompatShimModeChangeInfo@CDXGITelemetryHelper@@QEAAXAEBUCompatShimModeChangeInfo@@@Z
+    void LogCompatShimModeChangeInfo(CompatShimModeChangeInfo const &);
     // Category: Method | Source: PDB Internal
     // Symbol: ?LogCreateSwapChainDDAEvent@CDXGITelemetryHelper@@QEAAXPEAVCDXGIAdapter@@PEAUIUnknown@@PEBUDXGI_SWAP_CHAIN_DESC1@@PEAPEAUIDXGISwapChainDWM1@@J@Z
     void LogCreateSwapChainDDAEvent(CDXGIAdapter *, IUnknown *, DXGI_SWAP_CHAIN_DESC1const *, IDXGISwapChainDWM1* *, long);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?LogCreateSwapChainDWMEvent@CDXGITelemetryHelper@@QEAAXPEAVCDXGIAdapter@@PEAUIUnknown@@PEBUDXGI_SWAP_CHAIN_DESC_INTERNAL@@PEAPEAUIDXGISwapChainDWM@@J@Z
+    void LogCreateSwapChainDWMEvent(CDXGIAdapter *, IUnknown *, DXGI_SWAP_CHAIN_DESC_INTERNAL const *, IDXGISwapChainDWM * *, long);
     // Category: Method | Source: PDB Internal
     // Symbol: ?LogCreateSwapChainEvent@CDXGITelemetryHelper@@QEAAXPEAVCDXGIAdapter@@PEAUIUnknown@@PEBUDXGI_SWAP_CHAIN_DESC@@PEAPEAUIDXGISwapChain@@J@Z
     void LogCreateSwapChainEvent(CDXGIAdapter *, IUnknown *, DXGI_SWAP_CHAIN_DESC const *, IDXGISwapChain * *, long);
@@ -32,8 +35,14 @@ public:
     // Symbol: ?LogDeviceRemovalSupportStatus@CDXGITelemetryHelper@@QEAAX_NJ@Z
     void LogDeviceRemovalSupportStatus(bool, long);
     // Category: Method | Source: PDB Internal
+    // Symbol: ?LogEffectCreation@CDXGITelemetryHelper@@QEAAXAEBU_LUID@@AEBUDXGI_EFFECT_DESC@@W4DXGI_FORMAT@@2W4DXGI_COLOR_SPACE_TYPE@@3IIIIUPACKAGE_VERSION@@W4DXGI_EFFECT_FAIL_REASON@@J@Z
+    void LogEffectCreation(_LUID const &, DXGI_EFFECT_DESC const &, int, int, int, int, unsigned int, unsigned int, unsigned int, unsigned int, PACKAGE_VERSION, int, long);
+    // Category: Method | Source: PDB Internal
     // Symbol: ?LogFullscreenPresentInfo@CDXGITelemetryHelper@@QEAAXAEBU_LUID@@AEBUFullscreenPresentInfo@@@Z
     void LogFullscreenPresentInfo(_LUID const &, FullscreenPresentInfo const &);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?LogGpuPreferenceInfo@CDXGITelemetryHelper@@QEAAXAEBUEnumAdapterByGpuPreferenceInfo@@W4ADAPTER_ENUM_ORDER@@W4GPU_PREFERENCE_DECIDING_FACTOR@@@Z
+    void LogGpuPreferenceInfo(EnumAdapterByGpuPreferenceInfo const &, int, int);
     // Category: Method | Source: PDB Internal
     // Symbol: ?LogHybridScanOutInfo@CDXGITelemetryHelper@@QEAAXAEBU_LUID@@AEBUHybridScanOutTelemetryInfo@@@Z
     void LogHybridScanOutInfo(_LUID const &, HybridScanOutTelemetryInfo const &);
@@ -43,6 +52,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?LogResizeBuffers@CDXGITelemetryHelper@@QEAAXAEBVCDXGISwapChain@@AEBU_LUID@@AEBUResizeBuffersTelemetryInfo@@IIW4DXGI_FORMAT@@@Z
     void LogResizeBuffers(CDXGISwapChain const &, _LUID const &, ResizeBuffersTelemetryInfo const &, unsigned int, unsigned int, int);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?LogResizeBuffersFullscreenProxyModeEvent@CDXGITelemetryHelper@@QEAAXPEAUDXGI_SWAP_CHAIN_DESC_INTERNAL@@PEAUIDXGIResource@@@Z
+    void LogResizeBuffersFullscreenProxyModeEvent(DXGI_SWAP_CHAIN_DESC_INTERNAL *, IDXGIResource *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?LogSetColorSpace1ChangeEvent@CDXGITelemetryHelper@@QEAAXAEBU_LUID@@W4DXGI_COLOR_SPACE_TYPE@@_N2@Z
     void LogSetColorSpace1ChangeEvent(_LUID const &, int, bool, bool);
@@ -58,6 +70,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?LogTakeOwnershipCall@CDXGITelemetryHelper@@QEAAXXZ
     void LogTakeOwnershipCall();
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?LogWinSwapEffectUpgradeCompatStatus@CDXGITelemetryHelper@@QEAAXW4WINDOWEDSWAPEFFECTUPGRADE_REASON@@@Z
+    void LogWinSwapEffectUpgradeCompatStatus(int);
     // Category: Method | Source: PDB Internal
     // Symbol: ?Register@CDXGITelemetryHelper@@UEAAJXZ
     virtual long Register();

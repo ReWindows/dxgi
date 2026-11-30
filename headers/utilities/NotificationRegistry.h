@@ -1,11 +1,14 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 6 member(s).
+// Reconstructed from dxgi.dll by Windissect. 7 member(s).
 class NotificationRegistry {
 public:
     class NotificationRecord;
 public:
+    // Category: Ctor | Source: PDB Internal
+    // Symbol: ??0NotificationRegistry@@QEAA@XZ
+    NotificationRegistry();
     // Category: Method | Source: PDB Internal
     // Symbol: ?NotifyAll@NotificationRegistry@@QEBAXXZ
     void NotifyAll() const;

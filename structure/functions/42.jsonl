@@ -1,18 +1,21 @@
+{"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(D3DKMT_PRESENT_MULTIPLANE_OVERLAY const *)>","symbol_ids":["<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(D3DKMT_PRESENT_MULTIPLANE_OVERLAY const *)>"]}
 {"@id":"??0SubscriptionList@details_abi@wil@@QEAA@XZ","symbol_ids":["??0SubscriptionList@details_abi@wil@@QEAA@XZ"]}
 {"@id":"?AddRef@?$CUseCountedObject@VCD3D12Resource@@@@W7EAAKXZ","symbol_ids":["?AddRef@?$CUseCountedObject@VCD3D12Resource@@@@W7EAAKXZ"]}
 {"@id":"?AddRef@CPublicUseCountWatcher@@UEAAKXZ","symbol_ids":["?AddRef@CPublicUseCountWatcher@@UEAAKXZ"]}
 {"@id":"?Class@SAdapterDesc@@QEBA?AW4ADAPTER_CLASS@@XZ","symbol_ids":["?Class@SAdapterDesc@@QEBA?AW4ADAPTER_CLASS@@XZ"]}
-{"@id":"?CreateProxiesAndActivateFlip@CDXGISwapChain@@IEAAXPEBI_N1@Z","symbol_ids":["?CreateProxiesAndActivateFlip@CDXGISwapChain@@IEAAXPEBI_N1@Z","CDXGISwapChain::CreateProxiesAndActivateFlip"]}
+{"@id":"?CreateProxiesAndActivateFlip@CDXGISwapChain@@IEAAXPEBI_N1@Z","symbol_ids":["?CreateProxiesAndActivateFlip@CDXGISwapChain@@IEAAXPEBI_N1@Z"]}
 {"@id":"?FindClosestMatchingModeValidate@CDXGIOutput@@QEAAXPEBXPEAX@Z","symbol_ids":["?FindClosestMatchingModeValidate@CDXGIOutput@@QEAAXPEBXPEAX@Z"]}
-{"@id":"?GetPrivateData@?$CDXGIUseCountedObjectImpl@UILockOwner@@UIDXGIIndirectSwapChain@@@@UEAAJAEBU_GUID@@PEAIPEAX@Z","symbol_ids":["?GetPrivateData@?$CDXGIUseCountedObjectImpl@UILockOwner@@UIDXGIIndirectSwapChain@@@@UEAAJAEBU_GUID@@PEAIPEAX@Z","?GetPrivateData@?$CDXGIUseCountedObjectImpl@UILockOwner@@UIDXGISwapChain4@@@@UEAAJAEBU_GUID@@PEAIPEAX@Z"]}
+{"@id":"?GetPrivateData@?$CDXGIUseCountedObjectImpl@UILockOwner@@UIDXGIIndirectSwapChain@@@@UEAAJAEBU_GUID@@PEAIPEAX@Z","symbol_ids":["?GetPrivateData@?$CDXGIUseCountedObjectImpl@UILockOwner@@UIDXGIIndirectSwapChain@@@@UEAAJAEBU_GUID@@PEAIPEAX@Z"]}
 {"@id":"?Release@?$CComCachedTearOffObject@VCDXGISwapChainDWMLegacy@@@ATL@@UEAAKXZ","symbol_ids":["?Release@?$CComCachedTearOffObject@VCDXGISwapChainDWMLegacy@@@ATL@@UEAAKXZ"]}
 {"@id":"?SetMatrixTransform@CDXGISwapChain@@UEAAJPEBUDXGI_MATRIX_3X2_F@@@Z","symbol_ids":["?SetMatrixTransform@CDXGISwapChain@@UEAAJPEBUDXGI_MATRIX_3X2_F@@@Z"]}
 {"@id":"?SetPrivateData@CDXGISwapChainDWMLegacy@@UEAAJAEBU_GUID@@IPEBX@Z","symbol_ids":["?SetPrivateData@CDXGISwapChainDWMLegacy@@UEAAJAEBU_GUID@@IPEBX@Z"]}
 {"@id":"?SetPrivateDataHelper@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput6@@@@IEAAJAEBU_GUID@@IPEBXI@Z","symbol_ids":["?SetPrivateDataHelper@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput6@@@@IEAAJAEBU_GUID@@IPEBXI@Z"]}
+{"@id":"?_Cache@CComObjectRootBase@ATL@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z","symbol_ids":["?_Cache@CComObjectRootBase@ATL@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z"]}
 {"@id":"?erase@?$vector@_NV?$allocator@_N@std@@@std@@QEAA?AV?$_Vb_iterator@U?$_Wrap_alloc@V?$allocator@I@std@@@std@@@2@V?$_Vb_const_iterator@U?$_Wrap_alloc@V?$allocator@I@std@@@std@@@2@0@Z","symbol_ids":["?erase@?$vector@_NV?$allocator@_N@std@@@std@@QEAA?AV?$_Vb_iterator@U?$_Wrap_alloc@V?$allocator@I@std@@@std@@@2@V?$_Vb_const_iterator@U?$_Wrap_alloc@V?$allocator@I@std@@@std@@@2@0@Z"]}
 {"@id":"AslStringAnsiToUnicode","symbol_ids":["AslStringAnsiToUnicode"]}
 {"@id":"SdbGetStringTagPtr","symbol_ids":["SdbGetStringTagPtr"]}
 {"@id":"SdbGuestTargetPlatformFlagsToRuntimePlatformFlags","symbol_ids":["SdbGuestTargetPlatformFlagsToRuntimePlatformFlags"]}
 {"@id":"_o__wcsicmp","symbol_ids":["_o__wcsicmp","_wcsicmp"]}
-{"@id":"`<lambda_d254e9632de685c8c421165889285038>::operator()'::`1'::dtor$0","symbol_ids":["`<lambda_d254e9632de685c8c421165889285038>::operator()'::`1'::dtor$0"]}
+{"@id":"`<lambda_d254e9632de685c8c421165889285038>::operator()'::`1'::dtor$0","symbol_ids":["`<lambda_d254e9632de685c8c421165889285038>::operator()'::`1'::dtor$0","`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$0","`CDXGISwapChain::ValidatePresent'::`1'::dtor$0","`CDXGISwapChain::ValidatePresent'::`1'::dtor$1","`StereoModuleData::EvalAvailability'::`1'::dtor$2"]}
 {"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$2","symbol_ids":["`CD3D12Device::CD3D12Device'::`1'::dtor$2"]}
+{"@id":"`CDXGIAdapter::EnumOutputs2'::`2'::SAPIETWHelper::~SAPIETWHelper","symbol_ids":["`CDXGIAdapter::EnumOutputs2'::`2'::SAPIETWHelper::~SAPIETWHelper"]}

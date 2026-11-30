@@ -1,12 +1,15 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 9 member(s).
+// Reconstructed from dxgi.dll by Windissect. 10 member(s).
 class CPublicUseCountWatcher {
 public:
     // Category: Refcount | Source: PDB Internal
     // Symbol: ?AddRef@CPublicUseCountWatcher@@UEAAKXZ
     virtual unsigned long AddRef();
+    // Category: Ctor | Source: PDB Internal
+    // Symbol: ??0CPublicUseCountWatcher@@QEAA@PEAVCPublicUseCountWatcherBase@@@Z
+    CPublicUseCountWatcher(CPublicUseCountWatcherBase *);
     // Category: Refcount | Source: PDB Internal
     // Symbol: ?QueryInterface@CPublicUseCountWatcher@@UEAAJAEBU_GUID@@PEAPEAX@Z
     virtual long QueryInterface(_GUID const &, void * *);

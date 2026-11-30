@@ -1,10 +1,14 @@
 {"@id":"??$StretchScanline@$0FJ@$0FG@@@YAXPEAEII0II@Z","symbol_ids":["??$StretchScanline@$0FJ@$0FG@@@YAXPEAEII0II@Z"]}
-{"@id":"??1?$unique_refcntptr@UID3D11Texture2D@@$0A@@@QEAA@XZ","symbol_ids":["??1?$unique_refcntptr@UID3D11Texture2D@@$0A@@@QEAA@XZ"]}
+{"@id":"??$_Emplace_reallocate@AEBW4DXGI_DETOUR_CALL_ID@@@?$vector@W4DXGI_DETOUR_CALL_ID@@V?$allocator@W4DXGI_DETOUR_CALL_ID@@@std@@@std@@AEAAPEAW4DXGI_DETOUR_CALL_ID@@QEAW42@AEBW42@@Z","symbol_ids":["??$_Emplace_reallocate@AEBW4DXGI_DETOUR_CALL_ID@@@?$vector@W4DXGI_DETOUR_CALL_ID@@V?$allocator@W4DXGI_DETOUR_CALL_ID@@@std@@@std@@AEAAPEAW4DXGI_DETOUR_CALL_ID@@QEAW42@AEBW42@@Z"]}
+{"@id":"??1?$CComObject@VCDXGIOutput@@@ATL@@UEAA@XZ","symbol_ids":["??1?$CComObject@VCDXGIOutput@@@ATL@@UEAA@XZ"]}
+{"@id":"??1?$unique_storage@U?$resource_policy@PEAGP6AXPEAX@Z$1?CoTaskMemFree@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@QEAA@XZ","symbol_ids":["??1?$unique_storage@U?$resource_policy@PEAGP6AXPEAX@Z$1?CoTaskMemFree@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@QEAA@XZ"]}
 {"@id":"??1CProtectFinalConstruct@?$CUseCountedObject@VCD3D12Fence@@@@QEAA@XZ","symbol_ids":["??1CProtectFinalConstruct@?$CUseCountedObject@VCD3D12Fence@@@@QEAA@XZ"]}
+{"@id":"?Attach@?$CComPtrBase@VCDXGISwapChain@@@ATL@@QEAAXPEAVCDXGISwapChain@@@Z","symbol_ids":["?Attach@?$CComPtrBase@VCDXGISwapChain@@@ATL@@QEAAXPEAVCDXGISwapChain@@@Z"]}
+{"@id":"?CopyF6@CDetourDis@@IEAAPEAEPEBUCOPYENTRY@1@PEAE1@Z","symbol_ids":["?CopyF6@CDetourDis@@IEAAPEAEPEBUCOPYENTRY@1@PEAE1@Z"]}
 {"@id":"?GetMultiplaneOverlayCaps@CD3D12Device@@UEAAJIPEAUDXGI_MULTIPLANE_OVERLAY_CAPS@@PEAH@Z","symbol_ids":["?GetMultiplaneOverlayCaps@CD3D12Device@@UEAAJIPEAUDXGI_MULTIPLANE_OVERLAY_CAPS@@PEAH@Z"]}
 {"@id":"?GetThreadContext@ThreadFailureCallbackHolder@details@wil@@SA_NPEAUFailureInfo@3@PEAV123@PEAD_K@Z","symbol_ids":["?GetThreadContext@ThreadFailureCallbackHolder@details@wil@@SA_NPEAUFailureInfo@3@PEAV123@PEAD_K@Z"]}
 {"@id":"?QueryInterface@?$CComObject@VCDXGIFactory@@@ATL@@WMI@EAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@?$CComObject@VCDXGIFactory@@@ATL@@WMI@EAAJAEBU_GUID@@PEAPEAX@Z"]}
-{"@id":"?SetFullscreenState@CDXGISwapChain@@UEAAJHPEAUIDXGIOutput@@@Z","symbol_ids":["?SetFullscreenState@CDXGISwapChain@@UEAAJHPEAUIDXGIOutput@@@Z","CDXGISwapChain::SetFullscreenState"]}
+{"@id":"?SetFullscreenState@CDXGISwapChain@@UEAAJHPEAUIDXGIOutput@@@Z","symbol_ids":["?SetFullscreenState@CDXGISwapChain@@UEAAJHPEAUIDXGIOutput@@@Z"]}
 {"@id":"?UCBreakCyclicReferences@CDXGIIndirectSwapChain@@UEAAXXZ","symbol_ids":["?UCBreakCyclicReferences@CDXGIIndirectSwapChain@@UEAAXXZ","?UCBreakCyclicReferences@CDXGISwapChain@@UEAAXXZ"]}
 {"@id":"?_Forced_rehash@?$_Hash@V?$_Umap_traits@USGuid@@VCPrivateData@@V?$_Uhash_compare@USGuid@@V?$hash@USGuid@@@std@@U?$equal_to@USGuid@@@3@@std@@V?$allocator@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@4@$0A@@std@@@std@@IEAAX_K@Z","symbol_ids":["?_Forced_rehash@?$_Hash@V?$_Umap_traits@USGuid@@VCPrivateData@@V?$_Uhash_compare@USGuid@@V?$hash@USGuid@@@std@@U?$equal_to@USGuid@@@3@@std@@V?$allocator@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@4@$0A@@std@@@std@@IEAAX_K@Z"]}
 {"@id":"__imp_load_GetCurrentDpiInfo","symbol_ids":["__imp_load_GetCurrentDpiInfo"]}

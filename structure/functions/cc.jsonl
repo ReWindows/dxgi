@@ -1,7 +1,10 @@
 {"@id":"??$_Find_lower_bound@U?$pair@U_LUID@@_K@std@@@?$_Tree@V?$_Tmap_traits@U?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@U?$less@U?$pair@U_LUID@@_K@std@@@2@V?$allocator@U?$pair@$$CBU?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@@std@@@2@$0A@@std@@@std@@IEBA?AU?$_Tree_find_result@PEAU?$_Tree_node@U?$pair@$$CBU?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@@std@@PEAX@std@@@1@AEBU?$pair@U_LUID@@_K@1@@Z","symbol_ids":["??$_Find_lower_bound@U?$pair@U_LUID@@_K@std@@@?$_Tree@V?$_Tmap_traits@U?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@U?$less@U?$pair@U_LUID@@_K@std@@@2@V?$allocator@U?$pair@$$CBU?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@@std@@@2@$0A@@std@@@std@@IEBA?AU?$_Tree_find_result@PEAU?$_Tree_node@U?$pair@$$CBU?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@@std@@PEAX@std@@@1@AEBU?$pair@U_LUID@@_K@1@@Z"]}
-{"@id":"?AddRef@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WNA@EAAKXZ","symbol_ids":["?AddRef@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WNA@EAAKXZ","?AddRef@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WNA@EAAKXZ"]}
+{"@id":"??1_ATL_BASE_MODULE70@ATL@@QEAA@XZ","symbol_ids":["??1_ATL_BASE_MODULE70@ATL@@QEAA@XZ"]}
 {"@id":"?Clear@ThreadLocalData@details_abi@wil@@QEAAXXZ","symbol_ids":["?Clear@ThreadLocalData@details_abi@wil@@QEAAXXZ"]}
+{"@id":"?ExecuteInternal@CHDRConverter@@AEAAJPEAUIUnknown@@PEAUIDXGIResource@@II1@Z","symbol_ids":["?ExecuteInternal@CHDRConverter@@AEAAJPEAUIUnknown@@PEAUIDXGIResource@@II1@Z"]}
 {"@id":"?OnPrintScreen@CDXGIFactory@@QEAAH_KPEAUHWND__@@@Z","symbol_ids":["?OnPrintScreen@CDXGIFactory@@QEAAH_KPEAUHWND__@@@Z"]}
+{"@id":"?Release@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WII@EAAKXZ","symbol_ids":["?Release@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WII@EAAKXZ"]}
 {"@id":"?ReleaseFromSwapChain@CDXGILightweightDevice@@UEAAXXZ","symbol_ids":["?ReleaseFromSwapChain@CDXGILightweightDevice@@UEAAXXZ"]}
 {"@id":"__imp_load_CoCreateInstance","symbol_ids":["__imp_load_CoCreateInstance"]}
+{"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::catch$17","symbol_ids":["`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::catch$17"]}
 {"@id":"`CLazyModule::DCompositionInfo::DCompositionInfo'::`1'::dtor$7","symbol_ids":["`CLazyModule::DCompositionInfo::DCompositionInfo'::`1'::dtor$7"]}

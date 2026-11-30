@@ -1,17 +1,17 @@
 {"@id":"??$ReportFailure_Return@$00@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z","symbol_ids":["??$ReportFailure_Return@$00@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"]}
 {"@id":"??$_Destroy_range@V?$allocator@USAdapterDesc@@@std@@@std@@YAXPEAUSAdapterDesc@@QEAU1@AEAV?$allocator@USAdapterDesc@@@0@@Z","symbol_ids":["??$_Destroy_range@V?$allocator@USAdapterDesc@@@std@@@std@@YAXPEAUSAdapterDesc@@QEAU1@AEAV?$allocator@USAdapterDesc@@@0@@Z"]}
-{"@id":"??0?$CComPtrBase@VCDXGIOutput@@@ATL@@IEAA@PEAVCDXGIOutput@@@Z","symbol_ids":["??0?$CComPtrBase@VCDXGIOutput@@@ATL@@IEAA@PEAVCDXGIOutput@@@Z"]}
 {"@id":"??0CETWEvent_IDXGIOutput_GetDisplayModeList@@QEAA@PEAXW4DXGI_FORMAT@@IPEBIPEBUDXGI_MODE_DESC@@@Z","symbol_ids":["??0CETWEvent_IDXGIOutput_GetDisplayModeList@@QEAA@PEAXW4DXGI_FORMAT@@IPEBIPEBUDXGI_MODE_DESC@@@Z"]}
+{"@id":"??1?$unique_ptr@VCShaderRenderPass@SREffectRenderPassDx12@@U?$default_delete@VCShaderRenderPass@SREffectRenderPassDx12@@@std@@@std@@QEAA@XZ","symbol_ids":["??1?$unique_ptr@VCShaderRenderPass@SREffectRenderPassDx12@@U?$default_delete@VCShaderRenderPass@SREffectRenderPassDx12@@@std@@@std@@QEAA@XZ"]}
 {"@id":"?CreatePresentLimitSemaphore@@YAJPEAPEAX@Z","symbol_ids":["?CreatePresentLimitSemaphore@@YAJPEAPEAX@Z"]}
+{"@id":"?DetachDetours@@YAJAEBV?$vector@W4DXGI_DETOUR_CALL_ID@@V?$allocator@W4DXGI_DETOUR_CALL_ID@@@std@@@std@@@Z","symbol_ids":["?DetachDetours@@YAJAEBV?$vector@W4DXGI_DETOUR_CALL_ID@@V?$allocator@W4DXGI_DETOUR_CALL_ID@@@std@@@std@@@Z"]}
 {"@id":"?GetDevice@CDXGISwapChain@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?GetDevice@CDXGISwapChain@@UEAAJAEBU_GUID@@PEAPEAX@Z"]}
-{"@id":"?GetDwmDescImpl@CDXGIOutput@@AEAAJW4DISPLAYCONFIG_DEVICE_INFO_TYPE_INTERNAL@@PEAUDXGI_OUTPUT_DWM_DESC@@@Z","symbol_ids":["?GetDwmDescImpl@CDXGIOutput@@AEAAJW4DISPLAYCONFIG_DEVICE_INFO_TYPE_INTERNAL@@PEAUDXGI_OUTPUT_DWM_DESC@@@Z","CDXGIOutput::GetDwmDescImpl"]}
-{"@id":"?StringCchPrintfA@details@wil@@YAJPEAD_KPEBDZZ","symbol_ids":["?StringCchPrintfA@details@wil@@YAJPEAD_KPEBDZZ"]}
+{"@id":"?GetDwmDescImpl@CDXGIOutput@@AEAAJW4DISPLAYCONFIG_DEVICE_INFO_TYPE_INTERNAL@@PEAUDXGI_OUTPUT_DWM_DESC@@@Z","symbol_ids":["?GetDwmDescImpl@CDXGIOutput@@AEAAJW4DISPLAYCONFIG_DEVICE_INFO_TYPE_INTERNAL@@PEAUDXGI_OUTPUT_DWM_DESC@@@Z"]}
+{"@id":"?QueryInterface@error_info_fallback@impl@winrt@@W7EAAHAEBUguid@3@PEAPEAX@Z","symbol_ids":["?QueryInterface@error_info_fallback@impl@winrt@@W7EAAHAEBUguid@3@PEAPEAX@Z"]}
 {"@id":"?_Log_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z","symbol_ids":["?_Log_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z"]}
 {"@id":"SdbpCheckFromStringVersion","symbol_ids":["SdbpCheckFromStringVersion"]}
 {"@id":"SdbpInitializeSearchDBContext","symbol_ids":["SdbpInitializeSearchDBContext"]}
-{"@id":"`CD3D12Device::GetCaps'::`1'::dtor$0","symbol_ids":["`CD3D12Device::GetCaps'::`1'::dtor$0"]}
-{"@id":"`CDXGIAdapter::RegisterVideoMemoryBudgetChangeNotificationEvent'::`1'::catch$24","symbol_ids":["`CDXGIAdapter::RegisterVideoMemoryBudgetChangeNotificationEvent'::`1'::catch$24"]}
-{"@id":"`CDXGISwapChain::CreateProxyFlipHelper'::`1'::dtor$3","symbol_ids":["`CDXGISwapChain::CreateProxyFlipHelper'::`1'::dtor$3"]}
+{"@id":"`CD3D12Device::GetCaps'::`1'::dtor$0","symbol_ids":["`CD3D12Device::GetCaps'::`1'::dtor$0","`CDXGIFactory::CreateOutputFromHandle'::`1'::dtor$1","`CDXGIFactory::CreateSwapChainValidate'::`1'::dtor$3","`CDXGIOutput::GetDwmDescImpl'::`1'::dtor$0","`CDXGISwapChain::IsIndirectUsingPrimaries'::`1'::dtor$0"]}
+{"@id":"`CDXGIFactory::SampleAdapters'::`1'::catch$6","symbol_ids":["`CDXGIFactory::SampleAdapters'::`1'::catch$6"]}
 {"@id":"`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::dtor$5","symbol_ids":["`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::dtor$5"]}
 {"@id":"`CLazyModule::ETWRundown'::`1'::dtor$0","symbol_ids":["`CLazyModule::ETWRundown'::`1'::dtor$0"]}
-{"@id":"`CMTUseCountedObject<CDXGIIndirectSwapChain>::CMTUseCountedObject<CDXGIIndirectSwapChain>'::`1'::dtor$2","symbol_ids":["`CMTUseCountedObject<CDXGIIndirectSwapChain>::CMTUseCountedObject<CDXGIIndirectSwapChain>'::`1'::dtor$2"]}
+{"@id":"`CMTUseCountedObject<CDXGIIndirectSwapChain>::CMTUseCountedObject<CDXGIIndirectSwapChain>'::`1'::dtor$2","symbol_ids":["`CMTUseCountedObject<CDXGIIndirectSwapChain>::CMTUseCountedObject<CDXGIIndirectSwapChain>'::`1'::dtor$2","`CMTUseCountedObject<CDXGISwapChainApplicationClass>::CMTUseCountedObject<CDXGISwapChainApplicationClass>'::`1'::dtor$2","`CMTUseCountedObject<CDXGISwapChainDWMClass<CDXGISwapChainDWMLegacy> >::CMTUseCountedObject<CDXGISwapChainDWMClass<CDXGISwapChainDWMLegacy> >'::`1'::dtor$2"]}

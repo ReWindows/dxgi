@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 85 member(s).
+// Reconstructed from dxgi.dll by Windissect. 93 member(s).
 class CDXGIFactory {
 public:
     // Category: Method | Source: PDB Internal
@@ -10,6 +10,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?ApplicationPresentationModeImpl@CDXGIFactory@@QEAAJPEAUHWND__@@PEAXPEAW4DXGI_APPLICATION_PRESENT_MODE@@AEBU_GUID@@PEAPEAX@Z
     long ApplicationPresentationModeImpl(HWND__*, void *, int *, _GUID const &, void * *);
+    // Category: Ctor | Source: PDB Internal
+    // Symbol: ??0CDXGIFactory@@QEAA@XZ
+    CDXGIFactory();
     // Category: Method | Source: PDB Internal
     // Symbol: ?CheckFeatureSupport@CDXGIFactory@@UEAAJW4DXGI_FEATURE@@PEAXI@Z
     virtual long CheckFeatureSupport(int, void *, unsigned int);
@@ -101,6 +104,12 @@ public:
     // Symbol: ?FinalRelease@CDXGIFactory@@QEAAXXZ
     void FinalRelease();
     // Category: Accessor | Source: PDB Internal
+    // Symbol: ?GetAdapterDescByLuid@CDXGIFactory@@QEBAPEBUSAdapterDesc@@AEBU_LUID@@@Z
+    SAdapterDesc const * GetAdapterDescByLuid(_LUID const &) const;
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?GetCompatShimInfo@CDXGIFactory@@UEAAXPEAUDXGI_COMPATSHIM_INFO@@@Z
+    virtual void GetCompatShimInfo(DXGI_COMPATSHIM_INFO *);
+    // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetCreationFlags@CDXGIFactory@@UEAAIXZ
     virtual unsigned int GetCreationFlags();
     // Category: Accessor | Source: PDB Internal
@@ -152,6 +161,9 @@ public:
     // Symbol: ?LOTryEnter@CDXGIFactory@@UEAAHXZ
     virtual int LOTryEnter();
     // Category: Method | Source: PDB Internal
+    // Symbol: ?LoadEffects@CDXGIFactory@@UEAAJPEBG@Z
+    virtual long LoadEffects(unsigned short const *);
+    // Category: Method | Source: PDB Internal
     // Symbol: ?MakeWindowAssociation@CDXGIFactory@@UEAAJPEAUHWND__@@I@Z
     virtual long MakeWindowAssociation(HWND__*, unsigned int);
     // Category: Method | Source: PDB Internal
@@ -194,6 +206,9 @@ public:
     // Symbol: ?ReleaseLock@CDXGIFactory@@UEAAXXZ
     virtual void ReleaseLock();
     // Category: Method | Source: PDB Internal
+    // Symbol: ?ResetCompatValues@CDXGIFactory@@UEAAXXZ
+    virtual void ResetCompatValues();
+    // Category: Method | Source: PDB Internal
     // Symbol: ?SampleAdapters@CDXGIFactory@@QEAAJXZ
     long SampleAdapters();
     // Category: Accessor | Source: PDB Internal
@@ -229,6 +244,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?ValidateSwapChainSource@CDXGIFactory@@QEAAJPEAUIUnknown@@PEAUSWAP_CHAIN_CREATION_SOURCE@@@Z
     long ValidateSwapChainSource(IUnknown *, SWAP_CHAIN_CREATION_SOURCE *);
+    // Category: Dtor | Source: PDB Internal
+    // Symbol: ??1CDXGIFactory@@QEAA@XZ
+    ~CDXGIFactory();
 protected:
     // Category: Method | Source: PDB Internal
     // Symbol: ?CreateSwapChainDWMImpl@CDXGIFactory@@IEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC_INTERNAL@@PEAPEAUIDXGISwapChainDWM@@@Z
@@ -244,6 +262,9 @@ protected:
     void CreateSwapChainValidate(IUnknown *, DXGI_SWAP_CHAIN_DESC_INTERNAL *, CDXGIOutput *, bool, void * *);
 private:
     // Category: Method | Source: PDB Internal
+    // Symbol: ?ApplyDynamicSwitchPreference@CDXGIFactory@@AEAAXU_DYNAMIC_SWITCH_DECISION@@@Z
+    void ApplyDynamicSwitchPreference(_DYNAMIC_SWITCH_DECISION);
+    // Category: Method | Source: PDB Internal
     // Symbol: ?ClearAdapters@CDXGIFactory@@AEAAXP6AJPEBU_D3DKMT_CLOSEADAPTER@@@Z@Z
     void ClearAdapters(long ( *)(_D3DKMT_CLOSEADAPTER const *));
     // Category: Method | Source: PDB Internal
@@ -252,6 +273,9 @@ private:
     // Category: Method | Source: PDB Internal
     // Symbol: ?CreateIndirectSwapChainImpl@CDXGIFactory@@AEAAJPEAUIDXGIDevice@@AEBUTConstructorArgs@CDXGIIndirectSwapChain@@PEAPEAV4@@Z
     long CreateIndirectSwapChainImpl(IDXGIDevice *, WindissectOpaque const &, CDXGIIndirectSwapChain * *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?EvaluateDynamicSwitch@CDXGIFactory@@AEAA?AU_DYNAMIC_SWITCH_DECISION@@XZ
+    _DYNAMIC_SWITCH_DECISION EvaluateDynamicSwitch();
     // Category: Method | Source: PDB Internal
     // Symbol: ?FindBasicRender@CDXGIFactory@@AEAAXAEAI@Z
     void FindBasicRender(unsigned int &);

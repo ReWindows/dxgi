@@ -1,3 +1,4 @@
+{"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_CHANGEVIDEOMMEMORYRESERVATION const *)>","symbol_ids":["<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_CHANGEVIDEOMMEMORYRESERVATION const *)>"]}
 {"@id":"??$StretchScanline@$0FI@$0FH@@@YAXPEAEII0II@Z","symbol_ids":["??$StretchScanline@$0FI@$0FH@@@YAXPEAEII0II@Z","??$StretchScanline@$0FI@$0FI@@@YAXPEAEII0II@Z","??$StretchScanline@$0FI@$0FL@@@YAXPEAEII0II@Z"]}
 {"@id":"??0CETWEvent_IDXGIOutput_TakeOwnership@@QEAA@PEAXPEBUIUnknown@@H@Z","symbol_ids":["??0CETWEvent_IDXGIOutput_TakeOwnership@@QEAA@PEAXPEBUIUnknown@@H@Z"]}
 {"@id":"??1?$_Func_class@X$$V@std@@QEAA@XZ","symbol_ids":["??1?$_Func_class@X$$V@std@@QEAA@XZ","??1?$function@$$A6AXXZ@std@@QEAA@XZ"]}
@@ -6,9 +7,13 @@
 {"@id":"?ApplyCompatResolutionQuirking@@YAXPEAI0@Z","symbol_ids":["?ApplyCompatResolutionQuirking@@YAXPEAI0@Z","ApplyCompatResolutionQuirking"]}
 {"@id":"?DestroyMutex@CDXGIMutexInSeparateThread@@QEAAXXZ","symbol_ids":["?DestroyMutex@CDXGIMutexInSeparateThread@@QEAAXXZ"]}
 {"@id":"?FormatNtStatusMsg@details@wil@@YAXJPEAGK@Z","symbol_ids":["?FormatNtStatusMsg@details@wil@@YAXJPEAGK@Z"]}
+{"@id":"?InitPresentEffectsEligibility@CModule@@QEAAXXZ","symbol_ids":["?InitPresentEffectsEligibility@CModule@@QEAAXXZ"]}
+{"@id":"?Return_HrMsg@in1diag3@details@wil@@YAXPEAXIPEBDJ1ZZ","symbol_ids":["?Return_HrMsg@in1diag3@details@wil@@YAXPEAXIPEBDJ1ZZ"]}
+{"@id":"?UseProxyFlip@CDXGISwapChain@@AEBA_NXZ","symbol_ids":["?UseProxyFlip@CDXGISwapChain@@AEBA_NXZ"]}
 {"@id":"?_GetEntries@CDXGISwapChain@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ","symbol_ids":["?_GetEntries@CDXGISwapChain@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ"]}
 {"@id":"SdbpGetPathCustomSdbPreRS3","symbol_ids":["SdbpGetPathCustomSdbPreRS3"]}
 {"@id":"`ATL::CComObject<CDXGIFactory>::CreateInstance'::`1'::dtor$0","symbol_ids":["`ATL::CComObject<CDXGIFactory>::CreateInstance'::`1'::dtor$0"]}
-{"@id":"`CDXGIFactory::SampleAdapters'::`1'::catch$15","symbol_ids":["`CDXGIFactory::SampleAdapters'::`1'::catch$15"]}
 {"@id":"`CDXGIOutput::FindClosestMatchingModeFromDesktop'::`1'::catch$0","symbol_ids":["`CDXGIOutput::FindClosestMatchingModeFromDesktop'::`1'::catch$0"]}
+{"@id":"`CDXGISwapChain::SetFullscreenState'::`1'::dtor$4","symbol_ids":["`CDXGISwapChain::SetFullscreenState'::`1'::dtor$4"]}
 {"@id":"`dllmain_crt_process_attach'::`1'::fin$0","symbol_ids":["`dllmain_crt_process_attach'::`1'::fin$0"]}
+{"@id":"`std::map<std::basic_string<char,std::char_traits<char>,std::allocator<char> >,std::vector<unsigned long,std::allocator<unsigned long> >,std::less<std::basic_string<char,std::char_traits<char>,std::allocator<char> > >,std::allocator<std::pair<std::basic_string<char,std::char_traits<char>,std::allocator<char> > const ,std::vector<unsigned long,std::allocator<unsigned long> > > > >::_Try_emplace<std::basic_string<char,std::char_traits<char>,std::allocator<char> > const &>'::`1'::dtor$2","symbol_ids":["`std::map<std::basic_string<char,std::char_traits<char>,std::allocator<char> >,std::vector<unsigned long,std::allocator<unsigned long> >,std::less<std::basic_string<char,std::char_traits<char>,std::allocator<char> > >,std::allocator<std::pair<std::basic_string<char,std::char_traits<char>,std::allocator<char> > const ,std::vector<unsigned long,std::allocator<unsigned long> > > > >::_Try_emplace<std::basic_string<char,std::char_traits<char>,std::allocator<char> > const &>'::`1'::dtor$2"]}

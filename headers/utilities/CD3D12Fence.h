@@ -7,7 +7,7 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?CreateSharedHandle@CD3D12Fence@@UEAAJPEBU_SECURITY_ATTRIBUTES@@KPEBGPEAPEAX@Z
     virtual long CreateSharedHandle(_SECURITY_ATTRIBUTES const *, unsigned long, unsigned short const *, void * *);
-    // Category: Accessor | Source: PDB Internal
+    // Category: Accessor | Source: PE Export
     // Symbol: ?SetVSyncInterruptControlData@CD3D12Fence@@UEAAJU_LUID@@@Z
     virtual long SetVSyncInterruptControlData(_LUID);
     // Category: Method | Source: PDB Internal

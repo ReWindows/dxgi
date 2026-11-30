@@ -11,11 +11,11 @@ public:
     // Symbol: ?Cleanup@CHDRConverterDx12@@UEAAX_N@Z
     virtual void Cleanup(bool);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?Convert@CHDRConverterDx12@@UEAAJPEAUID3D12CommandQueue@@PEAUIDXGIResource@@II1@Z
-    virtual long Convert(ID3D12CommandQueue *, IDXGIResource *, unsigned int, unsigned int, IDXGIResource *);
+    // Symbol: ?Convert@CHDRConverterDx12@@UEAAJPEAUIUnknown@@PEAUIDXGIResource@@II1@Z
+    virtual long Convert(IUnknown *, IDXGIResource *, unsigned int, unsigned int, IDXGIResource *);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?Initialize@CHDRConverterDx12@@UEAAJ_NPEAUIUnknown@@PEAUID3D12CommandQueue@@AEBW4DXGI_FORMAT@@3I_KPEBE45@Z
-    virtual long Initialize(bool, IUnknown *, ID3D12CommandQueue *, int const &, int const &, unsigned int, uint64_t, unsigned char const *, uint64_t, unsigned char const *);
+    // Symbol: ?Initialize@CHDRConverterDx12@@UEAAJ_NPEAUIUnknown@@AEBW4DXGI_FORMAT@@2I_KPEBE34@Z
+    virtual long Initialize(bool, IUnknown *, int const &, int const &, unsigned int, uint64_t, unsigned char const *, uint64_t, unsigned char const *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?UpdateHDRConvertCB@CHDRConverterDx12@@UEAAJ_NPEBUHDRConvertCb@@@Z
     virtual long UpdateHDRConvertCB(bool, HDRConvertCb const *);

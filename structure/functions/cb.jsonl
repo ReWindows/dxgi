@@ -1,13 +1,13 @@
 {"@id":"??$StretchScanline@$0FJ@$0FJ@@@YAXPEAEII0II@Z","symbol_ids":["??$StretchScanline@$0FJ@$0FJ@@@YAXPEAEII0II@Z"]}
-{"@id":"??1?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?ReleaseSRWLockExclusive@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@wil@@QEAA@XZ","symbol_ids":["??1?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?ReleaseSRWLockExclusive@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@wil@@QEAA@XZ","??1CWriterLock@CSRWLock@@QEAA@XZ"]}
-{"@id":"?AtlComQIPtrAssign@ATL@@YAPEAUIUnknown@@PEAPEAU2@PEAU2@AEBU_GUID@@@Z","symbol_ids":["?AtlComQIPtrAssign@ATL@@YAPEAUIUnknown@@PEAPEAU2@PEAU2@AEBU_GUID@@@Z","ATL::AtlComQIPtrAssign"]}
+{"@id":"??0CETWEvent_IDXGIOutput_ReleaseOwnership@@QEAA@PEAX@Z","symbol_ids":["??0CETWEvent_IDXGIOutput_ReleaseOwnership@@QEAA@PEAX@Z"]}
+{"@id":"?AtlComQIPtrAssign@ATL@@YAPEAUIUnknown@@PEAPEAU2@PEAU2@AEBU_GUID@@@Z","symbol_ids":["?AtlComQIPtrAssign@ATL@@YAPEAUIUnknown@@PEAPEAU2@PEAU2@AEBU_GUID@@@Z"]}
 {"@id":"?CompatString@@YAHPEBDPEA_KPEAD_N@Z","symbol_ids":["?CompatString@@YAHPEBDPEA_KPEAD_N@Z","CompatString"]}
-{"@id":"?GetRdpAdapter@CDXGIAdapter@@UEAAPEAUIDXGIAdapter1@@XZ","symbol_ids":["?GetRdpAdapter@CDXGIAdapter@@UEAAPEAUIDXGIAdapter1@@XZ"]}
+{"@id":"?Convert@CHDRConverterDx12@@UEAAJPEAUIUnknown@@PEAUIDXGIResource@@II1@Z","symbol_ids":["?Convert@CHDRConverterDx12@@UEAAJPEAUIUnknown@@PEAUIDXGIResource@@II1@Z"]}
 {"@id":"?HrToNtStatus@details@wil@@YAJJ@Z","symbol_ids":["?HrToNtStatus@details@wil@@YAJJ@Z"]}
+{"@id":"?QueryInterface@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@WIA@EAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@WIA@EAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?QueryInterface@?$TComObject@VCD3D12Device@@@@W7EAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@?$TComObject@VCD3D12Device@@@@W7EAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"AslPathToSystemPathBuf","symbol_ids":["AslPathToSystemPathBuf"]}
 {"@id":"McGenEventUnregister_EtwEventUnregister","symbol_ids":["McGenEventUnregister_EtwEventUnregister"]}
-{"@id":"StringCopyWorkerW","symbol_ids":["StringCopyWorkerW"]}
 {"@id":"__imp_load_MsgWaitForMultipleObjects","symbol_ids":["__imp_load_MsgWaitForMultipleObjects"]}
-{"@id":"`CDXGIFactory::ApplicationPresentationModeImpl'::`1'::catch$2","symbol_ids":["`CDXGIFactory::ApplicationPresentationModeImpl'::`1'::catch$2"]}
-{"@id":"`CDXGIFactory::DumpObject'::`1'::dtor$0","symbol_ids":["`CDXGIFactory::DumpObject'::`1'::dtor$0"]}
+{"@id":"`My_EnumDisplaySettingsExW'::`1'::dtor$0","symbol_ids":["`My_EnumDisplaySettingsExW'::`1'::dtor$0"]}
+{"@id":"`std::vector<unsigned long,std::allocator<unsigned long> >::_Emplace_reallocate<unsigned long const &>'::`1'::catch$0","symbol_ids":["`std::vector<unsigned long,std::allocator<unsigned long> >::_Emplace_reallocate<unsigned long const &>'::`1'::catch$0"]}

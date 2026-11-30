@@ -22,7 +22,7 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetHMonitor@CDXGIHMDEmulatedOutput@@UEAAPEAUHMONITOR__@@XZ
     virtual HMONITOR__* GetHMonitor();
-    // Category: Method | Source: PDB Internal
+    // Category: Method | Source: PE Export
     // Symbol: ?SupportsOverlays@CDXGIHMDEmulatedOutput@@UEAAHXZ
     virtual int SupportsOverlays();
 };

@@ -1,0 +1,31 @@
+#pragma once
+#include "../windissect_forwards.h"
+
+// Reconstructed from dxgi.dll by Windissect. 7 member(s).
+namespace SREffectRenderPassDx12 {
+class CShaderRenderPass {
+public:
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?Cleanup@CShaderRenderPass@SREffectRenderPassDx12@@QEAAX_N@Z
+    void Cleanup(bool);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?Execute@CShaderRenderPass@SREffectRenderPassDx12@@QEAAJPEBUDXGI_EFFECT_EXECUTE_PARAMS@@I@Z
+    long Execute(DXGI_EFFECT_EXECUTE_PARAMS const *, unsigned int);
+    // Category: Dtor | Source: PDB Internal
+    // Symbol: ??1CShaderRenderPass@SREffectRenderPassDx12@@QEAA@XZ
+    ~CShaderRenderPass();
+private:
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?CreateCBSRDescriptor@CShaderRenderPass@SREffectRenderPassDx12@@AEAAJXZ
+    long CreateCBSRDescriptor();
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?CreateRenderTargetDescriptor@CShaderRenderPass@SREffectRenderPassDx12@@AEAAJXZ
+    long CreateRenderTargetDescriptor();
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?EnsureRenderResourceForNode@CShaderRenderPass@SREffectRenderPassDx12@@AEAAJPEAUID3D12CommandQueue@@PEAPEAUID3D12GraphicsCommandList@@PEAPEAUID3D12DescriptorHeap@@2@Z
+    long EnsureRenderResourceForNode(ID3D12CommandQueue *, ID3D12GraphicsCommandList * *, ID3D12DescriptorHeap * *, ID3D12DescriptorHeap * *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?LogOnceRenderMode@CShaderRenderPass@SREffectRenderPassDx12@@AEAAXW4AUTOSR_RENDER_MODE@2@@Z
+    void LogOnceRenderMode(int);
+};
+} // namespace SREffectRenderPassDx12

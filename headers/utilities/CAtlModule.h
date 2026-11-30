@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 4 member(s).
+// Reconstructed from dxgi.dll by Windissect. 5 member(s).
 namespace ATL {
 class CAtlModule {
 public:
@@ -17,5 +17,8 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?Unlock@CAtlModule@ATL@@UEAAJXZ
     virtual long Unlock();
+    // Category: Dtor | Source: PDB Internal
+    // Symbol: ??1CAtlModule@ATL@@UEAA@XZ
+    virtual ~CAtlModule();
 };
 } // namespace ATL

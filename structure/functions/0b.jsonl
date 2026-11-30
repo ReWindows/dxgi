@@ -1,4 +1,7 @@
 {"@id":"??$StretchScanline@$0FH@$0FH@@@YAXPEAEII0II@Z","symbol_ids":["??$StretchScanline@$0FH@$0FH@@@YAXPEAEII0II@Z","??$StretchScanline@$0FH@$0FI@@@YAXPEAEII0II@Z","??$StretchScanline@$0FH@$0FL@@@YAXPEAEII0II@Z","??$StretchScanline@$0FL@$0FH@@@YAXPEAEII0II@Z","??$StretchScanline@$0FL@$0FI@@@YAXPEAEII0II@Z","??$StretchScanline@$0FL@$0FL@@@YAXPEAEII0II@Z"]}
+{"@id":"?IsIndirectOutput@CDXGIOutput@@QEAA_NXZ","symbol_ids":["?IsIndirectOutput@CDXGIOutput@@QEAA_NXZ"]}
 {"@id":"RtlStringCbCopyNW","symbol_ids":["RtlStringCbCopyNW"]}
-{"@id":"`CDXGIOutput::GetOwnerDevice'::`1'::dtor$0","symbol_ids":["`CDXGIOutput::GetOwnerDevice'::`1'::dtor$0"]}
+{"@id":"`CDXGIOutput::GetOwnerDevice'::`1'::dtor$0","symbol_ids":["`CDXGIOutput::GetOwnerDevice'::`1'::dtor$0","`CDXGIOutput::ReleaseOwnershipImpl'::`1'::dtor$1","`CDXGIOutputDuplication::GetFrameMetaData'::`1'::dtor$0","`CDXGISwapChain::InitializeSwapChainWindowState'::`1'::dtor$1"]}
+{"@id":"`dynamic initializer for 's_ConstantBuffer''","symbol_ids":["`dynamic initializer for 's_ConstantBuffer''"]}
+{"@id":"`std::vector<wistd::unique_ptr<void,wil::virtualalloc_deleter>,std::allocator<wistd::unique_ptr<void,wil::virtualalloc_deleter> > >::_Emplace_reallocate<wistd::unique_ptr<void,wil::virtualalloc_deleter> >'::`1'::catch$0","symbol_ids":["`std::vector<wistd::unique_ptr<void,wil::virtualalloc_deleter>,std::allocator<wistd::unique_ptr<void,wil::virtualalloc_deleter> > >::_Emplace_reallocate<wistd::unique_ptr<void,wil::virtualalloc_deleter> >'::`1'::catch$0"]}
 {"@id":"memset","symbol_ids":["memset"]}

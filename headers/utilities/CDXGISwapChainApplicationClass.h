@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 5 member(s).
+// Reconstructed from dxgi.dll by Windissect. 6 member(s).
 class CDXGISwapChainApplicationClass {
 public:
     // Category: Method | Source: PDB Internal
@@ -16,6 +16,9 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetControllingUnknown@CDXGISwapChainApplicationClass@@UEAAPEAUIUnknown@@XZ
     virtual IUnknown * GetControllingUnknown();
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?_InternalQueryInterface@CDXGISwapChainApplicationClass@@QEAAJAEBU_GUID@@PEAPEAX@Z
+    long _InternalQueryInterface(_GUID const &, void * *);
     // Category: Dtor | Source: PDB Internal
     // Symbol: ??1CDXGISwapChainApplicationClass@@QEAA@XZ
     ~CDXGISwapChainApplicationClass();
