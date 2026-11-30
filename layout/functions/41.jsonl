@@ -1,18 +1,18 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":508176,"/size":164,"@id":"??$?0V<lambda_16e90beb890bb5a0f3e760349136ba81>@@@AsyncActionCompletedHandler@Foundation@Windows@winrt@@QEAA@V<lambda_16e90beb890bb5a0f3e760349136ba81>@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":172536,"/size":176,"@id":"??$_Guess_median_unchecked@PEAUCDXGIEnumeratedMode@@U?$less@VCDXGIModeDesc@@@std@@@std@@YAXPEAUCDXGIEnumeratedMode@@00U?$less@VCDXGIModeDesc@@@0@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":569696,"/size":20,"@id":"??$_Move_impl@UDisplayMuxAppPreference@Internal@Display@Devices@Windows@winrt@@@_Any_small_RTTI@std@@SAXQEAX0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":320412,"/size":92,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0MAAAAAAN@@@V?$Valid@$0MAAAACLG@@@V?$Valid@$0MAAAAABH@@@V?$Valid@$0MAAAACCF@@@V?$Valid@$0MAAAAAAB@@@V?$Valid@$0MAAAAACD@@@V?$Valid@$0MAAAAALL@@@VNoOp@@V9@V9@V9@V9@V9@V9@V9@V9@V9@V9@V9@@@@@YAII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":508240,"/size":164,"@id":"??$?0V<lambda_16e90beb890bb5a0f3e760349136ba81>@@@AsyncActionCompletedHandler@Foundation@Windows@winrt@@QEAA@V<lambda_16e90beb890bb5a0f3e760349136ba81>@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":172600,"/size":176,"@id":"??$_Guess_median_unchecked@PEAUCDXGIEnumeratedMode@@U?$less@VCDXGIModeDesc@@@std@@@std@@YAXPEAUCDXGIEnumeratedMode@@00U?$less@VCDXGIModeDesc@@@0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":570816,"/size":20,"@id":"??$_Move_impl@UDisplayMuxAppPreference@Internal@Display@Devices@Windows@winrt@@@_Any_small_RTTI@std@@SAXQEAX0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":320476,"/size":92,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0MAAAAAAN@@@V?$Valid@$0MAAAACLG@@@V?$Valid@$0MAAAAABH@@@V?$Valid@$0MAAAACCF@@@V?$Valid@$0MAAAAAAB@@@V?$Valid@$0MAAAAACD@@@V?$Valid@$0MAAAAALL@@@VNoOp@@V9@V9@V9@V9@V9@V9@V9@V9@V9@V9@V9@@@@@YAII@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":29584,"/size":156,"@id":"??0CAtlBaseModule@ATL@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":48608,"/size":896,"@id":"??0SOutputDesc@@QEAA@PEAU_DISPLAYCONFIG_GET_DISPLAY_INFO@@_N1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":517832,"/size":40,"@id":"??0hstring@winrt@@QEAA@AEBV?$basic_string_view@GU?$char_traits@G@std@@@std@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":605408,"/size":32,"@id":"??1?$unique_storage@U?$resource_policy@PEAUHTIPTEST__@@P6AXPEAU1@@Z$1?TestClose@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":195776,"/size":132,"@id":"?CreateInstance@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@SAXAEBUTConstructorArgs@CDXGISwapChain@@PEAUILockOwner@@PEAX2AEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":622176,"/size":52,"@id":"?SetAlphaMode@CDXGISwapChain@@UEAAXW4DXGI_ALPHA_MODE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":223536,"/size":480,"@id":"?SetColorSpaceInternal@CDXGISwapChain@@QEAAJW4DXGI_COLOR_SPACE_TYPE@@_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":560000,"/size":140,"@id":"?append@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAAEAV12@QEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":389548,"/size":468,"@id":"AslEnvVarQuery"}
-{"/cfg_edges":[],"/instructions":[],"/rva":672224,"/size":48,"@id":"Feature_CompatPreallocatedVelocity55922074__private_IsEnabledDeviceUsageNoInline"}
-{"/cfg_edges":[],"/instructions":[],"/rva":568464,"/size":164,"@id":"McTemplateU0zh_EtwEventWriteTransfer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":811321,"/size":40,"@id":"`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC1>'::`1'::catch$3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":810449,"/size":19,"@id":"`CModule::CModule'::`1'::dtor$4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":816369,"/size":44,"@id":"`winrt::impl::root_implements<std::experimental::coroutine_traits<winrt::Windows::Foundation::IAsyncAction,wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *>::promise_type,winrt::Windows::Foundation::IAsyncAction,winrt::Windows::Foundation::IAsyncInfo>::NonDelegatingGetRuntimeClassName'::`1'::catch$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":517896,"/size":40,"@id":"??0hstring@winrt@@QEAA@AEBV?$basic_string_view@GU?$char_traits@G@std@@@std@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":606528,"/size":32,"@id":"??1?$unique_storage@U?$resource_policy@PEAUHTIPTEST__@@P6AXPEAU1@@Z$1?TestClose@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":195840,"/size":132,"@id":"?CreateInstance@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@SAXAEBUTConstructorArgs@CDXGISwapChain@@PEAUILockOwner@@PEAX2AEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":623408,"/size":52,"@id":"?SetAlphaMode@CDXGISwapChain@@UEAAXW4DXGI_ALPHA_MODE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":223600,"/size":480,"@id":"?SetColorSpaceInternal@CDXGISwapChain@@QEAAJW4DXGI_COLOR_SPACE_TYPE@@_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":561112,"/size":140,"@id":"?append@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAAEAV12@QEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":389612,"/size":468,"@id":"AslEnvVarQuery"}
+{"/cfg_edges":[],"/instructions":[],"/rva":673520,"/size":48,"@id":"Feature_CompatPreallocatedVelocity55922074__private_IsEnabledDeviceUsageNoInline"}
+{"/cfg_edges":[],"/instructions":[],"/rva":569584,"/size":164,"@id":"McTemplateU0zh_EtwEventWriteTransfer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":812617,"/size":40,"@id":"`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC1>'::`1'::catch$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":811745,"/size":19,"@id":"`CModule::CModule'::`1'::dtor$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":817665,"/size":44,"@id":"`winrt::impl::root_implements<std::experimental::coroutine_traits<winrt::Windows::Foundation::IAsyncAction,wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *>::promise_type,winrt::Windows::Foundation::IAsyncAction,winrt::Windows::Foundation::IAsyncInfo>::NonDelegatingGetRuntimeClassName'::`1'::catch$2"}

@@ -1,16 +1,16 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":38776,"/size":404,"@id":"??$_Insertion_sort_unchecked@PEAUSAdapterDesc@@U?$less@X@std@@@std@@YAPEAUSAdapterDesc@@QEAU1@0U?$less@X@0@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":383760,"/size":704,"@id":"?CreateProxyWindowImpl@ProxyWindow@@AEAAJAEBUCreationParams@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":320016,"/size":68,"@id":"?GetFrameDirtyRects@CDXGIOutputDuplication@@UEAAJIPEAUtagRECT@@PEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":383824,"/size":704,"@id":"?CreateProxyWindowImpl@ProxyWindow@@AEAAJAEBUCreationParams@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":320080,"/size":68,"@id":"?GetFrameDirtyRects@CDXGIOutputDuplication@@UEAAJIPEAUtagRECT@@PEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":31072,"/size":164,"@id":"?OcclusionWnfCallback@@YAJU_WNF_STATE_NAME@@KPEAU_WNF_TYPE_ID@@PEAXPEBXK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":593728,"/size":32,"@id":"?QueryInterface@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WJI@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":471072,"/size":56,"@id":"?RecordUsage@?$UsageIndex@W4wil_details_ServiceReportingKind@@I$01@details_abi@wil@@QEAA_NW4wil_details_ServiceReportingKind@@II@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":379168,"/size":44,"@id":"?Release@SwapChainAssistant@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":595984,"/size":144,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_SynchronizedLayoutPublicApi@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":594848,"/size":32,"@id":"?QueryInterface@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WJI@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":471136,"/size":56,"@id":"?RecordUsage@?$UsageIndex@W4wil_details_ServiceReportingKind@@I$01@details_abi@wil@@QEAA_NW4wil_details_ServiceReportingKind@@II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":379232,"/size":44,"@id":"?Release@SwapChainAssistant@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":597104,"/size":144,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_SynchronizedLayoutPublicApi@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":96176,"/size":160,"@id":"?SetSyncRefreshCountWaitTarget@CDXGIOutput@@UEAAJI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":560288,"/size":112,"@id":"?await_suspend@apartment_awaiter@impl@winrt@@QEAA_NU?$coroutine_handle@X@experimental@std@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":456976,"/size":12,"@id":"HeapAlloc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":814235,"/size":40,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIOutput6>::SetPrivateDataHelper'::`1'::catch$7"}
-{"/cfg_edges":[],"/instructions":[],"/rva":804937,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":803824,"/size":12,"@id":"`CDXGISwapChain::PresentImplCore'::`1'::dtor$28"}
-{"/cfg_edges":[],"/instructions":[],"/rva":816455,"/size":12,"@id":"`CModule::ShouldShowNotification'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":800114,"/size":12,"@id":"`std::list<NotificationRegistry::NotificationRecord,std::allocator<NotificationRegistry::NotificationRecord> >::_Emplace<NotificationRegistry::NotificationRecord>'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":561400,"/size":112,"@id":"?await_suspend@apartment_awaiter@impl@winrt@@QEAA_NU?$coroutine_handle@X@experimental@std@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":457040,"/size":12,"@id":"HeapAlloc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":815531,"/size":40,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIOutput6>::SetPrivateDataHelper'::`1'::catch$7"}
+{"/cfg_edges":[],"/instructions":[],"/rva":806233,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":805120,"/size":12,"@id":"`CDXGISwapChain::PresentImplCore'::`1'::dtor$28"}
+{"/cfg_edges":[],"/instructions":[],"/rva":817751,"/size":12,"@id":"`CModule::ShouldShowNotification'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":801410,"/size":12,"@id":"`std::list<NotificationRegistry::NotificationRecord,std::allocator<NotificationRegistry::NotificationRecord> >::_Emplace<NotificationRegistry::NotificationRecord>'::`1'::dtor$1"}
