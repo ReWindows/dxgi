@@ -102,4 +102,5 @@
 #include "utilities/VideoMemoryBudgetModuleData.h"
 #include "utilities/WindowClass.h"
 #include "utilities/CComCriticalSection.h"
+#include "utilities/CComMultiThreadModelNoCS.h"
 #include "utilities/CWriterLock.h"

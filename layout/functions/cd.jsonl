@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":48396,"/size":121,"@id":"?FinalRelease@CDXGIOutput@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":355180,"/size":269,"@id":"?GetListOfNotPresentingFullscreenSwapChains@CDXGIFactory@@QEAAXPEAV?$list@PEAVCDXGISwapChain@@V?$allocator@PEAVCDXGISwapChain@@@std@@@std@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":239960,"/size":181,"@id":"?SetHybridCrossAdapterFlip@CDXGISwapChain@@AEAAJ_NAEBU_LUID@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":162944,"/size":16,"@id":"?SetPrivateDataInterface@CDXGISwapChain@@WHI@EAAJAEBU_GUID@@PEBUIUnknown@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":375831,"/size":12,"@id":"`CDXGISwapChain::CreateProxyFlipHelper'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":171232,"/size":66,"@id":"`__ArrayUnwind'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":355524,"/size":269,"@id":"?GetListOfNotPresentingFullscreenSwapChains@CDXGIFactory@@QEAAXPEAV?$list@PEAVCDXGISwapChain@@V?$allocator@PEAVCDXGISwapChain@@@std@@@std@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":240072,"/size":181,"@id":"?SetHybridCrossAdapterFlip@CDXGISwapChain@@AEAAJ_NAEBU_LUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":163056,"/size":16,"@id":"?SetPrivateDataInterface@CDXGISwapChain@@WHI@EAAJAEBU_GUID@@PEBUIUnknown@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":376711,"/size":12,"@id":"`CDXGISwapChain::CreateProxyFlipHelper'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":171344,"/size":66,"@id":"`__ArrayUnwind'::`1'::filt$0"}

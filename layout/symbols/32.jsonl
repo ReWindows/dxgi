@@ -1,19 +1,19 @@
-{"/rva":245136,"/size":64,"/vaddr":6442696080,"@id":"??1?$CComPtr@VCDXGIAdapter@@@ATL@@QEAA@XZ"}
-{"/rva":492540,"/size":0,"/vaddr":6442943484,"@id":"??_C@_03KGBNGMMC@wil?$AA@"}
-{"/rva":484384,"/size":0,"/vaddr":6442935328,"@id":"??_C@_0BI@CEGKHHPC@D3DKMTQueryResourceInfo?$AA@"}
-{"/rva":488088,"/size":0,"/vaddr":6442939032,"@id":"??_C@_0N@IMHKKLEM@not_a_socket?$AA@"}
-{"/rva":367376,"/size":512,"/vaddr":6442818320,"@id":"?AddAppCompatPolicy@@YAXPEBDPEBU_EVENT_DESCRIPTOR@@@Z"}
-{"/rva":160096,"/size":0,"/vaddr":6442611040,"@id":"?AddRef@?$CComObject@VCDXGIAdapter@@@ATL@@WII@EAAKXZ"}
-{"/rva":379576,"/size":184,"/vaddr":6442830520,"@id":"?DeviceInternalPresent@CDXGISwapChain@@IEAAJPEBUDXGI_PRESENTSURFACE@@IPEAUIDXGIResource@@PEAXII@Z"}
-{"/rva":431096,"/size":152,"/vaddr":6442882040,"@id":"?FreeTableSlot@CDXGIIndirectSwapChain@@AEAAXI@Z"}
-{"/rva":308576,"/size":96,"/vaddr":6442759520,"@id":"?GetDisplayModeList1@CDXGIOutput@@UEAAJW4DXGI_FORMAT@@IPEAIPEAUDXGI_MODE_DESC1@@@Z"}
-{"/rva":438012,"/size":216,"/vaddr":6442888956,"@id":"?LogCreateSwapChainDDAEvent@CDXGITelemetryHelper@@QEAAXPEAVCDXGIAdapter@@PEAUIUnknown@@PEBUDXGI_SWAP_CHAIN_DESC1@@PEAPEAUIDXGISwapChainDWM1@@J@Z"}
-{"/rva":360464,"/size":80,"/vaddr":6442811408,"@id":"?RegistryAppOnHMDChangedCallback@CDXGIFactory@@SAX_NKPEAX@Z"}
+{"/rva":245248,"/size":64,"/vaddr":6442696192,"@id":"??1?$CComPtr@VCDXGIAdapter@@@ATL@@QEAA@XZ"}
+{"/rva":492556,"/size":0,"/vaddr":6442943500,"@id":"??_C@_03KGBNGMMC@wil?$AA@"}
+{"/rva":484400,"/size":0,"/vaddr":6442935344,"@id":"??_C@_0BI@CEGKHHPC@D3DKMTQueryResourceInfo?$AA@"}
+{"/rva":488104,"/size":0,"/vaddr":6442939048,"@id":"??_C@_0N@IMHKKLEM@not_a_socket?$AA@"}
+{"/rva":368256,"/size":512,"/vaddr":6442819200,"@id":"?AddAppCompatPolicy@@YAXPEBDPEBU_EVENT_DESCRIPTOR@@@Z"}
+{"/rva":159120,"/size":0,"/vaddr":6442610064,"@id":"?AddRef@?$CComObject@VCDXGIAdapter@@@ATL@@WII@EAAKXZ"}
+{"/rva":380456,"/size":184,"/vaddr":6442831400,"@id":"?DeviceInternalPresent@CDXGISwapChain@@IEAAJPEBUDXGI_PRESENTSURFACE@@IPEAUIDXGIResource@@PEAXII@Z"}
+{"/rva":431976,"/size":152,"/vaddr":6442882920,"@id":"?FreeTableSlot@CDXGIIndirectSwapChain@@AEAAXI@Z"}
+{"/rva":308672,"/size":96,"/vaddr":6442759616,"@id":"?GetDisplayModeList1@CDXGIOutput@@UEAAJW4DXGI_FORMAT@@IPEAIPEAUDXGI_MODE_DESC1@@@Z"}
+{"/rva":438108,"/size":216,"/vaddr":6442889052,"@id":"?LogCreateSwapChainDDAEvent@CDXGITelemetryHelper@@QEAAXPEAVCDXGIAdapter@@PEAUIUnknown@@PEBUDXGI_SWAP_CHAIN_DESC1@@PEAPEAUIDXGISwapChainDWM1@@J@Z"}
+{"/rva":360560,"/size":80,"/vaddr":6442811504,"@id":"?RegistryAppOnHMDChangedCallback@CDXGIFactory@@SAX_NKPEAX@Z"}
 {"/rva":127784,"/size":0,"/vaddr":6442578728,"@id":"?WilApi_RecordFeatureUsage@details@wil@@YAXIIIPEBD@Z"}
-{"/rva":520160,"/size":0,"/vaddr":6442971104,"@id":"IDXGIOutput_GetDisplayModeList_Start"}
-{"/rva":605764,"/size":0,"/vaddr":6443056708,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-version-l1-1-0"}
+{"/rva":520200,"/size":0,"/vaddr":6442971144,"@id":"IDXGIOutput_GetDisplayModeList_Start"}
+{"/rva":605748,"/size":0,"/vaddr":6443056692,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-version-l1-1-0"}
 {"/rva":660416,"/size":0,"/vaddr":6443111360,"@id":"__imp_ChangeDisplaySettingsExW"}
 {"/rva":476192,"/size":0,"/vaddr":6442927136,"@id":"__imp_D3DKMTGetPostCompositionCaps"}
-{"/rva":155552,"/size":12,"/vaddr":6442606496,"@id":"__imp_load_GetWindowDisplayAffinity"}
-{"/procedure_size":12,"/rva":167967,"/size":12,"/vaddr":6442618911,"@id":"`CDXGIFactory::CreateSoftwareAdapter'::`1'::dtor$1"}
-{"/procedure_size":32,"/rva":332730,"/size":32,"/vaddr":6442783674,"@id":"`std::vector<IDXGIResource * __ptr64,std::allocator<IDXGIResource * __ptr64> >::_Reallocate'::`1'::catch$0"}
+{"/rva":155632,"/size":12,"/vaddr":6442606576,"@id":"__imp_load_GetWindowDisplayAffinity"}
+{"/procedure_size":12,"/rva":168079,"/size":12,"/vaddr":6442619023,"@id":"`CDXGIFactory::CreateSoftwareAdapter'::`1'::dtor$1"}
+{"/procedure_size":32,"/rva":333050,"/size":32,"/vaddr":6442783994,"@id":"`std::vector<IDXGIResource * __ptr64,std::allocator<IDXGIResource * __ptr64> >::_Reallocate'::`1'::catch$0"}

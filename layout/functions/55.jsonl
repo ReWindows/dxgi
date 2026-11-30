@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":285152,"/size":224,"@id":"??$WritePixel@$0FJ@@@YAXPEAEPEBM@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":426512,"/size":256,"@id":"??0CDXGIIndirectSwapChain@@QEAA@AEBUTConstructorArgs@0@PEAUILockOwner@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":285456,"/size":220,"@id":"??$WritePixel@$0FJ@@@YAXPEAEPEBM@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":427392,"/size":256,"@id":"??0CDXGIIndirectSwapChain@@QEAA@AEBUTConstructorArgs@0@PEAUILockOwner@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":129056,"/size":64,"@id":"??4?$unique_ptr@XUprocess_heap_deleter@wil@@@wistd@@QEAAAEAV01@$$QEAV01@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":124120,"/size":95,"@id":"?UpgradeBufferCount@@YAIW4DXGI_SWAP_EFFECT@@0AEBUDXGI_SWAP_CHAIN_DESC_INTERNAL@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4400,"/size":57,"@id":"wil::details::`dynamic initializer for 'g_header_init_WilInitialize_ResultMacros_DesktopOrSystem''"}

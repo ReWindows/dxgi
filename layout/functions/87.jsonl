@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":32696,"/size":20,"@id":"??1?$ProcessLocalStorage@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":66944,"/size":1021,"@id":"?FillInDesc@SAdapterDesc@@AEAAXAEBU_DISPLAYCONFIG_GET_DISPLAY_INFO@@AEBU_D3DKMT_ADAPTERINFO@@P6AJPEBU_D3DKMT_QUERYADAPTERINFO@@@ZP6AJPEAU_D3DKMT_QUERYVIDEOMEMORYINFO@@@Z@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":129520,"/size":16,"@id":"?GetHardwareProtectionCaps@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAXPEAH0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129536,"/size":16,"@id":"?GetHardwareProtectionCaps@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAXPEAH0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":24332,"/size":80,"@id":"?HRESULTFromNTSTATUS@@YAJJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":114260,"/size":363,"@id":"?RecordJournalImpl@CModule@@QEAAXIPEBD_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":419776,"/size":32,"@id":"?RemoveDevice@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAXJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":406004,"/size":44,"@id":"?SetCurrentSwapchainBuffer@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@QEAAXPEAUIDXGIResource@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":332764,"/size":120,"@id":"?_Reserve@?$vector@GV?$allocator@G@std@@@std@@IEAAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":253338,"/size":12,"@id":"`wil::details_abi::ProcessLocalStorageData<wil::details_abi::ProcessLocalData>::Release'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":420656,"/size":32,"@id":"?RemoveDevice@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAXJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":406884,"/size":44,"@id":"?SetCurrentSwapchainBuffer@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@QEAAXPEAUIDXGIResource@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":333084,"/size":120,"@id":"?_Reserve@?$vector@GV?$allocator@G@std@@@std@@IEAAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":253450,"/size":12,"@id":"`wil::details_abi::ProcessLocalStorageData<wil::details_abi::ProcessLocalData>::Release'::`1'::dtor$0"}

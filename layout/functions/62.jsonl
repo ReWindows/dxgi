@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":127140,"/size":103,"@id":"??$_Insert_hint@AEAU?$pair@$$CBU_LUID@@_N@std@@PEAU?$_Tree_node@U?$pair@$$CBU_LUID@@_N@std@@PEAX@2@@?$_Tree@V?$_Tmap_traits@U_LUID@@_NU?$less@U_LUID@@@std@@V?$allocator@U?$pair@$$CBU_LUID@@_N@std@@@3@$0A@@std@@@std@@IEAA?AV?$_Tree_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBU_LUID@@_N@std@@@std@@@std@@@1@V?$_Tree_const_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBU_LUID@@_N@std@@@std@@@std@@@1@AEAU?$pair@$$CBU_LUID@@_N@1@PEAU?$_Tree_node@U?$pair@$$CBU_LUID@@_N@std@@PEAX@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":144000,"/size":144,"@id":"??0?$CComCachedTearOffObject@VCDXGISwapChainDWMLegacy@@@ATL@@QEAA@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":144032,"/size":144,"@id":"??0?$CComCachedTearOffObject@VCDXGISwapChainDWMLegacy@@@ATL@@QEAA@PEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":31644,"/size":40,"@id":"??1?$CComPtrBase@VCDXGIOutput@@@ATL@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":67968,"/size":396,"@id":"??4SAdapterDesc@@QEAAAEAU0@$$QEAU0@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":77008,"/size":152,"@id":"?EnumAdapters@CDXGIFactory@@UEAAJIPEAPEAUIDXGIAdapter@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11228,"/size":68,"@id":"?OnTimer@EnabledStateManager@details@wil@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":66148,"/size":56,"@id":"?PerfClass@SAdapterDesc@@QEBA?AW4ADAPTER_PERFORMANCE_CLASS@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":364350,"/size":16,"@id":"`CD3D12ResourceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList>::CD3D12ResourceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList>'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":365230,"/size":16,"@id":"`CD3D12ResourceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList>::CD3D12ResourceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList>'::`1'::dtor$0"}

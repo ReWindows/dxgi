@@ -1,24 +1,24 @@
 {"/rva":30672,"/size":208,"/vaddr":6442481616,"@id":"??0ProxyFlipInfo@CDXGISwapChain@@QEAA@XZ"}
-{"/rva":247312,"/size":164,"/vaddr":6442698256,"@id":"??1?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAA@XZ"}
-{"/rva":488032,"/size":0,"/vaddr":6442938976,"@id":"??_C@_0BA@FDIJKJCL@no_buffer_space?$AA@"}
-{"/rva":486064,"/size":0,"/vaddr":6442937008,"@id":"??_C@_0BH@HOCECBJL@D3DKMTCreateOutputDupl?$AA@"}
-{"/rva":483776,"/size":0,"/vaddr":6442934720,"@id":"??_C@_0BI@IHIPINJM@D3DKMTReleaseKeyedMutex?$AA@"}
+{"/rva":247424,"/size":164,"/vaddr":6442698368,"@id":"??1?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAA@XZ"}
+{"/rva":488048,"/size":0,"/vaddr":6442938992,"@id":"??_C@_0BA@FDIJKJCL@no_buffer_space?$AA@"}
+{"/rva":486080,"/size":0,"/vaddr":6442937024,"@id":"??_C@_0BH@HOCECBJL@D3DKMTCreateOutputDupl?$AA@"}
+{"/rva":483792,"/size":0,"/vaddr":6442934736,"@id":"??_C@_0BI@IHIPINJM@D3DKMTReleaseKeyedMutex?$AA@"}
 {"/rva":522008,"/size":0,"/vaddr":6442972952,"@id":"??_C@_1DG@BHGGJDII@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAD?$AAX?$AAT?$AAo?$AAo?$AAl?$AAs?$AA?$AA@"}
-{"/rva":131276,"/size":52,"/vaddr":6442582220,"@id":"?Delete@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@SAXPEAV1@@Z"}
-{"/rva":140200,"/size":0,"/vaddr":6442591144,"@id":"?GetContainingOutputImpl@CDXGISwapChain@@QEAAJPEAPEAUIDXGIOutput@@_N@Z"}
-{"/rva":442096,"/size":456,"/vaddr":6442893040,"@id":"?LogSetColorSpace1ChangeEvent@CDXGITelemetryHelper@@QEAAXW4DXGI_COLOR_SPACE_TYPE@@_N@Z"}
-{"/rva":162640,"/size":16,"/vaddr":6442613584,"@id":"?Release@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WJI@EAAKXZ"}
-{"/rva":145560,"/size":0,"/vaddr":6442596504,"@id":"?StringCchPrintfW@@YAJPEAG_KPEBGZZ"}
-{"/rva":271932,"/size":209,"/vaddr":6442722876,"@id":"?_Reallocate@?$vector@UCallbackRecord@CDestructionNotifier@@V?$allocator@UCallbackRecord@CDestructionNotifier@@@std@@@std@@IEAAX_K@Z"}
-{"/rva":436824,"/size":124,"/vaddr":6442887768,"@id":"?_Reserve@?$vector@V?$CComPtr@UIDXGIResource@@@ATL@@V?$allocator@V?$CComPtr@UIDXGIResource@@@ATL@@@std@@@std@@IEAAX_K@Z"}
-{"/rva":147904,"/size":36,"/vaddr":6442598848,"@id":"?_Xlength_error@std@@YAXPEBD@Z"}
-{"/rva":437636,"/size":0,"/vaddr":6442888580,"@id":"?resize@?$vector@PEAUIDXGIResource@@V?$allocator@PEAUIDXGIResource@@@std@@@std@@QEAAX_K@Z"}
-{"/rva":520064,"/size":0,"/vaddr":6442971008,"@id":"EventCheckMultiplaneOverlaySupportFail"}
-{"/rva":157399,"/size":133,"/vaddr":6442608343,"@id":"__imp_load_DCompositionCreateDevice3"}
-{"/rva":154186,"/size":12,"/vaddr":6442605130,"@id":"__imp_load_StretchBlt"}
-{"/procedure_size":12,"/rva":352151,"/size":12,"/vaddr":6442803095,"@id":"`CDXGIFactory::EnumAdapterByLuid'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":265287,"/size":12,"/vaddr":6442716231,"@id":"`CDXGIOutputDuplication::Initialize'::`1'::dtor$7"}
-{"/procedure_size":34,"/rva":158540,"/size":34,"/vaddr":6442609484,"@id":"`NotificationRegistry::InsertNotificationRecord'::`1'::catch$0"}
-{"/procedure_size":23,"/rva":165992,"/size":23,"/vaddr":6442616936,"@id":"`std::_Uninit_move<std::pair<SAdapterDesc const * __ptr64,unsigned int> * __ptr64,std::pair<SAdapterDesc const * __ptr64,unsigned int> * __ptr64,std::allocator<std::pair<SAdapterDesc const * __ptr64,unsigned int> >,std::pair<SAdapterDesc const * __ptr64,unsigned int> >'::`1'::catch$0"}
-{"/procedure_size":32,"/rva":332730,"/size":32,"/vaddr":6442783674,"@id":"`std::vector<void * __ptr64,std::allocator<void * __ptr64> >::_Reallocate'::`1'::catch$0"}
+{"/rva":131308,"/size":52,"/vaddr":6442582252,"@id":"?Delete@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@SAXPEAV1@@Z"}
+{"/rva":140232,"/size":0,"/vaddr":6442591176,"@id":"?GetContainingOutputImpl@CDXGISwapChain@@QEAAJPEAPEAUIDXGIOutput@@_N@Z"}
+{"/rva":442192,"/size":456,"/vaddr":6442893136,"@id":"?LogSetColorSpace1ChangeEvent@CDXGITelemetryHelper@@QEAAXW4DXGI_COLOR_SPACE_TYPE@@_N@Z"}
+{"/rva":162752,"/size":16,"/vaddr":6442613696,"@id":"?Release@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WJI@EAAKXZ"}
+{"/rva":145640,"/size":0,"/vaddr":6442596584,"@id":"?StringCchPrintfW@@YAJPEAG_KPEBGZZ"}
+{"/rva":272044,"/size":209,"/vaddr":6442722988,"@id":"?_Reallocate@?$vector@UCallbackRecord@CDestructionNotifier@@V?$allocator@UCallbackRecord@CDestructionNotifier@@@std@@@std@@IEAAX_K@Z"}
+{"/rva":436920,"/size":124,"/vaddr":6442887864,"@id":"?_Reserve@?$vector@V?$CComPtr@UIDXGIResource@@@ATL@@V?$allocator@V?$CComPtr@UIDXGIResource@@@ATL@@@std@@@std@@IEAAX_K@Z"}
+{"/rva":147984,"/size":36,"/vaddr":6442598928,"@id":"?_Xlength_error@std@@YAXPEBD@Z"}
+{"/rva":437732,"/size":0,"/vaddr":6442888676,"@id":"?resize@?$vector@PEAUIDXGIResource@@V?$allocator@PEAUIDXGIResource@@@std@@@std@@QEAAX_K@Z"}
+{"/rva":520104,"/size":0,"/vaddr":6442971048,"@id":"EventCheckMultiplaneOverlaySupportFail"}
+{"/rva":157479,"/size":133,"/vaddr":6442608423,"@id":"__imp_load_DCompositionCreateDevice3"}
+{"/rva":154266,"/size":12,"/vaddr":6442605210,"@id":"__imp_load_StretchBlt"}
+{"/procedure_size":12,"/rva":352471,"/size":12,"/vaddr":6442803415,"@id":"`CDXGIFactory::EnumAdapterByLuid'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":265399,"/size":12,"/vaddr":6442716343,"@id":"`CDXGIOutputDuplication::Initialize'::`1'::dtor$7"}
+{"/procedure_size":34,"/rva":158656,"/size":34,"/vaddr":6442609600,"@id":"`NotificationRegistry::InsertNotificationRecord'::`1'::catch$0"}
+{"/procedure_size":23,"/rva":166104,"/size":23,"/vaddr":6442617048,"@id":"`std::_Uninit_move<std::pair<SAdapterDesc const * __ptr64,unsigned int> * __ptr64,std::pair<SAdapterDesc const * __ptr64,unsigned int> * __ptr64,std::allocator<std::pair<SAdapterDesc const * __ptr64,unsigned int> >,std::pair<SAdapterDesc const * __ptr64,unsigned int> >'::`1'::catch$0"}
+{"/procedure_size":32,"/rva":333050,"/size":32,"/vaddr":6442783994,"@id":"`std::vector<void * __ptr64,std::allocator<void * __ptr64> >::_Reallocate'::`1'::catch$0"}
 {"/rva":475928,"/size":0,"/vaddr":6442926872,"@id":"api-ms-win-core-synch-l1-2-0_NULL_THUNK_DATA"}

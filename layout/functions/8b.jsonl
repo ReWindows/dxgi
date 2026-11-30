@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":339432,"/size":8,"@id":"??$destroy@UNotificationRecord@NotificationRegistry@@@?$allocator_traits@V?$allocator@U?$_List_node@UNotificationRecord@NotificationRegistry@@PEAX@std@@@std@@@std@@SAXAEAV?$allocator@U?$_List_node@UNotificationRecord@NotificationRegistry@@PEAX@std@@@1@PEAUNotificationRecord@NotificationRegistry@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":292212,"/size":224,"@id":"??0CETWEvent_IDXGIOutput_GetGammaControl@@QEAA@PEAXPEBUDXGI_GAMMA_CONTROL@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":339752,"/size":8,"@id":"??$destroy@UNotificationRecord@NotificationRegistry@@@?$allocator_traits@V?$allocator@U?$_List_node@UNotificationRecord@NotificationRegistry@@PEAX@std@@@std@@@std@@SAXAEAV?$allocator@U?$_List_node@UNotificationRecord@NotificationRegistry@@PEAX@std@@@1@PEAUNotificationRecord@NotificationRegistry@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":292312,"/size":224,"@id":"??0CETWEvent_IDXGIOutput_GetGammaControl@@QEAA@PEAXPEBUDXGI_GAMMA_CONTROL@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":129328,"/size":16,"@id":"?AddRef@?$CComObject@VCDXGIAdapter@@@ATL@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":161520,"/size":16,"@id":"?GetLastPresentCount@CDXGISwapChain@@WHI@EAAJPEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":162160,"/size":16,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":410972,"/size":712,"@id":"?UpdateDirectScanoutEligibilityInfo@CDXGISwapChain@@IEAAXUtagRECT@@W4DXGI_MODE_ROTATION@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":149240,"/size":40,"@id":"?_Syserror_map@std@@YAPEBDH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":435387,"/size":27,"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIFactory6>::SetPrivateDataHelper'::`1'::catch$15"}
-{"/cfg_edges":[],"/instructions":[],"/rva":169728,"/size":12,"@id":"`CDXGISwapChain::GetFrameStatisticsCore'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":161632,"/size":16,"@id":"?GetLastPresentCount@CDXGISwapChain@@WHI@EAAJPEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":162272,"/size":16,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":411852,"/size":712,"@id":"?UpdateDirectScanoutEligibilityInfo@CDXGISwapChain@@IEAAXUtagRECT@@W4DXGI_MODE_ROTATION@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149320,"/size":40,"@id":"?_Syserror_map@std@@YAPEBDH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":361675,"/size":27,"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIFactory6>::SetPrivateDataHelper'::`1'::catch$15"}
+{"/cfg_edges":[],"/instructions":[],"/rva":169840,"/size":12,"@id":"`CDXGISwapChain::GetFrameStatisticsCore'::`1'::dtor$1"}

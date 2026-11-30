@@ -1,17 +1,17 @@
-{"/rva":279596,"/size":268,"/vaddr":6442730540,"@id":"??$StretchScanline@$0FL@$0BN@@@YAXPEAEII0II@Z"}
+{"/rva":279700,"/size":268,"/vaddr":6442730644,"@id":"??$StretchScanline@$0FL@$0BN@@@YAXPEAEII0II@Z"}
 {"/rva":26848,"/size":0,"/vaddr":6442477792,"@id":"??0?$CComPtr@UIUseCounted@@@ATL@@QEAA@XZ"}
 {"/rva":530416,"/size":0,"/vaddr":6442981360,"@id":"??_C@_0BG@EBFPGHAP@ASTC_12X10_UNORM_SRGB?$AA@"}
 {"/rva":523680,"/size":0,"/vaddr":6442974624,"@id":"??_C@_0N@MNGFDAIG@?4?4?4_STRAIGHT?$AA@"}
-{"/rva":160224,"/size":16,"/vaddr":6442611168,"@id":"?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WNA@EAAKXZ"}
-{"/rva":136332,"/size":0,"/vaddr":6442587276,"@id":"?ApplyHighDPIAwareShim@@YA_NPEAUHMONITOR__@@@Z"}
+{"/rva":160336,"/size":16,"/vaddr":6442611280,"@id":"?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WNA@EAAKXZ"}
+{"/rva":136364,"/size":0,"/vaddr":6442587308,"@id":"?ApplyHighDPIAwareShim@@YA_NPEAUHMONITOR__@@@Z"}
 {"/rva":14464,"/size":0,"/vaddr":6442465408,"@id":"?CheckDirectFlipSupport@CDXGISwapChain@@UEAAJIPEAUIDXGIResource@@PEAH@Z"}
-{"/rva":325568,"/size":48,"/vaddr":6442776512,"@id":"?D3DKMTGetCachedHybridQueryValue@CDXGKernelEnumeration@@UEAAJPEAU_D3DKMT_HYBRID_LIST@@@Z"}
-{"/rva":391152,"/size":104,"/vaddr":6442842096,"@id":"?IsValidScanoutFormat@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAJW4DXGI_FORMAT@@@Z"}
+{"/rva":325888,"/size":48,"/vaddr":6442776832,"@id":"?D3DKMTGetCachedHybridQueryValue@CDXGKernelEnumeration@@UEAAJPEAU_D3DKMT_HYBRID_LIST@@@Z"}
+{"/rva":392032,"/size":104,"/vaddr":6442842976,"@id":"?IsValidScanoutFormat@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAJW4DXGI_FORMAT@@@Z"}
 {"/rva":617352,"/size":0,"/vaddr":6443068296,"@id":"?JournalCounter@@3IC"}
-{"/rva":146304,"/size":192,"/vaddr":6442597248,"@id":"?QueueBackgroundUsageReporting@EnabledStateManager@details@wil@@QEAAXIAEATwil_details_FeaturePropertyCache@@@Z"}
-{"/rva":329952,"/size":0,"/vaddr":6442780896,"@id":"?SetAppCompatStringPointer@@YAX_KPEBD@Z"}
+{"/rva":146384,"/size":192,"/vaddr":6442597328,"@id":"?QueueBackgroundUsageReporting@EnabledStateManager@details@wil@@QEAAXIAEATwil_details_FeaturePropertyCache@@@Z"}
+{"/rva":330272,"/size":0,"/vaddr":6442781216,"@id":"?SetAppCompatStringPointer@@YAX_KPEBD@Z"}
 {"/rva":129200,"/size":0,"/vaddr":6442580144,"@id":"?SetEvictionPriority@?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAJI@Z"}
-{"/rva":419984,"/size":198,"/vaddr":6442870928,"@id":"?WaitForFence@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAJPEAUIDXGIFenceInternal@@_KI@Z"}
+{"/rva":420864,"/size":198,"/vaddr":6442871808,"@id":"?WaitForFence@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAJPEAUIDXGIFenceInternal@@_KI@Z"}
 {"/rva":118368,"/size":0,"/vaddr":6442569312,"@id":"?reset@?$unique_storage@U?$resource_policy@PEAU_TP_TIMER@@P6AXPEAU1@@Z$1?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAAXPEAU_TP_TIMER@@@Z"}
 {"/rva":659488,"/size":0,"/vaddr":6443110432,"@id":"__imp_MsgWaitForMultipleObjects"}
-{"/procedure_size":5,"/rva":171536,"/size":5,"/vaddr":6442622480,"@id":"wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''"}
+{"/procedure_size":5,"/rva":171648,"/size":5,"/vaddr":6442622592,"@id":"wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''"}

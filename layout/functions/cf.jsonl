@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":316068,"/size":317,"@id":"?GetOwnerDevice@CDXGIOutput@@AEAAJPEAPEAUIDXGIDeviceInternal3@@PEAPEAUILockOwner@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":316164,"/size":317,"@id":"?GetOwnerDevice@CDXGIOutput@@AEAAJPEAPEAUIDXGIDeviceInternal3@@PEAPEAUILockOwner@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":27884,"/size":57,"@id":"?Release@CrossAdapterFence@CDXGISwapChain@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":256152,"/size":72,"@id":"?reset@shared_buffer@details@wil@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":167124,"/size":34,"@id":"`CDXGIFactory::MakeWindowAssociation'::`1'::catch$10"}
-{"/cfg_edges":[],"/instructions":[],"/rva":164317,"/size":12,"@id":"`CDXGIIUnknownNotifier<CDXGISwapChain,CDXGIFactory>::New'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":317038,"/size":37,"@id":"`CDXGIOutput::ModifyGammaControl'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":256264,"/size":72,"@id":"?reset@shared_buffer@details@wil@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":167236,"/size":34,"@id":"`CDXGIFactory::MakeWindowAssociation'::`1'::catch$10"}
+{"/cfg_edges":[],"/instructions":[],"/rva":164429,"/size":12,"@id":"`CDXGIIUnknownNotifier<CDXGISwapChain,CDXGIFactory>::New'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":317374,"/size":37,"@id":"`CDXGIOutput::ModifyGammaControl'::`1'::catch$0"}

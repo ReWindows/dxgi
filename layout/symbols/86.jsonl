@@ -1,23 +1,23 @@
-{"/rva":284224,"/size":16,"/vaddr":6442735168,"@id":"??$UnspecifiedDMF@$02@@YA_NAEBVCDXGIModeDesc@@@Z"}
+{"/rva":284320,"/size":16,"/vaddr":6442735264,"@id":"??$UnspecifiedDMF@$02@@YA_NAEBVCDXGIModeDesc@@@Z"}
 {"/rva":51492,"/size":220,"/vaddr":6442502436,"@id":"??0?$CComObject@VCDXGIFactory@@@ATL@@QEAA@PEAX@Z"}
-{"/rva":340544,"/size":96,"/vaddr":6442791488,"@id":"??1CETWEvent_IDXGIFactory_GetWindowAssociation@@QEAA@XZ"}
+{"/rva":340864,"/size":96,"/vaddr":6442791808,"@id":"??1CETWEvent_IDXGIFactory_GetWindowAssociation@@QEAA@XZ"}
 {"/rva":521344,"/size":0,"/vaddr":6442972288,"@id":"??_C@_0DO@NADKGCLI@RegOpenKeyExW?5failed?5to?5open?5DXG@"}
-{"/rva":324972,"/size":8,"/vaddr":6442775916,"@id":"??_V@YAXPEAX@Z"}
+{"/rva":325292,"/size":8,"/vaddr":6442776236,"@id":"??_V@YAXPEAX@Z"}
 {"/rva":46924,"/size":0,"/vaddr":6442497868,"@id":"?DriverSupportsKernelOverlayCaps@CDXGIOutput@@QEAA_NXZ"}
 {"/rva":48720,"/size":48,"/vaddr":6442499664,"@id":"?GetParent@CDXGIOutput@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":46316,"/size":0,"/vaddr":6442497260,"@id":"?IsMPOAllowed@CDXGIOutput@@QEAA_NXZ"}
 {"/rva":129168,"/size":0,"/vaddr":6442580112,"@id":"?LUCCompleteLayerConstruction@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@UEAAJXZ"}
 {"/rva":625328,"/size":0,"/vaddr":6443076272,"@id":"?g_enabledStateManager@details@wil@@3V?$shutdown_aware_object@VEnabledStateManager@details@wil@@@2@A"}
 {"/procedure_size":35,"/rva":40116,"/size":35,"/vaddr":6442491060,"@id":"ATL::CSimpleArray<unsigned short,ATL::CSimpleArrayEqualHelper<unsigned short> >::RemoveAll"}
-{"/procedure_size":57,"/rva":157944,"/size":57,"/vaddr":6442608888,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,`CDXGISwapChain::GetSourceSize'::`2'::SAPIETWHelper>::operator="}
-{"/rva":518464,"/size":0,"/vaddr":6442969408,"@id":"EventFindClosestMatchingModeStart"}
-{"/rva":492912,"/size":0,"/vaddr":6442943856,"@id":"IDXGIAdapter_GetDesc_Stop"}
-{"/rva":519256,"/size":0,"/vaddr":6442970200,"@id":"IDXGIFactory_CreateSwapChain_Stop"}
+{"/procedure_size":57,"/rva":158060,"/size":57,"/vaddr":6442609004,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,`CDXGISwapChain::GetSourceSize'::`2'::SAPIETWHelper>::operator="}
+{"/rva":518504,"/size":0,"/vaddr":6442969448,"@id":"EventFindClosestMatchingModeStart"}
+{"/rva":492928,"/size":0,"/vaddr":6442943872,"@id":"IDXGIAdapter_GetDesc_Stop"}
+{"/rva":519296,"/size":0,"/vaddr":6442970240,"@id":"IDXGIFactory_CreateSwapChain_Stop"}
 {"/rva":475304,"/size":0,"/vaddr":6442926248,"@id":"__imp_HeapFree"}
-{"/procedure_size":12,"/rva":361995,"/size":12,"/vaddr":6442812939,"@id":"`CDXGIFactory::TryCreateWatchdogThread'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":164056,"/size":12,"/vaddr":6442615000,"@id":"`CDXGIOutput::ReleaseOwnershipImpl'::`1'::dtor$1"}
-{"/procedure_size":12,"/rva":331330,"/size":12,"/vaddr":6442782274,"@id":"`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$7"}
-{"/procedure_size":32,"/rva":165641,"/size":32,"/vaddr":6442616585,"@id":"`std::_List_alloc<0,std::_List_base_types<std::pair<SGuid const ,CPrivateData>,std::allocator<std::pair<SGuid const ,CPrivateData> > > >::_Buynode0'::`1'::catch$0"}
+{"/procedure_size":12,"/rva":362875,"/size":12,"/vaddr":6442813819,"@id":"`CDXGIFactory::TryCreateWatchdogThread'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":164168,"/size":12,"/vaddr":6442615112,"@id":"`CDXGIOutput::ReleaseOwnershipImpl'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":331650,"/size":12,"/vaddr":6442782594,"@id":"`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$7"}
+{"/procedure_size":32,"/rva":165753,"/size":32,"/vaddr":6442616697,"@id":"`std::_List_alloc<0,std::_List_base_types<std::pair<SGuid const ,CPrivateData>,std::allocator<std::pair<SGuid const ,CPrivateData> > > >::_Buynode0'::`1'::catch$0"}
 {"/procedure_size":83,"/rva":70852,"/size":83,"/vaddr":6442521796,"@id":"std::vector<SOutputDesc,std::allocator<SOutputDesc> >::operator="}
 {"/rva":475072,"/size":0,"/vaddr":6442926016,"@id":"api-ms-win-core-apiquery-l1-1-0_NULL_THUNK_DATA"}
 {"/rva":475552,"/size":0,"/vaddr":6442926496,"@id":"api-ms-win-core-psapi-l1-1-0_NULL_THUNK_DATA"}

@@ -1,13 +1,13 @@
-{"/rva":283644,"/size":0,"/vaddr":6442734588,"@id":"??$StretchScanline@$0FH@$0FH@@@YAXPEAEII0II@Z"}
+{"/rva":279968,"/size":0,"/vaddr":6442730912,"@id":"??$StretchScanline@$0FH@$0FH@@@YAXPEAEII0II@Z"}
 {"/rva":457368,"/size":0,"/vaddr":6442908312,"@id":"??_7_Iostream_error_category@std@@6B@"}
 {"/rva":523416,"/size":0,"/vaddr":6442974360,"@id":"??_C@_0BG@LKLLMCFJ@?4?4?4_UPPER_FIELD_FIRST?$AA@"}
-{"/rva":486520,"/size":0,"/vaddr":6442937464,"@id":"??_C@_0BK@MBBDGGDH@EnableGraphicsPerfMonitor?$AA@"}
-{"/rva":493088,"/size":0,"/vaddr":6442944032,"@id":"??_C@_0BL@NPJFDGEO@OsThunkDDIQueryAdapterInfo?$AA@"}
-{"/procedure_size":179,"/rva":138684,"/size":179,"/vaddr":6442589628,"@id":"CDXGISwapChain::ReleaseHybridFSSurfaces"}
-{"/rva":599536,"/size":0,"/vaddr":6443050480,"@id":"_CTA2?AVbad_alloc@std@@"}
-{"/rva":605944,"/size":0,"/vaddr":6443056888,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-util-l1-1-0"}
+{"/rva":486536,"/size":0,"/vaddr":6442937480,"@id":"??_C@_0BK@MBBDGGDH@EnableGraphicsPerfMonitor?$AA@"}
+{"/rva":493104,"/size":0,"/vaddr":6442944048,"@id":"??_C@_0BL@NPJFDGEO@OsThunkDDIQueryAdapterInfo?$AA@"}
+{"/procedure_size":179,"/rva":138716,"/size":179,"/vaddr":6442589660,"@id":"CDXGISwapChain::ReleaseHybridFSSurfaces"}
+{"/rva":599528,"/size":0,"/vaddr":6443050472,"@id":"_CTA2?AVbad_alloc@std@@"}
+{"/rva":605928,"/size":0,"/vaddr":6443056872,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-util-l1-1-0"}
 {"/rva":616848,"/size":0,"/vaddr":6443067792,"@id":"__hmod__ext_ms_win_rtcore_gdi_rgn_l1_1_0_dll"}
-{"/procedure_size":12,"/rva":316385,"/size":12,"/vaddr":6442767329,"@id":"`CDXGIOutput::GetOwnerDevice'::`1'::dtor$0"}
-{"/procedure_size":52,"/rva":405101,"/size":52,"/vaddr":6442856045,"@id":"`CDXGISwapChain::ScenarioResizeTarget'::`1'::catch$24"}
-{"/procedure_size":32,"/rva":322018,"/size":32,"/vaddr":6442772962,"@id":"`std::vector<DISPLAYCONFIG_PATH_INFO,std::allocator<DISPLAYCONFIG_PATH_INFO> >::resize'::`1'::catch$0"}
-{"/rva":151686,"/size":6,"/vaddr":6442602630,"@id":"memset"}
+{"/procedure_size":12,"/rva":316481,"/size":12,"/vaddr":6442767425,"@id":"`CDXGIOutput::GetOwnerDevice'::`1'::dtor$0"}
+{"/procedure_size":52,"/rva":405981,"/size":52,"/vaddr":6442856925,"@id":"`CDXGISwapChain::ScenarioResizeTarget'::`1'::catch$24"}
+{"/procedure_size":32,"/rva":322354,"/size":32,"/vaddr":6442773298,"@id":"`std::vector<DISPLAYCONFIG_PATH_INFO,std::allocator<DISPLAYCONFIG_PATH_INFO> >::resize'::`1'::catch$0"}
+{"/rva":151766,"/size":6,"/vaddr":6442602710,"@id":"memset"}

@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":346608,"/size":416,"@id":"?CreateSwapChainForComposition@CDXGIFactory@@UEAAJPEAUIUnknown@@PEBUDXGI_SWAP_CHAIN_DESC1@@PEAUIDXGIOutput@@PEAPEAUIDXGISwapChain1@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":109992,"/size":113,"@id":"?DestroyFocusProxyWindow@CDXGISwapChain@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":346928,"/size":416,"@id":"?CreateSwapChainForComposition@CDXGIFactory@@UEAAJPEAUIUnknown@@PEBUDXGI_SWAP_CHAIN_DESC1@@PEAUIDXGIOutput@@PEAPEAUIDXGISwapChain1@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":109708,"/size":113,"@id":"?DestroyFocusProxyWindow@CDXGISwapChain@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":9440,"/size":300,"@id":"?RegisterHardwareContentProtectionTeardownStatusEvent@CDXGIAdapter@@UEAAJPEAXPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":162560,"/size":16,"@id":"?Release@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WBA@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":317488,"/size":8,"@id":"?ReleaseOwnership@CDXGIOutput@@UEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":253984,"/size":48,"@id":"?ResultStringSize@details@wil@@YA_KPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":162672,"/size":16,"@id":"?Release@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WBA@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":317824,"/size":8,"@id":"?ReleaseOwnership@CDXGIOutput@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":254096,"/size":48,"@id":"?ResultStringSize@details@wil@@YA_KPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":34044,"/size":140,"@id":"?_Init@?$_Hash@V?$_Umap_traits@PEAUHWND__@@UDCompositionInfo@CLazyModule@@V?$_Uhash_compare@PEAUHWND__@@U?$hash@PEAUHWND__@@@std@@U?$equal_to@PEAUHWND__@@@3@@std@@V?$allocator@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@@5@$0A@@std@@@std@@IEAAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":154355,"/size":133,"@id":"__imp_load_CreateRectRgnIndirect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":261340,"/size":12,"@id":"`CDXGIOutputDuplication::AcquireNextFrame'::`1'::dtor$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":154435,"/size":133,"@id":"__imp_load_CreateRectRgnIndirect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":261452,"/size":12,"@id":"`CDXGIOutputDuplication::AcquireNextFrame'::`1'::dtor$4"}

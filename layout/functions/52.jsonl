@@ -1,17 +1,17 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":33616,"/size":130,"@id":"??$insert@U?$pair@U_GUID@@VCPrivateData@@@std@@@?$_Hash@V?$_Umap_traits@USGuid@@VCPrivateData@@V?$_Uhash_compare@USGuid@@V?$hash@USGuid@@@std@@U?$equal_to@USGuid@@@3@@std@@V?$allocator@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@4@$0A@@std@@@std@@QEAA?AU?$pair@V?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@std@@_N@1@$$QEAU?$pair@U_GUID@@VCPrivateData@@@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":429560,"/size":240,"@id":"?CreateInstance@?$CComObject@VCDXGILightweightDevice@@@ATL@@SAJPEAPEAV12@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":304620,"/size":430,"@id":"?FillModeDescFromDesktopWithQDC@CDXGIOutput@@QEAAXAEAUDXGI_MODE_DESC1@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":140348,"/size":36,"@id":"?GetFullscreenStateNonInvasive@CDXGISwapChain@@QEAAXPEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":316640,"/size":80,"@id":"?Map@CSourceBitsExistingDXGISurface@@UEAAXIPEAUDXGI_MAPPED_RECT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":397300,"/size":1991,"@id":"?PresentMultiplaneOverlayInternal@CDXGISwapChain@@QEAAJPEBU?$SPresentArgsCore@UCDXGISwapChainWrapper@@@@W4DXGI_HDR_METADATA_TYPE@@PEBXIPEBU_DXGI_PRESENT_MULTIPLANE_OVERLAY@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":430440,"/size":240,"@id":"?CreateInstance@?$CComObject@VCDXGILightweightDevice@@@ATL@@SAJPEAPEAV12@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":304716,"/size":430,"@id":"?FillModeDescFromDesktopWithQDC@CDXGIOutput@@QEAAXAEAUDXGI_MODE_DESC1@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":141020,"/size":36,"@id":"?GetFullscreenStateNonInvasive@CDXGISwapChain@@QEAAXPEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":316976,"/size":80,"@id":"?Map@CSourceBitsExistingDXGISurface@@UEAAXIPEAUDXGI_MAPPED_RECT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":398180,"/size":1991,"@id":"?PresentMultiplaneOverlayInternal@CDXGISwapChain@@QEAAJPEBU?$SPresentArgsCore@UCDXGISwapChainWrapper@@@@W4DXGI_HDR_METADATA_TYPE@@PEBXIPEBU_DXGI_PRESENT_MULTIPLANE_OVERLAY@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":41632,"/size":16,"@id":"?_GetEntries@?$CDXGIResourceImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter4@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4736,"/size":25,"@id":"ATL::`dynamic initializer for '_AtlWinModule''"}
 {"/cfg_edges":[],"/instructions":[],"/rva":122340,"/size":40,"@id":"McGenEventUnregister"}
-{"/cfg_edges":[],"/instructions":[],"/rva":153157,"/size":12,"@id":"__imp_load_MonitorFromWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":269902,"/size":27,"@id":"`ATL::CComObject<CDXGIHMDEmulatedOutput>::CreateInstance'::`1'::catch$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":418751,"/size":59,"@id":"`CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList>::Flush'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":167778,"/size":12,"@id":"`CDXGIFactory::EnumAdapterImpl'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":430449,"/size":27,"@id":"`CDXGIIndirectSwapChain::EnsureTextureTableSize'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":311642,"/size":12,"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":329005,"/size":12,"@id":"`CLazyModule::RemoveGlobalDCompositionInfo'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":417877,"/size":12,"@id":"`TComObject<CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList> >::CreateInstance'::`1'::dtor$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":153237,"/size":12,"@id":"__imp_load_MonitorFromWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":270014,"/size":27,"@id":"`ATL::CComObject<CDXGIHMDEmulatedOutput>::CreateInstance'::`1'::catch$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":419631,"/size":59,"@id":"`CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList>::Flush'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":167890,"/size":12,"@id":"`CDXGIFactory::EnumAdapterImpl'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":431329,"/size":27,"@id":"`CDXGIIndirectSwapChain::EnsureTextureTableSize'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":311738,"/size":12,"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":329325,"/size":12,"@id":"`CLazyModule::RemoveGlobalDCompositionInfo'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":418757,"/size":12,"@id":"`TComObject<CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList> >::CreateInstance'::`1'::dtor$4"}

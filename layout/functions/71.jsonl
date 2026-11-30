@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":65524,"/size":302,"@id":"??0CDriverBlockList@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":293712,"/size":100,"@id":"??1?$CComObject@VCDXGIOutputDuplication@@@ATL@@UEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":244052,"/size":28,"@id":"??1?$function@$$A6A_NPEAX_K01I@Z@wistd@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":294732,"/size":96,"@id":"??1CETWEvent_IDXGIOutput_SetGammaControl@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":341916,"/size":97,"@id":"??R?$unique_usecntptr_deleter@UIDXGIResource@@@@QEBAXPEAUIDXGIResource@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":253216,"/size":122,"@id":"?Release@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":169635,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$16"}
-{"/cfg_edges":[],"/instructions":[],"/rva":164329,"/size":12,"@id":"`CDXGISwapChain::CreateFullscreenObjects'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":165673,"/size":12,"@id":"`CDXGITelemetryHelper::LogCreateSwapChainEvent_Worker'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":289835,"/size":23,"@id":"`std::_Uninit_move<CDXGIEnumeratedMode * __ptr64,CDXGIEnumeratedMode * __ptr64,std::allocator<CDXGIEnumeratedMode>,CDXGIEnumeratedMode>'::`1'::catch$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":293812,"/size":100,"@id":"??1?$CComObject@VCDXGIOutputDuplication@@@ATL@@UEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":244164,"/size":28,"@id":"??1?$function@$$A6A_NPEAX_K01I@Z@wistd@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":294840,"/size":96,"@id":"??1CETWEvent_IDXGIOutput_SetGammaControl@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":342236,"/size":97,"@id":"??R?$unique_usecntptr_deleter@UIDXGIResource@@@@QEBAXPEAUIDXGIResource@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":253328,"/size":122,"@id":"?Release@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":169747,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$16"}
+{"/cfg_edges":[],"/instructions":[],"/rva":164441,"/size":12,"@id":"`CDXGISwapChain::CreateFullscreenObjects'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":165785,"/size":12,"@id":"`CDXGITelemetryHelper::LogCreateSwapChainEvent_Worker'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":289935,"/size":23,"@id":"`std::_Uninit_move<CDXGIEnumeratedMode * __ptr64,CDXGIEnumeratedMode * __ptr64,std::allocator<CDXGIEnumeratedMode>,CDXGIEnumeratedMode>'::`1'::catch$3"}

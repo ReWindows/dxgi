@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":365680,"/size":56,"@id":"??4?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAB@@@V?$Valid@$0IAAHAAFH@@@VNoOp@@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@@@VDXGIContractHrBase@@@@QEAA?AV0@J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":355500,"/size":479,"@id":"?GetOutput@CDXGIFactory@@AEAA?AV?$CComPtr@UIDXGIOutput@@@ATL@@AEBU_LUID@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":366560,"/size":56,"@id":"??4?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAB@@@V?$Valid@$0IAAHAAFH@@@VNoOp@@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@@@VDXGIContractHrBase@@@@QEAA?AV0@J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":355844,"/size":479,"@id":"?GetOutput@CDXGIFactory@@AEAA?AV?$CComPtr@UIDXGIOutput@@@ATL@@AEBU_LUID@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":53776,"/size":359,"@id":"?InstanceThunks@CDXGIBaseAdapter@@UEAAJW4DXGI_THUNKS_VERSION@@PEAIIPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8160,"/size":139,"@id":"?RegisterStereoStatusEvent@CDXGIFactory@@UEAAJPEAXPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":40116,"/size":35,"@id":"?RemoveAll@?$CSimpleArray@GV?$CSimpleArrayEqualHelper@G@ATL@@@ATL@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":47092,"/size":148,"@id":"?SetHudSupported@CDXGIOutput@@QEBAX_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":157568,"/size":12,"@id":"__imp_load_DestroyWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":156131,"/size":133,"@id":"__imp_load_LoadIconA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":417442,"/size":40,"@id":"`CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList>::Blt'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":327151,"/size":148,"@id":"`CLazyModule::ETWRundown'::`1'::catch$6"}
-{"/cfg_edges":[],"/instructions":[],"/rva":436282,"/size":32,"@id":"`std::vector<unsigned int,std::allocator<unsigned int> >::_Reallocate'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":157648,"/size":12,"@id":"__imp_load_DestroyWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":156211,"/size":133,"@id":"__imp_load_LoadIconA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":418322,"/size":40,"@id":"`CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList>::Blt'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":327471,"/size":148,"@id":"`CLazyModule::ETWRundown'::`1'::catch$6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":436378,"/size":32,"@id":"`std::vector<unsigned int,std::allocator<unsigned int> >::_Reallocate'::`1'::catch$0"}

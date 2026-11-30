@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":277400,"/size":172,"@id":"??$StretchScanline@$0BI@$0BI@@@YAXPEAEII0II@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":267332,"/size":155,"@id":"?_Reallocate@?$vector@EV?$allocator@E@std@@@std@@IEAAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":267744,"/size":121,"@id":"?resize@?$vector@EV?$allocator@E@std@@@std@@QEAAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":412604,"/size":80,"@id":"McTemplateU0p"}
-{"/cfg_edges":[],"/instructions":[],"/rva":169790,"/size":12,"@id":"`CDXGISwapChain::GetDirectFlipAddRefedOutput'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":417831,"/size":34,"@id":"`TComObject<CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList> >::CreateInstance'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":277504,"/size":172,"@id":"??$StretchScanline@$0BI@$0BI@@@YAXPEAEII0II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":267444,"/size":155,"@id":"?_Reallocate@?$vector@EV?$allocator@E@std@@@std@@IEAAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":267856,"/size":121,"@id":"?resize@?$vector@EV?$allocator@E@std@@@std@@QEAAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":413484,"/size":80,"@id":"McTemplateU0p"}
+{"/cfg_edges":[],"/instructions":[],"/rva":169902,"/size":12,"@id":"`CDXGISwapChain::GetDirectFlipAddRefedOutput'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":418711,"/size":34,"@id":"`TComObject<CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList> >::CreateInstance'::`1'::dtor$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4672,"/size":29,"@id":"`dynamic initializer for 'IDHOT_CTRL_SNAPDESKTOP''"}

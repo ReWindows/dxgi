@@ -1,22 +1,22 @@
-{"/rva":284192,"/size":16,"/vaddr":6442735136,"@id":"??$UnspecifiedDMF@$00@@YA_NAEBVCDXGIModeDesc@@@Z"}
-{"/rva":242620,"/size":32,"/vaddr":6442693564,"@id":"??1?$CComObjectRootExDxgi@VCComMultiThreadModelDxgi@@@@QEAA@XZ"}
-{"/rva":244472,"/size":36,"/vaddr":6442695416,"@id":"??1CLockedDLLGlobals@@QEAA@XZ"}
-{"/rva":244116,"/size":24,"/vaddr":6442695060,"@id":"??1COptLock@CCriticalSection@@QEAA@XZ"}
-{"/rva":482360,"/size":0,"/vaddr":6442933304,"@id":"??_C@_0O@GMGODMIH@D3DKMTUnlock2?$AA@"}
-{"/rva":296064,"/size":24,"/vaddr":6442747008,"@id":"?CloserDMF@?$CCloserDMF@$0A@@@UEBA_NAEBVCDXGIModeDesc@@0@Z"}
-{"/rva":129744,"/size":16,"/vaddr":6442580688,"@id":"?GetDesc@CSourceBitsDIBSection@@UEAAXPEAUDXGI_SURFACE_DESC@@@Z"}
-{"/rva":161872,"/size":16,"/vaddr":6442612816,"@id":"?QueryInterface@?$CComObject@VCDXGIFactory@@@ATL@@WKA@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":406704,"/size":128,"/vaddr":6442857648,"@id":"?SetPrivateData@?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAJAEBU_GUID@@IPEBX@Z"}
+{"/rva":284288,"/size":16,"/vaddr":6442735232,"@id":"??$UnspecifiedDMF@$00@@YA_NAEBVCDXGIModeDesc@@@Z"}
+{"/rva":242732,"/size":32,"/vaddr":6442693676,"@id":"??1?$CComObjectRootExDxgi@VCComMultiThreadModelDxgi@@@@QEAA@XZ"}
+{"/rva":244584,"/size":36,"/vaddr":6442695528,"@id":"??1CLockedDLLGlobals@@QEAA@XZ"}
+{"/rva":244228,"/size":24,"/vaddr":6442695172,"@id":"??1COptLock@CCriticalSection@@QEAA@XZ"}
+{"/rva":482376,"/size":0,"/vaddr":6442933320,"@id":"??_C@_0O@GMGODMIH@D3DKMTUnlock2?$AA@"}
+{"/rva":296160,"/size":24,"/vaddr":6442747104,"@id":"?CloserDMF@?$CCloserDMF@$0A@@@UEBA_NAEBVCDXGIModeDesc@@0@Z"}
+{"/rva":129760,"/size":16,"/vaddr":6442580704,"@id":"?GetDesc@CSourceBitsDIBSection@@UEAAXPEAUDXGI_SURFACE_DESC@@@Z"}
+{"/rva":161984,"/size":16,"/vaddr":6442612928,"@id":"?QueryInterface@?$CComObject@VCDXGIFactory@@@ATL@@WKA@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":407584,"/size":128,"/vaddr":6442858528,"@id":"?SetPrivateData@?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAJAEBU_GUID@@IPEBX@Z"}
 {"/rva":24720,"/size":32,"/vaddr":6442475664,"@id":"?UCAddUse@CPublicUseCountWatcher@@UEAAKXZ"}
 {"/rva":614704,"/size":0,"/vaddr":6443065648,"@id":"?data@?$_CComChainData@V?$CDXGIUseCountedObjectImpl@UILockOwner@@UIDXGISwapChain4@@@@V1@@ATL@@2U_ATL_CHAINDATA@2@A"}
-{"/rva":243644,"/size":100,"/vaddr":6442694588,"@id":"?remove@?$list@PEAVCDXGIAdapter@@V?$allocator@PEAVCDXGIAdapter@@@std@@@std@@QEAAXAEBQEAVCDXGIAdapter@@@Z"}
+{"/rva":243756,"/size":100,"/vaddr":6442694700,"@id":"?remove@?$list@PEAVCDXGIAdapter@@V?$allocator@PEAVCDXGIAdapter@@@std@@@std@@QEAAXAEBQEAVCDXGIAdapter@@@Z"}
 {"/rva":39456,"/size":112,"/vaddr":6442490400,"@id":"CreateDXGIFactory2"}
 {"/procedure_size":122,"/rva":69284,"/size":122,"/vaddr":6442520228,"@id":"NTStatusToHResult"}
-{"/rva":481168,"/size":0,"/vaddr":6442932112,"@id":"_GUID_29038f61_3839_4626_91fd_086879011a05"}
-{"/rva":493176,"/size":0,"/vaddr":6442944120,"@id":"_GUID_7abb6563_02bc_47c4_8ef9_acc4795edbcf"}
+{"/rva":481184,"/size":0,"/vaddr":6442932128,"@id":"_GUID_29038f61_3839_4626_91fd_086879011a05"}
+{"/rva":493192,"/size":0,"/vaddr":6442944136,"@id":"_GUID_7abb6563_02bc_47c4_8ef9_acc4795edbcf"}
 {"/rva":531108,"/size":0,"/vaddr":6442982052,"@id":"__ResolveDelayLoadedAPIFlags"}
 {"/rva":660392,"/size":0,"/vaddr":6443111336,"@id":"__imp_MonitorFromWindow"}
-{"/procedure_size":114,"/rva":287388,"/size":114,"/vaddr":6442738332,"@id":"std::_Remove_if<CDXGIEnumeratedMode * __ptr64,<lambda_bec204ad8990658612c367a265bb9869> >"}
+{"/procedure_size":114,"/rva":287488,"/size":114,"/vaddr":6442738432,"@id":"std::_Remove_if<CDXGIEnumeratedMode * __ptr64,<lambda_bec204ad8990658612c367a265bb9869> >"}
 {"/procedure_size":38,"/rva":4480,"/size":38,"/vaddr":6442455424,"@id":"wil::details::`dynamic initializer for 'g_threadFailureCallbacks''"}
 {"/procedure_size":128,"/rva":116628,"/size":128,"/vaddr":6442567572,"@id":"wil::details_abi::SubscriptionList::SubscribeUnderLock"}
 {"/rva":475896,"/size":0,"/vaddr":6442926840,"@id":"api-ms-win-core-synch-l1-1-0_NULL_THUNK_DATA"}

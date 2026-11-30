@@ -1,23 +1,23 @@
-{"/rva":281104,"/size":0,"/vaddr":6442732048,"@id":"??$StretchScanline@$0FI@$0FH@@@YAXPEAEII0II@Z"}
-{"/rva":279596,"/size":0,"/vaddr":6442730540,"@id":"??$StretchScanline@$0FL@$0BM@@@YAXPEAEII0II@Z"}
-{"/rva":293004,"/size":192,"/vaddr":6442743948,"@id":"??0CETWEvent_IDXGIOutput_TakeOwnership@@QEAA@PEAXPEBUIUnknown@@H@Z"}
-{"/rva":340364,"/size":28,"/vaddr":6442791308,"@id":"??1?$unique_any_t@V?$unique_storage@U?$handle_null_resource_policy@P6AHPEAX@Z$1?CloseHandle@@YAH0@Z@details@wil@@@details@wil@@@wil@@QEAA@XZ"}
+{"/rva":281476,"/size":0,"/vaddr":6442732420,"@id":"??$StretchScanline@$0FI@$0FH@@@YAXPEAEII0II@Z"}
+{"/rva":279700,"/size":0,"/vaddr":6442730644,"@id":"??$StretchScanline@$0FL@$0BM@@@YAXPEAEII0II@Z"}
+{"/rva":293104,"/size":192,"/vaddr":6442744048,"@id":"??0CETWEvent_IDXGIOutput_TakeOwnership@@QEAA@PEAXPEBUIUnknown@@H@Z"}
+{"/rva":340684,"/size":28,"/vaddr":6442791628,"@id":"??1?$unique_any_t@V?$unique_storage@U?$handle_null_resource_policy@P6AHPEAX@Z$1?CloseHandle@@YAH0@Z@details@wil@@@details@wil@@@wil@@QEAA@XZ"}
 {"/rva":452256,"/size":0,"/vaddr":6442903200,"@id":"??_7?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@6BIDXGISwapChainDWM1@@@"}
 {"/rva":521408,"/size":0,"/vaddr":6442972352,"@id":"??_C@_0DF@ECCJELJO@RegQueryValueExW?5failed?5to?5get?5u@"}
-{"/rva":342080,"/size":64,"/vaddr":6442793024,"@id":"?AddRef@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@UEAAKXZ"}
+{"/rva":342400,"/size":64,"/vaddr":6442793344,"@id":"?AddRef@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@UEAAKXZ"}
 {"/rva":41856,"/size":0,"/vaddr":6442492800,"@id":"?ApplyCompatResolutionQuirking@@YAXPEAI0@Z"}
 {"/rva":115392,"/size":0,"/vaddr":6442566336,"@id":"?DestroyMutex@CDXGIMutexInSeparateThread@@QEAAXXZ"}
 {"/rva":122628,"/size":0,"/vaddr":6442573572,"@id":"?WilApi_GetFeatureEnabledState@details@wil@@YA?AW4FEATURE_ENABLED_STATE@@IW4FEATURE_CHANGE_TIME@@@Z"}
-{"/rva":243024,"/size":72,"/vaddr":6442693968,"@id":"?_Destroy@?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@IEAAXPEAUSAdapterDesc@@0@Z"}
+{"/rva":243136,"/size":72,"/vaddr":6442694080,"@id":"?_Destroy@?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@IEAAXPEAUSAdapterDesc@@0@Z"}
 {"/rva":129904,"/size":16,"/vaddr":6442580848,"@id":"?_GetEntries@CDXGISwapChain@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ"}
 {"/rva":626280,"/size":0,"/vaddr":6443077224,"@id":"?g_IsRemoteCachedResult@@3_JC"}
-{"/rva":626864,"/size":0,"/vaddr":6443077808,"@id":"?g_wil_details_apiGetFeatureEnabledState@@3P6A?AW4FEATURE_ENABLED_STATE@@IW4FEATURE_CHANGE_TIME@@@ZEA"}
+{"/rva":626632,"/size":0,"/vaddr":6443077576,"@id":"?g_wil_details_apiGetFeatureEnabledState@@3P6A?AW4FEATURE_ENABLED_STATE@@IW4FEATURE_CHANGE_TIME@@@ZEA"}
 {"/rva":626816,"/size":0,"/vaddr":6443077760,"@id":"?g_wil_details_apiGetFeatureVariant@@3P6AIIW4FEATURE_CHANGE_TIME@@PEAIPEAH@ZEA"}
 {"/rva":626288,"/size":0,"/vaddr":6443077232,"@id":"?s_cErrorCount@?1??RecordReturn@details@wil@@YAHJ@Z@4JC"}
 {"/procedure_size":256,"/rva":62684,"/size":256,"/vaddr":6442513628,"@id":"CDXGIAdapter::RemoveOutput"}
-{"/rva":518432,"/size":0,"/vaddr":6442969376,"@id":"IDXGISwapChainPartner_GetSourceRect_Stop"}
+{"/rva":518472,"/size":0,"/vaddr":6442969416,"@id":"IDXGISwapChainPartner_GetSourceRect_Stop"}
 {"/rva":476064,"/size":0,"/vaddr":6442927008,"@id":"__imp_EncodePointer"}
-{"/rva":153932,"/size":0,"/vaddr":6442604876,"@id":"__tailMerge_ext_ms_win_gdi_draw_l1_1_0_dll"}
-{"/procedure_size":12,"/rva":166154,"/size":12,"/vaddr":6442617098,"@id":"`ATL::CComObject<CDXGIFactory>::CreateInstance'::`1'::dtor$0"}
-{"/procedure_size":32,"/rva":331650,"/size":32,"/vaddr":6442782594,"@id":"`std::vector<unsigned short,std::allocator<unsigned short> >::_Construct_n'::`1'::catch$0"}
+{"/rva":154012,"/size":0,"/vaddr":6442604956,"@id":"__tailMerge_ext_ms_win_gdi_draw_l1_1_0_dll"}
+{"/procedure_size":12,"/rva":166266,"/size":12,"/vaddr":6442617210,"@id":"`ATL::CComObject<CDXGIFactory>::CreateInstance'::`1'::dtor$0"}
+{"/procedure_size":32,"/rva":331970,"/size":32,"/vaddr":6442782914,"@id":"`std::vector<unsigned short,std::allocator<unsigned short> >::_Construct_n'::`1'::catch$0"}
 {"/procedure_size":177,"/rva":69716,"/size":177,"/vaddr":6442520660,"@id":"std::vector<SOutputDesc,std::allocator<SOutputDesc> >::_Reserve"}

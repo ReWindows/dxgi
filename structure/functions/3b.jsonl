@@ -5,6 +5,7 @@
 {"@id":"?LogDroppedAPICallIfEnabled@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAXW4DXGI_INTERNAL_MARKER_OP@@@Z","symbol_ids":["?LogDroppedAPICallIfEnabled@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAXW4DXGI_INTERNAL_MARKER_OP@@@Z"]}
 {"@id":"?Release@?$CUseCountedObject@V?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@W7EAAKXZ","symbol_ids":["?Release@?$CUseCountedObject@V?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@W7EAAKXZ"]}
 {"@id":"?ReleaseAndAcquireBuffer@CDXGIIndirectSwapChain@@UEAAJIPEAXPEAIPEAPEAUIDXGIResource@@@Z","symbol_ids":["?ReleaseAndAcquireBuffer@CDXGIIndirectSwapChain@@UEAAJIPEAXPEAIPEAPEAUIDXGIResource@@@Z"]}
+{"@id":"?SafeDecrementReference@CComMultiThreadModelNoCS@ATL@@SAKPEAJ@Z","symbol_ids":["?SafeDecrementReference@CComMultiThreadModelNoCS@ATL@@SAKPEAJ@Z"]}
 {"@id":"McTemplateU0ppqpt","symbol_ids":["McTemplateU0ppqpt"]}
 {"@id":"__imp_load_CreateWindowExA","symbol_ids":["__imp_load_CreateWindowExA"]}
 {"@id":"`ATL::CComObject<CDXGIAdapter>::CreateInstance'::`1'::catch$1","symbol_ids":["`ATL::CComObject<CDXGIAdapter>::CreateInstance'::`1'::catch$1"]}

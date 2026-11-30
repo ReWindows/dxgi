@@ -1,20 +1,20 @@
-{"/rva":147764,"/size":0,"/vaddr":6442598708,"@id":"??1length_error@std@@UEAA@XZ"}
+{"/rva":147844,"/size":0,"/vaddr":6442598788,"@id":"??1length_error@std@@UEAA@XZ"}
 {"/rva":471960,"/size":0,"/vaddr":6442922904,"@id":"??_7?$CUseCountedObject@V?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@6BIDXGIResource1@@@"}
 {"/rva":530112,"/size":0,"/vaddr":6442981056,"@id":"??_C@_0BD@HBCICEFI@ASTC_10X6_TYPELESS?$AA@"}
-{"/rva":489704,"/size":0,"/vaddr":6442940648,"@id":"??_C@_1DK@HCMCPNCD@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAd?$AAw?$AAm?$AAa?$AAp?$AAi?$AA?9?$AAe?$AAx?$AAt?$AA?9?$AAl?$AA1?$AA?9?$AA1?$AA?9?$AA1?$AA?$AA@"}
-{"/rva":371624,"/size":220,"/vaddr":6442822568,"@id":"?ConvertToKMT@CDXGISwapChain@@SAXPEBUDXGI_MULTIPLANE_OVERLAY_ATTRIBUTES@@PEAU_D3DKMT_MULTIPLANE_OVERLAY_ATTRIBUTES3@@@Z"}
-{"/rva":372072,"/size":348,"/vaddr":6442823016,"@id":"?CreateFullscreenProxy@CDXGISwapChain@@IEAAXPEBI@Z"}
-{"/rva":384240,"/size":112,"/vaddr":6442835184,"@id":"?GetBackgroundColor@CDXGISwapChain@@UEAAJPEAU_D3DCOLORVALUE@@@Z"}
+{"/rva":489720,"/size":0,"/vaddr":6442940664,"@id":"??_C@_1DK@HCMCPNCD@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAd?$AAw?$AAm?$AAa?$AAp?$AAi?$AA?9?$AAe?$AAx?$AAt?$AA?9?$AAl?$AA1?$AA?9?$AA1?$AA?9?$AA1?$AA?$AA@"}
+{"/rva":372504,"/size":220,"/vaddr":6442823448,"@id":"?ConvertToKMT@CDXGISwapChain@@SAXPEBUDXGI_MULTIPLANE_OVERLAY_ATTRIBUTES@@PEAU_D3DKMT_MULTIPLANE_OVERLAY_ATTRIBUTES3@@@Z"}
+{"/rva":372952,"/size":348,"/vaddr":6442823896,"@id":"?CreateFullscreenProxy@CDXGISwapChain@@IEAAXPEBI@Z"}
+{"/rva":385120,"/size":112,"/vaddr":6442836064,"@id":"?GetBackgroundColor@CDXGISwapChain@@UEAAJPEAU_D3DCOLORVALUE@@@Z"}
 {"/rva":129392,"/size":16,"/vaddr":6442580336,"@id":"?GetUMDDeviceSize@CDXGIBaseAdapter@@UEAA_KIII@Z"}
-{"/rva":159056,"/size":16,"/vaddr":6442610000,"@id":"?QueryInterface@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@WJA@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":328480,"/size":32,"/vaddr":6442779424,"@id":"?RecordHRESULT@@YAJJPEBD@Z"}
+{"/rva":159184,"/size":16,"/vaddr":6442610128,"@id":"?QueryInterface@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@WJA@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":328800,"/size":32,"/vaddr":6442779744,"@id":"?RecordHRESULT@@YAJJPEBD@Z"}
 {"/rva":24656,"/size":64,"/vaddr":6442475600,"@id":"?UCReleaseUse@CPublicUseCountWatcher@@UEAAKXZ"}
 {"/rva":25888,"/size":0,"/vaddr":6442476832,"@id":"?Unlock@ObjectLock@CDXGISwapChain@@QEAAXXZ"}
-{"/rva":332548,"/size":0,"/vaddr":6442783492,"@id":"?_Reallocate@?$vector@PEAUIDXGIResource@@V?$allocator@PEAUIDXGIResource@@@std@@@std@@IEAAX_K@Z"}
+{"/rva":332868,"/size":0,"/vaddr":6442783812,"@id":"?_Reallocate@?$vector@PEAUIDXGIResource@@V?$allocator@PEAUIDXGIResource@@@std@@@std@@IEAAX_K@Z"}
 {"/rva":476008,"/size":0,"/vaddr":6442926952,"@id":"__imp_CloseThreadpoolWait"}
-{"/rva":152880,"/size":12,"/vaddr":6442603824,"@id":"__imp_load_IntersectRect"}
-{"/rva":155528,"/size":12,"/vaddr":6442606472,"@id":"__imp_load_SetWindowPos"}
+{"/rva":152960,"/size":12,"/vaddr":6442603904,"@id":"__imp_load_IntersectRect"}
+{"/rva":155608,"/size":12,"/vaddr":6442606552,"@id":"__imp_load_SetWindowPos"}
 {"/rva":615176,"/size":0,"/vaddr":6443066120,"@id":"__security_cookie"}
-{"/procedure_size":16,"/rva":169232,"/size":16,"/vaddr":6442620176,"@id":"`CDXGISwapChain::PresentImpl'::`1'::dtor$3"}
-{"/procedure_size":44,"/rva":171325,"/size":44,"/vaddr":6442622269,"@id":"``eh vector constructor iterator''::`1'::fin$0"}
-{"/procedure_size":32,"/rva":163488,"/size":32,"/vaddr":6442614432,"@id":"`std::_List_alloc<0,std::_List_base_types<NotificationRegistry::NotificationRecord,std::allocator<NotificationRegistry::NotificationRecord> > >::_Buynode0'::`1'::catch$0"}
+{"/procedure_size":16,"/rva":169344,"/size":16,"/vaddr":6442620288,"@id":"`CDXGISwapChain::PresentImpl'::`1'::dtor$3"}
+{"/procedure_size":44,"/rva":171437,"/size":44,"/vaddr":6442622381,"@id":"``eh vector constructor iterator''::`1'::fin$0"}
+{"/procedure_size":32,"/rva":163600,"/size":32,"/vaddr":6442614544,"@id":"`std::_List_alloc<0,std::_List_base_types<NotificationRegistry::NotificationRecord,std::allocator<NotificationRegistry::NotificationRecord> > >::_Buynode0'::`1'::catch$0"}

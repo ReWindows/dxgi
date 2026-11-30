@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":324372,"/size":72,"@id":"??$copy@PEAGV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@G@std@@@std@@@std@@@std@@YA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@G@std@@@std@@@0@PEAG0V10@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":147716,"/size":48,"@id":"??0length_error@std@@QEAA@PEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":151552,"/size":8,"@id":"??_L@YAXPEAX_K1P6AX0@Z2@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":161392,"/size":16,"@id":"?GetCompositionSurface@CDXGISwapChain@@WBA@EAAJPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":388672,"/size":212,"@id":"?GetTargetRect@CDXGISwapChain@@UEAAJPEAUtagRECT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":162912,"/size":16,"@id":"?SetPrivateData@CDXGISwapChain@@WIA@EAAJAEBU_GUID@@IPEBX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":155468,"/size":12,"@id":"__imp_load_GetWindowThreadProcessId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":168376,"/size":19,"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":324708,"/size":72,"@id":"??$copy@PEAGV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@G@std@@@std@@@std@@@std@@YA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@G@std@@@std@@@0@PEAG0V10@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":147760,"/size":48,"@id":"??0length_error@std@@QEAA@PEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":151632,"/size":8,"@id":"??_L@YAXPEAX_K1P6AX0@Z2@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":161504,"/size":16,"@id":"?GetCompositionSurface@CDXGISwapChain@@WBA@EAAJPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":389552,"/size":212,"@id":"?GetTargetRect@CDXGISwapChain@@UEAAJPEAUtagRECT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":163024,"/size":16,"@id":"?SetPrivateData@CDXGISwapChain@@WIA@EAAJAEBU_GUID@@IPEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":155548,"/size":12,"@id":"__imp_load_GetWindowThreadProcessId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":168488,"/size":19,"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$5"}

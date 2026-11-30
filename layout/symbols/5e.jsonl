@@ -1,17 +1,17 @@
 {"/rva":30644,"/size":0,"/vaddr":6442481588,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAB@@@V?$Valid@$0IAAAEAAC@@@VNoOp@@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@@@VDXGIContractHrBase@@@@QEAAJXZ"}
 {"/rva":452520,"/size":0,"/vaddr":6442903464,"@id":"??_7?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@6BIDXGISwapChainXAML@@@"}
 {"/rva":523956,"/size":0,"/vaddr":6442974900,"@id":"??_C@_01CLKCMJKC@?5?$AA@"}
-{"/rva":486704,"/size":0,"/vaddr":6442937648,"@id":"??_C@_0BH@GFAEMOML@D3DKMTSetStereoEnabled?$AA@"}
-{"/rva":489360,"/size":0,"/vaddr":6442940304,"@id":"??_C@_0P@IPFDMIFL@text?5file?5busy?$AA@"}
+{"/rva":486720,"/size":0,"/vaddr":6442937664,"@id":"??_C@_0BH@GFAEMOML@D3DKMTSetStereoEnabled?$AA@"}
+{"/rva":489376,"/size":0,"/vaddr":6442940320,"@id":"??_C@_0P@IPFDMIFL@text?5file?5busy?$AA@"}
 {"/rva":113372,"/size":0,"/vaddr":6442564316,"@id":"?DllMainInt@CModule@@QEAAHPEAUHINSTANCE__@@KPEAX@Z"}
 {"/rva":129296,"/size":16,"/vaddr":6442580240,"@id":"?GetColorSpace1@CDXGISwapChain@@UEAA?AW4DXGI_COLOR_SPACE_TYPE@@XZ"}
 {"/rva":60208,"/size":96,"/vaddr":6442511152,"@id":"?GetDesc2@CDXGIAdapter@@UEAAJPEAUDXGI_ADAPTER_DESC2@@@Z"}
-{"/rva":161488,"/size":16,"/vaddr":6442612432,"@id":"?GetDevice@CDXGISwapChain@@WII@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":332036,"/size":112,"/vaddr":6442782980,"@id":"?_Grow@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAA_N_K_N@Z"}
-{"/rva":272484,"/size":104,"/vaddr":6442723428,"@id":"?erase@?$list@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@V?$allocator@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@2@@std@@QEAA?AV?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@2@V?$_List_const_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@2@@Z"}
+{"/rva":161600,"/size":16,"/vaddr":6442612544,"@id":"?GetDevice@CDXGISwapChain@@WII@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":332356,"/size":112,"/vaddr":6442783300,"@id":"?_Grow@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAA_N_K_N@Z"}
+{"/rva":272596,"/size":104,"/vaddr":6442723540,"@id":"?erase@?$list@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@V?$allocator@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@2@@std@@QEAA?AV?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@2@V?$_List_const_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@2@@Z"}
 {"/procedure_size":25,"/rva":4768,"/size":25,"/vaddr":6442455712,"@id":"ATL::`dynamic initializer for '_AtlComModule''"}
 {"/procedure_size":109,"/rva":52048,"/size":109,"/vaddr":6442502992,"@id":"CDXGIFactory::QIFactory"}
 {"/rva":526408,"/size":0,"/vaddr":6442977352,"@id":"_GUID_5b160d0f_ac1b_4185_8ba8_b3ae42a5a455"}
-{"/rva":154524,"/size":12,"/vaddr":6442605468,"@id":"__imp_load_GetRegionData"}
+{"/rva":154604,"/size":12,"/vaddr":6442605548,"@id":"__imp_load_GetRegionData"}
 {"/rva":531196,"/size":0,"/vaddr":6442982140,"@id":"__real@43ff0000"}
-{"/procedure_size":12,"/rva":351915,"/size":12,"/vaddr":6442802859,"@id":"`CDXGIFactory::EnumAdapterByGpuPreference'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":352235,"/size":12,"/vaddr":6442803179,"@id":"`CDXGIFactory::EnumAdapterByGpuPreference'::`1'::dtor$1"}

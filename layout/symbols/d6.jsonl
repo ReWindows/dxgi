@@ -1,13 +1,13 @@
-{"/rva":290212,"/size":72,"/vaddr":6442741156,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0MAAAAAAN@@@V?$Valid@$0MAAAACLG@@@V?$Valid@$0MABOAAAG@@@V?$Valid@$0MABOAAAF@@@V?$Valid@$0MABOAAAM@@@VNoOp@@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@@@@@YAII@Z"}
+{"/rva":290312,"/size":72,"/vaddr":6442741256,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0MAAAAAAN@@@V?$Valid@$0MAAAACLG@@@V?$Valid@$0MABOAAAG@@@V?$Valid@$0MABOAAAF@@@V?$Valid@$0MABOAAAM@@@VNoOp@@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@@@@@YAII@Z"}
 {"/rva":30880,"/size":76,"/vaddr":6442481824,"@id":"??1ProxyFlipInfo@CDXGISwapChain@@QEAA@XZ"}
 {"/rva":52200,"/size":0,"/vaddr":6442503144,"@id":"??2@YAPEAX_K@Z"}
 {"/rva":527960,"/size":0,"/vaddr":6442978904,"@id":"??_C@_08LBEIECFA@R32_SINT?$AA@"}
 {"/rva":527360,"/size":0,"/vaddr":6442978304,"@id":"??_C@_0BC@IBPEJGGK@R16G16B16A16_UINT?$AA@"}
 {"/rva":530608,"/size":0,"/vaddr":6442981552,"@id":"??_C@_0BG@NHMENJCF@D3DKMTCreateSwapChain?$AA@"}
-{"/rva":494112,"/size":0,"/vaddr":6442945056,"@id":"??_C@_0DA@GOGEHOLL@QueryAdapterInfo?5for?5UMD?5driver?5@"}
+{"/rva":494128,"/size":0,"/vaddr":6442945072,"@id":"??_C@_0DA@GOGEHOLL@QueryAdapterInfo?5for?5UMD?5driver?5@"}
 {"/rva":39028,"/size":0,"/vaddr":6442489972,"@id":"?IsEnabled@?$CTelemetryThrottler@$01@@QEAA_NI@Z"}
-{"/rva":439132,"/size":719,"/vaddr":6442890076,"@id":"?LogDXGI2FactoryCreateAttempt@CDXGITelemetryHelper@@QEAAXI@Z"}
+{"/rva":439228,"/size":719,"/vaddr":6442890172,"@id":"?LogDXGI2FactoryCreateAttempt@CDXGITelemetryHelper@@QEAAXI@Z"}
 {"/rva":124240,"/size":20,"/vaddr":6442575184,"@id":"?SwapEffectSequential@@YA_NW4DXGI_SWAP_EFFECT@@@Z"}
-{"/rva":155504,"/size":12,"/vaddr":6442606448,"@id":"__imp_load_DefWindowProcA"}
-{"/procedure_size":78,"/rva":166663,"/size":78,"/vaddr":6442617607,"@id":"`std::_Uninit_move<SAdapterDesc * __ptr64,SAdapterDesc * __ptr64,std::allocator<SAdapterDesc>,SAdapterDesc>'::`1'::catch$2"}
-{"/procedure_size":202,"/rva":146004,"/size":202,"/vaddr":6442596948,"@id":"wil_details_RecordUsageInPropertyCache"}
+{"/rva":155584,"/size":12,"/vaddr":6442606528,"@id":"__imp_load_DefWindowProcA"}
+{"/procedure_size":78,"/rva":166775,"/size":78,"/vaddr":6442617719,"@id":"`std::_Uninit_move<SAdapterDesc * __ptr64,SAdapterDesc * __ptr64,std::allocator<SAdapterDesc>,SAdapterDesc>'::`1'::catch$2"}
+{"/procedure_size":202,"/rva":146084,"/size":202,"/vaddr":6442597028,"@id":"wil_details_RecordUsageInPropertyCache"}

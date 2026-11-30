@@ -4,12 +4,12 @@
 {"/rva":521136,"/size":0,"/vaddr":6442972080,"@id":"??_C@_0N@FDJGKJEO@D3DBehaviors?$AA@"}
 {"/rva":124260,"/size":200,"/vaddr":6442575204,"@id":"?LowerBound@RawUsageIndex@details_abi@wil@@AEAAPEAEPEAE_KPEAX1@Z"}
 {"/rva":78452,"/size":0,"/vaddr":6442529396,"@id":"?RemoveAdapter@CDXGIFactory@@QEAAXPEAVCDXGIAdapter@@@Z"}
-{"/rva":422960,"/size":28,"/vaddr":6442873904,"@id":"?SwapBuffers@CDXGISwapChainDWMLegacy@@UEAAJII@Z"}
+{"/rva":423840,"/size":28,"/vaddr":6442874784,"@id":"?SwapBuffers@CDXGISwapChainDWMLegacy@@UEAAJII@Z"}
 {"/rva":117564,"/size":44,"/vaddr":6442568508,"@id":"?ensure@heap_buffer@details_abi@wil@@QEAA_N_K@Z"}
 {"/procedure_size":646,"/rva":79916,"/size":646,"/vaddr":6442530860,"@id":"CDXGIFactory::~CDXGIFactory"}
 {"/procedure_size":110,"/rva":20944,"/size":110,"/vaddr":6442471888,"@id":"CDXGISwapChain::SetHDRMetaData"}
-{"/rva":413976,"/size":136,"/vaddr":6442864920,"@id":"McTemplateU0pqpp"}
-{"/rva":323012,"/size":160,"/vaddr":6442773956,"@id":"McTemplateU0qqqqx"}
+{"/rva":414964,"/size":136,"/vaddr":6442865908,"@id":"McTemplateU0pqpp"}
+{"/rva":323348,"/size":160,"/vaddr":6442774292,"@id":"McTemplateU0qqqqx"}
 {"/rva":475952,"/size":0,"/vaddr":6442926896,"@id":"__imp_GlobalMemoryStatusEx"}
-{"/procedure_size":12,"/rva":409722,"/size":12,"/vaddr":6442860666,"@id":"`SwapChainWindowEventHook'::`1'::dtor$2"}
-{"/procedure_size":24,"/rva":171456,"/size":24,"/vaddr":6442622400,"@id":"wil::details::`dynamic atexit destructor for 'g_enabledStateManager''"}
+{"/procedure_size":12,"/rva":410602,"/size":12,"/vaddr":6442861546,"@id":"`SwapChainWindowEventHook'::`1'::dtor$2"}
+{"/procedure_size":24,"/rva":171568,"/size":24,"/vaddr":6442622512,"@id":"wil::details::`dynamic atexit destructor for 'g_enabledStateManager''"}

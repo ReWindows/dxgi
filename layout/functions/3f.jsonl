@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":144144,"/size":16,"@id":"?AddRef@?$CComCachedTearOffObject@VCDXGISwapChainDWMLegacy@@@ATL@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":242660,"/size":152,"@id":"?_Buy@?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@IEAA_N_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":170078,"/size":16,"@id":"`CLazyModule::CLazyModule'::`1'::dtor$9"}
-{"/cfg_edges":[],"/instructions":[],"/rva":170322,"/size":32,"@id":"`std::_Tree_buy<std::pair<_LUID const ,bool>,std::allocator<std::pair<_LUID const ,bool> > >::_Buynode<std::pair<_LUID,bool> >'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":144176,"/size":52,"@id":"?AddRef@?$CComCachedTearOffObject@VCDXGISwapChainDWMLegacy@@@ATL@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":242772,"/size":152,"@id":"?_Buy@?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@IEAA_N_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":170190,"/size":16,"@id":"`CLazyModule::CLazyModule'::`1'::dtor$9"}
+{"/cfg_edges":[],"/instructions":[],"/rva":170434,"/size":32,"@id":"`std::_Tree_buy<std::pair<_LUID const ,bool>,std::allocator<std::pair<_LUID const ,bool> > >::_Buynode<std::pair<_LUID,bool> >'::`1'::catch$0"}

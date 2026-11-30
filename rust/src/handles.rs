@@ -35,6 +35,9 @@ pub struct ATL_CComCritSecLock_class_ATL__CComCriticalSection { _opaque: [u8; 0]
 pub struct ATL_CComCriticalSection { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct ATL_CComMultiThreadModelNoCS { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct ATL_CComObjectRootBase { _opaque: [u8; 0] }
 
 #[repr(C)]

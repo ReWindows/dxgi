@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":159008,"/size":16,"@id":"?AddRef@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@WJA@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":159136,"/size":16,"@id":"?AddRef@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@WJA@EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":74056,"/size":221,"@id":"?GetDeviceAdapter@CDXGIFactory@@QEAA?AV?$CComPtr@VCDXGIAdapter@@@ATL@@PEAUIUnknown@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":392080,"/size":715,"@id":"?PrepareWindowedBltCrossAdapterSurface@CDXGISwapChain@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":445732,"/size":92,"@id":"?RegDWORDPresentAndNonZero@@YA_NPEAUHKEY__@@PEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":265263,"/size":12,"@id":"`CDXGIOutputDuplication::Initialize'::`1'::dtor$5"}
-{"/cfg_edges":[],"/instructions":[],"/rva":169943,"/size":27,"@id":"`CompatString'::`1'::catch$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":392960,"/size":715,"@id":"?PrepareWindowedBltCrossAdapterSurface@CDXGISwapChain@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":445828,"/size":92,"@id":"?RegDWORDPresentAndNonZero@@YA_NPEAUHKEY__@@PEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":265375,"/size":12,"@id":"`CDXGIOutputDuplication::Initialize'::`1'::dtor$5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":170055,"/size":27,"@id":"`CompatString'::`1'::catch$2"}

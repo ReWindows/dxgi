@@ -1,18 +1,18 @@
 {"/rva":472136,"/size":0,"/vaddr":6442923080,"@id":"??_7?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@6BIDXGIResource1@@@"}
 {"/rva":529240,"/size":0,"/vaddr":6442980184,"@id":"??_C@_09GFJOJLAD@L16_UNORM?$AA@"}
-{"/rva":494016,"/size":0,"/vaddr":6442944960,"@id":"??_C@_0CL@MKIFBCLB@QueryAdapterInfo?5for?5WDDM_1_3_CA@"}
+{"/rva":494032,"/size":0,"/vaddr":6442944976,"@id":"??_C@_0CL@MKIFBCLB@QueryAdapterInfo?5for?5WDDM_1_3_CA@"}
 {"/rva":528080,"/size":0,"/vaddr":6442979024,"@id":"??_C@_0L@KENAKLPD@R8G8_UNORM?$AA@"}
-{"/rva":488736,"/size":0,"/vaddr":6442939680,"@id":"??_C@_0P@FLLDBIDK@is?5a?5directory?$AA@"}
-{"/rva":269664,"/size":48,"/vaddr":6442720608,"@id":"??_G?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@UEAAPEAXI@Z"}
-{"/rva":379760,"/size":144,"/vaddr":6442830704,"@id":"?EmulateDirtyRectPresentVistaBlt@CDXGISwapChain@@QEAAJPEBUtagRECT@@IPEAU2@PEBUSUBRESOURCE_BLT_MAP@@_K@Z"}
-{"/rva":159104,"/size":16,"/vaddr":6442610048,"@id":"?QueryInterface@?$CComObject@VCDXGIOutput@@@ATL@@WJA@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":240928,"/size":20,"/vaddr":6442691872,"@id":"?UCEstablishCyclicReferences@CDXGISwapChain@@UEAAXXZ"}
+{"/rva":488752,"/size":0,"/vaddr":6442939696,"@id":"??_C@_0P@FLLDBIDK@is?5a?5directory?$AA@"}
+{"/rva":269776,"/size":48,"/vaddr":6442720720,"@id":"??_G?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@UEAAPEAXI@Z"}
+{"/rva":380640,"/size":144,"/vaddr":6442831584,"@id":"?EmulateDirtyRectPresentVistaBlt@CDXGISwapChain@@QEAAJPEBUtagRECT@@IPEAU2@PEBUSUBRESOURCE_BLT_MAP@@_K@Z"}
+{"/rva":159232,"/size":16,"/vaddr":6442610176,"@id":"?QueryInterface@?$CComObject@VCDXGIOutput@@@ATL@@WJA@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":241040,"/size":20,"/vaddr":6442691984,"@id":"?UCEstablishCyclicReferences@CDXGISwapChain@@UEAAXXZ"}
 {"/rva":53520,"/size":32,"/vaddr":6442504464,"@id":"?WddmVersion@CDXGIBaseAdapter@@UEAA?AW4_QAI_DRIVERVERSION@@XZ"}
-{"/procedure_size":145,"/rva":140200,"/size":145,"/vaddr":6442591144,"@id":"CDXGISwapChain::GetContainingOutputImpl"}
-{"/rva":600040,"/size":0,"/vaddr":6443050984,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_draw_l1_1_0_dll"}
-{"/rva":153133,"/size":12,"/vaddr":6442604077,"@id":"__imp_load_QueryDisplayConfig"}
-{"/procedure_size":12,"/rva":274629,"/size":12,"/vaddr":6442725573,"@id":"`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC1>'::`1'::dtor$1"}
-{"/procedure_size":12,"/rva":381338,"/size":12,"/vaddr":6442832282,"@id":"`CDXGISwapChain::EnsureChildDeviceInternal'::`1'::dtor$1"}
-{"/procedure_size":23,"/rva":163415,"/size":23,"/vaddr":6442614359,"@id":"`std::_Uninit_move<_D3DKMT_ADAPTERINFO * __ptr64,_D3DKMT_ADAPTERINFO * __ptr64,std::allocator<_D3DKMT_ADAPTERINFO>,_D3DKMT_ADAPTERINFO>'::`1'::catch$0"}
-{"/procedure_size":24,"/rva":171488,"/size":24,"/vaddr":6442622432,"@id":"wil::details::`dynamic atexit destructor for 'g_featureStateManager''"}
-{"/procedure_size":5,"/rva":171520,"/size":5,"/vaddr":6442622464,"@id":"wil::details::`dynamic atexit destructor for 'g_processLocalData''"}
+{"/procedure_size":145,"/rva":140232,"/size":145,"/vaddr":6442591176,"@id":"CDXGISwapChain::GetContainingOutputImpl"}
+{"/rva":600032,"/size":0,"/vaddr":6443050976,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_draw_l1_1_0_dll"}
+{"/rva":153213,"/size":12,"/vaddr":6442604157,"@id":"__imp_load_QueryDisplayConfig"}
+{"/procedure_size":12,"/rva":274741,"/size":12,"/vaddr":6442725685,"@id":"`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC1>'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":382218,"/size":12,"/vaddr":6442833162,"@id":"`CDXGISwapChain::EnsureChildDeviceInternal'::`1'::dtor$1"}
+{"/procedure_size":23,"/rva":163527,"/size":23,"/vaddr":6442614471,"@id":"`std::_Uninit_move<_D3DKMT_ADAPTERINFO * __ptr64,_D3DKMT_ADAPTERINFO * __ptr64,std::allocator<_D3DKMT_ADAPTERINFO>,_D3DKMT_ADAPTERINFO>'::`1'::catch$0"}
+{"/procedure_size":24,"/rva":171600,"/size":24,"/vaddr":6442622544,"@id":"wil::details::`dynamic atexit destructor for 'g_featureStateManager''"}
+{"/procedure_size":5,"/rva":171632,"/size":5,"/vaddr":6442622576,"@id":"wil::details::`dynamic atexit destructor for 'g_processLocalData''"}
