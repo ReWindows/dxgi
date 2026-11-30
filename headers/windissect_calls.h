@@ -20,7 +20,7 @@ if (base == nullptr) return nullptr;
 const auto pe = *reinterpret_cast<const std::uint32_t*>(base + 0x3c);
 const auto live_timestamp = *reinterpret_cast<const std::uint32_t*>(base + pe + 8);
 const auto image_size = *reinterpret_cast<const std::uint32_t*>(base + pe + 80);
-if (live_timestamp != 1519884106U || rva >= image_size) return nullptr;
+if (live_timestamp != 1556864920U || rva >= image_size) return nullptr;
 return base + rva;
 }
 inline ResolveRva resolver = nullptr; // Explicit identity/lifetime-validating resolver required.
@@ -34,7 +34,7 @@ const void* address = resolver(rva);
 if (address == nullptr) std::abort();
 return address;
 }
-namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "77a24403e8153732eb088defbaef224a5f44268837927ba1909c56a56f98c6c8"; }
+namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "1bab0f11356cb46682eb2bd8b3a22513f62b51d399df028b87324ea53df0798b"; }
 
 // RVA 0x1130; ?IsWindowedStereoEnabled@CDXGIFactory@@UEAAHXZ; PDB internal.
 [[nodiscard]] inline std::int32_t CDXGIFactory_IsWindowedStereoEnabled(void* self) {
