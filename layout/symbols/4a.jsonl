@@ -1,8 +1,8 @@
 {"/rva":306256,"/size":20,"/vaddr":6442757200,"@id":"??$EqualDMF@$0A@@@YA_NAEBUCDXGIEnumeratedMode@@0@Z"}
 {"/rva":141812,"/size":0,"/vaddr":6442592756,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0MAAAAAAN@@@V?$Valid@$0MAAAACLG@@@V?$Valid@$0MAAAAACC@@@V?$Valid@$0MABOADAE@@@V?$Valid@$0MABOADEC@@@V?$Valid@$0MABOADDJ@@@VNoOp@@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@@@@@YAII@Z"}
 {"/rva":663184,"/size":0,"/vaddr":6443114128,"@id":"??_C@_0CA@GKGEJDCB@GetRealPtrPtrCreateDXGIFactory1@"}
-{"/rva":722376,"/size":0,"/vaddr":6443173320,"@id":"??_C@_0CL@PCLGBFJ@Failed?5to?5convert?5dos?5path?5to?5n@"}
-{"/rva":740320,"/size":0,"/vaddr":6443191264,"@id":"??_C@_0DK@DNDEGMAH@RtlRunOnceExecuteOnce?5failed?5fo@"}
+{"/rva":722352,"/size":0,"/vaddr":6443173296,"@id":"??_C@_0CL@PCLGBFJ@Failed?5to?5convert?5dos?5path?5to?5n@"}
+{"/rva":740376,"/size":0,"/vaddr":6443191320,"@id":"??_C@_0DK@DNDEGMAH@RtlRunOnceExecuteOnce?5failed?5fo@"}
 {"/rva":172512,"/size":16,"/vaddr":6442623456,"@id":"?AddRef@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@W7EAAKXZ"}
 {"/rva":515944,"/size":440,"/vaddr":6442966888,"@id":"?LogDuplicateAppEntryInDatabase@DirectXDatabaseHelperTelemetry@@SAXPEBGIIPEAU_GUID@@0I@Z"}
 {"/rva":174688,"/size":16,"/vaddr":6442625632,"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@WLA@EAAKXZ"}
@@ -18,4 +18,4 @@
 {"/procedure_size":37,"/rva":352493,"/size":37,"/vaddr":6442803437,"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGILightweightDevice>::SetPrivateDataHelper'::`1'::catch$14"}
 {"/procedure_size":12,"/rva":192677,"/size":12,"/vaddr":6442643621,"@id":"`CDXGISwapChain::InitializeSwapChainState'::`1'::dtor$2"}
 {"/procedure_size":158,"/rva":126568,"/size":158,"/vaddr":6442577512,"@id":"std::map<_LUID,bool,std::less<_LUID>,std::allocator<std::pair<_LUID const ,bool> > >::operator[]"}
-{"/rva":814216,"/size":0,"/vaddr":6443265160,"@id":"ext-ms-win-rtcore-gdi-rgn-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":814248,"/size":0,"/vaddr":6443265192,"@id":"ext-ms-win-rtcore-gdi-rgn-l1-1-0_NULL_THUNK_DATA_DLN"}

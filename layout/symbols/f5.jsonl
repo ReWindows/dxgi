@@ -2,9 +2,9 @@
 {"/rva":108928,"/size":0,"/vaddr":6442559872,"@id":"??1?$CComPtr@UIDXGIAdapter@@@ATL@@QEAA@XZ"}
 {"/rva":698200,"/size":0,"/vaddr":6443149144,"@id":"??_C@_09DBHOKEID@BC4_SNORM@"}
 {"/rva":664904,"/size":0,"/vaddr":6443115848,"@id":"??_C@_0BD@MGNDDEGM@connection?5aborted@"}
-{"/rva":729384,"/size":0,"/vaddr":6443180328,"@id":"??_C@_0BJ@LNNPJCNP@SdbpAddMatch?5failed?5?$FL?$CFx?$FN@"}
-{"/rva":738088,"/size":0,"/vaddr":6443189032,"@id":"??_C@_0CG@JPEDDFKB@Failed?5to?5enum?5value?5index?50x?$CFl@"}
-{"/rva":723984,"/size":0,"/vaddr":6443174928,"@id":"??_C@_0DA@KDDLGLDA@AslpFileLargeEnsureLargeFileMap@"}
+{"/rva":729440,"/size":0,"/vaddr":6443180384,"@id":"??_C@_0BJ@LNNPJCNP@SdbpAddMatch?5failed?5?$FL?$CFx?$FN@"}
+{"/rva":738032,"/size":0,"/vaddr":6443188976,"@id":"??_C@_0CG@JPEDDFKB@Failed?5to?5enum?5value?5index?50x?$CFl@"}
+{"/rva":723968,"/size":0,"/vaddr":6443174912,"@id":"??_C@_0DA@KDDLGLDA@AslpFileLargeEnsureLargeFileMap@"}
 {"/rva":133824,"/size":0,"/vaddr":6442584768,"@id":"?AddRef@?$CComObject@VCDXGIOutput@@@ATL@@UEAAKXZ"}
 {"/rva":172368,"/size":0,"/vaddr":6442623312,"@id":"?AddRef@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@W7EAAKXZ"}
 {"/rva":36224,"/size":0,"/vaddr":6442487168,"@id":"?CreateDXGIFactoryActualImpl2@@YAJIAEBU_GUID@@PEAPEAX@Z"}
@@ -30,5 +30,5 @@
 {"/procedure_size":27,"/rva":189680,"/size":27,"/vaddr":6442640624,"@id":"`CompatString'::`1'::catch$1"}
 {"/procedure_size":32,"/rva":187430,"/size":32,"/vaddr":6442638374,"@id":"`std::vector<DISPLAYCONFIG_PATH_INFO,std::allocator<DISPLAYCONFIG_PATH_INFO> >::_Reallocate'::`1'::catch$0"}
 {"/rva":649504,"/size":0,"/vaddr":6443100448,"@id":"api-ms-win-core-handle-l1-1-0_NULL_THUNK_DATA"}
-{"/rva":813712,"/size":0,"/vaddr":6443264656,"@id":"ext-ms-win-ntuser-message-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":813744,"/size":0,"/vaddr":6443264688,"@id":"ext-ms-win-ntuser-message-l1-1-0_NULL_THUNK_DATA_DLN"}
 {"/rva":885440,"/size":0,"/vaddr":6443336384,"@id":"ext-ms-win-ntuser-private-l1-1-1_NULL_THUNK_DATA_DLA"}

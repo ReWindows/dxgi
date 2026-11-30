@@ -24,7 +24,7 @@
 {"/rva":536788,"/size":96,"/vaddr":6442987732,"@id":"RtlStringCchLengthW"}
 {"/rva":156284,"/size":580,"/vaddr":6442607228,"@id":"_CRT_INIT"}
 {"/rva":166171,"/size":18,"/vaddr":6442617115,"@id":"__imp_load_D3DKMTDispMgrSourceOperation"}
-{"/rva":741096,"/size":0,"/vaddr":6443192040,"@id":"__pfnDliFailureHook2"}
+{"/rva":741104,"/size":0,"/vaddr":6443192048,"@id":"__pfnDliFailureHook2"}
 {"/procedure_size":19,"/rva":189200,"/size":19,"/vaddr":6442640144,"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$7"}
 {"/procedure_size":16,"/rva":193378,"/size":16,"/vaddr":6442644322,"@id":"`CDXGISwapChain::CPrepWin32Sentinel::CPrepWin32Sentinel'::`1'::dtor$0"}
 {"/procedure_size":12,"/rva":185840,"/size":12,"/vaddr":6442636784,"@id":"`CDXGISwapChain::MakeWindowAssociation'::`1'::dtor$0"}

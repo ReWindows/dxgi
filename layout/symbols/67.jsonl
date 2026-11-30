@@ -5,7 +5,7 @@
 {"/rva":623416,"/size":0,"/vaddr":6443074360,"@id":"??_7?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@6BIDXGISwapChainPartner@@@"}
 {"/rva":646592,"/size":0,"/vaddr":6443097536,"@id":"??_7?$CUseCountedObject@VCD3D12Resource@@@@6BIUseCounted@@@"}
 {"/rva":663848,"/size":0,"/vaddr":6443114792,"@id":"??_C@_0BC@NJECKMKE@no?5lock?5available@"}
-{"/rva":735848,"/size":0,"/vaddr":6443186792,"@id":"??_C@_0BF@OACBJIGA@SdbFindFirstNamedTag@"}
+{"/rva":735808,"/size":0,"/vaddr":6443186752,"@id":"??_C@_0BF@OACBJIGA@SdbFindFirstNamedTag@"}
 {"/rva":671120,"/size":0,"/vaddr":6443122064,"@id":"??_C@_0BG@OOKBJFEB@D3DKMTGetThunkVersion@"}
 {"/rva":661688,"/size":0,"/vaddr":6443112632,"@id":"??_C@_0BJ@BLGICMLF@D3DKMTAcquireKeyedMutex2@"}
 {"/rva":713080,"/size":0,"/vaddr":6443164024,"@id":"??_C@_0DC@BIPOLLDC@Hybrid?5FS?5transition?3?5iGPU?5remo@"}
@@ -22,8 +22,8 @@
 {"/procedure_size":113,"/rva":115712,"/size":113,"/vaddr":6442566656,"@id":"CDXGISwapChain::GetBackBufferImplicitRotationCount"}
 {"/procedure_size":59,"/rva":406000,"/size":59,"/vaddr":6442856944,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,Valid<2147942487>,Valid<142213121>,Valid<142213129>,Valid<142213125>,Valid<142213127>,Valid<2289696773>,Valid<2289696810>,Valid<2147942414>,Valid<2289435004>,Valid<2289696772>,Valid<2289696802>,Valid<2289696778>,Valid<142213130>,Valid<142213167>,NoOp,NoOp,NoOp,NoOp>,`CDXGISwapChain::PresentBuffer'::`2'::SAPIETWHelper>::operator="}
 {"/rva":587888,"/size":80,"/vaddr":6443038832,"@id":"SdbpCheckOSKind"}
-{"/rva":812624,"/size":0,"/vaddr":6443263568,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_core_winrt_l1_1_0_dll"}
-{"/rva":812336,"/size":0,"/vaddr":6443263280,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntuser_keyboard_l1_1_0_dll"}
+{"/rva":812656,"/size":0,"/vaddr":6443263600,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_core_winrt_l1_1_0_dll"}
+{"/rva":812368,"/size":0,"/vaddr":6443263312,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntuser_keyboard_l1_1_0_dll"}
 {"/rva":885840,"/size":0,"/vaddr":6443336784,"@id":"__imp_EqualRgn"}
 {"/rva":651592,"/size":0,"/vaddr":6443102536,"@id":"__imp_NtBindCompositionSurface"}
 {"/procedure_size":40,"/rva":485947,"/size":40,"/vaddr":6442936891,"@id":"`CD3D12Device::Blt'::`1'::catch$0"}

@@ -4,10 +4,10 @@
 {"/rva":21864,"/size":0,"/vaddr":6442472808,"@id":"??4?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAB@@@V?$Valid@$0IIHKAAAE@@@VNoOp@@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@@@VDXGIContractHrBase@@@@QEAA?AV0@J@Z"}
 {"/rva":645816,"/size":0,"/vaddr":6443096760,"@id":"??_7?$CComObject@VCDXGILightweightDevice@@@ATL@@6BIDXGILightweightDevice@@@"}
 {"/rva":645696,"/size":0,"/vaddr":6443096640,"@id":"??_7IDXGILightweightDevice@@6B@"}
-{"/rva":718328,"/size":0,"/vaddr":6443169272,"@id":"??_C@_0BM@PIJDJEI@Failed?5to?5open?5reg?5key?5?$FL?$CFx?$FN@"}
+{"/rva":718456,"/size":0,"/vaddr":6443169400,"@id":"??_C@_0BM@PIJDJEI@Failed?5to?5open?5reg?5key?5?$FL?$CFx?$FN@"}
 {"/rva":698152,"/size":0,"/vaddr":6443149096,"@id":"??_C@_0P@GNEOLEDB@BC3_UNORM_SRGB@"}
 {"/rva":659848,"/size":0,"/vaddr":6443110792,"@id":"??_C@_1BK@CKNJELDA@?$AAs?$AAe?$AAt?$AAu?$AAp?$AAa?$AAp?$AAi?$AA?4?$AAd?$AAl?$AAl@"}
-{"/rva":728192,"/size":0,"/vaddr":6443179136,"@id":"??_C@_1II@GHBLLJNI@?$AA?2?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo@"}
+{"/rva":728240,"/size":0,"/vaddr":6443179184,"@id":"??_C@_1II@GHBLLJNI@?$AA?2?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo@"}
 {"/rva":275888,"/size":0,"/vaddr":6442726832,"@id":"??_Eerror_category@std@@UEAAPEAXI@Z"}
 {"/rva":386816,"/size":432,"/vaddr":6442837760,"@id":"?CreateSwapChain@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC@@PEAPEAUIDXGISwapChain@@@Z"}
 {"/rva":133632,"/size":0,"/vaddr":6442584576,"@id":"?FlushDeletion@CD3D12Device@@UEAAXPEAUIDXGIResource@@PEBQEAU2@IW4DXGI_INTERNAL_FLUSH_DELETION_REASON@@@Z"}
@@ -25,4 +25,4 @@
 {"/rva":885544,"/size":0,"/vaddr":6443336488,"@id":"__imp_RemovePropW"}
 {"/procedure_size":12,"/rva":187201,"/size":12,"/vaddr":6442638145,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIAdapter4>::SetPrivateDataHelper'::`1'::dtor$1"}
 {"/procedure_size":12,"/rva":443515,"/size":12,"/vaddr":6442894459,"@id":"`SwapChainWindowEventHook'::`1'::dtor$0"}
-{"/rva":813160,"/size":0,"/vaddr":6443264104,"@id":"api-ms-win-core-com-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":813192,"/size":0,"/vaddr":6443264136,"@id":"api-ms-win-core-com-l1-1-0_NULL_THUNK_DATA_DLN"}

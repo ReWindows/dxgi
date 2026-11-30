@@ -8,8 +8,8 @@
 {"/rva":327420,"/size":88,"/vaddr":6442778364,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAHAAFH@@@V?$Valid@$0IAAHAAAF@@@V?$Valid@$0IIHKAAAE@@@V?$Valid@$0IIHKAACC@@@V?$Valid@$0IIHKAACI@@@V?$Valid@$0IIHKAADC@@@VNoOp@@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@@@VDXGIContractHrBase@@@@QEAAJXZ"}
 {"/rva":627624,"/size":0,"/vaddr":6443078568,"@id":"??_7?$CComObject@VCDXGIAdapter@@@ATL@@6BCDestructionNotifier@@@"}
 {"/rva":647152,"/size":0,"/vaddr":6443098096,"@id":"??_7?$CDelegatingUseCountedObject@VCD3D12Resource@@@@6BIUseCounted@@@"}
-{"/rva":731448,"/size":0,"/vaddr":6443182392,"@id":"??_C@_0BF@BCCGBNAE@No?5stringtable?5in?5DB@"}
-{"/rva":730392,"/size":0,"/vaddr":6443181336,"@id":"??_C@_0BG@LDNEOIAO@Can?8t?5convert?5tag?5ref@"}
+{"/rva":731344,"/size":0,"/vaddr":6443182288,"@id":"??_C@_0BF@BCCGBNAE@No?5stringtable?5in?5DB@"}
+{"/rva":730344,"/size":0,"/vaddr":6443181288,"@id":"??_C@_0BG@LDNEOIAO@Can?8t?5convert?5tag?5ref@"}
 {"/rva":671040,"/size":0,"/vaddr":6443121984,"@id":"??_C@_0BH@EEHHNMDB@Shell_SecondaryTrayWnd@"}
 {"/rva":661808,"/size":0,"/vaddr":6443112752,"@id":"??_C@_0BM@HDDGNAAE@D3DKMTGetAllocationPriority@"}
 {"/rva":661288,"/size":0,"/vaddr":6443112232,"@id":"??_C@_0CB@CLBOFFJO@D3DKMTOpenSyncObjectFromNtHandl@"}
@@ -23,7 +23,7 @@
 {"/rva":131160,"/size":0,"/vaddr":6442582104,"@id":"?_Tidy@?$vector@EV?$allocator@E@std@@@std@@IEAAXXZ"}
 {"/rva":80380,"/size":0,"/vaddr":6442531324,"@id":"?wil_RtlStagingConfig_QueryFeatureState@@YAHPEAUwil_FeatureState@@IHPEAH@Z"}
 {"/procedure_size":98,"/rva":39188,"/size":98,"/vaddr":6442490132,"@id":"CRegistryWatcher::SetDWORDWatch"}
-{"/rva":835040,"/size":0,"/vaddr":6443285984,"@id":"HotPatchSpareGlobal6"}
+{"/rva":835048,"/size":0,"/vaddr":6443285992,"@id":"HotPatchSpareGlobal6"}
 {"/rva":568416,"/size":408,"/vaddr":6443019360,"@id":"SdbParseLayerString"}
 {"/rva":163352,"/size":18,"/vaddr":6442614296,"@id":"__imp_load_SetForegroundWindow"}
 {"/procedure_size":27,"/rva":494758,"/size":27,"/vaddr":6442945702,"@id":"`CD3D12Device::OpenSharedResource1'::`1'::catch$3"}

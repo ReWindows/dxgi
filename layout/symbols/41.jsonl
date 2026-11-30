@@ -3,7 +3,7 @@
 {"/rva":42052,"/size":172,"/vaddr":6442492996,"@id":"??0CAtlBaseModule@ATL@@QEAA@XZ"}
 {"/rva":62144,"/size":0,"/vaddr":6442513088,"@id":"??0SOutputDesc@@QEAA@PEAU_DISPLAYCONFIG_GET_DISPLAY_INFO@@_N1@Z"}
 {"/rva":714824,"/size":0,"/vaddr":6443165768,"@id":"??_C@_0BH@MOPODJFJ@D3DKMTReleaseSwapChain@"}
-{"/rva":719952,"/size":0,"/vaddr":6443170896,"@id":"??_C@_0BM@KEFFJNP@ZwCreateSection?5failed?5?$FL?$CFx?$FN@"}
+{"/rva":719944,"/size":0,"/vaddr":6443170888,"@id":"??_C@_0BM@KEFFJNP@ZwCreateSection?5failed?5?$FL?$CFx?$FN@"}
 {"/rva":712008,"/size":0,"/vaddr":6443162952,"@id":"??_C@_0DP@PJDNEILM@CheckMultiplaneOverlaySupportIn@"}
 {"/rva":664464,"/size":0,"/vaddr":6443115408,"@id":"??_C@_0O@EHNDLHIG@network_reset@"}
 {"/rva":696872,"/size":0,"/vaddr":6443147816,"@id":"??_C@_0P@KMOKKPAH@R32G32B32_UINT@"}
@@ -19,7 +19,7 @@
 {"/rva":528044,"/size":464,"/vaddr":6442978988,"@id":"AslEnvVarQuery"}
 {"/procedure_size":262,"/rva":143908,"/size":262,"/vaddr":6442594852,"@id":"CDXGISwapChain::ScenarioResizeBuffers"}
 {"/rva":707728,"/size":0,"/vaddr":6443158672,"@id":"EventSetFullscreenStateStop"}
-{"/rva":811576,"/size":0,"/vaddr":6443262520,"@id":"_CTA1?AV_com_error@@"}
+{"/rva":811608,"/size":0,"/vaddr":6443262552,"@id":"_CTA1?AV_com_error@@"}
 {"/rva":834704,"/size":0,"/vaddr":6443285648,"@id":"__hmod__ext_ms_win_ntuser_private_l1_1_1_dll"}
 {"/rva":885552,"/size":0,"/vaddr":6443336496,"@id":"__imp_IsWindow"}
 {"/rva":649864,"/size":0,"/vaddr":6443100808,"@id":"__imp_RegSetValueExA"}

@@ -2,8 +2,8 @@
 {"/rva":108928,"/size":0,"/vaddr":6442559872,"@id":"??1?$CComPtr@UIDXGISwapChain@@@ATL@@QEAA@XZ"}
 {"/rva":358676,"/size":92,"/vaddr":6442809620,"@id":"??4?$ComPtr@UIDCompositionVisual@@@WRL@Microsoft@@QEAAAEAV012@AEBV012@@Z"}
 {"/rva":664296,"/size":0,"/vaddr":6443115240,"@id":"??_C@_0BG@DJGBJIIK@operation_in_progress@"}
-{"/rva":723008,"/size":0,"/vaddr":6443173952,"@id":"??_C@_0CJ@LBFEAJKD@RtlAppendUnicodeStringBuffer?5fa@"}
-{"/rva":672904,"/size":0,"/vaddr":6443123848,"@id":"??_C@_0DP@GBOBBJII@QueryFinalGPUPreferenceDecision@"}
+{"/rva":723112,"/size":0,"/vaddr":6443174056,"@id":"??_C@_0CJ@LBFEAJKD@RtlAppendUnicodeStringBuffer?5fa@"}
+{"/rva":672800,"/size":0,"/vaddr":6443123744,"@id":"??_C@_0DP@GBOBBJII@QueryFinalGPUPreferenceDecision@"}
 {"/rva":667728,"/size":0,"/vaddr":6443118672,"@id":"??_C@_1EA@OELINOLL@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAn?$AAt?$AAu?$AAs@"}
 {"/rva":349088,"/size":0,"/vaddr":6442800032,"@id":"?GetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGILightweightDevice@@@@UEAAJAEBU_GUID@@PEAIPEAX@Z"}
 {"/rva":301008,"/size":248,"/vaddr":6442751952,"@id":"?GetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput6@@@@UEAAJAEBU_GUID@@PEAIPEAX@Z"}
@@ -18,7 +18,7 @@
 {"/rva":162720,"/size":84,"/vaddr":6442613664,"@id":"IsIsWindowPresent"}
 {"/rva":550448,"/size":124,"/vaddr":6443001392,"@id":"RtlFileMapFree"}
 {"/rva":708176,"/size":0,"/vaddr":6443159120,"@id":"_GUID_9d8e1289_d7b3_465f_8126_250e349af85d"}
-{"/rva":812304,"/size":0,"/vaddr":6443263248,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntuser_misc_l1_2_0_dll"}
+{"/rva":812336,"/size":0,"/vaddr":6443263280,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntuser_misc_l1_2_0_dll"}
 {"/rva":651624,"/size":0,"/vaddr":6443102568,"@id":"__xc_a"}
 {"/procedure_size":12,"/rva":190272,"/size":12,"/vaddr":6442641216,"@id":"`ATL::CComObject<CDXGIAdapter>::CreateInstance'::`1'::dtor$1"}
 {"/procedure_size":12,"/rva":191232,"/size":12,"/vaddr":6442642176,"@id":"`CAdjustEnumForHybrid<CDXGIFactoryWrapper>::AdjustEnumForHybrid'::`1'::dtor$1"}

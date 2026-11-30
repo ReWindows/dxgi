@@ -4,10 +4,10 @@
 {"/rva":639960,"/size":0,"/vaddr":6443090904,"@id":"??_7CTelemetryHelper@@6B@"}
 {"/rva":700032,"/size":0,"/vaddr":6443150976,"@id":"??_C@_0BG@EBFPGHAP@ASTC_12X10_UNORM_SRGB@"}
 {"/rva":657376,"/size":0,"/vaddr":6443108320,"@id":"??_C@_0BM@IHHDGEAJ@Software?2Microsoft?2Direct3D@"}
-{"/rva":738000,"/size":0,"/vaddr":6443188944,"@id":"??_C@_0BP@MKODNNEL@Failed?5to?5query?5key?5?$CC?$CFws?$CC?5?$FL?$CFx?$FN@"}
-{"/rva":724224,"/size":0,"/vaddr":6443175168,"@id":"??_C@_0CK@JGKPMHMO@AslpFileGetHeaderAttributesNE?5f@"}
-{"/rva":722912,"/size":0,"/vaddr":6443173856,"@id":"??_C@_0DC@HKCGIOKE@RtlEnsureUnicodeStringBufferSiz@"}
-{"/rva":722192,"/size":0,"/vaddr":6443173136,"@id":"??_C@_0P@HNMKLMPG@AslPathCombine@"}
+{"/rva":738072,"/size":0,"/vaddr":6443189016,"@id":"??_C@_0BP@MKODNNEL@Failed?5to?5query?5key?5?$CC?$CFws?$CC?5?$FL?$CFx?$FN@"}
+{"/rva":724336,"/size":0,"/vaddr":6443175280,"@id":"??_C@_0CK@JGKPMHMO@AslpFileGetHeaderAttributesNE?5f@"}
+{"/rva":723016,"/size":0,"/vaddr":6443173960,"@id":"??_C@_0DC@HKCGIOKE@RtlEnsureUnicodeStringBufferSiz@"}
+{"/rva":722280,"/size":0,"/vaddr":6443173224,"@id":"??_C@_0P@HNMKLMPG@AslPathCombine@"}
 {"/rva":485152,"/size":795,"/vaddr":6442936096,"@id":"?Blt@CD3D12Device@@UEAAJPEAUIDXGIResource@@PEBUtagRECT@@1I01PEBUSUBRESOURCE_BLT_MAP@@_KII@Z"}
 {"/rva":173552,"/size":16,"/vaddr":6442624496,"@id":"?CheckPresentDurationSupport@CDXGISwapChain@@WBI@EAAJIPEAI0@Z"}
 {"/rva":151888,"/size":112,"/vaddr":6442602832,"@id":"?DescToDesc1@CDXGISwapChain@@SAXPEBUDXGI_SWAP_CHAIN_DESC@@PEAUDXGI_SWAP_CHAIN_DESC1@@PEAUDXGI_SWAP_CHAIN_FULLSCREEN_DESC@@@Z"}
@@ -25,4 +25,4 @@
 {"/rva":530220,"/size":44,"/vaddr":6442981164,"@id":"AslFileNotFound"}
 {"/rva":707664,"/size":0,"/vaddr":6443158608,"@id":"IDXGISwapChainPartner_GetTargetRect_Stop"}
 {"/rva":694840,"/size":0,"/vaddr":6443145784,"@id":"_GUID_d75fab3e_73b6_4fdf_a47e_f35ca18a7dbf"}
-{"/rva":817560,"/size":0,"/vaddr":6443268504,"@id":"ext-ms-win-ntuser-message-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":817592,"/size":0,"/vaddr":6443268536,"@id":"ext-ms-win-ntuser-message-l1-1-0_NULL_THUNK_DATA_DLB"}

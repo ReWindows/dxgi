@@ -4,9 +4,9 @@
 {"/rva":505768,"/size":72,"/vaddr":6442956712,"@id":"??1TraceLoggingProvider@wil@@MEAA@XZ"}
 {"/rva":698592,"/size":0,"/vaddr":6443149536,"@id":"??_C@_04FNFACBFK@P016@"}
 {"/rva":709344,"/size":0,"/vaddr":6443160288,"@id":"??_C@_0BG@KOFFNKGF@DXGIGetDebugInterface@"}
-{"/rva":719144,"/size":0,"/vaddr":6443170088,"@id":"??_C@_0CL@KEPLONEJ@AslRegistryOpenSubKey?5passed?5ba@"}
+{"/rva":719184,"/size":0,"/vaddr":6443170128,"@id":"??_C@_0CL@KEPLONEJ@AslRegistryOpenSubKey?5passed?5ba@"}
 {"/rva":713536,"/size":0,"/vaddr":6443164480,"@id":"??_C@_0FL@PFCBBLEF@Unexpected?5failure?5to?5EnsureChi@"}
-{"/rva":718072,"/size":0,"/vaddr":6443169016,"@id":"??_C@_1BK@CECDDAML@?$AAP?$AAr?$AAo?$AAg?$AAr?$AAa?$AAm?$AAF?$AAi?$AAl?$AAe?$AAs@"}
+{"/rva":718152,"/size":0,"/vaddr":6443169096,"@id":"??_C@_1BK@CECDDAML@?$AAP?$AAr?$AAo?$AAg?$AAr?$AAa?$AAm?$AAF?$AAi?$AAl?$AAe?$AAs@"}
 {"/rva":158712,"/size":12,"/vaddr":6442609656,"@id":"??__C@YAXPEAX0_K1P6AX00@ZP6AX0@Z@Z"}
 {"/rva":170944,"/size":0,"/vaddr":6442621888,"@id":"?AddRef@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@W7EAAKXZ"}
 {"/rva":133968,"/size":0,"/vaddr":6442584912,"@id":"?GetDDIHandle@?$CDXGIResourceImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput6@@@@UEAAJPEA_K@Z"}

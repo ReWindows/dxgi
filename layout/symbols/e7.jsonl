@@ -1,9 +1,9 @@
 {"/rva":323168,"/size":196,"/vaddr":6442774112,"@id":"??0CDXGIModeDesc@@QEAA@AEBU_devicemodeW@@@Z"}
-{"/rva":737400,"/size":0,"/vaddr":6443188344,"@id":"??_C@_0BD@EDJAJPBP@SdbpCheckAttribute@"}
+{"/rva":737488,"/size":0,"/vaddr":6443188432,"@id":"??_C@_0BD@EDJAJPBP@SdbpCheckAttribute@"}
 {"/rva":705624,"/size":0,"/vaddr":6443156568,"@id":"??_C@_0BH@EEDPADAA@RaiseFailFastException@"}
-{"/rva":738128,"/size":0,"/vaddr":6443189072,"@id":"??_C@_0BK@LIPEHNAO@Db?5entry?5disabled?5?$CI?$CC?$CFws?$CC?$CJ@"}
-{"/rva":723328,"/size":0,"/vaddr":6443174272,"@id":"??_C@_0BL@DFNMDNKJ@AslpPathWildcardMakeLeaves@"}
-{"/rva":724368,"/size":0,"/vaddr":6443175312,"@id":"??_C@_0CE@JDNKILHD@AslpFileGetVersionBlock?5failed?5@"}
+{"/rva":738264,"/size":0,"/vaddr":6443189208,"@id":"??_C@_0BK@LIPEHNAO@Db?5entry?5disabled?5?$CI?$CC?$CFws?$CC?$CJ@"}
+{"/rva":723320,"/size":0,"/vaddr":6443174264,"@id":"??_C@_0BL@DFNMDNKJ@AslpPathWildcardMakeLeaves@"}
+{"/rva":724416,"/size":0,"/vaddr":6443175360,"@id":"??_C@_0CE@JDNKILHD@AslpFileGetVersionBlock?5failed?5@"}
 {"/rva":172288,"/size":16,"/vaddr":6442623232,"@id":"?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WJI@EAAKXZ"}
 {"/rva":411768,"/size":64,"/vaddr":6442862712,"@id":"?CreateCompositionSurface@CDXGISwapChain@@IEAAJPEAPEAX@Z"}
 {"/rva":489744,"/size":0,"/vaddr":6442940688,"@id":"?Delete@?$CUseCountedObject@VCD3D12Fence@@@@SAXPEAV1@@Z"}
@@ -18,7 +18,7 @@
 {"/rva":469636,"/size":182,"/vaddr":6442920580,"@id":"?_Reallocate@?$vector@IV?$allocator@I@std@@@std@@IEAAX_K@Z"}
 {"/rva":521168,"/size":4976,"/vaddr":6442972112,"@id":"AslEnvBuildBasic"}
 {"/rva":694824,"/size":0,"/vaddr":6443145768,"@id":"_GUID_3d3e0379_f9de_4d58_bb6c_18d62992f1a6"}
-{"/rva":812976,"/size":0,"/vaddr":6443263920,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_shell32_shellfolders_l1_1_0_dll"}
+{"/rva":813008,"/size":0,"/vaddr":6443263952,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_shell32_shellfolders_l1_1_0_dll"}
 {"/rva":649736,"/size":0,"/vaddr":6443100680,"@id":"__imp_CreateThread"}
 {"/rva":886056,"/size":0,"/vaddr":6443337000,"@id":"__imp_SHGetKnownFolderPath"}
 {"/rva":163864,"/size":139,"/vaddr":6442614808,"@id":"__imp_load_RegisterHotKey"}

@@ -4,11 +4,11 @@
 {"/rva":626696,"/size":0,"/vaddr":6443077640,"@id":"??_7?$CComObject@VCDXGIFactory@@@ATL@@6BILockOwner@@@"}
 {"/rva":648104,"/size":0,"/vaddr":6443099048,"@id":"??_7TraceLoggingProvider@wil@@6B@"}
 {"/rva":699936,"/size":0,"/vaddr":6443150880,"@id":"??_C@_0BG@MGPPECGM@ASTC_10X10_UNORM_SRGB@"}
-{"/rva":731000,"/size":0,"/vaddr":6443181944,"@id":"??_C@_0BH@MDHELOIN@Error?5reading?5tag?5data@"}
-{"/rva":733712,"/size":0,"/vaddr":6443184656,"@id":"??_C@_0BN@IOMIMCFC@Failed?5to?5read?5text?5to?5match@"}
-{"/rva":732280,"/size":0,"/vaddr":6443183224,"@id":"??_C@_0CK@GPOFALJN@Failed?5to?5allocate?5process?5hist@"}
-{"/rva":733424,"/size":0,"/vaddr":6443184368,"@id":"??_C@_0DA@IPBPJHH@Failed?5to?5read?5MATCHING_WILDCAR@"}
-{"/rva":717760,"/size":0,"/vaddr":6443168704,"@id":"??_C@_0HA@EFIDDFNE@Invalid?5combination?5of?5Host?1Cur@"}
+{"/rva":731016,"/size":0,"/vaddr":6443181960,"@id":"??_C@_0BH@MDHELOIN@Error?5reading?5tag?5data@"}
+{"/rva":733808,"/size":0,"/vaddr":6443184752,"@id":"??_C@_0BN@IOMIMCFC@Failed?5to?5read?5text?5to?5match@"}
+{"/rva":732328,"/size":0,"/vaddr":6443183272,"@id":"??_C@_0CK@GPOFALJN@Failed?5to?5allocate?5process?5hist@"}
+{"/rva":733352,"/size":0,"/vaddr":6443184296,"@id":"??_C@_0DA@IPBPJHH@Failed?5to?5read?5MATCHING_WILDCAR@"}
+{"/rva":717824,"/size":0,"/vaddr":6443168768,"@id":"??_C@_0HA@EFIDDFNE@Invalid?5combination?5of?5Host?1Cur@"}
 {"/rva":152604,"/size":0,"/vaddr":6442603548,"@id":"?CreateSwapChain_SDK_MSG@@YAXPEAVCDXGIFactory@@W4DXGI_Message_Id@@PEBUDXGI_SWAP_CHAIN_DESC_INTERNAL@@@Z"}
 {"/rva":80984,"/size":0,"/vaddr":6442531928,"@id":"?EnsureSubscribedToStateChangesUnderLock@FeatureStateManager@details@wil@@CAJAEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU__WIL__WNF_USER_SUBSCRIPTION@@P6AXPEAU1@@Z$1?UnsubscribeWilWnf@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@3@U__WIL__WNF_STATE_NAME@@PEAX@Z"}
 {"/rva":338944,"/size":164,"/vaddr":6442789888,"@id":"?FindClosestMatchingModeFromDesktop@CDXGIOutput@@UEAAJPEBUDXGI_MODE_DESC1@@PEAU2@PEAUIUnknown@@@Z"}

@@ -3,11 +3,11 @@
 {"/rva":31832,"/size":92,"/vaddr":6442482776,"@id":"??$_Uninit_def_fill_n@PEAUDISPLAYCONFIG_PATH_INFO@@_KV?$allocator@UDISPLAYCONFIG_PATH_INFO@@@std@@U1@@std@@YAXPEAUDISPLAYCONFIG_PATH_INFO@@_KAEAU?$_Wrap_alloc@V?$allocator@UDISPLAYCONFIG_PATH_INFO@@@std@@@0@0U_Nonscalar_ptr_iterator_tag@0@@Z"}
 {"/rva":289548,"/size":52,"/vaddr":6442740492,"@id":"??1LockOwnerLock@@QEAA@XZ"}
 {"/rva":665848,"/size":0,"/vaddr":6443116792,"@id":"??_C@_09KJPPMAOI@timed?5out@"}
-{"/rva":674392,"/size":0,"/vaddr":6443125336,"@id":"??_C@_0BF@JOEMLKFM@ShimExceptionHandler@"}
+{"/rva":674496,"/size":0,"/vaddr":6443125440,"@id":"??_C@_0BF@JOEMLKFM@ShimExceptionHandler@"}
 {"/rva":665040,"/size":0,"/vaddr":6443115984,"@id":"??_C@_0BI@BNCLIGPB@executable?5format?5error@"}
 {"/rva":696272,"/size":0,"/vaddr":6443147216,"@id":"??_C@_0BKF@JJCHIOL@DXGI_SWAP_CHAIN_DESC?$HL?5SwapChain@"}
-{"/rva":724456,"/size":0,"/vaddr":6443175400,"@id":"??_C@_0BN@FFFIIJNI@AslpFileGetVersionAttributes@"}
-{"/rva":672608,"/size":0,"/vaddr":6443123552,"@id":"??_C@_0DF@HKFMDIFG@QueryDListForApplication1?5was?5n@"}
+{"/rva":724384,"/size":0,"/vaddr":6443175328,"@id":"??_C@_0BN@FFFIIJNI@AslpFileGetVersionAttributes@"}
+{"/rva":672672,"/size":0,"/vaddr":6443123616,"@id":"??_C@_0DF@HKFMDIFG@QueryDListForApplication1?5was?5n@"}
 {"/rva":663640,"/size":0,"/vaddr":6443114584,"@id":"??_C@_0P@FDINDDOK@no?5such?5device@"}
 {"/rva":486592,"/size":225,"/vaddr":6442937536,"@id":"?CreateFence@CD3D12Device@@UEAAJ_KIPEAPEAUIDXGIFenceInternal@@@Z"}
 {"/rva":27500,"/size":0,"/vaddr":6442478444,"@id":"?SetPrivateDataHelper@?$CDXGIUseCountedObjectImpl@UILockOwner@@UIDXGISwapChain4@@@@IEAAJAEBU_GUID@@IPEBXI@Z"}

@@ -2,9 +2,9 @@
 {"/rva":405008,"/size":84,"/vaddr":6442855952,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAHAAFH@@@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAAEAAC@@@V?$Valid@$0IAAAEAAD@@@VNoOp@@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@@@V?$Valid@$0IAAHAAAO@@@V?$Valid@$0IIHGABHM@@@V?$Valid@$0IIHKAAAF@@@VNoOp@@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@@@@@YAII@Z"}
 {"/rva":699408,"/size":0,"/vaddr":6443150352,"@id":"??_C@_0BC@MDNKJKFP@ASTC_8X5_TYPELESS@"}
 {"/rva":671608,"/size":0,"/vaddr":6443122552,"@id":"??_C@_0BF@CPCNCEG@RtlQueryWnfStateData@"}
-{"/rva":732368,"/size":0,"/vaddr":6443183312,"@id":"??_C@_0BO@POGEIBOE@SdbpInitializeSearchDBContext@"}
+{"/rva":732296,"/size":0,"/vaddr":6443183240,"@id":"??_C@_0BO@POGEIBOE@SdbpInitializeSearchDBContext@"}
 {"/rva":669728,"/size":0,"/vaddr":6443120672,"@id":"??_C@_0DH@NLIDBBNH@onecore?2internal?2sdk?2inc?2wil?2op@"}
-{"/rva":727392,"/size":0,"/vaddr":6443178336,"@id":"??_C@_0DM@DNPNPCFE@ZwMapViewOfSection?5failed?5to?5ma@"}
+{"/rva":727296,"/size":0,"/vaddr":6443178240,"@id":"??_C@_0DM@DNPNPCFE@ZwMapViewOfSection?5failed?5to?5ma@"}
 {"/rva":710128,"/size":0,"/vaddr":6443161072,"@id":"??_C@_0P@GHFPNOJB@bad?5allocation@"}
 {"/rva":668384,"/size":0,"/vaddr":6443119328,"@id":"??_C@_1EK@NFKKGPPI@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAo?$AAn?$AAe?$AAc?$AAo?$AAr?$AAe?$AA?9@"}
 {"/rva":451664,"/size":64,"/vaddr":6442902608,"@id":"?CheckMultiplaneOverlaySupport@CDXGISwapChainDWMLegacy@@UEAAJIPEBUDXGI_CHECK_MULTIPLANEOVERLAYSUPPORT_PLANE_INFO@@PEAH1@Z"}
@@ -20,7 +20,7 @@
 {"/rva":708104,"/size":0,"/vaddr":6443159048,"@id":"EventCheckOverlayColorSpaceSupport"}
 {"/rva":707008,"/size":0,"/vaddr":6443157952,"@id":"EventPresentStart"}
 {"/rva":706784,"/size":0,"/vaddr":6443157728,"@id":"IDXGIFactory_GetWindowAssociation_Start"}
-{"/rva":812848,"/size":0,"/vaddr":6443263792,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_security_sddl_l1_1_0_dll"}
+{"/rva":812880,"/size":0,"/vaddr":6443263824,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_security_sddl_l1_1_0_dll"}
 {"/rva":650432,"/size":0,"/vaddr":6443101376,"@id":"__imp_EventSetInformation"}
 {"/rva":886032,"/size":0,"/vaddr":6443336976,"@id":"__imp_GetMonitorInfoW"}
 {"/rva":885400,"/size":0,"/vaddr":6443336344,"@id":"__imp_OpenClipboard"}

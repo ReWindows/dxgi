@@ -1,9 +1,9 @@
 {"/rva":108928,"/size":0,"/vaddr":6442559872,"@id":"??1?$CComPtr@UID3D12Fence@@@ATL@@QEAA@XZ"}
 {"/rva":626872,"/size":0,"/vaddr":6443077816,"@id":"??_7?$CComObject@VCDXGIFactory@@@ATL@@6BIDXGIDebugProducer@@@"}
 {"/rva":663576,"/size":0,"/vaddr":6443114520,"@id":"??_C@_0BA@FHBLEDFD@?4?4?4_PROGRESSIVE@"}
-{"/rva":730768,"/size":0,"/vaddr":6443181712,"@id":"??_C@_0BD@MJHGMCAF@SdbpGetTagHeadSize@"}
-{"/rva":726712,"/size":0,"/vaddr":6443177656,"@id":"??_C@_0CC@HLMBHAHE@AslpFileGetClrVersion?5failed?5?$FL?$CF@"}
-{"/rva":734392,"/size":0,"/vaddr":6443185336,"@id":"??_C@_0CL@CODINPLA@Failed?5to?5get?5the?5string?5from?5t@"}
+{"/rva":730840,"/size":0,"/vaddr":6443181784,"@id":"??_C@_0BD@MJHGMCAF@SdbpGetTagHeadSize@"}
+{"/rva":726784,"/size":0,"/vaddr":6443177728,"@id":"??_C@_0CC@HLMBHAHE@AslpFileGetClrVersion?5failed?5?$FL?$CF@"}
+{"/rva":734456,"/size":0,"/vaddr":6443185400,"@id":"??_C@_0CL@CODINPLA@Failed?5to?5get?5the?5string?5from?5t@"}
 {"/rva":699632,"/size":0,"/vaddr":6443150576,"@id":"??_C@_0P@HMCPDIAP@ASTC_8X8_FLOAT@"}
 {"/rva":328176,"/size":52,"/vaddr":6442779120,"@id":"?CheckOverlaySupport@CDXGIHMDEmulatedOutput@@UEAAJW4DXGI_FORMAT@@PEAUIUnknown@@PEAI@Z"}
 {"/rva":292176,"/size":416,"/vaddr":6442743120,"@id":"?FinalRelease@CDXGIOutputDuplication@@QEAAXXZ"}
@@ -19,7 +19,7 @@
 {"/procedure_size":169,"/rva":47712,"/size":169,"/vaddr":6442498656,"@id":"CompatString"}
 {"/rva":179436,"/size":784,"/vaddr":6442630380,"@id":"QueryDirectXDatabase"}
 {"/rva":694480,"/size":0,"/vaddr":6443145424,"@id":"_GUID_00cddea8_939b_4b83_a340_a685226666cc"}
-{"/rva":819344,"/size":0,"/vaddr":6443270288,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-handle-l1-1-0"}
+{"/rva":819376,"/size":0,"/vaddr":6443270320,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-handle-l1-1-0"}
 {"/rva":834504,"/size":0,"/vaddr":6443285448,"@id":"__hmod__ext_ms_win_ntuser_uicontext_ext_l1_1_0_dll"}
 {"/rva":651504,"/size":0,"/vaddr":6443102448,"@id":"__imp_NtQueryValueKey"}
 {"/rva":651344,"/size":0,"/vaddr":6443102288,"@id":"__imp_RtlUpcaseUnicodeChar"}

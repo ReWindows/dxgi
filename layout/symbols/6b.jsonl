@@ -1,9 +1,9 @@
 {"/rva":319924,"/size":396,"/vaddr":6442770868,"@id":"??$_Sort@PEAUCDXGIEnumeratedMode@@_JU?$less@VCDXGIModeDesc@@@std@@@std@@YAXPEAUCDXGIEnumeratedMode@@0_JU?$less@VCDXGIModeDesc@@@0@@Z"}
 {"/rva":135236,"/size":292,"/vaddr":6442586180,"@id":"??1?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@UEAA@XZ"}
-{"/rva":727768,"/size":0,"/vaddr":6443178712,"@id":"??_C@_07PANBMHCG@Bad?5PDB@"}
+{"/rva":727752,"/size":0,"/vaddr":6443178696,"@id":"??_C@_07PANBMHCG@Bad?5PDB@"}
 {"/rva":705688,"/size":0,"/vaddr":6443156632,"@id":"??_C@_0BG@LJJEOHNN@RtlNotifyFeatureUsage@"}
-{"/rva":734560,"/size":0,"/vaddr":6443185504,"@id":"??_C@_0BH@LIJAOKPH@SdbpCheckMatchingFiles@"}
-{"/rva":735128,"/size":0,"/vaddr":6443186072,"@id":"??_C@_0CB@DMOPHBEC@Failed?5to?5find?5package?5name?5?$FL?$CFx@"}
+{"/rva":734504,"/size":0,"/vaddr":6443185448,"@id":"??_C@_0BH@LIJAOKPH@SdbpCheckMatchingFiles@"}
+{"/rva":735120,"/size":0,"/vaddr":6443186064,"@id":"??_C@_0CB@DMOPHBEC@Failed?5to?5find?5package?5name?5?$FL?$CFx@"}
 {"/rva":667792,"/size":0,"/vaddr":6443118736,"@id":"??_C@_1EA@FMAELJNO@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAn?$AAt?$AAu?$AAs@"}
 {"/rva":20608,"/size":0,"/vaddr":6442471552,"@id":"?CheckHardwareCompositionSupport@CDXGIOutput@@UEAAJPEAI@Z"}
 {"/rva":451824,"/size":32,"/vaddr":6442902768,"@id":"?GetCompositionSurface@CDXGISwapChainDWMLegacy@@UEAAJPEAPEAX@Z"}
@@ -21,7 +21,7 @@
 {"/procedure_size":59,"/rva":84036,"/size":59,"/vaddr":6442534980,"@id":"StringCchCopyW"}
 {"/rva":156864,"/size":68,"/vaddr":6442607808,"@id":"_DllMainCRTStartup"}
 {"/rva":706848,"/size":0,"/vaddr":6443157792,"@id":"_GUID_79b9d5f2_879e_4b89_b798_79e47598030c"}
-{"/rva":819524,"/size":0,"/vaddr":6443270468,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-registry-l1-1-0"}
+{"/rva":819556,"/size":0,"/vaddr":6443270500,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-registry-l1-1-0"}
 {"/rva":14016,"/size":96,"/vaddr":6442464960,"@id":"_tlgEnableCallback"}
 {"/procedure_size":12,"/rva":187237,"/size":12,"/vaddr":6442638181,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGISwapChain4>::SetPrivateDataHelper'::`1'::dtor$3"}
 {"/procedure_size":32,"/rva":469281,"/size":32,"/vaddr":6442920225,"@id":"`std::_Tree_buy<std::pair<std::pair<_LUID,unsigned __int64> const ,IDXGILightweightDevice *>,std::allocator<std::pair<std::pair<_LUID,unsigned __int64> const ,IDXGILightweightDevice *> > >::_Buynode0'::`1'::catch$0"}

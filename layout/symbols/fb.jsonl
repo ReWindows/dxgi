@@ -4,7 +4,7 @@
 {"/rva":698472,"/size":0,"/vaddr":6443149416,"@id":"??_C@_09EKICPNJI@BC6H_UF16@"}
 {"/rva":659720,"/size":0,"/vaddr":6443110664,"@id":"??_C@_0BN@PLKAPGAL@SetupDiDestroyDeviceInfoList@"}
 {"/rva":663056,"/size":0,"/vaddr":6443114000,"@id":"??_C@_0BP@IFGNNDCL@GetRealPtrPtrCreateDXGIFactory@"}
-{"/rva":728680,"/size":0,"/vaddr":6443179624,"@id":"??_C@_0BP@OPFHMINM@Failed?5to?5close?5local?5database@"}
+{"/rva":728624,"/size":0,"/vaddr":6443179568,"@id":"??_C@_0BP@OPFHMINM@Failed?5to?5close?5local?5database@"}
 {"/rva":671776,"/size":0,"/vaddr":6443122720,"@id":"??_C@_0CJ@MDAFCIPD@QueryAdapterInfo?5for?5segment?5si@"}
 {"/rva":172352,"/size":16,"/vaddr":6442623296,"@id":"?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WLI@EAAKXZ"}
 {"/rva":13568,"/size":0,"/vaddr":6442464512,"@id":"?AddRef@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@UEAAKXZ"}
@@ -17,7 +17,7 @@
 {"/rva":354528,"/size":204,"/vaddr":6442805472,"@id":"McTemplateU0ppqz_EtwEventWriteTransfer"}
 {"/rva":597952,"/size":880,"/vaddr":6443048896,"@id":"SdbpSearchDbForPackage"}
 {"/procedure_size":109,"/rva":37804,"/size":109,"/vaddr":6442488748,"@id":"StringCchCopyA"}
-{"/rva":819324,"/size":0,"/vaddr":6443270268,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-debug-l1-1-0"}
+{"/rva":819356,"/size":0,"/vaddr":6443270300,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-debug-l1-1-0"}
 {"/rva":885416,"/size":0,"/vaddr":6443336360,"@id":"__imp_SetClipboardData"}
 {"/rva":161796,"/size":139,"/vaddr":6442612740,"@id":"__imp_load_DeleteObject"}
 {"/rva":159891,"/size":21,"/vaddr":6442610835,"@id":"__imp_load_DwmpDxGetWindowSharedSurface"}

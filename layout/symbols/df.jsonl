@@ -1,5 +1,5 @@
 {"/rva":288880,"/size":258,"/vaddr":6442739824,"@id":"??0CDXGIOutputDuplication@@QEAA@XZ"}
-{"/rva":672824,"/size":0,"/vaddr":6443123768,"@id":"??_C@_0BE@CAMFBEIM@NvOptimusEnablement@"}
+{"/rva":672728,"/size":0,"/vaddr":6443123672,"@id":"??_C@_0BE@CAMFBEIM@NvOptimusEnablement@"}
 {"/rva":661456,"/size":0,"/vaddr":6443112400,"@id":"??_C@_0BN@MLHCIMAI@D3DKMTPinDirectFlipResources@"}
 {"/rva":661176,"/size":0,"/vaddr":6443112120,"@id":"??_C@_0CD@NLDCMNCK@D3DKMTSignalSynchronizationObje@"}
 {"/rva":358848,"/size":0,"/vaddr":6442809792,"@id":"??_E?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$Implements@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$ITypedEventHandler@PEAVCompositorController@Core@Composition@UI@Windows@@PEAUIInspectable@@@Foundation@Windows@@VFtmBase@23@@23@@WRL@Microsoft@@UEAAPEAXI@Z"}
@@ -14,11 +14,11 @@
 {"/procedure_size":83,"/rva":529528,"/size":83,"/vaddr":6442980472,"@id":"RtlStringCopyWorkerW"}
 {"/rva":537016,"/size":40,"/vaddr":6442987960,"@id":"RtlUShortAdd"}
 {"/rva":658976,"/size":0,"/vaddr":6443109920,"@id":"_GUID_54ec77fa_1377_44e6_8c32_88fd5f44c84c"}
-{"/rva":811592,"/size":0,"/vaddr":6443262536,"@id":"_TI1?AV_com_error@@"}
+{"/rva":811624,"/size":0,"/vaddr":6443262568,"@id":"_TI1?AV_com_error@@"}
 {"/procedure_size":102,"/rva":194913,"/size":102,"/vaddr":6442645857,"@id":"__DllMainCRTStartup$filt$7"}
 {"/rva":885648,"/size":0,"/vaddr":6443336592,"@id":"__imp_DestroyWindow"}
 {"/rva":161186,"/size":139,"/vaddr":6442612130,"@id":"__imp_load_SelectObject"}
 {"/procedure_size":12,"/rva":392793,"/size":12,"/vaddr":6442843737,"@id":"`CDXGIFactory::EnumOutputByLuid'::`1'::dtor$1"}
 {"/procedure_size":12,"/rva":192352,"/size":12,"/vaddr":6442643296,"@id":"`CDXGISwapChain::PresentImplCore'::`1'::dtor$10"}
 {"/procedure_size":32,"/rva":189635,"/size":32,"/vaddr":6442640579,"@id":"`std::_List_alloc<0,std::_List_base_types<CDXGIFactory *,std::allocator<CDXGIFactory *> > >::_Buynode0'::`1'::catch$0"}
-{"/rva":818128,"/size":0,"/vaddr":6443269072,"@id":"api-ms-win-core-winrt-error-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":818160,"/size":0,"/vaddr":6443269104,"@id":"api-ms-win-core-winrt-error-l1-1-0_NULL_THUNK_DATA_DLB"}

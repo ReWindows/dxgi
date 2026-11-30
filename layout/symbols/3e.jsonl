@@ -9,7 +9,7 @@
 {"/rva":657816,"/size":0,"/vaddr":6443108760,"@id":"??_C@_0BK@MBBDGGDH@EnableGraphicsPerfMonitor@"}
 {"/rva":709088,"/size":0,"/vaddr":6443160032,"@id":"??_C@_0CG@KHGPOPBI@DXGI?5Error?5?$CF08x?3?5?$CI?$CFd?$EA?$CFd?$CJ?5at?5?$CFp?5@"}
 {"/rva":708504,"/size":0,"/vaddr":6443159448,"@id":"??_C@_0CI@EMEFFLNP@OsThunkDDIOpenAdapterFromGdiDis@"}
-{"/rva":728712,"/size":0,"/vaddr":6443179656,"@id":"??_C@_0N@GHKDCKHF@SdbpAddMatch@"}
+{"/rva":728808,"/size":0,"/vaddr":6443179752,"@id":"??_C@_0N@GHKDCKHF@SdbpAddMatch@"}
 {"/rva":9992,"/size":104,"/vaddr":6442460936,"@id":"?AddUse@?$unique_usecntptr@UIDXGIFenceInternal@@@@AEAAXPEAUIDXGIFenceInternal@@@Z"}
 {"/rva":494128,"/size":56,"/vaddr":6442945072,"@id":"?LifetimeStateUpdated@CD3D12Device@@UEAAXW4D3D12_LIFETIME_STATE@@@Z"}
 {"/rva":130688,"/size":80,"/vaddr":6442581632,"@id":"?QueryDxgGameConfigStoreGPropHonorFSEWinCompat@@YA_NPEAUIGameConfigStore@ExecutionModel@@_N@Z"}
@@ -30,5 +30,5 @@
 {"/procedure_size":12,"/rva":190640,"/size":12,"/vaddr":6442641584,"@id":"`CDXGIFactory::SampleAdaptersWorker'::`1'::dtor$0"}
 {"/procedure_size":43,"/rva":307642,"/size":43,"/vaddr":6442758586,"@id":"`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC>'::`1'::catch$5"}
 {"/procedure_size":27,"/rva":190849,"/size":27,"/vaddr":6442641793,"@id":"`CDriverBlockList::IsAdapterBlocked'::`1'::catch$2"}
-{"/rva":814024,"/size":0,"/vaddr":6443264968,"@id":"ext-ms-win-ntuser-window-l1-1-0_NULL_THUNK_DATA_DLN"}
-{"/rva":814264,"/size":0,"/vaddr":6443265208,"@id":"ext-ms-win-rtcore-ntuser-dc-access-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":814056,"/size":0,"/vaddr":6443265000,"@id":"ext-ms-win-ntuser-window-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":814296,"/size":0,"/vaddr":6443265240,"@id":"ext-ms-win-rtcore-ntuser-dc-access-l1-1-0_NULL_THUNK_DATA_DLN"}

@@ -6,10 +6,10 @@
 {"/rva":623704,"/size":0,"/vaddr":6443074648,"@id":"??_7?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@6BIDXGISwapChainTest@@@"}
 {"/rva":698552,"/size":0,"/vaddr":6443149496,"@id":"??_C@_04GMNNCPLK@AYUV@"}
 {"/rva":663704,"/size":0,"/vaddr":6443114648,"@id":"??_C@_08GLNPIFBN@io?5error@"}
-{"/rva":738720,"/size":0,"/vaddr":6443189664,"@id":"??_C@_0BF@OKGMJLIO@SdbpGetPathCustomSdb@"}
-{"/rva":672664,"/size":0,"/vaddr":6443123608,"@id":"??_C@_0BK@LKBFBMMP@QueryDListForApplication1@"}
+{"/rva":738776,"/size":0,"/vaddr":6443189720,"@id":"??_C@_0BF@OKGMJLIO@SdbpGetPathCustomSdb@"}
+{"/rva":672560,"/size":0,"/vaddr":6443123504,"@id":"??_C@_0BK@LKBFBMMP@QueryDListForApplication1@"}
 {"/rva":663544,"/size":0,"/vaddr":6443114488,"@id":"??_C@_0M@IOMKABEG@?4?4?4_STRETCH@"}
-{"/rva":718792,"/size":0,"/vaddr":6443169736,"@id":"??_C@_1BG@LEIPKKKH@?$AA?2?$AAS?$AAy?$AAs?$AAN?$AAa?$AAt?$AAi?$AAv?$AAe@"}
+{"/rva":718824,"/size":0,"/vaddr":6443169768,"@id":"??_C@_1BG@LEIPKKKH@?$AA?2?$AAS?$AAy?$AAs?$AAN?$AAa?$AAt?$AAi?$AAv?$AAe@"}
 {"/rva":426508,"/size":191,"/vaddr":6442877452,"@id":"?OnPrintScreen@CDXGISwapChain@@QEAAH_K@Z"}
 {"/rva":30756,"/size":0,"/vaddr":6442481700,"@id":"?_Reserve@?$vector@UDISPLAYCONFIG_PATH_INFO@@V?$allocator@UDISPLAYCONFIG_PATH_INFO@@@std@@@std@@IEAAX_K@Z"}
 {"/rva":372112,"/size":32,"/vaddr":6442823056,"@id":"?__private_ReportVariantDisabled@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_eFSE_Enablement_Policy@@@details@wil@@QEAA_NW4VariantReportingKind@3@@Z"}
@@ -24,4 +24,4 @@
 {"/procedure_size":12,"/rva":186089,"/size":12,"/vaddr":6442637033,"@id":"`CDXGIOutput::CheckOverlaySupport'::`1'::dtor$1"}
 {"/procedure_size":12,"/rva":480517,"/size":12,"/vaddr":6442931461,"@id":"`SAdapterDesc::GetAdapterIndexByGpuPreference'::`1'::dtor$0"}
 {"/rva":832624,"/size":0,"/vaddr":6443283568,"@id":"g_header_init_InitializeStagingSRUMFeatureReporting"}
-{"/rva":813208,"/size":0,"/vaddr":6443264152,"@id":"api-ms-win-core-winrt-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":813240,"/size":0,"/vaddr":6443264184,"@id":"api-ms-win-core-winrt-l1-1-0_NULL_THUNK_DATA_DLN"}

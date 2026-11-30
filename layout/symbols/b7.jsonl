@@ -1,10 +1,10 @@
 {"/rva":503060,"/size":20,"/vaddr":6442954004,"@id":"??$?0PEAX$$V@?$unique_any_t@V?$unique_storage@U?$handle_null_resource_policy@P6AHPEAX@Z$1?CloseHandle@@YAH0@Z@details@wil@@@details@wil@@@wil@@QEAA@$$QEAPEAX@Z"}
 {"/rva":306956,"/size":625,"/vaddr":6442757900,"@id":"??$GetDisplayModeListImpl@UDXGI_MODE_DESC@@@CDXGIOutput@@QEAAJW4DXGI_FORMAT@@IPEAIPEAUDXGI_MODE_DESC@@_N@Z"}
 {"/rva":155868,"/size":56,"/vaddr":6442606812,"@id":"??0out_of_range@std@@QEAA@PEBD@Z"}
-{"/rva":717224,"/size":0,"/vaddr":6443168168,"@id":"??_C@_0BE@MJPLEBLE@AslEnvExpandStrings@"}
+{"/rva":717320,"/size":0,"/vaddr":6443168264,"@id":"??_C@_0BE@MJPLEBLE@AslEnvExpandStrings@"}
 {"/rva":699288,"/size":0,"/vaddr":6443150232,"@id":"??_C@_0BE@MKGNOLED@ASTC_6X5_UNORM_SRGB@"}
-{"/rva":672848,"/size":0,"/vaddr":6443123792,"@id":"??_C@_0DE@JIGHFANM@QueryDirectXDatabase?5called?5wit@"}
-{"/rva":740784,"/size":0,"/vaddr":6443191728,"@id":"??_C@_0DH@GKPGDJOL@No?5expand?5callback?5method?5set?4?5@"}
+{"/rva":673008,"/size":0,"/vaddr":6443123952,"@id":"??_C@_0DE@JIGHFANM@QueryDirectXDatabase?5called?5wit@"}
+{"/rva":740760,"/size":0,"/vaddr":6443191704,"@id":"??_C@_0DH@GKPGDJOL@No?5expand?5callback?5method?5set?4?5@"}
 {"/rva":172464,"/size":0,"/vaddr":6442623408,"@id":"?AddRef@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WHI@EAAKXZ"}
 {"/rva":135528,"/size":0,"/vaddr":6442586472,"@id":"?FinalRelease@CDXGISwapChain@@QEAAXXZ"}
 {"/rva":133968,"/size":0,"/vaddr":6442584912,"@id":"?GetSharedHandle@?$CDXGIResourceImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput6@@@@UEAAJPEA_K@Z"}
@@ -21,5 +21,5 @@
 {"/rva":167519,"/size":18,"/vaddr":6442618463,"@id":"__imp_load_GetApplicationUserModelId"}
 {"/rva":668016,"/size":0,"/vaddr":6443118960,"@id":"__sz_ext_ms_win_ntuser_windowclass_l1_1_0_dll"}
 {"/procedure_size":12,"/rva":421369,"/size":12,"/vaddr":6442872313,"@id":"`CDXGISwapChain::GetContainingOutputImpl'::`1'::dtor$3"}
-{"/rva":813488,"/size":0,"/vaddr":6443264432,"@id":"ext-ms-onecore-dcomp-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":813520,"/size":0,"/vaddr":6443264464,"@id":"ext-ms-onecore-dcomp-l1-1-0_NULL_THUNK_DATA_DLN"}
 {"/rva":885336,"/size":0,"/vaddr":6443336280,"@id":"ext-ms-win-ntuser-keyboard-l1-1-0_NULL_THUNK_DATA_DLA"}

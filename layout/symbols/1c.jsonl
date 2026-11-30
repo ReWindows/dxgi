@@ -1,8 +1,8 @@
 {"/rva":32476,"/size":0,"/vaddr":6442483420,"@id":"??$_Insert_at@AEAU?$pair@$$CBU_LUID@@H@std@@PEAU?$_Tree_node@U?$pair@$$CBU_LUID@@H@std@@PEAX@2@@?$_Tree@V?$_Tmap_traits@U_LUID@@HU?$less@U_LUID@@@std@@V?$allocator@U?$pair@$$CBU_LUID@@H@std@@@3@$0A@@std@@@std@@IEAA?AV?$_Tree_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBU_LUID@@H@std@@@std@@@std@@@1@_NPEAU?$_Tree_node@U?$pair@$$CBU_LUID@@H@std@@PEAX@1@AEAU?$pair@$$CBU_LUID@@H@1@1@Z"}
 {"/rva":13784,"/size":0,"/vaddr":6442464728,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAB@@@V?$Valid@$0IIHKAAAF@@@V?$Valid@$0IIHKAAAL@@@V?$Valid@$0IIHKAAAE@@@VNoOp@@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@@@VDXGIContractHrBase@@@@QEAAJXZ"}
 {"/rva":664648,"/size":0,"/vaddr":6443115592,"@id":"??_C@_09NCHNLHPG@timed_out@"}
-{"/rva":727456,"/size":0,"/vaddr":6443178400,"@id":"??_C@_0BJ@HBFAEJPP@AslpFileLargeGetChecksum@"}
-{"/rva":726864,"/size":0,"/vaddr":6443177808,"@id":"??_C@_0CN@DHBHKMFP@Invalid?5COR20?5Metadata?5signatur@"}
+{"/rva":727528,"/size":0,"/vaddr":6443178472,"@id":"??_C@_0BJ@HBFAEJPP@AslpFileLargeGetChecksum@"}
+{"/rva":726976,"/size":0,"/vaddr":6443177920,"@id":"??_C@_0CN@DHBHKMFP@Invalid?5COR20?5Metadata?5signatur@"}
 {"/rva":663408,"/size":0,"/vaddr":6443114352,"@id":"??_C@_0M@IMGMGFCB@OpenAdapter@"}
 {"/rva":673872,"/size":0,"/vaddr":6443124816,"@id":"??_C@_1BG@FEFFDOGJ@?$AA?$CF?$AAU?$AAS?$AAE?$AAR?$AAN?$AAA?$AAM?$AAE?$AA?$CF@"}
 {"/rva":123360,"/size":0,"/vaddr":6442574304,"@id":"?GetDesc1@CDXGIAdapter@@UEAAJPEAUDXGI_ADAPTER_DESC1@@@Z"}
@@ -18,7 +18,7 @@
 {"/rva":570844,"/size":288,"/vaddr":6443021788,"@id":"SdbpGetMatchingPackage"}
 {"/procedure_size":180,"/rva":22264,"/size":180,"/vaddr":6442473208,"@id":"WNFHelper::RegisterWNFNotificationStartingFromCurrentState"}
 {"/rva":849076,"/size":0,"/vaddr":6443300020,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxulmvxlivUvmwfhviUexPyrmzirvhUhixUzgoHBUzgohUivgzroUlyquivUznwGEUhgwzucOlyq@atls"}
-{"/rva":819704,"/size":0,"/vaddr":6443270648,"@id":"__IMPORT_DESCRIPTOR_KERNELBASE"}
+{"/rva":819736,"/size":0,"/vaddr":6443270680,"@id":"__IMPORT_DESCRIPTOR_KERNELBASE"}
 {"/rva":649696,"/size":0,"/vaddr":6443100640,"@id":"__imp_GetEnvironmentStringsW"}
 {"/rva":651056,"/size":0,"/vaddr":6443102000,"@id":"__imp_RtlGUIDFromString"}
 {"/rva":163208,"/size":18,"/vaddr":6442614152,"@id":"__imp_load_UnhookWindowsHookEx"}

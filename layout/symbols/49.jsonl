@@ -1,8 +1,8 @@
 {"/rva":647296,"/size":0,"/vaddr":6443098240,"@id":"??_7CD3D12Device@@6BID3D12LifetimeOwner@@@"}
 {"/rva":665272,"/size":0,"/vaddr":6443116216,"@id":"??_C@_0BE@IFNCKGE@network?5unreachable@"}
-{"/rva":739656,"/size":0,"/vaddr":6443190600,"@id":"??_C@_0BJ@MNECNDBL@SdbpGetNextIndexedRecord@"}
-{"/rva":741504,"/size":0,"/vaddr":6443192448,"@id":"??_C@_0EN@DKEABMJJ@NtQueryValueKey?5failed?5to?5get?5r@"}
-{"/rva":731888,"/size":0,"/vaddr":6443182832,"@id":"??_C@_1LG@BFHGLIHL@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
+{"/rva":739792,"/size":0,"/vaddr":6443190736,"@id":"??_C@_0BJ@MNECNDBL@SdbpGetNextIndexedRecord@"}
+{"/rva":741664,"/size":0,"/vaddr":6443192608,"@id":"??_C@_0EN@DKEABMJJ@NtQueryValueKey?5failed?5to?5get?5r@"}
+{"/rva":731904,"/size":0,"/vaddr":6443182848,"@id":"??_C@_1LG@BFHGLIHL@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
 {"/rva":710016,"/size":0,"/vaddr":6443160960,"@id":"?CHECK_EXCLUSIVE_MODE_MUTEX_NAME@CModule@@1QBGB"}
 {"/rva":134400,"/size":0,"/vaddr":6442585344,"@id":"?PIXGetCaptureState@@YAIXZ"}
 {"/rva":175488,"/size":0,"/vaddr":6442626432,"@id":"?QueryInterface@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
@@ -11,7 +11,7 @@
 {"/rva":846848,"/size":0,"/vaddr":6443297792,"@id":"?g_featureStateManager@details@wil@@3V?$shutdown_aware_object@VFeatureStateManager@details@wil@@@2@A"}
 {"/procedure_size":339,"/rva":60540,"/size":339,"/vaddr":6442511484,"@id":"CDriverBlockList::IsAdapterBlocked"}
 {"/procedure_size":163,"/rva":26696,"/size":163,"/vaddr":6442477640,"@id":"CModule::MaximizedWindowedModeFullscreenEnabledForGameDVR"}
-{"/rva":819204,"/size":0,"/vaddr":6443270148,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-synch-l1-1-0"}
+{"/rva":819236,"/size":0,"/vaddr":6443270180,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-synch-l1-1-0"}
 {"/rva":652640,"/size":0,"/vaddr":6443103584,"@id":"__guard_fids_table"}
 {"/rva":650464,"/size":0,"/vaddr":6443101408,"@id":"__imp_AddAccessAllowedAce"}
 {"/rva":885088,"/size":0,"/vaddr":6443336032,"@id":"__imp_ConvertStringSidToSidW"}
