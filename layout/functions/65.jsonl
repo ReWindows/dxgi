@@ -1,18 +1,18 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":526864,"/size":160,"@id":"??0SOutputDesc@@QEAA@IAEBU_DISPLAY_DEVICEW@@_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":421248,"/size":84,"@id":"??1?$vector@U_D3DKMT_ADAPTERINFO@@V?$allocator@U_D3DKMT_ADAPTERINFO@@@std@@@std@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":444704,"/size":108,"@id":"??1CETWEvent_IDXGISwapChain_ResizeTarget@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":526944,"/size":160,"@id":"??0SOutputDesc@@QEAA@IAEBU_DISPLAY_DEVICEW@@_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":421328,"/size":84,"@id":"??1?$vector@U_D3DKMT_ADAPTERINFO@@V?$allocator@U_D3DKMT_ADAPTERINFO@@@std@@@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":444784,"/size":108,"@id":"??1CETWEvent_IDXGISwapChain_ResizeTarget@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":42260,"/size":28,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAHAAAO@@@V?$Valid@$0IIHKAAAB@@@V?$Valid@$0IIHKAAAE@@@VNoOp@@V5@V5@V5@V5@V5@V5@V5@V5@V5@V5@V5@V5@V5@V5@V5@@@VDXGIContractHrBase@@@@QEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":69376,"/size":404,"@id":"?CreateInstance@?$CComObject@VCDXGIOutput@@@ATL@@SAJPEAPEAV12@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":458700,"/size":704,"@id":"?ExplicitSynch@CDXGISwapChain@@IEAAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":463624,"/size":188,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_CrossAdapterScanOut@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":458780,"/size":704,"@id":"?ExplicitSynch@CDXGISwapChain@@IEAAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":463704,"/size":188,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_CrossAdapterScanOut@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":132160,"/size":16,"@id":"?GetLockCount@CAtlModule@ATL@@UEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":469504,"/size":20,"@id":"?HasProxyFrontBufferSurface@CDXGISwapChain@@UEAAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":607552,"/size":556,"@id":"?Initialize@CHDRConverterDx11@@UEAAJ_NPEAUIUnknown@@PEAUID3D12CommandQueue@@AEBW4DXGI_FORMAT@@3I_KPEBE45@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":469584,"/size":20,"@id":"?HasProxyFrontBufferSurface@CDXGISwapChain@@UEAAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":607632,"/size":556,"@id":"?Initialize@CHDRConverterDx11@@UEAAJ_NPEAUIUnknown@@PEAUID3D12CommandQueue@@AEBW4DXGI_FORMAT@@3I_KPEBE45@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":159104,"/size":48,"@id":"?QueryInterface@?$CComContainedObject@VCDXGISwapChainDWMLegacy@@@ATL@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":143440,"/size":586,"@id":"?ResizeBuffers@CDXGISwapChain@@UEAAJIIIW4DXGI_FORMAT@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":170364,"/size":18,"@id":"__imp_load_D3DKMTAdjustFullscreenGamma"}
 {"/cfg_edges":[],"/instructions":[],"/rva":171898,"/size":18,"@id":"__imp_load_D3DKMTQueryVidPnExclusiveOwnership"}
-{"/cfg_edges":[],"/instructions":[],"/rva":323980,"/size":12,"@id":"`CDXGIOutputDuplication::GetFrameMetaData'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":533185,"/size":12,"@id":"`CDelegatingUseCountedObject<CD3D12Resource>::CreateInstance'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":197440,"/size":46,"@id":"`std::vector<SOutputDesc,std::allocator<SOutputDesc> >::_Emplace_reallocate<SOutputDesc const &>'::`1'::catch$7"}
+{"/cfg_edges":[],"/instructions":[],"/rva":324060,"/size":12,"@id":"`CDXGIOutputDuplication::GetFrameMetaData'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":533265,"/size":12,"@id":"`CDelegatingUseCountedObject<CD3D12Resource>::CreateInstance'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197520,"/size":46,"@id":"`std::vector<SOutputDesc,std::allocator<SOutputDesc> >::_Emplace_reallocate<SOutputDesc const &>'::`1'::catch$7"}
 {"/cfg_edges":[],"/instructions":[],"/rva":159632,"/size":29,"@id":"initialize_legacy_wide_specifiers"}

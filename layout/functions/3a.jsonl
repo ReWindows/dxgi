@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":153568,"/size":176,"@id":"?EnumOutputs2@CDXGIAdapter@@UEAAJIIPEAPEAUIDXGIOutput@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":489688,"/size":316,"@id":"?UpdateEmulatedFrameStatistics@CDXGISwapChain@@QEAAJPEAUDXGI_FRAME_STATISTICS@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":626156,"/size":128,"@id":"AslRegWildcardFindNext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":643259,"/size":40,"@id":"AslpFileGetNtHeaderAttributes$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":406753,"/size":12,"@id":"`CLazyModule::DCompositionInfo::SetSwapChain'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":588262,"/size":56,"@id":"`std::vector<std::unique_ptr<RenderPassDx12::CRenderPassQuad,std::default_delete<RenderPassDx12::CRenderPassQuad> >,std::allocator<std::unique_ptr<RenderPassDx12::CRenderPassQuad,std::default_delete<RenderPassDx12::CRenderPassQuad> > > >::_Emplace_reallocate<std::unique_ptr<RenderPassDx12::CRenderPassQuad,std::default_delete<RenderPassDx12::CRenderPassQuad> > >'::`1'::catch$11"}
+{"/cfg_edges":[],"/instructions":[],"/rva":489768,"/size":316,"@id":"?UpdateEmulatedFrameStatistics@CDXGISwapChain@@QEAAJPEAUDXGI_FRAME_STATISTICS@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":626236,"/size":128,"@id":"AslRegWildcardFindNext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":643339,"/size":40,"@id":"AslpFileGetNtHeaderAttributes$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":406833,"/size":12,"@id":"`CLazyModule::DCompositionInfo::SetSwapChain'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":588342,"/size":56,"@id":"`std::vector<std::unique_ptr<RenderPassDx12::CRenderPassQuad,std::default_delete<RenderPassDx12::CRenderPassQuad> >,std::allocator<std::unique_ptr<RenderPassDx12::CRenderPassQuad,std::default_delete<RenderPassDx12::CRenderPassQuad> > > >::_Emplace_reallocate<std::unique_ptr<RenderPassDx12::CRenderPassQuad,std::default_delete<RenderPassDx12::CRenderPassQuad> > >'::`1'::catch$11"}
