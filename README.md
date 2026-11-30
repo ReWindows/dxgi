@@ -4,8 +4,15 @@ What `dxgi` looks like in every Windows build since Windows 10: its classes,
 functions, types and vtables, recovered by [Windissect](https://github.com/razecrs/windissect).
 
 153 distinct binaries so far. Each is one commit, tagged `bin-<key>`.
-Which Windows builds shipped which binary is in
-[ReWindows/index](https://github.com/ReWindows/index).
+`windows.json` lists every Windows build and the binary it shipped.
+
+Commits follow build numbers, not release dates. Windows 10 kept getting updates after
+Windows 11 began, so a 2025 Windows 10 binary can sit before a 2021 Windows 11 one, and
+neighbouring commits can be different Windows versions: compare two specific binaries
+rather than reading a big diff between neighbours as one update.
+
+Unofficial: not affiliated with or endorsed by Microsoft. This is analysis output only;
+no Microsoft binaries or PDBs are stored here.
 
 ## Read it
 
