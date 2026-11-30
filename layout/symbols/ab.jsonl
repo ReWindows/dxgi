@@ -1,6 +1,6 @@
 {"/rva":16664,"/size":0,"/vaddr":6442467608,"@id":"??1CFinalReleaseSentinel@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@QEAA@XZ"}
 {"/rva":737304,"/size":0,"/vaddr":6443188248,"@id":"??_C@_0BK@HKIGDGDG@SdbpCheckMatchingRegistry@"}
-{"/rva":693080,"/size":0,"/vaddr":6443144024,"@id":"??_C@_0BM@FDHGAEJK@D3DKMTQueryClockCalibration@"}
+{"/rva":693096,"/size":0,"/vaddr":6443144040,"@id":"??_C@_0BM@FDHGAEJK@D3DKMTQueryClockCalibration@"}
 {"/rva":737520,"/size":0,"/vaddr":6443188464,"@id":"??_C@_0CB@NCGBPGGF@Failed?5to?5get?5text?5to?5match?5blo@"}
 {"/rva":427232,"/size":352,"/vaddr":6442878176,"@id":"?CreateSwapChainDDA@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC1@@PEAUIDXGIOutput@@PEAPEAUIDXGISwapChainDWM1@@@Z"}
 {"/rva":334560,"/size":64,"/vaddr":6442785504,"@id":"?GetAdapterRole@CDXGIAdapter@@UEAA?AW4DXGI_INTERNAL_ADAPTER_ROLES@@XZ"}
@@ -12,7 +12,7 @@
 {"/procedure_size":1180,"/rva":87344,"/size":1180,"/vaddr":6442538288,"@id":"CDXGISwapChain::ComposePartialPresentation"}
 {"/rva":725120,"/size":0,"/vaddr":6443176064,"@id":"EventDXGIUnBindBackBuffersFromDwm"}
 {"/rva":726160,"/size":0,"/vaddr":6443177104,"@id":"_GUID_bbfeb1e3_6f00_4ad0_a003_dc3c98c415e8"}
-{"/rva":682824,"/size":0,"/vaddr":6443133768,"@id":"__imp_SetSecurityDescriptorDacl"}
+{"/rva":682840,"/size":0,"/vaddr":6443133784,"@id":"__imp_SetSecurityDescriptorDacl"}
 {"/rva":170155,"/size":139,"/vaddr":6442621099,"@id":"__imp_load_GdiEntry13"}
 {"/rva":164342,"/size":12,"/vaddr":6442615286,"@id":"_o__aligned_free"}
 {"/procedure_size":12,"/rva":430008,"/size":12,"/vaddr":6442880952,"@id":"`CDXGIFactory::CreateSwapChainForHwndImpl'::`1'::dtor$3"}
@@ -22,4 +22,4 @@
 {"/procedure_size":86,"/rva":199070,"/size":86,"/vaddr":6442650014,"@id":"`CDXGISwapChain::ScenarioResizeBuffers'::`1'::catch$2"}
 {"/procedure_size":12,"/rva":386066,"/size":12,"/vaddr":6442837010,"@id":"`ResolvingNonConvertingCopy'::`1'::dtor$0"}
 {"/rva":855880,"/size":0,"/vaddr":6443306824,"@id":"g_wil_details_pfnRtlQueryFeatureConfiguration"}
-{"/rva":837304,"/size":0,"/vaddr":6443288248,"@id":"api-ms-win-core-winrt-error-l1-1-1_NULL_THUNK_DATA_DLB"}
+{"/rva":837384,"/size":0,"/vaddr":6443288328,"@id":"api-ms-win-core-winrt-error-l1-1-1_NULL_THUNK_DATA_DLB"}

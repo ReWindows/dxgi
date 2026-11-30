@@ -1,8 +1,8 @@
 {"/rva":344060,"/size":180,"/vaddr":6442795004,"@id":"??$StretchScanline@$0BI@$0FJ@@@YAXPEAEII0II@Z"}
 {"/rva":361324,"/size":100,"/vaddr":6442812268,"@id":"??1CSourceBitsDIBSection@@UEAA@XZ"}
-{"/rva":674328,"/size":0,"/vaddr":6443125272,"@id":"??_7?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@6BIDXGIOutputPartner@@@"}
-{"/rva":677272,"/size":0,"/vaddr":6443128216,"@id":"??_7?$CUseCountedObject@VCD3D12Fence@@@@6BIDXGIFenceInternal@@@"}
-{"/rva":706456,"/size":0,"/vaddr":6443157400,"@id":"??_C@_0CD@LDGCFCIP@RtlInitUnicodeStringEx?5failed?5?$FL@"}
+{"/rva":674344,"/size":0,"/vaddr":6443125288,"@id":"??_7?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@6BIDXGIOutputPartner@@@"}
+{"/rva":677288,"/size":0,"/vaddr":6443128232,"@id":"??_7?$CUseCountedObject@VCD3D12Fence@@@@6BIDXGIFenceInternal@@@"}
+{"/rva":706496,"/size":0,"/vaddr":6443157440,"@id":"??_C@_0CD@LDGCFCIP@RtlInitUnicodeStringEx?5failed?5?$FL@"}
 {"/rva":185600,"/size":0,"/vaddr":6442636544,"@id":"?AddRef@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WLA@EAAKXZ"}
 {"/rva":183920,"/size":16,"/vaddr":6442634864,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$Implements@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$ITypedEventHandler@PEAVCompositorController@Core@Composition@UI@Windows@@PEAUIInspectable@@@Foundation@Windows@@VFtmBase@23@@23@@Details@WRL@Microsoft@@W7EAAKXZ"}
 {"/rva":399384,"/size":807,"/vaddr":6442850328,"@id":"?ETWRundown@CLazyModule@@QEAAXXZ"}
@@ -14,9 +14,9 @@
 {"/rva":634016,"/size":368,"/vaddr":6443084960,"@id":"AslStringDuplicate"}
 {"/procedure_size":2732,"/rva":64784,"/size":2732,"/vaddr":6442515728,"@id":"CDXGIFactory::SampleAdaptersWorker"}
 {"/rva":902104,"/size":0,"/vaddr":6443353048,"@id":"__imp_AdjustWindowRectEx"}
-{"/rva":682008,"/size":0,"/vaddr":6443132952,"@id":"__imp_ReleaseSRWLockShared"}
-{"/rva":683192,"/size":0,"/vaddr":6443134136,"@id":"__imp_RtlVirtualUnwind"}
-{"/rva":682072,"/size":0,"/vaddr":6443133016,"@id":"__imp_WaitForMultipleObjects"}
+{"/rva":682024,"/size":0,"/vaddr":6443132968,"@id":"__imp_ReleaseSRWLockShared"}
+{"/rva":683208,"/size":0,"/vaddr":6443134152,"@id":"__imp_RtlVirtualUnwind"}
+{"/rva":682088,"/size":0,"/vaddr":6443133032,"@id":"__imp_WaitForMultipleObjects"}
 {"/rva":164438,"/size":0,"/vaddr":6442615382,"@id":"_initialize_onexit_table"}
 {"/rva":164450,"/size":0,"/vaddr":6442615394,"@id":"_invalid_parameter_noinfo"}
 {"/procedure_size":43,"/rva":530735,"/size":43,"/vaddr":6442981679,"@id":"`CD3D12Device::SPerQueueTypeData::SPerQueueTypeData'::`1'::dtor$0"}

@@ -1,12 +1,12 @@
 {"/rva":350992,"/size":160,"/vaddr":6442801936,"@id":"??$WritePixel@$0FG@@@YAXPEAEPEBM@Z"}
 {"/rva":321244,"/size":56,"/vaddr":6442772188,"@id":"??1?$_Hash_vec@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@std@@@std@@@std@@QEAA@XZ"}
 {"/rva":663072,"/size":0,"/vaddr":6443114016,"@id":"??_7?$CComObject@VCDXGIFactory@@@ATL@@6BCDestructionNotifier@@@"}
-{"/rva":676160,"/size":0,"/vaddr":6443127104,"@id":"??_7?$TComObject@VCD3D12Device@@@@6BIDXGIDeviceInternal3@@@"}
-{"/rva":678400,"/size":0,"/vaddr":6443129344,"@id":"??_7CD3D12Device@@6BIDXGIDeviceInternal3@@@"}
-{"/rva":711840,"/size":0,"/vaddr":6443162784,"@id":"??_C@_07NGPGBPAM@R8_SINT@"}
-{"/rva":711656,"/size":0,"/vaddr":6443162600,"@id":"??_C@_09EMANKDOD@R8G8_SINT@"}
+{"/rva":676176,"/size":0,"/vaddr":6443127120,"@id":"??_7?$TComObject@VCD3D12Device@@@@6BIDXGIDeviceInternal3@@@"}
+{"/rva":678416,"/size":0,"/vaddr":6443129360,"@id":"??_7CD3D12Device@@6BIDXGIDeviceInternal3@@@"}
+{"/rva":711856,"/size":0,"/vaddr":6443162800,"@id":"??_C@_07NGPGBPAM@R8_SINT@"}
+{"/rva":711672,"/size":0,"/vaddr":6443162616,"@id":"??_C@_09EMANKDOD@R8G8_SINT@"}
 {"/rva":740472,"/size":0,"/vaddr":6443191416,"@id":"??_C@_0BB@HMGGCEBG@Invalid?5argument@"}
-{"/rva":692760,"/size":0,"/vaddr":6443143704,"@id":"??_C@_0BJ@OLGCIBFB@D3DKMTReclaimAllocations@"}
+{"/rva":692776,"/size":0,"/vaddr":6443143720,"@id":"??_C@_0BJ@OLGCIBFB@D3DKMTReclaimAllocations@"}
 {"/rva":736592,"/size":0,"/vaddr":6443187536,"@id":"??_C@_0BK@MDCFFDEG@Failed?5to?5read?5value?5data@"}
 {"/rva":742816,"/size":0,"/vaddr":6443193760,"@id":"??_C@_0EA@EKDDGMOF@No?5return?5context?5was?5supplied?5@"}
 {"/rva":449220,"/size":107,"/vaddr":6442900164,"@id":"?AddUseBuffer@CDXGISwapChain@@KAXPEAUIUnknown@@@Z"}
@@ -21,7 +21,7 @@
 {"/rva":724360,"/size":0,"/vaddr":6443175304,"@id":"EventReportFactory"}
 {"/procedure_size":21,"/rva":156108,"/size":21,"/vaddr":6442607052,"@id":"GetConfigValueFromBuffer"}
 {"/rva":553776,"/size":84,"/vaddr":6443004720,"@id":"SdbpResolveInitSdbPath"}
-{"/rva":682016,"/size":0,"/vaddr":6443132960,"@id":"__imp_ReleaseSRWLockExclusive"}
+{"/rva":682032,"/size":0,"/vaddr":6443132976,"@id":"__imp_ReleaseSRWLockExclusive"}
 {"/rva":166644,"/size":18,"/vaddr":6442617588,"@id":"__imp_load_CreateDCW"}
 {"/rva":164608,"/size":0,"/vaddr":6442615552,"@id":"_o_tolower"}
 {"/procedure_size":40,"/rva":194224,"/size":40,"/vaddr":6442645168,"@id":"`CDXGIFactory::SampleAdapters'::`1'::catch$16"}

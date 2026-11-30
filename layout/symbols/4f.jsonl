@@ -7,7 +7,7 @@
 {"/rva":742904,"/size":0,"/vaddr":6443193848,"@id":"??_C@_0CE@BMLDKOE@SdbpGetStringTableItemFromStrin@"}
 {"/rva":740408,"/size":0,"/vaddr":6443191352,"@id":"??_C@_0CM@LMGNAKPG@Trying?5to?5operate?5on?5non?9list?0?5@"}
 {"/rva":728568,"/size":0,"/vaddr":6443179512,"@id":"??_C@_0O@DDGAJDPF@?4?4?4_STRETCHED@"}
-{"/rva":713464,"/size":0,"/vaddr":6443164408,"@id":"??_C@_0P@GJKFCKDN@ASTC_8X6_FLOAT@"}
+{"/rva":713480,"/size":0,"/vaddr":6443164424,"@id":"??_C@_0P@GJKFCKDN@ASTC_8X6_FLOAT@"}
 {"/rva":770912,"/size":0,"/vaddr":6443221856,"@id":"??_C@_1M@BJJCOFPH@?$AAF?$AAo?$AAu?$AAn?$AAd@"}
 {"/rva":537344,"/size":112,"/vaddr":6442988288,"@id":"?DriverSupportsOverlays@CD3D12Device@@UEAAHXZ"}
 {"/rva":432976,"/size":188,"/vaddr":6442883920,"@id":"?EnumWarpAdapter@CDXGIFactory@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
@@ -18,9 +18,9 @@
 {"/rva":560480,"/size":784,"/vaddr":6443011424,"@id":"SdbpCheckMatchingWildcardFiles"}
 {"/rva":855188,"/size":0,"/vaddr":6443306132,"@id":"__favor"}
 {"/rva":901272,"/size":0,"/vaddr":6443352216,"@id":"__imp_D3DKMTAdjustFullscreenGamma"}
-{"/rva":681224,"/size":0,"/vaddr":6443132168,"@id":"__imp_ResolveDelayLoadedAPI"}
+{"/rva":681240,"/size":0,"/vaddr":6443132184,"@id":"__imp_ResolveDelayLoadedAPI"}
 {"/rva":901176,"/size":0,"/vaddr":6443352120,"@id":"__imp_RoGetMatchingRestrictedErrorInfo"}
-{"/rva":682616,"/size":0,"/vaddr":6443133560,"@id":"__imp__o___stdio_common_vsprintf"}
+{"/rva":682632,"/size":0,"/vaddr":6443133576,"@id":"__imp__o___stdio_common_vsprintf"}
 {"/rva":167936,"/size":18,"/vaddr":6442618880,"@id":"__imp_load_DispatchMessageA"}
 {"/rva":163640,"/size":340,"/vaddr":6442614584,"@id":"__scrt_fastfail"}
 {"/procedure_size":12,"/rva":501983,"/size":12,"/vaddr":6442952927,"@id":"`CDXGIAdapter::RegisterHardwareContentProtectionTeardownStatusEvent'::`1'::dtor$6"}

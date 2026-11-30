@@ -17,10 +17,10 @@
 {"/procedure_size":210,"/rva":107292,"/size":210,"/vaddr":6442558236,"@id":"CLazyModule::InsertSwapChain"}
 {"/rva":562628,"/size":596,"/vaddr":6443013572,"@id":"SdbpGetMatchingTextAttributes"}
 {"/rva":750856,"/size":0,"/vaddr":6443201800,"@id":"_GUID_765a30f3_f624_4c6f_a828_ace948622445"}
-{"/rva":832024,"/size":0,"/vaddr":6443282968,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_dx_dxdbhelper_l1_1_0_dll"}
-{"/rva":683304,"/size":0,"/vaddr":6443134248,"@id":"__imp_RtlAnsiStringToUnicodeString"}
+{"/rva":832104,"/size":0,"/vaddr":6443283048,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_dx_dxdbhelper_l1_1_0_dll"}
+{"/rva":683320,"/size":0,"/vaddr":6443134264,"@id":"__imp_RtlAnsiStringToUnicodeString"}
 {"/rva":173154,"/size":139,"/vaddr":6442624098,"@id":"__imp_load_WriteUserSetting"}
-{"/rva":698352,"/size":0,"/vaddr":6443149296,"@id":"__sz_api_ms_win_rtcore_ntuser_synch_l1_1_0_dll"}
+{"/rva":698368,"/size":0,"/vaddr":6443149312,"@id":"__sz_api_ms_win_rtcore_ntuser_synch_l1_1_0_dll"}
 {"/rva":173852,"/size":0,"/vaddr":6442624796,"@id":"__vcrt_initialize"}
 {"/rva":164488,"/size":12,"/vaddr":6442615432,"@id":"_seh_filter_dll"}
 {"/procedure_size":40,"/rva":197539,"/size":40,"/vaddr":6442648483,"@id":"`CDXGIOutput::CheckOverlaySupport'::`1'::catch$9"}
@@ -30,6 +30,6 @@
 {"/procedure_size":44,"/rva":332429,"/size":44,"/vaddr":6442783373,"@id":"`std::vector<CDestructionNotifier::CallbackRecord,std::allocator<CDestructionNotifier::CallbackRecord> >::_Emplace_reallocate<CDestructionNotifier::CallbackRecord>'::`1'::catch$8"}
 {"/procedure_size":12,"/rva":423985,"/size":12,"/vaddr":6442874929,"@id":"`unique_usecntptr_deleter<IDXGIResource>::operator()'::`1'::dtor$0"}
 {"/procedure_size":181,"/rva":157736,"/size":181,"/vaddr":6442608680,"@id":"wil::details::FeatureImpl<__WilFeatureTraits_Feature_DXGI_VailMPO>::GetCurrentFeatureEnabledState"}
-{"/rva":681400,"/size":0,"/vaddr":6443132344,"@id":"api-ms-win-core-heap-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":681416,"/size":0,"/vaddr":6443132360,"@id":"api-ms-win-core-heap-l1-1-0_NULL_THUNK_DATA"}
 {"/rva":901416,"/size":0,"/vaddr":6443352360,"@id":"api-ms-win-rtcore-ntuser-synch-l1-1-0_NULL_THUNK_DATA_DLA"}
 {"/rva":902160,"/size":0,"/vaddr":6443353104,"@id":"ext-ms-win-ntuser-window-l1-1-0_NULL_THUNK_DATA_DLA"}

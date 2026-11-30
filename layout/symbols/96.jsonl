@@ -1,6 +1,6 @@
 {"/rva":737864,"/size":0,"/vaddr":6443188808,"@id":"??_C@_0BG@IFOMCLGM@Unknown?5file?5encoding@"}
 {"/rva":765656,"/size":0,"/vaddr":6443216600,"@id":"??_C@_0BP@FBDBOKFK@AslpEnvResolveVars?5failed?5?$FL?$CFx?$FN@"}
-{"/rva":690960,"/size":0,"/vaddr":6443141904,"@id":"??_C@_0CA@IKEDNEKH@D3DKMTOpenAdapterFromDeviceName@"}
+{"/rva":690976,"/size":0,"/vaddr":6443141920,"@id":"??_C@_0CA@IKEDNEKH@D3DKMTOpenAdapterFromDeviceName@"}
 {"/rva":732640,"/size":0,"/vaddr":6443183584,"@id":"??_C@_0CO@MNOJOKLH@Passthrough?5only?5supported?5for?5@"}
 {"/rva":532288,"/size":64,"/vaddr":6442983232,"@id":"?AddRef@?$CUseCountedObject@VCD3D12Resource@@@@UEAAKXZ"}
 {"/rva":24528,"/size":0,"/vaddr":6442475472,"@id":"?CreateSurfaceInternalExtended@CDXGISwapChain@@QEAAJPEAUIDXGISwapChainInternal@@PEAUIUseCounted2@@PEBUDXGI_SURFACE_DESC@@IIIIPEAXPEBIPEAPEAUIDXGIResource@@_N@Z"}
@@ -11,12 +11,12 @@
 {"/rva":314736,"/size":32,"/vaddr":6442765680,"@id":"?RecordLog@details@wil@@YAHJ@Z"}
 {"/rva":188832,"/size":32,"/vaddr":6442639776,"@id":"?Release@?$CComObject@VCDXGIAdapter@@@ATL@@WEPI@EAAKXZ"}
 {"/rva":865888,"/size":0,"/vaddr":6443316832,"@id":"?depth@?4??SetLastError@wil@@YAXAEBUFailureInfo@2@@Z@4JC"}
-{"/rva":830936,"/size":0,"/vaddr":6443281880,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_rtcore_gdi_devcaps_l1_1_0_dll"}
-{"/rva":838376,"/size":0,"/vaddr":6443289320,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-crt-runtime-l1-1-0"}
+{"/rva":831016,"/size":0,"/vaddr":6443281960,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_rtcore_gdi_devcaps_l1_1_0_dll"}
+{"/rva":838456,"/size":0,"/vaddr":6443289400,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-crt-runtime-l1-1-0"}
 {"/rva":901872,"/size":0,"/vaddr":6443352816,"@id":"__imp_AttachThreadInput"}
-{"/rva":681392,"/size":0,"/vaddr":6443132336,"@id":"__imp_HeapReAlloc"}
-{"/rva":683160,"/size":0,"/vaddr":6443134104,"@id":"__imp_RtlInitUnicodeString"}
-{"/rva":683296,"/size":0,"/vaddr":6443134240,"@id":"__imp_RtlxAnsiStringToUnicodeSize"}
+{"/rva":681408,"/size":0,"/vaddr":6443132352,"@id":"__imp_HeapReAlloc"}
+{"/rva":683176,"/size":0,"/vaddr":6443134120,"@id":"__imp_RtlInitUnicodeString"}
+{"/rva":683312,"/size":0,"/vaddr":6443134256,"@id":"__imp_RtlxAnsiStringToUnicodeSize"}
 {"/rva":164282,"/size":12,"/vaddr":6442615226,"@id":"_o___std_type_info_destroy_list"}
 {"/procedure_size":12,"/rva":501971,"/size":12,"/vaddr":6442952915,"@id":"`CDXGIAdapter::RegisterHardwareContentProtectionTeardownStatusEvent'::`1'::dtor$0"}
 {"/procedure_size":16,"/rva":192544,"/size":16,"/vaddr":6442643488,"@id":"`CLazyModule::CLazyModule'::`1'::dtor$1"}

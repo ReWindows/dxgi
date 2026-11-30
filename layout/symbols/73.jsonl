@@ -1,8 +1,8 @@
 {"/procedure_size":197,"/rva":423684,"/size":197,"/vaddr":6442874628,"@id":"<lambda_f64cec922c4038b7541aaa25ba1fc1b0>::operator()"}
 {"/rva":345280,"/size":0,"/vaddr":6442796224,"@id":"??$StretchScanline@$0BM@$0FJ@@@YAXPEAEII0II@Z"}
 {"/rva":422328,"/size":0,"/vaddr":6442873272,"@id":"??1?$CComPtr@VCDXGIFactory@@@ATL@@QEAA@XZ"}
-{"/rva":711864,"/size":0,"/vaddr":6443162808,"@id":"??_C@_08ILLALEIN@R1_UNORM@"}
-{"/rva":690000,"/size":0,"/vaddr":6443140944,"@id":"??_C@_0BE@PADOFNGG@VrrOverrideEligible@"}
+{"/rva":711880,"/size":0,"/vaddr":6443162824,"@id":"??_C@_08ILLALEIN@R1_UNORM@"}
+{"/rva":690016,"/size":0,"/vaddr":6443140960,"@id":"??_C@_0BE@PADOFNGG@VrrOverrideEligible@"}
 {"/rva":769832,"/size":0,"/vaddr":6443220776,"@id":"??_C@_0CK@IADOKJDF@AslpFileMappingGetFileKind?5fail@"}
 {"/rva":731280,"/size":0,"/vaddr":6443182224,"@id":"??_C@_0EK@BABOHNAK@Indirect?5FS?5transition?3?5indirec@"}
 {"/rva":308000,"/size":0,"/vaddr":6442758944,"@id":"??_Gbad_array_new_length@std@@UEAAPEAXI@Z"}
@@ -16,7 +16,7 @@
 {"/rva":650620,"/size":180,"/vaddr":6443101564,"@id":"AslpFileVerStringBlockGetValue"}
 {"/procedure_size":64,"/rva":395952,"/size":64,"/vaddr":6442846896,"@id":"Microsoft::WRL::Details::DelegateArgTraits<long (__cdecl Windows::Foundation::ITypedEventHandler_impl<Windows::Foundation::Internal::AggregateType<Windows::UI::Composition::Core::CompositorController *,Windows::UI::Composition::Core::ICompositorController *>,IInspectable *>::*)(Windows::UI::Composition::Core::ICompositorController *,IInspectable *)>::DelegateInvokeHelper<Microsoft::WRL::Implements<Microsoft::WRL::RuntimeClassFlags<2>,Windows::Foundation::ITypedEventHandler<Windows::UI::Composition::Core::CompositorController *,IInspectable *>,Microsoft::WRL::FtmBase>,<lambda_2fb88d9e1efb7a932300a94effb7b3bb> &,-1,Windows::UI::Composition::Core::ICompositorController *,IInspectable *>::`scalar deleting destructor'"}
 {"/rva":180180,"/size":1024,"/vaddr":6442631124,"@id":"SdbpGetManifestedMergeStubAlloc"}
-{"/rva":838336,"/size":0,"/vaddr":6443289280,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-crt-string-l1-1-0"}
-{"/rva":681432,"/size":0,"/vaddr":6443132376,"@id":"__imp_InitializeSListHead"}
+{"/rva":838416,"/size":0,"/vaddr":6443289360,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-crt-string-l1-1-0"}
+{"/rva":681448,"/size":0,"/vaddr":6443132392,"@id":"__imp_InitializeSListHead"}
 {"/rva":172281,"/size":139,"/vaddr":6442623225,"@id":"__imp_load_ConvertStringSecurityDescriptorToSecurityDescriptorW"}
 {"/procedure_size":30,"/rva":199752,"/size":30,"/vaddr":6442650696,"@id":"`CDXGISwapChain::CCreateFullscreenSentinel::~CCreateFullscreenSentinel'::`1'::catch$2"}

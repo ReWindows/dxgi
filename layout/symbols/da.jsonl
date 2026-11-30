@@ -17,13 +17,13 @@
 {"/rva":724280,"/size":0,"/vaddr":6443175224,"@id":"IDXGISwapChain_Present_Start"}
 {"/rva":339180,"/size":168,"/vaddr":6442790124,"@id":"McTemplateU0ppqpt_EtwEventWriteTransfer"}
 {"/rva":556640,"/size":752,"/vaddr":6443007584,"@id":"SdbpCheckMatchingFiles"}
-{"/rva":838416,"/size":0,"/vaddr":6443289360,"@id":"__IMPORT_DESCRIPTOR_ntdll"}
-{"/rva":839076,"/size":0,"/vaddr":6443290020,"@id":"__NULL_IMPORT_DESCRIPTOR"}
-{"/rva":681504,"/size":0,"/vaddr":6443132448,"@id":"__imp_GetModuleFileNameA"}
+{"/rva":838496,"/size":0,"/vaddr":6443289440,"@id":"__IMPORT_DESCRIPTOR_ntdll"}
+{"/rva":839156,"/size":0,"/vaddr":6443290100,"@id":"__NULL_IMPORT_DESCRIPTOR"}
+{"/rva":681520,"/size":0,"/vaddr":6443132464,"@id":"__imp_GetModuleFileNameA"}
 {"/rva":169787,"/size":0,"/vaddr":6442620731,"@id":"__tailMerge_ext_ms_win_rtcore_ntuser_dpi_l1_1_0_dll"}
 {"/procedure_size":30,"/rva":193680,"/size":30,"/vaddr":6442644624,"@id":"`CDXGIFactory::FinalConstruct'::`1'::dtor$2"}
 {"/procedure_size":12,"/rva":442640,"/size":12,"/vaddr":6442893584,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGIIndirectSwapChain>::SetPrivateDataHelper'::`1'::dtor$3"}
 {"/procedure_size":12,"/rva":198622,"/size":12,"/vaddr":6442649566,"@id":"`CMTUseCountedObject<CDXGISwapChainApplicationClass>::CMTUseCountedObject<CDXGISwapChainApplicationClass>'::`1'::dtor$0"}
 {"/procedure_size":12,"/rva":390905,"/size":12,"/vaddr":6442841849,"@id":"`std::_Tree_temp_node<std::allocator<std::_Tree_node<std::pair<_LUID const ,bool>,void *> > >::_Tree_temp_node<std::allocator<std::_Tree_node<std::pair<_LUID const ,bool>,void *> > ><std::piecewise_construct_t const &,std::tuple<_LUID const &>,std::tuple<> >'::`1'::dtor$1"}
 {"/procedure_size":53,"/rva":590777,"/size":53,"/vaddr":6443041721,"@id":"`std::vector<ATL::CComPtr<ID3D12DescriptorHeap>,std::allocator<ATL::CComPtr<ID3D12DescriptorHeap> > >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$0"}
-{"/rva":681568,"/size":0,"/vaddr":6443132512,"@id":"api-ms-win-core-localization-l1-2-0_NULL_THUNK_DATA"}
+{"/rva":681584,"/size":0,"/vaddr":6443132528,"@id":"api-ms-win-core-localization-l1-2-0_NULL_THUNK_DATA"}

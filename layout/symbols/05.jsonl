@@ -1,6 +1,6 @@
 {"/rva":420592,"/size":216,"/vaddr":6442871536,"@id":"??$emplace@AEBUSAdapterDesc@@@?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@QEAA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@USAdapterDesc@@@std@@@std@@@1@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@USAdapterDesc@@@std@@@std@@@1@AEBUSAdapterDesc@@@Z"}
-{"/rva":675704,"/size":0,"/vaddr":6443126648,"@id":"??_7?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@6B@"}
-{"/rva":711152,"/size":0,"/vaddr":6443162096,"@id":"??_C@_0BC@PCMDHHOE@R10G10B10A2_UNORM@"}
+{"/rva":675720,"/size":0,"/vaddr":6443126664,"@id":"??_7?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@6B@"}
+{"/rva":711168,"/size":0,"/vaddr":6443162112,"@id":"??_C@_0BC@PCMDHHOE@R10G10B10A2_UNORM@"}
 {"/rva":741344,"/size":0,"/vaddr":6443192288,"@id":"??_C@_0BJ@HFHDPNEL@SdbpGetSystemSdbFilePath@"}
 {"/rva":736328,"/size":0,"/vaddr":6443187272,"@id":"??_C@_0DL@NEFCFCEC@AslEnvExpandStrings2?5failed?5to?5@"}
 {"/rva":396112,"/size":0,"/vaddr":6442847056,"@id":"??_ECModule@@UEAAPEAXI@Z"}

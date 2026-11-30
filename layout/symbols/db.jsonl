@@ -5,8 +5,8 @@
 {"/rva":742536,"/size":0,"/vaddr":6443193480,"@id":"??_C@_0BO@EDLAABLF@Error?5getting?5ptr?5to?5tag?5data@"}
 {"/rva":742456,"/size":0,"/vaddr":6443193400,"@id":"??_C@_0CG@PDEBNNFA@Buffer?5too?5small?4?5Avail?3?5?$CFd?0?5Ne@"}
 {"/rva":772400,"/size":0,"/vaddr":6443223344,"@id":"??_C@_0DL@MCGFOHLO@AslpFileHasActiveMarkWrapper?5fa@"}
-{"/rva":713104,"/size":0,"/vaddr":6443164048,"@id":"??_C@_0P@GIDGDBAK@ASTC_5X5_UNORM@"}
-{"/rva":699456,"/size":0,"/vaddr":6443150400,"@id":"??_C@_1CC@NCIPMFAO@?$AA?$CF?$AAh?$AAs?$AA?$CI?$AA?$CF?$AAu?$AA?$CJ?$AA?2?$AA?$CF?$AAh?$AAs?$AA?$CB?$AA?$CF?$AAp?$AA?3@"}
+{"/rva":713120,"/size":0,"/vaddr":6443164064,"@id":"??_C@_0P@GIDGDBAK@ASTC_5X5_UNORM@"}
+{"/rva":699472,"/size":0,"/vaddr":6443150416,"@id":"??_C@_1CC@NCIPMFAO@?$AA?$CF?$AAh?$AAs?$AA?$CI?$AA?$CF?$AAu?$AA?$CJ?$AA?2?$AA?$CF?$AAh?$AAs?$AA?$CB?$AA?$CF?$AAp?$AA?3@"}
 {"/rva":11928,"/size":0,"/vaddr":6442462872,"@id":"?GetOutputWindowForBind@CDXGISwapChain@@QEBAPEAUHWND__@@XZ"}
 {"/rva":482856,"/size":200,"/vaddr":6442933800,"@id":"?Set@AutoHRGN@@QEAAAEAV1@PEBUtagRECT@@@Z"}
 {"/rva":866072,"/size":0,"/vaddr":6443317016,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_DXGI_WindowedSwapEffectUpgrade@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_WindowedSwapEffectUpgrade@@@details@3@XZ@4V453@A"}
@@ -16,7 +16,7 @@
 {"/procedure_size":789,"/rva":147072,"/size":789,"/vaddr":6442598016,"@id":"CDXGISwapChain::SetFullscreenState"}
 {"/rva":575024,"/size":120,"/vaddr":6443025968,"@id":"SdbFindFirstTag"}
 {"/rva":175796,"/size":828,"/vaddr":6442626740,"@id":"SdbpCheckApplicationTypeAttributes"}
-{"/rva":682416,"/size":0,"/vaddr":6443133360,"@id":"__imp__o_powf"}
+{"/rva":682432,"/size":0,"/vaddr":6443133376,"@id":"__imp__o_powf"}
 {"/rva":172731,"/size":0,"/vaddr":6442623675,"@id":"__tailMerge_dcomp_dll"}
 {"/rva":173864,"/size":0,"/vaddr":6442624808,"@id":"__vcrt_uninitialize"}
 {"/procedure_size":30,"/rva":501995,"/size":30,"/vaddr":6442952939,"@id":"`CDXGIAdapter::RegisterHardwareContentProtectionTeardownStatusEvent'::`1'::catch$24"}

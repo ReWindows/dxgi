@@ -1,9 +1,9 @@
 {"/rva":420504,"/size":88,"/vaddr":6442871448,"@id":"??$_Uninitialized_move@PEAUSAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@YAPEAUSAdapterDesc@@QEAU1@0PEAU1@AEAV?$allocator@USAdapterDesc@@@0@@Z"}
 {"/rva":358408,"/size":240,"/vaddr":6442809352,"@id":"??0CETWEvent_IDXGIOutput_GetGammaControl@@QEAA@PEAXPEBUDXGI_GAMMA_CONTROL@@@Z"}
 {"/rva":130256,"/size":0,"/vaddr":6442581200,"@id":"??1?$CComPtr@UID3D11On12ResourceInternal@@@ATL@@QEAA@XZ"}
-{"/rva":767688,"/size":0,"/vaddr":6443218632,"@id":"??_C@_0BI@LPPODAJD@Failed?5to?5open?5dir?5?$FL?$CFx?$FN@"}
-{"/rva":693712,"/size":0,"/vaddr":6443144656,"@id":"??_C@_0CC@IOHNCFKB@D3DKMTCreateSynchronizationObje@"}
-{"/rva":773936,"/size":0,"/vaddr":6443224880,"@id":"??_C@_0CE@GMBEPIJD@AslpFileLargeEnsureLargeFileMap@"}
+{"/rva":767608,"/size":0,"/vaddr":6443218552,"@id":"??_C@_0BI@LPPODAJD@Failed?5to?5open?5dir?5?$FL?$CFx?$FN@"}
+{"/rva":693728,"/size":0,"/vaddr":6443144672,"@id":"??_C@_0CC@IOHNCFKB@D3DKMTCreateSynchronizationObje@"}
+{"/rva":774040,"/size":0,"/vaddr":6443224984,"@id":"??_C@_0CE@GMBEPIJD@AslpFileLargeEnsureLargeFileMap@"}
 {"/rva":770776,"/size":0,"/vaddr":6443221720,"@id":"??_C@_0DA@JAHKPBMF@AslpFileMakeStringVersionAttrib@"}
 {"/rva":729864,"/size":0,"/vaddr":6443180808,"@id":"??_C@_0DO@CABHNGJK@CheckMultiplaneOverlaySupportIn@"}
 {"/rva":131632,"/size":0,"/vaddr":6442582576,"@id":"?AddRef@?$CComObject@VCDXGIAdapter@@@ATL@@UEAAKXZ"}
@@ -14,9 +14,9 @@
 {"/rva":855952,"/size":0,"/vaddr":6443306896,"@id":"?g_wil_details_kernelbaseModuleHandle@@3PEAUHINSTANCE__@@EA"}
 {"/rva":865904,"/size":0,"/vaddr":6443316848,"@id":"?s_pfnRtlNtStatusToDosErrorNoTeb@?1??RtlNtStatusToDosErrorNoTeb@details@wil@@YAKJ@Z@4P6AKJ@_EEA"}
 {"/rva":723208,"/size":0,"/vaddr":6443174152,"@id":"EventGetMultiplaneOverlayCaps"}
-{"/rva":830568,"/size":0,"/vaddr":6443281512,"@id":"Feature_MTestUx15__private_descriptor"}
+{"/rva":830600,"/size":0,"/vaddr":6443281544,"@id":"Feature_MTestUx15__private_descriptor"}
 {"/rva":578880,"/size":68,"/vaddr":6443029824,"@id":"SdbpCheckFromVersion"}
-{"/rva":681456,"/size":0,"/vaddr":6443132400,"@id":"__imp_FreeLibrary"}
+{"/rva":681472,"/size":0,"/vaddr":6443132416,"@id":"__imp_FreeLibrary"}
 {"/rva":164270,"/size":0,"/vaddr":6442615214,"@id":"__std_exception_destroy"}
 {"/rva":164318,"/size":0,"/vaddr":6442615262,"@id":"__stdio_common_vswprintf"}
 {"/procedure_size":12,"/rva":544601,"/size":12,"/vaddr":6442995545,"@id":"`CD3D12Device::PresentExtended'::`1'::dtor$3"}

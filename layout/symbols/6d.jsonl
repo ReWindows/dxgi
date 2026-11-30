@@ -25,10 +25,10 @@
 {"/rva":724928,"/size":0,"/vaddr":6443175872,"@id":"EventReportOutput"}
 {"/rva":865064,"/size":0,"/vaddr":6443316008,"@id":"Feature_Mercury_App_Restore__private_featureState"}
 {"/rva":221882,"/size":82,"/vaddr":6442672826,"@id":"SdbGetTagFromTagID"}
-{"/rva":708600,"/size":0,"/vaddr":6443159544,"@id":"_GUID_6f66a9a0_bece_4ee8_b11b_990eb38ed976"}
-{"/rva":682920,"/size":0,"/vaddr":6443133864,"@id":"__imp_?_Xbad_function_call@std@@YAXXZ"}
-{"/rva":683328,"/size":0,"/vaddr":6443134272,"@id":"__imp_LdrResSearchResource"}
-{"/rva":682360,"/size":0,"/vaddr":6443133304,"@id":"__imp__wcsnicmp"}
+{"/rva":708616,"/size":0,"/vaddr":6443159560,"@id":"_GUID_6f66a9a0_bece_4ee8_b11b_990eb38ed976"}
+{"/rva":682936,"/size":0,"/vaddr":6443133880,"@id":"__imp_?_Xbad_function_call@std@@YAXXZ"}
+{"/rva":683344,"/size":0,"/vaddr":6443134288,"@id":"__imp_LdrResSearchResource"}
+{"/rva":682376,"/size":0,"/vaddr":6443133320,"@id":"__imp__wcsnicmp"}
 {"/rva":173311,"/size":18,"/vaddr":6442624255,"@id":"__imp_load_QueryIsPowerSettingsForcingPowerSavingGPUPreference"}
 {"/procedure_size":12,"/rva":448014,"/size":12,"/vaddr":6442898958,"@id":"`<lambda_d254e9632de685c8c421165889285038>::operator()'::`1'::dtor$2"}
 {"/procedure_size":67,"/rva":191424,"/size":67,"/vaddr":6442642368,"@id":"`CDXGIFactory::CreateSwapChainImpl'::`1'::catch$19"}

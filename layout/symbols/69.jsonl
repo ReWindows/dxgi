@@ -6,7 +6,7 @@
 {"/rva":531476,"/size":128,"/vaddr":6442982420,"@id":"??1CFinalReleaseSentinel@?$CUseCountedObject@VCD3D12Fence@@@@QEAA@XZ"}
 {"/rva":531604,"/size":28,"/vaddr":6442982548,"@id":"??1CFinalReleaseSentinel@?$CUseCountedObject@VCD3D12Resource@@@@QEAA@XZ"}
 {"/rva":132176,"/size":32,"/vaddr":6442583120,"@id":"??1CSourceBits@@UEAA@XZ"}
-{"/rva":694512,"/size":0,"/vaddr":6443145456,"@id":"??_C@_0CK@NLBGMFII@D3DKMTGetResourcePresentPrivate@"}
+{"/rva":694528,"/size":0,"/vaddr":6443145472,"@id":"??_C@_0CK@NLBGMFII@D3DKMTGetResourcePresentPrivate@"}
 {"/rva":731736,"/size":0,"/vaddr":6443182680,"@id":"??_C@_0CL@NIMJMAHF@Failed?5to?5take?5indirect?5display@"}
 {"/rva":773584,"/size":0,"/vaddr":6443224528,"@id":"??_C@_0DD@KHMBBCFA@Invalid?5COM?5Descriptor?5virtual?5@"}
 {"/rva":185696,"/size":32,"/vaddr":6442636640,"@id":"?AddRef@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WMI@EAAKXZ"}
@@ -16,12 +16,12 @@
 {"/rva":159104,"/size":144,"/vaddr":6442610048,"@id":"?GetVBlankEvent@CDXGIOutput@@UEAAJPEAPEAX@Z"}
 {"/rva":319104,"/size":28,"/vaddr":6442770048,"@id":"?what@exception@std@@UEBAPEBDXZ"}
 {"/procedure_size":696,"/rva":69520,"/size":696,"/vaddr":6442520464,"@id":"CDXGISwapChain::GetFrameStatisticsDWM"}
-{"/rva":699976,"/size":0,"/vaddr":6443150920,"@id":"CreateDXGIFactory1_Start"}
-{"/rva":700040,"/size":0,"/vaddr":6443150984,"@id":"EventGetFrameStatistics"}
+{"/rva":699992,"/size":0,"/vaddr":6443150936,"@id":"CreateDXGIFactory1_Start"}
+{"/rva":700056,"/size":0,"/vaddr":6443151000,"@id":"EventGetFrameStatistics"}
 {"/rva":167972,"/size":84,"/vaddr":6442618916,"@id":"IsPostMessageAPresent"}
 {"/rva":493724,"/size":300,"/vaddr":6442944668,"@id":"McTemplateU0pqqqqqqqtppu_EtwEventWriteTransfer"}
 {"/rva":901728,"/size":0,"/vaddr":6443352672,"@id":"__imp_StretchBlt"}
-{"/rva":682248,"/size":0,"/vaddr":6443133192,"@id":"__imp_VerQueryValueW"}
-{"/rva":682320,"/size":0,"/vaddr":6443133264,"@id":"__imp__o__register_onexit_function"}
+{"/rva":682264,"/size":0,"/vaddr":6443133208,"@id":"__imp_VerQueryValueW"}
+{"/rva":682336,"/size":0,"/vaddr":6443133280,"@id":"__imp__o__register_onexit_function"}
 {"/procedure_size":30,"/rva":511793,"/size":30,"/vaddr":6442962737,"@id":"`CDXGIIndirectSwapChain::EnsureTextureTableSize'::`1'::catch$12"}
 {"/procedure_size":12,"/rva":341193,"/size":12,"/vaddr":6442792137,"@id":"`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC>'::`1'::dtor$0"}

@@ -2,9 +2,9 @@
 {"/rva":42940,"/size":48,"/vaddr":6442493884,"@id":"??$_Get_size_of_n@$0BI@@std@@YA_K_K@Z"}
 {"/rva":321184,"/size":60,"/vaddr":6442772128,"@id":"??1?$CThreadLock@$0A@@@QEAA@XZ"}
 {"/rva":669752,"/size":0,"/vaddr":6443120696,"@id":"??_7exception@std@@6B@"}
-{"/rva":712848,"/size":0,"/vaddr":6443163792,"@id":"??_C@_0BC@CEPJGAND@R10G10B10X2_SNORM@"}
+{"/rva":712864,"/size":0,"/vaddr":6443163808,"@id":"??_C@_0BC@CEPJGAND@R10G10B10X2_SNORM@"}
 {"/rva":740688,"/size":0,"/vaddr":6443191632,"@id":"??_C@_0BJ@GFHGNMMI@SdbpGetCustomSdbFileName@"}
-{"/rva":692728,"/size":0,"/vaddr":6443143672,"@id":"??_C@_0BJ@NHJIIFGM@D3DKMTDestroyAllocation2@"}
+{"/rva":692744,"/size":0,"/vaddr":6443143688,"@id":"??_C@_0BJ@NHJIIFGM@D3DKMTDestroyAllocation2@"}
 {"/rva":771680,"/size":0,"/vaddr":6443222624,"@id":"??_C@_0CB@KOMIGNHG@AslStringXmlSanitize?5failed?5?$FL?$CFx@"}
 {"/rva":725776,"/size":0,"/vaddr":6443176720,"@id":"??_C@_0DD@GGIPFIDH@QAI?5for?5KMTQAITYPE_CHECKDRIVERU@"}
 {"/rva":731952,"/size":0,"/vaddr":6443182896,"@id":"??_C@_0EH@BEPFFIL@Invalid?5DisplayModeDesc?5and?5Dis@"}
@@ -20,8 +20,8 @@
 {"/rva":855976,"/size":0,"/vaddr":6443306920,"@id":"?g_wil_details_ntdllModuleHandle@@3PEAUHINSTANCE__@@EA"}
 {"/procedure_size":40,"/rva":105664,"/size":40,"/vaddr":6442556608,"@id":"CModule::MaximizedWindowedModeFullscreenEnabled"}
 {"/rva":723544,"/size":0,"/vaddr":6443174488,"@id":"IDXGISwapChainPartner_PresentBuffer_Start"}
-{"/rva":838796,"/size":0,"/vaddr":6443289740,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-sysinfo-l1-1-0"}
-{"/rva":681840,"/size":0,"/vaddr":6443132784,"@id":"__imp_CreateMutexW"}
+{"/rva":838876,"/size":0,"/vaddr":6443289820,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-sysinfo-l1-1-0"}
+{"/rva":681856,"/size":0,"/vaddr":6443132800,"@id":"__imp_CreateMutexW"}
 {"/rva":902344,"/size":0,"/vaddr":6443353288,"@id":"__imp_SetRectRgn"}
 {"/rva":168810,"/size":18,"/vaddr":6442619754,"@id":"__imp_load_GetForegroundWindow"}
 {"/rva":170916,"/size":0,"/vaddr":6442621860,"@id":"__tailMerge_api_ms_win_service_winsvc_l1_1_0_dll"}

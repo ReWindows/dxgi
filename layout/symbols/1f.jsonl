@@ -1,7 +1,7 @@
 {"/rva":349424,"/size":148,"/vaddr":6442800368,"@id":"??$StretchScanline@$0FJ@$0BN@@@YAXPEAEII0II@Z"}
 {"/rva":127424,"/size":32,"/vaddr":6442578368,"@id":"??0SafeHANDLE@@QEAA@XZ"}
 {"/rva":18804,"/size":0,"/vaddr":6442469748,"@id":"??1?$CComPtrBase@UID3D12Object@@@ATL@@QEAA@XZ"}
-{"/rva":712548,"/size":0,"/vaddr":6443163492,"@id":"??_C@_04NDIMDGKB@NV11@"}
+{"/rva":712564,"/size":0,"/vaddr":6443163508,"@id":"??_C@_04NDIMDGKB@NV11@"}
 {"/rva":740576,"/size":0,"/vaddr":6443191520,"@id":"??_C@_1BK@ENGFOGPM@?$AAD?$AAa?$AAt?$AAa?$AAb?$AAa?$AAs?$AAe?$AAT?$AAy?$AAp?$AAe@"}
 {"/rva":185696,"/size":0,"/vaddr":6442636640,"@id":"?AddRef@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WMI@EAAKXZ"}
 {"/rva":512304,"/size":68,"/vaddr":6442963248,"@id":"?FindTableSlot@CDXGIIndirectSwapChain@@AEAA_NPEAUIDXGIResource@@PEAI@Z"}
@@ -14,10 +14,10 @@
 {"/rva":645228,"/size":1527,"/vaddr":6443096172,"@id":"AslpFileGetVersionBlock"}
 {"/rva":635160,"/size":100,"/vaddr":6443086104,"@id":"RtlStringCchCopyA"}
 {"/rva":855552,"/size":0,"/vaddr":6443306496,"@id":"__hmod__api_ms_win_dx_d3dkmt_l1_1_3_dll"}
-{"/rva":681592,"/size":0,"/vaddr":6443132536,"@id":"__imp_GetCurrentProcessId"}
+{"/rva":681608,"/size":0,"/vaddr":6443132552,"@id":"__imp_GetCurrentProcessId"}
 {"/procedure_size":37,"/rva":197496,"/size":37,"/vaddr":6442648440,"@id":"`CDXGIOutput::CheckOverlaySupport'::`1'::catch$8"}
 {"/procedure_size":81,"/rva":462197,"/size":81,"/vaddr":6442913141,"@id":"`CDXGISwapChain::FlipHybridPrimary'::`1'::catch$3"}
 {"/procedure_size":12,"/rva":198374,"/size":12,"/vaddr":6442649318,"@id":"`CDXGISwapChain::PresentFullscreenFlip'::`1'::dtor$0"}
 {"/procedure_size":12,"/rva":399138,"/size":12,"/vaddr":6442850082,"@id":"`CLazyModule::DCompositionInfo::DestroySprite'::`1'::dtor$0"}
 {"/procedure_size":12,"/rva":191152,"/size":12,"/vaddr":6442642096,"@id":"`CreateDXGIFactoryActualImpl2'::`1'::dtor$1"}
-{"/rva":832728,"/size":0,"/vaddr":6443283672,"@id":"ext-ms-win-dx-dxdbhelper-l1-1-2_NULL_THUNK_DATA_DLN"}
+{"/rva":832808,"/size":0,"/vaddr":6443283752,"@id":"ext-ms-win-dx-dxdbhelper-l1-1-2_NULL_THUNK_DATA_DLN"}

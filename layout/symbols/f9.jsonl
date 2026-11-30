@@ -1,9 +1,9 @@
 {"/rva":345696,"/size":276,"/vaddr":6442796640,"@id":"??$StretchScanline@$0FL@$0BI@@@YAXPEAEII0II@Z"}
 {"/rva":152600,"/size":92,"/vaddr":6442603544,"@id":"??0CDXGIModeDesc@@QEAA@AEBUDXGI_MODE_DESC1@@@Z"}
-{"/rva":712556,"/size":0,"/vaddr":6443163500,"@id":"??_C@_04CCBKNABH@AI44@"}
+{"/rva":712572,"/size":0,"/vaddr":6443163516,"@id":"??_C@_04CCBKNABH@AI44@"}
 {"/rva":735064,"/size":0,"/vaddr":6443186008,"@id":"??_C@_05BMGBEOOC@?$CFs?2?$CFs@"}
-{"/rva":711472,"/size":0,"/vaddr":6443162416,"@id":"??_C@_08DOAILHPA@R32_UINT@"}
-{"/rva":711048,"/size":0,"/vaddr":6443161992,"@id":"??_C@_0BF@BPLGFNGE@D32_FLOAT_S8X24_UINT@"}
+{"/rva":711488,"/size":0,"/vaddr":6443162432,"@id":"??_C@_08DOAILHPA@R32_UINT@"}
+{"/rva":711064,"/size":0,"/vaddr":6443162008,"@id":"??_C@_0BF@BPLGFNGE@D32_FLOAT_S8X24_UINT@"}
 {"/rva":735888,"/size":0,"/vaddr":6443186832,"@id":"??_C@_0FK@ENLKOOIG@Shim?5Exception?5?$CF?$CDx?5in?5module?5?$CC?$CF@"}
 {"/rva":734624,"/size":0,"/vaddr":6443185568,"@id":"??_C@_1CI@LPELOEIL@?$AAI?$AAn?$AAt?$AAe?$AAr?$AAn?$AAa?$AAl?$AA?5?$AAD?$AAX?$AAG?$AAI?$AA?5?$AAF@"}
 {"/rva":48536,"/size":0,"/vaddr":6442499480,"@id":"?CreateDXGIFactoryImpl@@YAJIPEAPEAUIDXGIFactory1@@@Z"}
@@ -14,7 +14,7 @@
 {"/procedure_size":386,"/rva":25740,"/size":386,"/vaddr":6442476684,"@id":"CDXGIUseCountedObjectImpl<ILockOwner,IDXGISwapChain4>::SetPrivateDataHelper"}
 {"/procedure_size":630,"/rva":135136,"/size":630,"/vaddr":6442586080,"@id":"FindOutputCounts"}
 {"/procedure_size":1553,"/rva":433376,"/size":1553,"/vaddr":6442884320,"@id":"FullscreenWatchdogThreadWorker"}
-{"/rva":691600,"/size":0,"/vaddr":6443142544,"@id":"_GUID_db6f6ddb_ac77_4e88_8253_819df9bbf140"}
+{"/rva":691616,"/size":0,"/vaddr":6443142560,"@id":"_GUID_db6f6ddb_ac77_4e88_8253_819df9bbf140"}
 {"/rva":855272,"/size":0,"/vaddr":6443306216,"@id":"__hmod__ext_ms_win_rtcore_ntuser_sysparams_l1_1_0_dll"}
 {"/rva":183280,"/size":32,"/vaddr":6442634224,"@id":"_guard_xfg_dispatch_icall_nop"}
 {"/procedure_size":16,"/rva":546613,"/size":16,"/vaddr":6442997557,"@id":"`CD3D12Resource::CD3D12Resource'::`1'::dtor$0"}

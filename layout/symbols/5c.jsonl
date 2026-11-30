@@ -4,7 +4,7 @@
 {"/rva":5276,"/size":0,"/vaddr":6442456220,"@id":"??1?$CComPtrBase@UID3D12LifetimeTracker@@@ATL@@QEAA@XZ"}
 {"/rva":118888,"/size":0,"/vaddr":6442569832,"@id":"??1CModule@@UEAA@XZ"}
 {"/rva":740736,"/size":0,"/vaddr":6443191680,"@id":"??_C@_0BN@IGBCHOAA@RtlStringCchCatW?5failed?5?$FL?$CFx?$FN@"}
-{"/rva":711608,"/size":0,"/vaddr":6443162552,"@id":"??_C@_0L@KENAKLPD@R8G8_UNORM@"}
+{"/rva":711624,"/size":0,"/vaddr":6443162568,"@id":"??_C@_0L@KENAKLPD@R8G8_UNORM@"}
 {"/rva":132912,"/size":16,"/vaddr":6442583856,"@id":"??_FAutoHRGN@@QEAAXXZ"}
 {"/rva":219392,"/size":198,"/vaddr":6442670336,"@id":"?AcquireBuffer@CDXGIIndirectSwapChain@@UEAAJPEAIPEAPEAUIDXGIResource@@@Z"}
 {"/rva":185728,"/size":32,"/vaddr":6442636672,"@id":"?AddRef@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WNA@EAAKXZ"}
@@ -21,10 +21,10 @@
 {"/rva":865880,"/size":0,"/vaddr":6443316824,"@id":"?g_moduleFailureReportFlags@wil@@3W4WilFailureReportFlags@@A"}
 {"/rva":632168,"/size":492,"/vaddr":6443083112,"@id":"AslRegistryGetString"}
 {"/procedure_size":59,"/rva":210456,"/size":59,"/vaddr":6442661400,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2147942487>,Valid<2147942414>,Valid<2289696770>,Valid<2289696802>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,`CDXGIAdapter::EnumOutputs2'::`2'::SAPIETWHelper>::operator="}
-{"/rva":699992,"/size":0,"/vaddr":6443150936,"@id":"IDXGISwapChain_GetBuffer_Stop"}
+{"/rva":700008,"/size":0,"/vaddr":6443150952,"@id":"IDXGISwapChain_GetBuffer_Stop"}
 {"/rva":901360,"/size":0,"/vaddr":6443352304,"@id":"__imp_D3DKMTSetProperties"}
-{"/rva":774664,"/size":0,"/vaddr":6443225608,"@id":"__real@5f000000"}
-{"/rva":697920,"/size":0,"/vaddr":6443148864,"@id":"__sz_ext_ms_win_ntuser_keyboard_l1_1_0_dll"}
+{"/rva":774656,"/size":0,"/vaddr":6443225600,"@id":"__real@5f000000"}
+{"/rva":697936,"/size":0,"/vaddr":6443148880,"@id":"__sz_ext_ms_win_ntuser_keyboard_l1_1_0_dll"}
 {"/procedure_size":43,"/rva":534134,"/size":43,"/vaddr":6442985078,"@id":"`CD3D12Device::Convert'::`1'::catch$1"}
 {"/rva":183184,"/size":12,"/vaddr":6442634128,"@id":"memchr"}
 {"/procedure_size":64,"/rva":30612,"/size":64,"/vaddr":6442481556,"@id":"std::_Hash<std::_Umap_traits<SGuid,CPrivateData,std::_Uhash_compare<SGuid,std::hash<SGuid>,std::equal_to<SGuid> >,std::allocator<std::pair<SGuid const ,CPrivateData> >,0> >::_Insert_new_node_before"}

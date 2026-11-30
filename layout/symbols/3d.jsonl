@@ -1,6 +1,6 @@
 {"/rva":526632,"/size":320,"/vaddr":6442977576,"@id":"??$_Sort_unchecked@PEAU?$pair@PEBUSAdapterDesc@@I@std@@VAdapterPerfSorter@@@std@@YAXPEAU?$pair@PEBUSAdapterDesc@@I@0@0_JVAdapterPerfSorter@@@Z"}
 {"/rva":530920,"/size":160,"/vaddr":6442981864,"@id":"??1?$CUseCountedObject@VCD3D12Fence@@@@UEAA@XZ"}
-{"/rva":694736,"/size":0,"/vaddr":6443145680,"@id":"??_C@_0CA@EBEJMAOC@GetRealPtrPtrCreateDXGIFactory2@"}
+{"/rva":694752,"/size":0,"/vaddr":6443145696,"@id":"??_C@_0CA@EBEJMAOC@GetRealPtrPtrCreateDXGIFactory2@"}
 {"/rva":729280,"/size":0,"/vaddr":6443180224,"@id":"??_C@_0FA@HDHAOAHK@GetContainedOutputHwnd?5called?5w@"}
 {"/rva":592388,"/size":140,"/vaddr":6443043332,"@id":"?CheckSupport@CHDRConverterDx12@@SAJPEAUIUnknown@@@Z"}
 {"/rva":583952,"/size":252,"/vaddr":6443034896,"@id":"?Convert@CHDRConverter@@UEAAJPEAUIUnknown@@PEAUID3D12CommandQueue@@PEAUIDXGIResource@@II2@Z"}
@@ -15,7 +15,7 @@
 {"/rva":865648,"/size":0,"/vaddr":6443316592,"@id":"?g_ShimmedAppCompatStringBufferLength@@3_KA"}
 {"/procedure_size":1053,"/rva":149532,"/size":1053,"/vaddr":6442600476,"@id":"CDXGIOutput::GetDwmDescImpl"}
 {"/rva":216480,"/size":128,"/vaddr":6442667424,"@id":"McTemplateU0pq_EtwEventWriteTransfer"}
-{"/rva":838776,"/size":0,"/vaddr":6443289720,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-profile-l1-1-0"}
+{"/rva":838856,"/size":0,"/vaddr":6443289800,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-profile-l1-1-0"}
 {"/rva":902200,"/size":0,"/vaddr":6443353144,"@id":"__imp_GetAncestor"}
 {"/rva":902048,"/size":0,"/vaddr":6443352992,"@id":"__imp_SetWindowPos"}
 {"/procedure_size":58,"/rva":194544,"/size":58,"/vaddr":6442645488,"@id":"`CDXGIFactory::EnumAdapterImpl'::`1'::catch$25"}

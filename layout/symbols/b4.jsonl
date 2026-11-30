@@ -2,10 +2,10 @@
 {"/rva":591036,"/size":64,"/vaddr":6443041980,"@id":"??$_Uninitialized_move@PEAV?$unique_ptr@VCRenderPassQuad@RenderPassDx12@@U?$default_delete@VCRenderPassQuad@RenderPassDx12@@@std@@@std@@V?$allocator@V?$unique_ptr@VCRenderPassQuad@RenderPassDx12@@U?$default_delete@VCRenderPassQuad@RenderPassDx12@@@std@@@std@@@2@@std@@YAPEAV?$unique_ptr@VCRenderPassQuad@RenderPassDx12@@U?$default_delete@VCRenderPassQuad@RenderPassDx12@@@std@@@0@QEAV10@0PEAV10@AEAV?$allocator@V?$unique_ptr@VCRenderPassQuad@RenderPassDx12@@U?$default_delete@VCRenderPassQuad@RenderPassDx12@@@std@@@std@@@0@@Z"}
 {"/rva":5276,"/size":0,"/vaddr":6442456220,"@id":"??1?$CComPtrBase@UID3D12DebugDeviceInternal@@@ATL@@QEAA@XZ"}
 {"/rva":5276,"/size":0,"/vaddr":6442456220,"@id":"??1?$CComPtrBase@UID3D12GraphicsCommandList@@@ATL@@QEAA@XZ"}
-{"/rva":690704,"/size":0,"/vaddr":6443141648,"@id":"??_C@_0BK@DCIDCCLM@D3DKMTDestroyDCFromMemory@"}
-{"/rva":705872,"/size":0,"/vaddr":6443156816,"@id":"??_C@_0BM@DKMICFPO@SdbpFindFirstNamedTagHelper@"}
+{"/rva":690720,"/size":0,"/vaddr":6443141664,"@id":"??_C@_0BK@DCIDCCLM@D3DKMTDestroyDCFromMemory@"}
+{"/rva":705888,"/size":0,"/vaddr":6443156832,"@id":"??_C@_0BM@DKMICFPO@SdbpFindFirstNamedTagHelper@"}
 {"/rva":736744,"/size":0,"/vaddr":6443187688,"@id":"??_C@_0BM@HFKENLAH@Unknown?5registry?5value?5type@"}
-{"/rva":710992,"/size":0,"/vaddr":6443161936,"@id":"??_C@_0M@EIENNJIE@R32G32_UINT@"}
+{"/rva":711008,"/size":0,"/vaddr":6443161952,"@id":"??_C@_0M@EIENNJIE@R32G32_UINT@"}
 {"/rva":735088,"/size":0,"/vaddr":6443186032,"@id":"??_C@_1CO@KLBOBOJN@?$AA_?$AA_?$AAD?$AA3?$AAD?$AAV?$AAi?$AAs?$AAu?$AAa?$AAl?$AAP?$AAr?$AAo?$AAx@"}
 {"/rva":852328,"/size":0,"/vaddr":6443303272,"@id":"??_R0?AVexception@std@@@8"}
 {"/rva":385216,"/size":0,"/vaddr":6442836160,"@id":"?QueryInterface@?$CDXGIIUnknownNotifier@VCDXGISwapChain@@VCDXGIFactory@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
@@ -20,5 +20,5 @@
 {"/rva":723496,"/size":0,"/vaddr":6443174440,"@id":"EventResizeBuffersStop"}
 {"/rva":725368,"/size":0,"/vaddr":6443176312,"@id":"WNF_DX_SDR_WHITE_LEVEL_CHANGED"}
 {"/rva":902232,"/size":0,"/vaddr":6443353176,"@id":"__imp_GetWindowLongPtrA"}
-{"/rva":683664,"/size":0,"/vaddr":6443134608,"@id":"__xp_a"}
+{"/rva":683680,"/size":0,"/vaddr":6443134624,"@id":"__xp_a"}
 {"/rva":164258,"/size":12,"/vaddr":6442615202,"@id":"_o___std_exception_copy"}

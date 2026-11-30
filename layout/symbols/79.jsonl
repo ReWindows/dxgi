@@ -2,7 +2,7 @@
 {"/rva":110096,"/size":0,"/vaddr":6442561040,"@id":"??0?$SPresentArgsCore@UCDXGISwapChainWrapper@@@@QEAA@PEAUCDXGISwapChainWrapper@@W4EPresentEntryPoint@@USPresentFlags@@I@Z"}
 {"/rva":581200,"/size":172,"/vaddr":6443032144,"@id":"??0CHDRConverter@@QEAA@XZ"}
 {"/rva":149352,"/size":0,"/vaddr":6442600296,"@id":"??1CCreateFullscreenSentinel@CDXGISwapChain@@QEAA@XZ"}
-{"/rva":692552,"/size":0,"/vaddr":6443143496,"@id":"??_C@_0BI@IHIPINJM@D3DKMTReleaseKeyedMutex@"}
+{"/rva":692568,"/size":0,"/vaddr":6443143512,"@id":"??_C@_0BI@IHIPINJM@D3DKMTReleaseKeyedMutex@"}
 {"/rva":308000,"/size":0,"/vaddr":6442758944,"@id":"??_Gbad_alloc@std@@UEAAPEAXI@Z"}
 {"/rva":128900,"/size":60,"/vaddr":6442579844,"@id":"?FreeProcessHeap@details@wil@@YAXPEAX@Z"}
 {"/rva":441040,"/size":96,"/vaddr":6442891984,"@id":"?QueryInterface@CLockOwner@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
@@ -11,10 +11,10 @@
 {"/rva":483540,"/size":92,"/vaddr":6442934484,"@id":"?SetBufferDesc@ProxyFlipInfo@CDXGISwapChain@@QEAAXAEBUBACK_BUFFER_DESC@@@Z"}
 {"/rva":852128,"/size":0,"/vaddr":6443303072,"@id":"?data@?$_CComChainData@V?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput6@@@@V?$CDXGIDeviceSubObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput6@@@@@ATL@@2U_ATL_CHAINDATA@2@A"}
 {"/rva":724600,"/size":0,"/vaddr":6443175544,"@id":"WNF_DX_GPM_TARGET"}
-{"/rva":695440,"/size":0,"/vaddr":6443146384,"@id":"_GUID_fc4f7700_8c88_43fb_aa4f_44c4a584dc19"}
-{"/rva":682456,"/size":0,"/vaddr":6443133400,"@id":"__imp___current_exception_context"}
+{"/rva":695456,"/size":0,"/vaddr":6443146400,"@id":"_GUID_fc4f7700_8c88_43fb_aa4f_44c4a584dc19"}
+{"/rva":682472,"/size":0,"/vaddr":6443133416,"@id":"__imp___current_exception_context"}
 {"/rva":168630,"/size":18,"/vaddr":6442619574,"@id":"__imp_load_IsWindowVisible"}
-{"/rva":696112,"/size":0,"/vaddr":6443147056,"@id":"__sz_ext_ms_win_ntuser_rectangle_ext_l1_1_0_dll"}
+{"/rva":696128,"/size":0,"/vaddr":6443147072,"@id":"__sz_ext_ms_win_ntuser_rectangle_ext_l1_1_0_dll"}
 {"/rva":170445,"/size":0,"/vaddr":6442621389,"@id":"__tailMerge_api_ms_win_dx_d3dkmt_l1_1_7_dll"}
 {"/procedure_size":34,"/rva":446540,"/size":34,"/vaddr":6442897484,"@id":"`CDXGISwapChain::GetSourceSize'::`2'::SAPIETWHelper::~SAPIETWHelper"}
 {"/procedure_size":42,"/rva":10860,"/size":42,"/vaddr":6442461804,"@id":"wil::details::WilApi_UnsubscribeFeatureStateChangeNotification"}

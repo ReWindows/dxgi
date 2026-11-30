@@ -4,8 +4,8 @@
 {"/rva":607048,"/size":68,"/vaddr":6443057992,"@id":"??4?$unique_refcntptr@UID3D11PixelShader@@$0A@@@QEAAPEAUID3D11PixelShader@@AEAV?$CComPtr@UID3D11PixelShader@@@ATL@@@Z"}
 {"/rva":773432,"/size":0,"/vaddr":6443224376,"@id":"??_C@_0CA@ECIAAMCP@AslpFileGetChecksum?5failed?5?$FL?$CFx?$FN@"}
 {"/rva":743768,"/size":0,"/vaddr":6443194712,"@id":"??_C@_0DL@BADHBGPO@RtlDosPathNameToNtPathName_U_Wi@"}
-{"/rva":712176,"/size":0,"/vaddr":6443163120,"@id":"??_C@_0N@CNECHDLM@B5G6R5_UNORM@"}
-{"/rva":712368,"/size":0,"/vaddr":6443163312,"@id":"??_C@_0O@IGGGPHEM@BC6H_TYPELESS@"}
+{"/rva":712192,"/size":0,"/vaddr":6443163136,"@id":"??_C@_0N@CNECHDLM@B5G6R5_UNORM@"}
+{"/rva":712384,"/size":0,"/vaddr":6443163328,"@id":"??_C@_0O@IGGGPHEM@BC6H_TYPELESS@"}
 {"/rva":722952,"/size":0,"/vaddr":6443173896,"@id":"??_C@_1CA@FACHHHED@?$AAD?$AAX?$AAE?$AAn?$AAa?$AAb?$AAl?$AAe?$AAC?$AAa?$AAp?$AAt?$AAu?$AAr?$AAe@"}
 {"/rva":88572,"/size":0,"/vaddr":6442539516,"@id":"?GetDirectFlipAddRefedOutput@CDXGISwapChain@@IEAA?AV?$CComPtr@UIDXGIOutput@@@ATL@@XZ"}
 {"/rva":129992,"/size":0,"/vaddr":6442580936,"@id":"?GetSize@UsageIndexProperty@details_abi@wil@@QEBA_KXZ"}
@@ -19,11 +19,11 @@
 {"/rva":175588,"/size":104,"/vaddr":6442626532,"@id":"Feature_Mercury_App_Restore__private_IsEnabled"}
 {"/rva":723384,"/size":0,"/vaddr":6443174328,"@id":"IDXGIOutput_GetFrameStatistics_Stop"}
 {"/rva":562320,"/size":160,"/vaddr":6443013264,"@id":"SdbpCheckSdbCapability"}
-{"/rva":681968,"/size":0,"/vaddr":6443132912,"@id":"__imp_CreateEventExW"}
+{"/rva":681984,"/size":0,"/vaddr":6443132928,"@id":"__imp_CreateEventExW"}
 {"/rva":902016,"/size":0,"/vaddr":6443352960,"@id":"__imp_UnhookWindowsHookEx"}
 {"/rva":168612,"/size":18,"/vaddr":6442619556,"@id":"__imp_load_GetWindow"}
-{"/rva":774624,"/size":0,"/vaddr":6443225568,"@id":"__real@41f80000"}
+{"/rva":774616,"/size":0,"/vaddr":6443225560,"@id":"__real@41f80000"}
 {"/rva":161800,"/size":28,"/vaddr":6442612744,"@id":"__scrt_dllmain_crt_thread_detach"}
-{"/rva":698464,"/size":0,"/vaddr":6443149408,"@id":"__sz_api_ms_win_dx_d3dkmt_l1_1_7_dll"}
+{"/rva":698480,"/size":0,"/vaddr":6443149424,"@id":"__sz_api_ms_win_dx_d3dkmt_l1_1_7_dll"}
 {"/procedure_size":12,"/rva":199860,"/size":12,"/vaddr":6442650804,"@id":"`CDXGIOutput::GetDwmDescImpl'::`1'::dtor$1"}
 {"/procedure_size":25,"/rva":4112,"/size":25,"/vaddr":6442455056,"@id":"wil::details::`dynamic initializer for 'g_enabledStateManager''"}

@@ -2,19 +2,19 @@
 {"/rva":5276,"/size":0,"/vaddr":6442456220,"@id":"??1?$CComPtrBase@VCDXGIBaseAdapter@@@ATL@@QEAA@XZ"}
 {"/rva":321472,"/size":12,"/vaddr":6442772416,"@id":"??1SafeHANDLE@@QEAA@XZ"}
 {"/rva":736704,"/size":0,"/vaddr":6443187648,"@id":"??_C@_0CI@NHLCACFB@Failed?5to?5get?5TAG_REG_VALUE_DAT@"}
-{"/rva":705680,"/size":0,"/vaddr":6443156624,"@id":"??_C@_0DB@MIELKBEF@RtlStringCchCatW?5failed?5to?5cat?5@"}
-{"/rva":704544,"/size":0,"/vaddr":6443155488,"@id":"??_C@_0DF@IPNAMCOL@AslRegistryGetKey?5failed?5to?5ope@"}
+{"/rva":705696,"/size":0,"/vaddr":6443156640,"@id":"??_C@_0DB@MIELKBEF@RtlStringCchCatW?5failed?5to?5cat?5@"}
+{"/rva":704560,"/size":0,"/vaddr":6443155504,"@id":"??_C@_0DF@IPNAMCOL@AslRegistryGetKey?5failed?5to?5ope@"}
 {"/rva":19888,"/size":136,"/vaddr":6442470832,"@id":"?New@?$CDXGIIUnknownNotifier@VCDXGISwapChain@@VCDXGIFactory@@@@SAPEAV1@PEAVCDXGISwapChain@@PEAVCDXGIFactory@@P6AX10@Z@Z"}
 {"/rva":183888,"/size":32,"/vaddr":6442634832,"@id":"?Release@?$CComObject@VCDXGIOutputDuplication@@@ATL@@W7EAAKXZ"}
 {"/rva":335908,"/size":100,"/vaddr":6442786852,"@id":"?Retrieve@CPrivateData@@QEBAXPEAX@Z"}
 {"/rva":853704,"/size":0,"/vaddr":6443304648,"@id":"?_OptionsStorage@?1??__local_stdio_scanf_options@@9@4_KA"}
 {"/rva":639940,"/size":136,"/vaddr":6443090884,"@id":"AslFileFreeAttributes"}
 {"/procedure_size":165,"/rva":110096,"/size":165,"/vaddr":6442561040,"@id":"SPresentArgsCore<CDXGISwapChainWrapper>::SPresentArgsCore<CDXGISwapChainWrapper>"}
-{"/rva":689224,"/size":0,"/vaddr":6443140168,"@id":"__guard_iat_table"}
+{"/rva":689240,"/size":0,"/vaddr":6443140184,"@id":"__guard_iat_table"}
 {"/rva":902088,"/size":0,"/vaddr":6443353032,"@id":"__imp_GetWindowRect"}
 {"/rva":161752,"/size":48,"/vaddr":6442612696,"@id":"__scrt_dllmain_crt_thread_attach"}
 {"/rva":166412,"/size":0,"/vaddr":6442617356,"@id":"__tailMerge_ext_ms_win_gdi_dc_create_l1_1_0_dll"}
 {"/procedure_size":34,"/rva":446380,"/size":34,"/vaddr":6442897324,"@id":"`CDXGISwapChain::GetLastPresentCount'::`2'::SAPIETWHelper::~SAPIETWHelper"}
 {"/procedure_size":12,"/rva":191737,"/size":12,"/vaddr":6442642681,"@id":"`CDXGISwapChain::InitBufferConverter'::`1'::dtor$1"}
 {"/procedure_size":213,"/rva":136844,"/size":213,"/vaddr":6442587788,"@id":"std::map<_LUID,int,std::less<_LUID>,std::allocator<std::pair<_LUID const ,int> > >::_Try_emplace<_LUID const &>"}
-{"/rva":682256,"/size":0,"/vaddr":6443133200,"@id":"api-ms-win-core-version-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":682272,"/size":0,"/vaddr":6443133216,"@id":"api-ms-win-core-version-l1-1-0_NULL_THUNK_DATA"}

@@ -3,10 +3,10 @@
 {"/rva":529192,"/size":218,"/vaddr":6442980136,"@id":"??0?$CUseCountedObject@VCD3D12Fence@@@@QEAA@PEAXAEBUTConstructorArgs@CD3D12Fence@@PEAUILockOwner@@AEBU_GUID@@PEAPEAX@Z"}
 {"/rva":127424,"/size":0,"/vaddr":6442578368,"@id":"??0?$unique_usecntptr@UIDXGIResource@@@@QEAA@XZ"}
 {"/rva":89120,"/size":0,"/vaddr":6442540064,"@id":"??1?$CComPtr@UIServiceProvider@@@ATL@@QEAA@XZ"}
-{"/rva":711752,"/size":0,"/vaddr":6443162696,"@id":"??_C@_09IKKAMJEF@R16_SNORM@"}
+{"/rva":711768,"/size":0,"/vaddr":6443162712,"@id":"??_C@_09IKKAMJEF@R16_SNORM@"}
 {"/rva":739816,"/size":0,"/vaddr":6443190760,"@id":"??_C@_0BC@OLOFFDGE@SdbOpenDatabaseEx@"}
 {"/rva":742664,"/size":0,"/vaddr":6443193608,"@id":"??_C@_0BI@LALNJILA@Error?5getting?5StringRef@"}
-{"/rva":690992,"/size":0,"/vaddr":6443141936,"@id":"??_C@_0CA@FOMLPMJB@D3DKMTWaitForVerticalBlankEvent@"}
+{"/rva":691008,"/size":0,"/vaddr":6443141952,"@id":"??_C@_0CA@FOMLPMJB@D3DKMTWaitForVerticalBlankEvent@"}
 {"/rva":773392,"/size":0,"/vaddr":6443224336,"@id":"??_C@_0CD@DBMMOIOF@AslpFileGetCrcChecksum?5failed?5?$FL@"}
 {"/rva":772504,"/size":0,"/vaddr":6443223448,"@id":"??_C@_0CJ@OLKHAPFK@AslpFileHasActiveMarkWrapper?5fa@"}
 {"/rva":740808,"/size":0,"/vaddr":6443191752,"@id":"??_C@_1BE@MMECJMEH@?$AA?2?$AAA?$AAp?$AAp?$AAP?$AAa?$AAt?$AAc?$AAh@"}
@@ -21,11 +21,11 @@
 {"/rva":161484,"/size":116,"/vaddr":6442612428,"@id":"?__ArrayUnwind@@YAXPEAX_K1P6AX0@Z@Z"}
 {"/rva":724184,"/size":0,"/vaddr":6443175128,"@id":"EventSetHardwareProtection"}
 {"/rva":865696,"/size":0,"/vaddr":6443316640,"@id":"Feature_MTestUx14__private_reporting"}
-{"/rva":671664,"/size":0,"/vaddr":6443122608,"@id":"Feature_Mercury_App_Backup_Shared__private_requiresFeatures"}
+{"/rva":671680,"/size":0,"/vaddr":6443122624,"@id":"Feature_Mercury_App_Backup_Shared__private_requiresFeatures"}
 {"/rva":725320,"/size":0,"/vaddr":6443176264,"@id":"IDXGIOutput_SetGammaControl_Start"}
 {"/procedure_size":37,"/rva":23828,"/size":37,"/vaddr":6442474772,"@id":"InvertSwapEffect"}
 {"/rva":404560,"/size":12,"/vaddr":6442855504,"@id":"PIXGetCaptureState"}
-{"/rva":682640,"/size":0,"/vaddr":6443133584,"@id":"__imp__o___stdio_common_vsnprintf_s"}
+{"/rva":682656,"/size":0,"/vaddr":6443133600,"@id":"__imp__o___stdio_common_vsnprintf_s"}
 {"/rva":173864,"/size":0,"/vaddr":6442624808,"@id":"__scrt_stub_for_acrt_uninitialize"}
 {"/procedure_size":40,"/rva":534384,"/size":40,"/vaddr":6442985328,"@id":"`CD3D12Device::CreateFence'::`1'::catch$6"}
 {"/procedure_size":30,"/rva":539132,"/size":30,"/vaddr":6442990076,"@id":"`CD3D12Device::GetCaps'::`1'::catch$6"}

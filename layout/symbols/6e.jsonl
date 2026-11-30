@@ -6,9 +6,9 @@
 {"/rva":663816,"/size":0,"/vaddr":6443114760,"@id":"??_7?$CComObject@VCDXGIOutput@@@ATL@@6BIDXGIOutputDWM@@@"}
 {"/rva":738136,"/size":0,"/vaddr":6443189080,"@id":"??_C@_0BF@OIHNIAP@SdbpCheckMatchingDir@"}
 {"/rva":735040,"/size":0,"/vaddr":6443185984,"@id":"??_C@_0BG@KGAIEIAH@MostRecentApplication@"}
-{"/rva":691256,"/size":0,"/vaddr":6443142200,"@id":"??_C@_0CE@HJAFEAFG@D3DKMTSetSyncRefreshCountWaitTa@"}
+{"/rva":691272,"/size":0,"/vaddr":6443142216,"@id":"??_C@_0CE@HJAFEAFG@D3DKMTSetSyncRefreshCountWaitTa@"}
 {"/rva":737736,"/size":0,"/vaddr":6443188680,"@id":"??_C@_0CF@OMCJMENO@Failed?5to?5resolve?5matching?5text@"}
-{"/rva":702080,"/size":0,"/vaddr":6443153024,"@id":"??_C@_0CP@JNHEEE@Hybrid?5FS?5present?3?5iGPU?5removed@"}
+{"/rva":702096,"/size":0,"/vaddr":6443153040,"@id":"??_C@_0CP@JNHEEE@Hybrid?5FS?5present?3?5iGPU?5removed@"}
 {"/rva":714480,"/size":0,"/vaddr":6443165424,"@id":"??_R4bad_array_new_length@std@@6B@"}
 {"/rva":12176,"/size":0,"/vaddr":6442463120,"@id":"?CheckFeatureSupport@CDXGIFactory@@UEAAJW4DXGI_FEATURE@@PEAXI@Z"}
 {"/rva":452716,"/size":391,"/vaddr":6442903660,"@id":"?Convert@CDXGISwapChainWrapper@@QEAAXPEAUIDXGIResource@@0PEAUISwapChainBufferConverter@@@Z"}
@@ -22,11 +22,11 @@
 {"/procedure_size":43,"/rva":107552,"/size":43,"/vaddr":6442558496,"@id":"CDXGISwapChain::IsCompositionBinding"}
 {"/rva":175692,"/size":104,"/vaddr":6442626636,"@id":"Feature_Servicing_MercuryNewSdbTagsForBackup__private_IsEnabled"}
 {"/rva":166560,"/size":84,"/vaddr":6442617504,"@id":"IsCreateDCWPresent"}
-{"/rva":710144,"/size":0,"/vaddr":6443161088,"@id":"Microsoft_Windows_DXGILevels"}
+{"/rva":710160,"/size":0,"/vaddr":6443161104,"@id":"Microsoft_Windows_DXGILevels"}
 {"/rva":725496,"/size":0,"/vaddr":6443176440,"@id":"_GUID_05008617_fbfd_4051_a790_144884b4f6a9"}
 {"/rva":744704,"/size":0,"/vaddr":6443195648,"@id":"_GUID_a737fca6_9e73_48f0_a04d_6075c44d6ef4"}
-{"/rva":838356,"/size":0,"/vaddr":6443289300,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-crt-math-l1-1-0"}
-{"/rva":683344,"/size":0,"/vaddr":6443134288,"@id":"__imp_RtlVerifyVersionInfo"}
+{"/rva":838436,"/size":0,"/vaddr":6443289380,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-crt-math-l1-1-0"}
+{"/rva":683360,"/size":0,"/vaddr":6443134304,"@id":"__imp_RtlVerifyVersionInfo"}
 {"/procedure_size":12,"/rva":433164,"/size":12,"/vaddr":6442884108,"@id":"`CDXGIFactory::EnumWarpAdapter'::`1'::dtor$0"}
 {"/procedure_size":12,"/rva":199016,"/size":12,"/vaddr":6442649960,"@id":"`CDXGIOutput::ReleaseOwnershipImpl'::`1'::dtor$0"}
 {"/procedure_size":12,"/rva":324082,"/size":12,"/vaddr":6442775026,"@id":"`CDXGIOutputDuplication::AcquireNextFrame'::`1'::dtor$2"}

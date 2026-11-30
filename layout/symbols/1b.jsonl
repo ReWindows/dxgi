@@ -3,8 +3,8 @@
 {"/rva":174456,"/size":12,"/vaddr":6442625400,"@id":"??1?$CComPtr@UID3D12SwapChainAssistant@@@ATL@@QEAA@XZ"}
 {"/rva":5276,"/size":0,"/vaddr":6442456220,"@id":"??1?$CComPtrBase@UID3D11Texture3D@@@ATL@@QEAA@XZ"}
 {"/rva":307396,"/size":0,"/vaddr":6442758340,"@id":"??1?$unique_ptr@V?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@Uprocess_heap_deleter@3@@wistd@@QEAA@XZ"}
-{"/rva":705960,"/size":0,"/vaddr":6443156904,"@id":"??_C@_0BP@JCGJLENG@RtlArrayInitialize?5failed?5?$FL?$CFx?$FN@"}
-{"/rva":702272,"/size":0,"/vaddr":6443153216,"@id":"??_C@_0CO@BKGLEIEN@Falling?5back?5from?5CASO?5to?52?5cop@"}
+{"/rva":705976,"/size":0,"/vaddr":6443156920,"@id":"??_C@_0BP@JCGJLENG@RtlArrayInitialize?5failed?5?$FL?$CFx?$FN@"}
+{"/rva":702288,"/size":0,"/vaddr":6443153232,"@id":"??_C@_0CO@BKGLEIEN@Falling?5back?5from?5CASO?5to?52?5cop@"}
 {"/rva":740048,"/size":0,"/vaddr":6443190992,"@id":"??_C@_0DD@LMDIBKL@Failed?5to?5open?5SDB?5?9?5File?5size?5@"}
 {"/rva":133328,"/size":16,"/vaddr":6442584272,"@id":"?DoNothingWnfCallbackFn@WNFHelper@@YAJU_WNF_STATE_NAME@@KPEAU_WNF_TYPE_ID@@PEAXPEBXK@Z"}
 {"/rva":133488,"/size":32,"/vaddr":6442584432,"@id":"?GetLUID@CD3D12Device@@UEAA?AU_LUID@@XZ"}
@@ -24,8 +24,8 @@
 {"/rva":407632,"/size":64,"/vaddr":6442858576,"@id":"SetAppCompatStringPointer"}
 {"/rva":173864,"/size":0,"/vaddr":6442624808,"@id":"__acrt_uninitialize"}
 {"/rva":902224,"/size":0,"/vaddr":6443353168,"@id":"__imp_GetWindowLongA"}
-{"/rva":682280,"/size":0,"/vaddr":6443133224,"@id":"__imp__o__initialize_narrow_environment"}
-{"/rva":682328,"/size":0,"/vaddr":6443133272,"@id":"__imp__o__seh_filter_dll"}
+{"/rva":682296,"/size":0,"/vaddr":6443133240,"@id":"__imp__o__initialize_narrow_environment"}
+{"/rva":682344,"/size":0,"/vaddr":6443133288,"@id":"__imp__o__seh_filter_dll"}
 {"/procedure_size":12,"/rva":426697,"/size":12,"/vaddr":6442877641,"@id":"`CDXGIFactory::CreateOutputFromHandle'::`1'::dtor$0"}
 {"/procedure_size":12,"/rva":191342,"/size":12,"/vaddr":6442642286,"@id":"`CDXGIFactory::CreateSwapChainImpl'::`1'::dtor$5"}
 {"/procedure_size":40,"/rva":506388,"/size":40,"/vaddr":6442957332,"@id":"`std::vector<void *,std::allocator<void *> >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$11"}

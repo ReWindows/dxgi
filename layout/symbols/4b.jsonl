@@ -6,8 +6,8 @@
 {"/rva":5276,"/size":0,"/vaddr":6442456220,"@id":"??1?$CComPtrBase@UIDXGISurface@@@ATL@@QEAA@XZ"}
 {"/rva":321104,"/size":80,"/vaddr":6442772048,"@id":"??1?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGIOutputDuplication@@@@QEAA@XZ"}
 {"/rva":742496,"/size":0,"/vaddr":6443193440,"@id":"??_C@_0BA@MLBCOPLJ@SdbpReadTagData@"}
-{"/rva":692096,"/size":0,"/vaddr":6443143040,"@id":"??_C@_0BD@MPBBEOLM@D3DKMTShareObjects@"}
-{"/rva":713264,"/size":0,"/vaddr":6443164208,"@id":"??_C@_0P@NIOINOK@ASTC_6X6_UNORM@"}
+{"/rva":692112,"/size":0,"/vaddr":6443143056,"@id":"??_C@_0BD@MPBBEOLM@D3DKMTShareObjects@"}
+{"/rva":713280,"/size":0,"/vaddr":6443164224,"@id":"??_C@_0P@NIOINOK@ASTC_6X6_UNORM@"}
 {"/rva":771552,"/size":0,"/vaddr":6443222496,"@id":"??_C@_1BK@OCJLMIBB@?$AAI?$AAn?$AAt?$AAe?$AAr?$AAn?$AAa?$AAl?$AAN?$AAa?$AAm?$AAe@"}
 {"/rva":455056,"/size":256,"/vaddr":6442906000,"@id":"?CreatePresentLimitSemaphore@@YAJPEAPEAX@Z"}
 {"/rva":214240,"/size":48,"/vaddr":6442665184,"@id":"?GetDevice@CDXGISwapChain@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
@@ -21,10 +21,10 @@
 {"/rva":181624,"/size":352,"/vaddr":6442632568,"@id":"SdbpCheckFromStringVersion"}
 {"/rva":564152,"/size":348,"/vaddr":6443015096,"@id":"SdbpInitializeSearchDBContext"}
 {"/rva":734840,"/size":0,"/vaddr":6443185784,"@id":"_GUID_8f1c0e3c_fae3_4a82_b098_bfe1708207ff"}
-{"/rva":831576,"/size":0,"/vaddr":6443282520,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_dx_d3dkmt_l1_1_3_dll"}
-{"/rva":831192,"/size":0,"/vaddr":6443282136,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntuser_window_l1_1_0_dll"}
-{"/rva":683088,"/size":0,"/vaddr":6443134032,"@id":"__imp_EtwEventWrite"}
-{"/rva":683264,"/size":0,"/vaddr":6443134208,"@id":"__imp_RtlInitUnicodeStringEx"}
+{"/rva":831656,"/size":0,"/vaddr":6443282600,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_dx_d3dkmt_l1_1_3_dll"}
+{"/rva":831272,"/size":0,"/vaddr":6443282216,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntuser_window_l1_1_0_dll"}
+{"/rva":683104,"/size":0,"/vaddr":6443134048,"@id":"__imp_EtwEventWrite"}
+{"/rva":683280,"/size":0,"/vaddr":6443134224,"@id":"__imp_RtlInitUnicodeStringEx"}
 {"/rva":902112,"/size":0,"/vaddr":6443353056,"@id":"__imp_SetPropW"}
 {"/rva":171526,"/size":0,"/vaddr":6442622470,"@id":"__tailMerge_api_ms_win_core_winrt_string_l1_1_0_dll"}
 {"/procedure_size":12,"/rva":539078,"/size":12,"/vaddr":6442990022,"@id":"`CD3D12Device::GetCaps'::`1'::dtor$0"}

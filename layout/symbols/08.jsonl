@@ -1,7 +1,7 @@
 {"/rva":99488,"/size":1612,"/vaddr":6442550432,"@id":"??$Write@U?$_tlgWrapperByVal@$03@@U?$_tlgWrapperByVal@$00@@U?$_tlgWrapperByVal@$07@@U3@U3@U1@U3@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U2@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EtwEventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$03@@AEBU?$_tlgWrapperByVal@$00@@AEBU?$_tlgWrapperByVal@$07@@55353333333333333333333333333333333334333333333333333333333333@Z"}
 {"/rva":130256,"/size":0,"/vaddr":6442581200,"@id":"??1?$CComPtr@UIDXGIIndirectSwapChain@@@ATL@@QEAA@XZ"}
 {"/rva":548892,"/size":20,"/vaddr":6442999836,"@id":"??1CRegistryWatcher@@QEAA@XZ"}
-{"/rva":711440,"/size":0,"/vaddr":6443162384,"@id":"??_C@_09KGBHGKOP@D32_FLOAT@"}
+{"/rva":711456,"/size":0,"/vaddr":6443162400,"@id":"??_C@_09KGBHGKOP@D32_FLOAT@"}
 {"/rva":740384,"/size":0,"/vaddr":6443191328,"@id":"??_C@_0BB@OGLNMMEN@SdbpGetNextTagId@"}
 {"/rva":727024,"/size":0,"/vaddr":6443177968,"@id":"??_C@_0BD@BHHCJBJC@DXGI?5Error?5message@"}
 {"/rva":772592,"/size":0,"/vaddr":6443223536,"@id":"??_C@_0BG@GIHCJHBB@AslpFileGetExportName@"}
@@ -19,7 +19,7 @@
 {"/rva":390388,"/size":252,"/vaddr":6442841332,"@id":"McTemplateU0pqqqqqqqq_EtwEventWriteTransfer"}
 {"/rva":576012,"/size":188,"/vaddr":6443026956,"@id":"SdbReadBinaryTag"}
 {"/rva":901376,"/size":0,"/vaddr":6443352320,"@id":"__imp_GetCurrentDpiInfo"}
-{"/rva":681288,"/size":0,"/vaddr":6443132232,"@id":"__imp_RaiseFailFastException"}
+{"/rva":681304,"/size":0,"/vaddr":6443132248,"@id":"__imp_RaiseFailFastException"}
 {"/rva":164656,"/size":104,"/vaddr":6442615600,"@id":"_vsnwprintf"}
 {"/procedure_size":12,"/rva":198514,"/size":12,"/vaddr":6442649458,"@id":"`AdapterEnumWnfCallback'::`1'::dtor$2"}
 {"/procedure_size":12,"/rva":472564,"/size":12,"/vaddr":6442923508,"@id":"`CDXGISwapChain::OnPrintScreen'::`1'::dtor$0"}

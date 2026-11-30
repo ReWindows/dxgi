@@ -1,7 +1,7 @@
 {"/rva":210306,"/size":62,"/vaddr":6442661250,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAACG@@@V?$Valid@$0IIHKAAAB@@@VNoOp@@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@@@VDXGIContractHrBase@@@@QEAAJXZ"}
-{"/rva":712432,"/size":0,"/vaddr":6443163376,"@id":"??_C@_09GJKIEAHN@BC7_UNORM@"}
-{"/rva":689712,"/size":0,"/vaddr":6443140656,"@id":"??_C@_0CB@GELMIPNC@DisableMaximizedWindowedUpgrade@"}
-{"/rva":698112,"/size":0,"/vaddr":6443149056,"@id":"??_C@_1EK@GNBGAIJN@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAo?$AAn?$AAe?$AAc?$AAo?$AAr?$AAe?$AA?9@"}
+{"/rva":712448,"/size":0,"/vaddr":6443163392,"@id":"??_C@_09GJKIEAHN@BC7_UNORM@"}
+{"/rva":689728,"/size":0,"/vaddr":6443140672,"@id":"??_C@_0CB@GELMIPNC@DisableMaximizedWindowedUpgrade@"}
+{"/rva":698128,"/size":0,"/vaddr":6443149072,"@id":"??_C@_1EK@GNBGAIJN@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAo?$AAn?$AAe?$AAc?$AAo?$AAr?$AAe?$AA?9@"}
 {"/rva":583232,"/size":492,"/vaddr":6443034176,"@id":"?CheckSupport@CHDRConverter@@UEAAJAEAU_LUID@@IPEAUIUnknown@@AEBW4DXGI_FORMAT@@AEBW4DXGI_COLOR_SPACE_TYPE@@AEAW44@AEAW45@@Z"}
 {"/rva":128392,"/size":80,"/vaddr":6442579336,"@id":"?FindBasicRender@CDXGIFactory@@AEAAXAEAI@Z"}
 {"/rva":383600,"/size":0,"/vaddr":6442834544,"@id":"?GetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGIFactory7@@@@UEAAJAEBU_GUID@@PEAIPEAX@Z"}
@@ -19,7 +19,7 @@
 {"/procedure_size":58,"/rva":446988,"/size":58,"/vaddr":6442897932,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,`CDXGISwapChain::GetMatrixTransform'::`2'::SAPIETWHelper>::operator="}
 {"/rva":855568,"/size":0,"/vaddr":6443306512,"@id":"__hmod__api_ms_win_service_winsvc_l1_1_0_dll"}
 {"/rva":902248,"/size":0,"/vaddr":6443353192,"@id":"__imp_GetClassNameA"}
-{"/rva":682240,"/size":0,"/vaddr":6443133184,"@id":"__imp_GetFileVersionInfoSizeExW"}
+{"/rva":682256,"/size":0,"/vaddr":6443133200,"@id":"__imp_GetFileVersionInfoSizeExW"}
 {"/rva":168882,"/size":18,"/vaddr":6442619826,"@id":"__imp_load_RemovePropW"}
 {"/rva":164354,"/size":12,"/vaddr":6442615298,"@id":"_o__aligned_malloc"}
 {"/procedure_size":12,"/rva":478826,"/size":12,"/vaddr":6442929770,"@id":"`CDXGISwapChain::ReleaseRedirectionSurface'::`1'::dtor$1"}

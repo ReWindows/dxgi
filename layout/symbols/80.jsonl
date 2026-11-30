@@ -17,7 +17,7 @@
 {"/rva":633072,"/size":220,"/vaddr":6443084016,"@id":"AslGuidToString"}
 {"/procedure_size":178,"/rva":121136,"/size":178,"/vaddr":6442572080,"@id":"CDXGIAdapter::GetDesc1"}
 {"/rva":492488,"/size":92,"/vaddr":6442943432,"@id":"McTemplateU0p_EtwEventWriteTransfer"}
-{"/rva":682328,"/size":0,"/vaddr":6443133272,"@id":"__imp__seh_filter_dll"}
+{"/rva":682344,"/size":0,"/vaddr":6443133288,"@id":"__imp__seh_filter_dll"}
 {"/procedure_size":12,"/rva":175180,"/size":12,"/vaddr":6442626124,"@id":"`CD3D12Device::OpenSharedResource1Extended'::`1'::dtor$0"}
 {"/procedure_size":19,"/rva":530778,"/size":19,"/vaddr":6442981722,"@id":"`CD3D12Device::SPerQueueTypeData::SPerQueueTypeData'::`1'::dtor$1"}
 {"/procedure_size":12,"/rva":191234,"/size":12,"/vaddr":6442642178,"@id":"`CDXGIFactory::InsertSwapChain'::`1'::dtor$1"}

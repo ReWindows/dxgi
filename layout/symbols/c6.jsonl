@@ -26,5 +26,5 @@
 {"/procedure_size":12,"/rva":401557,"/size":12,"/vaddr":6442852501,"@id":"`CLazyModule::DCompositionInfo::EnsureSprite'::`1'::dtor$0"}
 {"/procedure_size":12,"/rva":191611,"/size":12,"/vaddr":6442642555,"@id":"`CreateDXGIFactoryActualImpl2'::`1'::dtor$0"}
 {"/procedure_size":29,"/rva":129992,"/size":29,"/vaddr":6442580936,"@id":"wil::details_abi::UsageIndexProperty::GetSize"}
-{"/rva":681696,"/size":0,"/vaddr":6443132640,"@id":"api-ms-win-core-quirks-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":681712,"/size":0,"/vaddr":6443132656,"@id":"api-ms-win-core-quirks-l1-1-0_NULL_THUNK_DATA"}
 {"/rva":901512,"/size":0,"/vaddr":6443352456,"@id":"dcomp_NULL_THUNK_DATA_DLA"}

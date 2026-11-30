@@ -2,7 +2,7 @@
 {"/rva":360568,"/size":108,"/vaddr":6442811512,"@id":"??1CETWEvent_IDXGIOutput_GetDisplaySurfaceData@@QEAA@XZ"}
 {"/rva":307556,"/size":64,"/vaddr":6442758500,"@id":"??1ResultException@wil@@UEAA@XZ"}
 {"/rva":735368,"/size":0,"/vaddr":6443186312,"@id":"??_C@_0BL@OFGAADAD@Flags?3?$CFd?$DL?5DatabasePath?3?$CFws@"}
-{"/rva":693464,"/size":0,"/vaddr":6443144408,"@id":"??_C@_0BP@MPEHDPCO@D3DKMTGetMultisampleMethodList@"}
+{"/rva":693480,"/size":0,"/vaddr":6443144424,"@id":"??_C@_0BP@MPEHDPCO@D3DKMTGetMultisampleMethodList@"}
 {"/rva":732864,"/size":0,"/vaddr":6443183808,"@id":"??_C@_0CH@MCDBOGHK@Failed?5to?5write?5notification?5ET@"}
 {"/rva":307808,"/size":0,"/vaddr":6442758752,"@id":"??_E?$__base@$$A6AXAEBUAUTOHDR_STRENGTH_WNF@@@Z@__function@wistd@@UEAAPEAXI@Z"}
 {"/rva":7168,"/size":0,"/vaddr":6442458112,"@id":"?BltRegion@CDXGISwapChain@@QEAAXPEAUIDXGIResource@@0PEBUSUBRESOURCE_BLT_MAP@@PEAUHRGN__@@PEBUtagPOINT@@@Z"}
@@ -13,9 +13,9 @@
 {"/rva":545224,"/size":176,"/vaddr":6442996168,"@id":"?ReturnCreatedFence@CD3D12Device@@AEAAJJPEAUID3D12Fence@@_NAEBU_GUID@@PEAPEAX@Z"}
 {"/procedure_size":150,"/rva":135928,"/size":150,"/vaddr":6442586872,"@id":"CDXGIOutput::CheckPowerState"}
 {"/rva":725264,"/size":0,"/vaddr":6443176208,"@id":"IDXGISwapChainPartner_SetTargetRect_Stop"}
-{"/rva":681728,"/size":0,"/vaddr":6443132672,"@id":"__imp_RegGetValueW"}
-{"/rva":697728,"/size":0,"/vaddr":6443148672,"@id":"__sz_ext_ms_win_ntuser_window_l1_1_0_dll"}
-{"/rva":683680,"/size":0,"/vaddr":6443134624,"@id":"__xt_a"}
+{"/rva":681744,"/size":0,"/vaddr":6443132688,"@id":"__imp_RegGetValueW"}
+{"/rva":697744,"/size":0,"/vaddr":6443148688,"@id":"__sz_ext_ms_win_ntuser_window_l1_1_0_dll"}
+{"/rva":683696,"/size":0,"/vaddr":6443134640,"@id":"__xt_a"}
 {"/procedure_size":12,"/rva":410492,"/size":12,"/vaddr":6442861436,"@id":"`CLazyModule::DCompositionInfo::UpdateComposition'::`1'::dtor$2"}
 {"/procedure_size":16,"/rva":359968,"/size":16,"/vaddr":6442810912,"@id":"`CSourceBitsExistingDXGISurface::CSourceBitsExistingDXGISurface'::`1'::dtor$2"}
 {"/procedure_size":40,"/rva":495992,"/size":40,"/vaddr":6442946936,"@id":"`std::vector<unsigned __int64,std::allocator<unsigned __int64> >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$11"}

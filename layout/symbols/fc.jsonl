@@ -5,19 +5,19 @@
 {"/rva":591572,"/size":84,"/vaddr":6443042516,"@id":"??1CGrfxPipelineState@RenderPassDx12@@QEAA@XZ"}
 {"/rva":130832,"/size":0,"/vaddr":6442581776,"@id":"??1_List_node_remove_op@?$list@PEAVCDXGIAdapter@@V?$allocator@PEAVCDXGIAdapter@@@std@@@std@@QEAA@XZ"}
 {"/rva":665256,"/size":0,"/vaddr":6443116200,"@id":"??_7CDXGISwapChainApplicationClass@@6BIDXGISwapChainDWM1@@@"}
-{"/rva":690376,"/size":0,"/vaddr":6443141320,"@id":"??_C@_06FNAJFFKA@Hybrid@"}
+{"/rva":690392,"/size":0,"/vaddr":6443141336,"@id":"??_C@_06FNAJFFKA@Hybrid@"}
 {"/rva":771256,"/size":0,"/vaddr":6443222200,"@id":"??_C@_0BG@NGDGBFBB@Version?5block?5invalid@"}
-{"/rva":692888,"/size":0,"/vaddr":6443143832,"@id":"??_C@_0BK@OGDEJGGH@D3DKMTSetStablePowerState@"}
+{"/rva":692904,"/size":0,"/vaddr":6443143848,"@id":"??_C@_0BK@OGDEJGGH@D3DKMTSetStablePowerState@"}
 {"/rva":727232,"/size":0,"/vaddr":6443178176,"@id":"??_C@_1DE@NHMBIJHP@?$AAD?$AAX?$AAG?$AA?3?$AAP?$AAC?$AAI?$AA_?$AAV?$AAE?$AAN?$AA_?$AA?$CF?$AA0?$AA4@"}
 {"/rva":133712,"/size":16,"/vaddr":6442584656,"@id":"?Map@CD3D12Resource@@UEAAJPEAUDXGI_MAPPED_RECT@@I@Z"}
 {"/rva":190016,"/size":32,"/vaddr":6442640960,"@id":"?SetPrivateData@CDXGISwapChain@@WLA@EAAJAEBU_GUID@@IPEBX@Z"}
 {"/rva":490368,"/size":48,"/vaddr":6442941312,"@id":"?UCQueryInterface@CPublicUseCountWatcher@@UEAAJKAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":491524,"/size":76,"/vaddr":6442942468,"@id":"?UpdateMaxMinRect@FullscreenPresentInfo@@QEAAX_NAEAUtagRECT@@AEBU2@@Z"}
-{"/rva":677104,"/size":0,"/vaddr":6443128048,"@id":"?_entries@?1??_GetEntries@CDXGILightweightDevice@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B"}
+{"/rva":677120,"/size":0,"/vaddr":6443128064,"@id":"?_entries@?1??_GetEntries@CDXGILightweightDevice@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B"}
 {"/procedure_size":44,"/rva":15808,"/size":44,"/vaddr":6442466752,"@id":"CMTUseCountedObject<CDXGISwapChainApplicationClass>::`scalar deleting destructor'"}
-{"/rva":830840,"/size":0,"/vaddr":6443281784,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntuser_uicontext_ext_l1_1_0_dll"}
+{"/rva":830920,"/size":0,"/vaddr":6443281864,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntuser_uicontext_ext_l1_1_0_dll"}
 {"/rva":902280,"/size":0,"/vaddr":6443353224,"@id":"__imp_GetDeviceCaps"}
-{"/rva":774548,"/size":0,"/vaddr":6443225492,"@id":"__real@3d000000"}
+{"/rva":774544,"/size":0,"/vaddr":6443225488,"@id":"__real@3d000000"}
 {"/rva":855172,"/size":0,"/vaddr":6443306116,"@id":"__scrt_current_native_startup_state"}
 {"/rva":173166,"/size":0,"/vaddr":6442624110,"@id":"__tailMerge_ext_ms_win_dx_dxdbhelper_l1_1_1_dll"}
 {"/rva":169648,"/size":0,"/vaddr":6442620592,"@id":"__tailMerge_ext_ms_win_ntuser_private_l1_1_1_dll"}

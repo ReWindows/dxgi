@@ -1,7 +1,7 @@
 {"/rva":320580,"/size":270,"/vaddr":6442771524,"@id":"??0CDXGIOutputDuplication@@QEAA@XZ"}
-{"/rva":689840,"/size":0,"/vaddr":6443140784,"@id":"??_C@_0BG@HNCABHDM@BufferUpgradeOverride@"}
-{"/rva":693176,"/size":0,"/vaddr":6443144120,"@id":"??_C@_0BN@MLHCIMAI@D3DKMTPinDirectFlipResources@"}
-{"/rva":693792,"/size":0,"/vaddr":6443144736,"@id":"??_C@_0CD@NLDCMNCK@D3DKMTSignalSynchronizationObje@"}
+{"/rva":689856,"/size":0,"/vaddr":6443140800,"@id":"??_C@_0BG@HNCABHDM@BufferUpgradeOverride@"}
+{"/rva":693192,"/size":0,"/vaddr":6443144136,"@id":"??_C@_0BN@MLHCIMAI@D3DKMTPinDirectFlipResources@"}
+{"/rva":693808,"/size":0,"/vaddr":6443144752,"@id":"??_C@_0CD@NLDCMNCK@D3DKMTSignalSynchronizationObje@"}
 {"/rva":396032,"/size":0,"/vaddr":6442846976,"@id":"??_E?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$Implements@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$ITypedEventHandler@PEAVCompositorController@Core@Composition@UI@Windows@@PEAUIInspectable@@@Foundation@Windows@@VFtmBase@23@@23@@WRL@Microsoft@@UEAAPEAXI@Z"}
 {"/rva":185824,"/size":32,"/vaddr":6442636768,"@id":"?AddRef@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@WBA@EAAKXZ"}
 {"/rva":132576,"/size":32,"/vaddr":6442583520,"@id":"?AddRef@SwapChainAssistant@@UEAAKXZ"}
@@ -18,10 +18,10 @@
 {"/rva":725296,"/size":0,"/vaddr":6443176240,"@id":"IDXGIOutput_GetDisplaySurfaceData_Stop"}
 {"/procedure_size":83,"/rva":554208,"/size":83,"/vaddr":6443005152,"@id":"RtlStringCopyWorkerW"}
 {"/rva":629984,"/size":40,"/vaddr":6443080928,"@id":"RtlUShortAdd"}
-{"/rva":691440,"/size":0,"/vaddr":6443142384,"@id":"_GUID_54ec77fa_1377_44e6_8c32_88fd5f44c84c"}
-{"/rva":830288,"/size":0,"/vaddr":6443281232,"@id":"_TI1?AV_com_error@@"}
+{"/rva":691456,"/size":0,"/vaddr":6443142400,"@id":"_GUID_54ec77fa_1377_44e6_8c32_88fd5f44c84c"}
+{"/rva":830320,"/size":0,"/vaddr":6443281264,"@id":"_TI1?AV_com_error@@"}
 {"/rva":902024,"/size":0,"/vaddr":6443352968,"@id":"__imp_DestroyWindow"}
 {"/rva":166662,"/size":139,"/vaddr":6442617606,"@id":"__imp_load_SelectObject"}
 {"/procedure_size":12,"/rva":432905,"/size":12,"/vaddr":6442883849,"@id":"`CDXGIFactory::EnumOutputByLuid'::`1'::dtor$1"}
 {"/procedure_size":40,"/rva":392852,"/size":40,"/vaddr":6442843796,"@id":"`std::vector<unsigned short,std::allocator<unsigned short> >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$11"}
-{"/rva":837288,"/size":0,"/vaddr":6443288232,"@id":"api-ms-win-core-winrt-error-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":837368,"/size":0,"/vaddr":6443288312,"@id":"api-ms-win-core-winrt-error-l1-1-0_NULL_THUNK_DATA_DLB"}

@@ -2,10 +2,10 @@
 {"/rva":525332,"/size":196,"/vaddr":6442976276,"@id":"??$_Med3_unchecked@PEAU?$pair@PEBUSAdapterDesc@@I@std@@VAdapterPerfSorter@@@std@@YAXPEAU?$pair@PEBUSAdapterDesc@@I@0@00VAdapterPerfSorter@@@Z"}
 {"/rva":418672,"/size":996,"/vaddr":6442869616,"@id":"??$_Partition_by_median_guess_unchecked@PEAUSAdapterDesc@@U?$less@X@std@@@std@@YA?AU?$pair@PEAUSAdapterDesc@@PEAU1@@0@PEAUSAdapterDesc@@0U?$less@X@0@@Z"}
 {"/rva":394900,"/size":0,"/vaddr":6442845844,"@id":"??1?$ComPtr@UIDesktopWindowTarget@Desktop@Composition@UI@Windows@@@WRL@Microsoft@@QEAA@XZ"}
-{"/rva":674360,"/size":0,"/vaddr":6443125304,"@id":"??_7?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@6BIDXGIOutputDWM@@@"}
+{"/rva":674376,"/size":0,"/vaddr":6443125320,"@id":"??_7?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@6BIDXGIOutputDWM@@@"}
 {"/rva":664976,"/size":0,"/vaddr":6443115920,"@id":"??_7CDXGISwapChainApplicationClass@@6BIDXGISwapChainTest@@@"}
-{"/rva":695000,"/size":0,"/vaddr":6443145944,"@id":"??_C@_0BO@ELAFCPOP@RtlDisownModuleHeapAllocation@"}
-{"/rva":705120,"/size":0,"/vaddr":6443156064,"@id":"??_C@_0BP@NMDKNKHC@Failed?5to?5allocate?5basic?5info?4@"}
+{"/rva":695016,"/size":0,"/vaddr":6443145960,"@id":"??_C@_0BO@ELAFCPOP@RtlDisownModuleHeapAllocation@"}
+{"/rva":705136,"/size":0,"/vaddr":6443156080,"@id":"??_C@_0BP@NMDKNKHC@Failed?5to?5allocate?5basic?5info?4@"}
 {"/rva":769976,"/size":0,"/vaddr":6443220920,"@id":"??_C@_0CF@GGCNCAGG@AslpFileGetImageNtHeader?5failed@"}
 {"/rva":714152,"/size":0,"/vaddr":6443165096,"@id":"??_R3type_info@@8"}
 {"/rva":371288,"/size":252,"/vaddr":6442822232,"@id":"?FillModeDescFromDesktop@CDXGIOutput@@QEAAXAEAVCDXGIModeDesc@@K@Z"}
@@ -20,7 +20,7 @@
 {"/rva":415744,"/size":924,"/vaddr":6442866688,"@id":"McTemplateU0ppppuuPR5ppqqqqqqqqqqptqqtxxPR5PR5pxuquqtqq_EtwEventWriteTransfer"}
 {"/rva":727896,"/size":0,"/vaddr":6443178840,"@id":"_GUID_a4966eed_76db_44da_84c1_ee9a7afb20a8"}
 {"/rva":901824,"/size":0,"/vaddr":6443352768,"@id":"__imp_PostMessageA"}
-{"/rva":707732,"/size":0,"/vaddr":6443158676,"@id":"__real@461c4000"}
+{"/rva":707748,"/size":0,"/vaddr":6443158692,"@id":"__real@461c4000"}
 {"/rva":173876,"/size":12,"/vaddr":6442624820,"@id":"_is_c_termination_complete"}
 {"/rva":164306,"/size":12,"/vaddr":6442615250,"@id":"_o___stdio_common_vsprintf"}
 {"/rva":416668,"/size":12,"/vaddr":6442867612,"@id":"_tlgDefineProvider_annotation__Tlgg_hDXGITraceLoggingProviderProv"}

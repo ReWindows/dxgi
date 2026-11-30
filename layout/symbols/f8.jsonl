@@ -1,9 +1,9 @@
 {"/rva":210952,"/size":100,"/vaddr":6442661896,"@id":"??8CDXGIModeDesc@@QEBA_NAEBV0@@Z"}
 {"/rva":321740,"/size":84,"/vaddr":6442772684,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAHAAFH@@@V?$Valid@$0IIHKAACG@@@V?$Valid@$0IIHKAACH@@@V?$Valid@$0IIHKAAAB@@@VNoOp@@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@@@VDXGIContractHrBase@@@@QEAAJXZ"}
-{"/rva":774456,"/size":0,"/vaddr":6443225400,"@id":"??_C@_0BD@GMBLCEKJ@ViewFileSize?5?5?3?5?$CFu@"}
-{"/rva":710672,"/size":0,"/vaddr":6443161616,"@id":"??_C@_0BD@KNGKKEJM@R32G32B32A32_FLOAT@"}
-{"/rva":766872,"/size":0,"/vaddr":6443217816,"@id":"??_C@_0CG@NKPKJDBG@AslpPathWildcardInitStack?5faile@"}
-{"/rva":711968,"/size":0,"/vaddr":6443162912,"@id":"??_C@_0P@NBCABHK@BC1_UNORM_SRGB@"}
+{"/rva":774400,"/size":0,"/vaddr":6443225344,"@id":"??_C@_0BD@GMBLCEKJ@ViewFileSize?5?5?3?5?$CFu@"}
+{"/rva":710688,"/size":0,"/vaddr":6443161632,"@id":"??_C@_0BD@KNGKKEJM@R32G32B32A32_FLOAT@"}
+{"/rva":766984,"/size":0,"/vaddr":6443217928,"@id":"??_C@_0CG@NKPKJDBG@AslpPathWildcardInitStack?5faile@"}
+{"/rva":711984,"/size":0,"/vaddr":6443162928,"@id":"??_C@_0P@NBCABHK@BC1_UNORM_SRGB@"}
 {"/rva":334096,"/size":0,"/vaddr":6442785040,"@id":"??_E?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@UEAAPEAXI@Z"}
 {"/rva":15808,"/size":0,"/vaddr":6442466752,"@id":"??_E?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@UEAAPEAXI@Z"}
 {"/rva":55600,"/size":0,"/vaddr":6442506544,"@id":"??_G?$CComObject@VCDXGIFactory@@@ATL@@UEAAPEAXI@Z"}
@@ -20,9 +20,9 @@
 {"/procedure_size":616,"/rva":49728,"/size":616,"/vaddr":6442500672,"@id":"CModule::InitWindowedSwapEffectUpgrade"}
 {"/rva":725336,"/size":0,"/vaddr":6443176280,"@id":"CreateDXGIFactory_Start"}
 {"/rva":724968,"/size":0,"/vaddr":6443175912,"@id":"EventReportAdapter"}
-{"/rva":708840,"/size":0,"/vaddr":6443159784,"@id":"_GUID_b02d7a1a_05e0_4a71_8ef4_5c5bbf475086"}
-{"/rva":681408,"/size":0,"/vaddr":6443132352,"@id":"__imp_LocalFree"}
-{"/rva":682056,"/size":0,"/vaddr":6443133000,"@id":"__imp_Sleep"}
+{"/rva":708856,"/size":0,"/vaddr":6443159800,"@id":"_GUID_b02d7a1a_05e0_4a71_8ef4_5c5bbf475086"}
+{"/rva":681424,"/size":0,"/vaddr":6443132368,"@id":"__imp_LocalFree"}
+{"/rva":682072,"/size":0,"/vaddr":6443133016,"@id":"__imp_Sleep"}
 {"/rva":171792,"/size":139,"/vaddr":6442622736,"@id":"__imp_load_RoGetMatchingRestrictedErrorInfo"}
 {"/rva":164844,"/size":104,"/vaddr":6442615788,"@id":"_vsnprintf"}
 {"/procedure_size":19,"/rva":530548,"/size":19,"/vaddr":6442981492,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$10"}
