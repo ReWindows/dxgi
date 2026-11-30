@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":284744,"/size":641,"@id":"??$GetDisplayModeListImpl@UDXGI_MODE_DESC@@@CDXGIOutput@@QEAAJW4DXGI_FORMAT@@IPEAIPEAUDXGI_MODE_DESC@@_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":152912,"/size":16,"@id":"?AddRef@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WHI@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51460,"/size":532,"@id":"?FinalRelease@CDXGISwapChain@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":118272,"/size":16,"@id":"?UCAddUse@?$CUseCountedObject@VCD3D12Fence@@@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":334224,"/size":68,"@id":"?linearToGamma@@YAMM@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":284712,"/size":641,"@id":"??$GetDisplayModeListImpl@UDXGI_MODE_DESC@@@CDXGIOutput@@QEAAJW4DXGI_FORMAT@@IPEAIPEAUDXGI_MODE_DESC@@_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":153024,"/size":16,"@id":"?AddRef@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WHI@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51572,"/size":532,"@id":"?FinalRelease@CDXGISwapChain@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118384,"/size":16,"@id":"?UCAddUse@?$CUseCountedObject@VCD3D12Fence@@@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":334192,"/size":68,"@id":"?linearToGamma@@YAMM@Z"}

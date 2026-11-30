@@ -1,3 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":467744,"/size":304,"@id":"?QueryInterface@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":156032,"/size":12,"@id":"?SetPrivateDataInterface@CD3D12Resource@@W7EAAJAEBU_GUID@@PEBUIUnknown@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":148511,"/size":139,"@id":"__imp_load_OpenClipboard"}
+{"/cfg_edges":[],"/instructions":[],"/rva":467712,"/size":304,"@id":"?QueryInterface@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":156144,"/size":12,"@id":"?SetPrivateDataInterface@CD3D12Resource@@W7EAAJAEBU_GUID@@PEBUIUnknown@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":148623,"/size":139,"@id":"__imp_load_OpenClipboard"}

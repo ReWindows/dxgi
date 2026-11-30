@@ -1,22 +1,22 @@
-{"/rva":287328,"/size":176,"/vaddr":6442738272,"@id":"??$StretchScanline@$0BI@$0BI@@@YAXPEAEII0II@Z"}
+{"/rva":287296,"/size":176,"/vaddr":6442738240,"@id":"??$StretchScanline@$0BI@$0BI@@@YAXPEAEII0II@Z"}
 {"/rva":500480,"/size":0,"/vaddr":6442951424,"@id":"??_7CD3D12Fence@@6BIDXGIFenceInternal@@@"}
 {"/rva":553456,"/size":0,"/vaddr":6443004400,"@id":"??_C@_0CG@KHGPOPBI@DXGI?5Error?5?$CF08x?3?5?$CI?$CFd?$EA?$CFd?$CJ?5at?5?$CFp?5?9@"}
 {"/rva":543504,"/size":0,"/vaddr":6442994448,"@id":"??_C@_0O@FNPAAKMJ@R8G8B8A8_UINT?$AA@"}
-{"/rva":155840,"/size":0,"/vaddr":6442606784,"@id":"?QueryInterface@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":119024,"/size":0,"/vaddr":6442569968,"@id":"?UCBreakCyclicReferences@CD3D12Resource@@UEAAXXZ"}
-{"/rva":274888,"/size":154,"/vaddr":6442725832,"@id":"?_Reallocate@?$vector@EV?$allocator@E@std@@@std@@IEAAX_K@Z"}
+{"/rva":155952,"/size":0,"/vaddr":6442606896,"@id":"?QueryInterface@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":119136,"/size":0,"/vaddr":6442570080,"@id":"?UCBreakCyclicReferences@CD3D12Resource@@UEAAXXZ"}
+{"/rva":274856,"/size":154,"/vaddr":6442725800,"@id":"?_Reallocate@?$vector@EV?$allocator@E@std@@@std@@IEAAX_K@Z"}
 {"/rva":639776,"/size":0,"/vaddr":6443090720,"@id":"?g_CompatStringCache@@3V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@A"}
 {"/rva":641752,"/size":0,"/vaddr":6443092696,"@id":"?g_wil_details_pfnRtlSubscribeWnfStateChangeNotification@@3P6AJPEAPEAU__WIL__WNF_USER_SUBSCRIPTION@@U__WIL__WNF_STATE_NAME@@KP6AJ1KPEAU__WIL__WNF_TYPE_ID@@PEAXPEBXK@Z32KK@ZEA"}
-{"/rva":275316,"/size":121,"/vaddr":6442726260,"@id":"?resize@?$vector@EV?$allocator@E@std@@@std@@QEAAX_K@Z"}
-{"/procedure_size":519,"/rva":76176,"/size":519,"/vaddr":6442527120,"@id":"CDXGIFactory::FinalConstruct"}
-{"/procedure_size":139,"/rva":355016,"/size":139,"/vaddr":6442805960,"@id":"FindIndex<SAdapterDesc,<lambda_f5cc6fc6491178edc6f28114bd153880> >"}
-{"/rva":423056,"/size":92,"/vaddr":6442874000,"@id":"McTemplateU0p"}
+{"/rva":275284,"/size":121,"/vaddr":6442726228,"@id":"?resize@?$vector@EV?$allocator@E@std@@@std@@QEAAX_K@Z"}
+{"/procedure_size":519,"/rva":76288,"/size":519,"/vaddr":6442527232,"@id":"CDXGIFactory::FinalConstruct"}
+{"/procedure_size":139,"/rva":354984,"/size":139,"/vaddr":6442805928,"@id":"FindIndex<SAdapterDesc,<lambda_f5cc6fc6491178edc6f28114bd153880> >"}
+{"/rva":423024,"/size":92,"/vaddr":6442873968,"@id":"McTemplateU0p"}
 {"/rva":559712,"/size":0,"/vaddr":6443010656,"@id":"_GUID_45d64a29_a63e_4cb6_b498_5781d298cb4f"}
-{"/rva":624512,"/size":0,"/vaddr":6443075456,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_core_com_l1_1_0_dll"}
+{"/rva":624496,"/size":0,"/vaddr":6443075440,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_core_com_l1_1_0_dll"}
 {"/rva":502344,"/size":0,"/vaddr":6442953288,"@id":"__imp_RtlLookupFunctionEntry"}
-{"/procedure_size":12,"/rva":158224,"/size":12,"/vaddr":6442609168,"@id":"`CDXGISwapChain::GetDirectFlipAddRefedOutput'::`1'::dtor$1"}
-{"/procedure_size":12,"/rva":410976,"/size":12,"/vaddr":6442861920,"@id":"`CDXGISwapChain::RecreateWindowedBuffers'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":165230,"/size":12,"/vaddr":6442616174,"@id":"`FindOutputCounts'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":158336,"/size":12,"/vaddr":6442609280,"@id":"`CDXGISwapChain::GetDirectFlipAddRefedOutput'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":410944,"/size":12,"/vaddr":6442861888,"@id":"`CDXGISwapChain::RecreateWindowedBuffers'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":165342,"/size":12,"/vaddr":6442616286,"@id":"`FindOutputCounts'::`1'::dtor$0"}
 {"/procedure_size":29,"/rva":4688,"/size":29,"/vaddr":6442455632,"@id":"`dynamic initializer for 'IDHOT_CTRL_SNAPDESKTOP''"}
-{"/procedure_size":32,"/rva":333741,"/size":32,"/vaddr":6442784685,"@id":"`std::vector<CDXGIEnumeratedMode,std::allocator<CDXGIEnumeratedMode> >::_Reallocate'::`1'::catch$1"}
+{"/procedure_size":32,"/rva":333709,"/size":32,"/vaddr":6442784653,"@id":"`std::vector<CDXGIEnumeratedMode,std::allocator<CDXGIEnumeratedMode> >::_Reallocate'::`1'::catch$1"}
 {"/procedure_size":269,"/rva":26964,"/size":269,"/vaddr":6442477908,"@id":"wil::details_abi::RawUsageIndex::SetBuffer"}

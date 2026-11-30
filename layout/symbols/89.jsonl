@@ -3,21 +3,21 @@
 {"/rva":513072,"/size":0,"/vaddr":6442964016,"@id":"??_C@_0BD@IJDJKDEA@no?5space?5on?5device?$AA@"}
 {"/rva":509184,"/size":0,"/vaddr":6442960128,"@id":"??_C@_0CD@JPIHEFGP@D3DKMTCheckVidPnExclusiveOwnersh@"}
 {"/rva":543600,"/size":0,"/vaddr":6442994544,"@id":"??_C@_0M@KPKAODFB@R16G16_UINT?$AA@"}
-{"/rva":66740,"/size":0,"/vaddr":6442517684,"@id":"?ExecuteObjectMain@CAtlComModule@ATL@@QEAAX_N@Z"}
-{"/rva":373632,"/size":24,"/vaddr":6442824576,"@id":"?GetSwapChainObject@CD3D12Device@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":130520,"/size":128,"/vaddr":6442581464,"@id":"?New@?$CDXGIIUnknownNotifier@XVCDXGIOutput@@@@SAPEAV1@PEAXPEAVCDXGIOutput@@P6AX10@Z@Z"}
-{"/rva":428944,"/size":32,"/vaddr":6442879888,"@id":"?PresentMultiplaneOverlay@CDXGISwapChainDWMLegacy@@UEAAJIIW4DXGI_HDR_METADATA_TYPE@@PEBXIPEBU_DXGI_PRESENT_MULTIPLANE_OVERLAY@@@Z"}
-{"/rva":426592,"/size":80,"/vaddr":6442877536,"@id":"?Release@?$TComObject@VCD3D12Device@@@@UEAAKXZ"}
+{"/rva":66852,"/size":0,"/vaddr":6442517796,"@id":"?ExecuteObjectMain@CAtlComModule@ATL@@QEAAX_N@Z"}
+{"/rva":373600,"/size":24,"/vaddr":6442824544,"@id":"?GetSwapChainObject@CD3D12Device@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":130632,"/size":128,"/vaddr":6442581576,"@id":"?New@?$CDXGIIUnknownNotifier@XVCDXGIOutput@@@@SAPEAV1@PEAXPEAVCDXGIOutput@@P6AX10@Z@Z"}
+{"/rva":428912,"/size":32,"/vaddr":6442879856,"@id":"?PresentMultiplaneOverlay@CDXGISwapChainDWMLegacy@@UEAAJIIW4DXGI_HDR_METADATA_TYPE@@PEBXIPEBU_DXGI_PRESENT_MULTIPLANE_OVERLAY@@@Z"}
+{"/rva":426560,"/size":80,"/vaddr":6442877504,"@id":"?Release@?$TComObject@VCD3D12Device@@@@UEAAKXZ"}
 {"/rva":492072,"/size":0,"/vaddr":6442943016,"@id":"?_entries@?1??_GetEntries@?$CDXGIDeviceSubObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput6@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B"}
-{"/procedure_size":236,"/rva":94476,"/size":236,"/vaddr":6442545420,"@id":"CDXGIAdapter::FinalRelease"}
+{"/procedure_size":236,"/rva":94588,"/size":236,"/vaddr":6442545532,"@id":"CDXGIAdapter::FinalRelease"}
 {"/rva":551592,"/size":0,"/vaddr":6443002536,"@id":"IDXGISwapChain_GetContainingOutput_Start"}
 {"/rva":551080,"/size":0,"/vaddr":6443002024,"@id":"_GUID_ab0d7608_30c0_40e9_b568_b60a6bd1fb46"}
 {"/rva":500712,"/size":0,"/vaddr":6442951656,"@id":"__imp_SetLastError"}
-{"/rva":150980,"/size":18,"/vaddr":6442601924,"@id":"__imp_load_GetWindowLongPtrA"}
-{"/rva":147680,"/size":139,"/vaddr":6442598624,"@id":"__imp_load_IsWindow"}
-{"/procedure_size":12,"/rva":158678,"/size":12,"/vaddr":6442609622,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIAdapter4>::SetPrivateDataHelper'::`1'::dtor$3"}
-{"/procedure_size":12,"/rva":158405,"/size":12,"/vaddr":6442609349,"@id":"`CDXGIOutput::SetDisplaySurfaceInternal'::`1'::dtor$2"}
-{"/procedure_size":27,"/rva":400650,"/size":27,"/vaddr":6442851594,"@id":"`CDXGISwapChain::GetMultiplaneOverlayPriority'::`1'::catch$0"}
-{"/procedure_size":12,"/rva":348635,"/size":12,"/vaddr":6442799579,"@id":"`CLazyModule::DCompositionInfo::UpdateComposition'::`1'::dtor$4"}
-{"/procedure_size":12,"/rva":420014,"/size":12,"/vaddr":6442870958,"@id":"`SwapChainWindowEventHook'::`1'::dtor$1"}
-{"/procedure_size":23,"/rva":158880,"/size":23,"/vaddr":6442609824,"@id":"`std::_Uninit_move<SOutputDesc * __ptr64,SOutputDesc * __ptr64,std::allocator<SOutputDesc>,SOutputDesc>'::`1'::catch$0"}
+{"/rva":151092,"/size":18,"/vaddr":6442602036,"@id":"__imp_load_GetWindowLongPtrA"}
+{"/rva":147792,"/size":139,"/vaddr":6442598736,"@id":"__imp_load_IsWindow"}
+{"/procedure_size":12,"/rva":158790,"/size":12,"/vaddr":6442609734,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIAdapter4>::SetPrivateDataHelper'::`1'::dtor$3"}
+{"/procedure_size":12,"/rva":158517,"/size":12,"/vaddr":6442609461,"@id":"`CDXGIOutput::SetDisplaySurfaceInternal'::`1'::dtor$2"}
+{"/procedure_size":27,"/rva":400618,"/size":27,"/vaddr":6442851562,"@id":"`CDXGISwapChain::GetMultiplaneOverlayPriority'::`1'::catch$0"}
+{"/procedure_size":12,"/rva":348603,"/size":12,"/vaddr":6442799547,"@id":"`CLazyModule::DCompositionInfo::UpdateComposition'::`1'::dtor$4"}
+{"/procedure_size":12,"/rva":419982,"/size":12,"/vaddr":6442870926,"@id":"`SwapChainWindowEventHook'::`1'::dtor$1"}
+{"/procedure_size":23,"/rva":158992,"/size":23,"/vaddr":6442609936,"@id":"`std::_Uninit_move<SOutputDesc * __ptr64,SOutputDesc * __ptr64,std::allocator<SOutputDesc>,SOutputDesc>'::`1'::catch$0"}

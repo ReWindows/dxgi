@@ -1,14 +1,14 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":77020,"/size":52,"@id":"??$_Buynode@AEBQEAVCDXGIFactory@@@?$_List_buy@PEAVCDXGIFactory@@V?$allocator@PEAVCDXGIFactory@@@std@@@std@@QEAAPEAU?$_List_node@PEAVCDXGIFactory@@PEAX@1@PEAU21@0AEBQEAVCDXGIFactory@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":361388,"/size":404,"@id":"??4SAdapterDesc@@QEAAAEAU0@AEBU0@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":472148,"/size":432,"@id":"?CreateProxyWindowImpl@ProxyWindow@@AEAAXAEBUCreationParams@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":273468,"/size":180,"@id":"?IsEqualObject@?$CComPtrBase@UIDXGISurface@@@ATL@@QEAA_NPEAUIUnknown@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":111884,"/size":19,"@id":"?IsSoftware@SAdapterDesc@@QEBA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":117232,"/size":16,"@id":"?RetireUsage@CDXGIBaseAdapter@@UEAAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":383132,"/size":57,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,`CDXGISwapChain::GetLastPresentCount'::`2'::SAPIETWHelper>::operator="}
-{"/cfg_edges":[],"/instructions":[],"/rva":149139,"/size":139,"@id":"__imp_load_GetProcessDpiAwarenessInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":461560,"/size":12,"@id":"`CD3D12Device::GetAdapterKernelHandle'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":465377,"/size":37,"@id":"`CD3D12Device::OpenSharedResource1'::`1'::catch$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":158696,"/size":12,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIAdapter4>::SetPrivateDataHelper'::`1'::dtor$6"}
-{"/cfg_edges":[],"/instructions":[],"/rva":350288,"/size":12,"@id":"`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$5"}
-{"/cfg_edges":[],"/instructions":[],"/rva":160224,"/size":32,"@id":"`std::_List_alloc<0,std::_List_base_types<CDXGIAdapter * __ptr64,std::allocator<CDXGIAdapter * __ptr64> > >::_Buynode0'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":351153,"/size":32,"@id":"`std::vector<CDXGIFactory * __ptr64,std::allocator<CDXGIFactory * __ptr64> >::_Reallocate'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":77132,"/size":52,"@id":"??$_Buynode@AEBQEAVCDXGIFactory@@@?$_List_buy@PEAVCDXGIFactory@@V?$allocator@PEAVCDXGIFactory@@@std@@@std@@QEAAPEAU?$_List_node@PEAVCDXGIFactory@@PEAX@1@PEAU21@0AEBQEAVCDXGIFactory@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":361356,"/size":404,"@id":"??4SAdapterDesc@@QEAAAEAU0@AEBU0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":472116,"/size":432,"@id":"?CreateProxyWindowImpl@ProxyWindow@@AEAAXAEBUCreationParams@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":273436,"/size":180,"@id":"?IsEqualObject@?$CComPtrBase@UIDXGISurface@@@ATL@@QEAA_NPEAUIUnknown@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":111996,"/size":19,"@id":"?IsSoftware@SAdapterDesc@@QEBA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":117344,"/size":16,"@id":"?RetireUsage@CDXGIBaseAdapter@@UEAAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":383100,"/size":57,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,`CDXGISwapChain::GetLastPresentCount'::`2'::SAPIETWHelper>::operator="}
+{"/cfg_edges":[],"/instructions":[],"/rva":149251,"/size":139,"@id":"__imp_load_GetProcessDpiAwarenessInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":461528,"/size":12,"@id":"`CD3D12Device::GetAdapterKernelHandle'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":465345,"/size":37,"@id":"`CD3D12Device::OpenSharedResource1'::`1'::catch$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":158808,"/size":12,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIAdapter4>::SetPrivateDataHelper'::`1'::dtor$6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":350256,"/size":12,"@id":"`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":160336,"/size":32,"@id":"`std::_List_alloc<0,std::_List_base_types<CDXGIAdapter * __ptr64,std::allocator<CDXGIAdapter * __ptr64> > >::_Buynode0'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":351121,"/size":32,"@id":"`std::vector<CDXGIFactory * __ptr64,std::allocator<CDXGIFactory * __ptr64> >::_Reallocate'::`1'::catch$0"}

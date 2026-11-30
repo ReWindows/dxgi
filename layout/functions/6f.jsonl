@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":17216,"/size":48,"@id":"?CheckDirectFlipSupport@CDXGISwapChainDWMLegacy@@UEAAJIPEAUIDXGIResource@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":117792,"/size":16,"@id":"?GetCreationFlags@CDXGIFactory@@UEAAIXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44576,"/size":64,"@id":"?QIAdapterDwm@CDXGIAdapter@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":70304,"/size":92,"@id":"?Register@CTelemetryHelper@@UEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":331568,"/size":272,"@id":"?SetGammaControl@CDXGIOutput@@UEAAJPEBUDXGI_GAMMA_CONTROL@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":429296,"/size":32,"@id":"?SetLatencyHint@CDXGISwapChain@@UEAAJW4DXGI_LATENCY_HINT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":140968,"/size":40,"@id":"?_Xbad_alloc@std@@YAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":351924,"/size":128,"@id":"?erase@?$_Hash@V?$_Umap_traits@PEAUHWND__@@UDCompositionInfo@CLazyModule@@V?$_Uhash_compare@PEAUHWND__@@U?$hash@PEAUHWND__@@@std@@U?$equal_to@PEAUHWND__@@@3@@std@@V?$allocator@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@@5@$0A@@std@@@std@@QEAA?AV?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@@std@@@std@@@2@V?$_List_const_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@@std@@@std@@@2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":457898,"/size":12,"@id":"`CDelegatingUseCountedObject<CD3D12Resource>::CreateInstance'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":117904,"/size":16,"@id":"?GetCreationFlags@CDXGIFactory@@UEAAIXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44688,"/size":64,"@id":"?QIAdapterDwm@CDXGIAdapter@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":70416,"/size":92,"@id":"?Register@CTelemetryHelper@@UEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":331536,"/size":272,"@id":"?SetGammaControl@CDXGIOutput@@UEAAJPEBUDXGI_GAMMA_CONTROL@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":429264,"/size":32,"@id":"?SetLatencyHint@CDXGISwapChain@@UEAAJW4DXGI_LATENCY_HINT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":141080,"/size":40,"@id":"?_Xbad_alloc@std@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":351892,"/size":128,"@id":"?erase@?$_Hash@V?$_Umap_traits@PEAUHWND__@@UDCompositionInfo@CLazyModule@@V?$_Uhash_compare@PEAUHWND__@@U?$hash@PEAUHWND__@@@std@@U?$equal_to@PEAUHWND__@@@3@@std@@V?$allocator@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@@5@$0A@@std@@@std@@QEAA?AV?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@@std@@@std@@@2@V?$_List_const_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@@std@@@std@@@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":457866,"/size":12,"@id":"`CDelegatingUseCountedObject<CD3D12Resource>::CreateInstance'::`1'::dtor$0"}

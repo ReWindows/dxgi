@@ -1,17 +1,17 @@
-{"/rva":48148,"/size":36,"/vaddr":6442499092,"@id":"??1CDXGKernelEnumeration@@QEAA@XZ"}
+{"/rva":48260,"/size":36,"/vaddr":6442499204,"@id":"??1CDXGKernelEnumeration@@QEAA@XZ"}
 {"/rva":556392,"/size":0,"/vaddr":6443007336,"@id":"??_C@_0DO@CABHNGJK@CheckMultiplaneOverlaySupportInt@"}
-{"/rva":277904,"/size":0,"/vaddr":6442728848,"@id":"??_E_com_error@@UEAAPEAXI@Z"}
-{"/rva":52400,"/size":0,"/vaddr":6442503344,"@id":"?CreateSwapChainImpl@CDXGIFactory@@IEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC_INTERNAL@@_NPEAVCDXGIOutput@@PEAUIDXGIResource@@AEBU_GUID@@PEAPEAX@Z"}
+{"/rva":277872,"/size":0,"/vaddr":6442728816,"@id":"??_E_com_error@@UEAAPEAXI@Z"}
+{"/rva":52512,"/size":0,"/vaddr":6442503456,"@id":"?CreateSwapChainImpl@CDXGIFactory@@IEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC_INTERNAL@@_NPEAVCDXGIOutput@@PEAUIDXGIResource@@AEBU_GUID@@PEAPEAX@Z"}
 {"/rva":15104,"/size":0,"/vaddr":6442466048,"@id":"?EnumAdapterByLuid@CDXGIFactory@@UEAAJU_LUID@@AEBU_GUID@@PEAPEAX@Z"}
-{"/rva":120108,"/size":196,"/vaddr":6442571052,"@id":"?FinalConstruct@?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@QEAAXAEBUTConstructorArgs@CDXGISwapChain@@@Z"}
-{"/rva":70452,"/size":188,"/vaddr":6442521396,"@id":"?LogDllAttachEvent@CTelemetryHelper@@QEAAXXZ"}
+{"/rva":120220,"/size":196,"/vaddr":6442571164,"@id":"?FinalConstruct@?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@QEAAXAEBUTConstructorArgs@CDXGISwapChain@@@Z"}
+{"/rva":70564,"/size":188,"/vaddr":6442521508,"@id":"?LogDllAttachEvent@CTelemetryHelper@@QEAAXXZ"}
 {"/rva":26512,"/size":0,"/vaddr":6442477456,"@id":"?RecordWnfUsageIndex@details_abi@wil@@YAXPEBU__WIL__WNF_STATE_NAME@@_KAEBVRawUsageIndex@12@@Z"}
-{"/rva":131852,"/size":0,"/vaddr":6442582796,"@id":"?TakeOwnershipImpl@CDXGIOutput@@QEAAJPEAUIUnknown@@PEAVCDXGISwapChain@@W4Ownership@1@H@Z"}
-{"/rva":111420,"/size":0,"/vaddr":6442562364,"@id":"?UpgradeSwapEffect@@YA?AW4DXGI_SWAP_EFFECT@@_NAEBUDXGI_SWAP_CHAIN_DESC_INTERNAL@@V?$CComPtr@VCDXGIAdapter@@@ATL@@@Z"}
+{"/rva":131964,"/size":0,"/vaddr":6442582908,"@id":"?TakeOwnershipImpl@CDXGIOutput@@QEAAJPEAUIUnknown@@PEAVCDXGISwapChain@@W4Ownership@1@H@Z"}
+{"/rva":111532,"/size":0,"/vaddr":6442562476,"@id":"?UpgradeSwapEffect@@YA?AW4DXGI_SWAP_EFFECT@@_NAEBUDXGI_SWAP_CHAIN_DESC_INTERNAL@@V?$CComPtr@VCDXGIAdapter@@@ATL@@@Z"}
 {"/rva":639256,"/size":0,"/vaddr":6443090200,"@id":"?data@?$_CComChainData@V?$CDXGIUseCountedDeviceSubObjectImpl@UIDXGISwapChain4@@@@VCDXGISwapChain@@@ATL@@2U_ATL_CHAINDATA@2@A"}
 {"/procedure_size":431,"/rva":12284,"/size":431,"/vaddr":6442463228,"@id":"CDXGISwapChain::GetDirectFlipAddRefedOutput"}
 {"/rva":550296,"/size":0,"/vaddr":6443001240,"@id":"IDXGISwapChainPartner_SetPresentDuration_Stop"}
 {"/rva":551032,"/size":0,"/vaddr":6443001976,"@id":"IDXGISwapChain_GetMatrixTransform_Start"}
 {"/rva":502016,"/size":0,"/vaddr":6442952960,"@id":"__imp_memmove_s"}
-{"/procedure_size":12,"/rva":158660,"/size":12,"/vaddr":6442609604,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGISwapChain4>::SetPrivateDataHelper'::`1'::dtor$2"}
-{"/procedure_size":12,"/rva":159437,"/size":12,"/vaddr":6442610381,"@id":"`CMTUseCountedObject<CDXGISwapChainDWMClass<CDXGISwapChainDWMLegacy> >::CreateInstance'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":158772,"/size":12,"/vaddr":6442609716,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGISwapChain4>::SetPrivateDataHelper'::`1'::dtor$2"}
+{"/procedure_size":12,"/rva":159549,"/size":12,"/vaddr":6442610493,"@id":"`CMTUseCountedObject<CDXGISwapChainDWMClass<CDXGISwapChainDWMLegacy> >::CreateInstance'::`1'::dtor$0"}

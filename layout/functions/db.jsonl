@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":298312,"/size":1384,"@id":"??$_Unguarded_partition@PEAUCDXGIEnumeratedMode@@U?$less@VCDXGIModeDesc@@@std@@@std@@YA?AU?$pair@PEAUCDXGIEnumeratedMode@@PEAU1@@0@PEAUCDXGIEnumeratedMode@@0U?$less@VCDXGIModeDesc@@@0@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":94040,"/size":429,"@id":"??1?$CComObject@VCDXGIAdapter@@@ATL@@UEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":359724,"/size":136,"@id":"??1?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":143524,"/size":115,"@id":"??_L@YAXPEAX_KHP6AX0@Z2@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":415520,"/size":144,"@id":"?Set@AutoHRGN@@QEAAAEAV1@PEBUtagRECT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":163856,"/size":41,"@id":"`CDXGISwapChain::PresentImplCore'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":165588,"/size":12,"@id":"`CDXGISwapChain::SetFullscreenState'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":336686,"/size":46,"@id":"`std::_Hash<std::_Umap_traits<HWND__ * __ptr64,CLazyModule::DCompositionInfo,std::_Uhash_compare<HWND__ * __ptr64,std::hash<HWND__ * __ptr64>,std::equal_to<HWND__ * __ptr64> >,std::allocator<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo> >,0> >::_Insert<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo> & __ptr64,std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo> > > > >'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":298280,"/size":1384,"@id":"??$_Unguarded_partition@PEAUCDXGIEnumeratedMode@@U?$less@VCDXGIModeDesc@@@std@@@std@@YA?AU?$pair@PEAUCDXGIEnumeratedMode@@PEAU1@@0@PEAUCDXGIEnumeratedMode@@0U?$less@VCDXGIModeDesc@@@0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":94152,"/size":429,"@id":"??1?$CComObject@VCDXGIAdapter@@@ATL@@UEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":359692,"/size":136,"@id":"??1?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":143636,"/size":115,"@id":"??_L@YAXPEAX_KHP6AX0@Z2@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":415488,"/size":144,"@id":"?Set@AutoHRGN@@QEAAAEAV1@PEBUtagRECT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":163968,"/size":41,"@id":"`CDXGISwapChain::PresentImplCore'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":165700,"/size":12,"@id":"`CDXGISwapChain::SetFullscreenState'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":336654,"/size":46,"@id":"`std::_Hash<std::_Umap_traits<HWND__ * __ptr64,CLazyModule::DCompositionInfo,std::_Uhash_compare<HWND__ * __ptr64,std::hash<HWND__ * __ptr64>,std::equal_to<HWND__ * __ptr64> >,std::allocator<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo> >,0> >::_Insert<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo> & __ptr64,std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo> > > > >'::`1'::catch$0"}

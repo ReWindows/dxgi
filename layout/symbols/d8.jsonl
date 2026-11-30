@@ -1,21 +1,21 @@
-{"/rva":293976,"/size":0,"/vaddr":6442744920,"@id":"??$StretchScanline@$0FJ@$0FH@@@YAXPEAEII0II@Z"}
-{"/rva":382232,"/size":84,"/vaddr":6442833176,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAHAAFH@@@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAAEAAC@@@V?$Valid@$0IAAAEAAD@@@VNoOp@@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@@@V?$Valid@$0IAAHAAAO@@@V?$Valid@$0IIHGABHM@@@V?$Valid@$0IIHKAAAF@@@VNoOp@@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@@@@@YAII@Z"}
+{"/rva":293944,"/size":0,"/vaddr":6442744888,"@id":"??$StretchScanline@$0FJ@$0FH@@@YAXPEAEII0II@Z"}
+{"/rva":382200,"/size":84,"/vaddr":6442833144,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAHAAFH@@@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAAEAAC@@@V?$Valid@$0IAAAEAAD@@@VNoOp@@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@@@V?$Valid@$0IAAHAAAO@@@V?$Valid@$0IIHGABHM@@@V?$Valid@$0IIHKAAAF@@@VNoOp@@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@@@@@YAII@Z"}
 {"/rva":512640,"/size":0,"/vaddr":6442963584,"@id":"??_C@_05MAJJAKPI@FALSE?$AA@"}
 {"/rva":553556,"/size":0,"/vaddr":6443004500,"@id":"??_C@_06HCAKHJJK@Height?$AA@"}
 {"/rva":558928,"/size":0,"/vaddr":6443009872,"@id":"??_C@_0BO@ELPFNPMC@D3DKMTGetSetSwapChainMetadata?$AA@"}
 {"/rva":554904,"/size":0,"/vaddr":6443005848,"@id":"??_C@_0M@GMDHMDJJ@?4?4?4_DISCARD?$AA@"}
-{"/rva":427760,"/size":64,"/vaddr":6442878704,"@id":"?CheckMultiplaneOverlaySupport@CDXGISwapChainDWMLegacy@@UEAAJIPEBUDXGI_CHECK_MULTIPLANEOVERLAYSUPPORT_PLANE_INFO@@PEAH1@Z"}
-{"/rva":445468,"/size":220,"/vaddr":6442896412,"@id":"?LogCreateSwapChainForCompositionEvent@CDXGITelemetryHelper@@QEAAXPEAVCDXGIAdapter@@PEAUIUnknown@@PEBUDXGI_SWAP_CHAIN_DESC1@@PEAPEAUIDXGISwapChain1@@J@Z"}
-{"/rva":350716,"/size":0,"/vaddr":6442801660,"@id":"?_Min@?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBU_LUID@@H@std@@@std@@@std@@SAPEAU?$_Tree_node@U?$pair@$$CBU_LUID@@H@std@@PEAX@2@PEAU32@@Z"}
-{"/rva":125676,"/size":48,"/vaddr":6442576620,"@id":"?_Tidy@?$vector@UDISPLAYCONFIG_PATH_INFO@@V?$allocator@UDISPLAYCONFIG_PATH_INFO@@@std@@@std@@IEAAXXZ"}
-{"/procedure_size":335,"/rva":98640,"/size":335,"/vaddr":6442549584,"@id":"CDXGIBaseAdapter::GetUMDFileNameInfo"}
+{"/rva":427728,"/size":64,"/vaddr":6442878672,"@id":"?CheckMultiplaneOverlaySupport@CDXGISwapChainDWMLegacy@@UEAAJIPEBUDXGI_CHECK_MULTIPLANEOVERLAYSUPPORT_PLANE_INFO@@PEAH1@Z"}
+{"/rva":445436,"/size":220,"/vaddr":6442896380,"@id":"?LogCreateSwapChainForCompositionEvent@CDXGITelemetryHelper@@QEAAXPEAVCDXGIAdapter@@PEAUIUnknown@@PEBUDXGI_SWAP_CHAIN_DESC1@@PEAPEAUIDXGISwapChain1@@J@Z"}
+{"/rva":350684,"/size":0,"/vaddr":6442801628,"@id":"?_Min@?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBU_LUID@@H@std@@@std@@@std@@SAPEAU?$_Tree_node@U?$pair@$$CBU_LUID@@H@std@@PEAX@2@PEAU32@@Z"}
+{"/rva":125788,"/size":48,"/vaddr":6442576732,"@id":"?_Tidy@?$vector@UDISPLAYCONFIG_PATH_INFO@@V?$allocator@UDISPLAYCONFIG_PATH_INFO@@@std@@@std@@IEAAXXZ"}
+{"/procedure_size":335,"/rva":98752,"/size":335,"/vaddr":6442549696,"@id":"CDXGIBaseAdapter::GetUMDFileNameInfo"}
 {"/rva":552464,"/size":0,"/vaddr":6443003408,"@id":"EventCheckOverlayColorSpaceSupport"}
 {"/rva":551352,"/size":0,"/vaddr":6443002296,"@id":"EventPresentStart"}
 {"/rva":551128,"/size":0,"/vaddr":6443002072,"@id":"IDXGIFactory_GetWindowAssociation_Start"}
-{"/rva":624544,"/size":0,"/vaddr":6443075488,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_security_sddl_l1_1_0_dll"}
+{"/rva":624528,"/size":0,"/vaddr":6443075472,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_security_sddl_l1_1_0_dll"}
 {"/rva":685032,"/size":0,"/vaddr":6443135976,"@id":"__imp_GetMonitorInfoW"}
 {"/rva":684448,"/size":0,"/vaddr":6443135392,"@id":"__imp_OpenClipboard"}
-{"/rva":150508,"/size":20,"/vaddr":6442601452,"@id":"__imp_load_ConvertStringSidToSidW"}
-{"/rva":149797,"/size":139,"/vaddr":6442600741,"@id":"__imp_load_WindowsCreateStringReference"}
+{"/rva":150620,"/size":20,"/vaddr":6442601564,"@id":"__imp_load_ConvertStringSidToSidW"}
+{"/rva":149909,"/size":139,"/vaddr":6442600853,"@id":"__imp_load_WindowsCreateStringReference"}
 {"/rva":515760,"/size":0,"/vaddr":6442966704,"@id":"__sz_ext_ms_win_ntuser_uicontext_ext_l1_1_0_dll"}
-{"/procedure_size":12,"/rva":163010,"/size":12,"/vaddr":6442613954,"@id":"`std::_Sort<SAdapterDesc * __ptr64,__int64>'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":163122,"/size":12,"/vaddr":6442614066,"@id":"`std::_Sort<SAdapterDesc * __ptr64,__int64>'::`1'::dtor$0"}

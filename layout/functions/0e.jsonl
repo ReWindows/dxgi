@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":363456,"/size":320,"@id":"?CreateExclusiveWindowlessSwapChain@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC1@@PEAUDXGI_SWAP_CHAIN_FULLSCREEN_DESC@@PEAUIDXGIOutput@@PEAPEAUIDXGISwapChainDWM@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":430624,"/size":152,"@id":"?HardwareContentProtectionTeardownCallback@@YAJU_WNF_STATE_NAME@@KPEAU_WNF_TYPE_ID@@PEAXPEBXK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":401904,"/size":303,"@id":"?InitCrossAdapterFence@CDXGISwapChain@@AEAAJAEAUCrossAdapterFence@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43120,"/size":144,"@id":"?OpenKernelHandle@CDXGIAdapter@@UEAAJPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":154864,"/size":16,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WKI@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":161264,"/size":19,"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":368401,"/size":12,"@id":"`CDXGIFactory::CreateSwapChainForHwndImpl'::`1'::dtor$4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":158405,"/size":12,"@id":"`CDXGIFactory::CreateSwapChainImpl'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":363424,"/size":320,"@id":"?CreateExclusiveWindowlessSwapChain@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC1@@PEAUDXGI_SWAP_CHAIN_FULLSCREEN_DESC@@PEAUIDXGIOutput@@PEAPEAUIDXGISwapChainDWM@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":430592,"/size":152,"@id":"?HardwareContentProtectionTeardownCallback@@YAJU_WNF_STATE_NAME@@KPEAU_WNF_TYPE_ID@@PEAXPEBXK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":401872,"/size":303,"@id":"?InitCrossAdapterFence@CDXGISwapChain@@AEAAJAEAUCrossAdapterFence@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43232,"/size":144,"@id":"?OpenKernelHandle@CDXGIAdapter@@UEAAJPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":154976,"/size":16,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WKI@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":161376,"/size":19,"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":368369,"/size":12,"@id":"`CDXGIFactory::CreateSwapChainForHwndImpl'::`1'::dtor$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":158517,"/size":12,"@id":"`CDXGIFactory::CreateSwapChainImpl'::`1'::dtor$0"}

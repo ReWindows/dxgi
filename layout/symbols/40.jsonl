@@ -1,22 +1,22 @@
-{"/rva":338204,"/size":0,"/vaddr":6442789148,"@id":"??1?$ComPtr@UIInspectable@@@WRL@Microsoft@@QEAA@XZ"}
-{"/rva":277564,"/size":16,"/vaddr":6442728508,"@id":"??1?$pair@U_GUID@@VCPrivateData@@@std@@QEAA@XZ"}
-{"/rva":304120,"/size":104,"/vaddr":6442755064,"@id":"??1CETWEvent_IDXGIOutput_GetFrameStatistics@@QEAA@XZ"}
+{"/rva":338172,"/size":0,"/vaddr":6442789116,"@id":"??1?$ComPtr@UIInspectable@@@WRL@Microsoft@@QEAA@XZ"}
+{"/rva":277532,"/size":16,"/vaddr":6442728476,"@id":"??1?$pair@U_GUID@@VCPrivateData@@@std@@QEAA@XZ"}
+{"/rva":304088,"/size":104,"/vaddr":6442755032,"@id":"??1CETWEvent_IDXGIOutput_GetFrameStatistics@@QEAA@XZ"}
 {"/rva":511424,"/size":0,"/vaddr":6442962368,"@id":"??_C@_0BL@BLCGBHPH@D3DKMTFlushHeapTransitions?$AA@"}
 {"/rva":506984,"/size":0,"/vaddr":6442957928,"@id":"??_C@_0CD@LPDCHOLJ@DisplayConfigGetDeviceInfo?5faile@"}
 {"/rva":512200,"/size":0,"/vaddr":6442963144,"@id":"??_C@_0CK@MOBMJIOF@D3DKMTWaitForSynchronizationObje@"}
 {"/rva":545568,"/size":0,"/vaddr":6442996512,"@id":"??_C@_0P@JNMILKLK@ASTC_8X5_UNORM?$AA@"}
-{"/rva":153052,"/size":916,"/vaddr":6442603996,"@id":"?CheckOcclusion@CDXGIFactory@@SAJPEAUHWND__@@0PEA_N1@Z"}
-{"/rva":399456,"/size":64,"/vaddr":6442850400,"@id":"?GetFrameStatisticsPartner@CDXGISwapChain@@UEAAJPEAUDXGI_FRAME_STATISTICS_PARTNER@@@Z"}
-{"/rva":131356,"/size":0,"/vaddr":6442582300,"@id":"?PrepUser@CPrepWin32Sentinel@CDXGISwapChain@@AEAAJAEBUDXGI_OUTPUT_DESC@@PEBVCDXGIModeDesc@@@Z"}
-{"/rva":156764,"/size":1163,"/vaddr":6442607708,"@id":"?QueryUserGPUPreferenceForCurrentProcessImpl@@YA?AW4GENERAL_GPU_PREFERENCE@@P6AXJPEBD0H@Z@Z"}
-{"/procedure_size":433,"/rva":36004,"/size":433,"/vaddr":6442486948,"@id":"CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIAdapter4>::SetPrivateDataHelper"}
-{"/procedure_size":46,"/rva":56052,"/size":46,"/vaddr":6442506996,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2147942487>,Valid<2147942414>,Valid<2289696769>,Valid<2289696773>,Valid<2289435004>,Valid<2289762306>,Valid<2289696802>,Valid<2289436778>,Valid<2289436794>,Valid<2289696805>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,DXGIContractHrBase>::operator="}
-{"/rva":473560,"/size":28,"/vaddr":6442924504,"@id":"GetValidGpuPreference"}
-{"/rva":149296,"/size":84,"/vaddr":6442600240,"@id":"IsShell_IsLockedPresent"}
-{"/rva":624032,"/size":0,"/vaddr":6443074976,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_rtcore_ntuser_cursor_l1_1_0_dll"}
-{"/procedure_size":93,"/rva":166904,"/size":93,"/vaddr":6442617848,"@id":"__DllMainCRTStartup$filt$5"}
-{"/procedure_size":12,"/rva":436732,"/size":12,"/vaddr":6442887676,"@id":"`CDXGIIndirectSwapChain::Create'::`1'::dtor$0"}
-{"/procedure_size":32,"/rva":444577,"/size":32,"/vaddr":6442895521,"@id":"`std::vector<unsigned int,std::allocator<unsigned int> >::resize'::`1'::catch$0"}
-{"/procedure_size":32,"/rva":444773,"/size":32,"/vaddr":6442895717,"@id":"`std::vector<void * __ptr64,std::allocator<void * __ptr64> >::resize'::`1'::catch$0"}
+{"/rva":153164,"/size":916,"/vaddr":6442604108,"@id":"?CheckOcclusion@CDXGIFactory@@SAJPEAUHWND__@@0PEA_N1@Z"}
+{"/rva":399424,"/size":64,"/vaddr":6442850368,"@id":"?GetFrameStatisticsPartner@CDXGISwapChain@@UEAAJPEAUDXGI_FRAME_STATISTICS_PARTNER@@@Z"}
+{"/rva":131468,"/size":0,"/vaddr":6442582412,"@id":"?PrepUser@CPrepWin32Sentinel@CDXGISwapChain@@AEAAJAEBUDXGI_OUTPUT_DESC@@PEBVCDXGIModeDesc@@@Z"}
+{"/rva":156876,"/size":1163,"/vaddr":6442607820,"@id":"?QueryUserGPUPreferenceForCurrentProcessImpl@@YA?AW4GENERAL_GPU_PREFERENCE@@P6AXJPEBD0H@Z@Z"}
+{"/procedure_size":433,"/rva":36116,"/size":433,"/vaddr":6442487060,"@id":"CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIAdapter4>::SetPrivateDataHelper"}
+{"/procedure_size":46,"/rva":56164,"/size":46,"/vaddr":6442507108,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2147942487>,Valid<2147942414>,Valid<2289696769>,Valid<2289696773>,Valid<2289435004>,Valid<2289762306>,Valid<2289696802>,Valid<2289436778>,Valid<2289436794>,Valid<2289696805>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,DXGIContractHrBase>::operator="}
+{"/rva":473528,"/size":28,"/vaddr":6442924472,"@id":"GetValidGpuPreference"}
+{"/rva":149408,"/size":84,"/vaddr":6442600352,"@id":"IsShell_IsLockedPresent"}
+{"/rva":624016,"/size":0,"/vaddr":6443074960,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_rtcore_ntuser_cursor_l1_1_0_dll"}
+{"/procedure_size":93,"/rva":167016,"/size":93,"/vaddr":6442617960,"@id":"__DllMainCRTStartup$filt$5"}
+{"/procedure_size":12,"/rva":436700,"/size":12,"/vaddr":6442887644,"@id":"`CDXGIIndirectSwapChain::Create'::`1'::dtor$0"}
+{"/procedure_size":32,"/rva":444545,"/size":32,"/vaddr":6442895489,"@id":"`std::vector<unsigned int,std::allocator<unsigned int> >::resize'::`1'::catch$0"}
+{"/procedure_size":32,"/rva":444741,"/size":32,"/vaddr":6442895685,"@id":"`std::vector<void * __ptr64,std::allocator<void * __ptr64> >::resize'::`1'::catch$0"}
 {"/procedure_size":207,"/rva":30612,"/size":207,"/vaddr":6442481556,"@id":"wil::details::EnabledStateManager::SubscribeFeaturePropertyCacheToEnabledStateChanges"}
-{"/rva":624864,"/size":0,"/vaddr":6443075808,"@id":"dcomp_NULL_THUNK_DATA_DLN"}
+{"/rva":624848,"/size":0,"/vaddr":6443075792,"@id":"dcomp_NULL_THUNK_DATA_DLN"}

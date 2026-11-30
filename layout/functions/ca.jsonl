@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":285856,"/size":96,"@id":"??$Sample@$0FH@@@YAXPEAEPEAM@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":115712,"/size":413,"@id":"??1HybridInfo@CDXGISwapChain@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":339848,"/size":198,"@id":"?CheckDxgiDebugDll@@YAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":99120,"/size":446,"@id":"?CheckInterfaceSupport@CDXGIAdapter@@UEAAJAEBU_GUID@@PEAT_LARGE_INTEGER@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":256904,"/size":44,"@id":"?InternalRelease@?$ComPtr@UIActivationFactory@@@WRL@Microsoft@@IEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":259400,"/size":40,"@id":"?RecordReturn@details@wil@@YAHJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":166820,"/size":84,"@id":"__DllMainCRTStartup$filt$4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":163430,"/size":12,"@id":"`CDXGIFactory::MakeWindowAssociation'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":163564,"/size":12,"@id":"`CLazyModule::CLazyModule'::`1'::dtor$8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":159168,"/size":32,"@id":"`std::_List_alloc<0,std::_List_base_types<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo>,std::allocator<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo> > > >::_Buynode0'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":285824,"/size":96,"@id":"??$Sample@$0FH@@@YAXPEAEPEAM@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":115824,"/size":413,"@id":"??1HybridInfo@CDXGISwapChain@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":339816,"/size":198,"@id":"?CheckDxgiDebugDll@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":99232,"/size":446,"@id":"?CheckInterfaceSupport@CDXGIAdapter@@UEAAJAEBU_GUID@@PEAT_LARGE_INTEGER@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":256872,"/size":44,"@id":"?InternalRelease@?$ComPtr@UIActivationFactory@@@WRL@Microsoft@@IEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":259368,"/size":40,"@id":"?RecordReturn@details@wil@@YAHJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":166932,"/size":84,"@id":"__DllMainCRTStartup$filt$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":163542,"/size":12,"@id":"`CDXGIFactory::MakeWindowAssociation'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":163676,"/size":12,"@id":"`CLazyModule::CLazyModule'::`1'::dtor$8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":159280,"/size":32,"@id":"`std::_List_alloc<0,std::_List_base_types<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo>,std::allocator<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo> > > >::_Buynode0'::`1'::catch$0"}

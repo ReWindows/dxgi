@@ -1,21 +1,21 @@
-{"/procedure_size":44,"/rva":305012,"/size":44,"/vaddr":6442755956,"@id":"<lambda_bec204ad8990658612c367a265bb9869>::operator()"}
-{"/rva":267104,"/size":0,"/vaddr":6442718048,"@id":"??1?$CComPtr@UIDXGIDevice@@@ATL@@QEAA@XZ"}
+{"/procedure_size":44,"/rva":304980,"/size":44,"/vaddr":6442755924,"@id":"<lambda_bec204ad8990658612c367a265bb9869>::operator()"}
+{"/rva":267072,"/size":0,"/vaddr":6442718016,"@id":"??1?$CComPtr@UIDXGIDevice@@@ATL@@QEAA@XZ"}
 {"/rva":543912,"/size":0,"/vaddr":6442994856,"@id":"??_C@_09CGBLLNDM@R16_FLOAT?$AA@"}
 {"/rva":511720,"/size":0,"/vaddr":6442962664,"@id":"??_C@_0CF@CBPHPBJO@D3DKMTOpenSyncObjectNtHandleFrom@"}
-{"/rva":460560,"/size":112,"/vaddr":6442911504,"@id":"?DriverSupportsOverlays@CD3D12Device@@UEAAHXZ"}
-{"/rva":371120,"/size":204,"/vaddr":6442822064,"@id":"?EnumWarpAdapter@CDXGIFactory@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":321840,"/size":48,"/vaddr":6442772784,"@id":"?GetDesc@CSourceBitsExistingDXGISurface@@UEAAXPEAUDXGI_SURFACE_DESC@@@Z"}
-{"/procedure_size":167,"/rva":70948,"/size":167,"/vaddr":6442521892,"@id":"CDXGIOutput::DriverSupportsKernelOverlayCaps"}
-{"/procedure_size":107,"/rva":131460,"/size":107,"/vaddr":6442582404,"@id":"CDXGIOutput::FindClosestMatchingModeDwm"}
-{"/procedure_size":1868,"/rva":112076,"/size":1868,"/vaddr":6442563020,"@id":"CDXGISwapChain::CDXGISwapChain"}
-{"/rva":425684,"/size":436,"/vaddr":6442876628,"@id":"McTemplateU0puuPR2ppqqqqtxPR2pxuu"}
+{"/rva":460528,"/size":112,"/vaddr":6442911472,"@id":"?DriverSupportsOverlays@CD3D12Device@@UEAAHXZ"}
+{"/rva":371088,"/size":204,"/vaddr":6442822032,"@id":"?EnumWarpAdapter@CDXGIFactory@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":321808,"/size":48,"/vaddr":6442772752,"@id":"?GetDesc@CSourceBitsExistingDXGISurface@@UEAAXPEAUDXGI_SURFACE_DESC@@@Z"}
+{"/procedure_size":167,"/rva":71060,"/size":167,"/vaddr":6442522004,"@id":"CDXGIOutput::DriverSupportsKernelOverlayCaps"}
+{"/procedure_size":107,"/rva":131572,"/size":107,"/vaddr":6442582516,"@id":"CDXGIOutput::FindClosestMatchingModeDwm"}
+{"/procedure_size":1868,"/rva":112188,"/size":1868,"/vaddr":6442563132,"@id":"CDXGISwapChain::CDXGISwapChain"}
+{"/rva":425652,"/size":436,"/vaddr":6442876596,"@id":"McTemplateU0puuPR2ppqqqqtxPR2pxuu"}
 {"/rva":507552,"/size":0,"/vaddr":6442958496,"@id":"WNF_PO_ENERGY_SAVER_STATE"}
 {"/rva":501712,"/size":0,"/vaddr":6442952656,"@id":"__imp_D3DKMTAdjustFullscreenGamma"}
 {"/rva":500688,"/size":0,"/vaddr":6442951632,"@id":"__imp_ResolveDelayLoadedAPI"}
 {"/rva":684080,"/size":0,"/vaddr":6443135024,"@id":"__imp_RoGetMatchingRestrictedErrorInfo"}
-{"/rva":147336,"/size":18,"/vaddr":6442598280,"@id":"__imp_load_DispatchMessageA"}
-{"/procedure_size":12,"/rva":162992,"/size":12,"/vaddr":6442613936,"@id":"`ATL::CComObject<CDXGIAdapter>::CreateInstance'::`1'::dtor$18"}
-{"/procedure_size":12,"/rva":467587,"/size":12,"/vaddr":6442918531,"@id":"`CD3D12Device::Present'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":163604,"/size":12,"/vaddr":6442614548,"@id":"`CDXGIFactory::GetDeviceAdapter'::`1'::dtor$1"}
-{"/procedure_size":12,"/rva":426536,"/size":12,"/vaddr":6442877480,"@id":"`TComObject<CD3D12Device>::CreateInstance'::`1'::dtor$3"}
-{"/procedure_size":23,"/rva":158947,"/size":23,"/vaddr":6442609891,"@id":"`std::_Uninit_move<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<SGuid const ,CPrivateData> > > > * __ptr64,std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<SGuid const ,CPrivateData> > > > * __ptr64,std::_Wrap_alloc<std::allocator<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<SGuid const ,CPrivateData> > > > > >,std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<SGuid const ,CPrivateData> > > > >'::`1'::catch$0"}
+{"/rva":147448,"/size":18,"/vaddr":6442598392,"@id":"__imp_load_DispatchMessageA"}
+{"/procedure_size":12,"/rva":163104,"/size":12,"/vaddr":6442614048,"@id":"`ATL::CComObject<CDXGIAdapter>::CreateInstance'::`1'::dtor$18"}
+{"/procedure_size":12,"/rva":467555,"/size":12,"/vaddr":6442918499,"@id":"`CD3D12Device::Present'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":163716,"/size":12,"/vaddr":6442614660,"@id":"`CDXGIFactory::GetDeviceAdapter'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":426504,"/size":12,"/vaddr":6442877448,"@id":"`TComObject<CD3D12Device>::CreateInstance'::`1'::dtor$3"}
+{"/procedure_size":23,"/rva":159059,"/size":23,"/vaddr":6442610003,"@id":"`std::_Uninit_move<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<SGuid const ,CPrivateData> > > > * __ptr64,std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<SGuid const ,CPrivateData> > > > * __ptr64,std::_Wrap_alloc<std::allocator<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<SGuid const ,CPrivateData> > > > > >,std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<SGuid const ,CPrivateData> > > > >'::`1'::catch$0"}

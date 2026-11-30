@@ -1,21 +1,21 @@
-{"/rva":297668,"/size":396,"/vaddr":6442748612,"@id":"??$_Sort@PEAUCDXGIEnumeratedMode@@_JU?$less@VCDXGIModeDesc@@@std@@@std@@YAXPEAUCDXGIEnumeratedMode@@0_JU?$less@VCDXGIModeDesc@@@0@@Z"}
-{"/rva":118372,"/size":316,"/vaddr":6442569316,"@id":"??1?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@UEAA@XZ"}
+{"/rva":297636,"/size":396,"/vaddr":6442748580,"@id":"??$_Sort@PEAUCDXGIEnumeratedMode@@_JU?$less@VCDXGIModeDesc@@@std@@@std@@YAXPEAUCDXGIEnumeratedMode@@0_JU?$less@VCDXGIModeDesc@@@0@@Z"}
+{"/rva":118484,"/size":316,"/vaddr":6442569428,"@id":"??1?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@UEAA@XZ"}
 {"/rva":544704,"/size":0,"/vaddr":6442995648,"@id":"??_C@_04NPCCNEHM@Y416?$AA@"}
 {"/rva":554728,"/size":0,"/vaddr":6443005672,"@id":"??_C@_08NCLDELP@?4?4?4_HWND?$AA@"}
 {"/rva":513528,"/size":0,"/vaddr":6442964472,"@id":"??_C@_0BN@JLJNLKLK@destination_address_required?$AA@"}
-{"/rva":152704,"/size":16,"/vaddr":6442603648,"@id":"?AddRef@?$CComObject@VCDXGIAdapter@@@ATL@@WEHA@EAAKXZ"}
+{"/rva":152816,"/size":16,"/vaddr":6442603760,"@id":"?AddRef@?$CComObject@VCDXGIAdapter@@@ATL@@WEHA@EAAKXZ"}
 {"/rva":14624,"/size":0,"/vaddr":6442465568,"@id":"?CheckHardwareCompositionSupport@CDXGIOutput@@UEAAJPEAI@Z"}
-{"/rva":427952,"/size":32,"/vaddr":6442878896,"@id":"?GetCompositionSurface@CDXGISwapChainDWMLegacy@@UEAAJPEAPEAX@Z"}
-{"/rva":399584,"/size":224,"/vaddr":6442850528,"@id":"?GetFullscreenDesc@CDXGISwapChain@@UEAAJPEAUDXGI_SWAP_CHAIN_FULLSCREEN_DESC@@@Z"}
-{"/rva":41996,"/size":0,"/vaddr":6442492940,"@id":"?StringCbPrintfW@@YAJPEAG_KPEBGZZ"}
+{"/rva":427920,"/size":32,"/vaddr":6442878864,"@id":"?GetCompositionSurface@CDXGISwapChainDWMLegacy@@UEAAJPEAPEAX@Z"}
+{"/rva":399552,"/size":224,"/vaddr":6442850496,"@id":"?GetFullscreenDesc@CDXGISwapChain@@UEAAJPEAUDXGI_SWAP_CHAIN_FULLSCREEN_DESC@@@Z"}
+{"/rva":42108,"/size":0,"/vaddr":6442493052,"@id":"?StringCbPrintfW@@YAJPEAG_KPEBGZZ"}
 {"/rva":496656,"/size":0,"/vaddr":6442947600,"@id":"?_entries@?1??_GetEntries@CDXGIOutputDuplication@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B"}
-{"/rva":264468,"/size":44,"/vaddr":6442715412,"@id":"?length@?$char_traits@D@std@@SA_KPEBD@Z"}
+{"/rva":264436,"/size":44,"/vaddr":6442715380,"@id":"?length@?$char_traits@D@std@@SA_KPEBD@Z"}
 {"/rva":558800,"/size":0,"/vaddr":6443009744,"@id":"AE_LOG"}
-{"/procedure_size":46,"/rva":104428,"/size":46,"/vaddr":6442555372,"@id":"CETWEvent_IDXGIFactory_MakeWindowAssociation::~CETWEvent_IDXGIFactory_MakeWindowAssociation"}
+{"/procedure_size":46,"/rva":104540,"/size":46,"/vaddr":6442555484,"@id":"CETWEvent_IDXGIFactory_MakeWindowAssociation::~CETWEvent_IDXGIFactory_MakeWindowAssociation"}
 {"/rva":551752,"/size":0,"/vaddr":6443002696,"@id":"IDXGISwapChainPartner_SetDestSize_Stop"}
-{"/procedure_size":58,"/rva":136060,"/size":58,"/vaddr":6442587004,"@id":"StringCchCopyW"}
-{"/rva":141840,"/size":68,"/vaddr":6442592784,"@id":"_DllMainCRTStartup"}
+{"/procedure_size":58,"/rva":136172,"/size":58,"/vaddr":6442587116,"@id":"StringCchCopyW"}
+{"/rva":141952,"/size":68,"/vaddr":6442592896,"@id":"_DllMainCRTStartup"}
 {"/rva":551192,"/size":0,"/vaddr":6443002136,"@id":"_GUID_79b9d5f2_879e_4b89_b798_79e47598030c"}
-{"/rva":630080,"/size":0,"/vaddr":6443081024,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-registry-l1-1-0"}
-{"/procedure_size":12,"/rva":158678,"/size":12,"/vaddr":6442609622,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGISwapChain4>::SetPrivateDataHelper'::`1'::dtor$3"}
-{"/procedure_size":38,"/rva":382656,"/size":38,"/vaddr":6442833600,"@id":"wil::details::lambda_call<<lambda_7309058108ccf5c8b757d109e911d927> >::~lambda_call<<lambda_7309058108ccf5c8b757d109e911d927> >"}
+{"/rva":630064,"/size":0,"/vaddr":6443081008,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-registry-l1-1-0"}
+{"/procedure_size":12,"/rva":158790,"/size":12,"/vaddr":6442609734,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGISwapChain4>::SetPrivateDataHelper'::`1'::dtor$3"}
+{"/procedure_size":38,"/rva":382624,"/size":38,"/vaddr":6442833568,"@id":"wil::details::lambda_call<<lambda_7309058108ccf5c8b757d109e911d927> >::~lambda_call<<lambda_7309058108ccf5c8b757d109e911d927> >"}

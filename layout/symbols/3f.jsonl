@@ -1,18 +1,18 @@
-{"/rva":267104,"/size":0,"/vaddr":6442718048,"@id":"??1?$CComPtr@UID3D12LifetimeTracker@@@ATL@@QEAA@XZ"}
+{"/rva":267072,"/size":0,"/vaddr":6442718016,"@id":"??1?$CComPtr@UID3D12LifetimeTracker@@@ATL@@QEAA@XZ"}
 {"/rva":479744,"/size":0,"/vaddr":6442930688,"@id":"??_7?$CComObject@VCDXGIOutput@@@ATL@@6B?$CLockedIndirectFactoryChild@VCDXGIAdapter@@@@@"}
 {"/rva":542416,"/size":0,"/vaddr":6442993360,"@id":"??_C@_0BKF@JJCHIOL@DXGI_SWAP_CHAIN_DESC?$HL?5SwapChainT@"}
-{"/rva":140560,"/size":32,"/vaddr":6442591504,"@id":"?AddRef@?$CComCachedTearOffObject@VCDXGISwapChainDWMLegacy@@@ATL@@UEAAKXZ"}
-{"/rva":256904,"/size":0,"/vaddr":6442707848,"@id":"?InternalRelease@?$ComPtr@UICompositorInterop@Composition@UI@Windows@@@WRL@Microsoft@@IEAAKXZ"}
-{"/rva":256904,"/size":0,"/vaddr":6442707848,"@id":"?InternalRelease@?$ComPtr@UIInspectable@@@WRL@Microsoft@@IEAAKXZ"}
-{"/rva":119024,"/size":0,"/vaddr":6442569968,"@id":"?UCDestroy@CPublicUseCountWatcher@@UEAAXXZ"}
-{"/rva":281456,"/size":124,"/vaddr":6442732400,"@id":"?_Buy@?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@IEAA_N_K@Z"}
+{"/rva":140672,"/size":32,"/vaddr":6442591616,"@id":"?AddRef@?$CComCachedTearOffObject@VCDXGISwapChainDWMLegacy@@@ATL@@UEAAKXZ"}
+{"/rva":256872,"/size":0,"/vaddr":6442707816,"@id":"?InternalRelease@?$ComPtr@UICompositorInterop@Composition@UI@Windows@@@WRL@Microsoft@@IEAAKXZ"}
+{"/rva":256872,"/size":0,"/vaddr":6442707816,"@id":"?InternalRelease@?$ComPtr@UIInspectable@@@WRL@Microsoft@@IEAAKXZ"}
+{"/rva":119136,"/size":0,"/vaddr":6442570080,"@id":"?UCDestroy@CPublicUseCountWatcher@@UEAAXXZ"}
+{"/rva":281424,"/size":124,"/vaddr":6442732368,"@id":"?_Buy@?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@IEAA_N_K@Z"}
 {"/rva":641696,"/size":0,"/vaddr":6443092640,"@id":"?g_pProcessLocalData@details_abi@wil@@3PEAV?$ProcessLocalStorage@UProcessLocalData@details_abi@wil@@@12@EA"}
-{"/procedure_size":250,"/rva":39232,"/size":250,"/vaddr":6442490176,"@id":"CDXGIOutput::GetDesc"}
+{"/procedure_size":250,"/rva":39344,"/size":250,"/vaddr":6442490288,"@id":"CDXGIOutput::GetDesc"}
 {"/rva":552232,"/size":0,"/vaddr":6443003176,"@id":"IDXGISwapChainPartner_SetTargetRect_Start"}
 {"/rva":512576,"/size":0,"/vaddr":6442963520,"@id":"_GUID_2411e7e1_12ac_4ccf_bd14_9798e8534dc0"}
-{"/rva":629860,"/size":0,"/vaddr":6443080804,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-security-base-l1-1-0"}
-{"/rva":149531,"/size":0,"/vaddr":6442600475,"@id":"__tailMerge_api_ms_win_rtcore_ntuser_private_l1_1_7_dll"}
-{"/procedure_size":27,"/rva":462209,"/size":27,"/vaddr":6442913153,"@id":"`CD3D12Device::GetCaps'::`1'::catch$5"}
-{"/procedure_size":16,"/rva":163582,"/size":16,"/vaddr":6442614526,"@id":"`CLazyModule::CLazyModule'::`1'::dtor$9"}
-{"/procedure_size":32,"/rva":337053,"/size":32,"/vaddr":6442787997,"@id":"`std::_Tree<std::_Tmap_traits<_LUID,int,std::less<_LUID>,std::allocator<std::pair<_LUID const ,int> >,0> >::_Insert_nohint<std::pair<_LUID const ,int> & __ptr64,std::_Tree_node<std::pair<_LUID const ,int>,void * __ptr64> * __ptr64>'::`1'::catch$0"}
-{"/procedure_size":32,"/rva":160460,"/size":32,"/vaddr":6442611404,"@id":"`std::_Tree_buy<std::pair<_LUID const ,bool>,std::allocator<std::pair<_LUID const ,bool> > >::_Buynode<std::pair<_LUID,bool> >'::`1'::catch$0"}
+{"/rva":629844,"/size":0,"/vaddr":6443080788,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-security-base-l1-1-0"}
+{"/rva":149643,"/size":0,"/vaddr":6442600587,"@id":"__tailMerge_api_ms_win_rtcore_ntuser_private_l1_1_7_dll"}
+{"/procedure_size":27,"/rva":462177,"/size":27,"/vaddr":6442913121,"@id":"`CD3D12Device::GetCaps'::`1'::catch$5"}
+{"/procedure_size":16,"/rva":163694,"/size":16,"/vaddr":6442614638,"@id":"`CLazyModule::CLazyModule'::`1'::dtor$9"}
+{"/procedure_size":32,"/rva":337021,"/size":32,"/vaddr":6442787965,"@id":"`std::_Tree<std::_Tmap_traits<_LUID,int,std::less<_LUID>,std::allocator<std::pair<_LUID const ,int> >,0> >::_Insert_nohint<std::pair<_LUID const ,int> & __ptr64,std::_Tree_node<std::pair<_LUID const ,int>,void * __ptr64> * __ptr64>'::`1'::catch$0"}
+{"/procedure_size":32,"/rva":160572,"/size":32,"/vaddr":6442611516,"@id":"`std::_Tree_buy<std::pair<_LUID const ,bool>,std::allocator<std::pair<_LUID const ,bool> > >::_Buynode<std::pair<_LUID,bool> >'::`1'::catch$0"}

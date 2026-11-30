@@ -1,22 +1,22 @@
-{"/rva":454080,"/size":144,"/vaddr":6442905024,"@id":"??0SPerQueueTypeData@CD3D12Device@@QEAA@XZ"}
-{"/rva":267104,"/size":0,"/vaddr":6442718048,"@id":"??1?$CComPtr@VCDXGIAdapter@@@ATL@@QEAA@XZ"}
+{"/rva":454048,"/size":144,"/vaddr":6442904992,"@id":"??0SPerQueueTypeData@CD3D12Device@@QEAA@XZ"}
+{"/rva":267072,"/size":0,"/vaddr":6442718016,"@id":"??1?$CComPtr@VCDXGIAdapter@@@ATL@@QEAA@XZ"}
 {"/rva":550064,"/size":0,"/vaddr":6443001008,"@id":"??_C@_03KGBNGMMC@wil?$AA@"}
 {"/rva":509912,"/size":0,"/vaddr":6442960856,"@id":"??_C@_0BI@CEGKHHPC@D3DKMTQueryResourceInfo?$AA@"}
 {"/rva":513864,"/size":0,"/vaddr":6442964808,"@id":"??_C@_0N@IMHKKLEM@not_a_socket?$AA@"}
-{"/rva":385060,"/size":508,"/vaddr":6442836004,"@id":"?AddAppCompatPolicy@@YAXPEBDPEBU_EVENT_DESCRIPTOR@@@Z"}
-{"/rva":151584,"/size":0,"/vaddr":6442602528,"@id":"?AddRef@?$CComObject@VCDXGIAdapter@@@ATL@@WII@EAAKXZ"}
-{"/rva":438568,"/size":152,"/vaddr":6442889512,"@id":"?FreeTableSlot@CDXGIIndirectSwapChain@@AEAAXI@Z"}
-{"/rva":321888,"/size":96,"/vaddr":6442772832,"@id":"?GetDisplayModeList1@CDXGIOutput@@UEAAJW4DXGI_FORMAT@@IPEAIPEAUDXGI_MODE_DESC1@@@Z"}
-{"/rva":98640,"/size":0,"/vaddr":6442549584,"@id":"?GetUMDFileNameInfo@CDXGIBaseAdapter@@QEAAJW4_KMTUMDVERSION@@_NPEAU_D3DKMT_UMDFILENAMEINFO@@@Z"}
-{"/rva":445000,"/size":220,"/vaddr":6442895944,"@id":"?LogCreateSwapChainDDAEvent@CDXGITelemetryHelper@@QEAAXPEAVCDXGIAdapter@@PEAUIUnknown@@PEBUDXGI_SWAP_CHAIN_DESC1@@PEAPEAUIDXGISwapChainDWM1@@J@Z"}
-{"/rva":378176,"/size":80,"/vaddr":6442829120,"@id":"?RegistryAppOnHMDChangedCallback@CDXGIFactory@@SAX_NKPEAX@Z"}
-{"/rva":155984,"/size":16,"/vaddr":6442606928,"@id":"?Release@?$CUseCountedObject@VCD3D12Resource@@@@WBA@EAAKXZ"}
-{"/rva":43868,"/size":0,"/vaddr":6442494812,"@id":"?WilApi_RecordFeatureUsage@details@wil@@YAXIIIPEBD@Z"}
+{"/rva":385028,"/size":508,"/vaddr":6442835972,"@id":"?AddAppCompatPolicy@@YAXPEBDPEBU_EVENT_DESCRIPTOR@@@Z"}
+{"/rva":151696,"/size":0,"/vaddr":6442602640,"@id":"?AddRef@?$CComObject@VCDXGIAdapter@@@ATL@@WII@EAAKXZ"}
+{"/rva":438536,"/size":152,"/vaddr":6442889480,"@id":"?FreeTableSlot@CDXGIIndirectSwapChain@@AEAAXI@Z"}
+{"/rva":321856,"/size":96,"/vaddr":6442772800,"@id":"?GetDisplayModeList1@CDXGIOutput@@UEAAJW4DXGI_FORMAT@@IPEAIPEAUDXGI_MODE_DESC1@@@Z"}
+{"/rva":98752,"/size":0,"/vaddr":6442549696,"@id":"?GetUMDFileNameInfo@CDXGIBaseAdapter@@QEAAJW4_KMTUMDVERSION@@_NPEAU_D3DKMT_UMDFILENAMEINFO@@@Z"}
+{"/rva":444968,"/size":220,"/vaddr":6442895912,"@id":"?LogCreateSwapChainDDAEvent@CDXGITelemetryHelper@@QEAAXPEAVCDXGIAdapter@@PEAUIUnknown@@PEBUDXGI_SWAP_CHAIN_DESC1@@PEAPEAUIDXGISwapChainDWM1@@J@Z"}
+{"/rva":378144,"/size":80,"/vaddr":6442829088,"@id":"?RegistryAppOnHMDChangedCallback@CDXGIFactory@@SAX_NKPEAX@Z"}
+{"/rva":156096,"/size":16,"/vaddr":6442607040,"@id":"?Release@?$CUseCountedObject@VCD3D12Resource@@@@WBA@EAAKXZ"}
+{"/rva":43980,"/size":0,"/vaddr":6442494924,"@id":"?WilApi_RecordFeatureUsage@details@wil@@YAXIIIPEBD@Z"}
 {"/rva":551784,"/size":0,"/vaddr":6443002728,"@id":"IDXGIOutput_GetDisplayModeList_Start"}
-{"/rva":629960,"/size":0,"/vaddr":6443080904,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-version-l1-1-0"}
+{"/rva":629944,"/size":0,"/vaddr":6443080888,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-version-l1-1-0"}
 {"/rva":685088,"/size":0,"/vaddr":6443136032,"@id":"__imp_ChangeDisplaySettingsExW"}
 {"/rva":501744,"/size":0,"/vaddr":6442952688,"@id":"__imp_D3DKMTGetPostCompositionCaps"}
-{"/rva":148174,"/size":18,"/vaddr":6442599118,"@id":"__imp_load_GetWindowDisplayAffinity"}
+{"/rva":148286,"/size":18,"/vaddr":6442599230,"@id":"__imp_load_GetWindowDisplayAffinity"}
 {"/rva":518064,"/size":0,"/vaddr":6442969008,"@id":"__sz_api_ms_win_core_com_l1_1_0_dll"}
-{"/procedure_size":12,"/rva":159401,"/size":12,"/vaddr":6442610345,"@id":"`CDXGIFactory::CreateSoftwareAdapter'::`1'::dtor$1"}
-{"/procedure_size":32,"/rva":351153,"/size":32,"/vaddr":6442802097,"@id":"`std::vector<IDXGIResource * __ptr64,std::allocator<IDXGIResource * __ptr64> >::_Reallocate'::`1'::catch$0"}
+{"/procedure_size":12,"/rva":159513,"/size":12,"/vaddr":6442610457,"@id":"`CDXGIFactory::CreateSoftwareAdapter'::`1'::dtor$1"}
+{"/procedure_size":32,"/rva":351121,"/size":32,"/vaddr":6442802065,"@id":"`std::vector<IDXGIResource * __ptr64,std::allocator<IDXGIResource * __ptr64> >::_Reallocate'::`1'::catch$0"}

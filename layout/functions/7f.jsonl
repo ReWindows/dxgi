@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":266568,"/size":80,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0MAAAAAAN@@@V?$Valid@$0MAAAACLG@@@V?$Valid@$0MAAAACCF@@@V?$Valid@$0MAAAAAAB@@@V?$Valid@$0MAAAAALL@@@VNoOp@@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@@@@@YAII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":337092,"/size":152,"@id":"??$emplace@AEAPEAUHWND__@@UDCompositionInfo@CLazyModule@@@?$_Hash@V?$_Umap_traits@PEAUHWND__@@UDCompositionInfo@CLazyModule@@V?$_Uhash_compare@PEAUHWND__@@U?$hash@PEAUHWND__@@@std@@U?$equal_to@PEAUHWND__@@@3@@std@@V?$allocator@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@@5@$0A@@std@@@std@@QEAA?AU?$pair@V?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@@std@@@std@@@std@@_N@1@AEAPEAUHWND__@@$$QEAUDCompositionInfo@CLazyModule@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":123200,"/size":688,"@id":"?AdapterEnumWnfCallback@@YAJU_WNF_STATE_NAME@@KPEAU_WNF_TYPE_ID@@PEAXPEBXK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39232,"/size":250,"@id":"?GetDesc@CDXGIOutput@@UEAAJPEAUDXGI_OUTPUT_DESC@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":463088,"/size":28,"@id":"?GetMultiplaneOverlayGroupCaps@CD3D12Device@@UEAAJIIPEAUDXGI_INTERNAL_MULTIPLANE_OVERLAY_GROUP_CAPS@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":454592,"/size":82,"@id":"ScopeExit<<lambda_4aa996e9e907d5219f07a346c732b049> >::~ScopeExit<<lambda_4aa996e9e907d5219f07a346c732b049> >"}
-{"/cfg_edges":[],"/instructions":[],"/rva":163712,"/size":12,"@id":"`CDXGISwapChain::PresentImpl'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":431035,"/size":12,"@id":"`StereoModuleData::IsStereoEnabledInternal'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":358053,"/size":12,"@id":"`std::_Unguarded_partition<SAdapterDesc * __ptr64>'::`1'::dtor$10"}
+{"/cfg_edges":[],"/instructions":[],"/rva":266536,"/size":80,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0MAAAAAAN@@@V?$Valid@$0MAAAACLG@@@V?$Valid@$0MAAAACCF@@@V?$Valid@$0MAAAAAAB@@@V?$Valid@$0MAAAAALL@@@VNoOp@@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@@@@@YAII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":337060,"/size":152,"@id":"??$emplace@AEAPEAUHWND__@@UDCompositionInfo@CLazyModule@@@?$_Hash@V?$_Umap_traits@PEAUHWND__@@UDCompositionInfo@CLazyModule@@V?$_Uhash_compare@PEAUHWND__@@U?$hash@PEAUHWND__@@@std@@U?$equal_to@PEAUHWND__@@@3@@std@@V?$allocator@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@@5@$0A@@std@@@std@@QEAA?AU?$pair@V?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@@std@@@std@@@std@@_N@1@AEAPEAUHWND__@@$$QEAUDCompositionInfo@CLazyModule@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":123312,"/size":688,"@id":"?AdapterEnumWnfCallback@@YAJU_WNF_STATE_NAME@@KPEAU_WNF_TYPE_ID@@PEAXPEBXK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39344,"/size":250,"@id":"?GetDesc@CDXGIOutput@@UEAAJPEAUDXGI_OUTPUT_DESC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":463056,"/size":28,"@id":"?GetMultiplaneOverlayGroupCaps@CD3D12Device@@UEAAJIIPEAUDXGI_INTERNAL_MULTIPLANE_OVERLAY_GROUP_CAPS@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":454560,"/size":82,"@id":"ScopeExit<<lambda_4aa996e9e907d5219f07a346c732b049> >::~ScopeExit<<lambda_4aa996e9e907d5219f07a346c732b049> >"}
+{"/cfg_edges":[],"/instructions":[],"/rva":163824,"/size":12,"@id":"`CDXGISwapChain::PresentImpl'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":431003,"/size":12,"@id":"`StereoModuleData::IsStereoEnabledInternal'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":358021,"/size":12,"@id":"`std::_Unguarded_partition<SAdapterDesc * __ptr64>'::`1'::dtor$10"}
