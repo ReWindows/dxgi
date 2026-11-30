@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":369680,"/size":92,"@id":"??0?$CComObject@VCDXGIOutputDuplication@@@ATL@@QEAA@PEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":412216,"/size":88,"@id":"?GetSwapChain@CLazyModule@@QEAAPEAVCDXGISwapChain@@PEAUHWND__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":369600,"/size":92,"@id":"??0?$CComObject@VCDXGIOutputDuplication@@@ATL@@QEAA@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":412136,"/size":88,"@id":"?GetSwapChain@CLazyModule@@QEAAPEAVCDXGISwapChain@@PEAUHWND__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":35408,"/size":48,"@id":"?InitialConfigCallback@@YAJU_WNF_STATE_NAME@@KPEAU_WNF_TYPE_ID@@PEAXPEBXK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":197056,"/size":32,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WHA@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":456972,"/size":114,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,Valid<2147942487>,Valid<142213121>,Valid<142213129>,Valid<142213125>,Valid<142213127>,Valid<2289696773>,Valid<2289696810>,Valid<2147942414>,Valid<2289435004>,Valid<2289696772>,Valid<2289696802>,Valid<2289696778>,Valid<142213130>,Valid<142213167>,NoOp,NoOp,NoOp,NoOp>,`CDXGISwapChain::PresentBuffer'::`2'::SAPIETWHelper>::operator long"}
-{"/cfg_edges":[],"/instructions":[],"/rva":146608,"/size":176,"@id":"TraceLoggingRegisterEx_EtwEventRegister_EtwEventSetInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":382997,"/size":30,"@id":"`ATL::CComObject<CDXGIOutputDuplication>::CreateInstance'::`1'::catch$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":475930,"/size":12,"@id":"`CDXGISwapChain::GetMonitorRect'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":208440,"/size":60,"@id":"`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::catch$26"}
-{"/cfg_edges":[],"/instructions":[],"/rva":191230,"/size":34,"@id":"powf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197120,"/size":32,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WHA@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":456892,"/size":114,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,Valid<2147942487>,Valid<142213121>,Valid<142213129>,Valid<142213125>,Valid<142213127>,Valid<2289696773>,Valid<2289696810>,Valid<2147942414>,Valid<2289435004>,Valid<2289696772>,Valid<2289696802>,Valid<2289696778>,Valid<142213130>,Valid<142213167>,NoOp,NoOp,NoOp,NoOp>,`CDXGISwapChain::PresentBuffer'::`2'::SAPIETWHelper>::operator long"}
+{"/cfg_edges":[],"/instructions":[],"/rva":146560,"/size":176,"@id":"TraceLoggingRegisterEx_EtwEventRegister_EtwEventSetInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":382917,"/size":30,"@id":"`ATL::CComObject<CDXGIOutputDuplication>::CreateInstance'::`1'::catch$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":475850,"/size":12,"@id":"`CDXGISwapChain::GetMonitorRect'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208504,"/size":60,"@id":"`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::catch$26"}
+{"/cfg_edges":[],"/instructions":[],"/rva":191294,"/size":34,"@id":"powf"}

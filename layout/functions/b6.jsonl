@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":375200,"/size":128,"@id":"?CloserDMF@?$CCloserDMF@$01@@UEBA_NAEBVCDXGIModeDesc@@0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":539584,"/size":64,"@id":"?GetGammaCaps@CD3D12Device@@UEAAJPEAUDXGI_GAMMA_CONTROL_CAPABILITIES@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":475344,"/size":276,"@id":"?GetMatrixTransform@CDXGISwapChain@@UEAAJPEAUDXGI_MATRIX_3X2_F@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":501584,"/size":256,"@id":"?SetHardwareProtection@CDXGISwapChain@@UEAAJH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":502080,"/size":48,"@id":"?SetPrivateFrameDuration@CDXGISwapChainDWMLegacy@@UEAAJII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":497140,"/size":156,"@id":"McTemplateU0pqpp_EtwEventWriteTransfer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":205259,"/size":37,"@id":"`CDXGIAdapter::CheckInterfaceSupport'::`1'::catch$3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":206515,"/size":12,"@id":"`StereoModuleData::EvalAvailability'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":332628,"/size":37,"@id":"`std::basic_string<char,std::char_traits<char>,std::allocator<char> >::_Copy'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":375120,"/size":128,"@id":"?CloserDMF@?$CCloserDMF@$01@@UEBA_NAEBVCDXGIModeDesc@@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":539504,"/size":64,"@id":"?GetGammaCaps@CD3D12Device@@UEAAJPEAUDXGI_GAMMA_CONTROL_CAPABILITIES@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":475264,"/size":276,"@id":"?GetMatrixTransform@CDXGISwapChain@@UEAAJPEAUDXGI_MATRIX_3X2_F@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":501504,"/size":256,"@id":"?SetHardwareProtection@CDXGISwapChain@@UEAAJH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":502000,"/size":48,"@id":"?SetPrivateFrameDuration@CDXGISwapChainDWMLegacy@@UEAAJII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":497060,"/size":156,"@id":"McTemplateU0pqpp_EtwEventWriteTransfer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205323,"/size":37,"@id":"`CDXGIAdapter::CheckInterfaceSupport'::`1'::catch$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206579,"/size":12,"@id":"`StereoModuleData::EvalAvailability'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":332548,"/size":37,"@id":"`std::basic_string<char,std::char_traits<char>,std::allocator<char> >::_Copy'::`1'::catch$0"}

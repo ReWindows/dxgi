@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":429756,"/size":76,"@id":"??$rotate@PEAW4DXGI_GPU_PREFERENCE@@@std@@YAPEAW4DXGI_GPU_PREFERENCE@@PEAW41@00@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":529188,"/size":716,"@id":"??0CD3D12Device@@QEAA@AEBUTConstructorArgs@0@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":171200,"/size":135,"@id":"?ApplyHighDPIAwareShim@@YA_NPEAUHMONITOR__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":429676,"/size":76,"@id":"??$rotate@PEAW4DXGI_GPU_PREFERENCE@@@std@@YAPEAW4DXGI_GPU_PREFERENCE@@PEAW41@00@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":529108,"/size":716,"@id":"??0CD3D12Device@@QEAA@AEBUTConstructorArgs@0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":171152,"/size":135,"@id":"?ApplyHighDPIAwareShim@@YA_NPEAUHMONITOR__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":34288,"/size":155,"@id":"?CheckDirectFlipSupport@CDXGISwapChain@@UEAAJIPEAUIDXGIResource@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":407792,"/size":80,"@id":"?D3DKMTGetCachedHybridQueryValue@CDXGKernelEnumeration@@UEAAJPEAU_D3DKMT_HYBRID_LIST@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":195552,"/size":32,"@id":"?GetDesc@CDXGISwapChain@@WFI@EAAJPEAUDXGI_SWAP_CHAIN_DESC@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":157392,"/size":16,"@id":"?PresentMultiplaneOverlay@CD3D12Device@@UEAAJPEAUIDXGIResource@@IPEBU_DXGI_PRESENT_MULTIPLANE_OVERLAY@@PEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":416000,"/size":64,"@id":"?SetAppCompatStringPointer@@YAX_KPEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":422792,"/size":760,"@id":"?erase@?$_Tree@V?$_Tmap_traits@U?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@U?$less@U?$pair@U_LUID@@_K@std@@@2@V?$allocator@U?$pair@$$CBU?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@@std@@@2@$0A@@std@@@std@@QEAA?AV?$_Tree_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBU?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@@std@@@std@@@std@@@2@V?$_Tree_const_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBU?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@@std@@@std@@@std@@@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":407712,"/size":80,"@id":"?D3DKMTGetCachedHybridQueryValue@CDXGKernelEnumeration@@UEAAJPEAU_D3DKMT_HYBRID_LIST@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":195616,"/size":32,"@id":"?GetDesc@CDXGISwapChain@@WFI@EAAJPEAUDXGI_SWAP_CHAIN_DESC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":157344,"/size":16,"@id":"?PresentMultiplaneOverlay@CD3D12Device@@UEAAJPEAUIDXGIResource@@IPEBU_DXGI_PRESENT_MULTIPLANE_OVERLAY@@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":415920,"/size":64,"@id":"?SetAppCompatStringPointer@@YAX_KPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":422712,"/size":760,"@id":"?erase@?$_Tree@V?$_Tmap_traits@U?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@U?$less@U?$pair@U_LUID@@_K@std@@@2@V?$allocator@U?$pair@$$CBU?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@@std@@@2@$0A@@std@@@std@@QEAA?AV?$_Tree_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBU?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@@std@@@std@@@std@@@2@V?$_Tree_const_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBU?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@@std@@@std@@@std@@@2@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":17488,"/size":624,"@id":"SdbFindFirstNamedTag"}
-{"/cfg_edges":[],"/instructions":[],"/rva":205414,"/size":30,"@id":"`CDXGISwapChain::GetCASOTelemetry'::`1'::catch$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205478,"/size":30,"@id":"`CDXGISwapChain::GetCASOTelemetry'::`1'::catch$4"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4672,"/size":12,"@id":"wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''"}

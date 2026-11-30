@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":427780,"/size":200,"@id":"??$_Rotate@PEAW4DXGI_INTERNAL_ADAPTER_ROLES@@_JW41@@std@@YAXPEAW4DXGI_INTERNAL_ADAPTER_ROLES@@00PEA_J0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":431496,"/size":12,"@id":"??1CDXGISwapChainApplicationClass@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":505024,"/size":272,"@id":"?SetStereoEnabled@CDXGIFactory@@UEAAXH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":156272,"/size":32,"@id":"?_GetEntries@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGIFactory7@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":632324,"/size":58,"@id":"AslpFilePartialViewFree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":181031,"/size":139,"@id":"__imp_load_SetRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":188825,"/size":18,"@id":"__imp_load_SetWindowLongPtrA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":336556,"/size":19,"@id":"`CDXGIOutputDuplication::CDXGIOutputDuplication'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":464752,"/size":46,"@id":"`CDXGISwapChain::CreateWindowedIntermediateProxy'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":208120,"/size":12,"@id":"`CDXGISwapChain::SetFullscreenState'::`1'::dtor$3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":403044,"/size":32,"@id":"`std::_List_buy<std::pair<HWND__ * const,CLazyModule::DCompositionInfo>,std::allocator<std::pair<HWND__ * const,CLazyModule::DCompositionInfo> > >::_Buynode<HWND__ * &,CLazyModule::DCompositionInfo>'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":427700,"/size":200,"@id":"??$_Rotate@PEAW4DXGI_INTERNAL_ADAPTER_ROLES@@_JW41@@std@@YAXPEAW4DXGI_INTERNAL_ADAPTER_ROLES@@00PEA_J0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":431416,"/size":12,"@id":"??1CDXGISwapChainApplicationClass@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504944,"/size":272,"@id":"?SetStereoEnabled@CDXGIFactory@@UEAAXH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":156224,"/size":32,"@id":"?_GetEntries@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGIFactory7@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":632244,"/size":58,"@id":"AslpFilePartialViewFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":180983,"/size":139,"@id":"__imp_load_SetRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":188777,"/size":18,"@id":"__imp_load_SetWindowLongPtrA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":336476,"/size":19,"@id":"`CDXGIOutputDuplication::CDXGIOutputDuplication'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":464672,"/size":46,"@id":"`CDXGISwapChain::CreateWindowedIntermediateProxy'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208184,"/size":12,"@id":"`CDXGISwapChain::SetFullscreenState'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":402964,"/size":32,"@id":"`std::_List_buy<std::pair<HWND__ * const,CLazyModule::DCompositionInfo>,std::allocator<std::pair<HWND__ * const,CLazyModule::DCompositionInfo> > >::_Buynode<HWND__ * &,CLazyModule::DCompositionInfo>'::`1'::catch$0"}

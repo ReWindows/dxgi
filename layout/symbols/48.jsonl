@@ -1,19 +1,19 @@
 {"/rva":710384,"/size":0,"/vaddr":6443161328,"@id":"??_C@_0DB@BDLNFOML@Unexpected?5result?5from?5MsgWaitF@"}
 {"/rva":745544,"/size":0,"/vaddr":6443196488,"@id":"??_C@_1BI@HCCAONKE@?$AAF?$AAi?$AAl?$AAe?$AAV?$AAe?$AAr?$AAs?$AAi?$AAo?$AAn@"}
-{"/rva":348016,"/size":64,"/vaddr":6442798960,"@id":"??_G?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@UEAAPEAXI@Z"}
-{"/rva":466520,"/size":180,"/vaddr":6442917464,"@id":"?EmulateDirtyRectPresentVistaBlt@CDXGISwapChain@@QEAAJPEBUtagRECT@@IPEAU2@PEBUSUBRESOURCE_BLT_MAP@@_K@Z"}
-{"/rva":538816,"/size":64,"/vaddr":6442989760,"@id":"?GetContentProtection@CD3D12Device@@UEAA?AUDXGI_INTERNAL_CONTENT_PROTECTION@@XZ"}
-{"/rva":493888,"/size":48,"/vaddr":6442944832,"@id":"?UCEstablishCyclicReferences@CDXGISwapChain@@UEAAXXZ"}
-{"/rva":111552,"/size":32,"/vaddr":6442562496,"@id":"?WddmVersion@CDXGIBaseAdapter@@UEAA?AW4_QAI_DRIVERVERSION@@XZ"}
-{"/procedure_size":40,"/rva":619889,"/size":40,"/vaddr":6443070833,"@id":"AslpFileGetChecksum$filt$0"}
-{"/rva":610252,"/size":552,"/vaddr":6443061196,"@id":"AslpPathWildcardAllocMatchNode"}
+{"/rva":347936,"/size":64,"/vaddr":6442798880,"@id":"??_G?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@UEAAPEAXI@Z"}
+{"/rva":466440,"/size":180,"/vaddr":6442917384,"@id":"?EmulateDirtyRectPresentVistaBlt@CDXGISwapChain@@QEAAJPEBUtagRECT@@IPEAU2@PEBUSUBRESOURCE_BLT_MAP@@_K@Z"}
+{"/rva":538736,"/size":64,"/vaddr":6442989680,"@id":"?GetContentProtection@CD3D12Device@@UEAA?AUDXGI_INTERNAL_CONTENT_PROTECTION@@XZ"}
+{"/rva":493808,"/size":48,"/vaddr":6442944752,"@id":"?UCEstablishCyclicReferences@CDXGISwapChain@@UEAAXXZ"}
+{"/rva":111504,"/size":32,"/vaddr":6442562448,"@id":"?WddmVersion@CDXGIBaseAdapter@@UEAA?AW4_QAI_DRIVERVERSION@@XZ"}
+{"/procedure_size":40,"/rva":619809,"/size":40,"/vaddr":6443070753,"@id":"AslpFileGetChecksum$filt$0"}
+{"/rva":610172,"/size":552,"/vaddr":6443061116,"@id":"AslpPathWildcardAllocMatchNode"}
 {"/procedure_size":96,"/rva":31448,"/size":96,"/vaddr":6442482392,"@id":"StringVPrintfWorkerW#1"}
-{"/rva":810712,"/size":0,"/vaddr":6443261656,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_draw_l1_1_0_dll"}
-{"/rva":181489,"/size":18,"/vaddr":6442632433,"@id":"__imp_load_QueryDisplayConfig"}
-{"/procedure_size":12,"/rva":354679,"/size":12,"/vaddr":6442805623,"@id":"`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC1>'::`1'::dtor$1"}
-{"/procedure_size":12,"/rva":468224,"/size":12,"/vaddr":6442919168,"@id":"`CDXGISwapChain::EnsureChildDeviceInternal'::`1'::dtor$1"}
-{"/procedure_size":12,"/rva":534740,"/size":12,"/vaddr":6442985684,"@id":"`CUseCountedObject<CD3D12Resource>::CreateInstance'::`1'::dtor$0"}
-{"/procedure_size":32,"/rva":205696,"/size":32,"/vaddr":6442656640,"@id":"`std::_List_alloc<0,std::_List_base_types<CDXGISwapChain *,std::allocator<CDXGISwapChain *> > >::_Buynode0'::`1'::catch$0"}
-{"/procedure_size":23,"/rva":210288,"/size":23,"/vaddr":6442661232,"@id":"wil::details::`dynamic atexit destructor for 'g_featureStateManager''"}
-{"/procedure_size":12,"/rva":210320,"/size":12,"/vaddr":6442661264,"@id":"wil::details::`dynamic atexit destructor for 'g_processLocalData''"}
+{"/rva":810688,"/size":0,"/vaddr":6443261632,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_draw_l1_1_0_dll"}
+{"/rva":181441,"/size":18,"/vaddr":6442632385,"@id":"__imp_load_QueryDisplayConfig"}
+{"/procedure_size":12,"/rva":354599,"/size":12,"/vaddr":6442805543,"@id":"`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC1>'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":468144,"/size":12,"/vaddr":6442919088,"@id":"`CDXGISwapChain::EnsureChildDeviceInternal'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":534660,"/size":12,"/vaddr":6442985604,"@id":"`CUseCountedObject<CD3D12Resource>::CreateInstance'::`1'::dtor$0"}
+{"/procedure_size":32,"/rva":205760,"/size":32,"/vaddr":6442656704,"@id":"`std::_List_alloc<0,std::_List_base_types<CDXGISwapChain *,std::allocator<CDXGISwapChain *> > >::_Buynode0'::`1'::catch$0"}
+{"/procedure_size":23,"/rva":210352,"/size":23,"/vaddr":6442661296,"@id":"wil::details::`dynamic atexit destructor for 'g_featureStateManager''"}
+{"/procedure_size":12,"/rva":210384,"/size":12,"/vaddr":6442661328,"@id":"wil::details::`dynamic atexit destructor for 'g_processLocalData''"}
 {"/rva":881016,"/size":0,"/vaddr":6443331960,"@id":"api-ms-win-service-winsvc-l1-1-0_NULL_THUNK_DATA_DLA"}

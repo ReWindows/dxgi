@@ -8,23 +8,23 @@
 {"/rva":679048,"/size":0,"/vaddr":6443129992,"@id":"??_C@_0L@BLPOFLNJ@owner?5dead@"}
 {"/rva":696080,"/size":0,"/vaddr":6443147024,"@id":"??_C@_15EFGCAOOD@?$AAD?$AA?3@"}
 {"/rva":711184,"/size":0,"/vaddr":6443162128,"@id":"??_C@_19CIJIHAKK@?$AAN?$AAU?$AAL?$AAL@"}
-{"/rva":375472,"/size":128,"/vaddr":6442826416,"@id":"?CloserDMF@?$CCloserDMF@$03@@UEBA_NAEBVCDXGIModeDesc@@0@Z"}
-{"/rva":437280,"/size":304,"/vaddr":6442888224,"@id":"?CreateSwapChainDWM@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC1@@PEAUDXGI_SWAP_CHAIN_FULLSCREEN_DESC@@PEAUIDXGIOutput@@PEAPEAUIDXGISwapChainDWM@@@Z"}
-{"/rva":84864,"/size":0,"/vaddr":6442535808,"@id":"?GetAppCompatString@@YAHPEA_KPEAD_N@Z"}
-{"/rva":104684,"/size":44,"/vaddr":6442555628,"@id":"?IsWindowedInternal@CDXGISwapChain@@QEBA_NXZ"}
-{"/rva":495536,"/size":284,"/vaddr":6442946480,"@id":"?UpdatePrintScreenHandling@CDXGISwapChain@@IEAAXXZ"}
+{"/rva":375392,"/size":128,"/vaddr":6442826336,"@id":"?CloserDMF@?$CCloserDMF@$03@@UEBA_NAEBVCDXGIModeDesc@@0@Z"}
+{"/rva":437200,"/size":304,"/vaddr":6442888144,"@id":"?CreateSwapChainDWM@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC1@@PEAUDXGI_SWAP_CHAIN_FULLSCREEN_DESC@@PEAUIDXGIOutput@@PEAPEAUIDXGISwapChainDWM@@@Z"}
+{"/rva":84816,"/size":0,"/vaddr":6442535760,"@id":"?GetAppCompatString@@YAHPEA_KPEAD_N@Z"}
+{"/rva":104636,"/size":44,"/vaddr":6442555580,"@id":"?IsWindowedInternal@CDXGISwapChain@@QEBA_NXZ"}
+{"/rva":495456,"/size":284,"/vaddr":6442946400,"@id":"?UpdatePrintScreenHandling@CDXGISwapChain@@IEAAXXZ"}
 {"/rva":50412,"/size":0,"/vaddr":6442501356,"@id":"?Write@UsageIndexProperty@details_abi@wil@@QEBA_NAEAPEAEPEAE@Z"}
 {"/rva":840968,"/size":0,"/vaddr":6443291912,"@id":"?g_wil_details_internalGetFeatureEnabledState@@3P6A?AW4FEATURE_ENABLED_STATE@@IW4FEATURE_CHANGE_TIME@@PEAH@ZEA"}
 {"/rva":831248,"/size":0,"/vaddr":6443282192,"@id":"?g_wil_details_ntdllModuleHandle@@3PEAUHINSTANCE__@@EA"}
 {"/rva":708464,"/size":0,"/vaddr":6443159408,"@id":"IDXGISwapChainPartner_PresentBuffer_Start"}
-{"/rva":818336,"/size":0,"/vaddr":6443269280,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-sysinfo-l1-1-0"}
+{"/rva":818320,"/size":0,"/vaddr":6443269264,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-sysinfo-l1-1-0"}
 {"/rva":662808,"/size":0,"/vaddr":6443113752,"@id":"__imp_CreateMutexW"}
 {"/rva":881824,"/size":0,"/vaddr":6443332768,"@id":"__imp_SetRectRgn"}
-{"/rva":184230,"/size":18,"/vaddr":6442635174,"@id":"__imp_load_GetForegroundWindow"}
-{"/rva":186336,"/size":0,"/vaddr":6442637280,"@id":"__tailMerge_api_ms_win_service_winsvc_l1_1_0_dll"}
-{"/rva":191264,"/size":32,"/vaddr":6442642208,"@id":"_guard_dispatch_icall_nop"}
-{"/procedure_size":12,"/rva":435555,"/size":12,"/vaddr":6442886499,"@id":"`CDXGIFactory::CreateIndirectSwapChainImpl'::`1'::dtor$1"}
-{"/procedure_size":12,"/rva":468248,"/size":12,"/vaddr":6442919192,"@id":"`CDXGISwapChain::EnsureChildDeviceInternal'::`1'::dtor$3"}
-{"/procedure_size":12,"/rva":205641,"/size":12,"/vaddr":6442656585,"@id":"`CDXGISwapChain::InitializeSwapChainCompositionState'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":208249,"/size":12,"/vaddr":6442659193,"@id":"`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::dtor$0"}
-{"/procedure_size":47,"/rva":210057,"/size":47,"/vaddr":6442661001,"@id":"``eh vector copy constructor iterator''::`1'::fin$0"}
+{"/rva":184182,"/size":18,"/vaddr":6442635126,"@id":"__imp_load_GetForegroundWindow"}
+{"/rva":186288,"/size":0,"/vaddr":6442637232,"@id":"__tailMerge_api_ms_win_service_winsvc_l1_1_0_dll"}
+{"/rva":191328,"/size":32,"/vaddr":6442642272,"@id":"_guard_dispatch_icall_nop"}
+{"/procedure_size":12,"/rva":435475,"/size":12,"/vaddr":6442886419,"@id":"`CDXGIFactory::CreateIndirectSwapChainImpl'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":468168,"/size":12,"/vaddr":6442919112,"@id":"`CDXGISwapChain::EnsureChildDeviceInternal'::`1'::dtor$3"}
+{"/procedure_size":12,"/rva":205705,"/size":12,"/vaddr":6442656649,"@id":"`CDXGISwapChain::InitializeSwapChainCompositionState'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":208313,"/size":12,"/vaddr":6442659257,"@id":"`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::dtor$0"}
+{"/procedure_size":47,"/rva":210121,"/size":47,"/vaddr":6442661065,"@id":"``eh vector copy constructor iterator''::`1'::fin$0"}

@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":95912,"/size":332,"@id":"??1CLazyModule@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":95864,"/size":332,"@id":"??1CLazyModule@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":48868,"/size":68,"@id":"?CleanupThread@?$ThreadAffinitizedWorkerThread@W4MUTEX_COMMANDS@@@@IEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":471904,"/size":84,"@id":"?GetColorSpace@CDXGISwapChain@@UEAA?AW4DXGI_MULTIPLANE_OVERLAY_YCbCr_FLAGS@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":471824,"/size":84,"@id":"?GetColorSpace@CDXGISwapChain@@UEAA?AW4DXGI_MULTIPLANE_OVERLAY_YCbCr_FLAGS@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":34688,"/size":132,"@id":"?GetPrimaryVidPnSourceId@CDXGIBaseAdapter@@UEAAIXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":343308,"/size":12,"@id":"`CDXGIOutputDuplication::Initialize'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":593065,"/size":30,"@id":"`CHDRConverterDx11::Initialize'::`1'::catch$31"}
-{"/cfg_edges":[],"/instructions":[],"/rva":511444,"/size":30,"@id":"`DXGICreateLightweightDeviceForAdapter'::`1'::catch$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":203339,"/size":32,"@id":"`std::vector<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<HWND__ * const,CLazyModule::DCompositionInfo> > > >,std::_Wrap_alloc<std::allocator<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<HWND__ * const,CLazyModule::DCompositionInfo> > > > > > >::_Reallocate'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":343228,"/size":12,"@id":"`CDXGIOutputDuplication::Initialize'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":592985,"/size":30,"@id":"`CHDRConverterDx11::Initialize'::`1'::catch$31"}
+{"/cfg_edges":[],"/instructions":[],"/rva":511364,"/size":30,"@id":"`DXGICreateLightweightDeviceForAdapter'::`1'::catch$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203403,"/size":32,"@id":"`std::vector<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<HWND__ * const,CLazyModule::DCompositionInfo> > > >,std::_Wrap_alloc<std::allocator<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<HWND__ * const,CLazyModule::DCompositionInfo> > > > > > >::_Reallocate'::`1'::catch$0"}

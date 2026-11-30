@@ -2,20 +2,20 @@
 {"/rva":701024,"/size":0,"/vaddr":6443151968,"@id":"??_C@_0BB@KBEIHG@R10G10B10X2_UINT@"}
 {"/rva":678016,"/size":0,"/vaddr":6443128960,"@id":"??_C@_0BE@GAOJJFPC@wrong_protocol_type@"}
 {"/rva":719600,"/size":0,"/vaddr":6443170544,"@id":"??_C@_0BP@ILCMKNGE@Proxy?5window?5promotion?5failed?6@"}
-{"/rva":751696,"/size":0,"/vaddr":6443202640,"@id":"??_C@_0DJ@GHPJJPKH@Alignment?5error?5in?5the?5end?5of?5f@"}
-{"/rva":324064,"/size":0,"/vaddr":6442775008,"@id":"??_E?$__base@$$A6AXXZ@__function@wistd@@UEAAPEAXI@Z"}
+{"/rva":751712,"/size":0,"/vaddr":6443202656,"@id":"??_C@_0DJ@GHPJJPKH@Alignment?5error?5in?5the?5end?5of?5f@"}
+{"/rva":323984,"/size":0,"/vaddr":6442774928,"@id":"??_E?$__base@$$A6AXXZ@__function@wistd@@UEAAPEAXI@Z"}
 {"/rva":9728,"/size":0,"/vaddr":6442460672,"@id":"?CheckOverlaySupport@CDXGIOutput@@UEAAJW4DXGI_FORMAT@@PEAUIUnknown@@PEAI@Z"}
-{"/rva":574548,"/size":332,"/vaddr":6443025492,"@id":"?Cleanup@CHDRConverter@@AEAAXXZ"}
-{"/rva":413920,"/size":48,"/vaddr":6442864864,"@id":"?ReleaseMarshalData@FtmBase@WRL@Microsoft@@UEAAJPEAUIStream@@@Z"}
-{"/rva":148112,"/size":240,"/vaddr":6442599056,"@id":"?_Cache@?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z"}
-{"/rva":517936,"/size":207,"/vaddr":6442968880,"@id":"?_Reallocate@?$vector@V?$CComPtr@UIDXGIResource@@@ATL@@V?$allocator@V?$CComPtr@UIDXGIResource@@@ATL@@@std@@@std@@IEAAX_K@Z"}
-{"/procedure_size":53,"/rva":152064,"/size":53,"/vaddr":6442603008,"@id":"ATL::CAtlBaseModule::~CAtlBaseModule"}
-{"/procedure_size":167,"/rva":81472,"/size":167,"/vaddr":6442532416,"@id":"ATL::CComObject<CDXGIFactory>::CreateInstance"}
-{"/procedure_size":442,"/rva":82716,"/size":442,"/vaddr":6442533660,"@id":"CDXGIFactory::Initialize"}
-{"/procedure_size":92,"/rva":172204,"/size":92,"/vaddr":6442623148,"@id":"CDXGISwapChain::IsFullscreenDDAAllowed"}
-{"/procedure_size":45,"/rva":457384,"/size":45,"/vaddr":6442908328,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,`CDXGISwapChain::GetTargetRect'::`2'::SAPIETWHelper>::operator long"}
+{"/rva":574468,"/size":332,"/vaddr":6443025412,"@id":"?Cleanup@CHDRConverter@@AEAAXXZ"}
+{"/rva":413840,"/size":48,"/vaddr":6442864784,"@id":"?ReleaseMarshalData@FtmBase@WRL@Microsoft@@UEAAJPEAUIStream@@@Z"}
+{"/rva":148064,"/size":240,"/vaddr":6442599008,"@id":"?_Cache@?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z"}
+{"/rva":517856,"/size":207,"/vaddr":6442968800,"@id":"?_Reallocate@?$vector@V?$CComPtr@UIDXGIResource@@@ATL@@V?$allocator@V?$CComPtr@UIDXGIResource@@@ATL@@@std@@@std@@IEAAX_K@Z"}
+{"/procedure_size":53,"/rva":152016,"/size":53,"/vaddr":6442602960,"@id":"ATL::CAtlBaseModule::~CAtlBaseModule"}
+{"/procedure_size":167,"/rva":81424,"/size":167,"/vaddr":6442532368,"@id":"ATL::CComObject<CDXGIFactory>::CreateInstance"}
+{"/procedure_size":442,"/rva":82668,"/size":442,"/vaddr":6442533612,"@id":"CDXGIFactory::Initialize"}
+{"/procedure_size":92,"/rva":172156,"/size":92,"/vaddr":6442623100,"@id":"CDXGISwapChain::IsFullscreenDDAAllowed"}
+{"/procedure_size":45,"/rva":457304,"/size":45,"/vaddr":6442908248,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,`CDXGISwapChain::GetTargetRect'::`2'::SAPIETWHelper>::operator long"}
 {"/rva":19244,"/size":160,"/vaddr":6442470188,"@id":"SdbTagRefToTagID"}
-{"/rva":561604,"/size":396,"/vaddr":6443012548,"@id":"SdbpMatchList"}
-{"/procedure_size":40,"/rva":350943,"/size":40,"/vaddr":6442801887,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIOutput6>::SetPrivateDataHelper'::`1'::catch$18"}
-{"/procedure_size":12,"/rva":477279,"/size":12,"/vaddr":6442928223,"@id":"`CDXGISwapChain::InitCrossAdapterFence'::`1'::dtor$0"}
-{"/rva":812344,"/size":0,"/vaddr":6443263288,"@id":"ext-ms-win-dwmapidxgi-ext-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":561524,"/size":396,"/vaddr":6443012468,"@id":"SdbpMatchList"}
+{"/procedure_size":40,"/rva":350863,"/size":40,"/vaddr":6442801807,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIOutput6>::SetPrivateDataHelper'::`1'::catch$18"}
+{"/procedure_size":12,"/rva":477199,"/size":12,"/vaddr":6442928143,"@id":"`CDXGISwapChain::InitCrossAdapterFence'::`1'::dtor$0"}
+{"/rva":812320,"/size":0,"/vaddr":6443263264,"@id":"ext-ms-win-dwmapidxgi-ext-l1-1-0_NULL_THUNK_DATA_DLN"}
