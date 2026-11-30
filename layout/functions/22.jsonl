@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":693272,"/size":176,"@id":"??$ReportFailure_Msg@$01@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@1PEAD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":548640,"/size":84,"@id":"??4?$ComPtr@UIDCompositionDevice@@@WRL@Microsoft@@QEAAAEAV012@AEBV012@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":693112,"/size":176,"@id":"??$ReportFailure_Msg@$01@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@1PEAD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":548480,"/size":84,"@id":"??4?$ComPtr@UIDCompositionDevice@@@WRL@Microsoft@@QEAAAEAV012@AEBV012@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":137456,"/size":704,"@id":"?CheckPresentDurationSupport@CDXGISwapChain@@UEAAJIPEAI0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":293280,"/size":156,"@id":"?CreateInstance@?$CUseCountedObject@VCD3D12Resource@@@@SAXAEBUTConstructorArgs@CD3D12Resource@@PEAUILockOwner@@PEAX2AEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":697680,"/size":76,"@id":"?Flush@CHDRConverter@@UEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":597200,"/size":16,"@id":"?GetBuffer@CDXGISwapChain@@WHI@EAAJIAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":370076,"/size":344,"@id":"?LogCreateSwapChainEvent@CDXGITelemetryHelper@@QEAAXPEAVCDXGIAdapter@@PEAUIUnknown@@PEBUDXGI_SWAP_CHAIN_DESC@@PEAPEAUIDXGISwapChain@@J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":342656,"/size":20,"@id":"?Unlock@CAtlModule@ATL@@UEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":294320,"/size":156,"@id":"?CreateInstance@?$CUseCountedObject@VCD3D12Resource@@@@SAXAEBUTConstructorArgs@CD3D12Resource@@PEAUILockOwner@@PEAX2AEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":697520,"/size":76,"@id":"?Flush@CHDRConverter@@UEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":597040,"/size":16,"@id":"?GetBuffer@CDXGISwapChain@@WHI@EAAJIAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":368892,"/size":344,"@id":"?LogCreateSwapChainEvent@CDXGITelemetryHelper@@QEAAXPEAVCDXGIAdapter@@PEAUIUnknown@@PEBUDXGI_SWAP_CHAIN_DESC@@PEAPEAUIDXGISwapChain@@J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":340528,"/size":20,"@id":"?Unlock@CAtlModule@ATL@@UEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":84432,"/size":25,"@id":"ATL::`dynamic initializer for '_AtlBaseModule''"}
-{"/cfg_edges":[],"/instructions":[],"/rva":802028,"/size":40,"@id":"AslpFileMappingGetFileKind$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":793595,"/size":12,"@id":"`FullscreenWatchdogThreadWorker'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":802540,"/size":40,"@id":"AslpFileMappingGetFileKind$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":794107,"/size":12,"@id":"`FullscreenWatchdogThreadWorker'::`1'::dtor$0"}

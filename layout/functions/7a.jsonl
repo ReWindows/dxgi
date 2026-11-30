@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":501296,"/size":176,"@id":"??$_Pop_heap_unchecked@PEAUCDXGIEnumeratedMode@@U?$less@VCDXGIModeDesc@@@std@@@std@@YAXPEAUCDXGIEnumeratedMode@@0U?$less@VCDXGIModeDesc@@@0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":501312,"/size":176,"@id":"??$_Pop_heap_unchecked@PEAUCDXGIEnumeratedMode@@U?$less@VCDXGIModeDesc@@@std@@@std@@YAXPEAUCDXGIEnumeratedMode@@0U?$less@VCDXGIModeDesc@@@0@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":128856,"/size":168,"@id":"??0CPrivateData@@QEAA@AEBV0@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":514216,"/size":236,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_12_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":527504,"/size":32,"@id":"?GetDisplaySurfaceData1@CDXGIOutput@@UEAAJPEAUIDXGIResource@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":623504,"/size":32,"@id":"?GetParent@CDXGISwapChain@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":747780,"/size":596,"@id":"?Initialize@CShaderRenderPass@SREffectRenderPassDx12@@QEAAJPEAUID3D12Device4@@PEAUIDSRSuperResUpscaler@@PEAUID3D12CommandQueue@@AEAV?$shared_ptr@VCGrfxPipelineState@SREffectRenderPassDx12@@@std@@AEAV?$shared_ptr@VCShaderResourceBuilder@SREffectRenderPassDx12@@@7@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":602848,"/size":16,"@id":"?QueryInterface@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":427452,"/size":56,"@id":"?_Fnv1a_append_bytes@std@@YA_K_KQEBE_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":755916,"/size":60,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_DXGI_AutoSRVerticalTearing@@@details@wil@@QEAA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":469037,"/size":139,"@id":"__imp_load_QueryUserGlobalSettings"}
-{"/cfg_edges":[],"/instructions":[],"/rva":805828,"/size":103,"@id":"`winrt::impl::invoke<winrt::Windows::Foundation::AsyncActionCompletedHandler,winrt::impl::promise_base<std::experimental::coroutine_traits<winrt::Windows::Foundation::IAsyncAction,wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *>::promise_type,winrt::Windows::Foundation::IAsyncAction,void>,enum winrt::Windows::Foundation::AsyncStatus>'::`1'::catch$6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514232,"/size":236,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_12_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":527408,"/size":32,"@id":"?GetDisplaySurfaceData1@CDXGIOutput@@UEAAJPEAUIDXGIResource@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":623344,"/size":32,"@id":"?GetParent@CDXGISwapChain@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":748116,"/size":596,"@id":"?Initialize@CShaderRenderPass@SREffectRenderPassDx12@@QEAAJPEAUID3D12Device4@@PEAUIDSRSuperResUpscaler@@PEAUID3D12CommandQueue@@AEAV?$shared_ptr@VCGrfxPipelineState@SREffectRenderPassDx12@@@std@@AEAV?$shared_ptr@VCShaderResourceBuilder@SREffectRenderPassDx12@@@7@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":602688,"/size":16,"@id":"?QueryInterface@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":427468,"/size":56,"@id":"?_Fnv1a_append_bytes@std@@YA_K_KQEBE_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":756440,"/size":60,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_DXGI_AutoSRVerticalTearing@@@details@wil@@QEAA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":469053,"/size":139,"@id":"__imp_load_QueryUserGlobalSettings"}
+{"/cfg_edges":[],"/instructions":[],"/rva":806340,"/size":103,"@id":"`winrt::impl::invoke<winrt::Windows::Foundation::AsyncActionCompletedHandler,winrt::impl::promise_base<std::experimental::coroutine_traits<winrt::Windows::Foundation::IAsyncAction,wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *>::promise_type,winrt::Windows::Foundation::IAsyncAction,void>,enum winrt::Windows::Foundation::AsyncStatus>'::`1'::catch$6"}
