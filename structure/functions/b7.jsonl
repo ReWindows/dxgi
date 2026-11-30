@@ -5,3 +5,4 @@
 {"@id":"?UCAddUse@?$CUseCountedObject@VCD3D12Fence@@@@UEAAKXZ","symbol_ids":["?UCAddUse@?$CUseCountedObject@VCD3D12Fence@@@@UEAAKXZ"]}
 {"@id":"?linearToGamma@@YAMM@Z","symbol_ids":["?linearToGamma@@YAMM@Z"]}
 {"@id":"__imp_load_GetApplicationUserModelId","symbol_ids":["__imp_load_GetApplicationUserModelId"]}
+{"@id":"`CDXGISwapChain::GetContainingOutputImpl'::`1'::dtor$3","symbol_ids":["`CDXGISwapChain::GetContainingOutputImpl'::`1'::dtor$3"]}

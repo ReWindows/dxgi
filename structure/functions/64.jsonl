@@ -3,13 +3,12 @@
 {"@id":"?DXGI_SDK_MSG_SWAPCHAIN@@YAXPEAUIDXGIDebugProducer@@W4DXGI_Message_Id@@ZZ","symbol_ids":["?DXGI_SDK_MSG_SWAPCHAIN@@YAXPEAUIDXGIDebugProducer@@W4DXGI_Message_Id@@ZZ"]}
 {"@id":"?GetCurrentProxySurface@CDXGISwapChain@@IEAAPEAUIDXGIResource@@XZ","symbol_ids":["?GetCurrentProxySurface@CDXGISwapChain@@IEAAPEAUIDXGIResource@@XZ"]}
 {"@id":"?IsLda@CDXGIBaseAdapter@@UEAA_NXZ","symbol_ids":["?IsLda@CDXGIBaseAdapter@@UEAA_NXZ"]}
-{"@id":"?LogDeviceRemovalSupportStatus@CDXGITelemetryHelper@@QEAAX_NJ@Z","symbol_ids":["?LogDeviceRemovalSupportStatus@CDXGITelemetryHelper@@QEAAX_NJ@Z"]}
 {"@id":"?RecordFailFast@details@wil@@YAHJ@Z","symbol_ids":["?RecordFailFast@details@wil@@YAHJ@Z"]}
 {"@id":"?SafeAddUse@?$CMTUseCountedObjectRootEx@UILockOwner@@@@QEAAHXZ","symbol_ids":["?SafeAddUse@?$CMTUseCountedObjectRootEx@UILockOwner@@@@QEAAHXZ"]}
 {"@id":"?UnregisterDestructionCallback@CDestructionNotifier@@UEAAJI@Z","symbol_ids":["?UnregisterDestructionCallback@CDestructionNotifier@@UEAAJI@Z"]}
 {"@id":"?_GetEntries@?$CDXGIDeviceSubObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter4@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ","symbol_ids":["?_GetEntries@?$CDXGIDeviceSubObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter4@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ"]}
 {"@id":"__imp_load_SetWindowsHookExW","symbol_ids":["__imp_load_SetWindowsHookExW"]}
-{"@id":"`CDXGIAdapter::EnumOutputsImpl'::`1'::dtor$1","symbol_ids":["`CDXGIAdapter::EnumOutputsImpl'::`1'::dtor$1","`CDXGIFactory::CreateSwapChainImpl'::`1'::dtor$0","`CDXGIFactory::ValidateSwapChainSource'::`1'::dtor$0","`CDXGISwapChain::CPrepWin32Sentinel::PrepWin32AndReturnAddRefedOutput'::`1'::dtor$0","`CDXGISwapChain::GetDirectFlipAddRefedOutput'::`1'::dtor$3","`CDXGISwapChain::InitializeSwapChainState'::`1'::dtor$2"]}
+{"@id":"`CDXGIAdapter::EnumOutputsImpl'::`1'::dtor$1","symbol_ids":["`CDXGIAdapter::EnumOutputsImpl'::`1'::dtor$1","`CDXGIFactory::CreateSwapChainValidate'::`1'::dtor$2","`CDXGIFactory::CreateSwapChainValidate'::`1'::dtor$3","`CDXGIFactory::CreateSwapChainValidate'::`1'::dtor$4","`CDXGIOutput::GetDwmDescImpl'::`1'::dtor$0","`CDXGISwapChain::GetDirectFlipAddRefedOutput'::`1'::dtor$1","`CDXGISwapChain::GetDirectFlipAddRefedOutput'::`1'::dtor$2"]}
 {"@id":"`CDXGIFactory::FinalConstruct'::`1'::catch$6","symbol_ids":["`CDXGIFactory::FinalConstruct'::`1'::catch$6"]}
 {"@id":"`CDXGIOutput::CheckOverlayColorSpaceSupport'::`1'::catch$4","symbol_ids":["`CDXGIOutput::CheckOverlayColorSpaceSupport'::`1'::catch$4"]}
 {"@id":"`FindGameConfigFromStoreAndFeatures'::`1'::catch$4","symbol_ids":["`FindGameConfigFromStoreAndFeatures'::`1'::catch$4"]}

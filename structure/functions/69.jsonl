@@ -10,4 +10,5 @@
 {"@id":"?GetUnderlyingHwnd@@YAPEAUHWND__@@PEAUIUnknown@@@Z","symbol_ids":["?GetUnderlyingHwnd@@YAPEAUHWND__@@PEAUIUnknown@@@Z"]}
 {"@id":"?GetVBlankEvent@CDXGIOutput@@UEAAJPEAPEAX@Z","symbol_ids":["?GetVBlankEvent@CDXGIOutput@@UEAAJPEAPEAX@Z"]}
 {"@id":"IsPostMessageAPresent","symbol_ids":["IsPostMessageAPresent"]}
+{"@id":"McTemplateU0pqqqqqqqtppu_EtwEventWriteTransfer","symbol_ids":["McTemplateU0pqqqqqqqtppu_EtwEventWriteTransfer"]}
 {"@id":"`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC>'::`1'::dtor$0","symbol_ids":["`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC>'::`1'::dtor$0"]}

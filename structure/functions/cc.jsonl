@@ -1,8 +1,8 @@
 {"@id":"?Clear@ThreadLocalData@details_abi@wil@@QEAAXXZ","symbol_ids":["?Clear@ThreadLocalData@details_abi@wil@@QEAAXXZ"]}
 {"@id":"?OnPrintScreen@CDXGIFactory@@QEAAH_KPEAUHWND__@@@Z","symbol_ids":["?OnPrintScreen@CDXGIFactory@@QEAAH_KPEAUHWND__@@@Z"]}
 {"@id":"?Release@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WII@EAAKXZ","symbol_ids":["?Release@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WII@EAAKXZ"]}
+{"@id":"?ReleaseFromSwapChain@CDXGILightweightDevice@@UEAAXXZ","symbol_ids":["?ReleaseFromSwapChain@CDXGILightweightDevice@@UEAAXXZ"]}
 {"@id":"?ReportTraceLoggingFailure@TraceLoggingProvider@wil@@IEAAXAEBUFailureInfo@2@@Z","symbol_ids":["?ReportTraceLoggingFailure@TraceLoggingProvider@wil@@IEAAXAEBUFailureInfo@2@@Z"]}
-{"@id":"McTemplateU0ppq","symbol_ids":["McTemplateU0ppq"]}
 {"@id":"__imp_load_CoCreateInstance","symbol_ids":["__imp_load_CoCreateInstance"]}
 {"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::catch$17","symbol_ids":["`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::catch$17"]}
 {"@id":"`std::_Tree_buy<std::pair<_LUID const ,int>,std::allocator<std::pair<_LUID const ,int> > >::_Buynode<std::pair<_LUID,int> >'::`1'::catch$0","symbol_ids":["`std::_Tree_buy<std::pair<_LUID const ,int>,std::allocator<std::pair<_LUID const ,int> > >::_Buynode<std::pair<_LUID,int> >'::`1'::catch$0"]}

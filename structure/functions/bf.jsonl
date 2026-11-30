@@ -7,8 +7,10 @@
 {"@id":"?IsMultiSession0@@YAHXZ","symbol_ids":["?IsMultiSession0@@YAHXZ"]}
 {"@id":"?MarshalInterface@FtmBase@WRL@Microsoft@@UEAAJPEAUIStream@@AEBU_GUID@@PEAXK2K@Z","symbol_ids":["?MarshalInterface@FtmBase@WRL@Microsoft@@UEAAJPEAUIStream@@AEBU_GUID@@PEAXK2K@Z"]}
 {"@id":"?QueryInterface@?$CComObject@VCDXGIAdapter@@@ATL@@W7EAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@?$CComObject@VCDXGIAdapter@@@ATL@@W7EAAJAEBU_GUID@@PEAPEAX@Z"]}
+{"@id":"?Release@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WGA@EAAKXZ","symbol_ids":["?Release@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WGA@EAAKXZ"]}
 {"@id":"?Rotation@CSourceBitsExistingDXGISurface@@UEAA?AW4DXGI_MODE_ROTATION@@XZ","symbol_ids":["?Rotation@CSourceBitsExistingDXGISurface@@UEAA?AW4DXGI_MODE_ROTATION@@XZ"]}
 {"@id":"?ScenarioResizeBuffers@CDXGISwapChain@@IEAAJIPEBIPEBQEAUIUnknown@@@Z","symbol_ids":["?ScenarioResizeBuffers@CDXGISwapChain@@IEAAJIPEBIPEBQEAUIUnknown@@@Z","CDXGISwapChain::ScenarioResizeBuffers"]}
+{"@id":"QueryIsPowerSettingsForcingPowerSavingGPUPreference","symbol_ids":["QueryIsPowerSettingsForcingPowerSavingGPUPreference"]}
 {"@id":"SdbpCheckMatchingWildcardRegistry","symbol_ids":["SdbpCheckMatchingWildcardRegistry"]}
 {"@id":"SdbpFindNextIndexedWildCardTag","symbol_ids":["SdbpFindNextIndexedWildCardTag"]}
 {"@id":"SdbpOpenDatabaseInMemory","symbol_ids":["SdbpOpenDatabaseInMemory"]}

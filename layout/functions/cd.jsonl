@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":267196,"/size":48,"@id":"??0?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAA@PEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":469380,"/size":140,"@id":"?AdjustPresentLimitSemaphore@CD3D12Device@@AEAAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":74220,"/size":99,"@id":"?FinalRelease@CDXGIOutput@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":384264,"/size":287,"@id":"?GetListOfNotPresentingFullscreenSwapChains@CDXGIFactory@@QEAAXPEAV?$list@PEAVCDXGISwapChain@@V?$allocator@PEAVCDXGISwapChain@@@std@@@std@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":429372,"/size":185,"@id":"?SetHybridCrossAdapterFlip@CDXGISwapChain@@AEAAJ_NAEBU_LUID@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":174016,"/size":16,"@id":"?SetPrivateDataInterface@CDXGISwapChain@@WHI@EAAJAEBU_GUID@@PEBUIUnknown@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":482288,"/size":32,"@id":"?UCAddUse@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":330561,"/size":96,"@id":"`CDXGIOutput::FindClosestMatchingModeImpl'::`1'::catch$24"}
-{"/cfg_edges":[],"/instructions":[],"/rva":403512,"/size":12,"@id":"`CDXGISwapChain::CreateProxyFlipHelper'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":185477,"/size":66,"@id":"`__ArrayUnwind'::`1'::filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":4384,"/size":15,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeStagingSRUMFeatureReporting''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":275768,"/size":48,"@id":"??0?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAA@PEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":485892,"/size":156,"@id":"?AdjustPresentLimitSemaphore@CD3D12Device@@AEAAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":59712,"/size":87,"@id":"?FinalRelease@CDXGIOutput@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":396440,"/size":288,"@id":"?GetListOfNotPresentingFullscreenSwapChains@CDXGIFactory@@QEAAXPEAV?$list@PEAVCDXGISwapChain@@V?$allocator@PEAVCDXGISwapChain@@@std@@@std@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":163104,"/size":16,"@id":"?Present@CDXGISwapChain@@WFI@EAAJII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":119572,"/size":90,"@id":"?SetHybridCrossAdapterFlip@CDXGISwapChain@@AEAAJ_NAEBU_LUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":499200,"/size":32,"@id":"?UCAddUse@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":341968,"/size":96,"@id":"`CDXGIOutput::FindClosestMatchingModeImpl'::`1'::catch$24"}
+{"/cfg_edges":[],"/instructions":[],"/rva":415397,"/size":12,"@id":"`CDXGISwapChain::CreateProxyFlipHelper'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":183908,"/size":66,"@id":"`__ArrayUnwind'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4384,"/size":16,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeStagingSRUMFeatureReporting''"}

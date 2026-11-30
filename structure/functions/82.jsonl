@@ -6,8 +6,10 @@
 {"@id":"?Destroy@CDestructionNotifier@@QEAAXXZ","symbol_ids":["?Destroy@CDestructionNotifier@@QEAAXXZ","CDestructionNotifier::Destroy"]}
 {"@id":"?DuplicateHandleSameAccess@@YAJPEAXPEAPEAX@Z","symbol_ids":["?DuplicateHandleSameAccess@@YAJPEAXPEAPEAX@Z"]}
 {"@id":"?FindClosestMatchingModeImpl@CDXGIOutput@@QEAAJAEBUDXGI_MODE_DESC1@@AEAUCDXGIEnumeratedMode@@PEAUIUnknown@@K@Z","symbol_ids":["?FindClosestMatchingModeImpl@CDXGIOutput@@QEAAJAEBUDXGI_MODE_DESC1@@AEAUCDXGIEnumeratedMode@@PEAUIUnknown@@K@Z"]}
+{"@id":"?ResizeTarget@CDXGISwapChain@@WFI@EAAJPEBUDXGI_MODE_DESC@@@Z","symbol_ids":["?ResizeTarget@CDXGISwapChain@@WFI@EAAJPEBUDXGI_MODE_DESC@@@Z"]}
 {"@id":"?UCReleaseUse@?$CUseCountedObject@VCD3D12Resource@@@@UEAAKXZ","symbol_ids":["?UCReleaseUse@?$CUseCountedObject@VCD3D12Resource@@@@UEAAKXZ"]}
 {"@id":"AslpFileGetFileKindDetailAttribute","symbol_ids":["AslpFileGetFileKindDetailAttribute"]}
+{"@id":"McTemplateU0ppq_EtwEventWriteTransfer","symbol_ids":["McTemplateU0ppq_EtwEventWriteTransfer"]}
 {"@id":"`ATL::CComObject<CDXGIAdapter>::CreateInstance'::`1'::catch$30","symbol_ids":["`ATL::CComObject<CDXGIAdapter>::CreateInstance'::`1'::catch$30"]}
 {"@id":"`CDXGIAdapter::EnumOutputsImpl'::`1'::dtor$0","symbol_ids":["`CDXGIAdapter::EnumOutputsImpl'::`1'::dtor$0"]}
 {"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$2","symbol_ids":["`CDXGIFactory::CDXGIFactory'::`1'::dtor$2"]}

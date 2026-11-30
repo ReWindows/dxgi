@@ -6,7 +6,8 @@
 {"@id":"?TryCreateWatchdogThread@CDXGIFactory@@QEAAXXZ","symbol_ids":["?TryCreateWatchdogThread@CDXGIFactory@@QEAAXXZ"]}
 {"@id":"?TryGetValueInternal@SemaphoreValue@details_abi@wil@@CAJPEBG_NPEA_KPEA_N@Z","symbol_ids":["?TryGetValueInternal@SemaphoreValue@details_abi@wil@@CAJPEBG_NPEA_KPEA_N@Z","wil::details_abi::SemaphoreValue::TryGetValueInternal"]}
 {"@id":"?assign@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAAEAV12@AEBV12@_K1@Z","symbol_ids":["?assign@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAAEAV12@AEBV12@_K1@Z"]}
-{"@id":"McGenEventRegister","symbol_ids":["McGenEventRegister"]}
 {"@id":"__DllMainCRTStartup$filt$2","symbol_ids":["__DllMainCRTStartup$filt$2"]}
+{"@id":"_tlgDefineProvider_annotation__Tlgg_hDXGITraceLoggingProviderProv","symbol_ids":["_tlgDefineProvider_annotation__Tlgg_hDXGITraceLoggingProviderProv"]}
 {"@id":"`CDXGILightweightDevice::CreateForAdapter'::`1'::dtor$0","symbol_ids":["`CDXGILightweightDevice::CreateForAdapter'::`1'::dtor$0"]}
 {"@id":"`CDXGIOutputDuplication::AcquireNextFrame'::`1'::dtor$3","symbol_ids":["`CDXGIOutputDuplication::AcquireNextFrame'::`1'::dtor$3"]}
+{"@id":"`CDXGISwapChainApplicationClass::FinalConstruct'::`1'::catch$3","symbol_ids":["`CDXGISwapChainApplicationClass::FinalConstruct'::`1'::catch$3"]}

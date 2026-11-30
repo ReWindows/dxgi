@@ -1,6 +1,5 @@
 {"@id":"??0SPerQueueTypeData@CD3D12Device@@QEAA@XZ","symbol_ids":["??0SPerQueueTypeData@CD3D12Device@@QEAA@XZ"]}
 {"@id":"?AddAppCompatPolicy@@YAXPEBDPEBU_EVENT_DESCRIPTOR@@@Z","symbol_ids":["?AddAppCompatPolicy@@YAXPEBDPEBU_EVENT_DESCRIPTOR@@@Z"]}
-{"@id":"?AddRef@?$CComObject@VCDXGIAdapter@@@ATL@@WII@EAAKXZ","symbol_ids":["?AddRef@?$CComObject@VCDXGIAdapter@@@ATL@@WII@EAAKXZ","?AddRef@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@WII@EAAKXZ","?AddRef@?$CComObject@VCDXGIOutput@@@ATL@@WII@EAAKXZ"]}
 {"@id":"?FreeTableSlot@CDXGIIndirectSwapChain@@AEAAXI@Z","symbol_ids":["?FreeTableSlot@CDXGIIndirectSwapChain@@AEAAXI@Z"]}
 {"@id":"?GetDisplayModeList1@CDXGIOutput@@UEAAJW4DXGI_FORMAT@@IPEAIPEAUDXGI_MODE_DESC1@@@Z","symbol_ids":["?GetDisplayModeList1@CDXGIOutput@@UEAAJW4DXGI_FORMAT@@IPEAIPEAUDXGI_MODE_DESC1@@@Z"]}
 {"@id":"?GetUMDFileNameInfo@CDXGIBaseAdapter@@QEAAJW4_KMTUMDVERSION@@_NPEAU_D3DKMT_UMDFILENAMEINFO@@@Z","symbol_ids":["?GetUMDFileNameInfo@CDXGIBaseAdapter@@QEAAJW4_KMTUMDVERSION@@_NPEAU_D3DKMT_UMDFILENAMEINFO@@@Z","CDXGIBaseAdapter::GetUMDFileNameInfo"]}
@@ -8,6 +7,7 @@
 {"@id":"?RegistryAppOnHMDChangedCallback@CDXGIFactory@@SAX_NKPEAX@Z","symbol_ids":["?RegistryAppOnHMDChangedCallback@CDXGIFactory@@SAX_NKPEAX@Z"]}
 {"@id":"?Release@?$CUseCountedObject@VCD3D12Resource@@@@WBA@EAAKXZ","symbol_ids":["?Release@?$CUseCountedObject@VCD3D12Resource@@@@WBA@EAAKXZ"]}
 {"@id":"?WilApi_RecordFeatureUsage@details@wil@@YAXIIIPEBD@Z","symbol_ids":["?WilApi_RecordFeatureUsage@details@wil@@YAXIIIPEBD@Z","wil::details::WilApi_RecordFeatureUsage"]}
+{"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_DList_Reparenting_Decision@@@details@wil@@QEAA_NXZ","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_DList_Reparenting_Decision@@@details@wil@@QEAA_NXZ"]}
 {"@id":"QueryDirectXDatabaseConfig","symbol_ids":["QueryDirectXDatabaseConfig"]}
 {"@id":"SdbOpenDatabaseEx","symbol_ids":["SdbOpenDatabaseEx"]}
 {"@id":"SdbpCleanupForExclusiveMatch","symbol_ids":["SdbpCleanupForExclusiveMatch"]}

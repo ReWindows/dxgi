@@ -1,9 +1,12 @@
 {"@id":"??1CFinalReleaseSentinel@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@QEAA@XZ","symbol_ids":["??1CFinalReleaseSentinel@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@QEAA@XZ"]}
 {"@id":"?AddAppCompatHighDPIAwareRegKey@@YAXXZ","symbol_ids":["?AddAppCompatHighDPIAwareRegKey@@YAXXZ"]}
 {"@id":"?CheckDwmVidPnOwnership@CDXGISwapChainDWMLegacy@@UEAAJPEAH@Z","symbol_ids":["?CheckDwmVidPnOwnership@CDXGISwapChainDWMLegacy@@UEAAJPEAH@Z"]}
+{"@id":"?CreateInternalDevice@CDXGILightweightDevice@@IEAAXAEAU?$pair@U_LUID@@_K@std@@@Z","symbol_ids":["?CreateInternalDevice@CDXGILightweightDevice@@IEAAXAEAU?$pair@U_LUID@@_K@std@@@Z"]}
 {"@id":"?DestroyBackBuffers@CDXGISwapChain@@IEAAXXZ","symbol_ids":["?DestroyBackBuffers@CDXGISwapChain@@IEAAXXZ","CDXGISwapChain::DestroyBackBuffers"]}
-{"@id":"?K32GetModuleInformation@details@wil@@YA_NPEAXPEAIPEAD_K@Z","symbol_ids":["?K32GetModuleInformation@details@wil@@YA_NPEAXPEAIPEAD_K@Z","wil::details::K32GetModuleInformation"]}
+{"@id":"?InitDatabase@SdbHelper@@QEAAJW4DX_DB_SOURCE@@P6AXJPEBD1H@Z@Z","symbol_ids":["?InitDatabase@SdbHelper@@QEAAJW4DX_DB_SOURCE@@P6AXJPEBD1H@Z@Z"]}
+{"@id":"?K32GetModuleInformation@details@wil@@YA_NPEAXPEAIPEAD_K@Z","symbol_ids":["?K32GetModuleInformation@details@wil@@YA_NPEAXPEAIPEAD_K@Z"]}
 {"@id":"?PrepareInfoForTelemetry@EnumAdapterByGpuPreferenceInfo@@QEAAJXZ","symbol_ids":["?PrepareInfoForTelemetry@EnumAdapterByGpuPreferenceInfo@@QEAAJXZ","EnumAdapterByGpuPreferenceInfo::PrepareInfoForTelemetry"]}
+{"@id":"?RecordFeatureUsageCallback@details@wil@@YAXIW4wil_details_ServiceReportingKind@@IPEAUwil_details_FeatureReportingCache@@PEAUwil_details_RecordUsageResult@@@Z","symbol_ids":["?RecordFeatureUsageCallback@details@wil@@YAXIW4wil_details_ServiceReportingKind@@IPEAUwil_details_FeatureReportingCache@@PEAUwil_details_RecordUsageResult@@@Z","wil::details::RecordFeatureUsageCallback"]}
 {"@id":"?Release@?$CUseCountedObject@VCD3D12Resource@@@@UEAAKXZ","symbol_ids":["?Release@?$CUseCountedObject@VCD3D12Resource@@@@UEAAKXZ"]}
 {"@id":"?ReleaseLastIndirectBuffer@CDXGISwapChain@@AEAAJIPEAX@Z","symbol_ids":["?ReleaseLastIndirectBuffer@CDXGISwapChain@@AEAAJIPEAX@Z"]}
 {"@id":"?wil_details_StagingConfig_QueryFeatureState@@YAHPEAUwil_details_StagingConfig@@PEAUwil_FeatureState@@IH@Z","symbol_ids":["?wil_details_StagingConfig_QueryFeatureState@@YAHPEAUwil_details_StagingConfig@@PEAUwil_FeatureState@@IH@Z","wil_details_StagingConfig_QueryFeatureState"]}

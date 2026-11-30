@@ -11,7 +11,5 @@
 {"@id":"?Release@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WHI@EAAKXZ","symbol_ids":["?Release@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WHI@EAAKXZ"]}
 {"@id":"?ReleaseUseBuffer@CDXGISwapChain@@KAXPEAUIUnknown@@@Z","symbol_ids":["?ReleaseUseBuffer@CDXGISwapChain@@KAXPEAUIUnknown@@@Z"]}
 {"@id":"?Unregister@NotificationRegistry@@QEAAJK@Z","symbol_ids":["?Unregister@NotificationRegistry@@QEAAJK@Z"]}
-{"@id":"McTemplateU0pqqqqqqqq","symbol_ids":["McTemplateU0pqqqqqqqq"]}
-{"@id":"McTemplateU0ptpppuq","symbol_ids":["McTemplateU0ptpppuq"]}
 {"@id":"QueryUserGPUPreferenceForCurrentProcess","symbol_ids":["QueryUserGPUPreferenceForCurrentProcess"]}
 {"@id":"`CDXGISwapChain::FinalRelease'::`1'::dtor$0","symbol_ids":["`CDXGISwapChain::FinalRelease'::`1'::dtor$0"]}

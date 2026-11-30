@@ -1,15 +1,18 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":347972,"/size":112,"@id":"??1CDriverBlockList@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":132768,"/size":16,"@id":"?CreateSwapPoolInternal@CDXGIFactory@@UEAAJPEAUIUnknown@@PEBXPEAPEAU2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":349984,"/size":128,"@id":"?DXGIDumpJournal@@YAXP6AXPEBD@Z@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50992,"/size":525,"@id":"?FinalConstruct@CDXGIFactory@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":78232,"/size":48,"@id":"?InlineIsEqualGUID@@YAHAEBU_GUID@@0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":388400,"/size":192,"@id":"?OpenIndirectSwapChainFromHandle@CDXGIFactory@@UEAAJPEAUIDXGIDevice@@PEAX1W4DXGI_INTERNAL_INDIRECT_SWAP_CHAIN_FLAG@@KPEAPEAUIDXGIIndirectSwapChain@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":139600,"/size":103,"@id":"?ResizeWindow@CDXGISwapChain@@IEAAXPEAVCDXGIOutput@@J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":442224,"/size":240,"@id":"?SwapBuffers@CDXGISwapChain@@UEAAJII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":433584,"/size":288,"@id":"?UCQueryInterface@CDXGISwapChain@@UEAAJKAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":566120,"/size":2680,"@id":"SdbpRetrievePackageAttributes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":183421,"/size":12,"@id":"`ATL::CComCreator<ATL::CComCachedTearOffObject<CDXGISwapChainDWMLegacy> >::CreateInstance'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":450492,"/size":12,"@id":"`ATL::CComObject<CDXGILightweightDevice>::CreateInstance'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":179531,"/size":55,"@id":"`CDXGIFactory::EnumAdapterImpl'::`1'::catch$6"}
-{"/cfg_edges":[],"/instructions":[],"/rva":181028,"/size":12,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":181221,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":359176,"/size":120,"@id":"??1CDriverBlockList@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":126160,"/size":32,"@id":"?CreateSwapPoolInternal@CDXGIFactory@@UEAAJPEAUIUnknown@@PEBXPEAPEAU2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":361216,"/size":128,"@id":"?DXGIDumpJournal@@YAXP6AXPEBD@Z@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":103424,"/size":112,"@id":"?EnsureSubscribedToStateChangesUnderLock@FeatureStateManager@details@wil@@AEAA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":61908,"/size":528,"@id":"?FinalConstruct@CDXGIFactory@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":95480,"/size":48,"@id":"?InlineIsEqualGUID@@YAHAEBU_GUID@@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":400768,"/size":192,"@id":"?OpenIndirectSwapChainFromHandle@CDXGIFactory@@UEAAJPEAUIDXGIDevice@@PEAX1W4DXGI_INTERNAL_INDIRECT_SWAP_CHAIN_FLAG@@KPEAPEAUIDXGIIndirectSwapChain@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":163392,"/size":16,"@id":"?QueryInterface@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WGA@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":105056,"/size":160,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_eFSE_Enablement_Policy@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":134884,"/size":104,"@id":"?ResizeWindow@CDXGISwapChain@@IEAAXPEAVCDXGIOutput@@J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":454560,"/size":240,"@id":"?SwapBuffers@CDXGISwapChain@@UEAAJII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":445744,"/size":288,"@id":"?UCQueryInterface@CDXGISwapChain@@UEAAJKAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":595228,"/size":2776,"@id":"SdbpRetrievePackageAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":175719,"/size":12,"@id":"`ATL::CComCreator<ATL::CComCachedTearOffObject<CDXGISwapChainDWMLegacy> >::CreateInstance'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":463671,"/size":12,"@id":"`ATL::CComObject<CDXGILightweightDevice>::CreateInstance'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":179051,"/size":55,"@id":"`CDXGIFactory::EnumAdapterImpl'::`1'::catch$6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":181515,"/size":12,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":181708,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$8"}

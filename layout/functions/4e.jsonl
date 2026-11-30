@@ -1,12 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":372460,"/size":100,"@id":"?CloseAdapters@CDXGIFactory@@AEAAXAEAU_D3DKMT_ENUMADAPTERS2@@P6AJPEBU_D3DKMT_CLOSEADAPTER@@@Z@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":167192,"/size":196,"@id":"?GetDirectXDatabaseFullPath_19H1@SdbHelper@@AEAAPEBGPEAGIP6AXJPEBD1H@Z@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":63512,"/size":131,"@id":"?NTStatusToHResult@@YAJJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48188,"/size":220,"@id":"?NonCachedIsRemoteDevice@@YA_JXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":175308,"/size":332,"@id":"?QueryUserSettings@@YAJW4DX_DATABASE_QUERY_TYPE@@PEAGIPEBGP6AXJPEBD3H@Z@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":341340,"/size":603,"@id":"?SetPrivateDataHelper@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGIFactory7@@@@IEAAJAEBU_GUID@@IPEBXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":432756,"/size":344,"@id":"?TransformDirtyRegions@CDXGISwapChain@@QEAAXAEAU_D3DKMT_DIRTYREGIONS@@PEBUtagRECT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":342019,"/size":27,"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIFactory7>::SetPrivateDataHelper'::`1'::catch$13"}
-{"/cfg_edges":[],"/instructions":[],"/rva":410237,"/size":12,"@id":"`GetContainedOutputHwnd'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":177656,"/size":78,"@id":"`std::_Uninit_move<SAdapterDesc *,SAdapterDesc *,std::allocator<SAdapterDesc>,SAdapterDesc>'::`1'::catch$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":167670,"/size":12,"@id":"ceilf"}
-{"/cfg_edges":[],"/instructions":[],"/rva":155741,"/size":12,"@id":"memmove"}
+{"/cfg_edges":[],"/instructions":[],"/rva":385452,"/size":116,"@id":"?CloseAdapters@CDXGIFactory@@AEAAXAEAU_D3DKMT_ENUMADAPTERS2@@P6AJPEBU_D3DKMT_CLOSEADAPTER@@@Z@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":90160,"/size":132,"@id":"?NTStatusToHResult@@YAJJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":125116,"/size":244,"@id":"?NonCachedIsRemoteDevice@@YA_JXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":352716,"/size":586,"@id":"?SetPrivateDataHelper@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGIFactory7@@@@IEAAJAEBU_GUID@@IPEBXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":444900,"/size":344,"@id":"?TransformDirtyRegions@CDXGISwapChain@@QEAAXAEAU_D3DKMT_DIRTYREGIONS@@PEBUtagRECT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":353378,"/size":27,"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIFactory7>::SetPrivateDataHelper'::`1'::catch$13"}
+{"/cfg_edges":[],"/instructions":[],"/rva":421612,"/size":12,"@id":"`GetContainedOutputHwnd'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":178230,"/size":78,"@id":"`std::_Uninit_move<SAdapterDesc *,SAdapterDesc *,std::allocator<SAdapterDesc>,SAdapterDesc>'::`1'::catch$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":159926,"/size":12,"@id":"ceilf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":150701,"/size":19,"@id":"memmove"}

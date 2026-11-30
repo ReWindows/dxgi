@@ -1,8 +1,8 @@
 {"@id":"?GetGammaControl@CDXGIOutput@@UEAAJPEAUDXGI_GAMMA_CONTROL@@@Z","symbol_ids":["?GetGammaControl@CDXGIOutput@@UEAAJPEAUDXGI_GAMMA_CONTROL@@@Z"]}
 {"@id":"?LogStringPrintf@details@wil@@YAPEAGPEAGPEBG1ZZ","symbol_ids":["?LogStringPrintf@details@wil@@YAPEAGPEAGPEBG1ZZ"]}
-{"@id":"?Release@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@WHI@EAAKXZ","symbol_ids":["?Release@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@WHI@EAAKXZ"]}
+{"@id":"?Release@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@WGI@EAAKXZ","symbol_ids":["?Release@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@WGI@EAAKXZ"]}
 {"@id":"?ReparentOutputs@@YAXPEAUSAdapterDesc@@0@Z","symbol_ids":["?ReparentOutputs@@YAXPEAUSAdapterDesc@@0@Z"]}
+{"@id":"McTemplateU0ppp_EtwEventWriteTransfer","symbol_ids":["McTemplateU0ppp_EtwEventWriteTransfer"]}
 {"@id":"_ValidateImageBase","symbol_ids":["_ValidateImageBase"]}
 {"@id":"__imp_load_GetDesktopWindow","symbol_ids":["__imp_load_GetDesktopWindow"]}
-{"@id":"`CDXGISwapChain::HybridInfo::HybridInfo'::`1'::dtor$9","symbol_ids":["`CDXGISwapChain::HybridInfo::HybridInfo'::`1'::dtor$9"]}
 {"@id":"`CUseCountedObject<CD3D12Resource>::CUseCountedObject<CD3D12Resource>'::`1'::dtor$1","symbol_ids":["`CUseCountedObject<CD3D12Resource>::CUseCountedObject<CD3D12Resource>'::`1'::dtor$1"]}

@@ -3,8 +3,8 @@
 {"@id":"?CreateDXGIFactoryActualImpl@@YAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?CreateDXGIFactoryActualImpl@@YAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?FindAppRegKey@@YA_NPEBDPEADPEA_KPEA_N0I@Z","symbol_ids":["?FindAppRegKey@@YA_NPEBDPEADPEA_KPEA_N0I@Z","FindAppRegKey"]}
 {"@id":"?GetFrameStatistics@CDXGISwapChainDWMLegacy@@UEAAJPEAUDXGI_FRAME_STATISTICS@@@Z","symbol_ids":["?GetFrameStatistics@CDXGISwapChainDWMLegacy@@UEAAJPEAUDXGI_FRAME_STATISTICS@@@Z"]}
+{"@id":"?GetParent@CDXGISwapChain@@WGI@EAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?GetParent@CDXGISwapChain@@WGI@EAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?RetrieveKMTHandle@@YAIPEAUIUnknown@@@Z","symbol_ids":["?RetrieveKMTHandle@@YAIPEAUIUnknown@@@Z","RetrieveKMTHandle"]}
 {"@id":"AslFileMappingEnsure","symbol_ids":["AslFileMappingEnsure"]}
 {"@id":"AslpAllocMatchNode","symbol_ids":["AslpAllocMatchNode"]}
 {"@id":"AslpFileVerQueryBlock","symbol_ids":["AslpFileVerQueryBlock"]}
-{"@id":"`wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData>::Release'::`1'::dtor$0","symbol_ids":["`wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData>::Release'::`1'::dtor$0"]}

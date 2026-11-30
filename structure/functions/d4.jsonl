@@ -6,7 +6,6 @@
 {"@id":"?ProcessCommand@CDXGIMutexInSeparateThread@@MEAAJW4MUTEX_COMMANDS@@@Z","symbol_ids":["?ProcessCommand@CDXGIMutexInSeparateThread@@MEAAJW4MUTEX_COMMANDS@@@Z"]}
 {"@id":"?QueryInterface@?$CComObject@VCDXGIOutput@@@ATL@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@?$CComObject@VCDXGIOutput@@@ATL@@UEAAJAEBU_GUID@@PEAPEAX@Z","ATL::CComObject<CDXGIOutput>::QueryInterface"]}
 {"@id":"AslpProcessMatchRegNode","symbol_ids":["AslpProcessMatchRegNode"]}
-{"@id":"McTemplateU0ppp","symbol_ids":["McTemplateU0ppp"]}
 {"@id":"`CDXGIAdapter::CheckInterfaceSupport'::`1'::dtor$1","symbol_ids":["`CDXGIAdapter::CheckInterfaceSupport'::`1'::dtor$1"]}
 {"@id":"`CDXGIFactory::CreateSwapChainForHwndImpl'::`1'::dtor$1","symbol_ids":["`CDXGIFactory::CreateSwapChainForHwndImpl'::`1'::dtor$1"]}
 {"@id":"`CDXGIOutput::CheckOverlayColorSpaceSupport'::`1'::catch$3","symbol_ids":["`CDXGIOutput::CheckOverlayColorSpaceSupport'::`1'::catch$3"]}

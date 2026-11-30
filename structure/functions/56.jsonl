@@ -1,4 +1,3 @@
-{"@id":"?AddRef@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WJA@EAAKXZ","symbol_ids":["?AddRef@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WJA@EAAKXZ","?AddRef@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WJA@EAAKXZ"]}
 {"@id":"?CloserDMF@?$CCloserDMF@$03@@UEBA_NAEBVCDXGIModeDesc@@0@Z","symbol_ids":["?CloserDMF@?$CCloserDMF@$03@@UEBA_NAEBVCDXGIModeDesc@@0@Z"]}
 {"@id":"?CreateSwapChainDWM@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC1@@PEAUDXGI_SWAP_CHAIN_FULLSCREEN_DESC@@PEAUIDXGIOutput@@PEAPEAUIDXGISwapChainDWM@@@Z","symbol_ids":["?CreateSwapChainDWM@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC1@@PEAUDXGI_SWAP_CHAIN_FULLSCREEN_DESC@@PEAUIDXGIOutput@@PEAPEAUIDXGISwapChainDWM@@@Z"]}
 {"@id":"?GetAppCompatString@@YAHPEA_KPEAD_N@Z","symbol_ids":["?GetAppCompatString@@YAHPEA_KPEAD_N@Z","GetAppCompatString"]}
@@ -6,10 +5,10 @@
 {"@id":"?PiiFilterpAddEnvironment@@YAJPEAU_PII_FILTER@@@Z","symbol_ids":["?PiiFilterpAddEnvironment@@YAJPEAU_PII_FILTER@@@Z"]}
 {"@id":"?UpdatePrintScreenHandling@CDXGISwapChain@@IEAAXXZ","symbol_ids":["?UpdatePrintScreenHandling@CDXGISwapChain@@IEAAXXZ"]}
 {"@id":"?Write@UsageIndexProperty@details_abi@wil@@QEBA_NAEAPEAEPEAE@Z","symbol_ids":["?Write@UsageIndexProperty@details_abi@wil@@QEBA_NAEAPEAEPEAE@Z","wil::details_abi::UsageIndexProperty::Write"]}
-{"@id":"McTemplateU0ppqqqqqqqqqqqqqqqqq","symbol_ids":["McTemplateU0ppqqqqqqqqqqqqqqqqq"]}
 {"@id":"SdbpFindNextNamedTag","symbol_ids":["SdbpFindNextNamedTag"]}
 {"@id":"__imp_load_GetForegroundWindow","symbol_ids":["__imp_load_GetForegroundWindow"]}
 {"@id":"_guard_dispatch_icall_nop","symbol_ids":["_guard_dispatch_icall_nop"]}
 {"@id":"`CDXGIFactory::CreateIndirectSwapChainImpl'::`1'::dtor$1","symbol_ids":["`CDXGIFactory::CreateIndirectSwapChainImpl'::`1'::dtor$1"]}
+{"@id":"`CDXGISwapChain::EnsureChildDeviceInternal'::`1'::dtor$3","symbol_ids":["`CDXGISwapChain::EnsureChildDeviceInternal'::`1'::dtor$3"]}
 {"@id":"`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::dtor$0","symbol_ids":["`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::dtor$0","`RetrieveKMTHandle'::`1'::dtor$0","`StereoModuleData::EvalAvailability'::`1'::dtor$2"]}
 {"@id":"``eh vector copy constructor iterator''::`1'::fin$0","symbol_ids":["``eh vector copy constructor iterator''::`1'::fin$0"]}

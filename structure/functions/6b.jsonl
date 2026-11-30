@@ -3,10 +3,12 @@
 {"@id":"?CheckHardwareCompositionSupport@CDXGIOutput@@UEAAJPEAI@Z","symbol_ids":["?CheckHardwareCompositionSupport@CDXGIOutput@@UEAAJPEAI@Z","CDXGIOutput::CheckHardwareCompositionSupport"]}
 {"@id":"?GetCompositionSurface@CDXGISwapChainDWMLegacy@@UEAAJPEAPEAX@Z","symbol_ids":["?GetCompositionSurface@CDXGISwapChainDWMLegacy@@UEAAJPEAPEAX@Z"]}
 {"@id":"?GetFullscreenDesc@CDXGISwapChain@@UEAAJPEAUDXGI_SWAP_CHAIN_FULLSCREEN_DESC@@@Z","symbol_ids":["?GetFullscreenDesc@CDXGISwapChain@@UEAAJPEAUDXGI_SWAP_CHAIN_FULLSCREEN_DESC@@@Z"]}
+{"@id":"?Release@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@WHA@EAAKXZ","symbol_ids":["?Release@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@WHA@EAAKXZ"]}
 {"@id":"?StringCbPrintfW@@YAJPEAG_KPEBGZZ","symbol_ids":["?StringCbPrintfW@@YAJPEAG_KPEBGZZ","StringCbPrintfW"]}
 {"@id":"?length@?$char_traits@D@std@@SA_KPEBD@Z","symbol_ids":["?length@?$char_traits@D@std@@SA_KPEBD@Z"]}
 {"@id":"AslRegistryOpenKey","symbol_ids":["AslRegistryOpenKey"]}
 {"@id":"SdbpCheckForMatch","symbol_ids":["SdbpCheckForMatch"]}
 {"@id":"SdbpReadStringRef","symbol_ids":["SdbpReadStringRef"]}
 {"@id":"_DllMainCRTStartup","symbol_ids":["_DllMainCRTStartup"]}
-{"@id":"wil::details::lambda_call<<lambda_7309058108ccf5c8b757d109e911d927> >::~lambda_call<<lambda_7309058108ccf5c8b757d109e911d927> >","symbol_ids":["wil::details::lambda_call<<lambda_7309058108ccf5c8b757d109e911d927> >::~lambda_call<<lambda_7309058108ccf5c8b757d109e911d927> >"]}
+{"@id":"_tlgEnableCallback","symbol_ids":["_tlgEnableCallback"]}
+{"@id":"`std::_Tree_buy<std::pair<std::pair<_LUID,unsigned __int64> const ,IDXGILightweightDevice *>,std::allocator<std::pair<std::pair<_LUID,unsigned __int64> const ,IDXGILightweightDevice *> > >::_Buynode0'::`1'::catch$0","symbol_ids":["`std::_Tree_buy<std::pair<std::pair<_LUID,unsigned __int64> const ,IDXGILightweightDevice *>,std::allocator<std::pair<std::pair<_LUID,unsigned __int64> const ,IDXGILightweightDevice *> > >::_Buynode0'::`1'::catch$0"]}

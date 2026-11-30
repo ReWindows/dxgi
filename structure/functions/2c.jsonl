@@ -1,6 +1,5 @@
 {"@id":"??4?$CComPtrEx@VCDXGIOutput@@@@QEAAPEAVCDXGIOutput@@PEAV1@@Z","symbol_ids":["??4?$CComPtrEx@VCDXGIOutput@@@@QEAAPEAVCDXGIOutput@@PEAV1@@Z"]}
-{"@id":"?AdjustEnumForHybrid@?$CAdjustEnumForHybrid@UCDXGIFactoryWrapper@@@@QEAAXXZ","symbol_ids":["?AdjustEnumForHybrid@?$CAdjustEnumForHybrid@UCDXGIFactoryWrapper@@@@QEAAXXZ"]}
-{"@id":"?GetCurrentBackBufferIndex@CDXGISwapChain@@WHI@EAAIXZ","symbol_ids":["?GetCurrentBackBufferIndex@CDXGISwapChain@@WHI@EAAIXZ"]}
+{"@id":"?AdjustEnumForHybrid@?$CAdjustEnumForHybrid@UCDXGIFactoryWrapper@@@@QEAAXXZ","symbol_ids":["?AdjustEnumForHybrid@?$CAdjustEnumForHybrid@UCDXGIFactoryWrapper@@@@QEAAXXZ","CAdjustEnumForHybrid<CDXGIFactoryWrapper>::AdjustEnumForHybrid"]}
 {"@id":"?GetDesc@CDXGIOutput@@UEAAJPEAUDXGI_OUTPUT_DWM_DESC@@@Z","symbol_ids":["?GetDesc@CDXGIOutput@@UEAAJPEAUDXGI_OUTPUT_DWM_DESC@@@Z"]}
 {"@id":"?Swap@RawUsageIndex@details_abi@wil@@QEAAXAEAV123@@Z","symbol_ids":["?Swap@RawUsageIndex@details_abi@wil@@QEAAXAEAV123@@Z"]}
 {"@id":"?TakeRef@CDXGIOutput@@QEAAXAEBUSOutputDesc@@PEAVCDXGIAdapter@@@Z","symbol_ids":["?TakeRef@CDXGIOutput@@QEAAXAEBUSOutputDesc@@PEAVCDXGIAdapter@@@Z","CDXGIOutput::TakeRef"]}
@@ -11,7 +10,8 @@
 {"@id":"SdbpCheckRuntimePlatformV2Impl","symbol_ids":["SdbpCheckRuntimePlatformV2Impl"]}
 {"@id":"SdbpGetPermLayerKeysWithSignature","symbol_ids":["SdbpGetPermLayerKeysWithSignature"]}
 {"@id":"SdbpGetTagHeadSize","symbol_ids":["SdbpGetTagHeadSize"]}
+{"@id":"TraceLoggingRegisterEx_EventRegister_EventSetInformation","symbol_ids":["TraceLoggingRegisterEx_EventRegister_EventSetInformation"]}
 {"@id":"`CDXGIFactory::CreateSoftwareAdapter'::`1'::dtor$0","symbol_ids":["`CDXGIFactory::CreateSoftwareAdapter'::`1'::dtor$0"]}
-{"@id":"`CDXGISwapChain::SetFullscreenState'::`1'::dtor$1","symbol_ids":["`CDXGISwapChain::SetFullscreenState'::`1'::dtor$1","`CDXGISwapChain::ValidateResizeBuffers'::`1'::dtor$4","`CreateDXGIFactoryActualImpl2'::`1'::dtor$1"]}
+{"@id":"`CDXGISwapChain::SetFullscreenState'::`1'::dtor$1","symbol_ids":["`CDXGISwapChain::SetFullscreenState'::`1'::dtor$1","`CDXGISwapChain::ValidateResizeBuffers'::`1'::dtor$1","`CreateDXGIFactoryActualImpl2'::`1'::dtor$1"]}
 {"@id":"`CUseCountedObject<CD3D12Fence>::CUseCountedObject<CD3D12Fence>'::`1'::dtor$1","symbol_ids":["`CUseCountedObject<CD3D12Fence>::CUseCountedObject<CD3D12Fence>'::`1'::dtor$1"]}
 {"@id":"`std::_Hash<std::_Umap_traits<SGuid,CPrivateData,std::_Uhash_compare<SGuid,std::hash<SGuid>,std::equal_to<SGuid> >,std::allocator<std::pair<SGuid const ,CPrivateData> >,0> >::_Insert<std::pair<SGuid const ,CPrivateData> &,std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<SGuid const ,CPrivateData> > > > >'::`1'::catch$1","symbol_ids":["`std::_Hash<std::_Umap_traits<SGuid,CPrivateData,std::_Uhash_compare<SGuid,std::hash<SGuid>,std::equal_to<SGuid> >,std::allocator<std::pair<SGuid const ,CPrivateData> >,0> >::_Insert<std::pair<SGuid const ,CPrivateData> &,std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<SGuid const ,CPrivateData> > > > >'::`1'::catch$1"]}

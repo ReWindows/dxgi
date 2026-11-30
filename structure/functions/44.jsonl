@@ -4,7 +4,7 @@
 {"@id":"?FillOutThunks@CDXGIBaseAdapter@@QEBA?AUDXGI_THUNKS_WIN9@@W4DXGI_THUNKS_VERSION@@@Z","symbol_ids":["?FillOutThunks@CDXGIBaseAdapter@@QEBA?AUDXGI_THUNKS_WIN9@@W4DXGI_THUNKS_VERSION@@@Z","CDXGIBaseAdapter::FillOutThunks"]}
 {"@id":"?Init@VideoMemoryBudgetModuleData@@QEAAJXZ","symbol_ids":["?Init@VideoMemoryBudgetModuleData@@QEAAJXZ"]}
 {"@id":"?IsWinComp@CLazyModule@@QEAA_NPEAUIUnknown@@@Z","symbol_ids":["?IsWinComp@CLazyModule@@QEAA_NPEAUIUnknown@@@Z"]}
-{"@id":"?LogFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@2@JPEBG_NPEAG_KPEAD6PEAUFailureInfo@2@@Z","symbol_ids":["?LogFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@2@JPEBG_NPEAG_KPEAD6PEAUFailureInfo@2@@Z","wil::details::LogFailure"]}
+{"@id":"?LogFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@2@JPEBG_NPEAG_KPEAD6PEAUFailureInfo@2@@Z","symbol_ids":["?LogFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@2@JPEBG_NPEAG_KPEAD6PEAUFailureInfo@2@@Z"]}
 {"@id":"?RegisterWindowMessageA@NotificationRegistry@@QEAAJPEAUHWND__@@IPEAK@Z","symbol_ids":["?RegisterWindowMessageA@NotificationRegistry@@QEAAJPEAUHWND__@@IPEAK@Z"]}
 {"@id":"?ResetBlitParameters@CDXGISwapChain@@IEAAXXZ","symbol_ids":["?ResetBlitParameters@CDXGISwapChain@@IEAAXXZ"]}
 {"@id":"?isfinitematrix@@YA_NAEBUDXGI_MATRIX_3X2_F@@@Z","symbol_ids":["?isfinitematrix@@YA_NAEBUDXGI_MATRIX_3X2_F@@@Z"]}

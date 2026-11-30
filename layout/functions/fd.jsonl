@@ -1,18 +1,17 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":266656,"/size":5,"@id":"<lambda_42ed7cb8e6cd03c5242b9a63c40e80d6>::<lambda_invoker_cdecl>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":295948,"/size":148,"@id":"??$StretchScanline@$09$0FG@@@YAXPEAEII0II@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":298248,"/size":176,"@id":"??$StretchScanline@$0BM@$0FG@@@YAXPEAEII0II@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":266968,"/size":176,"@id":"??$WriteResultString@PEBG@details@wil@@YAPEAEPEAE0PEBGPEAPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":114392,"/size":213,"@id":"??$_Insert@AEAU?$pair@$$CBUSGuid@@VCPrivateData@@@std@@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@2@@?$_Hash@V?$_Umap_traits@USGuid@@VCPrivateData@@V?$_Uhash_compare@USGuid@@V?$hash@USGuid@@@std@@U?$equal_to@USGuid@@@3@@std@@V?$allocator@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@4@$0A@@std@@@std@@IEAA?AU?$pair@V?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@std@@_N@1@AEAU?$pair@$$CBUSGuid@@VCPrivateData@@@1@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":469232,"/size":32,"@id":"?AddRef@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":459284,"/size":256,"@id":"?LogCreateSwapChainForHwndEvent@CDXGITelemetryHelper@@QEAAXPEAVCDXGIAdapter@@PEAUIUnknown@@PEBUDXGI_SWAP_CHAIN_DESC1@@PEBUDXGI_SWAP_CHAIN_FULLSCREEN_DESC@@PEAPEAUIDXGISwapChain1@@J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":132560,"/size":32,"@id":"?Map@CSourceBitsDIBSection@@UEAAXIPEAUDXGI_MAPPED_RECT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35796,"/size":71,"@id":"?RetrieveUsageUnderLock@FeatureStateData@details_abi@wil@@AEAAXAEAUUsageIndexes@23@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":488816,"/size":36,"@id":"?Return_NtStatus@in1diag3@details@wil@@YAJPEAXIPEBDJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":110480,"/size":32,"@id":"?TakeLock@?$CLockedIndirectFactoryChild@VCDXGIAdapter@@@@UEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":433100,"/size":388,"@id":"?TransitionBackBuffer0ForProtection@CDXGISwapChain@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":156673,"/size":19,"@id":"__imp_load_DwmpDxUpdateWindowSharedSurface"}
-{"/cfg_edges":[],"/instructions":[],"/rva":157072,"/size":18,"@id":"__imp_load_EqualRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":178256,"/size":19,"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$9"}
-{"/cfg_edges":[],"/instructions":[],"/rva":374585,"/size":51,"@id":"`CDXGIFactory::CreateOutputFromHandle'::`1'::catch$6"}
-{"/cfg_edges":[],"/instructions":[],"/rva":328303,"/size":12,"@id":"`CDXGIOutput::FindClosestMatchingMode'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":185744,"/size":15,"@id":"`dynamic atexit destructor for 'std::_Error_objects<int>::_Iostream_object''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":309872,"/size":148,"@id":"??$StretchScanline@$09$0FG@@@YAXPEAEII0II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":312216,"/size":180,"@id":"??$StretchScanline@$0BM@$0FG@@@YAXPEAEII0II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":275464,"/size":140,"@id":"??$WriteResultString@PEBG@details@wil@@YAPEAEPEAE0PEBGPEAPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35632,"/size":248,"@id":"??$_Insert@AEAU?$pair@$$CBUSGuid@@VCPrivateData@@@std@@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@2@@?$_Hash@V?$_Umap_traits@USGuid@@VCPrivateData@@V?$_Uhash_compare@USGuid@@V?$hash@USGuid@@@std@@U?$equal_to@USGuid@@@3@@std@@V?$allocator@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@4@$0A@@std@@@std@@IEAA?AU?$pair@V?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@std@@_N@1@AEAU?$pair@$$CBUSGuid@@VCPrivateData@@@1@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":485744,"/size":32,"@id":"?AddRef@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":476680,"/size":256,"@id":"?LogCreateSwapChainForHwndEvent@CDXGITelemetryHelper@@QEAAXPEAVCDXGIAdapter@@PEAUIUnknown@@PEBUDXGI_SWAP_CHAIN_DESC1@@PEBUDXGI_SWAP_CHAIN_FULLSCREEN_DESC@@PEAPEAUIDXGISwapChain1@@J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":125952,"/size":32,"@id":"?Map@CSourceBitsDIBSection@@UEAAXIPEAUDXGI_MAPPED_RECT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":101576,"/size":72,"@id":"?RetrieveUsageUnderLock@FeatureStateData@details_abi@wil@@AEAAXAEAUUsageIndexes@23@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":511504,"/size":36,"@id":"?Return_NtStatus@in1diag3@details@wil@@YAJPEAXIPEBDJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24080,"/size":32,"@id":"?TakeLock@?$CLockedIndirectFactoryChild@VCDXGIAdapter@@@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":445244,"/size":404,"@id":"?TransitionBackBuffer0ForProtection@CDXGISwapChain@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":152116,"/size":18,"@id":"__imp_load_EqualRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":178800,"/size":19,"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$9"}
+{"/cfg_edges":[],"/instructions":[],"/rva":387603,"/size":51,"@id":"`CDXGIFactory::CreateOutputFromHandle'::`1'::catch$6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":177919,"/size":12,"@id":"`CDXGIFactory::FinalRelease'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":339790,"/size":12,"@id":"`CDXGIOutput::FindClosestMatchingMode'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":184176,"/size":16,"@id":"`dynamic atexit destructor for 'std::_Error_objects<int>::_Iostream_object''"}

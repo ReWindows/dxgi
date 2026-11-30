@@ -4,11 +4,11 @@
 {"@id":"?Delete@?$CUseCountedObject@VCD3D12Fence@@@@SAXPEAV1@@Z","symbol_ids":["?Delete@?$CUseCountedObject@VCD3D12Fence@@@@SAXPEAV1@@Z","?Delete@?$CUseCountedObject@VCD3D12Resource@@@@SAXPEAV1@@Z","?UCDestroy@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@UEAAXXZ"]}
 {"@id":"?ETWWrite@CDXGIAdapter@@QEAAXXZ","symbol_ids":["?ETWWrite@CDXGIAdapter@@QEAAXXZ"]}
 {"@id":"?GetShared@?$ProcessLocalStorage@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAAPEAUProcessLocalData@23@XZ","symbol_ids":["?GetShared@?$ProcessLocalStorage@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAAPEAUProcessLocalData@23@XZ"]}
+{"@id":"?LogDListsQueryResults@DirectXDatabaseHelperTelemetry@@SAXPEBGW4GENERAL_GPU_PREFERENCE@@AEBU_LUID@@AEB_KHIHH@Z","symbol_ids":["?LogDListsQueryResults@DirectXDatabaseHelperTelemetry@@SAXPEBGW4GENERAL_GPU_PREFERENCE@@AEBU_LUID@@AEB_KHIHH@Z"]}
 {"@id":"?PrepareIndirectPresent@CDXGISwapChain@@AEAAJI@Z","symbol_ids":["?PrepareIndirectPresent@CDXGISwapChain@@AEAAJI@Z"]}
 {"@id":"?SetBuffer@RawUsageIndex@details_abi@wil@@QEAAXPEAX_K1@Z","symbol_ids":["?SetBuffer@RawUsageIndex@details_abi@wil@@QEAAXPEAX_K1@Z","wil::details_abi::RawUsageIndex::SetBuffer"]}
 {"@id":"?SetPrivateDataInterface@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGILightweightDevice@@@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z","symbol_ids":["?SetPrivateDataInterface@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGILightweightDevice@@@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z","?SetPrivateDataInterface@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGIOutputDuplication@@@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"]}
 {"@id":"?_Reallocate@?$vector@IV?$allocator@I@std@@@std@@IEAAX_K@Z","symbol_ids":["?_Reallocate@?$vector@IV?$allocator@I@std@@@std@@IEAAX_K@Z"]}
-{"@id":"?cleanup@?$static_lazy@VDirectXDatabaseHelperLogging@@@details@wil@@QEAAXXZ","symbol_ids":["?cleanup@?$static_lazy@VDirectXDatabaseHelperLogging@@@details@wil@@QEAAXXZ"]}
 {"@id":"AslEnvBuildBasic","symbol_ids":["AslEnvBuildBasic"]}
 {"@id":"__imp_load_RegisterHotKey","symbol_ids":["__imp_load_RegisterHotKey"]}
 {"@id":"`CDXGISwapChain::HybridInfo::HybridInfo'::`1'::dtor$1","symbol_ids":["`CDXGISwapChain::HybridInfo::HybridInfo'::`1'::dtor$1"]}

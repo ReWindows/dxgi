@@ -625,8 +625,8 @@ private:
     // Symbol: ?SetHybridCrossAdapterFlip@CDXGISwapChain@@AEAAJ_NAEBU_LUID@@@Z
     long SetHybridCrossAdapterFlip(bool, _LUID const &);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?SetupIndirectSwapChain@CDXGISwapChain@@AEAAJHPEAVCDXGIOutput@@@Z
-    long SetupIndirectSwapChain(int, CDXGIOutput *);
+    // Symbol: ?SetupIndirectSwapChain@CDXGISwapChain@@AEAAJHPEAVCDXGIOutput@@PEA_N@Z
+    long SetupIndirectSwapChain(int, CDXGIOutput *, bool *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?ShouldTerminateOnIndirectStall@CDXGISwapChain@@AEAA_NXZ
     bool ShouldTerminateOnIndirectStall();

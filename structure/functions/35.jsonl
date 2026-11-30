@@ -1,7 +1,6 @@
 {"@id":"??$StretchScanline@$0FJ@$0BI@@@YAXPEAEII0II@Z","symbol_ids":["??$StretchScanline@$0FJ@$0BI@@@YAXPEAEII0II@Z"]}
 {"@id":"?FlushDevice@CDXGIIndirectSwapChain@@AEAAXXZ","symbol_ids":["?FlushDevice@CDXGIIndirectSwapChain@@AEAAXXZ"]}
-{"@id":"?ReportUsageToService@?$Feature@U__WilFeatureTraits_Feature_DXGI_eFSE_Enablement_Policy@@@wil@@CAX_NW4ReportingKind@2@_K@Z","symbol_ids":["?ReportUsageToService@?$Feature@U__WilFeatureTraits_Feature_DXGI_eFSE_Enablement_Policy@@@wil@@CAX_NW4ReportingKind@2@_K@Z"]}
-{"@id":"?SubscribeFeaturePropertyCacheToEnabledStateChanges@EnabledStateManager@details@wil@@QEAAXPEATwil_details_FeaturePropertyCache@@W4wil_FeatureChangeTime@@@Z","symbol_ids":["?SubscribeFeaturePropertyCacheToEnabledStateChanges@EnabledStateManager@details@wil@@QEAAXPEATwil_details_FeaturePropertyCache@@W4wil_FeatureChangeTime@@@Z","wil::details::EnabledStateManager::SubscribeFeaturePropertyCacheToEnabledStateChanges"]}
+{"@id":"?__private_IsVariantEqual@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_2DListQueries@@@details@wil@@QEAA_NW4Variant_DXGI_2DListQueries@@W4VariantReportingKind@3@_N@Z","symbol_ids":["?__private_IsVariantEqual@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_2DListQueries@@@details@wil@@QEAA_NW4Variant_DXGI_2DListQueries@@W4VariantReportingKind@3@_N@Z"]}
 {"@id":"__imp_load_GetDC","symbol_ids":["__imp_load_GetDC"]}
 {"@id":"`CDXGIIndirectSwapChain::ProcessAcquire'::`1'::dtor$0","symbol_ids":["`CDXGIIndirectSwapChain::ProcessAcquire'::`1'::dtor$0"]}
 {"@id":"`CModule::SDKLoadLibraryW'::`1'::catch$1","symbol_ids":["`CModule::SDKLoadLibraryW'::`1'::catch$1"]}

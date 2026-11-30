@@ -1,13 +1,12 @@
 {"@id":"??$_Buynode@U?$pair@U_LUID@@_N@std@@@?$_Tree_buy@U?$pair@$$CBU_LUID@@_N@std@@V?$allocator@U?$pair@$$CBU_LUID@@_N@std@@@2@@std@@QEAAPEAU?$_Tree_node@U?$pair@$$CBU_LUID@@_N@std@@PEAX@1@$$QEAU?$pair@U_LUID@@_N@1@@Z","symbol_ids":["??$_Buynode@U?$pair@U_LUID@@_N@std@@@?$_Tree_buy@U?$pair@$$CBU_LUID@@_N@std@@V?$allocator@U?$pair@$$CBU_LUID@@_N@std@@@2@@std@@QEAAPEAU?$_Tree_node@U?$pair@$$CBU_LUID@@_N@std@@PEAX@1@$$QEAU?$pair@U_LUID@@_N@1@@Z"]}
 {"@id":"??0CETWEvent_IDXGIOutput_FindClosestMatchingMode@@QEAA@PEAXPEBUDXGI_MODE_DESC@@1PEBUIUnknown@@@Z","symbol_ids":["??0CETWEvent_IDXGIOutput_FindClosestMatchingMode@@QEAA@PEAXPEBUDXGI_MODE_DESC@@1PEBUIUnknown@@@Z"]}
 {"@id":"??1CrossAdapterFence@CDXGISwapChain@@QEAA@XZ","symbol_ids":["??1CrossAdapterFence@CDXGISwapChain@@QEAA@XZ"]}
-{"@id":"?GetParent@CDXGISwapChain@@WII@EAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?GetParent@CDXGISwapChain@@WII@EAAJAEBU_GUID@@PEAPEAX@Z"]}
-{"@id":"?QueryIHVDListWrapper@@YAJIAEBU_LUID@@AEAH@Z","symbol_ids":["?QueryIHVDListWrapper@@YAJIAEBU_LUID@@AEAH@Z"]}
+{"@id":"?LogGpuPreferenceInfo@CDXGITelemetryHelper@@QEAAXAEBUEnumAdapterByGpuPreferenceInfo@@W4ADAPTER_ENUM_ORDER@@W4GPU_PREFERENCE_DECIDING_FACTOR@@@Z","symbol_ids":["?LogGpuPreferenceInfo@CDXGITelemetryHelper@@QEAAXAEBUEnumAdapterByGpuPreferenceInfo@@W4ADAPTER_ENUM_ORDER@@W4GPU_PREFERENCE_DECIDING_FACTOR@@@Z","CDXGITelemetryHelper::LogGpuPreferenceInfo"]}
 {"@id":"?QueryVideoMemoryInfo@CDXGIAdapter@@UEAAJIW4DXGI_MEMORY_SEGMENT_GROUP@@PEAUDXGI_QUERY_VIDEO_MEMORY_INFO@@@Z","symbol_ids":["?QueryVideoMemoryInfo@CDXGIAdapter@@UEAAJIW4DXGI_MEMORY_SEGMENT_GROUP@@PEAUDXGI_QUERY_VIDEO_MEMORY_INFO@@@Z","CDXGIAdapter::QueryVideoMemoryInfo"]}
 {"@id":"?Release@CLockOwner@@UEAAKXZ","symbol_ids":["?Release@CLockOwner@@UEAAKXZ"]}
 {"@id":"?SetPrivateData@CD3D12Resource@@UEAAJAEBU_GUID@@IPEBX@Z","symbol_ids":["?SetPrivateData@CD3D12Resource@@UEAAJAEBU_GUID@@IPEBX@Z"]}
+{"@id":"?SetPrivateData@CDXGISwapChain@@WGI@EAAJAEBU_GUID@@IPEBX@Z","symbol_ids":["?SetPrivateData@CDXGISwapChain@@WGI@EAAJAEBU_GUID@@IPEBX@Z"]}
 {"@id":"?SwapChainWindowEventHook@@YA_JH_K_J@Z","symbol_ids":["?SwapChainWindowEventHook@@YA_JH_K_J@Z"]}
-{"@id":"McTemplateU0ppqz","symbol_ids":["McTemplateU0ppqz"]}
 {"@id":"__DllMainCRTStartup$filt$3","symbol_ids":["__DllMainCRTStartup$filt$3"]}
 {"@id":"__imp_load_CreateCompatibleBitmap","symbol_ids":["__imp_load_CreateCompatibleBitmap"]}
 {"@id":"__imp_load_SHGetKnownFolderPath","symbol_ids":["__imp_load_SHGetKnownFolderPath"]}

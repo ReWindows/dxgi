@@ -1,12 +1,11 @@
+{"@id":"<lambda_e81133b54a8a4c1cd56d4f393bac1b8b>::operator()","symbol_ids":["<lambda_e81133b54a8a4c1cd56d4f393bac1b8b>::operator()"]}
 {"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAHAAAO@@@V?$Valid@$0IIHKAAAF@@@V?$Valid@$0IHKAAAG@@@V?$Valid@$0IHKAAAH@@@V?$Valid@$0IIHKAAAK@@@V?$Valid@$0IHKAAAB@@@V?$Valid@$0IHKAAAK@@@V?$Valid@$0IHKAACP@@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@@@@@YAII@Z","symbol_ids":["??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAHAAAO@@@V?$Valid@$0IIHKAAAF@@@V?$Valid@$0IHKAAAG@@@V?$Valid@$0IHKAAAH@@@V?$Valid@$0IIHKAAAK@@@V?$Valid@$0IHKAAAB@@@V?$Valid@$0IHKAAAK@@@V?$Valid@$0IHKAACP@@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@@@@@YAII@Z","dxgi_check<DXGIContract<Valid<0>,Valid<2147942414>,Valid<2289696773>,Valid<142213126>,Valid<142213127>,Valid<2289696778>,Valid<142213121>,Valid<142213130>,Valid<142213167>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp> >"]}
 {"@id":"??1UniqueHMODULE@@QEAA@XZ","symbol_ids":["??1UniqueHMODULE@@QEAA@XZ"]}
 {"@id":"?EnumAdapterImpl@CDXGIFactory@@QEAAJIPEAPEAUIDXGIAdapter1@@_N@Z","symbol_ids":["?EnumAdapterImpl@CDXGIFactory@@QEAAJIPEAPEAUIDXGIAdapter1@@_N@Z","CDXGIFactory::EnumAdapterImpl"]}
+{"@id":"?QueryHybridDiscreteList@@YAJPEAGIP6AJPEAXPEBU_D3DDDICB_ESCAPE@@@ZP6AXJPEBD4H@ZP6AJJPEBG@ZAEAH@Z","symbol_ids":["?QueryHybridDiscreteList@@YAJPEAGIP6AJPEAXPEBU_D3DDDICB_ESCAPE@@@ZP6AXJPEBD4H@ZP6AJJPEBG@ZAEAH@Z"]}
 {"@id":"?RegisterDestructionCallback@CDestructionNotifier@@UEAAJP6AXPEAX@Z0PEAI@Z","symbol_ids":["?RegisterDestructionCallback@CDestructionNotifier@@UEAAJP6AXPEAX@Z0PEAI@Z"]}
 {"@id":"?ReleaseLock@CLockedFactoryChild@@UEAAXXZ","symbol_ids":["?ReleaseLock@CLockedFactoryChild@@UEAAXXZ"]}
 {"@id":"AslLogCallPrintf","symbol_ids":["AslLogCallPrintf"]}
-{"@id":"QueryIsAppRequestingHighPerfGpuByExport","symbol_ids":["QueryIsAppRequestingHighPerfGpuByExport"]}
 {"@id":"RtlFileMapMapView","symbol_ids":["RtlFileMapMapView"]}
 {"@id":"SdbLayerGetExtraFlags","symbol_ids":["SdbLayerGetExtraFlags"]}
 {"@id":"SdbpFindSDBLookupEntry","symbol_ids":["SdbpFindSDBLookupEntry"]}
-{"@id":"`ATL::CComObject<CDXGILightweightDevice>::CreateInstance'::`1'::catch$2","symbol_ids":["`ATL::CComObject<CDXGILightweightDevice>::CreateInstance'::`1'::catch$2"]}
-{"@id":"`CDXGIFactory::FinalRelease'::`1'::dtor$0","symbol_ids":["`CDXGIFactory::FinalRelease'::`1'::dtor$0"]}

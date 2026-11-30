@@ -1,8 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":307472,"/size":1376,"@id":"??$_Unguarded_partition@PEAUCDXGIEnumeratedMode@@U?$less@VCDXGIModeDesc@@@std@@@std@@YA?AU?$pair@PEAUCDXGIEnumeratedMode@@PEAU1@@0@PEAUCDXGIEnumeratedMode@@0U?$less@VCDXGIModeDesc@@@0@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":71884,"/size":535,"@id":"??1?$CComObject@VCDXGIAdapter@@@ATL@@UEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":369280,"/size":136,"@id":"??1?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":155412,"/size":115,"@id":"??_L@YAXPEAX_KHP6AX0@Z2@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":428028,"/size":132,"@id":"?Set@AutoHRGN@@QEAAAEAV1@PEBUtagRECT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":573732,"/size":120,"@id":"SdbFindFirstTag"}
-{"/cfg_edges":[],"/instructions":[],"/rva":177104,"/size":41,"@id":"`CDXGISwapChain::PresentImplCore'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":183548,"/size":12,"@id":"`CDXGISwapChain::SetFullscreenState'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":321480,"/size":1376,"@id":"??$_Unguarded_partition@PEAUCDXGIEnumeratedMode@@U?$less@VCDXGIModeDesc@@@std@@@std@@YA?AU?$pair@PEAUCDXGIEnumeratedMode@@PEAU1@@0@PEAUCDXGIEnumeratedMode@@0U?$less@VCDXGIModeDesc@@@0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":382176,"/size":148,"@id":"??1?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":150372,"/size":115,"@id":"??_L@YAXPEAX_KHP6AX0@Z2@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":163792,"/size":16,"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@WII@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":440080,"/size":160,"@id":"?Set@AutoHRGN@@QEAAAEAV1@PEBUtagRECT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":600312,"/size":120,"@id":"SdbFindFirstTag"}
+{"/cfg_edges":[],"/instructions":[],"/rva":180288,"/size":42,"@id":"`CDXGISwapChain::PresentImplCore'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":176594,"/size":12,"@id":"`CDXGISwapChain::SetFullscreenState'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":459608,"/size":32,"@id":"`std::_Tree<std::_Tmap_traits<std::pair<_LUID,unsigned __int64>,IDXGILightweightDevice *,std::less<std::pair<_LUID,unsigned __int64> >,std::allocator<std::pair<std::pair<_LUID,unsigned __int64> const ,IDXGILightweightDevice *> >,0> >::_Insert_nohint<std::pair<std::pair<_LUID,unsigned __int64> const ,IDXGILightweightDevice *> &,std::_Tree_node<std::pair<std::pair<_LUID,unsigned __int64> const ,IDXGILightweightDevice *>,void *> *>'::`1'::catch$0"}

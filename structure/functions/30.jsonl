@@ -1,4 +1,3 @@
-{"@id":"<lambda_81e364be9007e0d67239f6892a75acdf>::<lambda_invoker_cdecl>","symbol_ids":["<lambda_81e364be9007e0d67239f6892a75acdf>::<lambda_invoker_cdecl>"]}
 {"@id":"??1CDXGISurfaceDIBSection@@QEAA@XZ","symbol_ids":["??1CDXGISurfaceDIBSection@@QEAA@XZ"]}
 {"@id":"??_E?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@UEAAPEAXI@Z","symbol_ids":["??_E?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@UEAAPEAXI@Z","??_G?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@UEAAPEAXI@Z","CMTUseCountedObject<CDXGISwapChainDWMClass<CDXGISwapChainDWMLegacy> >::`scalar deleting destructor'"]}
 {"@id":"?InsertNotificationRecord@NotificationRegistry@@AEAAJPEAUNotificationRecord@1@_NAEAK@Z","symbol_ids":["?InsertNotificationRecord@NotificationRegistry@@AEAAJPEAUNotificationRecord@1@_NAEAK@Z","NotificationRegistry::InsertNotificationRecord"]}

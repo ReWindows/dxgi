@@ -2,8 +2,9 @@
 {"@id":"?DllMainInt@CModule@@QEAAHPEAUHINSTANCE__@@KPEAX@Z","symbol_ids":["?DllMainInt@CModule@@QEAAHPEAUHINSTANCE__@@KPEAX@Z","CModule::DllMainInt"]}
 {"@id":"?GetColorSpace1@CDXGISwapChain@@UEAA?AW4DXGI_COLOR_SPACE_TYPE@@XZ","symbol_ids":["?GetColorSpace1@CDXGISwapChain@@UEAA?AW4DXGI_COLOR_SPACE_TYPE@@XZ"]}
 {"@id":"?GetDesc2@CDXGIAdapter@@UEAAJPEAUDXGI_ADAPTER_DESC2@@@Z","symbol_ids":["?GetDesc2@CDXGIAdapter@@UEAAJPEAUDXGI_ADAPTER_DESC2@@@Z"]}
-{"@id":"?GetDevice@CDXGISwapChain@@WII@EAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?GetDevice@CDXGISwapChain@@WII@EAAJAEBU_GUID@@PEAPEAX@Z"]}
+{"@id":"?IsFeatureConfigured@details@wil@@YA_NPEAUwil_FeatureState@@I_NW4wil_FeatureStore@@PEAH@Z","symbol_ids":["?IsFeatureConfigured@details@wil@@YA_NPEAUwil_FeatureState@@I_NW4wil_FeatureStore@@PEAH@Z","wil::details::IsFeatureConfigured"]}
 {"@id":"?_Grow@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAA_N_K_N@Z","symbol_ids":["?_Grow@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAA_N_K_N@Z"]}
+{"@id":"?__private_GetVariant@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_eFSE_Enablement_Policy@@@details@wil@@QEAA?AW4Variant_DXGI_eFSE_Enablement_Policy@@W4VariantReportingKind@3@_N@Z","symbol_ids":["?__private_GetVariant@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_eFSE_Enablement_Policy@@@details@wil@@QEAA?AW4Variant_DXGI_eFSE_Enablement_Policy@@W4VariantReportingKind@3@_N@Z"]}
 {"@id":"?erase@?$list@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@V?$allocator@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@2@@std@@QEAA?AV?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@2@V?$_List_const_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@2@@Z","symbol_ids":["?erase@?$list@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@V?$allocator@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@2@@std@@QEAA?AV?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@2@V?$_List_const_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@2@@Z"]}
 {"@id":"ATL::`dynamic initializer for '_AtlComModule''","symbol_ids":["ATL::`dynamic initializer for '_AtlComModule''"]}
 {"@id":"AslPathWildcardFindClose","symbol_ids":["AslPathWildcardFindClose"]}
@@ -12,3 +13,4 @@
 {"@id":"__imp_load_GetRegionData","symbol_ids":["__imp_load_GetRegionData"]}
 {"@id":"`CDXGIFactory::CreateSwapChainImpl'::`1'::catch$14","symbol_ids":["`CDXGIFactory::CreateSwapChainImpl'::`1'::catch$14"]}
 {"@id":"`CDXGIFactory::EnumAdapterByGpuPreference'::`1'::dtor$1","symbol_ids":["`CDXGIFactory::EnumAdapterByGpuPreference'::`1'::dtor$1"]}
+{"@id":"`wil::details_abi::ProcessLocalStorageData<wil::details_abi::ProcessLocalData>::Acquire'::`1'::dtor$1","symbol_ids":["`wil::details_abi::ProcessLocalStorageData<wil::details_abi::ProcessLocalData>::Acquire'::`1'::dtor$1"]}

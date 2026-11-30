@@ -1,8 +1,11 @@
 {"@id":"?ExecuteObjectMain@CAtlComModule@ATL@@QEAAX_N@Z","symbol_ids":["?ExecuteObjectMain@CAtlComModule@ATL@@QEAAX_N@Z","ATL::CAtlComModule::ExecuteObjectMain"]}
+{"@id":"?GetSwapChainObject@CD3D12Device@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?GetSwapChainObject@CD3D12Device@@UEAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?New@?$CDXGIIUnknownNotifier@XVCDXGIOutput@@@@SAPEAV1@PEAXPEAVCDXGIOutput@@P6AX10@Z@Z","symbol_ids":["?New@?$CDXGIIUnknownNotifier@XVCDXGIOutput@@@@SAPEAV1@PEAXPEAVCDXGIOutput@@P6AX10@Z@Z"]}
 {"@id":"?PresentMultiplaneOverlay@CDXGISwapChainDWMLegacy@@UEAAJIIW4DXGI_HDR_METADATA_TYPE@@PEBXIPEBU_DXGI_PRESENT_MULTIPLANE_OVERLAY@@@Z","symbol_ids":["?PresentMultiplaneOverlay@CDXGISwapChainDWMLegacy@@UEAAJIIW4DXGI_HDR_METADATA_TYPE@@PEBXIPEBU_DXGI_PRESENT_MULTIPLANE_OVERLAY@@@Z"]}
 {"@id":"?Release@?$TComObject@VCD3D12Device@@@@UEAAKXZ","symbol_ids":["?Release@?$TComObject@VCD3D12Device@@@@UEAAKXZ"]}
 {"@id":"AslPathBuildSignatureLongpath","symbol_ids":["AslPathBuildSignatureLongpath"]}
+{"@id":"McTemplateU0qdqs64_EtwEventWriteTransfer","symbol_ids":["McTemplateU0qdqs64_EtwEventWriteTransfer"]}
+{"@id":"__imp_load_DrvQueryAdapterPopulationUniqueness","symbol_ids":["__imp_load_DrvQueryAdapterPopulationUniqueness"]}
 {"@id":"__imp_load_GetWindowLongPtrA","symbol_ids":["__imp_load_GetWindowLongPtrA"]}
 {"@id":"__imp_load_IsWindow","symbol_ids":["__imp_load_IsWindow"]}
 {"@id":"`CDXGIFactory::CreateSwapChainImpl'::`1'::catch$15","symbol_ids":["`CDXGIFactory::CreateSwapChainImpl'::`1'::catch$15"]}

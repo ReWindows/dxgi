@@ -1,9 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":304672,"/size":228,"@id":"??$WritePixel@$0FJ@@@YAXPEAEPEBM@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":84660,"/size":60,"@id":"??0?$CComPtrBase@UID3D12LifetimeTracker@@@ATL@@IEAA@PEAUID3D12LifetimeTracker@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":446988,"/size":528,"@id":"??0CDXGIIndirectSwapChain@@QEAA@AEBUTConstructorArgs@0@PEAUILockOwner@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":133072,"/size":16,"@id":"?CheckMultiPlaneOverlayColorSpaceSupport@CD3D12Device@@UEAAXIW4DXGI_FORMAT@@W4DXGI_COLOR_SPACE_TYPE@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":76692,"/size":196,"@id":"?RemoveFactory@CModule@@QEAAXPEAVCDXGIFactory@@AEA_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":85844,"/size":95,"@id":"?UpgradeBufferCount@@YAIW4DXGI_SWAP_EFFECT@@0AEBUDXGI_SWAP_CHAIN_DESC_INTERNAL@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":511544,"/size":156,"@id":"AslStringSearchW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":581952,"/size":384,"@id":"SdbpGetPathAppPatchPreRS3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":4400,"/size":71,"@id":"wil::details::`dynamic initializer for 'g_header_init_WilInitialize_ResultMacros_DesktopOrSystem''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":318672,"/size":228,"@id":"??$WritePixel@$0FJ@@@YAXPEAEPEBM@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":131416,"/size":56,"@id":"??0?$CComPtrBase@UID3D12LifetimeTracker@@@ATL@@IEAA@PEAUID3D12LifetimeTracker@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":460060,"/size":544,"@id":"??0CDXGIIndirectSwapChain@@QEAA@AEBUTConstructorArgs@0@PEAUILockOwner@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":126496,"/size":16,"@id":"?CheckMultiPlaneOverlayColorSpaceSupport@CD3D12Device@@UEAAXIW4DXGI_FORMAT@@W4DXGI_COLOR_SPACE_TYPE@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":117140,"/size":98,"@id":"?UpgradeBufferCount@@YAIW4DXGI_SWAP_EFFECT@@0AEBUDXGI_SWAP_CHAIN_DESC_INTERNAL@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":536944,"/size":156,"@id":"AslStringSearchW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":608960,"/size":384,"@id":"SdbpGetPathAppPatchPreRS3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4400,"/size":86,"@id":"wil::details::`dynamic initializer for 'g_header_init_WilInitialize_ResultMacros_DesktopOrSystem''"}

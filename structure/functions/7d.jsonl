@@ -1,6 +1,7 @@
 {"@id":"?DestroyWindowedProxy@CDXGISwapChain@@IEAAXXZ","symbol_ids":["?DestroyWindowedProxy@CDXGISwapChain@@IEAAXXZ","CDXGISwapChain::DestroyWindowedProxy"]}
 {"@id":"?EnumOutputsImpl@CDXGIAdapter@@IEAAJIIPEAPEAUIDXGIOutput@@@Z","symbol_ids":["?EnumOutputsImpl@CDXGIAdapter@@IEAAJIIPEAPEAUIDXGIOutput@@@Z","CDXGIAdapter::EnumOutputsImpl"]}
 {"@id":"?Flush@CD3D12Device@@UEAAHI@Z","symbol_ids":["?Flush@CD3D12Device@@UEAAHI@Z"]}
+{"@id":"?GetDevice@CDXGISwapChain@@WGI@EAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?GetDevice@CDXGISwapChain@@WGI@EAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?IsIndirectUsingPrimaries@CDXGISwapChain@@AEAA_NPEAUIDXGIOutput@@@Z","symbol_ids":["?IsIndirectUsingPrimaries@CDXGISwapChain@@AEAA_NPEAUIDXGIOutput@@@Z"]}
 {"@id":"__GSHandlerCheck_EH","symbol_ids":["__GSHandlerCheck_EH"]}
 {"@id":"__imp_load_AdjustWindowRectEx","symbol_ids":["__imp_load_AdjustWindowRectEx"]}
@@ -8,3 +9,4 @@
 {"@id":"`ATL::CComObject<CDXGIAdapter>::CreateInstance'::`1'::dtor$0","symbol_ids":["`ATL::CComObject<CDXGIAdapter>::CreateInstance'::`1'::dtor$0"]}
 {"@id":"`CDXGIFactory::FinalConstruct'::`1'::catch$7","symbol_ids":["`CDXGIFactory::FinalConstruct'::`1'::catch$7"]}
 {"@id":"`NotificationRegistry::RegisterWindowMessageA'::`1'::dtor$0","symbol_ids":["`NotificationRegistry::RegisterWindowMessageA'::`1'::dtor$0"]}
+{"@id":"wil::details::lambda_call<<lambda_935c178b36fb44754034cb3e78593c84> >::~lambda_call<<lambda_935c178b36fb44754034cb3e78593c84> >","symbol_ids":["wil::details::lambda_call<<lambda_935c178b36fb44754034cb3e78593c84> >::~lambda_call<<lambda_935c178b36fb44754034cb3e78593c84> >"]}

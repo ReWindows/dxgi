@@ -1,1 +1,0 @@
-{"@id":"ATL::CComObject<class CDXGILightweightDevice>","confidence":"certain","evidence_symbol":"?CreateInstance@?$CComObject@VCDXGILightweightDevice@@@ATL@@SAJPEAPEAV12@@Z","identity":"vftable","kind":"allocation-size-evidence","name":"ATL::CComObject<class CDXGILightweightDevice>","size":256,"source":"pe-allocation-vftable-dataflow"}

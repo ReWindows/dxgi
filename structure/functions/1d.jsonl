@@ -1,12 +1,14 @@
+{"@id":"?<lambda_invoker_cdecl>@<lambda_c7842ee9efe6d7aec247569422dc4ef7>@@CAXXZ","symbol_ids":["?<lambda_invoker_cdecl>@<lambda_c7842ee9efe6d7aec247569422dc4ef7>@@CAXXZ"]}
 {"@id":"??$?4UIDXGIFactory1@@@?$CComPtr@UIUnknown@@@ATL@@QEAAPEAUIUnknown@@AEBV?$CComPtr@UIDXGIFactory1@@@1@@Z","symbol_ids":["??$?4UIDXGIFactory1@@@?$CComPtr@UIUnknown@@@ATL@@QEAAPEAUIUnknown@@AEBV?$CComPtr@UIDXGIFactory1@@@1@@Z","ATL::CComPtr<IUnknown>::operator=<IDXGIFactory1>"]}
 {"@id":"??$StretchScanline@$0FI@$0BM@@@YAXPEAEII0II@Z","symbol_ids":["??$StretchScanline@$0FI@$0BM@@@YAXPEAEII0II@Z","??$StretchScanline@$0FI@$0BN@@@YAXPEAEII0II@Z"]}
+{"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAAEAAB@@@V?$Valid@$0IAAHAAFH@@@V?$Valid@$0IIHKAAAF@@@V?$Valid@$0IIHKAAAB@@@VNoOp@@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@@@@@YAII@Z","symbol_ids":["??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAAEAAB@@@V?$Valid@$0IAAHAAFH@@@V?$Valid@$0IIHKAAAF@@@V?$Valid@$0IIHKAAAB@@@VNoOp@@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@@@@@YAII@Z"]}
 {"@id":"??_G?$unordered_map@USGuid@@VCPrivateData@@V?$hash@USGuid@@@std@@U?$equal_to@USGuid@@@4@V?$allocator@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@4@@std@@QEAAPEAXI@Z","symbol_ids":["??_G?$unordered_map@USGuid@@VCPrivateData@@V?$hash@USGuid@@@std@@U?$equal_to@USGuid@@@4@V?$allocator@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@4@@std@@QEAAPEAXI@Z"]}
 {"@id":"?GetValueFromSemaphore@SemaphoreValue@details_abi@wil@@CAJPEAXPEAJ@Z","symbol_ids":["?GetValueFromSemaphore@SemaphoreValue@details_abi@wil@@CAJPEAXPEAJ@Z","wil::details_abi::SemaphoreValue::GetValueFromSemaphore"]}
-{"@id":"?ResizeTarget@CDXGISwapChain@@WHI@EAAJPEBUDXGI_MODE_DESC@@@Z","symbol_ids":["?ResizeTarget@CDXGISwapChain@@WHI@EAAJPEBUDXGI_MODE_DESC@@@Z"]}
 {"@id":"?WarpBeginSystemMemoryCreation@CDXGIOutputDuplication@@AEAAXPEAVIWarpPrivateAPI@@@Z","symbol_ids":["?WarpBeginSystemMemoryCreation@CDXGIOutputDuplication@@AEAAXPEAVIWarpPrivateAPI@@@Z"]}
 {"@id":"?assign@shared_buffer@details@wil@@AEAAXPEAJ_K@Z","symbol_ids":["?assign@shared_buffer@details@wil@@AEAAXPEAJ_K@Z"]}
 {"@id":"AslPathCombine","symbol_ids":["AslPathCombine"]}
 {"@id":"AslpFileGetClrVersion","symbol_ids":["AslpFileGetClrVersion"]}
+{"@id":"McTemplateU0q_EtwEventWriteTransfer","symbol_ids":["McTemplateU0q_EtwEventWriteTransfer"]}
 {"@id":"SdbGetMatchingExe","symbol_ids":["SdbGetMatchingExe"]}
 {"@id":"__C_specific_handler","symbol_ids":["__C_specific_handler"]}
 {"@id":"__imp_load_GetClassNameA","symbol_ids":["__imp_load_GetClassNameA"]}

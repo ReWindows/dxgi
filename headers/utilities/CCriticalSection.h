@@ -2,11 +2,11 @@
 #include "../windissect_forwards.h"
 
 // Reconstructed from dxgi.dll by Windissect. 1 member(s).
-namespace CCriticalSection {
-class CLock {
+class CCriticalSection {
+public:
+    class CLock;
 public:
     // Category: Dtor | Source: PDB Internal
-    // Symbol: ??1CLock@CCriticalSection@@QEAA@XZ
-    ~CLock();
+    // Symbol: ??1CCriticalSection@@QEAA@XZ
+    ~CCriticalSection();
 };
-} // namespace CCriticalSection

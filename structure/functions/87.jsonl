@@ -1,9 +1,11 @@
 {"@id":"??1?$ProcessLocalStorage@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAA@XZ","symbol_ids":["??1?$ProcessLocalStorage@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAA@XZ"]}
 {"@id":"?FillInDesc@SAdapterDesc@@AEAAXAEBU_DISPLAYCONFIG_GET_DISPLAY_INFO@@AEBU_D3DKMT_ADAPTERINFO@@P6AJPEBU_D3DKMT_QUERYADAPTERINFO@@@ZP6AJPEAU_D3DKMT_QUERYVIDEOMEMORYINFO@@@Z@Z","symbol_ids":["?FillInDesc@SAdapterDesc@@AEAAXAEBU_DISPLAYCONFIG_GET_DISPLAY_INFO@@AEBU_D3DKMT_ADAPTERINFO@@P6AJPEBU_D3DKMT_QUERYADAPTERINFO@@@ZP6AJPEAU_D3DKMT_QUERYVIDEOMEMORYINFO@@@Z@Z","SAdapterDesc::FillInDesc"]}
+{"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGIOnDDisplay@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGIOnDDisplay@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","wil::details::FeatureImpl<__WilFeatureTraits_Feature_DXGIOnDDisplay>::GetCurrentFeatureEnabledState"]}
 {"@id":"?HRESULTFromNTSTATUS@@YAJJ@Z","symbol_ids":["?HRESULTFromNTSTATUS@@YAJJ@Z","HRESULTFromNTSTATUS"]}
 {"@id":"?RecordJournalImpl@CModule@@QEAAXIPEBD_N@Z","symbol_ids":["?RecordJournalImpl@CModule@@QEAAXIPEBD_N@Z","CModule::RecordJournalImpl"]}
 {"@id":"?_Reserve@?$vector@GV?$allocator@G@std@@@std@@IEAAX_K@Z","symbol_ids":["?_Reserve@?$vector@GV?$allocator@G@std@@@std@@IEAAX_K@Z"]}
 {"@id":"AslGuidFromStringN","symbol_ids":["AslGuidFromStringN"]}
 {"@id":"AslHashFree","symbol_ids":["AslHashFree"]}
 {"@id":"SdbGetItemFromItemRef$filt$0","symbol_ids":["SdbGetItemFromItemRef$filt$0"]}
-{"@id":"`wil::details_abi::ProcessLocalStorageData<wil::details_abi::ProcessLocalData>::Release'::`1'::dtor$0","symbol_ids":["`wil::details_abi::ProcessLocalStorageData<wil::details_abi::ProcessLocalData>::Release'::`1'::dtor$0"]}
+{"@id":"__imp_load_DwmpUpdateProxyWindowForCapture","symbol_ids":["__imp_load_DwmpUpdateProxyWindowForCapture"]}
+{"@id":"`<lambda_d254e9632de685c8c421165889285038>::operator()'::`1'::dtor$1","symbol_ids":["`<lambda_d254e9632de685c8c421165889285038>::operator()'::`1'::dtor$1"]}

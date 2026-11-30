@@ -19,6 +19,9 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetSwapChain@CLazyModule@@QEAAPEAVCDXGISwapChain@@PEAUHWND__@@@Z
     CDXGISwapChain * GetSwapChain(HWND__*);
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?GetSwapChainByCompositionSurface@CLazyModule@@QEAAPEAVCDXGISwapChain@@PEAX@Z
+    CDXGISwapChain * GetSwapChainByCompositionSurface(void *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?InsertSwapChain@CLazyModule@@QEAAJPEAVCDXGISwapChain@@@Z
     long InsertSwapChain(CDXGISwapChain *);
@@ -28,9 +31,6 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?RemoveGlobalDCompositionInfo@CLazyModule@@QEAAXPEAUHWND__@@PEAUIUnknown@@_N@Z
     void RemoveGlobalDCompositionInfo(HWND__*, IUnknown *, bool);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?RemoveSwapChain@CLazyModule@@QEAAXPEAVCDXGISwapChain@@@Z
-    void RemoveSwapChain(CDXGISwapChain *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?UpdateGlobalDCompositionInfo@CLazyModule@@QEAAXPEAUHWND__@@PEAUIUnknown@@_N1@Z
     void UpdateGlobalDCompositionInfo(HWND__*, IUnknown *, bool, IUnknown *);

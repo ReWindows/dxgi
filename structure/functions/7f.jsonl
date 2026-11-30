@@ -4,6 +4,8 @@
 {"@id":"?Free@AutoString@PerAppUserSettingsHelper@@QEAAXXZ","symbol_ids":["?Free@AutoString@PerAppUserSettingsHelper@@QEAAXXZ"]}
 {"@id":"?GetDesc@CDXGIOutput@@UEAAJPEAUDXGI_OUTPUT_DESC@@@Z","symbol_ids":["?GetDesc@CDXGIOutput@@UEAAJPEAUDXGI_OUTPUT_DESC@@@Z","CDXGIOutput::GetDesc"]}
 {"@id":"?GetMultiplaneOverlayGroupCaps@CD3D12Device@@UEAAJIIPEAUDXGI_INTERNAL_MULTIPLANE_OVERLAY_GROUP_CAPS@@@Z","symbol_ids":["?GetMultiplaneOverlayGroupCaps@CD3D12Device@@UEAAJIIPEAUDXGI_INTERNAL_MULTIPLANE_OVERLAY_GROUP_CAPS@@@Z"]}
+{"@id":"?Release@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WGI@EAAKXZ","symbol_ids":["?Release@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WGI@EAAKXZ"]}
+{"@id":"?__private_IsEnabledPreCheck@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_DxDb_Reparenting_Custom@@@details@wil@@QEAA_NXZ","symbol_ids":["?__private_IsEnabledPreCheck@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_DxDb_Reparenting_Custom@@@details@wil@@QEAA_NXZ"]}
 {"@id":"AslpFileQuery16BitDescription$filt$0","symbol_ids":["AslpFileQuery16BitDescription$filt$0"]}
 {"@id":"`CDXGISwapChain::PresentImpl'::`1'::dtor$1","symbol_ids":["`CDXGISwapChain::PresentImpl'::`1'::dtor$1"]}
 {"@id":"`StereoModuleData::IsStereoEnabledInternal'::`1'::dtor$0","symbol_ids":["`StereoModuleData::IsStereoEnabledInternal'::`1'::dtor$0"]}

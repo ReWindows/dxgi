@@ -7,6 +7,4 @@
 {"@id":"__GSHandlerCheckCommon","symbol_ids":["__GSHandlerCheckCommon"]}
 {"@id":"__imp_load_GetPropW","symbol_ids":["__imp_load_GetPropW"]}
 {"@id":"`CDXGIOutputDuplication::Initialize'::`1'::dtor$0","symbol_ids":["`CDXGIOutputDuplication::Initialize'::`1'::dtor$0"]}
-{"@id":"`CDXGISwapChain::CreateHybridFSSurfaces'::`1'::dtor$5","symbol_ids":["`CDXGISwapChain::CreateHybridFSSurfaces'::`1'::dtor$5"]}
 {"@id":"`FindGameConfigFromStoreAndFeatures'::`1'::dtor$0","symbol_ids":["`FindGameConfigFromStoreAndFeatures'::`1'::dtor$0"]}
-{"@id":"wil::details::lambda_call<<lambda_5082345cca659abf8fc7b2589eaab4c6> >::~lambda_call<<lambda_5082345cca659abf8fc7b2589eaab4c6> >","symbol_ids":["wil::details::lambda_call<<lambda_5082345cca659abf8fc7b2589eaab4c6> >::~lambda_call<<lambda_5082345cca659abf8fc7b2589eaab4c6> >"]}

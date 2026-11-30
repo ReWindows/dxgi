@@ -10,3 +10,4 @@
 {"@id":"?clear@?$list@UNotificationRecord@NotificationRegistry@@V?$allocator@UNotificationRecord@NotificationRegistry@@@std@@@std@@QEAAXXZ","symbol_ids":["?clear@?$list@UNotificationRecord@NotificationRegistry@@V?$allocator@UNotificationRecord@NotificationRegistry@@@std@@@std@@QEAAXXZ","std::list<NotificationRegistry::NotificationRecord,std::allocator<NotificationRegistry::NotificationRecord> >::clear"]}
 {"@id":"`CLazyModule::DCompositionInfo::UpdateComposition'::`1'::dtor$2","symbol_ids":["`CLazyModule::DCompositionInfo::UpdateComposition'::`1'::dtor$2"]}
 {"@id":"`CSourceBitsExistingDXGISurface::CSourceBitsExistingDXGISurface'::`1'::dtor$2","symbol_ids":["`CSourceBitsExistingDXGISurface::CSourceBitsExistingDXGISurface'::`1'::dtor$2"]}
+{"@id":"`std::_Insertion_sort1<SAdapterDesc *,SAdapterDesc>'::`1'::dtor$0","symbol_ids":["`std::_Insertion_sort1<SAdapterDesc *,SAdapterDesc>'::`1'::dtor$0"]}

@@ -35,9 +35,6 @@ pub struct ATL_CComCritSecLock_class_ATL__CComCriticalSection { _opaque: [u8; 0]
 pub struct ATL_CComCriticalSection { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct ATL_CComMultiThreadModelNoCS { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct ATL_CComObjectRootBase { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -273,6 +270,9 @@ pub struct CComObjectRootExDxgi_class_CComMultiThreadModelDxgi { _opaque: [u8; 0
 
 #[repr(C)]
 pub struct CComPtrEx_class_CDXGIOutput { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct CCriticalSection { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct CCriticalSection_CLock { _opaque: [u8; 0] }
@@ -566,9 +566,6 @@ pub struct CMTUseCountedObject_class_CDXGISwapChainDWMClass_class_CDXGISwapChain
 pub struct CMTUseCountedObject_class_CDXGISwapChainDWMClass_class_CDXGISwapChainDWMLegacy____CProtectFinalConstruct { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct CMapHelper { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct CModule { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -680,6 +677,9 @@ pub struct DXGIContractHr_class_DXGIContract_class_Valid_0___class_Valid__214702
 pub struct DXGIContractHr_class_DXGIContract_class_Valid_0___class_Valid__2147024882___class_Valid__2005270527___class_Valid__2005270524___class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp___class_DXGIContractHrBase { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct DXGIContract_class_Valid_0___class_Valid__2005270527___class_Valid__2147024809___class_Valid_142213121___class_Valid_142213129___class_Valid_142213125___class_Valid_142213127___class_Valid__2005270523___class_Valid__2005270486___class_Valid__2147024882___class_Valid__2005532292___class_Valid__2005270524___class_Valid__2005270494___class_Valid__2005270518___class_Valid_142213130___class_Valid_142213167___class_NoOp__class_NoOp__class_NoOp__class_NoOp { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct DXGILogMarkerHelper { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -743,7 +743,7 @@ pub struct Microsoft_WRL_ComPtr_struct_Windows__Foundation__ITypedEventHandler_c
 pub struct Microsoft_WRL_ComPtr_struct_Windows__UI__Composition__Core__ICompositorController { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct Microsoft_WRL_ComPtr_struct_Windows__UI__Composition__Core__Internal__ICompositorControllerStaticsPartner { _opaque: [u8; 0] }
+pub struct Microsoft_WRL_ComPtr_struct_Windows__UI__Composition__Core__Private__ICompositorControllerStaticsPrivate { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct Microsoft_WRL_ComPtr_struct_Windows__UI__Composition__Desktop__ICompositorDesktopInterop { _opaque: [u8; 0] }
@@ -792,9 +792,6 @@ pub struct Microsoft_WRL_ComPtr_struct_Windows__UI__Core__ICoreWindow { _opaque:
 
 #[repr(C)]
 pub struct Microsoft_WRL_DelegateTraits__1 { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct Microsoft_WRL_Details { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct Microsoft_WRL_Details_RuntimeClassImpl_struct_Microsoft__WRL__RuntimeClassFlags_2___1__0__0__struct_Microsoft__WRL__Implements_struct_Microsoft__WRL__RuntimeClassFlags_2___struct_Windows__Foundation__ITypedEventHandler_class_Windows__UI__Composition__Core__CompositorController____struct_IInspectable_____class_Microsoft__WRL__FtmBase { _opaque: [u8; 0] }
@@ -894,6 +891,27 @@ pub struct exception { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct float16 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct lambda_0ae89f7ca77040da3af7dd229dfecfb4 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct lambda_152aa9d2a3a0648fa2fa7fcef514b376 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct lambda_1ad7ecfab602a777ecf020873216a663 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct lambda_5986ec43f0e105ef3c40cdb4e3b8b8d4 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct lambda_aa194dc0bf891154933407eb98fb868a { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct lambda_c7842ee9efe6d7aec247569422dc4ef7 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct lambda_fee8cea507d2413a58be13acfb66740a { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct type_info { _opaque: [u8; 0] }

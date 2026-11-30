@@ -1,10 +1,10 @@
+{"@id":"<lambda_d254e9632de685c8c421165889285038>::operator()","symbol_ids":["<lambda_d254e9632de685c8c421165889285038>::operator()"]}
 {"@id":"??0CDXGIOutput@@QEAA@XZ","symbol_ids":["??0CDXGIOutput@@QEAA@XZ"]}
 {"@id":"?LowerBound@RawUsageIndex@details_abi@wil@@AEAAPEAEPEAE_KPEAX1@Z","symbol_ids":["?LowerBound@RawUsageIndex@details_abi@wil@@AEAAPEAEPEAE_KPEAX1@Z","wil::details_abi::RawUsageIndex::LowerBound"]}
 {"@id":"?SwapBuffers@CDXGISwapChainDWMLegacy@@UEAAJII@Z","symbol_ids":["?SwapBuffers@CDXGISwapChainDWMLegacy@@UEAAJII@Z"]}
 {"@id":"?WilDynamicLoadRaiseFailFastException@details@wil@@YAXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z","symbol_ids":["?WilDynamicLoadRaiseFailFastException@details@wil@@YAXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z"]}
 {"@id":"?ensure@heap_buffer@details_abi@wil@@QEAA_N_K@Z","symbol_ids":["?ensure@heap_buffer@details_abi@wil@@QEAA_N_K@Z"]}
-{"@id":"McTemplateU0pqpp","symbol_ids":["McTemplateU0pqpp"]}
-{"@id":"McTemplateU0qqqqx","symbol_ids":["McTemplateU0qqqqx"]}
+{"@id":"McTemplateU0pqtpppuq_EtwEventWriteTransfer","symbol_ids":["McTemplateU0pqtpppuq_EtwEventWriteTransfer"]}
 {"@id":"RtlStringCbLengthW","symbol_ids":["RtlStringCbLengthW"]}
 {"@id":"SdbpCheckMatchingRegistry","symbol_ids":["SdbpCheckMatchingRegistry"]}
 {"@id":"`CD3D12Device::InitCommandList'::`1'::dtor$2","symbol_ids":["`CD3D12Device::InitCommandList'::`1'::dtor$2"]}

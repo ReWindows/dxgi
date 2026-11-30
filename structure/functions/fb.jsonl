@@ -7,6 +7,7 @@
 {"@id":"?SetHDRMetaData@CDXGISwapChain@@UEAAJW4DXGI_HDR_METADATA_TYPE@@IPEAX@Z","symbol_ids":["?SetHDRMetaData@CDXGISwapChain@@UEAAJW4DXGI_HDR_METADATA_TYPE@@IPEAX@Z","CDXGISwapChain::SetHDRMetaData"]}
 {"@id":"?SetPrivateDataInterface@CDXGISwapChain@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z","symbol_ids":["?SetPrivateDataInterface@CDXGISwapChain@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"]}
 {"@id":"ATL::`dynamic atexit destructor for '_AtlBaseModule''","symbol_ids":["ATL::`dynamic atexit destructor for '_AtlBaseModule''"]}
+{"@id":"McTemplateU0ppqz_EtwEventWriteTransfer","symbol_ids":["McTemplateU0ppqz_EtwEventWriteTransfer"]}
 {"@id":"SdbpSearchDbForPackage","symbol_ids":["SdbpSearchDbForPackage"]}
 {"@id":"__imp_load_DeleteObject","symbol_ids":["__imp_load_DeleteObject"]}
 {"@id":"__imp_load_DwmpDxGetWindowSharedSurface","symbol_ids":["__imp_load_DwmpDxGetWindowSharedSurface"]}

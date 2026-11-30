@@ -2,6 +2,7 @@
 {"@id":"?CheckDirectFlipSupport@CDXGISwapChainDWMLegacy@@UEAAJIPEAUIDXGIResource@@PEAH@Z","symbol_ids":["?CheckDirectFlipSupport@CDXGISwapChainDWMLegacy@@UEAAJIPEAUIDXGIResource@@PEAH@Z"]}
 {"@id":"?GetCreationFlags@CDXGIFactory@@UEAAIXZ","symbol_ids":["?GetCreationFlags@CDXGIFactory@@UEAAIXZ"]}
 {"@id":"?QIAdapterDwm@CDXGIAdapter@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z","symbol_ids":["?QIAdapterDwm@CDXGIAdapter@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z"]}
+{"@id":"?QueryInterface@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@WGI@EAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@WGI@EAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?Register@CTelemetryHelper@@UEAAJXZ","symbol_ids":["?Register@CTelemetryHelper@@UEAAJXZ"]}
 {"@id":"?SetGammaControl@CDXGIOutput@@UEAAJPEBUDXGI_GAMMA_CONTROL@@@Z","symbol_ids":["?SetGammaControl@CDXGIOutput@@UEAAJPEBUDXGI_GAMMA_CONTROL@@@Z"]}
 {"@id":"?SetLatencyHint@CDXGISwapChain@@UEAAJW4DXGI_LATENCY_HINT@@@Z","symbol_ids":["?SetLatencyHint@CDXGISwapChain@@UEAAJW4DXGI_LATENCY_HINT@@@Z"]}
