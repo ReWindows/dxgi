@@ -6,6 +6,7 @@
 {"@id":"?CheckSupport@CHDRConverterDx11@@SAJPEAUIUnknown@@@Z","symbol_ids":["?CheckSupport@CHDRConverterDx11@@SAJPEAUIUnknown@@@Z"]}
 {"@id":"?DXGIThrowFailure@@YAXJ@Z","symbol_ids":["?DXGIThrowFailure@@YAXJ@Z"]}
 {"@id":"?EnumAdapters1@CDXGIFactory@@UEAAJIPEAPEAUIDXGIAdapter1@@@Z","symbol_ids":["?EnumAdapters1@CDXGIFactory@@UEAAJIPEAPEAUIDXGIAdapter1@@@Z"]}
+{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_DisplayBugBundle_2510@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_DisplayBugBundle_2510@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
 {"@id":"?Release@marshaler@?1??make_marshaler@impl@winrt@@YAHPEAUtype@?$abi@UIUnknown@Foundation@Windows@winrt@@X@34@PEAPEAX@Z@UEAAIXZ","symbol_ids":["?Release@marshaler@?1??make_marshaler@impl@winrt@@YAHPEAUtype@?$abi@UIUnknown@Foundation@Windows@winrt@@X@34@PEAPEAX@Z@UEAAIXZ"]}
 {"@id":"?SafeIncrementReferenceMultiThread@ATL@@YAKPECJ@Z","symbol_ids":["?SafeIncrementReferenceMultiThread@ATL@@YAKPECJ@Z","?SafeUnknownIncrementReference@Details@WRL@Microsoft@@YAKAECJ@Z"]}
 {"@id":"?SetPrimaryDesc@ProxyFlipInfo@CDXGISwapChain@@QEAAXPEBVCDDI_PRIMARY_DESC@@@Z","symbol_ids":["?SetPrimaryDesc@ProxyFlipInfo@CDXGISwapChain@@QEAAXPEBVCDDI_PRIMARY_DESC@@@Z"]}
@@ -13,6 +14,7 @@
 {"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_FullScreen_Revert@@@details@wil@@QEAA_NXZ","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_FullScreen_Revert@@@details@wil@@QEAA_NXZ"]}
 {"@id":"Feature_CompatPreallocatedVelocity55922061__private_IsEnabledDeviceUsageNoInline","symbol_ids":["Feature_CompatPreallocatedVelocity55922061__private_IsEnabledDeviceUsageNoInline"]}
 {"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$3","symbol_ids":["`CD3D12Device::CD3D12Device'::`1'::dtor$3"]}
+{"@id":"`CDXGIFactory::OnAltEnter'::`1'::dtor$1","symbol_ids":["`CDXGIFactory::OnAltEnter'::`1'::dtor$1","`CDXGIOutput::SetDisplaySurfaceInternal'::`1'::dtor$0"]}
 {"@id":"`winrt::to_hresult'::`1'::catch$14","symbol_ids":["`winrt::to_hresult'::`1'::catch$14"]}
 {"@id":"memcpy","symbol_ids":["memcpy"]}
 {"@id":"wil_details_FeatureReporting_IncrementUsageInCache","symbol_ids":["wil_details_FeatureReporting_IncrementUsageInCache"]}

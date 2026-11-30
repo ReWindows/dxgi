@@ -13,7 +13,7 @@
 {"@id":"?_Change_array@?$vector@V?$CComPtr@UID3D11Fence@@@ATL@@V?$allocator@V?$CComPtr@UID3D11Fence@@@ATL@@@std@@@std@@AEAAXQEAV?$CComPtr@UID3D11Fence@@@ATL@@_K1@Z","symbol_ids":["?_Change_array@?$vector@V?$CComPtr@UID3D11Fence@@@ATL@@V?$allocator@V?$CComPtr@UID3D11Fence@@@ATL@@@std@@@std@@AEAAXQEAV?$CComPtr@UID3D11Fence@@@ATL@@_K1@Z","?_Change_array@?$vector@V?$CComPtr@UID3D12Fence@@@ATL@@V?$allocator@V?$CComPtr@UID3D12Fence@@@ATL@@@std@@@std@@AEAAXQEAV?$CComPtr@UID3D12Fence@@@ATL@@_K1@Z"]}
 {"@id":"AslpFileGetFileKindDetailAttribute","symbol_ids":["AslpFileGetFileKindDetailAttribute"]}
 {"@id":"McTemplateU0ppq_EtwEventWriteTransfer","symbol_ids":["McTemplateU0ppq_EtwEventWriteTransfer"]}
-{"@id":"`CDXGIAdapter::EnumOutputsImpl'::`1'::dtor$0","symbol_ids":["`CDXGIAdapter::EnumOutputsImpl'::`1'::dtor$0","`CDXGIOutput::SetDisplaySurfaceInternal'::`1'::dtor$0"]}
+{"@id":"`CDXGIAdapter::EnumOutputsImpl'::`1'::dtor$0","symbol_ids":["`CDXGIAdapter::EnumOutputsImpl'::`1'::dtor$0"]}
 {"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$2","symbol_ids":["`CDXGIFactory::CDXGIFactory'::`1'::dtor$2"]}
 {"@id":"`CDXGISwapChain::HybridInfo::HybridInfo'::`1'::dtor$6","symbol_ids":["`CDXGISwapChain::HybridInfo::HybridInfo'::`1'::dtor$6"]}
 {"@id":"wil_RtlStagingConfig_RecordFeatureUsage","symbol_ids":["wil_RtlStagingConfig_RecordFeatureUsage"]}

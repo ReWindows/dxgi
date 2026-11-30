@@ -13,3 +13,4 @@
 {"@id":"?toFloat32_AsUINT32Bits@float16@@QEBAIXZ","symbol_ids":["?toFloat32_AsUINT32Bits@float16@@QEBAIXZ"]}
 {"@id":"__imp_load_AttachThreadInput","symbol_ids":["__imp_load_AttachThreadInput"]}
 {"@id":"`AdapterEnumWnfCallback'::`1'::dtor$1","symbol_ids":["`AdapterEnumWnfCallback'::`1'::dtor$1","`CDXGIOutput::GetActivePathAndMode'::`1'::dtor$0"]}
+{"@id":"`CDXGIOutputDuplication::ReleaseFrame'::`1'::catch$6","symbol_ids":["`CDXGIOutputDuplication::ReleaseFrame'::`1'::catch$6"]}

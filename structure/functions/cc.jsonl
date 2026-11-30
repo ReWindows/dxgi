@@ -8,6 +8,7 @@
 {"@id":"?Release@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WII@EAAKXZ","symbol_ids":["?Release@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WII@EAAKXZ"]}
 {"@id":"?Release@?$promise_base@Upromise_type@?$coroutine_traits@UIAsyncAction@Foundation@Windows@winrt@@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@experimental@std@@UIAsyncAction@Foundation@Windows@winrt@@X@impl@winrt@@QEAAKXZ","symbol_ids":["?Release@?$promise_base@Upromise_type@?$coroutine_traits@UIAsyncAction@Foundation@Windows@winrt@@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@experimental@std@@UIAsyncAction@Foundation@Windows@winrt@@X@impl@winrt@@QEAAKXZ"]}
 {"@id":"?ReleaseFromSwapChain@CDXGILightweightDevice@@UEAAXXZ","symbol_ids":["?ReleaseFromSwapChain@CDXGILightweightDevice@@UEAAXXZ"]}
+{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_OutputDuplDeadlockFix@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_OutputDuplDeadlockFix@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"Feature_CompatPreallocatedVelocity55922067__private_IsEnabledFallback","symbol_ids":["Feature_CompatPreallocatedVelocity55922067__private_IsEnabledFallback"]}
 {"@id":"Feature_CompatPreallocatedVelocity55922069__private_IsEnabledFallback","symbol_ids":["Feature_CompatPreallocatedVelocity55922069__private_IsEnabledFallback"]}
 {"@id":"__imp_load_CoCreateInstance","symbol_ids":["__imp_load_CoCreateInstance"]}

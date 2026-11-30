@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 55 member(s).
+// Reconstructed from dxgi.dll by Windissect. 56 member(s).
 class CModule {
 public:
     class DetourInfo;
@@ -80,6 +80,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?InsertFactory@CModule@@QEAAXPEAVCDXGIFactory@@@Z
     void InsertFactory(CDXGIFactory *);
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?IsForceComposeDx11Enabled@CModule@@QEBA_NXZ
+    bool IsForceComposeDx11Enabled() const;
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsPresentEffectsDeviceApplicable@CModule@@QEAA_NW4DXGI_EFFECT_TYPE@@@Z
     bool IsPresentEffectsDeviceApplicable(int);
