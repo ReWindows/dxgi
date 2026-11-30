@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":307872,"/size":16,"@id":"??$CopyDMF@$00@@YAXAEAVCDXGIModeDesc@@AEBV0@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":162512,"/size":16,"@id":"?AddRef@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WGA@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":343232,"/size":48,"@id":"?GetDesc1@CDXGIHMDEmulatedOutput@@UEAAJPEAUDXGI_OUTPUT_DESC1@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":398300,"/size":228,"@id":"?GetOutputFromWindow@CDXGIFactory@@QEAAPEAVCDXGIOutput@@PEAUHWND__@@AEAV?$list@PEAVCDXGIOutput@@V?$allocator@PEAVCDXGIOutput@@@std@@@std@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":165648,"/size":16,"@id":"?Release@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@WBA@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":104904,"/size":152,"@id":"?SubscribeToEnabledStateChanges@FeatureStateManager@details@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":591712,"/size":312,"@id":"SdbpGetExeEntryFlags"}
-{"/cfg_edges":[],"/instructions":[],"/rva":156811,"/size":139,"@id":"__imp_load_D3DKMTGetMultiPlaneOverlayCaps"}
-{"/cfg_edges":[],"/instructions":[],"/rva":386294,"/size":12,"@id":"`CDXGIFactory::ApplicationPresentationModeImpl'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":181360,"/size":42,"@id":"`CDXGISwapChain::PresentImplCore'::`1'::dtor$4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":473363,"/size":32,"@id":"`std::vector<IDXGIResource *,std::allocator<IDXGIResource *> >::resize'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":308112,"/size":16,"@id":"??$CopyDMF@$00@@YAXAEAVCDXGIModeDesc@@AEBV0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":163296,"/size":16,"@id":"?AddRef@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WGA@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":343472,"/size":48,"@id":"?GetDesc1@CDXGIHMDEmulatedOutput@@UEAAJPEAUDXGI_OUTPUT_DESC1@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":398540,"/size":228,"@id":"?GetOutputFromWindow@CDXGIFactory@@QEAAPEAVCDXGIOutput@@PEAUHWND__@@AEAV?$list@PEAVCDXGIOutput@@V?$allocator@PEAVCDXGIOutput@@@std@@@std@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":166432,"/size":16,"@id":"?Release@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@WBA@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":105592,"/size":152,"@id":"?SubscribeToEnabledStateChanges@FeatureStateManager@details@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":592096,"/size":312,"@id":"SdbpGetExeEntryFlags"}
+{"/cfg_edges":[],"/instructions":[],"/rva":157579,"/size":139,"@id":"__imp_load_D3DKMTGetMultiPlaneOverlayCaps"}
+{"/cfg_edges":[],"/instructions":[],"/rva":386534,"/size":12,"@id":"`CDXGIFactory::ApplicationPresentationModeImpl'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":182448,"/size":42,"@id":"`CDXGISwapChain::PresentImplCore'::`1'::dtor$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":473635,"/size":32,"@id":"`std::vector<IDXGIResource *,std::allocator<IDXGIResource *> >::resize'::`1'::catch$0"}

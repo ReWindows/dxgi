@@ -1,26 +1,26 @@
-{"/rva":308000,"/size":32,"/vaddr":6442758944,"@id":"??$EqualDMF@$00@@YA_NAEBUCDXGIEnumeratedMode@@0@Z"}
-{"/rva":324808,"/size":223,"/vaddr":6442775752,"@id":"??0CClosestMMHelper@@QEAA@AEBUDXGI_MODE_DESC1@@AEBVCDXGIModeDesc@@@Z"}
-{"/rva":56584,"/size":60,"/vaddr":6442507528,"@id":"??3@YAXPEAX@Z"}
-{"/rva":668647,"/size":0,"/vaddr":6443119591,"@id":"??_C@_00CNPNBAHC@@"}
-{"/rva":672792,"/size":0,"/vaddr":6443123736,"@id":"??_C@_0BK@NOCJMOGL@AslpPathWildcardInitStack@"}
-{"/rva":657880,"/size":0,"/vaddr":6443108824,"@id":"??_C@_0BP@IBBILBEC@D3DKMTOpenResourceFromNtHandle@"}
-{"/rva":732960,"/size":0,"/vaddr":6443183904,"@id":"??_C@_0CH@DKPEDAPC@Failed?5to?5read?5MATCHING_TEXT?5fi@"}
-{"/rva":672512,"/size":0,"/vaddr":6443123456,"@id":"??_C@_1BI@OAILGCEN@?$AA?$CF?$AAw?$AAs?$AA?2?$AA?$CF?$AAw?$AAs?$AA?2?$AA?$CF?$AAw?$AAs@"}
-{"/rva":329520,"/size":0,"/vaddr":6442780464,"@id":"??_ECSourceBits@@UEAAPEAXI@Z"}
-{"/rva":360816,"/size":64,"/vaddr":6442811760,"@id":"??_GCModule@@UEAAPEAXI@Z"}
-{"/rva":149848,"/size":12,"/vaddr":6442600792,"@id":"??_M@YAXPEAX_K1P6AX0@Z@Z"}
-{"/rva":442432,"/size":96,"/vaddr":6442893376,"@id":"?SetPresentDuration@CDXGISwapChain@@UEAAJI@Z"}
-{"/procedure_size":202,"/rva":46116,"/size":202,"/vaddr":6442497060,"@id":"CDXGIFactory::GetDeviceAdapter"}
+{"/rva":308240,"/size":32,"/vaddr":6442759184,"@id":"??$EqualDMF@$00@@YA_NAEBUCDXGIEnumeratedMode@@0@Z"}
+{"/rva":325048,"/size":223,"/vaddr":6442775992,"@id":"??0CClosestMMHelper@@QEAA@AEBUDXGI_MODE_DESC1@@AEBVCDXGIModeDesc@@@Z"}
+{"/rva":56632,"/size":60,"/vaddr":6442507576,"@id":"??3@YAXPEAX@Z"}
+{"/rva":669447,"/size":0,"/vaddr":6443120391,"@id":"??_C@_00CNPNBAHC@@"}
+{"/rva":673608,"/size":0,"/vaddr":6443124552,"@id":"??_C@_0BK@NOCJMOGL@AslpPathWildcardInitStack@"}
+{"/rva":658680,"/size":0,"/vaddr":6443109624,"@id":"??_C@_0BP@IBBILBEC@D3DKMTOpenResourceFromNtHandle@"}
+{"/rva":733696,"/size":0,"/vaddr":6443184640,"@id":"??_C@_0CH@DKPEDAPC@Failed?5to?5read?5MATCHING_TEXT?5fi@"}
+{"/rva":673248,"/size":0,"/vaddr":6443124192,"@id":"??_C@_1BI@OAILGCEN@?$AA?$CF?$AAw?$AAs?$AA?2?$AA?$CF?$AAw?$AAs?$AA?2?$AA?$CF?$AAw?$AAs@"}
+{"/rva":329760,"/size":0,"/vaddr":6442780704,"@id":"??_ECSourceBits@@UEAAPEAXI@Z"}
+{"/rva":361056,"/size":64,"/vaddr":6442812000,"@id":"??_GCModule@@UEAAPEAXI@Z"}
+{"/rva":150616,"/size":12,"/vaddr":6442601560,"@id":"??_M@YAXPEAX_K1P6AX0@Z@Z"}
+{"/rva":442704,"/size":96,"/vaddr":6442893648,"@id":"?SetPresentDuration@CDXGISwapChain@@UEAAJI@Z"}
+{"/procedure_size":202,"/rva":46164,"/size":202,"/vaddr":6442497108,"@id":"CDXGIFactory::GetDeviceAdapter"}
 {"/procedure_size":26,"/rva":11168,"/size":26,"/vaddr":6442462112,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,`CDXGISwapChain::GetMaximumFrameLatency'::`2'::SAPIETWHelper>::operator long"}
-{"/rva":578832,"/size":176,"/vaddr":6443029776,"@id":"InitOnceGetStringTableOffset"}
-{"/rva":885088,"/size":0,"/vaddr":6443336032,"@id":"__imp_ConvertStringSecurityDescriptorToSecurityDescriptorW"}
-{"/rva":649616,"/size":0,"/vaddr":6443100560,"@id":"__imp_GetProcAddress"}
-{"/rva":650184,"/size":0,"/vaddr":6443101128,"@id":"__imp_InitOnceBeginInitialize"}
-{"/rva":651392,"/size":0,"/vaddr":6443102336,"@id":"__imp_ZwEnumerateValueKey"}
-{"/procedure_size":37,"/rva":394888,"/size":37,"/vaddr":6442845832,"@id":"`CDXGIFactory::EnumWarpAdapter'::`1'::catch$2"}
-{"/procedure_size":12,"/rva":354278,"/size":12,"/vaddr":6442805222,"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIOutputDuplication>::SetPrivateDataHelper'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":175311,"/size":12,"/vaddr":6442626255,"@id":"`CDXGIOutput::GetMultiplaneOverlayCapsInternal'::`1'::dtor$0"}
-{"/procedure_size":37,"/rva":177606,"/size":37,"/vaddr":6442628550,"@id":"`CDXGISwapChainDWMClass<CDXGISwapChainDWMLegacy>::_Cache'::`1'::fin$0"}
-{"/procedure_size":32,"/rva":180160,"/size":32,"/vaddr":6442631104,"@id":"`std::_List_alloc<0,std::_List_base_types<CDXGIAdapter *,std::allocator<CDXGIAdapter *> > >::_Buynode0'::`1'::catch$0"}
-{"/procedure_size":23,"/rva":177932,"/size":23,"/vaddr":6442628876,"@id":"`std::_Uninit_move<DISPLAYCONFIG_PATH_INFO *,DISPLAYCONFIG_PATH_INFO *,std::allocator<DISPLAYCONFIG_PATH_INFO>,DISPLAYCONFIG_PATH_INFO>'::`1'::catch$0"}
-{"/procedure_size":303,"/rva":64408,"/size":303,"/vaddr":6442515352,"@id":"wil::details::FeatureImpl<__WilFeatureTraits_Feature_DXGI_eFSE_OnByDefaultWithPromotion>::ReportUsage"}
+{"/rva":579216,"/size":176,"/vaddr":6443030160,"@id":"InitOnceGetStringTableOffset"}
+{"/rva":885096,"/size":0,"/vaddr":6443336040,"@id":"__imp_ConvertStringSecurityDescriptorToSecurityDescriptorW"}
+{"/rva":649624,"/size":0,"/vaddr":6443100568,"@id":"__imp_GetProcAddress"}
+{"/rva":650200,"/size":0,"/vaddr":6443101144,"@id":"__imp_InitOnceBeginInitialize"}
+{"/rva":651208,"/size":0,"/vaddr":6443102152,"@id":"__imp_ZwEnumerateValueKey"}
+{"/procedure_size":37,"/rva":395128,"/size":37,"/vaddr":6442846072,"@id":"`CDXGIFactory::EnumWarpAdapter'::`1'::catch$2"}
+{"/procedure_size":12,"/rva":354518,"/size":12,"/vaddr":6442805462,"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIOutputDuplication>::SetPrivateDataHelper'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":176399,"/size":12,"/vaddr":6442627343,"@id":"`CDXGIOutput::GetMultiplaneOverlayCapsInternal'::`1'::dtor$0"}
+{"/procedure_size":37,"/rva":178694,"/size":37,"/vaddr":6442629638,"@id":"`CDXGISwapChainDWMClass<CDXGISwapChainDWMLegacy>::_Cache'::`1'::fin$0"}
+{"/procedure_size":32,"/rva":181248,"/size":32,"/vaddr":6442632192,"@id":"`std::_List_alloc<0,std::_List_base_types<CDXGIAdapter *,std::allocator<CDXGIAdapter *> > >::_Buynode0'::`1'::catch$0"}
+{"/procedure_size":23,"/rva":179020,"/size":23,"/vaddr":6442629964,"@id":"`std::_Uninit_move<DISPLAYCONFIG_PATH_INFO *,DISPLAYCONFIG_PATH_INFO *,std::allocator<DISPLAYCONFIG_PATH_INFO>,DISPLAYCONFIG_PATH_INFO>'::`1'::catch$0"}
+{"/procedure_size":303,"/rva":64456,"/size":303,"/vaddr":6442515400,"@id":"wil::details::FeatureImpl<__WilFeatureTraits_Feature_DXGI_eFSE_OnByDefaultWithPromotion>::ReportUsage"}

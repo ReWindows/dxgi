@@ -1,23 +1,23 @@
-{"/rva":312832,"/size":0,"/vaddr":6442763776,"@id":"??$StretchScanline@$0BM@$0BM@@@YAXPEAEII0II@Z"}
-{"/rva":313552,"/size":180,"/vaddr":6442764496,"@id":"??$StretchScanline@$0BN@$0FJ@@@YAXPEAEII0II@Z"}
-{"/rva":44216,"/size":0,"/vaddr":6442495160,"@id":"??1CETWEvent_IDXGISwapChain_GetDesc@@QEAA@XZ"}
-{"/rva":277660,"/size":52,"/vaddr":6442728604,"@id":"??1heap_buffer@details_abi@wil@@QEAA@XZ"}
-{"/rva":695968,"/size":0,"/vaddr":6443146912,"@id":"??_C@_08HCCGBDO@R16_SINT@"}
-{"/rva":668664,"/size":0,"/vaddr":6443119608,"@id":"??_C@_08KFPKLAKH@ReturnHr@"}
-{"/rva":663704,"/size":0,"/vaddr":6443114648,"@id":"??_C@_0BC@LEEIKBAL@filename_too_long@"}
-{"/rva":664912,"/size":0,"/vaddr":6443115856,"@id":"??_C@_0BG@OEMDKMEE@operation?5would?5block@"}
-{"/rva":722912,"/size":0,"/vaddr":6443173856,"@id":"??_C@_0CO@JIHIPGME@AslpFileGetPeExportNameExeWrapp@"}
-{"/rva":709344,"/size":0,"/vaddr":6443160288,"@id":"??_C@_0ED@IODECFCH@Software?2Microsoft?2Windows?5NT?2C@"}
-{"/rva":666944,"/size":0,"/vaddr":6443117888,"@id":"??_C@_1EA@PGANHBFF@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAn?$AAt?$AAu?$AAs@"}
-{"/rva":467288,"/size":28,"/vaddr":6442918232,"@id":"?IsNonSequenceConsumer@CDXGIIndirectSwapChain@@AEAA_NXZ"}
-{"/rva":288096,"/size":64,"/vaddr":6442739040,"@id":"?message@_Generic_error_category@std@@UEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@2@H@Z"}
+{"/rva":313072,"/size":0,"/vaddr":6442764016,"@id":"??$StretchScanline@$0BM@$0BM@@@YAXPEAEII0II@Z"}
+{"/rva":313792,"/size":180,"/vaddr":6442764736,"@id":"??$StretchScanline@$0BN@$0FJ@@@YAXPEAEII0II@Z"}
+{"/rva":44264,"/size":0,"/vaddr":6442495208,"@id":"??1CETWEvent_IDXGISwapChain_GetDesc@@QEAA@XZ"}
+{"/rva":277900,"/size":52,"/vaddr":6442728844,"@id":"??1heap_buffer@details_abi@wil@@QEAA@XZ"}
+{"/rva":696800,"/size":0,"/vaddr":6443147744,"@id":"??_C@_08HCCGBDO@R16_SINT@"}
+{"/rva":669464,"/size":0,"/vaddr":6443120408,"@id":"??_C@_08KFPKLAKH@ReturnHr@"}
+{"/rva":664504,"/size":0,"/vaddr":6443115448,"@id":"??_C@_0BC@LEEIKBAL@filename_too_long@"}
+{"/rva":665712,"/size":0,"/vaddr":6443116656,"@id":"??_C@_0BG@OEMDKMEE@operation?5would?5block@"}
+{"/rva":723712,"/size":0,"/vaddr":6443174656,"@id":"??_C@_0CO@JIHIPGME@AslpFileGetPeExportNameExeWrapp@"}
+{"/rva":710160,"/size":0,"/vaddr":6443161104,"@id":"??_C@_0ED@IODECFCH@Software?2Microsoft?2Windows?5NT?2C@"}
+{"/rva":667744,"/size":0,"/vaddr":6443118688,"@id":"??_C@_1EA@PGANHBFF@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAn?$AAt?$AAu?$AAs@"}
+{"/rva":467560,"/size":28,"/vaddr":6442918504,"@id":"?IsNonSequenceConsumer@CDXGIIndirectSwapChain@@AEAA_NXZ"}
+{"/rva":288336,"/size":64,"/vaddr":6442739280,"@id":"?message@_Generic_error_category@std@@UEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@2@H@Z"}
 {"/procedure_size":115,"/rva":42304,"/size":115,"/vaddr":6442493248,"@id":"ATL::CAtlWinModule::~CAtlWinModule"}
-{"/procedure_size":125,"/rva":138928,"/size":125,"/vaddr":6442589872,"@id":"CDXGISwapChain::PrepareResizeBuffers"}
-{"/rva":575836,"/size":172,"/vaddr":6443026780,"@id":"SdbGuestHostArchsToRuntimePlatformFlag"}
-{"/rva":811368,"/size":0,"/vaddr":6443262312,"@id":"_CTA1J"}
-{"/procedure_size":35,"/rva":184793,"/size":35,"/vaddr":6442635737,"@id":"__DllMainCRTStartup$fin$8"}
-{"/procedure_size":12,"/rva":178946,"/size":12,"/vaddr":6442629890,"@id":"`ATL::CComObject<CDXGIOutput>::CreateInstance'::`1'::dtor$0"}
-{"/procedure_size":87,"/rva":342857,"/size":87,"/vaddr":6442793801,"@id":"`CDXGIOutput::FindClosestMatchingModeImpl'::`1'::catch$23"}
-{"/procedure_size":12,"/rva":382019,"/size":12,"/vaddr":6442832963,"@id":"`CMTUseCountedObject<CDXGIIndirectSwapChain>::CMTUseCountedObject<CDXGIIndirectSwapChain>'::`1'::dtor$1"}
-{"/procedure_size":49,"/rva":286518,"/size":49,"/vaddr":6442737462,"@id":"`std::basic_string<char,std::char_traits<char>,std::allocator<char> >::_Copy'::`1'::catch$1"}
-{"/procedure_size":163,"/rva":73288,"/size":163,"/vaddr":6442524232,"@id":"std::_Insertion_sort1<std::pair<SAdapterDesc const *,unsigned int> *,AdapterPerfSorter,std::pair<SAdapterDesc const *,unsigned int> >"}
+{"/procedure_size":125,"/rva":139664,"/size":125,"/vaddr":6442590608,"@id":"CDXGISwapChain::PrepareResizeBuffers"}
+{"/rva":576220,"/size":172,"/vaddr":6443027164,"@id":"SdbGuestHostArchsToRuntimePlatformFlag"}
+{"/rva":812016,"/size":0,"/vaddr":6443262960,"@id":"_CTA1J"}
+{"/procedure_size":35,"/rva":185881,"/size":35,"/vaddr":6442636825,"@id":"__DllMainCRTStartup$fin$8"}
+{"/procedure_size":12,"/rva":180034,"/size":12,"/vaddr":6442630978,"@id":"`ATL::CComObject<CDXGIOutput>::CreateInstance'::`1'::dtor$0"}
+{"/procedure_size":87,"/rva":343097,"/size":87,"/vaddr":6442794041,"@id":"`CDXGIOutput::FindClosestMatchingModeImpl'::`1'::catch$23"}
+{"/procedure_size":12,"/rva":382259,"/size":12,"/vaddr":6442833203,"@id":"`CMTUseCountedObject<CDXGIIndirectSwapChain>::CMTUseCountedObject<CDXGIIndirectSwapChain>'::`1'::dtor$1"}
+{"/procedure_size":49,"/rva":286758,"/size":49,"/vaddr":6442737702,"@id":"`std::basic_string<char,std::char_traits<char>,std::allocator<char> >::_Copy'::`1'::catch$1"}
+{"/procedure_size":163,"/rva":75172,"/size":163,"/vaddr":6442526116,"@id":"std::_Insertion_sort1<std::pair<SAdapterDesc const *,unsigned int> *,AdapterPerfSorter,std::pair<SAdapterDesc const *,unsigned int> >"}
