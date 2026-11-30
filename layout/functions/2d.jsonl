@@ -1,18 +1,18 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":291452,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_SIGNALSYNCHRONIZATIONOBJECTFROMGPU2 const *)>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":585636,"/size":124,"@id":"??$make_unique_hlocal_nothrow@$$BY0A@G@wil@@YA?AV?$unique_ptr@$$BY0A@GU?$function_deleter@P6APEAXPEAX@Z$1?LocalFree@@YAPEAX0@Z@wil@@@wistd@@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":476200,"/size":40,"@id":"??1SemaphoreValue@details_abi@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":741232,"/size":284,"@id":"?CreateEffect@SREffect@@YAJIPEAPEAUISwapChainEffect@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":268236,"/size":80,"@id":"?DestroyPrimarySurface@CDXGISwapChain@@IEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":354512,"/size":208,"@id":"?Execute@CHDRConverter@@UEAAJPEBUDXGI_EFFECT_EXECUTE_PARAMS@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":386392,"/size":552,"@id":"?InitThunks@CDXGIIndirectSwapChain@@AEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":194864,"/size":100,"@id":"?QueryInterface@?$CComCachedTearOffObject@VCDXGISwapChainDWMLegacy@@@ATL@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":744912,"/size":76,"@id":"?Release@CSREffect@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":560544,"/size":124,"@id":"?RemoveComposition@DCompositionInfo@CLazyModule@@QEAAJ_NPEA_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":469863,"/size":12,"@id":"CoCreateFreeThreadedMarshaler"}
-{"/cfg_edges":[],"/instructions":[],"/rva":695452,"/size":244,"@id":"SdbpCheckMatchingWildcardRegistryEntry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":841535,"/size":19,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$6"}
-{"/cfg_edges":[],"/instructions":[],"/rva":841946,"/size":30,"@id":"`CD3D12Device::CreateSurfaceInternalExtended'::`1'::catch$24"}
-{"/cfg_edges":[],"/instructions":[],"/rva":360816,"/size":106,"@id":"`dynamic initializer for 'CPaperWhiteBrightnessListener::s_Singleton''"}
-{"/cfg_edges":[],"/instructions":[],"/rva":834091,"/size":82,"@id":"`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":720192,"/size":9,"@id":"std::_Func_impl_no_alloc<<lambda_118ec12306b1fd365d32913d80dcee15>,void>::_Target_type"}
-{"/cfg_edges":[],"/instructions":[],"/rva":618984,"/size":58,"@id":"wil::details::lambda_call<<lambda_b460c24b2bb26aefceb3ff2377f03601> >::~lambda_call<<lambda_b460c24b2bb26aefceb3ff2377f03601> >"}
+{"/cfg_edges":[],"/instructions":[],"/rva":298492,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_SIGNALSYNCHRONIZATIONOBJECTFROMGPU2 const *)>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":592100,"/size":124,"@id":"??$make_unique_hlocal_nothrow@$$BY0A@G@wil@@YA?AV?$unique_ptr@$$BY0A@GU?$function_deleter@P6APEAXPEAX@Z$1?LocalFree@@YAPEAX0@Z@wil@@@wistd@@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":479672,"/size":40,"@id":"??1SemaphoreValue@details_abi@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":748352,"/size":284,"@id":"?CreateEffect@SREffect@@YAJIPEAPEAUISwapChainEffect@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":275276,"/size":80,"@id":"?DestroyPrimarySurface@CDXGISwapChain@@IEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":359456,"/size":208,"@id":"?Execute@CHDRConverter@@UEAAJPEBUDXGI_EFFECT_EXECUTE_PARAMS@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":390424,"/size":552,"@id":"?InitThunks@CDXGIIndirectSwapChain@@AEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":228000,"/size":100,"@id":"?QueryInterface@?$CComCachedTearOffObject@VCDXGISwapChainDWMLegacy@@@ATL@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":753232,"/size":76,"@id":"?Release@CSREffect@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":567232,"/size":124,"@id":"?RemoveComposition@DCompositionInfo@CLazyModule@@QEAAJ_NPEA_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":473335,"/size":12,"@id":"CoCreateFreeThreadedMarshaler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":702572,"/size":244,"@id":"SdbpCheckMatchingWildcardRegistryEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":850351,"/size":19,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":850762,"/size":30,"@id":"`CD3D12Device::CreateSurfaceInternalExtended'::`1'::catch$24"}
+{"/cfg_edges":[],"/instructions":[],"/rva":365536,"/size":106,"@id":"`dynamic initializer for 'CPaperWhiteBrightnessListener::s_Singleton''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":842811,"/size":82,"@id":"`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":727312,"/size":9,"@id":"std::_Func_impl_no_alloc<<lambda_118ec12306b1fd365d32913d80dcee15>,void>::_Target_type"}
+{"/cfg_edges":[],"/instructions":[],"/rva":627424,"/size":58,"@id":"wil::details::lambda_call<<lambda_b460c24b2bb26aefceb3ff2377f03601> >::~lambda_call<<lambda_b460c24b2bb26aefceb3ff2377f03601> >"}

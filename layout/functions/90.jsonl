@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":297604,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_OPENKEYEDMUTEX *)>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":502080,"/size":180,"@id":"??$StretchScanline@$0BI@$0FF@@@YAXPEAEII0II@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":502800,"/size":164,"@id":"??$StretchScanline@$0BM@$09@@YAXPEAEII0II@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":330160,"/size":60,"@id":"??_E?$CComObject@VCDXGIFactory@@@ATL@@UEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":246304,"/size":536,"@id":"?CheckOverlayColorSpaceSupport@CDXGIOutput@@UEAAJW4DXGI_FORMAT@@W4DXGI_COLOR_SPACE_TYPE@@PEAUIUnknown@@PEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":594912,"/size":560,"@id":"?CreateSwapChainForCoreWindow@CDXGIFactory@@UEAAJPEAUIUnknown@@0PEBUDXGI_SWAP_CHAIN_DESC1@@PEAUIDXGIOutput@@PEAPEAUIDXGISwapChain1@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":497104,"/size":32,"@id":"?MismatchedVendorLda@CDXGIBaseAdapter@@UEAA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":650288,"/size":16,"@id":"?ResizeBuffers@CDXGISwapChainDWMLegacy@@UEAAJIIIW4DXGI_FORMAT@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":481920,"/size":344,"@id":"?Set@ThreadLocalFailureInfo@details_abi@wil@@QEAAXAEBUFailureInfo@3@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":569648,"/size":312,"@id":"?_Insert_node@?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBK_N@std@@@std@@@std@@QEAAPEAU?$_Tree_node@U?$pair@$$CBK_N@std@@PEAX@2@U?$_Tree_id@PEAU?$_Tree_node@U?$pair@$$CBK_N@std@@PEAX@std@@@2@QEAU32@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":687960,"/size":48,"@id":"Feature_CompatPreallocatedVelocity55922068__private_IsEnabledDeviceUsageNoInline"}
-{"/cfg_edges":[],"/instructions":[],"/rva":821248,"/size":92,"@id":"`CDXGIFactory::SampleAdaptersWorker'::`1'::catch$5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":304644,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_OPENKEYEDMUTEX *)>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":505696,"/size":180,"@id":"??$StretchScanline@$0BI@$0FF@@@YAXPEAEII0II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":506416,"/size":164,"@id":"??$StretchScanline@$0BM@$09@@YAXPEAEII0II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":336736,"/size":60,"@id":"??_E?$CComObject@VCDXGIFactory@@@ATL@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":254576,"/size":536,"@id":"?CheckOverlayColorSpaceSupport@CDXGIOutput@@UEAAJW4DXGI_FORMAT@@W4DXGI_COLOR_SPACE_TYPE@@PEAUIUnknown@@PEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":601376,"/size":560,"@id":"?CreateSwapChainForCoreWindow@CDXGIFactory@@UEAAJPEAUIUnknown@@0PEBUDXGI_SWAP_CHAIN_DESC1@@PEAUIDXGIOutput@@PEAPEAUIDXGISwapChain1@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":500720,"/size":32,"@id":"?MismatchedVendorLda@CDXGIBaseAdapter@@UEAA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":656672,"/size":16,"@id":"?ResizeBuffers@CDXGISwapChainDWMLegacy@@UEAAJIIIW4DXGI_FORMAT@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":485552,"/size":344,"@id":"?Set@ThreadLocalFailureInfo@details_abi@wil@@QEAAXAEBUFailureInfo@3@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":575696,"/size":312,"@id":"?_Insert_node@?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBK_N@std@@@std@@@std@@QEAAPEAU?$_Tree_node@U?$pair@$$CBK_N@std@@PEAX@2@U?$_Tree_id@PEAU?$_Tree_node@U?$pair@$$CBK_N@std@@PEAX@std@@@2@QEAU32@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":695080,"/size":48,"@id":"Feature_CompatPreallocatedVelocity55922068__private_IsEnabledDeviceUsageNoInline"}
+{"/cfg_edges":[],"/instructions":[],"/rva":833443,"/size":92,"@id":"`CDXGIFactory::SampleAdaptersWorker'::`1'::catch$5"}

@@ -1,16 +1,16 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":301664,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_SIGNALSYNCHRONIZATIONOBJECT const *)>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":527660,"/size":92,"@id":"??$make_exception_ptr@Uhresult_canceled@winrt@@@std@@YA?AVexception_ptr@0@Uhresult_canceled@winrt@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":315200,"/size":96,"@id":"??1?$unique_usecntptr@UIDXGIResource@@@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":284440,"/size":676,"@id":"??RAdapterPerfSorter@@QEBA_NAEBU?$pair@PEBUSAdapterDesc@@I@std@@0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":252676,"/size":1336,"@id":"?CreateProxyFlipHelper@CDXGISwapChain@@AEAAJPEBUDXGI_SURFACE_DESC@@IIIIIPEAXPEBIPEAPEAUIDXGIResource@@_N4@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":215592,"/size":304,"@id":"?EvaluateBufferUpgradeEligibility@CModule@@QEAA_N_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":316672,"/size":112,"@id":"?GetAdapterCapabilities@CDXGIBaseAdapter@@UEAAXPEAUDXGI_ADAPTER_CAPABILITIES@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":514756,"/size":2280,"@id":"?GetDisplaySurfaceDataCore@CDXGIOutput@@AEAAJW4DXGI_GETDISPLAYSURFACEDATA_VERSION@@IPEAUIDXGIResource@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":630176,"/size":16,"@id":"?GetHardwareProtectionCaps@CD3D12Device@@UEAAXPEAH0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":155040,"/size":96,"@id":"?IsMaximizedWindowedUpgradesEnabled@CDXGISwapChain@@QEBA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":222276,"/size":56,"@id":"?ProcessShutdownInProgress@wil@@YA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34288,"/size":128,"@id":"?_Tidy@?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@AEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":797520,"/size":456,"@id":"AslpPathWildcardMakeLeaves"}
-{"/cfg_edges":[],"/instructions":[],"/rva":457104,"/size":368,"@id":"DetourDetach"}
-{"/cfg_edges":[],"/instructions":[],"/rva":277504,"/size":240,"@id":"SdbGetNextChild"}
-{"/cfg_edges":[],"/instructions":[],"/rva":821814,"/size":30,"@id":"`ATL::CComObject<CDXGIOutput>::CreateInstance'::`1'::catch$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":308704,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_SIGNALSYNCHRONIZATIONOBJECT const *)>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":537076,"/size":92,"@id":"??$make_exception_ptr@Uhresult_canceled@winrt@@@std@@YA?AVexception_ptr@0@Uhresult_canceled@winrt@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":320000,"/size":96,"@id":"??1?$unique_usecntptr@UIDXGIResource@@@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":291480,"/size":676,"@id":"??RAdapterPerfSorter@@QEBA_NAEBU?$pair@PEBUSAdapterDesc@@I@std@@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14620,"/size":1252,"@id":"?CreateProxyFlipHelper@CDXGISwapChain@@AEAAJPEBUDXGI_SURFACE_DESC@@IIIIIPEAXPEBIPEAPEAUIDXGIResource@@_N4@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30084,"/size":304,"@id":"?EvaluateBufferUpgradeEligibility@CModule@@QEAA_N_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":321472,"/size":112,"@id":"?GetAdapterCapabilities@CDXGIBaseAdapter@@UEAAXPEAUDXGI_ADAPTER_CAPABILITIES@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":521908,"/size":2280,"@id":"?GetDisplaySurfaceDataCore@CDXGIOutput@@AEAAJW4DXGI_GETDISPLAYSURFACEDATA_VERSION@@IPEAUIDXGIResource@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":637024,"/size":16,"@id":"?GetHardwareProtectionCaps@CD3D12Device@@UEAAXPEAH0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":112220,"/size":96,"@id":"?IsMaximizedWindowedUpgradesEnabled@CDXGISwapChain@@QEBA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":264688,"/size":56,"@id":"?ProcessShutdownInProgress@wil@@YA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":148816,"/size":128,"@id":"?_Tidy@?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@AEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":806260,"/size":456,"@id":"AslpPathWildcardMakeLeaves"}
+{"/cfg_edges":[],"/instructions":[],"/rva":460576,"/size":368,"@id":"DetourDetach"}
+{"/cfg_edges":[],"/instructions":[],"/rva":284544,"/size":240,"@id":"SdbGetNextChild"}
+{"/cfg_edges":[],"/instructions":[],"/rva":833991,"/size":30,"@id":"`ATL::CComObject<CDXGIOutput>::CreateInstance'::`1'::catch$1"}

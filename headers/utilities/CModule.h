@@ -78,9 +78,6 @@ public:
     // Symbol: ?InitPresentEffectsPackageVersion@CModule@@QEAAXXZ
     void InitPresentEffectsPackageVersion();
     // Category: Method | Source: PDB Internal
-    // Symbol: ?InitVBlankVirtualization@CModule@@QEAAXXZ
-    void InitVBlankVirtualization();
-    // Category: Method | Source: PDB Internal
     // Symbol: ?InitWindowedSwapEffectUpgrade@CModule@@QEAAXXZ
     void InitWindowedSwapEffectUpgrade();
     // Category: Method | Source: PDB Internal
@@ -89,6 +86,9 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsForceComposeDx11Enabled@CModule@@QEBA_NXZ
     bool IsForceComposeDx11Enabled() const;
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?IsPluggedIn@CModule@@QEAAEXZ
+    unsigned char IsPluggedIn();
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsPresentEffectsBlocked@CModule@@QEAA_NXZ
     bool IsPresentEffectsBlocked();
@@ -123,9 +123,6 @@ public:
     // Symbol: ?MaximizedWindowedSwapEffectTransition@CModule@@QEBA_NAEBUSAdapterDesc@@@Z
     bool MaximizedWindowedSwapEffectTransition(SAdapterDesc const &) const;
     // Category: Method | Source: PDB Internal
-    // Symbol: ?ReapplyLaunchMode@CModule@@QEAAJXZ
-    long ReapplyLaunchMode();
-    // Category: Method | Source: PDB Internal
     // Symbol: ?RecordJournalImpl@CModule@@QEAAXIPEBD_N@Z
     void RecordJournalImpl(unsigned int, char const *, bool);
     // Category: Method | Source: PDB Internal
@@ -155,6 +152,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?ShouldActivateGraphicsPerformanceMonitor@CModule@@QEBA_NXZ
     bool ShouldActivateGraphicsPerformanceMonitor() const;
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?ShouldShowNotification@CModule@@QEAA_NKK@Z
+    bool ShouldShowNotification(unsigned long, unsigned long);
     // Category: Method | Source: PDB Internal
     // Symbol: ?ShowNotification@CModule@@QEAAXK@Z
     void ShowNotification(unsigned long);

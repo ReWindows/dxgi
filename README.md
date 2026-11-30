@@ -3,7 +3,7 @@
 What `dxgi` looks like in every Windows build since Windows 10: its classes,
 functions, types and vtables, recovered by [Windissect](https://github.com/razecrs/windissect).
 
-126 distinct binaries so far. Each is one commit, tagged `bin-<key>`.
+127 distinct binaries so far. Each is one commit, tagged `bin-<key>`.
 Which Windows builds shipped which binary is in
 [ReWindows/index](https://github.com/ReWindows/index).
 
@@ -162,3 +162,4 @@ Binaries and PDBs come from Microsoft's symbol server, found through
 | `4022400388-29152F242502012BBF35519016DD557B-1` | Windows 10.0.26200.7309 | 3 |
 | `3459251640-B077B4786321A9AF23405896A944A615-1` | Windows 10.0.26200.7705 | 3 |
 | `1870286044-61A24F2BECD322B84C2C66965093AE38-1` | Windows 10.0.26200.7922 | 3 |
+| `1918791414-DF035D7FD72E702FFD5AB2691E1E9F6B-1` | Windows 10.0.26200.8116 | 3 |

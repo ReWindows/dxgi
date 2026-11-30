@@ -18,3 +18,4 @@
 {"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::catch$18","symbol_ids":["`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::catch$18"]}
 {"@id":"`wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::get_or_create<winrt::Windows::Devices::Display::Internal::DisplayMuxAppPreference>'::`1'::dtor$1","symbol_ids":["`wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::get_or_create<winrt::Windows::Devices::Display::Internal::DisplayMuxAppPreference>'::`1'::dtor$1"]}
 {"@id":"detour_alloc_region_from_lo","symbol_ids":["detour_alloc_region_from_lo"]}
+{"@id":"wil::details::lambda_call<<lambda_0daaf17215a085b86011e430352821c6> >::~lambda_call<<lambda_0daaf17215a085b86011e430352821c6> >","symbol_ids":["wil::details::lambda_call<<lambda_0daaf17215a085b86011e430352821c6> >::~lambda_call<<lambda_0daaf17215a085b86011e430352821c6> >"]}

@@ -9,6 +9,7 @@
 {"@id":"?QueryInterface@?$CComObject@VCDXGIAdapter@@@ATL@@W7EAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@?$CComObject@VCDXGIAdapter@@@ATL@@W7EAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?Rotation@CSourceBitsExistingDXGISurface@@UEAA?AW4DXGI_MODE_ROTATION@@XZ","symbol_ids":["?Rotation@CSourceBitsExistingDXGISurface@@UEAA?AW4DXGI_MODE_ROTATION@@XZ"]}
 {"@id":"?ScenarioResizeBuffers@CDXGISwapChain@@IEAAJIPEBIPEBQEAUIUnknown@@@Z","symbol_ids":["?ScenarioResizeBuffers@CDXGISwapChain@@IEAAJIPEBIPEBQEAUIUnknown@@@Z"]}
+{"@id":"?ShouldShowNotification@CModule@@QEAA_NKK@Z","symbol_ids":["?ShouldShowNotification@CModule@@QEAA_NKK@Z"]}
 {"@id":"?end@?$vector@_NV?$allocator@_N@std@@@std@@QEAA?AV?$_Vb_iterator@U?$_Wrap_alloc@V?$allocator@I@std@@@std@@@2@XZ","symbol_ids":["?end@?$vector@_NV?$allocator@_N@std@@@std@@QEAA?AV?$_Vb_iterator@U?$_Wrap_alloc@V?$allocator@I@std@@@std@@@2@XZ"]}
 {"@id":"SdbpCheckMatchingWildcardRegistry","symbol_ids":["SdbpCheckMatchingWildcardRegistry"]}
 {"@id":"SdbpOpenDatabaseInMemory","symbol_ids":["SdbpOpenDatabaseInMemory"]}

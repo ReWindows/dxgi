@@ -10,7 +10,6 @@
 {"@id":"?RemoveObjectFromDebug@?$CLockedIndirectFactoryChild@VCDXGIAdapter@@@@IEAAXXZ","symbol_ids":["?RemoveObjectFromDebug@?$CLockedIndirectFactoryChild@VCDXGIAdapter@@@@IEAAXXZ"]}
 {"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_AutoSR_2602@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_AutoSR_2602@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"?RetireUsage@CDXGIBaseAdapter@@UEAAXI@Z","symbol_ids":["?RetireUsage@CDXGIBaseAdapter@@UEAAXI@Z"]}
-{"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_ComposedFlipPerf@@@details@wil@@QEAA_NXZ","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_ComposedFlipPerf@@@details@wil@@QEAA_NXZ"]}
 {"@id":"AslPathWildcardFindNext","symbol_ids":["AslPathWildcardFindNext"]}
 {"@id":"SdbpGetPathSystem","symbol_ids":["SdbpGetPathSystem"]}
 {"@id":"__imp_load_D3DKMTSetVidPnSourceHwProtection","symbol_ids":["__imp_load_D3DKMTSetVidPnSourceHwProtection"]}

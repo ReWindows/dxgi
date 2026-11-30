@@ -17,4 +17,5 @@
 {"@id":"AslPathWildcardFindFirst","symbol_ids":["AslPathWildcardFindFirst"]}
 {"@id":"AslpFileLargeEnsureLargeFileMapping","symbol_ids":["AslpFileLargeEnsureLargeFileMapping"]}
 {"@id":"SdbGetMergeStubPath","symbol_ids":["SdbGetMergeStubPath"]}
+{"@id":"`CModule::InitPresentEffectsPackageVersion'::`1'::dtor$0","symbol_ids":["`CModule::InitPresentEffectsPackageVersion'::`1'::dtor$0"]}
 {"@id":"`SAdapterDesc::SAdapterDesc'::`1'::dtor$0#1","symbol_ids":["`SAdapterDesc::SAdapterDesc'::`1'::dtor$0"]}

@@ -293,6 +293,9 @@ pub struct ATL_CComPtrBase_struct_IDXGISurface { _opaque: [u8; 0] }
 pub struct ATL_CComPtrBase_struct_IDXGISurface2 { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct ATL_CComPtrBase_struct_IDXGISwapChain { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct ATL_CComPtrBase_struct_IDXGISwapChainDWM1 { _opaque: [u8; 0] }
 
 #[repr(C)]
