@@ -1,13 +1,13 @@
-{"/rva":229872,"/size":260,"/vaddr":6442680816,"@id":"??$StretchScanline@$0FI@$0FJ@@@YAXPEAEII0II@Z"}
-{"/rva":230904,"/size":156,"/vaddr":6442681848,"@id":"??$StretchScanline@$0FJ@$0FL@@@YAXPEAEII0II@Z"}
-{"/rva":305056,"/size":56,"/vaddr":6442756000,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAF@@@VNoOp@@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@@@@@YAII@Z"}
-{"/rva":118268,"/size":0,"/vaddr":6442569212,"@id":"??1CETWEvent_IDXGISwapChain_SetFullscreenState@@QEAA@XZ"}
+{"/rva":229888,"/size":260,"/vaddr":6442680832,"@id":"??$StretchScanline@$0FI@$0FJ@@@YAXPEAEII0II@Z"}
+{"/rva":231076,"/size":156,"/vaddr":6442682020,"@id":"??$StretchScanline@$0FJ@$0FL@@@YAXPEAEII0II@Z"}
+{"/rva":304260,"/size":56,"/vaddr":6442755204,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAF@@@VNoOp@@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@@@@@YAII@Z"}
+{"/rva":118284,"/size":0,"/vaddr":6442569228,"@id":"??1CETWEvent_IDXGISwapChain_SetFullscreenState@@QEAA@XZ"}
 {"/rva":436728,"/size":0,"/vaddr":6442887672,"@id":"??_C@_08ILLALEIN@R1_UNORM?$AA@"}
 {"/rva":397568,"/size":0,"/vaddr":6442848512,"@id":"??_C@_0BE@MPJPGCEO@bad?5file?5descriptor?$AA@"}
-{"/rva":118688,"/size":0,"/vaddr":6442569632,"@id":"??_Glogic_error@std@@UEAAPEAXI@Z"}
+{"/rva":118704,"/size":0,"/vaddr":6442569648,"@id":"??_Glogic_error@std@@UEAAPEAXI@Z"}
 {"/rva":5904,"/size":0,"/vaddr":6442456848,"@id":"?SetRotation@CDXGISwapChain@@UEAAJW4DXGI_MODE_ROTATION@@@Z"}
 {"/rva":382504,"/size":0,"/vaddr":6442833448,"@id":"__imp_atoi"}
-{"/procedure_size":12,"/rva":134623,"/size":12,"/vaddr":6442585567,"@id":"`CDXGIFactory::FinalConstruct'::`1'::dtor$0"}
-{"/procedure_size":57,"/rva":299585,"/size":57,"/vaddr":6442750529,"@id":"`CDXGIFactory::OnPrintScreen'::`1'::catch$0"}
-{"/procedure_size":12,"/rva":135154,"/size":12,"/vaddr":6442586098,"@id":"`CDXGISwapChain::ReleaseHybridFSSurfaces'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":134639,"/size":12,"/vaddr":6442585583,"@id":"`CDXGIFactory::FinalConstruct'::`1'::dtor$0"}
+{"/procedure_size":57,"/rva":299777,"/size":57,"/vaddr":6442750721,"@id":"`CDXGIFactory::OnPrintScreen'::`1'::catch$0"}
+{"/procedure_size":12,"/rva":135170,"/size":12,"/vaddr":6442586114,"@id":"`CDXGISwapChain::ReleaseHybridFSSurfaces'::`1'::dtor$0"}
 {"/procedure_size":34,"/rva":4144,"/size":34,"/vaddr":6442455088,"@id":"`dynamic initializer for 'g_CompatStringCache''"}

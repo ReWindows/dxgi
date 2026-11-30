@@ -1,23 +1,23 @@
-{"/rva":57320,"/size":104,"/vaddr":6442508264,"@id":"??$_Uninit_move@PEAUSOutputDesc@@PEAU1@V?$allocator@USOutputDesc@@@std@@U1@@std@@YAPEAUSOutputDesc@@PEAU1@00AEAU?$_Wrap_alloc@V?$allocator@USOutputDesc@@@std@@@0@0U_Nonscalar_ptr_iterator_tag@0@@Z"}
-{"/rva":55036,"/size":200,"/vaddr":6442505980,"@id":"??0CDXGIBaseAdapter@@QEAA@XZ"}
+{"/rva":57336,"/size":104,"/vaddr":6442508280,"@id":"??$_Uninit_move@PEAUSOutputDesc@@PEAU1@V?$allocator@USOutputDesc@@@std@@U1@@std@@YAPEAUSOutputDesc@@PEAU1@00AEAU?$_Wrap_alloc@V?$allocator@USOutputDesc@@@std@@@0@0U_Nonscalar_ptr_iterator_tag@0@@Z"}
+{"/rva":55052,"/size":200,"/vaddr":6442505996,"@id":"??0CDXGIBaseAdapter@@QEAA@XZ"}
 {"/rva":426600,"/size":0,"/vaddr":6442877544,"@id":"??_7?$CCloserDMF@$01@@6B@"}
 {"/rva":426664,"/size":0,"/vaddr":6442877608,"@id":"??_7?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@6BIUseCounted2@@@"}
 {"/rva":388848,"/size":0,"/vaddr":6442839792,"@id":"??_C@_0M@MGLIEHCI@D3DKMTEvict?$AA@"}
 {"/rva":397784,"/size":0,"/vaddr":6442848728,"@id":"??_C@_0P@DNAJLBJK@file?5too?5large?$AA@"}
-{"/rva":205460,"/size":48,"/vaddr":6442656404,"@id":"?SetPreviousBackBufferInitialized@CDXGISwapChain@@IEAAXI@Z"}
-{"/rva":347760,"/size":140,"/vaddr":6442798704,"@id":"?VideoMemoryBudgetCallback@@YAJU_WNF_STATE_NAME@@KPEAU_WNF_TYPE_ID@@PEAXPEBXK@Z"}
+{"/rva":205476,"/size":48,"/vaddr":6442656420,"@id":"?SetPreviousBackBufferInitialized@CDXGISwapChain@@IEAAXI@Z"}
+{"/rva":346976,"/size":140,"/vaddr":6442797920,"@id":"?VideoMemoryBudgetCallback@@YAJU_WNF_STATE_NAME@@KPEAU_WNF_TYPE_ID@@PEAXPEBXK@Z"}
 {"/rva":518464,"/size":0,"/vaddr":6442969408,"@id":"?_AtlWinModule@ATL@@3VCAtlWinModule@1@A"}
-{"/rva":119552,"/size":32,"/vaddr":6442570496,"@id":"?equivalent@error_category@std@@UEBA_NAEBVerror_code@2@H@Z"}
+{"/rva":119568,"/size":32,"/vaddr":6442570512,"@id":"?equivalent@error_category@std@@UEBA_NAEBVerror_code@2@H@Z"}
 {"/rva":508448,"/size":0,"/vaddr":6442959392,"@id":"?id@?$numpunct@D@std@@2V0locale@2@A"}
-{"/procedure_size":131,"/rva":48096,"/size":131,"/vaddr":6442499040,"@id":"CDXGIAdapter::EnumOutputs"}
+{"/procedure_size":131,"/rva":48112,"/size":131,"/vaddr":6442499056,"@id":"CDXGIAdapter::EnumOutputs"}
 {"/rva":390216,"/size":0,"/vaddr":6442841160,"@id":"_GUID_aec22fb8_76f3_4639_9be0_28eb43a67a2e"}
 {"/rva":381544,"/size":0,"/vaddr":6442832488,"@id":"__imp_DisableThreadLibraryCalls"}
 {"/rva":382152,"/size":0,"/vaddr":6442833096,"@id":"__imp_SetKernelObjectSecurity"}
 {"/rva":541016,"/size":0,"/vaddr":6442991960,"@id":"__imp_SetWindowsHookExW"}
-{"/procedure_size":12,"/rva":282578,"/size":12,"/vaddr":6442733522,"@id":"`CDXGIFactory::ApplicationPresentationMode'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":250138,"/size":12,"/vaddr":6442701082,"@id":"`CDXGIOutput::FillModeDescFromDesktopWithQDC'::`1'::dtor$1"}
-{"/procedure_size":12,"/rva":135520,"/size":12,"/vaddr":6442586464,"@id":"`CDXGISwapChain::FlipPresentToDWM'::`1'::dtor$0"}
-{"/procedure_size":75,"/rva":137575,"/size":75,"/vaddr":6442588519,"@id":"`CDXGISwapChain::SetFullscreenState'::`1'::catch$0"}
-{"/procedure_size":12,"/rva":278816,"/size":12,"/vaddr":6442729760,"@id":"`std::_Pop_heap_0<SAdapterDesc * __ptr64,SAdapterDesc>'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":282770,"/size":12,"/vaddr":6442733714,"@id":"`CDXGIFactory::ApplicationPresentationMode'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":250154,"/size":12,"/vaddr":6442701098,"@id":"`CDXGIOutput::FillModeDescFromDesktopWithQDC'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":135536,"/size":12,"/vaddr":6442586480,"@id":"`CDXGISwapChain::FlipPresentToDWM'::`1'::dtor$0"}
+{"/procedure_size":75,"/rva":137591,"/size":75,"/vaddr":6442588535,"@id":"`CDXGISwapChain::SetFullscreenState'::`1'::catch$0"}
+{"/procedure_size":12,"/rva":279008,"/size":12,"/vaddr":6442729952,"@id":"`std::_Pop_heap_0<SAdapterDesc * __ptr64,SAdapterDesc>'::`1'::dtor$0"}
 {"/rva":498384,"/size":0,"/vaddr":6442949328,"@id":"ext-ms-win-ntuser-message-l1-1-1_NULL_THUNK_DATA_DLB"}
 {"/rva":498424,"/size":0,"/vaddr":6442949368,"@id":"ext-ms-win-rtcore-ntuser-dpi-l1-1-0_NULL_THUNK_DATA_DLB"}

@@ -1,15 +1,15 @@
-{"/rva":225264,"/size":176,"/vaddr":6442676208,"@id":"??$StretchScanline@$0BI@$0BI@@@YAXPEAEII0II@Z"}
+{"/rva":225280,"/size":176,"/vaddr":6442676224,"@id":"??$StretchScanline@$0BI@$0BI@@@YAXPEAEII0II@Z"}
 {"/rva":430184,"/size":0,"/vaddr":6442881128,"@id":"??_C@_0CG@KHGPOPBI@DXGI?5Error?5?$CF08x?3?5?$CI?$CFd?$EA?$CFd?$CJ?5at?5?$CFp?5?9@"}
 {"/rva":436144,"/size":0,"/vaddr":6442887088,"@id":"??_C@_0O@FNPAAKMJ@R8G8B8A8_UINT?$AA@"}
-{"/rva":129744,"/size":0,"/vaddr":6442580688,"@id":"?QueryInterface@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":38352,"/size":0,"/vaddr":6442489296,"@id":"?UCBreakCyclicReferences@CD3D12Resource@@UEAAXXZ"}
-{"/rva":340880,"/size":161,"/vaddr":6442791824,"@id":"?_Reallocate@?$vector@EV?$allocator@E@std@@@std@@IEAAX_K@Z"}
+{"/rva":129760,"/size":0,"/vaddr":6442580704,"@id":"?QueryInterface@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":38368,"/size":0,"/vaddr":6442489312,"@id":"?UCBreakCyclicReferences@CD3D12Resource@@UEAAXXZ"}
+{"/rva":340096,"/size":161,"/vaddr":6442791040,"@id":"?_Reallocate@?$vector@EV?$allocator@E@std@@@std@@IEAAX_K@Z"}
 {"/rva":508032,"/size":0,"/vaddr":6442958976,"@id":"?g_CompatStringCache@@3V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@A"}
-{"/rva":341320,"/size":121,"/vaddr":6442792264,"@id":"?resize@?$vector@EV?$allocator@E@std@@@std@@QEAAX_K@Z"}
-{"/procedure_size":179,"/rva":68820,"/size":179,"/vaddr":6442519764,"@id":"CDXGIFactory::FinalConstruct"}
-{"/procedure_size":159,"/rva":21276,"/size":159,"/vaddr":6442472220,"@id":"CDXGIModeDesc::CDXGIModeDesc"}
+{"/rva":340536,"/size":121,"/vaddr":6442791480,"@id":"?resize@?$vector@EV?$allocator@E@std@@@std@@QEAAX_K@Z"}
+{"/procedure_size":179,"/rva":68836,"/size":179,"/vaddr":6442519780,"@id":"CDXGIFactory::FinalConstruct"}
+{"/procedure_size":159,"/rva":21292,"/size":159,"/vaddr":6442472236,"@id":"CDXGIModeDesc::CDXGIModeDesc"}
 {"/rva":441288,"/size":0,"/vaddr":6442892232,"@id":"_GUID_45d64a29_a63e_4cb6_b498_5781d298cb4f"}
 {"/rva":518912,"/size":0,"/vaddr":6442969856,"@id":"__@@_PchSym_@00@UgsOlyqOznwGEuivUdrmwldhUwrivxgcUwctUwctrUwooUdrmIUlyquivUznwGEUkxsOlyq@dxgi"}
 {"/rva":382584,"/size":0,"/vaddr":6442833528,"@id":"__imp_RtlLookupFunctionEntry"}
 {"/procedure_size":31,"/rva":4256,"/size":31,"/vaddr":6442455200,"@id":"`dynamic initializer for 'IDHOT_CTRL_SNAPDESKTOP''"}
-{"/procedure_size":32,"/rva":133364,"/size":32,"/vaddr":6442584308,"@id":"`std::vector<SAdapterDesc,std::allocator<SAdapterDesc> >::_Reallocate'::`1'::catch$0"}
+{"/procedure_size":32,"/rva":133380,"/size":32,"/vaddr":6442584324,"@id":"`std::vector<SAdapterDesc,std::allocator<SAdapterDesc> >::_Reallocate'::`1'::catch$0"}

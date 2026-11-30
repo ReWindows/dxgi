@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":221568,"/size":32,"@id":"??$CopyDMF@$02@@YAXAEAVCDXGIModeDesc@@AEBV0@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":224180,"/size":156,"@id":"??$StretchScanline@$09$0BI@@@YAXPEAEII0II@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":102976,"/size":129,"@id":"?CompatValue@@YAHPEBDPEA_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":61776,"/size":80,"@id":"?IsStereoEnabled@CDXGIFactory@@UEAAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":327776,"/size":303,"@id":"?PresentViaGDI@CDXGISwapChain@@QEAAJPEBUtagRECT@@I0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":301904,"/size":48,"@id":"?SetPrivateDataInterface@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter3@@@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":378384,"/size":28,"@id":"?_Break@CComObjectRootBase@ATL@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":132787,"/size":27,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIAdapter3>::SetPrivateDataHelper'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":221584,"/size":32,"@id":"??$CopyDMF@$02@@YAXAEAVCDXGIModeDesc@@AEBV0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":224196,"/size":156,"@id":"??$StretchScanline@$09$0BI@@@YAXPEAEII0II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":102992,"/size":129,"@id":"?CompatValue@@YAHPEBDPEA_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":61792,"/size":80,"@id":"?IsStereoEnabled@CDXGIFactory@@UEAAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":326992,"/size":303,"@id":"?PresentViaGDI@CDXGISwapChain@@QEAAJPEBUtagRECT@@I0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":301328,"/size":48,"@id":"?SetPrivateDataInterface@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter3@@@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":378416,"/size":28,"@id":"?_Break@CComObjectRootBase@ATL@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132803,"/size":27,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIAdapter3>::SetPrivateDataHelper'::`1'::catch$0"}

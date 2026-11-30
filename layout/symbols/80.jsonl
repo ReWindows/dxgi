@@ -2,13 +2,13 @@
 {"/rva":392648,"/size":0,"/vaddr":6442843592,"@id":"??_C@_0BM@NMGMHFLK@MaximizedWindowedFullscreen?$AA@"}
 {"/rva":391840,"/size":0,"/vaddr":6442842784,"@id":"??_C@_0BN@NHIGIJMD@D3DKMTOutputDuplGetFrameInfo?$AA@"}
 {"/rva":392676,"/size":0,"/vaddr":6442843620,"@id":"??_C@_11LOCGONAA@?$AA?$AA@"}
-{"/rva":359552,"/size":56,"/vaddr":6442810496,"@id":"??_G?$CUseCountedObject@VCD3D12Resource@@@@UEAAPEAXI@Z"}
-{"/rva":211692,"/size":124,"/vaddr":6442662636,"@id":"?ConvertNTStatusToHResult@CDXGIOutputDuplication@@AEAAJJ@Z"}
-{"/rva":54176,"/size":0,"/vaddr":6442505120,"@id":"?GetParent@CDXGIBaseAdapter@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":127488,"/size":16,"/vaddr":6442578432,"@id":"?Release@?$CComObject@VCDXGIOutput@@@ATL@@WDI@EAAKXZ"}
-{"/procedure_size":141,"/rva":47088,"/size":141,"/vaddr":6442498032,"@id":"CDXGIAdapter::GetDesc1"}
+{"/rva":359536,"/size":56,"/vaddr":6442810480,"@id":"??_G?$CUseCountedObject@VCD3D12Resource@@@@UEAAPEAXI@Z"}
+{"/rva":211708,"/size":124,"/vaddr":6442662652,"@id":"?ConvertNTStatusToHResult@CDXGIOutputDuplication@@AEAAJJ@Z"}
+{"/rva":54192,"/size":0,"/vaddr":6442505136,"@id":"?GetParent@CDXGIBaseAdapter@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":127504,"/size":16,"/vaddr":6442578448,"@id":"?Release@?$CComObject@VCDXGIOutput@@@ATL@@WDI@EAAKXZ"}
+{"/procedure_size":141,"/rva":47104,"/size":141,"/vaddr":6442498048,"@id":"CDXGIAdapter::GetDesc1"}
 {"/rva":382536,"/size":0,"/vaddr":6442833480,"@id":"__imp_??1exception@@UEAA@XZ"}
-{"/procedure_size":12,"/rva":261421,"/size":12,"/vaddr":6442712365,"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIFactory4>::SetPrivateDataHelper'::`1'::dtor$2"}
-{"/procedure_size":12,"/rva":353550,"/size":12,"/vaddr":6442804494,"@id":"`CDXGISwapPool::PresentBlits'::`1'::dtor$0"}
-{"/procedure_size":44,"/rva":138447,"/size":44,"/vaddr":6442589391,"@id":"``eh vector destructor iterator''::`1'::fin$0"}
-{"/procedure_size":32,"/rva":136832,"/size":32,"/vaddr":6442587776,"@id":"`std::_List_alloc<0,std::_List_base_types<CDXGIFactory * __ptr64,std::allocator<CDXGIFactory * __ptr64> > >::_Buynode0'::`1'::catch$0"}
+{"/procedure_size":12,"/rva":261437,"/size":12,"/vaddr":6442712381,"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIFactory4>::SetPrivateDataHelper'::`1'::dtor$2"}
+{"/procedure_size":12,"/rva":352766,"/size":12,"/vaddr":6442803710,"@id":"`CDXGISwapPool::PresentBlits'::`1'::dtor$0"}
+{"/procedure_size":44,"/rva":138463,"/size":44,"/vaddr":6442589407,"@id":"``eh vector destructor iterator''::`1'::fin$0"}
+{"/procedure_size":32,"/rva":136848,"/size":32,"/vaddr":6442587792,"@id":"`std::_List_alloc<0,std::_List_base_types<CDXGIFactory * __ptr64,std::allocator<CDXGIFactory * __ptr64> > >::_Buynode0'::`1'::catch$0"}

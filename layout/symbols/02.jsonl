@@ -1,17 +1,17 @@
 {"/rva":15240,"/size":0,"/vaddr":6442466184,"@id":"??$_Uninit_move@PEAV?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@std@@PEAV12@U?$_Wrap_alloc@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@std@@@std@@@2@V12@@std@@YAPEAV?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@0@PEAV10@00AEAU?$_Wrap_alloc@U?$_Wrap_alloc@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@std@@@std@@@std@@@0@0U_Nonscalar_ptr_iterator_tag@0@@Z"}
-{"/rva":19832,"/size":20,"/vaddr":6442470776,"@id":"??1AutoUnbindFromDWM@@QEAA@XZ"}
-{"/rva":61876,"/size":0,"/vaddr":6442512820,"@id":"??1CDXGIFactory@@QEAA@XZ"}
-{"/rva":306192,"/size":116,"/vaddr":6442757136,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAB@@@V?$Valid@$0IHKAAAI@@@V?$Valid@$0IIHKAAAF@@@V?$Valid@$0IIHGABHM@@@V?$Valid@$0IIHLAAAC@@@V?$Valid@$0IIHKAACC@@@V?$Valid@$0IIHGAIGK@@@V?$Valid@$0IIHGAIHK@@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@@@VDXGIContractHrBase@@@@QEAAJXZ"}
+{"/rva":19848,"/size":20,"/vaddr":6442470792,"@id":"??1AutoUnbindFromDWM@@QEAA@XZ"}
+{"/rva":61892,"/size":0,"/vaddr":6442512836,"@id":"??1CDXGIFactory@@QEAA@XZ"}
+{"/rva":305396,"/size":116,"/vaddr":6442756340,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAB@@@V?$Valid@$0IHKAAAI@@@V?$Valid@$0IIHKAAAF@@@V?$Valid@$0IIHGABHM@@@V?$Valid@$0IIHLAAAC@@@V?$Valid@$0IIHKAACC@@@V?$Valid@$0IIHGAIGK@@@V?$Valid@$0IIHGAIHK@@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@@@VDXGIContractHrBase@@@@QEAAJXZ"}
 {"/rva":435632,"/size":0,"/vaddr":6442886576,"@id":"??_C@_0BA@KPOMBOOH@R32G32B32_FLOAT?$AA@"}
 {"/rva":436784,"/size":0,"/vaddr":6442887728,"@id":"??_C@_0BA@LDIDOLFK@G8R8_G8B8_UNORM?$AA@"}
 {"/rva":430504,"/size":0,"/vaddr":6442881448,"@id":"??_C@_0BD@BHHCJBJC@DXGI?5Error?5message?$AA@"}
-{"/rva":240416,"/size":0,"/vaddr":6442691360,"@id":"??_ECSourceBitsExistingDXGISurface@@UEAAPEAXI@Z"}
-{"/rva":248668,"/size":100,"/vaddr":6442699612,"@id":"?DestroyAllDuplicateOutputKernelContexts@CDXGIOutput@@QEAAXXZ"}
+{"/rva":240432,"/size":0,"/vaddr":6442691376,"@id":"??_ECSourceBitsExistingDXGISurface@@UEAAPEAXI@Z"}
+{"/rva":248684,"/size":100,"/vaddr":6442699628,"@id":"?DestroyAllDuplicateOutputKernelContexts@CDXGIOutput@@QEAAXXZ"}
 {"/rva":10752,"/size":0,"/vaddr":6442461696,"@id":"?QIDecode@CDXGISwapChain@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z"}
-{"/rva":128752,"/size":16,"/vaddr":6442579696,"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@WFA@EAAKXZ"}
+{"/rva":128768,"/size":16,"/vaddr":6442579712,"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@WFA@EAAKXZ"}
 {"/rva":17808,"/size":112,"/vaddr":6442468752,"@id":"?Release@?$CDXGIIUnknownNotifier@XVCDXGIOutput@@@@UEAAKXZ"}
 {"/rva":13760,"/size":144,"/vaddr":6442464704,"@id":"?Release@CPublicUseCountWatcher@@UEAAKXZ"}
-{"/rva":65216,"/size":0,"/vaddr":6442516160,"@id":"?ValidateSwapChainSource@CDXGIFactory@@QEAAJPEAUIUnknown@@PEAUSWAP_CHAIN_CREATION_SOURCE@@@Z"}
-{"/rva":38352,"/size":16,"/vaddr":6442489296,"@id":"_guard_check_icall_nop"}
-{"/procedure_size":12,"/rva":318175,"/size":12,"/vaddr":6442769119,"@id":"`CDXGISwapChain::FlipHybridPrimary'::`1'::dtor$2"}
-{"/procedure_size":23,"/rva":280121,"/size":23,"/vaddr":6442731065,"@id":"`std::_Uninit_copy<SOutputDesc * __ptr64,SOutputDesc * __ptr64,std::allocator<SOutputDesc> >'::`1'::catch$0"}
+{"/rva":65232,"/size":0,"/vaddr":6442516176,"@id":"?ValidateSwapChainSource@CDXGIFactory@@QEAAJPEAUIUnknown@@PEAUSWAP_CHAIN_CREATION_SOURCE@@@Z"}
+{"/rva":38368,"/size":16,"/vaddr":6442489312,"@id":"_guard_check_icall_nop"}
+{"/procedure_size":12,"/rva":317391,"/size":12,"/vaddr":6442768335,"@id":"`CDXGISwapChain::FlipHybridPrimary'::`1'::dtor$2"}
+{"/procedure_size":23,"/rva":280313,"/size":23,"/vaddr":6442731257,"@id":"`std::_Uninit_copy<SOutputDesc * __ptr64,SOutputDesc * __ptr64,std::allocator<SOutputDesc> >'::`1'::catch$0"}

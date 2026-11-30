@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":21276,"/size":159,"@id":"??0CDXGIModeDesc@@QEAA@AEBU_devicemodeW@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39464,"/size":68,"@id":"?Cached_WinSqmIsOptedIn@@YAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":218504,"/size":168,"@id":"?ETWWrite@CDXGIAdapter@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":324304,"/size":320,"@id":"?PrepareIndirectPresent@CDXGISwapChain@@AEAAJI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":261520,"/size":48,"@id":"?SetPrivateDataInterface@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGILightweightDevice@@@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21292,"/size":159,"@id":"??0CDXGIModeDesc@@QEAA@AEBU_devicemodeW@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39480,"/size":68,"@id":"?Cached_WinSqmIsOptedIn@@YAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":218520,"/size":168,"@id":"?ETWWrite@CDXGIAdapter@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":323520,"/size":320,"@id":"?PrepareIndirectPresent@CDXGISwapChain@@AEAAJI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":378320,"/size":48,"@id":"?SetPrivateDataInterface@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGILightweightDevice@@@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":16128,"/size":88,"@id":"?_Buyheadnode@?$_Tree_alloc@$0A@U?$_Tree_base_types@U?$pair@$$CBVGDIDeviceMapKey@@USAdapterHandle@@@std@@V?$allocator@U?$pair@$$CBVGDIDeviceMapKey@@USAdapterHandle@@@std@@@2@@std@@@std@@QEAAPEAU?$_Tree_node@U?$pair@$$CBVGDIDeviceMapKey@@USAdapterHandle@@@std@@PEAX@2@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":307254,"/size":27,"@id":"`AddAppCompatHighDPIAwareRegKey'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":130449,"/size":19,"@id":"`CDXGISwapChain::HybridInfo::HybridInfo'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":328115,"/size":37,"@id":"`CDXGISwapChain::PresentViaGDI'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":306458,"/size":27,"@id":"`AddAppCompatHighDPIAwareRegKey'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":130465,"/size":19,"@id":"`CDXGISwapChain::HybridInfo::HybridInfo'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":327331,"/size":37,"@id":"`CDXGISwapChain::PresentViaGDI'::`1'::catch$0"}

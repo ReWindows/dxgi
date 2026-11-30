@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":377424,"/size":32,"@id":"?QueryInterface@?$CComObject@VCDXGILightweightDevice@@@ATL@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":56572,"/size":128,"@id":"?StringCchCopyW@@YAJPEAG_KPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":124064,"/size":128,"@id":"__tailMerge_ext_ms_win_rtcore_ntuser_dpi_l1_1_0_dll"}
-{"/cfg_edges":[],"/instructions":[],"/rva":301817,"/size":12,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGIIndirectSwapChain>::SetPrivateDataHelper'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":377408,"/size":32,"@id":"?QueryInterface@?$CComObject@VCDXGILightweightDevice@@@ATL@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56588,"/size":128,"@id":"?StringCchCopyW@@YAJPEAG_KPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":124080,"/size":128,"@id":"__tailMerge_ext_ms_win_rtcore_ntuser_dpi_l1_1_0_dll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":355497,"/size":12,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGIIndirectSwapChain>::SetPrivateDataHelper'::`1'::dtor$3"}

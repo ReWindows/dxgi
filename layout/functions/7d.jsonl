@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":127776,"/size":16,"@id":"?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WGI@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":216848,"/size":272,"@id":"?CreateMandatoryAcl@@YAJPEAXPEAPEAU_ACL@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47532,"/size":554,"@id":"?EnumOutputsImpl@CDXGIAdapter@@IEAAJIIPEAPEAUIDXGIOutput@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":365440,"/size":38,"@id":"?Flush@CD3D12Device@@UEAAHI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":128320,"/size":16,"@id":"?GetPrivateData@CDXGISwapChain@@WDA@EAAJAEBU_GUID@@PEAIPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":128416,"/size":16,"@id":"?QueryInterface@?$CComObject@VCDXGIFactory@@@ATL@@WEI@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":216400,"/size":64,"@id":"?TakeLock@?$CLockedIndirectFactoryChild@VCDXGIOutput@@@@UEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":127052,"/size":154,"@id":"__GSHandlerCheck_EH"}
-{"/cfg_edges":[],"/instructions":[],"/rva":124976,"/size":20,"@id":"__imp_load_AdjustWindowRectEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":132467,"/size":12,"@id":"`ATL::CComObject<CDXGIAdapter>::CreateInstance'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":280007,"/size":12,"@id":"`std::_Unguarded_partition<SAdapterDesc * __ptr64>'::`1'::dtor$6"}
-{"/cfg_edges":[],"/instructions":[],"/rva":234971,"/size":23,"@id":"`std::_Uninit_def_fill_n<DISPLAYCONFIG_PATH_INFO * __ptr64,unsigned __int64,std::allocator<DISPLAYCONFIG_PATH_INFO>,DISPLAYCONFIG_PATH_INFO>'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127792,"/size":16,"@id":"?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WGI@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":216864,"/size":272,"@id":"?CreateMandatoryAcl@@YAJPEAXPEAPEAU_ACL@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47548,"/size":554,"@id":"?EnumOutputsImpl@CDXGIAdapter@@IEAAJIIPEAPEAUIDXGIOutput@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":365488,"/size":38,"@id":"?Flush@CD3D12Device@@UEAAHI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128336,"/size":16,"@id":"?GetPrivateData@CDXGISwapChain@@WDA@EAAJAEBU_GUID@@PEAIPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128432,"/size":16,"@id":"?QueryInterface@?$CComObject@VCDXGIFactory@@@ATL@@WEI@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":216416,"/size":64,"@id":"?TakeLock@?$CLockedIndirectFactoryChild@VCDXGIOutput@@@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127068,"/size":154,"@id":"__GSHandlerCheck_EH"}
+{"/cfg_edges":[],"/instructions":[],"/rva":124992,"/size":20,"@id":"__imp_load_AdjustWindowRectEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132483,"/size":12,"@id":"`ATL::CComObject<CDXGIAdapter>::CreateInstance'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":280199,"/size":12,"@id":"`std::_Unguarded_partition<SAdapterDesc * __ptr64>'::`1'::dtor$6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":234987,"/size":23,"@id":"`std::_Uninit_def_fill_n<DISPLAYCONFIG_PATH_INFO * __ptr64,unsigned __int64,std::allocator<DISPLAYCONFIG_PATH_INFO>,DISPLAYCONFIG_PATH_INFO>'::`1'::catch$0"}

@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":239700,"/size":104,"@id":"??1CETWEvent_IDXGIOutput_TakeOwnership@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":340080,"/size":108,"@id":"?UCQueryInterface@CPublicUseCountWatcher@@UEAAJKAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":347075,"/size":12,"@id":"`CDXGIAdapter::RegisterVideoMemoryBudgetChangeNotificationEvent'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":138768,"/size":15,"@id":"`dynamic atexit destructor for 'std::_Error_objects<int>::_System_object''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":239716,"/size":104,"@id":"??1CETWEvent_IDXGIOutput_TakeOwnership@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":339296,"/size":108,"@id":"?UCQueryInterface@CPublicUseCountWatcher@@UEAAJKAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":346291,"/size":12,"@id":"`CDXGIAdapter::RegisterVideoMemoryBudgetChangeNotificationEvent'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138784,"/size":15,"@id":"`dynamic atexit destructor for 'std::_Error_objects<int>::_System_object''"}

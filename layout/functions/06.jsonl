@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":230436,"/size":156,"@id":"??$StretchScanline@$0FJ@$0BM@@@YAXPEAEII0II@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":250168,"/size":200,"@id":"?FillModeDescFromRemoteDesktop@CDXGIOutput@@QEAAXPEAUDXGI_MODE_DESC1@@PEAW4DXGI_MODE_ROTATION@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":127376,"/size":32,"@id":"?GetDesc@CDXGIOutputDuplication@@UEAAXPEAUDXGI_OUTDUPL_DESC@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":126000,"/size":32,"@id":"__imp_load_CombineRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":133096,"/size":46,"@id":"`CDXGIBaseAdapter::InstanceThunks'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":250939,"/size":40,"@id":"`CDXGIOutput::FindClosestMatchingMode'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":230452,"/size":156,"@id":"??$StretchScanline@$0FJ@$0BM@@@YAXPEAEII0II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":250184,"/size":200,"@id":"?FillModeDescFromRemoteDesktop@CDXGIOutput@@QEAAXPEAUDXGI_MODE_DESC1@@PEAW4DXGI_MODE_ROTATION@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127392,"/size":32,"@id":"?GetDesc@CDXGIOutputDuplication@@UEAAXPEAUDXGI_OUTDUPL_DESC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":126016,"/size":32,"@id":"__imp_load_CombineRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133112,"/size":46,"@id":"`CDXGIBaseAdapter::InstanceThunks'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":250955,"/size":40,"@id":"`CDXGIOutput::FindClosestMatchingMode'::`1'::catch$0"}

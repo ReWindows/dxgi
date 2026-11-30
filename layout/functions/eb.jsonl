@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":277644,"/size":228,"@id":"??$_Adjust_heap@PEAUSAdapterDesc@@_JU1@@std@@YAXPEAUSAdapterDesc@@_J1$$QEAU1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":371528,"/size":178,"@id":"??0?$CComObject@VCDXGILightweightDevice@@@ATL@@QEAA@PEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":238516,"/size":135,"@id":"??0CSourceBitsExistingDXGISurface@@QEAA@PEAUIDXGIResource@@W4DXGI_MODE_ROTATION@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":293844,"/size":650,"@id":"?GetAllFrontBuffers@CDXGIFactory@@IEAAJPEAUHDC__@@0PEAUtagRECT@@AEAV?$list@PEAVCDXGIOutput@@V?$allocator@PEAVCDXGIOutput@@@std@@@std@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":22072,"/size":52,"@id":"?NotifyAll@NotificationRegistry@@QEBAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":369536,"/size":64,"@id":"?Release@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":109136,"/size":520,"@id":"?ReleaseOwnershipImpl@CDXGIOutput@@QEAAX_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":357747,"/size":16,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":277836,"/size":228,"@id":"??$_Adjust_heap@PEAUSAdapterDesc@@_JU1@@std@@YAXPEAUSAdapterDesc@@_J1$$QEAU1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":371512,"/size":178,"@id":"??0?$CComObject@VCDXGILightweightDevice@@@ATL@@QEAA@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":238532,"/size":135,"@id":"??0CSourceBitsExistingDXGISurface@@QEAA@PEAUIDXGIResource@@W4DXGI_MODE_ROTATION@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":294036,"/size":650,"@id":"?GetAllFrontBuffers@CDXGIFactory@@IEAAJPEAUHDC__@@0PEAUtagRECT@@AEAV?$list@PEAVCDXGIOutput@@V?$allocator@PEAVCDXGIOutput@@@std@@@std@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22088,"/size":52,"@id":"?NotifyAll@NotificationRegistry@@QEBAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":369584,"/size":64,"@id":"?Release@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":109152,"/size":520,"@id":"?ReleaseOwnershipImpl@CDXGIOutput@@QEAAX_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":357731,"/size":16,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$5"}

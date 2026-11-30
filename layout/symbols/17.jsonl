@@ -1,20 +1,20 @@
-{"/rva":229612,"/size":260,"/vaddr":6442680556,"@id":"??$StretchScanline@$0FI@$0FL@@@YAXPEAEII0II@Z"}
-{"/rva":117508,"/size":0,"/vaddr":6442568452,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAB@@@V?$Valid@$0IIHKAAAE@@@VNoOp@@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@@@VDXGIContractHrBase@@@@QEAAJXZ"}
+{"/rva":229628,"/size":260,"/vaddr":6442680572,"@id":"??$StretchScanline@$0FI@$0FL@@@YAXPEAEII0II@Z"}
+{"/rva":117524,"/size":0,"/vaddr":6442568468,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAB@@@V?$Valid@$0IIHKAAAE@@@VNoOp@@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@@@VDXGIContractHrBase@@@@QEAAJXZ"}
 {"/rva":398032,"/size":0,"/vaddr":6442848976,"@id":"??_C@_0BB@IEPBLJHK@no?5child?5process?$AA@"}
 {"/rva":431760,"/size":0,"/vaddr":6442882704,"@id":"??_C@_0M@PODLMGBA@IDXGIOutput?$AA@"}
 {"/rva":435664,"/size":0,"/vaddr":6442886608,"@id":"??_C@_0P@CDKKFKKH@R32G32B32_SINT?$AA@"}
-{"/rva":43840,"/size":0,"/vaddr":6442494784,"@id":"?GetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter3@@@@UEAAJAEBU_GUID@@PEAIPEAX@Z"}
-{"/rva":128352,"/size":16,"/vaddr":6442579296,"@id":"?GetVidPnSourceId@CDXGIFactory@@UEAAIPEAUIDXGIOutput@@@Z"}
-{"/rva":101116,"/size":0,"/vaddr":6442552060,"@id":"?InsertFactory@CModule@@QEAAXPEAVCDXGIFactory@@@Z"}
-{"/rva":128784,"/size":16,"/vaddr":6442579728,"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@WGA@EAAKXZ"}
-{"/rva":336096,"/size":244,"/vaddr":6442787040,"@id":"?SetTargetRect@CDXGISwapChain@@UEAAJPEBUtagRECT@@@Z"}
-{"/rva":118004,"/size":64,"/vaddr":6442568948,"@id":"?flip_compatible@CDDI_PRIMARY_DESC@@QEBA_NAEBV1@@Z"}
-{"/rva":220732,"/size":176,"/vaddr":6442671676,"@id":"?next@OutputEnumerator@@QEAAPEBGXZ"}
-{"/procedure_size":164,"/rva":54444,"/size":164,"/vaddr":6442505388,"@id":"CDXGIBaseAdapter::FinalRelease"}
-{"/procedure_size":494,"/rva":111904,"/size":494,"/vaddr":6442562848,"@id":"CDXGISwapChain::CPrepWin32Sentinel::PrepWin32AndReturnAddRefedOutput"}
+{"/rva":43856,"/size":0,"/vaddr":6442494800,"@id":"?GetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter3@@@@UEAAJAEBU_GUID@@PEAIPEAX@Z"}
+{"/rva":128368,"/size":16,"/vaddr":6442579312,"@id":"?GetVidPnSourceId@CDXGIFactory@@UEAAIPEAUIDXGIOutput@@@Z"}
+{"/rva":101132,"/size":0,"/vaddr":6442552076,"@id":"?InsertFactory@CModule@@QEAAXPEAVCDXGIFactory@@@Z"}
+{"/rva":128800,"/size":16,"/vaddr":6442579744,"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@WGA@EAAKXZ"}
+{"/rva":335312,"/size":244,"/vaddr":6442786256,"@id":"?SetTargetRect@CDXGISwapChain@@UEAAJPEBUtagRECT@@@Z"}
+{"/rva":118020,"/size":64,"/vaddr":6442568964,"@id":"?flip_compatible@CDDI_PRIMARY_DESC@@QEBA_NAEBV1@@Z"}
+{"/rva":220748,"/size":176,"/vaddr":6442671692,"@id":"?next@OutputEnumerator@@QEAAPEBGXZ"}
+{"/procedure_size":164,"/rva":54460,"/size":164,"/vaddr":6442505404,"@id":"CDXGIBaseAdapter::FinalRelease"}
+{"/procedure_size":494,"/rva":111920,"/size":494,"/vaddr":6442562864,"@id":"CDXGISwapChain::CPrepWin32Sentinel::PrepWin32AndReturnAddRefedOutput"}
 {"/rva":441272,"/size":0,"/vaddr":6442892216,"@id":"GUID_NULL"}
 {"/rva":424600,"/size":0,"/vaddr":6442875544,"@id":"IDXGIAdapter_EnumOutputs_Stop"}
 {"/rva":425416,"/size":0,"/vaddr":6442876360,"@id":"IDXGISwapChainPartner_GetSourceRect_Start"}
-{"/procedure_size":16,"/rva":359023,"/size":16,"/vaddr":6442809967,"@id":"`CD3D12Device::~CD3D12Device'::`1'::dtor$4"}
-{"/procedure_size":12,"/rva":254215,"/size":12,"/vaddr":6442705159,"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$1"}
-{"/procedure_size":32,"/rva":341441,"/size":32,"/vaddr":6442792385,"@id":"`std::vector<unsigned char,std::allocator<unsigned char> >::resize'::`1'::catch$0"}
+{"/procedure_size":16,"/rva":359007,"/size":16,"/vaddr":6442809951,"@id":"`CD3D12Device::~CD3D12Device'::`1'::dtor$4"}
+{"/procedure_size":12,"/rva":254231,"/size":12,"/vaddr":6442705175,"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$1"}
+{"/procedure_size":32,"/rva":340657,"/size":32,"/vaddr":6442791601,"@id":"`std::vector<unsigned char,std::allocator<unsigned char> >::resize'::`1'::catch$0"}

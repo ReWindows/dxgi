@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":221712,"/size":32,"@id":"??$EqualDMF@$03@@YA_NAEBVCDXGIModeDesc@@0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":240512,"/size":144,"@id":"?CloserDMF@?$CCloserDMF@$01@@UEBA_NAEBVCDXGIModeDesc@@0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":294592,"/size":72,"@id":"?GetGammaCaps@CD3D12Device@@UEAAJPEAUDXGI_GAMMA_CONTROL_CAPABILITIES@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":320608,"/size":320,"@id":"?GetMatrixTransform@CDXGISwapChain@@UEAAJPEAUDXGI_MATRIX_3X2_F@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":334768,"/size":256,"@id":"?SetHardwareProtection@CDXGISwapChain@@UEAAJH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":358991,"/size":16,"@id":"`CD3D12Device::~CD3D12Device'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":136716,"/size":27,"@id":"`CompatString'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":131699,"/size":12,"@id":"`StereoModuleData::EvalAvailability'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":273747,"/size":37,"@id":"`std::basic_string<char,std::char_traits<char>,std::allocator<char> >::_Copy'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":221728,"/size":32,"@id":"??$EqualDMF@$03@@YA_NAEBVCDXGIModeDesc@@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":240528,"/size":144,"@id":"?CloserDMF@?$CCloserDMF@$01@@UEBA_NAEBVCDXGIModeDesc@@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":294784,"/size":72,"@id":"?GetGammaCaps@CD3D12Device@@UEAAJPEAUDXGI_GAMMA_CONTROL_CAPABILITIES@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":319824,"/size":320,"@id":"?GetMatrixTransform@CDXGISwapChain@@UEAAJPEAUDXGI_MATRIX_3X2_F@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":333984,"/size":256,"@id":"?SetHardwareProtection@CDXGISwapChain@@UEAAJH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":358975,"/size":16,"@id":"`CD3D12Device::~CD3D12Device'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":136732,"/size":27,"@id":"`CompatString'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":131715,"/size":12,"@id":"`StereoModuleData::EvalAvailability'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":273715,"/size":37,"@id":"`std::basic_string<char,std::char_traits<char>,std::allocator<char> >::_Copy'::`1'::catch$0"}

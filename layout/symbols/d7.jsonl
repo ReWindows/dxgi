@@ -2,12 +2,12 @@
 {"/rva":395656,"/size":0,"/vaddr":6442846600,"@id":"??_C@_0BB@JOANDNCK@connection_reset?$AA@"}
 {"/rva":387856,"/size":0,"/vaddr":6442838800,"@id":"??_C@_0BL@JPMDOLLG@D3DKMTCreateContextVirtual?$AA@"}
 {"/rva":433128,"/size":0,"/vaddr":6442884072,"@id":"??_C@_1CE@BBKDBFBH@?$AAm?$AAu?$AAl?$AAt?$AAi?$AAP?$AAl?$AAa?$AAn?$AAe?$AAO?$AAv?$AAe?$AAr?$AAl?$AAa?$AAy?$AA?$AA@"}
-{"/rva":241472,"/size":6556,"/vaddr":6442692416,"@id":"?ConvertingRotatingStretchBltImpl@@YAXAEBUDXGI_MAPPED_RECT@@AEBUDXGI_SURFACE_DESC@@W4DXGI_MODE_ROTATION@@01PEAUIDXGIFactory@@@Z"}
-{"/rva":349904,"/size":276,"/vaddr":6442800848,"@id":"?CopyFrontBuffer@CDXGISwapPool@@UEAAJPEAUIDXGIResource@@PEAUIDXGISwapBuffer@@@Z"}
+{"/rva":241488,"/size":6556,"/vaddr":6442692432,"@id":"?ConvertingRotatingStretchBltImpl@@YAXAEBUDXGI_MAPPED_RECT@@AEBUDXGI_SURFACE_DESC@@W4DXGI_MODE_ROTATION@@01PEAUIDXGIFactory@@@Z"}
+{"/rva":349120,"/size":276,"/vaddr":6442800064,"@id":"?CopyFrontBuffer@CDXGISwapPool@@UEAAJPEAUIDXGIResource@@PEAUIDXGISwapBuffer@@@Z"}
 {"/rva":6512,"/size":32,"/vaddr":6442457456,"@id":"?GetFrameStatisticsMedia@CDXGISwapChain@@UEAAJPEAUDXGI_FRAME_STATISTICS_MEDIA@@@Z"}
-{"/rva":260780,"/size":589,"/vaddr":6442711724,"@id":"?SetPrivateDataHelper@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGIOutputDuplication@@@@IEAAJAEBU_GUID@@IPEBXI@Z"}
+{"/rva":260796,"/size":589,"/vaddr":6442711740,"@id":"?SetPrivateDataHelper@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGIOutputDuplication@@@@IEAAJAEBU_GUID@@IPEBXI@Z"}
 {"/rva":385504,"/size":0,"/vaddr":6442836448,"@id":"_GUID_ae02eedb_c735_4690_8d52_5a8dc20213aa"}
 {"/rva":434368,"/size":0,"/vaddr":6442885312,"@id":"_GUID_c0c5fda1_8899_4194_b1f6_543c6d2ed314"}
 {"/rva":381280,"/size":0,"/vaddr":6442832224,"@id":"__imp_DebugBreak"}
-{"/procedure_size":12,"/rva":134705,"/size":12,"/vaddr":6442585649,"@id":"`CDXGIFactory::EnumAdapters1'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":301765,"/size":12,"/vaddr":6442752709,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGIIndirectSwapChain>::SetPrivateDataHelper'::`1'::dtor$6"}
+{"/procedure_size":12,"/rva":134721,"/size":12,"/vaddr":6442585665,"@id":"`CDXGIFactory::EnumAdapters1'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":355445,"/size":12,"/vaddr":6442806389,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGIIndirectSwapChain>::SetPrivateDataHelper'::`1'::dtor$6"}
