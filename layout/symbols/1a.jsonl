@@ -1,12 +1,14 @@
-{"/rva":17528,"/size":0,"/vaddr":6442468472,"@id":"??4?$auto_ptr@X@std@@QEAAAEAV01@AEBV01@@Z"}
-{"/rva":208968,"/size":0,"/vaddr":6442659912,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAB@@@V?$Valid@$0IAAHAAFH@@@V?$Valid@$0IHKAAAB@@@V?$Valid@$0IHKAAAJ@@@V?$Valid@$0IHKAAAF@@@V?$Valid@$0IHKAAAH@@@V?$Valid@$0IIHKAAAF@@@V?$Valid@$0IIHKAACK@@@V?$Valid@$0IAAHAAAO@@@V?$Valid@$0IIHGABHM@@@V?$Valid@$0IIHKAAAE@@@V?$Valid@$0IIHKAACC@@@V?$Valid@$0IIHKAAAK@@@V?$Valid@$0IHKAAAK@@@V?$Valid@$0IHKAACP@@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@@@USAPIETWHelper@?1??PresentBuffer@CDXGISwapChain@@UEAAJIII@Z@@@QEAAJXZ"}
-{"/rva":108940,"/size":0,"/vaddr":6442559884,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAB@@@VNoOp@@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@@@VDXGIContractHrBase@@@@QEAAJXZ"}
-{"/rva":396080,"/size":0,"/vaddr":6442847024,"@id":"??_C@_0BE@GAOJJFPC@wrong_protocol_type?$AA@"}
-{"/rva":429528,"/size":0,"/vaddr":6442880472,"@id":"??_C@_0CI@EMEFFLNP@OsThunkDDIOpenAdapterFromGdiDisp@"}
-{"/rva":283840,"/size":480,"/vaddr":6442734784,"@id":"?CreateDecodeSwapChainForCompositionSurfaceHandle@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAXPEAUDXGI_DECODE_SWAP_CHAIN_DESC@@PEAUIDXGIResource@@PEAUIDXGIOutput@@PEAPEAUIDXGIDecodeSwapChain@@@Z"}
-{"/rva":265028,"/size":504,"/vaddr":6442715972,"@id":"?SQMProfileEvent@@YAXKK@Z"}
-{"/rva":301292,"/size":0,"/vaddr":6442752236,"@id":"?SetPrivateDataHelper@?$CDXGIUseCountedObjectImpl@UILockOwner@@UIDXGIIndirectSwapChain@@@@IEAAJAEBU_GUID@@IPEBXI@Z"}
-{"/rva":38028,"/size":0,"/vaddr":6442488972,"@id":"?erase@?$vector@UCDXGIEnumeratedMode@@V?$allocator@UCDXGIEnumeratedMode@@@std@@@std@@QEAA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@UCDXGIEnumeratedMode@@@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@UCDXGIEnumeratedMode@@@std@@@std@@@2@0@Z"}
-{"/procedure_size":255,"/rva":71996,"/size":255,"/vaddr":6442522940,"@id":"CDXGISwapChain::DestroyBackBuffers"}
-{"/procedure_size":152,"/rva":24560,"/size":152,"/vaddr":6442475504,"@id":"DXCapture::IsCaptureEnabled<long __cdecl(_GUID const & __ptr64,void * __ptr64 * __ptr64)>"}
-{"/procedure_size":19,"/rva":136653,"/size":19,"/vaddr":6442587597,"@id":"`CLazyModule::CLazyModule'::`1'::dtor$4"}
+{"/rva":112836,"/size":0,"/vaddr":6442563780,"@id":"??4?$auto_ptr@X@std@@QEAAAEAV01@AEBV01@@Z"}
+{"/rva":315936,"/size":120,"/vaddr":6442766880,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAB@@@V?$Valid@$0IAAHAAFH@@@V?$Valid@$0IHKAAAB@@@V?$Valid@$0IHKAAAJ@@@V?$Valid@$0IHKAAAF@@@V?$Valid@$0IHKAAAH@@@V?$Valid@$0IIHKAAAF@@@V?$Valid@$0IIHKAACK@@@V?$Valid@$0IAAHAAAO@@@V?$Valid@$0IIHGABHM@@@V?$Valid@$0IIHKAAAE@@@V?$Valid@$0IIHKAACC@@@V?$Valid@$0IIHKAAAK@@@V?$Valid@$0IHKAAAK@@@V?$Valid@$0IHKAACP@@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@@@USAPIETWHelper@?1??PresentBuffer@CDXGISwapChain@@UEAAJIII@Z@@@QEAAJXZ"}
+{"/rva":12352,"/size":0,"/vaddr":6442463296,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAB@@@VNoOp@@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@@@VDXGIContractHrBase@@@@QEAAJXZ"}
+{"/rva":408448,"/size":0,"/vaddr":6442859392,"@id":"??_C@_0BE@GAOJJFPC@wrong_protocol_type?$AA@"}
+{"/rva":442984,"/size":0,"/vaddr":6442893928,"@id":"??_C@_0CI@EMEFFLNP@OsThunkDDIOpenAdapterFromGdiDisp@"}
+{"/rva":294800,"/size":480,"/vaddr":6442745744,"@id":"?CreateDecodeSwapChainForCompositionSurfaceHandle@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAXPEAUDXGI_DECODE_SWAP_CHAIN_DESC@@PEAUIDXGIResource@@PEAUIDXGIOutput@@PEAPEAUIDXGIDecodeSwapChain@@@Z"}
+{"/rva":276916,"/size":504,"/vaddr":6442727860,"@id":"?SQMProfileEvent@@YAXKK@Z"}
+{"/rva":360060,"/size":0,"/vaddr":6442811004,"@id":"?SetPrivateDataHelper@?$CDXGIUseCountedObjectImpl@UILockOwner@@UIDXGIIndirectSwapChain@@@@IEAAJAEBU_GUID@@IPEBXI@Z"}
+{"/rva":37676,"/size":0,"/vaddr":6442488620,"@id":"?erase@?$vector@UCDXGIEnumeratedMode@@V?$allocator@UCDXGIEnumeratedMode@@@std@@@std@@QEAA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@UCDXGIEnumeratedMode@@@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@UCDXGIEnumeratedMode@@@std@@@std@@@2@0@Z"}
+{"/procedure_size":307,"/rva":73568,"/size":307,"/vaddr":6442524512,"@id":"CDXGISwapChain::DestroyBackBuffers"}
+{"/procedure_size":152,"/rva":22448,"/size":152,"/vaddr":6442473392,"@id":"DXCapture::IsCaptureEnabled<long __cdecl(_GUID const & __ptr64,void * __ptr64 * __ptr64)>"}
+{"/procedure_size":37,"/rva":232560,"/size":37,"/vaddr":6442683504,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIOutput5>::SetPrivateDataHelper'::`1'::catch$1"}
+{"/procedure_size":12,"/rva":147634,"/size":12,"/vaddr":6442598578,"@id":"`CDXGISwapChain::UnbindFromDwm'::`1'::dtor$2"}
+{"/procedure_size":19,"/rva":150133,"/size":19,"/vaddr":6442601077,"@id":"`CLazyModule::CLazyModule'::`1'::dtor$4"}

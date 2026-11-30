@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 76 member(s).
+// Reconstructed from dxgi.dll by Windissect. 77 member(s).
 class CDXGIFactory {
 public:
     // Category: Method | Source: PDB Internal
@@ -16,6 +16,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?CreateDecodeSwapChainForCompositionSurfaceHandle@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAXPEAUDXGI_DECODE_SWAP_CHAIN_DESC@@PEAUIDXGIResource@@PEAUIDXGIOutput@@PEAPEAUIDXGIDecodeSwapChain@@@Z
     virtual long CreateDecodeSwapChainForCompositionSurfaceHandle(IUnknown *, void *, DXGI_DECODE_SWAP_CHAIN_DESC *, IDXGIResource *, IDXGIOutput *, IDXGIDecodeSwapChain * *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?CreateDisplaySwapChainInternal@CDXGIFactory@@QEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC_INTERNAL@@PEAVCDXGIOutput@@AEBU_GUID@@PEAPEAX@Z
+    long CreateDisplaySwapChainInternal(IUnknown *, DXGI_SWAP_CHAIN_DESC_INTERNAL *, CDXGIOutput *, _GUID const &, void * *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?CreateIndirectSwapChain@CDXGIFactory@@UEAAJPEAUIDXGIDevice@@KPEAPEAUIDXGIResource@@PEAXW4DXGI_INTERNAL_INDIRECT_SWAP_CHAIN_FLAG@@PEBU_SECURITY_ATTRIBUTES@@KPEBGPEAPEAXPEAPEAUIDXGIIndirectSwapChain@@@Z
     virtual long CreateIndirectSwapChain(IDXGIDevice *, unsigned long, IDXGIResource * *, void *, int, _SECURITY_ATTRIBUTES const *, unsigned long, unsigned short const *, void * *, IDXGIIndirectSwapChain * *);
@@ -106,6 +109,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?Initialize@CDXGIFactory@@QEAAJI@Z
     long Initialize(unsigned int);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?InsertSwapChain@CDXGIFactory@@QEAAXPEAVCDXGISwapChain@@@Z
+    void InsertSwapChain(CDXGISwapChain *);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsCurrent@CDXGIFactory@@UEAAHXZ
     virtual int IsCurrent();
@@ -163,6 +169,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?RemoveAdapter@CDXGIFactory@@QEAAXPEAVCDXGIAdapter@@@Z
     void RemoveAdapter(CDXGIAdapter *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?SampleAdapters@CDXGIFactory@@QEAAJXZ
+    long SampleAdapters();
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?SetPrivateData@CDXGIFactory@@UEAAJAEBU_GUID@@IPEBX@Z
     virtual long SetPrivateData(_GUID const &, unsigned int, void const *);
@@ -172,6 +181,9 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?SetStereoEnabled@CDXGIFactory@@UEAAXH@Z
     virtual void SetStereoEnabled(int);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?SwapChainDeath@CDXGIFactory@@SAXPEAV1@PEAVCDXGISwapChain@@@Z
+    static void SwapChainDeath(CDXGIFactory *, CDXGISwapChain *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?TakeLock@CDXGIFactory@@UEAAXXZ
     virtual void TakeLock();
@@ -203,15 +215,6 @@ protected:
     // Category: Method | Source: PDB Internal
     // Symbol: ?CreateSwapChainValidate@CDXGIFactory@@IEAAXPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC_INTERNAL@@PEAVCDXGIOutput@@_NPEAPEAX@Z
     void CreateSwapChainValidate(IUnknown *, DXGI_SWAP_CHAIN_DESC_INTERNAL *, CDXGIOutput *, bool, void * *);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?InsertSwapChain@CDXGIFactory@@IEAAXPEAVCDXGISwapChain@@@Z
-    void InsertSwapChain(CDXGISwapChain *);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?SampleAdapters@CDXGIFactory@@IEAAJXZ
-    long SampleAdapters();
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?SwapChainDeath@CDXGIFactory@@KAXPEAV1@PEAVCDXGISwapChain@@@Z
-    static void SwapChainDeath(CDXGIFactory *, CDXGISwapChain *);
 private:
     // Category: Method | Source: PDB Internal
     // Symbol: ?AdjustEnumForHybrid@CDXGIFactory@@AEAAXXZ

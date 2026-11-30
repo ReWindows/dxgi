@@ -1,7 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":305956,"/size":68,"@id":"??4?$CComPtrEx@VCDXGIOutput@@@@QEAAPEAVCDXGIOutput@@PEAV1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34480,"/size":674,"@id":"?GetDesc@CDXGIOutput@@UEAAJPEAUDXGI_OUTPUT_DWM_DESC@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":212448,"/size":405,"@id":"?GetFrameMetaData@CDXGIOutputDuplication@@AEAAJIPEAXPEAIW4_D3DKMT_OUTPUTDUPL_METADATATYPE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33240,"/size":283,"@id":"?TakeRef@CDXGIOutput@@QEAAXAEBUSOutputDesc@@PEAVCDXGIAdapter@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":286105,"/size":12,"@id":"`CDXGIFactory::CreateSoftwareAdapter'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":137559,"/size":12,"@id":"`CDXGISwapChain::SetFullscreenState'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":240133,"/size":16,"@id":"`CSourceBitsExistingDXGISurface::~CSourceBitsExistingDXGISurface'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":315800,"/size":68,"@id":"??4?$CComPtrEx@VCDXGIOutput@@@@QEAAPEAVCDXGIOutput@@PEAV1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34160,"/size":674,"@id":"?GetDesc@CDXGIOutput@@UEAAJPEAUDXGI_OUTPUT_DWM_DESC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32936,"/size":303,"@id":"?TakeRef@CDXGIOutput@@QEAAXAEBUSOutputDesc@@PEAVCDXGIAdapter@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":142994,"/size":12,"@id":"`CDXGIFactory::CreateSoftwareAdapter'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":148606,"/size":12,"@id":"`CDXGISwapChain::SetFullscreenState'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":252445,"/size":16,"@id":"`CSourceBitsExistingDXGISurface::~CSourceBitsExistingDXGISurface'::`1'::dtor$2"}

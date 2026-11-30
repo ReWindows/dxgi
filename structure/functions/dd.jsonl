@@ -1,2 +1,3 @@
 {"@id":"?GetDeviceAdapter@CDXGIFactory@@QEAA?AV?$CComPtr@VCDXGIAdapter@@@ATL@@PEAUIUnknown@@@Z","symbol_ids":["?GetDeviceAdapter@CDXGIFactory@@QEAA?AV?$CComPtr@VCDXGIAdapter@@@ATL@@PEAUIUnknown@@@Z","CDXGIFactory::GetDeviceAdapter"]}
 {"@id":"Template_pqqqqqq","symbol_ids":["Template_pqqqqqq"]}
+{"@id":"`CDXGIOutputDuplication::Initialize'::`1'::dtor$5","symbol_ids":["`CDXGIOutputDuplication::Initialize'::`1'::dtor$5"]}

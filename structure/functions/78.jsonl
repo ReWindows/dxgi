@@ -1,5 +1,4 @@
-{"@id":"??1CommandListWrapper@@QEAA@XZ","symbol_ids":["??1CommandListWrapper@@QEAA@XZ"]}
 {"@id":"??_ECSourceBitsDIBSection@@UEAAPEAXI@Z","symbol_ids":["??_ECSourceBitsDIBSection@@UEAAPEAXI@Z","??_GCSourceBitsDIBSection@@UEAAPEAXI@Z"]}
-{"@id":"?AddRef@?$CDXGIIUnknownNotifier@VCDXGISwapChain@@VCDXGIFactory@@@@UEAAKXZ","symbol_ids":["?AddRef@?$CDXGIIUnknownNotifier@VCDXGISwapChain@@VCDXGIFactory@@@@UEAAKXZ","?AddRef@?$CDXGIIUnknownNotifier@XVCDXGIOutput@@@@UEAAKXZ"]}
+{"@id":"?AddRef@?$CDXGIIUnknownNotifier@VCDXGISwapChain@@VCDXGIFactory@@@@UEAAKXZ","symbol_ids":["?AddRef@?$CDXGIIUnknownNotifier@VCDXGISwapChain@@VCDXGIFactory@@@@UEAAKXZ","?AddRef@?$CDXGIIUnknownNotifier@XVCDXGIOutput@@@@UEAAKXZ","?AddRef@InterfaceAndModuleRef@@UEAAKXZ"]}
 {"@id":"?ClosestMatch@CClosestMMHelper@@QEBA?AUCDXGIEnumeratedMode@@XZ","symbol_ids":["?ClosestMatch@CClosestMMHelper@@QEBA?AUCDXGIEnumeratedMode@@XZ"]}
 {"@id":"__security_init_cookie","symbol_ids":["__security_init_cookie"]}

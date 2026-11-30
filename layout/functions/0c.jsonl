@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":285088,"/size":143,"@id":"?CreateInstance@?$TComObject@VCD3D12Device@@@@SAXAEBUTConstructorArgs@CD3D12Device@@PEAX1AEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":375920,"/size":32,"@id":"?GetGlobalMetaData@CDXGIIndirectSwapChain@@UEAAJIPEAXPEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":219272,"/size":56,"@id":"?InlineIsEqualUnknown@ATL@@YAHAEBU_GUID@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":108032,"/size":131,"@id":"?UpgradeSwapEffect@@YA?AW4DXGI_SWAP_EFFECT@@AEBUDXGI_SWAP_CHAIN_DESC_INTERNAL@@V?$CComPtr@VCDXGIAdapter@@@ATL@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":296304,"/size":143,"@id":"?CreateInstance@?$TComObject@VCD3D12Device@@@@SAXAEBUTConstructorArgs@CD3D12Device@@PEAX1AEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":382848,"/size":32,"@id":"?GetGlobalMetaData@CDXGIIndirectSwapChain@@UEAAJIPEAXPEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":231528,"/size":56,"@id":"?InlineIsEqualUnknown@ATL@@YAHAEBU_GUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":109716,"/size":131,"@id":"?UpgradeSwapEffect@@YA?AW4DXGI_SWAP_EFFECT@@AEBUDXGI_SWAP_CHAIN_DESC_INTERNAL@@V?$CComPtr@VCDXGIAdapter@@@ATL@@@Z"}

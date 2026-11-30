@@ -1,5 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":359248,"/size":100,"@id":"??1CommandListWrapper@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":240464,"/size":112,"@id":"??_ECSourceBitsDIBSection@@UEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":127888,"/size":16,"@id":"?AddRef@?$CDXGIIUnknownNotifier@VCDXGISwapChain@@VCDXGIFactory@@@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":241116,"/size":44,"@id":"?ClosestMatch@CClosestMMHelper@@QEBA?AUCDXGIEnumeratedMode@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":123140,"/size":214,"@id":"__security_init_cookie"}
+{"/cfg_edges":[],"/instructions":[],"/rva":252768,"/size":112,"@id":"??_ECSourceBitsDIBSection@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":140608,"/size":16,"@id":"?AddRef@?$CDXGIIUnknownNotifier@VCDXGISwapChain@@VCDXGIFactory@@@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":253420,"/size":44,"@id":"?ClosestMatch@CClosestMMHelper@@QEBA?AUCDXGIEnumeratedMode@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":135844,"/size":214,"@id":"__security_init_cookie"}

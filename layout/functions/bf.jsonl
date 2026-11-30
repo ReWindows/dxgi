@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":237120,"/size":196,"@id":"??0CETWEvent_IDXGIOutput_GetFrameStatistics@@QEAA@PEAXPEBUDXGI_FRAME_STATISTICS@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":112496,"/size":152,"@id":"??0CPrepWin32Sentinel@CDXGISwapChain@@QEAA@PEAV1@PEAVCDXGIOutput@@PEBUDXGI_MODE_DESC1@@PEAUCDXGIEnumeratedMode@@II_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":98712,"/size":27,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAHAAFH@@@V?$Valid@$0IAAHAAAO@@@V?$Valid@$0IIHKAAAB@@@V?$Valid@$0IIHKAAAF@@@V?$Valid@$0IIHGABHM@@@V?$Valid@$0IIHLAAAC@@@V?$Valid@$0IIHKAACC@@@V?$Valid@$0IIHGAIGK@@@V?$Valid@$0IIHGAIHK@@@V?$Valid@$0IIHKAACF@@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@@@VDXGIContractHrBase@@@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":309660,"/size":196,"@id":"?CheckTokenForXboxCapability@@YAJPEAXW4_XboxCapability@@PEAH2@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":127472,"/size":16,"@id":"?GetDevice@?$CDXGIDeviceSubObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter3@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":55156,"/size":52,"@id":"?IsMultiSession0@@YAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":127648,"/size":16,"@id":"?Rotation@CSourceBitsExistingDXGISurface@@UEAA?AW4DXGI_MODE_ROTATION@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":78172,"/size":252,"@id":"?ScenarioResizeBuffers@CDXGISwapChain@@IEAAJIPEBIPEBQEAUIUnknown@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":371810,"/size":12,"@id":"`CDXGIIndirectSwapChain::CDXGIIndirectSwapChain'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":216414,"/size":76,"@id":"`CDXGIOutputDuplication::ReleaseFrame'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":136618,"/size":16,"@id":"`CLazyModule::CLazyModule'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":278205,"/size":12,"@id":"`std::_Make_heap<SAdapterDesc * __ptr64,__int64,SAdapterDesc>'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":249148,"/size":196,"@id":"??0CETWEvent_IDXGIOutput_GetFrameStatistics@@QEAA@PEAXPEBUDXGI_FRAME_STATISTICS@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":115636,"/size":152,"@id":"??0CPrepWin32Sentinel@CDXGISwapChain@@QEAA@PEAV1@PEAVCDXGIOutput@@PEBUDXGI_MODE_DESC1@@PEAUCDXGIEnumeratedMode@@II_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":107668,"/size":27,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAHAAFH@@@V?$Valid@$0IAAHAAAO@@@V?$Valid@$0IIHKAAAB@@@V?$Valid@$0IIHKAAAF@@@V?$Valid@$0IIHGABHM@@@V?$Valid@$0IIHLAAAC@@@V?$Valid@$0IIHKAACC@@@V?$Valid@$0IIHGAIGK@@@V?$Valid@$0IIHGAIHK@@@V?$Valid@$0IIHKAACF@@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@@@VDXGIContractHrBase@@@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":320004,"/size":200,"@id":"?CheckTokenForXboxCapability@@YAJPEAXW4_XboxCapability@@PEAH2@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":140208,"/size":16,"@id":"?GetDevice@?$CDXGIDeviceSubObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter3@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":53460,"/size":52,"@id":"?IsMultiSession0@@YAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":140384,"/size":16,"@id":"?Rotation@CSourceBitsExistingDXGISurface@@UEAA?AW4DXGI_MODE_ROTATION@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":80772,"/size":254,"@id":"?ScenarioResizeBuffers@CDXGISwapChain@@IEAAJIPEBIPEBQEAUIUnknown@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":379240,"/size":12,"@id":"`CDXGIIndirectSwapChain::CDXGIIndirectSwapChain'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":227828,"/size":69,"@id":"`CDXGIOutputDuplication::ReleaseFrame'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":150098,"/size":16,"@id":"`CLazyModule::CLazyModule'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":289873,"/size":12,"@id":"`std::_Make_heap<SAdapterDesc * __ptr64,__int64,SAdapterDesc>'::`1'::dtor$0"}

@@ -5,6 +5,7 @@
 {"@id":"?CreateHybridFSSurfaces@CDXGISwapChain@@AEAAJIIAEAUBACK_BUFFER_DESC@@AEAVCDDI_PRIMARY_DESC@@@Z","symbol_ids":["?CreateHybridFSSurfaces@CDXGISwapChain@@AEAAJIIAEAUBACK_BUFFER_DESC@@AEAVCDDI_PRIMARY_DESC@@@Z"]}
 {"@id":"?OnAltEnter@CDXGIFactory@@QEAAXXZ","symbol_ids":["?OnAltEnter@CDXGIFactory@@QEAAXXZ"]}
 {"@id":"?PresentFlipToken@CDXGISwapPool@@QEAAJPEAUIDXGIResource@@_KAEBU_D3DKMT_FLIPMODEL_PRESENTHISTORYTOKEN@@_NPEBU_D3DKMT_SCATTERBLT@@@Z","symbol_ids":["?PresentFlipToken@CDXGISwapPool@@QEAAJPEAUIDXGIResource@@_KAEBU_D3DKMT_FLIPMODEL_PRESENTHISTORYTOKEN@@_NPEBU_D3DKMT_SCATTERBLT@@@Z"]}
+{"@id":"?QueryInterface@InterfaceAndModuleRef@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@InterfaceAndModuleRef@@UEAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?_Insert_n@?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@IEAA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@USAdapterDesc@@@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@USAdapterDesc@@@std@@@std@@@2@_KAEBUSAdapterDesc@@@Z","symbol_ids":["?_Insert_n@?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@IEAA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@USAdapterDesc@@@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@USAdapterDesc@@@std@@@std@@@2@_KAEBUSAdapterDesc@@@Z"]}
 {"@id":"?make@float16@@SA?AV1@PEBM@Z","symbol_ids":["?make@float16@@SA?AV1@PEBM@Z"]}
 {"@id":"DllMain","symbol_ids":["DllMain"]}

@@ -1,8 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":251248,"/size":96,"@id":"?GetDisplayModeList1@CDXGIOutput@@UEAAJW4DXGI_FORMAT@@IPEAIPEAUDXGI_MODE_DESC1@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":129856,"/size":16,"@id":"?Release@?$CUseCountedObject@VCD3D12Resource@@@@WBA@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":129520,"/size":16,"@id":"?SetPrivateData@CDXGISwapPool@@WCI@EAAJAEBU_GUID@@IPEBX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":124848,"/size":32,"@id":"__imp_load_GetWindowDisplayAffinity"}
-{"/cfg_edges":[],"/instructions":[],"/rva":286117,"/size":12,"@id":"`CDXGIFactory::CreateSoftwareAdapter'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":352055,"/size":37,"@id":"`CDXGIFactory::CreateSwapPoolInternal'::`1'::catch$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":355908,"/size":40,"@id":"`CDXGISwapPool::SyncPresent'::`1'::catch$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":278529,"/size":12,"@id":"`std::_Med3<SAdapterDesc * __ptr64>'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":363784,"/size":116,"@id":"??0SPerQueueTypeData@CD3D12Device@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":263728,"/size":96,"@id":"?GetDisplayModeList1@CDXGIOutput@@UEAAJW4DXGI_FORMAT@@IPEAIPEAUDXGI_MODE_DESC1@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":141472,"/size":16,"@id":"?Release@?$CComObject@VCDXGIAdapter@@@ATL@@WEEA@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":142560,"/size":16,"@id":"?Release@?$CUseCountedObject@VCD3D12Resource@@@@WBA@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":142256,"/size":16,"@id":"?SetPrivateData@CDXGISwapPool@@WCI@EAAJAEBU_GUID@@IPEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":137552,"/size":32,"@id":"__imp_load_GetWindowDisplayAffinity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":143006,"/size":12,"@id":"`CDXGIFactory::CreateSoftwareAdapter'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":356535,"/size":37,"@id":"`CDXGIFactory::CreateSwapPoolInternal'::`1'::catch$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":361188,"/size":40,"@id":"`CDXGISwapPool::SyncPresent'::`1'::catch$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":290197,"/size":12,"@id":"`std::_Med3<SAdapterDesc * __ptr64>'::`1'::dtor$1"}

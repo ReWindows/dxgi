@@ -1,5 +1,6 @@
 {"@id":"??$copy@PEAGV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@G@std@@@std@@@std@@@std@@YA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@G@std@@@std@@@0@PEAG0V10@@Z","symbol_ids":["??$copy@PEAGV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@G@std@@@std@@@std@@@std@@YA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@G@std@@@std@@@0@PEAG0V10@@Z"]}
 {"@id":"??0length_error@std@@QEAA@PEBD@Z","symbol_ids":["??0length_error@std@@QEAA@PEBD@Z","??0out_of_range@std@@QEAA@PEBD@Z"]}
+{"@id":"?CreateInstance@?$CComObject@VCDXGI2Enumeration@@@ATL@@SAJPEAPEAV12@@Z","symbol_ids":["?CreateInstance@?$CComObject@VCDXGI2Enumeration@@@ATL@@SAJPEAPEAV12@@Z"]}
 {"@id":"?CreateSurfaceInternal@CD3D12Device@@UEAAJPEAUIDXGISwapChainInternal@@PEAUIUseCounted2@@PEAUIDXGISwapBufferInternal@@PEBUDXGI_SURFACE_DESC@@IIIIPEAXPEAPEAUIDXGIResource@@@Z","symbol_ids":["?CreateSurfaceInternal@CD3D12Device@@UEAAJPEAUIDXGISwapChainInternal@@PEAUIUseCounted2@@PEAUIDXGISwapBufferInternal@@PEBUDXGI_SURFACE_DESC@@IIIIPEAXPEAPEAUIDXGIResource@@@Z"]}
 {"@id":"?GetCompositionSurface@CDXGISwapChain@@WBA@EAAJPEAPEAX@Z","symbol_ids":["?GetCompositionSurface@CDXGISwapChain@@WBA@EAAJPEAPEAX@Z"]}
 {"@id":"?GetTargetRect@CDXGISwapChain@@UEAAJPEAUtagRECT@@@Z","symbol_ids":["?GetTargetRect@CDXGISwapChain@@UEAAJPEAUtagRECT@@@Z"]}

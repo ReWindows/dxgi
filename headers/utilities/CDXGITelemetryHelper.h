@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 12 member(s).
+// Reconstructed from dxgi.dll by Windissect. 11 member(s).
 class CDXGITelemetryHelper {
 public:
     // Category: Ctor | Source: PDB Internal
@@ -34,9 +34,6 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?LogResizeBuffersFullscreenProxyModeEvent@CDXGITelemetryHelper@@QEAAXPEAUDXGI_SWAP_CHAIN_DESC_INTERNAL@@PEAUIDXGIResource@@@Z
     void LogResizeBuffersFullscreenProxyModeEvent(DXGI_SWAP_CHAIN_DESC_INTERNAL *, IDXGIResource *);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?LogSetRotationEvent@CDXGITelemetryHelper@@QEAAXW4DXGI_MODE_ROTATION@@@Z
-    void LogSetRotationEvent(int);
 private:
     // Category: Method | Source: PDB Internal
     // Symbol: ?LogCreateSwapChainEvent_Worker@CDXGITelemetryHelper@@AEAAXPEAUDXGI_SWAP_CHAIN_DESC_INTERNAL@@_NJW4DXGI_TLM_CREATE_SWAP_CHAIN_API@@@Z

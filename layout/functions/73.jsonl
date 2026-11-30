@@ -1,6 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":227508,"/size":176,"@id":"??$StretchScanline@$0BM@$0FJ@@@YAXPEAEII0II@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":346144,"/size":208,"@id":"?RegisterOcclusionStatusWindow@CDXGIFactory@@UEAAJPEAUHWND__@@IPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":123568,"/size":32,"@id":"__imp_load_ConvertStringSecurityDescriptorToSecurityDescriptorW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":239007,"/size":12,"@id":"`ATL::CComObject<CDXGIOutputDuplication>::~CComObject<CDXGIOutputDuplication>'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":134871,"/size":55,"@id":"`CDXGIFactory::EnumAdapters1'::`1'::catch$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":136826,"/size":32,"@id":"`std::_List_buy<CDXGIFactory * __ptr64,std::allocator<CDXGIFactory * __ptr64> >::_Buynode<CDXGIFactory * __ptr64 const & __ptr64>'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":239764,"/size":176,"@id":"??$StretchScanline@$0BM@$0FJ@@@YAXPEAEII0II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":71412,"/size":117,"@id":"?InsertSwapChain@CDXGIFactory@@QEAAXPEAVCDXGISwapChain@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":350640,"/size":192,"@id":"?RegisterOcclusionStatusWindow@CDXGIFactory@@UEAAJPEAUHWND__@@IPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":136272,"/size":32,"@id":"__imp_load_ConvertStringSecurityDescriptorToSecurityDescriptorW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":251008,"/size":12,"@id":"`ATL::CComObject<CDXGIOutputDuplication>::~CComObject<CDXGIOutputDuplication>'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":147271,"/size":55,"@id":"`CDXGIFactory::EnumAdapters1'::`1'::catch$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":150273,"/size":32,"@id":"`std::_List_buy<CDXGIFactory * __ptr64,std::allocator<CDXGIFactory * __ptr64> >::_Buynode<CDXGIFactory * __ptr64 const & __ptr64>'::`1'::catch$0"}

@@ -20,8 +20,8 @@ public:
     // Symbol: ?MaximizedWindowedModeFullscreenEnabledForGameDVR@CModule@@QEBA_NPEAVCDXGIAdapter@@@Z
     bool MaximizedWindowedModeFullscreenEnabledForGameDVR(CDXGIAdapter *) const;
     // Category: Method | Source: PDB Internal
-    // Symbol: ?RecordJournal@CModule@@QEAAXIPEBD_N@Z
-    void RecordJournal(unsigned int, char const *, bool);
+    // Symbol: ?RecordJournalImpl@CModule@@QEAAXIPEBD_N@Z
+    void RecordJournalImpl(unsigned int, char const *, bool);
     // Category: Method | Source: PDB Internal
     // Symbol: ?SDKLoadLibraryW@CModule@@QEAAPEAUHINSTANCE__@@PEBG@Z
     HINSTANCE__* SDKLoadLibraryW(unsigned short const *);

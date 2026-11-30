@@ -3,6 +3,7 @@
 {"@id":"?AdjustEnumForHybrid@CDXGIFactory@@AEAAXXZ","symbol_ids":["?AdjustEnumForHybrid@CDXGIFactory@@AEAAXXZ","CDXGIFactory::AdjustEnumForHybrid"]}
 {"@id":"?GetKernelContextHandle@CDXGILightweightDevice@@UEAAPEAXXZ","symbol_ids":["?GetKernelContextHandle@CDXGILightweightDevice@@UEAAPEAXXZ"]}
 {"@id":"?IsCompatibleWithDevice@@YA_NPEAUIUnknown@@PEAUIDXGIDeviceSubObject@@@Z","symbol_ids":["?IsCompatibleWithDevice@@YA_NPEAUIUnknown@@PEAUIDXGIDeviceSubObject@@@Z"]}
+{"@id":"?NodeIndexFromQueue@@YAIPEAUID3D12CommandQueue@@@Z","symbol_ids":["?NodeIndexFromQueue@@YAIPEAUID3D12CommandQueue@@@Z"]}
 {"@id":"?copy@?$char_traits@D@std@@SAPEADPEADPEBD_K@Z","symbol_ids":["?copy@?$char_traits@D@std@@SAPEADPEADPEBD_K@Z"]}
 {"@id":"__imp_load_BindCompositionSurface","symbol_ids":["__imp_load_BindCompositionSurface"]}
 {"@id":"`CDXGIFactory::SampleAdapters'::`1'::dtor$1","symbol_ids":["`CDXGIFactory::SampleAdapters'::`1'::dtor$1"]}

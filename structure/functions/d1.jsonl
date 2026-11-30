@@ -4,4 +4,5 @@
 {"@id":"?EvaluatePathCandidate@@YA?AW4PATH_CANDIDATE_EVALUATION@@PEBD0PEA_K@Z","symbol_ids":["?EvaluatePathCandidate@@YA?AW4PATH_CANDIDATE_EVALUATION@@PEBD0PEA_K@Z"]}
 {"@id":"?GetDesc@CDXGIBaseAdapter@@UEAAJPEAUDXGI_ADAPTER_DESC@@@Z","symbol_ids":["?GetDesc@CDXGIBaseAdapter@@UEAAJPEAUDXGI_ADAPTER_DESC@@@Z","CDXGIBaseAdapter::GetDesc"]}
 {"@id":"?SetGamma@CDXGIOutput@@IEAAJI@Z","symbol_ids":["?SetGamma@CDXGIOutput@@IEAAJI@Z"]}
+{"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIOutput5>::SetPrivateDataHelper'::`1'::dtor$0","symbol_ids":["`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIOutput5>::SetPrivateDataHelper'::`1'::dtor$0"]}
 {"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$3","symbol_ids":["`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$3"]}

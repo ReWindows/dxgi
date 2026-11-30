@@ -2,7 +2,6 @@
 {"@id":"??_E_Generic_error_category@std@@UEAAPEAXI@Z","symbol_ids":["??_E_Generic_error_category@std@@UEAAPEAXI@Z","??_E_Iostream_error_category@std@@UEAAPEAXI@Z","??_E_System_error_category@std@@UEAAPEAXI@Z","??_Eerror_category@std@@UEAAPEAXI@Z","??_G_Generic_error_category@std@@UEAAPEAXI@Z","??_G_Iostream_error_category@std@@UEAAPEAXI@Z","??_G_System_error_category@std@@UEAAPEAXI@Z","??_Gerror_category@std@@UEAAPEAXI@Z"]}
 {"@id":"?D3DFMT_To_DXGIFMT@@YA?AW4DXGI_FORMAT@@W4_D3DFORMAT@@@Z","symbol_ids":["?D3DFMT_To_DXGIFMT@@YA?AW4DXGI_FORMAT@@W4_D3DFORMAT@@@Z"]}
 {"@id":"?IsXBOX@CD3D12Device@@UEAAHXZ","symbol_ids":["?IsXBOX@CD3D12Device@@UEAAHXZ"]}
-{"@id":"?RecordJournal@CModule@@QEAAXIPEBD_N@Z","symbol_ids":["?RecordJournal@CModule@@QEAAXIPEBD_N@Z","CModule::RecordJournal"]}
 {"@id":"?Release@?$CComObject@VCDXGIOutputDuplication@@@ATL@@UEAAKXZ","symbol_ids":["?Release@?$CComObject@VCDXGIOutputDuplication@@@ATL@@UEAAKXZ"]}
 {"@id":"?SetBltRedirected@CDXGISwapChain@@IEAAX_N@Z","symbol_ids":["?SetBltRedirected@CDXGISwapChain@@IEAAX_N@Z"]}
 {"@id":"`CDXGISwapChain::FinalConstruct'::`1'::dtor$3","symbol_ids":["`CDXGISwapChain::FinalConstruct'::`1'::dtor$3"]}

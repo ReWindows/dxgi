@@ -1,18 +1,19 @@
-{"/rva":225120,"/size":156,"/vaddr":6442676064,"@id":"??$StretchScanline@$09$0FL@@@YAXPEAEII0II@Z"}
-{"/rva":232164,"/size":284,"/vaddr":6442683108,"@id":"??$StretchScanline@$0FL@$0FJ@@@YAXPEAEII0II@Z"}
-{"/rva":436224,"/size":0,"/vaddr":6442887168,"@id":"??_C@_0BA@GKHFJEFC@R16G16_TYPELESS?$AA@"}
-{"/rva":436832,"/size":0,"/vaddr":6442887776,"@id":"??_C@_0N@BMGOLIEC@BC1_TYPELESS?$AA@"}
-{"/rva":257640,"/size":357,"/vaddr":6442708584,"@id":"?GetOwnerDevice@CDXGIOutput@@AEAAJPEAPEAUIDXGIDeviceInternal3@@PEAPEAUILockOwner@@@Z"}
-{"/rva":128304,"/size":16,"/vaddr":6442579248,"@id":"?GetParent@CDXGISwapChain@@WDA@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":425624,"/size":0,"/vaddr":6442876568,"@id":"IDXGIFactory_CreateSwapChain_Start"}
-{"/rva":388912,"/size":0,"/vaddr":6442839856,"@id":"_GUID_9b7e4c0f_342c_4106_a19f_4f2704f689f0"}
-{"/rva":430872,"/size":0,"/vaddr":6442881816,"@id":"_GUID_d7bb651f_832f_41cb_8bb5_1180ccc21d6a"}
-{"/rva":382632,"/size":0,"/vaddr":6442833576,"@id":"__imp_EtwEventWriteNoRegistration"}
-{"/rva":382096,"/size":0,"/vaddr":6442833040,"@id":"__imp_GetFileVersionInfoExW"}
-{"/rva":380968,"/size":0,"/vaddr":6442831912,"@id":"__imp_SystemParametersInfoA"}
-{"/rva":382856,"/size":0,"/vaddr":6442833800,"@id":"__xi_a"}
-{"/procedure_size":16,"/rva":220225,"/size":16,"/vaddr":6442671169,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIOutput4>::SetPrivateDataHelper'::`1'::dtor$7"}
-{"/procedure_size":12,"/rva":261273,"/size":12,"/vaddr":6442712217,"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIFactory4>::SetPrivateDataHelper'::`1'::dtor$0"}
-{"/procedure_size":37,"/rva":258701,"/size":37,"/vaddr":6442709645,"@id":"`CDXGIOutput::ModifyGammaControl'::`1'::catch$0"}
-{"/procedure_size":37,"/rva":301984,"/size":37,"/vaddr":6442752928,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGIIndirectSwapChain>::SetPrivateDataHelper'::`1'::catch$1"}
-{"/procedure_size":12,"/rva":280099,"/size":12,"/vaddr":6442731043,"@id":"`std::_Unguarded_partition<SAdapterDesc * __ptr64>'::`1'::dtor$3"}
+{"/rva":237220,"/size":156,"/vaddr":6442688164,"@id":"??$StretchScanline@$09$0FL@@@YAXPEAEII0II@Z"}
+{"/rva":240728,"/size":272,"/vaddr":6442691672,"@id":"??$StretchScanline@$0FL@$0FJ@@@YAXPEAEII0II@Z"}
+{"/rva":413128,"/size":0,"/vaddr":6442864072,"@id":"??_7CDXGKernelEnumeration@@6B@"}
+{"/rva":449696,"/size":0,"/vaddr":6442900640,"@id":"??_C@_0BA@GKHFJEFC@R16G16_TYPELESS?$AA@"}
+{"/rva":450304,"/size":0,"/vaddr":6442901248,"@id":"??_C@_0N@BMGOLIEC@BC1_TYPELESS?$AA@"}
+{"/rva":270104,"/size":357,"/vaddr":6442721048,"@id":"?GetOwnerDevice@CDXGIOutput@@AEAAJPEAPEAUIDXGIDeviceInternal3@@PEAPEAUILockOwner@@@Z"}
+{"/rva":141040,"/size":16,"/vaddr":6442591984,"@id":"?GetParent@CDXGISwapChain@@WDA@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/procedure_size":139,"/rva":21584,"/size":139,"/vaddr":6442472528,"@id":"CDXGIIUnknownNotifier<CDXGISwapChain,CDXGIFactory>::Release"}
+{"/rva":438872,"/size":0,"/vaddr":6442889816,"@id":"IDXGIFactory_CreateSwapChain_Start"}
+{"/rva":401440,"/size":0,"/vaddr":6442852384,"@id":"_GUID_9b7e4c0f_342c_4106_a19f_4f2704f689f0"}
+{"/rva":444320,"/size":0,"/vaddr":6442895264,"@id":"_GUID_d7bb651f_832f_41cb_8bb5_1180ccc21d6a"}
+{"/rva":394920,"/size":0,"/vaddr":6442845864,"@id":"__imp_EtwEventWriteNoRegistration"}
+{"/rva":394384,"/size":0,"/vaddr":6442845328,"@id":"__imp_GetFileVersionInfoExW"}
+{"/rva":393256,"/size":0,"/vaddr":6442844200,"@id":"__imp_SystemParametersInfoA"}
+{"/rva":395144,"/size":0,"/vaddr":6442846088,"@id":"__xi_a"}
+{"/procedure_size":12,"/rva":385497,"/size":12,"/vaddr":6442836441,"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIFactory4>::SetPrivateDataHelper'::`1'::dtor$0"}
+{"/procedure_size":37,"/rva":271197,"/size":37,"/vaddr":6442722141,"@id":"`CDXGIOutput::ModifyGammaControl'::`1'::catch$0"}
+{"/procedure_size":37,"/rva":360752,"/size":37,"/vaddr":6442811696,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGIIndirectSwapChain>::SetPrivateDataHelper'::`1'::catch$1"}
+{"/procedure_size":12,"/rva":291767,"/size":12,"/vaddr":6442742711,"@id":"`std::_Unguarded_partition<SAdapterDesc * __ptr64>'::`1'::dtor$3"}

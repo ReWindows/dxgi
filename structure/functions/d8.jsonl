@@ -4,3 +4,4 @@
 {"@id":"?Release@?$CMTUseCountedObject@VCDXGISwapChain@@@@WEI@EAAKXZ","symbol_ids":["?Release@?$CMTUseCountedObject@VCDXGISwapChain@@@@WEI@EAAKXZ"]}
 {"@id":"?_Grow_to@?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@IEBA_K_K@Z","symbol_ids":["?_Grow_to@?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@IEBA_K_K@Z"]}
 {"@id":"__imp_load_ConvertStringSidToSidW","symbol_ids":["__imp_load_ConvertStringSidToSidW"]}
+{"@id":"`CDXGIOutput::DuplicateOutput1'::`1'::catch$0","symbol_ids":["`CDXGIOutput::DuplicateOutput1'::`1'::catch$0"]}

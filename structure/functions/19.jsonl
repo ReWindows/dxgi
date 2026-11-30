@@ -1,5 +1,5 @@
 {"@id":"??1SafeHANDLE@@QEAA@XZ","symbol_ids":["??1SafeHANDLE@@QEAA@XZ"]}
-{"@id":"?Retrieve@CPrivateData@@QEBAXPEAX@Z","symbol_ids":["?Retrieve@CPrivateData@@QEBAXPEAX@Z","CPrivateData::Retrieve"]}
+{"@id":"?Retrieve@CPrivateData@@QEBAXPEAX@Z","symbol_ids":["?Retrieve@CPrivateData@@QEBAXPEAX@Z"]}
 {"@id":"?_Reserve@?$vector@U_D3DKMT_SCATTERBLT@@V?$allocator@U_D3DKMT_SCATTERBLT@@@std@@@std@@IEAAX_K@Z","symbol_ids":["?_Reserve@?$vector@U_D3DKMT_SCATTERBLT@@V?$allocator@U_D3DKMT_SCATTERBLT@@@std@@@std@@IEAAX_K@Z"]}
 {"@id":"`CSourceBitsExistingDXGISurface::~CSourceBitsExistingDXGISurface'::`1'::dtor$1","symbol_ids":["`CSourceBitsExistingDXGISurface::~CSourceBitsExistingDXGISurface'::`1'::dtor$1"]}
 {"@id":"`std::vector<unsigned __int64,std::allocator<unsigned __int64> >::resize'::`1'::catch$0","symbol_ids":["`std::vector<unsigned __int64,std::allocator<unsigned __int64> >::resize'::`1'::catch$0"]}

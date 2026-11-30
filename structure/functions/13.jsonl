@@ -9,5 +9,6 @@
 {"@id":"?IsValidWindowMessage@NotificationRecord@NotificationRegistry@@QEBA_NXZ","symbol_ids":["?IsValidWindowMessage@NotificationRecord@NotificationRegistry@@QEBA_NXZ"]}
 {"@id":"?QIXAML@CDXGISwapChain@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z","symbol_ids":["?QIXAML@CDXGISwapChain@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z"]}
 {"@id":"?_Tidy@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAX_N_K@Z","symbol_ids":["?_Tidy@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAX_N_K@Z","std::basic_string<char,std::char_traits<char>,std::allocator<char> >::_Tidy"]}
+{"@id":"?push_back@?$vector@UCDXGIEnumeratedMode@@V?$allocator@UCDXGIEnumeratedMode@@@std@@@std@@QEAAXAEBUCDXGIEnumeratedMode@@@Z","symbol_ids":["?push_back@?$vector@UCDXGIEnumeratedMode@@V?$allocator@UCDXGIEnumeratedMode@@@std@@@std@@QEAAXAEBUCDXGIEnumeratedMode@@@Z","std::vector<CDXGIEnumeratedMode,std::allocator<CDXGIEnumeratedMode> >::push_back"]}
 {"@id":"`CDXGIAdapter::RegisterVideoMemoryBudgetChangeNotificationEvent'::`1'::catch$0","symbol_ids":["`CDXGIAdapter::RegisterVideoMemoryBudgetChangeNotificationEvent'::`1'::catch$0"]}
 {"@id":"`CUseCountedObject<CD3D12Resource>::CreateInstance'::`1'::dtor$2","symbol_ids":["`CUseCountedObject<CD3D12Resource>::CreateInstance'::`1'::dtor$2"]}

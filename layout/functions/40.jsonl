@@ -1,10 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":372364,"/size":56,"@id":"??1?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGILightweightDevice@@@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":209344,"/size":16,"@id":"??1?$pair@U_GUID@@VCPrivateData@@@std@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":239340,"/size":104,"@id":"??1CETWEvent_IDXGIOutput_GetFrameStatistics@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":128352,"/size":16,"@id":"?GetPrivateData@CDXGISwapChain@@WDI@EAAJAEBU_GUID@@PEAIPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":111824,"/size":103,"@id":"?PrepUser@CPrepWin32Sentinel@CDXGISwapChain@@AEAAJAEBUDXGI_OUTPUT_DESC@@PEBVCDXGIModeDesc@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":128704,"/size":16,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChain@@@@WFI@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":126936,"/size":88,"@id":"IsShell_IsLockedPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":138177,"/size":84,"@id":"__DllMainCRTStartup$filt$5"}
-{"/cfg_edges":[],"/instructions":[],"/rva":374035,"/size":12,"@id":"`CDXGIIndirectSwapChain::Create'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":131258,"/size":38,"@id":"`std::make_pair<_GUID const & __ptr64,CPrivateData>'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":219548,"/size":56,"@id":"??1?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGILightweightDevice@@@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":218648,"/size":16,"@id":"??1?$pair@U_GUID@@VCPrivateData@@@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":251652,"/size":104,"@id":"??1CETWEvent_IDXGIOutput_GetFrameStatistics@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":329568,"/size":48,"@id":"?GetFrameStatisticsPartner@CDXGISwapChain@@UEAAJPEAUDXGI_FRAME_STATISTICS_PARTNER@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":141088,"/size":16,"@id":"?GetPrivateData@CDXGISwapChain@@WDI@EAAJAEBU_GUID@@PEAIPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":114964,"/size":103,"@id":"?PrepUser@CPrepWin32Sentinel@CDXGISwapChain@@AEAAJAEBUDXGI_OUTPUT_DESC@@PEBVCDXGIModeDesc@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":141440,"/size":16,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChain@@@@WFI@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":139672,"/size":88,"@id":"IsShell_IsLockedPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":151710,"/size":84,"@id":"__DllMainCRTStartup$filt$5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":371432,"/size":12,"@id":"`CD3D12Device::EnsureChildDevice'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":381146,"/size":12,"@id":"`CDXGIIndirectSwapChain::Create'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":143967,"/size":38,"@id":"`std::make_pair<_GUID const & __ptr64,CPrivateData>'::`1'::dtor$1"}

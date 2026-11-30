@@ -1,6 +1,8 @@
+{"@id":"??_EInterfaceAndModuleRef@@UEAAPEAXI@Z","symbol_ids":["??_EInterfaceAndModuleRef@@UEAAPEAXI@Z","??_GInterfaceAndModuleRef@@UEAAPEAXI@Z"]}
 {"@id":"?FlipHybridPrimary@CDXGISwapChain@@AEAAJPEAUIDXGIResource@@IPEAU_D3DKMT_PRESENT@@@Z","symbol_ids":["?FlipHybridPrimary@CDXGISwapChain@@AEAAJPEAUIDXGIResource@@IPEAU_D3DKMT_PRESENT@@@Z"]}
 {"@id":"?InternalGetAdapterDesc@CDXGIBaseAdapter@@QEAAAEBUSAdapterDesc@@XZ","symbol_ids":["?InternalGetAdapterDesc@CDXGIBaseAdapter@@QEAAAEBUSAdapterDesc@@XZ"]}
 {"@id":"?QIFactory@CDXGIFactory@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z","symbol_ids":["?QIFactory@CDXGIFactory@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z","CDXGIFactory::QIFactory"]}
 {"@id":"`CDXGIFactory::CreateSwapChainImpl'::`1'::dtor$5","symbol_ids":["`CDXGIFactory::CreateSwapChainImpl'::`1'::dtor$5"]}
+{"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIOutput5>::SetPrivateDataHelper'::`1'::catch$0","symbol_ids":["`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIOutput5>::SetPrivateDataHelper'::`1'::catch$0"]}
 {"@id":"`CDXGISwapPool::PresentBlits'::`1'::dtor$2","symbol_ids":["`CDXGISwapPool::PresentBlits'::`1'::dtor$2"]}
 {"@id":"`CMTUseCountedObject<CDXGISwapChain>::CreateInstance'::`1'::dtor$2","symbol_ids":["`CMTUseCountedObject<CDXGISwapChain>::CreateInstance'::`1'::dtor$2"]}

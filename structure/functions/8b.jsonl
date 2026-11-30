@@ -1,6 +1,5 @@
 {"@id":"??0CETWEvent_IDXGIOutput_GetGammaControl@@QEAA@PEAXPEBUDXGI_GAMMA_CONTROL@@@Z","symbol_ids":["??0CETWEvent_IDXGIOutput_GetGammaControl@@QEAA@PEAXPEBUDXGI_GAMMA_CONTROL@@@Z"]}
-{"@id":"?AddRef@?$CComObject@VCDXGIAdapter@@@ATL@@UEAAKXZ","symbol_ids":["?AddRef@?$CComObject@VCDXGIAdapter@@@ATL@@UEAAKXZ","?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@UEAAKXZ","?AddRef@?$CComObject@VCDXGILightweightDevice@@@ATL@@UEAAKXZ","?AddRef@?$CComObject@VCDXGIOutput@@@ATL@@UEAAKXZ","?AddRef@?$CComObject@VCDXGIOutputDuplication@@@ATL@@UEAAKXZ","?AddRef@?$TComObject@VCD3D12Device@@@@UEAAKXZ"]}
 {"@id":"?_Syserror_map@std@@YAPEBDH@Z","symbol_ids":["?_Syserror_map@std@@YAPEBDH@Z"]}
-{"@id":"`CD3D12Device::PresentExtended'::`1'::dtor$3","symbol_ids":["`CD3D12Device::PresentExtended'::`1'::dtor$3"]}
 {"@id":"`CDXGISwapChain::GetFrameStatisticsCore'::`1'::dtor$1","symbol_ids":["`CDXGISwapChain::GetFrameStatisticsCore'::`1'::dtor$1"]}
 {"@id":"`CDXGISwapChain::InitDirectFlip'::`1'::dtor$0","symbol_ids":["`CDXGISwapChain::InitDirectFlip'::`1'::dtor$0"]}
+{"@id":"`CreateDXGIFactoryActualImpl2'::`1'::dtor$2","symbol_ids":["`CreateDXGIFactoryActualImpl2'::`1'::dtor$2"]}

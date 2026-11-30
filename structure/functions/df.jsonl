@@ -1,3 +1,4 @@
+{"@id":"??0CDXGIOutputDuplication@@QEAA@XZ","symbol_ids":["??0CDXGIOutputDuplication@@QEAA@XZ"]}
 {"@id":"?GetSourceRect@CDXGISwapChain@@UEAAJPEAUtagRECT@@@Z","symbol_ids":["?GetSourceRect@CDXGISwapChain@@UEAAJPEAUtagRECT@@@Z"]}
 {"@id":"?LogCreateSwapChainEvent@CDXGITelemetryHelper@@QEAAXPEBUDXGI_SWAP_CHAIN_DESC@@PEAPEAUIDXGISwapChain@@J@Z","symbol_ids":["?LogCreateSwapChainEvent@CDXGITelemetryHelper@@QEAAXPEBUDXGI_SWAP_CHAIN_DESC@@PEAPEAUIDXGISwapChain@@J@Z"]}
 {"@id":"?Present@CDXGISwapPool@@UEAAJIPEBQEAUIDXGISwapBuffer@@I0PEBUtagPOINT@@0PEBUtagRECT@@@Z","symbol_ids":["?Present@CDXGISwapPool@@UEAAJIPEBQEAUIDXGISwapBuffer@@I0PEBUtagPOINT@@0PEBUtagRECT@@@Z"]}
@@ -5,5 +6,5 @@
 {"@id":"Template_ppD4","symbol_ids":["Template_ppD4"]}
 {"@id":"__DllMainCRTStartup$filt$7","symbol_ids":["__DllMainCRTStartup$filt$7"]}
 {"@id":"__imp_load_SelectObject","symbol_ids":["__imp_load_SelectObject"]}
-{"@id":"`CD3D12Device::~CD3D12Device'::`1'::dtor$6","symbol_ids":["`CD3D12Device::~CD3D12Device'::`1'::dtor$6"]}
+{"@id":"`CDXGISwapChain::PresentImplCore'::`1'::dtor$10","symbol_ids":["`CDXGISwapChain::PresentImplCore'::`1'::dtor$10"]}
 {"@id":"`std::_List_buy<std::pair<SGuid const ,CPrivateData>,std::allocator<std::pair<SGuid const ,CPrivateData> > >::_Buynode<std::pair<_GUID,CPrivateData> >'::`1'::catch$0","symbol_ids":["`std::_List_buy<std::pair<SGuid const ,CPrivateData>,std::allocator<std::pair<SGuid const ,CPrivateData> > >::_Buynode<std::pair<_GUID,CPrivateData> >'::`1'::catch$0"]}

@@ -1,5 +1,6 @@
 {"@id":"?AtlComPtrAssign@ATL@@YAPEAUIUnknown@@PEAPEAU2@PEAU2@@Z","symbol_ids":["?AtlComPtrAssign@ATL@@YAPEAUIUnknown@@PEAPEAU2@PEAU2@@Z"]}
 {"@id":"?Init@CComCriticalSection@ATL@@QEAAJXZ","symbol_ids":["?Init@CComCriticalSection@ATL@@QEAAJXZ"]}
+{"@id":"?Initialize@CDXGIOutputDuplication@@QEAAJPEAUIUnknown@@PEAVCDXGIBaseAdapter@@PEAVCDXGIOutput@@AEBUDXGI_OUTDUPL_DESC@@IPEBW4DXGI_FORMAT@@I@Z","symbol_ids":["?Initialize@CDXGIOutputDuplication@@QEAAJPEAUIUnknown@@PEAVCDXGIBaseAdapter@@PEAVCDXGIOutput@@AEBUDXGI_OUTDUPL_DESC@@IPEBW4DXGI_FORMAT@@I@Z"]}
 {"@id":"?Rotation@CSourceBits@@UEAA?AW4DXGI_MODE_ROTATION@@XZ","symbol_ids":["?Rotation@CSourceBits@@UEAA?AW4DXGI_MODE_ROTATION@@XZ"]}
 {"@id":"Template_ptttq","symbol_ids":["Template_ptttq"]}
 {"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::catch$1","symbol_ids":["`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::catch$1"]}

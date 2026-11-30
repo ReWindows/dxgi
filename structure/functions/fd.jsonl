@@ -7,6 +7,7 @@
 {"@id":"?CreatePresentViaGdiTempSurface@CDXGISwapChain@@AEAAXXZ","symbol_ids":["?CreatePresentViaGdiTempSurface@CDXGISwapChain@@AEAAXXZ"]}
 {"@id":"?Map@CSourceBitsDIBSection@@UEAAXIPEAUDXGI_MAPPED_RECT@@@Z","symbol_ids":["?Map@CSourceBitsDIBSection@@UEAAXIPEAUDXGI_MAPPED_RECT@@@Z"]}
 {"@id":"?Release@?$CMTUseCountedObject@VCDXGISwapChain@@@@WFI@EAAKXZ","symbol_ids":["?Release@?$CMTUseCountedObject@VCDXGISwapChain@@@@WFI@EAAKXZ"]}
+{"@id":"?SetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput5@@@@UEAAJAEBU_GUID@@IPEBX@Z","symbol_ids":["?SetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput5@@@@UEAAJAEBU_GUID@@IPEBX@Z"]}
 {"@id":"?TakeLock@?$CLockedIndirectFactoryChild@VCDXGIAdapter@@@@UEAAXXZ","symbol_ids":["?TakeLock@?$CLockedIndirectFactoryChild@VCDXGIAdapter@@@@UEAAXXZ","CLockedIndirectFactoryChild<CDXGIAdapter>::TakeLock"]}
 {"@id":"?TransitionBackBuffer0ForProtection@CDXGISwapChain@@QEAAJXZ","symbol_ids":["?TransitionBackBuffer0ForProtection@CDXGISwapChain@@QEAAJXZ"]}
 {"@id":"__imp_load_DwmpDxUpdateWindowSharedSurface","symbol_ids":["__imp_load_DwmpDxUpdateWindowSharedSurface"]}

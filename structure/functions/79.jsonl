@@ -6,4 +6,5 @@
 {"@id":"Template_q","symbol_ids":["Template_q"]}
 {"@id":"__imp_load_IsWindowVisible","symbol_ids":["__imp_load_IsWindowVisible"]}
 {"@id":"`CD3D12Device::CreateSurfaceInternalExtended'::`1'::catch$1","symbol_ids":["`CD3D12Device::CreateSurfaceInternalExtended'::`1'::catch$1"]}
+{"@id":"`CDXGISwapChain::DestroyBackBuffers'::`1'::dtor$3","symbol_ids":["`CDXGISwapChain::DestroyBackBuffers'::`1'::dtor$3"]}
 {"@id":"`CDXGISwapChain::~CDXGISwapChain'::`1'::dtor$5","symbol_ids":["`CDXGISwapChain::~CDXGISwapChain'::`1'::dtor$5"]}

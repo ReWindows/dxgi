@@ -7,3 +7,4 @@
 {"@id":"`CDXGIFactory::MakeWindowAssociation'::`1'::dtor$2","symbol_ids":["`CDXGIFactory::MakeWindowAssociation'::`1'::dtor$2"]}
 {"@id":"`std::_Tree_alloc<0,std::_Tree_base_types<std::pair<_LUID const ,bool>,std::allocator<std::pair<_LUID const ,bool> > > >::_Buyheadnode'::`1'::catch$0","symbol_ids":["`std::_Tree_alloc<0,std::_Tree_base_types<std::pair<_LUID const ,bool>,std::allocator<std::pair<_LUID const ,bool> > > >::_Buyheadnode'::`1'::catch$0"]}
 {"@id":"`std::vector<_D3DKMT_ADAPTERINFO,std::allocator<_D3DKMT_ADAPTERINFO> >::resize'::`1'::catch$0","symbol_ids":["`std::vector<_D3DKMT_ADAPTERINFO,std::allocator<_D3DKMT_ADAPTERINFO> >::resize'::`1'::catch$0"]}
+{"@id":"`std::vector<std::pair<unsigned int,SOutputDesc>,std::allocator<std::pair<unsigned int,SOutputDesc> > >::_Reallocate'::`1'::catch$0","symbol_ids":["`std::vector<std::pair<unsigned int,SOutputDesc>,std::allocator<std::pair<unsigned int,SOutputDesc> > >::_Reallocate'::`1'::catch$0"]}

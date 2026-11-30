@@ -1,2 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":65296,"/size":396,"@id":"?GetDeviceAdapter@CDXGIFactory@@QEAA?AV?$CComPtr@VCDXGIAdapter@@@ATL@@PEAUIUnknown@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":343740,"/size":208,"@id":"Template_pqqqqqq"}
+{"/cfg_edges":[],"/instructions":[],"/rva":67296,"/size":396,"@id":"?GetDeviceAdapter@CDXGIFactory@@QEAA?AV?$CComPtr@VCDXGIAdapter@@@ATL@@PEAUIUnknown@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":348256,"/size":208,"@id":"Template_pqqqqqq"}
+{"/cfg_edges":[],"/instructions":[],"/rva":226254,"/size":12,"@id":"`CDXGIOutputDuplication::Initialize'::`1'::dtor$5"}

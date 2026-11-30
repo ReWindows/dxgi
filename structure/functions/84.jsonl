@@ -10,3 +10,4 @@
 {"@id":"`CDXGIOutput::FindClosestMatchingModeImpl'::`1'::dtor$1","symbol_ids":["`CDXGIOutput::FindClosestMatchingModeImpl'::`1'::dtor$1"]}
 {"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$6","symbol_ids":["`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$6"]}
 {"@id":"`CDXGISwapChain::FlipHybridPrimary'::`1'::dtor$0","symbol_ids":["`CDXGISwapChain::FlipHybridPrimary'::`1'::dtor$0"]}
+{"@id":"`CDXGISwapChain::HybridInfo::~HybridInfo'::`1'::dtor$6","symbol_ids":["`CDXGISwapChain::HybridInfo::~HybridInfo'::`1'::dtor$6"]}

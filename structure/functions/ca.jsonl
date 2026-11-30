@@ -1,6 +1,6 @@
 {"@id":"??$Sample@$0FH@@@YAXPEAEPEAM@Z","symbol_ids":["??$Sample@$0FH@@@YAXPEAEPEAM@Z","??$Sample@$0FL@@@YAXPEAEPEAM@Z"]}
 {"@id":"??0CD3DX11ON12_RESOURCE_DESC_FROM11@@QEAA@AEBUD3D11_TEXTURE2D_DESC@@@Z","symbol_ids":["??0CD3DX11ON12_RESOURCE_DESC_FROM11@@QEAA@AEBUD3D11_TEXTURE2D_DESC@@@Z"]}
-{"@id":"??1HybridInfo@CDXGISwapChain@@QEAA@XZ","symbol_ids":["??1HybridInfo@CDXGISwapChain@@QEAA@XZ","CDXGISwapChain::HybridInfo::~HybridInfo"]}
+{"@id":"??1HybridInfo@CDXGISwapChain@@QEAA@XZ","symbol_ids":["??1HybridInfo@CDXGISwapChain@@QEAA@XZ"]}
 {"@id":"?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WFA@EAAKXZ","symbol_ids":["?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WFA@EAAKXZ"]}
 {"@id":"?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WGA@EAAKXZ","symbol_ids":["?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WGA@EAAKXZ"]}
 {"@id":"?CheckDxgiDebugDll@@YAXXZ","symbol_ids":["?CheckDxgiDebugDll@@YAXXZ"]}

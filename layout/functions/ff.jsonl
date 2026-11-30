@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":348236,"/size":632,"@id":"??0CDXGISwapPool@@QEAA@AEBUTConstructorArgs@0@PEAUILockOwner@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":349388,"/size":28,"@id":"??1SwapPoolConstructorGuard@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25032,"/size":83,"@id":"?DeInit@StereoModuleData@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":352304,"/size":96,"@id":"?GetParent@CDXGISwapPool@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":129376,"/size":16,"@id":"?GetPrivateData@CDXGISwapChain@@WCI@EAAJAEBU_GUID@@PEAIPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":219212,"/size":27,"@id":"`CDXGIBaseAdapter::GetUMDDeviceSize'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":299701,"/size":12,"@id":"`CDXGIFactory::OnPrintScreen'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":136295,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$12"}
-{"/cfg_edges":[],"/instructions":[],"/rva":293841,"/size":12,"@id":"`FullscreenWatchdogThreadWorker'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":130179,"/size":32,"@id":"`std::vector<_D3DKMT_ADAPTERINFO,std::allocator<_D3DKMT_ADAPTERINFO> >::_Reallocate'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":352812,"/size":632,"@id":"??0CDXGISwapPool@@QEAA@AEBUTConstructorArgs@0@PEAUILockOwner@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":353964,"/size":28,"@id":"??1SwapPoolConstructorGuard@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":120808,"/size":83,"@id":"?DeInit@StereoModuleData@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":356768,"/size":96,"@id":"?GetParent@CDXGISwapPool@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":142128,"/size":16,"@id":"?GetPrivateData@CDXGISwapChain@@WCI@EAAJAEBU_GUID@@PEAIPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":231468,"/size":27,"@id":"`CDXGIBaseAdapter::GetUMDDeviceSize'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":310117,"/size":12,"@id":"`CDXGIFactory::OnPrintScreen'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149232,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$12"}
+{"/cfg_edges":[],"/instructions":[],"/rva":303905,"/size":12,"@id":"`FullscreenWatchdogThreadWorker'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":150634,"/size":32,"@id":"`std::vector<_D3DKMT_ADAPTERINFO,std::allocator<_D3DKMT_ADAPTERINFO> >::_Reallocate'::`1'::catch$0"}

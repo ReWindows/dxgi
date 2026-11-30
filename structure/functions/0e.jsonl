@@ -1,7 +1,6 @@
 {"@id":"??$EqualDMF@$01@@YA_NAEBVCDXGIModeDesc@@0@Z","symbol_ids":["??$EqualDMF@$01@@YA_NAEBVCDXGIModeDesc@@0@Z"]}
 {"@id":"?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WHA@EAAKXZ","symbol_ids":["?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WHA@EAAKXZ"]}
 {"@id":"?HardwareContentProtectionTeardownCallback@@YAJU_WNF_STATE_NAME@@KPEAU_WNF_TYPE_ID@@PEAXPEBXK@Z","symbol_ids":["?HardwareContentProtectionTeardownCallback@@YAJU_WNF_STATE_NAME@@KPEAU_WNF_TYPE_ID@@PEAXPEBXK@Z"]}
-{"@id":"?InitCommandList@CD3D12Device@@AEAAXXZ","symbol_ids":["?InitCommandList@CD3D12Device@@AEAAXXZ"]}
 {"@id":"?OpenKernelHandle@CDXGIAdapter@@UEAAJPEAPEAX@Z","symbol_ids":["?OpenKernelHandle@CDXGIAdapter@@UEAAJPEAPEAX@Z","CDXGIAdapter::OpenKernelHandle"]}
 {"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$1","symbol_ids":["`CDXGIFactory::CDXGIFactory'::`1'::dtor$1"]}
 {"@id":"`CDXGIFactory::CreateSwapChainForHwndImpl'::`1'::dtor$4","symbol_ids":["`CDXGIFactory::CreateSwapChainForHwndImpl'::`1'::dtor$4"]}

@@ -4,6 +4,7 @@
 {"@id":"?GetContainedOutputHwnd@@YAJPEAUHWND__@@PEAVCDXGIFactory@@PEAUIUnknown@@PEAPEAUIDXGIOutput@@@Z","symbol_ids":["?GetContainedOutputHwnd@@YAJPEAUHWND__@@PEAVCDXGIFactory@@PEAUIUnknown@@PEAPEAUIDXGIOutput@@@Z"]}
 {"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGISwapPool@@@@W7EAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@?$CMTUseCountedObject@VCDXGISwapPool@@@@W7EAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?Release@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@W7EAAKXZ","symbol_ids":["?Release@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@W7EAAKXZ"]}
+{"@id":"?Release@InterfaceAndModuleRef@@UEAAKXZ","symbol_ids":["?Release@InterfaceAndModuleRef@@UEAAKXZ"]}
 {"@id":"?Unlock@?$CComCritSecLock@VCComCriticalSection@ATL@@@ATL@@QEAAXXZ","symbol_ids":["?Unlock@?$CComCritSecLock@VCComCriticalSection@ATL@@@ATL@@QEAAXXZ"]}
 {"@id":"__imp_load_CreateDCW","symbol_ids":["__imp_load_CreateDCW"]}
 {"@id":"`CDXGISwapChain::ScenarioResizeTarget'::`1'::dtor$5","symbol_ids":["`CDXGISwapChain::ScenarioResizeTarget'::`1'::dtor$5"]}

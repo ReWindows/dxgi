@@ -1,14 +1,14 @@
-{"/rva":227684,"/size":0,"/vaddr":6442678628,"@id":"??$StretchScanline@$0FH@$0FF@@@YAXPEAEII0II@Z"}
-{"/rva":17512,"/size":0,"/vaddr":6442468456,"@id":"??1?$auto_ptr@X@std@@QEAA@XZ"}
-{"/rva":240248,"/size":104,"/vaddr":6442691192,"@id":"??R?$unary_negate@V?$binder2nd@V?$pointer_to_binary_function@VCDXGIModeDesc@@V1@_NP6A_NAEBV1@0@Z@std@@@std@@@std@@QEBA_NAEBVCDXGIModeDesc@@@Z"}
-{"/rva":386128,"/size":0,"/vaddr":6442837072,"@id":"??_C@_1EM@HAHCIFAE@?$AAD?$AAX?$AAG?$AA?3?$AAP?$AAC?$AAI?$AA_?$AAV?$AAE?$AAN?$AA_?$AA?$CF?$AA0?$AA4?$AAX?$AA?$CG?$AAD?$AAE?$AAV?$AA_?$AA?$CF?$AA0?$AA4?$AAX?$AA?$CG?$AAS?$AAU?$AAB?$AAS?$AAY?$AAS@"}
-{"/rva":70752,"/size":24,"/vaddr":6442521696,"@id":"?QueryInterface@?$CComObject@VCDXGIAdapter@@@ATL@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":426296,"/size":0,"/vaddr":6442877240,"@id":"IDXGISwapChain_GetFrameLatencyWaitableObject_Start"}
-{"/rva":509896,"/size":0,"/vaddr":6442960840,"@id":"__hmod__ext_ms_win_rtcore_ntuser_dpi_l1_1_0_dll"}
-{"/rva":381896,"/size":0,"/vaddr":6442832840,"@id":"__imp_AcquireSRWLockShared"}
-{"/rva":382656,"/size":0,"/vaddr":6442833600,"@id":"__imp_RtlIsCriticalSectionLockedByThread"}
-{"/procedure_size":12,"/rva":313069,"/size":12,"/vaddr":6442764013,"@id":"`CDXGISwapChain::CreateHybridFSSurfaces'::`1'::dtor$1"}
-{"/procedure_size":12,"/rva":271513,"/size":12,"/vaddr":6442722457,"@id":"`CModule::SDKLoadLibraryW'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":293940,"/size":12,"/vaddr":6442744884,"@id":"`FullscreenWatchdogThreadWorker'::`1'::dtor$3"}
-{"/procedure_size":12,"/rva":258243,"/size":12,"/vaddr":6442709187,"@id":"`IsCompatibleWithDevice'::`1'::dtor$1"}
+{"/rva":243876,"/size":0,"/vaddr":6442694820,"@id":"??$StretchScanline@$0FH@$0FF@@@YAXPEAEII0II@Z"}
+{"/rva":112820,"/size":0,"/vaddr":6442563764,"@id":"??1?$auto_ptr@X@std@@QEAA@XZ"}
+{"/rva":252552,"/size":104,"/vaddr":6442703496,"@id":"??R?$unary_negate@V?$binder2nd@V?$pointer_to_binary_function@VCDXGIModeDesc@@V1@_NP6A_NAEBV1@0@Z@std@@@std@@@std@@QEBA_NAEBVCDXGIModeDesc@@@Z"}
+{"/rva":398256,"/size":0,"/vaddr":6442849200,"@id":"??_C@_1EM@HAHCIFAE@?$AAD?$AAX?$AAG?$AA?3?$AAP?$AAC?$AAI?$AA_?$AAV?$AAE?$AAN?$AA_?$AA?$CF?$AA0?$AA4?$AAX?$AA?$CG?$AAD?$AAE?$AAV?$AA_?$AA?$CF?$AA0?$AA4?$AAX?$AA?$CG?$AAS?$AAU?$AAB?$AAS?$AAY?$AAS@"}
+{"/rva":72384,"/size":24,"/vaddr":6442523328,"@id":"?QueryInterface@?$CComObject@VCDXGIAdapter@@@ATL@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":439544,"/size":0,"/vaddr":6442890488,"@id":"IDXGISwapChain_GetFrameLatencyWaitableObject_Start"}
+{"/rva":526280,"/size":0,"/vaddr":6442977224,"@id":"__hmod__ext_ms_win_rtcore_ntuser_dpi_l1_1_0_dll"}
+{"/rva":394168,"/size":0,"/vaddr":6442845112,"@id":"__imp_AcquireSRWLockShared"}
+{"/rva":394944,"/size":0,"/vaddr":6442845888,"@id":"__imp_RtlIsCriticalSectionLockedByThread"}
+{"/procedure_size":12,"/rva":322953,"/size":12,"/vaddr":6442773897,"@id":"`CDXGISwapChain::CreateHybridFSSurfaces'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":283165,"/size":12,"/vaddr":6442734109,"@id":"`CModule::SDKLoadLibraryW'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":304004,"/size":12,"/vaddr":6442754948,"@id":"`FullscreenWatchdogThreadWorker'::`1'::dtor$3"}
+{"/procedure_size":12,"/rva":270740,"/size":12,"/vaddr":6442721684,"@id":"`IsCompatibleWithDevice'::`1'::dtor$1"}
 {"/procedure_size":12,"/rva":4128,"/size":12,"/vaddr":6442455072,"@id":"`dynamic initializer for 'std::_Error_objects<int>::_System_object''"}

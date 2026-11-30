@@ -3,7 +3,6 @@
 {"@id":"?GetGammaCaps@CD3D12Device@@UEAAJPEAUDXGI_GAMMA_CONTROL_CAPABILITIES@@@Z","symbol_ids":["?GetGammaCaps@CD3D12Device@@UEAAJPEAUDXGI_GAMMA_CONTROL_CAPABILITIES@@@Z"]}
 {"@id":"?GetMatrixTransform@CDXGISwapChain@@UEAAJPEAUDXGI_MATRIX_3X2_F@@@Z","symbol_ids":["?GetMatrixTransform@CDXGISwapChain@@UEAAJPEAUDXGI_MATRIX_3X2_F@@@Z"]}
 {"@id":"?SetHardwareProtection@CDXGISwapChain@@UEAAJH@Z","symbol_ids":["?SetHardwareProtection@CDXGISwapChain@@UEAAJH@Z"]}
-{"@id":"`CD3D12Device::~CD3D12Device'::`1'::dtor$2","symbol_ids":["`CD3D12Device::~CD3D12Device'::`1'::dtor$2"]}
 {"@id":"`CompatString'::`1'::catch$0","symbol_ids":["`CompatString'::`1'::catch$0"]}
 {"@id":"`StereoModuleData::EvalAvailability'::`1'::dtor$1","symbol_ids":["`StereoModuleData::EvalAvailability'::`1'::dtor$1"]}
 {"@id":"`std::basic_string<char,std::char_traits<char>,std::allocator<char> >::_Copy'::`1'::catch$0","symbol_ids":["`std::basic_string<char,std::char_traits<char>,std::allocator<char> >::_Copy'::`1'::catch$0"]}

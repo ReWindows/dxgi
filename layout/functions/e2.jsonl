@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":305572,"/size":146,"@id":"??1?$AutoHDC@V?$CComPtr@UIDXGISurface1@@@ATL@@@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":305740,"/size":32,"@id":"??1AutoSecurityDescriptor@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":127712,"/size":16,"@id":"?AddRef@?$CComObject@VCDXGIAdapter@@@ATL@@WECA@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":378320,"/size":16,"@id":"?SetGlobalMetaData@CDXGIIndirectSwapChain@@UEAAJIPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":342424,"/size":468,"@id":"Template_ppqqqqqqqqqqqqqqqqq"}
-{"/cfg_edges":[],"/instructions":[],"/rva":132783,"/size":12,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIAdapter3>::SetPrivateDataHelper'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":131044,"/size":12,"@id":"`CDXGIOutput::CheckOverlaySupport'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":300327,"/size":12,"@id":"`QueryHybridDiscreteList'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":315448,"/size":146,"@id":"??1?$AutoHDC@V?$CComPtr@UIDXGISurface1@@@ATL@@@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17676,"/size":32,"@id":"??1AutoSecurityDescriptor@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7696,"/size":682,"@id":"?GetFrameStatisticsCore@CDXGISwapChain@@QEAAJPEAUDXGI_FRAME_STATISTICS@@PEAUDXGI_FRAME_STATISTICS_MEDIA@@PEAUDXGI_FRAME_STATISTICS_PARTNER@@W4FrameStatOptions@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":384672,"/size":16,"@id":"?SetGlobalMetaData@CDXGIIndirectSwapChain@@UEAAJIPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":346940,"/size":468,"@id":"Template_ppqqqqqqqqqqqqqqqqq"}
+{"/cfg_edges":[],"/instructions":[],"/rva":145085,"/size":12,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIAdapter3>::SetPrivateDataHelper'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":143429,"/size":12,"@id":"`CDXGIOutput::CheckOverlaySupport'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":310743,"/size":12,"@id":"`QueryHybridDiscreteList'::`1'::dtor$0"}

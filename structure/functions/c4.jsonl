@@ -4,4 +4,5 @@
 {"@id":"?SetRotation@CDXGISwapChain@@UEAAJW4DXGI_MODE_ROTATION@@@Z","symbol_ids":["?SetRotation@CDXGISwapChain@@UEAAJW4DXGI_MODE_ROTATION@@@Z","CDXGISwapChain::SetRotation"]}
 {"@id":"`CDXGIFactory::FinalConstruct'::`1'::dtor$0","symbol_ids":["`CDXGIFactory::FinalConstruct'::`1'::dtor$0"]}
 {"@id":"`CDXGIFactory::OnPrintScreen'::`1'::catch$0","symbol_ids":["`CDXGIFactory::OnPrintScreen'::`1'::catch$0"]}
+{"@id":"`CDXGISwapChain::ReleaseHybridFSSurfaces'::`1'::dtor$0","symbol_ids":["`CDXGISwapChain::ReleaseHybridFSSurfaces'::`1'::dtor$0"]}
 {"@id":"`dynamic initializer for 'g_CompatStringCache''","symbol_ids":["`dynamic initializer for 'g_CompatStringCache''"]}

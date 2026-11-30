@@ -4,6 +4,7 @@
 {"@id":"?OpenSharedResource1@CD3D12Device@@UEAAJPEAXAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?OpenSharedResource1@CD3D12Device@@UEAAJPEAXAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?ResizeBuffers@CDXGISwapChain@@WCI@EAAJIIIW4DXGI_FORMAT@@I@Z","symbol_ids":["?ResizeBuffers@CDXGISwapChain@@WCI@EAAJIIIW4DXGI_FORMAT@@I@Z"]}
 {"@id":"__imp_load_CreateDIBSection","symbol_ids":["__imp_load_CreateDIBSection"]}
+{"@id":"`CDXGI2Factory::CreateDisplaySwapChain'::`1'::catch$0","symbol_ids":["`CDXGI2Factory::CreateDisplaySwapChain'::`1'::catch$0"]}
 {"@id":"`CDXGIFactory::ValidateSwapChainSource'::`1'::dtor$1","symbol_ids":["`CDXGIFactory::ValidateSwapChainSource'::`1'::dtor$1"]}
 {"@id":"`CDXGIOutput::CheckOverlayColorSpaceSupport'::`1'::dtor$0","symbol_ids":["`CDXGIOutput::CheckOverlayColorSpaceSupport'::`1'::dtor$0"]}
 {"@id":"`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC1>'::`1'::dtor$0","symbol_ids":["`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC1>'::`1'::dtor$0"]}

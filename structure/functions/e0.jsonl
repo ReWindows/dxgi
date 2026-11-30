@@ -7,5 +7,6 @@
 {"@id":"`ATL::CComObject<CDXGIFactory>::CreateInstance'::`1'::catch$0","symbol_ids":["`ATL::CComObject<CDXGIFactory>::CreateInstance'::`1'::catch$0"]}
 {"@id":"`CDXGIFactory::DumpObject'::`1'::dtor$2","symbol_ids":["`CDXGIFactory::DumpObject'::`1'::dtor$2"]}
 {"@id":"`CDXGIOutput::GetDisplaySurfaceDataForDIB'::`1'::catch$0","symbol_ids":["`CDXGIOutput::GetDisplaySurfaceDataForDIB'::`1'::catch$0"]}
+{"@id":"`CDXGIOutputDuplication::Initialize'::`1'::dtor$6","symbol_ids":["`CDXGIOutputDuplication::Initialize'::`1'::dtor$6"]}
 {"@id":"`std::vector<SOutputDesc,std::allocator<SOutputDesc> >::_Reallocate'::`1'::catch$0","symbol_ids":["`std::vector<SOutputDesc,std::allocator<SOutputDesc> >::_Reallocate'::`1'::catch$0"]}
 {"@id":"atexit","symbol_ids":["atexit"]}

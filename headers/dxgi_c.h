@@ -19,8 +19,8 @@ extern "C" {
 #endif
 
 // Export: DXGIReportAdapterConfiguration (ABI unverified)
-// Export: CreateDXGIFactory (ABI unverified)
 // Export: CreateDXGIFactory2 (ABI unverified)
+// Export: CreateDXGIFactory (ABI unverified)
 // Export: CreateDXGIFactory1 (ABI unverified)
 // Export: DXGID3D10ETWRundown (ABI unverified)
 // Export: _guard_check_icall_nop (ABI unverified)

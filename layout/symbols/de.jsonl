@@ -1,15 +1,15 @@
-{"/rva":359348,"/size":60,"/vaddr":6442810292,"@id":"??1ObjectLock@CD3D12Device@@QEAA@XZ"}
-{"/rva":209104,"/size":0,"/vaddr":6442660048,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAB@@@VNoOp@@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@@@USAPIETWHelper@?1??GetLastPresentCount@CDXGISwapChain@@UEAAJPEAI@Z@@@QEAAJXZ"}
-{"/rva":432440,"/size":0,"/vaddr":6442883384,"@id":"??_C@_0BA@FHBLEDFD@?4?4?4_PROGRESSIVE?$AA@"}
-{"/rva":390360,"/size":0,"/vaddr":6442841304,"@id":"??_C@_0BL@HOPAKHIE@CreateDXGIFactoryGenerated?$AA@"}
-{"/rva":386824,"/size":0,"/vaddr":6442837768,"@id":"??_C@_0CE@DDGNOCPD@D3DKMTSetDisplayPrivateDriverFor@"}
-{"/rva":256256,"/size":464,"/vaddr":6442707200,"@id":"?GetGammaControl@CDXGIOutput@@UEAAJPEAUDXGI_GAMMA_CONTROL@@@Z"}
-{"/rva":22044,"/size":0,"/vaddr":6442472988,"@id":"?InsertNotificationRecord@NotificationRegistry@@AEAAJPEAUNotificationRecord@1@_N@Z"}
-{"/rva":300920,"/size":232,"/vaddr":6442751864,"@id":"?ReparentOutputs@@YAXPEAUSAdapterDesc@@0@Z"}
-{"/procedure_size":27,"/rva":98676,"/size":27,"/vaddr":6442549620,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,Valid<2147500034>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,DXGIContractHrBase>::operator long"}
-{"/rva":390200,"/size":0,"/vaddr":6442841144,"@id":"GUID_KMT_HANDLE"}
-{"/rva":425256,"/size":0,"/vaddr":6442876200,"@id":"IDXGIAdapter_CheckInterfaceSupport_Stop"}
-{"/rva":123088,"/size":52,"/vaddr":6442574032,"@id":"_ValidateImageBase"}
-{"/rva":420944,"/size":0,"/vaddr":6442871888,"@id":"__xmm@ffffffff80000002ffffffff80000001"}
-{"/procedure_size":12,"/rva":357040,"/size":12,"/vaddr":6442807984,"@id":"`CUseCountedObject<CD3D12Resource>::CUseCountedObject<CD3D12Resource>'::`1'::dtor$1"}
-{"/rva":382264,"/size":0,"/vaddr":6442833208,"@id":"api-ms-win-security-base-l1-2-0_NULL_THUNK_DATA"}
+{"/rva":364668,"/size":68,"/vaddr":6442815612,"@id":"??1ObjectLock@CD3D12Device@@QEAA@XZ"}
+{"/rva":218292,"/size":0,"/vaddr":6442669236,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAB@@@VNoOp@@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@@@USAPIETWHelper@?1??GetLastPresentCount@CDXGISwapChain@@UEAAJPEAI@Z@@@QEAAJXZ"}
+{"/rva":445848,"/size":0,"/vaddr":6442896792,"@id":"??_C@_0BA@FHBLEDFD@?4?4?4_PROGRESSIVE?$AA@"}
+{"/rva":401984,"/size":0,"/vaddr":6442852928,"@id":"??_C@_0BL@HOPAKHIE@CreateDXGIFactoryGenerated?$AA@"}
+{"/rva":399320,"/size":0,"/vaddr":6442850264,"@id":"??_C@_0CE@DDGNOCPD@D3DKMTSetDisplayPrivateDriverFor@"}
+{"/rva":268720,"/size":464,"/vaddr":6442719664,"@id":"?GetGammaControl@CDXGIOutput@@UEAAJPEAUDXGI_GAMMA_CONTROL@@@Z"}
+{"/rva":113660,"/size":0,"/vaddr":6442564604,"@id":"?InsertNotificationRecord@NotificationRegistry@@AEAAJPEAUNotificationRecord@1@_N@Z"}
+{"/rva":311368,"/size":232,"/vaddr":6442762312,"@id":"?ReparentOutputs@@YAXPEAUSAdapterDesc@@0@Z"}
+{"/procedure_size":27,"/rva":107736,"/size":27,"/vaddr":6442558680,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,Valid<2147500034>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,DXGIContractHrBase>::operator long"}
+{"/rva":404128,"/size":0,"/vaddr":6442855072,"@id":"GUID_KMT_HANDLE"}
+{"/rva":438520,"/size":0,"/vaddr":6442889464,"@id":"IDXGIAdapter_CheckInterfaceSupport_Stop"}
+{"/rva":135792,"/size":52,"/vaddr":6442586736,"@id":"_ValidateImageBase"}
+{"/rva":434368,"/size":0,"/vaddr":6442885312,"@id":"__xmm@ffffffff80000002ffffffff80000001"}
+{"/procedure_size":12,"/rva":362320,"/size":12,"/vaddr":6442813264,"@id":"`CUseCountedObject<CD3D12Resource>::CUseCountedObject<CD3D12Resource>'::`1'::dtor$1"}
+{"/rva":394552,"/size":0,"/vaddr":6442845496,"@id":"api-ms-win-security-base-l1-2-0_NULL_THUNK_DATA"}

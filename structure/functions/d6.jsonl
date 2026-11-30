@@ -3,6 +3,5 @@
 {"@id":"??1ProxyFlipInfo@CDXGISwapChain@@QEAA@XZ","symbol_ids":["??1ProxyFlipInfo@CDXGISwapChain@@QEAA@XZ"]}
 {"@id":"??2@YAPEAX_K@Z","symbol_ids":["??2@YAPEAX_K@Z","operator new"]}
 {"@id":"?GetPresentViaGdiSrc@CDXGISwapChain@@AEAA?AV?$CComPtr@UIDXGISurface1@@@ATL@@XZ","symbol_ids":["?GetPresentViaGdiSrc@CDXGISwapChain@@AEAA?AV?$CComPtr@UIDXGISurface1@@@ATL@@XZ"]}
-{"@id":"?SetPrivateDataInterface@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput4@@@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z","symbol_ids":["?SetPrivateDataInterface@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput4@@@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"]}
 {"@id":"?SwapEffectSequential@@YA_NW4DXGI_SWAP_EFFECT@@@Z","symbol_ids":["?SwapEffectSequential@@YA_NW4DXGI_SWAP_EFFECT@@@Z"]}
 {"@id":"__imp_load_DefWindowProcA","symbol_ids":["__imp_load_DefWindowProcA"]}

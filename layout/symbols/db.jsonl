@@ -1,16 +1,17 @@
-{"/rva":35648,"/size":0,"/vaddr":6442486592,"@id":"??$_Unguarded_partition@PEAUCDXGIEnumeratedMode@@U?$less@VCDXGIModeDesc@@@std@@@std@@YA?AU?$pair@PEAUCDXGIEnumeratedMode@@PEAU1@@0@PEAUCDXGIEnumeratedMode@@0U?$less@VCDXGIModeDesc@@@0@@Z"}
-{"/rva":15984,"/size":0,"/vaddr":6442466928,"@id":"??0?$CComPtrBase@UIDXGIResource@@@ATL@@IEAA@PEAUIDXGIResource@@@Z"}
-{"/rva":70776,"/size":0,"/vaddr":6442521720,"@id":"??1?$CComObject@VCDXGIAdapter@@@ATL@@UEAA@XZ"}
-{"/rva":208424,"/size":96,"/vaddr":6442659368,"@id":"??1?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@QEAA@XZ"}
-{"/rva":401456,"/size":0,"/vaddr":6442852400,"@id":"??_C@_0CA@DIDMJCOM@DCompositionCreateSurfaceHandle?$AA@"}
-{"/rva":397440,"/size":0,"/vaddr":6442848384,"@id":"??_C@_0P@LDMLAFHI@address?5in?5use?$AA@"}
-{"/rva":122264,"/size":120,"/vaddr":6442573208,"@id":"??_L@YAXPEAX_KHP6AX0@Z2@Z"}
-{"/rva":128880,"/size":16,"/vaddr":6442579824,"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@WII@EAAKXZ"}
-{"/rva":333176,"/size":136,"/vaddr":6442784120,"@id":"?Set@AutoHRGN@@QEAAAEAV1@PEBUtagRECT@@@Z"}
-{"/procedure_size":161,"/rva":110656,"/size":161,"/vaddr":6442561600,"@id":"CDXGIFactory::RegisterOcclusionStatusEvent"}
-{"/procedure_size":689,"/rva":116560,"/size":689,"/vaddr":6442567504,"@id":"CDXGISwapChain::SetFullscreenState"}
-{"/procedure_size":12,"/rva":135168,"/size":12,"/vaddr":6442586112,"@id":"`CDXGISwapChain::DestroyBackBuffers'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":135592,"/size":12,"/vaddr":6442586536,"@id":"`CDXGISwapChain::PresentImplCore'::`1'::dtor$2"}
-{"/procedure_size":12,"/rva":137547,"/size":12,"/vaddr":6442588491,"@id":"`CDXGISwapChain::SetFullscreenState'::`1'::dtor$0"}
-{"/procedure_size":40,"/rva":131755,"/size":40,"/vaddr":6442582699,"@id":"`StereoModuleData::EvalAvailability'::`1'::catch$0"}
-{"/procedure_size":40,"/rva":266013,"/size":40,"/vaddr":6442716957,"@id":"`std::_Hash<std::_Umap_traits<HWND__ * __ptr64,CLazyModule::DCompositionInfo,std::_Uhash_compare<HWND__ * __ptr64,std::hash<HWND__ * __ptr64>,std::equal_to<HWND__ * __ptr64> >,std::allocator<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo> >,0> >::_Insert<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo> & __ptr64,std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo> > > > >'::`1'::catch$0"}
+{"/rva":35328,"/size":0,"/vaddr":6442486272,"@id":"??$_Unguarded_partition@PEAUCDXGIEnumeratedMode@@U?$less@VCDXGIModeDesc@@@std@@@std@@YA?AU?$pair@PEAUCDXGIEnumeratedMode@@PEAU1@@0@PEAUCDXGIEnumeratedMode@@0U?$less@VCDXGIModeDesc@@@0@@Z"}
+{"/rva":107952,"/size":0,"/vaddr":6442558896,"@id":"??0?$CComPtrBase@UIDXGIResource@@@ATL@@IEAA@PEAUIDXGIResource@@@Z"}
+{"/rva":72408,"/size":0,"/vaddr":6442523352,"@id":"??1?$CComObject@VCDXGIAdapter@@@ATL@@UEAA@XZ"}
+{"/rva":217512,"/size":96,"/vaddr":6442668456,"@id":"??1?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@QEAA@XZ"}
+{"/rva":364548,"/size":120,"/vaddr":6442815492,"@id":"??1InterfaceAndModuleRef@@UEAA@XZ"}
+{"/rva":413776,"/size":0,"/vaddr":6442864720,"@id":"??_C@_0CA@DIDMJCOM@DCompositionCreateSurfaceHandle?$AA@"}
+{"/rva":409808,"/size":0,"/vaddr":6442860752,"@id":"??_C@_0P@LDMLAFHI@address?5in?5use?$AA@"}
+{"/rva":134624,"/size":128,"/vaddr":6442585568,"@id":"??_L@YAXPEAX_KHP6AX0@Z2@Z"}
+{"/rva":141616,"/size":16,"/vaddr":6442592560,"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@WII@EAAKXZ"}
+{"/rva":122528,"/size":136,"/vaddr":6442573472,"@id":"?Set@AutoHRGN@@QEAAAEAV1@PEBUtagRECT@@@Z"}
+{"/procedure_size":161,"/rva":125200,"/size":161,"/vaddr":6442576144,"@id":"CDXGIFactory::RegisterOcclusionStatusEvent"}
+{"/procedure_size":676,"/rva":96528,"/size":676,"/vaddr":6442547472,"@id":"CDXGISwapChain::SetFullscreenState"}
+{"/procedure_size":12,"/rva":147568,"/size":12,"/vaddr":6442598512,"@id":"`CDXGISwapChain::DestroyBackBuffers'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":148360,"/size":12,"/vaddr":6442599304,"@id":"`CDXGISwapChain::PresentImplCore'::`1'::dtor$2"}
+{"/procedure_size":12,"/rva":148594,"/size":12,"/vaddr":6442599538,"@id":"`CDXGISwapChain::SetFullscreenState'::`1'::dtor$0"}
+{"/procedure_size":40,"/rva":150893,"/size":40,"/vaddr":6442601837,"@id":"`StereoModuleData::EvalAvailability'::`1'::catch$0"}
+{"/procedure_size":40,"/rva":277947,"/size":40,"/vaddr":6442728891,"@id":"`std::_Hash<std::_Umap_traits<HWND__ * __ptr64,CLazyModule::DCompositionInfo,std::_Uhash_compare<HWND__ * __ptr64,std::hash<HWND__ * __ptr64>,std::equal_to<HWND__ * __ptr64> >,std::allocator<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo> >,0> >::_Insert<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo> & __ptr64,std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo> > > > >'::`1'::catch$0"}

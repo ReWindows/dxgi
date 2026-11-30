@@ -1,5 +1,6 @@
 {"@id":"?ApplyHighDPIAwareShim@@YAXPEAUHMONITOR__@@@Z","symbol_ids":["?ApplyHighDPIAwareShim@@YAXPEAUHMONITOR__@@@Z","ApplyHighDPIAwareShim"]}
 {"@id":"?CloseAdapters@CDXGIFactory@@AEAAXAEAU_D3DKMT_ENUMADAPTERS2@@P6AJPEBU_D3DKMT_CLOSEADAPTER@@@Z@Z","symbol_ids":["?CloseAdapters@CDXGIFactory@@AEAAXAEAU_D3DKMT_ENUMADAPTERS2@@P6AJPEBU_D3DKMT_CLOSEADAPTER@@@Z@Z"]}
+{"@id":"?NTStatusToHResult@@YAJJ@Z","symbol_ids":["?NTStatusToHResult@@YAJJ@Z","NTStatusToHResult"]}
 {"@id":"?NonCachedIsRemoteDevice@@YA_JXZ","symbol_ids":["?NonCachedIsRemoteDevice@@YA_JXZ"]}
 {"@id":"?ReleaseSurfaces@CD3D12Device@@QEAAXPEBQEAUIDXGIResource@@IPEAU2@@Z","symbol_ids":["?ReleaseSurfaces@CD3D12Device@@QEAAXPEBQEAUIDXGIResource@@IPEAU2@@Z"]}
 {"@id":"?TransformDirtyRegions@CDXGISwapChain@@QEAAXAEAU_D3DKMT_DIRTYREGIONS@@PEBUtagRECT@@@Z","symbol_ids":["?TransformDirtyRegions@CDXGISwapChain@@QEAAXAEAU_D3DKMT_DIRTYREGIONS@@PEBUtagRECT@@@Z"]}

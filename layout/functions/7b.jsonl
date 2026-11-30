@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":208648,"/size":12,"@id":"??1?$vector@EV?$allocator@E@std@@@std@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":99176,"/size":199,"@id":"?InsertSwapChain@CLazyModule@@QEAAJPEAVCDXGISwapChain@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":68080,"/size":140,"@id":"?IsCurrent@CDXGIFactory@@UEAAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":215664,"/size":738,"@id":"?ReleaseFrame@CDXGIOutputDuplication@@UEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":134982,"/size":19,"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":132176,"/size":12,"@id":"`CDXGIOutput::StereoModesPresent'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":217736,"/size":12,"@id":"??1?$vector@EV?$allocator@E@std@@@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":111668,"/size":196,"@id":"?InsertSwapChain@CLazyModule@@QEAAJPEAVCDXGISwapChain@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":69776,"/size":140,"@id":"?IsCurrent@CDXGIFactory@@UEAAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":227088,"/size":728,"@id":"?ReleaseFrame@CDXGIOutputDuplication@@UEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":147382,"/size":19,"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":144573,"/size":12,"@id":"`CDXGIOutput::StereoModesPresent'::`1'::dtor$0"}

@@ -1,4 +1,5 @@
 {"@id":"??$StretchScanline@$0BM@$0FJ@@@YAXPEAEII0II@Z","symbol_ids":["??$StretchScanline@$0BM@$0FJ@@@YAXPEAEII0II@Z","??$StretchScanline@$0BN@$0FJ@@@YAXPEAEII0II@Z"]}
+{"@id":"?InsertSwapChain@CDXGIFactory@@QEAAXPEAVCDXGISwapChain@@@Z","symbol_ids":["?InsertSwapChain@CDXGIFactory@@QEAAXPEAVCDXGISwapChain@@@Z","CDXGIFactory::InsertSwapChain"]}
 {"@id":"?RegisterOcclusionStatusWindow@CDXGIFactory@@UEAAJPEAUHWND__@@IPEAK@Z","symbol_ids":["?RegisterOcclusionStatusWindow@CDXGIFactory@@UEAAJPEAUHWND__@@IPEAK@Z"]}
 {"@id":"__imp_load_ConvertStringSecurityDescriptorToSecurityDescriptorW","symbol_ids":["__imp_load_ConvertStringSecurityDescriptorToSecurityDescriptorW"]}
 {"@id":"`ATL::CComObject<CDXGIOutputDuplication>::~CComObject<CDXGIOutputDuplication>'::`1'::dtor$0","symbol_ids":["`ATL::CComObject<CDXGIOutputDuplication>::~CComObject<CDXGIOutputDuplication>'::`1'::dtor$0"]}

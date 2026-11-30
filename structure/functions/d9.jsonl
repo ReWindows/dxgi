@@ -2,6 +2,7 @@
 {"@id":"??0CETWEvent_IDXGIOutput_FindClosestMatchingMode@@QEAA@PEAXPEBUDXGI_MODE_DESC@@1PEBUIUnknown@@@Z","symbol_ids":["??0CETWEvent_IDXGIOutput_FindClosestMatchingMode@@QEAA@PEAXPEBUDXGI_MODE_DESC@@1PEBUIUnknown@@@Z"]}
 {"@id":"??1CETWEvent_IDXGISwapChain_GetBuffer@@QEAA@XZ","symbol_ids":["??1CETWEvent_IDXGISwapChain_GetBuffer@@QEAA@XZ","CETWEvent_IDXGISwapChain_GetBuffer::~CETWEvent_IDXGISwapChain_GetBuffer"]}
 {"@id":"?CheckDirectFlipSupportOnSpecifiedDevice@@YA_NPEAUIDXGIDeviceInternal3@@@Z","symbol_ids":["?CheckDirectFlipSupportOnSpecifiedDevice@@YA_NPEAUIDXGIDeviceInternal3@@@Z"]}
+{"@id":"?CreateDXGI2FactoryImpl@@YAJPEAPEAUIDXGI2PreviewFactory@@@Z","symbol_ids":["?CreateDXGI2FactoryImpl@@YAJPEAPEAUIDXGI2PreviewFactory@@@Z"]}
 {"@id":"?FlipPresentToDWM@CDXGISwapChain@@IEAAJPEBUSPresentArgs@@IIAEAIIPEBUtagRECT@@PEBUDXGI_SCROLL_RECT@@AEBUDXGI_INTERNAL_CONTENT_PROTECTION@@@Z","symbol_ids":["?FlipPresentToDWM@CDXGISwapChain@@IEAAJPEBUSPresentArgs@@IIAEAIIPEBUtagRECT@@PEBUDXGI_SCROLL_RECT@@AEBUDXGI_INTERNAL_CONTENT_PROTECTION@@@Z","CDXGISwapChain::FlipPresentToDWM"]}
 {"@id":"?QueryVideoMemoryInfo@CDXGIAdapter@@UEAAJIW4DXGI_MEMORY_SEGMENT_GROUP@@PEAUDXGI_QUERY_VIDEO_MEMORY_INFO@@@Z","symbol_ids":["?QueryVideoMemoryInfo@CDXGIAdapter@@UEAAJIW4DXGI_MEMORY_SEGMENT_GROUP@@PEAUDXGI_QUERY_VIDEO_MEMORY_INFO@@@Z"]}
 {"@id":"?SetFlipRedirected@CDXGISwapChain@@QEAAX_N@Z","symbol_ids":["?SetFlipRedirected@CDXGISwapChain@@QEAAX_N@Z"]}
@@ -9,6 +10,7 @@
 {"@id":"?SwapChainWindowEventHook@@YA_JH_K_J@Z","symbol_ids":["?SwapChainWindowEventHook@@YA_JH_K_J@Z"]}
 {"@id":"__DllMainCRTStartup$filt$3","symbol_ids":["__DllMainCRTStartup$filt$3"]}
 {"@id":"__imp_load_CreateCompatibleBitmap","symbol_ids":["__imp_load_CreateCompatibleBitmap"]}
+{"@id":"`ATL::CComObject<CDXGI2Display>::CreateInstance'::`1'::dtor$0","symbol_ids":["`ATL::CComObject<CDXGI2Display>::CreateInstance'::`1'::dtor$0"]}
 {"@id":"`CDXGIFactory::ValidateSwapChainSource'::`1'::dtor$2","symbol_ids":["`CDXGIFactory::ValidateSwapChainSource'::`1'::dtor$2"]}
 {"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$2","symbol_ids":["`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$2"]}
 {"@id":"`GetAppCompatString'::`1'::dtor$0","symbol_ids":["`GetAppCompatString'::`1'::dtor$0"]}

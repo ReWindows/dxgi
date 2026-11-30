@@ -1,7 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":289728,"/size":64,"@id":"?DriverSupportsOverlays@CD3D12Device@@UEAAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":292048,"/size":210,"@id":"?EnumWarpAdapter@CDXGIFactory@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":251152,"/size":96,"@id":"?GetDesc@CSourceBitsExistingDXGISurface@@UEAAXPEAUDXGI_SURFACE_DESC@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29520,"/size":112,"@id":"?GetHMonitor@CDXGIOutput@@QEAAPEAUHMONITOR__@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":123952,"/size":20,"@id":"__imp_load_DispatchMessageA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":134236,"/size":12,"@id":"`CDXGIFactory::GetDeviceAdapter'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":303822,"/size":57,"@id":"`std::vector<SAdapterDesc,std::allocator<SAdapterDesc> >::_Insert_n'::`1'::catch$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":299904,"/size":64,"@id":"?DriverSupportsOverlays@CD3D12Device@@UEAAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":302224,"/size":210,"@id":"?EnumWarpAdapter@CDXGIFactory@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":263632,"/size":96,"@id":"?GetDesc@CSourceBitsExistingDXGISurface@@UEAAXPEAUDXGI_SURFACE_DESC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29480,"/size":112,"@id":"?GetHMonitor@CDXGIOutput@@QEAAPEAUHMONITOR__@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":392144,"/size":208,"@id":"?WaitForVBlank@CDXGI2Display@@UEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":136656,"/size":20,"@id":"__imp_load_DispatchMessageA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":146636,"/size":12,"@id":"`CDXGIFactory::GetDeviceAdapter'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":313454,"/size":57,"@id":"`std::vector<SAdapterDesc,std::allocator<SAdapterDesc> >::_Insert_n'::`1'::catch$1"}

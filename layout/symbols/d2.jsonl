@@ -1,14 +1,13 @@
-{"/rva":235420,"/size":56,"/vaddr":6442686364,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAE@@@VNoOp@@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@@@@@YAII@Z"}
-{"/rva":426536,"/size":0,"/vaddr":6442877480,"@id":"??_7CSourceBitsDIBSection@@6B@"}
-{"/rva":393608,"/size":0,"/vaddr":6442844552,"@id":"??_7_Generic_error_category@std@@6B@"}
-{"/rva":437880,"/size":0,"/vaddr":6442888824,"@id":"??_C@_0P@DBLMMNMO@ASTC_4X4_FLOAT?$AA@"}
-{"/rva":359472,"/size":0,"/vaddr":6442810416,"@id":"??_E?$CUseCountedObject@VCD3D12Resource@@@@UEAAPEAXI@Z"}
-{"/rva":24112,"/size":0,"/vaddr":6442475056,"@id":"?CreateDXGIFactoryActualImpl@@YAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":99776,"/size":0,"/vaddr":6442550720,"@id":"?FindAppRegKey@@YA_NPEBDPEADPEA_KPEA_N0I@Z"}
-{"/rva":105880,"/size":108,"/vaddr":6442556824,"@id":"?GetNumericFileVersion@@YAXPEBEPEAUtagFILEVERSION@@@Z"}
-{"/rva":17112,"/size":0,"/vaddr":6442468056,"@id":"?RetrieveKMTHandle@@YAIPEAUIUnknown@@@Z"}
-{"/procedure_size":152,"/rva":24400,"/size":152,"/vaddr":6442475344,"@id":"CreateDXGIFactoryActualImpl2"}
-{"/rva":508064,"/size":0,"/vaddr":6442959008,"@id":"DXGIEtwProviderGuid_Context"}
-{"/rva":126800,"/size":32,"/vaddr":6442577744,"@id":"__imp_load_UnBindCompositionSurface"}
-{"/procedure_size":16,"/rva":358959,"/size":16,"/vaddr":6442809903,"@id":"`CD3D12Device::~CD3D12Device'::`1'::dtor$5"}
-{"/procedure_size":23,"/rva":235031,"/size":23,"/vaddr":6442685975,"@id":"`std::_Uninit_def_fill_n<DISPLAYCONFIG_MODE_INFO * __ptr64,unsigned __int64,std::allocator<DISPLAYCONFIG_MODE_INFO>,DISPLAYCONFIG_MODE_INFO>'::`1'::catch$0"}
+{"/rva":247676,"/size":48,"/vaddr":6442698620,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAE@@@VNoOp@@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@@@@@YAII@Z"}
+{"/rva":439736,"/size":0,"/vaddr":6442890680,"@id":"??_7CSourceBitsDIBSection@@6B@"}
+{"/rva":405976,"/size":0,"/vaddr":6442856920,"@id":"??_7_Generic_error_category@std@@6B@"}
+{"/rva":451352,"/size":0,"/vaddr":6442902296,"@id":"??_C@_0P@DBLMMNMO@ASTC_4X4_FLOAT?$AA@"}
+{"/rva":365056,"/size":0,"/vaddr":6442816000,"@id":"??_E?$CUseCountedObject@VCD3D12Resource@@@@UEAAPEAXI@Z"}
+{"/rva":387968,"/size":56,"/vaddr":6442838912,"@id":"??_G?$CComObject@VCDXGI2Factory@@@ATL@@UEAAPEAXI@Z"}
+{"/rva":22784,"/size":0,"/vaddr":6442473728,"@id":"?CreateDXGIFactoryActualImpl@@YAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":117740,"/size":0,"/vaddr":6442568684,"@id":"?FindAppRegKey@@YA_NPEBDPEADPEA_KPEA_N0I@Z"}
+{"/rva":112348,"/size":0,"/vaddr":6442563292,"@id":"?RetrieveKMTHandle@@YAIPEAUIUnknown@@@Z"}
+{"/procedure_size":282,"/rva":22160,"/size":282,"/vaddr":6442473104,"@id":"CreateDXGIFactoryActualImpl2"}
+{"/rva":524448,"/size":0,"/vaddr":6442975392,"@id":"DXGIEtwProviderGuid_Context"}
+{"/rva":139536,"/size":32,"/vaddr":6442590480,"@id":"__imp_load_UnBindCompositionSurface"}
+{"/procedure_size":23,"/rva":247287,"/size":23,"/vaddr":6442698231,"@id":"`std::_Uninit_def_fill_n<DISPLAYCONFIG_MODE_INFO * __ptr64,unsigned __int64,std::allocator<DISPLAYCONFIG_MODE_INFO>,DISPLAYCONFIG_MODE_INFO>'::`1'::catch$0"}

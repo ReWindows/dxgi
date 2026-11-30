@@ -8,3 +8,4 @@
 {"@id":"?_Copy@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAX_K0@Z","symbol_ids":["?_Copy@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAX_K0@Z"]}
 {"@id":"?gammaToLinear@@YAMM@Z","symbol_ids":["?gammaToLinear@@YAMM@Z"]}
 {"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$0","symbol_ids":["`CD3D12Device::CD3D12Device'::`1'::dtor$0"]}
+{"@id":"`CDXGIOutputDuplication::Initialize'::`1'::dtor$4","symbol_ids":["`CDXGIOutputDuplication::Initialize'::`1'::dtor$4"]}

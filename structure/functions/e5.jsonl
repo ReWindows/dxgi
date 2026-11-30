@@ -3,6 +3,7 @@
 {"@id":"??_E?$CComObject@VCDXGIOutputDuplication@@@ATL@@UEAAPEAXI@Z","symbol_ids":["??_E?$CComObject@VCDXGIOutputDuplication@@@ATL@@UEAAPEAXI@Z","??_G?$CComObject@VCDXGIOutputDuplication@@@ATL@@UEAAPEAXI@Z"]}
 {"@id":"?LogCreateSwapChainDDAEvent@CDXGITelemetryHelper@@QEAAXPEBUDXGI_SWAP_CHAIN_DESC1@@PEAPEAUIDXGISwapChainDWM1@@J@Z","symbol_ids":["?LogCreateSwapChainDDAEvent@CDXGITelemetryHelper@@QEAAXPEBUDXGI_SWAP_CHAIN_DESC1@@PEAPEAUIDXGISwapChainDWM1@@J@Z"]}
 {"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"]}
+{"@id":"`ATL::CComObject<CDXGI2Enumeration>::~CComObject<CDXGI2Enumeration>'::`1'::dtor$0","symbol_ids":["`ATL::CComObject<CDXGI2Enumeration>::~CComObject<CDXGI2Enumeration>'::`1'::dtor$0"]}
 {"@id":"`CDXGIFactory::FinalConstruct'::`1'::catch$0","symbol_ids":["`CDXGIFactory::FinalConstruct'::`1'::catch$0"]}
 {"@id":"`CDXGIFactory::OnAltEnter'::`1'::catch$0","symbol_ids":["`CDXGIFactory::OnAltEnter'::`1'::catch$0"]}
 {"@id":"`CDXGIOutput::SetDisplaySurfaceInternal'::`1'::dtor$5","symbol_ids":["`CDXGIOutput::SetDisplaySurfaceInternal'::`1'::dtor$5"]}

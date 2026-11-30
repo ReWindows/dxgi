@@ -1,24 +1,26 @@
-{"/rva":226832,"/size":176,"/vaddr":6442677776,"@id":"??$StretchScanline@$0BN@$0FF@@@YAXPEAEII0II@Z"}
-{"/rva":437056,"/size":0,"/vaddr":6442888000,"@id":"??_C@_09PNNEKEBN@BC5_SNORM?$AA@"}
-{"/rva":435832,"/size":0,"/vaddr":6442886776,"@id":"??_C@_0BC@OLEGDMK@R16G16B16A16_SINT?$AA@"}
-{"/rva":438016,"/size":0,"/vaddr":6442888960,"@id":"??_C@_0BE@NLBAIBDK@ASTC_5X5_UNORM_SRGB?$AA@"}
-{"/rva":398632,"/size":0,"/vaddr":6442849576,"@id":"??_C@_0BO@EFGOJEF@too?5many?5symbolic?5link?5levels?$AA@"}
-{"/rva":399440,"/size":0,"/vaddr":6442850384,"@id":"??_C@_1EA@GKKENJKN@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAg?$AAd?$AAi?$AA?9?$AAd?$AAc?$AA?9?$AAc?$AAr?$AAe?$AAa?$AAt?$AAe?$AA?9?$AAl?$AA1?$AA?9?$AA1?$AA?9?$AA2?$AA?$AA@"}
-{"/rva":319024,"/size":144,"/vaddr":6442769968,"@id":"?GetCoreWindow@CDXGISwapChain@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":254504,"/size":970,"/vaddr":6442705448,"@id":"?GetDisplaySurfaceDataForDIB@CDXGIOutput@@QEAAJPEAVCDXGISurfaceDIBSection@@@Z"}
-{"/rva":296464,"/size":340,"/vaddr":6442747408,"@id":"?GetWindowAssociation@CDXGIFactory@@UEAAJPEAPEAUHWND__@@@Z"}
-{"/rva":270016,"/size":464,"/vaddr":6442720960,"@id":"?IsDriverVersionInBlockListVersionString@CDriverBlockList@@AEBA_N_KPEBG@Z"}
-{"/rva":104688,"/size":224,"/vaddr":6442555632,"@id":"?LogCreateSwapChainForCompositionEvent@CDXGITelemetryHelper@@QEAAXPEBUDXGI_SWAP_CHAIN_DESC1@@PEAPEAUIDXGISwapChain1@@J@Z"}
-{"/rva":99592,"/size":0,"/vaddr":6442550536,"@id":"?OpenAppRegKey@@YAPEAUHKEY__@@PEBD@Z"}
-{"/rva":42352,"/size":24,"/vaddr":6442493296,"@id":"?QueryInterface@?$CComObject@VCDXGIFactory@@@ATL@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":128576,"/size":16,"/vaddr":6442579520,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":60752,"/size":216,"/vaddr":6442511696,"@id":"?_Reallocate@?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@IEAAX_K@Z"}
-{"/rva":120208,"/size":16,"/vaddr":6442571152,"@id":"?name@_Iostream_error_category@std@@UEBAPEBDXZ"}
-{"/rva":103536,"/size":104,"/vaddr":6442554480,"@id":"?remove@?$list@PEAVCDXGIFactory@@V?$allocator@PEAVCDXGIFactory@@@std@@@std@@QEAAXAEBQEAVCDXGIFactory@@@Z"}
-{"/procedure_size":512,"/rva":68220,"/size":512,"/vaddr":6442519164,"@id":"CDXGIFactory::FinalRelease"}
-{"/procedure_size":200,"/rva":99384,"/size":200,"/vaddr":6442550328,"@id":"CLazyModule::~CLazyModule"}
-{"/rva":122992,"/size":96,"/vaddr":6442573936,"@id":"_IsNonwritableInCurrentImage"}
-{"/rva":499888,"/size":0,"/vaddr":6442950832,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-psapi-l1-1-0"}
-{"/rva":126544,"/size":32,"/vaddr":6442577488,"@id":"__imp_load_DCompositionEnableDDASupport"}
-{"/procedure_size":12,"/rva":303879,"/size":12,"/vaddr":6442754823,"@id":"`std::vector<SAdapterDesc,std::allocator<SAdapterDesc> >::_Insert_n'::`1'::dtor$1"}
-{"/procedure_size":27,"/rva":19772,"/size":27,"/vaddr":6442470716,"@id":"std::vector<unsigned char,std::allocator<unsigned char> >::_Tidy"}
+{"/rva":238736,"/size":176,"/vaddr":6442689680,"@id":"??$StretchScanline@$0BN@$0FF@@@YAXPEAEII0II@Z"}
+{"/rva":450528,"/size":0,"/vaddr":6442901472,"@id":"??_C@_09PNNEKEBN@BC5_SNORM?$AA@"}
+{"/rva":449304,"/size":0,"/vaddr":6442900248,"@id":"??_C@_0BC@OLEGDMK@R16G16B16A16_SINT?$AA@"}
+{"/rva":451488,"/size":0,"/vaddr":6442902432,"@id":"??_C@_0BE@NLBAIBDK@ASTC_5X5_UNORM_SRGB?$AA@"}
+{"/rva":411000,"/size":0,"/vaddr":6442861944,"@id":"??_C@_0BO@EFGOJEF@too?5many?5symbolic?5link?5levels?$AA@"}
+{"/rva":411792,"/size":0,"/vaddr":6442862736,"@id":"??_C@_1EA@GKKENJKN@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAg?$AAd?$AAi?$AA?9?$AAd?$AAc?$AA?9?$AAc?$AAr?$AAe?$AAa?$AAt?$AAe?$AA?9?$AAl?$AA1?$AA?9?$AA1?$AA?9?$AA2?$AA?$AA@"}
+{"/rva":328848,"/size":144,"/vaddr":6442779792,"@id":"?GetCoreWindow@CDXGISwapChain@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":266976,"/size":970,"/vaddr":6442717920,"@id":"?GetDisplaySurfaceDataForDIB@CDXGIOutput@@QEAAJPEAVCDXGISurfaceDIBSection@@@Z"}
+{"/rva":306992,"/size":340,"/vaddr":6442757936,"@id":"?GetWindowAssociation@CDXGIFactory@@UEAAJPEAPEAUHWND__@@@Z"}
+{"/rva":281704,"/size":464,"/vaddr":6442732648,"@id":"?IsDriverVersionInBlockListVersionString@CDriverBlockList@@AEBA_N_KPEBG@Z"}
+{"/rva":14172,"/size":224,"/vaddr":6442465116,"@id":"?LogCreateSwapChainForCompositionEvent@CDXGITelemetryHelper@@QEAAXPEBUDXGI_SWAP_CHAIN_DESC1@@PEAPEAUIDXGISwapChain1@@J@Z"}
+{"/rva":117576,"/size":0,"/vaddr":6442568520,"@id":"?OpenAppRegKey@@YAPEAUHKEY__@@PEBD@Z"}
+{"/rva":40144,"/size":24,"/vaddr":6442491088,"@id":"?QueryInterface@?$CComObject@VCDXGIFactory@@@ATL@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":141312,"/size":16,"/vaddr":6442592256,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":391472,"/size":160,"/vaddr":6442842416,"@id":"?Release@?$CComObject@VCDXGI2Display@@@ATL@@UEAAKXZ"}
+{"/rva":59044,"/size":228,"/vaddr":6442509988,"@id":"?_Reallocate@?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@IEAAX_K@Z"}
+{"/rva":132896,"/size":16,"/vaddr":6442583840,"@id":"?name@_Iostream_error_category@std@@UEBAPEBDXZ"}
+{"/rva":112920,"/size":104,"/vaddr":6442563864,"@id":"?remove@?$list@PEAVCDXGIFactory@@V?$allocator@PEAVCDXGIFactory@@@std@@@std@@QEAAXAEBQEAVCDXGIFactory@@@Z"}
+{"/procedure_size":496,"/rva":69916,"/size":496,"/vaddr":6442520860,"@id":"CDXGIFactory::FinalRelease"}
+{"/procedure_size":200,"/rva":111872,"/size":200,"/vaddr":6442562816,"@id":"CLazyModule::~CLazyModule"}
+{"/rva":135696,"/size":96,"/vaddr":6442586640,"@id":"_IsNonwritableInCurrentImage"}
+{"/rva":517264,"/size":0,"/vaddr":6442968208,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-psapi-l1-1-0"}
+{"/rva":139280,"/size":32,"/vaddr":6442590224,"@id":"__imp_load_DCompositionEnableDDASupport"}
+{"/procedure_size":12,"/rva":388944,"/size":12,"/vaddr":6442839888,"@id":"`CDXGI2Factory::CreateDisplaySwapChain'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":313511,"/size":12,"/vaddr":6442764455,"@id":"`std::vector<SAdapterDesc,std::allocator<SAdapterDesc> >::_Insert_n'::`1'::dtor$1"}
+{"/procedure_size":27,"/rva":123996,"/size":27,"/vaddr":6442574940,"@id":"std::vector<unsigned char,std::allocator<unsigned char> >::_Tidy"}

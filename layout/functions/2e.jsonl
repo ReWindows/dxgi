@@ -1,8 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":309856,"/size":68,"@id":"?Combine@AutoHRGN@@QEAAHPEAUHRGN__@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":128112,"/size":16,"@id":"?GetBuffer@CDXGISwapChain@@WCI@EAAJIAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":128256,"/size":16,"@id":"?GetLastPresentCount@CDXGISwapChain@@WCI@EAAJPEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":261632,"/size":80,"@id":"?Unmap@CSourceBitsExistingDXGISurface@@UEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":347504,"/size":64,"@id":"?UnregisterStereoStatusWinRTDisplayPropertiesCB@CDXGIFactory@@UEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":292270,"/size":37,"@id":"`CDXGIFactory::EnumWarpAdapter'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":301905,"/size":16,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGIIndirectSwapChain>::SetPrivateDataHelper'::`1'::dtor$7"}
-{"/cfg_edges":[],"/instructions":[],"/rva":127250,"/size":12,"@id":"memcmp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":122664,"/size":72,"@id":"?Combine@AutoHRGN@@QEAAHPEAUHRGN__@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":140848,"/size":16,"@id":"?GetBuffer@CDXGISwapChain@@WCI@EAAJIAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":140992,"/size":16,"@id":"?GetLastPresentCount@CDXGISwapChain@@WCI@EAAJPEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":273520,"/size":80,"@id":"?Unmap@CSourceBitsExistingDXGISurface@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":352080,"/size":64,"@id":"?UnregisterStereoStatusWinRTDisplayPropertiesCB@CDXGIFactory@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":302446,"/size":37,"@id":"`CDXGIFactory::EnumWarpAdapter'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149444,"/size":12,"@id":"`CDXGISwapChain::CreateBuffers'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":360673,"/size":16,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGIIndirectSwapChain>::SetPrivateDataHelper'::`1'::dtor$7"}
+{"/cfg_edges":[],"/instructions":[],"/rva":143631,"/size":40,"@id":"`std::_Hash<std::_Umap_traits<SGuid,CPrivateData,std::_Uhash_compare<SGuid,std::hash<SGuid>,std::equal_to<SGuid> >,std::allocator<std::pair<SGuid const ,CPrivateData> >,0> >::_Insert<std::pair<SGuid const ,CPrivateData> & __ptr64,std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<SGuid const ,CPrivateData> > > > >'::`1'::catch$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":139986,"/size":12,"@id":"memcmp"}

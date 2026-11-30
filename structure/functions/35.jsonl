@@ -1,5 +1,6 @@
 {"@id":"??$StretchScanline@$0FJ@$0BI@@@YAXPEAEII0II@Z","symbol_ids":["??$StretchScanline@$0FJ@$0BI@@@YAXPEAEII0II@Z"]}
 {"@id":"?AddRef@?$CMTUseCountedObject@VCDXGISwapChain@@@@WDA@EAAKXZ","symbol_ids":["?AddRef@?$CMTUseCountedObject@VCDXGISwapChain@@@@WDA@EAAKXZ"]}
 {"@id":"?FlushDevice@CDXGIIndirectSwapChain@@AEAAXXZ","symbol_ids":["?FlushDevice@CDXGIIndirectSwapChain@@AEAAXXZ"]}
+{"@id":"?Release@?$CComObject@VCDXGI2Enumeration@@@ATL@@UEAAKXZ","symbol_ids":["?Release@?$CComObject@VCDXGI2Enumeration@@@ATL@@UEAAKXZ","?Release@?$CComObject@VCDXGI2Factory@@@ATL@@UEAAKXZ"]}
 {"@id":"`CDXGISwapChain::FinalConstruct'::`1'::dtor$5","symbol_ids":["`CDXGISwapChain::FinalConstruct'::`1'::dtor$5"]}
 {"@id":"`std::_Uninit_move<SAdapterDesc * __ptr64,SAdapterDesc * __ptr64,std::allocator<SAdapterDesc>,SAdapterDesc>'::`1'::catch$0","symbol_ids":["`std::_Uninit_move<SAdapterDesc * __ptr64,SAdapterDesc * __ptr64,std::allocator<SAdapterDesc>,SAdapterDesc>'::`1'::catch$0"]}

@@ -3,3 +3,4 @@
 {"@id":"?Init@OcclusionModuleData@@QEAAXXZ","symbol_ids":["?Init@OcclusionModuleData@@QEAAXXZ","OcclusionModuleData::Init"]}
 {"@id":"?Release@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@W7EAAKXZ","symbol_ids":["?Release@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@W7EAAKXZ"]}
 {"@id":"?SetPrivateDataInterface@CDXGISwapChain@@WDI@EAAJAEBU_GUID@@PEBUIUnknown@@@Z","symbol_ids":["?SetPrivateDataInterface@CDXGISwapChain@@WDI@EAAJAEBU_GUID@@PEBUIUnknown@@@Z"]}
+{"@id":"`CDXGIOutput::DuplicateOutput1'::`1'::catch$1","symbol_ids":["`CDXGIOutput::DuplicateOutput1'::`1'::catch$1"]}

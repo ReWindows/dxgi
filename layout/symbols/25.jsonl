@@ -1,16 +1,16 @@
-{"/rva":15308,"/size":0,"/vaddr":6442466252,"@id":"??$_Uninit_fill_n@PEAV?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@std@@_KV12@U?$_Wrap_alloc@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@std@@@std@@@2@V12@@std@@YAXPEAV?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@0@_KPEBV10@AEAU?$_Wrap_alloc@U?$_Wrap_alloc@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@std@@@std@@@std@@@0@0U_Nonscalar_ptr_iterator_tag@0@@Z"}
-{"/rva":207160,"/size":32,"/vaddr":6442658104,"@id":"??1?$CDXGIUseCountedDeviceSubObjectImpl@UIDXGISwapPool@@@@QEAA@XZ"}
-{"/rva":14256,"/size":0,"/vaddr":6442465200,"@id":"??1?$vector@PEAVCDXGIFactory@@V?$allocator@PEAVCDXGIFactory@@@std@@@std@@QEAA@XZ"}
-{"/rva":106208,"/size":0,"/vaddr":6442557152,"@id":"??1CAtlWinModule@ATL@@QEAA@XZ"}
-{"/rva":18800,"/size":0,"/vaddr":6442469744,"@id":"??1CProtectFinalConstruct@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@QEAA@XZ"}
-{"/rva":388576,"/size":0,"/vaddr":6442839520,"@id":"??_C@_0BE@NOCLIMDO@D3DKMTOpenResource2?$AA@"}
-{"/rva":388016,"/size":0,"/vaddr":6442838960,"@id":"??_C@_0BJ@NHJIIFGM@D3DKMTDestroyAllocation2?$AA@"}
-{"/rva":306376,"/size":280,"/vaddr":6442757320,"@id":"?AcquireNextIndirectBuffer@CDXGISwapChain@@AEAAJXZ"}
-{"/rva":274036,"/size":180,"/vaddr":6442724980,"@id":"?_Reallocate@?$vector@GV?$allocator@G@std@@@std@@IEAAX_K@Z"}
-{"/rva":276384,"/size":16,"/vaddr":6442727328,"@id":"DXGID3D10GetLayeredDeviceSize"}
-{"/rva":382304,"/size":0,"/vaddr":6442833248,"@id":"__imp_?terminate@@YAXXZ"}
-{"/rva":381104,"/size":0,"/vaddr":6442832048,"@id":"__imp_EnumDisplaySettingsW"}
-{"/rva":441340,"/size":0,"/vaddr":6442892284,"@id":"__real@3d6147ae"}
-{"/procedure_size":16,"/rva":131448,"/size":16,"/vaddr":6442582392,"@id":"`CClosestMMHelper::CClosestMMHelper'::`1'::dtor$0"}
-{"/procedure_size":43,"/rva":291351,"/size":43,"/vaddr":6442742295,"@id":"`CDXGIFactory::DumpProducer'::`1'::catch$0"}
-{"/procedure_size":32,"/rva":266354,"/size":32,"/vaddr":6442717298,"@id":"`std::_Tree<std::_Tmap_traits<_LUID,bool,std::less<_LUID>,std::allocator<std::pair<_LUID const ,bool> >,0> >::_Insert_nohint<std::pair<_LUID const ,bool> & __ptr64,std::_Tree_node<std::pair<_LUID const ,bool>,void * __ptr64> * __ptr64>'::`1'::catch$0"}
+{"/rva":24660,"/size":0,"/vaddr":6442475604,"@id":"??$_Uninit_fill_n@PEAV?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@std@@_KV12@U?$_Wrap_alloc@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@std@@@std@@@2@V12@@std@@YAXPEAV?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@0@_KPEBV10@AEAU?$_Wrap_alloc@U?$_Wrap_alloc@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@std@@@std@@@std@@@0@0U_Nonscalar_ptr_iterator_tag@0@@Z"}
+{"/rva":216120,"/size":32,"/vaddr":6442667064,"@id":"??1?$CDXGIUseCountedDeviceSubObjectImpl@UIDXGISwapPool@@@@QEAA@XZ"}
+{"/rva":118604,"/size":0,"/vaddr":6442569548,"@id":"??1?$vector@PEAVCDXGIFactory@@V?$allocator@PEAVCDXGIFactory@@@std@@@std@@QEAA@XZ"}
+{"/rva":119496,"/size":0,"/vaddr":6442570440,"@id":"??1CAtlWinModule@ATL@@QEAA@XZ"}
+{"/rva":112556,"/size":0,"/vaddr":6442563500,"@id":"??1CProtectFinalConstruct@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@QEAA@XZ"}
+{"/rva":401104,"/size":0,"/vaddr":6442852048,"@id":"??_C@_0BE@NOCLIMDO@D3DKMTOpenResource2?$AA@"}
+{"/rva":400544,"/size":0,"/vaddr":6442851488,"@id":"??_C@_0BJ@NHJIIFGM@D3DKMTDestroyAllocation2?$AA@"}
+{"/rva":316324,"/size":280,"/vaddr":6442767268,"@id":"?AcquireNextIndirectBuffer@CDXGISwapChain@@AEAAJXZ"}
+{"/rva":285700,"/size":180,"/vaddr":6442736644,"@id":"?_Reallocate@?$vector@GV?$allocator@G@std@@@std@@IEAAX_K@Z"}
+{"/rva":287904,"/size":16,"/vaddr":6442738848,"@id":"DXGID3D10GetLayeredDeviceSize"}
+{"/rva":394664,"/size":0,"/vaddr":6442845608,"@id":"__imp_?terminate@@YAXXZ"}
+{"/rva":393392,"/size":0,"/vaddr":6442844336,"@id":"__imp_EnumDisplaySettingsW"}
+{"/rva":455224,"/size":0,"/vaddr":6442906168,"@id":"__real@3d6147ae"}
+{"/procedure_size":16,"/rva":150509,"/size":16,"/vaddr":6442601453,"@id":"`CClosestMMHelper::CClosestMMHelper'::`1'::dtor$0"}
+{"/procedure_size":43,"/rva":301527,"/size":43,"/vaddr":6442752471,"@id":"`CDXGIFactory::DumpProducer'::`1'::catch$0"}
+{"/procedure_size":32,"/rva":278290,"/size":32,"/vaddr":6442729234,"@id":"`std::_Tree<std::_Tmap_traits<_LUID,bool,std::less<_LUID>,std::allocator<std::pair<_LUID const ,bool> >,0> >::_Insert_nohint<std::pair<_LUID const ,bool> & __ptr64,std::_Tree_node<std::pair<_LUID const ,bool>,void * __ptr64> * __ptr64>'::`1'::catch$0"}

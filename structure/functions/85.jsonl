@@ -1,7 +1,5 @@
 {"@id":"??$StretchScanline@$09$0FF@@@YAXPEAEII0II@Z","symbol_ids":["??$StretchScanline@$09$0FF@@@YAXPEAEII0II@Z"]}
-{"@id":"??0?$CComPtr@UIDXGIResource@@@ATL@@QEAA@AEBV01@@Z","symbol_ids":["??0?$CComPtr@UIDXGIResource@@@ATL@@QEAA@AEBV01@@Z"]}
 {"@id":"?Init@StereoModuleData@@QEAAXPEA_N0@Z","symbol_ids":["?Init@StereoModuleData@@QEAAXPEA_N0@Z","StereoModuleData::Init"]}
 {"@id":"?ValidFlipFormat@@YA_NW4DXGI_FORMAT@@@Z","symbol_ids":["?ValidFlipFormat@@YA_NW4DXGI_FORMAT@@@Z","ValidFlipFormat"]}
 {"@id":"`CDXGIFactory::CreateSwapChainImpl'::`1'::dtor$1","symbol_ids":["`CDXGIFactory::CreateSwapChainImpl'::`1'::dtor$1"]}
 {"@id":"`CDXGIFactory::SampleAdapters'::`1'::dtor$0","symbol_ids":["`CDXGIFactory::SampleAdapters'::`1'::dtor$0"]}
-{"@id":"`CDXGIOutput::DuplicateOutput'::`1'::catch$0","symbol_ids":["`CDXGIOutput::DuplicateOutput'::`1'::catch$0"]}

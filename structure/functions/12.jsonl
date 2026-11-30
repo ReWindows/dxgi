@@ -5,3 +5,4 @@
 {"@id":"?AcquireExclusiveModeMutex@CModule@@QEAAJXZ","symbol_ids":["?AcquireExclusiveModeMutex@CModule@@QEAAJXZ"]}
 {"@id":"?LogResizeBuffersFullscreenProxyModeEvent@CDXGITelemetryHelper@@QEAAXPEAUDXGI_SWAP_CHAIN_DESC_INTERNAL@@PEAUIDXGIResource@@@Z","symbol_ids":["?LogResizeBuffersFullscreenProxyModeEvent@CDXGITelemetryHelper@@QEAAXPEAUDXGI_SWAP_CHAIN_DESC_INTERNAL@@PEAUIDXGIResource@@@Z","CDXGITelemetryHelper::LogResizeBuffersFullscreenProxyModeEvent"]}
 {"@id":"ATL::`dynamic atexit destructor for '_AtlWinModule''","symbol_ids":["ATL::`dynamic atexit destructor for '_AtlWinModule''"]}
+{"@id":"`CDXGISwapChain::ValidateResizeBuffers'::`1'::dtor$2","symbol_ids":["`CDXGISwapChain::ValidateResizeBuffers'::`1'::dtor$2"]}

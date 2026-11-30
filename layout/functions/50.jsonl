@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":22396,"/size":36,"@id":"??0CLockedDLLGlobals@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":302128,"/size":44,"@id":"?SetPrivateDataInterface@CDXGIFactory@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":276400,"/size":108,"@id":"DXGIGetDebugInterface1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":134667,"/size":37,"@id":"`CDXGIFactory::FinalConstruct'::`1'::catch$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":136678,"/size":27,"@id":"`CLazyModule::InsertSwapChain'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":138832,"/size":12,"@id":"`dynamic atexit destructor for 'g_Module''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":112300,"/size":48,"@id":"??0CLockedDLLGlobals@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":311824,"/size":44,"@id":"?SetPrivateDataInterface@CDXGIFactory@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":287920,"/size":108,"@id":"DXGIGetDebugInterface1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":147067,"/size":37,"@id":"`CDXGIFactory::FinalConstruct'::`1'::catch$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":150158,"/size":27,"@id":"`CLazyModule::InsertSwapChain'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":152368,"/size":12,"@id":"`dynamic atexit destructor for 'g_Module''"}

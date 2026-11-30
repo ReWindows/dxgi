@@ -8,3 +8,4 @@
 {"@id":"?UCAddUse@CPublicUseCountWatcher@@UEAAKXZ","symbol_ids":["?UCAddUse@CPublicUseCountWatcher@@UEAAKXZ"]}
 {"@id":"?remove@?$list@PEAVCDXGIAdapter@@V?$allocator@PEAVCDXGIAdapter@@@std@@@std@@QEAAXAEBQEAVCDXGIAdapter@@@Z","symbol_ids":["?remove@?$list@PEAVCDXGIAdapter@@V?$allocator@PEAVCDXGIAdapter@@@std@@@std@@QEAAXAEBQEAVCDXGIAdapter@@@Z"]}
 {"@id":"CreateDXGIFactory2","symbol_ids":["CreateDXGIFactory2"]}
+{"@id":"`CDXGI2Factory::CreateDisplaySwapChain'::`1'::dtor$2","symbol_ids":["`CDXGI2Factory::CreateDisplaySwapChain'::`1'::dtor$2"]}

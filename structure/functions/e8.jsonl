@@ -4,5 +4,6 @@
 {"@id":"?UnMapDesktopSurface@CDXGIOutputDuplication@@UEAAJXZ","symbol_ids":["?UnMapDesktopSurface@CDXGIOutputDuplication@@UEAAJXZ"]}
 {"@id":"Template_pqccPR3ppqqqqtxPR3PR3pxc","symbol_ids":["Template_pqccPR3ppqqqqtxPR3PR3pxc"]}
 {"@id":"_IsNonwritableInCurrentImage$filt$0","symbol_ids":["_IsNonwritableInCurrentImage$filt$0"]}
+{"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIOutput5>::SetPrivateDataHelper'::`1'::dtor$3","symbol_ids":["`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIOutput5>::SetPrivateDataHelper'::`1'::dtor$3"]}
 {"@id":"`CDXGISwapPool::CreateSwapBuffer'::`1'::dtor$4","symbol_ids":["`CDXGISwapPool::CreateSwapBuffer'::`1'::dtor$4"]}
 {"@id":"`MaximizedWindowedFullscreenGame'::`1'::dtor$1","symbol_ids":["`MaximizedWindowedFullscreenGame'::`1'::dtor$1"]}

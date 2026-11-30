@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 60 member(s).
+// Reconstructed from dxgi.dll by Windissect. 61 member(s).
 class CDXGIOutput {
 public:
     // Category: Method | Source: PDB Internal
@@ -22,6 +22,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?DuplicateOutput@CDXGIOutput@@UEAAJPEAUIUnknown@@PEAPEAUIDXGIOutputDuplication@@@Z
     virtual long DuplicateOutput(IUnknown *, IDXGIOutputDuplication * *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?DuplicateOutput1@CDXGIOutput@@UEAAJPEAUIUnknown@@IIPEBW4DXGI_FORMAT@@PEAPEAUIDXGIOutputDuplication@@@Z
+    virtual long DuplicateOutput1(IUnknown *, unsigned int, unsigned int, int const *, IDXGIOutputDuplication * *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?FillModeDescFromDesktop@CDXGIOutput@@QEAAXAEAVCDXGIModeDesc@@K@Z
     void FillModeDescFromDesktop(CDXGIModeDesc &, unsigned long);

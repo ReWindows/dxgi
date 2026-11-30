@@ -2,5 +2,5 @@
 {"@id":"?ETWWrite@CDXGIFactory@@QEAAXXZ","symbol_ids":["?ETWWrite@CDXGIFactory@@QEAAXXZ"]}
 {"@id":"?IsWindowedStereoEnabled@CDXGIFactory@@UEAAHXZ","symbol_ids":["?IsWindowedStereoEnabled@CDXGIFactory@@UEAAHXZ"]}
 {"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChain@@@@WFA@EAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChain@@@@WFA@EAAJAEBU_GUID@@PEAPEAX@Z"]}
-{"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIOutput4>::SetPrivateDataHelper'::`1'::dtor$6","symbol_ids":["`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIOutput4>::SetPrivateDataHelper'::`1'::dtor$6"]}
+{"@id":"`CDXGISwapChain::ValidateResizeBuffers'::`1'::dtor$3","symbol_ids":["`CDXGISwapChain::ValidateResizeBuffers'::`1'::dtor$3"]}
 {"@id":"`std::_Uninit_fill_n<SOutputDesc * __ptr64,unsigned __int64,SOutputDesc,std::allocator<SOutputDesc>,SOutputDesc>'::`1'::catch$0","symbol_ids":["`std::_Uninit_fill_n<SOutputDesc * __ptr64,unsigned __int64,SOutputDesc,std::allocator<SOutputDesc>,SOutputDesc>'::`1'::catch$0"]}

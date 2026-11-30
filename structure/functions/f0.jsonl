@@ -7,3 +7,4 @@
 {"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@WIA@EAAKXZ","symbol_ids":["?Release@?$CComObject@VCDXGIFactory@@@ATL@@WIA@EAAKXZ"]}
 {"@id":"?SetDecodeBuffer@CDXGISwapChain@@IEAAXPEAUIDXGIResource@@@Z","symbol_ids":["?SetDecodeBuffer@CDXGISwapChain@@IEAAXPEAUIDXGIResource@@@Z"]}
 {"@id":"McGenControlCallbackV2","symbol_ids":["McGenControlCallbackV2"]}
+{"@id":"`ATL::CComObject<CDXGI2Enumeration>::CreateInstance'::`1'::catch$0","symbol_ids":["`ATL::CComObject<CDXGI2Enumeration>::CreateInstance'::`1'::catch$0"]}

@@ -1,10 +1,11 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 55 member(s).
+// Reconstructed from dxgi.dll by Windissect. 57 member(s).
 class CD3D12Device {
 public:
     class ObjectLock;
+    class SPerQueueTypeData;
 public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?AcquireResource@CD3D12Device@@UEAAXPEAUIDXGIResource@@@Z
@@ -126,6 +127,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?RemoveDevice@CD3D12Device@@UEAAXJ@Z
     virtual void RemoveDevice(long);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?ResolveSharedResource@CD3D12Device@@UEAAXPEAUIDXGIResource@@@Z
+    virtual void ResolveSharedResource(IDXGIResource *);
     // Category: Method | Source: PE Export
     // Symbol: ?RotateResourceIdentities@CD3D12Device@@UEAAJPEAUIDXGIResource@@PEBQEAU2@I@Z
     virtual long RotateResourceIdentities(IDXGIResource *, IDXGIResource * const *, unsigned int);
@@ -161,14 +165,17 @@ private:
     // Symbol: ?AdjustPresentLimitSemaphore@CD3D12Device@@AEAAXI@Z
     void AdjustPresentLimitSemaphore(unsigned int);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?CloseAndSubmitCommandList@CD3D12Device@@AEAAXXZ
-    void CloseAndSubmitCommandList();
+    // Symbol: ?CloseAndSubmitCommandList@CD3D12Device@@AEAAXIW4QueueType@1@@Z
+    void CloseAndSubmitCommandList(unsigned int, int);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?CommandListSubmitted@CD3D12Device@@AEAAXXZ
-    void CommandListSubmitted();
+    // Symbol: ?CommandListSubmitted@CD3D12Device@@AEAAXIW4QueueType@1@@Z
+    void CommandListSubmitted(unsigned int, int);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?InitCommandList@CD3D12Device@@AEAAXXZ
-    void InitCommandList();
+    // Symbol: ?EnsureCommandList@CD3D12Device@@AEAAXW4QueueType@1@@Z
+    void EnsureCommandList(int);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?InitCommandList@CD3D12Device@@AEAAXIW4QueueType@1@@Z
+    void InitCommandList(unsigned int, int);
     // Category: Method | Source: PDB Internal
     // Symbol: ?ReturnCreatedResource@CD3D12Device@@AEAAJJPEAUIUnknown@@PEAUIDXGISwapChainInternal@@PEAUIUseCounted2@@_NAEBU_GUID@@PEAPEAX@Z
     long ReturnCreatedResource(long, IUnknown *, IDXGISwapChainInternal *, IUseCounted2*, bool, _GUID const &, void * *);

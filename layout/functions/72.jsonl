@@ -1,16 +1,16 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":221920,"/size":664,"@id":"??$GetDisplayModeListImpl@UDXGI_MODE_DESC1@@@CDXGIOutput@@QEAAJW4DXGI_FORMAT@@IPEAIPEAUDXGI_MODE_DESC1@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":229772,"/size":260,"@id":"??$StretchScanline@$0FI@$0FH@@@YAXPEAEII0II@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":238132,"/size":200,"@id":"??0CETWEvent_IDXGIOutput_TakeOwnership@@QEAA@PEAXPEBUIUnknown@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":349728,"/size":96,"@id":"?AddRef@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38752,"/size":572,"@id":"?ApplyCompatResolutionQuirking@@YAXPEAI0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":107960,"/size":66,"@id":"?DestroyMutex@CDXGIMutexInSeparateThread@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":129424,"/size":16,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGISwapPool@@@@WCI@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":355216,"/size":272,"@id":"?Release@?$CMTUseCountedObject@VCDXGISwapPool@@@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":76680,"/size":112,"@id":"?UseProxyFlip@CDXGISwapChain@@AEAA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":208520,"/size":60,"@id":"?_Destroy@?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@IEAAXPEAUSAdapterDesc@@0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":132544,"/size":12,"@id":"`ATL::CComObject<CDXGIFactory>::CreateInstance'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":305718,"/size":16,"@id":"`AutoHDC<ATL::CComPtr<IDXGISurface1> >::~AutoHDC<ATL::CComPtr<IDXGISurface1> >'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":369370,"/size":40,"@id":"`CD3D12Device::PresentExtended'::`1'::catch$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":131114,"/size":37,"@id":"`CDXGIOutput::CheckOverlaySupport'::`1'::catch$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":132326,"/size":40,"@id":"`CDXGIOutput::FindClosestMatchingModeFromDesktop'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":137595,"/size":12,"@id":"`CDXGISwapChain::SetFullscreenState'::`1'::dtor$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":234176,"/size":664,"@id":"??$GetDisplayModeListImpl@UDXGI_MODE_DESC1@@@CDXGIOutput@@QEAAJW4DXGI_FORMAT@@IPEAIPEAUDXGI_MODE_DESC1@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":242532,"/size":260,"@id":"??$StretchScanline@$0FI@$0FH@@@YAXPEAEII0II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":250160,"/size":200,"@id":"??0CETWEvent_IDXGIOutput_TakeOwnership@@QEAA@PEAXPEBUIUnknown@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":293856,"/size":96,"@id":"?AddRef@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38944,"/size":122,"@id":"?ApplyCompatResolutionQuirking@@YAXPEAI0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":123616,"/size":66,"@id":"?DestroyMutex@CDXGIMutexInSeparateThread@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":142160,"/size":16,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGISwapPool@@@@WCI@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":359696,"/size":304,"@id":"?Release@?$CMTUseCountedObject@VCDXGISwapPool@@@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":77776,"/size":113,"@id":"?UseProxyFlip@CDXGISwapChain@@AEAA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":217608,"/size":60,"@id":"?_Destroy@?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@IEAAXPEAUSAdapterDesc@@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":144899,"/size":12,"@id":"`ATL::CComObject<CDXGIFactory>::CreateInstance'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":315594,"/size":16,"@id":"`AutoHDC<ATL::CComPtr<IDXGISurface1> >::~AutoHDC<ATL::CComPtr<IDXGISurface1> >'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":376834,"/size":40,"@id":"`CD3D12Device::PresentExtended'::`1'::catch$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":143499,"/size":37,"@id":"`CDXGIOutput::CheckOverlaySupport'::`1'::catch$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":144726,"/size":40,"@id":"`CDXGIOutput::FindClosestMatchingModeFromDesktop'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":148642,"/size":12,"@id":"`CDXGISwapChain::SetFullscreenState'::`1'::dtor$4"}

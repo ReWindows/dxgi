@@ -2,6 +2,7 @@
 {"@id":"?EnumWarpAdapter@CDXGIFactory@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?EnumWarpAdapter@CDXGIFactory@@UEAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?GetDesc@CSourceBitsExistingDXGISurface@@UEAAXPEAUDXGI_SURFACE_DESC@@@Z","symbol_ids":["?GetDesc@CSourceBitsExistingDXGISurface@@UEAAXPEAUDXGI_SURFACE_DESC@@@Z"]}
 {"@id":"?GetHMonitor@CDXGIOutput@@QEAAPEAUHMONITOR__@@XZ","symbol_ids":["?GetHMonitor@CDXGIOutput@@QEAAPEAUHMONITOR__@@XZ"]}
+{"@id":"?WaitForVBlank@CDXGI2Display@@UEAAJXZ","symbol_ids":["?WaitForVBlank@CDXGI2Display@@UEAAJXZ"]}
 {"@id":"__imp_load_DispatchMessageA","symbol_ids":["__imp_load_DispatchMessageA"]}
 {"@id":"`CDXGIFactory::GetDeviceAdapter'::`1'::dtor$1","symbol_ids":["`CDXGIFactory::GetDeviceAdapter'::`1'::dtor$1"]}
 {"@id":"`std::vector<SAdapterDesc,std::allocator<SAdapterDesc> >::_Insert_n'::`1'::catch$1","symbol_ids":["`std::vector<SAdapterDesc,std::allocator<SAdapterDesc> >::_Insert_n'::`1'::catch$1"]}
