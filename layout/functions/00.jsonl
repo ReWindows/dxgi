@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":127552,"/size":32,"@id":"?GetDDIHandle@CD3D12Resource@@UEAAJPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":459888,"/size":144,"@id":"?UnregisterVideoMemoryBudgetChangeNotification@CDXGIAdapter@@UEAAXK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":512960,"/size":64,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_DxDb_Reparenting_Custom@@@details@wil@@QEAA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":593196,"/size":804,"@id":"SdbpGetRegistryMatchingAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":593212,"/size":804,"@id":"SdbpGetRegistryMatchingAttributes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":158324,"/size":139,"@id":"__imp_load_SetRestrictedErrorInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":294160,"/size":98,"@id":"`CDXGIOutputDuplication::AcquireNextFrame'::`1'::catch$25"}
 {"/cfg_edges":[],"/instructions":[],"/rva":184296,"/size":12,"@id":"`CDXGISwapChain::InitializeSwapChainDeviceState'::`1'::dtor$0"}

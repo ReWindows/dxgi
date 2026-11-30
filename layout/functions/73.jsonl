@@ -5,7 +5,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":45292,"/size":88,"@id":"?MaximizedWindowedSwapEffectTransition@CModule@@QEBA_NAEBUSAdapterDesc@@_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":457648,"/size":208,"@id":"?RegisterOcclusionStatusWindow@CDXGIFactory@@UEAAJPEAUHWND__@@IPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":503188,"/size":200,"@id":"?WaitWorker@@YAXPEAVCRegistryWatcher@@PEAU_TP_WAIT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":565232,"/size":180,"@id":"AslpFileVerStringBlockGetValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":565252,"/size":180,"@id":"AslpFileVerStringBlockGetValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":158952,"/size":139,"@id":"__imp_load_ConvertStringSecurityDescriptorToSecurityDescriptorW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":178522,"/size":27,"@id":"`CDXGISwapChain::CCreateFullscreenSentinel::~CCreateFullscreenSentinel'::`1'::catch$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":404013,"/size":37,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGIIndirectSwapChain>::SetPrivateDataHelper'::`1'::catch$14"}

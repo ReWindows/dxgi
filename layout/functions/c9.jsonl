@@ -8,5 +8,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":368976,"/size":64,"@id":"?SetAppCompatStringPointer@@YAX_KPEBD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":161400,"/size":28,"@id":"?__private_IsEnabledPreCheck@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_DList_Reparenting_Decision@@@details@wil@@QEAA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":375040,"/size":760,"@id":"?erase@?$_Tree@V?$_Tmap_traits@U?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@U?$less@U?$pair@U_LUID@@_K@std@@@2@V?$allocator@U?$pair@$$CBU?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@@std@@@2@$0A@@std@@@std@@QEAA?AV?$_Tree_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBU?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@@std@@@std@@@std@@@2@V?$_Tree_const_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBU?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@@std@@@std@@@std@@@2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":601368,"/size":208,"@id":"SdbFindFirstNamedTag"}
+{"/cfg_edges":[],"/instructions":[],"/rva":601384,"/size":208,"@id":"SdbFindFirstNamedTag"}
 {"/cfg_edges":[],"/instructions":[],"/rva":186480,"/size":5,"@id":"wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''"}

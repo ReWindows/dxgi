@@ -1,12 +1,12 @@
 {"/rva":314612,"/size":0,"/vaddr":6442765556,"@id":"??$StretchScanline@$0FH@$0BM@@@YAXPEAEII0II@Z"}
 {"/rva":51284,"/size":92,"/vaddr":6442502228,"@id":"??$_Uninit_def_fill_n@PEAUDISPLAYCONFIG_MODE_INFO@@_KV?$allocator@UDISPLAYCONFIG_MODE_INFO@@@std@@U1@@std@@YAXPEAUDISPLAYCONFIG_MODE_INFO@@_KAEAU?$_Wrap_alloc@V?$allocator@UDISPLAYCONFIG_MODE_INFO@@@std@@@0@0U_Nonscalar_ptr_iterator_tag@0@@Z"}
 {"/rva":71908,"/size":552,"/vaddr":6442522852,"@id":"??0SAdapterDesc@@QEAA@$$QEAU0@@Z"}
-{"/rva":698712,"/size":0,"/vaddr":6443149656,"@id":"??_C@_0BF@EEIGEJII@ASTC_10X6_UNORM_SRGB@"}
-{"/rva":671632,"/size":0,"/vaddr":6443122576,"@id":"??_C@_0CL@MKIFBCLB@QueryAdapterInfo?5for?5WDDM_1_3_C@"}
-{"/rva":714416,"/size":0,"/vaddr":6443165360,"@id":"??_C@_0EK@BLBDNGFA@For?5Wddm?5remote?5sessions?5only?5i@"}
-{"/rva":710816,"/size":0,"/vaddr":6443161760,"@id":"??_C@_0FD@DGMPAIKA@CheckMultiplaneOverlaySupportIn@"}
-{"/rva":716616,"/size":0,"/vaddr":6443167560,"@id":"??_C@_1BC@EAAIFPJE@?$AAs?$AA?9?$AA1?$AA?9?$AA5?$AA?9?$AA2?$AA0@"}
-{"/rva":666064,"/size":0,"/vaddr":6443117008,"@id":"??_C@_1EC@EFNHIMIH@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAd?$AAw?$AAm?$AAa@"}
+{"/rva":699176,"/size":0,"/vaddr":6443150120,"@id":"??_C@_0BF@EEIGEJII@ASTC_10X6_UNORM_SRGB@"}
+{"/rva":671648,"/size":0,"/vaddr":6443122592,"@id":"??_C@_0CL@MKIFBCLB@QueryAdapterInfo?5for?5WDDM_1_3_C@"}
+{"/rva":714880,"/size":0,"/vaddr":6443165824,"@id":"??_C@_0EK@BLBDNGFA@For?5Wddm?5remote?5sessions?5only?5i@"}
+{"/rva":711280,"/size":0,"/vaddr":6443162224,"@id":"??_C@_0FD@DGMPAIKA@CheckMultiplaneOverlaySupportIn@"}
+{"/rva":716880,"/size":0,"/vaddr":6443167824,"@id":"??_C@_1BC@EAAIFPJE@?$AAs?$AA?9?$AA1?$AA?9?$AA5?$AA?9?$AA2?$AA0@"}
+{"/rva":666080,"/size":0,"/vaddr":6443117024,"@id":"??_C@_1EC@EFNHIMIH@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAd?$AAw?$AAm?$AAa@"}
 {"/rva":41956,"/size":0,"/vaddr":6442492900,"@id":"?CloseHandle@details@wil@@YAXPEAX@Z"}
 {"/rva":39972,"/size":0,"/vaddr":6442490916,"@id":"?GetKernelCachedGpuPreference@@YAJAEAU_D3DKMT_HYBRID_LIST@@AEAW4GENERAL_GPU_PREFERENCE@@P6AXJPEBD2H@Z@Z"}
 {"/rva":54748,"/size":272,"/vaddr":6442505692,"@id":"?GetModuleInfo@@YA_NPEADPEA_K1@Z"}
@@ -19,8 +19,8 @@
 {"/procedure_size":427,"/rva":65824,"/size":427,"/vaddr":6442516768,"@id":"CDXGIFactory::SampleAdapters"}
 {"/procedure_size":246,"/rva":145120,"/size":246,"/vaddr":6442596064,"@id":"CMTUseCountedObject<CDXGISwapChainDWMClass<CDXGISwapChainDWMLegacy> >::Release"}
 {"/rva":362592,"/size":128,"/vaddr":6442813536,"@id":"DXGIDumpJournal"}
-{"/rva":706176,"/size":0,"/vaddr":6443157120,"@id":"IDXGIOutput_GetGammaControlCapabilities_Stop"}
-{"/rva":705520,"/size":0,"/vaddr":6443156464,"@id":"IID_IDXGIDevice"}
+{"/rva":706640,"/size":0,"/vaddr":6443157584,"@id":"IDXGIOutput_GetGammaControlCapabilities_Stop"}
+{"/rva":705984,"/size":0,"/vaddr":6443156928,"@id":"IID_IDXGIDevice"}
 {"/rva":539204,"/size":96,"/vaddr":6442990148,"@id":"RtlStringCchLengthW"}
 {"/rva":148908,"/size":580,"/vaddr":6442599852,"@id":"_CRT_INIT"}
 {"/rva":158795,"/size":18,"/vaddr":6442609739,"@id":"__imp_load_D3DKMTDispMgrSourceOperation"}
@@ -30,4 +30,4 @@
 {"/procedure_size":12,"/rva":182336,"/size":12,"/vaddr":6442633280,"@id":"`CDXGISwapChain::MakeWindowAssociation'::`1'::dtor$0"}
 {"/procedure_size":40,"/rva":358594,"/size":40,"/vaddr":6442809538,"@id":"`std::_Hash<std::_Umap_traits<HWND__ *,CLazyModule::DCompositionInfo,std::_Uhash_compare<HWND__ *,std::hash<HWND__ *>,std::equal_to<HWND__ *> >,std::allocator<std::pair<HWND__ * const,CLazyModule::DCompositionInfo> >,0> >::_Insert<std::pair<HWND__ * const,CLazyModule::DCompositionInfo> &,std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<HWND__ * const,CLazyModule::DCompositionInfo> > > > >'::`1'::catch$1"}
 {"/procedure_size":12,"/rva":381658,"/size":12,"/vaddr":6442832602,"@id":"`std::_Unguarded_partition<SAdapterDesc *>'::`1'::dtor$2"}
-{"/rva":649304,"/size":0,"/vaddr":6443100248,"@id":"api-ms-win-core-debug-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":649320,"/size":0,"/vaddr":6443100264,"@id":"api-ms-win-core-debug-l1-1-0_NULL_THUNK_DATA"}

@@ -8,7 +8,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":404208,"/size":48,"@id":"?SetPrivateDataInterface@CDXGISwapChain@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":186560,"/size":5,"@id":"ATL::`dynamic atexit destructor for '_AtlBaseModule''"}
 {"/cfg_edges":[],"/instructions":[],"/rva":356784,"/size":204,"@id":"McTemplateU0ppqz_EtwEventWriteTransfer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":600352,"/size":880,"@id":"SdbpSearchDbForPackage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":600368,"/size":880,"@id":"SdbpSearchDbForPackage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":154420,"/size":139,"@id":"__imp_load_DeleteObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":152515,"/size":21,"@id":"__imp_load_DwmpDxGetWindowSharedSurface"}
 {"/cfg_edges":[],"/instructions":[],"/rva":347499,"/size":12,"@id":"`CDXGIOutput::GetDisplaySurfaceDataForDIB'::`1'::dtor$1"}

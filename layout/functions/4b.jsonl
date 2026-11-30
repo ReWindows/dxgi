@@ -7,7 +7,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":286096,"/size":144,"@id":"?StringCchPrintfA@details@wil@@YAJPEAD_KPEBDZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":505280,"/size":64,"@id":"?_Log_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":34852,"/size":184,"@id":"?_Reallocate@?$vector@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@std@@U?$_Wrap_alloc@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@std@@@std@@@2@@std@@IEAAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":594096,"/size":348,"@id":"SdbpInitializeSearchDBContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":594112,"/size":348,"@id":"SdbpInitializeSearchDBContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":150150,"/size":26,"@id":"__CxxFrameHandler3"}
 {"/cfg_edges":[],"/instructions":[],"/rva":160197,"/size":18,"@id":"__imp_load_D3DKMTGetCachedHybridQueryValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":493807,"/size":12,"@id":"`CD3D12Device::GetCaps'::`1'::dtor$0"}

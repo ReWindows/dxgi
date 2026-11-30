@@ -7,8 +7,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":36700,"/size":232,"@id":"?QueryUserSettings@PerAppUserSettingsHelper@@QEAAJW4DX_DATABASE_QUERY_TYPE@@PEAGIPEBGP6AXJPEBD3H@Z@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":186592,"/size":5,"@id":"ATL::`dynamic atexit destructor for '_AtlComModule''"}
 {"/cfg_edges":[],"/instructions":[],"/rva":555272,"/size":213,"@id":"AslpFileGetChecksum"}
-{"/cfg_edges":[],"/instructions":[],"/rva":580452,"/size":160,"@id":"SdbReadQWORDTag"}
-{"/cfg_edges":[],"/instructions":[],"/rva":581012,"/size":376,"@id":"SdbpGetStringTableItemFromStringRef"}
+{"/cfg_edges":[],"/instructions":[],"/rva":580468,"/size":160,"@id":"SdbReadQWORDTag"}
+{"/cfg_edges":[],"/instructions":[],"/rva":581028,"/size":376,"@id":"SdbpGetStringTableItemFromStringRef"}
 {"/cfg_edges":[],"/instructions":[],"/rva":152620,"/size":139,"@id":"__imp_load_DCompositionCreateSurfaceHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":153949,"/size":139,"@id":"__imp_load_GetDeviceCaps"}
 {"/cfg_edges":[],"/instructions":[],"/rva":400879,"/size":12,"@id":"`CDXGIFactory::OnAltEnter'::`1'::dtor$0"}

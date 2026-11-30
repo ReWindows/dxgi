@@ -5,6 +5,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":281088,"/size":256,"@id":"?GetThreadContext@ThreadFailureCallbackHolder@details@wil@@SA_NPEAUFailureInfo@3@PEAV123@PEAD_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":140464,"/size":662,"@id":"?SetFullscreenState@CDXGISwapChain@@UEAAJHPEAUIDXGIOutput@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":128816,"/size":24,"@id":"?UCBreakCyclicReferences@CDXGIIndirectSwapChain@@UEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":571792,"/size":928,"@id":"SdbpAddMatch"}
+{"/cfg_edges":[],"/instructions":[],"/rva":571812,"/size":928,"@id":"SdbpAddMatch"}
 {"/cfg_edges":[],"/instructions":[],"/rva":158813,"/size":139,"@id":"__imp_load_GetCurrentDpiInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":156241,"/size":18,"@id":"__imp_load_RegisterClassA"}

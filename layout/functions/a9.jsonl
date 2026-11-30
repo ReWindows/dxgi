@@ -6,8 +6,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":126416,"/size":16,"@id":"?RetireUsage@CDXGIBaseAdapter@@UEAAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":543572,"/size":3004,"@id":"AslPathWildcardFindNext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":408500,"/size":58,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,`CDXGISwapChain::GetLastPresentCount'::`2'::SAPIETWHelper>::operator="}
-{"/cfg_edges":[],"/instructions":[],"/rva":568004,"/size":700,"@id":"SdbExeGetExtraFlags"}
-{"/cfg_edges":[],"/instructions":[],"/rva":611536,"/size":168,"@id":"SdbpGetPathSystem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":568024,"/size":700,"@id":"SdbExeGetExtraFlags"}
+{"/cfg_edges":[],"/instructions":[],"/rva":611552,"/size":168,"@id":"SdbpGetPathSystem"}
 {"/cfg_edges":[],"/instructions":[],"/rva":159091,"/size":18,"@id":"__imp_load_D3DKMTSetVidPnSourceHwProtection"}
 {"/cfg_edges":[],"/instructions":[],"/rva":156923,"/size":139,"@id":"__imp_load_GetProcessDpiAwarenessInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":493177,"/size":12,"@id":"`CD3D12Device::GetAdapterKernelHandle'::`1'::dtor$0"}

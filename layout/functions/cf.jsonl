@@ -4,8 +4,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":165904,"/size":16,"@id":"?Release@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@WFI@EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":138440,"/size":53,"@id":"?Release@CrossAdapterFence@CDXGISwapChain@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":288808,"/size":88,"@id":"?reset@shared_buffer@details@wil@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":567820,"/size":120,"@id":"AslpFileLargeMapDelete"}
-{"/cfg_edges":[],"/instructions":[],"/rva":577668,"/size":204,"@id":"SdbpFindLocalDatabaseByGUID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":567840,"/size":120,"@id":"AslpFileLargeMapDelete"}
+{"/cfg_edges":[],"/instructions":[],"/rva":577688,"/size":204,"@id":"SdbpFindLocalDatabaseByGUID"}
 {"/cfg_edges":[],"/instructions":[],"/rva":491938,"/size":42,"@id":"`CD3D12Device::CreateSurfaceInternalExtended'::`1'::dtor$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":179714,"/size":34,"@id":"`CDXGIFactory::MakeWindowAssociation'::`1'::catch$10"}
 {"/cfg_edges":[],"/instructions":[],"/rva":183621,"/size":12,"@id":"`CDXGIIUnknownNotifier<CDXGISwapChain,CDXGIFactory>::New'::`1'::dtor$0"}

@@ -7,8 +7,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":39376,"/size":82,"@id":"?StringCbPrintfW@@YAJPEAG_KPEBGZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":288428,"/size":36,"@id":"?length@?$char_traits@D@std@@SA_KPEBD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":535388,"/size":176,"@id":"AslRegistryOpenKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":584172,"/size":276,"@id":"SdbpCheckForMatch"}
-{"/cfg_edges":[],"/instructions":[],"/rva":581484,"/size":172,"@id":"SdbpReadStringRef"}
+{"/cfg_edges":[],"/instructions":[],"/rva":584188,"/size":276,"@id":"SdbpCheckForMatch"}
+{"/cfg_edges":[],"/instructions":[],"/rva":581500,"/size":172,"@id":"SdbpReadStringRef"}
 {"/cfg_edges":[],"/instructions":[],"/rva":149488,"/size":68,"@id":"_DllMainCRTStartup"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8800,"/size":96,"@id":"_tlgEnableCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":471649,"/size":32,"@id":"`std::_Tree_buy<std::pair<std::pair<_LUID,unsigned __int64> const ,IDXGILightweightDevice *>,std::allocator<std::pair<std::pair<_LUID,unsigned __int64> const ,IDXGILightweightDevice *> > >::_Buynode0'::`1'::catch$0"}

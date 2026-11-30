@@ -5,6 +5,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":165696,"/size":16,"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@WLA@EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":404064,"/size":48,"@id":"?SetPrivateDataInterface@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter4@@@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":534408,"/size":620,"@id":"AslRegistryGetStringExpand"}
-{"/cfg_edges":[],"/instructions":[],"/rva":607948,"/size":376,"@id":"SdbpCreateSDBLookupEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":607964,"/size":376,"@id":"SdbpCreateSDBLookupEntry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":181888,"/size":12,"@id":"`CAdjustEnumForHybrid<CDXGIFactoryWrapper>::AdjustEnumForHybrid'::`1'::dtor$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":485224,"/size":12,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$12"}

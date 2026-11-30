@@ -1,11 +1,11 @@
 {"/rva":313200,"/size":180,"/vaddr":6442764144,"@id":"??$StretchScanline@$0BN@$0BN@@@YAXPEAEII0II@Z"}
 {"/rva":16664,"/size":0,"/vaddr":6442467608,"@id":"??4?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAB@@@V?$Valid@$0IIHKAAAF@@@V?$Valid@$0IIHKAAAL@@@V?$Valid@$0IIHKAAAE@@@VNoOp@@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@@@VDXGIContractHrBase@@@@QEAA?AV0@J@Z"}
-{"/rva":643344,"/size":0,"/vaddr":6443094288,"@id":"??_7?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@6BCDestructionNotifier@@@"}
-{"/rva":657688,"/size":0,"/vaddr":6443108632,"@id":"??_C@_0BD@CCEDDPFJ@D3DKMTCreateDevice@"}
+{"/rva":643488,"/size":0,"/vaddr":6443094432,"@id":"??_7?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@6BCDestructionNotifier@@@"}
+{"/rva":657704,"/size":0,"/vaddr":6443108648,"@id":"??_C@_0BD@CCEDDPFJ@D3DKMTCreateDevice@"}
 {"/rva":731232,"/size":0,"/vaddr":6443182176,"@id":"??_C@_0BD@COEPMOEJ@SdbGetStringTagPtr@"}
 {"/rva":725368,"/size":0,"/vaddr":6443176312,"@id":"??_C@_0CC@HPCEKKIJ@AslpFileGetPeExportNameExeWrapp@"}
-{"/rva":718312,"/size":0,"/vaddr":6443169256,"@id":"??_C@_0CI@KLEGFALM@AslEnvGetSystem32DirPathBuf?5fai@"}
-{"/rva":696704,"/size":0,"/vaddr":6443147648,"@id":"??_C@_0N@EJCDBEHA@R16_TYPELESS@"}
+{"/rva":718760,"/size":0,"/vaddr":6443169704,"@id":"??_C@_0CI@KLEGFALM@AslEnvGetSystem32DirPathBuf?5fai@"}
+{"/rva":697168,"/size":0,"/vaddr":6443148112,"@id":"??_C@_0N@EJCDBEHA@R16_TYPELESS@"}
 {"/rva":361684,"/size":60,"/vaddr":6442812628,"@id":"?Attach@?$ComPtr@UIDCompositionVisual@@@WRL@Microsoft@@QEAAXPEAUIDCompositionVisual@@@Z"}
 {"/rva":423856,"/size":112,"/vaddr":6442874800,"@id":"?GetCurrentBackBufferIndex@CDXGISwapChain@@UEAAIXZ"}
 {"/rva":501840,"/size":112,"/vaddr":6442952784,"@id":"?GetDesc@CD3D12Resource@@UEAAJPEAUDXGI_SURFACE_DESC@@@Z"}
@@ -14,9 +14,9 @@
 {"/rva":72952,"/size":224,"/vaddr":6442523896,"@id":"?_Reallocate@?$vector@U_D3DKMT_ADAPTERINFO@@V?$allocator@U_D3DKMT_ADAPTERINFO@@@std@@@std@@IEAAX_K@Z"}
 {"/rva":848968,"/size":0,"/vaddr":6443299912,"@id":"?g_wil_details_apiSubscribeFeatureStateChangeNotification@@3P6AXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@ZEA"}
 {"/procedure_size":43,"/rva":147888,"/size":43,"/vaddr":6442598832,"@id":"CDXGISwapChain::GetResourceParent"}
-{"/rva":705648,"/size":0,"/vaddr":6443156592,"@id":"IDXGISwapChainPartner_GetColorSpace_Start"}
+{"/rva":706112,"/size":0,"/vaddr":6443157056,"@id":"IDXGISwapChainPartner_GetColorSpace_Start"}
 {"/rva":456736,"/size":132,"/vaddr":6442907680,"@id":"McTemplateU0pqt_EtwEventWriteTransfer"}
-{"/rva":649480,"/size":0,"/vaddr":6443100424,"@id":"__imp_DuplicateHandle"}
+{"/rva":649496,"/size":0,"/vaddr":6443100440,"@id":"__imp_DuplicateHandle"}
 {"/rva":885704,"/size":0,"/vaddr":6443336648,"@id":"__imp_SetWindowDisplayAffinity"}
 {"/procedure_size":12,"/rva":178901,"/size":12,"/vaddr":6442629845,"@id":"`CDXGIFactory::CreateSwapChainDWMImpl'::`1'::dtor$1"}
 {"/procedure_size":12,"/rva":305466,"/size":12,"/vaddr":6442756410,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIOutput6>::SetPrivateDataHelper'::`1'::dtor$2"}

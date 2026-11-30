@@ -9,6 +9,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":557418,"/size":40,"@id":"AslpFileGetExeWrapper$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":552536,"/size":280,"@id":"AslpFileMappingGetFileKind"}
 {"/cfg_edges":[],"/instructions":[],"/rva":549296,"/size":152,"@id":"RtlStringCchCopyNW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":580296,"/size":156,"@id":"SdbReadDWORDTag"}
+{"/cfg_edges":[],"/instructions":[],"/rva":580312,"/size":156,"@id":"SdbReadDWORDTag"}
 {"/cfg_edges":[],"/instructions":[],"/rva":184162,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$16"}
 {"/cfg_edges":[],"/instructions":[],"/rva":178956,"/size":12,"@id":"`CDXGITelemetryHelper::LogCreateSwapChainEvent_Worker'::`1'::dtor$0"}

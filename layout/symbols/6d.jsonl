@@ -3,8 +3,8 @@
 {"/rva":485864,"/size":436,"/vaddr":6442936808,"@id":"??1CD3D12Device@@QEAA@XZ"}
 {"/rva":34308,"/size":0,"/vaddr":6442485252,"@id":"??1CPrivateData@@QEAA@XZ"}
 {"/rva":45664,"/size":0,"/vaddr":6442496608,"@id":"??1SGuid@@QEAA@XZ"}
-{"/rva":719440,"/size":0,"/vaddr":6443170384,"@id":"??_C@_0BO@KHIHGBEI@NtOpenKey?5failed?5for?5?$CFws?5?$FL?$CFx?$FN@"}
-{"/rva":715168,"/size":0,"/vaddr":6443166112,"@id":"??_C@_0DK@KKPPGFKO@QueryDirectXDatabaseConfig?5call@"}
+{"/rva":719888,"/size":0,"/vaddr":6443170832,"@id":"??_C@_0BO@KHIHGBEI@NtOpenKey?5failed?5for?5?$CFws?5?$FL?$CFx?$FN@"}
+{"/rva":715632,"/size":0,"/vaddr":6443166576,"@id":"??_C@_0DK@KKPPGFKO@QueryDirectXDatabaseConfig?5call@"}
 {"/rva":330064,"/size":140,"/vaddr":6442781008,"@id":"??_GCSourceBitsExistingDXGISurface@@UEAAPEAXI@Z"}
 {"/rva":163408,"/size":0,"/vaddr":6442614352,"@id":"?AddRef@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WFI@EAAKXZ"}
 {"/rva":163408,"/size":16,"/vaddr":6442614352,"@id":"?AddRef@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WFI@EAAKXZ"}
@@ -21,10 +21,10 @@
 {"/procedure_size":485,"/rva":93808,"/size":485,"/vaddr":6442544752,"@id":"CDXGIOutput::TakeRef"}
 {"/procedure_size":30,"/rva":16832,"/size":30,"/vaddr":6442467776,"@id":"CDXGISwapChain::IsHwndBinding"}
 {"/procedure_size":45,"/rva":408960,"/size":45,"/vaddr":6442859904,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,`CDXGISwapChain::SetSourceRect'::`2'::SAPIETWHelper>::operator long"}
-{"/rva":706624,"/size":0,"/vaddr":6443157568,"@id":"EventReportOutput"}
-{"/rva":603332,"/size":84,"/vaddr":6443054276,"@id":"SdbGetTagFromTagID"}
-{"/rva":693744,"/size":0,"/vaddr":6443144688,"@id":"_GUID_6f66a9a0_bece_4ee8_b11b_990eb38ed976"}
-{"/rva":651144,"/size":0,"/vaddr":6443102088,"@id":"__imp_LdrResSearchResource"}
-{"/rva":650736,"/size":0,"/vaddr":6443101680,"@id":"__imp__wcsnicmp"}
+{"/rva":707088,"/size":0,"/vaddr":6443158032,"@id":"EventReportOutput"}
+{"/rva":603348,"/size":84,"/vaddr":6443054292,"@id":"SdbGetTagFromTagID"}
+{"/rva":693968,"/size":0,"/vaddr":6443144912,"@id":"_GUID_6f66a9a0_bece_4ee8_b11b_990eb38ed976"}
+{"/rva":651160,"/size":0,"/vaddr":6443102104,"@id":"__imp_LdrResSearchResource"}
+{"/rva":650752,"/size":0,"/vaddr":6443101696,"@id":"__imp__wcsnicmp"}
 {"/procedure_size":12,"/rva":409809,"/size":12,"/vaddr":6442860753,"@id":"`<lambda_d254e9632de685c8c421165889285038>::operator()'::`1'::dtor$2"}
 {"/procedure_size":12,"/rva":452765,"/size":12,"/vaddr":6442903709,"@id":"`TComObject<CD3D12Device>::CreateInstance'::`1'::dtor$2"}

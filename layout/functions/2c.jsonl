@@ -6,10 +6,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":286980,"/size":16,"@id":"?_FailFastImmediate_Unexpected@in1diag3@details@wil@@YAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":536300,"/size":380,"@id":"AslGuidToString_UStr"}
 {"/cfg_edges":[],"/instructions":[],"/rva":535028,"/size":128,"@id":"AslRegistryGetUInt32"}
-{"/cfg_edges":[],"/instructions":[],"/rva":586688,"/size":960,"@id":"SdbpCheckMatchingRegistryValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":591108,"/size":136,"@id":"SdbpCheckRuntimePlatformV2Impl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":573972,"/size":236,"@id":"SdbpGetPermLayerKeysWithSignature"}
-{"/cfg_edges":[],"/instructions":[],"/rva":581388,"/size":96,"@id":"SdbpGetTagHeadSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":586704,"/size":960,"@id":"SdbpCheckMatchingRegistryValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":591124,"/size":136,"@id":"SdbpCheckRuntimePlatformV2Impl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":573992,"/size":236,"@id":"SdbpGetPermLayerKeysWithSignature"}
+{"/cfg_edges":[],"/instructions":[],"/rva":581404,"/size":96,"@id":"SdbpGetTagHeadSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":513960,"/size":176,"@id":"TraceLoggingRegisterEx_EventRegister_EventSetInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":177766,"/size":12,"@id":"`CDXGIFactory::CreateSoftwareAdapter'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":178663,"/size":12,"@id":"`CDXGISwapChain::SetFullscreenState'::`1'::dtor$1"}

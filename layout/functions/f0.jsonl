@@ -8,5 +8,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":442420,"/size":204,"@id":"?SetDecodeBuffer@CDXGISwapChain@@IEAAXPEAUIDXGIResource@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":104404,"/size":140,"@id":"?wil_details_NtQueryWnfStateData@@YAJPEBU__WIL__WNF_STATE_NAME@@PEBU__WIL__WNF_TYPE_ID@@PEBXPEAKPEAX3@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":377216,"/size":296,"@id":"McGenControlCallbackV2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":601696,"/size":176,"@id":"SdbFindFirstTagRef"}
+{"/cfg_edges":[],"/instructions":[],"/rva":601712,"/size":176,"@id":"SdbFindFirstTagRef"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4176,"/size":32,"@id":"wil::details::`dynamic initializer for 'g_featureStateManager''"}

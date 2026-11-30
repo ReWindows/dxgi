@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":355232,"/size":56,"@id":"?Unmap@CSourceBitsExistingDXGISurface@@UEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":459808,"/size":80,"@id":"?UnregisterStereoStatusWinRTDisplayPropertiesCB@CDXGIFactory@@UEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":500864,"/size":246,"@id":"?WaitForFence@CD3D12Device@@UEAAJPEAUIDXGIFenceInternal@@_KI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":579584,"/size":116,"@id":"SdbGetBinaryTagData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":579600,"/size":116,"@id":"SdbGetBinaryTagData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":156784,"/size":139,"@id":"__imp_load_GetWindowCompositionAttribute"}
 {"/cfg_edges":[],"/instructions":[],"/rva":403934,"/size":16,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGIIndirectSwapChain>::SetPrivateDataHelper'::`1'::dtor$7"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4576,"/size":25,"@id":"`dynamic initializer for 'g_DXGKernel''"}

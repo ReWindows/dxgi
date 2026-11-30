@@ -1,11 +1,11 @@
 {"/rva":291472,"/size":0,"/vaddr":6442742416,"@id":"??1?$CComPtr@UIDXGIOutputDuplication@@@ATL@@QEAA@XZ"}
 {"/rva":129468,"/size":0,"/vaddr":6442580412,"@id":"??1CDestructionNotifier@@QEAA@XZ"}
-{"/rva":643176,"/size":0,"/vaddr":6443094120,"@id":"??_7ResultException@wil@@6B@"}
-{"/rva":664584,"/size":0,"/vaddr":6443115528,"@id":"??_C@_0BA@FDIJKJCL@no_buffer_space@"}
-{"/rva":721192,"/size":0,"/vaddr":6443172136,"@id":"??_C@_0BA@KEOLBOEM@AslGuidToString@"}
-{"/rva":722048,"/size":0,"/vaddr":6443172992,"@id":"??_C@_0BO@EGIGDNGO@RtlStringCbCopyNW?5failed?5?$FL?$CFx?$FN@"}
-{"/rva":724200,"/size":0,"/vaddr":6443175144,"@id":"??_C@_1BK@GKLIJHC@?$AAD?$AAi?$AAd?$AA?5?$AAn?$AAo?$AAt?$AA?5?$AAf?$AAi?$AAn?$AAd@"}
-{"/rva":724776,"/size":0,"/vaddr":6443175720,"@id":"??_C@_1DC@HCLBMGIA@?$AA?2?$AAV?$AAa?$AAr?$AAF?$AAi?$AAl?$AAe?$AAI?$AAn?$AAf?$AAo?$AA?2?$AAT?$AAr@"}
+{"/rva":643320,"/size":0,"/vaddr":6443094264,"@id":"??_7ResultException@wil@@6B@"}
+{"/rva":664600,"/size":0,"/vaddr":6443115544,"@id":"??_C@_0BA@FDIJKJCL@no_buffer_space@"}
+{"/rva":721624,"/size":0,"/vaddr":6443172568,"@id":"??_C@_0BA@KEOLBOEM@AslGuidToString@"}
+{"/rva":722480,"/size":0,"/vaddr":6443173424,"@id":"??_C@_0BO@EGIGDNGO@RtlStringCbCopyNW?5failed?5?$FL?$CFx?$FN@"}
+{"/rva":724632,"/size":0,"/vaddr":6443175576,"@id":"??_C@_1BK@GKLIJHC@?$AAD?$AAi?$AAd?$AA?5?$AAn?$AAo?$AAt?$AA?5?$AAf?$AAi?$AAn?$AAd@"}
+{"/rva":673688,"/size":0,"/vaddr":6443124632,"@id":"??_C@_1DC@HCLBMGIA@?$AA?2?$AAV?$AAa?$AAr?$AAF?$AAi?$AAl?$AAe?$AAI?$AAn?$AAf?$AAo?$AA?2?$AAT?$AAr@"}
 {"/rva":166368,"/size":16,"/vaddr":6442617312,"@id":"?AddRef@?$CUseCountedObject@VCD3D12Fence@@@@W7EAAKXZ"}
 {"/rva":86080,"/size":0,"/vaddr":6442537024,"@id":"?ComposePartialPresentation@CDXGISwapChain@@QEAAJAEAU_D3DKMT_DIRTYREGIONS@@KAEAIIPEBUtagRECT@@PEBUDXGI_SCROLL_RECT@@@Z"}
 {"/rva":7600,"/size":0,"/vaddr":6442458544,"@id":"?ConvertGraphicsPreemptionEnum@@YA?AW4DXGI_GRAPHICS_PREEMPTION_GRANULARITY@@W4_D3DKMDT_GRAPHICS_PREEMPTION_GRANULARITY@@@Z"}
@@ -20,10 +20,10 @@
 {"/rva":147224,"/size":0,"/vaddr":6442598168,"@id":"?wil_details_FeatureReporting_ReportUsageToServiceDirect@@YAHPEAUwil_details_FeatureReportingCache@@IHHW4wil_details_ServiceReportingKind@@I_K@Z"}
 {"/rva":538056,"/size":152,"/vaddr":6442989000,"@id":"AslStringSearchA"}
 {"/procedure_size":47,"/rva":133420,"/size":47,"/vaddr":6442584364,"@id":"CETWEvent_IDXGISwapChain_ResizeBuffers::~CETWEvent_IDXGISwapChain_ResizeBuffers"}
-{"/rva":591244,"/size":708,"/vaddr":6443042188,"@id":"SdbpCreateSearchDBContext"}
-{"/rva":649992,"/size":0,"/vaddr":6443100936,"@id":"__imp_CreateSemaphoreExW"}
-{"/rva":649528,"/size":0,"/vaddr":6443100472,"@id":"__imp_GetProcessHeap"}
-{"/rva":650776,"/size":0,"/vaddr":6443101720,"@id":"__imp_wcsstr"}
+{"/rva":591260,"/size":708,"/vaddr":6443042204,"@id":"SdbpCreateSearchDBContext"}
+{"/rva":650008,"/size":0,"/vaddr":6443100952,"@id":"__imp_CreateSemaphoreExW"}
+{"/rva":649544,"/size":0,"/vaddr":6443100488,"@id":"__imp_GetProcessHeap"}
+{"/rva":650792,"/size":0,"/vaddr":6443101736,"@id":"__imp_wcsstr"}
 {"/rva":156500,"/size":0,"/vaddr":6442607444,"@id":"__tailMerge_ext_ms_win_ntuser_keyboard_l1_1_0_dll"}
 {"/procedure_size":12,"/rva":176657,"/size":12,"/vaddr":6442627601,"@id":"`CDXGISwapChain::GetDirectFlipAddRefedOutput'::`1'::dtor$2"}
 {"/procedure_size":12,"/rva":364115,"/size":12,"/vaddr":6442815059,"@id":"`CLazyModule::ETWRundown'::`1'::dtor$2"}
@@ -33,4 +33,4 @@
 {"/procedure_size":96,"/rva":324960,"/size":96,"/vaddr":6442775904,"@id":"std::remove_if<std::_Vector_iterator<std::_Vector_val<std::_Simple_types<CDXGIEnumeratedMode> > >,<lambda_f95ccdc2c920af50f5d8092d5a692460> >"}
 {"/procedure_size":182,"/rva":72764,"/size":182,"/vaddr":6442523708,"@id":"std::vector<_D3DKMT_ADAPTERINFO,std::allocator<_D3DKMT_ADAPTERINFO> >::_Reserve"}
 {"/procedure_size":317,"/rva":106048,"/size":317,"/vaddr":6442556992,"@id":"wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData>::Acquire"}
-{"/rva":649648,"/size":0,"/vaddr":6443100592,"@id":"api-ms-win-core-libraryloader-l1-2-0_NULL_THUNK_DATA"}
+{"/rva":649664,"/size":0,"/vaddr":6443100608,"@id":"api-ms-win-core-libraryloader-l1-2-0_NULL_THUNK_DATA"}

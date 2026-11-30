@@ -7,7 +7,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":532112,"/size":328,"@id":"AslDoesDirectoryExistNtPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":537812,"/size":244,"@id":"AslStringPatternMatchW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":558941,"/size":40,"@id":"AslpFileGetImageNtHeader$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":613224,"/size":64,"@id":"SdbFindNextStringIndexedTag"}
+{"/cfg_edges":[],"/instructions":[],"/rva":613240,"/size":64,"@id":"SdbFindNextStringIndexedTag"}
 {"/cfg_edges":[],"/instructions":[],"/rva":176823,"/size":12,"@id":"`CDXGIFactory::CreateSwapChainValidate'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":183490,"/size":12,"@id":"`CDXGIOutput::TakeOwnershipImpl'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":184187,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$17"}

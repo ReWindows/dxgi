@@ -1,10 +1,10 @@
 {"/rva":314612,"/size":276,"/vaddr":6442765556,"@id":"??$StretchScanline@$0FL@$0BN@@@YAXPEAEII0II@Z"}
 {"/rva":382084,"/size":76,"/vaddr":6442833028,"@id":"??$rotate@PEAW4DXGI_GPU_PREFERENCE@@@std@@YAPEAW4DXGI_GPU_PREFERENCE@@PEAW41@00@Z"}
 {"/rva":484336,"/size":678,"/vaddr":6442935280,"@id":"??0CD3D12Device@@QEAA@AEBUTConstructorArgs@0@@Z"}
-{"/rva":660000,"/size":0,"/vaddr":6443110944,"@id":"??_C@_0BD@BIKEOMAO@D3DKMTMakeResident@"}
+{"/rva":660016,"/size":0,"/vaddr":6443110960,"@id":"??_C@_0BD@BIKEOMAO@D3DKMTMakeResident@"}
 {"/rva":731840,"/size":0,"/vaddr":6443182784,"@id":"??_C@_0BF@BPPGAGIB@Error?5reading?5buffer@"}
-{"/rva":733152,"/size":0,"/vaddr":6443184096,"@id":"??_C@_0BK@JNHKJALB@Failed?5to?5allocate?5memory@"}
-{"/rva":739496,"/size":0,"/vaddr":6443190440,"@id":"??_C@_0DF@OGEFBPKL@SdbGetPathCustomSdb?5failed?5to?5g@"}
+{"/rva":733072,"/size":0,"/vaddr":6443184016,"@id":"??_C@_0BK@JNHKJALB@Failed?5to?5allocate?5memory@"}
+{"/rva":739456,"/size":0,"/vaddr":6443190400,"@id":"??_C@_0DF@OGEFBPKL@SdbGetPathCustomSdb?5failed?5to?5g@"}
 {"/rva":727168,"/size":0,"/vaddr":6443178112,"@id":"??_C@_0EK@BBGMMJCF@AslpFileLargeGetChecksumAttribu@"}
 {"/rva":139520,"/size":0,"/vaddr":6442590464,"@id":"?ApplyHighDPIAwareShim@@YA_NPEAUHMONITOR__@@@Z"}
 {"/rva":9408,"/size":0,"/vaddr":6442460352,"@id":"?CheckDirectFlipSupport@CDXGISwapChain@@UEAAJIPEAUIDXGIResource@@PEAH@Z"}
@@ -17,7 +17,7 @@
 {"/rva":161400,"/size":28,"/vaddr":6442612344,"@id":"?__private_IsEnabledPreCheck@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_DList_Reparenting_Decision@@@details@wil@@QEAA_NXZ"}
 {"/rva":375040,"/size":760,"/vaddr":6442825984,"@id":"?erase@?$_Tree@V?$_Tmap_traits@U?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@U?$less@U?$pair@U_LUID@@_K@std@@@2@V?$allocator@U?$pair@$$CBU?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@@std@@@2@$0A@@std@@@std@@QEAA?AV?$_Tree_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBU?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@@std@@@std@@@std@@@2@V?$_Tree_const_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBU?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@@std@@@std@@@std@@@2@@Z"}
 {"/procedure_size":222,"/rva":8112,"/size":222,"/vaddr":6442459056,"@id":"CDXGISwapChain::AcquireBuffer"}
-{"/rva":601368,"/size":208,"/vaddr":6443052312,"@id":"SdbFindFirstNamedTag"}
+{"/rva":601384,"/size":208,"/vaddr":6443052328,"@id":"SdbFindFirstNamedTag"}
 {"/rva":885072,"/size":0,"/vaddr":6443336016,"@id":"__imp_MsgWaitForMultipleObjects"}
-{"/rva":651232,"/size":0,"/vaddr":6443102176,"@id":"__imp_ZwCreateSection"}
+{"/rva":651248,"/size":0,"/vaddr":6443102192,"@id":"__imp_ZwCreateSection"}
 {"/procedure_size":5,"/rva":186480,"/size":5,"/vaddr":6442637424,"@id":"wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''"}

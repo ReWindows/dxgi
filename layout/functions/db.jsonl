@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":151172,"/size":115,"@id":"??_L@YAXPEAX_KHP6AX0@Z2@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":165616,"/size":16,"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@WII@EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":441520,"/size":160,"@id":"?Set@AutoHRGN@@QEAAAEAV1@PEBUtagRECT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":601576,"/size":120,"@id":"SdbFindFirstTag"}
+{"/cfg_edges":[],"/instructions":[],"/rva":601592,"/size":120,"@id":"SdbFindFirstTag"}
 {"/cfg_edges":[],"/instructions":[],"/rva":182480,"/size":42,"@id":"`CDXGISwapChain::PresentImplCore'::`1'::dtor$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":178786,"/size":12,"@id":"`CDXGISwapChain::SetFullscreenState'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":461048,"/size":32,"@id":"`std::_Tree<std::_Tmap_traits<std::pair<_LUID,unsigned __int64>,IDXGILightweightDevice *,std::less<std::pair<_LUID,unsigned __int64> >,std::allocator<std::pair<std::pair<_LUID,unsigned __int64> const ,IDXGILightweightDevice *> >,0> >::_Insert_nohint<std::pair<std::pair<_LUID,unsigned __int64> const ,IDXGILightweightDevice *> &,std::_Tree_node<std::pair<std::pair<_LUID,unsigned __int64> const ,IDXGILightweightDevice *>,void *> *>'::`1'::catch$0"}

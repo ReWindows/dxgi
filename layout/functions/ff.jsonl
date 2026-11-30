@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":75052,"/size":113,"@id":"??$_Sort@PEAU?$pair@PEBUSAdapterDesc@@I@std@@_JVAdapterPerfSorter@@@std@@YAXPEAU?$pair@PEBUSAdapterDesc@@I@0@0_JVAdapterPerfSorter@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":422016,"/size":224,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGIEnableFullScreenInRemoteSession@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":578284,"/size":444,"@id":"SdbpOpenLocalDatabaseEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":578304,"/size":444,"@id":"SdbpOpenLocalDatabaseEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":177929,"/size":16,"@id":"`ATL::CComCachedTearOffObject<CDXGISwapChainDWMLegacy>::CComCachedTearOffObject<CDXGISwapChainDWMLegacy>'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":395037,"/size":12,"@id":"`CDXGIFactory::EnumOutputByLuid'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":402099,"/size":12,"@id":"`CDXGIFactory::OnPrintScreen'::`1'::dtor$1"}

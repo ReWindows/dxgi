@@ -10,7 +10,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":286660,"/size":226,"@id":"?_Copy@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAX_K0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":356124,"/size":60,"@id":"?gammaToLinear@@YAMM@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":450180,"/size":172,"@id":"McTemplateU0pqppu_EtwEventWriteTransfer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":577872,"/size":68,"@id":"SdbpFindLocalDatabaseByPDB"}
+{"/cfg_edges":[],"/instructions":[],"/rva":577892,"/size":68,"@id":"SdbpFindLocalDatabaseByPDB"}
 {"/cfg_edges":[],"/instructions":[],"/rva":485014,"/size":16,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":500556,"/size":12,"@id":"`CD3D12Device::SetCurrentSwapchainBuffer'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":176509,"/size":12,"@id":"`CDXGIFactory::CreateSwapChainDWMImpl'::`1'::dtor$0"}

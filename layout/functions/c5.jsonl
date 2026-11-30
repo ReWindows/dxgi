@@ -6,4 +6,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":21324,"/size":108,"@id":"?IsValidSwapChainColorSpace@CDXGISwapChain@@SA_NW4DXGI_FORMAT@@W4DXGI_COLOR_SPACE_TYPE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":166272,"/size":16,"@id":"?Release@?$TComObject@VCD3D12Device@@@@WBA@EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":470624,"/size":112,"@id":"?SetForOutput@CDXGIIndirectSwapChain@@UEAAJIII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":587648,"/size":312,"@id":"SdbpCheckMatchingText"}
+{"/cfg_edges":[],"/instructions":[],"/rva":587664,"/size":312,"@id":"SdbpCheckMatchingText"}

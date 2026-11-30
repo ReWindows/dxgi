@@ -4,9 +4,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":424244,"/size":168,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_WindowAndDisplayMismatchShim@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":52108,"/size":98,"@id":"?Init@OcclusionModuleData@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":165872,"/size":16,"@id":"?Release@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@W7EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":567260,"/size":560,"@id":"AslpFileLargeMapCreate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":563748,"/size":40,"@id":"AslpFileQueryExportName$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":567280,"/size":560,"@id":"AslpFileLargeMapCreate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":563768,"/size":40,"@id":"AslpFileQueryExportName$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11200,"/size":47,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,`CDXGISwapChain::GetMaximumFrameLatency'::`2'::SAPIETWHelper>::operator="}
-{"/cfg_edges":[],"/instructions":[],"/rva":577480,"/size":140,"@id":"SdbpCloseLocalDatabaseEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":577500,"/size":140,"@id":"SdbpCloseLocalDatabaseEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":514136,"/size":156,"@id":"_tlgWriteTransfer_EventWriteTransfer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":395061,"/size":37,"@id":"`CDXGIFactory::EnumOutputByLuid'::`1'::catch$4"}

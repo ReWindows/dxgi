@@ -9,4 +9,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":471328,"/size":208,"@id":"?UnOrderedPresent@CDXGIIndirectSwapChain@@UEAAJPEAUIDXGIResource@@IPEAX1_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":46008,"/size":150,"@id":"?UpgradeSwapEffect@@YA?AW4DXGI_SWAP_EFFECT@@_NAEBUDXGI_SWAP_CHAIN_DESC_INTERNAL@@V?$CComPtr@VCDXGIAdapter@@@ATL@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":307724,"/size":100,"@id":"McGenEventWrite_EtwEventWriteTransfer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":604232,"/size":356,"@id":"SdbpCreateSearchPathPartsFromPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":604248,"/size":356,"@id":"SdbpCreateSearchPathPartsFromPath"}

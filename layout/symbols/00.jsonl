@@ -2,9 +2,9 @@
 {"/rva":407112,"/size":148,"/vaddr":6442858056,"@id":"??$Write@U?$_tlgWrapperByVal@$03@@U1@U?$_tlgWrapperByVal@$07@@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EtwEventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$03@@3AEBU?$_tlgWrapperByVal@$07@@@Z"}
 {"/rva":43152,"/size":88,"/vaddr":6442494096,"@id":"??1GameConfigStore@@QEAA@XZ"}
 {"/rva":634024,"/size":0,"/vaddr":6443084968,"@id":"??_7?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@6BIDXGIDecodeSwapChain@@@"}
-{"/rva":723240,"/size":0,"/vaddr":6443174184,"@id":"??_C@_0BP@GNNEOEPF@Failed?5to?5find?5the?5Cor20Header@"}
-{"/rva":734616,"/size":0,"/vaddr":6443185560,"@id":"??_C@_0BP@NOHLMOFK@SdbpCheckMatchingWildcardFiles@"}
-{"/rva":724112,"/size":0,"/vaddr":6443175056,"@id":"??_C@_0DC@DPKBOOEO@Re?9mapped?5file?5as?5image?5to?5get?5@"}
+{"/rva":723672,"/size":0,"/vaddr":6443174616,"@id":"??_C@_0BP@GNNEOEPF@Failed?5to?5find?5the?5Cor20Header@"}
+{"/rva":734712,"/size":0,"/vaddr":6443185656,"@id":"??_C@_0BP@NOHLMOFK@SdbpCheckMatchingWildcardFiles@"}
+{"/rva":724544,"/size":0,"/vaddr":6443175488,"@id":"??_C@_0DC@DPKBOOEO@Re?9mapped?5file?5as?5image?5to?5get?5@"}
 {"/rva":16604,"/size":60,"/vaddr":6442467548,"@id":"?GetAdapterLuid@CDXGIOutput@@QEBA?AU_LUID@@XZ"}
 {"/rva":127552,"/size":32,"/vaddr":6442578496,"@id":"?GetDDIHandle@CD3D12Resource@@UEAAJPEAPEAX@Z"}
 {"/rva":281432,"/size":0,"/vaddr":6442732376,"@id":"?InternalRelease@?$ComPtr@UICompositionSurface@Composition@UI@Windows@@@WRL@Microsoft@@IEAAKXZ"}
@@ -12,10 +12,10 @@
 {"/rva":512960,"/size":64,"/vaddr":6442963904,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_DxDb_Reparenting_Custom@@@details@wil@@QEAA_NXZ"}
 {"/procedure_size":1236,"/rva":134260,"/size":1236,"/vaddr":6442585204,"@id":"CDXGISwapChain::ScenarioEnterOrLeaveFullscreen"}
 {"/procedure_size":18,"/rva":115640,"/size":18,"/vaddr":6442566584,"@id":"DXGIThrowFailure"}
-{"/rva":705696,"/size":0,"/vaddr":6443156640,"@id":"EventSetFullscreenStateStart"}
-{"/rva":593196,"/size":804,"/vaddr":6443044140,"@id":"SdbpGetRegistryMatchingAttributes"}
-{"/rva":660800,"/size":0,"/vaddr":6443111744,"@id":"_GUID_9b7e4a01_342c_4106_a19f_4f2704f689f0"}
-{"/rva":663416,"/size":0,"/vaddr":6443114360,"@id":"_GUID_a2a9f815_4778_40d1_b179_d5d3a1a5f1bc"}
+{"/rva":706160,"/size":0,"/vaddr":6443157104,"@id":"EventSetFullscreenStateStart"}
+{"/rva":593212,"/size":804,"/vaddr":6443044156,"@id":"SdbpGetRegistryMatchingAttributes"}
+{"/rva":660816,"/size":0,"/vaddr":6443111760,"@id":"_GUID_9b7e4a01_342c_4106_a19f_4f2704f689f0"}
+{"/rva":663432,"/size":0,"/vaddr":6443114376,"@id":"_GUID_a2a9f815_4778_40d1_b179_d5d3a1a5f1bc"}
 {"/rva":834776,"/size":0,"/vaddr":6443285720,"@id":"__hmod__api_ms_win_core_winrt_l1_1_0_dll"}
 {"/rva":885512,"/size":0,"/vaddr":6443336456,"@id":"__imp_GetProcessUIContextInformation"}
 {"/rva":158324,"/size":139,"/vaddr":6442609268,"@id":"__imp_load_SetRestrictedErrorInfo"}

@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":367120,"/size":36,"@id":"?ReleaseMarshalData@FtmBase@WRL@Microsoft@@UEAAJPEAUIStream@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":141136,"/size":124,"@id":"?_Cache@?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":472224,"/size":227,"@id":"?_Reallocate@?$vector@V?$CComPtr@UIDXGIResource@@@ATL@@V?$allocator@V?$CComPtr@UIDXGIResource@@@ATL@@@std@@@std@@IEAAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":571580,"/size":212,"@id":"SdbTagRefToTagID"}
-{"/cfg_edges":[],"/instructions":[],"/rva":594444,"/size":388,"@id":"SdbpMatchList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":571600,"/size":212,"@id":"SdbTagRefToTagID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":594460,"/size":388,"@id":"SdbpMatchList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":427824,"/size":12,"@id":"`CDXGISwapChain::InitCrossAdapterFence'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":178919,"/size":31,"@id":"`MaximizedWindowedModeFullscreenEnabled'::`1'::catch$0"}

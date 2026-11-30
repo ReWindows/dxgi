@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":165328,"/size":16,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":447512,"/size":792,"@id":"?UpdateDirectScanoutEligibilityInfo@CDXGISwapChain@@IEAAXUtagRECT@@W4DXGI_MODE_ROTATION@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":148744,"/size":48,"@id":"?_Syserror_map@std@@YAPEBDH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":606452,"/size":68,"@id":"SdbpCheckFromVersion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":606468,"/size":68,"@id":"SdbpCheckFromVersion"}
 {"/cfg_edges":[],"/instructions":[],"/rva":499306,"/size":12,"@id":"`CD3D12Device::PresentExtended'::`1'::dtor$3"}
 {"/cfg_edges":[],"/instructions":[],"/rva":182026,"/size":86,"@id":"`CDXGIFactory::SampleAdaptersWorker'::`1'::catch$8"}
 {"/cfg_edges":[],"/instructions":[],"/rva":182304,"/size":12,"@id":"`CDXGISwapChain::GetFrameStatisticsCore'::`1'::dtor$1"}

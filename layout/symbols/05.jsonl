@@ -1,7 +1,7 @@
-{"/rva":644536,"/size":0,"/vaddr":6443095480,"@id":"??_7?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@6B@"}
-{"/rva":696184,"/size":0,"/vaddr":6443147128,"@id":"??_C@_0BC@PCMDHHOE@R10G10B10A2_UNORM@"}
-{"/rva":739040,"/size":0,"/vaddr":6443189984,"@id":"??_C@_0BJ@HFHDPNEL@SdbpGetSystemSdbFilePath@"}
-{"/rva":719104,"/size":0,"/vaddr":6443170048,"@id":"??_C@_0DL@NEFCFCEC@AslEnvExpandStrings2?5failed?5to?5@"}
+{"/rva":644680,"/size":0,"/vaddr":6443095624,"@id":"??_7?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@6B@"}
+{"/rva":696648,"/size":0,"/vaddr":6443147592,"@id":"??_C@_0BC@PCMDHHOE@R10G10B10A2_UNORM@"}
+{"/rva":738928,"/size":0,"/vaddr":6443189872,"@id":"??_C@_0BJ@HFHDPNEL@SdbpGetSystemSdbFilePath@"}
+{"/rva":719480,"/size":0,"/vaddr":6443170424,"@id":"??_C@_0DL@NEFCFCEC@AslEnvExpandStrings2?5failed?5to?5@"}
 {"/rva":361184,"/size":0,"/vaddr":6442812128,"@id":"??_ECModule@@UEAAPEAXI@Z"}
 {"/rva":166400,"/size":16,"/vaddr":6442617344,"@id":"?AddRef@?$CUseCountedObject@VCD3D12Resource@@@@WBA@EAAKXZ"}
 {"/rva":127248,"/size":32,"/vaddr":6442578192,"@id":"?CheckCompositionColorSpaceSupport@CD3D12Device@@UEAAXW4DXGI_FORMAT@@W4DXGI_COLOR_SPACE_TYPE@@01PEAH@Z"}
@@ -21,7 +21,7 @@
 {"/rva":160416,"/size":20,"/vaddr":6442611360,"@id":"DllMain"}
 {"/rva":372816,"/size":128,"/vaddr":6442823760,"@id":"UpdateHMDEmulationStatus"}
 {"/rva":885528,"/size":0,"/vaddr":6443336472,"@id":"__imp_GetWindow"}
-{"/rva":650856,"/size":0,"/vaddr":6443101800,"@id":"__imp___dllonexit"}
+{"/rva":650872,"/size":0,"/vaddr":6443101816,"@id":"__imp___dllonexit"}
 {"/procedure_size":12,"/rva":179177,"/size":12,"/vaddr":6442630121,"@id":"`AdapterEnumWnfCallback'::`1'::dtor$0"}
 {"/procedure_size":12,"/rva":394545,"/size":12,"/vaddr":6442845489,"@id":"`CDXGIFactory::EnumAdapterByGpuPreference'::`1'::dtor$0"}
 {"/rva":885296,"/size":0,"/vaddr":6443336240,"@id":"ext-ms-win-gdi-draw-l1-1-1_NULL_THUNK_DATA_DLA"}

@@ -12,6 +12,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":147456,"/size":32,"@id":"?Release@?$CComContainedObject@VCDXGISwapChainDWMLegacy@@@ATL@@UEAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":49952,"/size":76,"@id":"?_Buyheadnode@?$_Tree_alloc@$0A@U?$_Tree_base_types@U?$pair@$$CBU_LUID@@H@std@@V?$allocator@U?$pair@$$CBU_LUID@@H@std@@@2@@std@@@std@@QEAAPEAU?$_Tree_node@U?$pair@$$CBU_LUID@@H@std@@PEAX@2@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":561363,"/size":43,"@id":"AslpFileGetVersionBlock$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":603332,"/size":84,"@id":"SdbGetTagFromTagID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":603348,"/size":84,"@id":"SdbGetTagFromTagID"}
 {"/cfg_edges":[],"/instructions":[],"/rva":409809,"/size":12,"@id":"`<lambda_d254e9632de685c8c421165889285038>::operator()'::`1'::dtor$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":452765,"/size":12,"@id":"`TComObject<CD3D12Device>::CreateInstance'::`1'::dtor$2"}

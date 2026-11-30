@@ -7,8 +7,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":287824,"/size":160,"@id":"?create@shared_buffer@details@wil@@QEAA_NPEBX_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":556856,"/size":139,"@id":"AslpFileGetCrcChecksum"}
 {"/cfg_edges":[],"/instructions":[],"/rva":307824,"/size":168,"@id":"McTemplateU0ppqpt_EtwEventWriteTransfer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":585120,"/size":752,"@id":"SdbpCheckMatchingFiles"}
-{"/cfg_edges":[],"/instructions":[],"/rva":615384,"/size":352,"@id":"SdbpGetNextIndexedRecord"}
+{"/cfg_edges":[],"/instructions":[],"/rva":585136,"/size":752,"@id":"SdbpCheckMatchingFiles"}
+{"/cfg_edges":[],"/instructions":[],"/rva":615400,"/size":352,"@id":"SdbpGetNextIndexedRecord"}
 {"/cfg_edges":[],"/instructions":[],"/rva":177020,"/size":12,"@id":"`CDXGIFactory::FinalConstruct'::`1'::dtor$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":339426,"/size":57,"@id":"`CDXGIOutput::DuplicateOutputInternal'::`1'::catch$3"}
 {"/cfg_edges":[],"/instructions":[],"/rva":403974,"/size":12,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGIIndirectSwapChain>::SetPrivateDataHelper'::`1'::dtor$3"}

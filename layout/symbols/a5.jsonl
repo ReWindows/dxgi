@@ -1,11 +1,11 @@
 {"/rva":318508,"/size":0,"/vaddr":6442769452,"@id":"??$StretchScanline@$0FJ@$0FI@@@YAXPEAEII0II@Z"}
 {"/rva":70828,"/size":0,"/vaddr":6442521772,"@id":"??$_Sort@PEAUSAdapterDesc@@_J@std@@YAXPEAUSAdapterDesc@@0_J@Z"}
-{"/rva":657328,"/size":0,"/vaddr":6443108272,"@id":"??_C@_0BC@JCGNABJD@D3D11CreateDevice@"}
-{"/rva":739216,"/size":0,"/vaddr":6443190160,"@id":"??_C@_0BE@MNHDHJED@SdbGetPathCustomSdb@"}
-{"/rva":659456,"/size":0,"/vaddr":6443110400,"@id":"??_C@_0BO@KINNAICC@D3DKMTUpdateGpuVirtualAddress@"}
-{"/rva":733248,"/size":0,"/vaddr":6443184192,"@id":"??_C@_0CC@LIDIMCMP@Failed?5to?5construct?5full?5key?5pa@"}
-{"/rva":716056,"/size":0,"/vaddr":6443167000,"@id":"??_C@_0DO@NADKGCLI@RegOpenKeyExW?5failed?5to?5open?5DX@"}
-{"/rva":721696,"/size":0,"/vaddr":6443172640,"@id":"??_C@_0EI@JIJOEHKO@AslPathCleanUstr?5failed?5with?5so@"}
+{"/rva":657344,"/size":0,"/vaddr":6443108288,"@id":"??_C@_0BC@JCGNABJD@D3D11CreateDevice@"}
+{"/rva":739176,"/size":0,"/vaddr":6443190120,"@id":"??_C@_0BE@MNHDHJED@SdbGetPathCustomSdb@"}
+{"/rva":659472,"/size":0,"/vaddr":6443110416,"@id":"??_C@_0BO@KINNAICC@D3DKMTUpdateGpuVirtualAddress@"}
+{"/rva":733328,"/size":0,"/vaddr":6443184272,"@id":"??_C@_0CC@LIDIMCMP@Failed?5to?5construct?5full?5key?5pa@"}
+{"/rva":716464,"/size":0,"/vaddr":6443167408,"@id":"??_C@_0DO@NADKGCLI@RegOpenKeyExW?5failed?5to?5open?5DX@"}
+{"/rva":722128,"/size":0,"/vaddr":6443173072,"@id":"??_C@_0EI@JIJOEHKO@AslPathCleanUstr?5failed?5with?5so@"}
 {"/rva":412216,"/size":52,"/vaddr":6442863160,"@id":"?CheckMonitorPowerAndVidPnOwnership@CDXGISwapChain@@QEAAJXZ"}
 {"/rva":463976,"/size":645,"/vaddr":6442914920,"@id":"?Create@CDXGIIndirectSwapChain@@AEAAXPEBU_SECURITY_ATTRIBUTES@@KPEBGKPEAPEAUIDXGIResource@@PEAX@Z"}
 {"/rva":388380,"/size":595,"/vaddr":6442839324,"@id":"?CreateOutputFromHandle@CDXGIFactory@@QEAAJPEAUIUnknown@@PEAXPEAPEAUIDXGIOutput@@@Z"}
@@ -19,13 +19,13 @@
 {"/rva":64768,"/size":0,"/vaddr":6442515712,"@id":"?wil_details_FeatureReporting_RecordUsageInCache@@YA?AUwil_details_RecordUsageResult@@PEAUwil_details_FeatureReportingCache@@W4wil_details_ServiceReportingKind@@II@Z"}
 {"/procedure_size":40,"/rva":552487,"/size":40,"/vaddr":6443003431,"@id":"AslFileMappingGetImageTypeEx$filt$0"}
 {"/procedure_size":45,"/rva":408960,"/size":45,"/vaddr":6442859904,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,`CDXGISwapChain::GetSourceRect'::`2'::SAPIETWHelper>::operator long"}
-{"/rva":595660,"/size":832,"/vaddr":6443046604,"@id":"SdbpResolveMatchingFile"}
-{"/rva":651496,"/size":0,"/vaddr":6443102440,"@id":"__imp_RtlQueryWnfStateData"}
+{"/rva":595676,"/size":832,"/vaddr":6443046620,"@id":"SdbpResolveMatchingFile"}
+{"/rva":651512,"/size":0,"/vaddr":6443102456,"@id":"__imp_RtlQueryWnfStateData"}
 {"/rva":885744,"/size":0,"/vaddr":6443336688,"@id":"__imp_SetWindowLongPtrA"}
-{"/rva":649984,"/size":0,"/vaddr":6443100928,"@id":"__imp_TryEnterCriticalSection"}
+{"/rva":650000,"/size":0,"/vaddr":6443100944,"@id":"__imp_TryEnterCriticalSection"}
 {"/procedure_size":12,"/rva":499294,"/size":12,"/vaddr":6442950238,"@id":"`CD3D12Device::PresentExtended'::`1'::dtor$2"}
 {"/procedure_size":48,"/rva":400903,"/size":48,"/vaddr":6442851847,"@id":"`CDXGIFactory::OnAltEnter'::`1'::catch$6"}
 {"/procedure_size":12,"/rva":479014,"/size":12,"/vaddr":6442929958,"@id":"`CDXGITelemetryHelper::LogDXGI2FactoryCreateAttempt'::`1'::dtor$1"}
 {"/procedure_size":12,"/rva":177397,"/size":12,"/vaddr":6442628341,"@id":"`std::_List_buy<std::pair<SGuid const ,CPrivateData>,std::allocator<std::pair<SGuid const ,CPrivateData> > >::_Buynode<std::pair<_GUID,CPrivateData> >'::`1'::dtor$0"}
 {"/procedure_size":12,"/rva":183380,"/size":12,"/vaddr":6442634324,"@id":"`wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData>::Acquire'::`1'::dtor$0"}
-{"/rva":814112,"/size":0,"/vaddr":6443265056,"@id":"ext-ms-win-ntuser-keyboard-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":814080,"/size":0,"/vaddr":6443265024,"@id":"ext-ms-win-ntuser-keyboard-l1-1-0_NULL_THUNK_DATA_DLN"}

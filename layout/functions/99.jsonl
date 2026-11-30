@@ -7,8 +7,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":303512,"/size":44,"@id":"?IsD3D10Level9@@YA_NPEAUHINSTANCE__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":165200,"/size":16,"@id":"?QueryInterface@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WFI@EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":556413,"/size":40,"@id":"AslpFileGetClrVersion$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":613864,"/size":164,"@id":"SdbpBinarySearchFirst"}
-{"/cfg_edges":[],"/instructions":[],"/rva":606520,"/size":68,"@id":"SdbpCheckUptoVersion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":613880,"/size":164,"@id":"SdbpBinarySearchFirst"}
+{"/cfg_edges":[],"/instructions":[],"/rva":606536,"/size":68,"@id":"SdbpCheckUptoVersion"}
 {"/cfg_edges":[],"/instructions":[],"/rva":388999,"/size":12,"@id":"`CDXGIFactory::CreateOutputFromHandle'::`1'::dtor$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":176466,"/size":37,"@id":"`CDXGIOutput::CheckOverlaySupport'::`1'::catch$7"}
 {"/cfg_edges":[],"/instructions":[],"/rva":396987,"/size":12,"@id":"`FullscreenWatchdogThreadWorker'::`1'::dtor$1"}

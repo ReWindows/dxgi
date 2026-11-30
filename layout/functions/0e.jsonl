@@ -5,7 +5,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":42000,"/size":151,"@id":"?OpenKernelHandle@CDXGIAdapter@@UEAAJPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":558988,"/size":327,"@id":"AslpFileGetNtHeaderAttributes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":157164,"/size":12,"@id":"GetLastError"}
-{"/cfg_edges":[],"/instructions":[],"/rva":586172,"/size":516,"@id":"SdbpCheckMatchingRegistryEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":586188,"/size":516,"@id":"SdbpCheckMatchingRegistryEntry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":180736,"/size":19,"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":392382,"/size":12,"@id":"`CDXGIFactory::CreateSwapChainForHwndImpl'::`1'::dtor$4"}
 {"/cfg_edges":[],"/instructions":[],"/rva":176675,"/size":12,"@id":"`CDXGIFactory::CreateSwapChainImpl'::`1'::dtor$0"}

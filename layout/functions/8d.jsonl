@@ -7,7 +7,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":284740,"/size":32,"@id":"?Return_GetLastError@in1diag3@details@wil@@YAJPEAXIPEBD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":56404,"/size":98,"@id":"?SetDWORDWatch@CRegistryWatcher@@QEAAJPEAUHKEY__@@PEBD1_NP6AX2KPEAX@Z3@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":557464,"/size":204,"@id":"AslpFileGetExportName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":616228,"/size":472,"@id":"SdbpOpenCompressedDatabase"}
+{"/cfg_edges":[],"/instructions":[],"/rva":616244,"/size":472,"@id":"SdbpOpenCompressedDatabase"}
 {"/cfg_edges":[],"/instructions":[],"/rva":158046,"/size":139,"@id":"__imp_load_D3DKMTSetProcessDeviceRemovalSupport"}
 {"/cfg_edges":[],"/instructions":[],"/rva":496824,"/size":12,"@id":"`CD3D12Device::OpenFence'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":183825,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$5"}

@@ -10,7 +10,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":62492,"/size":259,"@id":"?_Reallocate@?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@IEAAX_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":538724,"/size":112,"@id":"AslStringXmlSanitize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":152536,"/size":84,"@id":"IsDwmSetWindowAttributePresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":601872,"/size":164,"@id":"SdbFindNextTag"}
+{"/cfg_edges":[],"/instructions":[],"/rva":601888,"/size":164,"@id":"SdbFindNextTag"}
 {"/cfg_edges":[],"/instructions":[],"/rva":180231,"/size":32,"@id":"`ATL::CComCriticalSection::Init'::`1'::filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":294007,"/size":12,"@id":"`CDXGIOutputDuplication::AcquireNextFrame'::`1'::dtor$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":179996,"/size":32,"@id":"`std::_Tree_alloc<0,std::_Tree_base_types<std::pair<std::pair<_LUID,unsigned __int64> const ,IDXGILightweightDevice *>,std::allocator<std::pair<std::pair<_LUID,unsigned __int64> const ,IDXGILightweightDevice *> > > >::_Buyheadnode'::`1'::catch$0"}

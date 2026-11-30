@@ -7,7 +7,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":64456,"/size":303,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_eFSE_OnByDefaultWithPromotion@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":64768,"/size":209,"@id":"?wil_details_FeatureReporting_RecordUsageInCache@@YA?AUwil_details_RecordUsageResult@@PEAUwil_details_FeatureReportingCache@@W4wil_details_ServiceReportingKind@@II@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":552487,"/size":40,"@id":"AslFileMappingGetImageTypeEx$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":595660,"/size":832,"@id":"SdbpResolveMatchingFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":595676,"/size":832,"@id":"SdbpResolveMatchingFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":499294,"/size":12,"@id":"`CD3D12Device::PresentExtended'::`1'::dtor$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":400903,"/size":48,"@id":"`CDXGIFactory::OnAltEnter'::`1'::catch$6"}
 {"/cfg_edges":[],"/instructions":[],"/rva":479014,"/size":12,"@id":"`CDXGITelemetryHelper::LogDXGI2FactoryCreateAttempt'::`1'::dtor$1"}

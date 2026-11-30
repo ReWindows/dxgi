@@ -1,8 +1,8 @@
 {"/rva":360160,"/size":0,"/vaddr":6442811104,"@id":"??1?$ComPtr@UICoreWindow@Core@UI@Windows@@@WRL@Microsoft@@QEAA@XZ"}
 {"/rva":360172,"/size":0,"/vaddr":6442811116,"@id":"??1?$list@PEAVCDXGIOutput@@V?$allocator@PEAVCDXGIOutput@@@std@@@std@@QEAA@XZ"}
 {"/rva":384460,"/size":56,"/vaddr":6442835404,"@id":"??1CFinalReleaseSentinel@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@QEAA@XZ"}
-{"/rva":673808,"/size":0,"/vaddr":6443124752,"@id":"??_C@_0EE@JDBHMHFA@Attempt?5to?5release?5SDB?5handle?5t@"}
-{"/rva":659984,"/size":0,"/vaddr":6443110928,"@id":"??_C@_0M@MGLIEHCI@D3DKMTEvict@"}
+{"/rva":674032,"/size":0,"/vaddr":6443124976,"@id":"??_C@_0EE@JDBHMHFA@Attempt?5to?5release?5SDB?5handle?5t@"}
+{"/rva":660000,"/size":0,"/vaddr":6443110944,"@id":"??_C@_0M@MGLIEHCI@D3DKMTEvict@"}
 {"/rva":410436,"/size":52,"/vaddr":6442861380,"@id":"?AddAppCompatHighDPIAwareRegKey@@YAXXZ"}
 {"/rva":128560,"/size":32,"/vaddr":6442579504,"@id":"?CheckDwmVidPnOwnership@CDXGISwapChainDWMLegacy@@UEAAJPEAH@Z"}
 {"/rva":465156,"/size":340,"/vaddr":6442916100,"@id":"?CreateInternalDevice@CDXGILightweightDevice@@IEAAXAEAU?$pair@U_LUID@@_K@std@@@Z"}

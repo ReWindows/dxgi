@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":497168,"/size":161,"@id":"?OpenSharedResource@CD3D12Device@@UEAAJPEAXHAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":404576,"/size":48,"@id":"?UCReleaseUse@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@UEAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":100276,"/size":108,"@id":"?push_back@heap_buffer@details_abi@wil@@QEAA_NPEBX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":616700,"/size":676,"@id":"AslPathBuildSignatureForDirectoryFileLongpath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":616716,"/size":676,"@id":"AslPathBuildSignatureForDirectoryFileLongpath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":451784,"/size":144,"@id":"McTemplateU0puPR1_EtwEventWriteTransfer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":177038,"/size":12,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIAdapter4>::SetPrivateDataHelper'::`1'::dtor$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":445883,"/size":12,"@id":"`SwapChainWindowEventHook'::`1'::dtor$0"}

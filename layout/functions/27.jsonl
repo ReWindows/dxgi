@@ -7,5 +7,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":39696,"/size":32,"@id":"?ReleaseLock@CLockedFactoryChild@@UEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":550200,"/size":52,"@id":"AslLogCallPrintf"}
 {"/cfg_edges":[],"/instructions":[],"/rva":553212,"/size":492,"@id":"RtlFileMapMapView"}
-{"/cfg_edges":[],"/instructions":[],"/rva":570656,"/size":156,"@id":"SdbLayerGetExtraFlags"}
-{"/cfg_edges":[],"/instructions":[],"/rva":609576,"/size":116,"@id":"SdbpFindSDBLookupEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":570676,"/size":156,"@id":"SdbLayerGetExtraFlags"}
+{"/cfg_edges":[],"/instructions":[],"/rva":609592,"/size":116,"@id":"SdbpFindSDBLookupEntry"}

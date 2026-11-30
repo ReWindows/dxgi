@@ -6,9 +6,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":454464,"/size":160,"@id":"?GetLogicalSurfaceHandle@CDXGISwapChain@@UEAAJPEA_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":49880,"/size":72,"@id":"?GetStereoConfigDefaultValue@@YAIXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":376040,"/size":220,"@id":"?find@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEBA_KPEBD_K1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":565412,"/size":140,"@id":"AslpHasStarForceWrapper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":565432,"/size":140,"@id":"AslpHasStarForceWrapper"}
 {"/cfg_edges":[],"/instructions":[],"/rva":531736,"/size":136,"@id":"RtlStringCchCatW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":614156,"/size":504,"@id":"SdbpFindFirstIndexedWildCardTag"}
+{"/cfg_edges":[],"/instructions":[],"/rva":614172,"/size":504,"@id":"SdbpFindFirstIndexedWildCardTag"}
 {"/cfg_edges":[],"/instructions":[],"/rva":157907,"/size":139,"@id":"__imp_load_RoGetActivationFactory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":378504,"/size":156,"@id":"_tlgWriteTransfer_EtwEventWriteTransfer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":291358,"/size":19,"@id":"`CDXGIOutputDuplication::CDXGIOutputDuplication'::`1'::dtor$1"}

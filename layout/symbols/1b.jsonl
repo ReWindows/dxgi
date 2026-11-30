@@ -1,5 +1,5 @@
 {"/rva":108864,"/size":40,"/vaddr":6442559808,"@id":"?<lambda_invoker_cdecl>@<lambda_152aa9d2a3a0648fa2fa7fcef514b376>@@CAXPEAX@Z"}
-{"/rva":673584,"/size":0,"/vaddr":6443124528,"@id":"??_C@_0BP@JCGJLENG@RtlArrayInitialize?5failed?5?$FL?$CFx?$FN@"}
+{"/rva":673600,"/size":0,"/vaddr":6443124544,"@id":"??_C@_0BP@JCGJLENG@RtlArrayInitialize?5failed?5?$FL?$CFx?$FN@"}
 {"/rva":736808,"/size":0,"/vaddr":6443187752,"@id":"??_C@_0DD@LMDIBKL@Failed?5to?5open?5SDB?5?9?5File?5size?5@"}
 {"/rva":508208,"/size":0,"/vaddr":6442959152,"@id":"??_EDirectXDatabaseHelperTelemetry@@UEAAPEAXI@Z"}
 {"/rva":161968,"/size":0,"/vaddr":6442612912,"@id":"?AddRef@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@WGI@EAAKXZ"}
@@ -18,7 +18,7 @@
 {"/rva":473476,"/size":155,"/vaddr":6442924420,"@id":"?resize@?$vector@IV?$allocator@I@std@@@std@@QEAAX_K@Z"}
 {"/rva":290144,"/size":492,"/vaddr":6442741088,"@id":"?wil_details_WriteSRUMWnfUsageBuffer@@YAJPEAV?$heap_vector@Uwil_details_FeatureUsageSRUM@@@details_abi@wil@@@Z"}
 {"/rva":540032,"/size":792,"/vaddr":6442990976,"@id":"AslPathCleanUstr"}
-{"/rva":563000,"/size":251,"/vaddr":6443013944,"@id":"AslpFileQuery16BitModuleName"}
+{"/rva":563020,"/size":251,"/vaddr":6443013964,"@id":"AslpFileQuery16BitModuleName"}
 {"/rva":160233,"/size":12,"/vaddr":6442611177,"@id":"FindFirstFileW"}
 {"/rva":368976,"/size":64,"/vaddr":6442819920,"@id":"SetAppCompatStringPointer"}
 {"/rva":885768,"/size":0,"/vaddr":6443336712,"@id":"__imp_GetWindowLongA"}

@@ -9,4 +9,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":470464,"/size":160,"@id":"?SetForOutput@CDXGIIndirectSwapChain@@QEAAJPEAUIDXGIOutput@@PEAUIUnknown@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":16936,"/size":32,"@id":"?WilApi_UnsubscribeFeatureStateChangeNotification@details@wil@@YAXPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":307992,"/size":156,"@id":"McTemplateU0pqqp_EtwEventWriteTransfer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":606588,"/size":60,"@id":"SdbpCheckVersion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":606604,"/size":60,"@id":"SdbpCheckVersion"}

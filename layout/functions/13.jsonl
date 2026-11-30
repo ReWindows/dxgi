@@ -7,7 +7,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":434832,"/size":80,"@id":"?QIXAML@CDXGISwapChain@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":165856,"/size":16,"@id":"?Release@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WII@EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":39584,"/size":69,"@id":"?_Tidy@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAX_N_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":568704,"/size":384,"@id":"SdbFindNextLayer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":568724,"/size":384,"@id":"SdbFindNextLayer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":496836,"/size":37,"@id":"`CD3D12Device::OpenFence'::`1'::catch$4"}
 {"/cfg_edges":[],"/instructions":[],"/rva":178865,"/size":12,"@id":"`CDXGIOutput::ReleaseOwnershipImpl'::`1'::dtor$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":179906,"/size":19,"@id":"`CLazyModule::CLazyModule'::`1'::dtor$5"}
