@@ -1,17 +1,17 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":313564,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_ACQUIREKEYEDMUTEX *)>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":311892,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_CREATEKEYEDMUTEX *)>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":350504,"/size":68,"@id":"??$_Uninitialized_value_construct_n@V?$allocator@UDISPLAYCONFIG_PATH_INFO@@@std@@@std@@YAPEAUDISPLAYCONFIG_PATH_INFO@@PEAU1@_KAEAV?$allocator@UDISPLAYCONFIG_PATH_INFO@@@0@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":189164,"/size":104,"@id":"??1CETWEvent_IDXGIAdapter_GetDesc@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":219392,"/size":12,"@id":"??1SafeHANDLE@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":536780,"/size":644,"@id":"?AddAppCompatPolicy@@YAXPEBGPEBU_EVENT_DESCRIPTOR@@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":313228,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_ACQUIREKEYEDMUTEX *)>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":311556,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_CREATEKEYEDMUTEX *)>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":350264,"/size":68,"@id":"??$_Uninitialized_value_construct_n@V?$allocator@UDISPLAYCONFIG_PATH_INFO@@@std@@@std@@YAPEAUDISPLAYCONFIG_PATH_INFO@@PEAU1@_KAEAV?$allocator@UDISPLAYCONFIG_PATH_INFO@@@0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":189148,"/size":104,"@id":"??1CETWEvent_IDXGIAdapter_GetDesc@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":219376,"/size":12,"@id":"??1SafeHANDLE@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":534172,"/size":644,"@id":"?AddAppCompatPolicy@@YAXPEBGPEBU_EVENT_DESCRIPTOR@@0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":28496,"/size":128,"@id":"?New@?$CDXGIIUnknownNotifier@VCDXGISwapChain@@VCDXGIFactory@@@@SAPEAV1@PEAVCDXGISwapChain@@PEAVCDXGIFactory@@P6AX10@Z@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":522896,"/size":16,"@id":"?Release@?$CComObject@VCDXGIOutputDuplication@@@ATL@@W7EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":319388,"/size":100,"@id":"?Retrieve@CPrivateData@@QEBAXPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":585952,"/size":28,"@id":"?get_local_iids@?$implements@Upromise_type@?$coroutine_traits@UIAsyncAction@Foundation@Windows@winrt@@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@experimental@std@@UIAsyncAction@Foundation@Windows@winrt@@UIAsyncInfo@678@@winrt@@UEBA?AU?$pair@IPEBUguid@winrt@@@std@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":442876,"/size":120,"@id":"AslFileFreeAttributes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":729268,"/size":84,"@id":"SdbpRemoveSDBLookupEntry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":450360,"/size":108,"@id":"_Init_thread_header"}
-{"/cfg_edges":[],"/instructions":[],"/rva":448764,"/size":48,"@id":"__scrt_dllmain_crt_thread_attach"}
-{"/cfg_edges":[],"/instructions":[],"/rva":858711,"/size":12,"@id":"`<lambda_5ba781288c6404e3e8a0f12cc20d39a7>::operator()'::`1'::dtor$7"}
-{"/cfg_edges":[],"/instructions":[],"/rva":842956,"/size":108,"@id":"`CDXGIFactory::EnumAdapterImpl'::`1'::catch$10"}
-{"/cfg_edges":[],"/instructions":[],"/rva":849164,"/size":12,"@id":"`CDXGISwapChain::EffectsInfo::WaitForIdle'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":520288,"/size":16,"@id":"?Release@?$CComObject@VCDXGIOutputDuplication@@@ATL@@W7EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":319148,"/size":100,"@id":"?Retrieve@CPrivateData@@QEBAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":576832,"/size":28,"@id":"?get_local_iids@?$implements@Upromise_type@?$coroutine_traits@UIAsyncAction@Foundation@Windows@winrt@@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@experimental@std@@UIAsyncAction@Foundation@Windows@winrt@@UIAsyncInfo@678@@winrt@@UEBA?AU?$pair@IPEBUguid@winrt@@@std@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":441412,"/size":120,"@id":"AslFileFreeAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":720148,"/size":84,"@id":"SdbpRemoveSDBLookupEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":448840,"/size":108,"@id":"_Init_thread_header"}
+{"/cfg_edges":[],"/instructions":[],"/rva":447244,"/size":48,"@id":"__scrt_dllmain_crt_thread_attach"}
+{"/cfg_edges":[],"/instructions":[],"/rva":853786,"/size":12,"@id":"`<lambda_5ba781288c6404e3e8a0f12cc20d39a7>::operator()'::`1'::dtor$7"}
+{"/cfg_edges":[],"/instructions":[],"/rva":838028,"/size":108,"@id":"`CDXGIFactory::EnumAdapterImpl'::`1'::catch$10"}
+{"/cfg_edges":[],"/instructions":[],"/rva":844236,"/size":12,"@id":"`CDXGISwapChain::EffectsInfo::WaitForIdle'::`1'::dtor$0"}

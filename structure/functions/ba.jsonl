@@ -12,7 +12,6 @@
 {"@id":"?InitThread@?$ThreadAffinitizedWorkerThread@W4ProxyWindowCommands@@@@IEAAJXZ","symbol_ids":["?InitThread@?$ThreadAffinitizedWorkerThread@W4ProxyWindowCommands@@@@IEAAJXZ"]}
 {"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@W7EAAKXZ","symbol_ids":["?Release@?$CComObject@VCDXGIFactory@@@ATL@@W7EAAKXZ"]}
 {"@id":"?SignalFence@WaitableFence@RenderPassDx12@@QEAAJPEAUID3D12CommandQueue@@@Z","symbol_ids":["?SignalFence@WaitableFence@RenderPassDx12@@QEAAJPEAUID3D12CommandQueue@@@Z"]}
-{"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_DxDb_PerDeviceData@@@details@wil@@QEAA_NW4ReportingKind@3@@Z","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_DxDb_PerDeviceData@@@details@wil@@QEAA_NW4ReportingKind@3@@Z"]}
 {"@id":"_o_pow","symbol_ids":["_o_pow","pow"]}
 {"@id":"`CD3D12Device::OpenSharedResource'::`1'::catch$3","symbol_ids":["`CD3D12Device::OpenSharedResource'::`1'::catch$3"]}
 {"@id":"`CDXGIFactory::EnumAdapterByLuid'::`1'::catch$4","symbol_ids":["`CDXGIFactory::EnumAdapterByLuid'::`1'::catch$4"]}

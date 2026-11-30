@@ -1,17 +1,17 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":597888,"/size":32,"@id":"<lambda_84ef8592e2c65bfd3eb2a99af7e462c5>::~<lambda_84ef8592e2c65bfd3eb2a99af7e462c5>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":667196,"/size":36,"@id":"??$?0V?$tuple@AEBU_LUID@@@std@@V?$tuple@$$V@1@$0A@$$Z$S@?$pair@$$CBU_LUID@@H@std@@AEAA@AEAV?$tuple@AEBU_LUID@@@1@AEAV?$tuple@$$V@1@U?$integer_sequence@_K$0A@@1@U?$integer_sequence@_K$S@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":526908,"/size":184,"@id":"??$ReportFailure_Msg@$01@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@1PEAD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":670804,"/size":284,"@id":"??$_Resize_reallocate@U_Value_init_tag@std@@@?$vector@V?$CComPtr@UID3D12Fence@@@ATL@@V?$allocator@V?$CComPtr@UID3D12Fence@@@ATL@@@std@@@std@@AEAAX_KAEBU_Value_init_tag@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":514976,"/size":40,"@id":"??1_Reallocation_guard@?$vector@UDISPLAYCONFIG_MODE_INFO@@V?$allocator@UDISPLAYCONFIG_MODE_INFO@@@std@@@std@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":536068,"/size":84,"@id":"??4?$ComPtr@UIDCompositionDevice@@@WRL@Microsoft@@QEAAAEAV012@AEBV012@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":145232,"/size":888,"@id":"?CheckPresentDurationSupport@CDXGISwapChain@@UEAAJIPEAI0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":298704,"/size":160,"@id":"?CreateInstance@?$CUseCountedObject@VCD3D12Resource@@@@SAXAEBUTConstructorArgs@CD3D12Resource@@PEAUILockOwner@@PEAX2AEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":737024,"/size":76,"@id":"?Flush@CHDRConverter@@UEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":588768,"/size":32,"@id":"<lambda_84ef8592e2c65bfd3eb2a99af7e462c5>::~<lambda_84ef8592e2c65bfd3eb2a99af7e462c5>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":658076,"/size":36,"@id":"??$?0V?$tuple@AEBU_LUID@@@std@@V?$tuple@$$V@1@$0A@$$Z$S@?$pair@$$CBU_LUID@@H@std@@AEAA@AEAV?$tuple@AEBU_LUID@@@1@AEAV?$tuple@$$V@1@U?$integer_sequence@_K$0A@@1@U?$integer_sequence@_K$S@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":524300,"/size":184,"@id":"??$ReportFailure_Msg@$01@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@1PEAD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":661684,"/size":284,"@id":"??$_Resize_reallocate@U_Value_init_tag@std@@@?$vector@V?$CComPtr@UID3D12Fence@@@ATL@@V?$allocator@V?$CComPtr@UID3D12Fence@@@ATL@@@std@@@std@@AEAAX_KAEBU_Value_init_tag@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":512368,"/size":40,"@id":"??1_Reallocation_guard@?$vector@UDISPLAYCONFIG_MODE_INFO@@V?$allocator@UDISPLAYCONFIG_MODE_INFO@@@std@@@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":533460,"/size":84,"@id":"??4?$ComPtr@UIDCompositionDevice@@@WRL@Microsoft@@QEAAAEAV012@AEBV012@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":145216,"/size":888,"@id":"?CheckPresentDurationSupport@CDXGISwapChain@@UEAAJIPEAI0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":298368,"/size":160,"@id":"?CreateInstance@?$CUseCountedObject@VCD3D12Resource@@@@SAXAEBUTConstructorArgs@CD3D12Resource@@PEAUILockOwner@@PEAX2AEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":727904,"/size":76,"@id":"?Flush@CHDRConverter@@UEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":15476,"/size":352,"@id":"?LogCreateSwapChainEvent@CDXGITelemetryHelper@@QEAAXPEAVCDXGIAdapter@@PEAUIUnknown@@PEBUDXGI_SWAP_CHAIN_DESC@@PEAPEAUIDXGISwapChain@@J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":336352,"/size":20,"@id":"?Unlock@CAtlModule@ATL@@UEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":347756,"/size":112,"@id":"?_Change_array@?$vector@UDISPLAYCONFIG_MODE_INFO@@V?$allocator@UDISPLAYCONFIG_MODE_INFO@@@std@@@std@@AEAAXQEAUDISPLAYCONFIG_MODE_INFO@@_K1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":501936,"/size":60,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_SingleAdapterHybridMode@@@details@wil@@QEAA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":55344,"/size":25,"@id":"ATL::`dynamic initializer for '_AtlBaseModule''"}
-{"/cfg_edges":[],"/instructions":[],"/rva":852248,"/size":36,"@id":"AslpFileMappingGetFileKind$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":472849,"/size":139,"@id":"__imp_load_QueryDirectXDatabase1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":844185,"/size":12,"@id":"`FullscreenWatchdogThreadWorker'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":336112,"/size":20,"@id":"?Unlock@CAtlModule@ATL@@UEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":347516,"/size":112,"@id":"?_Change_array@?$vector@UDISPLAYCONFIG_MODE_INFO@@V?$allocator@UDISPLAYCONFIG_MODE_INFO@@@std@@@std@@AEAAXQEAUDISPLAYCONFIG_MODE_INFO@@_K1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":499328,"/size":60,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_SingleAdapterHybridMode@@@details@wil@@QEAA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55328,"/size":25,"@id":"ATL::`dynamic initializer for '_AtlBaseModule''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":847320,"/size":36,"@id":"AslpFileMappingGetFileKind$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":471193,"/size":139,"@id":"__imp_load_QueryDirectXDatabase1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":839257,"/size":12,"@id":"`FullscreenWatchdogThreadWorker'::`1'::dtor$0"}

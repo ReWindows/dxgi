@@ -1,20 +1,21 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":312044,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_LOCK *)>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":735232,"/size":64,"@id":"??_E?$wnf_subscription_state@UAUTOHDR_STRENGTH_WNF@@@details@wil@@UEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":243012,"/size":576,"@id":"?Acquire@?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@SAJPEBDPEAPEAV123@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":537728,"/size":48,"@id":"?AddCommonRGSReplacements@?$CAtlModuleT@VCModule@@@ATL@@UEAAJPEAUIRegistrarBase@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":762544,"/size":116,"@id":"?CheckSupport@SREffect@@YAJIQEAX_KPEAX1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":311708,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_LOCK *)>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":726112,"/size":64,"@id":"??_E?$wnf_subscription_state@UAUTOHDR_STRENGTH_WNF@@@details@wil@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":242836,"/size":576,"@id":"?Acquire@?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@SAJPEBDPEAPEAV123@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":535120,"/size":48,"@id":"?AddCommonRGSReplacements@?$CAtlModuleT@VCModule@@@ATL@@UEAAJPEAUIRegistrarBase@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":753424,"/size":116,"@id":"?CheckSupport@SREffect@@YAJIQEAX_KPEAX1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":13632,"/size":500,"@id":"?CreateSwapChain@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC@@PEAUIDXGIOutput@@PEAPEAUIDXGISwapChainDWM@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":163536,"/size":136,"@id":"?IntermediateProxyFlipBlit@?$CFlipPresentToDWM@UCDXGISwapChainWrapper@@@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":444116,"/size":44,"@id":"?IsTemporaryMonoSupportedImpl@CDXGISwapChain@@QEAAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":620848,"/size":112,"@id":"?OnUninitialize@ApartmentObserver@?1??ensure_current_apartment_variables@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@QEAAPEAUapartment_variable_storage@345@XZ@UEAAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":350708,"/size":172,"@id":"?PrepareResizeBuffers@CDXGISwapChain@@QEAAXIIIW4DXGI_FORMAT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":340268,"/size":224,"@id":"?ProcessVideoMemoryReporting@@YAXP6AJPEAU_D3DKMT_QUERYVIDEOMEMORYINFO@@@ZIPEAU_D3DKMT_SEGMENTSIZEINFO@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":493832,"/size":136,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_ValLabTest@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":472168,"/size":12,"@id":"CoTaskMemAlloc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":467684,"/size":18,"@id":"__imp_load_GetAncestor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":843170,"/size":30,"@id":"`ATL::CComObject<CDXGIFactory>::CreateInstance'::`1'::catch$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":847844,"/size":12,"@id":"`CDXGIIndirectSwapChain::Open'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":847247,"/size":37,"@id":"`CDXGIOutput::CheckOverlayColorSpaceSupport'::`1'::catch$6"}
-{"/cfg_edges":[],"/instructions":[],"/rva":841488,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$7"}
-{"/cfg_edges":[],"/instructions":[],"/rva":855959,"/size":12,"@id":"`std::_Hash<std::_Umap_traits<HWND__ *,CLazyModule::DCompositionInfo,std::_Uhash_compare<HWND__ *,std::hash<HWND__ *>,std::equal_to<HWND__ *> >,std::allocator<std::pair<HWND__ * const,CLazyModule::DCompositionInfo> >,0> >::emplace<HWND__ * &,CLazyModule::DCompositionInfo>'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":855107,"/size":54,"@id":"`wil::details::ResultFromCaughtException_CppWinRt'::`1'::catch$11"}
+{"/cfg_edges":[],"/instructions":[],"/rva":163520,"/size":136,"@id":"?IntermediateProxyFlipBlit@?$CFlipPresentToDWM@UCDXGISwapChainWrapper@@@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":558496,"/size":36,"@id":"?IsSelfhostModeEnabled@CModule@@QEAA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":442644,"/size":44,"@id":"?IsTemporaryMonoSupportedImpl@CDXGISwapChain@@QEAAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":611712,"/size":112,"@id":"?OnUninitialize@ApartmentObserver@?1??ensure_current_apartment_variables@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@QEAAPEAUapartment_variable_storage@345@XZ@UEAAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":350468,"/size":172,"@id":"?PrepareResizeBuffers@CDXGISwapChain@@QEAAXIIIW4DXGI_FORMAT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":340028,"/size":224,"@id":"?ProcessVideoMemoryReporting@@YAXP6AJPEAU_D3DKMT_QUERYVIDEOMEMORYINFO@@@ZIPEAU_D3DKMT_SEGMENTSIZEINFO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":491436,"/size":132,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_ValLabTest@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":470509,"/size":12,"@id":"CoTaskMemAlloc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":466164,"/size":18,"@id":"__imp_load_GetAncestor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":838242,"/size":30,"@id":"`ATL::CComObject<CDXGIFactory>::CreateInstance'::`1'::catch$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":842916,"/size":12,"@id":"`CDXGIIndirectSwapChain::Open'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":842319,"/size":37,"@id":"`CDXGIOutput::CheckOverlayColorSpaceSupport'::`1'::catch$6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":836560,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$7"}
+{"/cfg_edges":[],"/instructions":[],"/rva":851031,"/size":12,"@id":"`std::_Hash<std::_Umap_traits<HWND__ *,CLazyModule::DCompositionInfo,std::_Uhash_compare<HWND__ *,std::hash<HWND__ *>,std::equal_to<HWND__ *> >,std::allocator<std::pair<HWND__ * const,CLazyModule::DCompositionInfo> >,0> >::emplace<HWND__ * &,CLazyModule::DCompositionInfo>'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":850179,"/size":54,"@id":"`wil::details::ResultFromCaughtException_CppWinRt'::`1'::catch$11"}

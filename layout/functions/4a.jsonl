@@ -1,17 +1,16 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":360832,"/size":32,"@id":"??$EqualDMF@$0A@@@YA_NAEBUCDXGIEnumeratedMode@@0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":345376,"/size":68,"@id":"??$_Uninitialized_value_construct_n@V?$allocator@U_D3DKMT_ADAPTERINFO@@@std@@@std@@YAPEAU_D3DKMT_ADAPTERINFO@@PEAU1@_KAEAV?$allocator@U_D3DKMT_ADAPTERINFO@@@0@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":184028,"/size":100,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0MAAAAAAN@@@V?$Valid@$0MAAAACLG@@@V?$Valid@$0MAAAAACC@@@V?$Valid@$0MABOADAE@@@V?$Valid@$0MABOADEC@@@V?$Valid@$0MABOADDJ@@@VNoOp@@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@@@@@YAII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":772304,"/size":64,"@id":"??_E?$_Ref_count_obj2@VCGrfxPipelineState@SREffectRenderPassDx12@@@std@@UEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":601680,"/size":16,"@id":"?AddRef@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@W7EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":462256,"/size":64,"@id":"?CopyBytesPrefix@CDetourDis@@IEAAPEAEPEBUCOPYENTRY@1@PEAE1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":429164,"/size":220,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_FullscreenStats@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":558432,"/size":80,"@id":"?GetIids@?$produce_base@Upromise_type@?$coroutine_traits@UIAsyncAction@Foundation@Windows@winrt@@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@experimental@std@@UIAsyncAction@Foundation@Windows@winrt@@X@impl@winrt@@UEAAHPEAIPEAPEAUguid@3@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":800492,"/size":180,"@id":"?LogOnceRenderMode@CShaderRenderPass@SREffectRenderPassDx12@@AEAAXW4AUTOSR_RENDER_MODE@2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":661128,"/size":980,"@id":"?save_nothrow@tson@@YAXAEAVoutput_archive@1@AEAUtest_flag@tip2@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":472620,"/size":18,"@id":"__imp_load_DCompositionGetStatistics"}
-{"/cfg_edges":[],"/instructions":[],"/rva":473163,"/size":139,"@id":"__imp_load_WriteUserGlobalSetting"}
-{"/cfg_edges":[],"/instructions":[],"/rva":850008,"/size":19,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$12"}
-{"/cfg_edges":[],"/instructions":[],"/rva":852807,"/size":30,"@id":"`CDXGIAdapter::RegisterVideoMemoryBudgetChangeNotificationEvent'::`1'::catch$6"}
-{"/cfg_edges":[],"/instructions":[],"/rva":847934,"/size":46,"@id":"`CDXGIFactory::CreateIndirectSwapChainImpl'::`1'::catch$10"}
-{"/cfg_edges":[],"/instructions":[],"/rva":850475,"/size":12,"@id":"`CDelegatingUseCountedObject<CD3D12Resource>::CDelegatingUseCountedObject<CD3D12Resource>'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":351104,"/size":12,"@id":"`dynamic atexit destructor for 'CPaperWhiteBrightnessListener::s_Singleton''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":360656,"/size":32,"@id":"??$EqualDMF@$0A@@@YA_NAEBUCDXGIEnumeratedMode@@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":345136,"/size":68,"@id":"??$_Uninitialized_value_construct_n@V?$allocator@U_D3DKMT_ADAPTERINFO@@@std@@@std@@YAPEAU_D3DKMT_ADAPTERINFO@@PEAU1@_KAEAV?$allocator@U_D3DKMT_ADAPTERINFO@@@0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":184012,"/size":100,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0MAAAAAAN@@@V?$Valid@$0MAAAACLG@@@V?$Valid@$0MAAAAACC@@@V?$Valid@$0MABOADAE@@@V?$Valid@$0MABOADEC@@@V?$Valid@$0MABOADDJ@@@VNoOp@@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@@@@@YAII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":765104,"/size":64,"@id":"??_E?$_Ref_count_obj2@VCGrfxPipelineState@SREffectRenderPassDx12@@@std@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":592560,"/size":16,"@id":"?AddRef@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@W7EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":460736,"/size":64,"@id":"?CopyBytesPrefix@CDetourDis@@IEAAPEAEPEBUCOPYENTRY@1@PEAE1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":550928,"/size":80,"@id":"?GetIids@?$produce_base@Upromise_type@?$coroutine_traits@UIAsyncAction@Foundation@Windows@winrt@@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@experimental@std@@UIAsyncAction@Foundation@Windows@winrt@@X@impl@winrt@@UEAAHPEAIPEAPEAUguid@3@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":794556,"/size":180,"@id":"?LogOnceRenderMode@CShaderRenderPass@SREffectRenderPassDx12@@AEAAXW4AUTOSR_RENDER_MODE@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":652008,"/size":980,"@id":"?save_nothrow@tson@@YAXAEAVoutput_archive@1@AEAUtest_flag@tip2@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":470964,"/size":18,"@id":"__imp_load_DCompositionGetStatistics"}
+{"/cfg_edges":[],"/instructions":[],"/rva":471507,"/size":139,"@id":"__imp_load_WriteUserGlobalSetting"}
+{"/cfg_edges":[],"/instructions":[],"/rva":845080,"/size":19,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$12"}
+{"/cfg_edges":[],"/instructions":[],"/rva":847879,"/size":30,"@id":"`CDXGIAdapter::RegisterVideoMemoryBudgetChangeNotificationEvent'::`1'::catch$6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":843006,"/size":46,"@id":"`CDXGIFactory::CreateIndirectSwapChainImpl'::`1'::catch$10"}
+{"/cfg_edges":[],"/instructions":[],"/rva":845547,"/size":12,"@id":"`CDelegatingUseCountedObject<CD3D12Resource>::CDelegatingUseCountedObject<CD3D12Resource>'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":350864,"/size":12,"@id":"`dynamic atexit destructor for 'CPaperWhiteBrightnessListener::s_Singleton''"}

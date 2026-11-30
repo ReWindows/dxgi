@@ -11,7 +11,6 @@
 {"@id":"?LogWinSwapEffectUpgradeCompatStatus@CDXGITelemetryHelper@@QEAAXW4WINDOWEDSWAPEFFECTUPGRADE_REASON@@@Z","symbol_ids":["?LogWinSwapEffectUpgradeCompatStatus@CDXGITelemetryHelper@@QEAAXW4WINDOWEDSWAPEFFECTUPGRADE_REASON@@@Z"]}
 {"@id":"?ModeRotation@CDXGIOutput@@QEAA?AW4DXGI_MODE_ROTATION@@XZ","symbol_ids":["?ModeRotation@CDXGIOutput@@QEAA?AW4DXGI_MODE_ROTATION@@XZ"]}
 {"@id":"?RectCoversBox@@YA_NAEBUtagRECT@@HHH@Z","symbol_ids":["?RectCoversBox@@YA_NAEBUtagRECT@@HHH@Z"]}
-{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_FullscreenStats@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_FullscreenStats@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"?Reset@CHDRConverter@@UEAAXXZ","symbol_ids":["?Reset@CHDRConverter@@UEAAXXZ"]}
 {"@id":"AslpFileGetExeWrapper","symbol_ids":["AslpFileGetExeWrapper"]}
 {"@id":"AslpFileGetVersionBlockFromResourceRoot","symbol_ids":["AslpFileGetVersionBlockFromResourceRoot"]}

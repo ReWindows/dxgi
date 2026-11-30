@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 56 member(s).
+// Reconstructed from dxgi.dll by Windissect. 57 member(s).
 class CModule {
 public:
     class DetourInfo;
@@ -48,6 +48,9 @@ public:
     // Symbol: ?GetBufferUpgradeNotificationShown@CModule@@QEBA_NXZ
     bool GetBufferUpgradeNotificationShown() const;
     // Category: Accessor | Source: PDB Internal
+    // Symbol: ?GetEffectsConfig@CModule@@QEAA?AUDXGI_EFFECT_CONFIG@@XZ
+    DXGI_EFFECT_CONFIG GetEffectsConfig();
+    // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetUsersAppGPUPreference@CModule@@SA?AW4DXGI_GPU_PREFERENCE@@XZ
     static int GetUsersAppGPUPreference();
     // Category: Method | Source: PDB Internal
@@ -81,9 +84,6 @@ public:
     // Symbol: ?InsertFactory@CModule@@QEAAXPEAVCDXGIFactory@@@Z
     void InsertFactory(CDXGIFactory *);
     // Category: Accessor | Source: PDB Internal
-    // Symbol: ?IsDevModeEnabled@CModule@@QEAA_NXZ
-    bool IsDevModeEnabled();
-    // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsForceComposeDx11Enabled@CModule@@QEBA_NXZ
     bool IsForceComposeDx11Enabled() const;
     // Category: Accessor | Source: PDB Internal
@@ -104,6 +104,9 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsPresentEffectsValidPowerState@CModule@@QEAA_NW4DXGI_EFFECT_TYPE@@@Z
     bool IsPresentEffectsValidPowerState(int);
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?IsSelfhostModeEnabled@CModule@@QEAA_NXZ
+    bool IsSelfhostModeEnabled();
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsStartInPassthroughEnabled@CModule@@QEAA_NW4DXGI_EFFECT_TYPE@@@Z
     bool IsStartInPassthroughEnabled(int);

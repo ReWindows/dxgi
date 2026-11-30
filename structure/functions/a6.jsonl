@@ -3,8 +3,6 @@
 {"@id":"?GetBaseAdapter@CD3D12Device@@AEAAJAEAV?$CComPtr@UIDXGIAdapter@@@ATL@@@Z","symbol_ids":["?GetBaseAdapter@CD3D12Device@@AEAAJAEAV?$CComPtr@UIDXGIAdapter@@@ATL@@@Z"]}
 {"@id":"?InitializeInternal@CHDRConverter@@AEAAJPEAUIUnknown@@AEBW4DXGI_FORMAT@@1I@Z","symbol_ids":["?InitializeInternal@CHDRConverter@@AEAAJPEAUIUnknown@@AEBW4DXGI_FORMAT@@1I@Z"]}
 {"@id":"?ReleaseLock@?$CLockedIndirectFactoryChild@VCDXGIAdapter@@@@UEAAXXZ","symbol_ids":["?ReleaseLock@?$CLockedIndirectFactoryChild@VCDXGIAdapter@@@@UEAAXXZ"]}
-{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_DxDb_EffectsDeviceConfig@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_DxDb_EffectsDeviceConfig@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
-{"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_RestrictSrExtLoad@@@details@wil@@QEAA_NXZ","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_RestrictSrExtLoad@@@details@wil@@QEAA_NXZ"]}
 {"@id":"?message@hresult_error@winrt@@QEBA?AUhstring@2@XZ","symbol_ids":["?message@hresult_error@winrt@@QEBA?AUhstring@2@XZ"]}
 {"@id":"RoOriginateLanguageException","symbol_ids":["RoOriginateLanguageException","WINRT_IMPL_RoOriginateLanguageException"]}
 {"@id":"__local_stdio_printf_options","symbol_ids":["__local_stdio_printf_options"]}

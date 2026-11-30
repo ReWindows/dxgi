@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":278528,"/size":288,"@id":"??$_Resize_reallocate@U_Value_init_tag@std@@@?$vector@EV?$allocator@E@std@@@std@@AEAAX_KAEBU_Value_init_tag@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":477988,"/size":72,"@id":"??1any@std@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":535880,"/size":12,"@id":"??1hresult_access_denied@winrt@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":636400,"/size":60,"@id":"??_E?$TComObject@VCD3D12Device@@@@UEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":701000,"/size":128,"@id":"?RegDWORD@@YA_NPEAUHKEY__@@PEBDPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":819324,"/size":80,"@id":"AslRegistryOpenKey_UStr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":274768,"/size":288,"@id":"??$_Resize_reallocate@U_Value_init_tag@std@@@?$vector@EV?$allocator@E@std@@@std@@AEAAX_KAEBU_Value_init_tag@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":476324,"/size":72,"@id":"??1any@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":533272,"/size":12,"@id":"??1hresult_access_denied@winrt@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":627264,"/size":60,"@id":"??_E?$TComObject@VCD3D12Device@@@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":691880,"/size":128,"@id":"?RegDWORD@@YA_NPEAUHKEY__@@PEBDPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":814408,"/size":80,"@id":"AslRegistryOpenKey_UStr"}
 {"/cfg_edges":[],"/instructions":[],"/rva":14544,"/size":108,"@id":"ScopeExit<<lambda_79ce777087515479c6e1a642acdc8fa0> >::~ScopeExit<<lambda_79ce777087515479c6e1a642acdc8fa0> >"}
-{"/cfg_edges":[],"/instructions":[],"/rva":848839,"/size":12,"@id":"`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::dtor$8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":856701,"/size":12,"@id":"`CModule::IsPresentEffectsBlocked'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":843911,"/size":12,"@id":"`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::dtor$8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":851776,"/size":12,"@id":"`CModule::IsPresentEffectsBlocked'::`1'::dtor$2"}
