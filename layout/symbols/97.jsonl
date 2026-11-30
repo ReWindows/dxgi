@@ -1,9 +1,9 @@
-{"/rva":711952,"/size":0,"/vaddr":6443162896,"@id":"??_C@_08PAPNDGEF@L8_UNORM@"}
-{"/rva":712024,"/size":0,"/vaddr":6443162968,"@id":"??_C@_0BB@KBEIHG@R10G10B10X2_UINT@"}
-{"/rva":673096,"/size":0,"/vaddr":6443124040,"@id":"??_C@_0BE@GAOJJFPC@wrong_protocol_type@"}
-{"/rva":728920,"/size":0,"/vaddr":6443179864,"@id":"??_C@_0BP@ILCMKNGE@Proxy?5window?5promotion?5failed?6@"}
-{"/rva":738968,"/size":0,"/vaddr":6443189912,"@id":"??_C@_0DJ@GHPJJPKH@Alignment?5error?5in?5the?5end?5of?5f@"}
-{"/rva":750280,"/size":0,"/vaddr":6443201224,"@id":"??_C@_0DL@FBMDICIO@Failed?5to?5get?5the?5pointer?5to?5in@"}
+{"/rva":711968,"/size":0,"/vaddr":6443162912,"@id":"??_C@_08PAPNDGEF@L8_UNORM@"}
+{"/rva":712040,"/size":0,"/vaddr":6443162984,"@id":"??_C@_0BB@KBEIHG@R10G10B10X2_UINT@"}
+{"/rva":673112,"/size":0,"/vaddr":6443124056,"@id":"??_C@_0BE@GAOJJFPC@wrong_protocol_type@"}
+{"/rva":728936,"/size":0,"/vaddr":6443179880,"@id":"??_C@_0BP@ILCMKNGE@Proxy?5window?5promotion?5failed?6@"}
+{"/rva":738984,"/size":0,"/vaddr":6443189928,"@id":"??_C@_0DJ@GHPJJPKH@Alignment?5error?5in?5the?5end?5of?5f@"}
+{"/rva":750296,"/size":0,"/vaddr":6443201240,"@id":"??_C@_0DL@FBMDICIO@Failed?5to?5get?5the?5pointer?5to?5in@"}
 {"/rva":14992,"/size":0,"/vaddr":6442465936,"@id":"?CheckOverlaySupport@CDXGIOutput@@UEAAJW4DXGI_FORMAT@@PEAUIUnknown@@PEAI@Z"}
 {"/rva":372720,"/size":36,"/vaddr":6442823664,"@id":"?ReleaseMarshalData@FtmBase@WRL@Microsoft@@UEAAJPEAUIStream@@@Z"}
 {"/rva":152272,"/size":124,"/vaddr":6442603216,"@id":"?_Cache@?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z"}
@@ -17,4 +17,4 @@
 {"/rva":600136,"/size":824,"/vaddr":6443051080,"@id":"SdbpMatchList"}
 {"/procedure_size":12,"/rva":432832,"/size":12,"/vaddr":6442883776,"@id":"`CDXGISwapChain::InitCrossAdapterFence'::`1'::dtor$0"}
 {"/procedure_size":31,"/rva":197234,"/size":31,"/vaddr":6442648178,"@id":"`MaximizedWindowedModeFullscreenEnabled'::`1'::catch$0"}
-{"/rva":824416,"/size":0,"/vaddr":6443275360,"@id":"ext-ms-win-dwmapidxgi-ext-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":824472,"/size":0,"/vaddr":6443275416,"@id":"ext-ms-win-dwmapidxgi-ext-l1-1-0_NULL_THUNK_DATA_DLN"}

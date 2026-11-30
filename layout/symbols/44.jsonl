@@ -1,11 +1,11 @@
 {"/rva":316520,"/size":148,"/vaddr":6442767464,"@id":"??$StretchScanline@$09$0BN@@@YAXPEAEII0II@Z"}
 {"/rva":334556,"/size":108,"/vaddr":6442785500,"@id":"??1CETWEvent_IDXGIOutput_GetGammaControl@@QEAA@XZ"}
 {"/rva":5144,"/size":92,"/vaddr":6442456088,"@id":"??1CProtectFinalConstruct@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@QEAA@XZ"}
-{"/rva":685536,"/size":0,"/vaddr":6443136480,"@id":"??_C@_0BL@GHLPLCGN@AslpFileQueryExportName_Mn@"}
-{"/rva":678184,"/size":0,"/vaddr":6443129128,"@id":"??_C@_0BN@DEFCDLII@RtlQueryFeatureConfiguration@"}
-{"/rva":744688,"/size":0,"/vaddr":6443195632,"@id":"??_C@_0CD@CMJHNGOF@Failed?5to?5check?5MATCHING_REG?5en@"}
-{"/rva":726272,"/size":0,"/vaddr":6443177216,"@id":"??_C@_0M@JDNPPALH@minuser?4dll@"}
-{"/rva":729232,"/size":0,"/vaddr":6443180176,"@id":"??_C@_1CA@JBPMIKGE@?$AAH?$AAi?$AAg?$AAh?$AAP?$AAe?$AAr?$AAf?$AAA?$AAd?$AAa?$AAp?$AAt?$AAe?$AAr@"}
+{"/rva":685552,"/size":0,"/vaddr":6443136496,"@id":"??_C@_0BL@GHLPLCGN@AslpFileQueryExportName_Mn@"}
+{"/rva":678200,"/size":0,"/vaddr":6443129144,"@id":"??_C@_0BN@DEFCDLII@RtlQueryFeatureConfiguration@"}
+{"/rva":744704,"/size":0,"/vaddr":6443195648,"@id":"??_C@_0CD@CMJHNGOF@Failed?5to?5check?5MATCHING_REG?5en@"}
+{"/rva":726288,"/size":0,"/vaddr":6443177232,"@id":"??_C@_0M@JDNPPALH@minuser?4dll@"}
+{"/rva":729288,"/size":0,"/vaddr":6443180232,"@id":"??_C@_1CA@JBPMIKGE@?$AAH?$AAi?$AAg?$AAh?$AAP?$AAe?$AAr?$AAf?$AAA?$AAd?$AAa?$AAp?$AAt?$AAe?$AAr@"}
 {"/rva":493824,"/size":144,"/vaddr":6442944768,"@id":"?CommandListSubmitted@SPerQueueTypeData@CD3D12Device@@QEAAXXZ"}
 {"/rva":70048,"/size":0,"/vaddr":6442520992,"@id":"?EnumOutputs@CDXGIAdapter@@UEAAJIPEAPEAUIDXGIOutput@@@Z"}
 {"/rva":115180,"/size":0,"/vaddr":6442566124,"@id":"?FillOutThunks@CDXGIBaseAdapter@@QEBA?AUDXGI_THUNKS_WIN9@@W4DXGI_THUNKS_VERSION@@@Z"}
@@ -16,8 +16,8 @@
 {"/rva":131428,"/size":120,"/vaddr":6442582372,"@id":"?ResetBlitParameters@CDXGISwapChain@@IEAAXXZ"}
 {"/rva":19132,"/size":180,"/vaddr":6442470076,"@id":"?isfinitematrix@@YA_NAEBUDXGI_MATRIX_3X2_F@@@Z"}
 {"/procedure_size":392,"/rva":120876,"/size":392,"/vaddr":6442571820,"@id":"CDXGIOutput::GetDescImplFromGDI"}
-{"/rva":893584,"/size":0,"/vaddr":6443344528,"@id":"__imp_CloseClipboard"}
-{"/rva":893320,"/size":0,"/vaddr":6443344264,"@id":"__imp_XboxGetMultiplaneOverlayPriority"}
+{"/rva":897680,"/size":0,"/vaddr":6443348624,"@id":"__imp_CloseClipboard"}
+{"/rva":897416,"/size":0,"/vaddr":6443348360,"@id":"__imp_XboxGetMultiplaneOverlayPriority"}
 {"/rva":163768,"/size":139,"/vaddr":6442614712,"@id":"__imp_load_IsOneCoreTransformMode"}
 {"/procedure_size":27,"/rva":498839,"/size":27,"/vaddr":6442949783,"@id":"`CD3D12Device::GetCaps'::`1'::catch$4"}
 {"/procedure_size":37,"/rva":398396,"/size":37,"/vaddr":6442849340,"@id":"`CDXGIFactory::DumpObject'::`1'::catch$6"}

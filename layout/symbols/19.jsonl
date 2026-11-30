@@ -1,6 +1,6 @@
 {"/rva":297456,"/size":12,"/vaddr":6442748400,"@id":"??1SafeHANDLE@@QEAA@XZ"}
-{"/rva":746528,"/size":0,"/vaddr":6443197472,"@id":"??_C@_0BF@FGMJDGGO@SdbpFindNextNamedTag@"}
-{"/rva":744048,"/size":0,"/vaddr":6443194992,"@id":"??_C@_0CI@NHLCACFB@Failed?5to?5get?5TAG_REG_VALUE_DAT@"}
+{"/rva":746544,"/size":0,"/vaddr":6443197488,"@id":"??_C@_0BF@FGMJDGGO@SdbpFindNextNamedTag@"}
+{"/rva":744064,"/size":0,"/vaddr":6443195008,"@id":"??_C@_0CI@NHLCACFB@Failed?5to?5get?5TAG_REG_VALUE_DAT@"}
 {"/rva":112212,"/size":140,"/vaddr":6442563156,"@id":"?New@?$CDXGIIUnknownNotifier@VCDXGISwapChain@@VCDXGIFactory@@@@SAPEAV1@PEAVCDXGISwapChain@@PEAVCDXGIFactory@@P6AX10@Z@Z"}
 {"/rva":181296,"/size":16,"/vaddr":6442632240,"@id":"?Release@?$CComObject@VCDXGIOutputDuplication@@@ATL@@W7EAAKXZ"}
 {"/rva":309664,"/size":92,"/vaddr":6442760608,"@id":"?Retrieve@CPrivateData@@QEBAXPEAX@Z"}
@@ -8,9 +8,9 @@
 {"/rva":560140,"/size":136,"/vaddr":6443011084,"@id":"AslFileFreeAttributes"}
 {"/procedure_size":165,"/rva":113872,"/size":165,"/vaddr":6442564816,"@id":"SPresentArgsCore<CDXGISwapChainWrapper>::SPresentArgsCore<CDXGISwapChainWrapper>"}
 {"/rva":618992,"/size":96,"/vaddr":6443069936,"@id":"SdbpRemoveSDBLookupEntry"}
-{"/rva":665636,"/size":0,"/vaddr":6443116580,"@id":"__guard_iat_table"}
-{"/rva":893728,"/size":0,"/vaddr":6443344672,"@id":"__imp_GetWindowRect"}
-{"/rva":843176,"/size":0,"/vaddr":6443294120,"@id":"__native_startup_lock"}
+{"/rva":665652,"/size":0,"/vaddr":6443116596,"@id":"__guard_iat_table"}
+{"/rva":897824,"/size":0,"/vaddr":6443348768,"@id":"__imp_GetWindowRect"}
+{"/rva":847272,"/size":0,"/vaddr":6443298216,"@id":"__native_startup_lock"}
 {"/rva":159560,"/size":0,"/vaddr":6442610504,"@id":"__tailMerge_ext_ms_win_gdi_dc_create_l1_1_0_dll"}
 {"/procedure_size":32,"/rva":458391,"/size":32,"/vaddr":6442909335,"@id":"`std::vector<unsigned __int64,std::allocator<unsigned __int64> >::resize'::`1'::catch$0"}
-{"/rva":659104,"/size":0,"/vaddr":6443110048,"@id":"api-ms-win-core-version-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":659120,"/size":0,"/vaddr":6443110064,"@id":"api-ms-win-core-version-l1-1-0_NULL_THUNK_DATA"}

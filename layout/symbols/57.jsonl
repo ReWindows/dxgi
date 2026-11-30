@@ -1,8 +1,8 @@
 {"/rva":366120,"/size":120,"/vaddr":6442817064,"@id":"??1CDriverBlockList@@QEAA@XZ"}
-{"/rva":732304,"/size":0,"/vaddr":6443183248,"@id":"??_C@_0BK@GEIFCLB@AslRegistryGetUInt32_UStr@"}
-{"/rva":747088,"/size":0,"/vaddr":6443198032,"@id":"??_C@_0EO@JEMFMFJL@Trying?5to?5read?5mapped?5data?5past@"}
-{"/rva":673968,"/size":0,"/vaddr":6443124912,"@id":"??_C@_0N@POEIPGGF@not?5a?5socket@"}
-{"/rva":712624,"/size":0,"/vaddr":6443163568,"@id":"??_C@_0P@BDEHLNFJ@ASTC_8X6_UNORM@"}
+{"/rva":732384,"/size":0,"/vaddr":6443183328,"@id":"??_C@_0BK@GEIFCLB@AslRegistryGetUInt32_UStr@"}
+{"/rva":747104,"/size":0,"/vaddr":6443198048,"@id":"??_C@_0EO@JEMFMFJL@Trying?5to?5read?5mapped?5data?5past@"}
+{"/rva":673984,"/size":0,"/vaddr":6443124928,"@id":"??_C@_0N@POEIPGGF@not?5a?5socket@"}
+{"/rva":712640,"/size":0,"/vaddr":6443163584,"@id":"??_C@_0P@BDEHLNFJ@ASTC_8X6_UNORM@"}
 {"/rva":133184,"/size":32,"/vaddr":6442584128,"@id":"?CreateSwapPoolInternal@CDXGIFactory@@UEAAJPEAUIUnknown@@PEBXPEAPEAU2@@Z"}
 {"/rva":368192,"/size":0,"/vaddr":6442819136,"@id":"?DXGIDumpJournal@@YAXP6AXPEBD@Z@Z"}
 {"/rva":82236,"/size":128,"/vaddr":6442533180,"@id":"?EnsureSubscribedToStateChangesUnderLock@FeatureStateManager@details@wil@@AEAA_NXZ"}
@@ -17,10 +17,10 @@
 {"/rva":457980,"/size":0,"/vaddr":6442908924,"@id":"?_Reserve@?$vector@PEAXV?$allocator@PEAX@std@@@std@@IEAAX_K@Z"}
 {"/procedure_size":1020,"/rva":75300,"/size":1020,"/vaddr":6442526244,"@id":"CModule::DllMainInt"}
 {"/rva":602808,"/size":2776,"/vaddr":6443053752,"@id":"SdbpRetrievePackageAttributes"}
-{"/rva":728208,"/size":0,"/vaddr":6443179152,"@id":"_GUID_8346a835_a87d_42de_80d3_404471a7989c"}
-{"/rva":893152,"/size":0,"/vaddr":6443344096,"@id":"__imp_D3DKMTSetVidPnSourceHwProtection"}
-{"/rva":659872,"/size":0,"/vaddr":6443110816,"@id":"__imp_RtlGetVersion"}
-{"/rva":753216,"/size":0,"/vaddr":6443204160,"@id":"__real@4019999a"}
+{"/rva":728224,"/size":0,"/vaddr":6443179168,"@id":"_GUID_8346a835_a87d_42de_80d3_404471a7989c"}
+{"/rva":897248,"/size":0,"/vaddr":6443348192,"@id":"__imp_D3DKMTSetVidPnSourceHwProtection"}
+{"/rva":659888,"/size":0,"/vaddr":6443110832,"@id":"__imp_RtlGetVersion"}
+{"/rva":753232,"/size":0,"/vaddr":6443204176,"@id":"__real@4019999a"}
 {"/procedure_size":12,"/rva":204266,"/size":12,"/vaddr":6442655210,"@id":"`ATL::CComCreator<ATL::CComCachedTearOffObject<CDXGISwapChainDWMLegacy> >::CreateInstance'::`1'::dtor$0"}
 {"/procedure_size":12,"/rva":470119,"/size":12,"/vaddr":6442921063,"@id":"`ATL::CComObject<CDXGILightweightDevice>::CreateInstance'::`1'::dtor$0"}
 {"/procedure_size":55,"/rva":200187,"/size":55,"/vaddr":6442651131,"@id":"`CDXGIFactory::EnumAdapterImpl'::`1'::catch$6"}

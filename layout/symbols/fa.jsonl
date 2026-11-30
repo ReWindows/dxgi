@@ -1,5 +1,5 @@
-{"/rva":734952,"/size":0,"/vaddr":6443185896,"@id":"??_C@_0BP@BJMIANPE@RtlStringCchCopyNW?5failed?5?$FL?$CFx?$FN@"}
-{"/rva":728864,"/size":0,"/vaddr":6443179808,"@id":"??_C@_1DC@CMOOKKCG@?$AAT?$AAr?$AAe?$AAa?$AAt?$AAA?$AAs?$AAD?$AAe?$AAs?$AAk?$AAt?$AAo?$AAp?$AAF@"}
+{"/rva":734976,"/size":0,"/vaddr":6443185920,"@id":"??_C@_0BP@BJMIANPE@RtlStringCchCopyNW?5failed?5?$FL?$CFx?$FN@"}
+{"/rva":728880,"/size":0,"/vaddr":6443179824,"@id":"??_C@_1DC@CMOOKKCG@?$AAT?$AAr?$AAe?$AAa?$AAt?$AAA?$AAs?$AAD?$AAe?$AAs?$AAk?$AAt?$AAo?$AAp?$AAF@"}
 {"/rva":508648,"/size":700,"/vaddr":6442959592,"@id":"?CreateProxyWindowImpl@ProxyWindow@@AEAAJAEBUCreationParams@1@@Z"}
 {"/rva":300448,"/size":64,"/vaddr":6442751392,"@id":"?GetFrameDirtyRects@CDXGIOutputDuplication@@UEAAJIPEAUtagRECT@@PEAI@Z"}
 {"/rva":29984,"/size":116,"/vaddr":6442480928,"@id":"?OcclusionWnfCallback@@YAJU_WNF_STATE_NAME@@KPEAU_WNF_TYPE_ID@@PEAXPEBXK@Z"}
@@ -8,9 +8,9 @@
 {"/rva":133040,"/size":0,"/vaddr":6442583984,"@id":"?SupportsOverlays@CDXGIHMDEmulatedOutput@@UEAAHXZ"}
 {"/procedure_size":351,"/rva":89376,"/size":351,"/vaddr":6442540320,"@id":"CDXGISwapChain::PresentDWM"}
 {"/procedure_size":45,"/rva":413980,"/size":45,"/vaddr":6442864924,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,`CDXGISwapChain::SetTargetRect'::`2'::SAPIETWHelper>::operator long"}
-{"/rva":679160,"/size":0,"/vaddr":6443130104,"@id":"_GUID_035f3ab4_482e_4e50_b41f_8a7f8bd8960b"}
-{"/rva":893552,"/size":0,"/vaddr":6443344496,"@id":"__imp_DispatchMessageA"}
-{"/rva":659800,"/size":0,"/vaddr":6443110744,"@id":"__imp_ZwQueryDirectoryFile"}
-{"/rva":659664,"/size":0,"/vaddr":6443110608,"@id":"__imp_wcscspn"}
+{"/rva":679176,"/size":0,"/vaddr":6443130120,"@id":"_GUID_035f3ab4_482e_4e50_b41f_8a7f8bd8960b"}
+{"/rva":897648,"/size":0,"/vaddr":6443348592,"@id":"__imp_DispatchMessageA"}
+{"/rva":659816,"/size":0,"/vaddr":6443110760,"@id":"__imp_ZwQueryDirectoryFile"}
+{"/rva":659680,"/size":0,"/vaddr":6443110624,"@id":"__imp_wcscspn"}
 {"/procedure_size":12,"/rva":299655,"/size":12,"/vaddr":6442750599,"@id":"`CDXGIOutputDuplication::AcquireNextFrame'::`1'::dtor$5"}
 {"/procedure_size":19,"/rva":196659,"/size":19,"/vaddr":6442647603,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$4"}
