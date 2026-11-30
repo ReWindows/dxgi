@@ -11,4 +11,3 @@
 {"@id":"AslRegistryGetUInt32_UStr","symbol_ids":["AslRegistryGetUInt32_UStr"]}
 {"@id":"__imp_load_EnumDisplaySettingsW","symbol_ids":["__imp_load_EnumDisplaySettingsW"]}
 {"@id":"`dllmain_dispatch'::`1'::filt$0","symbol_ids":["`dllmain_dispatch'::`1'::filt$0"]}
-{"@id":"wil::details::lambda_call<<lambda_2833eb17bc5805399963a5e64935c5f7> >::reset","symbol_ids":["wil::details::lambda_call<<lambda_2833eb17bc5805399963a5e64935c5f7> >::reset"]}

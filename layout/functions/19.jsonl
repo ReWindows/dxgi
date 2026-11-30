@@ -2,12 +2,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":310988,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_CREATEKEYEDMUTEX *)>"}
 {"/cfg_edges":[],"/instructions":[],"/rva":359480,"/size":72,"@id":"??$_Uninitialized_value_construct_n@V?$allocator@UDISPLAYCONFIG_PATH_INFO@@@std@@@std@@YAPEAUDISPLAYCONFIG_PATH_INFO@@PEAU1@_KAEAV?$allocator@UDISPLAYCONFIG_PATH_INFO@@@0@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":406816,"/size":12,"@id":"??1SafeHANDLE@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":511276,"/size":644,"@id":"?AddAppCompatPolicy@@YAXPEBGPEBU_EVENT_DESCRIPTOR@@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":510396,"/size":644,"@id":"?AddAppCompatPolicy@@YAXPEBGPEBU_EVENT_DESCRIPTOR@@0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":131116,"/size":124,"@id":"?New@?$CDXGIIUnknownNotifier@VCDXGISwapChain@@VCDXGIFactory@@@@SAPEAV1@PEAVCDXGISwapChain@@PEAVCDXGIFactory@@P6AX10@Z@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":505072,"/size":16,"@id":"?Release@?$CComObject@VCDXGIOutputDuplication@@@ATL@@W7EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504192,"/size":16,"@id":"?Release@?$CComObject@VCDXGIOutputDuplication@@@ATL@@W7EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":324500,"/size":92,"@id":"?Retrieve@CPrivateData@@QEBAXPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":440592,"/size":120,"@id":"AslFileFreeAttributes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":618612,"/size":80,"@id":"SdbpRemoveSDBLookupEntry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":444980,"/size":48,"@id":"__scrt_dllmain_crt_thread_attach"}
-{"/cfg_edges":[],"/instructions":[],"/rva":727051,"/size":12,"@id":"`CDXGISwapChain::EffectsInfo::WaitForIdle'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":732763,"/size":12,"@id":"`CSREffectDx12::InitializeSREngine'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":440624,"/size":120,"@id":"AslFileFreeAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":618356,"/size":80,"@id":"SdbpRemoveSDBLookupEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":444100,"/size":48,"@id":"__scrt_dllmain_crt_thread_attach"}
+{"/cfg_edges":[],"/instructions":[],"/rva":727739,"/size":12,"@id":"`CDXGISwapChain::EffectsInfo::WaitForIdle'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":733451,"/size":12,"@id":"`CSREffectDx12::InitializeSREngine'::`1'::dtor$1"}

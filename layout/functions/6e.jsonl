@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":84436,"/size":288,"@id":"??$_Sort_unchecked@PEAUSAdapterDesc@@U?$less@X@std@@@std@@YAXPEAUSAdapterDesc@@0_JU?$less@X@0@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":510228,"/size":164,"@id":"??0FtmBase@WRL@Microsoft@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":509348,"/size":164,"@id":"??0FtmBase@WRL@Microsoft@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":369532,"/size":116,"@id":"??1CAtlModule@ATL@@UEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":404448,"/size":64,"@id":"?CheckFeatureSupport@CDXGIFactory@@UEAAJW4DXGI_FEATURE@@PEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":267820,"/size":124,"@id":"?EnsureSubscribedToProcessWideUsageFlushUnderLock@FeatureStateManager@details@wil@@AEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":548224,"/size":192,"@id":"?OpenIndirectSwapChainFromName@CDXGIFactory@@UEAAJPEAUIDXGIDevice@@KHPEBGPEAXW4DXGI_INTERNAL_INDIRECT_SWAP_CHAIN_FLAG@@KPEAPEAUIDXGIIndirectSwapChain@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":591696,"/size":24,"@id":"?SetPrivateDataInterface@CD3D12Resource@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":709628,"/size":576,"@id":"AslpFileQueryExportName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":460352,"/size":84,"@id":"IsCreateDCWPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":722235,"/size":12,"@id":"`CDXGIOutput::ReleaseOwnershipImpl'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":548512,"/size":192,"@id":"?OpenIndirectSwapChainFromName@CDXGIFactory@@UEAAJPEAUIDXGIDevice@@KHPEBGPEAXW4DXGI_INTERNAL_INDIRECT_SWAP_CHAIN_FLAG@@KPEAPEAUIDXGIIndirectSwapChain@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":591984,"/size":24,"@id":"?SetPrivateDataInterface@CD3D12Resource@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":710308,"/size":576,"@id":"AslpFileQueryExportName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":459472,"/size":84,"@id":"IsCreateDCWPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":722923,"/size":12,"@id":"`CDXGIOutput::ReleaseOwnershipImpl'::`1'::dtor$0"}

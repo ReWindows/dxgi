@@ -1,14 +1,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":305492,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(D3DDDI_MAKERESIDENT *)>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":494448,"/size":144,"@id":"??$WritePixel@$0FF@@@YAXPEAEPEBM@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":493568,"/size":144,"@id":"??$WritePixel@$0FF@@@YAXPEAEPEBM@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":349076,"/size":48,"@id":"??$_Lower_bound_duplicate@U_LUID@@@?$_Tree@V?$_Tmap_traits@U_LUID@@_NU?$less@U_LUID@@@std@@V?$allocator@U?$pair@$$CBU_LUID@@_N@std@@@3@$0A@@std@@@std@@IEBA_NQEAU?$_Tree_node@U?$pair@$$CBU_LUID@@_N@std@@PEAX@1@AEBU_LUID@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":356392,"/size":36,"@id":"??1?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?ReleaseSRWLockExclusive@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":438956,"/size":80,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAHAAFH@@@V?$Valid@$0IIHKAACG@@@V?$Valid@$0IIHKAAAB@@@V?$Valid@$0IIHKAAAE@@@VNoOp@@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@@@VDXGIContractHrBase@@@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":433092,"/size":192,"@id":"?AcquireExclusiveModeMutex@CModule@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":438988,"/size":80,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAHAAFH@@@V?$Valid@$0IIHKAACG@@@V?$Valid@$0IIHKAAAB@@@V?$Valid@$0IIHKAAAE@@@VNoOp@@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@@@VDXGIContractHrBase@@@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":433124,"/size":192,"@id":"?AcquireExclusiveModeMutex@CModule@@QEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":115488,"/size":136,"@id":"?LogResizeBuffersFullscreenProxyModeEvent@CDXGITelemetryHelper@@QEAAXPEAUDXGI_SWAP_CHAIN_DESC_INTERNAL@@PEAUIDXGIResource@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":254180,"/size":276,"@id":"?Record@UsageIndexes@details_abi@wil@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":483504,"/size":28,"@id":"?SetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput6@@@@UEAAJAEBU_GUID@@IPEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":482624,"/size":28,"@id":"?SetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput6@@@@UEAAJAEBU_GUID@@IPEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":357824,"/size":39,"@id":"ATL::`dynamic atexit destructor for '_AtlWinModule''"}
 {"/cfg_edges":[],"/instructions":[],"/rva":279532,"/size":248,"@id":"AslRegistryGetUInt32_UStr"}
-{"/cfg_edges":[],"/instructions":[],"/rva":459825,"/size":18,"@id":"__imp_load_EnumDisplaySettingsW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":727365,"/size":54,"@id":"`dllmain_dispatch'::`1'::filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":681132,"/size":141,"@id":"wil::details::lambda_call<<lambda_2833eb17bc5805399963a5e64935c5f7> >::reset"}
+{"/cfg_edges":[],"/instructions":[],"/rva":458945,"/size":18,"@id":"__imp_load_EnumDisplaySettingsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":728053,"/size":54,"@id":"`dllmain_dispatch'::`1'::filt$0"}

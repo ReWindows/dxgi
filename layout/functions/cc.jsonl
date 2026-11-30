@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":417244,"/size":132,"@id":"??$_Find_lower_bound@U?$pair@U_LUID@@_K@std@@@?$_Tree@V?$_Tmap_traits@U?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@U?$less@U?$pair@U_LUID@@_K@std@@@2@V?$allocator@U?$pair@$$CBU?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@@std@@@2@$0A@@std@@@std@@IEBA?AU?$_Tree_find_result@PEAU?$_Tree_node@U?$pair@$$CBU?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@@std@@PEAX@std@@@1@AEBU?$pair@U_LUID@@_K@1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":378904,"/size":56,"@id":"??1_ATL_BASE_MODULE70@ATL@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":471264,"/size":192,"@id":"?Clear@ThreadLocalData@details_abi@wil@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":470384,"/size":192,"@id":"?Clear@ThreadLocalData@details_abi@wil@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":370464,"/size":96,"@id":"?ExecuteInternal@CHDRConverter@@AEAAJPEAUIUnknown@@PEAUIDXGIResource@@II1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":546984,"/size":1240,"@id":"?OnPrintScreen@CDXGIFactory@@QEAAH_KPEAUHWND__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":550512,"/size":32,"@id":"?Release@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WII@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":576960,"/size":160,"@id":"?ReleaseFromSwapChain@CDXGILightweightDevice@@UEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":468524,"/size":18,"@id":"__imp_load_CoCreateInstance"}
-{"/cfg_edges":[],"/instructions":[],"/rva":728337,"/size":43,"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::catch$17"}
-{"/cfg_edges":[],"/instructions":[],"/rva":728929,"/size":16,"@id":"`CLazyModule::DCompositionInfo::DCompositionInfo'::`1'::dtor$7"}
+{"/cfg_edges":[],"/instructions":[],"/rva":547272,"/size":1240,"@id":"?OnPrintScreen@CDXGIFactory@@QEAAH_KPEAUHWND__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":550800,"/size":32,"@id":"?Release@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WII@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":577248,"/size":160,"@id":"?ReleaseFromSwapChain@CDXGILightweightDevice@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":467644,"/size":18,"@id":"__imp_load_CoCreateInstance"}
+{"/cfg_edges":[],"/instructions":[],"/rva":729025,"/size":43,"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::catch$17"}
+{"/cfg_edges":[],"/instructions":[],"/rva":729617,"/size":16,"@id":"`CLazyModule::DCompositionInfo::DCompositionInfo'::`1'::dtor$7"}

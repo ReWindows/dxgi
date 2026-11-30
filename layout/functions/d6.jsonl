@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":302452,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_FREEGPUVIRTUALADDRESS const *)>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":629752,"/size":224,"@id":"??$?0$$V@?$_Ref_count_obj2@VCShaderResourceBuilderDx12@RenderPassDx12@@@std@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":655688,"/size":236,"@id":"??$_Reallocate_grow_by@V<lambda_65e615be2a453ca0576c979606f46740>@@PEBD_K@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEAAAEAV01@_KV<lambda_65e615be2a453ca0576c979606f46740>@@PEBD_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":629672,"/size":224,"@id":"??$?0$$V@?$_Ref_count_obj2@VCShaderResourceBuilderDx12@RenderPassDx12@@@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":655608,"/size":236,"@id":"??$_Reallocate_grow_by@V<lambda_65e615be2a453ca0576c979606f46740>@@PEBD_K@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEAAAEAV01@_KV<lambda_65e615be2a453ca0576c979606f46740>@@PEBD_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":317220,"/size":56,"@id":"??$_Uninitialized_move@PEAUCDXGIEnumeratedMode@@V?$allocator@UCDXGIEnumeratedMode@@@std@@@std@@YAPEAUCDXGIEnumeratedMode@@QEAU1@0PEAU1@AEAV?$allocator@UCDXGIEnumeratedMode@@@0@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":56964,"/size":76,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0MAAAAAAN@@@V?$Valid@$0MAAAACLG@@@V?$Valid@$0MABOAAAG@@@V?$Valid@$0MABOAAAF@@@V?$Valid@$0MABOAAAM@@@VNoOp@@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@@@@@YAII@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":95012,"/size":96,"@id":"??1ProxyFlipInfo@CDXGISwapChain@@QEAA@XZ"}
@@ -8,4 +8,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":135900,"/size":292,"@id":"?IsEnabled@?$CTelemetryThrottler@$01@@QEAA_NI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":353348,"/size":528,"@id":"?LogDXGI2FactoryCreateAttempt@CDXGITelemetryHelper@@QEAAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7136,"/size":220,"@id":"?RecordHRESULTAlwaysLongWideMessage@@YAJJPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":462634,"/size":18,"@id":"__imp_load_DefWindowProcA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":461754,"/size":18,"@id":"__imp_load_DefWindowProcA"}

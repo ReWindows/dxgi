@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":486280,"/size":148,"@id":"??$StretchScanline@$09$0BM@@@YAXPEAEII0II@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":532676,"/size":224,"@id":"??$_Reallocate_grow_by@V<lambda_b70241e9b5ebaad244db3e52d52cab17>@@_KG@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEAAAEAV01@_KV<lambda_b70241e9b5ebaad244db3e52d52cab17>@@_KG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":485400,"/size":148,"@id":"??$StretchScanline@$09$0BM@@@YAXPEAEII0II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":532964,"/size":224,"@id":"??$_Reallocate_grow_by@V<lambda_b70241e9b5ebaad244db3e52d52cab17>@@_KG@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEAAAEAV01@_KV<lambda_b70241e9b5ebaad244db3e52d52cab17>@@_KG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":412416,"/size":44,"@id":"??_G?$CComCachedTearOffObject@VCDXGISwapChainDWMLegacy@@@ATL@@QEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":557608,"/size":264,"@id":"?CreateFocusProxyWindow@CDXGISwapChain@@QEAAXAEBUtagRECT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":544816,"/size":16,"@id":"?GetDesc@CDXGISwapChain@@WHI@EAAJPEAUDXGI_SWAP_CHAIN_DESC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":557896,"/size":264,"@id":"?CreateFocusProxyWindow@CDXGISwapChain@@QEAAXAEBUtagRECT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":545104,"/size":16,"@id":"?GetDesc@CDXGISwapChain@@WHI@EAAJPEAUDXGI_SWAP_CHAIN_DESC@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":260780,"/size":160,"@id":"?RecordFeatureUsage@FeatureStateManager@details@wil@@QEAAXIW4wil_details_ServiceReportingKind@@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":708304,"/size":276,"@id":"AslpFileMakeBinVersionAttributes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":730850,"/size":19,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":732371,"/size":12,"@id":"`EnsureSRConfig'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":708984,"/size":276,"@id":"AslpFileMakeBinVersionAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":731538,"/size":19,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":733059,"/size":12,"@id":"`EnsureSRConfig'::`1'::dtor$0"}

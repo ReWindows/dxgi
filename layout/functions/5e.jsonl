@@ -1,21 +1,21 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":316732,"/size":304,"@id":"??$_Emplace_reallocate@UCDXGIEnumeratedMode@@@?$vector@UCDXGIEnumeratedMode@@V?$allocator@UCDXGIEnumeratedMode@@@std@@@std@@AEAAPEAUCDXGIEnumeratedMode@@QEAU2@$$QEAU2@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":294096,"/size":96,"@id":"??$_Erase_tree@V?$allocator@U?$_Tree_node@U?$pair@$$CBU?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@@std@@PEAX@std@@@std@@@?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBU?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@@std@@@std@@@std@@QEAAXAEAV?$allocator@U?$_Tree_node@U?$pair@$$CBU?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@@std@@PEAX@std@@@1@PEAU?$_Tree_node@U?$pair@$$CBU?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@@std@@PEAX@1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":298152,"/size":132,"@id":"??0?$CDelegatingUseCountedObject@VCD3D12Resource@@@@QEAA@PEAXAEBUTConstructorArgs@CD3D12Resource@@PEAUILockOwner@@AEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":468072,"/size":24,"@id":"??3@YAXPEAXW4align_val_t@std@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":467192,"/size":24,"@id":"??3@YAXPEAXW4align_val_t@std@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":99756,"/size":1380,"@id":"?DllMainInt@CModule@@QEAAHPEAUHINSTANCE__@@KPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":561184,"/size":16,"@id":"?GetColorSpace1@CDXGISwapChain@@UEAA?AW4DXGI_COLOR_SPACE_TYPE@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":561472,"/size":16,"@id":"?GetColorSpace1@CDXGISwapChain@@UEAA?AW4DXGI_COLOR_SPACE_TYPE@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":358256,"/size":80,"@id":"?GetDesc2@CDXGIAdapter@@UEAAJPEAUDXGI_ADAPTER_DESC2@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":544976,"/size":32,"@id":"?GetDevice@CDXGISwapChain@@WII@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":545264,"/size":32,"@id":"?GetDevice@CDXGISwapChain@@WII@EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":255468,"/size":228,"@id":"?IsFeatureConfigured@details@wil@@YA_NPEAUwil_FeatureState@@I_NW4wil_FeatureStore@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":579504,"/size":700,"@id":"?LogEffectCreation@CDXGITelemetryHelper@@QEAAXAEBU_LUID@@AEBUDXGI_EFFECT_DESC@@W4DXGI_FORMAT@@2W4DXGI_COLOR_SPACE_TYPE@@3IIIIUPACKAGE_VERSION@@W4DXGI_EFFECT_FAIL_REASON@@J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":588568,"/size":344,"@id":"?OpenSharedResource1Extended@CD3D12Device@@QEAAJPEAXIAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":579792,"/size":700,"@id":"?LogEffectCreation@CDXGITelemetryHelper@@QEAAXAEBU_LUID@@AEBUDXGI_EFFECT_DESC@@W4DXGI_FORMAT@@2W4DXGI_COLOR_SPACE_TYPE@@3IIIIUPACKAGE_VERSION@@W4DXGI_EFFECT_FAIL_REASON@@J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":588856,"/size":344,"@id":"?OpenSharedResource1Extended@CD3D12Device@@QEAAJPEAXIAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":318960,"/size":88,"@id":"?ProxyBuffer@?$CFlipPresentToDWM@UCDXGISwapChainWrapper@@@@QEAAPEAUIDXGIResource@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":467992,"/size":40,"@id":"?__scrt_throw_std_bad_alloc@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":467112,"/size":40,"@id":"?__scrt_throw_std_bad_alloc@@YAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":87472,"/size":55,"@id":"ATL::`dynamic initializer for '_AtlComModule''"}
-{"/cfg_edges":[],"/instructions":[],"/rva":685808,"/size":68,"@id":"AslPathWildcardFindClose"}
+{"/cfg_edges":[],"/instructions":[],"/rva":686488,"/size":68,"@id":"AslPathWildcardFindClose"}
 {"/cfg_edges":[],"/instructions":[],"/rva":287432,"/size":468,"@id":"SdbpGetNextTagId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":461396,"/size":139,"@id":"__imp_load_GetRegionData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":446324,"/size":436,"@id":"__isa_available_init"}
-{"/cfg_edges":[],"/instructions":[],"/rva":726291,"/size":40,"@id":"`CD3D12Device::OpenSharedResource1'::`1'::catch$4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":730152,"/size":12,"@id":"`CDXGISwapChain::WithChildDevice<long,<lambda_72ebb1e61c294d7c0a349f4bd1d25456> >'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":718261,"/size":74,"@id":"`FullscreenWatchdogThreadWorker'::`1'::catch$16"}
+{"/cfg_edges":[],"/instructions":[],"/rva":460516,"/size":139,"@id":"__imp_load_GetRegionData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":445444,"/size":436,"@id":"__isa_available_init"}
+{"/cfg_edges":[],"/instructions":[],"/rva":726979,"/size":40,"@id":"`CD3D12Device::OpenSharedResource1'::`1'::catch$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":730840,"/size":12,"@id":"`CDXGISwapChain::WithChildDevice<long,<lambda_72ebb1e61c294d7c0a349f4bd1d25456> >'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":718949,"/size":74,"@id":"`FullscreenWatchdogThreadWorker'::`1'::catch$16"}

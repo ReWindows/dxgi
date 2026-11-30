@@ -1,17 +1,17 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":487020,"/size":140,"@id":"??$StretchScanline@$0BI@$09@@YAXPEAEII0II@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":582404,"/size":196,"@id":"??$_Med3_unchecked@PEAU?$pair@PEBUSAdapterDesc@@I@std@@VAdapterPerfSorter@@@std@@YAXPEAU?$pair@PEBUSAdapterDesc@@I@0@00VAdapterPerfSorter@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":531380,"/size":512,"@id":"??$_Partition_by_median_guess_unchecked@PEAUSAdapterDesc@@U?$less@X@std@@@std@@YA?AU?$pair@PEAUSAdapterDesc@@PEAU1@@0@PEAUSAdapterDesc@@0U?$less@X@0@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":663104,"/size":164,"@id":"?DEBUGPRINT@@YAXPEBDZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":486140,"/size":140,"@id":"??$StretchScanline@$0BI@$09@@YAXPEAEII0II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":582692,"/size":196,"@id":"??$_Med3_unchecked@PEAU?$pair@PEBUSAdapterDesc@@I@std@@VAdapterPerfSorter@@@std@@YAXPEAU?$pair@PEBUSAdapterDesc@@I@0@00VAdapterPerfSorter@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":531668,"/size":512,"@id":"??$_Partition_by_median_guess_unchecked@PEAUSAdapterDesc@@U?$less@X@std@@@std@@YA?AU?$pair@PEAUSAdapterDesc@@PEAU1@@0@PEAUSAdapterDesc@@0U?$less@X@0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":663232,"/size":164,"@id":"?DEBUGPRINT@@YAXPEBDZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":202164,"/size":268,"@id":"?FillModeDescFromDesktop@CDXGIOutput@@QEAAXAEAVCDXGIModeDesc@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":516580,"/size":992,"@id":"?FindPackagePathAndInfo@@YAJPEBGPEADPEA_KPEAUPACKAGE_VERSION@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":576880,"/size":16,"@id":"?GetHandle@CDXGIIndirectSwapChain@@UEAAPEAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":515700,"/size":992,"@id":"?FindPackagePathAndInfo@@YAJPEBGPEADPEA_KPEAUPACKAGE_VERSION@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":577168,"/size":16,"@id":"?GetHandle@CDXGIIndirectSwapChain@@UEAAPEAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":379056,"/size":88,"@id":"?GetMultiplaneOverlayCaps@CDXGISwapChain@@UEAAJPEAUDXGI_MULTIPLANE_OVERLAY_CAPS@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":400088,"/size":312,"@id":"?QueryBlockListDatabase@CDriverBlockList@@AEBA_NPEBGQEAGPEAKPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":271348,"/size":136,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_ResolutionShim@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":418792,"/size":248,"@id":"?TryCreateWatchdogThread@CDXGIFactory@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":328780,"/size":764,"@id":"?TryGetValueInternal@SemaphoreValue@details_abi@wil@@CAJPEBG_NPEA_KPEA_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":298284,"/size":308,"@id":"?_InternalQueryInterface@CD3D12Resource@@QEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":530360,"/size":12,"@id":"_tlgDefineProvider_annotation__Tlgg_hDXGITraceLoggingProviderProv"}
-{"/cfg_edges":[],"/instructions":[],"/rva":730490,"/size":12,"@id":"`CDXGILightweightDevice::CreateForAdapter'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":729173,"/size":51,"@id":"`FindGameConfigFromStoreAndFeatures'::`1'::catch$5"}
-{"/cfg_edges":[],"/instructions":[],"/rva":729457,"/size":12,"@id":"`winrt::impl::factory_cache_entry<winrt::Windows::Devices::Display::Internal::DisplayMuxAppPreference,winrt::Windows::Devices::Display::Internal::IDisplayMuxAppPreferenceFactory>::call<<lambda_930bbcfd942319ce1be20bd9a1fa45c9> &>'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":530648,"/size":12,"@id":"_tlgDefineProvider_annotation__Tlgg_hDXGITraceLoggingProviderProv"}
+{"/cfg_edges":[],"/instructions":[],"/rva":731178,"/size":12,"@id":"`CDXGILightweightDevice::CreateForAdapter'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":729861,"/size":51,"@id":"`FindGameConfigFromStoreAndFeatures'::`1'::catch$5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":730145,"/size":12,"@id":"`winrt::impl::factory_cache_entry<winrt::Windows::Devices::Display::Internal::DisplayMuxAppPreference,winrt::Windows::Devices::Display::Internal::IDisplayMuxAppPreferenceFactory>::call<<lambda_930bbcfd942319ce1be20bd9a1fa45c9> &>'::`1'::dtor$0"}

@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":470328,"/size":132,"@id":"??1?$ThreadLocalStorage@UThreadLocalData@details_abi@wil@@@details_abi@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":469448,"/size":132,"@id":"??1?$ThreadLocalStorage@UThreadLocalData@details_abi@wil@@@details_abi@wil@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":26352,"/size":1872,"@id":"?FillInDesc@SAdapterDesc@@AEAAXAEBU_DISPLAYCONFIG_GET_DISPLAY_INFO@@AEBU_D3DKMT_ADAPTERINFO@@P6AJPEBU_D3DKMT_QUERYADAPTERINFO@@@ZP6AJPEAU_D3DKMT_QUERYVIDEOMEMORYINFO@@@Z@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":61680,"/size":192,"@id":"?HRESULTFromNTSTATUS@@YAJJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":21120,"/size":636,"@id":"?RecordJournalImpl@CModule@@QEAAXIPEBD_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":452080,"/size":80,"@id":"?detour_gen_brk@@YAPEAEPEAE0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":698952,"/size":176,"@id":"AslHashFree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":468241,"/size":18,"@id":"__imp_load_DwmpUpdateProxyWindowForCapture"}
-{"/cfg_edges":[],"/instructions":[],"/rva":716702,"/size":12,"@id":"`<lambda_d254e9632de685c8c421165889285038>::operator()'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":451200,"/size":80,"@id":"?detour_gen_brk@@YAPEAEPEAE0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":699632,"/size":176,"@id":"AslHashFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":467361,"/size":18,"@id":"__imp_load_DwmpUpdateProxyWindowForCapture"}
+{"/cfg_edges":[],"/instructions":[],"/rva":717390,"/size":12,"@id":"`<lambda_d254e9632de685c8c421165889285038>::operator()'::`1'::dtor$1"}

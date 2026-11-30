@@ -12,4 +12,5 @@
 {"@id":"?SetSourceRect@CDXGISwapChain@@UEAAJPEBUtagRECT@@@Z","symbol_ids":["?SetSourceRect@CDXGISwapChain@@UEAAJPEBUtagRECT@@@Z"]}
 {"@id":"CreateDXGIFactory1","symbol_ids":["CreateDXGIFactory1"]}
 {"@id":"__imp_load_LoadCursorA","symbol_ids":["__imp_load_LoadCursorA"]}
+{"@id":"`<lambda_42547ba947c2675bd18c9d9b6f25f959>::operator()'::`1'::dtor$0","symbol_ids":["`<lambda_42547ba947c2675bd18c9d9b6f25f959>::operator()'::`1'::dtor$0"]}
 {"@id":"`CopySrcToStagingSurface'::`1'::dtor$4","symbol_ids":["`CopySrcToStagingSurface'::`1'::dtor$4"]}

@@ -12,6 +12,5 @@
 {"@id":"__imp_load_PeekMessageA","symbol_ids":["__imp_load_PeekMessageA"]}
 {"@id":"__imp_load_QueryUserSettings","symbol_ids":["__imp_load_QueryUserSettings"]}
 {"@id":"__security_check_cookie","symbol_ids":["__security_check_cookie"]}
-{"@id":"`<lambda_a97ec2a7b555b20d8095acaf4f586448>::operator()'::`1'::dtor$0","symbol_ids":["`<lambda_a97ec2a7b555b20d8095acaf4f586448>::operator()'::`1'::dtor$0"]}
 {"@id":"wil_RtlStagingConfig_QueryFeatureState","symbol_ids":["wil_RtlStagingConfig_QueryFeatureState"]}
 {"@id":"wistd::__function::__func<<lambda_ef1c81ff75ce52b009c67057cfa1bddf>,void __cdecl(AUTOHDR_STRENGTH_WNF const &)>::__clone","symbol_ids":["wistd::__function::__func<<lambda_ef1c81ff75ce52b009c67057cfa1bddf>,void __cdecl(AUTOHDR_STRENGTH_WNF const &)>::__clone","wistd::__function::__func<<lambda_ef1c81ff75ce52b009c67057cfa1bddf>,void __cdecl(AUTOHDR_STRENGTH_WNF const &)>::__move"]}

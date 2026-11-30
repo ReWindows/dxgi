@@ -16,5 +16,4 @@
 {"@id":"CDXGISwapChain::WithChildDevice<long,<lambda_72ebb1e61c294d7c0a349f4bd1d25456> >","symbol_ids":["CDXGISwapChain::WithChildDevice<long,<lambda_72ebb1e61c294d7c0a349f4bd1d25456> >"]}
 {"@id":"RtlStringLengthWorkerW","symbol_ids":["RtlStringLengthWorkerW"]}
 {"@id":"__scrt_dllmain_before_initialize_c","symbol_ids":["__scrt_dllmain_before_initialize_c"]}
-{"@id":"`<lambda_a97ec2a7b555b20d8095acaf4f586448>::operator()'::`1'::dtor$2","symbol_ids":["`<lambda_a97ec2a7b555b20d8095acaf4f586448>::operator()'::`1'::dtor$2","`CDXGIFactory::DumpObject'::`1'::dtor$0"]}
 {"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$1","symbol_ids":["`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$1"]}

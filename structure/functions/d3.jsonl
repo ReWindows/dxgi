@@ -12,5 +12,4 @@
 {"@id":"__GSHandlerCheckCommon","symbol_ids":["__GSHandlerCheckCommon"]}
 {"@id":"__imp_load_CoIncrementMTAUsage","symbol_ids":["__imp_load_CoIncrementMTAUsage"]}
 {"@id":"__imp_load_GetPropW","symbol_ids":["__imp_load_GetPropW"]}
-{"@id":"`<lambda_a97ec2a7b555b20d8095acaf4f586448>::operator()'::`1'::dtor$1","symbol_ids":["`<lambda_a97ec2a7b555b20d8095acaf4f586448>::operator()'::`1'::dtor$1","`CDXGISwapChain::CreateEffectsD3D12DeviceAndQueue'::`1'::dtor$8","`CDXGISwapChain::PrepareWindowedBltPresent'::`1'::dtor$2","`CDXGISwapChain::SetFullscreenState'::`1'::dtor$5"]}
 {"@id":"`FindGameConfigFromStoreAndFeatures'::`1'::dtor$0","symbol_ids":["`FindGameConfigFromStoreAndFeatures'::`1'::dtor$0"]}
