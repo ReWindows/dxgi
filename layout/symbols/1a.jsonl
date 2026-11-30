@@ -11,9 +11,9 @@
 {"/rva":408460,"/size":586,"/vaddr":6442859404,"@id":"?SetPrivateDataHelper@?$CDXGIUseCountedObjectImpl@UILockOwner@@UIDXGIIndirectSwapChain@@@@IEAAJAEBU_GUID@@IPEBXI@Z"}
 {"/rva":361532,"/size":88,"/vaddr":6442812476,"@id":"?erase@?$vector@UCDXGIEnumeratedMode@@V?$allocator@UCDXGIEnumeratedMode@@@std@@@std@@QEAA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@UCDXGIEnumeratedMode@@@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@UCDXGIEnumeratedMode@@@std@@@std@@@2@0@Z"}
 {"/procedure_size":209,"/rva":143012,"/size":209,"/vaddr":6442593956,"@id":"CDXGISwapChain::DestroyBackBuffers"}
-{"/rva":620024,"/size":220,"/vaddr":6443070968,"@id":"SdbGetIndex"}
+{"/rva":620040,"/size":220,"/vaddr":6443070984,"@id":"SdbGetIndex"}
 {"/rva":179704,"/size":196,"/vaddr":6442630648,"@id":"SdbpIsSdbCapabilityPresent"}
-{"/rva":601508,"/size":468,"/vaddr":6443052452,"@id":"SdbpReleaseSearchDBContext"}
+{"/rva":601524,"/size":468,"/vaddr":6443052468,"@id":"SdbpReleaseSearchDBContext"}
 {"/rva":897024,"/size":0,"/vaddr":6443347968,"@id":"__imp_GetPackageFamilyName"}
 {"/procedure_size":12,"/rva":475249,"/size":12,"/vaddr":6442926193,"@id":"`CDXGILightweightDevice::ReleaseFromSwapChain'::`1'::dtor$0"}
 {"/procedure_size":12,"/rva":196196,"/size":12,"/vaddr":6442647140,"@id":"`CDXGIOutput::GetDwmDescImpl'::`1'::dtor$0"}

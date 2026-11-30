@@ -16,7 +16,7 @@
 {"/rva":452192,"/size":288,"/vaddr":6442903136,"@id":"?UCQueryInterface@CDXGISwapChain@@UEAAJKAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":457980,"/size":0,"/vaddr":6442908924,"@id":"?_Reserve@?$vector@PEAXV?$allocator@PEAX@std@@@std@@IEAAX_K@Z"}
 {"/procedure_size":1020,"/rva":75300,"/size":1020,"/vaddr":6442526244,"@id":"CModule::DllMainInt"}
-{"/rva":602808,"/size":2776,"/vaddr":6443053752,"@id":"SdbpRetrievePackageAttributes"}
+{"/rva":602824,"/size":2776,"/vaddr":6443053768,"@id":"SdbpRetrievePackageAttributes"}
 {"/rva":728224,"/size":0,"/vaddr":6443179168,"@id":"_GUID_8346a835_a87d_42de_80d3_404471a7989c"}
 {"/rva":897248,"/size":0,"/vaddr":6443348192,"@id":"__imp_D3DKMTSetVidPnSourceHwProtection"}
 {"/rva":659888,"/size":0,"/vaddr":6443110832,"@id":"__imp_RtlGetVersion"}

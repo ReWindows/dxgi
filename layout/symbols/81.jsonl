@@ -15,7 +15,7 @@
 {"/rva":124872,"/size":104,"/vaddr":6442575816,"@id":"?GenerateBlockListAdapterString@CDriverBlockList@@AEBAXAEBUSAdapterDesc@@_NPEAG_K@Z"}
 {"/rva":443756,"/size":136,"/vaddr":6442894700,"@id":"?RestoreDesktopMode@CPrepWin32Sentinel@CDXGISwapChain@@AEAAXPEAVCDXGIOutput@@@Z"}
 {"/rva":361620,"/size":104,"/vaddr":6442812564,"@id":"?erase@?$vector@UDISPLAYCONFIG_PATH_INFO@@V?$allocator@UDISPLAYCONFIG_PATH_INFO@@@std@@@std@@QEAA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@UDISPLAYCONFIG_PATH_INFO@@@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@UDISPLAYCONFIG_PATH_INFO@@@std@@@std@@@2@0@Z"}
-{"/rva":625400,"/size":476,"/vaddr":6443076344,"@id":"AslPathGetLongFileNameLongpath"}
+{"/rva":625416,"/size":476,"/vaddr":6443076360,"@id":"AslPathGetLongFileNameLongpath"}
 {"/procedure_size":314,"/rva":148920,"/size":314,"/vaddr":6442599864,"@id":"CDXGISwapChain::BuildBackBufferPrimaryDescs"}
 {"/procedure_size":166,"/rva":108500,"/size":166,"/vaddr":6442559444,"@id":"CDXGISwapChain::InitializeSwapChainDeviceState"}
 {"/procedure_size":126,"/rva":138048,"/size":126,"/vaddr":6442588992,"@id":"CMTUseCountedObject<CDXGISwapChainDWMClass<CDXGISwapChainDWMLegacy> >::CreateInstance"}

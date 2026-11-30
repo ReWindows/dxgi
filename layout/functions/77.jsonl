@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":398968,"/size":184,"@id":"?ETWWrite@CDXGIFactory@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":15200,"/size":88,"@id":"?IsWindowedStereoEnabled@CDXGIFactory@@UEAAHXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":292960,"/size":112,"@id":"?ThrowResultExceptionInternal@details@wil@@YAXAEBUFailureInfo@2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":583144,"/size":100,"@id":"SdbpCleanupLocalDatabaseSupport"}
+{"/cfg_edges":[],"/instructions":[],"/rva":583148,"/size":100,"@id":"SdbpCleanupLocalDatabaseSupport"}
 {"/cfg_edges":[],"/instructions":[],"/rva":502085,"/size":12,"@id":"`CD3D12Device::OpenSharedResource1'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":202910,"/size":12,"@id":"`CDXGISwapChain::ValidateResizeBuffers'::`1'::dtor$3"}
 {"/cfg_edges":[],"/instructions":[],"/rva":168760,"/size":72,"@id":"wil_details_StagingConfig_Free"}

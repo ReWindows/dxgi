@@ -19,7 +19,7 @@
 {"/rva":556488,"/size":208,"/vaddr":6443007432,"@id":"AslFileMappingEnsureMappedAs"}
 {"/procedure_size":216,"/rva":39872,"/size":216,"/vaddr":6442490816,"@id":"CDXGIFactory::ClearAdapters"}
 {"/rva":847432,"/size":0,"/vaddr":6443298376,"@id":"HotPatchSpareGlobal13"}
-{"/rva":619756,"/size":204,"/vaddr":6443070700,"@id":"SdbFindFirstStringIndexedTag"}
+{"/rva":619772,"/size":204,"/vaddr":6443070716,"@id":"SdbFindFirstStringIndexedTag"}
 {"/procedure_size":32,"/rva":205376,"/size":32,"/vaddr":6442656320,"@id":"_IsNonwritableInCurrentImage$filt$0"}
 {"/rva":897952,"/size":0,"/vaddr":6443348896,"@id":"__imp_DefWindowProcA"}
 {"/rva":898080,"/size":0,"/vaddr":6443349024,"@id":"__imp_UnregisterClassA"}

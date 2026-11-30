@@ -17,7 +17,7 @@
 {"/procedure_size":171,"/rva":41408,"/size":171,"/vaddr":6442492352,"@id":"CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIFactory7>::~CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIFactory7>"}
 {"/procedure_size":282,"/rva":120588,"/size":282,"/vaddr":6442571532,"@id":"CDXGIOutput::GetDescImpl"}
 {"/rva":554976,"/size":188,"/vaddr":6443005920,"@id":"RtlUnicodeStringCopy"}
-{"/procedure_size":22,"/rva":610743,"/size":22,"/vaddr":6443061687,"@id":"SdbReleaseDatabase$filt$0"}
+{"/procedure_size":22,"/rva":610759,"/size":22,"/vaddr":6443061703,"@id":"SdbReleaseDatabase$filt$0"}
 {"/rva":659968,"/size":0,"/vaddr":6443110912,"@id":"__imp_ZwCreateFile"}
 {"/rva":676656,"/size":0,"/vaddr":6443127600,"@id":"__sz_ext_ms_win_ntuser_gui_l1_1_0_dll"}
 {"/rva":161216,"/size":0,"/vaddr":6442612160,"@id":"__tailMerge_ext_ms_win_rtcore_ntuser_cursor_l1_1_0_dll"}

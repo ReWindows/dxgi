@@ -14,12 +14,12 @@
 {"/rva":675264,"/size":0,"/vaddr":6443126208,"@id":"??_C@_1EA@HIBBHGED@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAg?$AAd?$AAi?$AA?9@"}
 {"/rva":71504,"/size":184,"/vaddr":6442522448,"@id":"?GetUMDVersion@CDXGIBaseAdapter@@SA?AT_LARGE_INTEGER@@QEAG@Z"}
 {"/rva":290544,"/size":144,"/vaddr":6442741488,"@id":"?Release@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAAXXZ"}
-{"/procedure_size":22,"/rva":562830,"/size":22,"/vaddr":6443013774,"@id":"AslpFileGetCrcChecksum$filt$0"}
-{"/procedure_size":40,"/rva":563254,"/size":40,"/vaddr":6443014198,"@id":"AslpFileGetExeWrapper$filt$0"}
+{"/procedure_size":22,"/rva":562834,"/size":22,"/vaddr":6443013778,"@id":"AslpFileGetCrcChecksum$filt$0"}
+{"/procedure_size":40,"/rva":563258,"/size":40,"/vaddr":6443014202,"@id":"AslpFileGetExeWrapper$filt$0"}
 {"/rva":557784,"/size":280,"/vaddr":6443008728,"@id":"AslpFileMappingGetFileKind"}
 {"/procedure_size":551,"/rva":74208,"/size":551,"/vaddr":6442525152,"@id":"CDXGIOutput::GetMultiplaneOverlayCapsInternal"}
 {"/rva":554544,"/size":152,"/vaddr":6443005488,"@id":"RtlStringCchCopyNW"}
-{"/rva":586056,"/size":156,"/vaddr":6443037000,"@id":"SdbReadDWORDTag"}
+{"/rva":586072,"/size":156,"/vaddr":6443037016,"@id":"SdbReadDWORDTag"}
 {"/procedure_size":19,"/rva":197021,"/size":19,"/vaddr":6442647965,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$16"}
 {"/procedure_size":12,"/rva":196124,"/size":12,"/vaddr":6442647068,"@id":"`CDXGISwapChain::CreateFullscreenObjects'::`1'::dtor$0"}
 {"/procedure_size":12,"/rva":197271,"/size":12,"/vaddr":6442648215,"@id":"`CDXGITelemetryHelper::LogCreateSwapChainEvent_Worker'::`1'::dtor$0"}

@@ -23,7 +23,7 @@
 {"/procedure_size":26,"/rva":28232,"/size":26,"/vaddr":6442479176,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2147942414>,Valid<2289696769>,Valid<2289696772>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,DXGIContractHrBase>::operator long"}
 {"/rva":847360,"/size":0,"/vaddr":6443298304,"@id":"HotPatchSpareGlobal4"}
 {"/rva":719304,"/size":0,"/vaddr":6443170248,"@id":"IDXGISwapChain_SetFullscreenState_Start"}
-{"/rva":608576,"/size":264,"/vaddr":6443059520,"@id":"SdbpFindMatchingName"}
+{"/rva":608592,"/size":264,"/vaddr":6443059536,"@id":"SdbpFindMatchingName"}
 {"/rva":847072,"/size":0,"/vaddr":6443298016,"@id":"__hmod__ext_ms_win_ntuser_keyboard_l1_1_0_dll"}
 {"/rva":847048,"/size":0,"/vaddr":6443297992,"@id":"__hmod__ext_ms_win_ntuser_window_l1_1_1_dll"}
 {"/rva":659200,"/size":0,"/vaddr":6443110144,"@id":"__imp_FreeSid"}

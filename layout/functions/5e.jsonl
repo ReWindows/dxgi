@@ -9,7 +9,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":4800,"/size":25,"@id":"ATL::`dynamic initializer for '_AtlComModule''"}
 {"/cfg_edges":[],"/instructions":[],"/rva":547220,"/size":68,"@id":"AslPathWildcardFindClose"}
 {"/cfg_edges":[],"/instructions":[],"/rva":192412,"/size":792,"@id":"QueryIHVDListAnswer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":611128,"/size":160,"@id":"SdbpGetNextTagId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":611144,"/size":160,"@id":"SdbpGetNextTagId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":160752,"/size":18,"@id":"__imp_load_GetRegionData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":202731,"/size":55,"@id":"`CDXGIFactory::CreateSwapChainImpl'::`1'::catch$14"}
 {"/cfg_edges":[],"/instructions":[],"/rva":399693,"/size":12,"@id":"`CDXGIFactory::EnumAdapterByGpuPreference'::`1'::dtor$1"}

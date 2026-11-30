@@ -17,8 +17,8 @@
 {"/rva":178272,"/size":60,"/vaddr":6442629216,"@id":"AslpMemoryCheckBounds"}
 {"/procedure_size":47,"/rva":36328,"/size":47,"/vaddr":6442487272,"@id":"CETWEvent_IDXGIFactory_MakeWindowAssociation::~CETWEvent_IDXGIFactory_MakeWindowAssociation"}
 {"/rva":720496,"/size":0,"/vaddr":6443171440,"@id":"IDXGISwapChainPartner_SetDestSize_Stop"}
-{"/rva":589932,"/size":292,"/vaddr":6443040876,"@id":"SdbpCheckForMatch"}
-{"/rva":587244,"/size":172,"/vaddr":6443038188,"@id":"SdbpReadStringRef"}
+{"/rva":589948,"/size":292,"/vaddr":6443040892,"@id":"SdbpCheckForMatch"}
+{"/rva":587260,"/size":172,"/vaddr":6443038204,"@id":"SdbpReadStringRef"}
 {"/procedure_size":59,"/rva":83832,"/size":59,"/vaddr":6442534776,"@id":"StringCchCopyW"}
 {"/rva":155488,"/size":68,"/vaddr":6442606432,"@id":"_DllMainCRTStartup"}
 {"/rva":719944,"/size":0,"/vaddr":6443170888,"@id":"_GUID_79b9d5f2_879e_4b89_b798_79e47598030c"}

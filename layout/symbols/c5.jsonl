@@ -17,7 +17,7 @@
 {"/rva":719912,"/size":0,"/vaddr":6443170856,"@id":"EventProfileStop"}
 {"/rva":678864,"/size":0,"/vaddr":6443129808,"@id":"EventReCreateSwapChainBufferForHardwareProtection"}
 {"/procedure_size":29,"/rva":130840,"/size":29,"/vaddr":6442581784,"@id":"SdbHelper::ReleaseDatabase"}
-{"/rva":593472,"/size":312,"/vaddr":6443044416,"@id":"SdbpCheckMatchingText"}
+{"/rva":593488,"/size":312,"/vaddr":6443044432,"@id":"SdbpCheckMatchingText"}
 {"/rva":721240,"/size":0,"/vaddr":6443172184,"@id":"_GUID_30961379_4609_4a41_998e_54fe567ee0c1"}
 {"/rva":659000,"/size":0,"/vaddr":6443109944,"@id":"__imp_WaitForThreadpoolTimerCallbacks"}
 {"/rva":677680,"/size":0,"/vaddr":6443128624,"@id":"__sz_ext_ms_mf_pal_l2_1_0_dll"}

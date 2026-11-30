@@ -21,10 +21,10 @@
 {"/rva":304660,"/size":60,"/vaddr":6442755604,"@id":"?WarpBeginSystemMemoryCreation@CDXGIOutputDuplication@@AEAAXPEAVIWarpPrivateAPI@@@Z"}
 {"/rva":294476,"/size":68,"/vaddr":6442745420,"@id":"?assign@shared_buffer@details@wil@@AEAAXPEAJ_K@Z"}
 {"/rva":546072,"/size":524,"/vaddr":6442997016,"@id":"AslPathCombine"}
-{"/rva":561576,"/size":461,"/vaddr":6443012520,"@id":"AslpFileGetClrVersion"}
+{"/rva":561580,"/size":461,"/vaddr":6443012524,"@id":"AslpFileGetClrVersion"}
 {"/rva":313748,"/size":92,"/vaddr":6442764692,"@id":"McTemplateU0q_EtwEventWriteTransfer"}
 {"/procedure_size":558,"/rva":53696,"/size":558,"/vaddr":6442504640,"@id":"SAdapterDesc::operator="}
-{"/rva":587608,"/size":236,"/vaddr":6443038552,"@id":"SdbGetMatchingExe"}
+{"/rva":587624,"/size":236,"/vaddr":6443038568,"@id":"SdbGetMatchingExe"}
 {"/rva":157287,"/size":25,"/vaddr":6442608231,"@id":"__C_specific_handler"}
 {"/rva":162223,"/size":18,"/vaddr":6442613167,"@id":"__imp_load_GetClassNameA"}
 {"/procedure_size":19,"/rva":490137,"/size":19,"/vaddr":6442941081,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$7"}

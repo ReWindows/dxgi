@@ -13,7 +13,7 @@
 {"/rva":295184,"/size":64,"/vaddr":6442746128,"@id":"?message@_Generic_error_category@std@@UEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@2@H@Z"}
 {"/procedure_size":115,"/rva":128784,"/size":115,"/vaddr":6442579728,"@id":"ATL::CAtlWinModule::~CAtlWinModule"}
 {"/procedure_size":125,"/rva":149664,"/size":125,"/vaddr":6442600608,"@id":"CDXGISwapChain::PrepareResizeBuffers"}
-{"/rva":582176,"/size":172,"/vaddr":6443033120,"@id":"SdbGuestHostArchsToRuntimePlatformFlag"}
+{"/rva":582180,"/size":172,"/vaddr":6443033124,"@id":"SdbGuestHostArchsToRuntimePlatformFlag"}
 {"/rva":822464,"/size":0,"/vaddr":6443273408,"@id":"_CTA1J"}
 {"/procedure_size":35,"/rva":205066,"/size":35,"/vaddr":6442656010,"@id":"__DllMainCRTStartup$fin$8"}
 {"/procedure_size":12,"/rva":199095,"/size":12,"/vaddr":6442650039,"@id":"`ATL::CComObject<CDXGIOutput>::CreateInstance'::`1'::dtor$0"}

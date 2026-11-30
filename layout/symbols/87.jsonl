@@ -13,9 +13,9 @@
 {"/rva":379544,"/size":128,"/vaddr":6442830488,"@id":"?_Reserve@?$vector@GV?$allocator@G@std@@@std@@IEAAX_K@Z"}
 {"/rva":847624,"/size":0,"/vaddr":6443298568,"@id":"?s_hrErrorLast@?1??RecordReturn@details@wil@@YAHJ@Z@4JC"}
 {"/rva":540912,"/size":100,"/vaddr":6442991856,"@id":"AslGuidFromStringN"}
-{"/rva":627488,"/size":207,"/vaddr":6443078432,"@id":"AslHashFree"}
+{"/rva":627504,"/size":207,"/vaddr":6443078448,"@id":"AslHashFree"}
 {"/procedure_size":146,"/rva":20392,"/size":146,"/vaddr":6442471336,"@id":"CDXGISwapChain::CheckFlipRedirected"}
-{"/procedure_size":22,"/rva":582145,"/size":22,"/vaddr":6443033089,"@id":"SdbGetItemFromItemRef$filt$0"}
+{"/procedure_size":22,"/rva":582149,"/size":22,"/vaddr":6443033093,"@id":"SdbGetItemFromItemRef$filt$0"}
 {"/rva":722952,"/size":0,"/vaddr":6443173896,"@id":"_GUID_29e691fa_4567_4dca_b319_d0f207eb6807"}
 {"/rva":665896,"/size":0,"/vaddr":6443116840,"@id":"_GUID_85611e73_70a9_490e_9614_a9e302777904"}
 {"/rva":665944,"/size":0,"/vaddr":6443116888,"@id":"_GUID_ffffffff_1bbe_4d12_afbf_8fdf7e0a87c7"}

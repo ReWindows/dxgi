@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":5032,"/size":112,"@id":"?FinalConstruct@CDXGISwapChainApplicationClass@@QEAAXAEBUTConstructorArgs@CDXGISwapChain@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":183632,"/size":16,"@id":"?GetCompositionSurface@CDXGISwapChain@@WBA@EAAJPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":432160,"/size":212,"@id":"?GetTargetRect@CDXGISwapChain@@UEAAJPEAUtagRECT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":590224,"/size":208,"@id":"SdbpCheckMatchingDevice"}
+{"/cfg_edges":[],"/instructions":[],"/rva":590240,"/size":208,"@id":"SdbpCheckMatchingDevice"}
 {"/cfg_edges":[],"/instructions":[],"/rva":161796,"/size":18,"@id":"__imp_load_GetWindowThreadProcessId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":199312,"/size":19,"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$5"}
 {"/cfg_edges":[],"/instructions":[],"/rva":360349,"/size":37,"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIFactory7>::SetPrivateDataHelper'::`1'::catch$14"}

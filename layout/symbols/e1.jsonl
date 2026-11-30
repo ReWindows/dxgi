@@ -19,7 +19,7 @@
 {"/rva":652848,"/size":0,"/vaddr":6443103792,"@id":"?_entries@?1??_GetEntries@CDXGIIndirectSwapChain@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B"}
 {"/rva":860968,"/size":0,"/vaddr":6443311912,"@id":"?g_pfnRtlDisownModuleHeapAllocation@details@wil@@3P6AJPEAX0@ZEA"}
 {"/rva":80256,"/size":112,"/vaddr":6442531200,"@id":"?push_back@heap_buffer@details_abi@wil@@QEAA_NPEBX_K@Z"}
-{"/rva":623496,"/size":676,"/vaddr":6443074440,"@id":"AslPathBuildSignatureForDirectoryFileLongpath"}
+{"/rva":623512,"/size":676,"/vaddr":6443074456,"@id":"AslPathBuildSignatureForDirectoryFileLongpath"}
 {"/rva":456792,"/size":144,"/vaddr":6442907736,"@id":"McTemplateU0puPR1_EtwEventWriteTransfer"}
 {"/rva":180196,"/size":296,"/vaddr":6442631140,"@id":"SdbpCheckUptoStringVersion"}
 {"/rva":667704,"/size":0,"/vaddr":6443118648,"@id":"_GUID_9b7e4c8f_342c_4106_a19f_4f2704f689f0"}

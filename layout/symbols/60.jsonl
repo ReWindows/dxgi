@@ -21,7 +21,7 @@
 {"/rva":175584,"/size":224,"/vaddr":6442626528,"@id":"AslpFileGetPeExportNameAttribute"}
 {"/procedure_size":186,"/rva":106784,"/size":186,"/vaddr":6442557728,"@id":"CDXGISwapChain::UseProxyFlipCore"}
 {"/procedure_size":241,"/rva":124292,"/size":241,"/vaddr":6442575236,"@id":"CDriverBlockList::IsAdapterDriverVersionBlocked"}
-{"/rva":611536,"/size":140,"/vaddr":6443062480,"@id":"SdbpReadMappedData"}
+{"/rva":611552,"/size":140,"/vaddr":6443062496,"@id":"SdbpReadMappedData"}
 {"/rva":728672,"/size":0,"/vaddr":6443179616,"@id":"_GUID_0a753dcf_c4d8_4b91_adf6_be5a60d95a76"}
 {"/rva":721456,"/size":0,"/vaddr":6443172400,"@id":"_GUID_712bd56d_86ff_4b71_91e1_c13b274ff2a2"}
 {"/rva":823424,"/size":0,"/vaddr":6443274368,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_rtcore_ntuser_synch_l1_1_0_dll"}

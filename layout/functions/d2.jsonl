@@ -7,4 +7,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":108672,"/size":155,"@id":"?RetrieveKMTHandle@@YAIPEAUIUnknown@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":556280,"/size":208,"@id":"AslFileMappingEnsure"}
 {"/cfg_edges":[],"/instructions":[],"/rva":552360,"/size":156,"@id":"AslpAllocMatchNode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":570376,"/size":540,"@id":"AslpFileVerQueryBlock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":570380,"/size":540,"@id":"AslpFileVerQueryBlock"}

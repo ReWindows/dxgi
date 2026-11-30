@@ -6,9 +6,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":371024,"/size":84,"@id":"?GetMarshalSizeMax@FtmBase@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAXK1KPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":309112,"/size":44,"@id":"?IsD3D10Level9@@YA_NPEAUHINSTANCE__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":184224,"/size":16,"@id":"?QueryInterface@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WFI@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":562037,"/size":40,"@id":"AslpFileGetClrVersion$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":620660,"/size":164,"@id":"SdbpBinarySearchFirst"}
-{"/cfg_edges":[],"/instructions":[],"/rva":613256,"/size":68,"@id":"SdbpCheckUptoVersion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":562041,"/size":40,"@id":"AslpFileGetClrVersion$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":620676,"/size":164,"@id":"SdbpBinarySearchFirst"}
+{"/cfg_edges":[],"/instructions":[],"/rva":613272,"/size":68,"@id":"SdbpCheckUptoVersion"}
 {"/cfg_edges":[],"/instructions":[],"/rva":394135,"/size":12,"@id":"`CDXGIFactory::CreateOutputFromHandle'::`1'::dtor$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":203692,"/size":37,"@id":"`CDXGIOutput::CheckOverlaySupport'::`1'::catch$7"}
 {"/cfg_edges":[],"/instructions":[],"/rva":402123,"/size":12,"@id":"`FullscreenWatchdogThreadWorker'::`1'::dtor$1"}

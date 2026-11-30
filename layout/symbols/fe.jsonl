@@ -17,7 +17,7 @@
 {"/rva":458112,"/size":0,"/vaddr":6442909056,"@id":"?erase@?$vector@PEAUIDXGIResource@@V?$allocator@PEAUIDXGIResource@@@std@@@std@@QEAA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@PEAUIDXGIResource@@@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@PEAUIDXGIResource@@@std@@@std@@@2@0@Z"}
 {"/procedure_size":48,"/rva":132212,"/size":48,"/vaddr":6442583156,"@id":"CDXGISwapChain::InitializeSwapChainWindowState"}
 {"/procedure_size":1237,"/rva":60736,"/size":1237,"/vaddr":6442511680,"@id":"SAdapterDesc::SAdapterDesc"}
-{"/rva":622532,"/size":48,"/vaddr":6443073476,"@id":"SdbpKeyToAnsiString"}
+{"/rva":622548,"/size":48,"/vaddr":6443073492,"@id":"SdbpKeyToAnsiString"}
 {"/rva":728208,"/size":0,"/vaddr":6443179152,"@id":"_GUID_77db970f_6276_48ba_ba28_070143b4392c"}
 {"/rva":823488,"/size":0,"/vaddr":6443274432,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_dx_d3dkmt_l1_1_1_dll"}
 {"/rva":823072,"/size":0,"/vaddr":6443274016,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_rtcore_ntuser_dc_access_l1_1_0_dll"}

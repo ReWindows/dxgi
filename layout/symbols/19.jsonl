@@ -7,7 +7,7 @@
 {"/rva":517684,"/size":60,"/vaddr":6442968628,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_2DListQueries@@@details@wil@@QEAA_NXZ"}
 {"/rva":560140,"/size":136,"/vaddr":6443011084,"@id":"AslFileFreeAttributes"}
 {"/procedure_size":165,"/rva":113872,"/size":165,"/vaddr":6442564816,"@id":"SPresentArgsCore<CDXGISwapChainWrapper>::SPresentArgsCore<CDXGISwapChainWrapper>"}
-{"/rva":618992,"/size":96,"/vaddr":6443069936,"@id":"SdbpRemoveSDBLookupEntry"}
+{"/rva":619008,"/size":96,"/vaddr":6443069952,"@id":"SdbpRemoveSDBLookupEntry"}
 {"/rva":665652,"/size":0,"/vaddr":6443116596,"@id":"__guard_iat_table"}
 {"/rva":897824,"/size":0,"/vaddr":6443348768,"@id":"__imp_GetWindowRect"}
 {"/rva":847272,"/size":0,"/vaddr":6443298216,"@id":"__native_startup_lock"}

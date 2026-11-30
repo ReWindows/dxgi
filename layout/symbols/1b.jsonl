@@ -18,7 +18,7 @@
 {"/rva":478484,"/size":155,"/vaddr":6442929428,"@id":"?resize@?$vector@IV?$allocator@I@std@@@std@@QEAAX_K@Z"}
 {"/rva":295800,"/size":492,"/vaddr":6442746744,"@id":"?wil_details_WriteSRUMWnfUsageBuffer@@YAJPEAV?$heap_vector@Uwil_details_FeatureUsageSRUM@@@details_abi@wil@@@Z"}
 {"/rva":545280,"/size":792,"/vaddr":6442996224,"@id":"AslPathCleanUstr"}
-{"/rva":569180,"/size":251,"/vaddr":6443020124,"@id":"AslpFileQuery16BitModuleName"}
+{"/rva":569184,"/size":251,"/vaddr":6443020128,"@id":"AslpFileQuery16BitModuleName"}
 {"/rva":166233,"/size":12,"/vaddr":6442617177,"@id":"FindFirstFileW"}
 {"/rva":374576,"/size":64,"/vaddr":6442825520,"@id":"SetAppCompatStringPointer"}
 {"/rva":898056,"/size":0,"/vaddr":6443349000,"@id":"__imp_GetWindowLongA"}

@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":477880,"/size":92,"@id":"?clear@?$vector@V?$CComPtr@UIDXGIResource@@@ATL@@V?$allocator@V?$CComPtr@UIDXGIResource@@@ATL@@@std@@@std@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":454052,"/size":116,"@id":"?reset@?$unique_storage@U?$handle_null_resource_policy@P6AHPEAX@Z$1?CloseHandle@@YAH0@Z@details@wil@@@details@wil@@QEAAXPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":122080,"/size":216,"@id":"QueryUserGlobalSettings"}
-{"/cfg_edges":[],"/instructions":[],"/rva":598272,"/size":596,"@id":"SdbpGetMatchingTextAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":598288,"/size":596,"@id":"SdbpGetMatchingTextAttributes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":439774,"/size":12,"@id":"`CDXGISwapChain::PresentMultiplaneOverlayInternal'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":195813,"/size":12,"@id":"`CMTUseCountedObject<CDXGISwapChainDWMClass<CDXGISwapChainDWMLegacy> >::CMTUseCountedObject<CDXGISwapChainDWMClass<CDXGISwapChainDWMLegacy> >'::`1'::dtor$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":202608,"/size":12,"@id":"`GameConfigStore::GameConfigStore'::`1'::dtor$0"}

@@ -26,9 +26,9 @@
 {"/procedure_size":176,"/rva":107920,"/size":176,"/vaddr":6442558864,"@id":"GameConfigStore::GameConfigStore"}
 {"/rva":720512,"/size":0,"/vaddr":6443171456,"@id":"IDXGISwapChain_GetContainingOutput_Stop"}
 {"/rva":193556,"/size":280,"/vaddr":6442644500,"@id":"QueryIsPowerSettingsForcingPowerSavingGPUPreference"}
-{"/rva":595584,"/size":300,"/vaddr":6443046528,"@id":"SdbpCheckMatchingWildcardRegistry"}
-{"/rva":621456,"/size":308,"/vaddr":6443072400,"@id":"SdbpFindNextIndexedWildCardTag"}
-{"/rva":611288,"/size":248,"/vaddr":6443062232,"@id":"SdbpOpenDatabaseInMemory"}
+{"/rva":595600,"/size":300,"/vaddr":6443046544,"@id":"SdbpCheckMatchingWildcardRegistry"}
+{"/rva":621472,"/size":308,"/vaddr":6443072416,"@id":"SdbpFindNextIndexedWildCardTag"}
+{"/rva":611304,"/size":248,"/vaddr":6443062248,"@id":"SdbpOpenDatabaseInMemory"}
 {"/rva":660280,"/size":0,"/vaddr":6443111224,"@id":"__imp_ZwQueryInformationProcess"}
 {"/procedure_size":46,"/rva":203892,"/size":46,"/vaddr":6442654836,"@id":"`CDXGIBaseAdapter::InstanceThunks'::`1'::catch$1"}
 {"/procedure_size":27,"/rva":199600,"/size":27,"/vaddr":6442650544,"@id":"`CDXGIFactory::FinalConstruct'::`1'::catch$8"}

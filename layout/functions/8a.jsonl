@@ -7,7 +7,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":29808,"/size":157,"@id":"?IsStereoEnabled@CDXGIFactory@@UEAAHXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":516112,"/size":120,"@id":"?ReportFailure_NtStatus@details@wil@@YAJPEAXIPEBD110W4FailureType@2@J@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":476544,"/size":36,"@id":"?_Break@CComObjectRootBase@ATL@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":577236,"/size":108,"@id":"SdbTagIDToTagRef"}
+{"/cfg_edges":[],"/instructions":[],"/rva":577240,"/size":108,"@id":"SdbTagIDToTagRef"}
 {"/cfg_edges":[],"/instructions":[],"/rva":158970,"/size":18,"@id":"__imp_load_OffsetRect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":496988,"/size":42,"@id":"`CD3D12Device::CreateSurfaceInternalExtended'::`1'::dtor$3"}
 {"/cfg_edges":[],"/instructions":[],"/rva":205696,"/size":30,"@id":"`dynamic atexit destructor for 'DirectXDatabaseHelperTelemetry::m_piiFilter''"}

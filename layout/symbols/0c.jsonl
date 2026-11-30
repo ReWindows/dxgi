@@ -12,8 +12,8 @@
 {"/rva":86228,"/size":0,"/vaddr":6442537172,"@id":"?NtStatusToHr@details@wil@@YAJJ@Z"}
 {"/rva":357968,"/size":240,"/vaddr":6442808912,"@id":"?OverwriteRef@CDXGIOutput@@QEAAXPEAVCDXGIAdapter@@@Z"}
 {"/rva":543944,"/size":92,"/vaddr":6442994888,"@id":"AslUnicodeStringFree"}
-{"/rva":562084,"/size":396,"/vaddr":6443013028,"@id":"AslpFileGetClrVersionAttribute"}
-{"/rva":568876,"/size":257,"/vaddr":6443019820,"@id":"AslpFileQuery16BitDescription"}
+{"/rva":562088,"/size":396,"/vaddr":6443013032,"@id":"AslpFileGetClrVersionAttribute"}
+{"/rva":568880,"/size":257,"/vaddr":6443019824,"@id":"AslpFileQuery16BitDescription"}
 {"/procedure_size":150,"/rva":114496,"/size":150,"/vaddr":6442565440,"@id":"CDXGIOutput::WaitForVBlank"}
 {"/procedure_size":363,"/rva":38192,"/size":363,"/vaddr":6442489136,"@id":"CLazyModule::CLazyModule"}
 {"/procedure_size":44,"/rva":138536,"/size":44,"/vaddr":6442589480,"@id":"CMTUseCountedObject<CDXGISwapChainDWMClass<CDXGISwapChainDWMLegacy> >::CFinalReleaseSentinel::~CFinalReleaseSentinel"}

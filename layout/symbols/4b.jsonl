@@ -19,7 +19,7 @@
 {"/rva":647536,"/size":0,"/vaddr":6443098480,"@id":"?_entries@?1??_GetEntries@?$CDXGIDeviceSubObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter4@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B"}
 {"/procedure_size":328,"/rva":151216,"/size":328,"/vaddr":6442602160,"@id":"CDXGIFactory::CreateSwapChain"}
 {"/rva":179900,"/size":296,"/vaddr":6442630844,"@id":"SdbpCheckFromStringVersion"}
-{"/rva":599788,"/size":348,"/vaddr":6443050732,"@id":"SdbpInitializeSearchDBContext"}
+{"/rva":599804,"/size":348,"/vaddr":6443050748,"@id":"SdbpInitializeSearchDBContext"}
 {"/rva":728584,"/size":0,"/vaddr":6443179528,"@id":"_GUID_8f1c0e3c_fae3_4a82_b098_bfe1708207ff"}
 {"/rva":156150,"/size":26,"/vaddr":6442607094,"@id":"__CxxFrameHandler3"}
 {"/rva":823520,"/size":0,"/vaddr":6443274464,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_dx_d3dkmt_l1_1_3_dll"}

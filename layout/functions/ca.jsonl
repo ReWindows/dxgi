@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":290396,"/size":36,"@id":"?RecordReturn@details@wil@@YAHJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":558952,"/size":1188,"@id":"AslFileAllocAndGetAttributes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":411768,"/size":172,"@id":"McTemplateU0ptqqq_EtwEventWriteTransfer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":617344,"/size":320,"@id":"SdbpGetPathAppraiser"}
+{"/cfg_edges":[],"/instructions":[],"/rva":617360,"/size":320,"@id":"SdbpGetPathAppraiser"}
 {"/cfg_edges":[],"/instructions":[],"/rva":204685,"/size":84,"@id":"__DllMainCRTStartup$filt$4"}
 {"/cfg_edges":[],"/instructions":[],"/rva":163454,"/size":139,"@id":"__imp_load_D3DKMTOpenAdapterFromLuid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":165127,"/size":25,"@id":"__imp_load_D3DKMTQueryAdapterInfo"}

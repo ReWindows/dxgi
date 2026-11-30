@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":120588,"/size":282,"@id":"?GetDescImpl@CDXGIOutput@@AEAAJAEAY0CA@$$CBGPEAUDXGI_OUTPUT_DESC1@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":431376,"/size":240,"@id":"?GetRotation@CDXGISwapChain@@UEAAJPEAW4DXGI_MODE_ROTATION@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":125284,"/size":56,"@id":"?wil_details_GetNtDllModuleHandle@@YAPEAUHINSTANCE__@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":622580,"/size":204,"@id":"SdbGetEntryFlags"}
+{"/cfg_edges":[],"/instructions":[],"/rva":622596,"/size":204,"@id":"SdbGetEntryFlags"}
 {"/cfg_edges":[],"/instructions":[],"/rva":398384,"/size":12,"@id":"`CDXGIFactory::DumpObject'::`1'::dtor$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":303380,"/size":12,"@id":"`CDXGIOutputDuplication::Initialize'::`1'::dtor$6"}
 {"/cfg_edges":[],"/instructions":[],"/rva":201145,"/size":32,"@id":"`std::vector<SOutputDesc,std::allocator<SOutputDesc> >::_Reallocate'::`1'::catch$0"}

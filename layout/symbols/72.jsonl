@@ -22,7 +22,7 @@
 {"/rva":524336,"/size":168,"/vaddr":6442975280,"@id":"AslPackageAliasEncode"}
 {"/rva":546596,"/size":432,"/vaddr":6442997540,"@id":"AslPathSplit"}
 {"/rva":721000,"/size":0,"/vaddr":6443171944,"@id":"IDXGISwapChainPartner_GetSourceRect_Stop"}
-{"/rva":617904,"/size":368,"/vaddr":6443068848,"@id":"SdbpGetPathCustomSdbPreRS3"}
+{"/rva":617920,"/size":368,"/vaddr":6443068864,"@id":"SdbpGetPathCustomSdbPreRS3"}
 {"/rva":659080,"/size":0,"/vaddr":6443110024,"@id":"__imp_EncodePointer"}
 {"/rva":160100,"/size":0,"/vaddr":6442611044,"@id":"__tailMerge_ext_ms_win_gdi_draw_l1_1_0_dll"}
 {"/procedure_size":12,"/rva":199095,"/size":12,"/vaddr":6442650039,"@id":"`ATL::CComObject<CDXGIFactory>::CreateInstance'::`1'::dtor$0"}

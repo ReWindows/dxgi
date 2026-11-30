@@ -14,8 +14,8 @@
 {"/rva":357616,"/size":281,"/vaddr":6442808560,"@id":"?ModifyGammaControl@CDXGIOutput@@UEAAJPEBUDXGI_RGB@@0@Z"}
 {"/rva":463168,"/size":176,"/vaddr":6442914112,"@id":"?RegisterStereoStatusWindow@CDXGIFactory@@UEAAJPEAUHWND__@@IPEAK@Z"}
 {"/rva":859240,"/size":0,"/vaddr":6443310184,"@id":"?id@?$num_put@DV?$back_insert_iterator@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@std@@@std@@2V0locale@2@A"}
-{"/procedure_size":40,"/rva":567883,"/size":40,"/vaddr":6443018827,"@id":"AslpFileHasActiveMarkWrapper$filt$0"}
-{"/rva":571992,"/size":230,"/vaddr":6443022936,"@id":"AslpFileLargeGetChecksum"}
+{"/procedure_size":40,"/rva":567887,"/size":40,"/vaddr":6443018831,"@id":"AslpFileHasActiveMarkWrapper$filt$0"}
+{"/rva":571996,"/size":230,"/vaddr":6443022940,"@id":"AslpFileLargeGetChecksum"}
 {"/procedure_size":307,"/rva":18816,"/size":307,"/vaddr":6442469760,"@id":"CDXGISwapChain::SetMatrixTransform"}
 {"/rva":897040,"/size":0,"/vaddr":6443347984,"@id":"__imp_GetCurrentPackageFamilyName"}
 {"/rva":658856,"/size":0,"/vaddr":6443109800,"@id":"__imp_InitializeCriticalSectionEx"}

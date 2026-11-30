@@ -5,7 +5,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":464896,"/size":144,"@id":"?UnregisterVideoMemoryBudgetChangeNotification@CDXGIAdapter@@UEAAXK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":517804,"/size":60,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_DxDb_Reparenting_Custom@@@details@wil@@QEAA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":175132,"/size":452,"@id":"AslpFileGetImageResourceDirectoryRoot"}
-{"/cfg_edges":[],"/instructions":[],"/rva":598868,"/size":804,"@id":"SdbpGetRegistryMatchingAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":598884,"/size":804,"@id":"SdbpGetRegistryMatchingAttributes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":164324,"/size":139,"@id":"__imp_load_SetRestrictedErrorInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":299760,"/size":98,"@id":"`CDXGIOutputDuplication::AcquireNextFrame'::`1'::catch$25"}
 {"/cfg_edges":[],"/instructions":[],"/rva":202659,"/size":12,"@id":"`CDXGISwapChain::InitializeSwapChainDeviceState'::`1'::dtor$0"}

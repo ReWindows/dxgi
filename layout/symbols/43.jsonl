@@ -13,7 +13,7 @@
 {"/rva":844448,"/size":0,"/vaddr":6443295392,"@id":"?data@?$_CComChainData@VCDXGISwapChain@@VCDXGISwapChainApplicationClass@@@ATL@@2U_ATL_CHAINDATA@2@A"}
 {"/procedure_size":88,"/rva":143320,"/size":88,"/vaddr":6442594264,"@id":"CDXGISwapChain::UnbindFromDwm"}
 {"/rva":719224,"/size":0,"/vaddr":6443170168,"@id":"IDXGISwapChain_SetSourceSize_Stop"}
-{"/rva":577556,"/size":928,"/vaddr":6443028500,"@id":"SdbpAddMatch"}
+{"/rva":577560,"/size":928,"/vaddr":6443028504,"@id":"SdbpAddMatch"}
 {"/rva":707592,"/size":0,"/vaddr":6443158536,"@id":"_GUID_7652c85a_0df5_4567_bcdd_8176a332b99b"}
 {"/rva":679416,"/size":0,"/vaddr":6443130360,"@id":"_GUID_c4fec28f_7966_4e95_9f94_f431cb56c3b8"}
 {"/rva":164813,"/size":139,"/vaddr":6442615757,"@id":"__imp_load_GetCurrentDpiInfo"}

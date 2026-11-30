@@ -15,8 +15,8 @@
 {"/rva":379240,"/size":0,"/vaddr":6442830184,"@id":"?_Reallocate@?$vector@PEAUIDXGIResource@@V?$allocator@PEAUIDXGIResource@@@std@@@std@@IEAAX_K@Z"}
 {"/rva":533424,"/size":464,"/vaddr":6442984368,"@id":"AslEnvExpandStrings"}
 {"/procedure_size":63,"/rva":30156,"/size":63,"/vaddr":6442481100,"@id":"NotificationRegistry::NotificationRecord::Notify"}
-{"/rva":620244,"/size":416,"/vaddr":6443071188,"@id":"SdbMakeIndexKeyFromStringEx"}
-{"/rva":583384,"/size":48,"/vaddr":6443034328,"@id":"SdbpFindFreeLocalEntry"}
+{"/rva":620260,"/size":416,"/vaddr":6443071204,"@id":"SdbMakeIndexKeyFromStringEx"}
+{"/rva":583388,"/size":48,"/vaddr":6443034332,"@id":"SdbpFindFreeLocalEntry"}
 {"/rva":659032,"/size":0,"/vaddr":6443109976,"@id":"__imp_CloseThreadpoolWait"}
 {"/rva":158898,"/size":18,"/vaddr":6442609842,"@id":"__imp_load_IntersectRect"}
 {"/rva":161886,"/size":18,"/vaddr":6442612830,"@id":"__imp_load_SetWindowPos"}

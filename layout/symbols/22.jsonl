@@ -15,7 +15,7 @@
 {"/rva":861281,"/size":0,"/vaddr":6443312225,"@id":"?g_resultMessageCallbackSet@details@wil@@3_NA"}
 {"/procedure_size":25,"/rva":4736,"/size":25,"/vaddr":6442455680,"@id":"ATL::`dynamic initializer for '_AtlBaseModule''"}
 {"/procedure_size":40,"/rva":558064,"/size":40,"/vaddr":6443009008,"@id":"AslpFileMappingGetFileKind$filt$0"}
-{"/rva":587844,"/size":180,"/vaddr":6443038788,"@id":"SdbCheckForChildRuntimePlatform"}
+{"/rva":587860,"/size":180,"/vaddr":6443038804,"@id":"SdbCheckForChildRuntimePlatform"}
 {"/rva":822000,"/size":0,"/vaddr":6443272944,"@id":"_CT??_R0?AVlength_error@std@@@8??0length_error@std@@QEAA@AEBV01@@Z24"}
 {"/rva":718606,"/size":0,"/vaddr":6443169550,"@id":"_TraceLoggingMetadataEnd"}
 {"/rva":658400,"/size":0,"/vaddr":6443109344,"@id":"__imp_FormatMessageW"}

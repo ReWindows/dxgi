@@ -13,7 +13,7 @@
 {"/procedure_size":176,"/rva":28048,"/size":176,"/vaddr":6442478992,"@id":"CDXGIFactory::RegisterOcclusionStatusEvent"}
 {"/procedure_size":169,"/rva":149892,"/size":169,"/vaddr":6442600836,"@id":"CDXGISwapChain::InitializeSwapChainCreationStateFullScreen"}
 {"/procedure_size":662,"/rva":139056,"/size":662,"/vaddr":6442590000,"@id":"CDXGISwapChain::SetFullscreenState"}
-{"/rva":608116,"/size":120,"/vaddr":6443059060,"@id":"SdbFindFirstTag"}
+{"/rva":608132,"/size":120,"/vaddr":6443059076,"@id":"SdbFindFirstTag"}
 {"/rva":178448,"/size":752,"/vaddr":6442629392,"@id":"SdbpCheckApplicationTypeAttributes"}
 {"/rva":165419,"/size":0,"/vaddr":6442616363,"@id":"__tailMerge_dcomp_dll"}
 {"/procedure_size":12,"/rva":195831,"/size":12,"/vaddr":6442646775,"@id":"`CDXGISwapChain::DestroyBackBuffers'::`1'::dtor$0"}

@@ -10,7 +10,7 @@
 {"/rva":539336,"/size":620,"/vaddr":6442990280,"@id":"AslRegistryGetStringExpand"}
 {"/procedure_size":98,"/rva":146544,"/size":98,"/vaddr":6442597488,"@id":"CDXGISwapChain::CPrepWin32Sentinel::PrepUser"}
 {"/rva":720592,"/size":0,"/vaddr":6443171536,"@id":"IDXGIAdapter_EnumOutputs2_Start"}
-{"/rva":614684,"/size":376,"/vaddr":6443065628,"@id":"SdbpCreateSDBLookupEntry"}
+{"/rva":614700,"/size":376,"/vaddr":6443065644,"@id":"SdbpCreateSDBLookupEntry"}
 {"/rva":679960,"/size":0,"/vaddr":6443130904,"@id":"_GUID_0ec870a6_5d7e_4c22_8cfc_5baae07616ed"}
 {"/rva":677776,"/size":0,"/vaddr":6443128720,"@id":"__sz_ext_ms_win_shell32_shellfolders_l1_1_0_dll"}
 {"/procedure_size":12,"/rva":201440,"/size":12,"/vaddr":6442652384,"@id":"`CAdjustEnumForHybrid<CDXGIFactoryWrapper>::AdjustEnumForHybrid'::`1'::dtor$2"}

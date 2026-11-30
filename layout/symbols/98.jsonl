@@ -21,8 +21,8 @@
 {"/procedure_size":424,"/rva":37760,"/size":424,"/vaddr":6442488704,"@id":"CModule::RecordJournalImpl"}
 {"/rva":719656,"/size":0,"/vaddr":6443170600,"@id":"IDXGIAdapter_CheckInterfaceSupport_Start"}
 {"/rva":454916,"/size":116,"/vaddr":6442905860,"@id":"McTemplateU0pt_EtwEventWriteTransfer"}
-{"/rva":586212,"/size":160,"/vaddr":6443037156,"@id":"SdbReadQWORDTag"}
-{"/rva":586772,"/size":376,"/vaddr":6443037716,"@id":"SdbpGetStringTableItemFromStringRef"}
+{"/rva":586228,"/size":160,"/vaddr":6443037172,"@id":"SdbReadQWORDTag"}
+{"/rva":586788,"/size":376,"/vaddr":6443037732,"@id":"SdbpGetStringTableItemFromStringRef"}
 {"/rva":830744,"/size":0,"/vaddr":6443281688,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-delayload-l1-1-1"}
 {"/rva":847120,"/size":0,"/vaddr":6443298064,"@id":"__hmod__api_ms_win_rtcore_ntuser_synch_l1_1_0_dll"}
 {"/rva":658536,"/size":0,"/vaddr":6443109480,"@id":"__imp_K32GetModuleInformation"}

@@ -5,7 +5,7 @@
 {"/rva":861256,"/size":0,"/vaddr":6443312200,"@id":"?g_pfnIsDebuggerPresent@wil@@3P6A_NXZEA"}
 {"/rva":847552,"/size":0,"/vaddr":6443298496,"@id":"?g_pfnThrowResultException@details@wil@@3P6AXAEBUFailureInfo@2@@ZEA"}
 {"/rva":860952,"/size":0,"/vaddr":6443311896,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_DXGIOnDDisplay@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_DXGIOnDDisplay@@@details@3@XZ@4V453@A"}
-{"/rva":626228,"/size":1260,"/vaddr":6443077172,"@id":"AslPathIsTemporaryInternetFile"}
+{"/rva":626244,"/size":1260,"/vaddr":6443077188,"@id":"AslPathIsTemporaryInternetFile"}
 {"/rva":720832,"/size":0,"/vaddr":6443171776,"@id":"IDXGISwapChainPartner_SetColorSpace_Stop"}
 {"/procedure_size":101,"/rva":555164,"/size":101,"/vaddr":6443006108,"@id":"RtlUnicodeStringValidateDestWorker"}
 {"/rva":823008,"/size":0,"/vaddr":6443273952,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_rtcore_gdi_object_l1_1_0_dll"}

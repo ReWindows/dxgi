@@ -23,8 +23,8 @@
 {"/rva":158292,"/size":84,"/vaddr":6442609236,"@id":"IsDwmpUpdateProxyWindowForCapturePresent"}
 {"/rva":161344,"/size":0,"/vaddr":6442612288,"@id":"IsGetClientRectPresent"}
 {"/rva":461876,"/size":172,"/vaddr":6442912820,"@id":"McTemplateU0ptttq_EtwEventWriteTransfer"}
-{"/rva":582540,"/size":80,"/vaddr":6443033484,"@id":"SdbInitDatabase"}
-{"/rva":601172,"/size":336,"/vaddr":6443052116,"@id":"SdbpMatchOsVersion"}
+{"/rva":582544,"/size":80,"/vaddr":6443033488,"@id":"SdbInitDatabase"}
+{"/rva":601188,"/size":336,"/vaddr":6443052132,"@id":"SdbpMatchOsVersion"}
 {"/rva":823776,"/size":0,"/vaddr":6443274720,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_gdi_dpiinfo_l1_1_0_dll"}
 {"/rva":897200,"/size":0,"/vaddr":6443348144,"@id":"__imp_D3DKMTGetCachedHybridQueryValue"}
 {"/rva":897224,"/size":0,"/vaddr":6443348168,"@id":"__imp_DrvQueryAdapterPopulationUniqueness"}

@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":497168,"/size":112,"@id":"?DriverSupportsOverlays@CD3D12Device@@UEAAHXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":400240,"/size":204,"@id":"?EnumWarpAdapter@CDXGIFactory@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":349296,"/size":64,"@id":"?GetDesc@CSourceBitsExistingDXGISurface@@UEAAXPEAUDXGI_SURFACE_DESC@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":594784,"/size":800,"@id":"SdbpCheckMatchingWildcardFiles"}
+{"/cfg_edges":[],"/instructions":[],"/rva":594800,"/size":800,"@id":"SdbpCheckMatchingWildcardFiles"}
 {"/cfg_edges":[],"/instructions":[],"/rva":161084,"/size":18,"@id":"__imp_load_DispatchMessageA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":200544,"/size":12,"@id":"`ATL::CComObject<CDXGIAdapter>::CreateInstance'::`1'::dtor$18"}
 {"/cfg_edges":[],"/instructions":[],"/rva":197184,"/size":12,"@id":"`CDXGIFactory::GetDeviceAdapter'::`1'::dtor$1"}

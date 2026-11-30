@@ -8,8 +8,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":38564,"/size":76,"@id":"?_Buyheadnode@?$_Tree_alloc@$0A@U?$_Tree_base_types@U?$pair@$$CBU?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@@std@@V?$allocator@U?$pair@$$CBU?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@@std@@@2@@std@@@std@@QEAAPEAU?$_Tree_node@U?$pair@$$CBU?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@@std@@PEAX@2@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":378984,"/size":36,"@id":"?_Min@?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBU?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@@std@@@std@@@std@@SAPEAU?$_Tree_node@U?$pair@$$CBU?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@@std@@PEAX@2@PEAU32@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":555500,"/size":628,"@id":"AslFileMappingCreate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":588200,"/size":1492,"@id":"SdbQueryDataExTagID"}
-{"/cfg_edges":[],"/instructions":[],"/rva":621764,"/size":276,"@id":"SdbpGetFirstIndexedRecord"}
-{"/cfg_edges":[],"/instructions":[],"/rva":605584,"/size":1084,"@id":"SdbpSearchDB"}
+{"/cfg_edges":[],"/instructions":[],"/rva":588216,"/size":1492,"@id":"SdbQueryDataExTagID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":621780,"/size":276,"@id":"SdbpGetFirstIndexedRecord"}
+{"/cfg_edges":[],"/instructions":[],"/rva":605600,"/size":1084,"@id":"SdbpSearchDB"}
 {"/cfg_edges":[],"/instructions":[],"/rva":157568,"/size":80,"@id":"_FindPESection"}
 {"/cfg_edges":[],"/instructions":[],"/rva":196584,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$1"}

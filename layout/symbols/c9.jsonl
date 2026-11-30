@@ -17,7 +17,7 @@
 {"/rva":172980,"/size":28,"/vaddr":6442623924,"@id":"?__private_IsEnabledPreCheck@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_DList_Reparenting_Decision@@@details@wil@@QEAA_NXZ"}
 {"/rva":380636,"/size":760,"/vaddr":6442831580,"@id":"?erase@?$_Tree@V?$_Tmap_traits@U?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@U?$less@U?$pair@U_LUID@@_K@std@@@2@V?$allocator@U?$pair@$$CBU?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@@std@@@2@$0A@@std@@@std@@QEAA?AV?$_Tree_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBU?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@@std@@@std@@@std@@@2@V?$_Tree_const_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBU?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@@std@@@std@@@std@@@2@@Z"}
 {"/procedure_size":34,"/rva":13520,"/size":34,"/vaddr":6442464464,"@id":"CDXGISwapChain::AcquireBuffer"}
-{"/rva":607908,"/size":208,"/vaddr":6443058852,"@id":"SdbFindFirstNamedTag"}
+{"/rva":607924,"/size":208,"/vaddr":6443058868,"@id":"SdbFindFirstNamedTag"}
 {"/rva":897360,"/size":0,"/vaddr":6443348304,"@id":"__imp_MsgWaitForMultipleObjects"}
 {"/rva":659952,"/size":0,"/vaddr":6443110896,"@id":"__imp_ZwCreateSection"}
 {"/procedure_size":5,"/rva":205536,"/size":5,"/vaddr":6442656480,"@id":"wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''"}

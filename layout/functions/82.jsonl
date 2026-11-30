@@ -8,7 +8,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":347012,"/size":1789,"@id":"?FindClosestMatchingModeImpl@CDXGIOutput@@QEAAJAEBUDXGI_MODE_DESC1@@AEAUCDXGIEnumeratedMode@@PEAUIUnknown@@K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":185104,"/size":16,"@id":"?ResizeTarget@CDXGISwapChain@@WFI@EAAJPEBUDXGI_MODE_DESC@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":505808,"/size":64,"@id":"?UCReleaseUse@?$CUseCountedObject@VCD3D12Resource@@@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":563524,"/size":132,"@id":"AslpFileGetFileKindDetailAttribute"}
+{"/cfg_edges":[],"/instructions":[],"/rva":563528,"/size":132,"@id":"AslpFileGetFileKindDetailAttribute"}
 {"/cfg_edges":[],"/instructions":[],"/rva":454776,"/size":140,"@id":"McTemplateU0ppq_EtwEventWriteTransfer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":200368,"/size":27,"@id":"`ATL::CComObject<CDXGIAdapter>::CreateInstance'::`1'::catch$30"}
 {"/cfg_edges":[],"/instructions":[],"/rva":201346,"/size":12,"@id":"`CDXGIAdapter::EnumOutputsImpl'::`1'::dtor$0"}

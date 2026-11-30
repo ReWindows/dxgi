@@ -14,8 +14,8 @@
 {"/rva":84084,"/size":0,"/vaddr":6442535028,"@id":"?reset@?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@QEAAXPEAX@Z"}
 {"/rva":478680,"/size":155,"/vaddr":6442929624,"@id":"?resize@?$vector@PEAXV?$allocator@PEAX@std@@@std@@QEAAX_K@Z"}
 {"/procedure_size":84,"/rva":39548,"/size":84,"/vaddr":6442490492,"@id":"EnumAdapterByGpuPreferenceInfo::PrepareInfoForTelemetry"}
-{"/rva":589692,"/size":240,"/vaddr":6443040636,"@id":"SdbpCheckExe"}
-{"/rva":579004,"/size":288,"/vaddr":6443029948,"@id":"SdbpGetMatchingPackage"}
+{"/rva":589708,"/size":240,"/vaddr":6443040652,"@id":"SdbpCheckExe"}
+{"/rva":579008,"/size":288,"/vaddr":6443029952,"@id":"SdbpGetMatchingPackage"}
 {"/procedure_size":180,"/rva":129952,"/size":180,"/vaddr":6442580896,"@id":"WNFHelper::RegisterWNFNotificationStartingFromCurrentState"}
 {"/rva":861548,"/size":0,"/vaddr":6443312492,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxulmvxlivUvmwfhviUexPyrmzirvhUhixUzgoHBUzgohUivgzroUlyquivUznwGEUhgwzucOlyq@atls"}
 {"/rva":830664,"/size":0,"/vaddr":6443281608,"@id":"__IMPORT_DESCRIPTOR_KERNELBASE"}

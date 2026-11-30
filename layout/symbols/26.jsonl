@@ -23,8 +23,8 @@
 {"/rva":720120,"/size":0,"/vaddr":6443171064,"@id":"EventSetColorSpace1"}
 {"/rva":721128,"/size":0,"/vaddr":6443172072,"@id":"IID_IDXGIObject"}
 {"/rva":861184,"/size":0,"/vaddr":6443312128,"@id":"Microsoft_Windows_DXGIEnableBits"}
-{"/rva":599672,"/size":116,"/vaddr":6443050616,"@id":"SdbpInitializeMatchers"}
-{"/rva":600960,"/size":212,"/vaddr":6443051904,"@id":"SdbpMatchOne"}
+{"/rva":599688,"/size":116,"/vaddr":6443050632,"@id":"SdbpInitializeMatchers"}
+{"/rva":600976,"/size":212,"/vaddr":6443051920,"@id":"SdbpMatchOne"}
 {"/rva":660336,"/size":0,"/vaddr":6443111280,"@id":"__guard_dispatch_icall_fptr"}
 {"/rva":847200,"/size":0,"/vaddr":6443298144,"@id":"__hmod__api_ms_win_core_com_l1_1_0_dll"}
 {"/rva":160088,"/size":139,"/vaddr":6442611032,"@id":"__imp_load_CreateDIBSection"}

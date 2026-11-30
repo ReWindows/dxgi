@@ -14,7 +14,7 @@
 {"/rva":166257,"/size":15,"/vaddr":6442617201,"@id":"FindClose"}
 {"/rva":719608,"/size":0,"/vaddr":6443170552,"@id":"IDXGISwapChain_SetMaximumFrameLatency_Start"}
 {"/rva":158208,"/size":84,"/vaddr":6442609152,"@id":"IsDwmpDxgiIsThreadDesktopCompositedPresent"}
-{"/rva":618604,"/size":296,"/vaddr":6443069548,"@id":"SdbpGetSystemSdbFilePath"}
+{"/rva":618620,"/size":296,"/vaddr":6443069564,"@id":"SdbpGetSystemSdbFilePath"}
 {"/procedure_size":150,"/rva":25996,"/size":150,"/vaddr":6442476940,"@id":"UpgradeSwapEffect"}
 {"/rva":658784,"/size":0,"/vaddr":6443109728,"@id":"__imp_OpenMutexW"}
 {"/rva":658632,"/size":0,"/vaddr":6443109576,"@id":"__imp_RegQueryValueExW"}

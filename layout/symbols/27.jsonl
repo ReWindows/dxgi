@@ -23,8 +23,8 @@
 {"/procedure_size":103,"/rva":141956,"/size":103,"/vaddr":6442592900,"@id":"CDXGITelemetryHelper::LogResizeBuffers"}
 {"/procedure_size":98,"/rva":32588,"/size":98,"/vaddr":6442483532,"@id":"OcclusionModuleData::Init"}
 {"/rva":558460,"/size":492,"/vaddr":6443009404,"@id":"RtlFileMapMapView"}
-{"/rva":576420,"/size":156,"/vaddr":6443027364,"@id":"SdbLayerGetExtraFlags"}
-{"/rva":616312,"/size":116,"/vaddr":6443067256,"@id":"SdbpFindSDBLookupEntry"}
+{"/rva":576424,"/size":156,"/vaddr":6443027368,"@id":"SdbLayerGetExtraFlags"}
+{"/rva":616328,"/size":116,"/vaddr":6443067272,"@id":"SdbpFindSDBLookupEntry"}
 {"/rva":719736,"/size":0,"/vaddr":6443170680,"@id":"WKPDID_D3DDebugObjectNameW"}
 {"/rva":897896,"/size":0,"/vaddr":6443348840,"@id":"__imp_CallNextHookEx"}
 {"/rva":897552,"/size":0,"/vaddr":6443348496,"@id":"__imp_CreateCompatibleBitmap"}

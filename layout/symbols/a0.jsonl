@@ -14,12 +14,12 @@
 {"/rva":286004,"/size":44,"/vaddr":6442736948,"@id":"?Destroy@SemaphoreValue@details_abi@wil@@QEAAXXZ"}
 {"/rva":309536,"/size":128,"/vaddr":6442760480,"@id":"?Release@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@UEAAKXZ"}
 {"/rva":185568,"/size":16,"/vaddr":6442636512,"@id":"?Release@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@W7EAAKXZ"}
-{"/rva":624172,"/size":768,"/vaddr":6443075116,"@id":"AslPathBuildSignatureForInternetFileLongpath"}
+{"/rva":624188,"/size":768,"/vaddr":6443075132,"@id":"AslPathBuildSignatureForInternetFileLongpath"}
 {"/procedure_size":845,"/rva":22304,"/size":845,"/vaddr":6442473248,"@id":"CDXGIFactory::CreateSwapChainValidate"}
 {"/procedure_size":58,"/rva":413520,"/size":58,"/vaddr":6442864464,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,`CDXGISwapChain::SetSourceSize'::`2'::SAPIETWHelper>::operator="}
 {"/rva":720152,"/size":0,"/vaddr":6443171096,"@id":"EventReportFactory"}
 {"/procedure_size":21,"/rva":30332,"/size":21,"/vaddr":6442481276,"@id":"GetConfigValueFromBuffer"}
-{"/rva":584492,"/size":400,"/vaddr":6443035436,"@id":"SdbpResolveInitSdbPath"}
+{"/rva":584496,"/size":400,"/vaddr":6443035440,"@id":"SdbpResolveInitSdbPath"}
 {"/rva":658776,"/size":0,"/vaddr":6443109720,"@id":"__imp_ReleaseSRWLockExclusive"}
 {"/rva":159792,"/size":18,"/vaddr":6442610736,"@id":"__imp_load_CreateDCW"}
 {"/procedure_size":12,"/rva":196178,"/size":12,"/vaddr":6442647122,"@id":"`CDXGISwapChain::InitializeSwapChainState'::`1'::dtor$0"}

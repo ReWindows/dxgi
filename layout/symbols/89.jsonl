@@ -17,7 +17,7 @@
 {"/rva":647440,"/size":0,"/vaddr":6443098384,"@id":"?_entries@?1??_GetEntries@?$CDXGIDeviceSubObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput6@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B"}
 {"/rva":454040,"/size":12,"/vaddr":6442904984,"@id":"?get@?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAG$$A6AXPEAX@Z$1?CoTaskMemFree@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@@wil@@QEBAPEAGXZ"}
 {"/rva":845028,"/size":0,"/vaddr":6443295972,"@id":"?s_lastFailureSeen@?1??WasAlreadyReportedToTelemetry@TraceLoggingProvider@wil@@KA_NJ@Z@4JC"}
-{"/rva":624940,"/size":460,"/vaddr":6443075884,"@id":"AslPathBuildSignatureLongpath"}
+{"/rva":624956,"/size":460,"/vaddr":6443075900,"@id":"AslPathBuildSignatureLongpath"}
 {"/procedure_size":40,"/rva":177124,"/size":40,"/vaddr":6442628068,"@id":"AslpFileGetVersionBlockImageOnly$filt$0"}
 {"/procedure_size":242,"/rva":52556,"/size":242,"/vaddr":6442503500,"@id":"CDXGIAdapter::FinalRelease"}
 {"/rva":720344,"/size":0,"/vaddr":6443171288,"@id":"IDXGISwapChain_GetContainingOutput_Start"}

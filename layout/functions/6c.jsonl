@@ -16,7 +16,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":295392,"/size":16,"@id":"?name@_Iostream_error_category@std@@UEBAPEBDXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":40096,"/size":104,"@id":"?remove@?$list@PEAVCDXGIFactory@@V?$allocator@PEAVCDXGIFactory@@@std@@@std@@QEAAXAEBQEAVCDXGIFactory@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":461280,"/size":464,"@id":"McTemplateU0ppqqqqqqqqqqqqqqqqq_EtwEventWriteTransfer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":576984,"/size":252,"@id":"SdbQueryGetExtraFlags"}
+{"/cfg_edges":[],"/instructions":[],"/rva":576988,"/size":252,"@id":"SdbQueryGetExtraFlags"}
 {"/cfg_edges":[],"/instructions":[],"/rva":157648,"/size":96,"@id":"_IsNonwritableInCurrentImage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":314725,"/size":37,"@id":"`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC1>'::`1'::catch$4"}
 {"/cfg_edges":[],"/instructions":[],"/rva":411135,"/size":12,"@id":"`std::vector<SAdapterDesc,std::allocator<SAdapterDesc> >::_Insert_n'::`1'::dtor$1"}

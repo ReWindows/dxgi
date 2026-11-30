@@ -16,7 +16,7 @@
 {"/rva":123820,"/size":0,"/vaddr":6442574764,"@id":"?WilApi_GetFeatureVariant@details@wil@@YAIIW4FEATURE_CHANGE_TIME@@PEAIPEAH2@Z"}
 {"/rva":534988,"/size":336,"/vaddr":6442985932,"@id":"AslEnvGetSystem32DirPathBuf"}
 {"/rva":538348,"/size":188,"/vaddr":6442989292,"@id":"AslRegistryEnumKey"}
-{"/rva":564772,"/size":205,"/vaddr":6443015716,"@id":"AslpFileGetImageNtHeader"}
+{"/rva":564776,"/size":205,"/vaddr":6443015720,"@id":"AslpFileGetImageNtHeader"}
 {"/procedure_size":630,"/rva":134168,"/size":630,"/vaddr":6442585112,"@id":"CDXGISwapChain::FinalRelease"}
 {"/rva":823840,"/size":0,"/vaddr":6443274784,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_mf_pal_l2_1_0_dll"}
 {"/rva":659224,"/size":0,"/vaddr":6443110168,"@id":"__imp_CheckTokenMembership"}

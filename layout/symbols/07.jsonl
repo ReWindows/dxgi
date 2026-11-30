@@ -11,7 +11,7 @@
 {"/rva":194836,"/size":620,"/vaddr":6442645780,"@id":"?GetDirectXDatabaseFullPath@SdbHelper@@AEAAJW4DX_DB_SOURCE@@PEAGIP6AXJPEBD2H@Z@Z"}
 {"/rva":80484,"/size":248,"/vaddr":6442531428,"@id":"?RecordFeatureUsage@FeatureStateManager@details@wil@@QEAAXIW4wil_details_ServiceReportingKind@@_K@Z"}
 {"/rva":294300,"/size":176,"/vaddr":6442745244,"@id":"?assign@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAAEAV12@PEBD_K@Z"}
-{"/rva":568072,"/size":276,"/vaddr":6443019016,"@id":"AslpFileMakeBinVersionAttributes"}
+{"/rva":568076,"/size":276,"/vaddr":6443019020,"@id":"AslpFileMakeBinVersionAttributes"}
 {"/rva":177776,"/size":448,"/vaddr":6442628720,"@id":"AslpFileQueryExportName_Vb"}
 {"/procedure_size":160,"/rva":72016,"/size":160,"/vaddr":6442522960,"@id":"CDXGIAdapter::EnumOutputs2"}
 {"/procedure_size":87,"/rva":42496,"/size":87,"/vaddr":6442493440,"@id":"CDXGIOutput::FinalRelease"}

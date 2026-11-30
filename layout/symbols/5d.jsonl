@@ -22,9 +22,9 @@
 {"/rva":458432,"/size":40,"/vaddr":6442909376,"@id":"?ULongLongMult@@YAJ_K0PEA_K@Z"}
 {"/rva":847536,"/size":0,"/vaddr":6443298480,"@id":"?g_pfnGetContextAndNotifyFailure@details@wil@@3P6AXPEAUFailureInfo@2@PEAD_K@ZEA"}
 {"/rva":362040,"/size":0,"/vaddr":6442812984,"@id":"?push_back@?$vector@UCDXGIEnumeratedMode@@V?$allocator@UCDXGIEnumeratedMode@@@std@@@std@@QEAAX$$QEAUCDXGIEnumeratedMode@@@Z"}
-{"/rva":571236,"/size":164,"/vaddr":6443022180,"@id":"AslpImageRvaToVa"}
+{"/rva":571240,"/size":164,"/vaddr":6443022184,"@id":"AslpImageRvaToVa"}
 {"/rva":720688,"/size":0,"/vaddr":6443171632,"@id":"IDXGIOutput_TakeOwnership_Start"}
-{"/rva":596816,"/size":88,"/vaddr":6443047760,"@id":"SdbpCheckRuntimePlatform"}
+{"/rva":596832,"/size":88,"/vaddr":6443047776,"@id":"SdbpCheckRuntimePlatform"}
 {"/rva":728720,"/size":0,"/vaddr":6443179664,"@id":"_GUID_3fd03d36_4eb1_424a_a582_494ecb8ba813"}
 {"/rva":658136,"/size":0,"/vaddr":6443109080,"@id":"__imp_GetLongPathNameW"}
 {"/procedure_size":12,"/rva":489301,"/size":12,"/vaddr":6442940245,"@id":"`CUseCountedObject<CD3D12Resource>::CUseCountedObject<CD3D12Resource>'::`1'::dtor$0"}

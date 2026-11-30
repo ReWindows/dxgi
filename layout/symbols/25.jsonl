@@ -20,8 +20,8 @@
 {"/rva":560528,"/size":228,"/vaddr":6443011472,"@id":"AslpFileGet16BitModuleName"}
 {"/procedure_size":90,"/rva":25900,"/size":90,"/vaddr":6442476844,"@id":"CDXGISwapChain::RegisterSwapChainInGlobalModule"}
 {"/rva":133040,"/size":0,"/vaddr":6442583984,"@id":"DXGID3D10GetLayeredDeviceSize"}
-{"/rva":611824,"/size":716,"/vaddr":6443062768,"@id":"SdbpCheckAllAttributes"}
-{"/rva":590432,"/size":480,"/vaddr":6443041376,"@id":"SdbpCheckMatchingDir"}
+{"/rva":611840,"/size":716,"/vaddr":6443062784,"@id":"SdbpCheckAllAttributes"}
+{"/rva":590448,"/size":480,"/vaddr":6443041392,"@id":"SdbpCheckMatchingDir"}
 {"/rva":659368,"/size":0,"/vaddr":6443110312,"@id":"__imp_?terminate@@YAXXZ"}
 {"/rva":898304,"/size":0,"/vaddr":6443349248,"@id":"__imp_EnumDisplaySettingsW"}
 {"/rva":159235,"/size":18,"/vaddr":6442610179,"@id":"__imp_load_DisplayConfigGetDeviceInfo"}

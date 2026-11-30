@@ -19,7 +19,7 @@
 {"/rva":132608,"/size":0,"/vaddr":6442583552,"@id":"DXGID3D10CreateLayeredDevice"}
 {"/rva":678992,"/size":0,"/vaddr":6443129936,"@id":"IDXGIOutput_GetFrameStatistics_Start"}
 {"/rva":720448,"/size":0,"/vaddr":6443171392,"@id":"IDXGISwapChainPartner_SetSourceRect_Stop"}
-{"/rva":574468,"/size":384,"/vaddr":6443025412,"@id":"SdbFindNextLayer"}
+{"/rva":574472,"/size":384,"/vaddr":6443025416,"@id":"SdbFindNextLayer"}
 {"/rva":830444,"/size":0,"/vaddr":6443281388,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-string-obsolete-l1-1-0"}
 {"/rva":824000,"/size":0,"/vaddr":6443274944,"@id":"__NULL_DELAY_IMPORT_DESCRIPTOR"}
 {"/procedure_size":37,"/rva":501844,"/size":37,"/vaddr":6442952788,"@id":"`CD3D12Device::OpenFence'::`1'::catch$4"}

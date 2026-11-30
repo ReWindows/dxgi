@@ -8,7 +8,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":291100,"/size":140,"@id":"?ReportFailure_GetLastErrorHr@details@wil@@YAJPEAXIPEBD110W4FailureType@2@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":408432,"/size":28,"@id":"?SetPrivateData@CDXGISwapChain@@UEAAJAEBU_GUID@@IPEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":72184,"/size":34,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2147942487>,Valid<2147942414>,Valid<2289696770>,Valid<2289696802>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,`CDXGIAdapter::EnumOutputs2'::`2'::SAPIETWHelper>::operator long"}
-{"/cfg_edges":[],"/instructions":[],"/rva":609364,"/size":272,"@id":"SdbGetDatabaseID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":609380,"/size":272,"@id":"SdbGetDatabaseID"}
 {"/cfg_edges":[],"/instructions":[],"/rva":345783,"/size":12,"@id":"`CDXGIOutput::FillModeDescFromDesktopWithQDC'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":202557,"/size":12,"@id":"`CDXGISwapChain::BindToDwm'::`1'::dtor$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":203381,"/size":12,"@id":"`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::dtor$6"}

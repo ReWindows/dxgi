@@ -7,8 +7,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":536976,"/size":328,"@id":"AslDoesDirectoryExistNtPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":537568,"/size":40,"@id":"AslFree"}
 {"/cfg_edges":[],"/instructions":[],"/rva":542764,"/size":264,"@id":"AslStringPatternMatchW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":564977,"/size":40,"@id":"AslpFileGetImageNtHeader$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":619960,"/size":64,"@id":"SdbFindNextStringIndexedTag"}
+{"/cfg_edges":[],"/instructions":[],"/rva":564981,"/size":40,"@id":"AslpFileGetImageNtHeader$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":619976,"/size":64,"@id":"SdbFindNextStringIndexedTag"}
 {"/cfg_edges":[],"/instructions":[],"/rva":196160,"/size":12,"@id":"`CDXGIFactory::CreateSwapChainValidate'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":203622,"/size":12,"@id":"`CDXGIOutput::TakeOwnershipImpl'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":197046,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$17"}

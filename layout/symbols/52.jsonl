@@ -19,7 +19,7 @@
 {"/procedure_size":25,"/rva":4768,"/size":25,"/vaddr":6442455712,"@id":"ATL::`dynamic initializer for '_AtlWinModule''"}
 {"/rva":720672,"/size":0,"/vaddr":6443171616,"@id":"IDXGIAdapter_EnumOutputs2_Stop"}
 {"/rva":720864,"/size":0,"/vaddr":6443171808,"@id":"IDXGISwapChain_ResizeBuffers_Start"}
-{"/rva":587416,"/size":192,"/vaddr":6443038360,"@id":"SdbpReadTagData"}
+{"/rva":587432,"/size":192,"/vaddr":6443038376,"@id":"SdbpReadTagData"}
 {"/rva":830204,"/size":0,"/vaddr":6443281148,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-errorhandling-l1-1-0"}
 {"/rva":658768,"/size":0,"/vaddr":6443109712,"@id":"__imp_SetEvent"}
 {"/rva":159253,"/size":18,"/vaddr":6442610197,"@id":"__imp_load_MonitorFromWindow"}

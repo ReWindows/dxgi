@@ -4,6 +4,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":152528,"/size":100,"@id":"?QueryInterface@?$CComCachedTearOffObject@VCDXGISwapChainDWMLegacy@@@ATL@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":372960,"/size":124,"@id":"?RemoveComposition@DCompositionInfo@CLazyModule@@QEAAJ_NPEA_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":68780,"/size":182,"@id":"?_Reserve@?$vector@U_D3DKMT_ADAPTERINFO@@V?$allocator@U_D3DKMT_ADAPTERINFO@@@std@@@std@@IEAAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":595884,"/size":244,"@id":"SdbpCheckMatchingWildcardRegistryEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":595900,"/size":244,"@id":"SdbpCheckMatchingWildcardRegistryEntry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":490118,"/size":19,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$6"}
 {"/cfg_edges":[],"/instructions":[],"/rva":409098,"/size":12,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGIIndirectSwapChain>::SetPrivateDataHelper'::`1'::dtor$2"}

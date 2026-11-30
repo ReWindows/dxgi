@@ -18,10 +18,10 @@
 {"/rva":291428,"/size":32,"/vaddr":6442742372,"@id":"?Return_GetLastError@in1diag3@details@wil@@YAJPEAXIPEBD@Z"}
 {"/rva":39028,"/size":0,"/vaddr":6442489972,"@id":"?SetDWORDWatch@CRegistryWatcher@@QEAAJPEAUHKEY__@@PEBD1_NP6AX2KPEAX@Z3@Z"}
 {"/rva":843992,"/size":0,"/vaddr":6443294936,"@id":"?data@?$_CComChainData@V?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter4@@@@V?$CDXGIDeviceSubObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter4@@@@@ATL@@2U_ATL_CHAINDATA@2@A"}
-{"/rva":563300,"/size":224,"/vaddr":6443014244,"@id":"AslpFileGetExportName"}
+{"/rva":563304,"/size":224,"/vaddr":6443014248,"@id":"AslpFileGetExportName"}
 {"/procedure_size":145,"/rva":108964,"/size":145,"/vaddr":6442559908,"@id":"CDXGISwapChain::InitializeSwapChainBuffers"}
 {"/rva":719160,"/size":0,"/vaddr":6443170104,"@id":"GUID_MSIMAIN_SDB"}
-{"/rva":623024,"/size":472,"/vaddr":6443073968,"@id":"SdbpOpenCompressedDatabase"}
+{"/rva":623040,"/size":472,"/vaddr":6443073984,"@id":"SdbpOpenCompressedDatabase"}
 {"/rva":721272,"/size":0,"/vaddr":6443172216,"@id":"_GUID_f13ebcd1_672c_4f8b_a631_9539ca748d71"}
 {"/rva":660296,"/size":0,"/vaddr":6443111240,"@id":"__imp_NtQueryCompositionSurfaceStatistics"}
 {"/rva":898048,"/size":0,"/vaddr":6443348992,"@id":"__imp_SetWindowLongA"}

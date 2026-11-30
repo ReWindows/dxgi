@@ -19,7 +19,7 @@
 {"/rva":347012,"/size":1789,"/vaddr":6442797956,"@id":"?FindClosestMatchingModeImpl@CDXGIOutput@@QEAAJAEBUDXGI_MODE_DESC1@@AEAUCDXGIEnumeratedMode@@PEAUIUnknown@@K@Z"}
 {"/rva":185104,"/size":16,"/vaddr":6442636048,"@id":"?ResizeTarget@CDXGISwapChain@@WFI@EAAJPEBUDXGI_MODE_DESC@@@Z"}
 {"/rva":505808,"/size":64,"/vaddr":6442956752,"@id":"?UCReleaseUse@?$CUseCountedObject@VCD3D12Resource@@@@UEAAKXZ"}
-{"/rva":563524,"/size":132,"/vaddr":6443014468,"@id":"AslpFileGetFileKindDetailAttribute"}
+{"/rva":563528,"/size":132,"/vaddr":6443014472,"@id":"AslpFileGetFileKindDetailAttribute"}
 {"/procedure_size":263,"/rva":107648,"/size":263,"/vaddr":6442558592,"@id":"CDXGISwapChain::CreateAdditionalBackBuffer"}
 {"/rva":847456,"/size":0,"/vaddr":6443298400,"@id":"HotPatchSpareGlobal16"}
 {"/rva":454776,"/size":140,"/vaddr":6442905720,"@id":"McTemplateU0ppq_EtwEventWriteTransfer"}

@@ -18,7 +18,7 @@
 {"/rva":108672,"/size":0,"/vaddr":6442559616,"@id":"?RetrieveKMTHandle@@YAIPEAUIUnknown@@@Z"}
 {"/rva":556280,"/size":208,"/vaddr":6443007224,"@id":"AslFileMappingEnsure"}
 {"/rva":552360,"/size":156,"/vaddr":6443003304,"@id":"AslpAllocMatchNode"}
-{"/rva":570376,"/size":540,"/vaddr":6443021320,"@id":"AslpFileVerQueryBlock"}
+{"/rva":570380,"/size":540,"/vaddr":6443021324,"@id":"AslpFileVerQueryBlock"}
 {"/procedure_size":206,"/rva":36064,"/size":206,"/vaddr":6442487008,"@id":"CreateDXGIFactoryActualImpl2"}
 {"/rva":843776,"/size":0,"/vaddr":6443294720,"@id":"DXGIEtwProviderGuid_Context"}
 {"/rva":856376,"/size":0,"/vaddr":6443307320,"@id":"Feature_Standalone_Future__private_featureState"}

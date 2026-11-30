@@ -16,10 +16,10 @@
 {"/rva":457980,"/size":132,"/vaddr":6442908924,"@id":"?_Reserve@?$vector@_KV?$allocator@_K@std@@@std@@IEAAX_K@Z"}
 {"/rva":847568,"/size":0,"/vaddr":6443298512,"@id":"?s_hrErrorLast@?1??RecordException@details@wil@@YAHJ@Z@4JC"}
 {"/procedure_size":89,"/rva":35876,"/size":89,"/vaddr":6442486820,"@id":"ATL::CComPtr<IUnknown>::operator=<IDXGIFactory1>"}
-{"/rva":570272,"/size":104,"/vaddr":6443021216,"@id":"AslpFileVerBlockGetValueOffset"}
+{"/rva":570276,"/size":104,"/vaddr":6443021220,"@id":"AslpFileVerBlockGetValueOffset"}
 {"/procedure_size":58,"/rva":413520,"/size":58,"/vaddr":6442864464,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,`CDXGISwapChain::GetMatrixTransform'::`2'::SAPIETWHelper>::operator="}
 {"/rva":173824,"/size":12,"/vaddr":6442624768,"@id":"Feature_CompatBuildInVb__private_IsEnabledFallback"}
-{"/rva":581120,"/size":264,"/vaddr":6443032064,"@id":"SdbpOpenNthLocalDatabase"}
+{"/rva":581124,"/size":264,"/vaddr":6443032068,"@id":"SdbpOpenNthLocalDatabase"}
 {"/rva":898072,"/size":0,"/vaddr":6443349016,"@id":"__imp_GetClassNameA"}
 {"/rva":659112,"/size":0,"/vaddr":6443110056,"@id":"__imp_GetFileVersionInfoSizeExW"}
 {"/rva":162030,"/size":18,"/vaddr":6442612974,"@id":"__imp_load_RemovePropW"}

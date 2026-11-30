@@ -19,8 +19,8 @@
 {"/rva":720216,"/size":0,"/vaddr":6443171160,"@id":"IDXGIOutput_FindClosestMatchingMode_Stop"}
 {"/rva":719752,"/size":0,"/vaddr":6443170696,"@id":"IDXGISwapChainPartner_SetSourceRect_Start"}
 {"/procedure_size":87,"/rva":128984,"/size":87,"/vaddr":6442579928,"@id":"QueryDxgGameConfigStore"}
-{"/rva":620824,"/size":128,"/vaddr":6443071768,"@id":"SdbpBinarySearchUnique"}
-{"/rva":622040,"/size":140,"/vaddr":6443072984,"@id":"SdbpGetIndex"}
+{"/rva":620840,"/size":128,"/vaddr":6443071784,"@id":"SdbpBinarySearchUnique"}
+{"/rva":622056,"/size":140,"/vaddr":6443073000,"@id":"SdbpGetIndex"}
 {"/rva":162012,"/size":18,"/vaddr":6442612956,"@id":"__imp_load_GetAncestor"}
 {"/procedure_size":27,"/rva":199465,"/size":27,"/vaddr":6442650409,"@id":"`ATL::CComObject<CDXGIFactory>::CreateInstance'::`1'::catch$1"}
 {"/procedure_size":12,"/rva":473450,"/size":12,"/vaddr":6442924394,"@id":"`CDXGIIndirectSwapChain::Open'::`1'::dtor$0"}

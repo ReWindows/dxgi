@@ -9,7 +9,7 @@
 {"/rva":125964,"/size":244,"/vaddr":6442576908,"@id":"?NonCachedIsRemoteDevice@@YA_JXZ"}
 {"/rva":359660,"/size":0,"/vaddr":6442810604,"@id":"?SetPrivateDataHelper@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGIFactory7@@@@IEAAJAEBU_GUID@@IPEBXI@Z"}
 {"/rva":451348,"/size":344,"/vaddr":6442902292,"@id":"?TransformDirtyRegions@CDXGISwapChain@@QEAAXAEAU_D3DKMT_DIRTYREGIONS@@PEBUtagRECT@@@Z"}
-{"/procedure_size":22,"/rva":562852,"/size":22,"/vaddr":6443013796,"@id":"AslpFileGetCrcChecksum$filt$1"}
+{"/procedure_size":22,"/rva":562856,"/size":22,"/vaddr":6443013800,"@id":"AslpFileGetCrcChecksum$filt$1"}
 {"/procedure_size":58,"/rva":130656,"/size":58,"/vaddr":6442581600,"@id":"CDXGISwapChain::GetMultiplaneOverlayCaps"}
 {"/procedure_size":129,"/rva":46560,"/size":129,"/vaddr":6442497504,"@id":"CompatValue"}
 {"/rva":720072,"/size":0,"/vaddr":6443171016,"@id":"IDXGISwapChain_GetDesc_Start"}

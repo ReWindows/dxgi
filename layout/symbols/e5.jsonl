@@ -12,8 +12,8 @@
 {"/procedure_size":14,"/rva":137472,"/size":14,"/vaddr":6442588416,"@id":"AutoHRGN::~AutoHRGN"}
 {"/rva":720464,"/size":0,"/vaddr":6443171408,"@id":"EventCheckMultiplaneOverlaySupportPlane"}
 {"/procedure_size":96,"/rva":14052,"/size":96,"/vaddr":6442464996,"@id":"HRESULTFromNTSTATUS"}
-{"/rva":582620,"/size":494,"/vaddr":6443033564,"@id":"SdbInitDatabaseEx"}
-{"/rva":617664,"/size":240,"/vaddr":6443068608,"@id":"SdbpGetPathCustomSdb"}
+{"/rva":582624,"/size":494,"/vaddr":6443033568,"@id":"SdbInitDatabaseEx"}
+{"/rva":617680,"/size":240,"/vaddr":6443068624,"@id":"SdbpGetPathCustomSdb"}
 {"/rva":822688,"/size":0,"/vaddr":6443273632,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_dwmapidxgi_ext_l1_1_0_dll"}
 {"/rva":830384,"/size":0,"/vaddr":6443281328,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-errorhandling-l1-1-2"}
 {"/rva":847176,"/size":0,"/vaddr":6443298120,"@id":"__hmod__api_ms_win_core_winrt_string_l1_1_0_dll"}

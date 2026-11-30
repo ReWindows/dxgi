@@ -4,5 +4,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":133520,"/size":16,"@id":"?CheckMultiPlaneOverlayColorSpaceSupport@CD3D12Device@@UEAAXIW4DXGI_FORMAT@@W4DXGI_COLOR_SPACE_TYPE@@PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":104856,"/size":98,"@id":"?UpgradeBufferCount@@YAIW4DXGI_SWAP_EFFECT@@0AEBUDXGI_SWAP_CHAIN_DESC_INTERNAL@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":543180,"/size":156,"@id":"AslStringSearchW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":616960,"/size":384,"@id":"SdbpGetPathAppPatchPreRS3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":616976,"/size":384,"@id":"SdbpGetPathAppPatchPreRS3"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4416,"/size":86,"@id":"wil::details::`dynamic initializer for 'g_header_init_WilInitialize_ResultMacros_DesktopOrSystem''"}

@@ -17,7 +17,7 @@
 {"/rva":720704,"/size":0,"/vaddr":6443171648,"@id":"IDXGIOutput_GetDisplaySurfaceData_Start"}
 {"/rva":719624,"/size":0,"/vaddr":6443170568,"@id":"IDXGIOutput_ReleaseOwnership_Stop"}
 {"/rva":720376,"/size":0,"/vaddr":6443171320,"@id":"IDXGISwapChainPartner_CheckPresentDurationSupport_Start"}
-{"/rva":578484,"/size":192,"/vaddr":6443029428,"@id":"SdbpCaptureCustomSDBInformation"}
+{"/rva":578488,"/size":192,"/vaddr":6443029432,"@id":"SdbpCaptureCustomSDBInformation"}
 {"/rva":822344,"/size":0,"/vaddr":6443273288,"@id":"_TI2?AVbad_alloc@std@@"}
 {"/rva":822752,"/size":0,"/vaddr":6443273696,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntuser_rectangle_ext_l1_1_0_dll"}
 {"/rva":830724,"/size":0,"/vaddr":6443281668,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-1"}

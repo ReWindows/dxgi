@@ -16,11 +16,11 @@
 {"/rva":379672,"/size":0,"/vaddr":6442830616,"@id":"?_Reserve@?$vector@PEAVCDXGIFactory@@V?$allocator@PEAVCDXGIFactory@@@std@@@std@@IEAAX_K@Z"}
 {"/rva":844024,"/size":0,"/vaddr":6443294968,"@id":"?data@?$_CComChainData@V?$CDXGIUseCountedObjectImpl@UILockOwner@@UIDXGIIndirectSwapChain@@@@V1@@ATL@@2U_ATL_CHAINDATA@2@A"}
 {"/rva":856392,"/size":0,"/vaddr":6443307336,"@id":"?s_cErrorCount@?1??RecordLog@details@wil@@YAHJ@Z@4JC"}
-{"/rva":569480,"/size":560,"/vaddr":6443020424,"@id":"AslpFileQueryVersionString"}
+{"/rva":569484,"/size":560,"/vaddr":6443020428,"@id":"AslpFileQueryVersionString"}
 {"/procedure_size":186,"/rva":120240,"/size":186,"/vaddr":6442571184,"@id":"CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIAdapter4>::GetPrivateData"}
 {"/procedure_size":841,"/rva":139724,"/size":841,"/vaddr":6442590668,"@id":"CreateSwapChain_SDK_MSG"}
 {"/rva":720296,"/size":0,"/vaddr":6443171240,"@id":"IDXGISwapChainPartner_GetDestSize_Stop"}
-{"/rva":585636,"/size":232,"/vaddr":6443036580,"@id":"SdbGetTagDataSize"}
+{"/rva":585652,"/size":232,"/vaddr":6443036596,"@id":"SdbGetTagDataSize"}
 {"/rva":721424,"/size":0,"/vaddr":6443172368,"@id":"_GUID_645967a4_1392_4310_a798_8053ce3e93fd"}
 {"/rva":728968,"/size":0,"/vaddr":6443179912,"@id":"_GUID_bdd61328_14f8_4dff_8b7b_92be622ae360"}
 {"/rva":659976,"/size":0,"/vaddr":6443110920,"@id":"__imp_RtlFormatCurrentUserKeyPath"}

@@ -19,9 +19,9 @@
 {"/rva":720024,"/size":0,"/vaddr":6443170968,"@id":"EventReportSwapChain"}
 {"/rva":456936,"/size":436,"/vaddr":6442907880,"@id":"McTemplateU0puuPR2ppqqqqtxPR2pxuu_EtwEventWriteTransfer"}
 {"/procedure_size":273,"/rva":509984,"/size":273,"/vaddr":6442960928,"@id":"ProxyWndProc"}
-{"/rva":581384,"/size":761,"/vaddr":6443032328,"@id":"SdbGetItemFromItemRef"}
-{"/rva":613592,"/size":44,"/vaddr":6443064536,"@id":"SdbGetPathSystemSdb"}
-{"/rva":614624,"/size":60,"/vaddr":6443065568,"@id":"SdbpCleanupUserSDBCache"}
+{"/rva":581388,"/size":761,"/vaddr":6443032332,"@id":"SdbGetItemFromItemRef"}
+{"/rva":613608,"/size":44,"/vaddr":6443064552,"@id":"SdbGetPathSystemSdb"}
+{"/rva":614640,"/size":60,"/vaddr":6443065584,"@id":"SdbpCleanupUserSDBCache"}
 {"/rva":180896,"/size":0,"/vaddr":6442631840,"@id":"__chkstk"}
 {"/rva":658888,"/size":0,"/vaddr":6443109832,"@id":"__imp_OpenSemaphoreW"}
 {"/rva":706440,"/size":0,"/vaddr":6443157384,"@id":"__real@3f800000"}

@@ -16,7 +16,7 @@
 {"/procedure_size":5,"/rva":205616,"/size":5,"/vaddr":6442656560,"@id":"ATL::`dynamic atexit destructor for '_AtlBaseModule''"}
 {"/procedure_size":324,"/rva":124540,"/size":324,"/vaddr":6442575484,"@id":"CDriverBlockList::QueryBlockListDatabase"}
 {"/rva":362384,"/size":204,"/vaddr":6442813328,"@id":"McTemplateU0ppqz_EtwEventWriteTransfer"}
-{"/rva":606668,"/size":1104,"/vaddr":6443057612,"@id":"SdbpSearchDbForPackage"}
+{"/rva":606684,"/size":1104,"/vaddr":6443057628,"@id":"SdbpSearchDbForPackage"}
 {"/procedure_size":109,"/rva":37644,"/size":109,"/vaddr":6442488588,"@id":"StringCchCopyA"}
 {"/rva":830284,"/size":0,"/vaddr":6443281228,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-debug-l1-1-0"}
 {"/rva":897704,"/size":0,"/vaddr":6443348648,"@id":"__imp_SetClipboardData"}

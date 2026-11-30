@@ -10,7 +10,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":144776,"/size":104,"@id":"?ResizeWindow@CDXGISwapChain@@IEAAXPEAVCDXGIOutput@@J@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":461008,"/size":240,"@id":"?SwapBuffers@CDXGISwapChain@@UEAAJII@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":452192,"/size":288,"@id":"?UCQueryInterface@CDXGISwapChain@@UEAAJKAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":602808,"/size":2776,"@id":"SdbpRetrievePackageAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":602824,"/size":2776,"@id":"SdbpRetrievePackageAttributes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":204266,"/size":12,"@id":"`ATL::CComCreator<ATL::CComCachedTearOffObject<CDXGISwapChainDWMLegacy> >::CreateInstance'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":470119,"/size":12,"@id":"`ATL::CComObject<CDXGILightweightDevice>::CreateInstance'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":200187,"/size":55,"@id":"`CDXGIFactory::EnumAdapterImpl'::`1'::catch$6"}

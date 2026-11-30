@@ -15,8 +15,8 @@
 {"/procedure_size":553,"/rva":40848,"/size":553,"/vaddr":6442491792,"@id":"CDXGIFactory::~CDXGIFactory"}
 {"/procedure_size":133,"/rva":21456,"/size":133,"/vaddr":6442472400,"@id":"CDXGISwapChain::SetHDRMetaData"}
 {"/rva":455932,"/size":220,"/vaddr":6442906876,"@id":"McTemplateU0pqtpppuq_EtwEventWriteTransfer"}
-{"/rva":571400,"/size":120,"/vaddr":6443022344,"@id":"RtlStringCbLengthW"}
-{"/rva":591696,"/size":300,"/vaddr":6443042640,"@id":"SdbpCheckMatchingRegistry"}
+{"/rva":571404,"/size":120,"/vaddr":6443022348,"@id":"RtlStringCbLengthW"}
+{"/rva":591712,"/size":300,"/vaddr":6443042656,"@id":"SdbpCheckMatchingRegistry"}
 {"/rva":658952,"/size":0,"/vaddr":6443109896,"@id":"__imp_GlobalMemoryStatusEx"}
 {"/procedure_size":12,"/rva":500943,"/size":12,"/vaddr":6442951887,"@id":"`CD3D12Device::InitCommandList'::`1'::dtor$2"}
 {"/procedure_size":12,"/rva":450915,"/size":12,"/vaddr":6442901859,"@id":"`SwapChainWindowEventHook'::`1'::dtor$2"}

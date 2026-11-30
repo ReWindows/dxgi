@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":439948,"/size":608,"@id":"?ReCreateSwapchainBufferForProtection@CDXGISwapChain@@IEAAJPEAUIDXGIResource@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":170828,"/size":56,"@id":"?SafeUnknownIncrementReference@Details@WRL@Microsoft@@YAKAECJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":457936,"/size":44,"@id":"?_Delegate@CComObjectRootBase@ATL@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":567932,"/size":140,"@id":"AslpFileHasSecuromWrapper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":567936,"/size":140,"@id":"AslpFileHasSecuromWrapper"}
 {"/cfg_edges":[],"/instructions":[],"/rva":166125,"/size":18,"@id":"__imp_load_D3DKMTCacheHybridQueryValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":504238,"/size":12,"@id":"`CD3D12Device::PresentExtended'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":403810,"/size":12,"@id":"`CDXGIFactory::GetOutput'::`1'::dtor$0"}

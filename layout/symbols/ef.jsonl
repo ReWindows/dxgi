@@ -24,8 +24,8 @@
 {"/rva":720656,"/size":0,"/vaddr":6443171600,"@id":"EventResizeBuffersStart"}
 {"/rva":856368,"/size":0,"/vaddr":6443307312,"@id":"Feature_UxAccOptimization__private_featureState"}
 {"/rva":719208,"/size":0,"/vaddr":6443170152,"@id":"IDXGIOutput_GetGammaControlCapabilities_Start"}
-{"/rva":578812,"/size":192,"/vaddr":6443029756,"@id":"SdbpGetLayerFlags"}
-{"/rva":618440,"/size":164,"/vaddr":6443069384,"@id":"SdbpGetProcessHostGuestArchitectures"}
+{"/rva":578816,"/size":192,"/vaddr":6443029760,"@id":"SdbpGetLayerFlags"}
+{"/rva":618456,"/size":164,"/vaddr":6443069400,"@id":"SdbpGetProcessHostGuestArchitectures"}
 {"/rva":665976,"/size":0,"/vaddr":6443116920,"@id":"_GUID_50c7f8e9_a63f_4035_9801_b96e733347de"}
 {"/rva":680320,"/size":0,"/vaddr":6443131264,"@id":"_GUID_7778752f_5de8_4589_9b5f_cabad2b25b95"}
 {"/rva":830424,"/size":0,"/vaddr":6443281368,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-libraryloader-l1-2-1"}

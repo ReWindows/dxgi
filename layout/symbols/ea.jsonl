@@ -19,9 +19,9 @@
 {"/rva":130720,"/size":52,"/vaddr":6442581664,"@id":"?Unlock@ObjectLock@?$CMTUseCountedObjectRootEx@UILockOwner@@@@QEAAXXZ"}
 {"/rva":129720,"/size":0,"/vaddr":6442580664,"@id":"?_Tidy@?$vector@UGpuPreferenceAdapterInfo@@V?$allocator@UGpuPreferenceAdapterInfo@@@std@@@std@@IEAAXXZ"}
 {"/rva":861520,"/size":0,"/vaddr":6443312464,"@id":"?g_pDXGIMessage@@3P6AXPEAXW4DXGI_Message_Id@@PEAD@ZEA"}
-{"/rva":625876,"/size":352,"/vaddr":6443076820,"@id":"AslPathIsOnRemovableMedia"}
+{"/rva":625892,"/size":352,"/vaddr":6443076836,"@id":"AslPathIsOnRemovableMedia"}
 {"/rva":719432,"/size":0,"/vaddr":6443170376,"@id":"IDXGISwapChainPartner_SetDestSize_Start"}
-{"/rva":579972,"/size":468,"/vaddr":6443030916,"@id":"SdbpGetPermLayersInternal"}
+{"/rva":579976,"/size":468,"/vaddr":6443030920,"@id":"SdbpGetPermLayersInternal"}
 {"/rva":822072,"/size":0,"/vaddr":6443273016,"@id":"_CTA3?AVout_of_range@std@@"}
 {"/rva":822880,"/size":0,"/vaddr":6443273824,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_dc_l1_2_0_dll"}
 {"/rva":660272,"/size":0,"/vaddr":6443111216,"@id":"__imp_EtwEventRegister"}

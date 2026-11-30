@@ -10,8 +10,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":409760,"/size":48,"@id":"?UCReleaseUse@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@UEAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":102160,"/size":631,"@id":"?ValidatePresent@CDXGISwapChain@@QEAAJPEBU?$SPresentArgsCore@UCDXGISwapChainWrapper@@@@IPEBUtagRECT@@IPEBUDXGI_SCROLL_RECT@@AEBUDXGI_INTERNAL_CONTENT_PROTECTION@@PEAUIDXGIResource@@AEA_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":556696,"/size":452,"@id":"AslFileMappingGetFileKindDetail"}
-{"/cfg_edges":[],"/instructions":[],"/rva":599672,"/size":116,"@id":"SdbpInitializeMatchers"}
-{"/cfg_edges":[],"/instructions":[],"/rva":600960,"/size":212,"@id":"SdbpMatchOne"}
+{"/cfg_edges":[],"/instructions":[],"/rva":599688,"/size":116,"@id":"SdbpInitializeMatchers"}
+{"/cfg_edges":[],"/instructions":[],"/rva":600976,"/size":212,"@id":"SdbpMatchOne"}
 {"/cfg_edges":[],"/instructions":[],"/rva":160088,"/size":139,"@id":"__imp_load_CreateDIBSection"}
 {"/cfg_edges":[],"/instructions":[],"/rva":203874,"/size":12,"@id":"`CDXGIFactory::ValidateSwapChainSource'::`1'::dtor$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":311090,"/size":27,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIOutput6>::SetPrivateDataHelper'::`1'::catch$13"}

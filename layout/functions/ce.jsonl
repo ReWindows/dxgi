@@ -8,6 +8,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":184448,"/size":16,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WGI@EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":125200,"/size":84,"@id":"?RtlDllShutdownInProgress@details@wil@@YAEXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":464560,"/size":144,"@id":"?UnregisterHardwareContentProtectionTeardownStatus@CDXGIAdapter@@UEAAXK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":563656,"/size":416,"@id":"AslpFileGetHeaderAttributesNE"}
+{"/cfg_edges":[],"/instructions":[],"/rva":563660,"/size":416,"@id":"AslpFileGetHeaderAttributesNE"}
 {"/cfg_edges":[],"/instructions":[],"/rva":353111,"/size":12,"@id":"`CDXGIOutput::GetDisplaySurfaceDataForDIB'::`1'::dtor$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":372941,"/size":12,"@id":"`CLazyModule::DCompositionInfo::RemoveAllComposition'::`1'::dtor$0"}

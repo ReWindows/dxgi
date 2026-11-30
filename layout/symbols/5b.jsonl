@@ -11,7 +11,7 @@
 {"/rva":457936,"/size":44,"/vaddr":6442908880,"@id":"?_Delegate@CComObjectRootBase@ATL@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z"}
 {"/rva":717886,"/size":0,"/vaddr":6443168830,"@id":"?_tlgEvent@?3???$DirectXDatabaseAccessError@_NHAEAJAEAPEBGIAEAPEBGW4DX_DB_SOURCE@@@DirectXDatabaseHelperTelemetry@@SAX$$QEA_N$$QEAHAEAJAEAPEBG$$QEAI3$$QEAW4DX_DB_SOURCE@@@Z@4U<unnamed-type-_tlgEvent>@?3???$DirectXDatabaseAccessError@_NHAEAJAEAPEBGIAEAPEBGW4DX_DB_SOURCE@@@1@SAX0123435@Z@B"}
 {"/rva":844496,"/size":0,"/vaddr":6443295440,"@id":"?data@?$_CComChainData@V?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGIFactory7@@@@VCDXGIFactory@@@ATL@@2U_ATL_CHAINDATA@2@A"}
-{"/rva":567932,"/size":140,"/vaddr":6443018876,"@id":"AslpFileHasSecuromWrapper"}
+{"/rva":567936,"/size":140,"/vaddr":6443018880,"@id":"AslpFileHasSecuromWrapper"}
 {"/procedure_size":11,"/rva":135236,"/size":11,"/vaddr":6442586180,"@id":"CETWEvent_IDXGIOutput_ReleaseOwnership::~CETWEvent_IDXGIOutput_ReleaseOwnership"}
 {"/rva":724224,"/size":0,"/vaddr":6443175168,"@id":"_GUID_17426d54_b74a_425d_ac5e_220c7b9e4079"}
 {"/rva":823904,"/size":0,"/vaddr":6443274848,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_dwmapidxgi_ext_l1_1_1_dll"}

@@ -11,7 +11,7 @@
 {"/rva":132608,"/size":0,"/vaddr":6442583552,"@id":"?SetHardwareProtection@CD3D12Device@@UEAAJPEAUIDXGIResource@@H@Z"}
 {"/rva":292960,"/size":112,"/vaddr":6442743904,"@id":"?ThrowResultExceptionInternal@details@wil@@YAXAEBUFailureInfo@2@@Z"}
 {"/rva":860992,"/size":0,"/vaddr":6443311936,"@id":"?g_pfnRaiseFailFastException@details@wil@@3P6AXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@ZEA"}
-{"/rva":583144,"/size":100,"/vaddr":6443034088,"@id":"SdbpCleanupLocalDatabaseSupport"}
+{"/rva":583148,"/size":100,"/vaddr":6443034092,"@id":"SdbpCleanupLocalDatabaseSupport"}
 {"/rva":665880,"/size":0,"/vaddr":6443116824,"@id":"_GUID_189819f1_1db6_4b57_be54_1821339b85f7"}
 {"/rva":823104,"/size":0,"/vaddr":6443274048,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntuser_message_l1_1_0_dll"}
 {"/rva":897104,"/size":0,"/vaddr":6443348048,"@id":"__imp_CoUninitialize"}

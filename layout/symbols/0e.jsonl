@@ -15,10 +15,10 @@
 {"/rva":128480,"/size":0,"/vaddr":6442579424,"@id":"?OpenKernelHandle@CDXGIAdapter@@UEAAJPEAPEAX@Z"}
 {"/rva":132272,"/size":0,"/vaddr":6442583216,"@id":"?SetTransitionalPrimaryResource@CD3D12Device@@UEAAXPEAUIDXGIResource@@@Z"}
 {"/rva":843928,"/size":0,"/vaddr":6443294872,"@id":"?g_processLocalData@details@wil@@3V?$ProcessLocalStorage@UProcessLocalData@details_abi@wil@@@details_abi@2@A"}
-{"/rva":565024,"/size":349,"/vaddr":6443015968,"@id":"AslpFileGetNtHeaderAttributes"}
+{"/rva":565028,"/size":349,"/vaddr":6443015972,"@id":"AslpFileGetNtHeaderAttributes"}
 {"/rva":163164,"/size":12,"/vaddr":6442614108,"@id":"GetLastError"}
 {"/rva":720264,"/size":0,"/vaddr":6443171208,"@id":"IDXGIFactory_CreateSoftwareAdapter_Start"}
-{"/rva":591996,"/size":516,"/vaddr":6443042940,"@id":"SdbpCheckMatchingRegistryEntry"}
+{"/rva":592012,"/size":516,"/vaddr":6443042956,"@id":"SdbpCheckMatchingRegistryEntry"}
 {"/rva":720896,"/size":0,"/vaddr":6443171840,"@id":"WNF_DX_VIDMM_BUDGETCHANGE_NOTIFICATION"}
 {"/rva":665928,"/size":0,"/vaddr":6443116872,"@id":"_GUID_310d36a0_d2e7_4c0a_aa04_6a9d23b8886a"}
 {"/rva":721440,"/size":0,"/vaddr":6443172384,"@id":"_GUID_3c8d99d1_4fbf_4181_a82c_af66bf7bd24e"}

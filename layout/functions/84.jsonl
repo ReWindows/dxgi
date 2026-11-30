@@ -7,9 +7,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":505348,"/size":216,"@id":"?SetCurrentSwapchainBuffer@CD3D12Device@@QEAAXPEAUIDXGIResource@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":140572,"/size":118,"@id":"?StringCchPrintfA@@YAJPEAD_KPEBDZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":542336,"/size":168,"@id":"AslStringFindChar"}
-{"/cfg_edges":[],"/instructions":[],"/rva":565712,"/size":284,"@id":"AslpFileGetVersionAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":565716,"/size":284,"@id":"AslpFileGetVersionAttributes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":131064,"/size":72,"@id":"PiiFilterDelete"}
-{"/cfg_edges":[],"/instructions":[],"/rva":579292,"/size":444,"@id":"SdbpGetNamedLayerFromExe"}
+{"/cfg_edges":[],"/instructions":[],"/rva":579296,"/size":444,"@id":"SdbpGetNamedLayerFromExe"}
 {"/cfg_edges":[],"/instructions":[],"/rva":158376,"/size":139,"@id":"__imp_load_DwmpDxgiIsThreadDesktopComposited"}
 {"/cfg_edges":[],"/instructions":[],"/rva":159271,"/size":18,"@id":"__imp_load_SystemParametersInfoA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":201376,"/size":12,"@id":"`CAdjustEnumForHybrid<CDXGIFactoryWrapper>::AdjustEnumForHybrid'::`1'::dtor$0"}

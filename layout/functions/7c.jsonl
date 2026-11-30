@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":132672,"/size":112,"@id":"?SetAdapterCapabilities@CDXGIBaseAdapter@@UEAAXPEAUDXGI_ADAPTER_CAPABILITIES@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":460912,"/size":64,"@id":"?SetPrivateDataInterface@CDXGISwapChainDWMLegacy@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":173524,"/size":260,"@id":"AslStringPatternMatchExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":619120,"/size":636,"@id":"InitOnceScanIndexes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":619136,"/size":636,"@id":"InitOnceScanIndexes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":190252,"/size":2160,"@id":"QueryFinalGPUPreferenceDecision"}
 {"/cfg_edges":[],"/instructions":[],"/rva":165685,"/size":18,"@id":"__imp_load_LoadCursorW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":160927,"/size":139,"@id":"__imp_load_PeekMessageA"}

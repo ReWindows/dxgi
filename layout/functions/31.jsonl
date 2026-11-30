@@ -10,7 +10,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":304720,"/size":156,"@id":"?WarpEndSystemMemoryCreation@CDXGIOutputDuplication@@AEAAXPEAVIWarpPrivateAPI@@J@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":69776,"/size":107,"@id":"?_Buynode0@?$_List_alloc@$0A@U?$_List_base_types@PEAVCDXGIOutput@@V?$allocator@PEAVCDXGIOutput@@@std@@@std@@@std@@QEAAPEAU?$_List_node@PEAVCDXGIOutput@@PEAX@2@PEAU32@0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":129720,"/size":28,"@id":"?_Tidy@?$vector@EV?$allocator@E@std@@@std@@IEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":576576,"/size":408,"@id":"SdbParseLayerString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":576580,"/size":408,"@id":"SdbParseLayerString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":161976,"/size":18,"@id":"__imp_load_SetForegroundWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":502134,"/size":27,"@id":"`CD3D12Device::OpenSharedResource1'::`1'::catch$3"}
 {"/cfg_edges":[],"/instructions":[],"/rva":199152,"/size":12,"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$0"}

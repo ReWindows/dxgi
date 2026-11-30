@@ -10,7 +10,7 @@
 {"/rva":432160,"/size":212,"/vaddr":6442883104,"@id":"?GetTargetRect@CDXGISwapChain@@UEAAJPEAUtagRECT@@@Z"}
 {"/rva":648944,"/size":0,"/vaddr":6443099888,"@id":"?s_FormatNames@CD3D11FormatHelper@@0QBQEBDB"}
 {"/rva":720280,"/size":0,"/vaddr":6443171224,"@id":"EventDestroyAdapter"}
-{"/rva":590224,"/size":208,"/vaddr":6443041168,"@id":"SdbpCheckMatchingDevice"}
+{"/rva":590240,"/size":208,"/vaddr":6443041184,"@id":"SdbpCheckMatchingDevice"}
 {"/procedure_size":13,"/rva":21988,"/size":13,"/vaddr":6442472932,"@id":"ValidFlipFormat"}
 {"/rva":659424,"/size":0,"/vaddr":6443110368,"@id":"__imp__stricmp"}
 {"/rva":161796,"/size":18,"/vaddr":6442612740,"@id":"__imp_load_GetWindowThreadProcessId"}

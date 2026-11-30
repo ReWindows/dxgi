@@ -8,5 +8,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":375136,"/size":1502,"@id":"?UpdateComposition@DCompositionInfo@CLazyModule@@QEAAJ_NPEAUIUnknown@@PEAUHWND__@@1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":79360,"/size":124,"@id":"?WilApiImpl_GetFeatureEnabledState@details@wil@@YA?AW4FEATURE_ENABLED_STATE@@IW4FEATURE_CHANGE_TIME@@PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":293748,"/size":56,"@id":"?_FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":578812,"/size":192,"@id":"SdbpGetLayerFlags"}
-{"/cfg_edges":[],"/instructions":[],"/rva":618440,"/size":164,"@id":"SdbpGetProcessHostGuestArchitectures"}
+{"/cfg_edges":[],"/instructions":[],"/rva":578816,"/size":192,"@id":"SdbpGetLayerFlags"}
+{"/cfg_edges":[],"/instructions":[],"/rva":618456,"/size":164,"@id":"SdbpGetProcessHostGuestArchitectures"}

@@ -3,5 +3,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":181184,"/size":16,"@id":"?Release@?$CComObject@VCDXGIOutput@@@ATL@@WGI@EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":185696,"/size":12,"@id":"?SetPrivateDataInterface@CD3D12Resource@@W7EAAJAEBU_GUID@@PEBUIUnknown@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":81380,"/size":214,"@id":"?SubscribeFeatureStateCacheToConfigurationChanges@EnabledStateManager@details@wil@@QEAAXPEATwil_details_FeatureStateCache@@W4wil_FeatureChangeTime@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":609636,"/size":96,"@id":"SdbGetFirstChild"}
+{"/cfg_edges":[],"/instructions":[],"/rva":609652,"/size":96,"@id":"SdbGetFirstChild"}
 {"/cfg_edges":[],"/instructions":[],"/rva":162295,"/size":139,"@id":"__imp_load_OpenClipboard"}

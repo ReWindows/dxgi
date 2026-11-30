@@ -6,6 +6,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":119328,"/size":160,"@id":"?IsCurrent@CDXGIFactory@@UEAAHXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":303968,"/size":426,"@id":"?ReleaseFrame@CDXGIOutputDuplication@@UEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":362588,"/size":168,"@id":"McTemplateU0pqqqq_EtwEventWriteTransfer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":580440,"/size":680,"@id":"SdbpGetProcessHistory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":580444,"/size":680,"@id":"SdbpGetProcessHistory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":199248,"/size":19,"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$3"}
 {"/cfg_edges":[],"/instructions":[],"/rva":166800,"/size":180,"@id":"wil_StagingConfig_QueryFeatureState"}

@@ -7,9 +7,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":304660,"/size":60,"@id":"?WarpBeginSystemMemoryCreation@CDXGIOutputDuplication@@AEAAXPEAVIWarpPrivateAPI@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":294476,"/size":68,"@id":"?assign@shared_buffer@details@wil@@AEAAXPEAJ_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":546072,"/size":524,"@id":"AslPathCombine"}
-{"/cfg_edges":[],"/instructions":[],"/rva":561576,"/size":461,"@id":"AslpFileGetClrVersion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":561580,"/size":461,"@id":"AslpFileGetClrVersion"}
 {"/cfg_edges":[],"/instructions":[],"/rva":313748,"/size":92,"@id":"McTemplateU0q_EtwEventWriteTransfer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":587608,"/size":236,"@id":"SdbGetMatchingExe"}
+{"/cfg_edges":[],"/instructions":[],"/rva":587624,"/size":236,"@id":"SdbGetMatchingExe"}
 {"/cfg_edges":[],"/instructions":[],"/rva":157287,"/size":25,"@id":"__C_specific_handler"}
 {"/cfg_edges":[],"/instructions":[],"/rva":162223,"/size":18,"@id":"__imp_load_GetClassNameA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":490137,"/size":19,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$7"}

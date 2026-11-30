@@ -8,8 +8,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":137264,"/size":194,"@id":"?WaitForVBlankOrObjects@CDXGIOutput@@UEAAJIPEBQEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":31976,"/size":188,"@id":"?_Reallocate@?$vector@UDISPLAYCONFIG_MODE_INFO@@V?$allocator@UDISPLAYCONFIG_MODE_INFO@@@std@@@std@@IEAAX_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":537680,"/size":76,"@id":"AslHardErrorModeRestore"}
-{"/cfg_edges":[],"/instructions":[],"/rva":572512,"/size":445,"@id":"AslpFileLargeGetCrcChecksum"}
-{"/cfg_edges":[],"/instructions":[],"/rva":612540,"/size":648,"@id":"SdbpCheckAttribute"}
-{"/cfg_edges":[],"/instructions":[],"/rva":584892,"/size":276,"@id":"SdbpRetainLocalDBEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":572516,"/size":445,"@id":"AslpFileLargeGetCrcChecksum"}
+{"/cfg_edges":[],"/instructions":[],"/rva":612556,"/size":648,"@id":"SdbpCheckAttribute"}
+{"/cfg_edges":[],"/instructions":[],"/rva":584896,"/size":288,"@id":"SdbpRetainLocalDBEntry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":165950,"/size":18,"@id":"__imp_load_CoInitializeEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":360246,"/size":12,"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIFactory7>::SetPrivateDataHelper'::`1'::dtor$0"}

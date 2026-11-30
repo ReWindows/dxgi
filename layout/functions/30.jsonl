@@ -2,8 +2,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":133824,"/size":44,"@id":"??_E?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@UEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":28348,"/size":252,"@id":"?InsertNotificationRecord@NotificationRegistry@@AEAAJPEAUNotificationRecord@1@_NAEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":439920,"/size":28,"@id":"?QueryInterface@CPublicUseCountWatcher@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":565420,"/size":292,"@id":"AslpFileGetPeExportNameExeWrapper"}
-{"/cfg_edges":[],"/instructions":[],"/rva":588024,"/size":176,"@id":"SdbQueryDataEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":565424,"/size":292,"@id":"AslpFileGetPeExportNameExeWrapper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":588040,"/size":176,"@id":"SdbQueryDataEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":161904,"/size":18,"@id":"__imp_load_SetWindowDisplayAffinity"}
 {"/cfg_edges":[],"/instructions":[],"/rva":200512,"/size":12,"@id":"`ATL::CComObject<CDXGIAdapter>::CreateInstance'::`1'::dtor$4"}
 {"/cfg_edges":[],"/instructions":[],"/rva":196178,"/size":12,"@id":"`CDXGIFactory::CreateSwapChainImpl'::`1'::dtor$3"}

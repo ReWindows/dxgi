@@ -16,7 +16,7 @@
 {"/rva":861496,"/size":0,"/vaddr":6443312440,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_DXGI_eFSE_Enablement_Policy@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_eFSE_Enablement_Policy@@@details@3@XZ@4V453@A"}
 {"/procedure_size":834,"/rva":46704,"/size":834,"/vaddr":6442497648,"@id":"CModule::QueryMaximizedWindowedFullscreen"}
 {"/rva":847464,"/size":0,"/vaddr":6443298408,"@id":"HotPatchSpareGlobal11"}
-{"/rva":595884,"/size":244,"/vaddr":6443046828,"@id":"SdbpCheckMatchingWildcardRegistryEntry"}
+{"/rva":595900,"/size":244,"/vaddr":6443046844,"@id":"SdbpCheckMatchingWildcardRegistryEntry"}
 {"/rva":707432,"/size":0,"/vaddr":6443158376,"@id":"WNF_DX_MODE_CHANGE_NOTIFICATION"}
 {"/procedure_size":19,"/rva":490118,"/size":19,"/vaddr":6442941062,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$6"}
 {"/procedure_size":12,"/rva":409098,"/size":12,"/vaddr":6442860042,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGIIndirectSwapChain>::SetPrivateDataHelper'::`1'::dtor$2"}

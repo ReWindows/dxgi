@@ -14,7 +14,7 @@
 {"/rva":652096,"/size":0,"/vaddr":6443103040,"@id":"?_entries@?1??_GetEntries@CDXGIHMDEmulatedOutput@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B"}
 {"/rva":643952,"/size":0,"/vaddr":6443094896,"@id":"?_entries@?1??_GetEntries@CDXGIOutput@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B"}
 {"/rva":861336,"/size":0,"/vaddr":6443312280,"@id":"?s_fModuleValid@?1??GetCurrentModuleName@details@wil@@YAPEBDXZ@4_NC"}
-{"/rva":563656,"/size":416,"/vaddr":6443014600,"@id":"AslpFileGetHeaderAttributesNE"}
+{"/rva":563660,"/size":416,"/vaddr":6443014604,"@id":"AslpFileGetHeaderAttributesNE"}
 {"/procedure_size":258,"/rva":14320,"/size":258,"/vaddr":6442465264,"@id":"CDXGIOutput::FillModeDescFromDesktopWithKernel"}
 {"/procedure_size":336,"/rva":130192,"/size":336,"/vaddr":6442581136,"@id":"CDXGISwapChain::GetDesc"}
 {"/rva":659672,"/size":0,"/vaddr":6443110616,"@id":"__imp_memset"}

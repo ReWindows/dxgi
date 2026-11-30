@@ -20,7 +20,7 @@
 {"/rva":132608,"/size":0,"/vaddr":6442583552,"@id":"?Unmap@CD3D12Resource@@UEAAJXZ"}
 {"/rva":294000,"/size":36,"/vaddr":6442744944,"@id":"?__move@?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAAXPEAV?$__base@$$A6A_NPEAX_K01I@Z@23@@Z"}
 {"/rva":844432,"/size":0,"/vaddr":6443295376,"@id":"?data@?$_CComChainData@V?$CDXGIUseCountedDeviceSubObjectImpl@UIDXGIIndirectSwapChain@@@@VCDXGIIndirectSwapChain@@@ATL@@2U_ATL_CHAINDATA@2@A"}
-{"/rva":568348,"/size":528,"/vaddr":6443019292,"@id":"AslpFileMakeStringVersionAttributes"}
+{"/rva":568352,"/size":528,"/vaddr":6443019296,"@id":"AslpFileMakeStringVersionAttributes"}
 {"/rva":177172,"/size":555,"/vaddr":6442628116,"@id":"AslpFileQueryExportName_Mn"}
 {"/rva":667872,"/size":0,"/vaddr":6443118816,"@id":"_GUID_b898d4fd_b5b3_4ffc_8694_0259864ffcf8"}
 {"/rva":659600,"/size":0,"/vaddr":6443110544,"@id":"__imp_??1type_info@@UEAA@XZ"}

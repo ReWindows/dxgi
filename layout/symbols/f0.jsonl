@@ -16,7 +16,7 @@
 {"/rva":844384,"/size":0,"/vaddr":6443295328,"@id":"?data@?$_CComChainData@VCDXGIOutput@@VCDXGIHMDEmulatedOutput@@@ATL@@2U_ATL_CHAINDATA@2@A"}
 {"/rva":719448,"/size":0,"/vaddr":6443170392,"@id":"IDXGIOutput_GetGammaControl_Start"}
 {"/rva":382352,"/size":296,"/vaddr":6442833296,"@id":"McGenControlCallbackV2"}
-{"/rva":608236,"/size":176,"/vaddr":6443059180,"@id":"SdbFindFirstTagRef"}
+{"/rva":608252,"/size":176,"/vaddr":6443059196,"@id":"SdbFindFirstTagRef"}
 {"/rva":657992,"/size":0,"/vaddr":6443108936,"@id":"__imp_OutputDebugStringW"}
 {"/rva":677536,"/size":0,"/vaddr":6443128480,"@id":"__sz_api_ms_win_security_sddl_l1_1_0_dll"}
 {"/procedure_size":12,"/rva":202892,"/size":12,"/vaddr":6442653836,"@id":"`CDXGIIUnknownNotifier<void,CDXGIOutput>::New'::`1'::dtor$0"}

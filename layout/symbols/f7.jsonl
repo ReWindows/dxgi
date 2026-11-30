@@ -18,7 +18,7 @@
 {"/rva":184368,"/size":16,"/vaddr":6442635312,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@WFI@EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":476696,"/size":316,"/vaddr":6442927640,"@id":"?_Eqrange@?$_Tree@V?$_Tmap_traits@U?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@U?$less@U?$pair@U_LUID@@_K@std@@@2@V?$allocator@U?$pair@$$CBU?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@@std@@@2@$0A@@std@@@std@@IEAA?AU?$pair@V?$_Tree_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBU?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@@std@@@std@@@std@@@std@@V12@@2@AEBU?$pair@U_LUID@@_K@2@@Z"}
 {"/rva":553600,"/size":508,"/vaddr":6443004544,"@id":"AslpPathWildcardMakeLeaves"}
-{"/rva":609732,"/size":140,"/vaddr":6443060676,"@id":"SdbGetNextChild"}
+{"/rva":609748,"/size":140,"/vaddr":6443060692,"@id":"SdbGetNextChild"}
 {"/rva":659392,"/size":0,"/vaddr":6443110336,"@id":"__imp_??0exception@@QEAA@AEBQEBDH@Z"}
 {"/rva":659208,"/size":0,"/vaddr":6443110152,"@id":"__imp_GetLengthSid"}
 {"/rva":659720,"/size":0,"/vaddr":6443110664,"@id":"__imp_free"}

@@ -11,7 +11,7 @@
 {"/rva":131860,"/size":88,"/vaddr":6442582804,"@id":"?MaximizedWindowedSwapEffectTransition@CModule@@QEBA_NAEBUSAdapterDesc@@_N@Z"}
 {"/rva":462656,"/size":208,"/vaddr":6442913600,"@id":"?RegisterOcclusionStatusWindow@CDXGIFactory@@UEAAJPEAUHWND__@@IPEAK@Z"}
 {"/rva":508196,"/size":200,"/vaddr":6442959140,"@id":"?WaitWorker@@YAXPEAVCRegistryWatcher@@PEAU_TP_WAIT@@@Z"}
-{"/rva":570916,"/size":180,"/vaddr":6443021860,"@id":"AslpFileVerStringBlockGetValue"}
+{"/rva":570920,"/size":180,"/vaddr":6443021864,"@id":"AslpFileVerStringBlockGetValue"}
 {"/rva":659712,"/size":0,"/vaddr":6443110656,"@id":"__imp_??0exception@@QEAA@AEBQEBD@Z"}
 {"/rva":164952,"/size":139,"/vaddr":6442615896,"@id":"__imp_load_ConvertStringSecurityDescriptorToSecurityDescriptorW"}
 {"/procedure_size":27,"/rva":203499,"/size":27,"/vaddr":6442654443,"@id":"`CDXGISwapChain::CCreateFullscreenSentinel::~CCreateFullscreenSentinel'::`1'::catch$2"}

@@ -6,6 +6,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":499776,"/size":32,"@id":"?GetMultiplaneOverlayGroupCaps@CD3D12Device@@UEAAJIIPEAUDXGI_INTERNAL_MULTIPLANE_OVERLAY_GROUP_CAPS@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":184816,"/size":16,"@id":"?Release@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WGI@EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":173008,"/size":28,"@id":"?__private_IsEnabledPreCheck@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_DxDb_Reparenting_Custom@@@details@wil@@QEAA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":569133,"/size":40,"@id":"AslpFileQuery16BitDescription$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":569137,"/size":40,"@id":"AslpFileQuery16BitDescription$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":202080,"/size":12,"@id":"`CDXGISwapChain::PresentImpl'::`1'::dtor$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":462550,"/size":12,"@id":"`StereoModuleData::IsStereoEnabledInternal'::`1'::dtor$0"}

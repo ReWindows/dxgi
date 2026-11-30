@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":448000,"/size":52,"@id":"?SetPreviousBackBufferInitialized@CDXGISwapChain@@IEAAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":465040,"/size":156,"@id":"?VideoMemoryBudgetCallback@@YAJU_WNF_STATE_NAME@@KPEAU_WNF_TYPE_ID@@PEAXPEBXK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":294816,"/size":32,"@id":"?equivalent@error_category@std@@UEBA_NAEBVerror_code@2@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":596904,"/size":44,"@id":"SdbpCheckRuntimePlatformImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":596920,"/size":44,"@id":"SdbpCheckRuntimePlatformImpl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":399705,"/size":40,"@id":"`CDXGIFactory::EnumAdapterByGpuPreference'::`1'::catch$3"}
 {"/cfg_edges":[],"/instructions":[],"/rva":360258,"/size":12,"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIFactory7>::SetPrivateDataHelper'::`1'::dtor$6"}
 {"/cfg_edges":[],"/instructions":[],"/rva":345795,"/size":12,"@id":"`CDXGIOutput::FillModeDescFromDesktopWithQDC'::`1'::dtor$1"}

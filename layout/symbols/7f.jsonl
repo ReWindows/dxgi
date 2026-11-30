@@ -18,7 +18,7 @@
 {"/rva":858584,"/size":0,"/vaddr":6443309528,"@id":"?g_DXGKernel@@3VCDXGKernelEnumeration@@A"}
 {"/rva":855472,"/size":0,"/vaddr":6443306416,"@id":"?g_Telemetry@@3VCDXGITelemetryHelper@@A"}
 {"/rva":860976,"/size":0,"/vaddr":6443311920,"@id":"?g_pfnDllShutdownInProgress@details@wil@@3P6AEXZEA"}
-{"/procedure_size":40,"/rva":569133,"/size":40,"/vaddr":6443020077,"@id":"AslpFileQuery16BitDescription$filt$0"}
+{"/procedure_size":40,"/rva":569137,"/size":40,"/vaddr":6443020081,"@id":"AslpFileQuery16BitDescription$filt$0"}
 {"/rva":678704,"/size":0,"/vaddr":6443129648,"@id":"IDXGISwapChain_GetFrameStatistics_Stop"}
 {"/rva":719960,"/size":0,"/vaddr":6443170904,"@id":"IDXGISwapChain_GetFullscreenState_Stop"}
 {"/rva":728192,"/size":0,"/vaddr":6443179136,"@id":"_GUID_6007896c_3244_4afd_bf18_a6d3beda5023"}

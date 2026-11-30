@@ -11,7 +11,7 @@
 {"/rva":379240,"/size":0,"/vaddr":6442830184,"@id":"?_Reallocate@?$vector@PEAVCDXGIFactory@@V?$allocator@PEAVCDXGIFactory@@@std@@@std@@IEAAX_K@Z"}
 {"/rva":294244,"/size":56,"/vaddr":6442745188,"@id":"?assign@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAAEAV12@PEBD@Z"}
 {"/rva":176428,"/size":696,"/vaddr":6442627372,"@id":"AslpFileGetVersionBlockImageOnly"}
-{"/rva":615060,"/size":1252,"/vaddr":6443066004,"@id":"SdbpEnumUserSdb"}
+{"/rva":615076,"/size":1252,"/vaddr":6443066020,"@id":"SdbpEnumUserSdb"}
 {"/rva":707384,"/size":0,"/vaddr":6443158328,"@id":"WNF_DX_STEREO_CONFIG"}
 {"/rva":821936,"/size":0,"/vaddr":6443272880,"@id":"_TI3?AVlength_error@std@@"}
 {"/rva":660024,"/size":0,"/vaddr":6443110968,"@id":"__imp_RtlFreeUnicodeString"}

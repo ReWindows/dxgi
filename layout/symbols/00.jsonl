@@ -15,7 +15,7 @@
 {"/procedure_size":1236,"/rva":143416,"/size":1236,"/vaddr":6442594360,"@id":"CDXGISwapChain::ScenarioEnterOrLeaveFullscreen"}
 {"/procedure_size":18,"/rva":108104,"/size":18,"/vaddr":6442559048,"@id":"DXGIThrowFailure"}
 {"/rva":719848,"/size":0,"/vaddr":6443170792,"@id":"EventSetFullscreenStateStart"}
-{"/rva":598868,"/size":804,"/vaddr":6443049812,"@id":"SdbpGetRegistryMatchingAttributes"}
+{"/rva":598884,"/size":804,"/vaddr":6443049828,"@id":"SdbpGetRegistryMatchingAttributes"}
 {"/rva":668136,"/size":0,"/vaddr":6443119080,"@id":"_GUID_9b7e4a01_342c_4106_a19f_4f2704f689f0"}
 {"/rva":679976,"/size":0,"/vaddr":6443130920,"@id":"_GUID_a2a9f815_4778_40d1_b179_d5d3a1a5f1bc"}
 {"/rva":847160,"/size":0,"/vaddr":6443298104,"@id":"__hmod__api_ms_win_core_winrt_l1_1_0_dll"}

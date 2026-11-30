@@ -13,10 +13,10 @@
 {"/rva":184896,"/size":16,"/vaddr":6442635840,"@id":"?Release@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@W7EAAKXZ"}
 {"/rva":844528,"/size":0,"/vaddr":6443295472,"@id":"?__hInner@?1???0StaticHandle@DirectXDatabaseHelperLogging@@QEAA@XZ@4U_tlgProvider_t@@A"}
 {"/procedure_size":298,"/rva":129328,"/size":298,"/vaddr":6442580272,"@id":"ATL::CComObject<CDXGIOutput>::QueryInterface"}
-{"/rva":573004,"/size":580,"/vaddr":6443023948,"@id":"AslpFileLargeMapCreate"}
+{"/rva":573008,"/size":580,"/vaddr":6443023952,"@id":"AslpFileLargeMapCreate"}
 {"/procedure_size":150,"/rva":153408,"/size":150,"/vaddr":6442604352,"@id":"CDXGIOutput::IsIndependentFlipSupported"}
 {"/procedure_size":47,"/rva":16624,"/size":47,"/vaddr":6442467568,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,`CDXGISwapChain::GetMaximumFrameLatency'::`2'::SAPIETWHelper>::operator="}
-{"/rva":583244,"/size":140,"/vaddr":6443034188,"@id":"SdbpCloseLocalDatabaseEx"}
+{"/rva":583248,"/size":140,"/vaddr":6443034192,"@id":"SdbpCloseLocalDatabaseEx"}
 {"/procedure_size":98,"/rva":104856,"/size":98,"/vaddr":6442555800,"@id":"UpgradeBufferCount"}
 {"/rva":724176,"/size":0,"/vaddr":6443175120,"@id":"_GUID_713f394e_92ca_47e7_ab81_1159c2791e54"}
 {"/rva":518944,"/size":156,"/vaddr":6442969888,"@id":"_tlgWriteTransfer_EventWriteTransfer"}

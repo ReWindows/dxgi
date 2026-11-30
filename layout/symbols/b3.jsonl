@@ -20,7 +20,7 @@
 {"/rva":478876,"/size":147,"/vaddr":6442929820,"@id":"?resize@?$vector@V?$CComPtr@UIDXGIResource@@@ATL@@V?$allocator@V?$CComPtr@UIDXGIResource@@@ATL@@@std@@@std@@QEAAX_K@Z"}
 {"/rva":543028,"/size":152,"/vaddr":6442993972,"@id":"AslStringSearchA"}
 {"/procedure_size":47,"/rva":141900,"/size":47,"/vaddr":6442592844,"@id":"CETWEvent_IDXGISwapChain_ResizeBuffers::~CETWEvent_IDXGISwapChain_ResizeBuffers"}
-{"/rva":597084,"/size":720,"/vaddr":6443048028,"@id":"SdbpCreateSearchDBContext"}
+{"/rva":597100,"/size":720,"/vaddr":6443048044,"@id":"SdbpCreateSearchDBContext"}
 {"/rva":658816,"/size":0,"/vaddr":6443109760,"@id":"__imp_CreateSemaphoreExW"}
 {"/rva":658248,"/size":0,"/vaddr":6443109192,"@id":"__imp_GetProcessHeap"}
 {"/rva":659496,"/size":0,"/vaddr":6443110440,"@id":"__imp_wcsstr"}

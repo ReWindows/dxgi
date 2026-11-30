@@ -9,7 +9,7 @@
 {"/rva":505872,"/size":246,"/vaddr":6442956816,"@id":"?WaitForFence@CD3D12Device@@UEAAJPEAUIDXGIFenceInternal@@_KI@Z"}
 {"/procedure_size":51,"/rva":13992,"/size":51,"/vaddr":6442464936,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,Valid<2289696773>,Valid<2289696779>,Valid<2289696772>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,DXGIContractHrBase>::operator long"}
 {"/rva":667760,"/size":0,"/vaddr":6443118704,"@id":"DXGIEtwProviderGuid"}
-{"/rva":585344,"/size":116,"/vaddr":6443036288,"@id":"SdbGetBinaryTagData"}
+{"/rva":585360,"/size":116,"/vaddr":6443036304,"@id":"SdbGetBinaryTagData"}
 {"/rva":681032,"/size":0,"/vaddr":6443131976,"@id":"_GUID_8b4f173b_2fea_4b80_8f58_4307191ab95d"}
 {"/rva":823872,"/size":0,"/vaddr":6443274816,"@id":"__DELAY_IMPORT_DESCRIPTOR_dcomp_dll"}
 {"/rva":162784,"/size":139,"/vaddr":6442613728,"@id":"__imp_load_GetWindowCompositionAttribute"}

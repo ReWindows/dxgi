@@ -18,10 +18,10 @@
 {"/rva":539956,"/size":128,"/vaddr":6442990900,"@id":"AslRegistryGetUInt32"}
 {"/procedure_size":2400,"/rva":6768,"/size":2400,"/vaddr":6442457712,"@id":"CDXGISwapChain::FlipPresentToDWM"}
 {"/procedure_size":155,"/rva":122904,"/size":155,"/vaddr":6442573848,"@id":"DXCapture::IsCaptureEnabled<long __cdecl(_GUID const &,void * *)>"}
-{"/rva":592512,"/size":960,"/vaddr":6443043456,"@id":"SdbpCheckMatchingRegistryValue"}
-{"/rva":596948,"/size":136,"/vaddr":6443047892,"@id":"SdbpCheckRuntimePlatformV2Impl"}
-{"/rva":579736,"/size":236,"/vaddr":6443030680,"@id":"SdbpGetPermLayerKeysWithSignature"}
-{"/rva":587148,"/size":96,"/vaddr":6443038092,"@id":"SdbpGetTagHeadSize"}
+{"/rva":592528,"/size":960,"/vaddr":6443043472,"@id":"SdbpCheckMatchingRegistryValue"}
+{"/rva":596964,"/size":136,"/vaddr":6443047908,"@id":"SdbpCheckRuntimePlatformV2Impl"}
+{"/rva":579740,"/size":236,"/vaddr":6443030684,"@id":"SdbpGetPermLayerKeysWithSignature"}
+{"/rva":587164,"/size":96,"/vaddr":6443038108,"@id":"SdbpGetTagHeadSize"}
 {"/rva":518768,"/size":176,"/vaddr":6442969712,"@id":"TraceLoggingRegisterEx_EventRegister_EventSetInformation"}
 {"/rva":830624,"/size":0,"/vaddr":6443281568,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processenvironment-l1-1-0"}
 {"/rva":897984,"/size":0,"/vaddr":6443348928,"@id":"__imp_GetWindowDisplayAffinity"}

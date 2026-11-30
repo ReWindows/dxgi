@@ -15,10 +15,10 @@
 {"/rva":30360,"/size":72,"/vaddr":6442481304,"@id":"?GetStereoConfigDefaultValue@@YAIXZ"}
 {"/rva":381636,"/size":220,"/vaddr":6442832580,"@id":"?find@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEBA_KPEBD_K1@Z"}
 {"/rva":855552,"/size":0,"/vaddr":6443306496,"@id":"?g_Module@@3VCModule@@A"}
-{"/rva":571096,"/size":140,"/vaddr":6443022040,"@id":"AslpHasStarForceWrapper"}
+{"/rva":571100,"/size":140,"/vaddr":6443022044,"@id":"AslpHasStarForceWrapper"}
 {"/procedure_size":335,"/rva":104348,"/size":335,"/vaddr":6442555292,"@id":"CDXGISwapChain::PresentFullscreenFlip"}
 {"/rva":536600,"/size":136,"/vaddr":6442987544,"@id":"RtlStringCchCatW"}
-{"/rva":620952,"/size":504,"/vaddr":6443071896,"@id":"SdbpFindFirstIndexedWildCardTag"}
+{"/rva":620968,"/size":504,"/vaddr":6443071912,"@id":"SdbpFindFirstIndexedWildCardTag"}
 {"/rva":723024,"/size":0,"/vaddr":6443173968,"@id":"_GUID_2c4eef28_1bc0_4736_b7dd_b62692f9bd67"}
 {"/rva":668264,"/size":0,"/vaddr":6443119208,"@id":"_GUID_f69f223b_45d3_4aa0_98c8_c40c2b231029"}
 {"/rva":847152,"/size":0,"/vaddr":6443298096,"@id":"__hmod__api_ms_win_rtcore_ntuser_private_l1_1_7_dll"}

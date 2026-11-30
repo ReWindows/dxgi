@@ -17,5 +17,5 @@
 {"/rva":543180,"/size":156,"/vaddr":6442994124,"@id":"AslStringSearchW"}
 {"/procedure_size":140,"/rva":19760,"/size":140,"/vaddr":6442470704,"@id":"CDXGISwapChain::SetRotation"}
 {"/rva":720392,"/size":0,"/vaddr":6443171336,"@id":"IDXGISwapChainPartner_SetColorSpace_Start"}
-{"/rva":616960,"/size":384,"/vaddr":6443067904,"@id":"SdbpGetPathAppPatchPreRS3"}
+{"/rva":616976,"/size":384,"/vaddr":6443067920,"@id":"SdbpGetPathAppPatchPreRS3"}
 {"/procedure_size":86,"/rva":4416,"/size":86,"/vaddr":6442455360,"@id":"wil::details::`dynamic initializer for 'g_header_init_WilInitialize_ResultMacros_DesktopOrSystem''"}

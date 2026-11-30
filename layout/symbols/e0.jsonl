@@ -12,7 +12,7 @@
 {"/rva":33372,"/size":0,"/vaddr":6442484316,"@id":"?_Erase@?$_Tree@V?$_Tmap_traits@U_LUID@@_NU?$less@U_LUID@@@std@@V?$allocator@U?$pair@$$CBU_LUID@@_N@std@@@3@$0A@@std@@@std@@IEAAXPEAU?$_Tree_node@U?$pair@$$CBU_LUID@@_N@std@@PEAX@2@@Z"}
 {"/rva":125284,"/size":56,"/vaddr":6442576228,"@id":"?wil_details_GetNtDllModuleHandle@@YAPEAUHINSTANCE__@@XZ"}
 {"/procedure_size":151,"/rva":128480,"/size":151,"/vaddr":6442579424,"@id":"CDXGIAdapter::OpenKernelHandle"}
-{"/rva":622580,"/size":204,"/vaddr":6443073524,"@id":"SdbGetEntryFlags"}
+{"/rva":622596,"/size":204,"/vaddr":6443073540,"@id":"SdbGetEntryFlags"}
 {"/rva":719240,"/size":0,"/vaddr":6443170184,"@id":"_GUID_30d5a829_7fa4_4026_83bb_d75bae4ea99e"}
 {"/rva":659024,"/size":0,"/vaddr":6443109968,"@id":"__imp_CloseThreadpoolTimer"}
 {"/rva":659640,"/size":0,"/vaddr":6443110584,"@id":"__imp__XcptFilter"}

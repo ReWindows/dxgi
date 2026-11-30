@@ -20,8 +20,8 @@
 {"/rva":859640,"/size":0,"/vaddr":6443310584,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_DXGI_eFSE_OnByDefaultWithPromotion@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_eFSE_OnByDefaultWithPromotion@@@details@3@XZ@4V453@A"}
 {"/rva":174952,"/size":180,"/vaddr":6442625896,"@id":"AslpFileGetExeWrapperAttribute"}
 {"/procedure_size":50,"/rva":13776,"/size":50,"/vaddr":6442464720,"@id":"CMTUseCountedObject<CDXGISwapChainApplicationClass>::AddRef"}
-{"/rva":583972,"/size":76,"/vaddr":6443034916,"@id":"SdbpGetSdbFileFromInitSdbFlags"}
-{"/rva":619088,"/size":32,"/vaddr":6443070032,"@id":"SdbpUserSDBLookupCompareEntries"}
+{"/rva":583976,"/size":76,"/vaddr":6443034920,"@id":"SdbpGetSdbFileFromInitSdbFlags"}
+{"/rva":619104,"/size":32,"/vaddr":6443070048,"@id":"SdbpUserSDBLookupCompareEntries"}
 {"/rva":658688,"/size":0,"/vaddr":6443109632,"@id":"__imp_lstrcmpiW"}
 {"/procedure_size":12,"/rva":442244,"/size":12,"/vaddr":6442893188,"@id":"`CDXGISwapChain::ReleaseUseBuffer'::`1'::dtor$0"}
 {"/procedure_size":12,"/rva":384779,"/size":12,"/vaddr":6442835723,"@id":"`std::_Med3<SAdapterDesc *>'::`1'::dtor$2"}

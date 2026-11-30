@@ -5,8 +5,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":414848,"/size":144,"@id":"?AcquireBufferDecode@CDXGISwapChain@@QEAAJI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":357616,"/size":281,"@id":"?ModifyGammaControl@CDXGIOutput@@UEAAJPEBUDXGI_RGB@@0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":463168,"/size":176,"@id":"?RegisterStereoStatusWindow@CDXGIFactory@@UEAAJPEAUHWND__@@IPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":567883,"/size":40,"@id":"AslpFileHasActiveMarkWrapper$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":571992,"/size":230,"@id":"AslpFileLargeGetChecksum"}
+{"/cfg_edges":[],"/instructions":[],"/rva":567887,"/size":40,"@id":"AslpFileHasActiveMarkWrapper$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":571996,"/size":230,"@id":"AslpFileLargeGetChecksum"}
 {"/cfg_edges":[],"/instructions":[],"/rva":156272,"/size":376,"@id":"__report_gsfailure"}
 {"/cfg_edges":[],"/instructions":[],"/rva":158026,"/size":12,"@id":"_lock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":198552,"/size":77,"@id":"`CDXGIFactory::MakeWindowAssociation'::`1'::catch$9"}

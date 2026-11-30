@@ -29,7 +29,7 @@
 {"/procedure_size":639,"/rva":40200,"/size":639,"/vaddr":6442491144,"@id":"CDXGIFactory::FinalRelease"}
 {"/procedure_size":370,"/rva":32864,"/size":370,"/vaddr":6442483808,"@id":"CLazyModule::~CLazyModule"}
 {"/rva":461280,"/size":464,"/vaddr":6442912224,"@id":"McTemplateU0ppqqqqqqqqqqqqqqqqq_EtwEventWriteTransfer"}
-{"/rva":576984,"/size":252,"/vaddr":6443027928,"@id":"SdbQueryGetExtraFlags"}
+{"/rva":576988,"/size":252,"/vaddr":6443027932,"@id":"SdbQueryGetExtraFlags"}
 {"/rva":157648,"/size":96,"/vaddr":6442608592,"@id":"_IsNonwritableInCurrentImage"}
 {"/rva":830544,"/size":0,"/vaddr":6443281488,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-psapi-l1-1-0"}
 {"/procedure_size":37,"/rva":314725,"/size":37,"/vaddr":6442765669,"@id":"`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC1>'::`1'::catch$4"}

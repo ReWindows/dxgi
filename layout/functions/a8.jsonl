@@ -11,7 +11,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":123820,"/size":50,"@id":"?WilApi_GetFeatureVariant@details@wil@@YAIIW4FEATURE_CHANGE_TIME@@PEAIPEAH2@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":534988,"/size":336,"@id":"AslEnvGetSystem32DirPathBuf"}
 {"/cfg_edges":[],"/instructions":[],"/rva":538348,"/size":188,"@id":"AslRegistryEnumKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":564772,"/size":205,"@id":"AslpFileGetImageNtHeader"}
+{"/cfg_edges":[],"/instructions":[],"/rva":564776,"/size":205,"@id":"AslpFileGetImageNtHeader"}
 {"/cfg_edges":[],"/instructions":[],"/rva":196214,"/size":47,"@id":"`CDXGISwapChain::HybridInfo::HybridInfo'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":436846,"/size":12,"@id":"`CDXGISwapChain::PrepareWindowedBltPresent'::`1'::dtor$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":369727,"/size":12,"@id":"`CLazyModule::ETWRundown'::`1'::dtor$3"}

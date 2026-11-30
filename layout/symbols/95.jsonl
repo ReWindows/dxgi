@@ -11,9 +11,9 @@
 {"/rva":517144,"/size":132,"/vaddr":6442968088,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_DList_Reparenting_Decision@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
 {"/rva":463872,"/size":256,"/vaddr":6442914816,"@id":"?SetStereoEnabled@CDXGIFactory@@UEAAXH@Z"}
 {"/rva":132816,"/size":0,"/vaddr":6442583760,"@id":"?_GetEntries@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGIFactory7@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ"}
-{"/rva":573704,"/size":64,"/vaddr":6443024648,"@id":"AslpFilePartialViewFree"}
+{"/rva":573708,"/size":64,"/vaddr":6443024652,"@id":"AslpFilePartialViewFree"}
 {"/rva":720200,"/size":0,"/vaddr":6443171144,"@id":"IDXGIFactory_EnumAdapters_Start"}
-{"/rva":576260,"/size":160,"/vaddr":6443027204,"@id":"SdbGetMatchingPackage"}
+{"/rva":576264,"/size":160,"/vaddr":6443027208,"@id":"SdbGetMatchingPackage"}
 {"/rva":847248,"/size":0,"/vaddr":6443298192,"@id":"__hmod__ext_ms_win_dwmapidxgi_ext_l1_1_1_dll"}
 {"/rva":897960,"/size":0,"/vaddr":6443348904,"@id":"__imp_CreateWindowExA"}
 {"/rva":158759,"/size":139,"/vaddr":6442609703,"@id":"__imp_load_SetRect"}

@@ -15,7 +15,7 @@
 {"/rva":547220,"/size":68,"/vaddr":6442998164,"@id":"AslPathWildcardFindClose"}
 {"/procedure_size":110,"/rva":70800,"/size":110,"/vaddr":6442521744,"@id":"CDXGIFactory::QIFactory"}
 {"/rva":192412,"/size":792,"/vaddr":6442643356,"@id":"QueryIHVDListAnswer"}
-{"/rva":611128,"/size":160,"/vaddr":6443062072,"@id":"SdbpGetNextTagId"}
+{"/rva":611144,"/size":160,"/vaddr":6443062088,"@id":"SdbpGetNextTagId"}
 {"/rva":728640,"/size":0,"/vaddr":6443179584,"@id":"_GUID_5b160d0f_ac1b_4185_8ba8_b3ae42a5a455"}
 {"/rva":659824,"/size":0,"/vaddr":6443110768,"@id":"__imp_RtlpEnsureBufferSize"}
 {"/rva":160752,"/size":18,"/vaddr":6442611696,"@id":"__imp_load_GetRegionData"}

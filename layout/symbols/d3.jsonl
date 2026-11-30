@@ -13,7 +13,7 @@
 {"/rva":133040,"/size":0,"/vaddr":6442583984,"@id":"?LUCCompleteLayerConstruction@?$CUseCountedObject@VCD3D12Fence@@@@UEAAJXZ"}
 {"/rva":185264,"/size":16,"/vaddr":6442636208,"@id":"?QueryInterface@?$TComObject@VCD3D12Device@@@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":132848,"/size":16,"/vaddr":6442583792,"@id":"?_GetEntries@?$CDXGIResourceImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput6@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ"}
-{"/rva":567572,"/size":311,"/vaddr":6443018516,"@id":"AslpFileHasActiveMarkWrapper"}
+{"/rva":567576,"/size":311,"/vaddr":6443018520,"@id":"AslpFileHasActiveMarkWrapper"}
 {"/rva":719576,"/size":0,"/vaddr":6443170520,"@id":"EventCheckMultiplaneOverlaySupportStart"}
 {"/rva":133040,"/size":0,"/vaddr":6442583984,"@id":"PIXBeginCapture"}
 {"/rva":823200,"/size":0,"/vaddr":6443274144,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntuser_window_l1_1_1_dll"}

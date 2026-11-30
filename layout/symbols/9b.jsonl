@@ -22,7 +22,7 @@
 {"/rva":719032,"/size":0,"/vaddr":6443169976,"@id":"IDXGISwapChainPartner_SetPresentDuration_Stop"}
 {"/rva":719768,"/size":0,"/vaddr":6443170712,"@id":"IDXGISwapChain_GetMatrixTransform_Start"}
 {"/rva":313324,"/size":100,"/vaddr":6442764268,"@id":"McGenEventWrite_EtwEventWriteTransfer"}
-{"/rva":610772,"/size":356,"/vaddr":6443061716,"@id":"SdbpCreateSearchPathPartsFromPath"}
+{"/rva":610788,"/size":356,"/vaddr":6443061732,"@id":"SdbpCreateSearchPathPartsFromPath"}
 {"/rva":659544,"/size":0,"/vaddr":6443110488,"@id":"__imp_memmove_s"}
 {"/rva":677488,"/size":0,"/vaddr":6443128432,"@id":"__sz_api_ms_win_gdi_dpiinfo_l1_1_0_dll"}
 {"/procedure_size":12,"/rva":197395,"/size":12,"/vaddr":6442648339,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGISwapChain4>::SetPrivateDataHelper'::`1'::dtor$2"}

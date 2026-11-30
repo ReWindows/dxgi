@@ -5,7 +5,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":181168,"/size":16,"@id":"?Release@?$CComObject@VCDXGIOutput@@@ATL@@W7EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":114656,"/size":32,"@id":"?TakeLock@CLockedFactoryChild@@UEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":16992,"/size":116,"@id":"FindIndex<SAdapterDesc,<lambda_27c641f1d697a3e08ea8a260e8c627cb> >"}
-{"/cfg_edges":[],"/instructions":[],"/rva":578484,"/size":192,"@id":"SdbpCaptureCustomSDBInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":578488,"/size":192,"@id":"SdbpCaptureCustomSDBInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":502337,"/size":12,"@id":"`CD3D12Device::OpenSharedResource'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":352324,"/size":34,"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::catch$18"}
 {"/cfg_edges":[],"/instructions":[],"/rva":420936,"/size":12,"@id":"`CDXGISwapChain::CreateHybridFSSurfaces'::`1'::dtor$0"}

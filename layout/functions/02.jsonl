@@ -10,7 +10,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":13840,"/size":59,"@id":"?QIDecode@CDXGISwapChain@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":114144,"/size":96,"@id":"?Release@CPublicUseCountWatcher@@UEAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":18452,"/size":172,"@id":"?ValidateSwapChainSource@CDXGIFactory@@QEAAJPEAUIUnknown@@PEAUSWAP_CHAIN_CREATION_SOURCE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":609116,"/size":248,"@id":"SdbCloseDatabaseRead"}
+{"/cfg_edges":[],"/instructions":[],"/rva":609132,"/size":248,"@id":"SdbCloseDatabaseRead"}
 {"/cfg_edges":[],"/instructions":[],"/rva":180628,"/size":146,"@id":"__GSHandlerCheck_SEH"}
 {"/cfg_edges":[],"/instructions":[],"/rva":159307,"/size":18,"@id":"__imp_load_ChangeDisplaySettingsExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":157520,"/size":9,"@id":"_guard_check_icall_nop"}

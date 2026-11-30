@@ -14,8 +14,8 @@
 {"/rva":548820,"/size":3004,"/vaddr":6442999764,"@id":"AslPathWildcardFindNext"}
 {"/procedure_size":33,"/rva":144660,"/size":33,"/vaddr":6442595604,"@id":"CDXGISwapChain::IsMaximizedWindowedUpgradesEnabled"}
 {"/procedure_size":58,"/rva":413520,"/size":58,"/vaddr":6442864464,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,`CDXGISwapChain::GetLastPresentCount'::`2'::SAPIETWHelper>::operator="}
-{"/rva":573768,"/size":700,"/vaddr":6443024712,"@id":"SdbExeGetExtraFlags"}
-{"/rva":618272,"/size":168,"/vaddr":6443069216,"@id":"SdbpGetPathSystem"}
+{"/rva":573772,"/size":700,"/vaddr":6443024716,"@id":"SdbExeGetExtraFlags"}
+{"/rva":618288,"/size":168,"/vaddr":6443069232,"@id":"SdbpGetPathSystem"}
 {"/procedure_size":118,"/rva":140572,"/size":118,"/vaddr":6442591516,"@id":"StringCchPrintfA"}
 {"/rva":707320,"/size":0,"/vaddr":6443158264,"@id":"_GUID_8a6bb301_7e7e_41f4_a8e0_5b32f7f99b18"}
 {"/rva":680984,"/size":0,"/vaddr":6443131928,"@id":"_GUID_b0b9e70e_59ce_4415_8116_c8c826b1e599"}

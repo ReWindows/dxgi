@@ -15,7 +15,7 @@
 {"/procedure_size":202,"/rva":108292,"/size":202,"/vaddr":6442559236,"@id":"CLazyModule::InsertSwapChain"}
 {"/rva":847368,"/size":0,"/vaddr":6443298312,"@id":"HotPatchSpareGlobal14"}
 {"/rva":122080,"/size":216,"/vaddr":6442573024,"@id":"QueryUserGlobalSettings"}
-{"/rva":598272,"/size":596,"/vaddr":6443049216,"@id":"SdbpGetMatchingTextAttributes"}
+{"/rva":598288,"/size":596,"/vaddr":6443049232,"@id":"SdbpGetMatchingTextAttributes"}
 {"/rva":660568,"/size":0,"/vaddr":6443111512,"@id":"__guard_eh_cont_table"}
 {"/rva":659792,"/size":0,"/vaddr":6443110736,"@id":"__imp_RtlAnsiStringToUnicodeString"}
 {"/rva":677040,"/size":0,"/vaddr":6443127984,"@id":"__sz_api_ms_win_rtcore_ntuser_synch_l1_1_0_dll"}

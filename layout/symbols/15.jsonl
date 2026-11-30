@@ -20,7 +20,7 @@
 {"/rva":67616,"/size":0,"/vaddr":6442518560,"@id":"?_Reallocate@?$vector@U?$pair@PEBUSAdapterDesc@@I@std@@V?$allocator@U?$pair@PEBUSAdapterDesc@@I@std@@@2@@std@@IEAAX_K@Z"}
 {"/procedure_size":59,"/rva":13840,"/size":59,"/vaddr":6442464784,"@id":"CDXGISwapChain::QIDecode"}
 {"/procedure_size":56,"/rva":555272,"/size":56,"/vaddr":6443006216,"@id":"RtlUnicodeStringValidateWorker"}
-{"/rva":593784,"/size":1000,"/vaddr":6443044728,"@id":"SdbpCheckMatchingTextEntry"}
+{"/rva":593800,"/size":1000,"/vaddr":6443044744,"@id":"SdbpCheckMatchingTextEntry"}
 {"/rva":707304,"/size":0,"/vaddr":6443158248,"@id":"_GUID_595e39d1_2724_4663_99b1_da969de28364"}
 {"/rva":846944,"/size":0,"/vaddr":6443297888,"@id":"__hmod__ext_ms_win_gdi_draw_l1_1_0_dll"}
 {"/rva":658416,"/size":0,"/vaddr":6443109360,"@id":"__imp_ExpandEnvironmentStringsW"}

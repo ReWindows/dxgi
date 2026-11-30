@@ -7,7 +7,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":437864,"/size":1910,"@id":"?PresentMultiplaneOverlayInternal@CDXGISwapChain@@QEAAJPEBU?$SPresentArgsCore@UCDXGISwapChainWrapper@@@@W4DXGI_HDR_METADATA_TYPE@@PEBXIPEBU_DXGI_PRESENT_MULTIPLANE_OVERLAY@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":132832,"/size":16,"@id":"?_GetEntries@?$CDXGIResourceImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter4@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4768,"/size":25,"@id":"ATL::`dynamic initializer for '_AtlWinModule''"}
-{"/cfg_edges":[],"/instructions":[],"/rva":587416,"/size":192,"@id":"SdbpReadTagData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":587432,"/size":192,"@id":"SdbpReadTagData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":159253,"/size":18,"@id":"__imp_load_MonitorFromWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":308599,"/size":27,"@id":"`ATL::CComObject<CDXGIHMDEmulatedOutput>::CreateInstance'::`1'::catch$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":200256,"/size":12,"@id":"`CDXGIFactory::EnumAdapterImpl'::`1'::dtor$0"}

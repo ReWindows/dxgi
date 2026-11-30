@@ -13,9 +13,9 @@
 {"/procedure_size":735,"/rva":148072,"/size":735,"/vaddr":6442599016,"@id":"CDXGISwapChain::CreateDriverCompatiblePrimary"}
 {"/rva":721168,"/size":0,"/vaddr":6443172112,"@id":"EventCreateFactory"}
 {"/rva":847400,"/size":0,"/vaddr":6443298344,"@id":"HotPatchSpareGlobal8"}
-{"/rva":571520,"/size":144,"/vaddr":6443022464,"@id":"RtlDownlevelGetNtSystemRoot"}
-{"/rva":574852,"/size":164,"/vaddr":6443025796,"@id":"SdbGetDatabaseGUID"}
-{"/rva":618900,"/size":92,"/vaddr":6443069844,"@id":"SdbpInsertSDBLookupEntry"}
+{"/rva":571524,"/size":144,"/vaddr":6443022468,"@id":"RtlDownlevelGetNtSystemRoot"}
+{"/rva":574856,"/size":164,"/vaddr":6443025800,"@id":"SdbGetDatabaseGUID"}
+{"/rva":618916,"/size":92,"/vaddr":6443069860,"@id":"SdbpInsertSDBLookupEntry"}
 {"/procedure_size":267,"/rva":15288,"/size":267,"/vaddr":6442466232,"@id":"StereoModuleData::Init"}
 {"/rva":830084,"/size":0,"/vaddr":6443281028,"@id":"__IMPORT_DESCRIPTOR_msvcrt"}
 {"/rva":659176,"/size":0,"/vaddr":6443110120,"@id":"__imp_AllocateLocallyUniqueId"}

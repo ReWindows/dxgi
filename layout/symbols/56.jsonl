@@ -20,7 +20,7 @@
 {"/rva":847600,"/size":0,"/vaddr":6443298544,"@id":"?g_wil_details_ntdllModuleHandle@@3PEAUHINSTANCE__@@EA"}
 {"/rva":860784,"/size":0,"/vaddr":6443311728,"@id":"?wrapper@?1??Instance@DirectXDatabaseHelperTelemetry@@KAPEAV2@XZ@4V?$static_lazy@VDirectXDatabaseHelperTelemetry@@@details@wil@@A"}
 {"/rva":719336,"/size":0,"/vaddr":6443170280,"@id":"IDXGISwapChainPartner_PresentBuffer_Start"}
-{"/rva":608840,"/size":276,"/vaddr":6443059784,"@id":"SdbpFindNextNamedTag"}
+{"/rva":608856,"/size":276,"/vaddr":6443059800,"@id":"SdbpFindNextNamedTag"}
 {"/rva":830464,"/size":0,"/vaddr":6443281408,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-sysinfo-l1-1-0"}
 {"/rva":658792,"/size":0,"/vaddr":6443109736,"@id":"__imp_CreateMutexW"}
 {"/rva":898152,"/size":0,"/vaddr":6443349096,"@id":"__imp_SetRectRgn"}

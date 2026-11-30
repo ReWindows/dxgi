@@ -15,9 +15,9 @@
 {"/rva":31976,"/size":188,"/vaddr":6442482920,"@id":"?_Reallocate@?$vector@UDISPLAYCONFIG_MODE_INFO@@V?$allocator@UDISPLAYCONFIG_MODE_INFO@@@std@@@std@@IEAAX_K@Z"}
 {"/rva":861096,"/size":0,"/vaddr":6443312040,"@id":"?g_bCompatStringExists@@3HA"}
 {"/rva":537680,"/size":76,"/vaddr":6442988624,"@id":"AslHardErrorModeRestore"}
-{"/rva":572512,"/size":445,"/vaddr":6443023456,"@id":"AslpFileLargeGetCrcChecksum"}
-{"/rva":612540,"/size":648,"/vaddr":6443063484,"@id":"SdbpCheckAttribute"}
-{"/rva":584892,"/size":276,"/vaddr":6443035836,"@id":"SdbpRetainLocalDBEntry"}
+{"/rva":572516,"/size":445,"/vaddr":6443023460,"@id":"AslpFileLargeGetCrcChecksum"}
+{"/rva":612556,"/size":648,"/vaddr":6443063500,"@id":"SdbpCheckAttribute"}
+{"/rva":584896,"/size":288,"/vaddr":6443035840,"@id":"SdbpRetainLocalDBEntry"}
 {"/rva":724096,"/size":0,"/vaddr":6443175040,"@id":"_GUID_25483823_cd46_4c7d_86ca_47aa95b837bd"}
 {"/rva":898296,"/size":0,"/vaddr":6443349240,"@id":"__imp_GetDisplayConfigBufferSizes"}
 {"/rva":165950,"/size":18,"/vaddr":6442616894,"@id":"__imp_load_CoInitializeEx"}

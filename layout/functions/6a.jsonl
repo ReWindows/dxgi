@@ -8,7 +8,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":103324,"/size":340,"@id":"?SetBufferUsage@CDXGISwapChain@@IEAAXW4DXGI_SWAP_EFFECT@@PEBVCDDI_PRIMARY_DESC@@_NAEAUBufferUsageInfo@1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":450088,"/size":128,"@id":"?StringCbPrintfA@@YAJPEAD_KPEBDZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":450272,"/size":64,"@id":"?SwapChainProxyIndexToPresent@?$CFlipPresentToDWM@UCDXGISwapChainWrapper@@@@QEAAIXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":572222,"/size":40,"@id":"AslpFileLargeGetChecksum$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":572226,"/size":40,"@id":"AslpFileLargeGetChecksum$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":455484,"/size":148,"@id":"McTemplateU0pqqq_EtwEventWriteTransfer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":199920,"/size":12,"@id":"`CompatString'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":379422,"/size":32,"@id":"`std::vector<CDXGIFactory *,std::allocator<CDXGIFactory *> >::_Reallocate'::`1'::catch$0"}

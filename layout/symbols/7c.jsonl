@@ -13,7 +13,7 @@
 {"/rva":460912,"/size":64,"/vaddr":6442911856,"@id":"?SetPrivateDataInterface@CDXGISwapChainDWMLegacy@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"}
 {"/rva":69776,"/size":0,"/vaddr":6442520720,"@id":"?_Buynode0@?$_List_alloc@$0A@U?$_List_base_types@PEAVCDXGISwapChain@@V?$allocator@PEAVCDXGISwapChain@@@std@@@std@@@std@@QEAAPEAU?$_List_node@PEAVCDXGISwapChain@@PEAX@2@PEAU32@0@Z"}
 {"/rva":173524,"/size":260,"/vaddr":6442624468,"@id":"AslStringPatternMatchExW"}
-{"/rva":619120,"/size":636,"/vaddr":6443070064,"@id":"InitOnceScanIndexes"}
+{"/rva":619136,"/size":636,"/vaddr":6443070080,"@id":"InitOnceScanIndexes"}
 {"/rva":190252,"/size":2160,"/vaddr":6442641196,"@id":"QueryFinalGPUPreferenceDecision"}
 {"/procedure_size":68,"/rva":75064,"/size":68,"/vaddr":6442526008,"@id":"ThreadAffinitizedWorkerThread<enum ProxyWindowCommands>::CleanupThread"}
 {"/rva":847208,"/size":0,"/vaddr":6443298152,"@id":"__hmod__api_ms_win_gdi_dpiinfo_l1_1_0_dll"}

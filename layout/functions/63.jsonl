@@ -9,8 +9,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":458236,"/size":155,"@id":"?resize@?$vector@_KV?$allocator@_K@std@@@std@@QEAAX_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":456936,"/size":436,"@id":"McTemplateU0puuPR2ppqqqqtxPR2pxuu_EtwEventWriteTransfer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":509984,"/size":273,"@id":"ProxyWndProc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":581384,"/size":761,"@id":"SdbGetItemFromItemRef"}
-{"/cfg_edges":[],"/instructions":[],"/rva":613592,"/size":44,"@id":"SdbGetPathSystemSdb"}
-{"/cfg_edges":[],"/instructions":[],"/rva":614624,"/size":60,"@id":"SdbpCleanupUserSDBCache"}
+{"/cfg_edges":[],"/instructions":[],"/rva":581388,"/size":761,"@id":"SdbGetItemFromItemRef"}
+{"/cfg_edges":[],"/instructions":[],"/rva":613608,"/size":44,"@id":"SdbGetPathSystemSdb"}
+{"/cfg_edges":[],"/instructions":[],"/rva":614640,"/size":60,"@id":"SdbpCleanupUserSDBCache"}
 {"/cfg_edges":[],"/instructions":[],"/rva":180896,"/size":80,"@id":"__chkstk"}
 {"/cfg_edges":[],"/instructions":[],"/rva":197783,"/size":32,"@id":"`std::vector<DISPLAYCONFIG_MODE_INFO,std::allocator<DISPLAYCONFIG_MODE_INFO> >::resize'::`1'::catch$0"}

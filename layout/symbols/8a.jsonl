@@ -17,7 +17,7 @@
 {"/rva":861312,"/size":0,"/vaddr":6443312256,"@id":"?g_pfnOriginateCallback@details@wil@@3P6AXAEBUFailureInfo@2@@ZEA"}
 {"/rva":751632,"/size":0,"/vaddr":6443202576,"@id":"CLSID_ImmersiveShell"}
 {"/rva":719512,"/size":0,"/vaddr":6443170456,"@id":"EventDestroySwapChain"}
-{"/rva":577236,"/size":108,"/vaddr":6443028180,"@id":"SdbTagIDToTagRef"}
+{"/rva":577240,"/size":108,"/vaddr":6443028184,"@id":"SdbTagIDToTagRef"}
 {"/rva":823456,"/size":0,"/vaddr":6443274400,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_dx_d3dkmt_l1_1_0_dll"}
 {"/rva":659944,"/size":0,"/vaddr":6443110888,"@id":"__imp_RtlCopyUnicodeString"}
 {"/rva":660072,"/size":0,"/vaddr":6443111016,"@id":"__imp_ZwClose"}

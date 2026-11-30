@@ -14,8 +14,8 @@
 {"/rva":859672,"/size":0,"/vaddr":6443310616,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_DXGIEnableFullScreenInRemoteSession@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_DXGIEnableFullScreenInRemoteSession@@@details@3@XZ@4V453@A"}
 {"/rva":720528,"/size":0,"/vaddr":6443171472,"@id":"IDXGIOutput_GetDisplayModeList_Start"}
 {"/rva":518288,"/size":480,"/vaddr":6442969232,"@id":"QueryDirectXDatabaseConfig"}
-{"/rva":609956,"/size":544,"/vaddr":6443060900,"@id":"SdbOpenDatabaseEx"}
-{"/rva":578676,"/size":136,"/vaddr":6443029620,"@id":"SdbpCleanupForExclusiveMatch"}
+{"/rva":609972,"/size":544,"/vaddr":6443060916,"@id":"SdbOpenDatabaseEx"}
+{"/rva":578680,"/size":136,"/vaddr":6443029624,"@id":"SdbpCleanupForExclusiveMatch"}
 {"/rva":830404,"/size":0,"/vaddr":6443281348,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-version-l1-1-0"}
 {"/rva":898312,"/size":0,"/vaddr":6443349256,"@id":"__imp_ChangeDisplaySettingsExW"}
 {"/rva":897288,"/size":0,"/vaddr":6443348232,"@id":"__imp_D3DKMTGetPostCompositionCaps"}

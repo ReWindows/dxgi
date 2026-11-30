@@ -8,5 +8,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":379964,"/size":32,"@id":"?__private_ReportVariantDisabled@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_eFSE_Enablement_Policy@@@details@wil@@QEAA_NW4VariantReportingKind@3@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":294704,"/size":80,"@id":"?default_error_condition@_System_error_category@std@@UEBA?AVerror_condition@2@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":554976,"/size":188,"@id":"RtlUnicodeStringCopy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":610743,"/size":22,"@id":"SdbReleaseDatabase$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":610759,"/size":22,"@id":"SdbReleaseDatabase$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":487893,"/size":12,"@id":"`SAdapterDesc::GetAdapterIndexByGpuPreference'::`1'::dtor$0"}

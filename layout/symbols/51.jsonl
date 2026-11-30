@@ -11,7 +11,7 @@
 {"/rva":859256,"/size":0,"/vaddr":6443310200,"@id":"?id@?$numpunct@G@std@@2V0locale@2@A"}
 {"/rva":719592,"/size":0,"/vaddr":6443170536,"@id":"CreateDXGIFactory_Stop"}
 {"/rva":719384,"/size":0,"/vaddr":6443170328,"@id":"IDXGISwapChain_SetMaximumFrameLatency_Stop"}
-{"/rva":609636,"/size":96,"/vaddr":6443060580,"@id":"SdbGetFirstChild"}
+{"/rva":609652,"/size":96,"/vaddr":6443060596,"@id":"SdbGetFirstChild"}
 {"/rva":680376,"/size":0,"/vaddr":6443131320,"@id":"_GUID_8ffde202_a0e7_45df_9e01_e837801b5ea0"}
 {"/rva":660328,"/size":0,"/vaddr":6443111272,"@id":"__guard_check_icall_fptr"}
 {"/rva":897096,"/size":0,"/vaddr":6443348040,"@id":"__imp_CoInitializeEx"}

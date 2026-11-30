@@ -13,7 +13,7 @@
 {"/rva":719352,"/size":0,"/vaddr":6443170296,"@id":"EventPresentStop"}
 {"/rva":721016,"/size":0,"/vaddr":6443171960,"@id":"IDXGISwapChain_GetFullscreenState_Start"}
 {"/rva":76436,"/size":64,"/vaddr":6442527380,"@id":"McGenEventRegister_EtwEventRegister"}
-{"/rva":583848,"/size":124,"/vaddr":6443034792,"@id":"SdbpGetCurrentOSKind"}
+{"/rva":583852,"/size":124,"/vaddr":6443034796,"@id":"SdbpGetCurrentOSKind"}
 {"/rva":680336,"/size":0,"/vaddr":6443131280,"@id":"_GUID_79cf2233_7536_4948_9d36_1e4692dc5760"}
 {"/rva":897264,"/size":0,"/vaddr":6443348208,"@id":"__imp_D3DKMTQueryVidPnExclusiveOwnership"}
 {"/rva":659928,"/size":0,"/vaddr":6443110872,"@id":"__imp_RtlUnicodeStringToInteger"}

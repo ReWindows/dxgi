@@ -19,9 +19,9 @@
 {"/rva":444580,"/size":332,"/vaddr":6442895524,"@id":"?RotateBackBufferIdentities@CDXGISwapChain@@QEAAJPEBU?$SPresentArgsCore@UCDXGISwapChainWrapper@@@@_N@Z"}
 {"/rva":185680,"/size":16,"/vaddr":6442636624,"@id":"?SetPrivateData@CD3D12Resource@@W7EAAJAEBU_GUID@@IPEBX@Z"}
 {"/rva":374640,"/size":406,"/vaddr":6442825584,"@id":"?SetSwapChain@DCompositionInfo@CLazyModule@@AEAAJ_NPEAUIUnknown@@@Z"}
-{"/rva":572268,"/size":244,"/vaddr":6443023212,"@id":"AslpFileLargeGetChecksumAttributes"}
+{"/rva":572272,"/size":244,"/vaddr":6443023216,"@id":"AslpFileLargeGetChecksumAttributes"}
 {"/rva":678896,"/size":0,"/vaddr":6443129840,"@id":"IDXGISwapChain_GetFrameStatistics_Start"}
-{"/rva":616428,"/size":292,"/vaddr":6443067372,"@id":"SdbpGetCustomSdbFileName"}
+{"/rva":616444,"/size":292,"/vaddr":6443067388,"@id":"SdbpGetCustomSdbFileName"}
 {"/procedure_size":96,"/rva":84244,"/size":96,"/vaddr":6442535188,"@id":"StringVPrintfWorkerW"}
 {"/rva":722104,"/size":0,"/vaddr":6443173048,"@id":"_GUID_aba496dd_b617_4cb8_a866_bc44d7eb1fa2"}
 {"/rva":861556,"/size":0,"/vaddr":6443312500,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxulmvxlivfzkUdrmwldhUwrivxgcUwctUxlnnlmUivtrhgibdzgxsviUlyquivUznwGEUkxsOlyq@RegistryWatcher"}

@@ -13,7 +13,7 @@
 {"/rva":537544,"/size":24,"/vaddr":6442988488,"@id":"AslFileResourceNotFound"}
 {"/procedure_size":202,"/rva":26152,"/size":202,"/vaddr":6442477096,"@id":"CDXGIFactory::GetDeviceAdapter"}
 {"/procedure_size":26,"/rva":16592,"/size":26,"/vaddr":6442467536,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,`CDXGISwapChain::GetMaximumFrameLatency'::`2'::SAPIETWHelper>::operator long"}
-{"/rva":585168,"/size":176,"/vaddr":6443036112,"@id":"InitOnceGetStringTableOffset"}
+{"/rva":585184,"/size":176,"/vaddr":6443036128,"@id":"InitOnceGetStringTableOffset"}
 {"/rva":897384,"/size":0,"/vaddr":6443348328,"@id":"__imp_ConvertStringSecurityDescriptorToSecurityDescriptorW"}
 {"/rva":658304,"/size":0,"/vaddr":6443109248,"@id":"__imp_GetProcAddress"}
 {"/rva":658904,"/size":0,"/vaddr":6443109848,"@id":"__imp_InitOnceBeginInitialize"}

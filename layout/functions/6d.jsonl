@@ -12,8 +12,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":185552,"/size":16,"@id":"?QueryInterface@?$CUseCountedObject@VCD3D12Fence@@@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":153376,"/size":32,"@id":"?Release@?$CComContainedObject@VCDXGISwapChainDWMLegacy@@@ATL@@UEAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":30432,"/size":76,"@id":"?_Buyheadnode@?$_Tree_alloc@$0A@U?$_Tree_base_types@U?$pair@$$CBU_LUID@@H@std@@V?$allocator@U?$pair@$$CBU_LUID@@H@std@@@2@@std@@@std@@QEAAPEAU?$_Tree_node@U?$pair@$$CBU_LUID@@H@std@@PEAX@2@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":567523,"/size":43,"@id":"AslpFileGetVersionBlock$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":609872,"/size":84,"@id":"SdbGetTagFromTagID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":567527,"/size":43,"@id":"AslpFileGetVersionBlock$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":609888,"/size":84,"@id":"SdbGetTagFromTagID"}
 {"/cfg_edges":[],"/instructions":[],"/rva":414829,"/size":12,"@id":"`<lambda_d254e9632de685c8c421165889285038>::operator()'::`1'::dtor$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":457773,"/size":12,"@id":"`TComObject<CD3D12Device>::CreateInstance'::`1'::dtor$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":174416,"/size":68,"@id":"wil_details_FeatureStateCache_TryEnableDeviceUsageFastPath"}

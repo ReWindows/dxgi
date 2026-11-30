@@ -19,7 +19,7 @@
 {"/rva":294816,"/size":32,"/vaddr":6442745760,"@id":"?equivalent@error_category@std@@UEBA_NAEBVerror_code@2@H@Z"}
 {"/rva":859248,"/size":0,"/vaddr":6443310192,"@id":"?id@?$numpunct@D@std@@2V0locale@2@A"}
 {"/procedure_size":132,"/rva":70048,"/size":132,"/vaddr":6442520992,"@id":"CDXGIAdapter::EnumOutputs"}
-{"/rva":596904,"/size":44,"/vaddr":6443047848,"@id":"SdbpCheckRuntimePlatformImpl"}
+{"/rva":596920,"/size":44,"/vaddr":6443047864,"@id":"SdbpCheckRuntimePlatformImpl"}
 {"/rva":668072,"/size":0,"/vaddr":6443119016,"@id":"_GUID_aec22fb8_76f3_4639_9be0_28eb43a67a2e"}
 {"/rva":658288,"/size":0,"/vaddr":6443109232,"@id":"__imp_DisableThreadLibraryCalls"}
 {"/rva":659168,"/size":0,"/vaddr":6443110112,"@id":"__imp_SetKernelObjectSecurity"}

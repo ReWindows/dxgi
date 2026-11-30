@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":460832,"/size":32,"@id":"?SetLatencyHint@CDXGISwapChainDWMLegacy@@UEAAJW4DXGI_LATENCY_HINT@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":294244,"/size":56,"@id":"?assign@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAAEAV12@PEBD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":176428,"/size":696,"@id":"AslpFileGetVersionBlockImageOnly"}
-{"/cfg_edges":[],"/instructions":[],"/rva":615060,"/size":1252,"@id":"SdbpEnumUserSdb"}
+{"/cfg_edges":[],"/instructions":[],"/rva":615076,"/size":1252,"@id":"SdbpEnumUserSdb"}
 {"/cfg_edges":[],"/instructions":[],"/rva":165932,"/size":18,"@id":"__imp_load_CoUninitialize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":161066,"/size":18,"@id":"__imp_load_TranslateMessage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":468874,"/size":47,"@id":"`CDXGIIndirectSwapChain::AddBuffer'::`1'::catch$4"}

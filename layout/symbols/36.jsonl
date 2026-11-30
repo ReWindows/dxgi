@@ -18,7 +18,7 @@
 {"/rva":408432,"/size":28,"/vaddr":6442859376,"@id":"?SetPrivateData@CDXGISwapChain@@UEAAJAEBU_GUID@@IPEBX@Z"}
 {"/rva":847544,"/size":0,"/vaddr":6443298488,"@id":"?g_pfnRethrow@details@wil@@3P6AXXZEA"}
 {"/procedure_size":34,"/rva":72184,"/size":34,"/vaddr":6442523128,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2147942487>,Valid<2147942414>,Valid<2289696770>,Valid<2289696802>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,`CDXGIAdapter::EnumOutputs2'::`2'::SAPIETWHelper>::operator long"}
-{"/rva":609364,"/size":272,"/vaddr":6443060308,"@id":"SdbGetDatabaseID"}
+{"/rva":609380,"/size":272,"/vaddr":6443060324,"@id":"SdbGetDatabaseID"}
 {"/rva":720184,"/size":0,"/vaddr":6443171128,"@id":"_GUID_3052b611_56c3_4c3e_8bf3_f6e1ad473f06"}
 {"/rva":713304,"/size":0,"/vaddr":6443164248,"@id":"_TraceLoggingMetadata"}
 {"/procedure_size":12,"/rva":345783,"/size":12,"/vaddr":6442796727,"@id":"`CDXGIOutput::FillModeDescFromDesktopWithQDC'::`1'::dtor$0"}

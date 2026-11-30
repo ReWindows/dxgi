@@ -5,7 +5,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":37760,"/size":424,"@id":"?RecordJournalImpl@CModule@@QEAAXIPEBD_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":379544,"/size":128,"@id":"?_Reserve@?$vector@GV?$allocator@G@std@@@std@@IEAAX_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":540912,"/size":100,"@id":"AslGuidFromStringN"}
-{"/cfg_edges":[],"/instructions":[],"/rva":627488,"/size":207,"@id":"AslHashFree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":582145,"/size":22,"@id":"SdbGetItemFromItemRef$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":627504,"/size":207,"@id":"AslHashFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":582149,"/size":22,"@id":"SdbGetItemFromItemRef$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":165546,"/size":139,"@id":"__imp_load_DwmpUpdateProxyWindowForCapture"}
 {"/cfg_edges":[],"/instructions":[],"/rva":414817,"/size":12,"@id":"`<lambda_d254e9632de685c8c421165889285038>::operator()'::`1'::dtor$1"}

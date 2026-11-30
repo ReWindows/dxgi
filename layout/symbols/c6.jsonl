@@ -18,9 +18,9 @@
 {"/rva":720544,"/size":0,"/vaddr":6443171488,"@id":"DXGI_DEBUG_DXGI"}
 {"/rva":847352,"/size":0,"/vaddr":6443298296,"@id":"HotPatchSpareGlobal2"}
 {"/rva":720720,"/size":0,"/vaddr":6443171664,"@id":"IDXGISwapChain_GetLastPresentCount_Start"}
-{"/rva":610500,"/size":243,"/vaddr":6443061444,"@id":"SdbReleaseDatabase"}
-{"/rva":613636,"/size":988,"/vaddr":6443064580,"@id":"SdbResolveDatabaseEx"}
-{"/rva":583704,"/size":144,"/vaddr":6443034648,"@id":"SdbpGetBinaryRuntimePlatform"}
+{"/rva":610516,"/size":243,"/vaddr":6443061460,"@id":"SdbReleaseDatabase"}
+{"/rva":613652,"/size":988,"/vaddr":6443064596,"@id":"SdbResolveDatabaseEx"}
+{"/rva":583708,"/size":144,"/vaddr":6443034652,"@id":"SdbpGetBinaryRuntimePlatform"}
 {"/rva":847184,"/size":0,"/vaddr":6443298128,"@id":"__hmod__api_ms_win_core_winrt_error_l1_1_0_dll"}
 {"/rva":847128,"/size":0,"/vaddr":6443298072,"@id":"__hmod__api_ms_win_dx_d3dkmt_l1_1_0_dll"}
 {"/rva":162470,"/size":18,"/vaddr":6442613414,"@id":"__imp_load_CloseClipboard"}

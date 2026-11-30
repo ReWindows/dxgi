@@ -13,7 +13,7 @@
 {"/rva":648192,"/size":0,"/vaddr":6443099136,"@id":"?_entries@?1??_GetEntries@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGILightweightDevice@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B"}
 {"/rva":678776,"/size":0,"/vaddr":6443129720,"@id":"EventSetHardwareProtectionOnSwapChainBuffer"}
 {"/rva":682664,"/size":0,"/vaddr":6443133608,"@id":"FOLDERID_Windows"}
-{"/rva":584048,"/size":444,"/vaddr":6443034992,"@id":"SdbpOpenLocalDatabaseEx"}
+{"/rva":584052,"/size":444,"/vaddr":6443034996,"@id":"SdbpOpenLocalDatabaseEx"}
 {"/rva":846952,"/size":0,"/vaddr":6443297896,"@id":"__hmod__ext_ms_win_gdi_draw_l1_1_1_dll"}
 {"/rva":676560,"/size":0,"/vaddr":6443127504,"@id":"__sz_ext_ms_win_ntuser_misc_l1_2_0_dll"}
 {"/procedure_size":16,"/rva":204284,"/size":16,"/vaddr":6442655228,"@id":"`ATL::CComCachedTearOffObject<CDXGISwapChainDWMLegacy>::CComCachedTearOffObject<CDXGISwapChainDWMLegacy>'::`1'::dtor$0"}

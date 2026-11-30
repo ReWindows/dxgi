@@ -20,7 +20,7 @@
 {"/rva":143320,"/size":0,"/vaddr":6442594264,"@id":"?UnbindFromDwm@CDXGISwapChain@@QEAAX_N@Z"}
 {"/rva":361088,"/size":0,"/vaddr":6442812032,"@id":"?_Reallocate@?$vector@UCDXGIEnumeratedMode@@V?$allocator@UCDXGIEnumeratedMode@@@std@@@std@@IEAAX_K@Z"}
 {"/rva":544408,"/size":132,"/vaddr":6442995352,"@id":"RtlStringCchPrintfW"}
-{"/rva":622784,"/size":240,"/vaddr":6443073728,"@id":"SdbpQueryAppCompatFlagsByExeID"}
+{"/rva":622800,"/size":240,"/vaddr":6443073744,"@id":"SdbpQueryAppCompatFlagsByExeID"}
 {"/procedure_size":103,"/rva":126340,"/size":103,"/vaddr":6442577284,"@id":"SetKernelCachedGpuPreference"}
 {"/rva":830184,"/size":0,"/vaddr":6443281128,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-l1-1-0"}
 {"/rva":658640,"/size":0,"/vaddr":6443109584,"@id":"__imp_RegOpenKeyExA"}

@@ -21,7 +21,7 @@
 {"/rva":648744,"/size":0,"/vaddr":6443099688,"@id":"Feature_CompatBuildInVb__private_requiresFeatures"}
 {"/rva":719192,"/size":0,"/vaddr":6443170136,"@id":"IDXGISwapChain_SetFullscreenState_Stop"}
 {"/rva":558236,"/size":224,"/vaddr":6443009180,"@id":"RtlFileMapInitializeByNtPath"}
-{"/rva":586372,"/size":164,"/vaddr":6443037316,"@id":"SdbReadWORDTag"}
+{"/rva":586388,"/size":164,"/vaddr":6443037332,"@id":"SdbReadWORDTag"}
 {"/rva":722824,"/size":0,"/vaddr":6443173768,"@id":"_GUID_e60c8424_3154_566e_9aa2_eec49fce004a"}
 {"/rva":830504,"/size":0,"/vaddr":6443281448,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-synch-l1-2-0"}
 {"/rva":847056,"/size":0,"/vaddr":6443298000,"@id":"__hmod__ext_ms_win_ntuser_windowclass_l1_1_0_dll"}
