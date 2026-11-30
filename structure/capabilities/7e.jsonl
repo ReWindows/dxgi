@@ -1,1 +1,1 @@
-{"@id":"layout-this-dataflow-x64","analyzer":"layoutinfer","id":"layout-this-dataflow-x64","reason":"3079 member observations, 1 exact bitfields, and 4 allocation-size proofs","status":"partial"}
+{"@id":"layout-this-dataflow-x64","analyzer":"layoutinfer","id":"layout-this-dataflow-x64","reason":"3069 member observations, 1 exact bitfields, and 4 allocation-size proofs","status":"partial"}

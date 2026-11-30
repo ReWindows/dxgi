@@ -7,5 +7,4 @@
 {"@id":"?IsValidSwapChainColorSpace@CDXGISwapChain@@SA_NW4DXGI_FORMAT@@W4DXGI_COLOR_SPACE_TYPE@@@Z","symbol_ids":["?IsValidSwapChainColorSpace@CDXGISwapChain@@SA_NW4DXGI_FORMAT@@W4DXGI_COLOR_SPACE_TYPE@@@Z","CDXGISwapChain::IsValidSwapChainColorSpace"]}
 {"@id":"?Release@?$TComObject@VCD3D12Device@@@@WBA@EAAKXZ","symbol_ids":["?Release@?$TComObject@VCD3D12Device@@@@WBA@EAAKXZ"]}
 {"@id":"?SetForOutput@CDXGIIndirectSwapChain@@UEAAJIII@Z","symbol_ids":["?SetForOutput@CDXGIIndirectSwapChain@@UEAAJIII@Z"]}
-{"@id":"?wil_details_FeatureReporting_ReportVariantUsageToService@@YAXPEAUwil_details_FeatureReportingCache@@IHHPEBUFEATURE_LOGGED_TRAITS@@HEIW4wil_VariantReportingKind@@_K@Z","symbol_ids":["?wil_details_FeatureReporting_ReportVariantUsageToService@@YAXPEAUwil_details_FeatureReportingCache@@IHHPEBUFEATURE_LOGGED_TRAITS@@HEIW4wil_VariantReportingKind@@_K@Z"]}
 {"@id":"SdbpCheckMatchingText","symbol_ids":["SdbpCheckMatchingText"]}

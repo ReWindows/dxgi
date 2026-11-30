@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":459308,"/size":735,"@id":"<lambda_d254e9632de685c8c421165889285038>::operator()"}
-{"/cfg_edges":[],"/instructions":[],"/rva":523352,"/size":304,"@id":"??$Write@U?$_tlgWrapperByVal@$07@@U?$_tlgWrapperByVal@$03@@U?$_tlgWrapperByVal@$00@@U1@U2@U2@U2@U2@U2@U2@U2@U2@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EtwEventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$07@@AEBU?$_tlgWrapperByVal@$03@@AEBU?$_tlgWrapperByVal@$00@@344444444@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":348928,"/size":200,"@id":"??0CDXGIOutput@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":575488,"/size":48,"@id":"??_E?$_Func_base@XU_Nil@std@@U12@U12@U12@U12@U12@U12@@std@@UEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":504256,"/size":44,"@id":"?SwapBuffers@CDXGISwapChainDWMLegacy@@UEAAJII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":333616,"/size":120,"@id":"?WilDynamicLoadRaiseFailFastException@details@wil@@YAXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40220,"/size":48,"@id":"?ensure@heap_buffer@details_abi@wil@@QEAA_N_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":499912,"/size":220,"@id":"McTemplateU0pqtpppuq_EtwEventWriteTransfer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":631740,"/size":116,"@id":"RtlStringCbLengthW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":555824,"/size":300,"@id":"SdbpCheckMatchingRegistry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":542877,"/size":12,"@id":"`CD3D12Device::InitCommandList'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":210800,"/size":23,"@id":"wil::details::`dynamic atexit destructor for 'g_enabledStateManager''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":456796,"/size":735,"@id":"<lambda_d254e9632de685c8c421165889285038>::operator()"}
+{"/cfg_edges":[],"/instructions":[],"/rva":520824,"/size":304,"@id":"??$Write@U?$_tlgWrapperByVal@$07@@U?$_tlgWrapperByVal@$03@@U?$_tlgWrapperByVal@$00@@U1@U2@U2@U2@U2@U2@U2@U2@U2@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EtwEventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$07@@AEBU?$_tlgWrapperByVal@$03@@AEBU?$_tlgWrapperByVal@$00@@344444444@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":346656,"/size":200,"@id":"??0CDXGIOutput@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":572960,"/size":48,"@id":"??_E?$_Func_base@XU_Nil@std@@U12@U12@U12@U12@U12@U12@@std@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":501728,"/size":44,"@id":"?SwapBuffers@CDXGISwapChainDWMLegacy@@UEAAJII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":331344,"/size":120,"@id":"?WilDynamicLoadRaiseFailFastException@details@wil@@YAXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40204,"/size":48,"@id":"?ensure@heap_buffer@details_abi@wil@@QEAA_N_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":497384,"/size":220,"@id":"McTemplateU0pqtpppuq_EtwEventWriteTransfer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":629100,"/size":116,"@id":"RtlStringCbLengthW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":553296,"/size":300,"@id":"SdbpCheckMatchingRegistry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":540349,"/size":12,"@id":"`CD3D12Device::InitCommandList'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209664,"/size":23,"@id":"wil::details::`dynamic atexit destructor for 'g_enabledStateManager''"}

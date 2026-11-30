@@ -1,17 +1,17 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":575332,"/size":28,"@id":"??1wnf_subscription_state_base@details@wil@@UEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":160000,"/size":175,"@id":"?CheckDwmVidPnOwnership@CDXGISwapChain@@UEAAJPEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":466052,"/size":572,"@id":"?CreateWindowedIntermediateProxy@CDXGISwapChain@@IEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":150064,"/size":192,"@id":"?DescToInternalDesc@CDXGISwapChain@@SA?AUDXGI_SWAP_CHAIN_DESC_INTERNAL@@W4ESwapChainType@@PEBUDXGI_SWAP_CHAIN_DESC1@@PEBUDXGI_SWAP_CHAIN_FULLSCREEN_DESC@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":503040,"/size":48,"@id":"?GetDevice@CDXGISwapChainDWMLegacy@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":192888,"/size":791,"@id":"?HasAnyHdrOutputPaths@@YA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":330656,"/size":140,"@id":"?OnStateChange@EnabledStateManager@details@wil@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":331764,"/size":32,"@id":"?Return_GetLastError@in1diag3@details@wil@@YAJPEAXIPEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":96760,"/size":98,"@id":"?SetDWORDWatch@CRegistryWatcher@@QEAAJPEAUHKEY__@@PEBD1_NP6AX2KPEAX@Z3@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":623404,"/size":204,"@id":"AslpFileGetExportName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":571868,"/size":472,"@id":"SdbpOpenCompressedDatabase"}
-{"/cfg_edges":[],"/instructions":[],"/rva":187899,"/size":139,"@id":"__imp_load_D3DKMTSetProcessDeviceRemovalSupport"}
-{"/cfg_edges":[],"/instructions":[],"/rva":187567,"/size":18,"@id":"__imp_load_QueryServiceConfigA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":543915,"/size":12,"@id":"`CD3D12Device::OpenFence'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":204836,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$5"}
-{"/cfg_edges":[],"/instructions":[],"/rva":209259,"/size":39,"@id":"`CDXGISwapChain::CreateFullscreenObjects'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":206868,"/size":32,"@id":"`std::vector<unsigned char,std::allocator<unsigned char> >::_Reallocate'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":572804,"/size":28,"@id":"??1wnf_subscription_state_base@details@wil@@UEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":158992,"/size":175,"@id":"?CheckDwmVidPnOwnership@CDXGISwapChain@@UEAAJPEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":463540,"/size":572,"@id":"?CreateWindowedIntermediateProxy@CDXGISwapChain@@IEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149008,"/size":192,"@id":"?DescToInternalDesc@CDXGISwapChain@@SA?AUDXGI_SWAP_CHAIN_DESC_INTERNAL@@W4ESwapChainType@@PEBUDXGI_SWAP_CHAIN_DESC1@@PEBUDXGI_SWAP_CHAIN_FULLSCREEN_DESC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":500512,"/size":48,"@id":"?GetDevice@CDXGISwapChainDWMLegacy@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":191752,"/size":791,"@id":"?HasAnyHdrOutputPaths@@YA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":328464,"/size":140,"@id":"?OnStateChange@EnabledStateManager@details@wil@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":329572,"/size":32,"@id":"?Return_GetLastError@in1diag3@details@wil@@YAJPEAXIPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":95688,"/size":98,"@id":"?SetDWORDWatch@CRegistryWatcher@@QEAAJPEAUHKEY__@@PEBD1_NP6AX2KPEAX@Z3@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":620764,"/size":204,"@id":"AslpFileGetExportName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":569340,"/size":472,"@id":"SdbpOpenCompressedDatabase"}
+{"/cfg_edges":[],"/instructions":[],"/rva":186795,"/size":139,"@id":"__imp_load_D3DKMTSetProcessDeviceRemovalSupport"}
+{"/cfg_edges":[],"/instructions":[],"/rva":186463,"/size":18,"@id":"__imp_load_QueryServiceConfigA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":541387,"/size":12,"@id":"`CD3D12Device::OpenFence'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203700,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208123,"/size":39,"@id":"`CDXGISwapChain::CreateFullscreenObjects'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205732,"/size":32,"@id":"`std::vector<unsigned char,std::allocator<unsigned char> >::_Reallocate'::`1'::catch$0"}

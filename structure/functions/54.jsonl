@@ -4,7 +4,6 @@
 {"@id":"?GetBackgroundColor@CDXGISwapChain@@UEAAJPEAU_D3DCOLORVALUE@@@Z","symbol_ids":["?GetBackgroundColor@CDXGISwapChain@@UEAAJPEAU_D3DCOLORVALUE@@@Z"]}
 {"@id":"?GetUMDDeviceSize@CDXGIBaseAdapter@@UEAA_KIII@Z","symbol_ids":["?GetUMDDeviceSize@CDXGIBaseAdapter@@UEAA_KIII@Z"]}
 {"@id":"?RecordHRESULT@@YAJJPEBD@Z","symbol_ids":["?RecordHRESULT@@YAJJPEBD@Z"]}
-{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_AutoHDR_36716502@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_AutoHDR_36716502@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"?UCReleaseUse@CPublicUseCountWatcher@@UEAAKXZ","symbol_ids":["?UCReleaseUse@CPublicUseCountWatcher@@UEAAKXZ"]}
 {"@id":"?_Reallocate@?$vector@PEAUIDXGIResource@@V?$allocator@PEAUIDXGIResource@@@std@@@std@@IEAAX_K@Z","symbol_ids":["?_Reallocate@?$vector@PEAUIDXGIResource@@V?$allocator@PEAUIDXGIResource@@@std@@@std@@IEAAX_K@Z","?_Reallocate@?$vector@PEAVCDXGIFactory@@V?$allocator@PEAVCDXGIFactory@@@std@@@std@@IEAAX_K@Z","?_Reallocate@?$vector@PEAVCDXGISwapChain@@V?$allocator@PEAVCDXGISwapChain@@@std@@@std@@IEAAX_K@Z","?_Reallocate@?$vector@PEAXV?$allocator@PEAX@std@@@std@@IEAAX_K@Z","?_Reallocate@?$vector@_KV?$allocator@_K@std@@@std@@IEAAX_K@Z"]}
 {"@id":"AslEnvExpandStrings","symbol_ids":["AslEnvExpandStrings"]}

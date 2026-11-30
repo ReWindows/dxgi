@@ -5,6 +5,7 @@
 {"@id":"?GetOwnerDevice@CDXGIOutput@@AEAAJPEAPEAUIDXGIDeviceInternal3@@PEAPEAUILockOwner@@@Z","symbol_ids":["?GetOwnerDevice@CDXGIOutput@@AEAAJPEAPEAUIDXGIDeviceInternal3@@PEAPEAUILockOwner@@@Z"]}
 {"@id":"?Release@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@WFI@EAAKXZ","symbol_ids":["?Release@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@WFI@EAAKXZ"]}
 {"@id":"?Release@CrossAdapterFence@CDXGISwapChain@@QEAAXXZ","symbol_ids":["?Release@CrossAdapterFence@CDXGISwapChain@@QEAAXXZ","CDXGISwapChain::CrossAdapterFence::Release"]}
+{"@id":"?ReportVariantUsageToService@details@wil@@YAXPEAUwil_details_FeatureReportingCache@@IHHPEBUFEATURE_LOGGED_TRAITS@@HEIW4wil_VariantReportingKind@@_K@Z","symbol_ids":["?ReportVariantUsageToService@details@wil@@YAXPEAUwil_details_FeatureReportingCache@@IHHPEBUFEATURE_LOGGED_TRAITS@@HEIW4wil_VariantReportingKind@@_K@Z"]}
 {"@id":"?reset@shared_buffer@details@wil@@QEAAXXZ","symbol_ids":["?reset@shared_buffer@details@wil@@QEAAXXZ"]}
 {"@id":"AslpFileLargeMapDelete","symbol_ids":["AslpFileLargeMapDelete"]}
 {"@id":"`CD3D12Device::CreateSurfaceInternalExtended'::`1'::dtor$2","symbol_ids":["`CD3D12Device::CreateSurfaceInternalExtended'::`1'::dtor$2"]}

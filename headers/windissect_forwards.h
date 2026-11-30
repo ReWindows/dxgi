@@ -23,7 +23,6 @@ namespace Windows { namespace UI { namespace Composition { class IVisual; } } }
 namespace Windows { namespace UI { namespace Composition { namespace Core { class CompositorController; } } } } 
 namespace wil { class FailureInfo; class ResultException; class srwlock; class unique_any_t; } 
 namespace wil { namespace details { class DestroyThreadPoolTimer; class ResultStatus; class SystemThreadPoolMethods; class ThreadFailureCallbackHolder; class delete_wnf_subscription_state; class empty_wnf_state; class resource_policy; class unique_storage; class wnf_subscription_state; class wnf_subscription_state_base; } } 
-namespace wil { namespace details { namespace EnabledStateManager { class CachedUsageData; } } } 
 namespace wil { namespace details_abi { class FeatureStateData; class ProcessLocalData; class ProcessLocalStorageData; class RawUsageIndex; class ThreadLocalData; class UsageIndexes; class heap_vector; } } 
 namespace wistd { class function; class integral_constant; } 
 namespace wistd { namespace __function { class __base; } } 

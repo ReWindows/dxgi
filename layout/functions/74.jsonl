@@ -1,17 +1,17 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":322032,"/size":112,"@id":"?<lambda_invoker_cdecl>@<lambda_5035b992506f4af81a770c5842624510>@@CAXPEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":358844,"/size":140,"@id":"??$StretchScanline@$0BI@$09@@YAXPEAEII0II@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":385720,"/size":248,"@id":"?FillModeDescFromDesktop@CDXGIOutput@@QEAAXAEAVCDXGIModeDesc@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":158560,"/size":16,"@id":"?GetHandle@CDXGIIndirectSwapChain@@UEAAPEAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":152912,"/size":68,"@id":"?GetMultiplaneOverlayCaps@CDXGISwapChain@@UEAAJPEAUDXGI_MULTIPLANE_OVERLAY_CAPS@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30924,"/size":365,"@id":"?QueryBlockListDatabase@CDriverBlockList@@AEBA_NPEBGQEAGPEAKPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":453328,"/size":288,"@id":"?TryCreateWatchdogThread@CDXGIFactory@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44208,"/size":584,"@id":"?TryGetValueInternal@SemaphoreValue@details_abi@wil@@CAJPEBG_NPEA_KPEA_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":334628,"/size":208,"@id":"?assign@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAAEAV12@AEBV12@_K1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":427216,"/size":924,"@id":"McTemplateU0ppppuuPR5ppqqqqqqqqqqptqqtxxPR5PR5pxuquqtqq_EtwEventWriteTransfer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":209806,"/size":84,"@id":"__DllMainCRTStartup$filt$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":428140,"/size":12,"@id":"_tlgDefineProvider_annotation__Tlgg_hDXGITraceLoggingProviderProv"}
-{"/cfg_edges":[],"/instructions":[],"/rva":512443,"/size":12,"@id":"`CDXGILightweightDevice::CreateForAdapter'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":341015,"/size":12,"@id":"`CDXGIOutputDuplication::AcquireNextFrame'::`1'::dtor$3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":208062,"/size":252,"@id":"`CDXGISwapChainApplicationClass::FinalConstruct'::`1'::catch$3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":192831,"/size":51,"@id":"`FindGameConfigFromStoreAndFeatures'::`1'::catch$5"}
-{"/cfg_edges":[],"/instructions":[],"/rva":581744,"/size":64,"@id":"std::_Func_impl<std::_Callable_obj<<lambda_a5ad325909a9b604f5c4c7fe2f01ae01>,0>,std::allocator<std::_Func_class<void,std::_Nil,std::_Nil,std::_Nil,std::_Nil,std::_Nil,std::_Nil,std::_Nil> >,void,std::_Nil,std::_Nil,std::_Nil,std::_Nil,std::_Nil,std::_Nil,std::_Nil>::_Delete_this"}
+{"/cfg_edges":[],"/instructions":[],"/rva":319808,"/size":112,"@id":"?<lambda_invoker_cdecl>@<lambda_5035b992506f4af81a770c5842624510>@@CAXPEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":356572,"/size":140,"@id":"??$StretchScanline@$0BI@$09@@YAXPEAEII0II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":383448,"/size":248,"@id":"?FillModeDescFromDesktop@CDXGIOutput@@QEAAXAEAVCDXGIModeDesc@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":157552,"/size":16,"@id":"?GetHandle@CDXGIIndirectSwapChain@@UEAAPEAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":151904,"/size":68,"@id":"?GetMultiplaneOverlayCaps@CDXGISwapChain@@UEAAJPEAUDXGI_MULTIPLANE_OVERLAY_CAPS@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30908,"/size":365,"@id":"?QueryBlockListDatabase@CDriverBlockList@@AEBA_NPEBGQEAGPEAKPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":450816,"/size":288,"@id":"?TryCreateWatchdogThread@CDXGIFactory@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43760,"/size":584,"@id":"?TryGetValueInternal@SemaphoreValue@details_abi@wil@@CAJPEBG_NPEA_KPEA_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":332356,"/size":208,"@id":"?assign@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAAEAV12@AEBV12@_K1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":424704,"/size":924,"@id":"McTemplateU0ppppuuPR5ppqqqqqqqqqqptqqtxxPR5PR5pxuquqtqq_EtwEventWriteTransfer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208670,"/size":84,"@id":"__DllMainCRTStartup$filt$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":425628,"/size":12,"@id":"_tlgDefineProvider_annotation__Tlgg_hDXGITraceLoggingProviderProv"}
+{"/cfg_edges":[],"/instructions":[],"/rva":509915,"/size":12,"@id":"`CDXGILightweightDevice::CreateForAdapter'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":338743,"/size":12,"@id":"`CDXGIOutputDuplication::AcquireNextFrame'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206926,"/size":252,"@id":"`CDXGISwapChainApplicationClass::FinalConstruct'::`1'::catch$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":191695,"/size":51,"@id":"`FindGameConfigFromStoreAndFeatures'::`1'::catch$5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":579104,"/size":64,"@id":"std::_Func_impl<std::_Callable_obj<<lambda_a5ad325909a9b604f5c4c7fe2f01ae01>,0>,std::allocator<std::_Func_class<void,std::_Nil,std::_Nil,std::_Nil,std::_Nil,std::_Nil,std::_Nil,std::_Nil> >,void,std::_Nil,std::_Nil,std::_Nil,std::_Nil,std::_Nil,std::_Nil,std::_Nil>::_Delete_this"}

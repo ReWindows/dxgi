@@ -5,7 +5,7 @@
 {"@id":"?Cleanup@WaitableFence@RenderPassDx12@@QEAAXXZ","symbol_ids":["?Cleanup@WaitableFence@RenderPassDx12@@QEAAXXZ"]}
 {"@id":"?GetPrivateData@CDXGISwapChain@@WGI@EAAJAEBU_GUID@@PEAIPEAX@Z","symbol_ids":["?GetPrivateData@CDXGISwapChain@@WGI@EAAJAEBU_GUID@@PEAIPEAX@Z"]}
 {"@id":"?GetSharedHandleInternal@CD3D12Resource@@UEAAPEAXXZ","symbol_ids":["?GetSharedHandleInternal@CD3D12Resource@@UEAAPEAXXZ"]}
-{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_WindowedSwapEffectUpgradeToggle@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_WindowedSwapEffectUpgradeToggle@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","wil::details::FeatureImpl<__WilFeatureTraits_Feature_DXGI_WindowedSwapEffectUpgradeToggle>::ReportUsage"]}
+{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_WindowedSwapEffectUpgradeToggle@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_WindowedSwapEffectUpgradeToggle@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"?_Tidy@?$_Func_class@XU_Nil@std@@U12@U12@U12@U12@U12@U12@@std@@IEAAXXZ","symbol_ids":["?_Tidy@?$_Func_class@XU_Nil@std@@U12@U12@U12@U12@U12@U12@@std@@IEAAXXZ"]}
 {"@id":"ATL::`dynamic atexit destructor for '_AtlComModule''","symbol_ids":["ATL::`dynamic atexit destructor for '_AtlComModule''"]}
 {"@id":"AslpFileGetChecksum","symbol_ids":["AslpFileGetChecksum"]}

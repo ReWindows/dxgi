@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":365544,"/size":148,"@id":"??$StretchScanline@$0FJ@$0FG@@@YAXPEAEII0II@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":532964,"/size":68,"@id":"??1CProtectFinalConstruct@?$CUseCountedObject@VCD3D12Fence@@@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":541520,"/size":64,"@id":"?GetMultiplaneOverlayCaps@CD3D12Device@@UEAAJIPEAUDXGI_MULTIPLANE_OVERLAY_CAPS@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":328308,"/size":256,"@id":"?GetThreadContext@ThreadFailureCallbackHolder@details@wil@@SA_NPEAUFailureInfo@3@PEAV123@PEAD_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":165696,"/size":787,"@id":"?SetFullscreenState@CDXGISwapChain@@UEAAJHPEAUIDXGIOutput@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":154624,"/size":48,"@id":"?UCBreakCyclicReferences@CDXGIIndirectSwapChain@@UEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":188666,"/size":139,"@id":"__imp_load_GetCurrentDpiInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":185617,"/size":18,"@id":"__imp_load_RegisterClassA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":363272,"/size":148,"@id":"??$StretchScanline@$0FJ@$0FG@@@YAXPEAEII0II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":530436,"/size":68,"@id":"??1CProtectFinalConstruct@?$CUseCountedObject@VCD3D12Fence@@@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":538992,"/size":64,"@id":"?GetMultiplaneOverlayCaps@CD3D12Device@@UEAAJIPEAUDXGI_MULTIPLANE_OVERLAY_CAPS@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":326116,"/size":256,"@id":"?GetThreadContext@ThreadFailureCallbackHolder@details@wil@@SA_NPEAUFailureInfo@3@PEAV123@PEAD_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":164688,"/size":787,"@id":"?SetFullscreenState@CDXGISwapChain@@UEAAJHPEAUIDXGIOutput@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":153616,"/size":48,"@id":"?UCBreakCyclicReferences@CDXGIIndirectSwapChain@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":187562,"/size":139,"@id":"__imp_load_GetCurrentDpiInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":184513,"/size":18,"@id":"__imp_load_RegisterClassA"}

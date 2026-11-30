@@ -5,7 +5,6 @@
 {"@id":"?LOLeave@CDXGIFactory@@UEAAXXZ","symbol_ids":["?LOLeave@CDXGIFactory@@UEAAXXZ"]}
 {"@id":"?RegisterOcclusionStatusEvent@CDXGIFactory@@UEAAJPEAXPEAK@Z","symbol_ids":["?RegisterOcclusionStatusEvent@CDXGIFactory@@UEAAJPEAXPEAK@Z","CDXGIFactory::RegisterOcclusionStatusEvent"]}
 {"@id":"?Release@?$CComObject@VCDXGIOutput@@@ATL@@WHA@EAAKXZ","symbol_ids":["?Release@?$CComObject@VCDXGIOutput@@@ATL@@WHA@EAAKXZ"]}
-{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_DX12AutoHDRCrashFix_36360422@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_DX12AutoHDRCrashFix_36360422@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"?WilApiImpl_GetFeatureEnabledState@details@wil@@YA?AW4FEATURE_ENABLED_STATE@@IW4FEATURE_CHANGE_TIME@@PEAH@Z","symbol_ids":["?WilApiImpl_GetFeatureEnabledState@details@wil@@YA?AW4FEATURE_ENABLED_STATE@@IW4FEATURE_CHANGE_TIME@@PEAH@Z"]}
 {"@id":"SdbpGetProcessHostGuestArchitectures","symbol_ids":["SdbpGetProcessHostGuestArchitectures"]}
 {"@id":"`CHDRConverter::Initialize'::`1'::dtor$25","symbol_ids":["`CHDRConverter::Initialize'::`1'::dtor$25"]}

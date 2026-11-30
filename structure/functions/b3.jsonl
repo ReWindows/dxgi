@@ -10,7 +10,7 @@
 {"@id":"?IsProcessDWM@@YAHXZ","symbol_ids":["?IsProcessDWM@@YAHXZ"]}
 {"@id":"?ReleaseHybridFSSurfaces@CDXGISwapChain@@AEAAXXZ","symbol_ids":["?ReleaseHybridFSSurfaces@CDXGISwapChain@@AEAAXXZ","CDXGISwapChain::ReleaseHybridFSSurfaces"]}
 {"@id":"?resize@?$vector@V?$CComPtr@UIDXGIResource@@@ATL@@V?$allocator@V?$CComPtr@UIDXGIResource@@@ATL@@@std@@@std@@QEAAX_K@Z","symbol_ids":["?resize@?$vector@V?$CComPtr@UIDXGIResource@@@ATL@@V?$allocator@V?$CComPtr@UIDXGIResource@@@ATL@@@std@@@std@@QEAAX_K@Z"]}
-{"@id":"?wil_details_FeatureReporting_ReportUsageToServiceDirect@@YAHPEAUwil_details_FeatureReportingCache@@IHHW4wil_details_ServiceReportingKind@@I_K@Z","symbol_ids":["?wil_details_FeatureReporting_ReportUsageToServiceDirect@@YAHPEAUwil_details_FeatureReportingCache@@IHHW4wil_details_ServiceReportingKind@@I_K@Z","wil_details_FeatureReporting_ReportUsageToServiceDirect"]}
+{"@id":"?wil_details_RecordCachedUsage@@YAXIPEAUwil_details_FeatureReportingCache@@P6AXIIIPEBD@Z@Z","symbol_ids":["?wil_details_RecordCachedUsage@@YAXIPEAUwil_details_FeatureReportingCache@@P6AXIIIPEBD@Z@Z"]}
 {"@id":"AslStringSearchA","symbol_ids":["AslStringSearchA"]}
 {"@id":"`ATL::CComObject<CDXGIAdapter>::CreateInstance'::`1'::catch$23","symbol_ids":["`ATL::CComObject<CDXGIAdapter>::CreateInstance'::`1'::catch$23"]}
 {"@id":"`CLazyModule::ETWRundown'::`1'::dtor$2","symbol_ids":["`CLazyModule::ETWRundown'::`1'::dtor$2"]}

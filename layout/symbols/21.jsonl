@@ -1,19 +1,19 @@
-{"/rva":97708,"/size":0,"/vaddr":6442548652,"@id":"??1?$CComPtrBase@UID3D12RootSignature@@@ATL@@QEAA@XZ"}
-{"/rva":32848,"/size":0,"/vaddr":6442483792,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAHAAAO@@@V?$Valid@$0IIHKAAAB@@@VNoOp@@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@@@VDXGIContractHrBase@@@@QEAAJXZ"}
+{"/rva":96636,"/size":0,"/vaddr":6442547580,"@id":"??1?$CComPtrBase@UID3D12RootSignature@@@ATL@@QEAA@XZ"}
+{"/rva":32832,"/size":0,"/vaddr":6442483776,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAHAAAO@@@V?$Valid@$0IIHKAAAB@@@VNoOp@@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@@@VDXGIContractHrBase@@@@QEAAJXZ"}
 {"/rva":671128,"/size":0,"/vaddr":6443122072,"@id":"??_C@_0BD@LIAIMLDI@D3DKMTCloseAdapter@"}
 {"/rva":678616,"/size":0,"/vaddr":6443129560,"@id":"??_C@_0N@IFLPBIOP@message?5size@"}
-{"/rva":582864,"/size":268,"/vaddr":6443033808,"@id":"?Cleanup@CHDRConverterDx12@@UEAAXXZ"}
-{"/rva":162176,"/size":0,"/vaddr":6442613120,"@id":"?CreateInstance@?$CComCreator@V?$CComCachedTearOffObject@VCDXGISwapChainDWMLegacy@@@ATL@@@ATL@@SAJPEAXAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":543540,"/size":128,"/vaddr":6442994484,"@id":"?MarkPresent@CD3D12Device@@QEAAXPEBUDXGI_PRESENTSURFACE@@IPEBU_D3DKMT_PRESENT@@@Z"}
-{"/rva":399080,"/size":88,"/vaddr":6442850024,"@id":"?Refine@CClosestMMHelper@@QEAAXW4EDispModeField@@AEBUCDXGIEnumeratedMode@@@Z"}
-{"/rva":87864,"/size":224,"/vaddr":6442538808,"@id":"?RemoveOutput@CDXGIAdapter@@QEAAXPEAVCDXGIOutput@@@Z"}
-{"/rva":157584,"/size":16,"/vaddr":6442608528,"@id":"?Unmap@CSourceBitsDIBSection@@UEAAXXZ"}
-{"/procedure_size":22,"/rva":114344,"/size":22,"/vaddr":6442565288,"@id":"ATL::CComPtrBase<ID3D12Object>::~CComPtrBase<ID3D12Object>"}
+{"/rva":580224,"/size":268,"/vaddr":6443031168,"@id":"?Cleanup@CHDRConverterDx12@@UEAAXXZ"}
+{"/rva":161168,"/size":0,"/vaddr":6442612112,"@id":"?CreateInstance@?$CComCreator@V?$CComCachedTearOffObject@VCDXGISwapChainDWMLegacy@@@ATL@@@ATL@@SAJPEAXAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":541012,"/size":128,"/vaddr":6442991956,"@id":"?MarkPresent@CD3D12Device@@QEAAXPEBUDXGI_PRESENTSURFACE@@IPEBU_D3DKMT_PRESENT@@@Z"}
+{"/rva":396808,"/size":88,"/vaddr":6442847752,"@id":"?Refine@CClosestMMHelper@@QEAAXW4EDispModeField@@AEBUCDXGIEnumeratedMode@@@Z"}
+{"/rva":87048,"/size":224,"/vaddr":6442537992,"@id":"?RemoveOutput@CDXGIAdapter@@QEAAXPEAVCDXGIOutput@@@Z"}
+{"/rva":156576,"/size":16,"/vaddr":6442607520,"@id":"?Unmap@CSourceBitsDIBSection@@UEAAXXZ"}
+{"/procedure_size":22,"/rva":113208,"/size":22,"/vaddr":6442564152,"@id":"ATL::CComPtrBase<ID3D12Object>::~CComPtrBase<ID3D12Object>"}
 {"/rva":709736,"/size":0,"/vaddr":6443160680,"@id":"EventCreateSwapChain"}
-{"/procedure_size":20,"/rva":154304,"/size":20,"/vaddr":6442605248,"@id":"WindowClass::~WindowClass"}
+{"/procedure_size":20,"/rva":153296,"/size":20,"/vaddr":6442604240,"@id":"WindowClass::~WindowClass"}
 {"/rva":662304,"/size":0,"/vaddr":6443113248,"@id":"__imp_CloseHandle"}
 {"/rva":663312,"/size":0,"/vaddr":6443114256,"@id":"__imp_GetSidSubAuthority"}
-{"/procedure_size":12,"/rva":418223,"/size":12,"/vaddr":6442869167,"@id":"`CLazyModule::DCompositionInfo::SetSwapChain'::`1'::dtor$2"}
-{"/procedure_size":16,"/rva":211024,"/size":16,"/vaddr":6442661968,"@id":"`dynamic atexit destructor for 'g_Telemetry''"}
-{"/procedure_size":32,"/rva":203639,"/size":32,"/vaddr":6442654583,"@id":"`std::_Tree_alloc<0,std::_Tree_base_types<std::pair<_LUID const ,int>,std::allocator<std::pair<_LUID const ,int> > > >::_Buyheadnode'::`1'::catch$0"}
+{"/procedure_size":12,"/rva":415951,"/size":12,"/vaddr":6442866895,"@id":"`CLazyModule::DCompositionInfo::SetSwapChain'::`1'::dtor$2"}
+{"/procedure_size":16,"/rva":209888,"/size":16,"/vaddr":6442660832,"@id":"`dynamic atexit destructor for 'g_Telemetry''"}
+{"/procedure_size":32,"/rva":202503,"/size":32,"/vaddr":6442653447,"@id":"`std::_Tree_alloc<0,std::_Tree_base_types<std::pair<_LUID const ,int>,std::allocator<std::pair<_LUID const ,int> > > >::_Buyheadnode'::`1'::catch$0"}
 {"/rva":662256,"/size":0,"/vaddr":6443113200,"@id":"api-ms-win-core-errorhandling-l1-1-0_NULL_THUNK_DATA"}
