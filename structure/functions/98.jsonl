@@ -7,8 +7,7 @@
 {"@id":"ATL::`dynamic atexit destructor for '_AtlComModule''","symbol_ids":["ATL::`dynamic atexit destructor for '_AtlComModule''"]}
 {"@id":"__imp_load_DCompositionCreateSurfaceHandle","symbol_ids":["__imp_load_DCompositionCreateSurfaceHandle"]}
 {"@id":"__imp_load_GetDeviceCaps","symbol_ids":["__imp_load_GetDeviceCaps"]}
-{"@id":"`ATL::CComObject<CDXGIAdapter>::~CComObject<CDXGIAdapter>'::`1'::dtor$0","symbol_ids":["`ATL::CComObject<CDXGIAdapter>::~CComObject<CDXGIAdapter>'::`1'::dtor$0"]}
 {"@id":"`CDXGIFactory::OnAltEnter'::`1'::dtor$0","symbol_ids":["`CDXGIFactory::OnAltEnter'::`1'::dtor$0"]}
-{"@id":"`CDXGIFactory::~CDXGIFactory'::`1'::dtor$3","symbol_ids":["`CDXGIFactory::~CDXGIFactory'::`1'::dtor$3"]}
 {"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIOutput6>::SetPrivateDataHelper'::`1'::dtor$3","symbol_ids":["`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIOutput6>::SetPrivateDataHelper'::`1'::dtor$3"]}
 {"@id":"`CDXGIOutput::DuplicateOutputInternal'::`1'::dtor$0","symbol_ids":["`CDXGIOutput::DuplicateOutputInternal'::`1'::dtor$0"]}
+{"@id":"`CMTUseCountedObject<CDXGISwapChainDWMClass<CDXGISwapChainDWMLegacy> >::CMTUseCountedObject<CDXGISwapChainDWMClass<CDXGISwapChainDWMLegacy> >'::`1'::dtor$0","symbol_ids":["`CMTUseCountedObject<CDXGISwapChainDWMClass<CDXGISwapChainDWMLegacy> >::CMTUseCountedObject<CDXGISwapChainDWMClass<CDXGISwapChainDWMLegacy> >'::`1'::dtor$0"]}

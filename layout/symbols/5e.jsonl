@@ -1,16 +1,17 @@
-{"/rva":113304,"/size":0,"/vaddr":6442564248,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAB@@@V?$Valid@$0IAAAEAAC@@@VNoOp@@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@@@VDXGIContractHrBase@@@@QEAAJXZ"}
-{"/rva":489636,"/size":0,"/vaddr":6442940580,"@id":"??_C@_01CLKCMJKC@?5?$AA@"}
-{"/rva":457336,"/size":0,"/vaddr":6442908280,"@id":"??_C@_0BH@GFAEMOML@D3DKMTSetStereoEnabled?$AA@"}
-{"/rva":460744,"/size":0,"/vaddr":6442911688,"@id":"??_C@_0P@IPFDMIFL@text?5file?5busy?$AA@"}
-{"/rva":47696,"/size":0,"/vaddr":6442498640,"@id":"?AddObjectToDebug@?$CLockedIndirectFactoryChild@VCDXGIAdapter@@@@IEAAXPEAUIUnknown@@@Z"}
-{"/rva":46344,"/size":0,"/vaddr":6442497288,"@id":"?DllMainInt@CModule@@QEAAHPEAUHINSTANCE__@@KPEAX@Z"}
-{"/rva":115520,"/size":16,"/vaddr":6442566464,"@id":"?GetColorSpace1@CDXGISwapChain@@UEAA?AW4DXGI_COLOR_SPACE_TYPE@@XZ"}
-{"/rva":89360,"/size":96,"/vaddr":6442540304,"@id":"?GetDesc2@CDXGIAdapter@@UEAAJPEAUDXGI_ADAPTER_DESC2@@@Z"}
-{"/rva":142208,"/size":16,"/vaddr":6442593152,"@id":"?GetDevice@CDXGISwapChain@@WII@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":324952,"/size":112,"/vaddr":6442775896,"@id":"?_Grow@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAA_N_K_N@Z"}
-{"/rva":264864,"/size":104,"/vaddr":6442715808,"@id":"?erase@?$list@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@V?$allocator@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@2@@std@@QEAA?AV?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@2@V?$_List_const_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@2@@Z"}
-{"/procedure_size":25,"/rva":4752,"/size":25,"/vaddr":6442455696,"@id":"ATL::`dynamic initializer for '_AtlComModule''"}
-{"/procedure_size":109,"/rva":96560,"/size":109,"/vaddr":6442547504,"@id":"CDXGIFactory::QIFactory"}
-{"/rva":489440,"/size":0,"/vaddr":6442940384,"@id":"_GUID_5b160d0f_ac1b_4185_8ba8_b3ae42a5a455"}
-{"/rva":135432,"/size":12,"/vaddr":6442586376,"@id":"__imp_load_GetRegionData"}
-{"/rva":496380,"/size":0,"/vaddr":6442947324,"@id":"__real@43ff0000"}
+{"/rva":30644,"/size":0,"/vaddr":6442481588,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAB@@@V?$Valid@$0IAAAEAAC@@@VNoOp@@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@@@VDXGIContractHrBase@@@@QEAAJXZ"}
+{"/rva":452520,"/size":0,"/vaddr":6442903464,"@id":"??_7?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@6BIDXGISwapChainXAML@@@"}
+{"/rva":523956,"/size":0,"/vaddr":6442974900,"@id":"??_C@_01CLKCMJKC@?5?$AA@"}
+{"/rva":486720,"/size":0,"/vaddr":6442937664,"@id":"??_C@_0BH@GFAEMOML@D3DKMTSetStereoEnabled?$AA@"}
+{"/rva":489360,"/size":0,"/vaddr":6442940304,"@id":"??_C@_0P@IPFDMIFL@text?5file?5busy?$AA@"}
+{"/rva":111804,"/size":0,"/vaddr":6442562748,"@id":"?DllMainInt@CModule@@QEAAHPEAUHINSTANCE__@@KPEAX@Z"}
+{"/rva":128816,"/size":16,"/vaddr":6442579760,"@id":"?GetColorSpace1@CDXGISwapChain@@UEAA?AW4DXGI_COLOR_SPACE_TYPE@@XZ"}
+{"/rva":58640,"/size":96,"/vaddr":6442509584,"@id":"?GetDesc2@CDXGIAdapter@@UEAAJPEAUDXGI_ADAPTER_DESC2@@@Z"}
+{"/rva":161008,"/size":16,"/vaddr":6442611952,"@id":"?GetDevice@CDXGISwapChain@@WII@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":332772,"/size":112,"/vaddr":6442783716,"@id":"?_Grow@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAA_N_K_N@Z"}
+{"/rva":272980,"/size":104,"/vaddr":6442723924,"@id":"?erase@?$list@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@V?$allocator@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@2@@std@@QEAA?AV?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@2@V?$_List_const_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@2@@Z"}
+{"/procedure_size":25,"/rva":4768,"/size":25,"/vaddr":6442455712,"@id":"ATL::`dynamic initializer for '_AtlComModule''"}
+{"/procedure_size":109,"/rva":50480,"/size":109,"/vaddr":6442501424,"@id":"CDXGIFactory::QIFactory"}
+{"/rva":526408,"/size":0,"/vaddr":6442977352,"@id":"_GUID_5b160d0f_ac1b_4185_8ba8_b3ae42a5a455"}
+{"/rva":154044,"/size":12,"/vaddr":6442604988,"@id":"__imp_load_GetRegionData"}
+{"/rva":531196,"/size":0,"/vaddr":6442982140,"@id":"__real@43ff0000"}
+{"/procedure_size":12,"/rva":352427,"/size":12,"/vaddr":6442803371,"@id":"`CDXGIFactory::EnumAdapterByGpuPreference'::`1'::dtor$1"}

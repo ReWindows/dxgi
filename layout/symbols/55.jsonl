@@ -1,13 +1,12 @@
-{"/rva":268432,"/size":96,"/vaddr":6442719376,"@id":"??$Sample@$0FL@@@YAXPEAEPEAM@Z"}
-{"/rva":277904,"/size":232,"/vaddr":6442728848,"@id":"??$WritePixel@$0FJ@@@YAXPEAEPEBM@Z"}
-{"/rva":114440,"/size":0,"/vaddr":6442565384,"@id":"??0?$CFinalConstructHybridInfo@UCDXGISwapChainWrapper@@@@QEAA@PEAUCDXGISwapChainWrapper@@@Z"}
-{"/rva":410864,"/size":232,"/vaddr":6442861808,"@id":"??0CDXGIIndirectSwapChain@@QEAA@AEBUTConstructorArgs@0@PEAUILockOwner@@@Z"}
-{"/rva":111488,"/size":0,"/vaddr":6442562432,"@id":"??1?$CComPtr@UIDXGILightweightDevice@@@ATL@@QEAA@XZ"}
-{"/rva":28292,"/size":64,"/vaddr":6442479236,"@id":"??4?$unique_ptr@XUprocess_heap_deleter@wil@@@wistd@@QEAAAEAV01@$$QEAV01@@Z"}
-{"/rva":494200,"/size":0,"/vaddr":6442945144,"@id":"??_C@_04LAKIGNM@P010?$AA@"}
-{"/rva":464560,"/size":0,"/vaddr":6442915504,"@id":"??_C@_0BJ@ICLKOEPE@OsThunkDDIGetDeviceState?$AA@"}
-{"/rva":455760,"/size":0,"/vaddr":6442906704,"@id":"??_C@_0BJ@OLGCIBFB@D3DKMTReclaimAllocations?$AA@"}
-{"/rva":110524,"/size":0,"/vaddr":6442561468,"@id":"?UpgradeBufferCount@@YAIW4DXGI_SWAP_EFFECT@@0AEBUDXGI_SWAP_CHAIN_DESC_INTERNAL@@@Z"}
-{"/procedure_size":103,"/rva":8048,"/size":103,"/vaddr":6442458992,"@id":"CDXGISwapChain::SetRotation"}
-{"/rva":485208,"/size":0,"/vaddr":6442936152,"@id":"IDXGISwapChainPartner_SetColorSpace_Start"}
-{"/procedure_size":57,"/rva":4384,"/size":57,"/vaddr":6442455328,"@id":"wil::details::`dynamic initializer for 'g_header_init_WilInitialize_ResultMacros_DesktopOrSystem''"}
+{"/rva":276464,"/size":96,"/vaddr":6442727408,"@id":"??$Sample@$0FL@@@YAXPEAEPEAM@Z"}
+{"/rva":285856,"/size":220,"/vaddr":6442736800,"@id":"??$WritePixel@$0FJ@@@YAXPEAEPEBM@Z"}
+{"/rva":427920,"/size":256,"/vaddr":6442878864,"@id":"??0CDXGIIndirectSwapChain@@QEAA@AEBUTConstructorArgs@0@PEAUILockOwner@@@Z"}
+{"/rva":31488,"/size":0,"/vaddr":6442482432,"@id":"??1?$CComPtr@UIDXGILightweightDevice@@@ATL@@QEAA@XZ"}
+{"/rva":128576,"/size":64,"/vaddr":6442579520,"@id":"??4?$unique_ptr@XUprocess_heap_deleter@wil@@@wistd@@QEAAAEAV01@$$QEAV01@@Z"}
+{"/rva":528968,"/size":0,"/vaddr":6442979912,"@id":"??_C@_04LAKIGNM@P010?$AA@"}
+{"/rva":493120,"/size":0,"/vaddr":6442944064,"@id":"??_C@_0BJ@ICLKOEPE@OsThunkDDIGetDeviceState?$AA@"}
+{"/rva":483056,"/size":0,"/vaddr":6442934000,"@id":"??_C@_0BJ@OLGCIBFB@D3DKMTReclaimAllocations?$AA@"}
+{"/rva":123640,"/size":0,"/vaddr":6442574584,"@id":"?UpgradeBufferCount@@YAIW4DXGI_SWAP_EFFECT@@0AEBUDXGI_SWAP_CHAIN_DESC_INTERNAL@@@Z"}
+{"/procedure_size":122,"/rva":22144,"/size":122,"/vaddr":6442473088,"@id":"CDXGISwapChain::SetRotation"}
+{"/rva":520040,"/size":0,"/vaddr":6442970984,"@id":"IDXGISwapChainPartner_SetColorSpace_Start"}
+{"/procedure_size":57,"/rva":4400,"/size":57,"/vaddr":6442455344,"@id":"wil::details::`dynamic initializer for 'g_header_init_WilInitialize_ResultMacros_DesktopOrSystem''"}

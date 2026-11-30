@@ -4,9 +4,11 @@
 {"@id":"??1CETWEvent_IDXGIOutput_GetDisplayModeList@@QEAA@XZ","symbol_ids":["??1CETWEvent_IDXGIOutput_GetDisplayModeList@@QEAA@XZ"]}
 {"@id":"?AppPreventedFlip@CDXGISwapChain@@QEBAXXZ","symbol_ids":["?AppPreventedFlip@CDXGISwapChain@@QEBAXXZ"]}
 {"@id":"?EscapeCB@@YAJPEAXPEBU_D3DDDICB_ESCAPE@@@Z","symbol_ids":["?EscapeCB@@YAJPEAXPEBU_D3DDDICB_ESCAPE@@@Z"]}
-{"@id":"?GetDesc1@CDXGIOutput@@UEAAJPEAUDXGI_OUTPUT_DESC1@@@Z","symbol_ids":["?GetDesc1@CDXGIOutput@@UEAAJPEAUDXGI_OUTPUT_DESC1@@@Z","CDXGIOutput::GetDesc1"]}
+{"@id":"?GetDesc1@CDXGIOutput@@UEAAJPEAUDXGI_OUTPUT_DESC1@@@Z","symbol_ids":["?GetDesc1@CDXGIOutput@@UEAAJPEAUDXGI_OUTPUT_DESC1@@@Z"]}
 {"@id":"?GetFullscreenState@CDXGISwapChain@@UEAAJPEAHPEAPEAUIDXGIOutput@@@Z","symbol_ids":["?GetFullscreenState@CDXGISwapChain@@UEAAJPEAHPEAPEAUIDXGIOutput@@@Z","CDXGISwapChain::GetFullscreenState"]}
+{"@id":"?GetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGIFactory6@@@@UEAAJAEBU_GUID@@PEAIPEAX@Z","symbol_ids":["?GetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGIFactory6@@@@UEAAJAEBU_GUID@@PEAIPEAX@Z","?GetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGILightweightDevice@@@@UEAAJAEBU_GUID@@PEAIPEAX@Z","?GetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGIOutputDuplication@@@@UEAAJAEBU_GUID@@PEAIPEAX@Z"]}
+{"@id":"?Release@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WKA@EAAKXZ","symbol_ids":["?Release@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WKA@EAAKXZ"]}
 {"@id":"?ValidateResizeBuffers@CDXGISwapChain@@QEBAJW4EResizeEntryPoint@@IIIW4DXGI_FORMAT@@IPEBIPEBQEAUIUnknown@@@Z","symbol_ids":["?ValidateResizeBuffers@CDXGISwapChain@@QEBAJW4EResizeEntryPoint@@IIIW4DXGI_FORMAT@@IPEBIPEBQEAUIUnknown@@@Z","CDXGISwapChain::ValidateResizeBuffers"]}
 {"@id":"?_Xout_of_range@std@@YAXPEBD@Z","symbol_ids":["?_Xout_of_range@std@@YAXPEBD@Z"]}
-{"@id":"`CDXGISwapChain::FinalConstruct'::`1'::dtor$1","symbol_ids":["`CDXGISwapChain::FinalConstruct'::`1'::dtor$1"]}
 {"@id":"`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::dtor$4","symbol_ids":["`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::dtor$4"]}
+{"@id":"`std::_Unguarded_partition<SAdapterDesc * __ptr64>'::`1'::dtor$12","symbol_ids":["`std::_Unguarded_partition<SAdapterDesc * __ptr64>'::`1'::dtor$12"]}

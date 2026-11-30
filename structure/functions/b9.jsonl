@@ -1,9 +1,9 @@
 {"@id":"??0CDXGIOutput@@QEAA@XZ","symbol_ids":["??0CDXGIOutput@@QEAA@XZ"]}
-{"@id":"?LowerBound@RawUsageIndex@details_abi@wil@@AEAAPEAEPEAE_KPEAX1@Z","symbol_ids":["?LowerBound@RawUsageIndex@details_abi@wil@@AEAAPEAEPEAE_KPEAX1@Z","wil::details_abi::RawUsageIndex::LowerBound"]}
+{"@id":"?LowerBound@RawUsageIndex@details_abi@wil@@AEAAPEAEPEAE_KPEAX1@Z","symbol_ids":["?LowerBound@RawUsageIndex@details_abi@wil@@AEAAPEAEPEAE_KPEAX1@Z"]}
 {"@id":"?RemoveAdapter@CDXGIFactory@@QEAAXPEAVCDXGIAdapter@@@Z","symbol_ids":["?RemoveAdapter@CDXGIFactory@@QEAAXPEAVCDXGIAdapter@@@Z","CDXGIFactory::RemoveAdapter"]}
+{"@id":"?SwapBuffers@CDXGISwapChainDWMLegacy@@UEAAJII@Z","symbol_ids":["?SwapBuffers@CDXGISwapChainDWMLegacy@@UEAAJII@Z"]}
 {"@id":"?ensure@heap_buffer@details_abi@wil@@QEAA_N_K@Z","symbol_ids":["?ensure@heap_buffer@details_abi@wil@@QEAA_N_K@Z"]}
 {"@id":"McTemplateU0pqpp","symbol_ids":["McTemplateU0pqpp"]}
 {"@id":"McTemplateU0qqqqx","symbol_ids":["McTemplateU0qqqqx"]}
-{"@id":"`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC>'::`1'::catch$3","symbol_ids":["`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC>'::`1'::catch$3"]}
 {"@id":"`SwapChainWindowEventHook'::`1'::dtor$2","symbol_ids":["`SwapChainWindowEventHook'::`1'::dtor$2"]}
 {"@id":"wil::details::`dynamic atexit destructor for 'g_enabledStateManager''","symbol_ids":["wil::details::`dynamic atexit destructor for 'g_enabledStateManager''"]}

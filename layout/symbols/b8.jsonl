@@ -1,11 +1,10 @@
-{"/rva":111488,"/size":0,"/vaddr":6442562432,"@id":"??1?$CComPtr@UIDXGIDevice1@@@ATL@@QEAA@XZ"}
-{"/rva":456976,"/size":0,"/vaddr":6442907920,"@id":"??_C@_0BD@CCEDDPFJ@D3DKMTCreateDevice?$AA@"}
-{"/rva":115440,"/size":0,"/vaddr":6442566384,"@id":"?CreateSubresourceSurface@?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAJIPEAPEAUIDXGISurface2@@@Z"}
-{"/rva":57904,"/size":32,"/vaddr":6442508848,"@id":"?GetHardwareProtection@CDXGISwapChain@@UEAAJPEAH@Z"}
-{"/rva":142288,"/size":16,"/vaddr":6442593232,"@id":"?GetParent@CDXGISwapChain@@WIA@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":140640,"/size":16,"/vaddr":6442591584,"@id":"?Release@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@WJA@EAAKXZ"}
-{"/rva":23276,"/size":100,"/vaddr":6442474220,"@id":"?ReportUsageToService@?$Feature@U__WilFeatureTraits_Feature_DXGIOnDDisplay@@@wil@@CAX_NW4ReportingKind@2@_K@Z"}
-{"/procedure_size":152,"/rva":73712,"/size":152,"/vaddr":6442524656,"@id":"CDXGIFactory::EnumAdapters"}
-{"/procedure_size":185,"/rva":5760,"/size":185,"/vaddr":6442456704,"@id":"CDXGIOutput::CheckOverlaySupport"}
-{"/procedure_size":12,"/rva":335331,"/size":12,"/vaddr":6442786275,"@id":"`CMTUseCountedObject<CDXGIIndirectSwapChain>::~CMTUseCountedObject<CDXGIIndirectSwapChain>'::`1'::dtor$0"}
-{"/procedure_size":32,"/rva":317055,"/size":32,"/vaddr":6442767999,"@id":"`std::_List_buy<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo>,std::allocator<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo> > >::_Buynode<HWND__ * __ptr64 & __ptr64,CLazyModule::DCompositionInfo>'::`1'::catch$0"}
+{"/rva":484272,"/size":0,"/vaddr":6442935216,"@id":"??_C@_0BD@CCEDDPFJ@D3DKMTCreateDevice?$AA@"}
+{"/rva":128720,"/size":0,"/vaddr":6442579664,"@id":"?CreateSubresourceSurface@?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAJIPEAPEAUIDXGISurface2@@@Z"}
+{"/rva":140544,"/size":32,"/vaddr":6442591488,"@id":"?GetHardwareProtection@CDXGISwapChain@@UEAAJPEAH@Z"}
+{"/rva":161088,"/size":16,"/vaddr":6442612032,"@id":"?GetParent@CDXGISwapChain@@WIA@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":158688,"/size":16,"/vaddr":6442609632,"@id":"?Release@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@WJA@EAAKXZ"}
+{"/rva":131372,"/size":88,"/vaddr":6442582316,"@id":"?ReportUsageToService@?$Feature@U__WilFeatureTraits_Feature_DXGIOnDDisplay@@@wil@@CAX_NW4ReportingKind@2@_K@Z"}
+{"/procedure_size":152,"/rva":75440,"/size":152,"/vaddr":6442526384,"@id":"CDXGIFactory::EnumAdapters"}
+{"/procedure_size":185,"/rva":13744,"/size":185,"/vaddr":6442464688,"@id":"CDXGIOutput::CheckOverlaySupport"}
+{"/procedure_size":12,"/rva":367747,"/size":12,"/vaddr":6442818691,"@id":"`<lambda_8181449277309d54c51f5b1f1775dd4a>::operator()'::`1'::dtor$1"}
+{"/procedure_size":32,"/rva":324015,"/size":32,"/vaddr":6442774959,"@id":"`std::_List_buy<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo>,std::allocator<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo> > >::_Buynode<HWND__ * __ptr64 & __ptr64,CLazyModule::DCompositionInfo>'::`1'::catch$0"}

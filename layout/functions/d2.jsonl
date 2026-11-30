@@ -1,9 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":282612,"/size":44,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAE@@@VNoOp@@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@@@@@YAII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":242264,"/size":152,"@id":"??_GNode@?$ThreadLocalStorage@UThreadLocalData@details_abi@wil@@@details_abi@wil@@QEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":115808,"/size":32,"@id":"?CheckMultiplaneOverlaySupport@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAJPEAUIDXGIResource@@IPEBUDXGI_CHECK_MULTIPLANEOVERLAYSUPPORT_PLANE_INFO@@PEAH2PEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":101792,"/size":180,"@id":"?CreateDXGIFactoryActualImpl@@YAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":109904,"/size":270,"@id":"?FindAppRegKey@@YA_NPEBDPEADPEA_KPEA_N0I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":112880,"/size":154,"@id":"?RetrieveKMTHandle@@YAIPEAUIUnknown@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":253491,"/size":98,"@id":"`CDXGIOutputDuplication::AcquireNextFrame'::`1'::catch$7"}
-{"/cfg_edges":[],"/instructions":[],"/rva":286718,"/size":19,"@id":"`CDXGIOutputDuplication::~CDXGIOutputDuplication'::`1'::dtor$3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":282140,"/size":39,"@id":"`std::_Uninit_def_fill_n<DISPLAYCONFIG_MODE_INFO * __ptr64,unsigned __int64,std::allocator<DISPLAYCONFIG_MODE_INFO>,DISPLAYCONFIG_MODE_INFO>'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":290560,"/size":44,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAE@@@VNoOp@@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@@@@@YAII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129088,"/size":32,"@id":"?CheckMultiplaneOverlaySupport@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAJPEAUIDXGIResource@@IPEBUDXGI_CHECK_MULTIPLANEOVERLAYSUPPORT_PLANE_INFO@@PEAH2PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40576,"/size":192,"@id":"?CreateDXGIFactoryActualImpl@@YAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":120380,"/size":270,"@id":"?FindAppRegKey@@YA_NPEBDPEADPEA_KPEA_N0I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":422688,"/size":32,"@id":"?GetFrameStatistics@CDXGISwapChainDWMLegacy@@UEAAJPEAUDXGI_FRAME_STATISTICS@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30020,"/size":154,"@id":"?RetrieveKMTHandle@@YAIPEAUIUnknown@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":290107,"/size":39,"@id":"`std::_Uninit_def_fill_n<DISPLAYCONFIG_MODE_INFO * __ptr64,unsigned __int64,std::allocator<DISPLAYCONFIG_MODE_INFO>,DISPLAYCONFIG_MODE_INFO>'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":364165,"/size":148,"@id":"`std::vector<SAdapterDesc,std::allocator<SAdapterDesc> >::_Insert_n'::`1'::catch$8"}

@@ -1,13 +1,11 @@
 {"@id":"??$StretchScanline@$0FI@$0FH@@@YAXPEAEII0II@Z","symbol_ids":["??$StretchScanline@$0FI@$0FH@@@YAXPEAEII0II@Z","??$StretchScanline@$0FI@$0FI@@@YAXPEAEII0II@Z","??$StretchScanline@$0FI@$0FL@@@YAXPEAEII0II@Z"]}
 {"@id":"??0CETWEvent_IDXGIOutput_TakeOwnership@@QEAA@PEAXPEBUIUnknown@@H@Z","symbol_ids":["??0CETWEvent_IDXGIOutput_TakeOwnership@@QEAA@PEAXPEBUIUnknown@@H@Z"]}
+{"@id":"??1?$unique_any_t@V?$unique_storage@U?$handle_null_resource_policy@P6AHPEAX@Z$1?CloseHandle@@YAH0@Z@details@wil@@@details@wil@@@wil@@QEAA@XZ","symbol_ids":["??1?$unique_any_t@V?$unique_storage@U?$handle_null_resource_policy@P6AHPEAX@Z$1?CloseHandle@@YAH0@Z@details@wil@@@details@wil@@@wil@@QEAA@XZ"]}
 {"@id":"?AddRef@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@UEAAKXZ","symbol_ids":["?AddRef@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@UEAAKXZ"]}
 {"@id":"?ApplyCompatResolutionQuirking@@YAXPEAI0@Z","symbol_ids":["?ApplyCompatResolutionQuirking@@YAXPEAI0@Z","ApplyCompatResolutionQuirking"]}
 {"@id":"?DestroyMutex@CDXGIMutexInSeparateThread@@QEAAXXZ","symbol_ids":["?DestroyMutex@CDXGIMutexInSeparateThread@@QEAAXXZ","CDXGIMutexInSeparateThread::DestroyMutex"]}
-{"@id":"?UseProxyFlip@CDXGISwapChain@@AEAA_NXZ","symbol_ids":["?UseProxyFlip@CDXGISwapChain@@AEAA_NXZ","CDXGISwapChain::UseProxyFlip"]}
 {"@id":"?WilApi_GetFeatureEnabledState@details@wil@@YA?AW4FEATURE_ENABLED_STATE@@IW4FEATURE_CHANGE_TIME@@@Z","symbol_ids":["?WilApi_GetFeatureEnabledState@details@wil@@YA?AW4FEATURE_ENABLED_STATE@@IW4FEATURE_CHANGE_TIME@@@Z","wil::details::WilApi_GetFeatureEnabledState"]}
 {"@id":"?_Destroy@?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@IEAAXPEAUSAdapterDesc@@0@Z","symbol_ids":["?_Destroy@?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@IEAAXPEAUSAdapterDesc@@0@Z"]}
+{"@id":"?_GetEntries@CDXGISwapChain@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ","symbol_ids":["?_GetEntries@CDXGISwapChain@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ"]}
 {"@id":"`ATL::CComObject<CDXGIFactory>::CreateInstance'::`1'::dtor$0","symbol_ids":["`ATL::CComObject<CDXGIFactory>::CreateInstance'::`1'::dtor$0"]}
-{"@id":"`AutoHDC<ATL::CComPtr<IDXGISurface1> >::~AutoHDC<ATL::CComPtr<IDXGISurface1> >'::`1'::dtor$0","symbol_ids":["`AutoHDC<ATL::CComPtr<IDXGISurface1> >::~AutoHDC<ATL::CComPtr<IDXGISurface1> >'::`1'::dtor$0"]}
-{"@id":"`CDXGIFactory::EnumAdapterByLuid'::`1'::catch$1","symbol_ids":["`CDXGIFactory::EnumAdapterByLuid'::`1'::catch$1"]}
-{"@id":"`CDXGIOutput::FindClosestMatchingModeFromDesktop'::`1'::catch$0","symbol_ids":["`CDXGIOutput::FindClosestMatchingModeFromDesktop'::`1'::catch$0"]}
-{"@id":"`CDXGISwapChain::DestroyBackBuffers'::`1'::dtor$8","symbol_ids":["`CDXGISwapChain::DestroyBackBuffers'::`1'::dtor$8"]}
+{"@id":"`std::vector<unsigned short,std::allocator<unsigned short> >::_Construct_n'::`1'::catch$0","symbol_ids":["`std::vector<unsigned short,std::allocator<unsigned short> >::_Construct_n'::`1'::catch$0"]}

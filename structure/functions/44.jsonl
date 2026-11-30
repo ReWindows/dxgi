@@ -10,5 +10,3 @@
 {"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIOutput6>::SetPrivateDataHelper'::`1'::dtor$7","symbol_ids":["`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIOutput6>::SetPrivateDataHelper'::`1'::dtor$7"]}
 {"@id":"`CDXGISwapChain::GetFrameStatisticsCore'::`1'::dtor$0","symbol_ids":["`CDXGISwapChain::GetFrameStatisticsCore'::`1'::dtor$0"]}
 {"@id":"`CDXGISwapChain::ScenarioResizeTarget'::`1'::dtor$4","symbol_ids":["`CDXGISwapChain::ScenarioResizeTarget'::`1'::dtor$4"]}
-{"@id":"`CDXGISwapChain::~CDXGISwapChain'::`1'::dtor$1","symbol_ids":["`CDXGISwapChain::~CDXGISwapChain'::`1'::dtor$1"]}
-{"@id":"`CDXGISwapChain::~CDXGISwapChain'::`1'::dtor$12","symbol_ids":["`CDXGISwapChain::~CDXGISwapChain'::`1'::dtor$12"]}

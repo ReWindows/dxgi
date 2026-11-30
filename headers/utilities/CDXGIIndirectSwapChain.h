@@ -1,12 +1,18 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 22 member(s).
+// Reconstructed from dxgi.dll by Windissect. 31 member(s).
 class CDXGIIndirectSwapChain {
 public:
     // Category: Method | Source: PDB Internal
+    // Symbol: ?Abandon@CDXGIIndirectSwapChain@@QEAAJXZ
+    long Abandon();
+    // Category: Method | Source: PDB Internal
     // Symbol: ?AcquireBuffer@CDXGIIndirectSwapChain@@UEAAJPEAIPEAPEAUIDXGIResource@@@Z
     virtual long AcquireBuffer(unsigned int *, IDXGIResource * *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?AddBuffer@CDXGIIndirectSwapChain@@UEAAJPEAUIDXGIResource@@@Z
+    virtual long AddBuffer(IDXGIResource *);
     // Category: Ctor | Source: PDB Internal
     // Symbol: ??0CDXGIIndirectSwapChain@@QEAA@AEBUTConstructorArgs@0@PEAUILockOwner@@@Z
     CDXGIIndirectSwapChain(WindissectOpaque const &, ILockOwner *);
@@ -28,6 +34,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?ReleaseBuffer@CDXGIIndirectSwapChain@@UEAAJIPEAX@Z
     virtual long ReleaseBuffer(unsigned int, void *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?RemoveBuffer@CDXGIIndirectSwapChain@@UEAAJPEAUIDXGIResource@@@Z
+    virtual long RemoveBuffer(IDXGIResource *);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?SetForOutput@CDXGIIndirectSwapChain@@QEAAJPEAUIDXGIOutput@@PEAUIUnknown@@@Z
     long SetForOutput(IDXGIOutput *, IUnknown *);
@@ -49,6 +58,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?UCQueryInterface@CDXGIIndirectSwapChain@@UEAAJKAEBU_GUID@@PEAPEAX@Z
     virtual long UCQueryInterface(unsigned long, _GUID const &, void * *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?UnOrderedPresent@CDXGIIndirectSwapChain@@UEAAJPEAUIDXGIResource@@IPEAX@Z
+    virtual long UnOrderedPresent(IDXGIResource *, unsigned int, void *);
     // Category: Dtor | Source: PDB Internal
     // Symbol: ??1CDXGIIndirectSwapChain@@QEAA@XZ
     ~CDXGIIndirectSwapChain();
@@ -57,8 +69,17 @@ private:
     // Symbol: ?Create@CDXGIIndirectSwapChain@@AEAAXPEBU_SECURITY_ATTRIBUTES@@KPEBGKPEAPEAUIDXGIResource@@PEAX@Z
     void Create(_SECURITY_ATTRIBUTES const *, unsigned long, unsigned short const *, unsigned long, IDXGIResource * *, void *);
     // Category: Method | Source: PDB Internal
+    // Symbol: ?EnsureTextureTableSize@CDXGIIndirectSwapChain@@AEAAJI_N@Z
+    long EnsureTextureTableSize(unsigned int, bool);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?FindTableSlot@CDXGIIndirectSwapChain@@AEAA_NPEAUIDXGIResource@@PEAI@Z
+    bool FindTableSlot(IDXGIResource *, unsigned int *);
+    // Category: Method | Source: PDB Internal
     // Symbol: ?FlushDevice@CDXGIIndirectSwapChain@@AEAAXXZ
     void FlushDevice();
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?FreeTableSlot@CDXGIIndirectSwapChain@@AEAAXI@Z
+    void FreeTableSlot(unsigned int);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetMetaDataInternal@CDXGIIndirectSwapChain@@AEAAJIPEAXPEAI_N@Z
     long GetMetaDataInternal(unsigned int, void *, unsigned int *, bool);
@@ -68,7 +89,13 @@ private:
     // Category: Method | Source: PDB Internal
     // Symbol: ?InitThunks@CDXGIIndirectSwapChain@@AEAAJXZ
     long InitThunks();
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?IsNonSequenceConsumer@CDXGIIndirectSwapChain@@AEAA_NXZ
+    bool IsNonSequenceConsumer();
     // Category: Method | Source: PDB Internal
     // Symbol: ?Open@CDXGIIndirectSwapChain@@AEAAXPEAXKHPEBG0K@Z
     void Open(void *, unsigned long, int, unsigned short const *, void *, unsigned long);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?ProcessAcquire@CDXGIIndirectSwapChain@@AEAAJPEAU_D3DKMT_ACQUIRESWAPCHAIN@@PEAIPEAPEAUIDXGIResource@@@Z
+    long ProcessAcquire(_D3DKMT_ACQUIRESWAPCHAIN *, unsigned int *, IDXGIResource * *);
 };

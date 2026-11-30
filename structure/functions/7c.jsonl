@@ -1,10 +1,10 @@
 {"@id":"??$_Median@PEAUCDXGIEnumeratedMode@@U?$less@VCDXGIModeDesc@@@std@@@std@@YAXPEAUCDXGIEnumeratedMode@@00U?$less@VCDXGIModeDesc@@@0@@Z","symbol_ids":["??$_Median@PEAUCDXGIEnumeratedMode@@U?$less@VCDXGIModeDesc@@@std@@@std@@YAXPEAUCDXGIEnumeratedMode@@00U?$less@VCDXGIModeDesc@@@0@@Z"]}
 {"@id":"??0?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@QEAA@AEBUTConstructorArgs@0@PEAUILockOwner@@@Z","symbol_ids":["??0?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@QEAA@AEBUTConstructorArgs@0@PEAUILockOwner@@@Z"]}
 {"@id":"?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WLA@EAAKXZ","symbol_ids":["?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WLA@EAAKXZ"]}
-{"@id":"?EnsureSubscribedToUsageFlush@EnabledStateManager@details@wil@@QEAAXP6AXPEAX@Z@Z","symbol_ids":["?EnsureSubscribedToUsageFlush@EnabledStateManager@details@wil@@QEAAXP6AXPEAX@Z@Z","wil::details::EnabledStateManager::EnsureSubscribedToUsageFlush"]}
+{"@id":"?EnsureSubscribedToUsageFlush@EnabledStateManager@details@wil@@QEAAXP6AXPEAX@Z@Z","symbol_ids":["?EnsureSubscribedToUsageFlush@EnabledStateManager@details@wil@@QEAAXP6AXPEAX@Z@Z"]}
 {"@id":"?GetDestSize@CDXGISwapChain@@UEAAJPEAI0@Z","symbol_ids":["?GetDestSize@CDXGISwapChain@@UEAAJPEAI0@Z"]}
-{"@id":"?IncrementPresentCount@CDXGISwapChain@@IEAAXXZ","symbol_ids":["?IncrementPresentCount@CDXGISwapChain@@IEAAXXZ"]}
 {"@id":"?SetAdapterCapabilities@CDXGIBaseAdapter@@UEAAXPEAUDXGI_ADAPTER_CAPABILITIES@@@Z","symbol_ids":["?SetAdapterCapabilities@CDXGIBaseAdapter@@UEAAXPEAUDXGI_ADAPTER_CAPABILITIES@@@Z"]}
+{"@id":"?SetPrivateDataInterface@CDXGISwapChainDWMLegacy@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z","symbol_ids":["?SetPrivateDataInterface@CDXGISwapChainDWMLegacy@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"]}
 {"@id":"__imp_load_LoadCursorW","symbol_ids":["__imp_load_LoadCursorW"]}
 {"@id":"__imp_load_PeekMessageA","symbol_ids":["__imp_load_PeekMessageA"]}
 {"@id":"__security_check_cookie","symbol_ids":["__security_check_cookie"]}

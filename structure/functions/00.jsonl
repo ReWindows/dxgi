@@ -1,5 +1,5 @@
-{"@id":"??0?$CMTUseCountedObject@VCDXGISwapChain@@@@QEAA@PEAXAEBUTConstructorArgs@CDXGISwapChain@@PEAUILockOwner@@AEBU_GUID@@PEAPEAX@Z","symbol_ids":["??0?$CMTUseCountedObject@VCDXGISwapChain@@@@QEAA@PEAXAEBUTConstructorArgs@CDXGISwapChain@@PEAUILockOwner@@AEBU_GUID@@PEAPEAX@Z","CMTUseCountedObject<CDXGISwapChain>::CMTUseCountedObject<CDXGISwapChain>"]}
 {"@id":"??1GameConfigStore@@QEAA@XZ","symbol_ids":["??1GameConfigStore@@QEAA@XZ"]}
 {"@id":"?GetAdapterLuid@CDXGIOutput@@QEBA?AU_LUID@@XZ","symbol_ids":["?GetAdapterLuid@CDXGIOutput@@QEBA?AU_LUID@@XZ"]}
 {"@id":"?UnregisterVideoMemoryBudgetChangeNotification@CDXGIAdapter@@UEAAXK@Z","symbol_ids":["?UnregisterVideoMemoryBudgetChangeNotification@CDXGIAdapter@@UEAAXK@Z"]}
 {"@id":"_TlgEnableCallback","symbol_ids":["_TlgEnableCallback"]}
+{"@id":"`CDXGIOutputDuplication::AcquireNextFrame'::`1'::catch$25","symbol_ids":["`CDXGIOutputDuplication::AcquireNextFrame'::`1'::catch$25"]}

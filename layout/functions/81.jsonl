@@ -1,7 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":349120,"/size":814,"@id":"?DumpObject@CDXGIFactory@@UEAAJPEAUIUnknown@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":16748,"/size":96,"@id":"?GenerateBlockListAdapterString@CDriverBlockList@@AEBAXAEBUSAdapterDesc@@_NPEAG_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":394628,"/size":124,"@id":"?RestoreDesktopMode@CPrepWin32Sentinel@CDXGISwapChain@@AEAAXPEAVCDXGIOutput@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":314612,"/size":100,"@id":"?erase@?$vector@UDISPLAYCONFIG_PATH_INFO@@V?$allocator@UDISPLAYCONFIG_PATH_INFO@@@std@@@std@@QEAA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@UDISPLAYCONFIG_PATH_INFO@@@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@UDISPLAYCONFIG_PATH_INFO@@@std@@@std@@@2@0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":132784,"/size":6,"@id":"_initterm"}
-{"/cfg_edges":[],"/instructions":[],"/rva":149939,"/size":27,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGISwapChain4>::SetPrivateDataHelper'::`1'::catch$13"}
-{"/cfg_edges":[],"/instructions":[],"/rva":4624,"/size":25,"@id":"`dynamic initializer for 'g_Telemetry''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42040,"/size":109,"@id":"??1?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGIFactory6@@@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":245636,"/size":24,"@id":"??1?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAUHKEY__@@P6AJPEAU1@@Z$1?RegCloseKey@@YAJ0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@$0A@$$T@details@wil@@@details@wil@@@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":159792,"/size":16,"@id":"?AddRef@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WII@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":350288,"/size":813,"@id":"?DumpObject@CDXGIFactory@@UEAAJPEAUIUnknown@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":62980,"/size":96,"@id":"?GenerateBlockListAdapterString@CDriverBlockList@@AEBAXAEBUSAdapterDesc@@_NPEAG_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":404324,"/size":124,"@id":"?RestoreDesktopMode@CPrepWin32Sentinel@CDXGISwapChain@@AEAAXPEAVCDXGIOutput@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":321748,"/size":100,"@id":"?erase@?$vector@UDISPLAYCONFIG_PATH_INFO@@V?$allocator@UDISPLAYCONFIG_PATH_INFO@@@std@@@std@@QEAA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@UDISPLAYCONFIG_PATH_INFO@@@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@UDISPLAYCONFIG_PATH_INFO@@@std@@@std@@@2@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":151669,"/size":6,"@id":"_initterm"}
+{"/cfg_edges":[],"/instructions":[],"/rva":382470,"/size":12,"@id":"`CDXGISwapChain::EnsureChildDeviceInternal'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":164336,"/size":66,"@id":"`CDXGISwapChain::SetFullscreenState'::`1'::catch$30"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4640,"/size":25,"@id":"`dynamic initializer for 'g_Telemetry''"}

@@ -1,8 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":269156,"/size":144,"@id":"??$StretchScanline@$09$0FF@@@YAXPEAEII0II@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":143456,"/size":16,"@id":"?AddRef@?$CComObject@VCDXGIAdapter@@@ATL@@W7EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":14768,"/size":346,"@id":"?Init@StereoModuleData@@QEAAXPEA_N0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":247000,"/size":64,"@id":"?ReportFailure_Hr@details@wil@@YAXPEAXIPEBD110W4FailureType@2@J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":13068,"/size":12,"@id":"?ValidFlipFormat@@YA_NW4DXGI_FORMAT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":133072,"/size":136,"@id":"__imp_load_DwmpEnableDDASupport"}
-{"/cfg_edges":[],"/instructions":[],"/rva":146984,"/size":12,"@id":"`CDXGIFactory::CreateSwapChainImpl'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":147238,"/size":12,"@id":"`CDXGIFactory::SampleAdapters'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":277188,"/size":144,"@id":"??$StretchScanline@$09$0FF@@@YAXPEAEII0II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":425228,"/size":36,"@id":"??0NotificationRecord@NotificationRegistry@@QEAA@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":158528,"/size":16,"@id":"?AddRef@?$CComObject@VCDXGIAdapter@@@ATL@@W7EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8932,"/size":351,"@id":"?Init@StereoModuleData@@QEAAXPEA_N0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":254012,"/size":64,"@id":"?ReportFailure_Hr@details@wil@@YAXPEAXIPEBD110W4FailureType@2@J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10968,"/size":12,"@id":"?ValidFlipFormat@@YA_NW4DXGI_FORMAT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":156142,"/size":133,"@id":"__imp_load_DwmpEnableDDASupport"}
+{"/cfg_edges":[],"/instructions":[],"/rva":166610,"/size":12,"@id":"`CDXGIFactory::CreateSwapChainImpl'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":166861,"/size":12,"@id":"`CDXGIFactory::SampleAdapters'::`1'::dtor$0"}

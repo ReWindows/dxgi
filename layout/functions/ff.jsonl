@@ -1,7 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":107356,"/size":82,"@id":"?DeInit@StereoModuleData@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":352352,"/size":12,"@id":"`CDXGIFactory::EnumOutputByLuid'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":362362,"/size":12,"@id":"`CDXGIFactory::OnPrintScreen'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":145426,"/size":52,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$12"}
-{"/cfg_edges":[],"/instructions":[],"/rva":370592,"/size":12,"@id":"`CDXGISwapChain::WithChildDevice<long,<lambda_72ebb1e61c294d7c0a349f4bd1d25456> >'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":354484,"/size":12,"@id":"`FullscreenWatchdogThreadWorker'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":150434,"/size":32,"@id":"`std::vector<_D3DKMT_ADAPTERINFO,std::allocator<_D3DKMT_ADAPTERINFO> >::_Reallocate'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42372,"/size":82,"@id":"??$_Sort@PEAU?$pair@PEBUSAdapterDesc@@I@std@@_JVAdapterPerfSorter@@@std@@YAXPEAU?$pair@PEBUSAdapterDesc@@I@0@0_JVAdapterPerfSorter@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":121292,"/size":82,"@id":"?DeInit@StereoModuleData@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":164580,"/size":16,"@id":"`ATL::CComCachedTearOffObject<CDXGISwapChainDWMLegacy>::CComCachedTearOffObject<CDXGISwapChainDWMLegacy>'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":353152,"/size":12,"@id":"`CDXGIFactory::EnumOutputByLuid'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":360090,"/size":12,"@id":"`CDXGIFactory::OnPrintScreen'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":168966,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$12"}
+{"/cfg_edges":[],"/instructions":[],"/rva":364942,"/size":12,"@id":"`CDXGISwapChain::WithChildDevice<long,<lambda_72ebb1e61c294d7c0a349f4bd1d25456> >'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":354938,"/size":12,"@id":"`FullscreenWatchdogThreadWorker'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":162871,"/size":32,"@id":"`std::vector<_D3DKMT_ADAPTERINFO,std::allocator<_D3DKMT_ADAPTERINFO> >::_Reallocate'::`1'::catch$0"}

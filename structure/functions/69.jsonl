@@ -3,6 +3,7 @@
 {"@id":"??$UnspecifiedDMF@$0A@@@YA_NAEBVCDXGIModeDesc@@@Z","symbol_ids":["??$UnspecifiedDMF@$0A@@@YA_NAEBVCDXGIModeDesc@@@Z"]}
 {"@id":"??1CSourceBits@@UEAA@XZ","symbol_ids":["??1CSourceBits@@UEAA@XZ"]}
 {"@id":"?GetBuffer@CDXGISwapChain@@UEAAJIAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?GetBuffer@CDXGISwapChain@@UEAAJIAEBU_GUID@@PEAPEAX@Z","CDXGISwapChain::GetBuffer"]}
+{"@id":"?GetHardwareProtection@CDXGISwapChainDWMLegacy@@UEAAJPEAH@Z","symbol_ids":["?GetHardwareProtection@CDXGISwapChainDWMLegacy@@UEAAJPEAH@Z"]}
 {"@id":"?GetUnderlyingHwnd@@YAPEAUHWND__@@PEAUIUnknown@@@Z","symbol_ids":["?GetUnderlyingHwnd@@YAPEAUHWND__@@PEAUIUnknown@@@Z"]}
 {"@id":"?GetVBlankEvent@CDXGIOutput@@UEAAJPEAPEAX@Z","symbol_ids":["?GetVBlankEvent@CDXGIOutput@@UEAAJPEAPEAX@Z"]}
 {"@id":"IsPostMessageAPresent","symbol_ids":["IsPostMessageAPresent"]}

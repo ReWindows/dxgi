@@ -1,9 +1,10 @@
+{"@id":"??0?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@QEAA@PEAXAEBUTConstructorArgs@CDXGISwapChain@@PEAUILockOwner@@AEBU_GUID@@PEAPEAX@Z","symbol_ids":["??0?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@QEAA@PEAXAEBUTConstructorArgs@CDXGISwapChain@@PEAUILockOwner@@AEBU_GUID@@PEAPEAX@Z","CMTUseCountedObject<CDXGISwapChainApplicationClass>::CMTUseCountedObject<CDXGISwapChainApplicationClass>"]}
 {"@id":"??1CDXGIBaseAdapter@@QEAA@XZ","symbol_ids":["??1CDXGIBaseAdapter@@QEAA@XZ"]}
 {"@id":"??_E?$CComObject@VCDXGILightweightDevice@@@ATL@@UEAAPEAXI@Z","symbol_ids":["??_E?$CComObject@VCDXGILightweightDevice@@@ATL@@UEAAPEAXI@Z","??_G?$CComObject@VCDXGILightweightDevice@@@ATL@@UEAAPEAXI@Z"]}
-{"@id":"?AcquireBuffer@CDXGISwapChain@@UEAAJPEAUIDXGIResource@@I@Z","symbol_ids":["?AcquireBuffer@CDXGISwapChain@@UEAAJPEAUIDXGIResource@@I@Z","CDXGISwapChain::AcquireBuffer"]}
+{"@id":"?AcquireBuffer@CDXGISwapChain@@UEAAJPEAUIDXGIResource@@I@Z","symbol_ids":["?AcquireBuffer@CDXGISwapChain@@UEAAJPEAUIDXGIResource@@I@Z"]}
 {"@id":"?AddRef@?$CUseCountedObject@V?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@UEAAKXZ","symbol_ids":["?AddRef@?$CUseCountedObject@V?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@UEAAKXZ"]}
 {"@id":"?FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z","symbol_ids":["?FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z"]}
-{"@id":"?Release@?$CMTUseCountedObject@VCDXGISwapChain@@@@WIA@EAAKXZ","symbol_ids":["?Release@?$CMTUseCountedObject@VCDXGISwapChain@@@@WIA@EAAKXZ"]}
+{"@id":"?QueryInterface@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?RtlDllShutdownInProgress@details@wil@@YAEXZ","symbol_ids":["?RtlDllShutdownInProgress@details@wil@@YAEXZ"]}
 {"@id":"?UnregisterHardwareContentProtectionTeardownStatus@CDXGIAdapter@@UEAAXK@Z","symbol_ids":["?UnregisterHardwareContentProtectionTeardownStatus@CDXGIAdapter@@UEAAXK@Z"]}
 {"@id":"`CDXGIOutput::GetDisplaySurfaceDataForDIB'::`1'::dtor$2","symbol_ids":["`CDXGIOutput::GetDisplaySurfaceDataForDIB'::`1'::dtor$2"]}

@@ -23,6 +23,6 @@ public:
     ~NotificationRegistry();
 private:
     // Category: Method | Source: PDB Internal
-    // Symbol: ?InsertNotificationRecord@NotificationRegistry@@AEAAJPEAUNotificationRecord@1@_N@Z
-    long InsertNotificationRecord(WindissectOpaque *, bool);
+    // Symbol: ?InsertNotificationRecord@NotificationRegistry@@AEAAJPEAUNotificationRecord@1@_NAEAK@Z
+    long InsertNotificationRecord(WindissectOpaque *, bool, unsigned long &);
 };

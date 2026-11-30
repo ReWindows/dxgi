@@ -7,7 +7,6 @@
 {"@id":"__DllMainCRTStartup$filt$4","symbol_ids":["__DllMainCRTStartup$filt$4"]}
 {"@id":"`CDXGIFactory::MakeWindowAssociation'::`1'::dtor$1","symbol_ids":["`CDXGIFactory::MakeWindowAssociation'::`1'::dtor$1"]}
 {"@id":"`CDXGISwapChain::BindToDwm'::`1'::dtor$0","symbol_ids":["`CDXGISwapChain::BindToDwm'::`1'::dtor$0"]}
-{"@id":"`CDXGISwapChain::HybridInfo::~HybridInfo'::`1'::dtor$1","symbol_ids":["`CDXGISwapChain::HybridInfo::~HybridInfo'::`1'::dtor$1"]}
 {"@id":"`CLazyModule::CLazyModule'::`1'::dtor$8","symbol_ids":["`CLazyModule::CLazyModule'::`1'::dtor$8"]}
 {"@id":"`CUseCountedObject<CD3D12ResourceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList> >::CreateInstance'::`1'::dtor$0","symbol_ids":["`CUseCountedObject<CD3D12ResourceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList> >::CreateInstance'::`1'::dtor$0"]}
 {"@id":"`std::_List_alloc<0,std::_List_base_types<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo>,std::allocator<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo> > > >::_Buynode0'::`1'::catch$0","symbol_ids":["`std::_List_alloc<0,std::_List_base_types<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo>,std::allocator<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo> > > >::_Buynode0'::`1'::catch$0"]}

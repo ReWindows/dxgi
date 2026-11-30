@@ -1,10 +1,11 @@
 {"@id":"??0CAtlWinModule@ATL@@QEAA@XZ","symbol_ids":["??0CAtlWinModule@ATL@@QEAA@XZ","ATL::CAtlWinModule::CAtlWinModule"]}
 {"@id":"??0CModule@@QEAA@XZ","symbol_ids":["??0CModule@@QEAA@XZ","CModule::CModule"]}
 {"@id":"??1CETWEvent_IDXGIFactory_CreateSoftwareAdapter@@QEAA@XZ","symbol_ids":["??1CETWEvent_IDXGIFactory_CreateSoftwareAdapter@@QEAA@XZ","CETWEvent_IDXGIFactory_CreateSoftwareAdapter::~CETWEvent_IDXGIFactory_CreateSoftwareAdapter"]}
-{"@id":"?AddRef@?$CMTUseCountedObject@VCDXGISwapChain@@@@WJA@EAAKXZ","symbol_ids":["?AddRef@?$CMTUseCountedObject@VCDXGISwapChain@@@@WJA@EAAKXZ"]}
+{"@id":"?DestroyFullscreenProxy@CDXGISwapChain@@IEAAXXZ","symbol_ids":["?DestroyFullscreenProxy@CDXGISwapChain@@IEAAXXZ","CDXGISwapChain::DestroyFullscreenProxy"]}
 {"@id":"?GetFramePointerShape@CDXGIOutputDuplication@@UEAAJIPEAXPEAIPEAUDXGI_OUTDUPL_POINTER_SHAPE_INFO@@@Z","symbol_ids":["?GetFramePointerShape@CDXGIOutputDuplication@@UEAAJIPEAXPEAIPEAUDXGI_OUTDUPL_POINTER_SHAPE_INFO@@@Z"]}
 {"@id":"?IsD3D10Level9@@YA_NPEAUHINSTANCE__@@@Z","symbol_ids":["?IsD3D10Level9@@YA_NPEAUHINSTANCE__@@@Z"]}
-{"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIFactory5>::SetPrivateDataHelper'::`1'::catch$14","symbol_ids":["`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIFactory5>::SetPrivateDataHelper'::`1'::catch$14","`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGILightweightDevice>::SetPrivateDataHelper'::`1'::catch$14","`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIOutputDuplication>::SetPrivateDataHelper'::`1'::catch$14"]}
-{"@id":"`CDXGIOutput::GetDisplaySurfaceDataForDIB'::`1'::catch$3","symbol_ids":["`CDXGIOutput::GetDisplaySurfaceDataForDIB'::`1'::catch$3"]}
+{"@id":"?SetPrivateDataHelper@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGIFactory6@@@@IEAAJAEBU_GUID@@IPEBXI@Z","symbol_ids":["?SetPrivateDataHelper@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGIFactory6@@@@IEAAJAEBU_GUID@@IPEBXI@Z","?SetPrivateDataHelper@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGILightweightDevice@@@@IEAAJAEBU_GUID@@IPEBXI@Z","?SetPrivateDataHelper@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGIOutputDuplication@@@@IEAAJAEBU_GUID@@IPEBXI@Z"]}
+{"@id":"`CDXGIFactory::CreateOutputFromHandle'::`1'::dtor$2","symbol_ids":["`CDXGIFactory::CreateOutputFromHandle'::`1'::dtor$2"]}
+{"@id":"`CDXGIOutput::CheckOverlaySupport'::`1'::catch$7","symbol_ids":["`CDXGIOutput::CheckOverlaySupport'::`1'::catch$7"]}
 {"@id":"`FullscreenWatchdogThreadWorker'::`1'::dtor$1","symbol_ids":["`FullscreenWatchdogThreadWorker'::`1'::dtor$1"]}
 {"@id":"`StereoModuleData::EvalAvailability'::`1'::dtor$0","symbol_ids":["`StereoModuleData::EvalAvailability'::`1'::dtor$0"]}

@@ -1,12 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":111780,"/size":328,"@id":"??0HybridInfo@CDXGISwapChain@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":348992,"/size":48,"@id":"?Delete@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@SAXPEAV1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":357120,"/size":40,"@id":"?GetParent@?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":245564,"/size":360,"@id":"?MakeAndInitialize@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@CAJPEBG$$QEAV?$unique_any_t@V?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@@3@PEAPEAV123@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":369892,"/size":120,"@id":"?erase@?$vector@_KV?$allocator@_K@std@@@std@@QEAA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@_K@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@_K@std@@@std@@@2@0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":315652,"/size":156,"@id":"?toFloat32_AsUINT32Bits@float16@@QEBAIXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28988,"/size":125,"@id":"?wil_details_FeaturePropertyCache_ReportUsageToService@@YAXPEATwil_details_FeaturePropertyCache@@IPEBUFEATURE_LOGGED_TRAITS@@HW4wil_ReportingKind@@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":138110,"/size":14,"@id":"__imp_load_AttachThreadInput"}
-{"/cfg_edges":[],"/instructions":[],"/rva":148136,"/size":16,"@id":"`CDXGISwapChain::GetFrameStatisticsCore'::`1'::dtor$3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":149647,"/size":16,"@id":"`CDriverBlockList::CDriverBlockList'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":150199,"/size":12,"@id":"`StereoModuleData::EvalAvailability'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":150672,"/size":32,"@id":"`std::_Tree_alloc<0,std::_Tree_base_types<std::pair<GDIDeviceMapKey const ,SAdapterHandle>,std::allocator<std::pair<GDIDeviceMapKey const ,SAdapterHandle> > > >::_Buyheadnode'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26968,"/size":500,"@id":"??0HybridInfo@CDXGISwapChain@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":350236,"/size":52,"@id":"?Delete@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@SAXPEAV1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":444596,"/size":357,"@id":"?GetAdapterIndexByGpuPreference@SAdapterDesc@@SAIIW4DXGI_GPU_PREFERENCE@@AEBV?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@PEAV?$vector@U?$pair@PEBUSAdapterDesc@@I@std@@V?$allocator@U?$pair@PEBUSAdapterDesc@@I@std@@@2@@4@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":388752,"/size":48,"@id":"?GetParent@?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":81272,"/size":168,"@id":"?InitializeSwapChainDeviceState@CDXGISwapChain@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":251892,"/size":348,"@id":"?MakeAndInitialize@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@CAJPEBG$$QEAV?$unique_any_t@V?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@@3@PEAPEAV123@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":322788,"/size":144,"@id":"?toFloat32_AsUINT32Bits@float16@@QEBAIXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":123136,"/size":177,"@id":"?wil_details_FeaturePropertyCache_ReportUsageToService@@YAXPEATwil_details_FeaturePropertyCache@@IPEBUFEATURE_LOGGED_TRAITS@@HW4wil_ReportingKind@@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":157124,"/size":12,"@id":"__imp_load_AttachThreadInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":406164,"/size":57,"@id":"`CDXGISwapChain::ScenarioResizeTarget'::`1'::catch$23"}
+{"/cfg_edges":[],"/instructions":[],"/rva":166220,"/size":16,"@id":"`CDriverBlockList::CDriverBlockList'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":169764,"/size":12,"@id":"`StereoModuleData::EvalAvailability'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":163091,"/size":32,"@id":"`std::_Tree_alloc<0,std::_Tree_base_types<std::pair<GDIDeviceMapKey const ,SAdapterHandle>,std::allocator<std::pair<GDIDeviceMapKey const ,SAdapterHandle> > > >::_Buyheadnode'::`1'::catch$0"}

@@ -1,4 +1,3 @@
-{"@id":"<lambda_3a8e20f2e77891984b45453b80f2a737>::<lambda_invoker_cdecl>","symbol_ids":["<lambda_3a8e20f2e77891984b45453b80f2a737>::<lambda_invoker_cdecl>"]}
 {"@id":"??$UnspecifiedDMF@$00@@YA_NAEBVCDXGIModeDesc@@@Z","symbol_ids":["??$UnspecifiedDMF@$00@@YA_NAEBVCDXGIModeDesc@@@Z"]}
 {"@id":"??1?$CComObjectRootExDxgi@VCComMultiThreadModelDxgi@@@@QEAA@XZ","symbol_ids":["??1?$CComObjectRootExDxgi@VCComMultiThreadModelDxgi@@@@QEAA@XZ"]}
 {"@id":"??1CLockedDLLGlobals@@QEAA@XZ","symbol_ids":["??1CLockedDLLGlobals@@QEAA@XZ"]}
@@ -10,4 +9,5 @@
 {"@id":"?UCAddUse@CPublicUseCountWatcher@@UEAAKXZ","symbol_ids":["?UCAddUse@CPublicUseCountWatcher@@UEAAKXZ"]}
 {"@id":"?remove@?$list@PEAVCDXGIAdapter@@V?$allocator@PEAVCDXGIAdapter@@@std@@@std@@QEAAXAEBQEAVCDXGIAdapter@@@Z","symbol_ids":["?remove@?$list@PEAVCDXGIAdapter@@V?$allocator@PEAVCDXGIAdapter@@@std@@@std@@QEAAXAEBQEAVCDXGIAdapter@@@Z"]}
 {"@id":"CreateDXGIFactory2","symbol_ids":["CreateDXGIFactory2"]}
+{"@id":"std::_Remove_if<CDXGIEnumeratedMode * __ptr64,<lambda_bec204ad8990658612c367a265bb9869> >","symbol_ids":["std::_Remove_if<CDXGIEnumeratedMode * __ptr64,<lambda_bec204ad8990658612c367a265bb9869> >"]}
 {"@id":"wil::details::`dynamic initializer for 'g_threadFailureCallbacks''","symbol_ids":["wil::details::`dynamic initializer for 'g_threadFailureCallbacks''"]}

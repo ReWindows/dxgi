@@ -1,9 +1,11 @@
-{"@id":"??1?$CMTUseCountedObject@VCDXGISwapChain@@@@UEAA@XZ","symbol_ids":["??1?$CMTUseCountedObject@VCDXGISwapChain@@@@UEAA@XZ"]}
 {"@id":"??1CDXGKernelEnumeration@@QEAA@XZ","symbol_ids":["??1CDXGKernelEnumeration@@QEAA@XZ"]}
 {"@id":"??_E_com_error@@UEAAPEAXI@Z","symbol_ids":["??_E_com_error@@UEAAPEAXI@Z","??_G_com_error@@UEAAPEAXI@Z"]}
 {"@id":"?CreateSwapChainImpl@CDXGIFactory@@IEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC_INTERNAL@@_NPEAVCDXGIOutput@@PEAUIDXGIResource@@AEBU_GUID@@PEAPEAX@Z","symbol_ids":["?CreateSwapChainImpl@CDXGIFactory@@IEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC_INTERNAL@@_NPEAVCDXGIOutput@@PEAUIDXGIResource@@AEBU_GUID@@PEAPEAX@Z","CDXGIFactory::CreateSwapChainImpl"]}
-{"@id":"?EnumAdapterByLuid@CDXGIFactory@@UEAAJU_LUID@@AEBU_GUID@@PEAPEAX@Z","symbol_ids":["?EnumAdapterByLuid@CDXGIFactory@@UEAAJU_LUID@@AEBU_GUID@@PEAPEAX@Z","CDXGIFactory::EnumAdapterByLuid"]}
-{"@id":"?LogDllAttachEvent@CTelemetryHelper@@QEAAXXZ","symbol_ids":["?LogDllAttachEvent@CTelemetryHelper@@QEAAXXZ","CTelemetryHelper::LogDllAttachEvent"]}
+{"@id":"?EnumAdapterByLuid@CDXGIFactory@@UEAAJU_LUID@@AEBU_GUID@@PEAPEAX@Z","symbol_ids":["?EnumAdapterByLuid@CDXGIFactory@@UEAAJU_LUID@@AEBU_GUID@@PEAPEAX@Z"]}
+{"@id":"?FinalConstruct@?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@QEAAXAEBUTConstructorArgs@CDXGISwapChain@@@Z","symbol_ids":["?FinalConstruct@?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@QEAAXAEBUTConstructorArgs@CDXGISwapChain@@@Z","CDXGISwapChainDWMClass<CDXGISwapChainDWMLegacy>::FinalConstruct"]}
+{"@id":"?LogDllAttachEvent@CTelemetryHelper@@QEAAXXZ","symbol_ids":["?LogDllAttachEvent@CTelemetryHelper@@QEAAXXZ"]}
 {"@id":"?RecordWnfUsageIndex@details_abi@wil@@YAXPEBU__WIL__WNF_STATE_NAME@@_KAEBVRawUsageIndex@12@@Z","symbol_ids":["?RecordWnfUsageIndex@details_abi@wil@@YAXPEBU__WIL__WNF_STATE_NAME@@_KAEBVRawUsageIndex@12@@Z","wil::details_abi::RecordWnfUsageIndex"]}
 {"@id":"?TakeOwnershipImpl@CDXGIOutput@@QEAAJPEAUIUnknown@@PEAVCDXGISwapChain@@W4Ownership@1@H@Z","symbol_ids":["?TakeOwnershipImpl@CDXGIOutput@@QEAAJPEAUIUnknown@@PEAVCDXGISwapChain@@W4Ownership@1@H@Z","CDXGIOutput::TakeOwnershipImpl"]}
+{"@id":"?UpgradeSwapEffect@@YA?AW4DXGI_SWAP_EFFECT@@_NAEBUDXGI_SWAP_CHAIN_DESC_INTERNAL@@V?$CComPtr@VCDXGIAdapter@@@ATL@@@Z","symbol_ids":["?UpgradeSwapEffect@@YA?AW4DXGI_SWAP_EFFECT@@_NAEBUDXGI_SWAP_CHAIN_DESC_INTERNAL@@V?$CComPtr@VCDXGIAdapter@@@ATL@@@Z","UpgradeSwapEffect"]}
 {"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGISwapChain4>::SetPrivateDataHelper'::`1'::dtor$2","symbol_ids":["`CDXGIUseCountedObjectImpl<ILockOwner,IDXGISwapChain4>::SetPrivateDataHelper'::`1'::dtor$2"]}
+{"@id":"`CMTUseCountedObject<CDXGISwapChainDWMClass<CDXGISwapChainDWMLegacy> >::CreateInstance'::`1'::dtor$0","symbol_ids":["`CMTUseCountedObject<CDXGISwapChainDWMClass<CDXGISwapChainDWMLegacy> >::CreateInstance'::`1'::dtor$0"]}

@@ -10,3 +10,4 @@
 {"@id":"?_FailFast_GetLastError@in1diag3@details@wil@@YAXPEAXIPEBD@Z","symbol_ids":["?_FailFast_GetLastError@in1diag3@details@wil@@YAXPEAXIPEBD@Z"]}
 {"@id":"`CDXGIFactory::CreateSwapChainForHwndImpl'::`1'::dtor$2","symbol_ids":["`CDXGIFactory::CreateSwapChainForHwndImpl'::`1'::dtor$2"]}
 {"@id":"`CMTUseCountedObject<CDXGIIndirectSwapChain>::CMTUseCountedObject<CDXGIIndirectSwapChain>'::`1'::dtor$0","symbol_ids":["`CMTUseCountedObject<CDXGIIndirectSwapChain>::CMTUseCountedObject<CDXGIIndirectSwapChain>'::`1'::dtor$0"]}
+{"@id":"`TComObject<CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList> >::CreateInstance'::`1'::dtor$3","symbol_ids":["`TComObject<CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList> >::CreateInstance'::`1'::dtor$3"]}

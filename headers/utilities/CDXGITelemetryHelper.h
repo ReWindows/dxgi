@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 18 member(s).
+// Reconstructed from dxgi.dll by Windissect. 21 member(s).
 class CDXGITelemetryHelper {
 public:
     // Category: Ctor | Source: PDB Internal
@@ -29,11 +29,20 @@ public:
     // Symbol: ?LogDXGI2FactoryCreateAttempt@CDXGITelemetryHelper@@QEAAXI@Z
     void LogDXGI2FactoryCreateAttempt(unsigned int);
     // Category: Method | Source: PDB Internal
+    // Symbol: ?LogDeviceRemovalSupportStatus@CDXGITelemetryHelper@@QEAAX_NJ@Z
+    void LogDeviceRemovalSupportStatus(bool, long);
+    // Category: Method | Source: PDB Internal
     // Symbol: ?LogFullscreenPresentInfo@CDXGITelemetryHelper@@QEAAXU_LUID@@AEBUFullscreenPresentInfo@@@Z
     void LogFullscreenPresentInfo(_LUID, FullscreenPresentInfo const &);
     // Category: Method | Source: PDB Internal
+    // Symbol: ?LogGpuPreferenceInfo@CDXGITelemetryHelper@@QEAAXPEAVCDXGIAdapter@@W4DXGI_GPU_PREFERENCE@@W4DXGI_GPU_PREFERENCE_DECIDING_FACTOR@@@Z
+    void LogGpuPreferenceInfo(CDXGIAdapter *, int, int);
+    // Category: Method | Source: PDB Internal
     // Symbol: ?LogMultiSwapChainPresentEvent@CDXGITelemetryHelper@@QEAAXXZ
     void LogMultiSwapChainPresentEvent();
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?LogResizeBuffers@CDXGITelemetryHelper@@QEAAXU_LUID@@IIIW4DXGI_FORMAT@@11IJ@Z
+    void LogResizeBuffers(_LUID, unsigned int, unsigned int, unsigned int, int, int, int, unsigned int, long);
     // Category: Method | Source: PDB Internal
     // Symbol: ?LogResizeBuffersFullscreenProxyModeEvent@CDXGITelemetryHelper@@QEAAXPEAUDXGI_SWAP_CHAIN_DESC_INTERNAL@@PEAUIDXGIResource@@@Z
     void LogResizeBuffersFullscreenProxyModeEvent(DXGI_SWAP_CHAIN_DESC_INTERNAL *, IDXGIResource *);

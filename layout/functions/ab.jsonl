@@ -1,11 +1,14 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":345184,"/size":368,"@id":"?CreateSwapChainDDA@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC1@@PEAUIDXGIOutput@@PEAPEAUIDXGISwapChainDWM1@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":262448,"/size":64,"@id":"?GetAdapterRole@CDXGIAdapter@@UEAA?AW4DXGI_INTERNAL_ADAPTER_ROLES@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":140700,"/size":68,"@id":"?IsGetDescCacheDirty@CDXGIOutput@@SA_NKKAEAUDXGI_OUTPUT_DESC1@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":240680,"/size":552,"@id":"?RotateBackBufferIdentities@?$CRotateBackBufferIdentities@UCDXGISwapChainWrapper@@@@QEAAJ_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":118384,"/size":101,"@id":"CDXGISwapChain::WithChildDevice<IUnknown * __ptr64,<lambda_2b7f275a70c4f14d647b475750b688b8> >"}
-{"/cfg_edges":[],"/instructions":[],"/rva":347927,"/size":12,"@id":"`CDXGIFactory::CreateSwapChainForHwndImpl'::`1'::dtor$3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":356883,"/size":38,"@id":"`CDXGIFactory::GetOutput'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":145407,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$11"}
-{"/cfg_edges":[],"/instructions":[],"/rva":145497,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$14"}
-{"/cfg_edges":[],"/instructions":[],"/rva":145942,"/size":81,"@id":"`CDXGISwapChain::ScenarioResizeBuffers'::`1'::catch$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":310755,"/size":12,"@id":"`ResolvingNonConvertingCopy'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":443632,"/size":156,"@id":"??$_Push_heap@PEAU?$pair@PEBUSAdapterDesc@@I@std@@_JU12@VAdapterPerfSorter@@@std@@YAXPEAU?$pair@PEBUSAdapterDesc@@I@0@_J1$$QEAU10@VAdapterPerfSorter@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12744,"/size":30,"@id":"??1CFinalReleaseSentinel@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":346080,"/size":368,"@id":"?CreateSwapChainDDA@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC1@@PEAUIDXGIOutput@@PEAPEAUIDXGISwapChainDWM1@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":121104,"/size":48,"@id":"?Destroy@?$manually_managed_shutdown_aware_object@VEnabledStateManager@details@wil@@@wil@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":270592,"/size":64,"@id":"?GetAdapterRole@CDXGIAdapter@@UEAA?AW4DXGI_INTERNAL_ADAPTER_ROLES@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":158748,"/size":68,"@id":"?IsGetDescCacheDirty@CDXGIOutput@@SA_NKKAEAUDXGI_OUTPUT_DESC1@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":162192,"/size":16,"@id":"?Release@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WKI@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":245924,"/size":684,"@id":"?RotateBackBufferIdentities@?$CRotateBackBufferIdentities@UCDXGISwapChainWrapper@@@@QEAAJ_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":349172,"/size":12,"@id":"`CDXGIFactory::CreateSwapChainForHwndImpl'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":356527,"/size":38,"@id":"`CDXGIFactory::GetOutput'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":168914,"/size":52,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$11"}
+{"/cfg_edges":[],"/instructions":[],"/rva":169037,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$14"}
+{"/cfg_edges":[],"/instructions":[],"/rva":163484,"/size":12,"@id":"`FindUsersAppGPUPreference'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":318704,"/size":12,"@id":"`ResolvingNonConvertingCopy'::`1'::dtor$0"}

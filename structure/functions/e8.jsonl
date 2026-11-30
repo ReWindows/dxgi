@@ -3,4 +3,4 @@
 {"@id":"?Present1@?QIDXGISwapChain4@@CDXGISwapChain@@UEAAJIIPEBUDXGI_PRESENT_PARAMETERS@@@Z","symbol_ids":["?Present1@?QIDXGISwapChain4@@CDXGISwapChain@@UEAAJIIPEBUDXGI_PRESENT_PARAMETERS@@@Z"]}
 {"@id":"?UnMapDesktopSurface@CDXGIOutputDuplication@@UEAAJXZ","symbol_ids":["?UnMapDesktopSurface@CDXGIOutputDuplication@@UEAAJXZ"]}
 {"@id":"_IsNonwritableInCurrentImage$filt$0","symbol_ids":["_IsNonwritableInCurrentImage$filt$0"]}
-{"@id":"`wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData>::~ProcessLocalStorageData<wil::details_abi::FeatureStateData>'::`1'::dtor$0","symbol_ids":["`wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData>::~ProcessLocalStorageData<wil::details_abi::FeatureStateData>'::`1'::dtor$0"]}
+{"@id":"`CDXGIFactory::SampleAdaptersWorker'::`1'::dtor$7","symbol_ids":["`CDXGIFactory::SampleAdaptersWorker'::`1'::dtor$7"]}

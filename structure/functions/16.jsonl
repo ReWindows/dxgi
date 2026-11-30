@@ -4,6 +4,7 @@
 {"@id":"?QueryHybridDiscreteList@@YAHPEAGI@Z","symbol_ids":["?QueryHybridDiscreteList@@YAHPEAGI@Z"]}
 {"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@WKI@EAAKXZ","symbol_ids":["?Release@?$CComObject@VCDXGIFactory@@@ATL@@WKI@EAAKXZ"]}
 {"@id":"?_Reallocate@?$vector@U_D3DKMT_ADAPTERINFO@@V?$allocator@U_D3DKMT_ADAPTERINFO@@@std@@@std@@IEAAX_K@Z","symbol_ids":["?_Reallocate@?$vector@U_D3DKMT_ADAPTERINFO@@V?$allocator@U_D3DKMT_ADAPTERINFO@@@std@@@std@@IEAAX_K@Z"]}
+{"@id":"`<lambda_8181449277309d54c51f5b1f1775dd4a>::operator()'::`1'::dtor$0","symbol_ids":["`<lambda_8181449277309d54c51f5b1f1775dd4a>::operator()'::`1'::dtor$0"]}
 {"@id":"`CDXGIFactory::CreateSwapChainDWMImpl'::`1'::dtor$1","symbol_ids":["`CDXGIFactory::CreateSwapChainDWMImpl'::`1'::dtor$1"]}
 {"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIOutput6>::SetPrivateDataHelper'::`1'::dtor$2","symbol_ids":["`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIOutput6>::SetPrivateDataHelper'::`1'::dtor$2"]}
 {"@id":"`CDXGIOutputDuplication::Initialize'::`1'::dtor$3","symbol_ids":["`CDXGIOutputDuplication::Initialize'::`1'::dtor$3"]}

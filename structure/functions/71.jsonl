@@ -7,3 +7,4 @@
 {"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$16","symbol_ids":["`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$16"]}
 {"@id":"`CDXGISwapChain::CreateFullscreenObjects'::`1'::dtor$0","symbol_ids":["`CDXGISwapChain::CreateFullscreenObjects'::`1'::dtor$0"]}
 {"@id":"`CDXGITelemetryHelper::LogCreateSwapChainEvent_Worker'::`1'::dtor$0","symbol_ids":["`CDXGITelemetryHelper::LogCreateSwapChainEvent_Worker'::`1'::dtor$0"]}
+{"@id":"`std::_Uninit_move<CDXGIEnumeratedMode * __ptr64,CDXGIEnumeratedMode * __ptr64,std::allocator<CDXGIEnumeratedMode>,CDXGIEnumeratedMode>'::`1'::catch$3","symbol_ids":["`std::_Uninit_move<CDXGIEnumeratedMode * __ptr64,CDXGIEnumeratedMode * __ptr64,std::allocator<CDXGIEnumeratedMode>,CDXGIEnumeratedMode>'::`1'::catch$3"]}

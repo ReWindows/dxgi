@@ -7,14 +7,10 @@
 {"@id":"?LOTryEnter@CDXGIFactory@@UEAAHXZ","symbol_ids":["?LOTryEnter@CDXGIFactory@@UEAAHXZ"]}
 {"@id":"?ScenarioEnterOrLeaveFullscreen@CDXGISwapChain@@QEAAJPEAVCDXGIOutput@@_N@Z","symbol_ids":["?ScenarioEnterOrLeaveFullscreen@CDXGISwapChain@@QEAAJPEAVCDXGIOutput@@_N@Z","CDXGISwapChain::ScenarioEnterOrLeaveFullscreen"]}
 {"@id":"?StopIndirectDisplaySession@CDXGIIndirectSwapChain@@QEAAXPEAUIDXGIOutput@@PEAUIUnknown@@@Z","symbol_ids":["?StopIndirectDisplaySession@CDXGIIndirectSwapChain@@QEAAXPEAUIDXGIOutput@@PEAUIUnknown@@@Z"]}
-{"@id":"?UCReleaseUse@?$CMTUseCountedObject@VCDXGISwapChain@@@@UEAAKXZ","symbol_ids":["?UCReleaseUse@?$CMTUseCountedObject@VCDXGISwapChain@@@@UEAAKXZ"]}
 {"@id":"?UpdateCount@UsageIndexProperty@details_abi@wil@@QEAAXI@Z","symbol_ids":["?UpdateCount@UsageIndexProperty@details_abi@wil@@QEAAXI@Z"]}
+{"@id":"?_Tidy@?$vector@V?$CComPtr@UIDXGIResource@@@ATL@@V?$allocator@V?$CComPtr@UIDXGIResource@@@ATL@@@std@@@std@@IEAAXXZ","symbol_ids":["?_Tidy@?$vector@V?$CComPtr@UIDXGIResource@@@ATL@@V?$allocator@V?$CComPtr@UIDXGIResource@@@ATL@@@std@@@std@@IEAAXXZ"]}
 {"@id":"?name@_Generic_error_category@std@@UEBAPEBDXZ","symbol_ids":["?name@_Generic_error_category@std@@UEBAPEBDXZ"]}
 {"@id":"`CDXGIFactory::SampleAdaptersWorker'::`1'::dtor$1","symbol_ids":["`CDXGIFactory::SampleAdaptersWorker'::`1'::dtor$1"]}
-{"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIOutput6>::SetPrivateDataHelper'::`1'::dtor$6","symbol_ids":["`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIOutput6>::SetPrivateDataHelper'::`1'::dtor$6"]}
-{"@id":"`CDXGIOutput::DuplicateOutputInternal'::`1'::catch$1","symbol_ids":["`CDXGIOutput::DuplicateOutputInternal'::`1'::catch$1"]}
 {"@id":"`CDXGIOutputDuplication::CDXGIOutputDuplication'::`1'::dtor$0","symbol_ids":["`CDXGIOutputDuplication::CDXGIOutputDuplication'::`1'::dtor$0"]}
 {"@id":"`CDXGIOutputDuplication::CDXGIOutputDuplication'::`1'::dtor$3","symbol_ids":["`CDXGIOutputDuplication::CDXGIOutputDuplication'::`1'::dtor$3"]}
-{"@id":"`CDXGISwapChain::FinalConstruct'::`1'::dtor$0","symbol_ids":["`CDXGISwapChain::FinalConstruct'::`1'::dtor$0"]}
-{"@id":"`std::_List_buy<CDXGIOutput * __ptr64,std::allocator<CDXGIOutput * __ptr64> >::_Buynode<CDXGIOutput * __ptr64 const & __ptr64>'::`1'::catch$0","symbol_ids":["`std::_List_buy<CDXGIOutput * __ptr64,std::allocator<CDXGIOutput * __ptr64> >::_Buynode<CDXGIOutput * __ptr64 const & __ptr64>'::`1'::catch$0"]}
 {"@id":"`std::vector<unsigned short,std::allocator<unsigned short> >::_Reallocate'::`1'::catch$0","symbol_ids":["`std::vector<unsigned short,std::allocator<unsigned short> >::_Reallocate'::`1'::catch$0"]}

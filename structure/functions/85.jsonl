@@ -1,4 +1,5 @@
 {"@id":"??$StretchScanline@$09$0FF@@@YAXPEAEII0II@Z","symbol_ids":["??$StretchScanline@$09$0FF@@@YAXPEAEII0II@Z"]}
+{"@id":"??0NotificationRecord@NotificationRegistry@@QEAA@PEAX@Z","symbol_ids":["??0NotificationRecord@NotificationRegistry@@QEAA@PEAX@Z"]}
 {"@id":"?AddRef@?$CComObject@VCDXGIAdapter@@@ATL@@W7EAAKXZ","symbol_ids":["?AddRef@?$CComObject@VCDXGIAdapter@@@ATL@@W7EAAKXZ","?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@W7EAAKXZ","?AddRef@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@W7EAAKXZ","?AddRef@?$CComObject@VCDXGILightweightDevice@@@ATL@@W7EAAKXZ","?AddRef@?$CComObject@VCDXGIOutput@@@ATL@@W7EAAKXZ","?AddRef@?$CComObject@VCDXGIOutputDuplication@@@ATL@@W7EAAKXZ"]}
 {"@id":"?Init@StereoModuleData@@QEAAXPEA_N0@Z","symbol_ids":["?Init@StereoModuleData@@QEAAXPEA_N0@Z","StereoModuleData::Init"]}
 {"@id":"?ReportFailure_Hr@details@wil@@YAXPEAXIPEBD110W4FailureType@2@J@Z","symbol_ids":["?ReportFailure_Hr@details@wil@@YAXPEAXIPEBD110W4FailureType@2@J@Z"]}

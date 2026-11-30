@@ -1,4 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":325436,"/size":182,"@id":"?_Reallocate@?$vector@PEAVCDXGIFactory@@V?$allocator@PEAVCDXGIFactory@@@std@@@std@@IEAAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":135722,"/size":12,"@id":"__imp_load_TranslateMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":267104,"/size":37,"@id":"`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC1>'::`1'::catch$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":308613,"/size":32,"@id":"`CDXGIOutput::GetModeList'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":274304,"/size":32,"@id":"??$EqualDMF@$02@@YA_NAEBUCDXGIEnumeratedMode@@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":423984,"/size":32,"@id":"?SetLatencyHint@CDXGISwapChainDWMLegacy@@UEAAJW4DXGI_LATENCY_HINT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":154334,"/size":12,"@id":"__imp_load_TranslateMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":429999,"/size":41,"@id":"`CDXGIIndirectSwapChain::AddBuffer'::`1'::catch$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":266858,"/size":59,"@id":"`CDXGIOutputDuplication::ReleaseFrame'::`1'::catch$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":163694,"/size":12,"@id":"`CMTUseCountedObject<CDXGISwapChainApplicationClass>::CMTUseCountedObject<CDXGISwapChainApplicationClass>'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":338114,"/size":12,"@id":"`std::_Med3<SAdapterDesc * __ptr64>'::`1'::dtor$4"}

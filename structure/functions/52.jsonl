@@ -4,7 +4,6 @@
 {"@id":"?GetFullscreenStateNonInvasive@CDXGISwapChain@@QEAAXPEAH@Z","symbol_ids":["?GetFullscreenStateNonInvasive@CDXGISwapChain@@QEAAXPEAH@Z"]}
 {"@id":"?Map@CSourceBitsExistingDXGISurface@@UEAAXIPEAUDXGI_MAPPED_RECT@@@Z","symbol_ids":["?Map@CSourceBitsExistingDXGISurface@@UEAAXIPEAUDXGI_MAPPED_RECT@@@Z"]}
 {"@id":"?PresentMultiplaneOverlayInternal@CDXGISwapChain@@QEAAJPEBU?$SPresentArgsCore@UCDXGISwapChainWrapper@@@@W4DXGI_HDR_METADATA_TYPE@@PEBXIPEBU_DXGI_PRESENT_MULTIPLANE_OVERLAY@@@Z","symbol_ids":["?PresentMultiplaneOverlayInternal@CDXGISwapChain@@QEAAJPEBU?$SPresentArgsCore@UCDXGISwapChainWrapper@@@@W4DXGI_HDR_METADATA_TYPE@@PEBXIPEBU_DXGI_PRESENT_MULTIPLANE_OVERLAY@@@Z"]}
-{"@id":"?Release@?$CMTUseCountedObject@VCDXGISwapChain@@@@W7EAAKXZ","symbol_ids":["?Release@?$CMTUseCountedObject@VCDXGISwapChain@@@@W7EAAKXZ"]}
 {"@id":"?_GetEntries@?$CDXGIResourceImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter4@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ","symbol_ids":["?_GetEntries@?$CDXGIResourceImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter4@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ"]}
 {"@id":"ATL::`dynamic initializer for '_AtlWinModule''","symbol_ids":["ATL::`dynamic initializer for '_AtlWinModule''"]}
 {"@id":"McGenEventUnregister","symbol_ids":["McGenEventUnregister"]}
@@ -12,5 +11,7 @@
 {"@id":"`ATL::CComObject<CDXGIHMDEmulatedOutput>::CreateInstance'::`1'::catch$1","symbol_ids":["`ATL::CComObject<CDXGIHMDEmulatedOutput>::CreateInstance'::`1'::catch$1"]}
 {"@id":"`CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList>::Flush'::`1'::catch$0","symbol_ids":["`CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList>::Flush'::`1'::catch$0"]}
 {"@id":"`CDXGIFactory::EnumAdapterImpl'::`1'::dtor$0","symbol_ids":["`CDXGIFactory::EnumAdapterImpl'::`1'::dtor$0"]}
+{"@id":"`CDXGIIndirectSwapChain::EnsureTextureTableSize'::`1'::catch$0","symbol_ids":["`CDXGIIndirectSwapChain::EnsureTextureTableSize'::`1'::catch$0"]}
 {"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$3","symbol_ids":["`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$3"]}
 {"@id":"`CLazyModule::RemoveGlobalDCompositionInfo'::`1'::dtor$0","symbol_ids":["`CLazyModule::RemoveGlobalDCompositionInfo'::`1'::dtor$0"]}
+{"@id":"`TComObject<CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList> >::CreateInstance'::`1'::dtor$4","symbol_ids":["`TComObject<CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList> >::CreateInstance'::`1'::dtor$4"]}

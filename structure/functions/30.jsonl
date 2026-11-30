@@ -1,7 +1,10 @@
+{"@id":"<lambda_8181449277309d54c51f5b1f1775dd4a>::operator()","symbol_ids":["<lambda_8181449277309d54c51f5b1f1775dd4a>::operator()"]}
 {"@id":"??1CDXGISurfaceDIBSection@@QEAA@XZ","symbol_ids":["??1CDXGISurfaceDIBSection@@QEAA@XZ"]}
-{"@id":"?AddRef@?$CMTUseCountedObject@VCDXGISwapChain@@@@UEAAKXZ","symbol_ids":["?AddRef@?$CMTUseCountedObject@VCDXGISwapChain@@@@UEAAKXZ","CMTUseCountedObject<CDXGISwapChain>::AddRef"]}
+{"@id":"??_E?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@UEAAPEAXI@Z","symbol_ids":["??_E?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@UEAAPEAXI@Z","??_G?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@UEAAPEAXI@Z","CMTUseCountedObject<CDXGISwapChainDWMClass<CDXGISwapChainDWMLegacy> >::`scalar deleting destructor'"]}
 {"@id":"?CreateSurfaceInternalExtended@CDXGISwapChain@@QEAAJPEAUIDXGISwapChainInternal@@PEAUIUseCounted2@@PEAUIDXGISwapBufferInternal@@PEBUDXGI_SURFACE_DESC@@IIIIPEAXPEBIPEAPEAUIDXGIResource@@_N@Z","symbol_ids":["?CreateSurfaceInternalExtended@CDXGISwapChain@@QEAAJPEAUIDXGISwapChainInternal@@PEAUIUseCounted2@@PEAUIDXGISwapBufferInternal@@PEBUDXGI_SURFACE_DESC@@IIIIPEAXPEBIPEAPEAUIDXGIResource@@_N@Z","CDXGISwapChain::CreateSurfaceInternalExtended"]}
+{"@id":"?InsertNotificationRecord@NotificationRegistry@@AEAAJPEAUNotificationRecord@1@_NAEAK@Z","symbol_ids":["?InsertNotificationRecord@NotificationRegistry@@AEAAJPEAUNotificationRecord@1@_NAEAK@Z"]}
 {"@id":"?QueryInterface@CPublicUseCountWatcher@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@CPublicUseCountWatcher@@UEAAJAEBU_GUID@@PEAPEAX@Z"]}
+{"@id":"?SetPresentPostSignal@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAXPEAUIDXGIFenceInternal@@_KH@Z","symbol_ids":["?SetPresentPostSignal@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAXPEAUIDXGIFenceInternal@@_KH@Z"]}
 {"@id":"__imp_load_SetWindowDisplayAffinity","symbol_ids":["__imp_load_SetWindowDisplayAffinity"]}
 {"@id":"`CDXGIFactory::CreateSwapChainImpl'::`1'::dtor$3","symbol_ids":["`CDXGIFactory::CreateSwapChainImpl'::`1'::dtor$3"]}
 {"@id":"`CDXGIOutput::TakeOwnershipImpl'::`1'::dtor$1","symbol_ids":["`CDXGIOutput::TakeOwnershipImpl'::`1'::dtor$1"]}

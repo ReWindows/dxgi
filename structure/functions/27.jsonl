@@ -5,6 +5,7 @@
 {"@id":"?RegisterDestructionCallback@CDestructionNotifier@@UEAAJP6AXPEAX@Z0PEAI@Z","symbol_ids":["?RegisterDestructionCallback@CDestructionNotifier@@UEAAJP6AXPEAX@Z0PEAI@Z"]}
 {"@id":"?ReleaseLock@CLockedFactoryChild@@UEAAXXZ","symbol_ids":["?ReleaseLock@CLockedFactoryChild@@UEAAXXZ"]}
 {"@id":"`ATL::CComObject<CDXGILightweightDevice>::CreateInstance'::`1'::catch$2","symbol_ids":["`ATL::CComObject<CDXGILightweightDevice>::CreateInstance'::`1'::catch$2"]}
+{"@id":"`CDXGIFactory::CreateIndirectSwapChainImpl'::`1'::catch$5","symbol_ids":["`CDXGIFactory::CreateIndirectSwapChainImpl'::`1'::catch$5"]}
 {"@id":"`CDXGIFactory::FinalRelease'::`1'::dtor$0","symbol_ids":["`CDXGIFactory::FinalRelease'::`1'::dtor$0"]}
-{"@id":"`CDXGISwapChain::HybridInfo::~HybridInfo'::`1'::dtor$4","symbol_ids":["`CDXGISwapChain::HybridInfo::~HybridInfo'::`1'::dtor$4"]}
 {"@id":"`CDXGITelemetryHelper::LogCreateSwapChainEvent_Worker'::`1'::dtor$1","symbol_ids":["`CDXGITelemetryHelper::LogCreateSwapChainEvent_Worker'::`1'::dtor$1"]}
+{"@id":"`std::basic_string<char,std::char_traits<char>,std::allocator<char> >::_Construct<std::_Vector_iterator<std::_Vector_val<std::_Simple_types<unsigned short> > > >'::`1'::catch$0","symbol_ids":["`std::basic_string<char,std::char_traits<char>,std::allocator<char> >::_Construct<std::_Vector_iterator<std::_Vector_val<std::_Simple_types<unsigned short> > > >'::`1'::catch$0"]}

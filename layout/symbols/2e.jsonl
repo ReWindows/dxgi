@@ -1,18 +1,15 @@
-{"/rva":141056,"/size":16,"/vaddr":6442592000,"@id":"?AddRef@?$CMTUseCountedObject@VCDXGISwapChain@@@@WBA@EAAKXZ"}
-{"/rva":375412,"/size":60,"/vaddr":6442826356,"@id":"?Combine@AutoHRGN@@QEAAHPEAUHRGN__@@H@Z"}
-{"/rva":247176,"/size":112,"/vaddr":6442698120,"@id":"?Return_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z"}
-{"/rva":143328,"/size":16,"/vaddr":6442594272,"@id":"?SetPrivateData@?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@W7EAAJAEBU_GUID@@IPEBX@Z"}
-{"/rva":312880,"/size":48,"/vaddr":6442763824,"@id":"?Unmap@CSourceBitsExistingDXGISurface@@UEAAXXZ"}
-{"/rva":410512,"/size":80,"/vaddr":6442861456,"@id":"?UnregisterStereoStatusWinRTDisplayPropertiesCB@CDXGIFactory@@UEAAXXZ"}
-{"/procedure_size":48,"/rva":4860,"/size":48,"/vaddr":6442455804,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,Valid<2289696773>,Valid<2289696779>,Valid<2289696772>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,DXGIContractHrBase>::operator long"}
-{"/rva":453328,"/size":0,"/vaddr":6442904272,"@id":"DXGIEtwProviderGuid"}
-{"/rva":557568,"/size":0,"/vaddr":6443008512,"@id":"__DELAY_IMPORT_DESCRIPTOR_dcomp_dll"}
-{"/rva":137172,"/size":133,"/vaddr":6442588116,"@id":"__imp_load_GetWindowCompositionAttribute"}
-{"/rva":461968,"/size":0,"/vaddr":6442912912,"@id":"__sz_ext_ms_win_gdi_draw_l1_1_1_dll"}
-{"/procedure_size":55,"/rva":147647,"/size":55,"/vaddr":6442598591,"@id":"`CDXGIFactory::EnumAdapterImpl'::`1'::catch$2"}
-{"/procedure_size":12,"/rva":145657,"/size":12,"/vaddr":6442596601,"@id":"`CDXGISwapChain::CreateBuffers'::`1'::dtor$1"}
-{"/procedure_size":16,"/rva":367346,"/size":16,"/vaddr":6442818290,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGIIndirectSwapChain>::SetPrivateDataHelper'::`1'::dtor$7"}
-{"/procedure_size":25,"/rva":4560,"/size":25,"/vaddr":6442455504,"@id":"`dynamic initializer for 'g_DXGKernel''"}
-{"/procedure_size":40,"/rva":149711,"/size":40,"/vaddr":6442600655,"@id":"`std::_Hash<std::_Umap_traits<SGuid,CPrivateData,std::_Uhash_compare<SGuid,std::hash<SGuid>,std::equal_to<SGuid> >,std::allocator<std::pair<SGuid const ,CPrivateData> >,0> >::_Insert<std::pair<SGuid const ,CPrivateData> & __ptr64,std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<SGuid const ,CPrivateData> > > > >'::`1'::catch$1"}
-{"/rva":140326,"/size":6,"/vaddr":6442591270,"@id":"memcmp"}
-{"/rva":557792,"/size":0,"/vaddr":6443008736,"@id":"ext-ms-win-gdi-dc-create-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":372256,"/size":60,"/vaddr":6442823200,"@id":"?Combine@AutoHRGN@@QEAAHPEAUHRGN__@@H@Z"}
+{"/rva":254200,"/size":56,"/vaddr":6442705144,"@id":"?Return_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z"}
+{"/rva":162720,"/size":16,"/vaddr":6442613664,"@id":"?SetPrivateData@?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@W7EAAJAEBU_GUID@@IPEBX@Z"}
+{"/rva":320016,"/size":48,"/vaddr":6442770960,"@id":"?Unmap@CSourceBitsExistingDXGISurface@@UEAAXXZ"}
+{"/rva":427264,"/size":80,"/vaddr":6442878208,"@id":"?UnregisterStereoStatusWinRTDisplayPropertiesCB@CDXGIFactory@@UEAAXXZ"}
+{"/procedure_size":51,"/rva":24280,"/size":51,"/vaddr":6442475224,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,Valid<2289696773>,Valid<2289696779>,Valid<2289696772>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,DXGIContractHrBase>::operator long"}
+{"/rva":486672,"/size":0,"/vaddr":6442937616,"@id":"DXGIEtwProviderGuid"}
+{"/rva":600720,"/size":0,"/vaddr":6443051664,"@id":"__DELAY_IMPORT_DESCRIPTOR_dcomp_dll"}
+{"/rva":155784,"/size":133,"/vaddr":6442606728,"@id":"__imp_load_GetWindowCompositionAttribute"}
+{"/rva":490400,"/size":0,"/vaddr":6442941344,"@id":"__sz_ext_ms_win_gdi_draw_l1_1_1_dll"}
+{"/procedure_size":12,"/rva":362529,"/size":12,"/vaddr":6442813473,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGIIndirectSwapChain>::SetPrivateDataHelper'::`1'::dtor$7"}
+{"/procedure_size":25,"/rva":4576,"/size":25,"/vaddr":6442455520,"@id":"`dynamic initializer for 'g_DXGKernel''"}
+{"/procedure_size":40,"/rva":164596,"/size":40,"/vaddr":6442615540,"@id":"`std::_Hash<std::_Umap_traits<SGuid,CPrivateData,std::_Uhash_compare<SGuid,std::hash<SGuid>,std::equal_to<SGuid> >,std::allocator<std::pair<SGuid const ,CPrivateData> >,0> >::_Insert<std::pair<SGuid const ,CPrivateData> & __ptr64,std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<SGuid const ,CPrivateData> > > > >'::`1'::catch$1"}
+{"/rva":158358,"/size":6,"/vaddr":6442609302,"@id":"memcmp"}
+{"/rva":600960,"/size":0,"/vaddr":6443051904,"@id":"ext-ms-win-gdi-dc-create-l1-1-0_NULL_THUNK_DATA_DLN"}

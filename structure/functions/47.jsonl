@@ -5,6 +5,7 @@
 {"@id":"?CreateInstance@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@SAXAEBUTConstructorArgs@CDXGIIndirectSwapChain@@PEAUILockOwner@@PEAX2AEBU_GUID@@PEAPEAX@Z","symbol_ids":["?CreateInstance@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@SAXAEBUTConstructorArgs@CDXGIIndirectSwapChain@@PEAUILockOwner@@PEAX2AEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?GetParent@CDXGIOutputDuplication@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?GetParent@CDXGIOutputDuplication@@UEAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?IsAdapterDriverVersionBlocked@CDriverBlockList@@AEBA_NAEBUSAdapterDesc@@PEAX@Z","symbol_ids":["?IsAdapterDriverVersionBlocked@CDriverBlockList@@AEBA_NAEBUSAdapterDesc@@PEAX@Z","CDriverBlockList::IsAdapterDriverVersionBlocked"]}
+{"@id":"DXGIDeclareAdapterRemovalSupport","symbol_ids":["DXGIDeclareAdapterRemovalSupport"]}
 {"@id":"__imp_load_BitBlt","symbol_ids":["__imp_load_BitBlt"]}
 {"@id":"__imp_load_GetClientRect","symbol_ids":["__imp_load_GetClientRect"]}
 {"@id":"_purecall","symbol_ids":["_purecall"]}

@@ -1,15 +1,15 @@
-{"/rva":41416,"/size":184,"/vaddr":6442492360,"@id":"??0CDXGIOutput@@QEAA@XZ"}
-{"/rva":486976,"/size":0,"/vaddr":6442937920,"@id":"??_C@_0CA@GKEEKOLD@DXGIGetDebugInterface1Generated?$AA@"}
-{"/rva":488952,"/size":0,"/vaddr":6442939896,"@id":"??_C@_0L@NCHPIEFJ@?4?4?4_IGNORE?$AA@"}
-{"/rva":486800,"/size":0,"/vaddr":6442937744,"@id":"??_C@_0N@FDJGKJEO@D3DBehaviors?$AA@"}
-{"/rva":35864,"/size":0,"/vaddr":6442486808,"@id":"?LowerBound@RawUsageIndex@details_abi@wil@@AEAAPEAEPEAE_KPEAX1@Z"}
-{"/rva":75088,"/size":0,"/vaddr":6442526032,"@id":"?RemoveAdapter@CDXGIFactory@@QEAAXPEAVCDXGIAdapter@@@Z"}
-{"/rva":35696,"/size":48,"/vaddr":6442486640,"@id":"?ensure@heap_buffer@details_abi@wil@@QEAA_N_K@Z"}
-{"/procedure_size":614,"/rva":68204,"/size":614,"/vaddr":6442519148,"@id":"CDXGIFactory::~CDXGIFactory"}
-{"/procedure_size":108,"/rva":8960,"/size":108,"/vaddr":6442459904,"@id":"CDXGISwapChain::SetHDRMetaData"}
-{"/rva":405124,"/size":136,"/vaddr":6442856068,"@id":"McTemplateU0pqpp"}
-{"/rva":316780,"/size":160,"/vaddr":6442767724,"@id":"McTemplateU0qqqqx"}
-{"/rva":448056,"/size":0,"/vaddr":6442899000,"@id":"__imp_GlobalMemoryStatusEx"}
-{"/procedure_size":43,"/rva":268045,"/size":43,"/vaddr":6442718989,"@id":"`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC>'::`1'::catch$3"}
-{"/procedure_size":12,"/rva":401050,"/size":12,"/vaddr":6442851994,"@id":"`SwapChainWindowEventHook'::`1'::dtor$2"}
-{"/procedure_size":5,"/rva":152304,"/size":5,"/vaddr":6442603248,"@id":"wil::details::`dynamic atexit destructor for 'g_enabledStateManager''"}
+{"/rva":46952,"/size":200,"/vaddr":6442497896,"@id":"??0CDXGIOutput@@QEAA@XZ"}
+{"/rva":521600,"/size":0,"/vaddr":6442972544,"@id":"??_C@_0CA@GKEEKOLD@DXGIGetDebugInterface1Generated?$AA@"}
+{"/rva":523640,"/size":0,"/vaddr":6442974584,"@id":"??_C@_0L@NCHPIEFJ@?4?4?4_IGNORE?$AA@"}
+{"/rva":521136,"/size":0,"/vaddr":6442972080,"@id":"??_C@_0N@FDJGKJEO@D3DBehaviors?$AA@"}
+{"/rva":123780,"/size":200,"/vaddr":6442574724,"@id":"?LowerBound@RawUsageIndex@details_abi@wil@@AEAAPEAEPEAE_KPEAX1@Z"}
+{"/rva":76884,"/size":0,"/vaddr":6442527828,"@id":"?RemoveAdapter@CDXGIFactory@@QEAAXPEAVCDXGIAdapter@@@Z"}
+{"/rva":424368,"/size":28,"/vaddr":6442875312,"@id":"?SwapBuffers@CDXGISwapChainDWMLegacy@@UEAAJII@Z"}
+{"/rva":117084,"/size":44,"/vaddr":6442568028,"@id":"?ensure@heap_buffer@details_abi@wil@@QEAA_N_K@Z"}
+{"/procedure_size":646,"/rva":78348,"/size":646,"/vaddr":6442529292,"@id":"CDXGIFactory::~CDXGIFactory"}
+{"/procedure_size":110,"/rva":20944,"/size":110,"/vaddr":6442471888,"@id":"CDXGISwapChain::SetHDRMetaData"}
+{"/rva":415048,"/size":136,"/vaddr":6442865992,"@id":"McTemplateU0pqpp"}
+{"/rva":323748,"/size":160,"/vaddr":6442774692,"@id":"McTemplateU0qqqqx"}
+{"/rva":475952,"/size":0,"/vaddr":6442926896,"@id":"__imp_GlobalMemoryStatusEx"}
+{"/procedure_size":12,"/rva":410842,"/size":12,"/vaddr":6442861786,"@id":"`SwapChainWindowEventHook'::`1'::dtor$2"}
+{"/procedure_size":24,"/rva":170992,"/size":24,"/vaddr":6442621936,"@id":"wil::details::`dynamic atexit destructor for 'g_enabledStateManager''"}

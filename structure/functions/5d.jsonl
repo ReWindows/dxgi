@@ -8,6 +8,5 @@
 {"@id":"?SyncIntervalToDDIFlipInterval@@YA?AW4D3DDDI_FLIPINTERVAL_TYPE@@I@Z","symbol_ids":["?SyncIntervalToDDIFlipInterval@@YA?AW4D3DDDI_FLIPINTERVAL_TYPE@@I@Z"]}
 {"@id":"?push_back@?$vector@UCDXGIEnumeratedMode@@V?$allocator@UCDXGIEnumeratedMode@@@std@@@std@@QEAAX$$QEAUCDXGIEnumeratedMode@@@Z","symbol_ids":["?push_back@?$vector@UCDXGIEnumeratedMode@@V?$allocator@UCDXGIEnumeratedMode@@@std@@@std@@QEAAX$$QEAUCDXGIEnumeratedMode@@@Z","?push_back@?$vector@UCDXGIEnumeratedMode@@V?$allocator@UCDXGIEnumeratedMode@@@std@@@std@@QEAAXAEBUCDXGIEnumeratedMode@@@Z"]}
 {"@id":"?wil_details_HasTestState@@YAHIW4wil_details_FeatureTestStateKind@@PEAUwil_details_FeatureTestState@@@Z","symbol_ids":["?wil_details_HasTestState@@YAHIW4wil_details_FeatureTestStateKind@@PEAUwil_details_FeatureTestState@@@Z"]}
-{"@id":"`CDXGIFactory::OnAltEnter'::`1'::catch$4","symbol_ids":["`CDXGIFactory::OnAltEnter'::`1'::catch$4"]}
 {"@id":"`CopySrcToStagingSurface'::`1'::dtor$0","symbol_ids":["`CopySrcToStagingSurface'::`1'::dtor$0"]}
 {"@id":"`std::_Unguarded_partition<SAdapterDesc * __ptr64>'::`1'::dtor$4","symbol_ids":["`std::_Unguarded_partition<SAdapterDesc * __ptr64>'::`1'::dtor$4"]}

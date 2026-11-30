@@ -7,4 +7,5 @@
 {"@id":"?WilApi_SubscribeFeatureStateChangeNotification@details@wil@@YAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z","symbol_ids":["?WilApi_SubscribeFeatureStateChangeNotification@details@wil@@YAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z","wil::details::WilApi_SubscribeFeatureStateChangeNotification"]}
 {"@id":"?equivalent@error_category@std@@UEBA_NAEBVerror_code@2@H@Z","symbol_ids":["?equivalent@error_category@std@@UEBA_NAEBVerror_code@2@H@Z"]}
 {"@id":"`CDXGIOutput::FillModeDescFromDesktopWithQDC'::`1'::dtor$1","symbol_ids":["`CDXGIOutput::FillModeDescFromDesktopWithQDC'::`1'::dtor$1"]}
+{"@id":"`CMTUseCountedObject<CDXGISwapChainApplicationClass>::CMTUseCountedObject<CDXGISwapChainApplicationClass>'::`1'::dtor$1","symbol_ids":["`CMTUseCountedObject<CDXGISwapChainApplicationClass>::CMTUseCountedObject<CDXGISwapChainApplicationClass>'::`1'::dtor$1"]}
 {"@id":"`std::_Pop_heap_0<SAdapterDesc * __ptr64,SAdapterDesc>'::`1'::dtor$0","symbol_ids":["`std::_Pop_heap_0<SAdapterDesc * __ptr64,SAdapterDesc>'::`1'::dtor$0"]}

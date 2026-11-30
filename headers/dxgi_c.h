@@ -18,15 +18,15 @@ extern "C" {
 #  define WINDISSECT_C_STANDARD __STDC_VERSION__
 #endif
 
+// Export: DXGIReportAdapterConfiguration (ABI unverified)
+// Export: DXGID3D10ETWRundown (ABI unverified)
+// Export: _guard_check_icall_nop (ABI unverified)
 // Export: CreateDXGIFactory2 (ABI unverified)
+// Export: CreateDXGIFactory (ABI unverified)
+// Export: CreateDXGIFactory1 (ABI unverified)
 // Export: ApplyCompatResolutionQuirking (ABI unverified)
 // Export: CompatValue (ABI unverified)
 // Export: CompatString (ABI unverified)
-// Export: CreateDXGIFactory1 (ABI unverified)
-// Export: DXGIReportAdapterConfiguration (ABI unverified)
-// Export: CreateDXGIFactory (ABI unverified)
-// Export: DXGID3D10ETWRundown (ABI unverified)
-// Export: _guard_check_icall_nop (ABI unverified)
 // Export: DXGID3D10GetLayeredDeviceSize (ABI unverified)
 // Export: PIXBeginCapture (ABI unverified)
 // Export: PIXEndCapture (ABI unverified)
@@ -38,6 +38,7 @@ extern "C" {
 // Export: DXGIRevertToSxS (ABI unverified)
 // Export: SetAppCompatStringPointer (ABI unverified)
 // Export: UpdateHMDEmulationStatus (ABI unverified)
+// Export: DXGIDeclareAdapterRemovalSupport (ABI unverified)
 // Export: DXGIGetDebugInterface1 (ABI unverified)
 
 #ifdef __cplusplus

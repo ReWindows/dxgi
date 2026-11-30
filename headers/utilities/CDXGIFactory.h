@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 81 member(s).
+// Reconstructed from dxgi.dll by Windissect. 86 member(s).
 class CDXGIFactory {
 public:
     // Category: Method | Source: PDB Internal
@@ -17,14 +17,20 @@ public:
     // Symbol: ?CheckFeatureSupport@CDXGIFactory@@UEAAJW4DXGI_FEATURE@@PEAXI@Z
     virtual long CheckFeatureSupport(int, void *, unsigned int);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?CheckOcclusion@CDXGIFactory@@SAJPEAUHWND__@@0PEA_N@Z
-    static long CheckOcclusion(HWND__*, HWND__*, bool *);
+    // Symbol: ?CheckOcclusion@CDXGIFactory@@SAJPEAUHWND__@@0PEA_N1@Z
+    static long CheckOcclusion(HWND__*, HWND__*, bool *, bool *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?CreateDecodeSwapChainForCompositionSurfaceHandle@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAXPEAUDXGI_DECODE_SWAP_CHAIN_DESC@@PEAUIDXGIResource@@PEAUIDXGIOutput@@PEAPEAUIDXGIDecodeSwapChain@@@Z
     virtual long CreateDecodeSwapChainForCompositionSurfaceHandle(IUnknown *, void *, DXGI_DECODE_SWAP_CHAIN_DESC *, IDXGIResource *, IDXGIOutput *, IDXGIDecodeSwapChain * *);
     // Category: Method | Source: PDB Internal
+    // Symbol: ?CreateExclusiveWindowlessSwapChain@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC1@@PEAUDXGI_SWAP_CHAIN_FULLSCREEN_DESC@@PEAUIDXGIOutput@@PEAPEAUIDXGISwapChainDWM@@@Z
+    virtual long CreateExclusiveWindowlessSwapChain(IUnknown *, DXGI_SWAP_CHAIN_DESC1*, DXGI_SWAP_CHAIN_FULLSCREEN_DESC *, IDXGIOutput *, IDXGISwapChainDWM * *);
+    // Category: Method | Source: PDB Internal
     // Symbol: ?CreateIndirectSwapChain@CDXGIFactory@@UEAAJPEAUIDXGIDevice@@KPEAPEAUIDXGIResource@@PEAXW4DXGI_INTERNAL_INDIRECT_SWAP_CHAIN_FLAG@@PEBU_SECURITY_ATTRIBUTES@@KPEBGPEAPEAXPEAPEAUIDXGIIndirectSwapChain@@@Z
     virtual long CreateIndirectSwapChain(IDXGIDevice *, unsigned long, IDXGIResource * *, void *, int, _SECURITY_ATTRIBUTES const *, unsigned long, unsigned short const *, void * *, IDXGIIndirectSwapChain * *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?CreateOutputFromHandle@CDXGIFactory@@QEAAJPEAUIUnknown@@PEAXPEAPEAUIDXGIOutput@@@Z
+    long CreateOutputFromHandle(IUnknown *, void *, IDXGIOutput * *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?CreateSoftwareAdapter@CDXGIFactory@@UEAAJPEAUHINSTANCE__@@PEAPEAUIDXGIAdapter@@@Z
     virtual long CreateSoftwareAdapter(HINSTANCE__*, IDXGIAdapter * *);
@@ -38,8 +44,14 @@ public:
     // Symbol: ?CreateSwapChainDDA@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC1@@PEAUIDXGIOutput@@PEAPEAUIDXGISwapChainDWM1@@@Z
     virtual long CreateSwapChainDDA(IUnknown *, DXGI_SWAP_CHAIN_DESC1*, IDXGIOutput *, IDXGISwapChainDWM1* *);
     // Category: Method | Source: PDB Internal
+    // Symbol: ?CreateSwapChainDDAFromHandle@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC1@@PEAXPEAPEAUIDXGISwapChainDWM1@@@Z
+    virtual long CreateSwapChainDDAFromHandle(IUnknown *, DXGI_SWAP_CHAIN_DESC1*, void *, IDXGISwapChainDWM1* *);
+    // Category: Method | Source: PDB Internal
     // Symbol: ?CreateSwapChainDWM@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC1@@PEAUDXGI_SWAP_CHAIN_FULLSCREEN_DESC@@PEAUIDXGIOutput@@PEAPEAUIDXGISwapChainDWM@@@Z
     virtual long CreateSwapChainDWM(IUnknown *, DXGI_SWAP_CHAIN_DESC1*, DXGI_SWAP_CHAIN_FULLSCREEN_DESC *, IDXGIOutput *, IDXGISwapChainDWM * *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?CreateSwapChainDWMFromHandle@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC1@@PEAUDXGI_SWAP_CHAIN_FULLSCREEN_DESC@@PEAXPEAPEAUIDXGISwapChainDWM@@@Z
+    virtual long CreateSwapChainDWMFromHandle(IUnknown *, DXGI_SWAP_CHAIN_DESC1*, DXGI_SWAP_CHAIN_FULLSCREEN_DESC *, void *, IDXGISwapChainDWM * *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?CreateSwapChainForComposition@CDXGIFactory@@UEAAJPEAUIUnknown@@PEBUDXGI_SWAP_CHAIN_DESC1@@PEAUIDXGIOutput@@PEAPEAUIDXGISwapChain1@@@Z
     virtual long CreateSwapChainForComposition(IUnknown *, DXGI_SWAP_CHAIN_DESC1const *, IDXGIOutput *, IDXGISwapChain1* *);
@@ -64,6 +76,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?ETWWrite@CDXGIFactory@@QEAAXXZ
     void ETWWrite();
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?EnumAdapterByGpuPreference@CDXGIFactory@@UEAAJIW4DXGI_GPU_PREFERENCE@@AEBU_GUID@@PEAPEAX@Z
+    virtual long EnumAdapterByGpuPreference(unsigned int, int, _GUID const &, void * *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?EnumAdapterByLuid@CDXGIFactory@@UEAAJU_LUID@@AEBU_GUID@@PEAPEAX@Z
     virtual long EnumAdapterByLuid(_LUID, _GUID const &, void * *);
@@ -95,9 +110,6 @@ public:
     // Symbol: ?GetDeviceAdapter@CDXGIFactory@@QEAA?AV?$CComPtr@VCDXGIAdapter@@@ATL@@PEAUIUnknown@@@Z
     WindissectOpaque GetDeviceAdapter(IUnknown *);
     // Category: Accessor | Source: PDB Internal
-    // Symbol: ?GetHybridIntegratedAdapterDesc@CDXGIFactory@@QEBAPEBUSAdapterDesc@@XZ
-    SAdapterDesc const * GetHybridIntegratedAdapterDesc() const;
-    // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetParent@CDXGIFactory@@UEAAJAEBU_GUID@@PEAPEAX@Z
     virtual long GetParent(_GUID const &, void * *);
     // Category: Accessor | Source: PDB Internal
@@ -124,6 +136,9 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsCurrent@CDXGIFactory@@UEAAHXZ
     virtual int IsCurrent();
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?IsPowerSettingsForcingPowerSavingGpuPreference@CDXGIFactory@@SA_NXZ
+    static bool IsPowerSettingsForcingPowerSavingGpuPreference();
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsStereoEnabled@CDXGIFactory@@UEAAHXZ
     virtual int IsStereoEnabled();

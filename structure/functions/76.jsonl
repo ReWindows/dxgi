@@ -1,13 +1,11 @@
-{"@id":"?AddRef@?$TComObject@V?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@UEAAKXZ","symbol_ids":["?AddRef@?$TComObject@V?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@UEAAKXZ"]}
-{"@id":"?AddToCount@UsageIndexProperty@details_abi@wil@@QEAA_NI@Z","symbol_ids":["?AddToCount@UsageIndexProperty@details_abi@wil@@QEAA_NI@Z"]}
 {"@id":"?GetDevice@?$CDXGIUseCountedDeviceSubObjectImpl@UIDXGIIndirectSwapChain@@@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?GetDevice@?$CDXGIUseCountedDeviceSubObjectImpl@UIDXGIIndirectSwapChain@@@@UEAAJAEBU_GUID@@PEAPEAX@Z","?GetDevice@CDXGISwapChain@@UEAAJAEBU_GUID@@PEAPEAX@Z","?GetParent@?QIDXGIIndirectSwapChain@@CDXGIIndirectSwapChain@@UEAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?LOEnter@CDXGIFactory@@UEAAXXZ","symbol_ids":["?LOEnter@CDXGIFactory@@UEAAXXZ"]}
 {"@id":"?QueryInterface@?$CComObject@VCDXGIFactory@@@ATL@@WNA@EAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@?$CComObject@VCDXGIFactory@@@ATL@@WNA@EAAJAEBU_GUID@@PEAPEAX@Z"]}
+{"@id":"?QueryInterface@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WHI@EAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WHI@EAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?RecreateWindowedBuffers@CDXGISwapChain@@IEAAXXZ","symbol_ids":["?RecreateWindowedBuffers@CDXGISwapChain@@IEAAXXZ"]}
 {"@id":"?ShouldExitThread@?$ThreadAffinitizedWorkerThread@W4MUTEX_COMMANDS@@@@MEAA_NXZ","symbol_ids":["?ShouldExitThread@?$ThreadAffinitizedWorkerThread@W4MUTEX_COMMANDS@@@@MEAA_NXZ","?ShouldExitThread@?$ThreadAffinitizedWorkerThread@W4ProxyWindowCommands@@@@MEAA_NXZ"]}
 {"@id":"?TakeOwnership@CDXGIOutput@@UEAAJPEAUIUnknown@@H@Z","symbol_ids":["?TakeOwnership@CDXGIOutput@@UEAAJPEAUIUnknown@@H@Z"]}
 {"@id":"?_Reallocate@?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@IEAAX_K@Z","symbol_ids":["?_Reallocate@?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@IEAAX_K@Z","std::vector<SAdapterDesc,std::allocator<SAdapterDesc> >::_Reallocate"]}
 {"@id":"IsDwmSetWindowAttributePresent","symbol_ids":["IsDwmSetWindowAttributePresent"]}
 {"@id":"`ATL::CComCriticalSection::Init'::`1'::filt$0","symbol_ids":["`ATL::CComCriticalSection::Init'::`1'::filt$0"]}
-{"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::catch$6","symbol_ids":["`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::catch$6"]}
 {"@id":"`CDXGIOutputDuplication::AcquireNextFrame'::`1'::dtor$1","symbol_ids":["`CDXGIOutputDuplication::AcquireNextFrame'::`1'::dtor$1"]}

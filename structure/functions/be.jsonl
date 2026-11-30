@@ -1,7 +1,10 @@
-{"@id":"??$_Buynode@AEBQEAVCDXGIOutput@@@?$_List_buy@PEAVCDXGIOutput@@V?$allocator@PEAVCDXGIOutput@@@std@@@std@@QEAAPEAU?$_List_node@PEAVCDXGIOutput@@PEAX@1@PEAU21@0AEBQEAVCDXGIOutput@@@Z","symbol_ids":["??$_Buynode@AEBQEAVCDXGIOutput@@@?$_List_buy@PEAVCDXGIOutput@@V?$allocator@PEAVCDXGIOutput@@@std@@@std@@QEAAPEAU?$_List_node@PEAVCDXGIOutput@@PEAX@1@PEAU21@0AEBQEAVCDXGIOutput@@@Z"]}
 {"@id":"??1CETWEvent_IDXGIOutput_GetGammaControlCapabilities@@QEAA@XZ","symbol_ids":["??1CETWEvent_IDXGIOutput_GetGammaControlCapabilities@@QEAA@XZ"]}
 {"@id":"?DoesProcessHaveAnyAdapterBlockList@@YAHXZ","symbol_ids":["?DoesProcessHaveAnyAdapterBlockList@@YAHXZ"]}
 {"@id":"?InitMutex@CDXGIMutexInSeparateThread@@QEAAJPEBG@Z","symbol_ids":["?InitMutex@CDXGIMutexInSeparateThread@@QEAAJPEBG@Z"]}
+{"@id":"?InitializeSwapChainBuffers@CDXGISwapChain@@QEAAXAEBUTConstructorArgs@1@@Z","symbol_ids":["?InitializeSwapChainBuffers@CDXGISwapChain@@QEAAXAEBUTConstructorArgs@1@@Z","CDXGISwapChain::InitializeSwapChainBuffers"]}
 {"@id":"?name@_System_error_category@std@@UEBAPEBDXZ","symbol_ids":["?name@_System_error_category@std@@UEBAPEBDXZ"]}
 {"@id":"__imp_load_CreateCompatibleDC","symbol_ids":["__imp_load_CreateCompatibleDC"]}
+{"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIAdapter4>::SetPrivateDataHelper'::`1'::catch$16","symbol_ids":["`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIAdapter4>::SetPrivateDataHelper'::`1'::catch$16"]}
+{"@id":"`CDXGIOutput::FindClosestMatchingModeImpl'::`1'::catch$50","symbol_ids":["`CDXGIOutput::FindClosestMatchingModeImpl'::`1'::catch$50"]}
+{"@id":"`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC>'::`1'::catch$7","symbol_ids":["`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC>'::`1'::catch$7"]}
 {"@id":"`CDXGIOutputDuplication::Initialize'::`1'::dtor$1","symbol_ids":["`CDXGIOutputDuplication::Initialize'::`1'::dtor$1"]}

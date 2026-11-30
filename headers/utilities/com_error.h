@@ -1,9 +1,12 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 5 member(s).
+// Reconstructed from dxgi.dll by Windissect. 6 member(s).
 class _com_error {
 public:
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?Error@_com_error@@QEBAJXZ
+    long Error() const;
     // Category: Ctor | Source: PDB Internal
     // Symbol: ??0_com_error@@QEAA@AEBV0@@Z
     _com_error(_com_error const &);

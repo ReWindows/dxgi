@@ -8,4 +8,3 @@
 {"@id":"ATL::`dynamic atexit destructor for '_AtlWinModule''","symbol_ids":["ATL::`dynamic atexit destructor for '_AtlWinModule''"]}
 {"@id":"__imp_load_EnumDisplaySettingsW","symbol_ids":["__imp_load_EnumDisplaySettingsW"]}
 {"@id":"`CDXGISwapChain::ValidateResizeBuffers'::`1'::dtor$2","symbol_ids":["`CDXGISwapChain::ValidateResizeBuffers'::`1'::dtor$2"]}
-{"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeStagingHeader''","symbol_ids":["wil::details::`dynamic initializer for 'g_header_init_InitializeStagingHeader''"]}

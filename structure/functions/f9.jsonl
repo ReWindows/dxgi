@@ -1,6 +1,8 @@
 {"@id":"??0CDXGIModeDesc@@QEAA@AEBUDXGI_MODE_DESC1@@@Z","symbol_ids":["??0CDXGIModeDesc@@QEAA@AEBUDXGI_MODE_DESC1@@@Z"]}
 {"@id":"?CreateDXGIFactoryImpl@@YAJIPEAPEAUIDXGIFactory1@@@Z","symbol_ids":["?CreateDXGIFactoryImpl@@YAJIPEAPEAUIDXGIFactory1@@@Z","CreateDXGIFactoryImpl"]}
 {"@id":"FullscreenWatchdogThreadWorker","symbol_ids":["FullscreenWatchdogThreadWorker"]}
+{"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIFactory6>::SetPrivateDataHelper'::`1'::dtor$1","symbol_ids":["`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIFactory6>::SetPrivateDataHelper'::`1'::dtor$1","`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGILightweightDevice>::SetPrivateDataHelper'::`1'::dtor$1","`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIOutputDuplication>::SetPrivateDataHelper'::`1'::dtor$1"]}
 {"@id":"`CDXGIOutputDuplication::ReleaseFrame'::`1'::dtor$0","symbol_ids":["`CDXGIOutputDuplication::ReleaseFrame'::`1'::dtor$0"]}
+{"@id":"`CDXGISwapChain::DestroyWindowedProxy'::`1'::dtor$3","symbol_ids":["`CDXGISwapChain::DestroyWindowedProxy'::`1'::dtor$3"]}
 {"@id":"`CDXGISwapChain::ScenarioResizeTarget'::`1'::dtor$0","symbol_ids":["`CDXGISwapChain::ScenarioResizeTarget'::`1'::dtor$0"]}
 {"@id":"`FullscreenWatchdogThreadWorker'::`1'::dtor$4","symbol_ids":["`FullscreenWatchdogThreadWorker'::`1'::dtor$4"]}

@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 77 member(s).
+// Reconstructed from dxgi.dll by Windissect. 75 member(s).
 class CDXGIOutput {
 public:
     // Category: Ctor | Source: PDB Internal
@@ -143,17 +143,11 @@ public:
     // Symbol: ?IsGetDescCacheDirty@CDXGIOutput@@SA_NKKAEAUDXGI_OUTPUT_DESC1@@@Z
     static bool IsGetDescCacheDirty(unsigned long, unsigned long, DXGI_OUTPUT_DESC1&);
     // Category: Accessor | Source: PDB Internal
-    // Symbol: ?IsHybridReparented@CDXGIOutput@@QEAA_NXZ
-    bool IsHybridReparented();
-    // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsIndependentFlipSupported@CDXGIOutput@@UEAAHXZ
     virtual int IsIndependentFlipSupported();
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsMPOAllowed@CDXGIOutput@@QEAA_NXZ
     bool IsMPOAllowed();
-    // Category: Accessor | Source: PDB Internal
-    // Symbol: ?IsOutputReparented@CDXGIOutput@@QEBA_NXZ
-    bool IsOutputReparented() const;
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsRemoteOutput@CDXGIOutput@@QEAA_NXZ
     bool IsRemoteOutput();

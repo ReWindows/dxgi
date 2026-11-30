@@ -1,9 +1,7 @@
+{"@id":"??_GEnabledStateManager@details@wil@@QEAAPEAXI@Z","symbol_ids":["??_GEnabledStateManager@details@wil@@QEAAPEAXI@Z"]}
 {"@id":"?GetGlobalMetaData@CDXGIIndirectSwapChain@@UEAAJIPEAXPEAI@Z","symbol_ids":["?GetGlobalMetaData@CDXGIIndirectSwapChain@@UEAAJIPEAXPEAI@Z"]}
 {"@id":"?InlineIsEqualUnknown@ATL@@YAHAEBU_GUID@@@Z","symbol_ids":["?InlineIsEqualUnknown@ATL@@YAHAEBU_GUID@@@Z"]}
 {"@id":"?NtStatusToHr@details@wil@@YAJJ@Z","symbol_ids":["?NtStatusToHr@details@wil@@YAJJ@Z","wil::details::NtStatusToHr"]}
 {"@id":"?OverwriteRef@CDXGIOutput@@QEAAXPEAVCDXGIAdapter@@@Z","symbol_ids":["?OverwriteRef@CDXGIOutput@@QEAAXPEAVCDXGIAdapter@@@Z"]}
 {"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@WNA@EAAKXZ","symbol_ids":["?Release@?$CComObject@VCDXGIFactory@@@ATL@@WNA@EAAKXZ"]}
-{"@id":"?UpgradeSwapEffect@@YA?AW4DXGI_SWAP_EFFECT@@AEBUDXGI_SWAP_CHAIN_DESC_INTERNAL@@V?$CComPtr@VCDXGIAdapter@@@ATL@@@Z","symbol_ids":["?UpgradeSwapEffect@@YA?AW4DXGI_SWAP_EFFECT@@AEBUDXGI_SWAP_CHAIN_DESC_INTERNAL@@V?$CComPtr@VCDXGIAdapter@@@ATL@@@Z","UpgradeSwapEffect"]}
-{"@id":"`CDXGIFactory::FinalConstruct'::`1'::catch$4","symbol_ids":["`CDXGIFactory::FinalConstruct'::`1'::catch$4"]}
-{"@id":"`CDXGISwapChain::FlipHybridPrimary'::`1'::catch$4","symbol_ids":["`CDXGISwapChain::FlipHybridPrimary'::`1'::catch$4"]}
-{"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGISwapChain4>::SetPrivateDataHelper'::`1'::dtor$6","symbol_ids":["`CDXGIUseCountedObjectImpl<ILockOwner,IDXGISwapChain4>::SetPrivateDataHelper'::`1'::dtor$6"]}
+{"@id":"`std::vector<SAdapterDesc,std::allocator<SAdapterDesc> >::_Reallocate'::`1'::catch$2","symbol_ids":["`std::vector<SAdapterDesc,std::allocator<SAdapterDesc> >::_Reallocate'::`1'::catch$2"]}
