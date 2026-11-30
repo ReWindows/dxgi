@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":190144,"/size":32,"@id":"??$IsSequential@$0A@@CDXGISwapChain@@QEBA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":357432,"/size":180,"@id":"??$StretchScanline@$0BI@$0FH@@@YAXPEAEII0II@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":371144,"/size":240,"@id":"??0CETWEvent_IDXGIOutput_SetGammaControl@@QEAA@PEAXPEBUDXGI_GAMMA_CONTROL@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":430100,"/size":92,"@id":"??1?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@UEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":430192,"/size":16,"@id":"??1?$auto_ptr@V?$CDXGIIUnknownNotifier@VCDXGISwapChain@@VCDXGIFactory@@@@@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":358072,"/size":180,"@id":"??$StretchScanline@$0BI@$0FH@@@YAXPEAEII0II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":371784,"/size":240,"@id":"??0CETWEvent_IDXGIOutput_SetGammaControl@@QEAA@PEAXPEBUDXGI_GAMMA_CONTROL@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":430740,"/size":92,"@id":"??1?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@UEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":430832,"/size":16,"@id":"??1?$auto_ptr@V?$CDXGIIUnknownNotifier@VCDXGISwapChain@@VCDXGIFactory@@@@@std@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":36212,"/size":96,"@id":"??1CProtectFinalConstruct@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":609956,"/size":100,"@id":"AslpPathWildcardFreeMatchNode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":390216,"/size":12,"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":203962,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$13"}
+{"/cfg_edges":[],"/instructions":[],"/rva":611060,"/size":100,"@id":"AslpPathWildcardFreeMatchNode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":390856,"/size":12,"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204554,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$13"}

@@ -1,14 +1,14 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":404164,"/size":48,"@id":"??0bad_alloc@std@@QEAA@AEBV01@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":404212,"/size":72,"@id":"??0bad_alloc@std@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":347040,"/size":12,"@id":"??1?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":340080,"/size":80,"@id":"?GetFrameMoveRects@CDXGIOutputDuplication@@UEAAJIPEAUDXGI_OUTDUPL_MOVE_RECT@@PEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":404804,"/size":48,"@id":"??0bad_alloc@std@@QEAA@AEBV01@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":404852,"/size":72,"@id":"??0bad_alloc@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":347680,"/size":12,"@id":"??1?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":340720,"/size":80,"@id":"?GetFrameMoveRects@CDXGIOutputDuplication@@UEAAJIPEAUDXGI_OUTDUPL_MOVE_RECT@@PEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":176284,"/size":36,"@id":"?HasTransparency@@YA_NW4DXGI_ALPHA_MODE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":217510,"/size":154,"@id":"?_Reserve@?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@IEAAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":611944,"/size":328,"@id":"AslDoesDirectoryExistNtPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":622345,"/size":40,"@id":"AslpFileGetImageNtHeader$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":208368,"/size":69,"@id":"`CDXGIAdapter::EnumOutputsImpl'::`1'::catch$6"}
-{"/cfg_edges":[],"/instructions":[],"/rva":204750,"/size":12,"@id":"`CDXGIFactory::CreateSwapChainValidate'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":205049,"/size":12,"@id":"`CDXGIOutput::TakeOwnershipImpl'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":204062,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$17"}
-{"/cfg_edges":[],"/instructions":[],"/rva":202607,"/size":19,"@id":"`CLazyModule::CLazyModule'::`1'::dtor$3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":518547,"/size":32,"@id":"`std::vector<unsigned int,std::allocator<unsigned int> >::resize'::`1'::catch$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":218102,"/size":154,"@id":"?_Reserve@?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@IEAAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":613048,"/size":328,"@id":"AslDoesDirectoryExistNtPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":623449,"/size":40,"@id":"AslpFileGetImageNtHeader$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208960,"/size":69,"@id":"`CDXGIAdapter::EnumOutputsImpl'::`1'::catch$6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205342,"/size":12,"@id":"`CDXGIFactory::CreateSwapChainValidate'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205641,"/size":12,"@id":"`CDXGIOutput::TakeOwnershipImpl'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204654,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$17"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203199,"/size":19,"@id":"`CLazyModule::CLazyModule'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":519203,"/size":32,"@id":"`std::vector<unsigned int,std::allocator<unsigned int> >::resize'::`1'::catch$2"}

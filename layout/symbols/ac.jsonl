@@ -1,21 +1,21 @@
-{"/rva":747112,"/size":0,"/vaddr":6443198056,"@id":"??_C@_0BD@NJPGHOHJ@AslStringDuplicate@"}
-{"/rva":724584,"/size":0,"/vaddr":6443175528,"@id":"??_C@_0BJ@GELLJEDM@SdbpOpenDatabaseInMemory@"}
-{"/rva":721344,"/size":0,"/vaddr":6443172288,"@id":"??_C@_0CB@NOENIKHC@Unknown?5registry?5value?5data?5typ@"}
-{"/rva":710728,"/size":0,"/vaddr":6443161672,"@id":"??_C@_0CF@IFOGLCOI@IDXGIOutput?3?3FindClosestMatchin@"}
-{"/rva":750672,"/size":0,"/vaddr":6443201616,"@id":"??_C@_0CJ@NGKNMDF@AslFileMappingEnsureMappedAs?5fa@"}
-{"/rva":716624,"/size":0,"/vaddr":6443167568,"@id":"??_C@_0CL@LAPHCBKP@Failed?5to?5find?5an?5output?5for?5th@"}
+{"/rva":746976,"/size":0,"/vaddr":6443197920,"@id":"??_C@_0BD@NJPGHOHJ@AslStringDuplicate@"}
+{"/rva":724648,"/size":0,"/vaddr":6443175592,"@id":"??_C@_0BJ@GELLJEDM@SdbpOpenDatabaseInMemory@"}
+{"/rva":721408,"/size":0,"/vaddr":6443172352,"@id":"??_C@_0CB@NOENIKHC@Unknown?5registry?5value?5data?5typ@"}
+{"/rva":710984,"/size":0,"/vaddr":6443161928,"@id":"??_C@_0CF@IFOGLCOI@IDXGIOutput?3?3FindClosestMatchin@"}
+{"/rva":750576,"/size":0,"/vaddr":6443201520,"@id":"??_C@_0CJ@NGKNMDF@AslFileMappingEnsureMappedAs?5fa@"}
+{"/rva":716688,"/size":0,"/vaddr":6443167632,"@id":"??_C@_0CL@LAPHCBKP@Failed?5to?5find?5an?5output?5for?5th@"}
 {"/rva":684752,"/size":0,"/vaddr":6443135696,"@id":"??_C@_0HB@JOMGHDED@Unexpected?5failure?5during?5Query@"}
-{"/rva":723808,"/size":0,"/vaddr":6443174752,"@id":"??_C@_1EI@MMDFHAEK@?$AAT?$AAa?$AAg?$AA_?$AAM?$AAA?$AAT?$AAC?$AAH?$AAI?$AAN?$AAG?$AA_?$AAC?$AAO@"}
-{"/rva":546752,"/size":64,"/vaddr":6442997696,"@id":"?CreateSharedHandleInternal@CD3D12Resource@@UEAAJPEBU_SECURITY_ATTRIBUTES@@KPEBGPEAPEAX@Z"}
-{"/rva":195120,"/size":32,"/vaddr":6442646064,"@id":"?GetLastPresentCount@CDXGISwapChain@@WFI@EAAJPEAI@Z"}
+{"/rva":723872,"/size":0,"/vaddr":6443174816,"@id":"??_C@_1EI@MMDFHAEK@?$AAT?$AAa?$AAg?$AA_?$AAM?$AAA?$AAT?$AAC?$AAH?$AAI?$AAN?$AAG?$AA_?$AAC?$AAO@"}
+{"/rva":547408,"/size":64,"/vaddr":6442998352,"@id":"?CreateSharedHandleInternal@CD3D12Resource@@UEAAJPEBU_SECURITY_ATTRIBUTES@@KPEBGPEAPEAX@Z"}
+{"/rva":195712,"/size":32,"/vaddr":6442646656,"@id":"?GetLastPresentCount@CDXGISwapChain@@WFI@EAAJPEAI@Z"}
 {"/rva":29568,"/size":0,"/vaddr":6442480512,"@id":"?SetMaximumFrameLatency@CDXGISwapChain@@UEAAJI@Z"}
-{"/rva":348920,"/size":680,"/vaddr":6442799864,"@id":"?SetOrdinalAndTakeRef@CDXGIAdapter@@QEAAXIPEAVCDXGIFactory@@PEAUHINSTANCE__@@@Z"}
-{"/rva":334224,"/size":184,"/vaddr":6442785168,"@id":"?what@ResultException@wil@@UEBAPEBDXZ"}
-{"/rva":567840,"/size":132,"/vaddr":6443018784,"@id":"SdbpGetMappedTagData"}
+{"/rva":349560,"/size":680,"/vaddr":6442800504,"@id":"?SetOrdinalAndTakeRef@CDXGIAdapter@@QEAAXIPEAVCDXGIFactory@@PEAUHINSTANCE__@@@Z"}
+{"/rva":334864,"/size":184,"/vaddr":6442785808,"@id":"?what@ResultException@wil@@UEBAPEBDXZ"}
+{"/rva":568496,"/size":132,"/vaddr":6443019440,"@id":"SdbpGetMappedTagData"}
 {"/rva":15056,"/size":208,"/vaddr":6442466000,"@id":"SdbpGetPathAppPatch"}
 {"/rva":181417,"/size":18,"/vaddr":6442632361,"@id":"__imp_load_GetMonitorInfoW"}
-{"/procedure_size":16,"/rva":207975,"/size":16,"/vaddr":6442658919,"@id":"`CDXGISwapChain::CPrepWin32Sentinel::~CPrepWin32Sentinel'::`1'::dtor$0"}
+{"/procedure_size":16,"/rva":208567,"/size":16,"/vaddr":6442659511,"@id":"`CDXGISwapChain::CPrepWin32Sentinel::~CPrepWin32Sentinel'::`1'::dtor$0"}
 {"/procedure_size":25,"/rva":4800,"/size":25,"/vaddr":6442455744,"@id":"`dynamic initializer for 'g_Module''"}
-{"/procedure_size":32,"/rva":517487,"/size":32,"/vaddr":6442968431,"@id":"`std::vector<ATL::CComPtr<IDXGIResource>,std::allocator<ATL::CComPtr<IDXGIResource> > >::_Reallocate'::`1'::catch$1"}
+{"/procedure_size":32,"/rva":518143,"/size":32,"/vaddr":6442969087,"@id":"`std::vector<ATL::CComPtr<IDXGIResource>,std::allocator<ATL::CComPtr<IDXGIResource> > >::_Reallocate'::`1'::catch$1"}
 {"/procedure_size":28,"/rva":153528,"/size":28,"/vaddr":6442604472,"@id":"std::vector<unsigned __int64,std::allocator<unsigned __int64> >::_Tidy"}
 {"/rva":880704,"/size":0,"/vaddr":6443331648,"@id":"api-ms-win-core-winrt-error-l1-1-1_NULL_THUNK_DATA_DLA"}

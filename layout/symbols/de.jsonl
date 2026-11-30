@@ -1,22 +1,22 @@
 {"/rva":677968,"/size":0,"/vaddr":6443128912,"@id":"??_C@_0BI@ICEIDKLJ@operation_not_supported@"}
-{"/rva":719784,"/size":0,"/vaddr":6443170728,"@id":"??_C@_0DC@EODMJGNB@SdbGuestTargetPlatformFlagsToRu@"}
+{"/rva":719848,"/size":0,"/vaddr":6443170792,"@id":"??_C@_0DC@EODMJGNB@SdbGuestTargetPlatformFlagsToRu@"}
 {"/rva":680992,"/size":0,"/vaddr":6443131936,"@id":"??_C@_1EA@EOLBBGDA@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAn?$AAt?$AAu?$AAs@"}
-{"/rva":711816,"/size":0,"/vaddr":6443162760,"@id":"??_C@_1M@PPPPCDEP@?$AAA?$AAP?$AAP?$AAI?$AAD@"}
+{"/rva":712072,"/size":0,"/vaddr":6443163016,"@id":"??_C@_1M@PPPPCDEP@?$AAA?$AAP?$AAP?$AAI?$AAD@"}
 {"/rva":90364,"/size":0,"/vaddr":6442541308,"@id":"?GetCachedVariantState@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_BufferUpgrades@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
-{"/rva":392464,"/size":304,"/vaddr":6442843408,"@id":"?GetGammaControl@CDXGIOutput@@UEAAJPEAUDXGI_GAMMA_CONTROL@@@Z"}
-{"/rva":326920,"/size":0,"/vaddr":6442777864,"@id":"?InternalRelease@?$ComPtr@UICompositorController@Core@Composition@UI@Windows@@@WRL@Microsoft@@IEAAKXZ"}
-{"/rva":328048,"/size":80,"/vaddr":6442778992,"@id":"?LogStringPrintf@details@wil@@YAPEAGPEAGPEBG1ZZ"}
-{"/rva":191152,"/size":32,"/vaddr":6442642096,"@id":"?Release@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@WGI@EAAKXZ"}
-{"/rva":526988,"/size":276,"/vaddr":6442977932,"@id":"?ReparentOutputs@@YAXPEAUSAdapterDesc@@0@Z"}
-{"/rva":598372,"/size":40,"/vaddr":6443049316,"@id":"?_Destroy_if_not_nil@?$_Tree@V?$_Tmap_traits@KV?$function@$$A6AXXZ@std@@U?$less@K@2@V?$allocator@U?$pair@$$CBKV?$function@$$A6AXXZ@std@@@std@@@2@$0A@@std@@@std@@IEAAXPEAU?$_Tree_node@U?$pair@$$CBKV?$function@$$A6AXXZ@std@@@std@@PEAX@2@@Z"}
+{"/rva":393104,"/size":304,"/vaddr":6442844048,"@id":"?GetGammaControl@CDXGIOutput@@UEAAJPEAUDXGI_GAMMA_CONTROL@@@Z"}
+{"/rva":327560,"/size":0,"/vaddr":6442778504,"@id":"?InternalRelease@?$ComPtr@UICompositorController@Core@Composition@UI@Windows@@@WRL@Microsoft@@IEAAKXZ"}
+{"/rva":328688,"/size":80,"/vaddr":6442779632,"@id":"?LogStringPrintf@details@wil@@YAPEAGPEAGPEBG1ZZ"}
+{"/rva":191744,"/size":32,"/vaddr":6442642688,"@id":"?Release@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@WGI@EAAKXZ"}
+{"/rva":527644,"/size":276,"/vaddr":6442978588,"@id":"?ReparentOutputs@@YAXPEAUSAdapterDesc@@0@Z"}
+{"/rva":599476,"/size":40,"/vaddr":6443050420,"@id":"?_Destroy_if_not_nil@?$_Tree@V?$_Tmap_traits@KV?$function@$$A6AXXZ@std@@U?$less@K@2@V?$allocator@U?$pair@$$CBKV?$function@$$A6AXXZ@std@@@std@@@2@$0A@@std@@@std@@IEAAXPEAU?$_Tree_node@U?$pair@$$CBKV?$function@$$A6AXXZ@std@@@std@@PEAX@2@@Z"}
 {"/rva":676488,"/size":0,"/vaddr":6443127432,"@id":"GUID_KMT_HANDLE"}
 {"/rva":683880,"/size":0,"/vaddr":6443134824,"@id":"IDXGIAdapter_CheckInterfaceSupport_Stop"}
-{"/rva":496096,"/size":132,"/vaddr":6442947040,"@id":"McTemplateU0ppp_EtwEventWriteTransfer"}
+{"/rva":496752,"/size":132,"/vaddr":6442947696,"@id":"McTemplateU0ppp_EtwEventWriteTransfer"}
 {"/rva":179984,"/size":52,"/vaddr":6442630928,"@id":"_ValidateImageBase"}
 {"/rva":880656,"/size":0,"/vaddr":6443331600,"@id":"__imp_CoCreateFreeThreadedMarshaler"}
 {"/rva":664008,"/size":0,"/vaddr":6443114952,"@id":"__imp_RtlNtPathNameToDosPathName"}
 {"/rva":184266,"/size":18,"/vaddr":6442635210,"@id":"__imp_load_GetDesktopWindow"}
-{"/rva":693776,"/size":0,"/vaddr":6443144720,"@id":"__xmm@ffffffff80000002ffffffff80000001"}
-{"/procedure_size":12,"/rva":528502,"/size":12,"/vaddr":6442979446,"@id":"`CUseCountedObject<CD3D12Resource>::CUseCountedObject<CD3D12Resource>'::`1'::dtor$1"}
-{"/procedure_size":32,"/rva":205694,"/size":32,"/vaddr":6442656638,"@id":"`std::vector<unsigned char,std::allocator<unsigned char> >::resize'::`1'::catch$2"}
+{"/rva":694032,"/size":0,"/vaddr":6443144976,"@id":"__xmm@ffffffff80000002ffffffff80000001"}
+{"/procedure_size":12,"/rva":529158,"/size":12,"/vaddr":6442980102,"@id":"`CUseCountedObject<CD3D12Resource>::CUseCountedObject<CD3D12Resource>'::`1'::dtor$1"}
+{"/procedure_size":32,"/rva":206286,"/size":32,"/vaddr":6442657230,"@id":"`std::vector<unsigned char,std::allocator<unsigned char> >::resize'::`1'::catch$2"}
 {"/rva":881104,"/size":0,"/vaddr":6443332048,"@id":"ext-ms-win-dwmapidxgi-ext-l1-1-1_NULL_THUNK_DATA_DLA"}

@@ -1,20 +1,20 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":571532,"/size":24,"@id":"??1?$_Func_class@XU_Nil@std@@U12@U12@U12@U12@U12@U12@@std@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":471332,"/size":450,"@id":"?GetContainedOutputHwnd@@YAJPEAUHWND__@@AEBV?$CComPtr@VCDXGIFactory@@@ATL@@PEAVCDXGIAdapter@@PEAPEAUIDXGIOutput@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":472496,"/size":100,"@id":"?GetCoreWindow@CDXGISwapChain@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":538224,"/size":304,"@id":"?GetCurrentResourceAndCommandQueue@CD3D12Device@@UEAAJAEBU_GUID@@PEAPEAX01@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":390328,"/size":794,"@id":"?GetDisplaySurfaceDataForDIB@CDXGIOutput@@QEAAJPEAVCDXGISurfaceDIBSection@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":445904,"/size":228,"@id":"?GetWindowAssociation@CDXGIFactory@@UEAAJPEAPEAUHWND__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":412156,"/size":500,"@id":"?IsDriverVersionInBlockListVersionString@CDriverBlockList@@AEBA_N_KPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":572188,"/size":24,"@id":"??1?$_Func_class@XU_Nil@std@@U12@U12@U12@U12@U12@U12@@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":471988,"/size":450,"@id":"?GetContainedOutputHwnd@@YAJPEAUHWND__@@AEBV?$CComPtr@VCDXGIFactory@@@ATL@@PEAVCDXGIAdapter@@PEAPEAUIDXGIOutput@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":473152,"/size":100,"@id":"?GetCoreWindow@CDXGISwapChain@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":538880,"/size":304,"@id":"?GetCurrentResourceAndCommandQueue@CD3D12Device@@UEAAJAEBU_GUID@@PEAPEAX01@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":390968,"/size":794,"@id":"?GetDisplaySurfaceDataForDIB@CDXGIOutput@@QEAAJPEAVCDXGISurfaceDIBSection@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":446544,"/size":228,"@id":"?GetWindowAssociation@CDXGIFactory@@UEAAJPEAPEAUHWND__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":412796,"/size":500,"@id":"?IsDriverVersionInBlockListVersionString@CDriverBlockList@@AEBA_N_KPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":102320,"/size":88,"@id":"?IsIndirectDisplay@CDXGISwapChain@@QEBA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":93212,"/size":182,"@id":"?OpenAppRegKey@@YAPEAUHKEY__@@PEBD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":146272,"/size":328,"@id":"?QueryInterface@?$CComObject@VCDXGIFactory@@@ATL@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":196208,"/size":32,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196800,"/size":32,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":36160,"/size":24,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":192608,"/size":32,"@id":"?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$Implements@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$ITypedEventHandler@PEAVCompositorController@Core@Composition@UI@Windows@@PEAUIInspectable@@@Foundation@Windows@@VFtmBase@23@@23@@Details@WRL@Microsoft@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":193200,"/size":32,"@id":"?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$Implements@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$ITypedEventHandler@PEAVCompositorController@Core@Composition@UI@Windows@@PEAUIInspectable@@@Foundation@Windows@@VFtmBase@23@@23@@Details@WRL@Microsoft@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":21808,"/size":285,"@id":"?Release@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":329552,"/size":20,"@id":"?Rethrow@details@wil@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":330192,"/size":20,"@id":"?Rethrow@details@wil@@YAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":71840,"/size":254,"@id":"?_Reallocate@?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@IEAAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":333760,"/size":32,"@id":"?name@_Iostream_error_category@std@@UEBAPEBDXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":501772,"/size":464,"@id":"McTemplateU0ppqqqqqqqqqqqqqqqqq_EtwEventWriteTransfer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":334400,"/size":32,"@id":"?name@_Iostream_error_category@std@@UEBAPEBDXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":502428,"/size":464,"@id":"McTemplateU0ppqqqqqqqqqqqqqqqqq_EtwEventWriteTransfer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":179888,"/size":96,"@id":"_IsNonwritableInCurrentImage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":452428,"/size":12,"@id":"`std::vector<SAdapterDesc,std::allocator<SAdapterDesc> >::_Insert_n'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":453068,"/size":12,"@id":"`std::vector<SAdapterDesc,std::allocator<SAdapterDesc> >::_Insert_n'::`1'::dtor$1"}

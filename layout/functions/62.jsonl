@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":319920,"/size":112,"@id":"?<lambda_invoker_cdecl>@<lambda_d51448ba32f8ef42e59400edd4566183>@@CAXPEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":320056,"/size":72,"@id":"??$ReportFailure_Base@$01$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":320512,"/size":112,"@id":"?<lambda_invoker_cdecl>@<lambda_d51448ba32f8ef42e59400edd4566183>@@CAXPEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":320648,"/size":72,"@id":"??$ReportFailure_Base@$01$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":161380,"/size":120,"@id":"??0?$CComCachedTearOffObject@VCDXGISwapChainDWMLegacy@@@ATL@@QEAA@PEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":153004,"/size":40,"@id":"??1?$CComPtrBase@VCDXGIOutput@@@ATL@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":80176,"/size":655,"@id":"??4SAdapterDesc@@QEAAAEAU0@$$QEAU0@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":530896,"/size":64,"@id":"??_E?$CUseCountedObject@VCD3D12Fence@@@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":531552,"/size":64,"@id":"??_E?$CUseCountedObject@VCD3D12Fence@@@@UEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":143984,"/size":154,"@id":"?EnumAdapters@CDXGIFactory@@UEAAJIPEAPEAUIDXGIAdapter@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":194832,"/size":32,"@id":"?GetBuffer@CDXGISwapChain@@WFI@EAAJIAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":195424,"/size":32,"@id":"?GetBuffer@CDXGISwapChain@@WFI@EAAJIAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":43044,"/size":92,"@id":"?OnTimer@EnabledStateManager@details@wil@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":499568,"/size":32,"@id":"?QueryInterface@?$TComObject@VCD3D12Device@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":203018,"/size":40,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGISwapChain4>::SetPrivateDataHelper'::`1'::catch$18"}
+{"/cfg_edges":[],"/instructions":[],"/rva":500224,"/size":32,"@id":"?QueryInterface@?$TComObject@VCD3D12Device@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203610,"/size":40,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGISwapChain4>::SetPrivateDataHelper'::`1'::catch$18"}

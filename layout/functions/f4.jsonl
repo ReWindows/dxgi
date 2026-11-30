@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":353376,"/size":32,"@id":"??$EqualDMF@$02@@YA_NAEBUCDXGIEnumeratedMode@@0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":412896,"/size":16,"@id":"?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$Implements@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$ITypedEventHandler@PEAVCompositorController@Core@Composition@UI@Windows@@PEAUIInspectable@@@Foundation@Windows@@VFtmBase@23@@23@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":501264,"/size":48,"@id":"?SetLatencyHint@CDXGISwapChainDWMLegacy@@UEAAJW4DXGI_LATENCY_HINT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":332564,"/size":56,"@id":"?assign@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAAEAV12@PEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":354016,"/size":32,"@id":"??$EqualDMF@$02@@YA_NAEBUCDXGIEnumeratedMode@@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":413536,"/size":16,"@id":"?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$Implements@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$ITypedEventHandler@PEAVCompositorController@Core@Composition@UI@Windows@@PEAUIInspectable@@@Foundation@Windows@@VFtmBase@23@@23@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":501920,"/size":48,"@id":"?SetLatencyHint@CDXGISwapChainDWMLegacy@@UEAAJW4DXGI_LATENCY_HINT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":333204,"/size":56,"@id":"?assign@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAAEAV12@PEBD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":188879,"/size":18,"@id":"__imp_load_CoUninitialize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":183338,"/size":18,"@id":"__imp_load_TranslateMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":343856,"/size":62,"@id":"`CDXGIOutputDuplication::ReleaseFrame'::`1'::catch$4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":206872,"/size":12,"@id":"`CMTUseCountedObject<CDXGISwapChainApplicationClass>::CMTUseCountedObject<CDXGISwapChainApplicationClass>'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":572832,"/size":107,"@id":"wistd::__function::__func<<lambda_db6af2a3a6cbd5d9d4627e39375bab36>,void __cdecl(AUTOHDR_STRENGTH_WNF const &)>::operator()"}
+{"/cfg_edges":[],"/instructions":[],"/rva":344496,"/size":62,"@id":"`CDXGIOutputDuplication::ReleaseFrame'::`1'::catch$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207464,"/size":12,"@id":"`CMTUseCountedObject<CDXGISwapChainApplicationClass>::CMTUseCountedObject<CDXGISwapChainApplicationClass>'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":573488,"/size":107,"@id":"wistd::__function::__func<<lambda_db6af2a3a6cbd5d9d4627e39375bab36>,void __cdecl(AUTOHDR_STRENGTH_WNF const &)>::operator()"}

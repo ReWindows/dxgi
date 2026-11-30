@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":358112,"/size":180,"@id":"??$StretchScanline@$0BM@$0BM@@@YAXPEAEII0II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":358752,"/size":180,"@id":"??$StretchScanline@$0BM@$0BM@@@YAXPEAEII0II@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":152648,"/size":47,"@id":"??1CETWEvent_IDXGISwapChain_GetDesc@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":323424,"/size":48,"@id":"??1heap_buffer@details_abi@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":512644,"/size":28,"@id":"?IsNonSequenceConsumer@CDXGIIndirectSwapChain@@AEAA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":333536,"/size":64,"@id":"?message@_Generic_error_category@std@@UEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@2@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":324016,"/size":48,"@id":"??1heap_buffer@details_abi@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513300,"/size":28,"@id":"?IsNonSequenceConsumer@CDXGIIndirectSwapChain@@AEAA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":334176,"/size":64,"@id":"?message@_Generic_error_category@std@@UEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@2@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":28800,"/size":132,"@id":"SdbGuestHostArchsToRuntimePlatformFlag"}
-{"/cfg_edges":[],"/instructions":[],"/rva":209219,"/size":35,"@id":"__DllMainCRTStartup$fin$8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":208448,"/size":30,"@id":"`ATL::CComObject<CDXGIOutput>::CreateInstance'::`1'::catch$4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":429445,"/size":12,"@id":"`CMTUseCountedObject<CDXGIIndirectSwapChain>::CMTUseCountedObject<CDXGIIndirectSwapChain>'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":331936,"/size":52,"@id":"`std::basic_string<char,std::char_traits<char>,std::allocator<char> >::_Copy'::`1'::catch$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209811,"/size":35,"@id":"__DllMainCRTStartup$fin$8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209040,"/size":30,"@id":"`ATL::CComObject<CDXGIOutput>::CreateInstance'::`1'::catch$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":430085,"/size":12,"@id":"`CMTUseCountedObject<CDXGIIndirectSwapChain>::CMTUseCountedObject<CDXGIIndirectSwapChain>'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":332576,"/size":52,"@id":"`std::basic_string<char,std::char_traits<char>,std::allocator<char> >::_Copy'::`1'::catch$1"}

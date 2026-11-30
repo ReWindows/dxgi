@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":406500,"/size":68,"@id":"?Attach@?$ComPtr@UIDCompositionVisual@@@WRL@Microsoft@@QEAAXPEAUIDCompositionVisual@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":472736,"/size":112,"@id":"?GetCurrentBackBufferIndex@CDXGISwapChain@@UEAAIXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":546816,"/size":128,"@id":"?GetDesc@CD3D12Resource@@UEAAJPEAUDXGI_SURFACE_DESC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":407140,"/size":68,"@id":"?Attach@?$ComPtr@UIDCompositionVisual@@@WRL@Microsoft@@QEAAXPEAUIDCompositionVisual@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":473392,"/size":112,"@id":"?GetCurrentBackBufferIndex@CDXGISwapChain@@UEAAIXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":547472,"/size":128,"@id":"?GetDesc@CD3D12Resource@@UEAAJPEAUDXGI_SURFACE_DESC@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":22656,"/size":96,"@id":"?QIMedia@CDXGISwapChain@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":196944,"/size":32,"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@WKI@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197536,"/size":32,"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@WKI@EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":74172,"/size":227,"@id":"?_Reallocate@?$vector@U_D3DKMT_ADAPTERINFO@@V?$allocator@U_D3DKMT_ADAPTERINFO@@@std@@@std@@IEAAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":502236,"/size":132,"@id":"McTemplateU0pqt_EtwEventWriteTransfer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":204531,"/size":12,"@id":"`CDXGIFactory::CreateSwapChainDWMImpl'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":350249,"/size":12,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIOutput6>::SetPrivateDataHelper'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":342680,"/size":12,"@id":"`CDXGIOutputDuplication::Initialize'::`1'::dtor$3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":598332,"/size":32,"@id":"`std::_Tree_buy<std::pair<unsigned long const ,std::function<void __cdecl(void)> >,std::allocator<std::pair<unsigned long const ,std::function<void __cdecl(void)> > > >::_Buynode0'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":502892,"/size":132,"@id":"McTemplateU0pqt_EtwEventWriteTransfer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205123,"/size":12,"@id":"`CDXGIFactory::CreateSwapChainDWMImpl'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":350889,"/size":12,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIOutput6>::SetPrivateDataHelper'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":343320,"/size":12,"@id":"`CDXGIOutputDuplication::Initialize'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":599436,"/size":32,"@id":"`std::_Tree_buy<std::pair<unsigned long const ,std::function<void __cdecl(void)> >,std::allocator<std::pair<unsigned long const ,std::function<void __cdecl(void)> > > >::_Buynode0'::`1'::catch$0"}

@@ -14,3 +14,4 @@
 {"@id":"AslFileMappingGetImageTypeEx","symbol_ids":["AslFileMappingGetImageTypeEx"]}
 {"@id":"McTemplateU0pqqqqqqq_EtwEventWriteTransfer","symbol_ids":["McTemplateU0pqqqqqqq_EtwEventWriteTransfer"]}
 {"@id":"`CDXGISwapChain::SetFullscreenState'::`1'::dtor$5","symbol_ids":["`CDXGISwapChain::SetFullscreenState'::`1'::dtor$5"]}
+{"@id":"wil::details::lambda_call<<lambda_9f80c61c55da0cf6eed480dd69c9458e> >::~lambda_call<<lambda_9f80c61c55da0cf6eed480dd69c9458e> >","symbol_ids":["wil::details::lambda_call<<lambda_9f80c61c55da0cf6eed480dd69c9458e> >::~lambda_call<<lambda_9f80c61c55da0cf6eed480dd69c9458e> >"]}

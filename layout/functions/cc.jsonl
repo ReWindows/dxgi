@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":324020,"/size":192,"@id":"?Clear@ThreadLocalData@details_abi@wil@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":447396,"/size":1148,"@id":"?OnPrintScreen@CDXGIFactory@@QEAAH_KPEAUHWND__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":197680,"/size":32,"@id":"?Release@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WII@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":515136,"/size":217,"@id":"?ReleaseFromSwapChain@CDXGILightweightDevice@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":324612,"/size":192,"@id":"?Clear@ThreadLocalData@details_abi@wil@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":448036,"/size":1148,"@id":"?OnPrintScreen@CDXGIFactory@@QEAAH_KPEAUHWND__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198272,"/size":32,"@id":"?Release@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WII@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":515792,"/size":217,"@id":"?ReleaseFromSwapChain@CDXGILightweightDevice@@UEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":188897,"/size":18,"@id":"__imp_load_CoCreateInstance"}

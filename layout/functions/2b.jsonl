@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":370148,"/size":184,"@id":"??0CETWEvent_IDXGIOutput_GetDisplaySurfaceData@@QEAA@PEAXPEAUIDXGISurface@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":370788,"/size":184,"@id":"??0CETWEvent_IDXGIOutput_GetDisplaySurfaceData@@QEAA@PEAXPEAUIDXGISurface@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":24252,"/size":268,"@id":"?FillModeDescFromDesktopWithKernel@CDXGIOutput@@QEAAXPEAUDXGI_MODE_DESC1@@PEAW4DXGI_MODE_ROTATION@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":196080,"/size":32,"@id":"?QueryInterface@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WHA@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196672,"/size":32,"@id":"?QueryInterface@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WHA@EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":132912,"/size":160,"@id":"?WaitForVBlank@CDXGIOutput@@UEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":346208,"/size":256,"@id":"?WorkerThread@?$ThreadAffinitizedWorkerThread@W4MUTEX_COMMANDS@@@@KAKPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":333184,"/size":76,"@id":"?equivalent@error_category@std@@UEBA_NHAEBVerror_condition@2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":455032,"/size":28,"@id":"ScopeExit<<lambda_a06ba5e1be42e3d6206d9103905196a3> >::~ScopeExit<<lambda_a06ba5e1be42e3d6206d9103905196a3> >"}
-{"/cfg_edges":[],"/instructions":[],"/rva":346510,"/size":23,"@id":"`std::_Uninit_move<CDestructionNotifier::CallbackRecord *,CDestructionNotifier::CallbackRecord *,std::allocator<CDestructionNotifier::CallbackRecord>,CDestructionNotifier::CallbackRecord>'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":346848,"/size":256,"@id":"?WorkerThread@?$ThreadAffinitizedWorkerThread@W4MUTEX_COMMANDS@@@@KAKPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":333824,"/size":76,"@id":"?equivalent@error_category@std@@UEBA_NHAEBVerror_condition@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":455672,"/size":28,"@id":"ScopeExit<<lambda_a06ba5e1be42e3d6206d9103905196a3> >::~ScopeExit<<lambda_a06ba5e1be42e3d6206d9103905196a3> >"}
+{"/cfg_edges":[],"/instructions":[],"/rva":347150,"/size":23,"@id":"`std::_Uninit_move<CDestructionNotifier::CallbackRecord *,CDestructionNotifier::CallbackRecord *,std::allocator<CDestructionNotifier::CallbackRecord>,CDestructionNotifier::CallbackRecord>'::`1'::catch$0"}

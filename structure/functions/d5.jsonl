@@ -2,6 +2,7 @@
 {"@id":"??1CETWEvent_IDXGISwapChain_ResizeBuffers@@QEAA@XZ","symbol_ids":["??1CETWEvent_IDXGISwapChain_ResizeBuffers@@QEAA@XZ","CETWEvent_IDXGISwapChain_ResizeBuffers::~CETWEvent_IDXGISwapChain_ResizeBuffers"]}
 {"@id":"?CloseKernelHandle@CDXGIAdapter@@UEAAJPEAX@Z","symbol_ids":["?CloseKernelHandle@CDXGIAdapter@@UEAAJPEAX@Z"]}
 {"@id":"?CreateConstantBuffer@CHDRConverterDx12@@AEAAJXZ","symbol_ids":["?CreateConstantBuffer@CHDRConverterDx12@@AEAAJXZ"]}
+{"@id":"?EnsureSubscribedToFeatureConfigurationChanges@details@wil@@YAIXZ","symbol_ids":["?EnsureSubscribedToFeatureConfigurationChanges@details@wil@@YAIXZ"]}
 {"@id":"?GetLastErrorFailHr@details@wil@@YAJXZ","symbol_ids":["?GetLastErrorFailHr@details@wil@@YAJXZ"]}
 {"@id":"?GetRestrictToOutput@CDXGISwapChain@@UEAAJPEAPEAUIDXGIOutput@@@Z","symbol_ids":["?GetRestrictToOutput@CDXGISwapChain@@UEAAJPEAPEAUIDXGIOutput@@@Z"]}
 {"@id":"?MakeWindowAssociation@CDXGISwapChain@@QEAAXI@Z","symbol_ids":["?MakeWindowAssociation@CDXGISwapChain@@QEAAXI@Z","CDXGISwapChain::MakeWindowAssociation"]}

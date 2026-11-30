@@ -353,6 +353,9 @@ pub struct ATL_CComPtr_struct_ID3D12Object { _opaque: [u8; 0] }
 pub struct ATL_CComPtr_struct_ID3D12Resource { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct ATL_CComPtr_struct_ID3DDeviceContextState { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct ATL_CComPtr_struct_IDXGIAdapter { _opaque: [u8; 0] }
 
 #[repr(C)]
