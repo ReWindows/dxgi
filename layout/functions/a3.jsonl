@@ -16,4 +16,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":454196,"/size":18,"@id":"__imp_load_CreateRectRgnIndirect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":462588,"/size":18,"@id":"__imp_load_RoGetAgileReference"}
 {"/cfg_edges":[],"/instructions":[],"/rva":440818,"/size":12,"@id":"__std_exception_copy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":824204,"/size":12,"@id":"`CUseCountedObject<CD3D12Resource>::CUseCountedObject<CD3D12Resource>'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":824428,"/size":12,"@id":"`CUseCountedObject<CD3D12Resource>::CUseCountedObject<CD3D12Resource>'::`1'::dtor$2"}

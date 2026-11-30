@@ -12,5 +12,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":696308,"/size":136,"@id":"ShimExceptionHandler"}
 {"/cfg_edges":[],"/instructions":[],"/rva":461946,"/size":18,"@id":"__imp_load_DestroyWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":456422,"/size":139,"@id":"__imp_load_LoadIconA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":818055,"/size":12,"@id":"`CDXGIAdapter::RegisterVideoMemoryBudgetChangeNotificationEvent'::`1'::dtor$3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":826490,"/size":133,"@id":"`CLazyModule::ETWRundown'::`1'::catch$6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":818279,"/size":12,"@id":"`CDXGIAdapter::RegisterVideoMemoryBudgetChangeNotificationEvent'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":826714,"/size":133,"@id":"`CLazyModule::ETWRundown'::`1'::catch$6"}

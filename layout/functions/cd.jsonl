@@ -8,8 +8,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":215148,"/size":228,"@id":"?SetHybridCrossAdapterFlip@CDXGISwapChain@@AEAAJ_NAEBU_LUID@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":672400,"/size":32,"@id":"?UCAddUse@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@UEAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":777472,"/size":196,"@id":"?WaitForAll@CSREffectDx12@@UEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":825201,"/size":12,"@id":"`CDXGISwapChain::CreateProxyFlipHelper'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":827694,"/size":91,"@id":"`__ArrayUnwind'::`1'::filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":830412,"/size":44,"@id":"`winrt::impl::delegate<winrt::Windows::Foundation::AsyncActionCompletedHandler,<lambda_dc4921c5914f1dac0ac69065375e73ef> >::Invoke'::`1'::catch$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":825425,"/size":12,"@id":"`CDXGISwapChain::CreateProxyFlipHelper'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":827918,"/size":91,"@id":"`__ArrayUnwind'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":830636,"/size":44,"@id":"`winrt::impl::delegate<winrt::Windows::Foundation::AsyncActionCompletedHandler,<lambda_dc4921c5914f1dac0ac69065375e73ef> >::Invoke'::`1'::catch$3"}
 {"/cfg_edges":[],"/instructions":[],"/rva":441360,"/size":96,"@id":"swscanf_s"}
 {"/cfg_edges":[],"/instructions":[],"/rva":370096,"/size":16,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeStagingSRUMFeatureReporting''"}

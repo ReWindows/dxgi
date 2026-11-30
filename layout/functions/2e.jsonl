@@ -11,6 +11,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":432752,"/size":116,"@id":"SdbGetBinaryTagData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":456561,"/size":139,"@id":"__imp_load_GetWindowCompositionAttribute"}
 {"/cfg_edges":[],"/instructions":[],"/rva":434832,"/size":16,"@id":"__std_find_trivial_1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":818365,"/size":12,"@id":"`CDXGISwapChain::CreateBuffers'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":818589,"/size":12,"@id":"`CDXGISwapChain::CreateBuffers'::`1'::dtor$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":364208,"/size":46,"@id":"`dynamic initializer for 'g_DXGKernel''"}
 {"/cfg_edges":[],"/instructions":[],"/rva":441180,"/size":12,"@id":"memcmp"}

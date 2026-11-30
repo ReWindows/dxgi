@@ -7,7 +7,7 @@
 {"/rva":338904,"/size":232,"/vaddr":6442789848,"@id":"??0CETWEvent_IDXGIFactory_CreateSoftwareAdapter@@QEAA@PEAXPEAUHINSTANCE__@@PEBQEAUIDXGIAdapter@@@Z"}
 {"/rva":194296,"/size":60,"/vaddr":6442645240,"@id":"??3@YAXPEAX@Z"}
 {"/rva":907680,"/size":0,"/vaddr":6443358624,"@id":"??_C@_00CNPNBAHC@@"}
-{"/rva":993296,"/size":0,"/vaddr":6443444240,"@id":"??_C@_0BK@NOCJMOGL@AslpPathWildcardInitStack@"}
+{"/rva":993288,"/size":0,"/vaddr":6443444232,"@id":"??_C@_0BK@NOCJMOGL@AslpPathWildcardInitStack@"}
 {"/rva":895920,"/size":0,"/vaddr":6443346864,"@id":"??_C@_0BP@IBBILBEC@D3DKMTOpenResourceFromNtHandle@"}
 {"/rva":962624,"/size":0,"/vaddr":6443413568,"@id":"??_C@_0CB@KFNDPF@Execute?5call?5failed?5unexpectedl@"}
 {"/rva":930144,"/size":0,"/vaddr":6443381088,"@id":"??_C@_0CH@DKPEDAPC@Failed?5to?5read?5MATCHING_TEXT?5fi@"}
@@ -34,9 +34,9 @@
 {"/rva":875392,"/size":0,"/vaddr":6443326336,"@id":"__imp_ZwEnumerateValueKey"}
 {"/rva":874896,"/size":0,"/vaddr":6443325840,"@id":"__imp__o__beginthreadex"}
 {"/rva":874856,"/size":0,"/vaddr":6443325800,"@id":"__imp__o__configure_narrow_argv"}
-{"/procedure_size":12,"/rva":821846,"/size":12,"/vaddr":6443272790,"@id":"`CDXGIBaseAdapter::CDXGIBaseAdapter'::`1'::dtor$4"}
-{"/procedure_size":30,"/rva":829559,"/size":30,"/vaddr":6443280503,"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIOutputDuplication>::SetPrivateDataHelper'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":816372,"/size":12,"/vaddr":6443267316,"@id":"`CDXGIOutput::GetMultiplaneOverlayCapsInternal'::`1'::dtor$0"}
-{"/procedure_size":47,"/rva":825255,"/size":47,"/vaddr":6443276199,"@id":"`CDXGISwapChainDWMClass<CDXGISwapChainDWMLegacy>::_Cache'::`1'::fin$0"}
-{"/procedure_size":54,"/rva":829251,"/size":54,"/vaddr":6443280195,"@id":"`wil::details::ResultFromCaughtException_CppWinRt'::`1'::catch$8"}
-{"/rva":1079048,"/size":0,"/vaddr":6443529992,"@id":"ext-ms-win-dx-dxdbhelper-l1-1-4_NULL_THUNK_DATA_DLN"}
+{"/procedure_size":12,"/rva":822070,"/size":12,"/vaddr":6443273014,"@id":"`CDXGIBaseAdapter::CDXGIBaseAdapter'::`1'::dtor$4"}
+{"/procedure_size":30,"/rva":829783,"/size":30,"/vaddr":6443280727,"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIOutputDuplication>::SetPrivateDataHelper'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":816596,"/size":12,"/vaddr":6443267540,"@id":"`CDXGIOutput::GetMultiplaneOverlayCapsInternal'::`1'::dtor$0"}
+{"/procedure_size":47,"/rva":825479,"/size":47,"/vaddr":6443276423,"@id":"`CDXGISwapChainDWMClass<CDXGISwapChainDWMLegacy>::_Cache'::`1'::fin$0"}
+{"/procedure_size":54,"/rva":829475,"/size":54,"/vaddr":6443280419,"@id":"`wil::details::ResultFromCaughtException_CppWinRt'::`1'::catch$8"}
+{"/rva":1079232,"/size":0,"/vaddr":6443530176,"@id":"ext-ms-win-dx-dxdbhelper-l1-1-4_NULL_THUNK_DATA_DLN"}

@@ -15,7 +15,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":601840,"/size":16,"@id":"?Release@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WBA@EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":270092,"/size":148,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_VendorId_Shim@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":441216,"/size":12,"@id":"__current_exception"}
-{"/cfg_edges":[],"/instructions":[],"/rva":823397,"/size":30,"@id":"`CDXGIAdapter::RegisterHardwareContentProtectionTeardownStatusEvent'::`1'::catch$7"}
-{"/cfg_edges":[],"/instructions":[],"/rva":817168,"/size":12,"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":819351,"/size":12,"@id":"`CDXGISwapChain::ScenarioResizeBuffers'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":828319,"/size":93,"@id":"`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":823621,"/size":30,"@id":"`CDXGIAdapter::RegisterHardwareContentProtectionTeardownStatusEvent'::`1'::catch$7"}
+{"/cfg_edges":[],"/instructions":[],"/rva":817392,"/size":12,"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":819575,"/size":12,"@id":"`CDXGISwapChain::ScenarioResizeBuffers'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":828543,"/size":93,"@id":"`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$3"}

@@ -6,6 +6,7 @@
 {"/rva":519968,"/size":176,"/vaddr":6442970912,"@id":"??1CModule@@UEAA@XZ"}
 {"/rva":367544,"/size":12,"/vaddr":6442818488,"@id":"??1DetourInfo@CModule@@QEAA@XZ"}
 {"/rva":936120,"/size":0,"/vaddr":6443387064,"@id":"??_C@_0BN@IGBCHOAA@RtlStringCchCatW?5failed?5?$FL?$CFx?$FN@"}
+{"/rva":999096,"/size":0,"/vaddr":6443450040,"@id":"??_C@_0CO@FIGKDLHL@Found?5version?5block?5with?5invali@"}
 {"/rva":922216,"/size":0,"/vaddr":6443373160,"@id":"??_C@_0L@KENAKLPD@R8G8_UNORM@"}
 {"/rva":350432,"/size":16,"/vaddr":6442801376,"@id":"??_FAutoHRGN@@QEAAXXZ"}
 {"/rva":648848,"/size":272,"/vaddr":6443099792,"@id":"?AcquireBuffer@CDXGIIndirectSwapChain@@UEAAJPEAIPEAPEAUIDXGIResource@@@Z"}
@@ -29,5 +30,5 @@
 {"/rva":889352,"/size":0,"/vaddr":6443340296,"@id":"IDXGISwapChain_GetBuffer_Stop"}
 {"/rva":1163704,"/size":0,"/vaddr":6443614648,"@id":"__imp_D3DKMTSetProperties"}
 {"/rva":874936,"/size":0,"/vaddr":6443325880,"@id":"__imp___stdio_common_vsprintf_s"}
-{"/rva":1002760,"/size":0,"/vaddr":6443453704,"@id":"__real@5f000000"}
+{"/rva":1002888,"/size":0,"/vaddr":6443453832,"@id":"__real@5f000000"}
 {"/rva":904032,"/size":0,"/vaddr":6443354976,"@id":"__sz_ext_ms_win_ntuser_keyboard_l1_1_0_dll"}

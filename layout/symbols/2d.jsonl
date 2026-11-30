@@ -21,12 +21,12 @@
 {"/rva":459561,"/size":0,"/vaddr":6442910505,"@id":"CoCreateFreeThreadedMarshaler"}
 {"/rva":691068,"/size":244,"/vaddr":6443142012,"@id":"SdbpCheckMatchingWildcardRegistryEntry"}
 {"/rva":906680,"/size":0,"/vaddr":6443357624,"@id":"WNF_DX_MODE_CHANGE_NOTIFICATION"}
-{"/procedure_size":19,"/rva":826761,"/size":19,"/vaddr":6443277705,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$6"}
-{"/procedure_size":30,"/rva":834955,"/size":30,"/vaddr":6443285899,"@id":"`CD3D12Device::CreateSurfaceInternalExtended'::`1'::catch$24"}
-{"/procedure_size":12,"/rva":829852,"/size":12,"/vaddr":6443280796,"@id":"`CD3D12Device::CreateSurfaceInternalExtended'::`1'::dtor$6"}
-{"/procedure_size":12,"/rva":819958,"/size":12,"/vaddr":6443270902,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGIIndirectSwapChain>::SetPrivateDataHelper'::`1'::dtor$2"}
+{"/procedure_size":19,"/rva":826985,"/size":19,"/vaddr":6443277929,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$6"}
+{"/procedure_size":30,"/rva":835179,"/size":30,"/vaddr":6443286123,"@id":"`CD3D12Device::CreateSurfaceInternalExtended'::`1'::catch$24"}
+{"/procedure_size":12,"/rva":830076,"/size":12,"/vaddr":6443281020,"@id":"`CD3D12Device::CreateSurfaceInternalExtended'::`1'::dtor$6"}
+{"/procedure_size":12,"/rva":820182,"/size":12,"/vaddr":6443271126,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGIIndirectSwapChain>::SetPrivateDataHelper'::`1'::dtor$2"}
 {"/procedure_size":105,"/rva":352624,"/size":105,"/vaddr":6442803568,"@id":"`dynamic initializer for 'CPaperWhiteBrightnessListener::s_Singleton''"}
-{"/procedure_size":85,"/rva":828228,"/size":85,"/vaddr":6443279172,"@id":"`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$2"}
+{"/procedure_size":85,"/rva":828452,"/size":85,"/vaddr":6443279396,"@id":"`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$2"}
 {"/procedure_size":9,"/rva":717216,"/size":9,"/vaddr":6443168160,"@id":"std::_Func_impl_no_alloc<<lambda_118ec12306b1fd365d32913d80dcee15>,void>::_Target_type"}
 {"/procedure_size":58,"/rva":415992,"/size":58,"/vaddr":6442866936,"@id":"wil::details::lambda_call<<lambda_b460c24b2bb26aefceb3ff2377f03601> >::~lambda_call<<lambda_b460c24b2bb26aefceb3ff2377f03601> >"}
-{"/rva":1079824,"/size":0,"/vaddr":6443530768,"@id":"ext-ms-win-rtcore-ntuser-dpi-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":1080008,"/size":0,"/vaddr":6443530952,"@id":"ext-ms-win-rtcore-ntuser-dpi-l1-1-0_NULL_THUNK_DATA_DLN"}

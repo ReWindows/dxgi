@@ -18,8 +18,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":561980,"/size":88,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_LocPerfVal@@@details@wil@@QEAA_NW4ReportingKind@3@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":608800,"/size":12,"@id":"?get_unknown@?$implements@UApartmentObserver@?1??ensure_current_apartment_variables@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@QEAAPEAUapartment_variable_storage@345@XZ@UIApartmentShutdown@@@winrt@@EEBAPEAUtype@?$abi@UIUnknown@Foundation@Windows@winrt@@X@impl@2@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":455614,"/size":18,"@id":"__imp_load_GetForegroundWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":815344,"/size":32,"@id":"_guard_dispatch_icall_nop"}
-{"/cfg_edges":[],"/instructions":[],"/rva":834312,"/size":12,"@id":"`CDXGISwapChain::ResizeBuffersImpl'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":818525,"/size":12,"@id":"`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":827871,"/size":47,"@id":"``eh vector copy constructor iterator''::`1'::fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":830886,"/size":44,"@id":"`winrt::impl::produce<std::experimental::coroutine_traits<winrt::Windows::Foundation::IAsyncAction,wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *>::promise_type,winrt::Windows::Foundation::IAsyncAction>::GetResults'::`1'::catch$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":815568,"/size":32,"@id":"_guard_dispatch_icall_nop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":834536,"/size":12,"@id":"`CDXGISwapChain::ResizeBuffersImpl'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":818749,"/size":12,"@id":"`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":828095,"/size":47,"@id":"``eh vector copy constructor iterator''::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":831110,"/size":44,"@id":"`winrt::impl::produce<std::experimental::coroutine_traits<winrt::Windows::Foundation::IAsyncAction,wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *>::promise_type,winrt::Windows::Foundation::IAsyncAction>::GetResults'::`1'::catch$2"}

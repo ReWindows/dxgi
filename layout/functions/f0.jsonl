@@ -16,5 +16,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":447232,"/size":368,"@id":"DetourTransactionAbort"}
 {"/cfg_edges":[],"/instructions":[],"/rva":339920,"/size":288,"@id":"McGenControlCallbackV2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":458100,"/size":139,"@id":"__imp_load_CloseServiceHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":833831,"/size":80,"@id":"`CDXGIFactory::SampleAdaptersWorker'::`1'::catch$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":834055,"/size":80,"@id":"`CDXGIFactory::SampleAdaptersWorker'::`1'::catch$3"}
 {"/cfg_edges":[],"/instructions":[],"/rva":332896,"/size":95,"@id":"wil::details::`dynamic initializer for 'g_featureStateManager''"}

@@ -11,12 +11,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":381500,"/size":148,"@id":"?OnStateChange@EnabledStateManager@details@wil@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":430100,"/size":32,"@id":"?Return_GetLastError@in1diag3@details@wil@@YAJPEAXIPEBD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":303664,"/size":224,"@id":"?SetDWORDWatch@CRegistryWatcher@@QEAAJPEAUHKEY__@@PEBD1_NP6AX2KPEAX@Z3@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":802056,"/size":204,"@id":"AslpFileGetExportName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":802128,"/size":204,"@id":"AslpFileGetExportName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":682120,"/size":52,"@id":"Feature_CompatPreallocatedVelocity55922073__private_IsEnabledDeviceUsageNoInline"}
 {"/cfg_edges":[],"/instructions":[],"/rva":708912,"/size":448,"@id":"SdbpOpenCompressedDatabase"}
 {"/cfg_edges":[],"/instructions":[],"/rva":459265,"/size":139,"@id":"__imp_load_D3DKMTSetProcessDeviceRemovalSupport"}
 {"/cfg_edges":[],"/instructions":[],"/rva":458257,"/size":18,"@id":"__imp_load_QueryServiceConfigA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":818019,"/size":12,"@id":"`CD3D12Device::OpenFence'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":820284,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$5"}
-{"/cfg_edges":[],"/instructions":[],"/rva":819135,"/size":39,"@id":"`CDXGISwapChain::CreateFullscreenObjects'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":835582,"/size":30,"@id":"`CSREffectDx12::Initialize'::`1'::catch$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":818243,"/size":12,"@id":"`CD3D12Device::OpenFence'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":820508,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":819359,"/size":39,"@id":"`CDXGISwapChain::CreateFullscreenObjects'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":835806,"/size":30,"@id":"`CSREffectDx12::Initialize'::`1'::catch$2"}

@@ -6,7 +6,7 @@
 {"/rva":983432,"/size":0,"/vaddr":6443434376,"@id":"??_C@_0BA@CIHHHNOK@D3D12SDKVersion@"}
 {"/rva":928512,"/size":0,"/vaddr":6443379456,"@id":"??_C@_0BF@JOEMLKFM@ShimExceptionHandler@"}
 {"/rva":896992,"/size":0,"/vaddr":6443347936,"@id":"??_C@_0BKF@JJCHIOL@DXGI_SWAP_CHAIN_DESC?$HL?5SwapChain@"}
-{"/rva":997624,"/size":0,"/vaddr":6443448568,"@id":"??_C@_0BN@FFFIIJNI@AslpFileGetVersionAttributes@"}
+{"/rva":997504,"/size":0,"/vaddr":6443448448,"@id":"??_C@_0BN@FFFIIJNI@AslpFileGetVersionAttributes@"}
 {"/rva":931712,"/size":0,"/vaddr":6443382656,"@id":"??_C@_0DG@BNCFJHGK@The?5entry?50x?$CFx?5contains?5badly?9s@"}
 {"/rva":580592,"/size":32,"/vaddr":6443031536,"@id":"?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WNI@EAAKXZ"}
 {"/rva":385424,"/size":192,"/vaddr":6442836368,"@id":"?CreateFence@CD3D12Device@@UEAAJ_KIPEAPEAUIDXGIFenceInternal@@@Z"}
@@ -27,7 +27,7 @@
 {"/rva":1163488,"/size":0,"/vaddr":6443614432,"@id":"__imp_RoOriginateLanguageException"}
 {"/rva":874968,"/size":0,"/vaddr":6443325912,"@id":"__imp__initterm"}
 {"/rva":440914,"/size":0,"/vaddr":6442891858,"@id":"_aligned_malloc"}
-{"/procedure_size":12,"/rva":816284,"/size":12,"/vaddr":6443267228,"@id":"`CDXGIFactory::CreateSwapChainForHwndImpl'::`1'::dtor$2"}
-{"/procedure_size":55,"/rva":818759,"/size":55,"/vaddr":6443269703,"@id":"`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::catch$27"}
-{"/procedure_size":12,"/rva":830614,"/size":12,"/vaddr":6443281558,"@id":"`CLazyModule::DCompositionInfo::UpdateComposition'::`1'::dtor$3"}
-{"/procedure_size":12,"/rva":820838,"/size":12,"/vaddr":6443271782,"@id":"`CMTUseCountedObject<CDXGIIndirectSwapChain>::CMTUseCountedObject<CDXGIIndirectSwapChain>'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":816508,"/size":12,"/vaddr":6443267452,"@id":"`CDXGIFactory::CreateSwapChainForHwndImpl'::`1'::dtor$2"}
+{"/procedure_size":55,"/rva":818983,"/size":55,"/vaddr":6443269927,"@id":"`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::catch$27"}
+{"/procedure_size":12,"/rva":830838,"/size":12,"/vaddr":6443281782,"@id":"`CLazyModule::DCompositionInfo::UpdateComposition'::`1'::dtor$3"}
+{"/procedure_size":12,"/rva":821062,"/size":12,"/vaddr":6443272006,"@id":"`CMTUseCountedObject<CDXGIIndirectSwapChain>::CMTUseCountedObject<CDXGIIndirectSwapChain>'::`1'::dtor$0"}

@@ -33,6 +33,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":445648,"/size":1008,"@id":"DetourAttachEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":462437,"/size":18,"@id":"__imp_load_CoGetObjectContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":440950,"/size":12,"@id":"_configure_narrow_argv"}
-{"/cfg_edges":[],"/instructions":[],"/rva":821521,"/size":76,"@id":"`CDXGIFactory::MakeWindowAssociation'::`1'::catch$8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":817222,"/size":12,"@id":"`CDXGISwapChain::PresentMultiplaneOverlayInternal'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":821745,"/size":76,"@id":"`CDXGIFactory::MakeWindowAssociation'::`1'::catch$8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":817446,"/size":12,"@id":"`CDXGISwapChain::PresentMultiplaneOverlayInternal'::`1'::dtor$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":696888,"/size":288,"@id":"wil_details_FeatureStateCache_ReevaluateCachedFeatureEnabledState"}

@@ -4,7 +4,7 @@
 {"/rva":169640,"/size":16,"/vaddr":6442620584,"@id":"??1CDriverBlockList@@QEAA@XZ"}
 {"/rva":383384,"/size":88,"/vaddr":6442834328,"@id":"??E?$_Tree_unchecked_const_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBKV?$function@$$A6AXXZ@std@@@std@@@std@@@std@@U_Iterator_base0@2@@std@@QEAAAEAV01@XZ"}
 {"/rva":868768,"/size":0,"/vaddr":6443319712,"@id":"??_7CHDRConverterDx11@@6B@"}
-{"/rva":994704,"/size":0,"/vaddr":6443445648,"@id":"??_C@_0BK@GEIFCLB@AslRegistryGetUInt32_UStr@"}
+{"/rva":994680,"/size":0,"/vaddr":6443445624,"@id":"??_C@_0BK@GEIFCLB@AslRegistryGetUInt32_UStr@"}
 {"/rva":912208,"/size":0,"/vaddr":6443363152,"@id":"??_C@_0BL@PIDOMDPH@System?5or?5non?9game?5process@"}
 {"/rva":892224,"/size":0,"/vaddr":6443343168,"@id":"??_C@_0EO@JEMFMFJL@Trying?5to?5read?5mapped?5data?5past@"}
 {"/rva":923992,"/size":0,"/vaddr":6443374936,"@id":"??_C@_0P@BDEHLNFJ@ASTC_8X6_UNORM@"}
@@ -30,9 +30,9 @@
 {"/rva":874472,"/size":0,"/vaddr":6443325416,"@id":"__imp_GetFileVersionInfoW"}
 {"/rva":875568,"/size":0,"/vaddr":6443326512,"@id":"__imp_RtlGetVersion"}
 {"/rva":461168,"/size":18,"/vaddr":6442912112,"@id":"__imp_load_QueryUserGPUPreferenceForCurrentProcess"}
-{"/rva":1002696,"/size":0,"/vaddr":6443453640,"@id":"__real@4019999a"}
-{"/procedure_size":12,"/rva":820166,"/size":12,"/vaddr":6443271110,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$0"}
-{"/procedure_size":19,"/rva":820359,"/size":19,"/vaddr":6443271303,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$8"}
-{"/procedure_size":30,"/rva":822768,"/size":30,"/vaddr":6443273712,"@id":"`CompatString'::`1'::catch$7"}
+{"/rva":1002824,"/size":0,"/vaddr":6443453768,"@id":"__real@4019999a"}
+{"/procedure_size":12,"/rva":820390,"/size":12,"/vaddr":6443271334,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$0"}
+{"/procedure_size":19,"/rva":820583,"/size":19,"/vaddr":6443271527,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$8"}
+{"/procedure_size":30,"/rva":822992,"/size":30,"/vaddr":6443273936,"@id":"`CompatString'::`1'::catch$7"}
 {"/procedure_size":250,"/rva":433520,"/size":250,"/vaddr":6442884464,"@id":"`anonymous namespace'::__std_find_trivial_impl<`anonymous namespace'::_Find_traits_2,unsigned short>"}
 {"/rva":874984,"/size":0,"/vaddr":6443325928,"@id":"api-ms-win-crt-runtime-l1-1-0_NULL_THUNK_DATA"}

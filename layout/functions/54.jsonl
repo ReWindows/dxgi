@@ -13,6 +13,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":681452,"/size":20,"@id":"Feature_CompatPreallocatedVelocity55922062__private_IsEnabledFallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":452414,"/size":18,"@id":"__imp_load_IntersectRect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":455542,"/size":18,"@id":"__imp_load_SetWindowPos"}
-{"/cfg_edges":[],"/instructions":[],"/rva":816284,"/size":12,"@id":"`CD3D12Device::CreateFence'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":827821,"/size":44,"@id":"``eh vector constructor iterator''::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":816508,"/size":12,"@id":"`CD3D12Device::CreateFence'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":828045,"/size":44,"@id":"``eh vector constructor iterator''::`1'::fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":737328,"/size":20,"@id":"wistd::__function::__func<<lambda_48a931fcc893f118b9e5b9b355fe0f6a>,void __cdecl(void)>::__clone"}

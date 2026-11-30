@@ -18,6 +18,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":780504,"/size":528,"@id":"AslEnvExpandStrings2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":781924,"/size":752,"@id":"AslpEnvResolveVars"}
 {"/cfg_edges":[],"/instructions":[],"/rva":330448,"/size":84,"@id":"CreateDXGIFactory2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":814892,"/size":136,"@id":"__GSHandlerCheck_EH4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":815116,"/size":136,"@id":"__GSHandlerCheck_EH4"}
 {"/cfg_edges":[],"/instructions":[],"/rva":434848,"/size":240,"@id":"__std_reverse_trivially_swappable_4"}
 {"/cfg_edges":[],"/instructions":[],"/rva":397456,"/size":12,"@id":"wil::details::`dynamic initializer for 'g_threadFailureCallbacks''"}

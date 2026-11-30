@@ -23,10 +23,10 @@
 {"/rva":371168,"/size":16,"/vaddr":6442822112,"@id":"?_GetEntries@?$CDXGIDeviceSubObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput6@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ"}
 {"/rva":906536,"/size":0,"/vaddr":6443357480,"@id":"CLSID_D3D12DSRDeviceFactoryInt"}
 {"/rva":907592,"/size":0,"/vaddr":6443358536,"@id":"WNF_DX_AUTOHDR_LEVEL_CHANGED"}
-{"/rva":1072104,"/size":0,"/vaddr":6443523048,"@id":"_CT??_R0?AUhresult_out_of_bounds@winrt@@@8??0hresult_out_of_bounds@winrt@@QEAA@AEBU01@@Z24"}
+{"/rva":1072232,"/size":0,"/vaddr":6443523176,"@id":"_CT??_R0?AUhresult_out_of_bounds@winrt@@@8??0hresult_out_of_bounds@winrt@@QEAA@AEBU01@@Z24"}
 {"/rva":1163968,"/size":0,"/vaddr":6443614912,"@id":"__imp_DwmpDxGetWindowSharedSurface"}
 {"/rva":452805,"/size":18,"/vaddr":6442903749,"@id":"__imp_load_MonitorFromRect"}
 {"/rva":453930,"/size":0,"/vaddr":6442904874,"@id":"__tailMerge_ext_ms_win_rtcore_gdi_object_l1_1_0_dll"}
 {"/rva":440692,"/size":12,"/vaddr":6442891636,"@id":"_get_startup_argv_mode"}
-{"/procedure_size":30,"/rva":829659,"/size":30,"/vaddr":6443280603,"@id":"`CopySrcToStagingSurface'::`1'::dtor$1"}
-{"/procedure_size":12,"/rva":832972,"/size":12,"/vaddr":6443283916,"@id":"`wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::get_or_create<winrt::Windows::Devices::Display::Internal::DisplayMuxAppPreference>'::`1'::dtor$3"}
+{"/procedure_size":30,"/rva":829883,"/size":30,"/vaddr":6443280827,"@id":"`CopySrcToStagingSurface'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":833196,"/size":12,"/vaddr":6443284140,"@id":"`wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::get_or_create<winrt::Windows::Devices::Display::Internal::DisplayMuxAppPreference>'::`1'::dtor$3"}

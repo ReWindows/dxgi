@@ -32,4 +32,4 @@
 {"/rva":876160,"/size":0,"/vaddr":6443327104,"@id":"__xp_a"}
 {"/rva":440818,"/size":12,"/vaddr":6442891762,"@id":"_o___std_exception_copy"}
 {"/rva":1107264,"/size":0,"/vaddr":6443558208,"@id":"_tls_index"}
-{"/procedure_size":62,"/rva":834440,"/size":62,"/vaddr":6443285384,"@id":"`CDXGIIndirectSwapChain::AddBuffer12'::`1'::catch$1"}
+{"/procedure_size":62,"/rva":834664,"/size":62,"/vaddr":6443285608,"@id":"`CDXGIIndirectSwapChain::AddBuffer12'::`1'::catch$1"}

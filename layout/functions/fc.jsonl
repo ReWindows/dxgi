@@ -16,6 +16,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":459096,"/size":12,"@id":"RoGetActivationFactory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":462383,"/size":12,"@id":"TrySubmitThreadpoolCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":458800,"/size":139,"@id":"__imp_load_GetPackagesByPackageFamily"}
-{"/cfg_edges":[],"/instructions":[],"/rva":815846,"/size":12,"@id":"`CDXGIAdapter::RegisterVideoMemoryBudgetChangeNotificationEvent'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":834508,"/size":50,"@id":"`CDXGIIndirectSwapChain::AddBuffer'::`1'::catch$5"}
-{"/cfg_edges":[],"/instructions":[],"/rva":834753,"/size":12,"@id":"`CUseCountedObject<CD3D12Fence>::CUseCountedObject<CD3D12Fence>'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":816070,"/size":12,"@id":"`CDXGIAdapter::RegisterVideoMemoryBudgetChangeNotificationEvent'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":834732,"/size":50,"@id":"`CDXGIIndirectSwapChain::AddBuffer'::`1'::catch$5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":834977,"/size":12,"@id":"`CUseCountedObject<CD3D12Fence>::CUseCountedObject<CD3D12Fence>'::`1'::dtor$0"}

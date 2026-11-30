@@ -10,4 +10,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":352064,"/size":128,"@id":"?IsValidScanoutFormat@CD3D12Device@@UEAAJW4DXGI_FORMAT@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":470776,"/size":40,"@id":"?RecordException@details@wil@@YAHJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":362416,"/size":28,"@id":"?SubscribeFeatureStateCacheToConfigurationChanges@details@wil@@YAXPEATwil_details_FeatureStateCache@@W4wil_FeatureChangeTime@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":829757,"/size":40,"@id":"`CDXGIOutput::FindClosestMatchingMode1'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":829981,"/size":40,"@id":"`CDXGIOutput::FindClosestMatchingMode1'::`1'::catch$0"}

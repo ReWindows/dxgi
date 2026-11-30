@@ -17,5 +17,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":371168,"/size":16,"@id":"?_GetEntries@?$CDXGIDeviceSubObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput6@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":452805,"/size":18,"@id":"__imp_load_MonitorFromRect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":440692,"/size":12,"@id":"_get_startup_argv_mode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":829659,"/size":30,"@id":"`CopySrcToStagingSurface'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":832972,"/size":12,"@id":"`wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::get_or_create<winrt::Windows::Devices::Display::Internal::DisplayMuxAppPreference>'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":829883,"/size":30,"@id":"`CopySrcToStagingSurface'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":833196,"/size":12,"@id":"`wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::get_or_create<winrt::Windows::Devices::Display::Internal::DisplayMuxAppPreference>'::`1'::dtor$3"}

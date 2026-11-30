@@ -15,5 +15,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":633976,"/size":60,"@id":"?close_reset@?$close_invoke_helper@$00P6AHPEAX@Z$1?CloseHandle@@YAH0@ZPEAX@details@wil@@SAXPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":691548,"/size":180,"@id":"SdbpCheckRuntimePlatformImpl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":437400,"/size":44,"@id":"__scrt_release_startup_lock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":829559,"/size":30,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIAdapter5>::SetPrivateDataHelper'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":820130,"/size":12,"@id":"`CMTUseCountedObject<CDXGISwapChainApplicationClass>::CMTUseCountedObject<CDXGISwapChainApplicationClass>'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":829783,"/size":30,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIAdapter5>::SetPrivateDataHelper'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":820354,"/size":12,"@id":"`CMTUseCountedObject<CDXGISwapChainApplicationClass>::CMTUseCountedObject<CDXGISwapChainApplicationClass>'::`1'::dtor$1"}

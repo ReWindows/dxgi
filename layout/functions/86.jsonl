@@ -14,5 +14,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":43288,"/size":176,"@id":"?IsMPOAllowed@CDXGIOutput@@QEAA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":777832,"/size":88,"@id":"?WaitOnGPU@WaitableFence@SREffectRenderPassDx12@@QEAAJPEAUID3D12CommandQueue@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":681524,"/size":20,"@id":"Feature_CompatPreallocatedVelocity55922063__private_IsEnabledFallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":823515,"/size":12,"@id":"`CD3D12Device::PresentExtended'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":831481,"/size":12,"@id":"`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$7"}
+{"/cfg_edges":[],"/instructions":[],"/rva":823739,"/size":12,"@id":"`CD3D12Device::PresentExtended'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":831705,"/size":12,"@id":"`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$7"}

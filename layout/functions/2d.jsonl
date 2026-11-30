@@ -12,10 +12,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":550672,"/size":124,"@id":"?RemoveComposition@DCompositionInfo@CLazyModule@@QEAAJ_NPEA_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":459561,"/size":12,"@id":"CoCreateFreeThreadedMarshaler"}
 {"/cfg_edges":[],"/instructions":[],"/rva":691068,"/size":244,"@id":"SdbpCheckMatchingWildcardRegistryEntry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":826761,"/size":19,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$6"}
-{"/cfg_edges":[],"/instructions":[],"/rva":834955,"/size":30,"@id":"`CD3D12Device::CreateSurfaceInternalExtended'::`1'::catch$24"}
-{"/cfg_edges":[],"/instructions":[],"/rva":829852,"/size":12,"@id":"`CD3D12Device::CreateSurfaceInternalExtended'::`1'::dtor$6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":826985,"/size":19,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":835179,"/size":30,"@id":"`CD3D12Device::CreateSurfaceInternalExtended'::`1'::catch$24"}
+{"/cfg_edges":[],"/instructions":[],"/rva":830076,"/size":12,"@id":"`CD3D12Device::CreateSurfaceInternalExtended'::`1'::dtor$6"}
 {"/cfg_edges":[],"/instructions":[],"/rva":352624,"/size":105,"@id":"`dynamic initializer for 'CPaperWhiteBrightnessListener::s_Singleton''"}
-{"/cfg_edges":[],"/instructions":[],"/rva":828228,"/size":85,"@id":"`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":828452,"/size":85,"@id":"`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":717216,"/size":9,"@id":"std::_Func_impl_no_alloc<<lambda_118ec12306b1fd365d32913d80dcee15>,void>::_Target_type"}
 {"/cfg_edges":[],"/instructions":[],"/rva":415992,"/size":58,"@id":"wil::details::lambda_call<<lambda_b460c24b2bb26aefceb3ff2377f03601> >::~lambda_call<<lambda_b460c24b2bb26aefceb3ff2377f03601> >"}

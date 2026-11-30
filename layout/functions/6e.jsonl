@@ -8,7 +8,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":599248,"/size":208,"@id":"?OpenIndirectSwapChainFromName@CDXGIFactory@@UEAAJPEAUIDXGIDevice@@KHPEBGPEAXW4DXGI_INTERNAL_INDIRECT_SWAP_CHAIN_FLAG@@KPEAPEAUIDXGIIndirectSwapChain@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":601952,"/size":32,"@id":"?Release@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WMA@EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":673200,"/size":24,"@id":"?SetPrivateDataInterface@CD3D12Resource@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":809672,"/size":680,"@id":"AslpFileQueryExportName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":809836,"/size":680,"@id":"AslpFileQueryExportName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":453224,"/size":84,"@id":"IsCreateDCWPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":816075,"/size":12,"@id":"`CDXGIOutput::ReleaseOwnershipImpl'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":820777,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$22"}
+{"/cfg_edges":[],"/instructions":[],"/rva":816299,"/size":12,"@id":"`CDXGIOutput::ReleaseOwnershipImpl'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":821001,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$22"}

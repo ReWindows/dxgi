@@ -14,7 +14,7 @@
 {"/rva":911240,"/size":0,"/vaddr":6443362184,"@id":"??_C@_0CI@DLFJAKEA@Unexpected?5failure?5for?5global?5s@"}
 {"/rva":892480,"/size":0,"/vaddr":6443343424,"@id":"??_C@_0CO@EEHKEPJG@TagID?50x?$CFX?0?5Tag?50x?$CFX?5not?5of?5the@"}
 {"/rva":935792,"/size":0,"/vaddr":6443386736,"@id":"??_C@_0GH@OIPFHCKC@SdbpGetNextTagId?5returned?5value@"}
-{"/rva":999464,"/size":0,"/vaddr":6443450408,"@id":"??_C@_1BO@DAFANMIE@?$AAL?$AAe?$AAg?$AAa?$AAl?$AAC?$AAo?$AAp?$AAy?$AAr?$AAi?$AAg?$AAh?$AAt@"}
+{"/rva":999592,"/size":0,"/vaddr":6443450536,"@id":"??_C@_1BO@DAFANMIE@?$AAL?$AAe?$AAg?$AAa?$AAl?$AAC?$AAo?$AAp?$AAy?$AAr?$AAi?$AAg?$AAh?$AAt@"}
 {"/rva":721104,"/size":0,"/vaddr":6443172048,"@id":"??_E?$_Ref_count_obj2@VCShaderResourceBuilderDx12@RenderPassDx12@@@std@@UEAAPEAXI@Z"}
 {"/rva":147856,"/size":120,"/vaddr":6442598800,"@id":"?CreateInstance@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@SAXAEBUTConstructorArgs@CDXGISwapChain@@PEAUILockOwner@@PEAX2AEBU_GUID@@PEAPEAX@Z"}
 {"/rva":915120,"/size":0,"/vaddr":6443366064,"@id":"?EXCLUSIVE_MODE_MUTEX_NAME@CModule@@1QBGB"}
@@ -31,10 +31,10 @@
 {"/rva":567480,"/size":232,"/vaddr":6443018424,"@id":"?resume_apartment@impl@winrt@@YA@AEBUresume_apartment_context@12@U?$coroutine_handle@X@experimental@std@@PEAH@Z"}
 {"/rva":1108472,"/size":0,"/vaddr":6443559416,"@id":"Feature_AutoSR_LoadFromPath__private_lastUsedTickCount"}
 {"/rva":871888,"/size":0,"/vaddr":6443322832,"@id":"Feature_UxAccOptimization__private_requiresFeatures"}
-{"/procedure_size":22,"/rva":835382,"/size":22,"/vaddr":6443286326,"@id":"SdbInitDatabaseEx$filt$1"}
+{"/procedure_size":22,"/rva":835606,"/size":22,"/vaddr":6443286550,"@id":"SdbInitDatabaseEx$filt$1"}
 {"/rva":694704,"/size":168,"/vaddr":6443145648,"@id":"SdbpMatchEquality"}
-{"/rva":1072144,"/size":0,"/vaddr":6443523088,"@id":"_CTA2?AUhresult_out_of_bounds@winrt@@"}
-{"/rva":1071856,"/size":0,"/vaddr":6443522800,"@id":"_CTA2?AUhresult_wrong_thread@winrt@@"}
+{"/rva":1072272,"/size":0,"/vaddr":6443523216,"@id":"_CTA2?AUhresult_out_of_bounds@winrt@@"}
+{"/rva":1071984,"/size":0,"/vaddr":6443522928,"@id":"_CTA2?AUhresult_wrong_thread@winrt@@"}
 {"/rva":462212,"/size":0,"/vaddr":6442913156,"@id":"__acrt_uninitialize_critical"}
 {"/rva":1107872,"/size":0,"/vaddr":6443558816,"@id":"__hmod__api_ms_win_core_winrt_error_l1_1_1_dll"}
 {"/rva":874368,"/size":0,"/vaddr":6443325312,"@id":"__imp_CreateThreadpoolTimer"}
@@ -44,9 +44,9 @@
 {"/rva":874808,"/size":0,"/vaddr":6443325752,"@id":"__imp__execute_onexit_table"}
 {"/rva":902832,"/size":0,"/vaddr":6443353776,"@id":"__sz_ext_ms_win_rtcore_gdi_rgn_l1_1_0_dll"}
 {"/rva":437492,"/size":64,"/vaddr":6442888436,"@id":"_onexit"}
-{"/procedure_size":12,"/rva":833146,"/size":12,"/vaddr":6443284090,"@id":"`<lambda_90af1088b8d25291c5793fec8f4e12c6>::operator()'::`1'::dtor$5"}
-{"/procedure_size":12,"/rva":817388,"/size":12,"/vaddr":6443268332,"@id":"`CDXGITelemetryHelper::LogDXGI2FactoryCreateAttempt'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":815968,"/size":12,"/vaddr":6443266912,"@id":"`CMTUseCountedObject<CDXGISwapChainDWMClass<CDXGISwapChainDWMLegacy> >::CMTUseCountedObject<CDXGISwapChainDWMClass<CDXGISwapChainDWMLegacy> >'::`1'::dtor$6"}
-{"/procedure_size":12,"/rva":834069,"/size":12,"/vaddr":6443285013,"@id":"`WrapProcessHandle'::`1'::dtor$2"}
+{"/procedure_size":12,"/rva":833370,"/size":12,"/vaddr":6443284314,"@id":"`<lambda_90af1088b8d25291c5793fec8f4e12c6>::operator()'::`1'::dtor$5"}
+{"/procedure_size":12,"/rva":817612,"/size":12,"/vaddr":6443268556,"@id":"`CDXGITelemetryHelper::LogDXGI2FactoryCreateAttempt'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":816192,"/size":12,"/vaddr":6443267136,"@id":"`CMTUseCountedObject<CDXGISwapChainDWMClass<CDXGISwapChainDWMLegacy> >::CMTUseCountedObject<CDXGISwapChainDWMClass<CDXGISwapChainDWMLegacy> >'::`1'::dtor$6"}
+{"/procedure_size":12,"/rva":834293,"/size":12,"/vaddr":6443285237,"@id":"`WrapProcessHandle'::`1'::dtor$2"}
 {"/rva":268748,"/size":412,"/vaddr":6442719692,"@id":"wil_details_FeatureReporting_RecordUsageInCache"}
 {"/rva":873392,"/size":0,"/vaddr":6443324336,"@id":"api-ms-win-core-heap-l2-1-0_NULL_THUNK_DATA"}

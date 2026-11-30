@@ -13,8 +13,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":160560,"/size":144,"@id":"?GetMetaData@CDXGIIndirectSwapChain@@UEAAJIPEAXPEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":541976,"/size":360,"@id":"?GetTargetModeForLaunchType@@YAJW4ModeChangeOnLaunchType@@PEAUCompatShimModeChangeInfo@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":105468,"/size":60,"@id":"?IsCompositionBinding@CDXGISwapChain@@QEBA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":792736,"/size":652,"@id":"AslDoesFileExistNtPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":792808,"/size":652,"@id":"AslDoesFileExistNtPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":274992,"/size":264,"@id":"SdbpGetMergeSdbsDisabled"}
-{"/cfg_edges":[],"/instructions":[],"/rva":815615,"/size":126,"@id":"`CDXGIOutput::FindClosestMatchingModeImpl'::`1'::catch$11"}
-{"/cfg_edges":[],"/instructions":[],"/rva":830301,"/size":12,"@id":"`std::_Hash<std::_Umap_traits<HWND__ *,CLazyModule::DCompositionInfo,std::_Uhash_compare<HWND__ *,std::hash<HWND__ *>,std::equal_to<HWND__ *> >,std::allocator<std::pair<HWND__ * const,CLazyModule::DCompositionInfo> >,0> >::emplace<HWND__ * &,CLazyModule::DCompositionInfo>'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":815839,"/size":126,"@id":"`CDXGIOutput::FindClosestMatchingModeImpl'::`1'::catch$11"}
+{"/cfg_edges":[],"/instructions":[],"/rva":830525,"/size":12,"@id":"`std::_Hash<std::_Umap_traits<HWND__ *,CLazyModule::DCompositionInfo,std::_Uhash_compare<HWND__ *,std::hash<HWND__ *>,std::equal_to<HWND__ *> >,std::allocator<std::pair<HWND__ * const,CLazyModule::DCompositionInfo> >,0> >::emplace<HWND__ * &,CLazyModule::DCompositionInfo>'::`1'::dtor$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":641600,"/size":150,"@id":"memcpy_s#1"}

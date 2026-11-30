@@ -28,5 +28,5 @@
 {"/rva":455434,"/size":18,"/vaddr":6442906378,"@id":"__imp_load_IsWindowVisible"}
 {"/rva":902176,"/size":0,"/vaddr":6443353120,"@id":"__sz_ext_ms_win_ntuser_rectangle_ext_l1_1_0_dll"}
 {"/rva":457641,"/size":0,"/vaddr":6442908585,"@id":"__tailMerge_api_ms_win_dx_d3dkmt_l1_1_7_dll"}
-{"/procedure_size":12,"/rva":825147,"/size":12,"/vaddr":6443276091,"@id":"`CDXGISwapChain::CreateWindowedProxyWorker'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":825371,"/size":12,"/vaddr":6443276315,"@id":"`CDXGISwapChain::CreateWindowedProxyWorker'::`1'::dtor$1"}
 {"/procedure_size":34,"/rva":612824,"/size":34,"/vaddr":6443063768,"@id":"`CDXGISwapChain::GetSourceSize'::`2'::SAPIETWHelper::~SAPIETWHelper"}

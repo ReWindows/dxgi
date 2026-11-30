@@ -9,5 +9,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":264208,"/size":276,"@id":"?push_back@heap_buffer@details_abi@wil@@QEAA_NPEBX_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":363780,"/size":156,"@id":"McTemplateU0puPR1_EtwEventWriteTransfer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":708484,"/size":292,"@id":"SdbpCheckUptoStringVersion"}
-{"/cfg_edges":[],"/instructions":[],"/rva":823216,"/size":12,"@id":"`SwapChainWindowEventHook'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":829168,"/size":77,"@id":"`wil::details::ResultFromCaughtException_CppWinRt'::`1'::catch$7"}
+{"/cfg_edges":[],"/instructions":[],"/rva":823440,"/size":12,"@id":"`SwapChainWindowEventHook'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":829392,"/size":77,"@id":"`wil::details::ResultFromCaughtException_CppWinRt'::`1'::catch$7"}

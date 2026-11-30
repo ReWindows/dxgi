@@ -8,5 +8,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":567712,"/size":32,"@id":"?resume_apartment_callback@impl@winrt@@YAHPEAUcom_callback_args@12@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":397476,"/size":216,"@id":"SdbTagRefToTagID"}
 {"/cfg_edges":[],"/instructions":[],"/rva":694872,"/size":456,"@id":"SdbpMatchList"}
-{"/cfg_edges":[],"/instructions":[],"/rva":829595,"/size":40,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIAdapter5>::SetPrivateDataHelper'::`1'::catch$7"}
-{"/cfg_edges":[],"/instructions":[],"/rva":835817,"/size":12,"@id":"`SREffectRenderPassDx12::CDSRProvider::GetDSRDevice'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":829819,"/size":40,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIAdapter5>::SetPrivateDataHelper'::`1'::catch$7"}
+{"/cfg_edges":[],"/instructions":[],"/rva":836041,"/size":12,"@id":"`SREffectRenderPassDx12::CDSRProvider::GetDSRDevice'::`1'::dtor$0"}

@@ -19,7 +19,7 @@
 {"/rva":932376,"/size":0,"/vaddr":6443383320,"@id":"Feature_CompatPreallocatedVelocity55922056_logged_traits"}
 {"/rva":906120,"/size":0,"/vaddr":6443357064,"@id":"_GUID_30d5a829_7fa4_4026_83bb_d75bae4ea99e"}
 {"/rva":874400,"/size":0,"/vaddr":6443325344,"@id":"__imp_CloseThreadpoolTimer"}
-{"/procedure_size":40,"/rva":826309,"/size":40,"/vaddr":6443277253,"@id":"`CD3D12Device::CreateFence'::`1'::catch$7"}
-{"/procedure_size":12,"/rva":833423,"/size":12,"/vaddr":6443284367,"@id":"`CDXGIFactory::DumpObject'::`1'::dtor$2"}
-{"/procedure_size":12,"/rva":816390,"/size":12,"/vaddr":6443267334,"@id":"`CDXGIOutputDuplication::Initialize'::`1'::dtor$6"}
+{"/procedure_size":40,"/rva":826533,"/size":40,"/vaddr":6443277477,"@id":"`CD3D12Device::CreateFence'::`1'::catch$7"}
+{"/procedure_size":12,"/rva":833647,"/size":12,"/vaddr":6443284591,"@id":"`CDXGIFactory::DumpObject'::`1'::dtor$2"}
+{"/procedure_size":12,"/rva":816614,"/size":12,"/vaddr":6443267558,"@id":"`CDXGIOutputDuplication::Initialize'::`1'::dtor$6"}
 {"/rva":437556,"/size":32,"/vaddr":6442888500,"@id":"atexit"}

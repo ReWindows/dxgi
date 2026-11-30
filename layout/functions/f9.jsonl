@@ -7,5 +7,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":381744,"/size":364,"@id":"?SetPlaneFlipAwaySignals@CDXGISwapChain@@UEAAJIPEBU_DXGI_PRESENT_PLANE_FLIP_AWAY_SIGNAL@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":176276,"/size":204,"@id":"?_Change_array@?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@AEAAXQEAUSAdapterDesc@@_K1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":170448,"/size":1501,"@id":"FullscreenWatchdogThreadWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":815376,"/size":16,"@id":"_guard_xfg_dispatch_icall_nop"}
-{"/cfg_edges":[],"/instructions":[],"/rva":818820,"/size":12,"@id":"`CDXGISwapChain::ScenarioResizeTarget'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":815600,"/size":16,"@id":"_guard_xfg_dispatch_icall_nop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":819044,"/size":12,"@id":"`CDXGISwapChain::ScenarioResizeTarget'::`1'::dtor$0"}

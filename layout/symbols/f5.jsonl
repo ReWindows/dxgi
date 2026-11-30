@@ -7,7 +7,7 @@
 {"/rva":41820,"/size":0,"/vaddr":6442492764,"@id":"??1?$CComPtrBase@UID3D11Device@@@ATL@@QEAA@XZ"}
 {"/rva":922720,"/size":0,"/vaddr":6443373664,"@id":"??_C@_09DBHOKEID@BC4_SNORM@"}
 {"/rva":901624,"/size":0,"/vaddr":6443352568,"@id":"??_C@_0BA@EEINJJDN@SymLoadModule64@"}
-{"/rva":997032,"/size":0,"/vaddr":6443447976,"@id":"??_C@_0DA@KDDLGLDA@AslpFileLargeEnsureLargeFileMap@"}
+{"/rva":997000,"/size":0,"/vaddr":6443447944,"@id":"??_C@_0DA@KDDLGLDA@AslpFileLargeEnsureLargeFileMap@"}
 {"/rva":310560,"/size":0,"/vaddr":6442761504,"@id":"?AddRef@?$CComObject@VCDXGIOutput@@@ATL@@UEAAKXZ"}
 {"/rva":580752,"/size":16,"/vaddr":6443031696,"@id":"?AddRef@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@W7EAAKXZ"}
 {"/rva":124592,"/size":304,"/vaddr":6442575536,"@id":"?CreateDXGIFactoryActualImpl2@@YAJIAEBU_GUID@@PEAPEAX@Z"}
@@ -20,15 +20,15 @@
 {"/rva":336688,"/size":148,"/vaddr":6442787632,"@id":"?WaitForFence@WaitableFence@RenderPassDx12@@QEAAJXZ"}
 {"/rva":413892,"/size":0,"/vaddr":6442864836,"@id":"?_Change_array@?$vector@PEAVCDXGISwapChain@@V?$allocator@PEAVCDXGISwapChain@@@std@@@std@@AEAAXQEAPEAVCDXGISwapChain@@_K1@Z"}
 {"/rva":566896,"/size":52,"/vaddr":6443017840,"@id":"?put_Completed@?$produce@Upromise_type@?$coroutine_traits@UIAsyncAction@Foundation@Windows@winrt@@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@experimental@std@@UIAsyncAction@Foundation@Windows@winrt@@@impl@winrt@@UEAAHPEAX@Z"}
-{"/rva":1075560,"/size":0,"/vaddr":6443526504,"@id":"Feature_CompatPreallocatedVelocity55922053__private_descriptor"}
+{"/rva":1075688,"/size":0,"/vaddr":6443526632,"@id":"Feature_CompatPreallocatedVelocity55922053__private_descriptor"}
 {"/rva":1108568,"/size":0,"/vaddr":6443559512,"@id":"Feature_UexTest7__private_lastUsedTickCount"}
 {"/rva":906072,"/size":0,"/vaddr":6443357016,"@id":"IDXGISwapChain_SetMatrixTransform_Stop"}
 {"/rva":906152,"/size":0,"/vaddr":6443357096,"@id":"Microsoft_Windows_DXGIKeywords"}
 {"/rva":913528,"/size":0,"/vaddr":6443364472,"@id":"_GUID_00000003_0000_0000_c000_000000000046"}
 {"/rva":873184,"/size":0,"/vaddr":6443324128,"@id":"__imp_SetUnhandledExceptionFilter"}
 {"/rva":453864,"/size":18,"/vaddr":6442904808,"@id":"__imp_load_SetStretchBltMode"}
-{"/rva":1002688,"/size":0,"/vaddr":6443453632,"@id":"__real@4000000000000000"}
+{"/rva":1002816,"/size":0,"/vaddr":6443453760,"@id":"__real@4000000000000000"}
 {"/procedure_size":295,"/rva":435980,"/size":295,"/vaddr":6442886924,"@id":"dllmain_dispatch"}
 {"/rva":873328,"/size":0,"/vaddr":6443324272,"@id":"api-ms-win-core-handle-l1-1-0_NULL_THUNK_DATA"}
-{"/rva":1079232,"/size":0,"/vaddr":6443530176,"@id":"ext-ms-win-ntuser-message-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":1079416,"/size":0,"/vaddr":6443530360,"@id":"ext-ms-win-ntuser-message-l1-1-0_NULL_THUNK_DATA_DLN"}
 {"/rva":1164400,"/size":0,"/vaddr":6443615344,"@id":"ext-ms-win-ntuser-private-l1-1-1_NULL_THUNK_DATA_DLA"}

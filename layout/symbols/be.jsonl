@@ -25,14 +25,14 @@
 {"/rva":888600,"/size":0,"/vaddr":6443339544,"@id":"IDXGIFactory_MakeWindowAssociation_Start"}
 {"/rva":874344,"/size":0,"/vaddr":6443325288,"@id":"__imp_TrySubmitThreadpoolCallback"}
 {"/rva":453185,"/size":18,"/vaddr":6442904129,"@id":"__imp_load_CreateCompatibleDC"}
-{"/procedure_size":30,"/rva":828590,"/size":30,"/vaddr":6443279534,"@id":"`ATL::CComObject<CDXGILightweightDevice>::CreateInstance'::`1'::catch$1"}
-{"/procedure_size":12,"/rva":827036,"/size":12,"/vaddr":6443277980,"@id":"`CDXGIOutput::WaitForLinkConfigDone'::`1'::dtor$0"}
-{"/procedure_size":100,"/rva":817624,"/size":100,"/vaddr":6443268568,"@id":"`CDXGIOutputDuplication::AcquireNextFrame'::`1'::catch$28"}
-{"/procedure_size":12,"/rva":816266,"/size":12,"/vaddr":6443267210,"@id":"`CDXGIOutputDuplication::Initialize'::`1'::dtor$1"}
-{"/procedure_size":12,"/rva":816372,"/size":12,"/vaddr":6443267316,"@id":"`CSREffect::Initialize'::`1'::dtor$1"}
-{"/procedure_size":12,"/rva":830596,"/size":12,"/vaddr":6443281540,"@id":"`EnsurePackageRegistered'::`1'::dtor$1"}
-{"/procedure_size":12,"/rva":816390,"/size":12,"/vaddr":6443267334,"@id":"`ProxyWindow::PromoteWindowHelper'::`1'::dtor$1"}
-{"/procedure_size":12,"/rva":836256,"/size":12,"/vaddr":6443287200,"@id":"`dynamic atexit destructor for 'wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::s_apartmentStorage''"}
-{"/procedure_size":12,"/rva":816619,"/size":12,"/vaddr":6443267563,"@id":"`std::_Tree_temp_node_alloc<std::allocator<std::_Tree_node<std::pair<unsigned long const ,bool>,void *> > >::_Tree_temp_node_alloc<std::allocator<std::_Tree_node<std::pair<unsigned long const ,bool>,void *> > >'::`1'::dtor$0"}
+{"/procedure_size":30,"/rva":828814,"/size":30,"/vaddr":6443279758,"@id":"`ATL::CComObject<CDXGILightweightDevice>::CreateInstance'::`1'::catch$1"}
+{"/procedure_size":12,"/rva":827260,"/size":12,"/vaddr":6443278204,"@id":"`CDXGIOutput::WaitForLinkConfigDone'::`1'::dtor$0"}
+{"/procedure_size":100,"/rva":817848,"/size":100,"/vaddr":6443268792,"@id":"`CDXGIOutputDuplication::AcquireNextFrame'::`1'::catch$28"}
+{"/procedure_size":12,"/rva":816490,"/size":12,"/vaddr":6443267434,"@id":"`CDXGIOutputDuplication::Initialize'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":816596,"/size":12,"/vaddr":6443267540,"@id":"`CSREffect::Initialize'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":830820,"/size":12,"/vaddr":6443281764,"@id":"`EnsurePackageRegistered'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":816614,"/size":12,"/vaddr":6443267558,"@id":"`ProxyWindow::PromoteWindowHelper'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":836480,"/size":12,"/vaddr":6443287424,"@id":"`dynamic atexit destructor for 'wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::s_apartmentStorage''"}
+{"/procedure_size":12,"/rva":816843,"/size":12,"/vaddr":6443267787,"@id":"`std::_Tree_temp_node_alloc<std::allocator<std::_Tree_node<std::pair<unsigned long const ,bool>,void *> > >::_Tree_temp_node_alloc<std::allocator<std::_Tree_node<std::pair<unsigned long const ,bool>,void *> > >'::`1'::dtor$0"}
 {"/rva":1163296,"/size":0,"/vaddr":6443614240,"@id":"OLEAUT32_NULL_THUNK_DATA_DLA"}
 {"/rva":873800,"/size":0,"/vaddr":6443324744,"@id":"api-ms-win-core-profile-l1-1-0_NULL_THUNK_DATA"}

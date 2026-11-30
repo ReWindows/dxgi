@@ -14,4 +14,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":552752,"/size":224,"@id":"?ReportVariantUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_CompatShimLogging@@@details@wil@@QEAAX_NW4Variant_DXGI_CompatShimLogging@@W4VariantReportingKind@3@_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":460504,"/size":18,"@id":"__imp_load_DCompositionGetTargetStatistics"}
 {"/cfg_edges":[],"/instructions":[],"/rva":437760,"/size":208,"@id":"__scrt_initialize_thread_safe_statics"}
-{"/cfg_edges":[],"/instructions":[],"/rva":822974,"/size":19,"@id":"`CLazyModule::CLazyModule'::`1'::dtor$5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":823198,"/size":19,"@id":"`CLazyModule::CLazyModule'::`1'::dtor$5"}

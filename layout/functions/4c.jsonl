@@ -10,9 +10,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":560376,"/size":304,"@id":"?_Insert_node@?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@V?$vector@KV?$allocator@K@std@@@2@@std@@@std@@@std@@QEAAPEAU?$_Tree_node@U?$pair@$$CBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@V?$vector@KV?$allocator@K@std@@@2@@std@@PEAX@2@U?$_Tree_id@PEAU?$_Tree_node@U?$pair@$$CBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@V?$vector@KV?$allocator@K@std@@@2@@std@@PEAX@std@@@2@QEAU32@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":561892,"/size":88,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_OptimizedInit@@@details@wil@@QEAA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":566176,"/size":236,"@id":"?make_weak_ref@?$root_implements@UApartmentObserver@?1??ensure_current_apartment_variables@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@QEAAPEAUapartment_variable_storage@345@XZ@UIApartmentShutdown@@@impl@winrt@@AEAAPEAUIWeakReferenceSource@23@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":813120,"/size":224,"@id":"AslpFileLargeGetChecksum"}
+{"/cfg_edges":[],"/instructions":[],"/rva":813344,"/size":224,"@id":"AslpFileLargeGetChecksum"}
 {"/cfg_edges":[],"/instructions":[],"/rva":440320,"/size":220,"@id":"__report_gsfailure"}
 {"/cfg_edges":[],"/instructions":[],"/rva":435088,"/size":224,"@id":"__std_reverse_trivially_swappable_8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":821603,"/size":37,"@id":"`CDXGIFactory::MakeWindowAssociation'::`1'::catch$9"}
-{"/cfg_edges":[],"/instructions":[],"/rva":818073,"/size":30,"@id":"`CLazyModule::InsertSwapChain'::`1'::catch$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":821827,"/size":37,"@id":"`CDXGIFactory::MakeWindowAssociation'::`1'::catch$9"}
+{"/cfg_edges":[],"/instructions":[],"/rva":818297,"/size":30,"@id":"`CLazyModule::InsertSwapChain'::`1'::catch$3"}
 {"/cfg_edges":[],"/instructions":[],"/rva":363728,"/size":44,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeResultHeader''"}

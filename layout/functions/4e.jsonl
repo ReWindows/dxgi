@@ -11,5 +11,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":25488,"/size":236,"@id":"?NonCachedIsRemoteDevice@@YA_JXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":304476,"/size":436,"@id":"?TransformDirtyRegions@CDXGISwapChain@@QEAAXAEAU_D3DKMT_DIRTYREGIONS@@PEBUtagRECT@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":640124,"/size":32,"@id":"?top@?$stack@W4node_type@output_archive@tson@@@details@tson@@QEAAAEAW4node_type@output_archive@3@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":836320,"/size":12,"@id":"`GetCompatString'::`2'::`dynamic atexit destructor for 's_cachedShimOnly''"}
-{"/cfg_edges":[],"/instructions":[],"/rva":815268,"/size":44,"@id":"memmove"}
+{"/cfg_edges":[],"/instructions":[],"/rva":836544,"/size":12,"@id":"`GetCompatString'::`2'::`dynamic atexit destructor for 's_cachedShimOnly''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":815492,"/size":44,"@id":"memmove"}

@@ -11,10 +11,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":280656,"/size":32,"@id":"?TakeLock@CLockedFactoryChild@@UEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":728512,"/size":192,"@id":"?UpdateShaderResource@CShaderResourceBuilderDx12@RenderPassDx12@@QEAAX_NPEBUHDRConvertCb@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":566412,"/size":88,"@id":"?open_unique_key_nothrow@reg@wil@@YAJPEAUHKEY__@@PEBGAEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAUHKEY__@@P6AJPEAU1@@Z$1?RegCloseKey@@YAJ0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@2@W4key_access@12@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":795292,"/size":44,"@id":"AslStringHasWildcard"}
+{"/cfg_edges":[],"/instructions":[],"/rva":795364,"/size":44,"@id":"AslStringHasWildcard"}
 {"/cfg_edges":[],"/instructions":[],"/rva":215564,"/size":126,"@id":"FindIndex<SAdapterDesc,<lambda_27c641f1d697a3e08ea8a260e8c627cb> >"}
 {"/cfg_edges":[],"/instructions":[],"/rva":437092,"/size":148,"@id":"__scrt_initialize_onexit_tables"}
-{"/cfg_edges":[],"/instructions":[],"/rva":830012,"/size":37,"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::catch$18"}
-{"/cfg_edges":[],"/instructions":[],"/rva":832810,"/size":12,"@id":"`std::thread::_Start<<lambda_90af1088b8d25291c5793fec8f4e12c6> >'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":832954,"/size":12,"@id":"`wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::get_or_create<winrt::Windows::Devices::Display::Internal::DisplayMuxAppPreference>'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":830236,"/size":37,"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::catch$18"}
+{"/cfg_edges":[],"/instructions":[],"/rva":833034,"/size":12,"@id":"`std::thread::_Start<<lambda_90af1088b8d25291c5793fec8f4e12c6> >'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":833178,"/size":12,"@id":"`wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::get_or_create<winrt::Windows::Devices::Display::Internal::DisplayMuxAppPreference>'::`1'::dtor$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":444032,"/size":223,"@id":"detour_alloc_region_from_lo"}

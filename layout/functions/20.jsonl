@@ -10,10 +10,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":623840,"/size":256,"@id":"?OnPrintScreen@CDXGISwapChain@@QEAAH_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":482784,"/size":32,"@id":"?Release@?$CComObject@VCDXGIOutput@@@ATL@@WLA@EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":601504,"/size":32,"@id":"?Release@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WLA@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":791904,"/size":200,"@id":"RtlUnicodeStringCopy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":835410,"/size":22,"@id":"SdbReleaseDatabase$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":816673,"/size":12,"@id":"`CDXGIOutput::GetActivePathAndMode'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":817072,"/size":12,"@id":"`CDXGISwapChain::PresentImplCore'::`1'::dtor$9"}
-{"/cfg_edges":[],"/instructions":[],"/rva":835492,"/size":30,"@id":"`RenderPassDx12::CRenderPassQuad::CreateCBSRDescriptor'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":821137,"/size":12,"@id":"`SAdapterDesc::GetAdapterIndexByGpuPreference'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":833030,"/size":16,"@id":"`wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::apartment_variable_storage::apartment_variable_storage'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":791976,"/size":200,"@id":"RtlUnicodeStringCopy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":835634,"/size":22,"@id":"SdbReleaseDatabase$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":816897,"/size":12,"@id":"`CDXGIOutput::GetActivePathAndMode'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":817296,"/size":12,"@id":"`CDXGISwapChain::PresentImplCore'::`1'::dtor$9"}
+{"/cfg_edges":[],"/instructions":[],"/rva":835716,"/size":30,"@id":"`RenderPassDx12::CRenderPassQuad::CreateCBSRDescriptor'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":821361,"/size":12,"@id":"`SAdapterDesc::GetAdapterIndexByGpuPreference'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":833254,"/size":16,"@id":"`wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::apartment_variable_storage::apartment_variable_storage'::`1'::dtor$1"}

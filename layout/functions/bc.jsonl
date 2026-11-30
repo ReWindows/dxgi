@@ -15,4 +15,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":308272,"/size":264,"@id":"CreateDXGIFactory1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":460079,"/size":12,"@id":"MultiByteToWideChar"}
 {"/cfg_edges":[],"/instructions":[],"/rva":454841,"/size":139,"@id":"__imp_load_LoadCursorA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":829713,"/size":16,"@id":"`CopySrcToStagingSurface'::`1'::dtor$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":829937,"/size":16,"@id":"`CopySrcToStagingSurface'::`1'::dtor$4"}

@@ -5,7 +5,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":581264,"/size":32,"@id":"?AddRef@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WLA@EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":317408,"/size":52,"@id":"?CheckMultiplaneOverlaySupport@CDXGISwapChainDWMLegacy@@UEAAJIPEBUDXGI_CHECK_MULTIPLANEOVERLAYSUPPORT_PLANE_INFO@@PEAH1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":236160,"/size":48,"@id":"?IsVariableRefreshRateOverrideEligible@CDXGISwapChain@@IEAA_NI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":782676,"/size":636,"@id":"AslPathClean"}
+{"/cfg_edges":[],"/instructions":[],"/rva":782748,"/size":636,"@id":"AslPathClean"}
 {"/cfg_edges":[],"/instructions":[],"/rva":272556,"/size":192,"@id":"AslPathToSystemPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":460103,"/size":21,"@id":"__imp_load_ConvertStringSidToSidW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":458746,"/size":18,"@id":"__imp_load_WindowsCreateStringReference"}

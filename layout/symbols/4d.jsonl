@@ -7,7 +7,7 @@
 {"/rva":924008,"/size":0,"/vaddr":6443374952,"@id":"??_C@_0BC@FKDIPMFO@ASTC_8X6_TYPELESS@"}
 {"/rva":923688,"/size":0,"/vaddr":6443374632,"@id":"??_C@_0BC@IEPGPKCB@ASTC_5X5_TYPELESS@"}
 {"/rva":885800,"/size":0,"/vaddr":6443336744,"@id":"??_C@_0BJ@NAJOHCJH@UnBindCompositionSurface@"}
-{"/rva":996752,"/size":0,"/vaddr":6443447696,"@id":"??_C@_0BL@BKIMFMMM@AslpFileMappingGetFileKind@"}
+{"/rva":996904,"/size":0,"/vaddr":6443447848,"@id":"??_C@_0BL@BKIMFMMM@AslpFileMappingGetFileKind@"}
 {"/rva":937544,"/size":0,"/vaddr":6443388488,"@id":"??_C@_0CE@HLHNCJNF@Failed?5to?5get?5runtime?5platform?5@"}
 {"/rva":962520,"/size":0,"/vaddr":6443413464,"@id":"??_C@_0DN@JLKIHJFA@?5?5Shader?5pass?5SRC?50x?$CFp?5?$CFlldx?$CFd?5@"}
 {"/rva":466048,"/size":0,"/vaddr":6442916992,"@id":"??_E?$__base@$$A6AXAEBUDXGI_EFFECT_CONFIG@@@Z@__function@wistd@@UEAAPEAXI@Z"}
@@ -32,6 +32,6 @@
 {"/rva":876184,"/size":0,"/vaddr":6443327128,"@id":"__xt_z"}
 {"/rva":440926,"/size":0,"/vaddr":6442891870,"@id":"_callnewh"}
 {"/rva":441108,"/size":0,"/vaddr":6442892052,"@id":"_o_ceilf"}
-{"/procedure_size":37,"/rva":830122,"/size":37,"/vaddr":6443281066,"@id":"`CDXGIOutput::GetDisplaySurfaceDataForDIB'::`1'::catch$11"}
-{"/procedure_size":12,"/rva":816302,"/size":12,"/vaddr":6443267246,"@id":"`CDXGISwapChain::GetDirectFlipAddRefedOutput'::`1'::dtor$4"}
+{"/procedure_size":37,"/rva":830346,"/size":37,"/vaddr":6443281290,"@id":"`CDXGIOutput::GetDisplaySurfaceDataForDIB'::`1'::catch$11"}
+{"/procedure_size":12,"/rva":816526,"/size":12,"/vaddr":6443267470,"@id":"`CDXGISwapChain::GetDirectFlipAddRefedOutput'::`1'::dtor$4"}
 {"/rva":378832,"/size":0,"/vaddr":6442829776,"@id":"wil_StagingConfig_LogFeatureProcessUsage"}

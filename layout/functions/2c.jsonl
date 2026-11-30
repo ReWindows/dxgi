@@ -10,15 +10,15 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":473480,"/size":16,"@id":"?_FailFastImmediate_Unexpected@in1diag3@details@wil@@YAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":321872,"/size":16,"@id":"?_GetEntries@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGILightweightDevice@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":565940,"/size":20,"@id":"?increment_reference@implements_delegate_base@impl@winrt@@QEAAIXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":794120,"/size":368,"@id":"AslGuidToString_UStr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":794192,"/size":368,"@id":"AslGuidToString_UStr"}
 {"/cfg_edges":[],"/instructions":[],"/rva":275536,"/size":136,"@id":"AslRegistryGetUInt32"}
 {"/cfg_edges":[],"/instructions":[],"/rva":687472,"/size":944,"@id":"SdbpCheckMatchingRegistryValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":428836,"/size":244,"@id":"SdbpGetTagHeadSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":458939,"/size":139,"@id":"__imp_load_AssocQueryStringW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":824942,"/size":12,"@id":"`CDXGIFactory::CreateSoftwareAdapter'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":819940,"/size":12,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIAdapter5>::SetPrivateDataHelper'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":823949,"/size":12,"@id":"`CDXGISwapChain::SetFullscreenState'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":834771,"/size":12,"@id":"`CUseCountedObject<CD3D12Fence>::CUseCountedObject<CD3D12Fence>'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":834033,"/size":12,"@id":"`WrapProcessHandle'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":824568,"/size":16,"@id":"`std::_Hash<std::_Umap_traits<SGuid,CPrivateData,std::_Uhash_compare<SGuid,std::hash<SGuid>,std::equal_to<SGuid> >,std::allocator<std::pair<SGuid const ,CPrivateData> >,0> >::_Hash<std::_Umap_traits<SGuid,CPrivateData,std::_Uhash_compare<SGuid,std::hash<SGuid>,std::equal_to<SGuid> >,std::allocator<std::pair<SGuid const ,CPrivateData> >,0> >'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":825166,"/size":12,"@id":"`CDXGIFactory::CreateSoftwareAdapter'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":820164,"/size":12,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIAdapter5>::SetPrivateDataHelper'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":824173,"/size":12,"@id":"`CDXGISwapChain::SetFullscreenState'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":834995,"/size":12,"@id":"`CUseCountedObject<CD3D12Fence>::CUseCountedObject<CD3D12Fence>'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":834257,"/size":12,"@id":"`WrapProcessHandle'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":824792,"/size":16,"@id":"`std::_Hash<std::_Umap_traits<SGuid,CPrivateData,std::_Uhash_compare<SGuid,std::hash<SGuid>,std::equal_to<SGuid> >,std::allocator<std::pair<SGuid const ,CPrivateData> >,0> >::_Hash<std::_Umap_traits<SGuid,CPrivateData,std::_Uhash_compare<SGuid,std::hash<SGuid>,std::equal_to<SGuid> >,std::allocator<std::pair<SGuid const ,CPrivateData> >,0> >'::`1'::dtor$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":15904,"/size":88,"@id":"std::find_if<CDXGIEnumeratedMode *,std::_Ref_fn<<lambda_bec204ad8990658612c367a265bb9869> > >"}

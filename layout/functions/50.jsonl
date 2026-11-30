@@ -10,8 +10,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":568028,"/size":84,"@id":"?rethrow_if_failed@?$promise_base@Upromise_type@?$coroutine_traits@UIAsyncAction@Foundation@Windows@winrt@@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@experimental@std@@UIAsyncAction@Foundation@Windows@winrt@@X@impl@winrt@@IEBAXW4AsyncStatus@Foundation@Windows@3@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":569264,"/size":84,"@id":"DXGIGetDebugInterface1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":385112,"/size":136,"@id":"RtlFileMapFree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":821119,"/size":12,"@id":"`CAdjustEnumForHybrid<CDXGIFactoryWrapper>::AdjustEnumForHybrid'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":829924,"/size":33,"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$5"}
-{"/cfg_edges":[],"/instructions":[],"/rva":817290,"/size":43,"@id":"`CFlipPresentToDWM<CDXGISwapChainWrapper>::FlipPresentCore'::`1'::catch$6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":821343,"/size":12,"@id":"`CAdjustEnumForHybrid<CDXGIFactoryWrapper>::AdjustEnumForHybrid'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":830148,"/size":33,"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":817514,"/size":43,"@id":"`CFlipPresentToDWM<CDXGISwapChainWrapper>::FlipPresentCore'::`1'::catch$6"}
 {"/cfg_edges":[],"/instructions":[],"/rva":371952,"/size":12,"@id":"`dynamic atexit destructor for 'g_Module''"}
 {"/cfg_edges":[],"/instructions":[],"/rva":438416,"/size":100,"@id":"sprintf_s"}

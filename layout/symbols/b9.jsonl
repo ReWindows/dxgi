@@ -30,12 +30,12 @@
 {"/rva":264484,"/size":48,"/vaddr":6442715428,"@id":"?ensure@heap_buffer@details_abi@wil@@QEAA_N_K@Z"}
 {"/rva":419004,"/size":52,"/vaddr":6442869948,"@id":"Feature_SdbValidateRootTagsOnOpen__private_IsEnabledDeviceUsageNoInline"}
 {"/rva":641380,"/size":220,"/vaddr":6443092324,"@id":"McTemplateU0pqtpppuq_EtwEventWriteTransfer"}
-{"/rva":812520,"/size":100,"/vaddr":6443263464,"@id":"RtlStringCbLengthW"}
+{"/rva":812744,"/size":100,"/vaddr":6443263688,"@id":"RtlStringCbLengthW"}
 {"/rva":686656,"/size":300,"/vaddr":6443137600,"@id":"SdbpCheckMatchingRegistry"}
 {"/rva":705424,"/size":272,"/vaddr":6443156368,"@id":"SdbpGetPathMergeSource"}
 {"/rva":945688,"/size":0,"/vaddr":6443396632,"@id":"_GUID_c54a6b66_72df_4ee8_8be5_a946a1429214"}
 {"/rva":874312,"/size":0,"/vaddr":6443325256,"@id":"__imp_GlobalMemoryStatusEx"}
 {"/rva":874912,"/size":0,"/vaddr":6443325856,"@id":"__imp__aligned_free"}
-{"/procedure_size":12,"/rva":818037,"/size":12,"/vaddr":6443268981,"@id":"`CD3D12Device::InitCommandList'::`1'::dtor$2"}
-{"/procedure_size":40,"/rva":825326,"/size":40,"/vaddr":6443276270,"@id":"`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC>'::`1'::catch$3"}
+{"/procedure_size":12,"/rva":818261,"/size":12,"/vaddr":6443269205,"@id":"`CD3D12Device::InitCommandList'::`1'::dtor$2"}
+{"/procedure_size":40,"/rva":825550,"/size":40,"/vaddr":6443276494,"@id":"`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC>'::`1'::catch$3"}
 {"/procedure_size":41,"/rva":256672,"/size":41,"/vaddr":6442707616,"@id":"wil::details::`dynamic atexit destructor for 'g_enabledStateManager''"}

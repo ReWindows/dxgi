@@ -19,9 +19,9 @@
 {"/rva":1164312,"/size":0,"/vaddr":6443615256,"@id":"__imp_DispatchMessageA"}
 {"/rva":875696,"/size":0,"/vaddr":6443326640,"@id":"__imp_ZwQueryDirectoryFile"}
 {"/rva":875032,"/size":0,"/vaddr":6443325976,"@id":"__imp_wcscspn"}
-{"/procedure_size":40,"/rva":829595,"/size":40,"/vaddr":6443280539,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIOutput6>::SetPrivateDataHelper'::`1'::catch$7"}
-{"/procedure_size":12,"/rva":817168,"/size":12,"/vaddr":6443268112,"@id":"`CDXGIOutputDuplication::AcquireNextFrame'::`1'::dtor$5"}
-{"/procedure_size":19,"/rva":820259,"/size":19,"/vaddr":6443271203,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$4"}
-{"/procedure_size":12,"/rva":831337,"/size":12,"/vaddr":6443282281,"@id":"`CModule::ShouldShowNotification'::`1'::dtor$0"}
-{"/procedure_size":30,"/rva":835492,"/size":30,"/vaddr":6443286436,"@id":"`SREffectRenderPassDx12::CShaderRenderPass::CreateRenderTargetDescriptor'::`1'::catch$0"}
-{"/procedure_size":12,"/rva":823361,"/size":12,"/vaddr":6443274305,"@id":"`std::list<NotificationRegistry::NotificationRecord,std::allocator<NotificationRegistry::NotificationRecord> >::_Emplace<NotificationRegistry::NotificationRecord>'::`1'::dtor$1"}
+{"/procedure_size":40,"/rva":829819,"/size":40,"/vaddr":6443280763,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIOutput6>::SetPrivateDataHelper'::`1'::catch$7"}
+{"/procedure_size":12,"/rva":817392,"/size":12,"/vaddr":6443268336,"@id":"`CDXGIOutputDuplication::AcquireNextFrame'::`1'::dtor$5"}
+{"/procedure_size":19,"/rva":820483,"/size":19,"/vaddr":6443271427,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$4"}
+{"/procedure_size":12,"/rva":831561,"/size":12,"/vaddr":6443282505,"@id":"`CModule::ShouldShowNotification'::`1'::dtor$0"}
+{"/procedure_size":30,"/rva":835716,"/size":30,"/vaddr":6443286660,"@id":"`SREffectRenderPassDx12::CShaderRenderPass::CreateRenderTargetDescriptor'::`1'::catch$0"}
+{"/procedure_size":12,"/rva":823585,"/size":12,"/vaddr":6443274529,"@id":"`std::list<NotificationRegistry::NotificationRecord,std::allocator<NotificationRegistry::NotificationRecord> >::_Emplace<NotificationRegistry::NotificationRecord>'::`1'::dtor$1"}

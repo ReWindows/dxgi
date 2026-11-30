@@ -12,6 +12,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":715704,"/size":34,"@id":"IsValueInRange"}
 {"/cfg_edges":[],"/instructions":[],"/rva":455722,"/size":139,"@id":"__imp_load_AdjustWindowRectEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":455861,"/size":18,"@id":"__imp_load_GetWindowLongA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":821882,"/size":30,"@id":"`ATL::CComObject<CDXGIAdapter>::CreateInstance'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":822639,"/size":30,"@id":"`CDXGIFactory::FinalConstruct'::`1'::catch$7"}
+{"/cfg_edges":[],"/instructions":[],"/rva":822106,"/size":30,"@id":"`ATL::CComObject<CDXGIAdapter>::CreateInstance'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":822863,"/size":30,"@id":"`CDXGIFactory::FinalConstruct'::`1'::catch$7"}
 {"/cfg_edges":[],"/instructions":[],"/rva":430464,"/size":48,"@id":"wil::details::lambda_call<<lambda_935c178b36fb44754034cb3e78593c84> >::~lambda_call<<lambda_935c178b36fb44754034cb3e78593c84> >"}

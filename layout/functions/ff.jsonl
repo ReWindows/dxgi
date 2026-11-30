@@ -9,7 +9,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":449504,"/size":128,"@id":"DetourIsHelperProcess"}
 {"/cfg_edges":[],"/instructions":[],"/rva":680152,"/size":600,"@id":"SdbpOpenLocalDatabaseEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":696444,"/size":40,"@id":"ULongLongMult"}
-{"/cfg_edges":[],"/instructions":[],"/rva":833643,"/size":12,"@id":"`CDXGIFactory::OnPrintScreen'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":820521,"/size":50,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$12"}
-{"/cfg_edges":[],"/instructions":[],"/rva":821279,"/size":12,"@id":"`FullscreenWatchdogThreadWorker'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":830967,"/size":28,"@id":"`HasAnyHdrOutputPaths'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":833867,"/size":12,"@id":"`CDXGIFactory::OnPrintScreen'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":820745,"/size":50,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$12"}
+{"/cfg_edges":[],"/instructions":[],"/rva":821503,"/size":12,"@id":"`FullscreenWatchdogThreadWorker'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":831191,"/size":28,"@id":"`HasAnyHdrOutputPaths'::`1'::dtor$1"}

@@ -6,7 +6,7 @@
 {"/rva":915168,"/size":0,"/vaddr":6443366112,"@id":"??_C@_0BA@JFNIOLAK@string?5too?5long@"}
 {"/rva":923848,"/size":0,"/vaddr":6443374792,"@id":"??_C@_0BC@KANOPAOO@ASTC_6X6_TYPELESS@"}
 {"/rva":934624,"/size":0,"/vaddr":6443385568,"@id":"??_C@_0BI@PHEHPPGN@RtlSizeTSub?5failed?5?$FL?$CFx?$FN@"}
-{"/rva":1001432,"/size":0,"/vaddr":6443452376,"@id":"??_C@_0BP@MGGGHBBL@AslpFileGetClrVersionAttribute@"}
+{"/rva":1001560,"/size":0,"/vaddr":6443452504,"@id":"??_C@_0BP@MGGGHBBL@AslpFileGetClrVersionAttribute@"}
 {"/rva":936984,"/size":0,"/vaddr":6443387928,"@id":"??_C@_0CF@KBCGALHB@SdbpGetCustomSdbFileName?5failed@"}
 {"/rva":886712,"/size":0,"/vaddr":6443337656,"@id":"??_C@_0DB@ONDDHPAH@LoadLibraryExW?5failed?0?5file?5nam@"}
 {"/rva":466272,"/size":0,"/vaddr":6442917216,"@id":"??_Eexception@std@@UEAAPEAXI@Z"}
@@ -23,9 +23,9 @@
 {"/rva":874536,"/size":0,"/vaddr":6443325480,"@id":"__imp__localtime64"}
 {"/rva":458432,"/size":18,"/vaddr":6442909376,"@id":"__imp_load_GetCurrentPackageFamilyName"}
 {"/rva":904880,"/size":0,"/vaddr":6443355824,"@id":"__sz_api_ms_win_core_winrt_string_l1_1_0_dll"}
-{"/procedure_size":43,"/rva":825372,"/size":43,"/vaddr":6443276316,"@id":"`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC>'::`1'::catch$4"}
-{"/procedure_size":12,"/rva":817947,"/size":12,"/vaddr":6443268891,"@id":"`CDXGISwapChain::GetMonitorRect'::`1'::dtor$0"}
-{"/procedure_size":60,"/rva":818693,"/size":60,"/vaddr":6443269637,"@id":"`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::catch$26"}
+{"/procedure_size":43,"/rva":825596,"/size":43,"/vaddr":6443276540,"@id":"`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC>'::`1'::catch$4"}
+{"/procedure_size":12,"/rva":818171,"/size":12,"/vaddr":6443269115,"@id":"`CDXGISwapChain::GetMonitorRect'::`1'::dtor$0"}
+{"/procedure_size":60,"/rva":818917,"/size":60,"/vaddr":6443269861,"@id":"`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::catch$26"}
 {"/rva":441144,"/size":12,"/vaddr":6442892088,"@id":"powf"}
 {"/procedure_size":16,"/rva":10480,"/size":16,"/vaddr":6442461424,"@id":"tip2::details::`dynamic initializer for 'g_header_init_tip_initialize_exceptions''"}
 {"/rva":1165024,"/size":0,"/vaddr":6443615968,"@id":"ext-ms-win-rtcore-ntuser-sysparams-l1-1-0_NULL_THUNK_DATA_DLA"}

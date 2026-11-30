@@ -15,5 +15,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":690768,"/size":300,"@id":"SdbpCheckMatchingWildcardRegistry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":701580,"/size":396,"@id":"SdbpOpenDatabaseInMemory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":461150,"/size":18,"@id":"__imp_load_QueryDeviceListConfig"}
-{"/cfg_edges":[],"/instructions":[],"/rva":824240,"/size":49,"@id":"`CDXGIBaseAdapter::InstanceThunks'::`1'::catch$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":822902,"/size":16,"@id":"`CLazyModule::CLazyModule'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":824464,"/size":49,"@id":"`CDXGIBaseAdapter::InstanceThunks'::`1'::catch$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":823126,"/size":16,"@id":"`CLazyModule::CLazyModule'::`1'::dtor$2"}

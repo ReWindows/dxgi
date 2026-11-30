@@ -12,11 +12,11 @@
 {"/rva":378832,"/size":0,"/vaddr":6442829776,"@id":"?on_result@?$merged_data@U_tip_DxgiEffectsTipTest@DxgiTipTests@@U12@@details@tip2@@EEAAXAEBUTipReportingInfo@@@Z"}
 {"/rva":568132,"/size":12,"/vaddr":6443019076,"@id":"?store@?$_Atomic_storage@W4AsyncStatus@Foundation@Windows@winrt@@$03@std@@QEAAXW4AsyncStatus@Foundation@Windows@winrt@@W4memory_order@2@@Z"}
 {"/rva":189168,"/size":3048,"/vaddr":6442640112,"@id":"DXGIReportAdapterConfiguration"}
-{"/rva":1074384,"/size":0,"/vaddr":6443525328,"@id":"Feature_CompatPreallocatedVelocity55922076__private_descriptor"}
-{"/rva":1075672,"/size":0,"/vaddr":6443526616,"@id":"Feature_EnsureVerBlockCanHoldFixedInfo__private_descriptor"}
+{"/rva":1074512,"/size":0,"/vaddr":6443525456,"@id":"Feature_CompatPreallocatedVelocity55922076__private_descriptor"}
+{"/rva":1075800,"/size":0,"/vaddr":6443526744,"@id":"Feature_EnsureVerBlockCanHoldFixedInfo__private_descriptor"}
 {"/procedure_size":115,"/rva":205392,"/size":115,"/vaddr":6442656336,"@id":"GetSwapChainFromHwnd"}
 {"/rva":424852,"/size":140,"/vaddr":6442875796,"@id":"McTemplateU0ppF6_EtwEventWriteTransfer"}
 {"/rva":1107624,"/size":0,"/vaddr":6443558568,"@id":"__hmod__ext_ms_win_ntuser_sysparams_ext_l1_1_1_dll"}
 {"/rva":1164912,"/size":0,"/vaddr":6443615856,"@id":"__imp_SetProcessDpiAwarenessInternal"}
 {"/rva":904176,"/size":0,"/vaddr":6443355120,"@id":"__sz_ext_ms_win_rtcore_ntuser_dpi_l1_1_0_dll"}
-{"/procedure_size":12,"/rva":833092,"/size":12,"/vaddr":6443284036,"@id":"`<lambda_90af1088b8d25291c5793fec8f4e12c6>::operator()'::`1'::dtor$2"}
+{"/procedure_size":12,"/rva":833316,"/size":12,"/vaddr":6443284260,"@id":"`<lambda_90af1088b8d25291c5793fec8f4e12c6>::operator()'::`1'::dtor$2"}

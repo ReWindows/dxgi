@@ -11,6 +11,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":621216,"/size":64,"@id":"?GetFrameStatisticsPartner@CDXGISwapChain@@UEAAJPEAUDXGI_FRAME_STATISTICS_PARTNER@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":625228,"/size":548,"@id":"?PrepUser@CPrepWin32Sentinel@CDXGISwapChain@@AEAAJAEBUDXGI_OUTPUT_DESC@@PEBVCDXGIModeDesc@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":456736,"/size":84,"@id":"IsShell_IsLockedPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":834384,"/size":50,"@id":"`CDXGIIndirectSwapChain::AddBuffer12'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":834629,"/size":12,"@id":"`CDXGIIndirectSwapChain::Create'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":816111,"/size":65,"@id":"`CDXGIOutput::DuplicateOutputInternal'::`1'::catch$5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":834608,"/size":50,"@id":"`CDXGIIndirectSwapChain::AddBuffer12'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":834853,"/size":12,"@id":"`CDXGIIndirectSwapChain::Create'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":816335,"/size":65,"@id":"`CDXGIOutput::DuplicateOutputInternal'::`1'::catch$5"}

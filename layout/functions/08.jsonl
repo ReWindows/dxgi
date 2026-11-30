@@ -13,4 +13,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":10532,"/size":240,"@id":"McTemplateU0pqqqqqqqq_EtwEventWriteTransfer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":706480,"/size":188,"@id":"SdbReadBinaryTag"}
 {"/cfg_edges":[],"/instructions":[],"/rva":441252,"/size":108,"@id":"_vsnwprintf"}
-{"/cfg_edges":[],"/instructions":[],"/rva":822840,"/size":12,"@id":"`AdapterEnumWnfCallback'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":823064,"/size":12,"@id":"`AdapterEnumWnfCallback'::`1'::dtor$2"}

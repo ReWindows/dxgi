@@ -11,7 +11,7 @@
 {"/rva":916568,"/size":0,"/vaddr":6443367512,"@id":"??_C@_0BD@NMAJJEIN@App?5window?5cloaked@"}
 {"/rva":899216,"/size":0,"/vaddr":6443350160,"@id":"??_C@_0BG@IPOPCEK@LogStagedFeatureUsage@"}
 {"/rva":888464,"/size":0,"/vaddr":6443339408,"@id":"??_C@_0CD@LMEDILG@DisableMaximizedWindowedFullscr@"}
-{"/rva":998032,"/size":0,"/vaddr":6443448976,"@id":"??_C@_0DA@OKHKAPIK@Version?5block?5has?5bad?5size?5?$CIfal@"}
+{"/rva":998280,"/size":0,"/vaddr":6443449224,"@id":"??_C@_0DA@OKHKAPIK@Version?5block?5has?5bad?5size?5?$CIfal@"}
 {"/rva":1103600,"/size":0,"/vaddr":6443554544,"@id":"??_R0?AUhresult_not_implemented@winrt@@@8"}
 {"/rva":382288,"/size":64,"/vaddr":6442833232,"@id":"?AddRef@?$CUseCountedObject@VCD3D12Fence@@@@UEAAKXZ"}
 {"/rva":523380,"/size":128,"/vaddr":6442974324,"@id":"?AtlCallTermFunc@ATL@@YAXPEAU_ATL_MODULE70@1@@Z"}
@@ -24,15 +24,15 @@
 {"/rva":431748,"/size":0,"/vaddr":6442882692,"@id":"?_Xlength@?$vector@U?$pair@PEBUSAdapterDesc@@I@std@@V?$allocator@U?$pair@PEBUSAdapterDesc@@I@std@@@2@@std@@CAXXZ"}
 {"/rva":567392,"/size":16,"/vaddr":6443018336,"@id":"?query_interface_tearoff@?$root_implements@Upromise_type@?$coroutine_traits@UIAsyncAction@Foundation@Windows@winrt@@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@experimental@std@@UIAsyncAction@Foundation@Windows@winrt@@UIAsyncInfo@678@@impl@winrt@@MEBAHAEBUguid@3@PEAPEAX@Z"}
 {"/rva":340820,"/size":172,"/vaddr":6442791764,"@id":"McTemplateU0pqqZRZRx_EtwEventWriteTransfer"}
-{"/rva":1073304,"/size":0,"/vaddr":6443524248,"@id":"_CT??_R0J@84"}
+{"/rva":1073432,"/size":0,"/vaddr":6443524376,"@id":"_CT??_R0J@84"}
 {"/rva":1107776,"/size":0,"/vaddr":6443558720,"@id":"__hmod__api_ms_win_dx_d3dkmt_l1_1_1_dll"}
 {"/rva":874296,"/size":0,"/vaddr":6443325240,"@id":"__imp_GetSystemTimeAsFileTime"}
 {"/rva":460715,"/size":139,"/vaddr":6442911659,"@id":"__imp_load_QueryDirectXDatabaseConfig"}
 {"/rva":462212,"/size":0,"/vaddr":6442913156,"@id":"__scrt_stub_for_acrt_initialize"}
 {"/rva":457212,"/size":0,"/vaddr":6442908156,"@id":"__tailMerge_api_ms_win_rtcore_ntuser_synch_l1_1_0_dll"}
-{"/procedure_size":47,"/rva":833679,"/size":47,"/vaddr":6443284623,"@id":"`CDXGIFactory::OnPrintScreen'::`1'::catch$7"}
-{"/procedure_size":12,"/rva":832900,"/size":12,"/vaddr":6443283844,"@id":"`std::_Hash<std::_Umap_traits<wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *,std::any,std::_Uhash_compare<wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *,std::hash<wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *>,std::equal_to<wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *> >,std::allocator<std::pair<wil::details::apartment_variable_base<1,wil::apartment_variable_platform> * const,std::any> >,0> >::emplace<std::pair<wil::details::apartment_variable_base<1,wil::apartment_variable_platform> * const,std::any> >'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":835618,"/size":12,"/vaddr":6443286562,"@id":"`std::_Tree_temp_node<std::allocator<std::_Tree_node<std::pair<unsigned long const ,std::function<void __cdecl(void)> >,void *> > >::_Tree_temp_node<std::allocator<std::_Tree_node<std::pair<unsigned long const ,std::function<void __cdecl(void)> >,void *> > ><std::pair<unsigned long,std::function<void __cdecl(void)> > >'::`1'::dtor$1"}
-{"/procedure_size":62,"/rva":831676,"/size":62,"/vaddr":6443282620,"@id":"`wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::clear_all_apartments_async$_ResumeCoro$1'::`1'::catch$11"}
-{"/rva":1083840,"/size":0,"/vaddr":6443534784,"@id":"ext-ms-win-ntuser-misc-l1-2-0_NULL_THUNK_DATA_DLB"}
-{"/rva":1083360,"/size":0,"/vaddr":6443534304,"@id":"ext-ms-win-rtcore-gdi-devcaps-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/procedure_size":47,"/rva":833903,"/size":47,"/vaddr":6443284847,"@id":"`CDXGIFactory::OnPrintScreen'::`1'::catch$7"}
+{"/procedure_size":12,"/rva":833124,"/size":12,"/vaddr":6443284068,"@id":"`std::_Hash<std::_Umap_traits<wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *,std::any,std::_Uhash_compare<wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *,std::hash<wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *>,std::equal_to<wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *> >,std::allocator<std::pair<wil::details::apartment_variable_base<1,wil::apartment_variable_platform> * const,std::any> >,0> >::emplace<std::pair<wil::details::apartment_variable_base<1,wil::apartment_variable_platform> * const,std::any> >'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":835842,"/size":12,"/vaddr":6443286786,"@id":"`std::_Tree_temp_node<std::allocator<std::_Tree_node<std::pair<unsigned long const ,std::function<void __cdecl(void)> >,void *> > >::_Tree_temp_node<std::allocator<std::_Tree_node<std::pair<unsigned long const ,std::function<void __cdecl(void)> >,void *> > ><std::pair<unsigned long,std::function<void __cdecl(void)> > >'::`1'::dtor$1"}
+{"/procedure_size":62,"/rva":831900,"/size":62,"/vaddr":6443282844,"@id":"`wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::clear_all_apartments_async$_ResumeCoro$1'::`1'::catch$11"}
+{"/rva":1084024,"/size":0,"/vaddr":6443534968,"@id":"ext-ms-win-ntuser-misc-l1-2-0_NULL_THUNK_DATA_DLB"}
+{"/rva":1083544,"/size":0,"/vaddr":6443534488,"@id":"ext-ms-win-rtcore-gdi-devcaps-l1-1-0_NULL_THUNK_DATA_DLB"}

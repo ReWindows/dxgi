@@ -13,7 +13,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":609196,"/size":128,"@id":"?resize@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAX_KG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":681236,"/size":20,"@id":"Feature_CompatPreallocatedVelocity55922058__private_IsEnabledFallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":453185,"/size":18,"@id":"__imp_load_CreateCompatibleDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":827036,"/size":12,"@id":"`CDXGIOutput::WaitForLinkConfigDone'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":817624,"/size":100,"@id":"`CDXGIOutputDuplication::AcquireNextFrame'::`1'::catch$28"}
-{"/cfg_edges":[],"/instructions":[],"/rva":830596,"/size":12,"@id":"`EnsurePackageRegistered'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":836256,"/size":12,"@id":"`dynamic atexit destructor for 'wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::s_apartmentStorage''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":827260,"/size":12,"@id":"`CDXGIOutput::WaitForLinkConfigDone'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":817848,"/size":100,"@id":"`CDXGIOutputDuplication::AcquireNextFrame'::`1'::catch$28"}
+{"/cfg_edges":[],"/instructions":[],"/rva":830820,"/size":12,"@id":"`EnsurePackageRegistered'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":836480,"/size":12,"@id":"`dynamic atexit destructor for 'wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::s_apartmentStorage''"}

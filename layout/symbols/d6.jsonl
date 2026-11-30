@@ -7,7 +7,7 @@
 {"/rva":415092,"/size":32,"/vaddr":6442866036,"@id":"??1?$unique_refcntptr@UID3DDeviceContextState@@$0A@@@QEAA@XZ"}
 {"/rva":206216,"/size":104,"/vaddr":6442657160,"@id":"??1ProxyFlipInfo@CDXGISwapChain@@QEAA@XZ"}
 {"/rva":188368,"/size":112,"/vaddr":6442639312,"@id":"??2@YAPEAX_K@Z"}
-{"/rva":1000664,"/size":0,"/vaddr":6443451608,"@id":"??_C@_0BI@CIECNOJK@AslpFileQueryExportName@"}
+{"/rva":1000792,"/size":0,"/vaddr":6443451736,"@id":"??_C@_0BI@CIECNOJK@AslpFileQueryExportName@"}
 {"/rva":934592,"/size":0,"/vaddr":6443385536,"@id":"??_C@_0BP@DKOOEOKM@Failed?5to?5check?5timestamp?5?$FL?$CFx?$FN@"}
 {"/rva":928832,"/size":0,"/vaddr":6443379776,"@id":"??_C@_0CB@LHPEPCLM@AslEnvExpandStrings2?5failed?5?$FL?$CFx@"}
 {"/rva":932832,"/size":0,"/vaddr":6443383776,"@id":"??_C@_0CK@LKALPFJL@Failed?5to?5get?5database?5tag?0?5db?5@"}
@@ -21,5 +21,5 @@
 {"/rva":462455,"/size":0,"/vaddr":6442913399,"@id":"RoGetAgileReference"}
 {"/rva":875664,"/size":0,"/vaddr":6443326608,"@id":"__imp_ZwMapViewOfSection"}
 {"/rva":455506,"/size":18,"/vaddr":6442906450,"@id":"__imp_load_DefWindowProcA"}
-{"/rva":1016040,"/size":0,"/vaddr":6443466984,"@id":"__rtc_iaa"}
-{"/rva":1079024,"/size":0,"/vaddr":6443529968,"@id":"ext-ms-win-dx-dxdbhelper-l1-1-3_NULL_THUNK_DATA_DLN"}
+{"/rva":1016168,"/size":0,"/vaddr":6443467112,"@id":"__rtc_iaa"}
+{"/rva":1079208,"/size":0,"/vaddr":6443530152,"@id":"ext-ms-win-dx-dxdbhelper-l1-1-3_NULL_THUNK_DATA_DLN"}

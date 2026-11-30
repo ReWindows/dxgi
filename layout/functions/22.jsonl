@@ -11,6 +11,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":331084,"/size":112,"@id":"?_Change_array@?$vector@UDISPLAYCONFIG_MODE_INFO@@V?$allocator@UDISPLAYCONFIG_MODE_INFO@@@std@@@std@@AEAAXQEAUDISPLAYCONFIG_MODE_INFO@@_K1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":484944,"/size":88,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_SingleAdapterHybridMode@@@details@wil@@QEAA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":333920,"/size":25,"@id":"ATL::`dynamic initializer for '_AtlBaseModule''"}
-{"/cfg_edges":[],"/instructions":[],"/rva":826160,"/size":36,"@id":"AslpFileMappingGetFileKind$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":826384,"/size":36,"@id":"AslpFileMappingGetFileKind$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":460697,"/size":18,"@id":"__imp_load_QueryDirectXDatabase1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":821243,"/size":12,"@id":"`FullscreenWatchdogThreadWorker'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":821467,"/size":12,"@id":"`FullscreenWatchdogThreadWorker'::`1'::dtor$0"}

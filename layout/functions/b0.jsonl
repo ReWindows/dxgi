@@ -11,8 +11,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":345248,"/size":300,"@id":"?SearchStringForValueName@@YAHAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@PEBDPEA_KPEAD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":341760,"/size":16,"@id":"?_GetEntries@?$CDXGIUseCountedObjectImpl@UILockOwner@@UIDXGIIndirectSwapChain@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":566500,"/size":224,"@id":"?originate@hresult_error@winrt@@AEAAXUhresult@2@PEAXAEBUslim_source_location@impl@2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":807928,"/size":428,"@id":"AslpFileIsArm64XBinary"}
+{"/cfg_edges":[],"/instructions":[],"/rva":808092,"/size":428,"@id":"AslpFileIsArm64XBinary"}
 {"/cfg_edges":[],"/instructions":[],"/rva":460124,"/size":205,"@id":"IsXboxGetMultiplaneOverlayPriorityPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":825845,"/size":30,"@id":"`CD3D12Device::OpenSharedResource1'::`1'::catch$5"}
-{"/cfg_edges":[],"/instructions":[],"/rva":831145,"/size":46,"@id":"`CModule::IsSystemOrNonGameProcess'::`1'::dtor$5"}
-{"/cfg_edges":[],"/instructions":[],"/rva":830529,"/size":25,"@id":"`DoModeChangeOnLaunch'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":826069,"/size":30,"@id":"`CD3D12Device::OpenSharedResource1'::`1'::catch$5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":831369,"/size":46,"@id":"`CModule::IsSystemOrNonGameProcess'::`1'::dtor$5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":830753,"/size":25,"@id":"`DoModeChangeOnLaunch'::`1'::dtor$1"}

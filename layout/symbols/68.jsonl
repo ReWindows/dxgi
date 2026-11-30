@@ -30,18 +30,18 @@
 {"/rva":562156,"/size":88,"/vaddr":6443013100,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_TestLoc03@@@details@wil@@QEAA_NW4ReportingKind@3@@Z"}
 {"/rva":639624,"/size":436,"/vaddr":6443090568,"@id":"?start@?$shared_data@$0A@$0A@$0A@@details@tip2@@AEAA?AU_GUID@@XZ"}
 {"/rva":568232,"/size":0,"/vaddr":6443019176,"@id":"?subtract_final_reference@?$root_implements@UApartmentObserver@?1??ensure_current_apartment_variables@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@QEAAPEAUapartment_variable_storage@345@XZ@UIApartmentShutdown@@@impl@winrt@@IEAAIXZ"}
-{"/rva":784564,"/size":1460,"/vaddr":6443235508,"@id":"AslPathWildcardFindFirst"}
-{"/rva":812692,"/size":428,"/vaddr":6443263636,"@id":"AslpFileLargeEnsureLargeFileMapping"}
-{"/rva":1074720,"/size":0,"/vaddr":6443525664,"@id":"Feature_CompatPreallocatedVelocity55922070__private_descriptor"}
+{"/rva":784636,"/size":1460,"/vaddr":6443235580,"@id":"AslPathWildcardFindFirst"}
+{"/rva":812916,"/size":428,"/vaddr":6443263860,"@id":"AslpFileLargeEnsureLargeFileMapping"}
+{"/rva":1074848,"/size":0,"/vaddr":6443525792,"@id":"Feature_CompatPreallocatedVelocity55922070__private_descriptor"}
 {"/rva":428276,"/size":332,"/vaddr":6442879220,"@id":"SdbGetMergeStubPath"}
 {"/rva":901096,"/size":0,"/vaddr":6443352040,"@id":"_GUID_affde9d1_1df7_4bb7_8a34_0f46251dab80"}
 {"/rva":875480,"/size":0,"/vaddr":6443326424,"@id":"__imp_EtwEventWriteTransfer"}
 {"/rva":1164920,"/size":0,"/vaddr":6443615864,"@id":"__imp_GetProcessDpiAwarenessInternal"}
 {"/rva":1163504,"/size":0,"/vaddr":6443614448,"@id":"__imp_RoActivateInstance"}
 {"/rva":441072,"/size":12,"/vaddr":6442892016,"@id":"_wcsicmp"}
-{"/procedure_size":12,"/rva":825183,"/size":12,"/vaddr":6443276127,"@id":"`CDXGISwapChain::CreateProxyFlipHelper'::`1'::dtor$1"}
-{"/procedure_size":12,"/rva":831019,"/size":12,"/vaddr":6443281963,"@id":"`CModule::InitPresentEffectsPackageVersion'::`1'::dtor$0"}
-{"/procedure_size":30,"/rva":828590,"/size":30,"/vaddr":6443279534,"@id":"`CPaperWhiteBrightnessListener::RegisterCallback'::`1'::catch$19"}
-{"/procedure_size":12,"/rva":818347,"/size":12,"/vaddr":6443269291,"@id":"`CheckDxgiDebugDll'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":825407,"/size":12,"/vaddr":6443276351,"@id":"`CDXGISwapChain::CreateProxyFlipHelper'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":831243,"/size":12,"/vaddr":6443282187,"@id":"`CModule::InitPresentEffectsPackageVersion'::`1'::dtor$0"}
+{"/procedure_size":30,"/rva":828814,"/size":30,"/vaddr":6443279758,"@id":"`CPaperWhiteBrightnessListener::RegisterCallback'::`1'::catch$19"}
+{"/procedure_size":12,"/rva":818571,"/size":12,"/vaddr":6443269515,"@id":"`CheckDxgiDebugDll'::`1'::dtor$0"}
 {"/procedure_size":351,"/rva":432896,"/size":351,"/vaddr":6442883840,"@id":"`anonymous namespace'::__std_find_last_trivial_impl<`anonymous namespace'::_Find_traits_2,unsigned short>"}
 {"/procedure_size":20,"/rva":737328,"/size":20,"/vaddr":6443188272,"@id":"wistd::__function::__func<<lambda_67ce6895419849e590f732c0a7bf86e7>,void __cdecl(void)>::__clone"}

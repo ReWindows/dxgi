@@ -7,11 +7,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":547644,"/size":64,"@id":"?NonDelegatingGetRuntimeClassName@?$root_implements@Upromise_type@?$coroutine_traits@UIAsyncAction@Foundation@Windows@winrt@@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@experimental@std@@UIAsyncAction@Foundation@Windows@winrt@@UIAsyncInfo@678@@impl@winrt@@IEAAHPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":350160,"/size":184,"@id":"?OpenKernelHandle@CDXGIAdapter@@UEAAJPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":600320,"/size":32,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WKI@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":803904,"/size":348,"@id":"AslpFileGetNtHeaderAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":803976,"/size":348,"@id":"AslpFileGetNtHeaderAttributes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":456844,"/size":12,"@id":"GetLastError"}
 {"/cfg_edges":[],"/instructions":[],"/rva":686956,"/size":516,"@id":"SdbpCheckMatchingRegistryEntry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":440704,"/size":32,"@id":"__scrt_is_ucrt_dll_in_use"}
-{"/cfg_edges":[],"/instructions":[],"/rva":822276,"/size":19,"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":819677,"/size":12,"@id":"`CDXGIFactory::CreateSwapChainForHwndImpl'::`1'::dtor$4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":825564,"/size":19,"@id":"`CModule::CModule'::`1'::dtor$6"}
-{"/cfg_edges":[],"/instructions":[],"/rva":833052,"/size":16,"@id":"`wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::apartment_variable_storage::apartment_variable_storage'::`1'::dtor$7"}
+{"/cfg_edges":[],"/instructions":[],"/rva":822500,"/size":19,"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":819901,"/size":12,"@id":"`CDXGIFactory::CreateSwapChainForHwndImpl'::`1'::dtor$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":825788,"/size":19,"@id":"`CModule::CModule'::`1'::dtor$6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":833276,"/size":16,"@id":"`wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::apartment_variable_storage::apartment_variable_storage'::`1'::dtor$7"}

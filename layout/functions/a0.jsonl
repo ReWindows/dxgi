@@ -16,6 +16,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":564732,"/size":24,"@id":"?current@slim_source_location@impl@winrt@@SA?AU123@IQEBD0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":453308,"/size":139,"@id":"__imp_load_CreateDCW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":441168,"/size":12,"@id":"_o_tolower"}
-{"/cfg_edges":[],"/instructions":[],"/rva":817204,"/size":12,"@id":"`CDXGISwapChain::PresentMultiplaneOverlayInternal'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":818892,"/size":12,"@id":"`CDXGISwapChain::ScenarioResizeTarget'::`1'::dtor$5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":817428,"/size":12,"@id":"`CDXGISwapChain::PresentMultiplaneOverlayInternal'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":819116,"/size":12,"@id":"`CDXGISwapChain::ScenarioResizeTarget'::`1'::dtor$5"}
 {"/cfg_edges":[],"/instructions":[],"/rva":15792,"/size":105,"@id":"std::_Min_element_unchecked<CDXGIEnumeratedMode *,<lambda_a43ebdf1276c53d5e4adc4ac6ae99089> >"}

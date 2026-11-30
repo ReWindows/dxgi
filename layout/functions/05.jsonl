@@ -21,7 +21,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":561540,"/size":88,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_AutoSR_ShellExecAsync@@@details@wil@@QEAA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":508920,"/size":184,"@id":"?make@float16@@SA?AV1@PEBM@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":211336,"/size":20,"@id":"DllMain"}
-{"/cfg_edges":[],"/instructions":[],"/rva":822804,"/size":12,"@id":"`AdapterEnumWnfCallback'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":821034,"/size":12,"@id":"`CDXGIFactory::EnumAdapterByGpuPreference'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":823028,"/size":12,"@id":"`AdapterEnumWnfCallback'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":821258,"/size":12,"@id":"`CDXGIFactory::EnumAdapterByGpuPreference'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":717040,"/size":23,"@id":"std::_Func_impl_no_alloc<<lambda_118ec12306b1fd365d32913d80dcee15>,void>::_Copy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":267032,"/size":144,"@id":"wil_details_NtUpdateWnfStateData"}

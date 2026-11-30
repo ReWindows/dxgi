@@ -13,7 +13,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":108080,"/size":112,"@id":"?ModeRotation@CDXGIOutput@@QEAA?AW4DXGI_MODE_ROTATION@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":776132,"/size":64,"@id":"?RectCoversBox@@YA_NAEBUtagRECT@@HHH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":716976,"/size":16,"@id":"?Reset@CHDRConverter@@UEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":801484,"/size":572,"@id":"AslpFileGetExeWrapper"}
-{"/cfg_edges":[],"/instructions":[],"/rva":806360,"/size":608,"@id":"AslpFileGetVersionBlockFromResourceRoot"}
+{"/cfg_edges":[],"/instructions":[],"/rva":801556,"/size":572,"@id":"AslpFileGetExeWrapper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":806432,"/size":700,"@id":"AslpFileGetVersionBlockFromResourceRoot"}
 {"/cfg_edges":[],"/instructions":[],"/rva":680948,"/size":20,"@id":"Feature_CompatPreallocatedVelocity55922054__private_IsEnabledFallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":835979,"/size":12,"@id":"`SREffectRenderPassDx12::CShaderResourceBuilder::MakeSysMemHeapAndResource'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":836203,"/size":12,"@id":"`SREffectRenderPassDx12::CShaderResourceBuilder::MakeSysMemHeapAndResource'::`1'::dtor$1"}

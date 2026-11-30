@@ -18,9 +18,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":562156,"/size":88,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_TestLoc03@@@details@wil@@QEAA_NW4ReportingKind@3@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":639624,"/size":436,"@id":"?start@?$shared_data@$0A@$0A@$0A@@details@tip2@@AEAA?AU_GUID@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":568232,"/size":56,"@id":"?subtract_final_reference@?$root_implements@UApartmentObserver@?1??ensure_current_apartment_variables@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@QEAAPEAUapartment_variable_storage@345@XZ@UIApartmentShutdown@@@impl@winrt@@IEAAIXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":784564,"/size":1460,"@id":"AslPathWildcardFindFirst"}
-{"/cfg_edges":[],"/instructions":[],"/rva":812692,"/size":428,"@id":"AslpFileLargeEnsureLargeFileMapping"}
+{"/cfg_edges":[],"/instructions":[],"/rva":784636,"/size":1460,"@id":"AslPathWildcardFindFirst"}
+{"/cfg_edges":[],"/instructions":[],"/rva":812916,"/size":428,"@id":"AslpFileLargeEnsureLargeFileMapping"}
 {"/cfg_edges":[],"/instructions":[],"/rva":428276,"/size":332,"@id":"SdbGetMergeStubPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":825183,"/size":12,"@id":"`CDXGISwapChain::CreateProxyFlipHelper'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":831019,"/size":12,"@id":"`CModule::InitPresentEffectsPackageVersion'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":825407,"/size":12,"@id":"`CDXGISwapChain::CreateProxyFlipHelper'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":831243,"/size":12,"@id":"`CModule::InitPresentEffectsPackageVersion'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":432896,"/size":351,"@id":"`anonymous namespace'::__std_find_last_trivial_impl<`anonymous namespace'::_Find_traits_2,unsigned short>"}

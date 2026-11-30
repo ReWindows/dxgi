@@ -6,7 +6,7 @@
 {"/rva":920000,"/size":0,"/vaddr":6443370944,"@id":"??_C@_07JKKCBBMM@context@"}
 {"/rva":961560,"/size":0,"/vaddr":6443412504,"@id":"??_C@_09PBKLEDAJ@C?3?2srext?2@"}
 {"/rva":924192,"/size":0,"/vaddr":6443375136,"@id":"??_C@_0BA@EGOHLCM@ASTC_10X5_FLOAT@"}
-{"/rva":1002624,"/size":0,"/vaddr":6443453568,"@id":"??_C@_0BG@KHOIPCEA@CrcViewOffset?5?3?5?$CFI64u@"}
+{"/rva":1002752,"/size":0,"/vaddr":6443453696,"@id":"??_C@_0BG@KHOIPCEA@CrcViewOffset?5?3?5?$CFI64u@"}
 {"/rva":923176,"/size":0,"/vaddr":6443374120,"@id":"??_C@_0BH@HIGJKGOI@R10G10B10_7E3_A2_FLOAT@"}
 {"/rva":918016,"/size":0,"/vaddr":6443368960,"@id":"??_C@_0DE@NPLNGGAD@BindToDwm?5failed?5because?5the?5ou@"}
 {"/rva":962256,"/size":0,"/vaddr":6443413200,"@id":"??_C@_0DK@BLLFIOPC@Shader?5passthrough?5not?5supporte@"}
@@ -27,11 +27,11 @@
 {"/rva":906832,"/size":0,"/vaddr":6443357776,"@id":"EventReportSwapChain"}
 {"/procedure_size":302,"/rva":372560,"/size":302,"/vaddr":6442823504,"@id":"ProxyWndProc"}
 {"/rva":432284,"/size":52,"/vaddr":6442883228,"@id":"SdbGetPathSystemSdb"}
-{"/rva":815184,"/size":0,"/vaddr":6443266128,"@id":"__chkstk"}
+{"/rva":815408,"/size":0,"/vaddr":6443266352,"@id":"__chkstk"}
 {"/rva":1107928,"/size":0,"/vaddr":6443558872,"@id":"__hmod__ext_ms_win_dx_dxdbhelper_l1_1_2_dll"}
 {"/rva":874192,"/size":0,"/vaddr":6443325136,"@id":"__imp_OpenSemaphoreW"}
 {"/rva":873952,"/size":0,"/vaddr":6443324896,"@id":"__imp_StrRStrIW"}
 {"/rva":885072,"/size":0,"/vaddr":6443336016,"@id":"__real@3f800000"}
-{"/procedure_size":12,"/rva":831391,"/size":12,"/vaddr":6443282335,"@id":"`CModule::ShowNotification'::`1'::dtor$2"}
-{"/procedure_size":30,"/rva":835492,"/size":30,"/vaddr":6443286436,"@id":"`RenderPassDx12::CRenderPassQuad::Initialize'::`1'::catch$2"}
-{"/procedure_size":12,"/rva":832828,"/size":12,"/vaddr":6443283772,"@id":"`winrt::impl::factory_cache_entry<winrt::Windows::Devices::Display::Internal::DisplayMuxAppPreference,winrt::Windows::Devices::Display::Internal::IDisplayMuxAppPreferenceFactory2>::call<<lambda_3064d8def775c34a153ac9d1100e8714> &>'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":831615,"/size":12,"/vaddr":6443282559,"@id":"`CModule::ShowNotification'::`1'::dtor$2"}
+{"/procedure_size":30,"/rva":835716,"/size":30,"/vaddr":6443286660,"@id":"`RenderPassDx12::CRenderPassQuad::Initialize'::`1'::catch$2"}
+{"/procedure_size":12,"/rva":833052,"/size":12,"/vaddr":6443283996,"@id":"`winrt::impl::factory_cache_entry<winrt::Windows::Devices::Display::Internal::DisplayMuxAppPreference,winrt::Windows::Devices::Display::Internal::IDisplayMuxAppPreferenceFactory2>::call<<lambda_3064d8def775c34a153ac9d1100e8714> &>'::`1'::dtor$0"}

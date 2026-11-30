@@ -22,7 +22,7 @@
 {"/rva":906344,"/size":0,"/vaddr":6443357288,"@id":"EventResizeTargetStart"}
 {"/rva":681688,"/size":52,"/vaddr":6443132632,"@id":"Feature_CompatPreallocatedVelocity55922067__private_IsEnabledDeviceUsageNoInline"}
 {"/rva":932296,"/size":0,"/vaddr":6443383240,"@id":"Feature_CompatPreallocatedVelocity55922068_logged_traits"}
-{"/rva":1076064,"/size":0,"/vaddr":6443527008,"@id":"Feature_TestLoc02__private_descriptor"}
+{"/rva":1076192,"/size":0,"/vaddr":6443527136,"@id":"Feature_TestLoc02__private_descriptor"}
 {"/rva":456856,"/size":12,"/vaddr":6442907800,"@id":"WINRT_IMPL_ReleaseSRWLockExclusive"}
 {"/rva":1107568,"/size":0,"/vaddr":6443558512,"@id":"__hmod__ext_ms_win_rtcore_gdi_object_l1_1_0_dll"}
 {"/rva":874360,"/size":0,"/vaddr":6443325304,"@id":"__imp_SetThreadpoolWait"}
@@ -30,5 +30,5 @@
 {"/rva":874168,"/size":0,"/vaddr":6443325112,"@id":"__imp_WaitForSingleObject"}
 {"/rva":457973,"/size":0,"/vaddr":6442908917,"@id":"__tailMerge_api_ms_win_service_management_l1_1_0_dll"}
 {"/rva":455078,"/size":0,"/vaddr":6442906022,"@id":"__tailMerge_ext_ms_win_ntuser_window_l1_1_0_dll"}
-{"/procedure_size":12,"/rva":830247,"/size":12,"/vaddr":6443281191,"@id":"`std::vector<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,std::allocator<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > > >::_Construct_n<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const *,std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const *>'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":830471,"/size":12,"/vaddr":6443281415,"@id":"`std::vector<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,std::allocator<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > > >::_Construct_n<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const *,std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const *>'::`1'::dtor$1"}
 {"/rva":1108632,"/size":0,"/vaddr":6443559576,"@id":"g_wil_details_apiRecordFeatureUsage"}

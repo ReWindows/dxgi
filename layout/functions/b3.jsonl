@@ -14,5 +14,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":777920,"/size":1636,"@id":"?WriteResourceToDisk@@YAJPEAUID3D12Resource@@IIPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":322920,"/size":84,"@id":"?_Rrotate@?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBU_LUID@@_N@std@@@std@@@std@@QEAAXPEAU?$_Tree_node@U?$pair@$$CBU_LUID@@_N@std@@PEAX@2@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":431748,"/size":32,"@id":"?_Xlength@?$vector@EV?$allocator@E@std@@@std@@CAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":826472,"/size":12,"@id":"`CLazyModule::ETWRundown'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":826696,"/size":12,"@id":"`CLazyModule::ETWRundown'::`1'::dtor$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":444272,"/size":632,"@id":"detour_alloc_trampoline"}

@@ -27,7 +27,7 @@
 {"/rva":717392,"/size":84,"/vaddr":6443168336,"@id":"?reset@?$unique_storage@U?$resource_policy@PEAUwnf_subscription_state_base@details@wil@@P6AXPEAU123@@Z$1?delete_wnf_subscription_state@23@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAU123@PEAU123@$0A@$$T@details@wil@@@details@wil@@QEAAXPEAUwnf_subscription_state_base@23@@Z"}
 {"/rva":567900,"/size":100,"/vaddr":6443018844,"@id":"?resume_apartment_sync@impl@winrt@@YA_NAEBU?$com_ptr@UIContextCallback@impl@winrt@@@2@U?$coroutine_handle@X@experimental@std@@PEAH@Z"}
 {"/rva":1108896,"/size":0,"/vaddr":6443559840,"@id":"?s_cErrorCount@?1??RecordLog@details@wil@@YAHJ@Z@4JC"}
-{"/rva":810352,"/size":564,"/vaddr":6443261296,"@id":"AslpFileQueryVersionString"}
+{"/rva":810516,"/size":564,"/vaddr":6443261460,"@id":"AslpFileQueryVersionString"}
 {"/rva":871296,"/size":0,"/vaddr":6443322240,"@id":"Feature_CompatPreallocatedVelocity55922075__private_requiresFeatures"}
 {"/rva":886488,"/size":0,"/vaddr":6443337432,"@id":"IDXGISwapChainPartner_GetDestSize_Stop"}
 {"/rva":462293,"/size":0,"/vaddr":6442913237,"@id":"RoTransformError"}
@@ -38,8 +38,8 @@
 {"/rva":875232,"/size":0,"/vaddr":6443326176,"@id":"__imp__Thrd_id"}
 {"/rva":456108,"/size":18,"/vaddr":6442907052,"@id":"__imp_load_SetClipboardData"}
 {"/rva":885872,"/size":0,"/vaddr":6443336816,"@id":"__xmm@00000001000000010000000000000000"}
-{"/procedure_size":19,"/rva":820384,"/size":19,"/vaddr":6443271328,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$9"}
+{"/procedure_size":19,"/rva":820608,"/size":19,"/vaddr":6443271552,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$9"}
 {"/procedure_size":102,"/rva":316328,"/size":102,"/vaddr":6442767272,"@id":"`CDXGISwapChain::CheckPresentDurationSupport'::`2'::SAPIETWHelper::~SAPIETWHelper"}
-{"/procedure_size":39,"/rva":832012,"/size":39,"/vaddr":6443282956,"@id":"`wil::reg::create_unique_key'::`1'::dtor$0"}
+{"/procedure_size":39,"/rva":832236,"/size":39,"/vaddr":6443283180,"@id":"`wil::reg::create_unique_key'::`1'::dtor$0"}
 {"/rva":1109176,"/size":0,"/vaddr":6443560120,"@id":"g_wil_details_pfnFeatureLoggingHook"}
 {"/rva":1164088,"/size":0,"/vaddr":6443615032,"@id":"ext-ms-win-dx-dxdbhelper-l1-1-1_NULL_THUNK_DATA_DLA"}

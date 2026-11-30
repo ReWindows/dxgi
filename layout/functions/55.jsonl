@@ -16,6 +16,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":704048,"/size":400,"@id":"SdbpGetPathAppPatchPreRS3"}
 {"/cfg_edges":[],"/instructions":[],"/rva":457025,"/size":18,"@id":"__imp_load_SysFreeString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":439680,"/size":36,"@id":"__scrt_initialize_default_local_stdio_options"}
-{"/cfg_edges":[],"/instructions":[],"/rva":825781,"/size":12,"@id":"`DetourCacheInfo::DetourCacheInfo'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":826005,"/size":12,"@id":"`DetourCacheInfo::DetourCacheInfo'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":260616,"/size":148,"@id":"memcpy_s"}
 {"/cfg_edges":[],"/instructions":[],"/rva":351056,"/size":100,"@id":"wil::details::`dynamic initializer for 'g_header_init_WilInitialize_ResultMacros_DesktopOrSystem''"}

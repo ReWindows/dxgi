@@ -6,10 +6,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":636188,"/size":76,"@id":"?find_flags_match@details@tip2@@YAPEBUtest_requirement@2@AEBVtest_state@2@PEBU32@_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":608812,"/size":152,"@id":"?join@thread@std@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":640060,"/size":64,"@id":"?startNode@output_archive@tson@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":827462,"/size":36,"@id":"AslStringDuplicate$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":827686,"/size":36,"@id":"AslStringDuplicate$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":424676,"/size":176,"@id":"SdbGuestHostArchsToRuntimePlatformFlag"}
 {"/cfg_edges":[],"/instructions":[],"/rva":462263,"/size":12,"@id":"SysStringLen"}
 {"/cfg_edges":[],"/instructions":[],"/rva":462224,"/size":9,"@id":"__scrt_stub_for_is_c_termination_complete"}
-{"/cfg_edges":[],"/instructions":[],"/rva":822557,"/size":30,"@id":"`CDXGIFactory::FinalConstruct'::`1'::catch$5"}
-{"/cfg_edges":[],"/instructions":[],"/rva":820856,"/size":12,"@id":"`CMTUseCountedObject<CDXGIIndirectSwapChain>::CMTUseCountedObject<CDXGIIndirectSwapChain>'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":821330,"/size":12,"@id":"`FullscreenWatchdogThreadWorker'::`1'::dtor$8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":822781,"/size":30,"@id":"`CDXGIFactory::FinalConstruct'::`1'::catch$5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":821080,"/size":12,"@id":"`CMTUseCountedObject<CDXGIIndirectSwapChain>::CMTUseCountedObject<CDXGIIndirectSwapChain>'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":821554,"/size":12,"@id":"`FullscreenWatchdogThreadWorker'::`1'::dtor$8"}

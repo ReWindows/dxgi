@@ -12,5 +12,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":255028,"/size":124,"@id":"?ProcessShutdown@EnabledStateManager@details@wil@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":607248,"/size":16,"@id":"?_GetEntries@?$CDXGIUseCountedDeviceSubObjectImpl@UIDXGIIndirectSwapChain@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":176196,"/size":80,"@id":"?clear@?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":823985,"/size":12,"@id":"`CDXGISwapChain::CreateEffectsD3D12DeviceAndQueue'::`1'::dtor$7"}
-{"/cfg_edges":[],"/instructions":[],"/rva":835871,"/size":12,"@id":"`CSREffectDx12::Initialize'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":824209,"/size":12,"@id":"`CDXGISwapChain::CreateEffectsD3D12DeviceAndQueue'::`1'::dtor$7"}
+{"/cfg_edges":[],"/instructions":[],"/rva":836095,"/size":12,"@id":"`CSREffectDx12::Initialize'::`1'::dtor$1"}

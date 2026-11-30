@@ -16,5 +16,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":389904,"/size":248,"@id":"SdbpGetPathAppPatch"}
 {"/cfg_edges":[],"/instructions":[],"/rva":452661,"/size":18,"@id":"__imp_load_GetMonitorInfoW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":458450,"/size":18,"@id":"__imp_load_GetPackageInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":815312,"/size":32,"@id":"_guard_dispatch_icall"}
+{"/cfg_edges":[],"/instructions":[],"/rva":815536,"/size":32,"@id":"_guard_dispatch_icall"}
 {"/cfg_edges":[],"/instructions":[],"/rva":364768,"/size":25,"@id":"`dynamic initializer for 'g_Module''"}

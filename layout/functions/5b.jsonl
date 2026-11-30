@@ -12,7 +12,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":633568,"/size":36,"@id":"?advance@read_buffer@tson@@QEAAPEAEXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":565468,"/size":60,"@id":"?get_access_flags@reg_view_details@reg@wil@@YAKW4key_access@23@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":440782,"/size":12,"@id":"__CxxFrameHandler4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":823497,"/size":12,"@id":"`CD3D12Device::PresentExtended'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":818507,"/size":12,"@id":"`CDXGISwapChain::DestroyBackBuffers'::`1'::dtor$4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":831001,"/size":12,"@id":"`CModule::InitPresentEffectsEligibility'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":823721,"/size":12,"@id":"`CD3D12Device::PresentExtended'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":818731,"/size":12,"@id":"`CDXGISwapChain::DestroyBackBuffers'::`1'::dtor$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":831225,"/size":12,"@id":"`CModule::InitPresentEffectsEligibility'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":711952,"/size":44,"@id":"wistd::__function::__func<<lambda_48a931fcc893f118b9e5b9b355fe0f6a>,void __cdecl(void)>::`scalar deleting destructor'"}

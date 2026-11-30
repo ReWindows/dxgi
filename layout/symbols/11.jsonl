@@ -6,7 +6,7 @@
 {"/rva":858120,"/size":0,"/vaddr":6443309064,"@id":"??_7?$CComObject@VCDXGIFactory@@@ATL@@6BIDXGIFactoryDWM@@@"}
 {"/rva":858480,"/size":0,"/vaddr":6443309424,"@id":"??_7?$CComObject@VCDXGIFactory@@@ATL@@6BIDXGIFactoryMedia2@@@"}
 {"/rva":963040,"/size":0,"/vaddr":6443413984,"@id":"??_C@_0BM@FCOLADMN@SR?5Mode?3?51?9Copy?5Passthrough@"}
-{"/rva":994672,"/size":0,"/vaddr":6443445616,"@id":"??_C@_0BP@PMIDEKOL@Failed?5to?5query?5key?5value?5?$FL?$CFx?$FN@"}
+{"/rva":994736,"/size":0,"/vaddr":6443445680,"@id":"??_C@_0BP@PMIDEKOL@Failed?5to?5query?5key?5value?5?$FL?$CFx?$FN@"}
 {"/rva":933112,"/size":0,"/vaddr":6443384056,"@id":"??_C@_0CA@NCGKJNJB@SdbpValidateAndApplyCompatFlags@"}
 {"/rva":937112,"/size":0,"/vaddr":6443388056,"@id":"??_C@_0CG@CEIAABEP@Failed?5to?5convert?5guid?5to?5strin@"}
 {"/rva":962408,"/size":0,"/vaddr":6443413352,"@id":"??_C@_0DE@MFMAOAG@Frame?5capture?5?9?5copying?5src?5?$CI0?0@"}
@@ -22,19 +22,20 @@
 {"/rva":656000,"/size":16,"/vaddr":6443106944,"@id":"?QueryInterface@?$CComObject@VCDXGILightweightDevice@@@ATL@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":374736,"/size":208,"/vaddr":6442825680,"@id":"?SetFrontBufferRenderingMode@?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@UEAAJH@Z"}
 {"/rva":364316,"/size":104,"/vaddr":6442815260,"@id":"?_Change_array@?$vector@W4DXGI_DETOUR_CALL_ID@@V?$allocator@W4DXGI_DETOUR_CALL_ID@@@std@@@std@@AEAAXQEAW4DXGI_DETOUR_CALL_ID@@_K1@Z"}
-{"/procedure_size":36,"/rva":836201,"/size":36,"/vaddr":6443287145,"@id":"AslpFileLargeGetCrcChecksum$filt$0"}
+{"/procedure_size":36,"/rva":836425,"/size":36,"/vaddr":6443287369,"@id":"AslpFileLargeGetCrcChecksum$filt$0"}
 {"/rva":907544,"/size":0,"/vaddr":6443358488,"@id":"EventDXGICreateEffect"}
+{"/rva":992820,"/size":0,"/vaddr":6443443764,"@id":"Feature_261863737_logged_traits"}
 {"/rva":899512,"/size":0,"/vaddr":6443350456,"@id":"IDXGISwapChain_ResizeBuffers_Stop"}
 {"/rva":888936,"/size":0,"/vaddr":6443339880,"@id":"WNF_DX_CONSOLE_ADAPTER_STOP"}
 {"/rva":900432,"/size":0,"/vaddr":6443351376,"@id":"_GUID_191cfac3_a341_470d_b26e_a864f428319c"}
 {"/rva":901048,"/size":0,"/vaddr":6443351992,"@id":"_GUID_de18ef3a_2089_4936_a3f3_ec787ac6a40d"}
-{"/rva":1077936,"/size":0,"/vaddr":6443528880,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_dx_dxdbhelper_l1_1_3_dll"}
+{"/rva":1078120,"/size":0,"/vaddr":6443529064,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_dx_dxdbhelper_l1_1_3_dll"}
 {"/rva":873560,"/size":0,"/vaddr":6443324504,"@id":"__imp_LoadLibraryA"}
 {"/rva":1164024,"/size":0,"/vaddr":6443614968,"@id":"__imp_QueryUserGPUPreferenceForCurrentProcess"}
 {"/rva":874976,"/size":0,"/vaddr":6443325920,"@id":"__imp__invoke_watson"}
 {"/rva":440998,"/size":12,"/vaddr":6442891942,"@id":"_o__initialize_onexit_table"}
-{"/procedure_size":19,"/rva":820727,"/size":19,"/vaddr":6443271671,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$19"}
-{"/procedure_size":50,"/rva":824886,"/size":50,"/vaddr":6443275830,"@id":"`CDXGISwapChain::HybridInfo::HybridInfo'::`1'::dtor$7"}
-{"/procedure_size":12,"/rva":816752,"/size":12,"/vaddr":6443267696,"@id":"`CDXGISwapChain::PresentImplCore'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":826454,"/size":12,"/vaddr":6443277398,"@id":"`CLazyModule::ETWRundown'::`1'::dtor$1"}
-{"/procedure_size":49,"/rva":832755,"/size":49,"/vaddr":6443283699,"@id":"`winrt::impl::promise_base<std::experimental::coroutine_traits<winrt::Windows::Foundation::IAsyncAction,wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *>::promise_type,winrt::Windows::Foundation::IAsyncAction,void>::unhandled_exception'::`1'::catch$6"}
+{"/procedure_size":19,"/rva":820951,"/size":19,"/vaddr":6443271895,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$19"}
+{"/procedure_size":50,"/rva":825110,"/size":50,"/vaddr":6443276054,"@id":"`CDXGISwapChain::HybridInfo::HybridInfo'::`1'::dtor$7"}
+{"/procedure_size":12,"/rva":816976,"/size":12,"/vaddr":6443267920,"@id":"`CDXGISwapChain::PresentImplCore'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":826678,"/size":12,"/vaddr":6443277622,"@id":"`CLazyModule::ETWRundown'::`1'::dtor$1"}
+{"/procedure_size":49,"/rva":832979,"/size":49,"/vaddr":6443283923,"@id":"`winrt::impl::promise_base<std::experimental::coroutine_traits<winrt::Windows::Foundation::IAsyncAction,wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *>::promise_type,winrt::Windows::Foundation::IAsyncAction,void>::unhandled_exception'::`1'::catch$6"}

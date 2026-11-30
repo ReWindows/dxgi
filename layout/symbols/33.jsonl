@@ -19,8 +19,8 @@
 {"/rva":890440,"/size":0,"/vaddr":6443341384,"@id":"?__WIL_WNF_WIL_FEATURE_DEVICE_USAGE_TRACKING_3@@3U__WIL__WNF_STATE_NAME@@B"}
 {"/rva":443664,"/size":128,"/vaddr":6442894608,"@id":"DetourFindPayloadEx"}
 {"/rva":932384,"/size":0,"/vaddr":6443383328,"@id":"Feature_CompatPreallocatedVelocity55922055_logged_traits"}
-{"/rva":1074040,"/size":0,"/vaddr":6443524984,"@id":"Feature_LocPerfVal__descriptor"}
-{"/rva":791744,"/size":160,"/vaddr":6443242688,"@id":"RtlUnicodeStringCbCatStringN"}
+{"/rva":1074168,"/size":0,"/vaddr":6443525112,"@id":"Feature_LocPerfVal__descriptor"}
+{"/rva":791816,"/size":160,"/vaddr":6443242760,"@id":"RtlUnicodeStringCbCatStringN"}
 {"/rva":887504,"/size":0,"/vaddr":6443338448,"@id":"_GUID_068346e8_aaec_4b84_add7_137f513f77a1"}
 {"/rva":334304,"/size":68,"/vaddr":6442785248,"@id":"__delayLoadHelper2"}
 {"/rva":875192,"/size":0,"/vaddr":6443326136,"@id":"__imp_AddMandatoryAce"}
@@ -29,6 +29,6 @@
 {"/rva":455933,"/size":139,"/vaddr":6442906877,"@id":"__imp_load_UnregisterClassA"}
 {"/rva":902880,"/size":0,"/vaddr":6443353824,"@id":"__sz_ext_ms_win_rtcore_ntuser_dc_access_l1_1_0_dll"}
 {"/rva":441060,"/size":0,"/vaddr":6442892004,"@id":"_o__stricmp"}
-{"/procedure_size":30,"/rva":827090,"/size":30,"/vaddr":6443278034,"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGILightweightDevice>::SetPrivateDataHelper'::`1'::catch$6"}
-{"/procedure_size":12,"/rva":817776,"/size":12,"/vaddr":6443268720,"@id":"`CRotateBackBufferIdentities<CDXGISwapChainWrapper>::RotateBackBufferIdentities'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":818019,"/size":12,"/vaddr":6443268963,"@id":"`StereoModuleData::EvalAvailability'::`1'::dtor$4"}
+{"/procedure_size":30,"/rva":827314,"/size":30,"/vaddr":6443278258,"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGILightweightDevice>::SetPrivateDataHelper'::`1'::catch$6"}
+{"/procedure_size":12,"/rva":818000,"/size":12,"/vaddr":6443268944,"@id":"`CRotateBackBufferIdentities<CDXGISwapChainWrapper>::RotateBackBufferIdentities'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":818243,"/size":12,"/vaddr":6443269187,"@id":"`StereoModuleData::EvalAvailability'::`1'::dtor$4"}

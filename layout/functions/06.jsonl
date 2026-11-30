@@ -13,4 +13,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":432212,"/size":16,"@id":"?ReleaseModeChangeLock@CModule@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":607644,"/size":312,"@id":"?_Unchecked_erase@?$_Hash@V?$_Umap_traits@_KUapartment_variable_storage@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@V?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KUapartment_variable_storage@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@std@@@6@$0A@@std@@@std@@AEAAPEAU?$_List_node@U?$pair@$$CB_KUapartment_variable_storage@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@std@@PEAX@2@PEAU32@QEAU32@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":454232,"/size":18,"@id":"__imp_load_CombineRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":832520,"/size":156,"@id":"`winrt::to_hresult'::`1'::catch$17"}
+{"/cfg_edges":[],"/instructions":[],"/rva":832744,"/size":156,"@id":"`winrt::to_hresult'::`1'::catch$17"}

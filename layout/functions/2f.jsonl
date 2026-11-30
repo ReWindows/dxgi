@@ -12,8 +12,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":383952,"/size":32,"@id":"?SetPrivateFrameDuration@CDXGISwapChain@@UEAAJII@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":636764,"/size":64,"@id":"?make_string_tag@tson@@YA?AUstring_tag@1@PEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":456820,"/size":12,"@id":"HeapFree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":830381,"/size":25,"@id":"`<lambda_071a04d8bb0df081b0465a6044f50b74>::operator()'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":824367,"/size":12,"@id":"`CDXGIAdapter::CheckInterfaceSupport'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":819695,"/size":12,"@id":"`CDXGIFactory::CreateSwapChainImpl'::`1'::dtor$4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":831445,"/size":12,"@id":"`CLazyModule::DCompositionInfo::UpdateComposition'::`1'::dtor$8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":832075,"/size":12,"@id":"`winrt::impl::promise_base<std::experimental::coroutine_traits<winrt::Windows::Foundation::IAsyncAction,wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *>::promise_type,winrt::Windows::Foundation::IAsyncAction,void>::rethrow_if_failed'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":830605,"/size":25,"@id":"`<lambda_071a04d8bb0df081b0465a6044f50b74>::operator()'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":824591,"/size":12,"@id":"`CDXGIAdapter::CheckInterfaceSupport'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":819919,"/size":12,"@id":"`CDXGIFactory::CreateSwapChainImpl'::`1'::dtor$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":831669,"/size":12,"@id":"`CLazyModule::DCompositionInfo::UpdateComposition'::`1'::dtor$8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":832299,"/size":12,"@id":"`winrt::impl::promise_base<std::experimental::coroutine_traits<winrt::Windows::Foundation::IAsyncAction,wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *>::promise_type,winrt::Windows::Foundation::IAsyncAction,void>::rethrow_if_failed'::`1'::dtor$1"}

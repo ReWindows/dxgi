@@ -9,5 +9,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":280052,"/size":192,"@id":"AslPathToSystemPathBuf"}
 {"/cfg_edges":[],"/instructions":[],"/rva":213644,"/size":56,"@id":"McGenEventUnregister_EtwEventUnregister"}
 {"/cfg_edges":[],"/instructions":[],"/rva":457339,"/size":139,"@id":"__imp_load_MsgWaitForMultipleObjects"}
-{"/cfg_edges":[],"/instructions":[],"/rva":833405,"/size":12,"@id":"`CDXGIFactory::DumpObject'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":835342,"/size":12,"@id":"`My_EnumDisplaySettingsExW'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":833629,"/size":12,"@id":"`CDXGIFactory::DumpObject'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":835566,"/size":12,"@id":"`My_EnumDisplaySettingsExW'::`1'::dtor$0"}

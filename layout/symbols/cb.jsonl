@@ -7,8 +7,8 @@
 {"/rva":891392,"/size":0,"/vaddr":6443342336,"@id":"??_C@_0BN@OPBEPIGD@SdbpGetMappedStringFromTable@"}
 {"/rva":996104,"/size":0,"/vaddr":6443447048,"@id":"??_C@_0CA@FFNDHPE@RtlStringCchPrintfW?5failed?5?$FL?$CFx?$FN@"}
 {"/rva":962936,"/size":0,"/vaddr":6443413880,"@id":"??_C@_0CE@DCKMBHBM@Info?3?5failed?5to?5write?5frame?5to?5@"}
-{"/rva":993152,"/size":0,"/vaddr":6443444096,"@id":"??_C@_0CE@FAEPDLBG@Failed?5to?5allocate?5path?5string?5@"}
-{"/rva":997272,"/size":0,"/vaddr":6443448216,"@id":"??_C@_0CL@EKGKCEOD@AslpFileGetClrVersionAttribute?5@"}
+{"/rva":993128,"/size":0,"/vaddr":6443444072,"@id":"??_C@_0CE@FAEPDLBG@Failed?5to?5allocate?5path?5string?5@"}
+{"/rva":997456,"/size":0,"/vaddr":6443448400,"@id":"??_C@_0CL@EKGKCEOD@AslpFileGetClrVersionAttribute?5@"}
 {"/rva":917344,"/size":0,"/vaddr":6443368288,"@id":"??_C@_0EC@PFDJPDJG@CheckMultiplaneOverlaySupportIn@"}
 {"/rva":892600,"/size":0,"/vaddr":6443343544,"@id":"??_C@_1BI@NLDFJKDE@?$AAp?$AAc?$AAa?$AAm?$AAa?$AAi?$AAn?$AA?4?$AAs?$AAd?$AAb@"}
 {"/rva":124472,"/size":120,"/vaddr":6442575416,"@id":"?AtlComQIPtrAssign@ATL@@YAPEAUIUnknown@@PEAPEAU2@PEAU2@AEBU_GUID@@@Z"}
@@ -29,7 +29,7 @@
 {"/rva":874184,"/size":0,"/vaddr":6443325128,"@id":"__imp_ReleaseMutex"}
 {"/rva":457339,"/size":139,"/vaddr":6442908283,"@id":"__imp_load_MsgWaitForMultipleObjects"}
 {"/rva":900568,"/size":0,"/vaddr":6443351512,"@id":"__real@40400000"}
-{"/procedure_size":12,"/rva":833405,"/size":12,"/vaddr":6443284349,"@id":"`CDXGIFactory::DumpObject'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":835342,"/size":12,"/vaddr":6443286286,"@id":"`My_EnumDisplaySettingsExW'::`1'::dtor$0"}
-{"/procedure_size":16,"/rva":823046,"/size":16,"/vaddr":6443273990,"@id":"`wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::apartment_variable_storage::apartment_variable_storage'::`1'::dtor$8"}
+{"/procedure_size":12,"/rva":833629,"/size":12,"/vaddr":6443284573,"@id":"`CDXGIFactory::DumpObject'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":835566,"/size":12,"/vaddr":6443286510,"@id":"`My_EnumDisplaySettingsExW'::`1'::dtor$0"}
+{"/procedure_size":16,"/rva":823270,"/size":16,"/vaddr":6443274214,"@id":"`wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::apartment_variable_storage::apartment_variable_storage'::`1'::dtor$8"}
 {"/rva":874432,"/size":0,"/vaddr":6443325376,"@id":"api-ms-win-core-util-l1-1-0_NULL_THUNK_DATA"}

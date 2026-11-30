@@ -15,7 +15,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":232576,"/size":272,"@id":"DXGIInitializeDevMode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":702764,"/size":208,"@id":"SdbGetPathCustomSdb"}
 {"/cfg_edges":[],"/instructions":[],"/rva":441240,"/size":12,"@id":"__C_specific_handler_noexcept"}
-{"/cfg_edges":[],"/instructions":[],"/rva":821828,"/size":12,"@id":"`CDXGIBaseAdapter::CDXGIBaseAdapter'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":829641,"/size":12,"@id":"`CSourceBitsDIBSection::CSourceBitsDIBSection'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":828727,"/size":77,"@id":"`wil::details::ResultFromCaughtException_CppWinRt'::`1'::catch$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":830211,"/size":12,"@id":"`winrt::Windows::Foundation::AsyncActionCompletedHandler::AsyncActionCompletedHandler<<lambda_dc4921c5914f1dac0ac69065375e73ef> >'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":822052,"/size":12,"@id":"`CDXGIBaseAdapter::CDXGIBaseAdapter'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":829865,"/size":12,"@id":"`CSourceBitsDIBSection::CSourceBitsDIBSection'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":828951,"/size":77,"@id":"`wil::details::ResultFromCaughtException_CppWinRt'::`1'::catch$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":830435,"/size":12,"@id":"`winrt::Windows::Foundation::AsyncActionCompletedHandler::AsyncActionCompletedHandler<<lambda_dc4921c5914f1dac0ac69065375e73ef> >'::`1'::dtor$0"}

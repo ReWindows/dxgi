@@ -17,9 +17,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":682336,"/size":52,"@id":"Feature_CompatPreallocatedVelocity55922076__private_IsEnabledDeviceUsageNoInline"}
 {"/cfg_edges":[],"/instructions":[],"/rva":456856,"/size":12,"@id":"ReleaseSRWLockExclusive"}
 {"/cfg_edges":[],"/instructions":[],"/rva":705040,"/size":384,"@id":"SdbpGetPathCustomSdbPreRS3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":822186,"/size":30,"@id":"`ATL::CComObject<CDXGIFactory>::CreateInstance'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":829803,"/size":43,"@id":"`CDXGIOutput::FindClosestMatchingModeFromDesktop'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":820910,"/size":12,"@id":"`CDXGISwapChain::CreateEffectsD3D12DeviceAndQueue'::`1'::dtor$8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":823967,"/size":12,"@id":"`CDXGISwapChain::SetFullscreenState'::`1'::dtor$4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":827504,"/size":23,"@id":"`dllmain_crt_process_attach'::`1'::fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":835288,"/size":12,"@id":"`std::map<std::basic_string<char,std::char_traits<char>,std::allocator<char> >,std::vector<unsigned long,std::allocator<unsigned long> >,std::less<std::basic_string<char,std::char_traits<char>,std::allocator<char> > >,std::allocator<std::pair<std::basic_string<char,std::char_traits<char>,std::allocator<char> > const ,std::vector<unsigned long,std::allocator<unsigned long> > > > >::_Try_emplace<std::basic_string<char,std::char_traits<char>,std::allocator<char> > const &>'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":822410,"/size":30,"@id":"`ATL::CComObject<CDXGIFactory>::CreateInstance'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":830027,"/size":43,"@id":"`CDXGIOutput::FindClosestMatchingModeFromDesktop'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":821134,"/size":12,"@id":"`CDXGISwapChain::CreateEffectsD3D12DeviceAndQueue'::`1'::dtor$8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":824191,"/size":12,"@id":"`CDXGISwapChain::SetFullscreenState'::`1'::dtor$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":827728,"/size":23,"@id":"`dllmain_crt_process_attach'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":835512,"/size":12,"@id":"`std::map<std::basic_string<char,std::char_traits<char>,std::allocator<char> >,std::vector<unsigned long,std::allocator<unsigned long> >,std::less<std::basic_string<char,std::char_traits<char>,std::allocator<char> > >,std::allocator<std::pair<std::basic_string<char,std::char_traits<char>,std::allocator<char> > const ,std::vector<unsigned long,std::allocator<unsigned long> > > > >::_Try_emplace<std::basic_string<char,std::char_traits<char>,std::allocator<char> > const &>'::`1'::dtor$2"}

@@ -11,4 +11,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":694336,"/size":192,"@id":"SdbpIsSdbCapabilityPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":461240,"/size":139,"@id":"__imp_load_QueryFinalGPUPreferenceDecision"}
 {"/cfg_edges":[],"/instructions":[],"/rva":440770,"/size":12,"@id":"_initterm_e"}
-{"/cfg_edges":[],"/instructions":[],"/rva":822949,"/size":19,"@id":"`CLazyModule::CLazyModule'::`1'::dtor$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":823173,"/size":19,"@id":"`CLazyModule::CLazyModule'::`1'::dtor$4"}

@@ -7,5 +7,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":390672,"/size":16,"@id":"?UCAddUse@?$CUseCountedObject@VCD3D12Fence@@@@UEAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":508852,"/size":68,"@id":"?linearToGamma@@YAMM@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":457961,"/size":139,"@id":"__imp_load_D3DKMTSetProperties"}
-{"/cfg_edges":[],"/instructions":[],"/rva":818401,"/size":47,"@id":"`CDXGISwapChain::CreateBuffers'::`1'::catch$8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":823176,"/size":12,"@id":"`CDXGISwapChain::GetContainingOutputImpl'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":818625,"/size":47,"@id":"`CDXGISwapChain::CreateBuffers'::`1'::catch$8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":823400,"/size":12,"@id":"`CDXGISwapChain::GetContainingOutputImpl'::`1'::dtor$3"}

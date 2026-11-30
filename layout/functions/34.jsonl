@@ -13,11 +13,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":565024,"/size":32,"@id":"?find_inspectable@?$implements@Upromise_type@?$coroutine_traits@UIAsyncAction@Foundation@Windows@winrt@@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@experimental@std@@UIAsyncAction@Foundation@Windows@winrt@@UIAsyncInfo@678@@winrt@@UEBAPEAUtype@?$abi@UIInspectable@Foundation@Windows@winrt@@X@impl@2@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":485196,"/size":132,"@id":"?push_back@?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@QEAAX$$QEAUSOutputDesc@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":566948,"/size":168,"@id":"?query_interface@implements_delegate_base@impl@winrt@@QEAAIAEBUguid@3@PEAPEAXPEAUtype@?$abi@UIUnknown@Foundation@Windows@winrt@@X@23@0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":789520,"/size":172,"@id":"AslpParsePattern"}
+{"/cfg_edges":[],"/instructions":[],"/rva":789592,"/size":172,"@id":"AslpParsePattern"}
 {"/cfg_edges":[],"/instructions":[],"/rva":43464,"/size":195,"@id":"CDXGISwapChain::WithChildDevice<IUnknown *,<lambda_2b7f275a70c4f14d647b475750b688b8> >"}
 {"/cfg_edges":[],"/instructions":[],"/rva":682316,"/size":20,"@id":"Feature_CompatPreallocatedVelocity55922075__private_IsEnabledFallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":691728,"/size":160,"@id":"SdbpCheckSdbCapability"}
 {"/cfg_edges":[],"/instructions":[],"/rva":455416,"/size":18,"@id":"__imp_load_GetWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":436812,"/size":28,"@id":"__scrt_dllmain_crt_thread_detach"}
-{"/cfg_edges":[],"/instructions":[],"/rva":834087,"/size":12,"@id":"`wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::ensure_current_apartment_variables'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":834311,"/size":12,"@id":"`wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::ensure_current_apartment_variables'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":363168,"/size":32,"@id":"wil::details::`dynamic initializer for 'g_enabledStateManager''"}

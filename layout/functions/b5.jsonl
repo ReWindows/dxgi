@@ -7,4 +7,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":151908,"/size":108,"@id":"McTemplateU0pp_EtwEventWriteTransfer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":697556,"/size":200,"@id":"RtlStringCchCatNW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":456090,"/size":18,"@id":"__imp_load_EmptyClipboard"}
-{"/cfg_edges":[],"/instructions":[],"/rva":824780,"/size":19,"@id":"`CDXGISwapChain::HybridInfo::HybridInfo'::`1'::dtor$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":825004,"/size":19,"@id":"`CDXGISwapChain::HybridInfo::HybridInfo'::`1'::dtor$4"}

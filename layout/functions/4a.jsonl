@@ -10,8 +10,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":637288,"/size":980,"@id":"?save_nothrow@tson@@YAXAEAVoutput_archive@1@AEAUtest_flag@tip2@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":460468,"/size":18,"@id":"__imp_load_DCompositionGetStatistics"}
 {"/cfg_edges":[],"/instructions":[],"/rva":461011,"/size":139,"@id":"__imp_load_WriteUserGlobalSetting"}
-{"/cfg_edges":[],"/instructions":[],"/rva":826911,"/size":19,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$12"}
-{"/cfg_edges":[],"/instructions":[],"/rva":827090,"/size":30,"@id":"`CDXGIAdapter::RegisterVideoMemoryBudgetChangeNotificationEvent'::`1'::catch$6"}
-{"/cfg_edges":[],"/instructions":[],"/rva":820964,"/size":46,"@id":"`CDXGIFactory::CreateIndirectSwapChainImpl'::`1'::catch$10"}
-{"/cfg_edges":[],"/instructions":[],"/rva":824222,"/size":12,"@id":"`CDelegatingUseCountedObject<CD3D12Resource>::CDelegatingUseCountedObject<CD3D12Resource>'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":827135,"/size":19,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$12"}
+{"/cfg_edges":[],"/instructions":[],"/rva":827314,"/size":30,"@id":"`CDXGIAdapter::RegisterVideoMemoryBudgetChangeNotificationEvent'::`1'::catch$6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":821188,"/size":46,"@id":"`CDXGIFactory::CreateIndirectSwapChainImpl'::`1'::catch$10"}
+{"/cfg_edges":[],"/instructions":[],"/rva":824446,"/size":12,"@id":"`CDelegatingUseCountedObject<CD3D12Resource>::CDelegatingUseCountedObject<CD3D12Resource>'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":333696,"/size":12,"@id":"`dynamic atexit destructor for 'CPaperWhiteBrightnessListener::s_Singleton''"}

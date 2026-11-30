@@ -10,12 +10,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":549152,"/size":80,"@id":"?Release@?$implements_delegate@UAsyncActionCompletedHandler@Foundation@Windows@winrt@@V<lambda_dc4921c5914f1dac0ac69065375e73ef>@@@impl@winrt@@UEAAIXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":174036,"/size":108,"@id":"?RemoveObjectFromDebug@?$CLockedIndirectFactoryChild@VCDXGIAdapter@@@@IEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":364752,"/size":16,"@id":"?RetireUsage@CDXGIBaseAdapter@@UEAAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":786024,"/size":2824,"@id":"AslPathWildcardFindNext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":786096,"/size":2824,"@id":"AslPathWildcardFindNext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":705696,"/size":192,"@id":"SdbpGetPathSystem"}
 {"/cfg_edges":[],"/instructions":[],"/rva":459977,"/size":18,"@id":"__imp_load_D3DKMTSetVidPnSourceHwProtection"}
 {"/cfg_edges":[],"/instructions":[],"/rva":456700,"/size":18,"@id":"__imp_load_GetProcessDpiAwarenessInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":825881,"/size":12,"@id":"`CD3D12Device::GetAdapterKernelHandle'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":823379,"/size":12,"@id":"`CDXGIAdapter::RegisterHardwareContentProtectionTeardownStatusEvent'::`1'::dtor$4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":821810,"/size":12,"@id":"`CDXGIAdapter::SetOrdinalAndTakeRef'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":826105,"/size":12,"@id":"`CD3D12Device::GetAdapterKernelHandle'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":823603,"/size":12,"@id":"`CDXGIAdapter::RegisterHardwareContentProtectionTeardownStatusEvent'::`1'::dtor$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":822034,"/size":12,"@id":"`CDXGIAdapter::SetOrdinalAndTakeRef'::`1'::dtor$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":445472,"/size":118,"@id":"detour_is_imported"}
 {"/cfg_edges":[],"/instructions":[],"/rva":696644,"/size":136,"@id":"wil_details_FeatureReporting_ReportUsageToService"}

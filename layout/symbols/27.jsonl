@@ -24,16 +24,16 @@
 {"/rva":608964,"/size":232,"/vaddr":6443059908,"@id":"?query_interface_common@?$root_implements@UApartmentObserver@?1??ensure_current_apartment_variables@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@QEAAPEAUapartment_variable_storage@345@XZ@UIApartmentShutdown@@@impl@winrt@@AEAAHAEBUguid@3@PEAPEAX@Z"}
 {"/rva":279096,"/size":56,"/vaddr":6442730040,"@id":"AslLogCallPrintf"}
 {"/rva":871464,"/size":0,"/vaddr":6443322408,"@id":"Feature_CompatPreallocatedVelocity55922068__private_requiresFeatures"}
-{"/rva":1074064,"/size":0,"/vaddr":6443525008,"@id":"Feature_IdSwapChainUserModeSync__descriptor"}
+{"/rva":1074192,"/size":0,"/vaddr":6443525136,"@id":"Feature_IdSwapChainUserModeSync__descriptor"}
 {"/rva":1120968,"/size":0,"/vaddr":6443571912,"@id":"Feature_Standalone_26_05_NonSec__private_featureState"}
 {"/procedure_size":5,"/rva":398144,"/size":5,"/vaddr":6442849088,"@id":"MakeScopeExit<<lambda_071a04d8bb0df081b0465a6044f50b74> >"}
-{"/rva":797016,"/size":516,"/vaddr":6443247960,"@id":"RtlFileMapMapView"}
+{"/rva":797088,"/size":516,"/vaddr":6443248032,"@id":"RtlFileMapMapView"}
 {"/rva":906520,"/size":0,"/vaddr":6443357464,"@id":"WKPDID_D3DDebugObjectNameW"}
 {"/rva":1164640,"/size":0,"/vaddr":6443615584,"@id":"__imp_CallNextHookEx"}
 {"/rva":1164208,"/size":0,"/vaddr":6443615152,"@id":"__imp_CreateCompatibleBitmap"}
 {"/rva":875176,"/size":0,"/vaddr":6443326120,"@id":"__imp_InitializeAcl"}
 {"/rva":873840,"/size":0,"/vaddr":6443324784,"@id":"__imp_RegCloseKey"}
 {"/rva":875376,"/size":0,"/vaddr":6443326320,"@id":"__imp_RtlAppendUnicodeStringToString"}
-{"/procedure_size":12,"/rva":824295,"/size":12,"/vaddr":6443275239,"@id":"`CDXGIFactory::FinalRelease'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":819641,"/size":12,"/vaddr":6443270585,"@id":"`CDXGITelemetryHelper::LogCreateSwapChainEvent_Worker'::`1'::dtor$1"}
-{"/procedure_size":12,"/rva":831215,"/size":12,"/vaddr":6443282159,"@id":"`CModule::IsSystemOrNonGameProcess'::`1'::dtor$8"}
+{"/procedure_size":12,"/rva":824519,"/size":12,"/vaddr":6443275463,"@id":"`CDXGIFactory::FinalRelease'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":819865,"/size":12,"/vaddr":6443270809,"@id":"`CDXGITelemetryHelper::LogCreateSwapChainEvent_Worker'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":831439,"/size":12,"/vaddr":6443282383,"@id":"`CModule::IsSystemOrNonGameProcess'::`1'::dtor$8"}

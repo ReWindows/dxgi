@@ -11,7 +11,7 @@
 {"/rva":922344,"/size":0,"/vaddr":6443373288,"@id":"??_C@_08IIGCJEJO@R16_UINT@"}
 {"/rva":895192,"/size":0,"/vaddr":6443346136,"@id":"??_C@_0CE@DDGNOCPD@D3DKMTSetDisplayPrivateDriverFo@"}
 {"/rva":913056,"/size":0,"/vaddr":6443364000,"@id":"??_C@_0CG@DHBILLJF@LoadEffects?3?5?$CFd?5effects?5in?5modu@"}
-{"/rva":1000960,"/size":0,"/vaddr":6443451904,"@id":"??_C@_0CJ@MOEHCPEM@AslpFileQuery16BitModuleName?5fa@"}
+{"/rva":1001088,"/size":0,"/vaddr":6443452032,"@id":"??_C@_0CJ@MOEHCPEM@AslpFileQuery16BitModuleName?5fa@"}
 {"/rva":891424,"/size":0,"/vaddr":6443342368,"@id":"??_C@_0EH@HLLGLIIB@SdbpGetStringTableItemFromStrin@"}
 {"/rva":923048,"/size":0,"/vaddr":6443373992,"@id":"??_C@_0P@KNPHNOKH@BC7_UNORM_SRGB@"}
 {"/rva":648416,"/size":64,"/vaddr":6443099360,"@id":"??_G?$CComObject@VCDXGILightweightDevice@@@ATL@@UEAAPEAXI@Z"}
@@ -21,4 +21,4 @@
 {"/rva":263892,"/size":316,"/vaddr":6442714836,"@id":"?SubscribeUnderLock@SubscriptionList@details_abi@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z"}
 {"/rva":565056,"/size":96,"/vaddr":6443016000,"@id":"?find_interface@?$implements@Upromise_type@?$coroutine_traits@UIAsyncAction@Foundation@Windows@winrt@@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@experimental@std@@UIAsyncAction@Foundation@Windows@winrt@@UIAsyncInfo@678@@winrt@@UEBAPEAXAEBUguid@2@@Z"}
 {"/rva":452980,"/size":205,"/vaddr":6442903924,"@id":"IsGetProcessUIContextInformationPresent"}
-{"/procedure_size":12,"/rva":815968,"/size":12,"/vaddr":6443266912,"@id":"`CDXGISwapChain::PrepareWindowedBltPresent'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":816192,"/size":12,"/vaddr":6443267136,"@id":"`CDXGISwapChain::PrepareWindowedBltPresent'::`1'::dtor$0"}

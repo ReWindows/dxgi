@@ -8,11 +8,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":561628,"/size":88,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_AutoSR_Telemetry2606@@@details@wil@@QEAA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":565608,"/size":72,"@id":"?get_current_apartment_variable_storage@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@SAPEAUapartment_variable_storage@123@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":636976,"/size":60,"@id":"?reserve@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":799328,"/size":232,"@id":"AslpFileGet16BitModuleName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":799400,"/size":232,"@id":"AslpFileGet16BitModuleName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":419056,"/size":20,"@id":"Feature_SdbValidateRootTagsOnOpen__private_IsEnabledFallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":706828,"/size":704,"@id":"SdbpCheckAllAttributes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":685536,"/size":432,"@id":"SdbpCheckMatchingDir"}
 {"/cfg_edges":[],"/instructions":[],"/rva":452751,"/size":18,"@id":"__imp_load_DisplayConfigGetDeviceInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":455704,"/size":18,"@id":"__imp_load_SetPropW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":835690,"/size":12,"@id":"`CPaperWhiteBrightnessListener::RegisterCallback'::`1'::dtor$6"}
-{"/cfg_edges":[],"/instructions":[],"/rva":830802,"/size":12,"@id":"`FindPackagePathAndInfo'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":835914,"/size":12,"@id":"`CPaperWhiteBrightnessListener::RegisterCallback'::`1'::dtor$6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":831026,"/size":12,"@id":"`FindPackagePathAndInfo'::`1'::dtor$1"}

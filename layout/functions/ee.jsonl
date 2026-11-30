@@ -9,4 +9,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":419228,"/size":188,"@id":"AslpFileGetExeWrapperAttribute"}
 {"/cfg_edges":[],"/instructions":[],"/rva":441228,"/size":12,"@id":"__current_exception_context"}
 {"/cfg_edges":[],"/instructions":[],"/rva":461204,"/size":18,"@id":"__imp_load_QueryDirectXDatabase"}
-{"/cfg_edges":[],"/instructions":[],"/rva":827974,"/size":63,"@id":"`wil::details::RecognizeCaughtExceptionFromCallback'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":828198,"/size":63,"@id":"`wil::details::RecognizeCaughtExceptionFromCallback'::`1'::catch$0"}

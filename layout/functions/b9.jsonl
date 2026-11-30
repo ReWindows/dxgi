@@ -19,8 +19,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":264484,"/size":48,"@id":"?ensure@heap_buffer@details_abi@wil@@QEAA_N_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":419004,"/size":52,"@id":"Feature_SdbValidateRootTagsOnOpen__private_IsEnabledDeviceUsageNoInline"}
 {"/cfg_edges":[],"/instructions":[],"/rva":641380,"/size":220,"@id":"McTemplateU0pqtpppuq_EtwEventWriteTransfer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":812520,"/size":100,"@id":"RtlStringCbLengthW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":812744,"/size":100,"@id":"RtlStringCbLengthW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":686656,"/size":300,"@id":"SdbpCheckMatchingRegistry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":705424,"/size":272,"@id":"SdbpGetPathMergeSource"}
-{"/cfg_edges":[],"/instructions":[],"/rva":825326,"/size":40,"@id":"`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC>'::`1'::catch$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":825550,"/size":40,"@id":"`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC>'::`1'::catch$3"}
 {"/cfg_edges":[],"/instructions":[],"/rva":256672,"/size":41,"@id":"wil::details::`dynamic atexit destructor for 'g_enabledStateManager''"}

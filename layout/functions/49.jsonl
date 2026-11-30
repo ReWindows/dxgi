@@ -5,13 +5,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":672080,"/size":16,"@id":"?QueryInterface@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":601152,"/size":32,"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@WBAA@EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":335040,"/size":1316,"@id":"?Render@CRenderPassQuad@RenderPassDx12@@QEAAJPEAUID3D12CommandQueue@@PEAUID3D12Resource@@II1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":812264,"/size":72,"@id":"AslpMemorySpanCheckBounds"}
+{"/cfg_edges":[],"/instructions":[],"/rva":812488,"/size":72,"@id":"AslpMemorySpanCheckBounds"}
 {"/cfg_edges":[],"/instructions":[],"/rva":682552,"/size":52,"@id":"Feature_MissingMatcherBehaviorIgnoreAndDoNotCache__private_IsEnabledDeviceUsageNoInline"}
 {"/cfg_edges":[],"/instructions":[],"/rva":693484,"/size":504,"@id":"SdbpGetVelocityState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":821664,"/size":40,"@id":"`CDXGIAdapter::EnumOutputsImpl'::`1'::catch$5"}
-{"/cfg_edges":[],"/instructions":[],"/rva":833625,"/size":12,"@id":"`CDXGIFactory::OnPrintScreen'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":825165,"/size":12,"@id":"`CDXGISwapChain::CreateProxyFlipHelper'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":830850,"/size":12,"@id":"`GetCompatString'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":832356,"/size":158,"@id":"`winrt::to_hresult'::`1'::catch$16"}
+{"/cfg_edges":[],"/instructions":[],"/rva":821888,"/size":40,"@id":"`CDXGIAdapter::EnumOutputsImpl'::`1'::catch$5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":833849,"/size":12,"@id":"`CDXGIFactory::OnPrintScreen'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":825389,"/size":12,"@id":"`CDXGISwapChain::CreateProxyFlipHelper'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":831074,"/size":12,"@id":"`GetCompatString'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":832580,"/size":158,"@id":"`winrt::to_hresult'::`1'::catch$16"}
 {"/cfg_edges":[],"/instructions":[],"/rva":386176,"/size":44,"@id":"wil::details::`dynamic initializer for 'g_header_init_WilInitialize_CppWinRT''"}
 {"/cfg_edges":[],"/instructions":[],"/rva":735808,"/size":9,"@id":"wistd::__function::__func<<lambda_48a931fcc893f118b9e5b9b355fe0f6a>,void __cdecl(void)>::operator()"}

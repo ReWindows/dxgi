@@ -5,9 +5,9 @@
 {"/rva":415124,"/size":0,"/vaddr":6442866068,"@id":"??4?$unique_refcntptr@UID3D11SamplerState@@$0A@@@QEAAPEAUID3D11SamplerState@@PEAU1@@Z"}
 {"/rva":887224,"/size":0,"/vaddr":6443338168,"@id":"??_C@_0BO@ELPFNPMC@D3DKMTGetSetSwapChainMetadata@"}
 {"/rva":893936,"/size":0,"/vaddr":6443344880,"@id":"??_C@_0CJ@KHNLDFLN@D3DKMTSignalSynchronizationObje@"}
-{"/rva":997456,"/size":0,"/vaddr":6443448400,"@id":"??_C@_0CK@CHCIOBLK@AslpFileGetChecksumAttributes?5f@"}
-{"/rva":997080,"/size":0,"/vaddr":6443448024,"@id":"??_C@_0CP@DAOJOCEB@AslpFileGetFileKindDetailAttrib@"}
-{"/rva":993568,"/size":0,"/vaddr":6443444512,"@id":"??_C@_0EC@GIBODBFB@AslpPathWildcardAllocMatchNode?5@"}
+{"/rva":997360,"/size":0,"/vaddr":6443448304,"@id":"??_C@_0CK@CHCIOBLK@AslpFileGetChecksumAttributes?5f@"}
+{"/rva":997216,"/size":0,"/vaddr":6443448160,"@id":"??_C@_0CP@DAOJOCEB@AslpFileGetFileKindDetailAttrib@"}
+{"/rva":993584,"/size":0,"/vaddr":6443444528,"@id":"??_C@_0EC@GIBODBFB@AslpPathWildcardAllocMatchNode?5@"}
 {"/rva":898848,"/size":0,"/vaddr":6443349792,"@id":"??_C@_0O@BKMDNGIM@WilStaging_02@"}
 {"/rva":199984,"/size":484,"/vaddr":6442650928,"@id":"?GetContainedOutputHwnd@@YAJPEAUHWND__@@AEBV?$CComPtr@VCDXGIFactory@@@ATL@@PEAVCDXGIAdapter@@PEAPEAUIDXGIOutput@@@Z"}
 {"/rva":620256,"/size":84,"/vaddr":6443071200,"@id":"?GetCoreWindow@CDXGISwapChain@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
@@ -33,12 +33,12 @@
 {"/rva":1108432,"/size":0,"/vaddr":6443559376,"@id":"Feature_SingleAdapterHybridMode__private_lastUsedTickCount"}
 {"/procedure_size":109,"/rva":425900,"/size":109,"/vaddr":6442876844,"@id":"FindIndex<SOutputDesc,<lambda_f33ae70e9103600496a5f1a80dfa3201> >"}
 {"/rva":920360,"/size":0,"/vaddr":6443371304,"@id":"_GUID_0b6c8dc4_c193_42ea_839c_ed9a2ca408a1"}
-{"/rva":1086632,"/size":0,"/vaddr":6443537576,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-psapi-l1-1-0"}
+{"/rva":1086824,"/size":0,"/vaddr":6443537768,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-psapi-l1-1-0"}
 {"/rva":874552,"/size":0,"/vaddr":6443325496,"@id":"__imp__register_onexit_function"}
-{"/procedure_size":43,"/rva":826111,"/size":43,"/vaddr":6443277055,"@id":"`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC1>'::`1'::catch$4"}
-{"/procedure_size":16,"/rva":824546,"/size":16,"/vaddr":6443275490,"@id":"`std::_Hash<std::_Umap_traits<SGuid,CPrivateData,std::_Uhash_compare<SGuid,std::hash<SGuid>,std::equal_to<SGuid> >,std::allocator<std::pair<SGuid const ,CPrivateData> >,0> >::_Hash<std::_Umap_traits<SGuid,CPrivateData,std::_Uhash_compare<SGuid,std::hash<SGuid>,std::equal_to<SGuid> >,std::allocator<std::pair<SGuid const ,CPrivateData> >,0> >'::`1'::dtor$0"}
-{"/procedure_size":16,"/rva":826043,"/size":16,"/vaddr":6443276987,"@id":"`wil::object_without_destructor_on_shutdown<std::unordered_map<unsigned __int64,wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::apartment_variable_storage,std::hash<unsigned __int64>,std::equal_to<unsigned __int64>,std::allocator<std::pair<unsigned __int64 const ,wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::apartment_variable_storage> > > >::object_without_destructor_on_shutdown<std::unordered_map<unsigned __int64,wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::apartment_variable_storage,std::hash<unsigned __int64>,std::equal_to<unsigned __int64>,std::allocator<std::pair<unsigned __int64 const ,wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::apartment_variable_storage> > > >'::`1'::dtor$1"}
+{"/procedure_size":43,"/rva":826335,"/size":43,"/vaddr":6443277279,"@id":"`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC1>'::`1'::catch$4"}
+{"/procedure_size":16,"/rva":824770,"/size":16,"/vaddr":6443275714,"@id":"`std::_Hash<std::_Umap_traits<SGuid,CPrivateData,std::_Uhash_compare<SGuid,std::hash<SGuid>,std::equal_to<SGuid> >,std::allocator<std::pair<SGuid const ,CPrivateData> >,0> >::_Hash<std::_Umap_traits<SGuid,CPrivateData,std::_Uhash_compare<SGuid,std::hash<SGuid>,std::equal_to<SGuid> >,std::allocator<std::pair<SGuid const ,CPrivateData> >,0> >'::`1'::dtor$0"}
+{"/procedure_size":16,"/rva":826267,"/size":16,"/vaddr":6443277211,"@id":"`wil::object_without_destructor_on_shutdown<std::unordered_map<unsigned __int64,wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::apartment_variable_storage,std::hash<unsigned __int64>,std::equal_to<unsigned __int64>,std::allocator<std::pair<unsigned __int64 const ,wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::apartment_variable_storage> > > >::object_without_destructor_on_shutdown<std::unordered_map<unsigned __int64,wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::apartment_variable_storage,std::hash<unsigned __int64>,std::equal_to<unsigned __int64>,std::allocator<std::pair<unsigned __int64 const ,wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::apartment_variable_storage> > > >'::`1'::dtor$1"}
 {"/rva":1108080,"/size":0,"/vaddr":6443559024,"@id":"g_pfnResultLoggingCallback"}
 {"/procedure_size":28,"/rva":578236,"/size":28,"/vaddr":6443029180,"@id":"std::unique_ptr<std::tuple<<lambda_90af1088b8d25291c5793fec8f4e12c6> >,std::default_delete<std::tuple<<lambda_90af1088b8d25291c5793fec8f4e12c6> > > >::~unique_ptr<std::tuple<<lambda_90af1088b8d25291c5793fec8f4e12c6> >,std::default_delete<std::tuple<<lambda_90af1088b8d25291c5793fec8f4e12c6> > > >"}
 {"/rva":873776,"/size":0,"/vaddr":6443324720,"@id":"api-ms-win-core-processthreads-l1-1-1_NULL_THUNK_DATA"}
-{"/rva":1078664,"/size":0,"/vaddr":6443529608,"@id":"api-ms-win-rtcore-ntuser-synch-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":1078848,"/size":0,"/vaddr":6443529792,"@id":"api-ms-win-rtcore-ntuser-synch-l1-1-0_NULL_THUNK_DATA_DLN"}

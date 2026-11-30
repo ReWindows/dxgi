@@ -15,5 +15,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":636944,"/size":32,"@id":"?reason_string@details@tip2@@YAPEBDPEBD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":447600,"/size":192,"@id":"DetourTransactionBegin"}
 {"/cfg_edges":[],"/instructions":[],"/rva":455434,"/size":18,"@id":"__imp_load_IsWindowVisible"}
-{"/cfg_edges":[],"/instructions":[],"/rva":825147,"/size":12,"@id":"`CDXGISwapChain::CreateWindowedProxyWorker'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":825371,"/size":12,"@id":"`CDXGISwapChain::CreateWindowedProxyWorker'::`1'::dtor$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":612824,"/size":34,"@id":"`CDXGISwapChain::GetSourceSize'::`2'::SAPIETWHelper::~SAPIETWHelper"}

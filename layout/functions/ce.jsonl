@@ -10,7 +10,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":152576,"/size":32,"@id":"?QueryInterface@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":262400,"/size":68,"@id":"?RtlDllShutdownInProgress@details@wil@@YAEXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":645424,"/size":128,"@id":"?UnregisterHardwareContentProtectionTeardownStatus@CDXGIAdapter@@UEAAXK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":802396,"/size":424,"@id":"AslpFileGetHeaderAttributesNE"}
-{"/cfg_edges":[],"/instructions":[],"/rva":835093,"/size":40,"@id":"`CD3D12Device::OpenFence'::`1'::catch$6"}
-{"/cfg_edges":[],"/instructions":[],"/rva":830055,"/size":12,"@id":"`CDXGIOutput::GetDisplaySurfaceDataForDIB'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":827558,"/size":20,"@id":"`dllmain_crt_process_detach'::`1'::fin$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":802468,"/size":424,"@id":"AslpFileGetHeaderAttributesNE"}
+{"/cfg_edges":[],"/instructions":[],"/rva":835317,"/size":40,"@id":"`CD3D12Device::OpenFence'::`1'::catch$6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":830279,"/size":12,"@id":"`CDXGIOutput::GetDisplaySurfaceDataForDIB'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":827782,"/size":20,"@id":"`dllmain_crt_process_detach'::`1'::fin$1"}

@@ -3,6 +3,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":520548,"/size":12,"@id":"??1hresult_access_denied@winrt@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":614080,"/size":60,"@id":"??_E?$TComObject@VCD3D12Device@@@@UEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":677656,"/size":128,"@id":"?RegDWORD@@YA_NPEAUHKEY__@@PEBDPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":793620,"/size":80,"@id":"AslRegistryOpenKey_UStr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":793692,"/size":80,"@id":"AslRegistryOpenKey_UStr"}
 {"/cfg_edges":[],"/instructions":[],"/rva":130984,"/size":108,"@id":"ScopeExit<<lambda_79ce777087515479c6e1a642acdc8fa0> >::~ScopeExit<<lambda_79ce777087515479c6e1a642acdc8fa0> >"}
-{"/cfg_edges":[],"/instructions":[],"/rva":818675,"/size":12,"@id":"`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::dtor$8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":818899,"/size":12,"@id":"`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::dtor$8"}

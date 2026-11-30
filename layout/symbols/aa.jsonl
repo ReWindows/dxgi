@@ -26,11 +26,11 @@
 {"/rva":681328,"/size":52,"/vaddr":6443132272,"@id":"Feature_CompatPreallocatedVelocity55922061__private_IsEnabledDeviceUsageNoInline"}
 {"/rva":1121232,"/size":0,"/vaddr":6443572176,"@id":"Feature_TestLoc02__private_featureState"}
 {"/rva":873408,"/size":0,"/vaddr":6443324352,"@id":"__imp_InterlockedPushEntrySList"}
-{"/procedure_size":16,"/rva":826695,"/size":16,"/vaddr":6443277639,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$3"}
-{"/procedure_size":12,"/rva":816727,"/size":12,"/vaddr":6443267671,"@id":"`CDXGIFactory::OnAltEnter'::`1'::dtor$1"}
-{"/procedure_size":12,"/rva":815459,"/size":12,"/vaddr":6443266403,"@id":"`CDXGISwapChain::SetupIndirectSwapChain'::`1'::dtor$1"}
-{"/procedure_size":12,"/rva":831197,"/size":12,"/vaddr":6443282141,"@id":"`CModule::IsSystemOrNonGameProcess'::`1'::dtor$6"}
-{"/procedure_size":43,"/rva":832146,"/size":43,"/vaddr":6443283090,"@id":"`winrt::to_hresult'::`1'::catch$14"}
+{"/procedure_size":16,"/rva":826919,"/size":16,"/vaddr":6443277863,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$3"}
+{"/procedure_size":12,"/rva":816951,"/size":12,"/vaddr":6443267895,"@id":"`CDXGIFactory::OnAltEnter'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":815683,"/size":12,"/vaddr":6443266627,"@id":"`CDXGISwapChain::SetupIndirectSwapChain'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":831421,"/size":12,"/vaddr":6443282365,"@id":"`CModule::IsSystemOrNonGameProcess'::`1'::dtor$6"}
+{"/procedure_size":43,"/rva":832370,"/size":43,"/vaddr":6443283314,"@id":"`winrt::to_hresult'::`1'::catch$14"}
 {"/rva":1108048,"/size":0,"/vaddr":6443558992,"@id":"g_wil_details_pfnRtlUnregisterFeatureConfigurationChangeNotification"}
 {"/rva":441192,"/size":12,"/vaddr":6442892136,"@id":"memcpy"}
 {"/rva":397192,"/size":248,"/vaddr":6442848136,"@id":"wil_details_FeatureReporting_IncrementUsageInCache"}

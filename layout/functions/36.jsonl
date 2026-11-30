@@ -9,6 +9,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":697968,"/size":272,"@id":"SdbGetDatabaseID"}
 {"/cfg_edges":[],"/instructions":[],"/rva":437444,"/size":48,"@id":"__scrt_uninitialize_crt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":435312,"/size":16,"@id":"__std_search_1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":818001,"/size":12,"@id":"`CDXGISwapChain::BindToDwm'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":818932,"/size":60,"@id":"`CDXGISwapChain::ScenarioResizeTarget'::`1'::catch$26"}
+{"/cfg_edges":[],"/instructions":[],"/rva":818225,"/size":12,"@id":"`CDXGISwapChain::BindToDwm'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":819156,"/size":60,"@id":"`CDXGISwapChain::ScenarioResizeTarget'::`1'::catch$26"}
 {"/cfg_edges":[],"/instructions":[],"/rva":440540,"/size":143,"@id":"capture_previous_context"}

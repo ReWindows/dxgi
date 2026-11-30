@@ -15,7 +15,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":240484,"/size":172,"@id":"McTemplateU0ptttq_EtwEventWriteTransfer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":452468,"/size":18,"@id":"__imp_load_IsRectEmpty"}
 {"/cfg_edges":[],"/instructions":[],"/rva":440866,"/size":12,"@id":"__stdio_common_vsprintf_s"}
-{"/cfg_edges":[],"/instructions":[],"/rva":834807,"/size":46,"@id":"`CD3D12Device::CreateSurfaceInternalExtended'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":817406,"/size":57,"@id":"`CDXGIFactory::ApplicationPresentationModeImpl'::`1'::catch$3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":817965,"/size":12,"@id":"`CDXGISwapChain::InitializeSwapChainBuffers'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":831972,"/size":16,"@id":"`wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::clear_all_apartments_async'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":835031,"/size":46,"@id":"`CD3D12Device::CreateSurfaceInternalExtended'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":817630,"/size":57,"@id":"`CDXGIFactory::ApplicationPresentationModeImpl'::`1'::catch$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":818189,"/size":12,"@id":"`CDXGISwapChain::InitializeSwapChainBuffers'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":832196,"/size":16,"@id":"`wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::clear_all_apartments_async'::`1'::dtor$1"}

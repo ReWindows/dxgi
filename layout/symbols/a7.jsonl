@@ -1,7 +1,7 @@
 {"/rva":305728,"/size":0,"/vaddr":6442756672,"@id":"??$_Uninitialized_value_construct_n@V?$allocator@V?$CComPtr@UID3D11Fence@@@ATL@@@std@@@std@@YAPEAV?$CComPtr@UID3D11Fence@@@ATL@@PEAV12@_KAEAV?$allocator@V?$CComPtr@UID3D11Fence@@@ATL@@@0@@Z"}
 {"/rva":41820,"/size":0,"/vaddr":6442492764,"@id":"??1?$CComPtrBase@UILockOwner@@@ATL@@QEAA@XZ"}
 {"/rva":260920,"/size":180,"/vaddr":6442711864,"@id":"??1FeatureStateManager@details@wil@@QEAA@XZ"}
-{"/rva":1001736,"/size":0,"/vaddr":6443452680,"@id":"??_C@_0CN@BPAIAFGD@AslFileMappingGetFileKindDetail@"}
+{"/rva":1001864,"/size":0,"/vaddr":6443452808,"@id":"??_C@_0CN@BPAIAFGD@AslFileMappingGetFileKindDetail@"}
 {"/rva":712016,"/size":0,"/vaddr":6443162960,"@id":"??_E?$wnf_subscription_state@UDXGI_EFFECT_CONFIG@@@details@wil@@UEAAPEAXI@Z"}
 {"/rva":712352,"/size":16,"/vaddr":6443163296,"@id":"?AddRef@CHDRConverter@@UEAAKXZ"}
 {"/rva":196176,"/size":208,"/vaddr":6442647120,"@id":"?CompatValueOrDefault@@YA_KPEBD_K_N@Z"}
@@ -18,19 +18,19 @@
 {"/rva":682100,"/size":20,"/vaddr":6443133044,"@id":"Feature_CompatPreallocatedVelocity55922072__private_IsEnabledFallback"}
 {"/rva":692040,"/size":612,"/vaddr":6443142984,"@id":"SdbpGetMatchingTextAttributes"}
 {"/rva":945624,"/size":0,"/vaddr":6443396568,"@id":"_GUID_765a30f3_f624_4c6f_a828_ace948622445"}
-{"/rva":1077840,"/size":0,"/vaddr":6443528784,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_dx_dxdbhelper_l1_1_0_dll"}
+{"/rva":1078024,"/size":0,"/vaddr":6443528968,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_dx_dxdbhelper_l1_1_0_dll"}
 {"/rva":875072,"/size":0,"/vaddr":6443326016,"@id":"__imp_PowerSettingRegisterNotification"}
 {"/rva":875784,"/size":0,"/vaddr":6443326728,"@id":"__imp_RtlAnsiStringToUnicodeString"}
 {"/rva":460993,"/size":18,"/vaddr":6442911937,"@id":"__imp_load_WriteUserSetting"}
 {"/rva":904528,"/size":0,"/vaddr":6443355472,"@id":"__sz_api_ms_win_rtcore_ntuser_synch_l1_1_0_dll"}
 {"/rva":462212,"/size":0,"/vaddr":6442913156,"@id":"__vcrt_initialize"}
 {"/rva":441048,"/size":12,"/vaddr":6442891992,"@id":"_seh_filter_dll"}
-{"/procedure_size":33,"/rva":826961,"/size":33,"/vaddr":6443277905,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$15"}
-{"/procedure_size":40,"/rva":826263,"/size":40,"/vaddr":6443277207,"@id":"`CDXGIOutput::CheckOverlaySupport'::`1'::catch$9"}
-{"/procedure_size":12,"/rva":817186,"/size":12,"/vaddr":6443268130,"@id":"`CDXGISwapChain::PresentMultiplaneOverlayInternal'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":820820,"/size":12,"/vaddr":6443271764,"@id":"`CMTUseCountedObject<CDXGISwapChainDWMClass<CDXGISwapChainDWMLegacy> >::CMTUseCountedObject<CDXGISwapChainDWMClass<CDXGISwapChainDWMLegacy> >'::`1'::dtor$1"}
-{"/procedure_size":12,"/rva":824528,"/size":12,"/vaddr":6443275472,"@id":"`GameConfigStore::GameConfigStore'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":830868,"/size":12,"/vaddr":6443281812,"@id":"`GetExtensionProperties'::`1'::dtor$0"}
+{"/procedure_size":33,"/rva":827185,"/size":33,"/vaddr":6443278129,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$15"}
+{"/procedure_size":40,"/rva":826487,"/size":40,"/vaddr":6443277431,"@id":"`CDXGIOutput::CheckOverlaySupport'::`1'::catch$9"}
+{"/procedure_size":12,"/rva":817410,"/size":12,"/vaddr":6443268354,"@id":"`CDXGISwapChain::PresentMultiplaneOverlayInternal'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":821044,"/size":12,"/vaddr":6443271988,"@id":"`CMTUseCountedObject<CDXGISwapChainDWMClass<CDXGISwapChainDWMLegacy> >::CMTUseCountedObject<CDXGISwapChainDWMClass<CDXGISwapChainDWMLegacy> >'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":824752,"/size":12,"/vaddr":6443275696,"@id":"`GameConfigStore::GameConfigStore'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":831092,"/size":12,"/vaddr":6443282036,"@id":"`GetExtensionProperties'::`1'::dtor$0"}
 {"/rva":873368,"/size":0,"/vaddr":6443324312,"@id":"api-ms-win-core-heap-l1-1-0_NULL_THUNK_DATA"}
 {"/rva":1163768,"/size":0,"/vaddr":6443614712,"@id":"api-ms-win-rtcore-ntuser-synch-l1-1-0_NULL_THUNK_DATA_DLA"}
 {"/rva":1164664,"/size":0,"/vaddr":6443615608,"@id":"ext-ms-win-ntuser-window-l1-1-0_NULL_THUNK_DATA_DLA"}

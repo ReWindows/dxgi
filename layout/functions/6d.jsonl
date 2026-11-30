@@ -17,12 +17,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":558728,"/size":104,"@id":"?UpdateSystemPowerStatus@CModule@@QEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":372932,"/size":92,"@id":"?Validate@?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAHAAAO@@@V?$Valid@$0IIHKAAAF@@@V?$Valid@$0IAAAEAAF@@@V?$Valid@$0IIHKAACF@@@V?$Valid@$0IIHGAIHK@@@V?$Valid@$0IAAAEAAC@@@V?$Valid@$0IAAAEAAD@@@V?$Valid@$0IIHKAAAC@@@V?$Valid@$0IAAHAAFH@@@V?$Valid@$0IIHKAAAD@@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@@@SA_NI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":734360,"/size":216,"@id":"?WaitForAll@CRenderPassQuad@RenderPassDx11@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":836159,"/size":36,"@id":"AslpFileGetVersionBlock$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":836383,"/size":36,"@id":"AslpFileGetVersionBlock$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":681544,"/size":52,"@id":"Feature_CompatPreallocatedVelocity55922064__private_IsEnabledDeviceUsageNoInline"}
 {"/cfg_edges":[],"/instructions":[],"/rva":278796,"/size":160,"@id":"SdbGetTagFromTagID"}
 {"/cfg_edges":[],"/instructions":[],"/rva":461186,"/size":18,"@id":"__imp_load_QueryIsPowerSettingsForcingPowerSavingGPUPreference"}
-{"/cfg_edges":[],"/instructions":[],"/rva":819731,"/size":58,"@id":"`CDXGIFactory::CreateSwapChainImpl'::`1'::catch$19"}
-{"/cfg_edges":[],"/instructions":[],"/rva":831127,"/size":12,"@id":"`CModule::IsSystemOrNonGameProcess'::`1'::dtor$3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":827253,"/size":12,"@id":"`TComObject<CD3D12Device>::CreateInstance'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":819955,"/size":58,"@id":"`CDXGIFactory::CreateSwapChainImpl'::`1'::catch$19"}
+{"/cfg_edges":[],"/instructions":[],"/rva":831351,"/size":12,"@id":"`CModule::IsSystemOrNonGameProcess'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":827477,"/size":12,"@id":"`TComObject<CD3D12Device>::CreateInstance'::`1'::dtor$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":573228,"/size":149,"@id":"std::thread::_Start<<lambda_90af1088b8d25291c5793fec8f4e12c6> >"}
 {"/cfg_edges":[],"/instructions":[],"/rva":697176,"/size":92,"@id":"wil_details_FeatureStateCache_TryEnableDeviceUsageFastPath"}

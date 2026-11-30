@@ -11,7 +11,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":631412,"/size":1760,"@id":"?ValidateResizeBuffers@CDXGISwapChain@@QEBAJW4EResizeEntryPoint@@IIIW4DXGI_FORMAT@@IPEBIPEBQEAUIUnknown@@W4DXGI_COLOR_SPACE_TYPE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":444912,"/size":80,"@id":"?detour_gen_brk@@YAPEAEPEAE0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":636444,"/size":264,"@id":"?finishNode@output_archive@tson@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":797532,"/size":176,"@id":"AslHashFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":797604,"/size":176,"@id":"AslHashFree"}
 {"/cfg_edges":[],"/instructions":[],"/rva":460486,"/size":18,"@id":"__imp_load_DCompositionGetFrameId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":461892,"/size":18,"@id":"__imp_load_DwmpUpdateProxyWindowForCapture"}
-{"/cfg_edges":[],"/instructions":[],"/rva":817505,"/size":12,"@id":"`<lambda_d254e9632de685c8c421165889285038>::operator()'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":817729,"/size":12,"@id":"`<lambda_d254e9632de685c8c421165889285038>::operator()'::`1'::dtor$1"}

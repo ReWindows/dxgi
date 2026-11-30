@@ -14,7 +14,7 @@
 {"/rva":898536,"/size":0,"/vaddr":6443349480,"@id":"??_C@_0BF@EOCIKFLL@D3DKMTGetDeviceState@"}
 {"/rva":894896,"/size":0,"/vaddr":6443345840,"@id":"??_C@_0BI@NEPPDKDM@D3DKMTCreateAllocation2@"}
 {"/rva":896352,"/size":0,"/vaddr":6443347296,"@id":"??_C@_0BL@HOPAKHIE@CreateDXGIFactoryGenerated@"}
-{"/rva":998736,"/size":0,"/vaddr":6443449680,"@id":"??_C@_0DD@NHFFGDOI@Found?5resource?5directory?5entry?5@"}
+{"/rva":998528,"/size":0,"/vaddr":6443449472,"@id":"??_C@_0DD@NHFFGDOI@Found?5resource?5directory?5entry?5@"}
 {"/rva":914272,"/size":0,"/vaddr":6443365216,"@id":"??_C@_1BI@GOFOEOMC@?$AAs?$AAv?$AAc?$AAh?$AAo?$AAs?$AAt?$AA?4?$AAe?$AAx?$AAe@"}
 {"/rva":909392,"/size":0,"/vaddr":6443360336,"@id":"??_C@_1DG@EKCCNPEM@?$AAD?$AAX?$AAA?$AAL?$AAL?$AAO?$AAW?$AAM?$AAO?$AAD?$AAE?$AAC?$AAH?$AAA?$AAN@"}
 {"/rva":668320,"/size":48,"/vaddr":6443119264,"@id":"?CheckDirectFlipSupport@CD3D12Device@@UEAAJIPEAUIDXGIResource@@0PEAH@Z"}
@@ -36,10 +36,10 @@
 {"/rva":887128,"/size":0,"/vaddr":6443338072,"@id":"IDXGIFactory_CreateSwapChain_Stop"}
 {"/rva":873336,"/size":0,"/vaddr":6443324280,"@id":"__imp_HeapFree"}
 {"/rva":874888,"/size":0,"/vaddr":6443325832,"@id":"__imp__callnewh"}
-{"/procedure_size":12,"/rva":823515,"/size":12,"/vaddr":6443274459,"@id":"`CD3D12Device::PresentExtended'::`1'::dtor$1"}
-{"/procedure_size":12,"/rva":815846,"/size":12,"/vaddr":6443266790,"@id":"`CDXGIFactory::TryCreateWatchdogThread'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":816093,"/size":12,"/vaddr":6443267037,"@id":"`CDXGIOutput::ReleaseOwnershipImpl'::`1'::dtor$1"}
-{"/procedure_size":12,"/rva":831481,"/size":12,"/vaddr":6443282425,"@id":"`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$7"}
+{"/procedure_size":12,"/rva":823739,"/size":12,"/vaddr":6443274683,"@id":"`CD3D12Device::PresentExtended'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":816070,"/size":12,"/vaddr":6443267014,"@id":"`CDXGIFactory::TryCreateWatchdogThread'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":816317,"/size":12,"/vaddr":6443267261,"@id":"`CDXGIOutput::ReleaseOwnershipImpl'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":831705,"/size":12,"/vaddr":6443282649,"@id":"`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$7"}
 {"/procedure_size":44,"/rva":711952,"/size":44,"/vaddr":6443162896,"@id":"wistd::__function::__func<<lambda_ef1c81ff75ce52b009c67057cfa1bddf>,void __cdecl(AUTOHDR_STRENGTH_WNF const &)>::`scalar deleting destructor'"}
 {"/rva":873080,"/size":0,"/vaddr":6443324024,"@id":"api-ms-win-core-apiquery-l1-1-0_NULL_THUNK_DATA"}
 {"/rva":873816,"/size":0,"/vaddr":6443324760,"@id":"api-ms-win-core-psapi-l1-1-0_NULL_THUNK_DATA"}

@@ -34,12 +34,12 @@
 {"/rva":455722,"/size":139,"/vaddr":6442906666,"@id":"__imp_load_AdjustWindowRectEx"}
 {"/rva":455861,"/size":18,"/vaddr":6442906805,"@id":"__imp_load_GetWindowLongA"}
 {"/rva":459277,"/size":0,"/vaddr":6442910221,"@id":"__tailMerge_api_ms_win_core_winrt_error_l1_1_0_dll"}
-{"/procedure_size":30,"/rva":821882,"/size":30,"/vaddr":6443272826,"@id":"`ATL::CComObject<CDXGIAdapter>::CreateInstance'::`1'::dtor$0"}
-{"/procedure_size":30,"/rva":822639,"/size":30,"/vaddr":6443273583,"@id":"`CDXGIFactory::FinalConstruct'::`1'::catch$7"}
-{"/procedure_size":12,"/rva":823279,"/size":12,"/vaddr":6443274223,"@id":"`NotificationRegistry::RegisterWindowMessageA'::`1'::dtor$0"}
-{"/procedure_size":30,"/rva":828590,"/size":30,"/vaddr":6443279534,"@id":"`tip2::details::test_interface_with_exception_guard'::`1'::catch$0"}
+{"/procedure_size":30,"/rva":822106,"/size":30,"/vaddr":6443273050,"@id":"`ATL::CComObject<CDXGIAdapter>::CreateInstance'::`1'::dtor$0"}
+{"/procedure_size":30,"/rva":822863,"/size":30,"/vaddr":6443273807,"@id":"`CDXGIFactory::FinalConstruct'::`1'::catch$7"}
+{"/procedure_size":12,"/rva":823503,"/size":12,"/vaddr":6443274447,"@id":"`NotificationRegistry::RegisterWindowMessageA'::`1'::dtor$0"}
+{"/procedure_size":30,"/rva":828814,"/size":30,"/vaddr":6443279758,"@id":"`tip2::details::test_interface_with_exception_guard'::`1'::catch$0"}
 {"/rva":1105192,"/size":0,"/vaddr":6443556136,"@id":"g_header_init_tip_initialize_exceptions"}
 {"/procedure_size":48,"/rva":430464,"/size":48,"/vaddr":6442881408,"@id":"wil::details::lambda_call<<lambda_935c178b36fb44754034cb3e78593c84> >::~lambda_call<<lambda_935c178b36fb44754034cb3e78593c84> >"}
 {"/rva":873656,"/size":0,"/vaddr":6443324600,"@id":"api-ms-win-core-processenvironment-l1-1-0_NULL_THUNK_DATA"}
-{"/rva":1078632,"/size":0,"/vaddr":6443529576,"@id":"api-ms-win-gdi-dpiinfo-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":1078816,"/size":0,"/vaddr":6443529760,"@id":"api-ms-win-gdi-dpiinfo-l1-1-0_NULL_THUNK_DATA_DLN"}
 {"/rva":1164384,"/size":0,"/vaddr":6443615328,"@id":"ext-ms-win-ntuser-misc-l1-2-0_NULL_THUNK_DATA_DLA"}

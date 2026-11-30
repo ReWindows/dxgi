@@ -22,7 +22,7 @@
 {"/rva":864464,"/size":0,"/vaddr":6443315408,"@id":"?_entries@?1??_GetEntries@CDXGIOutputDuplication@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B"}
 {"/rva":568160,"/size":72,"/vaddr":6443019104,"@id":"?submit_threadpool_callback@impl@winrt@@YA@P6AXPEAX0@Z0@Z"}
 {"/rva":906584,"/size":0,"/vaddr":6443357528,"@id":"AE_LOG"}
-{"/rva":812204,"/size":60,"/vaddr":6443263148,"@id":"AslpMemoryCheckBounds"}
+{"/rva":812428,"/size":60,"/vaddr":6443263372,"@id":"AslpMemoryCheckBounds"}
 {"/rva":871248,"/size":0,"/vaddr":6443322192,"@id":"Feature_CompatPreallocatedVelocity55922077__private_requiresFeatures"}
 {"/rva":1121248,"/size":0,"/vaddr":6443572192,"@id":"Feature_ValLabTest__private_featureState"}
 {"/rva":886984,"/size":0,"/vaddr":6443337928,"@id":"IDXGISwapChainPartner_SetDestSize_Stop"}
@@ -30,8 +30,8 @@
 {"/rva":278176,"/size":388,"/vaddr":6442729120,"@id":"SdbpReadStringRef"}
 {"/rva":436288,"/size":80,"/vaddr":6442887232,"@id":"_DllMainCRTStartup"}
 {"/rva":906664,"/size":0,"/vaddr":6443357608,"@id":"_GUID_79b9d5f2_879e_4b89_b798_79e47598030c"}
-{"/rva":1086532,"/size":0,"/vaddr":6443537476,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-registry-l1-1-0"}
+{"/rva":1086724,"/size":0,"/vaddr":6443537668,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-registry-l1-1-0"}
 {"/rva":330320,"/size":128,"/vaddr":6442781264,"@id":"_tlgEnableCallback"}
-{"/procedure_size":12,"/rva":831499,"/size":12,"/vaddr":6443282443,"@id":"`winrt::impl::apartment_awaiter::await_suspend'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":831723,"/size":12,"/vaddr":6443282667,"@id":"`winrt::impl::apartment_awaiter::await_suspend'::`1'::dtor$0"}
 {"/procedure_size":80,"/rva":435472,"/size":80,"/vaddr":6442886416,"@id":"dllmain_crt_dispatch"}
-{"/rva":1084608,"/size":0,"/vaddr":6443535552,"@id":"ext-ms-win-dx-dxdbhelper-l1-1-3_NULL_THUNK_DATA_DLB"}
+{"/rva":1084792,"/size":0,"/vaddr":6443535736,"@id":"ext-ms-win-dx-dxdbhelper-l1-1-3_NULL_THUNK_DATA_DLB"}

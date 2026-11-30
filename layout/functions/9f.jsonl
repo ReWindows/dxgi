@@ -11,5 +11,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":348896,"/size":128,"@id":"?GetPrimaryVidPnSourceId@CDXGIBaseAdapter@@UEAAIXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":606020,"/size":244,"@id":"?WrapProcessHandle@@YA?AUProcessHandle@Internal@Handles@Foundation@Windows@winrt@@PEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":609324,"/size":52,"@id":"?unconditional_release_ref@?$com_ptr@UIApartmentShutdown@@@winrt@@AEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":812428,"/size":20,"@id":"Feature_Arm64XMatching__private_IsEnabledFallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":834015,"/size":12,"@id":"`CDXGIFactory::SetSingleAdapterHybridModeInitial'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":812652,"/size":20,"@id":"Feature_Arm64XMatching__private_IsEnabledFallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":834239,"/size":12,"@id":"`CDXGIFactory::SetSingleAdapterHybridModeInitial'::`1'::dtor$0"}

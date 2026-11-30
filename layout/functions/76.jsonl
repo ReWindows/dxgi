@@ -12,10 +12,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":553616,"/size":12,"@id":"?ShouldExitThread@?$ThreadAffinitizedWorkerThread@W4MUTEX_COMMANDS@@@@MEAA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":508480,"/size":256,"@id":"?TakeOwnership@CDXGIOutput@@UEAAJPEAUIUnknown@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":638696,"/size":248,"@id":"?search@input_archive@tson@@AEAA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":795336,"/size":108,"@id":"AslStringXmlSanitize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":795408,"/size":108,"@id":"AslStringXmlSanitize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":452052,"/size":205,"@id":"IsDwmSetWindowAttributePresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":706136,"/size":168,"@id":"SdbFindNextTag"}
-{"/cfg_edges":[],"/instructions":[],"/rva":822501,"/size":32,"@id":"`ATL::CComCriticalSection::Init'::`1'::filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":826355,"/size":30,"@id":"`CD3D12Device::CreateFence'::`1'::catch$8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":817487,"/size":12,"@id":"`CDXGIOutputDuplication::AcquireNextFrame'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":824492,"/size":12,"@id":"`std::_Hash<std::_Umap_traits<SGuid,CPrivateData,std::_Uhash_compare<SGuid,std::hash<SGuid>,std::equal_to<SGuid> >,std::allocator<std::pair<SGuid const ,CPrivateData> >,0> >::emplace<std::pair<_GUID,CPrivateData> >'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":822725,"/size":32,"@id":"`ATL::CComCriticalSection::Init'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":826579,"/size":30,"@id":"`CD3D12Device::CreateFence'::`1'::catch$8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":817711,"/size":12,"@id":"`CDXGIOutputDuplication::AcquireNextFrame'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":824716,"/size":12,"@id":"`std::_Hash<std::_Umap_traits<SGuid,CPrivateData,std::_Uhash_compare<SGuid,std::hash<SGuid>,std::equal_to<SGuid> >,std::allocator<std::pair<SGuid const ,CPrivateData> >,0> >::emplace<std::pair<_GUID,CPrivateData> >'::`1'::dtor$0"}

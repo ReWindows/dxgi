@@ -19,4 +19,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":708848,"/size":64,"@id":"SdbpCheckVersion"}
 {"/cfg_edges":[],"/instructions":[],"/rva":440926,"/size":12,"@id":"_callnewh"}
 {"/cfg_edges":[],"/instructions":[],"/rva":441108,"/size":12,"@id":"_o_ceilf"}
-{"/cfg_edges":[],"/instructions":[],"/rva":830122,"/size":37,"@id":"`CDXGIOutput::GetDisplaySurfaceDataForDIB'::`1'::catch$11"}
+{"/cfg_edges":[],"/instructions":[],"/rva":830346,"/size":37,"@id":"`CDXGIOutput::GetDisplaySurfaceDataForDIB'::`1'::catch$11"}

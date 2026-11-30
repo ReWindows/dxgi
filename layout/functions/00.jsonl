@@ -12,6 +12,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":267712,"/size":376,"@id":"?ReportUsageToServiceDirect@details@wil@@YAHPEAUwil_details_FeatureReportingCache@@IHHW4wil_details_ServiceReportingKind@@I_KE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":645712,"/size":120,"@id":"?UnregisterVideoMemoryBudgetChangeNotification@CDXGIAdapter@@UEAAXK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":564768,"/size":48,"@id":"?decrement_strong@?$weak_ref@$00$00@impl@winrt@@QEAAIXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":803444,"/size":460,"@id":"AslpFileGetImageResourceDirectoryRoot"}
+{"/cfg_edges":[],"/instructions":[],"/rva":803516,"/size":460,"@id":"AslpFileGetImageResourceDirectoryRoot"}
 {"/cfg_edges":[],"/instructions":[],"/rva":692652,"/size":832,"@id":"SdbpGetRegistryMatchingAttributes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":459404,"/size":139,"@id":"__imp_load_SetRestrictedErrorInfo"}

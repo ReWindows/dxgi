@@ -24,7 +24,7 @@
 {"/rva":439732,"/size":20,"/vaddr":6442890676,"@id":"__crt_debugger_hook"}
 {"/rva":875584,"/size":0,"/vaddr":6443326528,"@id":"__imp_RtlGetDeviceFamilyInfoEnum"}
 {"/rva":440890,"/size":0,"/vaddr":6442891834,"@id":"__stdio_common_vswscanf"}
-{"/procedure_size":19,"/rva":822451,"/size":19,"/vaddr":6443273395,"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$8"}
-{"/procedure_size":12,"/rva":819958,"/size":12,"/vaddr":6443270902,"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIOutputDuplication>::SetPrivateDataHelper'::`1'::dtor$2"}
-{"/procedure_size":12,"/rva":831355,"/size":12,"/vaddr":6443282299,"@id":"`CModule::ShowNotification'::`1'::dtor$0"}
-{"/rva":1084064,"/size":0,"/vaddr":6443535008,"@id":"api-ms-win-dx-d3dkmt-l1-1-3_NULL_THUNK_DATA_DLB"}
+{"/procedure_size":19,"/rva":822675,"/size":19,"/vaddr":6443273619,"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$8"}
+{"/procedure_size":12,"/rva":820182,"/size":12,"/vaddr":6443271126,"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIOutputDuplication>::SetPrivateDataHelper'::`1'::dtor$2"}
+{"/procedure_size":12,"/rva":831579,"/size":12,"/vaddr":6443282523,"@id":"`CModule::ShowNotification'::`1'::dtor$0"}
+{"/rva":1084248,"/size":0,"/vaddr":6443535192,"@id":"api-ms-win-dx-d3dkmt-l1-1-3_NULL_THUNK_DATA_DLB"}

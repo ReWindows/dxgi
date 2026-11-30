@@ -20,8 +20,8 @@
 {"/rva":470776,"/size":40,"/vaddr":6442921720,"@id":"?RecordException@details@wil@@YAHJ@Z"}
 {"/rva":362416,"/size":28,"/vaddr":6442813360,"@id":"?SubscribeFeatureStateCacheToConfigurationChanges@details@wil@@YAXPEATwil_details_FeatureStateCache@@W4wil_FeatureChangeTime@@I@Z"}
 {"/rva":1119776,"/size":0,"/vaddr":6443570720,"@id":"Feature_CompatPreallocatedVelocity55922061__private_reporting"}
-{"/rva":1072072,"/size":0,"/vaddr":6443523016,"@id":"_TI2?AUhresult_invalid_argument@winrt@@"}
+{"/rva":1072200,"/size":0,"/vaddr":6443523144,"@id":"_TI2?AUhresult_invalid_argument@winrt@@"}
 {"/rva":1163984,"/size":0,"/vaddr":6443614928,"@id":"__imp_DwmpUpdateProxyWindowForCapture"}
 {"/rva":1164872,"/size":0,"/vaddr":6443615816,"@id":"__imp_LoadCursorA"}
 {"/rva":874576,"/size":0,"/vaddr":6443325520,"@id":"__imp__strtoui64"}
-{"/procedure_size":40,"/rva":829757,"/size":40,"/vaddr":6443280701,"@id":"`CDXGIOutput::FindClosestMatchingMode1'::`1'::catch$0"}
+{"/procedure_size":40,"/rva":829981,"/size":40,"/vaddr":6443280925,"@id":"`CDXGIOutput::FindClosestMatchingMode1'::`1'::catch$0"}

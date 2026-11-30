@@ -10,7 +10,7 @@
 {"/rva":308536,"/size":104,"/vaddr":6442759480,"@id":"??1CETWEvent_CreateDXGIFactory1@@QEAA@XZ"}
 {"/rva":937840,"/size":0,"/vaddr":6443388784,"@id":"??_C@_0BO@EDLAABLF@Error?5getting?5ptr?5to?5tag?5data@"}
 {"/rva":891856,"/size":0,"/vaddr":6443342800,"@id":"??_C@_0CG@PDEBNNFA@Buffer?5too?5small?4?5Avail?3?5?$CFd?0?5Ne@"}
-{"/rva":1000336,"/size":0,"/vaddr":6443451280,"@id":"??_C@_0DL@MCGFOHLO@AslpFileHasActiveMarkWrapper?5fa@"}
+{"/rva":1000464,"/size":0,"/vaddr":6443451408,"@id":"??_C@_0DL@MCGFOHLO@AslpFileHasActiveMarkWrapper?5fa@"}
 {"/rva":923672,"/size":0,"/vaddr":6443374616,"@id":"??_C@_0P@GIDGDBAK@ASTC_5X5_UNORM@"}
 {"/rva":907792,"/size":0,"/vaddr":6443358736,"@id":"??_C@_1CC@NCIPMFAO@?$AA?$CF?$AAh?$AAs?$AA?$CI?$AA?$CF?$AAu?$AA?$CJ?$AA?2?$AA?$CF?$AAh?$AAs?$AA?$CB?$AA?$CF?$AAp?$AA?3@"}
 {"/rva":764752,"/size":684,"/vaddr":6443215696,"@id":"?GetExtOutputData@CSREffectDx12@@AEAAJAEBUDXGI_EFFECT_DATA_UPSCALER_IN@@AEAUDXGI_EFFECT_DATA_UPSCALER_OUT@@@Z"}
@@ -26,8 +26,8 @@
 {"/rva":874664,"/size":0,"/vaddr":6443325608,"@id":"__imp__o_powf"}
 {"/rva":460341,"/size":0,"/vaddr":6442911285,"@id":"__tailMerge_dcomp_dll"}
 {"/rva":462212,"/size":0,"/vaddr":6442913156,"@id":"__vcrt_uninitialize"}
-{"/procedure_size":12,"/rva":816372,"/size":12,"/vaddr":6443267316,"@id":"`CDXGISwapChain::DestroyBackBuffers'::`1'::dtor$0"}
-{"/procedure_size":48,"/rva":816848,"/size":48,"/vaddr":6443267792,"@id":"`CDXGISwapChain::PresentImplCore'::`1'::dtor$2"}
-{"/procedure_size":12,"/rva":823931,"/size":12,"/vaddr":6443274875,"@id":"`CDXGISwapChain::SetFullscreenState'::`1'::dtor$0"}
-{"/procedure_size":19,"/rva":825464,"/size":19,"/vaddr":6443276408,"@id":"`CModule::CModule'::`1'::dtor$2"}
+{"/procedure_size":12,"/rva":816596,"/size":12,"/vaddr":6443267540,"@id":"`CDXGISwapChain::DestroyBackBuffers'::`1'::dtor$0"}
+{"/procedure_size":48,"/rva":817072,"/size":48,"/vaddr":6443268016,"@id":"`CDXGISwapChain::PresentImplCore'::`1'::dtor$2"}
+{"/procedure_size":12,"/rva":824155,"/size":12,"/vaddr":6443275099,"@id":"`CDXGISwapChain::SetFullscreenState'::`1'::dtor$0"}
+{"/procedure_size":19,"/rva":825688,"/size":19,"/vaddr":6443276632,"@id":"`CModule::CModule'::`1'::dtor$2"}
 {"/rva":874488,"/size":0,"/vaddr":6443325432,"@id":"api-ms-win-core-version-l1-1-1_NULL_THUNK_DATA"}

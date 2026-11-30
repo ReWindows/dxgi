@@ -17,6 +17,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":278564,"/size":232,"@id":"SdbpFindFirstNamedTagHelper"}
 {"/cfg_edges":[],"/instructions":[],"/rva":460854,"/size":139,"@id":"__imp_load_QueryFullPreferenceData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":455632,"/size":18,"@id":"__imp_load_SetForegroundWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":822258,"/size":12,"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":829870,"/size":12,"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":823343,"/size":12,"@id":"`CModule::ClearAllDetours'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":822482,"/size":12,"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":830094,"/size":12,"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":823567,"/size":12,"@id":"`CModule::ClearAllDetours'::`1'::dtor$1"}

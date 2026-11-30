@@ -27,8 +27,8 @@
 {"/rva":861232,"/size":0,"/vaddr":6443312176,"@id":"?_entries@?1??_GetEntries@CDXGISwapChain@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B"}
 {"/rva":1108792,"/size":0,"/vaddr":6443559736,"@id":"?pfnRtlDisownModuleHeapAllocation@?1??ProcessHeapAlloc@details@wil@@YAPEAXK_K@Z@4P6AJPEAX1@_EEA"}
 {"/rva":475580,"/size":500,"/vaddr":6442926524,"@id":"?wil_details_WriteSRUMWnfUsageBuffer@@YAJPEAV?$heap_vector@Uwil_details_FeatureUsageSRUM@@@details_abi@wil@@@Z"}
-{"/rva":783312,"/size":812,"/vaddr":6443234256,"@id":"AslPathCleanUstr"}
-{"/rva":809412,"/size":260,"/vaddr":6443260356,"@id":"AslpFileQuery16BitModuleName"}
+{"/rva":783384,"/size":812,"/vaddr":6443234328,"@id":"AslPathCleanUstr"}
+{"/rva":809576,"/size":260,"/vaddr":6443260520,"@id":"AslpFileQuery16BitModuleName"}
 {"/rva":1119832,"/size":0,"/vaddr":6443570776,"@id":"Feature_CompatPreallocatedVelocity55922053__private_reporting"}
 {"/rva":1119648,"/size":0,"/vaddr":6443570592,"@id":"Feature_CompatPreallocatedVelocity55922078__private_reporting"}
 {"/rva":698240,"/size":436,"/vaddr":6443149184,"@id":"SdbGetMergeRedirectPath"}
@@ -38,9 +38,9 @@
 {"/rva":1163456,"/size":0,"/vaddr":6443614400,"@id":"__imp_RoTransformError"}
 {"/rva":874512,"/size":0,"/vaddr":6443325456,"@id":"__imp__o__initialize_narrow_environment"}
 {"/rva":874560,"/size":0,"/vaddr":6443325504,"@id":"__imp__o__seh_filter_dll"}
-{"/procedure_size":12,"/rva":819623,"/size":12,"/vaddr":6443270567,"@id":"`CDXGIFactory::CreateOutputFromHandle'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":819713,"/size":12,"/vaddr":6443270657,"@id":"`CDXGIFactory::CreateSwapChainImpl'::`1'::dtor$5"}
+{"/procedure_size":12,"/rva":819847,"/size":12,"/vaddr":6443270791,"@id":"`CDXGIFactory::CreateOutputFromHandle'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":819937,"/size":12,"/vaddr":6443270881,"@id":"`CDXGIFactory::CreateSwapChainImpl'::`1'::dtor$5"}
 {"/rva":441168,"/size":12,"/vaddr":6442892112,"@id":"tolower"}
-{"/rva":1074136,"/size":0,"/vaddr":6443525080,"@id":"wil_details_CppFeature_Descriptors2_end_marker"}
+{"/rva":1074264,"/size":0,"/vaddr":6443525208,"@id":"wil_details_CppFeature_Descriptors2_end_marker"}
 {"/procedure_size":4,"/rva":378832,"/size":4,"/vaddr":6442829776,"@id":"wistd::__function::__func<<lambda_b326a604cb4376426c9e92a5480c926f>,void __cdecl(DXGI_EFFECT_CONFIG const &)>::destroy"}
 {"/rva":873432,"/size":0,"/vaddr":6443324376,"@id":"api-ms-win-core-kernel32-legacy-ansi-l1-1-0_NULL_THUNK_DATA"}

@@ -9,7 +9,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":596768,"/size":12,"@id":"?LoadEffects@CDXGIFactory@@UEAAJPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":715744,"/size":68,"@id":"?Log_HrMsg@in1diag3@details@wil@@YAJPEAXIPEBDJ1ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":430828,"/size":64,"@id":"?_Tidy_deallocate@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":790608,"/size":100,"@id":"AslpPathWildcardFreeMatchNode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":790680,"/size":100,"@id":"AslpPathWildcardFreeMatchNode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":440854,"/size":12,"@id":"__stdio_common_vsprintf"}
-{"/cfg_edges":[],"/instructions":[],"/rva":829906,"/size":12,"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":820577,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$13"}
+{"/cfg_edges":[],"/instructions":[],"/rva":830130,"/size":12,"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":820801,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$13"}

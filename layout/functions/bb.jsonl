@@ -9,5 +9,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":642768,"/size":32,"@id":"?SetHardwareProtection@CDXGISwapChainDWMLegacy@@UEAAJH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":439732,"/size":20,"@id":"__crt_debugger_hook"}
 {"/cfg_edges":[],"/instructions":[],"/rva":440890,"/size":12,"@id":"__stdio_common_vswscanf"}
-{"/cfg_edges":[],"/instructions":[],"/rva":822451,"/size":19,"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":831355,"/size":12,"@id":"`CModule::ShowNotification'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":822675,"/size":19,"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":831579,"/size":12,"@id":"`CModule::ShowNotification'::`1'::dtor$0"}

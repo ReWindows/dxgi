@@ -17,5 +17,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":716496,"/size":176,"@id":"?OnStrengthChange@CHDRConverter@@AEAAJI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":476504,"/size":512,"@id":"TargetStatsFromFrameId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":440124,"/size":68,"@id":"_RTC_Initialize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":823759,"/size":43,"@id":"`CD3D12Device::Convert'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":816709,"/size":12,"@id":"`CDXGISwapChain::PresentImpl'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":823983,"/size":43,"@id":"`CD3D12Device::Convert'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":816933,"/size":12,"@id":"`CDXGISwapChain::PresentImpl'::`1'::dtor$1"}

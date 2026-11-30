@@ -22,7 +22,7 @@
 {"/rva":317280,"/size":32,"/vaddr":6442768224,"@id":"?ReleaseLock@?$CLockedIndirectFactoryChild@VCDXGIOutput@@@@UEAAXXZ"}
 {"/rva":507840,"/size":32,"/vaddr":6442958784,"@id":"?SetPrivateData@CDXGIFactory@@UEAAJAEBU_GUID@@IPEBX@Z"}
 {"/rva":913980,"/size":0,"/vaddr":6443364924,"@id":"?error_wrong_thread@impl@winrt@@3Uhresult@2@B"}
-{"/rva":794832,"/size":460,"/vaddr":6443245776,"@id":"AslStringDuplicate"}
+{"/rva":794904,"/size":460,"/vaddr":6443245848,"@id":"AslStringDuplicate"}
 {"/rva":681400,"/size":52,"/vaddr":6443132344,"@id":"Feature_CompatPreallocatedVelocity55922062__private_IsEnabledDeviceUsageNoInline"}
 {"/rva":1108900,"/size":0,"/vaddr":6443559844,"@id":"Feature_LocPerfVal__private_lastUsedTickCount"}
 {"/rva":1108540,"/size":0,"/vaddr":6443559484,"@id":"Feature_Standalone_Future__private_lastUsedTickCount"}
@@ -33,9 +33,9 @@
 {"/rva":874536,"/size":0,"/vaddr":6443325480,"@id":"__imp__o__localtime64"}
 {"/rva":440998,"/size":0,"/vaddr":6442891942,"@id":"_initialize_onexit_table"}
 {"/rva":441010,"/size":0,"/vaddr":6442891954,"@id":"_invalid_parameter_noinfo"}
-{"/procedure_size":114,"/rva":815495,"/size":114,"/vaddr":6443266439,"@id":"`CDXGIOutput::FindClosestMatchingModeImpl'::`1'::catch$10"}
-{"/procedure_size":12,"/rva":818383,"/size":12,"/vaddr":6443269327,"@id":"`CDXGISwapChain::CreateEffectsD3D12DeviceAndQueue'::`1'::dtor$88"}
-{"/procedure_size":86,"/rva":819369,"/size":86,"/vaddr":6443270313,"@id":"`CDXGISwapChain::ScenarioResizeBuffers'::`1'::catch$1"}
-{"/procedure_size":12,"/rva":818019,"/size":12,"/vaddr":6443268963,"@id":"`RetrieveKMTHandle'::`1'::dtor$1"}
-{"/procedure_size":25,"/rva":827533,"/size":25,"/vaddr":6443278477,"@id":"`dllmain_crt_process_detach'::`1'::fin$0"}
+{"/procedure_size":114,"/rva":815719,"/size":114,"/vaddr":6443266663,"@id":"`CDXGIOutput::FindClosestMatchingModeImpl'::`1'::catch$10"}
+{"/procedure_size":12,"/rva":818607,"/size":12,"/vaddr":6443269551,"@id":"`CDXGISwapChain::CreateEffectsD3D12DeviceAndQueue'::`1'::dtor$88"}
+{"/procedure_size":86,"/rva":819593,"/size":86,"/vaddr":6443270537,"@id":"`CDXGISwapChain::ScenarioResizeBuffers'::`1'::catch$1"}
+{"/procedure_size":12,"/rva":818243,"/size":12,"/vaddr":6443269187,"@id":"`RetrieveKMTHandle'::`1'::dtor$1"}
+{"/procedure_size":25,"/rva":827757,"/size":25,"/vaddr":6443278701,"@id":"`dllmain_crt_process_detach'::`1'::fin$0"}
 {"/procedure_size":12,"/rva":310464,"/size":12,"/vaddr":6442761408,"@id":"`dynamic atexit destructor for 'g_CompatStringCache''"}

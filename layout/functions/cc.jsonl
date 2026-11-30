@@ -13,5 +13,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":681740,"/size":20,"@id":"Feature_CompatPreallocatedVelocity55922067__private_IsEnabledFallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":681884,"/size":20,"@id":"Feature_CompatPreallocatedVelocity55922069__private_IsEnabledFallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":462175,"/size":18,"@id":"__imp_load_CoCreateInstance"}
-{"/cfg_edges":[],"/instructions":[],"/rva":829963,"/size":43,"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::catch$17"}
-{"/cfg_edges":[],"/instructions":[],"/rva":825675,"/size":46,"@id":"`CModule::CModule'::`1'::dtor$12"}
+{"/cfg_edges":[],"/instructions":[],"/rva":830187,"/size":43,"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::catch$17"}
+{"/cfg_edges":[],"/instructions":[],"/rva":825899,"/size":46,"@id":"`CModule::CModule'::`1'::dtor$12"}

@@ -18,6 +18,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":457043,"/size":12,"@id":"GetProcAddress"}
 {"/cfg_edges":[],"/instructions":[],"/rva":213300,"/size":64,"@id":"McGenEventRegister_EtwEventRegister"}
 {"/cfg_edges":[],"/instructions":[],"/rva":458293,"/size":139,"@id":"__imp_load_OpenSCManagerA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":833128,"/size":12,"@id":"`<lambda_90af1088b8d25291c5793fec8f4e12c6>::operator()'::`1'::dtor$4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":821864,"/size":12,"@id":"`CDXGIFactory::OnAltEnter'::`1'::dtor$3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":827289,"/size":12,"@id":"`CDXGIFactory::SampleAdapters'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":833352,"/size":12,"@id":"`<lambda_90af1088b8d25291c5793fec8f4e12c6>::operator()'::`1'::dtor$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":822088,"/size":12,"@id":"`CDXGIFactory::OnAltEnter'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":827513,"/size":12,"@id":"`CDXGIFactory::SampleAdapters'::`1'::dtor$0"}

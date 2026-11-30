@@ -11,5 +11,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":264532,"/size":212,"@id":"?reserve@heap_buffer@details_abi@wil@@QEAA_N_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":26528,"/size":168,"@id":"McTemplateU0pqqqq_EtwEventWriteTransfer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":276684,"/size":672,"@id":"SdbpGetProcessHistory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":822326,"/size":19,"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":823808,"/size":30,"@id":"`CDXGISwapChain::ComposePartialPresentation'::`1'::catch$8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":822550,"/size":19,"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":824032,"/size":30,"@id":"`CDXGISwapChain::ComposePartialPresentation'::`1'::catch$8"}

@@ -15,9 +15,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":560764,"/size":32,"@id":"?_Throw_tree_length_error@std@@YAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":345548,"/size":60,"@id":"?find@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEBA_KQEBD_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":567480,"/size":232,"@id":"?resume_apartment@impl@winrt@@YA@AEBUresume_apartment_context@12@U?$coroutine_handle@X@experimental@std@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":835382,"/size":22,"@id":"SdbInitDatabaseEx$filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":835606,"/size":22,"@id":"SdbInitDatabaseEx$filt$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":694704,"/size":168,"@id":"SdbpMatchEquality"}
 {"/cfg_edges":[],"/instructions":[],"/rva":437492,"/size":64,"@id":"_onexit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":833146,"/size":12,"@id":"`<lambda_90af1088b8d25291c5793fec8f4e12c6>::operator()'::`1'::dtor$5"}
-{"/cfg_edges":[],"/instructions":[],"/rva":834069,"/size":12,"@id":"`WrapProcessHandle'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":833370,"/size":12,"@id":"`<lambda_90af1088b8d25291c5793fec8f4e12c6>::operator()'::`1'::dtor$5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":834293,"/size":12,"@id":"`WrapProcessHandle'::`1'::dtor$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":268748,"/size":412,"@id":"wil_details_FeatureReporting_RecordUsageInCache"}

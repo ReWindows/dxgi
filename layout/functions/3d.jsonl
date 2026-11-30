@@ -12,6 +12,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":625872,"/size":128,"@id":"?QIVelocity@CDXGISwapChain@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":40908,"/size":744,"@id":"?SetDisplaySurfaceInternal@CDXGIOutput@@QEAAJPEAUIDXGIResource@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":349712,"/size":120,"@id":"?append@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAAEAV12@_KD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":812336,"/size":40,"@id":"AslpMemorySpanInitViewFromFileMapping"}
+{"/cfg_edges":[],"/instructions":[],"/rva":812560,"/size":40,"@id":"AslpMemorySpanInitViewFromFileMapping"}
 {"/cfg_edges":[],"/instructions":[],"/rva":329060,"/size":108,"@id":"McTemplateU0pq_EtwEventWriteTransfer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":834330,"/size":12,"@id":"`UpgradeSwapEffect'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":834554,"/size":12,"@id":"`UpgradeSwapEffect'::`1'::dtor$0"}

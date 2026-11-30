@@ -28,5 +28,5 @@
 {"/rva":452450,"/size":18,"/vaddr":6442903394,"@id":"__imp_load_UnionRect"}
 {"/rva":887476,"/size":0,"/vaddr":6443338420,"@id":"__real@447a0000"}
 {"/procedure_size":34,"/rva":612744,"/size":34,"/vaddr":6443063688,"@id":"`CDXGISwapChain::GetMatrixTransform'::`2'::SAPIETWHelper::~SAPIETWHelper"}
-{"/procedure_size":12,"/rva":816302,"/size":12,"/vaddr":6443267246,"@id":"`CreateDXGIFactoryActualImpl1'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":816526,"/size":12,"/vaddr":6443267470,"@id":"`CreateDXGIFactoryActualImpl1'::`1'::dtor$0"}
 {"/rva":441096,"/size":12,"/vaddr":6442892040,"@id":"ceil"}

@@ -11,7 +11,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":680896,"/size":52,"@id":"Feature_CompatPreallocatedVelocity55922054__private_IsEnabledDeviceUsageNoInline"}
 {"/cfg_edges":[],"/instructions":[],"/rva":681020,"/size":20,"@id":"Feature_CompatPreallocatedVelocity55922055__private_IsEnabledFallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":452715,"/size":18,"@id":"__imp_load_GetDisplayConfigBufferSizes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":815459,"/size":12,"@id":"`CDXGIFactory::CreateIndirectSwapChainImpl'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":815683,"/size":12,"@id":"`CDXGIFactory::CreateIndirectSwapChainImpl'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":377288,"/size":26,"@id":"`CDXGISwapChain::GetMaximumFrameLatency'::`2'::SAPIETWHelper::~SAPIETWHelper"}
-{"/cfg_edges":[],"/instructions":[],"/rva":822720,"/size":30,"@id":"`CompatString'::`1'::catch$6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":822944,"/size":30,"@id":"`CompatString'::`1'::catch$6"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10512,"/size":12,"@id":"`dynamic initializer for 'ProxyWindowClass''"}

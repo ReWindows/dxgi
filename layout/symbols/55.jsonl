@@ -14,7 +14,7 @@
 {"/rva":901608,"/size":0,"/vaddr":6443352552,"@id":"??_C@_0O@KGBKFDLO@SymGetOptions@"}
 {"/rva":960520,"/size":0,"/vaddr":6443411464,"@id":"??_C@_0P@BPELODD@AutoSR?4MinVRes@"}
 {"/rva":992832,"/size":0,"/vaddr":6443443776,"@id":"??_C@_1BC@MAMPPFNN@?$AA?2?$AA?$DP?$AA?$DP?$AA?2?$AAU?$AAN?$AAC?$AA?2@"}
-{"/rva":992088,"/size":0,"/vaddr":6443443032,"@id":"??_C@_1CM@JBIGCHCD@?$AA?$CF?$AAs?$AAy?$AAs?$AAt?$AAe?$AAm?$AAr?$AAo?$AAo?$AAt?$AA?$CF?$AA?2?$AAs?$AAy@"}
+{"/rva":992200,"/size":0,"/vaddr":6443443144,"@id":"??_C@_1CM@JBIGCHCD@?$AA?$CF?$AAs?$AAy?$AAs?$AAt?$AAe?$AAm?$AAr?$AAo?$AAo?$AAt?$AA?$CF?$AA?2?$AAs?$AAy@"}
 {"/rva":580320,"/size":16,"/vaddr":6443031264,"@id":"??_E?$heap_implements@UApartmentObserver@?1??ensure_current_apartment_variables@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@QEAAPEAUapartment_variable_storage@345@XZ@@impl@winrt@@W7EAAPEAXI@Z"}
 {"/rva":614352,"/size":32,"/vaddr":6443065296,"@id":"?CheckMultiPlaneOverlayColorSpaceSupport@CD3D12Device@@UEAAXIW4DXGI_FORMAT@@W4DXGI_COLOR_SPACE_TYPE@@PEAH@Z"}
 {"/rva":593824,"/size":228,"/vaddr":6443044768,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_IddCx_1_11_D3d12@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
@@ -33,9 +33,9 @@
 {"/rva":874640,"/size":0,"/vaddr":6443325584,"@id":"__imp__o_iswspace"}
 {"/rva":457025,"/size":18,"/vaddr":6442907969,"@id":"__imp_load_SysFreeString"}
 {"/rva":439680,"/size":36,"/vaddr":6442890624,"@id":"__scrt_initialize_default_local_stdio_options"}
-{"/procedure_size":12,"/rva":819623,"/size":12,"/vaddr":6443270567,"@id":"`CSREffect::UpdateStatusCB'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":825781,"/size":12,"/vaddr":6443276725,"@id":"`DetourCacheInfo::DetourCacheInfo'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":819847,"/size":12,"/vaddr":6443270791,"@id":"`CSREffect::UpdateStatusCB'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":826005,"/size":12,"/vaddr":6443276949,"@id":"`DetourCacheInfo::DetourCacheInfo'::`1'::dtor$0"}
 {"/rva":1108624,"/size":0,"/vaddr":6443559568,"@id":"g_wil_details_realtimeFeatureUsageHook"}
 {"/procedure_size":148,"/rva":260616,"/size":148,"/vaddr":6442711560,"@id":"memcpy_s"}
 {"/procedure_size":100,"/rva":351056,"/size":100,"/vaddr":6442802000,"@id":"wil::details::`dynamic initializer for 'g_header_init_WilInitialize_ResultMacros_DesktopOrSystem''"}
-{"/rva":1079376,"/size":0,"/vaddr":6443530320,"@id":"ext-ms-win-ntuser-sysparams-ext-l1-1-1_NULL_THUNK_DATA_DLN"}
+{"/rva":1079560,"/size":0,"/vaddr":6443530504,"@id":"ext-ms-win-ntuser-sysparams-ext-l1-1-1_NULL_THUNK_DATA_DLN"}

@@ -12,11 +12,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":672544,"/size":64,"@id":"?UCReleaseUse@?$CUseCountedObject@VCD3D12Resource@@@@UEAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":777668,"/size":164,"@id":"?WaitOnCPU@WaitableFence@SREffectRenderPassDx12@@QEAAJAEB_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":659416,"/size":116,"@id":"?_Change_array@?$vector@V?$CComPtr@UID3D11Fence@@@ATL@@V?$allocator@V?$CComPtr@UID3D11Fence@@@ATL@@@std@@@std@@AEAAXQEAV?$CComPtr@UID3D11Fence@@@ATL@@_K1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":802260,"/size":136,"@id":"AslpFileGetFileKindDetailAttribute"}
+{"/cfg_edges":[],"/instructions":[],"/rva":802332,"/size":136,"@id":"AslpFileGetFileKindDetailAttribute"}
 {"/cfg_edges":[],"/instructions":[],"/rva":236248,"/size":140,"@id":"McTemplateU0ppq_EtwEventWriteTransfer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":821646,"/size":12,"@id":"`CDXGIAdapter::EnumOutputsImpl'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":822301,"/size":19,"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":824830,"/size":50,"@id":"`CDXGISwapChain::HybridInfo::HybridInfo'::`1'::dtor$6"}
-{"/cfg_edges":[],"/instructions":[],"/rva":831109,"/size":12,"@id":"`CModule::IsSystemOrNonGameProcess'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":831848,"/size":118,"@id":"`wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::clear_all_apartments_async'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":821870,"/size":12,"@id":"`CDXGIAdapter::EnumOutputsImpl'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":822525,"/size":19,"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":825054,"/size":50,"@id":"`CDXGISwapChain::HybridInfo::HybridInfo'::`1'::dtor$6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":831333,"/size":12,"@id":"`CModule::IsSystemOrNonGameProcess'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":832072,"/size":118,"@id":"`wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::clear_all_apartments_async'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":476404,"/size":100,"@id":"wil_RtlStagingConfig_RecordFeatureUsage"}

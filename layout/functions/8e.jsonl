@@ -12,6 +12,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":549872,"/size":700,"@id":"?RemoveAppCompatPolicy@@YAXPEAPEBGIPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":678688,"/size":16,"@id":"?ShouldExitThread@ProxyWindow@@UEAA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":380328,"/size":32,"@id":"?TryTakeModeChangeLock@CModule@@QEAA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":796408,"/size":584,"@id":"AslFileMappingGetImageTypeEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":796480,"/size":584,"@id":"AslFileMappingGetImageTypeEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":16056,"/size":220,"@id":"McTemplateU0pqqqqqqq_EtwEventWriteTransfer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":825077,"/size":64,"@id":"`CDXGIFactory::CreateSoftwareAdapter'::`1'::catch$7"}
+{"/cfg_edges":[],"/instructions":[],"/rva":825301,"/size":64,"@id":"`CDXGIFactory::CreateSoftwareAdapter'::`1'::catch$7"}

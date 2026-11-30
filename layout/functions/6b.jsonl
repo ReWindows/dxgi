@@ -10,10 +10,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":716796,"/size":100,"@id":"?ReadAutoHDRRegConfig@CHDRConverter@@CAXPEA_NPEAW4MAXTVNITS@@PEAUSCREEN_SPLIT_MODES_VALUE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":373416,"/size":116,"@id":"?StringCbPrintfW@@YAJPEAG_KPEBGZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":568160,"/size":72,"@id":"?submit_threadpool_callback@impl@winrt@@YA@P6AXPEAX0@Z0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":812204,"/size":60,"@id":"AslpMemoryCheckBounds"}
+{"/cfg_edges":[],"/instructions":[],"/rva":812428,"/size":60,"@id":"AslpMemoryCheckBounds"}
 {"/cfg_edges":[],"/instructions":[],"/rva":694528,"/size":176,"@id":"SdbpMatchAll"}
 {"/cfg_edges":[],"/instructions":[],"/rva":278176,"/size":388,"@id":"SdbpReadStringRef"}
 {"/cfg_edges":[],"/instructions":[],"/rva":436288,"/size":80,"@id":"_DllMainCRTStartup"}
 {"/cfg_edges":[],"/instructions":[],"/rva":330320,"/size":128,"@id":"_tlgEnableCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":831499,"/size":12,"@id":"`winrt::impl::apartment_awaiter::await_suspend'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":831723,"/size":12,"@id":"`winrt::impl::apartment_awaiter::await_suspend'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":435472,"/size":80,"@id":"dllmain_crt_dispatch"}

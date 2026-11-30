@@ -35,23 +35,23 @@
 {"/rva":1120360,"/size":0,"/vaddr":6443571304,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_DXGI_VailMPO@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_VailMPO@@@details@3@XZ@4V453@A"}
 {"/rva":1109096,"/size":0,"/vaddr":6443560040,"@id":"?s_cErrorCount@?1??RecordReturn@details@wil@@YAHJ@Z@4JC"}
 {"/rva":871728,"/size":0,"/vaddr":6443322672,"@id":"Feature_CompatPreallocatedVelocity55922055__private_requiresFeatures"}
-{"/rva":1075224,"/size":0,"/vaddr":6443526168,"@id":"Feature_CompatPreallocatedVelocity55922060__private_descriptor"}
+{"/rva":1075352,"/size":0,"/vaddr":6443526296,"@id":"Feature_CompatPreallocatedVelocity55922060__private_descriptor"}
 {"/rva":932288,"/size":0,"/vaddr":6443383232,"@id":"Feature_CompatPreallocatedVelocity55922069_logged_traits"}
 {"/rva":682336,"/size":52,"/vaddr":6443133280,"@id":"Feature_CompatPreallocatedVelocity55922076__private_IsEnabledDeviceUsageNoInline"}
-{"/rva":1073584,"/size":0,"/vaddr":6443524528,"@id":"Feature_D3DAndDXGIReportRGBMPOSupport__descriptor"}
+{"/rva":1073712,"/size":0,"/vaddr":6443524656,"@id":"Feature_D3DAndDXGIReportRGBMPOSupport__descriptor"}
 {"/rva":907408,"/size":0,"/vaddr":6443358352,"@id":"IDXGISwapChainPartner_GetSourceRect_Stop"}
 {"/rva":456856,"/size":0,"/vaddr":6442907800,"@id":"ReleaseSRWLockExclusive"}
 {"/rva":705040,"/size":384,"/vaddr":6443155984,"@id":"SdbpGetPathCustomSdbPreRS3"}
-{"/rva":1071184,"/size":0,"/vaddr":6443522128,"@id":"_CTA3?AVbad_array_new_length@std@@"}
+{"/rva":1071312,"/size":0,"/vaddr":6443522256,"@id":"_CTA3?AVbad_array_new_length@std@@"}
 {"/rva":875312,"/size":0,"/vaddr":6443326256,"@id":"__imp_?_Throw_Cpp_error@std@@YAXH@Z"}
 {"/rva":874424,"/size":0,"/vaddr":6443325368,"@id":"__imp_EncodePointer"}
 {"/rva":453598,"/size":0,"/vaddr":6442904542,"@id":"__tailMerge_ext_ms_win_gdi_draw_l1_1_0_dll"}
 {"/rva":462212,"/size":0,"/vaddr":6442913156,"@id":"__vcrt_thread_attach"}
-{"/procedure_size":30,"/rva":822186,"/size":30,"/vaddr":6443273130,"@id":"`ATL::CComObject<CDXGIFactory>::CreateInstance'::`1'::dtor$0"}
-{"/procedure_size":43,"/rva":829803,"/size":43,"/vaddr":6443280747,"@id":"`CDXGIOutput::FindClosestMatchingModeFromDesktop'::`1'::catch$0"}
-{"/procedure_size":12,"/rva":820910,"/size":12,"/vaddr":6443271854,"@id":"`CDXGISwapChain::CreateEffectsD3D12DeviceAndQueue'::`1'::dtor$8"}
-{"/procedure_size":12,"/rva":823967,"/size":12,"/vaddr":6443274911,"@id":"`CDXGISwapChain::SetFullscreenState'::`1'::dtor$4"}
-{"/procedure_size":30,"/rva":835546,"/size":30,"/vaddr":6443286490,"@id":"`CHDRConverterDx12::Initialize'::`1'::catch$16"}
-{"/procedure_size":12,"/rva":831215,"/size":12,"/vaddr":6443282159,"@id":"`CModule::IsSystemOrNonGameProcess'::`1'::dtor$11"}
-{"/procedure_size":23,"/rva":827504,"/size":23,"/vaddr":6443278448,"@id":"`dllmain_crt_process_attach'::`1'::fin$0"}
-{"/procedure_size":12,"/rva":835288,"/size":12,"/vaddr":6443286232,"@id":"`std::map<std::basic_string<char,std::char_traits<char>,std::allocator<char> >,std::vector<unsigned long,std::allocator<unsigned long> >,std::less<std::basic_string<char,std::char_traits<char>,std::allocator<char> > >,std::allocator<std::pair<std::basic_string<char,std::char_traits<char>,std::allocator<char> > const ,std::vector<unsigned long,std::allocator<unsigned long> > > > >::_Try_emplace<std::basic_string<char,std::char_traits<char>,std::allocator<char> > const &>'::`1'::dtor$2"}
+{"/procedure_size":30,"/rva":822410,"/size":30,"/vaddr":6443273354,"@id":"`ATL::CComObject<CDXGIFactory>::CreateInstance'::`1'::dtor$0"}
+{"/procedure_size":43,"/rva":830027,"/size":43,"/vaddr":6443280971,"@id":"`CDXGIOutput::FindClosestMatchingModeFromDesktop'::`1'::catch$0"}
+{"/procedure_size":12,"/rva":821134,"/size":12,"/vaddr":6443272078,"@id":"`CDXGISwapChain::CreateEffectsD3D12DeviceAndQueue'::`1'::dtor$8"}
+{"/procedure_size":12,"/rva":824191,"/size":12,"/vaddr":6443275135,"@id":"`CDXGISwapChain::SetFullscreenState'::`1'::dtor$4"}
+{"/procedure_size":30,"/rva":835770,"/size":30,"/vaddr":6443286714,"@id":"`CHDRConverterDx12::Initialize'::`1'::catch$16"}
+{"/procedure_size":12,"/rva":831439,"/size":12,"/vaddr":6443282383,"@id":"`CModule::IsSystemOrNonGameProcess'::`1'::dtor$11"}
+{"/procedure_size":23,"/rva":827728,"/size":23,"/vaddr":6443278672,"@id":"`dllmain_crt_process_attach'::`1'::fin$0"}
+{"/procedure_size":12,"/rva":835512,"/size":12,"/vaddr":6443286456,"@id":"`std::map<std::basic_string<char,std::char_traits<char>,std::allocator<char> >,std::vector<unsigned long,std::allocator<unsigned long> >,std::less<std::basic_string<char,std::char_traits<char>,std::allocator<char> > >,std::allocator<std::pair<std::basic_string<char,std::char_traits<char>,std::allocator<char> > const ,std::vector<unsigned long,std::allocator<unsigned long> > > > >::_Try_emplace<std::basic_string<char,std::char_traits<char>,std::allocator<char> > const &>'::`1'::dtor$2"}

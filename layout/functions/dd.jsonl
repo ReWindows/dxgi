@@ -18,6 +18,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":682408,"/size":52,"@id":"Feature_CompatPreallocatedVelocity55922077__private_IsEnabledDeviceUsageNoInline"}
 {"/cfg_edges":[],"/instructions":[],"/rva":366724,"/size":628,"@id":"McTemplateU0puuPR2ppqqqqtxPR2pxuuqtqqqqqd_EtwEventWriteTransfer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":459995,"/size":18,"@id":"__imp_load_CoTaskMemFree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":833661,"/size":12,"@id":"`CDXGIFactory::OnPrintScreen'::`1'::dtor$3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":833917,"/size":92,"@id":"`CDXGIFactory::SampleAdaptersWorker'::`1'::catch$4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":835672,"/size":12,"@id":"`CPaperWhiteBrightnessListener::RegisterCallback'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":833885,"/size":12,"@id":"`CDXGIFactory::OnPrintScreen'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":834141,"/size":92,"@id":"`CDXGIFactory::SampleAdaptersWorker'::`1'::catch$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":835896,"/size":12,"@id":"`CPaperWhiteBrightnessListener::RegisterCallback'::`1'::dtor$1"}

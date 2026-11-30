@@ -24,19 +24,19 @@
 {"/rva":780504,"/size":528,"/vaddr":6443231448,"@id":"AslEnvExpandStrings2"}
 {"/rva":781924,"/size":752,"/vaddr":6443232868,"@id":"AslpEnvResolveVars"}
 {"/rva":330448,"/size":84,"/vaddr":6442781392,"@id":"CreateDXGIFactory2"}
-{"/rva":1074664,"/size":0,"/vaddr":6443525608,"@id":"Feature_CompatPreallocatedVelocity55922071__private_descriptor"}
+{"/rva":1074792,"/size":0,"/vaddr":6443525736,"@id":"Feature_CompatPreallocatedVelocity55922071__private_descriptor"}
 {"/rva":1120832,"/size":0,"/vaddr":6443571776,"@id":"HotPatchSpareGlobals"}
-{"/rva":1072776,"/size":0,"/vaddr":6443523720,"@id":"_CT??_R0?AUhresult_illegal_delegate_assignment@winrt@@@8??0hresult_illegal_delegate_assignment@winrt@@QEAA@AEBU01@@Z24"}
+{"/rva":1072904,"/size":0,"/vaddr":6443523848,"@id":"_CT??_R0?AUhresult_illegal_delegate_assignment@winrt@@@8??0hresult_illegal_delegate_assignment@winrt@@QEAA@AEBU01@@Z24"}
 {"/rva":913576,"/size":0,"/vaddr":6443364520,"@id":"_GUID_25297d5c_3ad4_4c9c_b5cf_e36a38512330"}
 {"/rva":887792,"/size":0,"/vaddr":6443338736,"@id":"_GUID_29038f61_3839_4626_91fd_086879011a05"}
 {"/rva":907256,"/size":0,"/vaddr":6443358200,"@id":"_GUID_2d75f35a_70a7_4395_ba2d_cef0b18399f9"}
 {"/rva":885992,"/size":0,"/vaddr":6443336936,"@id":"_GUID_7abb6563_02bc_47c4_8ef9_acc4795edbcf"}
-{"/rva":814892,"/size":136,"/vaddr":6443265836,"@id":"__GSHandlerCheck_EH4"}
+{"/rva":815116,"/size":136,"/vaddr":6443266060,"@id":"__GSHandlerCheck_EH4"}
 {"/rva":991872,"/size":0,"/vaddr":6443442816,"@id":"__ResolveDelayLoadedAPIFlags"}
 {"/rva":874480,"/size":0,"/vaddr":6443325424,"@id":"__imp_GetFileVersionInfoSizeW"}
 {"/rva":1164952,"/size":0,"/vaddr":6443615896,"@id":"__imp_MonitorFromWindow"}
 {"/rva":434848,"/size":240,"/vaddr":6442885792,"@id":"__std_reverse_trivially_swappable_4"}
-{"/procedure_size":12,"/rva":817505,"/size":12,"/vaddr":6443268449,"@id":"`CDXGISwapChain::CreateEffectsD3D12DeviceAndQueue'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":817729,"/size":12,"/vaddr":6443268673,"@id":"`CDXGISwapChain::CreateEffectsD3D12DeviceAndQueue'::`1'::dtor$1"}
 {"/rva":871952,"/size":0,"/vaddr":6443322896,"@id":"g_ustrRuntimePlatform"}
 {"/procedure_size":12,"/rva":397456,"/size":12,"/vaddr":6442848400,"@id":"wil::details::`dynamic initializer for 'g_threadFailureCallbacks''"}
 {"/procedure_size":20,"/rva":737328,"/size":20,"/vaddr":6443188272,"@id":"wistd::__function::__func<<lambda_67ce6895419849e590f732c0a7bf86e7>,void __cdecl(void)>::__move"}
