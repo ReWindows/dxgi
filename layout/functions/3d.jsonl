@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":358916,"/size":128,"@id":"??0?$CDelegatingUseCountedObject@VCD3D12Resource@@@@QEAA@PEAXAEBUTConstructorArgs@CD3D12Resource@@PEAUID3D12LayeredDevice@@AEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45052,"/size":52,"@id":"??1CDXGIAdapter@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":326896,"/size":72,"@id":"?GetHwnd@CDXGISwapChain@@UEAAJPEAPEAUHWND__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30580,"/size":1079,"@id":"?SetDisplaySurfaceInternal@CDXGIOutput@@QEAAJPEAUIDXGIResource@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":282792,"/size":184,"@id":"?append@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAAEAV12@_KD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":56632,"/size":54,"@id":"?clear@?$list@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@V?$allocator@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@@2@@std@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":263434,"/size":12,"@id":"`CDXGIOutput::GetDisplaySurfaceDataForDIB'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42556,"/size":52,"@id":"??1CDXGIAdapter@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":341584,"/size":80,"@id":"?GetHwnd@CDXGISwapChain@@UEAAJPEAPEAUHWND__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":369096,"/size":312,"@id":"?LogCreateSwapChainEvent@CDXGITelemetryHelper@@QEAAXV?$CComPtr@VCDXGIAdapter@@@ATL@@PEAUIUnknown@@PEBUDXGI_SWAP_CHAIN_DESC@@PEAPEAUIDXGISwapChain@@J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32376,"/size":961,"@id":"?SetDisplaySurfaceInternal@CDXGIOutput@@QEAAJPEAUIDXGIResource@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":283408,"/size":184,"@id":"?append@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAAEAV12@_KD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19224,"/size":54,"@id":"?clear@?$list@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@V?$allocator@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@@2@@std@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":263762,"/size":12,"@id":"`CDXGIOutput::GetDisplaySurfaceDataForDIB'::`1'::dtor$0"}

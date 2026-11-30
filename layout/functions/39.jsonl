@@ -1,7 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":243808,"/size":106,"@id":"??0?$CComObject@VCDXGIOutputDuplication@@@ATL@@QEAA@PEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":346516,"/size":36,"@id":"?BitsPerPixel@CDXGIFormat@@SAIW4DXGI_FORMAT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":352816,"/size":600,"@id":"?CreateSwapPoolInternal@CDXGIFactory@@UEAAJPEAUIUnknown@@PEBUDXGI_SWAP_POOL_DESC@@PEAPEAUIDXGISwapPool@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":213380,"/size":88,"@id":"?GetSwapChain@CLazyModule@@QEAAPEAVCDXGISwapChain@@PEAUHWND__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":135104,"/size":40,"@id":"?InitialConfigCallback@@YAJU_WNF_STATE_NAME@@KPEAU_WNF_TYPE_ID@@PEAXPEBXK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":328076,"/size":12,"@id":"`CDXGISwapChain::GetMonitorRect'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":150766,"/size":34,"@id":"powf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":240696,"/size":93,"@id":"??0?$CComObject@VCDXGIOutputDuplication@@@ATL@@QEAA@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":359888,"/size":36,"@id":"?BitsPerPixel@CDXGIFormat@@SAIW4DXGI_FORMAT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":131696,"/size":16,"@id":"?CreateSwapPoolInternal@CDXGIFactory@@UEAAJPEAUIUnknown@@PEBUDXGI_SWAP_POOL_DESC@@PEAPEAUIDXGISwapPool@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205904,"/size":76,"@id":"?GetSwapChain@CLazyModule@@QEAAPEAVCDXGISwapChain@@PEAUHWND__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":343828,"/size":84,"@id":"?IncreaseBufferCountForeFSE@CDXGISwapChain@@QEAAXAEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":105664,"/size":40,"@id":"?InitialConfigCallback@@YAJU_WNF_STATE_NAME@@KPEAU_WNF_TYPE_ID@@PEAXPEBXK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132160,"/size":16,"@id":"?QueryInterface@?$CComObject@VCDXGIAdapter@@@ATL@@WEJA@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":358108,"/size":428,"@id":"Template_pqccPR3ppqqqqtxPR3pxc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":342467,"/size":12,"@id":"`CDXGISwapChain::GetMonitorRect'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":130606,"/size":34,"@id":"powf"}

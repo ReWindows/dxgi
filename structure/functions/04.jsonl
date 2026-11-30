@@ -1,6 +1,6 @@
-{"@id":"??1CFinalReleaseSentinel@?$TComObject@VCD3D12Device@@@@QEAA@XZ","symbol_ids":["??1CFinalReleaseSentinel@?$TComObject@VCD3D12Device@@@@QEAA@XZ"]}
 {"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IHKAAAB@@@V?$Valid@$0IIHKAAAB@@@V?$Valid@$0IIHKAAAF@@@V?$Valid@$0IIHKAAAL@@@V?$Valid@$0IIHKAAAE@@@VNoOp@@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@@@VDXGIContractHrBase@@@@QEAAJXZ","symbol_ids":["??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IHKAAAB@@@V?$Valid@$0IIHKAAAB@@@V?$Valid@$0IIHKAAAF@@@V?$Valid@$0IIHKAAAL@@@V?$Valid@$0IIHKAAAE@@@VNoOp@@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@@@VDXGIContractHrBase@@@@QEAAJXZ"]}
 {"@id":"?IsRemoteOutput@CDXGIOutput@@QEAA_NXZ","symbol_ids":["?IsRemoteOutput@CDXGIOutput@@QEAA_NXZ"]}
 {"@id":"?SampleAdapters@CDXGIFactory@@QEAAJXZ","symbol_ids":["?SampleAdapters@CDXGIFactory@@QEAAJXZ","CDXGIFactory::SampleAdapters"]}
+{"@id":"?SetPrivateData@CDXGISwapChain@@WII@EAAJAEBU_GUID@@IPEBX@Z","symbol_ids":["?SetPrivateData@CDXGISwapChain@@WII@EAAJAEBU_GUID@@IPEBX@Z"]}
 {"@id":"IsGetProcessUIContextInformationPresent","symbol_ids":["IsGetProcessUIContextInformationPresent"]}
 {"@id":"__DllMainCRTStartup$filt$1","symbol_ids":["__DllMainCRTStartup$filt$1"]}

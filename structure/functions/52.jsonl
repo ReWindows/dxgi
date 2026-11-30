@@ -7,5 +7,7 @@
 {"@id":"?Release@?$CMTUseCountedObject@VCDXGISwapChain@@@@W7EAAKXZ","symbol_ids":["?Release@?$CMTUseCountedObject@VCDXGISwapChain@@@@W7EAAKXZ"]}
 {"@id":"ATL::`dynamic initializer for '_AtlWinModule''","symbol_ids":["ATL::`dynamic initializer for '_AtlWinModule''"]}
 {"@id":"McGenEventUnregister","symbol_ids":["McGenEventUnregister"]}
+{"@id":"__imp_load_MonitorFromWindow","symbol_ids":["__imp_load_MonitorFromWindow"]}
+{"@id":"`CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList>::Flush'::`1'::catch$0","symbol_ids":["`CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList>::Flush'::`1'::catch$0"]}
 {"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$3","symbol_ids":["`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$3"]}
 {"@id":"`CLazyModule::RemoveGlobalDCompositionInfo'::`1'::dtor$0","symbol_ids":["`CLazyModule::RemoveGlobalDCompositionInfo'::`1'::dtor$0"]}

@@ -6,4 +6,3 @@
 {"@id":"__imp_load_CreateRectRgnIndirect","symbol_ids":["__imp_load_CreateRectRgnIndirect"]}
 {"@id":"`CDXGIOutputDuplication::AcquireNextFrame'::`1'::dtor$4","symbol_ids":["`CDXGIOutputDuplication::AcquireNextFrame'::`1'::dtor$4"]}
 {"@id":"`CMTUseCountedObject<CDXGISwapChain>::CMTUseCountedObject<CDXGISwapChain>'::`1'::dtor$1","symbol_ids":["`CMTUseCountedObject<CDXGISwapChain>::CMTUseCountedObject<CDXGISwapChain>'::`1'::dtor$1"]}
-{"@id":"`CUseCountedObject<CD3D12Resource>::CUseCountedObject<CD3D12Resource>'::`1'::dtor$2","symbol_ids":["`CUseCountedObject<CD3D12Resource>::CUseCountedObject<CD3D12Resource>'::`1'::dtor$2"]}

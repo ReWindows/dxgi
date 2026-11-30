@@ -1,7 +1,6 @@
 {"@id":"??0bad_alloc@std@@QEAA@AEBV01@@Z","symbol_ids":["??0bad_alloc@std@@QEAA@AEBV01@@Z"]}
 {"@id":"??0bad_alloc@std@@QEAA@XZ","symbol_ids":["??0bad_alloc@std@@QEAA@XZ"]}
 {"@id":"??1?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@QEAA@XZ","symbol_ids":["??1?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@QEAA@XZ"]}
-{"@id":"?CreateTrackedFence@CD3D12Device@@UEAAJ_KPEBU_SECURITY_ATTRIBUTES@@KIPEAPEAUDXGI_INTERNAL_TRACKED_FENCE@@PEAPEAX@Z","symbol_ids":["?CreateTrackedFence@CD3D12Device@@UEAAJ_KPEBU_SECURITY_ATTRIBUTES@@KIPEAPEAUDXGI_INTERNAL_TRACKED_FENCE@@PEAPEAX@Z"]}
 {"@id":"?GetFrameMoveRects@CDXGIOutputDuplication@@UEAAJIPEAUDXGI_OUTDUPL_MOVE_RECT@@PEAI@Z","symbol_ids":["?GetFrameMoveRects@CDXGIOutputDuplication@@UEAAJIPEAUDXGI_OUTDUPL_MOVE_RECT@@PEAI@Z"]}
 {"@id":"?HasTransparency@@YA_NW4DXGI_ALPHA_MODE@@@Z","symbol_ids":["?HasTransparency@@YA_NW4DXGI_ALPHA_MODE@@@Z"]}
 {"@id":"?_Reserve@?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@IEAAX_K@Z","symbol_ids":["?_Reserve@?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@IEAAX_K@Z","std::vector<SOutputDesc,std::allocator<SOutputDesc> >::_Reserve"]}

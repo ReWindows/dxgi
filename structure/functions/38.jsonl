@@ -1,5 +1,5 @@
 {"@id":"?CreateInstance@?$CComObject@VCDXGIOutputDuplication@@@ATL@@SAJPEAPEAV12@@Z","symbol_ids":["?CreateInstance@?$CComObject@VCDXGIOutputDuplication@@@ATL@@SAJPEAPEAV12@@Z"]}
-{"@id":"?GetDevice@CDXGISwapChain@@WDA@EAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?GetDevice@CDXGISwapChain@@WDA@EAAJAEBU_GUID@@PEAPEAX@Z"]}
+{"@id":"?QueryInterface@?$CComObject@VCDXGIFactory@@@ATL@@WKI@EAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@?$CComObject@VCDXGIFactory@@@ATL@@WKI@EAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?SwapEffectFlip@@YA_NW4DXGI_SWAP_EFFECT@@@Z","symbol_ids":["?SwapEffectFlip@@YA_NW4DXGI_SWAP_EFFECT@@@Z"]}
-{"@id":"?find@?$_Tree@V?$_Tmap_traits@U_LUID@@_NU?$less@U_LUID@@@std@@V?$allocator@U?$pair@$$CBU_LUID@@_N@std@@@3@$0A@@std@@@std@@QEAA?AV?$_Tree_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBU_LUID@@_N@std@@@std@@@std@@@2@AEBU_LUID@@@Z","symbol_ids":["?find@?$_Tree@V?$_Tmap_traits@U_LUID@@_NU?$less@U_LUID@@@std@@V?$allocator@U?$pair@$$CBU_LUID@@_N@std@@@3@$0A@@std@@@std@@QEAA?AV?$_Tree_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBU_LUID@@_N@std@@@std@@@std@@@2@AEBU_LUID@@@Z"]}
+{"@id":"?_GetEntries@?$CDXGIResourceImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput5@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ","symbol_ids":["?_GetEntries@?$CDXGIResourceImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput5@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ"]}
 {"@id":"IsDwmpDxgiIsThreadDesktopCompositedPresent","symbol_ids":["IsDwmpDxgiIsThreadDesktopCompositedPresent"]}

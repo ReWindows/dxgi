@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 21 member(s).
+// Reconstructed from dxgi.dll by Windissect. 22 member(s).
 class CDXGIIndirectSwapChain {
 public:
     // Category: Method | Source: PDB Internal
@@ -37,6 +37,9 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?SetMetaData@CDXGIIndirectSwapChain@@QEAAJIPEAX_N@Z
     long SetMetaData(unsigned int, void *, bool);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?StopIndirectDisplaySession@CDXGIIndirectSwapChain@@QEAAXPEAUIDXGIOutput@@PEAUIUnknown@@@Z
+    void StopIndirectDisplaySession(IDXGIOutput *, IUnknown *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?UCBreakCyclicReferences@CDXGIIndirectSwapChain@@UEAAXXZ
     virtual void UCBreakCyclicReferences();

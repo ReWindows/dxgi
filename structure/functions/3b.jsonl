@@ -1,9 +1,9 @@
-{"@id":"?QueryInterface@?$CComObject@VCDXGIFactory@@@ATL@@WFA@EAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@?$CComObject@VCDXGIFactory@@@ATL@@WFA@EAAJAEBU_GUID@@PEAPEAX@Z"]}
-{"@id":"?Release@?$CMTUseCountedObject@VCDXGISwapChain@@@@UEAAKXZ","symbol_ids":["?Release@?$CMTUseCountedObject@VCDXGISwapChain@@@@UEAAKXZ","CMTUseCountedObject<CDXGISwapChain>::Release"]}
+{"@id":"?LogDroppedAPICallIfEnabled@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAXW4DXGI_INTERNAL_MARKER_OP@@@Z","symbol_ids":["?LogDroppedAPICallIfEnabled@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAXW4DXGI_INTERNAL_MARKER_OP@@@Z"]}
+{"@id":"?Release@?$CMTUseCountedObject@VCDXGISwapChain@@@@UEAAKXZ","symbol_ids":["?Release@?$CMTUseCountedObject@VCDXGISwapChain@@@@UEAAKXZ"]}
+{"@id":"?Release@?$CUseCountedObject@V?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@W7EAAKXZ","symbol_ids":["?Release@?$CUseCountedObject@V?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@W7EAAKXZ"]}
 {"@id":"?ReleaseAndAcquireBuffer@CDXGIIndirectSwapChain@@UEAAJIPEAXPEAIPEAPEAUIDXGIResource@@@Z","symbol_ids":["?ReleaseAndAcquireBuffer@CDXGIIndirectSwapChain@@UEAAJIPEAXPEAIPEAPEAUIDXGIResource@@@Z"]}
-{"@id":"?RemoveDevice@CD3D12Device@@UEAAXJ@Z","symbol_ids":["?RemoveDevice@CD3D12Device@@UEAAXJ@Z"]}
-{"@id":"?SetPrivateDataInterface@CDXGISwapChain@@WDA@EAAJAEBU_GUID@@PEBUIUnknown@@@Z","symbol_ids":["?SetPrivateDataInterface@CDXGISwapChain@@WDA@EAAJAEBU_GUID@@PEBUIUnknown@@@Z"]}
 {"@id":"__imp_load_CreateWindowExA","symbol_ids":["__imp_load_CreateWindowExA"]}
+{"@id":"__tailMerge_api_ms_win_dwmapi_l1_1_0_dll","symbol_ids":["__tailMerge_api_ms_win_dwmapi_l1_1_0_dll"]}
 {"@id":"`CDXGIFactory::CreateSwapChainValidate'::`1'::dtor$4","symbol_ids":["`CDXGIFactory::CreateSwapChainValidate'::`1'::dtor$4"]}
 {"@id":"`CDXGIFactory::SampleAdaptersWorker'::`1'::dtor$2","symbol_ids":["`CDXGIFactory::SampleAdaptersWorker'::`1'::dtor$2"]}
 {"@id":"`CDXGISwapChain::CCreateFullscreenSentinel::~CCreateFullscreenSentinel'::`1'::catch$1","symbol_ids":["`CDXGISwapChain::CCreateFullscreenSentinel::~CCreateFullscreenSentinel'::`1'::catch$1"]}

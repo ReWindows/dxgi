@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 60 member(s).
+// Reconstructed from dxgi.dll by Windissect. 61 member(s).
 class CDXGIOutput {
 public:
     // Category: Method | Source: PDB Internal
@@ -37,9 +37,6 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?FillModeDescFromRemoteDesktop@CDXGIOutput@@QEAAXPEAUDXGI_MODE_DESC1@@PEAW4DXGI_MODE_ROTATION@@@Z
     void FillModeDescFromRemoteDesktop(DXGI_MODE_DESC1*, int *);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?FinalRelease@CDXGIOutput@@QEAAXXZ
-    void FinalRelease();
     // Category: Method | Source: PDB Internal
     // Symbol: ?FindClosestMatchingMode@CDXGIOutput@@UEAAJPEBUDXGI_MODE_DESC@@PEAU2@PEAUIUnknown@@@Z
     virtual long FindClosestMatchingMode(DXGI_MODE_DESC const *, DXGI_MODE_DESC *, IUnknown *);
@@ -110,6 +107,9 @@ public:
     // Symbol: ?GetMonitorRect@CDXGIOutput@@QEAAXPEAUtagRECT@@@Z
     void GetMonitorRect(tagRECT *);
     // Category: Accessor | Source: PDB Internal
+    // Symbol: ?GetMultiplaneOverlayCaps@CDXGIOutput@@UEAAJPEAUIUnknown@@PEAUDXGI_MULTIPLANE_OVERLAY_CAPS@@@Z
+    virtual long GetMultiplaneOverlayCaps(IUnknown *, DXGI_MULTIPLANE_OVERLAY_CAPS *);
+    // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetParent@CDXGIOutput@@UEAAJAEBU_GUID@@PEAPEAX@Z
     virtual long GetParent(_GUID const &, void * *);
     // Category: Accessor | Source: PDB Internal
@@ -121,6 +121,9 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsIndependentFlipSupported@CDXGIOutput@@UEAAHXZ
     virtual int IsIndependentFlipSupported();
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?IsMPOAllowed@CDXGIOutput@@QEAA_NXZ
+    bool IsMPOAllowed();
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsRemoteOutput@CDXGIOutput@@QEAA_NXZ
     bool IsRemoteOutput();

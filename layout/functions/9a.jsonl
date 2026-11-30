@@ -1,10 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":151696,"/size":16,"@id":"?GetDevice@CDXGISwapChain@@WCI@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":302028,"/size":411,"@id":"?GetOutput@CDXGIFactory@@AEAA?AV?$CComPtr@UIDXGIOutput@@@ATL@@AEBU_LUID@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48912,"/size":348,"@id":"?InstanceThunks@CDXGIBaseAdapter@@UEAAJW4DXGI_THUNKS_VERSION@@PEAIIPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":15360,"/size":131,"@id":"?RegisterStereoStatusEvent@CDXGIFactory@@UEAAJPEAXPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":129900,"/size":35,"@id":"?RemoveAll@?$CSimpleArray@GV?$CSimpleArrayEqualHelper@G@ATL@@@ATL@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":268488,"/size":152,"@id":"?SetHudSupported@CDXGIOutput@@QEBAX_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":153408,"/size":16,"@id":"?UCAddUse@?$CUseCountedObject@VCD3D12Resource@@@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":148448,"/size":32,"@id":"__imp_load_DestroyWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":154817,"/size":12,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGISwapChain3>::SetPrivateDataHelper'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":154723,"/size":12,"@id":"`std::make_pair<_GUID const & __ptr64,CPrivateData>'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":312596,"/size":569,"@id":"?GetOutput@CDXGIFactory@@AEAA?AV?$CComPtr@UIDXGIOutput@@@ATL@@AEBU_LUID@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42880,"/size":351,"@id":"?InstanceThunks@CDXGIBaseAdapter@@UEAAJW4DXGI_THUNKS_VERSION@@PEAIIPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17440,"/size":131,"@id":"?RegisterStereoStatusEvent@CDXGIFactory@@UEAAJPEAXPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19144,"/size":35,"@id":"?RemoveAll@?$CSimpleArray@GV?$CSimpleArrayEqualHelper@G@ATL@@@ATL@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":269776,"/size":144,"@id":"?SetHudSupported@CDXGIOutput@@QEBAX_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128624,"/size":32,"@id":"__imp_load_DestroyWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129392,"/size":32,"@id":"__imp_load_LoadIconA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":296431,"/size":40,"@id":"`CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList>::Blt'::`1'::catch$0"}

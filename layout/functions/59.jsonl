@@ -1,8 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":29196,"/size":185,"@id":"??0?$CComObject@VCDXGIOutput@@@ATL@@QEAA@PEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":213264,"/size":12,"@id":"??1?$vector@GV?$allocator@G@std@@@std@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":367744,"/size":760,"@id":"?EnsureChildDevice@CD3D12Device@@UEAAJPEAUIDXGIAdapter@@W4DXGI_INTERNAL_CHILD_DEVICE_TYPE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":153008,"/size":16,"@id":"?Release@?$CMTUseCountedObject@VCDXGISwapPool@@@@WDA@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":65936,"/size":32,"@id":"?TakeLock@CLockedFactoryChild@@UEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":376196,"/size":16,"@id":"`CDXGIIndirectSwapChain::CDXGIIndirectSwapChain'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":320124,"/size":45,"@id":"`CDXGISwapChain::CreateHybridFSSurfaces'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":156589,"/size":32,"@id":"`std::vector<SOutputDesc,std::allocator<SOutputDesc> >::operator='::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31340,"/size":260,"@id":"??0?$CComObject@VCDXGIOutput@@@ATL@@QEAA@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205764,"/size":12,"@id":"??1?$vector@GV?$allocator@G@std@@@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":117204,"/size":674,"@id":"?CheckOcclusion@CDXGIFactory@@SAJPEAUHWND__@@0PEA_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":321344,"/size":32,"@id":"?QueryInterface@?$CDelegatingUseCountedObject@V?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":130896,"/size":16,"@id":"?Release@?$CComObject@VCDXGIOutput@@@ATL@@W7EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60256,"/size":32,"@id":"?TakeLock@CLockedFactoryChild@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":308235,"/size":27,"@id":"`CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList>::EnsureChildDevice'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":362868,"/size":19,"@id":"`CDXGIIndirectSwapChain::CDXGIIndirectSwapChain'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":335162,"/size":45,"@id":"`CDXGISwapChain::CreateHybridFSSurfaces'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":293789,"/size":32,"@id":"`std::vector<SOutputDesc,std::allocator<SOutputDesc> >::operator='::`1'::catch$0"}

@@ -1,3 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":310684,"/size":182,"@id":"?_Reallocate@?$vector@PEAVCDXGIFactory@@V?$allocator@PEAVCDXGIFactory@@@std@@@std@@IEAAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":147392,"/size":32,"@id":"__imp_load_TranslateMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":155344,"/size":32,"@id":"`CDXGIOutput::GetModeList'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":326872,"/size":182,"@id":"?_Reallocate@?$vector@PEAVCDXGIFactory@@V?$allocator@PEAVCDXGIFactory@@@std@@@std@@IEAAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127440,"/size":32,"@id":"__imp_load_TranslateMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":126224,"/size":128,"@id":"__tailMerge_ext_ms_win_rtcore_gdi_devcaps_l1_1_0_dll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":266778,"/size":32,"@id":"`CDXGIOutput::GetModeList'::`1'::catch$0"}

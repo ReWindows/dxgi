@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 7 member(s).
+// Reconstructed from dxgi.dll by Windissect. 9 member(s).
 class SAdapterDesc {
 public:
     // Category: Method | Source: PDB Internal
@@ -14,11 +14,14 @@ public:
     // Symbol: ?IsSoftware@SAdapterDesc@@QEBA_NXZ
     bool IsSoftware() const;
     // Category: Ctor | Source: PDB Internal
-    // Symbol: ??0SAdapterDesc@@QEAA@AEBU0@@Z
-    SAdapterDesc(SAdapterDesc const &);
-    // Category: Ctor | Source: PDB Internal
     // Symbol: ??0SAdapterDesc@@QEAA@PEAU_D3DKMT_ADAPTERINFO@@_NP6AJPEBU_D3DKMT_QUERYADAPTERINFO@@@Z@Z
     SAdapterDesc(_D3DKMT_ADAPTERINFO *, bool, long ( *)(_D3DKMT_QUERYADAPTERINFO const *));
+    // Category: Ctor | Source: PDB Internal
+    // Symbol: ??0SAdapterDesc@@QEAA@$$QEAU0@@Z
+    SAdapterDesc(SAdapterDesc &&);
+    // Category: Ctor | Source: PDB Internal
+    // Symbol: ??0SAdapterDesc@@QEAA@AEBU0@@Z
+    SAdapterDesc(SAdapterDesc const &);
     // Category: Dtor | Source: PDB Internal
     // Symbol: ??1SAdapterDesc@@QEAA@XZ
     ~SAdapterDesc();

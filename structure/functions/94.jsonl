@@ -1,10 +1,11 @@
 {"@id":"??$UnspecifiedDMF@$00@@YA_NAEBVCDXGIModeDesc@@@Z","symbol_ids":["??$UnspecifiedDMF@$00@@YA_NAEBVCDXGIModeDesc@@@Z"]}
 {"@id":"??1?$CComObjectRootExDxgi@VCComMultiThreadModelDxgi@@@@QEAA@XZ","symbol_ids":["??1?$CComObjectRootExDxgi@VCComMultiThreadModelDxgi@@@@QEAA@XZ"]}
 {"@id":"??1CLockedDLLGlobals@@QEAA@XZ","symbol_ids":["??1CLockedDLLGlobals@@QEAA@XZ"]}
-{"@id":"?AcquireResource@CD3D12Device@@UEAAXPEAUIDXGIResource@@@Z","symbol_ids":["?AcquireResource@CD3D12Device@@UEAAXPEAUIDXGIResource@@@Z"]}
+{"@id":"??1COptLock@CCriticalSection@@QEAA@XZ","symbol_ids":["??1COptLock@CCriticalSection@@QEAA@XZ"]}
 {"@id":"?CloserDMF@?$CCloserDMF@$0A@@@UEBA_NAEBVCDXGIModeDesc@@0@Z","symbol_ids":["?CloserDMF@?$CCloserDMF@$0A@@@UEBA_NAEBVCDXGIModeDesc@@0@Z"]}
-{"@id":"?GetCompositionSurface@CSwapBuffer@@UEAAPEAXXZ","symbol_ids":["?GetCompositionSurface@CSwapBuffer@@UEAAPEAXXZ"]}
 {"@id":"?GetDesc@CSourceBitsDIBSection@@UEAAXPEAUDXGI_SURFACE_DESC@@@Z","symbol_ids":["?GetDesc@CSourceBitsDIBSection@@UEAAXPEAUDXGI_SURFACE_DESC@@@Z"]}
+{"@id":"?QueryInterface@?$CComObject@VCDXGIFactory@@@ATL@@WKA@EAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@?$CComObject@VCDXGIFactory@@@ATL@@WKA@EAAJAEBU_GUID@@PEAPEAX@Z"]}
+{"@id":"?SetPrivateData@?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAJAEBU_GUID@@IPEBX@Z","symbol_ids":["?SetPrivateData@?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAJAEBU_GUID@@IPEBX@Z"]}
 {"@id":"?UCAddUse@CPublicUseCountWatcher@@UEAAKXZ","symbol_ids":["?UCAddUse@CPublicUseCountWatcher@@UEAAKXZ"]}
 {"@id":"?remove@?$list@PEAVCDXGIAdapter@@V?$allocator@PEAVCDXGIAdapter@@@std@@@std@@QEAAXAEBQEAVCDXGIAdapter@@@Z","symbol_ids":["?remove@?$list@PEAVCDXGIAdapter@@V?$allocator@PEAVCDXGIAdapter@@@std@@@std@@QEAAXAEBQEAVCDXGIAdapter@@@Z"]}
 {"@id":"CreateDXGIFactory2","symbol_ids":["CreateDXGIFactory2"]}

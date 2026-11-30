@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":383320,"/size":120,"@id":"??0?$CComObject@VCDXGI2Display@@@ATL@@QEAA@PEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":213972,"/size":104,"@id":"??1CETWEvent_IDXGISwapChain_GetFrameStatistics@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":133320,"/size":104,"@id":"??8@YA_NAEBUDXGI_DDI_MODE_DESC@@0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":75904,"/size":102,"@id":"?IsFullscreenDDAAllowed@CDXGISwapChain@@IEAA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":304056,"/size":72,"@id":"?IsWindowCloaked@@YAHPEAUHWND__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":222096,"/size":496,"@id":"?MapDesktopSurface@CDXGIOutputDuplication@@UEAAJPEAUDXGI_MAPPED_RECT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":130236,"/size":84,"@id":"?Unlock@ObjectLock@?$CMTUseCountedObjectRootEx@UILockOwner@@@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":217566,"/size":12,"@id":"`CDXGIOutputDuplication::AcquireNextFrame'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":156482,"/size":19,"@id":"`SAdapterDesc::SAdapterDesc'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":154587,"/size":23,"@id":"`std::_Uninit_move<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo> > > > * __ptr64,std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo> > > > * __ptr64,std::_Wrap_alloc<std::allocator<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo> > > > > >,std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo> > > > >'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":370084,"/size":103,"@id":"??0?$CComObject@VCDXGI2Display@@@ATL@@QEAA@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206576,"/size":104,"@id":"??1CETWEvent_IDXGISwapChain_GetFrameStatistics@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":114508,"/size":100,"@id":"??8@YA_NAEBUDXGI_DDI_MODE_DESC@@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":68824,"/size":91,"@id":"?IsFullscreenDDAAllowed@CDXGISwapChain@@IEAA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":316112,"/size":72,"@id":"?IsWindowCloaked@@YAHPEAUHWND__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214896,"/size":464,"@id":"?MapDesktopSurface@CDXGIOutputDuplication@@UEAAJPEAUDXGI_MAPPED_RECT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":319024,"/size":176,"@id":"?OpenSharedResource@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAJPEAXHAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210746,"/size":12,"@id":"`CDXGIOutputDuplication::AcquireNextFrame'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":135770,"/size":19,"@id":"`SAdapterDesc::SAdapterDesc'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":134002,"/size":23,"@id":"`std::_Uninit_move<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo> > > > * __ptr64,std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo> > > > * __ptr64,std::_Wrap_alloc<std::allocator<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo> > > > > >,std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo> > > > >'::`1'::catch$0"}

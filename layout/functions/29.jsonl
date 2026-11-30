@@ -1,7 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":289988,"/size":44,"@id":"??1CFinalReleaseSentinel@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":313756,"/size":506,"@id":"?AddAppCompatHighDPIAwareRegKey@@YAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":84240,"/size":85,"@id":"?ChooseAndAddRefTargetOutput@CDXGISwapChain@@IEAAXPEAVCDXGIOutput@@PEAPEAV2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":76848,"/size":307,"@id":"?DestroyBackBuffers@CDXGISwapChain@@IEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":374032,"/size":256,"@id":"?Release@?$CUseCountedObject@VCD3D12Resource@@@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":333752,"/size":100,"@id":"?ReleaseLastIndirectBuffer@CDXGISwapChain@@AEAAJIPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":269269,"/size":12,"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGILightweightDevice>::SetPrivateDataHelper'::`1'::dtor$6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":292812,"/size":44,"@id":"??1CFinalReleaseSentinel@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":329580,"/size":506,"@id":"?AddAppCompatHighDPIAwareRegKey@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":92932,"/size":307,"@id":"?DestroyBackBuffers@CDXGISwapChain@@IEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":347840,"/size":80,"@id":"?ReleaseLastIndirectBuffer@CDXGISwapChain@@AEAAJIPEAX@Z"}

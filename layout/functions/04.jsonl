@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":290032,"/size":24,"@id":"??1CFinalReleaseSentinel@?$TComObject@VCD3D12Device@@@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":213728,"/size":72,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IHKAAAB@@@V?$Valid@$0IIHKAAAB@@@V?$Valid@$0IIHKAAAF@@@V?$Valid@$0IIHKAAAL@@@V?$Valid@$0IIHKAAAE@@@VNoOp@@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@@@VDXGIContractHrBase@@@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30548,"/size":32,"@id":"?IsRemoteOutput@CDXGIOutput@@QEAA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":71296,"/size":365,"@id":"?SampleAdapters@CDXGIFactory@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":150356,"/size":84,"@id":"IsGetProcessUIContextInformationPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":161997,"/size":84,"@id":"__DllMainCRTStartup$filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206248,"/size":72,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IHKAAAB@@@V?$Valid@$0IIHKAAAB@@@V?$Valid@$0IIHKAAAF@@@V?$Valid@$0IIHKAAAL@@@V?$Valid@$0IIHKAAAE@@@VNoOp@@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@@@VDXGIContractHrBase@@@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32284,"/size":32,"@id":"?IsRemoteOutput@CDXGIOutput@@QEAA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":61664,"/size":350,"@id":"?SampleAdapters@CDXGIFactory@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133120,"/size":16,"@id":"?SetPrivateData@CDXGISwapChain@@WII@EAAJAEBU_GUID@@IPEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":125632,"/size":96,"@id":"IsGetProcessUIContextInformationPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":141513,"/size":84,"@id":"__DllMainCRTStartup$filt$1"}

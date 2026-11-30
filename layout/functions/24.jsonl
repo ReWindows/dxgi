@@ -1,10 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":145628,"/size":12,"@id":"??1exception@@UEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":151328,"/size":16,"@id":"?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WIA@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":130564,"/size":524,"@id":"?EvalAvailability@StereoModuleData@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":153168,"/size":16,"@id":"?GetChildDevice@CD3D12Device@@UEAAPEAUIDXGIDeviceInternal3@@W4DXGI_INTERNAL_CHILD_DEVICE_TYPE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":333692,"/size":60,"@id":"?Release@?$CComPtrBase@UIDXGIDeviceInternal3@@@ATL@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":278472,"/size":560,"@id":"?RemoveGlobalDCompositionInfo@CLazyModule@@QEAAXPEAUHWND__@@PEAUIUnknown@@_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":267072,"/size":524,"@id":"?ResolvingNonConvertingCopy@@YAXPEAUIDXGIDeviceInternal3@@PEAUIDXGIResource@@1PEBUSUBRESOURCE_BLT_MAP@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":228160,"/size":144,"@id":"?SetVideoMemoryReservation@CDXGIAdapter@@UEAAJIW4DXGI_MEMORY_SEGMENT_GROUP@@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":269257,"/size":12,"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGILightweightDevice>::SetPrivateDataHelper'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":154841,"/size":16,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGISwapChain3>::SetPrivateDataHelper'::`1'::dtor$7"}
+{"/cfg_edges":[],"/instructions":[],"/rva":292884,"/size":24,"@id":"??1CFinalReleaseSentinel@?$TComObject@V?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":122348,"/size":12,"@id":"??1exception@@UEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60432,"/size":478,"@id":"?EvalAvailability@StereoModuleData@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":347796,"/size":44,"@id":"?Release@?$CComPtrBase@UIDXGIDeviceInternal3@@@ATL@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":279900,"/size":452,"@id":"?RemoveGlobalDCompositionInfo@CLazyModule@@QEAAXPEAUHWND__@@PEAUIUnknown@@_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":268400,"/size":475,"@id":"?ResolvingNonConvertingCopy@@YAXPEAUIDXGIDeviceInternal3@@PEAUIDXGIResource@@1PEBUSUBRESOURCE_BLT_MAP@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":220992,"/size":144,"@id":"?SetVideoMemoryReservation@CDXGIAdapter@@UEAAJIW4DXGI_MEMORY_SEGMENT_GROUP@@_K@Z"}

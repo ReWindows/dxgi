@@ -1,7 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":230448,"/size":716,"@id":"??$GetDisplayModeListImpl@UDXGI_MODE_DESC@@@CDXGIOutput@@QEAAJW4DXGI_FORMAT@@IPEAIPEAUDXGI_MODE_DESC@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":243324,"/size":76,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0MAAAAAAN@@@V?$Valid@$0MAAAACLG@@@V?$Valid@$0MABOAAAG@@@V?$Valid@$0MABOAAAF@@@V?$Valid@$0MABOAAAM@@@VNoOp@@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@@@@@YAII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":134272,"/size":32,"@id":"??1ProxyFlipInfo@CDXGISwapChain@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43164,"/size":44,"@id":"??2@YAPEAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":328376,"/size":267,"@id":"?GetPresentViaGdiSrc@CDXGISwapChain@@AEAA?AV?$CComPtr@UIDXGISurface1@@@ATL@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":134800,"/size":28,"@id":"?SwapEffectSequential@@YA_NW4DXGI_SWAP_EFFECT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":148176,"/size":32,"@id":"__imp_load_DefWindowProcA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":223980,"/size":712,"@id":"??$GetDisplayModeListImpl@UDXGI_MODE_DESC@@@CDXGIOutput@@QEAAJW4DXGI_FORMAT@@IPEAIPEAUDXGI_MODE_DESC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":239844,"/size":76,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0MAAAAAAN@@@V?$Valid@$0MAAAACLG@@@V?$Valid@$0MABOAAAG@@@V?$Valid@$0MABOAAAF@@@V?$Valid@$0MABOAAAM@@@VNoOp@@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@@@@@YAII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":131156,"/size":44,"@id":"??1?$ScopeExit@V<lambda_078b72dd94abf7d63532289aa0d2321f>@@@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":104276,"/size":32,"@id":"??1ProxyFlipInfo@CDXGISwapChain@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36344,"/size":44,"@id":"??2@YAPEAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":342620,"/size":237,"@id":"?GetPresentViaGdiSrc@CDXGISwapChain@@AEAA?AV?$CComPtr@UIDXGISurface1@@@ATL@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":99260,"/size":36,"@id":"?SwapEffectSequential@@YA_NW4DXGI_SWAP_EFFECT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128256,"/size":32,"@id":"__imp_load_DefWindowProcA"}

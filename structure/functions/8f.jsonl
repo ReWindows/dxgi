@@ -1,10 +1,10 @@
 {"@id":"??$_Uninit_move@PEAU?$pair@IUSOutputDesc@@@std@@PEAU12@V?$allocator@U?$pair@IUSOutputDesc@@@std@@@2@U12@@std@@YAPEAU?$pair@IUSOutputDesc@@@0@PEAU10@00AEAU?$_Wrap_alloc@V?$allocator@U?$pair@IUSOutputDesc@@@std@@@std@@@0@0U_Nonscalar_ptr_iterator_tag@0@@Z","symbol_ids":["??$_Uninit_move@PEAU?$pair@IUSOutputDesc@@@std@@PEAU12@V?$allocator@U?$pair@IUSOutputDesc@@@std@@@2@U12@@std@@YAPEAU?$pair@IUSOutputDesc@@@0@PEAU10@00AEAU?$_Wrap_alloc@V?$allocator@U?$pair@IUSOutputDesc@@@std@@@std@@@0@0U_Nonscalar_ptr_iterator_tag@0@@Z"]}
-{"@id":"??4?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@QEAAAEAV01@AEBV01@@Z","symbol_ids":["??4?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@QEAAAEAV01@AEBV01@@Z","std::vector<SOutputDesc,std::allocator<SOutputDesc> >::operator="]}
-{"@id":"?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WFI@EAAKXZ","symbol_ids":["?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WFI@EAAKXZ"]}
+{"@id":"??4?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@QEAAAEAV01@AEBV01@@Z","symbol_ids":["??4?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@QEAAAEAV01@AEBV01@@Z"]}
 {"@id":"?CloserDMF@?$CCloserDMF@$02@@UEBA_NAEBVCDXGIModeDesc@@0@Z","symbol_ids":["?CloserDMF@?$CCloserDMF@$02@@UEBA_NAEBVCDXGIModeDesc@@0@Z"]}
 {"@id":"?GetMetaData@CDXGIIndirectSwapChain@@UEAAJIPEAXPEAI@Z","symbol_ids":["?GetMetaData@CDXGIIndirectSwapChain@@UEAAJIPEAXPEAI@Z"]}
 {"@id":"?IsCompositionBinding@CDXGISwapChain@@QEBA_NXZ","symbol_ids":["?IsCompositionBinding@CDXGISwapChain@@QEBA_NXZ","CDXGISwapChain::IsCompositionBinding"]}
+{"@id":"?Release@?$CMTUseCountedObject@VCDXGISwapChain@@@@WKA@EAAKXZ","symbol_ids":["?Release@?$CMTUseCountedObject@VCDXGISwapChain@@@@WKA@EAAKXZ"]}
 {"@id":"?SetPrivateFrameDuration@CDXGISwapChain@@UEAAJI@Z","symbol_ids":["?SetPrivateFrameDuration@CDXGISwapChain@@UEAAJI@Z"]}
+{"@id":"?_GetEntries@?$CDXGIDeviceSubObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput5@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ","symbol_ids":["?_GetEntries@?$CDXGIDeviceSubObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput5@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ"]}
 {"@id":"?_Xran@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEBAXXZ","symbol_ids":["?_Xran@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEBAXXZ"]}
-{"@id":"DefWindowProcA","symbol_ids":["DefWindowProcA"]}
 {"@id":"`CSourceBitsExistingDXGISurface::CSourceBitsExistingDXGISurface'::`1'::dtor$0","symbol_ids":["`CSourceBitsExistingDXGISurface::CSourceBitsExistingDXGISurface'::`1'::dtor$0"]}

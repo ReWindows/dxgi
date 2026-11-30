@@ -1,8 +1,10 @@
-{"@id":"??0?$CComObject@VCDXGIOutput@@@ATL@@QEAA@PEAX@Z","symbol_ids":["??0?$CComObject@VCDXGIOutput@@@ATL@@QEAA@PEAX@Z","ATL::CComObject<CDXGIOutput>::CComObject<CDXGIOutput>"]}
+{"@id":"??0?$CComObject@VCDXGIOutput@@@ATL@@QEAA@PEAX@Z","symbol_ids":["??0?$CComObject@VCDXGIOutput@@@ATL@@QEAA@PEAX@Z"]}
 {"@id":"??1?$vector@GV?$allocator@G@std@@@std@@QEAA@XZ","symbol_ids":["??1?$vector@GV?$allocator@G@std@@@std@@QEAA@XZ","??1?$vector@UDISPLAYCONFIG_MODE_INFO@@V?$allocator@UDISPLAYCONFIG_MODE_INFO@@@std@@@std@@QEAA@XZ","??1?$vector@UDISPLAYCONFIG_PATH_INFO@@V?$allocator@UDISPLAYCONFIG_PATH_INFO@@@std@@@std@@QEAA@XZ","??1?$vector@U_D3DKMT_ADAPTERINFO@@V?$allocator@U_D3DKMT_ADAPTERINFO@@@std@@@std@@QEAA@XZ"]}
-{"@id":"?EnsureChildDevice@CD3D12Device@@UEAAJPEAUIDXGIAdapter@@W4DXGI_INTERNAL_CHILD_DEVICE_TYPE@@@Z","symbol_ids":["?EnsureChildDevice@CD3D12Device@@UEAAJPEAUIDXGIAdapter@@W4DXGI_INTERNAL_CHILD_DEVICE_TYPE@@@Z"]}
-{"@id":"?Release@?$CMTUseCountedObject@VCDXGISwapPool@@@@WDA@EAAKXZ","symbol_ids":["?Release@?$CMTUseCountedObject@VCDXGISwapPool@@@@WDA@EAAKXZ"]}
+{"@id":"?CheckOcclusion@CDXGIFactory@@SAJPEAUHWND__@@0PEA_N@Z","symbol_ids":["?CheckOcclusion@CDXGIFactory@@SAJPEAUHWND__@@0PEA_N@Z","CDXGIFactory::CheckOcclusion"]}
+{"@id":"?QueryInterface@?$CDelegatingUseCountedObject@V?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@?$CDelegatingUseCountedObject@V?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@UEAAJAEBU_GUID@@PEAPEAX@Z","?QueryInterface@?$CUseCountedObject@V?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"]}
+{"@id":"?Release@?$CComObject@VCDXGIOutput@@@ATL@@W7EAAKXZ","symbol_ids":["?Release@?$CComObject@VCDXGIOutput@@@ATL@@W7EAAKXZ"]}
 {"@id":"?TakeLock@CLockedFactoryChild@@UEAAXXZ","symbol_ids":["?TakeLock@CLockedFactoryChild@@UEAAXXZ"]}
+{"@id":"`CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList>::EnsureChildDevice'::`1'::catch$0","symbol_ids":["`CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList>::EnsureChildDevice'::`1'::catch$0"]}
 {"@id":"`CDXGIIndirectSwapChain::CDXGIIndirectSwapChain'::`1'::dtor$1","symbol_ids":["`CDXGIIndirectSwapChain::CDXGIIndirectSwapChain'::`1'::dtor$1"]}
 {"@id":"`CDXGISwapChain::CreateHybridFSSurfaces'::`1'::dtor$0","symbol_ids":["`CDXGISwapChain::CreateHybridFSSurfaces'::`1'::dtor$0"]}
 {"@id":"`std::vector<SOutputDesc,std::allocator<SOutputDesc> >::operator='::`1'::catch$0","symbol_ids":["`std::vector<SOutputDesc,std::allocator<SOutputDesc> >::operator='::`1'::catch$0"]}

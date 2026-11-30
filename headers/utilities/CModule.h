@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 11 member(s).
+// Reconstructed from dxgi.dll by Windissect. 10 member(s).
 class CModule {
 public:
     // Category: Method | Source: PDB Internal
@@ -16,9 +16,6 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?InsertFactory@CModule@@QEAAXPEAVCDXGIFactory@@@Z
     void InsertFactory(CDXGIFactory *);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?MaximizedWindowedModeFullscreenEnabledForGameDVR@CModule@@QEBA_NPEAVCDXGIAdapter@@@Z
-    bool MaximizedWindowedModeFullscreenEnabledForGameDVR(CDXGIAdapter *) const;
     // Category: Method | Source: PDB Internal
     // Symbol: ?RecordJournalImpl@CModule@@QEAAXIPEBD_N@Z
     void RecordJournalImpl(unsigned int, char const *, bool);

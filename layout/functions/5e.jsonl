@@ -1,11 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":118444,"/size":27,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAB@@@V?$Valid@$0IAAAEAAC@@@VNoOp@@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@@@VDXGIContractHrBase@@@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":364304,"/size":185,"@id":"?CreateInstance@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@SAXAEBUTConstructorArgs@CD3D12Resource@@PEAUID3D12LayeredDevice@@PEAX2AEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":63960,"/size":916,"@id":"?DllMainInt@CModule@@QEAAHPEAUHINSTANCE__@@KPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46944,"/size":501,"@id":"?GetDesc2@CDXGIAdapter@@UEAAJPEAUDXGI_ADAPTER_DESC2@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":152944,"/size":16,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGISwapPool@@@@WDA@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":281832,"/size":128,"@id":"?_Grow@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAA_N_K_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":228532,"/size":120,"@id":"?erase@?$list@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@V?$allocator@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@2@@std@@QEAA?AV?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@2@V?$_List_const_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":96692,"/size":27,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAB@@@V?$Valid@$0IAAAEAAC@@@VNoOp@@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@@@VDXGIContractHrBase@@@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":58252,"/size":916,"@id":"?DllMainInt@CModule@@QEAAHPEAUHINSTANCE__@@KPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133280,"/size":16,"@id":"?GetColorSpace1@CDXGISwapChain@@UEAA?AW4DXGI_COLOR_SPACE_TYPE@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40672,"/size":494,"@id":"?GetDesc2@CDXGIAdapter@@UEAAJPEAUDXGI_ADAPTER_DESC2@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":131872,"/size":16,"@id":"?GetDevice@CDXGISwapChain@@WII@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":83664,"/size":501,"@id":"?ValidatePresent@CDXGISwapChain@@QEAAJPEBUSPresentArgs@@IPEBUtagRECT@@IPEBUDXGI_SCROLL_RECT@@AEBUDXGI_INTERNAL_CONTENT_PROTECTION@@PEAUIDXGIResource@@AEA_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":282536,"/size":128,"@id":"?_Grow@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAA_N_K_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":221880,"/size":120,"@id":"?erase@?$list@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@V?$allocator@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@2@@std@@QEAA?AV?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@2@V?$_List_const_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@2@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4352,"/size":25,"@id":"ATL::`dynamic initializer for '_AtlComModule''"}
-{"/cfg_edges":[],"/instructions":[],"/rva":149600,"/size":32,"@id":"__imp_load_GetRegionData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":352700,"/size":55,"@id":"`CDXGISwapPool::CreateSwapBuffer'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":355448,"/size":12,"@id":"`CDXGISwapPool::PresentFlipToken'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127056,"/size":32,"@id":"__imp_load_GetRegionData"}

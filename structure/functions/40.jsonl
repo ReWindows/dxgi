@@ -1,12 +1,9 @@
 {"@id":"??1?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGILightweightDevice@@@@QEAA@XZ","symbol_ids":["??1?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGILightweightDevice@@@@QEAA@XZ","??1?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGIOutputDuplication@@@@QEAA@XZ"]}
 {"@id":"??1?$pair@U_GUID@@VCPrivateData@@@std@@QEAA@XZ","symbol_ids":["??1?$pair@U_GUID@@VCPrivateData@@@std@@QEAA@XZ"]}
 {"@id":"??1CETWEvent_IDXGIOutput_GetFrameStatistics@@QEAA@XZ","symbol_ids":["??1CETWEvent_IDXGIOutput_GetFrameStatistics@@QEAA@XZ"]}
+{"@id":"?AddRef@?$CMTUseCountedObject@VCDXGISwapChain@@@@WII@EAAKXZ","symbol_ids":["?AddRef@?$CMTUseCountedObject@VCDXGISwapChain@@@@WII@EAAKXZ"]}
 {"@id":"?GetFrameStatisticsPartner@CDXGISwapChain@@UEAAJPEAUDXGI_FRAME_STATISTICS_PARTNER@@@Z","symbol_ids":["?GetFrameStatisticsPartner@CDXGISwapChain@@UEAAJPEAUDXGI_FRAME_STATISTICS_PARTNER@@@Z"]}
-{"@id":"?GetPrivateData@CDXGISwapChain@@WDI@EAAJAEBU_GUID@@PEAIPEAX@Z","symbol_ids":["?GetPrivateData@CDXGISwapChain@@WDI@EAAJAEBU_GUID@@PEAIPEAX@Z"]}
 {"@id":"?PrepUser@CPrepWin32Sentinel@CDXGISwapChain@@AEAAJAEBUDXGI_OUTPUT_DESC@@PEBVCDXGIModeDesc@@@Z","symbol_ids":["?PrepUser@CPrepWin32Sentinel@CDXGISwapChain@@AEAAJAEBUDXGI_OUTPUT_DESC@@PEBVCDXGIModeDesc@@@Z","CDXGISwapChain::CPrepWin32Sentinel::PrepUser"]}
-{"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChain@@@@WFI@EAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChain@@@@WFI@EAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"IsShell_IsLockedPresent","symbol_ids":["IsShell_IsLockedPresent"]}
 {"@id":"__DllMainCRTStartup$filt$5","symbol_ids":["__DllMainCRTStartup$filt$5"]}
-{"@id":"`CD3D12Device::EnsureChildDevice'::`1'::dtor$0","symbol_ids":["`CD3D12Device::EnsureChildDevice'::`1'::dtor$0"]}
 {"@id":"`CDXGIIndirectSwapChain::Create'::`1'::dtor$0","symbol_ids":["`CDXGIIndirectSwapChain::Create'::`1'::dtor$0"]}
-{"@id":"`std::make_pair<_GUID const & __ptr64,CPrivateData>'::`1'::dtor$1","symbol_ids":["`std::make_pair<_GUID const & __ptr64,CPrivateData>'::`1'::dtor$1"]}

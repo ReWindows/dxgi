@@ -1,4 +1,5 @@
-{"@id":"?CreateInstance@?$TComObject@VCD3D12Device@@@@SAXAEBUTConstructorArgs@CD3D12Device@@PEAX1AEBU_GUID@@PEAPEAX@Z","symbol_ids":["?CreateInstance@?$TComObject@VCD3D12Device@@@@SAXAEBUTConstructorArgs@CD3D12Device@@PEAX1AEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?GetGlobalMetaData@CDXGIIndirectSwapChain@@UEAAJIPEAXPEAI@Z","symbol_ids":["?GetGlobalMetaData@CDXGIIndirectSwapChain@@UEAAJIPEAXPEAI@Z"]}
 {"@id":"?InlineIsEqualUnknown@ATL@@YAHAEBU_GUID@@@Z","symbol_ids":["?InlineIsEqualUnknown@ATL@@YAHAEBU_GUID@@@Z"]}
+{"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@WNA@EAAKXZ","symbol_ids":["?Release@?$CComObject@VCDXGIFactory@@@ATL@@WNA@EAAKXZ"]}
 {"@id":"?UpgradeSwapEffect@@YA?AW4DXGI_SWAP_EFFECT@@AEBUDXGI_SWAP_CHAIN_DESC_INTERNAL@@V?$CComPtr@VCDXGIAdapter@@@ATL@@@Z","symbol_ids":["?UpgradeSwapEffect@@YA?AW4DXGI_SWAP_EFFECT@@AEBUDXGI_SWAP_CHAIN_DESC_INTERNAL@@V?$CComPtr@VCDXGIAdapter@@@ATL@@@Z","UpgradeSwapEffect"]}
+{"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGISwapChain4>::SetPrivateDataHelper'::`1'::dtor$6","symbol_ids":["`CDXGIUseCountedObjectImpl<ILockOwner,IDXGISwapChain4>::SetPrivateDataHelper'::`1'::dtor$6"]}

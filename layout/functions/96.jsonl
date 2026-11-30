@@ -1,10 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":40432,"/size":12,"@id":"??1?$CUseCountedObjectRootEx@UID3D12LayeredDevice@@@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":362256,"/size":80,"@id":"?AddRef@?$CUseCountedObject@VCD3D12Resource@@@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":151664,"/size":16,"@id":"?GetDesc@CDXGISwapChain@@WCI@EAAJPEAUDXGI_SWAP_CHAIN_DESC@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":263552,"/size":400,"@id":"?GetFrameStatistics@CDXGIOutput@@UEAAJPEAUDXGI_FRAME_STATISTICS@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":309520,"/size":88,"@id":"?_Grow_to@?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@IEBA_K_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":386039,"/size":12,"@id":"`ATL::CComObject<CDXGI2Enumeration>::CreateInstance'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":158202,"/size":12,"@id":"`ATL::CComObject<CDXGIAdapter>::CComObject<CDXGIAdapter>'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":153975,"/size":12,"@id":"`CDXGIAdapter::RegisterHardwareContentProtectionTeardownStatusEvent'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":160666,"/size":16,"@id":"`CLazyModule::CLazyModule'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":154439,"/size":40,"@id":"`std::_Hash<std::_Umap_traits<SGuid,CPrivateData,std::_Uhash_compare<SGuid,std::hash<SGuid>,std::equal_to<SGuid> >,std::allocator<std::pair<SGuid const ,CPrivateData> >,0> >::_Insert<std::pair<SGuid const ,CPrivateData> & __ptr64,std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<SGuid const ,CPrivateData> > > > >'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":263888,"/size":380,"@id":"?GetFrameStatistics@CDXGIOutput@@UEAAJPEAUDXGI_FRAME_STATISTICS@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132688,"/size":16,"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@WLI@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":325708,"/size":88,"@id":"?_Grow_to@?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@IEBA_K_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":372553,"/size":12,"@id":"`ATL::CComObject<CDXGI2Enumeration>::CreateInstance'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":134969,"/size":12,"@id":"`ATL::CComObject<CDXGIAdapter>::CComObject<CDXGIAdapter>'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":140753,"/size":12,"@id":"`CDXGIAdapter::RegisterHardwareContentProtectionTeardownStatusEvent'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133611,"/size":16,"@id":"`CLazyModule::CLazyModule'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":134268,"/size":40,"@id":"`std::_Hash<std::_Umap_traits<SGuid,CPrivateData,std::_Uhash_compare<SGuid,std::hash<SGuid>,std::equal_to<SGuid> >,std::allocator<std::pair<SGuid const ,CPrivateData> >,0> >::_Insert<std::pair<SGuid const ,CPrivateData> & __ptr64,std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<SGuid const ,CPrivateData> > > > >'::`1'::catch$0"}

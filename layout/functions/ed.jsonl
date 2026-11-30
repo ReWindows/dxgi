@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":234056,"/size":176,"@id":"??$StretchScanline@$0BI@$0FH@@@YAXPEAEII0II@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":245416,"/size":232,"@id":"??0CETWEvent_IDXGIOutput_SetGammaControl@@QEAA@PEAXPEBUDXGI_GAMMA_CONTROL@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":118096,"/size":206,"@id":"??1?$CComPtrBase@VCDXGIAdapter@@@ATL@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":289620,"/size":68,"@id":"??1?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@UEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":214356,"/size":16,"@id":"??1?$auto_ptr@V?$CDXGIIUnknownNotifier@VCDXGISwapChain@@VCDXGIFactory@@@@@std@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":262372,"/size":12,"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":159923,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$13"}
-{"/cfg_edges":[],"/instructions":[],"/rva":292774,"/size":34,"@id":"`CMTUseCountedObject<CDXGIIndirectSwapChain>::CreateInstance'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":383291,"/size":23,"@id":"`std::_Uninit_move<std::pair<unsigned int,SOutputDesc> * __ptr64,std::pair<unsigned int,SOutputDesc> * __ptr64,std::allocator<std::pair<unsigned int,SOutputDesc> >,std::pair<unsigned int,SOutputDesc> >'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":227576,"/size":176,"@id":"??$StretchScanline@$0BI@$0FH@@@YAXPEAEII0II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":242740,"/size":232,"@id":"??0CETWEvent_IDXGIOutput_SetGammaControl@@QEAA@PEAXPEBUDXGI_GAMMA_CONTROL@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":292348,"/size":87,"@id":"??1?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@UEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206864,"/size":16,"@id":"??1?$auto_ptr@V?$CDXGIIUnknownNotifier@VCDXGISwapChain@@VCDXGIFactory@@@@@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132864,"/size":16,"@id":"?Release@?$CMTUseCountedObject@VCDXGISwapChain@@@@WHI@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":262793,"/size":12,"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138794,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$13"}
+{"/cfg_edges":[],"/instructions":[],"/rva":299126,"/size":34,"@id":"`CMTUseCountedObject<CDXGIIndirectSwapChain>::CreateInstance'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":370055,"/size":23,"@id":"`std::_Uninit_move<std::pair<unsigned int,SOutputDesc> * __ptr64,std::pair<unsigned int,SOutputDesc> * __ptr64,std::allocator<std::pair<unsigned int,SOutputDesc> >,std::pair<unsigned int,SOutputDesc> >'::`1'::catch$0"}

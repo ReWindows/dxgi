@@ -1,8 +1,6 @@
 {"@id":"??$Sample@$0FH@@@YAXPEAEPEAM@Z","symbol_ids":["??$Sample@$0FH@@@YAXPEAEPEAM@Z","??$Sample@$0FL@@@YAXPEAEPEAM@Z"]}
 {"@id":"??0CD3DX11ON12_RESOURCE_DESC_FROM11@@QEAA@AEBUD3D11_TEXTURE2D_DESC@@@Z","symbol_ids":["??0CD3DX11ON12_RESOURCE_DESC_FROM11@@QEAA@AEBUD3D11_TEXTURE2D_DESC@@@Z"]}
 {"@id":"??1HybridInfo@CDXGISwapChain@@QEAA@XZ","symbol_ids":["??1HybridInfo@CDXGISwapChain@@QEAA@XZ"]}
-{"@id":"?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WFA@EAAKXZ","symbol_ids":["?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WFA@EAAKXZ"]}
-{"@id":"?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WGA@EAAKXZ","symbol_ids":["?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WGA@EAAKXZ"]}
 {"@id":"?CheckDxgiDebugDll@@YAXXZ","symbol_ids":["?CheckDxgiDebugDll@@YAXXZ"]}
 {"@id":"?CheckInterfaceSupport@CDXGIAdapter@@UEAAJAEBU_GUID@@PEAT_LARGE_INTEGER@@@Z","symbol_ids":["?CheckInterfaceSupport@CDXGIAdapter@@UEAAJAEBU_GUID@@PEAT_LARGE_INTEGER@@@Z","CDXGIAdapter::CheckInterfaceSupport"]}
 {"@id":"__DllMainCRTStartup$filt$4","symbol_ids":["__DllMainCRTStartup$filt$4"]}
@@ -10,4 +8,5 @@
 {"@id":"`CDXGISwapChain::BindToDwm'::`1'::dtor$0","symbol_ids":["`CDXGISwapChain::BindToDwm'::`1'::dtor$0"]}
 {"@id":"`CDXGISwapChain::HybridInfo::~HybridInfo'::`1'::dtor$1","symbol_ids":["`CDXGISwapChain::HybridInfo::~HybridInfo'::`1'::dtor$1"]}
 {"@id":"`CLazyModule::CLazyModule'::`1'::dtor$8","symbol_ids":["`CLazyModule::CLazyModule'::`1'::dtor$8"]}
+{"@id":"`CUseCountedObject<CD3D12ResourceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList> >::CreateInstance'::`1'::dtor$0","symbol_ids":["`CUseCountedObject<CD3D12ResourceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList> >::CreateInstance'::`1'::dtor$0"]}
 {"@id":"`std::_List_alloc<0,std::_List_base_types<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo>,std::allocator<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo> > > >::_Buynode0'::`1'::catch$0","symbol_ids":["`std::_List_alloc<0,std::_List_base_types<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo>,std::allocator<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo> > > >::_Buynode0'::`1'::catch$0"]}

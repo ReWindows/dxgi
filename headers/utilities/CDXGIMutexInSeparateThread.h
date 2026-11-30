@@ -5,16 +5,16 @@
 class CDXGIMutexInSeparateThread {
 public:
     // Category: Method | Source: PDB Internal
-    // Symbol: ?AcquireMutex@CDXGIMutexInSeparateThread@@QEAAJXZ
-    long AcquireMutex();
-    // Category: Method | Source: PDB Internal
     // Symbol: ?DestroyMutex@CDXGIMutexInSeparateThread@@QEAAXXZ
     void DestroyMutex();
     // Category: Method | Source: PDB Internal
     // Symbol: ?InitMutex@CDXGIMutexInSeparateThread@@QEAAJPEBG@Z
     long InitMutex(unsigned short const *);
+    // Category: Dtor | Source: PDB Internal
+    // Symbol: ??1CDXGIMutexInSeparateThread@@QEAA@XZ
+    ~CDXGIMutexInSeparateThread();
 protected:
     // Category: Method | Source: PDB Internal
-    // Symbol: ?WorkerThread@CDXGIMutexInSeparateThread@@KAKPEAX@Z
-    static unsigned long WorkerThread(void *);
+    // Symbol: ?ProcessCommand@CDXGIMutexInSeparateThread@@MEAAJW4MUTEX_COMMANDS@@@Z
+    virtual long ProcessCommand(int);
 };

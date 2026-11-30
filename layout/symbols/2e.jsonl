@@ -1,13 +1,12 @@
-{"/rva":132496,"/size":80,"/vaddr":6442583440,"@id":"?Combine@AutoHRGN@@QEAAHPEAUHRGN__@@H@Z"}
-{"/rva":151600,"/size":16,"/vaddr":6442602544,"@id":"?GetBuffer@CDXGISwapChain@@WCI@EAAJIAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":151776,"/size":16,"/vaddr":6442602720,"@id":"?GetLastPresentCount@CDXGISwapChain@@WCI@EAAJPEAI@Z"}
-{"/rva":269824,"/size":80,"/vaddr":6442720768,"@id":"?Unmap@CSourceBitsExistingDXGISurface@@UEAAXXZ"}
-{"/rva":349024,"/size":64,"/vaddr":6442799968,"@id":"?UnregisterStereoStatusWinRTDisplayPropertiesCB@CDXGIFactory@@UEAAXXZ"}
-{"/rva":405832,"/size":0,"/vaddr":6442856776,"@id":"DXGIEtwProviderGuid"}
-{"/procedure_size":37,"/rva":298958,"/size":37,"/vaddr":6442749902,"@id":"`CDXGIFactory::EnumWarpAdapter'::`1'::catch$0"}
-{"/procedure_size":12,"/rva":160116,"/size":12,"/vaddr":6442611060,"@id":"`CDXGISwapChain::CreateBuffers'::`1'::dtor$1"}
-{"/procedure_size":16,"/rva":357601,"/size":16,"/vaddr":6442808545,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGIIndirectSwapChain>::SetPrivateDataHelper'::`1'::dtor$7"}
-{"/procedure_size":16,"/rva":357601,"/size":16,"/vaddr":6442808545,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGISwapPool>::SetPrivateDataHelper'::`1'::dtor$7"}
-{"/procedure_size":40,"/rva":154399,"/size":40,"/vaddr":6442605343,"@id":"`std::_Hash<std::_Umap_traits<SGuid,CPrivateData,std::_Uhash_compare<SGuid,std::hash<SGuid>,std::equal_to<SGuid> >,std::allocator<std::pair<SGuid const ,CPrivateData> >,0> >::_Insert<std::pair<SGuid const ,CPrivateData> & __ptr64,std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<SGuid const ,CPrivateData> > > > >'::`1'::catch$1"}
-{"/rva":150754,"/size":12,"/vaddr":6442601698,"@id":"memcmp"}
-{"/procedure_size":425,"/rva":40624,"/size":425,"/vaddr":6442491568,"@id":"std::_Med3<CDXGIEnumeratedMode * __ptr64,std::less<CDXGIModeDesc> >"}
+{"/rva":131456,"/size":16,"/vaddr":6442582400,"@id":"?AddRef@?$CMTUseCountedObject@VCDXGISwapChain@@@@WBA@EAAKXZ"}
+{"/rva":103612,"/size":68,"/vaddr":6442554556,"@id":"?Combine@AutoHRGN@@QEAAHPEAUHRGN__@@H@Z"}
+{"/rva":133072,"/size":16,"/vaddr":6442584016,"@id":"?SetPrivateData@?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@W7EAAJAEBU_GUID@@IPEBX@Z"}
+{"/rva":270288,"/size":56,"/vaddr":6442721232,"@id":"?Unmap@CSourceBitsExistingDXGISurface@@UEAAXXZ"}
+{"/rva":362288,"/size":64,"/vaddr":6442813232,"@id":"?UnregisterStereoStatusWinRTDisplayPropertiesCB@CDXGIFactory@@UEAAXXZ"}
+{"/rva":411896,"/size":0,"/vaddr":6442862840,"@id":"DXGIEtwProviderGuid"}
+{"/rva":129552,"/size":32,"/vaddr":6442580496,"@id":"__imp_load_GetWindowCompositionAttribute"}
+{"/rva":415392,"/size":0,"/vaddr":6442866336,"@id":"__sz_ext_ms_win_gdi_draw_l1_1_1_dll"}
+{"/procedure_size":37,"/rva":309054,"/size":37,"/vaddr":6442759998,"@id":"`CDXGIFactory::EnumWarpAdapter'::`1'::catch$0"}
+{"/procedure_size":16,"/rva":324565,"/size":16,"/vaddr":6442775509,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGIIndirectSwapChain>::SetPrivateDataHelper'::`1'::dtor$7"}
+{"/procedure_size":40,"/rva":134228,"/size":40,"/vaddr":6442585172,"@id":"`std::_Hash<std::_Umap_traits<SGuid,CPrivateData,std::_Uhash_compare<SGuid,std::hash<SGuid>,std::equal_to<SGuid> >,std::allocator<std::pair<SGuid const ,CPrivateData> >,0> >::_Insert<std::pair<SGuid const ,CPrivateData> & __ptr64,std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<SGuid const ,CPrivateData> > > > >'::`1'::catch$1"}
+{"/rva":130594,"/size":12,"/vaddr":6442581538,"@id":"memcmp"}

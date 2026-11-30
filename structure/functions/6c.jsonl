@@ -11,6 +11,6 @@
 {"@id":"?name@_Iostream_error_category@std@@UEBAPEBDXZ","symbol_ids":["?name@_Iostream_error_category@std@@UEBAPEBDXZ"]}
 {"@id":"?remove@?$list@PEAVCDXGIFactory@@V?$allocator@PEAVCDXGIFactory@@@std@@@std@@QEAAXAEBQEAVCDXGIFactory@@@Z","symbol_ids":["?remove@?$list@PEAVCDXGIFactory@@V?$allocator@PEAVCDXGIFactory@@@std@@@std@@QEAAXAEBQEAVCDXGIFactory@@@Z"]}
 {"@id":"_IsNonwritableInCurrentImage","symbol_ids":["_IsNonwritableInCurrentImage"]}
-{"@id":"__imp_load_DCompositionEnableDDASupport","symbol_ids":["__imp_load_DCompositionEnableDDASupport"]}
+{"@id":"`ATL::CComObject<CDXGILightweightDevice>::CreateInstance'::`1'::dtor$1","symbol_ids":["`ATL::CComObject<CDXGILightweightDevice>::CreateInstance'::`1'::dtor$1"]}
 {"@id":"`CDXGI2Factory::CreateDisplaySwapChain'::`1'::dtor$1","symbol_ids":["`CDXGI2Factory::CreateDisplaySwapChain'::`1'::dtor$1"]}
 {"@id":"`std::vector<SAdapterDesc,std::allocator<SAdapterDesc> >::_Insert_n'::`1'::dtor$1","symbol_ids":["`std::vector<SAdapterDesc,std::allocator<SAdapterDesc> >::_Insert_n'::`1'::dtor$1"]}

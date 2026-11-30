@@ -1,6 +1,5 @@
 {"@id":"??1CDXGISwapChain@@QEAA@XZ","symbol_ids":["??1CDXGISwapChain@@QEAA@XZ","CDXGISwapChain::~CDXGISwapChain"]}
 {"@id":"??A?$map@U_LUID@@_NU?$less@U_LUID@@@std@@V?$allocator@U?$pair@$$CBU_LUID@@_N@std@@@3@@std@@QEAAAEA_NAEBU_LUID@@@Z","symbol_ids":["??A?$map@U_LUID@@_NU?$less@U_LUID@@@std@@V?$allocator@U?$pair@$$CBU_LUID@@_N@std@@@3@@std@@QEAAAEA_NAEBU_LUID@@@Z","std::map<_LUID,bool,std::less<_LUID>,std::allocator<std::pair<_LUID const ,bool> > >::operator[]"]}
-{"@id":"?GetMultiplaneOverlayPriority@CDXGISwapChain@@IEAAXPEA_N0@Z","symbol_ids":["?GetMultiplaneOverlayPriority@CDXGISwapChain@@IEAAXPEA_N0@Z"]}
 {"@id":"?Release@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@UEAAKXZ","symbol_ids":["?Release@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@UEAAKXZ"]}
 {"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$0","symbol_ids":["`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$0"]}
 {"@id":"`CDXGISwapChain::ScenarioResizeBuffers'::`1'::dtor$0","symbol_ids":["`CDXGISwapChain::ScenarioResizeBuffers'::`1'::dtor$0"]}

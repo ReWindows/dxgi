@@ -1,7 +1,7 @@
 {"@id":"??$_Adjust_heap@PEAUSAdapterDesc@@_JU1@@std@@YAXPEAUSAdapterDesc@@_J1$$QEAU1@@Z","symbol_ids":["??$_Adjust_heap@PEAUSAdapterDesc@@_JU1@@std@@YAXPEAUSAdapterDesc@@_J1$$QEAU1@@Z"]}
-{"@id":"??0?$CComObject@VCDXGILightweightDevice@@@ATL@@QEAA@PEAX@Z","symbol_ids":["??0?$CComObject@VCDXGILightweightDevice@@@ATL@@QEAA@PEAX@Z"]}
 {"@id":"??0CSourceBitsExistingDXGISurface@@QEAA@PEAUIDXGIResource@@W4DXGI_MODE_ROTATION@@@Z","symbol_ids":["??0CSourceBitsExistingDXGISurface@@QEAA@PEAUIDXGIResource@@W4DXGI_MODE_ROTATION@@@Z"]}
+{"@id":"??1?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@QEAA@XZ","symbol_ids":["??1?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@QEAA@XZ"]}
+{"@id":"?AdjustColorSpaceForXBOX@CDXGISwapChain@@QEAAXPEAW4DXGI_COLOR_SPACE_TYPE@@@Z","symbol_ids":["?AdjustColorSpaceForXBOX@CDXGISwapChain@@QEAAXPEAW4DXGI_COLOR_SPACE_TYPE@@@Z","CDXGISwapChain::AdjustColorSpaceForXBOX"]}
 {"@id":"?NotifyAll@NotificationRegistry@@QEBAXXZ","symbol_ids":["?NotifyAll@NotificationRegistry@@QEBAXXZ"]}
-{"@id":"?Release@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@UEAAKXZ","symbol_ids":["?Release@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@UEAAKXZ"]}
 {"@id":"?ReleaseOwnershipImpl@CDXGIOutput@@QEAAX_N@Z","symbol_ids":["?ReleaseOwnershipImpl@CDXGIOutput@@QEAAX_N@Z","CDXGIOutput::ReleaseOwnershipImpl"]}
-{"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$5","symbol_ids":["`CD3D12Device::CD3D12Device'::`1'::dtor$5"]}
+{"@id":"`CDXGISwapChain::~CDXGISwapChain'::`1'::dtor$8","symbol_ids":["`CDXGISwapChain::~CDXGISwapChain'::`1'::dtor$8"]}

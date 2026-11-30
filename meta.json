@@ -20,7 +20,7 @@
     "semantic": "structure:value",
     "symbols": "structure:records",
     "type_recovery": "structure:value",
-    "types": "structure:value",
+    "types": "structure:records",
     "vtables": "structure:records"
   },
   "tool": "windissect 1.5.0 (goblin, msvc-demangler, pdb)"

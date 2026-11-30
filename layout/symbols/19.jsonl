@@ -1,15 +1,17 @@
-{"/rva":119624,"/size":24,"/vaddr":6442570568,"@id":"??1SafeHANDLE@@QEAA@XZ"}
-{"/rva":15164,"/size":0,"/vaddr":6442466108,"@id":"??4?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAB@@@VNoOp@@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@@@USAPIETWHelper@?1??SetMaximumFrameLatency@CDXGISwapChain@@UEAAJI@Z@@@QEAA?AV0@J@Z"}
-{"/rva":410536,"/size":0,"/vaddr":6442861480,"@id":"??_C@_0BA@DOCPFFJG@not?5a?5directory?$AA@"}
-{"/rva":410488,"/size":0,"/vaddr":6442861432,"@id":"??_C@_0BK@IMCPHCBI@no?5such?5device?5or?5address?$AA@"}
-{"/rva":213852,"/size":120,"/vaddr":6442664796,"@id":"?Retrieve@CPrivateData@@QEBAXPEAX@Z"}
-{"/rva":358528,"/size":184,"/vaddr":6442809472,"@id":"?_Reserve@?$vector@U_D3DKMT_SCATTERBLT@@V?$allocator@U_D3DKMT_SCATTERBLT@@@std@@@std@@IEAAX_K@Z"}
-{"/rva":455096,"/size":0,"/vaddr":6442906040,"@id":"?_entries@?1??_GetEntries@CDXGI2Factory@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B"}
-{"/procedure_size":46,"/rva":137264,"/size":46,"/vaddr":6442588208,"@id":"CETWEvent_IDXGISwapChain_GetContainingOutput::~CETWEvent_IDXGISwapChain_GetContainingOutput"}
-{"/rva":526304,"/size":0,"/vaddr":6442977248,"@id":"__hmod__ext_ms_win_gdi_dc_create_l1_1_1_dll"}
-{"/rva":561560,"/size":0,"/vaddr":6443012504,"@id":"__imp_GetWindowRect"}
-{"/rva":524800,"/size":0,"/vaddr":6442975744,"@id":"__native_startup_lock"}
-{"/procedure_size":16,"/rva":247917,"/size":16,"/vaddr":6442698861,"@id":"`CSourceBitsExistingDXGISurface::~CSourceBitsExistingDXGISurface'::`1'::dtor$1"}
-{"/procedure_size":32,"/rva":311522,"/size":32,"/vaddr":6442762466,"@id":"`std::vector<unsigned __int64,std::allocator<unsigned __int64> >::resize'::`1'::catch$0"}
-{"/rva":394408,"/size":0,"/vaddr":6442845352,"@id":"api-ms-win-core-version-l1-1-0_NULL_THUNK_DATA"}
-{"/rva":561496,"/size":0,"/vaddr":6443012440,"@id":"ext-ms-win-ntuser-message-l1-1-1_NULL_THUNK_DATA_DLA"}
+{"/rva":206016,"/size":0,"/vaddr":6442656960,"@id":"??1?$CComPtr@V?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@ATL@@QEAA@XZ"}
+{"/rva":96600,"/size":24,"/vaddr":6442547544,"@id":"??1SafeHANDLE@@QEAA@XZ"}
+{"/rva":17080,"/size":0,"/vaddr":6442468024,"@id":"??4?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAB@@@VNoOp@@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@@@USAPIETWHelper@?1??SetMaximumFrameLatency@CDXGISwapChain@@UEAAJI@Z@@@QEAA?AV0@J@Z"}
+{"/rva":413832,"/size":0,"/vaddr":6442864776,"@id":"??_C@_0BA@DOCPFFJG@not?5a?5directory?$AA@"}
+{"/rva":413784,"/size":0,"/vaddr":6442864728,"@id":"??_C@_0BK@IMCPHCBI@no?5such?5device?5or?5address?$AA@"}
+{"/rva":309232,"/size":213,"/vaddr":6442760176,"@id":"?ExecuteVistaBlt@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@AEAAXPEAUID3D12GraphicsCommandList@@_K@Z"}
+{"/rva":21868,"/size":148,"/vaddr":6442472812,"@id":"?New@?$CDXGIIUnknownNotifier@VCDXGISwapChain@@VCDXGIFactory@@@@SAPEAV1@PEAVCDXGISwapChain@@PEAVCDXGIFactory@@P6AX10@Z@Z"}
+{"/rva":131072,"/size":16,"/vaddr":6442582016,"@id":"?Release@?$CComObject@VCDXGIOutputDuplication@@@ATL@@W7EAAKXZ"}
+{"/rva":206424,"/size":92,"/vaddr":6442657368,"@id":"?Retrieve@CPrivateData@@QEBAXPEAX@Z"}
+{"/rva":401752,"/size":0,"/vaddr":6442852696,"@id":"?_entries@?1??_GetEntries@CDXGI2Factory@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B"}
+{"/procedure_size":46,"/rva":113776,"/size":46,"/vaddr":6442564720,"@id":"CETWEvent_IDXGISwapChain_GetContainingOutput::~CETWEvent_IDXGISwapChain_GetContainingOutput"}
+{"/rva":518368,"/size":0,"/vaddr":6442969312,"@id":"__hmod__ext_ms_win_gdi_dc_create_l1_1_1_dll"}
+{"/rva":549424,"/size":0,"/vaddr":6443000368,"@id":"__imp_GetWindowRect"}
+{"/rva":516832,"/size":0,"/vaddr":6442967776,"@id":"__native_startup_lock"}
+{"/procedure_size":32,"/rva":327710,"/size":32,"/vaddr":6442778654,"@id":"`std::vector<unsigned __int64,std::allocator<unsigned __int64> >::resize'::`1'::catch$0"}
+{"/rva":402704,"/size":0,"/vaddr":6442853648,"@id":"api-ms-win-core-version-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":549160,"/size":0,"/vaddr":6443000104,"@id":"ext-ms-win-ntuser-message-l1-1-1_NULL_THUNK_DATA_DLA"}

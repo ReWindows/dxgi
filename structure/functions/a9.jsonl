@@ -5,7 +5,6 @@
 {"@id":"?IsEqualObject@?$CComPtrBase@UIDXGISurface@@@ATL@@QEAA_NPEAUIUnknown@@@Z","symbol_ids":["?IsEqualObject@?$CComPtrBase@UIDXGISurface@@@ATL@@QEAA_NPEAUIUnknown@@@Z"]}
 {"@id":"?IsSoftware@SAdapterDesc@@QEBA_NXZ","symbol_ids":["?IsSoftware@SAdapterDesc@@QEBA_NXZ"]}
 {"@id":"?RetireUsage@CDXGIBaseAdapter@@UEAAXI@Z","symbol_ids":["?RetireUsage@CDXGIBaseAdapter@@UEAAXI@Z"]}
-{"@id":"__imp_load_D3DKMTSetVidPnSourceHwProtection","symbol_ids":["__imp_load_D3DKMTSetVidPnSourceHwProtection"]}
 {"@id":"__imp_load_GetProcessDpiAwarenessInternal","symbol_ids":["__imp_load_GetProcessDpiAwarenessInternal"]}
 {"@id":"`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$5","symbol_ids":["`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$5"]}
 {"@id":"`std::_List_alloc<0,std::_List_base_types<CDXGIAdapter * __ptr64,std::allocator<CDXGIAdapter * __ptr64> > >::_Buynode0'::`1'::catch$0","symbol_ids":["`std::_List_alloc<0,std::_List_base_types<CDXGIAdapter * __ptr64,std::allocator<CDXGIAdapter * __ptr64> > >::_Buynode0'::`1'::catch$0","`std::_List_alloc<0,std::_List_base_types<CDXGIOutput * __ptr64,std::allocator<CDXGIOutput * __ptr64> > >::_Buynode0'::`1'::catch$0","`std::_List_alloc<0,std::_List_base_types<CDXGISwapChain * __ptr64,std::allocator<CDXGISwapChain * __ptr64> > >::_Buynode0'::`1'::catch$0"]}

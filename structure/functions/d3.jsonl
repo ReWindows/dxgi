@@ -1,7 +1,7 @@
+{"@id":"??$NodeIndexFromQueue@UID3D12Device@@@@YAIPEAUID3D12CommandQueue@@@Z","symbol_ids":["??$NodeIndexFromQueue@UID3D12Device@@@@YAIPEAUID3D12CommandQueue@@@Z"]}
 {"@id":"??1?$list@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@V?$allocator@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@2@@std@@QEAA@XZ","symbol_ids":["??1?$list@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@V?$allocator@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@2@@std@@QEAA@XZ"]}
-{"@id":"??1DXGILogMarkerHelper@@QEAA@XZ","symbol_ids":["??1DXGILogMarkerHelper@@QEAA@XZ"]}
+{"@id":"??1DXGILogMarkerHelper@@QEAA@XZ","symbol_ids":["??1DXGILogMarkerHelper@@QEAA@XZ","DXGILogMarkerHelper::~DXGILogMarkerHelper"]}
 {"@id":"?FinalConstruct@CDXGIIndirectSwapChain@@QEAAXAEBUTConstructorArgs@1@@Z","symbol_ids":["?FinalConstruct@CDXGIIndirectSwapChain@@QEAAXAEBUTConstructorArgs@1@@Z"]}
 {"@id":"__GSHandlerCheckCommon","symbol_ids":["__GSHandlerCheckCommon"]}
 {"@id":"`CDXGIOutputDuplication::Initialize'::`1'::dtor$0","symbol_ids":["`CDXGIOutputDuplication::Initialize'::`1'::dtor$0"]}
 {"@id":"`CDXGISwapChain::CreateHybridFSSurfaces'::`1'::dtor$5","symbol_ids":["`CDXGISwapChain::CreateHybridFSSurfaces'::`1'::dtor$5"]}
-{"@id":"`CSourceBitsExistingDXGISurface::~CSourceBitsExistingDXGISurface'::`1'::dtor$0","symbol_ids":["`CSourceBitsExistingDXGISurface::~CSourceBitsExistingDXGISurface'::`1'::dtor$0"]}

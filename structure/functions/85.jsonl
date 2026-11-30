@@ -1,5 +1,7 @@
 {"@id":"??$StretchScanline@$09$0FF@@@YAXPEAEII0II@Z","symbol_ids":["??$StretchScanline@$09$0FF@@@YAXPEAEII0II@Z"]}
+{"@id":"?AddRef@?$CComObject@VCDXGIAdapter@@@ATL@@W7EAAKXZ","symbol_ids":["?AddRef@?$CComObject@VCDXGIAdapter@@@ATL@@W7EAAKXZ","?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@W7EAAKXZ","?AddRef@?$CComObject@VCDXGILightweightDevice@@@ATL@@W7EAAKXZ","?AddRef@?$CComObject@VCDXGIOutput@@@ATL@@W7EAAKXZ","?AddRef@?$CComObject@VCDXGIOutputDuplication@@@ATL@@W7EAAKXZ"]}
 {"@id":"?Init@StereoModuleData@@QEAAXPEA_N0@Z","symbol_ids":["?Init@StereoModuleData@@QEAAXPEA_N0@Z","StereoModuleData::Init"]}
 {"@id":"?ValidFlipFormat@@YA_NW4DXGI_FORMAT@@@Z","symbol_ids":["?ValidFlipFormat@@YA_NW4DXGI_FORMAT@@@Z","ValidFlipFormat"]}
+{"@id":"__imp_load_DwmpEnableDDASupport","symbol_ids":["__imp_load_DwmpEnableDDASupport"]}
 {"@id":"`CDXGIFactory::CreateSwapChainImpl'::`1'::dtor$1","symbol_ids":["`CDXGIFactory::CreateSwapChainImpl'::`1'::dtor$1"]}
 {"@id":"`CDXGIFactory::SampleAdapters'::`1'::dtor$0","symbol_ids":["`CDXGIFactory::SampleAdapters'::`1'::dtor$0"]}

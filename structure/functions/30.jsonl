@@ -9,4 +9,3 @@
 {"@id":"`CDXGIOutput::TakeOwnershipImpl'::`1'::dtor$1","symbol_ids":["`CDXGIOutput::TakeOwnershipImpl'::`1'::dtor$1"]}
 {"@id":"`CDXGISwapChain::BindToDwm'::`1'::dtor$2","symbol_ids":["`CDXGISwapChain::BindToDwm'::`1'::dtor$2"]}
 {"@id":"`CDXGISwapChain::CreateFullscreenObjects'::`1'::dtor$2","symbol_ids":["`CDXGISwapChain::CreateFullscreenObjects'::`1'::dtor$2"]}
-{"@id":"`std::_Uninit_move<_D3DKMT_SCATTERBLT * __ptr64,_D3DKMT_SCATTERBLT * __ptr64,std::allocator<_D3DKMT_SCATTERBLT>,_D3DKMT_SCATTERBLT>'::`1'::catch$0","symbol_ids":["`std::_Uninit_move<_D3DKMT_SCATTERBLT * __ptr64,_D3DKMT_SCATTERBLT * __ptr64,std::allocator<_D3DKMT_SCATTERBLT>,_D3DKMT_SCATTERBLT>'::`1'::catch$0"]}

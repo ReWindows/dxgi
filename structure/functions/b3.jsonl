@@ -1,12 +1,11 @@
-{"@id":"?Acquire@CD3D12Resource@@QEAAXXZ","symbol_ids":["?Acquire@CD3D12Resource@@QEAAXXZ"]}
-{"@id":"?ComposePartialPresentation@CDXGISwapChain@@QEAAJAEAU_D3DKMT_DIRTYREGIONS@@KAEAIIPEBUtagRECT@@PEBUDXGI_SCROLL_RECT@@@Z","symbol_ids":["?ComposePartialPresentation@CDXGISwapChain@@QEAAJAEAU_D3DKMT_DIRTYREGIONS@@KAEAIIPEBUtagRECT@@PEBUDXGI_SCROLL_RECT@@@Z"]}
+{"@id":"??1CDestructionNotifier@@QEAA@XZ","symbol_ids":["??1CDestructionNotifier@@QEAA@XZ","CDestructionNotifier::~CDestructionNotifier"]}
+{"@id":"?ComposePartialPresentation@CDXGISwapChain@@QEAAJAEAU_D3DKMT_DIRTYREGIONS@@KAEAIIPEBUtagRECT@@PEBUDXGI_SCROLL_RECT@@@Z","symbol_ids":["?ComposePartialPresentation@CDXGISwapChain@@QEAAJAEAU_D3DKMT_DIRTYREGIONS@@KAEAIIPEBUtagRECT@@PEBUDXGI_SCROLL_RECT@@@Z","CDXGISwapChain::ComposePartialPresentation"]}
 {"@id":"?DXGICreateLightweightDeviceForAdapter@@YAJPEAUIDXGIAdapter@@PEAPEAUIDXGILightweightDevice@@@Z","symbol_ids":["?DXGICreateLightweightDeviceForAdapter@@YAJPEAUIDXGIAdapter@@PEAPEAUIDXGILightweightDevice@@@Z"]}
 {"@id":"?GetDesc1@CDXGISwapChain@@UEAAJPEAUDXGI_SWAP_CHAIN_DESC1@@@Z","symbol_ids":["?GetDesc1@CDXGISwapChain@@UEAAJPEAUDXGI_SWAP_CHAIN_DESC1@@@Z","CDXGISwapChain::GetDesc1"]}
 {"@id":"?GetFrameLatencyWaitableObject@CDXGISwapChain@@UEAAPEAXXZ","symbol_ids":["?GetFrameLatencyWaitableObject@CDXGISwapChain@@UEAAPEAXXZ","CDXGISwapChain::GetFrameLatencyWaitableObject"]}
 {"@id":"?GetMonitorRect@CDXGIOutput@@QEAAXPEAUtagRECT@@@Z","symbol_ids":["?GetMonitorRect@CDXGIOutput@@QEAAXPEAUtagRECT@@@Z"]}
 {"@id":"?IsProcessDWM@@YAHXZ","symbol_ids":["?IsProcessDWM@@YAHXZ"]}
 {"@id":"?ReleaseHybridFSSurfaces@CDXGISwapChain@@AEAAXXZ","symbol_ids":["?ReleaseHybridFSSurfaces@CDXGISwapChain@@AEAAXXZ","CDXGISwapChain::ReleaseHybridFSSurfaces"]}
-{"@id":"?TestIndirectRecreatePeriod@@YAKXZ","symbol_ids":["?TestIndirectRecreatePeriod@@YAKXZ","TestIndirectRecreatePeriod"]}
 {"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIAdapter3>::SetPrivateDataHelper'::`1'::catch$1","symbol_ids":["`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIAdapter3>::SetPrivateDataHelper'::`1'::catch$1"]}
 {"@id":"`CLazyModule::ETWRundown'::`1'::dtor$2","symbol_ids":["`CLazyModule::ETWRundown'::`1'::dtor$2"]}
 {"@id":"`ConvertingRotatingStretchBlt'::`1'::dtor$0","symbol_ids":["`ConvertingRotatingStretchBlt'::`1'::dtor$0"]}

@@ -1,12 +1,13 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 206 member(s).
+// Reconstructed from dxgi.dll by Windissect. 209 member(s).
 class CDXGISwapChain {
 public:
     class CCreateFullscreenSentinel;
     class CPrepWin32Sentinel;
     class HybridInfo;
+    class ObjectLock;
     class ProxyFlipInfo;
 public:
     // Category: Method | Source: PDB Internal
@@ -16,11 +17,11 @@ public:
     // Symbol: ?AcquireBufferDecode@CDXGISwapChain@@QEAAJPEAUIDXGIResource@@I@Z
     long AcquireBufferDecode(IDXGIResource *, unsigned int);
     // Category: Method | Source: PDB Internal
+    // Symbol: ?AdjustColorSpaceForXBOX@CDXGISwapChain@@QEAAXPEAW4DXGI_COLOR_SPACE_TYPE@@@Z
+    void AdjustColorSpaceForXBOX(int *);
+    // Category: Method | Source: PDB Internal
     // Symbol: ?AppPreventedFlip@CDXGISwapChain@@QEBAXXZ
     void AppPreventedFlip() const;
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?BackBufferSizedRect@CDXGISwapChain@@QEBA?AUtagRECT@@XZ
-    tagRECT BackBufferSizedRect() const;
     // Category: Method | Source: PDB Internal
     // Symbol: ?BltRegion@CDXGISwapChain@@QEAAXPEAUIDXGIResource@@0PEBUSUBRESOURCE_BLT_MAP@@PEAUHRGN__@@PEBUtagPOINT@@@Z
     void BltRegion(IDXGIResource *, IDXGIResource *, SUBRESOURCE_BLT_MAP const *, HRGN__*, tagPOINT const *);
@@ -37,8 +38,8 @@ public:
     // Symbol: ?CheckMultiplaneOverlaySupport@CDXGISwapChain@@UEAAJIPEBUDXGI_CHECK_MULTIPLANEOVERLAYSUPPORT_PLANE_INFO@@PEAH1@Z
     virtual long CheckMultiplaneOverlaySupport(unsigned int, DXGI_CHECK_MULTIPLANEOVERLAYSUPPORT_PLANE_INFO const *, int *, int *);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?CheckMultiplaneOverlaySupportInternal@CDXGISwapChain@@UEAAJIPEBUDXGI_CHECK_MULTIPLANEOVERLAYSUPPORT_PLANE_INFO@@PEAH11@Z
-    virtual long CheckMultiplaneOverlaySupportInternal(unsigned int, DXGI_CHECK_MULTIPLANEOVERLAYSUPPORT_PLANE_INFO const *, int *, int *, int *);
+    // Symbol: ?CheckMultiplaneOverlaySupportInternal@CDXGISwapChain@@QEAAJIPEBUDXGI_CHECK_MULTIPLANEOVERLAYSUPPORT_PLANE_INFO@@PEAH11@Z
+    long CheckMultiplaneOverlaySupportInternal(unsigned int, DXGI_CHECK_MULTIPLANEOVERLAYSUPPORT_PLANE_INFO const *, int *, int *, int *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?CheckPresentDurationSupport@CDXGISwapChain@@UEAAJIPEAI0@Z
     virtual long CheckPresentDurationSupport(unsigned int, unsigned int *, unsigned int *);
@@ -49,8 +50,8 @@ public:
     // Symbol: ?ComposePartialPresentation@CDXGISwapChain@@QEAAJAEAU_D3DKMT_DIRTYREGIONS@@KAEAIIPEBUtagRECT@@PEBUDXGI_SCROLL_RECT@@@Z
     long ComposePartialPresentation(_D3DKMT_DIRTYREGIONS &, unsigned long, unsigned int &, unsigned int, tagRECT const *, DXGI_SCROLL_RECT const *);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?ConvertToKMT@CDXGISwapChain@@SAXPEBUDXGI_MULTIPLANE_OVERLAY_ATTRIBUTES@@PEAU_D3DKMT_MULTIPLANE_OVERLAY_ATTRIBUTES2@@@Z
-    static void ConvertToKMT(DXGI_MULTIPLANE_OVERLAY_ATTRIBUTES const *, _D3DKMT_MULTIPLANE_OVERLAY_ATTRIBUTES2*);
+    // Symbol: ?ConvertToKMT@CDXGISwapChain@@SAXPEBUDXGI_MULTIPLANE_OVERLAY_ATTRIBUTES@@PEAU_D3DKMT_MULTIPLANE_OVERLAY_ATTRIBUTES3@@@Z
+    static void ConvertToKMT(DXGI_MULTIPLANE_OVERLAY_ATTRIBUTES const *, _D3DKMT_MULTIPLANE_OVERLAY_ATTRIBUTES3*);
     // Category: Method | Source: PDB Internal
     // Symbol: ?CopyFrontToBack@CDXGISwapChain@@QEAAJXZ
     long CopyFrontToBack();
@@ -82,6 +83,9 @@ public:
     // Symbol: ?EmulateScalingNone@CDXGISwapChain@@QEAAXAEAU_D3DKMT_PRESENT@@AEAU_D3DKMT_DIRTYREGIONS@@AEBUtagRECT@@@Z
     void EmulateScalingNone(_D3DKMT_PRESENT &, _D3DKMT_DIRTYREGIONS &, tagRECT const &);
     // Category: Method | Source: PDB Internal
+    // Symbol: ?EmulateXBOXBehavior@CDXGISwapChain@@UEAAXH@Z
+    virtual void EmulateXBOXBehavior(int);
+    // Category: Method | Source: PDB Internal
     // Symbol: ?EnsureChildDeviceInternal@CDXGISwapChain@@QEAAJPEAUIDXGIAdapter@@W4DXGI_INTERNAL_CHILD_DEVICE_TYPE@@@Z
     long EnsureChildDeviceInternal(IDXGIAdapter *, int);
     // Category: Method | Source: PDB Internal
@@ -102,6 +106,9 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetColorSpace@CDXGISwapChain@@UEAA?AW4DXGI_MULTIPLANE_OVERLAY_YCbCr_FLAGS@@XZ
     virtual int GetColorSpace();
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?GetColorSpace1@CDXGISwapChain@@UEAA?AW4DXGI_COLOR_SPACE_TYPE@@XZ
+    virtual int GetColorSpace1();
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetCompositionSurface@CDXGISwapChain@@UEAAJPEAPEAX@Z
     virtual long GetCompositionSurface(void * *);
@@ -139,8 +146,8 @@ public:
     // Symbol: ?GetFrameStatistics@CDXGISwapChain@@UEAAJPEAUDXGI_FRAME_STATISTICS@@@Z
     virtual long GetFrameStatistics(DXGI_FRAME_STATISTICS *);
     // Category: Accessor | Source: PDB Internal
-    // Symbol: ?GetFrameStatisticsCore@CDXGISwapChain@@QEAAJPEAUDXGI_FRAME_STATISTICS@@PEAUDXGI_FRAME_STATISTICS_MEDIA@@PEAUDXGI_FRAME_STATISTICS_PARTNER@@W4FrameStatOptions@1@@Z
-    long GetFrameStatisticsCore(DXGI_FRAME_STATISTICS *, DXGI_FRAME_STATISTICS_MEDIA *, DXGI_FRAME_STATISTICS_PARTNER *, int);
+    // Symbol: ?GetFrameStatisticsCore@CDXGISwapChain@@QEAAJPEAUDXGI_FRAME_STATISTICS@@PEAUDXGI_FRAME_STATISTICS_MEDIA@@PEAUDXGI_FRAME_STATISTICS_PARTNER@@PEAUDXGI_FRAME_STATISTICS_TEST@@W4FrameStatOptions@1@@Z
+    long GetFrameStatisticsCore(DXGI_FRAME_STATISTICS *, DXGI_FRAME_STATISTICS_MEDIA *, DXGI_FRAME_STATISTICS_PARTNER *, DXGI_FRAME_STATISTICS_TEST *, int);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetFrameStatisticsDWM@CDXGISwapChain@@UEAAJPEAUDXGI_FRAME_STATISTICS_DWM@@@Z
     virtual long GetFrameStatisticsDWM(DXGI_FRAME_STATISTICS_DWM *);
@@ -150,6 +157,9 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetFrameStatisticsPartner@CDXGISwapChain@@UEAAJPEAUDXGI_FRAME_STATISTICS_PARTNER@@@Z
     virtual long GetFrameStatisticsPartner(DXGI_FRAME_STATISTICS_PARTNER *);
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?GetFrameStatisticsTest@CDXGISwapChain@@UEAAJPEAUDXGI_FRAME_STATISTICS_TEST@@@Z
+    virtual long GetFrameStatisticsTest(DXGI_FRAME_STATISTICS_TEST *);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetFullscreenDesc@CDXGISwapChain@@UEAAJPEAUDXGI_SWAP_CHAIN_FULLSCREEN_DESC@@@Z
     virtual long GetFullscreenDesc(DXGI_SWAP_CHAIN_FULLSCREEN_DESC *);
@@ -207,6 +217,9 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?HasProxyFrontBufferSurface@CDXGISwapChain@@UEAAHXZ
     virtual int HasProxyFrontBufferSurface();
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?IncreaseBufferCountForeFSE@CDXGISwapChain@@QEAAXAEAI@Z
+    void IncreaseBufferCountForeFSE(unsigned int &);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsColorSpaceSupported@CDXGISwapChain@@QEAA_NW4DXGI_COLOR_SPACE_TYPE@@@Z
     bool IsColorSpaceSupported(int);
@@ -214,8 +227,8 @@ public:
     // Symbol: ?IsCompositionBinding@CDXGISwapChain@@QEBA_NXZ
     bool IsCompositionBinding() const;
     // Category: Accessor | Source: PDB Internal
-    // Symbol: ?IsHMD@CDXGISwapChain@@QEBA_NXZ
-    bool IsHMD() const;
+    // Symbol: ?IsHwndBinding@CDXGISwapChain@@QEBA_NXZ
+    bool IsHwndBinding() const;
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsMaximizedWindowedFullscreenEnabled@CDXGISwapChain@@QEBA_NXZ
     bool IsMaximizedWindowedFullscreenEnabled() const;
@@ -226,11 +239,11 @@ public:
     // Symbol: ?IsTemporaryMonoSupportedImpl@CDXGISwapChain@@QEAAHXZ
     int IsTemporaryMonoSupportedImpl();
     // Category: Accessor | Source: PDB Internal
-    // Symbol: ?IsValidSwapChainColorSpace@CDXGISwapChain@@SA_NW4DXGI_COLOR_SPACE_TYPE@@@Z
-    static bool IsValidSwapChainColorSpace(int);
-    // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsValidSwapChainColorSpace@CDXGISwapChain@@SA_NW4DXGI_FORMAT@@W4DXGI_COLOR_SPACE_TYPE@@@Z
     static bool IsValidSwapChainColorSpace(int, int);
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?IsValidSwapChainColorSpace@CDXGISwapChain@@SA_NW4DXGI_COLOR_SPACE_TYPE@@@Z
+    static bool IsValidSwapChainColorSpace(int);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsWindowedInternal@CDXGISwapChain@@QEBA_NXZ
     bool IsWindowedInternal() const;
@@ -256,17 +269,17 @@ public:
     // Symbol: ?PresentDWM@CDXGISwapChain@@UEAAJIIIPEBUtagRECT@@IPEBUDXGI_SCROLL_RECT@@PEAUIDXGIResource@@I@Z
     virtual long PresentDWM(unsigned int, unsigned int, unsigned int, tagRECT const *, unsigned int, DXGI_SCROLL_RECT const *, IDXGIResource *, unsigned int);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?PresentImpl@CDXGISwapChain@@QEAAJPEBUSPresentArgs@@IIIPEBUtagRECT@@IPEBUDXGI_SCROLL_RECT@@PEAUIDXGIResource@@@Z
-    long PresentImpl(SPresentArgs const *, unsigned int, unsigned int, unsigned int, tagRECT const *, unsigned int, DXGI_SCROLL_RECT const *, IDXGIResource *);
+    // Symbol: ?PresentImpl@CDXGISwapChain@@QEAAJPEBUSPresentArgs@@IPEBUtagRECT@@IPEBUDXGI_SCROLL_RECT@@PEAUIDXGIResource@@@Z
+    long PresentImpl(SPresentArgs const *, unsigned int, tagRECT const *, unsigned int, DXGI_SCROLL_RECT const *, IDXGIResource *);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?PresentImplCore@CDXGISwapChain@@QEAAJPEBUSPresentArgs@@IIIPEBUtagRECT@@IPEBUDXGI_SCROLL_RECT@@PEAUIDXGIResource@@AEA_N44@Z
-    long PresentImplCore(SPresentArgs const *, unsigned int, unsigned int, unsigned int, tagRECT const *, unsigned int, DXGI_SCROLL_RECT const *, IDXGIResource *, bool &, bool &, bool &);
+    // Symbol: ?PresentImplCore@CDXGISwapChain@@QEAAJPEBUSPresentArgs@@IPEBUtagRECT@@IPEBUDXGI_SCROLL_RECT@@PEAUIDXGIResource@@AEA_N44@Z
+    long PresentImplCore(SPresentArgs const *, unsigned int, tagRECT const *, unsigned int, DXGI_SCROLL_RECT const *, IDXGIResource *, bool &, bool &, bool &);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?PresentMultiplaneOverlay@CDXGISwapChain@@UEAAJIIIPEBU_DXGI_PRESENT_MULTIPLANE_OVERLAY@@@Z
-    virtual long PresentMultiplaneOverlay(unsigned int, unsigned int, unsigned int, _DXGI_PRESENT_MULTIPLANE_OVERLAY const *);
+    // Symbol: ?PresentMultiplaneOverlay@CDXGISwapChain@@UEAAJIIW4DXGI_HDR_METADATA_TYPE@@PEBXIPEBU_DXGI_PRESENT_MULTIPLANE_OVERLAY@@@Z
+    virtual long PresentMultiplaneOverlay(unsigned int, unsigned int, int, void const *, unsigned int, _DXGI_PRESENT_MULTIPLANE_OVERLAY const *);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?PresentMultiplaneOverlayInternal@CDXGISwapChain@@UEAAJIIIPEBU_DXGI_PRESENT_MULTIPLANE_OVERLAY@@@Z
-    virtual long PresentMultiplaneOverlayInternal(unsigned int, unsigned int, unsigned int, _DXGI_PRESENT_MULTIPLANE_OVERLAY const *);
+    // Symbol: ?PresentMultiplaneOverlayInternal@CDXGISwapChain@@QEAAJPEBUSPresentArgs@@W4DXGI_HDR_METADATA_TYPE@@PEBXIPEBU_DXGI_PRESENT_MULTIPLANE_OVERLAY@@@Z
+    long PresentMultiplaneOverlayInternal(SPresentArgs const *, int, void const *, unsigned int, _DXGI_PRESENT_MULTIPLANE_OVERLAY const *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?PresentViaGDI@CDXGISwapChain@@QEAAJPEBUtagRECT@@I0@Z
     long PresentViaGDI(tagRECT const *, unsigned int, tagRECT const *);
@@ -289,8 +302,8 @@ public:
     // Symbol: ?ResizeTarget@CDXGISwapChain@@UEAAJPEBUDXGI_MODE_DESC@@@Z
     virtual long ResizeTarget(DXGI_MODE_DESC const *);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?RotateBackBufferIdentities@CDXGISwapChain@@QEAAJPEAUIDXGIResource@@PEBQEAU2@IK@Z
-    long RotateBackBufferIdentities(IDXGIResource *, IDXGIResource * const *, unsigned int, unsigned long);
+    // Symbol: ?RotateBackBufferIdentities@CDXGISwapChain@@QEAAJPEBUSPresentArgs@@_N@Z
+    long RotateBackBufferIdentities(SPresentArgs const *, bool);
     // Category: Method | Source: PDB Internal
     // Symbol: ?ScenarioEnterOrLeaveFullscreen@CDXGISwapChain@@QEAAJPEAVCDXGIOutput@@_N@Z
     long ScenarioEnterOrLeaveFullscreen(CDXGIOutput *, bool);
@@ -315,6 +328,9 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?SetFullscreenState@CDXGISwapChain@@UEAAJHPEAUIDXGIOutput@@@Z
     virtual long SetFullscreenState(int, IDXGIOutput *);
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?SetHDRMetaData@CDXGISwapChain@@UEAAJW4DXGI_HDR_METADATA_TYPE@@IPEAX@Z
+    virtual long SetHDRMetaData(int, unsigned int, void *);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?SetHardwareProtection@CDXGISwapChain@@UEAAJH@Z
     virtual long SetHardwareProtection(int);
@@ -376,8 +392,8 @@ public:
     // Symbol: ?UpdateEmulatedFrameStatistics@CDXGISwapChain@@QEAAJPEAUDXGI_FRAME_STATISTICS@@@Z
     long UpdateEmulatedFrameStatistics(DXGI_FRAME_STATISTICS *);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?ValidatePresent@CDXGISwapChain@@QEAAJW4EPresentEntryPoint@@IIIPEBUtagRECT@@IPEBUDXGI_SCROLL_RECT@@AEBUDXGI_INTERNAL_CONTENT_PROTECTION@@PEAUIDXGIResource@@AEA_N@Z
-    long ValidatePresent(int, unsigned int, unsigned int, unsigned int, tagRECT const *, unsigned int, DXGI_SCROLL_RECT const *, DXGI_INTERNAL_CONTENT_PROTECTION const &, IDXGIResource *, bool &);
+    // Symbol: ?ValidatePresent@CDXGISwapChain@@QEAAJPEBUSPresentArgs@@IPEBUtagRECT@@IPEBUDXGI_SCROLL_RECT@@AEBUDXGI_INTERNAL_CONTENT_PROTECTION@@PEAUIDXGIResource@@AEA_N@Z
+    long ValidatePresent(SPresentArgs const *, unsigned int, tagRECT const *, unsigned int, DXGI_SCROLL_RECT const *, DXGI_INTERNAL_CONTENT_PROTECTION const &, IDXGIResource *, bool &);
     // Category: Method | Source: PDB Internal
     // Symbol: ?ValidateResizeBuffers@CDXGISwapChain@@QEBAJW4EResizeEntryPoint@@IIIW4DXGI_FORMAT@@IPEBIPEBQEAUIUnknown@@@Z
     long ValidateResizeBuffers(int, unsigned int, unsigned int, unsigned int, int, unsigned int, unsigned int const *, IUnknown * const *) const;
@@ -389,9 +405,6 @@ protected:
     // Symbol: ?AddUseBuffer@CDXGISwapChain@@KAXPEAUIUnknown@@@Z
     static void AddUseBuffer(IUnknown *);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?AllowUnsychronizedFlips@CDXGISwapChain@@IEBA_NXZ
-    bool AllowUnsychronizedFlips() const;
-    // Category: Method | Source: PDB Internal
     // Symbol: ?AutomaticUnsychronizedFlips@CDXGISwapChain@@IEBA_NXZ
     bool AutomaticUnsychronizedFlips() const;
     // Category: Method | Source: PDB Internal
@@ -400,9 +413,6 @@ protected:
     // Category: Method | Source: PDB Internal
     // Symbol: ?BuildBackBufferPrimaryDescs@CDXGISwapChain@@KAXPEAVCDXGIOutput@@PEAUIDXGIResource@@AEBUDXGI_MODE_DESC1@@IAEAVCDDI_PRIMARY_DESC@@3@Z
     static void BuildBackBufferPrimaryDescs(CDXGIOutput *, IDXGIResource *, DXGI_MODE_DESC1const &, unsigned int, CDDI_PRIMARY_DESC &, CDDI_PRIMARY_DESC &);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?ChooseAndAddRefTargetOutput@CDXGISwapChain@@IEAAXPEAVCDXGIOutput@@PEAPEAV2@@Z
-    void ChooseAndAddRefTargetOutput(CDXGIOutput *, CDXGIOutput * *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?ConvertInvalidPresentCountToZero@CDXGISwapChain@@IEBAII@Z
     unsigned int ConvertInvalidPresentCountToZero(unsigned int) const;
@@ -449,8 +459,8 @@ protected:
     // Symbol: ?GetMonitorRect@CDXGISwapChain@@IEBAHPEAUHWND__@@PEAUtagRECT@@@Z
     int GetMonitorRect(HWND__*, tagRECT *) const;
     // Category: Accessor | Source: PDB Internal
-    // Symbol: ?GetMultiplaneOverlayPriority@CDXGISwapChain@@IEAAXPEA_N0@Z
-    void GetMultiplaneOverlayPriority(bool *, bool *);
+    // Symbol: ?GetMultiplaneOverlayPriority@CDXGISwapChain@@IEAAXPEAH0@Z
+    void GetMultiplaneOverlayPriority(int *, int *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?InitDirectFlip@CDXGISwapChain@@IEAAXXZ
     void InitDirectFlip();
@@ -519,9 +529,6 @@ private:
     // Symbol: ?FlipHybridPrimary@CDXGISwapChain@@AEAAJPEAUIDXGIResource@@IPEAU_D3DKMT_PRESENT@@@Z
     long FlipHybridPrimary(IDXGIResource *, unsigned int, _D3DKMT_PRESENT *);
     // Category: Accessor | Source: PDB Internal
-    // Symbol: ?GetIndirectSourceId@CDXGISwapChain@@CAIPEAUIDXGIOutput@@@Z
-    static unsigned int GetIndirectSourceId(IDXGIOutput *);
-    // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetPresentViaGdiSrc@CDXGISwapChain@@AEAA?AV?$CComPtr@UIDXGISurface1@@@ATL@@XZ
     WindissectOpaque GetPresentViaGdiSrc();
     // Category: Method | Source: PDB Internal
@@ -530,9 +537,15 @@ private:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsDWMPlane@CDXGISwapChain@@AEBA_NI@Z
     bool IsDWMPlane(unsigned int) const;
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?IsIndirectUsingPrimaries@CDXGISwapChain@@AEAA_NPEAUIDXGIOutput@@@Z
+    bool IsIndirectUsingPrimaries(IDXGIOutput *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?PrepareIndirectPresent@CDXGISwapChain@@AEAAJI@Z
     long PrepareIndirectPresent(unsigned int);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?PresentFullscreenFlip@CDXGISwapChain@@AEAAJPEAUIDXGIResource@@0W4DXGI_INTERNAL_PRESENT_FLAGS@@IPEAU_D3DKMT_PRESENT@@@Z
+    long PresentFullscreenFlip(IDXGIResource *, IDXGIResource *, int, unsigned int, _D3DKMT_PRESENT *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?ReleaseHybridFSSurfaces@CDXGISwapChain@@AEAAXXZ
     void ReleaseHybridFSSurfaces();

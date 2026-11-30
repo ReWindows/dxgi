@@ -1,8 +1,8 @@
-{"@id":"?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WII@EAAKXZ","symbol_ids":["?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WII@EAAKXZ"]}
-{"@id":"?QueryInterface@?$CComObject@VCDXGIFactory@@@ATL@@WGA@EAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@?$CComObject@VCDXGIFactory@@@ATL@@WGA@EAAJAEBU_GUID@@PEAPEAX@Z"]}
-{"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@WFI@EAAKXZ","symbol_ids":["?Release@?$CComObject@VCDXGIFactory@@@ATL@@WFI@EAAKXZ"]}
 {"@id":"?SynchronizeCurrentDisplayProperties@CDXGISwapChain@@IEAAXXZ","symbol_ids":["?SynchronizeCurrentDisplayProperties@CDXGISwapChain@@IEAAXXZ"]}
 {"@id":"?_Buynode0@?$_List_alloc@$0A@U?$_List_base_types@PEAVCDXGIAdapter@@V?$allocator@PEAVCDXGIAdapter@@@std@@@std@@@std@@QEAAPEAU?$_List_node@PEAVCDXGIAdapter@@PEAX@2@PEAU32@0@Z","symbol_ids":["?_Buynode0@?$_List_alloc@$0A@U?$_List_base_types@PEAVCDXGIAdapter@@V?$allocator@PEAVCDXGIAdapter@@@std@@@std@@@std@@QEAAPEAU?$_List_node@PEAVCDXGIAdapter@@PEAX@2@PEAU32@0@Z","?_Buynode0@?$_List_alloc@$0A@U?$_List_base_types@PEAVCDXGIOutput@@V?$allocator@PEAVCDXGIOutput@@@std@@@std@@@std@@QEAAPEAU?$_List_node@PEAVCDXGIOutput@@PEAX@2@PEAU32@0@Z","?_Buynode0@?$_List_alloc@$0A@U?$_List_base_types@PEAVCDXGISwapChain@@V?$allocator@PEAVCDXGISwapChain@@@std@@@std@@@std@@QEAAPEAU?$_List_node@PEAVCDXGISwapChain@@PEAX@2@PEAU32@0@Z"]}
 {"@id":"`ATL::CComObject<CDXGIAdapter>::CComObject<CDXGIAdapter>'::`1'::dtor$1","symbol_ids":["`ATL::CComObject<CDXGIAdapter>::CComObject<CDXGIAdapter>'::`1'::dtor$1"]}
 {"@id":"`CDXGISwapChain::CreateHybridFSSurfaces'::`1'::dtor$3","symbol_ids":["`CDXGISwapChain::CreateHybridFSSurfaces'::`1'::dtor$3"]}
+{"@id":"`CDXGISwapChain::ObjectLock::ObjectLock'::`1'::dtor$0","symbol_ids":["`CDXGISwapChain::ObjectLock::ObjectLock'::`1'::dtor$0","`CDXGISwapChain::ObjectLock::~ObjectLock'::`1'::dtor$0"]}
+{"@id":"`CDXGISwapChain::PresentFullscreenFlip'::`1'::dtor$0","symbol_ids":["`CDXGISwapChain::PresentFullscreenFlip'::`1'::dtor$0"]}
+{"@id":"`CUseCountedObject<CD3D12ResourceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList> >::CreateInstance'::`1'::dtor$2","symbol_ids":["`CUseCountedObject<CD3D12ResourceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList> >::CreateInstance'::`1'::dtor$2"]}
 {"@id":"`CreateDXGIFactoryActualImpl2'::`1'::dtor$1","symbol_ids":["`CreateDXGIFactoryActualImpl2'::`1'::dtor$1"]}

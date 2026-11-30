@@ -1,7 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":235084,"/size":176,"@id":"??$StretchScanline@$0BM@$0BI@@@YAXPEAEII0II@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":288256,"/size":84,"@id":"??$_Uninit_copy@PEAUSOutputDesc@@PEAU1@V?$allocator@USOutputDesc@@@std@@@std@@YAPEAUSOutputDesc@@PEAU1@00AEAU?$_Wrap_alloc@V?$allocator@USOutputDesc@@@std@@@0@U_Nonscalar_ptr_iterator_tag@0@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":225864,"/size":184,"@id":"?SetHandleIntegrityLevel@@YAJPEAX0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":146384,"/size":80,"@id":"_FindPESection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":159638,"/size":16,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":153644,"/size":40,"@id":"`CDXGISwapChain::FlipPresentToDWM'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":336766,"/size":52,"@id":"`CDXGISwapChain::ScenarioResizeTarget'::`1'::catch$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":227752,"/size":176,"@id":"??$StretchScanline@$0BM@$0BI@@@YAXPEAEII0II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":288936,"/size":84,"@id":"??$_Uninit_copy@PEAUSOutputDesc@@PEAU1@V?$allocator@USOutputDesc@@@std@@@std@@YAPEAUSOutputDesc@@PEAU1@00AEAU?$_Wrap_alloc@V?$allocator@USOutputDesc@@@std@@@0@U_Nonscalar_ptr_iterator_tag@0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":297212,"/size":132,"@id":"?CommandListSubmitted@SPerQueueTypeData@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":313472,"/size":160,"@id":"?GetPrivateData@?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAJAEBU_GUID@@PEAIPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132560,"/size":16,"@id":"?Release@?$CComObject@VCDXGIAdapter@@@ATL@@W7EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":218604,"/size":176,"@id":"?SetHandleIntegrityLevel@@YAJPEAX0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":122640,"/size":80,"@id":"_FindPESection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138506,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":350681,"/size":52,"@id":"`CDXGISwapChain::ScenarioResizeTarget'::`1'::catch$1"}

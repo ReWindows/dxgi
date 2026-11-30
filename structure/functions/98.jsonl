@@ -4,10 +4,10 @@
 {"@id":"??1CDXGIOutputDuplication@@QEAA@XZ","symbol_ids":["??1CDXGIOutputDuplication@@QEAA@XZ"]}
 {"@id":"?ChildDeviceInternal@CDXGISwapChain@@QEAAPEAUIUnknown@@PEAVCDXGIOutput@@@Z","symbol_ids":["?ChildDeviceInternal@CDXGISwapChain@@QEAAPEAUIUnknown@@PEAVCDXGIOutput@@@Z","CDXGISwapChain::ChildDeviceInternal"]}
 {"@id":"?Enable@CDXGI2Display@@QEAAXXZ","symbol_ids":["?Enable@CDXGI2Display@@QEAAXXZ"]}
+{"@id":"?Release@?$CUseCountedObject@V?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@WBA@EAAKXZ","symbol_ids":["?Release@?$CUseCountedObject@V?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@WBA@EAAKXZ"]}
 {"@id":"ATL::`dynamic atexit destructor for '_AtlComModule''","symbol_ids":["ATL::`dynamic atexit destructor for '_AtlComModule''"]}
 {"@id":"__imp_load_DCompositionCreateSurfaceHandle","symbol_ids":["__imp_load_DCompositionCreateSurfaceHandle"]}
 {"@id":"__imp_load_GetDeviceCaps","symbol_ids":["__imp_load_GetDeviceCaps"]}
 {"@id":"`ATL::CComObject<CDXGIAdapter>::~CComObject<CDXGIAdapter>'::`1'::dtor$0","symbol_ids":["`ATL::CComObject<CDXGIAdapter>::~CComObject<CDXGIAdapter>'::`1'::dtor$0"]}
 {"@id":"`CDXGIFactory::CreateIndirectSwapChainImpl'::`1'::catch$0","symbol_ids":["`CDXGIFactory::CreateIndirectSwapChainImpl'::`1'::catch$0"]}
 {"@id":"`CDXGIFactory::OnAltEnter'::`1'::dtor$0","symbol_ids":["`CDXGIFactory::OnAltEnter'::`1'::dtor$0"]}
-{"@id":"`CDXGISwapPool::CreateSwapBuffer'::`1'::dtor$2","symbol_ids":["`CDXGISwapPool::CreateSwapBuffer'::`1'::dtor$2"]}

@@ -1,9 +1,9 @@
 {"@id":"??$_Allocate@D@std@@YAPEAD_KPEAD@Z","symbol_ids":["??$_Allocate@D@std@@YAPEAD_KPEAD@Z"]}
 {"@id":"??1ADAPTER_HANDLE@@QEAA@XZ","symbol_ids":["??1ADAPTER_HANDLE@@QEAA@XZ"]}
 {"@id":"??1CETWEvent_IDXGIAdapter_CheckInterfaceSupport@@QEAA@XZ","symbol_ids":["??1CETWEvent_IDXGIAdapter_CheckInterfaceSupport@@QEAA@XZ","CETWEvent_IDXGIAdapter_CheckInterfaceSupport::~CETWEvent_IDXGIAdapter_CheckInterfaceSupport"]}
-{"@id":"?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WHI@EAAKXZ","symbol_ids":["?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WHI@EAAKXZ"]}
 {"@id":"?EnsureChildDeviceInternal@CDXGISwapChain@@QEAAJPEAUIDXGIAdapter@@W4DXGI_INTERNAL_CHILD_DEVICE_TYPE@@@Z","symbol_ids":["?EnsureChildDeviceInternal@CDXGISwapChain@@QEAAJPEAUIDXGIAdapter@@W4DXGI_INTERNAL_CHILD_DEVICE_TYPE@@@Z"]}
-{"@id":"?Release@?$CComObject@VCDXGIOutput@@@ATL@@UEAAKXZ","symbol_ids":["?Release@?$CComObject@VCDXGIOutput@@@ATL@@UEAAKXZ","ATL::CComObject<CDXGIOutput>::Release"]}
+{"@id":"?GetMultiplaneOverlayGroupCaps@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAJIIPEAUDXGI_INTERNAL_MULTIPLANE_OVERLAY_GROUP_CAPS@@@Z","symbol_ids":["?GetMultiplaneOverlayGroupCaps@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAJIIPEAUDXGI_INTERNAL_MULTIPLANE_OVERLAY_GROUP_CAPS@@@Z"]}
+{"@id":"?Release@?$CComObject@VCDXGIOutput@@@ATL@@UEAAKXZ","symbol_ids":["?Release@?$CComObject@VCDXGIOutput@@@ATL@@UEAAKXZ"]}
 {"@id":"?SetDisplaySurface@CDXGIOutput@@UEAAJPEAUIDXGISurface@@@Z","symbol_ids":["?SetDisplaySurface@CDXGIOutput@@UEAAJPEAUIDXGISurface@@@Z"]}
 {"@id":"?WarpEndSystemMemoryCreation@CDXGIOutputDuplication@@AEAAXPEAVIWarpPrivateAPI@@J@Z","symbol_ids":["?WarpEndSystemMemoryCreation@CDXGIOutputDuplication@@AEAAXPEAVIWarpPrivateAPI@@J@Z"]}
 {"@id":"?_Tidy@?$vector@EV?$allocator@E@std@@@std@@IEAAXXZ","symbol_ids":["?_Tidy@?$vector@EV?$allocator@E@std@@@std@@IEAAXXZ","?_Tidy@?$vector@_KV?$allocator@_K@std@@@std@@IEAAXXZ","std::vector<unsigned __int64,std::allocator<unsigned __int64> >::_Tidy","std::vector<unsigned char,std::allocator<unsigned char> >::_Tidy"]}

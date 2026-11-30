@@ -1,10 +1,12 @@
 {"@id":"??$_Buynode@AEBUNotificationRecord@NotificationRegistry@@@?$_List_buy@UNotificationRecord@NotificationRegistry@@V?$allocator@UNotificationRecord@NotificationRegistry@@@std@@@std@@QEAAPEAU?$_List_node@UNotificationRecord@NotificationRegistry@@PEAX@1@PEAU21@0AEBUNotificationRecord@NotificationRegistry@@@Z","symbol_ids":["??$_Buynode@AEBUNotificationRecord@NotificationRegistry@@@?$_List_buy@UNotificationRecord@NotificationRegistry@@V?$allocator@UNotificationRecord@NotificationRegistry@@@std@@@std@@QEAAPEAU?$_List_node@UNotificationRecord@NotificationRegistry@@PEAX@1@PEAU21@0AEBUNotificationRecord@NotificationRegistry@@@Z"]}
 {"@id":"??$_Med3@PEAUSAdapterDesc@@@std@@YAXPEAUSAdapterDesc@@00@Z","symbol_ids":["??$_Med3@PEAUSAdapterDesc@@@std@@YAXPEAUSAdapterDesc@@00@Z"]}
+{"@id":"??$remove_if@V?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@UCDXGIEnumeratedMode@@@std@@@std@@@std@@V<lambda_f95ccdc2c920af50f5d8092d5a692460>@@@std@@YA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@UCDXGIEnumeratedMode@@@std@@@std@@@0@V10@0V<lambda_f95ccdc2c920af50f5d8092d5a692460>@@@Z","symbol_ids":["??$remove_if@V?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@UCDXGIEnumeratedMode@@@std@@@std@@@std@@V<lambda_f95ccdc2c920af50f5d8092d5a692460>@@@std@@YA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@UCDXGIEnumeratedMode@@@std@@@std@@@0@V10@0V<lambda_f95ccdc2c920af50f5d8092d5a692460>@@@Z"]}
 {"@id":"??1CDXGI2Display@@QEAA@XZ","symbol_ids":["??1CDXGI2Display@@QEAA@XZ","??1CDXGI2Factory@@QEAA@XZ"]}
 {"@id":"?GetName@CD3D11FormatHelper@@SAPEBDW4DXGI_FORMAT@@_N@Z","symbol_ids":["?GetName@CD3D11FormatHelper@@SAPEBDW4DXGI_FORMAT@@_N@Z"]}
 {"@id":"?GetPrivateData@CDXGIFactory@@UEAAJAEBU_GUID@@PEAIPEAX@Z","symbol_ids":["?GetPrivateData@CDXGIFactory@@UEAAJAEBU_GUID@@PEAIPEAX@Z"]}
 {"@id":"?WatchdogThreadWindowProc@@YA_JPEAUHWND__@@I_K_J@Z","symbol_ids":["?WatchdogThreadWindowProc@@YA_JPEAUHWND__@@I_K_J@Z"]}
 {"@id":"ApiSetQueryApiSetPresence","symbol_ids":["ApiSetQueryApiSetPresence"]}
+{"@id":"__imp_load_UnionRect","symbol_ids":["__imp_load_UnionRect"]}
+{"@id":"`CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList>::ExecuteVistaBlt'::`1'::dtor$0","symbol_ids":["`CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList>::ExecuteVistaBlt'::`1'::dtor$0"]}
 {"@id":"`CDXGISwapChain::~CDXGISwapChain'::`1'::dtor$7","symbol_ids":["`CDXGISwapChain::~CDXGISwapChain'::`1'::dtor$7"]}
-{"@id":"`CDXGISwapPool::CDXGISwapPool'::`1'::dtor$0","symbol_ids":["`CDXGISwapPool::CDXGISwapPool'::`1'::dtor$0"]}
 {"@id":"`dynamic initializer for 'std::_Error_objects<int>::_Generic_object''","symbol_ids":["`dynamic initializer for 'std::_Error_objects<int>::_Generic_object''"]}

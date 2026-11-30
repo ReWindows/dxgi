@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 79 member(s).
+// Reconstructed from dxgi.dll by Windissect. 78 member(s).
 class CDXGIFactory {
 public:
     // Category: Method | Source: PDB Internal
@@ -14,8 +14,8 @@ public:
     // Symbol: ?CheckFeatureSupport@CDXGIFactory@@UEAAJW4DXGI_FEATURE@@PEAXI@Z
     virtual long CheckFeatureSupport(int, void *, unsigned int);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?CheckOcclusion@CDXGIFactory@@QEAAJPEAUHWND__@@0PEA_N@Z
-    long CheckOcclusion(HWND__*, HWND__*, bool *);
+    // Symbol: ?CheckOcclusion@CDXGIFactory@@SAJPEAUHWND__@@0PEA_N@Z
+    static long CheckOcclusion(HWND__*, HWND__*, bool *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?CreateDecodeSwapChainForCompositionSurfaceHandle@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAXPEAUDXGI_DECODE_SWAP_CHAIN_DESC@@PEAUIDXGIResource@@PEAUIDXGIOutput@@PEAPEAUIDXGIDecodeSwapChain@@@Z
     virtual long CreateDecodeSwapChainForCompositionSurfaceHandle(IUnknown *, void *, DXGI_DECODE_SWAP_CHAIN_DESC *, IDXGIResource *, IDXGIOutput *, IDXGIDecodeSwapChain * *);
@@ -91,9 +91,6 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetDeviceAdapter@CDXGIFactory@@QEAA?AV?$CComPtr@VCDXGIAdapter@@@ATL@@PEAUIUnknown@@@Z
     WindissectOpaque GetDeviceAdapter(IUnknown *);
-    // Category: Accessor | Source: PDB Internal
-    // Symbol: ?GetHybridIntegratedAdapterDesc@CDXGIFactory@@QEBAPEBUSAdapterDesc@@XZ
-    SAdapterDesc const * GetHybridIntegratedAdapterDesc() const;
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetParent@CDXGIFactory@@UEAAJAEBU_GUID@@PEAPEAX@Z
     virtual long GetParent(_GUID const &, void * *);
