@@ -1,15 +1,15 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":323952,"/size":16,"@id":"??$UnspecifiedDMF@$00@@YA_NAEBVCDXGIModeDesc@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":296560,"/size":48,"@id":"??1?$CComObjectRootExDxgi@VCComMultiThreadModelDxgi@@@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":307740,"/size":48,"@id":"??1CLockedDLLGlobals@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":492144,"/size":48,"@id":"?AcquireResource@CD3D12Device@@UEAAXPEAUIDXGIResource@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":366688,"/size":12,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$Implements@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$ITypedEventHandler@PEAVCompositorController@Core@Composition@UI@Windows@@PEAUIInspectable@@@Foundation@Windows@@VFtmBase@23@@23@@Details@WRL@Microsoft@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":336256,"/size":28,"@id":"?CloserDMF@?$CCloserDMF@$0A@@@UEBA_NAEBVCDXGIModeDesc@@0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":130256,"/size":32,"@id":"?GetDesc@CSourceBitsDIBSection@@UEAAXPEAUDXGI_SURFACE_DESC@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":170224,"/size":16,"@id":"?QueryInterface@?$CComObject@VCDXGIFactory@@@ATL@@WKA@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":129456,"/size":36,"@id":"?UCAddUse@CPublicUseCountWatcher@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":165508,"/size":28,"@id":"?__private_IsEnabledPreCheck@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_eFSE_Enablement_Policy@@@details@wil@@QEAA_NW4ReportingKind@3@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":312756,"/size":104,"@id":"?remove@?$list@PEAVCDXGIAdapter@@V?$allocator@PEAVCDXGIAdapter@@@std@@@std@@QEAAXAEBQEAVCDXGIAdapter@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":531276,"/size":548,"@id":"AslEnvExpandStrings2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":533220,"/size":768,"@id":"AslpEnvResolveVars"}
-{"/cfg_edges":[],"/instructions":[],"/rva":121968,"/size":88,"@id":"CreateDXGIFactory2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":7168,"/size":12,"@id":"wil::details::`dynamic initializer for 'g_threadFailureCallbacks''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":318640,"/size":16,"@id":"??$UnspecifiedDMF@$00@@YA_NAEBVCDXGIModeDesc@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":291248,"/size":48,"@id":"??1?$CComObjectRootExDxgi@VCComMultiThreadModelDxgi@@@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":302428,"/size":48,"@id":"??1CLockedDLLGlobals@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":486992,"/size":48,"@id":"?AcquireResource@CD3D12Device@@UEAAXPEAUIDXGIResource@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":361376,"/size":12,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$Implements@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$ITypedEventHandler@PEAVCompositorController@Core@Composition@UI@Windows@@PEAUIInspectable@@@Foundation@Windows@@VFtmBase@23@@23@@Details@WRL@Microsoft@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":330944,"/size":28,"@id":"?CloserDMF@?$CCloserDMF@$0A@@@UEBA_NAEBVCDXGIModeDesc@@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127600,"/size":32,"@id":"?GetDesc@CSourceBitsDIBSection@@UEAAXPEAUDXGI_SURFACE_DESC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":166032,"/size":16,"@id":"?QueryInterface@?$CComObject@VCDXGIFactory@@@ATL@@WKA@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":126800,"/size":36,"@id":"?UCAddUse@CPublicUseCountWatcher@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":161316,"/size":28,"@id":"?__private_IsEnabledPreCheck@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_eFSE_Enablement_Policy@@@details@wil@@QEAA_NW4ReportingKind@3@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":307444,"/size":104,"@id":"?remove@?$list@PEAVCDXGIAdapter@@V?$allocator@PEAVCDXGIAdapter@@@std@@@std@@QEAAXAEBQEAVCDXGIAdapter@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":528848,"/size":548,"@id":"AslEnvExpandStrings2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":530792,"/size":768,"@id":"AslpEnvResolveVars"}
+{"/cfg_edges":[],"/instructions":[],"/rva":119312,"/size":88,"@id":"CreateDXGIFactory2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4512,"/size":12,"@id":"wil::details::`dynamic initializer for 'g_threadFailureCallbacks''"}

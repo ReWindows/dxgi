@@ -1,17 +1,17 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":491952,"/size":64,"@id":"??_E?$CDelegatingUseCountedObject@VCD3D12Resource@@@@UEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":171440,"/size":16,"@id":"?AddRef@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@W7EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":130944,"/size":16,"@id":"?GetKernelContextHandle@CDXGILightweightDevice@@UEAAPEAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":370932,"/size":56,"@id":"?GetUsersAppGPUPreference@CModule@@SA?AW4DXGI_GPU_PREFERENCE@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":356860,"/size":166,"@id":"?IsCompatibleWithDevice@@YA_NPEAUIUnknown@@PEAUIDXGIDeviceSubObject@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":501528,"/size":88,"@id":"?NodeIndexFromQueue@@YAIPEAUID3D12CommandQueue@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":509580,"/size":335,"@id":"?PromoteWindowHelper@ProxyWindow@@AEAAJPEAUHWND__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":475264,"/size":176,"@id":"?RemoveBuffer@CDXGIIndirectSwapChain@@UEAAJPEAUIDXGIResource@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":156909,"/size":139,"@id":"__imp_load_GetProcessUIContextInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":187190,"/size":40,"@id":"`CDXGIAdapter::CheckInterfaceSupport'::`1'::catch$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":185076,"/size":12,"@id":"`CDXGIFactory::SampleAdapters'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":346500,"/size":40,"@id":"`CDXGIOutput::FindClosestMatchingModeFromDesktop'::`1'::catch$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":190346,"/size":12,"@id":"`CDXGISwapChain::InitializeSwapChainWindowState'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":377850,"/size":12,"@id":"`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":494660,"/size":12,"@id":"`CUseCountedObject<CD3D12Fence>::CreateInstance'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":384611,"/size":12,"@id":"`std::_Med3<SAdapterDesc *>'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":183197,"/size":32,"@id":"`std::vector<DISPLAYCONFIG_MODE_INFO,std::allocator<DISPLAYCONFIG_MODE_INFO> >::_Reallocate'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":486800,"/size":64,"@id":"??_E?$CDelegatingUseCountedObject@VCD3D12Resource@@@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":167248,"/size":16,"@id":"?AddRef@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@W7EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128288,"/size":16,"@id":"?GetKernelContextHandle@CDXGILightweightDevice@@UEAAPEAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":365620,"/size":56,"@id":"?GetUsersAppGPUPreference@CModule@@SA?AW4DXGI_GPU_PREFERENCE@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":351548,"/size":166,"@id":"?IsCompatibleWithDevice@@YA_NPEAUIUnknown@@PEAUIDXGIDeviceSubObject@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":496376,"/size":88,"@id":"?NodeIndexFromQueue@@YAIPEAUID3D12CommandQueue@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504428,"/size":335,"@id":"?PromoteWindowHelper@ProxyWindow@@AEAAJPEAUHWND__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":470112,"/size":176,"@id":"?RemoveBuffer@CDXGIIndirectSwapChain@@UEAAJPEAUIDXGIResource@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":154253,"/size":139,"@id":"__imp_load_GetProcessUIContextInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":182998,"/size":40,"@id":"`CDXGIAdapter::CheckInterfaceSupport'::`1'::catch$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":180884,"/size":12,"@id":"`CDXGIFactory::SampleAdapters'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":341188,"/size":40,"@id":"`CDXGIOutput::FindClosestMatchingModeFromDesktop'::`1'::catch$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":186154,"/size":12,"@id":"`CDXGISwapChain::InitializeSwapChainWindowState'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":372538,"/size":12,"@id":"`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":489508,"/size":12,"@id":"`CUseCountedObject<CD3D12Fence>::CreateInstance'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":379455,"/size":12,"@id":"`std::_Med3<SAdapterDesc *>'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":179005,"/size":32,"@id":"`std::vector<DISPLAYCONFIG_MODE_INFO,std::allocator<DISPLAYCONFIG_MODE_INFO> >::_Reallocate'::`1'::catch$0"}

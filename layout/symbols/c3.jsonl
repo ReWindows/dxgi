@@ -1,19 +1,19 @@
-{"/rva":640120,"/size":0,"/vaddr":6443091064,"@id":"??_7?$CComContainedObject@VCDXGISwapChainDWMLegacy@@@ATL@@6B@"}
-{"/rva":638784,"/size":0,"/vaddr":6443089728,"@id":"??_7?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@6BIDXGISwapChainXAML@@@"}
-{"/rva":701608,"/size":0,"/vaddr":6443152552,"@id":"??_C@_09CBEIEOBJ@BC2_UNORM@"}
-{"/rva":714744,"/size":0,"/vaddr":6443165688,"@id":"??_C@_0BA@DABIIJOB@?4?4?4_Composition@"}
-{"/rva":673984,"/size":0,"/vaddr":6443124928,"@id":"??_C@_19NMAFMAH@?$AA?5?$AA?5?$AA?5?$AA?5@"}
-{"/rva":282208,"/size":64,"/vaddr":6442733152,"@id":"??_GResultException@wil@@UEAAPEAXI@Z"}
-{"/rva":417244,"/size":1528,"/vaddr":6442868188,"@id":"?CheckMultiplaneOverlaySupportInternal@CDXGISwapChain@@QEAAJIPEBUDXGI_CHECK_MULTIPLANEOVERLAYSUPPORT_PLANE_INFO@@PEAH11@Z"}
-{"/rva":499248,"/size":160,"/vaddr":6442950192,"@id":"?GetDesc@CD3D12Device@@UEAAJPEAUIDXGIResource@@PEAUDXGI_SURFACE_DESC@@PEAI@Z"}
-{"/rva":169936,"/size":16,"/vaddr":6442620880,"@id":"?GetPrivateData@CDXGISwapChain@@WFI@EAAJAEBU_GUID@@PEAIPEAX@Z"}
-{"/rva":646512,"/size":0,"/vaddr":6443097456,"@id":"?_entries@?1??_GetEntries@CDXGISwapChainApplicationClass@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B"}
-{"/rva":540616,"/size":360,"/vaddr":6442991560,"@id":"AslStringUpcaseToMultiByteN"}
-{"/rva":550248,"/size":256,"/vaddr":6443001192,"@id":"AslpPathWildcardFreeFindContext"}
-{"/procedure_size":26,"/rva":18976,"/size":26,"/vaddr":6442469920,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,`CDXGISwapChain::SetMatrixTransform'::`2'::SAPIETWHelper>::operator long"}
-{"/rva":675256,"/size":0,"/vaddr":6443126200,"@id":"_GUID_cbe8c719_71a3_40ed_a3ad_a05161dcb833"}
-{"/rva":839008,"/size":0,"/vaddr":6443289952,"@id":"__hmod__ext_ms_mf_pal_l2_1_0_dll"}
-{"/rva":655384,"/size":0,"/vaddr":6443106328,"@id":"__imp_ZwOpenKey"}
-{"/rva":839064,"/size":0,"/vaddr":6443290008,"@id":"__onexitend"}
-{"/procedure_size":12,"/rva":183498,"/size":12,"/vaddr":6442634442,"@id":"`CDXGIFactory::MakeWindowAssociation'::`1'::dtor$0"}
-{"/procedure_size":32,"/rva":186714,"/size":32,"/vaddr":6442637658,"@id":"`std::vector<SOutputDesc,std::allocator<SOutputDesc> >::vector<SOutputDesc,std::allocator<SOutputDesc> >'::`1'::catch$0"}
+{"/rva":636024,"/size":0,"/vaddr":6443086968,"@id":"??_7?$CComContainedObject@VCDXGISwapChainDWMLegacy@@@ATL@@6B@"}
+{"/rva":634688,"/size":0,"/vaddr":6443085632,"@id":"??_7?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@6BIDXGISwapChainXAML@@@"}
+{"/rva":697512,"/size":0,"/vaddr":6443148456,"@id":"??_C@_09CBEIEOBJ@BC2_UNORM@"}
+{"/rva":709944,"/size":0,"/vaddr":6443160888,"@id":"??_C@_0BA@DABIIJOB@?4?4?4_Composition@"}
+{"/rva":669608,"/size":0,"/vaddr":6443120552,"@id":"??_C@_19NMAFMAH@?$AA?5?$AA?5?$AA?5?$AA?5@"}
+{"/rva":277952,"/size":64,"/vaddr":6442728896,"@id":"??_GResultException@wil@@UEAAPEAXI@Z"}
+{"/rva":412092,"/size":1528,"/vaddr":6442863036,"@id":"?CheckMultiplaneOverlaySupportInternal@CDXGISwapChain@@QEAAJIPEBUDXGI_CHECK_MULTIPLANEOVERLAYSUPPORT_PLANE_INFO@@PEAH11@Z"}
+{"/rva":494096,"/size":160,"/vaddr":6442945040,"@id":"?GetDesc@CD3D12Device@@UEAAJPEAUIDXGIResource@@PEAUDXGI_SURFACE_DESC@@PEAI@Z"}
+{"/rva":165744,"/size":16,"/vaddr":6442616688,"@id":"?GetPrivateData@CDXGISwapChain@@WFI@EAAJAEBU_GUID@@PEAIPEAX@Z"}
+{"/rva":642416,"/size":0,"/vaddr":6443093360,"@id":"?_entries@?1??_GetEntries@CDXGISwapChainApplicationClass@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B"}
+{"/rva":538188,"/size":360,"/vaddr":6442989132,"@id":"AslStringUpcaseToMultiByteN"}
+{"/rva":547820,"/size":256,"/vaddr":6442998764,"@id":"AslpPathWildcardFreeFindContext"}
+{"/procedure_size":26,"/rva":16320,"/size":26,"/vaddr":6442467264,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,`CDXGISwapChain::SetMatrixTransform'::`2'::SAPIETWHelper>::operator long"}
+{"/rva":671160,"/size":0,"/vaddr":6443122104,"@id":"_GUID_cbe8c719_71a3_40ed_a3ad_a05161dcb833"}
+{"/rva":834848,"/size":0,"/vaddr":6443285792,"@id":"__hmod__ext_ms_mf_pal_l2_1_0_dll"}
+{"/rva":651312,"/size":0,"/vaddr":6443102256,"@id":"__imp_ZwOpenKey"}
+{"/rva":834904,"/size":0,"/vaddr":6443285848,"@id":"__onexitend"}
+{"/procedure_size":12,"/rva":179306,"/size":12,"/vaddr":6442630250,"@id":"`CDXGIFactory::MakeWindowAssociation'::`1'::dtor$0"}
+{"/procedure_size":32,"/rva":182522,"/size":32,"/vaddr":6442633466,"@id":"`std::vector<SOutputDesc,std::allocator<SOutputDesc> >::vector<SOutputDesc,std::allocator<SOutputDesc> >'::`1'::catch$0"}
