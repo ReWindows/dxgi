@@ -1,15 +1,15 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":510496,"/size":260,"@id":"??$StretchScanline@$0FI@$0BI@@@YAXPEAEII0II@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":720720,"/size":60,"@id":"??1CHDRConverterDx11@@UEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":517088,"/size":64,"@id":"??_E?$CComObject@VCDXGIOutputDuplication@@@ATL@@UEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":760168,"/size":208,"@id":"?Cleanup@CShaderRenderPass@SREffectRenderPassDx12@@QEAAX_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":445296,"/size":24,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":317748,"/size":188,"@id":"?_Change_array@?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@AEAAXQEAUSOutputDesc@@_K1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":453376,"/size":176,"@id":"DetourEnumerateModules"}
-{"/cfg_edges":[],"/instructions":[],"/rva":691648,"/size":884,"@id":"SdbInitDatabaseEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":280072,"/size":288,"@id":"SdbpGetMergeSdbsSupported"}
-{"/cfg_edges":[],"/instructions":[],"/rva":715344,"/size":256,"@id":"SdbpGetPathCustomSdb"}
-{"/cfg_edges":[],"/instructions":[],"/rva":451848,"/size":12,"@id":"_o_ceil"}
-{"/cfg_edges":[],"/instructions":[],"/rva":834527,"/size":30,"@id":"`ATL::CComCreator<ATL::CComCachedTearOffObject<CDXGISwapChainDWMLegacy> >::CreateInstance'::`1'::catch$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":826304,"/size":12,"@id":"`CDXGISwapChain::PresentImplCore'::`1'::dtor$30"}
-{"/cfg_edges":[],"/instructions":[],"/rva":832637,"/size":12,"@id":"`CDestructionNotifier::Destroy'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":210388,"/size":108,"@id":"wil_details_RtlRegisterFeatureConfigurationChangeNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":509904,"/size":260,"@id":"??$StretchScanline@$0FI@$0BI@@@YAXPEAEII0II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":723616,"/size":60,"@id":"??1CHDRConverterDx11@@UEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":516496,"/size":64,"@id":"??_E?$CComObject@VCDXGIOutputDuplication@@@ATL@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":763848,"/size":208,"@id":"?Cleanup@CShaderRenderPass@SREffectRenderPassDx12@@QEAAX_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":445376,"/size":24,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":317812,"/size":188,"@id":"?_Change_array@?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@AEAAXQEAUSOutputDesc@@_K1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":453456,"/size":176,"@id":"DetourEnumerateModules"}
+{"/cfg_edges":[],"/instructions":[],"/rva":694912,"/size":884,"@id":"SdbInitDatabaseEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":280136,"/size":288,"@id":"SdbpGetMergeSdbsSupported"}
+{"/cfg_edges":[],"/instructions":[],"/rva":718240,"/size":256,"@id":"SdbpGetPathCustomSdb"}
+{"/cfg_edges":[],"/instructions":[],"/rva":451928,"/size":12,"@id":"_o_ceil"}
+{"/cfg_edges":[],"/instructions":[],"/rva":838415,"/size":30,"@id":"`ATL::CComCreator<ATL::CComCachedTearOffObject<CDXGISwapChainDWMLegacy> >::CreateInstance'::`1'::catch$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":830192,"/size":12,"@id":"`CDXGISwapChain::PresentImplCore'::`1'::dtor$30"}
+{"/cfg_edges":[],"/instructions":[],"/rva":836525,"/size":12,"@id":"`CDestructionNotifier::Destroy'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210452,"/size":108,"@id":"wil_details_RtlRegisterFeatureConfigurationChangeNotification"}

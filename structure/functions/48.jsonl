@@ -14,3 +14,4 @@
 {"@id":"`std::vector<ATL::CComPtr<ID3D11Fence>,std::allocator<ATL::CComPtr<ID3D11Fence> > >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$0","symbol_ids":["`std::vector<ATL::CComPtr<ID3D11Fence>,std::allocator<ATL::CComPtr<ID3D11Fence> > >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$0"]}
 {"@id":"wil::details::`dynamic atexit destructor for 'g_featureStateManager''","symbol_ids":["wil::details::`dynamic atexit destructor for 'g_featureStateManager''"]}
 {"@id":"wil::details::`dynamic atexit destructor for 'g_processLocalData''","symbol_ids":["wil::details::`dynamic atexit destructor for 'g_processLocalData''"]}
+{"@id":"wil::details::lambda_call<<lambda_3ee48af8083da6acab0074dc0c001746> >::~lambda_call<<lambda_3ee48af8083da6acab0074dc0c001746> >","symbol_ids":["wil::details::lambda_call<<lambda_3ee48af8083da6acab0074dc0c001746> >::~lambda_call<<lambda_3ee48af8083da6acab0074dc0c001746> >"]}

@@ -1,17 +1,17 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":743248,"/size":56,"@id":"?<lambda_invoker_cdecl>@<lambda_d93655bd33d44513d4ad201382c30aa7>@@CAJU_WNF_STATE_NAME@@KPEAU_WNF_TYPE_ID@@PEAXPEBXK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":746144,"/size":56,"@id":"?<lambda_invoker_cdecl>@<lambda_d93655bd33d44513d4ad201382c30aa7>@@CAJU_WNF_STATE_NAME@@KPEAU_WNF_TYPE_ID@@PEAXPEBXK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":39372,"/size":44,"@id":"??$_Get_size_of_n@$0BA@@std@@YA_K_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":430428,"/size":136,"@id":"??1DCompositionInfo@CLazyModule@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":437204,"/size":500,"@id":"?CheckHybridCrossAdapterScanOutSupported@CDXGISwapChain@@QEAAXAEBUBACK_BUFFER_DESC@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":730320,"/size":336,"@id":"?Cleanup@CShaderResourceBuilderDx12@RenderPassDx12@@QEAAX_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":430508,"/size":136,"@id":"??1DCompositionInfo@CLazyModule@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":437284,"/size":500,"@id":"?CheckHybridCrossAdapterScanOutSupported@CDXGISwapChain@@QEAAXAEBUBACK_BUFFER_DESC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":733216,"/size":336,"@id":"?Cleanup@CShaderResourceBuilderDx12@RenderPassDx12@@QEAAX_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":379836,"/size":1088,"@id":"?FlipHybridPrimary@CDXGISwapChain@@AEAAJPEAUIDXGIResource@@IIPEAU_D3DKMT_PRESENT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":640188,"/size":592,"@id":"?ReCreateSwapchainBufferForProtection@CDXGISwapChain@@IEAAJPEAUIDXGIResource@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":152880,"/size":28,"@id":"?Validate@?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAB@@@VNoOp@@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@@@SA_NI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":335632,"/size":44,"@id":"?_Delegate@CComObjectRootBase@ATL@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":647648,"/size":36,"@id":"?advance@read_buffer@tson@@QEAAPEAEXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":432596,"/size":132,"@id":"AslpFileHasSecuromWrapper"}
-{"/cfg_edges":[],"/instructions":[],"/rva":451534,"/size":12,"@id":"__CxxFrameHandler4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":844854,"/size":12,"@id":"`CD3D12Device::PresentExtended'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":832242,"/size":12,"@id":"`CDXGISwapChain::DestroyBackBuffers'::`1'::dtor$4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":827840,"/size":12,"@id":"`CDXGISwapChain::InitDirectFlip'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":840072,"/size":12,"@id":"`CModule::InitPresentEffectsEligibility'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":721792,"/size":44,"@id":"wistd::__function::__func<<lambda_48a931fcc893f118b9e5b9b355fe0f6a>,void __cdecl(void)>::`scalar deleting destructor'"}
+{"/cfg_edges":[],"/instructions":[],"/rva":643420,"/size":592,"@id":"?ReCreateSwapchainBufferForProtection@CDXGISwapChain@@IEAAJPEAUIDXGIResource@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":152976,"/size":28,"@id":"?Validate@?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAB@@@VNoOp@@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@@@SA_NI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":335696,"/size":44,"@id":"?_Delegate@CComObjectRootBase@ATL@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":650912,"/size":36,"@id":"?advance@read_buffer@tson@@QEAAPEAEXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":432676,"/size":132,"@id":"AslpFileHasSecuromWrapper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":451614,"/size":12,"@id":"__CxxFrameHandler4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":848866,"/size":12,"@id":"`CD3D12Device::PresentExtended'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":836130,"/size":12,"@id":"`CDXGISwapChain::DestroyBackBuffers'::`1'::dtor$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":831728,"/size":12,"@id":"`CDXGISwapChain::InitDirectFlip'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":843960,"/size":12,"@id":"`CModule::InitPresentEffectsEligibility'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":724688,"/size":44,"@id":"wistd::__function::__func<<lambda_48a931fcc893f118b9e5b9b355fe0f6a>,void __cdecl(void)>::`scalar deleting destructor'"}

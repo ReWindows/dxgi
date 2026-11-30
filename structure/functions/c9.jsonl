@@ -10,6 +10,7 @@
 {"@id":"?GetResults@?$produce@Upromise_type@?$coroutine_traits@UIAsyncAction@Foundation@Windows@winrt@@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@experimental@std@@UIAsyncAction@Foundation@Windows@winrt@@@impl@winrt@@UEAAHXZ","symbol_ids":["?GetResults@?$produce@Upromise_type@?$coroutine_traits@UIAsyncAction@Foundation@Windows@winrt@@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@experimental@std@@UIAsyncAction@Foundation@Windows@winrt@@@impl@winrt@@UEAAHXZ"]}
 {"@id":"?MicrosoftInternalNotifyFailure@details@wil@@YAXPEAUFailureInfo@2@@Z","symbol_ids":["?MicrosoftInternalNotifyFailure@details@wil@@YAXPEAUFailureInfo@2@@Z"]}
 {"@id":"?SetAppCompatStringPointer@@YAX_KPEBD@Z","symbol_ids":["?SetAppCompatStringPointer@@YAX_KPEBD@Z","SetAppCompatStringPointer"]}
+{"@id":"?find@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEBA_KAEBV12@_K@Z","symbol_ids":["?find@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEBA_KAEBV12@_K@Z"]}
 {"@id":"DetourFindFunction","symbol_ids":["DetourFindFunction"]}
 {"@id":"Feature_CompatPreallocatedVelocity55922058__private_IsEnabledDeviceUsageNoInline","symbol_ids":["Feature_CompatPreallocatedVelocity55922058__private_IsEnabledDeviceUsageNoInline"]}
 {"@id":"QueryCompositionSurfaceStatistics","symbol_ids":["QueryCompositionSurfaceStatistics"]}

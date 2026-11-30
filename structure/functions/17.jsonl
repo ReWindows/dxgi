@@ -19,3 +19,4 @@
 {"@id":"RtlStringLengthWorkerW","symbol_ids":["RtlStringLengthWorkerW"]}
 {"@id":"__scrt_dllmain_before_initialize_c","symbol_ids":["__scrt_dllmain_before_initialize_c"]}
 {"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$1","symbol_ids":["`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$1"]}
+{"@id":"`CModule::IsPresentEffectsBlocked'::`1'::dtor$8","symbol_ids":["`CModule::IsPresentEffectsBlocked'::`1'::dtor$8"]}

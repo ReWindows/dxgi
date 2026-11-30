@@ -1,9 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":325612,"/size":132,"@id":"??$?0AEBUpiecewise_construct_t@std@@V?$tuple@AEBU_LUID@@@1@V?$tuple@$$V@1@@?$_Tree_temp_node@V?$allocator@U?$_Tree_node@U?$pair@$$CBU_LUID@@H@std@@PEAX@std@@@std@@@std@@QEAA@AEAV?$allocator@U?$_Tree_node@U?$pair@$$CBU_LUID@@H@std@@PEAX@std@@@1@PEAU?$_Tree_node@U?$pair@$$CBU_LUID@@H@std@@PEAX@1@AEBUpiecewise_construct_t@1@$$QEAV?$tuple@AEBU_LUID@@@1@$$QEAV?$tuple@$$V@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":325676,"/size":132,"@id":"??$?0AEBUpiecewise_construct_t@std@@V?$tuple@AEBU_LUID@@@1@V?$tuple@$$V@1@@?$_Tree_temp_node@V?$allocator@U?$_Tree_node@U?$pair@$$CBU_LUID@@H@std@@PEAX@std@@@std@@@std@@QEAA@AEAV?$allocator@U?$_Tree_node@U?$pair@$$CBU_LUID@@H@std@@PEAX@std@@@1@PEAU?$_Tree_node@U?$pair@$$CBU_LUID@@H@std@@PEAX@1@AEBUpiecewise_construct_t@1@$$QEAV?$tuple@AEBU_LUID@@@1@$$QEAV?$tuple@$$V@1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":413632,"/size":628,"@id":"?CheckOverlaySupport@CDXGIOutput@@UEAAJW4DXGI_FORMAT@@PEAUIUnknown@@PEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":564192,"/size":48,"@id":"?ReleaseMarshalData@FtmBase@WRL@Microsoft@@UEAAJPEAUIStream@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":360592,"/size":120,"@id":"?_Cache@?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":737632,"/size":16,"@id":"?_Destroy@?$_Ref_count_obj2@VCGrfxPipelineState@RenderPassDx12@@@std@@EEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":582640,"/size":32,"@id":"?resume_apartment_callback@impl@winrt@@YAHPEAUcom_callback_args@12@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":566640,"/size":48,"@id":"?ReleaseMarshalData@FtmBase@WRL@Microsoft@@UEAAJPEAUIStream@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":360656,"/size":120,"@id":"?_Cache@?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":740528,"/size":16,"@id":"?_Destroy@?$_Ref_count_obj2@VCGrfxPipelineState@RenderPassDx12@@@std@@EEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":792952,"/size":200,"@id":"?assign@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAAEAV12@QEBD_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":585856,"/size":32,"@id":"?resume_apartment_callback@impl@winrt@@YAHPEAUcom_callback_args@12@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":410188,"/size":208,"@id":"SdbTagRefToTagID"}
-{"/cfg_edges":[],"/instructions":[],"/rva":705724,"/size":436,"@id":"SdbpMatchList"}
-{"/cfg_edges":[],"/instructions":[],"/rva":845966,"/size":12,"@id":"`SREffectRenderPassDx12::CDSRProvider::GetDSRDevice'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":708628,"/size":428,"@id":"SdbpMatchList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":849981,"/size":12,"@id":"`SREffectRenderPassDx12::CDSRProvider::GetDSRDevice'::`1'::dtor$0"}

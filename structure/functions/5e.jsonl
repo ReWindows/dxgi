@@ -15,7 +15,6 @@
 {"@id":"ATL::`dynamic initializer for '_AtlComModule''","symbol_ids":["ATL::`dynamic initializer for '_AtlComModule''"]}
 {"@id":"AslPathWildcardFindClose","symbol_ids":["AslPathWildcardFindClose"]}
 {"@id":"Feature_CompatPreallocatedVelocity55922056__private_IsEnabledDeviceUsageNoInline","symbol_ids":["Feature_CompatPreallocatedVelocity55922056__private_IsEnabledDeviceUsageNoInline"]}
-{"@id":"Feature_FolderEncryptionMasterArm64Fix__private_IsEnabledFallback","symbol_ids":["Feature_FolderEncryptionMasterArm64Fix__private_IsEnabledFallback"]}
 {"@id":"SdbpGetNextTagId","symbol_ids":["SdbpGetNextTagId"]}
 {"@id":"__imp_load_GetRegionData","symbol_ids":["__imp_load_GetRegionData"]}
 {"@id":"__isa_available_init","symbol_ids":["__isa_available_init"]}

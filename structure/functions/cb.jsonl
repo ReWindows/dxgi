@@ -4,6 +4,7 @@
 {"@id":"?AtlComQIPtrAssign@ATL@@YAPEAUIUnknown@@PEAPEAU2@PEAU2@AEBU_GUID@@@Z","symbol_ids":["?AtlComQIPtrAssign@ATL@@YAPEAUIUnknown@@PEAPEAU2@PEAU2@AEBU_GUID@@@Z"]}
 {"@id":"?CompatString@@YAHPEBDPEA_KPEAD_N@Z","symbol_ids":["?CompatString@@YAHPEBDPEA_KPEAD_N@Z","CompatString"]}
 {"@id":"?Convert@CHDRConverterDx12@@UEAAJPEAUIUnknown@@PEAUIDXGIResource@@II1@Z","symbol_ids":["?Convert@CHDRConverterDx12@@UEAAJPEAUIUnknown@@PEAUIDXGIResource@@II1@Z"]}
+{"@id":"?EnsureDxDbMetadata@CModule@@QEAAXXZ","symbol_ids":["?EnsureDxDbMetadata@CModule@@QEAAXXZ"]}
 {"@id":"?HrToNtStatus@details@wil@@YAJJ@Z","symbol_ids":["?HrToNtStatus@details@wil@@YAJJ@Z"]}
 {"@id":"?QueryInterface@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@WIA@EAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@WIA@EAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?QueryInterface@?$TComObject@VCD3D12Device@@@@W7EAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@?$TComObject@VCD3D12Device@@@@W7EAAJAEBU_GUID@@PEAPEAX@Z"]}

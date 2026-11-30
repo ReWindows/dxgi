@@ -14,4 +14,4 @@
 {"@id":"__imp_load_CoCreateInstance","symbol_ids":["__imp_load_CoCreateInstance"]}
 {"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::catch$17","symbol_ids":["`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::catch$17"]}
 {"@id":"`CLazyModule::DCompositionInfo::DCompositionInfo'::`1'::dtor$7","symbol_ids":["`CLazyModule::DCompositionInfo::DCompositionInfo'::`1'::dtor$7"]}
-{"@id":"`CModule::CModule'::`1'::dtor$12","symbol_ids":["`CModule::CModule'::`1'::dtor$12"]}
+{"@id":"`CModule::CModule'::`1'::dtor$12","symbol_ids":["`CModule::CModule'::`1'::dtor$12","`CModule::IsPresentEffectsBlocked'::`1'::dtor$6"]}

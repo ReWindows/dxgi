@@ -10,4 +10,5 @@
 {"@id":"?Unlock@CAtlModule@ATL@@UEAAJXZ","symbol_ids":["?Unlock@CAtlModule@ATL@@UEAAJXZ"]}
 {"@id":"ATL::`dynamic initializer for '_AtlBaseModule''","symbol_ids":["ATL::`dynamic initializer for '_AtlBaseModule''"]}
 {"@id":"AslpFileMappingGetFileKind$filt$0","symbol_ids":["AslpFileMappingGetFileKind$filt$0"]}
+{"@id":"__imp_load_QueryDirectXDatabase1","symbol_ids":["__imp_load_QueryDirectXDatabase1"]}
 {"@id":"`FullscreenWatchdogThreadWorker'::`1'::dtor$0","symbol_ids":["`FullscreenWatchdogThreadWorker'::`1'::dtor$0"]}
