@@ -1,14 +1,14 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":212354,"/size":206,"@id":"??0CETWEvent_IDXGISwapChain_Present@@QEAA@PEAXII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":458428,"/size":180,"@id":"?EmulateDirtyRectPresentVistaBlt@CDXGISwapChain@@QEAAJPEBUtagRECT@@IPEAU2@PEBUSUBRESOURCE_BLT_MAP@@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":221040,"/size":64,"@id":"?GetContentProtection@CD3D12Device@@UEAA?AUDXGI_INTERNAL_CONTENT_PROTECTION@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212370,"/size":206,"@id":"??0CETWEvent_IDXGISwapChain_Present@@QEAA@PEAXII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":458444,"/size":180,"@id":"?EmulateDirtyRectPresentVistaBlt@CDXGISwapChain@@QEAAJPEBUtagRECT@@IPEAU2@PEBUSUBRESOURCE_BLT_MAP@@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":221056,"/size":64,"@id":"?GetContentProtection@CD3D12Device@@UEAA?AUDXGI_INTERNAL_CONTENT_PROTECTION@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":127744,"/size":52,"@id":"?WddmVersion@CDXGIBaseAdapter@@UEAA?AW4_QAI_DRIVERVERSION@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":121640,"/size":147,"@id":"?_Tidy@?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@AEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":640730,"/size":40,"@id":"AslpFileGetChecksum$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":628044,"/size":552,"@id":"AslpPathWildcardAllocMatchNode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":640746,"/size":40,"@id":"AslpFileGetChecksum$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":628060,"/size":552,"@id":"AslpPathWildcardAllocMatchNode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":166069,"/size":18,"@id":"__imp_load_QueryDisplayConfig"}
 {"/cfg_edges":[],"/instructions":[],"/rva":161940,"/size":56,"@id":"__scrt_dllmain_uninitialize_c"}
-{"/cfg_edges":[],"/instructions":[],"/rva":340404,"/size":12,"@id":"`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC1>'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":460127,"/size":12,"@id":"`CDXGISwapChain::EnsureChildDeviceInternal'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":535014,"/size":12,"@id":"`CUseCountedObject<CD3D12Resource>::CreateInstance'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":200448,"/size":23,"@id":"wil::details::`dynamic atexit destructor for 'g_featureStateManager''"}
-{"/cfg_edges":[],"/instructions":[],"/rva":200480,"/size":12,"@id":"wil::details::`dynamic atexit destructor for 'g_processLocalData''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":340420,"/size":12,"@id":"`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC1>'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":460143,"/size":12,"@id":"`CDXGISwapChain::EnsureChildDeviceInternal'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":535030,"/size":12,"@id":"`CUseCountedObject<CD3D12Resource>::CreateInstance'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200464,"/size":23,"@id":"wil::details::`dynamic atexit destructor for 'g_featureStateManager''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200496,"/size":12,"@id":"wil::details::`dynamic atexit destructor for 'g_processLocalData''"}

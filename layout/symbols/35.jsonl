@@ -1,6 +1,6 @@
-{"/rva":391000,"/size":196,"/vaddr":6442841944,"@id":"??$AsIID@V?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$Implements@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$ITypedEventHandler@PEAVCompositorController@Core@Composition@UI@Windows@@PEAUIInspectable@@@Foundation@Windows@@VFtmBase@23@@23@@Details@WRL@Microsoft@@@?$RuntimeClassBaseT@$01@Details@WRL@Microsoft@@KAJPEAV?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$Implements@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$ITypedEventHandler@PEAVCompositorController@Core@Composition@UI@Windows@@PEAUIInspectable@@@Foundation@Windows@@VFtmBase@23@@23@@123@AEBU_GUID@@PEAPEAX@Z"}
-{"/rva":349260,"/size":148,"/vaddr":6442800204,"@id":"??$StretchScanline@$0FJ@$0BI@@@YAXPEAEII0II@Z"}
-{"/rva":352836,"/size":172,"/vaddr":6442803780,"@id":"??$_Make_heap_unchecked@PEAUCDXGIEnumeratedMode@@U?$less@VCDXGIModeDesc@@@std@@@std@@YAXPEAUCDXGIEnumeratedMode@@0U?$less@VCDXGIModeDesc@@@0@@Z"}
+{"/rva":391016,"/size":196,"/vaddr":6442841960,"@id":"??$AsIID@V?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$Implements@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$ITypedEventHandler@PEAVCompositorController@Core@Composition@UI@Windows@@PEAUIInspectable@@@Foundation@Windows@@VFtmBase@23@@23@@Details@WRL@Microsoft@@@?$RuntimeClassBaseT@$01@Details@WRL@Microsoft@@KAJPEAV?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$Implements@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$ITypedEventHandler@PEAVCompositorController@Core@Composition@UI@Windows@@PEAUIInspectable@@@Foundation@Windows@@VFtmBase@23@@23@@123@AEBU_GUID@@PEAPEAX@Z"}
+{"/rva":349276,"/size":148,"/vaddr":6442800220,"@id":"??$StretchScanline@$0FJ@$0BI@@@YAXPEAEII0II@Z"}
+{"/rva":352852,"/size":172,"/vaddr":6442803796,"@id":"??$_Make_heap_unchecked@PEAUCDXGIEnumeratedMode@@U?$less@VCDXGIModeDesc@@@std@@@std@@YAXPEAUCDXGIEnumeratedMode@@0U?$less@VCDXGIModeDesc@@@0@@Z"}
 {"/rva":665888,"/size":0,"/vaddr":6443116832,"@id":"??_7CModule@@6B@"}
 {"/rva":712900,"/size":0,"/vaddr":6443163844,"@id":"??_C@_04OHFIFLMI@V208@"}
 {"/rva":692216,"/size":0,"/vaddr":6443143160,"@id":"??_C@_0BE@LBBDPMPA@D3DKMTCreateContext@"}
@@ -9,7 +9,7 @@
 {"/rva":771456,"/size":0,"/vaddr":6443222400,"@id":"??_C@_1CC@CHBCEHAO@?$AAO?$AAr?$AAi?$AAg?$AAi?$AAn?$AAa?$AAl?$AAF?$AAi?$AAl?$AAe?$AAn?$AAa?$AAm@"}
 {"/rva":727056,"/size":0,"/vaddr":6443178000,"@id":"??_C@_1CG@NEADDFAC@?$AA?$CF?$AAh?$AAu?$AA?4?$AA?$CF?$AAh?$AAu?$AA?4?$AA?$CF?$AAh?$AAu?$AA?4?$AA?$CF?$AAh?$AAu@"}
 {"/rva":733968,"/size":0,"/vaddr":6443184912,"@id":"??_C@_1FA@MGCKOOGO@?$AAT?$AAe?$AAr?$AAm?$AAi?$AAn?$AAa?$AAt?$AAe?$AAI?$AAn?$AAd?$AAi?$AAr?$AAe@"}
-{"/rva":219574,"/size":128,"/vaddr":6442670518,"@id":"?FlushDevice@CDXGIIndirectSwapChain@@AEAAXXZ"}
+{"/rva":219590,"/size":128,"/vaddr":6442670534,"@id":"?FlushDevice@CDXGIIndirectSwapChain@@AEAAXXZ"}
 {"/rva":133104,"/size":16,"/vaddr":6442584048,"@id":"?GetContextResolver@CD3D12Device@@UEAAJPEAPEAX@Z"}
 {"/procedure_size":477,"/rva":89472,"/size":477,"/vaddr":6442540416,"@id":"CDXGIAdapter::CheckInterfaceSupport"}
 {"/procedure_size":389,"/rva":8608,"/size":389,"/vaddr":6442459552,"@id":"CDXGIOutput::CheckOverlayColorSpaceSupport"}
@@ -22,8 +22,8 @@
 {"/rva":681248,"/size":0,"/vaddr":6443132192,"@id":"__imp_GetLastError"}
 {"/rva":901640,"/size":0,"/vaddr":6443352584,"@id":"__imp_WriteUserSetting"}
 {"/rva":167622,"/size":139,"/vaddr":6442618566,"@id":"__imp_load_GetDC"}
-{"/procedure_size":12,"/rva":220545,"/size":12,"/vaddr":6442671489,"@id":"`CDXGIIndirectSwapChain::ProcessAcquire'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":387492,"/size":12,"/vaddr":6442838436,"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGILightweightDevice>::SetPrivateDataHelper'::`1'::dtor$2"}
-{"/procedure_size":40,"/rva":197808,"/size":40,"/vaddr":6442648752,"@id":"`CDXGIOutput::CheckOverlayColorSpaceSupport'::`1'::catch$5"}
+{"/procedure_size":12,"/rva":220561,"/size":12,"/vaddr":6442671505,"@id":"`CDXGIIndirectSwapChain::ProcessAcquire'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":387508,"/size":12,"/vaddr":6442838452,"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGILightweightDevice>::SetPrivateDataHelper'::`1'::dtor$2"}
+{"/procedure_size":40,"/rva":197824,"/size":40,"/vaddr":6442648768,"@id":"`CDXGIOutput::CheckOverlayColorSpaceSupport'::`1'::catch$5"}
 {"/rva":901568,"/size":0,"/vaddr":6443352512,"@id":"ext-ms-win-dwmapidxgi-ext-l1-1-0_NULL_THUNK_DATA_DLA"}
 {"/rva":833352,"/size":0,"/vaddr":6443284296,"@id":"ext-ms-win-rtcore-gdi-devcaps-l1-1-0_NULL_THUNK_DATA_DLN"}

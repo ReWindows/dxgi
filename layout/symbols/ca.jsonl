@@ -1,20 +1,20 @@
-{"/rva":341648,"/size":0,"/vaddr":6442792592,"@id":"??$Sample@$0FH@@@YAXPEAEPEAM@Z"}
+{"/rva":341664,"/size":0,"/vaddr":6442792608,"@id":"??$Sample@$0FH@@@YAXPEAEPEAM@Z"}
 {"/rva":16896,"/size":0,"/vaddr":6442467840,"@id":"??1HybridInfo@CDXGISwapChain@@QEAA@XZ"}
 {"/rva":711848,"/size":0,"/vaddr":6443162792,"@id":"??_C@_08BLCNBBC@A8_UNORM@"}
-{"/rva":706328,"/size":0,"/vaddr":6443157272,"@id":"??_C@_0CF@FHOJMFII@AslpPathWildcardPeekNode?5failed@"}
+{"/rva":706384,"/size":0,"/vaddr":6443157328,"@id":"??_C@_0CF@FHOJMFII@AslpPathWildcardPeekNode?5failed@"}
 {"/rva":770400,"/size":0,"/vaddr":6443221344,"@id":"??_C@_0CJ@NLHCGEFK@AslpFileGetVersionAttributes?5fa@"}
 {"/rva":694608,"/size":0,"/vaddr":6443145552,"@id":"??_C@_0CM@GCOOPFAM@D3DKMTGetContextInProcessSchedu@"}
-{"/rva":397388,"/size":241,"/vaddr":6442848332,"@id":"?CheckDxgiDebugDll@@YAXXZ"}
+{"/rva":397404,"/size":241,"/vaddr":6442848348,"@id":"?CheckDxgiDebugDll@@YAXXZ"}
 {"/rva":89472,"/size":0,"/vaddr":6442540416,"@id":"?CheckInterfaceSupport@CDXGIAdapter@@UEAAJAEBU_GUID@@PEAT_LARGE_INTEGER@@@Z"}
 {"/rva":133072,"/size":16,"/vaddr":6442584016,"@id":"?DeviceCompletedHWNDFullscreenTransition@CD3D12Device@@UEAAXXZ"}
-{"/rva":312036,"/size":0,"/vaddr":6442762980,"@id":"?InternalRelease@?$ComPtr@UIActivationFactory@@@WRL@Microsoft@@IEAAKXZ"}
-{"/rva":314752,"/size":32,"/vaddr":6442765696,"@id":"?RecordReturn@details@wil@@YAHJ@Z"}
+{"/rva":312052,"/size":0,"/vaddr":6442762996,"@id":"?InternalRelease@?$ComPtr@UIActivationFactory@@@WRL@Microsoft@@IEAAKXZ"}
+{"/rva":314768,"/size":32,"/vaddr":6442765712,"@id":"?RecordReturn@details@wil@@YAHJ@Z"}
 {"/procedure_size":22,"/rva":18804,"/size":22,"/vaddr":6442469748,"@id":"ATL::CComPtrBase<ID3D12CommandQueue>::~CComPtrBase<ID3D12CommandQueue>"}
-{"/rva":638864,"/size":1060,"/vaddr":6443089808,"@id":"AslFileAllocAndGetAttributes"}
-{"/procedure_size":44,"/rva":213052,"/size":44,"/vaddr":6442663996,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,`CDXGISwapChain::SetDestSize'::`2'::SAPIETWHelper>::operator long"}
+{"/rva":638880,"/size":1060,"/vaddr":6443089824,"@id":"AslFileAllocAndGetAttributes"}
+{"/procedure_size":44,"/rva":213068,"/size":44,"/vaddr":6442664012,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,`CDXGISwapChain::SetDestSize'::`2'::SAPIETWHelper>::operator long"}
 {"/rva":723160,"/size":0,"/vaddr":6443174104,"@id":"IDXGIOutput_SetGammaControl_Stop"}
-{"/rva":443948,"/size":172,"/vaddr":6442894892,"@id":"McTemplateU0ptqqq_EtwEventWriteTransfer"}
-{"/rva":572528,"/size":336,"/vaddr":6443023472,"@id":"SdbpGetPathAppraiser"}
+{"/rva":443964,"/size":172,"/vaddr":6442894908,"@id":"McTemplateU0ptqqq_EtwEventWriteTransfer"}
+{"/rva":572544,"/size":336,"/vaddr":6443023488,"@id":"SdbpGetPathAppraiser"}
 {"/rva":831064,"/size":0,"/vaddr":6443282008,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_rtcore_gdi_rgn_l1_1_0_dll"}
 {"/rva":855320,"/size":0,"/vaddr":6443306264,"@id":"__hmod__ext_ms_win_gdi_dc_l1_2_0_dll"}
 {"/rva":682800,"/size":0,"/vaddr":6443133744,"@id":"__imp_InitializeSid"}
@@ -22,7 +22,7 @@
 {"/rva":682928,"/size":0,"/vaddr":6443133872,"@id":"__imp__Mtx_unlock"}
 {"/rva":170294,"/size":139,"/vaddr":6442621238,"@id":"__imp_load_D3DKMTOpenAdapterFromLuid"}
 {"/rva":172438,"/size":26,"/vaddr":6442623382,"@id":"__imp_load_D3DKMTQueryAdapterInfo"}
-{"/procedure_size":12,"/rva":192816,"/size":12,"/vaddr":6442643760,"@id":"`CDXGIFactory::MakeWindowAssociation'::`1'::dtor$1"}
-{"/procedure_size":32,"/rva":383020,"/size":32,"/vaddr":6442833964,"@id":"`CDXGIOutput::GetModeList'::`1'::catch$40"}
-{"/procedure_size":12,"/rva":191559,"/size":12,"/vaddr":6442642503,"@id":"`CDXGISwapChain::BindToDwm'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":192832,"/size":12,"/vaddr":6442643776,"@id":"`CDXGIFactory::MakeWindowAssociation'::`1'::dtor$1"}
+{"/procedure_size":32,"/rva":383036,"/size":32,"/vaddr":6442833980,"@id":"`CDXGIOutput::GetModeList'::`1'::catch$40"}
+{"/procedure_size":12,"/rva":191575,"/size":12,"/vaddr":6442642519,"@id":"`CDXGISwapChain::BindToDwm'::`1'::dtor$0"}
 {"/rva":683408,"/size":0,"/vaddr":6443134352,"@id":"win32u_NULL_THUNK_DATA"}

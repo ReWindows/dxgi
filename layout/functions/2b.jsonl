@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":358004,"/size":184,"@id":"??0CETWEvent_IDXGIOutput_GetDisplaySurfaceData@@QEAA@PEAXPEAUIDXGISurface@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":358020,"/size":184,"@id":"??0CETWEvent_IDXGIOutput_GetDisplaySurfaceData@@QEAA@PEAXPEAUIDXGISurface@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":9004,"/size":263,"@id":"?FillModeDescFromDesktopWithKernel@CDXGIOutput@@QEAAXPEAUDXGI_MODE_DESC1@@PEAW4DXGI_MODE_ROTATION@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":189008,"/size":32,"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@WMI@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":189024,"/size":32,"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@WMI@EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":110304,"/size":176,"@id":"?WaitForVBlank@CDXGIOutput@@UEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":331776,"/size":256,"@id":"?WorkerThread@?$ThreadAffinitizedWorkerThread@W4MUTEX_COMMANDS@@@@KAKPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":212560,"/size":28,"@id":"ScopeExit<<lambda_a06ba5e1be42e3d6206d9103905196a3> >::~ScopeExit<<lambda_a06ba5e1be42e3d6206d9103905196a3> >"}
-{"/cfg_edges":[],"/instructions":[],"/rva":193712,"/size":12,"@id":"`CDXGIFactory::FinalConstruct'::`1'::dtor$5"}
-{"/cfg_edges":[],"/instructions":[],"/rva":191865,"/size":40,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGISwapChain4>::SetPrivateDataHelper'::`1'::catch$34"}
-{"/cfg_edges":[],"/instructions":[],"/rva":195088,"/size":46,"@id":"`std::vector<std::pair<SAdapterDesc const *,unsigned int>,std::allocator<std::pair<SAdapterDesc const *,unsigned int> > >::_Emplace_reallocate<std::pair<SAdapterDesc const *,unsigned int> >'::`1'::catch$9"}
+{"/cfg_edges":[],"/instructions":[],"/rva":331792,"/size":256,"@id":"?WorkerThread@?$ThreadAffinitizedWorkerThread@W4MUTEX_COMMANDS@@@@KAKPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212576,"/size":28,"@id":"ScopeExit<<lambda_a06ba5e1be42e3d6206d9103905196a3> >::~ScopeExit<<lambda_a06ba5e1be42e3d6206d9103905196a3> >"}
+{"/cfg_edges":[],"/instructions":[],"/rva":193728,"/size":12,"@id":"`CDXGIFactory::FinalConstruct'::`1'::dtor$5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":191881,"/size":40,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGISwapChain4>::SetPrivateDataHelper'::`1'::catch$34"}
+{"/cfg_edges":[],"/instructions":[],"/rva":195104,"/size":46,"@id":"`std::vector<std::pair<SAdapterDesc const *,unsigned int>,std::allocator<std::pair<SAdapterDesc const *,unsigned int> > >::_Emplace_reallocate<std::pair<SAdapterDesc const *,unsigned int> >'::`1'::catch$9"}

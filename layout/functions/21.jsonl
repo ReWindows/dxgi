@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":499868,"/size":60,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAHAAAO@@@V?$Valid@$0IIHKAAAB@@@VNoOp@@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@@@VDXGIContractHrBase@@@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":499884,"/size":60,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAHAAAO@@@V?$Valid@$0IIHKAAAB@@@VNoOp@@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@@@VDXGIContractHrBase@@@@QEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":144672,"/size":206,"@id":"?CreateInstance@?$CComCreator@V?$CComCachedTearOffObject@VCDXGISwapChainDWMLegacy@@@ATL@@@ATL@@SAJPEAXAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":541668,"/size":128,"@id":"?MarkPresent@CD3D12Device@@QEAAXPEBUDXGI_PRESENTSURFACE@@IPEBU_D3DKMT_PRESENT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":188176,"/size":32,"@id":"?QueryInterface@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WKI@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":385224,"/size":88,"@id":"?Refine@CClosestMMHelper@@QEAAXW4EDispModeField@@AEBUCDXGIEnumeratedMode@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":335668,"/size":224,"@id":"?RemoveOutput@CDXGIAdapter@@QEAAXPEAVCDXGIOutput@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":541684,"/size":128,"@id":"?MarkPresent@CD3D12Device@@QEAAXPEBUDXGI_PRESENTSURFACE@@IPEBU_D3DKMT_PRESENT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":188192,"/size":32,"@id":"?QueryInterface@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WKI@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":385240,"/size":88,"@id":"?Refine@CClosestMMHelper@@QEAAXW4EDispModeField@@AEBUCDXGIEnumeratedMode@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":335684,"/size":224,"@id":"?RemoveOutput@CDXGIAdapter@@QEAAXPEAVCDXGIOutput@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":132368,"/size":16,"@id":"?Unmap@CSourceBitsDIBSection@@UEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":194320,"/size":40,"@id":"`CDXGIAdapter::EnumOutputsImpl'::`1'::catch$7"}
-{"/cfg_edges":[],"/instructions":[],"/rva":194592,"/size":130,"@id":"`CDXGIFactory::EnumAdapterImpl'::`1'::catch$26"}
-{"/cfg_edges":[],"/instructions":[],"/rva":408237,"/size":12,"@id":"`CLazyModule::DCompositionInfo::SetSwapChain'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":200640,"/size":16,"@id":"`dynamic atexit destructor for 'g_Telemetry''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":194336,"/size":40,"@id":"`CDXGIAdapter::EnumOutputsImpl'::`1'::catch$7"}
+{"/cfg_edges":[],"/instructions":[],"/rva":194608,"/size":130,"@id":"`CDXGIFactory::EnumAdapterImpl'::`1'::catch$26"}
+{"/cfg_edges":[],"/instructions":[],"/rva":408253,"/size":12,"@id":"`CLazyModule::DCompositionInfo::SetSwapChain'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200656,"/size":16,"@id":"`dynamic atexit destructor for 'g_Telemetry''"}
 {"/cfg_edges":[],"/instructions":[],"/rva":159920,"/size":29,"@id":"initialize_msvcrt_compatibility"}
