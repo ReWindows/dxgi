@@ -9,7 +9,7 @@
 {"/rva":516232,"/size":88,"/vaddr":6442967176,"@id":"?ReportFailure_Win32@details@wil@@YAJPEAXIPEBD110W4FailureType@2@K@Z"}
 {"/rva":475792,"/size":128,"/vaddr":6442926736,"@id":"?SetMetaData@CDXGIIndirectSwapChain@@UEAAJIPEAXH@Z"}
 {"/procedure_size":26,"/rva":130592,"/size":26,"/vaddr":6442581536,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,Valid<2147942487>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,DXGIContractHrBase>::operator long"}
-{"/rva":721608,"/size":0,"/vaddr":6443172552,"@id":"IDXGIOutput_GetDisplaySurfaceData_Stop"}
+{"/rva":721576,"/size":0,"/vaddr":6443172520,"@id":"IDXGIOutput_GetDisplaySurfaceData_Stop"}
 {"/procedure_size":83,"/rva":536808,"/size":83,"/vaddr":6442987752,"@id":"RtlStringCopyWorkerW"}
 {"/rva":544576,"/size":40,"/vaddr":6442995520,"@id":"RtlUShortAdd"}
 {"/rva":668256,"/size":0,"/vaddr":6443119200,"@id":"_GUID_54ec77fa_1377_44e6_8c32_88fd5f44c84c"}

@@ -3,11 +3,11 @@
 {"/rva":68704,"/size":76,"/vaddr":6442519648,"@id":"??$_Uninit_def_fill_n@PEAU_D3DKMT_ADAPTERINFO@@_KV?$allocator@U_D3DKMT_ADAPTERINFO@@@std@@U1@@std@@YAXPEAU_D3DKMT_ADAPTERINFO@@_KAEAU?$_Wrap_alloc@V?$allocator@U_D3DKMT_ADAPTERINFO@@@std@@@0@0U_Nonscalar_ptr_iterator_tag@0@@Z"}
 {"/rva":296292,"/size":112,"/vaddr":6442747236,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0MAAAAAAN@@@V?$Valid@$0MAAAACLG@@@V?$Valid@$0MAAAAABH@@@V?$Valid@$0MAAAAAKL@@@V?$Valid@$0MAAAAACC@@@V?$Valid@$0MAAAAALL@@@V?$Valid@$0IAAAAACF@@@V?$Valid@$0MAAAAHBI@@@V?$Valid@$0MABOADED@@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@@@@@YAII@Z"}
 {"/rva":333868,"/size":256,"/vaddr":6442784812,"@id":"??1CDXGIOutputDuplication@@QEAA@XZ"}
-{"/rva":728480,"/size":0,"/vaddr":6443179424,"@id":"??_C@_0BH@PDOGNOBO@D3DKMTAbandonSwapChain@"}
-{"/rva":687200,"/size":0,"/vaddr":6443138144,"@id":"??_C@_0BP@CDICMPJK@Failed?5to?5resolve?5matching?5dir@"}
-{"/rva":737464,"/size":0,"/vaddr":6443188408,"@id":"??_C@_0CD@MLDHNGPC@LdrResFindResource?5failed?5?$CFls?5?$FL@"}
+{"/rva":728448,"/size":0,"/vaddr":6443179392,"@id":"??_C@_0BH@PDOGNOBO@D3DKMTAbandonSwapChain@"}
+{"/rva":687240,"/size":0,"/vaddr":6443138184,"@id":"??_C@_0BP@CDICMPJK@Failed?5to?5resolve?5matching?5dir@"}
+{"/rva":737528,"/size":0,"/vaddr":6443188472,"@id":"??_C@_0CD@MLDHNGPC@LdrResFindResource?5failed?5?$CFls?5?$FL@"}
 {"/rva":670160,"/size":0,"/vaddr":6443121104,"@id":"??_C@_0CE@OFJAMHM@D3DKMTWaitForSynchronizationObj@"}
-{"/rva":749608,"/size":0,"/vaddr":6443200552,"@id":"??_C@_0CF@OLEHGKON@SdbpGetProcessHostGuestArchitec@"}
+{"/rva":749536,"/size":0,"/vaddr":6443200480,"@id":"??_C@_0CF@OLEHGKON@SdbpGetProcessHostGuestArchitec@"}
 {"/rva":678600,"/size":0,"/vaddr":6443129544,"@id":"??_C@_1BG@MCLOHHAM@?$AAM?$AAs?$AAg?$AA?3?$AA?$FL?$AA?$CF?$AAw?$AAs?$AA?$FN?$AA?5@"}
 {"/rva":491984,"/size":64,"/vaddr":6442942928,"@id":"??_G?$CDelegatingUseCountedObject@VCD3D12Resource@@@@UEAAPEAXI@Z"}
 {"/rva":183872,"/size":12,"/vaddr":6442634816,"@id":"?GetPrivateData@CDXGISwapChain@@WGI@EAAJAEBU_GUID@@PEAIPEAX@Z"}
@@ -20,7 +20,7 @@
 {"/procedure_size":47,"/rva":138988,"/size":47,"/vaddr":6442589932,"@id":"CETWEvent_IDXGISwapChain_SetFullscreenState::~CETWEvent_IDXGISwapChain_SetFullscreenState"}
 {"/procedure_size":424,"/rva":37760,"/size":424,"/vaddr":6442488704,"@id":"CModule::RecordJournalImpl"}
 {"/rva":861480,"/size":0,"/vaddr":6443312424,"@id":"Feature_Servicing_Dcr_24_06_NonSec__private_reporting"}
-{"/rva":720184,"/size":0,"/vaddr":6443171128,"@id":"IDXGIAdapter_CheckInterfaceSupport_Start"}
+{"/rva":720152,"/size":0,"/vaddr":6443171096,"@id":"IDXGIAdapter_CheckInterfaceSupport_Start"}
 {"/rva":454916,"/size":116,"/vaddr":6442905860,"@id":"McTemplateU0pt_EtwEventWriteTransfer"}
 {"/rva":586228,"/size":160,"/vaddr":6443037172,"@id":"SdbReadQWORDTag"}
 {"/rva":586788,"/size":376,"/vaddr":6443037732,"@id":"SdbpGetStringTableItemFromStringRef"}

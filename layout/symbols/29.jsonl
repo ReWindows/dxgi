@@ -1,7 +1,7 @@
 {"/rva":365760,"/size":0,"/vaddr":6442816704,"@id":"??1?$ComPtr@UICoreWindow@Core@UI@Windows@@@WRL@Microsoft@@QEAA@XZ"}
 {"/rva":365772,"/size":0,"/vaddr":6442816716,"@id":"??1?$list@PEAVCDXGIOutput@@V?$allocator@PEAVCDXGIOutput@@@std@@@std@@QEAA@XZ"}
 {"/rva":389596,"/size":56,"/vaddr":6442840540,"@id":"??1CFinalReleaseSentinel@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@QEAA@XZ"}
-{"/rva":687696,"/size":0,"/vaddr":6443138640,"@id":"??_C@_0EE@JDBHMHFA@Attempt?5to?5release?5SDB?5handle?5t@"}
+{"/rva":687632,"/size":0,"/vaddr":6443138576,"@id":"??_C@_0EE@JDBHMHFA@Attempt?5to?5release?5SDB?5handle?5t@"}
 {"/rva":671816,"/size":0,"/vaddr":6443122760,"@id":"??_C@_0M@MGLIEHCI@D3DKMTEvict@"}
 {"/rva":415456,"/size":52,"/vaddr":6442866400,"@id":"?AddAppCompatHighDPIAwareRegKey@@YAXXZ"}
 {"/rva":137760,"/size":32,"/vaddr":6442588704,"@id":"?CheckDwmVidPnOwnership@CDXGISwapChainDWMLegacy@@UEAAJPEAH@Z"}
@@ -16,7 +16,7 @@
 {"/rva":844464,"/size":0,"/vaddr":6443295408,"@id":"?data@?$_CComChainData@VCDXGISwapChain@@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@ATL@@2U_ATL_CHAINDATA@2@A"}
 {"/procedure_size":113,"/rva":21184,"/size":113,"/vaddr":6442472128,"@id":"CDXGIAdapter::QueryVideoMemoryInfo"}
 {"/procedure_size":140,"/rva":383796,"/size":140,"/vaddr":6442834740,"@id":"FindIndex<SAdapterDesc,<lambda_e424ac26298f72c174c910a2495b620c> >"}
-{"/rva":847416,"/size":0,"/vaddr":6443298360,"@id":"HotPatchSpareGlobal9"}
+{"/rva":847424,"/size":0,"/vaddr":6443298368,"@id":"HotPatchSpareGlobal9"}
 {"/procedure_size":59,"/rva":366624,"/size":59,"/vaddr":6442817568,"@id":"Microsoft::WRL::Details::DelegateArgTraits<long (__cdecl Windows::Foundation::ITypedEventHandler_impl<Windows::Foundation::Internal::AggregateType<Windows::UI::Composition::Core::CompositorController *,Windows::UI::Composition::Core::ICompositorController *>,IInspectable *>::*)(Windows::UI::Composition::Core::ICompositorController *,IInspectable *)>::DelegateInvokeHelper<Microsoft::WRL::Implements<Microsoft::WRL::RuntimeClassFlags<2>,Windows::Foundation::ITypedEventHandler<Windows::UI::Composition::Core::CompositorController *,IInspectable *>,Microsoft::WRL::FtmBase>,<lambda_e083218eab63af9c9f1e2ef924ebe9fe> &,-1,Windows::UI::Composition::Core::ICompositorController *,IInspectable *>::`scalar deleting destructor'"}
 {"/rva":898264,"/size":0,"/vaddr":6443349208,"@id":"__imp_EnumDisplayMonitors"}
 {"/procedure_size":12,"/rva":360258,"/size":12,"/vaddr":6442811202,"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGILightweightDevice>::SetPrivateDataHelper'::`1'::dtor$6"}

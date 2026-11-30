@@ -2,11 +2,11 @@
 {"/rva":129760,"/size":0,"/vaddr":6442580704,"@id":"??0?$unique_storage@U?$resource_policy@PEAG$$A6AXPEAX@Z$1?CoTaskMemFree@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@IEAA@XZ"}
 {"/rva":129760,"/size":16,"/vaddr":6442580704,"@id":"??0SafeHANDLE@@QEAA@XZ"}
 {"/rva":284548,"/size":44,"/vaddr":6442735492,"@id":"??1last_error_context@wil@@QEAA@XZ"}
-{"/rva":712292,"/size":0,"/vaddr":6443163236,"@id":"??_C@_04NDIMDGKB@NV11@"}
+{"/rva":712260,"/size":0,"/vaddr":6443163204,"@id":"??_C@_04NDIMDGKB@NV11@"}
 {"/rva":673336,"/size":0,"/vaddr":6443124280,"@id":"??_C@_0BB@FFIHMIPJ@invalid_argument@"}
-{"/rva":751560,"/size":0,"/vaddr":6443202504,"@id":"??_C@_0N@LIFKCDBE@SdbpGetIndex@"}
-{"/rva":730336,"/size":0,"/vaddr":6443181280,"@id":"??_C@_1BA@EJAFEAKO@?$AA?$CF?$AA0?$AA8?$AAI?$AA3?$AA2?$AAx@"}
-{"/rva":748688,"/size":0,"/vaddr":6443199632,"@id":"??_C@_1BK@ENGFOGPM@?$AAD?$AAa?$AAt?$AAa?$AAb?$AAa?$AAs?$AAe?$AAT?$AAy?$AAp?$AAe@"}
+{"/rva":751592,"/size":0,"/vaddr":6443202536,"@id":"??_C@_0N@LIFKCDBE@SdbpGetIndex@"}
+{"/rva":730304,"/size":0,"/vaddr":6443181248,"@id":"??_C@_1BA@EJAFEAKO@?$AA?$CF?$AA0?$AA8?$AAI?$AA3?$AA2?$AAx@"}
+{"/rva":748648,"/size":0,"/vaddr":6443199592,"@id":"??_C@_1BK@ENGFOGPM@?$AAD?$AAa?$AAt?$AAa?$AAb?$AAa?$AAs?$AAe?$AAT?$AAy?$AAp?$AAe@"}
 {"/rva":682840,"/size":0,"/vaddr":6443133784,"@id":"??_C@_1CA@OHBCAKGH@?$AAD?$AAi?$AAr?$AAe?$AAc?$AAt?$AAX?$AAA?$AAp?$AAp?$AAs?$AA?4?$AAs?$AAd?$AAb@"}
 {"/rva":182288,"/size":16,"/vaddr":6442633232,"@id":"?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WII@EAAKXZ"}
 {"/rva":471388,"/size":68,"/vaddr":6442922332,"@id":"?FindTableSlot@CDXGIIndirectSwapChain@@AEAA_NPEAUIDXGIResource@@PEAI@Z"}
@@ -19,8 +19,8 @@
 {"/rva":50064,"/size":0,"/vaddr":6442501008,"@id":"?_Buynode0@?$_List_alloc@$0A@U?$_List_base_types@PEAVCDXGIAdapter@@V?$allocator@PEAVCDXGIAdapter@@@std@@@std@@@std@@QEAAPEAU?$_List_node@PEAVCDXGIAdapter@@PEAX@2@PEAU32@0@Z"}
 {"/rva":32504,"/size":0,"/vaddr":6442483448,"@id":"?_Buynode0@?$_Tree_buy@U?$pair@$$CBU_LUID@@H@std@@V?$allocator@U?$pair@$$CBU_LUID@@H@std@@@2@@std@@QEAAPEAU?$_Tree_node@U?$pair@$$CBU_LUID@@H@std@@PEAX@2@XZ"}
 {"/rva":566000,"/size":1527,"/vaddr":6443016944,"@id":"AslpFileGetVersionBlock"}
-{"/rva":708344,"/size":0,"/vaddr":6443159288,"@id":"Feature_Servicing_Dcr_23_07_NonSec_logged_traits"}
-{"/rva":708344,"/size":0,"/vaddr":6443159288,"@id":"Feature_Servicing_Dcr_24_03_NonSec_logged_traits"}
+{"/rva":708328,"/size":0,"/vaddr":6443159272,"@id":"Feature_Servicing_Dcr_23_07_NonSec_logged_traits"}
+{"/rva":708328,"/size":0,"/vaddr":6443159272,"@id":"Feature_Servicing_Dcr_24_03_NonSec_logged_traits"}
 {"/rva":544188,"/size":124,"/vaddr":6442995132,"@id":"RtlStringCchCopyA"}
 {"/rva":847144,"/size":0,"/vaddr":6443298088,"@id":"__hmod__api_ms_win_dx_d3dkmt_l1_1_3_dll"}
 {"/rva":658960,"/size":0,"/vaddr":6443109904,"@id":"__imp_GetCurrentProcessId"}

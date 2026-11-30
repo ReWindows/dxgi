@@ -1,9 +1,9 @@
-{"/rva":712496,"/size":0,"/vaddr":6443163440,"@id":"??_C@_08PAPNDGEF@L8_UNORM@"}
-{"/rva":712568,"/size":0,"/vaddr":6443163512,"@id":"??_C@_0BB@KBEIHG@R10G10B10X2_UINT@"}
+{"/rva":712464,"/size":0,"/vaddr":6443163408,"@id":"??_C@_08PAPNDGEF@L8_UNORM@"}
+{"/rva":712536,"/size":0,"/vaddr":6443163480,"@id":"??_C@_0BB@KBEIHG@R10G10B10X2_UINT@"}
 {"/rva":673624,"/size":0,"/vaddr":6443124568,"@id":"??_C@_0BE@GAOJJFPC@wrong_protocol_type@"}
-{"/rva":729464,"/size":0,"/vaddr":6443180408,"@id":"??_C@_0BP@ILCMKNGE@Proxy?5window?5promotion?5failed?6@"}
-{"/rva":739512,"/size":0,"/vaddr":6443190456,"@id":"??_C@_0DJ@GHPJJPKH@Alignment?5error?5in?5the?5end?5of?5f@"}
-{"/rva":750760,"/size":0,"/vaddr":6443201704,"@id":"??_C@_0DL@FBMDICIO@Failed?5to?5get?5the?5pointer?5to?5in@"}
+{"/rva":729432,"/size":0,"/vaddr":6443180376,"@id":"??_C@_0BP@ILCMKNGE@Proxy?5window?5promotion?5failed?6@"}
+{"/rva":739448,"/size":0,"/vaddr":6443190392,"@id":"??_C@_0DJ@GHPJJPKH@Alignment?5error?5in?5the?5end?5of?5f@"}
+{"/rva":750792,"/size":0,"/vaddr":6443201736,"@id":"??_C@_0DL@FBMDICIO@Failed?5to?5get?5the?5pointer?5to?5in@"}
 {"/rva":14992,"/size":0,"/vaddr":6442465936,"@id":"?CheckOverlaySupport@CDXGIOutput@@UEAAJW4DXGI_FORMAT@@PEAUIUnknown@@PEAI@Z"}
 {"/rva":372720,"/size":36,"/vaddr":6442823664,"@id":"?ReleaseMarshalData@FtmBase@WRL@Microsoft@@UEAAJPEAUIStream@@@Z"}
 {"/rva":152272,"/size":124,"/vaddr":6442603216,"@id":"?_Cache@?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z"}
@@ -13,7 +13,7 @@
 {"/procedure_size":372,"/rva":46168,"/size":372,"/vaddr":6442497112,"@id":"CDXGIFactory::Initialize"}
 {"/procedure_size":92,"/rva":147892,"/size":92,"/vaddr":6442598836,"@id":"CDXGISwapChain::IsFullscreenDDAAllowed"}
 {"/procedure_size":45,"/rva":413980,"/size":45,"/vaddr":6442864924,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,`CDXGISwapChain::GetTargetRect'::`2'::SAPIETWHelper>::operator long"}
-{"/rva":708328,"/size":0,"/vaddr":6443159272,"@id":"Feature_ValConf_logged_traits"}
+{"/rva":708312,"/size":0,"/vaddr":6443159256,"@id":"Feature_ValConf_logged_traits"}
 {"/rva":577348,"/size":212,"/vaddr":6443028292,"@id":"SdbTagRefToTagID"}
 {"/rva":600152,"/size":824,"/vaddr":6443051096,"@id":"SdbpMatchList"}
 {"/procedure_size":12,"/rva":432832,"/size":12,"/vaddr":6442883776,"@id":"`CDXGISwapChain::InitCrossAdapterFence'::`1'::dtor$0"}

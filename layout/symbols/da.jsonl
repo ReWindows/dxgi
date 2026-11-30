@@ -1,8 +1,8 @@
 {"/rva":321040,"/size":276,"/vaddr":6442771984,"@id":"??$StretchScanline@$0FL@$0FL@@@YAXPEAEII0II@Z"}
 {"/rva":106976,"/size":0,"/vaddr":6442557920,"@id":"??1?$CComPtr@VIWarpPrivateAPI@@@ATL@@QEAA@XZ"}
 {"/rva":643200,"/size":0,"/vaddr":6443094144,"@id":"??_7?$CComObject@VCDXGIAdapter@@@ATL@@6BIDXGIAdapterDWM@@@"}
-{"/rva":738800,"/size":0,"/vaddr":6443189744,"@id":"??_C@_0BE@CENIDAKN@AslpFileGetChecksum@"}
-{"/rva":708656,"/size":0,"/vaddr":6443159600,"@id":"??_C@_1CO@KPOKBNLL@?$AAC?$AAa?$AAp?$AAa?$AAb?$AAi?$AAl?$AAi?$AAt?$AAy?$AAA?$AAl?$AAw?$AAa?$AAy@"}
+{"/rva":738760,"/size":0,"/vaddr":6443189704,"@id":"??_C@_0BE@CENIDAKN@AslpFileGetChecksum@"}
+{"/rva":708552,"/size":0,"/vaddr":6443159496,"@id":"??_C@_1CO@KPOKBNLL@?$AAC?$AAa?$AAp?$AAa?$AAb?$AAi?$AAl?$AAi?$AAt?$AAy?$AAA?$AAl?$AAw?$AAa?$AAy@"}
 {"/rva":507440,"/size":68,"/vaddr":6442958384,"@id":"?CreateSharedHandle@CD3D12Fence@@UEAAJPEBU_SECURITY_ATTRIBUTES@@KPEBGPEAPEAX@Z"}
 {"/rva":125888,"/size":76,"/vaddr":6442576832,"@id":"?EnsureRemoteCachedResultIsUptodate@@YAXXZ"}
 {"/rva":288056,"/size":0,"/vaddr":6442739000,"@id":"?InternalRelease@?$ComPtr@UICompositionTargetHostPartner@Composition@UI@Windows@@@WRL@Microsoft@@IEAAKXZ"}
@@ -25,7 +25,7 @@
 {"/rva":897056,"/size":0,"/vaddr":6443348000,"@id":"__imp_GetCurrentApplicationUserModelId"}
 {"/rva":658864,"/size":0,"/vaddr":6443109808,"@id":"__imp_GetModuleFileNameA"}
 {"/rva":162935,"/size":0,"/vaddr":6442613879,"@id":"__tailMerge_ext_ms_win_rtcore_ntuser_dpi_l1_1_0_dll"}
-{"/rva":706976,"/size":0,"/vaddr":6443157920,"@id":"__xmm@00000001000000010000000100000001"}
+{"/rva":706960,"/size":0,"/vaddr":6443157904,"@id":"__xmm@00000001000000010000000100000001"}
 {"/procedure_size":12,"/rva":197359,"/size":12,"/vaddr":6442648303,"@id":"`CDXGIFactory::FinalConstruct'::`1'::dtor$2"}
 {"/procedure_size":57,"/rva":345026,"/size":57,"/vaddr":6442795970,"@id":"`CDXGIOutput::DuplicateOutputInternal'::`1'::catch$3"}
 {"/procedure_size":12,"/rva":409110,"/size":12,"/vaddr":6442860054,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGIIndirectSwapChain>::SetPrivateDataHelper'::`1'::dtor$3"}

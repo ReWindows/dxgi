@@ -1,10 +1,10 @@
 {"/rva":318980,"/size":180,"/vaddr":6442769924,"@id":"??$StretchScanline@$0BN@$0FF@@@YAXPEAEII0II@Z"}
 {"/rva":674688,"/size":0,"/vaddr":6443125632,"@id":"??_C@_0BH@JPPPLHJB@protocol?5not?5supported@"}
-{"/rva":728448,"/size":0,"/vaddr":6443179392,"@id":"??_C@_0BO@ELPFNPMC@D3DKMTGetSetSwapChainMetadata@"}
+{"/rva":728416,"/size":0,"/vaddr":6443179360,"@id":"??_C@_0BO@ELPFNPMC@D3DKMTGetSetSwapChainMetadata@"}
 {"/rva":671624,"/size":0,"/vaddr":6443122568,"@id":"??_C@_0CJ@KHNLDFLN@D3DKMTSignalSynchronizationObje@"}
-{"/rva":684224,"/size":0,"/vaddr":6443135168,"@id":"??_C@_0CK@CHCIOBLK@AslpFileGetChecksumAttributes?5f@"}
-{"/rva":683984,"/size":0,"/vaddr":6443134928,"@id":"??_C@_0CP@DAOJOCEB@AslpFileGetFileKindDetailAttrib@"}
-{"/rva":736080,"/size":0,"/vaddr":6443187024,"@id":"??_C@_0EC@GIBODBFB@AslpPathWildcardAllocMatchNode?5@"}
+{"/rva":684272,"/size":0,"/vaddr":6443135216,"@id":"??_C@_0CK@CHCIOBLK@AslpFileGetChecksumAttributes?5f@"}
+{"/rva":683936,"/size":0,"/vaddr":6443134880,"@id":"??_C@_0CP@DAOJOCEB@AslpFileGetFileKindDetailAttrib@"}
+{"/rva":735952,"/size":0,"/vaddr":6443186896,"@id":"??_C@_0EC@GIBODBFB@AslpPathWildcardAllocMatchNode?5@"}
 {"/rva":668240,"/size":0,"/vaddr":6443119184,"@id":"??_C@_0O@BKMDNGIM@WilStaging_02@"}
 {"/rva":427572,"/size":472,"/vaddr":6442878516,"@id":"?GetContainedOutputHwnd@@YAJPEAUHWND__@@AEBV?$CComPtr@VCDXGIFactory@@@ATL@@PEAVCDXGIAdapter@@PEAPEAUIDXGIOutput@@@Z"}
 {"/rva":428784,"/size":96,"/vaddr":6442879728,"@id":"?GetCoreWindow@CDXGISwapChain@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
@@ -22,7 +22,7 @@
 {"/rva":291408,"/size":20,"/vaddr":6442742352,"@id":"?Rethrow@details@wil@@YAXXZ"}
 {"/rva":64160,"/size":0,"/vaddr":6442515104,"@id":"?_Reallocate@?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@IEAAX_K@Z"}
 {"/rva":129776,"/size":0,"/vaddr":6442580720,"@id":"?_Tidy@?$vector@PEAXV?$allocator@PEAX@std@@@std@@IEAAXXZ"}
-{"/rva":718139,"/size":0,"/vaddr":6443169083,"@id":"?_tlgEvent@?3??ReportTelemetryFailure@TraceLoggingProvider@wil@@IEAAXAEBUFailureInfo@3@@Z@4U<unnamed-type-_tlgEvent>@?3??123@IEAAX0@Z@B"}
+{"/rva":718107,"/size":0,"/vaddr":6443169051,"@id":"?_tlgEvent@?3??ReportTelemetryFailure@TraceLoggingProvider@wil@@IEAAXAEBUFailureInfo@3@@Z@4U<unnamed-type-_tlgEvent>@?3??123@IEAAX0@Z@B"}
 {"/rva":861936,"/size":0,"/vaddr":6443312880,"@id":"?module_@ModuleBase@Details@WRL@Microsoft@@2PEAV1234@EA"}
 {"/rva":295392,"/size":16,"/vaddr":6442746336,"@id":"?name@_Iostream_error_category@std@@UEBAPEBDXZ"}
 {"/rva":40096,"/size":104,"/vaddr":6442491040,"@id":"?remove@?$list@PEAVCDXGIFactory@@V?$allocator@PEAVCDXGIFactory@@@std@@@std@@QEAAXAEBQEAVCDXGIFactory@@@Z"}

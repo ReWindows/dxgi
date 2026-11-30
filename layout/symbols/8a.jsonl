@@ -3,10 +3,10 @@
 {"/rva":316372,"/size":148,"/vaddr":6442767316,"@id":"??$StretchScanline@$09$0BI@@@YAXPEAEII0II@Z"}
 {"/rva":365760,"/size":0,"/vaddr":6442816704,"@id":"??1?$ComPtr@UIActivationFactory@@@WRL@Microsoft@@QEAA@XZ"}
 {"/rva":666528,"/size":0,"/vaddr":6443117472,"@id":"??_C@_0BC@BIKDFCBM@SdbInitDatabaseEx@"}
-{"/rva":684592,"/size":0,"/vaddr":6443135536,"@id":"??_C@_0BH@ENCICEFH@File?5is?5not?5a?5PE?5image@"}
-{"/rva":748000,"/size":0,"/vaddr":6443198944,"@id":"??_C@_0BP@DEIGBGOF@Failed?5to?5read?5database?5header@"}
-{"/rva":687040,"/size":0,"/vaddr":6443137984,"@id":"??_C@_0CK@FOPFGKMP@Unable?5to?5parse?5executable?5path@"}
-{"/rva":685344,"/size":0,"/vaddr":6443136288,"@id":"??_C@_0FF@OJODCMHF@AslpFileGetVersionBlockFromReso@"}
+{"/rva":684552,"/size":0,"/vaddr":6443135496,"@id":"??_C@_0BH@ENCICEFH@File?5is?5not?5a?5PE?5image@"}
+{"/rva":748032,"/size":0,"/vaddr":6443198976,"@id":"??_C@_0BP@DEIGBGOF@Failed?5to?5read?5database?5header@"}
+{"/rva":686960,"/size":0,"/vaddr":6443137904,"@id":"??_C@_0CK@FOPFGKMP@Unable?5to?5parse?5executable?5path@"}
+{"/rva":685120,"/size":0,"/vaddr":6443136064,"@id":"??_C@_0FF@OJODCMHF@AslpFileGetVersionBlockFromReso@"}
 {"/rva":669080,"/size":0,"/vaddr":6443120024,"@id":"??_C@_1BE@FHHGECGN@?$AAd?$AA3?$AAd?$AA1?$AA1?$AA?4?$AAd?$AAl?$AAl@"}
 {"/rva":513216,"/size":56,"/vaddr":6442964160,"@id":"??_GTraceLoggingProvider@wil@@MEAAPEAXI@Z"}
 {"/rva":46560,"/size":0,"/vaddr":6442497504,"@id":"?CompatValue@@YAHPEBDPEA_K@Z"}
@@ -15,8 +15,8 @@
 {"/rva":516112,"/size":120,"/vaddr":6442967056,"@id":"?ReportFailure_NtStatus@details@wil@@YAJPEAXIPEBD110W4FailureType@2@J@Z"}
 {"/rva":476544,"/size":36,"/vaddr":6442927488,"@id":"?_Break@CComObjectRootBase@ATL@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z"}
 {"/rva":861760,"/size":0,"/vaddr":6443312704,"@id":"?g_pfnOriginateCallback@details@wil@@3P6AXAEBUFailureInfo@2@@ZEA"}
-{"/rva":752160,"/size":0,"/vaddr":6443203104,"@id":"CLSID_ImmersiveShell"}
-{"/rva":720040,"/size":0,"/vaddr":6443170984,"@id":"EventDestroySwapChain"}
+{"/rva":752136,"/size":0,"/vaddr":6443203080,"@id":"CLSID_ImmersiveShell"}
+{"/rva":720008,"/size":0,"/vaddr":6443170952,"@id":"EventDestroySwapChain"}
 {"/rva":649192,"/size":0,"/vaddr":6443100136,"@id":"Feature_Servicing_Dcr_23_06_NonSec__private_requiresFeatures"}
 {"/rva":648856,"/size":0,"/vaddr":6443099800,"@id":"Feature_UxSettingTest__private_requiresFeatures"}
 {"/rva":577240,"/size":108,"/vaddr":6443028184,"@id":"SdbTagIDToTagRef"}

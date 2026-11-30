@@ -1,10 +1,10 @@
 {"/rva":510436,"/size":20,"/vaddr":6442961380,"@id":"??$?0PEAX$$V@?$unique_any_t@V?$unique_storage@U?$handle_null_resource_policy@P6AHPEAX@Z$1?CloseHandle@@YAH0@Z@details@wil@@@details@wil@@@wil@@QEAA@$$QEAPEAX@Z"}
 {"/rva":314812,"/size":625,"/vaddr":6442765756,"@id":"??$GetDisplayModeListImpl@UDXGI_MODE_DESC@@@CDXGIOutput@@QEAAJW4DXGI_FORMAT@@IPEAIPEAUDXGI_MODE_DESC@@_N@Z"}
 {"/rva":154492,"/size":56,"/vaddr":6442605436,"@id":"??0out_of_range@std@@QEAA@PEBD@Z"}
-{"/rva":730912,"/size":0,"/vaddr":6443181856,"@id":"??_C@_0BE@MJPLEBLE@AslEnvExpandStrings@"}
-{"/rva":712944,"/size":0,"/vaddr":6443163888,"@id":"??_C@_0BE@MKGNOLED@ASTC_6X5_UNORM_SRGB@"}
+{"/rva":730880,"/size":0,"/vaddr":6443181824,"@id":"??_C@_0BE@MJPLEBLE@AslEnvExpandStrings@"}
+{"/rva":712912,"/size":0,"/vaddr":6443163856,"@id":"??_C@_0BE@MKGNOLED@ASTC_6X5_UNORM_SRGB@"}
 {"/rva":682160,"/size":0,"/vaddr":6443133104,"@id":"??_C@_0DE@JIGHFANM@QueryDirectXDatabase?5called?5wit@"}
-{"/rva":751840,"/size":0,"/vaddr":6443202784,"@id":"??_C@_0DH@GKPGDJOL@No?5expand?5callback?5method?5set?4?5@"}
+{"/rva":751784,"/size":0,"/vaddr":6443202728,"@id":"??_C@_0DH@GKPGDJOL@No?5expand?5callback?5method?5set?4?5@"}
 {"/rva":182496,"/size":0,"/vaddr":6442633440,"@id":"?AddRef@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WHI@EAAKXZ"}
 {"/rva":134168,"/size":0,"/vaddr":6442585112,"@id":"?FinalRelease@CDXGISwapChain@@QEAAXXZ"}
 {"/rva":132608,"/size":0,"/vaddr":6442583552,"@id":"?GetSharedHandle@?$CDXGIResourceImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput6@@@@UEAAJPEA_K@Z"}
@@ -13,7 +13,7 @@
 {"/rva":861736,"/size":0,"/vaddr":6443312680,"@id":"?g_pfnTelemetryCallback@details@wil@@3P6AX_NAEBUFailureInfo@2@@ZEA"}
 {"/rva":361784,"/size":68,"/vaddr":6442812728,"@id":"?linearToGamma@@YAMM@Z"}
 {"/rva":824416,"/size":0,"/vaddr":6443275360,"@id":"Feature_Servicing_Dcr_22_12_NonSec__private_descriptor"}
-{"/rva":721592,"/size":0,"/vaddr":6443172536,"@id":"IDXGISwapChain_GetSourceSize_Stop"}
+{"/rva":721560,"/size":0,"/vaddr":6443172504,"@id":"IDXGISwapChain_GetSourceSize_Stop"}
 {"/rva":659744,"/size":0,"/vaddr":6443110688,"@id":"__imp_AllocateAndInitializeSid"}
 {"/rva":897192,"/size":0,"/vaddr":6443348136,"@id":"__imp_D3DKMTQueryAdapterInfo"}
 {"/rva":658592,"/size":0,"/vaddr":6443109536,"@id":"__imp_RaiseException"}

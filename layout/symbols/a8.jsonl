@@ -2,8 +2,8 @@
 {"/rva":23648,"/size":0,"/vaddr":6442474592,"@id":"??0CDXGISwapChain@@QEAA@AEBUTConstructorArgs@0@PEAUILockOwner@@@Z"}
 {"/rva":106976,"/size":0,"/vaddr":6442557920,"@id":"??1?$CComPtr@UIDXGIResourceInternal2@@@ATL@@QEAA@XZ"}
 {"/rva":365896,"/size":60,"/vaddr":6442816840,"@id":"??1?$map@U?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@U?$less@U?$pair@U_LUID@@_K@std@@@2@V?$allocator@U?$pair@$$CBU?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@@std@@@2@@std@@QEAA@XZ"}
-{"/rva":742192,"/size":0,"/vaddr":6443193136,"@id":"??_C@_0BI@GIECIBFC@Failed?5to?5open?5database@"}
-{"/rva":745064,"/size":0,"/vaddr":6443196008,"@id":"??_C@_0CC@GNBGCCDF@SdbpCheckMatchingWildcardRegist@"}
+{"/rva":742136,"/size":0,"/vaddr":6443193080,"@id":"??_C@_0BI@GIECIBFC@Failed?5to?5open?5database@"}
+{"/rva":745120,"/size":0,"/vaddr":6443196064,"@id":"??_C@_0CC@GNBGCCDF@SdbpCheckMatchingWildcardRegist@"}
 {"/rva":682800,"/size":0,"/vaddr":6443133744,"@id":"??_C@_1CI@DJOBOBG@?$AAD?$AAi?$AAr?$AAe?$AAc?$AAt?$AAX?$AAA?$AAp?$AAp?$AAs?$AA_?$AAF?$AAO?$AAD@"}
 {"/rva":182512,"/size":0,"/vaddr":6442633456,"@id":"?AddRef@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WIA@EAAKXZ"}
 {"/rva":367676,"/size":175,"/vaddr":6442818620,"@id":"?ConfigureRelativeSize@DCompositionInfo@CLazyModule@@CAJPEAUIVisual@Composition@UI@Windows@@@Z"}

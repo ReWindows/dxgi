@@ -4,10 +4,10 @@
 {"/rva":365760,"/size":0,"/vaddr":6442816704,"@id":"??1?$ComPtr@UIDCompositionDevice@@@WRL@Microsoft@@QEAA@XZ"}
 {"/rva":129864,"/size":0,"/vaddr":6442580808,"@id":"??1CAtlComModule@ATL@@QEAA@XZ"}
 {"/rva":389668,"/size":36,"/vaddr":6442840612,"@id":"??1StereoFactoryData@@QEAA@XZ"}
-{"/rva":710512,"/size":0,"/vaddr":6443161456,"@id":"??_C@_0BA@KPOMBOOH@R32G32B32_FLOAT@"}
-{"/rva":712440,"/size":0,"/vaddr":6443163384,"@id":"??_C@_0BF@HAPHBHDE@X16_TYPELESS_G8_UINT@"}
+{"/rva":710480,"/size":0,"/vaddr":6443161424,"@id":"??_C@_0BA@KPOMBOOH@R32G32B32_FLOAT@"}
+{"/rva":712408,"/size":0,"/vaddr":6443163352,"@id":"??_C@_0BF@HAPHBHDE@X16_TYPELESS_G8_UINT@"}
 {"/rva":670640,"/size":0,"/vaddr":6443121584,"@id":"??_C@_0BI@JGOLBODG@D3DKMTOutputDuplPresent@"}
-{"/rva":731256,"/size":0,"/vaddr":6443182200,"@id":"??_C@_1DI@GAAGMOFG@?$AA?$CF?$AAs?$AAy?$AAs?$AAt?$AAe?$AAm?$AAd?$AAr?$AAi?$AAv?$AAe?$AA?$CF?$AA?2?$AAP@"}
+{"/rva":731224,"/size":0,"/vaddr":6443182168,"@id":"??_C@_1DI@GAAGMOFG@?$AA?$CF?$AAs?$AAy?$AAs?$AAt?$AAe?$AAm?$AAd?$AAr?$AAi?$AAv?$AAe?$AA?$CF?$AA?2?$AAP@"}
 {"/rva":181008,"/size":0,"/vaddr":6442631952,"@id":"?AddRef@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@WHA@EAAKXZ"}
 {"/rva":459232,"/size":32,"/vaddr":6442910176,"@id":"?GetContainingOutput@CDXGISwapChainDWMLegacy@@UEAAJPEAPEAUIDXGIOutput@@@Z"}
 {"/rva":120876,"/size":0,"/vaddr":6442571820,"@id":"?GetDescImplFromGDI@CDXGIOutput@@AEAAXAEAY0CA@$$CBGPEAUDXGI_OUTPUT_DESC1@@@Z"}

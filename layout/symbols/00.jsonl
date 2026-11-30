@@ -2,10 +2,10 @@
 {"/rva":412176,"/size":148,"/vaddr":6442863120,"@id":"??$Write@U?$_tlgWrapperByVal@$03@@U1@U?$_tlgWrapperByVal@$07@@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EtwEventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$03@@3AEBU?$_tlgWrapperByVal@$07@@@Z"}
 {"/rva":129632,"/size":88,"/vaddr":6442580576,"@id":"??1GameConfigStore@@QEAA@XZ"}
 {"/rva":632056,"/size":0,"/vaddr":6443083000,"@id":"??_7?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@6BIDXGIDecodeSwapChain@@@"}
-{"/rva":737040,"/size":0,"/vaddr":6443187984,"@id":"??_C@_0BP@GNNEOEPF@Failed?5to?5find?5the?5Cor20Header@"}
-{"/rva":687320,"/size":0,"/vaddr":6443138264,"@id":"??_C@_0BP@NOHLMOFK@SdbpCheckMatchingWildcardFiles@"}
-{"/rva":684552,"/size":0,"/vaddr":6443135496,"@id":"??_C@_0CG@FALEELPF@AslpFileGetImageResourceDirecto@"}
-{"/rva":737320,"/size":0,"/vaddr":6443188264,"@id":"??_C@_0DC@DPKBOOEO@Re?9mapped?5file?5as?5image?5to?5get?5@"}
+{"/rva":736992,"/size":0,"/vaddr":6443187936,"@id":"??_C@_0BP@GNNEOEPF@Failed?5to?5find?5the?5Cor20Header@"}
+{"/rva":687408,"/size":0,"/vaddr":6443138352,"@id":"??_C@_0BP@NOHLMOFK@SdbpCheckMatchingWildcardFiles@"}
+{"/rva":684664,"/size":0,"/vaddr":6443135608,"@id":"??_C@_0CG@FALEELPF@AslpFileGetImageResourceDirecto@"}
+{"/rva":737256,"/size":0,"/vaddr":6443188200,"@id":"??_C@_0DC@DPKBOOEO@Re?9mapped?5file?5as?5image?5to?5get?5@"}
 {"/rva":21672,"/size":60,"/vaddr":6442472616,"@id":"?GetAdapterLuid@CDXGIOutput@@QEBA?AU_LUID@@XZ"}
 {"/rva":133792,"/size":32,"/vaddr":6442584736,"@id":"?GetDDIHandle@CD3D12Resource@@UEAAJPEAPEAX@Z"}
 {"/rva":288056,"/size":0,"/vaddr":6442739000,"@id":"?InternalRelease@?$ComPtr@UICompositionSurface@Composition@UI@Windows@@@WRL@Microsoft@@IEAAKXZ"}
@@ -14,7 +14,7 @@
 {"/rva":175132,"/size":452,"/vaddr":6442626076,"@id":"AslpFileGetImageResourceDirectoryRoot"}
 {"/procedure_size":1236,"/rva":143416,"/size":1236,"/vaddr":6442594360,"@id":"CDXGISwapChain::ScenarioEnterOrLeaveFullscreen"}
 {"/procedure_size":18,"/rva":108104,"/size":18,"/vaddr":6442559048,"@id":"DXGIThrowFailure"}
-{"/rva":720376,"/size":0,"/vaddr":6443171320,"@id":"EventSetFullscreenStateStart"}
+{"/rva":720344,"/size":0,"/vaddr":6443171288,"@id":"EventSetFullscreenStateStart"}
 {"/rva":856496,"/size":0,"/vaddr":6443307440,"@id":"Feature_Servicing_Dcr_24_04_NonSec__private_featureState"}
 {"/rva":598884,"/size":804,"/vaddr":6443049828,"@id":"SdbpGetRegistryMatchingAttributes"}
 {"/rva":668648,"/size":0,"/vaddr":6443119592,"@id":"_GUID_9b7e4a01_342c_4106_a19f_4f2704f689f0"}

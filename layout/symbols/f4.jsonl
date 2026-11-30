@@ -1,9 +1,9 @@
 {"/rva":314032,"/size":32,"/vaddr":6442764976,"@id":"??$EqualDMF@$02@@YA_NAEBUCDXGIEnumeratedMode@@0@Z"}
 {"/rva":106976,"/size":0,"/vaddr":6442557920,"@id":"??1?$CComPtr@UID3D12DeviceDriverDetails_RS5@@@ATL@@QEAA@XZ"}
 {"/rva":648160,"/size":0,"/vaddr":6443099104,"@id":"??_7DirectXDatabaseHelperTelemetry@@6B@"}
-{"/rva":733112,"/size":0,"/vaddr":6443184056,"@id":"??_C@_0BL@PDPDPHAO@AslRegistryGetStringExpand@"}
-{"/rva":744768,"/size":0,"/vaddr":6443195712,"@id":"??_C@_0BP@IOIMNEOA@SdbpCheckMatchingRegistryValue@"}
-{"/rva":728768,"/size":0,"/vaddr":6443179712,"@id":"??_C@_0CJ@GDLDIBPA@DisplayConfigGetDeviceInfo?5Fail@"}
+{"/rva":733080,"/size":0,"/vaddr":6443184024,"@id":"??_C@_0BL@PDPDPHAO@AslRegistryGetStringExpand@"}
+{"/rva":744776,"/size":0,"/vaddr":6443195720,"@id":"??_C@_0BP@IOIMNEOA@SdbpCheckMatchingRegistryValue@"}
+{"/rva":728736,"/size":0,"/vaddr":6443179680,"@id":"??_C@_0CJ@GDLDIBPA@DisplayConfigGetDeviceInfo?5Fail@"}
 {"/rva":681392,"/size":0,"/vaddr":6443132336,"@id":"??_C@_1EC@PPFEMICF@?$AAU?$AAs?$AAe?$AAr?$AA?1?$AAk?$AAe?$AAr?$AAn?$AAe?$AAl?$AA?9?$AAm?$AAo?$AAd@"}
 {"/rva":844112,"/size":0,"/vaddr":6443295056,"@id":"??_R0?AVout_of_range@std@@@8"}
 {"/rva":372208,"/size":148,"/vaddr":6442823152,"@id":"?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$Implements@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$ITypedEventHandler@PEAVCompositorController@Core@Composition@UI@Windows@@PEAUIInspectable@@@Foundation@Windows@@VFtmBase@23@@23@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
@@ -12,7 +12,7 @@
 {"/rva":294244,"/size":56,"/vaddr":6442745188,"@id":"?assign@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAAEAV12@PEBD@Z"}
 {"/rva":176428,"/size":696,"/vaddr":6442627372,"@id":"AslpFileGetVersionBlockImageOnly"}
 {"/rva":615076,"/size":1252,"/vaddr":6443066020,"@id":"SdbpEnumUserSdb"}
-{"/rva":707896,"/size":0,"/vaddr":6443158840,"@id":"WNF_DX_STEREO_CONFIG"}
+{"/rva":707880,"/size":0,"/vaddr":6443158824,"@id":"WNF_DX_STEREO_CONFIG"}
 {"/rva":822464,"/size":0,"/vaddr":6443273408,"@id":"_TI3?AVlength_error@std@@"}
 {"/rva":660536,"/size":0,"/vaddr":6443111480,"@id":"__imp_RtlFreeUnicodeString"}
 {"/rva":165932,"/size":18,"/vaddr":6442616876,"@id":"__imp_load_CoUninitialize"}

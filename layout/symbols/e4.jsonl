@@ -5,9 +5,9 @@
 {"/rva":647672,"/size":0,"/vaddr":6443098616,"@id":"??_7bad_alloc@std@@6B@"}
 {"/rva":674480,"/size":0,"/vaddr":6443125424,"@id":"??_C@_0BA@DOCPFFJG@not?5a?5directory@"}
 {"/rva":671232,"/size":0,"/vaddr":6443122176,"@id":"??_C@_0BE@ILNEDMHP@D3DKMTSubmitCommand@"}
-{"/rva":751896,"/size":0,"/vaddr":6443202840,"@id":"??_C@_0BG@FJABMDMA@SDB?5is?5not?5compressed@"}
+{"/rva":751968,"/size":0,"/vaddr":6443202912,"@id":"??_C@_0BG@FJABMDMA@SDB?5is?5not?5compressed@"}
 {"/rva":683000,"/size":0,"/vaddr":6443133944,"@id":"??_C@_0DI@DPJBLGEK@StringCchPrintfW?5failed?5to?5conc@"}
-{"/rva":726384,"/size":0,"/vaddr":6443177328,"@id":"??_C@_0JJ@KMDAEFOI@DXGI_SWAP_CHAIN_DESC?3?3BufferDes@"}
+{"/rva":726352,"/size":0,"/vaddr":6443177296,"@id":"??_C@_0JJ@KMDAEFOI@DXGI_SWAP_CHAIN_DESC?3?3BufferDes@"}
 {"/rva":669568,"/size":0,"/vaddr":6443120512,"@id":"??_C@_0O@IDGMJKKG@D3DKMTPresent@"}
 {"/rva":182448,"/size":0,"/vaddr":6442633392,"@id":"?AddRef@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WGA@EAAKXZ"}
 {"/rva":349200,"/size":48,"/vaddr":6442800144,"@id":"?GetDesc1@CDXGIHMDEmulatedOutput@@UEAAJPEAUDXGI_OUTPUT_DESC1@@@Z"}
@@ -22,8 +22,8 @@
 {"/rva":649064,"/size":0,"/vaddr":6443100008,"@id":"Feature_Servicing_Dcr_24_02_NonSec__private_requiresFeatures"}
 {"/rva":679128,"/size":0,"/vaddr":6443130072,"@id":"IDXGISwapChain_GetLastPresentCount_Stop"}
 {"/rva":597976,"/size":312,"/vaddr":6443048920,"@id":"SdbpGetExeEntryFlags"}
-{"/rva":721408,"/size":0,"/vaddr":6443172352,"@id":"_GUID_117e202d_a859_4c89_873b_c2aa566788e3"}
-{"/rva":708024,"/size":0,"/vaddr":6443158968,"@id":"_GUID_a06eb39a_50da_425b_8c31_4eecd6c270f3"}
+{"/rva":721376,"/size":0,"/vaddr":6443172320,"@id":"_GUID_117e202d_a859_4c89_873b_c2aa566788e3"}
+{"/rva":708008,"/size":0,"/vaddr":6443158952,"@id":"_GUID_a06eb39a_50da_425b_8c31_4eecd6c270f3"}
 {"/rva":898040,"/size":0,"/vaddr":6443348984,"@id":"__imp_RegisterClassA"}
 {"/rva":660104,"/size":0,"/vaddr":6443111048,"@id":"__imp__onexit"}
 {"/rva":163611,"/size":139,"/vaddr":6442614555,"@id":"__imp_load_D3DKMTGetMultiPlaneOverlayCaps"}
