@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 275 member(s).
+// Reconstructed from dxgi.dll by Windissect. 274 member(s).
 class CDXGISwapChain {
 public:
     class CCreateFullscreenSentinel;
@@ -719,9 +719,6 @@ private:
     // Category: Method | Source: PDB Internal
     // Symbol: ?SetupIndirectSwapChain@CDXGISwapChain@@AEAAJHPEAVCDXGIOutput@@PEA_N@Z
     long SetupIndirectSwapChain(int, CDXGIOutput *, bool *);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?ShouldForceCompose@CDXGISwapChain@@AEAA_NXZ
-    bool ShouldForceCompose();
     // Category: Method | Source: PDB Internal
     // Symbol: ?ShouldTerminateOnIndirectStall@CDXGISwapChain@@AEAA_NXZ
     bool ShouldTerminateOnIndirectStall();

@@ -8,7 +8,6 @@
 {"@id":"?IsEqualObject@?$CComPtrBase@UIDXGISurface@@@ATL@@QEAA_NPEAUIUnknown@@@Z","symbol_ids":["?IsEqualObject@?$CComPtrBase@UIDXGISurface@@@ATL@@QEAA_NPEAUIUnknown@@@Z"]}
 {"@id":"?IsSoftware@SAdapterDesc@@QEBA_NXZ","symbol_ids":["?IsSoftware@SAdapterDesc@@QEBA_NXZ"]}
 {"@id":"?RemoveObjectFromDebug@?$CLockedIndirectFactoryChild@VCDXGIAdapter@@@@IEAAXXZ","symbol_ids":["?RemoveObjectFromDebug@?$CLockedIndirectFactoryChild@VCDXGIAdapter@@@@IEAAXXZ"]}
-{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_AutoSR_2602@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_AutoSR_2602@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"?RetireUsage@CDXGIBaseAdapter@@UEAAXI@Z","symbol_ids":["?RetireUsage@CDXGIBaseAdapter@@UEAAXI@Z"]}
 {"@id":"AslPathWildcardFindNext","symbol_ids":["AslPathWildcardFindNext"]}
 {"@id":"SdbpGetPathSystem","symbol_ids":["SdbpGetPathSystem"]}

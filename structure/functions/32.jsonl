@@ -3,6 +3,7 @@
 {"@id":"??1?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput6@@@@QEAA@XZ","symbol_ids":["??1?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput6@@@@QEAA@XZ"]}
 {"@id":"??1factory_count_guard@impl@winrt@@QEAA@XZ","symbol_ids":["??1factory_count_guard@impl@winrt@@QEAA@XZ"]}
 {"@id":"?FreeTableSlot@CDXGIIndirectSwapChain@@AEAAXI@Z","symbol_ids":["?FreeTableSlot@CDXGIIndirectSwapChain@@AEAAXI@Z"]}
+{"@id":"?GetCompatShimInfo@CModule@@QEAAXPEAUDXGI_COMPATSHIM_INFO@@@Z","symbol_ids":["?GetCompatShimInfo@CModule@@QEAAXPEAUDXGI_COMPATSHIM_INFO@@@Z"]}
 {"@id":"?GetDisplayModeList1@CDXGIOutput@@UEAAJW4DXGI_FORMAT@@IPEAIPEAUDXGI_MODE_DESC1@@@Z","symbol_ids":["?GetDisplayModeList1@CDXGIOutput@@UEAAJW4DXGI_FORMAT@@IPEAIPEAUDXGI_MODE_DESC1@@@Z"]}
 {"@id":"?GetUMDFileNameInfo@CDXGIBaseAdapter@@QEAAJW4_KMTUMDVERSION@@_NPEAU_D3DKMT_UMDFILENAMEINFO@@@Z","symbol_ids":["?GetUMDFileNameInfo@CDXGIBaseAdapter@@QEAAJW4_KMTUMDVERSION@@_NPEAU_D3DKMT_UMDFILENAMEINFO@@@Z"]}
 {"@id":"?LogCreateSwapChainDDAEvent@CDXGITelemetryHelper@@QEAAXPEAVCDXGIAdapter@@PEAUIUnknown@@PEBUDXGI_SWAP_CHAIN_DESC1@@PEAPEAUIDXGISwapChainDWM1@@J@Z","symbol_ids":["?LogCreateSwapChainDDAEvent@CDXGITelemetryHelper@@QEAAXPEAVCDXGIAdapter@@PEAUIUnknown@@PEBUDXGI_SWAP_CHAIN_DESC1@@PEAPEAUIDXGISwapChainDWM1@@J@Z"]}

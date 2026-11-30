@@ -4,7 +4,6 @@
 {"@id":"??1DXGILogMarkerHelper@@QEAA@XZ","symbol_ids":["??1DXGILogMarkerHelper@@QEAA@XZ"]}
 {"@id":"?FinalConstruct@CDXGIIndirectSwapChain@@QEAAXAEBUTConstructorArgs@1@@Z","symbol_ids":["?FinalConstruct@CDXGIIndirectSwapChain@@QEAAXAEBUTConstructorArgs@1@@Z"]}
 {"@id":"?QueryInterface@?$TComObject@VCD3D12Device@@@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@?$TComObject@VCD3D12Device@@@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"]}
-{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_DxDb_GameMetadata@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_DxDb_GameMetadata@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"?_GetEntries@?$CDXGIResourceImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput6@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ","symbol_ids":["?_GetEntries@?$CDXGIResourceImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput6@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ"]}
 {"@id":"AslpFileHasActiveMarkWrapper","symbol_ids":["AslpFileHasActiveMarkWrapper"]}
 {"@id":"__GSHandlerCheckCommon","symbol_ids":["__GSHandlerCheckCommon"]}

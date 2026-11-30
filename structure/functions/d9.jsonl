@@ -7,7 +7,6 @@
 {"@id":"??1CrossAdapterFence@CDXGISwapChain@@QEAA@XZ","symbol_ids":["??1CrossAdapterFence@CDXGISwapChain@@QEAA@XZ"]}
 {"@id":"?AddRef@?$weak_source@$00$00@impl@winrt@@UEAAIXZ","symbol_ids":["?AddRef@?$weak_source@$00$00@impl@winrt@@UEAAIXZ"]}
 {"@id":"?GetParent@CDXGISwapChain@@WII@EAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?GetParent@CDXGISwapChain@@WII@EAAJAEBU_GUID@@PEAPEAX@Z"]}
-{"@id":"?IsForceComposeDx11Enabled@CModule@@QEBA_NXZ","symbol_ids":["?IsForceComposeDx11Enabled@CModule@@QEBA_NXZ"]}
 {"@id":"?LogGpuPreferenceInfo@CDXGITelemetryHelper@@QEAAXAEBUEnumAdapterByGpuPreferenceInfo@@W4ADAPTER_ENUM_ORDER@@W4GPU_PREFERENCE_DECIDING_FACTOR@@@Z","symbol_ids":["?LogGpuPreferenceInfo@CDXGITelemetryHelper@@QEAAXAEBUEnumAdapterByGpuPreferenceInfo@@W4ADAPTER_ENUM_ORDER@@W4GPU_PREFERENCE_DECIDING_FACTOR@@@Z"]}
 {"@id":"?QueryVideoMemoryInfo@CDXGIAdapter@@UEAAJIW4DXGI_MEMORY_SEGMENT_GROUP@@PEAUDXGI_QUERY_VIDEO_MEMORY_INFO@@@Z","symbol_ids":["?QueryVideoMemoryInfo@CDXGIAdapter@@UEAAJIW4DXGI_MEMORY_SEGMENT_GROUP@@PEAUDXGI_QUERY_VIDEO_MEMORY_INFO@@@Z"]}
 {"@id":"?Release@CLockOwner@@UEAAKXZ","symbol_ids":["?Release@CLockOwner@@UEAAKXZ"]}

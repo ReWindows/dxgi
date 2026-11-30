@@ -1,24 +1,24 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":300076,"/size":150,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_OPENRESOURCE *)>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":517316,"/size":80,"@id":"??$As@UIDCompositionDesktopDevicePartner3@@@?$ComPtr@UIDCompositionDevice@@@WRL@Microsoft@@QEBAJV?$ComPtrRef@V?$ComPtr@UIDCompositionDesktopDevicePartner3@@@WRL@Microsoft@@@Details@12@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":525912,"/size":496,"@id":"??0hresult_error@winrt@@QEAA@Uhresult@1@Utake_ownership_from_abi_t@1@AEBUslim_source_location@impl@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":350528,"/size":48,"@id":"??0last_error_context@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":118748,"/size":108,"@id":"??1CETWEvent_IDXGIAdapter_CheckInterfaceSupport@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":589572,"/size":36,"@id":"??1thread@std@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":431228,"/size":88,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAHAAFH@@@V?$Valid@$0IAAHAAAF@@@V?$Valid@$0IIHKAAAE@@@V?$Valid@$0IIHKAACC@@@V?$Valid@$0IIHKAACI@@@V?$Valid@$0IIHKAADC@@@VNoOp@@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@@@VDXGIContractHrBase@@@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":455952,"/size":80,"@id":"?CopyF2@CDetourDis@@IEAAPEAEPEBUCOPYENTRY@1@PEAE1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":267816,"/size":676,"@id":"?EnsureChildDeviceInternal@CDXGISwapChain@@QEAAJPEAUIDXGIAdapter@@W4DXGI_INTERNAL_CHILD_DEVICE_TYPE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":776388,"/size":192,"@id":"?MemcpySubresource@@YAXPEBUD3D12_MEMCPY_DEST@@PEBUD3D12_SUBRESOURCE_DATA@@_KII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":309472,"/size":116,"@id":"?Release@?$CComObject@VCDXGIOutput@@@ATL@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":514528,"/size":216,"@id":"?SetDisplaySurface@CDXGIOutput@@UEAAJPEAUIDXGISurface@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":482472,"/size":156,"@id":"?WarpEndSystemMemoryCreation@CDXGIOutputDuplication@@AEAAXPEAVIWarpPrivateAPI@@J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":685540,"/size":48,"@id":"Feature_CompatPreallocatedVelocity55922071__private_IsEnabledDeviceUsageNoInline"}
-{"/cfg_edges":[],"/instructions":[],"/rva":461968,"/size":12,"@id":"FormatMessageW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":447200,"/size":289,"@id":"GetPayloadSectionFromModule"}
-{"/cfg_edges":[],"/instructions":[],"/rva":276852,"/size":192,"@id":"SdbpFindFirstNamedTagHelper"}
-{"/cfg_edges":[],"/instructions":[],"/rva":465954,"/size":139,"@id":"__imp_load_QueryFullPreferenceData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":460768,"/size":18,"@id":"__imp_load_SetForegroundWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":820745,"/size":12,"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":829827,"/size":12,"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":819966,"/size":12,"@id":"`CModule::ClearAllDetours'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":830290,"/size":52,"@id":"`std::vector<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,std::allocator<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > > >::_Emplace_reallocate<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > >'::`1'::catch$3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":830841,"/size":44,"@id":"`winrt::impl::delegate<winrt::Windows::Foundation::AsyncActionCompletedHandler,<lambda_16e90beb890bb5a0f3e760349136ba81> >::Invoke'::`1'::catch$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":293292,"/size":150,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_OPENRESOURCE *)>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":508788,"/size":80,"@id":"??$As@UIDCompositionDesktopDevicePartner3@@@?$ComPtr@UIDCompositionDevice@@@WRL@Microsoft@@QEBAJV?$ComPtrRef@V?$ComPtr@UIDCompositionDesktopDevicePartner3@@@WRL@Microsoft@@@Details@12@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":517384,"/size":496,"@id":"??0hresult_error@winrt@@QEAA@Uhresult@1@Utake_ownership_from_abi_t@1@AEBUslim_source_location@impl@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":346080,"/size":48,"@id":"??0last_error_context@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":167372,"/size":108,"@id":"??1CETWEvent_IDXGIAdapter_CheckInterfaceSupport@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":575972,"/size":36,"@id":"??1thread@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":426636,"/size":88,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAHAAFH@@@V?$Valid@$0IAAHAAAF@@@V?$Valid@$0IIHKAAAE@@@V?$Valid@$0IIHKAACC@@@V?$Valid@$0IIHKAACI@@@V?$Valid@$0IIHKAADC@@@VNoOp@@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@@@VDXGIContractHrBase@@@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":451360,"/size":80,"@id":"?CopyF2@CDetourDis@@IEAAPEAEPEBUCOPYENTRY@1@PEAE1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":182520,"/size":676,"@id":"?EnsureChildDeviceInternal@CDXGISwapChain@@QEAAJPEAUIDXGIAdapter@@W4DXGI_INTERNAL_CHILD_DEVICE_TYPE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":760100,"/size":192,"@id":"?MemcpySubresource@@YAXPEBUD3D12_MEMCPY_DEST@@PEBUD3D12_SUBRESOURCE_DATA@@_KII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":302688,"/size":116,"@id":"?Release@?$CComObject@VCDXGIOutput@@@ATL@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":506176,"/size":216,"@id":"?SetDisplaySurface@CDXGIOutput@@UEAAJPEAUIDXGISurface@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477880,"/size":156,"@id":"?WarpEndSystemMemoryCreation@CDXGIOutputDuplication@@AEAAXPEAVIWarpPrivateAPI@@J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":670980,"/size":48,"@id":"Feature_CompatPreallocatedVelocity55922071__private_IsEnabledDeviceUsageNoInline"}
+{"/cfg_edges":[],"/instructions":[],"/rva":457376,"/size":12,"@id":"FormatMessageW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":442608,"/size":289,"@id":"GetPayloadSectionFromModule"}
+{"/cfg_edges":[],"/instructions":[],"/rva":271036,"/size":192,"@id":"SdbpFindFirstNamedTagHelper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":461362,"/size":139,"@id":"__imp_load_QueryFullPreferenceData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":456176,"/size":18,"@id":"__imp_load_SetForegroundWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":799460,"/size":12,"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":813287,"/size":12,"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":798656,"/size":12,"@id":"`CModule::ClearAllDetours'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":813750,"/size":52,"@id":"`std::vector<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,std::allocator<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > > >::_Emplace_reallocate<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > >'::`1'::catch$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":814301,"/size":44,"@id":"`winrt::impl::delegate<winrt::Windows::Foundation::AsyncActionCompletedHandler,<lambda_16e90beb890bb5a0f3e760349136ba81> >::Invoke'::`1'::catch$3"}

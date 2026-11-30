@@ -9,7 +9,6 @@
 {"@id":"?GetMarshalSizeMax@FtmBase@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAXK1KPEAK@Z","symbol_ids":["?GetMarshalSizeMax@FtmBase@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAXK1KPEAK@Z"]}
 {"@id":"?InitBuiltInEffects@CModule@@QEAAXXZ","symbol_ids":["?InitBuiltInEffects@CModule@@QEAAXXZ"]}
 {"@id":"?IsD3D10Level9@@YA_NPEAUHINSTANCE__@@@Z","symbol_ids":["?IsD3D10Level9@@YA_NPEAUHINSTANCE__@@@Z"]}
-{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_AutoSR_2511D@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_AutoSR_2511D@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"SdbpCheckUptoVersion","symbol_ids":["SdbpCheckUptoVersion"]}
 {"@id":"__imp_load_SysStringLen","symbol_ids":["__imp_load_SysStringLen"]}
 {"@id":"__scrt_dllmain_after_initialize_c","symbol_ids":["__scrt_dllmain_after_initialize_c"]}
@@ -19,4 +18,3 @@
 {"@id":"`CDXGIOutput::CheckOverlayColorSpaceSupport'::`1'::catch$7","symbol_ids":["`CDXGIOutput::CheckOverlayColorSpaceSupport'::`1'::catch$7"]}
 {"@id":"`FullscreenWatchdogThreadWorker'::`1'::dtor$1","symbol_ids":["`FullscreenWatchdogThreadWorker'::`1'::dtor$1"]}
 {"@id":"`wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::ensure_current_apartment_variables'::`1'::dtor$3","symbol_ids":["`wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::ensure_current_apartment_variables'::`1'::dtor$3"]}
-{"@id":"wil::details::lambda_call<<lambda_05c5e727d6ac27c79adf659cfe7ed688> >::~lambda_call<<lambda_05c5e727d6ac27c79adf659cfe7ed688> >","symbol_ids":["wil::details::lambda_call<<lambda_05c5e727d6ac27c79adf659cfe7ed688> >::~lambda_call<<lambda_05c5e727d6ac27c79adf659cfe7ed688> >"]}
