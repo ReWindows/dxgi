@@ -1,12 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":314304,"/size":32,"@id":"??$EqualDMF@$02@@YA_NAEBUCDXGIEnumeratedMode@@0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":372480,"/size":148,"@id":"?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$Implements@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$ITypedEventHandler@PEAVCompositorController@Core@Composition@UI@Windows@@PEAUIInspectable@@@Foundation@Windows@@VFtmBase@23@@23@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":461104,"/size":32,"@id":"?SetLatencyHint@CDXGISwapChainDWMLegacy@@UEAAJW4DXGI_LATENCY_HINT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":294516,"/size":56,"@id":"?assign@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAAEAV12@PEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":176524,"/size":696,"@id":"AslpFileGetVersionBlockImageOnly"}
-{"/cfg_edges":[],"/instructions":[],"/rva":615396,"/size":1252,"@id":"SdbpEnumUserSdb"}
-{"/cfg_edges":[],"/instructions":[],"/rva":165932,"/size":18,"@id":"__imp_load_CoUninitialize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":161066,"/size":18,"@id":"__imp_load_TranslateMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":469146,"/size":47,"@id":"`CDXGIIndirectSwapChain::AddBuffer'::`1'::catch$4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":304678,"/size":59,"@id":"`CDXGIOutputDuplication::ReleaseFrame'::`1'::catch$4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":196049,"/size":12,"@id":"`CMTUseCountedObject<CDXGISwapChainApplicationClass>::CMTUseCountedObject<CDXGISwapChainApplicationClass>'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":174844,"/size":140,"@id":"wil_details_IsEnabledFallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":354256,"/size":32,"@id":"??$EqualDMF@$02@@YA_NAEBUCDXGIEnumeratedMode@@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":413776,"/size":16,"@id":"?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$Implements@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$ITypedEventHandler@PEAVCompositorController@Core@Composition@UI@Windows@@PEAUIInspectable@@@Foundation@Windows@@VFtmBase@23@@23@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":502416,"/size":48,"@id":"?SetLatencyHint@CDXGISwapChainDWMLegacy@@UEAAJW4DXGI_LATENCY_HINT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":333444,"/size":56,"@id":"?assign@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAAEAV12@PEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":189839,"/size":18,"@id":"__imp_load_CoUninitialize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":184298,"/size":18,"@id":"__imp_load_TranslateMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":344736,"/size":62,"@id":"`CDXGIOutputDuplication::ReleaseFrame'::`1'::catch$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206616,"/size":12,"@id":"`CMTUseCountedObject<CDXGISwapChainApplicationClass>::CMTUseCountedObject<CDXGISwapChainApplicationClass>'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":573936,"/size":107,"@id":"wistd::__function::__func<<lambda_db6af2a3a6cbd5d9d4627e39375bab36>,void __cdecl(AUTOHDR_STRENGTH_WNF const &)>::operator()"}

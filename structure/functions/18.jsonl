@@ -4,4 +4,3 @@
 {"@id":"?Release@?$CUseCountedObject@VCD3D12Fence@@@@UEAAKXZ","symbol_ids":["?Release@?$CUseCountedObject@VCD3D12Fence@@@@UEAAKXZ"]}
 {"@id":"__imp_load_GetDisplayConfigBufferSizes","symbol_ids":["__imp_load_GetDisplayConfigBufferSizes"]}
 {"@id":"`CDXGIFactory::CreateIndirectSwapChainImpl'::`1'::dtor$0","symbol_ids":["`CDXGIFactory::CreateIndirectSwapChainImpl'::`1'::dtor$0"]}
-{"@id":"`dynamic initializer for 'ProxyWindowClass''","symbol_ids":["`dynamic initializer for 'ProxyWindowClass''"]}

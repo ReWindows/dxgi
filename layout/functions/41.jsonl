@@ -1,13 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":296676,"/size":92,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0MAAAAAAN@@@V?$Valid@$0MAAAACLG@@@V?$Valid@$0MAAAAABH@@@V?$Valid@$0MAAAACCF@@@V?$Valid@$0MAAAAAAB@@@V?$Valid@$0MAAAAACD@@@V?$Valid@$0MAAAAALL@@@VNoOp@@V9@V9@V9@V9@V9@V9@V9@V9@V9@V9@V9@@@@@YAII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41892,"/size":172,"@id":"??0CAtlBaseModule@ATL@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":61984,"/size":613,"@id":"??0SOutputDesc@@QEAA@PEAU_DISPLAYCONFIG_GET_DISPLAY_INFO@@_N1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":138048,"/size":126,"@id":"?CreateInstance@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@SAXAEBUTConstructorArgs@CDXGISwapChain@@PEAUILockOwner@@PEAX2AEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":82072,"/size":164,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_eFSE_OnByDefaultWithPromotion@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":184816,"/size":16,"@id":"?Release@?$CComObject@VCDXGIAdapter@@@ATL@@WEGA@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":125072,"/size":128,"@id":"?RtlDisownModuleHeapAllocation@details@wil@@YAJPEAX0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":446960,"/size":32,"@id":"?SetAlphaMode@CDXGISwapChain@@UEAAXW4DXGI_ALPHA_MODE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":488460,"/size":132,"@id":"?_Reserve@?$vector@U?$pair@PEBUSAdapterDesc@@I@std@@V?$allocator@U?$pair@PEBUSAdapterDesc@@I@std@@@2@@std@@IEAAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":381780,"/size":128,"@id":"?erase@?$vector@GV?$allocator@G@std@@@std@@QEAA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@G@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@G@std@@@std@@@2@0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":535596,"/size":464,"@id":"AslEnvVarQuery"}
-{"/cfg_edges":[],"/instructions":[],"/rva":315034,"/size":43,"@id":"`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC1>'::`1'::catch$5"}
-{"/cfg_edges":[],"/instructions":[],"/rva":411350,"/size":57,"@id":"`std::vector<SAdapterDesc,std::allocator<SAdapterDesc> >::_Insert_n'::`1'::catch$7"}
+{"/cfg_edges":[],"/instructions":[],"/rva":336176,"/size":92,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0MAAAAAAN@@@V?$Valid@$0MAAAACLG@@@V?$Valid@$0MAAAAABH@@@V?$Valid@$0MAAAACCF@@@V?$Valid@$0MAAAAAAB@@@V?$Valid@$0MAAAAACD@@@V?$Valid@$0MAAAAALL@@@VNoOp@@V9@V9@V9@V9@V9@V9@V9@V9@V9@V9@V9@@@@@YAII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":91748,"/size":168,"@id":"??0CAtlBaseModule@ATL@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":68656,"/size":613,"@id":"??0SOutputDesc@@QEAA@PEAU_DISPLAYCONFIG_GET_DISPLAY_INFO@@_N1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":161428,"/size":118,"@id":"?CreateInstance@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@SAXAEBUTConstructorArgs@CDXGISwapChain@@PEAUILockOwner@@PEAX2AEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46904,"/size":150,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_eFSE_OnByDefaultWithPromotion@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46624,"/size":128,"@id":"?RtlDisownModuleHeapAllocation@details@wil@@YAJPEAX0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":489488,"/size":32,"@id":"?SetAlphaMode@CDXGISwapChain@@UEAAXW4DXGI_ALPHA_MODE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":108600,"/size":117,"@id":"?SetColorSpaceInternal@CDXGISwapChain@@QEAAJW4DXGI_COLOR_SPACE_TYPE@@_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":528416,"/size":132,"@id":"?_Reserve@?$vector@U?$pair@PEBUSAdapterDesc@@I@std@@V?$allocator@U?$pair@PEBUSAdapterDesc@@I@std@@@2@@std@@IEAAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":91424,"/size":63,"@id":"?__private_GetVariant@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_BufferUpgrades@@@details@wil@@QEAA?AW4Variant_DXGI_BufferUpgrades@@W4VariantReportingKind@3@_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":423904,"/size":128,"@id":"?erase@?$vector@GV?$allocator@G@std@@@std@@QEAA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@G@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@G@std@@@std@@@2@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":602056,"/size":480,"@id":"AslEnvVarQuery"}
+{"/cfg_edges":[],"/instructions":[],"/rva":453331,"/size":148,"@id":"`std::vector<SAdapterDesc,std::allocator<SAdapterDesc> >::_Insert_n'::`1'::catch$7"}

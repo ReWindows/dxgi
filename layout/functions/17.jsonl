@@ -1,16 +1,15 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":283552,"/size":12,"@id":"?<lambda_invoker_cdecl>@<lambda_fee8cea507d2413a58be13acfb66740a>@@CAXPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":67916,"/size":88,"@id":"??1?$vector@U?$pair@PEBUSAdapterDesc@@I@std@@V?$allocator@U?$pair@PEBUSAdapterDesc@@I@std@@@2@@std@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":414192,"/size":60,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAB@@@V?$Valid@$0IIHKAAAE@@@VNoOp@@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@@@VDXGIContractHrBase@@@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":509620,"/size":124,"@id":"?DestroyProxyWindowImpl@ProxyWindow@@AEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":424528,"/size":20,"@id":"?EmulateXBOXBehavior@CDXGISwapChain@@UEAAXH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":402520,"/size":683,"@id":"?GetAllFrontBuffers@CDXGIFactory@@QEAAJPEAUHDC__@@0PEAUtagRECT@@AEAV?$list@PEAVCDXGIOutput@@V?$allocator@PEAVCDXGIOutput@@@std@@@std@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":133312,"/size":16,"@id":"?GetVidPnSourceId@CDXGIFactory@@UEAAIPEAUIDXGIOutput@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25900,"/size":90,"@id":"?RegisterSwapChainInGlobalModule@CDXGISwapChain@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":448688,"/size":256,"@id":"?SetTargetRect@CDXGISwapChain@@UEAAJPEBUtagRECT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":506016,"/size":64,"@id":"?UCReleaseUse@?$CUseCountedObject@VCD3D12Fence@@@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":153172,"/size":64,"@id":"?flip_compatible@CDDI_PRIMARY_DESC@@QEBA_NAEBV1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":312788,"/size":188,"@id":"?next@OutputEnumerator@@QEAAPEBGXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":412212,"/size":215,"@id":"CDXGISwapChain::WithChildDevice<long,<lambda_72ebb1e61c294d7c0a349f4bd1d25456> >"}
-{"/cfg_edges":[],"/instructions":[],"/rva":456424,"/size":452,"@id":"McTemplateU0pquuPR3ppqqqqtxPR3pxuu_EtwEventWriteTransfer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":352496,"/size":12,"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":305702,"/size":32,"@id":"`std::vector<unsigned char,std::allocator<unsigned char> >::resize'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":320896,"/size":12,"@id":"?<lambda_invoker_cdecl>@<lambda_fee8cea507d2413a58be13acfb66740a>@@CAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":431456,"/size":88,"@id":"??1?$vector@U?$pair@PEBUSAdapterDesc@@I@std@@V?$allocator@U?$pair@PEBUSAdapterDesc@@I@std@@@2@@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":457804,"/size":60,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAB@@@V?$Valid@$0IIHKAAAE@@@VNoOp@@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@@@VDXGIContractHrBase@@@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":550588,"/size":124,"@id":"?DestroyProxyWindowImpl@ProxyWindow@@AEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":468000,"/size":20,"@id":"?EmulateXBOXBehavior@CDXGISwapChain@@UEAAXH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":444636,"/size":626,"@id":"?GetAllFrontBuffers@CDXGIFactory@@QEAAJPEAUHDC__@@0PEAUtagRECT@@AEAV?$list@PEAVCDXGIOutput@@V?$allocator@PEAVCDXGIOutput@@@std@@@std@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":576384,"/size":300,"@id":"?GetCompensatedMaxLuminance@CHDRConverter@@AEAAJAEAM@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":157888,"/size":16,"@id":"?GetVidPnSourceId@CDXGIFactory@@UEAAIPEAUIDXGIOutput@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":120132,"/size":81,"@id":"?RegisterSwapChainInGlobalModule@CDXGISwapChain@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":491312,"/size":220,"@id":"?SetTargetRect@CDXGISwapChain@@UEAAJPEBUtagRECT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":546784,"/size":64,"@id":"?UCReleaseUse@?$CUseCountedObject@VCD3D12Fence@@@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":176060,"/size":64,"@id":"?flip_compatible@CDDI_PRIMARY_DESC@@QEBA_NAEBV1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":352456,"/size":152,"@id":"?next@OutputEnumerator@@QEAAPEBGXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":454720,"/size":241,"@id":"CDXGISwapChain::WithChildDevice<long,<lambda_72ebb1e61c294d7c0a349f4bd1d25456> >"}
+{"/cfg_edges":[],"/instructions":[],"/rva":391060,"/size":12,"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$1"}

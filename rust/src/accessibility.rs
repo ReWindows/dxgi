@@ -7,65 +7,57 @@ use crate::handles::*;
 unsafe extern "C" {
 }
 
-/// Ctor | PDB Internal | ABI __cdecl | ??0ProxyFlipInfo@CDXGISwapChain@@QEAA@XZ
-pub unsafe fn CDXGISwapChain_ProxyFlipInfo_ProxyFlipInfo() -> () {
-    let address = crate::resolve(0x63cc);
-    assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
-    let f: unsafe extern "C" fn() -> () = ::core::mem::transmute(address);
-    f()
-}
-
 /// Method | PDB Internal | ABI __cdecl | ?CleanupThread@?$ThreadAffinitizedWorkerThread@W4ProxyWindowCommands@@@@IEAAXXZ
 pub unsafe fn ThreadAffinitizedWorkerThread_enum_ProxyWindowCommands_CleanupThread(this: *mut ThreadAffinitizedWorkerThread_enum_ProxyWindowCommands) -> () {
-    let address = crate::resolve(0x12538);
+    let address = crate::resolve(0xc0a4);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ThreadAffinitizedWorkerThread_enum_ProxyWindowCommands) -> () = ::core::mem::transmute(address);
     f(this)
 }
 
-/// Dtor | PDB Internal | ABI __cdecl | ??1?$CComPtr@UIServiceProvider@@@ATL@@QEAA@XZ
-pub unsafe fn ATL_CComPtr_struct_IServiceProvider_CComPtr_struct_IServiceProvider(this: *mut ATL_CComPtr_struct_IServiceProvider) -> () {
-    let address = crate::resolve(0x1a1e0);
+/// Dtor | PDB Internal | ABI __cdecl | ??1?$CComPtrBase@UIServiceProvider@@@ATL@@QEAA@XZ
+pub unsafe fn ATL_CComPtrBase_struct_IServiceProvider_CComPtrBase_struct_IServiceProvider(this: *mut ATL_CComPtrBase_struct_IServiceProvider) -> () {
+    let address = crate::resolve(0x17dac);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
-    let f: unsafe extern "C" fn(*mut ATL_CComPtr_struct_IServiceProvider) -> () = ::core::mem::transmute(address);
-    f(this)
-}
-
-/// Method | PDB Internal | ABI __cdecl | ?ShouldExitThread@?$ThreadAffinitizedWorkerThread@W4ProxyWindowCommands@@@@MEAA_NXZ
-pub unsafe fn ThreadAffinitizedWorkerThread_enum_ProxyWindowCommands_ShouldExitThread(this: *mut ThreadAffinitizedWorkerThread_enum_ProxyWindowCommands) -> bool {
-    let address = crate::resolve(0x207f0);
-    assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
-    let f: unsafe extern "C" fn(*mut ThreadAffinitizedWorkerThread_enum_ProxyWindowCommands) -> bool = ::core::mem::transmute(address);
+    let f: unsafe extern "C" fn(*mut ATL_CComPtrBase_struct_IServiceProvider) -> () = ::core::mem::transmute(address);
     f(this)
 }
 
 /// Dtor | PDB Internal | ABI __cdecl | ??1ProxyFlipInfo@CDXGISwapChain@@QEAA@XZ
-pub unsafe fn CDXGISwapChain_ProxyFlipInfo_ProxyFlipInfo_2(this: *mut CDXGISwapChain_ProxyFlipInfo) -> () {
-    let address = crate::resolve(0x213d8);
+pub unsafe fn CDXGISwapChain_ProxyFlipInfo_ProxyFlipInfo(this: *mut CDXGISwapChain_ProxyFlipInfo) -> () {
+    let address = crate::resolve(0x1f01c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CDXGISwapChain_ProxyFlipInfo) -> () = ::core::mem::transmute(address);
     f(this)
 }
 
-/// Method | PDB Internal | ABI __cdecl | ?InitThread@?$ThreadAffinitizedWorkerThread@W4ProxyWindowCommands@@@@IEAAJXZ
-pub unsafe fn ThreadAffinitizedWorkerThread_enum_ProxyWindowCommands_InitThread(this: *mut ThreadAffinitizedWorkerThread_enum_ProxyWindowCommands) -> i32 {
-    let address = crate::resolve(0x4add8);
+/// Ctor | PDB Internal | ABI __cdecl | ??0ProxyFlipInfo@CDXGISwapChain@@QEAA@XZ
+pub unsafe fn CDXGISwapChain_ProxyFlipInfo_ProxyFlipInfo_2() -> () {
+    let address = crate::resolve(0x24a80);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
-    let f: unsafe extern "C" fn(*mut ThreadAffinitizedWorkerThread_enum_ProxyWindowCommands) -> i32 = ::core::mem::transmute(address);
+    let f: unsafe extern "C" fn() -> () = ::core::mem::transmute(address);
+    f()
+}
+
+/// Method | PDB Internal | ABI __cdecl | ?ShouldExitThread@?$ThreadAffinitizedWorkerThread@W4ProxyWindowCommands@@@@MEAA_NXZ
+pub unsafe fn ThreadAffinitizedWorkerThread_enum_ProxyWindowCommands_ShouldExitThread(this: *mut ThreadAffinitizedWorkerThread_enum_ProxyWindowCommands) -> bool {
+    let address = crate::resolve(0x26760);
+    assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
+    let f: unsafe extern "C" fn(*mut ThreadAffinitizedWorkerThread_enum_ProxyWindowCommands) -> bool = ::core::mem::transmute(address);
     f(this)
 }
 
-/// Method | PDB Internal | ABI __cdecl | ?WorkerThread@?$ThreadAffinitizedWorkerThread@W4ProxyWindowCommands@@@@KAKPEAX@Z
-pub unsafe fn ThreadAffinitizedWorkerThread_enum_ProxyWindowCommands_WorkerThread(p0: *mut ::core::ffi::c_void) -> u32 {
-    let address = crate::resolve(0x4b180);
+/// Dtor | PDB Internal | ABI __cdecl | ??1?$CComPtr@UIServiceProvider@@@ATL@@QEAA@XZ
+pub unsafe fn ATL_CComPtr_struct_IServiceProvider_CComPtr_struct_IServiceProvider(this: *mut ATL_CComPtr_struct_IServiceProvider) -> () {
+    let address = crate::resolve(0x52400);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
-    let f: unsafe extern "C" fn(*mut ::core::ffi::c_void) -> u32 = ::core::mem::transmute(address);
-    f(p0)
+    let f: unsafe extern "C" fn(*mut ATL_CComPtr_struct_IServiceProvider) -> () = ::core::mem::transmute(address);
+    f(this)
 }
 
 /// Accessor | PDB Internal | ABI __cdecl | ?SetBufferDesc@ProxyFlipInfo@CDXGISwapChain@@QEAAXAEBUBACK_BUFFER_DESC@@@Z
 pub unsafe fn CDXGISwapChain_ProxyFlipInfo_SetBufferDesc(this: *mut CDXGISwapChain_ProxyFlipInfo, p0: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0x6d31c);
+    let address = crate::resolve(0x77940);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CDXGISwapChain_ProxyFlipInfo, *mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(this, p0)
@@ -73,7 +65,7 @@ pub unsafe fn CDXGISwapChain_ProxyFlipInfo_SetBufferDesc(this: *mut CDXGISwapCha
 
 /// Accessor | PDB Internal | ABI __cdecl | ?SetPrimaryDesc@ProxyFlipInfo@CDXGISwapChain@@QEAAXPEBVCDDI_PRIMARY_DESC@@@Z
 pub unsafe fn CDXGISwapChain_ProxyFlipInfo_SetPrimaryDesc(this: *mut CDXGISwapChain_ProxyFlipInfo, p0: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0x6d744);
+    let address = crate::resolve(0x77de8);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CDXGISwapChain_ProxyFlipInfo, *mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(this, p0)
@@ -81,7 +73,7 @@ pub unsafe fn CDXGISwapChain_ProxyFlipInfo_SetPrimaryDesc(this: *mut CDXGISwapCh
 
 /// Dtor | PDB Internal | ABI __cdecl | ??1ProxyWindow@@QEAA@XZ
 pub unsafe fn ProxyWindow_ProxyWindow(this: *mut ProxyWindow) -> () {
-    let address = crate::resolve(0x7c2fc);
+    let address = crate::resolve(0x86304);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ProxyWindow) -> () = ::core::mem::transmute(address);
     f(this)
@@ -89,7 +81,7 @@ pub unsafe fn ProxyWindow_ProxyWindow(this: *mut ProxyWindow) -> () {
 
 /// Method | PDB Internal | ABI __cdecl | ?CreateProxyWindowImpl@ProxyWindow@@AEAAJAEBUCreationParams@1@@Z
 pub unsafe fn ProxyWindow_CreateProxyWindowImpl(this: *mut ProxyWindow, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x7c3f8);
+    let address = crate::resolve(0x86400);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ProxyWindow, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -97,15 +89,23 @@ pub unsafe fn ProxyWindow_CreateProxyWindowImpl(this: *mut ProxyWindow, p0: *mut
 
 /// Method | PDB Internal | ABI __cdecl | ?DestroyProxyWindowImpl@ProxyWindow@@AEAAXXZ
 pub unsafe fn ProxyWindow_DestroyProxyWindowImpl(this: *mut ProxyWindow) -> () {
-    let address = crate::resolve(0x7c6b4);
+    let address = crate::resolve(0x866bc);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ProxyWindow) -> () = ::core::mem::transmute(address);
     f(this)
 }
 
+/// Method | PDB Internal | ABI __cdecl | ?InitThread@?$ThreadAffinitizedWorkerThread@W4ProxyWindowCommands@@@@IEAAJXZ
+pub unsafe fn ThreadAffinitizedWorkerThread_enum_ProxyWindowCommands_InitThread(this: *mut ThreadAffinitizedWorkerThread_enum_ProxyWindowCommands) -> i32 {
+    let address = crate::resolve(0x86788);
+    assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
+    let f: unsafe extern "C" fn(*mut ThreadAffinitizedWorkerThread_enum_ProxyWindowCommands) -> i32 = ::core::mem::transmute(address);
+    f(this)
+}
+
 /// Method | PDB Internal | ABI __cdecl | ?PromoteWindowHelper@ProxyWindow@@AEAAJPEAUHWND__@@@Z
 pub unsafe fn ProxyWindow_PromoteWindowHelper(this: *mut ProxyWindow, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x7c7bc);
+    let address = crate::resolve(0x8689c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ProxyWindow, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -113,9 +113,17 @@ pub unsafe fn ProxyWindow_PromoteWindowHelper(this: *mut ProxyWindow, p0: *mut :
 
 /// Method | PDB Internal | ABI __cdecl | ?ShouldExitThread@ProxyWindow@@UEAA_NXZ
 pub unsafe fn ProxyWindow_ShouldExitThread(this: *mut ProxyWindow) -> bool {
-    let address = crate::resolve(0x7ca50);
+    let address = crate::resolve(0x86b40);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ProxyWindow) -> bool = ::core::mem::transmute(address);
     f(this)
+}
+
+/// Method | PDB Internal | ABI __cdecl | ?WorkerThread@?$ThreadAffinitizedWorkerThread@W4ProxyWindowCommands@@@@KAKPEAX@Z
+pub unsafe fn ThreadAffinitizedWorkerThread_enum_ProxyWindowCommands_WorkerThread(p0: *mut ::core::ffi::c_void) -> u32 {
+    let address = crate::resolve(0x86b60);
+    assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
+    let f: unsafe extern "C" fn(*mut ::core::ffi::c_void) -> u32 = ::core::mem::transmute(address);
+    f(p0)
 }
 

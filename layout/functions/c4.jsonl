@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":323388,"/size":260,"@id":"??$StretchScanline@$0FI@$0FJ@@@YAXPEAEII0II@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":412756,"/size":52,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAF@@@VNoOp@@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@@@@@YAII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":138988,"/size":47,"@id":"??1CETWEvent_IDXGISwapChain_SetFullscreenState@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":128984,"/size":87,"@id":"?QueryDxgGameConfigStore@@YA?AUDxgGameConfig@@PEAUIGameConfigStore@ExecutionModel@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":19760,"/size":140,"@id":"?SetRotation@CDXGISwapChain@@UEAAJW4DXGI_MODE_ROTATION@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":508432,"/size":36,"@id":"?WaitCallback@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_WAIT@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":542808,"/size":260,"@id":"AslStringPatternMatchA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":159163,"/size":18,"@id":"__imp_load_EnumDisplayMonitors"}
-{"/cfg_edges":[],"/instructions":[],"/rva":199905,"/size":12,"@id":"`CDXGIFactory::FinalConstruct'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":4544,"/size":34,"@id":"`dynamic initializer for 'g_CompatStringCache''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":363308,"/size":260,"@id":"??$StretchScanline@$0FI@$0FJ@@@YAXPEAEII0II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":219566,"/size":50,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAF@@@VNoOp@@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@@@@@YAII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":166936,"/size":47,"@id":"??1CETWEvent_IDXGISwapChain_SetFullscreenState@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":148512,"/size":110,"@id":"?QueryDxgGameConfigStore@@YA?AUDxgGameConfig@@PEAUIGameConfigStore@ExecutionModel@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33952,"/size":140,"@id":"?SetRotation@CDXGISwapChain@@UEAAJW4DXGI_MODE_ROTATION@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":158912,"/size":16,"@id":"?SetVSyncInterruptControlData@CD3D12Fence@@UEAAJU_LUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":549392,"/size":36,"@id":"?WaitCallback@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_WAIT@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":182395,"/size":18,"@id":"__imp_load_EnumDisplayMonitors"}
+{"/cfg_edges":[],"/instructions":[],"/rva":201136,"/size":12,"@id":"`CDXGIFactory::FinalConstruct'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4720,"/size":34,"@id":"`dynamic initializer for 'g_CompatStringCache''"}

@@ -1,7 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":19568,"/size":178,"@id":"?GetMaximumFrameLatency@CDXGISwapChain@@UEAAJPEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":104820,"/size":36,"@id":"?IsYUVSwapChain@CDXGISwapChain@@QEBA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":184704,"/size":16,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WGA@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":504752,"/size":208,"@id":"?Release@?$CUseCountedObject@VCD3D12Fence@@@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":159199,"/size":18,"@id":"__imp_load_GetDisplayConfigBufferSizes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":393670,"/size":12,"@id":"`CDXGIFactory::CreateIndirectSwapChainImpl'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":4832,"/size":12,"@id":"`dynamic initializer for 'ProxyWindowClass''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33760,"/size":180,"@id":"?GetMaximumFrameLatency@CDXGISwapChain@@UEAAJPEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":105760,"/size":36,"@id":"?IsYUVSwapChain@CDXGISwapChain@@QEBA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196144,"/size":32,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WGA@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":545264,"/size":224,"@id":"?Release@?$CUseCountedObject@VCD3D12Fence@@@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":182431,"/size":18,"@id":"__imp_load_GetDisplayConfigBufferSizes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":436023,"/size":12,"@id":"`CDXGIFactory::CreateIndirectSwapChainImpl'::`1'::dtor$0"}

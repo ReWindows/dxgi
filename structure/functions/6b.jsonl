@@ -1,3 +1,4 @@
+{"@id":"??$Write@U?$_tlgWrapperByVal@$03@@U?$_tlgWrapperByVal@$00@@U?$_tlgWrapperByVal@$07@@U3@U3@U1@U3@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U2@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EtwEventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$03@@AEBU?$_tlgWrapperByVal@$00@@AEBU?$_tlgWrapperByVal@$07@@5535333333333333333333333333333333334333333333333333333333@Z","symbol_ids":["??$Write@U?$_tlgWrapperByVal@$03@@U?$_tlgWrapperByVal@$00@@U?$_tlgWrapperByVal@$07@@U3@U3@U1@U3@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U2@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EtwEventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$03@@AEBU?$_tlgWrapperByVal@$00@@AEBU?$_tlgWrapperByVal@$07@@5535333333333333333333333333333333334333333333333333333333@Z"]}
 {"@id":"??$_Sort@PEAUCDXGIEnumeratedMode@@_JU?$less@VCDXGIModeDesc@@@std@@@std@@YAXPEAUCDXGIEnumeratedMode@@0_JU?$less@VCDXGIModeDesc@@@0@@Z","symbol_ids":["??$_Sort@PEAUCDXGIEnumeratedMode@@_JU?$less@VCDXGIModeDesc@@@std@@@std@@YAXPEAUCDXGIEnumeratedMode@@0_JU?$less@VCDXGIModeDesc@@@0@@Z"]}
 {"@id":"??1?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@UEAA@XZ","symbol_ids":["??1?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@UEAA@XZ"]}
 {"@id":"?CheckHardwareCompositionSupport@CDXGIOutput@@UEAAJPEAI@Z","symbol_ids":["?CheckHardwareCompositionSupport@CDXGIOutput@@UEAAJPEAI@Z","CDXGIOutput::CheckHardwareCompositionSupport"]}
@@ -6,9 +7,6 @@
 {"@id":"?Release@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@WHA@EAAKXZ","symbol_ids":["?Release@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@WHA@EAAKXZ"]}
 {"@id":"?StringCbPrintfW@@YAJPEAG_KPEBGZZ","symbol_ids":["?StringCbPrintfW@@YAJPEAG_KPEBGZZ","StringCbPrintfW"]}
 {"@id":"?length@?$char_traits@D@std@@SA_KPEBD@Z","symbol_ids":["?length@?$char_traits@D@std@@SA_KPEBD@Z"]}
-{"@id":"AslRegistryOpenKey","symbol_ids":["AslRegistryOpenKey"]}
-{"@id":"AslpMemoryCheckBounds","symbol_ids":["AslpMemoryCheckBounds"]}
-{"@id":"SdbpCheckForMatch","symbol_ids":["SdbpCheckForMatch"]}
 {"@id":"SdbpReadStringRef","symbol_ids":["SdbpReadStringRef"]}
 {"@id":"_DllMainCRTStartup","symbol_ids":["_DllMainCRTStartup"]}
 {"@id":"_tlgEnableCallback","symbol_ids":["_tlgEnableCallback"]}

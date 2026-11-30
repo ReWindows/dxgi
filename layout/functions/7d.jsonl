@@ -1,12 +1,16 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":104692,"/size":83,"@id":"?DestroyWindowedProxy@CDXGISwapChain@@IEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":65140,"/size":518,"@id":"?EnumOutputsImpl@CDXGIAdapter@@IEAAJIIPEAPEAUIDXGIOutput@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":498256,"/size":47,"@id":"?Flush@CD3D12Device@@UEAAHI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":184000,"/size":16,"@id":"?GetDevice@CDXGISwapChain@@WGI@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":433312,"/size":238,"@id":"?IsIndirectUsingPrimaries@CDXGISwapChain@@AEAA_NPEAUIDXGIOutput@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":180768,"/size":136,"@id":"__GSHandlerCheck_EH"}
-{"/cfg_edges":[],"/instructions":[],"/rva":162066,"/size":18,"@id":"__imp_load_AdjustWindowRectEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":162084,"/size":139,"@id":"__imp_load_GetWindowLongA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":200688,"/size":12,"@id":"`ATL::CComObject<CDXGIAdapter>::CreateInstance'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":199835,"/size":37,"@id":"`CDXGIFactory::FinalConstruct'::`1'::catch$7"}
-{"/cfg_edges":[],"/instructions":[],"/rva":464126,"/size":12,"@id":"`NotificationRegistry::RegisterWindowMessageA'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":413212,"/size":48,"@id":"wil::details::lambda_call<<lambda_935c178b36fb44754034cb3e78593c84> >::~lambda_call<<lambda_935c178b36fb44754034cb3e78593c84> >"}
+{"/cfg_edges":[],"/instructions":[],"/rva":193280,"/size":32,"@id":"?AddRef@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WGI@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":106208,"/size":75,"@id":"?DestroyWindowedProxy@CDXGISwapChain@@IEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":154960,"/size":641,"@id":"?EnumOutputsImpl@CDXGIAdapter@@IEAAJIIPEAPEAUIDXGIOutput@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":538352,"/size":38,"@id":"?Flush@CD3D12Device@@UEAAHI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":194800,"/size":32,"@id":"?GetDevice@CDXGISwapChain@@WGI@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477836,"/size":226,"@id":"?IsIndirectUsingPrimaries@CDXGISwapChain@@AEAA_NPEAUIDXGIOutput@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":598304,"/size":248,"@id":"?NotifyPaperWhiteBrightnessChange@CPaperWhiteBrightnessListener@@AEAAXW4NotificationType@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":579440,"/size":240,"@id":"?ReadAutoHDRRegConfig@CHDRConverter@@AEAAXPEA_NPEAW4MAXTVNITS@@PEAUSCREEN_SPLIT_MODES_VALUE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":578416,"/size":34,"@id":"IsValueInRange"}
+{"/cfg_edges":[],"/instructions":[],"/rva":185298,"/size":18,"@id":"__imp_load_AdjustWindowRectEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":185316,"/size":139,"@id":"__imp_load_GetWindowLongA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200800,"/size":12,"@id":"`ATL::CComObject<CDXGIAdapter>::CreateInstance'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":201248,"/size":40,"@id":"`CDXGIFactory::FinalConstruct'::`1'::catch$7"}
+{"/cfg_edges":[],"/instructions":[],"/rva":445631,"/size":62,"@id":"`CDXGIFactory::GetListOfNotPresentingFullscreenSwapChains'::`1'::catch$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":505490,"/size":12,"@id":"`NotificationRegistry::RegisterWindowMessageA'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":456188,"/size":48,"@id":"wil::details::lambda_call<<lambda_935c178b36fb44754034cb3e78593c84> >::~lambda_call<<lambda_935c178b36fb44754034cb3e78593c84> >"}

@@ -1,7 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":172052,"/size":340,"@id":"??$QueryDirectXDatabaseTyped@W4GENERAL_DRIVER_PREFERENCE@@$0?IAAAAAAA@@@YAJPEAVSdbHelper@@W4DX_DATABASE_QUERY_TYPE@@PEBGP6AXJPEBD3H@Z_N55AEAW4GENERAL_DRIVER_PREFERENCE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":17536,"/size":26,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAHAAAO@@@V?$Valid@$0IIHKAAAB@@@VNoOp@@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@@@VDXGIContractHrBase@@@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":151664,"/size":211,"@id":"?CreateInstance@?$CComCreator@V?$CComCachedTearOffObject@VCDXGISwapChainDWMLegacy@@@ATL@@@ATL@@SAJPEAXAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42592,"/size":208,"@id":"?RemoveOutput@CDXGIAdapter@@QEAAXPEAVCDXGIOutput@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":353395,"/size":40,"@id":"`CDXGIOutput::GetDisplaySurfaceDataForDIB'::`1'::catch$8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":375342,"/size":12,"@id":"`CLazyModule::DCompositionInfo::SetSwapChain'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":205872,"/size":16,"@id":"`dynamic atexit destructor for 'g_Telemetry''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32848,"/size":26,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAHAAAO@@@V?$Valid@$0IIHKAAAB@@@VNoOp@@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@@@VDXGIContractHrBase@@@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":581264,"/size":268,"@id":"?Cleanup@CHDRConverterDx12@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":162064,"/size":206,"@id":"?CreateInstance@?$CComCreator@V?$CComCachedTearOffObject@VCDXGISwapChainDWMLegacy@@@ATL@@@ATL@@SAJPEAXAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":542164,"/size":128,"@id":"?MarkPresent@CD3D12Device@@QEAAXPEBUDXGI_PRESENTSURFACE@@IPEBU_D3DKMT_PRESENT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":397688,"/size":88,"@id":"?Refine@CClosestMMHelper@@QEAAXW4EDispModeField@@AEBUCDXGIEnumeratedMode@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":87864,"/size":224,"@id":"?RemoveOutput@CDXGIAdapter@@QEAAXPEAVCDXGIOutput@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":157472,"/size":16,"@id":"?Unmap@CSourceBitsDIBSection@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":416831,"/size":12,"@id":"`CLazyModule::DCompositionInfo::SetSwapChain'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209632,"/size":16,"@id":"`dynamic atexit destructor for 'g_Telemetry''"}

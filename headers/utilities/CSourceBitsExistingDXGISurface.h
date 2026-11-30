@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 7 member(s).
+// Reconstructed from dxgi.dll by Windissect. 8 member(s).
 class CSourceBitsExistingDXGISurface {
 public:
     // Category: Ctor | Source: PDB Internal
@@ -19,4 +19,7 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?Unmap@CSourceBitsExistingDXGISurface@@UEAAXXZ
     virtual void Unmap();
+    // Category: Dtor | Source: PDB Internal
+    // Symbol: ??1CSourceBitsExistingDXGISurface@@UEAA@XZ
+    virtual ~CSourceBitsExistingDXGISurface();
 };

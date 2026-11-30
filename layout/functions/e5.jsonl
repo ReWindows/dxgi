@@ -1,12 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":322088,"/size":260,"@id":"??$StretchScanline@$0FI@$0BI@@@YAXPEAEII0II@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":335696,"/size":64,"@id":"??_E?$CComObject@VCDXGIOutputDuplication@@@ATL@@UEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":513992,"/size":224,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_DxDb_Reparenting_Custom@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":407984,"/size":32,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":85164,"/size":68,"@id":"?destroy@?$manually_managed_shutdown_aware_object@VFeatureStateManager@details@wil@@@wil@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":582956,"/size":494,"@id":"SdbInitDatabaseEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":618000,"/size":240,"@id":"SdbpGetPathCustomSdb"}
-{"/cfg_edges":[],"/instructions":[],"/rva":204505,"/size":27,"@id":"`ATL::CComCreator<ATL::CComCachedTearOffObject<CDXGISwapChainDWMLegacy> >::CreateInstance'::`1'::catch$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":200852,"/size":12,"@id":"`CDestructionNotifier::Destroy'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":199261,"/size":16,"@id":"`CDriverBlockList::CDriverBlockList'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":378574,"/size":12,"@id":"`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":167836,"/size":124,"@id":"wil_details_RtlRegisterFeatureConfigurationChangeNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":362008,"/size":260,"@id":"??$StretchScanline@$0FI@$0BI@@@YAXPEAEII0II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":573196,"/size":92,"@id":"??1CHDRConverterDx11@@UEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":374672,"/size":64,"@id":"??_E?$CComObject@VCDXGIOutputDuplication@@@ATL@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":450128,"/size":32,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37820,"/size":64,"@id":"?destroy@?$manually_managed_shutdown_aware_object@VFeatureStateManager@details@wil@@@wil@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28348,"/size":344,"@id":"SdbInitDatabaseEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":566448,"/size":256,"@id":"SdbpGetPathCustomSdb"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206928,"/size":30,"@id":"`ATL::CComCreator<ATL::CComCachedTearOffObject<CDXGISwapChainDWMLegacy> >::CreateInstance'::`1'::catch$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":201008,"/size":12,"@id":"`CDestructionNotifier::Destroy'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":420566,"/size":12,"@id":"`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":574112,"/size":39,"@id":"std::_Func_impl<std::_Callable_obj<<lambda_a5ad325909a9b604f5c4c7fe2f01ae01>,0>,std::allocator<std::_Func_class<void,std::_Nil,std::_Nil,std::_Nil,std::_Nil,std::_Nil,std::_Nil,std::_Nil> >,void,std::_Nil,std::_Nil,std::_Nil,std::_Nil,std::_Nil,std::_Nil,std::_Nil>::`scalar deleting destructor'"}

@@ -1,28 +1,25 @@
-{"/rva":413732,"/size":60,"/vaddr":6442864676,"@id":"??4?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAB@@@V?$Valid@$0IAAHAAFH@@@VNoOp@@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@@@VDXGIContractHrBase@@@@QEAA?AV0@J@Z"}
-{"/rva":641032,"/size":0,"/vaddr":6443091976,"@id":"??_7CDXGISwapChain@@6BIDXGISwapChainPartner@@@"}
-{"/rva":713992,"/size":0,"/vaddr":6443164936,"@id":"??_C@_0BC@NAHIMGAA@B10G10R10A2_UNORM@"}
-{"/rva":747552,"/size":0,"/vaddr":6443198496,"@id":"??_C@_0BE@BDIMHFPA@SdbQueryDataExTagID@"}
-{"/rva":714720,"/size":0,"/vaddr":6443165664,"@id":"??_C@_0BF@PJEMCFEG@ASTC_10X5_UNORM_SRGB@"}
-{"/rva":738168,"/size":0,"/vaddr":6443189112,"@id":"??_C@_0BN@BGNMOAPO@AslFileMappingGetImageTypeEx@"}
-{"/rva":741568,"/size":0,"/vaddr":6443192512,"@id":"??_C@_0BN@PEOHNCAJ@SdbpCleanupForExclusiveMatch@"}
-{"/rva":748368,"/size":0,"/vaddr":6443199312,"@id":"??_C@_0CJ@MKJAMLMD@Can?8t?5get?5the?5name?5string?5for?5t@"}
-{"/rva":9948,"/size":0,"/vaddr":6442460892,"@id":"?FlipPresentHandleTransform@CDXGISwapChain@@IEAAXAEAU_D3DKMT_FLIPMODEL_PRESENTHISTORYTOKEN@@@Z"}
-{"/rva":403600,"/size":482,"/vaddr":6442854544,"@id":"?GetOutput@CDXGIFactory@@AEAA?AV?$CComPtr@UIDXGIOutput@@@ATL@@AEBU_LUID@@I@Z"}
-{"/rva":114816,"/size":0,"/vaddr":6442565760,"@id":"?InstanceThunks@CDXGIBaseAdapter@@UEAAJW4DXGI_THUNKS_VERSION@@PEAIIPEAX@Z"}
-{"/rva":463136,"/size":176,"/vaddr":6442914080,"@id":"?RegisterStereoStatusEvent@CDXGIFactory@@UEAAJPEAXPEAK@Z"}
-{"/rva":128908,"/size":0,"/vaddr":6442579852,"@id":"?RemoveAll@?$CSimpleArray@GV?$CSimpleArrayEqualHelper@G@ATL@@@ATL@@QEAAXXZ"}
-{"/rva":87388,"/size":148,"/vaddr":6442538332,"@id":"?SetHudSupported@CDXGIOutput@@QEBAX_N@Z"}
-{"/rva":505856,"/size":96,"/vaddr":6442956800,"@id":"?SetPresentPostSignal@CD3D12Device@@UEAAXPEAUIDXGIFenceInternal@@_KH@Z"}
-{"/rva":133776,"/size":16,"/vaddr":6442584720,"@id":"?UCAddUse@?$CUseCountedObject@VCD3D12Resource@@@@UEAAKXZ"}
-{"/rva":536060,"/size":44,"/vaddr":6442987004,"@id":"AslImageFileToArchitecture"}
-{"/procedure_size":631,"/rva":102160,"/size":631,"/vaddr":6442553104,"@id":"CDXGISwapChain::ValidatePresent"}
-{"/procedure_size":45,"/rva":414252,"/size":45,"/vaddr":6442865196,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,`CDXGISwapChain::SetColorSpace'::`2'::SAPIETWHelper>::operator long"}
-{"/rva":847384,"/size":0,"/vaddr":6443298328,"@id":"HotPatchSpareGlobal1"}
-{"/rva":608108,"/size":136,"/vaddr":6443059052,"@id":"ShimExceptionHandler"}
-{"/rva":826096,"/size":0,"/vaddr":6443277040,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_appmodel_runtime_l1_1_0_dll"}
-{"/rva":165721,"/size":18,"/vaddr":6442616665,"@id":"__imp_load_DestroyWindow"}
-{"/rva":162645,"/size":139,"/vaddr":6442613589,"@id":"__imp_load_LoadIconA"}
-{"/procedure_size":148,"/rva":370011,"/size":148,"/vaddr":6442820955,"@id":"`CLazyModule::ETWRundown'::`1'::catch$6"}
-{"/procedure_size":32,"/rva":201920,"/size":32,"/vaddr":6442652864,"@id":"`std::_List_buy<CDXGISwapChain *,std::allocator<CDXGISwapChain *> >::_Buynode<CDXGISwapChain * const &>'::`1'::catch$0"}
-{"/procedure_size":32,"/rva":477466,"/size":32,"/vaddr":6442928410,"@id":"`std::vector<unsigned int,std::allocator<unsigned int> >::_Reallocate'::`1'::catch$0"}
-{"/rva":658432,"/size":0,"/vaddr":6443109376,"@id":"g_ustrDatabaseType"}
+{"/rva":320992,"/size":44,"/vaddr":6442771936,"@id":"??$ReportFailure_Base@$02$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"}
+{"/rva":457208,"/size":60,"/vaddr":6442908152,"@id":"??4?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAB@@@V?$Valid@$0IAAHAAFH@@@VNoOp@@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@@@VDXGIContractHrBase@@@@QEAA?AV0@J@Z"}
+{"/rva":644088,"/size":0,"/vaddr":6443095032,"@id":"??_7CDXGISwapChain@@6BIDXGISwapChainPartner@@@"}
+{"/rva":694064,"/size":0,"/vaddr":6443145008,"@id":"??_C@_0BC@NAHIMGAA@B10G10R10A2_UNORM@"}
+{"/rva":716408,"/size":0,"/vaddr":6443167352,"@id":"??_C@_0BE@BDIMHFPA@SdbQueryDataExTagID@"}
+{"/rva":694792,"/size":0,"/vaddr":6443145736,"@id":"??_C@_0BF@PJEMCFEG@ASTC_10X5_UNORM_SRGB@"}
+{"/rva":747336,"/size":0,"/vaddr":6443198280,"@id":"??_C@_0BN@BGNMOAPO@AslFileMappingGetImageTypeEx@"}
+{"/rva":445700,"/size":519,"/vaddr":6442896644,"@id":"?GetOutput@CDXGIFactory@@AEAA?AV?$CComPtr@UIDXGIOutput@@@ATL@@AEBU_LUID@@I@Z"}
+{"/rva":134624,"/size":0,"/vaddr":6442585568,"@id":"?InstanceThunks@CDXGIBaseAdapter@@UEAAJW4DXGI_THUNKS_VERSION@@PEAIIPEAX@Z"}
+{"/rva":504512,"/size":176,"/vaddr":6442955456,"@id":"?RegisterStereoStatusEvent@CDXGIFactory@@UEAAJPEAXPEAK@Z"}
+{"/rva":149556,"/size":0,"/vaddr":6442600500,"@id":"?RemoveAll@?$CSimpleArray@GV?$CSimpleArrayEqualHelper@G@ATL@@@ATL@@QEAAXXZ"}
+{"/rva":110448,"/size":156,"/vaddr":6442561392,"@id":"?SetHudSupported@CDXGIOutput@@QEBAX_N@Z"}
+{"/rva":546496,"/size":96,"/vaddr":6442997440,"@id":"?SetPresentPostSignal@CD3D12Device@@UEAAXPEAUIDXGIFenceInternal@@_KH@Z"}
+{"/rva":158960,"/size":32,"/vaddr":6442609904,"@id":"?UCAddUse@?$CUseCountedObject@VCD3D12Resource@@@@UEAAKXZ"}
+{"/rva":29104,"/size":44,"/vaddr":6442480048,"@id":"AslImageFileToArchitecture"}
+{"/procedure_size":997,"/rva":62544,"/size":997,"/vaddr":6442513488,"@id":"CDXGISwapChain::ValidatePresent"}
+{"/procedure_size":45,"/rva":457864,"/size":45,"/vaddr":6442908808,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,`CDXGISwapChain::SetColorSpace'::`2'::SAPIETWHelper>::operator long"}
+{"/rva":563452,"/size":136,"/vaddr":6443014396,"@id":"ShimExceptionHandler"}
+{"/rva":830808,"/size":0,"/vaddr":6443281752,"@id":"__hmod__api_ms_win_dx_d3dkmt_l1_1_7_dll"}
+{"/rva":189767,"/size":18,"/vaddr":6442640711,"@id":"__imp_load_DestroyWindow"}
+{"/rva":185877,"/size":139,"/vaddr":6442636821,"@id":"__imp_load_LoadIconA"}
+{"/rva":751896,"/size":0,"/vaddr":6443202840,"@id":"__real@43fa0000"}
+{"/procedure_size":32,"/rva":200704,"/size":32,"/vaddr":6442651648,"@id":"`std::_List_buy<CDXGISwapChain *,std::allocator<CDXGISwapChain *> >::_Buynode<CDXGISwapChain * const &>'::`1'::catch$0"}
+{"/procedure_size":32,"/rva":518391,"/size":32,"/vaddr":6442969335,"@id":"`std::vector<unsigned int,std::allocator<unsigned int> >::_Reallocate'::`1'::catch$0"}
+{"/rva":661592,"/size":0,"/vaddr":6443112536,"@id":"g_ustrDatabaseType"}

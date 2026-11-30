@@ -4,7 +4,6 @@
 {"@id":"??1?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@UEAA@XZ","symbol_ids":["??1?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@UEAA@XZ"]}
 {"@id":"??1?$auto_ptr@V?$CDXGIIUnknownNotifier@VCDXGISwapChain@@VCDXGIFactory@@@@@std@@QEAA@XZ","symbol_ids":["??1?$auto_ptr@V?$CDXGIIUnknownNotifier@VCDXGISwapChain@@VCDXGIFactory@@@@@std@@QEAA@XZ"]}
 {"@id":"??1CProtectFinalConstruct@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@QEAA@XZ","symbol_ids":["??1CProtectFinalConstruct@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@QEAA@XZ","??1CProtectFinalConstruct@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@QEAA@XZ","??1CProtectFinalConstruct@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@QEAA@XZ"]}
-{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_2DListQueries@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_2DListQueries@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
 {"@id":"AslpPathWildcardFreeMatchNode","symbol_ids":["AslpPathWildcardFreeMatchNode"]}
 {"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$4","symbol_ids":["`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$4"]}
 {"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$13","symbol_ids":["`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$13"]}

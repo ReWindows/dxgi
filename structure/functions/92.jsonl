@@ -8,12 +8,9 @@
 {"@id":"?GetResourceParent@CDXGISwapChain@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?GetResourceParent@CDXGISwapChain@@UEAAJAEBU_GUID@@PEAPEAX@Z","CDXGISwapChain::GetResourceParent"]}
 {"@id":"?IsRedirected@CDXGISwapChain@@IEBA_NXZ","symbol_ids":["?IsRedirected@CDXGISwapChain@@IEBA_NXZ"]}
 {"@id":"?ProcessCommand@ProxyWindow@@UEAAJW4ProxyWindowCommands@@@Z","symbol_ids":["?ProcessCommand@ProxyWindow@@UEAAJW4ProxyWindowCommands@@@Z"]}
-{"@id":"?QueryInterface@?$CComObject@VCDXGIAdapter@@@ATL@@WEGA@EAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@?$CComObject@VCDXGIAdapter@@@ATL@@WEGA@EAAJAEBU_GUID@@PEAPEAX@Z"]}
-{"@id":"McTemplateU0ppppuuPR5ppqqqqqqqqqqptqqtxxPR5PR5pxuqu_EtwEventWriteTransfer","symbol_ids":["McTemplateU0ppppuuPR5ppqqqqqqqqqqptqqtxxPR5PR5pxuqu_EtwEventWriteTransfer"]}
+{"@id":"?WaitForFenceOnCPU@CDXGISwapChain@@QEBAJPEAUIDXGIFenceInternal@@_K@Z","symbol_ids":["?WaitForFenceOnCPU@CDXGISwapChain@@QEBAJPEAUIDXGIFenceInternal@@_K@Z"]}
 {"@id":"_CxxThrowException","symbol_ids":["_CxxThrowException"]}
 {"@id":"__imp_load_GetLayeredWindowAttributes","symbol_ids":["__imp_load_GetLayeredWindowAttributes"]}
 {"@id":"__imp_load_UnregisterHotKey","symbol_ids":["__imp_load_UnregisterHotKey"]}
-{"@id":"`ATL::CComObject<CDXGIHMDEmulatedOutput>::CreateInstance'::`1'::dtor$0","symbol_ids":["`ATL::CComObject<CDXGIHMDEmulatedOutput>::CreateInstance'::`1'::dtor$0"]}
-{"@id":"`std::_Tree<std::_Tmap_traits<_LUID,bool,std::less<_LUID>,std::allocator<std::pair<_LUID const ,bool> >,0> >::_Insert_hint<std::pair<_LUID const ,bool> &,std::_Tree_node<std::pair<_LUID const ,bool>,void *> *>'::`1'::catch$0","symbol_ids":["`std::_Tree<std::_Tmap_traits<_LUID,bool,std::less<_LUID>,std::allocator<std::pair<_LUID const ,bool> >,0> >::_Insert_hint<std::pair<_LUID const ,bool> &,std::_Tree_node<std::pair<_LUID const ,bool>,void *> *>'::`1'::catch$0","`std::_Tree<std::_Tmap_traits<_LUID,int,std::less<_LUID>,std::allocator<std::pair<_LUID const ,int> >,0> >::_Insert_hint<std::pair<_LUID const ,int> &,std::_Tree_node<std::pair<_LUID const ,int>,void *> *>'::`1'::catch$0"]}
 {"@id":"`wil::details_abi::FeatureStateData::ProcessShutdown'::`1'::dtor$0","symbol_ids":["`wil::details_abi::FeatureStateData::ProcessShutdown'::`1'::dtor$0","`wil::details_abi::FeatureStateData::RecordUsage'::`1'::dtor$0"]}
 {"@id":"wil::details::`dynamic initializer for 'g_processLocalData''","symbol_ids":["wil::details::`dynamic initializer for 'g_processLocalData''"]}

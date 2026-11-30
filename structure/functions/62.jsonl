@@ -1,8 +1,11 @@
+{"@id":"?<lambda_invoker_cdecl>@<lambda_d51448ba32f8ef42e59400edd4566183>@@CAXPEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z","symbol_ids":["?<lambda_invoker_cdecl>@<lambda_d51448ba32f8ef42e59400edd4566183>@@CAXPEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z"]}
+{"@id":"??$ReportFailure_Base@$01$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z","symbol_ids":["??$ReportFailure_Base@$01$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"]}
 {"@id":"??0?$CComCachedTearOffObject@VCDXGISwapChainDWMLegacy@@@ATL@@QEAA@PEAX@Z","symbol_ids":["??0?$CComCachedTearOffObject@VCDXGISwapChainDWMLegacy@@@ATL@@QEAA@PEAX@Z"]}
+{"@id":"??1?$CComPtrBase@VCDXGIOutput@@@ATL@@QEAA@XZ","symbol_ids":["??1?$CComPtrBase@VCDXGIOutput@@@ATL@@QEAA@XZ"]}
 {"@id":"??4SAdapterDesc@@QEAAAEAU0@$$QEAU0@@Z","symbol_ids":["??4SAdapterDesc@@QEAAAEAU0@$$QEAU0@@Z","SAdapterDesc::operator="]}
 {"@id":"??_E?$CUseCountedObject@VCD3D12Fence@@@@UEAAPEAXI@Z","symbol_ids":["??_E?$CUseCountedObject@VCD3D12Fence@@@@UEAAPEAXI@Z","??_G?$CUseCountedObject@VCD3D12Fence@@@@UEAAPEAXI@Z"]}
 {"@id":"?EnumAdapters@CDXGIFactory@@UEAAJIPEAPEAUIDXGIAdapter@@@Z","symbol_ids":["?EnumAdapters@CDXGIFactory@@UEAAJIPEAPEAUIDXGIAdapter@@@Z","CDXGIFactory::EnumAdapters"]}
 {"@id":"?GetBuffer@CDXGISwapChain@@WFI@EAAJIAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?GetBuffer@CDXGISwapChain@@WFI@EAAJIAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?OnTimer@EnabledStateManager@details@wil@@QEAAXXZ","symbol_ids":["?OnTimer@EnabledStateManager@details@wil@@QEAAXXZ"]}
-{"@id":"?PerfClass@SAdapterDesc@@QEBA?AW4ADAPTER_PERFORMANCE_CLASS@@XZ","symbol_ids":["?PerfClass@SAdapterDesc@@QEBA?AW4ADAPTER_PERFORMANCE_CLASS@@XZ"]}
 {"@id":"?QueryInterface@?$TComObject@VCD3D12Device@@@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@?$TComObject@VCD3D12Device@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"]}
+{"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGISwapChain4>::SetPrivateDataHelper'::`1'::catch$18","symbol_ids":["`CDXGIUseCountedObjectImpl<ILockOwner,IDXGISwapChain4>::SetPrivateDataHelper'::`1'::catch$18"]}

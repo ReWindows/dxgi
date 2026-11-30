@@ -1,8 +1,8 @@
 {"@id":"??0CDXGILightweightDevice@@IEAA@XZ","symbol_ids":["??0CDXGILightweightDevice@@IEAA@XZ"]}
 {"@id":"??0SOutputDesc@@QEAA@IPEBG_N1@Z","symbol_ids":["??0SOutputDesc@@QEAA@IPEBG_N1@Z"]}
 {"@id":"??0_com_error@@QEAA@AEBV0@@Z","symbol_ids":["??0_com_error@@QEAA@AEBV0@@Z"]}
-{"@id":"??1?$unique_storage@U?$resource_policy@PEAG$$A6AXPEAX@Z$1?CoTaskMemFree@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@IEAA@XZ","symbol_ids":["??1?$unique_storage@U?$resource_policy@PEAG$$A6AXPEAX@Z$1?CoTaskMemFree@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@IEAA@XZ"]}
 {"@id":"?AddUse@?$unique_usecntptr@UIDXGIFenceInternal@@@@AEAAXPEAUIDXGIFenceInternal@@@Z","symbol_ids":["?AddUse@?$unique_usecntptr@UIDXGIFenceInternal@@@@AEAAXPEAUIDXGIFenceInternal@@@Z"]}
+{"@id":"?HybridDirectFlipMode@CDXGISwapChain@@QEBA?AW4HYBRID_DFLIP_MODE@@XZ","symbol_ids":["?HybridDirectFlipMode@CDXGISwapChain@@QEBA?AW4HYBRID_DFLIP_MODE@@XZ","CDXGISwapChain::HybridDirectFlipMode"]}
 {"@id":"?LifetimeStateUpdated@CD3D12Device@@UEAAXW4D3D12_LIFETIME_STATE@@@Z","symbol_ids":["?LifetimeStateUpdated@CD3D12Device@@UEAAXW4D3D12_LIFETIME_STATE@@@Z"]}
 {"@id":"?QueryDxgGameConfigStoreGPropHonorFSEWinCompat@@YA_NPEAUIGameConfigStore@ExecutionModel@@_N@Z","symbol_ids":["?QueryDxgGameConfigStoreGPropHonorFSEWinCompat@@YA_NPEAUIGameConfigStore@ExecutionModel@@_N@Z"]}
 {"@id":"?Release@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WFI@EAAKXZ","symbol_ids":["?Release@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WFI@EAAKXZ"]}
@@ -12,5 +12,3 @@
 {"@id":"__imp_load_PostMessageA","symbol_ids":["__imp_load_PostMessageA"]}
 {"@id":"_unlock","symbol_ids":["_unlock"]}
 {"@id":"`CDXGIFactory::SampleAdaptersWorker'::`1'::dtor$0","symbol_ids":["`CDXGIFactory::SampleAdaptersWorker'::`1'::dtor$0"]}
-{"@id":"`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC>'::`1'::catch$5","symbol_ids":["`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC>'::`1'::catch$5"]}
-{"@id":"`CDriverBlockList::IsAdapterBlocked'::`1'::catch$2","symbol_ids":["`CDriverBlockList::IsAdapterBlocked'::`1'::catch$2"]}

@@ -3,11 +3,8 @@
 {"@id":"?SetMaximumFrameLatency@CDXGISwapChain@@UEAAJI@Z","symbol_ids":["?SetMaximumFrameLatency@CDXGISwapChain@@UEAAJI@Z","CDXGISwapChain::SetMaximumFrameLatency"]}
 {"@id":"?SetOrdinalAndTakeRef@CDXGIAdapter@@QEAAXIPEAVCDXGIFactory@@PEAUHINSTANCE__@@@Z","symbol_ids":["?SetOrdinalAndTakeRef@CDXGIAdapter@@QEAAXIPEAVCDXGIFactory@@PEAUHINSTANCE__@@@Z"]}
 {"@id":"?what@ResultException@wil@@UEBAPEBDXZ","symbol_ids":["?what@ResultException@wil@@UEBAPEBDXZ"]}
-{"@id":"SdbGetMatchingExeEx$filt$0","symbol_ids":["SdbGetMatchingExeEx$filt$0"]}
 {"@id":"SdbpGetMappedTagData","symbol_ids":["SdbpGetMappedTagData"]}
 {"@id":"SdbpGetPathAppPatch","symbol_ids":["SdbpGetPathAppPatch"]}
 {"@id":"__imp_load_GetMonitorInfoW","symbol_ids":["__imp_load_GetMonitorInfoW"]}
-{"@id":"`CD3D12Device::CreateSurfaceInternalExtended'::`1'::catch$11","symbol_ids":["`CD3D12Device::CreateSurfaceInternalExtended'::`1'::catch$11"]}
 {"@id":"`dynamic initializer for 'g_Module''","symbol_ids":["`dynamic initializer for 'g_Module''"]}
 {"@id":"`std::vector<ATL::CComPtr<IDXGIResource>,std::allocator<ATL::CComPtr<IDXGIResource> > >::_Reallocate'::`1'::catch$1","symbol_ids":["`std::vector<ATL::CComPtr<IDXGIResource>,std::allocator<ATL::CComPtr<IDXGIResource> > >::_Reallocate'::`1'::catch$1"]}
-{"@id":"`std::vector<unsigned short,std::allocator<unsigned short> >::resize'::`1'::catch$0","symbol_ids":["`std::vector<unsigned short,std::allocator<unsigned short> >::resize'::`1'::catch$0"]}

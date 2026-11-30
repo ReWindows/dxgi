@@ -1,10 +1,11 @@
 {"@id":"??$WritePixel@$0FH@@@YAXPEAEPEBM@Z","symbol_ids":["??$WritePixel@$0FH@@@YAXPEAEPEBM@Z","??$WritePixel@$0FI@@@YAXPEAEPEBM@Z","??$WritePixel@$0FL@@@YAXPEAEPEBM@Z"]}
+{"@id":"??1?$vector@_KV?$allocator@_K@std@@@std@@QEAA@XZ","symbol_ids":["??1?$vector@_KV?$allocator@_K@std@@@std@@QEAA@XZ"]}
 {"@id":"??1ProxyWindow@@QEAA@XZ","symbol_ids":["??1ProxyWindow@@QEAA@XZ"]}
 {"@id":"?CreateInstance@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@SAXAEBUTConstructorArgs@CDXGISwapChain@@PEAUILockOwner@@PEAX2AEBU_GUID@@PEAPEAX@Z","symbol_ids":["?CreateInstance@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@SAXAEBUTConstructorArgs@CDXGISwapChain@@PEAUILockOwner@@PEAX2AEBU_GUID@@PEAPEAX@Z","CMTUseCountedObject<CDXGISwapChainApplicationClass>::CreateInstance"]}
+{"@id":"?GetBufferConverterInfo@CDXGISwapChain@@UEAAXPEAUDXGI_BUFFER_CONVERTER_INFO@@@Z","symbol_ids":["?GetBufferConverterInfo@CDXGISwapChain@@UEAAXPEAUDXGI_BUFFER_CONVERTER_INFO@@@Z"]}
 {"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGIEnableFullScreenInRemoteSession@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGIEnableFullScreenInRemoteSession@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
+{"@id":"?UnRegister@CTelemetryHelper@@UEAAXXZ","symbol_ids":["?UnRegister@CTelemetryHelper@@UEAAXXZ"]}
 {"@id":"?ValidModeDesc@@YA_NPEAUDXGI_MODE_DESC1@@PEAUIDXGIDeviceInternal3@@PEBDPEAUIDXGIFactory@@@Z","symbol_ids":["?ValidModeDesc@@YA_NPEAUDXGI_MODE_DESC1@@PEAUIDXGIDeviceInternal3@@PEBDPEAUIDXGIFactory@@@Z"]}
 {"@id":"?_Reserve@?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@IEAAX_K@Z","symbol_ids":["?_Reserve@?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@IEAAX_K@Z"]}
-{"@id":"PiiFilterExecute","symbol_ids":["PiiFilterExecute"]}
 {"@id":"_onexit","symbol_ids":["_onexit"]}
 {"@id":"`CDXGITelemetryHelper::LogDXGI2FactoryCreateAttempt'::`1'::dtor$0","symbol_ids":["`CDXGITelemetryHelper::LogDXGI2FactoryCreateAttempt'::`1'::dtor$0"]}
-{"@id":"wil_details_FeatureReporting_RecordUsageInCache","symbol_ids":["wil_details_FeatureReporting_RecordUsageInCache"]}

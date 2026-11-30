@@ -1,3 +1,4 @@
+{"@id":"??$ReportFailure_Return@$01@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z","symbol_ids":["??$ReportFailure_Return@$01@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"]}
 {"@id":"??1CAtlBaseModule@ATL@@QEAA@XZ","symbol_ids":["??1CAtlBaseModule@ATL@@QEAA@XZ","ATL::CAtlBaseModule::~CAtlBaseModule"]}
 {"@id":"??_E?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@UEAAPEAXI@Z","symbol_ids":["??_E?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@UEAAPEAXI@Z","??_G?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@UEAAPEAXI@Z"]}
 {"@id":"?AddRef@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@WBA@EAAKXZ","symbol_ids":["?AddRef@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@WBA@EAAKXZ"]}
@@ -10,8 +11,7 @@
 {"@id":"?UCReleaseUse@?$CUseCountedObject@VCD3D12Resource@@@@UEAAKXZ","symbol_ids":["?UCReleaseUse@?$CUseCountedObject@VCD3D12Resource@@@@UEAAKXZ"]}
 {"@id":"AslpFileGetFileKindDetailAttribute","symbol_ids":["AslpFileGetFileKindDetailAttribute"]}
 {"@id":"McTemplateU0ppq_EtwEventWriteTransfer","symbol_ids":["McTemplateU0ppq_EtwEventWriteTransfer"]}
-{"@id":"`ATL::CComObject<CDXGIAdapter>::CreateInstance'::`1'::catch$30","symbol_ids":["`ATL::CComObject<CDXGIAdapter>::CreateInstance'::`1'::catch$30"]}
 {"@id":"`CDXGIAdapter::EnumOutputsImpl'::`1'::dtor$0","symbol_ids":["`CDXGIAdapter::EnumOutputsImpl'::`1'::dtor$0"]}
+{"@id":"`CDXGIAdapter::FinalRelease'::`1'::dtor$7","symbol_ids":["`CDXGIAdapter::FinalRelease'::`1'::dtor$7"]}
 {"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$2","symbol_ids":["`CDXGIFactory::CDXGIFactory'::`1'::dtor$2"]}
 {"@id":"`CDXGISwapChain::HybridInfo::HybridInfo'::`1'::dtor$6","symbol_ids":["`CDXGISwapChain::HybridInfo::HybridInfo'::`1'::dtor$6"]}
-{"@id":"wil_RtlStagingConfig_RecordFeatureUsage","symbol_ids":["wil_RtlStagingConfig_RecordFeatureUsage"]}

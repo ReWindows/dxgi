@@ -3,8 +3,8 @@
 {"@id":"??1CETWEvent_IDXGISwapChain_SetFullscreenState@@QEAA@XZ","symbol_ids":["??1CETWEvent_IDXGISwapChain_SetFullscreenState@@QEAA@XZ","CETWEvent_IDXGISwapChain_SetFullscreenState::~CETWEvent_IDXGISwapChain_SetFullscreenState"]}
 {"@id":"?QueryDxgGameConfigStore@@YA?AUDxgGameConfig@@PEAUIGameConfigStore@ExecutionModel@@@Z","symbol_ids":["?QueryDxgGameConfigStore@@YA?AUDxgGameConfig@@PEAUIGameConfigStore@ExecutionModel@@@Z","QueryDxgGameConfigStore"]}
 {"@id":"?SetRotation@CDXGISwapChain@@UEAAJW4DXGI_MODE_ROTATION@@@Z","symbol_ids":["?SetRotation@CDXGISwapChain@@UEAAJW4DXGI_MODE_ROTATION@@@Z","CDXGISwapChain::SetRotation"]}
+{"@id":"?SetVSyncInterruptControlData@CD3D12Fence@@UEAAJU_LUID@@@Z","symbol_ids":["?SetVSyncInterruptControlData@CD3D12Fence@@UEAAJU_LUID@@@Z"]}
 {"@id":"?WaitCallback@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_WAIT@@K@Z","symbol_ids":["?WaitCallback@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_WAIT@@K@Z"]}
-{"@id":"AslStringPatternMatchA","symbol_ids":["AslStringPatternMatchA"]}
 {"@id":"__imp_load_EnumDisplayMonitors","symbol_ids":["__imp_load_EnumDisplayMonitors"]}
-{"@id":"`CDXGIFactory::FinalConstruct'::`1'::dtor$0","symbol_ids":["`CDXGIFactory::FinalConstruct'::`1'::dtor$0"]}
+{"@id":"`CDXGIFactory::FinalConstruct'::`1'::dtor$0","symbol_ids":["`CDXGIFactory::FinalConstruct'::`1'::dtor$0","`CDXGIOutput::TakeOwnershipImpl'::`1'::dtor$2"]}
 {"@id":"`dynamic initializer for 'g_CompatStringCache''","symbol_ids":["`dynamic initializer for 'g_CompatStringCache''"]}

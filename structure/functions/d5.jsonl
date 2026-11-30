@@ -1,6 +1,7 @@
+{"@id":"??1?$unique_any_t@V?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@@wil@@QEAA@XZ","symbol_ids":["??1?$unique_any_t@V?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@@wil@@QEAA@XZ"]}
 {"@id":"??1CETWEvent_IDXGISwapChain_ResizeBuffers@@QEAA@XZ","symbol_ids":["??1CETWEvent_IDXGISwapChain_ResizeBuffers@@QEAA@XZ","CETWEvent_IDXGISwapChain_ResizeBuffers::~CETWEvent_IDXGISwapChain_ResizeBuffers"]}
 {"@id":"?CloseKernelHandle@CDXGIAdapter@@UEAAJPEAX@Z","symbol_ids":["?CloseKernelHandle@CDXGIAdapter@@UEAAJPEAX@Z"]}
-{"@id":"?EnsureSubscribedToFeatureConfigurationChanges@details@wil@@YAIXZ","symbol_ids":["?EnsureSubscribedToFeatureConfigurationChanges@details@wil@@YAIXZ"]}
+{"@id":"?CreateConstantBuffer@CHDRConverterDx12@@AEAAJXZ","symbol_ids":["?CreateConstantBuffer@CHDRConverterDx12@@AEAAJXZ"]}
 {"@id":"?GetLastErrorFailHr@details@wil@@YAJXZ","symbol_ids":["?GetLastErrorFailHr@details@wil@@YAJXZ"]}
 {"@id":"?GetRestrictToOutput@CDXGISwapChain@@UEAAJPEAPEAUIDXGIOutput@@@Z","symbol_ids":["?GetRestrictToOutput@CDXGISwapChain@@UEAAJPEAPEAUIDXGIOutput@@@Z"]}
 {"@id":"?MakeWindowAssociation@CDXGISwapChain@@QEAAXI@Z","symbol_ids":["?MakeWindowAssociation@CDXGISwapChain@@QEAAXI@Z","CDXGISwapChain::MakeWindowAssociation"]}
@@ -8,9 +9,7 @@
 {"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@UEAAKXZ","symbol_ids":["?Release@?$CComObject@VCDXGIFactory@@@ATL@@UEAAKXZ"]}
 {"@id":"?WilRaiseFailFastException@details@wil@@YAXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z","symbol_ids":["?WilRaiseFailFastException@details@wil@@YAXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z"]}
 {"@id":"?message@_System_error_category@std@@UEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@2@H@Z","symbol_ids":["?message@_System_error_category@std@@UEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@2@H@Z"]}
-{"@id":"AslPackageAliasDecode","symbol_ids":["AslPackageAliasDecode"]}
 {"@id":"__DllMainCRTStartup","symbol_ids":["__DllMainCRTStartup"]}
 {"@id":"__imp_load_ReleaseDC","symbol_ids":["__imp_load_ReleaseDC"]}
 {"@id":"`CD3D12Device::WaitForFence'::`1'::catch$1","symbol_ids":["`CD3D12Device::WaitForFence'::`1'::catch$1"]}
-{"@id":"`CDXGIOutput::GetDisplaySurfaceDataForDIB'::`1'::catch$9","symbol_ids":["`CDXGIOutput::GetDisplaySurfaceDataForDIB'::`1'::catch$9"]}
 {"@id":"`CDXGISwapChain::HybridInfo::HybridInfo'::`1'::dtor$5","symbol_ids":["`CDXGISwapChain::HybridInfo::HybridInfo'::`1'::dtor$5"]}

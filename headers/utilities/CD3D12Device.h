@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 66 member(s).
+// Reconstructed from dxgi.dll by Windissect. 68 member(s).
 class CD3D12Device {
 public:
     class SPerQueueTypeData;
@@ -31,6 +31,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?CheckPresentDurationSupport@CD3D12Device@@UEAAJIIPEAI0@Z
     virtual long CheckPresentDurationSupport(unsigned int, unsigned int, unsigned int *, unsigned int *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?Convert@CD3D12Device@@QEAAJPEAUIDXGIResource@@II0PEAUISwapChainBufferConverter@@@Z
+    long Convert(IDXGIResource *, unsigned int, unsigned int, IDXGIResource *, ISwapChainBufferConverter *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?CreateFence@CD3D12Device@@UEAAJ_KIPEAPEAUIDXGIFenceInternal@@@Z
     virtual long CreateFence(uint64_t, unsigned int, IDXGIFenceInternal * *);
@@ -64,7 +67,7 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetContentProtection@CD3D12Device@@UEAA?AUDXGI_INTERNAL_CONTENT_PROTECTION@@XZ
     virtual DXGI_INTERNAL_CONTENT_PROTECTION GetContentProtection();
-    // Category: Accessor | Source: PE Export
+    // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetContextResolver@CD3D12Device@@UEAAJPEAPEAX@Z
     virtual long GetContextResolver(void * *);
     // Category: Accessor | Source: PDB Internal
@@ -100,7 +103,7 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?InsertImplicitSync@CD3D12Device@@UEAAJXZ
     virtual long InsertImplicitSync();
-    // Category: Accessor | Source: PE Export
+    // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsMaximumFrameLatencyReached@CD3D12Device@@UEAAHI@Z
     virtual int IsMaximumFrameLatencyReached(unsigned int);
     // Category: Accessor | Source: PDB Internal
@@ -115,9 +118,12 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?LogDroppedAPICallIfEnabled@CD3D12Device@@UEAAXW4DXGI_INTERNAL_MARKER_OP@@@Z
     virtual void LogDroppedAPICallIfEnabled(int);
-    // Category: Method | Source: PE Export
+    // Category: Method | Source: PDB Internal
     // Symbol: ?Map@CD3D12Device@@UEAAJPEAUIDXGIResource@@IPEAUDXGI_MAPPED_RECT@@I@Z
     virtual long Map(IDXGIResource *, unsigned int, DXGI_MAPPED_RECT *, unsigned int);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?MarkPresent@CD3D12Device@@QEAAXPEBUDXGI_PRESENTSURFACE@@IPEBU_D3DKMT_PRESENT@@@Z
+    void MarkPresent(DXGI_PRESENTSURFACE const *, unsigned int, _D3DKMT_PRESENT const *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?OpenFence@CD3D12Device@@UEAAJPEAXPEAPEAUIDXGIFenceInternal@@@Z
     virtual long OpenFence(void *, IDXGIFenceInternal * *);
@@ -133,10 +139,10 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?PresentExtended@CD3D12Device@@QEAAJPEBUDXGI_PRESENTSURFACE@@IPEAUIDXGIResource@@PEAXIIIPEAI@Z
     long PresentExtended(DXGI_PRESENTSURFACE const *, unsigned int, IDXGIResource *, void *, unsigned int, unsigned int, unsigned int, unsigned int *);
-    // Category: Method | Source: PE Export
+    // Category: Method | Source: PDB Internal
     // Symbol: ?PresentMultiplaneOverlay@CD3D12Device@@UEAAJPEAUIDXGIResource@@IPEBU_DXGI_PRESENT_MULTIPLANE_OVERLAY@@PEAX@Z
     virtual long PresentMultiplaneOverlay(IDXGIResource *, unsigned int, _DXGI_PRESENT_MULTIPLANE_OVERLAY const *, void *);
-    // Category: Method | Source: PE Export
+    // Category: Method | Source: PDB Internal
     // Symbol: ?QueryScanoutCaps@CD3D12Device@@UEAAJPEAUIDXGIResource@@IIIPEAW4DXGI_INTERNAL_SCANOUT_FLAGS@@@Z
     virtual long QueryScanoutCaps(IDXGIResource *, unsigned int, unsigned int, unsigned int, int *);
     // Category: Method | Source: PDB Internal
@@ -148,16 +154,16 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?ResolveSharedResource@CD3D12Device@@UEAAXPEAUIDXGIResource@@@Z
     virtual void ResolveSharedResource(IDXGIResource *);
-    // Category: Method | Source: PE Export
+    // Category: Method | Source: PDB Internal
     // Symbol: ?RotateResourceIdentities@CD3D12Device@@UEAAJPEAUIDXGIResource@@PEBQEAU2@I@Z
     virtual long RotateResourceIdentities(IDXGIResource *, IDXGIResource * const *, unsigned int);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?SetCurrentSwapchainBuffer@CD3D12Device@@QEAAXPEAUIDXGIResource@@@Z
     void SetCurrentSwapchainBuffer(IDXGIResource *);
-    // Category: Accessor | Source: PE Export
+    // Category: Accessor | Source: PDB Internal
     // Symbol: ?SetDisplayMode@CD3D12Device@@UEAAJPEAUIDXGIResource@@@Z
     virtual long SetDisplayMode(IDXGIResource *);
-    // Category: Accessor | Source: PE Export
+    // Category: Accessor | Source: PDB Internal
     // Symbol: ?SetHardwareProtection@CD3D12Device@@UEAAJPEAUIDXGIResource@@H@Z
     virtual long SetHardwareProtection(IDXGIResource *, int);
     // Category: Accessor | Source: PDB Internal
@@ -172,7 +178,7 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?Unmap@CD3D12Device@@UEAAXPEAUIDXGIResource@@I@Z
     virtual void Unmap(IDXGIResource *, unsigned int);
-    // Category: Method | Source: PE Export
+    // Category: Method | Source: PDB Internal
     // Symbol: ?ValidateGetDisplaySurfaceDataDest@CD3D12Device@@UEAAJPEAUIDXGIDebugProducer@@W4DXGI_GETDISPLAYSURFACEDATA_VERSION@@PEAUIDXGIResource@@@Z
     virtual long ValidateGetDisplaySurfaceDataDest(IDXGIDebugProducer *, int, IDXGIResource *);
     // Category: Method | Source: PDB Internal

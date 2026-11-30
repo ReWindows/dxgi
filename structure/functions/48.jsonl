@@ -1,9 +1,9 @@
 {"@id":"?EmulateDirtyRectPresentVistaBlt@CDXGISwapChain@@QEAAJPEBUtagRECT@@IPEAU2@PEBUSUBRESOURCE_BLT_MAP@@_K@Z","symbol_ids":["?EmulateDirtyRectPresentVistaBlt@CDXGISwapChain@@QEAAJPEBUtagRECT@@IPEAU2@PEBUSUBRESOURCE_BLT_MAP@@_K@Z"]}
 {"@id":"?GetContentProtection@CD3D12Device@@UEAA?AUDXGI_INTERNAL_CONTENT_PROTECTION@@XZ","symbol_ids":["?GetContentProtection@CD3D12Device@@UEAA?AUDXGI_INTERNAL_CONTENT_PROTECTION@@XZ"]}
-{"@id":"?Return_Win32@in1diag3@details@wil@@YAJPEAXIPEBDK@Z","symbol_ids":["?Return_Win32@in1diag3@details@wil@@YAJPEAXIPEBDK@Z"]}
 {"@id":"?WddmVersion@CDXGIBaseAdapter@@UEAA?AW4_QAI_DRIVERVERSION@@XZ","symbol_ids":["?WddmVersion@CDXGIBaseAdapter@@UEAA?AW4_QAI_DRIVERVERSION@@XZ"]}
 {"@id":"AslpFileGetChecksum$filt$0","symbol_ids":["AslpFileGetChecksum$filt$0"]}
 {"@id":"AslpPathWildcardAllocMatchNode","symbol_ids":["AslpPathWildcardAllocMatchNode"]}
+{"@id":"StringVPrintfWorkerW#1","symbol_ids":["StringVPrintfWorkerW"]}
 {"@id":"__imp_load_QueryDisplayConfig","symbol_ids":["__imp_load_QueryDisplayConfig"]}
 {"@id":"`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC1>'::`1'::dtor$1","symbol_ids":["`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC1>'::`1'::dtor$1"]}
 {"@id":"`CDXGISwapChain::EnsureChildDeviceInternal'::`1'::dtor$1","symbol_ids":["`CDXGISwapChain::EnsureChildDeviceInternal'::`1'::dtor$1"]}

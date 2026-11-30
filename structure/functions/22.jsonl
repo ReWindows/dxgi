@@ -1,9 +1,11 @@
+{"@id":"??$ReportFailure_Msg@$01@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@1PEAD@Z","symbol_ids":["??$ReportFailure_Msg@$01@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@1PEAD@Z"]}
+{"@id":"??1?$function@$$A6AXXZ@std@@QEAA@XZ","symbol_ids":["??1?$function@$$A6AXXZ@std@@QEAA@XZ"]}
 {"@id":"??4?$ComPtr@UIDCompositionDevice@@@WRL@Microsoft@@QEAAAEAV012@AEBV012@@Z","symbol_ids":["??4?$ComPtr@UIDCompositionDevice@@@WRL@Microsoft@@QEAAAEAV012@AEBV012@@Z","??4?$ComPtr@UIDCompositionVisual@@@WRL@Microsoft@@QEAAAEAV012@AEBV012@@Z"]}
 {"@id":"?CheckPresentDurationSupport@CDXGISwapChain@@UEAAJIPEAI0@Z","symbol_ids":["?CheckPresentDurationSupport@CDXGISwapChain@@UEAAJIPEAI0@Z","CDXGISwapChain::CheckPresentDurationSupport"]}
 {"@id":"?CreateInstance@?$CUseCountedObject@VCD3D12Resource@@@@SAXAEBUTConstructorArgs@CD3D12Resource@@PEAUILockOwner@@PEAX2AEBU_GUID@@PEAPEAX@Z","symbol_ids":["?CreateInstance@?$CUseCountedObject@VCD3D12Resource@@@@SAXAEBUTConstructorArgs@CD3D12Resource@@PEAUILockOwner@@PEAX2AEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?LogCreateSwapChainEvent@CDXGITelemetryHelper@@QEAAXPEAVCDXGIAdapter@@PEAUIUnknown@@PEBUDXGI_SWAP_CHAIN_DESC@@PEAPEAUIDXGISwapChain@@J@Z","symbol_ids":["?LogCreateSwapChainEvent@CDXGITelemetryHelper@@QEAAXPEAVCDXGIAdapter@@PEAUIUnknown@@PEBUDXGI_SWAP_CHAIN_DESC@@PEAPEAUIDXGISwapChain@@J@Z"]}
+{"@id":"?SetDisplayMode@CD3D12Device@@UEAAJPEAUIDXGIResource@@@Z","symbol_ids":["?SetDisplayMode@CD3D12Device@@UEAAJPEAUIDXGIResource@@@Z"]}
 {"@id":"?Unlock@CAtlModule@ATL@@UEAAJXZ","symbol_ids":["?Unlock@CAtlModule@ATL@@UEAAJXZ"]}
 {"@id":"ATL::`dynamic initializer for '_AtlBaseModule''","symbol_ids":["ATL::`dynamic initializer for '_AtlBaseModule''"]}
 {"@id":"AslpFileMappingGetFileKind$filt$0","symbol_ids":["AslpFileMappingGetFileKind$filt$0"]}
-{"@id":"SdbCheckForChildRuntimePlatform","symbol_ids":["SdbCheckForChildRuntimePlatform"]}
 {"@id":"`FullscreenWatchdogThreadWorker'::`1'::dtor$0","symbol_ids":["`FullscreenWatchdogThreadWorker'::`1'::dtor$0"]}

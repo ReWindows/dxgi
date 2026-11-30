@@ -146,6 +146,9 @@ public:
     // Symbol: ?IsGetDescCacheDirty@CDXGIOutput@@SA_NKKAEAUDXGI_OUTPUT_DESC1@@@Z
     static bool IsGetDescCacheDirty(unsigned long, unsigned long, DXGI_OUTPUT_DESC1&);
     // Category: Accessor | Source: PDB Internal
+    // Symbol: ?IsHdrEnabled@CDXGIOutput@@QEAA_NXZ
+    bool IsHdrEnabled();
+    // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsIndependentFlipSupported@CDXGIOutput@@UEAAHXZ
     virtual int IsIndependentFlipSupported();
     // Category: Accessor | Source: PDB Internal
@@ -160,6 +163,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?OverwriteRef@CDXGIOutput@@QEAAXPEAVCDXGIAdapter@@@Z
     void OverwriteRef(CDXGIAdapter *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?PreferPhysicallyContiguous@CDXGIOutput@@QEAA_NXZ
+    bool PreferPhysicallyContiguous();
     // Category: Method | Source: PDB Internal
     // Symbol: ?ReleaseOwnership@CDXGIOutput@@UEAAXXZ
     virtual void ReleaseOwnership();
@@ -205,20 +211,14 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?_GetEntries@CDXGIOutput@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ
     static ::ATL::_ATL_INTMAP_ENTRY const * _GetEntries();
-    // Category: Dtor | Source: PDB Internal
-    // Symbol: ??1CDXGIOutput@@QEAA@XZ
-    ~CDXGIOutput();
 protected:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?SetGamma@CDXGIOutput@@IEAAJI@Z
     long SetGamma(unsigned int);
 private:
     // Category: Accessor | Source: PDB Internal
-    // Symbol: ?GetDescImpl@CDXGIOutput@@AEAAJAEAY0CA@$$CBGPEAUDXGI_OUTPUT_DESC1@@@Z
-    long GetDescImpl(unsigned short const (&)[32], DXGI_OUTPUT_DESC1*);
-    // Category: Accessor | Source: PDB Internal
-    // Symbol: ?GetDescImplFromGDI@CDXGIOutput@@AEAAXAEAY0CA@$$CBGPEAUDXGI_OUTPUT_DESC1@@@Z
-    void GetDescImplFromGDI(unsigned short const (&)[32], DXGI_OUTPUT_DESC1*);
+    // Symbol: ?GetActivePathAndMode@CDXGIOutput@@AEAAJAEAUDISPLAYCONFIG_PATH_INFO@@AEAUDISPLAYCONFIG_MODE_INFO@@@Z
+    long GetActivePathAndMode(DISPLAYCONFIG_PATH_INFO &, DISPLAYCONFIG_MODE_INFO &);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetDisplaySurfaceDataCore@CDXGIOutput@@AEAAJW4DXGI_GETDISPLAYSURFACEDATA_VERSION@@IPEAUIDXGIResource@@@Z
     long GetDisplaySurfaceDataCore(int, unsigned int, IDXGIResource *);

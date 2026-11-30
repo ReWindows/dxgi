@@ -1,15 +1,12 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 21 member(s).
+// Reconstructed from dxgi.dll by Windissect. 20 member(s).
 class CDXGIBaseAdapter {
 public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?FillOutThunks@CDXGIBaseAdapter@@QEBA?AUDXGI_THUNKS_WIN9@@W4DXGI_THUNKS_VERSION@@@Z
     DXGI_THUNKS_WIN9 FillOutThunks(int) const;
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?FinalRelease@CDXGIBaseAdapter@@QEAAXXZ
-    void FinalRelease();
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetAdapterCapabilities@CDXGIBaseAdapter@@UEAAXPEAUDXGI_ADAPTER_CAPABILITIES@@@Z
     virtual void GetAdapterCapabilities(DXGI_ADAPTER_CAPABILITIES *);

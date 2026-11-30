@@ -1,11 +1,10 @@
-{"@id":"?AddRef@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WBA@EAAKXZ","symbol_ids":["?AddRef@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WBA@EAAKXZ","?AddRef@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WBA@EAAKXZ"]}
+{"@id":"??1?$CUseCountedObjectRootEx@UILockOwner@@@@QEAA@XZ","symbol_ids":["??1?$CUseCountedObjectRootEx@UILockOwner@@@@QEAA@XZ","??1CDXGIEnumeratedMode@@QEAA@XZ","??1CDXGIModeDesc@@QEAA@XZ","??1SGuid@@QEAA@XZ","??1SRWLock@Wrappers@WRL@Microsoft@@QEAA@XZ"]}
+{"@id":"?AddRef@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WBA@EAAKXZ","symbol_ids":["?AddRef@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WBA@EAAKXZ"]}
 {"@id":"?CloseAndSubmitCommandList@CD3D12Device@@AEAAXIW4QueueType@1@@Z","symbol_ids":["?CloseAndSubmitCommandList@CD3D12Device@@AEAAXIW4QueueType@1@@Z"]}
 {"@id":"?ConvertNTStatusToHResult@CDXGIOutputDuplication@@AEAAJJ@Z","symbol_ids":["?ConvertNTStatusToHResult@CDXGIOutputDuplication@@AEAAJJ@Z"]}
 {"@id":"?GetParent@CDXGIBaseAdapter@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?GetParent@CDXGIBaseAdapter@@UEAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?Release@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WGI@EAAKXZ","symbol_ids":["?Release@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WGI@EAAKXZ"]}
-{"@id":"?__private_ReportVariantDisabled@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_2DListQueries@@@details@wil@@QEAA_NW4Variant_DXGI_2DListQueries@@W4VariantReportingKind@3@@Z","symbol_ids":["?__private_ReportVariantDisabled@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_2DListQueries@@@details@wil@@QEAA_NW4Variant_DXGI_2DListQueries@@W4VariantReportingKind@3@@Z"]}
 {"@id":"AslGuidToString","symbol_ids":["AslGuidToString"]}
 {"@id":"McTemplateU0p_EtwEventWriteTransfer","symbol_ids":["McTemplateU0p_EtwEventWriteTransfer"]}
-{"@id":"`CDXGIOutputDuplication::AcquireNextFrame'::`1'::catch$24","symbol_ids":["`CDXGIOutputDuplication::AcquireNextFrame'::`1'::catch$24"]}
 {"@id":"``eh vector destructor iterator''::`1'::fin$0","symbol_ids":["``eh vector destructor iterator''::`1'::fin$0"]}
 {"@id":"std::_Remove_if<CDXGIEnumeratedMode *,<lambda_bec204ad8990658612c367a265bb9869> >","symbol_ids":["std::_Remove_if<CDXGIEnumeratedMode *,<lambda_bec204ad8990658612c367a265bb9869> >"]}

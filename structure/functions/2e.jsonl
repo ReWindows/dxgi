@@ -1,12 +1,15 @@
 {"@id":"??1?$lock_guard@Vmutex@std@@@std@@QEAA@XZ","symbol_ids":["??1?$lock_guard@Vmutex@std@@@std@@QEAA@XZ"]}
 {"@id":"?Combine@AutoHRGN@@QEAAHPEAUHRGN__@@H@Z","symbol_ids":["?Combine@AutoHRGN@@QEAAHPEAUHRGN__@@H@Z"]}
+{"@id":"?IsWarpForced@@YA_NXZ","symbol_ids":["?IsWarpForced@@YA_NXZ","IsWarpForced"]}
 {"@id":"?Return_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z","symbol_ids":["?Return_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z"]}
 {"@id":"?Unmap@CSourceBitsExistingDXGISurface@@UEAAXXZ","symbol_ids":["?Unmap@CSourceBitsExistingDXGISurface@@UEAAXXZ"]}
 {"@id":"?UnregisterStereoStatusWinRTDisplayPropertiesCB@CDXGIFactory@@UEAAXXZ","symbol_ids":["?UnregisterStereoStatusWinRTDisplayPropertiesCB@CDXGIFactory@@UEAAXXZ"]}
 {"@id":"?WaitForFence@CD3D12Device@@UEAAJPEAUIDXGIFenceInternal@@_KI@Z","symbol_ids":["?WaitForFence@CD3D12Device@@UEAAJPEAUIDXGIFenceInternal@@_KI@Z"]}
 {"@id":"SdbGetBinaryTagData","symbol_ids":["SdbGetBinaryTagData"]}
 {"@id":"__imp_load_GetWindowCompositionAttribute","symbol_ids":["__imp_load_GetWindowCompositionAttribute"]}
+{"@id":"`CDXGISwapChain::CreateBuffers'::`1'::dtor$1","symbol_ids":["`CDXGISwapChain::CreateBuffers'::`1'::dtor$1"]}
 {"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGIIndirectSwapChain>::SetPrivateDataHelper'::`1'::dtor$7","symbol_ids":["`CDXGIUseCountedObjectImpl<ILockOwner,IDXGIIndirectSwapChain>::SetPrivateDataHelper'::`1'::dtor$7"]}
+{"@id":"`CHDRConverterDx12::Initialize'::`1'::catch$30","symbol_ids":["`CHDRConverterDx12::Initialize'::`1'::catch$30"]}
 {"@id":"`dynamic initializer for 'g_DXGKernel''","symbol_ids":["`dynamic initializer for 'g_DXGKernel''"]}
 {"@id":"`std::_Uninit_def_fill_n<DISPLAYCONFIG_PATH_INFO *,unsigned __int64,std::allocator<DISPLAYCONFIG_PATH_INFO>,DISPLAYCONFIG_PATH_INFO>'::`1'::catch$0","symbol_ids":["`std::_Uninit_def_fill_n<DISPLAYCONFIG_PATH_INFO *,unsigned __int64,std::allocator<DISPLAYCONFIG_PATH_INFO>,DISPLAYCONFIG_PATH_INFO>'::`1'::catch$0"]}
 {"@id":"memcmp","symbol_ids":["memcmp"]}

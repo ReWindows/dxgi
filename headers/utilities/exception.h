@@ -1,9 +1,12 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 4 member(s).
+// Reconstructed from dxgi.dll by Windissect. 5 member(s).
 class exception {
 public:
+    // Category: Ctor | Source: PDB Internal
+    // Symbol: ??0exception@@QEAA@XZ
+    exception();
     // Category: Ctor | Source: PDB Internal
     // Symbol: ??0exception@@QEAA@AEBV0@@Z
     exception(exception const &);

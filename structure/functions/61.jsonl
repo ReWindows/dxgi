@@ -1,13 +1,13 @@
 {"@id":"?<lambda_invoker_cdecl>@<lambda_1ad7ecfab602a777ecf020873216a663>@@CAXPEAX@Z","symbol_ids":["?<lambda_invoker_cdecl>@<lambda_1ad7ecfab602a777ecf020873216a663>@@CAXPEAX@Z"]}
 {"@id":"??$StretchScanline@$0BI@$0FJ@@@YAXPEAEII0II@Z","symbol_ids":["??$StretchScanline@$0BI@$0FJ@@@YAXPEAEII0II@Z"]}
 {"@id":"??0CDXGIFactory@@QEAA@XZ","symbol_ids":["??0CDXGIFactory@@QEAA@XZ"]}
+{"@id":"??1CSourceBitsDIBSection@@UEAA@XZ","symbol_ids":["??1CSourceBitsDIBSection@@UEAA@XZ"]}
 {"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$Implements@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$ITypedEventHandler@PEAVCompositorController@Core@Composition@UI@Windows@@PEAUIInspectable@@@Foundation@Windows@@VFtmBase@23@@23@@Details@WRL@Microsoft@@W7EAAKXZ","symbol_ids":["?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$Implements@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$ITypedEventHandler@PEAVCompositorController@Core@Composition@UI@Windows@@PEAUIInspectable@@@Foundation@Windows@@VFtmBase@23@@23@@Details@WRL@Microsoft@@W7EAAKXZ"]}
 {"@id":"?ETWRundown@CLazyModule@@QEAAXXZ","symbol_ids":["?ETWRundown@CLazyModule@@QEAAXXZ"]}
 {"@id":"?GetContextAndNotifyFailure@ThreadFailureCallbackHolder@details@wil@@SAXPEAUFailureInfo@3@PEAD_K@Z","symbol_ids":["?GetContextAndNotifyFailure@ThreadFailureCallbackHolder@details@wil@@SAXPEAUFailureInfo@3@PEAD_K@Z"]}
-{"@id":"?LogResizeBuffers@CDXGITelemetryHelper@@QEAAXAEBU_LUID@@IIIIIW4DXGI_FORMAT@@11IJ@Z","symbol_ids":["?LogResizeBuffers@CDXGITelemetryHelper@@QEAAXAEBU_LUID@@IIIIIW4DXGI_FORMAT@@11IJ@Z","CDXGITelemetryHelper::LogResizeBuffers"]}
+{"@id":"?LogHybridScanOutInfo@CDXGITelemetryHelper@@QEAAXAEBU_LUID@@AEBUHybridScanOutTelemetryInfo@@@Z","symbol_ids":["?LogHybridScanOutInfo@CDXGITelemetryHelper@@QEAAXAEBU_LUID@@AEBUHybridScanOutTelemetryInfo@@@Z"]}
 {"@id":"?ReleaseLock@?$CLockedIndirectFactoryChild@VCDXGIOutput@@@@UEAAXXZ","symbol_ids":["?ReleaseLock@?$CLockedIndirectFactoryChild@VCDXGIOutput@@@@UEAAXXZ"]}
 {"@id":"?_Reserve@?$vector@UCallbackRecord@CDestructionNotifier@@V?$allocator@UCallbackRecord@CDestructionNotifier@@@std@@@std@@IEAAX_K@Z","symbol_ids":["?_Reserve@?$vector@UCallbackRecord@CDestructionNotifier@@V?$allocator@UCallbackRecord@CDestructionNotifier@@@std@@@std@@IEAAX_K@Z"]}
 {"@id":"AslStringDuplicate","symbol_ids":["AslStringDuplicate"]}
 {"@id":"_XcptFilter","symbol_ids":["_XcptFilter"]}
-{"@id":"`RetrieveKMTHandle'::`1'::dtor$1","symbol_ids":["`RetrieveKMTHandle'::`1'::dtor$1"]}
 {"@id":"`dynamic atexit destructor for 'g_CompatStringCache''","symbol_ids":["`dynamic atexit destructor for 'g_CompatStringCache''"]}

@@ -6,6 +6,8 @@
 {"@id":"AslUnicodeStringFree","symbol_ids":["AslUnicodeStringFree"]}
 {"@id":"AslpFileGetClrVersionAttribute","symbol_ids":["AslpFileGetClrVersionAttribute"]}
 {"@id":"AslpFileQuery16BitDescription","symbol_ids":["AslpFileQuery16BitDescription"]}
+{"@id":"`CDXGIFactory::EnumOutputByLuid'::`1'::catch$6","symbol_ids":["`CDXGIFactory::EnumOutputByLuid'::`1'::catch$6"]}
 {"@id":"`CDXGISwapChain::ScenarioResizeTarget'::`1'::catch$19","symbol_ids":["`CDXGISwapChain::ScenarioResizeTarget'::`1'::catch$19"]}
+{"@id":"`CDriverBlockList::IsAdapterBlocked'::`1'::catch$4","symbol_ids":["`CDriverBlockList::IsAdapterBlocked'::`1'::catch$4"]}
 {"@id":"`CLazyModule::CLazyModule'::`1'::dtor$6","symbol_ids":["`CLazyModule::CLazyModule'::`1'::dtor$6"]}
 {"@id":"`CLazyModule::DCompositionInfo::UpdateComposition'::`1'::dtor$5","symbol_ids":["`CLazyModule::DCompositionInfo::UpdateComposition'::`1'::dtor$5"]}

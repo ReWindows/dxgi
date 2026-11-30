@@ -13,7 +13,7 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?CreateSharedHandleInternal@CD3D12Resource@@UEAAJPEBU_SECURITY_ATTRIBUTES@@KPEBGPEAPEAX@Z
     virtual long CreateSharedHandleInternal(_SECURITY_ATTRIBUTES const *, unsigned long, unsigned short const *, void * *);
-    // Category: Method | Source: PE Export
+    // Category: Method | Source: PDB Internal
     // Symbol: ?CreateSubresourceSurface@CD3D12Resource@@UEAAJIPEAPEAUIDXGISurface2@@@Z
     virtual long CreateSubresourceSurface(unsigned int, IDXGISurface2* *);
     // Category: Accessor | Source: PDB Internal
@@ -31,7 +31,7 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetParent@CD3D12Resource@@UEAAJAEBU_GUID@@PEAPEAX@Z
     virtual long GetParent(_GUID const &, void * *);
-    // Category: Accessor | Source: PE Export
+    // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetPrimaryDesc@CD3D12Resource@@UEAAJPEAXPEA_K@Z
     virtual long GetPrimaryDesc(void *, uint64_t *);
     // Category: Accessor | Source: PDB Internal
@@ -40,19 +40,19 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetSharedHandle@CD3D12Resource@@UEAAJPEAPEAX@Z
     virtual long GetSharedHandle(void * *);
-    // Category: Accessor | Source: PE Export
+    // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetSharedHandleInternal@CD3D12Resource@@UEAAPEAXXZ
     virtual void * GetSharedHandleInternal();
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetUsage@CD3D12Resource@@UEAAJPEAI@Z
     virtual long GetUsage(unsigned int *);
-    // Category: Accessor | Source: PE Export
+    // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsDCOutstanding@CD3D12Resource@@UEAAHXZ
     virtual int IsDCOutstanding();
-    // Category: Method | Source: PE Export
+    // Category: Method | Source: PDB Internal
     // Symbol: ?Map@CD3D12Resource@@UEAAJPEAUDXGI_MAPPED_RECT@@I@Z
     virtual long Map(DXGI_MAPPED_RECT *, unsigned int);
-    // Category: Accessor | Source: PE Export
+    // Category: Accessor | Source: PDB Internal
     // Symbol: ?SetEvictionPriority@CD3D12Resource@@UEAAJI@Z
     virtual long SetEvictionPriority(unsigned int);
     // Category: Accessor | Source: PDB Internal
@@ -61,7 +61,7 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?SetPrivateDataInterface@CD3D12Resource@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z
     virtual long SetPrivateDataInterface(_GUID const &, IUnknown const *);
-    // Category: Accessor | Source: PE Export
+    // Category: Accessor | Source: PDB Internal
     // Symbol: ?SetSwapChainInternal@CD3D12Resource@@UEAAJPEAUIDXGISwapChainInternal@@@Z
     virtual long SetSwapChainInternal(IDXGISwapChainInternal *);
     // Category: Method | Source: PDB Internal
@@ -70,7 +70,7 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?UCEstablishCyclicReferences@CD3D12Resource@@UEAAXXZ
     virtual void UCEstablishCyclicReferences();
-    // Category: Method | Source: PE Export
+    // Category: Method | Source: PDB Internal
     // Symbol: ?Unmap@CD3D12Resource@@UEAAJXZ
     virtual long Unmap();
     // Category: Dtor | Source: PDB Internal

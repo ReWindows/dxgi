@@ -28,7 +28,7 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetContainingOutput@CDXGISwapChainDWMLegacy@@UEAAJPEAPEAUIDXGIOutput@@@Z
     virtual long GetContainingOutput(IDXGIOutput * *);
-    // Category: Accessor | Source: PE Export
+    // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetCurrentBackBufferIndex@CDXGISwapChainDWMLegacy@@UEAAIXZ
     virtual unsigned int GetCurrentBackBufferIndex();
     // Category: Accessor | Source: PDB Internal
@@ -95,8 +95,8 @@ public:
     // Symbol: ?SetPrivateDataInterface@CDXGISwapChainDWMLegacy@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z
     virtual long SetPrivateDataInterface(_GUID const &, IUnknown const *);
     // Category: Accessor | Source: PDB Internal
-    // Symbol: ?SetPrivateFrameDuration@CDXGISwapChainDWMLegacy@@UEAAJI@Z
-    virtual long SetPrivateFrameDuration(unsigned int);
+    // Symbol: ?SetPrivateFrameDuration@CDXGISwapChainDWMLegacy@@UEAAJII@Z
+    virtual long SetPrivateFrameDuration(unsigned int, unsigned int);
     // Category: Method | Source: PDB Internal
     // Symbol: ?SwapBuffers@CDXGISwapChainDWMLegacy@@UEAAJII@Z
     virtual long SwapBuffers(unsigned int, unsigned int);

@@ -5,9 +5,9 @@
 class CTelemetryHelper {
 public:
     // Category: Method | Source: PDB Internal
-    // Symbol: ?NotifyPerformanceMonitor@CTelemetryHelper@@QEAAXIU_LUID@@@Z
-    void NotifyPerformanceMonitor(unsigned int, _LUID);
-    // Category: Method | Source: PDB Internal
     // Symbol: ?Register@CTelemetryHelper@@UEAAJXZ
     virtual long Register();
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?UnRegister@CTelemetryHelper@@UEAAXXZ
+    virtual void UnRegister();
 };

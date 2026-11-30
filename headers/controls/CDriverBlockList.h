@@ -1,12 +1,9 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 7 member(s).
+// Reconstructed from dxgi.dll by Windissect. 6 member(s).
 class CDriverBlockList {
 public:
-    // Category: Ctor | Source: PDB Internal
-    // Symbol: ??0CDriverBlockList@@QEAA@XZ
-    CDriverBlockList();
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsAdapterBlocked@CDriverBlockList@@QEAA_NAEBUSAdapterDesc@@PEAPEAX@Z
     bool IsAdapterBlocked(SAdapterDesc const &, void * *);

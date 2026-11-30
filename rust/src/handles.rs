@@ -11,6 +11,9 @@ pub struct ATL_CAtlBaseModule { _opaque: [u8; 0] }
 pub struct ATL_CAtlComModule { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct ATL_CAtlDllModuleT_class_CModule { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct ATL_CAtlModule { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -35,13 +38,7 @@ pub struct ATL_CComCritSecLock_class_ATL__CComCriticalSection { _opaque: [u8; 0]
 pub struct ATL_CComCriticalSection { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct ATL_CComMultiThreadModelNoCS { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct ATL_CComObjectRootBase { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct ATL_CComObjectRootEx_class_ATL__CComMultiThreadModelNoCS { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct ATL_CComObject_class_CDXGIAdapter { _opaque: [u8; 0] }
@@ -65,25 +62,229 @@ pub struct ATL_CComObject_class_CDXGIOutputDuplication { _opaque: [u8; 0] }
 pub struct ATL_CComPtrBase_class_CDXGIAdapter { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct ATL_CComPtrBase_class_CDXGIBaseAdapter { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct ATL_CComPtrBase_class_CDXGIFactory { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct ATL_CComPtrBase_class_CDXGIIndirectSwapChain { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct ATL_CComPtrBase_class_CDXGIOutput { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct ATL_CComPtrBase_class_IWarpPrivateAPI { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct ATL_CComPtrBase_struct_ID3D10Blob { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct ATL_CComPtrBase_struct_ID3D11Buffer { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct ATL_CComPtrBase_struct_ID3D11Device { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct ATL_CComPtrBase_struct_ID3D11Device1 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct ATL_CComPtrBase_struct_ID3D11DeviceContext { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct ATL_CComPtrBase_struct_ID3D11DeviceContext1 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct ATL_CComPtrBase_struct_ID3D11Fence { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct ATL_CComPtrBase_struct_ID3D11InputLayout { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct ATL_CComPtrBase_struct_ID3D11On12ResourceInternal { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct ATL_CComPtrBase_struct_ID3D11PixelShader { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct ATL_CComPtrBase_struct_ID3D11Query { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct ATL_CComPtrBase_struct_ID3D11RenderTargetView { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct ATL_CComPtrBase_struct_ID3D11Resource { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct ATL_CComPtrBase_struct_ID3D11SamplerState { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct ATL_CComPtrBase_struct_ID3D11ShaderResourceView { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct ATL_CComPtrBase_struct_ID3D11Texture2D { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct ATL_CComPtrBase_struct_ID3D11Texture3D { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct ATL_CComPtrBase_struct_ID3D11VertexShader { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct ATL_CComPtrBase_struct_ID3D12CommandAllocator { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct ATL_CComPtrBase_struct_ID3D12CommandListPresent_RS5 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct ATL_CComPtrBase_struct_ID3D12CommandQueue { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct ATL_CComPtrBase_struct_ID3D12CommandQueuePresent_RS5 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct ATL_CComPtrBase_struct_ID3D12CompatibilityDevice { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct ATL_CComPtrBase_struct_ID3D12DebugDeviceInternal { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct ATL_CComPtrBase_struct_ID3D12DescriptorHeap { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct ATL_CComPtrBase_struct_ID3D12Device { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct ATL_CComPtrBase_struct_ID3D12Device4 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct ATL_CComPtrBase_struct_ID3D12Device5 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct ATL_CComPtrBase_struct_ID3D12DeviceChild { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct ATL_CComPtrBase_struct_ID3D12DeviceDriverDetails_RS5 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct ATL_CComPtrBase_struct_ID3D12Fence { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct ATL_CComPtrBase_struct_ID3D12GraphicsCommandList { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct ATL_CComPtrBase_struct_ID3D12LifetimeTracker { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct ATL_CComPtrBase_struct_ID3D12Object { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct ATL_CComPtrBase_struct_ID3D12PipelineState { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct ATL_CComPtrBase_struct_ID3D12Resource { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct ATL_CComPtrBase_struct_ID3D12RootSignature { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct ATL_CComPtrBase_struct_ID3D12SharingContract { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct ATL_CComPtrBase_struct_ID3DDeviceContextState { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct ATL_CComPtrBase_struct_IDXGIAdapter { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct ATL_CComPtrBase_struct_IDXGIAdapter1 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct ATL_CComPtrBase_struct_IDXGIAdapterInternal2 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct ATL_CComPtrBase_struct_IDXGIDevice { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct ATL_CComPtrBase_struct_IDXGIDevice1 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct ATL_CComPtrBase_struct_IDXGIDevice2 { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct ATL_CComPtrBase_struct_IDXGIDeviceInternal3 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct ATL_CComPtrBase_struct_IDXGIFactory { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct ATL_CComPtrBase_struct_IDXGIFactory1 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct ATL_CComPtrBase_struct_IDXGIFenceInternal { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct ATL_CComPtrBase_struct_IDXGIIndirectSwapChain { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct ATL_CComPtrBase_struct_IDXGIKeyedMutex { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct ATL_CComPtrBase_struct_IDXGILightweightDevice { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct ATL_CComPtrBase_struct_IDXGIObject { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct ATL_CComPtrBase_struct_IDXGIOutput { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct ATL_CComPtrBase_struct_IDXGIOutputDuplication { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct ATL_CComPtrBase_struct_IDXGIResource { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct ATL_CComPtrBase_struct_IDXGIResource1 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct ATL_CComPtrBase_struct_IDXGIResourceInternal { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct ATL_CComPtrBase_struct_IDXGIResourceInternal2 { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct ATL_CComPtrBase_struct_IDXGISurface { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct ATL_CComPtrBase_struct_IDXGISurface2 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct ATL_CComPtrBase_struct_IDXGISwapChain { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct ATL_CComPtrBase_struct_IDXGISwapChainDWM1 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct ATL_CComPtrBase_struct_IEmulatedFullScreenManager { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct ATL_CComPtrBase_struct_ILockOwner { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct ATL_CComPtrBase_struct_IServiceProvider { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct ATL_CComPtrBase_struct_ISwapChainBufferConverter { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct ATL_CComPtrBase_struct_IUnknown { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct ATL_CComPtrBase_struct_IUseCounted { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct ATL_CComPtrBase_struct_IUseCounted2 { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct ATL_CComPtr_class_CD3D12Device { _opaque: [u8; 0] }
@@ -102,6 +303,9 @@ pub struct ATL_CComPtr_class_IWarpPrivateAPI { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct ATL_CComPtr_struct_ID3D11Device { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct ATL_CComPtr_struct_ID3D11Fence { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct ATL_CComPtr_struct_ID3D11On12ResourceInternal { _opaque: [u8; 0] }
@@ -302,6 +506,9 @@ pub struct CD3D12Fence { _opaque: [u8; 0] }
 pub struct CD3D12Resource { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct CD3DX12_BLEND_DESC { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct CDDI_PRIMARY_DESC { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -398,6 +605,9 @@ pub struct CDXGISwapChainDWMLegacy { _opaque: [u8; 0] }
 pub struct CDXGISwapChainWrapper { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct CDXGISwapChain_BufferConverterInfo { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct CDXGISwapChain_CCreateFullscreenSentinel { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -443,6 +653,12 @@ pub struct CDestructionNotifier { _opaque: [u8; 0] }
 pub struct CDriverBlockList { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct CDxgiEtwProfilePair { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct CETWEvent_CreateDXGIFactory { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct CETWEvent_IDXGIAdapter_CheckInterfaceSupport { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -450,9 +666,6 @@ pub struct CETWEvent_IDXGIFactory_CreateSoftwareAdapter { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct CETWEvent_IDXGIFactory_CreateSwapChain { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct CETWEvent_IDXGIFactory_EnumAdapters { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct CETWEvent_IDXGIFactory_GetWindowAssociation { _opaque: [u8; 0] }
@@ -500,6 +713,9 @@ pub struct CETWEvent_IDXGISwapChain_GetDesc { _opaque: [u8; 0] }
 pub struct CETWEvent_IDXGISwapChain_GetFrameStatistics { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct CETWEvent_IDXGISwapChain_GetFullscreenState { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct CETWEvent_IDXGISwapChain_ResizeBuffers { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -510,6 +726,18 @@ pub struct CETWEvent_IDXGISwapChain_SetFullscreenState { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct CFlipPresentToDWM_struct_CDXGISwapChainWrapper { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct CHDRConverter { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct CHDRConverterDx11 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct CHDRConverterDx12 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct CHDRConverterImpl { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct CLazyModule { _opaque: [u8; 0] }
@@ -572,6 +800,9 @@ pub struct CMTUseCountedObject_class_CDXGISwapChainDWMClass_class_CDXGISwapChain
 pub struct CModule { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct CPaperWhiteBrightnessListener { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct CPrivateData { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -579,9 +810,6 @@ pub struct CPublicUseCountWatcher { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct CRegistryWatcher { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct CRotateBackBufferIdentities_struct_CDXGISwapChainWrapper { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct CSRWLock_CWriterLock { _opaque: [u8; 0] }
@@ -680,16 +908,7 @@ pub struct DXGIContractHr_class_DXGIContract_class_Valid_0___class_Valid__214702
 pub struct DXGIContractHr_class_DXGIContract_class_Valid_0___class_Valid__2147024882___class_Valid__2005270527___class_Valid__2005270524___class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp___class_DXGIContractHrBase { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct DXGIContract_class_Valid_0___class_Valid__2005270527___class_Valid__2147024809___class_Valid_142213121___class_Valid_142213129___class_Valid_142213125___class_Valid_142213127___class_Valid__2005270523___class_Valid__2005270486___class_Valid__2147024882___class_Valid__2005532292___class_Valid__2005270524___class_Valid__2005270494___class_Valid__2005270518___class_Valid_142213130___class_Valid_142213167___class_NoOp__class_NoOp__class_NoOp__class_NoOp { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct DXGILogMarkerHelper { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct DirectXDatabaseHelperLogging { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct DirectXDatabaseHelperTelemetry { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct EnumAdapterByGpuPreferenceInfo { _opaque: [u8; 0] }
@@ -699,6 +918,9 @@ pub struct FullscreenPresentInfo { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct GDI_THUNKS { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct GPMHelper { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct GameConfigStore { _opaque: [u8; 0] }
@@ -800,6 +1022,9 @@ pub struct Microsoft_WRL_DelegateTraits__1 { _opaque: [u8; 0] }
 pub struct Microsoft_WRL_Details { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct Microsoft_WRL_Details_RuntimeClassBaseT_2 { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct Microsoft_WRL_Details_RuntimeClassImpl_struct_Microsoft__WRL__RuntimeClassFlags_2___1__0__0__struct_Microsoft__WRL__Implements_struct_Microsoft__WRL__RuntimeClassFlags_2___struct_Windows__Foundation__ITypedEventHandler_class_Windows__UI__Composition__Core__CompositorController____struct_IInspectable_____class_Microsoft__WRL__FtmBase { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -809,7 +1034,10 @@ pub struct Microsoft_WRL_FtmBase { _opaque: [u8; 0] }
 pub struct Microsoft_WRL_RuntimeClass_struct_Microsoft__WRL__RuntimeClassFlags_2___struct_Microsoft__WRL__Implements_struct_Microsoft__WRL__RuntimeClassFlags_2___struct_Windows__Foundation__ITypedEventHandler_class_Windows__UI__Composition__Core__CompositorController____struct_IInspectable_____class_Microsoft__WRL__FtmBase { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct Microsoft_WRL_Wrappers_HStringReference { _opaque: [u8; 0] }
+pub struct Microsoft_WRL_Wrappers_Details_SyncLockExclusive { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct Microsoft_WRL_Wrappers_SRWLock { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct NotificationRegistry { _opaque: [u8; 0] }
@@ -827,16 +1055,22 @@ pub struct OcclusionModuleData { _opaque: [u8; 0] }
 pub struct OutputEnumerator { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct PerAppUserSettingsHelper { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct PerAppUserSettingsHelper_AutoString { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct ProxyWindow { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct RtlNameValueArray { _opaque: [u8; 0] }
+pub struct RenderPassDx11_CRenderPassQuad { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct RenderPassDx12_C3DLutBuilderDx12 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct RenderPassDx12_CGrfxPipelineState { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct RenderPassDx12_CRenderPassQuad { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct RenderPassDx12_WaitableFence { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct SAdapterDesc { _opaque: [u8; 0] }
@@ -855,9 +1089,6 @@ pub struct SafeHANDLE { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct ScopedD3D12InternalDeviceChildCreation { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct SdbHelper { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct StereoFactoryData { _opaque: [u8; 0] }
@@ -899,7 +1130,7 @@ pub struct exception { _opaque: [u8; 0] }
 pub struct float16 { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct lambda_0ae89f7ca77040da3af7dd229dfecfb4 { _opaque: [u8; 0] }
+pub struct lambda_0374aa0a5d1201b2358c6bce99369c58 { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct lambda_152aa9d2a3a0648fa2fa7fcef514b376 { _opaque: [u8; 0] }
@@ -908,13 +1139,19 @@ pub struct lambda_152aa9d2a3a0648fa2fa7fcef514b376 { _opaque: [u8; 0] }
 pub struct lambda_1ad7ecfab602a777ecf020873216a663 { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct lambda_5986ec43f0e105ef3c40cdb4e3b8b8d4 { _opaque: [u8; 0] }
+pub struct lambda_4146d786afcd68c5de756375352707a8 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct lambda_5035b992506f4af81a770c5842624510 { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct lambda_aa194dc0bf891154933407eb98fb868a { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct lambda_c7842ee9efe6d7aec247569422dc4ef7 { _opaque: [u8; 0] }
+pub struct lambda_d51448ba32f8ef42e59400edd4566183 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct lambda_d93655bd33d44513d4ad201382c30aa7 { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct lambda_fee8cea507d2413a58be13acfb66740a { _opaque: [u8; 0] }

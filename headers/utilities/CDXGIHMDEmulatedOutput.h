@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 8 member(s).
+// Reconstructed from dxgi.dll by Windissect. 7 member(s).
 class CDXGIHMDEmulatedOutput {
 public:
     // Category: Method | Source: PDB Internal
@@ -22,10 +22,7 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetHMonitor@CDXGIHMDEmulatedOutput@@UEAAPEAUHMONITOR__@@XZ
     virtual HMONITOR__* GetHMonitor();
-    // Category: Method | Source: PE Export
+    // Category: Method | Source: PDB Internal
     // Symbol: ?SupportsOverlays@CDXGIHMDEmulatedOutput@@UEAAHXZ
     virtual int SupportsOverlays();
-    // Category: Dtor | Source: PDB Internal
-    // Symbol: ??1CDXGIHMDEmulatedOutput@@QEAA@XZ
-    ~CDXGIHMDEmulatedOutput();
 };

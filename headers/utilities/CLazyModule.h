@@ -29,11 +29,11 @@ public:
     // Symbol: ?IsWinComp@CLazyModule@@QEAA_NPEAUIUnknown@@@Z
     bool IsWinComp(IUnknown *);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?RemoveGlobalDCompositionInfo@CLazyModule@@QEAAXPEAUHWND__@@PEAUIUnknown@@_N@Z
-    void RemoveGlobalDCompositionInfo(HWND__*, IUnknown *, bool);
+    // Symbol: ?RemoveGlobalDCompositionInfo@CLazyModule@@QEAAXPEBVCDXGISwapChain@@@Z
+    void RemoveGlobalDCompositionInfo(CDXGISwapChain const *);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?UpdateGlobalDCompositionInfo@CLazyModule@@QEAAXPEAUHWND__@@PEAUIUnknown@@_N1@Z
-    void UpdateGlobalDCompositionInfo(HWND__*, IUnknown *, bool, IUnknown *);
+    // Symbol: ?UpdateGlobalDCompositionInfo@CLazyModule@@QEAAXPEBVCDXGISwapChain@@@Z
+    void UpdateGlobalDCompositionInfo(CDXGISwapChain const *);
     // Category: Dtor | Source: PDB Internal
     // Symbol: ??1CLazyModule@@QEAA@XZ
     ~CLazyModule();

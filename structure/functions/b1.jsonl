@@ -5,11 +5,10 @@
 {"@id":"?HasTransparency@@YA_NW4DXGI_ALPHA_MODE@@@Z","symbol_ids":["?HasTransparency@@YA_NW4DXGI_ALPHA_MODE@@@Z"]}
 {"@id":"?_Reserve@?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@IEAAX_K@Z","symbol_ids":["?_Reserve@?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@IEAAX_K@Z"]}
 {"@id":"AslDoesDirectoryExistNtPath","symbol_ids":["AslDoesDirectoryExistNtPath"]}
-{"@id":"AslFree","symbol_ids":["AslFree"]}
-{"@id":"AslStringPatternMatchW","symbol_ids":["AslStringPatternMatchW"]}
 {"@id":"AslpFileGetImageNtHeader$filt$0","symbol_ids":["AslpFileGetImageNtHeader$filt$0"]}
-{"@id":"SdbFindNextStringIndexedTag","symbol_ids":["SdbFindNextStringIndexedTag"]}
+{"@id":"`CDXGIAdapter::EnumOutputsImpl'::`1'::catch$6","symbol_ids":["`CDXGIAdapter::EnumOutputsImpl'::`1'::catch$6"]}
 {"@id":"`CDXGIFactory::CreateSwapChainValidate'::`1'::dtor$0","symbol_ids":["`CDXGIFactory::CreateSwapChainValidate'::`1'::dtor$0","`CDXGIFactory::ValidateSwapChainSource'::`1'::dtor$2"]}
-{"@id":"`CDXGIOutput::TakeOwnershipImpl'::`1'::dtor$0","symbol_ids":["`CDXGIOutput::TakeOwnershipImpl'::`1'::dtor$0"]}
+{"@id":"`CDXGIOutput::TakeOwnershipImpl'::`1'::dtor$0","symbol_ids":["`CDXGIOutput::TakeOwnershipImpl'::`1'::dtor$0","`CDXGISwapChain::InitializeSwapChainCompositionState'::`1'::dtor$0","`CDXGISwapChain::RegisterSwapChainInGlobalModule'::`1'::dtor$0"]}
 {"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$17","symbol_ids":["`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$17"]}
 {"@id":"`CLazyModule::CLazyModule'::`1'::dtor$3","symbol_ids":["`CLazyModule::CLazyModule'::`1'::dtor$3"]}
+{"@id":"`std::vector<unsigned int,std::allocator<unsigned int> >::resize'::`1'::catch$2","symbol_ids":["`std::vector<unsigned int,std::allocator<unsigned int> >::resize'::`1'::catch$2"]}

@@ -1,9 +1,10 @@
-{"@id":"<lambda_fc993dcf03fe33592c482812689c978f>::operator()","symbol_ids":["<lambda_fc993dcf03fe33592c482812689c978f>::operator()"]}
 {"@id":"?DestroyPrimarySurface@CDXGISwapChain@@IEAAXXZ","symbol_ids":["?DestroyPrimarySurface@CDXGISwapChain@@IEAAXXZ"]}
 {"@id":"?InitThunks@CDXGIIndirectSwapChain@@AEAAJXZ","symbol_ids":["?InitThunks@CDXGIIndirectSwapChain@@AEAAJXZ"]}
 {"@id":"?QueryInterface@?$CComCachedTearOffObject@VCDXGISwapChainDWMLegacy@@@ATL@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@?$CComCachedTearOffObject@VCDXGISwapChainDWMLegacy@@@ATL@@UEAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?RemoveComposition@DCompositionInfo@CLazyModule@@QEAAJ_NPEA_N@Z","symbol_ids":["?RemoveComposition@DCompositionInfo@CLazyModule@@QEAAJ_NPEA_N@Z"]}
-{"@id":"?_Reserve@?$vector@U_D3DKMT_ADAPTERINFO@@V?$allocator@U_D3DKMT_ADAPTERINFO@@@std@@@std@@IEAAX_K@Z","symbol_ids":["?_Reserve@?$vector@U_D3DKMT_ADAPTERINFO@@V?$allocator@U_D3DKMT_ADAPTERINFO@@@std@@@std@@IEAAX_K@Z","std::vector<_D3DKMT_ADAPTERINFO,std::allocator<_D3DKMT_ADAPTERINFO> >::_Reserve"]}
 {"@id":"SdbpCheckMatchingWildcardRegistryEntry","symbol_ids":["SdbpCheckMatchingWildcardRegistryEntry"]}
 {"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$6","symbol_ids":["`CD3D12Device::CD3D12Device'::`1'::dtor$6"]}
+{"@id":"`CD3D12Device::CreateSurfaceInternalExtended'::`1'::catch$24","symbol_ids":["`CD3D12Device::CreateSurfaceInternalExtended'::`1'::catch$24"]}
+{"@id":"`CD3D12Device::PresentExtended'::`1'::catch$22","symbol_ids":["`CD3D12Device::PresentExtended'::`1'::catch$22"]}
 {"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGIIndirectSwapChain>::SetPrivateDataHelper'::`1'::dtor$2","symbol_ids":["`CDXGIUseCountedObjectImpl<ILockOwner,IDXGIIndirectSwapChain>::SetPrivateDataHelper'::`1'::dtor$2"]}
+{"@id":"`dynamic initializer for 'CPaperWhiteBrightnessListener::s_Singleton''","symbol_ids":["`dynamic initializer for 'CPaperWhiteBrightnessListener::s_Singleton''"]}

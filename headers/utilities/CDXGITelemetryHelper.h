@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 18 member(s).
+// Reconstructed from dxgi.dll by Windissect. 22 member(s).
 class CDXGITelemetryHelper {
 public:
     // Category: Ctor | Source: PDB Internal
@@ -29,23 +29,35 @@ public:
     // Symbol: ?LogDXGI2FactoryCreateAttempt@CDXGITelemetryHelper@@QEAAXI@Z
     void LogDXGI2FactoryCreateAttempt(unsigned int);
     // Category: Method | Source: PDB Internal
+    // Symbol: ?LogDeviceRemovalSupportStatus@CDXGITelemetryHelper@@QEAAX_NJ@Z
+    void LogDeviceRemovalSupportStatus(bool, long);
+    // Category: Method | Source: PDB Internal
     // Symbol: ?LogFullscreenPresentInfo@CDXGITelemetryHelper@@QEAAXAEBU_LUID@@AEBUFullscreenPresentInfo@@@Z
     void LogFullscreenPresentInfo(_LUID const &, FullscreenPresentInfo const &);
     // Category: Method | Source: PDB Internal
     // Symbol: ?LogGpuPreferenceInfo@CDXGITelemetryHelper@@QEAAXAEBUEnumAdapterByGpuPreferenceInfo@@W4ADAPTER_ENUM_ORDER@@W4GPU_PREFERENCE_DECIDING_FACTOR@@@Z
     void LogGpuPreferenceInfo(EnumAdapterByGpuPreferenceInfo const &, int, int);
     // Category: Method | Source: PDB Internal
+    // Symbol: ?LogHybridScanOutInfo@CDXGITelemetryHelper@@QEAAXAEBU_LUID@@AEBUHybridScanOutTelemetryInfo@@@Z
+    void LogHybridScanOutInfo(_LUID const &, HybridScanOutTelemetryInfo const &);
+    // Category: Method | Source: PDB Internal
     // Symbol: ?LogMultiSwapChainPresentEvent@CDXGITelemetryHelper@@QEAAXXZ
     void LogMultiSwapChainPresentEvent();
     // Category: Method | Source: PDB Internal
-    // Symbol: ?LogResizeBuffers@CDXGITelemetryHelper@@QEAAXAEBU_LUID@@IIIIIW4DXGI_FORMAT@@11IJ@Z
-    void LogResizeBuffers(_LUID const &, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, int, int, int, unsigned int, long);
+    // Symbol: ?LogResizeBuffers@CDXGITelemetryHelper@@QEAAXAEBVCDXGISwapChain@@AEBU_LUID@@IIIIIW4DXGI_FORMAT@@22IJ@Z
+    void LogResizeBuffers(CDXGISwapChain const &, _LUID const &, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, int, int, int, unsigned int, long);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?LogSetColorSpace1ChangeEvent@CDXGITelemetryHelper@@QEAAXW4DXGI_COLOR_SPACE_TYPE@@_N@Z
-    void LogSetColorSpace1ChangeEvent(int, bool);
+    // Symbol: ?LogSetColorSpace1ChangeEvent@CDXGITelemetryHelper@@QEAAXAEBU_LUID@@W4DXGI_COLOR_SPACE_TYPE@@_N2@Z
+    void LogSetColorSpace1ChangeEvent(_LUID const &, int, bool, bool);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?LogSetFullscreenState@CDXGITelemetryHelper@@QEAAXPEBVCDXGISwapChain@@AEBU_LUID@@_N2AEBUDXGI_SWAP_CHAIN_DESC_INTERNAL@@J@Z
+    void LogSetFullscreenState(CDXGISwapChain const *, _LUID const &, bool, bool, DXGI_SWAP_CHAIN_DESC_INTERNAL const &, long);
     // Category: Method | Source: PDB Internal
     // Symbol: ?LogSetMaximumFrameLatency@CDXGITelemetryHelper@@QEAAXAEBU_LUID@@II@Z
     void LogSetMaximumFrameLatency(_LUID const &, unsigned int, unsigned int);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?LogSwapChainStatus@CDXGITelemetryHelper@@QEAAXAEBUSwapChainStatus@1@@Z
+    void LogSwapChainStatus(WindissectOpaque const &);
     // Category: Method | Source: PDB Internal
     // Symbol: ?LogTakeOwnershipCall@CDXGITelemetryHelper@@QEAAXXZ
     void LogTakeOwnershipCall();

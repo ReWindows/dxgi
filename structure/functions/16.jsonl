@@ -1,11 +1,11 @@
+{"@id":"?Attach@?$ComPtr@UIDCompositionVisual@@@WRL@Microsoft@@QEAAXPEAUIDCompositionVisual@@@Z","symbol_ids":["?Attach@?$ComPtr@UIDCompositionVisual@@@WRL@Microsoft@@QEAAXPEAUIDCompositionVisual@@@Z"]}
 {"@id":"?GetCurrentBackBufferIndex@CDXGISwapChain@@UEAAIXZ","symbol_ids":["?GetCurrentBackBufferIndex@CDXGISwapChain@@UEAAIXZ"]}
 {"@id":"?GetDesc@CD3D12Resource@@UEAAJPEAUDXGI_SURFACE_DESC@@@Z","symbol_ids":["?GetDesc@CD3D12Resource@@UEAAJPEAUDXGI_SURFACE_DESC@@@Z"]}
 {"@id":"?QIMedia@CDXGISwapChain@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z","symbol_ids":["?QIMedia@CDXGISwapChain@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z"]}
 {"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@WKI@EAAKXZ","symbol_ids":["?Release@?$CComObject@VCDXGIFactory@@@ATL@@WKI@EAAKXZ"]}
-{"@id":"?_Reallocate@?$vector@U_D3DKMT_ADAPTERINFO@@V?$allocator@U_D3DKMT_ADAPTERINFO@@@std@@@std@@IEAAX_K@Z","symbol_ids":["?_Reallocate@?$vector@U_D3DKMT_ADAPTERINFO@@V?$allocator@U_D3DKMT_ADAPTERINFO@@@std@@@std@@IEAAX_K@Z"]}
+{"@id":"?_Reallocate@?$vector@U_D3DKMT_ADAPTERINFO@@V?$allocator@U_D3DKMT_ADAPTERINFO@@@std@@@std@@IEAAX_K@Z","symbol_ids":["?_Reallocate@?$vector@U_D3DKMT_ADAPTERINFO@@V?$allocator@U_D3DKMT_ADAPTERINFO@@@std@@@std@@IEAAX_K@Z","std::vector<_D3DKMT_ADAPTERINFO,std::allocator<_D3DKMT_ADAPTERINFO> >::_Reallocate"]}
 {"@id":"McTemplateU0pqt_EtwEventWriteTransfer","symbol_ids":["McTemplateU0pqt_EtwEventWriteTransfer"]}
-{"@id":"`CDXGIFactory::CreateSwapChainDWMImpl'::`1'::dtor$1","symbol_ids":["`CDXGIFactory::CreateSwapChainDWMImpl'::`1'::dtor$1","`CDXGIFactory::GetDeviceAdapter'::`1'::dtor$0"]}
+{"@id":"`CDXGIFactory::CreateSwapChainDWMImpl'::`1'::dtor$1","symbol_ids":["`CDXGIFactory::CreateSwapChainDWMImpl'::`1'::dtor$1","`CDXGIFactory::GetDeviceAdapter'::`1'::dtor$0","`RetrieveKMTHandle'::`1'::dtor$0","`StereoModuleData::EvalAvailability'::`1'::dtor$0"]}
 {"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIOutput6>::SetPrivateDataHelper'::`1'::dtor$2","symbol_ids":["`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIOutput6>::SetPrivateDataHelper'::`1'::dtor$2"]}
 {"@id":"`CDXGIOutputDuplication::Initialize'::`1'::dtor$3","symbol_ids":["`CDXGIOutputDuplication::Initialize'::`1'::dtor$3"]}
-{"@id":"`CLazyModule::CLazyModule'::`1'::dtor$11","symbol_ids":["`CLazyModule::CLazyModule'::`1'::dtor$11"]}
-{"@id":"wil_details_RecordCachedUsage","symbol_ids":["wil_details_RecordCachedUsage"]}
+{"@id":"`std::_Tree_buy<std::pair<unsigned long const ,std::function<void __cdecl(void)> >,std::allocator<std::pair<unsigned long const ,std::function<void __cdecl(void)> > > >::_Buynode0'::`1'::catch$0","symbol_ids":["`std::_Tree_buy<std::pair<unsigned long const ,std::function<void __cdecl(void)> >,std::allocator<std::pair<unsigned long const ,std::function<void __cdecl(void)> > > >::_Buynode0'::`1'::catch$0"]}

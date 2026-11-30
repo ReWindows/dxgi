@@ -1,9 +1,7 @@
 {"@id":"??$Write@U?$_tlgWrapperByVal@$03@@U?$_tlgWrapperByVal@$00@@U1@U1@U1@U_tlgWrapperPtrSize@@U3@U3@U3@U3@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EtwEventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$03@@AEBU?$_tlgWrapperByVal@$00@@333AEBU_tlgWrapperPtrSize@@5555@Z","symbol_ids":["??$Write@U?$_tlgWrapperByVal@$03@@U?$_tlgWrapperByVal@$00@@U1@U1@U1@U_tlgWrapperPtrSize@@U3@U3@U3@U3@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EtwEventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$03@@AEBU?$_tlgWrapperByVal@$00@@333AEBU_tlgWrapperPtrSize@@5555@Z"]}
 {"@id":"??0CDestructionNotifier@@QEAA@XZ","symbol_ids":["??0CDestructionNotifier@@QEAA@XZ"]}
-{"@id":"??_E?$__base@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAAPEAXI@Z","symbol_ids":["??_E?$__base@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAAPEAXI@Z","??_E?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAAPEAXI@Z","??_G?$__base@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAAPEAXI@Z","??_G?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAAPEAXI@Z"]}
 {"@id":"??_ECSourceBitsDIBSection@@UEAAPEAXI@Z","symbol_ids":["??_ECSourceBitsDIBSection@@UEAAPEAXI@Z","??_GCSourceBitsDIBSection@@UEAAPEAXI@Z"]}
 {"@id":"?AddRef@?$CDXGIIUnknownNotifier@VCDXGISwapChain@@VCDXGIFactory@@@@UEAAKXZ","symbol_ids":["?AddRef@?$CDXGIIUnknownNotifier@VCDXGISwapChain@@VCDXGIFactory@@@@UEAAKXZ","?AddRef@?$CDXGIIUnknownNotifier@XVCDXGIOutput@@@@UEAAKXZ"]}
+{"@id":"?RecordJournal@@YAXIPEBD_N@Z","symbol_ids":["?RecordJournal@@YAXIPEBD_N@Z"]}
 {"@id":"RtlDownlevelGetNtSystemRoot","symbol_ids":["RtlDownlevelGetNtSystemRoot"]}
-{"@id":"SdbGetDatabaseGUID","symbol_ids":["SdbGetDatabaseGUID"]}
-{"@id":"SdbpInsertSDBLookupEntry","symbol_ids":["SdbpInsertSDBLookupEntry"]}
 {"@id":"__security_init_cookie","symbol_ids":["__security_init_cookie"]}

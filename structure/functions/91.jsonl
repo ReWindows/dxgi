@@ -1,3 +1,4 @@
+{"@id":"??$Write@U?$_tlgWrapperByVal@$03@@U?$_tlgWrapperByVal@$00@@U?$_tlgWrapperByVal@$07@@U3@U3@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EtwEventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$03@@AEBU?$_tlgWrapperByVal@$00@@AEBU?$_tlgWrapperByVal@$07@@55333333333333333@Z","symbol_ids":["??$Write@U?$_tlgWrapperByVal@$03@@U?$_tlgWrapperByVal@$00@@U?$_tlgWrapperByVal@$07@@U3@U3@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EtwEventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$03@@AEBU?$_tlgWrapperByVal@$00@@AEBU?$_tlgWrapperByVal@$07@@55333333333333333@Z"]}
 {"@id":"??0HybridInfo@CDXGISwapChain@@QEAA@XZ","symbol_ids":["??0HybridInfo@CDXGISwapChain@@QEAA@XZ"]}
 {"@id":"?CheckMultiplaneOverlaySupport@CD3D12Device@@UEAAJPEAUIDXGIResource@@IPEBUDXGI_CHECK_MULTIPLANEOVERLAYSUPPORT_PLANE_INFO@@PEAH2PEAX@Z","symbol_ids":["?CheckMultiplaneOverlaySupport@CD3D12Device@@UEAAJPEAUIDXGIResource@@IPEBUDXGI_CHECK_MULTIPLANEOVERLAYSUPPORT_PLANE_INFO@@PEAH2PEAX@Z"]}
 {"@id":"?Delete@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@SAXPEAV1@@Z","symbol_ids":["?Delete@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@SAXPEAV1@@Z"]}
@@ -6,4 +7,4 @@
 {"@id":"?toFloat32_AsUINT32Bits@float16@@QEBAIXZ","symbol_ids":["?toFloat32_AsUINT32Bits@float16@@QEBAIXZ"]}
 {"@id":"__imp_load_AttachThreadInput","symbol_ids":["__imp_load_AttachThreadInput"]}
 {"@id":"`AdapterEnumWnfCallback'::`1'::dtor$1","symbol_ids":["`AdapterEnumWnfCallback'::`1'::dtor$1"]}
-{"@id":"`CDriverBlockList::CDriverBlockList'::`1'::dtor$0","symbol_ids":["`CDriverBlockList::CDriverBlockList'::`1'::dtor$0"]}
+{"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::catch$19","symbol_ids":["`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::catch$19"]}

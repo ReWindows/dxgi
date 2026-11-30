@@ -3,12 +3,10 @@
 {"@id":"??1SPerQueueTypeData@CD3D12Device@@QEAA@XZ","symbol_ids":["??1SPerQueueTypeData@CD3D12Device@@QEAA@XZ"]}
 {"@id":"?EnsureCommandList@CD3D12Device@@AEAAXW4QueueType@1@@Z","symbol_ids":["?EnsureCommandList@CD3D12Device@@AEAAXW4QueueType@1@@Z"]}
 {"@id":"?ForgetThisPrimary@CDXGIOutput@@SAXPEAV1@PEAX@Z","symbol_ids":["?ForgetThisPrimary@CDXGIOutput@@SAXPEAV1@PEAX@Z"]}
-{"@id":"?MakeAndInitialize@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@CAJPEBG$$QEAV?$unique_any_t@V?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@@3@PEAPEAV123@@Z","symbol_ids":["?MakeAndInitialize@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@CAJPEBG$$QEAV?$unique_any_t@V?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@@3@PEAPEAV123@@Z"]}
 {"@id":"?RegisterStereoStatusWinRTDisplayPropertiesCB@CDXGIFactory@@UEAAXPEAX0@Z","symbol_ids":["?RegisterStereoStatusWinRTDisplayPropertiesCB@CDXGIFactory@@UEAAXPEAX0@Z"]}
 {"@id":"?ResizeTarget@CDXGISwapChain@@UEAAJPEBUDXGI_MODE_DESC@@@Z","symbol_ids":["?ResizeTarget@CDXGISwapChain@@UEAAJPEBUDXGI_MODE_DESC@@@Z"]}
 {"@id":"?SetSourceRect@CDXGISwapChain@@UEAAJPEBUtagRECT@@@Z","symbol_ids":["?SetSourceRect@CDXGISwapChain@@UEAAJPEBUtagRECT@@@Z"]}
 {"@id":"CreateDXGIFactory1","symbol_ids":["CreateDXGIFactory1"]}
 {"@id":"__imp_load_LoadCursorA","symbol_ids":["__imp_load_LoadCursorA"]}
-{"@id":"`CD3D12Device::PresentExtended'::`1'::catch$7","symbol_ids":["`CD3D12Device::PresentExtended'::`1'::catch$7"]}
 {"@id":"`std::_Uninit_copy<SOutputDesc *,SOutputDesc *,std::allocator<SOutputDesc> >'::`1'::catch$0","symbol_ids":["`std::_Uninit_copy<SOutputDesc *,SOutputDesc *,std::allocator<SOutputDesc> >'::`1'::catch$0"]}
 {"@id":"std::min_element<std::_Vector_iterator<std::_Vector_val<std::_Simple_types<CDXGIEnumeratedMode> > >,<lambda_a43ebdf1276c53d5e4adc4ac6ae99089> >","symbol_ids":["std::min_element<std::_Vector_iterator<std::_Vector_val<std::_Simple_types<CDXGIEnumeratedMode> > >,<lambda_a43ebdf1276c53d5e4adc4ac6ae99089> >"]}
