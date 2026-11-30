@@ -1,15 +1,15 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":337616,"/size":32,"@id":"??$CopyDMF@$03@@YAXAEAVCDXGIModeDesc@@AEBV0@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":107728,"/size":52,"@id":"??0?$CComCritSecLock@VCComCriticalSection@ATL@@@ATL@@QEAA@AEAVCComCriticalSection@1@_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":420832,"/size":12,"@id":"??1?$CDXGIResourceImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter4@@@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":319544,"/size":68,"@id":"??4?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAHAAFH@@@V?$Valid@$0IAAHAAAF@@@V?$Valid@$0IIHKAAAE@@@V?$Valid@$0IIHKAACC@@@V?$Valid@$0IIHKAACI@@@V?$Valid@$0IIHKAADC@@@VNoOp@@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@@@VDXGIContractHrBase@@@@QEAA?AV0@J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":210462,"/size":158,"@id":"?AcquireBufferDecode@CDXGISwapChain@@QEAAJI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43376,"/size":195,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_WindowedSwapEffectUpgrade@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":382448,"/size":264,"@id":"?ModifyGammaControl@CDXGIOutput@@UEAAJPEBUDXGI_RGB@@0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":501024,"/size":176,"@id":"?RegisterStereoStatusWindow@CDXGIFactory@@UEAAJPEAUHWND__@@IPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":645782,"/size":40,"@id":"AslpFileHasActiveMarkWrapper$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":650396,"/size":230,"@id":"AslpFileLargeGetChecksum"}
-{"/cfg_edges":[],"/instructions":[],"/rva":162288,"/size":216,"@id":"__report_gsfailure"}
-{"/cfg_edges":[],"/instructions":[],"/rva":546528,"/size":196,"@id":"__std_reverse_trivially_swappable_8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":598618,"/size":30,"@id":"`RenderPassDx12::CRenderPassQuad::Initialize'::`1'::catch$20"}
-{"/cfg_edges":[],"/instructions":[],"/rva":388784,"/size":12,"@id":"`std::_List_node_emplace_op2<std::allocator<std::_List_node<std::pair<HWND__ * const,CLazyModule::DCompositionInfo>,void *> > >::_List_node_emplace_op2<std::allocator<std::_List_node<std::pair<HWND__ * const,CLazyModule::DCompositionInfo>,void *> > ><HWND__ * &,CLazyModule::DCompositionInfo>'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":336928,"/size":32,"@id":"??$CopyDMF@$03@@YAXAEAVCDXGIModeDesc@@AEBV0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":105360,"/size":52,"@id":"??0?$CComCritSecLock@VCComCriticalSection@ATL@@@ATL@@QEAA@AEAVCComCriticalSection@1@_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":420144,"/size":12,"@id":"??1?$CDXGIResourceImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter4@@@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":318856,"/size":68,"@id":"??4?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAHAAFH@@@V?$Valid@$0IAAHAAAF@@@V?$Valid@$0IIHKAAAE@@@V?$Valid@$0IIHKAACC@@@V?$Valid@$0IIHKAACI@@@V?$Valid@$0IIHKAADC@@@VNoOp@@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@@@VDXGIContractHrBase@@@@QEAA?AV0@J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208974,"/size":158,"@id":"?AcquireBufferDecode@CDXGISwapChain@@QEAAJI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41984,"/size":195,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_WindowedSwapEffectUpgrade@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":381760,"/size":264,"@id":"?ModifyGammaControl@CDXGIOutput@@UEAAJPEBUDXGI_RGB@@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":500368,"/size":176,"@id":"?RegisterStereoStatusWindow@CDXGIFactory@@UEAAJPEAUHWND__@@IPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":645158,"/size":40,"@id":"AslpFileHasActiveMarkWrapper$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":649772,"/size":230,"@id":"AslpFileLargeGetChecksum"}
+{"/cfg_edges":[],"/instructions":[],"/rva":159808,"/size":216,"@id":"__report_gsfailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":545872,"/size":196,"@id":"__std_reverse_trivially_swappable_8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":598010,"/size":30,"@id":"`RenderPassDx12::CRenderPassQuad::Initialize'::`1'::catch$20"}
+{"/cfg_edges":[],"/instructions":[],"/rva":388096,"/size":12,"@id":"`std::_List_node_emplace_op2<std::allocator<std::_List_node<std::pair<HWND__ * const,CLazyModule::DCompositionInfo>,void *> > >::_List_node_emplace_op2<std::allocator<std::_List_node<std::pair<HWND__ * const,CLazyModule::DCompositionInfo>,void *> > ><HWND__ * &,CLazyModule::DCompositionInfo>'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4256,"/size":44,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeResultHeader''"}

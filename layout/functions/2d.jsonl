@@ -1,13 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":305652,"/size":52,"@id":"??1SemaphoreValue@details_abi@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":108148,"/size":80,"@id":"?DestroyPrimarySurface@CDXGISwapChain@@IEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":511236,"/size":540,"@id":"?InitThunks@CDXGIIndirectSwapChain@@AEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":158512,"/size":108,"@id":"?QueryInterface@?$CComCachedTearOffObject@VCDXGISwapChainDWMLegacy@@@ATL@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":403568,"/size":132,"@id":"?RemoveComposition@DCompositionInfo@CLazyModule@@QEAAJ_NPEA_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":177356,"/size":64,"@id":"SdbPdbIsRedirected"}
-{"/cfg_edges":[],"/instructions":[],"/rva":559996,"/size":244,"@id":"SdbpCheckMatchingWildcardRegistryEntry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":194848,"/size":30,"@id":"`ATL::CComObject<CDXGIOutput>::CreateInstance'::`1'::catch$8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":528936,"/size":19,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$6"}
-{"/cfg_edges":[],"/instructions":[],"/rva":535671,"/size":30,"@id":"`CD3D12Device::CreateSurfaceInternalExtended'::`1'::catch$24"}
-{"/cfg_edges":[],"/instructions":[],"/rva":543077,"/size":43,"@id":"`CD3D12Device::PresentExtended'::`1'::catch$22"}
-{"/cfg_edges":[],"/instructions":[],"/rva":441124,"/size":12,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGIIndirectSwapChain>::SetPrivateDataHelper'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":304964,"/size":52,"@id":"??1SemaphoreValue@details_abi@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":105780,"/size":80,"@id":"?DestroyPrimarySurface@CDXGISwapChain@@IEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":510580,"/size":540,"@id":"?InitThunks@CDXGIIndirectSwapChain@@AEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":156032,"/size":108,"@id":"?QueryInterface@?$CComCachedTearOffObject@VCDXGISwapChainDWMLegacy@@@ATL@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":402880,"/size":132,"@id":"?RemoveComposition@DCompositionInfo@CLazyModule@@QEAAJ_NPEA_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":176036,"/size":64,"@id":"SdbPdbIsRedirected"}
+{"/cfg_edges":[],"/instructions":[],"/rva":559388,"/size":244,"@id":"SdbpCheckMatchingWildcardRegistryEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":191104,"/size":30,"@id":"`ATL::CComObject<CDXGIOutput>::CreateInstance'::`1'::catch$8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":528280,"/size":19,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":535015,"/size":30,"@id":"`CD3D12Device::CreateSurfaceInternalExtended'::`1'::catch$24"}
+{"/cfg_edges":[],"/instructions":[],"/rva":542421,"/size":43,"@id":"`CD3D12Device::PresentExtended'::`1'::catch$22"}
+{"/cfg_edges":[],"/instructions":[],"/rva":440436,"/size":12,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGIIndirectSwapChain>::SetPrivateDataHelper'::`1'::dtor$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5072,"/size":25,"@id":"`dynamic initializer for 'CPaperWhiteBrightnessListener::s_Singleton''"}

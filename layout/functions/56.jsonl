@@ -1,15 +1,15 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":103600,"/size":240,"@id":"??$Write@U?$_tlgWrapperByVal@$03@@U?$_tlgWrapperByVal@$00@@U?$_tlgWrapperByVal@$07@@U1@U1@U1@U1@U1@U1@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EtwEventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$03@@AEBU?$_tlgWrapperByVal@$00@@AEBU?$_tlgWrapperByVal@$07@@333333@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45468,"/size":48,"@id":"??$_Get_size_of_n@$0BI@@std@@YA_K_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":319216,"/size":60,"@id":"??1?$CThreadLock@$0A@@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":360496,"/size":128,"@id":"?CloserDMF@?$CCloserDMF@$03@@UEBA_NAEBVCDXGIModeDesc@@0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":426224,"/size":304,"@id":"?CreateSwapChainDWM@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC1@@PEAUDXGI_SWAP_CHAIN_FULLSCREEN_DESC@@PEAUIDXGIOutput@@PEAPEAUIDXGISwapChainDWM@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":55600,"/size":277,"@id":"?GetAppCompatString@@YAHPEA_KPEAD_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27684,"/size":44,"@id":"?IsWindowedInternal@CDXGISwapChain@@QEBA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":490064,"/size":284,"@id":"?UpdatePrintScreenHandling@CDXGISwapChain@@IEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37076,"/size":166,"@id":"?Write@UsageIndexProperty@details_abi@wil@@QEBA_NAEAPEAEPEAE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":170074,"/size":18,"@id":"__imp_load_GetForegroundWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":182832,"/size":32,"@id":"_guard_dispatch_icall_nop"}
-{"/cfg_edges":[],"/instructions":[],"/rva":424485,"/size":12,"@id":"`CDXGIFactory::CreateIndirectSwapChainImpl'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":458679,"/size":12,"@id":"`CDXGISwapChain::EnsureChildDeviceInternal'::`1'::dtor$3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":199033,"/size":12,"@id":"`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":199973,"/size":47,"@id":"``eh vector copy constructor iterator''::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":101232,"/size":240,"@id":"??$Write@U?$_tlgWrapperByVal@$03@@U?$_tlgWrapperByVal@$00@@U?$_tlgWrapperByVal@$07@@U1@U1@U1@U1@U1@U1@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EtwEventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$03@@AEBU?$_tlgWrapperByVal@$00@@AEBU?$_tlgWrapperByVal@$07@@333333@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44076,"/size":48,"@id":"??$_Get_size_of_n@$0BI@@std@@YA_K_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":318528,"/size":60,"@id":"??1?$CThreadLock@$0A@@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":359808,"/size":128,"@id":"?CloserDMF@?$CCloserDMF@$03@@UEBA_NAEBVCDXGIModeDesc@@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":425536,"/size":304,"@id":"?CreateSwapChainDWM@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC1@@PEAUDXGI_SWAP_CHAIN_FULLSCREEN_DESC@@PEAUIDXGIOutput@@PEAPEAUIDXGISwapChainDWM@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":53408,"/size":277,"@id":"?GetAppCompatString@@YAHPEA_KPEAD_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26292,"/size":44,"@id":"?IsWindowedInternal@CDXGISwapChain@@QEBA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":489408,"/size":284,"@id":"?UpdatePrintScreenHandling@CDXGISwapChain@@IEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35684,"/size":166,"@id":"?Write@UsageIndexProperty@details_abi@wil@@QEBA_NAEAPEAEPEAE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":167594,"/size":18,"@id":"__imp_load_GetForegroundWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":179088,"/size":32,"@id":"_guard_dispatch_icall_nop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":423797,"/size":12,"@id":"`CDXGIFactory::CreateIndirectSwapChainImpl'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":457975,"/size":12,"@id":"`CDXGISwapChain::EnsureChildDeviceInternal'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":195273,"/size":12,"@id":"`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196213,"/size":47,"@id":"``eh vector copy constructor iterator''::`1'::fin$0"}

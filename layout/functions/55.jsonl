@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":349360,"/size":192,"@id":"??$WritePixel@$0FJ@@@YAXPEAEPEBM@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":527596,"/size":60,"@id":"??0?$CComPtrBase@UID3D12LifetimeTracker@@@ATL@@IEAA@PEAUID3D12LifetimeTracker@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":505288,"/size":576,"@id":"??0CDXGIIndirectSwapChain@@QEAA@AEBUTConstructorArgs@0@PEAUILockOwner@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":605576,"/size":68,"@id":"??4?$unique_refcntptr@UID3D11InputLayout@@$0A@@@QEAAPEAUID3D11InputLayout@@AEAV?$CComPtr@UID3D11InputLayout@@@ATL@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":134272,"/size":32,"@id":"?CheckMultiPlaneOverlayColorSpaceSupport@CD3D12Device@@UEAAXIW4DXGI_FORMAT@@W4DXGI_COLOR_SPACE_TYPE@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":23788,"/size":144,"@id":"?UpgradeBufferCount@@YAIW4DXGI_SWAP_EFFECT@@0AEBUDXGI_SWAP_CHAIN_DESC_INTERNAL@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":633456,"/size":156,"@id":"AslStringSearchW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":570992,"/size":400,"@id":"SdbpGetPathAppPatchPreRS3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":164836,"/size":36,"@id":"__scrt_initialize_default_local_stdio_options"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46184,"/size":86,"@id":"memcpy_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":348672,"/size":192,"@id":"??$WritePixel@$0FJ@@@YAXPEAEPEBM@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":526940,"/size":60,"@id":"??0?$CComPtrBase@UID3D12LifetimeTracker@@@ATL@@IEAA@PEAUID3D12LifetimeTracker@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504632,"/size":576,"@id":"??0CDXGIIndirectSwapChain@@QEAA@AEBUTConstructorArgs@0@PEAUILockOwner@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":604968,"/size":68,"@id":"??4?$unique_refcntptr@UID3D11InputLayout@@$0A@@@QEAAPEAUID3D11InputLayout@@AEAV?$CComPtr@UID3D11InputLayout@@@ATL@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":131792,"/size":32,"@id":"?CheckMultiPlaneOverlayColorSpaceSupport@CD3D12Device@@UEAAXIW4DXGI_FORMAT@@W4DXGI_COLOR_SPACE_TYPE@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22396,"/size":144,"@id":"?UpgradeBufferCount@@YAIW4DXGI_SWAP_EFFECT@@0AEBUDXGI_SWAP_CHAIN_DESC_INTERNAL@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":632832,"/size":156,"@id":"AslStringSearchW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":570384,"/size":400,"@id":"SdbpGetPathAppPatchPreRS3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":162356,"/size":36,"@id":"__scrt_initialize_default_local_stdio_options"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44792,"/size":86,"@id":"memcpy_s"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4480,"/size":114,"@id":"wil::details::`dynamic initializer for 'g_header_init_WilInitialize_ResultMacros_DesktopOrSystem''"}

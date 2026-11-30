@@ -1,15 +1,15 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":124456,"/size":36,"@id":"??$_Deallocate@$0BA@$0A@@std@@YAXPEAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":546240,"/size":84,"@id":"?CreateSharedHandle@CD3D12Fence@@UEAAJPEBU_SECURITY_ATTRIBUTES@@KPEBGPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":131220,"/size":76,"@id":"?EnsureRemoteCachedResultIsUptodate@@YAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":133952,"/size":16,"@id":"?LUCBeginLayerDestruction@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@UEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":512560,"/size":32,"@id":"?QueryInterface@?$CComObject@VCDXGILightweightDevice@@@ATL@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":314940,"/size":56,"@id":"?StringCchCopyW@@YAJPEAG_KPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":316472,"/size":152,"@id":"?create@shared_buffer@details@wil@@QEAA_NPEBX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":640772,"/size":130,"@id":"AslpFileGetCrcChecksum"}
-{"/cfg_edges":[],"/instructions":[],"/rva":337212,"/size":168,"@id":"McTemplateU0ppqpt_EtwEventWriteTransfer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":555072,"/size":752,"@id":"SdbpCheckMatchingFiles"}
-{"/cfg_edges":[],"/instructions":[],"/rva":194064,"/size":30,"@id":"`CDXGIFactory::FinalConstruct'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":441136,"/size":12,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGIIndirectSwapChain>::SetPrivateDataHelper'::`1'::dtor$3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":198238,"/size":12,"@id":"`CMTUseCountedObject<CDXGISwapChainApplicationClass>::CMTUseCountedObject<CDXGISwapChainApplicationClass>'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":388937,"/size":12,"@id":"`std::_Tree_temp_node<std::allocator<std::_Tree_node<std::pair<_LUID const ,bool>,void *> > >::_Tree_temp_node<std::allocator<std::_Tree_node<std::pair<_LUID const ,bool>,void *> > ><std::piecewise_construct_t const &,std::tuple<_LUID const &>,std::tuple<> >'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":589417,"/size":53,"@id":"`std::vector<ATL::CComPtr<ID3D12DescriptorHeap>,std::allocator<ATL::CComPtr<ID3D12DescriptorHeap> > >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":122088,"/size":36,"@id":"??$_Deallocate@$0BA@$0A@@std@@YAXPEAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":545584,"/size":84,"@id":"?CreateSharedHandle@CD3D12Fence@@UEAAJPEBU_SECURITY_ATTRIBUTES@@KPEBGPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128852,"/size":76,"@id":"?EnsureRemoteCachedResultIsUptodate@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":131584,"/size":16,"@id":"?LUCBeginLayerDestruction@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":511904,"/size":32,"@id":"?QueryInterface@?$CComObject@VCDXGILightweightDevice@@@ATL@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":314252,"/size":56,"@id":"?StringCchCopyW@@YAJPEAG_KPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":315784,"/size":152,"@id":"?create@shared_buffer@details@wil@@QEAA_NPEBX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":640148,"/size":130,"@id":"AslpFileGetCrcChecksum"}
+{"/cfg_edges":[],"/instructions":[],"/rva":336524,"/size":168,"@id":"McTemplateU0ppqpt_EtwEventWriteTransfer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":554464,"/size":752,"@id":"SdbpCheckMatchingFiles"}
+{"/cfg_edges":[],"/instructions":[],"/rva":190320,"/size":30,"@id":"`CDXGIFactory::FinalConstruct'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":440448,"/size":12,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGIIndirectSwapChain>::SetPrivateDataHelper'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":194478,"/size":12,"@id":"`CMTUseCountedObject<CDXGISwapChainApplicationClass>::CMTUseCountedObject<CDXGISwapChainApplicationClass>'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":388249,"/size":12,"@id":"`std::_Tree_temp_node<std::allocator<std::_Tree_node<std::pair<_LUID const ,bool>,void *> > >::_Tree_temp_node<std::allocator<std::_Tree_node<std::pair<_LUID const ,bool>,void *> > ><std::piecewise_construct_t const &,std::tuple<_LUID const &>,std::tuple<> >'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":588809,"/size":53,"@id":"`std::vector<ATL::CComPtr<ID3D12DescriptorHeap>,std::allocator<ATL::CComPtr<ID3D12DescriptorHeap> > >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$0"}

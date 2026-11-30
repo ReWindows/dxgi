@@ -1,9 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":354076,"/size":60,"@id":"??$_Uninitialized_value_construct_n@V?$allocator@UDISPLAYCONFIG_PATH_INFO@@@std@@@std@@YAPEAUDISPLAYCONFIG_PATH_INFO@@PEAU1@_KAEAV?$allocator@UDISPLAYCONFIG_PATH_INFO@@@0@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":319504,"/size":12,"@id":"??1SafeHANDLE@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":106472,"/size":136,"@id":"?New@?$CDXGIIUnknownNotifier@VCDXGISwapChain@@VCDXGIFactory@@@@SAPEAV1@PEAVCDXGISwapChain@@PEAVCDXGIFactory@@P6AX10@Z@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":183472,"/size":32,"@id":"?Release@?$CComObject@VCDXGIOutputDuplication@@@ATL@@W7EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":176748,"/size":132,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_AutoHDRHybridRender@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":333940,"/size":100,"@id":"?Retrieve@CPrivateData@@QEBAXPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":638596,"/size":136,"@id":"AslFileFreeAttributes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":163016,"/size":48,"@id":"__scrt_dllmain_crt_thread_attach"}
-{"/cfg_edges":[],"/instructions":[],"/rva":444876,"/size":34,"@id":"`CDXGISwapChain::GetLastPresentCount'::`2'::SAPIETWHelper::~SAPIETWHelper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":353388,"/size":60,"@id":"??$_Uninitialized_value_construct_n@V?$allocator@UDISPLAYCONFIG_PATH_INFO@@@std@@@std@@YAPEAUDISPLAYCONFIG_PATH_INFO@@PEAU1@_KAEAV?$allocator@UDISPLAYCONFIG_PATH_INFO@@@0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":318816,"/size":12,"@id":"??1SafeHANDLE@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":104104,"/size":136,"@id":"?New@?$CDXGIIUnknownNotifier@VCDXGISwapChain@@VCDXGIFactory@@@@SAPEAV1@PEAVCDXGISwapChain@@PEAVCDXGIFactory@@P6AX10@Z@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":179728,"/size":32,"@id":"?Release@?$CComObject@VCDXGIOutputDuplication@@@ATL@@W7EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":333252,"/size":100,"@id":"?Retrieve@CPrivateData@@QEBAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":637972,"/size":136,"@id":"AslFileFreeAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":160536,"/size":48,"@id":"__scrt_dllmain_crt_thread_attach"}
+{"/cfg_edges":[],"/instructions":[],"/rva":444188,"/size":34,"@id":"`CDXGISwapChain::GetLastPresentCount'::`2'::SAPIETWHelper::~SAPIETWHelper"}

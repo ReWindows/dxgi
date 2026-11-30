@@ -6,7 +6,6 @@
 {"@id":"?Unmap@CSourceBitsExistingDXGISurface@@UEAAXXZ","symbol_ids":["?Unmap@CSourceBitsExistingDXGISurface@@UEAAXXZ"]}
 {"@id":"?UnregisterStereoStatusWinRTDisplayPropertiesCB@CDXGIFactory@@UEAAXXZ","symbol_ids":["?UnregisterStereoStatusWinRTDisplayPropertiesCB@CDXGIFactory@@UEAAXXZ"]}
 {"@id":"?WaitForFence@CD3D12Device@@UEAAJPEAUIDXGIFenceInternal@@_KI@Z","symbol_ids":["?WaitForFence@CD3D12Device@@UEAAJPEAUIDXGIFenceInternal@@_KI@Z"]}
-{"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_DxgiSimplifyIsOutputVrr@@@details@wil@@QEAA_NXZ","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_DxgiSimplifyIsOutputVrr@@@details@wil@@QEAA_NXZ"]}
 {"@id":"SdbGetBinaryTagData","symbol_ids":["SdbGetBinaryTagData"]}
 {"@id":"__imp_load_GetWindowCompositionAttribute","symbol_ids":["__imp_load_GetWindowCompositionAttribute"]}
 {"@id":"`CDXGISwapChain::CreateBuffers'::`1'::dtor$1","symbol_ids":["`CDXGISwapChain::CreateBuffers'::`1'::dtor$1"]}

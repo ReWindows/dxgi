@@ -1,16 +1,16 @@
 {"/rva":10480,"/size":0,"/vaddr":6442461424,"@id":"??1?$CComPtrBase@UID3D12Device4@@@ATL@@QEAA@XZ"}
-{"/rva":18776,"/size":0,"/vaddr":6442469720,"@id":"??1?$CDXGIUseCountedObjectImpl@UILockOwner@@UIDXGIIndirectSwapChain@@@@QEAA@XZ"}
-{"/rva":529328,"/size":56,"/vaddr":6442980272,"@id":"??1?$CDelegatingUseCountedObject@VCD3D12Resource@@@@UEAA@XZ"}
-{"/rva":614660,"/size":36,"/vaddr":6443065604,"@id":"??1?$_Alloc_construct_ptr@V?$allocator@U?$_Tree_node@U?$pair@$$CBKV?$function@$$A6AXXZ@std@@@std@@PEAX@std@@@std@@@std@@QEAA@XZ"}
-{"/rva":498300,"/size":48,"/vaddr":6442949244,"@id":"??1?$map@U_LUID@@HU?$less@U_LUID@@@std@@V?$allocator@U?$pair@$$CBU_LUID@@H@std@@@3@@std@@QEAA@XZ"}
-{"/rva":700080,"/size":0,"/vaddr":6443151024,"@id":"??_C@_0BM@NMGMHFLK@MaximizedWindowedFullscreen@"}
-{"/rva":738744,"/size":0,"/vaddr":6443189688,"@id":"??_C@_0CB@BBOOADBN@Failed?5to?5read?5database?5id?50x?$CFl@"}
-{"/rva":185248,"/size":32,"/vaddr":6442636192,"@id":"?AddRef@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WMA@EAAKXZ"}
-{"/rva":160832,"/size":48,"/vaddr":6442611776,"@id":"?GetHardwareProtection@CDXGISwapChain@@UEAAJPEAH@Z"}
-{"/rva":95652,"/size":0,"/vaddr":6442546596,"@id":"?IsHdrEnabled@CDXGIOutput@@QEAA_NXZ"}
-{"/rva":187936,"/size":32,"/vaddr":6442638880,"@id":"?QueryInterface@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WNA@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":610484,"/size":1468,"/vaddr":6443061428,"@id":"?Render@CRenderPassQuad@RenderPassDx11@@QEAAJPEAUID3D11DeviceContext1@@PEAUID3D11Resource@@II1@Z"}
-{"/procedure_size":154,"/rva":126112,"/size":154,"/vaddr":6442577056,"@id":"CDXGIFactory::EnumAdapters"}
+{"/rva":17384,"/size":0,"/vaddr":6442468328,"@id":"??1?$CDXGIUseCountedObjectImpl@UILockOwner@@UIDXGIIndirectSwapChain@@@@QEAA@XZ"}
+{"/rva":528672,"/size":56,"/vaddr":6442979616,"@id":"??1?$CDelegatingUseCountedObject@VCD3D12Resource@@@@UEAA@XZ"}
+{"/rva":614036,"/size":36,"/vaddr":6443064980,"@id":"??1?$_Alloc_construct_ptr@V?$allocator@U?$_Tree_node@U?$pair@$$CBKV?$function@$$A6AXXZ@std@@@std@@PEAX@std@@@std@@@std@@QEAA@XZ"}
+{"/rva":497644,"/size":48,"/vaddr":6442948588,"@id":"??1?$map@U_LUID@@HU?$less@U_LUID@@@std@@V?$allocator@U?$pair@$$CBU_LUID@@H@std@@@3@@std@@QEAA@XZ"}
+{"/rva":689752,"/size":0,"/vaddr":6443140696,"@id":"??_C@_0BM@NMGMHFLK@MaximizedWindowedFullscreen@"}
+{"/rva":738680,"/size":0,"/vaddr":6443189624,"@id":"??_C@_0CB@BBOOADBN@Failed?5to?5read?5database?5id?50x?$CFl@"}
+{"/rva":181504,"/size":32,"/vaddr":6442632448,"@id":"?AddRef@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WMA@EAAKXZ"}
+{"/rva":158352,"/size":48,"/vaddr":6442609296,"@id":"?GetHardwareProtection@CDXGISwapChain@@UEAAJPEAH@Z"}
+{"/rva":93284,"/size":0,"/vaddr":6442544228,"@id":"?IsHdrEnabled@CDXGIOutput@@QEAA_NXZ"}
+{"/rva":184192,"/size":32,"/vaddr":6442635136,"@id":"?QueryInterface@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WNA@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":609876,"/size":1460,"/vaddr":6443060820,"@id":"?Render@CRenderPassQuad@RenderPassDx11@@QEAAJPEAUID3D11DeviceContext1@@PEAUID3D11Resource@@II1@Z"}
+{"/procedure_size":154,"/rva":123744,"/size":154,"/vaddr":6442574688,"@id":"CDXGIFactory::EnumAdapters"}
 {"/procedure_size":354,"/rva":11456,"/size":354,"/vaddr":6442462400,"@id":"CDXGIOutput::CheckOverlaySupport"}
-{"/procedure_size":30,"/rva":424509,"/size":30,"/vaddr":6442875453,"@id":"`CDXGIFactory::CreateIndirectSwapChainImpl'::`1'::catch$9"}
-{"/procedure_size":42,"/rva":59872,"/size":42,"/vaddr":6442510816,"@id":"std::_List_node<NotificationRegistry::NotificationRecord,void *>::_Free_non_head<std::allocator<std::_List_node<NotificationRegistry::NotificationRecord,void *> > >"}
+{"/procedure_size":30,"/rva":423821,"/size":30,"/vaddr":6442874765,"@id":"`CDXGIFactory::CreateIndirectSwapChainImpl'::`1'::catch$9"}
+{"/procedure_size":42,"/rva":57680,"/size":42,"/vaddr":6442508624,"@id":"std::_List_node<NotificationRegistry::NotificationRecord,void *>::_Free_non_head<std::allocator<std::_List_node<NotificationRegistry::NotificationRecord,void *> > >"}

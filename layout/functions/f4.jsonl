@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":122888,"/size":124,"@id":"??$?0UNotificationRecord@NotificationRegistry@@@?$_List_node_emplace_op2@V?$allocator@U?$_List_node@UNotificationRecord@NotificationRegistry@@PEAX@std@@@std@@@std@@QEAA@AEAV?$allocator@U?$_List_node@UNotificationRecord@NotificationRegistry@@PEAX@std@@@1@$$QEAUNotificationRecord@NotificationRegistry@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":337744,"/size":32,"@id":"??$EqualDMF@$02@@YA_NAEBUCDXGIEnumeratedMode@@0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":606048,"/size":68,"@id":"??4?$unique_refcntptr@UID3D11ShaderResourceView@@$0A@@@QEAAPEAUID3D11ShaderResourceView@@AEAV?$CComPtr@UID3D11ShaderResourceView@@@ATL@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":184960,"/size":32,"@id":"?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WOA@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":402928,"/size":16,"@id":"?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$Implements@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$ITypedEventHandler@PEAVCompositorController@Core@Composition@UI@Windows@@PEAUIInspectable@@@Foundation@Windows@@VFtmBase@23@@23@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":497024,"/size":48,"@id":"?SetLatencyHint@CDXGISwapChainDWMLegacy@@UEAAJW4DXGI_LATENCY_HINT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":175062,"/size":18,"@id":"__imp_load_CoUninitialize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":169182,"/size":18,"@id":"__imp_load_TranslateMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":327278,"/size":62,"@id":"`CDXGIOutputDuplication::ReleaseFrame'::`1'::catch$4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":198220,"/size":12,"@id":"`CMTUseCountedObject<CDXGISwapChainApplicationClass>::CMTUseCountedObject<CDXGISwapChainApplicationClass>'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":581280,"/size":107,"@id":"wistd::__function::__func<<lambda_db6af2a3a6cbd5d9d4627e39375bab36>,void __cdecl(AUTOHDR_STRENGTH_WNF const &)>::operator()"}
+{"/cfg_edges":[],"/instructions":[],"/rva":120520,"/size":124,"@id":"??$?0UNotificationRecord@NotificationRegistry@@@?$_List_node_emplace_op2@V?$allocator@U?$_List_node@UNotificationRecord@NotificationRegistry@@PEAX@std@@@std@@@std@@QEAA@AEAV?$allocator@U?$_List_node@UNotificationRecord@NotificationRegistry@@PEAX@std@@@1@$$QEAUNotificationRecord@NotificationRegistry@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":337056,"/size":32,"@id":"??$EqualDMF@$02@@YA_NAEBUCDXGIEnumeratedMode@@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":605440,"/size":68,"@id":"??4?$unique_refcntptr@UID3D11ShaderResourceView@@$0A@@@QEAAPEAUID3D11ShaderResourceView@@AEAV?$CComPtr@UID3D11ShaderResourceView@@@ATL@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":181216,"/size":32,"@id":"?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WOA@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":402240,"/size":16,"@id":"?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$Implements@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$ITypedEventHandler@PEAVCompositorController@Core@Composition@UI@Windows@@PEAUIInspectable@@@Foundation@Windows@@VFtmBase@23@@23@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":496368,"/size":48,"@id":"?SetLatencyHint@CDXGISwapChainDWMLegacy@@UEAAJW4DXGI_LATENCY_HINT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":172582,"/size":18,"@id":"__imp_load_CoUninitialize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":166702,"/size":18,"@id":"__imp_load_TranslateMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":326590,"/size":62,"@id":"`CDXGIOutputDuplication::ReleaseFrame'::`1'::catch$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":194460,"/size":12,"@id":"`CMTUseCountedObject<CDXGISwapChainApplicationClass>::CMTUseCountedObject<CDXGISwapChainApplicationClass>'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":580672,"/size":107,"@id":"wistd::__function::__func<<lambda_db6af2a3a6cbd5d9d4627e39375bab36>,void __cdecl(AUTOHDR_STRENGTH_WNF const &)>::operator()"}

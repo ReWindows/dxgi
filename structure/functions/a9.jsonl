@@ -1,6 +1,5 @@
 {"@id":"??$_Allocate@$0BA@U_Default_allocate_traits@std@@$0A@@std@@YAPEAX_K@Z","symbol_ids":["??$_Allocate@$0BA@U_Default_allocate_traits@std@@$0A@@std@@YAPEAX_K@Z","std::_Allocate<16,std::_Default_allocate_traits,0>"]}
 {"@id":"??1CDxgiEtwProfilePair@@QEAA@XZ","symbol_ids":["??1CDxgiEtwProfilePair@@QEAA@XZ"]}
-{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_AutoHDRHybridRender@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_AutoHDRHybridRender@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
 {"@id":"?Initialize@WaitableFence@RenderPassDx12@@QEAAJPEAUID3D12Device4@@@Z","symbol_ids":["?Initialize@WaitableFence@RenderPassDx12@@QEAAJPEAUID3D12Device4@@@Z"]}
 {"@id":"?IsEqualObject@?$CComPtrBase@UIDXGISurface@@@ATL@@QEAA_NPEAUIUnknown@@@Z","symbol_ids":["?IsEqualObject@?$CComPtrBase@UIDXGISurface@@@ATL@@QEAA_NPEAUIUnknown@@@Z"]}
 {"@id":"?IsSoftware@SAdapterDesc@@QEBA_NXZ","symbol_ids":["?IsSoftware@SAdapterDesc@@QEBA_NXZ","SAdapterDesc::IsSoftware"]}

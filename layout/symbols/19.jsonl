@@ -1,21 +1,20 @@
-{"/rva":354076,"/size":60,"/vaddr":6442805020,"@id":"??$_Uninitialized_value_construct_n@V?$allocator@UDISPLAYCONFIG_PATH_INFO@@@std@@@std@@YAPEAUDISPLAYCONFIG_PATH_INFO@@PEAU1@_KAEAV?$allocator@UDISPLAYCONFIG_PATH_INFO@@@0@@Z"}
+{"/rva":353388,"/size":60,"/vaddr":6442804332,"@id":"??$_Uninitialized_value_construct_n@V?$allocator@UDISPLAYCONFIG_PATH_INFO@@@std@@@std@@YAPEAUDISPLAYCONFIG_PATH_INFO@@PEAU1@_KAEAV?$allocator@UDISPLAYCONFIG_PATH_INFO@@@0@@Z"}
 {"/rva":10480,"/size":0,"/vaddr":6442461424,"@id":"??1?$CComPtrBase@VCDXGIBaseAdapter@@@ATL@@QEAA@XZ"}
-{"/rva":319504,"/size":12,"/vaddr":6442770448,"@id":"??1SafeHANDLE@@QEAA@XZ"}
-{"/rva":735728,"/size":0,"/vaddr":6443186672,"@id":"??_C@_0CI@NHLCACFB@Failed?5to?5get?5TAG_REG_VALUE_DAT@"}
-{"/rva":704624,"/size":0,"/vaddr":6443155568,"@id":"??_C@_0DB@MIELKBEF@RtlStringCchCatW?5failed?5to?5cat?5@"}
-{"/rva":703488,"/size":0,"/vaddr":6443154432,"@id":"??_C@_0DF@IPNAMCOL@AslRegistryGetKey?5failed?5to?5ope@"}
-{"/rva":106472,"/size":136,"/vaddr":6442557416,"@id":"?New@?$CDXGIIUnknownNotifier@VCDXGISwapChain@@VCDXGIFactory@@@@SAPEAV1@PEAVCDXGISwapChain@@PEAVCDXGIFactory@@P6AX10@Z@Z"}
-{"/rva":183472,"/size":32,"/vaddr":6442634416,"@id":"?Release@?$CComObject@VCDXGIOutputDuplication@@@ATL@@W7EAAKXZ"}
-{"/rva":176748,"/size":132,"/vaddr":6442627692,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_AutoHDRHybridRender@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
-{"/rva":333940,"/size":100,"/vaddr":6442784884,"@id":"?Retrieve@CPrivateData@@QEBAXPEAX@Z"}
+{"/rva":318816,"/size":12,"/vaddr":6442769760,"@id":"??1SafeHANDLE@@QEAA@XZ"}
+{"/rva":735664,"/size":0,"/vaddr":6443186608,"@id":"??_C@_0CI@NHLCACFB@Failed?5to?5get?5TAG_REG_VALUE_DAT@"}
+{"/rva":704432,"/size":0,"/vaddr":6443155376,"@id":"??_C@_0DB@MIELKBEF@RtlStringCchCatW?5failed?5to?5cat?5@"}
+{"/rva":703296,"/size":0,"/vaddr":6443154240,"@id":"??_C@_0DF@IPNAMCOL@AslRegistryGetKey?5failed?5to?5ope@"}
+{"/rva":104104,"/size":136,"/vaddr":6442555048,"@id":"?New@?$CDXGIIUnknownNotifier@VCDXGISwapChain@@VCDXGIFactory@@@@SAPEAV1@PEAVCDXGISwapChain@@PEAVCDXGIFactory@@P6AX10@Z@Z"}
+{"/rva":179728,"/size":32,"/vaddr":6442630672,"@id":"?Release@?$CComObject@VCDXGIOutputDuplication@@@ATL@@W7EAAKXZ"}
+{"/rva":333252,"/size":100,"/vaddr":6442784196,"@id":"?Retrieve@CPrivateData@@QEBAXPEAX@Z"}
 {"/rva":849512,"/size":0,"/vaddr":6443300456,"@id":"?_OptionsStorage@?1??__local_stdio_scanf_options@@9@4_KA"}
-{"/rva":638596,"/size":136,"/vaddr":6443089540,"@id":"AslFileFreeAttributes"}
-{"/procedure_size":165,"/rva":110240,"/size":165,"/vaddr":6442561184,"@id":"SPresentArgsCore<CDXGISwapChainWrapper>::SPresentArgsCore<CDXGISwapChainWrapper>"}
+{"/rva":637972,"/size":136,"/vaddr":6443088916,"@id":"AslFileFreeAttributes"}
+{"/procedure_size":165,"/rva":107872,"/size":165,"/vaddr":6442558816,"@id":"SPresentArgsCore<CDXGISwapChainWrapper>::SPresentArgsCore<CDXGISwapChainWrapper>"}
 {"/rva":688732,"/size":0,"/vaddr":6443139676,"@id":"__guard_iat_table"}
 {"/rva":897992,"/size":0,"/vaddr":6443348936,"@id":"__imp_GetWindowRect"}
-{"/rva":163016,"/size":48,"/vaddr":6442613960,"@id":"__scrt_dllmain_crt_thread_attach"}
-{"/rva":167676,"/size":0,"/vaddr":6442618620,"@id":"__tailMerge_ext_ms_win_gdi_dc_create_l1_1_0_dll"}
-{"/procedure_size":34,"/rva":444876,"/size":34,"/vaddr":6442895820,"@id":"`CDXGISwapChain::GetLastPresentCount'::`2'::SAPIETWHelper::~SAPIETWHelper"}
-{"/procedure_size":12,"/rva":192108,"/size":12,"/vaddr":6442643052,"@id":"`CDXGISwapChain::InitBufferConverter'::`1'::dtor$1"}
-{"/procedure_size":213,"/rva":138108,"/size":213,"/vaddr":6442589052,"@id":"std::map<_LUID,int,std::less<_LUID>,std::allocator<std::pair<_LUID const ,int> > >::_Try_emplace<_LUID const &>"}
+{"/rva":160536,"/size":48,"/vaddr":6442611480,"@id":"__scrt_dllmain_crt_thread_attach"}
+{"/rva":165196,"/size":0,"/vaddr":6442616140,"@id":"__tailMerge_ext_ms_win_gdi_dc_create_l1_1_0_dll"}
+{"/procedure_size":34,"/rva":444188,"/size":34,"/vaddr":6442895132,"@id":"`CDXGISwapChain::GetLastPresentCount'::`2'::SAPIETWHelper::~SAPIETWHelper"}
+{"/procedure_size":12,"/rva":188353,"/size":12,"/vaddr":6442639297,"@id":"`CDXGISwapChain::InitBufferConverter'::`1'::dtor$1"}
+{"/procedure_size":213,"/rva":135628,"/size":213,"/vaddr":6442586572,"@id":"std::map<_LUID,int,std::less<_LUID>,std::allocator<std::pair<_LUID const ,int> > >::_Try_emplace<_LUID const &>"}
 {"/rva":681808,"/size":0,"/vaddr":6443132752,"@id":"api-ms-win-core-version-l1-1-0_NULL_THUNK_DATA"}
