@@ -21,6 +21,6 @@
 {"@id":"SdbGetTagFromTagID","symbol_ids":["SdbGetTagFromTagID"]}
 {"@id":"__imp_load_QueryIsPowerSettingsForcingPowerSavingGPUPreference","symbol_ids":["__imp_load_QueryIsPowerSettingsForcingPowerSavingGPUPreference"]}
 {"@id":"`CDXGIFactory::CreateSwapChainImpl'::`1'::catch$19","symbol_ids":["`CDXGIFactory::CreateSwapChainImpl'::`1'::catch$19"]}
-{"@id":"`CModule::IsSystemOrNonGameProcess'::`1'::dtor$3","symbol_ids":["`CModule::IsSystemOrNonGameProcess'::`1'::dtor$3"]}
+{"@id":"`CModule::IsSystemOrNonGameProcess'::`1'::dtor$3","symbol_ids":["`CModule::IsSystemOrNonGameProcess'::`1'::dtor$3","`CModule::ShowNotification'::`1'::dtor$0"]}
 {"@id":"`TComObject<CD3D12Device>::CreateInstance'::`1'::dtor$2","symbol_ids":["`TComObject<CD3D12Device>::CreateInstance'::`1'::dtor$2"]}
 {"@id":"wil_details_FeatureStateCache_TryEnableDeviceUsageFastPath","symbol_ids":["wil_details_FeatureStateCache_TryEnableDeviceUsageFastPath"]}

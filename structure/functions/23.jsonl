@@ -4,7 +4,6 @@
 {"@id":"??$make_shared@VCShaderResourceBuilderDx12@RenderPassDx12@@$$V@std@@YA?AV?$shared_ptr@VCShaderResourceBuilderDx12@RenderPassDx12@@@0@XZ","symbol_ids":["??$make_shared@VCShaderResourceBuilderDx12@RenderPassDx12@@$$V@std@@YA?AV?$shared_ptr@VCShaderResourceBuilderDx12@RenderPassDx12@@@0@XZ"]}
 {"@id":"??0DCompositionInfo@CLazyModule@@QEAA@XZ","symbol_ids":["??0DCompositionInfo@CLazyModule@@QEAA@XZ"]}
 {"@id":"??1?$unique_storage@U?$handle_invalid_resource_policy@P6AHPEAX@Z$1?CloseHandle@@YAH0@Z@details@wil@@@details@wil@@QEAA@XZ","symbol_ids":["??1?$unique_storage@U?$handle_invalid_resource_policy@P6AHPEAX@Z$1?CloseHandle@@YAH0@Z@details@wil@@@details@wil@@QEAA@XZ","??1?$unique_storage@U?$handle_null_resource_policy@P6AHPEAX@Z$1?CloseHandle@@YAH0@Z@details@wil@@@details@wil@@QEAA@XZ"]}
-{"@id":"??4?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAAEAV01@$$QEAV01@@Z","symbol_ids":["??4?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAAEAV01@$$QEAV01@@Z"]}
 {"@id":"??_L@YAXPEAX_K1P6AX0@Z2@Z","symbol_ids":["??_L@YAXPEAX_K1P6AX0@Z2@Z"]}
 {"@id":"?FinalConstruct@CDXGISwapChainApplicationClass@@QEAAXAEBUTConstructorArgs@CDXGISwapChain@@@Z","symbol_ids":["?FinalConstruct@CDXGISwapChainApplicationClass@@QEAAXAEBUTConstructorArgs@CDXGISwapChain@@@Z"]}
 {"@id":"?GetCompositionSurface@CDXGISwapChain@@WBA@EAAJPEAPEAX@Z","symbol_ids":["?GetCompositionSurface@CDXGISwapChain@@WBA@EAAJPEAPEAX@Z"]}

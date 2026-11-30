@@ -12,4 +12,5 @@
 {"@id":"AslFileNotFound","symbol_ids":["AslFileNotFound"]}
 {"@id":"__imp_load_OpenPackageInfoByFullName","symbol_ids":["__imp_load_OpenPackageInfoByFullName"]}
 {"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$18","symbol_ids":["`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$18"]}
+{"@id":"`CSREffectDx12::GetExtOutputData'::`1'::dtor$2","symbol_ids":["`CSREffectDx12::GetExtOutputData'::`1'::dtor$2"]}
 {"@id":"wil_details_NtQueryWnfStateData","symbol_ids":["wil_details_NtQueryWnfStateData"]}

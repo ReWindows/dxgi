@@ -15,4 +15,3 @@
 {"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$14","symbol_ids":["`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$14"]}
 {"@id":"`CDXGISwapChain::ScenarioResizeBuffers'::`1'::catch$2","symbol_ids":["`CDXGISwapChain::ScenarioResizeBuffers'::`1'::catch$2"]}
 {"@id":"`CSREffectDx12::InitializeSREngine'::`1'::dtor$2","symbol_ids":["`CSREffectDx12::InitializeSREngine'::`1'::dtor$2"]}
-{"@id":"`SREffectRenderPassDx12::CDSRProvider::GetDSRDevice'::`1'::dtor$1","symbol_ids":["`SREffectRenderPassDx12::CDSRProvider::GetDSRDevice'::`1'::dtor$1"]}

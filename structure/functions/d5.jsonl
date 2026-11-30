@@ -8,7 +8,6 @@
 {"@id":"?EnsureSubscribedToFeatureConfigurationChanges@details@wil@@YAIXZ","symbol_ids":["?EnsureSubscribedToFeatureConfigurationChanges@details@wil@@YAIXZ"]}
 {"@id":"?GetLastErrorFailHr@details@wil@@YAJXZ","symbol_ids":["?GetLastErrorFailHr@details@wil@@YAJXZ"]}
 {"@id":"?GetRestrictToOutput@CDXGISwapChain@@UEAAJPEAPEAUIDXGIOutput@@@Z","symbol_ids":["?GetRestrictToOutput@CDXGISwapChain@@UEAAJPEAPEAUIDXGIOutput@@@Z"]}
-{"@id":"?GetSRDesc@CDSRProvider@SREffectRenderPassDx12@@QEAAJPEAUIDSRDevice@@AEBUSRSwapChainInfo@2@PEAUDSR_SUPERRES_VARIANT_DESC_INTERNAL@@@Z","symbol_ids":["?GetSRDesc@CDSRProvider@SREffectRenderPassDx12@@QEAAJPEAUIDSRDevice@@AEBUSRSwapChainInfo@2@PEAUDSR_SUPERRES_VARIANT_DESC_INTERNAL@@@Z"]}
 {"@id":"?MakeWindowAssociation@CDXGISwapChain@@QEAAXI@Z","symbol_ids":["?MakeWindowAssociation@CDXGISwapChain@@QEAAXI@Z"]}
 {"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@WHI@EAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@WHI@EAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@UEAAKXZ","symbol_ids":["?Release@?$CComObject@VCDXGIFactory@@@ATL@@UEAAKXZ"]}

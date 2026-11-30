@@ -2,6 +2,7 @@
 {"@id":"??1?$_List_node_emplace_op2@V?$allocator@U?$_List_node@U?$pair@$$CB_KUapartment_variable_storage@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@std@@PEAX@std@@@std@@@std@@QEAA@XZ","symbol_ids":["??1?$_List_node_emplace_op2@V?$allocator@U?$_List_node@U?$pair@$$CB_KUapartment_variable_storage@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@std@@PEAX@std@@@std@@@std@@QEAA@XZ"]}
 {"@id":"?AddRef@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WIA@EAAKXZ","symbol_ids":["?AddRef@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WIA@EAAKXZ"]}
 {"@id":"?ApplyDedicatedMemoryForUMA@@YAXPEAUDXGI_ADAPTER_DESC3@@@Z","symbol_ids":["?ApplyDedicatedMemoryForUMA@@YAXPEAUDXGI_ADAPTER_DESC3@@@Z"]}
+{"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_AutoSR_PerfMode@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_AutoSR_PerfMode@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
 {"@id":"?GetFrameStatisticsImpl@CDXGIOutput@@QEAAJPEAUDXGI_FRAME_STATISTICS@@@Z","symbol_ids":["?GetFrameStatisticsImpl@CDXGIOutput@@QEAAJPEAUDXGI_FRAME_STATISTICS@@@Z"]}
 {"@id":"?IsRef@@YA_NPEAUHINSTANCE__@@@Z","symbol_ids":["?IsRef@@YA_NPEAUHINSTANCE__@@@Z"]}
 {"@id":"?ProxyFlipBufferIndex@?$CFlipPresentToDWM@UCDXGISwapChainWrapper@@@@QEAAIXZ","symbol_ids":["?ProxyFlipBufferIndex@?$CFlipPresentToDWM@UCDXGISwapChainWrapper@@@@QEAAIXZ"]}

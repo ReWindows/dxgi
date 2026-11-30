@@ -1,19 +1,20 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":465128,"/size":60,"@id":"??0exception@std@@QEAA@AEBV01@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":576600,"/size":48,"@id":"??1?$_List_node_emplace_op2@V?$allocator@U?$_List_node@U?$pair@$$CB_KUapartment_variable_storage@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@std@@PEAX@std@@@std@@@std@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":579696,"/size":32,"@id":"?AddRef@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WIA@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":480484,"/size":88,"@id":"?ApplyDedicatedMemoryForUMA@@YAXPEAUDXGI_ADAPTER_DESC3@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":231792,"/size":304,"@id":"?GetFrameStatisticsImpl@CDXGIOutput@@QEAAJPEAUDXGI_FRAME_STATISTICS@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":337556,"/size":124,"@id":"?IsRef@@YA_NPEAUHINSTANCE__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":297868,"/size":80,"@id":"?ProxyFlipBufferIndex@?$CFlipPresentToDWM@UCDXGISwapChainWrapper@@@@QEAAIXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":594704,"/size":16,"@id":"?QueryInterface@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":247500,"/size":744,"@id":"?RecordUsageInternal@RawUsageIndex@details_abi@wil@@AEAA_NPEAX_K01I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":379344,"/size":24,"@id":"?SetPrivateFrameDuration@CDXGISwapChain@@UEAAJII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":628948,"/size":64,"@id":"?make_string_tag@tson@@YA?AUstring_tag@1@PEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":456980,"/size":12,"@id":"HeapFree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":816860,"/size":25,"@id":"`<lambda_071a04d8bb0df081b0465a6044f50b74>::operator()'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":808214,"/size":12,"@id":"`CDXGIAdapter::CheckInterfaceSupport'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":808916,"/size":12,"@id":"`CDXGIFactory::CreateSwapChainImpl'::`1'::dtor$4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":809456,"/size":54,"@id":"`CDXGISwapChain::IsColorSpaceSupported'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":817877,"/size":12,"@id":"`CLazyModule::DCompositionInfo::UpdateComposition'::`1'::dtor$8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":821011,"/size":55,"@id":"`std::vector<ATL::CComPtr<ID3D12Fence>,std::allocator<ATL::CComPtr<ID3D12Fence> > >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":810583,"/size":44,"@id":"`std::vector<GpuPreferenceAdapterInfo,std::allocator<GpuPreferenceAdapterInfo> >::_Emplace_reallocate<GpuPreferenceAdapterInfo>'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":464408,"/size":60,"@id":"??0exception@std@@QEAA@AEBV01@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":573992,"/size":48,"@id":"??1?$_List_node_emplace_op2@V?$allocator@U?$_List_node@U?$pair@$$CB_KUapartment_variable_storage@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@std@@PEAX@std@@@std@@@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":577088,"/size":32,"@id":"?AddRef@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WIA@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":479764,"/size":88,"@id":"?ApplyDedicatedMemoryForUMA@@YAXPEAUDXGI_ADAPTER_DESC3@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":612540,"/size":232,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_AutoSR_PerfMode@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":230432,"/size":304,"@id":"?GetFrameStatisticsImpl@CDXGIOutput@@QEAAJPEAUDXGI_FRAME_STATISTICS@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":336196,"/size":124,"@id":"?IsRef@@YA_NPEAUHINSTANCE__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":296508,"/size":80,"@id":"?ProxyFlipBufferIndex@?$CFlipPresentToDWM@UCDXGISwapChainWrapper@@@@QEAAIXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":592080,"/size":16,"@id":"?QueryInterface@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":246140,"/size":744,"@id":"?RecordUsageInternal@RawUsageIndex@details_abi@wil@@AEAA_NPEAX_K01I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":377184,"/size":24,"@id":"?SetPrivateFrameDuration@CDXGISwapChain@@UEAAJII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":627412,"/size":64,"@id":"?make_string_tag@tson@@YA?AUstring_tag@1@PEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":456260,"/size":12,"@id":"HeapFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":817662,"/size":25,"@id":"`<lambda_071a04d8bb0df081b0465a6044f50b74>::operator()'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":809094,"/size":12,"@id":"`CDXGIAdapter::CheckInterfaceSupport'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":809814,"/size":12,"@id":"`CDXGIFactory::CreateSwapChainImpl'::`1'::dtor$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":810368,"/size":54,"@id":"`CDXGISwapChain::IsColorSpaceSupported'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":818711,"/size":12,"@id":"`CLazyModule::DCompositionInfo::UpdateComposition'::`1'::dtor$8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":821843,"/size":55,"@id":"`std::vector<ATL::CComPtr<ID3D12Fence>,std::allocator<ATL::CComPtr<ID3D12Fence> > >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":811495,"/size":44,"@id":"`std::vector<GpuPreferenceAdapterInfo,std::allocator<GpuPreferenceAdapterInfo> >::_Emplace_reallocate<GpuPreferenceAdapterInfo>'::`1'::catch$0"}

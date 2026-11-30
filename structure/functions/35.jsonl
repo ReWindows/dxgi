@@ -5,7 +5,6 @@
 {"@id":"??1DynamicSwitchPreferenceData@CModule@@QEAA@XZ","symbol_ids":["??1DynamicSwitchPreferenceData@CModule@@QEAA@XZ"]}
 {"@id":"?FlushDevice@CDXGIIndirectSwapChain@@AEAAXXZ","symbol_ids":["?FlushDevice@CDXGIIndirectSwapChain@@AEAAXXZ"]}
 {"@id":"?GetExtensionPackagePath@@YAJAEAV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEAUPACKAGE_VERSION@@@Z","symbol_ids":["?GetExtensionPackagePath@@YAJAEAV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEAUPACKAGE_VERSION@@@Z"]}
-{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_AutoSR_NotificationsConfig@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_AutoSR_NotificationsConfig@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"?SetPlaneFlipAwaySignals@CDXGISwapChainDWMLegacy@@UEAAJIPEBU_DXGI_PRESENT_PLANE_FLIP_AWAY_SIGNAL@@@Z","symbol_ids":["?SetPlaneFlipAwaySignals@CDXGISwapChainDWMLegacy@@UEAAJIPEBU_DXGI_PRESENT_PLANE_FLIP_AWAY_SIGNAL@@@Z"]}
 {"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_UxAccOptimization@@@details@wil@@QEAA_NW4ReportingKind@3@@Z","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_UxAccOptimization@@@details@wil@@QEAA_NW4ReportingKind@3@@Z"]}
 {"@id":"FreeLibrary","symbol_ids":["FreeLibrary","WINRT_IMPL_FreeLibrary"]}

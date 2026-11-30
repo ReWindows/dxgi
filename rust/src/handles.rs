@@ -1043,6 +1043,9 @@ pub struct DetourBehaviors { _opaque: [u8; 0] }
 pub struct DxgiTipTests__tip_DxgiEffectsTipTest { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct DxgiTipTests__tip_DxgiSrPerfModeTest { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct EnumAdapterByGpuPreferenceInfo { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -1331,6 +1334,9 @@ pub struct tip2_details { _opaque: [u8; 0] }
 pub struct tip2_details_merged_data_struct_DxgiTipTests___tip_DxgiEffectsTipTest__struct_DxgiTipTests___tip_DxgiEffectsTipTest { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct tip2_details_merged_data_struct_DxgiTipTests___tip_DxgiSrPerfModeTest__struct_DxgiTipTests___tip_DxgiSrPerfModeTest { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct tip2_details_shared_data_0__0__0 { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -1340,10 +1346,16 @@ pub struct tip2_details_test_data_interface { _opaque: [u8; 0] }
 pub struct tip2_test_data_control_class_tip2__details__merged_data_struct_DxgiTipTests___tip_DxgiEffectsTipTest__struct_DxgiTipTests___tip_DxgiEffectsTipTest { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct tip2_test_data_control_class_tip2__details__merged_data_struct_DxgiTipTests___tip_DxgiSrPerfModeTest__struct_DxgiTipTests___tip_DxgiSrPerfModeTest { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct tip2_test_state { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct tip2_tip_test_class_tip2__details__merged_data_struct_DxgiTipTests___tip_DxgiEffectsTipTest__struct_DxgiTipTests___tip_DxgiEffectsTipTest { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct tip2_tip_test_class_tip2__details__merged_data_struct_DxgiTipTests___tip_DxgiSrPerfModeTest__struct_DxgiTipTests___tip_DxgiSrPerfModeTest { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct tip2_vector_nothrow_struct_tip2__test_flag { _opaque: [u8; 0] }

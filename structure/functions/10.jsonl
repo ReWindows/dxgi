@@ -8,7 +8,6 @@
 {"@id":"?CloseHandle@details@wil@@YAXPEAX@Z","symbol_ids":["?CloseHandle@details@wil@@YAXPEAX@Z"]}
 {"@id":"?Read@UsageIndexProperty@details_abi@wil@@QEAA_NAEAPEAEPEAE@Z","symbol_ids":["?Read@UsageIndexProperty@details_abi@wil@@QEAA_NAEAPEAEPEAE@Z"]}
 {"@id":"?Release@?$CComObject@VCDXGIAdapter@@@ATL@@WIA@EAAKXZ","symbol_ids":["?Release@?$CComObject@VCDXGIAdapter@@@ATL@@WIA@EAAKXZ"]}
-{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_OptimizedInit@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_OptimizedInit@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"?WilApiImpl_RecordFeatureUsage@details@wil@@YAXIIIPEBD@Z","symbol_ids":["?WilApiImpl_RecordFeatureUsage@details@wil@@YAXIIIPEBD@Z"]}
 {"@id":"?_Calculate_growth@?$vector@W4DXGI_DETOUR_CALL_ID@@V?$allocator@W4DXGI_DETOUR_CALL_ID@@@std@@@std@@AEBA_K_K@Z","symbol_ids":["?_Calculate_growth@?$vector@W4DXGI_DETOUR_CALL_ID@@V?$allocator@W4DXGI_DETOUR_CALL_ID@@@std@@@std@@AEBA_K_K@Z"]}
 {"@id":"?evaluate_and_report@?$shared_data@$0A@$0A@$0A@@details@tip2@@AEAAX_J@Z","symbol_ids":["?evaluate_and_report@?$shared_data@$0A@$0A@$0A@@details@tip2@@AEAAX_J@Z"]}

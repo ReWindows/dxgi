@@ -5,7 +5,6 @@
 {"@id":"?Clear@ThreadLocalData@details_abi@wil@@QEAAXXZ","symbol_ids":["?Clear@ThreadLocalData@details_abi@wil@@QEAAXXZ"]}
 {"@id":"?DxDbSettingChangedCallbackHandler@@YAXUDX_DATABASE_SETTING_CHANGE_PAYLOAD@@@Z","symbol_ids":["?DxDbSettingChangedCallbackHandler@@YAXUDX_DATABASE_SETTING_CHANGE_PAYLOAD@@@Z"]}
 {"@id":"?ExecuteInternal@CHDRConverter@@AEAAJPEAUIUnknown@@PEAUIDXGIResource@@II1@Z","symbol_ids":["?ExecuteInternal@CHDRConverter@@AEAAJPEAUIUnknown@@PEAUIDXGIResource@@II1@Z"]}
-{"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_AutoSR_NotificationsConfig@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_AutoSR_NotificationsConfig@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
 {"@id":"?OnPrintScreen@CDXGIFactory@@QEAAH_KPEAUHWND__@@@Z","symbol_ids":["?OnPrintScreen@CDXGIFactory@@QEAAH_KPEAUHWND__@@@Z"]}
 {"@id":"?Release@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WII@EAAKXZ","symbol_ids":["?Release@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WII@EAAKXZ"]}
 {"@id":"?Release@?$promise_base@Upromise_type@?$coroutine_traits@UIAsyncAction@Foundation@Windows@winrt@@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@experimental@std@@UIAsyncAction@Foundation@Windows@winrt@@X@impl@winrt@@QEAAKXZ","symbol_ids":["?Release@?$promise_base@Upromise_type@?$coroutine_traits@UIAsyncAction@Foundation@Windows@winrt@@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@experimental@std@@UIAsyncAction@Foundation@Windows@winrt@@X@impl@winrt@@QEAAKXZ"]}
@@ -15,4 +14,3 @@
 {"@id":"__imp_load_CoCreateInstance","symbol_ids":["__imp_load_CoCreateInstance"]}
 {"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::catch$17","symbol_ids":["`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::catch$17"]}
 {"@id":"`CLazyModule::DCompositionInfo::DCompositionInfo'::`1'::dtor$7","symbol_ids":["`CLazyModule::DCompositionInfo::DCompositionInfo'::`1'::dtor$7"]}
-{"@id":"`CModule::CModule'::`1'::dtor$12","symbol_ids":["`CModule::CModule'::`1'::dtor$12"]}

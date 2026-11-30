@@ -12,4 +12,5 @@
 {"@id":"SdbpIsSdbCapabilityPresent","symbol_ids":["SdbpIsSdbCapabilityPresent"]}
 {"@id":"__imp_load_QueryFinalGPUPreferenceDecision","symbol_ids":["__imp_load_QueryFinalGPUPreferenceDecision"]}
 {"@id":"_initterm_e","symbol_ids":["_initterm_e"]}
+{"@id":"`CDXGIOutput::GetDwmDescImpl'::`1'::dtor$0","symbol_ids":["`CDXGIOutput::GetDwmDescImpl'::`1'::dtor$0","`SREffectRenderPassDx12::CDSRProvider::GetDSRDevice'::`1'::dtor$1"]}
 {"@id":"`CLazyModule::CLazyModule'::`1'::dtor$4","symbol_ids":["`CLazyModule::CLazyModule'::`1'::dtor$4"]}

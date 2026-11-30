@@ -1,15 +1,15 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":570132,"/size":92,"@id":"??$_Erase_tree@V?$allocator@U?$_Tree_node@U?$pair@$$CBW4DX_DATABASE_QUERY_TYPE@@UDX_DATABASE_SETTING_CHANGE_CALLBACK@@@std@@PEAX@std@@@std@@@?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBW4DX_DATABASE_QUERY_TYPE@@UDX_DATABASE_SETTING_CHANGE_CALLBACK@@@std@@@std@@@std@@QEAAXAEAV?$allocator@U?$_Tree_node@U?$pair@$$CBW4DX_DATABASE_QUERY_TYPE@@UDX_DATABASE_SETTING_CHANGE_CALLBACK@@@std@@PEAX@std@@@1@PEAU?$_Tree_node@U?$pair@$$CBW4DX_DATABASE_QUERY_TYPE@@UDX_DATABASE_SETTING_CHANGE_CALLBACK@@@std@@PEAX@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":495728,"/size":184,"@id":"??0CETWEvent_IDXGIOutput_GetDisplaySurfaceData@@QEAA@PEAXPEAUIDXGISurface@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":577456,"/size":88,"@id":"??R<lambda_3064d8def775c34a153ac9d1100e8714>@@QEBA@AEBUIDisplayMuxAppPreferenceFactory2@Internal@Display@Devices@Windows@winrt@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":451168,"/size":32,"@id":"?CopyF7@CDetourDis@@IEAAPEAEPEBUCOPYENTRY@1@PEAE1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":97200,"/size":624,"@id":"?FillModeDescFromDesktopWithKernel@CDXGIOutput@@QEAAXPEAUDXGI_MODE_DESC1@@PEAW4DXGI_MODE_ROTATION@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":590336,"/size":16,"@id":"?GetFrameStatistics@CDXGISwapChain@@WHI@EAAJPEAUDXGI_FRAME_STATISTICS@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36496,"/size":88,"@id":"?GetPathId@CDXGIOutput@@QEAAIXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":595936,"/size":32,"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@WMI@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":201776,"/size":332,"@id":"?WaitForVBlank@CDXGIOutput@@UEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":377792,"/size":272,"@id":"?WorkerThread@?$ThreadAffinitizedWorkerThread@W4MUTEX_COMMANDS@@@@KAKPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":602768,"/size":16,"@id":"?what@bad_any_cast@std@@UEBAPEBDXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":340704,"/size":112,"@id":"?wil_details_GetKernelBaseProcAddress@@YAP6A_JXZPEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":819474,"/size":12,"@id":"`<lambda_90af1088b8d25291c5793fec8f4e12c6>::operator()'::`1'::dtor$3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":823695,"/size":12,"@id":"`CSREffectDx12::InitializeSREngine'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":570416,"/size":44,"@id":"std::thread::_Invoke<std::tuple<<lambda_90af1088b8d25291c5793fec8f4e12c6> >,0>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":567524,"/size":92,"@id":"??$_Erase_tree@V?$allocator@U?$_Tree_node@U?$pair@$$CBW4DX_DATABASE_QUERY_TYPE@@UDX_DATABASE_SETTING_CHANGE_CALLBACK@@@std@@PEAX@std@@@std@@@?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBW4DX_DATABASE_QUERY_TYPE@@UDX_DATABASE_SETTING_CHANGE_CALLBACK@@@std@@@std@@@std@@QEAAXAEAV?$allocator@U?$_Tree_node@U?$pair@$$CBW4DX_DATABASE_QUERY_TYPE@@UDX_DATABASE_SETTING_CHANGE_CALLBACK@@@std@@PEAX@std@@@1@PEAU?$_Tree_node@U?$pair@$$CBW4DX_DATABASE_QUERY_TYPE@@UDX_DATABASE_SETTING_CHANGE_CALLBACK@@@std@@PEAX@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":493440,"/size":184,"@id":"??0CETWEvent_IDXGIOutput_GetDisplaySurfaceData@@QEAA@PEAXPEAUIDXGISurface@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":574848,"/size":88,"@id":"??R<lambda_3064d8def775c34a153ac9d1100e8714>@@QEBA@AEBUIDisplayMuxAppPreferenceFactory2@Internal@Display@Devices@Windows@winrt@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":450448,"/size":32,"@id":"?CopyF7@CDetourDis@@IEAAPEAEPEBUCOPYENTRY@1@PEAE1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":95872,"/size":624,"@id":"?FillModeDescFromDesktopWithKernel@CDXGIOutput@@QEAAXPEAUDXGI_MODE_DESC1@@PEAW4DXGI_MODE_ROTATION@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":587712,"/size":16,"@id":"?GetFrameStatistics@CDXGISwapChain@@WHI@EAAJPEAUDXGI_FRAME_STATISTICS@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36496,"/size":96,"@id":"?GetPathId@CDXGIOutput@@QEAAIXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":593312,"/size":32,"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@WMI@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200416,"/size":332,"@id":"?WaitForVBlank@CDXGIOutput@@UEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":375936,"/size":272,"@id":"?WorkerThread@?$ThreadAffinitizedWorkerThread@W4MUTEX_COMMANDS@@@@KAKPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":600144,"/size":16,"@id":"?what@bad_any_cast@std@@UEBAPEBDXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":339344,"/size":112,"@id":"?wil_details_GetKernelBaseProcAddress@@YAP6A_JXZPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":820308,"/size":12,"@id":"`<lambda_90af1088b8d25291c5793fec8f4e12c6>::operator()'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":824527,"/size":12,"@id":"`CSREffectDx12::InitializeSREngine'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":567808,"/size":44,"@id":"std::thread::_Invoke<std::tuple<<lambda_90af1088b8d25291c5793fec8f4e12c6> >,0>"}

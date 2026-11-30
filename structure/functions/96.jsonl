@@ -6,7 +6,6 @@
 {"@id":"?QueryInterfaceTest@@YA_NPEAUIUnknown@@AEBU_GUID@@@Z","symbol_ids":["?QueryInterfaceTest@@YA_NPEAUIUnknown@@AEBU_GUID@@@Z"]}
 {"@id":"?RecordLog@details@wil@@YAHJ@Z","symbol_ids":["?RecordLog@details@wil@@YAHJ@Z"]}
 {"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@WLI@EAAKXZ","symbol_ids":["?Release@?$CComObject@VCDXGIFactory@@@ATL@@WLI@EAAKXZ"]}
-{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_TestLoc02@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_TestLoc02@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"?RestoreOriginalMode@CModule@@QEAAXXZ","symbol_ids":["?RestoreOriginalMode@CModule@@QEAAXXZ"]}
 {"@id":"__scrt_uninitialize_thread_safe_statics","symbol_ids":["__scrt_uninitialize_thread_safe_statics"]}
 {"@id":"`CDXGIAdapter::RegisterHardwareContentProtectionTeardownStatusEvent'::`1'::dtor$0","symbol_ids":["`CDXGIAdapter::RegisterHardwareContentProtectionTeardownStatusEvent'::`1'::dtor$0","`CDXGISwapChain::InitializeSwapChainCompositionState'::`1'::dtor$0","`CDXGISwapChain::RegisterSwapChainInGlobalModule'::`1'::dtor$0","`CLazyModule::ETWRundown'::`1'::dtor$3","`CModule::ClearAllDetours'::`1'::dtor$0","`CModule::ClearDetour'::`1'::dtor$0","`CModule::EnsureDetour'::`1'::dtor$0","`CheckDxgiDebugDll'::`1'::dtor$0","`DxDbSettingChangedCallbackHandler'::`1'::dtor$0","`StereoModuleData::IsStereoEnabledInternal'::`1'::dtor$0","`SubsequentConfigCallback'::`1'::dtor$0"]}

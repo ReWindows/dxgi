@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 64 member(s).
+// Reconstructed from dxgi.dll by Windissect. 63 member(s).
 class CModule {
 public:
     class DetourInfo;
@@ -149,9 +149,6 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?ReportJournal@CModule@@QEAAXXZ
     void ReportJournal();
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?ResetCompatValues@CModule@@QEAAXXZ
-    void ResetCompatValues();
     // Category: Method | Source: PDB Internal
     // Symbol: ?RestoreOriginalMode@CModule@@QEAAXXZ
     void RestoreOriginalMode();

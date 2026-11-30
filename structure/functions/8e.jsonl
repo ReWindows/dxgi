@@ -2,6 +2,7 @@
 {"@id":"??1?$CComObject@VCDXGILightweightDevice@@@ATL@@UEAA@XZ","symbol_ids":["??1?$CComObject@VCDXGILightweightDevice@@@ATL@@UEAA@XZ"]}
 {"@id":"??1?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@UEAA@XZ","symbol_ids":["??1?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@UEAA@XZ"]}
 {"@id":"??1?$list@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@V?$allocator@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@@2@@std@@QEAA@XZ","symbol_ids":["??1?$list@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@V?$allocator@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@@2@@std@@QEAA@XZ"]}
+{"@id":"??1?$merged_data@U_tip_DxgiSrPerfModeTest@DxgiTipTests@@U12@@details@tip2@@QEAA@XZ","symbol_ids":["??1?$merged_data@U_tip_DxgiSrPerfModeTest@DxgiTipTests@@U12@@details@tip2@@QEAA@XZ"]}
 {"@id":"??4exception_ptr@std@@QEAAAEAV01@AEBV01@@Z","symbol_ids":["??4exception_ptr@std@@QEAAAEAV01@AEBV01@@Z"]}
 {"@id":"?AddRef@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WBA@EAAKXZ","symbol_ids":["?AddRef@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WBA@EAAKXZ"]}
 {"@id":"?DeterminePaperWhiteNits@CHDRConverter@@AEAAJAEAM@Z","symbol_ids":["?DeterminePaperWhiteNits@CHDRConverter@@AEAAJAEAM@Z"]}

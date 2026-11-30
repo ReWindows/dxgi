@@ -7,7 +7,6 @@
 {"@id":"?DisableEffects@CDXGISwapChain@@AEAAXXZ","symbol_ids":["?DisableEffects@CDXGISwapChain@@AEAAXXZ"]}
 {"@id":"?FinalRelease@CDXGIIndirectSwapChain@@QEAAXXZ","symbol_ids":["?FinalRelease@CDXGIIndirectSwapChain@@QEAAXXZ"]}
 {"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_OfficeStartup@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_OfficeStartup@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
-{"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_OptimizedInit@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_OptimizedInit@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
 {"@id":"?GetTargetForModeChangePref@@YAJIPEAH00@Z","symbol_ids":["?GetTargetForModeChangePref@@YAJIPEAH00@Z"]}
 {"@id":"?My_EnumDisplaySettingsW@@YAHPEBGKPEAU_devicemodeW@@@Z","symbol_ids":["?My_EnumDisplaySettingsW@@YAHPEBGKPEAU_devicemodeW@@@Z"]}
 {"@id":"?PostCommand@?$ThreadAffinitizedWorkerThread@W4MUTEX_COMMANDS@@@@IEAAJW4MUTEX_COMMANDS@@PEBX@Z","symbol_ids":["?PostCommand@?$ThreadAffinitizedWorkerThread@W4MUTEX_COMMANDS@@@@IEAAJW4MUTEX_COMMANDS@@PEBX@Z"]}

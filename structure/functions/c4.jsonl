@@ -12,7 +12,6 @@
 {"@id":"?clear@?$vector_nothrow@VStoredFailureInfo@wil@@@tip2@@QEAAXXZ","symbol_ids":["?clear@?$vector_nothrow@VStoredFailureInfo@wil@@@tip2@@QEAAXXZ"]}
 {"@id":"?push_node@input_archive@tson@@AEAAXXZ","symbol_ids":["?push_node@input_archive@tson@@AEAAXXZ"]}
 {"@id":"DetourCodeFromPointer","symbol_ids":["DetourCodeFromPointer"]}
-{"@id":"Feature_EnsureVerBlockCanHoldFixedInfo__private_IsEnabledDeviceUsageNoInline","symbol_ids":["Feature_EnsureVerBlockCanHoldFixedInfo__private_IsEnabledDeviceUsageNoInline"]}
 {"@id":"SdbpCheckContainment","symbol_ids":["SdbpCheckContainment"]}
 {"@id":"__imp_load_EnumDisplayMonitors","symbol_ids":["__imp_load_EnumDisplayMonitors"]}
 {"@id":"`CDXGIFactory::ApplyDynamicSwitchPreference'::`1'::dtor$0","symbol_ids":["`CDXGIFactory::ApplyDynamicSwitchPreference'::`1'::dtor$0"]}

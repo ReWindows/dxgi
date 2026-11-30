@@ -9,6 +9,7 @@
 {"@id":"?TakeRef@CDXGIOutput@@QEAAXAEBUSOutputDesc@@PEAVCDXGIAdapter@@@Z","symbol_ids":["?TakeRef@CDXGIOutput@@QEAAXAEBUSOutputDesc@@PEAVCDXGIAdapter@@@Z"]}
 {"@id":"?_FailFastImmediate_Unexpected@in1diag3@details@wil@@YAXXZ","symbol_ids":["?_FailFastImmediate_Unexpected@in1diag3@details@wil@@YAXXZ","?__throw_bad_function_call@wistd@@YAXXZ"]}
 {"@id":"?increment_reference@implements_delegate_base@impl@winrt@@QEAAIXZ","symbol_ids":["?increment_reference@implements_delegate_base@impl@winrt@@QEAAIXZ"]}
+{"@id":"?startNode@input_archive@tson@@QEAAXXZ","symbol_ids":["?startNode@input_archive@tson@@QEAAXXZ"]}
 {"@id":"AslGuidToString_UStr","symbol_ids":["AslGuidToString_UStr"]}
 {"@id":"AslRegistryGetUInt32","symbol_ids":["AslRegistryGetUInt32"]}
 {"@id":"SdbpCheckMatchingRegistryValue","symbol_ids":["SdbpCheckMatchingRegistryValue"]}

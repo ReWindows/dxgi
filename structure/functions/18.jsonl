@@ -7,6 +7,7 @@
 {"@id":"?IsYUVSwapChain@CDXGISwapChain@@QEBA_NXZ","symbol_ids":["?IsYUVSwapChain@CDXGISwapChain@@QEBA_NXZ"]}
 {"@id":"?Release@?$CUseCountedObject@VCD3D12Fence@@@@UEAAKXZ","symbol_ids":["?Release@?$CUseCountedObject@VCD3D12Fence@@@@UEAAKXZ"]}
 {"@id":"?_Change_array@?$vector@UPlaneFlipAwaySignal@CDXGISwapChain@@V?$allocator@UPlaneFlipAwaySignal@CDXGISwapChain@@@std@@@std@@AEAAXQEAUPlaneFlipAwaySignal@CDXGISwapChain@@_K1@Z","symbol_ids":["?_Change_array@?$vector@UPlaneFlipAwaySignal@CDXGISwapChain@@V?$allocator@UPlaneFlipAwaySignal@CDXGISwapChain@@@std@@@std@@AEAAXQEAUPlaneFlipAwaySignal@CDXGISwapChain@@_K1@Z"]}
+{"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_CompatShimLogging@@@details@wil@@QEAA_NW4ReportingKind@3@@Z","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_CompatShimLogging@@@details@wil@@QEAA_NW4ReportingKind@3@@Z"]}
 {"@id":"AslpMemoryRangeCheckBounds","symbol_ids":["AslpMemoryRangeCheckBounds"]}
 {"@id":"CoGetApartmentType","symbol_ids":["CoGetApartmentType","WINRT_IMPL_CoGetApartmentType"]}
 {"@id":"Feature_CompatPreallocatedVelocity55922054__private_IsEnabledDeviceUsageNoInline","symbol_ids":["Feature_CompatPreallocatedVelocity55922054__private_IsEnabledDeviceUsageNoInline"]}
