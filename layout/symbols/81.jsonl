@@ -1,12 +1,12 @@
 {"/rva":664944,"/size":0,"/vaddr":6443115888,"@id":"??_7?$CComObject@VCDXGIOutput@@@ATL@@6BCDestructionNotifier@@@"}
 {"/rva":694528,"/size":0,"/vaddr":6443145472,"@id":"??_C@_0BA@JNCOHOFL@OpenAdapter10_2@"}
-{"/rva":767352,"/size":0,"/vaddr":6443218296,"@id":"??_C@_0BD@BBKBCNOK@Invalid?5value?5type@"}
-{"/rva":769232,"/size":0,"/vaddr":6443220176,"@id":"??_C@_0BF@EBJGKNOA@AslFileMappingCreate@"}
+{"/rva":767336,"/size":0,"/vaddr":6443218280,"@id":"??_C@_0BD@BBKBCNOK@Invalid?5value?5type@"}
+{"/rva":769256,"/size":0,"/vaddr":6443220200,"@id":"??_C@_0BF@EBJGKNOA@AslFileMappingCreate@"}
 {"/rva":739160,"/size":0,"/vaddr":6443190104,"@id":"??_C@_0BO@KMGHLJLC@Failed?5to?5get?5the?5database?5ID@"}
 {"/rva":742840,"/size":0,"/vaddr":6443193784,"@id":"??_C@_0BP@NLPCOOD@SdbpCheckAttribute?5failed?5?$FL?$CFx?$FN@"}
-{"/rva":766728,"/size":0,"/vaddr":6443217672,"@id":"??_C@_0CL@HJAMGFDB@AslpPathWildcardAllocMatchNode?5@"}
+{"/rva":766672,"/size":0,"/vaddr":6443217616,"@id":"??_C@_0CL@HJAMGFDB@AslpPathWildcardAllocMatchNode?5@"}
 {"/rva":711024,"/size":0,"/vaddr":6443161968,"@id":"??_C@_0N@KMLHMLMA@BC5_TYPELESS@"}
-{"/rva":765192,"/size":0,"/vaddr":6443216136,"@id":"??_C@_1BI@CLEAEAIO@?$AA?$CF?$AAs?$AAy?$AAs?$AAn?$AAa?$AAt?$AAi?$AAv?$AAe?$AA?$CF@"}
+{"/rva":765272,"/size":0,"/vaddr":6443216216,"@id":"??_C@_1BI@CLEAEAIO@?$AA?$CF?$AAs?$AAy?$AAs?$AAn?$AAa?$AAt?$AAi?$AAv?$AAe?$AA?$CF@"}
 {"/rva":696368,"/size":0,"/vaddr":6443147312,"@id":"??_C@_1EC@LIDNENEK@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAn?$AAt?$AAu?$AAs@"}
 {"/rva":428608,"/size":909,"/vaddr":6442879552,"@id":"?DumpObject@CDXGIFactory@@UEAAJPEAUIUnknown@@@Z"}
 {"/rva":399696,"/size":104,"/vaddr":6442850640,"@id":"?GenerateBlockListAdapterString@CDriverBlockList@@AEBAXAEBUSAdapterDesc@@_NPEAG_K@Z"}
@@ -23,7 +23,7 @@
 {"/rva":681000,"/size":0,"/vaddr":6443131944,"@id":"__imp_GetModuleHandleExA"}
 {"/rva":897736,"/size":0,"/vaddr":6443348680,"@id":"__imp_PeekMessageA"}
 {"/rva":682600,"/size":0,"/vaddr":6443133544,"@id":"__imp_ZwQueryValueKey"}
-{"/rva":774096,"/size":0,"/vaddr":6443225040,"@id":"__real@42c80000"}
+{"/rva":774120,"/size":0,"/vaddr":6443225064,"@id":"__real@42c80000"}
 {"/rva":165462,"/size":12,"/vaddr":6442616406,"@id":"_initterm"}
 {"/procedure_size":12,"/rva":458667,"/size":12,"/vaddr":6442909611,"@id":"`CDXGISwapChain::EnsureChildDeviceInternal'::`1'::dtor$2"}
 {"/procedure_size":25,"/rva":4800,"/size":25,"/vaddr":6442455744,"@id":"`dynamic initializer for 'g_Telemetry''"}

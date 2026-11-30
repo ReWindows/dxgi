@@ -15,7 +15,7 @@
 {"/rva":849120,"/size":0,"/vaddr":6443300064,"@id":"?g_CompatStringCache@@3V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@A"}
 {"/procedure_size":558,"/rva":51456,"/size":558,"/vaddr":6442502400,"@id":"CDXGIFactory::FinalConstruct"}
 {"/rva":734048,"/size":0,"/vaddr":6443184992,"@id":"_GUID_45d64a29_a63e_4cb6_b498_5781d298cb4f"}
-{"/rva":830976,"/size":0,"/vaddr":6443281920,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_core_com_l1_1_0_dll"}
+{"/rva":830992,"/size":0,"/vaddr":6443281936,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_core_com_l1_1_0_dll"}
 {"/rva":682736,"/size":0,"/vaddr":6443133680,"@id":"__imp_RtlLookupFunctionEntry"}
 {"/rva":171993,"/size":18,"/vaddr":6442622937,"@id":"__imp_load_D3DKMTGetPostCompositionCaps"}
 {"/procedure_size":12,"/rva":196592,"/size":12,"/vaddr":6442647536,"@id":"`CDXGISwapChain::GetDirectFlipAddRefedOutput'::`1'::dtor$1"}

@@ -1,10 +1,10 @@
 {"/rva":92624,"/size":0,"/vaddr":6442543568,"@id":"??1?$CComPtr@UIDXGIOutput@@@ATL@@QEAA@XZ"}
 {"/rva":678840,"/size":0,"/vaddr":6443129784,"@id":"??_7CD3D12Resource@@6BIDXGIResource1@@@"}
-{"/rva":772032,"/size":0,"/vaddr":6443222976,"@id":"??_C@_08EFCIKEPK@?4securom@"}
+{"/rva":771976,"/size":0,"/vaddr":6443222920,"@id":"??_C@_08EFCIKEPK@?4securom@"}
 {"/rva":727512,"/size":0,"/vaddr":6443178456,"@id":"??_C@_0BE@BHBILKJF@?4?4?4_FLIP_SEQUENTIAL@"}
 {"/rva":704496,"/size":0,"/vaddr":6443155440,"@id":"??_C@_0CA@CDKIHLH@RtlStringCchLengthW?5failed?5?$FL?$CFx?$FN@"}
 {"/rva":701560,"/size":0,"/vaddr":6443152504,"@id":"??_C@_0DA@KCECELIM@Failed?5to?5determine?5if?5ownershi@"}
-{"/rva":771464,"/size":0,"/vaddr":6443222408,"@id":"??_C@_1DE@HIDLCMCE@?$AA?2?$AAS?$AAt?$AAr?$AAi?$AAn?$AAg?$AAF?$AAi?$AAl?$AAe?$AAI?$AAn?$AAf?$AAo@"}
+{"/rva":771376,"/size":0,"/vaddr":6443222320,"@id":"??_C@_1DE@HIDLCMCE@?$AA?2?$AAS?$AAt?$AAr?$AAi?$AAn?$AAg?$AAF?$AAi?$AAl?$AAe?$AAI?$AAn?$AAf?$AAo@"}
 {"/rva":332252,"/size":117,"/vaddr":6442783196,"@id":"?CreateInstance@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@SAJPEAPEAV12@@Z"}
 {"/rva":128640,"/size":0,"/vaddr":6442579584,"@id":"?CreateSoftwareAdapter@CDXGIFactory@@UEAAJPEAUHINSTANCE__@@PEAPEAUIDXGIAdapter@@@Z"}
 {"/rva":217146,"/size":154,"/vaddr":6442668090,"@id":"?GetMetaDataInternal@CDXGIIndirectSwapChain@@AEAAJIPEAXPEAI_N@Z"}
@@ -17,7 +17,7 @@
 {"/rva":723384,"/size":0,"/vaddr":6443174328,"@id":"_GUID_3052b611_56c3_4c3e_8bf3_f6e1ad473f06"}
 {"/rva":716136,"/size":0,"/vaddr":6443167080,"@id":"_TraceLoggingMetadata"}
 {"/rva":163720,"/size":48,"/vaddr":6442614664,"@id":"__scrt_uninitialize_crt"}
-{"/rva":774208,"/size":0,"/vaddr":6443225152,"@id":"__xmm@00000003000000030000000300000015"}
+{"/rva":774224,"/size":0,"/vaddr":6443225168,"@id":"__xmm@00000003000000030000000300000015"}
 {"/rva":165654,"/size":12,"/vaddr":6442616598,"@id":"_o__configure_narrow_argv"}
 {"/procedure_size":12,"/rva":383056,"/size":12,"/vaddr":6442834000,"@id":"`CDXGIOutput::OverwriteRef'::`1'::dtor$1"}
 {"/procedure_size":12,"/rva":191982,"/size":12,"/vaddr":6442642926,"@id":"`CDXGISwapChain::BindToDwm'::`1'::dtor$1"}

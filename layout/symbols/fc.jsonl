@@ -6,7 +6,7 @@
 {"/rva":131808,"/size":0,"/vaddr":6442582752,"@id":"??1_List_node_remove_op@?$list@PEAVCDXGIAdapter@@V?$allocator@PEAVCDXGIAdapter@@@std@@@std@@QEAA@XZ"}
 {"/rva":655712,"/size":0,"/vaddr":6443106656,"@id":"??_7CDXGISwapChainApplicationClass@@6BIDXGISwapChainDWM1@@@"}
 {"/rva":689636,"/size":0,"/vaddr":6443140580,"@id":"??_C@_06FNAJFFKA@Hybrid@"}
-{"/rva":770808,"/size":0,"/vaddr":6443221752,"@id":"??_C@_0BG@NGDGBFBB@Version?5block?5invalid@"}
+{"/rva":770744,"/size":0,"/vaddr":6443221688,"@id":"??_C@_0BG@NGDGBFBB@Version?5block?5invalid@"}
 {"/rva":692104,"/size":0,"/vaddr":6443143048,"@id":"??_C@_0BK@OGDEJGGH@D3DKMTSetStablePowerState@"}
 {"/rva":726080,"/size":0,"/vaddr":6443177024,"@id":"??_C@_1DE@NHMBIJHP@?$AAD?$AAX?$AAG?$AA?3?$AAP?$AAC?$AAI?$AA_?$AAV?$AAE?$AAN?$AA_?$AA?$CF?$AA0?$AA4@"}
 {"/rva":134976,"/size":16,"/vaddr":6442585920,"@id":"?Map@CD3D12Resource@@UEAAJPEAUDXGI_MAPPED_RECT@@I@Z"}
@@ -15,9 +15,9 @@
 {"/rva":489988,"/size":76,"/vaddr":6442940932,"@id":"?UpdateMaxMinRect@FullscreenPresentInfo@@QEAAX_NAEAUtagRECT@@AEBU2@@Z"}
 {"/rva":676976,"/size":0,"/vaddr":6443127920,"@id":"?_entries@?1??_GetEntries@CDXGILightweightDevice@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B"}
 {"/procedure_size":44,"/rva":17216,"/size":44,"/vaddr":6442468160,"@id":"CMTUseCountedObject<CDXGISwapChainApplicationClass>::`scalar deleting destructor'"}
-{"/rva":829952,"/size":0,"/vaddr":6443280896,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntuser_uicontext_ext_l1_1_0_dll"}
+{"/rva":829968,"/size":0,"/vaddr":6443280912,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntuser_uicontext_ext_l1_1_0_dll"}
 {"/rva":898184,"/size":0,"/vaddr":6443349128,"@id":"__imp_GetDeviceCaps"}
-{"/rva":774016,"/size":0,"/vaddr":6443224960,"@id":"__real@3d000000"}
+{"/rva":774036,"/size":0,"/vaddr":6443224980,"@id":"__real@3d000000"}
 {"/rva":850980,"/size":0,"/vaddr":6443301924,"@id":"__scrt_current_native_startup_state"}
 {"/rva":174430,"/size":0,"/vaddr":6442625374,"@id":"__tailMerge_ext_ms_win_dx_dxdbhelper_l1_1_1_dll"}
 {"/rva":170912,"/size":0,"/vaddr":6442621856,"@id":"__tailMerge_ext_ms_win_ntuser_private_l1_1_1_dll"}

@@ -7,7 +7,7 @@
 {"/rva":656272,"/size":0,"/vaddr":6443107216,"@id":"??_7CDXGISwapChain@@6BIUseCounted2@@@"}
 {"/rva":670032,"/size":0,"/vaddr":6443120976,"@id":"??_7CSourceBits@@6B@"}
 {"/rva":712768,"/size":0,"/vaddr":6443163712,"@id":"??_C@_0BB@FGGDOPNA@ASTC_10X10_FLOAT@"}
-{"/rva":705256,"/size":0,"/vaddr":6443156200,"@id":"??_C@_0BI@JOOHLFOI@AslpPathWildcardPopNode@"}
+{"/rva":705328,"/size":0,"/vaddr":6443156272,"@id":"??_C@_0BI@JOOHLFOI@AslpPathWildcardPopNode@"}
 {"/rva":740664,"/size":0,"/vaddr":6443191608,"@id":"??_C@_0DG@DODPIDEF@SdbFileDetails?5missing?5array?5it@"}
 {"/rva":742104,"/size":0,"/vaddr":6443193048,"@id":"??_C@_0DG@GGNJABMO@PDB?5was?5not?5supplied?5for?5InitOn@"}
 {"/rva":691072,"/size":0,"/vaddr":6443142016,"@id":"??_C@_1DE@OPMJNNKG@?$AA_?$AAD?$AA3?$AAD?$AAF?$AAu?$AAl?$AAl?$AAs?$AAc?$AAr?$AAe?$AAe?$AAn?$AAW@"}
@@ -29,10 +29,10 @@
 {"/procedure_size":1401,"/rva":77808,"/size":1401,"/vaddr":6442528752,"@id":"SAdapterDesc::FillInDesc"}
 {"/rva":707600,"/size":0,"/vaddr":6443158544,"@id":"WNF_DX_OCCLUSION_CHANGE_NOTIFICATION"}
 {"/rva":734376,"/size":0,"/vaddr":6443185320,"@id":"_GUID_6d5140c1_7436_11ce_8034_00aa006009fa"}
-{"/rva":830368,"/size":0,"/vaddr":6443281312,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntuser_windowclass_l1_1_0_dll"}
+{"/rva":830384,"/size":0,"/vaddr":6443281328,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntuser_windowclass_l1_1_0_dll"}
 {"/rva":683224,"/size":0,"/vaddr":6443134168,"@id":"__xp_z"}
 {"/procedure_size":12,"/rva":196610,"/size":12,"/vaddr":6442647554,"@id":"`CDXGIAdapter::CheckInterfaceSupport'::`1'::dtor$0"}
 {"/procedure_size":12,"/rva":197045,"/size":12,"/vaddr":6442647989,"@id":"`CDXGIFactory::CreateSwapChainImpl'::`1'::dtor$4"}
 {"/procedure_size":54,"/rva":191356,"/size":54,"/vaddr":6442642300,"@id":"`CDXGISwapChain::IsColorSpaceSupported'::`1'::catch$0"}
 {"/procedure_size":12,"/rva":408596,"/size":12,"/vaddr":6442859540,"@id":"`CLazyModule::DCompositionInfo::UpdateComposition'::`1'::dtor$8"}
-{"/rva":831472,"/size":0,"/vaddr":6443282416,"@id":"api-ms-win-dx-d3dkmt-l1-1-1_NULL_THUNK_DATA_DLN"}
+{"/rva":831488,"/size":0,"/vaddr":6443282432,"@id":"api-ms-win-dx-d3dkmt-l1-1-1_NULL_THUNK_DATA_DLN"}

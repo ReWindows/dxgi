@@ -5,7 +5,7 @@
 {"/rva":393808,"/size":40,"/vaddr":6442844752,"@id":"??1DCompositionSprite@CLazyModule@@QEAA@XZ"}
 {"/rva":711400,"/size":0,"/vaddr":6443162344,"@id":"??_C@_04FNFACBFK@P016@"}
 {"/rva":725752,"/size":0,"/vaddr":6443176696,"@id":"??_C@_0BG@KOFFNKGF@DXGIGetDebugInterface@"}
-{"/rva":767216,"/size":0,"/vaddr":6443218160,"@id":"??_C@_0CL@KEPLONEJ@AslRegistryOpenSubKey?5passed?5ba@"}
+{"/rva":767256,"/size":0,"/vaddr":6443218200,"@id":"??_C@_0CL@KEPLONEJ@AslRegistryOpenSubKey?5passed?5ba@"}
 {"/rva":730800,"/size":0,"/vaddr":6443181744,"@id":"??_C@_0FL@PFCBBLEF@Unexpected?5failure?5to?5EnsureChi@"}
 {"/rva":164060,"/size":132,"/vaddr":6442615004,"@id":"??__C@YAXPEAX0_K1P6AX00@ZP6AX0@Z@Z"}
 {"/rva":182896,"/size":0,"/vaddr":6442633840,"@id":"?AddRef@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@W7EAAKXZ"}
@@ -26,7 +26,7 @@
 {"/rva":682704,"/size":0,"/vaddr":6443133648,"@id":"__imp_RtlUnsubscribeWnfNotificationWaitForCompletion"}
 {"/rva":897664,"/size":0,"/vaddr":6443348608,"@id":"__imp_SetStretchBltMode"}
 {"/rva":167122,"/size":139,"/vaddr":6442618066,"@id":"__imp_load_EnumDisplayDevicesW"}
-{"/rva":776160,"/size":0,"/vaddr":6443227104,"@id":"__rtc_tzz"}
+{"/rva":776176,"/size":0,"/vaddr":6443227120,"@id":"__rtc_tzz"}
 {"/rva":164872,"/size":16,"/vaddr":6442615816,"@id":"__scrt_get_dyn_tls_init_callback"}
 {"/rva":694848,"/size":0,"/vaddr":6443145792,"@id":"_pDefaultRawDllMain"}
 {"/procedure_size":12,"/rva":195184,"/size":12,"/vaddr":6442646128,"@id":"`ATL::CComObject<CDXGIAdapter>::CreateInstance'::`1'::dtor$3"}

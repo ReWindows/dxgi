@@ -3,9 +3,9 @@
 {"/rva":159376,"/size":112,"/vaddr":6442610320,"@id":"??8@YA_NAEBUDXGI_DDI_MODE_DESC@@0@Z"}
 {"/rva":667832,"/size":0,"/vaddr":6443118776,"@id":"??_7?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@6BIDXGISwapChainMedia@@@"}
 {"/rva":675072,"/size":0,"/vaddr":6443126016,"@id":"??_7CSourceBitsExistingDXGISurface@@6B@"}
-{"/rva":771296,"/size":0,"/vaddr":6443222240,"@id":"??_C@_0BG@IJCNELEP@AslpFileVerQueryBlock@"}
+{"/rva":771248,"/size":0,"/vaddr":6443222192,"@id":"??_C@_0BG@IJCNELEP@AslpFileVerQueryBlock@"}
 {"/rva":742928,"/size":0,"/vaddr":6443193872,"@id":"??_C@_0BL@JHLABFDA@SdbpOpenCompressedDatabase@"}
-{"/rva":772048,"/size":0,"/vaddr":6443222992,"@id":"??_C@_0CE@GHMPLADB@AslpFileQueryExportName?5failed?5@"}
+{"/rva":772104,"/size":0,"/vaddr":6443223048,"@id":"??_C@_0CE@GHMPLADB@AslpFileQueryExportName?5failed?5@"}
 {"/rva":729792,"/size":0,"/vaddr":6443180736,"@id":"??_C@_0CL@BMCHCEMN@Could?5not?5determine?5the?5associa@"}
 {"/rva":700432,"/size":0,"/vaddr":6443151376,"@id":"??_C@_0FJ@EGDILBLE@Unexpected?5failure?5during?5Query@"}
 {"/rva":185152,"/size":0,"/vaddr":6442636096,"@id":"?AddRef@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WKI@EAAKXZ"}
@@ -23,8 +23,8 @@
 {"/rva":861872,"/size":0,"/vaddr":6443312816,"@id":"?g_pDXGIMessage@@3P6AXPEAXW4DXGI_Message_Id@@PEAD@ZEA"}
 {"/rva":722624,"/size":0,"/vaddr":6443173568,"@id":"IDXGISwapChainPartner_SetDestSize_Start"}
 {"/rva":208864,"/size":196,"/vaddr":6442659808,"@id":"McTemplateU0qdqs_EtwEventWriteTransfer"}
-{"/rva":830720,"/size":0,"/vaddr":6443281664,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_service_management_l1_1_0_dll"}
-{"/rva":830016,"/size":0,"/vaddr":6443280960,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_dc_l1_2_0_dll"}
+{"/rva":830736,"/size":0,"/vaddr":6443281680,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_service_management_l1_1_0_dll"}
+{"/rva":830032,"/size":0,"/vaddr":6443280976,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_dc_l1_2_0_dll"}
 {"/rva":682616,"/size":0,"/vaddr":6443133560,"@id":"__imp_EtwEventRegister"}
 {"/rva":851024,"/size":0,"/vaddr":6443301968,"@id":"__scrt_debugger_hook_flag"}
 {"/rva":165752,"/size":0,"/vaddr":6442616696,"@id":"_o__seh_filter_dll"}

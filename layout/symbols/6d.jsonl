@@ -5,7 +5,7 @@
 {"/rva":29052,"/size":76,"/vaddr":6442479996,"@id":"??1CPrivateData@@QEAA@XZ"}
 {"/rva":18852,"/size":0,"/vaddr":6442469796,"@id":"??1SGuid@@QEAA@XZ"}
 {"/rva":590844,"/size":0,"/vaddr":6443041788,"@id":"??4?$shared_ptr@VCGrfxPipelineState@RenderPassDx12@@@std@@QEAAAEAV01@$$QEAV01@@Z"}
-{"/rva":767616,"/size":0,"/vaddr":6443218560,"@id":"??_C@_0BO@KHIHGBEI@NtOpenKey?5failed?5for?5?$CFws?5?$FL?$CFx?$FN@"}
+{"/rva":767632,"/size":0,"/vaddr":6443218576,"@id":"??_C@_0BO@KHIHGBEI@NtOpenKey?5failed?5for?5?$CFws?5?$FL?$CFx?$FN@"}
 {"/rva":359984,"/size":64,"/vaddr":6442810928,"@id":"??_GCSourceBitsExistingDXGISurface@@UEAAPEAXI@Z"}
 {"/rva":306032,"/size":76,"/vaddr":6442756976,"@id":"??_Gexception@std@@UEAAPEAXI@Z"}
 {"/rva":210620,"/size":160,"/vaddr":6442661564,"@id":"?Blt@CDXGISwapChainWrapper@@QEAAXPEAUIDXGIDeviceInternal3@@PEAUIDXGIResource@@1K@Z"}

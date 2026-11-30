@@ -4,8 +4,8 @@
 {"/rva":355316,"/size":196,"/vaddr":6442806260,"@id":"??0CDXGIModeDesc@@QEAA@AEBU_devicemodeW@@@Z"}
 {"/rva":742760,"/size":0,"/vaddr":6443193704,"@id":"??_C@_0BD@EDJAJPBP@SdbpCheckAttribute@"}
 {"/rva":722024,"/size":0,"/vaddr":6443172968,"@id":"??_C@_0BH@EEDPADAA@RaiseFailFastException@"}
-{"/rva":767128,"/size":0,"/vaddr":6443218072,"@id":"??_C@_0BL@DFNMDNKJ@AslpPathWildcardMakeLeaves@"}
-{"/rva":770240,"/size":0,"/vaddr":6443221184,"@id":"??_C@_0CE@JDNKILHD@AslpFileGetVersionBlock?5failed?5@"}
+{"/rva":767168,"/size":0,"/vaddr":6443218112,"@id":"??_C@_0BL@DFNMDNKJ@AslpPathWildcardMakeLeaves@"}
+{"/rva":770232,"/size":0,"/vaddr":6443221176,"@id":"??_C@_0CE@JDNKILHD@AslpFileGetVersionBlock?5failed?5@"}
 {"/rva":699824,"/size":0,"/vaddr":6443150768,"@id":"??_C@_0O@NKNMEGII@list?5too?5long@"}
 {"/rva":10428,"/size":0,"/vaddr":6442461372,"@id":"?CreateCompositionSurface@CDXGISwapChain@@IEAAJPEAPEAX@Z"}
 {"/rva":535752,"/size":0,"/vaddr":6442986696,"@id":"?Delete@?$CUseCountedObject@VCD3D12Fence@@@@SAXPEAV1@@Z"}

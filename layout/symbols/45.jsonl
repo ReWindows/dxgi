@@ -5,7 +5,7 @@
 {"/rva":29256,"/size":32,"/vaddr":6442480200,"@id":"??1?$unique_storage@U?$resource_policy@PEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAU1@@Z$1?WilApi_UnsubscribeFeatureStateChangeNotification@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@IEAA@XZ"}
 {"/rva":580104,"/size":0,"/vaddr":6443031048,"@id":"??1?$wnf_subscription_state@UAUTOHDR_STRENGTH_WNF@@@details@wil@@UEAA@XZ"}
 {"/rva":712616,"/size":0,"/vaddr":6443163560,"@id":"??_C@_0BD@CDFOAPFO@ASTC_10X8_TYPELESS@"}
-{"/rva":768960,"/size":0,"/vaddr":6443219904,"@id":"??_C@_0BF@NIHLFCGF@AslGuidToString_UStr@"}
+{"/rva":768848,"/size":0,"/vaddr":6443219792,"@id":"??_C@_0BF@NIHLFCGF@AslGuidToString_UStr@"}
 {"/rva":725800,"/size":0,"/vaddr":6443176744,"@id":"??_C@_0CA@GKEEKOLD@DXGIGetDebugInterface1Generated@"}
 {"/rva":733328,"/size":0,"/vaddr":6443184272,"@id":"??_C@_0CA@LLIGIKIJ@D3DKMTUnOrderedPresentSwapChain@"}
 {"/rva":704168,"/size":0,"/vaddr":6443155112,"@id":"??_C@_0CJ@MEMBDIHF@Failed?5to?5allocate?5or?5convert?5s@"}

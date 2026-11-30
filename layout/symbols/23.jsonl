@@ -5,8 +5,8 @@
 {"/rva":656344,"/size":0,"/vaddr":6443107288,"@id":"??_7CDXGISwapChainApplicationClass@@6BIDXGISwapChainXAML@@@"}
 {"/rva":691480,"/size":0,"/vaddr":6443142424,"@id":"??_C@_0BF@KNHPOBCO@D3DKMTOpenKeyedMutex@"}
 {"/rva":703032,"/size":0,"/vaddr":6443153976,"@id":"??_C@_0CA@OPLIPDLF@Unable?5to?5open?5main?5database?5?$CFS@"}
-{"/rva":750208,"/size":0,"/vaddr":6443201152,"@id":"??_C@_0L@ONEFIAAO@LAYERINDEX@"}
-{"/rva":771648,"/size":0,"/vaddr":6443222592,"@id":"??_C@_1DI@IKFJEGJK@?$AA?2?$AAS?$AAt?$AAr?$AAi?$AAn?$AAg?$AAF?$AAi?$AAl?$AAe?$AAI?$AAn?$AAf?$AAo@"}
+{"/rva":750240,"/size":0,"/vaddr":6443201184,"@id":"??_C@_0L@ONEFIAAO@LAYERINDEX@"}
+{"/rva":771600,"/size":0,"/vaddr":6443222544,"@id":"??_C@_1DI@IKFJEGJK@?$AA?2?$AAS?$AAt?$AAr?$AAi?$AAn?$AAg?$AAF?$AAi?$AAl?$AAe?$AAI?$AAn?$AAf?$AAo@"}
 {"/rva":581520,"/size":0,"/vaddr":6443032464,"@id":"??_G?$wnf_subscription_state@UAUTOHDR_STRENGTH_WNF@@@details@wil@@UEAAPEAXI@Z"}
 {"/rva":163932,"/size":128,"/vaddr":6442614876,"@id":"??_L@YAXPEAX_K1P6AX0@Z2@Z"}
 {"/rva":18100,"/size":104,"/vaddr":6442469044,"@id":"?FinalConstruct@CDXGISwapChainApplicationClass@@QEAAXAEBUTConstructorArgs@CDXGISwapChain@@@Z"}
@@ -18,11 +18,11 @@
 {"/procedure_size":48,"/rva":23324,"/size":48,"/vaddr":6442474268,"@id":"CDXGISwapChain::BufferConverterInfo::Reset"}
 {"/rva":699424,"/size":0,"/vaddr":6443150368,"@id":"EventDestroyAdapter"}
 {"/rva":554384,"/size":224,"/vaddr":6443005328,"@id":"SdbpCheckMatchingDevice"}
-{"/rva":757648,"/size":0,"/vaddr":6443208592,"@id":"_GUID_bb2c6faa_b5fb_4082_8e6b_388b8cfa90e1"}
+{"/rva":757632,"/size":0,"/vaddr":6443208576,"@id":"_GUID_bb2c6faa_b5fb_4082_8e6b_388b8cfa90e1"}
 {"/rva":681960,"/size":0,"/vaddr":6443132904,"@id":"__imp__o_pow"}
 {"/rva":681888,"/size":0,"/vaddr":6443132832,"@id":"__imp__stricmp"}
 {"/rva":169912,"/size":18,"/vaddr":6442620856,"@id":"__imp_load_GetWindowThreadProcessId"}
 {"/rva":161156,"/size":28,"/vaddr":6442612100,"@id":"__local_stdio_scanf_options"}
 {"/rva":694848,"/size":0,"/vaddr":6443145792,"@id":"_pRawDllMain"}
 {"/procedure_size":25,"/rva":35216,"/size":25,"/vaddr":6442486160,"@id":"wil::details::NtStatusToHr"}
-{"/rva":831888,"/size":0,"/vaddr":6443282832,"@id":"ext-ms-win-gdi-dc-l1-2-0_NULL_THUNK_DATA_DLN"}
+{"/rva":831904,"/size":0,"/vaddr":6443282848,"@id":"ext-ms-win-gdi-dc-l1-2-0_NULL_THUNK_DATA_DLN"}

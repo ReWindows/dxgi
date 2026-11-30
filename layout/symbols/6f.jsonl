@@ -23,4 +23,4 @@
 {"/procedure_size":12,"/rva":195328,"/size":12,"/vaddr":6442646272,"@id":"`CDXGIAdapter::FinalRelease'::`1'::dtor$11"}
 {"/procedure_size":12,"/rva":194112,"/size":12,"/vaddr":6442645056,"@id":"`CDXGIOutput::TakeRef'::`1'::dtor$1"}
 {"/procedure_size":12,"/rva":533157,"/size":12,"/vaddr":6442984101,"@id":"`CDelegatingUseCountedObject<CD3D12Resource>::CreateInstance'::`1'::dtor$0"}
-{"/rva":832480,"/size":0,"/vaddr":6443283424,"@id":"ext-ms-win-rtcore-gdi-object-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":832496,"/size":0,"/vaddr":6443283440,"@id":"ext-ms-win-rtcore-gdi-object-l1-1-0_NULL_THUNK_DATA_DLN"}

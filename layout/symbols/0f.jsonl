@@ -13,7 +13,7 @@
 {"/rva":173728,"/size":12,"/vaddr":6442624672,"@id":"ApiSetQueryApiSetPresence"}
 {"/procedure_size":250,"/rva":119032,"/size":250,"/vaddr":6442569976,"@id":"CModule::~CModule"}
 {"/rva":550064,"/size":116,"/vaddr":6443001008,"@id":"RtlStringCchCopyW"}
-{"/rva":757632,"/size":0,"/vaddr":6443208576,"@id":"_GUID_dc8e63f3_d12b_4952_b47b_5e45026a862d"}
+{"/rva":757648,"/size":0,"/vaddr":6443208592,"@id":"_GUID_dc8e63f3_d12b_4952_b47b_5e45026a862d"}
 {"/rva":897840,"/size":0,"/vaddr":6443348784,"@id":"__imp_UnionRect"}
 {"/rva":167050,"/size":18,"/vaddr":6442617994,"@id":"__imp_load_UnionRect"}
 {"/rva":709480,"/size":0,"/vaddr":6443160424,"@id":"__real@447a0000"}

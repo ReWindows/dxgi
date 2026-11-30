@@ -5,9 +5,9 @@
 {"/rva":606004,"/size":44,"/vaddr":6443056948,"@id":"??4?$unique_refcntptr@UID3D11SamplerState@@$0A@@@QEAAPEAUID3D11SamplerState@@PEAU1@@Z"}
 {"/rva":733168,"/size":0,"/vaddr":6443184112,"@id":"??_C@_0BO@ELPFNPMC@D3DKMTGetSetSwapChainMetadata@"}
 {"/rva":693536,"/size":0,"/vaddr":6443144480,"@id":"??_C@_0CJ@KHNLDFLN@D3DKMTSignalSynchronizationObje@"}
-{"/rva":770160,"/size":0,"/vaddr":6443221104,"@id":"??_C@_0CK@CHCIOBLK@AslpFileGetChecksumAttributes?5f@"}
-{"/rva":769920,"/size":0,"/vaddr":6443220864,"@id":"??_C@_0CP@DAOJOCEB@AslpFileGetFileKindDetailAttrib@"}
-{"/rva":766464,"/size":0,"/vaddr":6443217408,"@id":"??_C@_0EC@GIBODBFB@AslpPathWildcardAllocMatchNode?5@"}
+{"/rva":770136,"/size":0,"/vaddr":6443221080,"@id":"??_C@_0CK@CHCIOBLK@AslpFileGetChecksumAttributes?5f@"}
+{"/rva":769992,"/size":0,"/vaddr":6443220936,"@id":"??_C@_0CP@DAOJOCEB@AslpFileGetFileKindDetailAttrib@"}
+{"/rva":766400,"/size":0,"/vaddr":6443217344,"@id":"??_C@_0EC@GIBODBFB@AslpPathWildcardAllocMatchNode?5@"}
 {"/rva":694168,"/size":0,"/vaddr":6443145112,"@id":"??_C@_0O@BKMDNGIM@WilStaging_02@"}
 {"/rva":462008,"/size":450,"/vaddr":6442912952,"@id":"?GetContainedOutputHwnd@@YAJPEAUHWND__@@AEBV?$CComPtr@VCDXGIFactory@@@ATL@@PEAVCDXGIAdapter@@PEAPEAUIDXGIOutput@@@Z"}
 {"/rva":463200,"/size":100,"/vaddr":6442914144,"@id":"?GetCoreWindow@CDXGISwapChain@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
@@ -27,9 +27,9 @@
 {"/procedure_size":1332,"/rva":47376,"/size":1332,"/vaddr":6442498320,"@id":"CDXGIFactory::FinalRelease"}
 {"/procedure_size":346,"/rva":38016,"/size":346,"/vaddr":6442488960,"@id":"CLazyModule::~CLazyModule"}
 {"/rva":497532,"/size":464,"/vaddr":6442948476,"@id":"McTemplateU0ppqqqqqqqqqqqqqqqqq_EtwEventWriteTransfer"}
-{"/rva":837996,"/size":0,"/vaddr":6443288940,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-psapi-l1-1-0"}
+{"/rva":838012,"/size":0,"/vaddr":6443288956,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-psapi-l1-1-0"}
 {"/rva":681872,"/size":0,"/vaddr":6443132816,"@id":"__imp__register_onexit_function"}
 {"/procedure_size":16,"/rva":192540,"/size":16,"/vaddr":6442643484,"@id":"`std::_Hash<std::_Umap_traits<SGuid,CPrivateData,std::_Uhash_compare<SGuid,std::hash<SGuid>,std::equal_to<SGuid> >,std::allocator<std::pair<SGuid const ,CPrivateData> >,0> >::_Hash<std::_Umap_traits<SGuid,CPrivateData,std::_Uhash_compare<SGuid,std::hash<SGuid>,std::equal_to<SGuid> >,std::allocator<std::pair<SGuid const ,CPrivateData> >,0> >'::`1'::dtor$0"}
 {"/rva":861592,"/size":0,"/vaddr":6443312536,"@id":"g_pfnResultLoggingCallback"}
 {"/rva":681192,"/size":0,"/vaddr":6443132136,"@id":"api-ms-win-core-processthreads-l1-1-1_NULL_THUNK_DATA"}
-{"/rva":831592,"/size":0,"/vaddr":6443282536,"@id":"api-ms-win-rtcore-ntuser-synch-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":831608,"/size":0,"/vaddr":6443282552,"@id":"api-ms-win-rtcore-ntuser-synch-l1-1-0_NULL_THUNK_DATA_DLN"}

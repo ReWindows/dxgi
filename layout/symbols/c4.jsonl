@@ -7,7 +7,7 @@
 {"/rva":665384,"/size":0,"/vaddr":6443116328,"@id":"??_7?$CComObject@VCDXGIAdapter@@@ATL@@6BIDXGIAdapterPartner@@@"}
 {"/rva":739832,"/size":0,"/vaddr":6443190776,"@id":"??_C@_0BA@LODJODGH@SdbGetNextChild@"}
 {"/rva":741944,"/size":0,"/vaddr":6443192888,"@id":"??_C@_0BF@FOBBDLEK@SdbpGetMappedTagData@"}
-{"/rva":772992,"/size":0,"/vaddr":6443223936,"@id":"??_C@_0BH@GOPFMGLL@AslpFileGetCrcChecksum@"}
+{"/rva":772952,"/size":0,"/vaddr":6443223896,"@id":"??_C@_0BH@GOPFMGLL@AslpFileGetCrcChecksum@"}
 {"/rva":727264,"/size":0,"/vaddr":6443178208,"@id":"??_C@_0N@CCCAIIJE@IDXGIAdapter@"}
 {"/rva":185024,"/size":32,"/vaddr":6442635968,"@id":"?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WPA@EAAKXZ"}
 {"/rva":132992,"/size":16,"/vaddr":6442583936,"@id":"?GetUsage@?$CDXGIResourceImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput6@@@@UEAAJPEAI@Z"}
@@ -25,4 +25,4 @@
 {"/procedure_size":44,"/rva":416035,"/size":44,"/vaddr":6442866979,"@id":"`std::vector<GpuPreferenceAdapterInfo,std::allocator<GpuPreferenceAdapterInfo> >::_Emplace_reallocate<GpuPreferenceAdapterInfo>'::`1'::catch$17"}
 {"/procedure_size":40,"/rva":330882,"/size":40,"/vaddr":6442781826,"@id":"`std::vector<SOutputDesc,std::allocator<SOutputDesc> >::_Emplace_reallocate<SOutputDesc>'::`1'::catch$2"}
 {"/procedure_size":1351,"/rva":70864,"/size":1351,"/vaddr":6442521808,"@id":"wil::details_abi::RawUsageIndex::RecordUsageInternal"}
-{"/rva":831704,"/size":0,"/vaddr":6443282648,"@id":"ext-ms-mf-pal-l2-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":831720,"/size":0,"/vaddr":6443282664,"@id":"ext-ms-mf-pal-l2-1-0_NULL_THUNK_DATA_DLN"}

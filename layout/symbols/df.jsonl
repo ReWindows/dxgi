@@ -17,9 +17,9 @@
 {"/procedure_size":83,"/rva":552640,"/size":83,"/vaddr":6443003584,"@id":"RtlStringCopyWorkerW"}
 {"/rva":628640,"/size":40,"/vaddr":6443079584,"@id":"RtlUShortAdd"}
 {"/rva":690704,"/size":0,"/vaddr":6443141648,"@id":"_GUID_54ec77fa_1377_44e6_8c32_88fd5f44c84c"}
-{"/rva":829640,"/size":0,"/vaddr":6443280584,"@id":"_TI1?AV_com_error@@"}
+{"/rva":829656,"/size":0,"/vaddr":6443280600,"@id":"_TI1?AV_com_error@@"}
 {"/rva":897928,"/size":0,"/vaddr":6443348872,"@id":"__imp_DestroyWindow"}
 {"/rva":167926,"/size":139,"/vaddr":6442618870,"@id":"__imp_load_SelectObject"}
 {"/procedure_size":12,"/rva":431401,"/size":12,"/vaddr":6442882345,"@id":"`CDXGIFactory::EnumOutputByLuid'::`1'::dtor$1"}
 {"/procedure_size":40,"/rva":390884,"/size":40,"/vaddr":6442841828,"@id":"`std::vector<unsigned short,std::allocator<unsigned short> >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$11"}
-{"/rva":836400,"/size":0,"/vaddr":6443287344,"@id":"api-ms-win-core-winrt-error-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":836416,"/size":0,"/vaddr":6443287360,"@id":"api-ms-win-core-winrt-error-l1-1-0_NULL_THUNK_DATA_DLB"}

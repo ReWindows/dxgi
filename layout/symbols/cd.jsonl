@@ -2,9 +2,9 @@
 {"/rva":710072,"/size":0,"/vaddr":6443161016,"@id":"??_C@_0BB@GDFFGCHG@R10G10B10A2_UINT@"}
 {"/rva":711240,"/size":0,"/vaddr":6443162184,"@id":"??_C@_0BE@BCLBMGNI@B8G8R8X8_UNORM_SRGB@"}
 {"/rva":692648,"/size":0,"/vaddr":6443143592,"@id":"??_C@_0BP@GCDLJBNC@D3DKMTPresentMultiPlaneOverlay@"}
-{"/rva":765880,"/size":0,"/vaddr":6443216824,"@id":"??_C@_0CC@GHFNBBNG@AslpPathGetFormatInfo?5failed?5?$FL?$CF@"}
-{"/rva":766384,"/size":0,"/vaddr":6443217328,"@id":"??_C@_0CC@NDNNDPAJ@Failed?5to?5split?5the?5wildcard?5pa@"}
-{"/rva":770520,"/size":0,"/vaddr":6443221464,"@id":"??_C@_0DB@HCBHNBKL@?$CFls?5version?5block?5after?5re?9mapp@"}
+{"/rva":765912,"/size":0,"/vaddr":6443216856,"@id":"??_C@_0CC@GHFNBBNG@AslpPathGetFormatInfo?5failed?5?$FL?$CF@"}
+{"/rva":766320,"/size":0,"/vaddr":6443217264,"@id":"??_C@_0CC@NDNNDPAJ@Failed?5to?5split?5the?5wildcard?5pa@"}
+{"/rva":770480,"/size":0,"/vaddr":6443221424,"@id":"??_C@_0DB@HCBHNBKL@?$CFls?5version?5block?5after?5re?9mapp@"}
 {"/rva":731264,"/size":0,"/vaddr":6443182208,"@id":"??_C@_0GA@NBIDPKHO@ISwapChainBufferConverter?3?3Init@"}
 {"/rva":721960,"/size":0,"/vaddr":6443172904,"@id":"??_C@_1CI@KAMDABIN@?$AAD?$AAX?$AAC?$AAa?$AAp?$AAt?$AAu?$AAr?$AAe?$AAR?$AAe?$AAp?$AAl?$AAa?$AAy@"}
 {"/rva":581712,"/size":64,"/vaddr":6443032656,"@id":"??_GCHDRConverterImpl@@UEAAPEAXI@Z"}
@@ -23,7 +23,7 @@
 {"/rva":681136,"/size":0,"/vaddr":6443132080,"@id":"__imp_GetCurrentThreadId"}
 {"/rva":681928,"/size":0,"/vaddr":6443132872,"@id":"__imp__o_ceil"}
 {"/rva":681984,"/size":0,"/vaddr":6443132928,"@id":"__imp_tolower"}
-{"/rva":774176,"/size":0,"/vaddr":6443225120,"@id":"__xmm@00000001000000020000000000000000"}
+{"/rva":774192,"/size":0,"/vaddr":6443225136,"@id":"__xmm@00000001000000020000000000000000"}
 {"/procedure_size":12,"/rva":193632,"/size":12,"/vaddr":6442644576,"@id":"`ATL::CComObject<CDXGIFactory>::CreateInstance'::`1'::dtor$3"}
 {"/procedure_size":12,"/rva":454672,"/size":12,"/vaddr":6442905616,"@id":"`CDXGISwapChain::CreateProxyFlipHelper'::`1'::dtor$2"}
 {"/procedure_size":95,"/rva":199792,"/size":95,"/vaddr":6442650736,"@id":"`__ArrayUnwind'::`1'::filt$0"}

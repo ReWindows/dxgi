@@ -31,9 +31,9 @@
 {"/rva":681944,"/size":0,"/vaddr":6443132888,"@id":"__imp_free"}
 {"/rva":682192,"/size":0,"/vaddr":6443133136,"@id":"__imp_memchr"}
 {"/rva":848980,"/size":0,"/vaddr":6443299924,"@id":"__isa_enabled"}
-{"/rva":829768,"/size":0,"/vaddr":6443280712,"@id":"__pobjMapEntryLast"}
+{"/rva":829784,"/size":0,"/vaddr":6443280728,"@id":"__pobjMapEntryLast"}
 {"/procedure_size":30,"/rva":192018,"/size":30,"/vaddr":6442642962,"@id":"`CDXGISwapChain::InitDirectFlip'::`1'::catch$37"}
 {"/procedure_size":12,"/rva":470740,"/size":12,"/vaddr":6442921684,"@id":"`CDXGISwapChain::IsWaitForQueuedPresentPending'::`1'::dtor$0"}
 {"/procedure_size":12,"/rva":192054,"/size":12,"/vaddr":6442642998,"@id":"`CDXGISwapChain::SetHybridCrossAdapterFlip'::`1'::dtor$0"}
 {"/procedure_size":30,"/rva":441082,"/size":30,"/vaddr":6442892026,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGIIndirectSwapChain>::SetPrivateDataHelper'::`1'::dtor$0"}
-{"/rva":831928,"/size":0,"/vaddr":6443282872,"@id":"ext-ms-win-gdi-draw-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":831944,"/size":0,"/vaddr":6443282888,"@id":"ext-ms-win-gdi-draw-l1-1-0_NULL_THUNK_DATA_DLN"}

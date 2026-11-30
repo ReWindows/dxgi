@@ -2,11 +2,11 @@
 {"/rva":580104,"/size":92,"/vaddr":6443031048,"@id":"??1?$wnf_subscription_state@Uempty_wnf_state@details@wil@@@details@wil@@UEAA@XZ"}
 {"/rva":726312,"/size":0,"/vaddr":6443177256,"@id":"??_C@_0BB@GCADKGJO@map?1set?5too?5long@"}
 {"/rva":710024,"/size":0,"/vaddr":6443160968,"@id":"??_C@_0BF@EMHOOJAB@R10G10B10A2_TYPELESS@"}
-{"/rva":770688,"/size":0,"/vaddr":6443221632,"@id":"??_C@_0BL@FACOOBH@Version?5block?5out?5of?5range@"}
+{"/rva":770768,"/size":0,"/vaddr":6443221712,"@id":"??_C@_0BL@FACOOBH@Version?5block?5out?5of?5range@"}
 {"/rva":741368,"/size":0,"/vaddr":6443192312,"@id":"??_C@_0CB@HAJBCKAO@Failed?5to?5get?5database?5type?5?$FL?$CFx@"}
 {"/rva":694392,"/size":0,"/vaddr":6443145336,"@id":"??_C@_0DD@GONHIDAN@SOFTWARE?2Microsoft?2Windows?2Curr@"}
 {"/rva":691192,"/size":0,"/vaddr":6443142136,"@id":"??_C@_0M@ELMKLKEM@D3DKMTLock2@"}
-{"/rva":771552,"/size":0,"/vaddr":6443222496,"@id":"??_C@_1DE@NNMFAEGC@?$AA?2?$AAS?$AAt?$AAr?$AAi?$AAn?$AAg?$AAF?$AAi?$AAl?$AAe?$AAI?$AAn?$AAf?$AAo@"}
+{"/rva":771488,"/size":0,"/vaddr":6443222432,"@id":"??_C@_1DE@NNMFAEGC@?$AA?2?$AAS?$AAt?$AAr?$AAi?$AAn?$AAg?$AAF?$AAi?$AAl?$AAe?$AAI?$AAn?$AAf?$AAo@"}
 {"/rva":713248,"/size":0,"/vaddr":6443164192,"@id":"??_R3exception@std@@8"}
 {"/rva":185216,"/size":0,"/vaddr":6442636160,"@id":"?AddRef@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WLI@EAAKXZ"}
 {"/rva":360208,"/size":128,"/vaddr":6442811152,"@id":"?CloserDMF@?$CCloserDMF@$01@@UEBA_NAEBVCDXGIModeDesc@@0@Z"}
@@ -19,7 +19,7 @@
 {"/procedure_size":50,"/rva":108092,"/size":50,"/vaddr":6442559036,"@id":"CDXGISwapChain::MakeWindowAssociation"}
 {"/rva":491588,"/size":156,"/vaddr":6442942532,"@id":"McTemplateU0pqpp_EtwEventWriteTransfer"}
 {"/rva":702776,"/size":0,"/vaddr":6443153720,"@id":"_GUID_0adf7d52_929c_4e61_addb_ffed30de66ef"}
-{"/rva":838136,"/size":0,"/vaddr":6443289080,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-file-l1-1-0"}
+{"/rva":838152,"/size":0,"/vaddr":6443289096,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-file-l1-1-0"}
 {"/rva":680864,"/size":0,"/vaddr":6443131808,"@id":"__imp_GetFileSize"}
 {"/rva":680904,"/size":0,"/vaddr":6443131848,"@id":"__imp_GetHandleInformation"}
 {"/rva":682136,"/size":0,"/vaddr":6443133080,"@id":"__imp___std_type_info_destroy_list"}

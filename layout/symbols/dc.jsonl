@@ -5,7 +5,7 @@
 {"/rva":851744,"/size":0,"/vaddr":6443302688,"@id":"?g_pfnThrowResultException@details@wil@@3P6AXAEBUFailureInfo@2@@ZEA"}
 {"/rva":723992,"/size":0,"/vaddr":6443174936,"@id":"IDXGISwapChainPartner_SetColorSpace_Stop"}
 {"/procedure_size":101,"/rva":629140,"/size":101,"/vaddr":6443080084,"@id":"RtlUnicodeStringValidateDestWorker"}
-{"/rva":830144,"/size":0,"/vaddr":6443281088,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_rtcore_gdi_object_l1_1_0_dll"}
+{"/rva":830160,"/size":0,"/vaddr":6443281104,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_rtcore_gdi_object_l1_1_0_dll"}
 {"/rva":682152,"/size":0,"/vaddr":6443133096,"@id":"__imp__o___std_exception_copy"}
 {"/procedure_size":16,"/rva":528904,"/size":16,"/vaddr":6442979848,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$4"}
 {"/procedure_size":12,"/rva":424497,"/size":12,"/vaddr":6442875441,"@id":"`CDXGIFactory::CreateIndirectSwapChainImpl'::`1'::dtor$5"}
@@ -15,4 +15,4 @@
 {"/rva":851776,"/size":0,"/vaddr":6443302720,"@id":"g_wil_details_pfnLogStagedFeatureUsage"}
 {"/procedure_size":30,"/rva":4208,"/size":30,"/vaddr":6442455152,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeResultExceptions''"}
 {"/procedure_size":309,"/rva":41120,"/size":309,"/vaddr":6442492064,"@id":"wil::details_abi::SemaphoreValue::GetValueFromSemaphore"}
-{"/rva":836648,"/size":0,"/vaddr":6443287592,"@id":"ext-ms-win-dwmapidxgi-ext-l1-1-1_NULL_THUNK_DATA_DLB"}
+{"/rva":836664,"/size":0,"/vaddr":6443287608,"@id":"ext-ms-win-dwmapidxgi-ext-l1-1-1_NULL_THUNK_DATA_DLB"}

@@ -3,7 +3,7 @@
 {"/rva":10480,"/size":0,"/vaddr":6442461424,"@id":"??1?$CComPtrBase@UIDXGIAdapter1@@@ATL@@QEAA@XZ"}
 {"/rva":711460,"/size":0,"/vaddr":6443162404,"@id":"??_C@_04NHNOLDDJ@IA44@"}
 {"/rva":710848,"/size":0,"/vaddr":6443161792,"@id":"??_C@_09KPMHEJPK@BC1_UNORM@"}
-{"/rva":750280,"/size":0,"/vaddr":6443201224,"@id":"??_C@_0BM@FFPIANAM@D3D12SerializeRootSignature@"}
+{"/rva":750256,"/size":0,"/vaddr":6443201200,"@id":"??_C@_0BM@FFPIANAM@D3D12SerializeRootSignature@"}
 {"/rva":694720,"/size":0,"/vaddr":6443145664,"@id":"??_C@_0CD@LPDCHOLJ@DisplayConfigGetDeviceInfo?5fail@"}
 {"/rva":709696,"/size":0,"/vaddr":6443160640,"@id":"??_C@_0P@CDKKFKKH@R32G32B32_SINT@"}
 {"/rva":94100,"/size":0,"/vaddr":6442545044,"@id":"?IsDriverUpdateInProgress@CDXGIBaseAdapter@@QEAAJAEA_N@Z"}
@@ -34,5 +34,5 @@
 {"/procedure_size":12,"/rva":460697,"/size":12,"/vaddr":6442911641,"@id":"`CDXGISwapChain::FlipHybridPrimary'::`1'::dtor$0"}
 {"/procedure_size":114,"/rva":4320,"/size":114,"/vaddr":6442455264,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeStagingHeaderInternalApi''"}
 {"/procedure_size":232,"/rva":34976,"/size":232,"/vaddr":6442485920,"@id":"wil::details_abi::ReadWnfUsageBuffer"}
-{"/rva":831824,"/size":0,"/vaddr":6443282768,"@id":"ext-ms-win-dx-dxdbhelper-l1-1-1_NULL_THUNK_DATA_DLN"}
-{"/rva":832152,"/size":0,"/vaddr":6443283096,"@id":"ext-ms-win-ntuser-rectangle-ext-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":831840,"/size":0,"/vaddr":6443282784,"@id":"ext-ms-win-dx-dxdbhelper-l1-1-1_NULL_THUNK_DATA_DLN"}
+{"/rva":832168,"/size":0,"/vaddr":6443283112,"@id":"ext-ms-win-ntuser-rectangle-ext-l1-1-0_NULL_THUNK_DATA_DLN"}

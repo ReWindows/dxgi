@@ -3,8 +3,8 @@
 {"/rva":305704,"/size":88,"/vaddr":6442756648,"@id":"??1UsageIndexes@details_abi@wil@@QEAA@XZ"}
 {"/rva":701192,"/size":0,"/vaddr":6443152136,"@id":"??_C@_0BM@LKNCBHJM@D3D9_IdHot_Ctrl_SnapDesktop@"}
 {"/rva":728208,"/size":0,"/vaddr":6443179152,"@id":"??_C@_0DG@PMKMBJHP@GetContainedOutputHwnd?5failed?5t@"}
-{"/rva":705080,"/size":0,"/vaddr":6443156024,"@id":"??_C@_19BKJMDJK@?$AA?2?$AA?2?$AA?4?$AA?2@"}
-{"/rva":767720,"/size":0,"/vaddr":6443218664,"@id":"??_C@_1CA@FOECMPGO@?$AAV?$AAS?$AA_?$AAV?$AAE?$AAR?$AAS?$AAI?$AAO?$AAN?$AA_?$AAI?$AAN?$AAF?$AAO@"}
+{"/rva":705104,"/size":0,"/vaddr":6443156048,"@id":"??_C@_19BKJMDJK@?$AA?2?$AA?2?$AA?4?$AA?2@"}
+{"/rva":767736,"/size":0,"/vaddr":6443218680,"@id":"??_C@_1CA@FOECMPGO@?$AAV?$AAS?$AA_?$AAV?$AAE?$AAR?$AAS?$AAI?$AAO?$AAN?$AA_?$AAI?$AAN?$AAF?$AAO@"}
 {"/rva":156476,"/size":0,"/vaddr":6442607420,"@id":"?GetDesiredOwnership@CDXGISwapChain@@IEAA?AW4Ownership@CDXGIOutput@@XZ"}
 {"/rva":146268,"/size":0,"/vaddr":6442597212,"@id":"?InitializeSwapChainCreationStateFullScreen@CDXGISwapChain@@QEAAJPEAUDXGI_SWAP_CHAIN_DESC_INTERNAL@@@Z"}
 {"/rva":132468,"/size":0,"/vaddr":6442583412,"@id":"?InitializeSwapChainWindowState@CDXGISwapChain@@QEAAXXZ"}

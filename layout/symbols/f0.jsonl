@@ -22,4 +22,4 @@
 {"/procedure_size":25,"/rva":27216,"/size":25,"/vaddr":6442478160,"@id":"dxgi_check<DXGIContract<Valid<0>,Valid<2147942487>,Valid<2147942414>,Valid<2289696773>,Valid<2289435004>,Valid<2289762306>,Valid<142213124>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp> >"}
 {"/procedure_size":6,"/rva":135312,"/size":6,"/vaddr":6442586256,"@id":"std::_Func_impl_no_alloc<<lambda_a5ad325909a9b604f5c4c7fe2f01ae01>,void>::_Get"}
 {"/procedure_size":32,"/rva":4160,"/size":32,"/vaddr":6442455104,"@id":"wil::details::`dynamic initializer for 'g_featureStateManager''"}
-{"/rva":831432,"/size":0,"/vaddr":6443282376,"@id":"api-ms-win-dx-d3dkmt-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":831448,"/size":0,"/vaddr":6443282392,"@id":"api-ms-win-dx-d3dkmt-l1-1-0_NULL_THUNK_DATA_DLN"}

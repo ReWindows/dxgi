@@ -32,9 +32,9 @@
 {"/rva":898168,"/size":0,"/vaddr":6443349112,"@id":"__imp_SetWindowLongA"}
 {"/rva":172639,"/size":139,"/vaddr":6442623583,"@id":"__imp_load_D3DKMTSetProcessDeviceRemovalSupport"}
 {"/rva":172307,"/size":18,"/vaddr":6442623251,"@id":"__imp_load_QueryServiceConfigA"}
-{"/rva":774132,"/size":0,"/vaddr":6443225076,"@id":"__real@7f7fffff"}
+{"/rva":774156,"/size":0,"/vaddr":6443225100,"@id":"__real@7f7fffff"}
 {"/rva":170423,"/size":0,"/vaddr":6442621367,"@id":"__tailMerge_ext_ms_win_ntuser_misc_l1_2_0_dll"}
 {"/procedure_size":12,"/rva":540523,"/size":12,"/vaddr":6442991467,"@id":"`CD3D12Device::OpenFence'::`1'::dtor$0"}
 {"/procedure_size":19,"/rva":191534,"/size":19,"/vaddr":6442642478,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$5"}
 {"/procedure_size":39,"/rva":199512,"/size":39,"/vaddr":6442650456,"@id":"`CDXGISwapChain::CreateFullscreenObjects'::`1'::dtor$1"}
-{"/rva":835624,"/size":0,"/vaddr":6443286568,"@id":"ext-ms-win-gdi-draw-l1-1-1_NULL_THUNK_DATA_DLB"}
+{"/rva":835640,"/size":0,"/vaddr":6443286584,"@id":"ext-ms-win-gdi-draw-l1-1-1_NULL_THUNK_DATA_DLB"}

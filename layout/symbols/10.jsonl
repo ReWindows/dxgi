@@ -20,7 +20,7 @@
 {"/rva":565088,"/size":100,"/vaddr":6443016032,"@id":"RtlStringCchLengthW"}
 {"/rva":175116,"/size":0,"/vaddr":6442626060,"@id":"__acrt_initialize"}
 {"/rva":173388,"/size":18,"/vaddr":6442624332,"@id":"__imp_load_D3DKMTDispMgrSourceOperation"}
-{"/rva":764928,"/size":0,"/vaddr":6443215872,"@id":"__pfnDliFailureHook2"}
+{"/rva":764936,"/size":0,"/vaddr":6443215880,"@id":"__pfnDliFailureHook2"}
 {"/procedure_size":16,"/rva":199346,"/size":16,"/vaddr":6442650290,"@id":"`CDXGISwapChain::CPrepWin32Sentinel::CPrepWin32Sentinel'::`1'::dtor$0"}
 {"/procedure_size":12,"/rva":197415,"/size":12,"/vaddr":6442648359,"@id":"`CDXGISwapChain::MakeWindowAssociation'::`1'::dtor$0"}
 {"/rva":680752,"/size":0,"/vaddr":6443131696,"@id":"api-ms-win-core-debug-l1-1-0_NULL_THUNK_DATA"}

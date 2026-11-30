@@ -7,7 +7,7 @@
 {"/rva":712296,"/size":0,"/vaddr":6443163240,"@id":"??_C@_0BC@FKDIPMFO@ASTC_8X6_TYPELESS@"}
 {"/rva":711976,"/size":0,"/vaddr":6443162920,"@id":"??_C@_0BC@IEPGPKCB@ASTC_5X5_TYPELESS@"}
 {"/rva":701528,"/size":0,"/vaddr":6443152472,"@id":"??_C@_0BJ@NAJOHCJH@UnBindCompositionSurface@"}
-{"/rva":769648,"/size":0,"/vaddr":6443220592,"@id":"??_C@_0BL@BKIMFMMM@AslpFileMappingGetFileKind@"}
+{"/rva":769608,"/size":0,"/vaddr":6443220552,"@id":"??_C@_0BL@BKIMFMMM@AslpFileMappingGetFileKind@"}
 {"/rva":741408,"/size":0,"/vaddr":6443192352,"@id":"??_C@_0CE@HLHNCJNF@Failed?5to?5get?5runtime?5platform?5@"}
 {"/rva":423952,"/size":240,"/vaddr":6442874896,"@id":"?CreateIndirectSwapChain@CDXGIFactory@@UEAAJPEAUIDXGIDevice@@KPEAPEAUIDXGIResource@@PEAXW4DXGI_INTERNAL_INDIRECT_SWAP_CHAIN_FLAG@@PEBU_SECURITY_ATTRIBUTES@@KPEBGPEAPEAXPEAPEAUIDXGIIndirectSwapChain@@@Z"}
 {"/rva":466624,"/size":64,"/vaddr":6442917568,"@id":"?GetFrameStatisticsTest@CDXGISwapChain@@UEAAJPEAUDXGI_FRAME_STATISTICS_TEST@@@Z"}

@@ -11,7 +11,7 @@
 {"/rva":736512,"/size":0,"/vaddr":6443187456,"@id":"??_C@_0BN@IOMIMCFC@Failed?5to?5read?5text?5to?5match@"}
 {"/rva":735032,"/size":0,"/vaddr":6443185976,"@id":"??_C@_0CK@GPOFALJN@Failed?5to?5allocate?5process?5hist@"}
 {"/rva":736144,"/size":0,"/vaddr":6443187088,"@id":"??_C@_0DA@IPBPJHH@Failed?5to?5read?5MATCHING_WILDCAR@"}
-{"/rva":765488,"/size":0,"/vaddr":6443216432,"@id":"??_C@_0HA@EFIDDFNE@Invalid?5combination?5of?5Host?1Cur@"}
+{"/rva":765472,"/size":0,"/vaddr":6443216416,"@id":"??_C@_0HA@EFIDDFNE@Invalid?5combination?5of?5Host?1Cur@"}
 {"/rva":592240,"/size":288,"/vaddr":6443043184,"@id":"?Create3DLutResource@CShaderResourceBuilderDx12@RenderPassDx12@@AEAAJI@Z"}
 {"/rva":141560,"/size":0,"/vaddr":6442592504,"@id":"?CreateSwapChain_SDK_MSG@@YAXPEAVCDXGIFactory@@W4DXGI_Message_Id@@PEBUDXGI_SWAP_CHAIN_DESC_INTERNAL@@@Z"}
 {"/rva":370656,"/size":156,"/vaddr":6442821600,"@id":"?FindClosestMatchingModeFromDesktop@CDXGIOutput@@UEAAJPEBUDXGI_MODE_DESC1@@PEAU2@PEAUIUnknown@@@Z"}

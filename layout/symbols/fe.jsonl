@@ -2,9 +2,9 @@
 {"/rva":332036,"/size":92,"/vaddr":6442782980,"@id":"??1_com_error@@UEAA@XZ"}
 {"/rva":711392,"/size":0,"/vaddr":6443162336,"@id":"??_C@_04LAKIGNM@P010@"}
 {"/rva":712560,"/size":0,"/vaddr":6443163504,"@id":"??_C@_0BA@PAADOLKL@ASTC_10X6_UNORM@"}
-{"/rva":750256,"/size":0,"/vaddr":6443201200,"@id":"??_C@_0BG@EOMJEIFA@vector?$DMbool?$DO?5too?5long@"}
+{"/rva":750288,"/size":0,"/vaddr":6443201232,"@id":"??_C@_0BG@EOMJEIFA@vector?$DMbool?$DO?5too?5long@"}
 {"/rva":689800,"/size":0,"/vaddr":6443140744,"@id":"??_C@_0BH@KJKPNIBA@D3DKMTQueryAdapterInfo@"}
-{"/rva":766032,"/size":0,"/vaddr":6443216976,"@id":"??_C@_0BN@EJJJFBGC@An?5RtlString?5API?5failed?5?$FL?$CFx?$FN@"}
+{"/rva":766024,"/size":0,"/vaddr":6443216968,"@id":"??_C@_0BN@EJJJFBGC@An?5RtlString?5API?5failed?5?$FL?$CFx?$FN@"}
 {"/rva":740872,"/size":0,"/vaddr":6443191816,"@id":"??_C@_0CF@LLIEGPED@SdbpGetSystemSdbFilePath?5failed@"}
 {"/rva":724824,"/size":0,"/vaddr":6443175768,"@id":"??_C@_0CM@OEADJJDC@Device?5removed?5while?5querying?5U@"}
 {"/rva":738056,"/size":0,"/vaddr":6443189000,"@id":"??_C@_0CO@NOJNGJCN@The?5entry?50x?$CFx?5contains?5bad?5bin@"}
@@ -14,9 +14,9 @@
 {"/procedure_size":38,"/rva":132468,"/size":38,"/vaddr":6442583412,"@id":"CDXGISwapChain::InitializeSwapChainWindowState"}
 {"/procedure_size":982,"/rva":76096,"/size":982,"/vaddr":6442527040,"@id":"SAdapterDesc::SAdapterDesc"}
 {"/rva":733456,"/size":0,"/vaddr":6443184400,"@id":"_GUID_77db970f_6276_48ba_ba28_070143b4392c"}
-{"/rva":830624,"/size":0,"/vaddr":6443281568,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_dx_d3dkmt_l1_1_1_dll"}
-{"/rva":830752,"/size":0,"/vaddr":6443281696,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_service_winsvc_l1_1_0_dll"}
-{"/rva":830208,"/size":0,"/vaddr":6443281152,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_rtcore_ntuser_dc_access_l1_1_0_dll"}
+{"/rva":830640,"/size":0,"/vaddr":6443281584,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_dx_d3dkmt_l1_1_1_dll"}
+{"/rva":830768,"/size":0,"/vaddr":6443281712,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_service_winsvc_l1_1_0_dll"}
+{"/rva":830224,"/size":0,"/vaddr":6443281168,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_rtcore_ntuser_dc_access_l1_1_0_dll"}
 {"/rva":682608,"/size":0,"/vaddr":6443133552,"@id":"__imp_EtwEventUnregister"}
 {"/rva":680728,"/size":0,"/vaddr":6443131672,"@id":"__imp_OutputDebugStringA"}
 {"/rva":682144,"/size":0,"/vaddr":6443133088,"@id":"__imp__o___std_exception_destroy"}

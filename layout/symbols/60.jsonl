@@ -19,7 +19,7 @@
 {"/rva":568792,"/size":140,"/vaddr":6443019736,"@id":"SdbpReadMappedData"}
 {"/rva":733952,"/size":0,"/vaddr":6443184896,"@id":"_GUID_0a753dcf_c4d8_4b91_adf6_be5a60d95a76"}
 {"/rva":725136,"/size":0,"/vaddr":6443176080,"@id":"_GUID_712bd56d_86ff_4b71_91e1_c13b274ff2a2"}
-{"/rva":830560,"/size":0,"/vaddr":6443281504,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_rtcore_ntuser_synch_l1_1_0_dll"}
+{"/rva":830576,"/size":0,"/vaddr":6443281520,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_rtcore_ntuser_synch_l1_1_0_dll"}
 {"/rva":851184,"/size":0,"/vaddr":6443302128,"@id":"__hmod__ext_ms_win_ntuser_message_l1_1_0_dll"}
 {"/rva":167104,"/size":18,"/vaddr":6442618048,"@id":"__imp_load_SubtractRect"}
 {"/rva":165558,"/size":0,"/vaddr":6442616502,"@id":"__stdio_common_vsnprintf_s"}

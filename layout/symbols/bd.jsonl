@@ -19,10 +19,10 @@
 {"/rva":722392,"/size":0,"/vaddr":6443173336,"@id":"IDXGISwapChain_SetFullscreenState_Stop"}
 {"/rva":636612,"/size":224,"/vaddr":6443087556,"@id":"RtlFileMapInitializeByNtPath"}
 {"/rva":726296,"/size":0,"/vaddr":6443177240,"@id":"_GUID_e60c8424_3154_566e_9aa2_eec49fce004a"}
-{"/rva":837956,"/size":0,"/vaddr":6443288900,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-synch-l1-2-0"}
+{"/rva":837972,"/size":0,"/vaddr":6443288916,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-synch-l1-2-0"}
 {"/rva":851264,"/size":0,"/vaddr":6443302208,"@id":"__hmod__ext_ms_win_ntuser_windowclass_l1_1_0_dll"}
 {"/rva":681360,"/size":0,"/vaddr":6443132304,"@id":"__imp_lstrcmpA"}
-{"/rva":774048,"/size":0,"/vaddr":6443224992,"@id":"__real@4049000000000000"}
+{"/rva":774072,"/size":0,"/vaddr":6443225016,"@id":"__real@4049000000000000"}
 {"/rva":697936,"/size":0,"/vaddr":6443148880,"@id":"__sz_api_ms_win_dx_d3dkmt_l1_1_4_dll"}
 {"/procedure_size":19,"/rva":191846,"/size":19,"/vaddr":6442642790,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$15"}
 {"/procedure_size":34,"/rva":445116,"/size":34,"/vaddr":6442896060,"@id":"`CDXGISwapChain::SetColorSpace'::`2'::SAPIETWHelper::~SAPIETWHelper"}

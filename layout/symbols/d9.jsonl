@@ -7,7 +7,7 @@
 {"/rva":665928,"/size":0,"/vaddr":6443116872,"@id":"??_7CDXGITelemetryHelper@@6B@"}
 {"/rva":690560,"/size":0,"/vaddr":6443141504,"@id":"??_C@_0BE@EKHPPEOE@D3DKMTEnumAdapters2@"}
 {"/rva":737648,"/size":0,"/vaddr":6443188592,"@id":"??_C@_0CL@MEGKMKLG@The?5entry?50x?$CFx?5does?5not?5contain@"}
-{"/rva":773080,"/size":0,"/vaddr":6443224024,"@id":"??_C@_0DD@FHOOCCGJ@Invalid?5COR20?5Metadata?5virtual?5@"}
+{"/rva":773200,"/size":0,"/vaddr":6443224144,"@id":"??_C@_0DD@FHOOCCGJ@Invalid?5COR20?5Metadata?5virtual?5@"}
 {"/rva":727712,"/size":0,"/vaddr":6443178656,"@id":"??_C@_0EG@PMNIDPBH@QueryFinalGPUPreferenceDecision@"}
 {"/rva":728000,"/size":0,"/vaddr":6443178944,"@id":"??_C@_0HG@GKOENIKP@Cross?9adapter?5fences?5might?5be?5d@"}
 {"/rva":689344,"/size":0,"/vaddr":6443140288,"@id":"??_C@_13CACJPPAP@?$AAh@"}
@@ -31,4 +31,4 @@
 {"/procedure_size":12,"/rva":194464,"/size":12,"/vaddr":6442645408,"@id":"`GetAppCompatString'::`1'::dtor$0"}
 {"/procedure_size":40,"/rva":389511,"/size":40,"/vaddr":6442840455,"@id":"`std::vector<CDXGIFactory *,std::allocator<CDXGIFactory *> >::_Emplace_reallocate<CDXGIFactory * const &>'::`1'::catch$21"}
 {"/procedure_size":44,"/rva":192756,"/size":44,"/vaddr":6442643700,"@id":"`std::vector<DISPLAYCONFIG_PATH_INFO,std::allocator<DISPLAYCONFIG_PATH_INFO> >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$10"}
-{"/rva":831616,"/size":0,"/vaddr":6443282560,"@id":"api-ms-win-security-sddl-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":831632,"/size":0,"/vaddr":6443282576,"@id":"api-ms-win-security-sddl-l1-1-0_NULL_THUNK_DATA_DLN"}

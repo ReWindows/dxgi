@@ -6,7 +6,7 @@
 {"/rva":710664,"/size":0,"/vaddr":6443161608,"@id":"??_C@_08HCCGBDO@R16_SINT@"}
 {"/rva":698624,"/size":0,"/vaddr":6443149568,"@id":"??_C@_08KFPKLAKH@ReturnHr@"}
 {"/rva":704248,"/size":0,"/vaddr":6443155192,"@id":"??_C@_0BO@CFMLEMPN@Failed?5to?5allocate?5stub?5path?4@"}
-{"/rva":769968,"/size":0,"/vaddr":6443220912,"@id":"??_C@_0CO@JIHIPGME@AslpFileGetPeExportNameExeWrapp@"}
+{"/rva":770088,"/size":0,"/vaddr":6443221032,"@id":"??_C@_0CO@JIHIPGME@AslpFileGetPeExportNameExeWrapp@"}
 {"/rva":727856,"/size":0,"/vaddr":6443178800,"@id":"??_C@_0ED@IODECFCH@Software?2Microsoft?2Windows?5NT?2C@"}
 {"/rva":696560,"/size":0,"/vaddr":6443147504,"@id":"??_C@_1EA@PGANHBFF@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAn?$AAt?$AAu?$AAs@"}
 {"/rva":217404,"/size":28,"/vaddr":6442668348,"@id":"?IsNonSequenceConsumer@CDXGIIndirectSwapChain@@AEAA_NXZ"}
@@ -14,6 +14,6 @@
 {"/procedure_size":122,"/rva":127508,"/size":122,"/vaddr":6442578452,"@id":"ATL::CAtlWinModule::~CAtlWinModule"}
 {"/procedure_size":125,"/rva":152308,"/size":125,"/vaddr":6442603252,"@id":"CDXGISwapChain::PrepareResizeBuffers"}
 {"/rva":550180,"/size":172,"/vaddr":6443001124,"@id":"SdbGuestHostArchsToRuntimePlatformFlag"}
-{"/rva":829672,"/size":0,"/vaddr":6443280616,"@id":"_CTA1J"}
+{"/rva":829688,"/size":0,"/vaddr":6443280632,"@id":"_CTA1J"}
 {"/rva":175140,"/size":0,"/vaddr":6442626084,"@id":"__scrt_stub_for_is_c_termination_complete"}
 {"/procedure_size":12,"/rva":419679,"/size":12,"/vaddr":6442870623,"@id":"`CMTUseCountedObject<CDXGIIndirectSwapChain>::CMTUseCountedObject<CDXGIIndirectSwapChain>'::`1'::dtor$1"}

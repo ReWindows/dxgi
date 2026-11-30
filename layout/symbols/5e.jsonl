@@ -22,7 +22,7 @@
 {"/rva":682784,"/size":0,"/vaddr":6443133728,"@id":"__imp_RtlpEnsureBufferSize"}
 {"/rva":168868,"/size":18,"/vaddr":6442619812,"@id":"__imp_load_GetRegionData"}
 {"/rva":164192,"/size":424,"/vaddr":6442615136,"@id":"__isa_available_init"}
-{"/rva":774116,"/size":0,"/vaddr":6443225060,"@id":"__real@43ff0000"}
+{"/rva":774140,"/size":0,"/vaddr":6443225084,"@id":"__real@43ff0000"}
 {"/rva":697888,"/size":0,"/vaddr":6443148832,"@id":"__sz_api_ms_win_core_winrt_l1_1_0_dll"}
 {"/procedure_size":30,"/rva":540830,"/size":30,"/vaddr":6442991774,"@id":"`CD3D12Device::OpenSharedResource1'::`1'::catch$4"}
 {"/procedure_size":12,"/rva":430960,"/size":12,"/vaddr":6442881904,"@id":"`CDXGIFactory::EnumAdapterByGpuPreference'::`1'::dtor$1"}

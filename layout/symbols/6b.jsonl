@@ -16,7 +16,7 @@
 {"/rva":575976,"/size":172,"/vaddr":6443026920,"@id":"SdbpReadStringRef"}
 {"/rva":162112,"/size":80,"/vaddr":6442613056,"@id":"_DllMainCRTStartup"}
 {"/rva":723120,"/size":0,"/vaddr":6443174064,"@id":"_GUID_79b9d5f2_879e_4b89_b798_79e47598030c"}
-{"/rva":837936,"/size":0,"/vaddr":6443288880,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-registry-l1-1-0"}
+{"/rva":837952,"/size":0,"/vaddr":6443288896,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-registry-l1-1-0"}
 {"/rva":128080,"/size":100,"/vaddr":6442579024,"@id":"_tlgEnableCallback"}
 {"/procedure_size":12,"/rva":192198,"/size":12,"/vaddr":6442643142,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGISwapChain4>::SetPrivateDataHelper'::`1'::dtor$3"}
 {"/procedure_size":80,"/rva":161232,"/size":80,"/vaddr":6442612176,"@id":"dllmain_crt_dispatch"}

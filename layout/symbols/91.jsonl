@@ -8,7 +8,7 @@
 {"/rva":727368,"/size":0,"/vaddr":6443178312,"@id":"??_C@_0BG@LKLLMCFJ@?4?4?4_UPPER_FIELD_FIRST@"}
 {"/rva":691600,"/size":0,"/vaddr":6443142544,"@id":"??_C@_0BH@DMMLCMAM@D3DKMTOfferAllocations@"}
 {"/rva":732512,"/size":0,"/vaddr":6443183456,"@id":"??_C@_0BH@IKJNAHKC@SetMaximumFrameLatency@"}
-{"/rva":771264,"/size":0,"/vaddr":6443222208,"@id":"??_C@_0BJ@DLBDCGBP@VersionBlock?5is?5too?5long@"}
+{"/rva":771344,"/size":0,"/vaddr":6443222288,"@id":"??_C@_0BJ@DLBDCGBP@VersionBlock?5is?5too?5long@"}
 {"/rva":731640,"/size":0,"/vaddr":6443182584,"@id":"??_C@_0BO@HPPBKANC@Unsupported?5notification?5type@"}
 {"/rva":742784,"/size":0,"/vaddr":6443193728,"@id":"??_C@_0CA@NOHMNGME@Failed?5to?5get?5attribute?5?$CFd?5?$FL?$CFx?$FN@"}
 {"/rva":700704,"/size":0,"/vaddr":6443151648,"@id":"??_C@_0FP@IPBDBCKM@Unexpected?5failure?5during?5Query@"}
@@ -33,4 +33,4 @@
 {"/procedure_size":36,"/rva":190736,"/size":36,"/vaddr":6442641680,"@id":"`std::vector<unsigned char,std::allocator<unsigned char> >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$11"}
 {"/rva":681752,"/size":0,"/vaddr":6443132696,"@id":"api-ms-win-core-threadpool-l1-2-0_NULL_THUNK_DATA"}
 {"/rva":897200,"/size":0,"/vaddr":6443348144,"@id":"api-ms-win-dx-d3dkmt-l1-1-1_NULL_THUNK_DATA_DLA"}
-{"/rva":836296,"/size":0,"/vaddr":6443287240,"@id":"api-ms-win-service-winsvc-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":836312,"/size":0,"/vaddr":6443287256,"@id":"api-ms-win-service-winsvc-l1-1-0_NULL_THUNK_DATA_DLB"}

@@ -4,9 +4,9 @@
 {"/rva":727464,"/size":0,"/vaddr":6443178408,"@id":"??_C@_0BJ@KBAPDFOC@?4?4?4_ASPECT?9RATIO?9STRETCH@"}
 {"/rva":690064,"/size":0,"/vaddr":6443141008,"@id":"??_C@_0BM@CHIOLFNB@D3DKMTOutputDuplGetMetaData@"}
 {"/rva":742584,"/size":0,"/vaddr":6443193528,"@id":"??_C@_0BN@OPBEPIGD@SdbpGetMappedStringFromTable@"}
-{"/rva":769000,"/size":0,"/vaddr":6443219944,"@id":"??_C@_0CA@FFNDHPE@RtlStringCchPrintfW?5failed?5?$FL?$CFx?$FN@"}
-{"/rva":705144,"/size":0,"/vaddr":6443156088,"@id":"??_C@_0CE@FAEPDLBG@Failed?5to?5allocate?5path?5string?5@"}
-{"/rva":770112,"/size":0,"/vaddr":6443221056,"@id":"??_C@_0CL@EKGKCEOD@AslpFileGetClrVersionAttribute?5@"}
+{"/rva":768872,"/size":0,"/vaddr":6443219816,"@id":"??_C@_0CA@FFNDHPE@RtlStringCchPrintfW?5failed?5?$FL?$CFx?$FN@"}
+{"/rva":705120,"/size":0,"/vaddr":6443156064,"@id":"??_C@_0CE@FAEPDLBG@Failed?5to?5allocate?5path?5string?5@"}
+{"/rva":770040,"/size":0,"/vaddr":6443220984,"@id":"??_C@_0CL@EKGKCEOD@AslpFileGetClrVersionAttribute?5@"}
 {"/rva":728848,"/size":0,"/vaddr":6443179792,"@id":"??_C@_0EC@PFDJPDJG@CheckMultiplaneOverlaySupportIn@"}
 {"/rva":707888,"/size":0,"/vaddr":6443158832,"@id":"??_C@_1BI@NLDFJKDE@?$AAp?$AAc?$AAa?$AAm?$AAa?$AAi?$AAn?$AA?4?$AAs?$AAd?$AAb@"}
 {"/rva":104756,"/size":0,"/vaddr":6442555700,"@id":"?AtlComQIPtrAssign@ATL@@YAPEAUIUnknown@@PEAPEAU2@PEAU2@AEBU_GUID@@@Z"}
@@ -25,7 +25,7 @@
 {"/rva":898080,"/size":0,"/vaddr":6443349024,"@id":"__imp_GetLayeredWindowAttributes"}
 {"/rva":681472,"/size":0,"/vaddr":6443132416,"@id":"__imp_ReleaseMutex"}
 {"/rva":171280,"/size":139,"/vaddr":6442622224,"@id":"__imp_load_MsgWaitForMultipleObjects"}
-{"/rva":774044,"/size":0,"/vaddr":6443224988,"@id":"__real@40400000"}
+{"/rva":774064,"/size":0,"/vaddr":6443225008,"@id":"__real@40400000"}
 {"/procedure_size":57,"/rva":209363,"/size":57,"/vaddr":6442660307,"@id":"`CDXGIFactory::ApplicationPresentationModeImpl'::`1'::catch$2"}
 {"/procedure_size":12,"/rva":429517,"/size":12,"/vaddr":6442880461,"@id":"`CDXGIFactory::DumpObject'::`1'::dtor$0"}
 {"/rva":681776,"/size":0,"/vaddr":6443132720,"@id":"api-ms-win-core-util-l1-1-0_NULL_THUNK_DATA"}

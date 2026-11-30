@@ -2,9 +2,9 @@
 {"/rva":678952,"/size":0,"/vaddr":6443129896,"@id":"??_7CD3D12Fence@@6BIUseCounted@@@"}
 {"/rva":740344,"/size":0,"/vaddr":6443191288,"@id":"??_C@_0BK@CIBBJEAE@SdbpGetPathAppPatchPreRS3@"}
 {"/rva":699760,"/size":0,"/vaddr":6443150704,"@id":"??_C@_0BL@NPJFDGEO@OsThunkDDIQueryAdapterInfo@"}
-{"/rva":771736,"/size":0,"/vaddr":6443222680,"@id":"??_C@_0BO@FEHNCFDG@AslpFileGetHeaderAttributesPE@"}
-{"/rva":765632,"/size":0,"/vaddr":6443216576,"@id":"??_C@_0CF@JNLAFGMK@AslEnvGetSysNativeDirPathForGue@"}
-{"/rva":766088,"/size":0,"/vaddr":6443217032,"@id":"??_C@_0CJ@NIIDMMGD@Failed?5to?5get?5system?5root?5direc@"}
+{"/rva":771688,"/size":0,"/vaddr":6443222632,"@id":"??_C@_0BO@FEHNCFDG@AslpFileGetHeaderAttributesPE@"}
+{"/rva":765712,"/size":0,"/vaddr":6443216656,"@id":"??_C@_0CF@JNLAFGMK@AslEnvGetSysNativeDirPathForGue@"}
+{"/rva":766056,"/size":0,"/vaddr":6443217000,"@id":"??_C@_0CJ@NIIDMMGD@Failed?5to?5get?5system?5root?5direc@"}
 {"/rva":741104,"/size":0,"/vaddr":6443192048,"@id":"??_C@_0CK@GLDLKMG@Failed?5to?5allocate?5?$CFld?5bytes?5fo@"}
 {"/rva":728384,"/size":0,"/vaddr":6443179328,"@id":"??_C@_0EM@IIBHLKDA@CheckMultiplaneOverlaySupportIn@"}
 {"/rva":710288,"/size":0,"/vaddr":6443161232,"@id":"??_C@_0N@IBFMNEBD@R16G16_SNORM@"}
@@ -14,7 +14,7 @@
 {"/rva":513808,"/size":108,"/vaddr":6442964752,"@id":"?ReleaseFromSwapChain@CDXGILightweightDevice@@UEAAXXZ"}
 {"/rva":861216,"/size":0,"/vaddr":6443312160,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_DXGI_BufferUpgrades_DX12LDA@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_BufferUpgrades_DX12LDA@@@details@3@XZ@4V453@A"}
 {"/rva":704740,"/size":0,"/vaddr":6443155684,"@id":"Feature_Servicing_CompatCacheOutOfMemoryCrashAslPathGetFileNamePart_39380349_logged_traits"}
-{"/rva":829856,"/size":0,"/vaddr":6443280800,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_onecore_dcomp_l1_1_0_dll"}
+{"/rva":829872,"/size":0,"/vaddr":6443280816,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_onecore_dcomp_l1_1_0_dll"}
 {"/rva":851064,"/size":0,"/vaddr":6443302008,"@id":"__hmod__ext_ms_onecore_dcomp_l1_1_0_dll"}
 {"/rva":897232,"/size":0,"/vaddr":6443348176,"@id":"__imp_D3DKMTSetProcessDeviceRemovalSupport"}
 {"/rva":897376,"/size":0,"/vaddr":6443348320,"@id":"__imp_OpenSCManagerA"}
@@ -23,4 +23,4 @@
 {"/rva":848984,"/size":0,"/vaddr":6443299928,"@id":"__memcpy_nt_iters"}
 {"/procedure_size":12,"/rva":190896,"/size":12,"/vaddr":6442641840,"@id":"`CDXGISwapChainDWMClass<CDXGISwapChainDWMLegacy>::ApplySwapChainCreationStateFullScreen'::`1'::dtor$0"}
 {"/procedure_size":16,"/rva":392520,"/size":16,"/vaddr":6442843464,"@id":"`CLazyModule::DCompositionInfo::DCompositionInfo'::`1'::dtor$7"}
-{"/rva":831632,"/size":0,"/vaddr":6443282576,"@id":"api-ms-win-service-management-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":831648,"/size":0,"/vaddr":6443282592,"@id":"api-ms-win-service-management-l1-1-0_NULL_THUNK_DATA_DLN"}

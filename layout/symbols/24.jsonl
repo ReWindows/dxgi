@@ -7,8 +7,8 @@
 {"/rva":739192,"/size":0,"/vaddr":6443190136,"@id":"??_C@_0BC@OLOFFDGE@SdbOpenDatabaseEx@"}
 {"/rva":742040,"/size":0,"/vaddr":6443192984,"@id":"??_C@_0BI@LALNJILA@Error?5getting?5StringRef@"}
 {"/rva":690256,"/size":0,"/vaddr":6443141200,"@id":"??_C@_0CA@FOMLPMJB@D3DKMTWaitForVerticalBlankEvent@"}
-{"/rva":772920,"/size":0,"/vaddr":6443223864,"@id":"??_C@_0CD@DBMMOIOF@AslpFileGetCrcChecksum?5failed?5?$FL@"}
-{"/rva":771888,"/size":0,"/vaddr":6443222832,"@id":"??_C@_0CJ@OLKHAPFK@AslpFileHasActiveMarkWrapper?5fa@"}
+{"/rva":772880,"/size":0,"/vaddr":6443223824,"@id":"??_C@_0CD@DBMMOIOF@AslpFileGetCrcChecksum?5failed?5?$FL@"}
+{"/rva":771992,"/size":0,"/vaddr":6443222936,"@id":"??_C@_0CJ@OLKHAPFK@AslpFileHasActiveMarkWrapper?5fa@"}
 {"/rva":740184,"/size":0,"/vaddr":6443191128,"@id":"??_C@_1BE@MMECJMEH@?$AA?2?$AAA?$AAp?$AAp?$AAP?$AAa?$AAt?$AAc?$AAh@"}
 {"/rva":494656,"/size":12,"/vaddr":6442945600,"@id":"?ApplySwapChainCreationStateFullScreen@CDXGISwapChainApplicationClass@@UEAAJPEAUDXGI_SWAP_CHAIN_DESC_INTERNAL@@@Z"}
 {"/rva":498540,"/size":294,"/vaddr":6442949484,"@id":"?EvalAvailability@StereoModuleData@@QEAAXXZ"}

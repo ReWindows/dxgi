@@ -2,7 +2,7 @@
 {"/rva":359356,"/size":100,"/vaddr":6442810300,"@id":"??1CSourceBitsDIBSection@@UEAA@XZ"}
 {"/rva":674280,"/size":0,"/vaddr":6443125224,"@id":"??_7?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@6BIDXGIOutputPartner@@@"}
 {"/rva":677144,"/size":0,"/vaddr":6443128088,"@id":"??_7?$CUseCountedObject@VCD3D12Fence@@@@6BIDXGIFenceInternal@@@"}
-{"/rva":705352,"/size":0,"/vaddr":6443156296,"@id":"??_C@_0CD@LDGCFCIP@RtlInitUnicodeStringEx?5failed?5?$FL@"}
+{"/rva":705376,"/size":0,"/vaddr":6443156320,"@id":"??_C@_0CD@LDGCFCIP@RtlInitUnicodeStringEx?5failed?5?$FL@"}
 {"/rva":185184,"/size":0,"/vaddr":6442636128,"@id":"?AddRef@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WLA@EAAKXZ"}
 {"/rva":183504,"/size":16,"/vaddr":6442634448,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$Implements@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$ITypedEventHandler@PEAVCompositorController@Core@Composition@UI@Windows@@PEAUIInspectable@@@Foundation@Windows@@VFtmBase@23@@23@@Details@WRL@Microsoft@@W7EAAKXZ"}
 {"/rva":397416,"/size":807,"/vaddr":6442848360,"@id":"?ETWRundown@CLazyModule@@QEAAXXZ"}

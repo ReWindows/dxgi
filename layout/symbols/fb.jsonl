@@ -15,7 +15,7 @@
 {"/rva":861632,"/size":0,"/vaddr":6443312576,"@id":"?g_pfnFailfastWithContextCallback@details@wil@@3P6AXAEBUFailureInfo@2@@_EEA"}
 {"/procedure_size":12,"/rva":200304,"/size":12,"/vaddr":6442651248,"@id":"ATL::`dynamic atexit destructor for '_AtlBaseModule''"}
 {"/rva":387796,"/size":204,"/vaddr":6442838740,"@id":"McTemplateU0ppqz_EtwEventWriteTransfer"}
-{"/rva":837716,"/size":0,"/vaddr":6443288660,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-debug-l1-1-0"}
+{"/rva":837732,"/size":0,"/vaddr":6443288676,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-debug-l1-1-0"}
 {"/rva":682552,"/size":0,"/vaddr":6443133496,"@id":"__imp_NtQueryInformationFile"}
 {"/rva":897760,"/size":0,"/vaddr":6443348704,"@id":"__imp_SetClipboardData"}
 {"/rva":168536,"/size":139,"/vaddr":6442619480,"@id":"__imp_load_DeleteObject"}

@@ -20,4 +20,4 @@
 {"/procedure_size":12,"/rva":197990,"/size":12,"/vaddr":6442648934,"@id":"`CDXGISwapChain::PresentFullscreenFlip'::`1'::dtor$0"}
 {"/procedure_size":12,"/rva":397170,"/size":12,"/vaddr":6442848114,"@id":"`CLazyModule::DCompositionInfo::DestroySprite'::`1'::dtor$0"}
 {"/procedure_size":12,"/rva":196933,"/size":12,"/vaddr":6442647877,"@id":"`CreateDXGIFactoryActualImpl2'::`1'::dtor$1"}
-{"/rva":831840,"/size":0,"/vaddr":6443282784,"@id":"ext-ms-win-dx-dxdbhelper-l1-1-2_NULL_THUNK_DATA_DLN"}
+{"/rva":831856,"/size":0,"/vaddr":6443282800,"@id":"ext-ms-win-dx-dxdbhelper-l1-1-2_NULL_THUNK_DATA_DLN"}

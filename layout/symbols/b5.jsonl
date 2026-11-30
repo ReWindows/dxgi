@@ -3,7 +3,7 @@
 {"/rva":676888,"/size":0,"/vaddr":6443127832,"@id":"??_7CDXGILightweightDevice@@6BIDXGILightweightDevice@@@"}
 {"/rva":711436,"/size":0,"/vaddr":6443162380,"@id":"??_C@_04PKEJILKA@Y216@"}
 {"/rva":727248,"/size":0,"/vaddr":6443178192,"@id":"??_C@_08CADMHNAL@IUnknown@"}
-{"/rva":772000,"/size":0,"/vaddr":6443222944,"@id":"??_C@_0BN@JELEGGGH@AslpFileHasActiveMarkWrapper@"}
+{"/rva":772048,"/size":0,"/vaddr":6443222992,"@id":"??_C@_0BN@JELEGGGH@AslpFileHasActiveMarkWrapper@"}
 {"/rva":711880,"/size":0,"/vaddr":6443162824,"@id":"??_C@_0P@DBLMMNMO@ASTC_4X4_FLOAT@"}
 {"/rva":725996,"/size":0,"/vaddr":6443176940,"@id":"??_C@_13PJJBFPED@?$AA?$DL@"}
 {"/rva":8444,"/size":52,"/vaddr":6442459388,"@id":"?D3DFMT_To_DXGIFMT@@YA?AW4DXGI_FORMAT@@W4_D3DFORMAT@@@Z"}
@@ -14,11 +14,11 @@
 {"/rva":135168,"/size":0,"/vaddr":6442586112,"@id":"?UCEstablishCyclicReferences@CD3D12Fence@@UEAAXXZ"}
 {"/rva":669888,"/size":0,"/vaddr":6443120832,"@id":"?_entries@?1??_GetEntries@?$CDXGIResourceImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput6@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B"}
 {"/rva":213712,"/size":112,"/vaddr":6442664656,"@id":"McTemplateU0pp_EtwEventWriteTransfer"}
-{"/rva":837576,"/size":0,"/vaddr":6443288520,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-libraryloader-l1-2-0"}
+{"/rva":837592,"/size":0,"/vaddr":6443288536,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-libraryloader-l1-2-0"}
 {"/rva":897560,"/size":0,"/vaddr":6443348504,"@id":"__imp_QueryFullPreferenceData"}
 {"/rva":682760,"/size":0,"/vaddr":6443133704,"@id":"__imp_RtlGetNativeSystemInformation"}
 {"/rva":170550,"/size":18,"/vaddr":6442621494,"@id":"__imp_load_EmptyClipboard"}
-{"/rva":774240,"/size":0,"/vaddr":6443225184,"@id":"__xmm@00000020000000200000000000000000"}
+{"/rva":774256,"/size":0,"/vaddr":6443225200,"@id":"__xmm@00000020000000200000000000000000"}
 {"/procedure_size":40,"/rva":385594,"/size":40,"/vaddr":6442836538,"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIFactory7>::SetPrivateDataHelper'::`1'::catch$34"}
 {"/procedure_size":19,"/rva":191194,"/size":19,"/vaddr":6442642138,"@id":"`CDXGISwapChain::HybridInfo::HybridInfo'::`1'::dtor$4"}
-{"/rva":831944,"/size":0,"/vaddr":6443282888,"@id":"ext-ms-win-gdi-draw-l1-1-1_NULL_THUNK_DATA_DLN"}
+{"/rva":831960,"/size":0,"/vaddr":6443282904,"@id":"ext-ms-win-gdi-draw-l1-1-1_NULL_THUNK_DATA_DLN"}

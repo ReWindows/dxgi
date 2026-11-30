@@ -6,7 +6,7 @@
 {"/rva":656184,"/size":0,"/vaddr":6443107128,"@id":"??_7CDXGISwapChainApplicationClass@@6BIDXGISwapChainTest@@@"}
 {"/rva":694216,"/size":0,"/vaddr":6443145160,"@id":"??_C@_0BO@ELAFCPOP@RtlDisownModuleHeapAllocation@"}
 {"/rva":704064,"/size":0,"/vaddr":6443155008,"@id":"??_C@_0BP@NMDKNKHC@Failed?5to?5allocate?5basic?5info?4@"}
-{"/rva":769512,"/size":0,"/vaddr":6443220456,"@id":"??_C@_0CF@GGCNCAGG@AslpFileGetImageNtHeader?5failed@"}
+{"/rva":769472,"/size":0,"/vaddr":6443220416,"@id":"??_C@_0CF@GGCNCAGG@AslpFileGetImageNtHeader?5failed@"}
 {"/rva":713128,"/size":0,"/vaddr":6443164072,"@id":"??_R3type_info@@8"}
 {"/rva":369320,"/size":252,"/vaddr":6442820264,"@id":"?FillModeDescFromDesktop@CDXGIOutput@@QEAAXAEAVCDXGIModeDesc@@K@Z"}
 {"/rva":134608,"/size":16,"/vaddr":6442585552,"@id":"?GetHandle@CDXGIIndirectSwapChain@@UEAAPEAXXZ"}

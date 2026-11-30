@@ -2,7 +2,7 @@
 {"/rva":305032,"/size":76,"/vaddr":6442755976,"@id":"??1?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAA@XZ"}
 {"/rva":727320,"/size":0,"/vaddr":6443178264,"@id":"??_C@_08NCLDELP@?4?4?4_HWND@"}
 {"/rva":709856,"/size":0,"/vaddr":6443160800,"@id":"??_C@_0BA@IHLNEHMF@R32G32_TYPELESS@"}
-{"/rva":773016,"/size":0,"/vaddr":6443223960,"@id":"??_C@_0BG@BCKDAEDA@AslpFileGetClrVersion@"}
+{"/rva":773128,"/size":0,"/vaddr":6443224072,"@id":"??_C@_0BG@BCKDAEDA@AslpFileGetClrVersion@"}
 {"/rva":704472,"/size":0,"/vaddr":6443155416,"@id":"??_C@_0BI@EEJPNKPO@SdbGetMergeRedirectPath@"}
 {"/rva":581776,"/size":96,"/vaddr":6443032720,"@id":"??_Gwnf_subscription_state_base@details@wil@@UEAAPEAXI@Z"}
 {"/rva":6088,"/size":0,"/vaddr":6442457032,"@id":"?Delete@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@SAXPEAV1@@Z"}

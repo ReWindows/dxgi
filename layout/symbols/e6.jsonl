@@ -26,7 +26,7 @@
 {"/procedure_size":50,"/rva":18720,"/size":50,"/vaddr":6442469664,"@id":"CDestructionNotifier::~CDestructionNotifier"}
 {"/rva":722608,"/size":0,"/vaddr":6443173552,"@id":"IDXGISwapChainPartner_GetColorSpace_Stop"}
 {"/rva":724024,"/size":0,"/vaddr":6443174968,"@id":"IDXGISwapChain_GetFrameLatencyWaitableObject_Stop"}
-{"/rva":830912,"/size":0,"/vaddr":6443281856,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_core_winrt_error_l1_1_0_dll"}
+{"/rva":830928,"/size":0,"/vaddr":6443281872,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_core_winrt_error_l1_1_0_dll"}
 {"/rva":682328,"/size":0,"/vaddr":6443133272,"@id":"__imp_IsValidSid"}
 {"/procedure_size":12,"/rva":339237,"/size":12,"/vaddr":6442790181,"@id":"`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC>'::`1'::dtor$1"}
 {"/procedure_size":34,"/rva":445196,"/size":34,"/vaddr":6442896140,"@id":"`CDXGISwapChain::SetMaximumFrameLatency'::`2'::SAPIETWHelper::~SAPIETWHelper"}
