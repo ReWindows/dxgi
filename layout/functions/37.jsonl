@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":39376,"/size":128,"@id":"??0RawUsageIndex@details_abi@wil@@QEAA@GGW4CountSize@12@G0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":131980,"/size":32,"@id":"??1WindowClass@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":469600,"/size":64,"@id":"?AddRef@?$CUseCountedObject@VCD3D12Fence@@@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":349448,"/size":116,"@id":"?AtlCallTermFunc@ATL@@YAXPEAU_ATL_MODULE70@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":340224,"/size":32,"@id":"?QueryInterface@?$CComObject@VCDXGIOutputDuplication@@@ATL@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":13280,"/size":66,"@id":"?SetColorSpace1@CDXGISwapChain@@UEAAJW4DXGI_COLOR_SPACE_TYPE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":341696,"/size":28,"@id":"?SetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGILightweightDevice@@@@UEAAJAEBU_GUID@@IPEBX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":457848,"/size":188,"@id":"?erase@?$vector@V?$CComPtr@UIDXGIResource@@@ATL@@V?$allocator@V?$CComPtr@UIDXGIResource@@@ATL@@@std@@@std@@QEAA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@V?$CComPtr@UIDXGIResource@@@ATL@@@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@V?$CComPtr@UIDXGIResource@@@ATL@@@std@@@std@@@2@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39360,"/size":128,"@id":"??0RawUsageIndex@details_abi@wil@@QEAA@GGW4CountSize@12@G0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":131932,"/size":32,"@id":"??1WindowClass@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":469072,"/size":64,"@id":"?AddRef@?$CUseCountedObject@VCD3D12Fence@@@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":348920,"/size":116,"@id":"?AtlCallTermFunc@ATL@@YAXPEAU_ATL_MODULE70@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":339696,"/size":32,"@id":"?QueryInterface@?$CComObject@VCDXGIOutputDuplication@@@ATL@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13264,"/size":66,"@id":"?SetColorSpace1@CDXGISwapChain@@UEAAJW4DXGI_COLOR_SPACE_TYPE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":341168,"/size":28,"@id":"?SetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGILightweightDevice@@@@UEAAJAEBU_GUID@@IPEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":457320,"/size":188,"@id":"?erase@?$vector@V?$CComPtr@UIDXGIResource@@@ATL@@V?$allocator@V?$CComPtr@UIDXGIResource@@@ATL@@@std@@@std@@QEAA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@V?$CComPtr@UIDXGIResource@@@ATL@@@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@V?$CComPtr@UIDXGIResource@@@ATL@@@std@@@std@@@2@0@Z"}

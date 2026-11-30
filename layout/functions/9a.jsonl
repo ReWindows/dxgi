@@ -1,16 +1,16 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":394672,"/size":60,"@id":"??4?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAB@@@V?$Valid@$0IAAHAAFH@@@VNoOp@@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@@@VDXGIContractHrBase@@@@QEAA?AV0@J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":21552,"/size":222,"@id":"?FlipPresentHandleTransform@CDXGISwapChain@@IEAAXAEAU_D3DKMT_FLIPMODEL_PRESENTHISTORYTOKEN@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":383992,"/size":316,"@id":"?GetCachedVariantState@?$Feature@U__WilFeatureTraits_Feature_DXGI_2DListQueries@@@wil@@CA?AW4Variant_DXGI_2DListQueries@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":384944,"/size":482,"@id":"?GetOutput@CDXGIFactory@@AEAA?AV?$CComPtr@UIDXGIOutput@@@ATL@@AEBU_LUID@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":81920,"/size":359,"@id":"?InstanceThunks@CDXGIBaseAdapter@@UEAAJW4DXGI_THUNKS_VERSION@@PEAIIPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":444672,"/size":160,"@id":"?RegisterStereoStatusEvent@CDXGIFactory@@UEAAJPEAXPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":127528,"/size":35,"@id":"?RemoveAll@?$CSimpleArray@GV?$CSimpleArrayEqualHelper@G@ATL@@@ATL@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":85100,"/size":156,"@id":"?SetHudSupported@CDXGIOutput@@QEBAX_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":482528,"/size":96,"@id":"?SetPresentPostSignal@CD3D12Device@@UEAAXPEAUIDXGIFenceInternal@@_KH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":133360,"/size":16,"@id":"?UCAddUse@?$CUseCountedObject@VCD3D12Resource@@@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":504992,"/size":44,"@id":"AslImageFileToArchitecture"}
-{"/cfg_edges":[],"/instructions":[],"/rva":571072,"/size":132,"@id":"ShimExceptionHandler"}
-{"/cfg_edges":[],"/instructions":[],"/rva":162894,"/size":18,"@id":"__imp_load_DestroyWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":160801,"/size":139,"@id":"__imp_load_LoadIconA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":351876,"/size":148,"@id":"`CLazyModule::ETWRundown'::`1'::catch$6"}
-{"/cfg_edges":[],"/instructions":[],"/rva":456961,"/size":32,"@id":"`std::vector<unsigned int,std::allocator<unsigned int> >::_Reallocate'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":394144,"/size":60,"@id":"??4?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAB@@@V?$Valid@$0IAAHAAFH@@@VNoOp@@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@@@VDXGIContractHrBase@@@@QEAA?AV0@J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21536,"/size":222,"@id":"?FlipPresentHandleTransform@CDXGISwapChain@@IEAAXAEAU_D3DKMT_FLIPMODEL_PRESENTHISTORYTOKEN@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":383464,"/size":316,"@id":"?GetCachedVariantState@?$Feature@U__WilFeatureTraits_Feature_DXGI_2DListQueries@@@wil@@CA?AW4Variant_DXGI_2DListQueries@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":384416,"/size":482,"@id":"?GetOutput@CDXGIFactory@@AEAA?AV?$CComPtr@UIDXGIOutput@@@ATL@@AEBU_LUID@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":81904,"/size":359,"@id":"?InstanceThunks@CDXGIBaseAdapter@@UEAAJW4DXGI_THUNKS_VERSION@@PEAIIPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":444144,"/size":160,"@id":"?RegisterStereoStatusEvent@CDXGIFactory@@UEAAJPEAXPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127480,"/size":35,"@id":"?RemoveAll@?$CSimpleArray@GV?$CSimpleArrayEqualHelper@G@ATL@@@ATL@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":85084,"/size":156,"@id":"?SetHudSupported@CDXGIOutput@@QEBAX_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":482000,"/size":96,"@id":"?SetPresentPostSignal@CD3D12Device@@UEAAXPEAUIDXGIFenceInternal@@_KH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133312,"/size":16,"@id":"?UCAddUse@?$CUseCountedObject@VCD3D12Resource@@@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504464,"/size":44,"@id":"AslImageFileToArchitecture"}
+{"/cfg_edges":[],"/instructions":[],"/rva":570544,"/size":132,"@id":"ShimExceptionHandler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":162846,"/size":18,"@id":"__imp_load_DestroyWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":160753,"/size":139,"@id":"__imp_load_LoadIconA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":351348,"/size":148,"@id":"`CLazyModule::ETWRundown'::`1'::catch$6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":456433,"/size":32,"@id":"`std::vector<unsigned int,std::allocator<unsigned int> >::_Reallocate'::`1'::catch$0"}

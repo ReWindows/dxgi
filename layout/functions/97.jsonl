@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":371708,"/size":173,"@id":"<lambda_fc18a6dc3ac702757b800f5838374a75>::operator()"}
-{"/cfg_edges":[],"/instructions":[],"/rva":14400,"/size":185,"@id":"?CheckOverlaySupport@CDXGIOutput@@UEAAJW4DXGI_FORMAT@@PEAUIUnknown@@PEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":354576,"/size":36,"@id":"?ReleaseMarshalData@FtmBase@WRL@Microsoft@@UEAAJPEAUIStream@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":150000,"/size":124,"@id":"?_Cache@?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":457000,"/size":226,"@id":"?_Reallocate@?$vector@V?$CComPtr@UIDXGIResource@@@ATL@@V?$allocator@V?$CComPtr@UIDXGIResource@@@ATL@@@std@@@std@@IEAAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":544312,"/size":212,"@id":"SdbTagRefToTagID"}
-{"/cfg_edges":[],"/instructions":[],"/rva":564472,"/size":376,"@id":"SdbpMatchList"}
-{"/cfg_edges":[],"/instructions":[],"/rva":414607,"/size":12,"@id":"`CDXGISwapChain::InitCrossAdapterFence'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":371180,"/size":173,"@id":"<lambda_fc18a6dc3ac702757b800f5838374a75>::operator()"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14384,"/size":185,"@id":"?CheckOverlaySupport@CDXGIOutput@@UEAAJW4DXGI_FORMAT@@PEAUIUnknown@@PEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":354048,"/size":36,"@id":"?ReleaseMarshalData@FtmBase@WRL@Microsoft@@UEAAJPEAUIStream@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149952,"/size":124,"@id":"?_Cache@?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":456472,"/size":226,"@id":"?_Reallocate@?$vector@V?$CComPtr@UIDXGIResource@@@ATL@@V?$allocator@V?$CComPtr@UIDXGIResource@@@ATL@@@std@@@std@@IEAAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":543784,"/size":212,"@id":"SdbTagRefToTagID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":563944,"/size":376,"@id":"SdbpMatchList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":414079,"/size":12,"@id":"`CDXGISwapChain::InitCrossAdapterFence'::`1'::dtor$0"}

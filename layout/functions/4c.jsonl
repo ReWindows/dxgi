@@ -1,14 +1,14 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":293424,"/size":32,"@id":"??$CopyDMF@$03@@YAXAEAVCDXGIModeDesc@@AEBV0@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":95844,"/size":44,"@id":"??0?$CComCritSecLock@VCComCriticalSection@ATL@@@ATL@@QEAA@AEAVCComCriticalSection@1@_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":287224,"/size":44,"@id":"??1?$CDXGIResourceImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter4@@@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":7196,"/size":68,"@id":"??4?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAHAAFH@@@V?$Valid@$0IAAHAAAF@@@V?$Valid@$0IIHKAAAE@@@V?$Valid@$0IIHKAACC@@@V?$Valid@$0IIHKAACI@@@V?$Valid@$0IIHKAADC@@@VNoOp@@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@@@VDXGIContractHrBase@@@@QEAA?AV0@J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":396136,"/size":152,"@id":"?AcquireBufferDecode@CDXGISwapChain@@QEAAJI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":339616,"/size":275,"@id":"?ModifyGammaControl@CDXGIOutput@@UEAAJPEBUDXGI_RGB@@0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":444944,"/size":176,"@id":"?RegisterStereoStatusWindow@CDXGIFactory@@UEAAJPEAUHWND__@@IPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":534742,"/size":40,"@id":"AslpFileHasActiveMarkWrapper$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":539064,"/size":229,"@id":"AslpFileLargeGetChecksum"}
-{"/cfg_edges":[],"/instructions":[],"/rva":8880,"/size":156,"@id":"_TlgWrite"}
-{"/cfg_edges":[],"/instructions":[],"/rva":154512,"/size":376,"@id":"__report_gsfailure"}
-{"/cfg_edges":[],"/instructions":[],"/rva":156250,"/size":12,"@id":"_lock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":180559,"/size":77,"@id":"`CDXGIFactory::MakeWindowAssociation'::`1'::catch$9"}
+{"/cfg_edges":[],"/instructions":[],"/rva":292896,"/size":32,"@id":"??$CopyDMF@$03@@YAXAEAVCDXGIModeDesc@@AEBV0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":95796,"/size":44,"@id":"??0?$CComCritSecLock@VCComCriticalSection@ATL@@@ATL@@QEAA@AEAVCComCriticalSection@1@_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":286696,"/size":44,"@id":"??1?$CDXGIResourceImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter4@@@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7184,"/size":64,"@id":"??4?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAHAAFH@@@V?$Valid@$0IAAHAAAF@@@V?$Valid@$0IIHKAAAE@@@V?$Valid@$0IIHKAACC@@@V?$Valid@$0IIHKAACI@@@V?$Valid@$0IIHKAADC@@@VNoOp@@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@@@VDXGIContractHrBase@@@@QEAA?AV0@J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":395608,"/size":152,"@id":"?AcquireBufferDecode@CDXGISwapChain@@QEAAJI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":339088,"/size":275,"@id":"?ModifyGammaControl@CDXGIOutput@@UEAAJPEBUDXGI_RGB@@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":444416,"/size":176,"@id":"?RegisterStereoStatusWindow@CDXGIFactory@@UEAAJPEAUHWND__@@IPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":534214,"/size":40,"@id":"AslpFileHasActiveMarkWrapper$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":538536,"/size":229,"@id":"AslpFileLargeGetChecksum"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8864,"/size":156,"@id":"_TlgWrite"}
+{"/cfg_edges":[],"/instructions":[],"/rva":154464,"/size":376,"@id":"__report_gsfailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":156202,"/size":12,"@id":"_lock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":180031,"/size":77,"@id":"`CDXGIFactory::MakeWindowAssociation'::`1'::catch$9"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4240,"/size":43,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeResultHeader''"}

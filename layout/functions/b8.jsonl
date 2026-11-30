@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":26640,"/size":12,"@id":"<lambda_694cf3250e255c878c64dabf1ae2e40c>::<lambda_invoker_cdecl>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":467860,"/size":56,"@id":"??1?$CDelegatingUseCountedObject@VCD3D12Resource@@@@UEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":443872,"/size":80,"@id":"??1?$map@U_LUID@@HU?$less@U_LUID@@@std@@V?$allocator@U?$pair@$$CBU_LUID@@H@std@@@3@@std@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":151872,"/size":36,"@id":"?GetHardwareProtection@CDXGISwapChain@@UEAAJPEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":173040,"/size":16,"@id":"?GetParent@CDXGISwapChain@@WIA@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":170576,"/size":16,"@id":"?Release@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@WJA@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":134984,"/size":104,"@id":"?ReportUsageToService@?$Feature@U__WilFeatureTraits_Feature_DXGIOnDDisplay@@@wil@@CAX_NW4ReportingKind@2@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":180924,"/size":32,"@id":"`std::vector<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<HWND__ * const,CLazyModule::DCompositionInfo> > > >,std::_Wrap_alloc<std::allocator<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<HWND__ * const,CLazyModule::DCompositionInfo> > > > > > >::_Insert_n'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26624,"/size":12,"@id":"<lambda_694cf3250e255c878c64dabf1ae2e40c>::<lambda_invoker_cdecl>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":467332,"/size":56,"@id":"??1?$CDelegatingUseCountedObject@VCD3D12Resource@@@@UEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":443344,"/size":80,"@id":"??1?$map@U_LUID@@HU?$less@U_LUID@@@std@@V?$allocator@U?$pair@$$CBU_LUID@@H@std@@@3@@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":151824,"/size":36,"@id":"?GetHardwareProtection@CDXGISwapChain@@UEAAJPEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":172512,"/size":16,"@id":"?GetParent@CDXGISwapChain@@WIA@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":170048,"/size":16,"@id":"?Release@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@WJA@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":134936,"/size":104,"@id":"?ReportUsageToService@?$Feature@U__WilFeatureTraits_Feature_DXGIOnDDisplay@@@wil@@CAX_NW4ReportingKind@2@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":180396,"/size":32,"@id":"`std::vector<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<HWND__ * const,CLazyModule::DCompositionInfo> > > >,std::_Wrap_alloc<std::allocator<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<HWND__ * const,CLazyModule::DCompositionInfo> > > > > > >::_Insert_n'::`1'::catch$0"}
