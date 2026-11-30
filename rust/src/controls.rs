@@ -57,7 +57,7 @@ pub unsafe fn CDriverBlockList_QueryBlockListDatabase(this: *const CDriverBlockL
 
 /// Dtor | PDB Internal | ABI __cdecl | ??1CETWEvent_IDXGIOutput_GetDisplayModeList@@QEAA@XZ
 pub unsafe fn CETWEvent_IDXGIOutput_GetDisplayModeList_CETWEvent_IDXGIOutput_GetDisplayModeList(this: *mut CETWEvent_IDXGIOutput_GetDisplayModeList) -> () {
-    let address = crate::resolve(0x51af8);
+    let address = crate::resolve(0x51aa8);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CETWEvent_IDXGIOutput_GetDisplayModeList) -> () = ::core::mem::transmute(address);
     f(this)
@@ -65,7 +65,7 @@ pub unsafe fn CETWEvent_IDXGIOutput_GetDisplayModeList_CETWEvent_IDXGIOutput_Get
 
 /// Dtor | PDB Internal | ABI __cdecl | ??1CDriverBlockList@@QEAA@XZ
 pub unsafe fn CDriverBlockList_CDriverBlockList_2(this: *mut CDriverBlockList) -> () {
-    let address = crate::resolve(0x59788);
+    let address = crate::resolve(0x59738);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CDriverBlockList) -> () = ::core::mem::transmute(address);
     f(this)

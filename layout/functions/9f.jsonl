@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":129760,"/size":16,"@id":"??0?$CComPtr@UID3D12CommandAllocator@@@ATL@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":284760,"/size":40,"@id":"??1?$unique_any_t@V?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":284680,"/size":40,"@id":"??1?$unique_any_t@V?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@@wil@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":32864,"/size":370,"@id":"??1CLazyModule@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":75064,"/size":68,"@id":"?CleanupThread@?$ThreadAffinitizedWorkerThread@W4MUTEX_COMMANDS@@@@IEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":427840,"/size":84,"@id":"?GetColorSpace@CDXGISwapChain@@UEAA?AW4DXGI_MULTIPLANE_OVERLAY_YCbCr_FLAGS@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":427760,"/size":84,"@id":"?GetColorSpace@CDXGISwapChain@@UEAA?AW4DXGI_MULTIPLANE_OVERLAY_YCbCr_FLAGS@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":21312,"/size":144,"@id":"?GetPrimaryVidPnSourceId@CDXGIBaseAdapter@@UEAAIXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":83992,"/size":84,"@id":"?acquire@?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@QEBA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@@2@PEAKKH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":518384,"/size":160,"@id":"?get@?$static_lazy@VDirectXDatabaseHelperLogging@@@details@wil@@QEAAPEAVDirectXDatabaseHelperLogging@@P6AXXZ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":303650,"/size":12,"@id":"`CDXGIOutputDuplication::Initialize'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":471072,"/size":27,"@id":"`DXGICreateLightweightDeviceForAdapter'::`1'::catch$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":198645,"/size":32,"@id":"`std::vector<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<HWND__ * const,CLazyModule::DCompositionInfo> > > >,std::_Wrap_alloc<std::allocator<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<HWND__ * const,CLazyModule::DCompositionInfo> > > > > > >::_Reallocate'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":518304,"/size":160,"@id":"?get@?$static_lazy@VDirectXDatabaseHelperLogging@@@details@wil@@QEAAPEAVDirectXDatabaseHelperLogging@@P6AXXZ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":303570,"/size":12,"@id":"`CDXGIOutputDuplication::Initialize'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":470992,"/size":27,"@id":"`DXGICreateLightweightDeviceForAdapter'::`1'::catch$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198565,"/size":32,"@id":"`std::vector<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<HWND__ * const,CLazyModule::DCompositionInfo> > > >,std::_Wrap_alloc<std::allocator<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<HWND__ * const,CLazyModule::DCompositionInfo> > > > > > >::_Reallocate'::`1'::catch$0"}

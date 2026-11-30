@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":309216,"/size":248,"@id":"?GetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput6@@@@UEAAJAEBU_GUID@@PEAIPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":309136,"/size":248,"@id":"?GetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput6@@@@UEAAJAEBU_GUID@@PEAIPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":26720,"/size":24,"@id":"?IsGameConfigStoreApplication@@YA_NUDxgGameConfig@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":409648,"/size":48,"@id":"?SetPrivateDataInterface@CDXGIFactory@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":382608,"/size":96,"@id":"DXGIGetDebugInterface1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":558508,"/size":124,"@id":"RtlFileMapFree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":200800,"/size":12,"@id":"`ATL::CComObject<CDXGIAdapter>::CreateInstance'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":201760,"/size":12,"@id":"`CAdjustEnumForHybrid<CDXGIFactoryWrapper>::AdjustEnumForHybrid'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":352624,"/size":12,"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$5"}
-{"/cfg_edges":[],"/instructions":[],"/rva":202978,"/size":27,"@id":"`CLazyModule::InsertSwapChain'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":205936,"/size":12,"@id":"`dynamic atexit destructor for 'g_Module''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":409568,"/size":48,"@id":"?SetPrivateDataInterface@CDXGIFactory@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":382528,"/size":96,"@id":"DXGIGetDebugInterface1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":558428,"/size":124,"@id":"RtlFileMapFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200720,"/size":12,"@id":"`ATL::CComObject<CDXGIAdapter>::CreateInstance'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":201680,"/size":12,"@id":"`CAdjustEnumForHybrid<CDXGIFactoryWrapper>::AdjustEnumForHybrid'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":352544,"/size":12,"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202898,"/size":27,"@id":"`CLazyModule::InsertSwapChain'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205856,"/size":12,"@id":"`dynamic atexit destructor for 'g_Module''"}

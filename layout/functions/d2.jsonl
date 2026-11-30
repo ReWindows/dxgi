@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":330248,"/size":52,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAE@@@VNoOp@@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@@@@@YAII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":492464,"/size":64,"@id":"??_E?$CUseCountedObject@VCD3D12Resource@@@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":330168,"/size":52,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAE@@@VNoOp@@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@@@@@YAII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":492384,"/size":64,"@id":"??_E?$CUseCountedObject@VCD3D12Resource@@@@UEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":33584,"/size":160,"@id":"?CreateDXGIFactoryActualImpl@@YAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":37088,"/size":277,"@id":"?FindAppRegKey@@YA_NPEBDPEADPEA_KPEA_N0I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":120432,"/size":32,"@id":"?GetFrameStatistics@CDXGISwapChainDWMLegacy@@UEAAJPEAUDXGI_FRAME_STATISTICS@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":184176,"/size":16,"@id":"?GetParent@CDXGISwapChain@@WGI@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":184096,"/size":16,"@id":"?GetParent@CDXGISwapChain@@WGI@EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":108672,"/size":155,"@id":"?RetrieveKMTHandle@@YAIPEAUIUnknown@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":556676,"/size":208,"@id":"AslFileMappingEnsure"}
-{"/cfg_edges":[],"/instructions":[],"/rva":552756,"/size":156,"@id":"AslpAllocMatchNode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":570776,"/size":560,"@id":"AslpFileVerQueryBlock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":556596,"/size":208,"@id":"AslFileMappingEnsure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":552676,"/size":156,"@id":"AslpAllocMatchNode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":570696,"/size":544,"@id":"AslpFileVerQueryBlock"}

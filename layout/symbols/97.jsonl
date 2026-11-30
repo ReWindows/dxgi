@@ -1,21 +1,21 @@
-{"/rva":713968,"/size":0,"/vaddr":6443164912,"@id":"??_C@_08PAPNDGEF@L8_UNORM@"}
-{"/rva":714040,"/size":0,"/vaddr":6443164984,"@id":"??_C@_0BB@KBEIHG@R10G10B10X2_UINT@"}
+{"/rva":713872,"/size":0,"/vaddr":6443164816,"@id":"??_C@_08PAPNDGEF@L8_UNORM@"}
+{"/rva":713944,"/size":0,"/vaddr":6443164888,"@id":"??_C@_0BB@KBEIHG@R10G10B10X2_UINT@"}
 {"/rva":673624,"/size":0,"/vaddr":6443124568,"@id":"??_C@_0BE@GAOJJFPC@wrong_protocol_type@"}
-{"/rva":730936,"/size":0,"/vaddr":6443181880,"@id":"??_C@_0BP@ILCMKNGE@Proxy?5window?5promotion?5failed?6@"}
-{"/rva":740664,"/size":0,"/vaddr":6443191608,"@id":"??_C@_0DJ@GHPJJPKH@Alignment?5error?5in?5the?5end?5of?5f@"}
-{"/rva":751880,"/size":0,"/vaddr":6443202824,"@id":"??_C@_0DL@FBMDICIO@Failed?5to?5get?5the?5pointer?5to?5in@"}
+{"/rva":730840,"/size":0,"/vaddr":6443181784,"@id":"??_C@_0BP@ILCMKNGE@Proxy?5window?5promotion?5failed?6@"}
+{"/rva":740568,"/size":0,"/vaddr":6443191512,"@id":"??_C@_0DJ@GHPJJPKH@Alignment?5error?5in?5the?5end?5of?5f@"}
+{"/rva":751912,"/size":0,"/vaddr":6443202856,"@id":"??_C@_0DL@FBMDICIO@Failed?5to?5get?5the?5pointer?5to?5in@"}
 {"/rva":14992,"/size":0,"/vaddr":6442465936,"@id":"?CheckOverlaySupport@CDXGIOutput@@UEAAJW4DXGI_FORMAT@@PEAUIUnknown@@PEAI@Z"}
-{"/rva":373072,"/size":36,"/vaddr":6442824016,"@id":"?ReleaseMarshalData@FtmBase@WRL@Microsoft@@UEAAJPEAUIStream@@@Z"}
+{"/rva":372992,"/size":36,"/vaddr":6442823936,"@id":"?ReleaseMarshalData@FtmBase@WRL@Microsoft@@UEAAJPEAUIStream@@@Z"}
 {"/rva":152272,"/size":124,"/vaddr":6442603216,"@id":"?_Cache@?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z"}
-{"/rva":477584,"/size":227,"/vaddr":6442928528,"@id":"?_Reallocate@?$vector@V?$CComPtr@UIDXGIResource@@@ATL@@V?$allocator@V?$CComPtr@UIDXGIResource@@@ATL@@@std@@@std@@IEAAX_K@Z"}
+{"/rva":477504,"/size":227,"/vaddr":6442928448,"@id":"?_Reallocate@?$vector@V?$CComPtr@UIDXGIResource@@@ATL@@V?$allocator@V?$CComPtr@UIDXGIResource@@@ATL@@@std@@@std@@IEAAX_K@Z"}
 {"/procedure_size":59,"/rva":130772,"/size":59,"/vaddr":6442581716,"@id":"ATL::CAtlBaseModule::~CAtlBaseModule"}
 {"/procedure_size":152,"/rva":44944,"/size":152,"/vaddr":6442495888,"@id":"ATL::CComObject<CDXGIFactory>::CreateInstance"}
 {"/procedure_size":372,"/rva":46168,"/size":372,"/vaddr":6442497112,"@id":"CDXGIFactory::Initialize"}
 {"/procedure_size":92,"/rva":147892,"/size":92,"/vaddr":6442598836,"@id":"CDXGISwapChain::IsFullscreenDDAAllowed"}
-{"/procedure_size":45,"/rva":414332,"/size":45,"/vaddr":6442865276,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,`CDXGISwapChain::GetTargetRect'::`2'::SAPIETWHelper>::operator long"}
-{"/rva":709776,"/size":0,"/vaddr":6443160720,"@id":"Feature_ValConf_logged_traits"}
-{"/rva":577792,"/size":212,"/vaddr":6443028736,"@id":"SdbTagRefToTagID"}
-{"/rva":600584,"/size":824,"/vaddr":6443051528,"@id":"SdbpMatchList"}
-{"/procedure_size":12,"/rva":433184,"/size":12,"/vaddr":6442884128,"@id":"`CDXGISwapChain::InitCrossAdapterFence'::`1'::dtor$0"}
-{"/procedure_size":31,"/rva":197586,"/size":31,"/vaddr":6442648530,"@id":"`MaximizedWindowedModeFullscreenEnabled'::`1'::catch$0"}
-{"/rva":826592,"/size":0,"/vaddr":6443277536,"@id":"ext-ms-win-dwmapidxgi-ext-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/procedure_size":45,"/rva":414252,"/size":45,"/vaddr":6442865196,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,`CDXGISwapChain::GetTargetRect'::`2'::SAPIETWHelper>::operator long"}
+{"/rva":709680,"/size":0,"/vaddr":6443160624,"@id":"Feature_ValConf_logged_traits"}
+{"/rva":577680,"/size":212,"/vaddr":6443028624,"@id":"SdbTagRefToTagID"}
+{"/rva":600472,"/size":824,"/vaddr":6443051416,"@id":"SdbpMatchList"}
+{"/procedure_size":12,"/rva":433104,"/size":12,"/vaddr":6442884048,"@id":"`CDXGISwapChain::InitCrossAdapterFence'::`1'::dtor$0"}
+{"/procedure_size":31,"/rva":197506,"/size":31,"/vaddr":6442648450,"@id":"`MaximizedWindowedModeFullscreenEnabled'::`1'::catch$0"}
+{"/rva":826600,"/size":0,"/vaddr":6443277544,"@id":"ext-ms-win-dwmapidxgi-ext-l1-1-0_NULL_THUNK_DATA_DLN"}

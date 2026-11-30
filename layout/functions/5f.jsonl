@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":491952,"/size":76,"@id":"??1SPerNodeData@SPerQueueTypeData@CD3D12Device@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":336156,"/size":164,"@id":"?CheckExclusiveOwnership@CDXGIOutput@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":491872,"/size":76,"@id":"??1SPerNodeData@SPerQueueTypeData@CD3D12Device@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":336076,"/size":164,"@id":"?CheckExclusiveOwnership@CDXGIOutput@@QEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":77748,"/size":274,"@id":"?OnSignaled@SubscriptionList@details_abi@wil@@QEAAXAEAVsrwlock@3@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":156772,"/size":88,"@id":"?__ArrayUnwind@@YAXPEAX_KHP6AX0@Z@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":295136,"/size":32,"@id":"?default_error_condition@error_category@std@@UEBA?AVerror_condition@2@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":295056,"/size":32,"@id":"?default_error_condition@error_category@std@@UEBA?AVerror_condition@2@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":161940,"/size":18,"@id":"__imp_load_CallNextHookEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":164741,"/size":18,"@id":"__imp_load_D3DKMTEscape"}
-{"/cfg_edges":[],"/instructions":[],"/rva":490565,"/size":19,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$11"}
-{"/cfg_edges":[],"/instructions":[],"/rva":204010,"/size":34,"@id":"`CDXGIOutput::CheckOverlaySupport'::`1'::catch$6"}
-{"/cfg_edges":[],"/instructions":[],"/rva":202891,"/size":12,"@id":"`CDXGISwapChain::DestroyWindowedProxy'::`1'::dtor$11"}
-{"/cfg_edges":[],"/instructions":[],"/rva":387194,"/size":12,"@id":"`std::_Unguarded_partition<SAdapterDesc *>'::`1'::dtor$10"}
+{"/cfg_edges":[],"/instructions":[],"/rva":490485,"/size":19,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$11"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203930,"/size":34,"@id":"`CDXGIOutput::CheckOverlaySupport'::`1'::catch$6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202811,"/size":12,"@id":"`CDXGISwapChain::DestroyWindowedProxy'::`1'::dtor$11"}
+{"/cfg_edges":[],"/instructions":[],"/rva":387114,"/size":12,"@id":"`std::_Unguarded_partition<SAdapterDesc *>'::`1'::dtor$10"}

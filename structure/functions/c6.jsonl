@@ -6,7 +6,6 @@
 {"@id":"?ReportJournal@CModule@@QEAAXXZ","symbol_ids":["?ReportJournal@CModule@@QEAAXXZ"]}
 {"@id":"?UnregisterAdaptersChangedEvent@CDXGIFactory@@UEAAJK@Z","symbol_ids":["?UnregisterAdaptersChangedEvent@CDXGIFactory@@UEAAJK@Z"]}
 {"@id":"?what@exception@@UEBAPEBDXZ","symbol_ids":["?what@exception@@UEBAPEBDXZ"]}
-{"@id":"Feature_261863737__private_IsEnabledDeviceUsage","symbol_ids":["Feature_261863737__private_IsEnabledDeviceUsage"]}
 {"@id":"SdbReleaseDatabase","symbol_ids":["SdbReleaseDatabase"]}
 {"@id":"SdbResolveDatabaseEx","symbol_ids":["SdbResolveDatabaseEx"]}
 {"@id":"SdbpGetBinaryRuntimePlatform","symbol_ids":["SdbpGetBinaryRuntimePlatform"]}

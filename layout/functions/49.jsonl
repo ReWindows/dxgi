@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":185872,"/size":16,"@id":"?QueryInterface@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":185792,"/size":16,"@id":"?QueryInterface@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":33744,"/size":28,"@id":"?SetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter4@@@@UEAAJAEBU_GUID@@IPEBX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":478636,"/size":200,"@id":"?find@?$_Tree@V?$_Tmap_traits@U?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@U?$less@U?$pair@U_LUID@@_K@std@@@2@V?$allocator@U?$pair@$$CBU?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@@std@@@2@$0A@@std@@@std@@QEAA?AV?$_Tree_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBU?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@@std@@@std@@@std@@@2@AEBU?$pair@U_LUID@@_K@2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":178516,"/size":72,"@id":"AslpMemorySpanCheckBounds"}
-{"/cfg_edges":[],"/instructions":[],"/rva":201655,"/size":37,"@id":"`CDXGIAdapter::EnumOutputsImpl'::`1'::catch$4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":201599,"/size":56,"@id":"`CDXGIAdapter::EnumOutputsImpl'::`1'::catch$5"}
-{"/cfg_edges":[],"/instructions":[],"/rva":407575,"/size":12,"@id":"`CDXGIFactory::OnPrintScreen'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":422157,"/size":12,"@id":"`CDXGISwapChain::CreateProxyFlipHelper'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":425254,"/size":12,"@id":"`CDXGISwapChain::EnsureChildDeviceInternal'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":478556,"/size":200,"@id":"?find@?$_Tree@V?$_Tmap_traits@U?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@U?$less@U?$pair@U_LUID@@_K@std@@@2@V?$allocator@U?$pair@$$CBU?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@@std@@@2@$0A@@std@@@std@@QEAA?AV?$_Tree_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBU?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@@std@@@std@@@std@@@2@AEBU?$pair@U_LUID@@_K@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":178428,"/size":72,"@id":"AslpMemorySpanCheckBounds"}
+{"/cfg_edges":[],"/instructions":[],"/rva":201575,"/size":37,"@id":"`CDXGIAdapter::EnumOutputsImpl'::`1'::catch$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":201519,"/size":56,"@id":"`CDXGIAdapter::EnumOutputsImpl'::`1'::catch$5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":407495,"/size":12,"@id":"`CDXGIFactory::OnPrintScreen'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":422077,"/size":12,"@id":"`CDXGISwapChain::CreateProxyFlipHelper'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":425174,"/size":12,"@id":"`CDXGISwapChain::EnsureChildDeviceInternal'::`1'::dtor$0"}
