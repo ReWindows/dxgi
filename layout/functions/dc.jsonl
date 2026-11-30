@@ -1,15 +1,15 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":753380,"/size":76,"@id":"??$make_wnf_subscription_nothrow@Uempty_wnf_state@details@wil@@@wil@@YA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAUwnf_subscription_state_base@details@wil@@P6AXPEAU123@@Z$1?delete_wnf_subscription_state@23@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAU123@PEAU123@$0A@$$T@details@wil@@@details@wil@@@0@AEBU_WNF_STATE_NAME@@$$QEAV?$function@$$A6AXXZ@wistd@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":758340,"/size":76,"@id":"??$make_wnf_subscription_nothrow@Uempty_wnf_state@details@wil@@@wil@@YA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAUwnf_subscription_state_base@details@wil@@P6AXPEAU123@@Z$1?delete_wnf_subscription_state@23@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAU123@PEAU123@$0A@$$T@details@wil@@@details@wil@@@0@AEBU_WNF_STATE_NAME@@$$QEAV?$function@$$A6AXXZ@wistd@@K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":180896,"/size":72,"@id":"??$swap@UCDXGIEnumeratedMode@@$0A@@std@@YAXAEAUCDXGIEnumeratedMode@@0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":531860,"/size":60,"@id":"??0?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAA@QEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":757292,"/size":68,"@id":"??1WaitableFence@SREffectRenderPassDx12@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":729924,"/size":60,"@id":"??4?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAUwnf_subscription_state_base@details@wil@@P6AXPEAU123@@Z$1?delete_wnf_subscription_state@23@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAU123@PEAU123@$0A@$$T@details@wil@@@details@wil@@@wil@@QEAAAEAV01@$$QEAV01@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":594468,"/size":188,"@id":"??R<lambda_5a9d584c5c1711b0b2473a68e2a5f072>@@QEBA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":649056,"/size":32,"@id":"?UCEstablishCyclicReferences@CPublicUseCountWatcher@@UEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":800544,"/size":60,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_Settings_Bundle_2504@@@details@wil@@QEAA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":486740,"/size":124,"@id":"?trim_hresult_message@impl@winrt@@YA?AUhstring@2@QEBGI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":812848,"/size":95,"@id":"RtlUnicodeStringValidateDestWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":844854,"/size":16,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":838389,"/size":19,"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$6"}
-{"/cfg_edges":[],"/instructions":[],"/rva":839467,"/size":12,"@id":"`CDXGIFactory::MakeWindowAssociation'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":839979,"/size":214,"@id":"`CDXGISwapChainApplicationClass::FinalConstruct'::`1'::catch$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":369312,"/size":44,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeResultExceptions''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":532180,"/size":60,"@id":"??0?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAA@QEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":762252,"/size":68,"@id":"??1WaitableFence@SREffectRenderPassDx12@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":734884,"/size":60,"@id":"??4?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAUwnf_subscription_state_base@details@wil@@P6AXPEAU123@@Z$1?delete_wnf_subscription_state@23@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAU123@PEAU123@$0A@$$T@details@wil@@@details@wil@@@wil@@QEAAAEAV01@$$QEAV01@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":599300,"/size":188,"@id":"??R<lambda_5a9d584c5c1711b0b2473a68e2a5f072>@@QEBA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":653872,"/size":32,"@id":"?UCEstablishCyclicReferences@CPublicUseCountWatcher@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":805504,"/size":60,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_Settings_Bundle_2504@@@details@wil@@QEAA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":487060,"/size":124,"@id":"?trim_hresult_message@impl@winrt@@YA?AUhstring@2@QEBGI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":817808,"/size":95,"@id":"RtlUnicodeStringValidateDestWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":849814,"/size":16,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":843349,"/size":19,"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":844427,"/size":12,"@id":"`CDXGIFactory::MakeWindowAssociation'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":844939,"/size":214,"@id":"`CDXGISwapChainApplicationClass::FinalConstruct'::`1'::catch$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":369424,"/size":44,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeResultExceptions''"}

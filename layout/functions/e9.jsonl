@@ -1,18 +1,18 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":301396,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_WAITFORSYNCHRONIZATIONOBJECTFROMCPU const *)>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":355624,"/size":40,"@id":"??0EffectCreationInfo@CModule@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":513904,"/size":104,"@id":"??1CETWEvent_IDXGIOutput_GetDisplaySurfaceData@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":477564,"/size":64,"@id":"??1ResultException@wil@@UEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":324216,"/size":104,"@id":"??4?$CComPtr@UID3D12Fence@@@ATL@@QEAAPEAUID3D12Fence@@PEAU2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":477888,"/size":64,"@id":"??_E?$__base@$$A6AXAEBUAUTOHDR_STRENGTH_WNF@@@Z@__function@wistd@@UEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":277856,"/size":560,"@id":"?BltRegion@CDXGISwapChain@@QEAAXPEAUIDXGIResource@@0PEBUSUBRESOURCE_BLT_MAP@@PEAUHRGN__@@PEBUtagPOINT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":782088,"/size":176,"@id":"?GetAspectRatioCorrectDimensions@@YAXAEBI000PEAUtagRECT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":366944,"/size":32,"@id":"?GetMultiplaneOverlayCaps@CDXGISwapChainDWMLegacy@@UEAAJPEAUDXGI_MULTIPLANE_OVERLAY_CAPS@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":443532,"/size":128,"@id":"?LogMultiSwapChainPresentEvent@CDXGITelemetryHelper@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":617136,"/size":16,"@id":"?QueryInterface@?$CComObject@VCDXGIFactory@@@ATL@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":301508,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_WAITFORSYNCHRONIZATIONOBJECTFROMCPU const *)>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":355736,"/size":40,"@id":"??0EffectCreationInfo@CModule@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514224,"/size":104,"@id":"??1CETWEvent_IDXGIOutput_GetDisplaySurfaceData@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477884,"/size":64,"@id":"??1ResultException@wil@@UEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":324328,"/size":104,"@id":"??4?$CComPtr@UID3D12Fence@@@ATL@@QEAAPEAUID3D12Fence@@PEAU2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":478208,"/size":64,"@id":"??_E?$__base@$$A6AXAEBUAUTOHDR_STRENGTH_WNF@@@Z@__function@wistd@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":277968,"/size":560,"@id":"?BltRegion@CDXGISwapChain@@QEAAXPEAUIDXGIResource@@0PEBUSUBRESOURCE_BLT_MAP@@PEAUHRGN__@@PEBUtagPOINT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":787048,"/size":176,"@id":"?GetAspectRatioCorrectDimensions@@YAXAEBI000PEAUtagRECT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":367056,"/size":32,"@id":"?GetMultiplaneOverlayCaps@CDXGISwapChainDWMLegacy@@UEAAJPEAUDXGI_MULTIPLANE_OVERLAY_CAPS@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":443692,"/size":128,"@id":"?LogMultiSwapChainPresentEvent@CDXGITelemetryHelper@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":621904,"/size":16,"@id":"?QueryInterface@?$CComObject@VCDXGIFactory@@@ATL@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":214416,"/size":176,"@id":"?ReleaseRedirectionSurface@CDXGISwapChain@@IEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":266248,"/size":220,"@id":"?ReportVariantUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_PresentationEffects@@@details@wil@@QEAAX_NW4Variant_DXGI_PresentationEffects@@W4VariantReportingKind@3@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":569248,"/size":76,"@id":"?Resolve@?$weak_ref@$00$00@impl@winrt@@UEAAHAEBUguid@3@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":441692,"/size":180,"@id":"?ReturnCreatedFence@CD3D12Device@@AEAAJJPEAUID3D12Fence@@_NAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":575604,"/size":88,"@id":"?_Insert_new_node_before@?$_Hash@V?$_Umap_traits@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@Vany@std@@V?$_Uhash_compare@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@U?$hash@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@std@@U?$equal_to@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@5@@5@V?$allocator@U?$pair@QEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@Vany@std@@@std@@@5@$0A@@std@@@std@@IEAAPEAU?$_List_node@U?$pair@QEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@Vany@std@@@std@@PEAX@2@_KQEAU32@1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":699692,"/size":20,"@id":"Feature_CompatPreallocatedVelocity55922060__private_IsEnabledFallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":473217,"/size":18,"@id":"__imp_load_RegisterUserSettingChangedCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":266360,"/size":220,"@id":"?ReportVariantUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_PresentationEffects@@@details@wil@@QEAAX_NW4Variant_DXGI_PresentationEffects@@W4VariantReportingKind@3@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":573712,"/size":76,"@id":"?Resolve@?$weak_ref@$00$00@impl@winrt@@UEAAHAEBUguid@3@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":441852,"/size":180,"@id":"?ReturnCreatedFence@CD3D12Device@@AEAAJJPEAUID3D12Fence@@_NAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":580068,"/size":88,"@id":"?_Insert_new_node_before@?$_Hash@V?$_Umap_traits@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@Vany@std@@V?$_Uhash_compare@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@U?$hash@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@std@@U?$equal_to@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@5@@5@V?$allocator@U?$pair@QEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@Vany@std@@@std@@@5@$0A@@std@@@std@@IEAAPEAU?$_List_node@U?$pair@QEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@Vany@std@@@std@@PEAX@2@_KQEAU32@1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":704652,"/size":20,"@id":"Feature_CompatPreallocatedVelocity55922060__private_IsEnabledFallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":473531,"/size":18,"@id":"__imp_load_RegisterUserSettingChangedCallback"}

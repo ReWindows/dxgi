@@ -14,3 +14,4 @@
 {"@id":"`dynamic atexit destructor for 'g_DetourCacheInfo''","symbol_ids":["`dynamic atexit destructor for 'g_DetourCacheInfo''"]}
 {"@id":"wil::details::`dynamic atexit destructor for 'g_featureStateManager''","symbol_ids":["wil::details::`dynamic atexit destructor for 'g_featureStateManager''"]}
 {"@id":"wil::details::`dynamic atexit destructor for 'g_processLocalData''","symbol_ids":["wil::details::`dynamic atexit destructor for 'g_processLocalData''"]}
+{"@id":"wil::details::lambda_call<<lambda_3ee48af8083da6acab0074dc0c001746> >::~lambda_call<<lambda_3ee48af8083da6acab0074dc0c001746> >","symbol_ids":["wil::details::lambda_call<<lambda_3ee48af8083da6acab0074dc0c001746> >::~lambda_call<<lambda_3ee48af8083da6acab0074dc0c001746> >"]}

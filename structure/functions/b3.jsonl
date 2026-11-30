@@ -8,6 +8,7 @@
 {"@id":"?GetFrameLatencyWaitableObject@CDXGISwapChain@@UEAAPEAXXZ","symbol_ids":["?GetFrameLatencyWaitableObject@CDXGISwapChain@@UEAAPEAXXZ"]}
 {"@id":"?GetMonitorRect@CDXGIOutput@@QEAAXPEAUtagRECT@@@Z","symbol_ids":["?GetMonitorRect@CDXGIOutput@@QEAAXPEAUtagRECT@@@Z"]}
 {"@id":"?GetRuntimeClassName@?$implements@UApartmentObserver@?1??ensure_current_apartment_variables@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@QEAAPEAUapartment_variable_storage@345@XZ@UIApartmentShutdown@@@winrt@@EEBA?AUhstring@2@XZ","symbol_ids":["?GetRuntimeClassName@?$implements@UApartmentObserver@?1??ensure_current_apartment_variables@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@QEAAPEAUapartment_variable_storage@345@XZ@UIApartmentShutdown@@@winrt@@EEBA?AUhstring@2@XZ"]}
+{"@id":"?IsDevModeEnabled@CModule@@QEAA_NXZ","symbol_ids":["?IsDevModeEnabled@CModule@@QEAA_NXZ"]}
 {"@id":"?IsHDREnabled@CDXGISwapChain@@QEAA_NXZ","symbol_ids":["?IsHDREnabled@CDXGISwapChain@@QEAA_NXZ"]}
 {"@id":"?IsProcessDWM@@YAHXZ","symbol_ids":["?IsProcessDWM@@YAHXZ"]}
 {"@id":"?ReleaseHybridFSSurfaces@CDXGISwapChain@@AEAAXXZ","symbol_ids":["?ReleaseHybridFSSurfaces@CDXGISwapChain@@AEAAXXZ"]}

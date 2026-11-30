@@ -1,3 +1,3 @@
-{"/evidence_rva":670420,"/identity_address":6443339160,"@id":"ATL::CComObject<class CDXGILightweightDevice>"}
-{"/evidence_rva":581440,"/identity_address":6443338488,"@id":"`int __cdecl winrt::impl::make_marshaler(struct winrt::impl::abi<struct winrt::Windows::Foundation::IUnknown, void>::type *, void * *)'::`2'::marshaler"}
-{"/evidence_rva":525724,"/identity_address":6443338232,"@id":"winrt::impl::delegate<struct winrt::Windows::Foundation::AsyncActionCompletedHandler, class <lambda_dc4921c5914f1dac0ac69065375e73ef> >"}
+{"/evidence_rva":675380,"/identity_address":6443343216,"@id":"ATL::CComObject<class CDXGILightweightDevice>"}
+{"/evidence_rva":586272,"/identity_address":6443342584,"@id":"`int __cdecl winrt::impl::make_marshaler(struct winrt::impl::abi<struct winrt::Windows::Foundation::IUnknown, void>::type *, void * *)'::`2'::marshaler"}
+{"/evidence_rva":526044,"/identity_address":6443342328,"@id":"winrt::impl::delegate<struct winrt::Windows::Foundation::AsyncActionCompletedHandler, class <lambda_dc4921c5914f1dac0ac69065375e73ef> >"}

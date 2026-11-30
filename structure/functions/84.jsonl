@@ -5,6 +5,7 @@
 {"@id":"?IsDriverUpdateInProgress@CDXGIBaseAdapter@@QEAAJAEA_N@Z","symbol_ids":["?IsDriverUpdateInProgress@CDXGIBaseAdapter@@QEAAJAEA_N@Z"]}
 {"@id":"?Register@CDXGITelemetryHelper@@UEAAJXZ","symbol_ids":["?Register@CDXGITelemetryHelper@@UEAAJXZ"]}
 {"@id":"?RemoveAllComposition@DCompositionInfo@CLazyModule@@QEAAXXZ","symbol_ids":["?RemoveAllComposition@DCompositionInfo@CLazyModule@@QEAAXXZ"]}
+{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_26_02_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_26_02_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"?SetCurrentSwapchainBuffer@CD3D12Device@@QEAAXPEAUIDXGIResource@@@Z","symbol_ids":["?SetCurrentSwapchainBuffer@CD3D12Device@@QEAAXPEAUIDXGIResource@@@Z"]}
 {"@id":"?StringCchPrintfA@@YAJPEAD_KPEBDZZ","symbol_ids":["?StringCchPrintfA@@YAJPEAD_KPEBDZZ"]}
 {"@id":"?__scrt_initialize_type_info@@YAXXZ","symbol_ids":["?__scrt_initialize_type_info@@YAXXZ"]}

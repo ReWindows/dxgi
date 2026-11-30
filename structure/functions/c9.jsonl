@@ -13,4 +13,5 @@
 {"@id":"DetourFindFunction","symbol_ids":["DetourFindFunction"]}
 {"@id":"Feature_CompatPreallocatedVelocity55922058__private_IsEnabledDeviceUsageNoInline","symbol_ids":["Feature_CompatPreallocatedVelocity55922058__private_IsEnabledDeviceUsageNoInline"]}
 {"@id":"QueryCompositionSurfaceStatistics","symbol_ids":["QueryCompositionSurfaceStatistics"]}
+{"@id":"__imp_load_IsDeveloperModeEnabled","symbol_ids":["__imp_load_IsDeveloperModeEnabled"]}
 {"@id":"wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''","symbol_ids":["wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''"]}

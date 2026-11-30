@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":312540,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_CREATESYNCHRONIZATIONOBJECT *)>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":312652,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_CREATESYNCHRONIZATIONOBJECT *)>"}
 {"/cfg_edges":[],"/instructions":[],"/rva":31232,"/size":352,"@id":"?EnumOutputs2@CDXGIAdapter@@UEAAJIIPEAPEAUIDXGIOutput@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":200288,"/size":448,"@id":"?Present1@?QIDXGISwapChain5@@CDXGISwapChain@@UEAAJIIPEBUDXGI_PRESENT_PARAMETERS@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":649624,"/size":324,"@id":"?UpdateEmulatedFrameStatistics@CDXGISwapChain@@QEAAJPEAUDXGI_FRAME_STATISTICS@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":809984,"/size":124,"@id":"AslRegWildcardFindNext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":392096,"/size":45,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,`CDXGISwapChain::SetMaximumFrameLatency'::`2'::SAPIETWHelper>::operator long"}
-{"/cfg_edges":[],"/instructions":[],"/rva":855798,"/size":43,"@id":"`CD3D12Device::OpenSharedResource1Extended'::`1'::catch$10"}
-{"/cfg_edges":[],"/instructions":[],"/rva":851933,"/size":12,"@id":"`CLazyModule::DCompositionInfo::SetSwapChain'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":837511,"/size":12,"@id":"`std::vector<SAdapterDesc,std::allocator<SAdapterDesc> >::_Emplace_reallocate<SAdapterDesc const &>'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":593388,"/size":28,"@id":"std::unique_ptr<std::tuple<<lambda_5ba781288c6404e3e8a0f12cc20d39a7> >,std::default_delete<std::tuple<<lambda_5ba781288c6404e3e8a0f12cc20d39a7> > > >::~unique_ptr<std::tuple<<lambda_5ba781288c6404e3e8a0f12cc20d39a7> >,std::default_delete<std::tuple<<lambda_5ba781288c6404e3e8a0f12cc20d39a7> > > >"}
+{"/cfg_edges":[],"/instructions":[],"/rva":654520,"/size":324,"@id":"?UpdateEmulatedFrameStatistics@CDXGISwapChain@@QEAAJPEAUDXGI_FRAME_STATISTICS@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":814944,"/size":124,"@id":"AslRegWildcardFindNext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":392240,"/size":45,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,`CDXGISwapChain::SetMaximumFrameLatency'::`2'::SAPIETWHelper>::operator long"}
+{"/cfg_edges":[],"/instructions":[],"/rva":860758,"/size":43,"@id":"`CD3D12Device::OpenSharedResource1Extended'::`1'::catch$10"}
+{"/cfg_edges":[],"/instructions":[],"/rva":856893,"/size":12,"@id":"`CLazyModule::DCompositionInfo::SetSwapChain'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":842471,"/size":12,"@id":"`std::vector<SAdapterDesc,std::allocator<SAdapterDesc> >::_Emplace_reallocate<SAdapterDesc const &>'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":598220,"/size":28,"@id":"std::unique_ptr<std::tuple<<lambda_5ba781288c6404e3e8a0f12cc20d39a7> >,std::default_delete<std::tuple<<lambda_5ba781288c6404e3e8a0f12cc20d39a7> > > >::~unique_ptr<std::tuple<<lambda_5ba781288c6404e3e8a0f12cc20d39a7> >,std::default_delete<std::tuple<<lambda_5ba781288c6404e3e8a0f12cc20d39a7> > > >"}

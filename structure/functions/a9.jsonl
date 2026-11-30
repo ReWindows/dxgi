@@ -8,6 +8,7 @@
 {"@id":"?IsSoftware@SAdapterDesc@@QEBA_NXZ","symbol_ids":["?IsSoftware@SAdapterDesc@@QEBA_NXZ"]}
 {"@id":"?Release@?$implements_delegate@UAsyncActionCompletedHandler@Foundation@Windows@winrt@@V<lambda_dc4921c5914f1dac0ac69065375e73ef>@@@impl@winrt@@UEAAIXZ","symbol_ids":["?Release@?$implements_delegate@UAsyncActionCompletedHandler@Foundation@Windows@winrt@@V<lambda_dc4921c5914f1dac0ac69065375e73ef>@@@impl@winrt@@UEAAIXZ"]}
 {"@id":"?RemoveObjectFromDebug@?$CLockedIndirectFactoryChild@VCDXGIAdapter@@@@IEAAXXZ","symbol_ids":["?RemoveObjectFromDebug@?$CLockedIndirectFactoryChild@VCDXGIAdapter@@@@IEAAXXZ"]}
+{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_AutoSR_2602@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_AutoSR_2602@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"?RetireUsage@CDXGIBaseAdapter@@UEAAXI@Z","symbol_ids":["?RetireUsage@CDXGIBaseAdapter@@UEAAXI@Z"]}
 {"@id":"AslPathWildcardFindNext","symbol_ids":["AslPathWildcardFindNext"]}
 {"@id":"SdbpGetPathSystem","symbol_ids":["SdbpGetPathSystem"]}

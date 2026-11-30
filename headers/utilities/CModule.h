@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 53 member(s).
+// Reconstructed from dxgi.dll by Windissect. 56 member(s).
 class CModule {
 public:
     class DetourInfo;
@@ -38,6 +38,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?EnsureDetour@CModule@@QEAAJW4DXGI_DETOUR_CALL_ID@@@Z
     long EnsureDetour(int);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?EnsureDxDbMetadata@CModule@@QEAAXXZ
+    void EnsureDxDbMetadata();
     // Category: Method | Source: PDB Internal
     // Symbol: ?EvaluateBufferUpgradeEligibility@CModule@@QEAA_N_N@Z
     bool EvaluateBufferUpgradeEligibility(bool);
@@ -78,6 +81,9 @@ public:
     // Symbol: ?InsertFactory@CModule@@QEAAXPEAVCDXGIFactory@@@Z
     void InsertFactory(CDXGIFactory *);
     // Category: Accessor | Source: PDB Internal
+    // Symbol: ?IsDevModeEnabled@CModule@@QEAA_NXZ
+    bool IsDevModeEnabled();
+    // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsForceComposeDx11Enabled@CModule@@QEBA_NXZ
     bool IsForceComposeDx11Enabled() const;
     // Category: Accessor | Source: PDB Internal
@@ -98,6 +104,9 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsPresentEffectsValidPowerState@CModule@@QEAA_NW4DXGI_EFFECT_TYPE@@@Z
     bool IsPresentEffectsValidPowerState(int);
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?IsStartInPassthroughEnabled@CModule@@QEAA_NW4DXGI_EFFECT_TYPE@@@Z
+    bool IsStartInPassthroughEnabled(int);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsWindowedSwapEffectUpgradeRequired@CModule@@QEAA_NXZ
     bool IsWindowedSwapEffectUpgradeRequired();
