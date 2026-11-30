@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":338876,"/size":669,"@id":"??$GetDisplayModeListImpl@UDXGI_MODE_DESC@@@CDXGIOutput@@QEAAJW4DXGI_FORMAT@@IPEAIPEAUDXGI_MODE_DESC@@_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":580572,"/size":48,"@id":"??1SyncLockShared@Details@Wrappers@WRL@Microsoft@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":590668,"/size":192,"@id":"?Cleanup@CRenderPassQuad@RenderPassDx12@@QEAAX_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":456152,"/size":596,"@id":"?CreateWindowedProxyWorker@CDXGISwapChain@@IEAAXPEBIIAEBUBACK_BUFFER_DESC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":338796,"/size":669,"@id":"??$GetDisplayModeListImpl@UDXGI_MODE_DESC@@@CDXGIOutput@@QEAAJW4DXGI_FORMAT@@IPEAIPEAUDXGI_MODE_DESC@@_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":580492,"/size":48,"@id":"??1SyncLockShared@Details@Wrappers@WRL@Microsoft@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":590588,"/size":192,"@id":"?Cleanup@CRenderPassQuad@RenderPassDx12@@QEAAX_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":456072,"/size":596,"@id":"?CreateWindowedProxyWorker@CDXGISwapChain@@IEAAXPEBIIAEBUBACK_BUFFER_DESC@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":129120,"/size":761,"@id":"?FinalRelease@CDXGISwapChain@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":133456,"/size":32,"@id":"?UCAddUse@?$CUseCountedObject@VCD3D12Fence@@@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":387712,"/size":68,"@id":"?linearToGamma@@YAMM@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":387632,"/size":68,"@id":"?linearToGamma@@YAMM@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":170331,"/size":18,"@id":"__imp_load_D3DKMTSetProperties"}
-{"/cfg_edges":[],"/instructions":[],"/rva":198142,"/size":47,"@id":"`CDXGISwapChain::CreateBuffers'::`1'::catch$8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":462967,"/size":12,"@id":"`CDXGISwapChain::GetContainingOutputImpl'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198062,"/size":47,"@id":"`CDXGISwapChain::CreateBuffers'::`1'::catch$8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":462887,"/size":12,"@id":"`CDXGISwapChain::GetContainingOutputImpl'::`1'::dtor$3"}

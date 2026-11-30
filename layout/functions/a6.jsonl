@@ -1,8 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":358452,"/size":84,"@id":"??1?$vector@UCDXGIEnumeratedMode@@V?$allocator@UCDXGIEnumeratedMode@@@std@@@std@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":536576,"/size":112,"@id":"?GetBaseAdapter@CD3D12Device@@AEAAJAEAV?$CComPtr@UIDXGIAdapter@@@ATL@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":188112,"/size":32,"@id":"?QueryInterface@?$CComObject@VCDXGIAdapter@@@ATL@@WEPI@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":358372,"/size":84,"@id":"??1?$vector@UCDXGIEnumeratedMode@@V?$allocator@UCDXGIEnumeratedMode@@@std@@@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":536496,"/size":112,"@id":"?GetBaseAdapter@CD3D12Device@@AEAAJAEAV?$CComPtr@UIDXGIAdapter@@@ATL@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":188032,"/size":32,"@id":"?QueryInterface@?$CComObject@VCDXGIAdapter@@@ATL@@WEPI@EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":19792,"/size":48,"@id":"?ReleaseLock@?$CLockedIndirectFactoryChild@VCDXGIAdapter@@@@UEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":182864,"/size":40,"@id":"Feature_Mercury_App_Backup_V2__private_IsEnabledDeviceUsage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":159460,"/size":16,"@id":"__local_stdio_printf_options"}
-{"/cfg_edges":[],"/instructions":[],"/rva":193462,"/size":30,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGISwapChain4>::SetPrivateDataHelper'::`1'::catch$33"}
-{"/cfg_edges":[],"/instructions":[],"/rva":382626,"/size":12,"@id":"`IsCompatibleWithDevice'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":193382,"/size":30,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGISwapChain4>::SetPrivateDataHelper'::`1'::catch$33"}
+{"/cfg_edges":[],"/instructions":[],"/rva":382546,"/size":12,"@id":"`IsCompatibleWithDevice'::`1'::dtor$0"}

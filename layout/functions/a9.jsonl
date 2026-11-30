@@ -1,17 +1,17 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":57456,"/size":85,"@id":"??$_Allocate@$0BA@U_Default_allocate_traits@std@@$0A@@std@@YAPEAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":210218,"/size":46,"@id":"??1CDxgiEtwProfilePair@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":600148,"/size":232,"@id":"?Initialize@WaitableFence@RenderPassDx12@@QEAAJPEAUID3D12Device4@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":326548,"/size":172,"@id":"?IsEqualObject@?$CComPtrBase@UIDXGISurface@@@ATL@@QEAA_NPEAUIUnknown@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210138,"/size":46,"@id":"??1CDxgiEtwProfilePair@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":600068,"/size":232,"@id":"?Initialize@WaitableFence@RenderPassDx12@@QEAAJPEAUID3D12Device4@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":326468,"/size":172,"@id":"?IsEqualObject@?$CComPtrBase@UIDXGISurface@@@ATL@@QEAA_NPEAUIUnknown@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":119576,"/size":20,"@id":"?IsSoftware@SAdapterDesc@@QEBA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":477236,"/size":132,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_BufferUpgrades_Notifications@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477156,"/size":132,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_BufferUpgrades_Notifications@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":131488,"/size":32,"@id":"?RetireUsage@CDXGIBaseAdapter@@UEAAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":622220,"/size":3096,"@id":"AslPathWildcardFindNext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":445292,"/size":58,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,`CDXGISwapChain::GetLastPresentCount'::`2'::SAPIETWHelper>::operator="}
-{"/cfg_edges":[],"/instructions":[],"/rva":571664,"/size":168,"@id":"SdbpGetPathSystem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":622124,"/size":3096,"@id":"AslPathWildcardFindNext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":445212,"/size":58,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,`CDXGISwapChain::GetLastPresentCount'::`2'::SAPIETWHelper>::operator="}
+{"/cfg_edges":[],"/instructions":[],"/rva":571584,"/size":168,"@id":"SdbpGetPathSystem"}
 {"/cfg_edges":[],"/instructions":[],"/rva":172004,"/size":18,"@id":"__imp_load_D3DKMTSetVidPnSourceHwProtection"}
 {"/cfg_edges":[],"/instructions":[],"/rva":169359,"/size":139,"@id":"__imp_load_GetProcessDpiAwarenessInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":536557,"/size":12,"@id":"`CD3D12Device::GetAdapterKernelHandle'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":335088,"/size":12,"@id":"`CDXGIAdapter::SetOrdinalAndTakeRef'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":410577,"/size":12,"@id":"`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$5"}
-{"/cfg_edges":[],"/instructions":[],"/rva":504296,"/size":40,"@id":"`std::vector<IDXGIResource *,std::allocator<IDXGIResource *> >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$11"}
-{"/cfg_edges":[],"/instructions":[],"/rva":178416,"/size":144,"@id":"wil_details_FeatureReporting_ReportUsageToService"}
+{"/cfg_edges":[],"/instructions":[],"/rva":536477,"/size":12,"@id":"`CD3D12Device::GetAdapterKernelHandle'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":335008,"/size":12,"@id":"`CDXGIAdapter::SetOrdinalAndTakeRef'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":410497,"/size":12,"@id":"`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504216,"/size":40,"@id":"`std::vector<IDXGIResource *,std::allocator<IDXGIResource *> >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$11"}
+{"/cfg_edges":[],"/instructions":[],"/rva":178416,"/size":132,"@id":"wil_details_FeatureReporting_ReportUsageToService"}

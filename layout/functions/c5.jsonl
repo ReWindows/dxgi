@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":544548,"/size":241,"@id":"??0CD3D12Resource@@QEAA@AEBUTConstructorArgs@0@PEAUILockOwner@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":462272,"/size":220,"@id":"?GetContainingOutput@CDXGISwapChain@@UEAAJPEAPEAUIDXGIOutput@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":544468,"/size":241,"@id":"??0CD3D12Resource@@QEAA@AEBUTConstructorArgs@0@PEAUILockOwner@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":462192,"/size":220,"@id":"?GetContainingOutput@CDXGISwapChain@@UEAAJPEAPEAUIDXGIOutput@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":132912,"/size":16,"@id":"?GetCurrentBackBufferIndex@CDXGISwapChainDWMLegacy@@UEAAIXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":373552,"/size":48,"@id":"?GetDesc@CDXGIHMDEmulatedOutput@@UEAAJPEAUDXGI_OUTPUT_DESC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":373472,"/size":48,"@id":"?GetDesc@CDXGIHMDEmulatedOutput@@UEAAJPEAUDXGI_OUTPUT_DESC@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":84128,"/size":696,"@id":"?GetFrameStatisticsDWM@CDXGISwapChain@@UEAAJPEAUDXGI_FRAME_STATISTICS_DWM@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":116032,"/size":151,"@id":"?IsValidSwapChainColorSpace@CDXGISwapChain@@SA_NW4DXGI_FORMAT@@W4DXGI_COLOR_SPACE_TYPE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":177312,"/size":112,"@id":"?QueryInterface@SwapChainAssistant@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":190736,"/size":32,"@id":"?Release@?$TComObject@VCD3D12Device@@@@WBA@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":514048,"/size":128,"@id":"?SetForOutput@CDXGIIndirectSwapChain@@UEAAJIII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":557344,"/size":312,"@id":"SdbpCheckMatchingText"}
-{"/cfg_edges":[],"/instructions":[],"/rva":193680,"/size":37,"@id":"`NotificationRegistry::InsertNotificationRecord'::`1'::catch$54"}
-{"/cfg_edges":[],"/instructions":[],"/rva":193803,"/size":12,"@id":"`std::_Hash<std::_Umap_traits<SGuid,CPrivateData,std::_Uhash_compare<SGuid,std::hash<SGuid>,std::equal_to<SGuid> >,std::allocator<std::pair<SGuid const ,CPrivateData> >,0> >::emplace<std::pair<_GUID,CPrivateData> >'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":190656,"/size":32,"@id":"?Release@?$TComObject@VCD3D12Device@@@@WBA@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513968,"/size":128,"@id":"?SetForOutput@CDXGIIndirectSwapChain@@UEAAJIII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":557264,"/size":312,"@id":"SdbpCheckMatchingText"}
+{"/cfg_edges":[],"/instructions":[],"/rva":193600,"/size":37,"@id":"`NotificationRegistry::InsertNotificationRecord'::`1'::catch$54"}
+{"/cfg_edges":[],"/instructions":[],"/rva":193723,"/size":12,"@id":"`std::_Hash<std::_Umap_traits<SGuid,CPrivateData,std::_Uhash_compare<SGuid,std::hash<SGuid>,std::equal_to<SGuid> >,std::allocator<std::pair<SGuid const ,CPrivateData> >,0> >::emplace<std::pair<_GUID,CPrivateData> >'::`1'::dtor$2"}

@@ -1,16 +1,16 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":340780,"/size":148,"@id":"??$StretchScanline@$09$0FF@@@YAXPEAEII0II@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":580524,"/size":48,"@id":"??1SyncLockExclusive@Details@Wrappers@WRL@Microsoft@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":210878,"/size":20,"@id":"??A?$vector@UDISPLAYCONFIG_PATH_INFO@@V?$allocator@UDISPLAYCONFIG_PATH_INFO@@@std@@@std@@QEAAAEAUDISPLAYCONFIG_PATH_INFO@@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":183712,"/size":32,"@id":"?AddRef@?$CComObject@VCDXGIAdapter@@@ATL@@W7EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":340700,"/size":148,"@id":"??$StretchScanline@$09$0FF@@@YAXPEAEII0II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":580444,"/size":48,"@id":"??1SyncLockExclusive@Details@Wrappers@WRL@Microsoft@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210798,"/size":20,"@id":"??A?$vector@UDISPLAYCONFIG_PATH_INFO@@V?$allocator@UDISPLAYCONFIG_PATH_INFO@@@std@@@std@@QEAAAEAUDISPLAYCONFIG_PATH_INFO@@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":183632,"/size":32,"@id":"?AddRef@?$CComObject@VCDXGIAdapter@@@ATL@@W7EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":158544,"/size":135,"@id":"?GetFrontBufferRenderingCapability@CDXGISwapChain@@UEAA?AW4DXGI_FRONT_BUFFER_RENDERING_CAPABILITY@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":498904,"/size":324,"@id":"?Init@StereoModuleData@@QEAAXPEA_N0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":522260,"/size":320,"@id":"?LogSetMaximumFrameLatency@CDXGITelemetryHelper@@QEAAXAEBU_LUID@@II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":498824,"/size":324,"@id":"?Init@StereoModuleData@@QEAAXPEA_N0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":522180,"/size":320,"@id":"?LogSetMaximumFrameLatency@CDXGITelemetryHelper@@QEAAXAEBU_LUID@@II@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5572,"/size":44,"@id":"?ValidFlipFormat@@YA_NW4DXGI_FORMAT@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":44692,"/size":104,"@id":"?reset@?$unique_storage@U?$resource_policy@PEAU_TP_TIMER@@P6AXPEAU1@@Z$1?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAAXPEAU_TP_TIMER@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":27428,"/size":64,"@id":"McGenEventRegister_EtwEventRegister"}
-{"/cfg_edges":[],"/instructions":[],"/rva":551372,"/size":124,"@id":"SdbpGetCurrentOSKind"}
+{"/cfg_edges":[],"/instructions":[],"/rva":551292,"/size":124,"@id":"SdbpGetCurrentOSKind"}
 {"/cfg_edges":[],"/instructions":[],"/rva":170663,"/size":18,"@id":"__imp_load_OpenSCManagerA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":193181,"/size":12,"@id":"`CDXGIFactory::CreateSwapChainImpl'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":195680,"/size":12,"@id":"`CDXGIFactory::SampleAdapters'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":408844,"/size":12,"@id":"`CLazyModule::DCompositionInfo::UpdateComposition'::`1'::dtor$6"}
-{"/cfg_edges":[],"/instructions":[],"/rva":503059,"/size":12,"@id":"`std::_Tree_temp_node<std::allocator<std::_Tree_node<std::pair<std::pair<_LUID,unsigned __int64> const ,IDXGILightweightDevice *>,void *> > >::_Tree_temp_node<std::allocator<std::_Tree_node<std::pair<std::pair<_LUID,unsigned __int64> const ,IDXGILightweightDevice *>,void *> > ><std::pair<std::pair<_LUID,unsigned __int64>,IDXGILightweightDevice *> >'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":193101,"/size":12,"@id":"`CDXGIFactory::CreateSwapChainImpl'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":195600,"/size":12,"@id":"`CDXGIFactory::SampleAdapters'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":408764,"/size":12,"@id":"`CLazyModule::DCompositionInfo::UpdateComposition'::`1'::dtor$6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":502979,"/size":12,"@id":"`std::_Tree_temp_node<std::allocator<std::_Tree_node<std::pair<std::pair<_LUID,unsigned __int64> const ,IDXGILightweightDevice *>,void *> > >::_Tree_temp_node<std::allocator<std::_Tree_node<std::pair<std::pair<_LUID,unsigned __int64> const ,IDXGILightweightDevice *>,void *> > ><std::pair<std::pair<_LUID,unsigned __int64>,IDXGILightweightDevice *> >'::`1'::dtor$1"}
