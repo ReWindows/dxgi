@@ -1,12 +1,9 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 19 member(s).
+// Reconstructed from dxgi.dll by Windissect. 21 member(s).
 class CDXGIBaseAdapter {
 public:
-    // Category: Ctor | Source: PDB Internal
-    // Symbol: ??0CDXGIBaseAdapter@@QEAA@XZ
-    CDXGIBaseAdapter();
     // Category: Method | Source: PDB Internal
     // Symbol: ?FillOutThunks@CDXGIBaseAdapter@@QEBA?AUDXGI_THUNKS_WIN9@@W4DXGI_THUNKS_VERSION@@@Z
     DXGI_THUNKS_WIN9 FillOutThunks(int) const;
@@ -28,12 +25,21 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetUMDDeviceSize@CDXGIBaseAdapter@@UEAA_KIII@Z
     virtual uint64_t GetUMDDeviceSize(unsigned int, unsigned int, unsigned int);
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?GetUMDFileNameInfo@CDXGIBaseAdapter@@QEAAJW4_KMTUMDVERSION@@_NPEAU_D3DKMT_UMDFILENAMEINFO@@@Z
+    long GetUMDFileNameInfo(int, bool, _D3DKMT_UMDFILENAMEINFO *);
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?GetUMDVersion@CDXGIBaseAdapter@@SA?AT_LARGE_INTEGER@@QEAG@Z
+    static _LARGE_INTEGER GetUMDVersion(unsigned short * const);
     // Category: Method | Source: PDB Internal
     // Symbol: ?InstanceThunks@CDXGIBaseAdapter@@UEAAJW4DXGI_THUNKS_VERSION@@PEAIIPEAX@Z
     virtual long InstanceThunks(int, unsigned int *, unsigned int, void *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?InternalGetAdapterDesc@CDXGIBaseAdapter@@QEAAAEBUSAdapterDesc@@XZ
     SAdapterDesc const & InternalGetAdapterDesc();
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?IsDriverUpdateInProgress@CDXGIBaseAdapter@@QEAAJAEA_N@Z
+    long IsDriverUpdateInProgress(bool &);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsLda@CDXGIBaseAdapter@@UEAA_NXZ
     virtual bool IsLda();

@@ -4,10 +4,6 @@
 {"@id":"??_EResultException@wil@@UEAAPEAXI@Z","symbol_ids":["??_EResultException@wil@@UEAAPEAXI@Z","??_GResultException@wil@@UEAAPEAXI@Z"]}
 {"@id":"?FinalRelease@CDXGIBaseAdapter@@QEAAXXZ","symbol_ids":["?FinalRelease@CDXGIBaseAdapter@@QEAAXXZ","CDXGIBaseAdapter::FinalRelease"]}
 {"@id":"?GetDesc@CDXGISwapChainDWMLegacy@@UEAAJPEAUDXGI_SWAP_CHAIN_DESC@@@Z","symbol_ids":["?GetDesc@CDXGISwapChainDWMLegacy@@UEAAJPEAUDXGI_SWAP_CHAIN_DESC@@@Z"]}
-{"@id":"?SetDisplayMode@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAJPEAUIDXGIResource@@@Z","symbol_ids":["?SetDisplayMode@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAJPEAUIDXGIResource@@@Z"]}
 {"@id":"?_Winerror_map@std@@YAPEBDH@Z","symbol_ids":["?_Winerror_map@std@@YAPEBDH@Z"]}
 {"@id":"__imp_load_XboxGetMultiplaneOverlayPriority","symbol_ids":["__imp_load_XboxGetMultiplaneOverlayPriority"]}
-{"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIAdapter4>::SetPrivateDataHelper'::`1'::dtor$0","symbol_ids":["`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIAdapter4>::SetPrivateDataHelper'::`1'::dtor$0"]}
-{"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIFactory6>::SetPrivateDataHelper'::`1'::dtor$3","symbol_ids":["`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIFactory6>::SetPrivateDataHelper'::`1'::dtor$3","`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGILightweightDevice>::SetPrivateDataHelper'::`1'::dtor$3","`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIOutputDuplication>::SetPrivateDataHelper'::`1'::dtor$3"]}
-{"@id":"`CDXGISwapChain::InitializeSwapChainState'::`1'::dtor$1","symbol_ids":["`CDXGISwapChain::InitializeSwapChainState'::`1'::dtor$1"]}
 {"@id":"`CDXGISwapChain::PresentImplCore'::`1'::dtor$3","symbol_ids":["`CDXGISwapChain::PresentImplCore'::`1'::dtor$3"]}

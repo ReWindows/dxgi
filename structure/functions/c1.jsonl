@@ -1,7 +1,9 @@
 {"@id":"??$_Uninit_copy@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@USOutputDesc@@@std@@@std@@@std@@PEAUSOutputDesc@@V?$allocator@USOutputDesc@@@2@@std@@YAPEAUSOutputDesc@@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@USOutputDesc@@@std@@@std@@@0@0PEAU1@AEAU?$_Wrap_alloc@V?$allocator@USOutputDesc@@@std@@@0@U_Nonscalar_ptr_iterator_tag@0@@Z","symbol_ids":["??$_Uninit_copy@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@USOutputDesc@@@std@@@std@@@std@@PEAUSOutputDesc@@V?$allocator@USOutputDesc@@@2@@std@@YAPEAUSOutputDesc@@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@USOutputDesc@@@std@@@std@@@0@0PEAU1@AEAU?$_Wrap_alloc@V?$allocator@USOutputDesc@@@std@@@0@U_Nonscalar_ptr_iterator_tag@0@@Z"]}
-{"@id":"??_E?$TComObject@V?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@UEAAPEAXI@Z","symbol_ids":["??_E?$TComObject@V?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@UEAAPEAXI@Z","??_G?$TComObject@V?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@UEAAPEAXI@Z"]}
+{"@id":"??__C@YAXPEAX0_KHP6AX00@ZP6AX0@Z@Z","symbol_ids":["??__C@YAXPEAX0_KHP6AX00@ZP6AX0@Z@Z"]}
 {"@id":"?EnumOutputByLuid@CDXGIFactory@@UEAAJU_LUID@@AEBU_GUID@@PEAPEAX@Z","symbol_ids":["?EnumOutputByLuid@CDXGIFactory@@UEAAJU_LUID@@AEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@WNI@EAAKXZ","symbol_ids":["?Release@?$CComObject@VCDXGIFactory@@@ATL@@WNI@EAAKXZ"]}
 {"@id":"?StringCbCatA@@YAJPEAD_KPEBD@Z","symbol_ids":["?StringCbCatA@@YAJPEAD_KPEBD@Z"]}
 {"@id":"?_Reserve@?$vector@UCDXGIEnumeratedMode@@V?$allocator@UCDXGIEnumeratedMode@@@std@@@std@@IEAAX_K@Z","symbol_ids":["?_Reserve@?$vector@UCDXGIEnumeratedMode@@V?$allocator@UCDXGIEnumeratedMode@@@std@@@std@@IEAAX_K@Z"]}
 {"@id":"DXGIReportAdapterConfiguration","symbol_ids":["DXGIReportAdapterConfiguration"]}
+{"@id":"`CDXGIOutput::GetModeList'::`1'::catch$6","symbol_ids":["`CDXGIOutput::GetModeList'::`1'::catch$6"]}
+{"@id":"`CDXGIOutput::GetModeList'::`1'::catch$7","symbol_ids":["`CDXGIOutput::GetModeList'::`1'::catch$7"]}

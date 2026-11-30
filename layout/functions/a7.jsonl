@@ -1,13 +1,14 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":116236,"/size":341,"@id":"??1FeatureStateManager@details@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51132,"/size":154,"@id":"?CreateInstance@?$CComObject@VCDXGIFactory@@@ATL@@SAJPEAPEAV12@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":305440,"/size":153,"@id":"?FindClosestMatchingMode1@CDXGIOutput@@UEAAJPEBUDXGI_MODE_DESC1@@PEAU2@PEAUIUnknown@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":389232,"/size":320,"@id":"?GetSourceSize@CDXGISwapChain@@UEAAJPEAI0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32080,"/size":36,"@id":"?InvertSwapEffect@@YA?AW4DXGI_SWAP_EFFECT@@W41@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":163088,"/size":16,"@id":"?SetPrivateDataInterface@CDXGISwapChain@@WII@EAAJAEBU_GUID@@PEBUIUnknown@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":437152,"/size":84,"@id":"?clear@?$vector@V?$CComPtr@UIDXGIResource@@@ATL@@V?$allocator@V?$CComPtr@UIDXGIResource@@@ATL@@@std@@@std@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":413396,"/size":88,"@id":"?reset@?$unique_storage@U?$handle_null_resource_policy@P6AHPEAX@Z$1?CloseHandle@@YAH0@Z@details@wil@@@details@wil@@QEAAXPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":400171,"/size":12,"@id":"`CDXGISwapChain::PresentMultiplaneOverlayInternal'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":165072,"/size":12,"@id":"`CMTUseCountedObject<CDXGISwapChainDWMClass<CDXGISwapChainDWMLegacy> >::CMTUseCountedObject<CDXGISwapChainDWMClass<CDXGISwapChainDWMLegacy> >'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":164052,"/size":12,"@id":"`GameConfigStore::GameConfigStore'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":165300,"/size":23,"@id":"`std::vector<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo> > > >,std::_Wrap_alloc<std::allocator<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo> > > > > > >::_Insert_n'::`1'::catch$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":342333,"/size":12,"@id":"`unique_usecntptr_deleter<IDXGIResource>::operator()'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28084,"/size":236,"@id":"??1FeatureStateManager@details@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":75968,"/size":154,"@id":"?CreateInstance@?$CComObject@VCDXGIFactory@@@ATL@@SAJPEAPEAV12@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":318560,"/size":153,"@id":"?FindClosestMatchingMode1@CDXGIOutput@@UEAAJPEBUDXGI_MODE_DESC1@@PEAU2@PEAUIUnknown@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":401216,"/size":320,"@id":"?GetSourceSize@CDXGISwapChain@@UEAAJPEAI0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":65772,"/size":36,"@id":"?InvertSwapEffect@@YA?AW4DXGI_SWAP_EFFECT@@W41@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":155408,"/size":16,"@id":"?SetPrivateDataInterface@CDXGISwapChain@@WII@EAAJAEBU_GUID@@PEBUIUnknown@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":444016,"/size":92,"@id":"?clear@?$vector@V?$CComPtr@UIDXGIResource@@@ATL@@V?$allocator@V?$CComPtr@UIDXGIResource@@@ATL@@@std@@@std@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":422960,"/size":96,"@id":"?reset@?$unique_storage@U?$handle_null_resource_policy@P6AHPEAX@Z$1?CloseHandle@@YAH0@Z@details@wil@@@details@wil@@QEAAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":381780,"/size":156,"@id":"McTemplateU0ptqs64"}
+{"/cfg_edges":[],"/instructions":[],"/rva":409038,"/size":12,"@id":"`CDXGISwapChain::PresentMultiplaneOverlayInternal'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":159345,"/size":12,"@id":"`CMTUseCountedObject<CDXGISwapChainDWMClass<CDXGISwapChainDWMLegacy> >::CMTUseCountedObject<CDXGISwapChainDWMClass<CDXGISwapChainDWMLegacy> >'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":160255,"/size":12,"@id":"`GameConfigStore::GameConfigStore'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":158710,"/size":23,"@id":"`std::vector<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo> > > >,std::_Wrap_alloc<std::allocator<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo> > > > > > >::_Insert_n'::`1'::catch$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":362069,"/size":12,"@id":"`unique_usecntptr_deleter<IDXGIResource>::operator()'::`1'::dtor$0"}

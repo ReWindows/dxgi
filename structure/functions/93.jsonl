@@ -1,4 +1,3 @@
-{"@id":"??0NotificationRecord@NotificationRegistry@@QEAA@PEAUHWND__@@I@Z","symbol_ids":["??0NotificationRecord@NotificationRegistry@@QEAA@PEAUHWND__@@I@Z"]}
 {"@id":"?Cleanup@CRegistryWatcher@@AEAAXXZ","symbol_ids":["?Cleanup@CRegistryWatcher@@AEAAXXZ","CRegistryWatcher::Cleanup"]}
 {"@id":"?Close@SafeHANDLE@@QEAAXXZ","symbol_ids":["?Close@SafeHANDLE@@QEAAXXZ"]}
 {"@id":"?EnsureTextureTableSize@CDXGIIndirectSwapChain@@AEAAJI_N@Z","symbol_ids":["?EnsureTextureTableSize@CDXGIIndirectSwapChain@@AEAAJI_N@Z"]}
@@ -6,4 +5,5 @@
 {"@id":"?GetLogicalSurfaceHandle@CDXGISwapChain@@UEAAJPEA_K@Z","symbol_ids":["?GetLogicalSurfaceHandle@CDXGISwapChain@@UEAAJPEA_K@Z"]}
 {"@id":"?find@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEBA_KPEBD_K1@Z","symbol_ids":["?find@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEBA_KPEBD_K1@Z"]}
 {"@id":"_TlgDefineProvider_annotation__Tlgg_hDXGITraceLoggingProviderProv","symbol_ids":["_TlgDefineProvider_annotation__Tlgg_hDXGITraceLoggingProviderProv"]}
+{"@id":"__imp_load_RoGetActivationFactory","symbol_ids":["__imp_load_RoGetActivationFactory"]}
 {"@id":"`CDXGIOutputDuplication::CDXGIOutputDuplication'::`1'::dtor$1","symbol_ids":["`CDXGIOutputDuplication::CDXGIOutputDuplication'::`1'::dtor$1"]}

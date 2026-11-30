@@ -1,13 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":284336,"/size":16,"@id":"??$UnspecifiedDMF@$03@@YA_NAEBVCDXGIModeDesc@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":285984,"/size":492,"@id":"??$_Insertion_sort1@PEAUCDXGIEnumeratedMode@@U?$less@VCDXGIModeDesc@@@std@@U1@@std@@YAXPEAUCDXGIEnumeratedMode@@0U?$less@VCDXGIModeDesc@@@0@0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":289748,"/size":83,"@id":"??$_Uninit_def_fill_n@PEAUDISPLAYCONFIG_PATH_INFO@@_KV?$allocator@UDISPLAYCONFIG_PATH_INFO@@@std@@U1@@std@@YAXPEAUDISPLAYCONFIG_PATH_INFO@@_KAEAU?$_Wrap_alloc@V?$allocator@UDISPLAYCONFIG_PATH_INFO@@@std@@@0@0U_Nonscalar_ptr_iterator_tag@0@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":244344,"/size":36,"@id":"??1LockOwnerLock@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":160352,"/size":16,"@id":"?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WNI@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":129552,"/size":16,"@id":"?CheckMultiPlaneOverlayColorSpaceSupport@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAXIW4DXGI_FORMAT@@W4DXGI_COLOR_SPACE_TYPE@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":418416,"/size":48,"@id":"?CheckPresentDurationSupport@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAJIIPEAI0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35068,"/size":433,"@id":"?SetPrivateDataHelper@?$CDXGIUseCountedObjectImpl@UILockOwner@@UIDXGISwapChain4@@@@IEAAJAEBU_GUID@@IPEBXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":362528,"/size":48,"@id":"?SetPrivateDataInterface@?$CDXGIUseCountedObjectImpl@UILockOwner@@UIDXGIIndirectSwapChain@@@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":255740,"/size":24,"@id":"?_FailFast_GetLastError@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":348968,"/size":12,"@id":"`CDXGIFactory::CreateSwapChainForHwndImpl'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":340027,"/size":12,"@id":"`CMTUseCountedObject<CDXGIIndirectSwapChain>::CMTUseCountedObject<CDXGIIndirectSwapChain>'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":418745,"/size":12,"@id":"`TComObject<CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList> >::CreateInstance'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":294320,"/size":16,"@id":"??$UnspecifiedDMF@$03@@YA_NAEBVCDXGIModeDesc@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":296016,"/size":496,"@id":"??$_Insertion_sort1@PEAUCDXGIEnumeratedMode@@U?$less@VCDXGIModeDesc@@@std@@U1@@std@@YAXPEAUCDXGIEnumeratedMode@@0U?$less@VCDXGIModeDesc@@@0@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":125024,"/size":92,"@id":"??$_Uninit_def_fill_n@PEAUDISPLAYCONFIG_PATH_INFO@@_KV?$allocator@UDISPLAYCONFIG_PATH_INFO@@@std@@U1@@std@@YAXPEAUDISPLAYCONFIG_PATH_INFO@@_KAEAU?$_Wrap_alloc@V?$allocator@UDISPLAYCONFIG_PATH_INFO@@@std@@@0@0U_Nonscalar_ptr_iterator_tag@0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":267428,"/size":44,"@id":"??1LockOwnerLock@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":152736,"/size":16,"@id":"?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WNI@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":457408,"/size":224,"@id":"?CreateFence@CD3D12Device@@UEAAJ_KIPEAPEAUIDXGIFenceInternal@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35564,"/size":433,"@id":"?SetPrivateDataHelper@?$CDXGIUseCountedObjectImpl@UILockOwner@@UIDXGISwapChain4@@@@IEAAJAEBU_GUID@@IPEBXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":379360,"/size":48,"@id":"?SetPrivateDataInterface@?$CDXGIUseCountedObjectImpl@UILockOwner@@UIDXGIIndirectSwapChain@@@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":263000,"/size":32,"@id":"?_FailFast_GetLastError@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":364348,"/size":46,"@id":"`CDXGIFactory::CreateIndirectSwapChainImpl'::`1'::catch$8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":368377,"/size":12,"@id":"`CDXGIFactory::CreateSwapChainForHwndImpl'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":348623,"/size":12,"@id":"`CLazyModule::DCompositionInfo::UpdateComposition'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":358771,"/size":12,"@id":"`CMTUseCountedObject<CDXGIIndirectSwapChain>::CMTUseCountedObject<CDXGIIndirectSwapChain>'::`1'::dtor$0"}

@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 75 member(s).
+// Reconstructed from dxgi.dll by Windissect. 77 member(s).
 class CDXGIOutput {
 public:
     // Category: Ctor | Source: PDB Internal
@@ -77,11 +77,11 @@ public:
     // Symbol: ?GetAdapterLuid@CDXGIOutput@@QEBA?AU_LUID@@XZ
     _LUID GetAdapterLuid() const;
     // Category: Accessor | Source: PDB Internal
-    // Symbol: ?GetDesc@CDXGIOutput@@UEAAJPEAUDXGI_OUTPUT_DWM_DESC@@@Z
-    virtual long GetDesc(DXGI_OUTPUT_DWM_DESC *);
-    // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetDesc@CDXGIOutput@@UEAAJPEAUDXGI_OUTPUT_DESC@@@Z
     virtual long GetDesc(DXGI_OUTPUT_DESC *);
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?GetDesc@CDXGIOutput@@UEAAJPEAUDXGI_OUTPUT_DWM_DESC@@@Z
+    virtual long GetDesc(DXGI_OUTPUT_DWM_DESC *);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetDesc1@CDXGIOutput@@UEAAJPEAUDXGI_OUTPUT_DESC1@@@Z
     virtual long GetDesc1(DXGI_OUTPUT_DESC1*);
@@ -134,6 +134,9 @@ public:
     // Symbol: ?GetParent@CDXGIOutput@@UEAAJAEBU_GUID@@PEAPEAX@Z
     virtual long GetParent(_GUID const &, void * *);
     // Category: Accessor | Source: PDB Internal
+    // Symbol: ?GetStereoCaps@CDXGIOutput@@UEAAJPEAK@Z
+    virtual long GetStereoCaps(unsigned long *);
+    // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetVBlankEvent@CDXGIOutput@@UEAAJPEAPEAX@Z
     virtual long GetVBlankEvent(void * *);
     // Category: Accessor | Source: PDB Internal
@@ -149,8 +152,8 @@ public:
     // Symbol: ?IsMPOAllowed@CDXGIOutput@@QEAA_NXZ
     bool IsMPOAllowed();
     // Category: Accessor | Source: PDB Internal
-    // Symbol: ?IsRemoteOutput@CDXGIOutput@@QEAA_NXZ
-    bool IsRemoteOutput();
+    // Symbol: ?IsRemoteXddmOutput@CDXGIOutput@@QEAA_NXZ
+    bool IsRemoteXddmOutput();
     // Category: Method | Source: PDB Internal
     // Symbol: ?ModifyGammaControl@CDXGIOutput@@UEAAJPEBUDXGI_RGB@@0@Z
     virtual long ModifyGammaControl(DXGI_RGB const *, DXGI_RGB const *);
@@ -219,6 +222,9 @@ private:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetDisplaySurfaceDataCore@CDXGIOutput@@AEAAJW4DXGI_GETDISPLAYSURFACEDATA_VERSION@@IPEAUIDXGIResource@@@Z
     long GetDisplaySurfaceDataCore(int, unsigned int, IDXGIResource *);
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?GetDwmDescImpl@CDXGIOutput@@AEAAJW4DISPLAYCONFIG_DEVICE_INFO_TYPE_INTERNAL@@PEAUDXGI_OUTPUT_DWM_DESC@@@Z
+    long GetDwmDescImpl(int, DXGI_OUTPUT_DWM_DESC *);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetOwnerDevice@CDXGIOutput@@AEAAJPEAPEAUIDXGIDeviceInternal3@@PEAPEAUILockOwner@@@Z
     long GetOwnerDevice(IDXGIDeviceInternal3* *, ILockOwner * *);

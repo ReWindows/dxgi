@@ -10,5 +10,4 @@
 {"@id":"__imp_load_GetForegroundWindow","symbol_ids":["__imp_load_GetForegroundWindow"]}
 {"@id":"_guard_dispatch_icall_nop","symbol_ids":["_guard_dispatch_icall_nop"]}
 {"@id":"`CDXGIFactory::CreateIndirectSwapChainImpl'::`1'::dtor$1","symbol_ids":["`CDXGIFactory::CreateIndirectSwapChainImpl'::`1'::dtor$1"]}
-{"@id":"`CDXGISwapChain::InitializeSwapChainCompositionState'::`1'::dtor$0","symbol_ids":["`CDXGISwapChain::InitializeSwapChainCompositionState'::`1'::dtor$0","`GetAppCompatString'::`1'::dtor$0"]}
-{"@id":"`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::dtor$0","symbol_ids":["`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::dtor$0"]}
+{"@id":"``eh vector copy constructor iterator''::`1'::fin$0","symbol_ids":["``eh vector copy constructor iterator''::`1'::fin$0"]}

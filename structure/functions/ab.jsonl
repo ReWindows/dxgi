@@ -10,5 +10,5 @@
 {"@id":"`CDXGIFactory::GetOutput'::`1'::dtor$1","symbol_ids":["`CDXGIFactory::GetOutput'::`1'::dtor$1"]}
 {"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$11","symbol_ids":["`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$11"]}
 {"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$14","symbol_ids":["`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$14"]}
-{"@id":"`FindUsersAppGPUPreference'::`1'::dtor$1","symbol_ids":["`FindUsersAppGPUPreference'::`1'::dtor$1"]}
+{"@id":"`CDXGISwapChain::ScenarioResizeBuffers'::`1'::catch$2","symbol_ids":["`CDXGISwapChain::ScenarioResizeBuffers'::`1'::catch$2"]}
 {"@id":"`ResolvingNonConvertingCopy'::`1'::dtor$0","symbol_ids":["`ResolvingNonConvertingCopy'::`1'::dtor$0"]}

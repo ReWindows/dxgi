@@ -1,9 +1,12 @@
 {"@id":"?EmulateDirtyRectPresentVistaBlt@CDXGISwapChain@@QEAAJPEBUtagRECT@@IPEAU2@PEBUSUBRESOURCE_BLT_MAP@@_K@Z","symbol_ids":["?EmulateDirtyRectPresentVistaBlt@CDXGISwapChain@@QEAAJPEBUtagRECT@@IPEAU2@PEBUSUBRESOURCE_BLT_MAP@@_K@Z"]}
+{"@id":"?GetContentProtection@CD3D12Device@@UEAA?AUDXGI_INTERNAL_CONTENT_PROTECTION@@XZ","symbol_ids":["?GetContentProtection@CD3D12Device@@UEAA?AUDXGI_INTERNAL_CONTENT_PROTECTION@@XZ"]}
 {"@id":"?QueryInterface@?$CComObject@VCDXGIOutput@@@ATL@@WJA@EAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@?$CComObject@VCDXGIOutput@@@ATL@@WJA@EAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?WddmVersion@CDXGIBaseAdapter@@UEAA?AW4_QAI_DRIVERVERSION@@XZ","symbol_ids":["?WddmVersion@CDXGIBaseAdapter@@UEAA?AW4_QAI_DRIVERVERSION@@XZ"]}
+{"@id":"McTemplateU0puPR1","symbol_ids":["McTemplateU0puPR1"]}
 {"@id":"__imp_load_QueryDisplayConfig","symbol_ids":["__imp_load_QueryDisplayConfig"]}
 {"@id":"`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC1>'::`1'::dtor$1","symbol_ids":["`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC1>'::`1'::dtor$1"]}
 {"@id":"`CDXGISwapChain::EnsureChildDeviceInternal'::`1'::dtor$1","symbol_ids":["`CDXGISwapChain::EnsureChildDeviceInternal'::`1'::dtor$1"]}
+{"@id":"`CUseCountedObject<CD3D12Resource>::CreateInstance'::`1'::dtor$0","symbol_ids":["`CUseCountedObject<CD3D12Resource>::CreateInstance'::`1'::dtor$0"]}
 {"@id":"`std::_Uninit_move<_D3DKMT_ADAPTERINFO * __ptr64,_D3DKMT_ADAPTERINFO * __ptr64,std::allocator<_D3DKMT_ADAPTERINFO>,_D3DKMT_ADAPTERINFO>'::`1'::catch$0","symbol_ids":["`std::_Uninit_move<_D3DKMT_ADAPTERINFO * __ptr64,_D3DKMT_ADAPTERINFO * __ptr64,std::allocator<_D3DKMT_ADAPTERINFO>,_D3DKMT_ADAPTERINFO>'::`1'::catch$0"]}
 {"@id":"wil::details::`dynamic atexit destructor for 'g_featureStateManager''","symbol_ids":["wil::details::`dynamic atexit destructor for 'g_featureStateManager''"]}
 {"@id":"wil::details::`dynamic atexit destructor for 'g_processLocalData''","symbol_ids":["wil::details::`dynamic atexit destructor for 'g_processLocalData''"]}

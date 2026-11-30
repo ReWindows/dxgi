@@ -1,13 +1,14 @@
 {"@id":"??$_Push_heap@PEAUCDXGIEnumeratedMode@@_JU1@U?$less@VCDXGIModeDesc@@@std@@@std@@YAXPEAUCDXGIEnumeratedMode@@_J1$$QEAU1@U?$less@VCDXGIModeDesc@@@0@@Z","symbol_ids":["??$_Push_heap@PEAUCDXGIEnumeratedMode@@_JU1@U?$less@VCDXGIModeDesc@@@std@@@std@@YAXPEAUCDXGIEnumeratedMode@@_J1$$QEAU1@U?$less@VCDXGIModeDesc@@@0@@Z"]}
-{"@id":"??1CETWEvent_IDXGIFactory_EnumAdapters@@QEAA@XZ","symbol_ids":["??1CETWEvent_IDXGIFactory_EnumAdapters@@QEAA@XZ","CETWEvent_IDXGIFactory_EnumAdapters::~CETWEvent_IDXGIFactory_EnumAdapters"]}
 {"@id":"?BlitOcclusionWarn@CLazyModule@@QEAAXPEAVCDXGIFactory@@@Z","symbol_ids":["?BlitOcclusionWarn@CLazyModule@@QEAAXPEAVCDXGIFactory@@@Z"]}
 {"@id":"?CreateAdditionalBackBuffer@CDXGISwapChain@@IEAAXPEBI@Z","symbol_ids":["?CreateAdditionalBackBuffer@CDXGISwapChain@@IEAAXPEBI@Z","CDXGISwapChain::CreateAdditionalBackBuffer"]}
-{"@id":"?CreateInstance@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@SAXAEBUTConstructorArgs@CDXGIIndirectSwapChain@@PEAUILockOwner@@PEAX2AEBU_GUID@@PEAPEAX@Z","symbol_ids":["?CreateInstance@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@SAXAEBUTConstructorArgs@CDXGIIndirectSwapChain@@PEAUILockOwner@@PEAX2AEBU_GUID@@PEAPEAX@Z"]}
+{"@id":"?FindSubstring@@YA_KPEBG0_K1@Z","symbol_ids":["?FindSubstring@@YA_KPEBG0_K1@Z"]}
 {"@id":"?GetParent@CDXGIOutputDuplication@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?GetParent@CDXGIOutputDuplication@@UEAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?IsAdapterDriverVersionBlocked@CDriverBlockList@@AEBA_NAEBUSAdapterDesc@@PEAX@Z","symbol_ids":["?IsAdapterDriverVersionBlocked@CDriverBlockList@@AEBA_NAEBUSAdapterDesc@@PEAX@Z","CDriverBlockList::IsAdapterDriverVersionBlocked"]}
 {"@id":"DXGIDeclareAdapterRemovalSupport","symbol_ids":["DXGIDeclareAdapterRemovalSupport"]}
 {"@id":"__imp_load_BitBlt","symbol_ids":["__imp_load_BitBlt"]}
 {"@id":"__imp_load_GetClientRect","symbol_ids":["__imp_load_GetClientRect"]}
 {"@id":"_purecall","symbol_ids":["_purecall"]}
-{"@id":"`CDXGISwapChain::ValidateResizeBuffers'::`1'::dtor$1","symbol_ids":["`CDXGISwapChain::ValidateResizeBuffers'::`1'::dtor$1"]}
+{"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$1","symbol_ids":["`CD3D12Device::CD3D12Device'::`1'::dtor$1"]}
+{"@id":"`CD3D12Device::OpenSharedResource'::`1'::catch$2","symbol_ids":["`CD3D12Device::OpenSharedResource'::`1'::catch$2"]}
 {"@id":"`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$6","symbol_ids":["`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$6"]}
+{"@id":"`EnumAdapterByGpuPreferenceInfo::PrepareInfoForTelemetry'::`1'::catch$0","symbol_ids":["`EnumAdapterByGpuPreferenceInfo::PrepareInfoForTelemetry'::`1'::catch$0"]}

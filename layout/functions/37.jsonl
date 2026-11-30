@@ -1,7 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":126272,"/size":124,"@id":"??0RawUsageIndex@details_abi@wil@@QEAA@GGW4CountSize@12@G0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32860,"/size":32,"@id":"??1WindowClass@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":325504,"/size":108,"@id":"?AtlCallTermFunc@ATL@@YAXPEAU_ATL_MODULE70@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":317664,"/size":32,"@id":"?QueryInterface@?$CComObject@VCDXGIOutputDuplication@@@ATL@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":21056,"/size":66,"@id":"?SetColorSpace1@CDXGISwapChain@@UEAAJW4DXGI_COLOR_SPACE_TYPE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":360944,"/size":32,"@id":"?SetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGILightweightDevice@@@@UEAAJAEBU_GUID@@IPEBX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":437356,"/size":184,"@id":"?erase@?$vector@V?$CComPtr@UIDXGIResource@@@ATL@@V?$allocator@V?$CComPtr@UIDXGIResource@@@ATL@@@std@@@std@@QEAA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@V?$CComPtr@UIDXGIResource@@@ATL@@@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@V?$CComPtr@UIDXGIResource@@@ATL@@@std@@@std@@@2@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35008,"/size":128,"@id":"??0RawUsageIndex@details_abi@wil@@QEAA@GGW4CountSize@12@G0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48600,"/size":32,"@id":"??1WindowClass@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":456016,"/size":64,"@id":"?AddRef@?$CUseCountedObject@VCD3D12Fence@@@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":339592,"/size":116,"@id":"?AtlCallTermFunc@ATL@@YAXPEAU_ATL_MODULE70@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":330464,"/size":32,"@id":"?QueryInterface@?$CComObject@VCDXGIOutputDuplication@@@ATL@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23072,"/size":66,"@id":"?SetColorSpace1@CDXGISwapChain@@UEAAJW4DXGI_COLOR_SPACE_TYPE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":331840,"/size":28,"@id":"?SetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGILightweightDevice@@@@UEAAJAEBU_GUID@@IPEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":444232,"/size":188,"@id":"?erase@?$vector@V?$CComPtr@UIDXGIResource@@@ATL@@V?$allocator@V?$CComPtr@UIDXGIResource@@@ATL@@@std@@@std@@QEAA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@V?$CComPtr@UIDXGIResource@@@ATL@@@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@V?$CComPtr@UIDXGIResource@@@ATL@@@std@@@std@@@2@0@Z"}

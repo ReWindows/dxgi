@@ -1,9 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":313488,"/size":464,"@id":"?GetGammaControl@CDXGIOutput@@UEAAJPEAUDXGI_GAMMA_CONTROL@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":419968,"/size":32,"@id":"?GetMultiplaneOverlayCaps@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAJIPEAUDXGI_MULTIPLANE_OVERLAY_CAPS@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":251764,"/size":112,"@id":"?LogStringPrintf@details@wil@@YAPEAGPEAGPEBG1ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":444564,"/size":268,"@id":"?ReparentOutputs@@YAXPEAUSAdapterDesc@@0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":420688,"/size":16,"@id":"?ResolveSharedResource@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAXPEAUIDXGIResource@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":151968,"/size":48,"@id":"_ValidateImageBase"}
-{"/cfg_edges":[],"/instructions":[],"/rva":155680,"/size":12,"@id":"__imp_load_GetDesktopWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":379073,"/size":49,"@id":"`CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList>::CreateSurfaceInternalExtended'::`1'::catch$4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":164003,"/size":49,"@id":"`CDXGISwapChain::HybridInfo::HybridInfo'::`1'::dtor$9"}
+{"/cfg_edges":[],"/instructions":[],"/rva":326800,"/size":256,"@id":"?GetGammaControl@CDXGIOutput@@UEAAJPEAUDXGI_GAMMA_CONTROL@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":257856,"/size":120,"@id":"?LogStringPrintf@details@wil@@YAPEAGPEAGPEBG1ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":451172,"/size":276,"@id":"?ReparentOutputs@@YAXPEAUSAdapterDesc@@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":143936,"/size":52,"@id":"_ValidateImageBase"}
+{"/cfg_edges":[],"/instructions":[],"/rva":148118,"/size":18,"@id":"__imp_load_GetDesktopWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":164831,"/size":49,"@id":"`CDXGISwapChain::HybridInfo::HybridInfo'::`1'::dtor$9"}
+{"/cfg_edges":[],"/instructions":[],"/rva":453133,"/size":12,"@id":"`CUseCountedObject<CD3D12Resource>::CUseCountedObject<CD3D12Resource>'::`1'::dtor$1"}

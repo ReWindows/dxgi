@@ -1,13 +1,14 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":284288,"/size":16,"@id":"??$UnspecifiedDMF@$00@@YA_NAEBVCDXGIModeDesc@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":242732,"/size":32,"@id":"??1?$CComObjectRootExDxgi@VCComMultiThreadModelDxgi@@@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":244584,"/size":36,"@id":"??1CLockedDLLGlobals@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":244228,"/size":24,"@id":"??1COptLock@CCriticalSection@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":296160,"/size":24,"@id":"?CloserDMF@?$CCloserDMF@$0A@@@UEBA_NAEBVCDXGIModeDesc@@0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":129760,"/size":16,"@id":"?GetDesc@CSourceBitsDIBSection@@UEAAXPEAUDXGI_SURFACE_DESC@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":161984,"/size":16,"@id":"?QueryInterface@?$CComObject@VCDXGIFactory@@@ATL@@WKA@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":407584,"/size":128,"@id":"?SetPrivateData@?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAJAEBU_GUID@@IPEBX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24720,"/size":32,"@id":"?UCAddUse@CPublicUseCountWatcher@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":243756,"/size":100,"@id":"?remove@?$list@PEAVCDXGIAdapter@@V?$allocator@PEAVCDXGIAdapter@@@std@@@std@@QEAAXAEBQEAVCDXGIAdapter@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39456,"/size":112,"@id":"CreateDXGIFactory2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":287488,"/size":114,"@id":"std::_Remove_if<CDXGIEnumeratedMode * __ptr64,<lambda_bec204ad8990658612c367a265bb9869> >"}
-{"/cfg_edges":[],"/instructions":[],"/rva":4480,"/size":38,"@id":"wil::details::`dynamic initializer for 'g_threadFailureCallbacks''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":294272,"/size":16,"@id":"??$UnspecifiedDMF@$00@@YA_NAEBVCDXGIModeDesc@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":267064,"/size":40,"@id":"??1?$CComObjectRootExDxgi@VCComMultiThreadModelDxgi@@@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":277636,"/size":40,"@id":"??1CLockedDLLGlobals@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":338596,"/size":32,"@id":"??1COptLock@CCriticalSection@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":455936,"/size":48,"@id":"?AcquireResource@CD3D12Device@@UEAAXPEAUIDXGIResource@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":117632,"/size":32,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$Implements@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$ITypedEventHandler@PEAVCompositorController@Core@Composition@UI@Windows@@PEAUIInspectable@@@Foundation@Windows@@VFtmBase@23@@23@@Details@WRL@Microsoft@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":306384,"/size":28,"@id":"?CloserDMF@?$CCloserDMF@$0A@@@UEBA_NAEBVCDXGIModeDesc@@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":117504,"/size":32,"@id":"?GetDesc@CSourceBitsDIBSection@@UEAAXPEAUDXGI_SURFACE_DESC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":154304,"/size":16,"@id":"?QueryInterface@?$CComObject@VCDXGIFactory@@@ATL@@WKA@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48256,"/size":48,"@id":"?UCAddUse@CPublicUseCountWatcher@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":283156,"/size":104,"@id":"?remove@?$list@PEAVCDXGIAdapter@@V?$allocator@PEAVCDXGIAdapter@@@std@@@std@@QEAAXAEBQEAVCDXGIAdapter@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39568,"/size":88,"@id":"CreateDXGIFactory2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":297548,"/size":114,"@id":"std::_Remove_if<CDXGIEnumeratedMode * __ptr64,<lambda_bec204ad8990658612c367a265bb9869> >"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4496,"/size":38,"@id":"wil::details::`dynamic initializer for 'g_threadFailureCallbacks''"}

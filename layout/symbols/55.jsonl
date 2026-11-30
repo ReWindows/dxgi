@@ -1,12 +1,16 @@
-{"/rva":276288,"/size":88,"/vaddr":6442727232,"@id":"??$Sample@$0FL@@@YAXPEAEPEAM@Z"}
-{"/rva":285456,"/size":220,"/vaddr":6442736400,"@id":"??$WritePixel@$0FJ@@@YAXPEAEPEBM@Z"}
-{"/rva":427392,"/size":256,"/vaddr":6442878336,"@id":"??0CDXGIIndirectSwapChain@@QEAA@AEBUTConstructorArgs@0@PEAUILockOwner@@@Z"}
-{"/rva":31488,"/size":0,"/vaddr":6442482432,"@id":"??1?$CComPtr@UIDXGILightweightDevice@@@ATL@@QEAA@XZ"}
-{"/rva":129056,"/size":64,"/vaddr":6442580000,"@id":"??4?$unique_ptr@XUprocess_heap_deleter@wil@@@wistd@@QEAAAEAV01@$$QEAV01@@Z"}
-{"/rva":528968,"/size":0,"/vaddr":6442979912,"@id":"??_C@_04LAKIGNM@P010?$AA@"}
-{"/rva":493136,"/size":0,"/vaddr":6442944080,"@id":"??_C@_0BJ@ICLKOEPE@OsThunkDDIGetDeviceState?$AA@"}
-{"/rva":483072,"/size":0,"/vaddr":6442934016,"@id":"??_C@_0BJ@OLGCIBFB@D3DKMTReclaimAllocations?$AA@"}
-{"/rva":124120,"/size":0,"/vaddr":6442575064,"@id":"?UpgradeBufferCount@@YAIW4DXGI_SWAP_EFFECT@@0AEBUDXGI_SWAP_CHAIN_DESC_INTERNAL@@@Z"}
-{"/procedure_size":122,"/rva":22144,"/size":122,"/vaddr":6442473088,"@id":"CDXGISwapChain::SetRotation"}
-{"/rva":520080,"/size":0,"/vaddr":6442971024,"@id":"IDXGISwapChainPartner_SetColorSpace_Start"}
-{"/procedure_size":57,"/rva":4400,"/size":57,"/vaddr":6442455344,"@id":"wil::details::`dynamic initializer for 'g_header_init_WilInitialize_ResultMacros_DesktopOrSystem''"}
+{"/rva":285856,"/size":96,"/vaddr":6442736800,"@id":"??$Sample@$0FL@@@YAXPEAEPEAM@Z"}
+{"/rva":295472,"/size":228,"/vaddr":6442746416,"@id":"??$WritePixel@$0FJ@@@YAXPEAEPEBM@Z"}
+{"/rva":50744,"/size":0,"/vaddr":6442501688,"@id":"??0?$CComPtrBase@UID3D12LifetimeTracker@@@ATL@@IEAA@PEAUID3D12LifetimeTracker@@@Z"}
+{"/rva":433836,"/size":264,"/vaddr":6442884780,"@id":"??0CDXGIIndirectSwapChain@@QEAA@AEBUTConstructorArgs@0@PEAUILockOwner@@@Z"}
+{"/rva":267104,"/size":0,"/vaddr":6442718048,"@id":"??1?$CComPtr@UIDXGILightweightDevice@@@ATL@@QEAA@XZ"}
+{"/rva":35468,"/size":68,"/vaddr":6442486412,"@id":"??4?$unique_ptr@XUprocess_heap_deleter@wil@@@wistd@@QEAAAEAV01@$$QEAV01@@Z"}
+{"/rva":544624,"/size":0,"/vaddr":6442995568,"@id":"??_C@_04LAKIGNM@P010?$AA@"}
+{"/rva":519408,"/size":0,"/vaddr":6442970352,"@id":"??_C@_0BJ@ICLKOEPE@OsThunkDDIGetDeviceState?$AA@"}
+{"/rva":511304,"/size":0,"/vaddr":6442962248,"@id":"??_C@_0BJ@OLGCIBFB@D3DKMTReclaimAllocations?$AA@"}
+{"/rva":118064,"/size":16,"/vaddr":6442569008,"@id":"?CheckMultiPlaneOverlayColorSpaceSupport@CD3D12Device@@UEAAXIW4DXGI_FORMAT@@W4DXGI_COLOR_SPACE_TYPE@@PEAH@Z"}
+{"/rva":155728,"/size":16,"/vaddr":6442606672,"@id":"?QueryInterface@?$CUseCountedObject@VCD3D12Resource@@@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":60156,"/size":0,"/vaddr":6442511100,"@id":"?UpgradeBufferCount@@YAIW4DXGI_SWAP_EFFECT@@0AEBUDXGI_SWAP_CHAIN_DESC_INTERNAL@@@Z"}
+{"/rva":639672,"/size":0,"/vaddr":6443090616,"@id":"?data@?$_CComCacheData@V?$CComCreator@V?$CComCachedTearOffObject@VCDXGISwapChainDWMLegacy@@@ATL@@@ATL@@$0PCA@@ATL@@2U_ATL_CACHEDATA@2@A"}
+{"/procedure_size":122,"/rva":16448,"/size":122,"/vaddr":6442467392,"@id":"CDXGISwapChain::SetRotation"}
+{"/rva":551544,"/size":0,"/vaddr":6443002488,"@id":"IDXGISwapChainPartner_SetColorSpace_Start"}
+{"/procedure_size":71,"/rva":4400,"/size":71,"/vaddr":6442455344,"@id":"wil::details::`dynamic initializer for 'g_header_init_WilInitialize_ResultMacros_DesktopOrSystem''"}

@@ -1,4 +1,5 @@
 {"@id":"?AddRef@?$CComCachedTearOffObject@VCDXGISwapChainDWMLegacy@@@ATL@@UEAAKXZ","symbol_ids":["?AddRef@?$CComCachedTearOffObject@VCDXGISwapChainDWMLegacy@@@ATL@@UEAAKXZ"]}
 {"@id":"?_Buy@?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@IEAA_N_K@Z","symbol_ids":["?_Buy@?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@IEAA_N_K@Z"]}
+{"@id":"`CD3D12Device::GetCaps'::`1'::catch$5","symbol_ids":["`CD3D12Device::GetCaps'::`1'::catch$5"]}
 {"@id":"`CLazyModule::CLazyModule'::`1'::dtor$9","symbol_ids":["`CLazyModule::CLazyModule'::`1'::dtor$9"]}
 {"@id":"`std::_Tree_buy<std::pair<_LUID const ,bool>,std::allocator<std::pair<_LUID const ,bool> > >::_Buynode<std::pair<_LUID,bool> >'::`1'::catch$0","symbol_ids":["`std::_Tree_buy<std::pair<_LUID const ,bool>,std::allocator<std::pair<_LUID const ,bool> > >::_Buynode<std::pair<_LUID,bool> >'::`1'::catch$0"]}

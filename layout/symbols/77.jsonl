@@ -1,14 +1,17 @@
-{"/rva":340768,"/size":96,"/vaddr":6442791712,"@id":"??1CETWEvent_IDXGIFactory_CreateSwapChain@@QEAA@XZ"}
-{"/rva":529272,"/size":0,"/vaddr":6442980216,"@id":"??_C@_0BH@MKCKCMMO@R10G10B10A2_UNORM_SRGB?$AA@"}
-{"/rva":418496,"/size":203,"/vaddr":6442869440,"@id":"?CreateInstance@?$TComObject@V?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@SAXAEBUTConstructorArgs@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@PEAX1AEBU_GUID@@PEAPEAX@Z"}
-{"/rva":325936,"/size":48,"/vaddr":6442776880,"@id":"?D3DKMTQueryAdapterInfo@CDXGKernelEnumeration@@UEAAJPEBU_D3DKMT_QUERYADAPTERINFO@@@Z"}
-{"/rva":351508,"/size":300,"/vaddr":6442802452,"@id":"?ETWWrite@CDXGIFactory@@QEAAXXZ"}
-{"/rva":385368,"/size":248,"/vaddr":6442836312,"@id":"?GetCachedFeatureEnabledState@?$Feature@U__WilFeatureTraits_Feature_DXGI_WindowAndDisplayMismatchShim@@@wil@@CA?AW4wil_details_CachedFeatureEnabledState@@_N@Z"}
-{"/rva":8080,"/size":80,"/vaddr":6442459024,"@id":"?IsWindowedStereoEnabled@CDXGIFactory@@UEAAHXZ"}
-{"/rva":37120,"/size":308,"/vaddr":6442488064,"@id":"?LogSwapChainStatus@CDXGITelemetryHelper@@QEAAXAEBUSwapChainStatus@1@@Z"}
-{"/rva":255568,"/size":92,"/vaddr":6442706512,"@id":"?ThrowResultExceptionInternal@details@wil@@YAXAEBUFailureInfo@2@@Z"}
-{"/rva":481608,"/size":0,"/vaddr":6442932552,"@id":"_GUID_189819f1_1db6_4b57_be54_1821339b85f7"}
-{"/rva":600192,"/size":0,"/vaddr":6443051136,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntuser_message_l1_1_0_dll"}
-{"/rva":476648,"/size":0,"/vaddr":6442927592,"@id":"__imp___CxxFrameHandler3"}
-{"/procedure_size":12,"/rva":168985,"/size":12,"/vaddr":6442619929,"@id":"`CDXGISwapChain::ValidateResizeBuffers'::`1'::dtor$3"}
-{"/procedure_size":23,"/rva":163660,"/size":23,"/vaddr":6442614604,"@id":"`std::_Uninit_fill_n<SOutputDesc * __ptr64,unsigned __int64,SOutputDesc,std::allocator<SOutputDesc>,SOutputDesc>'::`1'::catch$0"}
+{"/rva":360368,"/size":104,"/vaddr":6442811312,"@id":"??1CETWEvent_IDXGIFactory_CreateSwapChain@@QEAA@XZ"}
+{"/rva":544928,"/size":0,"/vaddr":6442995872,"@id":"??_C@_0BH@MKCKCMMO@R10G10B10A2_UNORM_SRGB?$AA@"}
+{"/rva":118000,"/size":32,"/vaddr":6442568944,"@id":"?AddRef@?$TComObject@VCD3D12Device@@@@UEAAKXZ"}
+{"/rva":340448,"/size":48,"/vaddr":6442791392,"@id":"?D3DKMTQueryAdapterInfo@CDXGKernelEnumeration@@UEAAJPEBU_D3DKMT_QUERYADAPTERINFO@@@Z"}
+{"/rva":369864,"/size":184,"/vaddr":6442820808,"@id":"?ETWWrite@CDXGIFactory@@QEAAXXZ"}
+{"/rva":397728,"/size":240,"/vaddr":6442848672,"@id":"?GetCachedFeatureEnabledState@?$Feature@U__WilFeatureTraits_Feature_DXGI_WindowAndDisplayMismatchShim@@@wil@@CA?AW4wil_details_CachedFeatureEnabledState@@_N@Z"}
+{"/rva":11632,"/size":80,"/vaddr":6442462576,"@id":"?IsWindowedStereoEnabled@CDXGIFactory@@UEAAHXZ"}
+{"/rva":50912,"/size":312,"/vaddr":6442501856,"@id":"?LogSwapChainStatus@CDXGITelemetryHelper@@QEAAXAEBUSwapChainStatus@1@@Z"}
+{"/rva":117200,"/size":0,"/vaddr":6442568144,"@id":"?SetHardwareProtection@CD3D12Device@@UEAAJPEAUIDXGIResource@@H@Z"}
+{"/rva":261824,"/size":96,"/vaddr":6442712768,"@id":"?ThrowResultExceptionInternal@details@wil@@YAXAEBUFailureInfo@2@@Z"}
+{"/rva":651096,"/size":0,"/vaddr":6443102040,"@id":"?g_pfnRaiseFailFastException@details@wil@@3P6AXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@ZEA"}
+{"/rva":507800,"/size":0,"/vaddr":6442958744,"@id":"_GUID_189819f1_1db6_4b57_be54_1821339b85f7"}
+{"/rva":624024,"/size":0,"/vaddr":6443074968,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntuser_message_l1_1_0_dll"}
+{"/rva":501976,"/size":0,"/vaddr":6442952920,"@id":"__imp___CxxFrameHandler3"}
+{"/procedure_size":12,"/rva":465365,"/size":12,"/vaddr":6442916309,"@id":"`CD3D12Device::OpenSharedResource1'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":158352,"/size":12,"/vaddr":6442609296,"@id":"`CDXGISwapChain::ValidateResizeBuffers'::`1'::dtor$3"}
+{"/procedure_size":23,"/rva":158752,"/size":23,"/vaddr":6442609696,"@id":"`std::_Uninit_fill_n<SOutputDesc * __ptr64,unsigned __int64,SOutputDesc,std::allocator<SOutputDesc>,SOutputDesc>'::`1'::catch$0"}

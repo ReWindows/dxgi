@@ -7,6 +7,4 @@
 {"@id":"?StringCbPrintfW@@YAJPEAG_KPEBGZZ","symbol_ids":["?StringCbPrintfW@@YAJPEAG_KPEBGZZ","StringCbPrintfW"]}
 {"@id":"?length@?$char_traits@D@std@@SA_KPEBD@Z","symbol_ids":["?length@?$char_traits@D@std@@SA_KPEBD@Z"]}
 {"@id":"_DllMainCRTStartup","symbol_ids":["_DllMainCRTStartup"]}
-{"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGISwapChain4>::SetPrivateDataHelper'::`1'::dtor$3","symbol_ids":["`CDXGIUseCountedObjectImpl<ILockOwner,IDXGISwapChain4>::SetPrivateDataHelper'::`1'::dtor$3"]}
-{"@id":"`std::_Uninit_move<ATL::CComPtr<IDXGIResource> * __ptr64,ATL::CComPtr<IDXGIResource> * __ptr64,std::allocator<ATL::CComPtr<IDXGIResource> >,ATL::CComPtr<IDXGIResource> >'::`1'::catch$2","symbol_ids":["`std::_Uninit_move<ATL::CComPtr<IDXGIResource> * __ptr64,ATL::CComPtr<IDXGIResource> * __ptr64,std::allocator<ATL::CComPtr<IDXGIResource> >,ATL::CComPtr<IDXGIResource> >'::`1'::catch$2"]}
-{"@id":"`std::vector<SAdapterDesc,std::allocator<SAdapterDesc> >::push_back'::`1'::dtor$1","symbol_ids":["`std::vector<SAdapterDesc,std::allocator<SAdapterDesc> >::push_back'::`1'::dtor$1"]}
+{"@id":"wil::details::lambda_call<<lambda_7309058108ccf5c8b757d109e911d927> >::~lambda_call<<lambda_7309058108ccf5c8b757d109e911d927> >","symbol_ids":["wil::details::lambda_call<<lambda_7309058108ccf5c8b757d109e911d927> >::~lambda_call<<lambda_7309058108ccf5c8b757d109e911d927> >"]}

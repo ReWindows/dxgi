@@ -1,7 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":340960,"/size":48,"@id":"??1CFinalReleaseSentinel@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":368212,"/size":44,"@id":"?AddAppCompatHighDPIAwareRegKey@@YAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":129936,"/size":48,"@id":"?CheckDwmVidPnOwnership@CDXGISwapChainDWMLegacy@@UEAAJPEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":109896,"/size":209,"@id":"?DestroyBackBuffers@CDXGISwapChain@@IEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":250840,"/size":220,"@id":"?K32GetModuleInformation@details@wil@@YA_NPEAXPEAIPEAD_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":402372,"/size":76,"@id":"?ReleaseLastIndirectBuffer@CDXGISwapChain@@AEAAJIPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":121436,"/size":145,"@id":"?wil_details_StagingConfig_QueryFeatureState@@YAHPEAUwil_details_StagingConfig@@PEAUwil_FeatureState@@IH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":360576,"/size":52,"@id":"??1CFinalReleaseSentinel@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":385008,"/size":52,"@id":"?AddAppCompatHighDPIAwareRegKey@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":119424,"/size":32,"@id":"?CheckDwmVidPnOwnership@CDXGISwapChainDWMLegacy@@UEAAJPEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":59300,"/size":209,"@id":"?DestroyBackBuffers@CDXGISwapChain@@IEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":256948,"/size":224,"@id":"?K32GetModuleInformation@details@wil@@YA_NPEAXPEAIPEAD_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":98264,"/size":83,"@id":"?PrepareInfoForTelemetry@EnumAdapterByGpuPreferenceInfo@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":468320,"/size":208,"@id":"?Release@?$CUseCountedObject@VCD3D12Resource@@@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":410996,"/size":80,"@id":"?ReleaseLastIndirectBuffer@CDXGISwapChain@@AEAAJIPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31332,"/size":145,"@id":"?wil_details_StagingConfig_QueryFeatureState@@YAHPEAUwil_details_StagingConfig@@PEAUwil_FeatureState@@IH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":355016,"/size":139,"@id":"FindIndex<SAdapterDesc,<lambda_e424ac26298f72c174c910a2495b620c> >"}
+{"/cfg_edges":[],"/instructions":[],"/rva":473060,"/size":24,"@id":"wil::details::lambda_call<<lambda_f7b37d340e72d679a37983b57ebbf135> >::~lambda_call<<lambda_f7b37d340e72d679a37983b57ebbf135> >"}

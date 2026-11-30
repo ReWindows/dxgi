@@ -1,7 +1,5 @@
 {"@id":"?Clear@ThreadLocalData@details_abi@wil@@QEAAXXZ","symbol_ids":["?Clear@ThreadLocalData@details_abi@wil@@QEAAXXZ"]}
-{"@id":"?ConvertD3D11Usage@CD3DX11ON12_HEAP_PROPERTIES_FROM11@@SA?AUCD3DX12_HEAP_PROPERTIES@@W4D3D11_USAGE@@I@Z","symbol_ids":["?ConvertD3D11Usage@CD3DX11ON12_HEAP_PROPERTIES_FROM11@@SA?AUCD3DX12_HEAP_PROPERTIES@@W4D3D11_USAGE@@I@Z"]}
 {"@id":"?OnPrintScreen@CDXGIFactory@@QEAAH_KPEAUHWND__@@@Z","symbol_ids":["?OnPrintScreen@CDXGIFactory@@QEAAH_KPEAUHWND__@@@Z"]}
 {"@id":"?Release@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WII@EAAKXZ","symbol_ids":["?Release@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WII@EAAKXZ"]}
-{"@id":"`CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList>::EnsureCommandList'::`1'::dtor$0","symbol_ids":["`CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList>::EnsureCommandList'::`1'::dtor$0"]}
 {"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::catch$17","symbol_ids":["`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::catch$17"]}
-{"@id":"`CDXGISwapChainDWMClass<CDXGISwapChainDWMLegacy>::ApplySwapChainCreationStateFullScreen'::`1'::dtor$0","symbol_ids":["`CDXGISwapChainDWMClass<CDXGISwapChainDWMLegacy>::ApplySwapChainCreationStateFullScreen'::`1'::dtor$0","`CDXGISwapChainDWMClass<CDXGISwapChainDWMLegacy>::FinalConstruct'::`1'::dtor$0"]}
+{"@id":"`std::_Tree_buy<std::pair<_LUID const ,int>,std::allocator<std::pair<_LUID const ,int> > >::_Buynode<std::pair<_LUID,int> >'::`1'::catch$0","symbol_ids":["`std::_Tree_buy<std::pair<_LUID const ,int>,std::allocator<std::pair<_LUID const ,int> > >::_Buynode<std::pair<_LUID,int> >'::`1'::catch$0"]}

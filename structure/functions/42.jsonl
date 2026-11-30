@@ -1,9 +1,9 @@
 {"@id":"??0SubscriptionList@details_abi@wil@@QEAA@XZ","symbol_ids":["??0SubscriptionList@details_abi@wil@@QEAA@XZ"]}
 {"@id":"??_M@YAXPEAX_KHP6AX0@Z@Z","symbol_ids":["??_M@YAXPEAX_KHP6AX0@Z@Z"]}
+{"@id":"?AddRef@?$CUseCountedObject@VCD3D12Resource@@@@W7EAAKXZ","symbol_ids":["?AddRef@?$CUseCountedObject@VCD3D12Resource@@@@W7EAAKXZ"]}
 {"@id":"?AddRef@CPublicUseCountWatcher@@UEAAKXZ","symbol_ids":["?AddRef@CPublicUseCountWatcher@@UEAAKXZ"]}
 {"@id":"?Class@SAdapterDesc@@QEBA?AW4ADAPTER_CLASS@@XZ","symbol_ids":["?Class@SAdapterDesc@@QEBA?AW4ADAPTER_CLASS@@XZ"]}
 {"@id":"?CreateProxiesAndActivateFlip@CDXGISwapChain@@IEAAXPEBI_N1@Z","symbol_ids":["?CreateProxiesAndActivateFlip@CDXGISwapChain@@IEAAXPEBI_N1@Z","CDXGISwapChain::CreateProxiesAndActivateFlip"]}
-{"@id":"?DXGIRevertToSxS@@YAHXZ","symbol_ids":["?DXGIRevertToSxS@@YAHXZ","DXGIRevertToSxS"]}
 {"@id":"?FindClosestMatchingModeValidate@CDXGIOutput@@QEAAXPEBXPEAX@Z","symbol_ids":["?FindClosestMatchingModeValidate@CDXGIOutput@@QEAAXPEBXPEAX@Z"]}
 {"@id":"?GetPrivateData@?$CDXGIUseCountedObjectImpl@UILockOwner@@UIDXGIIndirectSwapChain@@@@UEAAJAEBU_GUID@@PEAIPEAX@Z","symbol_ids":["?GetPrivateData@?$CDXGIUseCountedObjectImpl@UILockOwner@@UIDXGIIndirectSwapChain@@@@UEAAJAEBU_GUID@@PEAIPEAX@Z","?GetPrivateData@?$CDXGIUseCountedObjectImpl@UILockOwner@@UIDXGISwapChain4@@@@UEAAJAEBU_GUID@@PEAIPEAX@Z"]}
 {"@id":"?Release@?$CComCachedTearOffObject@VCDXGISwapChainDWMLegacy@@@ATL@@UEAAKXZ","symbol_ids":["?Release@?$CComCachedTearOffObject@VCDXGISwapChainDWMLegacy@@@ATL@@UEAAKXZ"]}
@@ -11,5 +11,5 @@
 {"@id":"?SetPrivateData@CDXGISwapChainDWMLegacy@@UEAAJAEBU_GUID@@IPEBX@Z","symbol_ids":["?SetPrivateData@CDXGISwapChainDWMLegacy@@UEAAJAEBU_GUID@@IPEBX@Z"]}
 {"@id":"?SetPrivateDataHelper@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput6@@@@IEAAJAEBU_GUID@@IPEBXI@Z","symbol_ids":["?SetPrivateDataHelper@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput6@@@@IEAAJAEBU_GUID@@IPEBXI@Z"]}
 {"@id":"?_Cache@CComObjectRootBase@ATL@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z","symbol_ids":["?_Cache@CComObjectRootBase@ATL@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z"]}
-{"@id":"`CDXGIFactory::SampleAdaptersWorker'::`1'::catch$14","symbol_ids":["`CDXGIFactory::SampleAdaptersWorker'::`1'::catch$14"]}
+{"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$2","symbol_ids":["`CD3D12Device::CD3D12Device'::`1'::dtor$2"]}
 {"@id":"`dynamic atexit destructor for 'std::_Error_objects<int>::_Generic_object''","symbol_ids":["`dynamic atexit destructor for 'std::_Error_objects<int>::_Generic_object''"]}

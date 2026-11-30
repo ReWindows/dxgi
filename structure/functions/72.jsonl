@@ -7,5 +7,5 @@
 {"@id":"?WilApi_GetFeatureEnabledState@details@wil@@YA?AW4FEATURE_ENABLED_STATE@@IW4FEATURE_CHANGE_TIME@@@Z","symbol_ids":["?WilApi_GetFeatureEnabledState@details@wil@@YA?AW4FEATURE_ENABLED_STATE@@IW4FEATURE_CHANGE_TIME@@@Z","wil::details::WilApi_GetFeatureEnabledState"]}
 {"@id":"?_Destroy@?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@IEAAXPEAUSAdapterDesc@@0@Z","symbol_ids":["?_Destroy@?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@IEAAXPEAUSAdapterDesc@@0@Z"]}
 {"@id":"?_GetEntries@CDXGISwapChain@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ","symbol_ids":["?_GetEntries@CDXGISwapChain@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ"]}
-{"@id":"`ATL::CComObject<CDXGIFactory>::CreateInstance'::`1'::dtor$0","symbol_ids":["`ATL::CComObject<CDXGIFactory>::CreateInstance'::`1'::dtor$0"]}
-{"@id":"`std::vector<unsigned short,std::allocator<unsigned short> >::_Construct_n'::`1'::catch$0","symbol_ids":["`std::vector<unsigned short,std::allocator<unsigned short> >::_Construct_n'::`1'::catch$0"]}
+{"@id":"`ATL::CComObject<CDXGIFactory>::CreateInstance'::`1'::dtor$0","symbol_ids":["`ATL::CComObject<CDXGIFactory>::CreateInstance'::`1'::dtor$0","`ATL::CComObject<CDXGIOutput>::CreateInstance'::`1'::dtor$0"]}
+{"@id":"`CD3D12Device::CreateSurfaceInternalExtended'::`1'::catch$10","symbol_ids":["`CD3D12Device::CreateSurfaceInternalExtended'::`1'::catch$10"]}

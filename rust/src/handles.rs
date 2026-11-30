@@ -35,9 +35,6 @@ pub struct ATL_CComCritSecLock_class_ATL__CComCriticalSection { _opaque: [u8; 0]
 pub struct ATL_CComCriticalSection { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct ATL_CComMultiThreadModelNoCS { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct ATL_CComObjectRootBase { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -68,6 +65,9 @@ pub struct ATL_CComPtrBase_class_CDXGIAdapter { _opaque: [u8; 0] }
 pub struct ATL_CComPtrBase_class_CDXGIOutput { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct ATL_CComPtrBase_struct_ID3D12LifetimeTracker { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct ATL_CComPtrBase_struct_IDXGIDeviceInternal3 { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -83,7 +83,7 @@ pub struct ATL_CComPtrBase_struct_IDXGIResource { _opaque: [u8; 0] }
 pub struct ATL_CComPtrBase_struct_IDXGISurface { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct ATL_CComPtr_class_CD3D12DeviceTemplate_struct_ID3D12Device__struct_ID3D12DeviceTest__struct_ID3D12GraphicsCommandList { _opaque: [u8; 0] }
+pub struct ATL_CComPtr_class_CD3D12Device { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct ATL_CComPtr_class_CDXGIAdapter { _opaque: [u8; 0] }
@@ -107,10 +107,13 @@ pub struct ATL_CComPtr_struct_ID3D11Texture2D { _opaque: [u8; 0] }
 pub struct ATL_CComPtr_struct_ID3D12CommandAllocator { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct ATL_CComPtr_struct_ID3D12CommandListPresent_RS5 { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct ATL_CComPtr_struct_ID3D12CommandQueue { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct ATL_CComPtr_struct_ID3D12CommandQueueInternal { _opaque: [u8; 0] }
+pub struct ATL_CComPtr_struct_ID3D12CommandQueuePresent_RS5 { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct ATL_CComPtr_struct_ID3D12DebugDeviceInternal { _opaque: [u8; 0] }
@@ -119,22 +122,25 @@ pub struct ATL_CComPtr_struct_ID3D12DebugDeviceInternal { _opaque: [u8; 0] }
 pub struct ATL_CComPtr_struct_ID3D12Device { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct ATL_CComPtr_struct_ID3D12DeviceTest { _opaque: [u8; 0] }
+pub struct ATL_CComPtr_struct_ID3D12Device5 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct ATL_CComPtr_struct_ID3D12DeviceChild { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct ATL_CComPtr_struct_ID3D12DeviceDriverDetails_RS5 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct ATL_CComPtr_struct_ID3D12Fence { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct ATL_CComPtr_struct_ID3D12LifetimeTracker { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct ATL_CComPtr_struct_ID3D12Object { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct ATL_CComPtr_struct_IDCompositionDevice { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct ATL_CComPtr_struct_IDCompositionTarget { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct ATL_CComPtr_struct_IDCompositionVisual { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct ATL_CComPtr_struct_IDCompositionVisualPartner { _opaque: [u8; 0] }
+pub struct ATL_CComPtr_struct_ID3D12Resource { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct ATL_CComPtr_struct_IDXGIAdapter { _opaque: [u8; 0] }
@@ -215,16 +221,19 @@ pub struct ATL_CComPtr_struct_IUseCounted { _opaque: [u8; 0] }
 pub struct ATL_CComPtr_struct_IUseCounted2 { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct ATL_CComPtr_struct_Windows__UI__Composition__ICompositionTargetHostPartner { _opaque: [u8; 0] }
+pub struct ATL_CSimpleArray_unsigned_short__class_ATL__CSimpleArrayEqualHelper_unsigned_short { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct ATL_CSimpleArray_unsigned_short__class_ATL__CSimpleArrayEqualHelper_unsigned_short { _opaque: [u8; 0] }
+pub struct AdapterEnumModuleData { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct AutoHRGN { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct AutoHSDB { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct AutoString { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct AutoUnbindFromDWM { _opaque: [u8; 0] }
@@ -269,22 +278,22 @@ pub struct CCriticalSection_COptLock { _opaque: [u8; 0] }
 pub struct CD3D11FormatHelper { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct CD3D12DeviceTemplate_struct_ID3D12Device__struct_ID3D12DeviceTest__struct_ID3D12GraphicsCommandList { _opaque: [u8; 0] }
+pub struct CD3D12Device { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct CD3D12DeviceTemplate_struct_ID3D12Device__struct_ID3D12DeviceTest__struct_ID3D12GraphicsCommandList__SPerQueueTypeData { _opaque: [u8; 0] }
+pub struct CD3D12Device_SPerQueueTypeData { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct CD3D12DeviceTemplate_struct_ID3D12Device__struct_ID3D12DeviceTest__struct_ID3D12GraphicsCommandList__SPerQueueTypeData_SPerNodeData { _opaque: [u8; 0] }
+pub struct CD3D12Device_SPerQueueTypeData_SPerNodeData { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct CD3D12ResourceTemplate_struct_ID3D12Device__struct_ID3D12DeviceTest__struct_ID3D12GraphicsCommandList { _opaque: [u8; 0] }
+pub struct CD3D12Device_SwapChainAssistantLocals { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct CD3DX11ON12_HEAP_PROPERTIES_FROM11 { _opaque: [u8; 0] }
+pub struct CD3D12Fence { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct CD3DX11ON12_RESOURCE_DESC_FROM11 { _opaque: [u8; 0] }
+pub struct CD3D12Resource { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct CDDI_PRIMARY_DESC { _opaque: [u8; 0] }
@@ -344,7 +353,7 @@ pub struct CDXGIObjectImpl_class_ATL__CComMultiThreadModelNoCS__struct_IDXGIAdap
 pub struct CDXGIObjectImpl_class_ATL__CComMultiThreadModelNoCS__struct_IDXGIOutput6 { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct CDXGIObjectImpl_class_CComMultiThreadModelDxgi__struct_IDXGIFactory6 { _opaque: [u8; 0] }
+pub struct CDXGIObjectImpl_class_CComMultiThreadModelDxgi__struct_IDXGIFactory7 { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct CDXGIObjectImpl_class_CComMultiThreadModelDxgi__struct_IDXGILightweightDevice { _opaque: [u8; 0] }
@@ -422,7 +431,7 @@ pub struct CDXGIUseCountedObjectImpl_struct_ILockOwner__struct_IDXGISwapChain4 {
 pub struct CDXGKernelEnumeration { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct CDelegatingUseCountedObject_class_CD3D12ResourceTemplate_struct_ID3D12Device__struct_ID3D12DeviceTest__struct_ID3D12GraphicsCommandList { _opaque: [u8; 0] }
+pub struct CDelegatingUseCountedObject_class_CD3D12Resource { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct CDestructionNotifier { _opaque: [u8; 0] }
@@ -438,9 +447,6 @@ pub struct CETWEvent_IDXGIFactory_CreateSoftwareAdapter { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct CETWEvent_IDXGIFactory_CreateSwapChain { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct CETWEvent_IDXGIFactory_EnumAdapters { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct CETWEvent_IDXGIFactory_GetWindowAssociation { _opaque: [u8; 0] }
@@ -504,6 +510,12 @@ pub struct CFlipPresentToDWM_struct_CDXGISwapChainWrapper { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct CLazyModule { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct CLazyModule_DCompositionInfo { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct CLazyModule_DCompositionSprite { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct CLockedDLLGlobals { _opaque: [u8; 0] }
@@ -593,13 +605,22 @@ pub struct CThreadLock { _opaque: [u8; 0] }
 pub struct CUseCountedObjectRootEx_struct_ILockOwner { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct CUseCountedObject_class_CD3D12ResourceTemplate_struct_ID3D12Device__struct_ID3D12DeviceTest__struct_ID3D12GraphicsCommandList { _opaque: [u8; 0] }
+pub struct CUseCountedObject_class_CD3D12Fence { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct CUseCountedObject_class_CD3D12ResourceTemplate_struct_ID3D12Device__struct_ID3D12DeviceTest__struct_ID3D12GraphicsCommandList____CFinalReleaseSentinel { _opaque: [u8; 0] }
+pub struct CUseCountedObject_class_CD3D12Fence__CFinalReleaseSentinel { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct CUseCountedObject_class_CD3D12ResourceTemplate_struct_ID3D12Device__struct_ID3D12DeviceTest__struct_ID3D12GraphicsCommandList____CProtectFinalConstruct { _opaque: [u8; 0] }
+pub struct CUseCountedObject_class_CD3D12Fence__CProtectFinalConstruct { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct CUseCountedObject_class_CD3D12Resource { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct CUseCountedObject_class_CD3D12Resource__CFinalReleaseSentinel { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct CUseCountedObject_class_CD3D12Resource__CProtectFinalConstruct { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct DXGIContractHr_class_DXGIContract_class_Valid_0___class_Valid_142213121___class_Valid__2005270527___class_Valid__2005270523___class_Valid__2005270517___class_Valid__2005270524___class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp___class_DXGIContractHrBase { _opaque: [u8; 0] }
@@ -656,10 +677,10 @@ pub struct DXGIContractHr_class_DXGIContract_class_Valid_0___class_Valid__214702
 pub struct DXGIContractHr_class_DXGIContract_class_Valid_0___class_Valid__2147024882___class_Valid__2005270527___class_Valid__2005270524___class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp___class_DXGIContractHrBase { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct DXGIContract_class_Valid_0___class_Valid__2005270527___class_Valid__2147024809___class_Valid_142213121___class_Valid_142213129___class_Valid_142213125___class_Valid_142213127___class_Valid__2005270523___class_Valid__2005270486___class_Valid__2147024882___class_Valid__2005532292___class_Valid__2005270524___class_Valid__2005270494___class_Valid__2005270518___class_Valid_142213130___class_Valid_142213167___class_NoOp__class_NoOp__class_NoOp__class_NoOp { _opaque: [u8; 0] }
+pub struct DXGILogMarkerHelper { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct DXGILogMarkerHelper { _opaque: [u8; 0] }
+pub struct EnumAdapterByGpuPreferenceInfo { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct FullscreenPresentInfo { _opaque: [u8; 0] }
@@ -671,16 +692,121 @@ pub struct GDI_THUNKS { _opaque: [u8; 0] }
 pub struct GameConfigStore { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct HardwareContentProtectionTeardownModuleData { _opaque: [u8; 0] }
+pub struct LockOwnerLock { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct LockOwnerLock { _opaque: [u8; 0] }
+pub struct Microsoft_WRL_ComPtr_struct_IActivationFactory { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct Microsoft_WRL_ComPtr_struct_IDCompositionDesktopDevicePartner3 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct Microsoft_WRL_ComPtr_struct_IDCompositionDevice { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct Microsoft_WRL_ComPtr_struct_IDCompositionTarget { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct Microsoft_WRL_ComPtr_struct_IDCompositionVisual { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct Microsoft_WRL_ComPtr_struct_IDCompositionVisualPartner { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct Microsoft_WRL_ComPtr_struct_IInspectable { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct Microsoft_WRL_ComPtr_struct_IMarshal { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct Microsoft_WRL_ComPtr_struct_IRestrictedErrorInfo { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct Microsoft_WRL_ComPtr_struct_IUnknown { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct Microsoft_WRL_ComPtr_struct_Windows__Foundation__IClosable { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct Microsoft_WRL_ComPtr_struct_Windows__Foundation__ITypedEventHandler_class_Windows__UI__Composition__Core__CompositorController____struct_IInspectable { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct Microsoft_WRL_ComPtr_struct_Windows__UI__Composition__Core__ICompositorController { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct Microsoft_WRL_ComPtr_struct_Windows__UI__Composition__Core__Internal__ICompositorControllerStaticsPartner { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct Microsoft_WRL_ComPtr_struct_Windows__UI__Composition__Desktop__ICompositorDesktopInterop { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct Microsoft_WRL_ComPtr_struct_Windows__UI__Composition__Desktop__IDesktopWindowTarget { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct Microsoft_WRL_ComPtr_struct_Windows__UI__Composition__ICompositionBrush { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct Microsoft_WRL_ComPtr_struct_Windows__UI__Composition__ICompositionSurface { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct Microsoft_WRL_ComPtr_struct_Windows__UI__Composition__ICompositionSurfaceBrush { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct Microsoft_WRL_ComPtr_struct_Windows__UI__Composition__ICompositionTarget { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct Microsoft_WRL_ComPtr_struct_Windows__UI__Composition__ICompositionTargetHostPartner { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct Microsoft_WRL_ComPtr_struct_Windows__UI__Composition__ICompositor { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct Microsoft_WRL_ComPtr_struct_Windows__UI__Composition__ICompositorInterop { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct Microsoft_WRL_ComPtr_struct_Windows__UI__Composition__IContainerVisual { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct Microsoft_WRL_ComPtr_struct_Windows__UI__Composition__ISpriteVisual { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct Microsoft_WRL_ComPtr_struct_Windows__UI__Composition__IVisual { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct Microsoft_WRL_ComPtr_struct_Windows__UI__Composition__IVisual2 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct Microsoft_WRL_ComPtr_struct_Windows__UI__Composition__IVisualCollection { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct Microsoft_WRL_ComPtr_struct_Windows__UI__Core__ICoreWindow { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct Microsoft_WRL_DelegateTraits__1 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct Microsoft_WRL_Details_DelegateArgTraits_long____cdecl_Windows_Foundation_ITypedEventHandler_impl_struct_Windows_Foundation_Internal_AggregateType_class_Windows_UI_Composition_Core_CompositorController____struct_Windows_UI_Composition_Core_ICompositorController_____struct_IInspectable_______struct_ICompositorController_UI_Composition_Core_ICompositorController____struct_IInspectable_____DelegateInvokeHelper_struct_Microsoft__WRL__Implements_struct_Microsoft__WRL__RuntimeClassFlags_2___struct_Windows__Foundation__ITypedEventHandler_class_Windows__UI__Composition__Core__CompositorController____struct_IInspectable_____class_Microsoft__WRL__FtmBase___class__lambda_72679b7fa6259225fd816e3b814ae44b______1__struct_Windows__UI__Composition__Core__ICompositorController____struct_IInspectable { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct Microsoft_WRL_Details_RuntimeClassImpl_struct_Microsoft__WRL__RuntimeClassFlags_2___1__0__0__struct_Microsoft__WRL__Implements_struct_Microsoft__WRL__RuntimeClassFlags_2___struct_Windows__Foundation__ITypedEventHandler_class_Windows__UI__Composition__Core__CompositorController____struct_IInspectable_____class_Microsoft__WRL__FtmBase { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct Microsoft_WRL_FtmBase { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct Microsoft_WRL_RuntimeClass_struct_Microsoft__WRL__RuntimeClassFlags_2___struct_Microsoft__WRL__Implements_struct_Microsoft__WRL__RuntimeClassFlags_2___struct_Windows__Foundation__ITypedEventHandler_class_Windows__UI__Composition__Core__CompositorController____struct_IInspectable_____class_Microsoft__WRL__FtmBase { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct Microsoft_WRL_Wrappers_HStringReference { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct NotificationRegistry { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct NotificationRegistry_NotificationRecord { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct OcclusionFactoryData { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct OcclusionModuleData { _opaque: [u8; 0] }
@@ -716,10 +842,10 @@ pub struct StereoFactoryData { _opaque: [u8; 0] }
 pub struct StereoModuleData { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct TComObject_class_CD3D12DeviceTemplate_struct_ID3D12Device__struct_ID3D12DeviceTest__struct_ID3D12GraphicsCommandList { _opaque: [u8; 0] }
+pub struct TComObject_class_CD3D12Device { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct TComObject_class_CD3D12DeviceTemplate_struct_ID3D12Device__struct_ID3D12DeviceTest__struct_ID3D12GraphicsCommandList____CFinalReleaseSentinel { _opaque: [u8; 0] }
+pub struct TComObject_class_CD3D12Device__CFinalReleaseSentinel { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct ThreadAffinitizedWorkerThread_enum_MUTEX_COMMANDS { _opaque: [u8; 0] }
@@ -732,6 +858,9 @@ pub struct UniqueHMODULE { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct VideoMemoryBudgetModuleData { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct WNFHelper { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct WindowClass { _opaque: [u8; 0] }

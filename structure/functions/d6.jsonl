@@ -3,6 +3,7 @@
 {"@id":"??2@YAPEAX_K@Z","symbol_ids":["??2@YAPEAX_K@Z","operator new"]}
 {"@id":"?IsEnabled@?$CTelemetryThrottler@$01@@QEAA_NI@Z","symbol_ids":["?IsEnabled@?$CTelemetryThrottler@$01@@QEAA_NI@Z","CTelemetryThrottler<2>::IsEnabled"]}
 {"@id":"?LogDXGI2FactoryCreateAttempt@CDXGITelemetryHelper@@QEAAXI@Z","symbol_ids":["?LogDXGI2FactoryCreateAttempt@CDXGITelemetryHelper@@QEAAXI@Z"]}
+{"@id":"?RecordHRESULTAlwaysLongWideMessage@@YAJJPEBG@Z","symbol_ids":["?RecordHRESULTAlwaysLongWideMessage@@YAJJPEBG@Z"]}
 {"@id":"?SwapEffectSequential@@YA_NW4DXGI_SWAP_EFFECT@@@Z","symbol_ids":["?SwapEffectSequential@@YA_NW4DXGI_SWAP_EFFECT@@@Z"]}
 {"@id":"__imp_load_DefWindowProcA","symbol_ids":["__imp_load_DefWindowProcA"]}
-{"@id":"`std::_Uninit_move<SAdapterDesc * __ptr64,SAdapterDesc * __ptr64,std::allocator<SAdapterDesc>,SAdapterDesc>'::`1'::catch$2","symbol_ids":["`std::_Uninit_move<SAdapterDesc * __ptr64,SAdapterDesc * __ptr64,std::allocator<SAdapterDesc>,SAdapterDesc>'::`1'::catch$2"]}
+{"@id":"`std::_Uninit_move<SAdapterDesc * __ptr64,SAdapterDesc * __ptr64,std::allocator<SAdapterDesc>,SAdapterDesc>'::`1'::catch$1","symbol_ids":["`std::_Uninit_move<SAdapterDesc * __ptr64,SAdapterDesc * __ptr64,std::allocator<SAdapterDesc>,SAdapterDesc>'::`1'::catch$1"]}

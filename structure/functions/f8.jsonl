@@ -6,9 +6,12 @@
 {"@id":"??_E?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@UEAAPEAXI@Z","symbol_ids":["??_E?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@UEAAPEAXI@Z","??_G?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@UEAAPEAXI@Z","CMTUseCountedObject<CDXGISwapChainApplicationClass>::`scalar deleting destructor'"]}
 {"@id":"?ConvertInvalidPresentCountToZero@CDXGISwapChain@@IEBAII@Z","symbol_ids":["?ConvertInvalidPresentCountToZero@CDXGISwapChain@@IEBAII@Z"]}
 {"@id":"?FindClosestMatchingMode@CDXGIOutput@@UEAAJPEBUDXGI_MODE_DESC@@PEAU2@PEAUIUnknown@@@Z","symbol_ids":["?FindClosestMatchingMode@CDXGIOutput@@UEAAJPEBUDXGI_MODE_DESC@@PEAU2@PEAUIUnknown@@@Z"]}
+{"@id":"?GetPrivateData@CD3D12Resource@@UEAAJAEBU_GUID@@PEAIPEAX@Z","symbol_ids":["?GetPrivateData@CD3D12Resource@@UEAAJAEBU_GUID@@PEAIPEAX@Z"]}
 {"@id":"?LogHighDpiCompatShimEvent_Worker@CDXGITelemetryHelper@@AEAAXW4DXGI_TLM_HIGH_DPI_SHIM_API@@@Z","symbol_ids":["?LogHighDpiCompatShimEvent_Worker@CDXGITelemetryHelper@@AEAAXW4DXGI_TLM_HIGH_DPI_SHIM_API@@@Z"]}
 {"@id":"?PresentFullscreenFlip@CDXGISwapChain@@AEAAJPEAUIDXGIResource@@0IIPEAU_D3DKMT_PRESENT@@@Z","symbol_ids":["?PresentFullscreenFlip@CDXGISwapChain@@AEAAJPEAUIDXGIResource@@0IIPEAU_D3DKMT_PRESENT@@@Z","CDXGISwapChain::PresentFullscreenFlip"]}
 {"@id":"?QueryInterface@?$CComObject@VCDXGIAdapter@@@ATL@@WII@EAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@?$CComObject@VCDXGIAdapter@@@ATL@@WII@EAAJAEBU_GUID@@PEAPEAX@Z"]}
+{"@id":"?RecordHRESULTAlways@@YAXJPEBD0H@Z","symbol_ids":["?RecordHRESULTAlways@@YAXJPEBD0H@Z","?RecordJournal@@YAXIPEBD_N@Z"]}
 {"@id":"McTemplateU0pqqZRZR","symbol_ids":["McTemplateU0pqqZRZR"]}
+{"@id":"__imp_load_RoGetMatchingRestrictedErrorInfo","symbol_ids":["__imp_load_RoGetMatchingRestrictedErrorInfo"]}
+{"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$10","symbol_ids":["`CD3D12Device::CD3D12Device'::`1'::dtor$10"]}
 {"@id":"`CDXGIFactory::OnPrintScreen'::`1'::catch$8","symbol_ids":["`CDXGIFactory::OnPrintScreen'::`1'::catch$8"]}
-{"@id":"`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::catch$29","symbol_ids":["`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::catch$29"]}

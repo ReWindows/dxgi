@@ -1,12 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":24280,"/size":51,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAB@@@V?$Valid@$0IIHKAAAF@@@V?$Valid@$0IIHKAAAL@@@V?$Valid@$0IIHKAAAE@@@VNoOp@@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@@@VDXGIContractHrBase@@@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":101968,"/size":1740,"@id":"?BindToDwm@CDXGISwapChain@@IEAAJ_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":62496,"/size":186,"@id":"?GetDesc1@CDXGIAdapter@@UEAAJPEAUDXGI_ADAPTER_DESC1@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":425068,"/size":103,"@id":"?IsStereoEnabledInternal@StereoModuleData@@SA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":162480,"/size":16,"@id":"?Release@?$CComObject@VCDXGIAdapter@@@ATL@@WII@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":413692,"/size":392,"@id":"McTemplateU0pccPR2ppqqqqtxPR2pxc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":155572,"/size":12,"@id":"__imp_load_UnhookWindowsHookEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":166506,"/size":40,"@id":"`CDXGIAdapter::CheckInterfaceSupport'::`1'::catch$4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":361599,"/size":12,"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIFactory6>::SetPrivateDataHelper'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":164298,"/size":12,"@id":"`CDXGISwapChain::CPrepWin32Sentinel::PrepWin32AndReturnAddRefedOutput'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":164216,"/size":12,"@id":"`CMTUseCountedObject<CDXGISwapChainApplicationClass>::CreateInstance'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":337898,"/size":12,"@id":"`std::_Med3<SAdapterDesc * __ptr64>'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":66144,"/size":120,"@id":"??$_Insert_at@AEAU?$pair@$$CBU_LUID@@H@std@@PEAU?$_Tree_node@U?$pair@$$CBU_LUID@@H@std@@PEAX@2@@?$_Tree@V?$_Tmap_traits@U_LUID@@HU?$less@U_LUID@@@std@@V?$allocator@U?$pair@$$CBU_LUID@@H@std@@@3@$0A@@std@@@std@@IEAA?AV?$_Tree_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBU_LUID@@H@std@@@std@@@std@@@1@_NPEAU?$_Tree_node@U?$pair@$$CBU_LUID@@H@std@@PEAX@1@AEAU?$pair@$$CBU_LUID@@H@1@1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7844,"/size":50,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAB@@@V?$Valid@$0IIHKAAAF@@@V?$Valid@$0IIHKAAAL@@@V?$Valid@$0IIHKAAAE@@@VNoOp@@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@@@VDXGIContractHrBase@@@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38320,"/size":177,"@id":"?GetDesc1@CDXGIAdapter@@UEAAJPEAUDXGI_ADAPTER_DESC1@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":463116,"/size":1094,"@id":"?InitCommandList@CD3D12Device@@AEAAXIW4QueueType@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":430932,"/size":103,"@id":"?IsStereoEnabledInternal@StereoModuleData@@SA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":154800,"/size":16,"@id":"?Release@?$CComObject@VCDXGIAdapter@@@ATL@@WII@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":262400,"/size":156,"@id":"?WilFailFast@details@wil@@YAXAEBUFailureInfo@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":147956,"/size":18,"@id":"__imp_load_UnhookWindowsHookEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":348671,"/size":12,"@id":"`CLazyModule::DCompositionInfo::UpdateComposition'::`1'::dtor$7"}
+{"/cfg_edges":[],"/instructions":[],"/rva":159309,"/size":12,"@id":"`CMTUseCountedObject<CDXGISwapChainApplicationClass>::CreateInstance'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":355986,"/size":12,"@id":"`std::_Med3<SAdapterDesc * __ptr64>'::`1'::dtor$0"}

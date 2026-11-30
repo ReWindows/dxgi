@@ -1,9 +1,8 @@
-{"@id":"??1?$CComPtr@UIDXGISwapChain@@@ATL@@QEAA@XZ","symbol_ids":["??1?$CComPtr@UIDXGISwapChain@@@ATL@@QEAA@XZ"]}
 {"@id":"?GetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput6@@@@UEAAJAEBU_GUID@@PEAIPEAX@Z","symbol_ids":["?GetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput6@@@@UEAAJAEBU_GUID@@PEAIPEAX@Z"]}
 {"@id":"?IsGameConfigStoreApplication@@YA_NUDxgGameConfig@@@Z","symbol_ids":["?IsGameConfigStoreApplication@@YA_NUDxgGameConfig@@@Z"]}
 {"@id":"?SetPrivateDataInterface@CDXGIFactory@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z","symbol_ids":["?SetPrivateDataInterface@CDXGIFactory@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"]}
-{"@id":"?UCAddUse@?$CUseCountedObject@V?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@UEAAKXZ","symbol_ids":["?UCAddUse@?$CUseCountedObject@V?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@UEAAKXZ"]}
 {"@id":"DXGIGetDebugInterface1","symbol_ids":["DXGIGetDebugInterface1"]}
+{"@id":"`ATL::CComObject<CDXGIAdapter>::CreateInstance'::`1'::dtor$1","symbol_ids":["`ATL::CComObject<CDXGIAdapter>::CreateInstance'::`1'::dtor$1"]}
 {"@id":"`CAdjustEnumForHybrid<CDXGIFactoryWrapper>::AdjustEnumForHybrid'::`1'::dtor$1","symbol_ids":["`CAdjustEnumForHybrid<CDXGIFactoryWrapper>::AdjustEnumForHybrid'::`1'::dtor$1"]}
 {"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$5","symbol_ids":["`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$5"]}
 {"@id":"`CLazyModule::InsertSwapChain'::`1'::catch$0","symbol_ids":["`CLazyModule::InsertSwapChain'::`1'::catch$0"]}

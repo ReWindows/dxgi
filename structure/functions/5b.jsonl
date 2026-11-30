@@ -1,11 +1,7 @@
-{"@id":"??1NotificationRegistry@@QEAA@XZ","symbol_ids":["??1NotificationRegistry@@QEAA@XZ","??1StereoFactoryData@@QEAA@XZ"]}
+{"@id":"??1DCompositionInfo@CLazyModule@@QEAA@XZ","symbol_ids":["??1DCompositionInfo@CLazyModule@@QEAA@XZ"]}
+{"@id":"??1NotificationRegistry@@QEAA@XZ","symbol_ids":["??1NotificationRegistry@@QEAA@XZ","??1OcclusionFactoryData@@QEAA@XZ","??1StereoFactoryData@@QEAA@XZ"]}
 {"@id":"?FlipHybridPrimary@CDXGISwapChain@@AEAAJPEAUIDXGIResource@@IIPEAU_D3DKMT_PRESENT@@@Z","symbol_ids":["?FlipHybridPrimary@CDXGISwapChain@@AEAAJPEAUIDXGIResource@@IIPEAU_D3DKMT_PRESENT@@@Z"]}
 {"@id":"?ReCreateSwapchainBufferForProtection@CDXGISwapChain@@IEAAJPEAUIDXGIResource@@@Z","symbol_ids":["?ReCreateSwapchainBufferForProtection@CDXGISwapChain@@IEAAJPEAUIDXGIResource@@@Z"]}
 {"@id":"?_Delegate@CComObjectRootBase@ATL@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z","symbol_ids":["?_Delegate@CComObjectRootBase@ATL@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z"]}
 {"@id":"?_Tidy@?$_Func_class@_NPEAX_KPEAX_KIU_Nil@wistd@@U12@@wistd@@IEAAXXZ","symbol_ids":["?_Tidy@?$_Func_class@_NPEAX_KPEAX_KIU_Nil@wistd@@U12@@wistd@@IEAAXXZ"]}
-{"@id":"`CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList>::CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList>'::`1'::dtor$1","symbol_ids":["`CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList>::CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList>'::`1'::dtor$1"]}
-{"@id":"`CDXGIFactory::CreateSwapChainValidate'::`1'::dtor$3","symbol_ids":["`CDXGIFactory::CreateSwapChainValidate'::`1'::dtor$3"]}
 {"@id":"`CDXGIFactory::GetOutput'::`1'::dtor$0","symbol_ids":["`CDXGIFactory::GetOutput'::`1'::dtor$0"]}
-{"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIAdapter4>::SetPrivateDataHelper'::`1'::dtor$8","symbol_ids":["`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIAdapter4>::SetPrivateDataHelper'::`1'::dtor$8"]}
-{"@id":"`CDXGISwapChain::InitDirectFlip'::`1'::dtor$1","symbol_ids":["`CDXGISwapChain::InitDirectFlip'::`1'::dtor$1"]}
-{"@id":"`CDXGISwapChain::SetFullscreenState'::`1'::dtor$2","symbol_ids":["`CDXGISwapChain::SetFullscreenState'::`1'::dtor$2"]}

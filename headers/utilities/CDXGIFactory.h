@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 86 member(s).
+// Reconstructed from dxgi.dll by Windissect. 87 member(s).
 class CDXGIFactory {
 public:
     // Category: Method | Source: PDB Internal
@@ -65,8 +65,8 @@ public:
     // Symbol: ?CreateSwapChainForHwnd@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAUHWND__@@PEBUDXGI_SWAP_CHAIN_DESC1@@PEBUDXGI_SWAP_CHAIN_FULLSCREEN_DESC@@PEAUIDXGIOutput@@PEAPEAUIDXGISwapChain1@@@Z
     virtual long CreateSwapChainForHwnd(IUnknown *, HWND__*, DXGI_SWAP_CHAIN_DESC1const *, DXGI_SWAP_CHAIN_FULLSCREEN_DESC const *, IDXGIOutput *, IDXGISwapChain1* *);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?CreateSwapPoolInternal@CDXGIFactory@@UEAAJPEAUIUnknown@@PEBUDXGI_SWAP_POOL_DESC@@PEAPEAUIDXGISwapPool@@@Z
-    virtual long CreateSwapPoolInternal(IUnknown *, DXGI_SWAP_POOL_DESC const *, IDXGISwapPool * *);
+    // Symbol: ?CreateSwapPoolInternal@CDXGIFactory@@UEAAJPEAUIUnknown@@PEBXPEAPEAU2@@Z
+    virtual long CreateSwapPoolInternal(IUnknown *, void const *, IUnknown * *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?DumpObject@CDXGIFactory@@UEAAJPEAUIUnknown@@@Z
     virtual long DumpObject(IUnknown *);
@@ -173,6 +173,9 @@ public:
     // Symbol: ?QIFactory@CDXGIFactory@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z
     static long QIFactory(void *, _GUID const &, void * *, uint64_t);
     // Category: Method | Source: PDB Internal
+    // Symbol: ?RegisterAdaptersChangedEvent@CDXGIFactory@@UEAAJPEAXPEAK@Z
+    virtual long RegisterAdaptersChangedEvent(void *, unsigned long *);
+    // Category: Method | Source: PDB Internal
     // Symbol: ?RegisterOcclusionStatusEvent@CDXGIFactory@@UEAAJPEAXPEAK@Z
     virtual long RegisterOcclusionStatusEvent(void *, unsigned long *);
     // Category: Method | Source: PDB Internal
@@ -194,9 +197,6 @@ public:
     // Symbol: ?ReleaseLock@CDXGIFactory@@UEAAXXZ
     virtual void ReleaseLock();
     // Category: Method | Source: PDB Internal
-    // Symbol: ?RemoveAdapter@CDXGIFactory@@QEAAXPEAVCDXGIAdapter@@@Z
-    void RemoveAdapter(CDXGIAdapter *);
-    // Category: Method | Source: PDB Internal
     // Symbol: ?SampleAdapters@CDXGIFactory@@QEAAJXZ
     long SampleAdapters();
     // Category: Accessor | Source: PDB Internal
@@ -217,6 +217,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?TryCreateWatchdogThread@CDXGIFactory@@QEAAXXZ
     void TryCreateWatchdogThread();
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?UnregisterAdaptersChangedEvent@CDXGIFactory@@UEAAJK@Z
+    virtual long UnregisterAdaptersChangedEvent(unsigned long);
     // Category: Method | Source: PDB Internal
     // Symbol: ?UnregisterOcclusionStatus@CDXGIFactory@@UEAAXK@Z
     virtual void UnregisterOcclusionStatus(unsigned long);

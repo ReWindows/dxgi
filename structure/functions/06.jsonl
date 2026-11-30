@@ -1,4 +1,5 @@
 {"@id":"??$StretchScanline@$0FJ@$0BM@@@YAXPEAEII0II@Z","symbol_ids":["??$StretchScanline@$0FJ@$0BM@@@YAXPEAEII0II@Z","??$StretchScanline@$0FJ@$0BN@@@YAXPEAEII0II@Z"]}
+{"@id":"??0DCompositionSprite@CLazyModule@@QEAA@XZ","symbol_ids":["??0DCompositionSprite@CLazyModule@@QEAA@XZ","??0SPerNodeData@SPerQueueTypeData@CD3D12Device@@QEAA@XZ"]}
 {"@id":"??0ScopedD3D12InternalDeviceChildCreation@@QEAA@PEAUID3D12DebugDeviceInternal@@@Z","symbol_ids":["??0ScopedD3D12InternalDeviceChildCreation@@QEAA@PEAUID3D12DebugDeviceInternal@@@Z"]}
 {"@id":"?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WMA@EAAKXZ","symbol_ids":["?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WMA@EAAKXZ"]}
 {"@id":"?CreateFromValueInternal@SemaphoreValue@details_abi@wil@@AEAAJPEBG_N_K@Z","symbol_ids":["?CreateFromValueInternal@SemaphoreValue@details_abi@wil@@AEAAJPEBG_N_K@Z"]}
@@ -6,3 +7,4 @@
 {"@id":"?GetDesc@CDXGIOutputDuplication@@UEAAXPEAUDXGI_OUTDUPL_DESC@@@Z","symbol_ids":["?GetDesc@CDXGIOutputDuplication@@UEAAXPEAUDXGI_OUTDUPL_DESC@@@Z"]}
 {"@id":"?IsWARPOrRef@@YA_NPEAUHINSTANCE__@@@Z","symbol_ids":["?IsWARPOrRef@@YA_NPEAUHINSTANCE__@@@Z"]}
 {"@id":"__imp_load_CombineRgn","symbol_ids":["__imp_load_CombineRgn"]}
+{"@id":"`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$11","symbol_ids":["`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$11"]}

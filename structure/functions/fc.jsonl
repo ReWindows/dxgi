@@ -1,9 +1,9 @@
-{"@id":"??1?$CUseCountedObject@V?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@UEAA@XZ","symbol_ids":["??1?$CUseCountedObject@V?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@UEAA@XZ"]}
+{"@id":"??0?$CUseCountedObject@VCD3D12Resource@@@@QEAA@PEAXAEBUTConstructorArgs@CD3D12Resource@@PEAUILockOwner@@AEBU_GUID@@PEAPEAX@Z","symbol_ids":["??0?$CUseCountedObject@VCD3D12Resource@@@@QEAA@PEAXAEBUTConstructorArgs@CD3D12Resource@@PEAUILockOwner@@AEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"??1CETWEvent_IDXGIOutput_TakeOwnership@@QEAA@XZ","symbol_ids":["??1CETWEvent_IDXGIOutput_TakeOwnership@@QEAA@XZ"]}
+{"@id":"?CanCastTo@FtmBase@WRL@Microsoft@@IEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?CanCastTo@FtmBase@WRL@Microsoft@@IEAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?UCQueryInterface@CPublicUseCountWatcher@@UEAAJKAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?UCQueryInterface@CPublicUseCountWatcher@@UEAAJKAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?UpdateMaxMinRect@FullscreenPresentInfo@@QEAAX_NAEAUtagRECT@@AEBU2@@Z","symbol_ids":["?UpdateMaxMinRect@FullscreenPresentInfo@@QEAAX_NAEAUtagRECT@@AEBU2@@Z"]}
-{"@id":"?deallocate@?$_Wrap_alloc@V?$allocator@U?$_List_node@UNotificationRecord@NotificationRegistry@@PEAX@std@@@std@@@std@@QEAAXPEAU?$_List_node@UNotificationRecord@NotificationRegistry@@PEAX@2@_K@Z","symbol_ids":["?deallocate@?$_Wrap_alloc@V?$allocator@U?$_List_node@UNotificationRecord@NotificationRegistry@@PEAX@std@@@std@@@std@@QEAAXPEAU?$_List_node@UNotificationRecord@NotificationRegistry@@PEAX@2@_K@Z"]}
 {"@id":"`CDXGIAdapter::RegisterVideoMemoryBudgetChangeNotificationEvent'::`1'::dtor$0","symbol_ids":["`CDXGIAdapter::RegisterVideoMemoryBudgetChangeNotificationEvent'::`1'::dtor$0"]}
 {"@id":"`CDXGIIndirectSwapChain::AddBuffer'::`1'::catch$5","symbol_ids":["`CDXGIIndirectSwapChain::AddBuffer'::`1'::catch$5"]}
-{"@id":"`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::catch$30","symbol_ids":["`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::catch$30"]}
+{"@id":"`CUseCountedObject<CD3D12Fence>::CUseCountedObject<CD3D12Fence>'::`1'::dtor$0","symbol_ids":["`CUseCountedObject<CD3D12Fence>::CUseCountedObject<CD3D12Fence>'::`1'::dtor$0"]}
 {"@id":"`dynamic atexit destructor for 'std::_Error_objects<int>::_System_object''","symbol_ids":["`dynamic atexit destructor for 'std::_Error_objects<int>::_System_object''"]}

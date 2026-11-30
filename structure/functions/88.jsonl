@@ -4,7 +4,6 @@
 {"@id":"?message@_Generic_error_category@std@@UEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@2@H@Z","symbol_ids":["?message@_Generic_error_category@std@@UEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@2@H@Z"]}
 {"@id":"McTemplateU0pqqqqqq","symbol_ids":["McTemplateU0pqqqqqq"]}
 {"@id":"__DllMainCRTStartup$fin$8","symbol_ids":["__DllMainCRTStartup$fin$8"]}
-{"@id":"`ATL::CComObject<CDXGIOutput>::CreateInstance'::`1'::dtor$0","symbol_ids":["`ATL::CComObject<CDXGIOutput>::CreateInstance'::`1'::dtor$0"]}
-{"@id":"`CDXGIFactory::FinalConstruct'::`1'::catch$5","symbol_ids":["`CDXGIFactory::FinalConstruct'::`1'::catch$5"]}
+{"@id":"`CDXGIOutput::FindClosestMatchingModeImpl'::`1'::catch$23","symbol_ids":["`CDXGIOutput::FindClosestMatchingModeImpl'::`1'::catch$23"]}
 {"@id":"`CMTUseCountedObject<CDXGIIndirectSwapChain>::CMTUseCountedObject<CDXGIIndirectSwapChain>'::`1'::dtor$1","symbol_ids":["`CMTUseCountedObject<CDXGIIndirectSwapChain>::CMTUseCountedObject<CDXGIIndirectSwapChain>'::`1'::dtor$1"]}
 {"@id":"`std::basic_string<char,std::char_traits<char>,std::allocator<char> >::_Copy'::`1'::catch$1","symbol_ids":["`std::basic_string<char,std::char_traits<char>,std::allocator<char> >::_Copy'::`1'::catch$1"]}

@@ -1,3 +1,4 @@
+{"@id":"??$_Buynode@U?$pair@U_LUID@@H@std@@@?$_Tree_buy@U?$pair@$$CBU_LUID@@H@std@@V?$allocator@U?$pair@$$CBU_LUID@@H@std@@@2@@std@@QEAAPEAU?$_Tree_node@U?$pair@$$CBU_LUID@@H@std@@PEAX@1@$$QEAU?$pair@U_LUID@@H@1@@Z","symbol_ids":["??$_Buynode@U?$pair@U_LUID@@H@std@@@?$_Tree_buy@U?$pair@$$CBU_LUID@@H@std@@V?$allocator@U?$pair@$$CBU_LUID@@H@std@@@2@@std@@QEAAPEAU?$_Tree_node@U?$pair@$$CBU_LUID@@H@std@@PEAX@1@$$QEAU?$pair@U_LUID@@H@1@@Z"]}
 {"@id":"??$_Sort_heap@PEAUCDXGIEnumeratedMode@@U?$less@VCDXGIModeDesc@@@std@@@std@@YAXPEAUCDXGIEnumeratedMode@@0U?$less@VCDXGIModeDesc@@@0@@Z","symbol_ids":["??$_Sort_heap@PEAUCDXGIEnumeratedMode@@U?$less@VCDXGIModeDesc@@@std@@@std@@YAXPEAUCDXGIEnumeratedMode@@0U?$less@VCDXGIModeDesc@@@0@@Z"]}
 {"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0MAAAAAAN@@@V?$Valid@$0MAAAACLG@@@V?$Valid@$0MAAAACCF@@@V?$Valid@$0MAAAAALL@@@VNoOp@@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@@@@@YAII@Z","symbol_ids":["??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0MAAAAAAN@@@V?$Valid@$0MAAAACLG@@@V?$Valid@$0MAAAACCF@@@V?$Valid@$0MAAAAALL@@@VNoOp@@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@@@@@YAII@Z"]}
 {"@id":"??1?$unique_usecntptr@UIDXGIFenceInternal@@@@QEAA@XZ","symbol_ids":["??1?$unique_usecntptr@UIDXGIFenceInternal@@@@QEAA@XZ"]}
@@ -11,6 +12,6 @@
 {"@id":"?ReleaseUseBuffer@CDXGISwapChain@@KAXPEAUIUnknown@@@Z","symbol_ids":["?ReleaseUseBuffer@CDXGISwapChain@@KAXPEAUIUnknown@@@Z"]}
 {"@id":"?Unregister@NotificationRegistry@@QEAAJK@Z","symbol_ids":["?Unregister@NotificationRegistry@@QEAAJK@Z"]}
 {"@id":"McTemplateU0pqqqqqqqq","symbol_ids":["McTemplateU0pqqqqqqqq"]}
-{"@id":"`CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList>::InitCommandList'::`1'::dtor$3","symbol_ids":["`CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList>::InitCommandList'::`1'::dtor$3"]}
+{"@id":"McTemplateU0ptpppuq","symbol_ids":["McTemplateU0ptpppuq"]}
+{"@id":"QueryUserGPUPreferenceForCurrentProcess","symbol_ids":["QueryUserGPUPreferenceForCurrentProcess"]}
 {"@id":"`CDXGISwapChain::FinalRelease'::`1'::dtor$0","symbol_ids":["`CDXGISwapChain::FinalRelease'::`1'::dtor$0"]}
-{"@id":"`CFlipPresentToDWM<CDXGISwapChainWrapper>::FlipPresentCore'::`1'::dtor$0","symbol_ids":["`CFlipPresentToDWM<CDXGISwapChainWrapper>::FlipPresentCore'::`1'::dtor$0"]}

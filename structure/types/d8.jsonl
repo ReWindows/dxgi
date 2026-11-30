@@ -1,1 +1,0 @@
-{"@id":"CDXGIIUnknownNotifier<void, class CDXGIOutput>","confidence":"certain","evidence_symbol":"?New@?$CDXGIIUnknownNotifier@XVCDXGIOutput@@@@SAPEAV1@PEAXPEAVCDXGIOutput@@P6AX10@Z@Z","identity":"vftable","kind":"allocation-size-evidence","name":"CDXGIIUnknownNotifier<void, class CDXGIOutput>","size":40,"source":"pe-allocation-vftable-dataflow"}

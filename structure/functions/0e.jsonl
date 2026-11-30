@@ -5,4 +5,4 @@
 {"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WKI@EAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WKI@EAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$1","symbol_ids":["`CDXGIFactory::CDXGIFactory'::`1'::dtor$1"]}
 {"@id":"`CDXGIFactory::CreateSwapChainForHwndImpl'::`1'::dtor$4","symbol_ids":["`CDXGIFactory::CreateSwapChainForHwndImpl'::`1'::dtor$4"]}
-{"@id":"`CDXGIFactory::CreateSwapChainImpl'::`1'::dtor$0","symbol_ids":["`CDXGIFactory::CreateSwapChainImpl'::`1'::dtor$0"]}
+{"@id":"`CDXGIFactory::CreateSwapChainImpl'::`1'::dtor$0","symbol_ids":["`CDXGIFactory::CreateSwapChainImpl'::`1'::dtor$0","`CDXGIFactory::CreateSwapChainValidate'::`1'::dtor$1","`CDXGIOutput::CheckOverlaySupport'::`1'::dtor$1","`CDXGIOutput::GetMultiplaneOverlayCapsInternal'::`1'::dtor$0","`CDXGIOutput::SetDisplaySurfaceInternal'::`1'::dtor$2","`CDXGISwapChain::InitializeSwapChainState'::`1'::dtor$0"]}

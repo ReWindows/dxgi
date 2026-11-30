@@ -1,3 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":419808,"/size":128,"@id":"?GetDesc@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAJPEAUIDXGIResource@@PEAUDXGI_SURFACE_DESC@@PEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":155897,"/size":133,"@id":"__imp_load_OpenClipboard"}
-{"/cfg_edges":[],"/instructions":[],"/rva":274790,"/size":43,"@id":"`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC1>'::`1'::catch$8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":467744,"/size":304,"@id":"?QueryInterface@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":155904,"/size":12,"@id":"?SetPrivateDataInterface@CD3D12Resource@@W7EAAJAEBU_GUID@@PEBUIUnknown@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":148383,"/size":139,"@id":"__imp_load_OpenClipboard"}

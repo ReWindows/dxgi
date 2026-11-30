@@ -3,6 +3,8 @@
 {"@id":"?CheckOcclusion@CDXGIFactory@@SAJPEAUHWND__@@0PEA_N1@Z","symbol_ids":["?CheckOcclusion@CDXGIFactory@@SAJPEAUHWND__@@0PEA_N1@Z"]}
 {"@id":"?GetFrameStatisticsPartner@CDXGISwapChain@@UEAAJPEAUDXGI_FRAME_STATISTICS_PARTNER@@@Z","symbol_ids":["?GetFrameStatisticsPartner@CDXGISwapChain@@UEAAJPEAUDXGI_FRAME_STATISTICS_PARTNER@@@Z"]}
 {"@id":"?PrepUser@CPrepWin32Sentinel@CDXGISwapChain@@AEAAJAEBUDXGI_OUTPUT_DESC@@PEBVCDXGIModeDesc@@@Z","symbol_ids":["?PrepUser@CPrepWin32Sentinel@CDXGISwapChain@@AEAAJAEBUDXGI_OUTPUT_DESC@@PEBVCDXGIModeDesc@@@Z","CDXGISwapChain::CPrepWin32Sentinel::PrepUser"]}
+{"@id":"?QueryUserGPUPreferenceForCurrentProcessImpl@@YA?AW4GENERAL_GPU_PREFERENCE@@P6AXJPEBD0H@Z@Z","symbol_ids":["?QueryUserGPUPreferenceForCurrentProcessImpl@@YA?AW4GENERAL_GPU_PREFERENCE@@P6AXJPEBD0H@Z@Z"]}
+{"@id":"GetValidGpuPreference","symbol_ids":["GetValidGpuPreference"]}
 {"@id":"IsShell_IsLockedPresent","symbol_ids":["IsShell_IsLockedPresent"]}
 {"@id":"__DllMainCRTStartup$filt$5","symbol_ids":["__DllMainCRTStartup$filt$5"]}
 {"@id":"`CDXGIIndirectSwapChain::Create'::`1'::dtor$0","symbol_ids":["`CDXGIIndirectSwapChain::Create'::`1'::dtor$0"]}

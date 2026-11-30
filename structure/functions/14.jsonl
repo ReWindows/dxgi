@@ -1,13 +1,13 @@
 {"@id":"??$EqualDMF@$03@@YA_NAEBUCDXGIEnumeratedMode@@0@Z","symbol_ids":["??$EqualDMF@$03@@YA_NAEBUCDXGIEnumeratedMode@@0@Z"]}
 {"@id":"??0length_error@std@@QEAA@AEBV01@@Z","symbol_ids":["??0length_error@std@@QEAA@AEBV01@@Z","??0logic_error@std@@QEAA@AEBV01@@Z","??0out_of_range@std@@QEAA@AEBV01@@Z"]}
 {"@id":"??1CDXGILightweightDevice@@IEAA@XZ","symbol_ids":["??1CDXGILightweightDevice@@IEAA@XZ"]}
-{"@id":"?CloseAndSubmitCommandList@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@AEAAXIW4QueueType@1@@Z","symbol_ids":["?CloseAndSubmitCommandList@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@AEAAXIW4QueueType@1@@Z"]}
 {"@id":"?GetBackBufferImplicitRotationCount@CDXGISwapChainDWMLegacy@@UEAAIXZ","symbol_ids":["?GetBackBufferImplicitRotationCount@CDXGISwapChainDWMLegacy@@UEAAIXZ"]}
 {"@id":"?GetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter4@@@@UEAAJAEBU_GUID@@PEAIPEAX@Z","symbol_ids":["?GetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter4@@@@UEAAJAEBU_GUID@@PEAIPEAX@Z","CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIAdapter4>::GetPrivateData"]}
 {"@id":"?GetPrivateData@CDXGISwapChain@@UEAAJAEBU_GUID@@PEAIPEAX@Z","symbol_ids":["?GetPrivateData@CDXGISwapChain@@UEAAJAEBU_GUID@@PEAIPEAX@Z"]}
 {"@id":"?ReportFailure_GetLastError@details@wil@@YAKPEAXIPEBD110W4FailureType@2@@Z","symbol_ids":["?ReportFailure_GetLastError@details@wil@@YAKPEAXIPEBD110W4FailureType@2@@Z"]}
 {"@id":"IsGetClientRectPresent","symbol_ids":["IsGetClientRectPresent","IsIsWindowPresent"]}
 {"@id":"__imp_load_IsRectEmpty","symbol_ids":["__imp_load_IsRectEmpty"]}
+{"@id":"`CD3D12Device::CreateSurfaceInternalExtended'::`1'::dtor$0","symbol_ids":["`CD3D12Device::CreateSurfaceInternalExtended'::`1'::dtor$0"]}
 {"@id":"`CDXGIOutput::ModifyGammaControl'::`1'::catch$1","symbol_ids":["`CDXGIOutput::ModifyGammaControl'::`1'::catch$1"]}
 {"@id":"`CDXGISwapChain::InitializeSwapChainBuffers'::`1'::dtor$0","symbol_ids":["`CDXGISwapChain::InitializeSwapChainBuffers'::`1'::dtor$0","`CDXGISwapChain::MakeWindowAssociation'::`1'::dtor$0"]}
 {"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGIIndirectSwapChain>::SetPrivateDataHelper'::`1'::dtor$1","symbol_ids":["`CDXGIUseCountedObjectImpl<ILockOwner,IDXGIIndirectSwapChain>::SetPrivateDataHelper'::`1'::dtor$1"]}

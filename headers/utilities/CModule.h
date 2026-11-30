@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 15 member(s).
+// Reconstructed from dxgi.dll by Windissect. 14 member(s).
 class CModule {
 public:
     // Category: Method | Source: PDB Internal
@@ -16,9 +16,6 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetUsersAppGPUPreference@CModule@@SA?AW4DXGI_GPU_PREFERENCE@@XZ
     static int GetUsersAppGPUPreference();
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?InsertFactory@CModule@@QEAAXPEAVCDXGIFactory@@@Z
-    void InsertFactory(CDXGIFactory *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?MaximizedWindowedModeFullscreenEnabled@CModule@@QEBA_NAEBUSAdapterDesc@@_N@Z
     bool MaximizedWindowedModeFullscreenEnabled(SAdapterDesc const &, bool) const;

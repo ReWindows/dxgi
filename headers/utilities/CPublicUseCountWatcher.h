@@ -19,7 +19,7 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?UCBreakCyclicReferences@CPublicUseCountWatcher@@UEAAXXZ
     virtual void UCBreakCyclicReferences();
-    // Category: Method | Source: PE Export
+    // Category: Method | Source: PDB Internal
     // Symbol: ?UCDestroy@CPublicUseCountWatcher@@UEAAXXZ
     virtual void UCDestroy();
     // Category: Method | Source: PDB Internal

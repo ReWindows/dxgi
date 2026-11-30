@@ -29,14 +29,11 @@ public:
     // Symbol: ?LogDXGI2FactoryCreateAttempt@CDXGITelemetryHelper@@QEAAXI@Z
     void LogDXGI2FactoryCreateAttempt(unsigned int);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?LogDeviceRemovalSupportStatus@CDXGITelemetryHelper@@QEAAX_NJ@Z
-    void LogDeviceRemovalSupportStatus(bool, long);
-    // Category: Method | Source: PDB Internal
     // Symbol: ?LogFullscreenPresentInfo@CDXGITelemetryHelper@@QEAAXU_LUID@@AEBUFullscreenPresentInfo@@@Z
     void LogFullscreenPresentInfo(_LUID, FullscreenPresentInfo const &);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?LogGpuPreferenceInfo@CDXGITelemetryHelper@@QEAAXPEAVCDXGIAdapter@@W4DXGI_GPU_PREFERENCE@@W4DXGI_GPU_PREFERENCE_DECIDING_FACTOR@@@Z
-    void LogGpuPreferenceInfo(CDXGIAdapter *, int, int);
+    // Symbol: ?LogGpuPreferenceInfo@CDXGITelemetryHelper@@QEAAXAEBUEnumAdapterByGpuPreferenceInfo@@@Z
+    void LogGpuPreferenceInfo(EnumAdapterByGpuPreferenceInfo const &);
     // Category: Method | Source: PDB Internal
     // Symbol: ?LogMultiSwapChainPresentEvent@CDXGITelemetryHelper@@QEAAXXZ
     void LogMultiSwapChainPresentEvent();
@@ -55,6 +52,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?LogSwapChainStatus@CDXGITelemetryHelper@@QEAAXAEBUSwapChainStatus@1@@Z
     void LogSwapChainStatus(WindissectOpaque const &);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?LogTakeOwnershipCall@CDXGITelemetryHelper@@QEAAXXZ
+    void LogTakeOwnershipCall();
     // Category: Method | Source: PDB Internal
     // Symbol: ?Register@CDXGITelemetryHelper@@UEAAJXZ
     virtual long Register();

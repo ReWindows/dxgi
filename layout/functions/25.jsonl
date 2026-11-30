@@ -1,14 +1,14 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":442648,"/size":200,"@id":"??$_Adjust_heap@PEAU?$pair@PEBUSAdapterDesc@@I@std@@_JU12@VAdapterPerfSorter@@@std@@YAXPEAU?$pair@PEBUSAdapterDesc@@I@0@_J1$$QEAU10@VAdapterPerfSorter@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34936,"/size":40,"@id":"??$_Uninit_fill_n@PEAV?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@std@@_KV12@U?$_Wrap_alloc@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@std@@@std@@@2@V12@@std@@YAXPEAV?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@0@_KPEBV10@AEAU?$_Wrap_alloc@U?$_Wrap_alloc@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@std@@@std@@@std@@@0@0U_Nonscalar_ptr_iterator_tag@0@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":243964,"/size":44,"@id":"??1?$vector@PEAVCDXGIFactory@@V?$allocator@PEAVCDXGIFactory@@@std@@@std@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40888,"/size":109,"@id":"??1CAtlWinModule@ATL@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":367800,"/size":412,"@id":"?AcquireNextIndirectBuffer@CDXGISwapChain@@AEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":20064,"/size":32,"@id":"?AutomaticUnsychronizedFlips@CDXGISwapChain@@IEBA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":332656,"/size":180,"@id":"?_Reallocate@?$vector@GV?$allocator@G@std@@@std@@IEAAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":153225,"/size":12,"@id":"__imp_load_DisplayConfigGetDeviceInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":157624,"/size":12,"@id":"__imp_load_SetPropW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":291219,"/size":16,"@id":"`CClosestMMHelper::CClosestMMHelper'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":416545,"/size":16,"@id":"`CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList>::CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList>'::`1'::dtor$6"}
-{"/cfg_edges":[],"/instructions":[],"/rva":168091,"/size":110,"@id":"`CDXGIFactory::CreateSoftwareAdapter'::`1'::catch$5"}
-{"/cfg_edges":[],"/instructions":[],"/rva":165549,"/size":27,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGISwapChain4>::SetPrivateDataHelper'::`1'::catch$15"}
-{"/cfg_edges":[],"/instructions":[],"/rva":324673,"/size":32,"@id":"`std::_Tree<std::_Tmap_traits<_LUID,bool,std::less<_LUID>,std::allocator<std::pair<_LUID const ,bool> >,0> >::_Insert_nohint<std::pair<_LUID const ,bool> & __ptr64,std::_Tree_node<std::pair<_LUID const ,bool>,void * __ptr64> * __ptr64>'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":449204,"/size":208,"@id":"??$_Adjust_heap@PEAU?$pair@PEBUSAdapterDesc@@I@std@@_JU12@VAdapterPerfSorter@@@std@@YAXPEAU?$pair@PEBUSAdapterDesc@@I@0@_J1$$QEAU10@VAdapterPerfSorter@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36936,"/size":48,"@id":"??$_Uninit_fill_n@PEAV?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@std@@_KV12@U?$_Wrap_alloc@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@std@@@std@@@2@V12@@std@@YAXPEAV?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@0@_KPEBV10@AEAU?$_Wrap_alloc@U?$_Wrap_alloc@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@std@@@std@@@std@@@0@0U_Nonscalar_ptr_iterator_tag@0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":125548,"/size":48,"@id":"??1?$vector@PEAVCDXGIFactory@@V?$allocator@PEAVCDXGIFactory@@@std@@@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44228,"/size":109,"@id":"??1CAtlWinModule@ATL@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":384588,"/size":420,"@id":"?AcquireNextIndirectBuffer@CDXGISwapChain@@AEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15520,"/size":32,"@id":"?AutomaticUnsychronizedFlips@CDXGISwapChain@@IEBA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42328,"/size":40,"@id":"?KMTGpuPreferenceToDXGIGpuPreference@@YA?AW4GENERAL_GPU_PREFERENCE@@W4_D3DKMT_GPU_PREFERENCE_QUERY_STATE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":350752,"/size":179,"@id":"?_Reallocate@?$vector@GV?$allocator@G@std@@@std@@IEAAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":145359,"/size":18,"@id":"__imp_load_DisplayConfigGetDeviceInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":150780,"/size":18,"@id":"__imp_load_SetPropW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":300774,"/size":16,"@id":"`CClosestMMHelper::CClosestMMHelper'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":159078,"/size":110,"@id":"`CDXGIFactory::CreateSoftwareAdapter'::`1'::catch$5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":369814,"/size":43,"@id":"`CDXGIFactory::DumpProducer'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":337053,"/size":32,"@id":"`std::_Tree<std::_Tmap_traits<_LUID,bool,std::less<_LUID>,std::allocator<std::pair<_LUID const ,bool> >,0> >::_Insert_nohint<std::pair<_LUID const ,bool> & __ptr64,std::_Tree_node<std::pair<_LUID const ,bool>,void * __ptr64> * __ptr64>'::`1'::catch$0"}

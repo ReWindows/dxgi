@@ -13,7 +13,7 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?Map@CSourceBitsDIBSection@@UEAAXIPEAUDXGI_MAPPED_RECT@@@Z
     virtual void Map(unsigned int, DXGI_MAPPED_RECT *);
-    // Category: Method | Source: PE Export
+    // Category: Method | Source: PDB Internal
     // Symbol: ?Unmap@CSourceBitsDIBSection@@UEAAXXZ
     virtual void Unmap();
 };

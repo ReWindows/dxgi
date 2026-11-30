@@ -10,7 +10,7 @@ public:
     // Category: Ctor | Source: PDB Internal
     // Symbol: ??0CDXGIModeDesc@@QEAA@AEBU_devicemodeW@@@Z
     CDXGIModeDesc(_devicemodeW const &);
-    // Category: Dtor | Source: PE Export
+    // Category: Dtor | Source: PDB Internal
     // Symbol: ??1CDXGIModeDesc@@QEAA@XZ
     ~CDXGIModeDesc();
 };

@@ -1,8 +1,11 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 9 member(s).
+// Reconstructed from dxgi.dll by Windissect. 10 member(s).
 class CLazyModule {
+public:
+    class DCompositionInfo;
+    class DCompositionSprite;
 public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?BlitOcclusionWarn@CLazyModule@@QEAAXPEAVCDXGIFactory@@@Z
@@ -19,6 +22,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?InsertSwapChain@CLazyModule@@QEAAJPEAVCDXGISwapChain@@@Z
     long InsertSwapChain(CDXGISwapChain *);
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?IsWinComp@CLazyModule@@QEAA_NPEAUIUnknown@@@Z
+    bool IsWinComp(IUnknown *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?RemoveGlobalDCompositionInfo@CLazyModule@@QEAAXPEAUHWND__@@PEAUIUnknown@@_N@Z
     void RemoveGlobalDCompositionInfo(HWND__*, IUnknown *, bool);

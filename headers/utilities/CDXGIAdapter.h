@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 25 member(s).
+// Reconstructed from dxgi.dll by Windissect. 26 member(s).
 class CDXGIAdapter {
 public:
     // Category: Method | Source: PDB Internal
@@ -19,6 +19,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?EnumOutputs2@CDXGIAdapter@@UEAAJIIPEAPEAUIDXGIOutput@@@Z
     virtual long EnumOutputs2(unsigned int, unsigned int, IDXGIOutput * *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?FinalRelease@CDXGIAdapter@@QEAAXXZ
+    void FinalRelease();
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetAdapterRole@CDXGIAdapter@@UEAA?AW4DXGI_INTERNAL_ADAPTER_ROLES@@XZ
     virtual int GetAdapterRole();

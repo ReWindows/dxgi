@@ -1,6 +1,6 @@
-{"@id":"?CheckCompositionColorSpaceSupport@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAXW4DXGI_FORMAT@@W4DXGI_COLOR_SPACE_TYPE@@01PEAH@Z","symbol_ids":["?CheckCompositionColorSpaceSupport@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAXW4DXGI_FORMAT@@W4DXGI_COLOR_SPACE_TYPE@@01PEAH@Z"]}
 {"@id":"?GetMaximumFrameLatency@CDXGISwapChain@@UEAAJPEAI@Z","symbol_ids":["?GetMaximumFrameLatency@CDXGISwapChain@@UEAAJPEAI@Z","CDXGISwapChain::GetMaximumFrameLatency"]}
 {"@id":"?IsYUVSwapChain@CDXGISwapChain@@QEBA_NXZ","symbol_ids":["?IsYUVSwapChain@CDXGISwapChain@@QEBA_NXZ"]}
+{"@id":"?Release@?$CUseCountedObject@VCD3D12Fence@@@@UEAAKXZ","symbol_ids":["?Release@?$CUseCountedObject@VCD3D12Fence@@@@UEAAKXZ"]}
 {"@id":"__imp_load_GetDisplayConfigBufferSizes","symbol_ids":["__imp_load_GetDisplayConfigBufferSizes"]}
 {"@id":"`CDXGIFactory::CreateIndirectSwapChainImpl'::`1'::dtor$0","symbol_ids":["`CDXGIFactory::CreateIndirectSwapChainImpl'::`1'::dtor$0"]}
 {"@id":"`dynamic initializer for 'ProxyWindowClass''","symbol_ids":["`dynamic initializer for 'ProxyWindowClass''"]}

@@ -1,6 +1,7 @@
 {"@id":"??1length_error@std@@UEAA@XZ","symbol_ids":["??1length_error@std@@UEAA@XZ","??1out_of_range@std@@UEAA@XZ"]}
 {"@id":"?ConvertToKMT@CDXGISwapChain@@SAXPEBUDXGI_MULTIPLANE_OVERLAY_ATTRIBUTES@@PEAU_D3DKMT_MULTIPLANE_OVERLAY_ATTRIBUTES3@@@Z","symbol_ids":["?ConvertToKMT@CDXGISwapChain@@SAXPEBUDXGI_MULTIPLANE_OVERLAY_ATTRIBUTES@@PEAU_D3DKMT_MULTIPLANE_OVERLAY_ATTRIBUTES3@@@Z"]}
 {"@id":"?CreateFullscreenProxy@CDXGISwapChain@@IEAAXPEBI@Z","symbol_ids":["?CreateFullscreenProxy@CDXGISwapChain@@IEAAXPEBI@Z"]}
+{"@id":"?CreateSurfaceInternalExtended@CD3D12Device@@QEAAJPEAUIDXGISwapChainInternal@@PEAUIUseCounted2@@PEBUDXGI_SURFACE_DESC@@IIIIPEAXPEBIPEAPEAUIDXGIResource@@@Z","symbol_ids":["?CreateSurfaceInternalExtended@CD3D12Device@@QEAAJPEAUIDXGISwapChainInternal@@PEAUIUseCounted2@@PEBUDXGI_SURFACE_DESC@@IIIIPEAXPEBIPEAPEAUIDXGIResource@@@Z"]}
 {"@id":"?GetBackgroundColor@CDXGISwapChain@@UEAAJPEAU_D3DCOLORVALUE@@@Z","symbol_ids":["?GetBackgroundColor@CDXGISwapChain@@UEAAJPEAU_D3DCOLORVALUE@@@Z"]}
 {"@id":"?GetUMDDeviceSize@CDXGIBaseAdapter@@UEAA_KIII@Z","symbol_ids":["?GetUMDDeviceSize@CDXGIBaseAdapter@@UEAA_KIII@Z"]}
 {"@id":"?QueryInterface@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@WJA@EAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@WJA@EAAJAEBU_GUID@@PEAPEAX@Z"]}
@@ -8,8 +9,10 @@
 {"@id":"?UCReleaseUse@CPublicUseCountWatcher@@UEAAKXZ","symbol_ids":["?UCReleaseUse@CPublicUseCountWatcher@@UEAAKXZ"]}
 {"@id":"?Unlock@ObjectLock@CDXGISwapChain@@QEAAXXZ","symbol_ids":["?Unlock@ObjectLock@CDXGISwapChain@@QEAAXXZ","CDXGISwapChain::ObjectLock::Unlock"]}
 {"@id":"?_Reallocate@?$vector@PEAUIDXGIResource@@V?$allocator@PEAUIDXGIResource@@@std@@@std@@IEAAX_K@Z","symbol_ids":["?_Reallocate@?$vector@PEAUIDXGIResource@@V?$allocator@PEAUIDXGIResource@@@std@@@std@@IEAAX_K@Z","?_Reallocate@?$vector@PEAVCDXGIFactory@@V?$allocator@PEAVCDXGIFactory@@@std@@@std@@IEAAX_K@Z","?_Reallocate@?$vector@PEAVCDXGISwapChain@@V?$allocator@PEAVCDXGISwapChain@@@std@@@std@@IEAAX_K@Z","?_Reallocate@?$vector@PEAXV?$allocator@PEAX@std@@@std@@IEAAX_K@Z","?_Reallocate@?$vector@_KV?$allocator@_K@std@@@std@@IEAAX_K@Z"]}
+{"@id":"McGenEventWrite","symbol_ids":["McGenEventWrite"]}
 {"@id":"__imp_load_IntersectRect","symbol_ids":["__imp_load_IntersectRect"]}
 {"@id":"__imp_load_SetWindowPos","symbol_ids":["__imp_load_SetWindowPos"]}
+{"@id":"`CD3D12Device::CreateFence'::`1'::dtor$0","symbol_ids":["`CD3D12Device::CreateFence'::`1'::dtor$0"]}
 {"@id":"`CDXGISwapChain::PresentImpl'::`1'::dtor$3","symbol_ids":["`CDXGISwapChain::PresentImpl'::`1'::dtor$3"]}
 {"@id":"``eh vector constructor iterator''::`1'::fin$0","symbol_ids":["``eh vector constructor iterator''::`1'::fin$0"]}
 {"@id":"`std::_List_alloc<0,std::_List_base_types<NotificationRegistry::NotificationRecord,std::allocator<NotificationRegistry::NotificationRecord> > >::_Buynode0'::`1'::catch$0","symbol_ids":["`std::_List_alloc<0,std::_List_base_types<NotificationRegistry::NotificationRecord,std::allocator<NotificationRegistry::NotificationRecord> > >::_Buynode0'::`1'::catch$0"]}
