@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":589660,"/size":72,"@id":"??$_Uninitialized_value_construct_n@V?$allocator@V?$CComPtr@UID3D12DescriptorHeap@@@ATL@@@std@@@std@@YAPEAV?$CComPtr@UID3D12DescriptorHeap@@@ATL@@PEAV12@_KAEAV?$allocator@V?$CComPtr@UID3D12DescriptorHeap@@@ATL@@@0@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":443452,"/size":60,"@id":"??0?$CComPtrBase@UIDXGILightweightDevice@@@ATL@@IEAA@PEAUIDXGILightweightDevice@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":421092,"/size":32,"@id":"??1?$unique_ptr@UIDXGIFenceInternal@@U?$unique_usecntptr_deleter@UIDXGIFenceInternal@@@@@std@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":368608,"/size":193,"@id":"?CreateInstance@?$CComObject@VCDXGIOutputDuplication@@@ATL@@SAJPEAPEAV12@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":519444,"/size":264,"@id":"?LogCreateSwapChainForCoreWindowEvent@CDXGITelemetryHelper@@QEAAXPEAVCDXGIAdapter@@PEAUIUnknown@@PEBUDXGI_SWAP_CHAIN_DESC1@@PEAPEAUIDXGISwapChain1@@J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":589580,"/size":72,"@id":"??$_Uninitialized_value_construct_n@V?$allocator@V?$CComPtr@UID3D12DescriptorHeap@@@ATL@@@std@@@std@@YAPEAV?$CComPtr@UID3D12DescriptorHeap@@@ATL@@PEAV12@_KAEAV?$allocator@V?$CComPtr@UID3D12DescriptorHeap@@@ATL@@@0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":443372,"/size":60,"@id":"??0?$CComPtrBase@UIDXGILightweightDevice@@@ATL@@IEAA@PEAUIDXGILightweightDevice@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":421012,"/size":32,"@id":"??1?$unique_ptr@UIDXGIFenceInternal@@U?$unique_usecntptr_deleter@UIDXGIFenceInternal@@@@@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":368528,"/size":193,"@id":"?CreateInstance@?$CComObject@VCDXGIOutputDuplication@@@ATL@@SAJPEAPEAV12@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":519364,"/size":264,"@id":"?LogCreateSwapChainForCoreWindowEvent@CDXGITelemetryHelper@@QEAAXPEAVCDXGIAdapter@@PEAUIUnknown@@PEBUDXGI_SWAP_CHAIN_DESC1@@PEAPEAUIDXGISwapChain1@@J@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":164852,"/size":84,"@id":"IsDwmpDxgiIsThreadDesktopCompositedPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":572380,"/size":304,"@id":"SdbpGetSystemSdbFilePath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":196400,"/size":12,"@id":"`CDXGIFactory::EnumAdapterImpl'::`1'::dtor$9"}
-{"/cfg_edges":[],"/instructions":[],"/rva":490766,"/size":12,"@id":"`CDXGISwapChain::WaitForFenceOnCPU'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":572300,"/size":304,"@id":"SdbpGetSystemSdbFilePath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196320,"/size":12,"@id":"`CDXGIFactory::EnumAdapterImpl'::`1'::dtor$9"}
+{"/cfg_edges":[],"/instructions":[],"/rva":490686,"/size":12,"@id":"`CDXGISwapChain::WaitForFenceOnCPU'::`1'::dtor$0"}

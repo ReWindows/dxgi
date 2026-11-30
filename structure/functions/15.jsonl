@@ -9,7 +9,6 @@
 {"@id":"?IsPowerSettingsForcingPowerSavingGpuPreference@CDXGIFactory@@SA_NXZ","symbol_ids":["?IsPowerSettingsForcingPowerSavingGpuPreference@CDXGIFactory@@SA_NXZ"]}
 {"@id":"?ValidateGetDisplaySurfaceDataDest@CD3D12Device@@UEAAJPEAUIDXGIDebugProducer@@W4DXGI_GETDISPLAYSURFACEDATA_VERSION@@PEAUIDXGIResource@@@Z","symbol_ids":["?ValidateGetDisplaySurfaceDataDest@CD3D12Device@@UEAAJPEAUIDXGIDebugProducer@@W4DXGI_GETDISPLAYSURFACEDATA_VERSION@@PEAUIDXGIResource@@@Z"]}
 {"@id":"?_Tidy@?$_Func_class@X$$V@std@@IEAAXXZ","symbol_ids":["?_Tidy@?$_Func_class@X$$V@std@@IEAAXXZ"]}
-{"@id":"Feature_396081465__private_IsEnabledDeviceUsage","symbol_ids":["Feature_396081465__private_IsEnabledDeviceUsage"]}
 {"@id":"RtlUnicodeStringValidateWorker","symbol_ids":["RtlUnicodeStringValidateWorker"]}
 {"@id":"SdbpCheckMatchingTextEntry","symbol_ids":["SdbpCheckMatchingTextEntry"]}
 {"@id":"__imp_load_EqualRgn","symbol_ids":["__imp_load_EqualRgn"]}

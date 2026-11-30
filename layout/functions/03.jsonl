@@ -1,19 +1,19 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":347744,"/size":140,"@id":"??$StretchScanline@$0FJ@$09@@YAXPEAEII0II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":347664,"/size":140,"@id":"??$StretchScanline@$0FJ@$09@@YAXPEAEII0II@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":44428,"/size":48,"@id":"??$_Get_size_of_n@$07@std@@YA_K_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":420984,"/size":12,"@id":"??1?$CDXGIUseCountedDeviceSubObjectImpl@UIDXGISwapChain4@@@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":420904,"/size":12,"@id":"??1?$CDXGIUseCountedDeviceSubObjectImpl@UIDXGISwapChain4@@@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":35396,"/size":73,"@id":"??1CAtlComModule@ATL@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":496368,"/size":48,"@id":"?GetContainingOutput@CDXGISwapChainDWMLegacy@@UEAAJPEAPEAUIDXGIOutput@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":401616,"/size":144,"@id":"?GetSwapChainByCompositionSurface@CLazyModule@@QEAAPEAVCDXGISwapChain@@PEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":401760,"/size":112,"@id":"?GetUnmarshalClass@FtmBase@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAXK1KPEAU4@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":496288,"/size":48,"@id":"?GetContainingOutput@CDXGISwapChainDWMLegacy@@UEAAJPEAPEAUIDXGIOutput@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":401536,"/size":144,"@id":"?GetSwapChainByCompositionSurface@CLazyModule@@QEAAPEAVCDXGISwapChain@@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":401680,"/size":112,"@id":"?GetUnmarshalClass@FtmBase@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAXK1KPEAU4@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":129144,"/size":112,"@id":"?LogSwapChainCreationEvent@CDXGISwapChain@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":91920,"/size":8536,"@id":"?PresentImplCore@CDXGISwapChain@@QEAAJPEBU?$SPresentArgsCore@UCDXGISwapChainWrapper@@@@IPEBUtagRECT@@IPEBUDXGI_SCROLL_RECT@@PEAUIDXGIResource@@AEAUPresentResultActions@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":191664,"/size":32,"@id":"?Release@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@WBI@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":190576,"/size":32,"@id":"?Release@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WNA@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":191584,"/size":32,"@id":"?Release@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@WBI@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":190496,"/size":32,"@id":"?Release@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WNA@EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":28608,"/size":32,"@id":"?ReleaseLock@CDXGIFactory@@UEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":603712,"/size":316,"@id":"?_Insert_n@?$vector@_NV?$allocator@_N@std@@@std@@QEAA?AV?$_Vb_iterator@U?$_Wrap_alloc@V?$allocator@I@std@@@std@@@2@V?$_Vb_const_iterator@U?$_Wrap_alloc@V?$allocator@I@std@@@std@@@2@_KAEB_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":337544,"/size":32,"@id":"?_Xlength@?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@CAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":603632,"/size":316,"@id":"?_Insert_n@?$vector@_NV?$allocator@_N@std@@@std@@QEAA?AV?$_Vb_iterator@U?$_Wrap_alloc@V?$allocator@I@std@@@std@@@2@V?$_Vb_const_iterator@U?$_Wrap_alloc@V?$allocator@I@std@@@std@@@2@_KAEB_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":337464,"/size":32,"@id":"?_Xlength@?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@CAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":16636,"/size":68,"@id":"?reset@?$unique_usecntptr@UIDXGIFenceInternal@@@@QEAAXPEAUIDXGIFenceInternal@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":413760,"/size":160,"@id":"DXGIDisableVBlankVirtualization"}
-{"/cfg_edges":[],"/instructions":[],"/rva":492012,"/size":124,"@id":"McTemplateU0pqq_EtwEventWriteTransfer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":413680,"/size":160,"@id":"DXGIDisableVBlankVirtualization"}
+{"/cfg_edges":[],"/instructions":[],"/rva":491932,"/size":124,"@id":"McTemplateU0pqq_EtwEventWriteTransfer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":169706,"/size":18,"@id":"__imp_load_SetProcessDpiAwarenessInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":195792,"/size":37,"@id":"`std::vector<SAdapterDesc,std::allocator<SAdapterDesc> >::_Reallocate_exactly'::`1'::catch$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":195712,"/size":37,"@id":"`std::vector<SAdapterDesc,std::allocator<SAdapterDesc> >::_Reallocate_exactly'::`1'::catch$2"}
