@@ -10,6 +10,7 @@
 {"@id":"?IsWinComp@CLazyModule@@QEAA_NPEAUIUnknown@@@Z","symbol_ids":["?IsWinComp@CLazyModule@@QEAA_NPEAUIUnknown@@@Z"]}
 {"@id":"?RegisterWindowMessageA@NotificationRegistry@@QEAAJPEAUHWND__@@IPEAK@Z","symbol_ids":["?RegisterWindowMessageA@NotificationRegistry@@QEAAJPEAUHWND__@@IPEAK@Z"]}
 {"@id":"?Release@?$CComObject@VCDXGIAdapter@@@ATL@@WENA@EAAKXZ","symbol_ids":["?Release@?$CComObject@VCDXGIAdapter@@@ATL@@WENA@EAAKXZ"]}
+{"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_DisplayBugBundle_2508@@@details@wil@@QEAA_NW4ReportingKind@3@@Z","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_DisplayBugBundle_2508@@@details@wil@@QEAA_NW4ReportingKind@3@@Z"]}
 {"@id":"?end_update@?$shared_data@$0A@$0A@$0A@@details@tip2@@AEAAXXZ","symbol_ids":["?end_update@?$shared_data@$0A@$0A@$0A@@details@tip2@@AEAAXXZ"]}
 {"@id":"?isfinitematrix@@YA_NAEBUDXGI_MATRIX_3X2_F@@@Z","symbol_ids":["?isfinitematrix@@YA_NAEBUDXGI_MATRIX_3X2_F@@@Z"]}
 {"@id":"__imp_load_IsOneCoreTransformMode","symbol_ids":["__imp_load_IsOneCoreTransformMode"]}

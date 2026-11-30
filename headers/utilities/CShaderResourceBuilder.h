@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 9 member(s).
+// Reconstructed from dxgi.dll by Windissect. 10 member(s).
 namespace SREffectRenderPassDx12 {
 class CShaderResourceBuilder {
 public:
@@ -21,8 +21,11 @@ public:
     // Symbol: ?GetSrcFormatIntNoRef@CShaderResourceBuilder@SREffectRenderPassDx12@@QEAAJIIPEAPEAUID3D12Resource@@@Z
     long GetSrcFormatIntNoRef(unsigned int, unsigned int, ID3D12Resource * *);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?Initialize@CShaderResourceBuilder@SREffectRenderPassDx12@@QEAAJPEAUID3D12Device4@@PEAUID3D12CommandQueue@@W4DXGI_FORMAT@@2IAEBUDSR_SIZE@@3@Z
-    long Initialize(ID3D12Device4*, ID3D12CommandQueue *, int, int, unsigned int, DSR_SIZE const &, DSR_SIZE const &);
+    // Symbol: ?Initialize@CShaderResourceBuilder@SREffectRenderPassDx12@@QEAAJPEAUID3D12Device4@@PEAUID3D12CommandQueue@@PEAXW4DXGI_FORMAT@@3IAEBUDSR_SIZE@@4@Z
+    long Initialize(ID3D12Device4*, ID3D12CommandQueue *, void *, int, int, unsigned int, DSR_SIZE const &, DSR_SIZE const &);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?UpdateShaderResource@CShaderResourceBuilder@SREffectRenderPassDx12@@QEAAXPEBUSRConstantBuffer@@@Z
+    void UpdateShaderResource(SRConstantBuffer const *);
     // Category: Dtor | Source: PDB Internal
     // Symbol: ??1CShaderResourceBuilder@SREffectRenderPassDx12@@QEAA@XZ
     ~CShaderResourceBuilder();

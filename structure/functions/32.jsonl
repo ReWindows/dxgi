@@ -12,6 +12,7 @@
 {"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_09_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_09_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_25_03_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_25_03_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"?WilApi_RecordFeatureUsage@details@wil@@YAXIIIPEBD@Z","symbol_ids":["?WilApi_RecordFeatureUsage@details@wil@@YAXIIIPEBD@Z"]}
+{"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_IndependentResLimit@@@details@wil@@QEAA_NXZ","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_IndependentResLimit@@@details@wil@@QEAA_NXZ"]}
 {"@id":"SdbOpenDatabaseEx","symbol_ids":["SdbOpenDatabaseEx"]}
 {"@id":"__imp_load_GetWindowDisplayAffinity","symbol_ids":["__imp_load_GetWindowDisplayAffinity"]}
 {"@id":"`CDXGIFactory::CreateSoftwareAdapter'::`1'::dtor$1","symbol_ids":["`CDXGIFactory::CreateSoftwareAdapter'::`1'::dtor$1","`CDXGIOutput::GetDwmDescImpl'::`1'::dtor$1","`CDXGIOutputDuplication::ReleaseFrame'::`1'::dtor$0"]}

@@ -19,4 +19,3 @@
 {"@id":"__stdio_common_vswprintf","symbol_ids":["__stdio_common_vswprintf","_o___stdio_common_vswprintf"]}
 {"@id":"`CDXGIIndirectSwapChain::AddBuffer'::`1'::catch$6","symbol_ids":["`CDXGIIndirectSwapChain::AddBuffer'::`1'::catch$6"]}
 {"@id":"`CDXGISwapChain::GetFrameStatisticsCore'::`1'::dtor$1","symbol_ids":["`CDXGISwapChain::GetFrameStatisticsCore'::`1'::dtor$1"]}
-{"@id":"`RenderPassDx12::CShaderResourceBuilderDx12::Initialize'::`1'::catch$0","symbol_ids":["`RenderPassDx12::CShaderResourceBuilderDx12::Initialize'::`1'::catch$0","`SREffectRenderPassDx12::CShaderResourceBuilder::Initialize'::`1'::catch$0"]}

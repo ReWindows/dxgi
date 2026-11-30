@@ -1,5 +1,6 @@
 {"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_SUBMITCOMMAND const *)>","symbol_ids":["<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_SUBMITCOMMAND const *)>"]}
 {"@id":"??$ReportFailure_GetLastError@$02@details@wil@@YAKPEAXIPEBD110@Z","symbol_ids":["??$ReportFailure_GetLastError@$02@details@wil@@YAKPEAXIPEBD110@Z"]}
+{"@id":"??$_Find_lower_bound@K@?$_Tree@V?$_Tmap_traits@K_NU?$less@K@std@@V?$allocator@U?$pair@$$CBK_N@std@@@2@$0A@@std@@@std@@IEBA?AU?$_Tree_find_result@PEAU?$_Tree_node@U?$pair@$$CBK_N@std@@PEAX@std@@@1@AEBK@Z","symbol_ids":["??$_Find_lower_bound@K@?$_Tree@V?$_Tmap_traits@K_NU?$less@K@std@@V?$allocator@U?$pair@$$CBK_N@std@@@2@$0A@@std@@@std@@IEBA?AU?$_Tree_find_result@PEAU?$_Tree_node@U?$pair@$$CBK_N@std@@PEAX@std@@@1@AEBK@Z"]}
 {"@id":"??1?$CComPtr@VCD3D12Device@@@ATL@@QEAA@XZ","symbol_ids":["??1?$CComPtr@VCD3D12Device@@@ATL@@QEAA@XZ"]}
 {"@id":"?AddRef@CLockOwner@@UEAAKXZ","symbol_ids":["?AddRef@CLockOwner@@UEAAKXZ","?AddRef@CSREffect@@UEAAKXZ","?AddRef@SwapChainAssistant@@UEAAKXZ"]}
 {"@id":"?ClearAdapters@CDXGIFactory@@AEAAXP6AJPEBU_D3DKMT_CLOSEADAPTER@@@Z@Z","symbol_ids":["?ClearAdapters@CDXGIFactory@@AEAAXP6AJPEBU_D3DKMT_CLOSEADAPTER@@@Z@Z"]}
@@ -12,6 +13,8 @@
 {"@id":"?SetPrimarySurfacePrivateData@@YAXPEAUIDXGIResource@@IAEBVCDDI_PRIMARY_DESC@@@Z","symbol_ids":["?SetPrimarySurfacePrivateData@@YAXPEAUIDXGIResource@@IAEBVCDDI_PRIMARY_DESC@@@Z"]}
 {"@id":"?SetPrivateDataHelper@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter4@@@@IEAAJAEBU_GUID@@IPEBXI@Z","symbol_ids":["?SetPrivateDataHelper@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter4@@@@IEAAJAEBU_GUID@@IPEBXI@Z"]}
 {"@id":"?TranslateFileNameToProductNameHelper@@YAJPEBGAEAV?$unique_ptr@$$BY0A@GU?$function_deleter@P6APEAXPEAX@Z$1?LocalFree@@YAPEAX0@Z@wil@@@wistd@@PEAI@Z","symbol_ids":["?TranslateFileNameToProductNameHelper@@YAJPEBGAEAV?$unique_ptr@$$BY0A@GU?$function_deleter@P6APEAXPEAX@Z$1?LocalFree@@YAPEAX0@Z@wil@@@wistd@@PEAI@Z"]}
+{"@id":"?UpdateAppStatus@CDXGISwapChain@@AEAAXXZ","symbol_ids":["?UpdateAppStatus@CDXGISwapChain@@AEAAXXZ"]}
+{"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_AutoSR_v2@@@details@wil@@QEAA_NW4ReportingKind@3@@Z","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_AutoSR_v2@@@details@wil@@QEAA_NW4ReportingKind@3@@Z"]}
 {"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_CDSVirtualMode@@@details@wil@@QEAA_NXZ","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_CDSVirtualMode@@@details@wil@@QEAA_NXZ"]}
 {"@id":"?reserve@?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@QEAAX_K@Z","symbol_ids":["?reserve@?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@QEAAX_K@Z"]}
 {"@id":"DetourUpdateThread","symbol_ids":["DetourUpdateThread"]}

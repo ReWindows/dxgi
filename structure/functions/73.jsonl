@@ -1,13 +1,16 @@
 {"@id":"<lambda_f64cec922c4038b7541aaa25ba1fc1b0>::operator()","symbol_ids":["<lambda_f64cec922c4038b7541aaa25ba1fc1b0>::operator()"]}
 {"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_EVICT *)>","symbol_ids":["<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_EVICT *)>"]}
 {"@id":"??$StretchScanline@$0BM@$0FJ@@@YAXPEAEII0II@Z","symbol_ids":["??$StretchScanline@$0BM@$0FJ@@@YAXPEAEII0II@Z","??$StretchScanline@$0BN@$0FJ@@@YAXPEAEII0II@Z"]}
+{"@id":"??0?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAA@AEBV01@@Z","symbol_ids":["??0?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAA@AEBV01@@Z"]}
 {"@id":"?CompatValueImpl@@YAHPEBDPEA_K_N@Z","symbol_ids":["?CompatValueImpl@@YAHPEBDPEA_K_N@Z"]}
 {"@id":"?CreateProxyWindow@ProxyWindow@@QEAAJPEAUHWND__@@AEBUtagRECT@@W4ProxyWindowBehavior@@@Z","symbol_ids":["?CreateProxyWindow@ProxyWindow@@QEAAJPEAUHWND__@@AEBUtagRECT@@W4ProxyWindowBehavior@@@Z"]}
 {"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_11_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_11_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
 {"@id":"?InsertSwapChain@CDXGIFactory@@QEAAXPEAVCDXGISwapChain@@@Z","symbol_ids":["?InsertSwapChain@CDXGIFactory@@QEAAXPEAVCDXGISwapChain@@@Z"]}
 {"@id":"?RegisterOcclusionStatusWindow@CDXGIFactory@@UEAAJPEAUHWND__@@IPEAK@Z","symbol_ids":["?RegisterOcclusionStatusWindow@CDXGIFactory@@UEAAJPEAUHWND__@@IPEAK@Z"]}
 {"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_BufferUpgrades@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_BufferUpgrades@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
+{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_UxPerfImp@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_UxPerfImp@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"?WaitWorker@@YAXPEAVCRegistryWatcher@@PEAU_TP_WAIT@@@Z","symbol_ids":["?WaitWorker@@YAXPEAVCRegistryWatcher@@PEAU_TP_WAIT@@@Z"]}
+{"@id":"?compare@?$_WChar_traits@G@std@@SAHQEBG0_K@Z","symbol_ids":["?compare@?$_WChar_traits@G@std@@SAHQEBG0_K@Z"]}
 {"@id":"AslpFileVerStringBlockGetValue","symbol_ids":["AslpFileVerStringBlockGetValue"]}
 {"@id":"Feature_CompatPreallocatedVelocity55922053__private_IsEnabledDeviceUsageNoInline","symbol_ids":["Feature_CompatPreallocatedVelocity55922053__private_IsEnabledDeviceUsageNoInline"]}
 {"@id":"Feature_Servicing_MercuryNewSdbTagsForBackup__private_IsEnabledPreCheck","symbol_ids":["Feature_Servicing_MercuryNewSdbTagsForBackup__private_IsEnabledPreCheck"]}

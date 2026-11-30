@@ -20,9 +20,9 @@ extern "C" {
 
 // Export: CompatValue (ABI unverified)
 // Export: CompatString (ABI unverified)
+// Export: DXGIDeclareAdapterRemovalSupport (ABI unverified)
 // Export: ApplyCompatResolutionQuirking (ABI unverified)
 // Export: DXGIReportAdapterConfiguration (ABI unverified)
-// Export: DXGIDeclareAdapterRemovalSupport (ABI unverified)
 // Export: CreateDXGIFactory (ABI unverified)
 // Export: CreateDXGIFactory1 (ABI unverified)
 // Export: CreateDXGIFactory2 (ABI unverified)

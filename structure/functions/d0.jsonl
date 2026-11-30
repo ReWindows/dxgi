@@ -17,6 +17,6 @@
 {"@id":"__imp_load_DCompositionCreateDevice3","symbol_ids":["__imp_load_DCompositionCreateDevice3"]}
 {"@id":"__imp_load_StretchBlt","symbol_ids":["__imp_load_StretchBlt"]}
 {"@id":"`<lambda_67544e2c0b827767d386428f929007ce>::operator()'::`1'::dtor$6","symbol_ids":["`<lambda_67544e2c0b827767d386428f929007ce>::operator()'::`1'::dtor$6","`<lambda_67544e2c0b827767d386428f929007ce>::operator()'::`1'::dtor$9"]}
-{"@id":"`CDXGIFactory::EnumAdapterByLuid'::`1'::dtor$0","symbol_ids":["`CDXGIFactory::EnumAdapterByLuid'::`1'::dtor$0","`CDXGIFactory::EnumWarpAdapter'::`1'::dtor$0","`CDXGIOutputDuplication::Initialize'::`1'::dtor$0","`CreateDXGIFactoryActualImpl2'::`1'::dtor$1"]}
+{"@id":"`CDXGIFactory::EnumAdapterByLuid'::`1'::dtor$0","symbol_ids":["`CDXGIFactory::EnumAdapterByLuid'::`1'::dtor$0","`CDXGIFactory::EnumWarpAdapter'::`1'::dtor$0","`CDXGIOutputDuplication::Initialize'::`1'::dtor$0","`CreateDXGIFactoryActualImpl2'::`1'::dtor$1","`SREffectRenderPassDx12::CShaderResourceBuilder::MakeSysMemHeapAndResource'::`1'::dtor$3"]}
 {"@id":"`NotificationRegistry::InsertNotificationRecord'::`1'::catch$0","symbol_ids":["`NotificationRegistry::InsertNotificationRecord'::`1'::catch$0"]}
 {"@id":"wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::clear_all_apartments_async$_InitCoro$2","symbol_ids":["wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::clear_all_apartments_async$_InitCoro$2"]}

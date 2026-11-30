@@ -13,3 +13,4 @@
 {"@id":"AslRegistryGetUInt32_UStr","symbol_ids":["AslRegistryGetUInt32_UStr"]}
 {"@id":"__imp_load_EnumDisplaySettingsW","symbol_ids":["__imp_load_EnumDisplaySettingsW"]}
 {"@id":"`dllmain_dispatch'::`1'::filt$0","symbol_ids":["`dllmain_dispatch'::`1'::filt$0"]}
+{"@id":"`std::vector<void *,std::allocator<void *> >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$0","symbol_ids":["`std::vector<void *,std::allocator<void *> >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$0"]}

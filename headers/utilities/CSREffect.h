@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 11 member(s).
+// Reconstructed from dxgi.dll by Windissect. 13 member(s).
 class CSREffect {
 public:
     // Category: Refcount | Source: PDB Internal
@@ -19,6 +19,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?Initialize@CSREffect@@UEAAJQEAX_KPEAX1@Z
     virtual long Initialize(void * const, uint64_t, void *, uint64_t);
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?IsPassthrough@CSREffect@@UEAAHXZ
+    virtual int IsPassthrough();
     // Category: Refcount | Source: PDB Internal
     // Symbol: ?QueryInterface@CSREffect@@UEAAJAEBU_GUID@@PEAPEAX@Z
     virtual long QueryInterface(_GUID const &, void * *);
@@ -28,6 +31,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?Reset@CSREffect@@UEAAXXZ
     virtual void Reset();
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?SetPassthrough@CSREffect@@UEAAJH@Z
+    virtual long SetPassthrough(int);
     // Category: Dtor | Source: PDB Internal
     // Symbol: ??1CSREffect@@QEAA@XZ
     ~CSREffect();

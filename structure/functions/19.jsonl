@@ -11,6 +11,6 @@
 {"@id":"?get_local_iids@?$implements@Upromise_type@?$coroutine_traits@UIAsyncAction@Foundation@Windows@winrt@@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@experimental@std@@UIAsyncAction@Foundation@Windows@winrt@@UIAsyncInfo@678@@winrt@@UEBA?AU?$pair@IPEBUguid@winrt@@@std@@XZ","symbol_ids":["?get_local_iids@?$implements@Upromise_type@?$coroutine_traits@UIAsyncAction@Foundation@Windows@winrt@@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@experimental@std@@UIAsyncAction@Foundation@Windows@winrt@@UIAsyncInfo@678@@winrt@@UEBA?AU?$pair@IPEBUguid@winrt@@@std@@XZ"]}
 {"@id":"AslFileFreeAttributes","symbol_ids":["AslFileFreeAttributes"]}
 {"@id":"SdbpRemoveSDBLookupEntry","symbol_ids":["SdbpRemoveSDBLookupEntry"]}
+{"@id":"_Init_thread_header","symbol_ids":["_Init_thread_header"]}
 {"@id":"__scrt_dllmain_crt_thread_attach","symbol_ids":["__scrt_dllmain_crt_thread_attach"]}
 {"@id":"`CDXGISwapChain::EffectsInfo::WaitForIdle'::`1'::dtor$0","symbol_ids":["`CDXGISwapChain::EffectsInfo::WaitForIdle'::`1'::dtor$0"]}
-{"@id":"`CSREffectDx12::InitializeSREngine'::`1'::dtor$1","symbol_ids":["`CSREffectDx12::InitializeSREngine'::`1'::dtor$1","`SREffectRenderPassDx12::CDSRProvider::GetDSRDevice'::`1'::dtor$1"]}

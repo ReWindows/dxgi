@@ -1,16 +1,16 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":532584,"/size":152,"@id":"??$StretchScanline@$0FJ@$0FJ@@@YAXPEAEII0II@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":378504,"/size":164,"@id":"??0CETWEvent_IDXGIOutput_ReleaseOwnership@@QEAA@PEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":342200,"/size":104,"@id":"?AtlComQIPtrAssign@ATL@@YAPEAUIUnknown@@PEAPEAU2@PEAU2@AEBU_GUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":534648,"/size":152,"@id":"??$StretchScanline@$0FJ@$0FJ@@@YAXPEAEII0II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":376120,"/size":164,"@id":"??0CETWEvent_IDXGIOutput_ReleaseOwnership@@QEAA@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":335688,"/size":104,"@id":"?AtlComQIPtrAssign@ATL@@YAPEAUIUnknown@@PEAPEAU2@PEAU2@AEBU_GUID@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":43360,"/size":468,"@id":"?CompatString@@YAHPEBDPEA_KPEAD_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":350224,"/size":584,"@id":"?Convert@CHDRConverterDx12@@UEAAJPEAUIUnknown@@PEAUIDXGIResource@@II1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":240912,"/size":464,"@id":"?HrToNtStatus@details@wil@@YAJJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":514352,"/size":32,"@id":"?QueryInterface@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@WIA@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":643264,"/size":16,"@id":"?QueryInterface@?$TComObject@VCD3D12Device@@@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":517052,"/size":124,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_07_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":783468,"/size":64,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_AutoSR_PostGeRTM@@@details@wil@@QEAA_NW4ReportingKind@3@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":281080,"/size":192,"@id":"AslPathToSystemPathBuf"}
-{"/cfg_edges":[],"/instructions":[],"/rva":102688,"/size":52,"@id":"McGenEventUnregister_EtwEventUnregister"}
-{"/cfg_edges":[],"/instructions":[],"/rva":467011,"/size":139,"@id":"__imp_load_MsgWaitForMultipleObjects"}
-{"/cfg_edges":[],"/instructions":[],"/rva":836439,"/size":12,"@id":"`CDXGIFactory::DumpObject'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":839135,"/size":12,"@id":"`My_EnumDisplaySettingsExW'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":839035,"/size":40,"@id":"`std::vector<unsigned long,std::allocator<unsigned long> >::_Emplace_reallocate<unsigned long const &>'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":343408,"/size":584,"@id":"?Convert@CHDRConverterDx12@@UEAAJPEAUIUnknown@@PEAUIDXGIResource@@II1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":227136,"/size":464,"@id":"?HrToNtStatus@details@wil@@YAJJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":516480,"/size":32,"@id":"?QueryInterface@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@WIA@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":656320,"/size":16,"@id":"?QueryInterface@?$TComObject@VCD3D12Device@@@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":519180,"/size":124,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_07_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":803772,"/size":64,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_AutoSR_PostGeRTM@@@details@wil@@QEAA_NW4ReportingKind@3@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":271816,"/size":192,"@id":"AslPathToSystemPathBuf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213936,"/size":52,"@id":"McGenEventUnregister_EtwEventUnregister"}
+{"/cfg_edges":[],"/instructions":[],"/rva":469011,"/size":139,"@id":"__imp_load_MsgWaitForMultipleObjects"}
+{"/cfg_edges":[],"/instructions":[],"/rva":856987,"/size":12,"@id":"`CDXGIFactory::DumpObject'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":859746,"/size":12,"@id":"`My_EnumDisplaySettingsExW'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":859646,"/size":40,"@id":"`std::vector<unsigned long,std::allocator<unsigned long> >::_Emplace_reallocate<unsigned long const &>'::`1'::catch$0"}

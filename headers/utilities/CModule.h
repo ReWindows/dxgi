@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 47 member(s).
+// Reconstructed from dxgi.dll by Windissect. 53 member(s).
 class CModule {
 public:
     class DetourInfo;
@@ -42,6 +42,9 @@ public:
     // Symbol: ?EvaluateBufferUpgradeEligibility@CModule@@QEAA_N_N@Z
     bool EvaluateBufferUpgradeEligibility(bool);
     // Category: Accessor | Source: PDB Internal
+    // Symbol: ?GetBufferUpgradeNotificationShown@CModule@@QEBA_NXZ
+    bool GetBufferUpgradeNotificationShown() const;
+    // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetPresentEffectsPackageVersion@CModule@@QEAA?AUPACKAGE_VERSION@@XZ
     PACKAGE_VERSION GetPresentEffectsPackageVersion();
     // Category: Accessor | Source: PDB Internal
@@ -69,6 +72,9 @@ public:
     // Symbol: ?InitPresentEffectsEligibility@CModule@@QEAAXXZ
     void InitPresentEffectsEligibility();
     // Category: Method | Source: PDB Internal
+    // Symbol: ?InitPresentEffectsPackageVersion@CModule@@QEAAXXZ
+    void InitPresentEffectsPackageVersion();
+    // Category: Method | Source: PDB Internal
     // Symbol: ?InitWindowedSwapEffectUpgrade@CModule@@QEAAXXZ
     void InitWindowedSwapEffectUpgrade();
     // Category: Method | Source: PDB Internal
@@ -77,6 +83,9 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsPresentEffectsDeviceApplicable@CModule@@QEAA_NW4DXGI_EFFECT_TYPE@@@Z
     bool IsPresentEffectsDeviceApplicable(int);
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?IsPresentEffectsDisabledByPreference@CModule@@QEAA_NW4DXGI_EFFECT_TYPE@@@Z
+    bool IsPresentEffectsDisabledByPreference(int);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsPresentEffectsEnabled@CModule@@QEAA_NW4DXGI_EFFECT_TYPE@@@Z
     bool IsPresentEffectsEnabled(int);
@@ -119,9 +128,15 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?SDKLoadLibraryW@CModule@@QEAAPEAUHINSTANCE__@@PEBG@Z
     HINSTANCE__* SDKLoadLibraryW(unsigned short const *);
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?SetBufferUpgradeNotificationShown@CModule@@QEAAX_N@Z
+    void SetBufferUpgradeNotificationShown(bool);
     // Category: Method | Source: PDB Internal
     // Symbol: ?ShouldActivateGraphicsPerformanceMonitor@CModule@@QEBA_NXZ
     bool ShouldActivateGraphicsPerformanceMonitor() const;
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?ShowNotification@CModule@@QEAAXK@Z
+    void ShowNotification(unsigned long);
     // Category: Method | Source: PDB Internal
     // Symbol: ?TryTakeModeChangeLock@CModule@@QEAA_NXZ
     bool TryTakeModeChangeLock();
@@ -141,6 +156,9 @@ public:
     // Symbol: ??1CModule@@UEAA@XZ
     virtual ~CModule();
 private:
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?CompatShimExists@CModule@@AEAA_NPEBD@Z
+    bool CompatShimExists(char const *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?QueryMaximizedWindowedFullscreen@CModule@@AEAAXXZ
     void QueryMaximizedWindowedFullscreen();

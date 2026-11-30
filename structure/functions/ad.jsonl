@@ -18,6 +18,7 @@
 {"@id":"?ReleaseUseBuffer@CDXGISwapChain@@KAXPEAUIUnknown@@@Z","symbol_ids":["?ReleaseUseBuffer@CDXGISwapChain@@KAXPEAUIUnknown@@@Z"]}
 {"@id":"?Unregister@NotificationRegistry@@QEAAJK@Z","symbol_ids":["?Unregister@NotificationRegistry@@QEAAJK@Z"]}
 {"@id":"?_InternalQueryInterface@CDXGISwapChainApplicationClass@@QEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?_InternalQueryInterface@CDXGISwapChainApplicationClass@@QEAAJAEBU_GUID@@PEAPEAX@Z"]}
+{"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_AutoSR_v2@@@details@wil@@QEAA_NXZ","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_AutoSR_v2@@@details@wil@@QEAA_NXZ"]}
 {"@id":"SdbpCheckBackupApplicationAttributes","symbol_ids":["SdbpCheckBackupApplicationAttributes"]}
 {"@id":"TestReport","symbol_ids":["TestReport"]}
 {"@id":"_o__wcsnicmp","symbol_ids":["_o__wcsnicmp","_wcsnicmp"]}

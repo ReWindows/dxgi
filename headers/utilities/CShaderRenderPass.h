@@ -1,10 +1,13 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 7 member(s).
+// Reconstructed from dxgi.dll by Windissect. 8 member(s).
 namespace SREffectRenderPassDx12 {
 class CShaderRenderPass {
 public:
+    // Category: Ctor | Source: PDB Internal
+    // Symbol: ??0CShaderRenderPass@SREffectRenderPassDx12@@QEAA@XZ
+    CShaderRenderPass();
     // Category: Method | Source: PDB Internal
     // Symbol: ?Cleanup@CShaderRenderPass@SREffectRenderPassDx12@@QEAAX_N@Z
     void Cleanup(bool);

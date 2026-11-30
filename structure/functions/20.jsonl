@@ -14,5 +14,6 @@
 {"@id":"RtlUnicodeStringCopy","symbol_ids":["RtlUnicodeStringCopy"]}
 {"@id":"SdbReleaseDatabase$filt$0","symbol_ids":["SdbReleaseDatabase$filt$0"]}
 {"@id":"`CDXGIOutput::GetActivePathAndMode'::`1'::dtor$1","symbol_ids":["`CDXGIOutput::GetActivePathAndMode'::`1'::dtor$1"]}
+{"@id":"`RenderPassDx12::CRenderPassQuad::CreateCBSRDescriptor'::`1'::catch$0","symbol_ids":["`RenderPassDx12::CRenderPassQuad::CreateCBSRDescriptor'::`1'::catch$0","`RenderPassDx12::CRenderPassQuad::CreateRenderTargetDescriptor'::`1'::catch$0","`RenderPassDx12::CRenderPassQuad::Initialize'::`1'::catch$2","`SREffectRenderPassDx12::CShaderRenderPass::CreateCBSRDescriptor'::`1'::catch$0","`SREffectRenderPassDx12::CShaderRenderPass::CreateRenderTargetDescriptor'::`1'::catch$0","`SREffectRenderPassDx12::CShaderRenderPass::Initialize'::`1'::catch$2"]}
 {"@id":"`SAdapterDesc::GetAdapterIndexByGpuPreference'::`1'::dtor$0","symbol_ids":["`SAdapterDesc::GetAdapterIndexByGpuPreference'::`1'::dtor$0"]}
 {"@id":"`wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::apartment_variable_storage::apartment_variable_storage'::`1'::dtor$1","symbol_ids":["`wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::apartment_variable_storage::apartment_variable_storage'::`1'::dtor$1"]}

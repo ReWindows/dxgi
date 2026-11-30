@@ -14,9 +14,11 @@
 {"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_TestConfVar@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_TestConfVar@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
 {"@id":"?GetParent@CDXGIOutputDuplication@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?GetParent@CDXGIOutputDuplication@@UEAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?IsAdapterDriverVersionBlocked@CDriverBlockList@@AEBA_NAEBUSAdapterDesc@@PEAX@Z","symbol_ids":["?IsAdapterDriverVersionBlocked@CDriverBlockList@@AEBA_NAEBUSAdapterDesc@@PEAX@Z"]}
+{"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_DllInitFilter@@@details@wil@@QEAA_NXZ","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_DllInitFilter@@@details@wil@@QEAA_NXZ"]}
 {"@id":"DXGIDeclareAdapterRemovalSupport","symbol_ids":["DXGIDeclareAdapterRemovalSupport"]}
 {"@id":"Feature_CompatPreallocatedVelocity55922068__private_IsEnabledFallback","symbol_ids":["Feature_CompatPreallocatedVelocity55922068__private_IsEnabledFallback"]}
 {"@id":"SdbpFindMatcher","symbol_ids":["SdbpFindMatcher"]}
+{"@id":"_Init_thread_wait_v2","symbol_ids":["_Init_thread_wait_v2"]}
 {"@id":"__imp_load_BitBlt","symbol_ids":["__imp_load_BitBlt"]}
 {"@id":"__imp_load_GetClientRect","symbol_ids":["__imp_load_GetClientRect"]}
 {"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$1","symbol_ids":["`CD3D12Device::CD3D12Device'::`1'::dtor$1"]}

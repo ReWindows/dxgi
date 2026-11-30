@@ -11,6 +11,7 @@
 {"@id":"?FormatNtStatusMsg@details@wil@@YAXJPEAGK@Z","symbol_ids":["?FormatNtStatusMsg@details@wil@@YAXJPEAGK@Z"]}
 {"@id":"?InitPresentEffectsEligibility@CModule@@QEAAXXZ","symbol_ids":["?InitPresentEffectsEligibility@CModule@@QEAAXXZ"]}
 {"@id":"?Return_HrMsg@in1diag3@details@wil@@YAXPEAXIPEBDJ1ZZ","symbol_ids":["?Return_HrMsg@in1diag3@details@wil@@YAXPEAXIPEBDJ1ZZ"]}
+{"@id":"?SetPassthrough@CSREffectDx12@@UEAAJH@Z","symbol_ids":["?SetPassthrough@CSREffectDx12@@UEAAJH@Z"]}
 {"@id":"?UseProxyFlip@CDXGISwapChain@@AEBA_NXZ","symbol_ids":["?UseProxyFlip@CDXGISwapChain@@AEBA_NXZ"]}
 {"@id":"?_GetEntries@CDXGISwapChain@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ","symbol_ids":["?_GetEntries@CDXGISwapChain@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ"]}
 {"@id":"Feature_CompatPreallocatedVelocity55922076__private_IsEnabledDeviceUsageNoInline","symbol_ids":["Feature_CompatPreallocatedVelocity55922076__private_IsEnabledDeviceUsageNoInline"]}
@@ -18,6 +19,6 @@
 {"@id":"SdbpGetPathCustomSdbPreRS3","symbol_ids":["SdbpGetPathCustomSdbPreRS3"]}
 {"@id":"`ATL::CComObject<CDXGIFactory>::CreateInstance'::`1'::dtor$0","symbol_ids":["`ATL::CComObject<CDXGIFactory>::CreateInstance'::`1'::dtor$0"]}
 {"@id":"`CDXGIOutput::FindClosestMatchingModeFromDesktop'::`1'::catch$0","symbol_ids":["`CDXGIOutput::FindClosestMatchingModeFromDesktop'::`1'::catch$0"]}
-{"@id":"`CDXGISwapChain::CreateEffectsD3D12DeviceAndQueue'::`1'::dtor$8","symbol_ids":["`CDXGISwapChain::CreateEffectsD3D12DeviceAndQueue'::`1'::dtor$8","`CDXGISwapChain::PrepareWindowedBltPresent'::`1'::dtor$2","`CDXGISwapChain::SetFullscreenState'::`1'::dtor$5","`SREffectRenderPassDx12::CShaderResourceBuilder::MakeSysMemHeapAndResource'::`1'::dtor$1"]}
+{"@id":"`CDXGISwapChain::CreateEffectsD3D12DeviceAndQueue'::`1'::dtor$8","symbol_ids":["`CDXGISwapChain::CreateEffectsD3D12DeviceAndQueue'::`1'::dtor$8","`CDXGISwapChain::PrepareWindowedBltPresent'::`1'::dtor$2","`CDXGISwapChain::SetFullscreenState'::`1'::dtor$5"]}
 {"@id":"`CDXGISwapChain::SetFullscreenState'::`1'::dtor$4","symbol_ids":["`CDXGISwapChain::SetFullscreenState'::`1'::dtor$4"]}
 {"@id":"`dllmain_crt_process_attach'::`1'::fin$0","symbol_ids":["`dllmain_crt_process_attach'::`1'::fin$0"]}

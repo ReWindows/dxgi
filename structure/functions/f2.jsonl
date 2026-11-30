@@ -2,6 +2,7 @@
 {"@id":"??$StretchScanline@$0FI@$0FG@@@YAXPEAEII0II@Z","symbol_ids":["??$StretchScanline@$0FI@$0FG@@@YAXPEAEII0II@Z"]}
 {"@id":"??$swap_wil@Uheap_buffer@details_abi@wil@@@wistd@@YAXAEAUheap_buffer@details_abi@wil@@0@Z","symbol_ids":["??$swap_wil@Uheap_buffer@details_abi@wil@@@wistd@@YAXAEAUheap_buffer@details_abi@wil@@0@Z"]}
 {"@id":"??1?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAA@XZ","symbol_ids":["??1?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAA@XZ"]}
+{"@id":"??1?$unique_any_t@V?$unique_storage@U?$resource_policy@_KP6AK_K@Z$1?EtwEventUnregister@@YAK0@ZU?$integral_constant@_K$0A@@wistd@@_K_K$0A@$$T@details@wil@@@details@wil@@@wil@@QEAA@XZ","symbol_ids":["??1?$unique_any_t@V?$unique_storage@U?$resource_policy@_KP6AK_K@Z$1?EtwEventUnregister@@YAK0@ZU?$integral_constant@_K$0A@@wistd@@_K_K$0A@$$T@details@wil@@@details@wil@@@wil@@QEAA@XZ"]}
 {"@id":"??1CCriticalSection@@QEAA@XZ","symbol_ids":["??1CCriticalSection@@QEAA@XZ"]}
 {"@id":"??4?$unique_ptr@XU?$default_delete@X@std@@@std@@QEAAAEAV01@AEBV01@@Z","symbol_ids":["??4?$unique_ptr@XU?$default_delete@X@std@@@std@@QEAAAEAV01@AEBV01@@Z"]}
 {"@id":"?CheckColorSpaceSupport@CDXGISwapChain@@UEAAJW4DXGI_COLOR_SPACE_TYPE@@PEAI@Z","symbol_ids":["?CheckColorSpaceSupport@CDXGISwapChain@@UEAAJW4DXGI_COLOR_SPACE_TYPE@@PEAI@Z"]}

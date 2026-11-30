@@ -13,3 +13,4 @@
 {"@id":"__imp_load_EmptyClipboard","symbol_ids":["__imp_load_EmptyClipboard"]}
 {"@id":"`CDXGISwapChain::HybridInfo::HybridInfo'::`1'::dtor$4","symbol_ids":["`CDXGISwapChain::HybridInfo::HybridInfo'::`1'::dtor$4"]}
 {"@id":"`std::vector<CDXGIFactory *,std::allocator<CDXGIFactory *> >::_Emplace_reallocate<CDXGIFactory * const &>'::`1'::catch$0","symbol_ids":["`std::vector<CDXGIFactory *,std::allocator<CDXGIFactory *> >::_Emplace_reallocate<CDXGIFactory * const &>'::`1'::catch$0","`std::vector<CDXGISwapChain *,std::allocator<CDXGISwapChain *> >::_Emplace_reallocate<CDXGISwapChain * const &>'::`1'::catch$0"]}
+{"@id":"wil::details::lambda_call<<lambda_e0098115c2cf91e96db1809f9b3aa446> >::~lambda_call<<lambda_e0098115c2cf91e96db1809f9b3aa446> >","symbol_ids":["wil::details::lambda_call<<lambda_e0098115c2cf91e96db1809f9b3aa446> >::~lambda_call<<lambda_e0098115c2cf91e96db1809f9b3aa446> >"]}

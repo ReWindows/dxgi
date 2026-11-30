@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 265 member(s).
+// Reconstructed from dxgi.dll by Windissect. 269 member(s).
 class CDXGISwapChain {
 public:
     class CCreateFullscreenSentinel;
@@ -330,6 +330,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?OnPrintScreen@CDXGISwapChain@@QEAAH_K@Z
     int OnPrintScreen(uint64_t);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?OnSettingsChanged@CDXGISwapChain@@QEAAXUDX_DATABASE_SETTING_CHANGE_PAYLOAD@@@Z
+    void OnSettingsChanged(DX_DATABASE_SETTING_CHANGE_PAYLOAD);
     // Category: Method | Source: PDB Internal
     // Symbol: ?PrepareResizeBuffers@CDXGISwapChain@@QEAAXIIIW4DXGI_FORMAT@@@Z
     void PrepareResizeBuffers(unsigned int, unsigned int, unsigned int, int);
@@ -684,6 +687,9 @@ private:
     // Symbol: ?PresentFullscreenFlip@CDXGISwapChain@@AEAAJPEAUIDXGIResource@@0IIPEAU_D3DKMT_PRESENT@@@Z
     long PresentFullscreenFlip(IDXGIResource *, IDXGIResource *, unsigned int, unsigned int, _D3DKMT_PRESENT *);
     // Category: Method | Source: PDB Internal
+    // Symbol: ?RegisterSettingsChangedCallback@CDXGISwapChain@@AEAAXW4DX_DATABASE_QUERY_TYPE@@@Z
+    void RegisterSettingsChangedCallback(int);
+    // Category: Method | Source: PDB Internal
     // Symbol: ?ReleaseHybridFSSurfaces@CDXGISwapChain@@AEAAXXZ
     void ReleaseHybridFSSurfaces();
     // Category: Method | Source: PDB Internal
@@ -704,6 +710,12 @@ private:
     // Category: Method | Source: PDB Internal
     // Symbol: ?ShowNotification@CDXGISwapChain@@AEAAXK@Z
     void ShowNotification(unsigned long);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?UnregisterSettingsChangedCallbacks@CDXGISwapChain@@AEAAXXZ
+    void UnregisterSettingsChangedCallbacks();
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?UpdateAppStatus@CDXGISwapChain@@AEAAXXZ
+    void UpdateAppStatus();
     // Category: Method | Source: PDB Internal
     // Symbol: ?UseHybridCrossAdapterDirectFlip@CDXGISwapChain@@AEBA_NXZ
     bool UseHybridCrossAdapterDirectFlip() const;

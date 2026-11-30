@@ -173,7 +173,7 @@ pub struct ATL_CComPtrBase_struct_ID3D12DescriptorHeap { _opaque: [u8; 0] }
 pub struct ATL_CComPtrBase_struct_ID3D12Device { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct ATL_CComPtrBase_struct_ID3D12Device3 { _opaque: [u8; 0] }
+pub struct ATL_CComPtrBase_struct_ID3D12Device13 { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct ATL_CComPtrBase_struct_ID3D12Device4 { _opaque: [u8; 0] }
@@ -374,7 +374,7 @@ pub struct ATL_CComPtr_struct_ID3D12DebugDeviceInternal { _opaque: [u8; 0] }
 pub struct ATL_CComPtr_struct_ID3D12Device { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct ATL_CComPtr_struct_ID3D12Device3 { _opaque: [u8; 0] }
+pub struct ATL_CComPtr_struct_ID3D12Device13 { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct ATL_CComPtr_struct_ID3D12Device5 { _opaque: [u8; 0] }
@@ -1055,6 +1055,9 @@ pub struct IDXGILightweightDevice { _opaque: [u8; 0] }
 pub struct LockOwnerLock { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct MODEL_PACKAGE_PREFERENCE { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct Microsoft_WRL_ComPtr_struct_IActivationFactory { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -1230,6 +1233,9 @@ pub struct SafeHANDLE { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct ScopedD3D12InternalDeviceChildCreation { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct ScopedDxDbUserSetting_17__struct_DXDB_APP_STATUS { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct StereoFactoryData { _opaque: [u8; 0] }

@@ -1,6 +1,7 @@
 {"@id":"??$GetDisplayModeListImpl@UDXGI_MODE_DESC1@@@CDXGIOutput@@QEAAJW4DXGI_FORMAT@@IPEAIPEAUDXGI_MODE_DESC1@@_N@Z","symbol_ids":["??$GetDisplayModeListImpl@UDXGI_MODE_DESC1@@@CDXGIOutput@@QEAAJW4DXGI_FORMAT@@IPEAIPEAUDXGI_MODE_DESC1@@_N@Z"]}
 {"@id":"??0heap_buffer@details_abi@wil@@QEAA@$$QEAU012@@Z","symbol_ids":["??0heap_buffer@details_abi@wil@@QEAA@$$QEAU012@@Z"]}
 {"@id":"??1?$CUseCountedObject@VCD3D12Resource@@@@UEAA@XZ","symbol_ids":["??1?$CUseCountedObject@VCD3D12Resource@@@@UEAA@XZ"]}
+{"@id":"??1?$_Tree@V?$_Tmap_traits@W4DX_DATABASE_QUERY_TYPE@@UDX_DATABASE_SETTING_CHANGE_CALLBACK@@U?$less@W4DX_DATABASE_QUERY_TYPE@@@std@@V?$allocator@U?$pair@$$CBW4DX_DATABASE_QUERY_TYPE@@UDX_DATABASE_SETTING_CHANGE_CALLBACK@@@std@@@4@$0A@@std@@@std@@QEAA@XZ","symbol_ids":["??1?$_Tree@V?$_Tmap_traits@W4DX_DATABASE_QUERY_TYPE@@UDX_DATABASE_SETTING_CHANGE_CALLBACK@@U?$less@W4DX_DATABASE_QUERY_TYPE@@@std@@V?$allocator@U?$pair@$$CBW4DX_DATABASE_QUERY_TYPE@@UDX_DATABASE_SETTING_CHANGE_CALLBACK@@@std@@@4@$0A@@std@@@std@@QEAA@XZ"]}
 {"@id":"??1CShaderRenderPass@SREffectRenderPassDx12@@QEAA@XZ","symbol_ids":["??1CShaderRenderPass@SREffectRenderPassDx12@@QEAA@XZ"]}
 {"@id":"??2@YAPEAX_KW4align_val_t@std@@@Z","symbol_ids":["??2@YAPEAX_KW4align_val_t@std@@@Z"]}
 {"@id":"?AddRef@?$CUseCountedObject@VCD3D12Resource@@@@WBI@EAAKXZ","symbol_ids":["?AddRef@?$CUseCountedObject@VCD3D12Resource@@@@WBI@EAAKXZ"]}

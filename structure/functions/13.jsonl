@@ -11,4 +11,5 @@
 {"@id":"?IsValidWindowMessage@NotificationRecord@NotificationRegistry@@QEBA_NXZ","symbol_ids":["?IsValidWindowMessage@NotificationRecord@NotificationRegistry@@QEBA_NXZ"]}
 {"@id":"?QIXAML@CDXGISwapChain@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z","symbol_ids":["?QIXAML@CDXGISwapChain@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z"]}
 {"@id":"?Release@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WII@EAAKXZ","symbol_ids":["?Release@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WII@EAAKXZ"]}
+{"@id":"__scrt_initialize_thread_safe_statics","symbol_ids":["__scrt_initialize_thread_safe_statics"]}
 {"@id":"`CLazyModule::CLazyModule'::`1'::dtor$5","symbol_ids":["`CLazyModule::CLazyModule'::`1'::dtor$5"]}
