@@ -13,3 +13,4 @@
 {"@id":"RtlUnicodeStringValidateWorker","symbol_ids":["RtlUnicodeStringValidateWorker"]}
 {"@id":"SdbpCheckMatchingTextEntry","symbol_ids":["SdbpCheckMatchingTextEntry"]}
 {"@id":"__imp_load_EqualRgn","symbol_ids":["__imp_load_EqualRgn"]}
+{"@id":"`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::dtor$1","symbol_ids":["`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::dtor$1"]}

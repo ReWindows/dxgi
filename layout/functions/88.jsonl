@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":297800,"/size":176,"@id":"??$StretchScanline@$0BM@$0BM@@@YAXPEAEII0II@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":128720,"/size":46,"@id":"??1CETWEvent_IDXGISwapChain_GetDesc@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":452760,"/size":28,"@id":"?IsNonSequenceConsumer@CDXGIIndirectSwapChain@@AEAA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":273776,"/size":64,"@id":"?message@_Generic_error_category@std@@UEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@2@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":344560,"/size":200,"@id":"McTemplateU0pqqqqqq"}
-{"/cfg_edges":[],"/instructions":[],"/rva":548796,"/size":172,"@id":"SdbGuestHostArchsToRuntimePlatformFlag"}
-{"/cfg_edges":[],"/instructions":[],"/rva":184328,"/size":35,"@id":"__DllMainCRTStartup$fin$8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":330378,"/size":87,"@id":"`CDXGIOutput::FindClosestMatchingModeImpl'::`1'::catch$23"}
-{"/cfg_edges":[],"/instructions":[],"/rva":368206,"/size":12,"@id":"`CMTUseCountedObject<CDXGIIndirectSwapChain>::CMTUseCountedObject<CDXGIIndirectSwapChain>'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":272126,"/size":49,"@id":"`std::basic_string<char,std::char_traits<char>,std::allocator<char> >::_Copy'::`1'::catch$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":298280,"/size":176,"@id":"??$StretchScanline@$0BM@$0BM@@@YAXPEAEII0II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129664,"/size":46,"@id":"??1CETWEvent_IDXGISwapChain_GetDesc@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":453128,"/size":28,"@id":"?IsNonSequenceConsumer@CDXGIIndirectSwapChain@@AEAA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":274256,"/size":64,"@id":"?message@_Generic_error_category@std@@UEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@2@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":345040,"/size":200,"@id":"McTemplateU0pqqqqqq"}
+{"/cfg_edges":[],"/instructions":[],"/rva":549164,"/size":172,"@id":"SdbGuestHostArchsToRuntimePlatformFlag"}
+{"/cfg_edges":[],"/instructions":[],"/rva":185770,"/size":35,"@id":"__DllMainCRTStartup$fin$8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":330858,"/size":87,"@id":"`CDXGIOutput::FindClosestMatchingModeImpl'::`1'::catch$23"}
+{"/cfg_edges":[],"/instructions":[],"/rva":368670,"/size":12,"@id":"`CMTUseCountedObject<CDXGIIndirectSwapChain>::CMTUseCountedObject<CDXGIIndirectSwapChain>'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":272606,"/size":49,"@id":"`std::basic_string<char,std::char_traits<char>,std::allocator<char> >::_Copy'::`1'::catch$1"}

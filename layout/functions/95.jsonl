@@ -1,14 +1,14 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":369784,"/size":12,"@id":"??1CDXGISwapChainApplicationClass@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":170400,"/size":16,"@id":"?AddRef@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WKA@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":445264,"/size":240,"@id":"?SetStereoEnabled@CDXGIFactory@@UEAAXH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":131504,"/size":16,"@id":"?_GetEntries@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGIFactory7@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":163904,"/size":40,"@id":"?__private_IsEnabled@?$Feature@U__WilFeatureTraits_Feature_19H2_Rollback@@@wil@@SA_NW4ReportingKind@2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":540328,"/size":60,"@id":"AslpFilePartialViewFree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":165652,"/size":176,"@id":"QueryIsAppRequestingHighPerfGpuByExport_19H1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":542848,"/size":160,"@id":"SdbGetMatchingPackage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":155971,"/size":139,"@id":"__imp_load_SetRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":161968,"/size":18,"@id":"__imp_load_SetWindowLongPtrA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":276202,"/size":19,"@id":"`CDXGIOutputDuplication::CDXGIOutputDuplication'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":404036,"/size":45,"@id":"`CDXGISwapChain::CreateWindowedIntermediateProxy'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":182526,"/size":12,"@id":"`CDXGISwapChain::SetFullscreenState'::`1'::dtor$3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":345536,"/size":32,"@id":"`std::_List_buy<std::pair<HWND__ * const,CLazyModule::DCompositionInfo>,std::allocator<std::pair<HWND__ * const,CLazyModule::DCompositionInfo> > >::_Buynode<HWND__ * &,CLazyModule::DCompositionInfo>'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":370248,"/size":12,"@id":"??1CDXGISwapChainApplicationClass@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":171824,"/size":16,"@id":"?AddRef@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WKA@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":445632,"/size":240,"@id":"?SetStereoEnabled@CDXGIFactory@@UEAAXH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132448,"/size":16,"@id":"?_GetEntries@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGIFactory7@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":164848,"/size":40,"@id":"?__private_IsEnabled@?$Feature@U__WilFeatureTraits_Feature_19H2_Rollback@@@wil@@SA_NW4ReportingKind@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":540696,"/size":60,"@id":"AslpFilePartialViewFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":167072,"/size":176,"@id":"QueryIsAppRequestingHighPerfGpuByExport_19H1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":543216,"/size":160,"@id":"SdbGetMatchingPackage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":156915,"/size":139,"@id":"__imp_load_SetRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":162912,"/size":18,"@id":"__imp_load_SetWindowLongPtrA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":276682,"/size":19,"@id":"`CDXGIOutputDuplication::CDXGIOutputDuplication'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":404404,"/size":45,"@id":"`CDXGISwapChain::CreateWindowedIntermediateProxy'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":183950,"/size":12,"@id":"`CDXGISwapChain::SetFullscreenState'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":346036,"/size":32,"@id":"`std::_List_buy<std::pair<HWND__ * const,CLazyModule::DCompositionInfo>,std::allocator<std::pair<HWND__ * const,CLazyModule::DCompositionInfo> > >::_Buynode<HWND__ * &,CLazyModule::DCompositionInfo>'::`1'::catch$0"}

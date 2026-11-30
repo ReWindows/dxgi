@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 235 member(s).
+// Reconstructed from dxgi.dll by Windissect. 237 member(s).
 class CDXGISwapChain {
 public:
     class CCreateFullscreenSentinel;

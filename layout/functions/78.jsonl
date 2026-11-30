@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":173516,"/size":119,"@id":"<lambda_6abcb3e74ec685e0d7ae5a9d8841ce17>::operator()"}
-{"/cfg_edges":[],"/instructions":[],"/rva":97276,"/size":60,"@id":"??0CDestructionNotifier@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":267808,"/size":48,"@id":"??_E?$__base@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":314240,"/size":112,"@id":"??_ECSourceBitsDIBSection@@UEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":131600,"/size":16,"@id":"?AddRef@?$CDXGIIUnknownNotifier@VCDXGISwapChain@@VCDXGIFactory@@@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":541452,"/size":164,"@id":"SdbGetDatabaseGUID"}
-{"/cfg_edges":[],"/instructions":[],"/rva":583824,"/size":88,"@id":"SdbpInsertSDBLookupEntry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":155076,"/size":218,"@id":"__security_init_cookie"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174940,"/size":119,"@id":"<lambda_6abcb3e74ec685e0d7ae5a9d8841ce17>::operator()"}
+{"/cfg_edges":[],"/instructions":[],"/rva":98188,"/size":60,"@id":"??0CDestructionNotifier@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":268288,"/size":48,"@id":"??_E?$__base@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":314720,"/size":112,"@id":"??_ECSourceBitsDIBSection@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132544,"/size":16,"@id":"?AddRef@?$CDXGIIUnknownNotifier@VCDXGISwapChain@@VCDXGIFactory@@@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":541820,"/size":164,"@id":"SdbGetDatabaseGUID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":584192,"/size":88,"@id":"SdbpInsertSDBLookupEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":156020,"/size":218,"@id":"__security_init_cookie"}

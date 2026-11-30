@@ -2,6 +2,7 @@
 {"@id":"?CreateInstance@?$CComCreator@V?$CComCachedTearOffObject@VCDXGISwapChainDWMLegacy@@@ATL@@@ATL@@SAJPEAXAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?CreateInstance@?$CComCreator@V?$CComCachedTearOffObject@VCDXGISwapChainDWMLegacy@@@ATL@@@ATL@@SAJPEAXAEBU_GUID@@PEAPEAX@Z","ATL::CComCreator<ATL::CComCachedTearOffObject<CDXGISwapChainDWMLegacy> >::CreateInstance"]}
 {"@id":"?QueryInterface@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WKI@EAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WKI@EAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?RemoveOutput@CDXGIAdapter@@QEAAXPEAVCDXGIOutput@@@Z","symbol_ids":["?RemoveOutput@CDXGIAdapter@@QEAAXPEAVCDXGIOutput@@@Z"]}
+{"@id":"?ReportUsageToService@?$Feature@U__WilFeatureTraits_Feature_Servicing_2002d_24026306@@@wil@@CAX_NW4ReportingKind@2@_K@Z","symbol_ids":["?ReportUsageToService@?$Feature@U__WilFeatureTraits_Feature_Servicing_2002d_24026306@@@wil@@CAX_NW4ReportingKind@2@_K@Z"]}
 {"@id":"`CDXGIOutput::GetDisplaySurfaceDataForDIB'::`1'::catch$8","symbol_ids":["`CDXGIOutput::GetDisplaySurfaceDataForDIB'::`1'::catch$8"]}
 {"@id":"`CLazyModule::DCompositionInfo::SetSwapChain'::`1'::dtor$2","symbol_ids":["`CLazyModule::DCompositionInfo::SetSwapChain'::`1'::dtor$2"]}
 {"@id":"`dynamic atexit destructor for 'g_Telemetry''","symbol_ids":["`dynamic atexit destructor for 'g_Telemetry''"]}
