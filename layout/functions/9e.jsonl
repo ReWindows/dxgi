@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":232820,"/size":324,"@id":"??$_Adjust_heap@PEAUCDXGIEnumeratedMode@@_JU1@U?$less@VCDXGIModeDesc@@@std@@@std@@YAXPEAUCDXGIEnumeratedMode@@_J1$$QEAU1@U?$less@VCDXGIModeDesc@@@0@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":289036,"/size":121,"@id":"??0?$TComObject@V?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@QEAA@PEAXAEBUTConstructorArgs@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@AEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":233236,"/size":324,"@id":"??$_Adjust_heap@PEAUCDXGIEnumeratedMode@@_JU1@U?$less@VCDXGIModeDesc@@@std@@@std@@YAXPEAUCDXGIEnumeratedMode@@_J1$$QEAU1@U?$less@VCDXGIModeDesc@@@0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":289180,"/size":121,"@id":"??0?$TComObject@V?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@QEAA@PEAXAEBUTConstructorArgs@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@AEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":18728,"/size":165,"@id":"??0CDXGIEnumeratedMode@@QEAA@AEBU_D3DKMT_DISPLAYMODE@@W4DXGI_FORMAT@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":120256,"/size":56,"@id":"??_Elength_error@std@@UEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":375252,"/size":95,"@id":"?RegDWORD@@YA_NPEAUHKEY__@@PEBDPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":375368,"/size":95,"@id":"?RegDWORD@@YA_NPEAUHKEY__@@PEBDPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":138829,"/size":12,"@id":"`CDXGIFactory::CreateSwapChainValidate'::`1'::dtor$1"}

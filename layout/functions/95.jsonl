@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":358912,"/size":256,"@id":"?SetStereoEnabled@CDXGIFactory@@UEAAXH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":360064,"/size":256,"@id":"?SetStereoEnabled@CDXGIFactory@@UEAAXH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":21604,"/size":52,"@id":"?_Ufill@?$vector@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@std@@U?$_Wrap_alloc@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@std@@@std@@@2@@std@@IEAAPEAV?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@2@PEAV32@_KPEBV32@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":125920,"/size":32,"@id":"__imp_load_SetRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":205882,"/size":19,"@id":"`CDXGIOutputDuplication::CDXGIOutputDuplication'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205978,"/size":19,"@id":"`CDXGIOutputDuplication::CDXGIOutputDuplication'::`1'::dtor$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":141695,"/size":12,"@id":"`CDXGISwapChain::SetFullscreenState'::`1'::dtor$3"}

@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":310836,"/size":569,"@id":"?GetOutput@CDXGIFactory@@AEAA?AV?$CComPtr@UIDXGIOutput@@@ATL@@AEBU_LUID@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":310932,"/size":569,"@id":"?GetOutput@CDXGIFactory@@AEAA?AV?$CComPtr@UIDXGIOutput@@@ATL@@AEBU_LUID@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":39072,"/size":351,"@id":"?InstanceThunks@CDXGIBaseAdapter@@UEAAJW4DXGI_THUNKS_VERSION@@PEAIIPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":12608,"/size":131,"@id":"?RegisterStereoStatusEvent@CDXGIFactory@@UEAAJPEAXPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":103148,"/size":35,"@id":"?RemoveAll@?$CSimpleArray@GV?$CSimpleArrayEqualHelper@G@ATL@@@ATL@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":267616,"/size":144,"@id":"?SetHudSupported@CDXGIOutput@@QEBAX_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":268032,"/size":144,"@id":"?SetHudSupported@CDXGIOutput@@QEBAX_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":129904,"/size":32,"@id":"__imp_load_DestroyWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":130672,"/size":32,"@id":"__imp_load_LoadIconA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":294671,"/size":40,"@id":"`CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList>::Blt'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":294815,"/size":40,"@id":"`CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList>::Blt'::`1'::catch$0"}

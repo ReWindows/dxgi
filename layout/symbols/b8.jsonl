@@ -1,10 +1,10 @@
-{"/rva":203648,"/size":0,"/vaddr":6442654592,"@id":"??1?$CComPtr@UIDXGIDevice1@@@ATL@@QEAA@XZ"}
-{"/rva":403832,"/size":0,"/vaddr":6442854776,"@id":"??_C@_0BD@CCEDDPFJ@D3DKMTCreateDevice?$AA@"}
-{"/rva":133040,"/size":0,"/vaddr":6442583984,"@id":"?CreateSubresourceSurface@?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAJIPEAPEAUIDXGISurface2@@@Z"}
+{"/rva":203744,"/size":0,"/vaddr":6442654688,"@id":"??1?$CComPtr@UIDXGIDevice1@@@ATL@@QEAA@XZ"}
+{"/rva":403848,"/size":0,"/vaddr":6442854792,"@id":"??_C@_0BD@CCEDDPFJ@D3DKMTCreateDevice?$AA@"}
+{"/rva":133056,"/size":0,"/vaddr":6442584000,"@id":"?CreateSubresourceSurface@?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAJIPEAPEAUIDXGISurface2@@@Z"}
 {"/rva":98592,"/size":48,"/vaddr":6442549536,"@id":"?GetHardwareProtection@CDXGISwapChain@@UEAAJPEAH@Z"}
-{"/rva":133232,"/size":16,"/vaddr":6442584176,"@id":"?GetParent@CDXGISwapChain@@WIA@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":133248,"/size":16,"/vaddr":6442584192,"@id":"?GetParent@CDXGISwapChain@@WIA@EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/procedure_size":149,"/rva":64288,"/size":149,"/vaddr":6442515232,"@id":"CDXGIFactory::EnumAdapters"}
-{"/procedure_size":12,"/rva":368295,"/size":12,"/vaddr":6442819239,"@id":"`ATL::CComObject<CDXGI2Factory>::CComObject<CDXGI2Factory>'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":290675,"/size":12,"/vaddr":6442741619,"@id":"`CMTUseCountedObject<CDXGIIndirectSwapChain>::~CMTUseCountedObject<CDXGIIndirectSwapChain>'::`1'::dtor$0"}
-{"/procedure_size":32,"/rva":273103,"/size":32,"/vaddr":6442724047,"@id":"`std::_List_buy<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo>,std::allocator<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo> > >::_Buynode<HWND__ * __ptr64 & __ptr64,CLazyModule::DCompositionInfo>'::`1'::catch$0"}
-{"/rva":500544,"/size":0,"/vaddr":6442951488,"@id":"ext-ms-win-ntuser-windowclass-l1-1-1_NULL_THUNK_DATA_DLB"}
+{"/procedure_size":12,"/rva":368615,"/size":12,"/vaddr":6442819559,"@id":"`ATL::CComObject<CDXGI2Factory>::CComObject<CDXGI2Factory>'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":290819,"/size":12,"/vaddr":6442741763,"@id":"`CMTUseCountedObject<CDXGIIndirectSwapChain>::~CMTUseCountedObject<CDXGIIndirectSwapChain>'::`1'::dtor$0"}
+{"/procedure_size":32,"/rva":273471,"/size":32,"/vaddr":6442724415,"@id":"`std::_List_buy<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo>,std::allocator<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo> > >::_Buynode<HWND__ * __ptr64 & __ptr64,CLazyModule::DCompositionInfo>'::`1'::catch$0"}
+{"/rva":500560,"/size":0,"/vaddr":6442951504,"@id":"ext-ms-win-ntuser-windowclass-l1-1-1_NULL_THUNK_DATA_DLB"}

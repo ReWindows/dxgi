@@ -1,11 +1,11 @@
 {"/rva":26488,"/size":0,"/vaddr":6442477432,"@id":"??$IsCaptureEnabled@$$A6AJAEBU_GUID@@PEAPEAX@Z@DXCapture@@YAP6AJAEBU_GUID@@PEAPEAX@ZP6AJ01@ZPEBD3@Z"}
 {"/rva":114168,"/size":0,"/vaddr":6442565112,"@id":"??0CDDI_PRIMARY_DESC@@QEAA@IAEBUDXGI_MODE_DESC1@@W4DXGI_MODE_ROTATION@@I@Z"}
-{"/rva":241728,"/size":104,"/vaddr":6442692672,"@id":"??1CETWEvent_IDXGIOutput_FindClosestMatchingMode@@QEAA@XZ"}
-{"/rva":405008,"/size":0,"/vaddr":6442855952,"@id":"??_C@_0CA@IKEDNEKH@D3DKMTOpenAdapterFromDeviceName?$AA@"}
+{"/rva":242144,"/size":104,"/vaddr":6442693088,"@id":"??1CETWEvent_IDXGIOutput_FindClosestMatchingMode@@QEAA@XZ"}
+{"/rva":405024,"/size":0,"/vaddr":6442855968,"@id":"??_C@_0CA@IKEDNEKH@D3DKMTOpenAdapterFromDeviceName?$AA@"}
 {"/rva":123520,"/size":64,"/vaddr":6442574464,"@id":"??_Gtype_info@@UEAAPEAXI@Z"}
 {"/rva":109808,"/size":0,"/vaddr":6442560752,"@id":"?CreateFullscreenObjects@CDXGISwapChain@@IEAAXPEAVCDXGIOutput@@PEBUCDXGIEnumeratedMode@@IIPEBI@Z"}
-{"/rva":202080,"/size":0,"/vaddr":6442653024,"@id":"?UCEstablishCyclicReferences@CDXGIIndirectSwapChain@@UEAAXXZ"}
-{"/rva":428024,"/size":0,"/vaddr":6442878968,"@id":"WNF_IMSN_IMMERSIVEMONITORCHANGED"}
+{"/rva":202176,"/size":0,"/vaddr":6442653120,"@id":"?UCEstablishCyclicReferences@CDXGIIndirectSwapChain@@UEAAXXZ"}
+{"/rva":428056,"/size":0,"/vaddr":6442879000,"@id":"WNF_IMSN_IMMERSIVEMONITORCHANGED"}
 {"/rva":549576,"/size":0,"/vaddr":6443000520,"@id":"__imp_EqualRgn"}
-{"/rva":399296,"/size":0,"/vaddr":6442850240,"@id":"__imp_NtBindCompositionSurface"}
+{"/rva":399312,"/size":0,"/vaddr":6442850256,"@id":"__imp_NtBindCompositionSurface"}
 {"/procedure_size":32,"/rva":135127,"/size":32,"/vaddr":6442586071,"@id":"`std::vector<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<SGuid const ,CPrivateData> > > >,std::_Wrap_alloc<std::allocator<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<SGuid const ,CPrivateData> > > > > > >::_Reallocate'::`1'::catch$0"}

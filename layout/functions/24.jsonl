@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":291124,"/size":24,"@id":"??1CFinalReleaseSentinel@?$TComObject@V?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":291268,"/size":24,"@id":"??1CFinalReleaseSentinel@?$TComObject@V?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":123628,"/size":12,"@id":"??1exception@@UEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":61856,"/size":478,"@id":"?EvalAvailability@StereoModuleData@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":344820,"/size":44,"@id":"?Release@?$CComPtrBase@UIDXGIDeviceInternal3@@@ATL@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":277788,"/size":452,"@id":"?RemoveGlobalDCompositionInfo@CLazyModule@@QEAAXPEAUHWND__@@PEAUIUnknown@@_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":266240,"/size":475,"@id":"?ResolvingNonConvertingCopy@@YAXPEAUIDXGIDeviceInternal3@@PEAUIDXGIResource@@1PEBUSUBRESOURCE_BLT_MAP@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":218624,"/size":144,"@id":"?SetVideoMemoryReservation@CDXGIAdapter@@UEAAJIW4DXGI_MEMORY_SEGMENT_GROUP@@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":353588,"/size":12,"@id":"`CDXGISwapChain::UseCrossAdapterFlip'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":345972,"/size":44,"@id":"?Release@?$CComPtrBase@UIDXGIDeviceInternal3@@@ATL@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":278156,"/size":452,"@id":"?RemoveGlobalDCompositionInfo@CLazyModule@@QEAAXPEAUHWND__@@PEAUIUnknown@@_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":266656,"/size":475,"@id":"?ResolvingNonConvertingCopy@@YAXPEAUIDXGIDeviceInternal3@@PEAUIDXGIResource@@1PEBUSUBRESOURCE_BLT_MAP@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":219040,"/size":144,"@id":"?SetVideoMemoryReservation@CDXGIAdapter@@UEAAJIW4DXGI_MEMORY_SEGMENT_GROUP@@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":354740,"/size":12,"@id":"`CDXGISwapChain::UseCrossAdapterFlip'::`1'::dtor$0"}

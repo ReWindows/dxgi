@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":229080,"/size":156,"@id":"??$StretchScanline@$0FJ@$0BI@@@YAXPEAEII0II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":229496,"/size":156,"@id":"??$StretchScanline@$0FJ@$0BI@@@YAXPEAEII0II@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":107376,"/size":124,"@id":"?FlushDevice@CDXGIIndirectSwapChain@@AEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":372480,"/size":112,"@id":"?Release@?$CComObject@VCDXGI2Enumeration@@@ATL@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":372800,"/size":112,"@id":"?Release@?$CComObject@VCDXGI2Enumeration@@@ATL@@UEAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":128368,"/size":32,"@id":"__imp_load_GetDC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":140216,"/size":12,"@id":"`CDXGISwapChain::FinalConstruct'::`1'::dtor$5"}
 {"/cfg_edges":[],"/instructions":[],"/rva":136904,"/size":51,"@id":"`std::_Uninit_move<SAdapterDesc * __ptr64,SAdapterDesc * __ptr64,std::allocator<SAdapterDesc>,SAdapterDesc>'::`1'::catch$0"}

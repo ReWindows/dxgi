@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":107168,"/size":48,"@id":"?DXGI_SDK_MSG_SWAPCHAIN@@YAXPEAUIDXGIDebugProducer@@W4DXGI_Message_Id@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":337952,"/size":48,"@id":"?GetCurrentProxySurface@CDXGISwapChain@@IEAAPEAUIDXGIResource@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":217360,"/size":48,"@id":"?IsLda@CDXGIBaseAdapter@@UEAA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":278724,"/size":60,"@id":"?SafeAddUse@?$CMTUseCountedObjectRootEx@UILockOwner@@@@QEAAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":218768,"/size":172,"@id":"?UnregisterDestructionCallback@CDestructionNotifier@@UEAAJI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":220216,"/size":168,"@id":"Template_ppqpt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":339104,"/size":48,"@id":"?GetCurrentProxySurface@CDXGISwapChain@@IEAAPEAUIDXGIResource@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":217776,"/size":48,"@id":"?IsLda@CDXGIBaseAdapter@@UEAA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":279092,"/size":60,"@id":"?SafeAddUse@?$CMTUseCountedObjectRootEx@UILockOwner@@@@QEAAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":219184,"/size":172,"@id":"?UnregisterDestructionCallback@CDestructionNotifier@@UEAAJI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":220632,"/size":168,"@id":"Template_ppqpt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":129472,"/size":32,"@id":"__imp_load_SetWindowsHookExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":136451,"/size":12,"@id":"`CDXGIAdapter::EnumOutputsImpl'::`1'::dtor$1"}

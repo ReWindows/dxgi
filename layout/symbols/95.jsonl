@@ -1,9 +1,9 @@
-{"/rva":404264,"/size":0,"/vaddr":6442855208,"@id":"??_C@_0CE@HJAFEAFG@D3DKMTSetSyncRefreshCountWaitTar@"}
-{"/rva":358912,"/size":256,"/vaddr":6442809856,"@id":"?SetStereoEnabled@CDXGIFactory@@UEAAXH@Z"}
+{"/rva":404280,"/size":0,"/vaddr":6442855224,"@id":"??_C@_0CE@HJAFEAFG@D3DKMTSetSyncRefreshCountWaitTar@"}
+{"/rva":360064,"/size":256,"/vaddr":6442811008,"@id":"?SetStereoEnabled@CDXGIFactory@@UEAAXH@Z"}
 {"/rva":21604,"/size":0,"/vaddr":6442472548,"@id":"?_Ufill@?$vector@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@std@@U?$_Wrap_alloc@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@std@@@std@@@2@@std@@IEAAPEAV?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@2@PEAV32@_KPEBV32@@Z"}
 {"/procedure_size":308,"/rva":23936,"/size":308,"/vaddr":6442474880,"@id":"CDXGIFactory::SwapChainDeath"}
-{"/rva":429200,"/size":0,"/vaddr":6442880144,"@id":"IDXGIFactory_EnumAdapters_Start"}
+{"/rva":429232,"/size":0,"/vaddr":6442880176,"@id":"IDXGIFactory_EnumAdapters_Start"}
 {"/rva":549368,"/size":0,"/vaddr":6443000312,"@id":"__imp_CreateWindowExA"}
 {"/rva":125920,"/size":32,"/vaddr":6442576864,"@id":"__imp_load_SetRect"}
-{"/procedure_size":19,"/rva":205882,"/size":19,"/vaddr":6442656826,"@id":"`CDXGIOutputDuplication::CDXGIOutputDuplication'::`1'::dtor$2"}
+{"/procedure_size":19,"/rva":205978,"/size":19,"/vaddr":6442656922,"@id":"`CDXGIOutputDuplication::CDXGIOutputDuplication'::`1'::dtor$2"}
 {"/procedure_size":12,"/rva":141695,"/size":12,"/vaddr":6442592639,"@id":"`CDXGISwapChain::SetFullscreenState'::`1'::dtor$3"}

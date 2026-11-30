@@ -1,14 +1,14 @@
 {"/rva":106784,"/size":0,"/vaddr":6442557728,"@id":"??1?$CUseCountedObjectRootEx@UILockOwner@@@@QEAA@XZ"}
-{"/rva":403688,"/size":0,"/vaddr":6442854632,"@id":"??_C@_0BE@LBBDPMPA@D3DKMTCreateContext?$AA@"}
-{"/rva":402648,"/size":0,"/vaddr":6442853592,"@id":"??_C@_0BM@NMGMHFLK@MaximizedWindowedFullscreen?$AA@"}
-{"/rva":404480,"/size":0,"/vaddr":6442855424,"@id":"??_C@_0BN@NHIGIJMD@D3DKMTOutputDuplGetFrameInfo?$AA@"}
-{"/rva":432552,"/size":0,"/vaddr":6442883496,"@id":"??_C@_11LOCGONAA@?$AA?$AA@"}
-{"/rva":208664,"/size":124,"/vaddr":6442659608,"@id":"?ConvertNTStatusToHResult@CDXGIOutputDuplication@@AEAAJJ@Z"}
-{"/rva":133024,"/size":16,"/vaddr":6442583968,"@id":"?GetContainingOutput@CDXGISwapChain@@WHI@EAAJPEAPEAUIDXGIOutput@@@Z"}
+{"/rva":403704,"/size":0,"/vaddr":6442854648,"@id":"??_C@_0BE@LBBDPMPA@D3DKMTCreateContext?$AA@"}
+{"/rva":402664,"/size":0,"/vaddr":6442853608,"@id":"??_C@_0BM@NMGMHFLK@MaximizedWindowedFullscreen?$AA@"}
+{"/rva":404496,"/size":0,"/vaddr":6442855440,"@id":"??_C@_0BN@NHIGIJMD@D3DKMTOutputDuplGetFrameInfo?$AA@"}
+{"/rva":432584,"/size":0,"/vaddr":6442883528,"@id":"??_C@_11LOCGONAA@?$AA?$AA@"}
+{"/rva":208872,"/size":124,"/vaddr":6442659816,"@id":"?ConvertNTStatusToHResult@CDXGIOutputDuplication@@AEAAJJ@Z"}
+{"/rva":133040,"/size":16,"/vaddr":6442583984,"@id":"?GetContainingOutput@CDXGISwapChain@@WHI@EAAJPEAPEAUIDXGIOutput@@@Z"}
 {"/rva":45120,"/size":0,"/vaddr":6442496064,"@id":"?GetParent@CDXGIBaseAdapter@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/procedure_size":175,"/rva":37376,"/size":175,"/vaddr":6442488320,"@id":"CDXGIAdapter::GetDesc1"}
-{"/rva":497000,"/size":0,"/vaddr":6442947944,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntuser_private_l1_3_1_dll"}
-{"/rva":399008,"/size":0,"/vaddr":6442849952,"@id":"__imp_??1exception@@UEAA@XZ"}
-{"/rva":412080,"/size":0,"/vaddr":6442863024,"@id":"__sz_ext_ms_win_ntuser_private_l1_3_1_dll"}
+{"/rva":497016,"/size":0,"/vaddr":6442947960,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntuser_private_l1_3_1_dll"}
+{"/rva":399024,"/size":0,"/vaddr":6442849968,"@id":"__imp_??1exception@@UEAA@XZ"}
+{"/rva":412112,"/size":0,"/vaddr":6442863056,"@id":"__sz_ext_ms_win_ntuser_private_l1_3_1_dll"}
 {"/procedure_size":44,"/rva":143450,"/size":44,"/vaddr":6442594394,"@id":"``eh vector destructor iterator''::`1'::fin$0"}
 {"/procedure_size":32,"/rva":135025,"/size":32,"/vaddr":6442585969,"@id":"`std::_List_alloc<0,std::_List_base_types<CDXGIFactory * __ptr64,std::allocator<CDXGIFactory * __ptr64> > >::_Buynode0'::`1'::catch$0"}

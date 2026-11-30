@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":14124,"/size":27,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAHAAAO@@@V?$Valid@$0IIHKAAAB@@@VNoOp@@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@@@VDXGIContractHrBase@@@@QEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":58576,"/size":16,"@id":"?D3DKMTEscape@CDXGKernelEnumeration@@EEAAJPEBU_D3DKMT_ESCAPE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":357044,"/size":44,"@id":"?FormatExists@CD3D11FormatHelper@@SA_NW4DXGI_FORMAT@@W4D3D_FEATURE_LEVEL@@W4eExtendedFormatFeatures@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":358196,"/size":44,"@id":"?FormatExists@CD3D11FormatHelper@@SA_NW4DXGI_FORMAT@@W4D3D_FEATURE_LEVEL@@W4eExtendedFormatFeatures@1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":73364,"/size":32,"@id":"?IsBltRedirected@CDXGISwapChain@@IEBA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":319456,"/size":32,"@id":"?Release@?$CDelegatingUseCountedObject@V?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":319552,"/size":32,"@id":"?Release@?$CDelegatingUseCountedObject@V?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@UEAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":37560,"/size":293,"@id":"?RemoveOutput@CDXGIAdapter@@QEAAXPEAVCDXGIOutput@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":283620,"/size":792,"@id":"Template_ppppccPR5ppqqqqqqqqqqptqqtxxPR5PR5pxcq"}
+{"/cfg_edges":[],"/instructions":[],"/rva":283764,"/size":792,"@id":"Template_ppppccPR5ppqqqqqqqqqqptqqtxxPR5PR5pxcq"}
 {"/cfg_edges":[],"/instructions":[],"/rva":138471,"/size":16,"@id":"`CDXGIFactory::~CDXGIFactory'::`1'::dtor$10"}
 {"/cfg_edges":[],"/instructions":[],"/rva":141781,"/size":27,"@id":"`CDXGISwapChain::CCreateFullscreenSentinel::~CCreateFullscreenSentinel'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":280113,"/size":12,"@id":"`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":280481,"/size":12,"@id":"`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":143824,"/size":3,"@id":"`dynamic atexit destructor for 'g_Telemetry''"}

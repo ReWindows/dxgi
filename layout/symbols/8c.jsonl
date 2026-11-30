@@ -1,16 +1,16 @@
 {"/rva":123640,"/size":12,"/vaddr":6442574584,"@id":"??0exception@@QEAA@AEBV0@@Z"}
-{"/rva":203952,"/size":52,"/vaddr":6442654896,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAB@@@VNoOp@@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@@@USAPIETWHelper@?1??SetTargetRect@CDXGISwapChain@@UEAAJPEBUtagRECT@@@Z@@@QEAAJXZ"}
-{"/rva":439872,"/size":0,"/vaddr":6442890816,"@id":"??_C@_0CG@LJFHJLPH@D3DKMT_ESCAPE_HMD_GET_EDID_BASE_@"}
-{"/rva":132624,"/size":16,"/vaddr":6442583568,"@id":"?AddRef@?$CDelegatingUseCountedObject@V?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@W7EAAKXZ"}
-{"/rva":132720,"/size":16,"/vaddr":6442583664,"@id":"?AddRef@?$CMTUseCountedObject@VCDXGISwapChain@@@@WHI@EAAKXZ"}
-{"/rva":370456,"/size":193,"/vaddr":6442821400,"@id":"?CreateInstance@?$CComObject@VCDXGI2Factory@@@ATL@@SAJPEAPEAV12@@Z"}
+{"/rva":204048,"/size":52,"/vaddr":6442654992,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAB@@@VNoOp@@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@@@USAPIETWHelper@?1??SetTargetRect@CDXGISwapChain@@UEAAJPEBUtagRECT@@@Z@@@QEAAJXZ"}
+{"/rva":439904,"/size":0,"/vaddr":6442890848,"@id":"??_C@_0CG@LJFHJLPH@D3DKMT_ESCAPE_HMD_GET_EDID_BASE_@"}
+{"/rva":132640,"/size":16,"/vaddr":6442583584,"@id":"?AddRef@?$CDelegatingUseCountedObject@V?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@W7EAAKXZ"}
+{"/rva":132736,"/size":16,"/vaddr":6442583680,"@id":"?AddRef@?$CMTUseCountedObject@VCDXGISwapChain@@@@WHI@EAAKXZ"}
+{"/rva":370776,"/size":193,"/vaddr":6442821720,"@id":"?CreateInstance@?$CComObject@VCDXGI2Factory@@@ATL@@SAJPEAPEAV12@@Z"}
 {"/rva":21656,"/size":0,"/vaddr":6442472600,"@id":"?_Insert_n@?$vector@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@@std@@@std@@@std@@U?$_Wrap_alloc@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@@std@@@std@@@std@@@std@@@2@@std@@IEAA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@@std@@@std@@@std@@@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@@std@@@std@@@std@@@std@@@std@@@2@_KAEBV?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@@std@@@std@@@2@@Z"}
 {"/procedure_size":309,"/rva":52064,"/size":309,"/vaddr":6442503008,"@id":"CDXGIOutput::GetMultiplaneOverlayCaps"}
 {"/procedure_size":202,"/rva":70644,"/size":202,"/vaddr":6442521588,"@id":"CDXGISwapChain::CreateSurfaceInternalExtended"}
 {"/procedure_size":177,"/rva":113200,"/size":177,"/vaddr":6442564144,"@id":"CDXGISwapChain::GetFullscreenState"}
-{"/rva":430864,"/size":0,"/vaddr":6442881808,"@id":"EventFindClosestMatchingModeStop"}
-{"/rva":430672,"/size":0,"/vaddr":6442881616,"@id":"EventResizeTargetStart"}
+{"/rva":430896,"/size":0,"/vaddr":6442881840,"@id":"EventFindClosestMatchingModeStop"}
+{"/rva":430704,"/size":0,"/vaddr":6442881648,"@id":"EventResizeTargetStart"}
 {"/rva":514312,"/size":0,"/vaddr":6442965256,"@id":"__hmod__ext_ms_win_rtcore_gdi_object_l1_1_0_dll"}
-{"/rva":398056,"/size":0,"/vaddr":6442849000,"@id":"__imp_TerminateProcess"}
-{"/rva":398464,"/size":0,"/vaddr":6442849408,"@id":"__imp_WaitForSingleObject"}
+{"/rva":398072,"/size":0,"/vaddr":6442849016,"@id":"__imp_TerminateProcess"}
+{"/rva":398480,"/size":0,"/vaddr":6442849424,"@id":"__imp_WaitForSingleObject"}
 {"/procedure_size":35,"/rva":135063,"/size":35,"/vaddr":6442586007,"@id":"`std::vector<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo> > > >,std::_Wrap_alloc<std::allocator<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo> > > > > > >::_Insert_n'::`1'::catch$0"}

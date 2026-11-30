@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":206148,"/size":60,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAACG@@@V?$Valid@$0IIHKAAAB@@@VNoOp@@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@@@VDXGIContractHrBase@@@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206344,"/size":72,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAACG@@@V?$Valid@$0IIHKAAAB@@@VNoOp@@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@@@VDXGIContractHrBase@@@@QEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":63856,"/size":100,"@id":"?FindBasicRender@CDXGIFactory@@AEAAXAEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":36708,"/size":146,"@id":"?OpenAdapter@CDXGIAdapter@@IEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":119600,"/size":144,"@id":"?ReleaseBuffer@CDXGIIndirectSwapChain@@UEAAJIPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":28504,"/size":123,"@id":"?Set@CPrivateData@@IEAAXPEBXII@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":32384,"/size":96,"@id":"?_Chain@?$CMTUseCountedObjectRootEx@UILockOwner@@@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":324216,"/size":128,"@id":"?_Reserve@?$vector@_KV?$allocator@_K@std@@@std@@IEAAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":325364,"/size":128,"@id":"?_Reserve@?$vector@_KV?$allocator@_K@std@@@std@@IEAAX_K@Z"}

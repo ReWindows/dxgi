@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":221612,"/size":712,"@id":"??$GetDisplayModeListImpl@UDXGI_MODE_DESC@@@CDXGIOutput@@QEAAJW4DXGI_FORMAT@@IPEAIPEAUDXGI_MODE_DESC@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":132372,"/size":44,"@id":"??1?$ScopeExit@V<lambda_078b72dd94abf7d63532289aa0d2321f>@@@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":222028,"/size":712,"@id":"??$GetDisplayModeListImpl@UDXGI_MODE_DESC@@@CDXGIOutput@@QEAAJW4DXGI_FORMAT@@IPEAIPEAUDXGI_MODE_DESC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132404,"/size":44,"@id":"??1?$ScopeExit@V<lambda_078b72dd94abf7d63532289aa0d2321f>@@@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":105652,"/size":32,"@id":"??1ProxyFlipInfo@CDXGISwapChain@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":33736,"/size":44,"@id":"??2@YAPEAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":339644,"/size":237,"@id":"?GetPresentViaGdiSrc@CDXGISwapChain@@AEAA?AV?$CComPtr@UIDXGISurface1@@@ATL@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":340796,"/size":237,"@id":"?GetPresentViaGdiSrc@CDXGISwapChain@@AEAA?AV?$CComPtr@UIDXGISurface1@@@ATL@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":106796,"/size":28,"@id":"?SwapEffectSequential@@YA_NW4DXGI_SWAP_EFFECT@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":129536,"/size":32,"@id":"__imp_load_DefWindowProcA"}

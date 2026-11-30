@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":229704,"/size":156,"@id":"??$StretchScanline@$0FJ@$0FH@@@YAXPEAEII0II@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":325124,"/size":84,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAHAAFH@@@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAAEAAC@@@V?$Valid@$0IAAAEAAD@@@VNoOp@@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@@@V?$Valid@$0IAAHAAAO@@@V?$Valid@$0IIHGABHM@@@V?$Valid@$0IIHKAAAF@@@VNoOp@@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@@@@@YAII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":230276,"/size":156,"@id":"??$StretchScanline@$0FJ@$0FH@@@YAXPEAEII0II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":326272,"/size":84,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAHAAFH@@@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAAEAAC@@@V?$Valid@$0IAAAEAAD@@@VNoOp@@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@@@V?$Valid@$0IAAHAAAO@@@V?$Valid@$0IIHGABHM@@@V?$Valid@$0IIHKAAAF@@@VNoOp@@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@@@@@YAII@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":57016,"/size":88,"@id":"?_Grow_to@?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@IEBA_K_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":131664,"/size":32,"@id":"__imp_load_ConvertStringSidToSidW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":131024,"/size":128,"@id":"__tailMerge_ext_ms_win_rtcore_ntuser_dpi_l1_2_0_dll"}
-{"/cfg_edges":[],"/instructions":[],"/rva":288060,"/size":19,"@id":"`CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList>::CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList>'::`1'::dtor$8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":252783,"/size":72,"@id":"`CDXGIOutput::DuplicateOutput1'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":288204,"/size":19,"@id":"`CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList>::CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList>'::`1'::dtor$8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":253199,"/size":72,"@id":"`CDXGIOutput::DuplicateOutput1'::`1'::catch$0"}

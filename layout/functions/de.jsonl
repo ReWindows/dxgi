@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":262112,"/size":448,"@id":"?GetGammaControl@CDXGIOutput@@UEAAJPEAUDXGI_GAMMA_CONTROL@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":310752,"/size":48,"@id":"?GetMultiplaneOverlayCaps@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAJIPEAUDXGI_MULTIPLANE_OVERLAY_CAPS@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":262528,"/size":448,"@id":"?GetGammaControl@CDXGIOutput@@UEAAJPEAUDXGI_GAMMA_CONTROL@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":310848,"/size":48,"@id":"?GetMultiplaneOverlayCaps@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAJIPEAUDXGI_MULTIPLANE_OVERLAY_CAPS@@PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":100284,"/size":157,"@id":"?InsertNotificationRecord@NotificationRegistry@@AEAAJPEAUNotificationRecord@1@_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":320316,"/size":244,"@id":"?ReparentOutputs@@YAXPEAUSAdapterDesc@@0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":320560,"/size":16,"@id":"?ResolveSharedResource@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAXPEAUIDXGIResource@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":320412,"/size":244,"@id":"?ReparentOutputs@@YAXPEAUSAdapterDesc@@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":320656,"/size":16,"@id":"?ResolveSharedResource@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAXPEAUIDXGIResource@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":124096,"/size":52,"@id":"_ValidateImageBase"}

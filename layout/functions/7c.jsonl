@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":234208,"/size":180,"@id":"??$_Median@PEAUCDXGIEnumeratedMode@@U?$less@VCDXGIModeDesc@@@std@@@std@@YAXPEAUCDXGIEnumeratedMode@@00U?$less@VCDXGIModeDesc@@@0@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":288104,"/size":250,"@id":"??0?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@QEAA@AEBUTConstructorArgs@0@PEAUILockOwner@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":132528,"/size":16,"@id":"?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WLA@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":338000,"/size":224,"@id":"?GetDestSize@CDXGISwapChain@@UEAAJPEAI0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":234624,"/size":180,"@id":"??$_Median@PEAUCDXGIEnumeratedMode@@U?$less@VCDXGIModeDesc@@@std@@@std@@YAXPEAUCDXGIEnumeratedMode@@00U?$less@VCDXGIModeDesc@@@0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":288248,"/size":250,"@id":"??0?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@QEAA@AEBUTConstructorArgs@0@PEAUILockOwner@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132544,"/size":16,"@id":"?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WLA@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":339152,"/size":224,"@id":"?GetDestSize@CDXGISwapChain@@UEAAJPEAI0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":38960,"/size":112,"@id":"?SetAdapterCapabilities@CDXGIBaseAdapter@@UEAAXPEAUDXGI_ADAPTER_CAPABILITIES@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":356664,"/size":172,"@id":"Template_ptppp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":272328,"/size":172,"@id":"Template_qqqqx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":357816,"/size":172,"@id":"Template_ptppp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":272696,"/size":172,"@id":"Template_qqqqx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":129056,"/size":32,"@id":"__imp_load_LoadCursorW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":128560,"/size":32,"@id":"__imp_load_PeekMessageA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":123136,"/size":36,"@id":"__security_check_cookie"}

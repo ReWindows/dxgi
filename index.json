@@ -89,6 +89,12 @@
       "first_windows": "10.0.14393.953",
       "key": "1488608687-F079A6DF6EB74CF68999622C9092989D-1",
       "sha256": "f474fe2de7cd300bb8050dc2c5123e4bfcf866c1e2f5b52f87cac13e6a21a6c9"
+    },
+    {
+      "analysis": 3,
+      "first_windows": "10.0.14393.2457",
+      "key": "1534995396-C3EEAD168CF5492CA8119089A6749850-1",
+      "sha256": "ed26dbb9c3656767ca25887cdc3b45cf978afc75e064ff5457a36c7a69e55223"
     }
   ],
   "format": 2,

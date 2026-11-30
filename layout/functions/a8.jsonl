@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":84728,"/size":1476,"@id":"??0CDXGISwapChain@@QEAA@AEBUTConstructorArgs@0@PEAUILockOwner@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":134640,"/size":16,"@id":"?AddRef@?$CComObject@VCDXGI2Display@@@ATL@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":132416,"/size":16,"@id":"?AddRef@?$CComObject@VCDXGIAdapter@@@ATL@@WEJA@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":303904,"/size":32,"@id":"?DestroyTrackedFence@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAJPEAUDXGI_INTERNAL_TRACKED_FENCE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":337392,"/size":36,"@id":"?GetCompositionSurface@CDXGISwapChain@@UEAAJPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132448,"/size":16,"@id":"?AddRef@?$CComObject@VCDXGIAdapter@@@ATL@@WEJA@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":304000,"/size":32,"@id":"?DestroyTrackedFence@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAJPEAUDXGI_INTERNAL_TRACKED_FENCE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":338544,"/size":36,"@id":"?GetCompositionSurface@CDXGISwapChain@@UEAAJPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":107500,"/size":21,"@id":"?HResultFromNT@CDXGIIndirectSwapChain@@CAJJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":133888,"/size":16,"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@WKA@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133904,"/size":16,"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@WKA@EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":18000,"/size":156,"@id":"?SupportsOverlays@CDXGIOutput@@UEAAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":369856,"/size":12,"@id":"`CDXGI2Factory::CreateDisplaySwapChain'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":370176,"/size":12,"@id":"`CDXGI2Factory::CreateDisplaySwapChain'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":140714,"/size":46,"@id":"`CDXGISwapChain::HybridInfo::HybridInfo'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":276624,"/size":12,"@id":"`CLazyModule::ETWRundown'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":276992,"/size":12,"@id":"`CLazyModule::ETWRundown'::`1'::dtor$3"}

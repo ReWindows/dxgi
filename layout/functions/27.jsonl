@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":325032,"/size":92,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAHAAAO@@@V?$Valid@$0IIHKAAAF@@@V?$Valid@$0IHKAAAG@@@V?$Valid@$0IHKAAAH@@@V?$Valid@$0IIHKAAAK@@@V?$Valid@$0IHKAAAB@@@V?$Valid@$0IHKAAAK@@@V?$Valid@$0IHKAACP@@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@@@@@YAII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":326180,"/size":92,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAHAAAO@@@V?$Valid@$0IIHKAAAF@@@V?$Valid@$0IHKAAAG@@@V?$Valid@$0IHKAAAH@@@V?$Valid@$0IIHKAAAK@@@V?$Valid@$0IHKAAAB@@@V?$Valid@$0IHKAAAK@@@V?$Valid@$0IHKAACP@@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@@@@@YAII@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":46416,"/size":32,"@id":"??1UniqueHMODULE@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":14160,"/size":143,"@id":"?Init@HardwareContentProtectionTeardownModuleData@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":217648,"/size":160,"@id":"?RegisterDestructionCallback@CDestructionNotifier@@UEAAJP6AXPEAX@Z0PEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":218064,"/size":160,"@id":"?RegisterDestructionCallback@CDestructionNotifier@@UEAAJP6AXPEAX@Z0PEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":61712,"/size":24,"@id":"?ReleaseLock@CLockedFactoryChild@@UEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":137979,"/size":12,"@id":"`CDXGIFactory::FinalRelease'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":140591,"/size":49,"@id":"`CDXGISwapChain::HybridInfo::~HybridInfo'::`1'::dtor$4"}

@@ -1,13 +1,13 @@
 {"/rva":12252,"/size":0,"/vaddr":6442463196,"@id":"??4?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAB@@@VNoOp@@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@@@USAPIETWHelper@?1??CheckPresentDurationSupport@CDXGISwapChain@@UEAAJIPEAI0@Z@@@QEAA?AV0@J@Z"}
-{"/rva":203816,"/size":64,"/vaddr":6442654760,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAB@@@V?$Valid@$0IIHKAAAF@@@V?$Valid@$0IIHKAAAL@@@V?$Valid@$0IIHKAAAE@@@VNoOp@@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@@@VDXGIContractHrBase@@@@QEAAJXZ"}
-{"/rva":408376,"/size":0,"/vaddr":6442859320,"@id":"??_C@_0BC@ENOOLCNF@not?5enough?5memory?$AA@"}
-{"/rva":433840,"/size":0,"/vaddr":6442884784,"@id":"??_C@_0CA@FDPHJDKL@D3DKMTGetCachedHybridQueryValue?$AA@"}
+{"/rva":203912,"/size":64,"/vaddr":6442654856,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAB@@@V?$Valid@$0IIHKAAAF@@@V?$Valid@$0IIHKAAAL@@@V?$Valid@$0IIHKAAAE@@@VNoOp@@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@@@VDXGIContractHrBase@@@@QEAAJXZ"}
+{"/rva":408392,"/size":0,"/vaddr":6442859336,"@id":"??_C@_0BC@ENOOLCNF@not?5enough?5memory?$AA@"}
+{"/rva":433872,"/size":0,"/vaddr":6442884816,"@id":"??_C@_0CA@FDPHJDKL@D3DKMTGetCachedHybridQueryValue?$AA@"}
 {"/rva":37376,"/size":0,"/vaddr":6442488320,"@id":"?GetDesc1@CDXGIAdapter@@UEAAJPEAUDXGI_ADAPTER_DESC1@@@Z"}
-{"/rva":357776,"/size":71,"/vaddr":6442808720,"@id":"?IsStereoEnabledInternal@StereoModuleData@@SA_NXZ"}
-{"/rva":133040,"/size":0,"/vaddr":6442583984,"@id":"?Map@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAJPEAUIDXGIResource@@IPEAUDXGI_MAPPED_RECT@@I@Z"}
-{"/rva":133840,"/size":16,"/vaddr":6442584784,"@id":"?Release@?$CComObject@VCDXGIAdapter@@@ATL@@WII@EAAKXZ"}
-{"/rva":501928,"/size":0,"/vaddr":6442952872,"@id":"__IMPORT_DESCRIPTOR_KERNELBASE"}
+{"/rva":358928,"/size":71,"/vaddr":6442809872,"@id":"?IsStereoEnabledInternal@StereoModuleData@@SA_NXZ"}
+{"/rva":133056,"/size":0,"/vaddr":6442584000,"@id":"?Map@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAJPEAUIDXGIResource@@IPEAUDXGI_MAPPED_RECT@@I@Z"}
+{"/rva":133856,"/size":16,"/vaddr":6442584800,"@id":"?Release@?$CComObject@VCDXGIAdapter@@@ATL@@WII@EAAKXZ"}
+{"/rva":501944,"/size":0,"/vaddr":6442952888,"@id":"__IMPORT_DESCRIPTOR_KERNELBASE"}
 {"/rva":129504,"/size":32,"/vaddr":6442580448,"@id":"__imp_load_UnhookWindowsHookEx"}
 {"/rva":131952,"/size":80,"/vaddr":6442582896,"@id":"_alloca_probe"}
 {"/procedure_size":12,"/rva":141177,"/size":12,"/vaddr":6442592121,"@id":"`CDXGISwapChain::CPrepWin32Sentinel::PrepWin32AndReturnAddRefedOutput'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":285537,"/size":12,"/vaddr":6442736481,"@id":"`std::_Med3<SAdapterDesc * __ptr64>'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":285681,"/size":12,"/vaddr":6442736625,"@id":"`std::_Med3<SAdapterDesc * __ptr64>'::`1'::dtor$0"}

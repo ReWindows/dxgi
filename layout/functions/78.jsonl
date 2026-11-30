@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":47596,"/size":60,"@id":"??0CDestructionNotifier@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":243072,"/size":112,"@id":"??_ECSourceBitsDIBSection@@UEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":132864,"/size":16,"@id":"?AddRef@?$CDXGIIUnknownNotifier@VCDXGISwapChain@@VCDXGIFactory@@@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":244732,"/size":44,"@id":"?ClosestMatch@CClosestMMHelper@@QEBA?AUCDXGIEnumeratedMode@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":243488,"/size":112,"@id":"??_ECSourceBitsDIBSection@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132880,"/size":16,"@id":"?AddRef@?$CDXGIIUnknownNotifier@VCDXGISwapChain@@VCDXGIFactory@@@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":245148,"/size":44,"@id":"?ClosestMatch@CClosestMMHelper@@QEBA?AUCDXGIEnumeratedMode@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":124148,"/size":214,"@id":"__security_init_cookie"}

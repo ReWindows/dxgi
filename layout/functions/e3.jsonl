@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":223876,"/size":156,"@id":"??$StretchScanline@$09$0FH@@@YAXPEAEII0II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":224448,"/size":156,"@id":"??$StretchScanline@$09$0FH@@@YAXPEAEII0II@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":115632,"/size":252,"@id":"?LogCreateSwapChainEvent@CDXGITelemetryHelper@@QEAAXPEBUDXGI_SWAP_CHAIN_DESC@@PEAPEAUIDXGISwapChainDWM@@J@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8512,"/size":673,"@id":"?Present@CDXGISwapChain@@UEAAJII@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":32480,"/size":16,"@id":"?_GetEntries@?$CDXGIUseCountedDeviceSubObjectImpl@UIDXGISwapChain4@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ"}

@@ -1,13 +1,13 @@
-{"/rva":204148,"/size":60,"/vaddr":6442655092,"@id":"??1?$CComPtr@VCDXGIAdapter@@@ATL@@QEAA@XZ"}
-{"/rva":368700,"/size":36,"/vaddr":6442819644,"@id":"??1CDXGI2Factory@@QEAA@XZ"}
-{"/rva":403968,"/size":0,"/vaddr":6442854912,"@id":"??_C@_0BI@CEGKHHPC@D3DKMTQueryResourceInfo?$AA@"}
-{"/rva":409064,"/size":0,"/vaddr":6442860008,"@id":"??_C@_0N@IMHKKLEM@not_a_socket?$AA@"}
-{"/rva":132432,"/size":0,"/vaddr":6442583376,"@id":"?AddRef@?$CComObject@VCDXGIAdapter@@@ATL@@WII@EAAKXZ"}
-{"/rva":257280,"/size":96,"/vaddr":6442708224,"@id":"?GetDisplayModeList1@CDXGIOutput@@UEAAJW4DXGI_FORMAT@@IPEAIPEAUDXGI_MODE_DESC1@@@Z"}
-{"/rva":429504,"/size":0,"/vaddr":6442880448,"@id":"IDXGIOutput_GetDisplayModeList_Start"}
-{"/rva":501668,"/size":0,"/vaddr":6442952612,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-version-l1-1-0"}
+{"/rva":204244,"/size":60,"/vaddr":6442655188,"@id":"??1?$CComPtr@VCDXGIAdapter@@@ATL@@QEAA@XZ"}
+{"/rva":369020,"/size":36,"/vaddr":6442819964,"@id":"??1CDXGI2Factory@@QEAA@XZ"}
+{"/rva":403984,"/size":0,"/vaddr":6442854928,"@id":"??_C@_0BI@CEGKHHPC@D3DKMTQueryResourceInfo?$AA@"}
+{"/rva":409080,"/size":0,"/vaddr":6442860024,"@id":"??_C@_0N@IMHKKLEM@not_a_socket?$AA@"}
+{"/rva":132464,"/size":0,"/vaddr":6442583408,"@id":"?AddRef@?$CComObject@VCDXGIAdapter@@@ATL@@WII@EAAKXZ"}
+{"/rva":257696,"/size":96,"/vaddr":6442708640,"@id":"?GetDisplayModeList1@CDXGIOutput@@UEAAJW4DXGI_FORMAT@@IPEAIPEAUDXGI_MODE_DESC1@@@Z"}
+{"/rva":429536,"/size":0,"/vaddr":6442880480,"@id":"IDXGIOutput_GetDisplayModeList_Start"}
+{"/rva":501684,"/size":0,"/vaddr":6442952628,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-version-l1-1-0"}
 {"/rva":549736,"/size":0,"/vaddr":6443000680,"@id":"__imp_ChangeDisplaySettingsExW"}
 {"/rva":129664,"/size":32,"/vaddr":6442580608,"@id":"__imp_load_GetWindowDisplayAffinity"}
 {"/procedure_size":12,"/rva":137790,"/size":12,"/vaddr":6442588734,"@id":"`CDXGIFactory::CreateSoftwareAdapter'::`1'::dtor$1"}
-{"/procedure_size":16,"/rva":243347,"/size":16,"/vaddr":6442694291,"@id":"`CSourceBitsExistingDXGISurface::`scalar deleting destructor''::`1'::dtor$2"}
-{"/procedure_size":12,"/rva":285549,"/size":12,"/vaddr":6442736493,"@id":"`std::_Med3<SAdapterDesc * __ptr64>'::`1'::dtor$1"}
+{"/procedure_size":16,"/rva":243763,"/size":16,"/vaddr":6442694707,"@id":"`CSourceBitsExistingDXGISurface::`scalar deleting destructor''::`1'::dtor$2"}
+{"/procedure_size":12,"/rva":285693,"/size":12,"/vaddr":6442736637,"@id":"`std::_Med3<SAdapterDesc * __ptr64>'::`1'::dtor$1"}

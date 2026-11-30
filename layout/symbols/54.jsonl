@@ -1,10 +1,10 @@
-{"/rva":205148,"/size":104,"/vaddr":6442656092,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0MAAAAAAN@@@V?$Valid@$0MAAAACLG@@@V?$Valid@$0MAAAAABH@@@V?$Valid@$0MAAAAAKL@@@V?$Valid@$0MAAAAACC@@@V?$Valid@$0MAAAAALL@@@V?$Valid@$0IAAAAACF@@@V?$Valid@$0MAAAAHBI@@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@@@@@YAII@Z"}
+{"/rva":205244,"/size":104,"/vaddr":6442656188,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0MAAAAAAN@@@V?$Valid@$0MAAAACLG@@@V?$Valid@$0MAAAAABH@@@V?$Valid@$0MAAAAAKL@@@V?$Valid@$0MAAAAACC@@@V?$Valid@$0MAAAAALL@@@V?$Valid@$0IAAAAACF@@@V?$Valid@$0MAAAAHBI@@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@@@@@YAII@Z"}
 {"/rva":120192,"/size":0,"/vaddr":6442571136,"@id":"??1length_error@std@@UEAA@XZ"}
-{"/rva":393968,"/size":0,"/vaddr":6442844912,"@id":"??_7?$CUseCountedObject@V?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@6BIDXGIResource1@@@"}
-{"/rva":439088,"/size":0,"/vaddr":6442890032,"@id":"??_C@_0BD@HBCICEFI@ASTC_10X6_TYPELESS?$AA@"}
+{"/rva":393984,"/size":0,"/vaddr":6442844928,"@id":"??_7?$CUseCountedObject@V?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@6BIDXGIResource1@@@"}
+{"/rva":439120,"/size":0,"/vaddr":6442890064,"@id":"??_C@_0BD@HBCICEFI@ASTC_10X6_TYPELESS?$AA@"}
 {"/rva":107216,"/size":0,"/vaddr":6442558160,"@id":"?ConvertToKMT@CDXGISwapChain@@SAXPEBUDXGI_MULTIPLANE_OVERLAY_ATTRIBUTES@@PEAU_D3DKMT_MULTIPLANE_OVERLAY_ATTRIBUTES3@@@Z"}
-{"/rva":337008,"/size":84,"/vaddr":6442787952,"@id":"?GetBackgroundColor@CDXGISwapChain@@UEAAJPEAU_D3DCOLORVALUE@@@Z"}
-{"/rva":217152,"/size":97,"/vaddr":6442668096,"@id":"?GetUMDDeviceSize@CDXGIBaseAdapter@@UEAA_KIII@Z"}
+{"/rva":338160,"/size":84,"/vaddr":6442789104,"@id":"?GetBackgroundColor@CDXGISwapChain@@UEAAJPEAU_D3DCOLORVALUE@@@Z"}
+{"/rva":217568,"/size":97,"/vaddr":6442668512,"@id":"?GetUMDDeviceSize@CDXGIBaseAdapter@@UEAA_KIII@Z"}
 {"/rva":28880,"/size":64,"/vaddr":6442479824,"@id":"?UCReleaseUse@CPublicUseCountWatcher@@UEAAKXZ"}
 {"/rva":99128,"/size":0,"/vaddr":6442550072,"@id":"?Unlock@ObjectLock@CDXGISwapChain@@QEAAXXZ"}
 {"/procedure_size":45,"/rva":100520,"/size":45,"/vaddr":6442551464,"@id":"NotificationRegistry::NotificationRecord::Notify"}

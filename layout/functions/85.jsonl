@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":223564,"/size":156,"@id":"??$StretchScanline@$09$0FF@@@YAXPEAEII0II@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":132464,"/size":16,"@id":"?AddRef@?$CComObject@VCDXGIAdapter@@@ATL@@W7EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":223980,"/size":156,"@id":"??$StretchScanline@$09$0FF@@@YAXPEAEII0II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132240,"/size":16,"@id":"?AddRef@?$CComObject@VCDXGIAdapter@@@ATL@@W7EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":62352,"/size":404,"@id":"?Init@StereoModuleData@@QEAAXPEA_N0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11864,"/size":12,"@id":"?ValidFlipFormat@@YA_NW4DXGI_FORMAT@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":125168,"/size":32,"@id":"__imp_load_DwmpEnableDDASupport"}

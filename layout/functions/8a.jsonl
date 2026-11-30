@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":220656,"/size":32,"@id":"??$CopyDMF@$02@@YAXAEAVCDXGIModeDesc@@AEBV0@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":223252,"/size":156,"@id":"??$StretchScanline@$09$0BI@@@YAXPEAEII0II@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":368064,"/size":115,"@id":"??0?$CComObject@VCDXGI2Enumeration@@@ATL@@QEAA@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":221072,"/size":32,"@id":"??$CopyDMF@$02@@YAXAEAVCDXGIModeDesc@@AEBV0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":223668,"/size":156,"@id":"??$StretchScanline@$09$0BI@@@YAXPEAEII0II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":368384,"/size":115,"@id":"??0?$CComObject@VCDXGI2Enumeration@@@ATL@@QEAA@PEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":23104,"/size":124,"@id":"?CompatValue@@YAHPEBDPEA_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":66832,"/size":80,"@id":"?IsStereoEnabled@CDXGIFactory@@UEAAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":342576,"/size":421,"@id":"?PresentViaGDI@CDXGISwapChain@@QEAAJPEBUtagRECT@@I0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":321920,"/size":48,"@id":"?SetPrivateDataInterface@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter3@@@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":366704,"/size":28,"@id":"?_Break@CComObjectRootBase@ATL@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":343728,"/size":421,"@id":"?PresentViaGDI@CDXGISwapChain@@QEAAJPEBUtagRECT@@I0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":322800,"/size":48,"@id":"?SetPrivateDataInterface@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter3@@@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":367024,"/size":28,"@id":"?_Break@CComObjectRootBase@ATL@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":126208,"/size":32,"@id":"__imp_load_OffsetRect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":136720,"/size":27,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIAdapter3>::SetPrivateDataHelper'::`1'::catch$0"}

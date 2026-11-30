@@ -1,22 +1,22 @@
 {"/rva":101012,"/size":36,"/vaddr":6442551956,"@id":"??0CLockedDLLWatchdogThread@@QEAA@XZ"}
-{"/rva":402632,"/size":0,"/vaddr":6442853576,"@id":"??_C@_09HMABHLGO@ForceWARP?$AA@"}
-{"/rva":439616,"/size":0,"/vaddr":6442890560,"@id":"??_C@_0BE@FBLJBPKC@D3DKMTOpenSwapChain?$AA@"}
-{"/rva":409104,"/size":0,"/vaddr":6442860048,"@id":"??_C@_0BH@KAPBAIJF@protocol_not_supported?$AA@"}
-{"/rva":403888,"/size":0,"/vaddr":6442854832,"@id":"??_C@_0BM@IGGAAJEF@D3DKMTSetAllocationPriority?$AA@"}
-{"/rva":410240,"/size":0,"/vaddr":6442861184,"@id":"??_C@_0BO@BJBOMOEJ@resource?5deadlock?5would?5occur?$AA@"}
-{"/rva":244576,"/size":128,"/vaddr":6442695520,"@id":"?CloserDMF@?$CCloserDMF@$03@@UEBA_NAEBVCDXGIModeDesc@@0@Z"}
+{"/rva":402648,"/size":0,"/vaddr":6442853592,"@id":"??_C@_09HMABHLGO@ForceWARP?$AA@"}
+{"/rva":439648,"/size":0,"/vaddr":6442890592,"@id":"??_C@_0BE@FBLJBPKC@D3DKMTOpenSwapChain?$AA@"}
+{"/rva":409120,"/size":0,"/vaddr":6442860064,"@id":"??_C@_0BH@KAPBAIJF@protocol_not_supported?$AA@"}
+{"/rva":403904,"/size":0,"/vaddr":6442854848,"@id":"??_C@_0BM@IGGAAJEF@D3DKMTSetAllocationPriority?$AA@"}
+{"/rva":410256,"/size":0,"/vaddr":6442861200,"@id":"??_C@_0BO@BJBOMOEJ@resource?5deadlock?5would?5occur?$AA@"}
+{"/rva":244992,"/size":128,"/vaddr":6442695936,"@id":"?CloserDMF@?$CCloserDMF@$03@@UEBA_NAEBVCDXGIModeDesc@@0@Z"}
 {"/rva":114960,"/size":0,"/vaddr":6442565904,"@id":"?CreateSwapChainDWM@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC1@@PEAUDXGI_SWAP_CHAIN_FULLSCREEN_DESC@@PEAUIDXGIOutput@@PEAPEAUIDXGISwapChainDWM@@@Z"}
 {"/rva":23440,"/size":0,"/vaddr":6442474384,"@id":"?GetAppCompatString@@YAHPEA_KPEAD_N@Z"}
 {"/rva":70388,"/size":48,"/vaddr":6442521332,"@id":"?IsWindowedInternal@CDXGISwapChain@@QEBA_NXZ"}
-{"/rva":319296,"/size":32,"/vaddr":6442770240,"@id":"?QueryInterface@?$CUseCountedObject@V?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":353136,"/size":264,"/vaddr":6442804080,"@id":"?UpdatePrintScreenHandling@CDXGISwapChain@@IEAAXXZ"}
-{"/rva":430496,"/size":0,"/vaddr":6442881440,"@id":"IDXGISwapChainPartner_PresentBuffer_Start"}
+{"/rva":319424,"/size":32,"/vaddr":6442770368,"@id":"?QueryInterface@?$CUseCountedObject@V?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":354288,"/size":264,"/vaddr":6442805232,"@id":"?UpdatePrintScreenHandling@CDXGISwapChain@@IEAAXXZ"}
+{"/rva":430528,"/size":0,"/vaddr":6442881472,"@id":"IDXGISwapChainPartner_PresentBuffer_Start"}
 {"/rva":514392,"/size":0,"/vaddr":6442965336,"@id":"__hmod__ext_ms_win_ntuser_keyboard_l1_3_0_dll"}
-{"/rva":398376,"/size":0,"/vaddr":6442849320,"@id":"__imp_CreateMutexW"}
+{"/rva":398392,"/size":0,"/vaddr":6442849336,"@id":"__imp_CreateMutexW"}
 {"/rva":549560,"/size":0,"/vaddr":6443000504,"@id":"__imp_SetRectRgn"}
 {"/rva":131920,"/size":32,"/vaddr":6442582864,"@id":"_guard_dispatch_icall_nop"}
-{"/procedure_size":12,"/rva":296859,"/size":12,"/vaddr":6442747803,"@id":"`CDXGIFactory::CreateIndirectSwapChainImpl'::`1'::dtor$1"}
-{"/procedure_size":12,"/rva":361262,"/size":12,"/vaddr":6442812206,"@id":"`CDXGILightweightDevice::~CDXGILightweightDevice'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":297003,"/size":12,"/vaddr":6442747947,"@id":"`CDXGIFactory::CreateIndirectSwapChainImpl'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":362314,"/size":12,"/vaddr":6442813258,"@id":"`CDXGILightweightDevice::~CDXGILightweightDevice'::`1'::dtor$0"}
 {"/procedure_size":12,"/rva":141378,"/size":12,"/vaddr":6442592322,"@id":"`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":289157,"/size":12,"/vaddr":6442740101,"@id":"`TComObject<CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList> >::TComObject<CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList> >'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":289301,"/size":12,"/vaddr":6442740245,"@id":"`TComObject<CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList> >::TComObject<CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList> >'::`1'::dtor$0"}
 {"/rva":549120,"/size":0,"/vaddr":6443000064,"@id":"ext-ms-win-ntuser-keyboard-l1-3-0_NULL_THUNK_DATA_DLA"}

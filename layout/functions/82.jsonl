@@ -1,12 +1,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":102960,"/size":52,"@id":"??1CAtlBaseModule@ATL@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":292864,"/size":64,"@id":"??_E?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":293008,"/size":64,"@id":"??_E?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@UEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":113792,"/size":303,"@id":"?BuildBackBufferPrimaryDescs@CDXGISwapChain@@KAXPEAVCDXGIOutput@@PEAUIDXGIResource@@AEBUDXGI_MODE_DESC1@@IAEAVCDDI_PRIMARY_DESC@@3@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":301908,"/size":743,"@id":"?CreateSwapChainForHwndImpl@CDXGIFactory@@IEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC_INTERNAL@@_NPEAUIDXGIOutput@@PEAPEAUIDXGISwapChain1@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":302052,"/size":743,"@id":"?CreateSwapChainForHwndImpl@CDXGIFactory@@IEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC_INTERNAL@@_NPEAUIDXGIOutput@@PEAPEAUIDXGISwapChain1@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":47484,"/size":104,"@id":"?Destroy@CDestructionNotifier@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":16048,"/size":140,"@id":"?DuplicateHandleSameAccess@@YAJPEAXPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":254932,"/size":1873,"@id":"?FindClosestMatchingModeImpl@CDXGIOutput@@QEAAJAEBUDXGI_MODE_DESC1@@AEAUCDXGIEnumeratedMode@@PEAUIUnknown@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":371536,"/size":144,"@id":"?GetPowerState@CDXGI2Display@@UEAAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":365552,"/size":192,"@id":"?SetMetaData@CDXGIIndirectSwapChain@@QEAAJIPEAX_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":255348,"/size":1873,"@id":"?FindClosestMatchingModeImpl@CDXGIOutput@@QEAAJAEBUDXGI_MODE_DESC1@@AEAUCDXGIEnumeratedMode@@PEAUIUnknown@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":371856,"/size":144,"@id":"?GetPowerState@CDXGI2Display@@UEAAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":366608,"/size":192,"@id":"?SetMetaData@CDXGIIndirectSwapChain@@QEAAJIPEAX_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":136439,"/size":12,"@id":"`CDXGIAdapter::EnumOutputsImpl'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":138332,"/size":19,"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":140988,"/size":16,"@id":"`CDXGISwapChain::GetFrameStatisticsCore'::`1'::dtor$2"}

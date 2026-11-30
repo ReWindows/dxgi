@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":295584,"/size":176,"@id":"?ConvertD3D11Usage@CD3DX11ON12_HEAP_PROPERTIES_FROM11@@SA?AUCD3DX12_HEAP_PROPERTIES@@W4D3D11_USAGE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":315192,"/size":1158,"@id":"?OnPrintScreen@CDXGIFactory@@QEAAH_KPEAUHWND__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":271492,"/size":168,"@id":"Template_pqqqq"}
-{"/cfg_edges":[],"/instructions":[],"/rva":306750,"/size":12,"@id":"`CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList>::EnsureCommandList'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":295728,"/size":176,"@id":"?ConvertD3D11Usage@CD3DX11ON12_HEAP_PROPERTIES_FROM11@@SA?AUCD3DX12_HEAP_PROPERTIES@@W4D3D11_USAGE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":315288,"/size":1158,"@id":"?OnPrintScreen@CDXGIFactory@@QEAAH_KPEAUHWND__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":271860,"/size":168,"@id":"Template_pqqqq"}
+{"/cfg_edges":[],"/instructions":[],"/rva":306846,"/size":12,"@id":"`CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList>::EnsureCommandList'::`1'::dtor$0"}

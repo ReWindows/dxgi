@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":296960,"/size":185,"@id":"?CreateInstance@?$CDelegatingUseCountedObject@V?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@SAXAEBUTConstructorArgs@?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@PEAUILockOwner@@PEAX2AEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":337760,"/size":80,"@id":"?GetCurrentBackBufferIndex@CDXGISwapChain@@UEAAIXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":297104,"/size":185,"@id":"?CreateInstance@?$CDelegatingUseCountedObject@V?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@SAXAEBUTConstructorArgs@?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@PEAUILockOwner@@PEAX2AEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":338912,"/size":80,"@id":"?GetCurrentBackBufferIndex@CDXGISwapChain@@UEAAIXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":14320,"/size":80,"@id":"?QIMedia@CDXGISwapChain@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":319100,"/size":129,"@id":"?QueryHybridDiscreteList@@YAHPEAGI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":133904,"/size":16,"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@WKI@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":319196,"/size":129,"@id":"?QueryHybridDiscreteList@@YAHPEAGI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133920,"/size":16,"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@WKI@EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":101048,"/size":224,"@id":"?_Reallocate@?$vector@U_D3DKMT_ADAPTERINFO@@V?$allocator@U_D3DKMT_ADAPTERINFO@@@std@@@std@@IEAAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":354376,"/size":136,"@id":"Template_ppF6"}
-{"/cfg_edges":[],"/instructions":[],"/rva":212199,"/size":12,"@id":"`CDXGIOutputDuplication::Initialize'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":355528,"/size":136,"@id":"Template_ppF6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212407,"/size":12,"@id":"`CDXGIOutputDuplication::Initialize'::`1'::dtor$3"}

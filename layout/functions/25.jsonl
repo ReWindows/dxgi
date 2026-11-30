@@ -2,12 +2,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":101452,"/size":48,"@id":"??1?$vector@PEAVCDXGIFactory@@V?$allocator@PEAVCDXGIFactory@@@std@@@std@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":102420,"/size":109,"@id":"??1CAtlWinModule@ATL@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":24776,"/size":84,"@id":"??1CProtectFinalConstruct@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":326332,"/size":228,"@id":"?AcquireNextIndirectBuffer@CDXGISwapChain@@AEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":327480,"/size":228,"@id":"?AcquireNextIndirectBuffer@CDXGISwapChain@@AEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7820,"/size":26,"@id":"?AutomaticUnsychronizedFlips@CDXGISwapChain@@IEBA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":280844,"/size":180,"@id":"?_Reallocate@?$vector@GV?$allocator@G@std@@@std@@IEAAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":283184,"/size":16,"@id":"DXGID3D10GetLayeredDeviceSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":281212,"/size":180,"@id":"?_Reallocate@?$vector@GV?$allocator@G@std@@@std@@IEAAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":283328,"/size":16,"@id":"DXGID3D10GetLayeredDeviceSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":126592,"/size":32,"@id":"__imp_load_DisplayConfigGetDeviceInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":238603,"/size":16,"@id":"`CClosestMMHelper::CClosestMMHelper'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":288022,"/size":19,"@id":"`CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList>::CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList>'::`1'::dtor$6"}
-{"/cfg_edges":[],"/instructions":[],"/rva":305333,"/size":43,"@id":"`CDXGIFactory::DumpProducer'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":273986,"/size":32,"@id":"`std::_Tree<std::_Tmap_traits<_LUID,bool,std::less<_LUID>,std::allocator<std::pair<_LUID const ,bool> >,0> >::_Insert_nohint<std::pair<_LUID const ,bool> & __ptr64,std::_Tree_node<std::pair<_LUID const ,bool>,void * __ptr64> * __ptr64>'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":239019,"/size":16,"@id":"`CClosestMMHelper::CClosestMMHelper'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":288166,"/size":19,"@id":"`CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList>::CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList>'::`1'::dtor$6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":305429,"/size":43,"@id":"`CDXGIFactory::DumpProducer'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":274354,"/size":32,"@id":"`std::_Tree<std::_Tmap_traits<_LUID,bool,std::less<_LUID>,std::allocator<std::pair<_LUID const ,bool> >,0> >::_Insert_nohint<std::pair<_LUID const ,bool> & __ptr64,std::_Tree_node<std::pair<_LUID const ,bool>,void * __ptr64> * __ptr64>'::`1'::catch$0"}

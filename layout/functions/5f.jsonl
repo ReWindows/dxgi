@@ -3,5 +3,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":121088,"/size":32,"@id":"?default_error_condition@error_category@std@@UEBA?AVerror_condition@2@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":129696,"/size":32,"@id":"__imp_load_CallNextHookEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":127664,"/size":128,"@id":"__tailMerge_ext_ms_win_gdi_draw_l1_1_1_dll"}
-{"/cfg_edges":[],"/instructions":[],"/rva":306463,"/size":12,"@id":"`CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList>::EnsureChildDevice'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":306559,"/size":12,"@id":"`CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList>::EnsureChildDevice'::`1'::dtor$3"}
 {"/cfg_edges":[],"/instructions":[],"/rva":138744,"/size":67,"@id":"`CDXGIFactory::CreateSwapChainImpl'::`1'::catch$1"}

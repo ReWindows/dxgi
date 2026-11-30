@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":61768,"/size":82,"@id":"?DeInit@StereoModuleData@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":217249,"/size":27,"@id":"`CDXGIBaseAdapter::GetUMDDeviceSize'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":316362,"/size":12,"@id":"`CDXGIFactory::OnPrintScreen'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":217665,"/size":27,"@id":"`CDXGIBaseAdapter::GetUMDDeviceSize'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":316458,"/size":12,"@id":"`CDXGIFactory::OnPrintScreen'::`1'::dtor$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":140055,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$12"}
-{"/cfg_edges":[],"/instructions":[],"/rva":309016,"/size":12,"@id":"`FullscreenWatchdogThreadWorker'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":309112,"/size":12,"@id":"`FullscreenWatchdogThreadWorker'::`1'::dtor$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":142045,"/size":32,"@id":"`std::vector<_D3DKMT_ADAPTERINFO,std::allocator<_D3DKMT_ADAPTERINFO> >::_Reallocate'::`1'::catch$0"}

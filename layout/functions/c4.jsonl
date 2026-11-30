@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":228412,"/size":260,"@id":"??$StretchScanline@$0FI@$0FJ@@@YAXPEAEII0II@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":325208,"/size":48,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAF@@@VNoOp@@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@@@@@YAII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":229088,"/size":260,"@id":"??$StretchScanline@$0FI@$0FJ@@@YAXPEAEII0II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":326356,"/size":48,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAF@@@VNoOp@@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@@@@@YAII@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":114512,"/size":46,"@id":"??1CETWEvent_IDXGISwapChain_SetFullscreenState@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":73396,"/size":316,"@id":"?RotateBackBufferIdentities@CDXGISwapChain@@QEAAJPEBUSPresentArgs@@_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":9696,"/size":169,"@id":"?SetRotation@CDXGISwapChain@@UEAAJW4DXGI_MODE_ROTATION@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":134624,"/size":16,"@id":"?_GetEntries@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGIFactory5@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132208,"/size":8,"@id":"?_GetEntries@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGIFactory5@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":126464,"/size":32,"@id":"__imp_load_EnumDisplayMonitors"}
 {"/cfg_edges":[],"/instructions":[],"/rva":138036,"/size":12,"@id":"`CDXGIFactory::FinalConstruct'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":316374,"/size":45,"@id":"`CDXGIFactory::OnPrintScreen'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":316470,"/size":45,"@id":"`CDXGIFactory::OnPrintScreen'::`1'::catch$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":141266,"/size":12,"@id":"`CDXGISwapChain::ReleaseHybridFSSurfaces'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4144,"/size":34,"@id":"`dynamic initializer for 'g_CompatStringCache''"}

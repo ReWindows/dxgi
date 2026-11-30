@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":30168,"/size":200,"@id":"??1?$CMTUseCountedObject@VCDXGISwapChain@@@@UEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":216576,"/size":56,"@id":"??_E_com_error@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":216992,"/size":56,"@id":"??_E_com_error@@UEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":67864,"/size":933,"@id":"?CreateSwapChainImpl@CDXGIFactory@@IEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC_INTERNAL@@_NPEAVCDXGIOutput@@PEAUIDXGIResource@@AEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":306768,"/size":180,"@id":"?EnumAdapterByLuid@CDXGIFactory@@UEAAJU_LUID@@AEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":306864,"/size":180,"@id":"?EnumAdapterByLuid@CDXGIFactory@@UEAAJU_LUID@@AEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":25028,"/size":98,"@id":"?LogDllAttachEvent@CTelemetryHelper@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":53900,"/size":912,"@id":"?TakeOwnershipImpl@CDXGIOutput@@QEAAJPEAUIUnknown@@PEAVCDXGISwapChain@@W4Ownership@1@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":355796,"/size":128,"@id":"Template_pqq"}
+{"/cfg_edges":[],"/instructions":[],"/rva":356828,"/size":128,"@id":"Template_pqq"}
 {"/cfg_edges":[],"/instructions":[],"/rva":135906,"/size":12,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGISwapChain4>::SetPrivateDataHelper'::`1'::dtor$2"}
