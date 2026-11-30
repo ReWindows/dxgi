@@ -1,10 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":324136,"/size":148,"@id":"??$StretchScanline@$0FJ@$0FG@@@YAXPEAEII0II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":324264,"/size":148,"@id":"??$StretchScanline@$0FJ@$0FG@@@YAXPEAEII0II@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":42260,"/size":228,"@id":"??1?$CComObject@VCDXGIOutput@@@ATL@@UEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":491640,"/size":64,"@id":"??1CProtectFinalConstruct@?$CUseCountedObject@VCD3D12Fence@@@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":499888,"/size":64,"@id":"?GetMultiplaneOverlayCaps@CD3D12Device@@UEAAJIPEAUDXGI_MULTIPLANE_OVERLAY_CAPS@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":287888,"/size":256,"@id":"?GetThreadContext@ThreadFailureCallbackHolder@details@wil@@SA_NPEAUFailureInfo@3@PEAV123@PEAD_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":491768,"/size":64,"@id":"??1CProtectFinalConstruct@?$CUseCountedObject@VCD3D12Fence@@@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":500016,"/size":64,"@id":"?GetMultiplaneOverlayCaps@CD3D12Device@@UEAAJIPEAUDXGI_MULTIPLANE_OVERLAY_CAPS@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":288016,"/size":256,"@id":"?GetThreadContext@ThreadFailureCallbackHolder@details@wil@@SA_NPEAUFailureInfo@3@PEAV123@PEAD_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":139056,"/size":662,"@id":"?SetFullscreenState@CDXGISwapChain@@UEAAJHPEAUIDXGIOutput@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":138016,"/size":32,"@id":"?UCBreakCyclicReferences@CDXGIIndirectSwapChain@@UEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":577784,"/size":928,"@id":"SdbpAddMatch"}
+{"/cfg_edges":[],"/instructions":[],"/rva":180708,"/size":20,"@id":"Feature_2400952635__private_IsEnabledFallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":577956,"/size":928,"@id":"SdbpAddMatch"}
 {"/cfg_edges":[],"/instructions":[],"/rva":164813,"/size":139,"@id":"__imp_load_GetCurrentDpiInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":162241,"/size":18,"@id":"__imp_load_RegisterClassA"}

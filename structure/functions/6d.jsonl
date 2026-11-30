@@ -13,6 +13,7 @@
 {"@id":"?Release@?$CComContainedObject@VCDXGISwapChainDWMLegacy@@@ATL@@UEAAKXZ","symbol_ids":["?Release@?$CComContainedObject@VCDXGISwapChainDWMLegacy@@@ATL@@UEAAKXZ"]}
 {"@id":"?_Buyheadnode@?$_Tree_alloc@$0A@U?$_Tree_base_types@U?$pair@$$CBU_LUID@@H@std@@V?$allocator@U?$pair@$$CBU_LUID@@H@std@@@2@@std@@@std@@QEAAPEAU?$_Tree_node@U?$pair@$$CBU_LUID@@H@std@@PEAX@2@XZ","symbol_ids":["?_Buyheadnode@?$_Tree_alloc@$0A@U?$_Tree_base_types@U?$pair@$$CBU_LUID@@H@std@@V?$allocator@U?$pair@$$CBU_LUID@@H@std@@@2@@std@@@std@@QEAAPEAU?$_Tree_node@U?$pair@$$CBU_LUID@@H@std@@PEAX@2@XZ","?_Buyheadnode@?$_Tree_alloc@$0A@U?$_Tree_base_types@U?$pair@$$CBU_LUID@@_N@std@@V?$allocator@U?$pair@$$CBU_LUID@@_N@std@@@2@@std@@@std@@QEAAPEAU?$_Tree_node@U?$pair@$$CBU_LUID@@_N@std@@PEAX@2@XZ"]}
 {"@id":"AslpFileGetVersionBlock$filt$0","symbol_ids":["AslpFileGetVersionBlock$filt$0"]}
+{"@id":"Feature_3503006008__private_IsEnabledFallback","symbol_ids":["Feature_3503006008__private_IsEnabledFallback"]}
 {"@id":"SdbGetTagFromTagID","symbol_ids":["SdbGetTagFromTagID"]}
 {"@id":"`<lambda_d254e9632de685c8c421165889285038>::operator()'::`1'::dtor$2","symbol_ids":["`<lambda_d254e9632de685c8c421165889285038>::operator()'::`1'::dtor$2"]}
 {"@id":"`TComObject<CD3D12Device>::CreateInstance'::`1'::dtor$2","symbol_ids":["`TComObject<CD3D12Device>::CreateInstance'::`1'::dtor$2"]}
