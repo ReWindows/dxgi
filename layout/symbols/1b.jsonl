@@ -1,8 +1,8 @@
 {"/rva":589400,"/size":116,"/vaddr":6443040344,"@id":"??$_Uninitialized_move@PEAV?$CComPtr@UID3D12Resource@@@ATL@@V?$allocator@V?$CComPtr@UID3D12Resource@@@ATL@@@std@@@std@@YAPEAV?$CComPtr@UID3D12Resource@@@ATL@@QEAV12@0PEAV12@AEAV?$allocator@V?$CComPtr@UID3D12Resource@@@ATL@@@0@@Z"}
 {"/rva":355364,"/size":96,"/vaddr":6442806308,"@id":"??0?$CCloserDMF@$0A@@@QEAA@AEBVCDXGIModeDesc@@@Z"}
-{"/rva":176816,"/size":12,"/vaddr":6442627760,"@id":"??1?$CComPtr@UID3D12SwapChainAssistant@@@ATL@@QEAA@XZ"}
+{"/rva":176760,"/size":12,"/vaddr":6442627704,"@id":"??1?$CComPtr@UID3D12SwapChainAssistant@@@ATL@@QEAA@XZ"}
 {"/rva":10664,"/size":0,"/vaddr":6442461608,"@id":"??1?$CComPtrBase@UID3D11Texture3D@@@ATL@@QEAA@XZ"}
-{"/rva":306320,"/size":0,"/vaddr":6442757264,"@id":"??1?$unique_ptr@V?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@Uprocess_heap_deleter@3@@wistd@@QEAA@XZ"}
+{"/rva":306304,"/size":0,"/vaddr":6442757248,"@id":"??1?$unique_ptr@V?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@Uprocess_heap_deleter@3@@wistd@@QEAA@XZ"}
 {"/rva":705880,"/size":0,"/vaddr":6443156824,"@id":"??_C@_0BP@JCGJLENG@RtlArrayInitialize?5failed?5?$FL?$CFx?$FN@"}
 {"/rva":702208,"/size":0,"/vaddr":6443153152,"@id":"??_C@_0CO@BKGLEIEN@Falling?5back?5from?5CASO?5to?52?5cop@"}
 {"/rva":740048,"/size":0,"/vaddr":6443190992,"@id":"??_C@_0DD@LMDIBKL@Failed?5to?5open?5SDB?5?9?5File?5size?5@"}

@@ -9,8 +9,8 @@
 {"/rva":56680,"/size":40,"/vaddr":6442507624,"@id":"?DoesProcessHaveAnyAdapterBlockList@@YAHXZ"}
 {"/rva":329084,"/size":284,"/vaddr":6442780028,"@id":"?InitMutex@CDXGIMutexInSeparateThread@@QEAAJPEBG@Z"}
 {"/rva":37132,"/size":0,"/vaddr":6442488076,"@id":"?InitializeSwapChainBuffers@CDXGISwapChain@@QEAAXAEBUTConstructorArgs@1@@Z"}
-{"/rva":311028,"/size":0,"/vaddr":6442761972,"@id":"?InternalRelease@?$ComPtr@UICoreWindow@Core@UI@Windows@@@WRL@Microsoft@@IEAAKXZ"}
-{"/rva":311028,"/size":0,"/vaddr":6442761972,"@id":"?InternalRelease@?$ComPtr@UIDCompositionVisual@@@WRL@Microsoft@@IEAAKXZ"}
+{"/rva":311012,"/size":0,"/vaddr":6442761956,"@id":"?InternalRelease@?$ComPtr@UICoreWindow@Core@UI@Windows@@@WRL@Microsoft@@IEAAKXZ"}
+{"/rva":311012,"/size":0,"/vaddr":6442761956,"@id":"?InternalRelease@?$ComPtr@UIDCompositionVisual@@@WRL@Microsoft@@IEAAKXZ"}
 {"/rva":131840,"/size":0,"/vaddr":6442582784,"@id":"?_GetEntries@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter4@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ"}
 {"/rva":699944,"/size":0,"/vaddr":6443150888,"@id":"EventDWMRedirectionChange"}
 {"/rva":700192,"/size":0,"/vaddr":6443151136,"@id":"IDXGIFactory_MakeWindowAssociation_Start"}

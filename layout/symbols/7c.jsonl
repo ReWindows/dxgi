@@ -25,4 +25,4 @@
 {"/rva":765440,"/size":0,"/vaddr":6443216384,"@id":"__pfnDefaultDliFailureHook2"}
 {"/rva":160720,"/size":36,"/vaddr":6442611664,"@id":"__security_check_cookie"}
 {"/procedure_size":53,"/rva":589257,"/size":53,"/vaddr":6443040201,"@id":"`std::vector<ATL::CComPtr<ID3D12Resource>,std::allocator<ATL::CComPtr<ID3D12Resource> > >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$0"}
-{"/rva":173956,"/size":300,"/vaddr":6442624900,"@id":"wil_RtlStagingConfig_QueryFeatureState"}
+{"/rva":173888,"/size":300,"/vaddr":6442624832,"@id":"wil_RtlStagingConfig_QueryFeatureState"}

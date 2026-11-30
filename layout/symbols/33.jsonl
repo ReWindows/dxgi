@@ -3,7 +3,7 @@
 {"/rva":103872,"/size":0,"/vaddr":6442554816,"@id":"??1?$CComQIPtr@UID3D12CompatibilityDevice@@$1?_GUID_8f1c0e3c_fae3_4a82_b098_bfe1708207ff@@3U__s_GUID@@B@ATL@@QEAA@XZ"}
 {"/rva":711920,"/size":0,"/vaddr":6443162864,"@id":"??_C@_0BA@PGCMLDNO@R8G8_B8G8_UNORM@"}
 {"/rva":690144,"/size":0,"/vaddr":6443141088,"@id":"??_C@_0BI@DHMOMJCL@D3DKMTCreateKeyedMutex2@"}
-{"/rva":306768,"/size":0,"/vaddr":6442757712,"@id":"??_G?$__base@$$A6AXXZ@__function@wistd@@UEAAPEAXI@Z"}
+{"/rva":306752,"/size":0,"/vaddr":6442757696,"@id":"??_G?$__base@$$A6AXXZ@__function@wistd@@UEAAPEAXI@Z"}
 {"/rva":397332,"/size":132,"/vaddr":6442848276,"@id":"?DXGI_SDK_MSG_CORE@@YAXPEAUIDXGIDebugProducer@@W4DXGI_Message_Id@@PEAD@Z"}
 {"/rva":60192,"/size":0,"/vaddr":6442511136,"@id":"?FinalRelease@CDXGIFactory@@QEAAXXZ"}
 {"/rva":436576,"/size":240,"/vaddr":6442887520,"@id":"?IsWindowTransparent@@YAHPEAUHWND__@@PEAUtagWINDOWINFO@@@Z"}

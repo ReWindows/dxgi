@@ -1,6 +1,6 @@
 {"/rva":349680,"/size":0,"/vaddr":6442800624,"@id":"??$WritePixel@$0FI@@@YAXPEAEPEBM@Z"}
 {"/rva":37464,"/size":32,"/vaddr":6442488408,"@id":"??1?$ProcessLocalStorage@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAA@XZ"}
-{"/rva":306076,"/size":132,"/vaddr":6442757020,"@id":"??1?$ThreadLocalStorage@UThreadLocalData@details_abi@wil@@@details_abi@wil@@QEAA@XZ"}
+{"/rva":306060,"/size":132,"/vaddr":6442757004,"@id":"??1?$ThreadLocalStorage@UThreadLocalData@details_abi@wil@@@details_abi@wil@@QEAA@XZ"}
 {"/rva":320040,"/size":0,"/vaddr":6442770984,"@id":"??4?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAHAAFH@@@V?$Valid@$0IIHKAACG@@@V?$Valid@$0IIHKAACH@@@V?$Valid@$0IIHKAAAB@@@VNoOp@@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@@@VDXGIContractHrBase@@@@QEAA?AV0@J@Z"}
 {"/rva":740304,"/size":0,"/vaddr":6443191248,"@id":"??_C@_0BD@GBHBBJKK@Error?5reading?5data@"}
 {"/rva":739104,"/size":0,"/vaddr":6443190048,"@id":"??_C@_0BD@JBPJCCEK@SdbReleaseDatabase@"}

@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":302716,"/size":12,"@id":"??$ReportFailure_Base@$00$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":302700,"/size":12,"@id":"??$ReportFailure_Base@$00$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":390628,"/size":96,"@id":"??$_Find_lower_bound@U_LUID@@@?$_Tree@V?$_Tmap_traits@U_LUID@@_NU?$less@U_LUID@@@std@@V?$allocator@U?$pair@$$CBU_LUID@@_N@std@@@3@$0A@@std@@@std@@IEBA?AU?$_Tree_find_result@PEAU?$_Tree_node@U?$pair@$$CBU_LUID@@_N@std@@PEAX@std@@@1@AEBU_LUID@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":527672,"/size":218,"@id":"??0?$CUseCountedObject@VCD3D12Fence@@@@QEAA@PEAXAEBUTConstructorArgs@CD3D12Fence@@PEAUILockOwner@@AEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":494672,"/size":12,"@id":"?ApplySwapChainCreationStateFullScreen@CDXGISwapChainApplicationClass@@UEAAJPEAUDXGI_SWAP_CHAIN_DESC_INTERNAL@@@Z"}

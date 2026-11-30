@@ -1,10 +1,10 @@
 {"/rva":103872,"/size":0,"/vaddr":6442554816,"@id":"??1?$CComPtr@UIDXGIOutputDuplication@@@ATL@@QEAA@XZ"}
 {"/rva":38332,"/size":0,"/vaddr":6442489276,"@id":"??1CDestructionNotifier@@QEAA@XZ"}
 {"/rva":674232,"/size":0,"/vaddr":6443125176,"@id":"??_7ResultException@wil@@6B@"}
-{"/rva":769512,"/size":0,"/vaddr":6443220456,"@id":"??_C@_0BA@KEOLBOEM@AslGuidToString@"}
-{"/rva":766872,"/size":0,"/vaddr":6443217816,"@id":"??_C@_0BO@EGIGDNGO@RtlStringCbCopyNW?5failed?5?$FL?$CFx?$FN@"}
-{"/rva":770968,"/size":0,"/vaddr":6443221912,"@id":"??_C@_1BK@GKLIJHC@?$AAD?$AAi?$AAd?$AA?5?$AAn?$AAo?$AAt?$AA?5?$AAf?$AAi?$AAn?$AAd@"}
-{"/rva":771544,"/size":0,"/vaddr":6443222488,"@id":"??_C@_1DC@HCLBMGIA@?$AA?2?$AAV?$AAa?$AAr?$AAF?$AAi?$AAl?$AAe?$AAI?$AAn?$AAf?$AAo?$AA?2?$AAT?$AAr@"}
+{"/rva":769496,"/size":0,"/vaddr":6443220440,"@id":"??_C@_0BA@KEOLBOEM@AslGuidToString@"}
+{"/rva":766792,"/size":0,"/vaddr":6443217736,"@id":"??_C@_0BO@EGIGDNGO@RtlStringCbCopyNW?5failed?5?$FL?$CFx?$FN@"}
+{"/rva":771024,"/size":0,"/vaddr":6443221968,"@id":"??_C@_1BK@GKLIJHC@?$AAD?$AAi?$AAd?$AA?5?$AAn?$AAo?$AAt?$AA?5?$AAf?$AAi?$AAn?$AAd@"}
+{"/rva":771608,"/size":0,"/vaddr":6443222552,"@id":"??_C@_1DC@HCLBMGIA@?$AA?2?$AAV?$AAa?$AAr?$AAF?$AAi?$AAl?$AAe?$AAI?$AAn?$AAf?$AAo?$AA?2?$AAT?$AAr@"}
 {"/rva":191168,"/size":32,"/vaddr":6442642112,"@id":"?AddRef@?$CUseCountedObject@VCD3D12Fence@@@@W7EAAKXZ"}
 {"/rva":102096,"/size":0,"/vaddr":6442553040,"@id":"?ComposePartialPresentation@CDXGISwapChain@@QEAAJAEAU_D3DKMT_DIRTYREGIONS@@KAEAIIPEBUtagRECT@@PEBUDXGI_SCROLL_RECT@@@Z"}
 {"/rva":527260,"/size":68,"/vaddr":6442978204,"@id":"?ConvertGraphicsPreemptionEnum@@YA?AW4DXGI_GRAPHICS_PREEMPTION_GRANULARITY@@W4_D3DKMDT_GRAPHICS_PREEMPTION_GRANULARITY@@@Z"}
@@ -21,7 +21,7 @@
 {"/rva":681336,"/size":0,"/vaddr":6443132280,"@id":"__imp_GetProcessHeap"}
 {"/rva":682376,"/size":0,"/vaddr":6443133320,"@id":"__imp__o_terminate"}
 {"/rva":169144,"/size":0,"/vaddr":6442620088,"@id":"__tailMerge_ext_ms_win_ntuser_keyboard_l1_1_0_dll"}
-{"/rva":774720,"/size":0,"/vaddr":6443225664,"@id":"__xmm@00000003000000030000000300000000"}
+{"/rva":774704,"/size":0,"/vaddr":6443225648,"@id":"__xmm@00000003000000030000000300000000"}
 {"/procedure_size":12,"/rva":193349,"/size":12,"/vaddr":6442644293,"@id":"`CDXGISwapChain::GetDirectFlipAddRefedOutput'::`1'::dtor$2"}
 {"/procedure_size":12,"/rva":398727,"/size":12,"/vaddr":6442849671,"@id":"`CLazyModule::ETWRundown'::`1'::dtor$2"}
 {"/procedure_size":12,"/rva":361596,"/size":12,"/vaddr":6442812540,"@id":"`ConvertingRotatingStretchBlt'::`1'::dtor$0"}

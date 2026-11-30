@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":44156,"/size":120,"@id":"??0?$_Hash@V?$_Umap_traits@USGuid@@VCPrivateData@@V?$_Uhash_compare@USGuid@@V?$hash@USGuid@@@std@@U?$equal_to@USGuid@@@3@@std@@V?$allocator@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@4@$0A@@std@@@std@@IEAA@AEBV?$_Uhash_compare@USGuid@@V?$hash@USGuid@@@std@@U?$equal_to@USGuid@@@3@@1@AEBV?$allocator@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":530444,"/size":68,"@id":"??1SwapChainAssistantLocals@CD3D12Device@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":100456,"/size":24,"@id":"??8?$DXGITrack@J@@QEAA_NJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":308468,"/size":76,"@id":"?FlushUsage@FeatureStateManager@details@wil@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":308452,"/size":76,"@id":"?FlushUsage@FeatureStateManager@details@wil@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":107852,"/size":185,"@id":"?GetDeviceAdapter@CDXGIFactory@@QEAA?AV?$CComPtr@VCDXGIAdapter@@@ATL@@PEAUIUnknown@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":471400,"/size":767,"@id":"?PrepareWindowedBltCrossAdapterSurface@CDXGISwapChain@@QEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":547276,"/size":96,"@id":"?RegDWORDPresentAndNonZero@@YA_NPEAUHKEY__@@PEBD@Z"}

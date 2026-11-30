@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":360992,"/size":128,"@id":"?CloserDMF@?$CCloserDMF@$03@@UEBA_NAEBVCDXGIModeDesc@@0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":426240,"/size":304,"@id":"?CreateSwapChainDWM@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC1@@PEAUDXGI_SWAP_CHAIN_FULLSCREEN_DESC@@PEAUIDXGIOutput@@PEAPEAUIDXGISwapChainDWM@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":67040,"/size":277,"@id":"?GetAppCompatString@@YAHPEA_KPEAD_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":115340,"/size":44,"@id":"?IsWindowedInternal@CDXGISwapChain@@QEBA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":115344,"/size":44,"@id":"?IsWindowedInternal@CDXGISwapChain@@QEBA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":490080,"/size":284,"@id":"?UpdatePrintScreenHandling@CDXGISwapChain@@IEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":48860,"/size":166,"@id":"?Write@UsageIndexProperty@details_abi@wil@@QEBA_NAEAPEAEPEAE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":168602,"/size":18,"@id":"__imp_load_GetForegroundWindow"}

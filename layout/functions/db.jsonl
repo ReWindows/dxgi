@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":10952,"/size":31,"@id":"?GetOutputWindowForBind@CDXGISwapChain@@QEBAPEAUHWND__@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":481336,"/size":200,"@id":"?Set@AutoHRGN@@QEAAAEAV1@PEBUtagRECT@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":573472,"/size":120,"@id":"SdbFindFirstTag"}
-{"/cfg_edges":[],"/instructions":[],"/rva":177904,"/size":816,"@id":"SdbpCheckApplicationTypeAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":177840,"/size":816,"@id":"SdbpCheckApplicationTypeAttributes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":500475,"/size":30,"@id":"`CDXGIAdapter::RegisterHardwareContentProtectionTeardownStatusEvent'::`1'::catch$24"}
 {"/cfg_edges":[],"/instructions":[],"/rva":197632,"/size":48,"@id":"`CDXGISwapChain::PresentImplCore'::`1'::dtor$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":199968,"/size":12,"@id":"`CDXGISwapChain::SetFullscreenState'::`1'::dtor$0"}

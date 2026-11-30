@@ -4,7 +4,7 @@
 {"/rva":713680,"/size":0,"/vaddr":6443164624,"@id":"??_C@_0BA@PAADOLKL@ASTC_10X6_UNORM@"}
 {"/rva":750800,"/size":0,"/vaddr":6443201744,"@id":"??_C@_0BG@EOMJEIFA@vector?$DMbool?$DO?5too?5long@"}
 {"/rva":693944,"/size":0,"/vaddr":6443144888,"@id":"??_C@_0BH@KJKPNIBA@D3DKMTQueryAdapterInfo@"}
-{"/rva":766536,"/size":0,"/vaddr":6443217480,"@id":"??_C@_0BN@EJJJFBGC@An?5RtlString?5API?5failed?5?$FL?$CFx?$FN@"}
+{"/rva":766544,"/size":0,"/vaddr":6443217488,"@id":"??_C@_0BN@EJJJFBGC@An?5RtlString?5API?5failed?5?$FL?$CFx?$FN@"}
 {"/rva":741496,"/size":0,"/vaddr":6443192440,"@id":"??_C@_0CF@LLIEGPED@SdbpGetSystemSdbFilePath?5failed@"}
 {"/rva":725832,"/size":0,"/vaddr":6443176776,"@id":"??_C@_0CM@OEADJJDC@Device?5removed?5while?5querying?5U@"}
 {"/rva":738672,"/size":0,"/vaddr":6443189616,"@id":"??_C@_0CO@NOJNGJCN@The?5entry?50x?$CFx?5contains?5bad?5bin@"}

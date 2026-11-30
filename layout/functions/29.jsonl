@@ -7,7 +7,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":130896,"/size":201,"@id":"?DestroyBackBuffers@CDXGISwapChain@@IEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":114416,"/size":266,"@id":"?IsBufferUpgradeEligible@CDXGISwapChain@@QEBA_N_N0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":133392,"/size":16,"@id":"?IsDCOutstanding@CD3D12Resource@@UEAAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":311084,"/size":244,"@id":"?K32GetModuleInformation@details@wil@@YA_NPEAXPEAIPEAD_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":311068,"/size":244,"@id":"?K32GetModuleInformation@details@wil@@YA_NPEAXPEAIPEAD_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":60100,"/size":74,"@id":"?PrepareInfoForTelemetry@EnumAdapterByGpuPreferenceInfo@@QEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":189408,"/size":32,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WNI@EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":543424,"/size":240,"@id":"?Release@?$CUseCountedObject@VCD3D12Resource@@@@UEAAKXZ"}
@@ -15,4 +15,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":603616,"/size":16,"@id":"?_Destroy@?$_Ref_count_obj2@VCShaderResourceBuilderDx12@RenderPassDx12@@@std@@EEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":587116,"/size":48,"@id":"?delete_wnf_subscription_state@details@wil@@YAXPEAUwnf_subscription_state_base@12@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":164182,"/size":12,"@id":"_configure_narrow_argv"}
-{"/cfg_edges":[],"/instructions":[],"/rva":179084,"/size":272,"@id":"wil_details_FeatureStateCache_ReevaluateCachedFeatureEnabledState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":179088,"/size":272,"@id":"wil_details_FeatureStateCache_ReevaluateCachedFeatureEnabledState"}

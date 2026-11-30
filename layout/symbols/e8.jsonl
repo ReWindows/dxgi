@@ -14,7 +14,7 @@
 {"/rva":16304,"/size":0,"/vaddr":6442467248,"@id":"?Present1@?QIDXGISwapChain4@@CDXGISwapChain@@UEAAJIIPEBUDXGI_PRESENT_PARAMETERS@@@Z"}
 {"/rva":132624,"/size":32,"/vaddr":6442583568,"@id":"?UCAddUse@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@UEAAKXZ"}
 {"/rva":327856,"/size":196,"/vaddr":6442778800,"@id":"?UnMapDesktopSurface@CDXGIOutputDuplication@@UEAAJXZ"}
-{"/rva":861920,"/size":0,"/vaddr":6443312864,"@id":"?g_bSuccessfullyLoadedDLL@@3_NA"}
+{"/rva":861928,"/size":0,"/vaddr":6443312872,"@id":"?g_bSuccessfullyLoadedDLL@@3_NA"}
 {"/rva":851816,"/size":0,"/vaddr":6443302760,"@id":"?g_pThreadFailureCallbacks@details@wil@@3PEAV?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@2@EA"}
 {"/rva":634424,"/size":152,"/vaddr":6443085368,"@id":"AslFileMappingDelete"}
 {"/rva":634784,"/size":208,"/vaddr":6443085728,"@id":"AslFileMappingEnsureMappedAs"}

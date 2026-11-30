@@ -5,10 +5,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":187888,"/size":32,"@id":"?GetDevice@CDXGISwapChain@@WLI@EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":40376,"/size":137,"@id":"?InsertSwapChain@CDXGIFactory@@QEAAXPEAVCDXGISwapChain@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":500528,"/size":208,"@id":"?RegisterOcclusionStatusWindow@CDXGIFactory@@UEAAJPEAUHWND__@@IPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":116488,"/size":112,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_BufferUpgrades@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":116492,"/size":112,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_BufferUpgrades@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":547428,"/size":208,"@id":"?WaitWorker@@YAXPEAVCRegistryWatcher@@PEAU_TP_WAIT@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":649172,"/size":180,"@id":"AslpFileVerStringBlockGetValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":394464,"/size":64,"@id":"Microsoft::WRL::Details::DelegateArgTraits<long (__cdecl Windows::Foundation::ITypedEventHandler_impl<Windows::Foundation::Internal::AggregateType<Windows::UI::Composition::Core::CompositorController *,Windows::UI::Composition::Core::ICompositorController *>,IInspectable *>::*)(Windows::UI::Composition::Core::ICompositorController *,IInspectable *)>::DelegateInvokeHelper<Microsoft::WRL::Implements<Microsoft::WRL::RuntimeClassFlags<2>,Windows::Foundation::ITypedEventHandler<Windows::UI::Composition::Core::CompositorController *,IInspectable *>,Microsoft::WRL::FtmBase>,<lambda_2fb88d9e1efb7a932300a94effb7b3bb> &,-1,Windows::UI::Composition::Core::ICompositorController *,IInspectable *>::`scalar deleting destructor'"}
-{"/cfg_edges":[],"/instructions":[],"/rva":180904,"/size":1024,"@id":"SdbpGetManifestedMergeStubAlloc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":180908,"/size":1024,"@id":"SdbpGetManifestedMergeStubAlloc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":172073,"/size":139,"@id":"__imp_load_ConvertStringSecurityDescriptorToSecurityDescriptorW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":200450,"/size":30,"@id":"`CDXGISwapChain::CCreateFullscreenSentinel::~CCreateFullscreenSentinel'::`1'::catch$2"}

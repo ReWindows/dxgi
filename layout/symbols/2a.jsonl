@@ -1,4 +1,4 @@
-{"/rva":302844,"/size":136,"/vaddr":6442753788,"@id":"??$ReportFailure_GetLastError@$02@details@wil@@YAKPEAXIPEBD110@Z"}
+{"/rva":302828,"/size":136,"/vaddr":6442753772,"@id":"??$ReportFailure_GetLastError@$02@details@wil@@YAKPEAXIPEBD110@Z"}
 {"/rva":503384,"/size":56,"/vaddr":6442954328,"@id":"??$_Destroy_range@V?$allocator@V?$CComPtr@UIDXGIResource@@@ATL@@@std@@@std@@YAXPEAV?$CComPtr@UIDXGIResource@@@ATL@@QEAV12@AEAV?$allocator@V?$CComPtr@UIDXGIResource@@@ATL@@@0@@Z"}
 {"/rva":37752,"/size":0,"/vaddr":6442488696,"@id":"??1?$CComPtr@VCD3D12Device@@@ATL@@QEAA@XZ"}
 {"/rva":393412,"/size":0,"/vaddr":6442844356,"@id":"??1?$ComPtr@UICompositionBrush@Composition@UI@Windows@@@WRL@Microsoft@@QEAA@XZ"}

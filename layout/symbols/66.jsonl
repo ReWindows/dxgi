@@ -5,7 +5,7 @@
 {"/rva":394288,"/size":40,"/vaddr":6442845232,"@id":"??1DCompositionSprite@CLazyModule@@QEAA@XZ"}
 {"/rva":712520,"/size":0,"/vaddr":6443163464,"@id":"??_C@_04FNFACBFK@P016@"}
 {"/rva":726904,"/size":0,"/vaddr":6443177848,"@id":"??_C@_0BG@KOFFNKGF@DXGIGetDebugInterface@"}
-{"/rva":767744,"/size":0,"/vaddr":6443218688,"@id":"??_C@_0CL@KEPLONEJ@AslRegistryOpenSubKey?5passed?5ba@"}
+{"/rva":767752,"/size":0,"/vaddr":6443218696,"@id":"??_C@_0CL@KEPLONEJ@AslRegistryOpenSubKey?5passed?5ba@"}
 {"/rva":702256,"/size":0,"/vaddr":6443153200,"@id":"??_C@_0FL@PFCBBLEF@Unexpected?5failure?5to?5EnsureChi@"}
 {"/rva":162588,"/size":132,"/vaddr":6442613532,"@id":"??__C@YAXPEAX0_K1P6AX00@ZP6AX0@Z@Z"}
 {"/rva":183952,"/size":0,"/vaddr":6442634896,"@id":"?AddRef@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@W7EAAKXZ"}
@@ -15,7 +15,7 @@
 {"/rva":106800,"/size":32,"/vaddr":6442557744,"@id":"?IsRemoteXddmOutput@CDXGIOutput@@QEAA_NXZ"}
 {"/rva":333652,"/size":156,"/vaddr":6442784596,"@id":"?NumOutputs@CDXGIAdapter@@QEAAII@Z"}
 {"/rva":190112,"/size":32,"/vaddr":6442641056,"@id":"?Release@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WNA@EAAKXZ"}
-{"/rva":314328,"/size":44,"/vaddr":6442765272,"@id":"?ResultStringSize@details@wil@@YA_KPEBD@Z"}
+{"/rva":314316,"/size":44,"/vaddr":6442765260,"@id":"?ResultStringSize@details@wil@@YA_KPEBD@Z"}
 {"/rva":603284,"/size":0,"/vaddr":6443054228,"@id":"?_Change_array@?$vector@V?$CComPtr@UID3D12DescriptorHeap@@@ATL@@V?$allocator@V?$CComPtr@UID3D12DescriptorHeap@@@ATL@@@std@@@std@@AEAAXQEAV?$CComPtr@UID3D12DescriptorHeap@@@ATL@@_K1@Z"}
 {"/rva":388492,"/size":200,"/vaddr":6442839436,"@id":"McTemplateU0pqqqqqq_EtwEventWriteTransfer"}
 {"/rva":492724,"/size":552,"/vaddr":6442943668,"@id":"McTemplateU0pquuPR3ppqqqqtxPR3pxuuqtqq_EtwEventWriteTransfer"}
@@ -25,7 +25,7 @@
 {"/rva":683104,"/size":0,"/vaddr":6443134048,"@id":"__imp_RtlUnsubscribeWnfNotificationWaitForCompletion"}
 {"/rva":897664,"/size":0,"/vaddr":6443348608,"@id":"__imp_SetStretchBltMode"}
 {"/rva":165650,"/size":139,"/vaddr":6442616594,"@id":"__imp_load_EnumDisplayDevicesW"}
-{"/rva":776720,"/size":0,"/vaddr":6443227664,"@id":"__rtc_tzz"}
+{"/rva":776704,"/size":0,"/vaddr":6443227648,"@id":"__rtc_tzz"}
 {"/rva":163400,"/size":16,"/vaddr":6442614344,"@id":"__scrt_get_dyn_tls_init_callback"}
 {"/rva":695384,"/size":0,"/vaddr":6443146328,"@id":"_pDefaultRawDllMain"}
 {"/procedure_size":12,"/rva":196608,"/size":12,"/vaddr":6442647552,"@id":"`ATL::CComObject<CDXGIAdapter>::CreateInstance'::`1'::dtor$3"}

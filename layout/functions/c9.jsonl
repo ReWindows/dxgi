@@ -5,7 +5,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":151428,"/size":135,"@id":"?ApplyHighDPIAwareShim@@YA_NPEAUHMONITOR__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":495296,"/size":176,"@id":"?CheckDirectFlipSupport@CDXGISwapChain@@UEAAJIPEAUIDXGIResource@@PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":396672,"/size":80,"@id":"?D3DKMTGetCachedHybridQueryValue@CDXGKernelEnumeration@@UEAAJPEAU_D3DKMT_HYBRID_LIST@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":312864,"/size":220,"@id":"?MicrosoftInternalNotifyFailure@details@wil@@YAXPEAUFailureInfo@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":312848,"/size":220,"@id":"?MicrosoftInternalNotifyFailure@details@wil@@YAXPEAUFailureInfo@2@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":132960,"/size":16,"@id":"?PresentMultiplaneOverlay@CD3D12Device@@UEAAJPEAUIDXGIResource@@IPEBU_DXGI_PRESENT_MULTIPLANE_OVERLAY@@PEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":406144,"/size":64,"@id":"?SetAppCompatStringPointer@@YAX_KPEBD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":195280,"/size":19,"@id":"`ATL::CComObject<CDXGIFactory>::CreateInstance'::`1'::dtor$10"}

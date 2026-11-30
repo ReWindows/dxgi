@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":393120,"/size":20,"@id":"??0DCompositionSprite@CLazyModule@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":529284,"/size":60,"@id":"??0ScopedD3D12InternalDeviceChildCreation@@QEAA@PEAUID3D12DebugDeviceInternal@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":185888,"/size":32,"@id":"?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WMA@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":307700,"/size":620,"@id":"?CreateFromValueInternal@SemaphoreValue@details_abi@wil@@AEAAJPEBG_N_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":307684,"/size":620,"@id":"?CreateFromValueInternal@SemaphoreValue@details_abi@wil@@AEAAJPEBG_N_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":370196,"/size":204,"@id":"?FillModeDescFromRemoteDesktop@CDXGIOutput@@QEAAXPEAUDXGI_MODE_DESC1@@PEAW4DXGI_MODE_ROTATION@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":131360,"/size":48,"@id":"?GetDesc@CDXGIOutputDuplication@@UEAAXPEAUDXGI_OUTDUPL_DESC@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":35164,"/size":132,"@id":"?IsWARPOrRef@@YA_NPEAUHINSTANCE__@@@Z"}

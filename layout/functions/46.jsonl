@@ -5,7 +5,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":580584,"/size":292,"@id":"??1CRenderPassQuad@RenderPassDx12@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":54752,"/size":157,"@id":"?GetCurrentVariantState@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_WindowedSwapEffectUpgrade@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":539824,"/size":144,"@id":"?IsValidScanoutFormat@CD3D12Device@@UEAAJW4DXGI_FORMAT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":313700,"/size":32,"@id":"?RecordException@details@wil@@YAHJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":313684,"/size":32,"@id":"?RecordException@details@wil@@YAHJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":316336,"/size":28,"@id":"?SubscribeFeatureStateCacheToConfigurationChanges@details@wil@@YAXPEATwil_details_FeatureStateCache@@W4wil_FeatureChangeTime@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":370642,"/size":40,"@id":"`CDXGIOutput::FindClosestMatchingMode1'::`1'::catch$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":199842,"/size":84,"@id":"`CDXGISwapChain::ScenarioResizeBuffers'::`1'::catch$3"}

@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":107120,"/size":64,"@id":"?GetAdapterLuid@CDXGIOutput@@QEBA?AU_LUID@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":133728,"/size":32,"@id":"?GetDDIHandle@CD3D12Resource@@UEAAJPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":597916,"/size":542,"@id":"?Initialize@CRenderPassQuad@RenderPassDx12@@QEAAJW4DXGI_FORMAT@@0PEAUID3D12Device4@@PEAUID3D12CommandQueue@@AEAV?$shared_ptr@VCGrfxPipelineState@RenderPassDx12@@@std@@AEAV?$shared_ptr@VCShaderResourceBuilderDx12@RenderPassDx12@@@7@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":114944,"/size":320,"@id":"?ReportUsageToServiceDirect@details@wil@@YAHPEAUwil_details_FeatureReportingCache@@IHHW4wil_details_ServiceReportingKind@@I_KE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":114944,"/size":324,"@id":"?ReportUsageToServiceDirect@details@wil@@YAHPEAUwil_details_FeatureReportingCache@@IHHW4wil_details_ServiceReportingKind@@I_KE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":503008,"/size":220,"@id":"?UnregisterVideoMemoryBudgetChangeNotification@CDXGIAdapter@@UEAAXK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":561672,"/size":812,"@id":"SdbpGetRegistryMatchingAttributes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":171445,"/size":139,"@id":"__imp_load_SetRestrictedErrorInfo"}

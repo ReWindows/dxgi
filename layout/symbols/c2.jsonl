@@ -1,6 +1,6 @@
 {"/rva":144124,"/size":0,"/vaddr":6442595068,"@id":"??0CETWEvent_IDXGISwapChain_ResizeBuffers@@QEAA@PEAXIIIW4DXGI_FORMAT@@I@Z"}
 {"/rva":36444,"/size":0,"/vaddr":6442487388,"@id":"??1?$CComPtrBase@UID3D11On12ResourceInternal@@@ATL@@QEAA@XZ"}
-{"/rva":306320,"/size":36,"/vaddr":6442757264,"@id":"??1?$unique_ptr@V?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@Uprocess_heap_deleter@3@@wistd@@QEAA@XZ"}
+{"/rva":306304,"/size":36,"/vaddr":6442757248,"@id":"??1?$unique_ptr@V?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@Uprocess_heap_deleter@3@@wistd@@QEAA@XZ"}
 {"/rva":693808,"/size":0,"/vaddr":6443144752,"@id":"??_C@_09HDGMBNAP@gdi32?4dll@"}
 {"/rva":733536,"/size":0,"/vaddr":6443184480,"@id":"??_C@_0BF@GADNDGCJ@SetupDiGetClassDevsW@"}
 {"/rva":691984,"/size":0,"/vaddr":6443142928,"@id":"??_C@_0CK@MOBMJIOF@D3DKMTWaitForSynchronizationObj@"}
@@ -13,7 +13,7 @@
 {"/rva":134912,"/size":0,"/vaddr":6442585856,"@id":"?FindOutputCounts@@YAJAEAV?$vector@UDISPLAYCONFIG_PATH_INFO@@V?$allocator@UDISPLAYCONFIG_PATH_INFO@@@std@@@std@@AEAV?$map@U_LUID@@HU?$less@U_LUID@@@std@@V?$allocator@U?$pair@$$CBU_LUID@@H@std@@@3@@2@AEAU_LUID@@@Z"}
 {"/rva":73264,"/size":0,"/vaddr":6442524208,"@id":"?LoadThunks@CDXGIBaseAdapter@@IEAA_NXZ"}
 {"/rva":496528,"/size":48,"/vaddr":6442947472,"@id":"?Present@CDXGISwapChainDWMLegacy@@UEAAJII@Z"}
-{"/rva":175340,"/size":144,"/vaddr":6442626284,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_WindowedSwapEffectUpgrade@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
+{"/rva":175284,"/size":144,"/vaddr":6442626228,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_WindowedSwapEffectUpgrade@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
 {"/rva":215474,"/size":52,"/vaddr":6442666418,"@id":"?SwapChainIndexToPresent@?$CFlipPresentToDWM@UCDXGISwapChainWrapper@@@@QEAAIXZ"}
 {"/rva":336692,"/size":0,"/vaddr":6442787636,"@id":"?_Desired_grow_bucket_count@?$_Hash@V?$_Umap_traits@PEAUHWND__@@UDCompositionInfo@CLazyModule@@V?$_Uhash_compare@PEAUHWND__@@U?$hash@PEAUHWND__@@@std@@U?$equal_to@PEAUHWND__@@@3@@std@@V?$allocator@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@@5@$0A@@std@@@std@@IEBA_K_K@Z"}
 {"/rva":861480,"/size":0,"/vaddr":6443312424,"@id":"?g_pDebugPrivate@@3PEAUIDXGIDebugPrivate@@EA"}

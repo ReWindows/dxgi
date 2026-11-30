@@ -2,7 +2,7 @@
 {"/rva":579820,"/size":12,"/vaddr":6443030764,"@id":"??1?$function@$$A6AXXZ@std@@QEAA@XZ"}
 {"/rva":394352,"/size":0,"/vaddr":6442845296,"@id":"??4?$ComPtr@UIDCompositionDevice@@@WRL@Microsoft@@QEAAAEAV012@AEBV012@@Z"}
 {"/rva":695272,"/size":0,"/vaddr":6443146216,"@id":"??_C@_0BA@HJFBIPMP@?$CIUnknown?3?50x?$CFx?$CJ@"}
-{"/rva":769936,"/size":0,"/vaddr":6443220880,"@id":"??_C@_0CB@GHEHFDAF@AslFileMappingEnsure?5failed?5?$FL?$CFx@"}
+{"/rva":769920,"/size":0,"/vaddr":6443220864,"@id":"??_C@_0CB@GHEHFDAF@AslFileMappingEnsure?5failed?5?$FL?$CFx@"}
 {"/rva":736456,"/size":0,"/vaddr":6443187400,"@id":"??_C@_0CC@CENPHDLK@SdbpGetRegistryMatchingAttribut@"}
 {"/rva":732256,"/size":0,"/vaddr":6443183200,"@id":"??_C@_0GE@GNPOGJEK@ISwapChainBufferConverter?3?3Chec@"}
 {"/rva":728648,"/size":0,"/vaddr":6443179592,"@id":"??_C@_0M@GMDHMDJJ@?4?4?4_DISCARD@"}

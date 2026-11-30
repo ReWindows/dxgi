@@ -2,14 +2,14 @@
 {"/rva":358712,"/size":168,"/vaddr":6442809656,"@id":"??1CDXGIOutputDuplication@@QEAA@XZ"}
 {"/rva":734176,"/size":0,"/vaddr":6443185120,"@id":"??_C@_0BH@PDOGNOBO@D3DKMTAbandonSwapChain@"}
 {"/rva":738160,"/size":0,"/vaddr":6443189104,"@id":"??_C@_0BP@CDICMPJK@Failed?5to?5resolve?5matching?5dir@"}
-{"/rva":771176,"/size":0,"/vaddr":6443222120,"@id":"??_C@_0CD@MLDHNGPC@LdrResFindResource?5failed?5?$CFls?5?$FL@"}
+{"/rva":771056,"/size":0,"/vaddr":6443222000,"@id":"??_C@_0CD@MLDHNGPC@LdrResFindResource?5failed?5?$CFls?5?$FL@"}
 {"/rva":691592,"/size":0,"/vaddr":6443142536,"@id":"??_C@_0CE@OFJAMHM@D3DKMTWaitForSynchronizationObj@"}
 {"/rva":740768,"/size":0,"/vaddr":6443191712,"@id":"??_C@_0CF@OLEHGKON@SdbpGetProcessHostGuestArchitec@"}
 {"/rva":699368,"/size":0,"/vaddr":6443150312,"@id":"??_C@_1BG@MCLOHHAM@?$AAM?$AAs?$AAg?$AA?3?$AA?$FL?$AA?$CF?$AAw?$AAs?$AA?$FN?$AA?5@"}
 {"/rva":530512,"/size":64,"/vaddr":6442981456,"@id":"??_G?$CDelegatingUseCountedObject@VCD3D12Resource@@@@UEAAPEAXI@Z"}
 {"/rva":133344,"/size":16,"/vaddr":6442584288,"@id":"?GetSharedHandleInternal@CD3D12Resource@@UEAAPEAXXZ"}
 {"/rva":132576,"/size":16,"/vaddr":6442583520,"@id":"?LUCBeginLayerDestruction@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@UEAAXXZ"}
-{"/rva":175484,"/size":132,"/vaddr":6442626428,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_WindowedSwapEffectUpgradeToggle@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
+{"/rva":175428,"/size":132,"/vaddr":6442626372,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_WindowedSwapEffectUpgradeToggle@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
 {"/rva":37296,"/size":60,"/vaddr":6442488240,"@id":"?_Tidy@?$vector@UDISPLAYCONFIG_MODE_INFO@@V?$allocator@UDISPLAYCONFIG_MODE_INFO@@@std@@@std@@AEAAXXZ"}
 {"/procedure_size":22,"/rva":36444,"/size":22,"/vaddr":6442487388,"@id":"ATL::CComPtrBase<ISwapChainBufferConverter>::~CComPtrBase<ISwapChainBufferConverter>"}
 {"/procedure_size":12,"/rva":201440,"/size":12,"/vaddr":6442652384,"@id":"ATL::`dynamic atexit destructor for '_AtlComModule''"}

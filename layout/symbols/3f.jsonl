@@ -3,8 +3,8 @@
 {"/rva":730240,"/size":0,"/vaddr":6443181184,"@id":"??_C@_0FC@OGNDPHJB@CheckMultiplaneOverlaySupportIn@"}
 {"/rva":696736,"/size":0,"/vaddr":6443147680,"@id":"??_C@_1EC@BCDEIFMB@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAn?$AAt?$AAu?$AAs@"}
 {"/rva":159504,"/size":48,"/vaddr":6442610448,"@id":"?AddRef@?$CComCachedTearOffObject@VCDXGISwapChainDWMLegacy@@@ATL@@UEAAKXZ"}
-{"/rva":311028,"/size":0,"/vaddr":6442761972,"@id":"?InternalRelease@?$ComPtr@UICompositorInterop@Composition@UI@Windows@@@WRL@Microsoft@@IEAAKXZ"}
-{"/rva":311028,"/size":0,"/vaddr":6442761972,"@id":"?InternalRelease@?$ComPtr@UIInspectable@@@WRL@Microsoft@@IEAAKXZ"}
+{"/rva":311012,"/size":0,"/vaddr":6442761956,"@id":"?InternalRelease@?$ComPtr@UICompositorInterop@Composition@UI@Windows@@@WRL@Microsoft@@IEAAKXZ"}
+{"/rva":311012,"/size":0,"/vaddr":6442761956,"@id":"?InternalRelease@?$ComPtr@UIInspectable@@@WRL@Microsoft@@IEAAKXZ"}
 {"/rva":132704,"/size":16,"/vaddr":6442583648,"@id":"?UCDestroy@CPublicUseCountWatcher@@UEAAXXZ"}
 {"/rva":317248,"/size":48,"/vaddr":6442768192,"@id":"?__clone@?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEBAXPEAV?$__base@$$A6A_NPEAX_K01I@Z@23@@Z"}
 {"/rva":851808,"/size":0,"/vaddr":6443302752,"@id":"?g_pProcessLocalData@details_abi@wil@@3PEAV?$ProcessLocalStorage@UProcessLocalData@details_abi@wil@@@12@EA"}
@@ -18,5 +18,5 @@
 {"/rva":682288,"/size":0,"/vaddr":6443133232,"@id":"__imp__o__stricmp"}
 {"/rva":170901,"/size":0,"/vaddr":6442621845,"@id":"__tailMerge_api_ms_win_rtcore_ntuser_private_l1_1_7_dll"}
 {"/procedure_size":30,"/rva":537582,"/size":30,"/vaddr":6442988526,"@id":"`CD3D12Device::GetCaps'::`1'::catch$5"}
-{"/procedure_size":46,"/rva":35348,"/size":46,"/vaddr":6442486292,"@id":"std::basic_string<char,std::char_traits<char>,std::allocator<char> >::~basic_string<char,std::char_traits<char>,std::allocator<char> >"}
+{"/procedure_size":46,"/rva":35344,"/size":46,"/vaddr":6442486288,"@id":"std::basic_string<char,std::char_traits<char>,std::allocator<char> >::~basic_string<char,std::char_traits<char>,std::allocator<char> >"}
 {"/rva":831800,"/size":0,"/vaddr":6443282744,"@id":"api-ms-win-service-winsvc-l1-1-0_NULL_THUNK_DATA_DLN"}

@@ -2,13 +2,13 @@
 {"/rva":443488,"/size":200,"/vaddr":6442894432,"@id":"??0CETWEvent_IDXGISwapChain_GetContainingOutput@@QEAA@PEAXPEBQEAUIDXGIOutput@@@Z"}
 {"/rva":103872,"/size":0,"/vaddr":6442554816,"@id":"??1?$CComPtr@UIDXGIDevice@@@ATL@@QEAA@XZ"}
 {"/rva":10664,"/size":0,"/vaddr":6442461608,"@id":"??1?$CComPtrBase@UID3D11SamplerState@@@ATL@@QEAA@XZ"}
-{"/rva":770320,"/size":0,"/vaddr":6443221264,"@id":"??_C@_0BN@LMNDINKP@AslFileAllocAndGetAttributes@"}
+{"/rva":770352,"/size":0,"/vaddr":6443221296,"@id":"??_C@_0BN@LMNDINKP@AslFileAllocAndGetAttributes@"}
 {"/rva":733592,"/size":0,"/vaddr":6443184536,"@id":"??_C@_0CB@IFFDCBBP@SetupDiGetDeviceInterfaceDetail@"}
 {"/rva":742904,"/size":0,"/vaddr":6443193848,"@id":"??_C@_0CE@BMLDKOE@SdbpGetStringTableItemFromStrin@"}
 {"/rva":740408,"/size":0,"/vaddr":6443191352,"@id":"??_C@_0CM@LMGNAKPG@Trying?5to?5operate?5on?5non?9list?0?5@"}
 {"/rva":728568,"/size":0,"/vaddr":6443179512,"@id":"??_C@_0O@DDGAJDPF@?4?4?4_STRETCHED@"}
 {"/rva":713480,"/size":0,"/vaddr":6443164424,"@id":"??_C@_0P@GJKFCKDN@ASTC_8X6_FLOAT@"}
-{"/rva":771000,"/size":0,"/vaddr":6443221944,"@id":"??_C@_1M@BJJCOFPH@?$AAF?$AAo?$AAu?$AAn?$AAd@"}
+{"/rva":770896,"/size":0,"/vaddr":6443221840,"@id":"??_C@_1M@BJJCOFPH@?$AAF?$AAo?$AAu?$AAn?$AAd@"}
 {"/rva":535824,"/size":112,"/vaddr":6442986768,"@id":"?DriverSupportsOverlays@CD3D12Device@@UEAAHXZ"}
 {"/rva":431488,"/size":188,"/vaddr":6442882432,"@id":"?EnumWarpAdapter@CDXGIFactory@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":373776,"/size":64,"/vaddr":6442824720,"@id":"?GetDesc@CSourceBitsExistingDXGISurface@@UEAAXPEAUDXGI_SURFACE_DESC@@@Z"}

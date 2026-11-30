@@ -7,7 +7,7 @@
 {"/rva":132352,"/size":32,"/vaddr":6442583296,"@id":"?AddRef@SwapChainAssistant@@UEAAKXZ"}
 {"/rva":10548,"/size":0,"/vaddr":6442461492,"@id":"?GetDeviceFlipExSemaphoreHandle@CDXGISwapChain@@QEAAPEAXXZ"}
 {"/rva":468624,"/size":192,"/vaddr":6442919568,"@id":"?GetSourceRect@CDXGISwapChain@@UEAAJPEAUtagRECT@@@Z"}
-{"/rva":176876,"/size":92,"/vaddr":6442627820,"@id":"?InitializeDX12InterfaceSupport@CDXGISwapChain@@AEAAXXZ"}
+{"/rva":176820,"/size":92,"/vaddr":6442627764,"@id":"?InitializeDX12InterfaceSupport@CDXGISwapChain@@AEAAXXZ"}
 {"/rva":190336,"/size":32,"/vaddr":6442641280,"@id":"?Release@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WKI@EAAKXZ"}
 {"/rva":220672,"/size":144,"/vaddr":6442671616,"@id":"?SetMetaData@CDXGIIndirectSwapChain@@UEAAJIPEAXH@Z"}
 {"/rva":620848,"/size":56,"/vaddr":6443071792,"@id":"AslPathGetFileNamePart"}

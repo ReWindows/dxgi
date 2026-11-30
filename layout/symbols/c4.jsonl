@@ -7,7 +7,7 @@
 {"/rva":661272,"/size":0,"/vaddr":6443112216,"@id":"??_7?$CComObject@VCDXGIAdapter@@@ATL@@6BIDXGIAdapterPartner@@@"}
 {"/rva":740456,"/size":0,"/vaddr":6443191400,"@id":"??_C@_0BA@LODJODGH@SdbGetNextChild@"}
 {"/rva":742568,"/size":0,"/vaddr":6443193512,"@id":"??_C@_0BF@FOBBDLEK@SdbpGetMappedTagData@"}
-{"/rva":773520,"/size":0,"/vaddr":6443224464,"@id":"??_C@_0BH@GOPFMGLL@AslpFileGetCrcChecksum@"}
+{"/rva":773448,"/size":0,"/vaddr":6443224392,"@id":"??_C@_0BH@GOPFMGLL@AslpFileGetCrcChecksum@"}
 {"/rva":728416,"/size":0,"/vaddr":6443179360,"@id":"??_C@_0N@CCCAIIJE@IDXGIAdapter@"}
 {"/rva":186080,"/size":32,"/vaddr":6442637024,"@id":"?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WPA@EAAKXZ"}
 {"/rva":131616,"/size":16,"/vaddr":6442582560,"@id":"?GetUsage@?$CDXGIResourceImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput6@@@@UEAAJPEAI@Z"}

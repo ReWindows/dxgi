@@ -5,7 +5,7 @@
 {"/rva":675832,"/size":0,"/vaddr":6443126776,"@id":"??_7?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@6BIDXGIIndirectSwapChain@@@"}
 {"/rva":689808,"/size":0,"/vaddr":6443140752,"@id":"??_C@_0BF@DLAPMHPL@D3DKMTSetQueuedLimit@"}
 {"/rva":741264,"/size":0,"/vaddr":6443192208,"@id":"??_C@_0BF@GNOJCMMN@SdbpGetPathAppraiser@"}
-{"/rva":774128,"/size":0,"/vaddr":6443225072,"@id":"??_C@_0BH@CPKDKOEG@AslpFileLargeMapCreate@"}
+{"/rva":774000,"/size":0,"/vaddr":6443224944,"@id":"??_C@_0BH@CPKDKOEG@AslpFileLargeMapCreate@"}
 {"/rva":703760,"/size":0,"/vaddr":6443154704,"@id":"??_C@_0BI@JKJMGENA@SdbpOpenLocalDatabaseEx@"}
 {"/rva":741208,"/size":0,"/vaddr":6443192152,"@id":"??_C@_0BL@JIJBPBNE@SdbpGetPathCustomSdbPreRS3@"}
 {"/rva":726984,"/size":0,"/vaddr":6443177928,"@id":"??_C@_0CE@NFJNIMIL@GetRealPtrPtrDXGIGetDebugInterf@"}

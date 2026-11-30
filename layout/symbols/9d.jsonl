@@ -5,7 +5,7 @@
 {"/rva":605580,"/size":44,"/vaddr":6443056524,"@id":"??4?$unique_refcntptr@UID3D11PixelShader@@$0A@@@QEAAPEAUID3D11PixelShader@@PEAU1@@Z"}
 {"/rva":679096,"/size":0,"/vaddr":6443130040,"@id":"??_7CD3D12Fence@@6BIDXGIFenceInternal@@@"}
 {"/rva":701776,"/size":0,"/vaddr":6443152720,"@id":"??_C@_0BH@EMMHFEBP@BindCompositionSurface@"}
-{"/rva":769880,"/size":0,"/vaddr":6443220824,"@id":"??_C@_0BN@NCPOMDCI@AslFileMappingEnsureMappedAs@"}
+{"/rva":769864,"/size":0,"/vaddr":6443220808,"@id":"??_C@_0BN@NCPOMDCI@AslFileMappingEnsureMappedAs@"}
 {"/rva":713400,"/size":0,"/vaddr":6443164344,"@id":"??_C@_0P@OHCKCNNO@ASTC_8X5_FLOAT@"}
 {"/rva":708760,"/size":0,"/vaddr":6443159704,"@id":"??_C@_11LOCGONAA@@"}
 {"/rva":714112,"/size":0,"/vaddr":6443165056,"@id":"??_R4type_info@@6B@"}
@@ -24,4 +24,5 @@
 {"/procedure_size":12,"/rva":192612,"/size":12,"/vaddr":6442643556,"@id":"`FindOutputCounts'::`1'::dtor$0"}
 {"/procedure_size":36,"/rva":4848,"/size":36,"/vaddr":6442455792,"@id":"`dynamic initializer for 'IDHOT_CTRL_SNAPDESKTOP''"}
 {"/rva":861400,"/size":0,"/vaddr":6443312344,"@id":"g_wil_details_internalRecordFeatureUsage"}
+{"/rva":861848,"/size":0,"/vaddr":6443312792,"@id":"g_wil_details_recordFeatureUsage"}
 {"/procedure_size":259,"/rva":46484,"/size":259,"/vaddr":6442497428,"@id":"wil::details_abi::RawUsageIndex::SetBuffer"}

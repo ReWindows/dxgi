@@ -1,12 +1,12 @@
 {"/rva":347952,"/size":148,"/vaddr":6442798896,"@id":"??$StretchScanline@$0FJ@$0BN@@@YAXPEAEII0II@Z"}
 {"/rva":34000,"/size":32,"/vaddr":6442484944,"@id":"??0SafeHANDLE@@QEAA@XZ"}
 {"/rva":36444,"/size":0,"/vaddr":6442487388,"@id":"??1?$CComPtrBase@UID3D12Object@@@ATL@@QEAA@XZ"}
-{"/rva":306724,"/size":44,"/vaddr":6442757668,"@id":"??1last_error_context@wil@@QEAA@XZ"}
+{"/rva":306708,"/size":44,"/vaddr":6442757652,"@id":"??1last_error_context@wil@@QEAA@XZ"}
 {"/rva":712564,"/size":0,"/vaddr":6443163508,"@id":"??_C@_04NDIMDGKB@NV11@"}
 {"/rva":740576,"/size":0,"/vaddr":6443191520,"@id":"??_C@_1BK@ENGFOGPM@?$AAD?$AAa?$AAt?$AAa?$AAb?$AAa?$AAs?$AAe?$AAT?$AAy?$AAp?$AAe@"}
 {"/rva":186336,"/size":0,"/vaddr":6442637280,"@id":"?AddRef@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WMI@EAAKXZ"}
 {"/rva":510784,"/size":68,"/vaddr":6442961728,"@id":"?FindTableSlot@CDXGIIndirectSwapChain@@AEAA_NPEAUIDXGIResource@@PEAI@Z"}
-{"/rva":308864,"/size":128,"/vaddr":6442759808,"@id":"?GetContextAndNotifyFailure@details@wil@@YAXPEAUFailureInfo@2@PEAD_K@Z"}
+{"/rva":308848,"/size":128,"/vaddr":6442759792,"@id":"?GetContextAndNotifyFailure@details@wil@@YAXPEAUFailureInfo@2@PEAD_K@Z"}
 {"/rva":105476,"/size":0,"/vaddr":6442556420,"@id":"?GetMultiplaneOverlayCapsInternal@CDXGIOutput@@QEAAJPEAUIUnknown@@PEAHPEAUDXGI_MULTIPLANE_OVERLAY_CAPS@@@Z"}
 {"/rva":211478,"/size":42,"/vaddr":6442662422,"@id":"?IsMaximizedWindowedFullscreenDesiredPerGameConfigStore@@YA_NUDxgGameConfig@@@Z"}
 {"/rva":189888,"/size":32,"/vaddr":6442640832,"@id":"?Release@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@W7EAAKXZ"}
@@ -21,5 +21,5 @@
 {"/procedure_size":12,"/rva":192454,"/size":12,"/vaddr":6442643398,"@id":"`CDXGISwapChain::PresentFullscreenFlip'::`1'::dtor$0"}
 {"/procedure_size":12,"/rva":397650,"/size":12,"/vaddr":6442848594,"@id":"`CLazyModule::DCompositionInfo::DestroySprite'::`1'::dtor$0"}
 {"/procedure_size":12,"/rva":193188,"/size":12,"/vaddr":6442644132,"@id":"`CreateDXGIFactoryActualImpl2'::`1'::dtor$1"}
-{"/rva":173920,"/size":36,"/vaddr":6442624864,"@id":"wil_QueryFeatureState"}
+{"/rva":173852,"/size":36,"/vaddr":6442624796,"@id":"wil_QueryFeatureState"}
 {"/rva":831968,"/size":0,"/vaddr":6443282912,"@id":"ext-ms-win-dx-dxdbhelper-l1-1-2_NULL_THUNK_DATA_DLN"}

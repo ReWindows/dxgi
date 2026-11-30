@@ -1,6 +1,6 @@
 {"/rva":389436,"/size":92,"/vaddr":6442840380,"@id":"??$As@UIDCompositionDesktopDevicePartner3@@@?$ComPtr@UIDCompositionDevice@@@WRL@Microsoft@@QEBAJV?$ComPtrRef@V?$ComPtr@UIDCompositionDesktopDevicePartner3@@@WRL@Microsoft@@@Details@12@@Z"}
 {"/rva":343088,"/size":0,"/vaddr":6442794032,"@id":"??$StretchScanline@$0BN@$0BM@@@YAXPEAEII0II@Z"}
-{"/rva":305880,"/size":44,"/vaddr":6442756824,"@id":"??0last_error_context@wil@@QEAA@XZ"}
+{"/rva":305864,"/size":44,"/vaddr":6442756808,"@id":"??0last_error_context@wil@@QEAA@XZ"}
 {"/rva":36444,"/size":0,"/vaddr":6442487388,"@id":"??1?$CComPtrBase@UIDXGIIndirectSwapChain@@@ATL@@QEAA@XZ"}
 {"/rva":393652,"/size":0,"/vaddr":6442844596,"@id":"??1?$list@PEAVCDXGIFactory@@V?$allocator@PEAVCDXGIFactory@@@std@@@std@@QEAA@XZ"}
 {"/rva":394012,"/size":0,"/vaddr":6442844956,"@id":"??1?$vector@PEAVCDXGISwapChain@@V?$allocator@PEAVCDXGISwapChain@@@std@@@std@@QEAA@XZ"}
@@ -19,7 +19,7 @@
 {"/rva":384624,"/size":236,"/vaddr":6442835568,"@id":"?SetDisplaySurface@CDXGIOutput@@UEAAJPEAUIDXGISurface@@@Z"}
 {"/rva":328120,"/size":168,"/vaddr":6442779064,"@id":"?WarpEndSystemMemoryCreation@CDXGIOutputDuplication@@AEAAXPEAVIWarpPrivateAPI@@J@Z"}
 {"/procedure_size":98,"/rva":33276,"/size":98,"/vaddr":6442484220,"@id":"CRegistryWatcher::SetDWORDWatch"}
-{"/rva":182156,"/size":192,"/vaddr":6442633100,"@id":"SdbpFindFirstNamedTagHelper"}
+{"/rva":182160,"/size":192,"/vaddr":6442633104,"@id":"SdbpFindFirstNamedTagHelper"}
 {"/rva":702368,"/size":0,"/vaddr":6443153312,"@id":"_GUID_ca4f6eec_aeea_43ae_9a6f_9b56c56ffe2d"}
 {"/rva":172807,"/size":139,"/vaddr":6442623751,"@id":"__imp_load_QueryFullPreferenceData"}
 {"/rva":168620,"/size":18,"/vaddr":6442619564,"@id":"__imp_load_SetForegroundWindow"}

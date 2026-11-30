@@ -7,7 +7,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":190912,"/size":32,"@id":"?QueryInterface@?$TComObject@VCD3D12Device@@@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":131904,"/size":32,"@id":"?_GetEntries@?$CDXGIResourceImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput6@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":645356,"/size":322,"@id":"AslpFileHasActiveMarkWrapper"}
-{"/cfg_edges":[],"/instructions":[],"/rva":183328,"/size":100,"@id":"__GSHandlerCheckCommon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":183332,"/size":100,"@id":"__GSHandlerCheckCommon"}
 {"/cfg_edges":[],"/instructions":[],"/rva":173500,"/size":18,"@id":"__imp_load_GetPropW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":326547,"/size":12,"@id":"`CDXGIOutputDuplication::Initialize'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":398751,"/size":166,"@id":"`CLazyModule::ETWRundown'::`1'::catch$111"}

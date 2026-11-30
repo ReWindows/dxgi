@@ -1,12 +1,12 @@
 {"/rva":108228,"/size":60,"/vaddr":6442559172,"@id":"??0?$CComPtrBase@VCDXGIAdapter@@@ATL@@IEAA@PEAVCDXGIAdapter@@@Z"}
 {"/rva":36160,"/size":80,"/vaddr":6442487104,"@id":"??0CDXGKernelEnumeration@@QEAA@XZ"}
-{"/rva":306288,"/size":32,"/vaddr":6442757232,"@id":"??1?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@@wil@@QEAA@XZ"}
+{"/rva":306272,"/size":32,"/vaddr":6442757216,"@id":"??1?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@@wil@@QEAA@XZ"}
 {"/rva":660248,"/size":0,"/vaddr":6443111192,"@id":"??_7?$CComObject@VCDXGIFactory@@@ATL@@6BIDXGIFactoryInternal@@@"}
 {"/rva":711816,"/size":0,"/vaddr":6443162760,"@id":"??_C@_08JEPPKPKG@R8_UNORM@"}
 {"/rva":701744,"/size":0,"/vaddr":6443152688,"@id":"??_C@_0CA@DIDMJCOM@DCompositionCreateSurfaceHandle@"}
 {"/rva":741000,"/size":0,"/vaddr":6443191944,"@id":"??_C@_0CP@DHCDBBNC@RtlStringCchCopyW?5failed?5to?5cop@"}
 {"/rva":606348,"/size":372,"/vaddr":6443057292,"@id":"?CheckSupport@CHDRConverterDx11@@SAJPEAUIUnknown@@@Z"}
-{"/rva":115640,"/size":0,"/vaddr":6442566584,"@id":"?DXGIThrowFailure@@YAXJ@Z"}
+{"/rva":115644,"/size":0,"/vaddr":6442566588,"@id":"?DXGIThrowFailure@@YAXJ@Z"}
 {"/rva":71376,"/size":16,"/vaddr":6442522320,"@id":"?EnumAdapters1@CDXGIFactory@@UEAAJIPEAPEAUIDXGIAdapter1@@@Z"}
 {"/rva":484488,"/size":104,"/vaddr":6442935432,"@id":"?SetPrimaryDesc@ProxyFlipInfo@CDXGISwapChain@@QEAAXPEBVCDDI_PRIMARY_DESC@@@Z"}
 {"/rva":515188,"/size":60,"/vaddr":6442966132,"@id":"?_Calculate_growth@?$vector@IV?$allocator@I@std@@@std@@AEBA_K_K@Z"}
@@ -20,4 +20,4 @@
 {"/procedure_size":12,"/rva":194283,"/size":12,"/vaddr":6442645227,"@id":"`wil::details::FeatureStateManager::SubscribeToUsageFlush'::`1'::dtor$0"}
 {"/rva":851800,"/size":0,"/vaddr":6443302744,"@id":"g_wil_details_pfnRtlUnregisterFeatureConfigurationChangeNotification"}
 {"/rva":183848,"/size":12,"/vaddr":6442634792,"@id":"memcpy"}
-{"/rva":175880,"/size":252,"/vaddr":6442626824,"@id":"wil_details_FeatureReporting_IncrementUsageInCache"}
+{"/rva":175824,"/size":252,"/vaddr":6442626768,"@id":"wil_details_FeatureReporting_IncrementUsageInCache"}

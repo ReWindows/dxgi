@@ -5,14 +5,14 @@
 {"/rva":712816,"/size":0,"/vaddr":6443163760,"@id":"??_C@_0BH@MKCKCMMO@R10G10B10A2_UNORM_SRGB@"}
 {"/rva":739288,"/size":0,"/vaddr":6443190232,"@id":"??_C@_0BH@OMOHPKII@Failed?5to?5get?5root?5tag@"}
 {"/rva":692192,"/size":0,"/vaddr":6443143136,"@id":"??_C@_0BM@JGIECGKA@CreateDXGIFactory2Generated@"}
-{"/rva":770544,"/size":0,"/vaddr":6443221488,"@id":"??_C@_0CK@DPLOEAPE@AslpFileGetHeaderAttributesPE?5f@"}
+{"/rva":770432,"/size":0,"/vaddr":6443221376,"@id":"??_C@_0CK@DPLOEAPE@AslpFileGetHeaderAttributesPE?5f@"}
 {"/rva":730528,"/size":0,"/vaddr":6443181472,"@id":"??_C@_0EG@BCNNGPPO@CheckMultiplaneOverlaySupportIn@"}
 {"/rva":697408,"/size":0,"/vaddr":6443148352,"@id":"??_C@_1EA@GLNKEJOM@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAn?$AAt?$AAu?$AAs@"}
 {"/rva":530640,"/size":0,"/vaddr":6442981584,"@id":"??_E?$CUseCountedObject@VCD3D12Resource@@@@UEAAPEAXI@Z"}
 {"/rva":128464,"/size":128,"/vaddr":6442579408,"@id":"?CreateDXGIFactoryActualImpl@@YAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":50832,"/size":0,"/vaddr":6442501776,"@id":"?FindAppRegKey@@YA_NPEBDPEADPEA_KPEA_N0I@Z"}
 {"/rva":216688,"/size":38,"/vaddr":6442667632,"@id":"?GetFrameStatistics@CDXGISwapChainDWMLegacy@@UEAAJPEAUDXGI_FRAME_STATISTICS@@@Z"}
-{"/rva":311028,"/size":56,"/vaddr":6442761972,"@id":"?InternalRelease@?$ComPtr@UIVisualCollection@Composition@UI@Windows@@@WRL@Microsoft@@IEAAKXZ"}
+{"/rva":311012,"/size":56,"/vaddr":6442761956,"@id":"?InternalRelease@?$ComPtr@UIVisualCollection@Composition@UI@Windows@@@WRL@Microsoft@@IEAAKXZ"}
 {"/rva":119956,"/size":0,"/vaddr":6442570900,"@id":"?RetrieveKMTHandle@@YAIPEAUIUnknown@@@Z"}
 {"/rva":634576,"/size":208,"/vaddr":6443085520,"@id":"AslFileMappingEnsure"}
 {"/rva":626284,"/size":156,"/vaddr":6443077228,"@id":"AslpAllocMatchNode"}

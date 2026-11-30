@@ -5,7 +5,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":594256,"/size":432,"@id":"?EnsureRenderResourceForNode@CRenderPassQuad@RenderPassDx12@@AEAAJPEAUID3D12CommandQueue@@PEAPEAUID3D12GraphicsCommandList@@PEAPEAUID3D12DescriptorHeap@@2@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":370496,"/size":146,"@id":"?FindClosestMatchingMode1@CDXGIOutput@@UEAAJPEBUDXGI_MODE_DESC1@@PEAU2@PEAUIUnknown@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":468816,"/size":296,"@id":"?GetSourceSize@CDXGISwapChain@@UEAAJPEAI0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":115808,"/size":37,"@id":"?InvertSwapEffect@@YA?AW4DXGI_SWAP_EFFECT@@W41@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":115812,"/size":37,"@id":"?InvertSwapEffect@@YA?AW4DXGI_SWAP_EFFECT@@W41@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":615412,"/size":72,"@id":"?RegisterPaperWhiteBrightnessCallback@CPaperWhiteBrightnessListener@@SAJV?$function@$$A6AXXZ@std@@AEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":190560,"/size":32,"@id":"?ResizeBuffers@CDXGISwapChain@@WKI@EAAJIIIW4DXGI_FORMAT@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":132992,"/size":16,"@id":"?RotateResourceIdentities@CD3D12Device@@UEAAJPEAUIDXGIResource@@PEBQEAU2@I@Z"}

@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":115736,"/size":63,"@id":"?DestroyWindowedProxy@CDXGISwapChain@@IEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":115740,"/size":63,"@id":"?DestroyWindowedProxy@CDXGISwapChain@@IEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":68688,"/size":670,"@id":"?EnumOutputsImpl@CDXGIAdapter@@IEAAJIIPEAPEAUIDXGIOutput@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":536672,"/size":38,"@id":"?Flush@CD3D12Device@@UEAAHI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":469944,"/size":226,"@id":"?IsIndirectUsingPrimaries@CDXGISwapChain@@AEAA_NPEAUIDXGIOutput@@@Z"}

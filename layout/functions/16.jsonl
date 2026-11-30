@@ -9,4 +9,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":335908,"/size":12,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIOutput6>::SetPrivateDataHelper'::`1'::dtor$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":326583,"/size":12,"@id":"`CDXGIOutputDuplication::Initialize'::`1'::dtor$3"}
 {"/cfg_edges":[],"/instructions":[],"/rva":509689,"/size":30,"@id":"`DXGICreateLightweightDeviceForAdapter'::`1'::catch$3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":174816,"/size":332,"@id":"wil_details_RecordCachedUsage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174752,"/size":340,"@id":"wil_details_RecordCachedUsage"}

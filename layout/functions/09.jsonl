@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":588784,"/size":220,"@id":"??$_Resize_reallocate@U_Value_init_tag@std@@@?$vector@PEAUHDRConvertCb@@V?$allocator@PEAUHDRConvertCb@@@std@@@std@@AEAAX_KAEBU_Value_init_tag@1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":34580,"/size":108,"@id":"??0CDXGITelemetryHelper@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":307648,"/size":52,"@id":"?Compare@UsageIndexProperty@details_abi@wil@@QEBAHPEAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":307632,"/size":52,"@id":"?Compare@UsageIndexProperty@details_abi@wil@@QEBAHPEAX_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":533536,"/size":92,"@id":"?CreateSurfaceInternal@CD3D12Device@@UEAAJPEAUIDXGISwapChainInternal@@PEAUIUseCounted2@@PEAXPEBUDXGI_SURFACE_DESC@@IIII2PEAPEAUIDXGIResource@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":149328,"/size":184,"@id":"?GetAdapterAndSourceInfo@@YAJPEAUDISPLAYCONFIG_DEVICE_INFO_HEADER@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":374128,"/size":240,"@id":"?GetDisplaySurfaceData@CDXGIOutput@@UEAAJPEAUIDXGISurface@@@Z"}

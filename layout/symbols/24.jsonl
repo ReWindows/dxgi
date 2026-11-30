@@ -1,4 +1,4 @@
-{"/rva":302716,"/size":12,"/vaddr":6442753660,"@id":"??$ReportFailure_Base@$00$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"}
+{"/rva":302700,"/size":12,"/vaddr":6442753644,"@id":"??$ReportFailure_Base@$00$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"}
 {"/rva":390628,"/size":96,"/vaddr":6442841572,"@id":"??$_Find_lower_bound@U_LUID@@@?$_Tree@V?$_Tmap_traits@U_LUID@@_NU?$less@U_LUID@@@std@@V?$allocator@U?$pair@$$CBU_LUID@@_N@std@@@3@$0A@@std@@@std@@IEBA?AU?$_Tree_find_result@PEAU?$_Tree_node@U?$pair@$$CBU_LUID@@_N@std@@PEAX@std@@@1@AEBU_LUID@@@Z"}
 {"/rva":527672,"/size":218,"/vaddr":6442978616,"@id":"??0?$CUseCountedObject@VCD3D12Fence@@@@QEAA@PEAXAEBUTConstructorArgs@CD3D12Fence@@PEAUILockOwner@@AEBU_GUID@@PEAPEAX@Z"}
 {"/rva":34000,"/size":0,"/vaddr":6442484944,"@id":"??0?$unique_usecntptr@UIDXGIResource@@@@QEAA@XZ"}
@@ -7,8 +7,8 @@
 {"/rva":739816,"/size":0,"/vaddr":6443190760,"@id":"??_C@_0BC@OLOFFDGE@SdbOpenDatabaseEx@"}
 {"/rva":742664,"/size":0,"/vaddr":6443193608,"@id":"??_C@_0BI@LALNJILA@Error?5getting?5StringRef@"}
 {"/rva":694400,"/size":0,"/vaddr":6443145344,"@id":"??_C@_0CA@FOMLPMJB@D3DKMTWaitForVerticalBlankEvent@"}
-{"/rva":773448,"/size":0,"/vaddr":6443224392,"@id":"??_C@_0CD@DBMMOIOF@AslpFileGetCrcChecksum?5failed?5?$FL@"}
-{"/rva":772416,"/size":0,"/vaddr":6443223360,"@id":"??_C@_0CJ@OLKHAPFK@AslpFileHasActiveMarkWrapper?5fa@"}
+{"/rva":773376,"/size":0,"/vaddr":6443224320,"@id":"??_C@_0CD@DBMMOIOF@AslpFileGetCrcChecksum?5failed?5?$FL@"}
+{"/rva":772488,"/size":0,"/vaddr":6443223432,"@id":"??_C@_0CJ@OLKHAPFK@AslpFileHasActiveMarkWrapper?5fa@"}
 {"/rva":740808,"/size":0,"/vaddr":6443191752,"@id":"??_C@_1BE@MMECJMEH@?$AA?2?$AAA?$AAp?$AAp?$AAP?$AAa?$AAt?$AAc?$AAh@"}
 {"/rva":494672,"/size":12,"/vaddr":6442945616,"@id":"?ApplySwapChainCreationStateFullScreen@CDXGISwapChainApplicationClass@@UEAAJPEAUDXGI_SWAP_CHAIN_DESC_INTERNAL@@@Z"}
 {"/rva":498556,"/size":294,"/vaddr":6442949500,"@id":"?EvalAvailability@StereoModuleData@@QEAAXXZ"}
@@ -21,7 +21,7 @@
 {"/rva":161276,"/size":116,"/vaddr":6442612220,"@id":"?__ArrayUnwind@@YAXPEAX_K1P6AX0@Z@Z"}
 {"/rva":724184,"/size":0,"/vaddr":6443175128,"@id":"EventSetHardwareProtection"}
 {"/rva":725320,"/size":0,"/vaddr":6443176264,"@id":"IDXGIOutput_SetGammaControl_Start"}
-{"/procedure_size":37,"/rva":115808,"/size":37,"/vaddr":6442566752,"@id":"InvertSwapEffect"}
+{"/procedure_size":37,"/rva":115812,"/size":37,"/vaddr":6442566756,"@id":"InvertSwapEffect"}
 {"/rva":403056,"/size":12,"/vaddr":6442854000,"@id":"PIXGetCaptureState"}
 {"/rva":682592,"/size":0,"/vaddr":6443133536,"@id":"__imp__o___stdio_common_vsnprintf_s"}
 {"/rva":173656,"/size":0,"/vaddr":6442624600,"@id":"__scrt_stub_for_acrt_uninitialize"}

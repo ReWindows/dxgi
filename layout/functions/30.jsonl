@@ -11,4 +11,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":198184,"/size":12,"@id":"`CDXGIOutput::TakeOwnershipImpl'::`1'::dtor$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":200639,"/size":39,"@id":"`CDXGISwapChain::CreateFullscreenObjects'::`1'::dtor$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":615339,"/size":12,"@id":"`CPaperWhiteBrightnessListener::RegisterCallback'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":175636,"/size":244,"@id":"wil_details_FeatureReporting_IncrementOpportunityInCache"}
+{"/cfg_edges":[],"/instructions":[],"/rva":175580,"/size":244,"@id":"wil_details_FeatureReporting_IncrementOpportunityInCache"}

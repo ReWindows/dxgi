@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":302480,"/size":128,"@id":"?<lambda_invoker_cdecl>@<lambda_5035b992506f4af81a770c5842624510>@@CA@PEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":305536,"/size":224,"@id":"??0ResultException@wil@@QEAA@AEBV01@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":302464,"/size":128,"@id":"?<lambda_invoker_cdecl>@<lambda_5035b992506f4af81a770c5842624510>@@CA@PEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":305520,"/size":224,"@id":"??0ResultException@wil@@QEAA@AEBV01@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":421044,"/size":32,"@id":"??1?$unique_ptr@UIDXGIResource@@U?$unique_usecntptr_deleter@UIDXGIResource@@@@@std@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":400088,"/size":88,"@id":"?EnsureStackSnapshot@?$DelegateTraits@$0?0@WRL@Microsoft@@SAXJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":188864,"/size":32,"@id":"?QueryInterface@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WLA@EAAJAEBU_GUID@@PEAPEAX@Z"}

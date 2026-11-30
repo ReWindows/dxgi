@@ -6,12 +6,12 @@
 {"/rva":712908,"/size":0,"/vaddr":6443163852,"@id":"??_C@_04GIBIKOGI@P208@"}
 {"/rva":694048,"/size":0,"/vaddr":6443144992,"@id":"??_C@_0BJ@IHAABPDD@D3DKMTGetDisplayModeList@"}
 {"/rva":691392,"/size":0,"/vaddr":6443142336,"@id":"??_C@_0CD@IEOFIGAE@D3DKMTGetContextSchedulingPrior@"}
-{"/rva":767048,"/size":0,"/vaddr":6443217992,"@id":"??_C@_0CF@NDDHIDNG@AslpPathWildcardPushNode?5failed@"}
-{"/rva":767632,"/size":0,"/vaddr":6443218576,"@id":"??_C@_0CJ@HKNPFDI@RtlUnicodeStringCbCatStringN?5fa@"}
+{"/rva":766936,"/size":0,"/vaddr":6443217880,"@id":"??_C@_0CF@NDDHIDNG@AslpPathWildcardPushNode?5failed@"}
+{"/rva":767552,"/size":0,"/vaddr":6443218496,"@id":"??_C@_0CJ@HKNPFDI@RtlUnicodeStringCbCatStringN?5fa@"}
 {"/rva":766232,"/size":0,"/vaddr":6443217176,"@id":"??_C@_0CK@HFBOFPOI@RtlGetNativeSystemInformation?5f@"}
 {"/rva":692128,"/size":0,"/vaddr":6443143072,"@id":"??_C@_0CM@IMOMPLCK@D3DKMTSetContextInProcessSchedu@"}
-{"/rva":767952,"/size":0,"/vaddr":6443218896,"@id":"??_C@_0DA@BGOMJCLG@Failed?5to?5allocate?5?$CFd?5bytes?5for@"}
-{"/rva":307648,"/size":52,"/vaddr":6442758592,"@id":"?Compare@UsageIndexProperty@details_abi@wil@@QEBAHPEAX_K@Z"}
+{"/rva":768008,"/size":0,"/vaddr":6443218952,"@id":"??_C@_0DA@BGOMJCLG@Failed?5to?5allocate?5?$CFd?5bytes?5for@"}
+{"/rva":307632,"/size":52,"/vaddr":6442758576,"@id":"?Compare@UsageIndexProperty@details_abi@wil@@QEBAHPEAX_K@Z"}
 {"/rva":533536,"/size":92,"/vaddr":6442984480,"@id":"?CreateSurfaceInternal@CD3D12Device@@UEAAJPEAUIDXGISwapChainInternal@@PEAUIUseCounted2@@PEAXPEBUDXGI_SURFACE_DESC@@IIII2PEAPEAUIDXGIResource@@@Z"}
 {"/rva":149328,"/size":184,"/vaddr":6442600272,"@id":"?GetAdapterAndSourceInfo@@YAJPEAUDISPLAYCONFIG_DEVICE_INFO_HEADER@@@Z"}
 {"/rva":374128,"/size":240,"/vaddr":6442825072,"@id":"?GetDisplaySurfaceData@CDXGIOutput@@UEAAJPEAUIDXGISurface@@@Z"}

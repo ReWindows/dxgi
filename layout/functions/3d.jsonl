@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":582400,"/size":252,"@id":"?Convert@CHDRConverter@@UEAAJPEAUIUnknown@@PEAUID3D12CommandQueue@@PEAUIDXGIResource@@II2@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":141616,"/size":324,"@id":"?CreateSwapChainDWMImpl@CDXGIFactory@@IEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC_INTERNAL@@PEAPEAUIDXGISwapChainDWM@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":466896,"/size":80,"@id":"?GetHwnd@CDXGISwapChain@@UEAAJPEAPEAUHWND__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":309780,"/size":108,"@id":"?GetLastErrorFail@details@wil@@YAKPEAXIPEBD110@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":309764,"/size":108,"@id":"?GetLastErrorFail@details@wil@@YAKPEAXIPEBD110@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":382400,"/size":112,"@id":"?GetStereoCaps@CDXGIOutput@@UEAAJPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":138096,"/size":144,"@id":"?PresentDWM@CDXGISwapChainDWMLegacy@@UEAAJIIIPEBUtagRECT@@IPEBUDXGI_SCROLL_RECT@@PEAUIDXGIResource@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":31552,"/size":131,"@id":"?RecordCachedUsageUnderLock@EnabledStateManager@details@wil@@AEAAXXZ"}

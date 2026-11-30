@@ -5,7 +5,7 @@
 {"/rva":535936,"/size":460,"/vaddr":6442986880,"@id":"?EnsureChildDevice@CD3D12Device@@UEAAJPEAUIDXGIAdapter@@W4DXGI_INTERNAL_CHILD_DEVICE_TYPE@@@Z"}
 {"/rva":55096,"/size":260,"/vaddr":6442506040,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_WindowedSwapEffectUpgradeToggle@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
 {"/rva":468260,"/size":44,"/vaddr":6442919204,"@id":"?GetRequiredIndirectDisplayUsage@CDXGISwapChain@@QEBAIXZ"}
-{"/rva":311028,"/size":0,"/vaddr":6442761972,"@id":"?InternalRelease@?$ComPtr@UIDCompositionTarget@@@WRL@Microsoft@@IEAAKXZ"}
+{"/rva":311012,"/size":0,"/vaddr":6442761956,"@id":"?InternalRelease@?$ComPtr@UIDCompositionTarget@@@WRL@Microsoft@@IEAAKXZ"}
 {"/rva":586192,"/size":132,"/vaddr":6443037136,"@id":"?QueryInterface@CHDRConverter@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":184336,"/size":32,"/vaddr":6442635280,"@id":"?Release@?$CComObject@VCDXGIOutput@@@ATL@@W7EAAKXZ"}
 {"/rva":18544,"/size":32,"/vaddr":6442469488,"@id":"?TakeLock@CLockedFactoryChild@@UEAAXXZ"}

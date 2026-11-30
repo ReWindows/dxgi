@@ -5,7 +5,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":69792,"/size":560,"@id":"?TakeRef@CDXGIOutput@@QEAAXAEBUSOutputDesc@@PEAVCDXGIAdapter@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":317156,"/size":16,"@id":"?_FailFastImmediate_Unexpected@in1diag3@details@wil@@YAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":631844,"/size":372,"@id":"AslGuidToString_UStr"}
-{"/cfg_edges":[],"/instructions":[],"/rva":183160,"/size":132,"@id":"AslRegistryGetUInt32"}
+{"/cfg_edges":[],"/instructions":[],"/rva":183164,"/size":132,"@id":"AslRegistryGetUInt32"}
 {"/cfg_edges":[],"/instructions":[],"/rva":556688,"/size":960,"@id":"SdbpCheckMatchingRegistryValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":560628,"/size":140,"@id":"SdbpCheckRuntimePlatformV2Impl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":221980,"/size":65536,"@id":"SdbpGetTagHeadSize"}

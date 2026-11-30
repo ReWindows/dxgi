@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":157904,"/size":112,"@id":"??8@YA_NAEBUDXGI_DDI_MODE_DESC@@0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":186208,"/size":32,"@id":"?AddRef@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WKI@EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":106012,"/size":32,"@id":"?GetAdapterHandle@CDXGIOutput@@QEBAIXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":309060,"/size":720,"@id":"?GetFailureLogString@wil@@YAJPEAG_KAEBUFailureInfo@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":309044,"/size":720,"@id":"?GetFailureLogString@wil@@YAJPEAG_KAEBUFailureInfo@1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":153996,"/size":92,"@id":"?IsFullscreenDDAAllowed@CDXGISwapChain@@IEAA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":212124,"/size":84,"@id":"?IsWindowCloaked@@YAHPEAUHWND__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":326896,"/size":400,"@id":"?MapDesktopSurface@CDXGIOutputDuplication@@UEAAJPEAUDXGI_MAPPED_RECT@@@Z"}

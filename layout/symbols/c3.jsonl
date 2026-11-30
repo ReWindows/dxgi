@@ -4,7 +4,7 @@
 {"/rva":728488,"/size":0,"/vaddr":6443179432,"@id":"??_C@_0BA@DABIIJOB@?4?4?4_Composition@"}
 {"/rva":726768,"/size":0,"/vaddr":6443177712,"@id":"??_C@_0GH@CMNNFCJM@Unexpected?5failure?5during?5Query@"}
 {"/rva":699352,"/size":0,"/vaddr":6443150296,"@id":"??_C@_19NMAFMAH@?$AA?5?$AA?5?$AA?5?$AA?5@"}
-{"/rva":306896,"/size":64,"/vaddr":6442757840,"@id":"??_GResultException@wil@@UEAAPEAXI@Z"}
+{"/rva":306880,"/size":64,"/vaddr":6442757824,"@id":"??_GResultException@wil@@UEAAPEAXI@Z"}
 {"/rva":10232,"/size":0,"/vaddr":6442461176,"@id":"?CreateTrackedFenceExtended@CDXGISwapChain@@QEAAJ_KPEBU_SECURITY_ATTRIBUTES@@KIPEAPEAUIDXGIFenceInternal@@PEAPEAX@Z"}
 {"/rva":537664,"/size":176,"/vaddr":6442988608,"@id":"?GetDesc@CD3D12Device@@UEAAJPEAUIDXGIResource@@PEAUDXGI_SURFACE_DESC@@PEAI@Z"}
 {"/rva":188672,"/size":32,"/vaddr":6442639616,"@id":"?QueryInterface@?$CComObject@VCDXGIFactory@@@ATL@@WOI@EAAJAEBU_GUID@@PEAPEAX@Z"}

@@ -10,7 +10,7 @@
 {"/rva":499952,"/size":499,"/vaddr":6442950896,"@id":"?RegisterHardwareContentProtectionTeardownStatusEvent@CDXGIAdapter@@UEAAJPEAXPEAK@Z"}
 {"/rva":189920,"/size":32,"/vaddr":6442640864,"@id":"?Release@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WBA@EAAKXZ"}
 {"/rva":384016,"/size":16,"/vaddr":6442834960,"@id":"?ReleaseOwnership@CDXGIOutput@@UEAAXXZ"}
-{"/rva":314372,"/size":44,"/vaddr":6442765316,"@id":"?ResultStringSize@details@wil@@YA_KPEBG@Z"}
+{"/rva":314360,"/size":56,"/vaddr":6442765304,"@id":"?ResultStringSize@details@wil@@YA_KPEBG@Z"}
 {"/rva":629320,"/size":60,"/vaddr":6443080264,"@id":"AslComputeCrc32"}
 {"/rva":628576,"/size":124,"/vaddr":6443079520,"@id":"RtlUnicodeStringCatString"}
 {"/rva":837784,"/size":0,"/vaddr":6443288728,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-threadpool-l1-2-0"}

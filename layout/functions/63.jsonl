@@ -7,7 +7,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":406208,"/size":533,"@id":"?SetSwapChain@DCompositionInfo@CLazyModule@@AEAAJPEBVCDXGISwapChain@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":502816,"/size":112,"@id":"?UnregisterStereoStatus@CDXGIFactory@@UEAAXK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":407208,"/size":1784,"@id":"?UpdateComposition@DCompositionInfo@CLazyModule@@QEAAJPEBVCDXGISwapChain@@PEAUHWND__@@PEAUIUnknown@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":173852,"/size":68,"@id":"?WilApi_RecordFeatureUsageReports@details@wil@@YAXPEAU__WIL_RTL_FEATURE_USAGE_DATA@@_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":549456,"/size":273,"@id":"ProxyWndProc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":568888,"/size":44,"@id":"SdbGetPathSystemSdb"}
 {"/cfg_edges":[],"/instructions":[],"/rva":569920,"/size":124,"@id":"SdbpCleanupUserSDBCache"}

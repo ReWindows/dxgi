@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":213020,"/size":64,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAB@@@V?$Valid@$0IIHKAAAF@@@V?$Valid@$0IIHKAAAL@@@V?$Valid@$0IIHKAAAE@@@VNoOp@@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@@@VDXGIContractHrBase@@@@QEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":28416,"/size":178,"@id":"?GetDesc1@CDXGIAdapter@@UEAAJPEAUDXGI_ADAPTER_DESC1@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":538260,"/size":1198,"@id":"?InitCommandList@CD3D12Device@@AEAAXIW4QueueType@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":177136,"/size":16,"@id":"?InsertImplicitSync@SwapChainAssistant@@UEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":177072,"/size":16,"@id":"?InsertImplicitSync@SwapChainAssistant@@UEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":499736,"/size":107,"@id":"?IsStereoEnabledInternal@StereoModuleData@@SA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":133440,"/size":16,"@id":"?LUCCompleteLayerConstruction@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@UEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":184208,"/size":32,"@id":"?QueryInterface@?$CComObject@VCDXGIOutput@@@ATL@@WLI@EAAJAEBU_GUID@@PEAPEAX@Z"}

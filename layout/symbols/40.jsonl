@@ -4,7 +4,7 @@
 {"/rva":332348,"/size":16,"/vaddr":6442783292,"@id":"??1?$pair@U_GUID@@VCPrivateData@@@std@@QEAA@XZ"}
 {"/rva":359204,"/size":108,"/vaddr":6442810148,"@id":"??1CETWEvent_IDXGIOutput_GetFrameStatistics@@QEAA@XZ"}
 {"/rva":211068,"/size":18,"/vaddr":6442662012,"@id":"??A?$vector@UDISPLAYCONFIG_MODE_INFO@@V?$allocator@UDISPLAYCONFIG_MODE_INFO@@@std@@@std@@QEAAAEAUDISPLAYCONFIG_MODE_INFO@@_K@Z"}
-{"/rva":766768,"/size":0,"/vaddr":6443217712,"@id":"??_C@_0BJ@MDGLKPJG@RtlUShortAdd?5failed?5?$FL?$CFx?$FN@"}
+{"/rva":766824,"/size":0,"/vaddr":6443217768,"@id":"??_C@_0BJ@MDGLKPJG@RtlUShortAdd?5failed?5?$FL?$CFx?$FN@"}
 {"/rva":711608,"/size":0,"/vaddr":6443162552,"@id":"??_C@_0O@PMCEJHGP@R8G8_TYPELESS@"}
 {"/rva":186516,"/size":1084,"/vaddr":6442637460,"@id":"?CheckOcclusion@CDXGIFactory@@SAJPEAUHWND__@@0PEA_N1@Z"}
 {"/rva":461404,"/size":220,"/vaddr":6442912348,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_CrossAdapterScanOut@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}

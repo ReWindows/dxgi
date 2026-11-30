@@ -6,6 +6,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":441824,"/size":64,"@id":"?UCReleaseUse@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@UEAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":41392,"/size":104,"@id":"?push_back@heap_buffer@details_abi@wil@@QEAA_NPEBX_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":493580,"/size":144,"@id":"McTemplateU0puPR1_EtwEventWriteTransfer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":182652,"/size":316,"@id":"SdbpCheckUptoStringVersion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":182656,"/size":316,"@id":"SdbpCheckUptoStringVersion"}
 {"/cfg_edges":[],"/instructions":[],"/rva":193648,"/size":12,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIAdapter4>::SetPrivateDataHelper'::`1'::dtor$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":216003,"/size":12,"@id":"`SwapChainWindowEventHook'::`1'::dtor$0"}

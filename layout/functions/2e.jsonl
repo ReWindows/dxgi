@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":503228,"/size":135,"@id":"??$?0U?$pair@U?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@@std@@@?$_Tree_temp_node@V?$allocator@U?$_Tree_node@U?$pair@$$CBU?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@@std@@PEAX@std@@@std@@@std@@QEAA@AEAV?$allocator@U?$_Tree_node@U?$pair@$$CBU?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@@std@@PEAX@std@@@1@PEAU?$_Tree_node@U?$pair@$$CBU?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@@std@@PEAX@1@$$QEAU?$pair@U?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@@1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":318584,"/size":72,"@id":"??$_Allocate_manually_vector_aligned@U_Default_allocate_traits@std@@@std@@YAPEAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":176828,"/size":48,"@id":"??1?$CComPtrBase@UID3D12CompatibilityDeviceInternal@@@ATL@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":176772,"/size":48,"@id":"??1?$CComPtrBase@UID3D12CompatibilityDeviceInternal@@@ATL@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":319872,"/size":24,"@id":"??1?$lock_guard@Vmutex@std@@@std@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":451132,"/size":96,"@id":"?Combine@AutoHRGN@@QEAAHPEAUHRGN__@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":314468,"/size":44,"@id":"?Return_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z"}

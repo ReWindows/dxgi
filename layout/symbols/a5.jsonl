@@ -3,7 +3,7 @@
 {"/rva":741608,"/size":0,"/vaddr":6443192552,"@id":"??_C@_0BE@MNHDHJED@SdbGetPathCustomSdb@"}
 {"/rva":690760,"/size":0,"/vaddr":6443141704,"@id":"??_C@_0BO@KINNAICC@D3DKMTUpdateGpuVirtualAddress@"}
 {"/rva":737000,"/size":0,"/vaddr":6443187944,"@id":"??_C@_0CC@LIDIMCMP@Failed?5to?5construct?5full?5key?5pa@"}
-{"/rva":766464,"/size":0,"/vaddr":6443217408,"@id":"??_C@_0EI@JIJOEHKO@AslPathCleanUstr?5failed?5with?5so@"}
+{"/rva":766432,"/size":0,"/vaddr":6443217376,"@id":"??_C@_0EI@JIJOEHKO@AslPathCleanUstr?5failed?5with?5so@"}
 {"/rva":135644,"/size":60,"/vaddr":6442586588,"@id":"?CheckMonitorPowerAndVidPnOwnership@CDXGISwapChain@@QEAAJXZ"}
 {"/rva":507796,"/size":724,"/vaddr":6442958740,"@id":"?Create@CDXGIIndirectSwapChain@@AEAAXPEBU_SECURITY_ATTRIBUTES@@KPEBGKPEAPEAUIDXGIResource@@PEAX@Z"}
 {"/rva":424612,"/size":597,"/vaddr":6442875556,"@id":"?CreateOutputFromHandle@CDXGIFactory@@QEAAJPEAUIUnknown@@PEAXPEAPEAUIDXGIOutput@@@Z"}

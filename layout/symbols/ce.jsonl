@@ -8,7 +8,7 @@
 {"/rva":507088,"/size":0,"/vaddr":6442958032,"@id":"??_E?$CComObject@VCDXGILightweightDevice@@@ATL@@UEAAPEAXI@Z"}
 {"/rva":5120,"/size":0,"/vaddr":6442456064,"@id":"?AcquireBuffer@CDXGISwapChain@@UEAAJPEAUIDXGIResource@@I@Z"}
 {"/rva":592368,"/size":689,"/vaddr":6443043312,"@id":"?CreateCBSRDescriptor@CRenderPassQuad@RenderPassDx12@@AEAAJXZ"}
-{"/rva":308424,"/size":44,"/vaddr":6442759368,"@id":"?FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
+{"/rva":308408,"/size":44,"/vaddr":6442759352,"@id":"?FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
 {"/rva":140464,"/size":24,"/vaddr":6442591408,"@id":"?QueryInterface@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":31344,"/size":96,"/vaddr":6442482288,"@id":"?RtlDllShutdownInProgress@details@wil@@YAEXZ"}
 {"/rva":502592,"/size":224,"/vaddr":6442953536,"@id":"?UnregisterHardwareContentProtectionTeardownStatus@CDXGIAdapter@@UEAAXK@Z"}

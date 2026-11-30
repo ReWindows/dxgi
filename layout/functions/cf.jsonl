@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":591652,"/size":92,"@id":"?Cleanup@WaitableFence@RenderPassDx12@@QEAAX_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":381860,"/size":239,"@id":"?GetOwnerDevice@CDXGIOutput@@AEAAJPEAPEAUIDXGIDeviceInternal3@@PEAPEAUILockOwner@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":188384,"/size":32,"@id":"?QueryInterface@?$CComObject@VCDXGIAdapter@@@ATL@@WFAA@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35480,"/size":66,"@id":"?Release@CrossAdapterFence@CDXGISwapChain@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35476,"/size":66,"@id":"?Release@CrossAdapterFence@CDXGISwapChain@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":404844,"/size":248,"@id":"?ReportVariantUsageToService@details@wil@@YAXPEAUwil_details_FeatureReportingCache@@IHHPEBUFEATURE_LOGGED_TRAITS@@HEIW4wil_VariantReportingKind@@_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":317760,"/size":112,"@id":"?reset@shared_buffer@details@wil@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":651860,"/size":120,"@id":"AslpFileLargeMapDelete"}

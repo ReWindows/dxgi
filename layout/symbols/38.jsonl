@@ -4,7 +4,7 @@
 {"/rva":421012,"/size":32,"/vaddr":6442871956,"@id":"??1?$unique_ptr@UIDXGIFenceInternal@@U?$unique_usecntptr_deleter@UIDXGIFenceInternal@@@@@std@@QEAA@XZ"}
 {"/rva":675120,"/size":0,"/vaddr":6443126064,"@id":"??_7?$CCloserDMF@$02@@6B@"}
 {"/rva":678064,"/size":0,"/vaddr":6443129008,"@id":"??_7?$CDelegatingUseCountedObject@VCD3D12Resource@@@@6BIDXGIResource1@@@"}
-{"/rva":774360,"/size":0,"/vaddr":6443225304,"@id":"??_C@_0BG@PJIIIGBK@FileSize?5?5?5?5?5?5?3?5?$CFI64u@"}
+{"/rva":774272,"/size":0,"/vaddr":6443225216,"@id":"??_C@_0BG@PJIIIGBK@FileSize?5?5?5?5?5?5?3?5?$CFI64u@"}
 {"/rva":704320,"/size":0,"/vaddr":6443155264,"@id":"??_C@_1IO@MNPCHKFL@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs@"}
 {"/rva":368528,"/size":193,"/vaddr":6442819472,"@id":"?CreateInstance@?$CComObject@VCDXGIOutputDuplication@@@ATL@@SAJPEAPEAV12@@Z"}
 {"/rva":519364,"/size":264,"/vaddr":6442970308,"@id":"?LogCreateSwapChainForCoreWindowEvent@CDXGITelemetryHelper@@QEAAXPEAVCDXGIAdapter@@PEAUIUnknown@@PEBUDXGI_SWAP_CHAIN_DESC1@@PEAPEAUIDXGISwapChain1@@J@Z"}

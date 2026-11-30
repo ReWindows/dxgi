@@ -8,7 +8,7 @@
 {"/rva":680328,"/size":0,"/vaddr":6443131272,"@id":"??_7CHDRConverterDx12@@6B@"}
 {"/rva":691840,"/size":0,"/vaddr":6443142784,"@id":"??_C@_0CJ@CILJKCOK@D3DKMTSignalSynchronizationObje@"}
 {"/rva":734368,"/size":0,"/vaddr":6443185312,"@id":"??_C@_0CP@EHMAOBBM@CDXGILightweightDevice?3?3GetDevi@"}
-{"/rva":307036,"/size":389,"/vaddr":6442757980,"@id":"?Acquire@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@SAJPEBDPEAPEAV123@@Z"}
+{"/rva":307020,"/size":389,"/vaddr":6442757964,"@id":"?Acquire@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@SAJPEBDPEAPEAV123@@Z"}
 {"/rva":183952,"/size":0,"/vaddr":6442634896,"@id":"?AddRef@?$CComObject@VCDXGILightweightDevice@@@ATL@@W7EAAKXZ"}
 {"/rva":583648,"/size":192,"/vaddr":6443034592,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_BufferUpgrades_Optimizations@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
 {"/rva":373936,"/size":160,"/vaddr":6442824880,"@id":"?GetDisplayModeList@CDXGIOutput@@UEAAJW4DXGI_FORMAT@@IPEAIPEAUDXGI_MODE_DESC@@@Z"}

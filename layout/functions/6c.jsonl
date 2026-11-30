@@ -8,7 +8,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":377004,"/size":806,"@id":"?GetDisplaySurfaceDataForDIB@CDXGIOutput@@QEAAJPEAVCDXGISurfaceDIBSection@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":436064,"/size":228,"@id":"?GetWindowAssociation@CDXGIFactory@@UEAAJPEAPEAUHWND__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":402368,"/size":488,"@id":"?IsDriverVersionInBlockListVersionString@CDriverBlockList@@AEBA_N_KPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":115264,"/size":68,"@id":"?IsIndirectDisplay@CDXGISwapChain@@QEBA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":115268,"/size":68,"@id":"?IsIndirectDisplay@CDXGISwapChain@@QEBA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":55980,"/size":182,"@id":"?OpenAppRegKey@@YAPEAUHKEY__@@PEBD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":32944,"/size":324,"@id":"?QueryInterface@?$CComObject@VCDXGIFactory@@@ATL@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":189056,"/size":32,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}

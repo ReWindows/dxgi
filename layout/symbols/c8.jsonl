@@ -1,10 +1,10 @@
-{"/rva":303376,"/size":96,"/vaddr":6442754320,"@id":"??$ReportFailure_Hr@$02@details@wil@@YAXPEAXIPEBD110J@Z"}
+{"/rva":303360,"/size":96,"/vaddr":6442754304,"@id":"??$ReportFailure_Hr@$02@details@wil@@YAXPEAXIPEBD110J@Z"}
 {"/rva":47536,"/size":108,"/vaddr":6442498480,"@id":"??0UsageIndexes@details_abi@wil@@QEAA@XZ"}
 {"/rva":103872,"/size":0,"/vaddr":6442554816,"@id":"??1?$CComPtr@UID3D12Resource@@@ATL@@QEAA@XZ"}
-{"/rva":306000,"/size":76,"/vaddr":6442756944,"@id":"??1?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@QEAA@XZ"}
+{"/rva":305984,"/size":76,"/vaddr":6442756928,"@id":"??1?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@QEAA@XZ"}
 {"/rva":656872,"/size":0,"/vaddr":6443107816,"@id":"??_7CDXGISwapChain@@6BIDXGISwapChainDWM1@@@"}
 {"/rva":689688,"/size":0,"/vaddr":6443140632,"@id":"??_C@_0BE@HJNCHNLH@D3DKMTDestroyDevice@"}
-{"/rva":770936,"/size":0,"/vaddr":6443221880,"@id":"??_C@_0BO@DIKIPDLF@RtlFileMapMapView?5failed?5?$FL?$CFx?$FN@"}
+{"/rva":770840,"/size":0,"/vaddr":6443221784,"@id":"??_C@_0BO@DIKIPDLF@RtlFileMapMapView?5failed?5?$FL?$CFx?$FN@"}
 {"/rva":691080,"/size":0,"/vaddr":6443142024,"@id":"??_C@_0CA@IFMPNMBI@D3DKMTPresentMultiPlaneOverlay2@"}
 {"/rva":701920,"/size":0,"/vaddr":6443152864,"@id":"??_C@_0CN@MADGJNDG@Leaving?5fullscreen?5due?5to?5loss?5@"}
 {"/rva":725880,"/size":0,"/vaddr":6443176824,"@id":"??_C@_0DL@EGPMHODO@Failed?5loading?5the?5UMD?5while?5dr@"}
@@ -15,7 +15,7 @@
 {"/rva":337496,"/size":60,"/vaddr":6442788440,"@id":"?attach@UniqueHMODULE@@QEAAXPEAUHINSTANCE__@@@Z"}
 {"/procedure_size":162,"/rva":126768,"/size":162,"/vaddr":6442577712,"@id":"CDXGISwapChain::SendStatusTelemetry"}
 {"/rva":723304,"/size":0,"/vaddr":6443174248,"@id":"IDXGIOutput_ReleaseOwnership_Start"}
-{"/rva":183292,"/size":36,"/vaddr":6442634236,"@id":"__GSHandlerCheck"}
+{"/rva":183296,"/size":36,"/vaddr":6442634240,"@id":"__GSHandlerCheck"}
 {"/rva":851232,"/size":0,"/vaddr":6443302176,"@id":"__hmod__ext_ms_win_rtcore_gdi_devcaps_l1_1_0_dll"}
 {"/rva":897064,"/size":0,"/vaddr":6443348008,"@id":"__imp_SetRestrictedErrorInfo"}
 {"/rva":168903,"/size":18,"/vaddr":6442619847,"@id":"__imp_load_SetWindowLongA"}

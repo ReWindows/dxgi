@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":348848,"/size":176,"@id":"??$WritePixel@$09@@YAXPEAEPEBM@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":523364,"/size":188,"@id":"??$_Guess_median_unchecked@PEAU?$pair@PEBUSAdapterDesc@@I@std@@VAdapterPerfSorter@@@std@@YAXPEAU?$pair@PEBUSAdapterDesc@@I@0@00VAdapterPerfSorter@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":506080,"/size":264,"@id":"??0GDI_THUNKS@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":307036,"/size":389,"@id":"?Acquire@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@SAJPEBDPEAPEAV123@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":307020,"/size":389,"@id":"?Acquire@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@SAJPEBDPEAPEAV123@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":583648,"/size":192,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_BufferUpgrades_Optimizations@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":373936,"/size":160,"@id":"?GetDisplayModeList@CDXGIOutput@@UEAAJW4DXGI_FORMAT@@IPEAIPEAUDXGI_MODE_DESC@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":469892,"/size":52,"@id":"?IsDWMPlane@CDXGISwapChain@@AEBA_NI@Z"}

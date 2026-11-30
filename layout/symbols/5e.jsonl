@@ -11,7 +11,7 @@
 {"/rva":461904,"/size":16,"/vaddr":6442912848,"@id":"?GetColorSpace1@CDXGISwapChain@@UEAA?AW4DXGI_COLOR_SPACE_TYPE@@XZ"}
 {"/rva":34032,"/size":96,"/vaddr":6442484976,"@id":"?GetDesc2@CDXGIAdapter@@UEAAJPEAUDXGI_ADAPTER_DESC2@@@Z"}
 {"/rva":28880,"/size":240,"/vaddr":6442479824,"@id":"?IsFeatureConfigured@details@wil@@YA_NPEAUwil_FeatureState@@I_NW4wil_FeatureStore@@PEAH@Z"}
-{"/rva":177152,"/size":396,"/vaddr":6442628096,"@id":"?OpenSharedResource1Extended@CD3D12Device@@QEAAJPEAXIAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":177088,"/size":396,"/vaddr":6442628032,"@id":"?OpenSharedResource1Extended@CD3D12Device@@QEAAJPEAXIAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":191392,"/size":32,"/vaddr":6442642336,"@id":"?QueryInterface@?$CUseCountedObject@VCD3D12Resource@@@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":190464,"/size":32,"/vaddr":6442641408,"@id":"?Release@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WMI@EAAKXZ"}
 {"/rva":173240,"/size":40,"/vaddr":6442624184,"@id":"?__scrt_throw_std_bad_alloc@@YAXXZ"}
@@ -23,11 +23,11 @@
 {"/rva":683184,"/size":0,"/vaddr":6443134128,"@id":"__imp_RtlpEnsureBufferSize"}
 {"/rva":167396,"/size":18,"/vaddr":6442618340,"@id":"__imp_load_GetRegionData"}
 {"/rva":162720,"/size":424,"/vaddr":6442613664,"@id":"__isa_available_init"}
-{"/rva":774652,"/size":0,"/vaddr":6443225596,"@id":"__real@43ff0000"}
+{"/rva":774628,"/size":0,"/vaddr":6443225572,"@id":"__real@43ff0000"}
 {"/rva":698416,"/size":0,"/vaddr":6443149360,"@id":"__sz_api_ms_win_core_winrt_l1_1_0_dll"}
 {"/procedure_size":30,"/rva":540846,"/size":30,"/vaddr":6442991790,"@id":"`CD3D12Device::OpenSharedResource1'::`1'::catch$4"}
 {"/procedure_size":12,"/rva":430976,"/size":12,"/vaddr":6442881920,"@id":"`CDXGIFactory::EnumAdapterByGpuPreference'::`1'::dtor$1"}
 {"/procedure_size":46,"/rva":339785,"/size":46,"/vaddr":6442790729,"@id":"`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC>'::`1'::catch$17"}
 {"/procedure_size":12,"/rva":442891,"/size":12,"/vaddr":6442893835,"@id":"`CDXGISwapChain::WithChildDevice<long,<lambda_72ebb1e61c294d7c0a349f4bd1d25456> >'::`1'::dtor$2"}
-{"/procedure_size":12,"/rva":307437,"/size":12,"/vaddr":6442758381,"@id":"`wil::details_abi::ProcessLocalStorageData<wil::details_abi::ProcessLocalData>::Acquire'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":307421,"/size":12,"/vaddr":6442758365,"@id":"`wil::details_abi::ProcessLocalStorageData<wil::details_abi::ProcessLocalData>::Acquire'::`1'::dtor$1"}
 {"/rva":861456,"/size":0,"/vaddr":6443312400,"@id":"g_wil_details_ensureSubscribedToFeatureConfigurationChanges"}

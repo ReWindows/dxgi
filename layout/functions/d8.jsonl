@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":470392,"/size":44,"@id":"?IsVariableRefreshRateOverrideEligible@CDXGISwapChain@@IEAA_NI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":9584,"/size":252,"@id":"?LogCreateSwapChainForCompositionEvent@CDXGITelemetryHelper@@QEAAXPEAVCDXGIAdapter@@PEAUIUnknown@@PEBUDXGI_SWAP_CHAIN_DESC1@@PEAPEAUIDXGISwapChain1@@J@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":619056,"/size":648,"@id":"AslPathClean"}
-{"/cfg_edges":[],"/instructions":[],"/rva":182968,"/size":192,"@id":"AslPathToSystemPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":182972,"/size":192,"@id":"AslPathToSystemPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":172268,"/size":20,"@id":"__imp_load_ConvertStringSidToSidW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":171306,"/size":139,"@id":"__imp_load_WindowsCreateStringReference"}
 {"/cfg_edges":[],"/instructions":[],"/rva":197072,"/size":19,"@id":"`CDXGIFactory::SampleAdaptersWorker'::`1'::dtor$14"}

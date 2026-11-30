@@ -19,5 +19,5 @@
 {"/rva":168939,"/size":139,"/vaddr":6442619883,"@id":"__imp_load_OpenClipboard"}
 {"/rva":164170,"/size":0,"/vaddr":6442615114,"@id":"_cexit"}
 {"/rva":164242,"/size":14,"/vaddr":6442615186,"@id":"_o__invalid_parameter_noinfo"}
-{"/procedure_size":12,"/rva":177590,"/size":12,"/vaddr":6442628534,"@id":"`CD3D12Device::OpenSharedResource1Extended'::`1'::dtor$2"}
+{"/procedure_size":12,"/rva":177526,"/size":12,"/vaddr":6442628470,"@id":"`CD3D12Device::OpenSharedResource1Extended'::`1'::dtor$2"}
 {"/procedure_size":43,"/rva":377846,"/size":43,"/vaddr":6442828790,"@id":"`CDXGIOutput::GetDisplaySurfaceDataForDIB'::`1'::catch$10"}

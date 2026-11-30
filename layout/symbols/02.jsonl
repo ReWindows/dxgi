@@ -3,7 +3,7 @@
 {"/rva":445624,"/size":112,"/vaddr":6442896568,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAB@@@V?$Valid@$0IHKAAAI@@@V?$Valid@$0IIHKAAAF@@@V?$Valid@$0IIHGABHM@@@V?$Valid@$0IIHLAAAC@@@V?$Valid@$0IIHKAACC@@@V?$Valid@$0IIHGAIGK@@@V?$Valid@$0IIHGAIHK@@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@@@VDXGIContractHrBase@@@@QEAAJXZ"}
 {"/rva":695296,"/size":0,"/vaddr":6443146240,"@id":"??_C@_07FGBEOIHI@?4?4?4_DWM@"}
 {"/rva":742640,"/size":0,"/vaddr":6443193584,"@id":"??_C@_0BC@NCDLJHHM@SdbpReadStringRef@"}
-{"/rva":774328,"/size":0,"/vaddr":6443225272,"@id":"??_C@_0BM@BMFDPFJN@AslpFileLargeGetCrcChecksum@"}
+{"/rva":774352,"/size":0,"/vaddr":6443225296,"@id":"??_C@_0BM@BMFDPFJN@AslpFileLargeGetCrcChecksum@"}
 {"/rva":738056,"/size":0,"/vaddr":6443189000,"@id":"??_C@_0BO@FMBINIHJ@Failed?5to?5read?5HWID?5attribute@"}
 {"/rva":690888,"/size":0,"/vaddr":6443141832,"@id":"??_C@_0BP@HCMJMLEA@D3DKMTUnpinDirectFlipResources@"}
 {"/rva":702800,"/size":0,"/vaddr":6443153744,"@id":"??_C@_0GB@CJOJIJIK@RtlUnsubscribeWnfNotificationWa@"}
@@ -23,7 +23,7 @@
 {"/procedure_size":306,"/rva":140144,"/size":306,"/vaddr":6442591088,"@id":"CMTUseCountedObject<CDXGISwapChainDWMClass<CDXGISwapChainDWMLegacy> >::CMTUseCountedObject<CDXGISwapChainDWMClass<CDXGISwapChainDWMLegacy> >"}
 {"/procedure_size":133,"/rva":392316,"/size":133,"/vaddr":6442843260,"@id":"Microsoft::WRL::Details::DelegateArgTraits<long (__cdecl Windows::Foundation::ITypedEventHandler_impl<Windows::Foundation::Internal::AggregateType<Windows::UI::Composition::Core::CompositorController *,Windows::UI::Composition::Core::ICompositorController *>,IInspectable *>::*)(Windows::UI::Composition::Core::ICompositorController *,IInspectable *)>::DelegateInvokeHelper<Microsoft::WRL::Implements<Microsoft::WRL::RuntimeClassFlags<2>,Windows::Foundation::ITypedEventHandler<Windows::UI::Composition::Core::CompositorController *,IInspectable *>,Microsoft::WRL::FtmBase>,<lambda_2fb88d9e1efb7a932300a94effb7b3bb> &,-1,Windows::UI::Composition::Core::ICompositorController *,IInspectable *>::DelegateInvokeHelper<Microsoft::WRL::Implements<Microsoft::WRL::RuntimeClassFlags<2>,Windows::Foundation::ITypedEventHandler<Windows::UI::Composition::Core::CompositorController *,IInspectable *>,Microsoft::WRL::FtmBase>,<lambda_2fb88d9e1efb7a932300a94effb7b3bb> &,-1,Windows::UI::Composition::Core::ICompositorController *,IInspectable *>"}
 {"/rva":564788,"/size":244,"/vaddr":6443015732,"@id":"SdbCloseDatabaseRead"}
-{"/rva":183564,"/size":164,"/vaddr":6442634508,"@id":"__GSHandlerCheck_SEH"}
+{"/rva":183568,"/size":160,"/vaddr":6442634512,"@id":"__GSHandlerCheck_SEH"}
 {"/rva":897904,"/size":0,"/vaddr":6443348848,"@id":"__imp_GetPropW"}
 {"/rva":165951,"/size":18,"/vaddr":6442616895,"@id":"__imp_load_ChangeDisplaySettingsExW"}
 {"/rva":163936,"/size":12,"/vaddr":6442614880,"@id":"_guard_check_icall_nop"}

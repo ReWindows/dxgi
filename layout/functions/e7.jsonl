@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":535768,"/size":56,"@id":"?Delete@?$CUseCountedObject@VCD3D12Fence@@@@SAXPEAV1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":332904,"/size":184,"@id":"?ETWWrite@CDXGIAdapter@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":131552,"/size":16,"@id":"?GetDDIHandle@?$CDXGIResourceImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter4@@@@UEAAJPEA_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":310132,"/size":96,"@id":"?GetShared@?$ProcessLocalStorage@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAAPEAUProcessLocalData@23@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":310116,"/size":96,"@id":"?GetShared@?$ProcessLocalStorage@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAAPEAUProcessLocalData@23@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":214576,"/size":416,"@id":"?NotifyPerformanceMonitor@GPMHelper@@QEAAXPEBU_tlgProvider_t@@IU_LUID@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":471016,"/size":384,"@id":"?PrepareIndirectPresent@CDXGISwapChain@@AEAAJI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":46484,"/size":259,"@id":"?SetBuffer@RawUsageIndex@details_abi@wil@@QEAAXPEAX_K1@Z"}

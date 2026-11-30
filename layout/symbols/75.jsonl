@@ -13,7 +13,7 @@
 {"/rva":468032,"/size":150,"/vaddr":6442918976,"@id":"?GetMultiplaneOverlayPriority@CDXGISwapChain@@IEAAXPEAH0@Z"}
 {"/rva":545776,"/size":80,"/vaddr":6442996720,"@id":"?GetParent@CD3D12Resource@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":111820,"/size":0,"/vaddr":6442562764,"@id":"?InitBufferConverter@CDXGISwapChain@@AEAAXXZ"}
-{"/rva":311028,"/size":0,"/vaddr":6442761972,"@id":"?InternalRelease@?$ComPtr@UIUnknown@@@WRL@Microsoft@@IEAAKXZ"}
+{"/rva":311012,"/size":0,"/vaddr":6442761956,"@id":"?InternalRelease@?$ComPtr@UIUnknown@@@WRL@Microsoft@@IEAAKXZ"}
 {"/rva":470240,"/size":108,"/vaddr":6442921184,"@id":"?IsTemporaryMonoSupported@CDXGISwapChain@@UEAAHXZ"}
 {"/rva":189536,"/size":32,"/vaddr":6442640480,"@id":"?Release@?$CComObject@VCDXGIAdapter@@@ATL@@WLA@EAAKXZ"}
 {"/rva":603400,"/size":120,"/vaddr":6443054344,"@id":"?_Change_array@?$vector@V?$unique_ptr@VCRenderPassQuad@RenderPassDx12@@U?$default_delete@VCRenderPassQuad@RenderPassDx12@@@std@@@std@@V?$allocator@V?$unique_ptr@VCRenderPassQuad@RenderPassDx12@@U?$default_delete@VCRenderPassQuad@RenderPassDx12@@@std@@@std@@@2@@std@@AEAAXQEAV?$unique_ptr@VCRenderPassQuad@RenderPassDx12@@U?$default_delete@VCRenderPassQuad@RenderPassDx12@@@std@@@2@_K1@Z"}

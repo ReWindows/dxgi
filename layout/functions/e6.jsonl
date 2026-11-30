@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":136840,"/size":44,"@id":"??$_Find_lower_bound@U_LUID@@@?$_Tree@V?$_Tmap_traits@U_LUID@@HU?$less@U_LUID@@@std@@V?$allocator@U?$pair@$$CBU_LUID@@H@std@@@3@$0A@@std@@@std@@IEBA?AU?$_Tree_find_result@PEAU?$_Tree_node@U?$pair@$$CBU_LUID@@H@std@@PEAX@std@@@1@AEBU_LUID@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":306960,"/size":76,"@id":"??_Ebad_alloc@std@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":306944,"/size":76,"@id":"??_Ebad_alloc@std@@UEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":152036,"/size":742,"@id":"?CreateDriverCompatiblePrimary@CDXGISwapChain@@IEAAPEAUIDXGIResource@@PEAVCDXGIOutput@@PEBUCDXGIEnumeratedMode@@IIAEAUBACK_BUFFER_DESC@@AEAVCDDI_PRIMARY_DESC@@PEBI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":424208,"/size":281,"@id":"?CreateIndirectSwapChainImpl@CDXGIFactory@@AEAAJPEAUIDXGIDevice@@AEBUTConstructorArgs@CDXGIIndirectSwapChain@@PEAPEAV4@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":328908,"/size":176,"@id":"?DxSecurityAttributesRelease@@YAXPEAU_DX_SECURITY_ATTRIBUTES@@@Z"}

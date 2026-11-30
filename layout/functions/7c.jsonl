@@ -12,4 +12,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":167571,"/size":139,"@id":"__imp_load_PeekMessageA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":172650,"/size":139,"@id":"__imp_load_QueryUserSettings"}
 {"/cfg_edges":[],"/instructions":[],"/rva":160720,"/size":36,"@id":"__security_check_cookie"}
-{"/cfg_edges":[],"/instructions":[],"/rva":173956,"/size":300,"@id":"wil_RtlStagingConfig_QueryFeatureState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":173888,"/size":300,"@id":"wil_RtlStagingConfig_QueryFeatureState"}

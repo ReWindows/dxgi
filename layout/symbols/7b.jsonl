@@ -3,7 +3,7 @@
 {"/rva":319896,"/size":56,"/vaddr":6442770840,"@id":"??1?$vector@EV?$allocator@E@std@@@std@@QEAA@XZ"}
 {"/rva":750736,"/size":0,"/vaddr":6443201680,"@id":"??_C@_09ICPCIOEL@d3d12?4dll@"}
 {"/rva":711640,"/size":0,"/vaddr":6443162584,"@id":"??_C@_09MDENFGED@R8G8_UINT@"}
-{"/rva":769584,"/size":0,"/vaddr":6443220528,"@id":"??_C@_0CJ@FKBOKAKO@Ansi?5string?5is?5too?5long?5to?5conv@"}
+{"/rva":769568,"/size":0,"/vaddr":6443220512,"@id":"??_C@_0CJ@FKBOKAKO@Ansi?5string?5is?5too?5long?5to?5conv@"}
 {"/rva":709048,"/size":0,"/vaddr":6443159992,"@id":"??_C@_1BI@KKFMLODM@?$AAm?$AAs?$AAi?$AAm?$AAa?$AAi?$AAn?$AA?4?$AAs?$AAd?$AAb@"}
 {"/rva":130292,"/size":0,"/vaddr":6442581236,"@id":"?InsertSwapChain@CLazyModule@@QEAAJPEAVCDXGISwapChain@@@Z"}
 {"/rva":24544,"/size":160,"/vaddr":6442475488,"@id":"?IsCurrent@CDXGIFactory@@UEAAHXZ"}

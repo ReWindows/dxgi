@@ -13,7 +13,7 @@
 {"/rva":130896,"/size":0,"/vaddr":6442581840,"@id":"?DestroyBackBuffers@CDXGISwapChain@@IEAAXXZ"}
 {"/rva":114416,"/size":0,"/vaddr":6442565360,"@id":"?IsBufferUpgradeEligible@CDXGISwapChain@@QEBA_N_N0@Z"}
 {"/rva":133392,"/size":16,"/vaddr":6442584336,"@id":"?IsDCOutstanding@CD3D12Resource@@UEAAHXZ"}
-{"/rva":311084,"/size":244,"/vaddr":6442762028,"@id":"?K32GetModuleInformation@details@wil@@YA_NPEAXPEAIPEAD_K@Z"}
+{"/rva":311068,"/size":244,"/vaddr":6442762012,"@id":"?K32GetModuleInformation@details@wil@@YA_NPEAXPEAIPEAD_K@Z"}
 {"/rva":60100,"/size":0,"/vaddr":6442511044,"@id":"?PrepareInfoForTelemetry@EnumAdapterByGpuPreferenceInfo@@QEAAJXZ"}
 {"/rva":189408,"/size":32,"/vaddr":6442640352,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WNI@EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":543424,"/size":240,"/vaddr":6442994368,"@id":"?Release@?$CUseCountedObject@VCD3D12Resource@@@@UEAAKXZ"}
@@ -24,4 +24,4 @@
 {"/rva":898384,"/size":0,"/vaddr":6443349328,"@id":"__imp_EnumDisplayMonitors"}
 {"/rva":682392,"/size":0,"/vaddr":6443133336,"@id":"__imp__o_wcstombs_s"}
 {"/rva":164182,"/size":0,"/vaddr":6442615126,"@id":"_configure_narrow_argv"}
-{"/rva":179084,"/size":272,"/vaddr":6442630028,"@id":"wil_details_FeatureStateCache_ReevaluateCachedFeatureEnabledState"}
+{"/rva":179088,"/size":272,"/vaddr":6442630032,"@id":"wil_details_FeatureStateCache_ReevaluateCachedFeatureEnabledState"}

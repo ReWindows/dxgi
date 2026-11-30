@@ -10,7 +10,7 @@
 {"/rva":695408,"/size":0,"/vaddr":6443146352,"@id":"??_C@_1EC@EFNHIMIH@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAd?$AAw?$AAm?$AAa@"}
 {"/rva":173716,"/size":48,"/vaddr":6442624660,"@id":"?CloseHandle@details@wil@@YAXPEAX@Z"}
 {"/rva":50496,"/size":336,"/vaddr":6442501440,"@id":"?GetModuleInfo@@YA_NPEADPEA_K1@Z"}
-{"/rva":311028,"/size":0,"/vaddr":6442761972,"@id":"?InternalRelease@?$ComPtr@UICompositorDesktopInterop@Desktop@Composition@UI@Windows@@@WRL@Microsoft@@IEAAKXZ"}
+{"/rva":311012,"/size":0,"/vaddr":6442761956,"@id":"?InternalRelease@?$ComPtr@UICompositorDesktopInterop@Desktop@Composition@UI@Windows@@@WRL@Microsoft@@IEAAKXZ"}
 {"/rva":46336,"/size":0,"/vaddr":6442497280,"@id":"?Read@UsageIndexProperty@details_abi@wil@@QEAA_NAEAPEAEPEAE@Z"}
 {"/rva":47936,"/size":672,"/vaddr":6442498880,"@id":"?WilApiImpl_RecordFeatureUsage@details@wil@@YAXIIIPEBD@Z"}
 {"/procedure_size":880,"/rva":67328,"/size":880,"/vaddr":6442518272,"@id":"CDXGIFactory::SampleAdapters"}

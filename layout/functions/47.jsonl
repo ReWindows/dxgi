@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":302608,"/size":96,"@id":"?<lambda_invoker_cdecl>@<lambda_d51448ba32f8ef42e59400edd4566183>@@CA@PEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":302592,"/size":96,"@id":"?<lambda_invoker_cdecl>@<lambda_d51448ba32f8ef42e59400edd4566183>@@CA@PEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":578848,"/size":56,"@id":"??$_Destroy_range@V?$allocator@V?$CComPtr@UID3D12DescriptorHeap@@@ATL@@@std@@@std@@YAXPEAV?$CComPtr@UID3D12DescriptorHeap@@@ATL@@QEAV12@AEAV?$allocator@V?$CComPtr@UID3D12DescriptorHeap@@@ATL@@@0@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":306208,"/size":48,"@id":"??1?$function@$$A6AXAEBUAUTOHDR_STRENGTH_WNF@@@Z@wistd@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":306192,"/size":48,"@id":"??1?$function@$$A6AXAEBUAUTOHDR_STRENGTH_WNF@@@Z@wistd@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":421720,"/size":108,"@id":"??1CETWEvent_IDXGIFactory_EnumAdapters@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":131224,"/size":88,"@id":"?BlitOcclusionWarn@CLazyModule@@QEAAXPEAVCDXGIFactory@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":116848,"/size":313,"@id":"?CreateAdditionalBackBuffer@CDXGISwapChain@@IEAAXPEBI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":116852,"/size":313,"@id":"?CreateAdditionalBackBuffer@CDXGISwapChain@@IEAAXPEBI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":594688,"/size":1452,"@id":"?EnsureShaderResourceForNode@CShaderResourceBuilderDx12@RenderPassDx12@@QEAAJPEAUID3D12CommandQueue@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":324512,"/size":36,"@id":"?GetParent@CDXGIOutputDuplication@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":402092,"/size":256,"@id":"?IsAdapterDriverVersionBlocked@CDriverBlockList@@AEBA_NAEBUSAdapterDesc@@PEAX@Z"}

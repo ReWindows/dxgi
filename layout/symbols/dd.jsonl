@@ -11,7 +11,7 @@
 {"/rva":703800,"/size":0,"/vaddr":6443154744,"@id":"??_C@_0DC@EIBCFMBP@Cannot?5resolve?5database?0?5the?5pa@"}
 {"/rva":699776,"/size":0,"/vaddr":6443150720,"@id":"??_C@_0M@BENCEGID@WilError_03@"}
 {"/rva":6608,"/size":0,"/vaddr":6442457552,"@id":"?AddRef@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@UEAAKXZ"}
-{"/rva":308468,"/size":76,"/vaddr":6442759412,"@id":"?FlushUsage@FeatureStateManager@details@wil@@QEAAXXZ"}
+{"/rva":308452,"/size":76,"/vaddr":6442759396,"@id":"?FlushUsage@FeatureStateManager@details@wil@@QEAAXXZ"}
 {"/rva":107852,"/size":0,"/vaddr":6442558796,"@id":"?GetDeviceAdapter@CDXGIFactory@@QEAA?AV?$CComPtr@VCDXGIAdapter@@@ATL@@PEAUIUnknown@@@Z"}
 {"/rva":471400,"/size":767,"/vaddr":6442922344,"@id":"?PrepareWindowedBltCrossAdapterSurface@CDXGISwapChain@@QEAAJXZ"}
 {"/rva":547276,"/size":96,"/vaddr":6442998220,"@id":"?RegDWORDPresentAndNonZero@@YA_NPEAUHKEY__@@PEBD@Z"}

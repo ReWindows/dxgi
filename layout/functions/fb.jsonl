@@ -15,4 +15,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":377822,"/size":12,"@id":"`CDXGIOutput::GetDisplaySurfaceDataForDIB'::`1'::dtor$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":192400,"/size":12,"@id":"`CDXGISwapChain::DestroyFocusProxyWindow'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":399584,"/size":12,"@id":"`CDXGISwapChain::ETWWrite'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":179424,"/size":336,"@id":"wil_details_GetCurrentFeatureEnabledState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":179428,"/size":336,"@id":"wil_details_GetCurrentFeatureEnabledState"}

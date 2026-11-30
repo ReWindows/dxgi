@@ -1,4 +1,4 @@
-{"/rva":303152,"/size":104,"/vaddr":6442754096,"@id":"??$ReportFailure_Hr@$00@details@wil@@YAXPEAXIPEBD110J@Z"}
+{"/rva":303136,"/size":104,"/vaddr":6442754080,"@id":"??$ReportFailure_Hr@$00@details@wil@@YAXPEAXIPEBD110J@Z"}
 {"/rva":587988,"/size":274,"/vaddr":6443038932,"@id":"??$_Emplace_reallocate@V?$unique_ptr@VCRenderPassQuad@RenderPassDx12@@U?$default_delete@VCRenderPassQuad@RenderPassDx12@@@std@@@std@@@?$vector@V?$unique_ptr@VCRenderPassQuad@RenderPassDx12@@U?$default_delete@VCRenderPassQuad@RenderPassDx12@@@std@@@std@@V?$allocator@V?$unique_ptr@VCRenderPassQuad@RenderPassDx12@@U?$default_delete@VCRenderPassQuad@RenderPassDx12@@@std@@@std@@@2@@std@@QEAAPEAV?$unique_ptr@VCRenderPassQuad@RenderPassDx12@@U?$default_delete@VCRenderPassQuad@RenderPassDx12@@@std@@@1@QEAV21@$$QEAV21@@Z"}
 {"/rva":318860,"/size":88,"/vaddr":6442769804,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0MAAAAAAN@@@V?$Valid@$0MAAAACLG@@@V?$Valid@$0MAAAAABH@@@V?$Valid@$0MAAAACCF@@@V?$Valid@$0MAAAAACD@@@V?$Valid@$0MAAAAALL@@@VNoOp@@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@@@@@YAII@Z"}
 {"/rva":32396,"/size":0,"/vaddr":6442483340,"@id":"??0GameConfigStore@@QEAA@XZ"}
@@ -7,7 +7,7 @@
 {"/rva":713416,"/size":0,"/vaddr":6443164360,"@id":"??_C@_0BC@FKDIPMFO@ASTC_8X6_TYPELESS@"}
 {"/rva":713096,"/size":0,"/vaddr":6443164040,"@id":"??_C@_0BC@IEPGPKCB@ASTC_5X5_TYPELESS@"}
 {"/rva":701800,"/size":0,"/vaddr":6443152744,"@id":"??_C@_0BJ@NAJOHCJH@UnBindCompositionSurface@"}
-{"/rva":770112,"/size":0,"/vaddr":6443221056,"@id":"??_C@_0BL@BKIMFMMM@AslpFileMappingGetFileKind@"}
+{"/rva":770096,"/size":0,"/vaddr":6443221040,"@id":"??_C@_0BL@BKIMFMMM@AslpFileMappingGetFileKind@"}
 {"/rva":742032,"/size":0,"/vaddr":6443192976,"@id":"??_C@_0CE@HLHNCJNF@Failed?5to?5get?5runtime?5platform?5@"}
 {"/rva":423968,"/size":240,"/vaddr":6442874912,"@id":"?CreateIndirectSwapChain@CDXGIFactory@@UEAAJPEAUIDXGIDevice@@KPEAPEAUIDXGIResource@@PEAXW4DXGI_INTERNAL_INDIRECT_SWAP_CHAIN_FLAG@@PEBU_SECURITY_ATTRIBUTES@@KPEBGPEAPEAXPEAPEAUIDXGIIndirectSwapChain@@@Z"}
 {"/rva":466544,"/size":64,"/vaddr":6442917488,"@id":"?GetFrameStatisticsTest@CDXGISwapChain@@UEAAJPEAUDXGI_FRAME_STATISTICS_TEST@@@Z"}

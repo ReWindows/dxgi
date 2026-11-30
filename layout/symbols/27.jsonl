@@ -16,8 +16,8 @@
 {"/rva":333840,"/size":224,"/vaddr":6442784784,"@id":"?RegisterDestructionCallback@CDestructionNotifier@@UEAAJP6AXPEAX@Z0PEAI@Z"}
 {"/rva":31696,"/size":32,"/vaddr":6442482640,"@id":"?ReleaseLock@CLockedFactoryChild@@UEAAXXZ"}
 {"/rva":615708,"/size":60,"/vaddr":6443066652,"@id":"AslLogCallPrintf"}
-{"/procedure_size":77,"/rva":116088,"/size":77,"/vaddr":6442567032,"@id":"CDXGISwapChain::IsColorSpaceSupported"}
-{"/procedure_size":44,"/rva":115384,"/size":44,"/vaddr":6442566328,"@id":"CDXGISwapChain::IsMaximizedWindowedFullscreenEnabled"}
+{"/procedure_size":77,"/rva":116092,"/size":77,"/vaddr":6442567036,"@id":"CDXGISwapChain::IsColorSpaceSupported"}
+{"/procedure_size":44,"/rva":115388,"/size":44,"/vaddr":6442566332,"@id":"CDXGISwapChain::IsMaximizedWindowedFullscreenEnabled"}
 {"/procedure_size":98,"/rva":41672,"/size":98,"/vaddr":6442492616,"@id":"OcclusionModuleData::Init"}
 {"/rva":636732,"/size":492,"/vaddr":6443087676,"@id":"RtlFileMapMapView"}
 {"/rva":723968,"/size":0,"/vaddr":6443174912,"@id":"WKPDID_D3DDebugObjectNameW"}

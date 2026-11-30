@@ -12,4 +12,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":199596,"/size":12,"@id":"`CDestructionNotifier::Destroy'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":410761,"/size":12,"@id":"`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$3"}
 {"/cfg_edges":[],"/instructions":[],"/rva":433489,"/size":99,"@id":"`FullscreenWatchdogThreadWorker'::`1'::catch$61"}
-{"/cfg_edges":[],"/instructions":[],"/rva":175148,"/size":136,"@id":"wil_details_RtlRegisterFeatureConfigurationChangeNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":175092,"/size":136,"@id":"wil_details_RtlRegisterFeatureConfigurationChangeNotification"}

@@ -2,7 +2,7 @@
 {"/rva":580080,"/size":96,"/vaddr":6443031024,"@id":"??1CHDRConverterDx11@@UEAA@XZ"}
 {"/rva":737416,"/size":0,"/vaddr":6443188360,"@id":"??_C@_0BO@OFDLBECN@SdbpGetMatchingTextAttributes@"}
 {"/rva":705960,"/size":0,"/vaddr":6443156904,"@id":"??_C@_0CI@BCBCOFCD@onecore?2internal?2sdk?2inc?2wil?1re@"}
-{"/rva":771104,"/size":0,"/vaddr":6443222048,"@id":"??_C@_0EB@PANFBJOL@LdrResFindResource?5returned?5nul@"}
+{"/rva":771168,"/size":0,"/vaddr":6443222112,"@id":"??_C@_0EB@PANFBJOL@LdrResFindResource?5returned?5nul@"}
 {"/rva":712528,"/size":0,"/vaddr":6443163472,"@id":"??_C@_0L@INGMEGHC@420_OPAQUE@"}
 {"/rva":765808,"/size":0,"/vaddr":6443216752,"@id":"??_C@_1BC@CGIBIBCK@?$AA?$CF?$AAw?$AAi?$AAn?$AAd?$AAi?$AAr?$AA?$CF@"}
 {"/rva":360288,"/size":0,"/vaddr":6442811232,"@id":"??_E?$CComObject@VCDXGIOutputDuplication@@@ATL@@UEAAPEAXI@Z"}
@@ -21,7 +21,7 @@
 {"/rva":681712,"/size":0,"/vaddr":6443132656,"@id":"__imp_RegCreateKeyExA"}
 {"/rva":682528,"/size":0,"/vaddr":6443133472,"@id":"__imp___CxxFrameHandler4"}
 {"/rva":829880,"/size":0,"/vaddr":6443280824,"@id":"__pobjMapEntryFirst"}
-{"/rva":776712,"/size":0,"/vaddr":6443227656,"@id":"__rtc_taa"}
+{"/rva":776696,"/size":0,"/vaddr":6443227640,"@id":"__rtc_taa"}
 {"/rva":696352,"/size":0,"/vaddr":6443147296,"@id":"__sz_ext_ms_win_rtcore_gdi_devcaps_l1_1_0_dll"}
 {"/rva":166466,"/size":0,"/vaddr":6442617410,"@id":"__tailMerge_ext_ms_win_gdi_dc_l1_2_0_dll"}
 {"/rva":165415,"/size":0,"/vaddr":6442616359,"@id":"__tailMerge_ext_ms_win_ntuser_rectangle_ext_l1_1_0_dll"}
@@ -30,6 +30,6 @@
 {"/procedure_size":12,"/rva":199596,"/size":12,"/vaddr":6442650540,"@id":"`CDestructionNotifier::Destroy'::`1'::dtor$0"}
 {"/procedure_size":12,"/rva":410761,"/size":12,"/vaddr":6442861705,"@id":"`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$3"}
 {"/procedure_size":99,"/rva":433489,"/size":99,"/vaddr":6442884433,"@id":"`FullscreenWatchdogThreadWorker'::`1'::catch$61"}
-{"/rva":175148,"/size":136,"/vaddr":6442626092,"@id":"wil_details_RtlRegisterFeatureConfigurationChangeNotification"}
+{"/rva":175092,"/size":136,"/vaddr":6442626036,"@id":"wil_details_RtlRegisterFeatureConfigurationChangeNotification"}
 {"/rva":831488,"/size":0,"/vaddr":6443282432,"@id":"api-ms-win-core-winrt-error-l1-1-1_NULL_THUNK_DATA_DLN"}
 {"/rva":836224,"/size":0,"/vaddr":6443287168,"@id":"ext-ms-win-ntuser-keyboard-l1-1-0_NULL_THUNK_DATA_DLB"}

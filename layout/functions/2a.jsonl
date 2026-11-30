@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":302844,"/size":136,"@id":"??$ReportFailure_GetLastError@$02@details@wil@@YAKPEAXIPEBD110@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":302828,"/size":136,"@id":"??$ReportFailure_GetLastError@$02@details@wil@@YAKPEAXIPEBD110@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":503384,"/size":56,"@id":"??$_Destroy_range@V?$allocator@V?$CComPtr@UIDXGIResource@@@ATL@@@std@@@std@@YAXPEAV?$CComPtr@UIDXGIResource@@@ATL@@QEAV12@AEAV?$allocator@V?$CComPtr@UIDXGIResource@@@ATL@@@0@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":37752,"/size":56,"@id":"??1?$CComPtr@VCD3D12Device@@@ATL@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":132352,"/size":32,"@id":"?AddRef@CLockOwner@@UEAAKXZ"}

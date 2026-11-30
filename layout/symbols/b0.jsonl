@@ -6,9 +6,9 @@
 {"/rva":674248,"/size":0,"/vaddr":6443125192,"@id":"??_7?$CLockedIndirectFactoryChild@VCDXGIOutput@@@@6B@"}
 {"/rva":711472,"/size":0,"/vaddr":6443162416,"@id":"??_C@_09IMKHJLEA@R32_FLOAT@"}
 {"/rva":711896,"/size":0,"/vaddr":6443162840,"@id":"??_C@_0BD@JFOHDLOO@R9G9B9E5_SHAREDEXP@"}
-{"/rva":706368,"/size":0,"/vaddr":6443157312,"@id":"??_C@_0BJ@GPOAMCLL@AslpPathWildcardPeekNode@"}
+{"/rva":706288,"/size":0,"/vaddr":6443157232,"@id":"??_C@_0BJ@GPOAMCLL@AslpPathWildcardPeekNode@"}
 {"/rva":726552,"/size":0,"/vaddr":6443177496,"@id":"??_C@_0CL@GIBMBHCG@Software?2Microsoft?2Shell?2Logica@"}
-{"/rva":773264,"/size":0,"/vaddr":6443224208,"@id":"??_C@_0FA@BMENCCAD@AslpFileGetChecksumAttributes?5c@"}
+{"/rva":773184,"/size":0,"/vaddr":6443224128,"@id":"??_C@_0FA@BMENCCAD@AslpFileGetChecksumAttributes?5c@"}
 {"/rva":696816,"/size":0,"/vaddr":6443147760,"@id":"??_C@_1EC@IBCKCP@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAn?$AAt?$AAu?$AAs@"}
 {"/rva":590752,"/size":64,"/vaddr":6443041696,"@id":"??_G?$_Ref_count_obj2@VCGrfxPipelineState@RenderPassDx12@@@std@@UEAAPEAXI@Z"}
 {"/rva":848144,"/size":0,"/vaddr":6443299088,"@id":"??_R0?AVbad_alloc@std@@@8"}

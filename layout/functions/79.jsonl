@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":18368,"/size":165,"@id":"??0?$SPresentArgsCore@UCDXGISwapChainWrapper@@@@QEAA@PEAUCDXGISwapChainWrapper@@W4EPresentEntryPoint@@USPresentFlags@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":579648,"/size":172,"@id":"??0CHDRConverter@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":148088,"/size":32,"@id":"??1CCreateFullscreenSentinel@CDXGISwapChain@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35600,"/size":64,"@id":"?FreeProcessHeap@details@wil@@YAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35596,"/size":68,"@id":"?FreeProcessHeap@details@wil@@YAXPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":439552,"/size":96,"@id":"?QueryInterface@CLockOwner@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":47356,"/size":180,"@id":"?RecordUsage@FeatureStateData@details_abi@wil@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":481600,"/size":276,"@id":"?SetBackgroundColor@CDXGISwapChain@@UEAAJPEBU_D3DCOLORVALUE@@@Z"}

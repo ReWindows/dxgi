@@ -5,9 +5,9 @@
 {"/rva":605828,"/size":44,"/vaddr":6443056772,"@id":"??4?$unique_refcntptr@UID3D11SamplerState@@$0A@@@QEAAPEAUID3D11SamplerState@@PEAU1@@Z"}
 {"/rva":734144,"/size":0,"/vaddr":6443185088,"@id":"??_C@_0BO@ELPFNPMC@D3DKMTGetSetSwapChainMetadata@"}
 {"/rva":691792,"/size":0,"/vaddr":6443142736,"@id":"??_C@_0CJ@KHNLDFLN@D3DKMTSignalSynchronizationObje@"}
-{"/rva":770688,"/size":0,"/vaddr":6443221632,"@id":"??_C@_0CK@CHCIOBLK@AslpFileGetChecksumAttributes?5f@"}
-{"/rva":770448,"/size":0,"/vaddr":6443221392,"@id":"??_C@_0CP@DAOJOCEB@AslpFileGetFileKindDetailAttrib@"}
-{"/rva":766912,"/size":0,"/vaddr":6443217856,"@id":"??_C@_0EC@GIBODBFB@AslpPathWildcardAllocMatchNode?5@"}
+{"/rva":770624,"/size":0,"/vaddr":6443221568,"@id":"??_C@_0CK@CHCIOBLK@AslpFileGetChecksumAttributes?5f@"}
+{"/rva":770480,"/size":0,"/vaddr":6443221424,"@id":"??_C@_0CP@DAOJOCEB@AslpFileGetFileKindDetailAttrib@"}
+{"/rva":766976,"/size":0,"/vaddr":6443217920,"@id":"??_C@_0EC@GIBODBFB@AslpPathWildcardAllocMatchNode?5@"}
 {"/rva":692384,"/size":0,"/vaddr":6443143328,"@id":"??_C@_0O@BKMDNGIM@WilStaging_02@"}
 {"/rva":462008,"/size":450,"/vaddr":6442912952,"@id":"?GetContainedOutputHwnd@@YAJPEAUHWND__@@AEBV?$CComPtr@VCDXGIFactory@@@ATL@@PEAVCDXGIAdapter@@PEAPEAUIDXGIOutput@@@Z"}
 {"/rva":463200,"/size":100,"/vaddr":6442914144,"@id":"?GetCoreWindow@CDXGISwapChain@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
@@ -15,7 +15,7 @@
 {"/rva":377004,"/size":806,"/vaddr":6442827948,"@id":"?GetDisplaySurfaceDataForDIB@CDXGIOutput@@QEAAJPEAVCDXGISurfaceDIBSection@@@Z"}
 {"/rva":436064,"/size":228,"/vaddr":6442887008,"@id":"?GetWindowAssociation@CDXGIFactory@@UEAAJPEAPEAUHWND__@@@Z"}
 {"/rva":402368,"/size":488,"/vaddr":6442853312,"@id":"?IsDriverVersionInBlockListVersionString@CDriverBlockList@@AEBA_N_KPEBG@Z"}
-{"/rva":115264,"/size":0,"/vaddr":6442566208,"@id":"?IsIndirectDisplay@CDXGISwapChain@@QEBA_NXZ"}
+{"/rva":115268,"/size":0,"/vaddr":6442566212,"@id":"?IsIndirectDisplay@CDXGISwapChain@@QEBA_NXZ"}
 {"/rva":55980,"/size":0,"/vaddr":6442506924,"@id":"?OpenAppRegKey@@YAPEAUHKEY__@@PEBD@Z"}
 {"/rva":32944,"/size":0,"/vaddr":6442483888,"@id":"?QueryInterface@?$CComObject@VCDXGIFactory@@@ATL@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":189056,"/size":32,"/vaddr":6442640000,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
@@ -23,7 +23,7 @@
 {"/rva":185728,"/size":32,"/vaddr":6442636672,"@id":"?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$Implements@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$ITypedEventHandler@PEAVCompositorController@Core@Composition@UI@Windows@@PEAUIInspectable@@@Foundation@Windows@@VFtmBase@23@@23@@Details@WRL@Microsoft@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":5616,"/size":0,"/vaddr":6442456560,"@id":"?Release@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@UEAAKXZ"}
 {"/rva":314416,"/size":20,"/vaddr":6442765360,"@id":"?Rethrow@details@wil@@YAXXZ"}
-{"/rva":861880,"/size":0,"/vaddr":6443312824,"@id":"?module_@ModuleBase@Details@WRL@Microsoft@@2PEAV1234@EA"}
+{"/rva":861888,"/size":0,"/vaddr":6443312832,"@id":"?module_@ModuleBase@Details@WRL@Microsoft@@2PEAV1234@EA"}
 {"/procedure_size":1332,"/rva":60192,"/size":1332,"/vaddr":6442511136,"@id":"CDXGIFactory::FinalRelease"}
 {"/procedure_size":346,"/rva":49800,"/size":346,"/vaddr":6442500744,"@id":"CLazyModule::~CLazyModule"}
 {"/rva":497548,"/size":464,"/vaddr":6442948492,"@id":"McTemplateU0ppqqqqqqqqqqqqqqqqq_EtwEventWriteTransfer"}

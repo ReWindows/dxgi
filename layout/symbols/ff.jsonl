@@ -3,7 +3,7 @@
 {"/rva":341252,"/size":0,"/vaddr":6442792196,"@id":"??$StretchScanline@$09$0FI@@@YAXPEAEII0II@Z"}
 {"/rva":737928,"/size":0,"/vaddr":6443188872,"@id":"??_C@_0BG@PMEDILFH@SdbpCheckMatchingText@"}
 {"/rva":695112,"/size":0,"/vaddr":6443146056,"@id":"??_C@_0BO@KHIJPDMA@DisableProcessWindowsGhosting@"}
-{"/rva":767320,"/size":0,"/vaddr":6443218264,"@id":"??_C@_0CH@MMHNBCOF@Failed?5to?5compute?5the?5path?5leng@"}
+{"/rva":767200,"/size":0,"/vaddr":6443218144,"@id":"??_C@_0CH@MMHNBCOF@Failed?5to?5compute?5the?5path?5leng@"}
 {"/rva":670832,"/size":0,"/vaddr":6443121776,"@id":"?_entries@?1??_GetEntries@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGILightweightDevice@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B"}
 {"/procedure_size":22,"/rva":36444,"/size":22,"/vaddr":6442487388,"@id":"ATL::CComPtrBase<IDXGIIndirectSwapChain>::~CComPtrBase<IDXGIIndirectSwapChain>"}
 {"/rva":699992,"/size":0,"/vaddr":6443150936,"@id":"EventSetHardwareProtectionOnSwapChainBuffer"}

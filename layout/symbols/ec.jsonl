@@ -3,7 +3,7 @@
 {"/rva":37040,"/size":64,"/vaddr":6442487984,"@id":"??1_List_node_remove_op@?$list@PEAVCDXGISwapChain@@V?$allocator@PEAVCDXGISwapChain@@@std@@@std@@QEAA@XZ"}
 {"/rva":735984,"/size":0,"/vaddr":6443186928,"@id":"??_C@_0BF@JOEMLKFM@ShimExceptionHandler@"}
 {"/rva":710192,"/size":0,"/vaddr":6443161136,"@id":"??_C@_0BKF@JJCHIOL@DXGI_SWAP_CHAIN_DESC?$HL?5SwapChain@"}
-{"/rva":770736,"/size":0,"/vaddr":6443221680,"@id":"??_C@_0BN@FFFIIJNI@AslpFileGetVersionAttributes@"}
+{"/rva":770808,"/size":0,"/vaddr":6443221752,"@id":"??_C@_0BN@FFFIIJNI@AslpFileGetVersionAttributes@"}
 {"/rva":185984,"/size":32,"/vaddr":6442636928,"@id":"?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WNI@EAAKXZ"}
 {"/rva":532672,"/size":180,"/vaddr":6442983616,"@id":"?CreateFence@CD3D12Device@@UEAAJ_KIPEAPEAUIDXGIFenceInternal@@@Z"}
 {"/rva":190624,"/size":32,"/vaddr":6442641568,"@id":"?SetPrivateData@CDXGISwapChain@@WKI@EAAJAEBU_GUID@@IPEBX@Z"}

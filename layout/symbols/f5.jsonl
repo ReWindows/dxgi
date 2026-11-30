@@ -3,7 +3,7 @@
 {"/rva":10664,"/size":0,"/vaddr":6442461608,"@id":"??1?$CComPtrBase@UID3D11Device@@@ATL@@QEAA@XZ"}
 {"/rva":212626,"/size":108,"/vaddr":6442663570,"@id":"??1CETWEvent_IDXGISwapChain_Present@@QEAA@XZ"}
 {"/rva":712128,"/size":0,"/vaddr":6443163072,"@id":"??_C@_09DBHOKEID@BC4_SNORM@"}
-{"/rva":770352,"/size":0,"/vaddr":6443221296,"@id":"??_C@_0DA@KDDLGLDA@AslpFileLargeEnsureLargeFileMap@"}
+{"/rva":770304,"/size":0,"/vaddr":6443221248,"@id":"??_C@_0DA@KDDLGLDA@AslpFileLargeEnsureLargeFileMap@"}
 {"/rva":131408,"/size":0,"/vaddr":6442582352,"@id":"?AddRef@?$CComObject@VCDXGIOutput@@@ATL@@UEAAKXZ"}
 {"/rva":186144,"/size":0,"/vaddr":6442637088,"@id":"?AddRef@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@W7EAAKXZ"}
 {"/rva":128064,"/size":0,"/vaddr":6442579008,"@id":"?CreateDXGIFactoryActualImpl2@@YAJIAEBU_GUID@@PEAPEAX@Z"}

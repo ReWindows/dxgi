@@ -16,7 +16,7 @@
 {"/rva":723808,"/size":0,"/vaddr":6443174752,"@id":"EventCheckMultiplaneOverlaySupportStart"}
 {"/rva":403024,"/size":16,"/vaddr":6442853968,"@id":"PIXBeginCapture"}
 {"/rva":830464,"/size":0,"/vaddr":6443281408,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntuser_window_l1_1_1_dll"}
-{"/rva":183328,"/size":100,"/vaddr":6442634272,"@id":"__GSHandlerCheckCommon"}
+{"/rva":183332,"/size":100,"/vaddr":6442634276,"@id":"__GSHandlerCheckCommon"}
 {"/rva":173500,"/size":18,"/vaddr":6442624444,"@id":"__imp_load_GetPropW"}
 {"/rva":172819,"/size":0,"/vaddr":6442623763,"@id":"__tailMerge_ext_ms_win_dx_dxdbhelper_l1_1_2_dll"}
 {"/procedure_size":12,"/rva":326547,"/size":12,"/vaddr":6442777491,"@id":"`CDXGIOutputDuplication::Initialize'::`1'::dtor$0"}

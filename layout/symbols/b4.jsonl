@@ -14,7 +14,7 @@
 {"/rva":316648,"/size":136,"/vaddr":6442767592,"@id":"?TryGetPointer@SemaphoreValue@details_abi@wil@@SAJPEBGPEAPEAX@Z"}
 {"/rva":861232,"/size":0,"/vaddr":6443312176,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_DXGI_BufferUpgrades_Notifications@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_BufferUpgrades_Notifications@@@details@3@XZ@4V453@A"}
 {"/procedure_size":183,"/rva":8252,"/size":183,"/vaddr":6442459196,"@id":"CDXGIEnumeratedMode::CDXGIEnumeratedMode"}
-{"/procedure_size":151,"/rva":116172,"/size":151,"/vaddr":6442567116,"@id":"CDXGISwapChain::IsValidSwapChainColorSpace"}
+{"/procedure_size":151,"/rva":116176,"/size":151,"/vaddr":6442567120,"@id":"CDXGISwapChain::IsValidSwapChainColorSpace"}
 {"/procedure_size":44,"/rva":213084,"/size":44,"/vaddr":6442664028,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,`CDXGISwapChain::GetMatrixTransform'::`2'::SAPIETWHelper>::operator long"}
 {"/rva":723496,"/size":0,"/vaddr":6443174440,"@id":"EventResizeBuffersStop"}
 {"/rva":725368,"/size":0,"/vaddr":6443176312,"@id":"WNF_DX_SDR_WHITE_LEVEL_CHANGED"}

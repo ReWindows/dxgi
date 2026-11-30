@@ -5,7 +5,7 @@
 {"/rva":674784,"/size":0,"/vaddr":6443125728,"@id":"??_7_com_error@@6B@"}
 {"/rva":712288,"/size":0,"/vaddr":6443163232,"@id":"??_C@_0BC@BFKLBICG@B8G8R8A8_TYPELESS@"}
 {"/rva":739480,"/size":0,"/vaddr":6443190424,"@id":"??_C@_0BD@KOHBFPLO@SdbpReadMappedData@"}
-{"/rva":770808,"/size":0,"/vaddr":6443221752,"@id":"??_C@_0BI@BMLCACDA@AslpFileGetVersionBlock@"}
+{"/rva":770872,"/size":0,"/vaddr":6443221816,"@id":"??_C@_0BI@BMLCACDA@AslpFileGetVersionBlock@"}
 {"/rva":704896,"/size":0,"/vaddr":6443155840,"@id":"??_C@_0EC@NJPBMJOO@AslRegistryGetKey?5failed?5to?5ope@"}
 {"/rva":693104,"/size":0,"/vaddr":6443144048,"@id":"??_C@_17ONNCDEJM@?$AA_?$AAp?$AA0@"}
 {"/rva":448436,"/size":508,"/vaddr":6442899380,"@id":"?CheckHybridCrossAdapterScanOutSupported@CDXGISwapChain@@QEAAXAEBUBACK_BUFFER_DESC@@@Z"}

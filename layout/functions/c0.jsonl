@@ -5,8 +5,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":27584,"/size":433,"@id":"?GetDesc3@CDXGIAdapter@@UEAAJPEAUDXGI_ADAPTER_DESC3@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":464568,"/size":1804,"@id":"?GetFrameStatisticsCore@CDXGISwapChain@@QEAAJPEAUDXGI_FRAME_STATISTICS@@PEAUDXGI_FRAME_STATISTICS_MEDIA@@PEAUDXGI_FRAME_STATISTICS_PARTNER@@PEAUDXGI_FRAME_STATISTICS_TEST@@W4FrameStatOptions@1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":403632,"/size":112,"@id":"?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$Implements@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$ITypedEventHandler@PEAVCompositorController@Core@Composition@UI@Windows@@PEAUIInspectable@@@Foundation@Windows@@VFtmBase@23@@23@@Details@WRL@Microsoft@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":116432,"/size":48,"@id":"?Reset@BufferConverterInfo@CDXGISwapChain@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":116436,"/size":48,"@id":"?Reset@BufferConverterInfo@CDXGISwapChain@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":49080,"/size":87,"@id":"?resize@?$vector@UDISPLAYCONFIG_PATH_INFO@@V?$allocator@UDISPLAYCONFIG_PATH_INFO@@@std@@@std@@QEAAX_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":195248,"/size":19,"@id":"`ATL::CComObject<CDXGIFactory>::CreateInstance'::`1'::dtor$9"}
-{"/cfg_edges":[],"/instructions":[],"/rva":177560,"/size":30,"@id":"`CD3D12Device::OpenSharedResource1Extended'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":177496,"/size":30,"@id":"`CD3D12Device::OpenSharedResource1Extended'::`1'::dtor$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":481166,"/size":12,"@id":"`CDXGISwapChain::ScenarioResizeTarget'::`1'::dtor$2"}

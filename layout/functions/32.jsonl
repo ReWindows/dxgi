@@ -10,7 +10,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":518612,"/size":252,"@id":"?LogCreateSwapChainDDAEvent@CDXGITelemetryHelper@@QEAAXPEAVCDXGIAdapter@@PEAUIUnknown@@PEBUDXGI_SWAP_CHAIN_DESC1@@PEAPEAUIDXGISwapChainDWM1@@J@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":439648,"/size":80,"@id":"?RegistryAppOnHMDChangedCallback@CDXGIFactory@@SAX_NKPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":191680,"/size":32,"@id":"?Release@?$CUseCountedObject@VCD3D12Resource@@@@WBA@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35296,"/size":45,"@id":"?WilApi_RecordFeatureUsage@details@wil@@YAXIIIPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35296,"/size":42,"@id":"?WilApi_RecordFeatureUsage@details@wil@@YAXIIIPEBD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":566656,"/size":708,"@id":"SdbOpenDatabaseEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":168566,"/size":18,"@id":"__imp_load_GetWindowDisplayAffinity"}
 {"/cfg_edges":[],"/instructions":[],"/rva":192162,"/size":12,"@id":"`CDXGIFactory::CreateSoftwareAdapter'::`1'::dtor$1"}

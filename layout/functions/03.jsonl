@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":347664,"/size":140,"@id":"??$StretchScanline@$0FJ@$09@@YAXPEAEII0II@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":44428,"/size":48,"@id":"??$_Get_size_of_n@$07@std@@YA_K_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":420904,"/size":12,"@id":"??1?$CDXGIUseCountedDeviceSubObjectImpl@UIDXGISwapChain4@@@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35400,"/size":73,"@id":"??1CAtlComModule@ATL@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35396,"/size":73,"@id":"??1CAtlComModule@ATL@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":496288,"/size":48,"@id":"?GetContainingOutput@CDXGISwapChainDWMLegacy@@UEAAJPEAPEAUIDXGIOutput@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":401536,"/size":144,"@id":"?GetSwapChainByCompositionSurface@CLazyModule@@QEAAPEAVCDXGISwapChain@@PEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":401680,"/size":112,"@id":"?GetUnmarshalClass@FtmBase@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAXK1KPEAU4@@Z"}

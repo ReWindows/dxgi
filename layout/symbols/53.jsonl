@@ -2,7 +2,7 @@
 {"/rva":660296,"/size":0,"/vaddr":6443111240,"@id":"??_7?$CComObject@VCDXGIFactory@@@ATL@@6BIDXGIDebugProducer@@@"}
 {"/rva":695352,"/size":0,"/vaddr":6443146296,"@id":"??_C@_0BA@FHBLEDFD@?4?4?4_PROGRESSIVE@"}
 {"/rva":742304,"/size":0,"/vaddr":6443193248,"@id":"??_C@_0BD@MJHGMCAF@SdbpGetTagHeadSize@"}
-{"/rva":773568,"/size":0,"/vaddr":6443224512,"@id":"??_C@_0CC@HLMBHAHE@AslpFileGetClrVersion?5failed?5?$FL?$CF@"}
+{"/rva":773496,"/size":0,"/vaddr":6443224440,"@id":"??_C@_0CC@HLMBHAHE@AslpFileGetClrVersion?5failed?5?$FL?$CF@"}
 {"/rva":703992,"/size":0,"/vaddr":6443154936,"@id":"??_C@_0CL@CODINPLA@Failed?5to?5get?5the?5string?5from?5t@"}
 {"/rva":713560,"/size":0,"/vaddr":6443164504,"@id":"??_C@_0P@HMCPDIAP@ASTC_8X8_FLOAT@"}
 {"/rva":360608,"/size":64,"/vaddr":6442811552,"@id":"?CheckOverlaySupport@CDXGIHMDEmulatedOutput@@UEAAJW4DXGI_FORMAT@@PEAUIUnknown@@PEAI@Z"}

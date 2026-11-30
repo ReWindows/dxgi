@@ -29,4 +29,4 @@
 {"/procedure_size":12,"/rva":192684,"/size":12,"/vaddr":6442643628,"@id":"`CMTUseCountedObject<CDXGISwapChainDWMClass<CDXGISwapChainDWMLegacy> >::CMTUseCountedObject<CDXGISwapChainDWMClass<CDXGISwapChainDWMLegacy> >'::`1'::dtor$2"}
 {"/procedure_size":260,"/rva":51344,"/size":260,"/vaddr":6442502288,"@id":"wil::details::EnabledStateManager::SubscribeFeatureStateCacheToConfigurationChanges"}
 {"/procedure_size":214,"/rva":54532,"/size":214,"/vaddr":6442505476,"@id":"wil::details::FeatureImpl<__WilFeatureTraits_Feature_DXGI_WindowedSwapEffectUpgrade>::GetCachedVariantState"}
-{"/rva":179424,"/size":336,"/vaddr":6442630368,"@id":"wil_details_GetCurrentFeatureEnabledState"}
+{"/rva":179428,"/size":336,"/vaddr":6442630372,"@id":"wil_details_GetCurrentFeatureEnabledState"}

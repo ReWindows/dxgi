@@ -7,7 +7,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":499952,"/size":499,"@id":"?RegisterHardwareContentProtectionTeardownStatusEvent@CDXGIAdapter@@UEAAJPEAXPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":189920,"/size":32,"@id":"?Release@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WBA@EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":384016,"/size":16,"@id":"?ReleaseOwnership@CDXGIOutput@@UEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":314372,"/size":44,"@id":"?ResultStringSize@details@wil@@YA_KPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":314360,"/size":56,"@id":"?ResultStringSize@details@wil@@YA_KPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":629320,"/size":60,"@id":"AslComputeCrc32"}
 {"/cfg_edges":[],"/instructions":[],"/rva":628576,"/size":124,"@id":"RtlUnicodeStringCatString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":167203,"/size":139,"@id":"__imp_load_CreateRectRgnIndirect"}

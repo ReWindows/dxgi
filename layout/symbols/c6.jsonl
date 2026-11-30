@@ -1,8 +1,8 @@
-{"/rva":305172,"/size":116,"/vaddr":6442756116,"@id":"??$WriteResultString@PEBD@details@wil@@YAPEAEPEAE0PEBDPEAPEBD@Z"}
+{"/rva":305156,"/size":116,"/vaddr":6442756100,"@id":"??$WriteResultString@PEBD@details@wil@@YAPEAEPEAE0PEBDPEAPEBD@Z"}
 {"/rva":103872,"/size":0,"/vaddr":6442554816,"@id":"??1?$CComPtr@UID3D11Device@@@ATL@@QEAA@XZ"}
 {"/rva":736496,"/size":0,"/vaddr":6443187440,"@id":"??_C@_0BI@KFGKGOFP@Failed?5to?5read?5key?5path@"}
 {"/rva":737600,"/size":0,"/vaddr":6443188544,"@id":"??_C@_0CC@MGLCBEGO@Failed?5to?5read?5matching?5text?5bl@"}
-{"/rva":773808,"/size":0,"/vaddr":6443224752,"@id":"??_C@_0CD@IEAEKNMD@AslpFileGetFileKindDetailAttrib@"}
+{"/rva":773840,"/size":0,"/vaddr":6443224784,"@id":"??_C@_0CD@IEAEKNMD@AslpFileGetFileKindDetailAttrib@"}
 {"/rva":737888,"/size":0,"/vaddr":6443188832,"@id":"??_C@_0CD@OCCPIEKO@Failed?5to?5read?5MATCHING_TEXT?5en@"}
 {"/rva":738760,"/size":0,"/vaddr":6443189704,"@id":"??_C@_0P@FDKKLMFD@SdbQueryDataEx@"}
 {"/rva":714416,"/size":0,"/vaddr":6443165360,"@id":"??_R2bad_alloc@std@@8"}

@@ -22,7 +22,7 @@
 {"/rva":838084,"/size":0,"/vaddr":6443289028,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-synch-l1-2-0"}
 {"/rva":851360,"/size":0,"/vaddr":6443302304,"@id":"__hmod__ext_ms_win_ntuser_windowclass_l1_1_0_dll"}
 {"/rva":681760,"/size":0,"/vaddr":6443132704,"@id":"__imp_lstrcmpA"}
-{"/rva":774584,"/size":0,"/vaddr":6443225528,"@id":"__real@4049000000000000"}
+{"/rva":774560,"/size":0,"/vaddr":6443225504,"@id":"__real@4049000000000000"}
 {"/rva":698464,"/size":0,"/vaddr":6443149408,"@id":"__sz_api_ms_win_dx_d3dkmt_l1_1_4_dll"}
 {"/procedure_size":19,"/rva":199032,"/size":19,"/vaddr":6442649976,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$15"}
 {"/procedure_size":34,"/rva":445132,"/size":34,"/vaddr":6442896076,"@id":"`CDXGISwapChain::SetColorSpace'::`2'::SAPIETWHelper::~SAPIETWHelper"}

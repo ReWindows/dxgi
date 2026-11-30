@@ -3,8 +3,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":395916,"/size":241,"@id":"?CheckDxgiDebugDll@@YAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":104224,"/size":477,"@id":"?CheckInterfaceSupport@CDXGIAdapter@@UEAAJAEBU_GUID@@PEAT_LARGE_INTEGER@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":132848,"/size":16,"@id":"?DeviceCompletedHWNDFullscreenTransition@CD3D12Device@@UEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":311028,"/size":56,"@id":"?InternalRelease@?$ComPtr@UIActivationFactory@@@WRL@Microsoft@@IEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":313764,"/size":44,"@id":"?RecordReturn@details@wil@@YAHJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":311012,"/size":56,"@id":"?InternalRelease@?$ComPtr@UIActivationFactory@@@WRL@Microsoft@@IEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":313748,"/size":44,"@id":"?RecordReturn@details@wil@@YAHJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":637432,"/size":1060,"@id":"AslFileAllocAndGetAttributes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":442476,"/size":172,"@id":"McTemplateU0ptqqq_EtwEventWriteTransfer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":570992,"/size":336,"@id":"SdbpGetPathAppraiser"}

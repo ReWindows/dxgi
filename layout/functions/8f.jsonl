@@ -9,5 +9,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":219792,"/size":26,"@id":"?GetMetaData@CDXGIIndirectSwapChain@@UEAAJIPEAXPEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":130552,"/size":43,"@id":"?IsCompositionBinding@CDXGISwapChain@@QEBA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":629700,"/size":196,"@id":"AslDoesFileExistNtPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":181928,"/size":228,"@id":"SdbpGetMergeSdbsDisabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":181932,"/size":228,"@id":"SdbpGetMergeSdbsDisabled"}
 {"/cfg_edges":[],"/instructions":[],"/rva":358468,"/size":12,"@id":"`CSourceBitsExistingDXGISurface::CSourceBitsExistingDXGISurface'::`1'::dtor$0"}

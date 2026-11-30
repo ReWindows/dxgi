@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":302704,"/size":12,"@id":"?<lambda_invoker_cdecl>@<lambda_fee8cea507d2413a58be13acfb66740a>@@CA@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":302688,"/size":12,"@id":"?<lambda_invoker_cdecl>@<lambda_fee8cea507d2413a58be13acfb66740a>@@CA@PEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":186112,"/size":32,"@id":"?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WPI@EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":467376,"/size":328,"@id":"?GetMaximumFrameLatency@CDXGISwapChain@@UEAAJPEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":115664,"/size":36,"@id":"?IsYUVSwapChain@CDXGISwapChain@@QEBA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":115668,"/size":36,"@id":"?IsYUVSwapChain@CDXGISwapChain@@QEBA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":543184,"/size":240,"@id":"?Release@?$CUseCountedObject@VCD3D12Fence@@@@UEAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":165843,"/size":18,"@id":"__imp_load_GetDisplayConfigBufferSizes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":424489,"/size":12,"@id":"`CDXGIFactory::CreateIndirectSwapChainImpl'::`1'::dtor$0"}

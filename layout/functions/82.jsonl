@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":304952,"/size":220,"@id":"??$ReportFailure_Return@$01@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":304936,"/size":220,"@id":"??$ReportFailure_Return@$01@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":36364,"/size":53,"@id":"??1CAtlBaseModule@ATL@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":422528,"/size":64,"@id":"??_E?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@UEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":191104,"/size":32,"@id":"?AddRef@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@WBA@EAAKXZ"}
@@ -13,4 +13,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":491464,"/size":140,"@id":"McTemplateU0ppq_EtwEventWriteTransfer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":196080,"/size":12,"@id":"`CDXGIAdapter::EnumOutputsImpl'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":199372,"/size":50,"@id":"`CDXGISwapChain::HybridInfo::HybridInfo'::`1'::dtor$6"}
-{"/cfg_edges":[],"/instructions":[],"/rva":174256,"/size":128,"@id":"wil_RtlStagingConfig_RecordFeatureUsage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174188,"/size":132,"@id":"wil_RtlStagingConfig_RecordFeatureUsage"}

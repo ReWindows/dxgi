@@ -13,7 +13,7 @@
 {"/rva":18808,"/size":40,"/vaddr":6442469752,"@id":"?RecordHRESULT@@YAJJPEBD@Z"}
 {"/rva":33808,"/size":48,"/vaddr":6442484752,"@id":"?UCReleaseUse@CPublicUseCountWatcher@@UEAAKXZ"}
 {"/rva":615768,"/size":464,"/vaddr":6443066712,"@id":"AslEnvExpandStrings"}
-{"/rva":177852,"/size":40,"/vaddr":6442628796,"@id":"Feature_Servicing_MercuryNewSdbTagsForBackup__private_IsEnabledDeviceUsage"}
+{"/rva":177788,"/size":40,"/vaddr":6442628732,"@id":"Feature_Servicing_MercuryNewSdbTagsForBackup__private_IsEnabledDeviceUsage"}
 {"/procedure_size":63,"/rva":41964,"/size":63,"/vaddr":6442492908,"@id":"NotificationRegistry::NotificationRecord::Notify"}
 {"/rva":682128,"/size":0,"/vaddr":6443133072,"@id":"__imp_CloseThreadpoolWait"}
 {"/rva":682248,"/size":0,"/vaddr":6443133192,"@id":"__imp__o__invalid_parameter_noinfo"}

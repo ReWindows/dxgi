@@ -1,13 +1,13 @@
 {"/rva":527552,"/size":60,"/vaddr":6442978496,"@id":"??0?$CComPtrBase@UID3D12CommandQueue@@@ATL@@IEAA@PEAUID3D12CommandQueue@@@Z"}
 {"/rva":10664,"/size":0,"/vaddr":6442461608,"@id":"??1?$CComPtrBase@UILockOwner@@@ATL@@QEAA@XZ"}
 {"/rva":44476,"/size":0,"/vaddr":6442495420,"@id":"??1FeatureStateManager@details@wil@@QEAA@XZ"}
-{"/rva":773848,"/size":0,"/vaddr":6443224792,"@id":"??_C@_0CN@BPAIAFGD@AslFileMappingGetFileKindDetail@"}
+{"/rva":773752,"/size":0,"/vaddr":6443224696,"@id":"??_C@_0CN@BPAIAFGD@AslFileMappingGetFileKindDetail@"}
 {"/rva":133760,"/size":32,"/vaddr":6442584704,"@id":"?AddRef@CHDRConverter@@UEAAKXZ"}
 {"/rva":62144,"/size":0,"/vaddr":6442513088,"@id":"?CreateInstance@?$CComObject@VCDXGIFactory@@@ATL@@SAJPEAPEAV12@@Z"}
 {"/rva":594256,"/size":432,"/vaddr":6443045200,"@id":"?EnsureRenderResourceForNode@CRenderPassQuad@RenderPassDx12@@AEAAJPEAUID3D12CommandQueue@@PEAPEAUID3D12GraphicsCommandList@@PEAPEAUID3D12DescriptorHeap@@2@Z"}
 {"/rva":370496,"/size":146,"/vaddr":6442821440,"@id":"?FindClosestMatchingMode1@CDXGIOutput@@UEAAJPEBUDXGI_MODE_DESC1@@PEAU2@PEAUIUnknown@@@Z"}
 {"/rva":468816,"/size":296,"/vaddr":6442919760,"@id":"?GetSourceSize@CDXGISwapChain@@UEAAJPEAI0@Z"}
-{"/rva":115808,"/size":0,"/vaddr":6442566752,"@id":"?InvertSwapEffect@@YA?AW4DXGI_SWAP_EFFECT@@W41@@Z"}
+{"/rva":115812,"/size":0,"/vaddr":6442566756,"@id":"?InvertSwapEffect@@YA?AW4DXGI_SWAP_EFFECT@@W41@@Z"}
 {"/rva":615412,"/size":72,"/vaddr":6443066356,"@id":"?RegisterPaperWhiteBrightnessCallback@CPaperWhiteBrightnessListener@@SAJV?$function@$$A6AXXZ@std@@AEAK@Z"}
 {"/rva":190560,"/size":32,"/vaddr":6442641504,"@id":"?ResizeBuffers@CDXGISwapChain@@WKI@EAAJIIIW4DXGI_FORMAT@@I@Z"}
 {"/rva":132992,"/size":16,"/vaddr":6442583936,"@id":"?RotateResourceIdentities@CD3D12Device@@UEAAJPEAUIDXGIResource@@PEBQEAU2@I@Z"}

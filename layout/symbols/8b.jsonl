@@ -1,13 +1,13 @@
 {"/rva":419016,"/size":88,"/vaddr":6442869960,"@id":"??$_Uninitialized_move@PEAUSAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@YAPEAUSAdapterDesc@@QEAU1@0PEAU1@AEAV?$allocator@USAdapterDesc@@@0@@Z"}
 {"/rva":356936,"/size":240,"/vaddr":6442807880,"@id":"??0CETWEvent_IDXGIOutput_GetGammaControl@@QEAA@PEAXPEBUDXGI_GAMMA_CONTROL@@@Z"}
 {"/rva":36432,"/size":0,"/vaddr":6442487376,"@id":"??1?$CComPtr@UID3D11On12ResourceInternal@@@ATL@@QEAA@XZ"}
-{"/rva":767608,"/size":0,"/vaddr":6443218552,"@id":"??_C@_0BI@LPPODAJD@Failed?5to?5open?5dir?5?$FL?$CFx?$FN@"}
+{"/rva":767672,"/size":0,"/vaddr":6443218616,"@id":"??_C@_0BI@LPPODAJD@Failed?5to?5open?5dir?5?$FL?$CFx?$FN@"}
 {"/rva":691232,"/size":0,"/vaddr":6443142176,"@id":"??_C@_0CC@IOHNCFKB@D3DKMTCreateSynchronizationObje@"}
-{"/rva":773936,"/size":0,"/vaddr":6443224880,"@id":"??_C@_0CE@GMBEPIJD@AslpFileLargeEnsureLargeFileMap@"}
-{"/rva":770832,"/size":0,"/vaddr":6443221776,"@id":"??_C@_0DA@JAHKPBMF@AslpFileMakeStringVersionAttrib@"}
+{"/rva":774024,"/size":0,"/vaddr":6443224968,"@id":"??_C@_0CE@GMBEPIJD@AslpFileLargeEnsureLargeFileMap@"}
+{"/rva":770760,"/size":0,"/vaddr":6443221704,"@id":"??_C@_0DA@JAHKPBMF@AslpFileMakeStringVersionAttrib@"}
 {"/rva":729864,"/size":0,"/vaddr":6443180808,"@id":"??_C@_0DO@CABHNGJK@CheckMultiplaneOverlaySupportIn@"}
 {"/rva":131408,"/size":0,"/vaddr":6442582352,"@id":"?AddRef@?$CComObject@VCDXGIAdapter@@@ATL@@UEAAKXZ"}
-{"/rva":115852,"/size":0,"/vaddr":6442566796,"@id":"?DisableBufferConverter@CDXGISwapChain@@AEAAXXZ"}
+{"/rva":115856,"/size":0,"/vaddr":6442566800,"@id":"?DisableBufferConverter@CDXGISwapChain@@AEAAXXZ"}
 {"/rva":189088,"/size":32,"/vaddr":6442640032,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":488896,"/size":792,"/vaddr":6442939840,"@id":"?UpdateDirectScanoutEligibilityInfo@CDXGISwapChain@@IEAAXUtagRECT@@W4DXGI_MODE_ROTATION@@@Z"}
 {"/rva":670832,"/size":0,"/vaddr":6443121776,"@id":"?_entries@?1??_GetEntries@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGIFactory7@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B"}

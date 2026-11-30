@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":122448,"/size":68,"@id":"??0CDestructionNotifier@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":360416,"/size":64,"@id":"??_ECSourceBitsDIBSection@@UEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":131984,"/size":32,"@id":"?AddRef@?$CDXGIIUnknownNotifier@VCDXGISwapChain@@VCDXGIFactory@@@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":175324,"/size":16,"@id":"?RecordJournal@@YAXIPEBD_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":175268,"/size":16,"@id":"?RecordJournal@@YAXIPEBD_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":441992,"/size":136,"@id":"?_Change_array@?$vector@UGpuPreferenceAdapterInfo@@V?$allocator@UGpuPreferenceAdapterInfo@@@std@@@std@@AEAAXQEAUGpuPreferenceAdapterInfo@@_K1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":649724,"/size":152,"@id":"RtlDownlevelGetNtSystemRoot"}
 {"/cfg_edges":[],"/instructions":[],"/rva":163144,"/size":180,"@id":"__security_init_cookie"}

@@ -16,5 +16,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":168229,"/size":139,"@id":"__imp_load_GetLayeredWindowAttributes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":169271,"/size":18,"@id":"__imp_load_UnregisterHotKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":164740,"/size":112,"@id":"_vsnprintf_s"}
-{"/cfg_edges":[],"/instructions":[],"/rva":313415,"/size":12,"@id":"`wil::details_abi::FeatureStateData::ProcessShutdown'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":313399,"/size":12,"@id":"`wil::details_abi::FeatureStateData::ProcessShutdown'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4608,"/size":12,"@id":"wil::details::`dynamic initializer for 'g_processLocalData''"}

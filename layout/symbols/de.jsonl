@@ -5,8 +5,8 @@
 {"/rva":727664,"/size":0,"/vaddr":6443178608,"@id":"??_C@_1M@PPPPCDEP@?$AAA?$AAP?$AAP?$AAI?$AAD@"}
 {"/rva":56412,"/size":268,"/vaddr":6442507356,"@id":"?GetCachedVariantState@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_BufferUpgrades@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
 {"/rva":379168,"/size":320,"/vaddr":6442830112,"@id":"?GetGammaControl@CDXGIOutput@@UEAAJPEAUDXGI_GAMMA_CONTROL@@@Z"}
-{"/rva":311028,"/size":0,"/vaddr":6442761972,"@id":"?InternalRelease@?$ComPtr@UICompositorController@Core@Composition@UI@Windows@@@WRL@Microsoft@@IEAAKXZ"}
-{"/rva":312200,"/size":80,"/vaddr":6442763144,"@id":"?LogStringPrintf@details@wil@@YAPEAGPEAGPEBG1ZZ"}
+{"/rva":311012,"/size":0,"/vaddr":6442761956,"@id":"?InternalRelease@?$ComPtr@UICompositorController@Core@Composition@UI@Windows@@@WRL@Microsoft@@IEAAKXZ"}
+{"/rva":312184,"/size":80,"/vaddr":6442763128,"@id":"?LogStringPrintf@details@wil@@YAPEAGPEAGPEBG1ZZ"}
 {"/rva":525820,"/size":1044,"/vaddr":6442976764,"@id":"?ReparentOutputs@@YAXPEAUSAdapterDesc@@0@Z"}
 {"/rva":694912,"/size":0,"/vaddr":6443145856,"@id":"GUID_KMT_HANDLE"}
 {"/rva":700176,"/size":0,"/vaddr":6443151120,"@id":"IDXGIAdapter_CheckInterfaceSupport_Stop"}

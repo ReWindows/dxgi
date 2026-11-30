@@ -18,7 +18,7 @@
 {"/rva":675536,"/size":0,"/vaddr":6443126480,"@id":"?_entries@?1??_GetEntries@CDXGIIndirectSwapChain@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B"}
 {"/rva":41392,"/size":104,"/vaddr":6442492336,"@id":"?push_back@heap_buffer@details_abi@wil@@QEAA_NPEBX_K@Z"}
 {"/rva":493580,"/size":144,"/vaddr":6442944524,"@id":"McTemplateU0puPR1_EtwEventWriteTransfer"}
-{"/rva":182652,"/size":316,"/vaddr":6442633596,"@id":"SdbpCheckUptoStringVersion"}
+{"/rva":182656,"/size":316,"/vaddr":6442633600,"@id":"SdbpCheckUptoStringVersion"}
 {"/rva":694808,"/size":0,"/vaddr":6443145752,"@id":"_GUID_9b7e4c8f_342c_4106_a19f_4f2704f689f0"}
 {"/rva":898024,"/size":0,"/vaddr":6443348968,"@id":"__imp_RemovePropW"}
 {"/procedure_size":12,"/rva":193648,"/size":12,"/vaddr":6442644592,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIAdapter4>::SetPrivateDataHelper'::`1'::dtor$1"}

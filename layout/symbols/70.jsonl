@@ -15,7 +15,7 @@
 {"/rva":592080,"/size":288,"/vaddr":6443043024,"@id":"?Create3DLutResource@CShaderResourceBuilderDx12@RenderPassDx12@@AEAAJI@Z"}
 {"/rva":154320,"/size":0,"/vaddr":6442605264,"@id":"?CreateSwapChain_SDK_MSG@@YAXPEAVCDXGIFactory@@W4DXGI_Message_Id@@PEBUDXGI_SWAP_CHAIN_DESC_INTERNAL@@@Z"}
 {"/rva":371152,"/size":156,"/vaddr":6442822096,"@id":"?FindClosestMatchingModeFromDesktop@CDXGIOutput@@UEAAJPEBUDXGI_MODE_DESC1@@PEAU2@PEAUIUnknown@@@Z"}
-{"/rva":308992,"/size":68,"/vaddr":6442759936,"@id":"?GetCurrentModuleName@details@wil@@YAPEBDXZ"}
+{"/rva":308976,"/size":68,"/vaddr":6442759920,"@id":"?GetCurrentModuleName@details@wil@@YAPEBDXZ"}
 {"/rva":382128,"/size":272,"/vaddr":6442833072,"@id":"?GetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGIOutputDuplication@@@@UEAAJAEBU_GUID@@PEAIPEAX@Z"}
 {"/rva":110520,"/size":0,"/vaddr":6442561464,"@id":"?InitDirectFlip@CDXGISwapChain@@IEAAXXZ"}
 {"/rva":132656,"/size":32,"/vaddr":6442583600,"@id":"?_GetEntries@?$CDXGIUseCountedDeviceSubObjectImpl@UIDXGIIndirectSwapChain@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ"}

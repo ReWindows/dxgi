@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":90784,"/size":664,"@id":"??$_Emplace_reallocate@AEBUSOutputDesc@@@?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@QEAAPEAUSOutputDesc@@QEAU2@AEBU2@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":56412,"/size":268,"@id":"?GetCachedVariantState@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_BufferUpgrades@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":379168,"/size":320,"@id":"?GetGammaControl@CDXGIOutput@@UEAAJPEAUDXGI_GAMMA_CONTROL@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":312200,"/size":80,"@id":"?LogStringPrintf@details@wil@@YAPEAGPEAGPEBG1ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":312184,"/size":80,"@id":"?LogStringPrintf@details@wil@@YAPEAGPEAGPEBG1ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":525820,"/size":1044,"@id":"?ReparentOutputs@@YAXPEAUSAdapterDesc@@0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":491332,"/size":132,"@id":"McTemplateU0ppp_EtwEventWriteTransfer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":168638,"/size":18,"@id":"__imp_load_GetDesktopWindow"}

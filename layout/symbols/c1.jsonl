@@ -11,7 +11,7 @@
 {"/rva":487332,"/size":196,"/vaddr":6442938276,"@id":"?StringCbCatA@@YAJPEAD_KPEBD@Z"}
 {"/rva":28640,"/size":0,"/vaddr":6442479584,"@id":"?WilApiImpl_GetFeatureVariant@details@wil@@YAIIW4FEATURE_CHANGE_TIME@@PEAIPEAH2@Z"}
 {"/procedure_size":54,"/rva":106044,"/size":54,"/vaddr":6442556988,"@id":"CDXGIOutput::IsMPOAllowed"}
-{"/procedure_size":68,"/rva":115264,"/size":68,"/vaddr":6442566208,"@id":"CDXGISwapChain::IsIndirectDisplay"}
+{"/procedure_size":68,"/rva":115268,"/size":68,"/vaddr":6442566212,"@id":"CDXGISwapChain::IsIndirectDisplay"}
 {"/rva":216992,"/size":2256,"/vaddr":6442667936,"@id":"DXGIReportAdapterConfiguration"}
 {"/procedure_size":149,"/rva":469112,"/size":149,"/vaddr":6442920056,"@id":"GetSwapChainFromHwnd"}
 {"/rva":491192,"/size":140,"/vaddr":6442942136,"@id":"McTemplateU0ppF6_EtwEventWriteTransfer"}

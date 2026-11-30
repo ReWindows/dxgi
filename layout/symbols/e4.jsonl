@@ -5,7 +5,7 @@
 {"/rva":320040,"/size":0,"/vaddr":6442770984,"@id":"??4?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAB@@@V?$Valid@$0IHKAAAI@@@V?$Valid@$0IIHKAAAF@@@V?$Valid@$0IIHGABHM@@@V?$Valid@$0IIHLAAAC@@@V?$Valid@$0IIHKAACC@@@V?$Valid@$0IIHGAIGK@@@V?$Valid@$0IIHGAIHK@@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@@@VDXGIContractHrBase@@@@QEAA?AV0@J@Z"}
 {"/rva":669776,"/size":0,"/vaddr":6443120720,"@id":"??_7bad_alloc@std@@6B@"}
 {"/rva":689760,"/size":0,"/vaddr":6443140704,"@id":"??_C@_0BE@ILNEDMHP@D3DKMTSubmitCommand@"}
-{"/rva":706264,"/size":0,"/vaddr":6443157208,"@id":"??_C@_0BE@NPPFHNHD@AslPathToSystemPath@"}
+{"/rva":706224,"/size":0,"/vaddr":6443157168,"@id":"??_C@_0BE@NPPFHNHD@AslPathToSystemPath@"}
 {"/rva":743560,"/size":0,"/vaddr":6443194504,"@id":"??_C@_0BG@FJABMDMA@SDB?5is?5not?5compressed@"}
 {"/rva":730784,"/size":0,"/vaddr":6443181728,"@id":"??_C@_0JJ@KMDAEFOI@DXGI_SWAP_CHAIN_DESC?3?3BufferDes@"}
 {"/rva":689560,"/size":0,"/vaddr":6443140504,"@id":"??_C@_0O@IDGMJKKG@D3DKMTPresent@"}
@@ -15,7 +15,7 @@
 {"/rva":191552,"/size":32,"/vaddr":6442642496,"@id":"?Release@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@WBA@EAAKXZ"}
 {"/rva":411112,"/size":144,"/vaddr":6442862056,"@id":"?WindowedSwapEffectUpgradeWriteApplicableFlag@CModule@@QEAAXXZ"}
 {"/rva":490716,"/size":72,"/vaddr":6442941660,"@id":"?__private_GetVariant@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_CrossAdapterScanOut@@@details@wil@@QEAA?AW4Variant_DXGI_CrossAdapterScanOut@@W4VariantReportingKind@3@_N@Z"}
-{"/procedure_size":73,"/rva":35400,"/size":73,"/vaddr":6442486344,"@id":"ATL::CAtlComModule::~CAtlComModule"}
+{"/procedure_size":73,"/rva":35396,"/size":73,"/vaddr":6442486340,"@id":"ATL::CAtlComModule::~CAtlComModule"}
 {"/procedure_size":404,"/rva":69376,"/size":404,"/vaddr":6442520320,"@id":"ATL::CComObject<CDXGIOutput>::CreateInstance"}
 {"/procedure_size":37,"/rva":11200,"/size":37,"/vaddr":6442462144,"@id":"CDXGIFactory::CheckFeatureSupport"}
 {"/procedure_size":733,"/rva":78800,"/size":733,"/vaddr":6442529744,"@id":"CModule::CModule"}

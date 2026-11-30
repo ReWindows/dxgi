@@ -6,4 +6,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":6760,"/size":160,"@id":"?Unsubscribe@SubscriptionList@details_abi@wil@@QEAAXAEAVsrwlock@3@PEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":387076,"/size":447,"@id":"?WaitForLinkConfigDone@CDXGIOutput@@QEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":412808,"/size":40,"@id":"`std::vector<CDXGIFactory *,std::allocator<CDXGIFactory *> >::_Reallocate_exactly'::`1'::catch$7"}
-{"/cfg_edges":[],"/instructions":[],"/rva":174384,"/size":120,"@id":"wil_StagingConfig_LogStagedFeatureUsage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174320,"/size":120,"@id":"wil_StagingConfig_LogStagedFeatureUsage"}

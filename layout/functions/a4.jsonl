@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":386192,"/size":144,"@id":"?SetStretchSupported@CDXGIOutput@@QEBAX_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":412220,"/size":88,"@id":"?_Insert_new_node_before@?$_Hash@V?$_Umap_traits@PEAUHWND__@@UDCompositionInfo@CLazyModule@@V?$_Uhash_compare@PEAUHWND__@@U?$hash@PEAUHWND__@@@std@@U?$equal_to@PEAUHWND__@@@3@@std@@V?$allocator@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@@5@$0A@@std@@@std@@IEAAPEAU?$_List_node@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@PEAX@2@_KQEAU32@1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":539470,"/size":12,"@id":"`CD3D12Device::InitCommandList'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":177602,"/size":12,"@id":"`CD3D12Device::OpenSharedResource1Extended'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":177538,"/size":12,"@id":"`CD3D12Device::OpenSharedResource1Extended'::`1'::dtor$3"}
 {"/cfg_edges":[],"/instructions":[],"/rva":453548,"/size":12,"@id":"`CDXGISwapChain::CreateHybridFSSurfaces'::`1'::dtor$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":396569,"/size":12,"@id":"`CLazyModule::DCompositionInfo::ConfigureRelativeSize'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":405634,"/size":12,"@id":"`CModule::SDKLoadLibraryW'::`1'::dtor$0"}

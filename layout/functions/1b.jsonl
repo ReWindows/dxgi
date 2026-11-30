@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":355364,"/size":96,"@id":"??0?$CCloserDMF@$0A@@@QEAA@AEBVCDXGIModeDesc@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":306320,"/size":36,"@id":"??1?$unique_ptr@V?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@Uprocess_heap_deleter@3@@wistd@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":306304,"/size":36,"@id":"??1?$unique_ptr@V?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@Uprocess_heap_deleter@3@@wistd@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":133104,"/size":16,"@id":"?DoNothingWnfCallbackFn@WNFHelper@@YAJU_WNF_STATE_NAME@@KPEAU_WNF_TYPE_ID@@PEAXPEBXK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":133264,"/size":32,"@id":"?GetLUID@CD3D12Device@@UEAA?AU_LUID@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":107184,"/size":52,"@id":"?InternalGetAdapterDesc@CDXGIBaseAdapter@@QEAAAEBUSAdapterDesc@@XZ"}

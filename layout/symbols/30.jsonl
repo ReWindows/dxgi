@@ -24,5 +24,5 @@
 {"/procedure_size":12,"/rva":191834,"/size":12,"/vaddr":6442642778,"@id":"`CDXGISwapChain::BindToDwm'::`1'::dtor$2"}
 {"/procedure_size":39,"/rva":200639,"/size":39,"/vaddr":6442651583,"@id":"`CDXGISwapChain::CreateFullscreenObjects'::`1'::dtor$2"}
 {"/procedure_size":12,"/rva":615339,"/size":12,"/vaddr":6443066283,"@id":"`CPaperWhiteBrightnessListener::RegisterCallback'::`1'::dtor$0"}
-{"/procedure_size":45,"/rva":35296,"/size":45,"/vaddr":6442486240,"@id":"wil::details::WilApi_RecordFeatureUsage"}
-{"/rva":175636,"/size":244,"/vaddr":6442626580,"@id":"wil_details_FeatureReporting_IncrementOpportunityInCache"}
+{"/procedure_size":42,"/rva":35296,"/size":42,"/vaddr":6442486240,"@id":"wil::details::WilApi_RecordFeatureUsage"}
+{"/rva":175580,"/size":244,"/vaddr":6442626524,"@id":"wil_details_FeatureReporting_IncrementOpportunityInCache"}

@@ -11,7 +11,7 @@
 {"/rva":742816,"/size":0,"/vaddr":6443193760,"@id":"??_C@_0EA@EKDDGMOF@No?5return?5context?5was?5supplied?5@"}
 {"/rva":447732,"/size":107,"/vaddr":6442898676,"@id":"?AddUseBuffer@CDXGISwapChain@@KAXPEAUIUnknown@@@Z"}
 {"/rva":368152,"/size":327,"/vaddr":6442819096,"@id":"?CopySrcToStagingSurface@@YAPEAVCSourceBits@@PEAUIDXGIDeviceInternal3@@PEAUIDXGIResource@@PEAUDXGI_SURFACE_DESC@@IPEBUSUBRESOURCE_BLT_MAP@@W4DXGI_MODE_ROTATION@@@Z"}
-{"/rva":308340,"/size":44,"/vaddr":6442759284,"@id":"?Destroy@SemaphoreValue@details_abi@wil@@QEAAXXZ"}
+{"/rva":308324,"/size":44,"/vaddr":6442759268,"@id":"?Destroy@SemaphoreValue@details_abi@wil@@QEAAXXZ"}
 {"/rva":334064,"/size":148,"/vaddr":6442785008,"@id":"?Release@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@UEAAKXZ"}
 {"/rva":191520,"/size":32,"/vaddr":6442642464,"@id":"?Release@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@W7EAAKXZ"}
 {"/rva":486948,"/size":384,"/vaddr":6442937892,"@id":"?ShowNotification@CDXGISwapChain@@AEAAXK@Z"}

@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":580004,"/size":76,"@id":"??1CHDRConverter@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":395780,"/size":68,"@id":"?Attach@?$ComPtr@UIDCompositionTarget@@@WRL@Microsoft@@QEAAXPEAUIDCompositionTarget@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":25488,"/size":48,"@id":"?GetBackBufferImplicitRotationCount@CDXGISwapChainDWMLegacy@@UEAAIXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":309940,"/size":100,"@id":"?GetLocal@?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@wil@@QEAAPEAPEAVThreadFailureCallbackHolder@details@3@_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":309924,"/size":100,"@id":"?GetLocal@?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@wil@@QEAAPEAPEAVThreadFailureCallbackHolder@details@3@_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":19296,"/size":288,"@id":"?GetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter4@@@@UEAAJAEBU_GUID@@PEAIPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":212112,"/size":12,"@id":"?GetPrivateData@CDXGISwapChain@@UEAAJAEBU_GUID@@PEAIPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":190592,"/size":32,"@id":"?ResizeTarget@CDXGISwapChain@@WKI@EAAJPEBUDXGI_MODE_DESC@@@Z"}

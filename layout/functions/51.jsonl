@@ -6,5 +6,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":565304,"/size":96,"@id":"SdbGetFirstChild"}
 {"/cfg_edges":[],"/instructions":[],"/rva":168939,"/size":139,"@id":"__imp_load_OpenClipboard"}
 {"/cfg_edges":[],"/instructions":[],"/rva":164170,"/size":12,"@id":"_cexit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":177590,"/size":12,"@id":"`CD3D12Device::OpenSharedResource1Extended'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":177526,"/size":12,"@id":"`CD3D12Device::OpenSharedResource1Extended'::`1'::dtor$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":377846,"/size":43,"@id":"`CDXGIOutput::GetDisplaySurfaceDataForDIB'::`1'::catch$10"}

@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":353416,"/size":352,"@id":"??$_Pop_heap_hole_by_index@PEAUCDXGIEnumeratedMode@@U1@U?$less@VCDXGIModeDesc@@@std@@@std@@YAXPEAUCDXGIEnumeratedMode@@_J1$$QEAU1@U?$less@VCDXGIModeDesc@@@0@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":579052,"/size":440,"@id":"??$make_wnf_subscription_state@UAUTOHDR_STRENGTH_WNF@@@details@wil@@YAJAEBU_WNF_STATE_NAME@@$$QEAV?$function@$$A6AXAEBUAUTOHDR_STRENGTH_WNF@@@Z@wistd@@KPEAPEAU?$wnf_subscription_state@UAUTOHDR_STRENGTH_WNF@@@01@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":33380,"/size":54,"@id":"?Cleanup@CRegistryWatcher@@AEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35552,"/size":48,"@id":"?Close@SafeHANDLE@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35548,"/size":48,"@id":"?Close@SafeHANDLE@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":509772,"/size":501,"@id":"?EnsureTextureTableSize@CDXGIIndirectSwapChain@@AEAAJI_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":511024,"/size":192,"@id":"?GetDeviceRemovedReason@CDXGILightweightDevice@@UEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10080,"/size":144,"@id":"?GetLogicalSurfaceHandle@CDXGISwapChain@@UEAAJPEA_K@Z"}

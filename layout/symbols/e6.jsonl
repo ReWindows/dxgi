@@ -9,7 +9,7 @@
 {"/rva":737264,"/size":0,"/vaddr":6443188208,"@id":"??_C@_0CC@POBNGMOF@Failed?5to?5read?5MATCHING_REG?5ent@"}
 {"/rva":699512,"/size":0,"/vaddr":6443150456,"@id":"??_C@_0DC@CHMIAILF@RtlRegisterFeatureConfiguration@"}
 {"/rva":706000,"/size":0,"/vaddr":6443156944,"@id":"??_C@_0FA@EMMEPIHG@onecoreuap?2windows?2directx?2dxg?2@"}
-{"/rva":306960,"/size":0,"/vaddr":6442757904,"@id":"??_Ebad_alloc@std@@UEAAPEAXI@Z"}
+{"/rva":306944,"/size":0,"/vaddr":6442757888,"@id":"??_Ebad_alloc@std@@UEAAPEAXI@Z"}
 {"/rva":152036,"/size":0,"/vaddr":6442602980,"@id":"?CreateDriverCompatiblePrimary@CDXGISwapChain@@IEAAPEAUIDXGIResource@@PEAVCDXGIOutput@@PEBUCDXGIEnumeratedMode@@IIAEAUBACK_BUFFER_DESC@@AEAVCDDI_PRIMARY_DESC@@PEBI@Z"}
 {"/rva":424208,"/size":281,"/vaddr":6442875152,"@id":"?CreateIndirectSwapChainImpl@CDXGIFactory@@AEAAJPEAUIDXGIDevice@@AEBUTConstructorArgs@CDXGIIndirectSwapChain@@PEAPEAV4@@Z"}
 {"/rva":328908,"/size":176,"/vaddr":6442779852,"@id":"?DxSecurityAttributesRelease@@YAXPEAU_DX_SECURITY_ATTRIBUTES@@@Z"}

@@ -1,11 +1,11 @@
 {"/rva":57600,"/size":0,"/vaddr":6442508544,"@id":"??$_Allocate@$0BA@U_Default_allocate_traits@std@@$0A@@std@@YAPEAX_K@Z"}
 {"/rva":589052,"/size":0,"/vaddr":6443039996,"@id":"??$_Resize_reallocate@U_Value_init_tag@std@@@?$vector@V?$CComPtr@UID3D12GraphicsCommandList@@@ATL@@V?$allocator@V?$CComPtr@UID3D12GraphicsCommandList@@@ATL@@@std@@@std@@AEAAX_KAEBU_Value_init_tag@1@@Z"}
 {"/rva":210426,"/size":46,"/vaddr":6442661370,"@id":"??1CDxgiEtwProfilePair@@QEAA@XZ"}
-{"/rva":772048,"/size":0,"/vaddr":6443222992,"@id":"??_C@_0BL@DJFBCJDP@AslpFileQueryVersionString@"}
+{"/rva":772152,"/size":0,"/vaddr":6443223096,"@id":"??_C@_0BL@DJFBCJDP@AslpFileQueryVersionString@"}
 {"/rva":690664,"/size":0,"/vaddr":6443141608,"@id":"??_C@_0BM@CEEDHKI@D3DKMTFreeGpuVirtualAddress@"}
 {"/rva":765960,"/size":0,"/vaddr":6443216904,"@id":"??_C@_0BO@LFCDCAJH@RtlStringCchCopyW?5failed?5?$FL?$CFx?$FN@"}
 {"/rva":704968,"/size":0,"/vaddr":6443155912,"@id":"??_C@_0CB@FKBBCIKN@Failed?5to?5allocate?5partial?5info@"}
-{"/rva":771672,"/size":0,"/vaddr":6443222616,"@id":"??_C@_0CC@NIKDGGIJ@AslpFileVerQueryBlock?5failed?5?$FL?$CF@"}
+{"/rva":771568,"/size":0,"/vaddr":6443222512,"@id":"??_C@_0CC@NIKDGGIJ@AslpFileVerQueryBlock?5failed?5?$FL?$CF@"}
 {"/rva":692032,"/size":0,"/vaddr":6443142976,"@id":"??_C@_0CK@EBHOAPLC@D3DKMTWaitForSynchronizationObj@"}
 {"/rva":735408,"/size":0,"/vaddr":6443186352,"@id":"??_C@_0EA@NDEIOECD@AslEnvGetProcessWowInfo?5failed?5@"}
 {"/rva":600612,"/size":232,"/vaddr":6443051556,"@id":"?Initialize@WaitableFence@RenderPassDx12@@QEAAJPEAUID3D12Device4@@@Z"}
@@ -34,4 +34,4 @@
 {"/procedure_size":12,"/rva":335264,"/size":12,"/vaddr":6442786208,"@id":"`CDXGIAdapter::SetOrdinalAndTakeRef'::`1'::dtor$1"}
 {"/procedure_size":12,"/rva":410785,"/size":12,"/vaddr":6442861729,"@id":"`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$5"}
 {"/procedure_size":40,"/rva":504600,"/size":40,"/vaddr":6442955544,"@id":"`std::vector<IDXGIResource *,std::allocator<IDXGIResource *> >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$11"}
-{"/rva":178800,"/size":132,"/vaddr":6442629744,"@id":"wil_details_FeatureReporting_ReportUsageToService"}
+{"/rva":178736,"/size":132,"/vaddr":6442629680,"@id":"wil_details_FeatureReporting_ReportUsageToService"}

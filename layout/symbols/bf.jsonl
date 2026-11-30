@@ -7,7 +7,7 @@
 {"/rva":739408,"/size":0,"/vaddr":6443190352,"@id":"??_C@_0EI@COOFDAJ@Offset?5and?5region?5size?5add?5up?5t@"}
 {"/rva":700848,"/size":0,"/vaddr":6443151792,"@id":"??_C@_0FN@JFONKPHL@Unexpected?5failure?5during?5Query@"}
 {"/rva":742688,"/size":0,"/vaddr":6443193632,"@id":"??_C@_0M@CDOJHNDI@Invalid?5pdb@"}
-{"/rva":308320,"/size":20,"/vaddr":6442759264,"@id":"?DebugBreak@details@wil@@YAXXZ"}
+{"/rva":308304,"/size":20,"/vaddr":6442759248,"@id":"?DebugBreak@details@wil@@YAXXZ"}
 {"/rva":51956,"/size":208,"/vaddr":6442502900,"@id":"?EnsureStateData@FeatureStateManager@details@wil@@AEAA_NXZ"}
 {"/rva":187824,"/size":32,"/vaddr":6442638768,"@id":"?GetDevice@CDXGISwapChain@@WKI@EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":40316,"/size":60,"/vaddr":6442491260,"@id":"?IsMultiSession0@@YAHXZ"}
@@ -17,7 +17,7 @@
 {"/rva":144220,"/size":0,"/vaddr":6442595164,"@id":"?ScenarioResizeBuffers@CDXGISwapChain@@IEAAJIPEBIPEBQEAUIUnknown@@@Z"}
 {"/rva":604608,"/size":124,"/vaddr":6443055552,"@id":"?end@?$vector@_NV?$allocator@_N@std@@@std@@QEAA?AV?$_Vb_iterator@U?$_Wrap_alloc@V?$allocator@I@std@@@std@@@2@XZ"}
 {"/procedure_size":670,"/rva":68688,"/size":670,"/vaddr":6442519632,"@id":"CDXGIAdapter::EnumOutputsImpl"}
-{"/procedure_size":63,"/rva":115736,"/size":63,"/vaddr":6442566680,"@id":"CDXGISwapChain::DestroyWindowedProxy"}
+{"/procedure_size":63,"/rva":115740,"/size":63,"/vaddr":6442566684,"@id":"CDXGISwapChain::DestroyWindowedProxy"}
 {"/procedure_size":300,"/rva":59600,"/size":300,"/vaddr":6442510544,"@id":"CTelemetryThrottler<2>::IsEnabled"}
 {"/procedure_size":178,"/rva":32396,"/size":178,"/vaddr":6442483340,"@id":"GameConfigStore::GameConfigStore"}
 {"/rva":724704,"/size":0,"/vaddr":6443175648,"@id":"IDXGISwapChain_GetContainingOutput_Stop"}

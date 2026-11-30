@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":57956,"/size":99,"@id":"??0CAtlWinModule@ATL@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":78800,"/size":733,"@id":"??0CModule@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":34912,"/size":47,"@id":"??1CETWEvent_IDXGIFactory_CreateSoftwareAdapter@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":115700,"/size":30,"@id":"?DestroyFullscreenProxy@CDXGISwapChain@@IEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":115704,"/size":30,"@id":"?DestroyFullscreenProxy@CDXGISwapChain@@IEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":157528,"/size":200,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_VailMPO@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":324080,"/size":432,"@id":"?GetFramePointerShape@CDXGIOutputDuplication@@UEAAJIPEAXPEAIPEAUDXGI_OUTDUPL_POINTER_SHAPE_INFO@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":400800,"/size":112,"@id":"?GetMarshalSizeMax@FtmBase@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAXK1KPEAK@Z"}

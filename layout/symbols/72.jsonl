@@ -14,8 +14,8 @@
 {"/rva":422592,"/size":96,"/vaddr":6442873536,"@id":"?AddRef@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@UEAAKXZ"}
 {"/rva":394976,"/size":0,"/vaddr":6442845920,"@id":"?ApplyCompatResolutionQuirking@@YAXPEAI0@Z"}
 {"/rva":328404,"/size":56,"/vaddr":6442779348,"@id":"?DestroyMutex@CDXGIMutexInSeparateThread@@QEAAXXZ"}
-{"/rva":308544,"/size":96,"/vaddr":6442759488,"@id":"?FormatNtStatusMsg@details@wil@@YAXJPEAGK@Z"}
-{"/rva":311028,"/size":0,"/vaddr":6442761972,"@id":"?InternalRelease@?$ComPtr@UIVisual2@Composition@UI@Windows@@@WRL@Microsoft@@IEAAKXZ"}
+{"/rva":308528,"/size":96,"/vaddr":6442759472,"@id":"?FormatNtStatusMsg@details@wil@@YAXJPEAGK@Z"}
+{"/rva":311012,"/size":0,"/vaddr":6442761956,"@id":"?InternalRelease@?$ComPtr@UIVisual2@Composition@UI@Windows@@@WRL@Microsoft@@IEAAKXZ"}
 {"/rva":132320,"/size":32,"/vaddr":6442583264,"@id":"?_GetEntries@CDXGISwapChain@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ"}
 {"/rva":604564,"/size":44,"/vaddr":6443055508,"@id":"?clear@?$vector@V?$CComPtr@UID3D12Resource@@@ATL@@V?$allocator@V?$CComPtr@UID3D12Resource@@@ATL@@@std@@@std@@QEAAXXZ"}
 {"/rva":860720,"/size":0,"/vaddr":6443311664,"@id":"?g_IsRemoteCachedResult@@3_JC"}

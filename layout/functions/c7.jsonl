@@ -7,7 +7,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":156324,"/size":337,"@id":"?Init@AdapterEnumModuleData@@QEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":61616,"/size":517,"@id":"?InitBufferUpgradeEligibility@CModule@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":132176,"/size":32,"@id":"?Lock@CAtlModule@ATL@@UEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":311328,"/size":872,"@id":"?LogFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@2@AEBUResultStatus@12@PEBG_NPEAG_KPEAD7PEAUFailureInfo@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":311312,"/size":872,"@id":"?LogFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@2@AEBUResultStatus@12@PEBG_NPEAG_KPEAD7PEAUFailureInfo@2@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":45716,"/size":91,"@id":"?Release@?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":133504,"/size":16,"@id":"?ReleaseResource@CD3D12Device@@UEAAXPEAUIDXGIResource@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":616796,"/size":240,"@id":"AslEnvGetProcessWowInfo"}

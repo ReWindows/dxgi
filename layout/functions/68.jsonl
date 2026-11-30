@@ -6,12 +6,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":132464,"/size":32,"@id":"?GetDFlipOutput@CDXGISwapChain@@UEAAPEAUIDXGIOutput@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":214304,"/size":38,"@id":"?GetFrameStatistics@CDXGISwapChain@@UEAAJPEAUDXGI_FRAME_STATISTICS@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":436292,"/size":284,"@id":"?Init@CDXGISurfaceDIBSection@@QEAAJII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":116608,"/size":240,"@id":"?QueueBackgroundUsageReporting@EnabledStateManager@details@wil@@QEAAXIPEAUwil_details_FeatureReportingCache@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":116612,"/size":240,"@id":"?QueueBackgroundUsageReporting@EnabledStateManager@details@wil@@QEAAXIPEAUwil_details_FeatureReportingCache@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":43388,"/size":76,"@id":"?RegisterEvent@NotificationRegistry@@QEAAJPEAX_NPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8496,"/size":101,"@id":"?UnregisterOcclusionStatus@CDXGIFactory@@UEAAXK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":621164,"/size":1488,"@id":"AslPathWildcardFindFirst"}
 {"/cfg_edges":[],"/instructions":[],"/rva":649876,"/size":416,"@id":"AslpFileLargeEnsureLargeFileMapping"}
-{"/cfg_edges":[],"/instructions":[],"/rva":179896,"/size":308,"@id":"SdbGetMergeStubPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":179900,"/size":308,"@id":"SdbGetMergeStubPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":386048,"/size":12,"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIFactory7>::SetPrivateDataHelper'::`1'::dtor$3"}
 {"/cfg_edges":[],"/instructions":[],"/rva":454679,"/size":12,"@id":"`CDXGISwapChain::CreateProxyFlipHelper'::`1'::dtor$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":199614,"/size":30,"@id":"`CLazyModule::InsertSwapChain'::`1'::catch$13"}
