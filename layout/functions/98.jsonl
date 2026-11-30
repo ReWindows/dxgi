@@ -1,20 +1,20 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":317472,"/size":112,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0MAAAAAAN@@@V?$Valid@$0MAAAACLG@@@V?$Valid@$0MAAAAABH@@@V?$Valid@$0MAAAAAKL@@@V?$Valid@$0MAAAAACC@@@V?$Valid@$0MAAAAALL@@@V?$Valid@$0IAAAAACF@@@V?$Valid@$0MAAAAHBI@@@V?$Valid@$0MABOADED@@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@@@@@YAII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":357528,"/size":168,"@id":"??1CDXGIOutputDuplication@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":132352,"/size":16,"@id":"?GetSharedHandleInternal@CD3D12Resource@@UEAAPEAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":172956,"/size":132,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_WindowedSwapEffectUpgradeToggle@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":129696,"/size":60,"@id":"?_Tidy@?$vector@UDISPLAYCONFIG_MODE_INFO@@V?$allocator@UDISPLAYCONFIG_MODE_INFO@@@std@@@std@@AEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":196608,"/size":12,"@id":"ATL::`dynamic atexit destructor for '_AtlComModule''"}
-{"/cfg_edges":[],"/instructions":[],"/rva":638564,"/size":214,"@id":"AslpFileGetChecksum"}
-{"/cfg_edges":[],"/instructions":[],"/rva":492604,"/size":116,"@id":"McTemplateU0pt_EtwEventWriteTransfer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":574596,"/size":160,"@id":"SdbReadQWORDTag"}
-{"/cfg_edges":[],"/instructions":[],"/rva":574992,"/size":376,"@id":"SdbpGetStringTableItemFromStringRef"}
-{"/cfg_edges":[],"/instructions":[],"/rva":164256,"/size":139,"@id":"__imp_load_DCompositionCreateSurfaceHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":165585,"/size":139,"@id":"__imp_load_GetDeviceCaps"}
-{"/cfg_edges":[],"/instructions":[],"/rva":160808,"/size":80,"@id":"__scrt_initialize_crt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":424541,"/size":54,"@id":"`CDXGIFactory::CreateOutputFromHandle'::`1'::catch$9"}
-{"/cfg_edges":[],"/instructions":[],"/rva":436909,"/size":12,"@id":"`CDXGIFactory::OnAltEnter'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":334736,"/size":12,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIOutput6>::SetPrivateDataHelper'::`1'::dtor$3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":368490,"/size":12,"@id":"`CDXGIOutput::DuplicateOutputInternal'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":391848,"/size":16,"@id":"`CLazyModule::DCompositionInfo::DCompositionInfo'::`1'::dtor$8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":194424,"/size":12,"@id":"`CMTUseCountedObject<CDXGISwapChainDWMClass<CDXGISwapChainDWMLegacy> >::CMTUseCountedObject<CDXGISwapChainDWMClass<CDXGISwapChainDWMLegacy> >'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":468637,"/size":39,"@id":"`GetSwapChainFromHwnd'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":318880,"/size":112,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0MAAAAAAN@@@V?$Valid@$0MAAAACLG@@@V?$Valid@$0MAAAAABH@@@V?$Valid@$0MAAAAAKL@@@V?$Valid@$0MAAAAACC@@@V?$Valid@$0MAAAAALL@@@V?$Valid@$0IAAAAACF@@@V?$Valid@$0MAAAAHBI@@@V?$Valid@$0MABOADED@@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@@@@@YAII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":358936,"/size":168,"@id":"??1CDXGIOutputDuplication@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133600,"/size":16,"@id":"?GetSharedHandleInternal@CD3D12Resource@@UEAAPEAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174220,"/size":132,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_WindowedSwapEffectUpgradeToggle@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":130956,"/size":60,"@id":"?_Tidy@?$vector@UDISPLAYCONFIG_MODE_INFO@@V?$allocator@UDISPLAYCONFIG_MODE_INFO@@@std@@@std@@AEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":199504,"/size":12,"@id":"ATL::`dynamic atexit destructor for '_AtlComModule''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":640148,"/size":214,"@id":"AslpFileGetChecksum"}
+{"/cfg_edges":[],"/instructions":[],"/rva":494188,"/size":116,"@id":"McTemplateU0pt_EtwEventWriteTransfer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":576180,"/size":160,"@id":"SdbReadQWORDTag"}
+{"/cfg_edges":[],"/instructions":[],"/rva":576576,"/size":376,"@id":"SdbpGetStringTableItemFromStringRef"}
+{"/cfg_edges":[],"/instructions":[],"/rva":165520,"/size":139,"@id":"__imp_load_DCompositionCreateSurfaceHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":166849,"/size":139,"@id":"__imp_load_GetDeviceCaps"}
+{"/cfg_edges":[],"/instructions":[],"/rva":162072,"/size":80,"@id":"__scrt_initialize_crt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":425981,"/size":54,"@id":"`CDXGIFactory::CreateOutputFromHandle'::`1'::catch$9"}
+{"/cfg_edges":[],"/instructions":[],"/rva":438349,"/size":12,"@id":"`CDXGIFactory::OnAltEnter'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":336144,"/size":12,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIOutput6>::SetPrivateDataHelper'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":369898,"/size":12,"@id":"`CDXGIOutput::DuplicateOutputInternal'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":393256,"/size":16,"@id":"`CLazyModule::DCompositionInfo::DCompositionInfo'::`1'::dtor$8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197320,"/size":12,"@id":"`CMTUseCountedObject<CDXGISwapChainDWMClass<CDXGISwapChainDWMLegacy> >::CMTUseCountedObject<CDXGISwapChainDWMClass<CDXGISwapChainDWMLegacy> >'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":470141,"/size":39,"@id":"`GetSwapChainFromHwnd'::`1'::dtor$0"}

@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":358128,"/size":108,"@id":"??1CETWEvent_IDXGIOutput_GetGammaControl@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":216754,"/size":158,"@id":"?CommandListSubmitted@SPerQueueTypeData@CD3D12Device@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":54912,"/size":132,"@id":"?EnumOutputs@CDXGIAdapter@@UEAAJIPEAPEAUIDXGIOutput@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":110080,"/size":3952,"@id":"?FillOutThunks@CDXGIBaseAdapter@@QEBA?AUDXGI_THUNKS_WIN9@@W4DXGI_THUNKS_VERSION@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":498860,"/size":164,"@id":"?Init@VideoMemoryBudgetModuleData@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":401704,"/size":56,"@id":"?IsWinComp@CLazyModule@@QEAA_NPEAUIUnknown@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":501092,"/size":78,"@id":"?RegisterWindowMessageA@NotificationRegistry@@QEAAJPEAUHWND__@@IPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":490116,"/size":180,"@id":"?isfinitematrix@@YA_NAEBUDXGI_MATRIX_3X2_F@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":169881,"/size":139,"@id":"__imp_load_IsOneCoreTransformMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":465748,"/size":12,"@id":"`CDXGISwapChain::GetFrameStatisticsCore'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":480518,"/size":12,"@id":"`CDXGISwapChain::ScenarioResizeTarget'::`1'::dtor$4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":614018,"/size":12,"@id":"`std::function<void __cdecl(void)>::function<void __cdecl(void)>'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":359536,"/size":108,"@id":"??1CETWEvent_IDXGIOutput_GetGammaControl@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":219650,"/size":158,"@id":"?CommandListSubmitted@SPerQueueTypeData@CD3D12Device@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":53792,"/size":132,"@id":"?EnumOutputs@CDXGIAdapter@@UEAAJIPEAPEAUIDXGIOutput@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":112336,"/size":3952,"@id":"?FillOutThunks@CDXGIBaseAdapter@@QEBA?AUDXGI_THUNKS_WIN9@@W4DXGI_THUNKS_VERSION@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":500444,"/size":164,"@id":"?Init@VideoMemoryBudgetModuleData@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":403112,"/size":56,"@id":"?IsWinComp@CLazyModule@@QEAA_NPEAUIUnknown@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":502676,"/size":78,"@id":"?RegisterWindowMessageA@NotificationRegistry@@QEAAJPEAUHWND__@@IPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":491700,"/size":180,"@id":"?isfinitematrix@@YA_NAEBUDXGI_MATRIX_3X2_F@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":171145,"/size":139,"@id":"__imp_load_IsOneCoreTransformMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":467252,"/size":12,"@id":"`CDXGISwapChain::GetFrameStatisticsCore'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":482102,"/size":12,"@id":"`CDXGISwapChain::ScenarioResizeTarget'::`1'::dtor$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":615602,"/size":12,"@id":"`std::function<void __cdecl(void)>::function<void __cdecl(void)>'::`1'::dtor$0"}

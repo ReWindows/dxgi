@@ -1,6 +1,7 @@
 {"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAB@@@V?$Valid@$0IIHKAAAF@@@V?$Valid@$0IIHKAAAL@@@V?$Valid@$0IIHKAAAE@@@VNoOp@@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@@@VDXGIContractHrBase@@@@QEAAJXZ","symbol_ids":["??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAB@@@V?$Valid@$0IIHKAAAF@@@V?$Valid@$0IIHKAAAL@@@V?$Valid@$0IIHKAAAE@@@VNoOp@@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@@@VDXGIContractHrBase@@@@QEAAJXZ"]}
 {"@id":"?GetDesc1@CDXGIAdapter@@UEAAJPEAUDXGI_ADAPTER_DESC1@@@Z","symbol_ids":["?GetDesc1@CDXGIAdapter@@UEAAJPEAUDXGI_ADAPTER_DESC1@@@Z","CDXGIAdapter::GetDesc1"]}
 {"@id":"?InitCommandList@CD3D12Device@@AEAAXIW4QueueType@1@@Z","symbol_ids":["?InitCommandList@CD3D12Device@@AEAAXIW4QueueType@1@@Z"]}
+{"@id":"?InsertImplicitSync@SwapChainAssistant@@UEAAJXZ","symbol_ids":["?InsertImplicitSync@SwapChainAssistant@@UEAAJXZ"]}
 {"@id":"?IsStereoEnabledInternal@StereoModuleData@@SA_NXZ","symbol_ids":["?IsStereoEnabledInternal@StereoModuleData@@SA_NXZ"]}
 {"@id":"?LUCCompleteLayerConstruction@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@UEAAJXZ","symbol_ids":["?LUCCompleteLayerConstruction@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@UEAAJXZ"]}
 {"@id":"?QueryInterface@?$CComObject@VCDXGIOutput@@@ATL@@WLI@EAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@?$CComObject@VCDXGIOutput@@@ATL@@WLI@EAAJAEBU_GUID@@PEAPEAX@Z"]}

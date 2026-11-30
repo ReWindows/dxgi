@@ -6,4 +6,5 @@
 {"@id":"SdbGetFirstChild","symbol_ids":["SdbGetFirstChild"]}
 {"@id":"__imp_load_OpenClipboard","symbol_ids":["__imp_load_OpenClipboard"]}
 {"@id":"_cexit","symbol_ids":["_cexit","_o__cexit"]}
+{"@id":"`CD3D12Device::OpenSharedResource1Extended'::`1'::dtor$2","symbol_ids":["`CD3D12Device::OpenSharedResource1Extended'::`1'::dtor$2"]}
 {"@id":"`CDXGIOutput::GetDisplaySurfaceDataForDIB'::`1'::catch$10","symbol_ids":["`CDXGIOutput::GetDisplaySurfaceDataForDIB'::`1'::catch$10"]}

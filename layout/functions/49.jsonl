@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":50864,"/size":616,"@id":"?InitWindowedSwapEffectUpgrade@CModule@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":401904,"/size":12,"@id":"?PIXGetCaptureState@@YAIXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":186624,"/size":32,"@id":"?QueryInterface@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":184800,"/size":32,"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@WBAA@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":600396,"/size":1564,"@id":"?Render@CRenderPassQuad@RenderPassDx12@@QEAAJPEAUID3D12CommandQueue@@PEAUID3D12Resource@@II1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26784,"/size":28,"@id":"?SetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter4@@@@UEAAJAEBU_GUID@@IPEBX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":438340,"/size":12,"@id":"`CDXGIFactory::OnPrintScreen'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":453960,"/size":12,"@id":"`CDXGISwapChain::CreateProxyFlipHelper'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":457939,"/size":12,"@id":"`CDXGISwapChain::EnsureChildDeviceInternal'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":614160,"/size":9,"@id":"wistd::__function::__func<<lambda_48a931fcc893f118b9e5b9b355fe0f6a>,void __cdecl(void)>::operator()"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49744,"/size":616,"@id":"?InitWindowedSwapEffectUpgrade@CModule@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":403312,"/size":12,"@id":"?PIXGetCaptureState@@YAIXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":189536,"/size":32,"@id":"?QueryInterface@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":187712,"/size":32,"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@WBAA@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":601980,"/size":1564,"@id":"?Render@CRenderPassQuad@RenderPassDx12@@QEAAJPEAUID3D12CommandQueue@@PEAUID3D12Resource@@II1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25664,"/size":28,"@id":"?SetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter4@@@@UEAAJAEBU_GUID@@IPEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":439780,"/size":12,"@id":"`CDXGIFactory::OnPrintScreen'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":455474,"/size":12,"@id":"`CDXGISwapChain::CreateProxyFlipHelper'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":459443,"/size":12,"@id":"`CDXGISwapChain::EnsureChildDeviceInternal'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":615744,"/size":9,"@id":"wistd::__function::__func<<lambda_48a931fcc893f118b9e5b9b355fe0f6a>,void __cdecl(void)>::operator()"}

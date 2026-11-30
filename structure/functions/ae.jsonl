@@ -5,7 +5,7 @@
 {"@id":"?GetContainingOutput@CDXGISwapChain@@WKI@EAAJPEAPEAUIDXGIOutput@@@Z","symbol_ids":["?GetContainingOutput@CDXGISwapChain@@WKI@EAAJPEAPEAUIDXGIOutput@@@Z"]}
 {"@id":"?GetFlipExSemaphoreHandle@CD3D12Device@@UEAAPEAXXZ","symbol_ids":["?GetFlipExSemaphoreHandle@CD3D12Device@@UEAAPEAXXZ"]}
 {"@id":"?GetLastPresentCount@CDXGISwapChain@@WKI@EAAJPEAI@Z","symbol_ids":["?GetLastPresentCount@CDXGISwapChain@@WKI@EAAJPEAI@Z"]}
-{"@id":"?InitializeSwapChainState@CDXGISwapChain@@QEAAXAEBUTConstructorArgs@1@@Z","symbol_ids":["?InitializeSwapChainState@CDXGISwapChain@@QEAAXAEBUTConstructorArgs@1@@Z","CDXGISwapChain::InitializeSwapChainState"]}
+{"@id":"?InitializeSwapChainState@CDXGISwapChain@@QEAAXAEBUTConstructorArgs@1@@Z","symbol_ids":["?InitializeSwapChainState@CDXGISwapChain@@QEAAXAEBUTConstructorArgs@1@@Z"]}
 {"@id":"?IsWARP@CDXGIBaseAdapter@@UEAA_NXZ","symbol_ids":["?IsWARP@CDXGIBaseAdapter@@UEAA_NXZ"]}
 {"@id":"?SetSourceSize@CDXGISwapChain@@UEAAJII@Z","symbol_ids":["?SetSourceSize@CDXGISwapChain@@UEAAJII@Z"]}
 {"@id":"?UpdateHDRConvertCB@CHDRConverterDx11@@UEAAJ_NPEBUHDRConvertCb@@@Z","symbol_ids":["?UpdateHDRConvertCB@CHDRConverterDx11@@UEAAJ_NPEBUHDRConvertCb@@@Z"]}

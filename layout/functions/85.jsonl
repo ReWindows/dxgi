@@ -1,16 +1,16 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":339772,"/size":148,"@id":"??$StretchScanline@$09$0FF@@@YAXPEAEII0II@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":580460,"/size":48,"@id":"??1SyncLockExclusive@Details@Wrappers@WRL@Microsoft@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":206926,"/size":20,"@id":"??A?$vector@UDISPLAYCONFIG_PATH_INFO@@V?$allocator@UDISPLAYCONFIG_PATH_INFO@@@std@@@std@@QEAAAEAUDISPLAYCONFIG_PATH_INFO@@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":179152,"/size":32,"@id":"?AddRef@?$CComObject@VCDXGIAdapter@@@ATL@@W7EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":157744,"/size":135,"@id":"?GetFrontBufferRenderingCapability@CDXGISwapChain@@UEAA?AW4DXGI_FRONT_BUFFER_RENDERING_CAPABILITY@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":498536,"/size":324,"@id":"?Init@StereoModuleData@@QEAAXPEA_N0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":521892,"/size":320,"@id":"?LogSetMaximumFrameLatency@CDXGITelemetryHelper@@QEAAXAEBU_LUID@@II@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":5572,"/size":44,"@id":"?ValidFlipFormat@@YA_NW4DXGI_FORMAT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31080,"/size":104,"@id":"?reset@?$unique_storage@U?$resource_policy@PEAU_TP_TIMER@@P6AXPEAU1@@Z$1?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAAXPEAU_TP_TIMER@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":116996,"/size":64,"@id":"McGenEventRegister_EtwEventRegister"}
-{"/cfg_edges":[],"/instructions":[],"/rva":551020,"/size":124,"@id":"SdbpGetCurrentOSKind"}
-{"/cfg_edges":[],"/instructions":[],"/rva":169863,"/size":18,"@id":"__imp_load_OpenSCManagerA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":193268,"/size":12,"@id":"`CDXGIFactory::CreateSwapChainImpl'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":190752,"/size":12,"@id":"`CDXGIFactory::SampleAdapters'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":407884,"/size":12,"@id":"`CLazyModule::DCompositionInfo::UpdateComposition'::`1'::dtor$6"}
-{"/cfg_edges":[],"/instructions":[],"/rva":502691,"/size":12,"@id":"`std::_Tree_temp_node<std::allocator<std::_Tree_node<std::pair<std::pair<_LUID,unsigned __int64> const ,IDXGILightweightDevice *>,void *> > >::_Tree_temp_node<std::allocator<std::_Tree_node<std::pair<std::pair<_LUID,unsigned __int64> const ,IDXGILightweightDevice *>,void *> > ><std::pair<std::pair<_LUID,unsigned __int64>,IDXGILightweightDevice *> >'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":341180,"/size":148,"@id":"??$StretchScanline@$09$0FF@@@YAXPEAEII0II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":582044,"/size":48,"@id":"??1SyncLockExclusive@Details@Wrappers@WRL@Microsoft@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209822,"/size":20,"@id":"??A?$vector@UDISPLAYCONFIG_PATH_INFO@@V?$allocator@UDISPLAYCONFIG_PATH_INFO@@@std@@@std@@QEAAAEAUDISPLAYCONFIG_PATH_INFO@@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":182064,"/size":32,"@id":"?AddRef@?$CComObject@VCDXGIAdapter@@@ATL@@W7EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":159008,"/size":135,"@id":"?GetFrontBufferRenderingCapability@CDXGISwapChain@@UEAA?AW4DXGI_FRONT_BUFFER_RENDERING_CAPABILITY@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":500120,"/size":324,"@id":"?Init@StereoModuleData@@QEAAXPEA_N0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":523476,"/size":320,"@id":"?LogSetMaximumFrameLatency@CDXGITelemetryHelper@@QEAAXAEBU_LUID@@II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6596,"/size":44,"@id":"?ValidFlipFormat@@YA_NW4DXGI_FORMAT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29960,"/size":104,"@id":"?reset@?$unique_storage@U?$resource_policy@PEAU_TP_TIMER@@P6AXPEAU1@@Z$1?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAAXPEAU_TP_TIMER@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":119252,"/size":64,"@id":"McGenEventRegister_EtwEventRegister"}
+{"/cfg_edges":[],"/instructions":[],"/rva":552604,"/size":124,"@id":"SdbpGetCurrentOSKind"}
+{"/cfg_edges":[],"/instructions":[],"/rva":171127,"/size":18,"@id":"__imp_load_OpenSCManagerA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":190040,"/size":12,"@id":"`CDXGIFactory::CreateSwapChainImpl'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":192864,"/size":12,"@id":"`CDXGIFactory::SampleAdapters'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":409292,"/size":12,"@id":"`CLazyModule::DCompositionInfo::UpdateComposition'::`1'::dtor$6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504275,"/size":12,"@id":"`std::_Tree_temp_node<std::allocator<std::_Tree_node<std::pair<std::pair<_LUID,unsigned __int64> const ,IDXGILightweightDevice *>,void *> > >::_Tree_temp_node<std::allocator<std::_Tree_node<std::pair<std::pair<_LUID,unsigned __int64> const ,IDXGILightweightDevice *>,void *> > ><std::pair<std::pair<_LUID,unsigned __int64>,IDXGILightweightDevice *> >'::`1'::dtor$1"}

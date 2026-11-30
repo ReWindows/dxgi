@@ -146,6 +146,9 @@ pub struct ATL_CComPtrBase_struct_ID3D12CommandQueuePresent_RS5 { _opaque: [u8; 
 pub struct ATL_CComPtrBase_struct_ID3D12CompatibilityDevice { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct ATL_CComPtrBase_struct_ID3D12CompatibilityDeviceInternal { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct ATL_CComPtrBase_struct_ID3D12DebugDeviceInternal { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -189,6 +192,9 @@ pub struct ATL_CComPtrBase_struct_ID3D12RootSignature { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct ATL_CComPtrBase_struct_ID3D12SharingContract { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct ATL_CComPtrBase_struct_ID3D12SwapChainAssistant { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct ATL_CComPtrBase_struct_ID3DDeviceContextState { _opaque: [u8; 0] }
@@ -332,6 +338,9 @@ pub struct ATL_CComPtr_struct_ID3D12CommandQueue { _opaque: [u8; 0] }
 pub struct ATL_CComPtr_struct_ID3D12CommandQueuePresent_RS5 { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct ATL_CComPtr_struct_ID3D12CompatibilityDeviceInternal { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct ATL_CComPtr_struct_ID3D12DebugDeviceInternal { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -357,6 +366,9 @@ pub struct ATL_CComPtr_struct_ID3D12Object { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct ATL_CComPtr_struct_ID3D12Resource { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct ATL_CComPtr_struct_ID3D12SwapChainAssistant { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct ATL_CComPtr_struct_ID3DDeviceContextState { _opaque: [u8; 0] }
@@ -1125,6 +1137,9 @@ pub struct StereoFactoryData { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct StereoModuleData { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct SwapChainAssistant { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct TComObject_class_CD3D12Device { _opaque: [u8; 0] }

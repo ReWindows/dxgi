@@ -8,4 +8,5 @@
 {"@id":"?Reset@BufferConverterInfo@CDXGISwapChain@@QEAAXXZ","symbol_ids":["?Reset@BufferConverterInfo@CDXGISwapChain@@QEAAXXZ","CDXGISwapChain::BufferConverterInfo::Reset"]}
 {"@id":"?resize@?$vector@UDISPLAYCONFIG_PATH_INFO@@V?$allocator@UDISPLAYCONFIG_PATH_INFO@@@std@@@std@@QEAAX_K@Z","symbol_ids":["?resize@?$vector@UDISPLAYCONFIG_PATH_INFO@@V?$allocator@UDISPLAYCONFIG_PATH_INFO@@@std@@@std@@QEAAX_K@Z","std::vector<DISPLAYCONFIG_PATH_INFO,std::allocator<DISPLAYCONFIG_PATH_INFO> >::resize"]}
 {"@id":"`ATL::CComObject<CDXGIFactory>::CreateInstance'::`1'::dtor$9","symbol_ids":["`ATL::CComObject<CDXGIFactory>::CreateInstance'::`1'::dtor$9"]}
+{"@id":"`CD3D12Device::OpenSharedResource1Extended'::`1'::dtor$1","symbol_ids":["`CD3D12Device::OpenSharedResource1Extended'::`1'::dtor$1"]}
 {"@id":"`CDXGISwapChain::ScenarioResizeTarget'::`1'::dtor$2","symbol_ids":["`CDXGISwapChain::ScenarioResizeTarget'::`1'::dtor$2"]}

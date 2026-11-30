@@ -10,6 +10,7 @@
 {"@id":"?resize@?$vector@_NV?$allocator@_N@std@@@std@@QEAAX_K_N@Z","symbol_ids":["?resize@?$vector@_NV?$allocator@_N@std@@@std@@QEAAX_K_N@Z"]}
 {"@id":"AslGuidToString","symbol_ids":["AslGuidToString"]}
 {"@id":"McTemplateU0p_EtwEventWriteTransfer","symbol_ids":["McTemplateU0p_EtwEventWriteTransfer"]}
+{"@id":"`CD3D12Device::OpenSharedResource1Extended'::`1'::dtor$0","symbol_ids":["`CD3D12Device::OpenSharedResource1Extended'::`1'::dtor$0"]}
 {"@id":"`CD3D12Device::SPerQueueTypeData::SPerQueueTypeData'::`1'::dtor$1","symbol_ids":["`CD3D12Device::SPerQueueTypeData::SPerQueueTypeData'::`1'::dtor$1"]}
 {"@id":"`CDXGIFactory::InsertSwapChain'::`1'::dtor$1","symbol_ids":["`CDXGIFactory::InsertSwapChain'::`1'::dtor$1","`CLazyModule::InsertSwapChain'::`1'::dtor$1"]}
 {"@id":"``eh vector destructor iterator''::`1'::fin$0","symbol_ids":["``eh vector destructor iterator''::`1'::fin$0"]}
