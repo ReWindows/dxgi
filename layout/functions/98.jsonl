@@ -1,18 +1,18 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":35148,"/size":92,"@id":"??$_Buynode@U?$pair@U_GUID@@VCPrivateData@@@std@@@?$_List_buy@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@V?$allocator@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@2@@std@@QEAAPEAU?$_List_node@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@PEAX@1@PEAU21@0$$QEAU?$pair@U_GUID@@VCPrivateData@@@1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":53308,"/size":262,"@id":"??$_Insertion_sort1@PEAUSAdapterDesc@@U1@@std@@YAXPEAUSAdapterDesc@@00@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":68704,"/size":76,"@id":"??$_Uninit_def_fill_n@PEAU_D3DKMT_ADAPTERINFO@@_KV?$allocator@U_D3DKMT_ADAPTERINFO@@@std@@U1@@std@@YAXPEAU_D3DKMT_ADAPTERINFO@@_KAEAU?$_Wrap_alloc@V?$allocator@U_D3DKMT_ADAPTERINFO@@@std@@@0@0U_Nonscalar_ptr_iterator_tag@0@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":296292,"/size":112,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0MAAAAAAN@@@V?$Valid@$0MAAAACLG@@@V?$Valid@$0MAAAAABH@@@V?$Valid@$0MAAAAAKL@@@V?$Valid@$0MAAAAACC@@@V?$Valid@$0MAAAAALL@@@V?$Valid@$0IAAAAACF@@@V?$Valid@$0MAAAAHBI@@@V?$Valid@$0MABOADED@@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@@@@@YAII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":333868,"/size":256,"@id":"??1CDXGIOutputDuplication@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":183872,"/size":12,"@id":"?GetPrivateData@CDXGISwapChain@@WGI@EAAJAEBU_GUID@@PEAIPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":296468,"/size":112,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0MAAAAAAN@@@V?$Valid@$0MAAAACLG@@@V?$Valid@$0MAAAAABH@@@V?$Valid@$0MAAAAAKL@@@V?$Valid@$0MAAAAACC@@@V?$Valid@$0MAAAAALL@@@V?$Valid@$0IAAAAACF@@@V?$Valid@$0MAAAAHBI@@@V?$Valid@$0MABOADED@@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@@@@@YAII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":334044,"/size":256,"@id":"??1CDXGIOutputDuplication@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":184048,"/size":12,"@id":"?GetPrivateData@CDXGISwapChain@@WGI@EAAJAEBU_GUID@@PEAIPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":122296,"/size":232,"@id":"?QueryUserSettings@PerAppUserSettingsHelper@@QEAAJW4DX_DATABASE_QUERY_TYPE@@PEAGIPEBGP6AXJPEBD3H@Z@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":205648,"/size":5,"@id":"ATL::`dynamic atexit destructor for '_AtlComModule''"}
-{"/cfg_edges":[],"/instructions":[],"/rva":560756,"/size":213,"@id":"AslpFileGetChecksum"}
-{"/cfg_edges":[],"/instructions":[],"/rva":586228,"/size":160,"@id":"SdbReadQWORDTag"}
-{"/cfg_edges":[],"/instructions":[],"/rva":586788,"/size":376,"@id":"SdbpGetStringTableItemFromStringRef"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205824,"/size":5,"@id":"ATL::`dynamic atexit destructor for '_AtlComModule''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":560932,"/size":213,"@id":"AslpFileGetChecksum"}
+{"/cfg_edges":[],"/instructions":[],"/rva":586452,"/size":160,"@id":"SdbReadQWORDTag"}
+{"/cfg_edges":[],"/instructions":[],"/rva":587012,"/size":376,"@id":"SdbpGetStringTableItemFromStringRef"}
 {"/cfg_edges":[],"/instructions":[],"/rva":158620,"/size":139,"@id":"__imp_load_DCompositionCreateSurfaceHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":159949,"/size":139,"@id":"__imp_load_GetDeviceCaps"}
-{"/cfg_edges":[],"/instructions":[],"/rva":406015,"/size":12,"@id":"`CDXGIFactory::OnAltEnter'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":311078,"/size":12,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIOutput6>::SetPrivateDataHelper'::`1'::dtor$3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":344952,"/size":12,"@id":"`CDXGIOutput::DuplicateOutputInternal'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":195795,"/size":12,"@id":"`CMTUseCountedObject<CDXGISwapChainDWMClass<CDXGISwapChainDWMLegacy> >::CMTUseCountedObject<CDXGISwapChainDWMClass<CDXGISwapChainDWMLegacy> >'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":198264,"/size":23,"@id":"`std::_Uninit_copy<std::_Vector_const_iterator<std::_Vector_val<std::_Simple_types<SOutputDesc> > >,SOutputDesc *,std::allocator<SOutputDesc> >'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":406191,"/size":12,"@id":"`CDXGIFactory::OnAltEnter'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":311254,"/size":12,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIOutput6>::SetPrivateDataHelper'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":345128,"/size":12,"@id":"`CDXGIOutput::DuplicateOutputInternal'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":195971,"/size":12,"@id":"`CMTUseCountedObject<CDXGISwapChainDWMClass<CDXGISwapChainDWMLegacy> >::CMTUseCountedObject<CDXGISwapChainDWMClass<CDXGISwapChainDWMLegacy> >'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198440,"/size":23,"@id":"`std::_Uninit_copy<std::_Vector_const_iterator<std::_Vector_val<std::_Simple_types<SOutputDesc> > >,SOutputDesc *,std::allocator<SOutputDesc> >'::`1'::catch$0"}

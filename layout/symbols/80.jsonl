@@ -1,21 +1,21 @@
 {"/rva":132272,"/size":0,"/vaddr":6442583216,"@id":"??1?$CUseCountedObjectRootEx@UILockOwner@@@@QEAA@XZ"}
-{"/rva":723176,"/size":0,"/vaddr":6443174120,"@id":"??_C@_0BE@NGOIOOF@LazyAttachToMonitor@"}
-{"/rva":728456,"/size":0,"/vaddr":6443179400,"@id":"??_C@_0BO@IMKBDLAF@D3DKMTSetDodIndirectSwapchain@"}
+{"/rva":723432,"/size":0,"/vaddr":6443174376,"@id":"??_C@_0BE@NGOIOOF@LazyAttachToMonitor@"}
+{"/rva":728712,"/size":0,"/vaddr":6443179656,"@id":"??_C@_0BO@IMKBDLAF@D3DKMTSetDodIndirectSwapchain@"}
 {"/rva":674240,"/size":0,"/vaddr":6443125184,"@id":"??_C@_0N@KIIEAAIO@network?5down@"}
-{"/rva":492112,"/size":64,"/vaddr":6442943056,"@id":"??_G?$CUseCountedObject@VCD3D12Resource@@@@UEAAPEAXI@Z"}
-{"/rva":182416,"/size":0,"/vaddr":6442633360,"@id":"?AddRef@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WBA@EAAKXZ"}
-{"/rva":493412,"/size":412,"/vaddr":6442944356,"@id":"?CloseAndSubmitCommandList@CD3D12Device@@AEAAXIW4QueueType@1@@Z"}
-{"/rva":299864,"/size":156,"/vaddr":6442750808,"@id":"?ConvertNTStatusToHResult@CDXGIOutputDuplication@@AEAAJJ@Z"}
+{"/rva":492288,"/size":64,"/vaddr":6442943232,"@id":"??_G?$CUseCountedObject@VCD3D12Resource@@@@UEAAPEAXI@Z"}
+{"/rva":182592,"/size":0,"/vaddr":6442633536,"@id":"?AddRef@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WBA@EAAKXZ"}
+{"/rva":493588,"/size":412,"/vaddr":6442944532,"@id":"?CloseAndSubmitCommandList@CD3D12Device@@AEAAXIW4QueueType@1@@Z"}
+{"/rva":300040,"/size":156,"/vaddr":6442750984,"@id":"?ConvertNTStatusToHResult@CDXGIOutputDuplication@@AEAAJJ@Z"}
 {"/rva":128640,"/size":144,"/vaddr":6442579584,"@id":"?GetParent@CDXGIBaseAdapter@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":185008,"/size":16,"/vaddr":6442635952,"@id":"?Release@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WGI@EAAKXZ"}
-{"/rva":517996,"/size":36,"/vaddr":6442968940,"@id":"?__private_ReportVariantDisabled@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_2DListQueries@@@details@wil@@QEAA_NW4Variant_DXGI_2DListQueries@@W4VariantReportingKind@3@@Z"}
-{"/rva":541012,"/size":216,"/vaddr":6442991956,"@id":"AslGuidToString"}
+{"/rva":185184,"/size":16,"/vaddr":6442636128,"@id":"?Release@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WGI@EAAKXZ"}
+{"/rva":518172,"/size":36,"/vaddr":6442969116,"@id":"?__private_ReportVariantDisabled@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_2DListQueries@@@details@wil@@QEAA_NW4Variant_DXGI_2DListQueries@@W4VariantReportingKind@3@@Z"}
+{"/rva":541188,"/size":216,"/vaddr":6442992132,"@id":"AslGuidToString"}
 {"/procedure_size":184,"/rva":121888,"/size":184,"/vaddr":6442572832,"@id":"CDXGIAdapter::GetDesc1"}
 {"/procedure_size":98,"/rva":39640,"/size":98,"/vaddr":6442490584,"@id":"CDXGITelemetryHelper::LogGpuPreferenceInfo"}
 {"/rva":856536,"/size":0,"/vaddr":6443307480,"@id":"Feature_Servicing_Dcr_23_11_NonSec__private_featureState"}
 {"/rva":649104,"/size":0,"/vaddr":6443100048,"@id":"Feature_SettingsDel__private_requiresFeatures"}
-{"/rva":454168,"/size":92,"/vaddr":6442905112,"@id":"McTemplateU0p_EtwEventWriteTransfer"}
+{"/rva":454344,"/size":92,"/vaddr":6442905288,"@id":"McTemplateU0p_EtwEventWriteTransfer"}
 {"/rva":660120,"/size":0,"/vaddr":6443111064,"@id":"__imp_??1exception@@UEAA@XZ"}
-{"/procedure_size":93,"/rva":299667,"/size":93,"/vaddr":6442750611,"@id":"`CDXGIOutputDuplication::AcquireNextFrame'::`1'::catch$24"}
-{"/procedure_size":44,"/rva":205107,"/size":44,"/vaddr":6442656051,"@id":"``eh vector destructor iterator''::`1'::fin$0"}
-{"/procedure_size":115,"/rva":327656,"/size":115,"/vaddr":6442778600,"@id":"std::_Remove_if<CDXGIEnumeratedMode *,<lambda_bec204ad8990658612c367a265bb9869> >"}
+{"/procedure_size":93,"/rva":299843,"/size":93,"/vaddr":6442750787,"@id":"`CDXGIOutputDuplication::AcquireNextFrame'::`1'::catch$24"}
+{"/procedure_size":44,"/rva":205283,"/size":44,"/vaddr":6442656227,"@id":"``eh vector destructor iterator''::`1'::fin$0"}
+{"/procedure_size":115,"/rva":327832,"/size":115,"/vaddr":6442778776,"@id":"std::_Remove_if<CDXGIEnumeratedMode *,<lambda_bec204ad8990658612c367a265bb9869> >"}

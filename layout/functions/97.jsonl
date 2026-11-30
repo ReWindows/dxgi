@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":14992,"/size":200,"@id":"?CheckOverlaySupport@CDXGIOutput@@UEAAJW4DXGI_FORMAT@@PEAUIUnknown@@PEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":372720,"/size":36,"@id":"?ReleaseMarshalData@FtmBase@WRL@Microsoft@@UEAAJPEAUIStream@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":372896,"/size":36,"@id":"?ReleaseMarshalData@FtmBase@WRL@Microsoft@@UEAAJPEAUIStream@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":152272,"/size":124,"@id":"?_Cache@?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":477232,"/size":227,"@id":"?_Reallocate@?$vector@V?$CComPtr@UIDXGIResource@@@ATL@@V?$allocator@V?$CComPtr@UIDXGIResource@@@ATL@@@std@@@std@@IEAAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":577348,"/size":212,"@id":"SdbTagRefToTagID"}
-{"/cfg_edges":[],"/instructions":[],"/rva":600152,"/size":824,"@id":"SdbpMatchList"}
-{"/cfg_edges":[],"/instructions":[],"/rva":432832,"/size":12,"@id":"`CDXGISwapChain::InitCrossAdapterFence'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":197234,"/size":31,"@id":"`MaximizedWindowedModeFullscreenEnabled'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477408,"/size":227,"@id":"?_Reallocate@?$vector@V?$CComPtr@UIDXGIResource@@@ATL@@V?$allocator@V?$CComPtr@UIDXGIResource@@@ATL@@@std@@@std@@IEAAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":577572,"/size":212,"@id":"SdbTagRefToTagID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":600376,"/size":824,"@id":"SdbpMatchList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":433008,"/size":12,"@id":"`CDXGISwapChain::InitCrossAdapterFence'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197410,"/size":31,"@id":"`MaximizedWindowedModeFullscreenEnabled'::`1'::catch$0"}

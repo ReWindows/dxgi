@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":308252,"/size":84,"@id":"??1_com_error@@UEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":336084,"/size":204,"@id":"?CheckPowerState@CDXGIOutput@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":189132,"/size":336,"@id":"?QueryUserSettings@@YAJW4DX_DATABASE_QUERY_TYPE@@PEBGP6AXJPEBD2H@ZPEAGI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":458112,"/size":124,"@id":"?erase@?$vector@PEAUIDXGIResource@@V?$allocator@PEAUIDXGIResource@@@std@@@std@@QEAA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@PEAUIDXGIResource@@@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@PEAUIDXGIResource@@@std@@@std@@@2@0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":622548,"/size":48,"@id":"SdbpKeyToAnsiString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":308428,"/size":84,"@id":"??1_com_error@@UEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":336260,"/size":204,"@id":"?CheckPowerState@CDXGIOutput@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":189308,"/size":336,"@id":"?QueryUserSettings@@YAJW4DX_DATABASE_QUERY_TYPE@@PEBGP6AXJPEBD2H@ZPEAGI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":458288,"/size":124,"@id":"?erase@?$vector@PEAUIDXGIResource@@V?$allocator@PEAUIDXGIResource@@@std@@@std@@QEAA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@PEAUIDXGIResource@@@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@PEAUIDXGIResource@@@std@@@std@@@2@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":622772,"/size":48,"@id":"SdbpKeyToAnsiString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":164602,"/size":139,"@id":"__imp_load_CoCreateFreeThreadedMarshaler"}
 {"/cfg_edges":[],"/instructions":[],"/rva":161742,"/size":18,"@id":"__imp_load_GetWindowRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":197449,"/size":16,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIAdapter4>::SetPrivateDataHelper'::`1'::dtor$7"}
-{"/cfg_edges":[],"/instructions":[],"/rva":447632,"/size":12,"@id":"`CDXGISwapChain::SetDecodeBuffer'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197625,"/size":16,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIAdapter4>::SetPrivateDataHelper'::`1'::dtor$7"}
+{"/cfg_edges":[],"/instructions":[],"/rva":447808,"/size":12,"@id":"`CDXGISwapChain::SetDecodeBuffer'::`1'::dtor$0"}
