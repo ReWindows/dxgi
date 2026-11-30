@@ -6,9 +6,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":173776,"/size":16,"@id":"?Release@?$CComObject@VCDXGIAdapter@@@ATL@@WEIA@EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":342524,"/size":148,"@id":"?SetStretchSupported@CDXGIOutput@@QEBAX_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":163364,"/size":12,"@id":"FindNextFileW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":477882,"/size":12,"@id":"`CD3D12Device::InitCommandList'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":445494,"/size":27,"@id":"`CDXGIAdapter::RegisterVideoMemoryBudgetChangeNotificationEvent'::`1'::catch$4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":402906,"/size":12,"@id":"`CDXGISwapChain::CreateHybridFSSurfaces'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477898,"/size":12,"@id":"`CD3D12Device::InitCommandList'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":445510,"/size":27,"@id":"`CDXGIAdapter::RegisterVideoMemoryBudgetChangeNotificationEvent'::`1'::catch$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":402922,"/size":12,"@id":"`CDXGISwapChain::CreateHybridFSSurfaces'::`1'::dtor$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":350094,"/size":12,"@id":"`CLazyModule::DCompositionInfo::ConfigureRelativeSize'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":355961,"/size":12,"@id":"`CModule::SDKLoadLibraryW'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":382906,"/size":12,"@id":"`FullscreenWatchdogThreadWorker'::`1'::dtor$3"}

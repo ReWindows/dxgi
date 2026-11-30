@@ -6,15 +6,15 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":85964,"/size":460,"@id":"?CreateProxiesAndActivateFlip@CDXGISwapChain@@IEAAXPEBI_N1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":331048,"/size":200,"@id":"?FindClosestMatchingModeValidate@CDXGIOutput@@QEAAXPEBXPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":385680,"/size":256,"@id":"?GetPrivateData@?$CDXGIUseCountedObjectImpl@UILockOwner@@UIDXGIIndirectSwapChain@@@@UEAAJAEBU_GUID@@PEAIPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":487936,"/size":52,"@id":"?OnErrorReported@TraceLoggingProvider@wil@@MEAAX_NAEBUFailureInfo@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":487952,"/size":52,"@id":"?OnErrorReported@TraceLoggingProvider@wil@@MEAAX_NAEBUFailureInfo@2@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":133952,"/size":44,"@id":"?Release@?$CComCachedTearOffObject@VCDXGISwapChainDWMLegacy@@@ATL@@UEAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11152,"/size":306,"@id":"?SetMatrixTransform@CDXGISwapChain@@UEAAJPEBUDXGI_MATRIX_3X2_F@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":442432,"/size":32,"@id":"?SetPrivateData@CDXGISwapChainDWMLegacy@@UEAAJAEBU_GUID@@IPEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":442448,"/size":32,"@id":"?SetPrivateData@CDXGISwapChainDWMLegacy@@UEAAJAEBU_GUID@@IPEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":289980,"/size":585,"@id":"?SetPrivateDataHelper@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput6@@@@IEAAJAEBU_GUID@@IPEBXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":150124,"/size":116,"@id":"?_Cache@CComObjectRootBase@ATL@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":510440,"/size":324,"@id":"AslStringAnsiToUnicode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":510456,"/size":324,"@id":"AslStringAnsiToUnicode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":353392,"/size":43,"@id":"Microsoft::WRL::Details::DelegateArgTraits<long (__cdecl Windows::Foundation::ITypedEventHandler_impl<Windows::Foundation::Internal::AggregateType<Windows::UI::Composition::Core::CompositorController *,Windows::UI::Composition::Core::ICompositorController *>,IInspectable *>::*)(Windows::UI::Composition::Core::ICompositorController *,IInspectable *)>::DelegateInvokeHelper<Microsoft::WRL::Implements<Microsoft::WRL::RuntimeClassFlags<2>,Windows::Foundation::ITypedEventHandler<Windows::UI::Composition::Core::CompositorController *,IInspectable *>,Microsoft::WRL::FtmBase>,<lambda_e083218eab63af9c9f1e2ef924ebe9fe> &,-1,Windows::UI::Composition::Core::ICompositorController *,IInspectable *>::Invoke"}
-{"/cfg_edges":[],"/instructions":[],"/rva":575300,"/size":176,"@id":"SdbGetStringTagPtr"}
-{"/cfg_edges":[],"/instructions":[],"/rva":549336,"/size":192,"@id":"SdbGuestTargetPlatformFlagsToRuntimePlatformFlags"}
-{"/cfg_edges":[],"/instructions":[],"/rva":467456,"/size":16,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":575316,"/size":176,"@id":"SdbGetStringTagPtr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":549352,"/size":192,"@id":"SdbGuestTargetPlatformFlagsToRuntimePlatformFlags"}
+{"/cfg_edges":[],"/instructions":[],"/rva":467472,"/size":16,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":186112,"/size":15,"@id":"`dynamic atexit destructor for 'std::_Error_objects<int>::_Generic_object''"}

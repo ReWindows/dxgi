@@ -3,9 +3,9 @@
 {"/rva":75264,"/size":0,"/vaddr":6442526208,"@id":"??1CDXGIFactory@@QEAA@XZ"}
 {"/rva":395164,"/size":112,"/vaddr":6442846108,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAB@@@V?$Valid@$0IHKAAAI@@@V?$Valid@$0IIHKAAAF@@@V?$Valid@$0IIHGABHM@@@V?$Valid@$0IIHLAAAC@@@V?$Valid@$0IIHKAACC@@@V?$Valid@$0IIHGAIGK@@@V?$Valid@$0IIHGAIHK@@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@@@VDXGIContractHrBase@@@@QEAAJXZ"}
 {"/rva":634232,"/size":0,"/vaddr":6443085176,"@id":"??_C@_07FGBEOIHI@?4?4?4_DWM@"}
-{"/rva":705888,"/size":0,"/vaddr":6443156832,"@id":"??_C@_0BC@NCDLJHHM@SdbpReadStringRef@"}
-{"/rva":696776,"/size":0,"/vaddr":6443147720,"@id":"??_C@_0BM@BMFDPFJN@AslpFileLargeGetCrcChecksum@"}
-{"/rva":702512,"/size":0,"/vaddr":6443153456,"@id":"??_C@_0BO@FMBINIHJ@Failed?5to?5read?5HWID?5attribute@"}
+{"/rva":706008,"/size":0,"/vaddr":6443156952,"@id":"??_C@_0BC@NCDLJHHM@SdbpReadStringRef@"}
+{"/rva":696824,"/size":0,"/vaddr":6443147768,"@id":"??_C@_0BM@BMFDPFJN@AslpFileLargeGetCrcChecksum@"}
+{"/rva":702560,"/size":0,"/vaddr":6443153504,"@id":"??_C@_0BO@FMBINIHJ@Failed?5to?5read?5HWID?5attribute@"}
 {"/rva":631096,"/size":0,"/vaddr":6443082040,"@id":"??_C@_0BP@HCMJMLEA@D3DKMTUnpinDirectFlipResources@"}
 {"/rva":637264,"/size":0,"/vaddr":6443088208,"@id":"??_C@_1EA@MAKNBBCG@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAg?$AAd?$AAi?$AA?9@"}
 {"/rva":314832,"/size":0,"/vaddr":6442765776,"@id":"??_ECSourceBitsExistingDXGISurface@@UEAAPEAXI@Z"}
@@ -19,11 +19,11 @@
 {"/rva":10968,"/size":0,"/vaddr":6442461912,"@id":"?ValidateSwapChainSource@CDXGIFactory@@QEAAJPEAUIUnknown@@PEAUSWAP_CHAIN_CREATION_SOURCE@@@Z"}
 {"/procedure_size":46,"/rva":104772,"/size":46,"/vaddr":6442555716,"@id":"CDXGISwapChain::InitializeSwapChainCompositionState"}
 {"/procedure_size":333,"/rva":135948,"/size":333,"/vaddr":6442586892,"@id":"CMTUseCountedObject<CDXGISwapChainDWMClass<CDXGISwapChainDWMLegacy> >::CMTUseCountedObject<CDXGISwapChainDWMClass<CDXGISwapChainDWMLegacy> >"}
-{"/rva":571188,"/size":224,"/vaddr":6443022132,"@id":"SdbCloseDatabaseRead"}
+{"/rva":571204,"/size":224,"/vaddr":6443022148,"@id":"SdbCloseDatabaseRead"}
 {"/rva":167904,"/size":150,"/vaddr":6442618848,"@id":"__GSHandlerCheck_SEH"}
 {"/rva":852608,"/size":0,"/vaddr":6443303552,"@id":"__imp_GetPropW"}
 {"/rva":157463,"/size":18,"/vaddr":6442608407,"@id":"__imp_load_ChangeDisplaySettingsExW"}
 {"/rva":102960,"/size":0,"/vaddr":6442553904,"@id":"_guard_check_icall_nop"}
-{"/procedure_size":12,"/rva":409123,"/size":12,"/vaddr":6442860067,"@id":"`CDXGISwapChain::FlipHybridPrimary'::`1'::dtor$2"}
+{"/procedure_size":12,"/rva":409139,"/size":12,"/vaddr":6442860083,"@id":"`CDXGISwapChain::FlipHybridPrimary'::`1'::dtor$2"}
 {"/procedure_size":268,"/rva":83608,"/size":268,"/vaddr":6442534552,"@id":"std::vector<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<HWND__ * const,CLazyModule::DCompositionInfo> > > >,std::_Wrap_alloc<std::allocator<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<HWND__ * const,CLazyModule::DCompositionInfo> > > > > > >::_Insert_n"}
 {"/procedure_size":125,"/rva":26904,"/size":125,"/vaddr":6442477848,"@id":"wil::details_abi::GetThreadLocalDataCache"}

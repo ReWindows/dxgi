@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":380528,"/size":413,"@id":"?EnumOutputByLuid@CDXGIFactory@@UEAAJU_LUID@@AEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":165168,"/size":136,"@id":"?GetCurrentFeatureEnabledState@?$Feature@U__WilFeatureTraits_Feature_Servicing_2002d_24026306@@@wil@@CA?AW4wil_details_CachedFeatureEnabledState@@_NPEAW4wil_details_CachedHasNotificationState@@PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":173968,"/size":16,"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@WNI@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":431712,"/size":196,"@id":"?StringCbCatA@@YAJPEAD_KPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":431728,"/size":196,"@id":"?StringCbCatA@@YAJPEAD_KPEBD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":343636,"/size":192,"@id":"?_Reserve@?$vector@UCDXGIEnumeratedMode@@V?$allocator@UCDXGIEnumeratedMode@@@std@@@std@@IEAAX_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11616,"/size":1240,"@id":"DXGIReportAdapterConfiguration"}
 {"/cfg_edges":[],"/instructions":[],"/rva":338514,"/size":32,"@id":"`CDXGIOutput::GetModeList'::`1'::catch$6"}

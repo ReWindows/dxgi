@@ -1,13 +1,13 @@
 {"/rva":297616,"/size":176,"/vaddr":6442748560,"@id":"??$StretchScanline@$0BI@$0FL@@@YAXPEAEII0II@Z"}
 {"/rva":348076,"/size":0,"/vaddr":6442799020,"@id":"??1?$ComPtr@UIVisual@Composition@UI@Windows@@@WRL@Microsoft@@QEAA@XZ"}
-{"/rva":468944,"/size":76,"/vaddr":6442919888,"@id":"??1SPerNodeData@SPerQueueTypeData@CD3D12Device@@QEAA@XZ"}
-{"/rva":674992,"/size":0,"/vaddr":6443125936,"@id":"??_C@_08LLGCOLLL@iostream@"}
-{"/rva":666136,"/size":0,"/vaddr":6443117080,"@id":"??_C@_0BC@MIIDCLGE@R32G32B32A32_SINT@"}
-{"/rva":687440,"/size":0,"/vaddr":6443138384,"@id":"??_C@_0BM@NMMIKIII@AslEnvGetSystem32DirPathBuf@"}
-{"/rva":686216,"/size":0,"/vaddr":6443137160,"@id":"??_C@_0CA@IDIOIIBO@AslEnvExpandStrings?5failed?5?$FL?$CFx?$FN@"}
+{"/rva":468960,"/size":76,"/vaddr":6442919904,"@id":"??1SPerNodeData@SPerQueueTypeData@CD3D12Device@@QEAA@XZ"}
+{"/rva":675040,"/size":0,"/vaddr":6443125984,"@id":"??_C@_08LLGCOLLL@iostream@"}
+{"/rva":666184,"/size":0,"/vaddr":6443117128,"@id":"??_C@_0BC@MIIDCLGE@R32G32B32A32_SINT@"}
+{"/rva":687488,"/size":0,"/vaddr":6443138432,"@id":"??_C@_0BM@NMMIKIII@AslEnvGetSystem32DirPathBuf@"}
+{"/rva":686272,"/size":0,"/vaddr":6443137216,"@id":"??_C@_0CA@IDIOIIBO@AslEnvExpandStrings?5failed?5?$FL?$CFx?$FN@"}
 {"/rva":629968,"/size":0,"/vaddr":6443080912,"@id":"??_C@_0CC@EBNDKNKK@D3DKMTSignalSynchronizationObje@"}
-{"/rva":698832,"/size":0,"/vaddr":6443149776,"@id":"??_C@_0CH@COPFLLI@SdbGuestHostArchsToRuntimePlatf@"}
-{"/rva":666760,"/size":0,"/vaddr":6443117704,"@id":"??_C@_0N@CNOHKAGK@R16G16_FLOAT@"}
+{"/rva":698880,"/size":0,"/vaddr":6443149824,"@id":"??_C@_0CH@COPFLLI@SdbGuestHostArchsToRuntimePlatf@"}
+{"/rva":666808,"/size":0,"/vaddr":6443117752,"@id":"??_C@_0N@CNOHKAGK@R16G16_FLOAT@"}
 {"/rva":314972,"/size":164,"/vaddr":6442765916,"@id":"?CheckExclusiveOwnership@CDXGIOutput@@QEAAJXZ"}
 {"/rva":326028,"/size":36,"/vaddr":6442776972,"@id":"?DXGIBitsPerFormat@@YAIW4DXGI_FORMAT@@@Z"}
 {"/rva":132256,"/size":0,"/vaddr":6442583200,"@id":"?GetUsage@?$CDXGIResourceImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter4@@@@UEAAJPEAI@Z"}
@@ -18,14 +18,14 @@
 {"/procedure_size":334,"/rva":88420,"/size":334,"/vaddr":6442539364,"@id":"CDXGISwapChain::SetBufferUsage"}
 {"/procedure_size":25,"/rva":137448,"/size":25,"/vaddr":6442588392,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,DXGIContractHrBase>::operator long"}
 {"/procedure_size":25,"/rva":150568,"/size":25,"/vaddr":6442601512,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,Valid<2289696772>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,DXGIContractHrBase>::operator long"}
-{"/rva":676104,"/size":0,"/vaddr":6443127048,"@id":"IID_IDXGIOutput"}
-{"/rva":664176,"/size":0,"/vaddr":6443115120,"@id":"_GUID_80a07424_ab52_42eb_833c_0c42fd282d98"}
+{"/rva":676152,"/size":0,"/vaddr":6443127096,"@id":"IID_IDXGIOutput"}
+{"/rva":664224,"/size":0,"/vaddr":6443115168,"@id":"_GUID_80a07424_ab52_42eb_833c_0c42fd282d98"}
 {"/rva":785576,"/size":0,"/vaddr":6443236520,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-quirks-l1-1-0"}
 {"/rva":852648,"/size":0,"/vaddr":6443303592,"@id":"__imp_SetForegroundWindow"}
 {"/rva":160096,"/size":18,"/vaddr":6442611040,"@id":"__imp_load_CallNextHookEx"}
 {"/rva":622360,"/size":0,"/vaddr":6443073304,"@id":"__imp_wcsrchr"}
 {"/rva":158395,"/size":0,"/vaddr":6442609339,"@id":"__tailMerge_ext_ms_win_gdi_draw_l1_1_1_dll"}
-{"/procedure_size":19,"/rva":467615,"/size":19,"/vaddr":6442918559,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$11"}
+{"/procedure_size":19,"/rva":467631,"/size":19,"/vaddr":6442918575,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$11"}
 {"/procedure_size":34,"/rva":176990,"/size":34,"/vaddr":6442627934,"@id":"`CDXGIOutput::CheckOverlaySupport'::`1'::catch$6"}
 {"/procedure_size":12,"/rva":181271,"/size":12,"/vaddr":6442632215,"@id":"`CDXGISwapChain::DestroyWindowedProxy'::`1'::dtor$11"}
 {"/procedure_size":12,"/rva":367929,"/size":12,"/vaddr":6442818873,"@id":"`std::_Unguarded_partition<SAdapterDesc *>'::`1'::dtor$10"}

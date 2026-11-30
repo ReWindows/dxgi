@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":7108,"/size":80,"@id":"?HRESULTFromNTSTATUS@@YAJJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":110592,"/size":422,"@id":"?RecordJournalImpl@CModule@@QEAAXIPEBD_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":361124,"/size":128,"@id":"?_Reserve@?$vector@GV?$allocator@G@std@@@std@@IEAAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":509760,"/size":96,"@id":"AslGuidFromStringN"}
-{"/cfg_edges":[],"/instructions":[],"/rva":592716,"/size":188,"@id":"AslHashFree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":549136,"/size":22,"@id":"SdbGetItemFromItemRef$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":509776,"/size":96,"@id":"AslGuidFromStringN"}
+{"/cfg_edges":[],"/instructions":[],"/rva":592732,"/size":188,"@id":"AslHashFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":549152,"/size":22,"@id":"SdbGetItemFromItemRef$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":270446,"/size":12,"@id":"`wil::details_abi::ProcessLocalStorageData<wil::details_abi::ProcessLocalData>::Release'::`1'::dtor$0"}

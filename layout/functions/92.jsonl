@@ -2,10 +2,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":369264,"/size":64,"@id":"??1?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":104680,"/size":83,"@id":"?DestroyOwnedBuffer@CDXGISwapChain@@KAXPEAUIUnknown@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":151744,"/size":96,"@id":"?GetHMonitor@CDXGIOutput@@UEAAPEAUHMONITOR__@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":441216,"/size":32,"@id":"?GetLogicalSurfaceHandle@CDXGISwapChainDWMLegacy@@UEAAJPEA_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":441232,"/size":32,"@id":"?GetLogicalSurfaceHandle@CDXGISwapChainDWMLegacy@@UEAAJPEA_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":131248,"/size":46,"@id":"?GetResourceParent@CDXGISwapChain@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":415144,"/size":56,"@id":"?IsRedirected@CDXGISwapChain@@IEBA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":486176,"/size":60,"@id":"?ProcessCommand@ProxyWindow@@UEAAJW4ProxyWindowCommands@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":415160,"/size":56,"@id":"?IsRedirected@CDXGISwapChain@@IEBA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":486192,"/size":60,"@id":"?ProcessCommand@ProxyWindow@@UEAAJW4ProxyWindowCommands@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":274912,"/size":48,"@id":"?wil_details_SetHasNotificationStateCallback@@YAHPEATwil_details_FeaturePropertyCache@@PEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":155717,"/size":12,"@id":"_CxxThrowException"}
 {"/cfg_edges":[],"/instructions":[],"/rva":159741,"/size":139,"@id":"__imp_load_GetLayeredWindowAttributes"}

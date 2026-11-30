@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":35892,"/size":96,"@id":"??0UsageIndexes@details_abi@wil@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":268012,"/size":152,"@id":"??1?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":487088,"/size":56,"@id":"??_EDirectXDatabaseHelperLogging@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":487104,"/size":56,"@id":"??_EDirectXDatabaseHelperLogging@@UEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":171600,"/size":16,"@id":"?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WKI@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":471568,"/size":131,"@id":"?CreateInstance@?$CUseCountedObject@VCD3D12Fence@@@@SAXAEBUTConstructorArgs@CD3D12Fence@@PEAUILockOwner@@PEAX2AEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":471584,"/size":131,"@id":"?CreateInstance@?$CUseCountedObject@VCD3D12Fence@@@@SAXAEBUTConstructorArgs@CD3D12Fence@@PEAUILockOwner@@PEAX2AEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":385968,"/size":160,"@id":"?GetSharedResourceAdapterLuid@CDXGIFactory@@UEAAJPEAXPEAU_LUID@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":82576,"/size":392,"@id":"?MakeWindowAssociation@CDXGIFactory@@UEAAJPEAUHWND__@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":358560,"/size":1567,"@id":"?UpdateGlobalDCompositionInfo@CLazyModule@@QEAAXPEAUHWND__@@PEAUIUnknown@@_N1@Z"}
@@ -10,6 +10,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":156296,"/size":36,"@id":"__GSHandlerCheck"}
 {"/cfg_edges":[],"/instructions":[],"/rva":160415,"/size":18,"@id":"__imp_load_SetWindowLongA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":396118,"/size":12,"@id":"`<lambda_4f6df00467cbe2667467aaf5acf46b87>::operator()'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":477906,"/size":12,"@id":"`CD3D12Device::InitCommandList'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477922,"/size":12,"@id":"`CD3D12Device::InitCommandList'::`1'::dtor$3"}
 {"/cfg_edges":[],"/instructions":[],"/rva":178304,"/size":12,"@id":"`CDXGIOutput::TakeOwnershipImpl'::`1'::dtor$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":177440,"/size":41,"@id":"`CDXGISwapChain::PresentImplCore'::`1'::dtor$1"}

@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":466276,"/size":210,"@id":"??0?$CUseCountedObject@VCD3D12Fence@@@@QEAA@PEAXAEBUTConstructorArgs@CD3D12Fence@@PEAUILockOwner@@AEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":466292,"/size":210,"@id":"??0?$CUseCountedObject@VCD3D12Fence@@@@QEAA@PEAXAEBUTConstructorArgs@CD3D12Fence@@PEAUILockOwner@@AEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":102960,"/size":3,"@id":"??1?$CComObjectRootEx@VCComMultiThreadModelNoCS@ATL@@@ATL@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":155292,"/size":12,"@id":"??1exception@@UEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":439072,"/size":12,"@id":"?ApplySwapChainCreationStateFullScreen@CDXGISwapChainApplicationClass@@UEAAJPEAUDXGI_SWAP_CHAIN_DESC_INTERNAL@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":439088,"/size":12,"@id":"?ApplySwapChainCreationStateFullScreen@CDXGISwapChainApplicationClass@@UEAAJPEAUDXGI_SWAP_CHAIN_DESC_INTERNAL@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":9588,"/size":289,"@id":"?EvalAvailability@StereoModuleData@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":133264,"/size":16,"@id":"?GetChildDevice@CD3D12Device@@UEAAPEAUIDXGIDeviceInternal3@@W4DXGI_INTERNAL_CHILD_DEVICE_TYPE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":387040,"/size":20,"@id":"?LOTryEnter@CLockOwner@@UEAAHXZ"}

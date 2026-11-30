@@ -1,18 +1,18 @@
 {"/rva":295440,"/size":0,"/vaddr":6442746384,"@id":"??$Sample@$0FH@@@YAXPEAEPEAM@Z"}
 {"/rva":102972,"/size":0,"/vaddr":6442553916,"@id":"??1HybridInfo@CDXGISwapChain@@QEAA@XZ"}
-{"/rva":667264,"/size":0,"/vaddr":6443118208,"@id":"??_C@_08BLCNBBC@A8_UNORM@"}
-{"/rva":644680,"/size":0,"/vaddr":6443095624,"@id":"??_C@_0CF@FHOJMFII@AslpPathWildcardPeekNode?5failed@"}
-{"/rva":692848,"/size":0,"/vaddr":6443143792,"@id":"??_C@_0CJ@NLHCGEFK@AslpFileGetVersionAttributes?5fa@"}
+{"/rva":667312,"/size":0,"/vaddr":6443118256,"@id":"??_C@_08BLCNBBC@A8_UNORM@"}
+{"/rva":644728,"/size":0,"/vaddr":6443095672,"@id":"??_C@_0CF@FHOJMFII@AslpPathWildcardPeekNode?5failed@"}
+{"/rva":692896,"/size":0,"/vaddr":6443143840,"@id":"??_C@_0CJ@NLHCGEFK@AslpFileGetVersionAttributes?5fa@"}
 {"/rva":631000,"/size":0,"/vaddr":6443081944,"@id":"??_C@_0CM@GCOOPFAM@D3DKMTGetContextInProcessSchedu@"}
 {"/rva":349704,"/size":198,"/vaddr":6442800648,"@id":"?CheckDxgiDebugDll@@YAXXZ"}
 {"/rva":77776,"/size":0,"/vaddr":6442528720,"@id":"?CheckInterfaceSupport@CDXGIAdapter@@UEAAJAEBU_GUID@@PEAT_LARGE_INTEGER@@@Z"}
 {"/rva":102960,"/size":0,"/vaddr":6442553904,"@id":"?DeviceCompletedHWNDFullscreenTransition@CD3D12Device@@UEAAXXZ"}
 {"/rva":269656,"/size":0,"/vaddr":6442720600,"@id":"?InternalRelease@?$ComPtr@UIActivationFactory@@@WRL@Microsoft@@IEAAKXZ"}
 {"/rva":123380,"/size":28,"/vaddr":6442574324,"@id":"?RecordReturn@details@wil@@YAHJ@Z"}
-{"/rva":526924,"/size":976,"/vaddr":6442977868,"@id":"AslFileAllocAndGetAttributes"}
+{"/rva":526940,"/size":976,"/vaddr":6442977884,"@id":"AslFileAllocAndGetAttributes"}
 {"/procedure_size":44,"/rva":395276,"/size":44,"/vaddr":6442846220,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,`CDXGISwapChain::SetDestSize'::`2'::SAPIETWHelper>::operator long"}
-{"/rva":675096,"/size":0,"/vaddr":6443126040,"@id":"IDXGIOutput_SetGammaControl_Stop"}
-{"/rva":582640,"/size":320,"/vaddr":6443033584,"@id":"SdbpGetPathAppraiser"}
+{"/rva":675144,"/size":0,"/vaddr":6443126088,"@id":"IDXGIOutput_SetGammaControl_Stop"}
+{"/rva":582656,"/size":320,"/vaddr":6443033600,"@id":"SdbpGetPathAppraiser"}
 {"/rva":779008,"/size":0,"/vaddr":6443229952,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_rtcore_gdi_rgn_l1_1_0_dll"}
 {"/procedure_size":84,"/rva":185389,"/size":84,"/vaddr":6442636333,"@id":"__DllMainCRTStartup$filt$4"}
 {"/rva":801792,"/size":0,"/vaddr":6443252736,"@id":"__hmod__ext_ms_win_gdi_dc_l1_2_0_dll"}

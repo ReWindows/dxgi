@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":165832,"/size":348,"@id":"??$DirectXDatabaseAccessError@_NHAEAJAEAPEBGIAEAPEBGW4DX_DB_SOURCE@@@DirectXDatabaseHelperTelemetry@@SAX$$QEA_N$$QEAHAEAJAEAPEBG$$QEAI3$$QEAW4DX_DB_SOURCE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":315504,"/size":128,"@id":"?CloserDMF@?$CCloserDMF@$01@@UEBA_NAEBVCDXGIModeDesc@@0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":476624,"/size":64,"@id":"?GetGammaCaps@CD3D12Device@@UEAAJPEAUDXGI_GAMMA_CONTROL_CAPABILITIES@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":412240,"/size":308,"@id":"?GetMatrixTransform@CDXGISwapChain@@UEAAJPEAUDXGI_MATRIX_3X2_F@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":442096,"/size":240,"@id":"?SetHardwareProtection@CDXGISwapChain@@UEAAJH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":476640,"/size":64,"@id":"?GetGammaCaps@CD3D12Device@@UEAAJPEAUDXGI_GAMMA_CONTROL_CAPABILITIES@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":412256,"/size":308,"@id":"?GetMatrixTransform@CDXGISwapChain@@UEAAJPEAUDXGI_MATRIX_3X2_F@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":442112,"/size":240,"@id":"?SetHardwareProtection@CDXGISwapChain@@UEAAJH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":163280,"/size":18,"@id":"__imp_load_GetPackageFamilyName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":180431,"/size":34,"@id":"`CDXGIAdapter::CheckInterfaceSupport'::`1'::catch$3"}
 {"/cfg_edges":[],"/instructions":[],"/rva":272655,"/size":37,"@id":"`std::basic_string<char,std::char_traits<char>,std::allocator<char> >::_Copy'::`1'::catch$0"}

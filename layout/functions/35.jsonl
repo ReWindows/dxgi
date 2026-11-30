@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":302968,"/size":148,"@id":"??$StretchScanline@$0FJ@$0BI@@@YAXPEAEII0II@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":451884,"/size":114,"@id":"?FlushDevice@CDXGIIndirectSwapChain@@AEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":451900,"/size":114,"@id":"?FlushDevice@CDXGIIndirectSwapChain@@AEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":27976,"/size":100,"@id":"?ReportUsageToService@?$Feature@U__WilFeatureTraits_Feature_DXGI_eFSE_Enablement_Policy@@@wil@@CAX_NW4ReportingKind@2@_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":31024,"/size":247,"@id":"?SubscribeFeaturePropertyCacheToEnabledStateChanges@EnabledStateManager@details@wil@@QEAAXPEATwil_details_FeaturePropertyCache@@W4wil_FeatureChangeTime@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":158926,"/size":139,"@id":"__imp_load_GetDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":454314,"/size":12,"@id":"`CDXGIIndirectSwapChain::ProcessAcquire'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":454330,"/size":12,"@id":"`CDXGIIndirectSwapChain::ProcessAcquire'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":355973,"/size":27,"@id":"`CModule::SDKLoadLibraryW'::`1'::catch$1"}

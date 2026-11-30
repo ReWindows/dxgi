@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":486904,"/size":32,"@id":"??1?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAUHKEY__@@P6AJPEAU1@@Z$1?RegCloseKey@@YAJ0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":438980,"/size":28,"@id":"??1CFinalReleaseSentinel@?$TComObject@VCD3D12Device@@@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":440012,"/size":84,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IHKAAAB@@@V?$Valid@$0IIHKAAAB@@@V?$Valid@$0IIHKAAAF@@@V?$Valid@$0IIHKAAAL@@@V?$Valid@$0IIHKAAAE@@@VNoOp@@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@@@VDXGIContractHrBase@@@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":486920,"/size":32,"@id":"??1?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAUHKEY__@@P6AJPEAU1@@Z$1?RegCloseKey@@YAJ0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":438996,"/size":28,"@id":"??1CFinalReleaseSentinel@?$TComObject@VCD3D12Device@@@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":440028,"/size":84,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IHKAAAB@@@V?$Valid@$0IIHKAAAB@@@V?$Valid@$0IIHKAAAF@@@V?$Valid@$0IIHKAAAL@@@V?$Valid@$0IIHKAAAE@@@VNoOp@@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@@@VDXGIContractHrBase@@@@QEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":170544,"/size":16,"@id":"?Release@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@W7EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":55976,"/size":388,"@id":"?SampleAdapters@CDXGIFactory@@QEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":271240,"/size":532,"@id":"?SetFailureInfo@StoredFailureInfo@wil@@QEAAXAEBUFailureInfo@2@@Z"}
@@ -12,4 +12,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":185137,"/size":84,"@id":"__DllMainCRTStartup$filt$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":326959,"/size":62,"@id":"`CDXGIOutput::DuplicateOutputInternal'::`1'::catch$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":181132,"/size":27,"@id":"`CDXGISwapChain::InitDirectFlip'::`1'::catch$6"}
-{"/cfg_edges":[],"/instructions":[],"/rva":418756,"/size":12,"@id":"`CDXGISwapChain::PrepareWindowedBltPresent'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":418772,"/size":12,"@id":"`CDXGISwapChain::PrepareWindowedBltPresent'::`1'::dtor$0"}

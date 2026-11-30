@@ -5,10 +5,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":151908,"/size":28,"@id":"?HasTransparency@@YA_NW4DXGI_ALPHA_MODE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":173792,"/size":16,"@id":"?Release@?$CComObject@VCDXGIAdapter@@@ATL@@WEII@EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":291604,"/size":192,"@id":"?_Reserve@?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@IEAAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":506148,"/size":288,"@id":"AslDoesDirectoryExistNtPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":511492,"/size":220,"@id":"AslStringPatternMatchW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":532012,"/size":40,"@id":"AslpFileGetImageNtHeader$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":585256,"/size":60,"@id":"SdbFindNextStringIndexedTag"}
+{"/cfg_edges":[],"/instructions":[],"/rva":506164,"/size":288,"@id":"AslDoesDirectoryExistNtPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":511508,"/size":220,"@id":"AslStringPatternMatchW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":532028,"/size":40,"@id":"AslpFileGetImageNtHeader$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":585272,"/size":60,"@id":"SdbFindNextStringIndexedTag"}
 {"/cfg_edges":[],"/instructions":[],"/rva":396106,"/size":12,"@id":"`<lambda_4f6df00467cbe2667467aaf5acf46b87>::operator()'::`1'::dtor$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":176820,"/size":12,"@id":"`CDXGIFactory::CreateSwapChainValidate'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":184452,"/size":12,"@id":"`CDXGIOutput::TakeOwnershipImpl'::`1'::dtor$0"}

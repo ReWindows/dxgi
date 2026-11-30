@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":73764,"/size":112,"@id":"??$_Sort@PEAU?$pair@PEBUSAdapterDesc@@I@std@@_JVAdapterPerfSorter@@@std@@YAXPEAU?$pair@PEBUSAdapterDesc@@I@0@0_JVAdapterPerfSorter@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":551008,"/size":452,"@id":"SdbpOpenLocalDatabaseEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":551024,"/size":452,"@id":"SdbpOpenLocalDatabaseEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":183823,"/size":16,"@id":"`ATL::CComCachedTearOffObject<CDXGISwapChainDWMLegacy>::CComCachedTearOffObject<CDXGISwapChainDWMLegacy>'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":380941,"/size":12,"@id":"`CDXGIFactory::EnumOutputByLuid'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":388669,"/size":12,"@id":"`CDXGIFactory::OnPrintScreen'::`1'::dtor$1"}

@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":171888,"/size":12,"@id":"?AddRef@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@WHI@EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":16816,"/size":177,"@id":"?GetMaximumFrameLatency@CDXGISwapChain@@UEAAJPEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":90756,"/size":36,"@id":"?IsYUVSwapChain@CDXGISwapChain@@QEBA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":481408,"/size":208,"@id":"?Release@?$CUseCountedObject@VCD3D12Fence@@@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":481424,"/size":208,"@id":"?Release@?$CUseCountedObject@VCD3D12Fence@@@@UEAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":157355,"/size":18,"@id":"__imp_load_GetDisplayConfigBufferSizes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":374181,"/size":12,"@id":"`CDXGIFactory::CreateIndirectSwapChainImpl'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4816,"/size":12,"@id":"`dynamic initializer for 'ProxyWindowClass''"}

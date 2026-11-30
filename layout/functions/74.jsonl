@@ -8,5 +8,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":273028,"/size":208,"@id":"?assign@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAAEAV12@AEBV12@_K1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":37020,"/size":56,"@id":"McGenEventRegister"}
 {"/cfg_edges":[],"/instructions":[],"/rva":185221,"/size":84,"@id":"__DllMainCRTStartup$filt$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":450552,"/size":12,"@id":"`CDXGILightweightDevice::CreateForAdapter'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":450568,"/size":12,"@id":"`CDXGILightweightDevice::CreateForAdapter'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":279300,"/size":12,"@id":"`CDXGIOutputDuplication::AcquireNextFrame'::`1'::dtor$3"}

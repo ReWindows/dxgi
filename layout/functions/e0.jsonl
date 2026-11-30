@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":348088,"/size":88,"@id":"??1?$list@PEAVCDXGIAdapter@@V?$allocator@PEAVCDXGIAdapter@@@std@@@std@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":372360,"/size":298,"@id":"?ApplicationPresentationModeImpl@CDXGIFactory@@QEAAJPEAUHWND__@@PEAXPEAW4DXGI_APPLICATION_PRESENT_MODE@@AEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":114880,"/size":289,"@id":"?GetDescImpl@CDXGIOutput@@AEAAJAEAY0CA@$$CBGPEAUDXGI_OUTPUT_DESC1@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":413152,"/size":224,"@id":"?GetRotation@CDXGISwapChain@@UEAAJPEAW4DXGI_MODE_ROTATION@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":413168,"/size":224,"@id":"?GetRotation@CDXGISwapChain@@UEAAJPEAW4DXGI_MODE_ROTATION@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":105624,"/size":50,"@id":"?_Erase@?$_Tree@V?$_Tmap_traits@U_LUID@@_NU?$less@U_LUID@@@std@@V?$allocator@U?$pair@$$CBU_LUID@@_N@std@@@3@$0A@@std@@@std@@IEAAXPEAU?$_Tree_node@U?$pair@$$CBU_LUID@@_N@std@@PEAX@2@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":33056,"/size":52,"@id":"?wil_details_GetNtDllModuleHandle@@YAPEAUHINSTANCE__@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":587988,"/size":204,"@id":"SdbGetEntryFlags"}
+{"/cfg_edges":[],"/instructions":[],"/rva":588004,"/size":204,"@id":"SdbGetEntryFlags"}
 {"/cfg_edges":[],"/instructions":[],"/rva":379168,"/size":12,"@id":"`CDXGIFactory::DumpObject'::`1'::dtor$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":283040,"/size":12,"@id":"`CDXGIOutputDuplication::Initialize'::`1'::dtor$6"}
 {"/cfg_edges":[],"/instructions":[],"/rva":179293,"/size":32,"@id":"`std::vector<SOutputDesc,std::allocator<SOutputDesc> >::_Reallocate'::`1'::catch$0"}

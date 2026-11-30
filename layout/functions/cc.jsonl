@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":268492,"/size":164,"@id":"?Clear@ThreadLocalData@details_abi@wil@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":387612,"/size":1045,"@id":"?OnPrintScreen@CDXGIFactory@@QEAAH_KPEAUHWND__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":174240,"/size":16,"@id":"?Release@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WII@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":488648,"/size":488,"@id":"?ReportTraceLoggingFailure@TraceLoggingProvider@wil@@IEAAXAEBUFailureInfo@2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":436332,"/size":140,"@id":"McTemplateU0ppq"}
+{"/cfg_edges":[],"/instructions":[],"/rva":488664,"/size":488,"@id":"?ReportTraceLoggingFailure@TraceLoggingProvider@wil@@IEAAXAEBUFailureInfo@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":436348,"/size":140,"@id":"McTemplateU0ppq"}
 {"/cfg_edges":[],"/instructions":[],"/rva":162444,"/size":20,"@id":"__imp_load_CoCreateInstance"}
 {"/cfg_edges":[],"/instructions":[],"/rva":334362,"/size":40,"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::catch$17"}
 {"/cfg_edges":[],"/instructions":[],"/rva":184860,"/size":32,"@id":"`std::_Tree_buy<std::pair<_LUID const ,int>,std::allocator<std::pair<_LUID const ,int> > >::_Buynode<std::pair<_LUID,int> >'::`1'::catch$0"}

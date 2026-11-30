@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":365520,"/size":346,"@id":"??$_Med3@PEAUSAdapterDesc@@@std@@YAXPEAUSAdapterDesc@@00@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":409472,"/size":144,"@id":"?GetBufferLayoutInfoTest@CDXGISwapChain@@UEAAXPEAUDXGI_BUFFER_LAYOUT_INFO_TEST@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":409488,"/size":144,"@id":"?GetBufferLayoutInfoTest@CDXGISwapChain@@UEAAXPEAUDXGI_BUFFER_LAYOUT_INFO_TEST@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":171016,"/size":488,"@id":"?GetCoinVelocityExperimentConfig@@YA?AUDxgExperimentConfig@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":146952,"/size":64,"@id":"?GetName@CD3D11FormatHelper@@SAPEBDW4DXGI_FORMAT@@_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":385936,"/size":16,"@id":"?GetPrivateData@CDXGIFactory@@UEAAJAEBU_GUID@@PEAIPEAX@Z"}
@@ -7,7 +7,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":391456,"/size":96,"@id":"?WatchdogThreadWindowProc@@YA_JPEAUHWND__@@I_K_J@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":15120,"/size":88,"@id":"?WilApiImpl_UnsubscribeFeatureStateChangeNotification@details@wil@@YAXPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":162464,"/size":12,"@id":"ApiSetQueryApiSetPresence"}
-{"/cfg_edges":[],"/instructions":[],"/rva":505916,"/size":72,"@id":"RtlStringCchCopyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":505932,"/size":72,"@id":"RtlStringCchCopyW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":157090,"/size":18,"@id":"__imp_load_UnionRect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":374205,"/size":12,"@id":"`CDXGIFactory::CreateIndirectSwapChainImpl'::`1'::dtor$3"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4096,"/size":12,"@id":"`dynamic initializer for 'std::_Error_objects<int>::_Generic_object''"}

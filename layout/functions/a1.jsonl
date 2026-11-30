@@ -4,6 +4,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":389328,"/size":256,"@id":"?Release@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@UEAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":174192,"/size":16,"@id":"?Release@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WBA@EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":334290,"/size":12,"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":409147,"/size":78,"@id":"`CDXGISwapChain::FlipHybridPrimary'::`1'::catch$8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":409163,"/size":78,"@id":"`CDXGISwapChain::FlipHybridPrimary'::`1'::catch$8"}
 {"/cfg_edges":[],"/instructions":[],"/rva":182697,"/size":12,"@id":"`CDXGISwapChain::ScenarioResizeBuffers'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":486546,"/size":12,"@id":"`ProxyWindow::PromoteWindowHelper'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":486562,"/size":12,"@id":"`ProxyWindow::PromoteWindowHelper'::`1'::dtor$0"}

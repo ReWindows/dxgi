@@ -5,14 +5,14 @@
 {"/rva":618408,"/size":0,"/vaddr":6443069352,"@id":"??_7?$CDelegatingUseCountedObject@VCD3D12Resource@@@@6BIDXGISurface@@@"}
 {"/rva":641248,"/size":0,"/vaddr":6443092192,"@id":"??_C@_0BD@NMAJJEIN@App?5window?5cloaked@"}
 {"/rva":628760,"/size":0,"/vaddr":6443079704,"@id":"??_C@_0CD@LMEDILG@DisableMaximizedWindowedFullscr@"}
-{"/rva":688624,"/size":0,"/vaddr":6443139568,"@id":"??_C@_0CN@KKHNGCDN@AslRegistryBuildUserPath?5failed@"}
-{"/rva":469584,"/size":64,"/vaddr":6442920528,"@id":"?AddRef@?$CUseCountedObject@VCD3D12Fence@@@@UEAAKXZ"}
+{"/rva":688648,"/size":0,"/vaddr":6443139592,"@id":"??_C@_0CN@KKHNGCDN@AslRegistryBuildUserPath?5failed@"}
+{"/rva":469600,"/size":64,"/vaddr":6442920544,"@id":"?AddRef@?$CUseCountedObject@VCD3D12Fence@@@@UEAAKXZ"}
 {"/rva":349448,"/size":116,"/vaddr":6442800392,"@id":"?AtlCallTermFunc@ATL@@YAXPEAU_ATL_MODULE70@1@@Z"}
 {"/rva":132672,"/size":0,"/vaddr":6442583616,"@id":"?PIXBeginCapture@@YAJIPEAX@Z"}
 {"/rva":340224,"/size":32,"/vaddr":6442791168,"@id":"?QueryInterface@?$CComObject@VCDXGIOutputDuplication@@@ATL@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":13280,"/size":0,"/vaddr":6442464224,"@id":"?SetColorSpace1@CDXGISwapChain@@UEAAJW4DXGI_COLOR_SPACE_TYPE@@@Z"}
 {"/rva":341696,"/size":0,"/vaddr":6442792640,"@id":"?SetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGILightweightDevice@@@@UEAAJAEBU_GUID@@IPEBX@Z"}
-{"/rva":457832,"/size":188,"/vaddr":6442908776,"@id":"?erase@?$vector@V?$CComPtr@UIDXGIResource@@@ATL@@V?$allocator@V?$CComPtr@UIDXGIResource@@@ATL@@@std@@@std@@QEAA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@V?$CComPtr@UIDXGIResource@@@ATL@@@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@V?$CComPtr@UIDXGIResource@@@ATL@@@std@@@std@@@2@0@Z"}
+{"/rva":457848,"/size":188,"/vaddr":6442908792,"@id":"?erase@?$vector@V?$CComPtr@UIDXGIResource@@@ATL@@V?$allocator@V?$CComPtr@UIDXGIResource@@@ATL@@@std@@@std@@QEAA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@V?$CComPtr@UIDXGIResource@@@ATL@@@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@V?$CComPtr@UIDXGIResource@@@ATL@@@std@@@std@@@2@0@Z"}
 {"/procedure_size":1132,"/rva":70144,"/size":1132,"/vaddr":6442521088,"@id":"CDXGIBaseAdapter::LoadThunks"}
 {"/rva":778568,"/size":0,"/vaddr":6443229512,"@id":"_CT??_R0J@84"}
 {"/rva":621888,"/size":0,"/vaddr":6443072832,"@id":"__imp_D3DKMTCacheHybridQueryValue"}

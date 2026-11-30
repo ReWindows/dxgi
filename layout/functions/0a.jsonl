@@ -7,7 +7,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":362692,"/size":64,"@id":"?reserve@?$vector@PEAVCDXGISwapChain@@V?$allocator@PEAVCDXGISwapChain@@@std@@@std@@QEAAX_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":185053,"/size":84,"@id":"__DllMainCRTStartup$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":157843,"/size":21,"@id":"__imp_load_DeleteDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":471212,"/size":37,"@id":"`CD3D12Device::CreateFence'::`1'::catch$4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":449569,"/size":12,"@id":"`CDXGIIndirectSwapChain::AddBuffer'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":471228,"/size":37,"@id":"`CD3D12Device::CreateFence'::`1'::catch$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":449585,"/size":12,"@id":"`CDXGIIndirectSwapChain::AddBuffer'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":330834,"/size":12,"@id":"`CDXGIOutput::FindClosestMatchingModeImpl'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":179232,"/size":19,"@id":"`SAdapterDesc::SAdapterDesc'::`1'::dtor$1"}

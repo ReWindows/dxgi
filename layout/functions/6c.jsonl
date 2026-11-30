@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":410104,"/size":453,"@id":"?GetContainedOutputHwnd@@YAJPEAUHWND__@@AEBV?$CComPtr@VCDXGIFactory@@@ATL@@PEAVCDXGIAdapter@@PEAPEAUIDXGIOutput@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":410576,"/size":96,"@id":"?GetCoreWindow@CDXGISwapChain@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":475984,"/size":304,"@id":"?GetCurrentResourceAndCommandQueue@CD3D12Device@@UEAAJAEBU_GUID@@PEAPEAX01@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":410120,"/size":453,"@id":"?GetContainedOutputHwnd@@YAJPEAUHWND__@@AEBV?$CComPtr@VCDXGIFactory@@@ATL@@PEAVCDXGIAdapter@@PEAPEAUIDXGIOutput@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":410592,"/size":96,"@id":"?GetCoreWindow@CDXGISwapChain@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":476000,"/size":304,"@id":"?GetCurrentResourceAndCommandQueue@CD3D12Device@@UEAAJAEBU_GUID@@PEAPEAX01@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":334444,"/size":728,"@id":"?GetDisplaySurfaceDataForDIB@CDXGIOutput@@QEAAJPEAVCDXGISurfaceDIBSection@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":386144,"/size":212,"@id":"?GetWindowAssociation@CDXGIFactory@@UEAAJPEAPEAUHWND__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":353444,"/size":468,"@id":"?IsDriverVersionInBlockListVersionString@CDriverBlockList@@AEBA_N_KPEBG@Z"}
@@ -15,8 +15,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":29408,"/size":116,"@id":"?WilApiImpl_GetFeatureEnabledState@details@wil@@YA?AW4FEATURE_ENABLED_STATE@@IW4FEATURE_CHANGE_TIME@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":63832,"/size":251,"@id":"?_Reallocate@?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@IEAAX_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":274464,"/size":16,"@id":"?name@_Iostream_error_category@std@@UEBAPEBDXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":543936,"/size":252,"@id":"SdbQueryGetExtraFlags"}
+{"/cfg_edges":[],"/instructions":[],"/rva":543952,"/size":252,"@id":"SdbQueryGetExtraFlags"}
 {"/cfg_edges":[],"/instructions":[],"/rva":155872,"/size":96,"@id":"_IsNonwritableInCurrentImage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":450824,"/size":12,"@id":"`ATL::CComObject<CDXGILightweightDevice>::CreateInstance'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":450840,"/size":12,"@id":"`ATL::CComObject<CDXGILightweightDevice>::CreateInstance'::`1'::dtor$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":294241,"/size":37,"@id":"`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC1>'::`1'::catch$4"}
 {"/cfg_edges":[],"/instructions":[],"/rva":392774,"/size":12,"@id":"`std::vector<SAdapterDesc,std::allocator<SAdapterDesc> >::_Insert_n'::`1'::dtor$1"}

@@ -5,7 +5,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":174816,"/size":16,"@id":"?Release@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@WBA@EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":28472,"/size":168,"@id":"?SubscribeToEnabledStateChanges@FeatureStateManager@details@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":345240,"/size":220,"@id":"McTemplateU0pqqqqqqq"}
-{"/cfg_edges":[],"/instructions":[],"/rva":562320,"/size":316,"@id":"SdbpGetExeEntryFlags"}
+{"/cfg_edges":[],"/instructions":[],"/rva":562336,"/size":316,"@id":"SdbpGetExeEntryFlags"}
 {"/cfg_edges":[],"/instructions":[],"/rva":372658,"/size":12,"@id":"`CDXGIFactory::ApplicationPresentationModeImpl'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":177584,"/size":41,"@id":"`CDXGISwapChain::PresentImplCore'::`1'::dtor$4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":458366,"/size":32,"@id":"`std::vector<IDXGIResource *,std::allocator<IDXGIResource *> >::resize'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":458382,"/size":32,"@id":"`std::vector<IDXGIResource *,std::allocator<IDXGIResource *> >::resize'::`1'::catch$0"}

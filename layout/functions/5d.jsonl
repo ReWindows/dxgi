@@ -7,13 +7,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":288476,"/size":116,"@id":"?IsDesktopAccessible@CDXGIAdapter@@QEBAHI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":141704,"/size":550,"@id":"?PrepWin32AndReturnAddRefedOutput@CPrepWin32Sentinel@CDXGISwapChain@@AEAAXPEAVCDXGIOutput@@PEBUDXGI_MODE_DESC1@@PEAUCDXGIEnumeratedMode@@II_NPEAPEAV3@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":270256,"/size":16,"@id":"?RecordSRUMFeatureUsage@details@wil@@YAXIII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":442064,"/size":32,"@id":"?SetFrontBufferRenderingMode@CDXGISwapChainDWMLegacy@@UEAAJH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":442080,"/size":32,"@id":"?SetFrontBufferRenderingMode@CDXGISwapChainDWMLegacy@@UEAAJH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":174352,"/size":16,"@id":"?SetPrivateData@CDXGISwapChain@@WHI@EAAJAEBU_GUID@@IPEBX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":432700,"/size":56,"@id":"?SyncIntervalToDDIFlipInterval@@YA?AW4D3DDDI_FLIPINTERVAL_TYPE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":439976,"/size":36,"@id":"?ULongLongMult@@YAJ_K0PEA_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":432716,"/size":56,"@id":"?SyncIntervalToDDIFlipInterval@@YA?AW4D3DDDI_FLIPINTERVAL_TYPE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":439992,"/size":36,"@id":"?ULongLongMult@@YAJ_K0PEA_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":344332,"/size":192,"@id":"?push_back@?$vector@UCDXGIEnumeratedMode@@V?$allocator@UCDXGIEnumeratedMode@@@std@@@std@@QEAAX$$QEAUCDXGIEnumeratedMode@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":538500,"/size":116,"@id":"AslpImageRvaToVa"}
-{"/cfg_edges":[],"/instructions":[],"/rva":561072,"/size":88,"@id":"SdbpCheckRuntimePlatform"}
-{"/cfg_edges":[],"/instructions":[],"/rva":466696,"/size":12,"@id":"`CUseCountedObject<CD3D12Resource>::CUseCountedObject<CD3D12Resource>'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":538516,"/size":116,"@id":"AslpImageRvaToVa"}
+{"/cfg_edges":[],"/instructions":[],"/rva":561088,"/size":88,"@id":"SdbpCheckRuntimePlatform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":466712,"/size":12,"@id":"`CUseCountedObject<CD3D12Resource>::CUseCountedObject<CD3D12Resource>'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":325752,"/size":12,"@id":"`CopySrcToStagingSurface'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":183244,"/size":46,"@id":"`std::_Hash<std::_Umap_traits<SGuid,CPrivateData,std::_Uhash_compare<SGuid,std::hash<SGuid>,std::equal_to<SGuid> >,std::allocator<std::pair<SGuid const ,CPrivateData> >,0> >::_Insert<std::pair<SGuid const ,CPrivateData> &,std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<SGuid const ,CPrivateData> > > > >'::`1'::catch$0"}

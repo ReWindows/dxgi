@@ -4,18 +4,18 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":277292,"/size":72,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAHAAFH@@@V?$Valid@$0IIHKAACG@@@V?$Valid@$0IIHKAACH@@@V?$Valid@$0IIHKAAAB@@@VNoOp@@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@@@VDXGIContractHrBase@@@@QEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":287648,"/size":64,"@id":"??_E?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@UEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":22064,"/size":43,"@id":"??_E?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@UEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":400064,"/size":44,"@id":"?ConvertInvalidPresentCountToZero@CDXGISwapChain@@IEBAII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":400080,"/size":44,"@id":"?ConvertInvalidPresentCountToZero@CDXGISwapChain@@IEBAII@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":328272,"/size":415,"@id":"?FindClosestMatchingMode@CDXGIOutput@@UEAAJPEBUDXGI_MODE_DESC@@PEAU2@PEAUIUnknown@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":483936,"/size":160,"@id":"?GetPrivateData@CD3D12Resource@@UEAAJAEBU_GUID@@PEAIPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":462256,"/size":208,"@id":"?LogHighDpiCompatShimEvent_Worker@CDXGITelemetryHelper@@AEAAXW4DXGI_TLM_HIGH_DPI_SHIM_API@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":483952,"/size":160,"@id":"?GetPrivateData@CD3D12Resource@@UEAAJAEBU_GUID@@PEAIPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":462272,"/size":208,"@id":"?LogHighDpiCompatShimEvent_Worker@CDXGITelemetryHelper@@AEAAXW4DXGI_TLM_HIGH_DPI_SHIM_API@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":130700,"/size":334,"@id":"?PresentFullscreenFlip@CDXGISwapChain@@AEAAJPEAUIDXGIResource@@0IIPEAU_D3DKMT_PRESENT@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":173248,"/size":16,"@id":"?QueryInterface@?$CComObject@VCDXGIAdapter@@@ATL@@WII@EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":163392,"/size":16,"@id":"?RecordHRESULTAlways@@YAXJPEBD0H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":488228,"/size":420,"@id":"?ReportTelemetryFailure@TraceLoggingProvider@wil@@IEAAXAEBUFailureInfo@2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":465740,"/size":24,"@id":"?_Xlen@?$vector@U?$pair@PEBUSAdapterDesc@@I@std@@V?$allocator@U?$pair@PEBUSAdapterDesc@@I@std@@@2@@std@@IEBAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":503796,"/size":308,"@id":"AslEnvGetSysNativeDirPathForGuestBuf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":488244,"/size":420,"@id":"?ReportTelemetryFailure@TraceLoggingProvider@wil@@IEAAXAEBUFailureInfo@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":465756,"/size":24,"@id":"?_Xlen@?$vector@U?$pair@PEBUSAdapterDesc@@I@std@@V?$allocator@U?$pair@PEBUSAdapterDesc@@I@std@@@2@@std@@IEBAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":503812,"/size":308,"@id":"AslEnvGetSysNativeDirPathForGuestBuf"}
 {"/cfg_edges":[],"/instructions":[],"/rva":393328,"/size":156,"@id":"McTemplateU0pqqZRZR"}
 {"/cfg_edges":[],"/instructions":[],"/rva":162027,"/size":139,"@id":"__imp_load_RoGetMatchingRestrictedErrorInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":467596,"/size":19,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$10"}
+{"/cfg_edges":[],"/instructions":[],"/rva":467612,"/size":19,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$10"}
 {"/cfg_edges":[],"/instructions":[],"/rva":388681,"/size":45,"@id":"`CDXGIFactory::OnPrintScreen'::`1'::catch$8"}
 {"/cfg_edges":[],"/instructions":[],"/rva":367917,"/size":12,"@id":"`std::_Unguarded_partition<SAdapterDesc *>'::`1'::dtor$8"}

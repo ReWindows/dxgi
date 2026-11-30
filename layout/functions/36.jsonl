@@ -1,13 +1,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":365908,"/size":208,"@id":"??$_Median@PEAUSAdapterDesc@@@std@@YAXPEAUSAdapterDesc@@00@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":287768,"/size":130,"@id":"?CreateInstance@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@SAJPEAPEAV12@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":125776,"/size":223,"@id":"?CreateSoftwareAdapter@CDXGIFactory@@UEAAJPEAUHINSTANCE__@@PEAPEAUIDXGIAdapter@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":452412,"/size":144,"@id":"?GetMetaDataInternal@CDXGIIndirectSwapChain@@AEAAJIPEAXPEAI_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":452428,"/size":144,"@id":"?GetMetaDataInternal@CDXGIIndirectSwapChain@@AEAAJIPEAXPEAI_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":13352,"/size":74,"@id":"?IsColorSpaceSupported@CDXGISwapChain@@QEAA_NW4DXGI_COLOR_SPACE_TYPE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":269972,"/size":228,"@id":"?QueueBackgroundSRUMUsageReporting@FeatureStateManager@details@wil@@QEAAXIGI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":122504,"/size":140,"@id":"?ReportFailure_GetLastErrorHr@details@wil@@YAJPEAXIPEBD110W4FailureType@2@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":390160,"/size":28,"@id":"?SetPrivateData@CDXGISwapChain@@UEAAJAEBU_GUID@@IPEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":287576,"/size":65,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2147942487>,Valid<2147942414>,Valid<2289696770>,Valid<2289696802>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,`CDXGIAdapter::EnumOutputs2'::`2'::SAPIETWHelper>::operator long"}
-{"/cfg_edges":[],"/instructions":[],"/rva":571412,"/size":268,"@id":"SdbGetDatabaseID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":571428,"/size":268,"@id":"SdbGetDatabaseID"}
 {"/cfg_edges":[],"/instructions":[],"/rva":327754,"/size":12,"@id":"`CDXGIOutput::FillModeDescFromDesktopWithQDC'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":181183,"/size":12,"@id":"`CDXGISwapChain::BindToDwm'::`1'::dtor$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":184213,"/size":12,"@id":"`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::dtor$6"}

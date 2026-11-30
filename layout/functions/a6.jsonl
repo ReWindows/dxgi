@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":268164,"/size":28,"@id":"??1?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":475228,"/size":100,"@id":"?GetBaseAdapter@CD3D12Device@@AEAAJAEAV?$CComPtr@UIDXGIAdapter@@@ATL@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":475244,"/size":100,"@id":"?GetBaseAdapter@CD3D12Device@@AEAAJAEAV?$CComPtr@UIDXGIAdapter@@@ATL@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":111104,"/size":32,"@id":"?ReleaseLock@?$CLockedIndirectFactoryChild@VCDXGIAdapter@@@@UEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":174320,"/size":16,"@id":"?ResizeBuffers@CDXGISwapChain@@WHI@EAAJIIIW4DXGI_FORMAT@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":457248,"/size":128,"@id":"?_Reserve@?$vector@IV?$allocator@I@std@@@std@@IEAAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":457264,"/size":128,"@id":"?_Reserve@?$vector@IV?$allocator@I@std@@@std@@IEAAX_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":164888,"/size":40,"@id":"?__private_IsEnabled@?$Feature@U__WilFeatureTraits_Feature_DXGI_DList_Reparenting_Decision@@@wil@@SA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":339425,"/size":12,"@id":"`IsCompatibleWithDevice'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":168102,"/size":12,"@id":"pow"}

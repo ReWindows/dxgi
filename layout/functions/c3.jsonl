@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":398476,"/size":1520,"@id":"?CheckMultiplaneOverlaySupportInternal@CDXGISwapChain@@QEAAJIPEBUDXGI_CHECK_MULTIPLANEOVERLAYSUPPORT_PLANE_INFO@@PEAH11@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":476288,"/size":144,"@id":"?GetDesc@CD3D12Device@@UEAAJPEAUIDXGIResource@@PEAUDXGI_SURFACE_DESC@@PEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":512020,"/size":336,"@id":"AslStringUpcaseToMultiByteN"}
-{"/cfg_edges":[],"/instructions":[],"/rva":521432,"/size":236,"@id":"AslpPathWildcardFreeFindContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":398492,"/size":1520,"@id":"?CheckMultiplaneOverlaySupportInternal@CDXGISwapChain@@QEAAJIPEBUDXGI_CHECK_MULTIPLANEOVERLAYSUPPORT_PLANE_INFO@@PEAH11@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":476304,"/size":144,"@id":"?GetDesc@CD3D12Device@@UEAAJPEAUIDXGIResource@@PEAUDXGI_SURFACE_DESC@@PEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":512036,"/size":336,"@id":"AslStringUpcaseToMultiByteN"}
+{"/cfg_edges":[],"/instructions":[],"/rva":521448,"/size":236,"@id":"AslpPathWildcardFreeFindContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":180676,"/size":12,"@id":"`CDXGIFactory::MakeWindowAssociation'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":179104,"/size":32,"@id":"`std::vector<SOutputDesc,std::allocator<SOutputDesc> >::vector<SOutputDesc,std::allocator<SOutputDesc> >'::`1'::catch$0"}

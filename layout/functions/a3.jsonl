@@ -5,10 +5,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":340416,"/size":16,"@id":"?ReleaseOwnership@CDXGIOutput@@UEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":270712,"/size":40,"@id":"?ResultStringSize@details@wil@@YA_KPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":83276,"/size":140,"@id":"?_Init@?$_Hash@V?$_Umap_traits@PEAUHWND__@@UDCompositionInfo@CLazyModule@@V?$_Uhash_compare@PEAUHWND__@@U?$hash@PEAUHWND__@@@std@@U?$equal_to@PEAUHWND__@@@3@@std@@V?$allocator@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@@5@$0A@@std@@@std@@IEAAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":506076,"/size":72,"@id":"AslComputeCrc32"}
-{"/cfg_edges":[],"/instructions":[],"/rva":522780,"/size":124,"@id":"RtlUnicodeStringCatString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":506092,"/size":72,"@id":"AslComputeCrc32"}
+{"/cfg_edges":[],"/instructions":[],"/rva":522796,"/size":124,"@id":"RtlUnicodeStringCatString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":158715,"/size":139,"@id":"__imp_load_CreateRectRgnIndirect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":279312,"/size":12,"@id":"`CDXGIOutputDuplication::AcquireNextFrame'::`1'::dtor$4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":466720,"/size":12,"@id":"`CUseCountedObject<CD3D12Resource>::CUseCountedObject<CD3D12Resource>'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":466736,"/size":12,"@id":"`CUseCountedObject<CD3D12Resource>::CUseCountedObject<CD3D12Resource>'::`1'::dtor$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":178002,"/size":32,"@id":"`std::vector<SAdapterDesc,std::allocator<SAdapterDesc> >::_Reallocate'::`1'::catch$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":166472,"/size":60,"@id":"wil::details::lambda_call<<lambda_fc993dcf03fe33592c482812689c978f> >::~lambda_call<<lambda_fc993dcf03fe33592c482812689c978f> >"}

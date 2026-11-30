@@ -5,9 +5,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":280560,"/size":400,"@id":"?GetFramePointerShape@CDXGIOutputDuplication@@UEAAJIPEAXPEAIPEAUDXGI_OUTDUPL_POINTER_SHAPE_INFO@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":353136,"/size":84,"@id":"?GetMarshalSizeMax@FtmBase@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAXK1KPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":288440,"/size":36,"@id":"?IsD3D10Level9@@YA_NPEAUHINSTANCE__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":529492,"/size":40,"@id":"AslpFileGetClrVersion$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":585864,"/size":224,"@id":"SdbpBinarySearchFirst"}
-{"/cfg_edges":[],"/instructions":[],"/rva":578728,"/size":64,"@id":"SdbpCheckUptoVersion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":529508,"/size":40,"@id":"AslpFileGetClrVersion$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":585880,"/size":224,"@id":"SdbpBinarySearchFirst"}
+{"/cfg_edges":[],"/instructions":[],"/rva":578744,"/size":64,"@id":"SdbpCheckUptoVersion"}
 {"/cfg_edges":[],"/instructions":[],"/rva":374909,"/size":12,"@id":"`CDXGIFactory::CreateOutputFromHandle'::`1'::dtor$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":177024,"/size":37,"@id":"`CDXGIOutput::CheckOverlaySupport'::`1'::catch$7"}
 {"/cfg_edges":[],"/instructions":[],"/rva":382812,"/size":12,"@id":"`FullscreenWatchdogThreadWorker'::`1'::dtor$1"}

@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":267580,"/size":48,"@id":"??0?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAA@PEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":469700,"/size":140,"@id":"?AdjustPresentLimitSemaphore@CD3D12Device@@AEAAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":469716,"/size":140,"@id":"?AdjustPresentLimitSemaphore@CD3D12Device@@AEAAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":74236,"/size":99,"@id":"?FinalRelease@CDXGIOutput@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":384600,"/size":287,"@id":"?GetListOfNotPresentingFullscreenSwapChains@CDXGIFactory@@QEAAXPEAV?$list@PEAVCDXGISwapChain@@V?$allocator@PEAVCDXGISwapChain@@@std@@@std@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":429692,"/size":185,"@id":"?SetHybridCrossAdapterFlip@CDXGISwapChain@@AEAAJ_NAEBU_LUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":429708,"/size":185,"@id":"?SetHybridCrossAdapterFlip@CDXGISwapChain@@AEAAJ_NAEBU_LUID@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":174400,"/size":16,"@id":"?SetPrivateDataInterface@CDXGISwapChain@@WHI@EAAJAEBU_GUID@@PEBUIUnknown@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":482608,"/size":32,"@id":"?UCAddUse@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":482624,"/size":32,"@id":"?UCAddUse@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@UEAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":330945,"/size":96,"@id":"`CDXGIOutput::FindClosestMatchingModeImpl'::`1'::catch$24"}
-{"/cfg_edges":[],"/instructions":[],"/rva":403832,"/size":12,"@id":"`CDXGISwapChain::CreateProxyFlipHelper'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":403848,"/size":12,"@id":"`CDXGISwapChain::CreateProxyFlipHelper'::`1'::dtor$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":185861,"/size":66,"@id":"`__ArrayUnwind'::`1'::filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4384,"/size":15,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeStagingSRUMFeatureReporting''"}

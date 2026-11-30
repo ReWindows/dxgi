@@ -3,13 +3,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":128528,"/size":92,"@id":"?AtlComPtrAssign@ATL@@YAPEAUIUnknown@@PEAPEAU2@PEAU2@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":50964,"/size":44,"@id":"?Init@CComCriticalSection@ATL@@QEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":280988,"/size":1947,"@id":"?Initialize@CDXGIOutputDuplication@@QEAAJPEAUIUnknown@@PEAVCDXGIBaseAdapter@@PEAVCDXGIOutput@@AEBUDXGI_OUTDUPL_DESC@@IPEBW4DXGI_FORMAT@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":463084,"/size":196,"@id":"?LogTakeOwnershipCall@CDXGITelemetryHelper@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":417040,"/size":1716,"@id":"?PrepareWindowedBltPresent@CDXGISwapChain@@QEAA?AW4PresentPath@1@_N0IAEAV?$DXGITrack@J@@AEA_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":463100,"/size":196,"@id":"?LogTakeOwnershipCall@CDXGITelemetryHelper@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":417056,"/size":1716,"@id":"?PrepareWindowedBltPresent@CDXGISwapChain@@QEAA?AW4PresentPath@1@_N0IAEAV?$DXGITrack@J@@AEA_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":132640,"/size":16,"@id":"?Rotation@CSourceBits@@UEAA?AW4DXGI_MODE_ROTATION@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":356928,"/size":44,"@id":"?UnmarshalInterface@FtmBase@WRL@Microsoft@@UEAAJPEAUIStream@@AEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":132432,"/size":16,"@id":"?_GetEntries@?$CDXGIDeviceSubObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput6@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":27740,"/size":52,"@id":"?__private_GetVariant@?$Feature@U__WilFeatureTraits_Feature_DXGI_eFSE_Enablement_Policy@@@wil@@SA?AW4Variant_DXGI_eFSE_Enablement_Policy@@W4VariantReportingKind@2@_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":157445,"/size":18,"@id":"__imp_load_MonitorFromRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":409135,"/size":12,"@id":"`CDXGISwapChain::FlipHybridPrimary'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":409151,"/size":12,"@id":"`CDXGISwapChain::FlipHybridPrimary'::`1'::dtor$3"}
 {"/cfg_edges":[],"/instructions":[],"/rva":325764,"/size":12,"@id":"`CopySrcToStagingSurface'::`1'::dtor$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":268336,"/size":38,"@id":"wistd::__function::__func<<lambda_8db0ce862824541f40dfb767113f1e28>,bool __cdecl(void *,unsigned __int64,void *,unsigned __int64,unsigned int)>::`scalar deleting destructor'"}

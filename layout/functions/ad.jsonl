@@ -9,9 +9,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":50432,"/size":365,"@id":"?Initialize@CDXGIFactory@@QEAAJI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":170496,"/size":16,"@id":"?QueryInterface@?$CComObject@VCDXGIOutput@@@ATL@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":174208,"/size":16,"@id":"?Release@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WHI@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":423992,"/size":227,"@id":"?ReleaseUseBuffer@CDXGISwapChain@@KAXPEAUIUnknown@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":424008,"/size":227,"@id":"?ReleaseUseBuffer@CDXGISwapChain@@KAXPEAUIUnknown@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":127948,"/size":56,"@id":"?Unregister@NotificationRegistry@@QEAAJK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":345460,"/size":240,"@id":"McTemplateU0pqqqqqqqq"}
-{"/cfg_edges":[],"/instructions":[],"/rva":438160,"/size":188,"@id":"McTemplateU0ptpppuq"}
+{"/cfg_edges":[],"/instructions":[],"/rva":438176,"/size":188,"@id":"McTemplateU0ptpppuq"}
 {"/cfg_edges":[],"/instructions":[],"/rva":118264,"/size":480,"@id":"QueryUserGPUPreferenceForCurrentProcess"}
 {"/cfg_edges":[],"/instructions":[],"/rva":182491,"/size":12,"@id":"`CDXGISwapChain::FinalRelease'::`1'::dtor$0"}

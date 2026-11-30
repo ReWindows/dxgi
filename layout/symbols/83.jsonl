@@ -2,17 +2,17 @@
 {"/rva":310088,"/size":222,"/vaddr":6442761032,"@id":"??0CClosestMMHelper@@QEAA@AEBUDXGI_MODE_DESC1@@AEBVCDXGIModeDesc@@@Z"}
 {"/rva":102912,"/size":48,"/vaddr":6442553856,"@id":"??3@YAXPEAX@Z"}
 {"/rva":639671,"/size":0,"/vaddr":6443090615,"@id":"??_C@_00CNPNBAHC@@"}
-{"/rva":644720,"/size":0,"/vaddr":6443095664,"@id":"??_C@_0BK@NOCJMOGL@AslpPathWildcardInitStack@"}
+{"/rva":644768,"/size":0,"/vaddr":6443095712,"@id":"??_C@_0BK@NOCJMOGL@AslpPathWildcardInitStack@"}
 {"/rva":631160,"/size":0,"/vaddr":6443082104,"@id":"??_C@_0BP@IBBILBEC@D3DKMTOpenResourceFromNtHandle@"}
-{"/rva":701808,"/size":0,"/vaddr":6443152752,"@id":"??_C@_0CH@DKPEDAPC@Failed?5to?5read?5MATCHING_TEXT?5fi@"}
-{"/rva":644344,"/size":0,"/vaddr":6443095288,"@id":"??_C@_1BI@OAILGCEN@?$AA?$CF?$AAw?$AAs?$AA?2?$AA?$CF?$AAw?$AAs?$AA?2?$AA?$CF?$AAw?$AAs@"}
+{"/rva":701856,"/size":0,"/vaddr":6443152800,"@id":"??_C@_0CH@DKPEDAPC@Failed?5to?5read?5MATCHING_TEXT?5fi@"}
+{"/rva":644392,"/size":0,"/vaddr":6443095336,"@id":"??_C@_1BI@OAILGCEN@?$AA?$CF?$AAw?$AAs?$AA?2?$AA?$CF?$AAw?$AAs?$AA?2?$AA?$CF?$AAw?$AAs@"}
 {"/rva":314672,"/size":0,"/vaddr":6442765616,"@id":"??_ECSourceBits@@UEAAPEAXI@Z"}
 {"/rva":348944,"/size":208,"/vaddr":6442799888,"@id":"??_GCModule@@UEAAPEAXI@Z"}
 {"/rva":154888,"/size":12,"/vaddr":6442605832,"@id":"??_M@YAXPEAX_K1P6AX0@Z@Z"}
-{"/rva":429904,"/size":96,"/vaddr":6442880848,"@id":"?SetPresentDuration@CDXGISwapChain@@UEAAJI@Z"}
+{"/rva":429920,"/size":96,"/vaddr":6442880864,"@id":"?SetPresentDuration@CDXGISwapChain@@UEAAJI@Z"}
 {"/procedure_size":201,"/rva":84468,"/size":201,"/vaddr":6442535412,"@id":"CDXGIFactory::GetDeviceAdapter"}
 {"/procedure_size":25,"/rva":8572,"/size":25,"/vaddr":6442459516,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,`CDXGISwapChain::GetMaximumFrameLatency'::`2'::SAPIETWHelper>::operator long"}
-{"/rva":575008,"/size":176,"/vaddr":6443025952,"@id":"InitOnceGetStringTableOffset"}
+{"/rva":575024,"/size":176,"/vaddr":6443025968,"@id":"InitOnceGetStringTableOffset"}
 {"/rva":852152,"/size":0,"/vaddr":6443303096,"@id":"__imp_ConvertStringSecurityDescriptorToSecurityDescriptorW"}
 {"/rva":621064,"/size":0,"/vaddr":6443072008,"@id":"__imp_GetProcAddress"}
 {"/rva":621656,"/size":0,"/vaddr":6443072600,"@id":"__imp_InitOnceBeginInitialize"}

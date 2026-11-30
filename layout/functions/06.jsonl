@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":303116,"/size":148,"@id":"??$StretchScanline@$0FJ@$0BM@@@YAXPEAEII0II@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":347776,"/size":20,"@id":"??0DCompositionSprite@CLazyModule@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":467796,"/size":48,"@id":"??0ScopedD3D12InternalDeviceChildCreation@@QEAA@PEAUID3D12DebugDeviceInternal@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":467812,"/size":48,"@id":"??0ScopedD3D12InternalDeviceChildCreation@@QEAA@PEAUID3D12DebugDeviceInternal@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":171648,"/size":16,"@id":"?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WMA@EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":24456,"/size":538,"@id":"?CreateFromValueInternal@SemaphoreValue@details_abi@wil@@AEAAJPEBG_N_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":327784,"/size":200,"@id":"?FillModeDescFromRemoteDesktop@CDXGIOutput@@QEAAXPEAUDXGI_MODE_DESC1@@PEAW4DXGI_MODE_ROTATION@@@Z"}

@@ -1,15 +1,15 @@
-{"/rva":705728,"/size":0,"/vaddr":6443156672,"@id":"??_C@_0BI@GGKGBHLM@Error?5reading?5size?5data@"}
-{"/rva":698296,"/size":0,"/vaddr":6443149240,"@id":"??_C@_0BP@IOGLHAL@Failed?5to?5get?5layer?5from?50x?$CFlx@"}
+{"/rva":705752,"/size":0,"/vaddr":6443156696,"@id":"??_C@_0BI@GGKGBHLM@Error?5reading?5size?5data@"}
+{"/rva":698344,"/size":0,"/vaddr":6443149288,"@id":"??_C@_0BP@IOGLHAL@Failed?5to?5get?5layer?5from?50x?$CFlx@"}
 {"/rva":630136,"/size":0,"/vaddr":6443081080,"@id":"??_C@_0BP@LLGBIEFD@D3DKMTQueryAllocationResidency@"}
-{"/rva":399996,"/size":68,"/vaddr":6442850940,"@id":"?Combine@AutoHRGN@@QEAAHPEAUHRGN__@@H@Z"}
+{"/rva":400012,"/size":68,"/vaddr":6442850956,"@id":"?Combine@AutoHRGN@@QEAAHPEAUHRGN__@@H@Z"}
 {"/rva":270772,"/size":60,"/vaddr":6442721716,"@id":"?Return_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z"}
 {"/rva":342928,"/size":56,"/vaddr":6442793872,"@id":"?Unmap@CSourceBitsExistingDXGISurface@@UEAAXXZ"}
-{"/rva":446544,"/size":80,"/vaddr":6442897488,"@id":"?UnregisterStereoStatusWinRTDisplayPropertiesCB@CDXGIFactory@@UEAAXXZ"}
-{"/rva":482800,"/size":234,"/vaddr":6442933744,"@id":"?WaitForFence@CD3D12Device@@UEAAJPEAUIDXGIFenceInternal@@_KI@Z"}
+{"/rva":446560,"/size":80,"/vaddr":6442897504,"@id":"?UnregisterStereoStatusWinRTDisplayPropertiesCB@CDXGIFactory@@UEAAXXZ"}
+{"/rva":482816,"/size":234,"/vaddr":6442933760,"@id":"?WaitForFence@CD3D12Device@@UEAAJPEAUIDXGIFenceInternal@@_KI@Z"}
 {"/procedure_size":50,"/rva":5252,"/size":50,"/vaddr":6442456196,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,Valid<2289696773>,Valid<2289696779>,Valid<2289696772>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,DXGIContractHrBase>::operator long"}
 {"/rva":628304,"/size":0,"/vaddr":6443079248,"@id":"DXGIEtwProviderGuid"}
-{"/rva":575184,"/size":116,"/vaddr":6443026128,"@id":"SdbGetBinaryTagData"}
-{"/rva":643096,"/size":0,"/vaddr":6443094040,"@id":"_GUID_8b4f173b_2fea_4b80_8f58_4307191ab95d"}
+{"/rva":575200,"/size":116,"/vaddr":6443026144,"@id":"SdbGetBinaryTagData"}
+{"/rva":643144,"/size":0,"/vaddr":6443094088,"@id":"_GUID_8b4f173b_2fea_4b80_8f58_4307191ab95d"}
 {"/rva":779680,"/size":0,"/vaddr":6443230624,"@id":"__DELAY_IMPORT_DESCRIPTOR_dcomp_dll"}
 {"/rva":160940,"/size":139,"/vaddr":6442611884,"@id":"__imp_load_GetWindowCompositionAttribute"}
 {"/rva":622304,"/size":0,"/vaddr":6443073248,"@id":"__imp_wcschr"}

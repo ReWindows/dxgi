@@ -5,9 +5,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":371888,"/size":97,"@id":"??R?$unique_usecntptr_deleter@UIDXGIResource@@@@QEBAXPEAUIDXGIResource@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":78296,"/size":184,"@id":"?GetUMDVersion@CDXGIBaseAdapter@@SA?AT_LARGE_INTEGER@@QEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":270324,"/size":122,"@id":"?Release@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":530074,"/size":40,"@id":"AslpFileGetCrcChecksum$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":530493,"/size":40,"@id":"AslpFileGetExeWrapper$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":525792,"/size":287,"@id":"AslpFileMappingGetFileKind"}
-{"/cfg_edges":[],"/instructions":[],"/rva":522628,"/size":152,"@id":"RtlStringCchCopyNW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":575896,"/size":156,"@id":"SdbReadDWORDTag"}
+{"/cfg_edges":[],"/instructions":[],"/rva":530090,"/size":40,"@id":"AslpFileGetCrcChecksum$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":530509,"/size":40,"@id":"AslpFileGetExeWrapper$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":525808,"/size":287,"@id":"AslpFileMappingGetFileKind"}
+{"/cfg_edges":[],"/instructions":[],"/rva":522644,"/size":152,"@id":"RtlStringCchCopyNW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":575912,"/size":156,"@id":"SdbReadDWORDTag"}
 {"/cfg_edges":[],"/instructions":[],"/rva":181865,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$16"}

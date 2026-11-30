@@ -1,16 +1,16 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":345960,"/size":76,"@id":"??$_Buynode@AEAPEAUHWND__@@UDCompositionInfo@CLazyModule@@@?$_List_buy@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@V?$allocator@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@@2@@std@@QEAAPEAU?$_List_node@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@PEAX@1@PEAU21@0AEAPEAUHWND__@@$$QEAUDCompositionInfo@CLazyModule@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":465764,"/size":160,"@id":"??0SOutputDesc@@QEAA@IAEBU_DISPLAY_DEVICEW@@_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":465780,"/size":160,"@id":"??0SOutputDesc@@QEAA@IAEBU_DISPLAY_DEVICEW@@_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":369752,"/size":12,"@id":"??1?$vector@U_D3DKMT_ADAPTERINFO@@V?$allocator@U_D3DKMT_ADAPTERINFO@@@std@@@std@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":394444,"/size":104,"@id":"??1CETWEvent_IDXGISwapChain_ResizeTarget@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":111984,"/size":25,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAHAAAO@@@V?$Valid@$0IIHKAAAB@@@V?$Valid@$0IIHKAAAE@@@VNoOp@@V5@V5@V5@V5@V5@V5@V5@V5@V5@V5@V5@V5@V5@V5@V5@@@VDXGIContractHrBase@@@@QEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":49564,"/size":114,"@id":"?CreateInstance@?$CComObject@VCDXGIOutput@@@ATL@@SAJPEAPEAV12@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":406832,"/size":524,"@id":"?ExplicitSynch@CDXGISwapChain@@IEAAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":406848,"/size":524,"@id":"?ExplicitSynch@CDXGISwapChain@@IEAAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":132720,"/size":16,"@id":"?GetLockCount@CAtlModule@ATL@@UEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":414176,"/size":20,"@id":"?HasProxyFrontBufferSurface@CDXGISwapChain@@UEAAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":414192,"/size":20,"@id":"?HasProxyFrontBufferSurface@CDXGISwapChain@@UEAAHXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":151680,"/size":32,"@id":"?QueryInterface@?$CComContainedObject@VCDXGISwapChainDWMLegacy@@@ATL@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":105952,"/size":518,"@id":"?ResizeBuffers@CDXGISwapChain@@UEAAJIIIW4DXGI_FORMAT@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":123692,"/size":28,"@id":"?_Eos@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAX_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":120016,"/size":94,"@id":"?_Tidy@?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@IEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":280459,"/size":12,"@id":"`CDXGIOutputDuplication::GetFrameMetaData'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":471548,"/size":12,"@id":"`CDelegatingUseCountedObject<CD3D12Resource>::CreateInstance'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":471564,"/size":12,"@id":"`CDelegatingUseCountedObject<CD3D12Resource>::CreateInstance'::`1'::dtor$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4112,"/size":12,"@id":"`dynamic initializer for 'std::_Error_objects<int>::_Iostream_object''"}

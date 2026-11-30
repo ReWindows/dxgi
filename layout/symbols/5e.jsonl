@@ -1,6 +1,6 @@
 {"/rva":394856,"/size":60,"/vaddr":6442845800,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAB@@@V?$Valid@$0IAAAEAAC@@@VNoOp@@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@@@VDXGIContractHrBase@@@@QEAAJXZ"}
 {"/rva":606880,"/size":0,"/vaddr":6443057824,"@id":"??_7?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@6BIDXGISwapChainXAML@@@"}
-{"/rva":706208,"/size":0,"/vaddr":6443157152,"@id":"??_C@_0ED@DCMDCLGF@RtlRunOnceExecuteOnce?5failed?5fo@"}
+{"/rva":706368,"/size":0,"/vaddr":6443157312,"@id":"??_C@_0ED@DCMDCLGF@RtlRunOnceExecuteOnce?5failed?5fo@"}
 {"/rva":637792,"/size":0,"/vaddr":6443088736,"@id":"??_C@_1EC@KKIIOCKE@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAn?$AAt?$AAu?$AAs@"}
 {"/rva":35988,"/size":0,"/vaddr":6442486932,"@id":"?DllMainInt@CModule@@QEAAHPEAUHINSTANCE__@@KPEAX@Z"}
 {"/rva":133040,"/size":16,"/vaddr":6442583984,"@id":"?GetColorSpace1@CDXGISwapChain@@UEAA?AW4DXGI_COLOR_SPACE_TYPE@@XZ"}
@@ -10,11 +10,11 @@
 {"/rva":272804,"/size":116,"/vaddr":6442723748,"@id":"?_Grow@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAA_N_K_N@Z"}
 {"/rva":291924,"/size":112,"/vaddr":6442742868,"@id":"?erase@?$list@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@V?$allocator@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@2@@std@@QEAA?AV?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@2@V?$_List_const_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@2@@Z"}
 {"/procedure_size":25,"/rva":4784,"/size":25,"/vaddr":6442455728,"@id":"ATL::`dynamic initializer for '_AtlComModule''"}
-{"/rva":515612,"/size":64,"/vaddr":6442966556,"@id":"AslPathWildcardFindClose"}
+{"/rva":515628,"/size":64,"/vaddr":6442966572,"@id":"AslPathWildcardFindClose"}
 {"/procedure_size":109,"/rva":77648,"/size":109,"/vaddr":6442528592,"@id":"CDXGIFactory::QIFactory"}
-{"/rva":489924,"/size":460,"/vaddr":6442940868,"@id":"QueryIHVDListAnswer"}
-{"/rva":573156,"/size":160,"/vaddr":6443024100,"@id":"SdbpGetNextTagId"}
-{"/rva":684432,"/size":0,"/vaddr":6443135376,"@id":"_GUID_5b160d0f_ac1b_4185_8ba8_b3ae42a5a455"}
+{"/rva":489940,"/size":460,"/vaddr":6442940884,"@id":"QueryIHVDListAnswer"}
+{"/rva":573172,"/size":160,"/vaddr":6443024116,"@id":"SdbpGetNextTagId"}
+{"/rva":684480,"/size":0,"/vaddr":6443135424,"@id":"_GUID_5b160d0f_ac1b_4185_8ba8_b3ae42a5a455"}
 {"/rva":622688,"/size":0,"/vaddr":6443073632,"@id":"__imp_RtlpEnsureBufferSize"}
 {"/rva":158908,"/size":18,"/vaddr":6442609852,"@id":"__imp_load_GetRegionData"}
 {"/rva":712024,"/size":0,"/vaddr":6443162968,"@id":"__real@43ff0000"}

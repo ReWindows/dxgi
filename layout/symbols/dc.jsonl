@@ -1,14 +1,14 @@
 {"/rva":366896,"/size":973,"/vaddr":6442817840,"@id":"??$_Unguarded_partition@PEAUSAdapterDesc@@@std@@YA?AU?$pair@PEAUSAdapterDesc@@PEAU1@@0@PEAUSAdapterDesc@@0@Z"}
 {"/rva":170512,"/size":16,"/vaddr":6442621456,"@id":"?QueryInterface@?$CComObject@VCDXGIOutput@@@ATL@@WII@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":433872,"/size":32,"/vaddr":6442884816,"@id":"?UCEstablishCyclicReferences@CPublicUseCountWatcher@@UEAAXXZ"}
+{"/rva":433888,"/size":32,"/vaddr":6442884832,"@id":"?UCEstablishCyclicReferences@CPublicUseCountWatcher@@UEAAXXZ"}
 {"/rva":361384,"/size":0,"/vaddr":6442812328,"@id":"?_Rrotate@?$_Tree@V?$_Tmap_traits@U_LUID@@HU?$less@U_LUID@@@std@@V?$allocator@U?$pair@$$CBU_LUID@@H@std@@@3@$0A@@std@@@std@@IEAAXPEAU?$_Tree_node@U?$pair@$$CBU_LUID@@H@std@@PEAX@2@@Z"}
 {"/rva":815752,"/size":0,"/vaddr":6443266696,"@id":"?g_pfnIsDebuggerPresent@wil@@3P6A_NXZEA"}
 {"/rva":802208,"/size":0,"/vaddr":6443253152,"@id":"?g_pfnThrowResultException@details@wil@@3P6AXAEBUFailureInfo@2@@ZEA"}
-{"/rva":591584,"/size":1132,"/vaddr":6443042528,"@id":"AslPathIsTemporaryInternetFile"}
-{"/rva":676960,"/size":0,"/vaddr":6443127904,"@id":"IDXGISwapChainPartner_SetColorSpace_Stop"}
-{"/procedure_size":100,"/rva":523244,"/size":100,"/vaddr":6442974188,"@id":"RtlUnicodeStringValidateDestWorker"}
+{"/rva":591600,"/size":1132,"/vaddr":6443042544,"@id":"AslPathIsTemporaryInternetFile"}
+{"/rva":677008,"/size":0,"/vaddr":6443127952,"@id":"IDXGISwapChainPartner_SetColorSpace_Stop"}
+{"/procedure_size":100,"/rva":523260,"/size":100,"/vaddr":6442974204,"@id":"RtlUnicodeStringValidateDestWorker"}
 {"/rva":778976,"/size":0,"/vaddr":6443229920,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_rtcore_gdi_object_l1_1_0_dll"}
-{"/procedure_size":16,"/rva":467488,"/size":16,"/vaddr":6442918432,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$4"}
+{"/procedure_size":16,"/rva":467504,"/size":16,"/vaddr":6442918448,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$4"}
 {"/procedure_size":19,"/rva":178544,"/size":19,"/vaddr":6442629488,"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$6"}
 {"/procedure_size":12,"/rva":180712,"/size":12,"/vaddr":6442631656,"@id":"`CDXGIFactory::MakeWindowAssociation'::`1'::dtor$2"}
 {"/procedure_size":32,"/rva":181058,"/size":32,"/vaddr":6442632002,"@id":"`std::_Tree_alloc<0,std::_Tree_base_types<std::pair<_LUID const ,bool>,std::allocator<std::pair<_LUID const ,bool> > > >::_Buyheadnode'::`1'::catch$0"}

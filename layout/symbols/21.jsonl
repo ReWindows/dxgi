@@ -6,7 +6,7 @@
 {"/rva":74344,"/size":200,"/vaddr":6442525288,"@id":"?RemoveOutput@CDXGIAdapter@@QEAAXPEAVCDXGIOutput@@@Z"}
 {"/rva":165304,"/size":100,"/vaddr":6442616248,"@id":"?ReportUsageToService@?$Feature@U__WilFeatureTraits_Feature_Servicing_2002d_24026306@@@wil@@CAX_NW4ReportingKind@2@_K@Z"}
 {"/rva":102960,"/size":0,"/vaddr":6442553904,"@id":"?Unmap@CSourceBitsDIBSection@@UEAAXXZ"}
-{"/rva":677120,"/size":0,"/vaddr":6443128064,"@id":"EventCreateSwapChain"}
+{"/rva":677168,"/size":0,"/vaddr":6443128112,"@id":"EventCreateSwapChain"}
 {"/procedure_size":32,"/rva":131980,"/size":32,"/vaddr":6442582924,"@id":"WindowClass::~WindowClass"}
 {"/rva":620960,"/size":0,"/vaddr":6443071904,"@id":"__imp_CloseHandle"}
 {"/rva":852016,"/size":0,"/vaddr":6443302960,"@id":"__imp_CoTaskMemFree"}

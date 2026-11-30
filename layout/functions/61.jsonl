@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":106696,"/size":476,"@id":"?LogResizeBuffers@CDXGITelemetryHelper@@QEAAXAEBU_LUID@@IIIIIW4DXGI_FORMAT@@11IJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":284144,"/size":32,"@id":"?ReleaseLock@?$CLockedIndirectFactoryChild@VCDXGIOutput@@@@UEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":291412,"/size":192,"@id":"?_Reserve@?$vector@UCallbackRecord@CDestructionNotifier@@V?$allocator@UCallbackRecord@CDestructionNotifier@@@std@@@std@@IEAAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":510764,"/size":360,"@id":"AslStringDuplicate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":510780,"/size":360,"@id":"AslStringDuplicate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":155753,"/size":12,"@id":"_XcptFilter"}
 {"/cfg_edges":[],"/instructions":[],"/rva":181376,"/size":12,"@id":"`RetrieveKMTHandle'::`1'::dtor$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":186256,"/size":12,"@id":"`dynamic atexit destructor for 'g_CompatStringCache''"}

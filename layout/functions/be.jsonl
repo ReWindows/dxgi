@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":484248,"/size":72,"@id":"??1CD3D12Fence@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":484264,"/size":72,"@id":"??1CD3D12Fence@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":313860,"/size":104,"@id":"??1CETWEvent_IDXGIOutput_GetGammaControlCapabilities@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":84380,"/size":36,"@id":"?DoesProcessHaveAnyAdapterBlockList@@YAHXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":285484,"/size":340,"@id":"?InitMutex@CDXGIMutexInSeparateThread@@QEAAJPEBG@Z"}
@@ -6,4 +6,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":274480,"/size":16,"@id":"?name@_System_error_category@std@@UEBAPEBDXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":157704,"/size":139,"@id":"__imp_load_CreateCompatibleDC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":282947,"/size":12,"@id":"`CDXGIOutputDuplication::Initialize'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":486558,"/size":12,"@id":"`ProxyWindow::PromoteWindowHelper'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":486574,"/size":12,"@id":"`ProxyWindow::PromoteWindowHelper'::`1'::dtor$1"}

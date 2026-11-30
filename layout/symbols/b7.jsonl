@@ -1,9 +1,9 @@
 {"/rva":131404,"/size":20,"/vaddr":6442582348,"@id":"??$?0PEAX$$V@?$unique_any_t@V?$unique_storage@U?$handle_null_resource_policy@P6AHPEAX@Z$1?CloseHandle@@YAH0@Z@details@wil@@@details@wil@@@wil@@QEAA@$$QEAPEAX@Z"}
 {"/rva":294328,"/size":641,"/vaddr":6442745272,"@id":"??$GetDisplayModeListImpl@UDXGI_MODE_DESC@@@CDXGIOutput@@QEAAJW4DXGI_FORMAT@@IPEAIPEAUDXGI_MODE_DESC@@_N@Z"}
 {"/rva":152724,"/size":56,"/vaddr":6442603668,"@id":"??0out_of_range@std@@QEAA@PEBD@Z"}
-{"/rva":686000,"/size":0,"/vaddr":6443136944,"@id":"??_C@_0BE@MJPLEBLE@AslEnvExpandStrings@"}
-{"/rva":668616,"/size":0,"/vaddr":6443119560,"@id":"??_C@_0BE@MKGNOLED@ASTC_6X5_UNORM_SRGB@"}
-{"/rva":643720,"/size":0,"/vaddr":6443094664,"@id":"??_C@_0DE@JIGHFANM@QueryDirectXDatabase?5called?5wit@"}
+{"/rva":686056,"/size":0,"/vaddr":6443137000,"@id":"??_C@_0BE@MJPLEBLE@AslEnvExpandStrings@"}
+{"/rva":668664,"/size":0,"/vaddr":6443119608,"@id":"??_C@_0BE@MKGNOLED@ASTC_6X5_UNORM_SRGB@"}
+{"/rva":643768,"/size":0,"/vaddr":6443094712,"@id":"??_C@_0DE@JIGHFANM@QueryDirectXDatabase?5called?5wit@"}
 {"/rva":710040,"/size":0,"/vaddr":6443160984,"@id":"??_C@_0DH@GKPGDJOL@No?5expand?5callback?5method?5set?4?5@"}
 {"/rva":171744,"/size":0,"/vaddr":6442622688,"@id":"?AddRef@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WHI@EAAKXZ"}
 {"/rva":103488,"/size":0,"/vaddr":6442554432,"@id":"?FinalRelease@CDXGISwapChain@@QEAAXXZ"}
@@ -12,7 +12,7 @@
 {"/rva":268656,"/size":0,"/vaddr":6442719600,"@id":"?UCDestroy@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@UEAAXXZ"}
 {"/rva":815784,"/size":0,"/vaddr":6443266728,"@id":"?g_pfnTelemetryCallback@details@wil@@3P6AX_NAEBUFailureInfo@2@@ZEA"}
 {"/rva":344080,"/size":68,"/vaddr":6442795024,"@id":"?linearToGamma@@YAMM@Z"}
-{"/rva":677232,"/size":0,"/vaddr":6443128176,"@id":"IDXGISwapChain_GetSourceSize_Stop"}
+{"/rva":677280,"/size":0,"/vaddr":6443128224,"@id":"IDXGISwapChain_GetSourceSize_Stop"}
 {"/rva":622040,"/size":0,"/vaddr":6443072984,"@id":"__imp_AllocateAndInitializeSid"}
 {"/rva":621896,"/size":0,"/vaddr":6443072840,"@id":"__imp_D3DKMTQueryAdapterInfo"}
 {"/rva":620848,"/size":0,"/vaddr":6443071792,"@id":"__imp_RaiseException"}

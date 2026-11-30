@@ -1,8 +1,8 @@
 {"/procedure_size":119,"/rva":174940,"/size":119,"/vaddr":6442625884,"@id":"<lambda_6abcb3e74ec685e0d7ae5a9d8841ce17>::operator()"}
 {"/rva":98188,"/size":60,"/vaddr":6442549132,"@id":"??0CDestructionNotifier@@QEAA@XZ"}
-{"/rva":666672,"/size":0,"/vaddr":6443117616,"@id":"??_C@_0BE@NMLEJAEP@R8G8B8A8_UNORM_SRGB@"}
-{"/rva":701560,"/size":0,"/vaddr":6443152504,"@id":"??_C@_0DB@EIHOIBJC@Failed?5to?5check?5MATCHING_WILDCA@"}
-{"/rva":703520,"/size":0,"/vaddr":6443154464,"@id":"??_C@_0DF@DOHFJIJC@One?5of?5lpBuffer?5or?5lpcbBufferSi@"}
+{"/rva":666720,"/size":0,"/vaddr":6443117664,"@id":"??_C@_0BE@NMLEJAEP@R8G8B8A8_UNORM_SRGB@"}
+{"/rva":701608,"/size":0,"/vaddr":6443152552,"@id":"??_C@_0DB@EIHOIBJC@Failed?5to?5check?5MATCHING_WILDCA@"}
+{"/rva":703568,"/size":0,"/vaddr":6443154512,"@id":"??_C@_0DF@DOHFJIJC@One?5of?5lpBuffer?5or?5lpcbBufferSi@"}
 {"/rva":268288,"/size":0,"/vaddr":6442719232,"@id":"??_E?$__base@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAAPEAXI@Z"}
 {"/rva":314720,"/size":0,"/vaddr":6442765664,"@id":"??_ECSourceBitsDIBSection@@UEAAPEAXI@Z"}
 {"/rva":132544,"/size":0,"/vaddr":6442583488,"@id":"?AddRef@?$CDXGIIUnknownNotifier@VCDXGISwapChain@@VCDXGIFactory@@@@UEAAKXZ"}
@@ -12,9 +12,9 @@
 {"/procedure_size":156,"/rva":69972,"/size":156,"/vaddr":6442520916,"@id":"CDXGIAdapter::OpenAdapter"}
 {"/procedure_size":744,"/rva":143688,"/size":744,"/vaddr":6442594632,"@id":"CDXGISwapChain::CreateDriverCompatiblePrimary"}
 {"/procedure_size":178,"/rva":150384,"/size":178,"/vaddr":6442601328,"@id":"CDXGISwapChain::GetContainingOutput"}
-{"/rva":677320,"/size":0,"/vaddr":6443128264,"@id":"EventCreateFactory"}
-{"/rva":541820,"/size":164,"/vaddr":6442992764,"@id":"SdbGetDatabaseGUID"}
-{"/rva":584192,"/size":88,"/vaddr":6443035136,"@id":"SdbpInsertSDBLookupEntry"}
+{"/rva":677368,"/size":0,"/vaddr":6443128312,"@id":"EventCreateFactory"}
+{"/rva":541836,"/size":164,"/vaddr":6442992780,"@id":"SdbGetDatabaseGUID"}
+{"/rva":584208,"/size":88,"/vaddr":6443035152,"@id":"SdbpInsertSDBLookupEntry"}
 {"/procedure_size":270,"/rva":9312,"/size":270,"/vaddr":6442460256,"@id":"StereoModuleData::Init"}
 {"/rva":785076,"/size":0,"/vaddr":6443236020,"@id":"__IMPORT_DESCRIPTOR_msvcrt"}
 {"/rva":622128,"/size":0,"/vaddr":6443073072,"@id":"__imp_AllocateLocallyUniqueId"}

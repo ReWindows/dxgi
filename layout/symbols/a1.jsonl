@@ -2,8 +2,8 @@
 {"/rva":102072,"/size":0,"/vaddr":6442553016,"@id":"??1CDXGISwapChain@@QEAA@XZ"}
 {"/rva":121760,"/size":0,"/vaddr":6442572704,"@id":"??A?$map@U_LUID@@_NU?$less@U_LUID@@@std@@V?$allocator@U?$pair@$$CBU_LUID@@_N@std@@@3@@std@@QEAAAEA_NAEBU_LUID@@@Z"}
 {"/rva":594984,"/size":0,"/vaddr":6443045928,"@id":"??_7?$CComObject@VCDXGIFactory@@@ATL@@6BIDXGIFactory7@@@"}
-{"/rva":700664,"/size":0,"/vaddr":6443151608,"@id":"??_C@_0BK@MOBDPHHJ@Invalid?5match?5file?5length@"}
-{"/rva":702672,"/size":0,"/vaddr":6443153616,"@id":"??_C@_0CA@GEALLKGN@Failed?5to?5resolve?5matching?5file@"}
+{"/rva":700712,"/size":0,"/vaddr":6443151656,"@id":"??_C@_0BK@MOBDPHHJ@Invalid?5match?5file?5length@"}
+{"/rva":702720,"/size":0,"/vaddr":6443153664,"@id":"??_C@_0CA@GEALLKGN@Failed?5to?5resolve?5matching?5file@"}
 {"/rva":632136,"/size":0,"/vaddr":6443083080,"@id":"??_C@_0O@GMGODMIH@D3DKMTUnlock2@"}
 {"/rva":636456,"/size":0,"/vaddr":6443087400,"@id":"??_C@_0P@DIIFGFCG@stream?5timeout@"}
 {"/rva":170448,"/size":16,"/vaddr":6442621392,"@id":"?QueryInterface@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
@@ -16,6 +16,6 @@
 {"/rva":622904,"/size":0,"/vaddr":6443073848,"@id":"__imp_RtlDosPathNameToNtPathName_U_WithStatus"}
 {"/rva":712008,"/size":0,"/vaddr":6443162952,"@id":"__real@414eb852"}
 {"/procedure_size":12,"/rva":334290,"/size":12,"/vaddr":6442785234,"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$0"}
-{"/procedure_size":78,"/rva":409147,"/size":78,"/vaddr":6442860091,"@id":"`CDXGISwapChain::FlipHybridPrimary'::`1'::catch$8"}
+{"/procedure_size":78,"/rva":409163,"/size":78,"/vaddr":6442860107,"@id":"`CDXGISwapChain::FlipHybridPrimary'::`1'::catch$8"}
 {"/procedure_size":12,"/rva":182697,"/size":12,"/vaddr":6442633641,"@id":"`CDXGISwapChain::ScenarioResizeBuffers'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":486546,"/size":12,"/vaddr":6442937490,"@id":"`ProxyWindow::PromoteWindowHelper'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":486562,"/size":12,"/vaddr":6442937506,"@id":"`ProxyWindow::PromoteWindowHelper'::`1'::dtor$0"}

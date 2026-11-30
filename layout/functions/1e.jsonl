@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":304848,"/size":208,"@id":"??$WritePixel@$0FH@@@YAXPEAEPEBM@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":485236,"/size":24,"@id":"??1ProxyWindow@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":485252,"/size":24,"@id":"??1ProxyWindow@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":22300,"/size":125,"@id":"?CreateInstance@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@SAXAEBUTConstructorArgs@CDXGISwapChain@@PEAUILockOwner@@PEAX2AEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":173088,"/size":16,"@id":"?GetPrivateData@CDXGISwapChain@@WIA@EAAJAEBU_GUID@@PEAIPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":342984,"/size":200,"@id":"?ValidModeDesc@@YA_NPEAUDXGI_MODE_DESC1@@PEAUIDXGIDeviceInternal3@@PEBDPEAUIDXGIFactory@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":392792,"/size":192,"@id":"?_Reserve@?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@IEAAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":496728,"/size":652,"@id":"PiiFilterExecute"}
+{"/cfg_edges":[],"/instructions":[],"/rva":496744,"/size":652,"@id":"PiiFilterExecute"}
 {"/cfg_edges":[],"/instructions":[],"/rva":155100,"/size":148,"@id":"_onexit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":460932,"/size":12,"@id":"`CDXGITelemetryHelper::LogDXGI2FactoryCreateAttempt'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":460948,"/size":12,"@id":"`CDXGITelemetryHelper::LogDXGI2FactoryCreateAttempt'::`1'::dtor$0"}

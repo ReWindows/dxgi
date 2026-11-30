@@ -8,6 +8,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":132736,"/size":32,"@id":"?Lock@CAtlModule@ATL@@UEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":23140,"/size":108,"@id":"?Release@?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":273984,"/size":168,"@id":"?erase@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAAEAV12@_K0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":503568,"/size":228,"@id":"AslEnvGetProcessWowInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":436744,"/size":172,"@id":"McTemplateU0pqppu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":503584,"/size":228,"@id":"AslEnvGetProcessWowInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":436760,"/size":172,"@id":"McTemplateU0pqppu"}
 {"/cfg_edges":[],"/instructions":[],"/rva":159723,"/size":18,"@id":"__imp_load_GetWindowInfo"}
