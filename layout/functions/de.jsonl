@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":90640,"/size":664,"@id":"??$_Emplace_reallocate@AEBUSOutputDesc@@@?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@QEAAPEAUSOutputDesc@@QEAU2@AEBU2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":56264,"/size":268,"@id":"?GetCachedVariantState@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_BufferUpgrades@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":378912,"/size":320,"@id":"?GetGammaControl@CDXGIOutput@@UEAAJPEAUDXGI_GAMMA_CONTROL@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":311976,"/size":80,"@id":"?LogStringPrintf@details@wil@@YAPEAGPEAGPEBG1ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":525436,"/size":1044,"@id":"?ReparentOutputs@@YAXPEAUSAdapterDesc@@0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":490948,"/size":132,"@id":"McTemplateU0ppp_EtwEventWriteTransfer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":168430,"/size":18,"@id":"__imp_load_GetDesktopWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":527726,"/size":12,"@id":"`CUseCountedObject<CD3D12Resource>::CUseCountedObject<CD3D12Resource>'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":90832,"/size":664,"@id":"??$_Emplace_reallocate@AEBUSOutputDesc@@@?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@QEAAPEAUSOutputDesc@@QEAU2@AEBU2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56460,"/size":268,"@id":"?GetCachedVariantState@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_BufferUpgrades@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":379088,"/size":320,"@id":"?GetGammaControl@CDXGIOutput@@UEAAJPEAUDXGI_GAMMA_CONTROL@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":312152,"/size":80,"@id":"?LogStringPrintf@details@wil@@YAPEAGPEAGPEBG1ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":525756,"/size":1044,"@id":"?ReparentOutputs@@YAXPEAUSAdapterDesc@@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":491268,"/size":132,"@id":"McTemplateU0ppp_EtwEventWriteTransfer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":168686,"/size":18,"@id":"__imp_load_GetDesktopWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":528046,"/size":12,"@id":"`CUseCountedObject<CD3D12Resource>::CUseCountedObject<CD3D12Resource>'::`1'::dtor$1"}
