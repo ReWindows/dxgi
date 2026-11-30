@@ -3,6 +3,7 @@
 {"@id":"??$_Partition_by_median_guess_unchecked@PEAUSAdapterDesc@@U?$less@X@std@@@std@@YA?AU?$pair@PEAUSAdapterDesc@@PEAU1@@0@PEAUSAdapterDesc@@0U?$less@X@0@@Z","symbol_ids":["??$_Partition_by_median_guess_unchecked@PEAUSAdapterDesc@@U?$less@X@std@@@std@@YA?AU?$pair@PEAUSAdapterDesc@@PEAU1@@0@PEAUSAdapterDesc@@0U?$less@X@0@@Z"]}
 {"@id":"?FillModeDescFromDesktop@CDXGIOutput@@QEAAXAEAVCDXGIModeDesc@@K@Z","symbol_ids":["?FillModeDescFromDesktop@CDXGIOutput@@QEAAXAEAVCDXGIModeDesc@@K@Z"]}
 {"@id":"?FindPackagePathAndInfo@@YAJPEBGPEADPEA_KPEAUPACKAGE_VERSION@@@Z","symbol_ids":["?FindPackagePathAndInfo@@YAJPEBGPEADPEA_KPEAUPACKAGE_VERSION@@@Z"]}
+{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_AutoSR_2607@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_AutoSR_2607@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
 {"@id":"?GetHandle@CDXGIIndirectSwapChain@@UEAAPEAXXZ","symbol_ids":["?GetHandle@CDXGIIndirectSwapChain@@UEAAPEAXXZ"]}
 {"@id":"?GetMultiplaneOverlayCaps@CDXGISwapChain@@UEAAJPEAUDXGI_MULTIPLANE_OVERLAY_CAPS@@@Z","symbol_ids":["?GetMultiplaneOverlayCaps@CDXGISwapChain@@UEAAJPEAUDXGI_MULTIPLANE_OVERLAY_CAPS@@@Z"]}
 {"@id":"?QueryBlockListDatabase@CDriverBlockList@@AEBA_NPEBGQEAGPEAKPEAX@Z","symbol_ids":["?QueryBlockListDatabase@CDriverBlockList@@AEBA_NPEBGQEAGPEAKPEAX@Z"]}

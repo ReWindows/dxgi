@@ -14,4 +14,3 @@
 {"@id":"AslLogCallPrintf","symbol_ids":["AslLogCallPrintf"]}
 {"@id":"RtlFileMapMapView","symbol_ids":["RtlFileMapMapView"]}
 {"@id":"`CDXGIFactory::FinalRelease'::`1'::dtor$0","symbol_ids":["`CDXGIFactory::FinalRelease'::`1'::dtor$0","`CModule::LoadEffects'::`1'::dtor$0"]}
-{"@id":"`CModule::IsSystemOrNonGameProcess'::`1'::dtor$8","symbol_ids":["`CModule::IsSystemOrNonGameProcess'::`1'::dtor$8"]}

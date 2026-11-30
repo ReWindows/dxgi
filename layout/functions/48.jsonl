@@ -1,16 +1,16 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":293428,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_RELEASEKEYEDMUTEX2 *)>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":150520,"/size":188,"@id":"??$_Reallocate@$0A@@?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@AEAAXAEA_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":394728,"/size":168,"@id":"?EmulateDirtyRectPresentVistaBlt@CDXGISwapChain@@QEAAJPEBUtagRECT@@IPEAU2@PEBUSUBRESOURCE_BLT_MAP@@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":537348,"/size":312,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_AutoSR_AllowForceCompose@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":158944,"/size":60,"@id":"?GetContentProtection@CD3D12Device@@UEAA?AUDXGI_INTERNAL_CONTENT_PROTECTION@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":152576,"/size":32,"@id":"?WddmVersion@CDXGIBaseAdapter@@UEAA?AW4_QAI_DRIVERVERSION@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":158720,"/size":176,"@id":"?_Tidy@?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@AEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":816914,"/size":40,"@id":"AslpFileGetChecksum$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":780476,"/size":668,"@id":"AslpPathWildcardAllocMatchNode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":456749,"/size":18,"@id":"__imp_load_QueryDisplayConfig"}
-{"/cfg_edges":[],"/instructions":[],"/rva":441176,"/size":56,"@id":"__scrt_dllmain_uninitialize_c"}
-{"/cfg_edges":[],"/instructions":[],"/rva":815320,"/size":12,"@id":"`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC1>'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":369824,"/size":32,"@id":"`dynamic atexit destructor for 'g_DetourCacheInfo''"}
-{"/cfg_edges":[],"/instructions":[],"/rva":824684,"/size":49,"@id":"`std::vector<ATL::CComPtr<ID3D11Fence>,std::allocator<ATL::CComPtr<ID3D11Fence> > >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":250176,"/size":54,"@id":"wil::details::`dynamic atexit destructor for 'g_featureStateManager''"}
-{"/cfg_edges":[],"/instructions":[],"/rva":351648,"/size":31,"@id":"wil::details::`dynamic atexit destructor for 'g_processLocalData''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":293668,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_RELEASEKEYEDMUTEX2 *)>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":151400,"/size":188,"@id":"??$_Reallocate@$0A@@?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@AEAAXAEA_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":394936,"/size":168,"@id":"?EmulateDirtyRectPresentVistaBlt@CDXGISwapChain@@QEAAJPEBUtagRECT@@IPEAU2@PEBUSUBRESOURCE_BLT_MAP@@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":538268,"/size":312,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_AutoSR_AllowForceCompose@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":159824,"/size":60,"@id":"?GetContentProtection@CD3D12Device@@UEAA?AUDXGI_INTERNAL_CONTENT_PROTECTION@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":153456,"/size":32,"@id":"?WddmVersion@CDXGIBaseAdapter@@UEAA?AW4_QAI_DRIVERVERSION@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":159600,"/size":176,"@id":"?_Tidy@?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@AEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":827090,"/size":40,"@id":"AslpFileGetChecksum$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":790648,"/size":668,"@id":"AslpPathWildcardAllocMatchNode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":457869,"/size":18,"@id":"__imp_load_QueryDisplayConfig"}
+{"/cfg_edges":[],"/instructions":[],"/rva":442296,"/size":56,"@id":"__scrt_dllmain_uninitialize_c"}
+{"/cfg_edges":[],"/instructions":[],"/rva":825496,"/size":12,"@id":"`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC1>'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":370080,"/size":32,"@id":"`dynamic atexit destructor for 'g_DetourCacheInfo''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":834908,"/size":49,"@id":"`std::vector<ATL::CComPtr<ID3D11Fence>,std::allocator<ATL::CComPtr<ID3D11Fence> > >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":250416,"/size":54,"@id":"wil::details::`dynamic atexit destructor for 'g_featureStateManager''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":351904,"/size":31,"@id":"wil::details::`dynamic atexit destructor for 'g_processLocalData''"}

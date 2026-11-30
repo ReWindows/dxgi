@@ -38,8 +38,8 @@ public:
     // Symbol: ?LogDeviceRemovalSupportStatus@CDXGITelemetryHelper@@QEAAX_NJ@Z
     void LogDeviceRemovalSupportStatus(bool, long);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?LogEffectCreation@CDXGITelemetryHelper@@QEAAXAEBU_LUID@@AEBUDXGI_EFFECT_DESC@@W4DXGI_FORMAT@@2W4DXGI_COLOR_SPACE_TYPE@@3IIIIUPACKAGE_VERSION@@GGIIUSysConfigTelemetryInfo@@W4DXGI_EFFECT_FAIL_REASON@@J@Z
-    void LogEffectCreation(_LUID const &, DXGI_EFFECT_DESC const &, int, int, int, int, unsigned int, unsigned int, unsigned int, unsigned int, PACKAGE_VERSION, unsigned short, unsigned short, unsigned int, unsigned int, SysConfigTelemetryInfo, int, long);
+    // Symbol: ?LogEffectCreation@CDXGITelemetryHelper@@QEAAXAEBU_LUID@@AEBUDXGI_EFFECT_DESC@@W4DXGI_FORMAT@@2W4DXGI_COLOR_SPACE_TYPE@@3IIIIUPACKAGE_VERSION@@GGIIUSysConfigTelemetryInfo@@W4DXGI_EFFECT_FAIL_REASON@@_NJ@Z
+    void LogEffectCreation(_LUID const &, DXGI_EFFECT_DESC const &, int, int, int, int, unsigned int, unsigned int, unsigned int, unsigned int, PACKAGE_VERSION, unsigned short, unsigned short, unsigned int, unsigned int, SysConfigTelemetryInfo, int, bool, long);
     // Category: Method | Source: PDB Internal
     // Symbol: ?LogFullscreenPresentInfo@CDXGITelemetryHelper@@QEAAXAEBU_LUID@@AEBUFullscreenPresentInfo@@@Z
     void LogFullscreenPresentInfo(_LUID const &, FullscreenPresentInfo const &);

@@ -1,15 +1,15 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":300448,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_ACQUIREKEYEDMUTEX *)>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":298620,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_CREATEKEYEDMUTEX *)>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":332844,"/size":68,"@id":"??$_Uninitialized_value_construct_n@V?$allocator@UDISPLAYCONFIG_PATH_INFO@@@std@@@std@@YAPEAUDISPLAYCONFIG_PATH_INFO@@PEAU1@_KAEAV?$allocator@UDISPLAYCONFIG_PATH_INFO@@@0@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":328848,"/size":112,"@id":"??1CETWEvent_IDXGIAdapter_GetDesc@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":379696,"/size":12,"@id":"??1SafeHANDLE@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":528236,"/size":644,"@id":"?AddAppCompatPolicy@@YAXPEBGPEBU_EVENT_DESCRIPTOR@@0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":185428,"/size":124,"@id":"?New@?$CDXGIIUnknownNotifier@VCDXGISwapChain@@VCDXGIFactory@@@@SAPEAV1@PEAVCDXGISwapChain@@PEAVCDXGIFactory@@P6AX10@Z@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":512496,"/size":16,"@id":"?Release@?$CComObject@VCDXGIOutputDuplication@@@ATL@@W7EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":306948,"/size":92,"@id":"?Retrieve@CPrivateData@@QEBAXPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":570224,"/size":28,"@id":"?get_local_iids@?$implements@Upromise_type@?$coroutine_traits@UIAsyncAction@Foundation@Windows@winrt@@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@experimental@std@@UIAsyncAction@Foundation@Windows@winrt@@UIAsyncInfo@678@@winrt@@UEBA?AU?$pair@IPEBUguid@winrt@@@std@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":437500,"/size":120,"@id":"AslFileFreeAttributes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":698052,"/size":80,"@id":"SdbpRemoveSDBLookupEntry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":442376,"/size":104,"@id":"_Init_thread_header"}
-{"/cfg_edges":[],"/instructions":[],"/rva":440996,"/size":48,"@id":"__scrt_dllmain_crt_thread_attach"}
-{"/cfg_edges":[],"/instructions":[],"/rva":816832,"/size":12,"@id":"`CDXGISwapChain::EffectsInfo::WaitForIdle'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":300688,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_ACQUIREKEYEDMUTEX *)>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":298860,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_CREATEKEYEDMUTEX *)>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":333084,"/size":68,"@id":"??$_Uninitialized_value_construct_n@V?$allocator@UDISPLAYCONFIG_PATH_INFO@@@std@@@std@@YAPEAUDISPLAYCONFIG_PATH_INFO@@PEAU1@_KAEAV?$allocator@UDISPLAYCONFIG_PATH_INFO@@@0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":329088,"/size":112,"@id":"??1CETWEvent_IDXGIAdapter_GetDesc@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":379904,"/size":12,"@id":"??1SafeHANDLE@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":529148,"/size":644,"@id":"?AddAppCompatPolicy@@YAXPEBGPEBU_EVENT_DESCRIPTOR@@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":186308,"/size":124,"@id":"?New@?$CDXGIIUnknownNotifier@VCDXGISwapChain@@VCDXGIFactory@@@@SAPEAV1@PEAVCDXGISwapChain@@PEAVCDXGIFactory@@P6AX10@Z@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513104,"/size":16,"@id":"?Release@?$CComObject@VCDXGIOutputDuplication@@@ATL@@W7EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":307188,"/size":92,"@id":"?Retrieve@CPrivateData@@QEBAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":577104,"/size":28,"@id":"?get_local_iids@?$implements@Upromise_type@?$coroutine_traits@UIAsyncAction@Foundation@Windows@winrt@@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@experimental@std@@UIAsyncAction@Foundation@Windows@winrt@@UIAsyncInfo@678@@winrt@@UEBA?AU?$pair@IPEBUguid@winrt@@@std@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":438620,"/size":120,"@id":"AslFileFreeAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":707252,"/size":80,"@id":"SdbpRemoveSDBLookupEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":443496,"/size":104,"@id":"_Init_thread_header"}
+{"/cfg_edges":[],"/instructions":[],"/rva":442116,"/size":48,"@id":"__scrt_dllmain_crt_thread_attach"}
+{"/cfg_edges":[],"/instructions":[],"/rva":827008,"/size":12,"@id":"`CDXGISwapChain::EffectsInfo::WaitForIdle'::`1'::dtor$0"}

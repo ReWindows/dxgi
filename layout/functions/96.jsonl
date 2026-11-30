@@ -1,15 +1,16 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":297148,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_QUERYALLOCATIONRESIDENCY const *)>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":610148,"/size":260,"@id":"??$process@V?$nvp@AEAV?$vector_nothrow@VStoredFailureInfo@wil@@@tip2@@@tson@@V?$nvp@AEAV?$vector_nothrow@Utest_flag@tip2@@@tip2@@@2@@output_archive@tson@@AEAAX$$QEAV?$nvp@AEAV?$vector_nothrow@VStoredFailureInfo@wil@@@tip2@@@1@$$QEAV?$nvp@AEAV?$vector_nothrow@Utest_flag@tip2@@@tip2@@@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":344960,"/size":64,"@id":"?AddRef@?$CUseCountedObject@VCD3D12Resource@@@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":530996,"/size":200,"@id":"?Completed@?$promise_base@Upromise_type@?$coroutine_traits@UIAsyncAction@Foundation@Windows@winrt@@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@experimental@std@@UIAsyncAction@Foundation@Windows@winrt@@X@impl@winrt@@QEAAXAEBUAsyncActionCompletedHandler@Foundation@Windows@3@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":237040,"/size":352,"@id":"?GetFrameStatistics@CDXGIOutput@@UEAAJPEAUDXGI_FRAME_STATISTICS@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":344880,"/size":80,"@id":"?QueryInterfaceTest@@YA_NPEAUIUnknown@@AEBU_GUID@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":474900,"/size":32,"@id":"?RecordLog@details@wil@@YAHJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":601184,"/size":32,"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@WLI@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":556892,"/size":140,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_TestLoc02@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":343048,"/size":60,"@id":"?RestoreOriginalMode@CModule@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":442224,"/size":40,"@id":"__scrt_uninitialize_thread_safe_statics"}
-{"/cfg_edges":[],"/instructions":[],"/rva":807131,"/size":12,"@id":"`CDXGIAdapter::RegisterHardwareContentProtectionTeardownStatusEvent'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":807943,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$21"}
-{"/cfg_edges":[],"/instructions":[],"/rva":812538,"/size":16,"@id":"`CLazyModule::CLazyModule'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":379200,"/size":12,"@id":"`dynamic atexit destructor for 'g_DXGKernel''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":619212,"/size":684,"@id":"<lambda_05c5e727d6ac27c79adf659cfe7ed688>::operator()"}
+{"/cfg_edges":[],"/instructions":[],"/rva":297388,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_QUERYALLOCATIONRESIDENCY const *)>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":617236,"/size":260,"@id":"??$process@V?$nvp@AEAV?$vector_nothrow@VStoredFailureInfo@wil@@@tip2@@@tson@@V?$nvp@AEAV?$vector_nothrow@Utest_flag@tip2@@@tip2@@@2@@output_archive@tson@@AEAAX$$QEAV?$nvp@AEAV?$vector_nothrow@VStoredFailureInfo@wil@@@tip2@@@1@$$QEAV?$nvp@AEAV?$vector_nothrow@Utest_flag@tip2@@@tip2@@@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":345216,"/size":64,"@id":"?AddRef@?$CUseCountedObject@VCD3D12Resource@@@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":531908,"/size":200,"@id":"?Completed@?$promise_base@Upromise_type@?$coroutine_traits@UIAsyncAction@Foundation@Windows@winrt@@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@experimental@std@@UIAsyncAction@Foundation@Windows@winrt@@X@impl@winrt@@QEAAXAEBUAsyncActionCompletedHandler@Foundation@Windows@3@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":237280,"/size":352,"@id":"?GetFrameStatistics@CDXGIOutput@@UEAAJPEAUDXGI_FRAME_STATISTICS@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":345136,"/size":80,"@id":"?QueryInterfaceTest@@YA_NPEAUIUnknown@@AEBU_GUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":476020,"/size":32,"@id":"?RecordLog@details@wil@@YAHJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":608144,"/size":32,"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@WLI@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":562552,"/size":140,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_TestLoc02@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":343304,"/size":60,"@id":"?RestoreOriginalMode@CModule@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":443344,"/size":40,"@id":"__scrt_uninitialize_thread_safe_statics"}
+{"/cfg_edges":[],"/instructions":[],"/rva":817307,"/size":12,"@id":"`CDXGIAdapter::RegisterHardwareContentProtectionTeardownStatusEvent'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":818119,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$21"}
+{"/cfg_edges":[],"/instructions":[],"/rva":822714,"/size":16,"@id":"`CLazyModule::CLazyModule'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":379456,"/size":12,"@id":"`dynamic atexit destructor for 'g_DXGKernel''"}

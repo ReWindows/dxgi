@@ -1,21 +1,21 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":331076,"/size":368,"@id":"??$_Emplace_reallocate@AEBUSAdapterDesc@@@?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@AEAAPEAUSAdapterDesc@@QEAU2@AEBU2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":520332,"/size":284,"@id":"??$_Reallocate_grow_by@V<lambda_7030d12a21dba11210293044e97fe9c7>@@PEBG_K@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEAAAEAV01@_KV<lambda_7030d12a21dba11210293044e97fe9c7>@@PEBG_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":181412,"/size":396,"@id":"??0CLazyModule@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":251800,"/size":40,"@id":"??1RawUsageIndex@details_abi@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":68840,"/size":568,"@id":"?GetDirectFlipAddRefedOutput@CDXGISwapChain@@IEAA?AV?$CComPtr@UIDXGIOutput@@@ATL@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":714928,"/size":956,"@id":"?Initialize@CHDRConverterDx12@@UEAAJ_NPEAUIUnknown@@AEBW4DXGI_FORMAT@@2I_KPEBE34@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":640336,"/size":364,"@id":"?RegisterVideoMemoryBudgetChangeNotificationEvent@CDXGIAdapter@@UEAAJPEAXPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":249944,"/size":184,"@id":"?SubscribeToUsageFlush@FeatureStateManager@details@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":641008,"/size":272,"@id":"?SubsequentConfigCallback@@YAJU_WNF_STATE_NAME@@KPEAU_WNF_TYPE_ID@@PEAXPEBXK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":563120,"/size":104,"@id":"?UpdateHMDEmulationStatus@@YAJ_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":569552,"/size":32,"@id":"?find_inspectable@?$implements@Upromise_type@?$coroutine_traits@UIAsyncAction@Foundation@Windows@winrt@@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@experimental@std@@UIAsyncAction@Foundation@Windows@winrt@@UIAsyncInfo@678@@winrt@@UEBAPEAUtype@?$abi@UIInspectable@Foundation@Windows@winrt@@X@impl@2@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":488712,"/size":132,"@id":"?push_back@?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@QEAAX$$QEAUSOutputDesc@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":571412,"/size":152,"@id":"?query_interface@implements_delegate_base@impl@winrt@@QEAAIAEBUguid@3@PEAPEAXPEAUtype@?$abi@UIUnknown@Foundation@Windows@winrt@@X@23@0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":780304,"/size":172,"@id":"AslpParsePattern"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24572,"/size":195,"@id":"CDXGISwapChain::WithChildDevice<IUnknown *,<lambda_2b7f275a70c4f14d647b475750b688b8> >"}
-{"/cfg_edges":[],"/instructions":[],"/rva":676660,"/size":20,"@id":"Feature_CompatPreallocatedVelocity55922075__private_IsEnabledFallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":684352,"/size":160,"@id":"SdbpCheckSdbCapability"}
-{"/cfg_edges":[],"/instructions":[],"/rva":459432,"/size":18,"@id":"__imp_load_GetWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":441044,"/size":28,"@id":"__scrt_dllmain_crt_thread_detach"}
-{"/cfg_edges":[],"/instructions":[],"/rva":824039,"/size":12,"@id":"`wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::ensure_current_apartment_variables'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":362992,"/size":32,"@id":"wil::details::`dynamic initializer for 'g_enabledStateManager''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":331316,"/size":368,"@id":"??$_Emplace_reallocate@AEBUSAdapterDesc@@@?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@AEAAPEAUSAdapterDesc@@QEAU2@AEBU2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":521132,"/size":284,"@id":"??$_Reallocate_grow_by@V<lambda_7030d12a21dba11210293044e97fe9c7>@@PEBG_K@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEAAAEAV01@_KV<lambda_7030d12a21dba11210293044e97fe9c7>@@PEBG_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":182292,"/size":396,"@id":"??0CLazyModule@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":252040,"/size":40,"@id":"??1RawUsageIndex@details_abi@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":69592,"/size":568,"@id":"?GetDirectFlipAddRefedOutput@CDXGISwapChain@@IEAA?AV?$CComPtr@UIDXGIOutput@@@ATL@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":724128,"/size":956,"@id":"?Initialize@CHDRConverterDx12@@UEAAJ_NPEAUIUnknown@@AEBW4DXGI_FORMAT@@2I_KPEBE34@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":648816,"/size":364,"@id":"?RegisterVideoMemoryBudgetChangeNotificationEvent@CDXGIAdapter@@UEAAJPEAXPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":250184,"/size":184,"@id":"?SubscribeToUsageFlush@FeatureStateManager@details@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":649488,"/size":272,"@id":"?SubsequentConfigCallback@@YAJU_WNF_STATE_NAME@@KPEAU_WNF_TYPE_ID@@PEAXPEBXK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":568944,"/size":104,"@id":"?UpdateHMDEmulationStatus@@YAJ_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":576432,"/size":32,"@id":"?find_inspectable@?$implements@Upromise_type@?$coroutine_traits@UIAsyncAction@Foundation@Windows@winrt@@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@experimental@std@@UIAsyncAction@Foundation@Windows@winrt@@UIAsyncInfo@678@@winrt@@UEBAPEAUtype@?$abi@UIInspectable@Foundation@Windows@winrt@@X@impl@2@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":489860,"/size":132,"@id":"?push_back@?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@QEAAX$$QEAUSOutputDesc@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":578372,"/size":152,"@id":"?query_interface@implements_delegate_base@impl@winrt@@QEAAIAEBUguid@3@PEAPEAXPEAUtype@?$abi@UIUnknown@Foundation@Windows@winrt@@X@23@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":790476,"/size":172,"@id":"AslpParsePattern"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25324,"/size":195,"@id":"CDXGISwapChain::WithChildDevice<IUnknown *,<lambda_2b7f275a70c4f14d647b475750b688b8> >"}
+{"/cfg_edges":[],"/instructions":[],"/rva":685860,"/size":20,"@id":"Feature_CompatPreallocatedVelocity55922075__private_IsEnabledFallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":693552,"/size":160,"@id":"SdbpCheckSdbCapability"}
+{"/cfg_edges":[],"/instructions":[],"/rva":460552,"/size":18,"@id":"__imp_load_GetWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":442164,"/size":28,"@id":"__scrt_dllmain_crt_thread_detach"}
+{"/cfg_edges":[],"/instructions":[],"/rva":834263,"/size":12,"@id":"`wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::ensure_current_apartment_variables'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":363248,"/size":32,"@id":"wil::details::`dynamic initializer for 'g_enabledStateManager''"}

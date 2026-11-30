@@ -10,6 +10,7 @@
 {"@id":"?GetBuffer@CDXGISwapChainDWMLegacy@@UEAAJIAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?GetBuffer@CDXGISwapChainDWMLegacy@@UEAAJIAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?GetTrustLevel@?$produce_base@Upromise_type@?$coroutine_traits@UIAsyncAction@Foundation@Windows@winrt@@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@experimental@std@@UIAsyncInfo@Foundation@Windows@winrt@@X@impl@winrt@@UEAAHPEAW4TrustLevel@Foundation@Windows@3@@Z","symbol_ids":["?GetTrustLevel@?$produce_base@Upromise_type@?$coroutine_traits@UIAsyncAction@Foundation@Windows@winrt@@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@experimental@std@@UIAsyncInfo@Foundation@Windows@winrt@@X@impl@winrt@@UEAAHPEAW4TrustLevel@Foundation@Windows@3@@Z"]}
 {"@id":"?Initialize@CDXGIFactory@@QEAAJI@Z","symbol_ids":["?Initialize@CDXGIFactory@@QEAAJI@Z"]}
+{"@id":"?IsPassthrough@EffectsInfo@CDXGISwapChain@@QEBA_NXZ","symbol_ids":["?IsPassthrough@EffectsInfo@CDXGISwapChain@@QEBA_NXZ"]}
 {"@id":"?QueryInterface@?$CComObject@VCDXGIOutput@@@ATL@@W7EAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@?$CComObject@VCDXGIOutput@@@ATL@@W7EAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?Release@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WHI@EAAKXZ","symbol_ids":["?Release@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WHI@EAAKXZ"]}
 {"@id":"?ReleaseUseBuffer@CDXGISwapChain@@KAXPEAUIUnknown@@@Z","symbol_ids":["?ReleaseUseBuffer@CDXGISwapChain@@KAXPEAUIUnknown@@@Z"]}

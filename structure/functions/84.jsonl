@@ -18,6 +18,7 @@
 {"@id":"`CDXGIOutput::FindClosestMatchingModeImpl'::`1'::dtor$1","symbol_ids":["`CDXGIOutput::FindClosestMatchingModeImpl'::`1'::dtor$1"]}
 {"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$6","symbol_ids":["`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$6"]}
 {"@id":"`CDXGISwapChain::GetCASOTelemetry'::`1'::catch$0","symbol_ids":["`CDXGISwapChain::GetCASOTelemetry'::`1'::catch$0"]}
+{"@id":"`CModule::ShowNotification'::`1'::dtor$1","symbol_ids":["`CModule::ShowNotification'::`1'::dtor$1"]}
 {"@id":"`dynamic initializer for 'SREffectRenderPassDx12::CDSRProvider::s_Instance''","symbol_ids":["`dynamic initializer for 'SREffectRenderPassDx12::CDSRProvider::s_Instance''"]}
 {"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeStagingHeaderInternalApi''","symbol_ids":["wil::details::`dynamic initializer for 'g_header_init_InitializeStagingHeaderInternalApi''"]}
 {"@id":"wistd::__function::__func<<lambda_ef1c81ff75ce52b009c67057cfa1bddf>,void __cdecl(AUTOHDR_STRENGTH_WNF const &)>::operator()","symbol_ids":["wistd::__function::__func<<lambda_ef1c81ff75ce52b009c67057cfa1bddf>,void __cdecl(AUTOHDR_STRENGTH_WNF const &)>::operator()"]}

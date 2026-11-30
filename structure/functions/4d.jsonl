@@ -5,6 +5,7 @@
 {"@id":"?ApplyModeChangeOnLaunch@CModule@@QEAAJXZ","symbol_ids":["?ApplyModeChangeOnLaunch@CModule@@QEAAJXZ"]}
 {"@id":"?CacheExtensionDllPath@CDSRProvider@SREffectRenderPassDx12@@IEAAXXZ","symbol_ids":["?CacheExtensionDllPath@CDSRProvider@SREffectRenderPassDx12@@IEAAXXZ"]}
 {"@id":"?CreateIndirectSwapChain@CDXGIFactory@@UEAAJPEAUIDXGIDevice@@KPEAPEAUIDXGIResource@@PEAXW4DXGI_INTERNAL_INDIRECT_SWAP_CHAIN_FLAG@@PEBU_SECURITY_ATTRIBUTES@@KPEBGPEAPEAXPEAPEAUIDXGIIndirectSwapChain@@@Z","symbol_ids":["?CreateIndirectSwapChain@CDXGIFactory@@UEAAJPEAUIDXGIDevice@@KPEAPEAUIDXGIResource@@PEAXW4DXGI_INTERNAL_INDIRECT_SWAP_CHAIN_FLAG@@PEBU_SECURITY_ATTRIBUTES@@KPEBGPEAPEAXPEAPEAUIDXGIIndirectSwapChain@@@Z"]}
+{"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_26_06_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_26_06_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
 {"@id":"?GetDesc@CD3D12Resource@@QEAA?AUD3D12_RESOURCE_DESC@@XZ","symbol_ids":["?GetDesc@CD3D12Resource@@QEAA?AUD3D12_RESOURCE_DESC@@XZ"]}
 {"@id":"?GetFrameStatisticsTest@CDXGISwapChain@@UEAAJPEAUDXGI_FRAME_STATISTICS_TEST@@@Z","symbol_ids":["?GetFrameStatisticsTest@CDXGISwapChain@@UEAAJPEAUDXGI_FRAME_STATISTICS_TEST@@@Z"]}
 {"@id":"?OpenFence@CD3D12Device@@UEAAJPEAXPEAPEAUIDXGIFenceInternal@@@Z","symbol_ids":["?OpenFence@CD3D12Device@@UEAAJPEAXPEAPEAUIDXGIFenceInternal@@@Z"]}

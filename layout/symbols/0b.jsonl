@@ -1,24 +1,27 @@
-{"/rva":494336,"/size":0,"/vaddr":6442945280,"@id":"??$StretchScanline@$0FH@$0FH@@@YAXPEAEII0II@Z"}
-{"/rva":468508,"/size":172,"/vaddr":6442919452,"@id":"??0?$object_without_destructor_on_shutdown@V?$unordered_map@_KUapartment_variable_storage@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@U?$hash@_K@std@@U?$equal_to@_K@6@V?$allocator@U?$pair@$$CB_KUapartment_variable_storage@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@std@@@6@@std@@@wil@@QEAA@XZ"}
-{"/rva":582520,"/size":12,"/vaddr":6443033464,"@id":"??1ProcessHandle@Internal@Handles@Foundation@Windows@winrt@@QEAA@XZ"}
-{"/rva":857576,"/size":0,"/vaddr":6443308520,"@id":"??_7CLockOwner@@6B@"}
-{"/rva":906192,"/size":0,"/vaddr":6443357136,"@id":"??_C@_0BA@DGGOEOBA@Snapped?5Desktop@"}
-{"/rva":898768,"/size":0,"/vaddr":6443349712,"@id":"??_C@_0BH@KJGIKKIM@OsThunkDDISetGammaRamp@"}
-{"/rva":921888,"/size":0,"/vaddr":6443372832,"@id":"??_C@_0BO@BKONLPA@Failed?5to?5get?5the?5database?5id@"}
-{"/rva":29376,"/size":32,"/vaddr":6442480320,"@id":"?IsIndirectOutput@CDXGIOutput@@QEAA_NXZ"}
-{"/rva":559936,"/size":48,"/vaddr":6443010880,"@id":"?UnmarshalInterface@marshaler@?1??make_marshaler@impl@winrt@@YAHPEAUtype@?$abi@UIUnknown@Foundation@Windows@winrt@@X@34@PEAPEAX@Z@UEAAHPEAXAEBUguid@4@1@Z"}
-{"/rva":571824,"/size":0,"/vaddr":6443022768,"@id":"?query_interface_tearoff@?$root_implements@UApartmentObserver@?1??ensure_current_apartment_variables@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@QEAAPEAUapartment_variable_storage@345@XZ@UIApartmentShutdown@@@impl@winrt@@MEBAHAEBUguid@3@PEAPEAX@Z"}
-{"/rva":1092320,"/size":0,"/vaddr":6443543264,"@id":"?winrt_activation_handler@@3P6AHPEAXAEBUguid@winrt@@PEAPEAX@_EEA"}
-{"/rva":861960,"/size":0,"/vaddr":6443312904,"@id":"Feature_CompatPreallocatedVelocity55922073__private_requiresFeatures"}
-{"/rva":782352,"/size":120,"/vaddr":6443233296,"@id":"RtlStringCbCopyNW"}
-{"/rva":1054952,"/size":0,"/vaddr":6443505896,"@id":"_CTA2?AVbad_alloc@std@@"}
-{"/rva":1061800,"/size":0,"/vaddr":6443512744,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_appmodel_shellexecute_l1_1_0_dll"}
-{"/rva":1070396,"/size":0,"/vaddr":6443521340,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-util-l1-1-0"}
-{"/rva":1091192,"/size":0,"/vaddr":6443542136,"@id":"__hmod__ext_ms_win_rtcore_gdi_rgn_l1_1_0_dll"}
-{"/rva":1147032,"/size":0,"/vaddr":6443597976,"@id":"__imp_CoCreateInstance"}
-{"/procedure_size":12,"/rva":805450,"/size":12,"/vaddr":6443256394,"@id":"`CDXGIOutput::GetOwnerDevice'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":809081,"/size":12,"/vaddr":6443260025,"@id":"`GetCompatString'::`1'::dtor$0"}
-{"/procedure_size":55,"/rva":344368,"/size":55,"/vaddr":6442795312,"@id":"`dynamic initializer for 's_ConstantBuffer''"}
-{"/procedure_size":56,"/rva":827092,"/size":56,"/vaddr":6443278036,"@id":"`std::vector<wistd::unique_ptr<void,wil::virtualalloc_deleter>,std::allocator<wistd::unique_ptr<void,wil::virtualalloc_deleter> > >::_Emplace_reallocate<wistd::unique_ptr<void,wil::virtualalloc_deleter> >'::`1'::catch$0"}
-{"/rva":445168,"/size":12,"/vaddr":6442896112,"@id":"memset"}
-{"/rva":1062632,"/size":0,"/vaddr":6443513576,"@id":"ext-ms-win-appmodel-shellexecute-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":495488,"/size":0,"/vaddr":6442946432,"@id":"??$StretchScanline@$0FH@$0FH@@@YAXPEAEII0II@Z"}
+{"/rva":469628,"/size":172,"/vaddr":6442920572,"@id":"??0?$object_without_destructor_on_shutdown@V?$unordered_map@_KUapartment_variable_storage@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@U?$hash@_K@std@@U?$equal_to@_K@6@V?$allocator@U?$pair@$$CB_KUapartment_variable_storage@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@std@@@6@@std@@@wil@@QEAA@XZ"}
+{"/rva":589480,"/size":12,"/vaddr":6443040424,"@id":"??1ProcessHandle@Internal@Handles@Foundation@Windows@winrt@@QEAA@XZ"}
+{"/rva":866248,"/size":0,"/vaddr":6443317192,"@id":"??_7CLockOwner@@6B@"}
+{"/rva":914672,"/size":0,"/vaddr":6443365616,"@id":"??_C@_0BA@DGGOEOBA@Snapped?5Desktop@"}
+{"/rva":906960,"/size":0,"/vaddr":6443357904,"@id":"??_C@_0BH@KJGIKKIM@OsThunkDDISetGammaRamp@"}
+{"/rva":930160,"/size":0,"/vaddr":6443381104,"@id":"??_C@_0BO@BKONLPA@Failed?5to?5get?5the?5database?5id@"}
+{"/rva":30128,"/size":32,"/vaddr":6442481072,"@id":"?IsIndirectOutput@CDXGIOutput@@QEAA_NXZ"}
+{"/rva":565760,"/size":48,"/vaddr":6443016704,"@id":"?UnmarshalInterface@marshaler@?1??make_marshaler@impl@winrt@@YAHPEAUtype@?$abi@UIUnknown@Foundation@Windows@winrt@@X@34@PEAPEAX@Z@UEAAHPEAXAEBUguid@4@1@Z"}
+{"/rva":578784,"/size":0,"/vaddr":6443029728,"@id":"?query_interface_tearoff@?$root_implements@UApartmentObserver@?1??ensure_current_apartment_variables@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@QEAAPEAUapartment_variable_storage@345@XZ@UIApartmentShutdown@@@impl@winrt@@MEBAHAEBUguid@3@PEAPEAX@Z"}
+{"/rva":1108808,"/size":0,"/vaddr":6443559752,"@id":"?winrt_activation_handler@@3P6AHPEAXAEBUguid@winrt@@PEAPEAX@_EEA"}
+{"/rva":1108648,"/size":0,"/vaddr":6443559592,"@id":"Feature_AutoSR_2607__private_lastUsedTickCount"}
+{"/rva":870152,"/size":0,"/vaddr":6443321096,"@id":"Feature_CompatPreallocatedVelocity55922073__private_requiresFeatures"}
+{"/rva":1109324,"/size":0,"/vaddr":6443560268,"@id":"Feature_DXGI_OptimizedInit__private_lastUsedTickCount"}
+{"/rva":1108536,"/size":0,"/vaddr":6443559480,"@id":"Feature_EnableIddCx111__private_lastUsedTickCount"}
+{"/rva":792524,"/size":120,"/vaddr":6443243468,"@id":"RtlStringCbCopyNW"}
+{"/rva":1074304,"/size":0,"/vaddr":6443525248,"@id":"_CTA2?AVbad_alloc@std@@"}
+{"/rva":1081512,"/size":0,"/vaddr":6443532456,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_appmodel_shellexecute_l1_1_0_dll"}
+{"/rva":1090108,"/size":0,"/vaddr":6443541052,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-util-l1-1-0"}
+{"/rva":1107576,"/size":0,"/vaddr":6443558520,"@id":"__hmod__ext_ms_win_rtcore_gdi_rgn_l1_1_0_dll"}
+{"/rva":1163416,"/size":0,"/vaddr":6443614360,"@id":"__imp_CoCreateInstance"}
+{"/procedure_size":12,"/rva":815626,"/size":12,"/vaddr":6443266570,"@id":"`CDXGIOutput::GetOwnerDevice'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":819257,"/size":12,"/vaddr":6443270201,"@id":"`GetCompatString'::`1'::dtor$0"}
+{"/procedure_size":55,"/rva":344624,"/size":55,"/vaddr":6442795568,"@id":"`dynamic initializer for 's_ConstantBuffer''"}
+{"/procedure_size":56,"/rva":837316,"/size":56,"/vaddr":6443288260,"@id":"`std::vector<wistd::unique_ptr<void,wil::virtualalloc_deleter>,std::allocator<wistd::unique_ptr<void,wil::virtualalloc_deleter> > >::_Emplace_reallocate<wistd::unique_ptr<void,wil::virtualalloc_deleter> >'::`1'::catch$0"}
+{"/rva":446288,"/size":12,"/vaddr":6442897232,"@id":"memset"}
+{"/rva":1082344,"/size":0,"/vaddr":6443533288,"@id":"ext-ms-win-appmodel-shellexecute-l1-1-0_NULL_THUNK_DATA_DLN"}

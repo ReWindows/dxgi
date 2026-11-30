@@ -12,5 +12,5 @@
 {"@id":"AslFileMappingCreate","symbol_ids":["AslFileMappingCreate"]}
 {"@id":"SdbQueryDataExTagID","symbol_ids":["SdbQueryDataExTagID"]}
 {"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$1","symbol_ids":["`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$1"]}
-{"@id":"`CModule::CModule'::`1'::dtor$9","symbol_ids":["`CModule::CModule'::`1'::dtor$9"]}
+{"@id":"`CModule::CModule'::`1'::dtor$9","symbol_ids":["`CModule::CModule'::`1'::dtor$9","`CModule::IsSystemOrNonGameProcess'::`1'::dtor$1"]}
 {"@id":"`winrt::impl::produce<std::experimental::coroutine_traits<winrt::Windows::Foundation::IAsyncAction,wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *>::promise_type,winrt::Windows::Foundation::IAsyncAction>::GetResults'::`1'::dtor$0","symbol_ids":["`winrt::impl::produce<std::experimental::coroutine_traits<winrt::Windows::Foundation::IAsyncAction,wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *>::promise_type,winrt::Windows::Foundation::IAsyncAction>::GetResults'::`1'::dtor$0"]}

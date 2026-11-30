@@ -14,6 +14,7 @@
 {"@id":"Feature_CompatPreallocatedVelocity55922061__private_IsEnabledDeviceUsageNoInline","symbol_ids":["Feature_CompatPreallocatedVelocity55922061__private_IsEnabledDeviceUsageNoInline"]}
 {"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$3","symbol_ids":["`CD3D12Device::CD3D12Device'::`1'::dtor$3"]}
 {"@id":"`CDXGIFactory::OnAltEnter'::`1'::dtor$1","symbol_ids":["`CDXGIFactory::OnAltEnter'::`1'::dtor$1","`CDXGIOutput::SetDisplaySurfaceInternal'::`1'::dtor$0"]}
+{"@id":"`CModule::IsSystemOrNonGameProcess'::`1'::dtor$6","symbol_ids":["`CModule::IsSystemOrNonGameProcess'::`1'::dtor$6"]}
 {"@id":"`winrt::to_hresult'::`1'::catch$14","symbol_ids":["`winrt::to_hresult'::`1'::catch$14"]}
 {"@id":"memcpy","symbol_ids":["memcpy"]}
 {"@id":"wil_details_FeatureReporting_IncrementUsageInCache","symbol_ids":["wil_details_FeatureReporting_IncrementUsageInCache"]}

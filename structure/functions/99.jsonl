@@ -19,3 +19,4 @@
 {"@id":"`CDXGIOutput::CheckOverlayColorSpaceSupport'::`1'::catch$7","symbol_ids":["`CDXGIOutput::CheckOverlayColorSpaceSupport'::`1'::catch$7"]}
 {"@id":"`FullscreenWatchdogThreadWorker'::`1'::dtor$1","symbol_ids":["`FullscreenWatchdogThreadWorker'::`1'::dtor$1"]}
 {"@id":"`wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::ensure_current_apartment_variables'::`1'::dtor$3","symbol_ids":["`wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::ensure_current_apartment_variables'::`1'::dtor$3"]}
+{"@id":"wil::details::lambda_call<<lambda_05c5e727d6ac27c79adf659cfe7ed688> >::~lambda_call<<lambda_05c5e727d6ac27c79adf659cfe7ed688> >","symbol_ids":["wil::details::lambda_call<<lambda_05c5e727d6ac27c79adf659cfe7ed688> >::~lambda_call<<lambda_05c5e727d6ac27c79adf659cfe7ed688> >"]}
