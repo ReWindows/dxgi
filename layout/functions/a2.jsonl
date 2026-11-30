@@ -8,9 +8,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":623440,"/size":88,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_CompSwapchainRenderAndPresentSync@@@details@wil@@QEAA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":560344,"/size":208,"@id":"?clear@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":460837,"/size":139,"@id":"__imp_load_XboxGetMultiplaneOverlayPriority"}
-{"/cfg_edges":[],"/instructions":[],"/rva":806248,"/size":30,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIAdapter4>::SetPrivateDataHelper'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":802400,"/size":48,"@id":"`CDXGISwapChain::PresentImplCore'::`1'::dtor$3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":814054,"/size":12,"@id":"`CLazyModule::DCompositionInfo::DCompositionInfo'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":815512,"/size":47,"@id":"`wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::clear_all_apartments_async$_ResumeCoro$1'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":806472,"/size":30,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIAdapter4>::SetPrivateDataHelper'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":802624,"/size":48,"@id":"`CDXGISwapChain::PresentImplCore'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":814278,"/size":12,"@id":"`CLazyModule::DCompositionInfo::DCompositionInfo'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":815736,"/size":47,"@id":"`wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::clear_all_apartments_async$_ResumeCoro$1'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":683596,"/size":136,"@id":"wil_details_FeatureReporting_ReportUsageToServiceDirect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":319884,"/size":164,"@id":"wil_details_MapReportingKind"}

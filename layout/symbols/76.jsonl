@@ -2,7 +2,7 @@
 {"/rva":213012,"/size":308,"/vaddr":6442663956,"@id":"??$Write@U?$_tlgWrapperByVal@$07@@U?$_tlgWrapperByVal@$03@@U?$_tlgWrapperByVal@$00@@U2@U1@U2@U2@U2@U2@U2@U2@U2@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EtwEventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$07@@AEBU?$_tlgWrapperByVal@$03@@AEBU?$_tlgWrapperByVal@$00@@434444444@Z"}
 {"/rva":516936,"/size":0,"/vaddr":6442967880,"@id":"??0hresult_invalid_argument@winrt@@QEAA@AEBU01@@Z"}
 {"/rva":307024,"/size":48,"/vaddr":6442757968,"@id":"??1?$CComQIPtr@UIDXGIResourceInternal@@$1?_GUID_79d2046c_22ef_451b_9e74_2245d9c760ea@@3U__s_GUID@@B@ATL@@QEAA@XZ"}
-{"/rva":981704,"/size":0,"/vaddr":6443432648,"@id":"??_C@_04MBIOBMOF@?4ps4@"}
+{"/rva":981744,"/size":0,"/vaddr":6443432688,"@id":"??_C@_04MBIOBMOF@?4ps4@"}
 {"/rva":905252,"/size":0,"/vaddr":6443356196,"@id":"??_C@_04MCDDAEBE@V408@"}
 {"/rva":905744,"/size":0,"/vaddr":6443356688,"@id":"??_C@_0BE@JKNEJPPI@ASTC_8X6_UNORM_SRGB@"}
 {"/rva":941936,"/size":0,"/vaddr":6443392880,"@id":"??_C@_0BE@KLLMHEOL@AutoSR?4LoadFromPath@"}
@@ -25,15 +25,15 @@
 {"/rva":507680,"/size":240,"/vaddr":6442958624,"@id":"?TakeOwnership@CDXGIOutput@@UEAAJPEAUIUnknown@@H@Z"}
 {"/rva":1088360,"/size":0,"/vaddr":6443539304,"@id":"?g_ShimmedAppCompatStringUniqueness@@3IA"}
 {"/rva":628736,"/size":256,"/vaddr":6443079680,"@id":"?search@input_archive@tson@@AEAA_NXZ"}
-{"/rva":779604,"/size":108,"/vaddr":6443230548,"@id":"AslStringXmlSanitize"}
+{"/rva":779672,"/size":108,"/vaddr":6443230616,"@id":"AslStringXmlSanitize"}
 {"/rva":1092680,"/size":0,"/vaddr":6443543624,"@id":"Feature_AutoSR_Telemetry2606__private_cppFeatureState"}
 {"/rva":452596,"/size":205,"/vaddr":6442903540,"@id":"IsDwmSetWindowAttributePresent"}
 {"/rva":692772,"/size":172,"/vaddr":6443143716,"@id":"SdbFindNextTag"}
 {"/rva":856552,"/size":0,"/vaddr":6443307496,"@id":"__imp__initialize_onexit_table"}
 {"/rva":461042,"/size":0,"/vaddr":6442911986,"@id":"__tailMerge_ext_ms_win_dx_dxdbhelper_l1_1_0_dll"}
-{"/procedure_size":32,"/rva":799703,"/size":32,"/vaddr":6443250647,"@id":"`ATL::CComCriticalSection::Init'::`1'::filt$0"}
-{"/procedure_size":30,"/rva":810205,"/size":30,"/vaddr":6443261149,"@id":"`CD3D12Device::CreateFence'::`1'::catch$8"}
-{"/procedure_size":12,"/rva":801886,"/size":12,"/vaddr":6443252830,"@id":"`CDXGIOutputDuplication::AcquireNextFrame'::`1'::dtor$1"}
-{"/procedure_size":12,"/rva":806729,"/size":12,"/vaddr":6443257673,"@id":"`std::_Hash<std::_Umap_traits<SGuid,CPrivateData,std::_Uhash_compare<SGuid,std::hash<SGuid>,std::equal_to<SGuid> >,std::allocator<std::pair<SGuid const ,CPrivateData> >,0> >::emplace<std::pair<_GUID,CPrivateData> >'::`1'::dtor$0"}
-{"/procedure_size":59,"/rva":818496,"/size":59,"/vaddr":6443269440,"@id":"`std::vector<ATL::CComPtr<ID3D12DescriptorHeap>,std::allocator<ATL::CComPtr<ID3D12DescriptorHeap> > >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$2"}
-{"/procedure_size":36,"/rva":798746,"/size":36,"/vaddr":6443249690,"@id":"`std::vector<enum DXGI_DETOUR_CALL_ID,std::allocator<enum DXGI_DETOUR_CALL_ID> >::_Emplace_reallocate<enum DXGI_DETOUR_CALL_ID const &>'::`1'::catch$0"}
+{"/procedure_size":32,"/rva":799927,"/size":32,"/vaddr":6443250871,"@id":"`ATL::CComCriticalSection::Init'::`1'::filt$0"}
+{"/procedure_size":30,"/rva":810429,"/size":30,"/vaddr":6443261373,"@id":"`CD3D12Device::CreateFence'::`1'::catch$8"}
+{"/procedure_size":12,"/rva":802110,"/size":12,"/vaddr":6443253054,"@id":"`CDXGIOutputDuplication::AcquireNextFrame'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":806953,"/size":12,"/vaddr":6443257897,"@id":"`std::_Hash<std::_Umap_traits<SGuid,CPrivateData,std::_Uhash_compare<SGuid,std::hash<SGuid>,std::equal_to<SGuid> >,std::allocator<std::pair<SGuid const ,CPrivateData> >,0> >::emplace<std::pair<_GUID,CPrivateData> >'::`1'::dtor$0"}
+{"/procedure_size":59,"/rva":818720,"/size":59,"/vaddr":6443269664,"@id":"`std::vector<ATL::CComPtr<ID3D12DescriptorHeap>,std::allocator<ATL::CComPtr<ID3D12DescriptorHeap> > >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$2"}
+{"/procedure_size":36,"/rva":798970,"/size":36,"/vaddr":6443249914,"@id":"`std::vector<enum DXGI_DETOUR_CALL_ID,std::allocator<enum DXGI_DETOUR_CALL_ID> >::_Emplace_reallocate<enum DXGI_DETOUR_CALL_ID const &>'::`1'::catch$0"}

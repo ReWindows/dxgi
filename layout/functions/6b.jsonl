@@ -10,9 +10,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":371076,"/size":120,"@id":"?StringCbPrintfW@@YAJPEAG_KPEBGZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":563752,"/size":24,"@id":"?hresult_from_win32@impl@winrt@@YAHI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":565992,"/size":48,"@id":"?submit_threadpool_callback@impl@winrt@@YA@P6AXPEAX0@Z0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":795220,"/size":60,"@id":"AslpMemoryCheckBounds"}
+{"/cfg_edges":[],"/instructions":[],"/rva":795440,"/size":60,"@id":"AslpMemoryCheckBounds"}
 {"/cfg_edges":[],"/instructions":[],"/rva":272272,"/size":172,"@id":"SdbpReadStringRef"}
 {"/cfg_edges":[],"/instructions":[],"/rva":437040,"/size":80,"@id":"_DllMainCRTStartup"}
 {"/cfg_edges":[],"/instructions":[],"/rva":324112,"/size":128,"@id":"_tlgEnableCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":815337,"/size":12,"@id":"`winrt::impl::apartment_awaiter::await_suspend'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":815561,"/size":12,"@id":"`winrt::impl::apartment_awaiter::await_suspend'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":436224,"/size":80,"@id":"dllmain_crt_dispatch"}

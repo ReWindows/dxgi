@@ -14,7 +14,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":346476,"/size":36,"@id":"?WindowedSwapEffectUpgradePerAppDisabled@CModule@@QEBA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":357500,"/size":148,"@id":"McTemplateU0pqqq_EtwEventWriteTransfer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":433668,"/size":176,"@id":"MicrosoftTelemetryAssertTriggeredNoArgs"}
-{"/cfg_edges":[],"/instructions":[],"/rva":817924,"/size":12,"@id":"`CDXGISwapChain::CreateEffectsD3D12DeviceAndQueue'::`1'::dtor$10"}
-{"/cfg_edges":[],"/instructions":[],"/rva":799888,"/size":12,"@id":"`CompatString'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":817960,"/size":39,"@id":"`EffectVersionToString'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":818148,"/size":12,"@id":"`CDXGISwapChain::CreateEffectsD3D12DeviceAndQueue'::`1'::dtor$10"}
+{"/cfg_edges":[],"/instructions":[],"/rva":800112,"/size":12,"@id":"`CompatString'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":818184,"/size":39,"@id":"`EffectVersionToString'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":703072,"/size":6,"@id":"std::_Func_impl_no_alloc<<lambda_118ec12306b1fd365d32913d80dcee15>,void>::_Get"}

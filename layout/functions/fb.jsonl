@@ -13,10 +13,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":430864,"/size":60,"@id":"?_Throw_bad_array_new_length@std@@YAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":373200,"/size":12,"@id":"ATL::`dynamic atexit destructor for '_AtlBaseModule''"}
 {"/cfg_edges":[],"/instructions":[],"/rva":303972,"/size":200,"@id":"McTemplateU0ppqz_EtwEventWriteTransfer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":795712,"/size":65,"@id":"RtlStringLengthWorkerW#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":795932,"/size":65,"@id":"RtlStringLengthWorkerW#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":454601,"/size":139,"@id":"__imp_load_DeleteObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":452575,"/size":21,"@id":"__imp_load_DwmpDxGetWindowSharedSurface"}
-{"/cfg_edges":[],"/instructions":[],"/rva":814449,"/size":12,"@id":"`CDXGISwapChain::ETWWrite'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":814637,"/size":12,"@id":"`FindPackagePathAndInfo'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":814673,"/size":12,"@id":"`CDXGISwapChain::ETWWrite'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":814861,"/size":12,"@id":"`FindPackagePathAndInfo'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":604784,"/size":26,"@id":"wil::details::lambda_call<<lambda_7bbbb47f3cc32916f435db0a268bdc04> >::~lambda_call<<lambda_7bbbb47f3cc32916f435db0a268bdc04> >"}
 {"/cfg_edges":[],"/instructions":[],"/rva":684096,"/size":276,"@id":"wil_details_GetCurrentFeatureEnabledState"}

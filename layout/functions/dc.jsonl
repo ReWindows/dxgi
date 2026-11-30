@@ -8,9 +8,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":622256,"/size":32,"@id":"?UCEstablishCyclicReferences@CPublicUseCountWatcher@@UEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":764168,"/size":24,"@id":"?deallocate@?$allocator@USRVariantInfo@SREffectRenderPassDx12@@@std@@QEAAXQEAUSRVariantInfo@SREffectRenderPassDx12@@_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":475792,"/size":116,"@id":"?trim_hresult_message@impl@winrt@@YA?AUhstring@2@QEBGI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":776476,"/size":101,"@id":"RtlUnicodeStringValidateDestWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":819126,"/size":16,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":799603,"/size":19,"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$6"}
-{"/cfg_edges":[],"/instructions":[],"/rva":804350,"/size":12,"@id":"`CDXGIFactory::MakeWindowAssociation'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":803149,"/size":214,"@id":"`CDXGISwapChainApplicationClass::FinalConstruct'::`1'::catch$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":776544,"/size":101,"@id":"RtlUnicodeStringValidateDestWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":819350,"/size":16,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":799827,"/size":19,"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":804574,"/size":12,"@id":"`CDXGIFactory::MakeWindowAssociation'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":803373,"/size":214,"@id":"`CDXGISwapChainApplicationClass::FinalConstruct'::`1'::catch$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":348304,"/size":44,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeResultExceptions''"}

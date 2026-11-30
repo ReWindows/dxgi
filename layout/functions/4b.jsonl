@@ -12,9 +12,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":599688,"/size":88,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_EnableIddCx111@@@details@wil@@QEAA_NW4ReportingKind@3@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":694080,"/size":296,"@id":"SdbpCheckFromStringVersion"}
 {"/cfg_edges":[],"/instructions":[],"/rva":681208,"/size":348,"@id":"SdbpInitializeSearchDBContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":800053,"/size":12,"@id":"`CD3D12Device::GetCaps'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":800161,"/size":43,"@id":"`CDXGIFactory::SampleAdapters'::`1'::catch$6"}
-{"/cfg_edges":[],"/instructions":[],"/rva":804791,"/size":12,"@id":"`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::dtor$5"}
-{"/cfg_edges":[],"/instructions":[],"/rva":810241,"/size":12,"@id":"`CLazyModule::ETWRundown'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":803513,"/size":12,"@id":"`CMTUseCountedObject<CDXGIIndirectSwapChain>::CMTUseCountedObject<CDXGIIndirectSwapChain>'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":814351,"/size":12,"@id":"`winrt::impl::promise_base<std::experimental::coroutine_traits<winrt::Windows::Foundation::IAsyncAction,wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *>::promise_type,winrt::Windows::Foundation::IAsyncAction,void>::Completed'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":800277,"/size":12,"@id":"`CD3D12Device::GetCaps'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":800385,"/size":43,"@id":"`CDXGIFactory::SampleAdapters'::`1'::catch$6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":805015,"/size":12,"@id":"`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::dtor$5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":810465,"/size":12,"@id":"`CLazyModule::ETWRundown'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":803737,"/size":12,"@id":"`CMTUseCountedObject<CDXGIIndirectSwapChain>::CMTUseCountedObject<CDXGIIndirectSwapChain>'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":814575,"/size":12,"@id":"`winrt::impl::promise_base<std::experimental::coroutine_traits<winrt::Windows::Foundation::IAsyncAction,wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *>::promise_type,winrt::Windows::Foundation::IAsyncAction,void>::Completed'::`1'::dtor$0"}

@@ -13,7 +13,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":471260,"/size":108,"@id":"?RecordCachedUsageUnderLock@EnabledStateManager@details@wil@@AEAAXAEBV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?ReleaseSRWLockExclusive@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@3@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":230704,"/size":1504,"@id":"?ResizeBuffers@CDXGISwapChain@@UEAAJIIIW4DXGI_FORMAT@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":671252,"/size":48,"@id":"Feature_CompatPreallocatedVelocity55922075__private_IsEnabledDeviceUsageNoInline"}
-{"/cfg_edges":[],"/instructions":[],"/rva":795596,"/size":20,"@id":"Feature_EnsureVerBlockCanHoldFixedInfo__private_IsEnabledFallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":795816,"/size":20,"@id":"Feature_EnsureVerBlockCanHoldFixedInfo__private_IsEnabledFallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":458330,"/size":139,"@id":"__imp_load_D3DKMTAdjustFullscreenGamma"}
 {"/cfg_edges":[],"/instructions":[],"/rva":460153,"/size":18,"@id":"__imp_load_D3DKMTQueryVidPnExclusiveOwnership"}
 {"/cfg_edges":[],"/instructions":[],"/rva":436112,"/size":29,"@id":"initialize_legacy_wide_specifiers"}

@@ -9,5 +9,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":408464,"/size":1644,"@id":"?ValidateResizeBuffers@CDXGISwapChain@@QEBAJW4EResizeEntryPoint@@IIIW4DXGI_FORMAT@@IPEBIPEBQEAUIUnknown@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":459495,"/size":18,"@id":"__imp_load_CoDecrementMTAUsage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":441504,"/size":12,"@id":"_o__purecall"}
-{"/cfg_edges":[],"/instructions":[],"/rva":819245,"/size":19,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$9"}
-{"/cfg_edges":[],"/instructions":[],"/rva":804743,"/size":42,"@id":"`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::dtor$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":819469,"/size":19,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$9"}
+{"/cfg_edges":[],"/instructions":[],"/rva":804967,"/size":42,"@id":"`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::dtor$4"}

@@ -15,19 +15,20 @@
 {"/rva":636016,"/size":64,"/vaddr":6443086960,"@id":"?UnregisterStereoStatusWinRTDisplayPropertiesCB@CDXGIFactory@@UEAAXXZ"}
 {"/rva":134368,"/size":304,"/vaddr":6442585312,"@id":"?WaitForFence@CD3D12Device@@UEAAJPEAUIDXGIFenceInternal@@_KI@Z"}
 {"/rva":863744,"/size":0,"/vaddr":6443314688,"@id":"DXGIEtwProviderGuid"}
+{"/rva":1103648,"/size":0,"/vaddr":6443554592,"@id":"Feature_261863737__private_reporting"}
 {"/rva":1092768,"/size":0,"/vaddr":6443543712,"@id":"Feature_AutoSR_Telemetry2606__private_lastUsedTickCount"}
-{"/rva":1060040,"/size":0,"/vaddr":6443510984,"@id":"Feature_Standalone_26_05_NonSec__private_descriptor"}
+{"/rva":1060176,"/size":0,"/vaddr":6443511120,"@id":"Feature_Standalone_26_05_NonSec__private_descriptor"}
 {"/rva":435484,"/size":116,"/vaddr":6442886428,"@id":"SdbGetBinaryTagData"}
 {"/rva":882344,"/size":0,"/vaddr":6443333288,"@id":"_GUID_8b4f173b_2fea_4b80_8f58_4307191ab95d"}
-{"/rva":1061560,"/size":0,"/vaddr":6443512504,"@id":"__DELAY_IMPORT_DESCRIPTOR_dcomp_dll"}
+{"/rva":1061752,"/size":0,"/vaddr":6443512696,"@id":"__DELAY_IMPORT_DESCRIPTOR_dcomp_dll"}
 {"/rva":457105,"/size":139,"/vaddr":6442908049,"@id":"__imp_load_GetWindowCompositionAttribute"}
 {"/rva":856800,"/size":0,"/vaddr":6443307744,"@id":"__imp_wcschr"}
 {"/rva":1088352,"/size":0,"/vaddr":6443539296,"@id":"__scrt_ucrt_dll_is_in_use"}
 {"/rva":884672,"/size":0,"/vaddr":6443335616,"@id":"__sz_ext_ms_win_gdi_draw_l1_1_1_dll"}
-{"/procedure_size":12,"/rva":803007,"/size":12,"/vaddr":6443253951,"@id":"`CDXGIFactory::CreateIndirectSwapChainWithLockOwnerImpl'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":803025,"/size":12,"/vaddr":6443253969,"@id":"`CDXGISwapChain::CreateBuffers'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":803231,"/size":12,"/vaddr":6443254175,"@id":"`CDXGIFactory::CreateIndirectSwapChainWithLockOwnerImpl'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":803249,"/size":12,"/vaddr":6443254193,"@id":"`CDXGISwapChain::CreateBuffers'::`1'::dtor$1"}
 {"/procedure_size":46,"/rva":358336,"/size":46,"/vaddr":6442809280,"@id":"`dynamic initializer for 'g_DXGKernel''"}
-{"/rva":798240,"/size":12,"/vaddr":6443249184,"@id":"memcmp"}
-{"/rva":1068384,"/size":0,"/vaddr":6443519328,"@id":"ext-ms-win-appmodel-shellexecute-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":798464,"/size":12,"/vaddr":6443249408,"@id":"memcmp"}
+{"/rva":1068576,"/size":0,"/vaddr":6443519520,"@id":"ext-ms-win-appmodel-shellexecute-l1-1-0_NULL_THUNK_DATA_DLB"}
 {"/rva":1147728,"/size":0,"/vaddr":6443598672,"@id":"ext-ms-win-dx-dxdbhelper-l1-1-3_NULL_THUNK_DATA_DLA"}
-{"/rva":1062816,"/size":0,"/vaddr":6443513760,"@id":"ext-ms-win-gdi-dc-create-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":1063008,"/size":0,"/vaddr":6443513952,"@id":"ext-ms-win-gdi-dc-create-l1-1-0_NULL_THUNK_DATA_DLN"}

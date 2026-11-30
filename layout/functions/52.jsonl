@@ -19,7 +19,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":272444,"/size":192,"@id":"SdbpReadTagData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":453313,"/size":18,"@id":"__imp_load_MonitorFromWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":462873,"/size":18,"@id":"__imp_load_RoOriginateLanguageException"}
-{"/cfg_edges":[],"/instructions":[],"/rva":811804,"/size":30,"@id":"`ATL::CComObject<CDXGIHMDEmulatedOutput>::CreateInstance'::`1'::catch$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":800588,"/size":12,"@id":"`CDXGIFactory::EnumAdapterImpl'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":818894,"/size":30,"@id":"`CDXGIIndirectSwapChain::EnsureTextureTableSize'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":813305,"/size":12,"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":812028,"/size":30,"@id":"`ATL::CComObject<CDXGIHMDEmulatedOutput>::CreateInstance'::`1'::catch$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":800812,"/size":12,"@id":"`CDXGIFactory::EnumAdapterImpl'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":819118,"/size":30,"@id":"`CDXGIIndirectSwapChain::EnsureTextureTableSize'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":813529,"/size":12,"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$3"}

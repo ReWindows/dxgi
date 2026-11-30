@@ -12,8 +12,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":594624,"/size":16,"@id":"?Release@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WBA@EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":363472,"/size":16,"@id":"?ReleaseOwnership@CDXGIOutput@@UEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":472144,"/size":48,"@id":"?ResultStringSize@details@wil@@YA_KPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":776760,"/size":60,"@id":"AslComputeCrc32"}
+{"/cfg_edges":[],"/instructions":[],"/rva":776828,"/size":60,"@id":"AslComputeCrc32"}
 {"/cfg_edges":[],"/instructions":[],"/rva":454740,"/size":18,"@id":"__imp_load_CreateRectRgnIndirect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":463096,"/size":18,"@id":"__imp_load_RoGetAgileReference"}
 {"/cfg_edges":[],"/instructions":[],"/rva":441298,"/size":12,"@id":"__std_exception_copy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":806837,"/size":12,"@id":"`CUseCountedObject<CD3D12Resource>::CUseCountedObject<CD3D12Resource>'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":807061,"/size":12,"@id":"`CUseCountedObject<CD3D12Resource>::CUseCountedObject<CD3D12Resource>'::`1'::dtor$2"}

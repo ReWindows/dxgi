@@ -15,8 +15,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":679304,"/size":588,"@id":"SdbpGetMatchingTextAttributes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":477068,"/size":132,"@id":"TestUnlockData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":461501,"/size":18,"@id":"__imp_load_WriteUserSetting"}
-{"/cfg_edges":[],"/instructions":[],"/rva":813030,"/size":40,"@id":"`CDXGIOutput::CheckOverlaySupport'::`1'::catch$9"}
-{"/cfg_edges":[],"/instructions":[],"/rva":802738,"/size":12,"@id":"`CDXGISwapChain::PresentMultiplaneOverlayInternal'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":804242,"/size":12,"@id":"`CMTUseCountedObject<CDXGISwapChainDWMClass<CDXGISwapChainDWMLegacy> >::CMTUseCountedObject<CDXGISwapChainDWMClass<CDXGISwapChainDWMLegacy> >'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":808052,"/size":12,"@id":"`GameConfigStore::GameConfigStore'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":814724,"/size":12,"@id":"`GetExtensionProperties'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":813254,"/size":40,"@id":"`CDXGIOutput::CheckOverlaySupport'::`1'::catch$9"}
+{"/cfg_edges":[],"/instructions":[],"/rva":802962,"/size":12,"@id":"`CDXGISwapChain::PresentMultiplaneOverlayInternal'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":804466,"/size":12,"@id":"`CMTUseCountedObject<CDXGISwapChainDWMClass<CDXGISwapChainDWMLegacy> >::CMTUseCountedObject<CDXGISwapChainDWMClass<CDXGISwapChainDWMLegacy> >'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":808276,"/size":12,"@id":"`GameConfigStore::GameConfigStore'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":814948,"/size":12,"@id":"`GetExtensionProperties'::`1'::dtor$0"}

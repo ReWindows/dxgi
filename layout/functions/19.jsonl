@@ -12,4 +12,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":692692,"/size":80,"@id":"SdbpRemoveSDBLookupEntry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":438904,"/size":104,"@id":"_Init_thread_header"}
 {"/cfg_edges":[],"/instructions":[],"/rva":437524,"/size":48,"@id":"__scrt_dllmain_crt_thread_attach"}
-{"/cfg_edges":[],"/instructions":[],"/rva":810434,"/size":12,"@id":"`CDXGISwapChain::EffectsInfo::WaitForIdle'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":810658,"/size":12,"@id":"`CDXGISwapChain::EffectsInfo::WaitForIdle'::`1'::dtor$0"}

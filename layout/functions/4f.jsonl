@@ -12,4 +12,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":677216,"/size":752,"@id":"SdbpCheckMatchingWildcardFiles"}
 {"/cfg_edges":[],"/instructions":[],"/rva":455144,"/size":18,"@id":"__imp_load_DispatchMessageA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":440252,"/size":360,"@id":"__scrt_fastfail"}
-{"/cfg_edges":[],"/instructions":[],"/rva":810598,"/size":12,"@id":"`TComObject<CD3D12Device>::CreateInstance'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":810822,"/size":12,"@id":"`TComObject<CD3D12Device>::CreateInstance'::`1'::dtor$3"}

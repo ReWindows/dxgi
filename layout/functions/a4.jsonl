@@ -14,8 +14,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":318344,"/size":88,"@id":"?_Rrotate@?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBU?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@@std@@@std@@@std@@QEAAXPEAU?$_Tree_node@U?$pair@$$CBU?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@@std@@PEAX@2@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":559280,"/size":88,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_OfficeStartup@@@details@wil@@QEAA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":462753,"/size":18,"@id":"__imp_load_SetErrorInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":802989,"/size":12,"@id":"`CD3D12Device::OpenSharedResource1Extended'::`1'::dtor$3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":804368,"/size":12,"@id":"`CDXGIFactory::MakeWindowAssociation'::`1'::dtor$4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":817942,"/size":12,"@id":"`CDXGISwapChain::CreateHybridFSSurfaces'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":814369,"/size":12,"@id":"`CLazyModule::DCompositionInfo::ConfigureRelativeSize'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":809946,"/size":12,"@id":"`CModule::SDKLoadLibraryW'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":803213,"/size":12,"@id":"`CD3D12Device::OpenSharedResource1Extended'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":804592,"/size":12,"@id":"`CDXGIFactory::MakeWindowAssociation'::`1'::dtor$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":818166,"/size":12,"@id":"`CDXGISwapChain::CreateHybridFSSurfaces'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":814593,"/size":12,"@id":"`CLazyModule::DCompositionInfo::ConfigureRelativeSize'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":810170,"/size":12,"@id":"`CModule::SDKLoadLibraryW'::`1'::dtor$0"}

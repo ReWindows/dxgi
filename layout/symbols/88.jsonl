@@ -13,9 +13,9 @@
 {"/rva":1103424,"/size":0,"/vaddr":6443554368,"@id":"Feature_CompatPreallocatedVelocity55922052__private_reporting"}
 {"/rva":429180,"/size":176,"/vaddr":6442880124,"@id":"SdbGuestHostArchsToRuntimePlatformFlag"}
 {"/rva":462771,"/size":0,"/vaddr":6442913715,"@id":"SysStringLen"}
-{"/rva":1056864,"/size":0,"/vaddr":6443507808,"@id":"_CTA1J"}
+{"/rva":1057000,"/size":0,"/vaddr":6443507944,"@id":"_CTA1J"}
 {"/rva":462732,"/size":0,"/vaddr":6442913676,"@id":"__scrt_stub_for_is_c_termination_complete"}
-{"/procedure_size":30,"/rva":799759,"/size":30,"/vaddr":6443250703,"@id":"`CDXGIFactory::FinalConstruct'::`1'::catch$5"}
-{"/procedure_size":12,"/rva":804278,"/size":12,"/vaddr":6443255222,"@id":"`CMTUseCountedObject<CDXGIIndirectSwapChain>::CMTUseCountedObject<CDXGIIndirectSwapChain>'::`1'::dtor$1"}
-{"/procedure_size":12,"/rva":798638,"/size":12,"/vaddr":6443249582,"@id":"`CModule::EnsureDetour'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":799179,"/size":12,"/vaddr":6443250123,"@id":"`FullscreenWatchdogThreadWorker'::`1'::dtor$8"}
+{"/procedure_size":30,"/rva":799983,"/size":30,"/vaddr":6443250927,"@id":"`CDXGIFactory::FinalConstruct'::`1'::catch$5"}
+{"/procedure_size":12,"/rva":804502,"/size":12,"/vaddr":6443255446,"@id":"`CMTUseCountedObject<CDXGIIndirectSwapChain>::CMTUseCountedObject<CDXGIIndirectSwapChain>'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":798862,"/size":12,"/vaddr":6443249806,"@id":"`CModule::EnsureDetour'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":799403,"/size":12,"/vaddr":6443250347,"@id":"`FullscreenWatchdogThreadWorker'::`1'::dtor$8"}

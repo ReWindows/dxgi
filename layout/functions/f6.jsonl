@@ -10,6 +10,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":630288,"/size":308,"@id":"?write_name@output_archive@tson@@AEAA_N_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":383552,"/size":624,"@id":"AslFileMappingCreate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":266824,"/size":1492,"@id":"SdbQueryDataExTagID"}
-{"/cfg_edges":[],"/instructions":[],"/rva":803662,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":809253,"/size":12,"@id":"`CModule::CModule'::`1'::dtor$9"}
-{"/cfg_edges":[],"/instructions":[],"/rva":814742,"/size":12,"@id":"`winrt::impl::produce<std::experimental::coroutine_traits<winrt::Windows::Foundation::IAsyncAction,wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *>::promise_type,winrt::Windows::Foundation::IAsyncAction>::GetResults'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":803886,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":809477,"/size":12,"@id":"`CModule::CModule'::`1'::dtor$9"}
+{"/cfg_edges":[],"/instructions":[],"/rva":814966,"/size":12,"@id":"`winrt::impl::produce<std::experimental::coroutine_traits<winrt::Windows::Foundation::IAsyncAction,wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *>::promise_type,winrt::Windows::Foundation::IAsyncAction>::GetResults'::`1'::dtor$0"}

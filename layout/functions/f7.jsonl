@@ -10,7 +10,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":147760,"/size":96,"@id":"?IsMaximizedWindowedUpgradesEnabled@CDXGISwapChain@@QEBA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":249760,"/size":56,"@id":"?ProcessShutdownInProgress@wil@@YA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":46340,"/size":128,"@id":"?_Tidy@?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@AEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":775084,"/size":456,"@id":"AslpPathWildcardMakeLeaves"}
+{"/cfg_edges":[],"/instructions":[],"/rva":775152,"/size":456,"@id":"AslpPathWildcardMakeLeaves"}
 {"/cfg_edges":[],"/instructions":[],"/rva":447328,"/size":368,"@id":"DetourDetach"}
 {"/cfg_edges":[],"/instructions":[],"/rva":271576,"/size":240,"@id":"SdbGetNextChild"}
-{"/cfg_edges":[],"/instructions":[],"/rva":801002,"/size":30,"@id":"`ATL::CComObject<CDXGIOutput>::CreateInstance'::`1'::catch$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":801226,"/size":30,"@id":"`ATL::CComObject<CDXGIOutput>::CreateInstance'::`1'::catch$1"}

@@ -8,7 +8,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":241828,"/size":240,"@id":"?ReportVariantUsageToService@details@wil@@YAXPEAUwil_details_FeatureReportingCache@@IHHPEBUFEATURE_LOGGED_TRAITS@@HEIW4wil_VariantReportingKind@@_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":563532,"/size":220,"@id":"?get_marshaler@marshaler@?1??make_marshaler@impl@winrt@@YAHPEAUtype@?$abi@UIUnknown@Foundation@Windows@winrt@@X@34@PEAPEAX@Z@CA?AU?$com_ptr@UIMarshal@impl@winrt@@@4@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":475488,"/size":96,"@id":"?reset@shared_buffer@details@wil@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":797680,"/size":108,"@id":"AslpFileLargeMapDelete"}
-{"/cfg_edges":[],"/instructions":[],"/rva":813582,"/size":40,"@id":"`CDXGIOutput::ModifyGammaControl'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":821209,"/size":12,"@id":"`WriteResourceToDisk'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":801356,"/size":40,"@id":"`std::vector<DISPLAYCONFIG_MODE_INFO,std::allocator<DISPLAYCONFIG_MODE_INFO> >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":797900,"/size":108,"@id":"AslpFileLargeMapDelete"}
+{"/cfg_edges":[],"/instructions":[],"/rva":813806,"/size":40,"@id":"`CDXGIOutput::ModifyGammaControl'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":821433,"/size":12,"@id":"`WriteResourceToDisk'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":801580,"/size":40,"@id":"`std::vector<DISPLAYCONFIG_MODE_INFO,std::allocator<DISPLAYCONFIG_MODE_INFO> >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$0"}

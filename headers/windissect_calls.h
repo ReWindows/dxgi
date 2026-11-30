@@ -20,7 +20,7 @@ if (base == nullptr) return nullptr;
 const auto pe = *reinterpret_cast<const std::uint32_t*>(base + 0x3c);
 const auto live_timestamp = *reinterpret_cast<const std::uint32_t*>(base + pe + 8);
 const auto image_size = *reinterpret_cast<const std::uint32_t*>(base + pe + 80);
-if (live_timestamp != 4195839347U || rva >= image_size) return nullptr;
+if (live_timestamp != 867049110U || rva >= image_size) return nullptr;
 return base + rva;
 }
 inline ResolveRva resolver = nullptr; // Explicit identity/lifetime-validating resolver required.
@@ -34,7 +34,7 @@ const void* address = resolver(rva);
 if (address == nullptr) std::abort();
 return address;
 }
-namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "ccbbedf943db1db7c4531bd1915616387018482a88be6b83fb24b0367e040a1c"; }
+namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "0843f2473d0e45f7c921bd45b758360c5a6fd6de7d7ab98fb11f9a1f6c724aa9"; }
 
 // RVA 0x2958; ?CreateWindowedProxy@CDXGISwapChain@@IEAAXPEBI@Z; PDB internal.
 inline void CDXGISwapChain_CreateWindowedProxy(void* self, const void* p0) {

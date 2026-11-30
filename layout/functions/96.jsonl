@@ -9,7 +9,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":549696,"/size":140,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_TestLoc02@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":338600,"/size":60,"@id":"?RestoreOriginalMode@CModule@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":438752,"/size":40,"@id":"__scrt_uninitialize_thread_safe_statics"}
-{"/cfg_edges":[],"/instructions":[],"/rva":798638,"/size":12,"@id":"`CDXGIAdapter::RegisterHardwareContentProtectionTeardownStatusEvent'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":804199,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$21"}
-{"/cfg_edges":[],"/instructions":[],"/rva":801468,"/size":16,"@id":"`CLazyModule::CLazyModule'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":798862,"/size":12,"@id":"`CDXGIAdapter::RegisterHardwareContentProtectionTeardownStatusEvent'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":804423,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$21"}
+{"/cfg_edges":[],"/instructions":[],"/rva":801692,"/size":16,"@id":"`CLazyModule::CLazyModule'::`1'::dtor$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":375616,"/size":12,"@id":"`dynamic atexit destructor for 'g_DXGKernel''"}

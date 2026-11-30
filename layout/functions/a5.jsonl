@@ -7,10 +7,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":592976,"/size":32,"@id":"?QueryInterface@?$CComObject@VCDXGIAdapter@@@ATL@@WIA@EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":593648,"/size":16,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":713664,"/size":48,"@id":"?_Delete_this@?$_Ref_count_obj2@VCGrfxPipelineState@RenderPassDx12@@@std@@EEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":821227,"/size":40,"@id":"AslFileMappingGetImageTypeEx$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":821451,"/size":40,"@id":"AslFileMappingGetImageTypeEx$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":682312,"/size":816,"@id":"SdbpResolveMatchingFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":441466,"/size":12,"@id":"_initialize_narrow_environment"}
-{"/cfg_edges":[],"/instructions":[],"/rva":800720,"/size":58,"@id":"`CDXGIFactory::EnumAdapterImpl'::`1'::catch$7"}
-{"/cfg_edges":[],"/instructions":[],"/rva":817473,"/size":50,"@id":"`CDXGIFactory::OnAltEnter'::`1'::catch$6"}
-{"/cfg_edges":[],"/instructions":[],"/rva":798602,"/size":12,"@id":"`CDXGISwapChain::CreateProxyFlipHelper'::`1'::dtor$7"}
-{"/cfg_edges":[],"/instructions":[],"/rva":818219,"/size":49,"@id":"`std::vector<CDXGISwapChain::PlaneFlipAwaySignal,std::allocator<CDXGISwapChain::PlaneFlipAwaySignal> >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":800944,"/size":58,"@id":"`CDXGIFactory::EnumAdapterImpl'::`1'::catch$7"}
+{"/cfg_edges":[],"/instructions":[],"/rva":817697,"/size":50,"@id":"`CDXGIFactory::OnAltEnter'::`1'::catch$6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":798826,"/size":12,"@id":"`CDXGISwapChain::CreateProxyFlipHelper'::`1'::dtor$7"}
+{"/cfg_edges":[],"/instructions":[],"/rva":818443,"/size":49,"@id":"`std::vector<CDXGISwapChain::PlaneFlipAwaySignal,std::allocator<CDXGISwapChain::PlaneFlipAwaySignal> >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$0"}

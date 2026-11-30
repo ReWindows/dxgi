@@ -13,8 +13,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":630832,"/size":208,"@id":"McTemplateU0hjshd_EtwEventWriteTransfer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":631040,"/size":172,"@id":"McTemplateU0pqppu_EtwEventWriteTransfer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":438800,"/size":104,"@id":"_Init_thread_footer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":819038,"/size":16,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":817063,"/size":30,"@id":"`CD3D12Device::OpenFence'::`1'::catch$7"}
-{"/cfg_edges":[],"/instructions":[],"/rva":802800,"/size":12,"@id":"`CD3D12Device::SetCurrentSwapchainBuffer'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":807097,"/size":46,"@id":"`CDXGIOutputDuplication::Initialize'::`1'::dtor$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":819262,"/size":16,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":817287,"/size":30,"@id":"`CD3D12Device::OpenFence'::`1'::catch$7"}
+{"/cfg_edges":[],"/instructions":[],"/rva":803024,"/size":12,"@id":"`CD3D12Device::SetCurrentSwapchainBuffer'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":807321,"/size":46,"@id":"`CDXGIOutputDuplication::Initialize'::`1'::dtor$4"}
 {"/cfg_edges":[],"/instructions":[],"/rva":344312,"/size":26,"@id":"`CDXGISwapChain::PresentBuffer'::`2'::SAPIETWHelper::~SAPIETWHelper"}

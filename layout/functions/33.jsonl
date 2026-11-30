@@ -7,7 +7,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":298488,"/size":248,"@id":"?IsWindowTransparent@@YAHPEAUHWND__@@PEAUtagWINDOWINFO@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":616636,"/size":772,"@id":"?OnSettingsChanged@CDXGISwapChain@@QEAAXPEAUDX_DATABASE_SETTING_CHANGE_PAYLOAD@@_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":444080,"/size":128,"@id":"DetourFindPayloadEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":776116,"/size":160,"@id":"RtlUnicodeStringCbCatStringN"}
+{"/cfg_edges":[],"/instructions":[],"/rva":776184,"/size":160,"@id":"RtlUnicodeStringCbCatStringN"}
 {"/cfg_edges":[],"/instructions":[],"/rva":329808,"/size":68,"@id":"__delayLoadHelper2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":456477,"/size":139,"@id":"__imp_load_UnregisterClassA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":441540,"/size":12,"@id":"_o__stricmp"}

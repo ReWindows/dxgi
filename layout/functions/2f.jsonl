@@ -10,9 +10,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":379856,"/size":24,"@id":"?SetPrivateFrameDuration@CDXGISwapChain@@UEAAJII@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":626592,"/size":64,"@id":"?make_string_tag@tson@@YA?AUstring_tag@1@PEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":457364,"/size":12,"@id":"HeapFree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":814270,"/size":25,"@id":"`<lambda_071a04d8bb0df081b0465a6044f50b74>::operator()'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":805718,"/size":12,"@id":"`CDXGIAdapter::CheckInterfaceSupport'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":806420,"/size":12,"@id":"`CDXGIFactory::CreateSwapChainImpl'::`1'::dtor$4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":815301,"/size":12,"@id":"`CLazyModule::DCompositionInfo::UpdateComposition'::`1'::dtor$8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":818435,"/size":55,"@id":"`std::vector<ATL::CComPtr<ID3D12Fence>,std::allocator<ATL::CComPtr<ID3D12Fence> > >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":807966,"/size":44,"@id":"`std::vector<GpuPreferenceAdapterInfo,std::allocator<GpuPreferenceAdapterInfo> >::_Emplace_reallocate<GpuPreferenceAdapterInfo>'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":814494,"/size":25,"@id":"`<lambda_071a04d8bb0df081b0465a6044f50b74>::operator()'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":805942,"/size":12,"@id":"`CDXGIAdapter::CheckInterfaceSupport'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":806644,"/size":12,"@id":"`CDXGIFactory::CreateSwapChainImpl'::`1'::dtor$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":815525,"/size":12,"@id":"`CLazyModule::DCompositionInfo::UpdateComposition'::`1'::dtor$8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":818659,"/size":55,"@id":"`std::vector<ATL::CComPtr<ID3D12Fence>,std::allocator<ATL::CComPtr<ID3D12Fence> > >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":808190,"/size":44,"@id":"`std::vector<GpuPreferenceAdapterInfo,std::allocator<GpuPreferenceAdapterInfo> >::_Emplace_reallocate<GpuPreferenceAdapterInfo>'::`1'::catch$0"}

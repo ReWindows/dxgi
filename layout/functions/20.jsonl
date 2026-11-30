@@ -10,9 +10,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":593776,"/size":32,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WJI@EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":594848,"/size":32,"@id":"?Release@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WLA@EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":562512,"/size":24,"@id":"?deallocate@?$allocator@UPlaneFlipAwaySignal@CDXGISwapChain@@@std@@QEAAXQEAUPlaneFlipAwaySignal@CDXGISwapChain@@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":776276,"/size":200,"@id":"RtlUnicodeStringCopy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":820180,"/size":22,"@id":"SdbReleaseDatabase$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":801706,"/size":12,"@id":"`CDXGIOutput::GetActivePathAndMode'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":820370,"/size":30,"@id":"`RenderPassDx12::CRenderPassQuad::CreateCBSRDescriptor'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":801092,"/size":12,"@id":"`SAdapterDesc::GetAdapterIndexByGpuPreference'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":816800,"/size":16,"@id":"`wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::apartment_variable_storage::apartment_variable_storage'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":776344,"/size":200,"@id":"RtlUnicodeStringCopy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":820404,"/size":22,"@id":"SdbReleaseDatabase$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":801930,"/size":12,"@id":"`CDXGIOutput::GetActivePathAndMode'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":820594,"/size":30,"@id":"`RenderPassDx12::CRenderPassQuad::CreateCBSRDescriptor'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":801316,"/size":12,"@id":"`SAdapterDesc::GetAdapterIndexByGpuPreference'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":817024,"/size":16,"@id":"`wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::apartment_variable_storage::apartment_variable_storage'::`1'::dtor$1"}

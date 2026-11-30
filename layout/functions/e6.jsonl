@@ -16,5 +16,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":269120,"/size":284,"@id":"AslRegistryBuildMachinePath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":457732,"/size":18,"@id":"__imp_load_RoUnregisterForApartmentShutdown"}
 {"/cfg_edges":[],"/instructions":[],"/rva":373160,"/size":26,"@id":"`CDXGISwapChain::SetMaximumFrameLatency'::`2'::SAPIETWHelper::~SAPIETWHelper"}
-{"/cfg_edges":[],"/instructions":[],"/rva":815071,"/size":12,"@id":"`CModule::IsSystemOrNonGameProcess'::`1'::dtor$10"}
-{"/cfg_edges":[],"/instructions":[],"/rva":813152,"/size":16,"@id":"`CopySrcToStagingSurface'::`1'::dtor$5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":815295,"/size":12,"@id":"`CModule::IsSystemOrNonGameProcess'::`1'::dtor$10"}
+{"/cfg_edges":[],"/instructions":[],"/rva":813376,"/size":16,"@id":"`CopySrcToStagingSurface'::`1'::dtor$5"}

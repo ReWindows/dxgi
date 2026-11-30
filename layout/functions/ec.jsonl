@@ -11,5 +11,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":670028,"/size":48,"@id":"Feature_CompatPreallocatedVelocity55922055__private_IsEnabledDeviceUsageNoInline"}
 {"/cfg_edges":[],"/instructions":[],"/rva":670144,"/size":20,"@id":"Feature_CompatPreallocatedVelocity55922056__private_IsEnabledFallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":441394,"/size":12,"@id":"_aligned_malloc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":804911,"/size":55,"@id":"`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::catch$27"}
-{"/cfg_edges":[],"/instructions":[],"/rva":804260,"/size":12,"@id":"`CMTUseCountedObject<CDXGIIndirectSwapChain>::CMTUseCountedObject<CDXGIIndirectSwapChain>'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":805135,"/size":55,"@id":"`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::catch$27"}
+{"/cfg_edges":[],"/instructions":[],"/rva":804484,"/size":12,"@id":"`CMTUseCountedObject<CDXGIIndirectSwapChain>::CMTUseCountedObject<CDXGIIndirectSwapChain>'::`1'::dtor$0"}

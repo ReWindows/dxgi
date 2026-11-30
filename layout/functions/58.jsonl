@@ -13,10 +13,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":554720,"/size":1504,"@id":"?UpdateGlobalDCompositionInfo@CLazyModule@@QEAAXPEBVCDXGISwapChain@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":560304,"/size":40,"@id":"?check_hresult@winrt@@YA?AUhresult@1@U21@AEBUslim_source_location@impl@1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":15740,"/size":40,"@id":"?reset@?$unique_ptr@UIDXGIResource@@U?$unique_usecntptr_deleter@UIDXGIResource@@@@@std@@QEAAXPEAUIDXGIResource@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":796436,"/size":244,"@id":"AslpFileLargeGetChecksumAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":796656,"/size":244,"@id":"AslpFileLargeGetChecksumAttributes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":690540,"/size":148,"@id":"SdbpGetCustomSdbFileName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":255940,"/size":87,"@id":"StringVPrintfWorkerW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":801954,"/size":95,"@id":"`CDXGIOutputDuplication::AcquireNextFrame'::`1'::catch$27"}
-{"/cfg_edges":[],"/instructions":[],"/rva":808302,"/size":50,"@id":"`CDXGISwapChain::HybridInfo::HybridInfo'::`1'::dtor$3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":806611,"/size":30,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGISwapChain4>::SetPrivateDataHelper'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":815247,"/size":12,"@id":"`CLazyModule::DCompositionInfo::UpdateComposition'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":802178,"/size":95,"@id":"`CDXGIOutputDuplication::AcquireNextFrame'::`1'::catch$27"}
+{"/cfg_edges":[],"/instructions":[],"/rva":808526,"/size":50,"@id":"`CDXGISwapChain::HybridInfo::HybridInfo'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":806835,"/size":30,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGISwapChain4>::SetPrivateDataHelper'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":815471,"/size":12,"@id":"`CLazyModule::DCompositionInfo::UpdateComposition'::`1'::dtor$0"}

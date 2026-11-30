@@ -15,7 +15,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":550108,"/size":132,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_UexTest7@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":667776,"/size":16,"@id":"?ShouldExitThread@ProxyWindow@@UEAA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":377092,"/size":32,"@id":"?TryTakeModeChangeLock@CModule@@QEAA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":780672,"/size":572,"@id":"AslFileMappingGetImageTypeEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":795528,"/size":20,"@id":"Feature_DisableCrcChecksumBoot__private_IsEnabledFallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":780740,"/size":572,"@id":"AslFileMappingGetImageTypeEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":795748,"/size":20,"@id":"Feature_DisableCrcChecksumBoot__private_IsEnabledFallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":162840,"/size":220,"@id":"McTemplateU0pqqqqqqq_EtwEventWriteTransfer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":808805,"/size":64,"@id":"`CDXGIFactory::CreateSoftwareAdapter'::`1'::catch$7"}
+{"/cfg_edges":[],"/instructions":[],"/rva":809029,"/size":64,"@id":"`CDXGIFactory::CreateSoftwareAdapter'::`1'::catch$7"}

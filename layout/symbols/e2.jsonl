@@ -19,12 +19,12 @@
 {"/rva":868152,"/size":0,"/vaddr":6443319096,"@id":"_GUID_490f8bc0_1a7a_44bc_9d02_4b720b751194"}
 {"/rva":857320,"/size":0,"/vaddr":6443308264,"@id":"__imp_?__ExceptionPtrCopy@@YAXPEAXPEBX@Z"}
 {"/rva":857312,"/size":0,"/vaddr":6443308256,"@id":"__imp_?__ExceptionPtrRethrow@@YAXPEBX@Z"}
-{"/procedure_size":43,"/rva":819914,"/size":43,"/vaddr":6443270858,"@id":"`CD3D12Device::PresentExtended'::`1'::catch$10"}
-{"/procedure_size":46,"/rva":817099,"/size":46,"/vaddr":6443268043,"@id":"`CDXGIFactory::CreateIndirectSwapChainWithLockOwnerImpl'::`1'::catch$5"}
-{"/procedure_size":12,"/rva":806302,"/size":12,"/vaddr":6443257246,"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIOutputDuplication>::SetPrivateDataHelper'::`1'::dtor$1"}
-{"/procedure_size":12,"/rva":802989,"/size":12,"/vaddr":6443253933,"@id":"`CDXGIOutput::CheckOverlaySupport'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":798638,"/size":12,"/vaddr":6443249582,"@id":"`DxDbSettingChangedCallbackHandler'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":798384,"/size":12,"/vaddr":6443249328,"@id":"`unique_usecntptr<IDXGIResource>::AddUse'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":814947,"/size":12,"/vaddr":6443265891,"@id":"`winrt::impl::delegate<winrt::Windows::Foundation::AsyncActionCompletedHandler,<lambda_16e90beb890bb5a0f3e760349136ba81> >::Invoke'::`1'::dtor$0"}
+{"/procedure_size":43,"/rva":820138,"/size":43,"/vaddr":6443271082,"@id":"`CD3D12Device::PresentExtended'::`1'::catch$10"}
+{"/procedure_size":46,"/rva":817323,"/size":46,"/vaddr":6443268267,"@id":"`CDXGIFactory::CreateIndirectSwapChainWithLockOwnerImpl'::`1'::catch$5"}
+{"/procedure_size":12,"/rva":806526,"/size":12,"/vaddr":6443257470,"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIOutputDuplication>::SetPrivateDataHelper'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":803213,"/size":12,"/vaddr":6443254157,"@id":"`CDXGIOutput::CheckOverlaySupport'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":798862,"/size":12,"/vaddr":6443249806,"@id":"`DxDbSettingChangedCallbackHandler'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":798608,"/size":12,"/vaddr":6443249552,"@id":"`unique_usecntptr<IDXGIResource>::AddUse'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":815171,"/size":12,"/vaddr":6443266115,"@id":"`winrt::impl::delegate<winrt::Windows::Foundation::AsyncActionCompletedHandler,<lambda_16e90beb890bb5a0f3e760349136ba81> >::Invoke'::`1'::dtor$0"}
 {"/rva":1147704,"/size":0,"/vaddr":6443598648,"@id":"ext-ms-win-dx-dxdbhelper-l1-1-2_NULL_THUNK_DATA_DLA"}
-{"/rva":1067056,"/size":0,"/vaddr":6443518000,"@id":"ext-ms-win-gdi-dc-l1-2-0_NULL_THUNK_DATA_DLB"}
+{"/rva":1067248,"/size":0,"/vaddr":6443518192,"@id":"ext-ms-win-gdi-dc-l1-2-0_NULL_THUNK_DATA_DLB"}

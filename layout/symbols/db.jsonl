@@ -10,7 +10,7 @@
 {"/rva":305440,"/size":108,"/vaddr":6442756384,"@id":"??1CETWEvent_CreateDXGIFactory1@@QEAA@XZ"}
 {"/rva":919000,"/size":0,"/vaddr":6443369944,"@id":"??_C@_0BO@EDLAABLF@Error?5getting?5ptr?5to?5tag?5data@"}
 {"/rva":873480,"/size":0,"/vaddr":6443324424,"@id":"??_C@_0CG@PDEBNNFA@Buffer?5too?5small?4?5Avail?3?5?$CFd?0?5Ne@"}
-{"/rva":981544,"/size":0,"/vaddr":6443432488,"@id":"??_C@_0DL@MCGFOHLO@AslpFileHasActiveMarkWrapper?5fa@"}
+{"/rva":981608,"/size":0,"/vaddr":6443432552,"@id":"??_C@_0DL@MCGFOHLO@AslpFileHasActiveMarkWrapper?5fa@"}
 {"/rva":905448,"/size":0,"/vaddr":6443356392,"@id":"??_C@_0P@GIDGDBAK@ASTC_5X5_UNORM@"}
 {"/rva":889552,"/size":0,"/vaddr":6443340496,"@id":"??_C@_1CC@NCIPMFAO@?$AA?$CF?$AAh?$AAs?$AA?$CI?$AA?$CF?$AAu?$AA?$CJ?$AA?2?$AA?$CF?$AAh?$AAs?$AA?$CB?$AA?$CF?$AAp?$AA?3@"}
 {"/rva":748940,"/size":684,"/vaddr":6443199884,"@id":"?GetExtOutputData@CSREffectDx12@@AEAAJAEBUDXGI_EFFECT_DATA_UPSCALER_IN@@AEAUDXGI_EFFECT_DATA_UPSCALER_OUT@@@Z"}
@@ -26,8 +26,8 @@
 {"/rva":856704,"/size":0,"/vaddr":6443307648,"@id":"__imp__o_powf"}
 {"/rva":460849,"/size":0,"/vaddr":6442911793,"@id":"__tailMerge_dcomp_dll"}
 {"/rva":462720,"/size":0,"/vaddr":6442913664,"@id":"__vcrt_uninitialize"}
-{"/procedure_size":12,"/rva":798384,"/size":12,"/vaddr":6443249328,"@id":"`CDXGISwapChain::DestroyBackBuffers'::`1'::dtor$0"}
-{"/procedure_size":48,"/rva":802336,"/size":48,"/vaddr":6443253280,"@id":"`CDXGISwapChain::PresentImplCore'::`1'::dtor$2"}
-{"/procedure_size":12,"/rva":807449,"/size":12,"/vaddr":6443258393,"@id":"`CDXGISwapChain::SetFullscreenState'::`1'::dtor$0"}
-{"/procedure_size":19,"/rva":809078,"/size":19,"/vaddr":6443260022,"@id":"`CModule::CModule'::`1'::dtor$2"}
+{"/procedure_size":12,"/rva":798608,"/size":12,"/vaddr":6443249552,"@id":"`CDXGISwapChain::DestroyBackBuffers'::`1'::dtor$0"}
+{"/procedure_size":48,"/rva":802560,"/size":48,"/vaddr":6443253504,"@id":"`CDXGISwapChain::PresentImplCore'::`1'::dtor$2"}
+{"/procedure_size":12,"/rva":807673,"/size":12,"/vaddr":6443258617,"@id":"`CDXGISwapChain::SetFullscreenState'::`1'::dtor$0"}
+{"/procedure_size":19,"/rva":809302,"/size":19,"/vaddr":6443260246,"@id":"`CModule::CModule'::`1'::dtor$2"}
 {"/rva":856520,"/size":0,"/vaddr":6443307464,"@id":"api-ms-win-core-version-l1-1-1_NULL_THUNK_DATA"}

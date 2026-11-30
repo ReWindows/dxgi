@@ -11,5 +11,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":728252,"/size":88,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_AutoSR_LoadFromPath@@@details@wil@@QEAA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":600900,"/size":224,"@id":"?query_interface_common@?$root_implements@UApartmentObserver@?1??ensure_current_apartment_variables@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@QEAAPEAUapartment_variable_storage@345@XZ@UIApartmentShutdown@@@impl@winrt@@AEAAHAEBUguid@3@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":271528,"/size":48,"@id":"AslLogCallPrintf"}
-{"/cfg_edges":[],"/instructions":[],"/rva":781268,"/size":492,"@id":"RtlFileMapMapView"}
-{"/cfg_edges":[],"/instructions":[],"/rva":808016,"/size":12,"@id":"`CDXGIFactory::FinalRelease'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":781336,"/size":492,"@id":"RtlFileMapMapView"}
+{"/cfg_edges":[],"/instructions":[],"/rva":808240,"/size":12,"@id":"`CDXGIFactory::FinalRelease'::`1'::dtor$0"}

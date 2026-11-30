@@ -9,12 +9,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":309552,"/size":48,"@id":"?IsSoftware@SAdapterDesc@@QEBA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":260504,"/size":88,"@id":"?RemoveObjectFromDebug@?$CLockedIndirectFactoryChild@VCDXGIAdapter@@@@IEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":359312,"/size":16,"@id":"?RetireUsage@CDXGIBaseAdapter@@UEAAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":770272,"/size":2972,"@id":"AslPathWildcardFindNext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":770340,"/size":2972,"@id":"AslPathWildcardFindNext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":692336,"/size":192,"@id":"SdbpGetPathSystem"}
 {"/cfg_edges":[],"/instructions":[],"/rva":460485,"/size":18,"@id":"__imp_load_D3DKMTSetVidPnSourceHwProtection"}
 {"/cfg_edges":[],"/instructions":[],"/rva":457244,"/size":18,"@id":"__imp_load_GetProcessDpiAwarenessInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":806040,"/size":12,"@id":"`CD3D12Device::GetAdapterKernelHandle'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":798692,"/size":12,"@id":"`CDXGIAdapter::RegisterHardwareContentProtectionTeardownStatusEvent'::`1'::dtor$4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":801227,"/size":12,"@id":"`CDXGIAdapter::SetOrdinalAndTakeRef'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":806264,"/size":12,"@id":"`CD3D12Device::GetAdapterKernelHandle'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":798916,"/size":12,"@id":"`CDXGIAdapter::RegisterHardwareContentProtectionTeardownStatusEvent'::`1'::dtor$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":801451,"/size":12,"@id":"`CDXGIAdapter::SetOrdinalAndTakeRef'::`1'::dtor$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":445920,"/size":118,"@id":"detour_is_imported"}
 {"/cfg_edges":[],"/instructions":[],"/rva":683464,"/size":132,"@id":"wil_details_FeatureReporting_ReportUsageToService"}

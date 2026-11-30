@@ -12,5 +12,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":669756,"/size":48,"@id":"Feature_CompatMatchingContainment__private_IsEnabledDeviceUsageNoInline"}
 {"/cfg_edges":[],"/instructions":[],"/rva":389804,"/size":224,"@id":"RtlFileMapInitializeByNtPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":693308,"/size":160,"@id":"SdbReadWORDTag"}
-{"/cfg_edges":[],"/instructions":[],"/rva":804074,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$15"}
-{"/cfg_edges":[],"/instructions":[],"/rva":817636,"/size":39,"@id":"`wil::apartment_variable_platform::RegisterForApartmentShutdown'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":804298,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$15"}
+{"/cfg_edges":[],"/instructions":[],"/rva":817860,"/size":39,"@id":"`wil::apartment_variable_platform::RegisterForApartmentShutdown'::`1'::dtor$0"}

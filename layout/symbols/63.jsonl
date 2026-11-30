@@ -4,7 +4,7 @@
 {"/rva":901760,"/size":0,"/vaddr":6443352704,"@id":"??_C@_07JKKCBBMM@context@"}
 {"/rva":942840,"/size":0,"/vaddr":6443393784,"@id":"??_C@_09PBKLEDAJ@C?3?2srext?2@"}
 {"/rva":905968,"/size":0,"/vaddr":6443356912,"@id":"??_C@_0BA@EGOHLCM@ASTC_10X5_FLOAT@"}
-{"/rva":983952,"/size":0,"/vaddr":6443434896,"@id":"??_C@_0BG@KHOIPCEA@CrcViewOffset?5?3?5?$CFI64u@"}
+{"/rva":984112,"/size":0,"/vaddr":6443435056,"@id":"??_C@_0BG@KHOIPCEA@CrcViewOffset?5?3?5?$CFI64u@"}
 {"/rva":904944,"/size":0,"/vaddr":6443355888,"@id":"??_C@_0BH@HIGJKGOI@R10G10B10_7E3_A2_FLOAT@"}
 {"/rva":899464,"/size":0,"/vaddr":6443350408,"@id":"??_C@_0DE@NPLNGGAD@BindToDwm?5failed?5because?5the?5ou@"}
 {"/rva":943592,"/size":0,"/vaddr":6443394536,"@id":"??_C@_0DK@BLLFIOPC@Shader?5passthrough?5not?5supporte@"}
@@ -22,18 +22,18 @@
 {"/rva":553088,"/size":1632,"/vaddr":6443004032,"@id":"?UpdateComposition@DCompositionInfo@CLazyModule@@QEAAJPEBVCDXGISwapChain@@PEAUHWND__@@PEAUIUnknown@@@Z"}
 {"/rva":242068,"/size":68,"/vaddr":6442693012,"@id":"?WilApi_RecordFeatureUsageReports@details@wil@@YAXPEAU__WIL_RTL_FEATURE_USAGE_DATA@@_K@Z"}
 {"/rva":1095324,"/size":0,"/vaddr":6443546268,"@id":"?g_AttemptReadString@@3HA"}
-{"/rva":976352,"/size":0,"/vaddr":6443427296,"@id":"AslpCrc32Table"}
+{"/rva":976368,"/size":0,"/vaddr":6443427312,"@id":"AslpCrc32Table"}
 {"/rva":888624,"/size":0,"/vaddr":6443339568,"@id":"EventReportSwapChain"}
 {"/procedure_size":290,"/rva":369520,"/size":290,"/vaddr":6442820464,"@id":"ProxyWndProc"}
 {"/rva":435208,"/size":40,"/vaddr":6442886152,"@id":"SdbGetPathSystemSdb"}
-{"/rva":798144,"/size":0,"/vaddr":6443249088,"@id":"__chkstk"}
+{"/rva":798368,"/size":0,"/vaddr":6443249312,"@id":"__chkstk"}
 {"/rva":1091544,"/size":0,"/vaddr":6443542488,"@id":"__hmod__ext_ms_win_dx_dxdbhelper_l1_1_2_dll"}
 {"/rva":856056,"/size":0,"/vaddr":6443307000,"@id":"__imp_OpenSemaphoreW"}
 {"/rva":855984,"/size":0,"/vaddr":6443306928,"@id":"__imp_StrRStrIW"}
 {"/rva":866920,"/size":0,"/vaddr":6443317864,"@id":"__real@3f800000"}
-{"/procedure_size":12,"/rva":815229,"/size":12,"/vaddr":6443266173,"@id":"`CModule::ShowNotification'::`1'::dtor$2"}
-{"/procedure_size":30,"/rva":820370,"/size":30,"/vaddr":6443271314,"@id":"`RenderPassDx12::CRenderPassQuad::Initialize'::`1'::catch$2"}
-{"/procedure_size":37,"/rva":807760,"/size":37,"/vaddr":6443258704,"@id":"`std::vector<CDXGIEnumeratedMode,std::allocator<CDXGIEnumeratedMode> >::_Emplace_reallocate<CDXGIEnumeratedMode>'::`1'::catch$0"}
-{"/procedure_size":40,"/rva":809395,"/size":40,"/vaddr":6443260339,"@id":"`std::vector<IDXGIResource *,std::allocator<IDXGIResource *> >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$0"}
-{"/procedure_size":43,"/rva":800004,"/size":43,"/vaddr":6443250948,"@id":"`std::vector<SAdapterDesc,std::allocator<SAdapterDesc> >::_Reallocate<0>'::`1'::catch$0"}
-{"/procedure_size":12,"/rva":815337,"/size":12,"/vaddr":6443266281,"@id":"`winrt::impl::factory_cache_entry<winrt::Windows::Devices::Display::Internal::DisplayMuxAppPreference,winrt::Windows::Devices::Display::Internal::IDisplayMuxAppPreferenceFactory2>::call<<lambda_3064d8def775c34a153ac9d1100e8714> &>'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":815453,"/size":12,"/vaddr":6443266397,"@id":"`CModule::ShowNotification'::`1'::dtor$2"}
+{"/procedure_size":30,"/rva":820594,"/size":30,"/vaddr":6443271538,"@id":"`RenderPassDx12::CRenderPassQuad::Initialize'::`1'::catch$2"}
+{"/procedure_size":37,"/rva":807984,"/size":37,"/vaddr":6443258928,"@id":"`std::vector<CDXGIEnumeratedMode,std::allocator<CDXGIEnumeratedMode> >::_Emplace_reallocate<CDXGIEnumeratedMode>'::`1'::catch$0"}
+{"/procedure_size":40,"/rva":809619,"/size":40,"/vaddr":6443260563,"@id":"`std::vector<IDXGIResource *,std::allocator<IDXGIResource *> >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$0"}
+{"/procedure_size":43,"/rva":800228,"/size":43,"/vaddr":6443251172,"@id":"`std::vector<SAdapterDesc,std::allocator<SAdapterDesc> >::_Reallocate<0>'::`1'::catch$0"}
+{"/procedure_size":12,"/rva":815561,"/size":12,"/vaddr":6443266505,"@id":"`winrt::impl::factory_cache_entry<winrt::Windows::Devices::Display::Internal::DisplayMuxAppPreference,winrt::Windows::Devices::Display::Internal::IDisplayMuxAppPreferenceFactory2>::call<<lambda_3064d8def775c34a153ac9d1100e8714> &>'::`1'::dtor$0"}

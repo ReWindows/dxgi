@@ -12,9 +12,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":623764,"/size":152,"@id":"?clear@?$vector_nothrow@VStoredFailureInfo@wil@@@tip2@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":626868,"/size":120,"@id":"?push_node@input_archive@tson@@AEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":447136,"/size":192,"@id":"DetourCodeFromPointer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":795548,"/size":48,"@id":"Feature_EnsureVerBlockCanHoldFixedInfo__private_IsEnabledDeviceUsageNoInline"}
+{"/cfg_edges":[],"/instructions":[],"/rva":795768,"/size":48,"@id":"Feature_EnsureVerBlockCanHoldFixedInfo__private_IsEnabledDeviceUsageNoInline"}
 {"/cfg_edges":[],"/instructions":[],"/rva":672672,"/size":240,"@id":"SdbpCheckContainment"}
 {"/cfg_edges":[],"/instructions":[],"/rva":453223,"/size":18,"@id":"__imp_load_EnumDisplayMonitors"}
-{"/cfg_edges":[],"/instructions":[],"/rva":817027,"/size":12,"@id":"`CDXGIFactory::ApplyDynamicSwitchPreference'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":799741,"/size":12,"@id":"`CDXGIFactory::FinalConstruct'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":817251,"/size":12,"@id":"`CDXGIFactory::ApplyDynamicSwitchPreference'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":799965,"/size":12,"@id":"`CDXGIFactory::FinalConstruct'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":368432,"/size":12,"@id":"`dynamic initializer for 'g_CompatStringCache''"}

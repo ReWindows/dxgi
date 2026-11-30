@@ -24,8 +24,8 @@
 {"/rva":1091776,"/size":0,"/vaddr":6443542720,"@id":"?g_pfnGetContextAndNotifyFailure@details@wil@@3P6AXPEAUFailureInfo@2@PEAD_K@_EEA"}
 {"/rva":563876,"/size":0,"/vaddr":6443014820,"@id":"?make_weak_ref@?$root_implements@UApartmentObserver@?1??ensure_current_apartment_variables@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@QEAAPEAUapartment_variable_storage@345@XZ@UIApartmentShutdown@@@impl@winrt@@AEAAPEAUIWeakReferenceSource@23@XZ"}
 {"/rva":565916,"/size":28,"/vaddr":6443016860,"@id":"?rethrow_exception@std@@YAXVexception_ptr@1@@Z"}
-{"/procedure_size":40,"/rva":810516,"/size":40,"/vaddr":6443261460,"@id":"AslpFileHasActiveMarkWrapper$filt$0"}
-{"/rva":796200,"/size":236,"/vaddr":6443247144,"@id":"AslpFileLargeGetChecksum"}
+{"/procedure_size":40,"/rva":810740,"/size":40,"/vaddr":6443261684,"@id":"AslpFileHasActiveMarkWrapper$filt$0"}
+{"/rva":796420,"/size":236,"/vaddr":6443247364,"@id":"AslpFileLargeGetChecksum"}
 {"/rva":1091656,"/size":0,"/vaddr":6443542600,"@id":"Feature_TestLoc03__private_cppFeatureState"}
 {"/rva":1146920,"/size":0,"/vaddr":6443597864,"@id":"__imp_GetCurrentPackageFamilyName"}
 {"/rva":856112,"/size":0,"/vaddr":6443307056,"@id":"__imp_InitializeCriticalSectionEx"}
@@ -34,6 +34,6 @@
 {"/rva":435872,"/size":216,"/vaddr":6442886816,"@id":"__std_reverse_trivially_swappable_8"}
 {"/rva":462969,"/size":0,"/vaddr":6442913913,"@id":"__tailMerge_api_ms_win_core_com_l1_1_1_dll"}
 {"/rva":858144,"/size":0,"/vaddr":6443309088,"@id":"__xc_z"}
-{"/procedure_size":37,"/rva":804468,"/size":37,"/vaddr":6443255412,"@id":"`CDXGIFactory::MakeWindowAssociation'::`1'::catch$9"}
-{"/procedure_size":30,"/rva":798947,"/size":30,"/vaddr":6443249891,"@id":"`CLazyModule::InsertSwapChain'::`1'::catch$3"}
+{"/procedure_size":37,"/rva":804692,"/size":37,"/vaddr":6443255636,"@id":"`CDXGIFactory::MakeWindowAssociation'::`1'::catch$9"}
+{"/procedure_size":30,"/rva":799171,"/size":30,"/vaddr":6443250115,"@id":"`CLazyModule::InsertSwapChain'::`1'::catch$3"}
 {"/procedure_size":44,"/rva":358448,"/size":44,"/vaddr":6442809392,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeResultHeader''"}

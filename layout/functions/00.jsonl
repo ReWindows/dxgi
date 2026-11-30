@@ -11,7 +11,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":242280,"/size":344,"@id":"?ReportUsageToServiceDirect@details@wil@@YAHPEAUwil_details_FeatureReportingCache@@IHHW4wil_details_ServiceReportingKind@@I_KE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":636080,"/size":116,"@id":"?UnregisterVideoMemoryBudgetChangeNotification@CDXGIAdapter@@UEAAXK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":562572,"/size":52,"@id":"?decrement_strong@?$weak_ref@$00$00@impl@winrt@@QEAAIXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":786972,"/size":480,"@id":"AslpFileGetImageResourceDirectoryRoot"}
+{"/cfg_edges":[],"/instructions":[],"/rva":787040,"/size":480,"@id":"AslpFileGetImageResourceDirectoryRoot"}
 {"/cfg_edges":[],"/instructions":[],"/rva":679892,"/size":812,"@id":"SdbpGetRegistryMatchingAttributes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":459930,"/size":139,"@id":"__imp_load_SetRestrictedErrorInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":815472,"/size":16,"@id":"`wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::clear_all_apartments_async$_InitCoro$2'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":815696,"/size":16,"@id":"`wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::clear_all_apartments_async$_InitCoro$2'::`1'::dtor$1"}

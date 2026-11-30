@@ -10,9 +10,9 @@
 {"/rva":545552,"/size":144,"/vaddr":6442996496,"@id":"?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$Implements@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$ITypedEventHandler@PEAVCompositorController@Core@Composition@UI@Windows@@PEAUIInspectable@@@Foundation@Windows@@VFtmBase@23@@23@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":632896,"/size":32,"/vaddr":6443083840,"@id":"?SetLatencyHint@CDXGISwapChainDWMLegacy@@UEAAJW4DXGI_LATENCY_HINT@@@Z"}
 {"/rva":474556,"/size":112,"/vaddr":6442925500,"@id":"?create@?$semaphore_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@QEAAJJJPEBGKPEAU_SECURITY_ATTRIBUTES@@PEA_N@Z"}
-{"/rva":790484,"/size":720,"/vaddr":6443241428,"@id":"AslpFileGetVersionBlockImageOnly"}
+{"/rva":790644,"/size":720,"/vaddr":6443241588,"@id":"AslpFileGetVersionBlockImageOnly"}
 {"/rva":867440,"/size":0,"/vaddr":6443318384,"@id":"WNF_DX_STEREO_CONFIG"}
-{"/rva":1070628,"/size":0,"/vaddr":6443521572,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-kernel32-legacy-ansi-l1-1-0"}
+{"/rva":1070820,"/size":0,"/vaddr":6443521764,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-kernel32-legacy-ansi-l1-1-0"}
 {"/rva":857720,"/size":0,"/vaddr":6443308664,"@id":"__imp_RtlFreeUnicodeString"}
 {"/rva":1147544,"/size":0,"/vaddr":6443598488,"@id":"__imp_ShellExecuteExW"}
 {"/rva":462665,"/size":18,"/vaddr":6442913609,"@id":"__imp_load_CoUninitialize"}
@@ -20,7 +20,7 @@
 {"/rva":856688,"/size":0,"/vaddr":6443307632,"@id":"__imp_malloc"}
 {"/rva":883004,"/size":0,"/vaddr":6443333948,"@id":"__real@437f0000"}
 {"/rva":454003,"/size":0,"/vaddr":6442904947,"@id":"__tailMerge_ext_ms_win_rtcore_gdi_devcaps_l1_1_0_dll"}
-{"/procedure_size":32,"/rva":805632,"/size":32,"/vaddr":6443256576,"@id":"`CDXGIOutput::GetModeList'::`1'::catch$0"}
-{"/procedure_size":57,"/rva":802624,"/size":57,"/vaddr":6443253568,"@id":"`CDXGISwapChain::IsColorSpaceSupported'::`1'::catch$1"}
-{"/procedure_size":12,"/rva":803513,"/size":12,"/vaddr":6443254457,"@id":"`CMTUseCountedObject<CDXGISwapChainApplicationClass>::CMTUseCountedObject<CDXGISwapChainApplicationClass>'::`1'::dtor$2"}
+{"/procedure_size":32,"/rva":805856,"/size":32,"/vaddr":6443256800,"@id":"`CDXGIOutput::GetModeList'::`1'::catch$0"}
+{"/procedure_size":57,"/rva":802848,"/size":57,"/vaddr":6443253792,"@id":"`CDXGISwapChain::IsColorSpaceSupported'::`1'::catch$1"}
+{"/procedure_size":12,"/rva":803737,"/size":12,"/vaddr":6443254681,"@id":"`CMTUseCountedObject<CDXGISwapChainApplicationClass>::CMTUseCountedObject<CDXGISwapChainApplicationClass>'::`1'::dtor$2"}
 {"/rva":684372,"/size":148,"/vaddr":6443135316,"@id":"wil_details_IsEnabledFallback"}

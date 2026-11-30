@@ -5,6 +5,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":556800,"/size":124,"@id":"?_Change_array@?$vector@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V?$allocator@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@@std@@AEAAXQEAV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@2@_K1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":721412,"/size":668,"@id":"?_Extract@?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBKV?$function@$$A6AXXZ@std@@@std@@@std@@@std@@QEAAPEAU?$_Tree_node@U?$pair@$$CBKV?$function@$$A6AXXZ@std@@@std@@PEAX@2@V?$_Tree_unchecked_const_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBKV?$function@$$A6AXXZ@std@@@std@@@std@@@std@@U_Iterator_base0@2@@2@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":669940,"/size":20,"@id":"Feature_CompatPreallocatedVelocity55922053__private_IsEnabledFallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":819914,"/size":43,"@id":"`CD3D12Device::PresentExtended'::`1'::catch$10"}
-{"/cfg_edges":[],"/instructions":[],"/rva":817099,"/size":46,"@id":"`CDXGIFactory::CreateIndirectSwapChainWithLockOwnerImpl'::`1'::catch$5"}
-{"/cfg_edges":[],"/instructions":[],"/rva":814947,"/size":12,"@id":"`winrt::impl::delegate<winrt::Windows::Foundation::AsyncActionCompletedHandler,<lambda_16e90beb890bb5a0f3e760349136ba81> >::Invoke'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":820138,"/size":43,"@id":"`CD3D12Device::PresentExtended'::`1'::catch$10"}
+{"/cfg_edges":[],"/instructions":[],"/rva":817323,"/size":46,"@id":"`CDXGIFactory::CreateIndirectSwapChainWithLockOwnerImpl'::`1'::catch$5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":815171,"/size":12,"@id":"`winrt::impl::delegate<winrt::Windows::Foundation::AsyncActionCompletedHandler,<lambda_16e90beb890bb5a0f3e760349136ba81> >::Invoke'::`1'::dtor$0"}

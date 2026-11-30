@@ -10,7 +10,7 @@
 {"/rva":944808,"/size":0,"/vaddr":6443395752,"@id":"??_C@_0BD@NDHAMIDL@DSRExFreeDeviceMem@"}
 {"/rva":897432,"/size":0,"/vaddr":6443348376,"@id":"??_C@_0BE@KIFAHOHK@CoIncrementMTAUsage@"}
 {"/rva":894888,"/size":0,"/vaddr":6443345832,"@id":"??_C@_0BG@KOFFNKGF@DXGIGetDebugInterface@"}
-{"/rva":975896,"/size":0,"/vaddr":6443426840,"@id":"??_C@_0CL@KEPLONEJ@AslRegistryOpenSubKey?5passed?5ba@"}
+{"/rva":975912,"/size":0,"/vaddr":6443426856,"@id":"??_C@_0CL@KEPLONEJ@AslRegistryOpenSubKey?5passed?5ba@"}
 {"/rva":870000,"/size":0,"/vaddr":6443320944,"@id":"??_C@_0FL@PFCBBLEF@Unexpected?5failure?5to?5EnsureChi@"}
 {"/rva":896728,"/size":0,"/vaddr":6443347672,"@id":"??_C@_13HOIJIPNN@?$AA?5@"}
 {"/rva":439268,"/size":116,"/vaddr":6442890212,"@id":"??__C@YAXPEAX0_K1P6AX00@ZP6AX0@Z@Z"}
@@ -32,12 +32,12 @@
 {"/rva":857648,"/size":0,"/vaddr":6443308592,"@id":"__imp_RtlUnsubscribeWnfNotificationWaitForCompletion"}
 {"/rva":1147848,"/size":0,"/vaddr":6443598792,"@id":"__imp_SetStretchBltMode"}
 {"/rva":453187,"/size":18,"/vaddr":6442904131,"@id":"__imp_load_EnumDisplayDevicesW"}
-{"/rva":997768,"/size":0,"/vaddr":6443448712,"@id":"__rtc_tzz"}
+{"/rva":997904,"/size":0,"/vaddr":6443448848,"@id":"__rtc_tzz"}
 {"/rva":440220,"/size":16,"/vaddr":6442891164,"@id":"__scrt_get_dyn_tls_init_callback"}
 {"/rva":883248,"/size":0,"/vaddr":6443334192,"@id":"_pDefaultRawDllMain"}
-{"/procedure_size":12,"/rva":806058,"/size":12,"/vaddr":6443257002,"@id":"`CD3D12Device::GetCaps'::`1'::dtor$1"}
-{"/procedure_size":12,"/rva":798384,"/size":12,"/vaddr":6443249328,"@id":"`CDXGISwapChain::AddUseBuffer'::`1'::dtor$0"}
-{"/procedure_size":30,"/rva":805211,"/size":30,"/vaddr":6443256155,"@id":"`CDXGISwapChain::CPrepWin32Sentinel::~CPrepWin32Sentinel'::`1'::catch$2"}
-{"/procedure_size":32,"/rva":811104,"/size":32,"/vaddr":6443262048,"@id":"`GetPayloadSectionFromModule'::`1'::filt$0"}
-{"/procedure_size":12,"/rva":806747,"/size":12,"/vaddr":6443257691,"@id":"`std::_Hash<std::_Umap_traits<SGuid,CPrivateData,std::_Uhash_compare<SGuid,std::hash<SGuid>,std::equal_to<SGuid> >,std::allocator<std::pair<SGuid const ,CPrivateData> >,0> >::emplace<std::pair<_GUID,CPrivateData> >'::`1'::dtor$1"}
-{"/procedure_size":12,"/rva":816688,"/size":12,"/vaddr":6443267632,"@id":"`std::_Hash<std::_Umap_traits<wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *,std::any,std::_Uhash_compare<wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *,std::hash<wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *>,std::equal_to<wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *> >,std::allocator<std::pair<wil::details::apartment_variable_base<1,wil::apartment_variable_platform> * const,std::any> >,0> >::emplace<std::pair<wil::details::apartment_variable_base<1,wil::apartment_variable_platform> * const,std::any> >'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":806282,"/size":12,"/vaddr":6443257226,"@id":"`CD3D12Device::GetCaps'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":798608,"/size":12,"/vaddr":6443249552,"@id":"`CDXGISwapChain::AddUseBuffer'::`1'::dtor$0"}
+{"/procedure_size":30,"/rva":805435,"/size":30,"/vaddr":6443256379,"@id":"`CDXGISwapChain::CPrepWin32Sentinel::~CPrepWin32Sentinel'::`1'::catch$2"}
+{"/procedure_size":32,"/rva":811328,"/size":32,"/vaddr":6443262272,"@id":"`GetPayloadSectionFromModule'::`1'::filt$0"}
+{"/procedure_size":12,"/rva":806971,"/size":12,"/vaddr":6443257915,"@id":"`std::_Hash<std::_Umap_traits<SGuid,CPrivateData,std::_Uhash_compare<SGuid,std::hash<SGuid>,std::equal_to<SGuid> >,std::allocator<std::pair<SGuid const ,CPrivateData> >,0> >::emplace<std::pair<_GUID,CPrivateData> >'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":816912,"/size":12,"/vaddr":6443267856,"@id":"`std::_Hash<std::_Umap_traits<wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *,std::any,std::_Uhash_compare<wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *,std::hash<wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *>,std::equal_to<wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *> >,std::allocator<std::pair<wil::details::apartment_variable_base<1,wil::apartment_variable_platform> * const,std::any> >,0> >::emplace<std::pair<wil::details::apartment_variable_base<1,wil::apartment_variable_platform> * const,std::any> >'::`1'::dtor$1"}

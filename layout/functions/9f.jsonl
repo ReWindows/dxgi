@@ -9,4 +9,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":593744,"/size":32,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WJA@EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":597792,"/size":276,"@id":"?WrapProcessHandle@@YA?AUProcessHandle@Internal@Handles@Foundation@Windows@winrt@@PEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":601332,"/size":44,"@id":"?unconditional_release_ref@?$com_ptr@UIApartmentShutdown@@@winrt@@AEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":795460,"/size":20,"@id":"Feature_Arm64XMatching__private_IsEnabledFallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":795680,"/size":20,"@id":"Feature_Arm64XMatching__private_IsEnabledFallback"}

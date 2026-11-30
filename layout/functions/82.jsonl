@@ -11,10 +11,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":661904,"/size":64,"@id":"?UCReleaseUse@?$CUseCountedObject@VCD3D12Resource@@@@UEAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":761820,"/size":156,"@id":"?WaitOnCPU@WaitableFence@SREffectRenderPassDx12@@QEAAJAEB_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":647608,"/size":116,"@id":"?_Change_array@?$vector@V?$CComPtr@UID3D11Fence@@@ATL@@V?$allocator@V?$CComPtr@UID3D11Fence@@@ATL@@@std@@@std@@AEAAXQEAV?$CComPtr@UID3D11Fence@@@ATL@@_K1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":785380,"/size":132,"@id":"AslpFileGetFileKindDetailAttribute"}
+{"/cfg_edges":[],"/instructions":[],"/rva":785448,"/size":132,"@id":"AslpFileGetFileKindDetailAttribute"}
 {"/cfg_edges":[],"/instructions":[],"/rva":220952,"/size":140,"@id":"McTemplateU0ppq_EtwEventWriteTransfer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":800856,"/size":12,"@id":"`CDXGIAdapter::EnumOutputsImpl'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":799503,"/size":19,"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":808408,"/size":50,"@id":"`CDXGISwapChain::HybridInfo::HybridInfo'::`1'::dtor$6"}
-{"/cfg_edges":[],"/instructions":[],"/rva":814965,"/size":12,"@id":"`CModule::IsSystemOrNonGameProcess'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":801080,"/size":12,"@id":"`CDXGIAdapter::EnumOutputsImpl'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":799727,"/size":19,"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":808632,"/size":50,"@id":"`CDXGISwapChain::HybridInfo::HybridInfo'::`1'::dtor$6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":815189,"/size":12,"@id":"`CModule::IsSystemOrNonGameProcess'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":477256,"/size":96,"@id":"wil_RtlStagingConfig_RecordFeatureUsage"}

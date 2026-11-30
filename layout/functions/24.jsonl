@@ -17,5 +17,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":558284,"/size":72,"@id":"?_Tidy@?$vector@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V?$allocator@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@@std@@AEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":437268,"/size":104,"@id":"?__ArrayUnwind@@YAXPEAX_K1P6AX0@Z@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":669872,"/size":20,"@id":"Feature_CompatPreallocatedVelocity55922052__private_IsEnabledFallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":806112,"/size":30,"@id":"`CD3D12Device::GetCaps'::`1'::catch$6"}
-{"/cfg_edges":[],"/instructions":[],"/rva":807688,"/size":12,"@id":"`wil::details_abi::RecordWnfUsageIndex'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":806336,"/size":30,"@id":"`CD3D12Device::GetCaps'::`1'::catch$6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":807912,"/size":12,"@id":"`wil::details_abi::RecordWnfUsageIndex'::`1'::dtor$0"}

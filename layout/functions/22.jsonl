@@ -8,6 +8,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":200172,"/size":356,"@id":"?LogCreateSwapChainEvent@CDXGITelemetryHelper@@QEAAXPEAVCDXGIAdapter@@PEAUIUnknown@@PEBUDXGI_SWAP_CHAIN_DESC@@PEAPEAUIDXGISwapChain@@J@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":317440,"/size":20,"@id":"?Unlock@CAtlModule@ATL@@UEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":29552,"/size":25,"@id":"ATL::`dynamic initializer for '_AtlBaseModule''"}
-{"/cfg_edges":[],"/instructions":[],"/rva":810095,"/size":40,"@id":"AslpFileMappingGetFileKind$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":810319,"/size":40,"@id":"AslpFileMappingGetFileKind$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":461205,"/size":18,"@id":"__imp_load_QueryDirectXDatabase1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":799107,"/size":12,"@id":"`FullscreenWatchdogThreadWorker'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":799331,"/size":12,"@id":"`FullscreenWatchdogThreadWorker'::`1'::dtor$0"}

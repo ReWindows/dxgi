@@ -16,6 +16,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":457587,"/size":12,"@id":"GetProcAddress"}
 {"/cfg_edges":[],"/instructions":[],"/rva":17960,"/size":64,"@id":"McGenEventRegister_EtwEventRegister"}
 {"/cfg_edges":[],"/instructions":[],"/rva":458837,"/size":139,"@id":"__imp_load_OpenSCManagerA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":816916,"/size":12,"@id":"`<lambda_90af1088b8d25291c5793fec8f4e12c6>::operator()'::`1'::dtor$4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":801245,"/size":12,"@id":"`CDXGIFactory::OnAltEnter'::`1'::dtor$3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":800089,"/size":12,"@id":"`CDXGIFactory::SampleAdapters'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":817140,"/size":12,"@id":"`<lambda_90af1088b8d25291c5793fec8f4e12c6>::operator()'::`1'::dtor$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":801469,"/size":12,"@id":"`CDXGIFactory::OnAltEnter'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":800313,"/size":12,"@id":"`CDXGIFactory::SampleAdapters'::`1'::dtor$0"}

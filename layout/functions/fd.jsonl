@@ -13,8 +13,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":263376,"/size":32,"@id":"?TakeLock@?$CLockedIndirectFactoryChild@VCDXGIAdapter@@@@UEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":259232,"/size":388,"@id":"?TransitionBackBuffer0ForProtection@CDXGISwapChain@@QEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":452976,"/size":18,"@id":"__imp_load_EqualRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":799678,"/size":19,"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$9"}
-{"/cfg_edges":[],"/instructions":[],"/rva":817391,"/size":40,"@id":"`CDXGIFactory::EnumWarpAdapter'::`1'::catch$3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":808034,"/size":12,"@id":"`CDXGIFactory::FinalRelease'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":809741,"/size":12,"@id":"`CDXGIOutput::FindClosestMatchingMode'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":806683,"/size":40,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGISwapChain4>::SetPrivateDataHelper'::`1'::catch$12"}
+{"/cfg_edges":[],"/instructions":[],"/rva":799902,"/size":19,"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$9"}
+{"/cfg_edges":[],"/instructions":[],"/rva":817615,"/size":40,"@id":"`CDXGIFactory::EnumWarpAdapter'::`1'::catch$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":808258,"/size":12,"@id":"`CDXGIFactory::FinalRelease'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":809965,"/size":12,"@id":"`CDXGIOutput::FindClosestMatchingMode'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":806907,"/size":40,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGISwapChain4>::SetPrivateDataHelper'::`1'::catch$12"}

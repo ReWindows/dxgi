@@ -13,6 +13,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":390124,"/size":468,"@id":"AslEnvVarQuery"}
 {"/cfg_edges":[],"/instructions":[],"/rva":671184,"/size":48,"@id":"Feature_CompatPreallocatedVelocity55922074__private_IsEnabledDeviceUsageNoInline"}
 {"/cfg_edges":[],"/instructions":[],"/rva":568192,"/size":164,"@id":"McTemplateU0zh_EtwEventWriteTransfer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":810000,"/size":40,"@id":"`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC1>'::`1'::catch$3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":809128,"/size":19,"@id":"`CModule::CModule'::`1'::dtor$4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":815089,"/size":44,"@id":"`winrt::impl::root_implements<std::experimental::coroutine_traits<winrt::Windows::Foundation::IAsyncAction,wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *>::promise_type,winrt::Windows::Foundation::IAsyncAction,winrt::Windows::Foundation::IAsyncInfo>::NonDelegatingGetRuntimeClassName'::`1'::catch$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":810224,"/size":40,"@id":"`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC1>'::`1'::catch$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":809352,"/size":19,"@id":"`CModule::CModule'::`1'::dtor$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":815313,"/size":44,"@id":"`winrt::impl::root_implements<std::experimental::coroutine_traits<winrt::Windows::Foundation::IAsyncAction,wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *>::promise_type,winrt::Windows::Foundation::IAsyncAction,winrt::Windows::Foundation::IAsyncInfo>::NonDelegatingGetRuntimeClassName'::`1'::catch$2"}

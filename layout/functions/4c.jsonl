@@ -12,9 +12,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":559368,"/size":88,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_OptimizedInit@@@details@wil@@QEAA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":563876,"/size":240,"@id":"?make_weak_ref@?$root_implements@UApartmentObserver@?1??ensure_current_apartment_variables@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@QEAAPEAUapartment_variable_storage@345@XZ@UIApartmentShutdown@@@impl@winrt@@AEAAPEAUIWeakReferenceSource@23@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":565916,"/size":28,"@id":"?rethrow_exception@std@@YAXVexception_ptr@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":796200,"/size":236,"@id":"AslpFileLargeGetChecksum"}
+{"/cfg_edges":[],"/instructions":[],"/rva":796420,"/size":236,"@id":"AslpFileLargeGetChecksum"}
 {"/cfg_edges":[],"/instructions":[],"/rva":440816,"/size":216,"@id":"__report_gsfailure"}
 {"/cfg_edges":[],"/instructions":[],"/rva":435872,"/size":216,"@id":"__std_reverse_trivially_swappable_8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":804468,"/size":37,"@id":"`CDXGIFactory::MakeWindowAssociation'::`1'::catch$9"}
-{"/cfg_edges":[],"/instructions":[],"/rva":798947,"/size":30,"@id":"`CLazyModule::InsertSwapChain'::`1'::catch$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":804692,"/size":37,"@id":"`CDXGIFactory::MakeWindowAssociation'::`1'::catch$9"}
+{"/cfg_edges":[],"/instructions":[],"/rva":799171,"/size":30,"@id":"`CLazyModule::InsertSwapChain'::`1'::catch$3"}
 {"/cfg_edges":[],"/instructions":[],"/rva":358448,"/size":44,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeResultHeader''"}

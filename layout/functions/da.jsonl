@@ -4,9 +4,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":378064,"/size":68,"@id":"?CreateSharedHandle@CD3D12Fence@@UEAAJPEBU_SECURITY_ATTRIBUTES@@KPEBGPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":645296,"/size":32,"@id":"?QueryInterface@?$CComObject@VCDXGILightweightDevice@@@ATL@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":221376,"/size":112,"@id":"?StringCchCopyW@@YAJPEAG_KPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":784092,"/size":276,"@id":"AslpFileGetCrcChecksum"}
+{"/cfg_edges":[],"/instructions":[],"/rva":784160,"/size":276,"@id":"AslpFileGetCrcChecksum"}
 {"/cfg_edges":[],"/instructions":[],"/rva":304172,"/size":168,"@id":"McTemplateU0ppqpt_EtwEventWriteTransfer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":673552,"/size":640,"@id":"SdbpCheckMatchingFiles"}
-{"/cfg_edges":[],"/instructions":[],"/rva":805044,"/size":16,"@id":"`CDXGISwapChain::ScenarioResizeTarget'::`1'::dtor$13"}
-{"/cfg_edges":[],"/instructions":[],"/rva":803477,"/size":12,"@id":"`CMTUseCountedObject<CDXGISwapChainApplicationClass>::CMTUseCountedObject<CDXGISwapChainApplicationClass>'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":798674,"/size":12,"@id":"`std::_Tree_temp_node<std::allocator<std::_Tree_node<std::pair<_LUID const ,bool>,void *> > >::_Tree_temp_node<std::allocator<std::_Tree_node<std::pair<_LUID const ,bool>,void *> > ><std::piecewise_construct_t const &,std::tuple<_LUID const &>,std::tuple<> >'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":805268,"/size":16,"@id":"`CDXGISwapChain::ScenarioResizeTarget'::`1'::dtor$13"}
+{"/cfg_edges":[],"/instructions":[],"/rva":803701,"/size":12,"@id":"`CMTUseCountedObject<CDXGISwapChainApplicationClass>::CMTUseCountedObject<CDXGISwapChainApplicationClass>'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":798898,"/size":12,"@id":"`std::_Tree_temp_node<std::allocator<std::_Tree_node<std::pair<_LUID const ,bool>,void *> > >::_Tree_temp_node<std::allocator<std::_Tree_node<std::pair<_LUID const ,bool>,void *> > ><std::piecewise_construct_t const &,std::tuple<_LUID const &>,std::tuple<> >'::`1'::dtor$1"}

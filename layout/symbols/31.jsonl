@@ -32,9 +32,9 @@
 {"/rva":882688,"/size":0,"/vaddr":6443333632,"@id":"_GUID_ca4f6eec_aeea_43ae_9a6f_9b56c56ffe2d"}
 {"/rva":461362,"/size":139,"/vaddr":6442912306,"@id":"__imp_load_QueryFullPreferenceData"}
 {"/rva":456176,"/size":18,"/vaddr":6442907120,"@id":"__imp_load_SetForegroundWindow"}
-{"/procedure_size":12,"/rva":799460,"/size":12,"/vaddr":6443250404,"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":813287,"/size":12,"/vaddr":6443264231,"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$2"}
-{"/procedure_size":12,"/rva":798620,"/size":12,"/vaddr":6443249564,"@id":"`CDXGISwapChain::DestroyWindowedProxy'::`1'::dtor$6"}
-{"/procedure_size":12,"/rva":798656,"/size":12,"/vaddr":6443249600,"@id":"`CModule::ClearAllDetours'::`1'::dtor$1"}
-{"/procedure_size":52,"/rva":813750,"/size":52,"/vaddr":6443264694,"@id":"`std::vector<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,std::allocator<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > > >::_Emplace_reallocate<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > >'::`1'::catch$3"}
-{"/procedure_size":44,"/rva":814301,"/size":44,"/vaddr":6443265245,"@id":"`winrt::impl::delegate<winrt::Windows::Foundation::AsyncActionCompletedHandler,<lambda_16e90beb890bb5a0f3e760349136ba81> >::Invoke'::`1'::catch$3"}
+{"/procedure_size":12,"/rva":799684,"/size":12,"/vaddr":6443250628,"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":813511,"/size":12,"/vaddr":6443264455,"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$2"}
+{"/procedure_size":12,"/rva":798844,"/size":12,"/vaddr":6443249788,"@id":"`CDXGISwapChain::DestroyWindowedProxy'::`1'::dtor$6"}
+{"/procedure_size":12,"/rva":798880,"/size":12,"/vaddr":6443249824,"@id":"`CModule::ClearAllDetours'::`1'::dtor$1"}
+{"/procedure_size":52,"/rva":813974,"/size":52,"/vaddr":6443264918,"@id":"`std::vector<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,std::allocator<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > > >::_Emplace_reallocate<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > >'::`1'::catch$3"}
+{"/procedure_size":44,"/rva":814525,"/size":44,"/vaddr":6443265469,"@id":"`winrt::impl::delegate<winrt::Windows::Foundation::AsyncActionCompletedHandler,<lambda_16e90beb890bb5a0f3e760349136ba81> >::Invoke'::`1'::catch$3"}

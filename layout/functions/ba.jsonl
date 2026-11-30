@@ -12,10 +12,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":594640,"/size":16,"@id":"?Release@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WHI@EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":332888,"/size":92,"@id":"?SignalFence@WaitableFence@RenderPassDx12@@QEAAJPEAUID3D12CommandQueue@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":441612,"/size":12,"@id":"_o_pow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":819850,"/size":40,"@id":"`CD3D12Device::OpenSharedResource'::`1'::catch$3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":806148,"/size":40,"@id":"`CDXGIFactory::EnumAdapterByLuid'::`1'::catch$4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":806302,"/size":12,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIAdapter4>::SetPrivateDataHelper'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":798566,"/size":12,"@id":"`CDXGISwapChain::CreateProxyFlipHelper'::`1'::dtor$5"}
-{"/cfg_edges":[],"/instructions":[],"/rva":818948,"/size":12,"@id":"`CDXGITelemetryHelper::LogEffectCreation'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":812024,"/size":54,"@id":"`wil::details::ResultFromCaughtException_CppWinRt'::`1'::catch$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":820074,"/size":40,"@id":"`CD3D12Device::OpenSharedResource'::`1'::catch$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":806372,"/size":40,"@id":"`CDXGIFactory::EnumAdapterByLuid'::`1'::catch$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":806526,"/size":12,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIAdapter4>::SetPrivateDataHelper'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":798790,"/size":12,"@id":"`CDXGISwapChain::CreateProxyFlipHelper'::`1'::dtor$5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":819172,"/size":12,"@id":"`CDXGITelemetryHelper::LogEffectCreation'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":812248,"/size":54,"@id":"`wil::details::ResultFromCaughtException_CppWinRt'::`1'::catch$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":477200,"/size":56,"@id":"tip_details_GetKernelBaseModuleHandle"}

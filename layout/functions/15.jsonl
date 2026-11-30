@@ -18,9 +18,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":593712,"/size":32,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WII@EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":428692,"/size":56,"@id":"?_Tidy@?$_Func_class@X$$V@std@@IEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":630596,"/size":176,"@id":"?write_string_bytes@output_archive@tson@@AEAAX_KPEAX0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":776584,"/size":56,"@id":"RtlUnicodeStringValidateWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":776652,"/size":56,"@id":"RtlUnicodeStringValidateWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":676252,"/size":964,"@id":"SdbpCheckMatchingTextEntry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":454794,"/size":18,"@id":"__imp_load_EqualRgn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":458783,"/size":18,"@id":"__imp_load_QueryServiceStatus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":804677,"/size":12,"@id":"`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":820956,"/size":49,"@id":"`SREffectRenderPassDx12::CDSRProvider::CacheExtensionDllPath'::`1'::catch$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":804901,"/size":12,"@id":"`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":821180,"/size":49,"@id":"`SREffectRenderPassDx12::CDSRProvider::CacheExtensionDllPath'::`1'::catch$3"}

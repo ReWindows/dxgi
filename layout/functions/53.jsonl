@@ -14,7 +14,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":760292,"/size":64,"@id":"?RectCoversBox@@YA_NAEBUtagRECT@@HHH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":702848,"/size":16,"@id":"?Reset@CHDRConverter@@UEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":422660,"/size":400,"@id":"AslpFileGetExeWrapper"}
-{"/cfg_edges":[],"/instructions":[],"/rva":789864,"/size":620,"@id":"AslpFileGetVersionBlockFromResourceRoot"}
+{"/cfg_edges":[],"/instructions":[],"/rva":789932,"/size":712,"@id":"AslpFileGetVersionBlockFromResourceRoot"}
 {"/cfg_edges":[],"/instructions":[],"/rva":670008,"/size":20,"@id":"Feature_CompatPreallocatedVelocity55922054__private_IsEnabledFallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":821173,"/size":12,"@id":"`SREffectRenderPassDx12::CShaderResourceBuilder::MakeSysMemHeapAndResource'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":798788,"/size":36,"@id":"`std::vector<enum DXGI_DETOUR_CALL_ID,std::allocator<enum DXGI_DETOUR_CALL_ID> >::_Emplace_reallocate<enum DXGI_DETOUR_CALL_ID>'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":821397,"/size":12,"@id":"`SREffectRenderPassDx12::CShaderResourceBuilder::MakeSysMemHeapAndResource'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":799012,"/size":36,"@id":"`std::vector<enum DXGI_DETOUR_CALL_ID,std::allocator<enum DXGI_DETOUR_CALL_ID> >::_Emplace_reallocate<enum DXGI_DETOUR_CALL_ID>'::`1'::catch$0"}

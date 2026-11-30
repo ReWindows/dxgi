@@ -15,4 +15,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":602556,"/size":176,"@id":"CDXGISwapChain::WithChildDevice<long,<lambda_72ebb1e61c294d7c0a349f4bd1d25456> >"}
 {"/cfg_edges":[],"/instructions":[],"/rva":268760,"/size":65,"@id":"RtlStringLengthWorkerW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":437496,"/size":28,"@id":"__scrt_dllmain_before_initialize_c"}
-{"/cfg_edges":[],"/instructions":[],"/rva":813269,"/size":12,"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":813493,"/size":12,"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$1"}

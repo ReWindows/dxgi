@@ -16,4 +16,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":670416,"/size":20,"@id":"Feature_CompatPreallocatedVelocity55922061__private_IsEnabledFallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":460069,"/size":18,"@id":"__imp_load_RoGetMatchingRestrictedErrorInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":441896,"/size":104,"@id":"_vsnprintf"}
-{"/cfg_edges":[],"/instructions":[],"/rva":819270,"/size":19,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$10"}
+{"/cfg_edges":[],"/instructions":[],"/rva":819494,"/size":19,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$10"}

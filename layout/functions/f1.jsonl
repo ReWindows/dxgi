@@ -16,7 +16,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":171264,"/size":264,"@id":"DXGIInitializeDevMode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":689404,"/size":208,"@id":"SdbGetPathCustomSdb"}
 {"/cfg_edges":[],"/instructions":[],"/rva":441684,"/size":12,"@id":"__C_specific_handler_noexcept"}
-{"/cfg_edges":[],"/instructions":[],"/rva":801056,"/size":12,"@id":"`CDXGIBaseAdapter::CDXGIBaseAdapter'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":814248,"/size":16,"@id":"`CLazyModule::DCompositionInfo::DCompositionInfo'::`1'::dtor$9"}
-{"/cfg_edges":[],"/instructions":[],"/rva":812969,"/size":12,"@id":"`CSourceBitsDIBSection::CSourceBitsDIBSection'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":811941,"/size":77,"@id":"`wil::details::ResultFromCaughtException_CppWinRt'::`1'::catch$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":801280,"/size":12,"@id":"`CDXGIBaseAdapter::CDXGIBaseAdapter'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":814472,"/size":16,"@id":"`CLazyModule::DCompositionInfo::DCompositionInfo'::`1'::dtor$9"}
+{"/cfg_edges":[],"/instructions":[],"/rva":813193,"/size":12,"@id":"`CSourceBitsDIBSection::CSourceBitsDIBSection'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":812165,"/size":77,"@id":"`wil::details::ResultFromCaughtException_CppWinRt'::`1'::catch$1"}

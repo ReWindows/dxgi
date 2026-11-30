@@ -20,7 +20,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":380048,"/size":48,"@id":"RtlULongLongMult"}
 {"/cfg_edges":[],"/instructions":[],"/rva":362356,"/size":764,"@id":"SdbpGetFileTimestamp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":456068,"/size":18,"@id":"__imp_load_CreateWindowExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":800820,"/size":30,"@id":"`ATL::CComObject<CDXGIAdapter>::CreateInstance'::`1'::catch$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":806593,"/size":12,"@id":"`CDXGIFactory::CreateSwapChainValidate'::`1'::dtor$4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":800282,"/size":12,"@id":"`CDXGIFactory::SampleAdaptersWorker'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":801044,"/size":30,"@id":"`ATL::CComObject<CDXGIAdapter>::CreateInstance'::`1'::catch$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":806817,"/size":12,"@id":"`CDXGIFactory::CreateSwapChainValidate'::`1'::dtor$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":800506,"/size":12,"@id":"`CDXGIFactory::SampleAdaptersWorker'::`1'::dtor$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":444208,"/size":232,"@id":"detour_alloc_region_from_hi"}

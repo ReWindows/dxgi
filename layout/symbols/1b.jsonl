@@ -24,9 +24,9 @@
 {"/rva":844144,"/size":0,"/vaddr":6443295088,"@id":"?_entries@?1??_GetEntries@CDXGISwapChain@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B"}
 {"/rva":1092408,"/size":0,"/vaddr":6443543352,"@id":"?pfnRtlDisownModuleHeapAllocation@?1??ProcessHeapAlloc@details@wil@@YAPEAXK_K@Z@4P6AJPEAX1@_EEA"}
 {"/rva":476316,"/size":484,"/vaddr":6442927260,"@id":"?wil_details_WriteSRUMWnfUsageBuffer@@YAJPEAV?$heap_vector@Uwil_details_FeatureUsageSRUM@@@details_abi@wil@@@Z"}
-{"/rva":767468,"/size":780,"/vaddr":6443218412,"@id":"AslPathCleanUstr"}
-{"/procedure_size":43,"/rva":821273,"/size":43,"/vaddr":6443272217,"@id":"AslpFileGetCrcChecksumBoot$filt$0"}
-{"/rva":792712,"/size":260,"/vaddr":6443243656,"@id":"AslpFileQuery16BitModuleName"}
+{"/rva":767536,"/size":780,"/vaddr":6443218480,"@id":"AslPathCleanUstr"}
+{"/procedure_size":43,"/rva":821497,"/size":43,"/vaddr":6443272441,"@id":"AslpFileGetCrcChecksumBoot$filt$0"}
+{"/rva":792872,"/size":260,"/vaddr":6443243816,"@id":"AslpFileQuery16BitModuleName"}
 {"/rva":1103416,"/size":0,"/vaddr":6443554360,"@id":"Feature_CompatPreallocatedVelocity55922053__private_reporting"}
 {"/rva":1103232,"/size":0,"/vaddr":6443554176,"@id":"Feature_CompatPreallocatedVelocity55922078__private_reporting"}
 {"/rva":685260,"/size":432,"/vaddr":6443136204,"@id":"SdbGetMergeRedirectPath"}
@@ -36,9 +36,9 @@
 {"/rva":1147072,"/size":0,"/vaddr":6443598016,"@id":"__imp_RoTransformError"}
 {"/rva":856544,"/size":0,"/vaddr":6443307488,"@id":"__imp__o__initialize_narrow_environment"}
 {"/rva":856600,"/size":0,"/vaddr":6443307544,"@id":"__imp__o__seh_filter_dll"}
-{"/procedure_size":12,"/rva":806212,"/size":12,"/vaddr":6443257156,"@id":"`CDXGIFactory::CreateOutputFromHandle'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":806438,"/size":12,"/vaddr":6443257382,"@id":"`CDXGIFactory::CreateSwapChainImpl'::`1'::dtor$5"}
+{"/procedure_size":12,"/rva":806436,"/size":12,"/vaddr":6443257380,"@id":"`CDXGIFactory::CreateOutputFromHandle'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":806662,"/size":12,"/vaddr":6443257606,"@id":"`CDXGIFactory::CreateSwapChainImpl'::`1'::dtor$5"}
 {"/rva":441648,"/size":12,"/vaddr":6442892592,"@id":"tolower"}
-{"/rva":1057664,"/size":0,"/vaddr":6443508608,"@id":"wil_details_CppFeature_Descriptors2_end_marker"}
+{"/rva":1057800,"/size":0,"/vaddr":6443508744,"@id":"wil_details_CppFeature_Descriptors2_end_marker"}
 {"/procedure_size":4,"/rva":376048,"/size":4,"/vaddr":6442826992,"@id":"wistd::__function::__func<<lambda_b326a604cb4376426c9e92a5480c926f>,void __cdecl(DXGI_EFFECT_CONFIG const &)>::destroy"}
 {"/rva":855464,"/size":0,"/vaddr":6443306408,"@id":"api-ms-win-core-kernel32-legacy-ansi-l1-1-0_NULL_THUNK_DATA"}

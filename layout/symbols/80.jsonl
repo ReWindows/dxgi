@@ -23,18 +23,18 @@
 {"/rva":597668,"/size":76,"/vaddr":6443048612,"@id":"?TryApplyPreference@?$consume_Windows_Devices_Display_Internal_IDisplayMuxAppPreference@UIDisplayMuxAppPreference@Internal@Display@Devices@Windows@winrt@@@impl@winrt@@QEBA@XZ"}
 {"/rva":319372,"/size":0,"/vaddr":6442770316,"@id":"?_Lrotate@?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBU_LUID@@_N@std@@@std@@@std@@QEAAXPEAU?$_Tree_node@U?$pair@$$CBU_LUID@@_N@std@@PEAX@2@@Z"}
 {"/rva":715144,"/size":216,"/vaddr":6443166088,"@id":"?resize@?$vector@_NV?$allocator@_N@std@@@std@@QEAAX_K_N@Z"}
-{"/rva":778328,"/size":220,"/vaddr":6443229272,"@id":"AslGuidToString"}
+{"/rva":778396,"/size":220,"/vaddr":6443229340,"@id":"AslGuidToString"}
 {"/rva":452064,"/size":204,"/vaddr":6442903008,"@id":"DetourCopyInstruction"}
-{"/rva":1057016,"/size":0,"/vaddr":6443507960,"@id":"Feature_Standalone_26_06_NonSec__descriptor"}
+{"/rva":1057152,"/size":0,"/vaddr":6443508096,"@id":"Feature_Standalone_26_06_NonSec__descriptor"}
 {"/rva":913552,"/size":0,"/vaddr":6443364496,"@id":"Feature_Standalone_Future_logged_traits"}
 {"/rva":302580,"/size":92,"/vaddr":6442753524,"@id":"McTemplateU0p_EtwEventWriteTransfer"}
 {"/rva":856600,"/size":0,"/vaddr":6443307544,"@id":"__imp__seh_filter_dll"}
 {"/rva":883200,"/size":0,"/vaddr":6443334144,"@id":"__ymm@0000000000000001000000020000000300000004000000050000000600000007"}
-{"/procedure_size":12,"/rva":798548,"/size":12,"/vaddr":6443249492,"@id":"`CD3D12Device::OpenSharedResource1Extended'::`1'::dtor$0"}
-{"/procedure_size":19,"/rva":809857,"/size":19,"/vaddr":6443260801,"@id":"`CD3D12Device::SPerQueueTypeData::SPerQueueTypeData'::`1'::dtor$1"}
-{"/procedure_size":12,"/rva":798929,"/size":12,"/vaddr":6443249873,"@id":"`CDXGIFactory::InsertSwapChain'::`1'::dtor$1"}
-{"/procedure_size":12,"/rva":803007,"/size":12,"/vaddr":6443253951,"@id":"`CDXGISwapChain::CreateEffectsD3D12DeviceAndQueue'::`1'::dtor$4"}
-{"/procedure_size":12,"/rva":798384,"/size":12,"/vaddr":6443249328,"@id":"`CDXGISwapChain::EffectsInfo::EnsureInternalQueue'::`1'::dtor$1"}
-{"/procedure_size":44,"/rva":810808,"/size":44,"/vaddr":6443261752,"@id":"``eh vector destructor iterator''::`1'::fin$0"}
-{"/procedure_size":12,"/rva":816706,"/size":12,"/vaddr":6443267650,"@id":"`wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::get_or_create<winrt::Windows::Devices::Display::Internal::DisplayMuxAppPreference>'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":816504,"/size":12,"/vaddr":6443267448,"@id":"`winrt::impl::promise_base<std::experimental::coroutine_traits<winrt::Windows::Foundation::IAsyncAction,wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *>::promise_type,winrt::Windows::Foundation::IAsyncAction,void>::unhandled_exception'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":798772,"/size":12,"/vaddr":6443249716,"@id":"`CD3D12Device::OpenSharedResource1Extended'::`1'::dtor$0"}
+{"/procedure_size":19,"/rva":810081,"/size":19,"/vaddr":6443261025,"@id":"`CD3D12Device::SPerQueueTypeData::SPerQueueTypeData'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":799153,"/size":12,"/vaddr":6443250097,"@id":"`CDXGIFactory::InsertSwapChain'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":803231,"/size":12,"/vaddr":6443254175,"@id":"`CDXGISwapChain::CreateEffectsD3D12DeviceAndQueue'::`1'::dtor$4"}
+{"/procedure_size":12,"/rva":798608,"/size":12,"/vaddr":6443249552,"@id":"`CDXGISwapChain::EffectsInfo::EnsureInternalQueue'::`1'::dtor$1"}
+{"/procedure_size":44,"/rva":811032,"/size":44,"/vaddr":6443261976,"@id":"``eh vector destructor iterator''::`1'::fin$0"}
+{"/procedure_size":12,"/rva":816930,"/size":12,"/vaddr":6443267874,"@id":"`wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::get_or_create<winrt::Windows::Devices::Display::Internal::DisplayMuxAppPreference>'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":816728,"/size":12,"/vaddr":6443267672,"@id":"`winrt::impl::promise_base<std::experimental::coroutine_traits<winrt::Windows::Foundation::IAsyncAction,wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *>::promise_type,winrt::Windows::Foundation::IAsyncAction,void>::unhandled_exception'::`1'::dtor$0"}

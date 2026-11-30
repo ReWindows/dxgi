@@ -17,5 +17,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":268708,"/size":52,"@id":"RtlStringCchLengthW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":462720,"/size":12,"@id":"__acrt_initialize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":460171,"/size":18,"@id":"__imp_load_D3DKMTDispMgrSourceOperation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":799628,"/size":19,"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$7"}
-{"/cfg_edges":[],"/instructions":[],"/rva":804565,"/size":16,"@id":"`CDXGISwapChain::CPrepWin32Sentinel::CPrepWin32Sentinel'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":799852,"/size":19,"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$7"}
+{"/cfg_edges":[],"/instructions":[],"/rva":804789,"/size":16,"@id":"`CDXGISwapChain::CPrepWin32Sentinel::CPrepWin32Sentinel'::`1'::dtor$0"}

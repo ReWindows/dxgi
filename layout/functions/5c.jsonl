@@ -16,4 +16,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":269404,"/size":476,"@id":"AslRegistryGetString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":323932,"/size":59,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2147942487>,Valid<2147942414>,Valid<2289696770>,Valid<2289696802>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,`CDXGIAdapter::EnumOutputs2'::`2'::SAPIETWHelper>::operator="}
 {"/cfg_edges":[],"/instructions":[],"/rva":462831,"/size":12,"@id":"GetErrorInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":798228,"/size":12,"@id":"memchr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":798452,"/size":12,"@id":"memchr"}

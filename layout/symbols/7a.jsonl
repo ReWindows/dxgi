@@ -18,7 +18,8 @@
 {"/rva":614592,"/size":32,"/vaddr":6443065536,"@id":"?GetParent@CDXGISwapChain@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":593328,"/size":16,"/vaddr":6443044272,"@id":"?QueryInterface@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":420592,"/size":56,"/vaddr":6442871536,"@id":"?_Fnv1a_append_bytes@std@@YA_K_KQEBE_K@Z"}
-{"/rva":1056488,"/size":0,"/vaddr":6443507432,"@id":"_CTA2?AUhresult_canceled@winrt@@"}
+{"/rva":1104928,"/size":0,"/vaddr":6443555872,"@id":"Feature_261863737__private_featureState"}
+{"/rva":1056624,"/size":0,"/vaddr":6443507568,"@id":"_CTA2?AUhresult_canceled@winrt@@"}
 {"/rva":858160,"/size":0,"/vaddr":6443309104,"@id":"__PLEASE_LINK_WITH_legacy_stdio_wide_specifiers.lib"}
 {"/rva":857920,"/size":0,"/vaddr":6443308864,"@id":"__guard_xfg_table_dispatch_icall_fptr"}
 {"/rva":1091304,"/size":0,"/vaddr":6443542248,"@id":"__hmod__ext_ms_win_ntuser_misc_l1_2_0_dll"}
@@ -27,5 +28,5 @@
 {"/rva":1148496,"/size":0,"/vaddr":6443599440,"@id":"__imp_ReleaseDC"}
 {"/rva":461187,"/size":18,"/vaddr":6442912131,"@id":"__imp_load_QueryUserGlobalSettings"}
 {"/rva":858184,"/size":0,"/vaddr":6443309128,"@id":"__xi_z"}
-{"/procedure_size":12,"/rva":799280,"/size":12,"/vaddr":6443250224,"@id":"`CD3D12Device::EnsureCommandList'::`1'::dtor$0"}
-{"/procedure_size":38,"/rva":813992,"/size":38,"/vaddr":6443264936,"@id":"`winrt::impl::invoke<winrt::Windows::Foundation::AsyncActionCompletedHandler,winrt::impl::promise_base<std::experimental::coroutine_traits<winrt::Windows::Foundation::IAsyncAction,wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *>::promise_type,winrt::Windows::Foundation::IAsyncAction,void>,enum winrt::Windows::Foundation::AsyncStatus>'::`1'::catch$6"}
+{"/procedure_size":12,"/rva":799504,"/size":12,"/vaddr":6443250448,"@id":"`CD3D12Device::EnsureCommandList'::`1'::dtor$0"}
+{"/procedure_size":38,"/rva":814216,"/size":38,"/vaddr":6443265160,"@id":"`winrt::impl::invoke<winrt::Windows::Foundation::AsyncActionCompletedHandler,winrt::impl::promise_base<std::experimental::coroutine_traits<winrt::Windows::Foundation::IAsyncAction,wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *>::promise_type,winrt::Windows::Foundation::IAsyncAction,void>,enum winrt::Windows::Foundation::AsyncStatus>'::`1'::catch$6"}

@@ -11,6 +11,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":317876,"/size":60,"@id":"?attach@UniqueHMODULE@@QEAAXPEAUHINSTANCE__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":439384,"/size":36,"@id":"__GSHandlerCheck"}
 {"/cfg_edges":[],"/instructions":[],"/rva":456459,"/size":18,"@id":"__imp_load_SetWindowLongA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":816862,"/size":12,"@id":"`<lambda_90af1088b8d25291c5793fec8f4e12c6>::operator()'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":805373,"/size":12,"@id":"`CDXGIOutput::TakeOwnershipImpl'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":802272,"/size":48,"@id":"`CDXGISwapChain::PresentImplCore'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":817086,"/size":12,"@id":"`<lambda_90af1088b8d25291c5793fec8f4e12c6>::operator()'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":805597,"/size":12,"@id":"`CDXGIOutput::TakeOwnershipImpl'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":802496,"/size":48,"@id":"`CDXGISwapChain::PresentImplCore'::`1'::dtor$1"}

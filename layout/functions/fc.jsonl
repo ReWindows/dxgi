@@ -13,7 +13,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":459326,"/size":12,"@id":"RoGetActivationFactory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":462891,"/size":12,"@id":"TrySubmitThreadpoolCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":459030,"/size":139,"@id":"__imp_load_GetPackagesByPackageFamily"}
-{"/cfg_edges":[],"/instructions":[],"/rva":804547,"/size":12,"@id":"`CDXGIAdapter::RegisterVideoMemoryBudgetChangeNotificationEvent'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":818685,"/size":50,"@id":"`CDXGIIndirectSwapChain::AddBuffer'::`1'::catch$5"}
-{"/cfg_edges":[],"/instructions":[],"/rva":818984,"/size":12,"@id":"`CUseCountedObject<CD3D12Fence>::CUseCountedObject<CD3D12Fence>'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":812823,"/size":40,"@id":"`std::vector<SOutputDesc,std::allocator<SOutputDesc> >::_Emplace_reallocate<SOutputDesc>'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":804771,"/size":12,"@id":"`CDXGIAdapter::RegisterVideoMemoryBudgetChangeNotificationEvent'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":818909,"/size":50,"@id":"`CDXGIIndirectSwapChain::AddBuffer'::`1'::catch$5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":819208,"/size":12,"@id":"`CUseCountedObject<CD3D12Fence>::CUseCountedObject<CD3D12Fence>'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":813047,"/size":40,"@id":"`std::vector<SOutputDesc,std::allocator<SOutputDesc> >::_Emplace_reallocate<SOutputDesc>'::`1'::catch$0"}

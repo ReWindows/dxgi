@@ -16,4 +16,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":276580,"/size":176,"@id":"?_Change_array@?$vector@UCDXGIEnumeratedMode@@V?$allocator@UCDXGIEnumeratedMode@@@std@@@std@@AEAAXQEAUCDXGIEnumeratedMode@@_K1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":763708,"/size":148,"@id":"?_Change_array@?$vector@USRVariantInfo@SREffectRenderPassDx12@@V?$allocator@USRVariantInfo@SREffectRenderPassDx12@@@std@@@std@@AEAAXQEAUSRVariantInfo@SREffectRenderPassDx12@@_K1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":386172,"/size":100,"@id":"SdbpCleanupLocalDatabaseSupport"}
-{"/cfg_edges":[],"/instructions":[],"/rva":813628,"/size":12,"@id":"`winrt::Windows::Foundation::AsyncActionCompletedHandler::AsyncActionCompletedHandler<<lambda_16e90beb890bb5a0f3e760349136ba81> >'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":813852,"/size":12,"@id":"`winrt::Windows::Foundation::AsyncActionCompletedHandler::AsyncActionCompletedHandler<<lambda_16e90beb890bb5a0f3e760349136ba81> >'::`1'::dtor$0"}

@@ -14,7 +14,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":677968,"/size":300,"@id":"SdbpCheckMatchingWildcardRegistry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":688240,"/size":360,"@id":"SdbpOpenDatabaseInMemory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":461658,"/size":18,"@id":"__imp_load_QueryDeviceListConfig"}
-{"/cfg_edges":[],"/instructions":[],"/rva":807803,"/size":49,"@id":"`CDXGIBaseAdapter::InstanceThunks'::`1'::catch$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":812869,"/size":30,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIOutput6>::SetPrivateDataHelper'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":801490,"/size":16,"@id":"`CLazyModule::CLazyModule'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":808027,"/size":49,"@id":"`CDXGIBaseAdapter::InstanceThunks'::`1'::catch$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":813093,"/size":30,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIOutput6>::SetPrivateDataHelper'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":801714,"/size":16,"@id":"`CLazyModule::CLazyModule'::`1'::dtor$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":390800,"/size":12,"@id":"wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''#1"}

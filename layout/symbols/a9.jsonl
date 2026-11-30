@@ -4,11 +4,11 @@
 {"/rva":515456,"/size":60,"/vaddr":6442966400,"@id":"??$try_capture@UIContextCallback@impl@winrt@@A6AHAEBUguid@3@PEAPEAX@_E@winrt@@YA?AU?$com_ptr@UIContextCallback@impl@winrt@@@0@A6AHAEBUguid@0@PEAPEAX@_E@Z"}
 {"/rva":574724,"/size":176,"/vaddr":6443025668,"@id":"??0apartment_variable_storage@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@QEAA@$$QEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAUAPARTMENT_SHUTDOWN_REGISTRATION_COOKIE__@@P6AJPEAU1@@Z$1?RoUnregisterForApartmentShutdown@@YAJ0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@3@@Z"}
 {"/rva":517920,"/size":40,"/vaddr":6442968864,"@id":"??0hresult_illegal_delegate_assignment@winrt@@QEAA@Utake_ownership_from_abi_t@1@AEBUslim_source_location@impl@1@@Z"}
-{"/rva":981120,"/size":0,"/vaddr":6443432064,"@id":"??_C@_0BL@DJFBCJDP@AslpFileQueryVersionString@"}
+{"/rva":981424,"/size":0,"/vaddr":6443432368,"@id":"??_C@_0BL@DJFBCJDP@AslpFileQueryVersionString@"}
 {"/rva":875896,"/size":0,"/vaddr":6443326840,"@id":"??_C@_0BM@CEEDHKI@D3DKMTFreeGpuVirtualAddress@"}
-{"/rva":973792,"/size":0,"/vaddr":6443424736,"@id":"??_C@_0BO@LFCDCAJH@RtlStringCchCopyW?5failed?5?$FL?$CFx?$FN@"}
+{"/rva":973576,"/size":0,"/vaddr":6443424520,"@id":"??_C@_0BO@LFCDCAJH@RtlStringCchCopyW?5failed?5?$FL?$CFx?$FN@"}
 {"/rva":914384,"/size":0,"/vaddr":6443365328,"@id":"??_C@_0CB@FKBBCIKN@Failed?5to?5allocate?5partial?5info@"}
-{"/rva":980840,"/size":0,"/vaddr":6443431784,"@id":"??_C@_0CC@NIKDGGIJ@AslpFileVerQueryBlock?5failed?5?$FL?$CF@"}
+{"/rva":980992,"/size":0,"/vaddr":6443431936,"@id":"??_C@_0CC@NIKDGGIJ@AslpFileVerQueryBlock?5failed?5?$FL?$CF@"}
 {"/rva":875536,"/size":0,"/vaddr":6443326480,"@id":"??_C@_0CK@EBHOAPLC@D3DKMTWaitForSynchronizationObj@"}
 {"/rva":909104,"/size":0,"/vaddr":6443360048,"@id":"??_C@_0EA@NDEIOECD@AslEnvGetProcessWowInfo?5failed?5@"}
 {"/rva":374212,"/size":768,"/vaddr":6442825156,"@id":"?Convert@CDXGISwapChainWrapper@@QEAAXPEAUIDXGIResource@@0PEAUISwapChainEffect@@@Z"}
@@ -18,7 +18,7 @@
 {"/rva":260504,"/size":88,"/vaddr":6442711448,"@id":"?RemoveObjectFromDebug@?$CLockedIndirectFactoryChild@VCDXGIAdapter@@@@IEAAXXZ"}
 {"/rva":359312,"/size":16,"/vaddr":6442810256,"@id":"?RetireUsage@CDXGIBaseAdapter@@UEAAXI@Z"}
 {"/rva":713664,"/size":48,"/vaddr":6443164608,"@id":"?_Delete_this@?$_Ref_count_obj2@VCShaderResourceBuilderDx12@RenderPassDx12@@@std@@EEAAXXZ"}
-{"/rva":770272,"/size":2972,"/vaddr":6443221216,"@id":"AslPathWildcardFindNext"}
+{"/rva":770340,"/size":2972,"/vaddr":6443221284,"@id":"AslPathWildcardFindNext"}
 {"/rva":913552,"/size":0,"/vaddr":6443364496,"@id":"Feature_CompatPreallocatedVelocity55922074_logged_traits"}
 {"/rva":692336,"/size":192,"/vaddr":6443143280,"@id":"SdbpGetPathSystem"}
 {"/rva":868328,"/size":0,"/vaddr":6443319272,"@id":"_GUID_8a6bb301_7e7e_41f4_a8e0_5b32f7f99b18"}
@@ -32,9 +32,9 @@
 {"/rva":457244,"/size":18,"/vaddr":6442908188,"@id":"__imp_load_GetProcessDpiAwarenessInternal"}
 {"/rva":857064,"/size":0,"/vaddr":6443308008,"@id":"__imp_strncmp"}
 {"/rva":441466,"/size":12,"/vaddr":6442892410,"@id":"_o__initialize_narrow_environment"}
-{"/procedure_size":12,"/rva":806040,"/size":12,"/vaddr":6443256984,"@id":"`CD3D12Device::GetAdapterKernelHandle'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":798692,"/size":12,"/vaddr":6443249636,"@id":"`CDXGIAdapter::RegisterHardwareContentProtectionTeardownStatusEvent'::`1'::dtor$4"}
-{"/procedure_size":12,"/rva":801227,"/size":12,"/vaddr":6443252171,"@id":"`CDXGIAdapter::SetOrdinalAndTakeRef'::`1'::dtor$1"}
-{"/procedure_size":12,"/rva":814369,"/size":12,"/vaddr":6443265313,"@id":"`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$5"}
+{"/procedure_size":12,"/rva":806264,"/size":12,"/vaddr":6443257208,"@id":"`CD3D12Device::GetAdapterKernelHandle'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":798916,"/size":12,"/vaddr":6443249860,"@id":"`CDXGIAdapter::RegisterHardwareContentProtectionTeardownStatusEvent'::`1'::dtor$4"}
+{"/procedure_size":12,"/rva":801451,"/size":12,"/vaddr":6443252395,"@id":"`CDXGIAdapter::SetOrdinalAndTakeRef'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":814593,"/size":12,"/vaddr":6443265537,"@id":"`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$5"}
 {"/procedure_size":118,"/rva":445920,"/size":118,"/vaddr":6442896864,"@id":"detour_is_imported"}
 {"/rva":683464,"/size":132,"/vaddr":6443134408,"@id":"wil_details_FeatureReporting_ReportUsageToService"}

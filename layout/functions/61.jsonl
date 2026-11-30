@@ -13,8 +13,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":670436,"/size":48,"@id":"Feature_CompatPreallocatedVelocity55922062__private_IsEnabledDeviceUsageNoInline"}
 {"/cfg_edges":[],"/instructions":[],"/rva":441478,"/size":12,"@id":"_initialize_onexit_table"}
 {"/cfg_edges":[],"/instructions":[],"/rva":441490,"/size":14,"@id":"_invalid_parameter_noinfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":809808,"/size":43,"@id":"`CD3D12Device::SPerQueueTypeData::SPerQueueTypeData'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":805409,"/size":93,"@id":"`CDXGIOutput::FindClosestMatchingModeImpl'::`1'::catch$10"}
-{"/cfg_edges":[],"/instructions":[],"/rva":809459,"/size":86,"@id":"`CDXGISwapChain::ScenarioResizeBuffers'::`1'::catch$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":810697,"/size":25,"@id":"`dllmain_crt_process_detach'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":810032,"/size":43,"@id":"`CD3D12Device::SPerQueueTypeData::SPerQueueTypeData'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":805633,"/size":93,"@id":"`CDXGIOutput::FindClosestMatchingModeImpl'::`1'::catch$10"}
+{"/cfg_edges":[],"/instructions":[],"/rva":809683,"/size":86,"@id":"`CDXGISwapChain::ScenarioResizeBuffers'::`1'::catch$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":810921,"/size":25,"@id":"`dllmain_crt_process_detach'::`1'::fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":370368,"/size":12,"@id":"`dynamic atexit destructor for 'g_CompatStringCache''"}

@@ -15,4 +15,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":623916,"/size":60,"@id":"?close_reset@?$close_invoke_helper@$00P6AHPEAX@Z$1?CloseHandle@@YAH0@ZPEAX@details@wil@@SAXPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":678808,"/size":184,"@id":"SdbpCheckRuntimePlatformImpl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":438160,"/size":44,"@id":"__scrt_release_startup_lock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":803495,"/size":12,"@id":"`CMTUseCountedObject<CDXGISwapChainApplicationClass>::CMTUseCountedObject<CDXGISwapChainApplicationClass>'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":803719,"/size":12,"@id":"`CMTUseCountedObject<CDXGISwapChainApplicationClass>::CMTUseCountedObject<CDXGISwapChainApplicationClass>'::`1'::dtor$1"}

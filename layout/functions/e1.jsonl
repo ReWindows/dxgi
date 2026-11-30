@@ -12,6 +12,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":566676,"/size":52,"@id":"?throw_last_error@winrt@@YAXAEBUslim_source_location@impl@1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":357784,"/size":152,"@id":"McTemplateU0puPR1_EtwEventWriteTransfer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":694448,"/size":308,"@id":"SdbpCheckUptoStringVersion"}
-{"/cfg_edges":[],"/instructions":[],"/rva":806284,"/size":12,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIAdapter4>::SetPrivateDataHelper'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":798832,"/size":12,"@id":"`SwapChainWindowEventHook'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":812382,"/size":77,"@id":"`wil::details::ResultFromCaughtException_CppWinRt'::`1'::catch$7"}
+{"/cfg_edges":[],"/instructions":[],"/rva":806508,"/size":12,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIAdapter4>::SetPrivateDataHelper'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":799056,"/size":12,"@id":"`SwapChainWindowEventHook'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":812606,"/size":77,"@id":"`wil::details::ResultFromCaughtException_CppWinRt'::`1'::catch$7"}

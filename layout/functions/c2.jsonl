@@ -7,7 +7,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":60076,"/size":3768,"@id":"?LoadThunks@CDXGIBaseAdapter@@IEAA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":648756,"/size":352,"@id":"?LogCompatShimModeChangeInfo@CDXGITelemetryHelper@@QEAAXAEBUCompatShimModeChangeInfo@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":632496,"/size":32,"@id":"?Present@CDXGISwapChainDWMLegacy@@UEAAJII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":778128,"/size":200,"@id":"AslRegistryOpenSubKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":778196,"/size":200,"@id":"AslRegistryOpenSubKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":460189,"/size":139,"@id":"__imp_load_RoRegisterForApartmentShutdown"}
 {"/cfg_edges":[],"/instructions":[],"/rva":440748,"/size":68,"@id":"__raise_securityfailure"}
-{"/cfg_edges":[],"/instructions":[],"/rva":817437,"/size":12,"@id":"`CDXGIFactory::GetAllFrontBuffers'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":817661,"/size":12,"@id":"`CDXGIFactory::GetAllFrontBuffers'::`1'::dtor$0"}

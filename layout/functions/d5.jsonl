@@ -17,5 +17,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":628308,"/size":428,"@id":"?save_nothrow@tson@@YAXAEAVoutput_archive@1@AEAVStoredFailureInfo@wil@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":671164,"/size":20,"@id":"Feature_CompatPreallocatedVelocity55922073__private_IsEnabledFallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":454969,"/size":139,"@id":"__imp_load_ReleaseDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":803531,"/size":40,"@id":"`CD3D12Device::WaitForFence'::`1'::catch$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":808383,"/size":19,"@id":"`CDXGISwapChain::HybridInfo::HybridInfo'::`1'::dtor$5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":803755,"/size":40,"@id":"`CD3D12Device::WaitForFence'::`1'::catch$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":808607,"/size":19,"@id":"`CDXGISwapChain::HybridInfo::HybridInfo'::`1'::dtor$5"}

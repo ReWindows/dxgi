@@ -21,7 +21,7 @@
 {"/rva":462164,"/size":40,"/vaddr":6442913108,"@id":"?__scrt_throw_std_bad_alloc@@YAXXZ"}
 {"/rva":475908,"/size":0,"/vaddr":6442926852,"@id":"?unconditional_release_ref@?$com_ptr@Utype@?$abi@UIUnknown@Foundation@Windows@winrt@@X@impl@winrt@@@winrt@@AEAAXXZ"}
 {"/procedure_size":55,"/rva":28736,"/size":55,"/vaddr":6442479680,"@id":"ATL::`dynamic initializer for '_AtlComModule''"}
-{"/rva":768616,"/size":68,"/vaddr":6443219560,"@id":"AslPathWildcardFindClose"}
+{"/rva":768684,"/size":68,"/vaddr":6443219628,"@id":"AslPathWildcardFindClose"}
 {"/rva":670096,"/size":48,"/vaddr":6443121040,"@id":"Feature_CompatPreallocatedVelocity55922056__private_IsEnabledDeviceUsageNoInline"}
 {"/rva":1091612,"/size":0,"/vaddr":6443542556,"@id":"Feature_ImplVal__private_lastUsedTickCount"}
 {"/rva":417476,"/size":180,"/vaddr":6442868420,"@id":"SdbpGetNextTagId"}
@@ -31,8 +31,8 @@
 {"/rva":439520,"/size":440,"/vaddr":6442890464,"@id":"__isa_available_init"}
 {"/rva":882708,"/size":0,"/vaddr":6443333652,"@id":"__real@43ff0000"}
 {"/rva":886400,"/size":0,"/vaddr":6443337344,"@id":"__sz_api_ms_win_core_winrt_l1_1_0_dll"}
-{"/procedure_size":40,"/rva":809659,"/size":40,"/vaddr":6443260603,"@id":"`CD3D12Device::OpenSharedResource1'::`1'::catch$4"}
-{"/procedure_size":12,"/rva":806212,"/size":12,"/vaddr":6443257156,"@id":"`CDXGIFactory::EnumAdapterByGpuPreference'::`1'::dtor$1"}
-{"/procedure_size":12,"/rva":817825,"/size":12,"/vaddr":6443268769,"@id":"`CDXGISwapChain::WithChildDevice<long,<lambda_72ebb1e61c294d7c0a349f4bd1d25456> >'::`1'::dtor$2"}
-{"/procedure_size":74,"/rva":799197,"/size":74,"/vaddr":6443250141,"@id":"`FullscreenWatchdogThreadWorker'::`1'::catch$16"}
+{"/procedure_size":40,"/rva":809883,"/size":40,"/vaddr":6443260827,"@id":"`CD3D12Device::OpenSharedResource1'::`1'::catch$4"}
+{"/procedure_size":12,"/rva":806436,"/size":12,"/vaddr":6443257380,"@id":"`CDXGIFactory::EnumAdapterByGpuPreference'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":818049,"/size":12,"/vaddr":6443268993,"@id":"`CDXGISwapChain::WithChildDevice<long,<lambda_72ebb1e61c294d7c0a349f4bd1d25456> >'::`1'::dtor$2"}
+{"/procedure_size":74,"/rva":799421,"/size":74,"/vaddr":6443250365,"@id":"`FullscreenWatchdogThreadWorker'::`1'::catch$16"}
 {"/rva":1092624,"/size":0,"/vaddr":6443543568,"@id":"g_wil_details_ensureSubscribedToFeatureConfigurationChanges"}

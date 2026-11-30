@@ -19,5 +19,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":672592,"/size":80,"@id":"SdbpCheckBackupApplicationAttributes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":476984,"/size":84,"@id":"TestReport"}
 {"/cfg_edges":[],"/instructions":[],"/rva":441564,"/size":12,"@id":"_o__wcsnicmp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":808652,"/size":12,"@id":"`CDXGISwapChain::FinalRelease'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":814387,"/size":25,"@id":"`DoModeChangeOnLaunch'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":808876,"/size":12,"@id":"`CDXGISwapChain::FinalRelease'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":814611,"/size":25,"@id":"`DoModeChangeOnLaunch'::`1'::dtor$0"}

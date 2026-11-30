@@ -12,9 +12,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":694756,"/size":72,"@id":"SdbpCheckUptoVersion"}
 {"/cfg_edges":[],"/instructions":[],"/rva":462783,"/size":18,"@id":"__imp_load_SysStringLen"}
 {"/cfg_edges":[],"/instructions":[],"/rva":437436,"/size":60,"@id":"__scrt_dllmain_after_initialize_c"}
-{"/cfg_edges":[],"/instructions":[],"/rva":818129,"/size":30,"@id":"`CD3D12Device::OpenSharedResource'::`1'::catch$4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":799316,"/size":12,"@id":"`CDXGIFactory::CreateOutputFromHandle'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":817247,"/size":40,"@id":"`CDXGIFactory::DumpObject'::`1'::catch$9"}
-{"/cfg_edges":[],"/instructions":[],"/rva":807403,"/size":40,"@id":"`CDXGIOutput::CheckOverlayColorSpaceSupport'::`1'::catch$7"}
-{"/cfg_edges":[],"/instructions":[],"/rva":799125,"/size":12,"@id":"`FullscreenWatchdogThreadWorker'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":817789,"/size":12,"@id":"`wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::ensure_current_apartment_variables'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":818353,"/size":30,"@id":"`CD3D12Device::OpenSharedResource'::`1'::catch$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":799540,"/size":12,"@id":"`CDXGIFactory::CreateOutputFromHandle'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":817471,"/size":40,"@id":"`CDXGIFactory::DumpObject'::`1'::catch$9"}
+{"/cfg_edges":[],"/instructions":[],"/rva":807627,"/size":40,"@id":"`CDXGIOutput::CheckOverlayColorSpaceSupport'::`1'::catch$7"}
+{"/cfg_edges":[],"/instructions":[],"/rva":799349,"/size":12,"@id":"`FullscreenWatchdogThreadWorker'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":818013,"/size":12,"@id":"`wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::ensure_current_apartment_variables'::`1'::dtor$3"}

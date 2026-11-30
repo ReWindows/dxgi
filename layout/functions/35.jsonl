@@ -10,4 +10,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":600040,"/size":88,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_UxAccOptimization@@@details@wil@@QEAA_NW4ReportingKind@3@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":457750,"/size":133,"@id":"FreeLibrary"}
 {"/cfg_edges":[],"/instructions":[],"/rva":454951,"/size":18,"@id":"__imp_load_GetDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":809964,"/size":30,"@id":"`CModule::SDKLoadLibraryW'::`1'::catch$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":810188,"/size":30,"@id":"`CModule::SDKLoadLibraryW'::`1'::catch$1"}

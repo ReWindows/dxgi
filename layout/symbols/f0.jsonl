@@ -18,16 +18,16 @@
 {"/rva":385112,"/size":252,"/vaddr":6442836056,"@id":"?SetDecodeBuffer@CDXGISwapChain@@IEAAXPEAUIDXGIResource@@@Z"}
 {"/rva":1085664,"/size":0,"/vaddr":6443536608,"@id":"?data@?$_CComChainData@VCDXGIOutput@@VCDXGIHMDEmulatedOutput@@@ATL@@2U_ATL_CHAINDATA@2@A"}
 {"/rva":447696,"/size":368,"/vaddr":6442898640,"@id":"DetourTransactionAbort"}
-{"/rva":1058192,"/size":0,"/vaddr":6443509136,"@id":"Feature_CompatPreallocatedVelocity55922069__private_descriptor"}
+{"/rva":1058328,"/size":0,"/vaddr":6443509272,"@id":"Feature_CompatPreallocatedVelocity55922069__private_descriptor"}
 {"/rva":1092448,"/size":0,"/vaddr":6443543392,"@id":"Feature_DXGI_VailMPO__private_cppFeatureState"}
-{"/rva":1059872,"/size":0,"/vaddr":6443510816,"@id":"Feature_TestConfVar__private_descriptor"}
+{"/rva":1060008,"/size":0,"/vaddr":6443510952,"@id":"Feature_TestConfVar__private_descriptor"}
 {"/rva":888248,"/size":0,"/vaddr":6443339192,"@id":"IDXGIOutput_GetGammaControl_Start"}
 {"/rva":338864,"/size":296,"/vaddr":6442789808,"@id":"McGenControlCallbackV2"}
-{"/rva":1070308,"/size":0,"/vaddr":6443521252,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-registry-l1-1-1"}
+{"/rva":1070500,"/size":0,"/vaddr":6443521444,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-registry-l1-1-1"}
 {"/rva":857376,"/size":0,"/vaddr":6443308320,"@id":"__imp_?__ExceptionPtrCurrentException@@YAXPEAX@Z"}
 {"/rva":855160,"/size":0,"/vaddr":6443306104,"@id":"__imp_OutputDebugStringW"}
 {"/rva":458644,"/size":139,"/vaddr":6442909588,"@id":"__imp_load_CloseServiceHandle"}
 {"/rva":887120,"/size":0,"/vaddr":6443338064,"@id":"__sz_api_ms_win_security_sddl_l1_1_0_dll"}
-{"/procedure_size":12,"/rva":815906,"/size":12,"/vaddr":6443266850,"@id":"`std::rethrow_exception'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":816130,"/size":12,"/vaddr":6443267074,"@id":"`std::rethrow_exception'::`1'::dtor$0"}
 {"/procedure_size":89,"/rva":326896,"/size":89,"/vaddr":6442777840,"@id":"wil::details::`dynamic initializer for 'g_featureStateManager''"}
-{"/rva":1062240,"/size":0,"/vaddr":6443513184,"@id":"api-ms-win-dx-d3dkmt-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":1062432,"/size":0,"/vaddr":6443513376,"@id":"api-ms-win-dx-d3dkmt-l1-1-0_NULL_THUNK_DATA_DLN"}

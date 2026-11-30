@@ -20,13 +20,13 @@
 {"/rva":1091736,"/size":0,"/vaddr":6443542680,"@id":"?g_resultMessageCallbackSet@details@wil@@3_NA"}
 {"/rva":1095184,"/size":0,"/vaddr":6443546128,"@id":"?s_Instance@CDSRProvider@SREffectRenderPassDx12@@0V12@A"}
 {"/procedure_size":25,"/rva":29552,"/size":25,"/vaddr":6442480496,"@id":"ATL::`dynamic initializer for '_AtlBaseModule''"}
-{"/procedure_size":40,"/rva":810095,"/size":40,"/vaddr":6443261039,"@id":"AslpFileMappingGetFileKind$filt$0"}
+{"/procedure_size":40,"/rva":810319,"/size":40,"/vaddr":6443261263,"@id":"AslpFileMappingGetFileKind$filt$0"}
 {"/rva":1104920,"/size":0,"/vaddr":6443555864,"@id":"Feature_Servicing_MercuryNewSdbTagsForBackup__private_featureState"}
-{"/rva":996123,"/size":0,"/vaddr":6443447067,"@id":"_TraceLoggingMetadataEnd"}
+{"/rva":996259,"/size":0,"/vaddr":6443447203,"@id":"_TraceLoggingMetadataEnd"}
 {"/rva":1091560,"/size":0,"/vaddr":6443542504,"@id":"__hmod__ext_ms_win_dx_dxdbhelper_l1_1_3_dll"}
 {"/rva":855608,"/size":0,"/vaddr":6443306552,"@id":"__imp_FormatMessageW"}
 {"/rva":461205,"/size":18,"/vaddr":6442912149,"@id":"__imp_load_QueryDirectXDatabase1"}
 {"/rva":462720,"/size":0,"/vaddr":6442913664,"@id":"__scrt_stub_for_acrt_thread_attach"}
-{"/procedure_size":12,"/rva":799107,"/size":12,"/vaddr":6443250051,"@id":"`FullscreenWatchdogThreadWorker'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":817211,"/size":12,"/vaddr":6443268155,"@id":"`SREffectRenderPassDx12::CShaderResourceBuilder::MakeSysMemHeapAndResource'::`1'::dtor$2"}
+{"/procedure_size":12,"/rva":799331,"/size":12,"/vaddr":6443250275,"@id":"`FullscreenWatchdogThreadWorker'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":817435,"/size":12,"/vaddr":6443268379,"@id":"`SREffectRenderPassDx12::CShaderResourceBuilder::MakeSysMemHeapAndResource'::`1'::dtor$2"}
 {"/rva":1147272,"/size":0,"/vaddr":6443598216,"@id":"api-ms-win-dx-d3dkmt-l1-1-3_NULL_THUNK_DATA_DLA"}

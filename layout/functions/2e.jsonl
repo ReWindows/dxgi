@@ -9,6 +9,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":134368,"/size":304,"@id":"?WaitForFence@CD3D12Device@@UEAAJPEAUIDXGIFenceInternal@@_KI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":435484,"/size":116,"@id":"SdbGetBinaryTagData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":457105,"/size":139,"@id":"__imp_load_GetWindowCompositionAttribute"}
-{"/cfg_edges":[],"/instructions":[],"/rva":803025,"/size":12,"@id":"`CDXGISwapChain::CreateBuffers'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":803249,"/size":12,"@id":"`CDXGISwapChain::CreateBuffers'::`1'::dtor$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":358336,"/size":46,"@id":"`dynamic initializer for 'g_DXGKernel''"}
-{"/cfg_edges":[],"/instructions":[],"/rva":798240,"/size":12,"@id":"memcmp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":798464,"/size":12,"@id":"memcmp"}

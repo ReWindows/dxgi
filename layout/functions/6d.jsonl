@@ -15,11 +15,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":556328,"/size":104,"@id":"?UpdateSystemPowerStatus@CModule@@QEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":357080,"/size":92,"@id":"?Validate@?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAHAAAO@@@V?$Valid@$0IIHKAAAF@@@V?$Valid@$0IAAAEAAF@@@V?$Valid@$0IIHKAACF@@@V?$Valid@$0IIHGAIHK@@@V?$Valid@$0IAAAEAAC@@@V?$Valid@$0IAAAEAAD@@@V?$Valid@$0IIHKAAAC@@@V?$Valid@$0IAAHAAFH@@@V?$Valid@$0IIHKAAAD@@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@@@SA_NI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":719112,"/size":216,"@id":"?WaitForAll@CRenderPassQuad@RenderPassDx11@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":821368,"/size":43,"@id":"AslpFileGetVersionBlock$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":821592,"/size":43,"@id":"AslpFileGetVersionBlock$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":670572,"/size":48,"@id":"Feature_CompatPreallocatedVelocity55922064__private_IsEnabledDeviceUsageNoInline"}
 {"/cfg_edges":[],"/instructions":[],"/rva":271228,"/size":160,"@id":"SdbGetTagFromTagID"}
 {"/cfg_edges":[],"/instructions":[],"/rva":461694,"/size":18,"@id":"__imp_load_QueryIsPowerSettingsForcingPowerSavingGPUPreference"}
-{"/cfg_edges":[],"/instructions":[],"/rva":806456,"/size":58,"@id":"`CDXGIFactory::CreateSwapChainImpl'::`1'::catch$19"}
-{"/cfg_edges":[],"/instructions":[],"/rva":814983,"/size":12,"@id":"`CModule::IsSystemOrNonGameProcess'::`1'::dtor$3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":810580,"/size":12,"@id":"`TComObject<CD3D12Device>::CreateInstance'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":806680,"/size":58,"@id":"`CDXGIFactory::CreateSwapChainImpl'::`1'::catch$19"}
+{"/cfg_edges":[],"/instructions":[],"/rva":815207,"/size":12,"@id":"`CModule::IsSystemOrNonGameProcess'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":810804,"/size":12,"@id":"`TComObject<CD3D12Device>::CreateInstance'::`1'::dtor$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":684004,"/size":92,"@id":"wil_details_FeatureStateCache_TryEnableDeviceUsageFastPath"}

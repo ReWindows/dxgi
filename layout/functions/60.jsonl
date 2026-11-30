@@ -14,11 +14,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":622008,"/size":180,"@id":"?ShouldTerminateOnIndirectStall@CDXGISwapChain@@AEAA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":432472,"/size":36,"@id":"?_Min@?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBKV?$function@$$A6AXXZ@std@@@std@@@std@@@std@@SAPEAU?$_Tree_node@U?$pair@$$CBKV?$function@$$A6AXXZ@std@@@std@@PEAX@2@PEAU32@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":274260,"/size":276,"@id":"AslRegistryGetKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":787808,"/size":228,"@id":"AslpFileGetPeExportNameAttribute"}
+{"/cfg_edges":[],"/instructions":[],"/rva":787876,"/size":228,"@id":"AslpFileGetPeExportNameAttribute"}
 {"/cfg_edges":[],"/instructions":[],"/rva":271388,"/size":140,"@id":"SdbpReadMappedData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":453048,"/size":139,"@id":"__imp_load_SubtractRect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":441382,"/size":12,"@id":"_aligned_free"}
-{"/cfg_edges":[],"/instructions":[],"/rva":807195,"/size":30,"@id":"`ATL::CComObject<CDXGIOutputDuplication>::CreateInstance'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":808688,"/size":111,"@id":"`CDXGIFactory::CreateSoftwareAdapter'::`1'::catch$6"}
-{"/cfg_edges":[],"/instructions":[],"/rva":800484,"/size":12,"@id":"`CDriverBlockList::IsAdapterBlocked'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":798868,"/size":12,"@id":"`NotificationRegistry::RegisterEvent'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":807419,"/size":30,"@id":"`ATL::CComObject<CDXGIOutputDuplication>::CreateInstance'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":808912,"/size":111,"@id":"`CDXGIFactory::CreateSoftwareAdapter'::`1'::catch$6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":800708,"/size":12,"@id":"`CDriverBlockList::IsAdapterBlocked'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":799092,"/size":12,"@id":"`NotificationRegistry::RegisterEvent'::`1'::dtor$0"}

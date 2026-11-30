@@ -9,7 +9,7 @@
 {"/rva":880416,"/size":0,"/vaddr":6443331360,"@id":"??_C@_0BM@FNIPHCMK@CreateGameConfigStoreClient@"}
 {"/rva":901256,"/size":0,"/vaddr":6443352200,"@id":"??_C@_0CE@CHLLEPFL@Failed?5to?5start?5in?5passthrough?5@"}
 {"/rva":891512,"/size":0,"/vaddr":6443342456,"@id":"??_C@_0DB@EJBOAPKJ@onecoreuap?2windows?2directx?2dxg?2@"}
-{"/rva":974104,"/size":0,"/vaddr":6443425048,"@id":"??_C@_1BE@GAOKLHBG@?$AA?2?$AAS?$AAy?$AAs?$AAA?$AAR?$AAM?$AA3?$AA2@"}
+{"/rva":974112,"/size":0,"/vaddr":6443425056,"@id":"??_C@_1BE@GAOKLHBG@?$AA?2?$AAS?$AAy?$AAs?$AAA?$AAR?$AAM?$AA3?$AA2@"}
 {"/rva":894208,"/size":0,"/vaddr":6443345152,"@id":"??_C@_1BG@ONECOFKD@?$AAm?$AAs?$AA?9?$AAg?$AAa?$AAm?$AAe?$AAb?$AAa?$AAr@"}
 {"/rva":316352,"/size":0,"/vaddr":6442767296,"@id":"??_E?$CComObject@VCDXGIFactory@@@ATL@@UEAAPEAXI@Z"}
 {"/rva":228944,"/size":536,"/vaddr":6442679888,"@id":"?CheckOverlayColorSpaceSupport@CDXGIOutput@@UEAAJW4DXGI_FORMAT@@W4DXGI_COLOR_SPACE_TYPE@@PEAUIUnknown@@PEAI@Z"}
@@ -25,8 +25,8 @@
 {"/rva":1104632,"/size":0,"/vaddr":6443555576,"@id":"Feature_CompatPreallocatedVelocity55922071__private_featureState"}
 {"/rva":1104848,"/size":0,"/vaddr":6443555792,"@id":"Feature_TestUex12__private_featureState"}
 {"/rva":882488,"/size":0,"/vaddr":6443333432,"@id":"_GUID_ea828e37_ef99_4da2_88cd_ce3bcaffa576"}
-{"/rva":1055144,"/size":0,"/vaddr":6443506088,"@id":"_TI2?AVResultException@wil@@"}
+{"/rva":1055280,"/size":0,"/vaddr":6443506224,"@id":"_TI2?AVResultException@wil@@"}
 {"/rva":1147736,"/size":0,"/vaddr":6443598680,"@id":"__imp_RegisterUserSettingChangedCallback"}
-{"/rva":984196,"/size":0,"/vaddr":6443435140,"@id":"__real@459c4000"}
-{"/procedure_size":92,"/rva":800386,"/size":92,"/vaddr":6443251330,"@id":"`CDXGIFactory::SampleAdaptersWorker'::`1'::catch$5"}
+{"/rva":984356,"/size":0,"/vaddr":6443435300,"@id":"__real@459c4000"}
+{"/procedure_size":92,"/rva":800610,"/size":92,"/vaddr":6443251554,"@id":"`CDXGIFactory::SampleAdaptersWorker'::`1'::catch$5"}
 {"/rva":1148392,"/size":0,"/vaddr":6443599336,"@id":"ext-ms-win-rtcore-gdi-devcaps-l1-1-0_NULL_THUNK_DATA_DLA"}

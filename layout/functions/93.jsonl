@@ -20,4 +20,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":268888,"/size":140,"@id":"RtlStringCchCatW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":459338,"/size":18,"@id":"__imp_load_RoGetActivationFactory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":212476,"/size":164,"@id":"_tlgWriteTransfer_EtwEventWriteTransfer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":807285,"/size":19,"@id":"`CDXGIOutputDuplication::CDXGIOutputDuplication'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":807509,"/size":19,"@id":"`CDXGIOutputDuplication::CDXGIOutputDuplication'::`1'::dtor$1"}

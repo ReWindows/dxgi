@@ -8,7 +8,7 @@
 {"/rva":891984,"/size":0,"/vaddr":6443342928,"@id":"??_C@_0BO@NJFJHOMG@Failed?5to?5query?5game?5metadata@"}
 {"/rva":910224,"/size":0,"/vaddr":6443361168,"@id":"??_C@_0BO@POGEIBOE@SdbpInitializeSearchDBContext@"}
 {"/rva":890000,"/size":0,"/vaddr":6443340944,"@id":"??_C@_0DH@NLIDBBNH@onecore?2internal?2sdk?2inc?2wil?2op@"}
-{"/rva":983776,"/size":0,"/vaddr":6443434720,"@id":"??_C@_0DM@DNPNPCFE@ZwMapViewOfSection?5failed?5to?5ma@"}
+{"/rva":983768,"/size":0,"/vaddr":6443434712,"@id":"??_C@_0DM@DNPNPCFE@ZwMapViewOfSection?5failed?5to?5ma@"}
 {"/rva":869984,"/size":0,"/vaddr":6443320928,"@id":"??_C@_0P@GHFPNOJB@bad?5allocation@"}
 {"/rva":895992,"/size":0,"/vaddr":6443346936,"@id":"??_C@_1BK@EHPNMMJC@?$AAw?$AAu?$AAd?$AAf?$AAh?$AAo?$AAs?$AAt?$AA?4?$AAe?$AAx?$AAe@"}
 {"/rva":886224,"/size":0,"/vaddr":6443337168,"@id":"??_C@_1EK@NFKKGPPI@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAo?$AAn?$AAe?$AAc?$AAo?$AAr?$AAe?$AA?9@"}
@@ -20,12 +20,12 @@
 {"/rva":197188,"/size":296,"/vaddr":6442648132,"@id":"?LogCreateSwapChainForCompositionEvent@CDXGITelemetryHelper@@QEAAXPEAVCDXGIAdapter@@PEAUIUnknown@@PEBUDXGI_SWAP_CHAIN_DESC1@@PEAPEAUIDXGISwapChain1@@J@Z"}
 {"/rva":895688,"/size":0,"/vaddr":6443346632,"@id":"?error_class_not_available@impl@winrt@@3Uhresult@2@B"}
 {"/rva":1092704,"/size":0,"/vaddr":6443543648,"@id":"?wil_details_ntdllModuleHandle@?1??wil_details_GetNtDllModuleHandle@@YAPEAUHINSTANCE__@@XZ@4PEAU2@EA"}
-{"/rva":766820,"/size":648,"/vaddr":6443217764,"@id":"AslPathClean"}
+{"/rva":766888,"/size":648,"/vaddr":6443217832,"@id":"AslPathClean"}
 {"/rva":265400,"/size":192,"/vaddr":6442716344,"@id":"AslPathToSystemPath"}
 {"/rva":872168,"/size":0,"/vaddr":6443323112,"@id":"EventCheckOverlayColorSpaceSupport"}
 {"/rva":866608,"/size":0,"/vaddr":6443317552,"@id":"EventPresentStart"}
 {"/rva":888552,"/size":0,"/vaddr":6443339496,"@id":"IDXGIFactory_GetWindowAssociation_Start"}
-{"/rva":1061496,"/size":0,"/vaddr":6443512440,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_security_sddl_l1_1_0_dll"}
+{"/rva":1061688,"/size":0,"/vaddr":6443512632,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_security_sddl_l1_1_0_dll"}
 {"/rva":1148536,"/size":0,"/vaddr":6443599480,"@id":"__imp_GetMonitorInfoW"}
 {"/rva":1147960,"/size":0,"/vaddr":6443598904,"@id":"__imp_OpenClipboard"}
 {"/rva":460611,"/size":21,"/vaddr":6442911555,"@id":"__imp_load_ConvertStringSidToSidW"}

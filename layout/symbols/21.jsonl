@@ -13,15 +13,15 @@
 {"/rva":556924,"/size":40,"/vaddr":6443007868,"@id":"?_Check_grow_by_1@?$_Tree@V?$_Tmap_traits@K_NU?$less@K@std@@V?$allocator@U?$pair@$$CBK_N@std@@@2@$0A@@std@@@std@@IEAAXXZ"}
 {"/rva":889152,"/size":0,"/vaddr":6443340096,"@id":"EventCreateSwapChain"}
 {"/rva":1103440,"/size":0,"/vaddr":6443554384,"@id":"Feature_EnsureVerBlockCanHoldFixedInfo__private_reporting"}
-{"/rva":1059592,"/size":0,"/vaddr":6443510536,"@id":"Feature_TestUex12__private_descriptor"}
-{"/rva":1056416,"/size":0,"/vaddr":6443507360,"@id":"_TI2?AUhresult_illegal_delegate_assignment@winrt@@"}
+{"/rva":1059728,"/size":0,"/vaddr":6443510672,"@id":"Feature_TestUex12__private_descriptor"}
+{"/rva":1056552,"/size":0,"/vaddr":6443507496,"@id":"_TI2?AUhresult_illegal_delegate_assignment@winrt@@"}
 {"/rva":855344,"/size":0,"/vaddr":6443306288,"@id":"__imp_CloseHandle"}
 {"/rva":1146984,"/size":0,"/vaddr":6443597928,"@id":"__imp_CoTaskMemFree"}
 {"/rva":857160,"/size":0,"/vaddr":6443308104,"@id":"__imp_GetSidSubAuthority"}
-{"/procedure_size":12,"/rva":810141,"/size":12,"/vaddr":6443261085,"@id":"`CLazyModule::DCompositionInfo::SetSwapChain'::`1'::dtor$2"}
-{"/procedure_size":12,"/rva":810452,"/size":12,"/vaddr":6443261396,"@id":"`SREffectRenderPassDx12::CDSRProvider::GetDSRDevice'::`1'::dtor$3"}
+{"/procedure_size":12,"/rva":810365,"/size":12,"/vaddr":6443261309,"@id":"`CLazyModule::DCompositionInfo::SetSwapChain'::`1'::dtor$2"}
+{"/procedure_size":12,"/rva":810676,"/size":12,"/vaddr":6443261620,"@id":"`SREffectRenderPassDx12::CDSRProvider::GetDSRDevice'::`1'::dtor$3"}
 {"/procedure_size":16,"/rva":367840,"/size":16,"/vaddr":6442818784,"@id":"`dynamic atexit destructor for 'g_Telemetry''"}
-{"/procedure_size":12,"/rva":813902,"/size":12,"/vaddr":6443264846,"@id":"`std::map<HWND__ *,bool,std::less<HWND__ *>,std::allocator<std::pair<HWND__ * const,bool> > >::_Try_emplace<HWND__ * const &>'::`1'::dtor$2"}
+{"/procedure_size":12,"/rva":814126,"/size":12,"/vaddr":6443265070,"@id":"`std::map<HWND__ *,bool,std::less<HWND__ *>,std::allocator<std::pair<HWND__ * const,bool> > >::_Try_emplace<HWND__ * const &>'::`1'::dtor$2"}
 {"/rva":1092256,"/size":0,"/vaddr":6443543200,"@id":"g_wil_details_internalGetFeatureVariant"}
 {"/procedure_size":29,"/rva":436176,"/size":29,"/vaddr":6442887120,"@id":"initialize_msvcrt_compatibility"}
 {"/rva":855248,"/size":0,"/vaddr":6443306192,"@id":"api-ms-win-core-errorhandling-l1-1-0_NULL_THUNK_DATA"}

@@ -5,10 +5,10 @@
 {"/rva":943280,"/size":0,"/vaddr":6443394224,"@id":"??_C@_0BK@EANCKHF@?$CFd?5DSR?5variants?5available@"}
 {"/rva":865728,"/size":0,"/vaddr":6443316672,"@id":"??_C@_0BM@CHIOLFNB@D3DKMTOutputDuplGetMetaData@"}
 {"/rva":873072,"/size":0,"/vaddr":6443324016,"@id":"??_C@_0BN@OPBEPIGD@SdbpGetMappedStringFromTable@"}
-{"/rva":977624,"/size":0,"/vaddr":6443428568,"@id":"??_C@_0CA@FFNDHPE@RtlStringCchPrintfW?5failed?5?$FL?$CFx?$FN@"}
+{"/rva":977632,"/size":0,"/vaddr":6443428576,"@id":"??_C@_0CA@FFNDHPE@RtlStringCchPrintfW?5failed?5?$FL?$CFx?$FN@"}
 {"/rva":944328,"/size":0,"/vaddr":6443395272,"@id":"??_C@_0CE@DCKMBHBM@Info?3?5failed?5to?5write?5frame?5to?5@"}
-{"/rva":974448,"/size":0,"/vaddr":6443425392,"@id":"??_C@_0CE@FAEPDLBG@Failed?5to?5allocate?5path?5string?5@"}
-{"/rva":978696,"/size":0,"/vaddr":6443429640,"@id":"??_C@_0CL@EKGKCEOD@AslpFileGetClrVersionAttribute?5@"}
+{"/rva":974496,"/size":0,"/vaddr":6443425440,"@id":"??_C@_0CE@FAEPDLBG@Failed?5to?5allocate?5path?5string?5@"}
+{"/rva":978664,"/size":0,"/vaddr":6443429608,"@id":"??_C@_0CL@EKGKCEOD@AslpFileGetClrVersionAttribute?5@"}
 {"/rva":899088,"/size":0,"/vaddr":6443350032,"@id":"??_C@_0EC@PFDJPDJG@CheckMultiplaneOverlaySupportIn@"}
 {"/rva":874768,"/size":0,"/vaddr":6443325712,"@id":"??_C@_1BI@NLDFJKDE@?$AAp?$AAc?$AAa?$AAm?$AAa?$AAi?$AAn?$AA?4?$AAs?$AAd?$AAb@"}
 {"/rva":26652,"/size":104,"/vaddr":6442477596,"@id":"?AtlComQIPtrAssign@ATL@@YAPEAUIUnknown@@PEAPEAU2@PEAU2@AEBU_GUID@@@Z"}
@@ -30,8 +30,8 @@
 {"/rva":856184,"/size":0,"/vaddr":6443307128,"@id":"__imp_ReleaseMutex"}
 {"/rva":457883,"/size":139,"/vaddr":6442908827,"@id":"__imp_load_MsgWaitForMultipleObjects"}
 {"/rva":882704,"/size":0,"/vaddr":6443333648,"@id":"__real@40400000"}
-{"/procedure_size":12,"/rva":817211,"/size":12,"/vaddr":6443268155,"@id":"`CDXGIFactory::DumpObject'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":820112,"/size":12,"/vaddr":6443271056,"@id":"`My_EnumDisplaySettingsExW'::`1'::dtor$0"}
-{"/procedure_size":40,"/rva":820012,"/size":40,"/vaddr":6443270956,"@id":"`std::vector<unsigned long,std::allocator<unsigned long> >::_Emplace_reallocate<unsigned long const &>'::`1'::catch$0"}
-{"/procedure_size":16,"/rva":801634,"/size":16,"/vaddr":6443252578,"@id":"`wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::apartment_variable_storage::apartment_variable_storage'::`1'::dtor$8"}
+{"/procedure_size":12,"/rva":817435,"/size":12,"/vaddr":6443268379,"@id":"`CDXGIFactory::DumpObject'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":820336,"/size":12,"/vaddr":6443271280,"@id":"`My_EnumDisplaySettingsExW'::`1'::dtor$0"}
+{"/procedure_size":40,"/rva":820236,"/size":40,"/vaddr":6443271180,"@id":"`std::vector<unsigned long,std::allocator<unsigned long> >::_Emplace_reallocate<unsigned long const &>'::`1'::catch$0"}
+{"/procedure_size":16,"/rva":801858,"/size":16,"/vaddr":6443252802,"@id":"`wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::apartment_variable_storage::apartment_variable_storage'::`1'::dtor$8"}
 {"/rva":856464,"/size":0,"/vaddr":6443307408,"@id":"api-ms-win-core-util-l1-1-0_NULL_THUNK_DATA"}

@@ -13,8 +13,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":558252,"/size":32,"@id":"?_Throw_tree_length_error@std@@YAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":330264,"/size":60,"@id":"?find@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEBA_KQEBD_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":565364,"/size":236,"@id":"?resume_apartment@impl@winrt@@YA@AEBUresume_apartment_context@12@U?$coroutine_handle@X@experimental@std@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":820152,"/size":22,"@id":"SdbInitDatabaseEx$filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":820376,"/size":22,"@id":"SdbInitDatabaseEx$filt$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":438252,"/size":64,"@id":"_onexit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":816934,"/size":12,"@id":"`<lambda_90af1088b8d25291c5793fec8f4e12c6>::operator()'::`1'::dtor$5"}
-{"/cfg_edges":[],"/instructions":[],"/rva":817717,"/size":12,"@id":"`WrapProcessHandle'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":817158,"/size":12,"@id":"`<lambda_90af1088b8d25291c5793fec8f4e12c6>::operator()'::`1'::dtor$5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":817941,"/size":12,"@id":"`WrapProcessHandle'::`1'::dtor$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":243252,"/size":388,"@id":"wil_details_FeatureReporting_RecordUsageInCache"}

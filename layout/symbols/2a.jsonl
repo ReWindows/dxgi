@@ -26,15 +26,15 @@
 {"/rva":162080,"/size":648,"/vaddr":6442613024,"@id":"ApplyCompatResolutionQuirking"}
 {"/rva":449792,"/size":176,"/vaddr":6442900736,"@id":"DetourUpdateThread"}
 {"/rva":945408,"/size":0,"/vaddr":6443396352,"@id":"_GUID_2adc388c_1b5a_4a87_9377_64822e489c12"}
-{"/rva":1070548,"/size":0,"/vaddr":6443521492,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-crt-time-l1-1-0"}
+{"/rva":1070740,"/size":0,"/vaddr":6443521684,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-crt-time-l1-1-0"}
 {"/rva":1148104,"/size":0,"/vaddr":6443599048,"@id":"__imp_GetWindowInfo"}
 {"/rva":856624,"/size":0,"/vaddr":6443307568,"@id":"__imp__o__wcsicmp"}
 {"/rva":884848,"/size":0,"/vaddr":6443335792,"@id":"__sz_ext_ms_win_ntuser_message_l1_1_0_dll"}
 {"/rva":453060,"/size":0,"/vaddr":6442904004,"@id":"__tailMerge_ext_ms_win_rtcore_ntuser_sysparams_l1_1_0_dll"}
 {"/rva":462720,"/size":12,"/vaddr":6442913664,"@id":"__vcrt_uninitialize_critical"}
-{"/procedure_size":12,"/rva":798929,"/size":12,"/vaddr":6443249873,"@id":"`CDXGIFactory::GetListOfNotPresentingFullscreenSwapChains'::`1'::dtor$1"}
-{"/procedure_size":12,"/rva":815319,"/size":12,"/vaddr":6443266263,"@id":"`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$0"}
-{"/procedure_size":30,"/rva":814911,"/size":30,"/vaddr":6443265855,"@id":"`CModule::InsertFactory'::`1'::dtor$0"}
-{"/procedure_size":25,"/rva":814810,"/size":25,"/vaddr":6443265754,"@id":"`HasAnyHdrOutputPaths'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":799153,"/size":12,"/vaddr":6443250097,"@id":"`CDXGIFactory::GetListOfNotPresentingFullscreenSwapChains'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":815543,"/size":12,"/vaddr":6443266487,"@id":"`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$0"}
+{"/procedure_size":30,"/rva":815135,"/size":30,"/vaddr":6443266079,"@id":"`CModule::InsertFactory'::`1'::dtor$0"}
+{"/procedure_size":25,"/rva":815034,"/size":25,"/vaddr":6443265978,"@id":"`HasAnyHdrOutputPaths'::`1'::dtor$0"}
 {"/procedure_size":12,"/rva":372784,"/size":12,"/vaddr":6442823728,"@id":"`dynamic atexit destructor for 'ProxyWindowClass''"}
-{"/procedure_size":52,"/rva":813692,"/size":52,"/vaddr":6443264636,"@id":"`std::vector<winrt::apartment_context,std::allocator<winrt::apartment_context> >::_Emplace_reallocate<winrt::apartment_context const &>'::`1'::catch$2"}
+{"/procedure_size":52,"/rva":813916,"/size":52,"/vaddr":6443264860,"@id":"`std::vector<winrt::apartment_context,std::allocator<winrt::apartment_context> >::_Emplace_reallocate<winrt::apartment_context const &>'::`1'::catch$2"}

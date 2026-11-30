@@ -18,10 +18,10 @@
 {"/rva":312832,"/size":2540,"/vaddr":6442763776,"@id":"?Render@CRenderPassQuad@RenderPassDx11@@QEAAJPEAUID3D11DeviceContext1@@PEAUID3D11Resource@@II1@Z"}
 {"/rva":895692,"/size":0,"/vaddr":6443346636,"@id":"?error_class_not_registered@impl@winrt@@3Uhresult@2@B"}
 {"/rva":625872,"/size":200,"/vaddr":6443076816,"@id":"?evaluate_flags@details@tip2@@YA_NAEBVtest_state@2@PEBUtest_requirement@2@11@Z"}
-{"/rva":781244,"/size":24,"/vaddr":6443232188,"@id":"AslFileMappingGetViewBase"}
+{"/rva":781312,"/size":24,"/vaddr":6443232256,"@id":"AslFileMappingGetViewBase"}
 {"/rva":1092444,"/size":0,"/vaddr":6443543388,"@id":"Feature_DXGI_VailMPO__private_lastUsedTickCount"}
 {"/rva":457599,"/size":0,"/vaddr":6442908543,"@id":"GetProcessHeap"}
 {"/rva":1091440,"/size":0,"/vaddr":6443542384,"@id":"__hmod__api_ms_win_shlwapi_winrt_storage_l1_1_1_dll"}
-{"/procedure_size":30,"/rva":805934,"/size":30,"/vaddr":6443256878,"@id":"`CDXGIFactory::CreateIndirectSwapChainImpl'::`1'::catch$9"}
-{"/procedure_size":67,"/rva":806520,"/size":67,"/vaddr":6443257464,"@id":"`CDXGIFactory::CreateSwapChainImpl'::`1'::catch$20"}
-{"/procedure_size":12,"/rva":813974,"/size":12,"/vaddr":6443264918,"@id":"`winrt::impl::invoke<winrt::Windows::Foundation::AsyncActionCompletedHandler,winrt::impl::promise_base<std::experimental::coroutine_traits<winrt::Windows::Foundation::IAsyncAction,wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *>::promise_type,winrt::Windows::Foundation::IAsyncAction,void>,enum winrt::Windows::Foundation::AsyncStatus>'::`1'::dtor$0"}
+{"/procedure_size":30,"/rva":806158,"/size":30,"/vaddr":6443257102,"@id":"`CDXGIFactory::CreateIndirectSwapChainImpl'::`1'::catch$9"}
+{"/procedure_size":67,"/rva":806744,"/size":67,"/vaddr":6443257688,"@id":"`CDXGIFactory::CreateSwapChainImpl'::`1'::catch$20"}
+{"/procedure_size":12,"/rva":814198,"/size":12,"/vaddr":6443265142,"@id":"`winrt::impl::invoke<winrt::Windows::Foundation::AsyncActionCompletedHandler,winrt::impl::promise_base<std::experimental::coroutine_traits<winrt::Windows::Foundation::IAsyncAction,wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *>::promise_type,winrt::Windows::Foundation::IAsyncAction,void>,enum winrt::Windows::Foundation::AsyncStatus>'::`1'::dtor$0"}

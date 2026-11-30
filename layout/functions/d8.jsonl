@@ -7,7 +7,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":130040,"/size":100,"@id":"?IsCrossAdapterResourceSupported@CDXGISwapChainWrapper@@QEAA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":220864,"/size":48,"@id":"?IsVariableRefreshRateOverrideEligible@CDXGISwapChain@@IEAA_NI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":197188,"/size":296,"@id":"?LogCreateSwapChainForCompositionEvent@CDXGITelemetryHelper@@QEAAXPEAVCDXGIAdapter@@PEAUIUnknown@@PEBUDXGI_SWAP_CHAIN_DESC1@@PEAPEAUIDXGISwapChain1@@J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":766820,"/size":648,"@id":"AslPathClean"}
+{"/cfg_edges":[],"/instructions":[],"/rva":766888,"/size":648,"@id":"AslPathClean"}
 {"/cfg_edges":[],"/instructions":[],"/rva":265400,"/size":192,"@id":"AslPathToSystemPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":460611,"/size":21,"@id":"__imp_load_ConvertStringSidToSidW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":459791,"/size":139,"@id":"__imp_load_WindowsCreateStringReference"}

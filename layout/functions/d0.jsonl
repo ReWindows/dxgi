@@ -11,10 +11,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":255864,"/size":76,"@id":"?StringCchPrintfW@@YAJPEAG_KPEBGZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":600612,"/size":140,"@id":"?get_if@?$apartment_variable@UDisplayMuxAppPreference@Internal@Display@Devices@Windows@winrt@@$00Uapartment_variable_platform@wil@@@wil@@QEAAPEAUDisplayMuxAppPreference@Internal@Display@Devices@Windows@winrt@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":367628,"/size":52,"@id":"?resize@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAX_KD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":773244,"/size":164,"@id":"AslRegWildcardFindClose"}
+{"/cfg_edges":[],"/instructions":[],"/rva":773312,"/size":164,"@id":"AslRegWildcardFindClose"}
 {"/cfg_edges":[],"/instructions":[],"/rva":670212,"/size":20,"@id":"Feature_CompatPreallocatedVelocity55922057__private_IsEnabledFallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":461030,"/size":139,"@id":"__imp_load_DCompositionCreateDevice3"}
 {"/cfg_edges":[],"/instructions":[],"/rva":454426,"/size":18,"@id":"__imp_load_StretchBlt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":799298,"/size":12,"@id":"`CDXGIFactory::EnumAdapterByLuid'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":798886,"/size":37,"@id":"`NotificationRegistry::InsertNotificationRecord'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":799522,"/size":12,"@id":"`CDXGIFactory::EnumAdapterByLuid'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":799110,"/size":37,"@id":"`NotificationRegistry::InsertNotificationRecord'::`1'::catch$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":560552,"/size":277,"@id":"wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::clear_all_apartments_async$_InitCoro$2"}

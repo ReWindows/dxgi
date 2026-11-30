@@ -17,8 +17,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":671320,"/size":48,"@id":"Feature_CompatPreallocatedVelocity55922076__private_IsEnabledDeviceUsageNoInline"}
 {"/cfg_edges":[],"/instructions":[],"/rva":457400,"/size":12,"@id":"ReleaseSRWLockExclusive"}
 {"/cfg_edges":[],"/instructions":[],"/rva":691680,"/size":384,"@id":"SdbpGetPathCustomSdbPreRS3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":799388,"/size":30,"@id":"`ATL::CComObject<CDXGIFactory>::CreateInstance'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":813220,"/size":43,"@id":"`CDXGIOutput::FindClosestMatchingModeFromDesktop'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":802208,"/size":12,"@id":"`CDXGISwapChain::CreateEffectsD3D12DeviceAndQueue'::`1'::dtor$8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":807485,"/size":12,"@id":"`CDXGISwapChain::SetFullscreenState'::`1'::dtor$4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":810668,"/size":23,"@id":"`dllmain_crt_process_attach'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":799612,"/size":30,"@id":"`ATL::CComObject<CDXGIFactory>::CreateInstance'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":813444,"/size":43,"@id":"`CDXGIOutput::FindClosestMatchingModeFromDesktop'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":802432,"/size":12,"@id":"`CDXGISwapChain::CreateEffectsD3D12DeviceAndQueue'::`1'::dtor$8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":807709,"/size":12,"@id":"`CDXGISwapChain::SetFullscreenState'::`1'::dtor$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":810892,"/size":23,"@id":"`dllmain_crt_process_attach'::`1'::fin$0"}

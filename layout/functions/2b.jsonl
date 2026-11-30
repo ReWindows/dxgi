@@ -10,6 +10,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":378304,"/size":272,"@id":"?WorkerThread@?$ThreadAffinitizedWorkerThread@W4MUTEX_COMMANDS@@@@KAKPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":601376,"/size":16,"@id":"?what@bad_any_cast@std@@UEBAPEBDXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":341216,"/size":112,"@id":"?wil_details_GetKernelBaseProcAddress@@YAP6A_JXZPEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":816898,"/size":12,"@id":"`<lambda_90af1088b8d25291c5793fec8f4e12c6>::operator()'::`1'::dtor$3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":821119,"/size":12,"@id":"`CSREffectDx12::InitializeSREngine'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":817122,"/size":12,"@id":"`<lambda_90af1088b8d25291c5793fec8f4e12c6>::operator()'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":821343,"/size":12,"@id":"`CSREffectDx12::InitializeSREngine'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":569024,"/size":44,"@id":"std::thread::_Invoke<std::tuple<<lambda_90af1088b8d25291c5793fec8f4e12c6> >,0>"}

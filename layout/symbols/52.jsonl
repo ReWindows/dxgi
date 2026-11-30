@@ -34,17 +34,17 @@
 {"/rva":880552,"/size":0,"/vaddr":6443331496,"@id":"IDXGIAdapter_EnumOutputs2_Stop"}
 {"/rva":881216,"/size":0,"/vaddr":6443332160,"@id":"IDXGISwapChain_ResizeBuffers_Start"}
 {"/rva":272444,"/size":192,"/vaddr":6442723388,"@id":"SdbpReadTagData"}
-{"/rva":1061656,"/size":0,"/vaddr":6443512600,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_dx_dxdbhelper_l1_1_1_dll"}
-{"/rva":1069908,"/size":0,"/vaddr":6443520852,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-errorhandling-l1-1-0"}
+{"/rva":1061848,"/size":0,"/vaddr":6443512792,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_dx_dxdbhelper_l1_1_1_dll"}
+{"/rva":1070100,"/size":0,"/vaddr":6443521044,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-errorhandling-l1-1-0"}
 {"/rva":856192,"/size":0,"/vaddr":6443307136,"@id":"__imp_SetEvent"}
 {"/rva":453313,"/size":18,"/vaddr":6442904257,"@id":"__imp_load_MonitorFromWindow"}
 {"/rva":462873,"/size":18,"/vaddr":6442913817,"@id":"__imp_load_RoOriginateLanguageException"}
-{"/procedure_size":30,"/rva":811804,"/size":30,"/vaddr":6443262748,"@id":"`ATL::CComObject<CDXGIHMDEmulatedOutput>::CreateInstance'::`1'::catch$1"}
-{"/procedure_size":12,"/rva":800588,"/size":12,"/vaddr":6443251532,"@id":"`CDXGIFactory::EnumAdapterImpl'::`1'::dtor$0"}
-{"/procedure_size":30,"/rva":818894,"/size":30,"/vaddr":6443269838,"@id":"`CDXGIIndirectSwapChain::EnsureTextureTableSize'::`1'::catch$0"}
-{"/procedure_size":12,"/rva":813305,"/size":12,"/vaddr":6443264249,"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$3"}
-{"/procedure_size":12,"/rva":810141,"/size":12,"/vaddr":6443261085,"@id":"`CLazyModule::RemoveGlobalDCompositionInfo'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":820058,"/size":12,"/vaddr":6443271002,"@id":"`std::map<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,std::vector<unsigned long,std::allocator<unsigned long> >,std::less<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > >,std::allocator<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const ,std::vector<unsigned long,std::allocator<unsigned long> > > > >::_Try_emplace<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const &>'::`1'::dtor$1"}
-{"/procedure_size":12,"/rva":798384,"/size":12,"/vaddr":6443249328,"@id":"`unique_usecntptr_deleter<IDXGIFenceInternal>::operator()'::`1'::dtor$0"}
+{"/procedure_size":30,"/rva":812028,"/size":30,"/vaddr":6443262972,"@id":"`ATL::CComObject<CDXGIHMDEmulatedOutput>::CreateInstance'::`1'::catch$1"}
+{"/procedure_size":12,"/rva":800812,"/size":12,"/vaddr":6443251756,"@id":"`CDXGIFactory::EnumAdapterImpl'::`1'::dtor$0"}
+{"/procedure_size":30,"/rva":819118,"/size":30,"/vaddr":6443270062,"@id":"`CDXGIIndirectSwapChain::EnsureTextureTableSize'::`1'::catch$0"}
+{"/procedure_size":12,"/rva":813529,"/size":12,"/vaddr":6443264473,"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$3"}
+{"/procedure_size":12,"/rva":810365,"/size":12,"/vaddr":6443261309,"@id":"`CLazyModule::RemoveGlobalDCompositionInfo'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":820282,"/size":12,"/vaddr":6443271226,"@id":"`std::map<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,std::vector<unsigned long,std::allocator<unsigned long> >,std::less<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > >,std::allocator<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const ,std::vector<unsigned long,std::allocator<unsigned long> > > > >::_Try_emplace<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const &>'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":798608,"/size":12,"/vaddr":6443249552,"@id":"`unique_usecntptr_deleter<IDXGIFenceInternal>::operator()'::`1'::dtor$0"}
 {"/rva":441636,"/size":12,"/vaddr":6442892580,"@id":"terminate"}
-{"/rva":1062904,"/size":0,"/vaddr":6443513848,"@id":"ext-ms-win-ntuser-gui-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":1063096,"/size":0,"/vaddr":6443514040,"@id":"ext-ms-win-ntuser-gui-l1-1-0_NULL_THUNK_DATA_DLN"}

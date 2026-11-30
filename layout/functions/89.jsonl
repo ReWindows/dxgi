@@ -8,10 +8,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":385040,"/size":72,"@id":"?Release@?$TComObject@VCD3D12Device@@@@UEAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":475140,"/size":264,"@id":"?precreate_hstring_on_heap@impl@winrt@@YAPEAUshared_hstring_header@12@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":565888,"/size":28,"@id":"?resume_background_callback@impl@winrt@@YAXPEAX0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":821417,"/size":40,"@id":"AslpFileGetVersionBlockImageOnly$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":821641,"/size":40,"@id":"AslpFileGetVersionBlockImageOnly$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":458040,"/size":133,"@id":"LoadLibraryExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":460135,"/size":18,"@id":"__imp_load_DrvQueryAdapterPopulationUniqueness"}
 {"/cfg_edges":[],"/instructions":[],"/rva":462490,"/size":18,"@id":"__imp_load_GetWindowLongPtrA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":455749,"/size":18,"@id":"__imp_load_IsWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":806320,"/size":12,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIAdapter4>::SetPrivateDataHelper'::`1'::dtor$3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":802832,"/size":34,"@id":"`MaximizedWindowedModeFullscreenEnabled'::`1'::catch$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":806544,"/size":12,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIAdapter4>::SetPrivateDataHelper'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":803056,"/size":34,"@id":"`MaximizedWindowedModeFullscreenEnabled'::`1'::catch$1"}

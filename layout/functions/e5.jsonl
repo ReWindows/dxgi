@@ -9,7 +9,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":273712,"/size":288,"@id":"SdbpGetMergeSdbsSupported"}
 {"/cfg_edges":[],"/instructions":[],"/rva":691424,"/size":256,"@id":"SdbpGetPathCustomSdb"}
 {"/cfg_edges":[],"/instructions":[],"/rva":441576,"/size":12,"@id":"_o_ceil"}
-{"/cfg_edges":[],"/instructions":[],"/rva":809359,"/size":30,"@id":"`ATL::CComCreator<ATL::CComCachedTearOffObject<CDXGISwapChainDWMLegacy> >::CreateInstance'::`1'::catch$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":802592,"/size":12,"@id":"`CDXGISwapChain::PresentImplCore'::`1'::dtor$30"}
-{"/cfg_edges":[],"/instructions":[],"/rva":807724,"/size":12,"@id":"`CDestructionNotifier::Destroy'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":809583,"/size":30,"@id":"`ATL::CComCreator<ATL::CComCachedTearOffObject<CDXGISwapChainDWMLegacy> >::CreateInstance'::`1'::catch$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":802816,"/size":12,"@id":"`CDXGISwapChain::PresentImplCore'::`1'::dtor$30"}
+{"/cfg_edges":[],"/instructions":[],"/rva":807948,"/size":12,"@id":"`CDestructionNotifier::Destroy'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":246868,"/size":108,"@id":"wil_details_RtlRegisterFeatureConfigurationChangeNotification"}

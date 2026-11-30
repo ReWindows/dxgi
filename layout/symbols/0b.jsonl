@@ -13,15 +13,15 @@
 {"/rva":853784,"/size":0,"/vaddr":6443304728,"@id":"Feature_CompatPreallocatedVelocity55922073__private_requiresFeatures"}
 {"/rva":1092764,"/size":0,"/vaddr":6443543708,"@id":"Feature_DXGI_OptimizedInit__private_lastUsedTickCount"}
 {"/rva":1092120,"/size":0,"/vaddr":6443543064,"@id":"Feature_EnableIddCx111__private_lastUsedTickCount"}
-{"/rva":775956,"/size":120,"/vaddr":6443226900,"@id":"RtlStringCbCopyNW"}
-{"/rva":1054968,"/size":0,"/vaddr":6443505912,"@id":"_CTA2?AVbad_alloc@std@@"}
-{"/rva":1061752,"/size":0,"/vaddr":6443512696,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_appmodel_shellexecute_l1_1_0_dll"}
-{"/rva":1070348,"/size":0,"/vaddr":6443521292,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-util-l1-1-0"}
+{"/rva":776024,"/size":120,"/vaddr":6443226968,"@id":"RtlStringCbCopyNW"}
+{"/rva":1055104,"/size":0,"/vaddr":6443506048,"@id":"_CTA2?AVbad_alloc@std@@"}
+{"/rva":1061944,"/size":0,"/vaddr":6443512888,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_appmodel_shellexecute_l1_1_0_dll"}
+{"/rva":1070540,"/size":0,"/vaddr":6443521484,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-util-l1-1-0"}
 {"/rva":1091192,"/size":0,"/vaddr":6443542136,"@id":"__hmod__ext_ms_win_rtcore_gdi_rgn_l1_1_0_dll"}
 {"/rva":1147032,"/size":0,"/vaddr":6443597976,"@id":"__imp_CoCreateInstance"}
-{"/procedure_size":12,"/rva":803387,"/size":12,"/vaddr":6443254331,"@id":"`CDXGIOutput::GetOwnerDevice'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":799741,"/size":12,"/vaddr":6443250685,"@id":"`GetCompatString'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":803611,"/size":12,"/vaddr":6443254555,"@id":"`CDXGIOutput::GetOwnerDevice'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":799965,"/size":12,"/vaddr":6443250909,"@id":"`GetCompatString'::`1'::dtor$0"}
 {"/procedure_size":55,"/rva":340064,"/size":55,"/vaddr":6442791008,"@id":"`dynamic initializer for 's_ConstantBuffer''"}
-{"/procedure_size":56,"/rva":820788,"/size":56,"/vaddr":6443271732,"@id":"`std::vector<wistd::unique_ptr<void,wil::virtualalloc_deleter>,std::allocator<wistd::unique_ptr<void,wil::virtualalloc_deleter> > >::_Emplace_reallocate<wistd::unique_ptr<void,wil::virtualalloc_deleter> >'::`1'::catch$0"}
+{"/procedure_size":56,"/rva":821012,"/size":56,"/vaddr":6443271956,"@id":"`std::vector<wistd::unique_ptr<void,wil::virtualalloc_deleter>,std::allocator<wistd::unique_ptr<void,wil::virtualalloc_deleter> > >::_Emplace_reallocate<wistd::unique_ptr<void,wil::virtualalloc_deleter> >'::`1'::catch$0"}
 {"/rva":441696,"/size":12,"/vaddr":6442892640,"@id":"memset"}
-{"/rva":1062584,"/size":0,"/vaddr":6443513528,"@id":"ext-ms-win-appmodel-shellexecute-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":1062776,"/size":0,"/vaddr":6443513720,"@id":"ext-ms-win-appmodel-shellexecute-l1-1-0_NULL_THUNK_DATA_DLN"}

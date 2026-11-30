@@ -11,7 +11,7 @@
 {"/rva":904040,"/size":0,"/vaddr":6443354984,"@id":"??_C@_08IIGCJEJO@R16_UINT@"}
 {"/rva":877336,"/size":0,"/vaddr":6443328280,"@id":"??_C@_0CE@DDGNOCPD@D3DKMTSetDisplayPrivateDriverFo@"}
 {"/rva":894760,"/size":0,"/vaddr":6443345704,"@id":"??_C@_0CG@DHBILLJF@LoadEffects?3?5?$CFd?5effects?5in?5modu@"}
-{"/rva":981928,"/size":0,"/vaddr":6443432872,"@id":"??_C@_0CJ@MOEHCPEM@AslpFileQuery16BitModuleName?5fa@"}
+{"/rva":982216,"/size":0,"/vaddr":6443433160,"@id":"??_C@_0CJ@MOEHCPEM@AslpFileQuery16BitModuleName?5fa@"}
 {"/rva":873104,"/size":0,"/vaddr":6443324048,"@id":"??_C@_0EH@HLLGLIIB@SdbpGetStringTableItemFromStrin@"}
 {"/rva":904752,"/size":0,"/vaddr":6443355696,"@id":"??_C@_0P@KNPHNOKH@BC7_UNORM_SRGB@"}
 {"/rva":639648,"/size":64,"/vaddr":6443090592,"@id":"??_G?$CComObject@VCDXGILightweightDevice@@@ATL@@UEAAPEAXI@Z"}
@@ -23,4 +23,4 @@
 {"/rva":562864,"/size":96,"/vaddr":6443013808,"@id":"?find_interface@?$implements@Upromise_type@?$coroutine_traits@UIAsyncAction@Foundation@Windows@winrt@@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@experimental@std@@UIAsyncAction@Foundation@Windows@winrt@@UIAsyncInfo@678@@winrt@@UEBAPEAXAEBUguid@2@@Z"}
 {"/rva":627336,"/size":120,"/vaddr":6443078280,"@id":"?reset@?$unique_usecntptr@UID3D11Fence@@@@QEAAXPEAUID3D11Fence@@@Z"}
 {"/rva":453524,"/size":205,"/vaddr":6442904468,"@id":"IsGetProcessUIContextInformationPresent"}
-{"/procedure_size":12,"/rva":802176,"/size":12,"/vaddr":6443253120,"@id":"`CDXGISwapChain::PrepareWindowedBltPresent'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":802400,"/size":12,"/vaddr":6443253344,"@id":"`CDXGISwapChain::PrepareWindowedBltPresent'::`1'::dtor$0"}

@@ -11,6 +11,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":727600,"/size":624,"@id":"?UpdateStatusCB@CSREffect@@AEAAJPEAUIDXGIResource@@0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":719040,"/size":72,"@id":"?WaitForAll@CHDRConverterDx11@@UEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":441238,"/size":12,"@id":"_initterm"}
-{"/cfg_edges":[],"/instructions":[],"/rva":806194,"/size":12,"@id":"`CDXGISwapChain::EnsureChildDeviceInternal'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":821047,"/size":12,"@id":"`CSREffectDx12::GetExtOutputData'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":806418,"/size":12,"@id":"`CDXGISwapChain::EnsureChildDeviceInternal'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":821271,"/size":12,"@id":"`CSREffectDx12::GetExtOutputData'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":368784,"/size":12,"@id":"`dynamic initializer for 'g_Telemetry''"}

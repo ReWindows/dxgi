@@ -17,8 +17,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":271036,"/size":192,"@id":"SdbpFindFirstNamedTagHelper"}
 {"/cfg_edges":[],"/instructions":[],"/rva":461362,"/size":139,"@id":"__imp_load_QueryFullPreferenceData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":456176,"/size":18,"@id":"__imp_load_SetForegroundWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":799460,"/size":12,"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":813287,"/size":12,"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":798656,"/size":12,"@id":"`CModule::ClearAllDetours'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":813750,"/size":52,"@id":"`std::vector<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,std::allocator<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > > >::_Emplace_reallocate<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > >'::`1'::catch$3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":814301,"/size":44,"@id":"`winrt::impl::delegate<winrt::Windows::Foundation::AsyncActionCompletedHandler,<lambda_16e90beb890bb5a0f3e760349136ba81> >::Invoke'::`1'::catch$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":799684,"/size":12,"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":813511,"/size":12,"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":798880,"/size":12,"@id":"`CModule::ClearAllDetours'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":813974,"/size":52,"@id":"`std::vector<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,std::allocator<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > > >::_Emplace_reallocate<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > >'::`1'::catch$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":814525,"/size":44,"@id":"`winrt::impl::delegate<winrt::Windows::Foundation::AsyncActionCompletedHandler,<lambda_16e90beb890bb5a0f3e760349136ba81> >::Invoke'::`1'::catch$3"}

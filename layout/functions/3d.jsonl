@@ -11,4 +11,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":70664,"/size":728,"@id":"?SetDisplaySurfaceInternal@CDXGIOutput@@QEAAJPEAUIDXGIResource@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":347840,"/size":120,"@id":"?append@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAAEAV12@_KD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":212640,"/size":116,"@id":"McTemplateU0pq_EtwEventWriteTransfer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":818183,"/size":12,"@id":"`UpgradeSwapEffect'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":818407,"/size":12,"@id":"`UpgradeSwapEffect'::`1'::dtor$0"}

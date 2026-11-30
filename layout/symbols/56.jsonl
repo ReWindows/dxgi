@@ -12,7 +12,7 @@
 {"/rva":905192,"/size":0,"/vaddr":6443356136,"@id":"??_C@_0BC@CEPJGAND@R10G10B10X2_SNORM@"}
 {"/rva":917104,"/size":0,"/vaddr":6443368048,"@id":"??_C@_0BJ@GFHGNMMI@SdbpGetCustomSdbFileName@"}
 {"/rva":876432,"/size":0,"/vaddr":6443327376,"@id":"??_C@_0BJ@NHJIIFGM@D3DKMTDestroyAllocation2@"}
-{"/rva":980760,"/size":0,"/vaddr":6443431704,"@id":"??_C@_0CB@KOMIGNHG@AslStringXmlSanitize?5failed?5?$FL?$CFx@"}
+{"/rva":980920,"/size":0,"/vaddr":6443431864,"@id":"??_C@_0CB@KOMIGNHG@AslStringXmlSanitize?5failed?5?$FL?$CFx@"}
 {"/rva":880072,"/size":0,"/vaddr":6443331016,"@id":"??_C@_0DD@GGIPFIDH@QAI?5for?5KMTQAITYPE_CHECKDRIVERU@"}
 {"/rva":894800,"/size":0,"/vaddr":6443345744,"@id":"??_C@_0DI@ICCDHEP@Replacing?5effect?5type?5?$CFd?5versio@"}
 {"/rva":875072,"/size":0,"/vaddr":6443326016,"@id":"??_C@_0EH@BEPFFIL@Invalid?5DisplayModeDesc?5and?5Dis@"}
@@ -34,20 +34,20 @@
 {"/rva":1104752,"/size":0,"/vaddr":6443555696,"@id":"Feature_CompatPreallocatedVelocity55922054__private_featureState"}
 {"/rva":1103312,"/size":0,"/vaddr":6443554256,"@id":"Feature_CompatPreallocatedVelocity55922068__private_reporting"}
 {"/rva":913552,"/size":0,"/vaddr":6443364496,"@id":"Feature_CompatPreallocatedVelocity55922072_logged_traits"}
-{"/rva":1056992,"/size":0,"/vaddr":6443507936,"@id":"Feature_Standalone_Future__descriptor"}
+{"/rva":1057128,"/size":0,"/vaddr":6443508072,"@id":"Feature_Standalone_Future__descriptor"}
 {"/rva":887928,"/size":0,"/vaddr":6443338872,"@id":"GUID_MSIMERGE_SDB"}
 {"/rva":867480,"/size":0,"/vaddr":6443318424,"@id":"IDXGISwapChainPartner_PresentBuffer_Start"}
-{"/rva":1070168,"/size":0,"/vaddr":6443521112,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-sysinfo-l1-1-0"}
+{"/rva":1070360,"/size":0,"/vaddr":6443521304,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-sysinfo-l1-1-0"}
 {"/rva":856208,"/size":0,"/vaddr":6443307152,"@id":"__imp_CreateMutexW"}
 {"/rva":1148432,"/size":0,"/vaddr":6443599376,"@id":"__imp_SetRectRgn"}
 {"/rva":456158,"/size":18,"/vaddr":6442907102,"@id":"__imp_load_GetForegroundWindow"}
 {"/rva":885264,"/size":0,"/vaddr":6443336208,"@id":"__sz_ext_ms_win_ntuser_sysparams_ext_l1_1_1_dll"}
 {"/rva":458656,"/size":0,"/vaddr":6442909600,"@id":"__tailMerge_api_ms_win_service_winsvc_l1_1_0_dll"}
-{"/rva":798336,"/size":32,"/vaddr":6443249280,"@id":"_guard_dispatch_icall_nop"}
-{"/procedure_size":12,"/rva":803007,"/size":12,"/vaddr":6443253951,"@id":"`CDXGIFactory::CreateIndirectSwapChainImpl'::`1'::dtor$1"}
-{"/procedure_size":12,"/rva":800874,"/size":12,"/vaddr":6443251818,"@id":"`CDXGISwapChain::EnsureChildDeviceInternal'::`1'::dtor$3"}
-{"/procedure_size":12,"/rva":798638,"/size":12,"/vaddr":6443249582,"@id":"`CDXGISwapChain::InitializeSwapChainCompositionState'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":804659,"/size":12,"/vaddr":6443255603,"@id":"`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":820094,"/size":12,"/vaddr":6443271038,"@id":"`My_EnumDisplaySettingsExW'::`1'::dtor$1"}
-{"/procedure_size":47,"/rva":811039,"/size":47,"/vaddr":6443261983,"@id":"``eh vector copy constructor iterator''::`1'::fin$0"}
+{"/rva":798560,"/size":32,"/vaddr":6443249504,"@id":"_guard_dispatch_icall_nop"}
+{"/procedure_size":12,"/rva":803231,"/size":12,"/vaddr":6443254175,"@id":"`CDXGIFactory::CreateIndirectSwapChainImpl'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":801098,"/size":12,"/vaddr":6443252042,"@id":"`CDXGISwapChain::EnsureChildDeviceInternal'::`1'::dtor$3"}
+{"/procedure_size":12,"/rva":798862,"/size":12,"/vaddr":6443249806,"@id":"`CDXGISwapChain::InitializeSwapChainCompositionState'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":804883,"/size":12,"/vaddr":6443255827,"@id":"`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":820318,"/size":12,"/vaddr":6443271262,"@id":"`My_EnumDisplaySettingsExW'::`1'::dtor$1"}
+{"/procedure_size":47,"/rva":811263,"/size":47,"/vaddr":6443262207,"@id":"``eh vector copy constructor iterator''::`1'::fin$0"}
 {"/rva":855672,"/size":0,"/vaddr":6443306616,"@id":"api-ms-win-core-path-l1-1-0_NULL_THUNK_DATA"}

@@ -18,7 +18,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":671388,"/size":48,"@id":"Feature_CompatPreallocatedVelocity55922077__private_IsEnabledDeviceUsageNoInline"}
 {"/cfg_edges":[],"/instructions":[],"/rva":361460,"/size":636,"@id":"McTemplateU0puuPR2ppqqqqtxPR2pxuuqtqqqqqd_EtwEventWriteTransfer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":460503,"/size":18,"@id":"__imp_load_CoTaskMemFree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":817565,"/size":12,"@id":"`CDXGIFactory::OnPrintScreen'::`1'::dtor$3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":800300,"/size":80,"@id":"`CDXGIFactory::SampleAdaptersWorker'::`1'::catch$4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":820550,"/size":12,"@id":"`CPaperWhiteBrightnessListener::RegisterCallback'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":808520,"/size":59,"@id":"`std::vector<ATL::CComPtr<IDXGIResource>,std::allocator<ATL::CComPtr<IDXGIResource> > >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":817789,"/size":12,"@id":"`CDXGIFactory::OnPrintScreen'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":800524,"/size":80,"@id":"`CDXGIFactory::SampleAdaptersWorker'::`1'::catch$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":820774,"/size":12,"@id":"`CPaperWhiteBrightnessListener::RegisterCallback'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":808744,"/size":59,"@id":"`std::vector<ATL::CComPtr<IDXGIResource>,std::allocator<ATL::CComPtr<IDXGIResource> > >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$1"}

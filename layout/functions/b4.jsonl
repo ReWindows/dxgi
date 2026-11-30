@@ -12,4 +12,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":257324,"/size":128,"@id":"?TryGetPointer@SemaphoreValue@details_abi@wil@@SAJPEBGPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":208168,"/size":43,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,`CDXGISwapChain::GetMatrixTransform'::`2'::SAPIETWHelper>::operator long"}
 {"/cfg_edges":[],"/instructions":[],"/rva":357172,"/size":28,"@id":"ScopeExit<<lambda_e1354bf47bd1629103cb91423251cf09> >::~ScopeExit<<lambda_e1354bf47bd1629103cb91423251cf09> >"}
-{"/cfg_edges":[],"/instructions":[],"/rva":818617,"/size":62,"@id":"`CDXGIIndirectSwapChain::AddBuffer12'::`1'::catch$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":818841,"/size":62,"@id":"`CDXGIIndirectSwapChain::AddBuffer12'::`1'::catch$1"}

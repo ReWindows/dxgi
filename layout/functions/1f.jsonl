@@ -12,9 +12,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":279536,"/size":432,"@id":"?SynchronizeCurrentDisplayProperties@CDXGISwapChain@@IEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":557060,"/size":400,"@id":"?_Forced_rehash@?$_Hash@V?$_Umap_traits@PEAUHWND__@@UDCompositionInfo@CLazyModule@@V?$_Uhash_compare@PEAUHWND__@@U?$hash@PEAUHWND__@@@std@@U?$equal_to@PEAUHWND__@@@3@@std@@V?$allocator@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@@5@$0A@@std@@@std@@IEAAX_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":563168,"/size":48,"@id":"?get_Id@?$produce@Upromise_type@?$coroutine_traits@UIAsyncAction@Foundation@Windows@winrt@@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@experimental@std@@UIAsyncInfo@Foundation@Windows@winrt@@@impl@winrt@@UEAAHPEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":788268,"/size":1596,"@id":"AslpFileGetVersionBlock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":788336,"/size":1596,"@id":"AslpFileGetVersionBlock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":671368,"/size":20,"@id":"Feature_CompatPreallocatedVelocity55922076__private_IsEnabledFallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":779792,"/size":100,"@id":"RtlStringCchCopyA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":801038,"/size":12,"@id":"`ATL::CComObject<CDXGIAdapter>::CComObject<CDXGIAdapter>'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":812987,"/size":37,"@id":"`CDXGIOutput::CheckOverlaySupport'::`1'::catch$8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":820586,"/size":12,"@id":"`CSREffect::Execute'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":779860,"/size":100,"@id":"RtlStringCchCopyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":801262,"/size":12,"@id":"`ATL::CComObject<CDXGIAdapter>::CComObject<CDXGIAdapter>'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":813211,"/size":37,"@id":"`CDXGIOutput::CheckOverlaySupport'::`1'::catch$8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":820810,"/size":12,"@id":"`CSREffect::Execute'::`1'::dtor$0"}

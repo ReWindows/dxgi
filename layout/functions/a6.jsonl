@@ -8,4 +8,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":474756,"/size":264,"@id":"?message@hresult_error@winrt@@QEBA?AUhstring@2@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":462861,"/size":12,"@id":"RoOriginateLanguageException"}
 {"/cfg_edges":[],"/instructions":[],"/rva":436088,"/size":24,"@id":"__local_stdio_printf_options"}
-{"/cfg_edges":[],"/instructions":[],"/rva":817771,"/size":12,"@id":"`wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::ensure_current_apartment_variables'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":817995,"/size":12,"@id":"`wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::ensure_current_apartment_variables'::`1'::dtor$2"}

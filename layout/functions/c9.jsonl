@@ -14,5 +14,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":443280,"/size":480,"@id":"DetourFindFunction"}
 {"/cfg_edges":[],"/instructions":[],"/rva":670232,"/size":48,"@id":"Feature_CompatPreallocatedVelocity55922058__private_IsEnabledDeviceUsageNoInline"}
 {"/cfg_edges":[],"/instructions":[],"/rva":259620,"/size":168,"@id":"QueryCompositionSurfaceStatistics"}
-{"/cfg_edges":[],"/instructions":[],"/rva":814760,"/size":44,"@id":"`winrt::impl::produce<std::experimental::coroutine_traits<winrt::Windows::Foundation::IAsyncAction,wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *>::promise_type,winrt::Windows::Foundation::IAsyncAction>::GetResults'::`1'::catch$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":814984,"/size":44,"@id":"`winrt::impl::produce<std::experimental::coroutine_traits<winrt::Windows::Foundation::IAsyncAction,wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *>::promise_type,winrt::Windows::Foundation::IAsyncAction>::GetResults'::`1'::catch$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":368576,"/size":12,"@id":"wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''"}

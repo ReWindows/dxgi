@@ -9,7 +9,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":718880,"/size":160,"@id":"?UpdateHDRConvertCB@CHDRConverterDx11@@UEAAJ_NPEBUHDRConvertCb@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":557028,"/size":32,"@id":"?_FailFast_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":564924,"/size":260,"@id":"?query_interface_common@?$root_implements@Upromise_type@?$coroutine_traits@UIAsyncAction@Foundation@Windows@winrt@@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@experimental@std@@UIAsyncAction@Foundation@Windows@winrt@@UIAsyncInfo@678@@impl@winrt@@AEAAHAEBUguid@3@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":777816,"/size":44,"@id":"AslFileNotFound"}
+{"/cfg_edges":[],"/instructions":[],"/rva":777884,"/size":44,"@id":"AslFileNotFound"}
 {"/cfg_edges":[],"/instructions":[],"/rva":459012,"/size":18,"@id":"__imp_load_OpenPackageInfoByFullName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":804149,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$18"}
+{"/cfg_edges":[],"/instructions":[],"/rva":804373,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$18"}
 {"/cfg_edges":[],"/instructions":[],"/rva":246976,"/size":120,"@id":"wil_details_NtQueryWnfStateData"}

@@ -6,7 +6,8 @@
 {"/rva":393860,"/size":164,"/vaddr":6442844804,"@id":"??1CModule@@UEAA@XZ"}
 {"/rva":383516,"/size":20,"/vaddr":6442834460,"@id":"??1DetourInfo@CModule@@QEAA@XZ"}
 {"/rva":917168,"/size":0,"/vaddr":6443368112,"@id":"??_C@_0BN@IGBCHOAA@RtlStringCchCatW?5failed?5?$FL?$CFx?$FN@"}
-{"/rva":982472,"/size":0,"/vaddr":6443433416,"@id":"??_C@_0DJ@KBKBPDLO@AslpFileGetImageNtHeader?5failed@"}
+{"/rva":980424,"/size":0,"/vaddr":6443431368,"@id":"??_C@_0CO@FIGKDLHL@Found?5version?5block?5with?5invali@"}
+{"/rva":982496,"/size":0,"/vaddr":6443433440,"@id":"??_C@_0DJ@KBKBPDLO@AslpFileGetImageNtHeader?5failed@"}
 {"/rva":903912,"/size":0,"/vaddr":6443354856,"@id":"??_C@_0L@KENAKLPD@R8G8_UNORM@"}
 {"/rva":345552,"/size":12,"/vaddr":6442796496,"@id":"??_FAutoHRGN@@QEAAXXZ"}
 {"/rva":411168,"/size":248,"/vaddr":6442862112,"@id":"?AcquireBuffer@CDXGIIndirectSwapChain@@UEAAJPEAIPEAPEAUIDXGIResource@@@Z"}
@@ -30,6 +31,6 @@
 {"/rva":866576,"/size":0,"/vaddr":6443317520,"@id":"IDXGISwapChain_GetBuffer_Stop"}
 {"/rva":1147304,"/size":0,"/vaddr":6443598248,"@id":"__imp_D3DKMTSetProperties"}
 {"/rva":856904,"/size":0,"/vaddr":6443307848,"@id":"__imp___stdio_common_vsprintf_s"}
-{"/rva":984200,"/size":0,"/vaddr":6443435144,"@id":"__real@5f000000"}
+{"/rva":984360,"/size":0,"/vaddr":6443435304,"@id":"__real@5f000000"}
 {"/rva":885952,"/size":0,"/vaddr":6443336896,"@id":"__sz_ext_ms_win_ntuser_keyboard_l1_1_0_dll"}
-{"/rva":798228,"/size":12,"/vaddr":6443249172,"@id":"memchr"}
+{"/rva":798452,"/size":12,"/vaddr":6443249396,"@id":"memchr"}

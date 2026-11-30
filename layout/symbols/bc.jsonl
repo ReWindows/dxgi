@@ -8,7 +8,7 @@
 {"/rva":874384,"/size":0,"/vaddr":6443325328,"@id":"??_C@_0BC@HKOOPOLO@SdbpGetMappedData@"}
 {"/rva":903160,"/size":0,"/vaddr":6443354104,"@id":"??_C@_0BD@OGCAIKFP@R16G16B16A16_UNORM@"}
 {"/rva":910520,"/size":0,"/vaddr":6443361464,"@id":"??_C@_0BE@JIJEOMJI@Invalid?5buffer?5size@"}
-{"/rva":984040,"/size":0,"/vaddr":6443434984,"@id":"??_C@_0BG@BONEHGND@ViewFileOffset?3?5?$CFI64u@"}
+{"/rva":984160,"/size":0,"/vaddr":6443435104,"@id":"??_C@_0BG@BONEHGND@ViewFileOffset?3?5?$CFI64u@"}
 {"/rva":875928,"/size":0,"/vaddr":6443326872,"@id":"??_C@_0BI@OLBBIHPI@D3DKMTMarkDeviceAsError@"}
 {"/rva":877880,"/size":0,"/vaddr":6443328824,"@id":"??_C@_0BL@GHBLOGFP@D3DKMTOpenNtHandleFromName@"}
 {"/rva":882552,"/size":0,"/vaddr":6443333496,"@id":"??_C@_0BL@MMANKHCP@File?5mapping?5not?5a?5PE?5?$FL?$CFx?$FN@"}
@@ -28,11 +28,11 @@
 {"/rva":1104592,"/size":0,"/vaddr":6443555536,"@id":"Feature_CompatPreallocatedVelocity55922076__private_featureState"}
 {"/rva":870832,"/size":0,"/vaddr":6443321776,"@id":"IDXGIOutput_WaitForVBlank_Stop"}
 {"/rva":460587,"/size":0,"/vaddr":6442911531,"@id":"MultiByteToWideChar"}
-{"/rva":1061368,"/size":0,"/vaddr":6443512312,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_core_winrt_string_l1_1_0_dll"}
+{"/rva":1061560,"/size":0,"/vaddr":6443512504,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_core_winrt_string_l1_1_0_dll"}
 {"/rva":857568,"/size":0,"/vaddr":6443308512,"@id":"__imp_RtlFreeHeap"}
 {"/rva":856680,"/size":0,"/vaddr":6443307624,"@id":"__imp_iswspace"}
 {"/rva":455385,"/size":139,"/vaddr":6442906329,"@id":"__imp_load_LoadCursorA"}
 {"/rva":854720,"/size":0,"/vaddr":6443305664,"@id":"_load_config_used"}
-{"/procedure_size":16,"/rva":813130,"/size":16,"/vaddr":6443264074,"@id":"`CopySrcToStagingSurface'::`1'::dtor$4"}
-{"/rva":1067752,"/size":0,"/vaddr":6443518696,"@id":"api-ms-win-dx-d3dkmt-l1-1-7_NULL_THUNK_DATA_DLB"}
+{"/procedure_size":16,"/rva":813354,"/size":16,"/vaddr":6443264298,"@id":"`CopySrcToStagingSurface'::`1'::dtor$4"}
+{"/rva":1067944,"/size":0,"/vaddr":6443518888,"@id":"api-ms-win-dx-d3dkmt-l1-1-7_NULL_THUNK_DATA_DLB"}
 {"/rva":1147872,"/size":0,"/vaddr":6443598816,"@id":"ext-ms-win-ntuser-gui-l1-1-0_NULL_THUNK_DATA_DLA"}

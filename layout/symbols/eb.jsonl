@@ -4,7 +4,7 @@
 {"/rva":827688,"/size":0,"/vaddr":6443278632,"@id":"??_7?$CComObject@VCDXGIFactory@@@ATL@@6BIDXGIFactoryDWM2@@@"}
 {"/rva":838624,"/size":0,"/vaddr":6443289568,"@id":"??_7CDXGISwapChainApplicationClass@@6BIDXGISynchronizedSwapchain@@@"}
 {"/rva":905104,"/size":0,"/vaddr":6443356048,"@id":"??_C@_09GFJOJLAD@L16_UNORM@"}
-{"/rva":977600,"/size":0,"/vaddr":6443428544,"@id":"??_C@_0BH@EEDNJH@AslStringAnsiToUnicode@"}
+{"/rva":977664,"/size":0,"/vaddr":6443428608,"@id":"??_C@_0BH@EEDNJH@AslStringAnsiToUnicode@"}
 {"/rva":942856,"/size":0,"/vaddr":6443393800,"@id":"??_C@_0BK@HKNOIHOJ@LoadFromPath?5override?3?5?$CFs@"}
 {"/rva":908272,"/size":0,"/vaddr":6443359216,"@id":"??_C@_0BK@LOKNMOAO@DetourFindFunction?5failed@"}
 {"/rva":895168,"/size":0,"/vaddr":6443346112,"@id":"??_C@_0CA@FDPHJDKL@D3DKMTGetCachedHybridQueryValue@"}
@@ -22,7 +22,7 @@
 {"/rva":386816,"/size":16,"/vaddr":6442837760,"@id":"DXGID3D10RegisterLayers"}
 {"/rva":866072,"/size":0,"/vaddr":6443317016,"@id":"EventCreateAdapter"}
 {"/rva":670164,"/size":48,"/vaddr":6443121108,"@id":"Feature_CompatPreallocatedVelocity55922057__private_IsEnabledDeviceUsageNoInline"}
-{"/rva":1057520,"/size":0,"/vaddr":6443508464,"@id":"Feature_EnableIddCx111__descriptor"}
+{"/rva":1057656,"/size":0,"/vaddr":6443508600,"@id":"Feature_EnableIddCx111__descriptor"}
 {"/rva":368596,"/size":188,"/vaddr":6442819540,"@id":"McTemplateU0ptpppuq_EtwEventWriteTransfer"}
 {"/rva":462741,"/size":0,"/vaddr":6442913685,"@id":"SetErrorInfo"}
 {"/rva":879328,"/size":0,"/vaddr":6443330272,"@id":"_GUID_a8be2ac4_199f_4946_b331_79599fb98de7"}
@@ -30,5 +30,5 @@
 {"/rva":857672,"/size":0,"/vaddr":6443308616,"@id":"__imp_RtlCaptureContext"}
 {"/rva":856416,"/size":0,"/vaddr":6443307360,"@id":"__imp_WaitForThreadpoolWaitCallbacks"}
 {"/rva":867536,"/size":0,"/vaddr":6443318480,"@id":"__xmm@00000000000000000000000000000004"}
-{"/procedure_size":16,"/rva":819148,"/size":16,"/vaddr":6443270092,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$5"}
-{"/procedure_size":12,"/rva":820604,"/size":12,"/vaddr":6443271548,"@id":"`CSREffect::Initialize'::`1'::dtor$0"}
+{"/procedure_size":16,"/rva":819372,"/size":16,"/vaddr":6443270316,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$5"}
+{"/procedure_size":12,"/rva":820828,"/size":12,"/vaddr":6443271772,"@id":"`CSREffect::Initialize'::`1'::dtor$0"}

@@ -10,13 +10,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":390980,"/size":140,"@id":"?OnStateChange@EnabledStateManager@details@wil@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":433492,"/size":32,"@id":"?Return_GetLastError@in1diag3@details@wil@@YAJPEAXIPEBD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":322728,"/size":224,"@id":"?SetDWORDWatch@CRegistryWatcher@@QEAAJPEAUHKEY__@@PEBD1_NP6AX2KPEAX@Z3@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":785176,"/size":204,"@id":"AslpFileGetExportName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":785244,"/size":204,"@id":"AslpFileGetExportName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":671116,"/size":48,"@id":"Feature_CompatPreallocatedVelocity55922073__private_IsEnabledDeviceUsageNoInline"}
 {"/cfg_edges":[],"/instructions":[],"/rva":694892,"/size":452,"@id":"SdbpOpenCompressedDatabase"}
 {"/cfg_edges":[],"/instructions":[],"/rva":459652,"/size":139,"@id":"__imp_load_D3DKMTSetProcessDeviceRemovalSupport"}
 {"/cfg_edges":[],"/instructions":[],"/rva":458801,"/size":18,"@id":"__imp_load_QueryServiceConfigA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":803007,"/size":12,"@id":"`CD3D12Device::OpenFence'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":803762,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$5"}
-{"/cfg_edges":[],"/instructions":[],"/rva":805265,"/size":39,"@id":"`CDXGISwapChain::CreateFullscreenObjects'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":820460,"/size":30,"@id":"`CSREffectDx12::Initialize'::`1'::catch$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":809882,"/size":12,"@id":"``dynamic initializer for 'g_DetourCacheInfo'''::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":803231,"/size":12,"@id":"`CD3D12Device::OpenFence'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":803986,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":805489,"/size":39,"@id":"`CDXGISwapChain::CreateFullscreenObjects'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":820684,"/size":30,"@id":"`CSREffectDx12::Initialize'::`1'::catch$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":810106,"/size":12,"@id":"``dynamic initializer for 'g_DetourCacheInfo'''::`1'::dtor$0"}

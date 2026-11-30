@@ -11,7 +11,7 @@
 {"/rva":919392,"/size":0,"/vaddr":6443370336,"@id":"??_C@_0BH@LGBLGPBK@SdbpCheckAllAttributes@"}
 {"/rva":882008,"/size":0,"/vaddr":6443332952,"@id":"??_C@_0BH@MGNMNMGJ@D3DKMTAcquireSwapChain@"}
 {"/rva":919944,"/size":0,"/vaddr":6443370888,"@id":"??_C@_0CK@JGEEMAAL@Failed?5to?5subscribe?5to?5AutoHDR?5@"}
-{"/rva":979336,"/size":0,"/vaddr":6443430280,"@id":"??_C@_0DM@HKMIFELE@AslpImageFirstSection?5failed?5to@"}
+{"/rva":979528,"/size":0,"/vaddr":6443430472,"@id":"??_C@_0DM@HKMIFELE@AslpImageFirstSection?5failed?5to@"}
 {"/rva":908864,"/size":0,"/vaddr":6443359808,"@id":"??_C@_0EC@HLIFLNIJ@onecoreuap?2windows?2directx?2dxg?2@"}
 {"/rva":520496,"/size":64,"/vaddr":6442971440,"@id":"??_Gpromise_type@?$coroutine_traits@UIAsyncAction@Foundation@Windows@winrt@@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@experimental@std@@UEAAPEAXI@Z"}
 {"/rva":655952,"/size":16,"/vaddr":6443106896,"@id":"?AddRef@?$CUseCountedObject@VCD3D12Resource@@@@W7EAAKXZ"}
@@ -28,20 +28,20 @@
 {"/rva":598112,"/size":48,"/vaddr":6443049056,"@id":"?_Bump_erased@_Range_eraser@?$_Hash@V?$_Umap_traits@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@Vany@std@@V?$_Uhash_compare@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@U?$hash@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@std@@U?$equal_to@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@5@@5@V?$allocator@U?$pair@QEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@Vany@std@@@std@@@5@$0A@@std@@@std@@QEAAXXZ"}
 {"/rva":346248,"/size":120,"/vaddr":6442797192,"@id":"?_Cache@CComObjectRootBase@ATL@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z"}
 {"/rva":714712,"/size":432,"/vaddr":6443165656,"@id":"?erase@?$vector@_NV?$allocator@_N@std@@@std@@QEAA?AV?$_Vb_iterator@U?$_Wrap_alloc@V?$allocator@I@std@@@std@@@2@V?$_Vb_const_iterator@U?$_Wrap_alloc@V?$allocator@I@std@@@std@@@2@0@Z"}
-{"/rva":778904,"/size":344,"/vaddr":6443229848,"@id":"AslStringAnsiToUnicode"}
+{"/rva":778972,"/size":344,"/vaddr":6443229916,"@id":"AslStringAnsiToUnicode"}
 {"/rva":671504,"/size":20,"/vaddr":6443122448,"@id":"Feature_CompatPreallocatedVelocity55922078__private_IsEnabledFallback"}
 {"/rva":888056,"/size":0,"/vaddr":6443339000,"@id":"IDXGIOutput_SetDisplaySurface_Stop"}
 {"/rva":872704,"/size":0,"/vaddr":6443323648,"@id":"IDXGISwapChain_GetDesc_Stop"}
 {"/rva":272096,"/size":176,"/vaddr":6442723040,"@id":"SdbGetStringTagPtr"}
 {"/rva":667908,"/size":220,"/vaddr":6443118852,"@id":"SdbGuestTargetPlatformFlagsToRuntimePlatformFlags"}
-{"/rva":1069788,"/size":0,"/vaddr":6443520732,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-crt-private-l1-1-0"}
+{"/rva":1069980,"/size":0,"/vaddr":6443520924,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-crt-private-l1-1-0"}
 {"/rva":1147040,"/size":0,"/vaddr":6443597984,"@id":"__imp_CoDecrementMTAUsage"}
 {"/rva":857096,"/size":0,"/vaddr":6443308040,"@id":"__imp_PowerSettingUnregisterNotification"}
 {"/rva":1147888,"/size":0,"/vaddr":6443598832,"@id":"__imp_RegisterHotKey"}
 {"/rva":857552,"/size":0,"/vaddr":6443308496,"@id":"__imp_RtlAllocateHeap"}
 {"/rva":441552,"/size":0,"/vaddr":6442892496,"@id":"_o__wcsicmp"}
-{"/procedure_size":12,"/rva":798402,"/size":12,"/vaddr":6443249346,"@id":"`<lambda_d254e9632de685c8c421165889285038>::operator()'::`1'::dtor$0"}
-{"/procedure_size":16,"/rva":819082,"/size":16,"/vaddr":6443270026,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$2"}
+{"/procedure_size":12,"/rva":798626,"/size":12,"/vaddr":6443249570,"@id":"`<lambda_d254e9632de685c8c421165889285038>::operator()'::`1'::dtor$0"}
+{"/procedure_size":16,"/rva":819306,"/size":16,"/vaddr":6443270250,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$2"}
 {"/procedure_size":26,"/rva":359448,"/size":26,"/vaddr":6442810392,"@id":"`CDXGIAdapter::EnumOutputs2'::`2'::SAPIETWHelper::~SAPIETWHelper"}
 {"/procedure_size":25,"/rva":10464,"/size":25,"/vaddr":6442461408,"@id":"`dynamic initializer for 'wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::s_apartmentStorage''"}
-{"/rva":1067304,"/size":0,"/vaddr":6443518248,"@id":"ext-ms-win-ntuser-window-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":1067496,"/size":0,"/vaddr":6443518440,"@id":"ext-ms-win-ntuser-window-l1-1-0_NULL_THUNK_DATA_DLB"}

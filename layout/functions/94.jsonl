@@ -15,6 +15,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":764664,"/size":524,"@id":"AslEnvExpandStrings2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":766080,"/size":740,"@id":"AslpEnvResolveVars"}
 {"/cfg_edges":[],"/instructions":[],"/rva":324240,"/size":84,"@id":"CreateDXGIFactory2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":797852,"/size":136,"@id":"__GSHandlerCheck_EH4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":798072,"/size":136,"@id":"__GSHandlerCheck_EH4"}
 {"/cfg_edges":[],"/instructions":[],"/rva":435648,"/size":224,"@id":"__std_reverse_trivially_swappable_4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":814138,"/size":16,"@id":"`CLazyModule::DCompositionInfo::DCompositionInfo'::`1'::dtor$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":814362,"/size":16,"@id":"`CLazyModule::DCompositionInfo::DCompositionInfo'::`1'::dtor$4"}

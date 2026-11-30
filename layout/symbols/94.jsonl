@@ -22,20 +22,20 @@
 {"/rva":764664,"/size":524,"/vaddr":6443215608,"@id":"AslEnvExpandStrings2"}
 {"/rva":766080,"/size":740,"/vaddr":6443217024,"@id":"AslpEnvResolveVars"}
 {"/rva":324240,"/size":84,"/vaddr":6442775184,"@id":"CreateDXGIFactory2"}
-{"/rva":1058080,"/size":0,"/vaddr":6443509024,"@id":"Feature_CompatPreallocatedVelocity55922071__private_descriptor"}
+{"/rva":1058216,"/size":0,"/vaddr":6443509160,"@id":"Feature_CompatPreallocatedVelocity55922071__private_descriptor"}
 {"/rva":1104448,"/size":0,"/vaddr":6443555392,"@id":"HotPatchSpareGlobals"}
-{"/rva":1056352,"/size":0,"/vaddr":6443507296,"@id":"_CT??_R0?AUhresult_illegal_delegate_assignment@winrt@@@8??0hresult_illegal_delegate_assignment@winrt@@QEAA@AEBU01@@Z24"}
+{"/rva":1056488,"/size":0,"/vaddr":6443507432,"@id":"_CT??_R0?AUhresult_illegal_delegate_assignment@winrt@@@8??0hresult_illegal_delegate_assignment@winrt@@QEAA@AEBU01@@Z24"}
 {"/rva":895280,"/size":0,"/vaddr":6443346224,"@id":"_GUID_25297d5c_3ad4_4c9c_b5cf_e36a38512330"}
 {"/rva":865920,"/size":0,"/vaddr":6443316864,"@id":"_GUID_29038f61_3839_4626_91fd_086879011a05"}
 {"/rva":889032,"/size":0,"/vaddr":6443339976,"@id":"_GUID_2d75f35a_70a7_4395_ba2d_cef0b18399f9"}
 {"/rva":867136,"/size":0,"/vaddr":6443318080,"@id":"_GUID_7abb6563_02bc_47c4_8ef9_acc4795edbcf"}
-{"/rva":797852,"/size":136,"/vaddr":6443248796,"@id":"__GSHandlerCheck_EH4"}
+{"/rva":798072,"/size":136,"/vaddr":6443249016,"@id":"__GSHandlerCheck_EH4"}
 {"/rva":888760,"/size":0,"/vaddr":6443339704,"@id":"__ResolveDelayLoadedAPIFlags"}
 {"/rva":856504,"/size":0,"/vaddr":6443307448,"@id":"__imp_GetFileVersionInfoSizeW"}
 {"/rva":1148584,"/size":0,"/vaddr":6443599528,"@id":"__imp_MonitorFromWindow"}
 {"/rva":435648,"/size":224,"/vaddr":6442886592,"@id":"__std_reverse_trivially_swappable_4"}
-{"/procedure_size":12,"/rva":798420,"/size":12,"/vaddr":6443249364,"@id":"`CDXGISwapChain::CreateEffectsD3D12DeviceAndQueue'::`1'::dtor$1"}
-{"/procedure_size":16,"/rva":814138,"/size":16,"/vaddr":6443265082,"@id":"`CLazyModule::DCompositionInfo::DCompositionInfo'::`1'::dtor$4"}
+{"/procedure_size":12,"/rva":798644,"/size":12,"/vaddr":6443249588,"@id":"`CDXGISwapChain::CreateEffectsD3D12DeviceAndQueue'::`1'::dtor$1"}
+{"/procedure_size":16,"/rva":814362,"/size":16,"/vaddr":6443265306,"@id":"`CLazyModule::DCompositionInfo::DCompositionInfo'::`1'::dtor$4"}
 {"/rva":853976,"/size":0,"/vaddr":6443304920,"@id":"g_ustrRuntimePlatform"}
 {"/procedure_size":20,"/rva":722080,"/size":20,"/vaddr":6443173024,"@id":"wistd::__function::__func<<lambda_67ce6895419849e590f732c0a7bf86e7>,void __cdecl(void)>::__move"}
 {"/rva":856264,"/size":0,"/vaddr":6443307208,"@id":"api-ms-win-core-synch-l1-1-0_NULL_THUNK_DATA"}

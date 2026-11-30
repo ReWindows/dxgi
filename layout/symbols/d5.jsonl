@@ -6,7 +6,7 @@
 {"/rva":357676,"/size":108,"/vaddr":6442808620,"@id":"??1CETWEvent_IDXGISwapChain_ResizeBuffers@@QEAA@XZ"}
 {"/rva":839576,"/size":0,"/vaddr":6443290520,"@id":"??_7?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@6BIUseCounted2@@@"}
 {"/rva":890932,"/size":0,"/vaddr":6443341876,"@id":"??_C@_06HCAKHJJK@Height@"}
-{"/rva":975872,"/size":0,"/vaddr":6443426816,"@id":"??_C@_0BH@OPOBNJHD@AslDoesFileExistNtPath@"}
+{"/rva":975888,"/size":0,"/vaddr":6443426832,"@id":"??_C@_0BH@OPOBNJHD@AslDoesFileExistNtPath@"}
 {"/rva":893472,"/size":0,"/vaddr":6443344416,"@id":"??_C@_0BL@NAPBLCNA@PresentFx?4ForceComposeDx11@"}
 {"/rva":891304,"/size":0,"/vaddr":6443342248,"@id":"??_C@_0CD@LHLBBGDM@Failed?5to?5acquire?5mode?5change?5l@"}
 {"/rva":883584,"/size":0,"/vaddr":6443334528,"@id":"??_C@_0M@NIAMCPON@SymFromName@"}
@@ -34,5 +34,5 @@
 {"/rva":1147792,"/size":0,"/vaddr":6443598736,"@id":"__imp_SelectObject"}
 {"/rva":454969,"/size":139,"/vaddr":6442905913,"@id":"__imp_load_ReleaseDC"}
 {"/rva":887024,"/size":0,"/vaddr":6443337968,"@id":"__sz_api_ms_win_core_winrt_error_l1_1_1_dll"}
-{"/procedure_size":40,"/rva":803531,"/size":40,"/vaddr":6443254475,"@id":"`CD3D12Device::WaitForFence'::`1'::catch$1"}
-{"/procedure_size":19,"/rva":808383,"/size":19,"/vaddr":6443259327,"@id":"`CDXGISwapChain::HybridInfo::HybridInfo'::`1'::dtor$5"}
+{"/procedure_size":40,"/rva":803755,"/size":40,"/vaddr":6443254699,"@id":"`CD3D12Device::WaitForFence'::`1'::catch$1"}
+{"/procedure_size":19,"/rva":808607,"/size":19,"/vaddr":6443259551,"@id":"`CDXGISwapChain::HybridInfo::HybridInfo'::`1'::dtor$5"}

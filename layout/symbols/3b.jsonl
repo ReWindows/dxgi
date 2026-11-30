@@ -8,8 +8,8 @@
 {"/rva":894184,"/size":0,"/vaddr":6443345128,"@id":"??_C@_0BI@GJADNICI@Notification?5suppressed@"}
 {"/rva":881408,"/size":0,"/vaddr":6443332352,"@id":"??_C@_0BM@LKNCBHJM@D3D9_IdHot_Ctrl_SnapDesktop@"}
 {"/rva":867304,"/size":0,"/vaddr":6443318248,"@id":"??_C@_0DG@PMKMBJHP@GetContainedOutputHwnd?5failed?5t@"}
-{"/rva":974216,"/size":0,"/vaddr":6443425160,"@id":"??_C@_19BKJMDJK@?$AA?2?$AA?2?$AA?4?$AA?2@"}
-{"/rva":976256,"/size":0,"/vaddr":6443427200,"@id":"??_C@_1CA@FOECMPGO@?$AAV?$AAS?$AA_?$AAV?$AAE?$AAR?$AAS?$AAI?$AAO?$AAN?$AA_?$AAI?$AAN?$AAF?$AAO@"}
+{"/rva":974152,"/size":0,"/vaddr":6443425096,"@id":"??_C@_19BKJMDJK@?$AA?2?$AA?2?$AA?4?$AA?2@"}
+{"/rva":976272,"/size":0,"/vaddr":6443427216,"@id":"??_C@_1CA@FOECMPGO@?$AAV?$AAS?$AA_?$AAV?$AAE?$AAR?$AAS?$AAI?$AAO?$AAN?$AA_?$AAI?$AAN?$AAF?$AAO@"}
 {"/rva":156084,"/size":56,"/vaddr":6442607028,"@id":"?GetDesiredOwnership@CDXGISwapChain@@IEAA?AW4Ownership@CDXGIOutput@@XZ"}
 {"/rva":540768,"/size":44,"/vaddr":6442991712,"@id":"?GetWeakReference@?$weak_source@$00$00@impl@winrt@@UEAAHPEAPEAUIWeakReference@23@@Z"}
 {"/rva":230328,"/size":376,"/vaddr":6442681272,"@id":"?InitializeSwapChainCreationStateFullScreen@CDXGISwapChain@@QEAAJPEAUDXGI_SWAP_CHAIN_DESC_INTERNAL@@@Z"}
@@ -36,8 +36,8 @@
 {"/rva":1147632,"/size":0,"/vaddr":6443598576,"@id":"__imp_QueryFinalGPUPreferenceDecision"}
 {"/rva":456068,"/size":18,"/vaddr":6442907012,"@id":"__imp_load_CreateWindowExA"}
 {"/rva":887600,"/size":0,"/vaddr":6443338544,"@id":"__sz_ext_ms_win_dwmapidxgi_ext_l1_1_1_dll"}
-{"/procedure_size":30,"/rva":800820,"/size":30,"/vaddr":6443251764,"@id":"`ATL::CComObject<CDXGIAdapter>::CreateInstance'::`1'::catch$1"}
-{"/procedure_size":12,"/rva":806593,"/size":12,"/vaddr":6443257537,"@id":"`CDXGIFactory::CreateSwapChainValidate'::`1'::dtor$4"}
-{"/procedure_size":12,"/rva":800282,"/size":12,"/vaddr":6443251226,"@id":"`CDXGIFactory::SampleAdaptersWorker'::`1'::dtor$2"}
+{"/procedure_size":30,"/rva":801044,"/size":30,"/vaddr":6443251988,"@id":"`ATL::CComObject<CDXGIAdapter>::CreateInstance'::`1'::catch$1"}
+{"/procedure_size":12,"/rva":806817,"/size":12,"/vaddr":6443257761,"@id":"`CDXGIFactory::CreateSwapChainValidate'::`1'::dtor$4"}
+{"/procedure_size":12,"/rva":800506,"/size":12,"/vaddr":6443251450,"@id":"`CDXGIFactory::SampleAdaptersWorker'::`1'::dtor$2"}
 {"/procedure_size":232,"/rva":444208,"/size":232,"/vaddr":6442895152,"@id":"detour_alloc_region_from_hi"}
 {"/rva":857392,"/size":0,"/vaddr":6443308336,"@id":"msvcp_win_NULL_THUNK_DATA"}

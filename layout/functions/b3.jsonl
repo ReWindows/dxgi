@@ -14,7 +14,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":157896,"/size":224,"@id":"?ReleaseHybridFSSurfaces@CDXGISwapChain@@AEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":762080,"/size":1628,"@id":"?WriteResourceToDisk@@YAJPEAUID3D12Resource@@IIPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":319456,"/size":84,"@id":"?_Rrotate@?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBU_LUID@@_N@std@@@std@@@std@@QEAAXPEAU?$_Tree_node@U?$pair@$$CBU_LUID@@_N@std@@PEAX@2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":779292,"/size":152,"@id":"AslStringSearchA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":803043,"/size":47,"@id":"`CDXGISwapChain::CreateBuffers'::`1'::catch$5"}
-{"/cfg_edges":[],"/instructions":[],"/rva":810277,"/size":12,"@id":"`CLazyModule::ETWRundown'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":779360,"/size":152,"@id":"AslStringSearchA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":803267,"/size":47,"@id":"`CDXGISwapChain::CreateBuffers'::`1'::catch$5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":810501,"/size":12,"@id":"`CLazyModule::ETWRundown'::`1'::dtor$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":444688,"/size":632,"@id":"detour_alloc_trampoline"}

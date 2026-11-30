@@ -28,18 +28,18 @@
 {"/rva":559632,"/size":88,"/vaddr":6443010576,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_TestLoc03@@@details@wil@@QEAA_NW4ReportingKind@3@@Z"}
 {"/rva":629668,"/size":440,"/vaddr":6443080612,"@id":"?start@?$shared_data@$0A@$0A@$0A@@details@tip2@@AEAA?AU_GUID@@XZ"}
 {"/rva":566040,"/size":0,"/vaddr":6443016984,"@id":"?subtract_final_reference@?$root_implements@UApartmentObserver@?1??ensure_current_apartment_variables@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@QEAAPEAUapartment_variable_storage@345@XZ@UIApartmentShutdown@@@impl@winrt@@IEAAIXZ"}
-{"/rva":768684,"/size":1588,"/vaddr":6443219628,"@id":"AslPathWildcardFindFirst"}
-{"/rva":795784,"/size":416,"/vaddr":6443246728,"@id":"AslpFileLargeEnsureLargeFileMapping"}
-{"/rva":1058136,"/size":0,"/vaddr":6443509080,"@id":"Feature_CompatPreallocatedVelocity55922070__private_descriptor"}
+{"/rva":768752,"/size":1588,"/vaddr":6443219696,"@id":"AslPathWildcardFindFirst"}
+{"/rva":796004,"/size":416,"/vaddr":6443246948,"@id":"AslpFileLargeEnsureLargeFileMapping"}
+{"/rva":1058272,"/size":0,"/vaddr":6443509216,"@id":"Feature_CompatPreallocatedVelocity55922070__private_descriptor"}
 {"/rva":432000,"/size":328,"/vaddr":6442882944,"@id":"SdbGetMergeStubPath"}
 {"/rva":883096,"/size":0,"/vaddr":6443334040,"@id":"_GUID_affde9d1_1df7_4bb7_8a34_0f46251dab80"}
 {"/rva":857512,"/size":0,"/vaddr":6443308456,"@id":"__imp_EtwEventWriteTransfer"}
 {"/rva":1148520,"/size":0,"/vaddr":6443599464,"@id":"__imp_GetProcessDpiAwarenessInternal"}
 {"/rva":441552,"/size":12,"/vaddr":6442892496,"@id":"_wcsicmp"}
-{"/procedure_size":12,"/rva":812905,"/size":12,"/vaddr":6443263849,"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIFactory7>::SetPrivateDataHelper'::`1'::dtor$3"}
-{"/procedure_size":12,"/rva":798512,"/size":12,"/vaddr":6443249456,"@id":"`CDXGISwapChain::CreateProxyFlipHelper'::`1'::dtor$1"}
-{"/procedure_size":12,"/rva":814893,"/size":12,"/vaddr":6443265837,"@id":"`CModule::InitPresentEffectsPackageVersion'::`1'::dtor$0"}
-{"/procedure_size":30,"/rva":811804,"/size":30,"/vaddr":6443262748,"@id":"`CPaperWhiteBrightnessListener::RegisterCallback'::`1'::catch$19"}
-{"/procedure_size":12,"/rva":798638,"/size":12,"/vaddr":6443249582,"@id":"`CheckDxgiDebugDll'::`1'::dtor$0"}
-{"/procedure_size":19,"/rva":801202,"/size":19,"/vaddr":6443252146,"@id":"`SAdapterDesc::SAdapterDesc'::`1'::dtor$0#1"}
+{"/procedure_size":12,"/rva":813129,"/size":12,"/vaddr":6443264073,"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIFactory7>::SetPrivateDataHelper'::`1'::dtor$3"}
+{"/procedure_size":12,"/rva":798736,"/size":12,"/vaddr":6443249680,"@id":"`CDXGISwapChain::CreateProxyFlipHelper'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":815117,"/size":12,"/vaddr":6443266061,"@id":"`CModule::InitPresentEffectsPackageVersion'::`1'::dtor$0"}
+{"/procedure_size":30,"/rva":812028,"/size":30,"/vaddr":6443262972,"@id":"`CPaperWhiteBrightnessListener::RegisterCallback'::`1'::catch$19"}
+{"/procedure_size":12,"/rva":798862,"/size":12,"/vaddr":6443249806,"@id":"`CheckDxgiDebugDll'::`1'::dtor$0"}
+{"/procedure_size":19,"/rva":801426,"/size":19,"/vaddr":6443252370,"@id":"`SAdapterDesc::SAdapterDesc'::`1'::dtor$0#1"}
 {"/procedure_size":20,"/rva":722080,"/size":20,"/vaddr":6443173024,"@id":"wistd::__function::__func<<lambda_67ce6895419849e590f732c0a7bf86e7>,void __cdecl(void)>::__clone"}

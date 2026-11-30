@@ -13,11 +13,11 @@
 {"/rva":529872,"/size":312,"/vaddr":6442980816,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_AutoSR_Telemetry2606@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
 {"/rva":658752,"/size":128,"/vaddr":6443109696,"@id":"?GetDesc@CD3D12Device@@UEAAJPEAUIDXGIResource@@PEAUDXGI_SURFACE_DESC@@PEAI@Z"}
 {"/rva":842416,"/size":0,"/vaddr":6443293360,"@id":"?_entries@?1??_GetEntries@CDXGISwapChainApplicationClass@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B"}
-{"/rva":774748,"/size":244,"/vaddr":6443225692,"@id":"AslpPathWildcardFreeFindContext"}
+{"/rva":774816,"/size":244,"/vaddr":6443225760,"@id":"AslpPathWildcardFreeFindContext"}
 {"/rva":853928,"/size":0,"/vaddr":6443304872,"@id":"Feature_TestLoc03__private_requiresFeatures"}
 {"/rva":913552,"/size":0,"/vaddr":6443364496,"@id":"Feature_UxAccOptimization_logged_traits"}
 {"/rva":422008,"/size":652,"/vaddr":6442872952,"@id":"McTemplateU0pquuPR3ppqqqqtxPR3pxuuqtqqqqqd_EtwEventWriteTransfer"}
-{"/rva":1056448,"/size":0,"/vaddr":6443507392,"@id":"_CT??_R0?AUhresult_canceled@winrt@@@8??0hresult_canceled@winrt@@QEAA@AEBU01@@Z24"}
+{"/rva":1056584,"/size":0,"/vaddr":6443507528,"@id":"_CT??_R0?AUhresult_canceled@winrt@@@8??0hresult_canceled@winrt@@QEAA@AEBU01@@Z24"}
 {"/rva":867184,"/size":0,"/vaddr":6443318128,"@id":"_GUID_cbe8c719_71a3_40ed_a3ad_a05161dcb833"}
 {"/rva":857896,"/size":0,"/vaddr":6443308840,"@id":"__guard_xfg_check_icall_fptr"}
 {"/rva":1091520,"/size":0,"/vaddr":6443542464,"@id":"__hmod__ext_ms_mf_pal_l2_1_0_dll"}
@@ -25,5 +25,5 @@
 {"/rva":857584,"/size":0,"/vaddr":6443308528,"@id":"__imp_ZwOpenKey"}
 {"/rva":461730,"/size":18,"/vaddr":6442912674,"@id":"__imp_load_QueryFinalDynamicSwitchPreferenceDecision"}
 {"/rva":441454,"/size":0,"/vaddr":6442892398,"@id":"_execute_onexit_table"}
-{"/procedure_size":12,"/rva":804314,"/size":12,"/vaddr":6443255258,"@id":"`CDXGIFactory::MakeWindowAssociation'::`1'::dtor$0"}
-{"/procedure_size":40,"/rva":807149,"/size":40,"/vaddr":6443258093,"@id":"`CDXGIOutputDuplication::Initialize'::`1'::catch$29"}
+{"/procedure_size":12,"/rva":804538,"/size":12,"/vaddr":6443255482,"@id":"`CDXGIFactory::MakeWindowAssociation'::`1'::dtor$0"}
+{"/procedure_size":40,"/rva":807373,"/size":40,"/vaddr":6443258317,"@id":"`CDXGIOutputDuplication::Initialize'::`1'::catch$29"}

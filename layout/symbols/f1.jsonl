@@ -29,9 +29,9 @@
 {"/rva":441684,"/size":12,"/vaddr":6442892628,"@id":"__C_specific_handler_noexcept"}
 {"/rva":856920,"/size":0,"/vaddr":6443307864,"@id":"__imp__o___std_type_info_destroy_list"}
 {"/rva":884704,"/size":0,"/vaddr":6443335648,"@id":"__sz_ext_ms_win_rtcore_gdi_object_l1_1_0_dll"}
-{"/procedure_size":12,"/rva":801056,"/size":12,"/vaddr":6443252000,"@id":"`CDXGIBaseAdapter::CDXGIBaseAdapter'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":806302,"/size":12,"/vaddr":6443257246,"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIFactory7>::SetPrivateDataHelper'::`1'::dtor$1"}
-{"/procedure_size":16,"/rva":814248,"/size":16,"/vaddr":6443265192,"@id":"`CLazyModule::DCompositionInfo::DCompositionInfo'::`1'::dtor$9"}
-{"/procedure_size":12,"/rva":812969,"/size":12,"/vaddr":6443263913,"@id":"`CSourceBitsDIBSection::CSourceBitsDIBSection'::`1'::dtor$0"}
-{"/procedure_size":77,"/rva":811941,"/size":77,"/vaddr":6443262885,"@id":"`wil::details::ResultFromCaughtException_CppWinRt'::`1'::catch$1"}
+{"/procedure_size":12,"/rva":801280,"/size":12,"/vaddr":6443252224,"@id":"`CDXGIBaseAdapter::CDXGIBaseAdapter'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":806526,"/size":12,"/vaddr":6443257470,"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIFactory7>::SetPrivateDataHelper'::`1'::dtor$1"}
+{"/procedure_size":16,"/rva":814472,"/size":16,"/vaddr":6443265416,"@id":"`CLazyModule::DCompositionInfo::DCompositionInfo'::`1'::dtor$9"}
+{"/procedure_size":12,"/rva":813193,"/size":12,"/vaddr":6443264137,"@id":"`CSourceBitsDIBSection::CSourceBitsDIBSection'::`1'::dtor$0"}
+{"/procedure_size":77,"/rva":812165,"/size":77,"/vaddr":6443263109,"@id":"`wil::details::ResultFromCaughtException_CppWinRt'::`1'::catch$1"}
 {"/rva":1091760,"/size":0,"/vaddr":6443542704,"@id":"g_pfnResultFromCaughtException_CppWinRt"}

@@ -6,7 +6,7 @@
 {"/rva":917608,"/size":0,"/vaddr":6443368552,"@id":"??_C@_0BH@LKDDBBBN@SdbpGetPathMergeSource@"}
 {"/rva":912272,"/size":0,"/vaddr":6443363216,"@id":"??_C@_0CD@LALAIDGB@No?5device?5query?5callback?5specif@"}
 {"/rva":877064,"/size":0,"/vaddr":6443328008,"@id":"??_C@_0N@KAHODLNE@D3DKMTUnlock@"}
-{"/rva":973496,"/size":0,"/vaddr":6443424440,"@id":"??_C@_1BG@IBFJLDBC@?$AA?$CF?$AAs?$AAy?$AAs?$AAt?$AAe?$AAm?$AA3?$AA2?$AA?$CF@"}
+{"/rva":973368,"/size":0,"/vaddr":6443424312,"@id":"??_C@_1BG@IBFJLDBC@?$AA?$CF?$AAs?$AAy?$AAs?$AAt?$AAe?$AAm?$AA3?$AA2?$AA?$CF@"}
 {"/rva":868064,"/size":0,"/vaddr":6443319008,"@id":"??_C@_1DO@FGKBOGGE@?$AAI?$AAn?$AAt?$AAe?$AAr?$AAn?$AAa?$AAl?$AA?5?$AAD?$AAX?$AAG?$AAI?$AA?5?$AAC@"}
 {"/rva":577712,"/size":32,"/vaddr":6443028656,"@id":"?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WLA@EAAKXZ"}
 {"/rva":243812,"/size":136,"/vaddr":6442694756,"@id":"?EnsureSubscribedToUsageFlush@EnabledStateManager@details@wil@@QEAAXP6AXPEAX@Z@Z"}
@@ -30,7 +30,7 @@
 {"/rva":461169,"/size":18,"/vaddr":6442912113,"@id":"__imp_load_QueryUserSettings"}
 {"/rva":973184,"/size":0,"/vaddr":6443424128,"@id":"__pfnDefaultDliFailureHook2"}
 {"/rva":437120,"/size":36,"/vaddr":6442888064,"@id":"__security_check_cookie"}
-{"/procedure_size":36,"/rva":820896,"/size":36,"/vaddr":6443271840,"@id":"`std::vector<SREffectRenderPassDx12::SRVariantInfo,std::allocator<SREffectRenderPassDx12::SRVariantInfo> >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$0"}
-{"/procedure_size":47,"/rva":815924,"/size":47,"/vaddr":6443266868,"@id":"`winrt::to_hresult'::`1'::catch$13"}
+{"/procedure_size":36,"/rva":821120,"/size":36,"/vaddr":6443272064,"@id":"`std::vector<SREffectRenderPassDx12::SRVariantInfo,std::allocator<SREffectRenderPassDx12::SRVariantInfo> >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$0"}
+{"/procedure_size":47,"/rva":816148,"/size":47,"/vaddr":6443267092,"@id":"`winrt::to_hresult'::`1'::catch$13"}
 {"/rva":246256,"/size":304,"/vaddr":6442697200,"@id":"wil_RtlStagingConfig_QueryFeatureState"}
 {"/procedure_size":20,"/rva":703104,"/size":20,"/vaddr":6443154048,"@id":"wistd::__function::__func<<lambda_ef1c81ff75ce52b009c67057cfa1bddf>,void __cdecl(AUTOHDR_STRENGTH_WNF const &)>::__clone"}

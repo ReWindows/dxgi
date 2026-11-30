@@ -8,4 +8,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":565600,"/size":32,"@id":"?resume_apartment_callback@impl@winrt@@YAHPEAUcom_callback_args@12@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":389596,"/size":208,"@id":"SdbTagRefToTagID"}
 {"/cfg_edges":[],"/instructions":[],"/rva":681736,"/size":424,"@id":"SdbpMatchList"}
-{"/cfg_edges":[],"/instructions":[],"/rva":821011,"/size":12,"@id":"`SREffectRenderPassDx12::CDSRProvider::GetDSRDevice'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":821235,"/size":12,"@id":"`SREffectRenderPassDx12::CDSRProvider::GetDSRDevice'::`1'::dtor$0"}

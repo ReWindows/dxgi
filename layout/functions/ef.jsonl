@@ -6,6 +6,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":23536,"/size":240,"@id":"?RegisterOcclusionStatusEvent@CDXGIFactory@@UEAAJPEAXPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":245920,"/size":108,"@id":"?WilApiImpl_GetFeatureEnabledState@details@wil@@YA?AW4FEATURE_ENABLED_STATE@@IW4FEATURE_CHANGE_TIME@@PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":692528,"/size":164,"@id":"SdbpGetProcessHostGuestArchitectures"}
-{"/cfg_edges":[],"/instructions":[],"/rva":809271,"/size":12,"@id":"`CModule::CModule'::`1'::dtor$10"}
-{"/cfg_edges":[],"/instructions":[],"/rva":821083,"/size":30,"@id":"`CSREffectDx12::InitializeCommon'::`1'::catch$12"}
-{"/cfg_edges":[],"/instructions":[],"/rva":812204,"/size":71,"@id":"`wil::details::ResultFromCaughtException_CppWinRt'::`1'::catch$5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":809495,"/size":12,"@id":"`CModule::CModule'::`1'::dtor$10"}
+{"/cfg_edges":[],"/instructions":[],"/rva":821307,"/size":30,"@id":"`CSREffectDx12::InitializeCommon'::`1'::catch$12"}
+{"/cfg_edges":[],"/instructions":[],"/rva":812428,"/size":71,"@id":"`wil::details::ResultFromCaughtException_CppWinRt'::`1'::catch$5"}

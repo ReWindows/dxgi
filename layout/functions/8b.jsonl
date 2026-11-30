@@ -15,5 +15,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":694376,"/size":72,"@id":"SdbpCheckFromVersion"}
 {"/cfg_edges":[],"/instructions":[],"/rva":441310,"/size":12,"@id":"__std_exception_destroy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":441358,"/size":12,"@id":"__stdio_common_vswprintf"}
-{"/cfg_edges":[],"/instructions":[],"/rva":818741,"/size":59,"@id":"`CDXGIIndirectSwapChain::AddBuffer'::`1'::catch$6"}
-{"/cfg_edges":[],"/instructions":[],"/rva":807616,"/size":12,"@id":"`CDXGISwapChain::GetFrameStatisticsCore'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":818965,"/size":59,"@id":"`CDXGIIndirectSwapChain::AddBuffer'::`1'::catch$6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":807840,"/size":12,"@id":"`CDXGISwapChain::GetFrameStatisticsCore'::`1'::dtor$1"}

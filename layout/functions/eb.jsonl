@@ -11,5 +11,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":670164,"/size":48,"@id":"Feature_CompatPreallocatedVelocity55922057__private_IsEnabledDeviceUsageNoInline"}
 {"/cfg_edges":[],"/instructions":[],"/rva":368596,"/size":188,"@id":"McTemplateU0ptpppuq_EtwEventWriteTransfer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":462741,"/size":12,"@id":"SetErrorInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":819148,"/size":16,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$5"}
-{"/cfg_edges":[],"/instructions":[],"/rva":820604,"/size":12,"@id":"`CSREffect::Initialize'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":819372,"/size":16,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":820828,"/size":12,"@id":"`CSREffect::Initialize'::`1'::dtor$0"}

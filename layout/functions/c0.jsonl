@@ -8,5 +8,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":598068,"/size":44,"@id":"?_Alloc_sentinel_and_proxy@?$list@U?$pair@QEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@Vany@std@@@std@@V?$allocator@U?$pair@QEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@Vany@std@@@std@@@2@@std@@AEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":319044,"/size":328,"@id":"?_Insert_node@?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBU_LUID@@_N@std@@@std@@@std@@QEAAPEAU?$_Tree_node@U?$pair@$$CBU_LUID@@_N@std@@PEAX@2@U?$_Tree_id@PEAU?$_Tree_node@U?$pair@$$CBU_LUID@@_N@std@@PEAX@std@@@2@QEAU32@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":67152,"/size":128,"@id":"?resize@?$vector@UDISPLAYCONFIG_PATH_INFO@@V?$allocator@UDISPLAYCONFIG_PATH_INFO@@@std@@@std@@QEAAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":819765,"/size":30,"@id":"`CD3D12Device::OpenSharedResource1Extended'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":804972,"/size":12,"@id":"`CDXGISwapChain::ScenarioResizeTarget'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":766820,"/size":48,"@id":"Feature_261863737__private_IsEnabledDeviceUsageNoInline"}
+{"/cfg_edges":[],"/instructions":[],"/rva":819989,"/size":30,"@id":"`CD3D12Device::OpenSharedResource1Extended'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":805196,"/size":12,"@id":"`CDXGISwapChain::ScenarioResizeTarget'::`1'::dtor$2"}

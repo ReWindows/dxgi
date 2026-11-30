@@ -16,8 +16,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":559632,"/size":88,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_TestLoc03@@@details@wil@@QEAA_NW4ReportingKind@3@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":629668,"/size":440,"@id":"?start@?$shared_data@$0A@$0A@$0A@@details@tip2@@AEAA?AU_GUID@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":566040,"/size":40,"@id":"?subtract_final_reference@?$root_implements@UApartmentObserver@?1??ensure_current_apartment_variables@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@QEAAPEAUapartment_variable_storage@345@XZ@UIApartmentShutdown@@@impl@winrt@@IEAAIXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":768684,"/size":1588,"@id":"AslPathWildcardFindFirst"}
-{"/cfg_edges":[],"/instructions":[],"/rva":795784,"/size":416,"@id":"AslpFileLargeEnsureLargeFileMapping"}
+{"/cfg_edges":[],"/instructions":[],"/rva":768752,"/size":1588,"@id":"AslPathWildcardFindFirst"}
+{"/cfg_edges":[],"/instructions":[],"/rva":796004,"/size":416,"@id":"AslpFileLargeEnsureLargeFileMapping"}
 {"/cfg_edges":[],"/instructions":[],"/rva":432000,"/size":328,"@id":"SdbGetMergeStubPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":814893,"/size":12,"@id":"`CModule::InitPresentEffectsPackageVersion'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":801202,"/size":19,"@id":"`SAdapterDesc::SAdapterDesc'::`1'::dtor$0#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":815117,"/size":12,"@id":"`CModule::InitPresentEffectsPackageVersion'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":801426,"/size":19,"@id":"`SAdapterDesc::SAdapterDesc'::`1'::dtor$0#1"}

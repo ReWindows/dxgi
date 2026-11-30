@@ -12,17 +12,17 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":477820,"/size":60,"@id":"?WarpBeginSystemMemoryCreation@CDXGIOutputDuplication@@AEAAXPEAVIWarpPrivateAPI@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":474308,"/size":68,"@id":"?assign@shared_buffer@details@wil@@AEAAXPEAJ_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":628992,"/size":136,"@id":"?serialize@?$merged_data@U_tip_DxgiEffectsTipTest@DxgiTipTests@@U12@@details@tip2@@EEAAXAEAVoutput_archive@tson@@W4serialize_options@23@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":768248,"/size":368,"@id":"AslPathCombine"}
-{"/cfg_edges":[],"/instructions":[],"/rva":783224,"/size":468,"@id":"AslpFileGetClrVersion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":768316,"/size":368,"@id":"AslPathCombine"}
+{"/cfg_edges":[],"/instructions":[],"/rva":783292,"/size":468,"@id":"AslpFileGetClrVersion"}
 {"/cfg_edges":[],"/instructions":[],"/rva":102720,"/size":96,"@id":"McTemplateU0q_EtwEventWriteTransfer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":518524,"/size":28,"@id":"Microsoft::WRL::Details::MakeAllocator<Microsoft::WRL::Details::DelegateArgTraits<long (__cdecl Windows::Foundation::ITypedEventHandler_impl<Windows::Foundation::Internal::AggregateType<Windows::UI::Composition::Core::CompositorController *,Windows::UI::Composition::Core::ICompositorController *>,IInspectable *>::*)(Windows::UI::Composition::Core::ICompositorController *,IInspectable *)>::DelegateInvokeHelper<Microsoft::WRL::Implements<Microsoft::WRL::RuntimeClassFlags<2>,Windows::Foundation::ITypedEventHandler<Windows::UI::Composition::Core::CompositorController *,IInspectable *>,Microsoft::WRL::FtmBase>,<lambda_2fb88d9e1efb7a932300a94effb7b3bb> &,-1,Windows::UI::Composition::Core::ICompositorController *,IInspectable *> >::~MakeAllocator<Microsoft::WRL::Details::DelegateArgTraits<long (__cdecl Windows::Foundation::ITypedEventHandler_impl<Windows::Foundation::Internal::AggregateType<Windows::UI::Composition::Core::CompositorController *,Windows::UI::Composition::Core::ICompositorController *>,IInspectable *>::*)(Windows::UI::Composition::Core::ICompositorController *,IInspectable *)>::DelegateInvokeHelper<Microsoft::WRL::Implements<Microsoft::WRL::RuntimeClassFlags<2>,Windows::Foundation::ITypedEventHandler<Windows::UI::Composition::Core::CompositorController *,IInspectable *>,Microsoft::WRL::FtmBase>,<lambda_2fb88d9e1efb7a932300a94effb7b3bb> &,-1,Windows::UI::Composition::Core::ICompositorController *,IInspectable *> >"}
 {"/cfg_edges":[],"/instructions":[],"/rva":441286,"/size":12,"@id":"__C_specific_handler"}
 {"/cfg_edges":[],"/instructions":[],"/rva":456423,"/size":18,"@id":"__imp_load_GetClassNameA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":462843,"/size":18,"@id":"__imp_load_GetErrorInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":437372,"/size":64,"@id":"__scrt_acquire_startup_lock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":819195,"/size":19,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$7"}
-{"/cfg_edges":[],"/instructions":[],"/rva":819485,"/size":42,"@id":"`CD3D12Device::CreateSurfaceInternalExtended'::`1'::dtor$4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":802926,"/size":39,"@id":"`CDXGISwapChain::GetDirectFlipAddRefedOutput'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":801446,"/size":16,"@id":"`CLazyModule::CLazyModule'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":819419,"/size":19,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$7"}
+{"/cfg_edges":[],"/instructions":[],"/rva":819709,"/size":42,"@id":"`CD3D12Device::CreateSurfaceInternalExtended'::`1'::dtor$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":803150,"/size":39,"@id":"`CDXGISwapChain::GetDirectFlipAddRefedOutput'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":801670,"/size":16,"@id":"`CLazyModule::CLazyModule'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":370656,"/size":104,"@id":"`dynamic initializer for 'g_DetourCacheInfo''"}
-{"/cfg_edges":[],"/instructions":[],"/rva":816782,"/size":12,"@id":"`wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::apartment_variable_storage::apartment_variable_storage'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":817006,"/size":12,"@id":"`wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::apartment_variable_storage::apartment_variable_storage'::`1'::dtor$0"}
