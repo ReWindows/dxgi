@@ -1,17 +1,17 @@
-{"/rva":207328,"/size":267,"/vaddr":6442658272,"@id":"??0CDXGIOutputDuplication@@QEAA@XZ"}
-{"/rva":412064,"/size":0,"/vaddr":6442863008,"@id":"??_C@_0BN@ENIMLBKD@Now?5checking?5proxy?5window?$DP?$CB?$DP?$AA@"}
-{"/rva":412136,"/size":0,"/vaddr":6442863080,"@id":"??_C@_0O@BFJCFAAK@unknown?5error?$AA@"}
-{"/rva":417128,"/size":0,"/vaddr":6442868072,"@id":"??_C@_0O@NGMJCAIB@GetClientRect?$AA@"}
-{"/rva":134112,"/size":16,"/vaddr":6442585056,"@id":"?AddRef@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@WBA@EAAKXZ"}
-{"/rva":134224,"/size":16,"/vaddr":6442585168,"@id":"?AddRef@?$CMTUseCountedObject@VCDXGISwapChain@@@@WJI@EAAKXZ"}
-{"/rva":341776,"/size":208,"/vaddr":6442792720,"@id":"?GetSourceRect@CDXGISwapChain@@UEAAJPEAUtagRECT@@@Z"}
-{"/procedure_size":53,"/rva":17080,"/size":53,"/vaddr":6442468024,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,`CDXGISwapChain::CheckPresentDurationSupport'::`2'::SAPIETWHelper>::operator="}
-{"/procedure_size":27,"/rva":17140,"/size":27,"/vaddr":6442468084,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,Valid<2147942487>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,DXGIContractHrBase>::operator long"}
-{"/rva":434080,"/size":0,"/vaddr":6442885024,"@id":"IDXGIOutput_GetDisplaySurfaceData_Stop"}
-{"/rva":356008,"/size":128,"/vaddr":6442806952,"@id":"Template_ppD4"}
-{"/rva":411464,"/size":0,"/vaddr":6442862408,"@id":"_GUID_54ec77fa_1377_44e6_8c32_88fd5f44c84c"}
-{"/rva":500128,"/size":0,"/vaddr":6442951072,"@id":"_TI1?AV_com_error@@"}
-{"/procedure_size":102,"/rva":144748,"/size":102,"/vaddr":6442595692,"@id":"__DllMainCRTStartup$filt$7"}
+{"/rva":205584,"/size":267,"/vaddr":6442656528,"@id":"??0CDXGIOutputDuplication@@QEAA@XZ"}
+{"/rva":407944,"/size":0,"/vaddr":6442858888,"@id":"??_C@_0BN@ENIMLBKD@Now?5checking?5proxy?5window?$DP?$CB?$DP?$AA@"}
+{"/rva":408016,"/size":0,"/vaddr":6442858960,"@id":"??_C@_0O@BFJCFAAK@unknown?5error?$AA@"}
+{"/rva":413080,"/size":0,"/vaddr":6442864024,"@id":"??_C@_0O@NGMJCAIB@GetClientRect?$AA@"}
+{"/rva":132672,"/size":16,"/vaddr":6442583616,"@id":"?AddRef@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@WBA@EAAKXZ"}
+{"/rva":132784,"/size":16,"/vaddr":6442583728,"@id":"?AddRef@?$CMTUseCountedObject@VCDXGISwapChain@@@@WJI@EAAKXZ"}
+{"/rva":340128,"/size":208,"/vaddr":6442791072,"@id":"?GetSourceRect@CDXGISwapChain@@UEAAJPEAUtagRECT@@@Z"}
+{"/procedure_size":53,"/rva":12252,"/size":53,"/vaddr":6442463196,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,`CDXGISwapChain::CheckPresentDurationSupport'::`2'::SAPIETWHelper>::operator="}
+{"/procedure_size":27,"/rva":12312,"/size":27,"/vaddr":6442463256,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,Valid<2147942487>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,DXGIContractHrBase>::operator long"}
+{"/rva":430032,"/size":0,"/vaddr":6442880976,"@id":"IDXGIOutput_GetDisplaySurfaceData_Stop"}
+{"/rva":354248,"/size":128,"/vaddr":6442805192,"@id":"Template_ppD4"}
+{"/rva":405320,"/size":0,"/vaddr":6442856264,"@id":"_GUID_54ec77fa_1377_44e6_8c32_88fd5f44c84c"}
+{"/rva":496192,"/size":0,"/vaddr":6442947136,"@id":"_TI1?AV_com_error@@"}
+{"/procedure_size":102,"/rva":143307,"/size":102,"/vaddr":6442594251,"@id":"__DllMainCRTStartup$filt$7"}
 {"/rva":549304,"/size":0,"/vaddr":6443000248,"@id":"__imp_DestroyWindow"}
-{"/rva":128752,"/size":32,"/vaddr":6442579696,"@id":"__imp_load_SelectObject"}
-{"/procedure_size":32,"/rva":137078,"/size":32,"/vaddr":6442588022,"@id":"`std::_List_buy<std::pair<SGuid const ,CPrivateData>,std::allocator<std::pair<SGuid const ,CPrivateData> > >::_Buynode<std::pair<_GUID,CPrivateData> >'::`1'::catch$0"}
+{"/rva":127312,"/size":32,"/vaddr":6442578256,"@id":"__imp_load_SelectObject"}
+{"/procedure_size":32,"/rva":135778,"/size":32,"/vaddr":6442586722,"@id":"`std::_List_buy<std::pair<SGuid const ,CPrivateData>,std::allocator<std::pair<SGuid const ,CPrivateData> > >::_Buynode<std::pair<_GUID,CPrivateData> >'::`1'::catch$0"}

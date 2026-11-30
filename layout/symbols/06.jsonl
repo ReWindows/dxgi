@@ -1,16 +1,16 @@
-{"/rva":232144,"/size":0,"/vaddr":6442683088,"@id":"??$StretchScanline@$0FJ@$0BM@@@YAXPEAEII0II@Z"}
-{"/rva":397672,"/size":0,"/vaddr":6442848616,"@id":"??_7InterfaceAndModuleRef@@6B@"}
-{"/rva":406712,"/size":0,"/vaddr":6442857656,"@id":"??_C@_06FNAJFFKA@Hybrid?$AA@"}
-{"/rva":412648,"/size":0,"/vaddr":6442863592,"@id":"??_C@_0P@LNDJPBFK@address_in_use?$AA@"}
-{"/rva":294400,"/size":64,"/vaddr":6442745344,"@id":"??_G?$CUseCountedObject@V?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@UEAAPEAXI@Z"}
-{"/rva":134000,"/size":16,"/vaddr":6442584944,"@id":"?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WMA@EAAKXZ"}
-{"/rva":297672,"/size":218,"/vaddr":6442748616,"@id":"?CreateDisplaySwapChainInternal@CDXGIFactory@@QEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC_INTERNAL@@PEAVCDXGIOutput@@AEBU_GUID@@PEAPEAX@Z"}
-{"/rva":255836,"/size":196,"/vaddr":6442706780,"@id":"?FillModeDescFromRemoteDesktop@CDXGIOutput@@QEAAXPEAUDXGI_MODE_DESC1@@PEAW4DXGI_MODE_ROTATION@@@Z"}
-{"/rva":133472,"/size":32,"/vaddr":6442584416,"@id":"?GetDesc@CDXGIOutputDuplication@@UEAAXPEAUDXGI_OUTDUPL_DESC@@@Z"}
-{"/rva":433360,"/size":0,"/vaddr":6442884304,"@id":"IDXGISwapChain_GetMaximumFrameLatency_Stop"}
-{"/rva":129712,"/size":32,"/vaddr":6442580656,"@id":"__imp_load_CombineRgn"}
-{"/rva":444228,"/size":0,"/vaddr":6442895172,"@id":"__real@3ed55555"}
-{"/procedure_size":27,"/rva":371673,"/size":27,"/vaddr":6442822617,"@id":"`CDXGI2Factory::CreateDisplaySwapChain'::`1'::catch$1"}
-{"/procedure_size":46,"/rva":138234,"/size":46,"/vaddr":6442589178,"@id":"`CDXGIBaseAdapter::InstanceThunks'::`1'::catch$0"}
-{"/procedure_size":40,"/rva":256603,"/size":40,"/vaddr":6442707547,"@id":"`CDXGIOutput::FindClosestMatchingMode'::`1'::catch$0"}
-{"/procedure_size":12,"/rva":290489,"/size":12,"/vaddr":6442741433,"@id":"`CUseCountedObject<CD3D12ResourceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList> >::CUseCountedObject<CD3D12ResourceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList> >'::`1'::dtor$2"}
+{"/rva":229236,"/size":0,"/vaddr":6442680180,"@id":"??$StretchScanline@$0FJ@$0BM@@@YAXPEAEII0II@Z"}
+{"/rva":393560,"/size":0,"/vaddr":6442844504,"@id":"??_7InterfaceAndModuleRef@@6B@"}
+{"/rva":405608,"/size":0,"/vaddr":6442856552,"@id":"??_C@_06FNAJFFKA@Hybrid?$AA@"}
+{"/rva":408528,"/size":0,"/vaddr":6442859472,"@id":"??_C@_0P@LNDJPBFK@address_in_use?$AA@"}
+{"/rva":292928,"/size":64,"/vaddr":6442743872,"@id":"??_G?$CUseCountedObject@V?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@UEAAPEAXI@Z"}
+{"/rva":132560,"/size":16,"/vaddr":6442583504,"@id":"?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WMA@EAAKXZ"}
+{"/rva":296200,"/size":218,"/vaddr":6442747144,"@id":"?CreateDisplaySwapChainInternal@CDXGIFactory@@QEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC_INTERNAL@@PEAVCDXGIOutput@@AEBU_GUID@@PEAPEAX@Z"}
+{"/rva":253932,"/size":196,"/vaddr":6442704876,"@id":"?FillModeDescFromRemoteDesktop@CDXGIOutput@@QEAAXPEAUDXGI_MODE_DESC1@@PEAW4DXGI_MODE_ROTATION@@@Z"}
+{"/rva":132032,"/size":32,"/vaddr":6442582976,"@id":"?GetDesc@CDXGIOutputDuplication@@UEAAXPEAUDXGI_OUTDUPL_DESC@@@Z"}
+{"/rva":429312,"/size":0,"/vaddr":6442880256,"@id":"IDXGISwapChain_GetMaximumFrameLatency_Stop"}
+{"/rva":128272,"/size":32,"/vaddr":6442579216,"@id":"__imp_load_CombineRgn"}
+{"/rva":440116,"/size":0,"/vaddr":6442891060,"@id":"__real@3ed55555"}
+{"/procedure_size":27,"/rva":369929,"/size":27,"/vaddr":6442820873,"@id":"`CDXGI2Factory::CreateDisplaySwapChain'::`1'::catch$1"}
+{"/procedure_size":46,"/rva":136562,"/size":46,"/vaddr":6442587506,"@id":"`CDXGIBaseAdapter::InstanceThunks'::`1'::catch$0"}
+{"/procedure_size":40,"/rva":254699,"/size":40,"/vaddr":6442705643,"@id":"`CDXGIOutput::FindClosestMatchingMode'::`1'::catch$0"}
+{"/procedure_size":12,"/rva":289017,"/size":12,"/vaddr":6442739961,"@id":"`CUseCountedObject<CD3D12ResourceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList> >::CUseCountedObject<CD3D12ResourceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList> >'::`1'::dtor$2"}

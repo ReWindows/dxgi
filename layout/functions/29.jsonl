@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":292524,"/size":44,"@id":"??1CFinalReleaseSentinel@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":328256,"/size":506,"@id":"?AddAppCompatHighDPIAwareRegKey@@YAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":96368,"/size":307,"@id":"?DestroyBackBuffers@CDXGISwapChain@@IEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":346512,"/size":80,"@id":"?ReleaseLastIndirectBuffer@CDXGISwapChain@@AEAAJIPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":291052,"/size":44,"@id":"??1CFinalReleaseSentinel@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":326560,"/size":506,"@id":"?AddAppCompatHighDPIAwareRegKey@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":95344,"/size":307,"@id":"?DestroyBackBuffers@CDXGISwapChain@@IEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":344864,"/size":80,"@id":"?ReleaseLastIndirectBuffer@CDXGISwapChain@@AEAAJIPEAX@Z"}

@@ -1,24 +1,24 @@
-{"/rva":230280,"/size":260,"/vaddr":6442681224,"@id":"??$StretchScanline@$0FI@$0BI@@@YAXPEAEII0II@Z"}
-{"/rva":381968,"/size":0,"/vaddr":6442832912,"@id":"??_7?$CMTUseCountedObject@VCDXGISwapChain@@@@6BIDXGIDecodeSwapChain@@@"}
-{"/rva":436952,"/size":0,"/vaddr":6442887896,"@id":"??_C@_1CI@LPELOEIL@?$AAI?$AAn?$AAt?$AAe?$AAr?$AAn?$AAa?$AAl?$AA?5?$AAD?$AAX?$AAG?$AAI?$AA?5?$AAF?$AAe?$AAn?$AAc?$AAe?$AA?$AA@"}
-{"/rva":415936,"/size":0,"/vaddr":6442866880,"@id":"??_C@_1EA@MBNDIBGH@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAn?$AAt?$AAu?$AAs?$AAe?$AAr?$AA?9?$AAw?$AAi?$AAn?$AAd?$AAo?$AAw?$AA?9?$AAl?$AA1?$AA?9?$AA1?$AA?9?$AA4?$AA?$AA@"}
-{"/rva":244864,"/size":0,"/vaddr":6442695808,"@id":"??_E?$CComObject@VCDXGIOutputDuplication@@@ATL@@UEAAPEAXI@Z"}
-{"/rva":368476,"/size":220,"/vaddr":6442819420,"@id":"?LogCreateSwapChainDDAEvent@CDXGITelemetryHelper@@QEAAXPEBUDXGI_SWAP_CHAIN_DESC1@@PEAPEAUIDXGISwapChainDWM1@@J@Z"}
-{"/rva":320976,"/size":32,"/vaddr":6442771920,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":433488,"/size":0,"/vaddr":6442884432,"@id":"EventCheckMultiplaneOverlaySupportPlane"}
-{"/procedure_size":80,"/rva":16748,"/size":80,"/vaddr":6442467692,"@id":"HRESULTFromNTSTATUS"}
-{"/rva":444064,"/size":0,"/vaddr":6442895008,"@id":"_GUID_c3c9aa92_fcf0_4ac8_b351_99dd48e98eee"}
-{"/rva":500328,"/size":0,"/vaddr":6442951272,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_dwmapidxgi_ext_l1_1_0_dll"}
-{"/rva":402344,"/size":0,"/vaddr":6442853288,"@id":"__imp_RegCreateKeyExA"}
-{"/rva":500248,"/size":0,"/vaddr":6442951192,"@id":"__pobjMapEntryFirst"}
-{"/rva":415344,"/size":0,"/vaddr":6442866288,"@id":"__sz_ext_ms_win_rtcore_gdi_devcaps_l1_1_0_dll"}
-{"/rva":128784,"/size":128,"/vaddr":6442579728,"@id":"__tailMerge_ext_ms_win_gdi_dc_l1_2_0_dll"}
-{"/rva":127392,"/size":128,"/vaddr":6442578336,"@id":"__tailMerge_ext_ms_win_ntuser_rectangle_ext_l1_1_0_dll"}
-{"/procedure_size":12,"/rva":370321,"/size":12,"/vaddr":6442821265,"@id":"`ATL::CComObject<CDXGI2Enumeration>::~CComObject<CDXGI2Enumeration>'::`1'::dtor$0"}
-{"/procedure_size":27,"/rva":139490,"/size":27,"/vaddr":6442590434,"@id":"`CDXGIFactory::FinalConstruct'::`1'::catch$0"}
-{"/procedure_size":48,"/rva":316784,"/size":48,"/vaddr":6442767728,"@id":"`CDXGIFactory::OnAltEnter'::`1'::catch$0"}
-{"/procedure_size":12,"/rva":137951,"/size":12,"/vaddr":6442588895,"@id":"`CDestructionNotifier::Destroy'::`1'::dtor$0"}
-{"/procedure_size":16,"/rva":138510,"/size":16,"/vaddr":6442589454,"@id":"`CDriverBlockList::CDriverBlockList'::`1'::dtor$1"}
-{"/procedure_size":12,"/rva":281601,"/size":12,"/vaddr":6442732545,"@id":"`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$3"}
-{"/procedure_size":12,"/rva":299243,"/size":12,"/vaddr":6442750187,"@id":"`TComObject<CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList> >::CreateInstance'::`1'::dtor$0"}
-{"/procedure_size":61,"/rva":20088,"/size":61,"/vaddr":6442471032,"@id":"std::list<CDXGIOutput * __ptr64,std::allocator<CDXGIOutput * __ptr64> >::~list<CDXGIOutput * __ptr64,std::allocator<CDXGIOutput * __ptr64> >"}
+{"/rva":227372,"/size":260,"/vaddr":6442678316,"@id":"??$StretchScanline@$0FI@$0BI@@@YAXPEAEII0II@Z"}
+{"/rva":377808,"/size":0,"/vaddr":6442828752,"@id":"??_7?$CMTUseCountedObject@VCDXGISwapChain@@@@6BIDXGIDecodeSwapChain@@@"}
+{"/rva":432888,"/size":0,"/vaddr":6442883832,"@id":"??_C@_1CI@LPELOEIL@?$AAI?$AAn?$AAt?$AAe?$AAr?$AAn?$AAa?$AAl?$AA?5?$AAD?$AAX?$AAG?$AAI?$AA?5?$AAF?$AAe?$AAn?$AAc?$AAe?$AA?$AA@"}
+{"/rva":411824,"/size":0,"/vaddr":6442862768,"@id":"??_C@_1EA@MBNDIBGH@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAn?$AAt?$AAu?$AAs?$AAe?$AAr?$AA?9?$AAw?$AAi?$AAn?$AAd?$AAo?$AAw?$AA?9?$AAl?$AA1?$AA?9?$AA1?$AA?9?$AA4?$AA?$AA@"}
+{"/rva":242960,"/size":0,"/vaddr":6442693904,"@id":"??_E?$CComObject@VCDXGIOutputDuplication@@@ATL@@UEAAPEAXI@Z"}
+{"/rva":366732,"/size":220,"/vaddr":6442817676,"@id":"?LogCreateSwapChainDDAEvent@CDXGITelemetryHelper@@QEAAXPEBUDXGI_SWAP_CHAIN_DESC1@@PEAPEAUIDXGISwapChainDWM1@@J@Z"}
+{"/rva":319328,"/size":32,"/vaddr":6442770272,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":429440,"/size":0,"/vaddr":6442880384,"@id":"EventCheckMultiplaneOverlaySupportPlane"}
+{"/procedure_size":80,"/rva":11884,"/size":80,"/vaddr":6442462828,"@id":"HRESULTFromNTSTATUS"}
+{"/rva":439952,"/size":0,"/vaddr":6442890896,"@id":"_GUID_c3c9aa92_fcf0_4ac8_b351_99dd48e98eee"}
+{"/rva":496392,"/size":0,"/vaddr":6442947336,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_dwmapidxgi_ext_l1_1_0_dll"}
+{"/rva":398232,"/size":0,"/vaddr":6442849176,"@id":"__imp_RegCreateKeyExA"}
+{"/rva":496312,"/size":0,"/vaddr":6442947256,"@id":"__pobjMapEntryFirst"}
+{"/rva":411232,"/size":0,"/vaddr":6442862176,"@id":"__sz_ext_ms_win_rtcore_gdi_devcaps_l1_1_0_dll"}
+{"/rva":127344,"/size":128,"/vaddr":6442578288,"@id":"__tailMerge_ext_ms_win_gdi_dc_l1_2_0_dll"}
+{"/rva":125952,"/size":128,"/vaddr":6442576896,"@id":"__tailMerge_ext_ms_win_ntuser_rectangle_ext_l1_1_0_dll"}
+{"/procedure_size":12,"/rva":368577,"/size":12,"/vaddr":6442819521,"@id":"`ATL::CComObject<CDXGI2Enumeration>::~CComObject<CDXGI2Enumeration>'::`1'::dtor$0"}
+{"/procedure_size":27,"/rva":138009,"/size":27,"/vaddr":6442588953,"@id":"`CDXGIFactory::FinalConstruct'::`1'::catch$0"}
+{"/procedure_size":48,"/rva":315136,"/size":48,"/vaddr":6442766080,"@id":"`CDXGIFactory::OnAltEnter'::`1'::catch$0"}
+{"/procedure_size":12,"/rva":136790,"/size":12,"/vaddr":6442587734,"@id":"`CDestructionNotifier::Destroy'::`1'::dtor$0"}
+{"/procedure_size":16,"/rva":135322,"/size":16,"/vaddr":6442586266,"@id":"`CDriverBlockList::CDriverBlockList'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":280125,"/size":12,"/vaddr":6442731069,"@id":"`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$3"}
+{"/procedure_size":12,"/rva":297771,"/size":12,"/vaddr":6442748715,"@id":"`TComObject<CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList> >::CreateInstance'::`1'::dtor$0"}
+{"/procedure_size":61,"/rva":20960,"/size":61,"/vaddr":6442471904,"@id":"std::list<CDXGIOutput * __ptr64,std::allocator<CDXGIOutput * __ptr64> >::~list<CDXGIOutput * __ptr64,std::allocator<CDXGIOutput * __ptr64> >"}

@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":226536,"/size":176,"@id":"??$StretchScanline@$0BI@$0FF@@@YAXPEAEII0II@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":227240,"/size":148,"@id":"??$StretchScanline@$0BM@$09@@YAXPEAEII0II@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29728,"/size":56,"@id":"??_E?$CComObject@VCDXGIFactory@@@ATL@@UEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":294592,"/size":48,"@id":"?AcquireResource@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAXPEAUIDXGIResource@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":8736,"/size":290,"@id":"?CheckOverlayColorSpaceSupport@CDXGIOutput@@UEAAJW4DXGI_FORMAT@@W4DXGI_COLOR_SPACE_TYPE@@PEAUIUnknown@@PEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":302624,"/size":416,"@id":"?CreateSwapChainForCoreWindow@CDXGIFactory@@UEAAJPEAUIUnknown@@0PEBUDXGI_SWAP_CHAIN_DESC1@@PEAUIDXGIOutput@@PEAPEAUIDXGISwapChain1@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":311648,"/size":144,"@id":"?GetFlipExSemaphoreHandle@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAPEAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":134704,"/size":16,"@id":"?GetPrivateData@?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@W7EAAJAEBU_GUID@@PEAIPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":219264,"/size":48,"@id":"?MismatchedVendorLda@CDXGIBaseAdapter@@UEAA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":267564,"/size":132,"@id":"?Pack@R8G8B8A8_UINT@@QEAAXIIII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38108,"/size":120,"@id":"?insert@?$list@UNotificationRecord@NotificationRegistry@@V?$allocator@UNotificationRecord@NotificationRegistry@@@std@@@std@@QEAA?AV?$_List_iterator@V?$_List_val@U?$_List_simple_types@UNotificationRecord@NotificationRegistry@@@std@@@std@@@2@V?$_List_const_iterator@V?$_List_val@U?$_List_simple_types@UNotificationRecord@NotificationRegistry@@@std@@@std@@@2@AEBUNotificationRecord@NotificationRegistry@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":138750,"/size":23,"@id":"`std::vector<SOutputDesc,std::allocator<SOutputDesc> >::_Insert_n'::`1'::catch$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":224688,"/size":176,"@id":"??$StretchScanline@$0BI@$0FF@@@YAXPEAEII0II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":225392,"/size":148,"@id":"??$StretchScanline@$0BM@$09@@YAXPEAEII0II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31504,"/size":56,"@id":"??_E?$CComObject@VCDXGIFactory@@@ATL@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":293120,"/size":48,"@id":"?AcquireResource@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAXPEAUIDXGIResource@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18432,"/size":290,"@id":"?CheckOverlayColorSpaceSupport@CDXGIOutput@@UEAAJW4DXGI_FORMAT@@W4DXGI_COLOR_SPACE_TYPE@@PEAUIUnknown@@PEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":301152,"/size":416,"@id":"?CreateSwapChainForCoreWindow@CDXGIFactory@@UEAAJPEAUIUnknown@@0PEBUDXGI_SWAP_CHAIN_DESC1@@PEAUIDXGIOutput@@PEAPEAUIDXGISwapChain1@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":310256,"/size":144,"@id":"?GetFlipExSemaphoreHandle@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAPEAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133264,"/size":16,"@id":"?GetPrivateData@?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@W7EAAJAEBU_GUID@@PEAIPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":217408,"/size":48,"@id":"?MismatchedVendorLda@CDXGIBaseAdapter@@UEAA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":265916,"/size":132,"@id":"?Pack@R8G8B8A8_UINT@@QEAAXIIII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34776,"/size":120,"@id":"?insert@?$list@UNotificationRecord@NotificationRegistry@@V?$allocator@UNotificationRecord@NotificationRegistry@@@std@@@std@@QEAA?AV?$_List_iterator@V?$_List_val@U?$_List_simple_types@UNotificationRecord@NotificationRegistry@@@std@@@std@@@2@V?$_List_const_iterator@V?$_List_val@U?$_List_simple_types@UNotificationRecord@NotificationRegistry@@@std@@@std@@@2@AEBUNotificationRecord@NotificationRegistry@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":137269,"/size":23,"@id":"`std::vector<SOutputDesc,std::allocator<SOutputDesc> >::_Insert_n'::`1'::catch$1"}

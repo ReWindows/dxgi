@@ -1,15 +1,15 @@
-{"/rva":232144,"/size":156,"/vaddr":6442683088,"@id":"??$StretchScanline@$0FJ@$0BN@@@YAXPEAEII0II@Z"}
-{"/rva":117376,"/size":0,"/vaddr":6442568320,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAB@@@VNoOp@@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@@@USAPIETWHelper@?1??SetMaximumFrameLatency@CDXGISwapChain@@UEAAJI@Z@@@QEAAJXZ"}
-{"/rva":408856,"/size":0,"/vaddr":6442859800,"@id":"??_C@_0BI@NEPPDKDM@D3DKMTCreateAllocation2?$AA@"}
-{"/rva":438936,"/size":0,"/vaddr":6442889880,"@id":"??_C@_0CL@PMMBPIOK@D3DKMTQueryVidPnExclusiveOwnersh@"}
-{"/rva":441736,"/size":0,"/vaddr":6442892680,"@id":"??_C@_0N@CNECHDLM@B5G6R5_UNORM?$AA@"}
-{"/rva":354120,"/size":328,"/vaddr":6442805064,"@id":"?SynchronizeCurrentDisplayProperties@CDXGISwapChain@@IEAAXXZ"}
-{"/rva":37908,"/size":0,"/vaddr":6442488852,"@id":"?_Buynode0@?$_List_alloc@$0A@U?$_List_base_types@PEAVCDXGIAdapter@@V?$allocator@PEAVCDXGIAdapter@@@std@@@std@@@std@@QEAAPEAU?$_List_node@PEAVCDXGIAdapter@@PEAX@2@PEAU32@0@Z"}
-{"/rva":518472,"/size":0,"/vaddr":6442969416,"@id":"__hmod__ext_ms_win_ntuser_windowclass_l1_1_1_dll"}
-{"/rva":402184,"/size":0,"/vaddr":6442853128,"@id":"__imp_GetCurrentProcessId"}
-{"/procedure_size":12,"/rva":137681,"/size":12,"/vaddr":6442588625,"@id":"`ATL::CComObject<CDXGIAdapter>::CComObject<CDXGIAdapter>'::`1'::dtor$1"}
-{"/procedure_size":12,"/rva":333903,"/size":12,"/vaddr":6442784847,"@id":"`CDXGISwapChain::CreateHybridFSSurfaces'::`1'::dtor$3"}
-{"/procedure_size":16,"/rva":141954,"/size":16,"/vaddr":6442592898,"@id":"`CDXGISwapChain::ObjectLock::ObjectLock'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":203155,"/size":12,"/vaddr":6442654099,"@id":"`CDXGISwapChain::PresentFullscreenFlip'::`1'::dtor$0"}
-{"/procedure_size":31,"/rva":299061,"/size":31,"/vaddr":6442750005,"@id":"`CUseCountedObject<CD3D12ResourceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList> >::CreateInstance'::`1'::dtor$2"}
-{"/procedure_size":12,"/rva":136922,"/size":12,"/vaddr":6442587866,"@id":"`CreateDXGIFactoryActualImpl2'::`1'::dtor$1"}
+{"/rva":229236,"/size":156,"/vaddr":6442680180,"@id":"??$StretchScanline@$0FJ@$0BN@@@YAXPEAEII0II@Z"}
+{"/rva":12068,"/size":0,"/vaddr":6442463012,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAB@@@VNoOp@@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@@@USAPIETWHelper@?1??SetMaximumFrameLatency@CDXGISwapChain@@UEAAJI@Z@@@QEAAJXZ"}
+{"/rva":403432,"/size":0,"/vaddr":6442854376,"@id":"??_C@_0BI@NEPPDKDM@D3DKMTCreateAllocation2?$AA@"}
+{"/rva":434872,"/size":0,"/vaddr":6442885816,"@id":"??_C@_0CL@PMMBPIOK@D3DKMTQueryVidPnExclusiveOwnersh@"}
+{"/rva":437624,"/size":0,"/vaddr":6442888568,"@id":"??_C@_0N@CNECHDLM@B5G6R5_UNORM?$AA@"}
+{"/rva":352360,"/size":328,"/vaddr":6442803304,"@id":"?SynchronizeCurrentDisplayProperties@CDXGISwapChain@@IEAAXXZ"}
+{"/rva":21088,"/size":0,"/vaddr":6442472032,"@id":"?_Buynode0@?$_List_alloc@$0A@U?$_List_base_types@PEAVCDXGIAdapter@@V?$allocator@PEAVCDXGIAdapter@@@std@@@std@@@std@@QEAAPEAU?$_List_node@PEAVCDXGIAdapter@@PEAX@2@PEAU32@0@Z"}
+{"/rva":514376,"/size":0,"/vaddr":6442965320,"@id":"__hmod__ext_ms_win_ntuser_windowclass_l1_1_1_dll"}
+{"/rva":398072,"/size":0,"/vaddr":6442849016,"@id":"__imp_GetCurrentProcessId"}
+{"/procedure_size":12,"/rva":136249,"/size":12,"/vaddr":6442587193,"@id":"`ATL::CComObject<CDXGIAdapter>::CComObject<CDXGIAdapter>'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":332255,"/size":12,"/vaddr":6442783199,"@id":"`CDXGISwapChain::CreateHybridFSSurfaces'::`1'::dtor$3"}
+{"/procedure_size":16,"/rva":140466,"/size":16,"/vaddr":6442591410,"@id":"`CDXGISwapChain::ObjectLock::ObjectLock'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":201759,"/size":12,"/vaddr":6442652703,"@id":"`CDXGISwapChain::PresentFullscreenFlip'::`1'::dtor$0"}
+{"/procedure_size":31,"/rva":297589,"/size":31,"/vaddr":6442748533,"@id":"`CUseCountedObject<CD3D12ResourceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList> >::CreateInstance'::`1'::dtor$2"}
+{"/procedure_size":12,"/rva":135622,"/size":12,"/vaddr":6442586566,"@id":"`CreateDXGIFactoryActualImpl2'::`1'::dtor$1"}

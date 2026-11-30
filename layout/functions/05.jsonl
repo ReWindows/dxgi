@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":275920,"/size":192,"@id":"??_ECModule@@UEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":90380,"/size":4768,"@id":"?CreateBuffers@CDXGISwapChain@@IEAAXPEAVCDXGIOutput@@PEBIPEBQEAUIUnknown@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":331956,"/size":1878,"@id":"?CreateHybridFSSurfaces@CDXGISwapChain@@AEAAJIIAEAUBACK_BUFFER_DESC@@AEAVCDDI_PRIMARY_DESC@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":316188,"/size":572,"@id":"?OnAltEnter@CDXGIFactory@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":321040,"/size":64,"@id":"?QueryInterface@InterfaceAndModuleRef@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":324692,"/size":885,"@id":"?_Insert_n@?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@IEAA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@USAdapterDesc@@@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@USAdapterDesc@@@std@@@std@@@2@_KAEBUSAdapterDesc@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":271904,"/size":184,"@id":"?make@float16@@SA?AV1@PEBM@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":284760,"/size":24,"@id":"DllMain"}
-{"/cfg_edges":[],"/instructions":[],"/rva":137829,"/size":16,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIAdapter3>::SetPrivateDataHelper'::`1'::dtor$7"}
-{"/cfg_edges":[],"/instructions":[],"/rva":142974,"/size":52,"@id":"`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::catch$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":137985,"/size":16,"@id":"`CDestructionNotifier::~CDestructionNotifier'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":238880,"/size":23,"@id":"`std::_Uninit_move<CDXGIEnumeratedMode * __ptr64,CDXGIEnumeratedMode * __ptr64,std::allocator<CDXGIEnumeratedMode>,CDXGIEnumeratedMode>'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":274320,"/size":192,"@id":"??_ECModule@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":89356,"/size":4768,"@id":"?CreateBuffers@CDXGISwapChain@@IEAAXPEAVCDXGIOutput@@PEBIPEBQEAUIUnknown@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":330308,"/size":1878,"@id":"?CreateHybridFSSurfaces@CDXGISwapChain@@AEAAJIIAEAUBACK_BUFFER_DESC@@AEAVCDDI_PRIMARY_DESC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":314540,"/size":572,"@id":"?OnAltEnter@CDXGIFactory@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":319392,"/size":64,"@id":"?QueryInterface@InterfaceAndModuleRef@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":322996,"/size":885,"@id":"?_Insert_n@?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@IEAA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@USAdapterDesc@@@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@USAdapterDesc@@@std@@@std@@@2@_KAEBUSAdapterDesc@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":270304,"/size":184,"@id":"?make@float16@@SA?AV1@PEBM@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":283288,"/size":24,"@id":"DllMain"}
+{"/cfg_edges":[],"/instructions":[],"/rva":136668,"/size":16,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIAdapter3>::SetPrivateDataHelper'::`1'::dtor$7"}
+{"/cfg_edges":[],"/instructions":[],"/rva":141583,"/size":52,"@id":"`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::catch$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":136824,"/size":16,"@id":"`CDestructionNotifier::~CDestructionNotifier'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":237040,"/size":23,"@id":"`std::_Uninit_move<CDXGIEnumeratedMode * __ptr64,CDXGIEnumeratedMode * __ptr64,std::allocator<CDXGIEnumeratedMode>,CDXGIEnumeratedMode>'::`1'::catch$0"}

@@ -1,19 +1,19 @@
-{"/rva":224640,"/size":0,"/vaddr":6442675584,"@id":"??$Sample@$0FH@@@YAXPEAEPEAM@Z"}
-{"/rva":290660,"/size":220,"/vaddr":6442741604,"@id":"??0CD3DX11ON12_RESOURCE_DESC_FROM11@@QEAA@AEBUD3D11_TEXTURE2D_DESC@@@Z"}
-{"/rva":100472,"/size":320,"/vaddr":6442551416,"@id":"??1HybridInfo@CDXGISwapChain@@QEAA@XZ"}
-{"/rva":441344,"/size":0,"/vaddr":6442892288,"@id":"??_C@_0M@FJOOIDFJ@R8_TYPELESS?$AA@"}
-{"/rva":276524,"/size":190,"/vaddr":6442727468,"@id":"?CheckDxgiDebugDll@@YAXXZ"}
-{"/rva":39952,"/size":0,"/vaddr":6442490896,"@id":"?CheckInterfaceSupport@CDXGIAdapter@@UEAAJAEBU_GUID@@PEAT_LARGE_INTEGER@@@Z"}
-{"/rva":434192,"/size":0,"/vaddr":6442885136,"@id":"IDXGIOutput_SetGammaControl_Stop"}
-{"/rva":500648,"/size":0,"/vaddr":6442951592,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_rtcore_gdi_rgn_l1_1_0_dll"}
-{"/procedure_size":84,"/rva":144469,"/size":84,"/vaddr":6442595413,"@id":"__DllMainCRTStartup$filt$4"}
-{"/rva":518384,"/size":0,"/vaddr":6442969328,"@id":"__hmod__ext_ms_win_gdi_dc_l1_2_0_dll"}
-{"/rva":402856,"/size":0,"/vaddr":6442853800,"@id":"__imp_InitializeSid"}
-{"/rva":402072,"/size":0,"/vaddr":6442853016,"@id":"__imp_LoadLibraryExW"}
-{"/procedure_size":12,"/rva":139986,"/size":12,"/vaddr":6442590930,"@id":"`CDXGIFactory::MakeWindowAssociation'::`1'::dtor$1"}
-{"/procedure_size":12,"/rva":141734,"/size":12,"/vaddr":6442592678,"@id":"`CDXGISwapChain::BindToDwm'::`1'::dtor$0"}
-{"/procedure_size":19,"/rva":142022,"/size":19,"/vaddr":6442592966,"@id":"`CDXGISwapChain::HybridInfo::~HybridInfo'::`1'::dtor$1"}
-{"/procedure_size":12,"/rva":136347,"/size":12,"/vaddr":6442587291,"@id":"`CLazyModule::CLazyModule'::`1'::dtor$8"}
-{"/procedure_size":12,"/rva":299049,"/size":12,"/vaddr":6442749993,"@id":"`CUseCountedObject<CD3D12ResourceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList> >::CreateInstance'::`1'::dtor$0"}
-{"/procedure_size":32,"/rva":136742,"/size":32,"/vaddr":6442587686,"@id":"`std::_List_alloc<0,std::_List_base_types<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo>,std::allocator<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo> > > >::_Buynode0'::`1'::catch$0"}
-{"/rva":403416,"/size":0,"/vaddr":6442854360,"@id":"win32u_NULL_THUNK_DATA"}
+{"/rva":223008,"/size":0,"/vaddr":6442673952,"@id":"??$Sample@$0FH@@@YAXPEAEPEAM@Z"}
+{"/rva":289188,"/size":220,"/vaddr":6442740132,"@id":"??0CD3DX11ON12_RESOURCE_DESC_FROM11@@QEAA@AEBUD3D11_TEXTURE2D_DESC@@@Z"}
+{"/rva":99448,"/size":320,"/vaddr":6442550392,"@id":"??1HybridInfo@CDXGISwapChain@@QEAA@XZ"}
+{"/rva":437232,"/size":0,"/vaddr":6442888176,"@id":"??_C@_0M@FJOOIDFJ@R8_TYPELESS?$AA@"}
+{"/rva":274924,"/size":190,"/vaddr":6442725868,"@id":"?CheckDxgiDebugDll@@YAXXZ"}
+{"/rva":35424,"/size":0,"/vaddr":6442486368,"@id":"?CheckInterfaceSupport@CDXGIAdapter@@UEAAJAEBU_GUID@@PEAT_LARGE_INTEGER@@@Z"}
+{"/rva":430144,"/size":0,"/vaddr":6442881088,"@id":"IDXGIOutput_SetGammaControl_Stop"}
+{"/rva":496712,"/size":0,"/vaddr":6442947656,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_rtcore_gdi_rgn_l1_1_0_dll"}
+{"/procedure_size":84,"/rva":143028,"/size":84,"/vaddr":6442593972,"@id":"__DllMainCRTStartup$filt$4"}
+{"/rva":514288,"/size":0,"/vaddr":6442965232,"@id":"__hmod__ext_ms_win_gdi_dc_l1_2_0_dll"}
+{"/rva":398744,"/size":0,"/vaddr":6442849688,"@id":"__imp_InitializeSid"}
+{"/rva":397960,"/size":0,"/vaddr":6442848904,"@id":"__imp_LoadLibraryExW"}
+{"/procedure_size":12,"/rva":138505,"/size":12,"/vaddr":6442589449,"@id":"`CDXGIFactory::MakeWindowAssociation'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":140246,"/size":12,"/vaddr":6442591190,"@id":"`CDXGISwapChain::BindToDwm'::`1'::dtor$0"}
+{"/procedure_size":19,"/rva":140534,"/size":19,"/vaddr":6442591478,"@id":"`CDXGISwapChain::HybridInfo::~HybridInfo'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":134790,"/size":12,"/vaddr":6442585734,"@id":"`CLazyModule::CLazyModule'::`1'::dtor$8"}
+{"/procedure_size":12,"/rva":297577,"/size":12,"/vaddr":6442748521,"@id":"`CUseCountedObject<CD3D12ResourceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList> >::CreateInstance'::`1'::dtor$0"}
+{"/procedure_size":32,"/rva":135223,"/size":32,"/vaddr":6442586167,"@id":"`std::_List_alloc<0,std::_List_base_types<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo>,std::allocator<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo> > > >::_Buynode0'::`1'::catch$0"}
+{"/rva":399304,"/size":0,"/vaddr":6442850248,"@id":"win32u_NULL_THUNK_DATA"}

@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":361792,"/size":164,"@id":"??0CDXGILightweightDevice@@IEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":291612,"/size":76,"@id":"??0_com_error@@QEAA@AEBV0@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":204488,"/size":44,"@id":"??1?$CDXGIResourceImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter3@@@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":348076,"/size":1148,"@id":"?ScenarioResizeTarget@CDXGISwapChain@@IEAAJPEBUDXGI_MODE_DESC1@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":20684,"/size":270,"@id":"?_Insert_n@?$vector@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@std@@U?$_Wrap_alloc@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@std@@@std@@@2@@std@@IEAA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@std@@@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@std@@@std@@@std@@@2@_KAEBV?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":130224,"/size":20,"@id":"__imp_load_PostMessageA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":126276,"/size":12,"@id":"_unlock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":139033,"/size":12,"@id":"`CDXGIFactory::SampleAdaptersWorker'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":288555,"/size":12,"@id":"`std::_Unguarded_partition<SAdapterDesc * __ptr64>'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":360032,"/size":164,"@id":"??0CDXGILightweightDevice@@IEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":290140,"/size":76,"@id":"??0_com_error@@QEAA@AEBV0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202744,"/size":44,"@id":"??1?$CDXGIResourceImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter3@@@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":346428,"/size":1148,"@id":"?ScenarioResizeTarget@CDXGISwapChain@@IEAAJPEBUDXGI_MODE_DESC1@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21656,"/size":270,"@id":"?_Insert_n@?$vector@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@std@@U?$_Wrap_alloc@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@std@@@std@@@2@@std@@IEAA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@std@@@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@std@@@std@@@std@@@2@_KAEBV?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128784,"/size":20,"@id":"__imp_load_PostMessageA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":124836,"/size":12,"@id":"_unlock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":137552,"/size":12,"@id":"`CDXGIFactory::SampleAdaptersWorker'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":287083,"/size":12,"@id":"`std::_Unguarded_partition<SAdapterDesc * __ptr64>'::`1'::dtor$0"}

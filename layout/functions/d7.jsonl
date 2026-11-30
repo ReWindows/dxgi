@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":247088,"/size":6308,"@id":"?ConvertingRotatingStretchBltImpl@@YAXAEBUDXGI_MAPPED_RECT@@AEBUDXGI_SURFACE_DESC@@W4DXGI_MODE_ROTATION@@01PEAUIDXGIFactory@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":15792,"/size":64,"@id":"?GetFrameStatisticsMedia@CDXGISwapChain@@UEAAJPEAUDXGI_FRAME_STATISTICS_MEDIA@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":374048,"/size":32,"@id":"?QueryInterface@?$CComObject@VCDXGI2Enumeration@@@ATL@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":139599,"/size":12,"@id":"`CDXGIFactory::EnumAdapters1'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":323397,"/size":12,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGIIndirectSwapChain>::SetPrivateDataHelper'::`1'::dtor$6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":245184,"/size":6308,"@id":"?ConvertingRotatingStretchBltImpl@@YAXAEBUDXGI_MAPPED_RECT@@AEBUDXGI_SURFACE_DESC@@W4DXGI_MODE_ROTATION@@01PEAUIDXGIFactory@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10928,"/size":64,"@id":"?GetFrameStatisticsMedia@CDXGISwapChain@@UEAAJPEAUDXGI_FRAME_STATISTICS_MEDIA@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":372304,"/size":32,"@id":"?QueryInterface@?$CComObject@VCDXGI2Enumeration@@@ATL@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138118,"/size":12,"@id":"`CDXGIFactory::EnumAdapters1'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":321749,"/size":12,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGIIndirectSwapChain>::SetPrivateDataHelper'::`1'::dtor$6"}

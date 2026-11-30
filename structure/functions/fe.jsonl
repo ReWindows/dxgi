@@ -1,6 +1,6 @@
 {"@id":"??1CProtectFinalConstruct@?$CUseCountedObject@V?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@QEAA@XZ","symbol_ids":["??1CProtectFinalConstruct@?$CUseCountedObject@V?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@QEAA@XZ"]}
 {"@id":"??1_com_error@@UEAA@XZ","symbol_ids":["??1_com_error@@UEAA@XZ"]}
-{"@id":"?CheckPowerState@CDXGIOutput@@QEAAJXZ","symbol_ids":["?CheckPowerState@CDXGIOutput@@QEAAJXZ"]}
+{"@id":"?CheckPowerState@CDXGIOutput@@QEAAJXZ","symbol_ids":["?CheckPowerState@CDXGIOutput@@QEAAJXZ","CDXGIOutput::CheckPowerState"]}
 {"@id":"?WaitTrackedFence@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAJPEAUDXGI_INTERNAL_TRACKED_FENCE@@_KI@Z","symbol_ids":["?WaitTrackedFence@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAJPEAUDXGI_INTERNAL_TRACKED_FENCE@@_KI@Z"]}
 {"@id":"__imp_load_GetWindowRect","symbol_ids":["__imp_load_GetWindowRect"]}
 {"@id":"`CDXGISwapChain::SetDecodeBuffer'::`1'::dtor$0","symbol_ids":["`CDXGISwapChain::SetDecodeBuffer'::`1'::dtor$0"]}

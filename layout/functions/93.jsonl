@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":339076,"/size":236,"@id":"?GetContainedOutputHwnd@@YAJPEAUHWND__@@PEAVCDXGIFactory@@AEBV?$CComPtr@VCDXGIAdapter@@@ATL@@PEAPEAUIDXGIOutput@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":365232,"/size":176,"@id":"?GetDeviceRemovedReason@CDXGILightweightDevice@@UEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":15488,"/size":112,"@id":"?GetLogicalSurfaceHandle@CDXGISwapChain@@UEAAJPEA_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":283944,"/size":220,"@id":"?find@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEBA_KPEBD_K1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":133824,"/size":3,"@id":"_TlgDefineProvider_annotation__Tlgg_hDXGITraceLoggingProviderProv"}
-{"/cfg_edges":[],"/instructions":[],"/rva":298370,"/size":43,"@id":"`CDXGIFactory::CreateIndirectSwapChainImpl'::`1'::catch$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":210306,"/size":99,"@id":"`CDXGIOutputDuplication::AcquireNextFrame'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":207607,"/size":19,"@id":"`CDXGIOutputDuplication::CDXGIOutputDuplication'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":337428,"/size":236,"@id":"?GetContainedOutputHwnd@@YAJPEAUHWND__@@PEAVCDXGIFactory@@AEBV?$CComPtr@VCDXGIAdapter@@@ATL@@PEAPEAUIDXGIOutput@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":363568,"/size":176,"@id":"?GetDeviceRemovedReason@CDXGILightweightDevice@@UEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10624,"/size":112,"@id":"?GetLogicalSurfaceHandle@CDXGISwapChain@@UEAAJPEA_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":282468,"/size":220,"@id":"?find@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEBA_KPEBD_K1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132368,"/size":3,"@id":"_TlgDefineProvider_annotation__Tlgg_hDXGITraceLoggingProviderProv"}
+{"/cfg_edges":[],"/instructions":[],"/rva":296898,"/size":43,"@id":"`CDXGIFactory::CreateIndirectSwapChainImpl'::`1'::catch$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208450,"/size":99,"@id":"`CDXGIOutputDuplication::AcquireNextFrame'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205863,"/size":19,"@id":"`CDXGIOutputDuplication::CDXGIOutputDuplication'::`1'::dtor$1"}

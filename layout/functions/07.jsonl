@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":225256,"/size":156,"@id":"??$StretchScanline@$09$0BM@@@YAXPEAEII0II@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":235476,"/size":192,"@id":"??$_Make_heap@PEAUCDXGIEnumeratedMode@@_JU1@U?$less@VCDXGIModeDesc@@@std@@@std@@YAXPEAUCDXGIEnumeratedMode@@0U?$less@VCDXGIModeDesc@@@0@PEA_J0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51184,"/size":65,"@id":"??$_Uninit_move@PEAUSAdapterDesc@@PEAU1@V?$allocator@USAdapterDesc@@@std@@U1@@std@@YAPEAUSAdapterDesc@@PEAU1@00AEAU?$_Wrap_alloc@V?$allocator@USAdapterDesc@@@std@@@0@0U_Nonscalar_ptr_iterator_tag@0@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":331860,"/size":77,"@id":"?CreateFocusProxyWindow@CDXGISwapChain@@QEAAXAEBUtagRECT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":134496,"/size":16,"@id":"?GetDesc@CDXGISwapChain@@WHI@EAAJPEAUDXGI_SWAP_CHAIN_DESC@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":122180,"/size":268,"@id":"?assign@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAAEAV12@PEBD_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":126480,"/size":128,"@id":"__tailMerge_api_ms_win_security_sddl_l1_1_0_dll"}
-{"/cfg_edges":[],"/instructions":[],"/rva":346831,"/size":12,"@id":"`CDXGISwapChain::ReleaseUseBuffer'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":223408,"/size":156,"@id":"??$StretchScanline@$09$0BM@@@YAXPEAEII0II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":233636,"/size":192,"@id":"??$_Make_heap@PEAUCDXGIEnumeratedMode@@_JU1@U?$less@VCDXGIModeDesc@@@std@@@std@@YAXPEAUCDXGIEnumeratedMode@@0U?$less@VCDXGIModeDesc@@@0@PEA_J0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47856,"/size":65,"@id":"??$_Uninit_move@PEAUSAdapterDesc@@PEAU1@V?$allocator@USAdapterDesc@@@std@@U1@@std@@YAPEAUSAdapterDesc@@PEAU1@00AEAU?$_Wrap_alloc@V?$allocator@USAdapterDesc@@@std@@@0@0U_Nonscalar_ptr_iterator_tag@0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":330212,"/size":77,"@id":"?CreateFocusProxyWindow@CDXGISwapChain@@QEAAXAEBUtagRECT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133072,"/size":16,"@id":"?GetDesc@CDXGISwapChain@@WHI@EAAJPEAUDXGI_SWAP_CHAIN_DESC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":120740,"/size":268,"@id":"?assign@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAAEAV12@PEBD_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":125040,"/size":128,"@id":"__tailMerge_api_ms_win_security_sddl_l1_1_0_dll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":345183,"/size":12,"@id":"`CDXGISwapChain::ReleaseUseBuffer'::`1'::dtor$1"}

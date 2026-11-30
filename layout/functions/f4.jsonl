@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":282540,"/size":182,"@id":"?_Reallocate@?$vector@PEAVCDXGIFactory@@V?$allocator@PEAVCDXGIFactory@@@std@@@std@@IEAAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":130160,"/size":32,"@id":"__imp_load_TranslateMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":128944,"/size":128,"@id":"__tailMerge_ext_ms_win_rtcore_gdi_devcaps_l1_1_0_dll"}
-{"/cfg_edges":[],"/instructions":[],"/rva":266266,"/size":32,"@id":"`CDXGIOutput::GetModeList'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":281064,"/size":182,"@id":"?_Reallocate@?$vector@PEAVCDXGIFactory@@V?$allocator@PEAVCDXGIFactory@@@std@@@std@@IEAAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128720,"/size":32,"@id":"__imp_load_TranslateMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127504,"/size":128,"@id":"__tailMerge_ext_ms_win_rtcore_gdi_devcaps_l1_1_0_dll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":264362,"/size":32,"@id":"`CDXGIOutput::GetModeList'::`1'::catch$0"}

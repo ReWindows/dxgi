@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":301904,"/size":416,"@id":"?CreateSwapChain@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC@@PEAPEAUIDXGISwapChain@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":367468,"/size":610,"@id":"?SetPrivateDataHelper@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGIFactory5@@@@IEAAJAEBU_GUID@@IPEBXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":220432,"/size":48,"@id":"?SetPrivateDataInterface@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput5@@@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":135856,"/size":16,"@id":"?SetPrivateDataInterface@CDXGISwapChain@@WIA@EAAJAEBU_GUID@@PEBUIUnknown@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":324080,"/size":48,"@id":"?UCReleaseUse@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":144091,"/size":12,"@id":"`SwapChainWindowEventHook'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":238987,"/size":23,"@id":"`std::_Uninit_move<DISPLAYCONFIG_MODE_INFO * __ptr64,DISPLAYCONFIG_MODE_INFO * __ptr64,std::allocator<DISPLAYCONFIG_MODE_INFO>,DISPLAYCONFIG_MODE_INFO>'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":300432,"/size":416,"@id":"?CreateSwapChain@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC@@PEAPEAUIDXGISwapChain@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":365772,"/size":610,"@id":"?SetPrivateDataHelper@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGIFactory5@@@@IEAAJAEBU_GUID@@IPEBXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":218576,"/size":48,"@id":"?SetPrivateDataInterface@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput5@@@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":134416,"/size":16,"@id":"?SetPrivateDataInterface@CDXGISwapChain@@WIA@EAAJAEBU_GUID@@PEBUIUnknown@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":322384,"/size":48,"@id":"?UCReleaseUse@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":142650,"/size":12,"@id":"`SwapChainWindowEventHook'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":237147,"/size":23,"@id":"`std::_Uninit_move<DISPLAYCONFIG_MODE_INFO * __ptr64,DISPLAYCONFIG_MODE_INFO * __ptr64,std::allocator<DISPLAYCONFIG_MODE_INFO>,DISPLAYCONFIG_MODE_INFO>'::`1'::catch$0"}

@@ -698,6 +698,9 @@ pub struct DXGIContractHr_class_DXGIContract_class_Valid_0___class_Valid__214702
 pub struct DXGILogMarkerHelper { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct DXGITrack_long { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct GDI_THUNKS { _opaque: [u8; 0] }
 
 #[repr(C)]

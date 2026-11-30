@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":27352,"/size":326,"@id":"??0?$CMTUseCountedObject@VCDXGISwapChain@@@@QEAA@PEAXAEBUTConstructorArgs@CDXGISwapChain@@PEAUILockOwner@@AEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":105188,"/size":68,"@id":"??1GameConfigStore@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":23468,"/size":388,"@id":"?LogCreateSwapChainEvent_Worker@CDXGITelemetryHelper@@AEAAXV?$CComPtr@VCDXGIAdapter@@@ATL@@PEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC_INTERNAL@@1JW4DXGI_TLM_CREATE_SWAP_CHAIN_API@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":117656,"/size":1770,"@id":"?PresentMultiplaneOverlayInternal@CDXGISwapChain@@QEAAJPEBUSPresentArgs@@W4DXGI_HDR_METADATA_TYPE@@PEBXIPEBU_DXGI_PRESENT_MULTIPLANE_OVERLAY@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":361232,"/size":128,"@id":"?UnregisterVideoMemoryBudgetChangeNotification@CDXGIAdapter@@UEAAXK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28320,"/size":16,"@id":"?_GetEntries@?$CDXGIResourceImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter3@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":106704,"/size":96,"@id":"_TlgEnableCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29400,"/size":326,"@id":"??0?$CMTUseCountedObject@VCDXGISwapChain@@@@QEAA@PEAXAEBUTConstructorArgs@CDXGISwapChain@@PEAUILockOwner@@AEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":103924,"/size":68,"@id":"??1GameConfigStore@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25248,"/size":388,"@id":"?LogCreateSwapChainEvent_Worker@CDXGITelemetryHelper@@AEAAXV?$CComPtr@VCDXGIAdapter@@@ATL@@PEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC_INTERNAL@@1JW4DXGI_TLM_CREATE_SWAP_CHAIN_API@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":116320,"/size":1680,"@id":"?PresentMultiplaneOverlayInternal@CDXGISwapChain@@QEAAJPEBUSPresentArgs@@W4DXGI_HDR_METADATA_TYPE@@PEBXIPEBU_DXGI_PRESENT_MULTIPLANE_OVERLAY@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":359472,"/size":128,"@id":"?UnregisterVideoMemoryBudgetChangeNotification@CDXGIAdapter@@UEAAXK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30368,"/size":16,"@id":"?_GetEntries@?$CDXGIResourceImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter3@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":105360,"/size":96,"@id":"_TlgEnableCallback"}

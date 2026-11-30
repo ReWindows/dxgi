@@ -1,19 +1,19 @@
-{"/rva":225724,"/size":156,"/vaddr":6442676668,"@id":"??$StretchScanline@$09$0FL@@@YAXPEAEII0II@Z"}
-{"/rva":229776,"/size":272,"/vaddr":6442680720,"@id":"??$StretchScanline@$0FL@$0FJ@@@YAXPEAEII0II@Z"}
-{"/rva":387272,"/size":0,"/vaddr":6442838216,"@id":"??_7CDXGKernelEnumeration@@6B@"}
-{"/rva":440888,"/size":0,"/vaddr":6442891832,"@id":"??_C@_0BA@GKHFJEFC@R16G16_TYPELESS?$AA@"}
-{"/rva":441496,"/size":0,"/vaddr":6442892440,"@id":"??_C@_0N@BMGOLIEC@BC1_TYPELESS?$AA@"}
-{"/rva":134784,"/size":0,"/vaddr":6442585728,"@id":"?GetContextResolver@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAJPEAPEAX@Z"}
-{"/rva":266544,"/size":314,"/vaddr":6442717488,"@id":"?GetOwnerDevice@CDXGIOutput@@AEAAJPEAPEAUIDXGIDeviceInternal3@@PEAPEAUILockOwner@@@Z"}
-{"/rva":135184,"/size":16,"/vaddr":6442586128,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChain@@@@WKA@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":434320,"/size":0,"/vaddr":6442885264,"@id":"IDXGIFactory_CreateSwapChain_Start"}
-{"/rva":409576,"/size":0,"/vaddr":6442860520,"@id":"_GUID_9b7e4c0f_342c_4106_a19f_4f2704f689f0"}
-{"/rva":436656,"/size":0,"/vaddr":6442887600,"@id":"_GUID_d7bb651f_832f_41cb_8bb5_1180ccc21d6a"}
-{"/rva":403320,"/size":0,"/vaddr":6442854264,"@id":"__imp_EtwEventWriteNoRegistration"}
-{"/rva":402696,"/size":0,"/vaddr":6442853640,"@id":"__imp_GetFileVersionInfoExW"}
+{"/rva":223876,"/size":156,"/vaddr":6442674820,"@id":"??$StretchScanline@$09$0FL@@@YAXPEAEII0II@Z"}
+{"/rva":231076,"/size":284,"/vaddr":6442682020,"@id":"??$StretchScanline@$0FL@$0FJ@@@YAXPEAEII0II@Z"}
+{"/rva":383176,"/size":0,"/vaddr":6442834120,"@id":"??_7CDXGKernelEnumeration@@6B@"}
+{"/rva":436776,"/size":0,"/vaddr":6442887720,"@id":"??_C@_0BA@GKHFJEFC@R16G16_TYPELESS?$AA@"}
+{"/rva":437384,"/size":0,"/vaddr":6442888328,"@id":"??_C@_0N@BMGOLIEC@BC1_TYPELESS?$AA@"}
+{"/rva":133040,"/size":0,"/vaddr":6442583984,"@id":"?GetContextResolver@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAJPEAPEAX@Z"}
+{"/rva":264640,"/size":314,"/vaddr":6442715584,"@id":"?GetOwnerDevice@CDXGIOutput@@AEAAJPEAPEAUIDXGIDeviceInternal3@@PEAPEAUILockOwner@@@Z"}
+{"/rva":133760,"/size":16,"/vaddr":6442584704,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChain@@@@WKA@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":430272,"/size":0,"/vaddr":6442881216,"@id":"IDXGIFactory_CreateSwapChain_Start"}
+{"/rva":407248,"/size":0,"/vaddr":6442858192,"@id":"_GUID_9b7e4c0f_342c_4106_a19f_4f2704f689f0"}
+{"/rva":432592,"/size":0,"/vaddr":6442883536,"@id":"_GUID_d7bb651f_832f_41cb_8bb5_1180ccc21d6a"}
+{"/rva":399208,"/size":0,"/vaddr":6442850152,"@id":"__imp_EtwEventWriteNoRegistration"}
+{"/rva":398584,"/size":0,"/vaddr":6442849528,"@id":"__imp_GetFileVersionInfoExW"}
 {"/rva":549688,"/size":0,"/vaddr":6443000632,"@id":"__imp_SystemParametersInfoA"}
-{"/rva":403536,"/size":0,"/vaddr":6442854480,"@id":"__xi_a"}
-{"/procedure_size":12,"/rva":136780,"/size":12,"/vaddr":6442587724,"@id":"`CDXGIIUnknownNotifier<CDXGISwapChain,CDXGIFactory>::New'::`1'::dtor$0"}
-{"/procedure_size":37,"/rva":267520,"/size":37,"/vaddr":6442718464,"@id":"`CDXGIOutput::ModifyGammaControl'::`1'::catch$0"}
-{"/procedure_size":37,"/rva":323488,"/size":37,"/vaddr":6442774432,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGIIndirectSwapChain>::SetPrivateDataHelper'::`1'::catch$1"}
-{"/procedure_size":12,"/rva":288591,"/size":12,"/vaddr":6442739535,"@id":"`std::_Unguarded_partition<SAdapterDesc * __ptr64>'::`1'::dtor$3"}
+{"/rva":399424,"/size":0,"/vaddr":6442850368,"@id":"__xi_a"}
+{"/procedure_size":12,"/rva":135480,"/size":12,"/vaddr":6442586424,"@id":"`CDXGIIUnknownNotifier<CDXGISwapChain,CDXGIFactory>::New'::`1'::dtor$0"}
+{"/procedure_size":37,"/rva":265872,"/size":37,"/vaddr":6442716816,"@id":"`CDXGIOutput::ModifyGammaControl'::`1'::catch$0"}
+{"/procedure_size":37,"/rva":321840,"/size":37,"/vaddr":6442772784,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGIIndirectSwapChain>::SetPrivateDataHelper'::`1'::catch$1"}
+{"/procedure_size":12,"/rva":287119,"/size":12,"/vaddr":6442738063,"@id":"`std::_Unguarded_partition<SAdapterDesc * __ptr64>'::`1'::dtor$3"}

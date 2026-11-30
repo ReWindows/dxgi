@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":207088,"/size":88,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0MAAAAAAN@@@V?$Valid@$0MAAAACLG@@@V?$Valid@$0MAAAAABH@@@V?$Valid@$0MAAAACCF@@@V?$Valid@$0MAAAAACD@@@V?$Valid@$0MAAAAALL@@@VNoOp@@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@@@@@YAII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":105256,"/size":141,"@id":"??0GameConfigStore@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":327504,"/size":40,"@id":"??1CMapHelper@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":297920,"/size":228,"@id":"?CreateIndirectSwapChain@CDXGIFactory@@UEAAJPEAUIDXGIDevice@@KPEAPEAUIDXGIResource@@PEAXW4DXGI_INTERNAL_INDIRECT_SWAP_CHAIN_FLAG@@PEBU_SECURITY_ATTRIBUTES@@KPEBGPEAPEAXPEAPEAUIDXGIIndirectSwapChain@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":339984,"/size":64,"@id":"?GetFrameStatisticsTest@CDXGISwapChain@@UEAAJPEAUDXGI_FRAME_STATISTICS_TEST@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":279860,"/size":417,"@id":"?SDKLoadLibraryW@CModule@@QEAAPEAUHINSTANCE__@@PEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":367060,"/size":172,"@id":"?SetForOutput@CDXGIIndirectSwapChain@@QEAAJPEAUIDXGIOutput@@PEAUIUnknown@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":137495,"/size":27,"@id":"`ATL::CComObject<CDXGIOutput>::CreateInstance'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":324406,"/size":40,"@id":"`CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList>::WaitTrackedFence'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":281577,"/size":12,"@id":"`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":143712,"/size":23,"@id":"`std::_Uninit_def_fill_n<_D3DKMT_ADAPTERINFO * __ptr64,unsigned __int64,std::allocator<_D3DKMT_ADAPTERINFO>,_D3DKMT_ADAPTERINFO>'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205344,"/size":88,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0MAAAAAAN@@@V?$Valid@$0MAAAACLG@@@V?$Valid@$0MAAAAABH@@@V?$Valid@$0MAAAACCF@@@V?$Valid@$0MAAAAACD@@@V?$Valid@$0MAAAAALL@@@VNoOp@@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@@@@@YAII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":103992,"/size":141,"@id":"??0GameConfigStore@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":325808,"/size":40,"@id":"??1CMapHelper@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":296448,"/size":228,"@id":"?CreateIndirectSwapChain@CDXGIFactory@@UEAAJPEAUIDXGIDevice@@KPEAPEAUIDXGIResource@@PEAXW4DXGI_INTERNAL_INDIRECT_SWAP_CHAIN_FLAG@@PEBU_SECURITY_ATTRIBUTES@@KPEBGPEAPEAXPEAPEAUIDXGIIndirectSwapChain@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":338336,"/size":64,"@id":"?GetFrameStatisticsTest@CDXGISwapChain@@UEAAJPEAUDXGI_FRAME_STATISTICS_TEST@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":278260,"/size":417,"@id":"?SDKLoadLibraryW@CModule@@QEAAPEAUHINSTANCE__@@PEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":365364,"/size":172,"@id":"?SetForOutput@CDXGIIndirectSwapChain@@QEAAJPEAUIDXGIOutput@@PEAUIUnknown@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":136135,"/size":27,"@id":"`ATL::CComObject<CDXGIOutput>::CreateInstance'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":322710,"/size":40,"@id":"`CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList>::WaitTrackedFence'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":280101,"/size":12,"@id":"`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":142160,"/size":23,"@id":"`std::_Uninit_def_fill_n<_D3DKMT_ADAPTERINFO * __ptr64,unsigned __int64,std::allocator<_D3DKMT_ADAPTERINFO>,_D3DKMT_ADAPTERINFO>'::`1'::catch$0"}

@@ -1,15 +1,15 @@
-{"/rva":205696,"/size":0,"/vaddr":6442656640,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAB@@@VNoOp@@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@@@USAPIETWHelper@?1??GetLastPresentCount@CDXGISwapChain@@UEAAJPEAI@Z@@@QEAAJXZ"}
-{"/rva":438488,"/size":0,"/vaddr":6442889432,"@id":"??_C@_0BA@FHBLEDFD@?4?4?4_PROGRESSIVE?$AA@"}
-{"/rva":410064,"/size":0,"/vaddr":6442861008,"@id":"??_C@_0BL@HOPAKHIE@CreateDXGIFactoryGenerated?$AA@"}
-{"/rva":407424,"/size":0,"/vaddr":6442858368,"@id":"??_C@_0CE@DDGNOCPD@D3DKMTSetDisplayPrivateDriverFor@"}
-{"/rva":264016,"/size":448,"/vaddr":6442714960,"@id":"?GetGammaControl@CDXGIOutput@@UEAAJPEAUDXGI_GAMMA_CONTROL@@@Z"}
-{"/rva":312144,"/size":48,"/vaddr":6442763088,"@id":"?GetMultiplaneOverlayCaps@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAJIPEAUDXGI_MULTIPLANE_OVERLAY_CAPS@@PEAH@Z"}
-{"/rva":101420,"/size":0,"/vaddr":6442552364,"@id":"?InsertNotificationRecord@NotificationRegistry@@AEAAJPEAUNotificationRecord@1@_N@Z"}
-{"/rva":321964,"/size":244,"/vaddr":6442772908,"@id":"?ReparentOutputs@@YAXPEAUSAdapterDesc@@0@Z"}
-{"/rva":322208,"/size":16,"/vaddr":6442773152,"@id":"?ResolveSharedResource@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAXPEAUIDXGIResource@@@Z"}
-{"/procedure_size":27,"/rva":100132,"/size":27,"/vaddr":6442551076,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,Valid<2147500034>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,DXGIContractHrBase>::operator long"}
-{"/rva":411656,"/size":0,"/vaddr":6442862600,"@id":"GUID_KMT_HANDLE"}
-{"/rva":433584,"/size":0,"/vaddr":6442884528,"@id":"IDXGIAdapter_CheckInterfaceSupport_Stop"}
-{"/rva":125536,"/size":52,"/vaddr":6442576480,"@id":"_ValidateImageBase"}
-{"/rva":431088,"/size":0,"/vaddr":6442882032,"@id":"__xmm@ffffffff80000002ffffffff80000001"}
-{"/rva":402912,"/size":0,"/vaddr":6442853856,"@id":"api-ms-win-security-base-l1-2-0_NULL_THUNK_DATA"}
+{"/rva":203952,"/size":0,"/vaddr":6442654896,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAB@@@VNoOp@@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@@@USAPIETWHelper@?1??GetLastPresentCount@CDXGISwapChain@@UEAAJPEAI@Z@@@QEAAJXZ"}
+{"/rva":434424,"/size":0,"/vaddr":6442885368,"@id":"??_C@_0BA@FHBLEDFD@?4?4?4_PROGRESSIVE?$AA@"}
+{"/rva":402744,"/size":0,"/vaddr":6442853688,"@id":"??_C@_0BL@HOPAKHIE@CreateDXGIFactoryGenerated?$AA@"}
+{"/rva":403544,"/size":0,"/vaddr":6442854488,"@id":"??_C@_0CE@DDGNOCPD@D3DKMTSetDisplayPrivateDriverFor@"}
+{"/rva":262112,"/size":448,"/vaddr":6442713056,"@id":"?GetGammaControl@CDXGIOutput@@UEAAJPEAUDXGI_GAMMA_CONTROL@@@Z"}
+{"/rva":310752,"/size":48,"/vaddr":6442761696,"@id":"?GetMultiplaneOverlayCaps@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAJIPEAUDXGI_MULTIPLANE_OVERLAY_CAPS@@PEAH@Z"}
+{"/rva":100284,"/size":0,"/vaddr":6442551228,"@id":"?InsertNotificationRecord@NotificationRegistry@@AEAAJPEAUNotificationRecord@1@_N@Z"}
+{"/rva":320316,"/size":244,"/vaddr":6442771260,"@id":"?ReparentOutputs@@YAXPEAUSAdapterDesc@@0@Z"}
+{"/rva":320560,"/size":16,"/vaddr":6442771504,"@id":"?ResolveSharedResource@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAXPEAUIDXGIResource@@@Z"}
+{"/procedure_size":27,"/rva":99380,"/size":27,"/vaddr":6442550324,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,Valid<2147500034>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,DXGIContractHrBase>::operator long"}
+{"/rva":407520,"/size":0,"/vaddr":6442858464,"@id":"GUID_KMT_HANDLE"}
+{"/rva":429536,"/size":0,"/vaddr":6442880480,"@id":"IDXGIAdapter_CheckInterfaceSupport_Stop"}
+{"/rva":124096,"/size":52,"/vaddr":6442575040,"@id":"_ValidateImageBase"}
+{"/rva":425184,"/size":0,"/vaddr":6442876128,"@id":"__xmm@ffffffff80000002ffffffff80000001"}
+{"/rva":398800,"/size":0,"/vaddr":6442849744,"@id":"api-ms-win-security-base-l1-2-0_NULL_THUNK_DATA"}

@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":222480,"/size":16,"@id":"??$CopyDMF@$00@@YAXAEAVCDXGIModeDesc@@AEBV0@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":327148,"/size":96,"@id":"??0CMapHelper@@QEAA@PEAUIDXGIDeviceInternal3@@PEAUIDXGIResource@@II@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":312856,"/size":200,"@id":"?GetOutputFromWindow@CDXGIFactory@@QEAAPEAVCDXGIOutput@@PEAUHWND__@@AEAV?$list@PEAVCDXGIOutput@@V?$allocator@PEAVCDXGIOutput@@@std@@@std@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":297890,"/size":12,"@id":"`CDXGIFactory::CreateDisplaySwapChainInternal'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":266298,"/size":32,"@id":"`CDXGIOutput::GetModeList'::`1'::catch$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":140866,"/size":47,"@id":"`CDXGISwapChain::PresentImplCore'::`1'::dtor$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":220624,"/size":16,"@id":"??$CopyDMF@$00@@YAXAEAVCDXGIModeDesc@@AEBV0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":325452,"/size":96,"@id":"??0CMapHelper@@QEAA@PEAUIDXGIDeviceInternal3@@PEAUIDXGIResource@@II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":311464,"/size":200,"@id":"?GetOutputFromWindow@CDXGIFactory@@QEAAPEAVCDXGIOutput@@PEAUHWND__@@AEAV?$list@PEAVCDXGIOutput@@V?$allocator@PEAVCDXGIOutput@@@std@@@std@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":296418,"/size":12,"@id":"`CDXGIFactory::CreateDisplaySwapChainInternal'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":264394,"/size":32,"@id":"`CDXGIOutput::GetModeList'::`1'::catch$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":139378,"/size":47,"@id":"`CDXGISwapChain::PresentImplCore'::`1'::dtor$4"}

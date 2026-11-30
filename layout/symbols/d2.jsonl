@@ -1,16 +1,16 @@
-{"/rva":239172,"/size":48,"/vaddr":6442690116,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAE@@@VNoOp@@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@@@@@YAII@Z"}
-{"/rva":397080,"/size":0,"/vaddr":6442848024,"@id":"??_7CSourceBitsDIBSection@@6B@"}
-{"/rva":383816,"/size":0,"/vaddr":6442834760,"@id":"??_7_Generic_error_category@std@@6B@"}
-{"/rva":442544,"/size":0,"/vaddr":6442893488,"@id":"??_C@_0P@DBLMMNMO@ASTC_4X4_FLOAT?$AA@"}
-{"/rva":370704,"/size":56,"/vaddr":6442821648,"@id":"??_G?$CComObject@VCDXGI2Factory@@@ATL@@UEAAPEAXI@Z"}
-{"/rva":134352,"/size":32,"/vaddr":6442585296,"@id":"?CheckMultiplaneOverlaySupport@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAJPEAUIDXGIResource@@IPEBUDXGI_CHECK_MULTIPLANEOVERLAYSUPPORT_PLANE_INFO@@PEAH2PEAX@Z"}
-{"/rva":24128,"/size":192,"/vaddr":6442475072,"@id":"?CreateDXGIFactoryActualImpl@@YAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":102980,"/size":0,"/vaddr":6442553924,"@id":"?FindAppRegKey@@YA_NPEBDPEADPEA_KPEA_N0I@Z"}
-{"/rva":135712,"/size":0,"/vaddr":6442586656,"@id":"?LUCCompleteLayerConstruction@?$CDelegatingUseCountedObject@V?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@UEAAJXZ"}
-{"/rva":104920,"/size":0,"/vaddr":6442555864,"@id":"?RetrieveKMTHandle@@YAIPEAUIUnknown@@@Z"}
-{"/rva":516632,"/size":0,"/vaddr":6442967576,"@id":"?data@?$_CComChainData@V?$CDXGIResourceImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput5@@@@VCDXGIOutput@@@ATL@@2U_ATL_CHAINDATA@2@A"}
-{"/procedure_size":273,"/rva":24432,"/size":273,"/vaddr":6442475376,"@id":"CreateDXGIFactoryActualImpl2"}
-{"/rva":516128,"/size":0,"/vaddr":6442967072,"@id":"DXGIEtwProviderGuid_Context"}
-{"/rva":500424,"/size":0,"/vaddr":6442951368,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_rtcore_ntuser_sysparams_l1_1_0_dll"}
-{"/procedure_size":19,"/rva":243602,"/size":19,"/vaddr":6442694546,"@id":"`CDXGIOutputDuplication::~CDXGIOutputDuplication'::`1'::dtor$3"}
-{"/procedure_size":23,"/rva":238683,"/size":23,"/vaddr":6442689627,"@id":"`std::_Uninit_def_fill_n<DISPLAYCONFIG_MODE_INFO * __ptr64,unsigned __int64,std::allocator<DISPLAYCONFIG_MODE_INFO>,DISPLAYCONFIG_MODE_INFO>'::`1'::catch$0"}
+{"/rva":237332,"/size":48,"/vaddr":6442688276,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAE@@@VNoOp@@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@@@@@YAII@Z"}
+{"/rva":392968,"/size":0,"/vaddr":6442843912,"@id":"??_7CSourceBitsDIBSection@@6B@"}
+{"/rva":379720,"/size":0,"/vaddr":6442830664,"@id":"??_7_Generic_error_category@std@@6B@"}
+{"/rva":438432,"/size":0,"/vaddr":6442889376,"@id":"??_C@_0P@DBLMMNMO@ASTC_4X4_FLOAT?$AA@"}
+{"/rva":368960,"/size":56,"/vaddr":6442819904,"@id":"??_G?$CComObject@VCDXGI2Factory@@@ATL@@UEAAPEAXI@Z"}
+{"/rva":132912,"/size":32,"/vaddr":6442583856,"@id":"?CheckMultiplaneOverlaySupport@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAJPEAUIDXGIResource@@IPEBUDXGI_CHECK_MULTIPLANEOVERLAYSUPPORT_PLANE_INFO@@PEAH2PEAX@Z"}
+{"/rva":25904,"/size":192,"/vaddr":6442476848,"@id":"?CreateDXGIFactoryActualImpl@@YAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":19516,"/size":0,"/vaddr":6442470460,"@id":"?FindAppRegKey@@YA_NPEBDPEADPEA_KPEA_N0I@Z"}
+{"/rva":133328,"/size":0,"/vaddr":6442584272,"@id":"?LUCCompleteLayerConstruction@?$CDelegatingUseCountedObject@V?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@UEAAJXZ"}
+{"/rva":103656,"/size":0,"/vaddr":6442554600,"@id":"?RetrieveKMTHandle@@YAIPEAUIUnknown@@@Z"}
+{"/rva":512536,"/size":0,"/vaddr":6442963480,"@id":"?data@?$_CComChainData@V?$CDXGIResourceImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput5@@@@VCDXGIOutput@@@ATL@@2U_ATL_CHAINDATA@2@A"}
+{"/procedure_size":273,"/rva":26208,"/size":273,"/vaddr":6442477152,"@id":"CreateDXGIFactoryActualImpl2"}
+{"/rva":512032,"/size":0,"/vaddr":6442962976,"@id":"DXGIEtwProviderGuid_Context"}
+{"/rva":496488,"/size":0,"/vaddr":6442947432,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_rtcore_ntuser_sysparams_l1_1_0_dll"}
+{"/procedure_size":19,"/rva":241686,"/size":19,"/vaddr":6442692630,"@id":"`CDXGIOutputDuplication::~CDXGIOutputDuplication'::`1'::dtor$3"}
+{"/procedure_size":23,"/rva":236843,"/size":23,"/vaddr":6442687787,"@id":"`std::_Uninit_def_fill_n<DISPLAYCONFIG_MODE_INFO * __ptr64,unsigned __int64,std::allocator<DISPLAYCONFIG_MODE_INFO>,DISPLAYCONFIG_MODE_INFO>'::`1'::catch$0"}

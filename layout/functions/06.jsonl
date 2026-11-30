@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":232144,"/size":156,"@id":"??$StretchScanline@$0FJ@$0BM@@@YAXPEAEII0II@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":134000,"/size":16,"@id":"?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WMA@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":297672,"/size":218,"@id":"?CreateDisplaySwapChainInternal@CDXGIFactory@@QEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC_INTERNAL@@PEAVCDXGIOutput@@AEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":255836,"/size":196,"@id":"?FillModeDescFromRemoteDesktop@CDXGIOutput@@QEAAXPEAUDXGI_MODE_DESC1@@PEAW4DXGI_MODE_ROTATION@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":133472,"/size":32,"@id":"?GetDesc@CDXGIOutputDuplication@@UEAAXPEAUDXGI_OUTDUPL_DESC@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":129712,"/size":32,"@id":"__imp_load_CombineRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":371673,"/size":27,"@id":"`CDXGI2Factory::CreateDisplaySwapChain'::`1'::catch$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":138234,"/size":46,"@id":"`CDXGIBaseAdapter::InstanceThunks'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":256603,"/size":40,"@id":"`CDXGIOutput::FindClosestMatchingMode'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":290489,"/size":12,"@id":"`CUseCountedObject<CD3D12ResourceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList> >::CUseCountedObject<CD3D12ResourceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList> >'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":229236,"/size":156,"@id":"??$StretchScanline@$0FJ@$0BM@@@YAXPEAEII0II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132560,"/size":16,"@id":"?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WMA@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":296200,"/size":218,"@id":"?CreateDisplaySwapChainInternal@CDXGIFactory@@QEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC_INTERNAL@@PEAVCDXGIOutput@@AEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":253932,"/size":196,"@id":"?FillModeDescFromRemoteDesktop@CDXGIOutput@@QEAAXPEAUDXGI_MODE_DESC1@@PEAW4DXGI_MODE_ROTATION@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132032,"/size":32,"@id":"?GetDesc@CDXGIOutputDuplication@@UEAAXPEAUDXGI_OUTDUPL_DESC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128272,"/size":32,"@id":"__imp_load_CombineRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":369929,"/size":27,"@id":"`CDXGI2Factory::CreateDisplaySwapChain'::`1'::catch$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":136562,"/size":46,"@id":"`CDXGIBaseAdapter::InstanceThunks'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":254699,"/size":40,"@id":"`CDXGIOutput::FindClosestMatchingMode'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":289017,"/size":12,"@id":"`CUseCountedObject<CD3D12ResourceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList> >::CUseCountedObject<CD3D12ResourceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList> >'::`1'::dtor$2"}

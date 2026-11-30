@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":121400,"/size":40,"@id":"??0length_error@std@@QEAA@AEBV01@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":362688,"/size":234,"@id":"??1CDXGILightweightDevice@@IEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":296452,"/size":384,"@id":"?CloseAndSubmitCommandList@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@AEAAXIW4QueueType@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":313792,"/size":16,"@id":"?GetPrivateData@CDXGISwapChain@@UEAAJAEBU_GUID@@PEAIPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":131252,"/size":92,"@id":"IsGetClientRectPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":127616,"/size":32,"@id":"__imp_load_IsRectEmpty"}
-{"/cfg_edges":[],"/instructions":[],"/rva":138990,"/size":37,"@id":"`CDXGIFactory::SampleAdapters'::`1'::catch$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":267493,"/size":27,"@id":"`CDXGIOutput::ModifyGammaControl'::`1'::catch$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":323425,"/size":12,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGIIndirectSwapChain>::SetPrivateDataHelper'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":137324,"/size":12,"@id":"`CMTUseCountedObject<CDXGISwapChain>::CMTUseCountedObject<CDXGISwapChain>'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":245235,"/size":16,"@id":"`CSourceBitsExistingDXGISurface::`scalar deleting destructor''::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":119960,"/size":40,"@id":"??0length_error@std@@QEAA@AEBV01@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":361028,"/size":234,"@id":"??1CDXGILightweightDevice@@IEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":294980,"/size":384,"@id":"?CloseAndSubmitCommandList@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@AEAAXIW4QueueType@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":312144,"/size":16,"@id":"?GetPrivateData@CDXGISwapChain@@UEAAJAEBU_GUID@@PEAIPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129812,"/size":92,"@id":"IsGetClientRectPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":126176,"/size":32,"@id":"__imp_load_IsRectEmpty"}
+{"/cfg_edges":[],"/instructions":[],"/rva":137509,"/size":37,"@id":"`CDXGIFactory::SampleAdapters'::`1'::catch$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":265845,"/size":27,"@id":"`CDXGIOutput::ModifyGammaControl'::`1'::catch$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":321777,"/size":12,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGIIndirectSwapChain>::SetPrivateDataHelper'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":136024,"/size":12,"@id":"`CMTUseCountedObject<CDXGISwapChain>::CMTUseCountedObject<CDXGISwapChain>'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":243331,"/size":16,"@id":"`CSourceBitsExistingDXGISurface::`scalar deleting destructor''::`1'::dtor$1"}

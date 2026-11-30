@@ -1,18 +1,18 @@
-{"/rva":237264,"/size":1348,"/vaddr":6442688208,"@id":"??$_Unguarded_partition@PEAUCDXGIEnumeratedMode@@U?$less@VCDXGIModeDesc@@@std@@@std@@YA?AU?$pair@PEAUCDXGIEnumeratedMode@@PEAU1@@0@PEAUCDXGIEnumeratedMode@@0U?$less@VCDXGIModeDesc@@@0@@Z"}
-{"/rva":28620,"/size":0,"/vaddr":6442479564,"@id":"??0?$CComPtrBase@UIDXGIResource@@@ATL@@IEAA@PEAUIDXGIResource@@@Z"}
-{"/rva":37592,"/size":0,"/vaddr":6442488536,"@id":"??1?$CComObject@VCDXGIAdapter@@@ATL@@UEAA@XZ"}
-{"/rva":204904,"/size":96,"/vaddr":6442655848,"@id":"??1?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@QEAA@XZ"}
-{"/rva":292676,"/size":88,"/vaddr":6442743620,"@id":"??1InterfaceAndModuleRef@@UEAA@XZ"}
-{"/rva":417080,"/size":0,"/vaddr":6442868024,"@id":"??_C@_0CA@DIDMJCOM@DCompositionCreateSurfaceHandle?$AA@"}
-{"/rva":413344,"/size":0,"/vaddr":6442864288,"@id":"??_C@_0P@LDMLAFHI@address?5in?5use?$AA@"}
-{"/rva":124836,"/size":124,"/vaddr":6442575780,"@id":"??_L@YAXPEAX_KHP6AX0@Z2@Z"}
-{"/rva":313264,"/size":0,"/vaddr":6442764208,"@id":"?GetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGIFactory5@@@@UEAAJAEBU_GUID@@PEAIPEAX@Z"}
-{"/rva":135568,"/size":16,"/vaddr":6442586512,"@id":"?Release@?$CMTUseCountedObject@VCDXGISwapChain@@@@WII@EAAKXZ"}
-{"/rva":106056,"/size":132,"/vaddr":6442557000,"@id":"?Set@AutoHRGN@@QEAAAEAV1@PEBUtagRECT@@@Z"}
-{"/procedure_size":161,"/rva":109552,"/size":161,"/vaddr":6442560496,"@id":"CDXGIFactory::RegisterOcclusionStatusEvent"}
-{"/procedure_size":55,"/rva":100220,"/size":55,"/vaddr":6442551164,"@id":"CDXGISwapChain::ObjectLock::Unlock"}
-{"/procedure_size":571,"/rva":115472,"/size":571,"/vaddr":6442566416,"@id":"CDXGISwapChain::SetFullscreenState"}
-{"/procedure_size":12,"/rva":141882,"/size":12,"/vaddr":6442592826,"@id":"`CDXGISwapChain::DestroyBackBuffers'::`1'::dtor$0"}
-{"/procedure_size":47,"/rva":140772,"/size":47,"/vaddr":6442591716,"@id":"`CDXGISwapChain::PresentImplCore'::`1'::dtor$2"}
-{"/procedure_size":12,"/rva":143050,"/size":12,"/vaddr":6442593994,"@id":"`CDXGISwapChain::SetFullscreenState'::`1'::dtor$0"}
-{"/procedure_size":40,"/rva":275246,"/size":40,"/vaddr":6442726190,"@id":"`std::_Hash<std::_Umap_traits<HWND__ * __ptr64,CLazyModule::DCompositionInfo,std::_Uhash_compare<HWND__ * __ptr64,std::hash<HWND__ * __ptr64>,std::equal_to<HWND__ * __ptr64> >,std::allocator<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo> >,0> >::_Insert<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo> & __ptr64,std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo> > > > >'::`1'::catch$0"}
+{"/rva":235424,"/size":1348,"/vaddr":6442686368,"@id":"??$_Unguarded_partition@PEAUCDXGIEnumeratedMode@@U?$less@VCDXGIModeDesc@@@std@@@std@@YA?AU?$pair@PEAUCDXGIEnumeratedMode@@PEAU1@@0@PEAUCDXGIEnumeratedMode@@0U?$less@VCDXGIModeDesc@@@0@@Z"}
+{"/rva":30400,"/size":0,"/vaddr":6442481344,"@id":"??0?$CComPtrBase@UIDXGIResource@@@ATL@@IEAA@PEAUIDXGIResource@@@Z"}
+{"/rva":34360,"/size":0,"/vaddr":6442485304,"@id":"??1?$CComObject@VCDXGIAdapter@@@ATL@@UEAA@XZ"}
+{"/rva":203160,"/size":96,"/vaddr":6442654104,"@id":"??1?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@QEAA@XZ"}
+{"/rva":291204,"/size":88,"/vaddr":6442742148,"@id":"??1InterfaceAndModuleRef@@UEAA@XZ"}
+{"/rva":412984,"/size":0,"/vaddr":6442863928,"@id":"??_C@_0CA@DIDMJCOM@DCompositionCreateSurfaceHandle?$AA@"}
+{"/rva":409224,"/size":0,"/vaddr":6442860168,"@id":"??_C@_0P@LDMLAFHI@address?5in?5use?$AA@"}
+{"/rva":123396,"/size":124,"/vaddr":6442574340,"@id":"??_L@YAXPEAX_KHP6AX0@Z2@Z"}
+{"/rva":264976,"/size":0,"/vaddr":6442715920,"@id":"?GetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGIFactory5@@@@UEAAJAEBU_GUID@@PEAIPEAX@Z"}
+{"/rva":134144,"/size":16,"/vaddr":6442585088,"@id":"?Release@?$CMTUseCountedObject@VCDXGISwapChain@@@@WII@EAAKXZ"}
+{"/rva":104704,"/size":132,"/vaddr":6442555648,"@id":"?Set@AutoHRGN@@QEAAAEAV1@PEBUtagRECT@@@Z"}
+{"/procedure_size":161,"/rva":114608,"/size":161,"/vaddr":6442565552,"@id":"CDXGIFactory::RegisterOcclusionStatusEvent"}
+{"/procedure_size":55,"/rva":99128,"/size":55,"/vaddr":6442550072,"@id":"CDXGISwapChain::ObjectLock::Unlock"}
+{"/procedure_size":571,"/rva":112608,"/size":571,"/vaddr":6442563552,"@id":"CDXGISwapChain::SetFullscreenState"}
+{"/procedure_size":12,"/rva":140394,"/size":12,"/vaddr":6442591338,"@id":"`CDXGISwapChain::DestroyBackBuffers'::`1'::dtor$0"}
+{"/procedure_size":47,"/rva":139284,"/size":47,"/vaddr":6442590228,"@id":"`CDXGISwapChain::PresentImplCore'::`1'::dtor$2"}
+{"/procedure_size":12,"/rva":141659,"/size":12,"/vaddr":6442592603,"@id":"`CDXGISwapChain::SetFullscreenState'::`1'::dtor$0"}
+{"/procedure_size":40,"/rva":273646,"/size":40,"/vaddr":6442724590,"@id":"`std::_Hash<std::_Umap_traits<HWND__ * __ptr64,CLazyModule::DCompositionInfo,std::_Uhash_compare<HWND__ * __ptr64,std::hash<HWND__ * __ptr64>,std::equal_to<HWND__ * __ptr64> >,std::allocator<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo> >,0> >::_Insert<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo> & __ptr64,std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo> > > > >'::`1'::catch$0"}

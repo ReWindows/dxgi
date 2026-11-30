@@ -1,13 +1,13 @@
-{"/rva":205392,"/size":0,"/vaddr":6442656336,"@id":"??1?$CComPtr@UID3D11Texture2D@@@ATL@@QEAA@XZ"}
-{"/rva":292168,"/size":56,"/vaddr":6442743112,"@id":"??1?$CUseCountedObject@V?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@UEAA@XZ"}
-{"/rva":244476,"/size":104,"/vaddr":6442695420,"@id":"??1CETWEvent_IDXGIOutput_TakeOwnership@@QEAA@XZ"}
-{"/rva":354560,"/size":36,"/vaddr":6442805504,"@id":"?UCQueryInterface@CPublicUseCountWatcher@@UEAAJKAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":399824,"/size":0,"/vaddr":6442850768,"@id":"?_entries@?1??_GetEntries@CDXGILightweightDevice@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B"}
-{"/procedure_size":13,"/rva":22380,"/size":13,"/vaddr":6442473324,"@id":"CMTUseCountedObject<CDXGISwapChain>::CFinalReleaseSentinel::~CFinalReleaseSentinel"}
-{"/rva":500456,"/size":0,"/vaddr":6442951400,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntuser_uicontext_ext_l1_1_0_dll"}
-{"/rva":505464,"/size":0,"/vaddr":6442956408,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-errorhandling-l1-1-1"}
+{"/rva":203648,"/size":0,"/vaddr":6442654592,"@id":"??1?$CComPtr@UID3D11Texture2D@@@ATL@@QEAA@XZ"}
+{"/rva":290696,"/size":56,"/vaddr":6442741640,"@id":"??1?$CUseCountedObject@V?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@UEAA@XZ"}
+{"/rva":242560,"/size":104,"/vaddr":6442693504,"@id":"??1CETWEvent_IDXGIOutput_TakeOwnership@@QEAA@XZ"}
+{"/rva":352800,"/size":36,"/vaddr":6442803744,"@id":"?UCQueryInterface@CPublicUseCountWatcher@@UEAAJKAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":395712,"/size":0,"/vaddr":6442846656,"@id":"?_entries@?1??_GetEntries@CDXGILightweightDevice@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B"}
+{"/procedure_size":13,"/rva":24860,"/size":13,"/vaddr":6442475804,"@id":"CMTUseCountedObject<CDXGISwapChain>::CFinalReleaseSentinel::~CFinalReleaseSentinel"}
+{"/rva":496520,"/size":0,"/vaddr":6442947464,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntuser_uicontext_ext_l1_1_0_dll"}
+{"/rva":501528,"/size":0,"/vaddr":6442952472,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-errorhandling-l1-1-1"}
 {"/rva":549520,"/size":0,"/vaddr":6443000464,"@id":"__imp_GetDeviceCaps"}
-{"/procedure_size":12,"/rva":360545,"/size":12,"/vaddr":6442811489,"@id":"`CDXGIAdapter::RegisterVideoMemoryBudgetChangeNotificationEvent'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":290641,"/size":12,"/vaddr":6442741585,"@id":"`TComObject<CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList> >::TComObject<CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList> >'::`1'::dtor$1"}
-{"/procedure_size":15,"/rva":145216,"/size":15,"/vaddr":6442596160,"@id":"`dynamic atexit destructor for 'std::_Error_objects<int>::_System_object''"}
-{"/procedure_size":225,"/rva":25476,"/size":225,"/vaddr":6442476420,"@id":"std::_Hash<std::_Umap_traits<SGuid,CPrivateData,std::_Uhash_compare<SGuid,std::hash<SGuid>,std::equal_to<SGuid> >,std::allocator<std::pair<SGuid const ,CPrivateData> >,0> >::_Insert<std::pair<SGuid const ,CPrivateData> & __ptr64,std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<SGuid const ,CPrivateData> > > > >"}
+{"/procedure_size":12,"/rva":358785,"/size":12,"/vaddr":6442809729,"@id":"`CDXGIAdapter::RegisterVideoMemoryBudgetChangeNotificationEvent'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":289169,"/size":12,"/vaddr":6442740113,"@id":"`TComObject<CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList> >::TComObject<CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList> >'::`1'::dtor$1"}
+{"/procedure_size":15,"/rva":143776,"/size":15,"/vaddr":6442594720,"@id":"`dynamic atexit destructor for 'std::_Error_objects<int>::_System_object''"}
+{"/procedure_size":225,"/rva":27092,"/size":225,"/vaddr":6442478036,"@id":"std::_Hash<std::_Umap_traits<SGuid,CPrivateData,std::_Uhash_compare<SGuid,std::hash<SGuid>,std::equal_to<SGuid> >,std::allocator<std::pair<SGuid const ,CPrivateData> >,0> >::_Insert<std::pair<SGuid const ,CPrivateData> & __ptr64,std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<SGuid const ,CPrivateData> > > > >"}
