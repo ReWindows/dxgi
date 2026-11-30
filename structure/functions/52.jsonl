@@ -8,6 +8,7 @@
 {"@id":"?_GetEntries@?$CDXGIResourceImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter4@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ","symbol_ids":["?_GetEntries@?$CDXGIResourceImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter4@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ"]}
 {"@id":"ATL::`dynamic initializer for '_AtlWinModule''","symbol_ids":["ATL::`dynamic initializer for '_AtlWinModule''"]}
 {"@id":"McGenEventUnregister","symbol_ids":["McGenEventUnregister"]}
+{"@id":"SdbpReadTagData","symbol_ids":["SdbpReadTagData"]}
 {"@id":"__imp_load_MonitorFromWindow","symbol_ids":["__imp_load_MonitorFromWindow"]}
 {"@id":"`ATL::CComObject<CDXGIHMDEmulatedOutput>::CreateInstance'::`1'::catch$1","symbol_ids":["`ATL::CComObject<CDXGIHMDEmulatedOutput>::CreateInstance'::`1'::catch$1"]}
 {"@id":"`CDXGIFactory::EnumAdapterImpl'::`1'::dtor$0","symbol_ids":["`CDXGIFactory::EnumAdapterImpl'::`1'::dtor$0"]}

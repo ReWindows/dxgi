@@ -1,6 +1,9 @@
 {"@id":"??$StretchScanline@$0FI@$0BI@@@YAXPEAEII0II@Z","symbol_ids":["??$StretchScanline@$0FI@$0BI@@@YAXPEAEII0II@Z"]}
 {"@id":"??_E?$CComObject@VCDXGIOutputDuplication@@@ATL@@UEAAPEAXI@Z","symbol_ids":["??_E?$CComObject@VCDXGIOutputDuplication@@@ATL@@UEAAPEAXI@Z","??_G?$CComObject@VCDXGIOutputDuplication@@@ATL@@UEAAPEAXI@Z"]}
 {"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"]}
+{"@id":"?destroy@?$manually_managed_shutdown_aware_object@VFeatureStateManager@details@wil@@@wil@@QEAAXXZ","symbol_ids":["?destroy@?$manually_managed_shutdown_aware_object@VFeatureStateManager@details@wil@@@wil@@QEAAXXZ"]}
+{"@id":"SdbInitDatabaseEx","symbol_ids":["SdbInitDatabaseEx"]}
+{"@id":"SdbpGetPathCustomSdb","symbol_ids":["SdbpGetPathCustomSdb"]}
 {"@id":"`ATL::CComCreator<ATL::CComCachedTearOffObject<CDXGISwapChainDWMLegacy> >::CreateInstance'::`1'::catch$1","symbol_ids":["`ATL::CComCreator<ATL::CComCachedTearOffObject<CDXGISwapChainDWMLegacy> >::CreateInstance'::`1'::catch$1"]}
 {"@id":"`CDestructionNotifier::Destroy'::`1'::dtor$0","symbol_ids":["`CDestructionNotifier::Destroy'::`1'::dtor$0"]}
 {"@id":"`CDriverBlockList::CDriverBlockList'::`1'::dtor$1","symbol_ids":["`CDriverBlockList::CDriverBlockList'::`1'::dtor$1"]}

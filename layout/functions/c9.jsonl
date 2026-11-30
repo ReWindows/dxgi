@@ -1,11 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":358240,"/size":72,"@id":"??$rotate@PEAW4DXGI_GPU_PREFERENCE@@@std@@YAPEAW4DXGI_GPU_PREFERENCE@@PEAW41@00@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":452972,"/size":686,"@id":"??0CD3D12Device@@QEAA@AEBUTConstructorArgs@0@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":153232,"/size":16,"@id":"?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WNA@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":130996,"/size":128,"@id":"?ApplyHighDPIAwareShim@@YA_NPEAUHMONITOR__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":16192,"/size":143,"@id":"?CheckDirectFlipSupport@CDXGISwapChain@@UEAAJIPEAUIDXGIResource@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":340176,"/size":48,"@id":"?D3DKMTGetCachedHybridQueryValue@CDXGKernelEnumeration@@UEAAJPEAU_D3DKMT_HYBRID_LIST@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":137516,"/size":196,"@id":"?QueueBackgroundUsageReporting@EnabledStateManager@details@wil@@QEAAXIAEATwil_details_FeaturePropertyCache@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":473060,"/size":296,"@id":"?SearchStringForValueName@@YAHPEBG0PEA_KPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":346368,"/size":64,"@id":"?SetAppCompatStringPointer@@YAX_KPEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28424,"/size":62,"@id":"?reset@?$unique_storage@U?$resource_policy@PEAU_TP_TIMER@@P6AXPEAU1@@Z$1?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAAXPEAU_TP_TIMER@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":168048,"/size":5,"@id":"wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":362404,"/size":72,"@id":"??$rotate@PEAW4DXGI_GPU_PREFERENCE@@@std@@YAPEAW4DXGI_GPU_PREFERENCE@@PEAW41@00@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":460524,"/size":684,"@id":"??0CD3D12Device@@QEAA@AEBUTConstructorArgs@0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":161584,"/size":16,"@id":"?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WNA@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":137084,"/size":128,"@id":"?ApplyHighDPIAwareShim@@YA_NPEAUHMONITOR__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15664,"/size":140,"@id":"?CheckDirectFlipSupport@CDXGISwapChain@@UEAAJIPEAUIDXGIResource@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":344352,"/size":48,"@id":"?D3DKMTGetCachedHybridQueryValue@CDXGKernelEnumeration@@UEAAJPEAU_D3DKMT_HYBRID_LIST@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":74572,"/size":196,"@id":"?QueueBackgroundUsageReporting@EnabledStateManager@details@wil@@QEAAXIAEATwil_details_FeaturePropertyCache@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":383636,"/size":96,"@id":"?ReportUsageToService@?$Feature@U__WilFeatureTraits_Feature_DXGI_2DListQueries@@@wil@@CAX_NW4ReportingKind@2@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":487448,"/size":296,"@id":"?SearchStringForValueName@@YAHPEBG0PEA_KPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":350512,"/size":64,"@id":"?SetAppCompatStringPointer@@YAX_KPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":568664,"/size":204,"@id":"SdbFindFirstNamedTag"}
+{"/cfg_edges":[],"/instructions":[],"/rva":175536,"/size":5,"@id":"wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''"}

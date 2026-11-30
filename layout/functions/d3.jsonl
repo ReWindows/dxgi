@@ -1,9 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":266980,"/size":104,"@id":"??1?$list@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@V?$allocator@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@2@@std@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":304504,"/size":80,"@id":"??1DXGILogMarkerHelper@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":437732,"/size":252,"@id":"?FinalConstruct@CDXGIIndirectSwapChain@@QEAAXAEBUTConstructorArgs@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":155984,"/size":16,"@id":"?QueryInterface@?$TComObject@VCD3D12Device@@@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":116784,"/size":16,"@id":"?_GetEntries@?$CDXGIResourceImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput6@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":143276,"/size":100,"@id":"__GSHandlerCheckCommon"}
-{"/cfg_edges":[],"/instructions":[],"/rva":273056,"/size":12,"@id":"`CDXGIOutputDuplication::Initialize'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":390966,"/size":12,"@id":"`CDXGISwapChain::CreateHybridFSSurfaces'::`1'::dtor$5"}
-{"/cfg_edges":[],"/instructions":[],"/rva":152490,"/size":24,"@id":"`FindGameConfigFromStoreAndFeatures'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":271044,"/size":104,"@id":"??1?$list@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@V?$allocator@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@2@@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":308436,"/size":80,"@id":"??1DXGILogMarkerHelper@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":445192,"/size":252,"@id":"?FinalConstruct@CDXGIIndirectSwapChain@@QEAAXAEBUTConstructorArgs@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":164400,"/size":16,"@id":"?QueryInterface@?$TComObject@VCD3D12Device@@@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129936,"/size":16,"@id":"?_GetEntries@?$CDXGIResourceImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput6@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":529244,"/size":310,"@id":"AslpFileHasActiveMarkWrapper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":152700,"/size":100,"@id":"__GSHandlerCheckCommon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":159244,"/size":18,"@id":"__imp_load_GetPropW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":277095,"/size":12,"@id":"`CDXGIOutputDuplication::Initialize'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":397034,"/size":12,"@id":"`CDXGISwapChain::CreateHybridFSSurfaces'::`1'::dtor$5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":160842,"/size":24,"@id":"`FindGameConfigFromStoreAndFeatures'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":485604,"/size":44,"@id":"wil::details::lambda_call<<lambda_5082345cca659abf8fc7b2589eaab4c6> >::~lambda_call<<lambda_5082345cca659abf8fc7b2589eaab4c6> >"}

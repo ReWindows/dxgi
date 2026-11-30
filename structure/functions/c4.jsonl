@@ -4,7 +4,7 @@
 {"@id":"?QueryDxgGameConfigStore@@YA?AUDxgGameConfig@@PEAUIGameConfigStore@ExecutionModel@@@Z","symbol_ids":["?QueryDxgGameConfigStore@@YA?AUDxgGameConfig@@PEAUIGameConfigStore@ExecutionModel@@@Z","QueryDxgGameConfigStore"]}
 {"@id":"?SetRotation@CDXGISwapChain@@UEAAJW4DXGI_MODE_ROTATION@@@Z","symbol_ids":["?SetRotation@CDXGISwapChain@@UEAAJW4DXGI_MODE_ROTATION@@@Z","CDXGISwapChain::SetRotation"]}
 {"@id":"?WaitCallback@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_WAIT@@K@Z","symbol_ids":["?WaitCallback@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_WAIT@@K@Z"]}
+{"@id":"AslStringPatternMatchA","symbol_ids":["AslStringPatternMatchA"]}
 {"@id":"__imp_load_EnumDisplayMonitors","symbol_ids":["__imp_load_EnumDisplayMonitors"]}
-{"@id":"`<lambda_d66ecc6b308e33561f76389817559174>::operator()'::`1'::dtor$1","symbol_ids":["`<lambda_d66ecc6b308e33561f76389817559174>::operator()'::`1'::dtor$1"]}
 {"@id":"`CDXGIFactory::FinalConstruct'::`1'::dtor$0","symbol_ids":["`CDXGIFactory::FinalConstruct'::`1'::dtor$0"]}
 {"@id":"`dynamic initializer for 'g_CompatStringCache''","symbol_ids":["`dynamic initializer for 'g_CompatStringCache''"]}

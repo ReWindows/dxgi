@@ -3,4 +3,6 @@
 {"@id":"?ReleaseMarshalData@FtmBase@WRL@Microsoft@@UEAAJPEAUIStream@@@Z","symbol_ids":["?ReleaseMarshalData@FtmBase@WRL@Microsoft@@UEAAJPEAUIStream@@@Z"]}
 {"@id":"?_Cache@?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z","symbol_ids":["?_Cache@?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z"]}
 {"@id":"?_Reallocate@?$vector@V?$CComPtr@UIDXGIResource@@@ATL@@V?$allocator@V?$CComPtr@UIDXGIResource@@@ATL@@@std@@@std@@IEAAX_K@Z","symbol_ids":["?_Reallocate@?$vector@V?$CComPtr@UIDXGIResource@@@ATL@@V?$allocator@V?$CComPtr@UIDXGIResource@@@ATL@@@std@@@std@@IEAAX_K@Z"]}
+{"@id":"SdbTagRefToTagID","symbol_ids":["SdbTagRefToTagID"]}
+{"@id":"SdbpMatchList","symbol_ids":["SdbpMatchList"]}
 {"@id":"`CDXGISwapChain::InitCrossAdapterFence'::`1'::dtor$0","symbol_ids":["`CDXGISwapChain::InitCrossAdapterFence'::`1'::dtor$0"]}

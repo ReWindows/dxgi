@@ -7,4 +7,6 @@
 {"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WJI@EAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WJI@EAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?_Reserve@?$vector@UDISPLAYCONFIG_PATH_INFO@@V?$allocator@UDISPLAYCONFIG_PATH_INFO@@@std@@@std@@IEAAX_K@Z","symbol_ids":["?_Reserve@?$vector@UDISPLAYCONFIG_PATH_INFO@@V?$allocator@UDISPLAYCONFIG_PATH_INFO@@@std@@@std@@IEAAX_K@Z","std::vector<DISPLAYCONFIG_PATH_INFO,std::allocator<DISPLAYCONFIG_PATH_INFO> >::_Reserve"]}
 {"@id":"?default_error_condition@_System_error_category@std@@UEBA?AVerror_condition@2@H@Z","symbol_ids":["?default_error_condition@_System_error_category@std@@UEBA?AVerror_condition@2@H@Z"]}
+{"@id":"RtlUnicodeStringCopy","symbol_ids":["RtlUnicodeStringCopy"]}
+{"@id":"SdbReleaseDatabase$filt$0","symbol_ids":["SdbReleaseDatabase$filt$0"]}
 {"@id":"`SAdapterDesc::GetAdapterIndexByGpuPreference'::`1'::dtor$0","symbol_ids":["`SAdapterDesc::GetAdapterIndexByGpuPreference'::`1'::dtor$0"]}

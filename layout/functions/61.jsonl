@@ -1,10 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":287968,"/size":176,"@id":"??$StretchScanline@$0BI@$0FJ@@@YAXPEAEII0II@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":78000,"/size":496,"@id":"??0CDXGIFactory@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":152288,"/size":12,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$Implements@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$ITypedEventHandler@PEAVCompositorController@Core@Composition@UI@Windows@@PEAUIInspectable@@@Foundation@Windows@@VFtmBase@23@@23@@Details@WRL@Microsoft@@W7EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":341092,"/size":656,"@id":"?ETWRundown@CLazyModule@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":254932,"/size":252,"@id":"?GetContextAndNotifyFailure@ThreadFailureCallbackHolder@details@wil@@SAXPEAUFailureInfo@3@PEAD_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":274256,"/size":32,"@id":"?ReleaseLock@?$CLockedIndirectFactoryChild@VCDXGIOutput@@@@UEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":281588,"/size":192,"@id":"?_Reserve@?$vector@UCallbackRecord@CDestructionNotifier@@V?$allocator@UCallbackRecord@CDestructionNotifier@@@std@@@std@@IEAAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":142701,"/size":12,"@id":"_XcptFilter"}
-{"/cfg_edges":[],"/instructions":[],"/rva":160515,"/size":12,"@id":"`RetrieveKMTHandle'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":168064,"/size":12,"@id":"`dynamic atexit destructor for 'g_CompatStringCache''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":291952,"/size":176,"@id":"??$StretchScanline@$0BI@$0FJ@@@YAXPEAEII0II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":90416,"/size":496,"@id":"??0CDXGIFactory@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":160640,"/size":12,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$Implements@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$ITypedEventHandler@PEAVCompositorController@Core@Composition@UI@Windows@@PEAUIInspectable@@@Foundation@Windows@@VFtmBase@23@@23@@Details@WRL@Microsoft@@W7EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":345268,"/size":656,"@id":"?ETWRundown@CLazyModule@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44044,"/size":158,"@id":"?GetContextAndNotifyFailure@ThreadFailureCallbackHolder@details@wil@@SAXPEAUFailureInfo@3@PEAD_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51736,"/size":476,"@id":"?LogResizeBuffers@CDXGITelemetryHelper@@QEAAXAEBU_LUID@@IIIIIW4DXGI_FORMAT@@11IJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":278304,"/size":32,"@id":"?ReleaseLock@?$CLockedIndirectFactoryChild@VCDXGIOutput@@@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":285572,"/size":192,"@id":"?_Reserve@?$vector@UCallbackRecord@CDestructionNotifier@@V?$allocator@UCallbackRecord@CDestructionNotifier@@@std@@@std@@IEAAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":505592,"/size":360,"@id":"AslStringDuplicate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":152121,"/size":12,"@id":"_XcptFilter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":168325,"/size":12,"@id":"`RetrieveKMTHandle'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":175552,"/size":12,"@id":"`dynamic atexit destructor for 'g_CompatStringCache''"}

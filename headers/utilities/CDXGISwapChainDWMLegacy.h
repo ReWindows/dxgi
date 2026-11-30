@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 30 member(s).
+// Reconstructed from dxgi.dll by Windissect. 32 member(s).
 class CDXGISwapChainDWMLegacy {
 public:
     // Category: Method | Source: PDB Internal
@@ -44,6 +44,9 @@ public:
     // Symbol: ?GetFrameStatisticsDWM@CDXGISwapChainDWMLegacy@@UEAAJPEAUDXGI_FRAME_STATISTICS_DWM@@@Z
     virtual long GetFrameStatisticsDWM(DXGI_FRAME_STATISTICS_DWM *);
     // Category: Accessor | Source: PDB Internal
+    // Symbol: ?GetFrontBufferRenderingCapability@CDXGISwapChainDWMLegacy@@UEAA?AW4DXGI_FRONT_BUFFER_RENDERING_CAPABILITY@@XZ
+    virtual int GetFrontBufferRenderingCapability();
+    // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetHardwareProtection@CDXGISwapChainDWMLegacy@@UEAAJPEAH@Z
     virtual long GetHardwareProtection(int *);
     // Category: Accessor | Source: PDB Internal
@@ -76,6 +79,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?ResizeTarget@CDXGISwapChainDWMLegacy@@UEAAJPEBUDXGI_MODE_DESC@@@Z
     virtual long ResizeTarget(DXGI_MODE_DESC const *);
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?SetFrontBufferRenderingMode@CDXGISwapChainDWMLegacy@@UEAAJH@Z
+    virtual long SetFrontBufferRenderingMode(int);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?SetHardwareProtection@CDXGISwapChainDWMLegacy@@UEAAJH@Z
     virtual long SetHardwareProtection(int);

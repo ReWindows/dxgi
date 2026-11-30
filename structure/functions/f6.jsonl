@@ -2,10 +2,12 @@
 {"@id":"??$_Uninit_copy@PEAUSOutputDesc@@PEAU1@V?$allocator@USOutputDesc@@@std@@@std@@YAPEAUSOutputDesc@@PEAU1@00AEAU?$_Wrap_alloc@V?$allocator@USOutputDesc@@@std@@@0@U_Nonscalar_ptr_iterator_tag@0@@Z","symbol_ids":["??$_Uninit_copy@PEAUSOutputDesc@@PEAU1@V?$allocator@USOutputDesc@@@std@@@std@@YAPEAUSOutputDesc@@PEAU1@00AEAU?$_Wrap_alloc@V?$allocator@USOutputDesc@@@std@@@0@U_Nonscalar_ptr_iterator_tag@0@@Z"]}
 {"@id":"?CreateSwapChainDDAFromHandle@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC1@@PEAXPEAPEAUIDXGISwapChainDWM1@@@Z","symbol_ids":["?CreateSwapChainDDAFromHandle@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC1@@PEAXPEAPEAUIDXGISwapChainDWM1@@@Z"]}
 {"@id":"?D3DKMTEscape@CDXGKernelEnumeration@@UEAAJPEBU_D3DKMT_ESCAPE@@@Z","symbol_ids":["?D3DKMTEscape@CDXGKernelEnumeration@@UEAAJPEBU_D3DKMT_ESCAPE@@@Z"]}
-{"@id":"?Destroy@?$manually_managed_shutdown_aware_object@VFeatureStateManager@details@wil@@@wil@@QEAAXXZ","symbol_ids":["?Destroy@?$manually_managed_shutdown_aware_object@VFeatureStateManager@details@wil@@@wil@@QEAAXXZ","wil::manually_managed_shutdown_aware_object<wil::details::FeatureStateManager>::Destroy"]}
 {"@id":"?RecordFeatureUsage@FeatureStateData@details_abi@wil@@QEAA_NIW4wil_details_ServiceReportingKind@@_K@Z","symbol_ids":["?RecordFeatureUsage@FeatureStateData@details_abi@wil@@QEAA_NIW4wil_details_ServiceReportingKind@@_K@Z","wil::details_abi::FeatureStateData::RecordFeatureUsage"]}
 {"@id":"?Release@?$CComObject@VCDXGIAdapter@@@ATL@@W7EAAKXZ","symbol_ids":["?Release@?$CComObject@VCDXGIAdapter@@@ATL@@W7EAAKXZ"]}
 {"@id":"?SetHandleIntegrityLevel@@YAJPEAX0@Z","symbol_ids":["?SetHandleIntegrityLevel@@YAJPEAX0@Z"]}
+{"@id":"AslFileMappingCreate","symbol_ids":["AslFileMappingCreate"]}
+{"@id":"SdbQueryDataExTagID","symbol_ids":["SdbQueryDataExTagID"]}
+{"@id":"SdbpGetFirstIndexedRecord","symbol_ids":["SdbpGetFirstIndexedRecord"]}
+{"@id":"SdbpSearchDB","symbol_ids":["SdbpSearchDB"]}
 {"@id":"_FindPESection","symbol_ids":["_FindPESection"]}
-{"@id":"`CD3D12Device::Present'::`1'::catch$10","symbol_ids":["`CD3D12Device::Present'::`1'::catch$10"]}
 {"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$1","symbol_ids":["`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$1"]}

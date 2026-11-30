@@ -6,6 +6,8 @@
 {"@id":"?CreateSwapChainValidate@CDXGIFactory@@IEAAXPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC_INTERNAL@@PEAVCDXGIOutput@@_NPEAPEAX@Z","symbol_ids":["?CreateSwapChainValidate@CDXGIFactory@@IEAAXPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC_INTERNAL@@PEAVCDXGIOutput@@_NPEAPEAX@Z","CDXGIFactory::CreateSwapChainValidate"]}
 {"@id":"?Init@AdapterEnumModuleData@@QEAAJXZ","symbol_ids":["?Init@AdapterEnumModuleData@@QEAAJXZ","AdapterEnumModuleData::Init"]}
 {"@id":"?Lock@CAtlModule@ATL@@UEAAJXZ","symbol_ids":["?Lock@CAtlModule@ATL@@UEAAJXZ"]}
+{"@id":"?Release@?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@QEAAXXZ","symbol_ids":["?Release@?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@QEAAXXZ","wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData>::Release"]}
 {"@id":"?erase@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAAEAV12@_K0@Z","symbol_ids":["?erase@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAAEAV12@_K0@Z"]}
+{"@id":"AslEnvGetProcessWowInfo","symbol_ids":["AslEnvGetProcessWowInfo"]}
 {"@id":"McTemplateU0pqppu","symbol_ids":["McTemplateU0pqppu"]}
 {"@id":"__imp_load_GetWindowInfo","symbol_ids":["__imp_load_GetWindowInfo"]}

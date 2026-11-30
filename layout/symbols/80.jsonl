@@ -1,19 +1,19 @@
-{"/rva":118352,"/size":0,"/vaddr":6442569296,"@id":"??1?$CUseCountedObjectRootEx@UILockOwner@@@@QEAA@XZ"}
-{"/rva":510192,"/size":0,"/vaddr":6442961136,"@id":"??_C@_0BE@LBBDPMPA@D3DKMTCreateContext?$AA@"}
-{"/rva":508704,"/size":0,"/vaddr":6442959648,"@id":"??_C@_0BM@NMGMHFLK@MaximizedWindowedFullscreen?$AA@"}
-{"/rva":509040,"/size":0,"/vaddr":6442959984,"@id":"??_C@_0BN@NHIGIJMD@D3DKMTOutputDuplGetFrameInfo?$AA@"}
-{"/rva":554160,"/size":0,"/vaddr":6443005104,"@id":"??_C@_11LOCGONAA@?$AA?$AA@"}
-{"/rva":455680,"/size":64,"/vaddr":6442906624,"@id":"??_G?$CUseCountedObject@VCD3D12Resource@@@@UEAAPEAXI@Z"}
-{"/rva":153280,"/size":0,"/vaddr":6442604224,"@id":"?AddRef@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WBA@EAAKXZ"}
-{"/rva":456672,"/size":412,"/vaddr":6442907616,"@id":"?CloseAndSubmitCommandList@CD3D12Device@@AEAAXIW4QueueType@1@@Z"}
-{"/rva":269648,"/size":144,"/vaddr":6442720592,"@id":"?ConvertNTStatusToHResult@CDXGIOutputDuplication@@AEAAJJ@Z"}
-{"/rva":154416,"/size":16,"/vaddr":6442605360,"@id":"?GetContainingOutput@CDXGISwapChain@@WHI@EAAJPEAPEAUIDXGIOutput@@@Z"}
-{"/rva":44544,"/size":144,"/vaddr":6442495488,"@id":"?GetParent@CDXGIBaseAdapter@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":43916,"/size":116,"/vaddr":6442494860,"@id":"?wil_details_ModifyFeatureData@@YAHPEATwil_details_FeaturePropertyCache@@P6AH0PEAX@Z1@Z"}
-{"/procedure_size":177,"/rva":38320,"/size":177,"/vaddr":6442489264,"@id":"CDXGIAdapter::GetDesc1"}
-{"/procedure_size":101,"/rva":97356,"/size":101,"/vaddr":6442548300,"@id":"CDXGITelemetryHelper::LogGpuPreferenceInfo"}
-{"/rva":502096,"/size":0,"/vaddr":6442953040,"@id":"__imp_??1exception@@UEAA@XZ"}
-{"/procedure_size":93,"/rva":269448,"/size":93,"/vaddr":6442720392,"@id":"`CDXGIOutputDuplication::AcquireNextFrame'::`1'::catch$24"}
-{"/procedure_size":44,"/rva":167626,"/size":44,"/vaddr":6442618570,"@id":"``eh vector destructor iterator''::`1'::fin$0"}
-{"/procedure_size":32,"/rva":161458,"/size":32,"/vaddr":6442612402,"@id":"`std::_List_alloc<0,std::_List_base_types<CDXGIFactory * __ptr64,std::allocator<CDXGIFactory * __ptr64> > >::_Buynode0'::`1'::catch$0"}
-{"/rva":501760,"/size":0,"/vaddr":6442952704,"@id":"api-ms-win-dx-d3dkmt-l1-1-3_NULL_THUNK_DATA"}
+{"/rva":131536,"/size":0,"/vaddr":6442582480,"@id":"??1?$CUseCountedObjectRootEx@UILockOwner@@@@QEAA@XZ"}
+{"/rva":673400,"/size":0,"/vaddr":6443124344,"@id":"??_C@_0BE@NGOIOOF@LazyAttachToMonitor@"}
+{"/rva":678920,"/size":0,"/vaddr":6443129864,"@id":"??_C@_0BO@IMKBDLAF@D3DKMTSetDodIndirectSwapchain@"}
+{"/rva":631936,"/size":0,"/vaddr":6443082880,"@id":"??_C@_0N@KIIEAAIO@network?5down@"}
+{"/rva":463216,"/size":64,"/vaddr":6442914160,"@id":"??_G?$CUseCountedObject@VCD3D12Resource@@@@UEAAPEAXI@Z"}
+{"/rva":161632,"/size":0,"/vaddr":6442612576,"@id":"?AddRef@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WBA@EAAKXZ"}
+{"/rva":464208,"/size":412,"/vaddr":6442915152,"@id":"?CloseAndSubmitCommandList@CD3D12Device@@AEAAXIW4QueueType@1@@Z"}
+{"/rva":273696,"/size":144,"/vaddr":6442724640,"@id":"?ConvertNTStatusToHResult@CDXGIOutputDuplication@@AEAAJJ@Z"}
+{"/rva":162784,"/size":16,"/vaddr":6442613728,"@id":"?GetContainingOutput@CDXGISwapChain@@WHI@EAAJPEAPEAUIDXGIOutput@@@Z"}
+{"/rva":42464,"/size":144,"/vaddr":6442493408,"@id":"?GetParent@CDXGIBaseAdapter@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":68800,"/size":116,"/vaddr":6442519744,"@id":"?wil_details_ModifyFeatureData@@YAHPEATwil_details_FeaturePropertyCache@@P6AH0PEAX@Z1@Z"}
+{"/rva":504684,"/size":216,"/vaddr":6442955628,"@id":"AslGuidToString"}
+{"/procedure_size":186,"/rva":37136,"/size":186,"/vaddr":6442488080,"@id":"CDXGIAdapter::GetDesc1"}
+{"/procedure_size":101,"/rva":81644,"/size":101,"/vaddr":6442532588,"@id":"CDXGITelemetryHelper::LogGpuPreferenceInfo"}
+{"/rva":618408,"/size":0,"/vaddr":6443069352,"@id":"__imp_??1exception@@UEAA@XZ"}
+{"/procedure_size":93,"/rva":273496,"/size":93,"/vaddr":6442724440,"@id":"`CDXGIOutputDuplication::AcquireNextFrame'::`1'::catch$24"}
+{"/procedure_size":44,"/rva":175116,"/size":44,"/vaddr":6442626060,"@id":"``eh vector destructor iterator''::`1'::fin$0"}
+{"/procedure_size":114,"/rva":301252,"/size":114,"/vaddr":6442752196,"@id":"std::_Remove_if<CDXGIEnumeratedMode *,<lambda_bec204ad8990658612c367a265bb9869> >"}
+{"/rva":617856,"/size":0,"/vaddr":6443068800,"@id":"api-ms-win-dx-d3dkmt-l1-1-3_NULL_THUNK_DATA"}

@@ -3,6 +3,7 @@
 {"@id":"?IsNonSequenceConsumer@CDXGIIndirectSwapChain@@AEAA_NXZ","symbol_ids":["?IsNonSequenceConsumer@CDXGIIndirectSwapChain@@AEAA_NXZ"]}
 {"@id":"?message@_Generic_error_category@std@@UEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@2@H@Z","symbol_ids":["?message@_Generic_error_category@std@@UEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@2@H@Z"]}
 {"@id":"McTemplateU0pqqqqqq","symbol_ids":["McTemplateU0pqqqqqq"]}
+{"@id":"SdbGuestHostArchsToRuntimePlatformFlag","symbol_ids":["SdbGuestHostArchsToRuntimePlatformFlag"]}
 {"@id":"__DllMainCRTStartup$fin$8","symbol_ids":["__DllMainCRTStartup$fin$8"]}
 {"@id":"`CDXGIOutput::FindClosestMatchingModeImpl'::`1'::catch$23","symbol_ids":["`CDXGIOutput::FindClosestMatchingModeImpl'::`1'::catch$23"]}
 {"@id":"`CMTUseCountedObject<CDXGIIndirectSwapChain>::CMTUseCountedObject<CDXGIIndirectSwapChain>'::`1'::dtor$1","symbol_ids":["`CMTUseCountedObject<CDXGIIndirectSwapChain>::CMTUseCountedObject<CDXGIIndirectSwapChain>'::`1'::dtor$1"]}

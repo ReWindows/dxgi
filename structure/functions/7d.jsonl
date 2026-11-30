@@ -8,5 +8,3 @@
 {"@id":"`ATL::CComObject<CDXGIAdapter>::CreateInstance'::`1'::dtor$0","symbol_ids":["`ATL::CComObject<CDXGIAdapter>::CreateInstance'::`1'::dtor$0"]}
 {"@id":"`CDXGIFactory::FinalConstruct'::`1'::catch$7","symbol_ids":["`CDXGIFactory::FinalConstruct'::`1'::catch$7"]}
 {"@id":"`NotificationRegistry::RegisterWindowMessageA'::`1'::dtor$0","symbol_ids":["`NotificationRegistry::RegisterWindowMessageA'::`1'::dtor$0"]}
-{"@id":"`std::_Unguarded_partition<SAdapterDesc * __ptr64>'::`1'::dtor$6","symbol_ids":["`std::_Unguarded_partition<SAdapterDesc * __ptr64>'::`1'::dtor$6"]}
-{"@id":"`std::_Uninit_def_fill_n<DISPLAYCONFIG_PATH_INFO * __ptr64,unsigned __int64,std::allocator<DISPLAYCONFIG_PATH_INFO>,DISPLAYCONFIG_PATH_INFO>'::`1'::catch$0","symbol_ids":["`std::_Uninit_def_fill_n<DISPLAYCONFIG_PATH_INFO * __ptr64,unsigned __int64,std::allocator<DISPLAYCONFIG_PATH_INFO>,DISPLAYCONFIG_PATH_INFO>'::`1'::catch$0"]}

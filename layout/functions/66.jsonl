@@ -1,14 +1,16 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":285712,"/size":80,"@id":"??$Sample@$0FI@@@YAXPEAEPEAM@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":266912,"/size":68,"@id":"??1?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGIFactory7@@@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":338576,"/size":40,"@id":"??1DCompositionSprite@CLazyModule@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":142524,"/size":12,"@id":"??__C@YAXPEAX0_K1P6AX00@ZP6AX0@Z@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":66156,"/size":32,"@id":"?IsRemoteXddmOutput@CDXGIOutput@@QEAA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":278628,"/size":204,"@id":"?NumOutputs@CDXGIAdapter@@QEAAII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":260020,"/size":40,"@id":"?ResultStringSize@details@wil@@YA_KPEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":381272,"/size":160,"@id":"?push_back@?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@QEAAXAEBUSAdapterDesc@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":136336,"/size":62,"@id":"?reset@?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAX$0A@$$T@details@wil@@@details@wil@@QEAAXPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":144106,"/size":139,"@id":"__imp_load_EnumDisplayDevicesW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":461978,"/size":12,"@id":"`CD3D12Device::GetCaps'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":385600,"/size":12,"@id":"`CDXGISwapChain::AddUseBuffer'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":166250,"/size":27,"@id":"`CDXGISwapChain::CPrepWin32Sentinel::~CPrepWin32Sentinel'::`1'::catch$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":159293,"/size":32,"@id":"`std::vector<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo> > > >,std::_Wrap_alloc<std::allocator<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo> > > > > > >::_Reallocate'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":289696,"/size":80,"@id":"??$Sample@$0FI@@@YAXPEAEPEAM@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":270976,"/size":68,"@id":"??1?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGIFactory7@@@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":342720,"/size":40,"@id":"??1DCompositionSprite@CLazyModule@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":481400,"/size":40,"@id":"??1TraceLoggingProvider@wil@@MEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":151944,"/size":12,"@id":"??__C@YAXPEAX0_K1P6AX00@ZP6AX0@Z@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":77956,"/size":100,"@id":"?GetCurrentFeatureEnabledState@?$Feature@U__WilFeatureTraits_Feature_DXGI_eFSE_OnByDefaultWithPromotion@@@wil@@CA?AW4wil_details_CachedFeatureEnabledState@@_NPEAW4wil_details_CachedHasNotificationState@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":122312,"/size":32,"@id":"?IsRemoteXddmOutput@CDXGIOutput@@QEAA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":282836,"/size":204,"@id":"?NumOutputs@CDXGIAdapter@@QEAAII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":264832,"/size":40,"@id":"?ResultStringSize@details@wil@@YA_KPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":387152,"/size":160,"@id":"?push_back@?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@QEAAXAEBUSAdapterDesc@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":461948,"/size":82,"@id":"ScopeExit<<lambda_cb495fc412b160a1037eb8bc6b3a731b> >::~ScopeExit<<lambda_cb495fc412b160a1037eb8bc6b3a731b> >"}
+{"/cfg_edges":[],"/instructions":[],"/rva":153530,"/size":139,"@id":"__imp_load_EnumDisplayDevicesW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":469614,"/size":12,"@id":"`CD3D12Device::GetCaps'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":391576,"/size":12,"@id":"`CDXGISwapChain::AddUseBuffer'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":173599,"/size":27,"@id":"`CDXGISwapChain::CPrepWin32Sentinel::~CPrepWin32Sentinel'::`1'::catch$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":362037,"/size":12,"@id":"`std::_Unguarded_partition<SAdapterDesc *>'::`1'::dtor$12"}

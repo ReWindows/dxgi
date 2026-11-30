@@ -1,10 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":285616,"/size":96,"@id":"??$Sample@$0FH@@@YAXPEAEPEAM@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":115072,"/size":413,"@id":"??1HybridInfo@CDXGISwapChain@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":339628,"/size":198,"@id":"?CheckDxgiDebugDll@@YAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":98480,"/size":446,"@id":"?CheckInterfaceSupport@CDXGIAdapter@@UEAAJAEBU_GUID@@PEAT_LARGE_INTEGER@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":256616,"/size":44,"@id":"?InternalRelease@?$ComPtr@UIActivationFactory@@@WRL@Microsoft@@IEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":259112,"/size":40,"@id":"?RecordReturn@details@wil@@YAHJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":167204,"/size":84,"@id":"__DllMainCRTStartup$filt$4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":163814,"/size":12,"@id":"`CDXGIFactory::MakeWindowAssociation'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":163948,"/size":12,"@id":"`CLazyModule::CLazyModule'::`1'::dtor$8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":159552,"/size":32,"@id":"`std::_List_alloc<0,std::_List_base_types<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo>,std::allocator<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo> > > >::_Buynode0'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":289600,"/size":96,"@id":"??$Sample@$0FH@@@YAXPEAEPEAM@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56048,"/size":413,"@id":"??1HybridInfo@CDXGISwapChain@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":343800,"/size":198,"@id":"?CheckDxgiDebugDll@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":116272,"/size":465,"@id":"?CheckInterfaceSupport@CDXGIAdapter@@UEAAJAEBU_GUID@@PEAT_LARGE_INTEGER@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":263816,"/size":44,"@id":"?InternalRelease@?$ComPtr@UIActivationFactory@@@WRL@Microsoft@@IEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37100,"/size":36,"@id":"?RecordReturn@details@wil@@YAHJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":521752,"/size":976,"@id":"AslFileAllocAndGetAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":577472,"/size":320,"@id":"SdbpGetPathAppraiser"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174694,"/size":84,"@id":"__DllMainCRTStartup$filt$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":168780,"/size":12,"@id":"`CDXGIFactory::MakeWindowAssociation'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":168914,"/size":12,"@id":"`CLazyModule::CLazyModule'::`1'::dtor$8"}

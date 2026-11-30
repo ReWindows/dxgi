@@ -11,7 +11,10 @@
 {"@id":"?PresentFullscreenFlip@CDXGISwapChain@@AEAAJPEAUIDXGIResource@@0IIPEAU_D3DKMT_PRESENT@@@Z","symbol_ids":["?PresentFullscreenFlip@CDXGISwapChain@@AEAAJPEAUIDXGIResource@@0IIPEAU_D3DKMT_PRESENT@@@Z","CDXGISwapChain::PresentFullscreenFlip"]}
 {"@id":"?QueryInterface@?$CComObject@VCDXGIAdapter@@@ATL@@WII@EAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@?$CComObject@VCDXGIAdapter@@@ATL@@WII@EAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?RecordHRESULTAlways@@YAXJPEBD0H@Z","symbol_ids":["?RecordHRESULTAlways@@YAXJPEBD0H@Z","?RecordJournal@@YAXIPEBD_N@Z"]}
+{"@id":"?ReportTelemetryFailure@TraceLoggingProvider@wil@@IEAAXAEBUFailureInfo@2@@Z","symbol_ids":["?ReportTelemetryFailure@TraceLoggingProvider@wil@@IEAAXAEBUFailureInfo@2@@Z"]}
+{"@id":"AslEnvGetSysNativeDirPathForGuestBuf","symbol_ids":["AslEnvGetSysNativeDirPathForGuestBuf"]}
 {"@id":"McTemplateU0pqqZRZR","symbol_ids":["McTemplateU0pqqZRZR"]}
 {"@id":"__imp_load_RoGetMatchingRestrictedErrorInfo","symbol_ids":["__imp_load_RoGetMatchingRestrictedErrorInfo"]}
 {"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$10","symbol_ids":["`CD3D12Device::CD3D12Device'::`1'::dtor$10"]}
 {"@id":"`CDXGIFactory::OnPrintScreen'::`1'::catch$8","symbol_ids":["`CDXGIFactory::OnPrintScreen'::`1'::catch$8"]}
+{"@id":"`std::_Unguarded_partition<SAdapterDesc *>'::`1'::dtor$8","symbol_ids":["`std::_Unguarded_partition<SAdapterDesc *>'::`1'::dtor$8"]}

@@ -1,7 +1,11 @@
 {"@id":"??$StretchScanline@$09$0FF@@@YAXPEAEII0II@Z","symbol_ids":["??$StretchScanline@$09$0FF@@@YAXPEAEII0II@Z"]}
 {"@id":"?AddRef@?$CComObject@VCDXGIAdapter@@@ATL@@W7EAAKXZ","symbol_ids":["?AddRef@?$CComObject@VCDXGIAdapter@@@ATL@@W7EAAKXZ","?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@W7EAAKXZ","?AddRef@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@W7EAAKXZ","?AddRef@?$CComObject@VCDXGILightweightDevice@@@ATL@@W7EAAKXZ","?AddRef@?$CComObject@VCDXGIOutput@@@ATL@@W7EAAKXZ","?AddRef@?$CComObject@VCDXGIOutputDuplication@@@ATL@@W7EAAKXZ"]}
+{"@id":"?GetFrontBufferRenderingCapability@CDXGISwapChain@@UEAA?AW4DXGI_FRONT_BUFFER_RENDERING_CAPABILITY@@XZ","symbol_ids":["?GetFrontBufferRenderingCapability@CDXGISwapChain@@UEAA?AW4DXGI_FRONT_BUFFER_RENDERING_CAPABILITY@@XZ"]}
 {"@id":"?Init@StereoModuleData@@QEAAXPEA_N0@Z","symbol_ids":["?Init@StereoModuleData@@QEAAXPEA_N0@Z","StereoModuleData::Init"]}
+{"@id":"?LogSetMaximumFrameLatency@CDXGITelemetryHelper@@QEAAXAEBU_LUID@@II@Z","symbol_ids":["?LogSetMaximumFrameLatency@CDXGITelemetryHelper@@QEAAXAEBU_LUID@@II@Z"]}
 {"@id":"?ReportFailure_Hr@details@wil@@YAXPEAXIPEBD110W4FailureType@2@J@Z","symbol_ids":["?ReportFailure_Hr@details@wil@@YAXPEAXIPEBD110W4FailureType@2@J@Z"]}
 {"@id":"?ValidFlipFormat@@YA_NW4DXGI_FORMAT@@@Z","symbol_ids":["?ValidFlipFormat@@YA_NW4DXGI_FORMAT@@@Z","ValidFlipFormat"]}
+{"@id":"?reset@?$unique_storage@U?$resource_policy@PEAU_TP_TIMER@@P6AXPEAU1@@Z$1?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAAXPEAU_TP_TIMER@@@Z","symbol_ids":["?reset@?$unique_storage@U?$resource_policy@PEAU_TP_TIMER@@P6AXPEAU1@@Z$1?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAAXPEAU_TP_TIMER@@@Z"]}
+{"@id":"SdbpGetCurrentOSKind","symbol_ids":["SdbpGetCurrentOSKind"]}
 {"@id":"`CDXGIFactory::SampleAdapters'::`1'::dtor$0","symbol_ids":["`CDXGIFactory::SampleAdapters'::`1'::dtor$0"]}
 {"@id":"`CLazyModule::DCompositionInfo::UpdateComposition'::`1'::dtor$6","symbol_ids":["`CLazyModule::DCompositionInfo::UpdateComposition'::`1'::dtor$6"]}

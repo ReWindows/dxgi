@@ -1,7 +1,11 @@
+{"@id":"<lambda_d51448ba32f8ef42e59400edd4566183>::<lambda_invoker_cdecl>","symbol_ids":["<lambda_d51448ba32f8ef42e59400edd4566183>::<lambda_invoker_cdecl>"]}
 {"@id":"??0?$SPresentArgsCore@UCDXGISwapChainWrapper@@@@QEAA@PEAUCDXGISwapChainWrapper@@W4EPresentEntryPoint@@USPresentFlags@@I@Z","symbol_ids":["??0?$SPresentArgsCore@UCDXGISwapChainWrapper@@@@QEAA@PEAUCDXGISwapChainWrapper@@W4EPresentEntryPoint@@USPresentFlags@@I@Z","SPresentArgsCore<CDXGISwapChainWrapper>::SPresentArgsCore<CDXGISwapChainWrapper>"]}
 {"@id":"??1CCreateFullscreenSentinel@CDXGISwapChain@@QEAA@XZ","symbol_ids":["??1CCreateFullscreenSentinel@CDXGISwapChain@@QEAA@XZ","CDXGISwapChain::CCreateFullscreenSentinel::~CCreateFullscreenSentinel"]}
 {"@id":"?FreeProcessHeap@details@wil@@YAXPEAX@Z","symbol_ids":["?FreeProcessHeap@details@wil@@YAXPEAX@Z"]}
 {"@id":"?GetCurrentFeatureEnabledState@?$Feature@U__WilFeatureTraits_Feature_DXGI_eFSE_Enablement_Policy@@@wil@@CA?AW4wil_details_CachedFeatureEnabledState@@_NPEAW4wil_details_CachedHasNotificationState@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$Feature@U__WilFeatureTraits_Feature_DXGI_eFSE_Enablement_Policy@@@wil@@CA?AW4wil_details_CachedFeatureEnabledState@@_NPEAW4wil_details_CachedHasNotificationState@@PEAH@Z"]}
+{"@id":"?GetParentExeFullPath@@YAJ_NPEAPEBG@Z","symbol_ids":["?GetParentExeFullPath@@YAJ_NPEAPEBG@Z"]}
+{"@id":"?QueryDirectXDatabaseImpl@SdbHelper@@AEAAJPEBGKPEAXPEAI0_NP6AXJPEBD4H@Z@Z","symbol_ids":["?QueryDirectXDatabaseImpl@SdbHelper@@AEAAJPEBGKPEAXPEAI0_NP6AXJPEBD4H@Z@Z"]}
+{"@id":"?QueryInterface@CLockOwner@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@CLockOwner@@UEAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?RecordUsage@FeatureStateData@details_abi@wil@@QEAAXXZ","symbol_ids":["?RecordUsage@FeatureStateData@details_abi@wil@@QEAAXXZ"]}
 {"@id":"?SetBackgroundColor@CDXGISwapChain@@UEAAJPEBU_D3DCOLORVALUE@@@Z","symbol_ids":["?SetBackgroundColor@CDXGISwapChain@@UEAAJPEBU_D3DCOLORVALUE@@@Z"]}
 {"@id":"?SetBufferDesc@ProxyFlipInfo@CDXGISwapChain@@QEAAXAEBUBACK_BUFFER_DESC@@@Z","symbol_ids":["?SetBufferDesc@ProxyFlipInfo@CDXGISwapChain@@QEAAXAEBUBACK_BUFFER_DESC@@@Z"]}

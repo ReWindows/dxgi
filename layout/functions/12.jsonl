@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":294704,"/size":144,"@id":"??$WritePixel@$0FF@@@YAXPEAEPEBM@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":267244,"/size":80,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAHAAFH@@@V?$Valid@$0IIHKAACG@@@V?$Valid@$0IIHKAAAB@@@V?$Valid@$0IIHKAAAE@@@VNoOp@@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@@@VDXGIContractHrBase@@@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":339132,"/size":180,"@id":"?AcquireExclusiveModeMutex@CModule@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":126568,"/size":73,"@id":"?LogResizeBuffersFullscreenProxyModeEvent@CDXGITelemetryHelper@@QEAAXPEAUDXGI_SWAP_CHAIN_DESC_INTERNAL@@PEAUIDXGIResource@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32500,"/size":132,"@id":"?Record@UsageIndexes@details_abi@wil@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":280080,"/size":28,"@id":"?SetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput6@@@@UEAAJAEBU_GUID@@IPEBX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":150016,"/size":84,"@id":"?wil_details_CaptureReportedUsageCallback@@YAHPEATwil_details_FeaturePropertyCache@@PEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":168144,"/size":5,"@id":"ATL::`dynamic atexit destructor for '_AtlWinModule''"}
-{"/cfg_edges":[],"/instructions":[],"/rva":144281,"/size":18,"@id":"__imp_load_EnumDisplaySettingsW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":166695,"/size":12,"@id":"`CDXGISwapChain::ValidateResizeBuffers'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":298688,"/size":144,"@id":"??$WritePixel@$0FF@@@YAXPEAEPEBM@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":271292,"/size":80,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAHAAFH@@@V?$Valid@$0IIHKAACG@@@V?$Valid@$0IIHKAAAB@@@V?$Valid@$0IIHKAAAE@@@VNoOp@@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@@@VDXGIContractHrBase@@@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":343324,"/size":180,"@id":"?AcquireExclusiveModeMutex@CModule@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51656,"/size":73,"@id":"?LogResizeBuffersFullscreenProxyModeEvent@CDXGITelemetryHelper@@QEAAXPEAUDXGI_SWAP_CHAIN_DESC_INTERNAL@@PEAUIDXGIResource@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":68996,"/size":132,"@id":"?Record@UsageIndexes@details_abi@wil@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":284112,"/size":28,"@id":"?SetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput6@@@@UEAAJAEBU_GUID@@IPEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":175632,"/size":5,"@id":"ATL::`dynamic atexit destructor for '_AtlWinModule''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":503800,"/size":228,"@id":"AslRegistryGetUInt32_UStr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":153705,"/size":18,"@id":"__imp_load_EnumDisplaySettingsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":390182,"/size":12,"@id":"`<lambda_4f6df00467cbe2667467aaf5acf46b87>::operator()'::`1'::dtor$0"}

@@ -1,12 +1,15 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":283568,"/size":32,"@id":"??$CopyDMF@$02@@YAXAEAVCDXGIModeDesc@@AEBV0@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":286064,"/size":148,"@id":"??$StretchScanline@$09$0BI@@@YAXPEAEII0II@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":337964,"/size":12,"@id":"??1?$ComPtr@UIActivationFactory@@@WRL@Microsoft@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":76528,"/size":128,"@id":"?CompatValue@@YAHPEBDPEA_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50004,"/size":100,"@id":"?Dupe@NotificationRecord@NotificationRegistry@@QEAA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":23696,"/size":132,"@id":"?IsStereoEnabled@CDXGIFactory@@UEAAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51480,"/size":140,"@id":"?RemoveSwapChain@CLazyModule@@QEAAXPEAVCDXGISwapChain@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":442944,"/size":28,"@id":"?_Break@CComObjectRootBase@ATL@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":430016,"/size":132,"@id":"McTemplateU0pqt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":424488,"/size":220,"@id":"McTemplateU0pqtpppuq"}
-{"/cfg_edges":[],"/instructions":[],"/rva":144070,"/size":18,"@id":"__imp_load_OffsetRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":460183,"/size":41,"@id":"`CD3D12Device::CreateSurfaceInternalExtended'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":287552,"/size":32,"@id":"??$CopyDMF@$02@@YAXAEAVCDXGIModeDesc@@AEBV0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":290048,"/size":148,"@id":"??$StretchScanline@$09$0BI@@@YAXPEAEII0II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":342140,"/size":12,"@id":"??1?$ComPtr@UIActivationFactory@@@WRL@Microsoft@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":88528,"/size":128,"@id":"?CompatValue@@YAHPEBDPEA_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":54132,"/size":108,"@id":"?Dupe@NotificationRecord@NotificationRegistry@@QEAA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13808,"/size":134,"@id":"?IsStereoEnabled@CDXGIFactory@@UEAAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55772,"/size":140,"@id":"?RemoveSwapChain@CLazyModule@@QEAAXPEAVCDXGISwapChain@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":482832,"/size":112,"@id":"?ReportFailure_NtStatus@details@wil@@YAJPEAXIPEBD110W4FailureType@2@J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":450544,"/size":28,"@id":"?_Break@CComObjectRootBase@ATL@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":437152,"/size":132,"@id":"McTemplateU0pqt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":431364,"/size":220,"@id":"McTemplateU0pqtpppuq"}
+{"/cfg_edges":[],"/instructions":[],"/rva":539016,"/size":108,"@id":"SdbTagIDToTagRef"}
+{"/cfg_edges":[],"/instructions":[],"/rva":153494,"/size":18,"@id":"__imp_load_OffsetRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":467798,"/size":41,"@id":"`CD3D12Device::CreateSurfaceInternalExtended'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":175696,"/size":29,"@id":"`dynamic atexit destructor for 'DirectXDatabaseHelperTelemetry::m_piiFilter''"}

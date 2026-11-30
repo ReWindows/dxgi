@@ -12,4 +12,3 @@
 {"@id":"IsXboxGetMultiplaneOverlayPriorityPresent","symbol_ids":["IsXboxGetMultiplaneOverlayPriorityPresent"]}
 {"@id":"`CDXGISwapChain::ScenarioResizeTarget'::`1'::catch$18","symbol_ids":["`CDXGISwapChain::ScenarioResizeTarget'::`1'::catch$18"]}
 {"@id":"`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$9","symbol_ids":["`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$9"]}
-{"@id":"`std::_Uninit_move<ATL::CComPtr<IDXGIResource> * __ptr64,ATL::CComPtr<IDXGIResource> * __ptr64,std::allocator<ATL::CComPtr<IDXGIResource> >,ATL::CComPtr<IDXGIResource> >'::`1'::catch$1","symbol_ids":["`std::_Uninit_move<ATL::CComPtr<IDXGIResource> * __ptr64,ATL::CComPtr<IDXGIResource> * __ptr64,std::allocator<ATL::CComPtr<IDXGIResource> >,ATL::CComPtr<IDXGIResource> >'::`1'::catch$1"]}

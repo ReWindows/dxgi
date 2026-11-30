@@ -7,6 +7,7 @@
 {"@id":"?WatchdogThreadWindowProc@@YA_JPEAUHWND__@@I_K_J@Z","symbol_ids":["?WatchdogThreadWindowProc@@YA_JPEAUHWND__@@I_K_J@Z"]}
 {"@id":"?WilApiImpl_UnsubscribeFeatureStateChangeNotification@details@wil@@YAXPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z","symbol_ids":["?WilApiImpl_UnsubscribeFeatureStateChangeNotification@details@wil@@YAXPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z"]}
 {"@id":"ApiSetQueryApiSetPresence","symbol_ids":["ApiSetQueryApiSetPresence"]}
+{"@id":"RtlStringCchCopyW","symbol_ids":["RtlStringCchCopyW"]}
 {"@id":"__imp_load_UnionRect","symbol_ids":["__imp_load_UnionRect"]}
 {"@id":"`CDXGIFactory::CreateIndirectSwapChainImpl'::`1'::dtor$3","symbol_ids":["`CDXGIFactory::CreateIndirectSwapChainImpl'::`1'::dtor$3"]}
 {"@id":"`dynamic initializer for 'std::_Error_objects<int>::_Generic_object''","symbol_ids":["`dynamic initializer for 'std::_Error_objects<int>::_Generic_object''"]}

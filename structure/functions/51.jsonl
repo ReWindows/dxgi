@@ -1,3 +1,4 @@
 {"@id":"?QueryInterface@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@UEAAJAEBU_GUID@@PEAPEAX@Z","?QueryInterface@?$CUseCountedObject@VCD3D12Resource@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?SetPrivateDataInterface@CD3D12Resource@@W7EAAJAEBU_GUID@@PEBUIUnknown@@@Z","symbol_ids":["?SetPrivateDataInterface@CD3D12Resource@@W7EAAJAEBU_GUID@@PEBUIUnknown@@@Z"]}
+{"@id":"SdbGetFirstChild","symbol_ids":["SdbGetFirstChild"]}
 {"@id":"__imp_load_OpenClipboard","symbol_ids":["__imp_load_OpenClipboard"]}

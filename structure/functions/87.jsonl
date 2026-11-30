@@ -3,4 +3,7 @@
 {"@id":"?HRESULTFromNTSTATUS@@YAJJ@Z","symbol_ids":["?HRESULTFromNTSTATUS@@YAJJ@Z","HRESULTFromNTSTATUS"]}
 {"@id":"?RecordJournalImpl@CModule@@QEAAXIPEBD_N@Z","symbol_ids":["?RecordJournalImpl@CModule@@QEAAXIPEBD_N@Z","CModule::RecordJournalImpl"]}
 {"@id":"?_Reserve@?$vector@GV?$allocator@G@std@@@std@@IEAAX_K@Z","symbol_ids":["?_Reserve@?$vector@GV?$allocator@G@std@@@std@@IEAAX_K@Z"]}
+{"@id":"AslGuidFromStringN","symbol_ids":["AslGuidFromStringN"]}
+{"@id":"AslHashFree","symbol_ids":["AslHashFree"]}
+{"@id":"SdbGetItemFromItemRef$filt$0","symbol_ids":["SdbGetItemFromItemRef$filt$0"]}
 {"@id":"`wil::details_abi::ProcessLocalStorageData<wil::details_abi::ProcessLocalData>::Release'::`1'::dtor$0","symbol_ids":["`wil::details_abi::ProcessLocalStorageData<wil::details_abi::ProcessLocalData>::Release'::`1'::dtor$0"]}

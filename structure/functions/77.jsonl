@@ -6,4 +6,6 @@
 {"@id":"?IsWindowedStereoEnabled@CDXGIFactory@@UEAAHXZ","symbol_ids":["?IsWindowedStereoEnabled@CDXGIFactory@@UEAAHXZ"]}
 {"@id":"?LogSwapChainStatus@CDXGITelemetryHelper@@QEAAXAEBUSwapChainStatus@1@@Z","symbol_ids":["?LogSwapChainStatus@CDXGITelemetryHelper@@QEAAXAEBUSwapChainStatus@1@@Z"]}
 {"@id":"?ThrowResultExceptionInternal@details@wil@@YAXAEBUFailureInfo@2@@Z","symbol_ids":["?ThrowResultExceptionInternal@details@wil@@YAXAEBUFailureInfo@2@@Z"]}
+{"@id":"SdbpCleanupLocalDatabaseSupport","symbol_ids":["SdbpCleanupLocalDatabaseSupport"]}
 {"@id":"`CD3D12Device::OpenSharedResource1'::`1'::dtor$0","symbol_ids":["`CD3D12Device::OpenSharedResource1'::`1'::dtor$0"]}
+{"@id":"`CDXGISwapChain::ValidateResizeBuffers'::`1'::dtor$3","symbol_ids":["`CDXGISwapChain::ValidateResizeBuffers'::`1'::dtor$3"]}

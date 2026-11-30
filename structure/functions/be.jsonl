@@ -6,3 +6,4 @@
 {"@id":"?name@_System_error_category@std@@UEBAPEBDXZ","symbol_ids":["?name@_System_error_category@std@@UEBAPEBDXZ"]}
 {"@id":"__imp_load_CreateCompatibleDC","symbol_ids":["__imp_load_CreateCompatibleDC"]}
 {"@id":"`CDXGIOutputDuplication::Initialize'::`1'::dtor$1","symbol_ids":["`CDXGIOutputDuplication::Initialize'::`1'::dtor$1"]}
+{"@id":"`ProxyWindow::PromoteWindowHelper'::`1'::dtor$1","symbol_ids":["`ProxyWindow::PromoteWindowHelper'::`1'::dtor$1"]}

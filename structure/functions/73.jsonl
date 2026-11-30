@@ -1,10 +1,11 @@
 {"@id":"??$StretchScanline@$0BM@$0FJ@@@YAXPEAEII0II@Z","symbol_ids":["??$StretchScanline@$0BM@$0FJ@@@YAXPEAEII0II@Z","??$StretchScanline@$0BN@$0FJ@@@YAXPEAEII0II@Z"]}
 {"@id":"?CompatValueImpl@@YAHPEBDPEA_K_N@Z","symbol_ids":["?CompatValueImpl@@YAHPEBDPEA_K_N@Z","CompatValueImpl"]}
+{"@id":"?CreateProxyWindow@ProxyWindow@@QEAAJPEAUHWND__@@AEBUtagRECT@@W4ProxyWindowBehavior@@@Z","symbol_ids":["?CreateProxyWindow@ProxyWindow@@QEAAJPEAUHWND__@@AEBUtagRECT@@W4ProxyWindowBehavior@@@Z"]}
 {"@id":"?InsertSwapChain@CDXGIFactory@@QEAAXPEAVCDXGISwapChain@@@Z","symbol_ids":["?InsertSwapChain@CDXGIFactory@@QEAAXPEAVCDXGISwapChain@@@Z","CDXGIFactory::InsertSwapChain"]}
 {"@id":"?MaximizedWindowedSwapEffectTransition@CModule@@QEBA_NAEBUSAdapterDesc@@_N@Z","symbol_ids":["?MaximizedWindowedSwapEffectTransition@CModule@@QEBA_NAEBUSAdapterDesc@@_N@Z"]}
 {"@id":"?RegisterOcclusionStatusWindow@CDXGIFactory@@UEAAJPEAUHWND__@@IPEAK@Z","symbol_ids":["?RegisterOcclusionStatusWindow@CDXGIFactory@@UEAAJPEAUHWND__@@IPEAK@Z"]}
 {"@id":"?WaitWorker@@YAXPEAVCRegistryWatcher@@PEAU_TP_WAIT@@@Z","symbol_ids":["?WaitWorker@@YAXPEAVCRegistryWatcher@@PEAU_TP_WAIT@@@Z"]}
+{"@id":"AslpFileVerStringBlockGetValue","symbol_ids":["AslpFileVerStringBlockGetValue"]}
 {"@id":"__imp_load_ConvertStringSecurityDescriptorToSecurityDescriptorW","symbol_ids":["__imp_load_ConvertStringSecurityDescriptorToSecurityDescriptorW"]}
 {"@id":"`CDXGISwapChain::CCreateFullscreenSentinel::~CCreateFullscreenSentinel'::`1'::catch$2","symbol_ids":["`CDXGISwapChain::CCreateFullscreenSentinel::~CCreateFullscreenSentinel'::`1'::catch$2"]}
 {"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGIIndirectSwapChain>::SetPrivateDataHelper'::`1'::catch$14","symbol_ids":["`CDXGIUseCountedObjectImpl<ILockOwner,IDXGIIndirectSwapChain>::SetPrivateDataHelper'::`1'::catch$14"]}
-{"@id":"`std::_List_buy<CDXGIFactory * __ptr64,std::allocator<CDXGIFactory * __ptr64> >::_Buynode<CDXGIFactory * __ptr64 const & __ptr64>'::`1'::catch$0","symbol_ids":["`std::_List_buy<CDXGIFactory * __ptr64,std::allocator<CDXGIFactory * __ptr64> >::_Buynode<CDXGIFactory * __ptr64 const & __ptr64>'::`1'::catch$0"]}

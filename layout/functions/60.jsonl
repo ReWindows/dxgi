@@ -1,14 +1,18 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":305712,"/size":32,"@id":"?CloserDMF@?$CCloserDMF@$00@@UEBA_NAEBVCDXGIModeDesc@@0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":392404,"/size":792,"@id":"?CreateWindowedProxy@CDXGISwapChain@@IEAAXPEBI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":398544,"/size":112,"@id":"?GetCurrentCommandQueue@CDXGISwapChain@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":116896,"/size":16,"@id":"?GetHMonitor@CDXGIHMDEmulatedOutput@@UEAAPEAUHMONITOR__@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50584,"/size":46,"@id":"?InitializeSwapChainCompositionState@CDXGISwapChain@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":74704,"/size":64,"@id":"?IsModernApp@@YAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":418708,"/size":160,"@id":"?ShouldTerminateOnIndirectStall@CDXGISwapChain@@AEAA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32248,"/size":36,"@id":"?WilApi_GetFeatureVariant@details@wil@@YAIIW4FEATURE_CHANGE_TIME@@PEAIPEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":144088,"/size":18,"@id":"__imp_load_SubtractRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":316237,"/size":12,"@id":"`ATL::CComObject<CDXGIOutputDuplication>::CreateInstance'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":159700,"/size":61,"@id":"`CDXGIFactory::CreateSoftwareAdapter'::`1'::catch$6"}
-{"/cfg_edges":[],"/instructions":[],"/rva":402453,"/size":12,"@id":"`CDXGISwapChain::IsIndirectUsingPrimaries'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":162407,"/size":12,"@id":"`CDriverBlockList::IsAdapterBlocked'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":160074,"/size":12,"@id":"`NotificationRegistry::RegisterEvent'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":309632,"/size":32,"@id":"?CloserDMF@?$CCloserDMF@$00@@UEBA_NAEBVCDXGIModeDesc@@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":398536,"/size":808,"@id":"?CreateWindowedProxy@CDXGISwapChain@@IEAAXPEBI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":404944,"/size":112,"@id":"?GetCurrentCommandQueue@CDXGISwapChain@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":130048,"/size":16,"@id":"?GetHMonitor@CDXGIHMDEmulatedOutput@@UEAAPEAUHMONITOR__@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":54836,"/size":46,"@id":"?InitializeSwapChainCompositionState@CDXGISwapChain@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":425440,"/size":160,"@id":"?ShouldTerminateOnIndirectStall@CDXGISwapChain@@AEAA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":77812,"/size":36,"@id":"?WilApi_GetFeatureVariant@details@wil@@YAIIW4FEATURE_CHANGE_TIME@@PEAIPEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":502344,"/size":292,"@id":"AslRegistryGetKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":568380,"/size":136,"@id":"SdbpReadMappedData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":153512,"/size":18,"@id":"__imp_load_SubtractRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":320141,"/size":12,"@id":"`ATL::CComObject<CDXGIOutputDuplication>::CreateInstance'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":167254,"/size":61,"@id":"`CDXGIFactory::CreateSoftwareAdapter'::`1'::catch$6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":408933,"/size":12,"@id":"`CDXGISwapChain::IsIndirectUsingPrimaries'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":171575,"/size":12,"@id":"`CDriverBlockList::IsAdapterBlocked'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":167931,"/size":12,"@id":"`NotificationRegistry::RegisterEvent'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":175680,"/size":12,"@id":"`dynamic atexit destructor for 'g_DirectXSdb''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4832,"/size":40,"@id":"`dynamic initializer for 'g_DirectXSdb''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174179,"/size":23,"@id":"`std::_Uninit_move<DISPLAYCONFIG_MODE_INFO *,DISPLAYCONFIG_MODE_INFO *,std::allocator<DISPLAYCONFIG_MODE_INFO>,DISPLAYCONFIG_MODE_INFO>'::`1'::catch$0"}

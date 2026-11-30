@@ -1,6 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":461388,"/size":100,"@id":"?GetBaseAdapter@CD3D12Device@@AEAAJAEAV?$CComPtr@UIDXGIAdapter@@@ATL@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25216,"/size":32,"@id":"?ReleaseLock@?$CLockedIndirectFactoryChild@VCDXGIAdapter@@@@UEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":155808,"/size":16,"@id":"?ResizeBuffers@CDXGISwapChain@@WHI@EAAJIIIW4DXGI_FORMAT@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":443456,"/size":128,"@id":"?_Reserve@?$vector@IV?$allocator@I@std@@@std@@IEAAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":329489,"/size":12,"@id":"`IsCompatibleWithDevice'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":151802,"/size":12,"@id":"pow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":262324,"/size":28,"@id":"??1?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":469004,"/size":100,"@id":"?GetBaseAdapter@CD3D12Device@@AEAAJAEAV?$CComPtr@UIDXGIAdapter@@@ATL@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28000,"/size":32,"@id":"?ReleaseLock@?$CLockedIndirectFactoryChild@VCDXGIAdapter@@@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":164224,"/size":16,"@id":"?ResizeBuffers@CDXGISwapChain@@WHI@EAAJIIIW4DXGI_FORMAT@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":451056,"/size":128,"@id":"?_Reserve@?$vector@IV?$allocator@I@std@@@std@@IEAAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":333585,"/size":12,"@id":"`IsCompatibleWithDevice'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":160150,"/size":12,"@id":"pow"}

@@ -1,12 +1,12 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 31 member(s).
+// Reconstructed from dxgi.dll by Windissect. 33 member(s).
 class CDXGIIndirectSwapChain {
 public:
     // Category: Method | Source: PDB Internal
-    // Symbol: ?Abandon@CDXGIIndirectSwapChain@@QEAAJXZ
-    long Abandon();
+    // Symbol: ?Abandon@CDXGIIndirectSwapChain@@UEAAJXZ
+    virtual long Abandon();
     // Category: Method | Source: PDB Internal
     // Symbol: ?AcquireBuffer@CDXGIIndirectSwapChain@@UEAAJPEAIPEAPEAUIDXGIResource@@@Z
     virtual long AcquireBuffer(unsigned int *, IDXGIResource * *);
@@ -26,6 +26,9 @@ public:
     // Symbol: ?GetGlobalMetaData@CDXGIIndirectSwapChain@@UEAAJIPEAXPEAI@Z
     virtual long GetGlobalMetaData(unsigned int, void *, unsigned int *);
     // Category: Accessor | Source: PDB Internal
+    // Symbol: ?GetHandle@CDXGIIndirectSwapChain@@UEAAPEAXXZ
+    virtual void * GetHandle();
+    // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetMetaData@CDXGIIndirectSwapChain@@UEAAJIPEAXPEAI@Z
     virtual long GetMetaData(unsigned int, void *, unsigned int *);
     // Category: Method | Source: PDB Internal
@@ -41,14 +44,17 @@ public:
     // Symbol: ?SetForOutput@CDXGIIndirectSwapChain@@QEAAJPEAUIDXGIOutput@@PEAUIUnknown@@@Z
     long SetForOutput(IDXGIOutput *, IUnknown *);
     // Category: Accessor | Source: PDB Internal
+    // Symbol: ?SetForOutput@CDXGIIndirectSwapChain@@UEAAJIII@Z
+    virtual long SetForOutput(unsigned int, unsigned int, unsigned int);
+    // Category: Accessor | Source: PDB Internal
     // Symbol: ?SetGlobalMetaData@CDXGIIndirectSwapChain@@UEAAJIPEAX@Z
     virtual long SetGlobalMetaData(unsigned int, void *);
     // Category: Accessor | Source: PDB Internal
-    // Symbol: ?SetMetaData@CDXGIIndirectSwapChain@@QEAAJIPEAX_N@Z
-    long SetMetaData(unsigned int, void *, bool);
+    // Symbol: ?SetMetaData@CDXGIIndirectSwapChain@@UEAAJIPEAXH@Z
+    virtual long SetMetaData(unsigned int, void *, int);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?StopIndirectDisplaySession@CDXGIIndirectSwapChain@@QEAAXPEAUIDXGIOutput@@PEAUIUnknown@@@Z
-    void StopIndirectDisplaySession(IDXGIOutput *, IUnknown *);
+    // Symbol: ?StopIndirectDisplaySession@CDXGIIndirectSwapChain@@UEAAXPEAUIDXGIOutput@@PEAUIUnknown@@@Z
+    virtual void StopIndirectDisplaySession(IDXGIOutput *, IUnknown *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?UCBreakCyclicReferences@CDXGIIndirectSwapChain@@UEAAXXZ
     virtual void UCBreakCyclicReferences();
@@ -59,8 +65,8 @@ public:
     // Symbol: ?UCQueryInterface@CDXGIIndirectSwapChain@@UEAAJKAEBU_GUID@@PEAPEAX@Z
     virtual long UCQueryInterface(unsigned long, _GUID const &, void * *);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?UnOrderedPresent@CDXGIIndirectSwapChain@@UEAAJPEAUIDXGIResource@@IPEAX@Z
-    virtual long UnOrderedPresent(IDXGIResource *, unsigned int, void *);
+    // Symbol: ?UnOrderedPresent@CDXGIIndirectSwapChain@@UEAAJPEAUIDXGIResource@@IPEAX1_K@Z
+    virtual long UnOrderedPresent(IDXGIResource *, unsigned int, void *, void *, uint64_t);
     // Category: Dtor | Source: PDB Internal
     // Symbol: ??1CDXGIIndirectSwapChain@@QEAA@XZ
     ~CDXGIIndirectSwapChain();

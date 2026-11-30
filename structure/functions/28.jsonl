@@ -4,8 +4,9 @@
 {"@id":"?OpenAdapter@CDXGIAdapter@@IEAAXXZ","symbol_ids":["?OpenAdapter@CDXGIAdapter@@IEAAXXZ","CDXGIAdapter::OpenAdapter"]}
 {"@id":"?ReleaseBuffer@CDXGIIndirectSwapChain@@UEAAJIPEAX@Z","symbol_ids":["?ReleaseBuffer@CDXGIIndirectSwapChain@@UEAAJIPEAX@Z"]}
 {"@id":"?Set@CPrivateData@@IEAAXPEBXII@Z","symbol_ids":["?Set@CPrivateData@@IEAAXPEBXII@Z","CPrivateData::Set"]}
-{"@id":"?UnOrderedPresent@CDXGIIndirectSwapChain@@UEAAJPEAUIDXGIResource@@IPEAX@Z","symbol_ids":["?UnOrderedPresent@CDXGIIndirectSwapChain@@UEAAJPEAUIDXGIResource@@IPEAX@Z"]}
 {"@id":"?_Chain@?$CMTUseCountedObjectRootEx@UILockOwner@@@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z","symbol_ids":["?_Chain@?$CMTUseCountedObjectRootEx@UILockOwner@@@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z","?_Chain@CComObjectRootBase@ATL@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z"]}
 {"@id":"?_GetEntries@CDXGIOutput@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ","symbol_ids":["?_GetEntries@CDXGIOutput@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ"]}
+{"@id":"AslpFileVerBlockGetValueOffset","symbol_ids":["AslpFileVerBlockGetValueOffset"]}
+{"@id":"SdbpOpenNthLocalDatabase","symbol_ids":["SdbpOpenNthLocalDatabase"]}
 {"@id":"__imp_load_RemovePropW","symbol_ids":["__imp_load_RemovePropW"]}
 {"@id":"`CDXGISwapChain::ReleaseRedirectionSurface'::`1'::dtor$1","symbol_ids":["`CDXGISwapChain::ReleaseRedirectionSurface'::`1'::dtor$1"]}

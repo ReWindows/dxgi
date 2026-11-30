@@ -11,5 +11,7 @@
 {"@id":"?push_back@?$vector@UCallbackRecord@CDestructionNotifier@@V?$allocator@UCallbackRecord@CDestructionNotifier@@@std@@@std@@QEAAX$$QEAUCallbackRecord@CDestructionNotifier@@@Z","symbol_ids":["?push_back@?$vector@UCallbackRecord@CDestructionNotifier@@V?$allocator@UCallbackRecord@CDestructionNotifier@@@std@@@std@@QEAAX$$QEAUCallbackRecord@CDestructionNotifier@@@Z"]}
 {"@id":"DXGIInitializeDevMode","symbol_ids":["DXGIInitializeDevMode"]}
 {"@id":"McTemplateU0pqq","symbol_ids":["McTemplateU0pqq"]}
+{"@id":"SdbGetPathCustomSdb","symbol_ids":["SdbGetPathCustomSdb"]}
 {"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIFactory7>::SetPrivateDataHelper'::`1'::dtor$1","symbol_ids":["`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIFactory7>::SetPrivateDataHelper'::`1'::dtor$1","`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGILightweightDevice>::SetPrivateDataHelper'::`1'::dtor$1","`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIOutputDuplication>::SetPrivateDataHelper'::`1'::dtor$1"]}
 {"@id":"`CSourceBitsDIBSection::CSourceBitsDIBSection'::`1'::dtor$0","symbol_ids":["`CSourceBitsDIBSection::CSourceBitsDIBSection'::`1'::dtor$0"]}
+{"@id":"`std::_Make_heap<SAdapterDesc *,__int64,SAdapterDesc>'::`1'::dtor$0","symbol_ids":["`std::_Make_heap<SAdapterDesc *,__int64,SAdapterDesc>'::`1'::dtor$0"]}

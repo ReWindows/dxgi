@@ -1,3 +1,4 @@
+{"@id":"??$DirectXDatabaseAccessError@_NHAEAJAEAPEBGIAEAPEBG@DirectXDatabaseHelperTelemetry@@SAX$$QEA_N$$QEAHAEAJAEAPEBG$$QEAI3@Z","symbol_ids":["??$DirectXDatabaseAccessError@_NHAEAJAEAPEBGIAEAPEBG@DirectXDatabaseHelperTelemetry@@SAX$$QEA_N$$QEAHAEAJAEAPEBG$$QEAI3@Z"]}
 {"@id":"??0?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@QEAA@PEAXAEBUTConstructorArgs@CDXGIIndirectSwapChain@@PEAUILockOwner@@AEBU_GUID@@PEAPEAX@Z","symbol_ids":["??0?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@QEAA@PEAXAEBUTConstructorArgs@CDXGIIndirectSwapChain@@PEAUILockOwner@@AEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?FindClosestMatchingModeDwm@CDXGIOutput@@QEAAJAEBUDXGI_MODE_DESC1@@AEAUCDXGIEnumeratedMode@@PEAUIUnknown@@@Z","symbol_ids":["?FindClosestMatchingModeDwm@CDXGIOutput@@QEAAJAEBUDXGI_MODE_DESC1@@AEAUCDXGIEnumeratedMode@@PEAUIUnknown@@@Z","CDXGIOutput::FindClosestMatchingModeDwm"]}
 {"@id":"?GetDesc3@CDXGIAdapter@@UEAAJPEAUDXGI_ADAPTER_DESC3@@@Z","symbol_ids":["?GetDesc3@CDXGIAdapter@@UEAAJPEAUDXGI_ADAPTER_DESC3@@@Z","CDXGIAdapter::GetDesc3"]}
@@ -8,6 +9,6 @@
 {"@id":"?wil_QueryFeatureState@@YAHPEAUwil_FeatureState@@IHW4wil_FeatureStore@@PEAH@Z","symbol_ids":["?wil_QueryFeatureState@@YAHPEAUwil_FeatureState@@IHW4wil_FeatureStore@@PEAH@Z","wil_QueryFeatureState"]}
 {"@id":"?wil_details_SetPropertyCacheUsageCallback@@YAHPEATwil_details_FeaturePropertyCache@@PEAX@Z","symbol_ids":["?wil_details_SetPropertyCacheUsageCallback@@YAHPEATwil_details_FeaturePropertyCache@@PEAX@Z"]}
 {"@id":"_amsg_exit","symbol_ids":["_amsg_exit"]}
-{"@id":"`CD3D12Device::Present'::`1'::dtor$3","symbol_ids":["`CD3D12Device::Present'::`1'::dtor$3"]}
 {"@id":"`CDXGISwapChain::ScenarioResizeTarget'::`1'::dtor$2","symbol_ids":["`CDXGISwapChain::ScenarioResizeTarget'::`1'::dtor$2"]}
 {"@id":"`std::_List_buy<NotificationRegistry::NotificationRecord,std::allocator<NotificationRegistry::NotificationRecord> >::_Buynode<NotificationRegistry::NotificationRecord>'::`1'::catch$1","symbol_ids":["`std::_List_buy<NotificationRegistry::NotificationRecord,std::allocator<NotificationRegistry::NotificationRecord> >::_Buynode<NotificationRegistry::NotificationRecord>'::`1'::catch$1"]}
+{"@id":"`std::_Sort<SAdapterDesc *,__int64>'::`1'::dtor$0","symbol_ids":["`std::_Sort<SAdapterDesc *,__int64>'::`1'::dtor$0"]}

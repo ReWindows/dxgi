@@ -1,3 +1,4 @@
+{"@id":"<lambda_0374aa0a5d1201b2358c6bce99369c58>::<lambda_invoker_cdecl>","symbol_ids":["<lambda_0374aa0a5d1201b2358c6bce99369c58>::<lambda_invoker_cdecl>"]}
 {"@id":"??$_Uninit_move@PEAUCDXGIEnumeratedMode@@PEAU1@V?$allocator@UCDXGIEnumeratedMode@@@std@@U1@@std@@YAPEAUCDXGIEnumeratedMode@@PEAU1@00AEAU?$_Wrap_alloc@V?$allocator@UCDXGIEnumeratedMode@@@std@@@0@0U_Nonscalar_ptr_iterator_tag@0@@Z","symbol_ids":["??$_Uninit_move@PEAUCDXGIEnumeratedMode@@PEAU1@V?$allocator@UCDXGIEnumeratedMode@@@std@@U1@@std@@YAPEAUCDXGIEnumeratedMode@@PEAU1@00AEAU?$_Wrap_alloc@V?$allocator@UCDXGIEnumeratedMode@@@std@@@0@0U_Nonscalar_ptr_iterator_tag@0@@Z"]}
 {"@id":"??1ObjectLock@?$CMTUseCountedObjectRootEx@UILockOwner@@@@QEAA@XZ","symbol_ids":["??1ObjectLock@?$CMTUseCountedObjectRootEx@UILockOwner@@@@QEAA@XZ"]}
 {"@id":"?Blt@CD3D12Device@@UEAAJPEAUIDXGIResource@@PEBUtagRECT@@1I01PEBUSUBRESOURCE_BLT_MAP@@_KII@Z","symbol_ids":["?Blt@CD3D12Device@@UEAAJPEAUIDXGIResource@@PEBUtagRECT@@1I01PEBUSUBRESOURCE_BLT_MAP@@_KII@Z"]}
@@ -6,7 +7,6 @@
 {"@id":"?GetFlipExSemaphoreHandle@CD3D12Device@@UEAAPEAXXZ","symbol_ids":["?GetFlipExSemaphoreHandle@CD3D12Device@@UEAAPEAXXZ"]}
 {"@id":"?InitializeSwapChainState@CDXGISwapChain@@QEAAXAEBUTConstructorArgs@1@@Z","symbol_ids":["?InitializeSwapChainState@CDXGISwapChain@@QEAAXAEBUTConstructorArgs@1@@Z","CDXGISwapChain::InitializeSwapChainState"]}
 {"@id":"?IsWARP@CDXGIBaseAdapter@@UEAA_NXZ","symbol_ids":["?IsWARP@CDXGIBaseAdapter@@UEAA_NXZ"]}
-{"@id":"?SetSourceSize@CDXGISwapChain@@UEAAJII@Z","symbol_ids":["?SetSourceSize@CDXGISwapChain@@UEAAJII@Z"]}
+{"@id":"?SetSourceSize@CDXGISwapChain@@UEAAJII@Z","symbol_ids":["?SetSourceSize@CDXGISwapChain@@UEAAJII@Z","CDXGISwapChain::SetSourceSize"]}
 {"@id":"?_FailFast_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z","symbol_ids":["?_FailFast_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z"]}
-{"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$18","symbol_ids":["`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$18"]}
-{"@id":"`std::_List_buy<CDXGIAdapter * __ptr64,std::allocator<CDXGIAdapter * __ptr64> >::_Buynode<CDXGIAdapter * __ptr64 const & __ptr64>'::`1'::catch$0","symbol_ids":["`std::_List_buy<CDXGIAdapter * __ptr64,std::allocator<CDXGIAdapter * __ptr64> >::_Buynode<CDXGIAdapter * __ptr64 const & __ptr64>'::`1'::catch$0","`std::_List_buy<CDXGIOutput * __ptr64,std::allocator<CDXGIOutput * __ptr64> >::_Buynode<CDXGIOutput * __ptr64 const & __ptr64>'::`1'::catch$0","`std::_List_buy<CDXGISwapChain * __ptr64,std::allocator<CDXGISwapChain * __ptr64> >::_Buynode<CDXGISwapChain * __ptr64 const & __ptr64>'::`1'::catch$0"]}
+{"@id":"AslFileNotFound","symbol_ids":["AslFileNotFound"]}

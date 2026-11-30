@@ -1,8 +1,11 @@
+{"@id":"<lambda_18804f86baf972a462cc444a7e55beb7>::<lambda_invoker_cdecl>","symbol_ids":["<lambda_18804f86baf972a462cc444a7e55beb7>::<lambda_invoker_cdecl>"]}
 {"@id":"?CreateExclusiveWindowlessSwapChain@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC1@@PEAUDXGI_SWAP_CHAIN_FULLSCREEN_DESC@@PEAUIDXGIOutput@@PEAPEAUIDXGISwapChainDWM@@@Z","symbol_ids":["?CreateExclusiveWindowlessSwapChain@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC1@@PEAUDXGI_SWAP_CHAIN_FULLSCREEN_DESC@@PEAUIDXGIOutput@@PEAPEAUIDXGISwapChainDWM@@@Z"]}
 {"@id":"?HardwareContentProtectionTeardownCallback@@YAJU_WNF_STATE_NAME@@KPEAU_WNF_TYPE_ID@@PEAXPEBXK@Z","symbol_ids":["?HardwareContentProtectionTeardownCallback@@YAJU_WNF_STATE_NAME@@KPEAU_WNF_TYPE_ID@@PEAXPEBXK@Z"]}
 {"@id":"?InitCrossAdapterFence@CDXGISwapChain@@AEAAJAEAUCrossAdapterFence@1@@Z","symbol_ids":["?InitCrossAdapterFence@CDXGISwapChain@@AEAAJAEAUCrossAdapterFence@1@@Z"]}
 {"@id":"?OpenKernelHandle@CDXGIAdapter@@UEAAJPEAPEAX@Z","symbol_ids":["?OpenKernelHandle@CDXGIAdapter@@UEAAJPEAPEAX@Z","CDXGIAdapter::OpenKernelHandle"]}
 {"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WKI@EAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WKI@EAAJAEBU_GUID@@PEAPEAX@Z"]}
+{"@id":"AslpFileGetNtHeaderAttributes","symbol_ids":["AslpFileGetNtHeaderAttributes"]}
+{"@id":"GetLastError","symbol_ids":["GetLastError"]}
+{"@id":"SdbpCheckMatchingRegistryEntry","symbol_ids":["SdbpCheckMatchingRegistryEntry"]}
 {"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$1","symbol_ids":["`CDXGIFactory::CDXGIFactory'::`1'::dtor$1"]}
 {"@id":"`CDXGIFactory::CreateSwapChainForHwndImpl'::`1'::dtor$4","symbol_ids":["`CDXGIFactory::CreateSwapChainForHwndImpl'::`1'::dtor$4"]}
-{"@id":"`CDXGIFactory::CreateSwapChainImpl'::`1'::dtor$0","symbol_ids":["`CDXGIFactory::CreateSwapChainImpl'::`1'::dtor$0","`CDXGIFactory::CreateSwapChainValidate'::`1'::dtor$1","`CDXGIOutput::CheckOverlaySupport'::`1'::dtor$1","`CDXGIOutput::GetMultiplaneOverlayCapsInternal'::`1'::dtor$0","`CDXGIOutput::SetDisplaySurfaceInternal'::`1'::dtor$2","`CDXGISwapChain::InitializeSwapChainState'::`1'::dtor$0"]}

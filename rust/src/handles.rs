@@ -35,9 +35,6 @@ pub struct ATL_CComCritSecLock_class_ATL__CComCriticalSection { _opaque: [u8; 0]
 pub struct ATL_CComCriticalSection { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct ATL_CComMultiThreadModelNoCS { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct ATL_CComObjectRootBase { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -102,6 +99,9 @@ pub struct ATL_CComPtr_class_IWarpPrivateAPI { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct ATL_CComPtr_struct_ID3D11Device { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct ATL_CComPtr_struct_ID3D11On12ResourceInternal { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct ATL_CComPtr_struct_ID3D11Texture2D { _opaque: [u8; 0] }
@@ -212,7 +212,13 @@ pub struct ATL_CComPtr_struct_IDXGISwapChain { _opaque: [u8; 0] }
 pub struct ATL_CComPtr_struct_IDXGISwapChainDWM1 { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct ATL_CComPtr_struct_IEmulatedFullScreenManager { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct ATL_CComPtr_struct_ILockOwner { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct ATL_CComPtr_struct_IServiceProvider { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct ATL_CComPtr_struct_IUnknown { _opaque: [u8; 0] }
@@ -234,9 +240,6 @@ pub struct AutoHRGN { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct AutoHSDB { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct AutoString { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct AutoUnbindFromDWM { _opaque: [u8; 0] }
@@ -269,13 +272,7 @@ pub struct CComObjectRootExDxgi_class_CComMultiThreadModelDxgi { _opaque: [u8; 0
 pub struct CComPtrEx_class_CDXGIOutput { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct CCriticalSection { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct CCriticalSection_CLock { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct CCriticalSection_COptLock { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct CD3D11FormatHelper { _opaque: [u8; 0] }
@@ -407,9 +404,6 @@ pub struct CDXGISwapChain_CrossAdapterFence { _opaque: [u8; 0] }
 pub struct CDXGISwapChain_HybridInfo { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct CDXGISwapChain_ObjectLock { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct CDXGISwapChain_ProxyFlipInfo { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -452,6 +446,9 @@ pub struct CETWEvent_IDXGIFactory_CreateSoftwareAdapter { _opaque: [u8; 0] }
 pub struct CETWEvent_IDXGIFactory_CreateSwapChain { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct CETWEvent_IDXGIFactory_EnumAdapters { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct CETWEvent_IDXGIFactory_GetWindowAssociation { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -488,9 +485,6 @@ pub struct CETWEvent_IDXGIOutput_SetGammaControl { _opaque: [u8; 0] }
 pub struct CETWEvent_IDXGIOutput_TakeOwnership { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct CETWEvent_IDXGISwapChain_GetBuffer { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct CETWEvent_IDXGISwapChain_GetContainingOutput { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -519,6 +513,9 @@ pub struct CLazyModule_DCompositionInfo { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct CLazyModule_DCompositionSprite { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct CLockOwner { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct CLockedDLLGlobals { _opaque: [u8; 0] }
@@ -683,6 +680,12 @@ pub struct DXGIContractHr_class_DXGIContract_class_Valid_0___class_Valid__214702
 pub struct DXGILogMarkerHelper { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct DirectXDatabaseHelperLogging { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct DirectXDatabaseHelperTelemetry { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct EnumAdapterByGpuPreferenceInfo { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -788,12 +791,6 @@ pub struct Microsoft_WRL_ComPtr_struct_Windows__UI__Core__ICoreWindow { _opaque:
 pub struct Microsoft_WRL_DelegateTraits__1 { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct Microsoft_WRL_Details { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct Microsoft_WRL_Details_DelegateArgTraits_long____cdecl_Windows_Foundation_ITypedEventHandler_impl_struct_Windows_Foundation_Internal_AggregateType_class_Windows_UI_Composition_Core_CompositorController____struct_Windows_UI_Composition_Core_ICompositorController_____struct_IInspectable_______struct_ICompositorController_UI_Composition_Core_ICompositorController____struct_IInspectable_____DelegateInvokeHelper_struct_Microsoft__WRL__Implements_struct_Microsoft__WRL__RuntimeClassFlags_2___struct_Windows__Foundation__ITypedEventHandler_class_Windows__UI__Composition__Core__CompositorController____struct_IInspectable_____class_Microsoft__WRL__FtmBase___class__lambda_72679b7fa6259225fd816e3b814ae44b______1__struct_Windows__UI__Composition__Core__ICompositorController____struct_IInspectable { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct Microsoft_WRL_Details_RuntimeClassImpl_struct_Microsoft__WRL__RuntimeClassFlags_2___1__0__0__struct_Microsoft__WRL__Implements_struct_Microsoft__WRL__RuntimeClassFlags_2___struct_Windows__Foundation__ITypedEventHandler_class_Windows__UI__Composition__Core__CompositorController____struct_IInspectable_____class_Microsoft__WRL__FtmBase { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -821,7 +818,16 @@ pub struct OcclusionModuleData { _opaque: [u8; 0] }
 pub struct OutputEnumerator { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct PerAppUserSettingsHelper { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct PerAppUserSettingsHelper_AutoString { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct ProxyWindow { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct RtlNameValueArray { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct SAdapterDesc { _opaque: [u8; 0] }
@@ -840,6 +846,9 @@ pub struct SafeHANDLE { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct ScopedD3D12InternalDeviceChildCreation { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct SdbHelper { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct StereoFactoryData { _opaque: [u8; 0] }

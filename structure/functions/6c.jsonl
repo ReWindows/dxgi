@@ -15,6 +15,7 @@
 {"@id":"?WilApiImpl_GetFeatureEnabledState@details@wil@@YA?AW4FEATURE_ENABLED_STATE@@IW4FEATURE_CHANGE_TIME@@@Z","symbol_ids":["?WilApiImpl_GetFeatureEnabledState@details@wil@@YA?AW4FEATURE_ENABLED_STATE@@IW4FEATURE_CHANGE_TIME@@@Z"]}
 {"@id":"?_Reallocate@?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@IEAAX_K@Z","symbol_ids":["?_Reallocate@?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@IEAAX_K@Z","std::vector<SOutputDesc,std::allocator<SOutputDesc> >::_Reallocate"]}
 {"@id":"?name@_Iostream_error_category@std@@UEBAPEBDXZ","symbol_ids":["?name@_Iostream_error_category@std@@UEBAPEBDXZ"]}
+{"@id":"SdbQueryGetExtraFlags","symbol_ids":["SdbQueryGetExtraFlags"]}
 {"@id":"_IsNonwritableInCurrentImage","symbol_ids":["_IsNonwritableInCurrentImage"]}
 {"@id":"`ATL::CComObject<CDXGILightweightDevice>::CreateInstance'::`1'::dtor$1","symbol_ids":["`ATL::CComObject<CDXGILightweightDevice>::CreateInstance'::`1'::dtor$1"]}
 {"@id":"`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC1>'::`1'::catch$4","symbol_ids":["`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC1>'::`1'::catch$4"]}

@@ -7,6 +7,10 @@
 {"@id":"?SetCurrentSwapchainBuffer@CD3D12Device@@QEAAXPEAUIDXGIResource@@@Z","symbol_ids":["?SetCurrentSwapchainBuffer@CD3D12Device@@QEAAXPEAUIDXGIResource@@@Z"]}
 {"@id":"?StringCchPrintfA@@YAJPEAD_KPEBDZZ","symbol_ids":["?StringCchPrintfA@@YAJPEAD_KPEBDZZ","StringCchPrintfA"]}
 {"@id":"?wil_details_StagingConfig_FireNotification@@YAJPEAUwil_details_StagingConfig@@IGH@Z","symbol_ids":["?wil_details_StagingConfig_FireNotification@@YAJPEAUwil_details_StagingConfig@@IGH@Z"]}
+{"@id":"AslStringFindChar","symbol_ids":["AslStringFindChar"]}
+{"@id":"AslpFileGetVersionAttributes","symbol_ids":["AslpFileGetVersionAttributes"]}
+{"@id":"PiiFilterDelete","symbol_ids":["PiiFilterDelete"]}
+{"@id":"SdbpGetNamedLayerFromExe","symbol_ids":["SdbpGetNamedLayerFromExe"]}
 {"@id":"__imp_load_DwmpDxgiIsThreadDesktopComposited","symbol_ids":["__imp_load_DwmpDxgiIsThreadDesktopComposited"]}
 {"@id":"__imp_load_SystemParametersInfoA","symbol_ids":["__imp_load_SystemParametersInfoA"]}
 {"@id":"`CAdjustEnumForHybrid<CDXGIFactoryWrapper>::AdjustEnumForHybrid'::`1'::dtor$0","symbol_ids":["`CAdjustEnumForHybrid<CDXGIFactoryWrapper>::AdjustEnumForHybrid'::`1'::dtor$0"]}

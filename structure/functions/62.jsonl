@@ -2,7 +2,6 @@
 {"@id":"??4SAdapterDesc@@QEAAAEAU0@$$QEAU0@@Z","symbol_ids":["??4SAdapterDesc@@QEAAAEAU0@$$QEAU0@@Z","SAdapterDesc::operator="]}
 {"@id":"??_E?$CUseCountedObject@VCD3D12Fence@@@@UEAAPEAXI@Z","symbol_ids":["??_E?$CUseCountedObject@VCD3D12Fence@@@@UEAAPEAXI@Z","??_G?$CUseCountedObject@VCD3D12Fence@@@@UEAAPEAXI@Z"]}
 {"@id":"?EnumAdapters@CDXGIFactory@@UEAAJIPEAPEAUIDXGIAdapter@@@Z","symbol_ids":["?EnumAdapters@CDXGIFactory@@UEAAJIPEAPEAUIDXGIAdapter@@@Z","CDXGIFactory::EnumAdapters"]}
-{"@id":"?OnTimer@EnabledStateManager@details@wil@@QEAAXXZ","symbol_ids":["?OnTimer@EnabledStateManager@details@wil@@QEAAXXZ","wil::details::EnabledStateManager::OnTimer"]}
+{"@id":"?OnTimer@EnabledStateManager@details@wil@@QEAAXXZ","symbol_ids":["?OnTimer@EnabledStateManager@details@wil@@QEAAXXZ"]}
 {"@id":"?PerfClass@SAdapterDesc@@QEBA?AW4ADAPTER_PERFORMANCE_CLASS@@XZ","symbol_ids":["?PerfClass@SAdapterDesc@@QEBA?AW4ADAPTER_PERFORMANCE_CLASS@@XZ"]}
 {"@id":"?QueryInterface@?$TComObject@VCD3D12Device@@@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@?$TComObject@VCD3D12Device@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"]}
-{"@id":"`std::vector<std::pair<SAdapterDesc const * __ptr64,unsigned int>,std::allocator<std::pair<SAdapterDesc const * __ptr64,unsigned int> > >::_Reallocate'::`1'::catch$0","symbol_ids":["`std::vector<std::pair<SAdapterDesc const * __ptr64,unsigned int>,std::allocator<std::pair<SAdapterDesc const * __ptr64,unsigned int> > >::_Reallocate'::`1'::catch$0"]}

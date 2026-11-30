@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 14 member(s).
+// Reconstructed from dxgi.dll by Windissect. 15 member(s).
 class CModule {
 public:
     // Category: Method | Source: PDB Internal
@@ -28,6 +28,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?RecordJournalImpl@CModule@@QEAAXIPEBD_N@Z
     void RecordJournalImpl(unsigned int, char const *, bool);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?RemoveFactory@CModule@@QEAAXPEAVCDXGIFactory@@AEA_N@Z
+    void RemoveFactory(CDXGIFactory *, bool &);
     // Category: Method | Source: PDB Internal
     // Symbol: ?ReportJournal@CModule@@QEAAXXZ
     void ReportJournal();

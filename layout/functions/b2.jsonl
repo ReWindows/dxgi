@@ -1,13 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":301888,"/size":176,"@id":"??0CETWEvent_IDXGIOutput_GetGammaControlCapabilities@@QEAA@PEAXPEAUDXGI_GAMMA_CONTROL_CAPABILITIES@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":338176,"/size":68,"@id":"??1?$unordered_map@PEAUHWND__@@UDCompositionInfo@CLazyModule@@U?$hash@PEAUHWND__@@@std@@U?$equal_to@PEAUHWND__@@@5@V?$allocator@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@@5@@std@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":303672,"/size":104,"@id":"??1CETWEvent_IDXGIOutput_GetDisplayModeList@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":385620,"/size":256,"@id":"?AppPreventedFlip@CDXGISwapChain@@QEBAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":371200,"/size":128,"@id":"?EscapeCB@@YAJPEAXPEBU_D3DDDICB_ESCAPE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25488,"/size":128,"@id":"?GetDesc1@CDXGIOutput@@UEAAJPEAUDXGI_OUTPUT_DESC1@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":134448,"/size":203,"@id":"?GetFullscreenState@CDXGISwapChain@@UEAAJPEAHPEAPEAUIDXGIOutput@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":155776,"/size":16,"@id":"?Release@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WKA@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":133860,"/size":485,"@id":"?ValidateResizeBuffers@CDXGISwapChain@@QEBAJW4EResizeEntryPoint@@IIIW4DXGI_FORMAT@@IPEBIPEBQEAUIUnknown@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":139900,"/size":44,"@id":"?_Xout_of_range@std@@YAXPEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":453811,"/size":19,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$9"}
-{"/cfg_edges":[],"/instructions":[],"/rva":166152,"/size":38,"@id":"`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::dtor$4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":357873,"/size":12,"@id":"`std::_Unguarded_partition<SAdapterDesc * __ptr64>'::`1'::dtor$12"}
+{"/cfg_edges":[],"/instructions":[],"/rva":305820,"/size":176,"@id":"??0CETWEvent_IDXGIOutput_GetGammaControlCapabilities@@QEAA@PEAXPEAUDXGI_GAMMA_CONTROL_CAPABILITIES@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":342352,"/size":68,"@id":"??1?$unordered_map@PEAUHWND__@@UDCompositionInfo@CLazyModule@@U?$hash@PEAUHWND__@@@std@@U?$equal_to@PEAUHWND__@@@5@V?$allocator@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@@5@@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":307604,"/size":104,"@id":"??1CETWEvent_IDXGIOutput_GetDisplayModeList@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":391596,"/size":256,"@id":"?AppPreventedFlip@CDXGISwapChain@@QEBAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":375328,"/size":128,"@id":"?EscapeCB@@YAJPEAXPEBU_D3DDDICB_ESCAPE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31232,"/size":128,"@id":"?GetDesc1@CDXGIOutput@@UEAAJPEAUDXGI_OUTPUT_DESC1@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":142368,"/size":226,"@id":"?GetFullscreenState@CDXGISwapChain@@UEAAJPEAHPEAPEAUIDXGIOutput@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":164192,"/size":16,"@id":"?Release@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WKA@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49240,"/size":1752,"@id":"?ValidateResizeBuffers@CDXGISwapChain@@QEBAJW4EResizeEntryPoint@@IIIW4DXGI_FORMAT@@IPEBIPEBQEAUIUnknown@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149308,"/size":44,"@id":"?_Xout_of_range@std@@YAXPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":461361,"/size":19,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$9"}
+{"/cfg_edges":[],"/instructions":[],"/rva":173498,"/size":41,"@id":"`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::dtor$4"}

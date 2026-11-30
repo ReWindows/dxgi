@@ -7,7 +7,8 @@
 {"@id":"?SetHDRMetaData@CDXGISwapChain@@UEAAJW4DXGI_HDR_METADATA_TYPE@@IPEAX@Z","symbol_ids":["?SetHDRMetaData@CDXGISwapChain@@UEAAJW4DXGI_HDR_METADATA_TYPE@@IPEAX@Z","CDXGISwapChain::SetHDRMetaData"]}
 {"@id":"?SetPrivateDataInterface@CDXGISwapChain@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z","symbol_ids":["?SetPrivateDataInterface@CDXGISwapChain@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"]}
 {"@id":"ATL::`dynamic atexit destructor for '_AtlBaseModule''","symbol_ids":["ATL::`dynamic atexit destructor for '_AtlBaseModule''"]}
+{"@id":"SdbpSearchDbForPackage","symbol_ids":["SdbpSearchDbForPackage"]}
 {"@id":"__imp_load_DeleteObject","symbol_ids":["__imp_load_DeleteObject"]}
 {"@id":"__imp_load_DwmpDxGetWindowSharedSurface","symbol_ids":["__imp_load_DwmpDxGetWindowSharedSurface"]}
 {"@id":"`CDXGIOutput::GetDisplaySurfaceDataForDIB'::`1'::dtor$1","symbol_ids":["`CDXGIOutput::GetDisplaySurfaceDataForDIB'::`1'::dtor$1"]}
-{"@id":"`CDXGISwapChain::DestroyFocusProxyWindow'::`1'::dtor$0","symbol_ids":["`CDXGISwapChain::DestroyFocusProxyWindow'::`1'::dtor$0","`CDXGISwapChain::InitializeSwapChainDeviceState'::`1'::dtor$0","`CDXGISwapChain::SetFullscreenState'::`1'::dtor$2"]}
+{"@id":"`CDXGISwapChain::DestroyFocusProxyWindow'::`1'::dtor$0","symbol_ids":["`CDXGISwapChain::DestroyFocusProxyWindow'::`1'::dtor$0"]}

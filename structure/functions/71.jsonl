@@ -5,4 +5,9 @@
 {"@id":"??R?$unique_usecntptr_deleter@UIDXGIResource@@@@QEBAXPEAUIDXGIResource@@@Z","symbol_ids":["??R?$unique_usecntptr_deleter@UIDXGIResource@@@@QEBAXPEAUIDXGIResource@@@Z"]}
 {"@id":"?GetUMDVersion@CDXGIBaseAdapter@@SA?AT_LARGE_INTEGER@@QEAG@Z","symbol_ids":["?GetUMDVersion@CDXGIBaseAdapter@@SA?AT_LARGE_INTEGER@@QEAG@Z"]}
 {"@id":"?Release@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAAXXZ","symbol_ids":["?Release@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAAXXZ"]}
+{"@id":"AslpFileGetCrcChecksum$filt$0","symbol_ids":["AslpFileGetCrcChecksum$filt$0"]}
+{"@id":"AslpFileGetExeWrapper$filt$0","symbol_ids":["AslpFileGetExeWrapper$filt$0"]}
+{"@id":"AslpFileMappingGetFileKind","symbol_ids":["AslpFileMappingGetFileKind"]}
+{"@id":"RtlStringCchCopyNW","symbol_ids":["RtlStringCchCopyNW"]}
+{"@id":"SdbReadDWORDTag","symbol_ids":["SdbReadDWORDTag"]}
 {"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$16","symbol_ids":["`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$16"]}

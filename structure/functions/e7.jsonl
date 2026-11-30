@@ -8,6 +8,8 @@
 {"@id":"?SetBuffer@RawUsageIndex@details_abi@wil@@QEAAXPEAX_K1@Z","symbol_ids":["?SetBuffer@RawUsageIndex@details_abi@wil@@QEAAXPEAX_K1@Z","wil::details_abi::RawUsageIndex::SetBuffer"]}
 {"@id":"?SetPrivateDataInterface@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGILightweightDevice@@@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z","symbol_ids":["?SetPrivateDataInterface@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGILightweightDevice@@@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z","?SetPrivateDataInterface@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGIOutputDuplication@@@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"]}
 {"@id":"?_Reallocate@?$vector@IV?$allocator@I@std@@@std@@IEAAX_K@Z","symbol_ids":["?_Reallocate@?$vector@IV?$allocator@I@std@@@std@@IEAAX_K@Z"]}
+{"@id":"?cleanup@?$static_lazy@VDirectXDatabaseHelperLogging@@@details@wil@@QEAAXXZ","symbol_ids":["?cleanup@?$static_lazy@VDirectXDatabaseHelperLogging@@@details@wil@@QEAAXXZ"]}
+{"@id":"AslEnvBuildBasic","symbol_ids":["AslEnvBuildBasic"]}
 {"@id":"__imp_load_RegisterHotKey","symbol_ids":["__imp_load_RegisterHotKey"]}
 {"@id":"`CDXGISwapChain::HybridInfo::HybridInfo'::`1'::dtor$1","symbol_ids":["`CDXGISwapChain::HybridInfo::HybridInfo'::`1'::dtor$1"]}
 {"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGIIndirectSwapChain>::SetPrivateDataHelper'::`1'::catch$13","symbol_ids":["`CDXGIUseCountedObjectImpl<ILockOwner,IDXGIIndirectSwapChain>::SetPrivateDataHelper'::`1'::catch$13"]}

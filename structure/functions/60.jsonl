@@ -3,12 +3,16 @@
 {"@id":"?GetCurrentCommandQueue@CDXGISwapChain@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?GetCurrentCommandQueue@CDXGISwapChain@@UEAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?GetHMonitor@CDXGIHMDEmulatedOutput@@UEAAPEAUHMONITOR__@@XZ","symbol_ids":["?GetHMonitor@CDXGIHMDEmulatedOutput@@UEAAPEAUHMONITOR__@@XZ"]}
 {"@id":"?InitializeSwapChainCompositionState@CDXGISwapChain@@QEAAXXZ","symbol_ids":["?InitializeSwapChainCompositionState@CDXGISwapChain@@QEAAXXZ","CDXGISwapChain::InitializeSwapChainCompositionState"]}
-{"@id":"?IsModernApp@@YAHXZ","symbol_ids":["?IsModernApp@@YAHXZ"]}
 {"@id":"?ShouldTerminateOnIndirectStall@CDXGISwapChain@@AEAA_NXZ","symbol_ids":["?ShouldTerminateOnIndirectStall@CDXGISwapChain@@AEAA_NXZ"]}
 {"@id":"?WilApi_GetFeatureVariant@details@wil@@YAIIW4FEATURE_CHANGE_TIME@@PEAIPEAH@Z","symbol_ids":["?WilApi_GetFeatureVariant@details@wil@@YAIIW4FEATURE_CHANGE_TIME@@PEAIPEAH@Z","wil::details::WilApi_GetFeatureVariant"]}
+{"@id":"AslRegistryGetKey","symbol_ids":["AslRegistryGetKey"]}
+{"@id":"SdbpReadMappedData","symbol_ids":["SdbpReadMappedData"]}
 {"@id":"__imp_load_SubtractRect","symbol_ids":["__imp_load_SubtractRect"]}
 {"@id":"`ATL::CComObject<CDXGIOutputDuplication>::CreateInstance'::`1'::dtor$0","symbol_ids":["`ATL::CComObject<CDXGIOutputDuplication>::CreateInstance'::`1'::dtor$0"]}
 {"@id":"`CDXGIFactory::CreateSoftwareAdapter'::`1'::catch$6","symbol_ids":["`CDXGIFactory::CreateSoftwareAdapter'::`1'::catch$6"]}
 {"@id":"`CDXGISwapChain::IsIndirectUsingPrimaries'::`1'::dtor$0","symbol_ids":["`CDXGISwapChain::IsIndirectUsingPrimaries'::`1'::dtor$0"]}
 {"@id":"`CDriverBlockList::IsAdapterBlocked'::`1'::dtor$1","symbol_ids":["`CDriverBlockList::IsAdapterBlocked'::`1'::dtor$1"]}
 {"@id":"`NotificationRegistry::RegisterEvent'::`1'::dtor$0","symbol_ids":["`NotificationRegistry::RegisterEvent'::`1'::dtor$0"]}
+{"@id":"`dynamic atexit destructor for 'g_DirectXSdb''","symbol_ids":["`dynamic atexit destructor for 'g_DirectXSdb''"]}
+{"@id":"`dynamic initializer for 'g_DirectXSdb''","symbol_ids":["`dynamic initializer for 'g_DirectXSdb''"]}
+{"@id":"`std::_Uninit_move<DISPLAYCONFIG_MODE_INFO *,DISPLAYCONFIG_MODE_INFO *,std::allocator<DISPLAYCONFIG_MODE_INFO>,DISPLAYCONFIG_MODE_INFO>'::`1'::catch$0","symbol_ids":["`std::_Uninit_move<DISPLAYCONFIG_MODE_INFO *,DISPLAYCONFIG_MODE_INFO *,std::allocator<DISPLAYCONFIG_MODE_INFO>,DISPLAYCONFIG_MODE_INFO>'::`1'::catch$0"]}

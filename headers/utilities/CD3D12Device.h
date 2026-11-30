@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 64 member(s).
+// Reconstructed from dxgi.dll by Windissect. 66 member(s).
 class CD3D12Device {
 public:
     class SPerQueueTypeData;
@@ -130,9 +130,15 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?Present@CD3D12Device@@UEAAJPEBUDXGI_PRESENTSURFACE@@IPEAUIDXGIResource@@PEAXIIPEAI@Z
     virtual long Present(DXGI_PRESENTSURFACE const *, unsigned int, IDXGIResource *, void *, unsigned int, unsigned int, unsigned int *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?PresentExtended@CD3D12Device@@QEAAJPEBUDXGI_PRESENTSURFACE@@IPEAUIDXGIResource@@PEAXIIIPEAI@Z
+    long PresentExtended(DXGI_PRESENTSURFACE const *, unsigned int, IDXGIResource *, void *, unsigned int, unsigned int, unsigned int, unsigned int *);
     // Category: Method | Source: PE Export
     // Symbol: ?PresentMultiplaneOverlay@CD3D12Device@@UEAAJPEAUIDXGIResource@@IPEBU_DXGI_PRESENT_MULTIPLANE_OVERLAY@@PEAX@Z
     virtual long PresentMultiplaneOverlay(IDXGIResource *, unsigned int, _DXGI_PRESENT_MULTIPLANE_OVERLAY const *, void *);
+    // Category: Method | Source: PE Export
+    // Symbol: ?QueryScanoutCaps@CD3D12Device@@UEAAJPEAUIDXGIResource@@IIIPEAW4DXGI_INTERNAL_SCANOUT_FLAGS@@@Z
+    virtual long QueryScanoutCaps(IDXGIResource *, unsigned int, unsigned int, unsigned int, int *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?ReleaseResource@CD3D12Device@@UEAAXPEAUIDXGIResource@@@Z
     virtual void ReleaseResource(IDXGIResource *);

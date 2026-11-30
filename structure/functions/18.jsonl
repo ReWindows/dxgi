@@ -1,3 +1,4 @@
+{"@id":"?AddRef@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@WHI@EAAKXZ","symbol_ids":["?AddRef@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@WHI@EAAKXZ"]}
 {"@id":"?GetMaximumFrameLatency@CDXGISwapChain@@UEAAJPEAI@Z","symbol_ids":["?GetMaximumFrameLatency@CDXGISwapChain@@UEAAJPEAI@Z","CDXGISwapChain::GetMaximumFrameLatency"]}
 {"@id":"?IsYUVSwapChain@CDXGISwapChain@@QEBA_NXZ","symbol_ids":["?IsYUVSwapChain@CDXGISwapChain@@QEBA_NXZ"]}
 {"@id":"?Release@?$CUseCountedObject@VCD3D12Fence@@@@UEAAKXZ","symbol_ids":["?Release@?$CUseCountedObject@VCD3D12Fence@@@@UEAAKXZ"]}

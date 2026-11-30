@@ -1,9 +1,11 @@
 {"@id":"??_E?$CDelegatingUseCountedObject@VCD3D12Resource@@@@UEAAPEAXI@Z","symbol_ids":["??_E?$CDelegatingUseCountedObject@VCD3D12Resource@@@@UEAAPEAXI@Z","??_G?$CDelegatingUseCountedObject@VCD3D12Resource@@@@UEAAPEAXI@Z"]}
 {"@id":"?AddRef@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@W7EAAKXZ","symbol_ids":["?AddRef@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@W7EAAKXZ"]}
+{"@id":"?GetCachedFeatureEnabledState@?$Feature@U__WilFeatureTraits_Feature_DXGI_eFSE_OnByDefaultWithPromotion@@@wil@@CA?AW4wil_details_CachedFeatureEnabledState@@_N@Z","symbol_ids":["?GetCachedFeatureEnabledState@?$Feature@U__WilFeatureTraits_Feature_DXGI_eFSE_OnByDefaultWithPromotion@@@wil@@CA?AW4wil_details_CachedFeatureEnabledState@@_N@Z","wil::Feature<__WilFeatureTraits_Feature_DXGI_eFSE_OnByDefaultWithPromotion>::GetCachedFeatureEnabledState"]}
 {"@id":"?GetKernelContextHandle@CDXGILightweightDevice@@UEAAPEAXXZ","symbol_ids":["?GetKernelContextHandle@CDXGILightweightDevice@@UEAAPEAXXZ"]}
 {"@id":"?GetUsersAppGPUPreference@CModule@@SA?AW4DXGI_GPU_PREFERENCE@@XZ","symbol_ids":["?GetUsersAppGPUPreference@CModule@@SA?AW4DXGI_GPU_PREFERENCE@@XZ"]}
 {"@id":"?IsCompatibleWithDevice@@YA_NPEAUIUnknown@@PEAUIDXGIDeviceSubObject@@@Z","symbol_ids":["?IsCompatibleWithDevice@@YA_NPEAUIUnknown@@PEAUIDXGIDeviceSubObject@@@Z"]}
 {"@id":"?NodeIndexFromQueue@@YAIPEAUID3D12CommandQueue@@@Z","symbol_ids":["?NodeIndexFromQueue@@YAIPEAUID3D12CommandQueue@@@Z"]}
+{"@id":"?PromoteWindowHelper@ProxyWindow@@AEAAJPEAUHWND__@@@Z","symbol_ids":["?PromoteWindowHelper@ProxyWindow@@AEAAJPEAUHWND__@@@Z"]}
 {"@id":"?RemoveBuffer@CDXGIIndirectSwapChain@@UEAAJPEAUIDXGIResource@@@Z","symbol_ids":["?RemoveBuffer@CDXGIIndirectSwapChain@@UEAAJPEAUIDXGIResource@@@Z"]}
 {"@id":"__imp_load_GetProcessUIContextInformation","symbol_ids":["__imp_load_GetProcessUIContextInformation"]}
 {"@id":"`CDXGIAdapter::CheckInterfaceSupport'::`1'::catch$2","symbol_ids":["`CDXGIAdapter::CheckInterfaceSupport'::`1'::catch$2"]}
@@ -11,5 +13,5 @@
 {"@id":"`CDXGIOutput::FindClosestMatchingModeFromDesktop'::`1'::catch$2","symbol_ids":["`CDXGIOutput::FindClosestMatchingModeFromDesktop'::`1'::catch$2"]}
 {"@id":"`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$4","symbol_ids":["`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$4"]}
 {"@id":"`CUseCountedObject<CD3D12Fence>::CreateInstance'::`1'::dtor$0","symbol_ids":["`CUseCountedObject<CD3D12Fence>::CreateInstance'::`1'::dtor$0"]}
+{"@id":"`std::_Med3<SAdapterDesc *>'::`1'::dtor$0","symbol_ids":["`std::_Med3<SAdapterDesc *>'::`1'::dtor$0"]}
 {"@id":"`std::vector<DISPLAYCONFIG_MODE_INFO,std::allocator<DISPLAYCONFIG_MODE_INFO> >::_Reallocate'::`1'::catch$0","symbol_ids":["`std::vector<DISPLAYCONFIG_MODE_INFO,std::allocator<DISPLAYCONFIG_MODE_INFO> >::_Reallocate'::`1'::catch$0"]}
-{"@id":"wistd::_Func_impl<wistd::_Callable_obj<<lambda_2f784ef15c303f2c8d3bec493a729414>,0>,wistd::details::function_allocator<wistd::_Func_class<bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil> >,bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil>::_Do_call","symbol_ids":["wistd::_Func_impl<wistd::_Callable_obj<<lambda_2f784ef15c303f2c8d3bec493a729414>,0>,wistd::details::function_allocator<wistd::_Func_class<bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil> >,bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil>::_Do_call"]}

@@ -1,4 +1,3 @@
-{"@id":"<lambda_8bf76f19b201a3b3cd65fd8281b78786>::<lambda_invoker_cdecl>","symbol_ids":["<lambda_8bf76f19b201a3b3cd65fd8281b78786>::<lambda_invoker_cdecl>"]}
 {"@id":"??$UnspecifiedDMF@$02@@YA_NAEBVCDXGIModeDesc@@@Z","symbol_ids":["??$UnspecifiedDMF@$02@@YA_NAEBVCDXGIModeDesc@@@Z"]}
 {"@id":"??0?$CComObject@VCDXGIFactory@@@ATL@@QEAA@PEAX@Z","symbol_ids":["??0?$CComObject@VCDXGIFactory@@@ATL@@QEAA@PEAX@Z"]}
 {"@id":"??1CETWEvent_IDXGIFactory_GetWindowAssociation@@QEAA@XZ","symbol_ids":["??1CETWEvent_IDXGIFactory_GetWindowAssociation@@QEAA@XZ"]}
@@ -7,7 +6,7 @@
 {"@id":"?DriverSupportsKernelOverlayCaps@CDXGIOutput@@QEAA_NXZ","symbol_ids":["?DriverSupportsKernelOverlayCaps@CDXGIOutput@@QEAA_NXZ","CDXGIOutput::DriverSupportsKernelOverlayCaps"]}
 {"@id":"?GetParent@CDXGIOutput@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?GetParent@CDXGIOutput@@UEAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?IsMPOAllowed@CDXGIOutput@@QEAA_NXZ","symbol_ids":["?IsMPOAllowed@CDXGIOutput@@QEAA_NXZ","CDXGIOutput::IsMPOAllowed"]}
+{"@id":"`CD3D12Device::PresentExtended'::`1'::dtor$1","symbol_ids":["`CD3D12Device::PresentExtended'::`1'::dtor$1"]}
 {"@id":"`CDXGIFactory::TryCreateWatchdogThread'::`1'::dtor$0","symbol_ids":["`CDXGIFactory::TryCreateWatchdogThread'::`1'::dtor$0"]}
-{"@id":"`CDXGIOutput::ReleaseOwnershipImpl'::`1'::dtor$1","symbol_ids":["`CDXGIOutput::ReleaseOwnershipImpl'::`1'::dtor$1"]}
 {"@id":"`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$7","symbol_ids":["`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$7"]}
 {"@id":"`std::_List_alloc<0,std::_List_base_types<std::pair<SGuid const ,CPrivateData>,std::allocator<std::pair<SGuid const ,CPrivateData> > > >::_Buynode0'::`1'::catch$0","symbol_ids":["`std::_List_alloc<0,std::_List_base_types<std::pair<SGuid const ,CPrivateData>,std::allocator<std::pair<SGuid const ,CPrivateData> > > >::_Buynode0'::`1'::catch$0"]}

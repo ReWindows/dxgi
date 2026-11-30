@@ -1,12 +1,12 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 6 member(s).
+// Reconstructed from dxgi.dll by Windissect. 7 member(s).
 class ProxyWindow {
 public:
     // Category: Method | Source: PDB Internal
-    // Symbol: ?CreateProxyWindow@ProxyWindow@@QEAAXPEAUHWND__@@AEBUtagRECT@@@Z
-    void CreateProxyWindow(HWND__*, tagRECT const &);
+    // Symbol: ?CreateProxyWindow@ProxyWindow@@QEAAJPEAUHWND__@@AEBUtagRECT@@W4ProxyWindowBehavior@@@Z
+    long CreateProxyWindow(HWND__*, tagRECT const &, int);
     // Category: Method | Source: PDB Internal
     // Symbol: ?ProcessCommand@ProxyWindow@@UEAAJW4ProxyWindowCommands@@@Z
     virtual long ProcessCommand(int);
@@ -18,9 +18,12 @@ public:
     ~ProxyWindow();
 private:
     // Category: Method | Source: PDB Internal
-    // Symbol: ?CreateProxyWindowImpl@ProxyWindow@@AEAAXAEBUCreationParams@1@@Z
-    void CreateProxyWindowImpl(WindissectOpaque const &);
+    // Symbol: ?CreateProxyWindowImpl@ProxyWindow@@AEAAJAEBUCreationParams@1@@Z
+    long CreateProxyWindowImpl(WindissectOpaque const &);
     // Category: Method | Source: PDB Internal
     // Symbol: ?DestroyProxyWindowImpl@ProxyWindow@@AEAAXXZ
     void DestroyProxyWindowImpl();
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?PromoteWindowHelper@ProxyWindow@@AEAAJPEAUHWND__@@@Z
+    long PromoteWindowHelper(HWND__*);
 };

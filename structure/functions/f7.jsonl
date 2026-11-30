@@ -7,5 +7,9 @@
 {"@id":"?IsMaximizedWindowedUpgradesEnabled@CDXGISwapChain@@QEBA_NXZ","symbol_ids":["?IsMaximizedWindowedUpgradesEnabled@CDXGISwapChain@@QEBA_NXZ","CDXGISwapChain::IsMaximizedWindowedUpgradesEnabled"]}
 {"@id":"?MaximizedWindowedModeFullscreenEnabledForGameDVR@CModule@@QEBA_NAEBUSAdapterDesc@@_N@Z","symbol_ids":["?MaximizedWindowedModeFullscreenEnabledForGameDVR@CModule@@QEBA_NAEBUSAdapterDesc@@_N@Z","CModule::MaximizedWindowedModeFullscreenEnabledForGameDVR"]}
 {"@id":"?ProcessShutdownInProgress@wil@@YA_NXZ","symbol_ids":["?ProcessShutdownInProgress@wil@@YA_NXZ"]}
+{"@id":"AslpPathWildcardMakeLeaves","symbol_ids":["AslpPathWildcardMakeLeaves"]}
+{"@id":"SdbGetNextChild","symbol_ids":["SdbGetNextChild"]}
+{"@id":"_TlgCreateSz","symbol_ids":["_TlgCreateSz"]}
 {"@id":"`ATL::CComObject<CDXGIOutput>::CreateInstance'::`1'::catch$1","symbol_ids":["`ATL::CComObject<CDXGIOutput>::CreateInstance'::`1'::catch$1"]}
+{"@id":"`CDXGISwapChain::SetHybridCrossAdapterFlip'::`1'::dtor$0","symbol_ids":["`CDXGISwapChain::SetHybridCrossAdapterFlip'::`1'::dtor$0"]}
 {"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGIIndirectSwapChain>::SetPrivateDataHelper'::`1'::dtor$0","symbol_ids":["`CDXGIUseCountedObjectImpl<ILockOwner,IDXGIIndirectSwapChain>::SetPrivateDataHelper'::`1'::dtor$0"]}

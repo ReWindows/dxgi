@@ -2,6 +2,7 @@
 {"@id":"??1CPrepWin32Sentinel@CDXGISwapChain@@QEAA@XZ","symbol_ids":["??1CPrepWin32Sentinel@CDXGISwapChain@@QEAA@XZ","CDXGISwapChain::CPrepWin32Sentinel::~CPrepWin32Sentinel"]}
 {"@id":"?AddRef@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WJI@EAAKXZ","symbol_ids":["?AddRef@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WJI@EAAKXZ","?AddRef@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WJI@EAAKXZ"]}
 {"@id":"?DXGIOutputMessage@@YAXP6AXPEBD@ZIKKPEAX0@Z","symbol_ids":["?DXGIOutputMessage@@YAXP6AXPEBD@ZIKKPEAX0@Z"]}
+{"@id":"?EnsureCoalescedTimer_SetTimer@details@wil@@YAXAEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_TP_TIMER@@P6AXPEAU1@@Z$1?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@2@AEA_N_J@Z","symbol_ids":["?EnsureCoalescedTimer_SetTimer@details@wil@@YAXAEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_TP_TIMER@@P6AXPEAU1@@Z$1?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@2@AEA_N_J@Z"]}
 {"@id":"?IsMaximizedWindowedFullscreenEnabled@CDXGISwapChain@@QEBA_NXZ","symbol_ids":["?IsMaximizedWindowedFullscreenEnabled@CDXGISwapChain@@QEBA_NXZ","CDXGISwapChain::IsMaximizedWindowedFullscreenEnabled"]}
 {"@id":"?reserve@?$vector@PEAVCDXGISwapChain@@V?$allocator@PEAVCDXGISwapChain@@@std@@@std@@QEAAX_K@Z","symbol_ids":["?reserve@?$vector@PEAVCDXGISwapChain@@V?$allocator@PEAVCDXGISwapChain@@@std@@@std@@QEAAX_K@Z"]}
 {"@id":"__DllMainCRTStartup$filt$0","symbol_ids":["__DllMainCRTStartup$filt$0"]}
@@ -9,5 +10,4 @@
 {"@id":"`CD3D12Device::CreateFence'::`1'::catch$4","symbol_ids":["`CD3D12Device::CreateFence'::`1'::catch$4"]}
 {"@id":"`CDXGIIndirectSwapChain::AddBuffer'::`1'::dtor$0","symbol_ids":["`CDXGIIndirectSwapChain::AddBuffer'::`1'::dtor$0"]}
 {"@id":"`CDXGIOutput::FindClosestMatchingModeImpl'::`1'::dtor$0","symbol_ids":["`CDXGIOutput::FindClosestMatchingModeImpl'::`1'::dtor$0"]}
-{"@id":"`FullscreenWatchdogThreadWorker'::`1'::catch$15","symbol_ids":["`FullscreenWatchdogThreadWorker'::`1'::catch$15"]}
 {"@id":"`SAdapterDesc::SAdapterDesc'::`1'::dtor$1","symbol_ids":["`SAdapterDesc::SAdapterDesc'::`1'::dtor$1"]}

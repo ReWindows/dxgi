@@ -1,14 +1,13 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 233 member(s).
+// Reconstructed from dxgi.dll by Windissect. 235 member(s).
 class CDXGISwapChain {
 public:
     class CCreateFullscreenSentinel;
     class CPrepWin32Sentinel;
     class CrossAdapterFence;
     class HybridInfo;
-    class ObjectLock;
     class ProxyFlipInfo;
 public:
     // Category: Method | Source: PDB Internal
@@ -17,9 +16,6 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?AcquireBufferDecode@CDXGISwapChain@@QEAAJI@Z
     long AcquireBufferDecode(unsigned int);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?AcquireBufferNormal@CDXGISwapChain@@QEAAXXZ
-    void AcquireBufferNormal();
     // Category: Method | Source: PDB Internal
     // Symbol: ?AppPreventedFlip@CDXGISwapChain@@QEBAXXZ
     void AppPreventedFlip() const;
@@ -170,6 +166,9 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetFrameStatisticsTest@CDXGISwapChain@@UEAAJPEAUDXGI_FRAME_STATISTICS_TEST@@@Z
     virtual long GetFrameStatisticsTest(DXGI_FRAME_STATISTICS_TEST *);
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?GetFrontBufferRenderingCapability@CDXGISwapChain@@UEAA?AW4DXGI_FRONT_BUFFER_RENDERING_CAPABILITY@@XZ
+    virtual int GetFrontBufferRenderingCapability();
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetFullscreenDesc@CDXGISwapChain@@UEAAJPEAUDXGI_SWAP_CHAIN_FULLSCREEN_DESC@@@Z
     virtual long GetFullscreenDesc(DXGI_SWAP_CHAIN_FULLSCREEN_DESC *);
@@ -368,6 +367,9 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?SetDestSize@CDXGISwapChain@@UEAAJII@Z
     virtual long SetDestSize(unsigned int, unsigned int);
+    // Category: Accessor | Source: PE Export
+    // Symbol: ?SetFrontBufferRenderingMode@CDXGISwapChain@@UEAAJH@Z
+    virtual long SetFrontBufferRenderingMode(int);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?SetFullscreenState@CDXGISwapChain@@UEAAJHPEAUIDXGIOutput@@@Z
     virtual long SetFullscreenState(int, IDXGIOutput *);
@@ -537,6 +539,9 @@ protected:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsRedirected@CDXGISwapChain@@IEBA_NXZ
     bool IsRedirected() const;
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?IsVariableRefreshRateOverrideEligible@CDXGISwapChain@@IEAA_NI@Z
+    bool IsVariableRefreshRateOverrideEligible(unsigned int);
     // Category: Method | Source: PDB Internal
     // Symbol: ?ReCreateSwapchainBufferForProtection@CDXGISwapChain@@IEAAJPEAUIDXGIResource@@@Z
     long ReCreateSwapchainBufferForProtection(IDXGIResource *);

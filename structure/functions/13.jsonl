@@ -7,5 +7,6 @@
 {"@id":"?QIXAML@CDXGISwapChain@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z","symbol_ids":["?QIXAML@CDXGISwapChain@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z"]}
 {"@id":"?Release@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WII@EAAKXZ","symbol_ids":["?Release@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WII@EAAKXZ"]}
 {"@id":"?_Tidy@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAX_N_K@Z","symbol_ids":["?_Tidy@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAX_N_K@Z","std::basic_string<char,std::char_traits<char>,std::allocator<char> >::_Tidy"]}
+{"@id":"SdbFindNextLayer","symbol_ids":["SdbFindNextLayer"]}
 {"@id":"`CD3D12Device::OpenFence'::`1'::catch$4","symbol_ids":["`CD3D12Device::OpenFence'::`1'::catch$4"]}
 {"@id":"`CDXGIOutput::ReleaseOwnershipImpl'::`1'::dtor$2","symbol_ids":["`CDXGIOutput::ReleaseOwnershipImpl'::`1'::dtor$2","`CDXGISwapChain::RegisterSwapChainInGlobalModule'::`1'::dtor$0"]}

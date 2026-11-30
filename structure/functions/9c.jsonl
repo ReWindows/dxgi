@@ -6,8 +6,8 @@
 {"@id":"?VideoMemoryBudgetCallback@@YAJU_WNF_STATE_NAME@@KPEAU_WNF_TYPE_ID@@PEAXPEBXK@Z","symbol_ids":["?VideoMemoryBudgetCallback@@YAJU_WNF_STATE_NAME@@KPEAU_WNF_TYPE_ID@@PEAXPEBXK@Z"]}
 {"@id":"?equivalent@error_category@std@@UEBA_NAEBVerror_code@2@H@Z","symbol_ids":["?equivalent@error_category@std@@UEBA_NAEBVerror_code@2@H@Z"]}
 {"@id":"McTemplateU0ppppuuPR5ppqqqqqqqqqqptqqtxxPR5PR5pxuqu","symbol_ids":["McTemplateU0ppppuuPR5ppqqqqqqqqqqptqqtxxPR5PR5pxuqu"]}
+{"@id":"SdbpCheckRuntimePlatformImpl","symbol_ids":["SdbpCheckRuntimePlatformImpl"]}
 {"@id":"`CDXGIFactory::EnumAdapterByGpuPreference'::`1'::catch$3","symbol_ids":["`CDXGIFactory::EnumAdapterByGpuPreference'::`1'::catch$3"]}
 {"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIFactory7>::SetPrivateDataHelper'::`1'::dtor$6","symbol_ids":["`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIFactory7>::SetPrivateDataHelper'::`1'::dtor$6","`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGILightweightDevice>::SetPrivateDataHelper'::`1'::dtor$6","`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIOutputDuplication>::SetPrivateDataHelper'::`1'::dtor$6"]}
 {"@id":"`CDXGIOutput::FillModeDescFromDesktopWithQDC'::`1'::dtor$1","symbol_ids":["`CDXGIOutput::FillModeDescFromDesktopWithQDC'::`1'::dtor$1"]}
 {"@id":"`CMTUseCountedObject<CDXGISwapChainApplicationClass>::CMTUseCountedObject<CDXGISwapChainApplicationClass>'::`1'::dtor$1","symbol_ids":["`CMTUseCountedObject<CDXGISwapChainApplicationClass>::CMTUseCountedObject<CDXGISwapChainApplicationClass>'::`1'::dtor$1"]}
-{"@id":"`std::_Pop_heap_0<SAdapterDesc * __ptr64,SAdapterDesc>'::`1'::dtor$0","symbol_ids":["`std::_Pop_heap_0<SAdapterDesc * __ptr64,SAdapterDesc>'::`1'::dtor$0"]}

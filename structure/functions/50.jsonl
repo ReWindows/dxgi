@@ -2,6 +2,7 @@
 {"@id":"?IsGameConfigStoreApplication@@YA_NUDxgGameConfig@@@Z","symbol_ids":["?IsGameConfigStoreApplication@@YA_NUDxgGameConfig@@@Z"]}
 {"@id":"?SetPrivateDataInterface@CDXGIFactory@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z","symbol_ids":["?SetPrivateDataInterface@CDXGIFactory@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"]}
 {"@id":"DXGIGetDebugInterface1","symbol_ids":["DXGIGetDebugInterface1"]}
+{"@id":"RtlFileMapFree","symbol_ids":["RtlFileMapFree"]}
 {"@id":"`ATL::CComObject<CDXGIAdapter>::CreateInstance'::`1'::dtor$1","symbol_ids":["`ATL::CComObject<CDXGIAdapter>::CreateInstance'::`1'::dtor$1"]}
 {"@id":"`CAdjustEnumForHybrid<CDXGIFactoryWrapper>::AdjustEnumForHybrid'::`1'::dtor$1","symbol_ids":["`CAdjustEnumForHybrid<CDXGIFactoryWrapper>::AdjustEnumForHybrid'::`1'::dtor$1"]}
 {"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$5","symbol_ids":["`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$5"]}

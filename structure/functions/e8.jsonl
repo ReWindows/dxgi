@@ -1,6 +1,11 @@
 {"@id":"??$CopyDMF@$01@@YAXAEAVCDXGIModeDesc@@AEBV0@@Z","symbol_ids":["??$CopyDMF@$01@@YAXAEAVCDXGIModeDesc@@AEBV0@@Z"]}
+{"@id":"??$verify_hresult@J@wil@@YAJJ@Z","symbol_ids":["??$verify_hresult@J@wil@@YAJJ@Z"]}
 {"@id":"?BindToDwm@CDXGISwapChain@@IEAAJXZ","symbol_ids":["?BindToDwm@CDXGISwapChain@@IEAAJXZ","CDXGISwapChain::BindToDwm"]}
 {"@id":"?LoadUMD@CDXGIBaseAdapter@@UEAAJW4_KMTUMDVERSION@@PEAPEAUHINSTANCE__@@@Z","symbol_ids":["?LoadUMD@CDXGIBaseAdapter@@UEAAJW4_KMTUMDVERSION@@PEAPEAUHINSTANCE__@@@Z","CDXGIBaseAdapter::LoadUMD"]}
 {"@id":"?Present1@?QIDXGISwapChain4@@CDXGISwapChain@@UEAAJIIPEBUDXGI_PRESENT_PARAMETERS@@@Z","symbol_ids":["?Present1@?QIDXGISwapChain4@@CDXGISwapChain@@UEAAJIIPEBUDXGI_PRESENT_PARAMETERS@@@Z"]}
 {"@id":"?UnMapDesktopSurface@CDXGIOutputDuplication@@UEAAJXZ","symbol_ids":["?UnMapDesktopSurface@CDXGIOutputDuplication@@UEAAJXZ"]}
+{"@id":"AslFileMappingDelete","symbol_ids":["AslFileMappingDelete"]}
+{"@id":"AslFileMappingEnsureMappedAs","symbol_ids":["AslFileMappingEnsureMappedAs"]}
+{"@id":"SdbFindFirstStringIndexedTag","symbol_ids":["SdbFindFirstStringIndexedTag"]}
 {"@id":"_IsNonwritableInCurrentImage$filt$0","symbol_ids":["_IsNonwritableInCurrentImage$filt$0"]}
+{"@id":"`std::_Unguarded_partition<SAdapterDesc *>'::`1'::dtor$4","symbol_ids":["`std::_Unguarded_partition<SAdapterDesc *>'::`1'::dtor$4"]}

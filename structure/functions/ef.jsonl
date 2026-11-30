@@ -5,5 +5,6 @@
 {"@id":"?RegisterOcclusionStatusEvent@CDXGIFactory@@UEAAJPEAXPEAK@Z","symbol_ids":["?RegisterOcclusionStatusEvent@CDXGIFactory@@UEAAJPEAXPEAK@Z","CDXGIFactory::RegisterOcclusionStatusEvent"]}
 {"@id":"?UpdateComposition@DCompositionInfo@CLazyModule@@QEAAJ_NPEAUIUnknown@@PEAUHWND__@@1@Z","symbol_ids":["?UpdateComposition@DCompositionInfo@CLazyModule@@QEAAJ_NPEAUIUnknown@@PEAUHWND__@@1@Z"]}
 {"@id":"?_FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z","symbol_ids":["?_FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z"]}
-{"@id":"`<lambda_d66ecc6b308e33561f76389817559174>::operator()'::`1'::dtor$0","symbol_ids":["`<lambda_d66ecc6b308e33561f76389817559174>::operator()'::`1'::dtor$0"]}
+{"@id":"SdbpGetLayerFlags","symbol_ids":["SdbpGetLayerFlags"]}
+{"@id":"SdbpGetProcessHostGuestArchitectures","symbol_ids":["SdbpGetProcessHostGuestArchitectures"]}
 {"@id":"`CDXGISwapChain::CreateHybridFSSurfaces'::`1'::dtor$4","symbol_ids":["`CDXGISwapChain::CreateHybridFSSurfaces'::`1'::dtor$4"]}

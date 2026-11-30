@@ -5,6 +5,9 @@
 {"@id":"?GetFramePointerShape@CDXGIOutputDuplication@@UEAAJIPEAXPEAIPEAUDXGI_OUTDUPL_POINTER_SHAPE_INFO@@@Z","symbol_ids":["?GetFramePointerShape@CDXGIOutputDuplication@@UEAAJIPEAXPEAIPEAUDXGI_OUTDUPL_POINTER_SHAPE_INFO@@@Z"]}
 {"@id":"?GetMarshalSizeMax@FtmBase@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAXK1KPEAK@Z","symbol_ids":["?GetMarshalSizeMax@FtmBase@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAXK1KPEAK@Z"]}
 {"@id":"?IsD3D10Level9@@YA_NPEAUHINSTANCE__@@@Z","symbol_ids":["?IsD3D10Level9@@YA_NPEAUHINSTANCE__@@@Z"]}
+{"@id":"AslpFileGetClrVersion$filt$0","symbol_ids":["AslpFileGetClrVersion$filt$0"]}
+{"@id":"SdbpBinarySearchFirst","symbol_ids":["SdbpBinarySearchFirst"]}
+{"@id":"SdbpCheckUptoVersion","symbol_ids":["SdbpCheckUptoVersion"]}
 {"@id":"`CDXGIFactory::CreateOutputFromHandle'::`1'::dtor$2","symbol_ids":["`CDXGIFactory::CreateOutputFromHandle'::`1'::dtor$2"]}
 {"@id":"`CDXGIOutput::CheckOverlaySupport'::`1'::catch$7","symbol_ids":["`CDXGIOutput::CheckOverlaySupport'::`1'::catch$7"]}
 {"@id":"`FullscreenWatchdogThreadWorker'::`1'::dtor$1","symbol_ids":["`FullscreenWatchdogThreadWorker'::`1'::dtor$1"]}

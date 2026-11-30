@@ -7,6 +7,7 @@
 {"@id":"?ResizeWindow@CDXGISwapChain@@IEAAXPEAVCDXGIOutput@@J@Z","symbol_ids":["?ResizeWindow@CDXGISwapChain@@IEAAXPEAVCDXGIOutput@@J@Z","CDXGISwapChain::ResizeWindow"]}
 {"@id":"?SwapBuffers@CDXGISwapChain@@UEAAJII@Z","symbol_ids":["?SwapBuffers@CDXGISwapChain@@UEAAJII@Z"]}
 {"@id":"?UCQueryInterface@CDXGISwapChain@@UEAAJKAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?UCQueryInterface@CDXGISwapChain@@UEAAJKAEBU_GUID@@PEAPEAX@Z"]}
+{"@id":"SdbpRetrievePackageAttributes","symbol_ids":["SdbpRetrievePackageAttributes"]}
 {"@id":"`ATL::CComCreator<ATL::CComCachedTearOffObject<CDXGISwapChainDWMLegacy> >::CreateInstance'::`1'::dtor$0","symbol_ids":["`ATL::CComCreator<ATL::CComCachedTearOffObject<CDXGISwapChainDWMLegacy> >::CreateInstance'::`1'::dtor$0"]}
 {"@id":"`ATL::CComObject<CDXGILightweightDevice>::CreateInstance'::`1'::dtor$0","symbol_ids":["`ATL::CComObject<CDXGILightweightDevice>::CreateInstance'::`1'::dtor$0"]}
 {"@id":"`CDXGIFactory::EnumAdapterImpl'::`1'::catch$6","symbol_ids":["`CDXGIFactory::EnumAdapterImpl'::`1'::catch$6"]}

@@ -1,5 +1,6 @@
 {"@id":"??$StretchScanline@$0BI@$09@@YAXPEAEII0II@Z","symbol_ids":["??$StretchScanline@$0BI@$09@@YAXPEAEII0II@Z"]}
 {"@id":"?FillModeDescFromDesktop@CDXGIOutput@@QEAAXAEAVCDXGIModeDesc@@K@Z","symbol_ids":["?FillModeDescFromDesktop@CDXGIOutput@@QEAAXAEAVCDXGIModeDesc@@K@Z"]}
+{"@id":"?GetHandle@CDXGIIndirectSwapChain@@UEAAPEAXXZ","symbol_ids":["?GetHandle@CDXGIIndirectSwapChain@@UEAAPEAXXZ"]}
 {"@id":"?GetMultiplaneOverlayCaps@CDXGISwapChain@@UEAAJPEAUDXGI_MULTIPLANE_OVERLAY_CAPS@@@Z","symbol_ids":["?GetMultiplaneOverlayCaps@CDXGISwapChain@@UEAAJPEAUDXGI_MULTIPLANE_OVERLAY_CAPS@@@Z","CDXGISwapChain::GetMultiplaneOverlayCaps"]}
 {"@id":"?QueryBlockListDatabase@CDriverBlockList@@AEBA_NPEBGQEAGPEAKPEAX@Z","symbol_ids":["?QueryBlockListDatabase@CDriverBlockList@@AEBA_NPEBGQEAGPEAKPEAX@Z","CDriverBlockList::QueryBlockListDatabase"]}
 {"@id":"?TryCreateWatchdogThread@CDXGIFactory@@QEAAXXZ","symbol_ids":["?TryCreateWatchdogThread@CDXGIFactory@@QEAAXXZ"]}

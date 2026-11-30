@@ -5,5 +5,8 @@
 {"@id":"?NtStatusToHr@details@wil@@YAJJ@Z","symbol_ids":["?NtStatusToHr@details@wil@@YAJJ@Z","wil::details::NtStatusToHr"]}
 {"@id":"?OverwriteRef@CDXGIOutput@@QEAAXPEAVCDXGIAdapter@@@Z","symbol_ids":["?OverwriteRef@CDXGIOutput@@QEAAXPEAVCDXGIAdapter@@@Z"]}
 {"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@WNA@EAAKXZ","symbol_ids":["?Release@?$CComObject@VCDXGIFactory@@@ATL@@WNA@EAAKXZ"]}
+{"@id":"AslUnicodeStringFree","symbol_ids":["AslUnicodeStringFree"]}
+{"@id":"AslpFileGetClrVersionAttribute","symbol_ids":["AslpFileGetClrVersionAttribute"]}
+{"@id":"AslpFileQuery16BitDescription","symbol_ids":["AslpFileQuery16BitDescription"]}
 {"@id":"`CDXGISwapChain::ScenarioResizeTarget'::`1'::catch$19","symbol_ids":["`CDXGISwapChain::ScenarioResizeTarget'::`1'::catch$19"]}
 {"@id":"`CLazyModule::DCompositionInfo::UpdateComposition'::`1'::dtor$5","symbol_ids":["`CLazyModule::DCompositionInfo::UpdateComposition'::`1'::dtor$5"]}

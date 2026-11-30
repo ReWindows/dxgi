@@ -6,4 +6,3 @@
 {"@id":"?RecordHRESULTAlwaysLongWideMessage@@YAJJPEBG@Z","symbol_ids":["?RecordHRESULTAlwaysLongWideMessage@@YAJJPEBG@Z"]}
 {"@id":"?SwapEffectSequential@@YA_NW4DXGI_SWAP_EFFECT@@@Z","symbol_ids":["?SwapEffectSequential@@YA_NW4DXGI_SWAP_EFFECT@@@Z"]}
 {"@id":"__imp_load_DefWindowProcA","symbol_ids":["__imp_load_DefWindowProcA"]}
-{"@id":"`std::_Uninit_move<SAdapterDesc * __ptr64,SAdapterDesc * __ptr64,std::allocator<SAdapterDesc>,SAdapterDesc>'::`1'::catch$1","symbol_ids":["`std::_Uninit_move<SAdapterDesc * __ptr64,SAdapterDesc * __ptr64,std::allocator<SAdapterDesc>,SAdapterDesc>'::`1'::catch$1"]}
