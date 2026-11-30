@@ -15,6 +15,7 @@
 {"@id":"?IsPresentEffectsEnabled@CModule@@QEAA_NW4DXGI_EFFECT_TYPE@@@Z","symbol_ids":["?IsPresentEffectsEnabled@CModule@@QEAA_NW4DXGI_EFFECT_TYPE@@@Z"]}
 {"@id":"?My_EnumDisplaySettingsExA@@YAHPEBDKPEAU_devicemodeA@@K@Z","symbol_ids":["?My_EnumDisplaySettingsExA@@YAHPEBDKPEAU_devicemodeA@@K@Z"]}
 {"@id":"?OnStrengthChange@CHDRConverter@@AEAAJI@Z","symbol_ids":["?OnStrengthChange@CHDRConverter@@AEAAJI@Z"]}
+{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_DisplayBugBundle_2506@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_DisplayBugBundle_2506@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"?ReportVariantUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_CDSVirtualMode@@@details@wil@@QEAAX_NW4Variant_DXGI_CDSVirtualMode@@W4VariantReportingKind@3@_K@Z","symbol_ids":["?ReportVariantUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_CDSVirtualMode@@@details@wil@@QEAAX_NW4Variant_DXGI_CDSVirtualMode@@W4VariantReportingKind@3@_K@Z"]}
 {"@id":"_RTC_Initialize","symbol_ids":["_RTC_Initialize"]}
 {"@id":"`CD3D12Device::Convert'::`1'::catch$0","symbol_ids":["`CD3D12Device::Convert'::`1'::catch$0"]}

@@ -1,15 +1,15 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":217504,"/size":600,"@id":"??$emplace@U?$pair@U_GUID@@VCPrivateData@@@std@@@?$_Hash@V?$_Umap_traits@USGuid@@VCPrivateData@@V?$_Uhash_compare@USGuid@@V?$hash@USGuid@@@std@@U?$equal_to@USGuid@@@3@@std@@V?$allocator@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@4@$0A@@std@@@std@@QEAA?AU?$pair@V?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@std@@_N@1@$$QEAU?$pair@U_GUID@@VCPrivateData@@@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":343468,"/size":108,"@id":"??$rotate@PEAW4DXGI_GPU_PREFERENCE@@@std@@YAPEAW4DXGI_GPU_PREFERENCE@@PEAW41@00@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":425024,"/size":688,"@id":"??0CD3D12Device@@QEAA@AEBUTConstructorArgs@0@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":554924,"/size":52,"@id":"??1marshaler@?1??make_marshaler@impl@winrt@@YAHPEAUtype@?$abi@UIUnknown@Foundation@Windows@winrt@@X@23@PEAPEAX@Z@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":597952,"/size":32,"@id":"?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WNA@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":395232,"/size":352,"@id":"?ApplyHighDPIAwareShim@@YA_NPEAUHMONITOR__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":341712,"/size":164,"@id":"?CheckDirectFlipSupport@CDXGISwapChain@@UEAAJIPEAUIDXGIResource@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":558496,"/size":64,"@id":"?D3DKMTGetCachedHybridQueryValue@CDXGKernelEnumeration@@UEAAJPEAU_D3DKMT_HYBRID_LIST@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":565712,"/size":128,"@id":"?GetResults@?$produce@Upromise_type@?$coroutine_traits@UIAsyncAction@Foundation@Windows@winrt@@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@experimental@std@@UIAsyncAction@Foundation@Windows@winrt@@@impl@winrt@@UEAAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":479408,"/size":220,"@id":"?MicrosoftInternalNotifyFailure@details@wil@@YAXPEAUFailureInfo@2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":435776,"/size":64,"@id":"?SetAppCompatStringPointer@@YAX_KPEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":451968,"/size":1024,"@id":"DetourFindFunction"}
-{"/cfg_edges":[],"/instructions":[],"/rva":689272,"/size":48,"@id":"Feature_CompatPreallocatedVelocity55922058__private_IsEnabledDeviceUsageNoInline"}
-{"/cfg_edges":[],"/instructions":[],"/rva":828477,"/size":44,"@id":"`winrt::impl::produce<std::experimental::coroutine_traits<winrt::Windows::Foundation::IAsyncAction,wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *>::promise_type,winrt::Windows::Foundation::IAsyncAction>::GetResults'::`1'::catch$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":386304,"/size":12,"@id":"wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":217520,"/size":600,"@id":"??$emplace@U?$pair@U_GUID@@VCPrivateData@@@std@@@?$_Hash@V?$_Umap_traits@USGuid@@VCPrivateData@@V?$_Uhash_compare@USGuid@@V?$hash@USGuid@@@std@@U?$equal_to@USGuid@@@3@@std@@V?$allocator@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@4@$0A@@std@@@std@@QEAA?AU?$pair@V?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@std@@_N@1@$$QEAU?$pair@U_GUID@@VCPrivateData@@@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":343484,"/size":108,"@id":"??$rotate@PEAW4DXGI_GPU_PREFERENCE@@@std@@YAPEAW4DXGI_GPU_PREFERENCE@@PEAW41@00@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":425056,"/size":688,"@id":"??0CD3D12Device@@QEAA@AEBUTConstructorArgs@0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":554844,"/size":52,"@id":"??1marshaler@?1??make_marshaler@impl@winrt@@YAHPEAUtype@?$abi@UIUnknown@Foundation@Windows@winrt@@X@23@PEAPEAX@Z@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":602016,"/size":32,"@id":"?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WNA@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":395184,"/size":352,"@id":"?ApplyHighDPIAwareShim@@YA_NPEAUHMONITOR__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":341728,"/size":164,"@id":"?CheckDirectFlipSupport@CDXGISwapChain@@UEAAJIPEAUIDXGIResource@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":558416,"/size":64,"@id":"?D3DKMTGetCachedHybridQueryValue@CDXGKernelEnumeration@@UEAAJPEAU_D3DKMT_HYBRID_LIST@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":568576,"/size":128,"@id":"?GetResults@?$produce@Upromise_type@?$coroutine_traits@UIAsyncAction@Foundation@Windows@winrt@@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@experimental@std@@UIAsyncAction@Foundation@Windows@winrt@@@impl@winrt@@UEAAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":479440,"/size":220,"@id":"?MicrosoftInternalNotifyFailure@details@wil@@YAXPEAUFailureInfo@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":435808,"/size":64,"@id":"?SetAppCompatStringPointer@@YAX_KPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":452000,"/size":1024,"@id":"DetourFindFunction"}
+{"/cfg_edges":[],"/instructions":[],"/rva":693992,"/size":48,"@id":"Feature_CompatPreallocatedVelocity55922058__private_IsEnabledDeviceUsageNoInline"}
+{"/cfg_edges":[],"/instructions":[],"/rva":833293,"/size":44,"@id":"`winrt::impl::produce<std::experimental::coroutine_traits<winrt::Windows::Foundation::IAsyncAction,wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *>::promise_type,winrt::Windows::Foundation::IAsyncAction>::GetResults'::`1'::catch$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":386256,"/size":12,"@id":"wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''"}

@@ -8,6 +8,7 @@
 {"@id":"?DeInit@AdapterEnumModuleData@@QEAAXXZ","symbol_ids":["?DeInit@AdapterEnumModuleData@@QEAAXXZ"]}
 {"@id":"?EnsureDetour@CModule@@QEAAJW4DXGI_DETOUR_CALL_ID@@@Z","symbol_ids":["?EnsureDetour@CModule@@QEAAJW4DXGI_DETOUR_CALL_ID@@@Z"]}
 {"@id":"?GetCompositionSurface@CDXGISwapChain@@UEAAJPEAPEAX@Z","symbol_ids":["?GetCompositionSurface@CDXGISwapChain@@UEAAJPEAPEAX@Z"]}
+{"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_GatePerf@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_GatePerf@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
 {"@id":"?GetRuntimeClassName@?$implements@Upromise_type@?$coroutine_traits@UIAsyncAction@Foundation@Windows@winrt@@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@experimental@std@@UIAsyncAction@Foundation@Windows@winrt@@UIAsyncInfo@678@@winrt@@EEBA?AUhstring@2@XZ","symbol_ids":["?GetRuntimeClassName@?$implements@Upromise_type@?$coroutine_traits@UIAsyncAction@Foundation@Windows@winrt@@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@experimental@std@@UIAsyncAction@Foundation@Windows@winrt@@UIAsyncInfo@678@@winrt@@EEBA?AUhstring@2@XZ"]}
 {"@id":"?HResultFromNT@CDXGIIndirectSwapChain@@CAJJ@Z","symbol_ids":["?HResultFromNT@CDXGIIndirectSwapChain@@CAJJ@Z"]}
 {"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@WKA@EAAKXZ","symbol_ids":["?Release@?$CComObject@VCDXGIFactory@@@ATL@@WKA@EAAKXZ"]}

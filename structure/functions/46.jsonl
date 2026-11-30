@@ -8,5 +8,6 @@
 {"@id":"?IsValidScanoutFormat@CD3D12Device@@UEAAJW4DXGI_FORMAT@@@Z","symbol_ids":["?IsValidScanoutFormat@CD3D12Device@@UEAAJW4DXGI_FORMAT@@@Z"]}
 {"@id":"?RecordException@details@wil@@YAHJ@Z","symbol_ids":["?RecordException@details@wil@@YAHJ@Z"]}
 {"@id":"?SubscribeFeatureStateCacheToConfigurationChanges@details@wil@@YAXPEATwil_details_FeatureStateCache@@W4wil_FeatureChangeTime@@I@Z","symbol_ids":["?SubscribeFeatureStateCacheToConfigurationChanges@details@wil@@YAXPEATwil_details_FeatureStateCache@@W4wil_FeatureChangeTime@@I@Z"]}
+{"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_GatePerf@@@details@wil@@QEAA_NW4ReportingKind@3@@Z","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_GatePerf@@@details@wil@@QEAA_NW4ReportingKind@3@@Z"]}
 {"@id":"`CDXGIOutput::FindClosestMatchingMode1'::`1'::catch$0","symbol_ids":["`CDXGIOutput::FindClosestMatchingMode1'::`1'::catch$0"]}
 {"@id":"`std::vector<SRConstantBuffer *,std::allocator<SRConstantBuffer *> >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$0","symbol_ids":["`std::vector<SRConstantBuffer *,std::allocator<SRConstantBuffer *> >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$0"]}

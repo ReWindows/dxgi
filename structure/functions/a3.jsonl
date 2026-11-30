@@ -13,6 +13,7 @@
 {"@id":"?Release@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WBA@EAAKXZ","symbol_ids":["?Release@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WBA@EAAKXZ"]}
 {"@id":"?ReleaseOwnership@CDXGIOutput@@UEAAXXZ","symbol_ids":["?ReleaseOwnership@CDXGIOutput@@UEAAXXZ"]}
 {"@id":"?ResultStringSize@details@wil@@YA_KPEBG@Z","symbol_ids":["?ResultStringSize@details@wil@@YA_KPEBG@Z"]}
+{"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_DispBrokerOptimizations@@@details@wil@@QEAA_NXZ","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_DispBrokerOptimizations@@@details@wil@@QEAA_NXZ"]}
 {"@id":"AslComputeCrc32","symbol_ids":["AslComputeCrc32"]}
 {"@id":"__imp_load_CreateRectRgnIndirect","symbol_ids":["__imp_load_CreateRectRgnIndirect"]}
 {"@id":"__imp_load_RoGetAgileReference","symbol_ids":["__imp_load_RoGetAgileReference"]}

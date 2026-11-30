@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 46 member(s).
+// Reconstructed from dxgi.dll by Windissect. 47 member(s).
 class CModule {
 public:
     class DetourInfo;
@@ -92,6 +92,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?MaximizedWindowedSwapEffectTransition@CModule@@QEBA_NAEBUSAdapterDesc@@@Z
     bool MaximizedWindowedSwapEffectTransition(SAdapterDesc const &) const;
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?ReapplyLaunchMode@CModule@@QEAAJXZ
+    long ReapplyLaunchMode();
     // Category: Method | Source: PDB Internal
     // Symbol: ?RecordJournalImpl@CModule@@QEAAXIPEBD_N@Z
     void RecordJournalImpl(unsigned int, char const *, bool);
