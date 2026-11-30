@@ -1,18 +1,18 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":293256,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_GETMULTISAMPLEMETHODLIST *)>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":729772,"/size":240,"@id":"??$_Emplace_reallocate@AEAPEAX@?$vector@PEAXV?$allocator@PEAX@std@@@std@@AEAAPEAPEAXQEAPEAXAEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":730396,"/size":240,"@id":"??$_Emplace_reallocate@AEAPEAX@?$vector@PEAXV?$allocator@PEAX@std@@@std@@AEAAPEAPEAXQEAPEAXAEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":66256,"/size":48,"@id":"??$_Get_size_of_n@$0EI@@std@@YA_K_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":332620,"/size":288,"@id":"??1?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@UEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":325504,"/size":332,"@id":"?CheckHardwareCompositionSupport@CDXGIOutput@@UEAAJPEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":633280,"/size":32,"@id":"?GetCompositionSurface@CDXGISwapChainDWMLegacy@@UEAAJPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":586836,"/size":248,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_SynchronizedLayoutPublicApi@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":356640,"/size":292,"@id":"?GetFullscreenDesc@CDXGISwapChain@@UEAAJPEAUDXGI_SWAP_CHAIN_FULLSCREEN_DESC@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":703608,"/size":88,"@id":"?ReadAutoHDRRegConfig@CHDRConverter@@CAXPEA_NPEAW4MAXTVNITS@@PEAUSCREEN_SPLIT_MODES_VALUE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":704232,"/size":88,"@id":"?ReadAutoHDRRegConfig@CHDRConverter@@CAXPEA_NPEAW4MAXTVNITS@@PEAUSCREEN_SPLIT_MODES_VALUE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":368708,"/size":120,"@id":"?StringCbPrintfW@@YAJPEAG_KPEBGZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":562536,"/size":24,"@id":"?hresult_from_win32@impl@winrt@@YAHI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":564776,"/size":48,"@id":"?submit_threadpool_callback@impl@winrt@@YA@P6AXPEAX0@Z0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":798776,"/size":60,"@id":"AslpMemoryCheckBounds"}
+{"/cfg_edges":[],"/instructions":[],"/rva":799400,"/size":60,"@id":"AslpMemoryCheckBounds"}
 {"/cfg_edges":[],"/instructions":[],"/rva":270400,"/size":172,"@id":"SdbpReadStringRef"}
 {"/cfg_edges":[],"/instructions":[],"/rva":435936,"/size":80,"@id":"_DllMainCRTStartup"}
 {"/cfg_edges":[],"/instructions":[],"/rva":322240,"/size":128,"@id":"_tlgEnableCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":818747,"/size":12,"@id":"`winrt::impl::apartment_awaiter::await_suspend'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":819371,"/size":12,"@id":"`winrt::impl::apartment_awaiter::await_suspend'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":435120,"/size":80,"@id":"dllmain_crt_dispatch"}

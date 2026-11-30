@@ -15,17 +15,17 @@
 {"/rva":40620,"/size":68,"/vaddr":6442491564,"@id":"?GetAdapterLuid@CDXGIOutput@@QEBA?AU_LUID@@XZ"}
 {"/rva":336320,"/size":20,"/vaddr":6442787264,"@id":"?GetDDIHandle@CD3D12Resource@@UEAAJPEAPEAX@Z"}
 {"/rva":539516,"/size":32,"/vaddr":6442990460,"@id":"?HandleWindowedSwapEffectUpgradeCompatIssue@CModule@@QEAAXW4WINDOWEDSWAPEFFECTUPGRADE_REASON@@@Z"}
-{"/rva":711452,"/size":504,"/vaddr":6443162396,"@id":"?Initialize@CRenderPassQuad@RenderPassDx12@@QEAAJW4DXGI_FORMAT@@0PEAUID3D12Device4@@PEAUID3D12CommandQueue@@AEAV?$shared_ptr@VCGrfxPipelineState@RenderPassDx12@@@std@@AEAV?$shared_ptr@VCShaderResourceBuilderDx12@RenderPassDx12@@@7@@Z"}
+{"/rva":712076,"/size":504,"/vaddr":6443163020,"@id":"?Initialize@CRenderPassQuad@RenderPassDx12@@QEAAJW4DXGI_FORMAT@@0PEAUID3D12Device4@@PEAUID3D12CommandQueue@@AEAV?$shared_ptr@VCGrfxPipelineState@RenderPassDx12@@@std@@AEAV?$shared_ptr@VCShaderResourceBuilderDx12@RenderPassDx12@@@7@@Z"}
 {"/rva":419772,"/size":0,"/vaddr":6442870716,"@id":"?InternalRelease@?$ComPtr@UICompositionSurface@Composition@UI@Windows@@@WRL@Microsoft@@IEAAKXZ"}
 {"/rva":235880,"/size":344,"/vaddr":6442686824,"@id":"?ReportUsageToServiceDirect@details@wil@@YAHPEAUwil_details_FeatureReportingCache@@IHHW4wil_details_ServiceReportingKind@@I_KE@Z"}
 {"/rva":636976,"/size":116,"/vaddr":6443087920,"@id":"?UnregisterVideoMemoryBudgetChangeNotification@CDXGIAdapter@@UEAAXK@Z"}
 {"/rva":561420,"/size":52,"/vaddr":6443012364,"@id":"?decrement_strong@?$weak_ref@$00$00@impl@winrt@@QEAAIXZ"}
 {"/rva":1096848,"/size":0,"/vaddr":6443547792,"@id":"?g_test_interface_exception_guard@details@tip2@@3P6A_NAEAUtest_data_interface@12@PEAVoutput_archive@tson@@W4serialize_options@12@PEAVinput_archive@5@PEBUTipReportingInfo@@@_EEA"}
-{"/rva":790068,"/size":480,"/vaddr":6443241012,"@id":"AslpFileGetImageResourceDirectoryRoot"}
+{"/rva":790692,"/size":480,"/vaddr":6443241636,"@id":"AslpFileGetImageResourceDirectoryRoot"}
 {"/rva":886168,"/size":0,"/vaddr":6443337112,"@id":"EventSetFullscreenStateStart"}
 {"/rva":1096632,"/size":0,"/vaddr":6443547576,"@id":"Feature_AutoSR_2607__private_cppFeatureState"}
 {"/rva":1107512,"/size":0,"/vaddr":6443558456,"@id":"Feature_CompatPreallocatedVelocity55922064__private_reporting"}
-{"/rva":1064424,"/size":0,"/vaddr":6443515368,"@id":"Feature_TestUxGate__private_descriptor"}
+{"/rva":1064440,"/size":0,"/vaddr":6443515384,"@id":"Feature_TestUxGate__private_descriptor"}
 {"/rva":680820,"/size":812,"/vaddr":6443131764,"@id":"SdbpGetRegistryMatchingAttributes"}
 {"/rva":868264,"/size":0,"/vaddr":6443319208,"@id":"_GUID_9b7e4a01_342c_4106_a19f_4f2704f689f0"}
 {"/rva":871496,"/size":0,"/vaddr":6443322440,"@id":"_GUID_a2a9f815_4778_40d1_b179_d5d3a1a5f1bc"}
@@ -33,7 +33,7 @@
 {"/rva":1151576,"/size":0,"/vaddr":6443602520,"@id":"__imp_DCompositionGetTargetStatistics"}
 {"/rva":1152184,"/size":0,"/vaddr":6443603128,"@id":"__imp_GetProcessUIContextInformation"}
 {"/rva":458826,"/size":139,"/vaddr":6442909770,"@id":"__imp_load_SetRestrictedErrorInfo"}
-{"/procedure_size":12,"/rva":806064,"/size":12,"/vaddr":6443257008,"@id":"`CDXGISwapChain::InitializeSwapChainDeviceState'::`1'::dtor$0"}
-{"/procedure_size":16,"/rva":818882,"/size":16,"/vaddr":6443269826,"@id":"`wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::clear_all_apartments_async$_InitCoro$2'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":806688,"/size":12,"/vaddr":6443257632,"@id":"`CDXGISwapChain::InitializeSwapChainDeviceState'::`1'::dtor$0"}
+{"/procedure_size":16,"/rva":819506,"/size":16,"/vaddr":6443270450,"@id":"`wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::clear_all_apartments_async$_InitCoro$2'::`1'::dtor$1"}
 {"/procedure_size":35,"/rva":603560,"/size":35,"/vaddr":6443054504,"@id":"wil::details::lambda_call<<lambda_2b13c13514ed2bd696bcfa39aba2ce20> >::~lambda_call<<lambda_2b13c13514ed2bd696bcfa39aba2ce20> >"}
-{"/rva":1072920,"/size":0,"/vaddr":6443523864,"@id":"api-ms-win-service-management-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":1072992,"/size":0,"/vaddr":6443523936,"@id":"api-ms-win-service-management-l1-1-0_NULL_THUNK_DATA_DLB"}

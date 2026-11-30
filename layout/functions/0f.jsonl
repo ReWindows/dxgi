@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":50976,"/size":56,"@id":"??0?$list@PEAVCDXGIAdapter@@V?$allocator@PEAVCDXGIAdapter@@@std@@@std@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":731952,"/size":216,"@id":"??0?$merged_data@U_tip_DxgiSrPerfModeTest@DxgiTipTests@@U12@@details@tip2@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":732576,"/size":216,"@id":"??0?$merged_data@U_tip_DxgiSrPerfModeTest@DxgiTipTests@@U12@@details@tip2@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":304208,"/size":112,"@id":"??1CETWEvent_CreateDXGIFactory@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":610480,"/size":144,"@id":"?GetBufferLayoutInfoTest@CDXGISwapChain@@UEAAXPEAUDXGI_BUFFER_LAYOUT_INFO_TEST@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":78616,"/size":72,"@id":"?GetName@CD3D11FormatHelper@@SAPEBDW4DXGI_FORMAT@@_N@Z"}
@@ -12,6 +12,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":565604,"/size":24,"@id":"?unconditional_release_ref@?$com_ptr@U?$weak_ref@$00$00@impl@winrt@@@winrt@@AEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":459495,"/size":12,"@id":"ApiSetQueryApiSetPresence"}
 {"/cfg_edges":[],"/instructions":[],"/rva":266960,"/size":56,"@id":"RtlStringCchCopyW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":687224,"/size":1944,"@id":"SdbpGetMergeRedirectPathInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":687292,"/size":1944,"@id":"SdbpGetMergeRedirectPathInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":451890,"/size":18,"@id":"__imp_load_UnionRect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":603916,"/size":34,"@id":"`CDXGISwapChain::GetMatrixTransform'::`2'::SAPIETWHelper::~SAPIETWHelper"}

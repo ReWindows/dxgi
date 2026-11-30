@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":290356,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_LOCK *)>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":698864,"/size":64,"@id":"??_E?$wnf_subscription_state@UAUTOHDR_STRENGTH_WNF@@@details@wil@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":699488,"/size":64,"@id":"??_E?$wnf_subscription_state@UAUTOHDR_STRENGTH_WNF@@@details@wil@@UEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":248896,"/size":568,"@id":"?Acquire@?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@SAJPEBDPEAPEAV123@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":521232,"/size":48,"@id":"?AddCommonRGSReplacements@?$CAtlModuleT@VCModule@@@ATL@@UEAAJPEAUIRegistrarBase@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":724752,"/size":116,"@id":"?CheckSupport@SREffect@@YAJIQEAX_KPEAX1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":725376,"/size":116,"@id":"?CheckSupport@SREffect@@YAJIQEAX_KPEAX1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":198096,"/size":488,"@id":"?CreateSwapChain@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC@@PEAUIDXGIOutput@@PEAPEAUIDXGISwapChainDWM@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":541820,"/size":120,"@id":"?IsSelfhostModeEnabled@CModule@@QEAA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":433988,"/size":44,"@id":"?IsTemporaryMonoSupportedImpl@CDXGISwapChain@@QEAAHXZ"}
@@ -12,11 +12,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":557596,"/size":100,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_AutoSR_2607@@@details@wil@@QEAA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":459417,"/size":12,"@id":"CoTaskMemAlloc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":455108,"/size":18,"@id":"__imp_load_GetAncestor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":802912,"/size":30,"@id":"`ATL::CComObject<CDXGIFactory>::CreateInstance'::`1'::catch$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":822338,"/size":12,"@id":"`CDXGIIndirectSwapChain::Open'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":809768,"/size":40,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIAdapter4>::SetPrivateDataHelper'::`1'::catch$12"}
-{"/cfg_edges":[],"/instructions":[],"/rva":811200,"/size":37,"@id":"`CDXGIOutput::CheckOverlayColorSpaceSupport'::`1'::catch$6"}
-{"/cfg_edges":[],"/instructions":[],"/rva":807188,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$7"}
-{"/cfg_edges":[],"/instructions":[],"/rva":809398,"/size":12,"@id":"`CDXGISwapChain::SetupIndirectSwapChain'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":817330,"/size":12,"@id":"`std::_Hash<std::_Umap_traits<HWND__ *,CLazyModule::DCompositionInfo,std::_Uhash_compare<HWND__ *,std::hash<HWND__ *>,std::equal_to<HWND__ *> >,std::allocator<std::pair<HWND__ * const,CLazyModule::DCompositionInfo> >,0> >::emplace<HWND__ * &,CLazyModule::DCompositionInfo>'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":816037,"/size":54,"@id":"`wil::details::ResultFromCaughtException_CppWinRt'::`1'::catch$11"}
+{"/cfg_edges":[],"/instructions":[],"/rva":803536,"/size":30,"@id":"`ATL::CComObject<CDXGIFactory>::CreateInstance'::`1'::catch$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":822962,"/size":12,"@id":"`CDXGIIndirectSwapChain::Open'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":810392,"/size":40,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIAdapter4>::SetPrivateDataHelper'::`1'::catch$12"}
+{"/cfg_edges":[],"/instructions":[],"/rva":811824,"/size":37,"@id":"`CDXGIOutput::CheckOverlayColorSpaceSupport'::`1'::catch$6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":807812,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$7"}
+{"/cfg_edges":[],"/instructions":[],"/rva":810022,"/size":12,"@id":"`CDXGISwapChain::SetupIndirectSwapChain'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":817954,"/size":12,"@id":"`std::_Hash<std::_Umap_traits<HWND__ *,CLazyModule::DCompositionInfo,std::_Uhash_compare<HWND__ *,std::hash<HWND__ *>,std::equal_to<HWND__ *> >,std::allocator<std::pair<HWND__ * const,CLazyModule::DCompositionInfo> >,0> >::emplace<HWND__ * &,CLazyModule::DCompositionInfo>'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":816661,"/size":54,"@id":"`wil::details::ResultFromCaughtException_CppWinRt'::`1'::catch$11"}

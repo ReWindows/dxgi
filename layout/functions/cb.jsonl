@@ -11,6 +11,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":264760,"/size":192,"@id":"AslPathToSystemPathBuf"}
 {"/cfg_edges":[],"/instructions":[],"/rva":18288,"/size":52,"@id":"McGenEventUnregister_EtwEventUnregister"}
 {"/cfg_edges":[],"/instructions":[],"/rva":456779,"/size":139,"@id":"__imp_load_MsgWaitForMultipleObjects"}
-{"/cfg_edges":[],"/instructions":[],"/rva":820621,"/size":12,"@id":"`CDXGIFactory::DumpObject'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":823520,"/size":12,"@id":"`My_EnumDisplaySettingsExW'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":823420,"/size":40,"@id":"`std::vector<unsigned long,std::allocator<unsigned long> >::_Emplace_reallocate<unsigned long const &>'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":821245,"/size":12,"@id":"`CDXGIFactory::DumpObject'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":824144,"/size":12,"@id":"`My_EnumDisplaySettingsExW'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":824044,"/size":40,"@id":"`std::vector<unsigned long,std::allocator<unsigned long> >::_Emplace_reallocate<unsigned long const &>'::`1'::catch$0"}

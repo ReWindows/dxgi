@@ -27,4 +27,4 @@
 {"/rva":888928,"/size":0,"/vaddr":6443339872,"@id":"__sz_ext_ms_win_gdi_draw_l1_1_0_dll"}
 {"/rva":453877,"/size":0,"/vaddr":6442904821,"@id":"__tailMerge_ext_ms_win_ntuser_message_l1_1_0_dll"}
 {"/rva":860312,"/size":0,"/vaddr":6443311256,"@id":"api-ms-win-core-registry-l1-1-0_NULL_THUNK_DATA"}
-{"/rva":1073576,"/size":0,"/vaddr":6443524520,"@id":"ext-ms-win-shell32-shellfolders-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":1073648,"/size":0,"/vaddr":6443524592,"@id":"ext-ms-win-shell32-shellfolders-l1-1-0_NULL_THUNK_DATA_DLB"}

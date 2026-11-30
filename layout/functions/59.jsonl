@@ -6,14 +6,14 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":577312,"/size":16,"@id":"?AddRef@?$implements@UApartmentObserver@?1??ensure_current_apartment_variables@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@QEAAPEAUapartment_variable_storage@345@XZ@UIApartmentShutdown@@@winrt@@UEAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":659200,"/size":416,"@id":"?EnsureChildDevice@CD3D12Device@@UEAAJPEAUIDXGIAdapter@@W4DXGI_INTERNAL_CHILD_DEVICE_TYPE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":383456,"/size":44,"@id":"?GetRequiredIndirectDisplayUsage@CDXGISwapChain@@QEBAIXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":703488,"/size":120,"@id":"?QueryInterface@CHDRConverter@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":704112,"/size":120,"@id":"?QueryInterface@CHDRConverter@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":481088,"/size":16,"@id":"?Release@?$CComObject@VCDXGIOutput@@@ATL@@W7EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":273056,"/size":28,"@id":"?TakeLock@CLockedFactoryChild@@UEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":714240,"/size":192,"@id":"?UpdateShaderResource@CShaderResourceBuilderDx12@RenderPassDx12@@QEAAX_NPEBUHDRConvertCb@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":714864,"/size":192,"@id":"?UpdateShaderResource@CShaderResourceBuilderDx12@RenderPassDx12@@QEAAX_NPEBUHDRConvertCb@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":562900,"/size":88,"@id":"?open_unique_key_nothrow@reg@wil@@YAJPEAUHKEY__@@PEBGAEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAUHKEY__@@P6AJPEAU1@@Z$1?RegCloseKey@@YAJ0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@2@W4key_access@12@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":782276,"/size":44,"@id":"AslStringHasWildcard"}
+{"/cfg_edges":[],"/instructions":[],"/rva":782900,"/size":44,"@id":"AslStringHasWildcard"}
 {"/cfg_edges":[],"/instructions":[],"/rva":179956,"/size":125,"@id":"FindIndex<SAdapterDesc,<lambda_27c641f1d697a3e08ea8a260e8c627cb> >"}
 {"/cfg_edges":[],"/instructions":[],"/rva":436748,"/size":148,"@id":"__scrt_initialize_onexit_tables"}
-{"/cfg_edges":[],"/instructions":[],"/rva":816821,"/size":37,"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::catch$18"}
-{"/cfg_edges":[],"/instructions":[],"/rva":820134,"/size":12,"@id":"`wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::get_or_create<winrt::Windows::Devices::Display::Internal::DisplayMuxAppPreference>'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":817445,"/size":37,"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::catch$18"}
+{"/cfg_edges":[],"/instructions":[],"/rva":820758,"/size":12,"@id":"`wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::get_or_create<winrt::Windows::Devices::Display::Internal::DisplayMuxAppPreference>'::`1'::dtor$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":443344,"/size":234,"@id":"detour_alloc_region_from_lo"}

@@ -5,7 +5,7 @@
 {"/rva":841840,"/size":0,"/vaddr":6443292784,"@id":"??_7CDXGISwapChain@@6BIDXGISwapChainInternal@@@"}
 {"/rva":842256,"/size":0,"/vaddr":6443293200,"@id":"??_7CDXGISwapChain@@6BIDXGISwapChainXAML@@@"}
 {"/rva":842752,"/size":0,"/vaddr":6443293696,"@id":"??_7CDXGISwapChainApplicationClass@@6BIDXGISwapChainPartner@@@"}
-{"/rva":920776,"/size":0,"/vaddr":6443371720,"@id":"??_C@_0BH@KGGJNBJB@Failed?5to?5map?5SDB?5?$FL?$CFx?$FN@"}
+{"/rva":920768,"/size":0,"/vaddr":6443371712,"@id":"??_C@_0BH@KGGJNBJB@Failed?5to?5map?5SDB?5?$FL?$CFx?$FN@"}
 {"/rva":916888,"/size":0,"/vaddr":6443367832,"@id":"??_C@_0BI@KPPGBPPA@Failed?5to?5map?5file?5?$FL?$CFx?$FN@"}
 {"/rva":982712,"/size":0,"/vaddr":6443433656,"@id":"??_C@_0BM@LFKGHHKF@Unhandled?5ASL_FILE_KIND?3?5?$CFd@"}
 {"/rva":871344,"/size":0,"/vaddr":6443322288,"@id":"??_C@_0CH@DCABBCMN@Failed?5to?5reacquire?5emulated?5ow@"}
@@ -13,7 +13,7 @@
 {"/rva":982368,"/size":0,"/vaddr":6443433312,"@id":"??_C@_0CO@ODFLHDNN@RtlFileMapInitializeByFilePath?5@"}
 {"/rva":909424,"/size":0,"/vaddr":6443360368,"@id":"??_C@_0P@CBNLAOHI@B4G4R4A4_UNORM@"}
 {"/rva":449856,"/size":112,"/vaddr":6442900800,"@id":"?CopyBytesJump@CDetourDis@@IEAAPEAEPEBUCOPYENTRY@1@PEAE1@Z"}
-{"/rva":738736,"/size":540,"/vaddr":6443189680,"@id":"?CreateOverlayResource@CShaderResourceBuilder@SREffectRenderPassDx12@@AEAAJXZ"}
+{"/rva":739360,"/size":540,"/vaddr":6443190304,"@id":"?CreateOverlayResource@CShaderResourceBuilder@SREffectRenderPassDx12@@AEAAJXZ"}
 {"/rva":643892,"/size":200,"/vaddr":6443094836,"@id":"?DXGICreateLightweightDeviceForAdapter@@YAJPEAUIDXGIAdapter@@_KPEAPEAUIDXGILightweightDevice@@@Z"}
 {"/rva":256236,"/size":100,"/vaddr":6442707180,"@id":"?DestroyOwnedBuffer@CDXGISwapChain@@KAXPEAUIUnknown@@@Z"}
 {"/rva":400144,"/size":584,"/vaddr":6442851088,"@id":"?EvaluateDynamicSwitch@CDXGIFactory@@AEAA?AU_DYNAMIC_SWITCH_DECISION@@XZ"}
@@ -32,14 +32,14 @@
 {"/rva":461163,"/size":133,"/vaddr":6442912107,"@id":"_CxxThrowException"}
 {"/rva":875080,"/size":0,"/vaddr":6443326024,"@id":"_GUID_9b7e4a00_342c_4106_a19f_4f2704f689f0"}
 {"/rva":439576,"/size":68,"/vaddr":6442890520,"@id":"_RTC_Terminate"}
-{"/rva":1065968,"/size":0,"/vaddr":6443516912,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntuser_private_l1_1_1_dll"}
+{"/rva":1066040,"/size":0,"/vaddr":6443516984,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntuser_private_l1_1_1_dll"}
 {"/rva":861256,"/size":0,"/vaddr":6443312200,"@id":"__imp__o___stdio_common_vsprintf_s"}
 {"/rva":454802,"/size":18,"/vaddr":6442905746,"@id":"__imp_load_GetLayeredWindowAttributes"}
 {"/rva":460940,"/size":20,"/vaddr":6442911884,"@id":"__imp_load_ShellExecuteExW"}
 {"/rva":455723,"/size":139,"/vaddr":6442906667,"@id":"__imp_load_UnregisterHotKey"}
-{"/procedure_size":12,"/rva":823484,"/size":12,"/vaddr":6443274428,"@id":"`My_EnumDisplaySettingsExA'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":821217,"/size":12,"/vaddr":6443272161,"@id":"`std::_Tree_temp_node<std::allocator<std::_Tree_node<std::pair<enum DX_DATABASE_QUERY_TYPE const ,DX_DATABASE_SETTING_CHANGE_CALLBACK>,void *> > >::_Tree_temp_node<std::allocator<std::_Tree_node<std::pair<enum DX_DATABASE_QUERY_TYPE const ,DX_DATABASE_SETTING_CHANGE_CALLBACK>,void *> > ><std::piecewise_construct_t const &,std::tuple<enum DX_DATABASE_QUERY_TYPE const &>,std::tuple<> >'::`1'::dtor$1"}
-{"/procedure_size":12,"/rva":810710,"/size":12,"/vaddr":6443261654,"@id":"`wil::details_abi::FeatureStateData::ProcessShutdown'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":817877,"/size":12,"/vaddr":6443268821,"@id":"`winrt::impl::promise_base<std::experimental::coroutine_traits<winrt::Windows::Foundation::IAsyncAction,wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *>::promise_type,winrt::Windows::Foundation::IAsyncAction,void>::ErrorCode'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":824108,"/size":12,"/vaddr":6443275052,"@id":"`My_EnumDisplaySettingsExA'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":821841,"/size":12,"/vaddr":6443272785,"@id":"`std::_Tree_temp_node<std::allocator<std::_Tree_node<std::pair<enum DX_DATABASE_QUERY_TYPE const ,DX_DATABASE_SETTING_CHANGE_CALLBACK>,void *> > >::_Tree_temp_node<std::allocator<std::_Tree_node<std::pair<enum DX_DATABASE_QUERY_TYPE const ,DX_DATABASE_SETTING_CHANGE_CALLBACK>,void *> > ><std::piecewise_construct_t const &,std::tuple<enum DX_DATABASE_QUERY_TYPE const &>,std::tuple<> >'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":811334,"/size":12,"/vaddr":6443262278,"@id":"`wil::details_abi::FeatureStateData::ProcessShutdown'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":818501,"/size":12,"/vaddr":6443269445,"@id":"`winrt::impl::promise_base<std::experimental::coroutine_traits<winrt::Windows::Foundation::IAsyncAction,wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *>::promise_type,winrt::Windows::Foundation::IAsyncAction,void>::ErrorCode'::`1'::dtor$0"}
 {"/procedure_size":12,"/rva":364304,"/size":12,"/vaddr":6442815248,"@id":"wil::details::`dynamic initializer for 'g_processLocalData''"}
 {"/rva":861440,"/size":0,"/vaddr":6443312384,"@id":"api-ms-win-crt-time-l1-1-0_NULL_THUNK_DATA"}

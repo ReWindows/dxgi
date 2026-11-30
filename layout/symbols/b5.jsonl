@@ -16,20 +16,20 @@
 {"/rva":373680,"/size":0,"/vaddr":6442824624,"@id":"?UCEstablishCyclicReferences@CD3D12Fence@@UEAAXXZ"}
 {"/rva":557696,"/size":96,"/vaddr":6443008640,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_AutoSR_2608@@@details@wil@@QEAA_NXZ"}
 {"/rva":849416,"/size":0,"/vaddr":6443300360,"@id":"?_entries@?1??_GetEntries@?$CDXGIResourceImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput6@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B"}
-{"/rva":1108048,"/size":0,"/vaddr":6443558992,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_DesktopDWMCursor@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_DesktopDWMCursor@@@details@3@XZ@4V453@A"}
+{"/rva":1108064,"/size":0,"/vaddr":6443559008,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_DesktopDWMCursor@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_DesktopDWMCursor@@@details@3@XZ@4V453@A"}
 {"/rva":671888,"/size":20,"/vaddr":6443122832,"@id":"Feature_CompatPreallocatedVelocity55922070__private_IsEnabledFallback"}
 {"/rva":1096160,"/size":0,"/vaddr":6443547104,"@id":"Feature_ConfAccImp__private_lastUsedTickCount"}
 {"/rva":208608,"/size":112,"/vaddr":6442659552,"@id":"McTemplateU0pp_EtwEventWriteTransfer"}
-{"/rva":685516,"/size":200,"/vaddr":6443136460,"@id":"RtlStringCchCatNW"}
-{"/rva":1060832,"/size":0,"/vaddr":6443511776,"@id":"_CT??_R0?AUhresult_class_not_registered@winrt@@@8??0hresult_class_not_registered@winrt@@QEAA@AEBU01@@Z24"}
-{"/rva":1074952,"/size":0,"/vaddr":6443525896,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-libraryloader-l1-2-0"}
+{"/rva":685584,"/size":200,"/vaddr":6443136528,"@id":"RtlStringCchCatNW"}
+{"/rva":1060848,"/size":0,"/vaddr":6443511792,"@id":"_CT??_R0?AUhresult_class_not_registered@winrt@@@8??0hresult_class_not_registered@winrt@@QEAA@AEBU01@@Z24"}
+{"/rva":1075032,"/size":0,"/vaddr":6443525976,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-libraryloader-l1-2-0"}
 {"/rva":1151792,"/size":0,"/vaddr":6443602736,"@id":"__imp_QueryFullPreferenceData"}
 {"/rva":862064,"/size":0,"/vaddr":6443313008,"@id":"__imp_RtlGetNativeSystemInformation"}
 {"/rva":455530,"/size":18,"/vaddr":6442906474,"@id":"__imp_load_EmptyClipboard"}
 {"/rva":989152,"/size":0,"/vaddr":6443440096,"@id":"__xmm@00000020000000200000000000000000"}
-{"/procedure_size":69,"/rva":820362,"/size":69,"/vaddr":6443271306,"@id":"`<lambda_90af1088b8d25291c5793fec8f4e12c6>::operator()'::`1'::catch$18"}
-{"/procedure_size":30,"/rva":814625,"/size":30,"/vaddr":6443265569,"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIFactory7>::SetPrivateDataHelper'::`1'::catch$6"}
-{"/procedure_size":19,"/rva":811887,"/size":19,"/vaddr":6443262831,"@id":"`CDXGISwapChain::HybridInfo::HybridInfo'::`1'::dtor$4"}
-{"/procedure_size":12,"/rva":810159,"/size":12,"/vaddr":6443261103,"@id":"`CMTUseCountedObject<CDXGIIndirectSwapChain>::CreateInstance'::`1'::dtor$0"}
-{"/procedure_size":40,"/rva":817038,"/size":40,"/vaddr":6443267982,"@id":"`std::vector<CDXGIFactory *,std::allocator<CDXGIFactory *> >::_Emplace_reallocate<CDXGIFactory * const &>'::`1'::catch$0"}
-{"/rva":1068000,"/size":0,"/vaddr":6443518944,"@id":"ext-ms-win-gdi-draw-l1-1-1_NULL_THUNK_DATA_DLN"}
+{"/procedure_size":69,"/rva":820986,"/size":69,"/vaddr":6443271930,"@id":"`<lambda_90af1088b8d25291c5793fec8f4e12c6>::operator()'::`1'::catch$18"}
+{"/procedure_size":30,"/rva":815249,"/size":30,"/vaddr":6443266193,"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIFactory7>::SetPrivateDataHelper'::`1'::catch$6"}
+{"/procedure_size":19,"/rva":812511,"/size":19,"/vaddr":6443263455,"@id":"`CDXGISwapChain::HybridInfo::HybridInfo'::`1'::dtor$4"}
+{"/procedure_size":12,"/rva":810783,"/size":12,"/vaddr":6443261727,"@id":"`CMTUseCountedObject<CDXGIIndirectSwapChain>::CreateInstance'::`1'::dtor$0"}
+{"/procedure_size":40,"/rva":817662,"/size":40,"/vaddr":6443268606,"@id":"`std::vector<CDXGIFactory *,std::allocator<CDXGIFactory *> >::_Emplace_reallocate<CDXGIFactory * const &>'::`1'::catch$0"}
+{"/rva":1068072,"/size":0,"/vaddr":6443519016,"@id":"ext-ms-win-gdi-draw-l1-1-1_NULL_THUNK_DATA_DLN"}

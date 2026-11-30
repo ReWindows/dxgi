@@ -19,6 +19,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":600020,"/size":80,"@id":"?rfind@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEBA_KG_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":452643,"/size":21,"@id":"__imp_load_DeleteDC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":436496,"/size":104,"@id":"__scrt_dllmain_exception_filter"}
-{"/cfg_edges":[],"/instructions":[],"/rva":806799,"/size":12,"@id":"`CDXGISwapChain::InitEffects'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":812775,"/size":19,"@id":"`CModule::CModule'::`1'::dtor$8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":804015,"/size":19,"@id":"`SAdapterDesc::SAdapterDesc'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":807423,"/size":12,"@id":"`CDXGISwapChain::InitEffects'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":813399,"/size":19,"@id":"`CModule::CModule'::`1'::dtor$8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":804639,"/size":19,"@id":"`SAdapterDesc::SAdapterDesc'::`1'::dtor$1"}

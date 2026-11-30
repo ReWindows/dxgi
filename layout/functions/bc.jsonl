@@ -13,4 +13,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":303264,"/size":108,"@id":"CreateDXGIFactory1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":459483,"/size":12,"@id":"MultiByteToWideChar"}
 {"/cfg_edges":[],"/instructions":[],"/rva":454281,"/size":139,"@id":"__imp_load_LoadCursorA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":816522,"/size":16,"@id":"`CopySrcToStagingSurface'::`1'::dtor$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":817146,"/size":16,"@id":"`CopySrcToStagingSurface'::`1'::dtor$4"}

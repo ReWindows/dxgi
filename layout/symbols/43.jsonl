@@ -32,14 +32,14 @@
 {"/rva":901344,"/size":0,"/vaddr":6443352288,"@id":"WdDiagEtwControlGuid"}
 {"/rva":883696,"/size":0,"/vaddr":6443334640,"@id":"_GUID_7652c85a_0df5_4567_bcdd_8176a332b99b"}
 {"/rva":887352,"/size":0,"/vaddr":6443338296,"@id":"_GUID_c4fec28f_7966_4e95_9f94_f431cb56c3b8"}
-{"/rva":1059936,"/size":0,"/vaddr":6443510880,"@id":"_TI3?AVbad_array_new_length@std@@"}
-{"/rva":1066192,"/size":0,"/vaddr":6443517136,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_dx_d3dkmt_l1_1_7_dll"}
-{"/rva":1075552,"/size":0,"/vaddr":6443526496,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-interlocked-l1-1-0"}
+{"/rva":1059952,"/size":0,"/vaddr":6443510896,"@id":"_TI3?AVbad_array_new_length@std@@"}
+{"/rva":1066264,"/size":0,"/vaddr":6443517208,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_dx_d3dkmt_l1_1_7_dll"}
+{"/rva":1075632,"/size":0,"/vaddr":6443526576,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-interlocked-l1-1-0"}
 {"/rva":861248,"/size":0,"/vaddr":6443312192,"@id":"__imp___stdio_common_vswprintf"}
 {"/rva":459224,"/size":139,"/vaddr":6442910168,"@id":"__imp_load_GetCurrentDpiInfo"}
 {"/rva":455337,"/size":18,"/vaddr":6442906281,"@id":"__imp_load_RegisterClassA"}
-{"/procedure_size":30,"/rva":814625,"/size":30,"/vaddr":6443265569,"@id":"`GetCompatString'::`1'::catch$15"}
-{"/procedure_size":59,"/rva":821904,"/size":59,"/vaddr":6443272848,"@id":"`std::vector<ATL::CComPtr<ID3D12GraphicsCommandList>,std::allocator<ATL::CComPtr<ID3D12GraphicsCommandList> > >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$2"}
-{"/rva":1067232,"/size":0,"/vaddr":6443518176,"@id":"api-ms-win-core-winrt-error-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/procedure_size":30,"/rva":815249,"/size":30,"/vaddr":6443266193,"@id":"`GetCompatString'::`1'::catch$15"}
+{"/procedure_size":59,"/rva":822528,"/size":59,"/vaddr":6443273472,"@id":"`std::vector<ATL::CComPtr<ID3D12GraphicsCommandList>,std::allocator<ATL::CComPtr<ID3D12GraphicsCommandList> > >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$2"}
+{"/rva":1067304,"/size":0,"/vaddr":6443518248,"@id":"api-ms-win-core-winrt-error-l1-1-0_NULL_THUNK_DATA_DLN"}
 {"/rva":1152472,"/size":0,"/vaddr":6443603416,"@id":"ext-ms-win-ntuser-windowclass-l1-1-0_NULL_THUNK_DATA_DLA"}
 {"/rva":1152504,"/size":0,"/vaddr":6443603448,"@id":"ext-ms-win-rtcore-gdi-object-l1-1-0_NULL_THUNK_DATA_DLA"}

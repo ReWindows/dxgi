@@ -13,6 +13,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":433100,"/size":56,"@id":"AslPathGetFileNamePart"}
 {"/cfg_edges":[],"/instructions":[],"/rva":672160,"/size":20,"@id":"Feature_CompatPreallocatedVelocity55922074__private_IsEnabledFallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":267156,"/size":83,"@id":"RtlStringCopyWorkerW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":779104,"/size":40,"@id":"RtlUShortAdd"}
+{"/cfg_edges":[],"/instructions":[],"/rva":779728,"/size":40,"@id":"RtlUShortAdd"}
 {"/cfg_edges":[],"/instructions":[],"/rva":452887,"/size":139,"@id":"__imp_load_SelectObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":816165,"/size":44,"@id":"`std::vector<CDestructionNotifier::CallbackRecord,std::allocator<CDestructionNotifier::CallbackRecord> >::_Emplace_reallocate<CDestructionNotifier::CallbackRecord>'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":816789,"/size":44,"@id":"`std::vector<CDestructionNotifier::CallbackRecord,std::allocator<CDestructionNotifier::CallbackRecord> >::_Emplace_reallocate<CDestructionNotifier::CallbackRecord>'::`1'::catch$0"}

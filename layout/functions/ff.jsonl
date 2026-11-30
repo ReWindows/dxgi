@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":294016,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_GETCONTEXTINPROCESSSCHEDULINGPRIORITY *)>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":720312,"/size":204,"@id":"??$?0U?$pair@KV?$function@$$A6AXXZ@std@@@std@@@?$_Tree_temp_node@V?$allocator@U?$_Tree_node@U?$pair@$$CBKV?$function@$$A6AXXZ@std@@@std@@PEAX@std@@@std@@@std@@QEAA@AEAV?$allocator@U?$_Tree_node@U?$pair@$$CBKV?$function@$$A6AXXZ@std@@@std@@PEAX@std@@@1@PEAU?$_Tree_node@U?$pair@$$CBKV?$function@$$A6AXXZ@std@@@std@@PEAX@1@$$QEAU?$pair@KV?$function@$$A6AXXZ@std@@@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":720936,"/size":204,"@id":"??$?0U?$pair@KV?$function@$$A6AXXZ@std@@@std@@@?$_Tree_temp_node@V?$allocator@U?$_Tree_node@U?$pair@$$CBKV?$function@$$A6AXXZ@std@@@std@@PEAX@std@@@std@@@std@@QEAA@AEAV?$allocator@U?$_Tree_node@U?$pair@$$CBKV?$function@$$A6AXXZ@std@@@std@@PEAX@std@@@1@PEAU?$_Tree_node@U?$pair@$$CBKV?$function@$$A6AXXZ@std@@@std@@PEAX@1@$$QEAU?$pair@KV?$function@$$A6AXXZ@std@@@1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":210076,"/size":164,"@id":"??$Write@U?$_tlgWrapperByVal@$03@@U?$_tlgWrapperByVal@$00@@U?$_tlgWrapperByVal@$07@@U1@U1@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EtwEventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$03@@AEBU?$_tlgWrapperByVal@$00@@AEBU?$_tlgWrapperByVal@$07@@33@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":65036,"/size":120,"@id":"??$fill@PEAV?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@std@@V12@@std@@YAXQEAV?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@0@0AEBV10@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":18340,"/size":124,"@id":"?DeInit@StereoModuleData@@QEAAXXZ"}
@@ -9,7 +9,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":448864,"/size":128,"@id":"DetourIsHelperProcess"}
 {"/cfg_edges":[],"/instructions":[],"/rva":670088,"/size":596,"@id":"SdbpOpenLocalDatabaseEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":684192,"/size":40,"@id":"ULongLongMult"}
-{"/cfg_edges":[],"/instructions":[],"/rva":820957,"/size":12,"@id":"`CDXGIFactory::OnPrintScreen'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":807375,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$12"}
-{"/cfg_edges":[],"/instructions":[],"/rva":802631,"/size":12,"@id":"`FullscreenWatchdogThreadWorker'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":818233,"/size":28,"@id":"`HasAnyHdrOutputPaths'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":821581,"/size":12,"@id":"`CDXGIFactory::OnPrintScreen'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":807999,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$12"}
+{"/cfg_edges":[],"/instructions":[],"/rva":803255,"/size":12,"@id":"`FullscreenWatchdogThreadWorker'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":818857,"/size":28,"@id":"`HasAnyHdrOutputPaths'::`1'::dtor$1"}

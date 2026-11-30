@@ -8,5 +8,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":622548,"/size":256,"@id":"?UnregisterSettingsChangedCallbacks@CDXGISwapChain@@AEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":251612,"/size":160,"@id":"?Unsubscribe@SubscriptionList@details_abi@wil@@QEAAXAEAVsrwlock@3@PEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":424116,"/size":348,"@id":"?WaitForLinkConfigDone@CDXGIOutput@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":703984,"/size":9,"@id":"std::_Func_impl_no_alloc<<lambda_118ec12306b1fd365d32913d80dcee15>,void>::_Do_call"}
+{"/cfg_edges":[],"/instructions":[],"/rva":704608,"/size":9,"@id":"std::_Func_impl_no_alloc<<lambda_118ec12306b1fd365d32913d80dcee15>,void>::_Do_call"}
 {"/cfg_edges":[],"/instructions":[],"/rva":339248,"/size":96,"@id":"wil_StagingConfig_LogStagedFeatureUsage"}

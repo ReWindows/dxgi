@@ -17,10 +17,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":461543,"/size":18,"@id":"__imp_load_SHGetKnownFolderPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":440338,"/size":12,"@id":"_crt_atexit"}
 {"/cfg_edges":[],"/instructions":[],"/rva":440532,"/size":12,"@id":"_o_terminate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":807002,"/size":12,"@id":"`CD3D12Device::InitCommandList'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":807063,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":818567,"/size":12,"@id":"`CLazyModule::DCompositionInfo::SetSwapChain'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":818080,"/size":12,"@id":"`GetAppCompatString'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":824563,"/size":12,"@id":"`SREffectRenderPassDx12::CShaderResourceBuilder::MakeSysMemHeapAndResource'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":817428,"/size":12,"@id":"`std::vector<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,std::allocator<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > > >::vector<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,std::allocator<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > > >'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":815673,"/size":95,"@id":"`wil::details::ResultFromCaughtException_CppWinRt'::`1'::catch$6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":807626,"/size":12,"@id":"`CD3D12Device::InitCommandList'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":807687,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":819191,"/size":12,"@id":"`CLazyModule::DCompositionInfo::SetSwapChain'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":818704,"/size":12,"@id":"`GetAppCompatString'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":825187,"/size":12,"@id":"`SREffectRenderPassDx12::CShaderResourceBuilder::MakeSysMemHeapAndResource'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":818052,"/size":12,"@id":"`std::vector<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,std::allocator<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > > >::vector<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,std::allocator<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > > >'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":816297,"/size":95,"@id":"`wil::details::ResultFromCaughtException_CppWinRt'::`1'::catch$6"}

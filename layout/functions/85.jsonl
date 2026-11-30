@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":484092,"/size":148,"@id":"??$StretchScanline@$09$0FF@@@YAXPEAEII0II@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":239072,"/size":32,"@id":"??1?$ProcessLocalStorage@VFeatureStateData@details_abi@wil@@@details_abi@wil@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":377668,"/size":12,"@id":"??1?$map@K_NU?$less@K@std@@V?$allocator@U?$pair@$$CBK_N@std@@@2@@std@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":698412,"/size":48,"@id":"??1SyncLockExclusive@Details@Wrappers@WRL@Microsoft@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":699036,"/size":48,"@id":"??1SyncLockExclusive@Details@Wrappers@WRL@Microsoft@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":344104,"/size":20,"@id":"??A?$vector@UDISPLAYCONFIG_PATH_INFO@@V?$allocator@UDISPLAYCONFIG_PATH_INFO@@@std@@@std@@QEAAAEAUDISPLAYCONFIG_PATH_INFO@@_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":519940,"/size":76,"@id":"??RAsyncActionCompletedHandler@Foundation@Windows@winrt@@QEBA@AEBUIAsyncAction@123@AEBW4AsyncStatus@123@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":479696,"/size":16,"@id":"?AddRef@?$CComObject@VCDXGIAdapter@@@ATL@@W7EAAKXZ"}
@@ -16,6 +16,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":456483,"/size":12,"@id":"GetProcAddress"}
 {"/cfg_edges":[],"/instructions":[],"/rva":17960,"/size":64,"@id":"McGenEventRegister_EtwEventRegister"}
 {"/cfg_edges":[],"/instructions":[],"/rva":457733,"/size":139,"@id":"__imp_load_OpenSCManagerA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":820326,"/size":12,"@id":"`<lambda_90af1088b8d25291c5793fec8f4e12c6>::operator()'::`1'::dtor$4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":804697,"/size":12,"@id":"`CDXGIFactory::OnAltEnter'::`1'::dtor$3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":803541,"/size":12,"@id":"`CDXGIFactory::SampleAdapters'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":820950,"/size":12,"@id":"`<lambda_90af1088b8d25291c5793fec8f4e12c6>::operator()'::`1'::dtor$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":805321,"/size":12,"@id":"`CDXGIFactory::OnAltEnter'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":804165,"/size":12,"@id":"`CDXGIFactory::SampleAdapters'::`1'::dtor$0"}

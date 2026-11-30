@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":462144,"/size":72,"@id":"??$ReportFailure_Base@$01$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":360992,"/size":112,"@id":"??0?$CComCachedTearOffObject@VCDXGISwapChainDWMLegacy@@@ATL@@QEAA@PEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":732660,"/size":32,"@id":"??1?$com_ptr_t@V?$merged_data@U_tip_DxgiSrPerfModeTest@DxgiTipTests@@U12@@details@tip2@@Uerr_returncode_policy@wil@@@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":733284,"/size":32,"@id":"??1?$com_ptr_t@V?$merged_data@U_tip_DxgiSrPerfModeTest@DxgiTipTests@@U12@@details@tip2@@Uerr_returncode_policy@wil@@@wil@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":41728,"/size":648,"@id":"??4SAdapterDesc@@QEAAAEAU0@$$QEAU0@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":373280,"/size":60,"@id":"??_E?$CUseCountedObject@VCD3D12Fence@@@@UEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":304704,"/size":336,"@id":"?EnumAdapters@CDXGIFactory@@UEAAJIPEAPEAUIDXGIAdapter@@@Z"}
@@ -14,4 +14,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":340896,"/size":328,"@id":"?_Insert_node@?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBKV?$function@$$A6AXXZ@std@@@std@@@std@@@std@@QEAAPEAU?$_Tree_node@U?$pair@$$CBKV?$function@$$A6AXXZ@std@@@std@@PEAX@2@U?$_Tree_id@PEAU?$_Tree_node@U?$pair@$$CBKV?$function@$$A6AXXZ@std@@@std@@PEAX@std@@@2@QEAU32@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":564056,"/size":92,"@id":"?reset@?$unique_storage@U?$resource_policy@PEAUHINSTANCE__@@P6AHPEAU1@@Z$1?FreeLibrary@@YAH0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAAXPEAUHINSTANCE__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":475760,"/size":36,"@id":"?winrt_to_hresult@wil@@YAHPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":787464,"/size":808,"@id":"AslpFileGetCrcChecksumBoot"}
+{"/cfg_edges":[],"/instructions":[],"/rva":788088,"/size":808,"@id":"AslpFileGetCrcChecksumBoot"}

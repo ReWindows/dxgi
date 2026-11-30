@@ -10,10 +10,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":240192,"/size":44,"@id":"?wil_details_GetNtDllProcedureAddress@@YAP6A_JXZPEBD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":417316,"/size":1340,"@id":"AslFileAllocAndGetAttributes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":336532,"/size":172,"@id":"McTemplateU0ptqqq_EtwEventWriteTransfer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":692016,"/size":336,"@id":"SdbpGetPathAppraiser"}
+{"/cfg_edges":[],"/instructions":[],"/rva":692640,"/size":336,"@id":"SdbpGetPathAppraiser"}
 {"/cfg_edges":[],"/instructions":[],"/rva":457069,"/size":139,"@id":"__imp_load_D3DKMTOpenAdapterFromLuid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":459465,"/size":18,"@id":"__imp_load_D3DKMTQueryAdapterInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":807708,"/size":12,"@id":"`CDXGIFactory::MakeWindowAssociation'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":801944,"/size":12,"@id":"`CDXGISwapChain::BindToDwm'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":805064,"/size":16,"@id":"`CLazyModule::CLazyModule'::`1'::dtor$8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":822250,"/size":46,"@id":"`DXGICreateLightweightDeviceForAdapter'::`1'::catch$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":808332,"/size":12,"@id":"`CDXGIFactory::MakeWindowAssociation'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":802568,"/size":12,"@id":"`CDXGISwapChain::BindToDwm'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":805688,"/size":16,"@id":"`CLazyModule::CLazyModule'::`1'::dtor$8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":822874,"/size":46,"@id":"`DXGICreateLightweightDeviceForAdapter'::`1'::catch$2"}

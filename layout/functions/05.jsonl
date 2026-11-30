@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":289644,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_DESTROYCONTEXT const *)>"}
 {"/cfg_edges":[],"/instructions":[],"/rva":295384,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_OPENRESOURCEFROMNTHANDLE *)>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":730992,"/size":216,"@id":"??$_Reallocate_grow_by@V<lambda_7f96eb1dcf99da5daec8c2467d2d5499>@@$$V@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEAAAEAV01@_KV<lambda_7f96eb1dcf99da5daec8c2467d2d5499>@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":731616,"/size":216,"@id":"??$_Reallocate_grow_by@V<lambda_7f96eb1dcf99da5daec8c2467d2d5499>@@$$V@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEAAAEAV01@_KV<lambda_7f96eb1dcf99da5daec8c2467d2d5499>@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":323972,"/size":192,"@id":"??$emplace@AEBUSAdapterDesc@@@?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@QEAA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@USAdapterDesc@@@std@@@std@@@1@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@USAdapterDesc@@@std@@@std@@@1@AEBUSAdapterDesc@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":517920,"/size":40,"@id":"??0hresult_not_implemented@winrt@@QEAA@Utake_ownership_from_abi_t@1@AEBUslim_source_location@impl@1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":520240,"/size":60,"@id":"??_ECModule@@UEAAPEAXI@Z"}
@@ -17,7 +17,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":557892,"/size":96,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_AutoSR_ShellExecAsync@@@details@wil@@QEAA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":507736,"/size":188,"@id":"?make@float16@@SA?AV1@PEBM@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":356932,"/size":20,"@id":"DllMain"}
-{"/cfg_edges":[],"/instructions":[],"/rva":802822,"/size":12,"@id":"`AdapterEnumWnfCallback'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":812114,"/size":12,"@id":"`CDXGIFactory::EnumAdapterByGpuPreference'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":703840,"/size":23,"@id":"std::_Func_impl_no_alloc<<lambda_118ec12306b1fd365d32913d80dcee15>,void>::_Copy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":803446,"/size":12,"@id":"`AdapterEnumWnfCallback'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":812738,"/size":12,"@id":"`CDXGIFactory::EnumAdapterByGpuPreference'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":704464,"/size":23,"@id":"std::_Func_impl_no_alloc<<lambda_118ec12306b1fd365d32913d80dcee15>,void>::_Copy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":430004,"/size":140,"@id":"wil_details_NtUpdateWnfStateData"}

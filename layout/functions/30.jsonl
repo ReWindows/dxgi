@@ -8,13 +8,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":545056,"/size":60,"@id":"?QueryInterface@marshaler@?1??make_marshaler@impl@winrt@@YAHPEAUtype@?$abi@UIUnknown@Foundation@Windows@winrt@@X@34@PEAPEAX@Z@UEAAHAEBUguid@4@1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":547312,"/size":144,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_AutoSR_2608@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":378736,"/size":104,"@id":"?_Change_array@?$vector@PEAUHDRConvertCb@@V?$allocator@PEAUHDRConvertCb@@@std@@@std@@AEAAXQEAPEAUHDRConvertCb@@_K1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":766600,"/size":36,"@id":"?complete@?$tip_test@V?$merged_data@U_tip_DxgiSrPerfModeTest@DxgiTipTests@@U12@@details@tip2@@@tip2@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":767224,"/size":36,"@id":"?complete@?$tip_test@V?$merged_data@U_tip_DxgiSrPerfModeTest@DxgiTipTests@@U12@@details@tip2@@@tip2@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":564416,"/size":152,"@id":"?resume_apartment_on_threadpool@impl@winrt@@YAXAEBU?$com_ptr@UIContextCallback@impl@winrt@@@2@U?$coroutine_handle@X@experimental@std@@PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":425620,"/size":176,"@id":"SdbQueryDataEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":455000,"/size":18,"@id":"__imp_load_SetWindowDisplayAffinity"}
-{"/cfg_edges":[],"/instructions":[],"/rva":808731,"/size":12,"@id":"`CDXGIOutput::TakeOwnershipImpl'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":808686,"/size":39,"@id":"`CDXGISwapChain::CreateFullscreenObjects'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":823940,"/size":12,"@id":"`CPaperWhiteBrightnessListener::RegisterCallback'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":823466,"/size":12,"@id":"`std::map<std::basic_string<char,std::char_traits<char>,std::allocator<char> >,std::vector<unsigned long,std::allocator<unsigned long> >,std::less<std::basic_string<char,std::char_traits<char>,std::allocator<char> > >,std::allocator<std::pair<std::basic_string<char,std::char_traits<char>,std::allocator<char> > const ,std::vector<unsigned long,std::allocator<unsigned long> > > > >::_Try_emplace<std::basic_string<char,std::char_traits<char>,std::allocator<char> > const &>'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":817249,"/size":39,"@id":"`std::vector<unsigned short,std::allocator<unsigned short> >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":809355,"/size":12,"@id":"`CDXGIOutput::TakeOwnershipImpl'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":809310,"/size":39,"@id":"`CDXGISwapChain::CreateFullscreenObjects'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":824564,"/size":12,"@id":"`CPaperWhiteBrightnessListener::RegisterCallback'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":824090,"/size":12,"@id":"`std::map<std::basic_string<char,std::char_traits<char>,std::allocator<char> >,std::vector<unsigned long,std::allocator<unsigned long> >,std::less<std::basic_string<char,std::char_traits<char>,std::allocator<char> > >,std::allocator<std::pair<std::basic_string<char,std::char_traits<char>,std::allocator<char> > const ,std::vector<unsigned long,std::allocator<unsigned long> > > > >::_Try_emplace<std::basic_string<char,std::char_traits<char>,std::allocator<char> > const &>'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":817873,"/size":39,"@id":"`std::vector<unsigned short,std::allocator<unsigned short> >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":508148,"/size":228,"@id":"wil_details_FeatureReporting_IncrementOpportunityInCache"}

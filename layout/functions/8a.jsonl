@@ -13,4 +13,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":648304,"/size":36,"@id":"?_Break@CComObjectRootBase@ATL@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":562580,"/size":80,"@id":"?make_marshaler@impl@winrt@@YAHPEAUtype@?$abi@UIUnknown@Foundation@Windows@winrt@@X@12@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":451926,"/size":18,"@id":"__imp_load_OffsetRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":802036,"/size":12,"@id":"`CD3D12Device::CreateSurfaceInternalExtended'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":802660,"/size":12,"@id":"`CD3D12Device::CreateSurfaceInternalExtended'::`1'::dtor$3"}

@@ -6,10 +6,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":430144,"/size":260,"@id":"?QueueBackgroundSRUMUsageReporting@FeatureStateManager@details@wil@@QEAAXIGI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":189328,"/size":28,"@id":"?SetPrivateData@CDXGISwapChain@@UEAAJAEBU_GUID@@IPEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":320160,"/size":70,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2147942487>,Valid<2147942414>,Valid<2289696770>,Valid<2289696802>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,`CDXGIAdapter::EnumOutputs2'::`2'::SAPIETWHelper>::operator long"}
-{"/cfg_edges":[],"/instructions":[],"/rva":685916,"/size":272,"@id":"SdbGetDatabaseID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":685984,"/size":272,"@id":"SdbGetDatabaseID"}
 {"/cfg_edges":[],"/instructions":[],"/rva":437100,"/size":48,"@id":"__scrt_uninitialize_crt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":806347,"/size":12,"@id":"`CDXGISwapChain::BindToDwm'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":808185,"/size":12,"@id":"`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::dtor$6"}
-{"/cfg_edges":[],"/instructions":[],"/rva":808442,"/size":60,"@id":"`CDXGISwapChain::ScenarioResizeTarget'::`1'::catch$26"}
-{"/cfg_edges":[],"/instructions":[],"/rva":823732,"/size":40,"@id":"`std::vector<unsigned int,std::allocator<unsigned int> >::_Resize_reallocate<unsigned int>'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":806971,"/size":12,"@id":"`CDXGISwapChain::BindToDwm'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":808809,"/size":12,"@id":"`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::dtor$6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":809066,"/size":60,"@id":"`CDXGISwapChain::ScenarioResizeTarget'::`1'::catch$26"}
+{"/cfg_edges":[],"/instructions":[],"/rva":824356,"/size":40,"@id":"`std::vector<unsigned int,std::allocator<unsigned int> >::_Resize_reallocate<unsigned int>'::`1'::catch$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":439928,"/size":131,"@id":"capture_previous_context"}

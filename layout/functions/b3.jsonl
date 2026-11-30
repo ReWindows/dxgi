@@ -12,9 +12,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":32096,"/size":188,"@id":"?IsProcessDWM@@YAHXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":593552,"/size":32,"@id":"?Release@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WKA@EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":155464,"/size":224,"@id":"?ReleaseHybridFSSurfaces@CDXGISwapChain@@AEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":764512,"/size":1628,"@id":"?WriteResourceToDisk@@YAJPEAUID3D12Resource@@IIPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":765136,"/size":1628,"@id":"?WriteResourceToDisk@@YAJPEAUID3D12Resource@@IIPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":317584,"/size":84,"@id":"?_Rrotate@?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBU_LUID@@_N@std@@@std@@@std@@QEAAXPEAU?$_Tree_node@U?$pair@$$CBU_LUID@@_N@std@@PEAX@2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":782320,"/size":152,"@id":"AslStringSearchA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":806419,"/size":47,"@id":"`CDXGISwapChain::CreateBuffers'::`1'::catch$5"}
-{"/cfg_edges":[],"/instructions":[],"/rva":813672,"/size":12,"@id":"`CLazyModule::ETWRundown'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":782944,"/size":152,"@id":"AslStringSearchA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":807043,"/size":47,"@id":"`CDXGISwapChain::CreateBuffers'::`1'::catch$5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":814296,"/size":12,"@id":"`CLazyModule::ETWRundown'::`1'::dtor$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":443584,"/size":632,"@id":"detour_alloc_trampoline"}

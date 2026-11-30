@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":373340,"/size":156,"@id":"??1?$CUseCountedObject@VCD3D12Fence@@@@UEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":416812,"/size":100,"@id":"??1CDSRProvider@SREffectRenderPassDx12@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":64936,"/size":100,"@id":"??1CDXGIAdapter@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":706884,"/size":124,"@id":"?CheckSupport@CHDRConverterDx12@@SAJPEAUIUnknown@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":707508,"/size":124,"@id":"?CheckSupport@CHDRConverterDx12@@SAJPEAUIUnknown@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":184984,"/size":288,"@id":"?CreateSwapChainDWMImpl@CDXGIFactory@@IEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC_INTERNAL@@PEAPEAUIDXGISwapChainDWM@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":370336,"/size":80,"@id":"?GetHwnd@CDXGISwapChain@@UEAAJPEAPEAUHWND__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":251500,"/size":112,"@id":"?GetLastErrorFail@details@wil@@YAKPEAXIPEBD110@Z"}
@@ -11,4 +11,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":69336,"/size":728,"@id":"?SetDisplaySurfaceInternal@CDXGIOutput@@QEAAJPEAUIDXGIResource@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":345968,"/size":120,"@id":"?append@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAAEAV12@_KD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":209704,"/size":116,"@id":"McTemplateU0pq_EtwEventWriteTransfer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":821591,"/size":12,"@id":"`UpgradeSwapEffect'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":822215,"/size":12,"@id":"`UpgradeSwapEffect'::`1'::dtor$0"}

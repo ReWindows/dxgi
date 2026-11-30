@@ -19,7 +19,7 @@
 {"/rva":475184,"/size":28,"/vaddr":6442926128,"@id":"?what@exception@std@@UEBAPEBDXZ"}
 {"/rva":884168,"/size":0,"/vaddr":6443335112,"@id":"CreateDXGIFactory1_Start"}
 {"/rva":870880,"/size":0,"/vaddr":6443321824,"@id":"EventGetFrameStatistics"}
-{"/rva":798968,"/size":48,"/vaddr":6443249912,"@id":"Feature_Arm64XMatching__private_IsEnabledDeviceUsageNoInline"}
+{"/rva":799592,"/size":48,"/vaddr":6443250536,"@id":"Feature_Arm64XMatching__private_IsEnabledDeviceUsageNoInline"}
 {"/rva":1096480,"/size":0,"/vaddr":6443547424,"@id":"Feature_AutoSR_AppStatusResFix__private_cppFeatureState"}
 {"/rva":454076,"/size":205,"/vaddr":6442905020,"@id":"IsPostMessageAPresent"}
 {"/rva":632120,"/size":300,"/vaddr":6443083064,"@id":"McTemplateU0pqqqqqqqtppu_EtwEventWriteTransfer"}
@@ -28,8 +28,8 @@
 {"/rva":1151920,"/size":0,"/vaddr":6443602864,"@id":"__imp_StretchBlt"}
 {"/rva":860824,"/size":0,"/vaddr":6443311768,"@id":"__imp_VerQueryValueW"}
 {"/rva":860944,"/size":0,"/vaddr":6443311888,"@id":"__imp__o__register_onexit_function"}
-{"/procedure_size":12,"/rva":820254,"/size":12,"/vaddr":6443271198,"@id":"`<lambda_87ee263a8f242531fe88d87186f66bd1>::operator()'::`1'::dtor$2"}
-{"/procedure_size":12,"/rva":809832,"/size":12,"/vaddr":6443260776,"@id":"`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC>'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":812582,"/size":12,"/vaddr":6443263526,"@id":"`CModule::CModule'::`1'::dtor$0"}
-{"/procedure_size":36,"/rva":821746,"/size":36,"/vaddr":6443272690,"@id":"`std::vector<ID3D12Resource *,std::allocator<ID3D12Resource *> >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$0"}
-{"/procedure_size":47,"/rva":818975,"/size":47,"/vaddr":6443269919,"@id":"`wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::clear_all_apartments_async$_ResumeCoro$1'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":820878,"/size":12,"/vaddr":6443271822,"@id":"`<lambda_87ee263a8f242531fe88d87186f66bd1>::operator()'::`1'::dtor$2"}
+{"/procedure_size":12,"/rva":810456,"/size":12,"/vaddr":6443261400,"@id":"`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC>'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":813206,"/size":12,"/vaddr":6443264150,"@id":"`CModule::CModule'::`1'::dtor$0"}
+{"/procedure_size":36,"/rva":822370,"/size":36,"/vaddr":6443273314,"@id":"`std::vector<ID3D12Resource *,std::allocator<ID3D12Resource *> >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$0"}
+{"/procedure_size":47,"/rva":819599,"/size":47,"/vaddr":6443270543,"@id":"`wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::clear_all_apartments_async$_ResumeCoro$1'::`1'::dtor$1"}

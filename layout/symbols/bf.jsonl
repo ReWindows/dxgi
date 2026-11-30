@@ -21,17 +21,17 @@
 {"/rva":362080,"/size":432,"/vaddr":6442813024,"@id":"?ScenarioResizeBuffers@CDXGISwapChain@@IEAAJIPEBIPEBQEAUIUnknown@@@Z"}
 {"/rva":549900,"/size":336,"/vaddr":6443000844,"@id":"?ShouldShowNotification@CModule@@QEAA_NKK@Z"}
 {"/rva":434248,"/size":0,"/vaddr":6442885192,"@id":"?_Xlength@?$vector@V?$CComPtr@UID3D11Fence@@@ATL@@V?$allocator@V?$CComPtr@UID3D11Fence@@@ATL@@@std@@@std@@CAXXZ"}
-{"/rva":715512,"/size":128,"/vaddr":6443166456,"@id":"?end@?$vector@_NV?$allocator@_N@std@@@std@@QEAA?AV?$_Vb_iterator@U?$_Wrap_alloc@V?$allocator@I@std@@@std@@@2@XZ"}
+{"/rva":716136,"/size":128,"/vaddr":6443167080,"@id":"?end@?$vector@_NV?$allocator@_N@std@@@std@@QEAA?AV?$_Vb_iterator@U?$_Wrap_alloc@V?$allocator@I@std@@@std@@@2@XZ"}
 {"/rva":870504,"/size":0,"/vaddr":6443321448,"@id":"IDXGISwapChain_GetContainingOutput_Stop"}
 {"/rva":678896,"/size":300,"/vaddr":6443129840,"@id":"SdbpCheckMatchingWildcardRegistry"}
-{"/rva":689168,"/size":360,"/vaddr":6443140112,"@id":"SdbpOpenDatabaseInMemory"}
+{"/rva":689236,"/size":396,"/vaddr":6443140180,"@id":"SdbpOpenDatabaseInMemory"}
 {"/rva":892648,"/size":0,"/vaddr":6443343592,"@id":"_GUID_828d5f7a_169b_4f05_b33e_2dc118d9acf2"}
 {"/rva":969352,"/size":0,"/vaddr":6443420296,"@id":"_GUID_8aaf9303_ad25_48b9_9a57_d9c37e009d9f"}
 {"/rva":1151000,"/size":0,"/vaddr":6443601944,"@id":"__imp_SetErrorInfo"}
 {"/rva":861208,"/size":0,"/vaddr":6443312152,"@id":"__imp__aligned_malloc"}
 {"/rva":460554,"/size":18,"/vaddr":6442911498,"@id":"__imp_load_QueryDeviceListConfig"}
 {"/rva":862552,"/size":0,"/vaddr":6443313496,"@id":"__xl_z"}
-{"/procedure_size":49,"/rva":811332,"/size":49,"/vaddr":6443262276,"@id":"`CDXGIBaseAdapter::InstanceThunks'::`1'::catch$1"}
-{"/procedure_size":30,"/rva":816261,"/size":30,"/vaddr":6443267205,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIOutput6>::SetPrivateDataHelper'::`1'::dtor$0"}
-{"/procedure_size":16,"/rva":804942,"/size":16,"/vaddr":6443255886,"@id":"`CLazyModule::CLazyModule'::`1'::dtor$2"}
+{"/procedure_size":49,"/rva":811956,"/size":49,"/vaddr":6443262900,"@id":"`CDXGIBaseAdapter::InstanceThunks'::`1'::catch$1"}
+{"/procedure_size":30,"/rva":816885,"/size":30,"/vaddr":6443267829,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIOutput6>::SetPrivateDataHelper'::`1'::dtor$0"}
+{"/procedure_size":16,"/rva":805566,"/size":16,"/vaddr":6443256510,"@id":"`CLazyModule::CLazyModule'::`1'::dtor$2"}
 {"/procedure_size":12,"/rva":388128,"/size":12,"/vaddr":6442839072,"@id":"wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''#1"}

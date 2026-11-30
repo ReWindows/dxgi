@@ -9,11 +9,11 @@
 {"/rva":239360,"/size":160,"/vaddr":6442690304,"@id":"?WilApiImpl_GetFeatureVariant@details@wil@@YAIIW4FEATURE_CHANGE_TIME@@PEAIPEAH2@Z"}
 {"/rva":373680,"/size":0,"/vaddr":6442824624,"@id":"?on_result@?$merged_data@U_tip_DxgiEffectsTipTest@DxgiTipTests@@U12@@details@tip2@@EEAAXAEBUTipReportingInfo@@@Z"}
 {"/rva":165664,"/size":3096,"/vaddr":6442616608,"@id":"DXGIReportAdapterConfiguration"}
-{"/rva":1062688,"/size":0,"/vaddr":6443513632,"@id":"Feature_CompatPreallocatedVelocity55922076__private_descriptor"}
+{"/rva":1062704,"/size":0,"/vaddr":6443513648,"@id":"Feature_CompatPreallocatedVelocity55922076__private_descriptor"}
 {"/rva":914920,"/size":0,"/vaddr":6443365864,"@id":"Feature_Standalone_26_08_NonSec_logged_traits"}
 {"/procedure_size":109,"/rva":26536,"/size":109,"/vaddr":6442477480,"@id":"GetSwapChainFromHwnd"}
 {"/rva":427644,"/size":140,"/vaddr":6442878588,"@id":"McTemplateU0ppF6_EtwEventWriteTransfer"}
 {"/rva":1095336,"/size":0,"/vaddr":6443546280,"@id":"__hmod__ext_ms_win_ntuser_sysparams_ext_l1_1_1_dll"}
 {"/rva":1152608,"/size":0,"/vaddr":6443603552,"@id":"__imp_SetProcessDpiAwarenessInternal"}
 {"/rva":890384,"/size":0,"/vaddr":6443341328,"@id":"__sz_ext_ms_win_rtcore_ntuser_dpi_l1_1_0_dll"}
-{"/procedure_size":12,"/rva":820290,"/size":12,"/vaddr":6443271234,"@id":"`<lambda_90af1088b8d25291c5793fec8f4e12c6>::operator()'::`1'::dtor$2"}
+{"/procedure_size":12,"/rva":820914,"/size":12,"/vaddr":6443271858,"@id":"`<lambda_90af1088b8d25291c5793fec8f4e12c6>::operator()'::`1'::dtor$2"}

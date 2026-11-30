@@ -7,7 +7,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":476932,"/size":448,"@id":"?DxSecurityAttributesCreate@@YAXPEAU_DX_SECURITY_ATTRIBUTES@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":663120,"/size":32,"@id":"?GetDevice@CD3D12Resource@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":369216,"/size":120,"@id":"?HasDDAClient@CDXGIOutput@@UEAAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":721696,"/size":508,"@id":"?RegisterCallback@CPaperWhiteBrightnessListener@@AEAAJV?$function@$$A6AXXZ@std@@AEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":722320,"/size":508,"@id":"?RegisterCallback@CPaperWhiteBrightnessListener@@AEAAJV?$function@$$A6AXXZ@std@@AEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":646240,"/size":16,"@id":"?Release@?$CComObject@VCDXGILightweightDevice@@@ATL@@W7EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":336912,"/size":64,"@id":"?SwapChainDeath@CDXGIFactory@@SAXPEAV1@PEAVCDXGISwapChain@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":304384,"/size":24,"@id":"?TakeLock@CDXGIFactory@@UEAAXXZ"}
@@ -16,4 +16,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":267532,"/size":476,"@id":"AslRegistryGetString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":322060,"/size":59,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2147942487>,Valid<2147942414>,Valid<2289696770>,Valid<2289696802>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,`CDXGIAdapter::EnumOutputs2'::`2'::SAPIETWHelper>::operator="}
 {"/cfg_edges":[],"/instructions":[],"/rva":461727,"/size":12,"@id":"GetErrorInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":801716,"/size":12,"@id":"memchr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":802340,"/size":12,"@id":"memchr"}

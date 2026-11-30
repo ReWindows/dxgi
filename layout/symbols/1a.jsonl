@@ -1,4 +1,4 @@
-{"/rva":729468,"/size":188,"/vaddr":6443180412,"@id":"??$ReportFailure_HrMsg@$00@details@wil@@YAXPEAXIPEBD110J1PEAD@Z"}
+{"/rva":730092,"/size":188,"/vaddr":6443181036,"@id":"??$ReportFailure_HrMsg@$00@details@wil@@YAXPEAXIPEBD110J1PEAD@Z"}
 {"/rva":434496,"/size":0,"/vaddr":6442885440,"@id":"??1?$ComPtr@UICompositorDesktopInterop@Desktop@Composition@UI@Windows@@@WRL@Microsoft@@QEAA@XZ"}
 {"/rva":573880,"/size":0,"/vaddr":6443024824,"@id":"??1?$com_ptr_t@UIProcessHandle@Internal@Handles@Foundation@Windows@@Uerr_exception_policy@wil@@@wil@@QEAA@XZ"}
 {"/rva":310028,"/size":52,"/vaddr":6442760972,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAB@@@VNoOp@@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@@@VDXGIContractHrBase@@@@QEAAJXZ"}
@@ -7,9 +7,9 @@
 {"/rva":917968,"/size":0,"/vaddr":6443368912,"@id":"??_C@_0CB@GDMDDNIA@The?5entry?50x?$CFx?5contains?5no?5valu@"}
 {"/rva":899192,"/size":0,"/vaddr":6443350136,"@id":"??_C@_0CH@FJOBCFMJ@Failed?5to?5register?5WdDiag?5ETW?5p@"}
 {"/rva":904416,"/size":0,"/vaddr":6443355360,"@id":"??_C@_0CO@NKGDHHJH@CheckMPOSupportInternal?5failed?5@"}
-{"/rva":921784,"/size":0,"/vaddr":6443372728,"@id":"??_C@_0DB@LPCMCBIC@SdbpGetProcessHostGuestArchitec@"}
+{"/rva":921912,"/size":0,"/vaddr":6443372856,"@id":"??_C@_0DB@LPCMCBIC@SdbpGetProcessHostGuestArchitec@"}
 {"/rva":897088,"/size":0,"/vaddr":6443348032,"@id":"??_C@_0EF@MCBJFNFD@Windowed?5swap?5effect?5upgrade?5co@"}
-{"/rva":698864,"/size":0,"/vaddr":6443149808,"@id":"??_E?$wnf_subscription_state@Uempty_wnf_state@details@wil@@@details@wil@@UEAAPEAXI@Z"}
+{"/rva":699488,"/size":0,"/vaddr":6443150432,"@id":"??_E?$wnf_subscription_state@Uempty_wnf_state@details@wil@@@details@wil@@UEAAPEAXI@Z"}
 {"/rva":1091840,"/size":0,"/vaddr":6443542784,"@id":"??_R0?AUhresult_illegal_delegate_assignment@winrt@@@8"}
 {"/rva":521440,"/size":32,"/vaddr":6442972384,"@id":"?AddRef@?$weak_ref@$00$00@impl@winrt@@UEAAIXZ"}
 {"/rva":180864,"/size":468,"/vaddr":6442631808,"@id":"?CreateDecodeSwapChainForCompositionSurfaceHandle@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAXPEAUDXGI_DECODE_SWAP_CHAIN_DESC@@PEAUIDXGIResource@@PEAUIDXGIOutput@@PEAPEAUIDXGIDecodeSwapChain@@@Z"}
@@ -20,14 +20,14 @@
 {"/rva":594996,"/size":540,"/vaddr":6443045940,"@id":"?SetPrivateDataHelper@?$CDXGIUseCountedObjectImpl@UILockOwner@@UIDXGIIndirectSwapChain@@@@IEAAJAEBU_GUID@@IPEBXI@Z"}
 {"/rva":369852,"/size":132,"/vaddr":6442820796,"@id":"?_Change_array@?$vector@V?$CComPtr@UIDXGIResource@@@ATL@@V?$allocator@V?$CComPtr@UIDXGIResource@@@ATL@@@std@@@std@@AEAAXQEAV?$CComPtr@UIDXGIResource@@@ATL@@_K1@Z"}
 {"/rva":914904,"/size":0,"/vaddr":6443365848,"@id":"Feature_CompatPreallocatedVelocity55922075_logged_traits"}
-{"/rva":1062216,"/size":0,"/vaddr":6443513160,"@id":"Feature_DXGI_OfficeStartup__descriptor"}
+{"/rva":1062232,"/size":0,"/vaddr":6443513176,"@id":"Feature_DXGI_OfficeStartup__descriptor"}
 {"/rva":600160,"/size":120,"/vaddr":6443051104,"@id":"McTemplateU0tq_EtwEventWriteTransfer"}
 {"/rva":682484,"/size":180,"/vaddr":6443133428,"@id":"SdbpIsSdbCapabilityPresent"}
-{"/rva":1060704,"/size":0,"/vaddr":6443511648,"@id":"_TI2?AUhresult_no_interface@winrt@@"}
+{"/rva":1060720,"/size":0,"/vaddr":6443511664,"@id":"_TI2?AUhresult_no_interface@winrt@@"}
 {"/rva":860280,"/size":0,"/vaddr":6443311224,"@id":"__imp_RegDeleteValueW"}
 {"/rva":860984,"/size":0,"/vaddr":6443311928,"@id":"__imp__o__wcsnicmp"}
 {"/rva":460644,"/size":139,"/vaddr":6442911588,"@id":"__imp_load_QueryFinalGPUPreferenceDecision"}
 {"/rva":440146,"/size":12,"/vaddr":6442891090,"@id":"_initterm_e"}
-{"/procedure_size":12,"/rva":816956,"/size":12,"/vaddr":6443267900,"@id":"`CDXGIOutput::GetDwmDescImpl'::`1'::dtor$0"}
-{"/procedure_size":19,"/rva":804989,"/size":19,"/vaddr":6443255933,"@id":"`CLazyModule::CLazyModule'::`1'::dtor$4"}
+{"/procedure_size":12,"/rva":817580,"/size":12,"/vaddr":6443268524,"@id":"`CDXGIOutput::GetDwmDescImpl'::`1'::dtor$0"}
+{"/procedure_size":19,"/rva":805613,"/size":19,"/vaddr":6443256557,"@id":"`CLazyModule::CLazyModule'::`1'::dtor$4"}
 {"/rva":1096264,"/size":0,"/vaddr":6443547208,"@id":"g_wil_details_subscribeFeatureStateCacheToConfigurationChanges"}

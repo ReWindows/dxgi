@@ -12,7 +12,7 @@
 {"/rva":872240,"/size":0,"/vaddr":6443323184,"@id":"??_C@_0BH@IKJNAHKC@SetMaximumFrameLatency@"}
 {"/rva":985656,"/size":0,"/vaddr":6443436600,"@id":"??_C@_0BJ@DLBDCGBP@VersionBlock?5is?5too?5long@"}
 {"/rva":898664,"/size":0,"/vaddr":6443349608,"@id":"??_C@_0BO@HPPBKANC@Unsupported?5notification?5type@"}
-{"/rva":923848,"/size":0,"/vaddr":6443374792,"@id":"??_C@_0CA@NOHMNGME@Failed?5to?5get?5attribute?5?$CFd?5?$FL?$CFx?$FN@"}
+{"/rva":923976,"/size":0,"/vaddr":6443374920,"@id":"??_C@_0CA@NOHMNGME@Failed?5to?5get?5attribute?5?$CFd?5?$FL?$CFx?$FN@"}
 {"/rva":897768,"/size":0,"/vaddr":6443348712,"@id":"??_C@_0CC@IAFCLFBI@PresentFx?4AllowStartInPassthrou@"}
 {"/rva":909024,"/size":0,"/vaddr":6443359968,"@id":"??_C@_0P@EDNENDDP@B8G8R8X8_UNORM@"}
 {"/rva":910296,"/size":0,"/vaddr":6443361240,"@id":"??_C@_0P@GMNKPGL@ASTC_8X8_UNORM@"}
@@ -37,9 +37,9 @@
 {"/rva":461404,"/size":139,"/vaddr":6442912348,"@id":"__imp_load_AttachThreadInput"}
 {"/rva":861088,"/size":0,"/vaddr":6443312032,"@id":"__imp_wcsftime"}
 {"/rva":861096,"/size":0,"/vaddr":6443312040,"@id":"__imp_wcstok_s"}
-{"/procedure_size":12,"/rva":802840,"/size":12,"/vaddr":6443253784,"@id":"`AdapterEnumWnfCallback'::`1'::dtor$1"}
-{"/procedure_size":62,"/rva":816097,"/size":62,"/vaddr":6443267041,"@id":"`CDXGIOutputDuplication::ReleaseFrame'::`1'::catch$6"}
-{"/procedure_size":12,"/rva":805376,"/size":12,"/vaddr":6443256320,"@id":"`StereoModuleData::EvalAvailability'::`1'::dtor$2"}
+{"/procedure_size":12,"/rva":803464,"/size":12,"/vaddr":6443254408,"@id":"`AdapterEnumWnfCallback'::`1'::dtor$1"}
+{"/procedure_size":62,"/rva":816721,"/size":62,"/vaddr":6443267665,"@id":"`CDXGIOutputDuplication::ReleaseFrame'::`1'::catch$6"}
+{"/procedure_size":12,"/rva":806000,"/size":12,"/vaddr":6443256944,"@id":"`StereoModuleData::EvalAvailability'::`1'::dtor$2"}
 {"/rva":860792,"/size":0,"/vaddr":6443311736,"@id":"api-ms-win-core-threadpool-l1-2-0_NULL_THUNK_DATA"}
 {"/rva":1151344,"/size":0,"/vaddr":6443602288,"@id":"api-ms-win-dx-d3dkmt-l1-1-1_NULL_THUNK_DATA_DLA"}
-{"/rva":1072936,"/size":0,"/vaddr":6443523880,"@id":"api-ms-win-service-winsvc-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":1073008,"/size":0,"/vaddr":6443523952,"@id":"api-ms-win-service-winsvc-l1-1-0_NULL_THUNK_DATA_DLB"}

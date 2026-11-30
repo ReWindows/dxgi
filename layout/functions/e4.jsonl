@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":555088,"/size":144,"@id":"?WindowedSwapEffectUpgradeWriteApplicableFlag@CModule@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":649476,"/size":96,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_IdSwapChainUserModeSync@@@details@wil@@QEAA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":457365,"/size":18,"@id":"__imp_load_D3DKMTGetMultiPlaneOverlayCaps"}
-{"/cfg_edges":[],"/instructions":[],"/rva":809056,"/size":32,"@id":"`CDXGIOutput::GetModeList'::`1'::catch$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":821278,"/size":50,"@id":"`CDXGISwapChain::EffectsInfo::EffectsInfo'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":805904,"/size":48,"@id":"`CDXGISwapChain::PresentImplCore'::`1'::dtor$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":809680,"/size":32,"@id":"`CDXGIOutput::GetModeList'::`1'::catch$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":821902,"/size":50,"@id":"`CDXGISwapChain::EffectsInfo::EffectsInfo'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":806528,"/size":48,"@id":"`CDXGISwapChain::PresentImplCore'::`1'::dtor$4"}
 {"/cfg_edges":[],"/instructions":[],"/rva":435208,"/size":273,"@id":"dllmain_crt_process_attach"}

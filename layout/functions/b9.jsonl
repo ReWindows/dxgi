@@ -9,17 +9,17 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":449696,"/size":80,"@id":"?CopyBytesSegment@CDetourDis@@IEAAPEAEPEBUCOPYENTRY@1@PEAE1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":529580,"/size":312,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_AutoSR_ShellExecAsync@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":386308,"/size":364,"@id":"?InferBackbufferDimensions@CDXGISwapChain@@IEAAXPEAUHWND__@@PEAI1_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":701120,"/size":292,"@id":"?Initialize@CHDRConverter@@UEAAJQEAX_KPEAX1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":701744,"/size":292,"@id":"?Initialize@CHDRConverter@@UEAAJQEAX_KPEAX1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":247704,"/size":444,"@id":"?LowerBound@RawUsageIndex@details_abi@wil@@AEAAPEAEPEAE_KPEAX1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":634544,"/size":32,"@id":"?SwapBuffers@CDXGISwapChainDWMLegacy@@UEAAJII@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":472484,"/size":44,"@id":"?ThrowResultException@wil@@YAXAEBUFailureInfo@1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":472624,"/size":108,"@id":"?WilDynamicLoadRaiseFailFastException@details@wil@@YAXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":472952,"/size":172,"@id":"?_Assign_grow@?$_Hash_vec@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KUapartment_variable_storage@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@std@@@std@@@std@@@std@@@std@@@std@@QEAAX_KV?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KUapartment_variable_storage@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@std@@@std@@@std@@@2@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":325212,"/size":52,"@id":"?ensure@heap_buffer@details_abi@wil@@QEAA_N_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":685448,"/size":48,"@id":"Feature_SdbValidateRootTagsOnOpen__private_IsEnabledDeviceUsageNoInline"}
+{"/cfg_edges":[],"/instructions":[],"/rva":685516,"/size":48,"@id":"Feature_SdbValidateRootTagsOnOpen__private_IsEnabledDeviceUsageNoInline"}
 {"/cfg_edges":[],"/instructions":[],"/rva":632420,"/size":220,"@id":"McTemplateU0pqtpppuq_EtwEventWriteTransfer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":799104,"/size":96,"@id":"RtlStringCbLengthW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":799728,"/size":96,"@id":"RtlStringCbLengthW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":675120,"/size":300,"@id":"SdbpCheckMatchingRegistry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":692992,"/size":272,"@id":"SdbpGetPathMergeSource"}
-{"/cfg_edges":[],"/instructions":[],"/rva":812487,"/size":40,"@id":"`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC>'::`1'::catch$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":693616,"/size":272,"@id":"SdbpGetPathMergeSource"}
+{"/cfg_edges":[],"/instructions":[],"/rva":813111,"/size":40,"@id":"`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC>'::`1'::catch$3"}
 {"/cfg_edges":[],"/instructions":[],"/rva":242704,"/size":41,"@id":"wil::details::`dynamic atexit destructor for 'g_enabledStateManager''"}

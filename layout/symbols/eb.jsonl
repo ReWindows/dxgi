@@ -22,7 +22,7 @@
 {"/rva":384144,"/size":16,"/vaddr":6442835088,"@id":"DXGID3D10RegisterLayers"}
 {"/rva":870424,"/size":0,"/vaddr":6443321368,"@id":"EventCreateAdapter"}
 {"/rva":671092,"/size":48,"/vaddr":6443122036,"@id":"Feature_CompatPreallocatedVelocity55922057__private_IsEnabledDeviceUsageNoInline"}
-{"/rva":1062384,"/size":0,"/vaddr":6443513328,"@id":"Feature_EnableIddCx111__descriptor"}
+{"/rva":1062400,"/size":0,"/vaddr":6443513344,"@id":"Feature_EnableIddCx111__descriptor"}
 {"/rva":366228,"/size":188,"/vaddr":6442817172,"@id":"McTemplateU0ptpppuq_EtwEventWriteTransfer"}
 {"/rva":461637,"/size":0,"/vaddr":6442912581,"@id":"SetErrorInfo"}
 {"/rva":883664,"/size":0,"/vaddr":6443334608,"@id":"_GUID_a8be2ac4_199f_4946_b331_79599fb98de7"}
@@ -30,5 +30,5 @@
 {"/rva":862024,"/size":0,"/vaddr":6443312968,"@id":"__imp_RtlCaptureContext"}
 {"/rva":860768,"/size":0,"/vaddr":6443311712,"@id":"__imp_WaitForThreadpoolWaitCallbacks"}
 {"/rva":871872,"/size":0,"/vaddr":6443322816,"@id":"__xmm@00000000000000000000000000000004"}
-{"/procedure_size":16,"/rva":822556,"/size":16,"/vaddr":6443273500,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$5"}
-{"/procedure_size":12,"/rva":824012,"/size":12,"/vaddr":6443274956,"@id":"`CSREffect::Initialize'::`1'::dtor$0"}
+{"/procedure_size":16,"/rva":823180,"/size":16,"/vaddr":6443274124,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$5"}
+{"/procedure_size":12,"/rva":824636,"/size":12,"/vaddr":6443275580,"@id":"`CSREffect::Initialize'::`1'::dtor$0"}

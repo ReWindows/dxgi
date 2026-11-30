@@ -14989,7 +14989,7 @@ pub unsafe fn DwmUpdateProxyWindow(p0: *mut ::core::ffi::c_void, p1: *mut ::core
 
 /// Ctor | PDB Internal | ABI __cdecl | ??0CHDRConverter@@QEAA@XZ
 pub unsafe fn CHDRConverter_CHDRConverter() -> () {
-    let address = crate::resolve(0xaa388);
+    let address = crate::resolve(0xaa5f8);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn() -> () = ::core::mem::transmute(address);
     f()
@@ -14997,7 +14997,7 @@ pub unsafe fn CHDRConverter_CHDRConverter() -> () {
 
 /// Dtor | PDB Internal | ABI __cdecl | ??1CHDRConverter@@QEAA@XZ
 pub unsafe fn CHDRConverter_CHDRConverter_2(this: *mut CHDRConverter) -> () {
-    let address = crate::resolve(0xaa53c);
+    let address = crate::resolve(0xaa7ac);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CHDRConverter) -> () = ::core::mem::transmute(address);
     f(this)
@@ -15005,7 +15005,7 @@ pub unsafe fn CHDRConverter_CHDRConverter_2(this: *mut CHDRConverter) -> () {
 
 /// Dtor | PDB Internal | ABI __cdecl | ??1CHDRConverterDx11@@UEAA@XZ
 pub unsafe fn CHDRConverterDx11_CHDRConverterDx11(this: *mut CHDRConverterDx11) -> () {
-    let address = crate::resolve(0xaa580);
+    let address = crate::resolve(0xaa7f0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CHDRConverterDx11) -> () = ::core::mem::transmute(address);
     f(this)
@@ -15013,7 +15013,7 @@ pub unsafe fn CHDRConverterDx11_CHDRConverterDx11(this: *mut CHDRConverterDx11) 
 
 /// Dtor | PDB Internal | ABI __cdecl | ??1CHDRConverterDx12@@UEAA@XZ
 pub unsafe fn CHDRConverterDx12_CHDRConverterDx12(this: *mut CHDRConverterDx12) -> () {
-    let address = crate::resolve(0xaa5bc);
+    let address = crate::resolve(0xaa82c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CHDRConverterDx12) -> () = ::core::mem::transmute(address);
     f(this)
@@ -15021,7 +15021,7 @@ pub unsafe fn CHDRConverterDx12_CHDRConverterDx12(this: *mut CHDRConverterDx12) 
 
 /// Dtor | PDB Internal | ABI __cdecl | ??1CRenderPassQuad@RenderPassDx11@@QEAA@XZ
 pub unsafe fn RenderPassDx11_CRenderPassQuad_CRenderPassQuad(this: *mut RenderPassDx11_CRenderPassQuad) -> () {
-    let address = crate::resolve(0xaa650);
+    let address = crate::resolve(0xaa8c0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut RenderPassDx11_CRenderPassQuad) -> () = ::core::mem::transmute(address);
     f(this)
@@ -15029,7 +15029,7 @@ pub unsafe fn RenderPassDx11_CRenderPassQuad_CRenderPassQuad(this: *mut RenderPa
 
 /// Dtor | PDB Internal | ABI __cdecl | ??1CRenderPassQuad@RenderPassDx12@@QEAA@XZ
 pub unsafe fn RenderPassDx12_CRenderPassQuad_CRenderPassQuad(this: *mut RenderPassDx12_CRenderPassQuad) -> () {
-    let address = crate::resolve(0xaa708);
+    let address = crate::resolve(0xaa978);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut RenderPassDx12_CRenderPassQuad) -> () = ::core::mem::transmute(address);
     f(this)
@@ -15037,7 +15037,7 @@ pub unsafe fn RenderPassDx12_CRenderPassQuad_CRenderPassQuad(this: *mut RenderPa
 
 /// Dtor | PDB Internal | ABI __cdecl | ??1SyncLockExclusive@Details@Wrappers@WRL@Microsoft@@QEAA@XZ
 pub unsafe fn Microsoft_WRL_Wrappers_Details_SyncLockExclusive_SyncLockExclusive(this: *mut Microsoft_WRL_Wrappers_Details_SyncLockExclusive) -> () {
-    let address = crate::resolve(0xaa82c);
+    let address = crate::resolve(0xaaa9c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut Microsoft_WRL_Wrappers_Details_SyncLockExclusive) -> () = ::core::mem::transmute(address);
     f(this)
@@ -15045,7 +15045,7 @@ pub unsafe fn Microsoft_WRL_Wrappers_Details_SyncLockExclusive_SyncLockExclusive
 
 /// Dtor | PDB Internal | ABI __cdecl | ??1WaitableFence@RenderPassDx12@@QEAA@XZ
 pub unsafe fn RenderPassDx12_WaitableFence_WaitableFence(this: *mut RenderPassDx12_WaitableFence) -> () {
-    let address = crate::resolve(0xaa85c);
+    let address = crate::resolve(0xaaacc);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut RenderPassDx12_WaitableFence) -> () = ::core::mem::transmute(address);
     f(this)
@@ -15053,7 +15053,7 @@ pub unsafe fn RenderPassDx12_WaitableFence_WaitableFence(this: *mut RenderPassDx
 
 /// Dtor | PDB Internal | ABI __cdecl | ??_ECHDRConverterDx11@@UEAAPEAXI@Z
 pub unsafe fn CHDRConverterDx11_vector_deleting_destructor(this: *mut CHDRConverterDx11, p0: u32) -> *mut ::core::ffi::c_void {
-    let address = crate::resolve(0xaaa30);
+    let address = crate::resolve(0xaaca0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CHDRConverterDx11, u32) -> *mut ::core::ffi::c_void = ::core::mem::transmute(address);
     f(this, p0)
@@ -15061,7 +15061,7 @@ pub unsafe fn CHDRConverterDx11_vector_deleting_destructor(this: *mut CHDRConver
 
 /// Dtor | PDB Internal | ABI __cdecl | ??_GCHDRConverterDx11@@UEAAPEAXI@Z
 pub unsafe fn CHDRConverterDx11_scalar_deleting_destructor(this: *mut CHDRConverterDx11, p0: u32) -> *mut ::core::ffi::c_void {
-    let address = crate::resolve(0xaaa30);
+    let address = crate::resolve(0xaaca0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CHDRConverterDx11, u32) -> *mut ::core::ffi::c_void = ::core::mem::transmute(address);
     f(this, p0)
@@ -15069,7 +15069,7 @@ pub unsafe fn CHDRConverterDx11_scalar_deleting_destructor(this: *mut CHDRConver
 
 /// Dtor | PDB Internal | ABI __cdecl | ??_ECHDRConverterDx12@@UEAAPEAXI@Z
 pub unsafe fn CHDRConverterDx12_vector_deleting_destructor(this: *mut CHDRConverterDx12, p0: u32) -> *mut ::core::ffi::c_void {
-    let address = crate::resolve(0xaaa70);
+    let address = crate::resolve(0xaace0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CHDRConverterDx12, u32) -> *mut ::core::ffi::c_void = ::core::mem::transmute(address);
     f(this, p0)
@@ -15077,7 +15077,7 @@ pub unsafe fn CHDRConverterDx12_vector_deleting_destructor(this: *mut CHDRConver
 
 /// Dtor | PDB Internal | ABI __cdecl | ??_GCHDRConverterDx12@@UEAAPEAXI@Z
 pub unsafe fn CHDRConverterDx12_scalar_deleting_destructor(this: *mut CHDRConverterDx12, p0: u32) -> *mut ::core::ffi::c_void {
-    let address = crate::resolve(0xaaa70);
+    let address = crate::resolve(0xaace0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CHDRConverterDx12, u32) -> *mut ::core::ffi::c_void = ::core::mem::transmute(address);
     f(this, p0)
@@ -15085,7 +15085,7 @@ pub unsafe fn CHDRConverterDx12_scalar_deleting_destructor(this: *mut CHDRConver
 
 /// Dtor | PDB Internal | ABI __cdecl | ??_ECHDRConverterImpl@@UEAAPEAXI@Z
 pub unsafe fn CHDRConverterImpl_vector_deleting_destructor(this: *mut CHDRConverterImpl, p0: u32) -> *mut ::core::ffi::c_void {
-    let address = crate::resolve(0xaaab0);
+    let address = crate::resolve(0xaad20);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CHDRConverterImpl, u32) -> *mut ::core::ffi::c_void = ::core::mem::transmute(address);
     f(this, p0)
@@ -15093,7 +15093,7 @@ pub unsafe fn CHDRConverterImpl_vector_deleting_destructor(this: *mut CHDRConver
 
 /// Dtor | PDB Internal | ABI __cdecl | ??_GCHDRConverterImpl@@UEAAPEAXI@Z
 pub unsafe fn CHDRConverterImpl_scalar_deleting_destructor(this: *mut CHDRConverterImpl, p0: u32) -> *mut ::core::ffi::c_void {
-    let address = crate::resolve(0xaaab0);
+    let address = crate::resolve(0xaad20);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CHDRConverterImpl, u32) -> *mut ::core::ffi::c_void = ::core::mem::transmute(address);
     f(this, p0)
@@ -15101,7 +15101,7 @@ pub unsafe fn CHDRConverterImpl_scalar_deleting_destructor(this: *mut CHDRConver
 
 /// Refcount | PDB Internal | ABI __cdecl | ?AddRef@CHDRConverter@@UEAAKXZ
 pub unsafe fn CHDRConverter_AddRef(this: *mut CHDRConverter) -> u32 {
-    let address = crate::resolve(0xaab40);
+    let address = crate::resolve(0xaadb0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CHDRConverter) -> u32 = ::core::mem::transmute(address);
     f(this)
@@ -15109,7 +15109,7 @@ pub unsafe fn CHDRConverter_AddRef(this: *mut CHDRConverter) -> u32 {
 
 /// Method | PDB Internal | ABI __cdecl | ?CheckSupport@CHDRConverter@@SAJPEAUDXGI_EFFECT_DATA_TONEMAPPER_IN@@PEAUDXGI_EFFECT_DATA_TONEMAPPER_OUT@@PEAI@Z
 pub unsafe fn CHDRConverter_CheckSupport(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xaabe0);
+    let address = crate::resolve(0xaae50);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2)
@@ -15117,7 +15117,7 @@ pub unsafe fn CHDRConverter_CheckSupport(p0: *mut ::core::ffi::c_void, p1: *mut 
 
 /// Method | PDB Internal | ABI __cdecl | ?Cleanup@CHDRConverter@@AEAAX_N@Z
 pub unsafe fn CHDRConverter_Cleanup(this: *mut CHDRConverter, p0: bool) -> () {
-    let address = crate::resolve(0xaad68);
+    let address = crate::resolve(0xaafd8);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CHDRConverter, bool) -> () = ::core::mem::transmute(address);
     f(this, p0)
@@ -15125,7 +15125,7 @@ pub unsafe fn CHDRConverter_Cleanup(this: *mut CHDRConverter, p0: bool) -> () {
 
 /// Method | PDB Internal | ABI __cdecl | ?CreateEffect@AutoHDR@@YAJIPEAPEAUISwapChainEffect@@@Z
 pub unsafe fn AutoHDR_CreateEffect(this: *mut AutoHDR, p0: u32, p1: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xaae40);
+    let address = crate::resolve(0xab0b0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut AutoHDR, u32, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -15133,7 +15133,7 @@ pub unsafe fn AutoHDR_CreateEffect(this: *mut AutoHDR, p0: u32, p1: *mut ::core:
 
 /// Method | PDB Internal | ABI __cdecl | ?DetermineOutputFormat@CHDRConverter@@AEAAJAEAU_LUID@@IPEAUIUnknown@@AEBW4DXGI_FORMAT@@AEBW4DXGI_COLOR_SPACE_TYPE@@AEAW44@AEAW45@@Z
 pub unsafe fn CHDRConverter_DetermineOutputFormat(this: *mut CHDRConverter, p0: *mut ::core::ffi::c_void, p1: u32, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void, p4: *mut ::core::ffi::c_void, p5: *mut ::core::ffi::c_void, p6: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xaaecc);
+    let address = crate::resolve(0xab13c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CHDRConverter, *mut ::core::ffi::c_void, u32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3, p4, p5, p6)
@@ -15141,7 +15141,7 @@ pub unsafe fn CHDRConverter_DetermineOutputFormat(this: *mut CHDRConverter, p0: 
 
 /// Method | PDB Internal | ABI __cdecl | ?DeterminePaperWhiteNits@CHDRConverter@@AEAAJAEAM@Z
 pub unsafe fn CHDRConverter_DeterminePaperWhiteNits(this: *mut CHDRConverter, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xab020);
+    let address = crate::resolve(0xab290);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CHDRConverter, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -15149,7 +15149,7 @@ pub unsafe fn CHDRConverter_DeterminePaperWhiteNits(this: *mut CHDRConverter, p0
 
 /// Method | PDB Internal | ABI __cdecl | ?Flush@CHDRConverter@@UEAAJXZ
 pub unsafe fn CHDRConverter_Flush(this: *mut CHDRConverter) -> i32 {
-    let address = crate::resolve(0xab110);
+    let address = crate::resolve(0xab380);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CHDRConverter) -> i32 = ::core::mem::transmute(address);
     f(this)
@@ -15157,7 +15157,7 @@ pub unsafe fn CHDRConverter_Flush(this: *mut CHDRConverter) -> i32 {
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetCompensatedMaxLuminance@CHDRConverter@@AEAAJAEAM@Z
 pub unsafe fn CHDRConverter_GetCompensatedMaxLuminance(this: *mut CHDRConverter, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xab15c);
+    let address = crate::resolve(0xab3cc);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CHDRConverter, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -15165,7 +15165,7 @@ pub unsafe fn CHDRConverter_GetCompensatedMaxLuminance(this: *mut CHDRConverter,
 
 /// Method | PDB Internal | ABI __cdecl | ?InitializeInternal@CHDRConverter@@AEAAJPEAUIUnknown@@AEBW4DXGI_FORMAT@@1I@Z
 pub unsafe fn CHDRConverter_InitializeInternal(this: *mut CHDRConverter, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: u32) -> i32 {
-    let address = crate::resolve(0xab3e4);
+    let address = crate::resolve(0xab654);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CHDRConverter, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3)
@@ -15173,7 +15173,7 @@ pub unsafe fn CHDRConverter_InitializeInternal(this: *mut CHDRConverter, p0: *mu
 
 /// Method | PDB Internal | ABI __cdecl | ?OnPaperWhiteBrightnessChange@CHDRConverter@@AEAAJXZ
 pub unsafe fn CHDRConverter_OnPaperWhiteBrightnessChange(this: *mut CHDRConverter) -> i32 {
-    let address = crate::resolve(0xab8d8);
+    let address = crate::resolve(0xabb48);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CHDRConverter) -> i32 = ::core::mem::transmute(address);
     f(this)
@@ -15181,7 +15181,7 @@ pub unsafe fn CHDRConverter_OnPaperWhiteBrightnessChange(this: *mut CHDRConverte
 
 /// Method | PDB Internal | ABI __cdecl | ?OnStrengthChange@CHDRConverter@@AEAAJI@Z
 pub unsafe fn CHDRConverter_OnStrengthChange(this: *mut CHDRConverter, p0: u32) -> i32 {
-    let address = crate::resolve(0xabb54);
+    let address = crate::resolve(0xabdc4);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CHDRConverter, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -15189,7 +15189,7 @@ pub unsafe fn CHDRConverter_OnStrengthChange(this: *mut CHDRConverter, p0: u32) 
 
 /// Refcount | PDB Internal | ABI __cdecl | ?QueryInterface@CHDRConverter@@UEAAJAEBU_GUID@@PEAPEAX@Z
 pub unsafe fn CHDRConverter_QueryInterface(this: *mut CHDRConverter, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xabc00);
+    let address = crate::resolve(0xabe70);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CHDRConverter, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -15197,7 +15197,7 @@ pub unsafe fn CHDRConverter_QueryInterface(this: *mut CHDRConverter, p0: *mut ::
 
 /// Refcount | PDB Internal | ABI __cdecl | ?QueryInterface@CSREffect@@UEAAJAEBU_GUID@@PEAPEAX@Z
 pub unsafe fn CSREffect_QueryInterface(this: *mut CSREffect, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xabc00);
+    let address = crate::resolve(0xabe70);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CSREffect, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -15205,7 +15205,7 @@ pub unsafe fn CSREffect_QueryInterface(this: *mut CSREffect, p0: *mut ::core::ff
 
 /// Method | PDB Internal | ABI __cdecl | ?ReadAutoHDRRegConfig@CHDRConverter@@CAXPEA_NPEAW4MAXTVNITS@@PEAUSCREEN_SPLIT_MODES_VALUE@@@Z
 pub unsafe fn CHDRConverter_ReadAutoHDRRegConfig(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0xabc78);
+    let address = crate::resolve(0xabee8);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(p0, p1, p2)
@@ -15213,7 +15213,7 @@ pub unsafe fn CHDRConverter_ReadAutoHDRRegConfig(p0: *mut ::core::ffi::c_void, p
 
 /// Refcount | PDB Internal | ABI __cdecl | ?Release@CHDRConverter@@UEAAKXZ
 pub unsafe fn CHDRConverter_Release(this: *mut CHDRConverter) -> u32 {
-    let address = crate::resolve(0xabcd0);
+    let address = crate::resolve(0xabf40);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CHDRConverter) -> u32 = ::core::mem::transmute(address);
     f(this)
@@ -15221,7 +15221,7 @@ pub unsafe fn CHDRConverter_Release(this: *mut CHDRConverter) -> u32 {
 
 /// Method | PDB Internal | ABI __cdecl | ?Reset@CHDRConverter@@UEAAXXZ
 pub unsafe fn CHDRConverter_Reset(this: *mut CHDRConverter) -> () {
-    let address = crate::resolve(0xabd20);
+    let address = crate::resolve(0xabf90);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CHDRConverter) -> () = ::core::mem::transmute(address);
     f(this)
@@ -15229,7 +15229,7 @@ pub unsafe fn CHDRConverter_Reset(this: *mut CHDRConverter) -> () {
 
 /// Dtor | PDB Internal | ABI __cdecl | ??1CGrfxPipelineState@RenderPassDx12@@QEAA@XZ
 pub unsafe fn RenderPassDx12_CGrfxPipelineState_CGrfxPipelineState(this: *mut RenderPassDx12_CGrfxPipelineState) -> () {
-    let address = crate::resolve(0xac63c);
+    let address = crate::resolve(0xac8ac);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut RenderPassDx12_CGrfxPipelineState) -> () = ::core::mem::transmute(address);
     f(this)
@@ -15237,7 +15237,7 @@ pub unsafe fn RenderPassDx12_CGrfxPipelineState_CGrfxPipelineState(this: *mut Re
 
 /// Dtor | PDB Internal | ABI __cdecl | ??1CShaderResourceBuilderDx12@RenderPassDx12@@QEAA@XZ
 pub unsafe fn RenderPassDx12_CShaderResourceBuilderDx12_CShaderResourceBuilderDx12(this: *mut RenderPassDx12_CShaderResourceBuilderDx12) -> () {
-    let address = crate::resolve(0xac690);
+    let address = crate::resolve(0xac900);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut RenderPassDx12_CShaderResourceBuilderDx12) -> () = ::core::mem::transmute(address);
     f(this)
@@ -15245,7 +15245,7 @@ pub unsafe fn RenderPassDx12_CShaderResourceBuilderDx12_CShaderResourceBuilderDx
 
 /// Method | PDB Internal | ABI __cdecl | ?CheckSupport@CHDRConverterDx12@@SAJPEAUIUnknown@@@Z
 pub unsafe fn CHDRConverterDx12_CheckSupport(p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xac944);
+    let address = crate::resolve(0xacbb4);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0)
@@ -15253,7 +15253,7 @@ pub unsafe fn CHDRConverterDx12_CheckSupport(p0: *mut ::core::ffi::c_void) -> i3
 
 /// Method | PDB Internal | ABI __cdecl | ?Cleanup@CHDRConverterDx12@@UEAAX_N@Z
 pub unsafe fn CHDRConverterDx12_Cleanup(this: *mut CHDRConverterDx12, p0: bool) -> () {
-    let address = crate::resolve(0xac9c0);
+    let address = crate::resolve(0xacc30);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CHDRConverterDx12, bool) -> () = ::core::mem::transmute(address);
     f(this, p0)
@@ -15261,7 +15261,7 @@ pub unsafe fn CHDRConverterDx12_Cleanup(this: *mut CHDRConverterDx12, p0: bool) 
 
 /// Method | PDB Internal | ABI __cdecl | ?Cleanup@CRenderPassQuad@RenderPassDx12@@QEAAX_N@Z
 pub unsafe fn RenderPassDx12_CRenderPassQuad_Cleanup(this: *mut RenderPassDx12_CRenderPassQuad, p0: bool) -> () {
-    let address = crate::resolve(0xaca40);
+    let address = crate::resolve(0xaccb0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut RenderPassDx12_CRenderPassQuad, bool) -> () = ::core::mem::transmute(address);
     f(this, p0)
@@ -15269,7 +15269,7 @@ pub unsafe fn RenderPassDx12_CRenderPassQuad_Cleanup(this: *mut RenderPassDx12_C
 
 /// Method | PDB Internal | ABI __cdecl | ?Cleanup@CShaderResourceBuilderDx12@RenderPassDx12@@QEAAX_N@Z
 pub unsafe fn RenderPassDx12_CShaderResourceBuilderDx12_Cleanup(this: *mut RenderPassDx12_CShaderResourceBuilderDx12, p0: bool) -> () {
-    let address = crate::resolve(0xacb00);
+    let address = crate::resolve(0xacd70);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut RenderPassDx12_CShaderResourceBuilderDx12, bool) -> () = ::core::mem::transmute(address);
     f(this, p0)
@@ -15277,7 +15277,7 @@ pub unsafe fn RenderPassDx12_CShaderResourceBuilderDx12_Cleanup(this: *mut Rende
 
 /// Method | PDB Internal | ABI __cdecl | ?Cleanup@WaitableFence@RenderPassDx12@@QEAAX_N@Z
 pub unsafe fn RenderPassDx12_WaitableFence_Cleanup(this: *mut RenderPassDx12_WaitableFence, p0: bool) -> () {
-    let address = crate::resolve(0xacc50);
+    let address = crate::resolve(0xacec0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut RenderPassDx12_WaitableFence, bool) -> () = ::core::mem::transmute(address);
     f(this, p0)
@@ -15285,7 +15285,7 @@ pub unsafe fn RenderPassDx12_WaitableFence_Cleanup(this: *mut RenderPassDx12_Wai
 
 /// Method | PDB Internal | ABI __cdecl | ?Create3DLutResource@CShaderResourceBuilderDx12@RenderPassDx12@@AEAAJI@Z
 pub unsafe fn RenderPassDx12_CShaderResourceBuilderDx12_Create3DLutResource(this: *mut RenderPassDx12_CShaderResourceBuilderDx12, p0: u32) -> i32 {
-    let address = crate::resolve(0xacc98);
+    let address = crate::resolve(0xacf08);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut RenderPassDx12_CShaderResourceBuilderDx12, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -15293,7 +15293,7 @@ pub unsafe fn RenderPassDx12_CShaderResourceBuilderDx12_Create3DLutResource(this
 
 /// Method | PDB Internal | ABI __cdecl | ?CreateCBSRDescriptor@CRenderPassQuad@RenderPassDx12@@AEAAJXZ
 pub unsafe fn RenderPassDx12_CRenderPassQuad_CreateCBSRDescriptor(this: *mut RenderPassDx12_CRenderPassQuad) -> i32 {
-    let address = crate::resolve(0xacdac);
+    let address = crate::resolve(0xad01c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut RenderPassDx12_CRenderPassQuad) -> i32 = ::core::mem::transmute(address);
     f(this)
@@ -15301,7 +15301,7 @@ pub unsafe fn RenderPassDx12_CRenderPassQuad_CreateCBSRDescriptor(this: *mut Ren
 
 /// Method | PDB Internal | ABI __cdecl | ?CreateConstantBuffer@CShaderResourceBuilderDx12@RenderPassDx12@@AEAAJI@Z
 pub unsafe fn RenderPassDx12_CShaderResourceBuilderDx12_CreateConstantBuffer(this: *mut RenderPassDx12_CShaderResourceBuilderDx12, p0: u32) -> i32 {
-    let address = crate::resolve(0xad01c);
+    let address = crate::resolve(0xad28c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut RenderPassDx12_CShaderResourceBuilderDx12, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -15309,7 +15309,7 @@ pub unsafe fn RenderPassDx12_CShaderResourceBuilderDx12_CreateConstantBuffer(thi
 
 /// Method | PDB Internal | ABI __cdecl | ?CreateRenderTargetDescriptor@CRenderPassQuad@RenderPassDx12@@AEAAJXZ
 pub unsafe fn RenderPassDx12_CRenderPassQuad_CreateRenderTargetDescriptor(this: *mut RenderPassDx12_CRenderPassQuad) -> i32 {
-    let address = crate::resolve(0xad188);
+    let address = crate::resolve(0xad3f8);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut RenderPassDx12_CRenderPassQuad) -> i32 = ::core::mem::transmute(address);
     f(this)
@@ -15317,7 +15317,7 @@ pub unsafe fn RenderPassDx12_CRenderPassQuad_CreateRenderTargetDescriptor(this: 
 
 /// CFunc | PDB Internal | ABI __cdecl | ?CreateRootSignatureHelper@@YAJPEAUID3D12Device4@@AEAUCD3DX12_VERSIONED_ROOT_SIGNATURE_DESC@@PEAPEAUID3D12RootSignature@@@Z
 pub unsafe fn CreateRootSignatureHelper(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xad2b4);
+    let address = crate::resolve(0xad524);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2)
@@ -15325,7 +15325,7 @@ pub unsafe fn CreateRootSignatureHelper(p0: *mut ::core::ffi::c_void, p1: *mut :
 
 /// Method | PDB Internal | ABI __cdecl | ?Initialize@CShaderResourceBuilderDx12@RenderPassDx12@@QEAAJPEAUID3D12Device4@@PEAUID3D12CommandQueue@@@Z
 pub unsafe fn RenderPassDx12_CShaderResourceBuilderDx12_Initialize(this: *mut RenderPassDx12_CShaderResourceBuilderDx12, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xadd14);
+    let address = crate::resolve(0xadf84);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut RenderPassDx12_CShaderResourceBuilderDx12, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -15333,7 +15333,7 @@ pub unsafe fn RenderPassDx12_CShaderResourceBuilderDx12_Initialize(this: *mut Re
 
 /// Method | PDB Internal | ABI __cdecl | ?Initialize@WaitableFence@RenderPassDx12@@QEAAJPEAUID3D12Device4@@@Z
 pub unsafe fn RenderPassDx12_WaitableFence_Initialize(this: *mut RenderPassDx12_WaitableFence, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xae4d0);
+    let address = crate::resolve(0xae740);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut RenderPassDx12_WaitableFence, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -15341,7 +15341,7 @@ pub unsafe fn RenderPassDx12_WaitableFence_Initialize(this: *mut RenderPassDx12_
 
 /// Method | PDB Internal | ABI __cdecl | ?UpdateHDRConvertCB@CHDRConverterDx12@@UEAAJ_NPEBUHDRConvertCb@@@Z
 pub unsafe fn CHDRConverterDx12_UpdateHDRConvertCB(this: *mut CHDRConverterDx12, p0: bool, p1: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xae580);
+    let address = crate::resolve(0xae7f0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CHDRConverterDx12, bool, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -15349,7 +15349,7 @@ pub unsafe fn CHDRConverterDx12_UpdateHDRConvertCB(this: *mut CHDRConverterDx12,
 
 /// Method | PDB Internal | ABI __cdecl | ?UpdateShaderResource@CShaderResourceBuilderDx12@RenderPassDx12@@QEAAX_NPEBUHDRConvertCb@@@Z
 pub unsafe fn RenderPassDx12_CShaderResourceBuilderDx12_UpdateShaderResource(this: *mut RenderPassDx12_CShaderResourceBuilderDx12, p0: bool, p1: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0xae600);
+    let address = crate::resolve(0xae870);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut RenderPassDx12_CShaderResourceBuilderDx12, bool, *mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -15357,7 +15357,7 @@ pub unsafe fn RenderPassDx12_CShaderResourceBuilderDx12_UpdateShaderResource(thi
 
 /// Method | PDB Internal | ABI __cdecl | ?WaitForAll@CHDRConverterDx12@@UEAAJXZ
 pub unsafe fn CHDRConverterDx12_WaitForAll(this: *mut CHDRConverterDx12) -> i32 {
-    let address = crate::resolve(0xae6c0);
+    let address = crate::resolve(0xae930);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CHDRConverterDx12) -> i32 = ::core::mem::transmute(address);
     f(this)
@@ -15365,7 +15365,7 @@ pub unsafe fn CHDRConverterDx12_WaitForAll(this: *mut CHDRConverterDx12) -> i32 
 
 /// Operator | PDB Internal | ABI __cdecl | ??4?$unique_refcntptr@UID3D11PixelShader@@$0A@@@QEAAPEAUID3D11PixelShader@@AEAV?$CComPtr@UID3D11PixelShader@@@ATL@@@Z
 pub unsafe fn unique_refcntptr_struct_ID3D11PixelShader__0_operator_2(this: *mut unique_refcntptr_struct_ID3D11PixelShader__0, p0: *mut ::core::ffi::c_void) -> *mut ::core::ffi::c_void {
-    let address = crate::resolve(0xaee00);
+    let address = crate::resolve(0xaf070);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut unique_refcntptr_struct_ID3D11PixelShader__0, *mut ::core::ffi::c_void) -> *mut ::core::ffi::c_void = ::core::mem::transmute(address);
     f(this, p0)
@@ -15373,7 +15373,7 @@ pub unsafe fn unique_refcntptr_struct_ID3D11PixelShader__0_operator_2(this: *mut
 
 /// Operator | PDB Internal | ABI __cdecl | ??4?$unique_refcntptr@UID3D11SamplerState@@$0A@@@QEAAPEAUID3D11SamplerState@@AEAV?$CComPtr@UID3D11SamplerState@@@ATL@@@Z
 pub unsafe fn unique_refcntptr_struct_ID3D11SamplerState__0_operator_2(this: *mut unique_refcntptr_struct_ID3D11SamplerState__0, p0: *mut ::core::ffi::c_void) -> *mut ::core::ffi::c_void {
-    let address = crate::resolve(0xaee00);
+    let address = crate::resolve(0xaf070);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut unique_refcntptr_struct_ID3D11SamplerState__0, *mut ::core::ffi::c_void) -> *mut ::core::ffi::c_void = ::core::mem::transmute(address);
     f(this, p0)
@@ -15381,7 +15381,7 @@ pub unsafe fn unique_refcntptr_struct_ID3D11SamplerState__0_operator_2(this: *mu
 
 /// Operator | PDB Internal | ABI __cdecl | ??4?$unique_refcntptr@UID3D11VertexShader@@$0A@@@QEAAPEAUID3D11VertexShader@@AEAV?$CComPtr@UID3D11VertexShader@@@ATL@@@Z
 pub unsafe fn unique_refcntptr_struct_ID3D11VertexShader__0_operator_2(this: *mut unique_refcntptr_struct_ID3D11VertexShader__0, p0: *mut ::core::ffi::c_void) -> *mut ::core::ffi::c_void {
-    let address = crate::resolve(0xaee00);
+    let address = crate::resolve(0xaf070);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut unique_refcntptr_struct_ID3D11VertexShader__0, *mut ::core::ffi::c_void) -> *mut ::core::ffi::c_void = ::core::mem::transmute(address);
     f(this, p0)
@@ -15389,7 +15389,7 @@ pub unsafe fn unique_refcntptr_struct_ID3D11VertexShader__0_operator_2(this: *mu
 
 /// Method | PDB Internal | ABI __cdecl | ?CheckSupport@CHDRConverterDx11@@SAJPEAUIUnknown@@@Z
 pub unsafe fn CHDRConverterDx11_CheckSupport(p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xaee48);
+    let address = crate::resolve(0xaf0b8);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0)
@@ -15397,7 +15397,7 @@ pub unsafe fn CHDRConverterDx11_CheckSupport(p0: *mut ::core::ffi::c_void) -> i3
 
 /// Method | PDB Internal | ABI __cdecl | ?Cleanup@CHDRConverterDx11@@UEAAX_N@Z
 pub unsafe fn CHDRConverterDx11_Cleanup(this: *mut CHDRConverterDx11, p0: bool) -> () {
-    let address = crate::resolve(0xaef90);
+    let address = crate::resolve(0xaf200);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CHDRConverterDx11, bool) -> () = ::core::mem::transmute(address);
     f(this, p0)
@@ -15405,7 +15405,7 @@ pub unsafe fn CHDRConverterDx11_Cleanup(this: *mut CHDRConverterDx11, p0: bool) 
 
 /// Method | PDB Internal | ABI __cdecl | ?Cleanup@CRenderPassQuad@RenderPassDx11@@QEAAX_N@Z
 pub unsafe fn RenderPassDx11_CRenderPassQuad_Cleanup(this: *mut RenderPassDx11_CRenderPassQuad, p0: bool) -> () {
-    let address = crate::resolve(0xaefd0);
+    let address = crate::resolve(0xaf240);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut RenderPassDx11_CRenderPassQuad, bool) -> () = ::core::mem::transmute(address);
     f(this, p0)
@@ -15413,7 +15413,7 @@ pub unsafe fn RenderPassDx11_CRenderPassQuad_Cleanup(this: *mut RenderPassDx11_C
 
 /// Method | PDB Internal | ABI __cdecl | ?UpdateHDRConvertCB@CHDRConverterDx11@@UEAAJ_NPEBUHDRConvertCb@@@Z
 pub unsafe fn CHDRConverterDx11_UpdateHDRConvertCB(this: *mut CHDRConverterDx11, p0: bool, p1: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xafbc0);
+    let address = crate::resolve(0xafe30);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CHDRConverterDx11, bool, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -15421,7 +15421,7 @@ pub unsafe fn CHDRConverterDx11_UpdateHDRConvertCB(this: *mut CHDRConverterDx11,
 
 /// Method | PDB Internal | ABI __cdecl | ?WaitForAll@CHDRConverterDx11@@UEAAJXZ
 pub unsafe fn CHDRConverterDx11_WaitForAll(this: *mut CHDRConverterDx11) -> i32 {
-    let address = crate::resolve(0xafc60);
+    let address = crate::resolve(0xafed0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CHDRConverterDx11) -> i32 = ::core::mem::transmute(address);
     f(this)
@@ -15429,7 +15429,7 @@ pub unsafe fn CHDRConverterDx11_WaitForAll(this: *mut CHDRConverterDx11) -> i32 
 
 /// Method | PDB Internal | ABI __cdecl | ?WaitForAll@CRenderPassQuad@RenderPassDx11@@QEAAJXZ
 pub unsafe fn RenderPassDx11_CRenderPassQuad_WaitForAll(this: *mut RenderPassDx11_CRenderPassQuad) -> i32 {
-    let address = crate::resolve(0xafca8);
+    let address = crate::resolve(0xaff18);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut RenderPassDx11_CRenderPassQuad) -> i32 = ::core::mem::transmute(address);
     f(this)
@@ -15437,7 +15437,7 @@ pub unsafe fn RenderPassDx11_CRenderPassQuad_WaitForAll(this: *mut RenderPassDx1
 
 /// Ctor | PDB Internal | ABI __cdecl | ??0CSREffectDx12@@QEAA@_N@Z
 pub unsafe fn CSREffectDx12_CSREffectDx12(p0: bool) -> () {
-    let address = crate::resolve(0xb0aec);
+    let address = crate::resolve(0xb0d5c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(bool) -> () = ::core::mem::transmute(address);
     f(p0)
@@ -15445,7 +15445,7 @@ pub unsafe fn CSREffectDx12_CSREffectDx12(p0: bool) -> () {
 
 /// Dtor | PDB Internal | ABI __cdecl | ??1CSREffect@@QEAA@XZ
 pub unsafe fn CSREffect_CSREffect(this: *mut CSREffect) -> () {
-    let address = crate::resolve(0xb0be4);
+    let address = crate::resolve(0xb0e54);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CSREffect) -> () = ::core::mem::transmute(address);
     f(this)
@@ -15453,7 +15453,7 @@ pub unsafe fn CSREffect_CSREffect(this: *mut CSREffect) -> () {
 
 /// Dtor | PDB Internal | ABI __cdecl | ??1CSREffectDx12@@UEAA@XZ
 pub unsafe fn CSREffectDx12_CSREffectDx12_2(this: *mut CSREffectDx12) -> () {
-    let address = crate::resolve(0xb0c28);
+    let address = crate::resolve(0xb0e98);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CSREffectDx12) -> () = ::core::mem::transmute(address);
     f(this)
@@ -15461,7 +15461,7 @@ pub unsafe fn CSREffectDx12_CSREffectDx12_2(this: *mut CSREffectDx12) -> () {
 
 /// Dtor | PDB Internal | ABI __cdecl | ??1CShaderRenderPass@SREffectRenderPassDx12@@QEAA@XZ
 pub unsafe fn SREffectRenderPassDx12_CShaderRenderPass_CShaderRenderPass(this: *mut SREffectRenderPassDx12_CShaderRenderPass) -> () {
-    let address = crate::resolve(0xb0d04);
+    let address = crate::resolve(0xb0f74);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut SREffectRenderPassDx12_CShaderRenderPass) -> () = ::core::mem::transmute(address);
     f(this)
@@ -15469,7 +15469,7 @@ pub unsafe fn SREffectRenderPassDx12_CShaderRenderPass_CShaderRenderPass(this: *
 
 /// Dtor | PDB Internal | ABI __cdecl | ??1WaitableFence@SREffectRenderPassDx12@@QEAA@XZ
 pub unsafe fn SREffectRenderPassDx12_WaitableFence_WaitableFence(this: *mut SREffectRenderPassDx12_WaitableFence) -> () {
-    let address = crate::resolve(0xb0e34);
+    let address = crate::resolve(0xb10a4);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut SREffectRenderPassDx12_WaitableFence) -> () = ::core::mem::transmute(address);
     f(this)
@@ -15477,7 +15477,7 @@ pub unsafe fn SREffectRenderPassDx12_WaitableFence_WaitableFence(this: *mut SREf
 
 /// Dtor | PDB Internal | ABI __cdecl | ??_ECSREffectDx12@@UEAAPEAXI@Z
 pub unsafe fn CSREffectDx12_vector_deleting_destructor(this: *mut CSREffectDx12, p0: u32) -> *mut ::core::ffi::c_void {
-    let address = crate::resolve(0xb0e90);
+    let address = crate::resolve(0xb1100);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CSREffectDx12, u32) -> *mut ::core::ffi::c_void = ::core::mem::transmute(address);
     f(this, p0)
@@ -15485,7 +15485,7 @@ pub unsafe fn CSREffectDx12_vector_deleting_destructor(this: *mut CSREffectDx12,
 
 /// Dtor | PDB Internal | ABI __cdecl | ??_GCSREffectDx12@@UEAAPEAXI@Z
 pub unsafe fn CSREffectDx12_scalar_deleting_destructor(this: *mut CSREffectDx12, p0: u32) -> *mut ::core::ffi::c_void {
-    let address = crate::resolve(0xb0e90);
+    let address = crate::resolve(0xb1100);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CSREffectDx12, u32) -> *mut ::core::ffi::c_void = ::core::mem::transmute(address);
     f(this, p0)
@@ -15493,7 +15493,7 @@ pub unsafe fn CSREffectDx12_scalar_deleting_destructor(this: *mut CSREffectDx12,
 
 /// Dtor | PDB Internal | ABI __cdecl | ??_ECSREffectImpl@@UEAAPEAXI@Z
 pub unsafe fn CSREffectImpl_vector_deleting_destructor(this: *mut CSREffectImpl, p0: u32) -> *mut ::core::ffi::c_void {
-    let address = crate::resolve(0xb0ed0);
+    let address = crate::resolve(0xb1140);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CSREffectImpl, u32) -> *mut ::core::ffi::c_void = ::core::mem::transmute(address);
     f(this, p0)
@@ -15501,7 +15501,7 @@ pub unsafe fn CSREffectImpl_vector_deleting_destructor(this: *mut CSREffectImpl,
 
 /// Dtor | PDB Internal | ABI __cdecl | ??_GCSREffectImpl@@UEAAPEAXI@Z
 pub unsafe fn CSREffectImpl_scalar_deleting_destructor(this: *mut CSREffectImpl, p0: u32) -> *mut ::core::ffi::c_void {
-    let address = crate::resolve(0xb0ed0);
+    let address = crate::resolve(0xb1140);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CSREffectImpl, u32) -> *mut ::core::ffi::c_void = ::core::mem::transmute(address);
     f(this, p0)
@@ -15509,7 +15509,7 @@ pub unsafe fn CSREffectImpl_scalar_deleting_destructor(this: *mut CSREffectImpl,
 
 /// Method | PDB Internal | ABI __cdecl | ?Cleanup@CSREffect@@AEAAX_N@Z
 pub unsafe fn CSREffect_Cleanup(this: *mut CSREffect, p0: bool) -> () {
-    let address = crate::resolve(0xb0f84);
+    let address = crate::resolve(0xb11f4);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CSREffect, bool) -> () = ::core::mem::transmute(address);
     f(this, p0)
@@ -15517,7 +15517,7 @@ pub unsafe fn CSREffect_Cleanup(this: *mut CSREffect, p0: bool) -> () {
 
 /// Method | PDB Internal | ABI __cdecl | ?CreateEffect@SREffect@@YAJIPEAPEAUISwapChainEffect@@@Z
 pub unsafe fn SREffect_CreateEffect(this: *mut SREffect, p0: u32, p1: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xb1010);
+    let address = crate::resolve(0xb1280);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut SREffect, u32, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -15525,7 +15525,7 @@ pub unsafe fn SREffect_CreateEffect(this: *mut SREffect, p0: u32, p1: *mut ::cor
 
 /// CFunc | PDB Internal | ABI __cdecl | ?EnsureSRConfig@@YAXXZ
 pub unsafe fn EnsureSRConfig() -> () {
-    let address = crate::resolve(0xb112c);
+    let address = crate::resolve(0xb139c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn() -> () = ::core::mem::transmute(address);
     f()
@@ -15533,7 +15533,7 @@ pub unsafe fn EnsureSRConfig() -> () {
 
 /// Method | PDB Internal | ABI __cdecl | ?Execute@CSREffect@@UEAAJPEBUDXGI_EFFECT_EXECUTE_PARAMS@@@Z
 pub unsafe fn CSREffect_Execute(this: *mut CSREffect, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xb13a0);
+    let address = crate::resolve(0xb1610);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CSREffect, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -15541,7 +15541,7 @@ pub unsafe fn CSREffect_Execute(this: *mut CSREffect, p0: *mut ::core::ffi::c_vo
 
 /// Method | PDB Internal | ABI __cdecl | ?Flush@CSREffect@@UEAAJXZ
 pub unsafe fn CSREffect_Flush(this: *mut CSREffect) -> i32 {
-    let address = crate::resolve(0xb14e0);
+    let address = crate::resolve(0xb1750);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CSREffect) -> i32 = ::core::mem::transmute(address);
     f(this)
@@ -15549,7 +15549,7 @@ pub unsafe fn CSREffect_Flush(this: *mut CSREffect) -> i32 {
 
 /// Accessor | PDB Internal | ABI __cdecl | ?IsPassthrough@CSREffect@@UEAAHXZ
 pub unsafe fn CSREffect_IsPassthrough(this: *mut CSREffect) -> i32 {
-    let address = crate::resolve(0xb1bd0);
+    let address = crate::resolve(0xb1e40);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CSREffect) -> i32 = ::core::mem::transmute(address);
     f(this)
@@ -15557,7 +15557,7 @@ pub unsafe fn CSREffect_IsPassthrough(this: *mut CSREffect) -> i32 {
 
 /// Refcount | PDB Internal | ABI __cdecl | ?Release@CSREffect@@UEAAKXZ
 pub unsafe fn CSREffect_Release(this: *mut CSREffect) -> u32 {
-    let address = crate::resolve(0xb1c10);
+    let address = crate::resolve(0xb1e80);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CSREffect) -> u32 = ::core::mem::transmute(address);
     f(this)
@@ -15565,7 +15565,7 @@ pub unsafe fn CSREffect_Release(this: *mut CSREffect) -> u32 {
 
 /// Method | PDB Internal | ABI __cdecl | ?Reset@CSREffect@@UEAAXXZ
 pub unsafe fn CSREffect_Reset(this: *mut CSREffect) -> () {
-    let address = crate::resolve(0xb1cf0);
+    let address = crate::resolve(0xb1f60);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CSREffect) -> () = ::core::mem::transmute(address);
     f(this)
@@ -15573,7 +15573,7 @@ pub unsafe fn CSREffect_Reset(this: *mut CSREffect) -> () {
 
 /// Accessor | PDB Internal | ABI __cdecl | ?SetPassthrough@CSREffect@@UEAAJH@Z
 pub unsafe fn CSREffect_SetPassthrough(this: *mut CSREffect, p0: i32) -> i32 {
-    let address = crate::resolve(0xb1d00);
+    let address = crate::resolve(0xb1f70);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CSREffect, i32) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -15581,7 +15581,7 @@ pub unsafe fn CSREffect_SetPassthrough(this: *mut CSREffect, p0: i32) -> i32 {
 
 /// Method | PDB Internal | ABI __cdecl | ?UpdateStatusCB@CSREffect@@AEAAJPEAUIDXGIResource@@0@Z
 pub unsafe fn CSREffect_UpdateStatusCB(this: *mut CSREffect, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xb1de0);
+    let address = crate::resolve(0xb2050);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CSREffect, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -15589,7 +15589,7 @@ pub unsafe fn CSREffect_UpdateStatusCB(this: *mut CSREffect, p0: *mut ::core::ff
 
 /// Ctor | PDB Internal | ABI __cdecl | ??0?$merged_data@U_tip_DxgiSrPerfModeTest@DxgiTipTests@@U12@@details@tip2@@QEAA@XZ
 pub unsafe fn tip2_details_merged_data_struct_DxgiTipTests___tip_DxgiSrPerfModeTest__struct_DxgiTipTests___tip_DxgiSrPerfModeTest_merged_data_struct_DxgiTipTests___tip_DxgiSrPerfModeTest__struct_DxgiTipTests___tip_DxgiSrPerfModeTest() -> () {
-    let address = crate::resolve(0xb2b30);
+    let address = crate::resolve(0xb2da0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn() -> () = ::core::mem::transmute(address);
     f()
@@ -15597,7 +15597,7 @@ pub unsafe fn tip2_details_merged_data_struct_DxgiTipTests___tip_DxgiSrPerfModeT
 
 /// Ctor | PDB Internal | ABI __cdecl | ??0CShaderRenderPass@SREffectRenderPassDx12@@QEAA@XZ
 pub unsafe fn SREffectRenderPassDx12_CShaderRenderPass_CShaderRenderPass_2() -> () {
-    let address = crate::resolve(0xb2c08);
+    let address = crate::resolve(0xb2e78);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn() -> () = ::core::mem::transmute(address);
     f()
@@ -15605,7 +15605,7 @@ pub unsafe fn SREffectRenderPassDx12_CShaderRenderPass_CShaderRenderPass_2() -> 
 
 /// Ctor | PDB Internal | ABI __cdecl | ??0CShaderResourceBuilder@SREffectRenderPassDx12@@QEAA@XZ
 pub unsafe fn SREffectRenderPassDx12_CShaderResourceBuilder_CShaderResourceBuilder() -> () {
-    let address = crate::resolve(0xb2ca4);
+    let address = crate::resolve(0xb2f14);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn() -> () = ::core::mem::transmute(address);
     f()
@@ -15613,7 +15613,7 @@ pub unsafe fn SREffectRenderPassDx12_CShaderResourceBuilder_CShaderResourceBuild
 
 /// Dtor | PDB Internal | ABI __cdecl | ??1?$merged_data@U_tip_DxgiSrPerfModeTest@DxgiTipTests@@U12@@details@tip2@@QEAA@XZ
 pub unsafe fn tip2_details_merged_data_struct_DxgiTipTests___tip_DxgiSrPerfModeTest__struct_DxgiTipTests___tip_DxgiSrPerfModeTest_merged_data_struct_DxgiTipTests___tip_DxgiSrPerfModeTest__struct_DxgiTipTests___tip_DxgiSrPerfModeTest_2(this: *mut tip2_details_merged_data_struct_DxgiTipTests___tip_DxgiSrPerfModeTest__struct_DxgiTipTests___tip_DxgiSrPerfModeTest) -> () {
-    let address = crate::resolve(0xb2e50);
+    let address = crate::resolve(0xb30c0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut tip2_details_merged_data_struct_DxgiTipTests___tip_DxgiSrPerfModeTest__struct_DxgiTipTests___tip_DxgiSrPerfModeTest) -> () = ::core::mem::transmute(address);
     f(this)
@@ -15621,7 +15621,7 @@ pub unsafe fn tip2_details_merged_data_struct_DxgiTipTests___tip_DxgiSrPerfModeT
 
 /// Dtor | PDB Internal | ABI __cdecl | ??1?$test_data_control@V?$merged_data@U_tip_DxgiSrPerfModeTest@DxgiTipTests@@U12@@details@tip2@@@tip2@@QEAA@XZ
 pub unsafe fn tip2_test_data_control_class_tip2__details__merged_data_struct_DxgiTipTests___tip_DxgiSrPerfModeTest__struct_DxgiTipTests___tip_DxgiSrPerfModeTest_test_data_control_class_tip2__details__merged_data_struct_DxgiTipTests___tip_DxgiSrPerfModeTest__struct_DxgiTipTests___tip_DxgiSrPerfModeTest(this: *mut tip2_test_data_control_class_tip2__details__merged_data_struct_DxgiTipTests___tip_DxgiSrPerfModeTest__struct_DxgiTipTests___tip_DxgiSrPerfModeTest) -> () {
-    let address = crate::resolve(0xb2ea4);
+    let address = crate::resolve(0xb3114);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut tip2_test_data_control_class_tip2__details__merged_data_struct_DxgiTipTests___tip_DxgiSrPerfModeTest__struct_DxgiTipTests___tip_DxgiSrPerfModeTest) -> () = ::core::mem::transmute(address);
     f(this)
@@ -15629,7 +15629,7 @@ pub unsafe fn tip2_test_data_control_class_tip2__details__merged_data_struct_Dxg
 
 /// Dtor | PDB Internal | ABI __cdecl | ??1?$tip_test@V?$merged_data@U_tip_DxgiSrPerfModeTest@DxgiTipTests@@U12@@details@tip2@@@tip2@@QEAA@XZ
 pub unsafe fn tip2_tip_test_class_tip2__details__merged_data_struct_DxgiTipTests___tip_DxgiSrPerfModeTest__struct_DxgiTipTests___tip_DxgiSrPerfModeTest_tip_test_class_tip2__details__merged_data_struct_DxgiTipTests___tip_DxgiSrPerfModeTest__struct_DxgiTipTests___tip_DxgiSrPerfModeTest(this: *mut tip2_tip_test_class_tip2__details__merged_data_struct_DxgiTipTests___tip_DxgiSrPerfModeTest__struct_DxgiTipTests___tip_DxgiSrPerfModeTest) -> () {
-    let address = crate::resolve(0xb2edc);
+    let address = crate::resolve(0xb314c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut tip2_tip_test_class_tip2__details__merged_data_struct_DxgiTipTests___tip_DxgiSrPerfModeTest__struct_DxgiTipTests___tip_DxgiSrPerfModeTest) -> () = ::core::mem::transmute(address);
     f(this)
@@ -15637,7 +15637,7 @@ pub unsafe fn tip2_tip_test_class_tip2__details__merged_data_struct_DxgiTipTests
 
 /// Dtor | PDB Internal | ABI __cdecl | ??1CGrfxPipelineState@SREffectRenderPassDx12@@QEAA@XZ
 pub unsafe fn SREffectRenderPassDx12_CGrfxPipelineState_CGrfxPipelineState(this: *mut SREffectRenderPassDx12_CGrfxPipelineState) -> () {
-    let address = crate::resolve(0xb2f28);
+    let address = crate::resolve(0xb3198);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut SREffectRenderPassDx12_CGrfxPipelineState) -> () = ::core::mem::transmute(address);
     f(this)
@@ -15645,7 +15645,7 @@ pub unsafe fn SREffectRenderPassDx12_CGrfxPipelineState_CGrfxPipelineState(this:
 
 /// Dtor | PDB Internal | ABI __cdecl | ??1CShaderResourceBuilder@SREffectRenderPassDx12@@QEAA@XZ
 pub unsafe fn SREffectRenderPassDx12_CShaderResourceBuilder_CShaderResourceBuilder_2(this: *mut SREffectRenderPassDx12_CShaderResourceBuilder) -> () {
-    let address = crate::resolve(0xb2fa0);
+    let address = crate::resolve(0xb3210);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut SREffectRenderPassDx12_CShaderResourceBuilder) -> () = ::core::mem::transmute(address);
     f(this)
@@ -15653,7 +15653,7 @@ pub unsafe fn SREffectRenderPassDx12_CShaderResourceBuilder_CShaderResourceBuild
 
 /// Method | PDB Internal | ABI __cdecl | ?Cleanup@CSREffectDx12@@UEAAX_N@Z
 pub unsafe fn CSREffectDx12_Cleanup(this: *mut CSREffectDx12, p0: bool) -> () {
-    let address = crate::resolve(0xb3ee0);
+    let address = crate::resolve(0xb4150);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CSREffectDx12, bool) -> () = ::core::mem::transmute(address);
     f(this, p0)
@@ -15661,7 +15661,7 @@ pub unsafe fn CSREffectDx12_Cleanup(this: *mut CSREffectDx12, p0: bool) -> () {
 
 /// Method | PDB Internal | ABI __cdecl | ?Cleanup@CShaderRenderPass@SREffectRenderPassDx12@@QEAAX_N@Z
 pub unsafe fn SREffectRenderPassDx12_CShaderRenderPass_Cleanup(this: *mut SREffectRenderPassDx12_CShaderRenderPass, p0: bool) -> () {
-    let address = crate::resolve(0xb4038);
+    let address = crate::resolve(0xb42a8);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut SREffectRenderPassDx12_CShaderRenderPass, bool) -> () = ::core::mem::transmute(address);
     f(this, p0)
@@ -15669,7 +15669,7 @@ pub unsafe fn SREffectRenderPassDx12_CShaderRenderPass_Cleanup(this: *mut SREffe
 
 /// Method | PDB Internal | ABI __cdecl | ?Cleanup@CShaderResourceBuilder@SREffectRenderPassDx12@@QEAAX_N@Z
 pub unsafe fn SREffectRenderPassDx12_CShaderResourceBuilder_Cleanup(this: *mut SREffectRenderPassDx12_CShaderResourceBuilder, p0: bool) -> () {
-    let address = crate::resolve(0xb4108);
+    let address = crate::resolve(0xb4378);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut SREffectRenderPassDx12_CShaderResourceBuilder, bool) -> () = ::core::mem::transmute(address);
     f(this, p0)
@@ -15677,7 +15677,7 @@ pub unsafe fn SREffectRenderPassDx12_CShaderResourceBuilder_Cleanup(this: *mut S
 
 /// Method | PDB Internal | ABI __cdecl | ?Cleanup@WaitableFence@SREffectRenderPassDx12@@QEAAX_N@Z
 pub unsafe fn SREffectRenderPassDx12_WaitableFence_Cleanup(this: *mut SREffectRenderPassDx12_WaitableFence, p0: bool) -> () {
-    let address = crate::resolve(0xb4284);
+    let address = crate::resolve(0xb44f4);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut SREffectRenderPassDx12_WaitableFence, bool) -> () = ::core::mem::transmute(address);
     f(this, p0)
@@ -15685,7 +15685,7 @@ pub unsafe fn SREffectRenderPassDx12_WaitableFence_Cleanup(this: *mut SREffectRe
 
 /// CFunc | PDB Internal | ABI __cdecl | ?CopyResourceHelper@@YAXPEAUID3D12GraphicsCommandList@@PEAUID3D12Resource@@1PEBUtagRECT@@II@Z
 pub unsafe fn CopyResourceHelper(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void, p4: u32, p5: u32) -> () {
-    let address = crate::resolve(0xb42cc);
+    let address = crate::resolve(0xb453c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32, u32) -> () = ::core::mem::transmute(address);
     f(p0, p1, p2, p3, p4, p5)
@@ -15693,7 +15693,7 @@ pub unsafe fn CopyResourceHelper(p0: *mut ::core::ffi::c_void, p1: *mut ::core::
 
 /// Method | PDB Internal | ABI __cdecl | ?CreateCBSRDescriptor@CShaderRenderPass@SREffectRenderPassDx12@@AEAAJXZ
 pub unsafe fn SREffectRenderPassDx12_CShaderRenderPass_CreateCBSRDescriptor(this: *mut SREffectRenderPassDx12_CShaderRenderPass) -> i32 {
-    let address = crate::resolve(0xb43e0);
+    let address = crate::resolve(0xb4650);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut SREffectRenderPassDx12_CShaderRenderPass) -> i32 = ::core::mem::transmute(address);
     f(this)
@@ -15701,7 +15701,7 @@ pub unsafe fn SREffectRenderPassDx12_CShaderRenderPass_CreateCBSRDescriptor(this
 
 /// Method | PDB Internal | ABI __cdecl | ?CreateOverlayResource@CShaderResourceBuilder@SREffectRenderPassDx12@@AEAAJXZ
 pub unsafe fn SREffectRenderPassDx12_CShaderResourceBuilder_CreateOverlayResource(this: *mut SREffectRenderPassDx12_CShaderResourceBuilder) -> i32 {
-    let address = crate::resolve(0xb45b0);
+    let address = crate::resolve(0xb4820);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut SREffectRenderPassDx12_CShaderResourceBuilder) -> i32 = ::core::mem::transmute(address);
     f(this)
@@ -15709,7 +15709,7 @@ pub unsafe fn SREffectRenderPassDx12_CShaderResourceBuilder_CreateOverlayResourc
 
 /// Method | PDB Internal | ABI __cdecl | ?CreateRenderTargetDescriptor@CShaderRenderPass@SREffectRenderPassDx12@@AEAAJXZ
 pub unsafe fn SREffectRenderPassDx12_CShaderRenderPass_CreateRenderTargetDescriptor(this: *mut SREffectRenderPassDx12_CShaderRenderPass) -> i32 {
-    let address = crate::resolve(0xb47cc);
+    let address = crate::resolve(0xb4a3c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut SREffectRenderPassDx12_CShaderRenderPass) -> i32 = ::core::mem::transmute(address);
     f(this)
@@ -15717,7 +15717,7 @@ pub unsafe fn SREffectRenderPassDx12_CShaderRenderPass_CreateRenderTargetDescrip
 
 /// Method | PDB Internal | ABI __cdecl | ?CreateResources@CShaderResourceBuilder@SREffectRenderPassDx12@@AEAAJI@Z
 pub unsafe fn SREffectRenderPassDx12_CShaderResourceBuilder_CreateResources(this: *mut SREffectRenderPassDx12_CShaderResourceBuilder, p0: u32) -> i32 {
-    let address = crate::resolve(0xb48f8);
+    let address = crate::resolve(0xb4b68);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut SREffectRenderPassDx12_CShaderResourceBuilder, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -15725,7 +15725,7 @@ pub unsafe fn SREffectRenderPassDx12_CShaderResourceBuilder_CreateResources(this
 
 /// CFunc | PDB Internal | ABI __cdecl | ?DeviceSupportsCrossAdapterRT@@YA_NPEAUID3D12Device@@@Z
 pub unsafe fn DeviceSupportsCrossAdapterRT(p0: *mut ::core::ffi::c_void) -> bool {
-    let address = crate::resolve(0xb4c4c);
+    let address = crate::resolve(0xb4ebc);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void) -> bool = ::core::mem::transmute(address);
     f(p0)
@@ -15733,7 +15733,7 @@ pub unsafe fn DeviceSupportsCrossAdapterRT(p0: *mut ::core::ffi::c_void) -> bool
 
 /// Method | PDB Internal | ABI __cdecl | ?EnsureRenderResourceForNode@CShaderRenderPass@SREffectRenderPassDx12@@AEAAJPEAUID3D12CommandQueue@@PEAPEAUID3D12GraphicsCommandList@@PEAPEAUID3D12DescriptorHeap@@2@Z
 pub unsafe fn SREffectRenderPassDx12_CShaderRenderPass_EnsureRenderResourceForNode(this: *mut SREffectRenderPassDx12_CShaderRenderPass, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xb4cc4);
+    let address = crate::resolve(0xb4f34);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut SREffectRenderPassDx12_CShaderRenderPass, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3)
@@ -15741,7 +15741,7 @@ pub unsafe fn SREffectRenderPassDx12_CShaderRenderPass_EnsureRenderResourceForNo
 
 /// Method | PDB Internal | ABI __cdecl | ?Execute@CSREffectDx12@@UEAAJPEBUDXGI_EFFECT_EXECUTE_PARAMS@@@Z
 pub unsafe fn CSREffectDx12_Execute(this: *mut CSREffectDx12, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xb4e20);
+    let address = crate::resolve(0xb5090);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CSREffectDx12, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -15749,7 +15749,7 @@ pub unsafe fn CSREffectDx12_Execute(this: *mut CSREffectDx12, p0: *mut ::core::f
 
 /// Method | PDB Internal | ABI __cdecl | ?Execute@CShaderRenderPass@SREffectRenderPassDx12@@QEAAJPEBUDXGI_EFFECT_EXECUTE_PARAMS@@I@Z
 pub unsafe fn SREffectRenderPassDx12_CShaderRenderPass_Execute(this: *mut SREffectRenderPassDx12_CShaderRenderPass, p0: *mut ::core::ffi::c_void, p1: u32) -> i32 {
-    let address = crate::resolve(0xb4e8c);
+    let address = crate::resolve(0xb50fc);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut SREffectRenderPassDx12_CShaderRenderPass, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -15757,7 +15757,7 @@ pub unsafe fn SREffectRenderPassDx12_CShaderRenderPass_Execute(this: *mut SREffe
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetAspectRatioCorrectDimensions@@YAXAEBI000PEAUtagRECT@@@Z
 pub unsafe fn GetAspectRatioCorrectDimensions(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void, p4: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0xb6c0c);
+    let address = crate::resolve(0xb6e7c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(p0, p1, p2, p3, p4)
@@ -15765,7 +15765,7 @@ pub unsafe fn GetAspectRatioCorrectDimensions(p0: *mut ::core::ffi::c_void, p1: 
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetCurrentOverlay@CShaderRenderPass@SREffectRenderPassDx12@@AEAAPEBUDDSData@@XZ
 pub unsafe fn SREffectRenderPassDx12_CShaderRenderPass_GetCurrentOverlay(this: *mut SREffectRenderPassDx12_CShaderRenderPass) -> *mut ::core::ffi::c_void {
-    let address = crate::resolve(0xb6c90);
+    let address = crate::resolve(0xb6f00);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut SREffectRenderPassDx12_CShaderRenderPass) -> *mut ::core::ffi::c_void = ::core::mem::transmute(address);
     f(this)
@@ -15773,7 +15773,7 @@ pub unsafe fn SREffectRenderPassDx12_CShaderRenderPass_GetCurrentOverlay(this: *
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetDSRDeviceFactory@@YAJPEAPEAUID3D12DSRDeviceFactory@@@Z
 pub unsafe fn GetDSRDeviceFactory(p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xb7024);
+    let address = crate::resolve(0xb7294);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0)
@@ -15781,7 +15781,7 @@ pub unsafe fn GetDSRDeviceFactory(p0: *mut ::core::ffi::c_void) -> i32 {
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetExtOutputData@CSREffectDx12@@AEAAJAEBUDXGI_EFFECT_DATA_UPSCALER_IN@@AEAUDXGI_EFFECT_DATA_UPSCALER_OUT@@@Z
 pub unsafe fn CSREffectDx12_GetExtOutputData(this: *mut CSREffectDx12, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xb7318);
+    let address = crate::resolve(0xb7588);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CSREffectDx12, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -15789,7 +15789,7 @@ pub unsafe fn CSREffectDx12_GetExtOutputData(this: *mut CSREffectDx12, p0: *mut 
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetInputResNoRef@CShaderResourceBuilder@SREffectRenderPassDx12@@QEAAJIIPEAPEAUID3D12Resource@@@Z
 pub unsafe fn SREffectRenderPassDx12_CShaderResourceBuilder_GetInputResNoRef(this: *mut SREffectRenderPassDx12_CShaderResourceBuilder, p0: u32, p1: u32, p2: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xb7804);
+    let address = crate::resolve(0xb7a74);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut SREffectRenderPassDx12_CShaderResourceBuilder, u32, u32, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -15797,7 +15797,7 @@ pub unsafe fn SREffectRenderPassDx12_CShaderResourceBuilder_GetInputResNoRef(thi
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetOutputResNoRef@CShaderResourceBuilder@SREffectRenderPassDx12@@QEAAJIIPEAPEAUID3D12Resource@@@Z
 pub unsafe fn SREffectRenderPassDx12_CShaderResourceBuilder_GetOutputResNoRef(this: *mut SREffectRenderPassDx12_CShaderResourceBuilder, p0: u32, p1: u32, p2: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xb7864);
+    let address = crate::resolve(0xb7ad4);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut SREffectRenderPassDx12_CShaderResourceBuilder, u32, u32, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -15805,7 +15805,7 @@ pub unsafe fn SREffectRenderPassDx12_CShaderResourceBuilder_GetOutputResNoRef(th
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetOverlayResNoRef@CShaderResourceBuilder@SREffectRenderPassDx12@@QEAAJPEBUDDSData@@PEAUID3D12GraphicsCommandList@@PEAPEAUID3D12Resource@@@Z
 pub unsafe fn SREffectRenderPassDx12_CShaderResourceBuilder_GetOverlayResNoRef(this: *mut SREffectRenderPassDx12_CShaderResourceBuilder, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xb78c4);
+    let address = crate::resolve(0xb7b34);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut SREffectRenderPassDx12_CShaderResourceBuilder, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -15813,7 +15813,7 @@ pub unsafe fn SREffectRenderPassDx12_CShaderResourceBuilder_GetOverlayResNoRef(t
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetSrcFormatIntNoRef@CShaderResourceBuilder@SREffectRenderPassDx12@@QEAAJIIPEAPEAUID3D12Resource@@@Z
 pub unsafe fn SREffectRenderPassDx12_CShaderResourceBuilder_GetSrcFormatIntNoRef(this: *mut SREffectRenderPassDx12_CShaderResourceBuilder, p0: u32, p1: u32, p2: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xb80b8);
+    let address = crate::resolve(0xb8328);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut SREffectRenderPassDx12_CShaderResourceBuilder, u32, u32, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -15821,7 +15821,7 @@ pub unsafe fn SREffectRenderPassDx12_CShaderResourceBuilder_GetSrcFormatIntNoRef
 
 /// Method | PDB Internal | ABI __cdecl | ?Initialize@CSREffectDx12@@UEAAJAEBUDXGI_EFFECT_DATA_COMMON_IN@@AEAUDXGI_EFFECT_DATA_COMMON_OUT@@@Z
 pub unsafe fn CSREffectDx12_Initialize(this: *mut CSREffectDx12, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xb85e0);
+    let address = crate::resolve(0xb8850);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CSREffectDx12, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -15829,7 +15829,7 @@ pub unsafe fn CSREffectDx12_Initialize(this: *mut CSREffectDx12, p0: *mut ::core
 
 /// Method | PDB Internal | ABI __cdecl | ?Initialize@CSREffectDx12@@UEAAJAEBUDXGI_EFFECT_DATA_UPSCALER_IN@@AEAUDXGI_EFFECT_DATA_UPSCALER_OUT@@@Z
 pub unsafe fn CSREffectDx12_Initialize_2(this: *mut CSREffectDx12, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xb8700);
+    let address = crate::resolve(0xb8970);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CSREffectDx12, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -15837,7 +15837,7 @@ pub unsafe fn CSREffectDx12_Initialize_2(this: *mut CSREffectDx12, p0: *mut ::co
 
 /// Method | PDB Internal | ABI __cdecl | ?Initialize@WaitableFence@SREffectRenderPassDx12@@QEAAJPEAUID3D12Device4@@@Z
 pub unsafe fn SREffectRenderPassDx12_WaitableFence_Initialize(this: *mut SREffectRenderPassDx12_WaitableFence, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xb956c);
+    let address = crate::resolve(0xb97dc);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut SREffectRenderPassDx12_WaitableFence, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -15845,7 +15845,7 @@ pub unsafe fn SREffectRenderPassDx12_WaitableFence_Initialize(this: *mut SREffec
 
 /// Method | PDB Internal | ABI __cdecl | ?InitializeCommon@CSREffectDx12@@AEAAJXZ
 pub unsafe fn CSREffectDx12_InitializeCommon(this: *mut CSREffectDx12) -> i32 {
-    let address = crate::resolve(0xb9614);
+    let address = crate::resolve(0xb9884);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CSREffectDx12) -> i32 = ::core::mem::transmute(address);
     f(this)
@@ -15853,7 +15853,7 @@ pub unsafe fn CSREffectDx12_InitializeCommon(this: *mut CSREffectDx12) -> i32 {
 
 /// Method | PDB Internal | ABI __cdecl | ?InitializeSREngine@CSREffectDx12@@AEAAJAEBUDXGI_EFFECT_DATA_UPSCALER_IN@@AEAUDXGI_EFFECT_DATA_UPSCALER_OUT@@PEAPEAUIDSRSuperResEngine@@PEAPEAUIDSRSuperResUpscaler@@@Z
 pub unsafe fn CSREffectDx12_InitializeSREngine(this: *mut CSREffectDx12, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xb9874);
+    let address = crate::resolve(0xb9ae4);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CSREffectDx12, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3)
@@ -15861,7 +15861,7 @@ pub unsafe fn CSREffectDx12_InitializeSREngine(this: *mut CSREffectDx12, p0: *mu
 
 /// Accessor | PDB Internal | ABI __cdecl | ?IsFallbackSR@CSREffectDx12@@UEBA_NXZ
 pub unsafe fn CSREffectDx12_IsFallbackSR(this: *const CSREffectDx12) -> bool {
-    let address = crate::resolve(0xb9c80);
+    let address = crate::resolve(0xb9ef0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*const CSREffectDx12) -> bool = ::core::mem::transmute(address);
     f(this)
@@ -15869,7 +15869,7 @@ pub unsafe fn CSREffectDx12_IsFallbackSR(this: *const CSREffectDx12) -> bool {
 
 /// Accessor | PDB Internal | ABI __cdecl | ?IsPassthrough@CSREffectDx12@@UEBA_NXZ
 pub unsafe fn CSREffectDx12_IsPassthrough(this: *const CSREffectDx12) -> bool {
-    let address = crate::resolve(0xb9c90);
+    let address = crate::resolve(0xb9f00);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*const CSREffectDx12) -> bool = ::core::mem::transmute(address);
     f(this)
@@ -15877,7 +15877,7 @@ pub unsafe fn CSREffectDx12_IsPassthrough(this: *const CSREffectDx12) -> bool {
 
 /// CFunc | PDB Internal | ABI __cdecl | ?RectCoversBox@@YA_NAEBUtagRECT@@HHH@Z
 pub unsafe fn RectCoversBox(p0: *mut ::core::ffi::c_void, p1: i32, p2: i32, p3: i32) -> bool {
-    let address = crate::resolve(0xba324);
+    let address = crate::resolve(0xba594);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, i32, i32, i32) -> bool = ::core::mem::transmute(address);
     f(p0, p1, p2, p3)
@@ -15885,7 +15885,7 @@ pub unsafe fn RectCoversBox(p0: *mut ::core::ffi::c_void, p1: i32, p2: i32, p3: 
 
 /// Refcount | PDB Internal | ABI __cdecl | ?Release@?$merged_data@U_tip_DxgiSrPerfModeTest@DxgiTipTests@@U12@@details@tip2@@AEAAKXZ
 pub unsafe fn tip2_details_merged_data_struct_DxgiTipTests___tip_DxgiSrPerfModeTest__struct_DxgiTipTests___tip_DxgiSrPerfModeTest_Release(this: *mut tip2_details_merged_data_struct_DxgiTipTests___tip_DxgiSrPerfModeTest__struct_DxgiTipTests___tip_DxgiSrPerfModeTest) -> u32 {
-    let address = crate::resolve(0xba364);
+    let address = crate::resolve(0xba5d4);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut tip2_details_merged_data_struct_DxgiTipTests___tip_DxgiSrPerfModeTest__struct_DxgiTipTests___tip_DxgiSrPerfModeTest) -> u32 = ::core::mem::transmute(address);
     f(this)
@@ -15893,7 +15893,7 @@ pub unsafe fn tip2_details_merged_data_struct_DxgiTipTests___tip_DxgiSrPerfModeT
 
 /// Accessor | PDB Internal | ABI __cdecl | ?SetPassthrough@CSREffectDx12@@UEAAJH@Z
 pub unsafe fn CSREffectDx12_SetPassthrough(this: *mut CSREffectDx12, p0: i32) -> i32 {
-    let address = crate::resolve(0xba430);
+    let address = crate::resolve(0xba6a0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CSREffectDx12, i32) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -15901,7 +15901,7 @@ pub unsafe fn CSREffectDx12_SetPassthrough(this: *mut CSREffectDx12, p0: i32) ->
 
 /// Method | PDB Internal | ABI __cdecl | ?SignalFence@WaitableFence@SREffectRenderPassDx12@@QEAAJPEAUID3D12CommandQueue@@@Z
 pub unsafe fn SREffectRenderPassDx12_WaitableFence_SignalFence(this: *mut SREffectRenderPassDx12_WaitableFence, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xba4b0);
+    let address = crate::resolve(0xba720);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut SREffectRenderPassDx12_WaitableFence, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -15909,7 +15909,7 @@ pub unsafe fn SREffectRenderPassDx12_WaitableFence_SignalFence(this: *mut SREffe
 
 /// Method | PDB Internal | ABI __cdecl | ?UpdateConstantBuffer@CSREffectDx12@@UEAAJPEBUSRConstantBuffer@@@Z
 pub unsafe fn CSREffectDx12_UpdateConstantBuffer(this: *mut CSREffectDx12, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xba510);
+    let address = crate::resolve(0xba780);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CSREffectDx12, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -15917,7 +15917,7 @@ pub unsafe fn CSREffectDx12_UpdateConstantBuffer(this: *mut CSREffectDx12, p0: *
 
 /// Method | PDB Internal | ABI __cdecl | ?UpdateShaderResource@CShaderResourceBuilder@SREffectRenderPassDx12@@QEAAXPEBUSRConstantBuffer@@@Z
 pub unsafe fn SREffectRenderPassDx12_CShaderResourceBuilder_UpdateShaderResource(this: *mut SREffectRenderPassDx12_CShaderResourceBuilder, p0: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0xba5c4);
+    let address = crate::resolve(0xba834);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut SREffectRenderPassDx12_CShaderResourceBuilder, *mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(this, p0)
@@ -15925,7 +15925,7 @@ pub unsafe fn SREffectRenderPassDx12_CShaderResourceBuilder_UpdateShaderResource
 
 /// Method | PDB Internal | ABI __cdecl | ?WaitForAll@CSREffectDx12@@UEAAJXZ
 pub unsafe fn CSREffectDx12_WaitForAll(this: *mut CSREffectDx12) -> i32 {
-    let address = crate::resolve(0xba8a0);
+    let address = crate::resolve(0xbab10);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CSREffectDx12) -> i32 = ::core::mem::transmute(address);
     f(this)
@@ -15933,7 +15933,7 @@ pub unsafe fn CSREffectDx12_WaitForAll(this: *mut CSREffectDx12) -> i32 {
 
 /// Method | PDB Internal | ABI __cdecl | ?WaitOnCPU@WaitableFence@SREffectRenderPassDx12@@QEAAJAEB_K@Z
 pub unsafe fn SREffectRenderPassDx12_WaitableFence_WaitOnCPU(this: *mut SREffectRenderPassDx12_WaitableFence, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xba95c);
+    let address = crate::resolve(0xbabcc);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut SREffectRenderPassDx12_WaitableFence, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -15941,7 +15941,7 @@ pub unsafe fn SREffectRenderPassDx12_WaitableFence_WaitOnCPU(this: *mut SREffect
 
 /// Method | PDB Internal | ABI __cdecl | ?WaitOnCPU@WaitableFence@SREffectRenderPassDx12@@QEAAJXZ
 pub unsafe fn SREffectRenderPassDx12_WaitableFence_WaitOnCPU_2(this: *mut SREffectRenderPassDx12_WaitableFence) -> i32 {
-    let address = crate::resolve(0xba9f8);
+    let address = crate::resolve(0xbac68);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut SREffectRenderPassDx12_WaitableFence) -> i32 = ::core::mem::transmute(address);
     f(this)
@@ -15949,7 +15949,7 @@ pub unsafe fn SREffectRenderPassDx12_WaitableFence_WaitOnCPU_2(this: *mut SREffe
 
 /// Method | PDB Internal | ABI __cdecl | ?WaitOnGPU@WaitableFence@SREffectRenderPassDx12@@QEAAJPEAUID3D12CommandQueue@@@Z
 pub unsafe fn SREffectRenderPassDx12_WaitableFence_WaitOnGPU(this: *mut SREffectRenderPassDx12_WaitableFence, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xbaa08);
+    let address = crate::resolve(0xbac78);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut SREffectRenderPassDx12_WaitableFence, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -15957,7 +15957,7 @@ pub unsafe fn SREffectRenderPassDx12_WaitableFence_WaitOnGPU(this: *mut SREffect
 
 /// CFunc | PDB Internal | ABI __cdecl | ?WriteResourceToDisk@@YAJPEAUID3D12Resource@@IIPEBG@Z
 pub unsafe fn WriteResourceToDisk(p0: *mut ::core::ffi::c_void, p1: u32, p2: u32, p3: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xbaa60);
+    let address = crate::resolve(0xbacd0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, u32, u32, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3)
@@ -15965,7 +15965,7 @@ pub unsafe fn WriteResourceToDisk(p0: *mut ::core::ffi::c_void, p1: u32, p2: u32
 
 /// Method | PDB Internal | ABI __cdecl | ?complete@?$tip_test@V?$merged_data@U_tip_DxgiSrPerfModeTest@DxgiTipTests@@U12@@details@tip2@@@tip2@@QEAAXXZ
 pub unsafe fn tip2_tip_test_class_tip2__details__merged_data_struct_DxgiTipTests___tip_DxgiSrPerfModeTest__struct_DxgiTipTests___tip_DxgiSrPerfModeTest_complete(this: *mut tip2_tip_test_class_tip2__details__merged_data_struct_DxgiTipTests___tip_DxgiSrPerfModeTest__struct_DxgiTipTests___tip_DxgiSrPerfModeTest) -> () {
-    let address = crate::resolve(0xbb288);
+    let address = crate::resolve(0xbb4f8);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut tip2_tip_test_class_tip2__details__merged_data_struct_DxgiTipTests___tip_DxgiSrPerfModeTest__struct_DxgiTipTests___tip_DxgiSrPerfModeTest) -> () = ::core::mem::transmute(address);
     f(this)
@@ -15973,7 +15973,7 @@ pub unsafe fn tip2_tip_test_class_tip2__details__merged_data_struct_DxgiTipTests
 
 /// Method | PDB Internal | ABI __cdecl | ?evaluate@?$merged_data@U_tip_DxgiSrPerfModeTest@DxgiTipTests@@U12@@details@tip2@@EEAAXXZ
 pub unsafe fn tip2_details_merged_data_struct_DxgiTipTests___tip_DxgiSrPerfModeTest__struct_DxgiTipTests___tip_DxgiSrPerfModeTest_evaluate(this: *mut tip2_details_merged_data_struct_DxgiTipTests___tip_DxgiSrPerfModeTest__struct_DxgiTipTests___tip_DxgiSrPerfModeTest) -> () {
-    let address = crate::resolve(0xbb330);
+    let address = crate::resolve(0xbb5a0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut tip2_details_merged_data_struct_DxgiTipTests___tip_DxgiSrPerfModeTest__struct_DxgiTipTests___tip_DxgiSrPerfModeTest) -> () = ::core::mem::transmute(address);
     f(this)
@@ -15981,7 +15981,7 @@ pub unsafe fn tip2_details_merged_data_struct_DxgiTipTests___tip_DxgiSrPerfModeT
 
 /// Method | PDB Internal | ABI __cdecl | ?evaluate@_tip_DxgiSrPerfModeTest@DxgiTipTests@@QEAAXXZ
 pub unsafe fn DxgiTipTests__tip_DxgiSrPerfModeTest_evaluate(this: *mut DxgiTipTests__tip_DxgiSrPerfModeTest) -> () {
-    let address = crate::resolve(0xbb344);
+    let address = crate::resolve(0xbb5b4);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut DxgiTipTests__tip_DxgiSrPerfModeTest) -> () = ::core::mem::transmute(address);
     f(this)

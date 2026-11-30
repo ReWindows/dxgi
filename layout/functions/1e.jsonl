@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":664000,"/size":164,"@id":"??$_Find_lower_bound@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@?$_Tree@V?$_Tmap_traits@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V?$vector@KV?$allocator@K@std@@@2@U?$less@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@V?$allocator@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V?$vector@KV?$allocator@K@std@@@2@@std@@@2@$0A@@std@@@std@@IEBA?AU?$_Tree_find_result@PEAU?$_Tree_node@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V?$vector@KV?$allocator@K@std@@@2@@std@@PEAX@std@@@1@AEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":15876,"/size":56,"@id":"??$_Free_non_head@V?$allocator@U?$_List_node@UNotificationRecord@NotificationRegistry@@PEAX@std@@@std@@@?$_List_node@UNotificationRecord@NotificationRegistry@@PEAX@std@@SAXAEAV?$allocator@U?$_List_node@UNotificationRecord@NotificationRegistry@@PEAX@std@@@1@PEAU01@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":361908,"/size":28,"@id":"??1ProxyWindow@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":706832,"/size":52,"@id":"??_E?$_Ref_count_obj2@VCShaderResourceBuilderDx12@RenderPassDx12@@@std@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":707456,"/size":52,"@id":"??_E?$_Ref_count_obj2@VCShaderResourceBuilderDx12@RenderPassDx12@@@std@@UEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":131528,"/size":124,"@id":"?CreateInstance@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@SAXAEBUTConstructorArgs@CDXGISwapChain@@PEAUILockOwner@@PEAX2AEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":588160,"/size":32,"@id":"?GetPrivateData@CDXGISwapChain@@WIA@EAAJAEBU_GUID@@PEAIPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":619224,"/size":144,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGIEnableFullScreenInRemoteSession@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
@@ -13,8 +13,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":556908,"/size":32,"@id":"?_Throw_tree_length_error@std@@YAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":328392,"/size":60,"@id":"?find@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEBA_KQEBD_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":564148,"/size":236,"@id":"?resume_apartment@impl@winrt@@YA@AEBUresume_apartment_context@12@U?$coroutine_handle@X@experimental@std@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":823560,"/size":22,"@id":"SdbInitDatabaseEx$filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":824184,"/size":22,"@id":"SdbInitDatabaseEx$filt$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":437148,"/size":64,"@id":"_onexit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":820344,"/size":12,"@id":"`<lambda_90af1088b8d25291c5793fec8f4e12c6>::operator()'::`1'::dtor$5"}
-{"/cfg_edges":[],"/instructions":[],"/rva":821127,"/size":12,"@id":"`WrapProcessHandle'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":820968,"/size":12,"@id":"`<lambda_90af1088b8d25291c5793fec8f4e12c6>::operator()'::`1'::dtor$5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":821751,"/size":12,"@id":"`WrapProcessHandle'::`1'::dtor$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":236852,"/size":388,"@id":"wil_details_FeatureReporting_RecordUsageInCache"}

@@ -11,27 +11,27 @@
 {"/rva":419772,"/size":0,"/vaddr":6442870716,"@id":"?InternalRelease@?$ComPtr@UICompositorInterop@Composition@UI@Windows@@@WRL@Microsoft@@IEAAKXZ"}
 {"/rva":419772,"/size":0,"/vaddr":6442870716,"@id":"?InternalRelease@?$ComPtr@UIInspectable@@@WRL@Microsoft@@IEAAKXZ"}
 {"/rva":373680,"/size":0,"/vaddr":6442824624,"@id":"?UCDestroy@CPublicUseCountWatcher@@UEAAXXZ"}
-{"/rva":763152,"/size":180,"/vaddr":6443214096,"@id":"?UpdateConstantBuffer@CSREffectDx12@@UEAAJPEBUSRConstantBuffer@@@Z"}
+{"/rva":763776,"/size":180,"/vaddr":6443214720,"@id":"?UpdateConstantBuffer@CSREffectDx12@@UEAAJPEBUSRConstantBuffer@@@Z"}
 {"/rva":473168,"/size":0,"/vaddr":6442924112,"@id":"?__clone@?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEBAXPEAV?$__base@$$A6A_NPEAX_K01I@Z@23@@Z"}
 {"/rva":1095792,"/size":0,"/vaddr":6443546736,"@id":"?g_pProcessLocalData@details_abi@wil@@3PEAV?$ProcessLocalStorage@UProcessLocalData@details_abi@wil@@@12@EA"}
-{"/rva":776436,"/size":216,"/vaddr":6443227380,"@id":"AslRegWildcardFindFirst"}
-{"/rva":785708,"/size":612,"/vaddr":6443236652,"@id":"AslpFileGetChecksumAttributes"}
-{"/rva":789656,"/size":412,"/vaddr":6443240600,"@id":"AslpFileGetImageCodeSectionHeader"}
+{"/rva":777060,"/size":216,"/vaddr":6443228004,"@id":"AslRegWildcardFindFirst"}
+{"/rva":786332,"/size":612,"/vaddr":6443237276,"@id":"AslpFileGetChecksumAttributes"}
+{"/rva":790280,"/size":412,"/vaddr":6443241224,"@id":"AslpFileGetImageCodeSectionHeader"}
 {"/rva":1109088,"/size":0,"/vaddr":6443560032,"@id":"Feature_CompatPreallocatedVelocity55922056__private_featureState"}
-{"/rva":1063640,"/size":0,"/vaddr":6443514584,"@id":"Feature_CompatPreallocatedVelocity55922057__private_descriptor"}
+{"/rva":1063656,"/size":0,"/vaddr":6443514600,"@id":"Feature_CompatPreallocatedVelocity55922057__private_descriptor"}
 {"/rva":858072,"/size":0,"/vaddr":6443309016,"@id":"Feature_CompatPreallocatedVelocity55922062__private_requiresFeatures"}
 {"/rva":672500,"/size":20,"/vaddr":6443123444,"@id":"Feature_MissingMatcherBehaviorIgnoreAndDoNotCache__private_IsEnabledFallback"}
-{"/rva":1065096,"/size":0,"/vaddr":6443516040,"@id":"Feature_Servicing_MercuryNewSdbTagsForBackup__private_descriptor"}
+{"/rva":1065112,"/size":0,"/vaddr":6443516056,"@id":"Feature_Servicing_MercuryNewSdbTagsForBackup__private_descriptor"}
 {"/rva":875416,"/size":0,"/vaddr":6443326360,"@id":"IDXGISwapChainPartner_SetTargetRect_Start"}
 {"/rva":875048,"/size":0,"/vaddr":6443325992,"@id":"_GUID_2411e7e1_12ac_4ccf_bd14_9798e8534dc0"}
-{"/rva":1075152,"/size":0,"/vaddr":6443526096,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-security-base-l1-1-0"}
+{"/rva":1075232,"/size":0,"/vaddr":6443526176,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-security-base-l1-1-0"}
 {"/rva":860960,"/size":0,"/vaddr":6443311904,"@id":"__imp__o__stricmp"}
 {"/rva":458077,"/size":0,"/vaddr":6442909021,"@id":"__tailMerge_api_ms_win_rtcore_ntuser_private_l1_1_7_dll"}
-{"/procedure_size":30,"/rva":809470,"/size":30,"/vaddr":6443260414,"@id":"`CD3D12Device::GetCaps'::`1'::catch$5"}
-{"/procedure_size":43,"/rva":812132,"/size":43,"/vaddr":6443263076,"@id":"`CDXGIFactory::EnumAdapterByGpuPreference'::`1'::catch$5"}
-{"/procedure_size":16,"/rva":805086,"/size":16,"/vaddr":6443256030,"@id":"`CLazyModule::CLazyModule'::`1'::dtor$9"}
-{"/procedure_size":30,"/rva":814625,"/size":30,"/vaddr":6443265569,"@id":"`GetCompatString'::`1'::catch$14"}
-{"/procedure_size":12,"/rva":820044,"/size":12,"/vaddr":6443270988,"@id":"`std::_Hash<std::_Umap_traits<unsigned __int64,wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::apartment_variable_storage,std::_Uhash_compare<unsigned __int64,std::hash<unsigned __int64>,std::equal_to<unsigned __int64> >,std::allocator<std::pair<unsigned __int64 const ,wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::apartment_variable_storage> >,0> >::emplace<std::pair<unsigned __int64 const ,wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::apartment_variable_storage> >'::`1'::dtor$0"}
-{"/procedure_size":54,"/rva":815977,"/size":54,"/vaddr":6443266921,"@id":"`wil::details::ResultFromCaughtException_CppWinRt'::`1'::catch$10"}
-{"/procedure_size":44,"/rva":817693,"/size":44,"/vaddr":6443268637,"@id":"`winrt::impl::root_implements<std::experimental::coroutine_traits<winrt::Windows::Foundation::IAsyncAction,wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *>::promise_type,winrt::Windows::Foundation::IAsyncAction,winrt::Windows::Foundation::IAsyncInfo>::NonDelegatingGetTrustLevel'::`1'::catch$0"}
-{"/rva":1067592,"/size":0,"/vaddr":6443518536,"@id":"api-ms-win-service-winsvc-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/procedure_size":30,"/rva":810094,"/size":30,"/vaddr":6443261038,"@id":"`CD3D12Device::GetCaps'::`1'::catch$5"}
+{"/procedure_size":43,"/rva":812756,"/size":43,"/vaddr":6443263700,"@id":"`CDXGIFactory::EnumAdapterByGpuPreference'::`1'::catch$5"}
+{"/procedure_size":16,"/rva":805710,"/size":16,"/vaddr":6443256654,"@id":"`CLazyModule::CLazyModule'::`1'::dtor$9"}
+{"/procedure_size":30,"/rva":815249,"/size":30,"/vaddr":6443266193,"@id":"`GetCompatString'::`1'::catch$14"}
+{"/procedure_size":12,"/rva":820668,"/size":12,"/vaddr":6443271612,"@id":"`std::_Hash<std::_Umap_traits<unsigned __int64,wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::apartment_variable_storage,std::_Uhash_compare<unsigned __int64,std::hash<unsigned __int64>,std::equal_to<unsigned __int64> >,std::allocator<std::pair<unsigned __int64 const ,wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::apartment_variable_storage> >,0> >::emplace<std::pair<unsigned __int64 const ,wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::apartment_variable_storage> >'::`1'::dtor$0"}
+{"/procedure_size":54,"/rva":816601,"/size":54,"/vaddr":6443267545,"@id":"`wil::details::ResultFromCaughtException_CppWinRt'::`1'::catch$10"}
+{"/procedure_size":44,"/rva":818317,"/size":44,"/vaddr":6443269261,"@id":"`winrt::impl::root_implements<std::experimental::coroutine_traits<winrt::Windows::Foundation::IAsyncAction,wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *>::promise_type,winrt::Windows::Foundation::IAsyncAction,winrt::Windows::Foundation::IAsyncInfo>::NonDelegatingGetTrustLevel'::`1'::catch$0"}
+{"/rva":1067664,"/size":0,"/vaddr":6443518608,"@id":"api-ms-win-service-winsvc-l1-1-0_NULL_THUNK_DATA_DLN"}

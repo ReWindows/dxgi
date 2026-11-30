@@ -1,4 +1,4 @@
-{"/rva":705616,"/size":84,"/vaddr":6443156560,"@id":"??$_Uninitialized_fill_n@V?$allocator@I@std@@@std@@YAPEAIPEAI_KAEBIAEAV?$allocator@I@0@@Z"}
+{"/rva":706240,"/size":84,"/vaddr":6443157184,"@id":"??$_Uninitialized_fill_n@V?$allocator@I@std@@@std@@YAPEAIPEAI_KAEBIAEAV?$allocator@I@0@@Z"}
 {"/rva":305152,"/size":0,"/vaddr":6442756096,"@id":"??1?$CComPtr@UIDXGIDevice2@@@ATL@@QEAA@XZ"}
 {"/rva":305152,"/size":0,"/vaddr":6442756096,"@id":"??1?$CComPtr@UIDXGIResource@@@ATL@@QEAA@XZ"}
 {"/rva":22760,"/size":0,"/vaddr":6442473704,"@id":"??1?$CComPtrBase@UID3D11Device1@@@ATL@@QEAA@XZ"}
@@ -13,7 +13,7 @@
 {"/rva":985728,"/size":0,"/vaddr":6443436672,"@id":"??_C@_0CH@FAEAGNAP@AslpFileQueryVersionString?5fail@"}
 {"/rva":884232,"/size":0,"/vaddr":6443335176,"@id":"??_C@_0CL@PMMBPIOK@D3DKMTQueryVidPnExclusiveOwners@"}
 {"/rva":913912,"/size":0,"/vaddr":6443364856,"@id":"??_C@_0DL@CHKJMHHK@SdbpResolveInitSdbPath?5failed?5t@"}
-{"/rva":736268,"/size":724,"/vaddr":6443187212,"@id":"?CheckSupport@CSREffectDx12@@SAJW4DXGI_EFFECT_TYPE@@QEAX_KPEAX2@Z"}
+{"/rva":736892,"/size":724,"/vaddr":6443187836,"@id":"?CheckSupport@CSREffectDx12@@SAJW4DXGI_EFFECT_TYPE@@QEAX_KPEAX2@Z"}
 {"/rva":633344,"/size":32,"/vaddr":6443084288,"@id":"?GetParent@CDXGISwapChainDWMLegacy@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":373708,"/size":212,"/vaddr":6442824652,"@id":"?InitThread@?$ThreadAffinitizedWorkerThread@W4MUTEX_COMMANDS@@@@IEAAJXZ"}
 {"/rva":588976,"/size":32,"/vaddr":6443039920,"@id":"?LOLeave@CDXGIFactory@@UEAAXXZ"}
@@ -22,16 +22,17 @@
 {"/rva":466796,"/size":36,"/vaddr":6442917740,"@id":"?_FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
 {"/rva":1097776,"/size":0,"/vaddr":6443548720,"@id":"?g_aNULLs@@3PAPEAXA"}
 {"/rva":885872,"/size":0,"/vaddr":6443336816,"@id":"EventResizeBuffersStart"}
+{"/rva":685448,"/size":48,"/vaddr":6443136392,"@id":"Feature_4095108409__private_IsEnabledDeviceUsageNoInline"}
 {"/rva":1109168,"/size":0,"/vaddr":6443560112,"@id":"Feature_UxAccOptimization__private_featureState"}
 {"/rva":892296,"/size":0,"/vaddr":6443343240,"@id":"IDXGIOutput_GetGammaControlCapabilities_Start"}
-{"/rva":693456,"/size":164,"/vaddr":6443144400,"@id":"SdbpGetProcessHostGuestArchitectures"}
+{"/rva":694080,"/size":164,"/vaddr":6443145024,"@id":"SdbpGetProcessHostGuestArchitectures"}
 {"/rva":868280,"/size":0,"/vaddr":6443319224,"@id":"_GUID_50c7f8e9_a63f_4035_9801_b96e733347de"}
 {"/rva":886768,"/size":0,"/vaddr":6443337712,"@id":"_GUID_7778752f_5de8_4589_9b5f_cabad2b25b95"}
-{"/rva":1061576,"/size":0,"/vaddr":6443512520,"@id":"_TI3?AVbad_any_cast@std@@"}
-{"/rva":1075252,"/size":0,"/vaddr":6443526196,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-libraryloader-l1-2-1"}
-{"/rva":1074812,"/size":0,"/vaddr":6443525756,"@id":"__IMPORT_DESCRIPTOR_msvcp_win"}
+{"/rva":1061592,"/size":0,"/vaddr":6443512536,"@id":"_TI3?AVbad_any_cast@std@@"}
+{"/rva":1075332,"/size":0,"/vaddr":6443526276,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-libraryloader-l1-2-1"}
+{"/rva":1074892,"/size":0,"/vaddr":6443525836,"@id":"__IMPORT_DESCRIPTOR_msvcp_win"}
 {"/rva":862264,"/size":0,"/vaddr":6443313208,"@id":"__guard_xfg_dispatch_icall_fptr"}
 {"/rva":989012,"/size":0,"/vaddr":6443439956,"@id":"__real@427c0000"}
-{"/procedure_size":30,"/rva":824491,"/size":30,"/vaddr":6443275435,"@id":"`CSREffectDx12::InitializeCommon'::`1'::catch$12"}
-{"/procedure_size":71,"/rva":815596,"/size":71,"/vaddr":6443266540,"@id":"`wil::details::ResultFromCaughtException_CppWinRt'::`1'::catch$5"}
-{"/procedure_size":44,"/rva":817693,"/size":44,"/vaddr":6443268637,"@id":"`winrt::impl::produce<std::experimental::coroutine_traits<winrt::Windows::Foundation::IAsyncAction,wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *>::promise_type,winrt::Windows::Foundation::IAsyncInfo>::Cancel'::`1'::catch$0"}
+{"/procedure_size":30,"/rva":825115,"/size":30,"/vaddr":6443276059,"@id":"`CSREffectDx12::InitializeCommon'::`1'::catch$12"}
+{"/procedure_size":71,"/rva":816220,"/size":71,"/vaddr":6443267164,"@id":"`wil::details::ResultFromCaughtException_CppWinRt'::`1'::catch$5"}
+{"/procedure_size":44,"/rva":818317,"/size":44,"/vaddr":6443269261,"@id":"`winrt::impl::produce<std::experimental::coroutine_traits<winrt::Windows::Foundation::IAsyncAction,wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *>::promise_type,winrt::Windows::Foundation::IAsyncInfo>::Cancel'::`1'::catch$0"}

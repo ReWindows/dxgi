@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":53388,"/size":308,"@id":"??0CDXGIBaseAdapter@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":464104,"/size":224,"@id":"??0ResultException@wil@@QEAA@AEBV01@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":23072,"/size":96,"@id":"??1?$unique_ptr@UIDXGIResource@@U?$unique_usecntptr_deleter@UIDXGIResource@@@@@std@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":740548,"/size":348,"@id":"?EnsureRenderResourceForNode@CShaderRenderPass@SREffectRenderPassDx12@@AEAAJPEAUID3D12CommandQueue@@PEAPEAUID3D12GraphicsCommandList@@PEAPEAUID3D12DescriptorHeap@@2@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":741172,"/size":348,"@id":"?EnsureRenderResourceForNode@CShaderRenderPass@SREffectRenderPassDx12@@AEAAJPEAUID3D12CommandQueue@@PEAPEAUID3D12GraphicsCommandList@@PEAPEAUID3D12DescriptorHeap@@2@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":526964,"/size":88,"@id":"?EnsureStackSnapshot@?$DelegateTraits@$0?0@WRL@Microsoft@@SAXJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":66304,"/size":848,"@id":"?GetActivePathAndMode@CDXGIOutput@@QEAAJAEAUDISPLAYCONFIG_PATH_INFO@@AEAUDISPLAYCONFIG_MODE_INFO@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":540376,"/size":164,"@id":"?InitDedicatedMemoryForUMA@CModule@@QEAAXXZ"}
@@ -15,4 +15,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":624604,"/size":60,"@id":"?close_reset@?$close_invoke_helper@$00P6AHPEAX@Z$1?CloseHandle@@YAH0@ZPEAX@details@wil@@SAXPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":679736,"/size":184,"@id":"SdbpCheckRuntimePlatformImpl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":437056,"/size":44,"@id":"__scrt_release_startup_lock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":806871,"/size":12,"@id":"`CMTUseCountedObject<CDXGISwapChainApplicationClass>::CMTUseCountedObject<CDXGISwapChainApplicationClass>'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":807495,"/size":12,"@id":"`CMTUseCountedObject<CDXGISwapChainApplicationClass>::CMTUseCountedObject<CDXGISwapChainApplicationClass>'::`1'::dtor$1"}

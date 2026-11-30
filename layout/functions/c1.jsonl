@@ -5,4 +5,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":165664,"/size":3096,"@id":"DXGIReportAdapterConfiguration"}
 {"/cfg_edges":[],"/instructions":[],"/rva":26536,"/size":109,"@id":"GetSwapChainFromHwnd"}
 {"/cfg_edges":[],"/instructions":[],"/rva":427644,"/size":140,"@id":"McTemplateU0ppF6_EtwEventWriteTransfer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":820290,"/size":12,"@id":"`<lambda_90af1088b8d25291c5793fec8f4e12c6>::operator()'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":820914,"/size":12,"@id":"`<lambda_90af1088b8d25291c5793fec8f4e12c6>::operator()'::`1'::dtor$2"}

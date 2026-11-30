@@ -17,7 +17,7 @@
 {"/rva":884656,"/size":0,"/vaddr":6443335600,"@id":"??_C@_0FA@MKFAIKNI@onecoreuap?2windows?2directx?2dxg?2@"}
 {"/rva":902000,"/size":0,"/vaddr":6443352944,"@id":"??_C@_0O@CFCCAJBO@Shell_TrayWnd@"}
 {"/rva":908032,"/size":0,"/vaddr":6443358976,"@id":"??_C@_0P@KJCDHMJB@R8G8B8A8_UNORM@"}
-{"/rva":740548,"/size":348,"/vaddr":6443191492,"@id":"?EnsureRenderResourceForNode@CShaderRenderPass@SREffectRenderPassDx12@@AEAAJPEAUID3D12CommandQueue@@PEAPEAUID3D12GraphicsCommandList@@PEAPEAUID3D12DescriptorHeap@@2@Z"}
+{"/rva":741172,"/size":348,"/vaddr":6443192116,"@id":"?EnsureRenderResourceForNode@CShaderRenderPass@SREffectRenderPassDx12@@AEAAJPEAUID3D12CommandQueue@@PEAPEAUID3D12GraphicsCommandList@@PEAPEAUID3D12DescriptorHeap@@2@Z"}
 {"/rva":526964,"/size":88,"/vaddr":6442977908,"@id":"?EnsureStackSnapshot@?$DelegateTraits@$0?0@WRL@Microsoft@@SAXJ@Z"}
 {"/rva":66304,"/size":848,"/vaddr":6442517248,"@id":"?GetActivePathAndMode@CDXGIOutput@@QEAAJAEAUDISPLAYCONFIG_PATH_INFO@@AEAUDISPLAYCONFIG_MODE_INFO@@@Z"}
 {"/rva":540376,"/size":164,"/vaddr":6442991320,"@id":"?InitDedicatedMemoryForUMA@CModule@@QEAAXXZ"}
@@ -27,7 +27,7 @@
 {"/rva":30064,"/size":144,"/vaddr":6442481008,"@id":"?VideoMemoryBudgetCallback@@YAJU_WNF_STATE_NAME@@KPEAU_WNF_TYPE_ID@@PEAXPEBXK@Z"}
 {"/rva":1099216,"/size":0,"/vaddr":6443550160,"@id":"?_AtlWinModule@ATL@@3VCAtlWinModule@1@A"}
 {"/rva":624604,"/size":60,"/vaddr":6443075548,"@id":"?close_reset@?$close_invoke_helper@$00P6AHPEAX@Z$1?CloseHandle@@YAH0@ZPEAX@details@wil@@SAXPEAX@Z"}
-{"/rva":1062576,"/size":0,"/vaddr":6443513520,"@id":"Feature_CompatPreallocatedVelocity55922078__private_descriptor"}
+{"/rva":1062592,"/size":0,"/vaddr":6443513536,"@id":"Feature_CompatPreallocatedVelocity55922078__private_descriptor"}
 {"/rva":1096088,"/size":0,"/vaddr":6443547032,"@id":"Feature_Standalone_26_07_NonSec__private_lastUsedTickCount"}
 {"/rva":679736,"/size":184,"/vaddr":6443130680,"@id":"SdbpCheckRuntimePlatformImpl"}
 {"/rva":882512,"/size":0,"/vaddr":6443333456,"@id":"_GUID_aec22fb8_76f3_4639_9be0_28eb43a67a2e"}
@@ -37,8 +37,8 @@
 {"/rva":1152288,"/size":0,"/vaddr":6443603232,"@id":"__imp_SetWindowsHookExW"}
 {"/rva":437056,"/size":44,"/vaddr":6442888000,"@id":"__scrt_release_startup_lock"}
 {"/rva":453509,"/size":0,"/vaddr":6442904453,"@id":"__tailMerge_ext_ms_win_rtcore_gdi_rgn_l1_1_0_dll"}
-{"/procedure_size":30,"/rva":814625,"/size":30,"/vaddr":6443265569,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIOutput6>::SetPrivateDataHelper'::`1'::catch$6"}
-{"/procedure_size":12,"/rva":806871,"/size":12,"/vaddr":6443257815,"@id":"`CMTUseCountedObject<CDXGISwapChainApplicationClass>::CMTUseCountedObject<CDXGISwapChainApplicationClass>'::`1'::dtor$1"}
-{"/procedure_size":44,"/rva":817693,"/size":44,"/vaddr":6443268637,"@id":"`winrt::impl::produce<std::experimental::coroutine_traits<winrt::Windows::Foundation::IAsyncAction,wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *>::promise_type,winrt::Windows::Foundation::IAsyncAction>::put_Completed'::`1'::catch$0"}
-{"/rva":1072728,"/size":0,"/vaddr":6443523672,"@id":"ext-ms-win-ntuser-gui-l1-1-0_NULL_THUNK_DATA_DLB"}
-{"/rva":1072760,"/size":0,"/vaddr":6443523704,"@id":"ext-ms-win-rtcore-ntuser-dpi-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/procedure_size":30,"/rva":815249,"/size":30,"/vaddr":6443266193,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIOutput6>::SetPrivateDataHelper'::`1'::catch$6"}
+{"/procedure_size":12,"/rva":807495,"/size":12,"/vaddr":6443258439,"@id":"`CMTUseCountedObject<CDXGISwapChainApplicationClass>::CMTUseCountedObject<CDXGISwapChainApplicationClass>'::`1'::dtor$1"}
+{"/procedure_size":44,"/rva":818317,"/size":44,"/vaddr":6443269261,"@id":"`winrt::impl::produce<std::experimental::coroutine_traits<winrt::Windows::Foundation::IAsyncAction,wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *>::promise_type,winrt::Windows::Foundation::IAsyncAction>::put_Completed'::`1'::catch$0"}
+{"/rva":1072800,"/size":0,"/vaddr":6443523744,"@id":"ext-ms-win-ntuser-gui-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":1072832,"/size":0,"/vaddr":6443523776,"@id":"ext-ms-win-rtcore-ntuser-dpi-l1-1-0_NULL_THUNK_DATA_DLB"}

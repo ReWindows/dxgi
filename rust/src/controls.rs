@@ -169,7 +169,7 @@ pub unsafe fn unique_refcntptr_struct_ID3D11Texture2D__0_operator(this: *mut uni
 
 /// Method | PDB Internal | ABI __cdecl | ?UnregisterCallback@CPaperWhiteBrightnessListener@@AEAAXK@Z
 pub unsafe fn CPaperWhiteBrightnessListener_UnregisterCallback(this: *mut CPaperWhiteBrightnessListener, p0: u32) -> () {
-    let address = crate::resolve(0xb051c);
+    let address = crate::resolve(0xb078c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CPaperWhiteBrightnessListener, u32) -> () = ::core::mem::transmute(address);
     f(this, p0)

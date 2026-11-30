@@ -20,13 +20,13 @@
 {"/rva":249636,"/size":764,"/vaddr":6442700580,"@id":"?TryGetValueInternal@SemaphoreValue@details_abi@wil@@CAJPEBG_NPEA_KPEA_N@Z"}
 {"/rva":199308,"/size":308,"/vaddr":6442650252,"@id":"?_InternalQueryInterface@CD3D12Resource@@QEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":892968,"/size":0,"/vaddr":6443343912,"@id":"IID_IDXGIAdapter"}
-{"/rva":1059656,"/size":0,"/vaddr":6443510600,"@id":"_CT??_R0?AVlogic_error@std@@@8??0logic_error@std@@QEAA@AEBV01@@Z24"}
+{"/rva":1059672,"/size":0,"/vaddr":6443510616,"@id":"_CT??_R0?AVlogic_error@std@@@8??0logic_error@std@@QEAA@AEBV01@@Z24"}
 {"/rva":879568,"/size":0,"/vaddr":6443330512,"@id":"_GUID_a4966eed_76db_44da_84c1_ee9a7afb20a8"}
 {"/rva":1152000,"/size":0,"/vaddr":6443602944,"@id":"__imp_PostMessageA"}
 {"/rva":868852,"/size":0,"/vaddr":6443319796,"@id":"__real@461c4000"}
 {"/rva":461628,"/size":9,"/vaddr":6442912572,"@id":"_is_c_termination_complete"}
 {"/rva":440230,"/size":12,"/vaddr":6442891174,"@id":"_o___stdio_common_vsprintf"}
 {"/rva":567140,"/size":12,"/vaddr":6443018084,"@id":"_tlgDefineProvider_annotation__Tlgg_hDXGITraceLoggingProviderProv"}
-{"/procedure_size":12,"/rva":822232,"/size":12,"/vaddr":6443273176,"@id":"`CDXGILightweightDevice::CreateForAdapter'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":805356,"/size":12,"/vaddr":6443256300,"@id":"`CDXGIOutputDuplication::AcquireNextFrame'::`1'::dtor$3"}
-{"/procedure_size":51,"/rva":817972,"/size":51,"/vaddr":6443268916,"@id":"`FindGameConfigFromStoreAndFeatures'::`1'::catch$5"}
+{"/procedure_size":12,"/rva":822856,"/size":12,"/vaddr":6443273800,"@id":"`CDXGILightweightDevice::CreateForAdapter'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":805980,"/size":12,"/vaddr":6443256924,"@id":"`CDXGIOutputDuplication::AcquireNextFrame'::`1'::dtor$3"}
+{"/procedure_size":51,"/rva":818596,"/size":51,"/vaddr":6443269540,"@id":"`FindGameConfigFromStoreAndFeatures'::`1'::catch$5"}

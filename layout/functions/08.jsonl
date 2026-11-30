@@ -6,11 +6,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":660864,"/size":76,"@id":"?Present@CD3D12Device@@UEAAJPEBUDXGI_PRESENTSURFACE@@IPEAUIDXGIResource@@PEAXIIPEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":398016,"/size":1180,"@id":"?QueryMaximizedWindowedFullscreen@CModule@@AEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":545116,"/size":76,"@id":"?ReapplyLaunchMode@CModule@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":714112,"/size":128,"@id":"?UpdateHDRConvertCB@CHDRConverterDx12@@UEAAJ_NPEBUHDRConvertCb@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":714736,"/size":128,"@id":"?UpdateHDRConvertCB@CHDRConverterDx12@@UEAAJ_NPEBUHDRConvertCb@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":138644,"/size":300,"@id":"?_InternalQueryInterface@CDXGIOutput@@QEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":302960,"/size":108,"@id":"CreateDXGIFactory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":365496,"/size":240,"@id":"McTemplateU0pqqqqqqqq_EtwEventWriteTransfer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":694048,"/size":188,"@id":"SdbReadBinaryTag"}
+{"/cfg_edges":[],"/instructions":[],"/rva":694672,"/size":188,"@id":"SdbReadBinaryTag"}
 {"/cfg_edges":[],"/instructions":[],"/rva":440604,"/size":104,"@id":"_vsnwprintf"}
-{"/cfg_edges":[],"/instructions":[],"/rva":802858,"/size":12,"@id":"`AdapterEnumWnfCallback'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":803482,"/size":12,"@id":"`AdapterEnumWnfCallback'::`1'::dtor$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":163296,"/size":172,"@id":"std::remove_if<std::_Vector_iterator<std::_Vector_val<std::_Simple_types<CDXGIEnumeratedMode> > >,<lambda_bec204ad8990658612c367a265bb9869> >"}

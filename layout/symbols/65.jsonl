@@ -19,8 +19,8 @@
 {"/rva":375584,"/size":32,"/vaddr":6442826528,"@id":"?QueryInterface@?$CComContainedObject@VCDXGISwapChainDWMLegacy@@@ATL@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":470156,"/size":108,"/vaddr":6442921100,"@id":"?RecordCachedUsageUnderLock@EnabledStateManager@details@wil@@AEAAXAEBV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?ReleaseSRWLockExclusive@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@3@@Z"}
 {"/rva":224304,"/size":1504,"/vaddr":6442675248,"@id":"?ResizeBuffers@CDXGISwapChain@@UEAAJIIIW4DXGI_FORMAT@@I@Z"}
-{"/rva":1107808,"/size":0,"/vaddr":6443558752,"@id":"?g_AutoSRConfig@@3UAutoSRConfig@@A"}
-{"/rva":1062240,"/size":0,"/vaddr":6443513184,"@id":"Feature_AutoSR_LimitDllLoad__descriptor"}
+{"/rva":1107824,"/size":0,"/vaddr":6443558768,"@id":"?g_AutoSRConfig@@3UAutoSRConfig@@A"}
+{"/rva":1062256,"/size":0,"/vaddr":6443513200,"@id":"Feature_AutoSR_LimitDllLoad__descriptor"}
 {"/rva":672180,"/size":48,"/vaddr":6443123124,"@id":"Feature_CompatPreallocatedVelocity55922075__private_IsEnabledDeviceUsageNoInline"}
 {"/rva":1109152,"/size":0,"/vaddr":6443560096,"@id":"Feature_SdbValidateRootTagsOnOpen__private_featureState"}
 {"/rva":950080,"/size":0,"/vaddr":6443401024,"@id":"_GUID_14eecffc_4df8_40f7_a118_5c816f45695e"}
@@ -30,7 +30,7 @@
 {"/rva":457226,"/size":139,"/vaddr":6442908170,"@id":"__imp_load_D3DKMTAdjustFullscreenGamma"}
 {"/rva":459049,"/size":18,"/vaddr":6442909993,"@id":"__imp_load_D3DKMTQueryVidPnExclusiveOwnership"}
 {"/rva":861408,"/size":0,"/vaddr":6443312352,"@id":"__imp_wcsncmp"}
-{"/procedure_size":12,"/rva":806763,"/size":12,"/vaddr":6443257707,"@id":"`CDXGIOutputDuplication::GetFrameMetaData'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":801872,"/size":12,"/vaddr":6443252816,"@id":"`CDXGISwapChain::ValidateResizeBuffers'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":807387,"/size":12,"/vaddr":6443258331,"@id":"`CDXGIOutputDuplication::GetFrameMetaData'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":802496,"/size":12,"/vaddr":6443253440,"@id":"`CDXGISwapChain::ValidateResizeBuffers'::`1'::dtor$0"}
 {"/procedure_size":29,"/rva":435008,"/size":29,"/vaddr":6442885952,"@id":"initialize_legacy_wide_specifiers"}
-{"/rva":1073216,"/size":0,"/vaddr":6443524160,"@id":"api-ms-win-security-sddl-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":1073288,"/size":0,"/vaddr":6443524232,"@id":"api-ms-win-security-sddl-l1-1-0_NULL_THUNK_DATA_DLB"}

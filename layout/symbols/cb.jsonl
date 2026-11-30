@@ -31,8 +31,8 @@
 {"/rva":860464,"/size":0,"/vaddr":6443311408,"@id":"__imp_ReleaseMutex"}
 {"/rva":456779,"/size":139,"/vaddr":6442907723,"@id":"__imp_load_MsgWaitForMultipleObjects"}
 {"/rva":886976,"/size":0,"/vaddr":6443337920,"@id":"__real@40400000"}
-{"/procedure_size":12,"/rva":820621,"/size":12,"/vaddr":6443271565,"@id":"`CDXGIFactory::DumpObject'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":823520,"/size":12,"/vaddr":6443274464,"@id":"`My_EnumDisplaySettingsExW'::`1'::dtor$0"}
-{"/procedure_size":40,"/rva":823420,"/size":40,"/vaddr":6443274364,"@id":"`std::vector<unsigned long,std::allocator<unsigned long> >::_Emplace_reallocate<unsigned long const &>'::`1'::catch$0"}
-{"/procedure_size":16,"/rva":805086,"/size":16,"/vaddr":6443256030,"@id":"`wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::apartment_variable_storage::apartment_variable_storage'::`1'::dtor$8"}
+{"/procedure_size":12,"/rva":821245,"/size":12,"/vaddr":6443272189,"@id":"`CDXGIFactory::DumpObject'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":824144,"/size":12,"/vaddr":6443275088,"@id":"`My_EnumDisplaySettingsExW'::`1'::dtor$0"}
+{"/procedure_size":40,"/rva":824044,"/size":40,"/vaddr":6443274988,"@id":"`std::vector<unsigned long,std::allocator<unsigned long> >::_Emplace_reallocate<unsigned long const &>'::`1'::catch$0"}
+{"/procedure_size":16,"/rva":805710,"/size":16,"/vaddr":6443256654,"@id":"`wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::apartment_variable_storage::apartment_variable_storage'::`1'::dtor$8"}
 {"/rva":860816,"/size":0,"/vaddr":6443311760,"@id":"api-ms-win-core-util-l1-1-0_NULL_THUNK_DATA"}

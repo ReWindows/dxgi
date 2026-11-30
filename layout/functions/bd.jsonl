@@ -11,6 +11,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":563428,"/size":128,"@id":"?query_interface@?$root_implements@Upromise_type@?$coroutine_traits@UIAsyncAction@Foundation@Windows@winrt@@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@experimental@std@@UIAsyncAction@Foundation@Windows@winrt@@UIAsyncInfo@678@@impl@winrt@@AEAAHAEBUguid@3@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":670684,"/size":48,"@id":"Feature_CompatMatchingContainment__private_IsEnabledDeviceUsageNoInline"}
 {"/cfg_edges":[],"/instructions":[],"/rva":387132,"/size":224,"@id":"RtlFileMapInitializeByNtPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":694236,"/size":160,"@id":"SdbReadWORDTag"}
-{"/cfg_edges":[],"/instructions":[],"/rva":807450,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$15"}
-{"/cfg_edges":[],"/instructions":[],"/rva":821046,"/size":39,"@id":"`wil::apartment_variable_platform::RegisterForApartmentShutdown'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":694860,"/size":160,"@id":"SdbReadWORDTag"}
+{"/cfg_edges":[],"/instructions":[],"/rva":808074,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$15"}
+{"/cfg_edges":[],"/instructions":[],"/rva":821670,"/size":39,"@id":"`wil::apartment_variable_platform::RegisterForApartmentShutdown'::`1'::dtor$0"}

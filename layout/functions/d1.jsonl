@@ -9,4 +9,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":593840,"/size":32,"@id":"?Release@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WJI@EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":505736,"/size":248,"@id":"?SetGamma@CDXGIOutput@@IEAAJI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":355168,"/size":40,"@id":"?WilApi_GetFeatureEnabledState@details@wil@@YA?AW4FEATURE_ENABLED_STATE@@IW4FEATURE_CHANGE_TIME@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":807088,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":807712,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$3"}

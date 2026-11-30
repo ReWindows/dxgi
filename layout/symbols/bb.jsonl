@@ -1,5 +1,5 @@
 {"/rva":21564,"/size":180,"/vaddr":6442472508,"@id":"??$_Emplace@UNotificationRecord@NotificationRegistry@@@?$list@UNotificationRecord@NotificationRegistry@@V?$allocator@UNotificationRecord@NotificationRegistry@@@std@@@std@@QEAAPEAU?$_List_node@UNotificationRecord@NotificationRegistry@@PEAX@1@QEAU21@$$QEAUNotificationRecord@NotificationRegistry@@@Z"}
-{"/rva":731208,"/size":256,"/vaddr":6443182152,"@id":"??$_Resize_reallocate@U_Value_init_tag@std@@@?$vector@PEAUSRConstantBuffer@@V?$allocator@PEAUSRConstantBuffer@@@std@@@std@@AEAAX_KAEBU_Value_init_tag@1@@Z"}
+{"/rva":731832,"/size":256,"/vaddr":6443182776,"@id":"??$_Resize_reallocate@U_Value_init_tag@std@@@?$vector@PEAUSRConstantBuffer@@V?$allocator@PEAUSRConstantBuffer@@@std@@@std@@AEAAX_KAEBU_Value_init_tag@1@@Z"}
 {"/rva":361648,"/size":228,"/vaddr":6442812592,"@id":"??$_Resize_reallocate@U_Value_init_tag@std@@@?$vector@_KV?$allocator@_K@std@@@std@@AEAAX_KAEBU_Value_init_tag@1@@Z"}
 {"/rva":516680,"/size":16,"/vaddr":6442967624,"@id":"??0hresult@winrt@@QEAA@H@Z"}
 {"/rva":518344,"/size":60,"/vaddr":6442969288,"@id":"??1?$ScopedDxDbUserSetting@$0BC@UDXDB_APP_STATUS@@@@QEAA@XZ"}
@@ -9,13 +9,13 @@
 {"/rva":907888,"/size":0,"/vaddr":6443358832,"@id":"??_C@_0BI@DANKEMNP@X32_TYPELESS_G8X24_UINT@"}
 {"/rva":918368,"/size":0,"/vaddr":6443369312,"@id":"??_C@_0EN@ELOPGLPH@Attempt?5to?5read?5past?5the?5end?5of@"}
 {"/rva":898328,"/size":0,"/vaddr":6443349272,"@id":"??_C@_1BA@OFHNBEOI@?$AAd?$AAw?$AAm?$AA?4?$AAe?$AAx?$AAe@"}
-{"/rva":734272,"/size":52,"/vaddr":6443185216,"@id":"??_G?$_Ref_count_obj2@VCShaderResourceBuilder@SREffectRenderPassDx12@@@std@@UEAAPEAXI@Z"}
+{"/rva":734896,"/size":52,"/vaddr":6443185840,"@id":"??_G?$_Ref_count_obj2@VCShaderResourceBuilder@SREffectRenderPassDx12@@@std@@UEAAPEAXI@Z"}
 {"/rva":1092256,"/size":0,"/vaddr":6443543200,"@id":"??_R0?AVtype_info@@@8"}
 {"/rva":365312,"/size":36,"/vaddr":6442816256,"@id":"?AddRef@?$CComContainedObject@VCDXGISwapChainDWMLegacy@@@ATL@@UEAAKXZ"}
 {"/rva":380752,"/size":0,"/vaddr":6442831696,"@id":"?Delete@?$CUseCountedObject@VCD3D12Resource@@@@SAXPEAV1@@Z"}
 {"/rva":588448,"/size":16,"/vaddr":6443039392,"@id":"?GetSummaryInfoQueueMessageID@CDXGIFactory@@UEAAXPEAH@Z"}
-{"/rva":711956,"/size":1980,"/vaddr":6443162900,"@id":"?Initialize@CShaderResourceBuilderDx12@RenderPassDx12@@QEAAJPEAUID3D12Device4@@PEAUID3D12CommandQueue@@@Z"}
-{"/rva":702680,"/size":636,"/vaddr":6443153624,"@id":"?OnPaperWhiteBrightnessChange@CHDRConverter@@AEAAJXZ"}
+{"/rva":712580,"/size":1980,"/vaddr":6443163524,"@id":"?Initialize@CShaderResourceBuilderDx12@RenderPassDx12@@QEAAJPEAUID3D12Device4@@PEAUID3D12CommandQueue@@@Z"}
+{"/rva":703304,"/size":636,"/vaddr":6443154248,"@id":"?OnPaperWhiteBrightnessChange@CHDRConverter@@AEAAJXZ"}
 {"/rva":245640,"/size":192,"/vaddr":6442696584,"@id":"?ProcessHeapAlloc@details@wil@@YAPEAXK_K@Z"}
 {"/rva":504464,"/size":16,"/vaddr":6442955408,"@id":"?QueryInterface@?$CComObject@VCDXGIOutputDuplication@@@ATL@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":504480,"/size":32,"/vaddr":6442955424,"@id":"?QueryInterface@?$CDXGIIUnknownNotifier@XVCDXGIOutput@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
@@ -27,7 +27,7 @@
 {"/rva":439132,"/size":16,"/vaddr":6442890076,"@id":"__crt_debugger_hook"}
 {"/rva":861976,"/size":0,"/vaddr":6443312920,"@id":"__imp_RtlGetDeviceFamilyInfoEnum"}
 {"/rva":440266,"/size":0,"/vaddr":6442891210,"@id":"__stdio_common_vswscanf"}
-{"/procedure_size":19,"/rva":803141,"/size":19,"/vaddr":6443254085,"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$8"}
-{"/procedure_size":12,"/rva":809678,"/size":12,"/vaddr":6443260622,"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIOutputDuplication>::SetPrivateDataHelper'::`1'::dtor$2"}
-{"/procedure_size":12,"/rva":818411,"/size":12,"/vaddr":6443269355,"@id":"`CModule::ShowNotification'::`1'::dtor$0"}
-{"/rva":1072888,"/size":0,"/vaddr":6443523832,"@id":"api-ms-win-dx-d3dkmt-l1-1-3_NULL_THUNK_DATA_DLB"}
+{"/procedure_size":19,"/rva":803765,"/size":19,"/vaddr":6443254709,"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$8"}
+{"/procedure_size":12,"/rva":810302,"/size":12,"/vaddr":6443261246,"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIOutputDuplication>::SetPrivateDataHelper'::`1'::dtor$2"}
+{"/procedure_size":12,"/rva":819035,"/size":12,"/vaddr":6443269979,"@id":"`CModule::ShowNotification'::`1'::dtor$0"}
+{"/rva":1072960,"/size":0,"/vaddr":6443523904,"@id":"api-ms-win-dx-d3dkmt-l1-1-3_NULL_THUNK_DATA_DLB"}

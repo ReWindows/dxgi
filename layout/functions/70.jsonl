@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":189628,"/size":44,"@id":"??$make_pair@AEBU_GUID@@VCPrivateData@@@std@@YA?AU?$pair@U_GUID@@VCPrivateData@@@0@AEBU_GUID@@$$QEAVCPrivateData@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":697496,"/size":48,"@id":"??1?$unique_ptr@VCRenderPassQuad@RenderPassDx12@@U?$default_delete@VCRenderPassQuad@RenderPassDx12@@@std@@@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":698120,"/size":48,"@id":"??1?$unique_ptr@VCRenderPassQuad@RenderPassDx12@@U?$default_delete@VCRenderPassQuad@RenderPassDx12@@@std@@@std@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":382692,"/size":56,"@id":"??1CProtectFinalConstruct@?$CUseCountedObject@VCD3D12Resource@@@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":519700,"/size":80,"@id":"??4?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAAEAV01@$$QEAV01@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":433548,"/size":68,"@id":"??4?$unique_refcntptr@UID3D11InputLayout@@$0A@@@QEAAPEAUID3D11InputLayout@@PEAU1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":707736,"/size":276,"@id":"?Create3DLutResource@CShaderResourceBuilderDx12@RenderPassDx12@@AEAAJI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":708360,"/size":276,"@id":"?Create3DLutResource@CShaderResourceBuilderDx12@RenderPassDx12@@AEAAJI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":605468,"/size":1616,"@id":"?CreateEffectsD3D12DeviceAndQueue@CDXGISwapChain@@AEAAJAEAUEffectsInfo@1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":183348,"/size":1184,"@id":"?CreateSwapChain_SDK_MSG@@YAXPEAVCDXGIFactory@@W4DXGI_Message_Id@@PEBUDXGI_SWAP_CHAIN_DESC_INTERNAL@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":497264,"/size":168,"@id":"?FindClosestMatchingModeFromDesktop@CDXGIOutput@@UEAAJPEBUDXGI_MODE_DESC1@@PEAU2@PEAUIUnknown@@@Z"}
@@ -12,5 +12,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":248688,"/size":120,"@id":"?ProcessShutdown@EnabledStateManager@details@wil@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":597824,"/size":16,"@id":"?_GetEntries@?$CDXGIUseCountedDeviceSubObjectImpl@UIDXGIIndirectSwapChain@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":42436,"/size":80,"@id":"?clear@?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":802649,"/size":12,"@id":"`CDXGISwapChain::CreateEffectsD3D12DeviceAndQueue'::`1'::dtor$7"}
-{"/cfg_edges":[],"/instructions":[],"/rva":824473,"/size":12,"@id":"`CSREffectDx12::Initialize'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":803273,"/size":12,"@id":"`CDXGISwapChain::CreateEffectsD3D12DeviceAndQueue'::`1'::dtor$7"}
+{"/cfg_edges":[],"/instructions":[],"/rva":825097,"/size":12,"@id":"`CSREffectDx12::Initialize'::`1'::dtor$1"}

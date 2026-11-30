@@ -5,7 +5,8 @@
 {"/rva":22760,"/size":0,"/vaddr":6442473704,"@id":"??1?$CComPtrBase@UID3D12LifetimeTracker@@@ATL@@QEAA@XZ"}
 {"/rva":392324,"/size":164,"/vaddr":6442843268,"@id":"??1CModule@@UEAA@XZ"}
 {"/rva":380844,"/size":20,"/vaddr":6442831788,"@id":"??1DetourInfo@CModule@@QEAA@XZ"}
-{"/rva":921696,"/size":0,"/vaddr":6443372640,"@id":"??_C@_0BN@IGBCHOAA@RtlStringCchCatW?5failed?5?$FL?$CFx?$FN@"}
+{"/rva":921824,"/size":0,"/vaddr":6443372768,"@id":"??_C@_0BN@IGBCHOAA@RtlStringCchCatW?5failed?5?$FL?$CFx?$FN@"}
+{"/rva":921112,"/size":0,"/vaddr":6443372056,"@id":"??_C@_0CM@HOIMFPJL@SdbpValidateSdbSizeWithRootTags@"}
 {"/rva":984984,"/size":0,"/vaddr":6443435928,"@id":"??_C@_0CO@FIGKDLHL@Found?5version?5block?5with?5invali@"}
 {"/rva":987192,"/size":0,"/vaddr":6443438136,"@id":"??_C@_0DJ@KBKBPDLO@AslpFileGetImageNtHeader?5failed@"}
 {"/rva":908440,"/size":0,"/vaddr":6443359384,"@id":"??_C@_0L@KENAKLPD@R8G8_UNORM@"}
@@ -14,7 +15,7 @@
 {"/rva":476932,"/size":448,"/vaddr":6442927876,"@id":"?DxSecurityAttributesCreate@@YAXPEAU_DX_SECURITY_ATTRIBUTES@@@Z"}
 {"/rva":663120,"/size":32,"/vaddr":6443114064,"@id":"?GetDevice@CD3D12Resource@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":369216,"/size":120,"/vaddr":6442820160,"@id":"?HasDDAClient@CDXGIOutput@@UEAAHXZ"}
-{"/rva":721696,"/size":508,"/vaddr":6443172640,"@id":"?RegisterCallback@CPaperWhiteBrightnessListener@@AEAAJV?$function@$$A6AXXZ@std@@AEAK@Z"}
+{"/rva":722320,"/size":508,"/vaddr":6443173264,"@id":"?RegisterCallback@CPaperWhiteBrightnessListener@@AEAAJV?$function@$$A6AXXZ@std@@AEAK@Z"}
 {"/rva":646240,"/size":16,"/vaddr":6443097184,"@id":"?Release@?$CComObject@VCDXGILightweightDevice@@@ATL@@W7EAAKXZ"}
 {"/rva":336912,"/size":64,"/vaddr":6442787856,"@id":"?SwapChainDeath@CDXGIFactory@@SAXPEAV1@PEAVCDXGISwapChain@@@Z"}
 {"/rva":304384,"/size":24,"/vaddr":6442755328,"@id":"?TakeLock@CDXGIFactory@@UEAAXXZ"}
@@ -33,4 +34,4 @@
 {"/rva":861256,"/size":0,"/vaddr":6443312200,"@id":"__imp___stdio_common_vsprintf_s"}
 {"/rva":989044,"/size":0,"/vaddr":6443439988,"@id":"__real@5f000000"}
 {"/rva":890240,"/size":0,"/vaddr":6443341184,"@id":"__sz_ext_ms_win_ntuser_keyboard_l1_1_0_dll"}
-{"/rva":801716,"/size":12,"/vaddr":6443252660,"@id":"memchr"}
+{"/rva":802340,"/size":12,"/vaddr":6443253284,"@id":"memchr"}

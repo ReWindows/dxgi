@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":567152,"/size":120,"@id":"<lambda_2285331601a52a3af3b4acdf06f89179>::<lambda_invoker_cdecl><void *>"}
 {"/cfg_edges":[],"/instructions":[],"/rva":357020,"/size":36,"@id":"??0_com_error@@QEAA@JPEAUIErrorInfo@@_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":732892,"/size":12,"@id":"??1?$tip_test@V?$merged_data@U_tip_DxgiSrPerfModeTest@DxgiTipTests@@U12@@details@tip2@@@tip2@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":733516,"/size":12,"@id":"??1?$tip_test@V?$merged_data@U_tip_DxgiSrPerfModeTest@DxgiTipTests@@U12@@details@tip2@@@tip2@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":327072,"/size":508,"@id":"?EnumAdapterByGpuPreference@CDXGIFactory@@UEAAJIW4DXGI_GPU_PREFERENCE@@AEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":660016,"/size":16,"@id":"?GetPrivateData@CD3D12Resource@@W7EAAJAEBU_GUID@@PEAIPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":298848,"/size":316,"@id":"?InsertImplicitSync@CD3D12Device@@UEAAJXZ"}
@@ -14,8 +14,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":631740,"/size":208,"@id":"McTemplateU0hjshd_EtwEventWriteTransfer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":631948,"/size":172,"@id":"McTemplateU0pqppu_EtwEventWriteTransfer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":437696,"/size":104,"@id":"_Init_thread_footer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":822446,"/size":16,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":820473,"/size":30,"@id":"`CD3D12Device::OpenFence'::`1'::catch$7"}
-{"/cfg_edges":[],"/instructions":[],"/rva":806176,"/size":12,"@id":"`CD3D12Device::SetCurrentSwapchainBuffer'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":810937,"/size":46,"@id":"`CDXGIOutputDuplication::Initialize'::`1'::dtor$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":823070,"/size":16,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":821097,"/size":30,"@id":"`CD3D12Device::OpenFence'::`1'::catch$7"}
+{"/cfg_edges":[],"/instructions":[],"/rva":806800,"/size":12,"@id":"`CD3D12Device::SetCurrentSwapchainBuffer'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":811561,"/size":46,"@id":"`CDXGIOutputDuplication::Initialize'::`1'::dtor$4"}
 {"/cfg_edges":[],"/instructions":[],"/rva":342440,"/size":26,"@id":"`CDXGISwapChain::PresentBuffer'::`2'::SAPIETWHelper::~SAPIETWHelper"}

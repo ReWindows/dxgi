@@ -16,8 +16,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":622804,"/size":448,"@id":"?UpdateAppStatus@CDXGISwapChain@@AEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":35744,"/size":76,"@id":"?reserve@?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@QEAAX_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":448688,"/size":176,"@id":"DetourUpdateThread"}
-{"/cfg_edges":[],"/instructions":[],"/rva":818729,"/size":12,"@id":"`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":818303,"/size":30,"@id":"`CModule::InsertFactory'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":818202,"/size":25,"@id":"`HasAnyHdrOutputPaths'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":819353,"/size":12,"@id":"`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":818927,"/size":30,"@id":"`CModule::InsertFactory'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":818826,"/size":25,"@id":"`HasAnyHdrOutputPaths'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":370416,"/size":12,"@id":"`dynamic atexit destructor for 'ProxyWindowClass''"}
-{"/cfg_edges":[],"/instructions":[],"/rva":817084,"/size":52,"@id":"`std::vector<winrt::apartment_context,std::allocator<winrt::apartment_context> >::_Emplace_reallocate<winrt::apartment_context const &>'::`1'::catch$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":817708,"/size":52,"@id":"`std::vector<winrt::apartment_context,std::allocator<winrt::apartment_context> >::_Emplace_reallocate<winrt::apartment_context const &>'::`1'::catch$2"}

@@ -33,12 +33,12 @@
 {"/rva":861344,"/size":0,"/vaddr":6443312288,"@id":"__imp_memcmp"}
 {"/rva":440338,"/size":0,"/vaddr":6442891282,"@id":"_crt_atexit"}
 {"/rva":440532,"/size":0,"/vaddr":6442891476,"@id":"_o_terminate"}
-{"/procedure_size":12,"/rva":807002,"/size":12,"/vaddr":6443257946,"@id":"`CD3D12Device::InitCommandList'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":801872,"/size":12,"/vaddr":6443252816,"@id":"`CDXGIFactory::ValidateSwapChainSource'::`1'::dtor$2"}
-{"/procedure_size":19,"/rva":807063,"/size":19,"/vaddr":6443258007,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$2"}
-{"/procedure_size":12,"/rva":818567,"/size":12,"/vaddr":6443269511,"@id":"`CLazyModule::DCompositionInfo::SetSwapChain'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":818080,"/size":12,"/vaddr":6443269024,"@id":"`GetAppCompatString'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":824563,"/size":12,"/vaddr":6443275507,"@id":"`SREffectRenderPassDx12::CShaderResourceBuilder::MakeSysMemHeapAndResource'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":817428,"/size":12,"/vaddr":6443268372,"@id":"`std::vector<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,std::allocator<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > > >::vector<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,std::allocator<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > > >'::`1'::dtor$0"}
-{"/procedure_size":95,"/rva":815673,"/size":95,"/vaddr":6443266617,"@id":"`wil::details::ResultFromCaughtException_CppWinRt'::`1'::catch$6"}
-{"/rva":1067536,"/size":0,"/vaddr":6443518480,"@id":"api-ms-win-security-sddl-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/procedure_size":12,"/rva":807626,"/size":12,"/vaddr":6443258570,"@id":"`CD3D12Device::InitCommandList'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":802496,"/size":12,"/vaddr":6443253440,"@id":"`CDXGIFactory::ValidateSwapChainSource'::`1'::dtor$2"}
+{"/procedure_size":19,"/rva":807687,"/size":19,"/vaddr":6443258631,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$2"}
+{"/procedure_size":12,"/rva":819191,"/size":12,"/vaddr":6443270135,"@id":"`CLazyModule::DCompositionInfo::SetSwapChain'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":818704,"/size":12,"/vaddr":6443269648,"@id":"`GetAppCompatString'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":825187,"/size":12,"/vaddr":6443276131,"@id":"`SREffectRenderPassDx12::CShaderResourceBuilder::MakeSysMemHeapAndResource'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":818052,"/size":12,"/vaddr":6443268996,"@id":"`std::vector<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,std::allocator<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > > >::vector<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,std::allocator<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > > >'::`1'::dtor$0"}
+{"/procedure_size":95,"/rva":816297,"/size":95,"/vaddr":6443267241,"@id":"`wil::details::ResultFromCaughtException_CppWinRt'::`1'::catch$6"}
+{"/rva":1067608,"/size":0,"/vaddr":6443518552,"@id":"api-ms-win-security-sddl-l1-1-0_NULL_THUNK_DATA_DLN"}

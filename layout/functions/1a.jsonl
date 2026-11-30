@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":729468,"/size":188,"@id":"??$ReportFailure_HrMsg@$00@details@wil@@YAXPEAXIPEBD110J1PEAD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":730092,"/size":188,"@id":"??$ReportFailure_HrMsg@$00@details@wil@@YAXPEAXIPEBD110J1PEAD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":310028,"/size":52,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAB@@@VNoOp@@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@@@VDXGIContractHrBase@@@@QEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":521440,"/size":32,"@id":"?AddRef@?$weak_ref@$00$00@impl@winrt@@UEAAIXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":180864,"/size":468,"@id":"?CreateDecodeSwapChainForCompositionSurfaceHandle@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAXPEAUDXGI_DECODE_SWAP_CHAIN_DESC@@PEAUIDXGIResource@@PEAUIDXGIOutput@@PEAPEAUIDXGIDecodeSwapChain@@@Z"}
@@ -12,5 +12,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":682484,"/size":180,"@id":"SdbpIsSdbCapabilityPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":460644,"/size":139,"@id":"__imp_load_QueryFinalGPUPreferenceDecision"}
 {"/cfg_edges":[],"/instructions":[],"/rva":440146,"/size":12,"@id":"_initterm_e"}
-{"/cfg_edges":[],"/instructions":[],"/rva":816956,"/size":12,"@id":"`CDXGIOutput::GetDwmDescImpl'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":804989,"/size":19,"@id":"`CLazyModule::CLazyModule'::`1'::dtor$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":817580,"/size":12,"@id":"`CDXGIOutput::GetDwmDescImpl'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":805613,"/size":19,"@id":"`CLazyModule::CLazyModule'::`1'::dtor$4"}

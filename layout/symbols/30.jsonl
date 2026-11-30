@@ -16,17 +16,17 @@
 {"/rva":545056,"/size":60,"/vaddr":6442996000,"@id":"?QueryInterface@marshaler@?1??make_marshaler@impl@winrt@@YAHPEAUtype@?$abi@UIUnknown@Foundation@Windows@winrt@@X@34@PEAPEAX@Z@UEAAHAEBUguid@4@1@Z"}
 {"/rva":547312,"/size":144,"/vaddr":6442998256,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_AutoSR_2608@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
 {"/rva":378736,"/size":0,"/vaddr":6442829680,"@id":"?_Change_array@?$vector@PEAUHDRConvertCb@@V?$allocator@PEAUHDRConvertCb@@@std@@@std@@AEAAXQEAPEAUHDRConvertCb@@_K1@Z"}
-{"/rva":766600,"/size":36,"/vaddr":6443217544,"@id":"?complete@?$tip_test@V?$merged_data@U_tip_DxgiSrPerfModeTest@DxgiTipTests@@U12@@details@tip2@@@tip2@@QEAAXXZ"}
+{"/rva":767224,"/size":36,"/vaddr":6443218168,"@id":"?complete@?$tip_test@V?$merged_data@U_tip_DxgiSrPerfModeTest@DxgiTipTests@@U12@@details@tip2@@@tip2@@QEAAXXZ"}
 {"/rva":564416,"/size":152,"/vaddr":6443015360,"@id":"?resume_apartment_on_threadpool@impl@winrt@@YAXAEBU?$com_ptr@UIContextCallback@impl@winrt@@@2@U?$coroutine_handle@X@experimental@std@@PEAH@Z"}
 {"/rva":425620,"/size":176,"/vaddr":6442876564,"@id":"SdbQueryDataEx"}
 {"/rva":860248,"/size":0,"/vaddr":6443311192,"@id":"__imp_RegNotifyChangeKeyValue"}
 {"/rva":860976,"/size":0,"/vaddr":6443311920,"@id":"__imp__wcsicmp"}
 {"/rva":455000,"/size":18,"/vaddr":6442905944,"@id":"__imp_load_SetWindowDisplayAffinity"}
-{"/procedure_size":12,"/rva":802804,"/size":12,"/vaddr":6443253748,"@id":"`CDXGIFactory::CreateSwapChainImpl'::`1'::dtor$3"}
-{"/procedure_size":12,"/rva":808731,"/size":12,"/vaddr":6443259675,"@id":"`CDXGIOutput::TakeOwnershipImpl'::`1'::dtor$1"}
-{"/procedure_size":12,"/rva":806365,"/size":12,"/vaddr":6443257309,"@id":"`CDXGISwapChain::BindToDwm'::`1'::dtor$2"}
-{"/procedure_size":39,"/rva":808686,"/size":39,"/vaddr":6443259630,"@id":"`CDXGISwapChain::CreateFullscreenObjects'::`1'::dtor$2"}
-{"/procedure_size":12,"/rva":823940,"/size":12,"/vaddr":6443274884,"@id":"`CPaperWhiteBrightnessListener::RegisterCallback'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":823466,"/size":12,"/vaddr":6443274410,"@id":"`std::map<std::basic_string<char,std::char_traits<char>,std::allocator<char> >,std::vector<unsigned long,std::allocator<unsigned long> >,std::less<std::basic_string<char,std::char_traits<char>,std::allocator<char> > >,std::allocator<std::pair<std::basic_string<char,std::char_traits<char>,std::allocator<char> > const ,std::vector<unsigned long,std::allocator<unsigned long> > > > >::_Try_emplace<std::basic_string<char,std::char_traits<char>,std::allocator<char> > const &>'::`1'::dtor$1"}
-{"/procedure_size":39,"/rva":817249,"/size":39,"/vaddr":6443268193,"@id":"`std::vector<unsigned short,std::allocator<unsigned short> >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$0"}
+{"/procedure_size":12,"/rva":803428,"/size":12,"/vaddr":6443254372,"@id":"`CDXGIFactory::CreateSwapChainImpl'::`1'::dtor$3"}
+{"/procedure_size":12,"/rva":809355,"/size":12,"/vaddr":6443260299,"@id":"`CDXGIOutput::TakeOwnershipImpl'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":806989,"/size":12,"/vaddr":6443257933,"@id":"`CDXGISwapChain::BindToDwm'::`1'::dtor$2"}
+{"/procedure_size":39,"/rva":809310,"/size":39,"/vaddr":6443260254,"@id":"`CDXGISwapChain::CreateFullscreenObjects'::`1'::dtor$2"}
+{"/procedure_size":12,"/rva":824564,"/size":12,"/vaddr":6443275508,"@id":"`CPaperWhiteBrightnessListener::RegisterCallback'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":824090,"/size":12,"/vaddr":6443275034,"@id":"`std::map<std::basic_string<char,std::char_traits<char>,std::allocator<char> >,std::vector<unsigned long,std::allocator<unsigned long> >,std::less<std::basic_string<char,std::char_traits<char>,std::allocator<char> > >,std::allocator<std::pair<std::basic_string<char,std::char_traits<char>,std::allocator<char> > const ,std::vector<unsigned long,std::allocator<unsigned long> > > > >::_Try_emplace<std::basic_string<char,std::char_traits<char>,std::allocator<char> > const &>'::`1'::dtor$1"}
+{"/procedure_size":39,"/rva":817873,"/size":39,"/vaddr":6443268817,"@id":"`std::vector<unsigned short,std::allocator<unsigned short> >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$0"}
 {"/rva":508148,"/size":228,"/vaddr":6442959092,"@id":"wil_details_FeatureReporting_IncrementOpportunityInCache"}

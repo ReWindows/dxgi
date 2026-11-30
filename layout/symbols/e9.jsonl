@@ -9,7 +9,7 @@
 {"/rva":899232,"/size":0,"/vaddr":6443350176,"@id":"??_C@_0CH@MCDBOGHK@Failed?5to?5write?5notification?5ET@"}
 {"/rva":465568,"/size":0,"/vaddr":6442916512,"@id":"??_E?$__base@$$A6AXAEBUAUTOHDR_STRENGTH_WNF@@@Z@__function@wistd@@UEAAPEAXI@Z"}
 {"/rva":175696,"/size":608,"/vaddr":6442626640,"@id":"?BltRegion@CDXGISwapChain@@QEAAXPEAUIDXGIResource@@0PEBUSUBRESOURCE_BLT_MAP@@PEAUHRGN__@@PEBUtagPOINT@@@Z"}
-{"/rva":748556,"/size":132,"/vaddr":6443199500,"@id":"?GetAspectRatioCorrectDimensions@@YAXAEBI000PEAUtagRECT@@@Z"}
+{"/rva":749180,"/size":132,"/vaddr":6443200124,"@id":"?GetAspectRatioCorrectDimensions@@YAXAEBI000PEAUtagRECT@@@Z"}
 {"/rva":365984,"/size":32,"/vaddr":6442816928,"@id":"?GetMultiplaneOverlayCaps@CDXGISwapChainDWMLegacy@@UEAAJPEAUDXGI_MULTIPLANE_OVERLAY_CAPS@@@Z"}
 {"/rva":433664,"/size":128,"/vaddr":6442884608,"@id":"?LogMultiSwapChainPresentEvent@CDXGITelemetryHelper@@QEAAXXZ"}
 {"/rva":591776,"/size":16,"/vaddr":6443042720,"@id":"?QueryInterface@?$CComObject@VCDXGIFactory@@@ATL@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
@@ -23,12 +23,12 @@
 {"/rva":1107624,"/size":0,"/vaddr":6443558568,"@id":"Feature_Arm64XMatching__private_reporting"}
 {"/rva":671276,"/size":20,"/vaddr":6443122220,"@id":"Feature_CompatPreallocatedVelocity55922060__private_IsEnabledFallback"}
 {"/rva":885576,"/size":0,"/vaddr":6443336520,"@id":"IDXGISwapChainPartner_SetTargetRect_Stop"}
-{"/rva":1060112,"/size":0,"/vaddr":6443511056,"@id":"_CTA1?AVCAtlException@ATL@@"}
+{"/rva":1060128,"/size":0,"/vaddr":6443511072,"@id":"_CTA1?AVCAtlException@ATL@@"}
 {"/rva":860256,"/size":0,"/vaddr":6443311200,"@id":"__imp_RegGetValueW"}
 {"/rva":460783,"/size":18,"/vaddr":6442911727,"@id":"__imp_load_RegisterUserSettingChangedCallback"}
 {"/rva":890048,"/size":0,"/vaddr":6443340992,"@id":"__sz_ext_ms_win_ntuser_window_l1_1_0_dll"}
 {"/rva":460427,"/size":0,"/vaddr":6442911371,"@id":"__tailMerge_ext_ms_win_dx_dxdbhelper_l1_1_3_dll"}
 {"/rva":862576,"/size":0,"/vaddr":6443313520,"@id":"__xt_a"}
-{"/procedure_size":12,"/rva":818585,"/size":12,"/vaddr":6443269529,"@id":"`CLazyModule::DCompositionInfo::UpdateComposition'::`1'::dtor$2"}
+{"/procedure_size":12,"/rva":819209,"/size":12,"/vaddr":6443270153,"@id":"`CLazyModule::DCompositionInfo::UpdateComposition'::`1'::dtor$2"}
 {"/rva":1096240,"/size":0,"/vaddr":6443547184,"@id":"g_tip_details_kernelbaseModuleHandle"}
 {"/rva":860008,"/size":0,"/vaddr":6443310952,"@id":"api-ms-win-core-memory-l1-1-0_NULL_THUNK_DATA"}

@@ -11,7 +11,7 @@
 {"/rva":895632,"/size":0,"/vaddr":6443346576,"@id":"??_C@_0CD@LHLBBGDM@Failed?5to?5acquire?5mode?5change?5l@"}
 {"/rva":887872,"/size":0,"/vaddr":6443338816,"@id":"??_C@_0M@NIAMCPON@SymFromName@"}
 {"/rva":465632,"/size":0,"/vaddr":6442916576,"@id":"??_E?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAAPEAXI@Z"}
-{"/rva":736992,"/size":344,"/vaddr":6443187936,"@id":"?Cleanup@CSREffectDx12@@UEAAX_N@Z"}
+{"/rva":737616,"/size":344,"/vaddr":6443188560,"@id":"?Cleanup@CSREffectDx12@@UEAAX_N@Z"}
 {"/rva":345040,"/size":76,"/vaddr":6442795984,"@id":"?CloseKernelHandle@CDXGIAdapter@@UEAAJPEAX@Z"}
 {"/rva":240160,"/size":32,"/vaddr":6442691104,"@id":"?EnsureSubscribedToFeatureConfigurationChanges@details@wil@@YAIXZ"}
 {"/rva":250872,"/size":52,"/vaddr":6442701816,"@id":"?GetLastErrorFailHr@details@wil@@YAJXZ"}
@@ -35,5 +35,5 @@
 {"/rva":1151888,"/size":0,"/vaddr":6443602832,"@id":"__imp_SelectObject"}
 {"/rva":453865,"/size":139,"/vaddr":6442904809,"@id":"__imp_load_ReleaseDC"}
 {"/rva":891312,"/size":0,"/vaddr":6443342256,"@id":"__sz_api_ms_win_core_winrt_error_l1_1_1_dll"}
-{"/procedure_size":40,"/rva":806907,"/size":40,"/vaddr":6443257851,"@id":"`CD3D12Device::WaitForFence'::`1'::catch$1"}
-{"/procedure_size":19,"/rva":811912,"/size":19,"/vaddr":6443262856,"@id":"`CDXGISwapChain::HybridInfo::HybridInfo'::`1'::dtor$5"}
+{"/procedure_size":40,"/rva":807531,"/size":40,"/vaddr":6443258475,"@id":"`CD3D12Device::WaitForFence'::`1'::catch$1"}
+{"/procedure_size":19,"/rva":812536,"/size":19,"/vaddr":6443263480,"@id":"`CDXGISwapChain::HybridInfo::HybridInfo'::`1'::dtor$5"}

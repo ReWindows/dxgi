@@ -16,19 +16,19 @@
 {"/rva":217600,"/size":112,"/vaddr":6442668544,"@id":"?StringCchCopyW@@YAJPEAG_KPEBG@Z"}
 {"/rva":876544,"/size":0,"/vaddr":6443327488,"@id":"?__WIL_WNF_WIL_FEATURE_DEVICE_USAGE_TRACKING_1@@3U__WIL__WNF_STATE_NAME@@B"}
 {"/rva":1099464,"/size":0,"/vaddr":6443550408,"@id":"?g_ShimmedAppCompatString@@3PEBDEB"}
-{"/rva":1108096,"/size":0,"/vaddr":6443559040,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_AutoSR_ShellExecAsync@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_AutoSR_ShellExecAsync@@@details@3@XZ@4V453@A"}
-{"/rva":787188,"/size":276,"/vaddr":6443238132,"@id":"AslpFileGetCrcChecksum"}
+{"/rva":1108112,"/size":0,"/vaddr":6443559056,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_AutoSR_ShellExecAsync@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_AutoSR_ShellExecAsync@@@details@3@XZ@4V453@A"}
+{"/rva":787812,"/size":276,"/vaddr":6443238756,"@id":"AslpFileGetCrcChecksum"}
 {"/rva":871064,"/size":0,"/vaddr":6443322008,"@id":"IDXGISwapChain_Present_Start"}
 {"/rva":302300,"/size":168,"/vaddr":6442753244,"@id":"McTemplateU0ppqpt_EtwEventWriteTransfer"}
 {"/rva":674480,"/size":640,"/vaddr":6443125424,"@id":"SdbpCheckMatchingFiles"}
-{"/rva":1074912,"/size":0,"/vaddr":6443525856,"@id":"__IMPORT_DESCRIPTOR_ntdll"}
-{"/rva":1075792,"/size":0,"/vaddr":6443526736,"@id":"__NULL_IMPORT_DESCRIPTOR"}
+{"/rva":1074992,"/size":0,"/vaddr":6443525936,"@id":"__IMPORT_DESCRIPTOR_ntdll"}
+{"/rva":1075872,"/size":0,"/vaddr":6443526816,"@id":"__NULL_IMPORT_DESCRIPTOR"}
 {"/rva":859888,"/size":0,"/vaddr":6443310832,"@id":"__imp_GetModuleFileNameA"}
 {"/rva":456013,"/size":0,"/vaddr":6442906957,"@id":"__tailMerge_ext_ms_win_rtcore_ntuser_dpi_l1_1_0_dll"}
 {"/rva":873792,"/size":0,"/vaddr":6443324736,"@id":"__xmm@00000001000000010000000100000001"}
-{"/procedure_size":16,"/rva":808420,"/size":16,"/vaddr":6443259364,"@id":"`CDXGISwapChain::ScenarioResizeTarget'::`1'::dtor$13"}
-{"/procedure_size":12,"/rva":816297,"/size":12,"/vaddr":6443267241,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGIIndirectSwapChain>::SetPrivateDataHelper'::`1'::dtor$3"}
-{"/procedure_size":12,"/rva":806853,"/size":12,"/vaddr":6443257797,"@id":"`CMTUseCountedObject<CDXGISwapChainApplicationClass>::CMTUseCountedObject<CDXGISwapChainApplicationClass>'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":802144,"/size":12,"/vaddr":6443253088,"@id":"`CModule::EnsureDetour'::`1'::dtor$1"}
-{"/procedure_size":12,"/rva":802162,"/size":12,"/vaddr":6443253106,"@id":"`std::_Tree_temp_node<std::allocator<std::_Tree_node<std::pair<_LUID const ,bool>,void *> > >::_Tree_temp_node<std::allocator<std::_Tree_node<std::pair<_LUID const ,bool>,void *> > ><std::piecewise_construct_t const &,std::tuple<_LUID const &>,std::tuple<> >'::`1'::dtor$1"}
+{"/procedure_size":16,"/rva":809044,"/size":16,"/vaddr":6443259988,"@id":"`CDXGISwapChain::ScenarioResizeTarget'::`1'::dtor$13"}
+{"/procedure_size":12,"/rva":816921,"/size":12,"/vaddr":6443267865,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGIIndirectSwapChain>::SetPrivateDataHelper'::`1'::dtor$3"}
+{"/procedure_size":12,"/rva":807477,"/size":12,"/vaddr":6443258421,"@id":"`CMTUseCountedObject<CDXGISwapChainApplicationClass>::CMTUseCountedObject<CDXGISwapChainApplicationClass>'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":802768,"/size":12,"/vaddr":6443253712,"@id":"`CModule::EnsureDetour'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":802786,"/size":12,"/vaddr":6443253730,"@id":"`std::_Tree_temp_node<std::allocator<std::_Tree_node<std::pair<_LUID const ,bool>,void *> > >::_Tree_temp_node<std::allocator<std::_Tree_node<std::pair<_LUID const ,bool>,void *> > ><std::piecewise_construct_t const &,std::tuple<_LUID const &>,std::tuple<> >'::`1'::dtor$1"}
 {"/rva":859968,"/size":0,"/vaddr":6443310912,"@id":"api-ms-win-core-localization-l1-2-0_NULL_THUNK_DATA"}

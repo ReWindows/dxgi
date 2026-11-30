@@ -22,9 +22,9 @@
 {"/rva":32096,"/size":188,"/vaddr":6442483040,"@id":"?IsProcessDWM@@YAHXZ"}
 {"/rva":593552,"/size":32,"/vaddr":6443044496,"@id":"?Release@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WKA@EAAKXZ"}
 {"/rva":155464,"/size":224,"/vaddr":6442606408,"@id":"?ReleaseHybridFSSurfaces@CDXGISwapChain@@AEAAXXZ"}
-{"/rva":764512,"/size":1628,"/vaddr":6443215456,"@id":"?WriteResourceToDisk@@YAJPEAUID3D12Resource@@IIPEBG@Z"}
+{"/rva":765136,"/size":1628,"/vaddr":6443216080,"@id":"?WriteResourceToDisk@@YAJPEAUID3D12Resource@@IIPEBG@Z"}
 {"/rva":317584,"/size":0,"/vaddr":6442768528,"@id":"?_Rrotate@?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBU_LUID@@_N@std@@@std@@@std@@QEAAXPEAU?$_Tree_node@U?$pair@$$CBU_LUID@@_N@std@@PEAX@2@@Z"}
-{"/rva":782320,"/size":152,"/vaddr":6443233264,"@id":"AslStringSearchA"}
+{"/rva":782944,"/size":152,"/vaddr":6443233888,"@id":"AslStringSearchA"}
 {"/rva":1096576,"/size":0,"/vaddr":6443547520,"@id":"Feature_DXGI_CompatShimLogging__private_cppFeatureState"}
 {"/rva":860520,"/size":0,"/vaddr":6443311464,"@id":"__imp_CreateSemaphoreExW"}
 {"/rva":859736,"/size":0,"/vaddr":6443310680,"@id":"__imp_GetProcessHeap"}
@@ -32,9 +32,9 @@
 {"/rva":861304,"/size":0,"/vaddr":6443312248,"@id":"__imp_wcsstr"}
 {"/rva":455578,"/size":0,"/vaddr":6442906522,"@id":"__tailMerge_ext_ms_win_ntuser_keyboard_l1_1_0_dll"}
 {"/rva":989104,"/size":0,"/vaddr":6443440048,"@id":"__xmm@00000003000000030000000300000000"}
-{"/procedure_size":47,"/rva":806419,"/size":47,"/vaddr":6443257363,"@id":"`CDXGISwapChain::CreateBuffers'::`1'::catch$5"}
-{"/procedure_size":12,"/rva":804326,"/size":12,"/vaddr":6443255270,"@id":"`CDXGISwapChain::GetDirectFlipAddRefedOutput'::`1'::dtor$2"}
-{"/procedure_size":12,"/rva":813672,"/size":12,"/vaddr":6443264616,"@id":"`CLazyModule::ETWRundown'::`1'::dtor$2"}
-{"/procedure_size":12,"/rva":801872,"/size":12,"/vaddr":6443252816,"@id":"`ConvertingRotatingStretchBlt'::`1'::dtor$0"}
+{"/procedure_size":47,"/rva":807043,"/size":47,"/vaddr":6443257987,"@id":"`CDXGISwapChain::CreateBuffers'::`1'::catch$5"}
+{"/procedure_size":12,"/rva":804950,"/size":12,"/vaddr":6443255894,"@id":"`CDXGISwapChain::GetDirectFlipAddRefedOutput'::`1'::dtor$2"}
+{"/procedure_size":12,"/rva":814296,"/size":12,"/vaddr":6443265240,"@id":"`CLazyModule::ETWRundown'::`1'::dtor$2"}
+{"/procedure_size":12,"/rva":802496,"/size":12,"/vaddr":6443253440,"@id":"`ConvertingRotatingStretchBlt'::`1'::dtor$0"}
 {"/procedure_size":632,"/rva":443584,"/size":632,"/vaddr":6442894528,"@id":"detour_alloc_trampoline"}
 {"/rva":859928,"/size":0,"/vaddr":6443310872,"@id":"api-ms-win-core-libraryloader-l1-2-0_NULL_THUNK_DATA"}

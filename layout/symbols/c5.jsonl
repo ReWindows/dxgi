@@ -23,11 +23,11 @@
 {"/rva":876800,"/size":0,"/vaddr":6443327744,"@id":"EventProfileStop"}
 {"/rva":893072,"/size":0,"/vaddr":6443344016,"@id":"EventReCreateSwapChainBufferForHardwareProtection"}
 {"/rva":858024,"/size":0,"/vaddr":6443308968,"@id":"Feature_CompatPreallocatedVelocity55922071__private_requiresFeatures"}
-{"/rva":1061904,"/size":0,"/vaddr":6443512848,"@id":"Feature_DXGI_VailMPO__descriptor"}
+{"/rva":1061920,"/size":0,"/vaddr":6443512864,"@id":"Feature_DXGI_VailMPO__descriptor"}
 {"/rva":676880,"/size":300,"/vaddr":6443127824,"@id":"SdbpCheckMatchingText"}
 {"/rva":876944,"/size":0,"/vaddr":6443327888,"@id":"_GUID_30961379_4609_4a41_998e_54fe567ee0c1"}
 {"/rva":860744,"/size":0,"/vaddr":6443311688,"@id":"__imp_WaitForThreadpoolTimerCallbacks"}
 {"/rva":989000,"/size":0,"/vaddr":6443439944,"@id":"__real@40a00000"}
 {"/rva":891552,"/size":0,"/vaddr":6443342496,"@id":"__sz_ext_ms_mf_pal_l2_1_0_dll"}
 {"/rva":891648,"/size":0,"/vaddr":6443342592,"@id":"__sz_ext_ms_win_dx_dxdbhelper_l1_1_2_dll"}
-{"/rva":1072784,"/size":0,"/vaddr":6443523728,"@id":"OLEAUT32_NULL_THUNK_DATA_DLB"}
+{"/rva":1072856,"/size":0,"/vaddr":6443523800,"@id":"OLEAUT32_NULL_THUNK_DATA_DLB"}

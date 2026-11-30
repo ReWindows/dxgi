@@ -24,16 +24,16 @@
 {"/rva":1107496,"/size":0,"/vaddr":6443558440,"@id":"Feature_CompatPreallocatedVelocity55922067__private_reporting"}
 {"/rva":1107480,"/size":0,"/vaddr":6443558424,"@id":"Feature_CompatPreallocatedVelocity55922069__private_reporting"}
 {"/rva":914920,"/size":0,"/vaddr":6443365864,"@id":"Feature_Standalone_26_09_NonSec_logged_traits"}
-{"/rva":1065488,"/size":0,"/vaddr":6443516432,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_rtcore_gdi_devcaps_l1_1_0_dll"}
-{"/rva":1074872,"/size":0,"/vaddr":6443525816,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-crt-runtime-l1-1-0"}
+{"/rva":1065560,"/size":0,"/vaddr":6443516504,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_rtcore_gdi_devcaps_l1_1_0_dll"}
+{"/rva":1074952,"/size":0,"/vaddr":6443525896,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-crt-runtime-l1-1-0"}
 {"/rva":1152048,"/size":0,"/vaddr":6443602992,"@id":"__imp_AttachThreadInput"}
 {"/rva":859720,"/size":0,"/vaddr":6443310664,"@id":"__imp_HeapReAlloc"}
 {"/rva":862008,"/size":0,"/vaddr":6443312952,"@id":"__imp_RtlInitUnicodeString"}
 {"/rva":862160,"/size":0,"/vaddr":6443313104,"@id":"__imp_RtlxAnsiStringToUnicodeSize"}
 {"/procedure_size":40,"/rva":437648,"/size":40,"/vaddr":6442888592,"@id":"__scrt_uninitialize_thread_safe_statics"}
 {"/rva":440218,"/size":12,"/vaddr":6442891162,"@id":"_o___std_type_info_destroy_list"}
-{"/procedure_size":12,"/rva":802126,"/size":12,"/vaddr":6443253070,"@id":"`CDXGIAdapter::RegisterHardwareContentProtectionTeardownStatusEvent'::`1'::dtor$0"}
-{"/procedure_size":19,"/rva":807575,"/size":19,"/vaddr":6443258519,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$21"}
-{"/procedure_size":12,"/rva":805616,"/size":12,"/vaddr":6443256560,"@id":"`CDXGISwapChain::CreateEffectsD3D12DeviceAndQueue'::`1'::dtor$5"}
-{"/procedure_size":16,"/rva":804920,"/size":16,"/vaddr":6443255864,"@id":"`CLazyModule::CLazyModule'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":802750,"/size":12,"/vaddr":6443253694,"@id":"`CDXGIAdapter::RegisterHardwareContentProtectionTeardownStatusEvent'::`1'::dtor$0"}
+{"/procedure_size":19,"/rva":808199,"/size":19,"/vaddr":6443259143,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$21"}
+{"/procedure_size":12,"/rva":806240,"/size":12,"/vaddr":6443257184,"@id":"`CDXGISwapChain::CreateEffectsD3D12DeviceAndQueue'::`1'::dtor$5"}
+{"/procedure_size":16,"/rva":805544,"/size":16,"/vaddr":6443256488,"@id":"`CLazyModule::CLazyModule'::`1'::dtor$1"}
 {"/procedure_size":12,"/rva":373248,"/size":12,"/vaddr":6442824192,"@id":"`dynamic atexit destructor for 'g_DXGKernel''"}
