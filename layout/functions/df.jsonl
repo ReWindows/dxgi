@@ -1,19 +1,19 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":311896,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_OPENSYNCOBJECTFROMNTHANDLE *)>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":275260,"/size":264,"@id":"??0CDXGIOutputDuplication@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":555376,"/size":80,"@id":"??_E?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$Implements@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$ITypedEventHandler@PEAVCompositorController@Core@Composition@UI@Windows@@PEAUIInspectable@@@Foundation@Windows@@VFtmBase@23@@23@@WRL@Microsoft@@UEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":602368,"/size":16,"@id":"?AddRef@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@WBA@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":444556,"/size":88,"@id":"?GetDeviceFlipExSemaphoreHandle@CDXGISwapChain@@QEAAPEAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":640864,"/size":192,"@id":"?GetSourceRect@CDXGISwapChain@@UEAAJPEAUtagRECT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":409092,"/size":92,"@id":"?InitializeDX12InterfaceSupport@CDXGISwapChain@@AEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":620608,"/size":32,"@id":"?Release@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WKI@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":517392,"/size":124,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_10_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":520624,"/size":132,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_TestGateImp@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":383776,"/size":64,"@id":"?SetEffectTypeUserMode@DXGI_EFFECT_STATE@@QEAAXEW4DXGI_EFFECT_MODE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":311912,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_OPENSYNCOBJECTFROMNTHANDLE *)>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":275276,"/size":264,"@id":"??0CDXGIOutputDuplication@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":555408,"/size":80,"@id":"??_E?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$Implements@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$ITypedEventHandler@PEAVCompositorController@Core@Composition@UI@Windows@@PEAUIInspectable@@@Foundation@Windows@@VFtmBase@23@@23@@WRL@Microsoft@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":603152,"/size":16,"@id":"?AddRef@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@WBA@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":444588,"/size":88,"@id":"?GetDeviceFlipExSemaphoreHandle@CDXGISwapChain@@QEAAPEAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":641648,"/size":192,"@id":"?GetSourceRect@CDXGISwapChain@@UEAAJPEAUtagRECT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":409108,"/size":92,"@id":"?InitializeDX12InterfaceSupport@CDXGISwapChain@@AEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":621392,"/size":32,"@id":"?Release@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WKI@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":517424,"/size":124,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_10_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":520656,"/size":132,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_TestGateImp@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":383792,"/size":64,"@id":"?SetEffectTypeUserMode@DXGI_EFFECT_STATE@@QEAAXEW4DXGI_EFFECT_MODE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":140064,"/size":124,"@id":"?SetMetaData@CDXGIIndirectSwapChain@@UEAAJIPEAXH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":430028,"/size":308,"@id":"?WaitForIdle@EffectsInfo@CDXGISwapChain@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":444196,"/size":56,"@id":"AslPathGetFileNamePart"}
-{"/cfg_edges":[],"/instructions":[],"/rva":694992,"/size":20,"@id":"Feature_CompatPreallocatedVelocity55922074__private_IsEnabledFallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":283460,"/size":83,"@id":"RtlStringCopyWorkerW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":794908,"/size":40,"@id":"RtlUShortAdd"}
-{"/cfg_edges":[],"/instructions":[],"/rva":463087,"/size":139,"@id":"__imp_load_SelectObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":831469,"/size":44,"@id":"`std::vector<CDestructionNotifier::CallbackRecord,std::allocator<CDestructionNotifier::CallbackRecord> >::_Emplace_reallocate<CDestructionNotifier::CallbackRecord>'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":430060,"/size":308,"@id":"?WaitForIdle@EffectsInfo@CDXGISwapChain@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":444228,"/size":56,"@id":"AslPathGetFileNamePart"}
+{"/cfg_edges":[],"/instructions":[],"/rva":695808,"/size":20,"@id":"Feature_CompatPreallocatedVelocity55922074__private_IsEnabledFallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":283476,"/size":83,"@id":"RtlStringCopyWorkerW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":795724,"/size":40,"@id":"RtlUShortAdd"}
+{"/cfg_edges":[],"/instructions":[],"/rva":463119,"/size":139,"@id":"__imp_load_SelectObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":832285,"/size":44,"@id":"`std::vector<CDestructionNotifier::CallbackRecord,std::allocator<CDestructionNotifier::CallbackRecord> >::_Emplace_reallocate<CDestructionNotifier::CallbackRecord>'::`1'::catch$0"}

@@ -1,18 +1,18 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":357224,"/size":88,"@id":"??$_Erase_tree@V?$allocator@U?$_Tree_node@U?$pair@$$CBKV?$function@$$A6AXXZ@std@@@std@@PEAX@std@@@std@@@?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBKV?$function@$$A6AXXZ@std@@@std@@@std@@@std@@QEAAXAEAV?$allocator@U?$_Tree_node@U?$pair@$$CBKV?$function@$$A6AXXZ@std@@@std@@PEAX@std@@@1@PEAU?$_Tree_node@U?$pair@$$CBKV?$function@$$A6AXXZ@std@@@std@@PEAX@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":557784,"/size":136,"@id":"?ClearResolutionFilterQuirks@CModule@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":604892,"/size":148,"@id":"?CreateIndirectSwapChainWithLockOwnerImpl@CDXGIFactory@@AEAAJPEAUILockOwner@@AEBUTConstructorArgs@CDXGIIndirectSwapChain@@PEAPEAV4@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":685104,"/size":48,"@id":"?CreateSharedHandleInternal@CD3D12Resource@@UEAAJPEBU_SECURITY_ATTRIBUTES@@KPEBGPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":779628,"/size":136,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_AutoSR_Allow10BitAlways@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":230256,"/size":616,"@id":"?SetMaximumFrameLatency@CDXGISwapChain@@UEAAJI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":357240,"/size":88,"@id":"??$_Erase_tree@V?$allocator@U?$_Tree_node@U?$pair@$$CBKV?$function@$$A6AXXZ@std@@@std@@PEAX@std@@@std@@@?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBKV?$function@$$A6AXXZ@std@@@std@@@std@@@std@@QEAAXAEAV?$allocator@U?$_Tree_node@U?$pair@$$CBKV?$function@$$A6AXXZ@std@@@std@@PEAX@std@@@1@PEAU?$_Tree_node@U?$pair@$$CBKV?$function@$$A6AXXZ@std@@@std@@PEAX@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":557816,"/size":136,"@id":"?ClearResolutionFilterQuirks@CModule@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":605676,"/size":148,"@id":"?CreateIndirectSwapChainWithLockOwnerImpl@CDXGIFactory@@AEAAJPEAUILockOwner@@AEBUTConstructorArgs@CDXGIIndirectSwapChain@@PEAPEAV4@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":685920,"/size":48,"@id":"?CreateSharedHandleInternal@CD3D12Resource@@UEAAJPEBU_SECURITY_ATTRIBUTES@@KPEBGPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":780444,"/size":136,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_AutoSR_Allow10BitAlways@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":230272,"/size":616,"@id":"?SetMaximumFrameLatency@CDXGISwapChain@@UEAAJI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":40672,"/size":992,"@id":"?SetOrdinalAndTakeRef@CDXGIAdapter@@QEAAXIPEAVCDXGIFactory@@PEAUHINSTANCE__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":650972,"/size":116,"@id":"?push_back@write_buffer@tson@@QEAA_NPEBX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":588768,"/size":40,"@id":"?subtract_reference@?$root_implements@Upromise_type@?$coroutine_traits@UIAsyncAction@Foundation@Windows@winrt@@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@experimental@std@@UIAsyncAction@Foundation@Windows@winrt@@UIAsyncInfo@678@@impl@winrt@@IEAAIXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":484368,"/size":352,"@id":"?what@ResultException@wil@@UEBAPEBDXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":457520,"/size":16,"@id":"DetourTransactionCommit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":694380,"/size":20,"@id":"Feature_CompatPreallocatedVelocity55922064__private_IsEnabledFallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":287932,"/size":132,"@id":"SdbpGetMappedTagData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":403232,"/size":256,"@id":"SdbpGetPathAppPatch"}
-{"/cfg_edges":[],"/instructions":[],"/rva":462301,"/size":18,"@id":"__imp_load_GetMonitorInfoW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":468090,"/size":18,"@id":"__imp_load_GetPackageInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":816992,"/size":32,"@id":"_guard_dispatch_icall"}
-{"/cfg_edges":[],"/instructions":[],"/rva":378800,"/size":25,"@id":"`dynamic initializer for 'g_Module''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":651788,"/size":116,"@id":"?push_back@write_buffer@tson@@QEAA_NPEBX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":589552,"/size":40,"@id":"?subtract_reference@?$root_implements@Upromise_type@?$coroutine_traits@UIAsyncAction@Foundation@Windows@winrt@@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@experimental@std@@UIAsyncAction@Foundation@Windows@winrt@@UIAsyncInfo@678@@impl@winrt@@IEAAIXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":484400,"/size":352,"@id":"?what@ResultException@wil@@UEBAPEBDXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":457552,"/size":16,"@id":"DetourTransactionCommit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":695196,"/size":20,"@id":"Feature_CompatPreallocatedVelocity55922064__private_IsEnabledFallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":287948,"/size":132,"@id":"SdbpGetMappedTagData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":403248,"/size":256,"@id":"SdbpGetPathAppPatch"}
+{"/cfg_edges":[],"/instructions":[],"/rva":462333,"/size":18,"@id":"__imp_load_GetMonitorInfoW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":468122,"/size":18,"@id":"__imp_load_GetPackageInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":817808,"/size":32,"@id":"_guard_dispatch_icall"}
+{"/cfg_edges":[],"/instructions":[],"/rva":378816,"/size":25,"@id":"`dynamic initializer for 'g_Module''"}

@@ -1,16 +1,16 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":258112,"/size":76,"@id":"??1?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?UnregisterWilFeatureConfigurationChange@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":557548,"/size":236,"@id":"?Cancel@?$promise_base@Upromise_type@?$coroutine_traits@UIAsyncAction@Foundation@Windows@winrt@@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@experimental@std@@UIAsyncAction@Foundation@Windows@winrt@@X@impl@winrt@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":258128,"/size":76,"@id":"??1?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?UnregisterWilFeatureConfigurationChange@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":557580,"/size":236,"@id":"?Cancel@?$promise_base@Upromise_type@?$coroutine_traits@UIAsyncAction@Foundation@Windows@winrt@@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@experimental@std@@UIAsyncAction@Foundation@Windows@winrt@@X@impl@winrt@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":57248,"/size":260,"@id":"?CheckMonitorPowerAndVidPnOwnership@CDXGISwapChain@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":605476,"/size":572,"@id":"?CreateOutputFromHandle@CDXGIFactory@@QEAAJPEAUIUnknown@@PEAXPEAPEAUIDXGIOutput@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":606260,"/size":572,"@id":"?CreateOutputFromHandle@CDXGIFactory@@QEAAJPEAUIUnknown@@PEAXPEAPEAUIDXGIOutput@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":97072,"/size":236,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_Detours@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":106800,"/size":124,"@id":"?GetCrossAdapterFenceFlags@CDXGISwapChain@@AEAAIXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":325744,"/size":192,"@id":"?MonitorEnumProc@CDXGIOutput@@CAHPEAUHMONITOR__@@PEAUHDC__@@PEAUtagRECT@@_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":618544,"/size":32,"@id":"?QueryInterface@?$CComObject@VCDXGIAdapter@@@ATL@@WIA@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":619184,"/size":16,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":739376,"/size":48,"@id":"?_Delete_this@?$_Ref_count_obj2@VCGrfxPipelineState@RenderPassDx12@@@std@@EEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":839329,"/size":40,"@id":"AslFileMappingGetImageTypeEx$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":706440,"/size":816,"@id":"SdbpResolveMatchingFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":450794,"/size":12,"@id":"_initialize_narrow_environment"}
-{"/cfg_edges":[],"/instructions":[],"/rva":817788,"/size":58,"@id":"`CDXGIFactory::EnumAdapterImpl'::`1'::catch$7"}
-{"/cfg_edges":[],"/instructions":[],"/rva":835885,"/size":50,"@id":"`CDXGIFactory::OnAltEnter'::`1'::catch$6"}
-{"/cfg_edges":[],"/instructions":[],"/rva":836372,"/size":49,"@id":"`std::vector<CDXGISwapChain::PlaneFlipAwaySignal,std::allocator<CDXGISwapChain::PlaneFlipAwaySignal> >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":325760,"/size":192,"@id":"?MonitorEnumProc@CDXGIOutput@@CAHPEAUHMONITOR__@@PEAUHDC__@@PEAUtagRECT@@_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":619328,"/size":32,"@id":"?QueryInterface@?$CComObject@VCDXGIAdapter@@@ATL@@WIA@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":619968,"/size":16,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":740192,"/size":48,"@id":"?_Delete_this@?$_Ref_count_obj2@VCGrfxPipelineState@RenderPassDx12@@@std@@EEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":840145,"/size":40,"@id":"AslFileMappingGetImageTypeEx$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":707256,"/size":816,"@id":"SdbpResolveMatchingFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":450826,"/size":12,"@id":"_initialize_narrow_environment"}
+{"/cfg_edges":[],"/instructions":[],"/rva":818604,"/size":58,"@id":"`CDXGIFactory::EnumAdapterImpl'::`1'::catch$7"}
+{"/cfg_edges":[],"/instructions":[],"/rva":836701,"/size":50,"@id":"`CDXGIFactory::OnAltEnter'::`1'::catch$6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":837188,"/size":49,"@id":"`std::vector<CDXGISwapChain::PlaneFlipAwaySignal,std::allocator<CDXGISwapChain::PlaneFlipAwaySignal> >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$0"}
