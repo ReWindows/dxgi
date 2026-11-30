@@ -5,7 +5,7 @@
 {"/rva":709144,"/size":0,"/vaddr":6443160088,"@id":"??_C@_1BE@LPJLIEJJ@?$AAa?$AAc?$AAr?$AAe?$AAs?$AA?4?$AAd?$AAl?$AAl@"}
 {"/rva":766320,"/size":0,"/vaddr":6443217264,"@id":"??_C@_1BE@MJECBGNO@?$AA?2?$AAS?$AAy?$AAs?$AAW?$AAO?$AAW?$AA6?$AA4@"}
 {"/rva":767952,"/size":0,"/vaddr":6443218896,"@id":"??_C@_1CE@NMBJJGCH@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
-{"/rva":744016,"/size":0,"/vaddr":6443194960,"@id":"??_C@_1CI@PMMFKBLL@?$AAA?$AAu?$AAt?$AAo?$AAH?$AAD?$AAR?$AA?4?$AAS?$AAc?$AAr?$AAe?$AAe?$AAn?$AAS@"}
+{"/rva":743968,"/size":0,"/vaddr":6443194912,"@id":"??_C@_1CI@PMMFKBLL@?$AAA?$AAu?$AAt?$AAo?$AAH?$AAD?$AAR?$AA?4?$AAS?$AAc?$AAr?$AAe?$AAe?$AAn?$AAS@"}
 {"/rva":396128,"/size":80,"/vaddr":6442847072,"@id":"??_G?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$Implements@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$ITypedEventHandler@PEAVCompositorController@Core@Composition@UI@Windows@@PEAUIInspectable@@@Foundation@Windows@@VFtmBase@23@@23@@WRL@Microsoft@@UEAAPEAXI@Z"}
 {"/rva":399264,"/size":48,"/vaddr":6442850208,"@id":"?DisconnectObject@FtmBase@WRL@Microsoft@@UEAAJK@Z"}
 {"/rva":548488,"/size":296,"/vaddr":6442999432,"@id":"?EvaluatePathCandidate@@YA?AW4PATH_CANDIDATE_EVALUATION@@PEBD0PEA_K@Z"}
