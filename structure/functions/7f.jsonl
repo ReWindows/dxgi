@@ -14,7 +14,6 @@
 {"@id":"?IsPresentEffectsEnabled@CModule@@QEAA_NW4DXGI_EFFECT_TYPE@@@Z","symbol_ids":["?IsPresentEffectsEnabled@CModule@@QEAA_NW4DXGI_EFFECT_TYPE@@@Z"]}
 {"@id":"?My_EnumDisplaySettingsExA@@YAHPEBDKPEAU_devicemodeA@@K@Z","symbol_ids":["?My_EnumDisplaySettingsExA@@YAHPEBDKPEAU_devicemodeA@@K@Z"]}
 {"@id":"?OnStrengthChange@CHDRConverter@@AEAAJI@Z","symbol_ids":["?OnStrengthChange@CHDRConverter@@AEAAJI@Z"]}
-{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_DisplayBugBundle_2506@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_DisplayBugBundle_2506@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"_RTC_Initialize","symbol_ids":["_RTC_Initialize"]}
 {"@id":"`CD3D12Device::Convert'::`1'::catch$0","symbol_ids":["`CD3D12Device::Convert'::`1'::catch$0"]}
 {"@id":"`CDXGISwapChain::PresentImpl'::`1'::dtor$1","symbol_ids":["`CDXGISwapChain::PresentImpl'::`1'::dtor$1"]}

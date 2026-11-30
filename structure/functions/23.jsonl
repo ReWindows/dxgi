@@ -11,7 +11,6 @@
 {"@id":"?GetTargetRect@CDXGISwapChain@@UEAAJPEAUtagRECT@@@Z","symbol_ids":["?GetTargetRect@CDXGISwapChain@@UEAAJPEAUtagRECT@@@Z"]}
 {"@id":"?IsFullscreenStyle@CDXGISwapChain@@IEAA_NJJ@Z","symbol_ids":["?IsFullscreenStyle@CDXGISwapChain@@IEAA_NJJ@Z"]}
 {"@id":"?MaximizedWindowedSwapEffectTransition@CModule@@QEBA_NAEBUSAdapterDesc@@@Z","symbol_ids":["?MaximizedWindowedSwapEffectTransition@CModule@@QEBA_NAEBUSAdapterDesc@@@Z"]}
-{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_AutoSR_v2@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_AutoSR_v2@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"?SetPrivateData@CDXGISwapChain@@WIA@EAAJAEBU_GUID@@IPEBX@Z","symbol_ids":["?SetPrivateData@CDXGISwapChain@@WIA@EAAJAEBU_GUID@@IPEBX@Z"]}
 {"@id":"?_Calculate_growth@?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@AEBA_K_K@Z","symbol_ids":["?_Calculate_growth@?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@AEBA_K_K@Z"]}
 {"@id":"?detour_is_code_filler@@YAKPEAE@Z","symbol_ids":["?detour_is_code_filler@@YAKPEAE@Z"]}

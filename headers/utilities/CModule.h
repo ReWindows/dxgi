@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 64 member(s).
+// Reconstructed from dxgi.dll by Windissect. 63 member(s).
 class CModule {
 public:
     class DetourInfo;
@@ -45,11 +45,11 @@ public:
     // Symbol: ?EvaluateBufferUpgradeEligibility@CModule@@QEAA_N_N@Z
     bool EvaluateBufferUpgradeEligibility(bool);
     // Category: Accessor | Source: PDB Internal
-    // Symbol: ?GetBufferUpgradeNotificationShown@CModule@@QEBA_NXZ
-    bool GetBufferUpgradeNotificationShown() const;
-    // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetEffectsConfig@CModule@@QEAA?AUDXGI_EFFECT_CONFIG@@XZ
     DXGI_EFFECT_CONFIG GetEffectsConfig();
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?GetEffectsDeviceConfig@CModule@@QEAA?AUDXGI_EFFECT_DEVICE_CONFIG@@XZ
+    DXGI_EFFECT_DEVICE_CONFIG GetEffectsDeviceConfig();
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetSRExtProps@CModule@@QEAA?AUDIRECTSR_EXT_PROPS@@XZ
     DIRECTSR_EXT_PROPS GetSRExtProps();
@@ -93,9 +93,6 @@ public:
     // Symbol: ?IsPluggedIn@CModule@@QEAAEXZ
     unsigned char IsPluggedIn();
     // Category: Accessor | Source: PDB Internal
-    // Symbol: ?IsPresentEffectsBlocked@CModule@@QEAA_NXZ
-    bool IsPresentEffectsBlocked();
-    // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsPresentEffectsDeviceApplicable@CModule@@QEAA_NW4DXGI_EFFECT_TYPE@@@Z
     bool IsPresentEffectsDeviceApplicable(int);
     // Category: Accessor | Source: PDB Internal
@@ -116,6 +113,9 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsStartInPassthroughEnabled@CModule@@QEAA_NW4DXGI_EFFECT_TYPE@@@Z
     bool IsStartInPassthroughEnabled(int);
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?IsSystemOrNonGameProcess@CModule@@QEAA_NXZ
+    bool IsSystemOrNonGameProcess();
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsUwpApp@CModule@@QEAA_NXZ
     bool IsUwpApp();
@@ -155,9 +155,6 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?SDKLoadLibraryW@CModule@@QEAAPEAUHINSTANCE__@@PEBG@Z
     HINSTANCE__* SDKLoadLibraryW(unsigned short const *);
-    // Category: Accessor | Source: PDB Internal
-    // Symbol: ?SetBufferUpgradeNotificationShown@CModule@@QEAAX_N@Z
-    void SetBufferUpgradeNotificationShown(bool);
     // Category: Method | Source: PDB Internal
     // Symbol: ?ShouldActivateGraphicsPerformanceMonitor@CModule@@QEBA_NXZ
     bool ShouldActivateGraphicsPerformanceMonitor() const;

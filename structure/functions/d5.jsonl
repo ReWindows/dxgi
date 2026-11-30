@@ -13,6 +13,7 @@
 {"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@WHI@EAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@WHI@EAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@UEAAKXZ","symbol_ids":["?Release@?$CComObject@VCDXGIFactory@@@ATL@@UEAAKXZ"]}
 {"@id":"?WilRaiseFailFastException@details@wil@@YAXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z","symbol_ids":["?WilRaiseFailFastException@details@wil@@YAXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z"]}
+{"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_SynchronizedLayoutPublicApi@@@details@wil@@QEAA_NXZ","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_SynchronizedLayoutPublicApi@@@details@wil@@QEAA_NXZ"]}
 {"@id":"?save_nothrow@tson@@YAXAEAVoutput_archive@1@AEAVStoredFailureInfo@wil@@@Z","symbol_ids":["?save_nothrow@tson@@YAXAEAVoutput_archive@1@AEAVStoredFailureInfo@wil@@@Z"]}
 {"@id":"Feature_CompatPreallocatedVelocity55922073__private_IsEnabledFallback","symbol_ids":["Feature_CompatPreallocatedVelocity55922073__private_IsEnabledFallback"]}
 {"@id":"__imp_load_ReleaseDC","symbol_ids":["__imp_load_ReleaseDC"]}

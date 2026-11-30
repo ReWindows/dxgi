@@ -12,8 +12,8 @@
 {"@id":"?WaitForVBlankOrObjects@CDXGIOutput@@UEAAJIPEBQEAX@Z","symbol_ids":["?WaitForVBlankOrObjects@CDXGIOutput@@UEAAJIPEBQEAX@Z"]}
 {"@id":"?__private_GetVariant@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_CompatShimLogging@@@details@wil@@QEAA?AW4Variant_DXGI_CompatShimLogging@@W4VariantReportingKind@3@_N@Z","symbol_ids":["?__private_GetVariant@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_CompatShimLogging@@@details@wil@@QEAA?AW4Variant_DXGI_CompatShimLogging@@W4VariantReportingKind@3@_N@Z"]}
 {"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_DxDb_GameMetadata@@@details@wil@@QEAA_NXZ","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_DxDb_GameMetadata@@@details@wil@@QEAA_NXZ"]}
+{"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_TestLoc02@@@details@wil@@QEAA_NW4ReportingKind@3@@Z","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_TestLoc02@@@details@wil@@QEAA_NW4ReportingKind@3@@Z"]}
 {"@id":"AslpFileLargeGetCrcChecksum","symbol_ids":["AslpFileLargeGetCrcChecksum"]}
 {"@id":"SdbpCheckAttribute","symbol_ids":["SdbpCheckAttribute"]}
 {"@id":"__imp_load_CoInitializeEx","symbol_ids":["__imp_load_CoInitializeEx"]}
-{"@id":"`<lambda_5ba781288c6404e3e8a0f12cc20d39a7>::operator()'::`1'::dtor$3","symbol_ids":["`<lambda_5ba781288c6404e3e8a0f12cc20d39a7>::operator()'::`1'::dtor$3"]}
 {"@id":"`CDXGISwapChain::InitEffects'::`1'::dtor$3","symbol_ids":["`CDXGISwapChain::InitEffects'::`1'::dtor$3"]}

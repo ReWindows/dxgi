@@ -11,5 +11,6 @@
 {"@id":"?attach@UniqueHMODULE@@QEAAXPEAUHINSTANCE__@@@Z","symbol_ids":["?attach@UniqueHMODULE@@QEAAXPEAUHINSTANCE__@@@Z"]}
 {"@id":"__GSHandlerCheck","symbol_ids":["__GSHandlerCheck"]}
 {"@id":"__imp_load_SetWindowLongA","symbol_ids":["__imp_load_SetWindowLongA"]}
+{"@id":"`<lambda_90af1088b8d25291c5793fec8f4e12c6>::operator()'::`1'::dtor$0","symbol_ids":["`<lambda_90af1088b8d25291c5793fec8f4e12c6>::operator()'::`1'::dtor$0"]}
 {"@id":"`CDXGIOutput::TakeOwnershipImpl'::`1'::dtor$2","symbol_ids":["`CDXGIOutput::TakeOwnershipImpl'::`1'::dtor$2"]}
 {"@id":"`CDXGISwapChain::PresentImplCore'::`1'::dtor$1","symbol_ids":["`CDXGISwapChain::PresentImplCore'::`1'::dtor$1"]}

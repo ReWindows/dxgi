@@ -12,5 +12,4 @@
 {"@id":"SdbpRemoveSDBLookupEntry","symbol_ids":["SdbpRemoveSDBLookupEntry"]}
 {"@id":"_Init_thread_header","symbol_ids":["_Init_thread_header"]}
 {"@id":"__scrt_dllmain_crt_thread_attach","symbol_ids":["__scrt_dllmain_crt_thread_attach"]}
-{"@id":"`<lambda_5ba781288c6404e3e8a0f12cc20d39a7>::operator()'::`1'::dtor$7","symbol_ids":["`<lambda_5ba781288c6404e3e8a0f12cc20d39a7>::operator()'::`1'::dtor$7"]}
 {"@id":"`CDXGISwapChain::EffectsInfo::WaitForIdle'::`1'::dtor$0","symbol_ids":["`CDXGISwapChain::EffectsInfo::WaitForIdle'::`1'::dtor$0"]}

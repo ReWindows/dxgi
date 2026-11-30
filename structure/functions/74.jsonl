@@ -12,4 +12,3 @@
 {"@id":"_tlgDefineProvider_annotation__Tlgg_hDXGITraceLoggingProviderProv","symbol_ids":["_tlgDefineProvider_annotation__Tlgg_hDXGITraceLoggingProviderProv"]}
 {"@id":"`CDXGILightweightDevice::CreateForAdapter'::`1'::dtor$0","symbol_ids":["`CDXGILightweightDevice::CreateForAdapter'::`1'::dtor$0"]}
 {"@id":"`FindGameConfigFromStoreAndFeatures'::`1'::catch$5","symbol_ids":["`FindGameConfigFromStoreAndFeatures'::`1'::catch$5"]}
-{"@id":"`winrt::impl::factory_cache_entry<winrt::Windows::Devices::Display::Internal::DisplayMuxAppPreference,winrt::Windows::Devices::Display::Internal::IDisplayMuxAppPreferenceFactory>::call<<lambda_930bbcfd942319ce1be20bd9a1fa45c9> &>'::`1'::dtor$0","symbol_ids":["`winrt::impl::factory_cache_entry<winrt::Windows::Devices::Display::Internal::DisplayMuxAppPreference,winrt::Windows::Devices::Display::Internal::IDisplayMuxAppPreferenceFactory>::call<<lambda_930bbcfd942319ce1be20bd9a1fa45c9> &>'::`1'::dtor$0"]}

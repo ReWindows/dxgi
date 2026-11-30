@@ -16,5 +16,4 @@
 {"@id":"RtlStringCchCopyA","symbol_ids":["RtlStringCchCopyA"]}
 {"@id":"`ATL::CComObject<CDXGIAdapter>::CComObject<CDXGIAdapter>'::`1'::dtor$1","symbol_ids":["`ATL::CComObject<CDXGIAdapter>::CComObject<CDXGIAdapter>'::`1'::dtor$1"]}
 {"@id":"`CDXGIOutput::CheckOverlaySupport'::`1'::catch$8","symbol_ids":["`CDXGIOutput::CheckOverlaySupport'::`1'::catch$8"]}
-{"@id":"`CModule::IsPresentEffectsBlocked'::`1'::dtor$1","symbol_ids":["`CModule::IsPresentEffectsBlocked'::`1'::dtor$1"]}
 {"@id":"`CSREffect::Execute'::`1'::dtor$0","symbol_ids":["`CSREffect::Execute'::`1'::dtor$0"]}

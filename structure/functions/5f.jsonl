@@ -13,6 +13,7 @@
 {"@id":"__imp_load_OpenServiceA","symbol_ids":["__imp_load_OpenServiceA"]}
 {"@id":"__scrt_is_nonwritable_in_current_image","symbol_ids":["__scrt_is_nonwritable_in_current_image"]}
 {"@id":"_o__register_onexit_function","symbol_ids":["_o__register_onexit_function","_register_onexit_function"]}
+{"@id":"`<lambda_90af1088b8d25291c5793fec8f4e12c6>::operator()'::`1'::dtor$1","symbol_ids":["`<lambda_90af1088b8d25291c5793fec8f4e12c6>::operator()'::`1'::dtor$1","`<lambda_d254e9632de685c8c421165889285038>::operator()'::`1'::dtor$2"]}
 {"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$11","symbol_ids":["`CD3D12Device::CD3D12Device'::`1'::dtor$11"]}
 {"@id":"`CDXGISwapChain::SetFullscreenState'::`1'::catch$44","symbol_ids":["`CDXGISwapChain::SetFullscreenState'::`1'::catch$44"]}
 {"@id":"`CHDRConverterDx12::Initialize'::`1'::dtor$3","symbol_ids":["`CHDRConverterDx12::Initialize'::`1'::dtor$3"]}

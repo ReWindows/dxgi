@@ -5,3 +5,4 @@
 {"@id":"DXGIReportAdapterConfiguration","symbol_ids":["DXGIReportAdapterConfiguration"]}
 {"@id":"GetSwapChainFromHwnd","symbol_ids":["GetSwapChainFromHwnd"]}
 {"@id":"McTemplateU0ppF6_EtwEventWriteTransfer","symbol_ids":["McTemplateU0ppF6_EtwEventWriteTransfer"]}
+{"@id":"`<lambda_90af1088b8d25291c5793fec8f4e12c6>::operator()'::`1'::dtor$2","symbol_ids":["`<lambda_90af1088b8d25291c5793fec8f4e12c6>::operator()'::`1'::dtor$2"]}

@@ -1,10 +1,10 @@
+{"@id":"<lambda_8b9be07449207bb06c0c39f38417b8ad>::operator()","symbol_ids":["<lambda_8b9be07449207bb06c0c39f38417b8ad>::operator()"]}
 {"@id":"??$_Uninitialized_value_construct_n@V?$allocator@UPlaneFlipAwaySignal@CDXGISwapChain@@@std@@@std@@YAPEAUPlaneFlipAwaySignal@CDXGISwapChain@@PEAU12@_KAEAV?$allocator@UPlaneFlipAwaySignal@CDXGISwapChain@@@0@@Z","symbol_ids":["??$_Uninitialized_value_construct_n@V?$allocator@UPlaneFlipAwaySignal@CDXGISwapChain@@@std@@@std@@YAPEAUPlaneFlipAwaySignal@CDXGISwapChain@@PEAU12@_KAEAV?$allocator@UPlaneFlipAwaySignal@CDXGISwapChain@@@0@@Z"]}
 {"@id":"??0CDXGIModeDesc@@QEAA@AEBUDXGI_MODE_DESC@@@Z","symbol_ids":["??0CDXGIModeDesc@@QEAA@AEBUDXGI_MODE_DESC@@@Z"]}
 {"@id":"?Attach@?$CComPtrBase@VCD3D12Device@@@ATL@@QEAAXPEAVCD3D12Device@@@Z","symbol_ids":["?Attach@?$CComPtrBase@VCD3D12Device@@@ATL@@QEAAXPEAVCD3D12Device@@@Z"]}
 {"@id":"?Cleanup@CSREffect@@AEAAX_N@Z","symbol_ids":["?Cleanup@CSREffect@@AEAAX_N@Z"]}
 {"@id":"?EnumAdapterImpl@CDXGIFactory@@QEAAJIPEAPEAUIDXGIAdapter1@@_N@Z","symbol_ids":["?EnumAdapterImpl@CDXGIFactory@@QEAAJIPEAPEAUIDXGIAdapter1@@_N@Z"]}
 {"@id":"?FromResult@ResultStatus@details@wil@@SA?AU123@J@Z","symbol_ids":["?FromResult@ResultStatus@details@wil@@SA?AU123@J@Z"]}
-{"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_26_02_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_26_02_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
 {"@id":"?HasAnyHdrOutput@CModule@@QEAA_NXZ","symbol_ids":["?HasAnyHdrOutput@CModule@@QEAA_NXZ"]}
 {"@id":"?Init@HardwareContentProtectionTeardownModuleData@@QEAAJXZ","symbol_ids":["?Init@HardwareContentProtectionTeardownModuleData@@QEAAJXZ"]}
 {"@id":"?RegisterDestructionCallback@CDestructionNotifier@@UEAAJP6AXPEAX@Z0PEAI@Z","symbol_ids":["?RegisterDestructionCallback@CDestructionNotifier@@UEAAJP6AXPEAX@Z0PEAI@Z"]}
@@ -14,3 +14,4 @@
 {"@id":"AslLogCallPrintf","symbol_ids":["AslLogCallPrintf"]}
 {"@id":"RtlFileMapMapView","symbol_ids":["RtlFileMapMapView"]}
 {"@id":"`CDXGIFactory::FinalRelease'::`1'::dtor$0","symbol_ids":["`CDXGIFactory::FinalRelease'::`1'::dtor$0","`CModule::LoadEffects'::`1'::dtor$0"]}
+{"@id":"`CModule::IsSystemOrNonGameProcess'::`1'::dtor$8","symbol_ids":["`CModule::IsSystemOrNonGameProcess'::`1'::dtor$8"]}
