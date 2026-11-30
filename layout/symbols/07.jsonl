@@ -3,9 +3,9 @@
 {"/rva":326620,"/size":192,"/vaddr":6442777564,"@id":"??$_Make_heap@PEAUCDXGIEnumeratedMode@@_JU1@U?$less@VCDXGIModeDesc@@@std@@@std@@YAXPEAUCDXGIEnumeratedMode@@0U?$less@VCDXGIModeDesc@@@0@PEA_J0@Z"}
 {"/rva":45956,"/size":0,"/vaddr":6442496900,"@id":"??$_Uninit_move@PEAUSAdapterDesc@@PEAU1@V?$allocator@USAdapterDesc@@@std@@U1@@std@@YAPEAUSAdapterDesc@@PEAU1@00AEAU?$_Wrap_alloc@V?$allocator@USAdapterDesc@@@std@@@0@0U_Nonscalar_ptr_iterator_tag@0@@Z"}
 {"/rva":413584,"/size":60,"/vaddr":6442864528,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IHKAAAF@@@V?$Valid@$0IHKAAAB@@@VNoOp@@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@@@VDXGIContractHrBase@@@@QEAAJXZ"}
-{"/rva":679800,"/size":0,"/vaddr":6443130744,"@id":"??_C@_0BD@GFFFIPKB@Lock?5screen?5active@"}
-{"/rva":666544,"/size":0,"/vaddr":6443117488,"@id":"??_C@_0CG@BJKEIKMJ@MaximizedWindowedSwapEffectTran@"}
-{"/rva":685456,"/size":0,"/vaddr":6443136400,"@id":"??_C@_0FJ@OHHJCKPF@Export?5directory?5pointer?5invali@"}
+{"/rva":680312,"/size":0,"/vaddr":6443131256,"@id":"??_C@_0BD@GFFFIPKB@Lock?5screen?5active@"}
+{"/rva":667056,"/size":0,"/vaddr":6443118000,"@id":"??_C@_0CG@BJKEIKMJ@MaximizedWindowedSwapEffectTran@"}
+{"/rva":685968,"/size":0,"/vaddr":6443136912,"@id":"??_C@_0FJ@OHHJCKPF@Export?5directory?5pointer?5invali@"}
 {"/rva":136884,"/size":76,"/vaddr":6442587828,"@id":"??_G?$CComCachedTearOffObject@VCDXGISwapChainDWMLegacy@@@ATL@@QEAAPEAXI@Z"}
 {"/rva":419224,"/size":272,"/vaddr":6442870168,"@id":"?CreateFocusProxyWindow@CDXGISwapChain@@QEAAXAEBUtagRECT@@@Z"}
 {"/rva":194836,"/size":620,"/vaddr":6442645780,"@id":"?GetDirectXDatabaseFullPath@SdbHelper@@AEAAJW4DX_DB_SOURCE@@PEAGIP6AXJPEBD2H@Z@Z"}
@@ -15,6 +15,7 @@
 {"/rva":177776,"/size":448,"/vaddr":6442628720,"@id":"AslpFileQueryExportName_Vb"}
 {"/procedure_size":160,"/rva":72016,"/size":160,"/vaddr":6442522960,"@id":"CDXGIAdapter::EnumOutputs2"}
 {"/procedure_size":87,"/rva":42496,"/size":87,"/vaddr":6442493440,"@id":"CDXGIOutput::FinalRelease"}
+{"/rva":856608,"/size":0,"/vaddr":6443307552,"@id":"Feature_Servicing_Dcr_23_02_NonSec__private_featureState"}
 {"/procedure_size":182,"/rva":36900,"/size":182,"/vaddr":6442487844,"@id":"OpenAppRegKey"}
 {"/rva":164964,"/size":0,"/vaddr":6442615908,"@id":"__tailMerge_api_ms_win_security_sddl_l1_1_0_dll"}
 {"/procedure_size":19,"/rva":490156,"/size":19,"/vaddr":6442941100,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$8"}

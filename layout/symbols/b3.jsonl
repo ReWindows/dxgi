@@ -1,12 +1,12 @@
 {"/rva":106976,"/size":0,"/vaddr":6442557920,"@id":"??1?$CComPtr@UIDXGIOutputDuplication@@@ATL@@QEAA@XZ"}
 {"/rva":136028,"/size":0,"/vaddr":6442586972,"@id":"??1CDestructionNotifier@@QEAA@XZ"}
-{"/rva":651608,"/size":0,"/vaddr":6443102552,"@id":"??_7ResultException@wil@@6B@"}
-{"/rva":672992,"/size":0,"/vaddr":6443123936,"@id":"??_C@_0BA@FDIJKJCL@no_buffer_space@"}
-{"/rva":734632,"/size":0,"/vaddr":6443185576,"@id":"??_C@_0BA@KEOLBOEM@AslGuidToString@"}
-{"/rva":735360,"/size":0,"/vaddr":6443186304,"@id":"??_C@_0BO@EGIGDNGO@RtlStringCbCopyNW?5failed?5?$FL?$CFx?$FN@"}
-{"/rva":684528,"/size":0,"/vaddr":6443135472,"@id":"??_C@_0GB@MMKKBIEE@AslpFileGetVersionBlockFromReso@"}
-{"/rva":736904,"/size":0,"/vaddr":6443187848,"@id":"??_C@_1BK@GKLIJHC@?$AAD?$AAi?$AAd?$AA?5?$AAn?$AAo?$AAt?$AA?5?$AAf?$AAi?$AAn?$AAd@"}
-{"/rva":684920,"/size":0,"/vaddr":6443135864,"@id":"??_C@_1DC@HCLBMGIA@?$AA?2?$AAV?$AAa?$AAr?$AAF?$AAi?$AAl?$AAe?$AAI?$AAn?$AAf?$AAo?$AA?2?$AAT?$AAr@"}
+{"/rva":652120,"/size":0,"/vaddr":6443103064,"@id":"??_7ResultException@wil@@6B@"}
+{"/rva":673504,"/size":0,"/vaddr":6443124448,"@id":"??_C@_0BA@FDIJKJCL@no_buffer_space@"}
+{"/rva":735232,"/size":0,"/vaddr":6443186176,"@id":"??_C@_0BA@KEOLBOEM@AslGuidToString@"}
+{"/rva":735888,"/size":0,"/vaddr":6443186832,"@id":"??_C@_0BO@EGIGDNGO@RtlStringCbCopyNW?5failed?5?$FL?$CFx?$FN@"}
+{"/rva":685040,"/size":0,"/vaddr":6443135984,"@id":"??_C@_0GB@MMKKBIEE@AslpFileGetVersionBlockFromReso@"}
+{"/rva":737432,"/size":0,"/vaddr":6443188376,"@id":"??_C@_1BK@GKLIJHC@?$AAD?$AAi?$AAd?$AA?5?$AAn?$AAo?$AAt?$AA?5?$AAf?$AAi?$AAn?$AAd@"}
+{"/rva":685432,"/size":0,"/vaddr":6443136376,"@id":"??_C@_1DC@HCLBMGIA@?$AA?2?$AAV?$AAa?$AAr?$AAF?$AAi?$AAl?$AAe?$AAI?$AAn?$AAf?$AAo?$AA?2?$AAT?$AAr@"}
 {"/rva":185392,"/size":16,"/vaddr":6442636336,"@id":"?AddRef@?$CUseCountedObject@VCD3D12Fence@@@@W7EAAKXZ"}
 {"/rva":102800,"/size":0,"/vaddr":6442553744,"@id":"?ComposePartialPresentation@CDXGISwapChain@@QEAAJAEAU_D3DKMT_DIRTYREGIONS@@KAEAIIPEBUtagRECT@@PEBUDXGI_SCROLL_RECT@@@Z"}
 {"/rva":13008,"/size":0,"/vaddr":6442463952,"@id":"?ConvertGraphicsPreemptionEnum@@YA?AW4DXGI_GRAPHICS_PREEMPTION_GRANULARITY@@W4_D3DKMDT_GRAPHICS_PREEMPTION_GRANULARITY@@@Z"}
@@ -21,9 +21,9 @@
 {"/rva":543028,"/size":152,"/vaddr":6442993972,"@id":"AslStringSearchA"}
 {"/procedure_size":47,"/rva":141900,"/size":47,"/vaddr":6442592844,"@id":"CETWEvent_IDXGISwapChain_ResizeBuffers::~CETWEvent_IDXGISwapChain_ResizeBuffers"}
 {"/rva":597100,"/size":720,"/vaddr":6443048044,"@id":"SdbpCreateSearchDBContext"}
-{"/rva":658816,"/size":0,"/vaddr":6443109760,"@id":"__imp_CreateSemaphoreExW"}
-{"/rva":658248,"/size":0,"/vaddr":6443109192,"@id":"__imp_GetProcessHeap"}
-{"/rva":659496,"/size":0,"/vaddr":6443110440,"@id":"__imp_wcsstr"}
+{"/rva":659328,"/size":0,"/vaddr":6443110272,"@id":"__imp_CreateSemaphoreExW"}
+{"/rva":658760,"/size":0,"/vaddr":6443109704,"@id":"__imp_GetProcessHeap"}
+{"/rva":660008,"/size":0,"/vaddr":6443110952,"@id":"__imp_wcsstr"}
 {"/rva":162500,"/size":0,"/vaddr":6442613444,"@id":"__tailMerge_ext_ms_win_ntuser_keyboard_l1_1_0_dll"}
 {"/procedure_size":12,"/rva":196196,"/size":12,"/vaddr":6442647140,"@id":"`CDXGISwapChain::GetDirectFlipAddRefedOutput'::`1'::dtor$2"}
 {"/procedure_size":12,"/rva":369715,"/size":12,"/vaddr":6442820659,"@id":"`CLazyModule::ETWRundown'::`1'::dtor$2"}
@@ -33,4 +33,4 @@
 {"/procedure_size":96,"/rva":330560,"/size":96,"/vaddr":6442781504,"@id":"std::remove_if<std::_Vector_iterator<std::_Vector_val<std::_Simple_types<CDXGIEnumeratedMode> > >,<lambda_f95ccdc2c920af50f5d8092d5a692460> >"}
 {"/procedure_size":182,"/rva":68780,"/size":182,"/vaddr":6442519724,"@id":"std::vector<_D3DKMT_ADAPTERINFO,std::allocator<_D3DKMT_ADAPTERINFO> >::_Reserve"}
 {"/procedure_size":317,"/rva":82532,"/size":317,"/vaddr":6442533476,"@id":"wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData>::Acquire"}
-{"/rva":658368,"/size":0,"/vaddr":6443109312,"@id":"api-ms-win-core-libraryloader-l1-2-0_NULL_THUNK_DATA"}
+{"/rva":658880,"/size":0,"/vaddr":6443109824,"@id":"api-ms-win-core-libraryloader-l1-2-0_NULL_THUNK_DATA"}

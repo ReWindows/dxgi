@@ -1,10 +1,10 @@
 {"/rva":317400,"/size":180,"/vaddr":6442768344,"@id":"??$StretchScanline@$0BI@$0BI@@@YAXPEAEII0II@Z"}
-{"/rva":656328,"/size":0,"/vaddr":6443107272,"@id":"??_7CD3D12Fence@@6BIDXGIFenceInternal@@@"}
-{"/rva":674256,"/size":0,"/vaddr":6443125200,"@id":"??_C@_0BE@GOIPJJHG@result?5out?5of?5range@"}
-{"/rva":679992,"/size":0,"/vaddr":6443130936,"@id":"??_C@_0BH@EMMHFEBP@BindCompositionSurface@"}
-{"/rva":736424,"/size":0,"/vaddr":6443187368,"@id":"??_C@_0BN@NCPOMDCI@AslFileMappingEnsureMappedAs@"}
-{"/rva":712600,"/size":0,"/vaddr":6443163544,"@id":"??_C@_0P@OHCKCNNO@ASTC_8X5_FLOAT@"}
-{"/rva":723000,"/size":0,"/vaddr":6443173944,"@id":"??_C@_11LOCGONAA@@"}
+{"/rva":656840,"/size":0,"/vaddr":6443107784,"@id":"??_7CD3D12Fence@@6BIDXGIFenceInternal@@@"}
+{"/rva":674768,"/size":0,"/vaddr":6443125712,"@id":"??_C@_0BE@GOIPJJHG@result?5out?5of?5range@"}
+{"/rva":680504,"/size":0,"/vaddr":6443131448,"@id":"??_C@_0BH@EMMHFEBP@BindCompositionSurface@"}
+{"/rva":736952,"/size":0,"/vaddr":6443187896,"@id":"??_C@_0BN@NCPOMDCI@AslFileMappingEnsureMappedAs@"}
+{"/rva":713128,"/size":0,"/vaddr":6443164072,"@id":"??_C@_0P@OHCKCNNO@ASTC_8X5_FLOAT@"}
+{"/rva":723528,"/size":0,"/vaddr":6443174472,"@id":"??_C@_11LOCGONAA@@"}
 {"/rva":185504,"/size":0,"/vaddr":6442636448,"@id":"?QueryInterface@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":523664,"/size":168,"/vaddr":6442974608,"@id":"?SanitizeProcessName@DirectXDatabaseHelperTelemetry@@SAPEBGPEBG@Z"}
 {"/rva":132272,"/size":0,"/vaddr":6442583216,"@id":"?UCBreakCyclicReferences@CD3D12Resource@@UEAAXXZ"}
@@ -13,13 +13,14 @@
 {"/rva":844928,"/size":0,"/vaddr":6443295872,"@id":"?g_CompatStringCache@@3V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@A"}
 {"/rva":305308,"/size":122,"/vaddr":6442756252,"@id":"?resize@?$vector@EV?$allocator@E@std@@@std@@QEAAX_K@Z"}
 {"/procedure_size":528,"/rva":45152,"/size":528,"/vaddr":6442496096,"@id":"CDXGIFactory::FinalConstruct"}
-{"/rva":861104,"/size":0,"/vaddr":6443312048,"@id":"Feature_CompatBuildInVb__private_reporting"}
+{"/rva":861360,"/size":0,"/vaddr":6443312304,"@id":"Feature_CompatBuildInVb__private_reporting"}
+{"/rva":856488,"/size":0,"/vaddr":6443307432,"@id":"Feature_Servicing_Dcr_24_05_NonSec__private_featureState"}
 {"/procedure_size":140,"/rva":383796,"/size":140,"/vaddr":6442834740,"@id":"FindIndex<SAdapterDesc,<lambda_f5cc6fc6491178edc6f28114bd153880> >"}
 {"/procedure_size":98,"/rva":126452,"/size":98,"/vaddr":6442577396,"@id":"GetKernelCachedGpuPreference"}
 {"/procedure_size":232,"/rva":122296,"/size":232,"/vaddr":6442573240,"@id":"PerAppUserSettingsHelper::QueryUserSettings"}
-{"/rva":728768,"/size":0,"/vaddr":6443179712,"@id":"_GUID_45d64a29_a63e_4cb6_b498_5781d298cb4f"}
-{"/rva":823744,"/size":0,"/vaddr":6443274688,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_core_com_l1_1_0_dll"}
-{"/rva":660168,"/size":0,"/vaddr":6443111112,"@id":"__imp_RtlLookupFunctionEntry"}
+{"/rva":729296,"/size":0,"/vaddr":6443180240,"@id":"_GUID_45d64a29_a63e_4cb6_b498_5781d298cb4f"}
+{"/rva":825512,"/size":0,"/vaddr":6443276456,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_core_com_l1_1_0_dll"}
+{"/rva":660680,"/size":0,"/vaddr":6443111624,"@id":"__imp_RtlLookupFunctionEntry"}
 {"/rva":163750,"/size":18,"/vaddr":6442614694,"@id":"__imp_load_D3DKMTGetPostCompositionCaps"}
 {"/procedure_size":12,"/rva":196196,"/size":12,"/vaddr":6442647140,"@id":"`CDXGISwapChain::GetDirectFlipAddRefedOutput'::`1'::dtor$1"}
 {"/procedure_size":12,"/rva":441720,"/size":12,"/vaddr":6442892664,"@id":"`CDXGISwapChain::RecreateWindowedBuffers'::`1'::dtor$0"}
@@ -27,6 +28,6 @@
 {"/procedure_size":36,"/rva":4688,"/size":36,"/vaddr":6442455632,"@id":"`dynamic initializer for 'IDHOT_CTRL_SNAPDESKTOP''"}
 {"/procedure_size":32,"/rva":361298,"/size":32,"/vaddr":6442812242,"@id":"`std::vector<CDXGIEnumeratedMode,std::allocator<CDXGIEnumeratedMode> >::_Reallocate'::`1'::catch$1"}
 {"/procedure_size":32,"/rva":201458,"/size":32,"/vaddr":6442652402,"@id":"`std::vector<std::pair<SAdapterDesc const *,unsigned int>,std::allocator<std::pair<SAdapterDesc const *,unsigned int> > >::_Reallocate'::`1'::catch$0"}
-{"/rva":861016,"/size":0,"/vaddr":6443311960,"@id":"g_wil_details_internalRecordFeatureUsage"}
-{"/rva":861448,"/size":0,"/vaddr":6443312392,"@id":"g_wil_details_recordFeatureUsage"}
+{"/rva":861272,"/size":0,"/vaddr":6443312216,"@id":"g_wil_details_internalRecordFeatureUsage"}
+{"/rva":861896,"/size":0,"/vaddr":6443312840,"@id":"g_wil_details_recordFeatureUsage"}
 {"/procedure_size":258,"/rva":85964,"/size":258,"/vaddr":6442536908,"@id":"wil::details_abi::RawUsageIndex::SetBuffer"}

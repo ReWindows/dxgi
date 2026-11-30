@@ -1,20 +1,19 @@
 {"/rva":644216,"/size":0,"/vaddr":6443095160,"@id":"??_7?$CComContainedObject@VCDXGISwapChainDWMLegacy@@@ATL@@6B@"}
 {"/rva":631544,"/size":0,"/vaddr":6443082488,"@id":"??_7?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@6BIDXGISwapChainXAML@@@"}
-{"/rva":711216,"/size":0,"/vaddr":6443162160,"@id":"??_C@_09CBEIEOBJ@BC2_UNORM@"}
-{"/rva":723576,"/size":0,"/vaddr":6443174520,"@id":"??_C@_0BA@DABIIJOB@?4?4?4_Composition@"}
-{"/rva":678072,"/size":0,"/vaddr":6443129016,"@id":"??_C@_19NMAFMAH@?$AA?5?$AA?5?$AA?5?$AA?5@"}
+{"/rva":711744,"/size":0,"/vaddr":6443162688,"@id":"??_C@_09CBEIEOBJ@BC2_UNORM@"}
+{"/rva":724104,"/size":0,"/vaddr":6443175048,"@id":"??_C@_0BA@DABIIJOB@?4?4?4_Composition@"}
+{"/rva":678584,"/size":0,"/vaddr":6443129528,"@id":"??_C@_19NMAFMAH@?$AA?5?$AA?5?$AA?5?$AA?5@"}
 {"/rva":284640,"/size":64,"/vaddr":6442735584,"@id":"??_GResultException@wil@@UEAAPEAXI@Z"}
 {"/rva":417292,"/size":1528,"/vaddr":6442868236,"@id":"?CheckMultiplaneOverlaySupportInternal@CDXGISwapChain@@QEAAJIPEBUDXGI_CHECK_MULTIPLANEOVERLAYSUPPORT_PLANE_INFO@@PEAH11@Z"}
 {"/rva":499280,"/size":160,"/vaddr":6442950224,"@id":"?GetDesc@CD3D12Device@@UEAAJPEAUIDXGIResource@@PEAUDXGI_SURFACE_DESC@@PEAI@Z"}
 {"/rva":183840,"/size":16,"/vaddr":6442634784,"@id":"?GetPrivateData@CDXGISwapChain@@WFI@EAAJAEBU_GUID@@PEAIPEAX@Z"}
-{"/rva":650464,"/size":0,"/vaddr":6443101408,"@id":"?_entries@?1??_GetEntries@CDXGISwapChainApplicationClass@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B"}
+{"/rva":650976,"/size":0,"/vaddr":6443101920,"@id":"?_entries@?1??_GetEntries@CDXGISwapChainApplicationClass@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B"}
 {"/rva":543336,"/size":496,"/vaddr":6442994280,"@id":"AslStringUpcaseToMultiByteN"}
 {"/rva":553244,"/size":256,"/vaddr":6443004188,"@id":"AslpPathWildcardFreeFindContext"}
 {"/procedure_size":26,"/rva":16592,"/size":26,"/vaddr":6442467536,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,`CDXGISwapChain::SetMatrixTransform'::`2'::SAPIETWHelper>::operator long"}
-{"/rva":707816,"/size":0,"/vaddr":6443158760,"@id":"Feature_UxAccOptimization_logged_traits"}
-{"/rva":679944,"/size":0,"/vaddr":6443130888,"@id":"_GUID_cbe8c719_71a3_40ed_a3ad_a05161dcb833"}
+{"/rva":680456,"/size":0,"/vaddr":6443131400,"@id":"_GUID_cbe8c719_71a3_40ed_a3ad_a05161dcb833"}
 {"/rva":847232,"/size":0,"/vaddr":6443298176,"@id":"__hmod__ext_ms_mf_pal_l2_1_0_dll"}
-{"/rva":660016,"/size":0,"/vaddr":6443110960,"@id":"__imp_ZwOpenKey"}
+{"/rva":660528,"/size":0,"/vaddr":6443111472,"@id":"__imp_ZwOpenKey"}
 {"/rva":847288,"/size":0,"/vaddr":6443298232,"@id":"__onexitend"}
 {"/procedure_size":12,"/rva":198669,"/size":12,"/vaddr":6442649613,"@id":"`CDXGIFactory::MakeWindowAssociation'::`1'::dtor$0"}
 {"/procedure_size":32,"/rva":200987,"/size":32,"/vaddr":6442651931,"@id":"`std::vector<SOutputDesc,std::allocator<SOutputDesc> >::vector<SOutputDesc,std::allocator<SOutputDesc> >'::`1'::catch$0"}

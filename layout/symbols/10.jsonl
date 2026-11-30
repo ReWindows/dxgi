@@ -1,12 +1,12 @@
 {"/rva":320212,"/size":0,"/vaddr":6442771156,"@id":"??$StretchScanline@$0FH@$0BM@@@YAXPEAEII0II@Z"}
 {"/rva":31764,"/size":92,"/vaddr":6442482708,"@id":"??$_Uninit_def_fill_n@PEAUDISPLAYCONFIG_MODE_INFO@@_KV?$allocator@UDISPLAYCONFIG_MODE_INFO@@@std@@U1@@std@@YAXPEAUDISPLAYCONFIG_MODE_INFO@@_KAEAU?$_Wrap_alloc@V?$allocator@UDISPLAYCONFIG_MODE_INFO@@@std@@@0@0U_Nonscalar_ptr_iterator_tag@0@@Z"}
 {"/rva":54260,"/size":552,"/vaddr":6442505204,"@id":"??0SAdapterDesc@@QEAA@$$QEAU0@@Z"}
-{"/rva":712896,"/size":0,"/vaddr":6443163840,"@id":"??_C@_0BF@EEIGEJII@ASTC_10X6_UNORM_SRGB@"}
-{"/rva":680672,"/size":0,"/vaddr":6443131616,"@id":"??_C@_0CL@MKIFBCLB@QueryAdapterInfo?5for?5WDDM_1_3_C@"}
-{"/rva":728288,"/size":0,"/vaddr":6443179232,"@id":"??_C@_0EK@BLBDNGFA@For?5Wddm?5remote?5sessions?5only?5i@"}
-{"/rva":724928,"/size":0,"/vaddr":6443175872,"@id":"??_C@_0FD@DGMPAIKA@CheckMultiplaneOverlaySupportIn@"}
-{"/rva":729936,"/size":0,"/vaddr":6443180880,"@id":"??_C@_1BC@EAAIFPJE@?$AAs?$AA?9?$AA1?$AA?9?$AA5?$AA?9?$AA2?$AA0@"}
-{"/rva":674480,"/size":0,"/vaddr":6443125424,"@id":"??_C@_1EC@EFNHIMIH@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAd?$AAw?$AAm?$AAa@"}
+{"/rva":713424,"/size":0,"/vaddr":6443164368,"@id":"??_C@_0BF@EEIGEJII@ASTC_10X6_UNORM_SRGB@"}
+{"/rva":681184,"/size":0,"/vaddr":6443132128,"@id":"??_C@_0CL@MKIFBCLB@QueryAdapterInfo?5for?5WDDM_1_3_C@"}
+{"/rva":728816,"/size":0,"/vaddr":6443179760,"@id":"??_C@_0EK@BLBDNGFA@For?5Wddm?5remote?5sessions?5only?5i@"}
+{"/rva":725456,"/size":0,"/vaddr":6443176400,"@id":"??_C@_0FD@DGMPAIKA@CheckMultiplaneOverlaySupportIn@"}
+{"/rva":730464,"/size":0,"/vaddr":6443181408,"@id":"??_C@_1BC@EAAIFPJE@?$AAs?$AA?9?$AA1?$AA?9?$AA5?$AA?9?$AA2?$AA0@"}
+{"/rva":674992,"/size":0,"/vaddr":6443125936,"@id":"??_C@_1EC@EFNHIMIH@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAd?$AAw?$AAm?$AAa@"}
 {"/rva":128436,"/size":0,"/vaddr":6442579380,"@id":"?CloseHandle@details@wil@@YAXPEAX@Z"}
 {"/rva":126452,"/size":0,"/vaddr":6442577396,"@id":"?GetKernelCachedGpuPreference@@YAJAEAU_D3DKMT_HYBRID_LIST@@AEAW4GENERAL_GPU_PREFERENCE@@P6AXJPEBD2H@Z@Z"}
 {"/rva":37372,"/size":272,"/vaddr":6442488316,"@id":"?GetModuleInfo@@YA_NPEADPEA_K1@Z"}
@@ -19,15 +19,15 @@
 {"/procedure_size":427,"/rva":48188,"/size":427,"/vaddr":6442499132,"@id":"CDXGIFactory::SampleAdapters"}
 {"/procedure_size":246,"/rva":152016,"/size":246,"/vaddr":6442602960,"@id":"CMTUseCountedObject<CDXGISwapChainDWMClass<CDXGISwapChainDWMLegacy> >::Release"}
 {"/rva":368192,"/size":128,"/vaddr":6442819136,"@id":"DXGIDumpJournal"}
-{"/rva":720328,"/size":0,"/vaddr":6443171272,"@id":"IDXGIOutput_GetGammaControlCapabilities_Stop"}
-{"/rva":719672,"/size":0,"/vaddr":6443170616,"@id":"IID_IDXGIDevice"}
+{"/rva":720856,"/size":0,"/vaddr":6443171800,"@id":"IDXGIOutput_GetGammaControlCapabilities_Stop"}
+{"/rva":720200,"/size":0,"/vaddr":6443171144,"@id":"IID_IDXGIDevice"}
 {"/rva":544312,"/size":96,"/vaddr":6442995256,"@id":"RtlStringCchLengthW"}
 {"/rva":154908,"/size":580,"/vaddr":6442605852,"@id":"_CRT_INIT"}
 {"/rva":164795,"/size":18,"/vaddr":6442615739,"@id":"__imp_load_D3DKMTDispMgrSourceOperation"}
-{"/rva":751624,"/size":0,"/vaddr":6443202568,"@id":"__pfnDliFailureHook2"}
+{"/rva":752152,"/size":0,"/vaddr":6443203096,"@id":"__pfnDliFailureHook2"}
 {"/procedure_size":19,"/rva":199376,"/size":19,"/vaddr":6442650320,"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$7"}
 {"/procedure_size":16,"/rva":203450,"/size":16,"/vaddr":6442654394,"@id":"`CDXGISwapChain::CPrepWin32Sentinel::CPrepWin32Sentinel'::`1'::dtor$0"}
 {"/procedure_size":12,"/rva":195872,"/size":12,"/vaddr":6442646816,"@id":"`CDXGISwapChain::MakeWindowAssociation'::`1'::dtor$0"}
 {"/procedure_size":40,"/rva":364194,"/size":40,"/vaddr":6442815138,"@id":"`std::_Hash<std::_Umap_traits<HWND__ *,CLazyModule::DCompositionInfo,std::_Uhash_compare<HWND__ *,std::hash<HWND__ *>,std::equal_to<HWND__ *> >,std::allocator<std::pair<HWND__ * const,CLazyModule::DCompositionInfo> >,0> >::_Insert<std::pair<HWND__ * const,CLazyModule::DCompositionInfo> &,std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<HWND__ * const,CLazyModule::DCompositionInfo> > > > >'::`1'::catch$1"}
 {"/procedure_size":12,"/rva":386794,"/size":12,"/vaddr":6442837738,"@id":"`std::_Unguarded_partition<SAdapterDesc *>'::`1'::dtor$2"}
-{"/rva":658024,"/size":0,"/vaddr":6443108968,"@id":"api-ms-win-core-debug-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":658536,"/size":0,"/vaddr":6443109480,"@id":"api-ms-win-core-debug-l1-1-0_NULL_THUNK_DATA"}

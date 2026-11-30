@@ -1,7 +1,7 @@
 {"/rva":132272,"/size":0,"/vaddr":6442583216,"@id":"??1?$CUseCountedObjectRootEx@UILockOwner@@@@QEAA@XZ"}
-{"/rva":722696,"/size":0,"/vaddr":6443173640,"@id":"??_C@_0BE@NGOIOOF@LazyAttachToMonitor@"}
-{"/rva":727976,"/size":0,"/vaddr":6443178920,"@id":"??_C@_0BO@IMKBDLAF@D3DKMTSetDodIndirectSwapchain@"}
-{"/rva":673728,"/size":0,"/vaddr":6443124672,"@id":"??_C@_0N@KIIEAAIO@network?5down@"}
+{"/rva":723224,"/size":0,"/vaddr":6443174168,"@id":"??_C@_0BE@NGOIOOF@LazyAttachToMonitor@"}
+{"/rva":728504,"/size":0,"/vaddr":6443179448,"@id":"??_C@_0BO@IMKBDLAF@D3DKMTSetDodIndirectSwapchain@"}
+{"/rva":674240,"/size":0,"/vaddr":6443125184,"@id":"??_C@_0N@KIIEAAIO@network?5down@"}
 {"/rva":492112,"/size":64,"/vaddr":6442943056,"@id":"??_G?$CUseCountedObject@VCD3D12Resource@@@@UEAAPEAXI@Z"}
 {"/rva":182416,"/size":0,"/vaddr":6442633360,"@id":"?AddRef@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WBA@EAAKXZ"}
 {"/rva":493412,"/size":412,"/vaddr":6442944356,"@id":"?CloseAndSubmitCommandList@CD3D12Device@@AEAAXIW4QueueType@1@@Z"}
@@ -12,9 +12,10 @@
 {"/rva":541012,"/size":216,"/vaddr":6442991956,"@id":"AslGuidToString"}
 {"/procedure_size":184,"/rva":121888,"/size":184,"/vaddr":6442572832,"@id":"CDXGIAdapter::GetDesc1"}
 {"/procedure_size":98,"/rva":39640,"/size":98,"/vaddr":6442490584,"@id":"CDXGITelemetryHelper::LogGpuPreferenceInfo"}
-{"/rva":707816,"/size":0,"/vaddr":6443158760,"@id":"Feature_Standalone_Future_logged_traits"}
+{"/rva":856536,"/size":0,"/vaddr":6443307480,"@id":"Feature_Servicing_Dcr_23_11_NonSec__private_featureState"}
+{"/rva":648784,"/size":0,"/vaddr":6443099728,"@id":"Feature_SettingsDel__private_requiresFeatures"}
 {"/rva":454168,"/size":92,"/vaddr":6442905112,"@id":"McTemplateU0p_EtwEventWriteTransfer"}
-{"/rva":659608,"/size":0,"/vaddr":6443110552,"@id":"__imp_??1exception@@UEAA@XZ"}
+{"/rva":660120,"/size":0,"/vaddr":6443111064,"@id":"__imp_??1exception@@UEAA@XZ"}
 {"/procedure_size":93,"/rva":299667,"/size":93,"/vaddr":6442750611,"@id":"`CDXGIOutputDuplication::AcquireNextFrame'::`1'::catch$24"}
 {"/procedure_size":44,"/rva":205107,"/size":44,"/vaddr":6442656051,"@id":"``eh vector destructor iterator''::`1'::fin$0"}
 {"/procedure_size":115,"/rva":327656,"/size":115,"/vaddr":6442778600,"@id":"std::_Remove_if<CDXGIEnumeratedMode *,<lambda_bec204ad8990658612c367a265bb9869> >"}

@@ -1,12 +1,12 @@
 {"/rva":324108,"/size":0,"/vaddr":6442775052,"@id":"??$StretchScanline@$0FJ@$0FI@@@YAXPEAEII0II@Z"}
 {"/rva":53180,"/size":0,"/vaddr":6442504124,"@id":"??$_Sort@PEAUSAdapterDesc@@_J@std@@YAXPEAUSAdapterDesc@@0_J@Z"}
-{"/rva":668592,"/size":0,"/vaddr":6443119536,"@id":"??_C@_0BC@JCGNABJD@D3D11CreateDevice@"}
-{"/rva":749752,"/size":0,"/vaddr":6443200696,"@id":"??_C@_0BE@MNHDHJED@SdbGetPathCustomSdb@"}
-{"/rva":670776,"/size":0,"/vaddr":6443121720,"@id":"??_C@_0BO@KINNAICC@D3DKMTUpdateGpuVirtualAddress@"}
-{"/rva":744352,"/size":0,"/vaddr":6443195296,"@id":"??_C@_0CC@LIDIMCMP@Failed?5to?5construct?5full?5key?5pa@"}
-{"/rva":684232,"/size":0,"/vaddr":6443135176,"@id":"??_C@_0CI@DAKONIPI@AslpFileGetVersionBlockFromReso@"}
-{"/rva":729560,"/size":0,"/vaddr":6443180504,"@id":"??_C@_0DO@NADKGCLI@RegOpenKeyExW?5failed?5to?5open?5DX@"}
-{"/rva":735008,"/size":0,"/vaddr":6443185952,"@id":"??_C@_0EI@JIJOEHKO@AslPathCleanUstr?5failed?5with?5so@"}
+{"/rva":669104,"/size":0,"/vaddr":6443120048,"@id":"??_C@_0BC@JCGNABJD@D3D11CreateDevice@"}
+{"/rva":750320,"/size":0,"/vaddr":6443201264,"@id":"??_C@_0BE@MNHDHJED@SdbGetPathCustomSdb@"}
+{"/rva":671288,"/size":0,"/vaddr":6443122232,"@id":"??_C@_0BO@KINNAICC@D3DKMTUpdateGpuVirtualAddress@"}
+{"/rva":744896,"/size":0,"/vaddr":6443195840,"@id":"??_C@_0CC@LIDIMCMP@Failed?5to?5construct?5full?5key?5pa@"}
+{"/rva":684744,"/size":0,"/vaddr":6443135688,"@id":"??_C@_0CI@DAKONIPI@AslpFileGetVersionBlockFromReso@"}
+{"/rva":730048,"/size":0,"/vaddr":6443180992,"@id":"??_C@_0DO@NADKGCLI@RegOpenKeyExW?5failed?5to?5open?5DX@"}
+{"/rva":735536,"/size":0,"/vaddr":6443186480,"@id":"??_C@_0EI@JIJOEHKO@AslPathCleanUstr?5failed?5with?5so@"}
 {"/rva":417240,"/size":52,"/vaddr":6442868184,"@id":"?CheckMonitorPowerAndVidPnOwnership@CDXGISwapChain@@QEAAJXZ"}
 {"/rva":468984,"/size":645,"/vaddr":6442919928,"@id":"?Create@CDXGIIndirectSwapChain@@AEAAXPEBU_SECURITY_ATTRIBUTES@@KPEBGKPEAPEAUIDXGIResource@@PEAX@Z"}
 {"/rva":393516,"/size":595,"/vaddr":6442844460,"@id":"?CreateOutputFromHandle@CDXGIFactory@@QEAAJPEAUIUnknown@@PEAXPEAPEAUIDXGIOutput@@@Z"}
@@ -20,13 +20,13 @@
 {"/procedure_size":40,"/rva":557735,"/size":40,"/vaddr":6443008679,"@id":"AslFileMappingGetImageTypeEx$filt$0"}
 {"/procedure_size":45,"/rva":413980,"/size":45,"/vaddr":6442864924,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,`CDXGISwapChain::GetSourceRect'::`2'::SAPIETWHelper>::operator long"}
 {"/rva":601992,"/size":832,"/vaddr":6443052936,"@id":"SdbpResolveMatchingFile"}
-{"/rva":660208,"/size":0,"/vaddr":6443111152,"@id":"__imp_RtlQueryWnfStateData"}
+{"/rva":660720,"/size":0,"/vaddr":6443111664,"@id":"__imp_RtlQueryWnfStateData"}
 {"/rva":898032,"/size":0,"/vaddr":6443348976,"@id":"__imp_SetWindowLongPtrA"}
-{"/rva":658832,"/size":0,"/vaddr":6443109776,"@id":"__imp_TryEnterCriticalSection"}
+{"/rva":659344,"/size":0,"/vaddr":6443110288,"@id":"__imp_TryEnterCriticalSection"}
 {"/procedure_size":12,"/rva":504302,"/size":12,"/vaddr":6442955246,"@id":"`CD3D12Device::PresentExtended'::`1'::dtor$2"}
 {"/procedure_size":48,"/rva":406039,"/size":48,"/vaddr":6442856983,"@id":"`CDXGIFactory::OnAltEnter'::`1'::catch$6"}
 {"/procedure_size":12,"/rva":484022,"/size":12,"/vaddr":6442934966,"@id":"`CDXGITelemetryHelper::LogDXGI2FactoryCreateAttempt'::`1'::dtor$1"}
 {"/procedure_size":12,"/rva":198398,"/size":12,"/vaddr":6442649342,"@id":"`std::_List_buy<std::pair<SGuid const ,CPrivateData>,std::allocator<std::pair<SGuid const ,CPrivateData> > >::_Buynode<std::pair<_GUID,CPrivateData> >'::`1'::dtor$0"}
 {"/procedure_size":12,"/rva":201976,"/size":12,"/vaddr":6442652920,"@id":"`wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData>::Acquire'::`1'::dtor$0"}
 {"/rva":847504,"/size":0,"/vaddr":6443298448,"@id":"g_wil_details_pfnRtlRegisterFeatureConfigurationChangeNotification"}
-{"/rva":824632,"/size":0,"/vaddr":6443275576,"@id":"ext-ms-win-ntuser-keyboard-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":826400,"/size":0,"/vaddr":6443277344,"@id":"ext-ms-win-ntuser-keyboard-l1-1-0_NULL_THUNK_DATA_DLN"}

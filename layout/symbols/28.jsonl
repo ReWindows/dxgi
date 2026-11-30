@@ -1,9 +1,9 @@
 {"/rva":297700,"/size":60,"/vaddr":6442748644,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAACG@@@V?$Valid@$0IIHKAAAB@@@VNoOp@@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@@@VDXGIContractHrBase@@@@QEAAJXZ"}
-{"/rva":711648,"/size":0,"/vaddr":6443162592,"@id":"??_C@_09GJKIEAHN@BC7_UNORM@"}
-{"/rva":739048,"/size":0,"/vaddr":6443189992,"@id":"??_C@_0BB@KGODMEPP@SdbTagIDToTagRef@"}
-{"/rva":666112,"/size":0,"/vaddr":6443117056,"@id":"??_C@_0CB@GELMIPNC@DisableMaximizedWindowedUpgrade@"}
-{"/rva":672808,"/size":0,"/vaddr":6443123752,"@id":"??_C@_0M@EGEKIIMP@interrupted@"}
-{"/rva":676800,"/size":0,"/vaddr":6443127744,"@id":"??_C@_1EK@GNBGAIJN@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAo?$AAn?$AAe?$AAc?$AAo?$AAr?$AAe?$AA?9@"}
+{"/rva":712176,"/size":0,"/vaddr":6443163120,"@id":"??_C@_09GJKIEAHN@BC7_UNORM@"}
+{"/rva":739576,"/size":0,"/vaddr":6443190520,"@id":"??_C@_0BB@KGODMEPP@SdbTagIDToTagRef@"}
+{"/rva":666624,"/size":0,"/vaddr":6443117568,"@id":"??_C@_0CB@GELMIPNC@DisableMaximizedWindowedUpgrade@"}
+{"/rva":673320,"/size":0,"/vaddr":6443124264,"@id":"??_C@_0M@EGEKIIMP@interrupted@"}
+{"/rva":677312,"/size":0,"/vaddr":6443128256,"@id":"??_C@_1EK@GNBGAIJN@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAo?$AAn?$AAe?$AAc?$AAo?$AAr?$AAe?$AA?9@"}
 {"/rva":284704,"/size":0,"/vaddr":6442735648,"@id":"??_G_Generic_error_category@std@@UEAAPEAXI@Z"}
 {"/rva":127284,"/size":92,"/vaddr":6442578228,"@id":"?FindBasicRender@CDXGIFactory@@AEAAXAEAI@Z"}
 {"/rva":356944,"/size":0,"/vaddr":6442807888,"@id":"?GetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGIFactory7@@@@UEAAJAEBU_GUID@@PEAIPEAX@Z"}
@@ -21,7 +21,7 @@
 {"/rva":173824,"/size":12,"/vaddr":6442624768,"@id":"Feature_CompatBuildInVb__private_IsEnabledFallback"}
 {"/rva":581124,"/size":264,"/vaddr":6443032068,"@id":"SdbpOpenNthLocalDatabase"}
 {"/rva":898072,"/size":0,"/vaddr":6443349016,"@id":"__imp_GetClassNameA"}
-{"/rva":659112,"/size":0,"/vaddr":6443110056,"@id":"__imp_GetFileVersionInfoSizeExW"}
+{"/rva":659624,"/size":0,"/vaddr":6443110568,"@id":"__imp_GetFileVersionInfoSizeExW"}
 {"/rva":162030,"/size":18,"/vaddr":6442612974,"@id":"__imp_load_RemovePropW"}
 {"/procedure_size":12,"/rva":441998,"/size":12,"/vaddr":6442892942,"@id":"`CDXGISwapChain::ReleaseRedirectionSurface'::`1'::dtor$1"}
 {"/procedure_size":32,"/rva":201648,"/size":32,"/vaddr":6442652592,"@id":"`std::_List_buy<CDXGIOutput *,std::allocator<CDXGIOutput *> >::_Buynode<CDXGIOutput * const &>'::`1'::catch$0"}
