@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 61 member(s).
+// Reconstructed from dxgi.dll by Windissect. 60 member(s).
 class CModule {
 public:
     class DetourInfo;
@@ -42,11 +42,17 @@ public:
     // Symbol: ?EnsureDxDbMetadata@CModule@@QEAAXXZ
     void EnsureDxDbMetadata();
     // Category: Method | Source: PDB Internal
+    // Symbol: ?EnsureModeChangeOnLaunchPreference@CModule@@QEAAXXZ
+    void EnsureModeChangeOnLaunchPreference();
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?EnsureModeChangeShim@CModule@@QEAAXXZ
+    void EnsureModeChangeShim();
+    // Category: Method | Source: PDB Internal
     // Symbol: ?EvaluateBufferUpgradeEligibility@CModule@@QEAA_N_N@Z
     bool EvaluateBufferUpgradeEligibility(bool);
     // Category: Accessor | Source: PDB Internal
-    // Symbol: ?GetEffectsConfig@CModule@@QEAA?AUDXGI_EFFECT_CONFIG@@XZ
-    DXGI_EFFECT_CONFIG GetEffectsConfig();
+    // Symbol: ?GetCompatShimInfo@CModule@@QEAAXPEAUDXGI_COMPATSHIM_INFO@@@Z
+    void GetCompatShimInfo(DXGI_COMPATSHIM_INFO *);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetEffectsDeviceConfig@CModule@@QEAA?AUDXGI_EFFECT_DEVICE_CONFIG@@XZ
     DXGI_EFFECT_DEVICE_CONFIG GetEffectsDeviceConfig();
@@ -87,12 +93,6 @@ public:
     // Symbol: ?InsertFactory@CModule@@QEAAXPEAVCDXGIFactory@@@Z
     void InsertFactory(CDXGIFactory *);
     // Category: Accessor | Source: PDB Internal
-    // Symbol: ?IsForceComposeDx11Enabled@CModule@@QEBA_NXZ
-    bool IsForceComposeDx11Enabled() const;
-    // Category: Accessor | Source: PDB Internal
-    // Symbol: ?IsPluggedIn@CModule@@QEAAEXZ
-    unsigned char IsPluggedIn();
-    // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsPresentEffectsDeviceApplicable@CModule@@QEAA_NW4DXGI_EFFECT_TYPE@@@Z
     bool IsPresentEffectsDeviceApplicable(int);
     // Category: Accessor | Source: PDB Internal
@@ -110,9 +110,6 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsSelfhostModeEnabled@CModule@@QEAA_NXZ
     bool IsSelfhostModeEnabled();
-    // Category: Accessor | Source: PDB Internal
-    // Symbol: ?IsStartInPassthroughEnabled@CModule@@QEAA_NW4DXGI_EFFECT_TYPE@@@Z
-    bool IsStartInPassthroughEnabled(int);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsSystemOrNonGameProcess@CModule@@QEAA_NXZ
     bool IsSystemOrNonGameProcess();

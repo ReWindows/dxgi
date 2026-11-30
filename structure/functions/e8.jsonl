@@ -6,7 +6,6 @@
 {"@id":"?GetParent@CDXGISwapChain@@WLA@EAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?GetParent@CDXGISwapChain@@WLA@EAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?LoadUMD@CDXGIBaseAdapter@@UEAAJW4_KMTUMDVERSION@@PEAPEAUHINSTANCE__@@@Z","symbol_ids":["?LoadUMD@CDXGIBaseAdapter@@UEAAJW4_KMTUMDVERSION@@PEAPEAUHINSTANCE__@@@Z"]}
 {"@id":"?UnMapDesktopSurface@CDXGIOutputDuplication@@UEAAJXZ","symbol_ids":["?UnMapDesktopSurface@CDXGIOutputDuplication@@UEAAJXZ"]}
-{"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_AutoSR_2601@@@details@wil@@QEAA_NW4ReportingKind@3@@Z","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_AutoSR_2601@@@details@wil@@QEAA_NW4ReportingKind@3@@Z"]}
 {"@id":"AslFileMappingDelete","symbol_ids":["AslFileMappingDelete"]}
 {"@id":"AslFileMappingEnsureMappedAs","symbol_ids":["AslFileMappingEnsureMappedAs"]}
 {"@id":"`WriteResourceToDisk'::`1'::dtor$0","symbol_ids":["`WriteResourceToDisk'::`1'::dtor$0"]}

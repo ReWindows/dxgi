@@ -1,15 +1,15 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":295876,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_GETCONTEXTSCHEDULINGPRIORITY *)>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":290156,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_REGISTERTRIMNOTIFICATION *)>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":521212,"/size":80,"@id":"??$_Traits_find_ch@U?$char_traits@D@std@@@std@@YA_KQEBD_K1D@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":622112,"/size":16,"@id":"?AddRef@?$TComObject@VCD3D12Device@@@@W7EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":730984,"/size":72,"@id":"?Cleanup@WaitableFence@RenderPassDx12@@QEAAX_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":602740,"/size":232,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_UxAccOptimization@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":510848,"/size":208,"@id":"?GetOwnerDevice@CDXGIOutput@@AEAAJPEAPEAUIDXGIDeviceInternal3@@PEAPEAUILockOwner@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":608864,"/size":32,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WOI@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":198808,"/size":56,"@id":"?Release@CrossAdapterFence@CDXGISwapChain@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":269436,"/size":260,"@id":"?ReportVariantUsageToService@details@wil@@YAXPEAUwil_details_FeatureReportingCache@@IHHPEBUFEATURE_LOGGED_TRAITS@@HEIW4wil_VariantReportingKind@@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":573996,"/size":232,"@id":"?get_marshaler@marshaler@?1??make_marshaler@impl@winrt@@YAHPEAUtype@?$abi@UIUnknown@Foundation@Windows@winrt@@X@34@PEAPEAX@Z@CA?AU?$com_ptr@UIMarshal@impl@winrt@@@4@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":477632,"/size":112,"@id":"?reset@shared_buffer@details@wil@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":824684,"/size":112,"@id":"AslpFileLargeMapDelete"}
-{"/cfg_edges":[],"/instructions":[],"/rva":840097,"/size":40,"@id":"`CDXGIOutput::ModifyGammaControl'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":845956,"/size":12,"@id":"`WriteResourceToDisk'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":294612,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_GETCONTEXTSCHEDULINGPRIORITY *)>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":288892,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_REGISTERTRIMNOTIFICATION *)>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514176,"/size":80,"@id":"??$_Traits_find_ch@U?$char_traits@D@std@@@std@@YA_KQEBD_K1D@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":614192,"/size":16,"@id":"?AddRef@?$TComObject@VCD3D12Device@@@@W7EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":721944,"/size":72,"@id":"?Cleanup@WaitableFence@RenderPassDx12@@QEAAX_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":594452,"/size":232,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_UxAccOptimization@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504576,"/size":208,"@id":"?GetOwnerDevice@CDXGIOutput@@AEAAJPEAPEAUIDXGIDeviceInternal3@@PEAPEAUILockOwner@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":600576,"/size":32,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WOI@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206344,"/size":56,"@id":"?Release@CrossAdapterFence@CDXGISwapChain@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":267176,"/size":248,"@id":"?ReportVariantUsageToService@details@wil@@YAXPEAUwil_details_FeatureReportingCache@@IHHPEBUFEATURE_LOGGED_TRAITS@@HEIW4wil_VariantReportingKind@@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":565708,"/size":232,"@id":"?get_marshaler@marshaler@?1??make_marshaler@impl@winrt@@YAHPEAUtype@?$abi@UIUnknown@Foundation@Windows@winrt@@X@34@PEAPEAX@Z@CA?AU?$com_ptr@UIMarshal@impl@winrt@@@4@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":474736,"/size":112,"@id":"?reset@shared_buffer@details@wil@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":814704,"/size":112,"@id":"AslpFileLargeMapDelete"}
+{"/cfg_edges":[],"/instructions":[],"/rva":830165,"/size":40,"@id":"`CDXGIOutput::ModifyGammaControl'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":836015,"/size":12,"@id":"`WriteResourceToDisk'::`1'::dtor$1"}

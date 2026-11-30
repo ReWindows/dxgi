@@ -1,19 +1,18 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":330192,"/size":191,"@id":"<lambda_7f06873cfc7caffe38a265eafd58a136>::operator()<long (__cdecl*)(_D3DKMT_OPENADAPTERFROMGDIDISPLAYNAME *)>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":617936,"/size":76,"@id":"??$?RUsize_tag@tson@@@output_archive@tson@@QEAAAEAV01@$$QEAUsize_tag@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":309904,"/size":536,"@id":"??$IsCaptureEnabled@$$A6AJAEBU_GUID@@PEAPEAX@Z@DXCapture@@YAP6AJAEBU_GUID@@PEAPEAX@ZP6AJ01@ZPEBD3@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":744240,"/size":444,"@id":"??$make_wnf_subscription_state@Uempty_wnf_state@details@wil@@@details@wil@@YAJAEBU_WNF_STATE_NAME@@$$QEAV?$function@$$A6AXXZ@wistd@@KPEAPEAU?$wnf_subscription_state@Uempty_wnf_state@details@wil@@@01@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":105284,"/size":252,"@id":"??0CDDI_PRIMARY_DESC@@QEAA@IAEBUDXGI_MODE_DESC1@@W4DXGI_MODE_ROTATION@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":586188,"/size":36,"@id":"??1?$_Alloc_construct_ptr@V?$allocator@U?$_List_node@U?$pair@QEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@Vany@std@@@std@@PEAX@std@@@std@@@std@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":434096,"/size":104,"@id":"??1CETWEvent_IDXGIOutput_FindClosestMatchingMode@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":111268,"/size":1568,"@id":"?CreateFullscreenObjects@CDXGISwapChain@@IEAAXPEAVCDXGIOutput@@PEBUCDXGIEnumeratedMode@@IIPEBI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":380544,"/size":604,"@id":"?GetCaps@CD3D12Device@@UEAA?AUDXGI_INTERNAL_DEVICE_CAPS@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":684944,"/size":32,"@id":"?My_EnumDisplaySettingsA@@YAHPEBDKPEAU_devicemodeA@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":512700,"/size":156,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_AutoSR_2603@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":267512,"/size":660,"@id":"?ReportUsageToService@details@wil@@YAXPEAUwil_details_FeatureReportingCache@@IHHPEBUFEATURE_LOGGED_TRAITS@@HW4wil_ReportingKind@@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":327696,"/size":28,"@id":"?UCAddUse@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":143584,"/size":28,"@id":"?UCEstablishCyclicReferences@CDXGIIndirectSwapChain@@UEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":812800,"/size":624,"@id":"AslpFileGetHeaderAttributesPE"}
-{"/cfg_edges":[],"/instructions":[],"/rva":700352,"/size":80,"@id":"SdbpCheckOSKind"}
-{"/cfg_edges":[],"/instructions":[],"/rva":833581,"/size":40,"@id":"`CD3D12Device::Blt'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":836912,"/size":19,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$13"}
-{"/cfg_edges":[],"/instructions":[],"/rva":845487,"/size":30,"@id":"`CHDRConverterDx11::Initialize'::`1'::catch$9"}
+{"/cfg_edges":[],"/instructions":[],"/rva":327536,"/size":191,"@id":"<lambda_7f06873cfc7caffe38a265eafd58a136>::operator()<long (__cdecl*)(_D3DKMT_OPENADAPTERFROMGDIDISPLAYNAME *)>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":609760,"/size":76,"@id":"??$?RUsize_tag@tson@@@output_archive@tson@@QEAAAEAV01@$$QEAUsize_tag@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":308640,"/size":536,"@id":"??$IsCaptureEnabled@$$A6AJAEBU_GUID@@PEAPEAX@Z@DXCapture@@YAP6AJAEBU_GUID@@PEAPEAX@ZP6AJ01@ZPEBD3@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":735200,"/size":444,"@id":"??$make_wnf_subscription_state@Uempty_wnf_state@details@wil@@@details@wil@@YAJAEBU_WNF_STATE_NAME@@$$QEAV?$function@$$A6AXXZ@wistd@@KPEAPEAU?$wnf_subscription_state@Uempty_wnf_state@details@wil@@@01@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":108228,"/size":252,"@id":"??0CDDI_PRIMARY_DESC@@QEAA@IAEBUDXGI_MODE_DESC1@@W4DXGI_MODE_ROTATION@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":577980,"/size":36,"@id":"??1?$_Alloc_construct_ptr@V?$allocator@U?$_List_node@U?$pair@QEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@Vany@std@@@std@@PEAX@std@@@std@@@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":431084,"/size":104,"@id":"??1CETWEvent_IDXGIOutput_FindClosestMatchingMode@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":114212,"/size":1568,"@id":"?CreateFullscreenObjects@CDXGISwapChain@@IEAAXPEAVCDXGIOutput@@PEBUCDXGIEnumeratedMode@@IIPEBI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":376400,"/size":604,"@id":"?GetCaps@CD3D12Device@@UEAA?AUDXGI_INTERNAL_DEVICE_CAPS@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":675904,"/size":32,"@id":"?My_EnumDisplaySettingsA@@YAHPEBDKPEAU_devicemodeA@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":268088,"/size":660,"@id":"?ReportUsageToService@details@wil@@YAXPEAUwil_details_FeatureReportingCache@@IHHPEBUFEATURE_LOGGED_TRAITS@@HW4wil_ReportingKind@@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":323840,"/size":28,"@id":"?UCAddUse@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":151120,"/size":28,"@id":"?UCEstablishCyclicReferences@CDXGIIndirectSwapChain@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":802820,"/size":624,"@id":"AslpFileGetHeaderAttributesPE"}
+{"/cfg_edges":[],"/instructions":[],"/rva":691312,"/size":80,"@id":"SdbpCheckOSKind"}
+{"/cfg_edges":[],"/instructions":[],"/rva":823677,"/size":40,"@id":"`CD3D12Device::Blt'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":826936,"/size":19,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$13"}
+{"/cfg_edges":[],"/instructions":[],"/rva":835546,"/size":30,"@id":"`CHDRConverterDx11::Initialize'::`1'::catch$9"}

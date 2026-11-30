@@ -1,4 +1,3 @@
-{"@id":"<lambda_7c091ab7912f7e621cd104c937d11db4>::operator()","symbol_ids":["<lambda_7c091ab7912f7e621cd104c937d11db4>::operator()"]}
 {"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_SUBMITCOMMAND const *)>","symbol_ids":["<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_SUBMITCOMMAND const *)>"]}
 {"@id":"??$ReportFailure_GetLastError@$02@details@wil@@YAKPEAXIPEBD110@Z","symbol_ids":["??$ReportFailure_GetLastError@$02@details@wil@@YAKPEAXIPEBD110@Z"]}
 {"@id":"??$ReportFailure_Hr@$02@details@wil@@YAXPEAXIPEBD110JW4FailureFlags@1@@Z","symbol_ids":["??$ReportFailure_Hr@$02@details@wil@@YAXPEAXIPEBD110JW4FailureFlags@1@@Z"]}

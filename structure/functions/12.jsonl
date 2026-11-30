@@ -8,7 +8,6 @@
 {"@id":"?LogResizeBuffersFullscreenProxyModeEvent@CDXGITelemetryHelper@@QEAAXPEAUDXGI_SWAP_CHAIN_DESC_INTERNAL@@PEAUIDXGIResource@@@Z","symbol_ids":["?LogResizeBuffersFullscreenProxyModeEvent@CDXGITelemetryHelper@@QEAAXPEAUDXGI_SWAP_CHAIN_DESC_INTERNAL@@PEAUIDXGIResource@@@Z"]}
 {"@id":"?Record@UsageIndexes@details_abi@wil@@QEAAXXZ","symbol_ids":["?Record@UsageIndexes@details_abi@wil@@QEAAXXZ"]}
 {"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_AutoSR_AppStatusResFix@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_AutoSR_AppStatusResFix@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
-{"@id":"?__private_IsEnabledPreCheck@?$FeatureImpl@U__WilFeatureTraits_Feature_AutoSR_2602@@@details@wil@@QEAA_NXZ","symbol_ids":["?__private_IsEnabledPreCheck@?$FeatureImpl@U__WilFeatureTraits_Feature_AutoSR_2602@@@details@wil@@QEAA_NXZ"]}
 {"@id":"?decrement_reference@implements_delegate_base@impl@winrt@@QEAAIXZ","symbol_ids":["?decrement_reference@implements_delegate_base@impl@winrt@@QEAAIXZ"]}
 {"@id":"ATL::`dynamic atexit destructor for '_AtlWinModule''","symbol_ids":["ATL::`dynamic atexit destructor for '_AtlWinModule''"]}
 {"@id":"AslRegistryGetUInt32_UStr","symbol_ids":["AslRegistryGetUInt32_UStr"]}

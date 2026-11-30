@@ -19,4 +19,5 @@
 {"@id":"__imp_load_DwmpDxGetWindowSharedSurface","symbol_ids":["__imp_load_DwmpDxGetWindowSharedSurface"]}
 {"@id":"`CDXGISwapChain::ETWWrite'::`1'::dtor$0","symbol_ids":["`CDXGISwapChain::ETWWrite'::`1'::dtor$0"]}
 {"@id":"`FindPackagePathAndInfo'::`1'::dtor$0","symbol_ids":["`FindPackagePathAndInfo'::`1'::dtor$0"]}
+{"@id":"wil::details::lambda_call<<lambda_7bbbb47f3cc32916f435db0a268bdc04> >::~lambda_call<<lambda_7bbbb47f3cc32916f435db0a268bdc04> >","symbol_ids":["wil::details::lambda_call<<lambda_7bbbb47f3cc32916f435db0a268bdc04> >::~lambda_call<<lambda_7bbbb47f3cc32916f435db0a268bdc04> >"]}
 {"@id":"wil_details_GetCurrentFeatureEnabledState","symbol_ids":["wil_details_GetCurrentFeatureEnabledState"]}

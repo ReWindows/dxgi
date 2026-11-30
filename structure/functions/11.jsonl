@@ -7,6 +7,7 @@
 {"@id":"?DebugPrint@@YAXPEBDZZ","symbol_ids":["?DebugPrint@@YAXPEBDZZ"]}
 {"@id":"?DisableEffects@CDXGISwapChain@@AEAAXXZ","symbol_ids":["?DisableEffects@CDXGISwapChain@@AEAAXXZ"]}
 {"@id":"?FinalRelease@CDXGIIndirectSwapChain@@QEAAXXZ","symbol_ids":["?FinalRelease@CDXGIIndirectSwapChain@@QEAAXXZ"]}
+{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_OfficeStartup@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_OfficeStartup@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
 {"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_OptimizedInit@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_OptimizedInit@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
 {"@id":"?GetTargetForModeChangePref@@YAJIPEAH00@Z","symbol_ids":["?GetTargetForModeChangePref@@YAJIPEAH00@Z"]}
 {"@id":"?My_EnumDisplaySettingsW@@YAHPEBGKPEAU_devicemodeW@@@Z","symbol_ids":["?My_EnumDisplaySettingsW@@YAHPEBGKPEAU_devicemodeW@@@Z"]}
@@ -14,7 +15,6 @@
 {"@id":"?QueryInterface@?$CComObject@VCDXGILightweightDevice@@@ATL@@W7EAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@?$CComObject@VCDXGILightweightDevice@@@ATL@@W7EAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?SetFrontBufferRenderingMode@?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@UEAAJH@Z","symbol_ids":["?SetFrontBufferRenderingMode@?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@UEAAJH@Z"]}
 {"@id":"?_Change_array@?$vector@W4DXGI_DETOUR_CALL_ID@@V?$allocator@W4DXGI_DETOUR_CALL_ID@@@std@@@std@@AEAAXQEAW4DXGI_DETOUR_CALL_ID@@_K1@Z","symbol_ids":["?_Change_array@?$vector@W4DXGI_DETOUR_CALL_ID@@V?$allocator@W4DXGI_DETOUR_CALL_ID@@@std@@@std@@AEAAXQEAW4DXGI_DETOUR_CALL_ID@@_K1@Z"]}
-{"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_AutoSR_SelfhostMode@@@details@wil@@QEAA_NXZ","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_AutoSR_SelfhostMode@@@details@wil@@QEAA_NXZ"]}
 {"@id":"AslpFileLargeGetCrcChecksum$filt$0","symbol_ids":["AslpFileLargeGetCrcChecksum$filt$0"]}
 {"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$19","symbol_ids":["`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$19"]}
 {"@id":"`CDXGISwapChain::HybridInfo::HybridInfo'::`1'::dtor$7","symbol_ids":["`CDXGISwapChain::HybridInfo::HybridInfo'::`1'::dtor$7"]}

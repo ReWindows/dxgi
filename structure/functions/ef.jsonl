@@ -7,6 +7,6 @@
 {"@id":"?RegisterOcclusionStatusEvent@CDXGIFactory@@UEAAJPEAXPEAK@Z","symbol_ids":["?RegisterOcclusionStatusEvent@CDXGIFactory@@UEAAJPEAXPEAK@Z"]}
 {"@id":"?WilApiImpl_GetFeatureEnabledState@details@wil@@YA?AW4FEATURE_ENABLED_STATE@@IW4FEATURE_CHANGE_TIME@@PEAH@Z","symbol_ids":["?WilApiImpl_GetFeatureEnabledState@details@wil@@YA?AW4FEATURE_ENABLED_STATE@@IW4FEATURE_CHANGE_TIME@@PEAH@Z"]}
 {"@id":"SdbpGetProcessHostGuestArchitectures","symbol_ids":["SdbpGetProcessHostGuestArchitectures"]}
-{"@id":"`CModule::CModule'::`1'::dtor$10","symbol_ids":["`CModule::CModule'::`1'::dtor$10"]}
+{"@id":"`CModule::CModule'::`1'::dtor$10","symbol_ids":["`CModule::CModule'::`1'::dtor$10","`CModule::IsSystemOrNonGameProcess'::`1'::dtor$2"]}
 {"@id":"`CSREffectDx12::InitializeCommon'::`1'::catch$12","symbol_ids":["`CSREffectDx12::InitializeCommon'::`1'::catch$12"]}
 {"@id":"`wil::details::ResultFromCaughtException_CppWinRt'::`1'::catch$5","symbol_ids":["`wil::details::ResultFromCaughtException_CppWinRt'::`1'::catch$5"]}

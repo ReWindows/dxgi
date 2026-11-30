@@ -17,4 +17,3 @@
 {"@id":"__stdio_common_vswprintf","symbol_ids":["__stdio_common_vswprintf","_o___stdio_common_vswprintf"]}
 {"@id":"`CDXGIIndirectSwapChain::AddBuffer'::`1'::catch$6","symbol_ids":["`CDXGIIndirectSwapChain::AddBuffer'::`1'::catch$6"]}
 {"@id":"`CDXGISwapChain::GetFrameStatisticsCore'::`1'::dtor$1","symbol_ids":["`CDXGISwapChain::GetFrameStatisticsCore'::`1'::dtor$1"]}
-{"@id":"`CModule::IsSystemOrNonGameProcess'::`1'::dtor$2","symbol_ids":["`CModule::IsSystemOrNonGameProcess'::`1'::dtor$2","`CModule::ShowNotification'::`1'::dtor$1"]}

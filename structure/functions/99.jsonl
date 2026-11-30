@@ -8,7 +8,6 @@
 {"@id":"?GetMarshalSizeMax@FtmBase@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAXK1KPEAK@Z","symbol_ids":["?GetMarshalSizeMax@FtmBase@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAXK1KPEAK@Z"]}
 {"@id":"?InitBuiltInEffects@CModule@@QEAAXXZ","symbol_ids":["?InitBuiltInEffects@CModule@@QEAAXXZ"]}
 {"@id":"?IsD3D10Level9@@YA_NPEAUHINSTANCE__@@@Z","symbol_ids":["?IsD3D10Level9@@YA_NPEAUHINSTANCE__@@@Z"]}
-{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_AutoSR_2511D@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_AutoSR_2511D@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"SdbpCheckUptoVersion","symbol_ids":["SdbpCheckUptoVersion"]}
 {"@id":"__imp_load_SysStringLen","symbol_ids":["__imp_load_SysStringLen"]}
 {"@id":"__scrt_dllmain_after_initialize_c","symbol_ids":["__scrt_dllmain_after_initialize_c"]}

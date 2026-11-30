@@ -274,6 +274,9 @@ public:
     // Symbol: ?IsBufferUpgradeEligible@CDXGISwapChain@@QEBA_N_N0@Z
     bool IsBufferUpgradeEligible(bool, bool) const;
     // Category: Accessor | Source: PDB Internal
+    // Symbol: ?IsBufferUpgradeEnabled@CDXGISwapChain@@QEBA_NXZ
+    bool IsBufferUpgradeEnabled() const;
+    // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsColorSpaceSupported@CDXGISwapChain@@QEAA_NW4DXGI_COLOR_SPACE_TYPE@@W4DXGI_FORMAT@@_N@Z
     bool IsColorSpaceSupported(int, int, bool);
     // Category: Accessor | Source: PDB Internal
@@ -743,9 +746,6 @@ private:
     // Category: Method | Source: PDB Internal
     // Symbol: ?SetupIndirectSwapChain@CDXGISwapChain@@AEAAJHPEAVCDXGIOutput@@PEA_N@Z
     long SetupIndirectSwapChain(int, CDXGIOutput *, bool *);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?ShouldForceCompose@CDXGISwapChain@@AEAA_NXZ
-    bool ShouldForceCompose();
     // Category: Method | Source: PDB Internal
     // Symbol: ?ShouldTerminateOnIndirectStall@CDXGISwapChain@@AEAA_NXZ
     bool ShouldTerminateOnIndirectStall();

@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 14 member(s).
+// Reconstructed from dxgi.dll by Windissect. 15 member(s).
 class CSREffect {
 public:
     // Category: Refcount | Source: PDB Internal
@@ -44,6 +44,9 @@ private:
     // Category: Method | Source: PDB Internal
     // Symbol: ?Cleanup@CSREffect@@AEAAX_N@Z
     void Cleanup(bool);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?UpdateConfig@CSREffect@@AEAAXUDXGI_EFFECT_CONFIG@@@Z
+    void UpdateConfig(DXGI_EFFECT_CONFIG);
     // Category: Method | Source: PDB Internal
     // Symbol: ?UpdateStatusCB@CSREffect@@AEAAJPEAUIDXGIResource@@0@Z
     long UpdateStatusCB(IDXGIResource *, IDXGIResource *);

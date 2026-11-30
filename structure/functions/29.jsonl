@@ -15,6 +15,7 @@
 {"@id":"?CreateRenderTargetDescriptor@CRenderPassQuad@RenderPassDx12@@AEAAJXZ","symbol_ids":["?CreateRenderTargetDescriptor@CRenderPassQuad@RenderPassDx12@@AEAAJXZ"]}
 {"@id":"?DestroyBackBuffers@CDXGISwapChain@@IEAAXXZ","symbol_ids":["?DestroyBackBuffers@CDXGISwapChain@@IEAAXXZ"]}
 {"@id":"?IsBufferUpgradeEligible@CDXGISwapChain@@QEBA_N_N0@Z","symbol_ids":["?IsBufferUpgradeEligible@CDXGISwapChain@@QEBA_N_N0@Z"]}
+{"@id":"?IsBufferUpgradeEnabled@CDXGISwapChain@@QEBA_NXZ","symbol_ids":["?IsBufferUpgradeEnabled@CDXGISwapChain@@QEBA_NXZ"]}
 {"@id":"?K32GetModuleInformation@details@wil@@YA_NPEAXPEAIPEAD_K@Z","symbol_ids":["?K32GetModuleInformation@details@wil@@YA_NPEAXPEAIPEAD_K@Z"]}
 {"@id":"?LogCreateSwapChainForHwndEvent@CDXGITelemetryHelper@@QEAAXPEAVCDXGIAdapter@@PEAUIUnknown@@PEBUDXGI_SWAP_CHAIN_DESC_INTERNAL@@PEAPEAUIDXGISwapChain1@@J@Z","symbol_ids":["?LogCreateSwapChainForHwndEvent@CDXGITelemetryHelper@@QEAAXPEAVCDXGIAdapter@@PEAUIUnknown@@PEBUDXGI_SWAP_CHAIN_DESC_INTERNAL@@PEAPEAUIDXGISwapChain1@@J@Z"]}
 {"@id":"?PrepareInfoForTelemetry@EnumAdapterByGpuPreferenceInfo@@QEAAJXZ","symbol_ids":["?PrepareInfoForTelemetry@EnumAdapterByGpuPreferenceInfo@@QEAAJXZ"]}
