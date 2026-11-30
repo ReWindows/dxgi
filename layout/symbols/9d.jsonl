@@ -2,9 +2,9 @@
 {"/rva":656840,"/size":0,"/vaddr":6443107784,"@id":"??_7CD3D12Fence@@6BIDXGIFenceInternal@@@"}
 {"/rva":674768,"/size":0,"/vaddr":6443125712,"@id":"??_C@_0BE@GOIPJJHG@result?5out?5of?5range@"}
 {"/rva":680504,"/size":0,"/vaddr":6443131448,"@id":"??_C@_0BH@EMMHFEBP@BindCompositionSurface@"}
-{"/rva":736928,"/size":0,"/vaddr":6443187872,"@id":"??_C@_0BN@NCPOMDCI@AslFileMappingEnsureMappedAs@"}
-{"/rva":713096,"/size":0,"/vaddr":6443164040,"@id":"??_C@_0P@OHCKCNNO@ASTC_8X5_FLOAT@"}
-{"/rva":723496,"/size":0,"/vaddr":6443174440,"@id":"??_C@_11LOCGONAA@@"}
+{"/rva":736912,"/size":0,"/vaddr":6443187856,"@id":"??_C@_0BN@NCPOMDCI@AslFileMappingEnsureMappedAs@"}
+{"/rva":713080,"/size":0,"/vaddr":6443164024,"@id":"??_C@_0P@OHCKCNNO@ASTC_8X5_FLOAT@"}
+{"/rva":723480,"/size":0,"/vaddr":6443174424,"@id":"??_C@_11LOCGONAA@@"}
 {"/rva":185504,"/size":0,"/vaddr":6442636448,"@id":"?QueryInterface@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":523664,"/size":168,"/vaddr":6442974608,"@id":"?SanitizeProcessName@DirectXDatabaseHelperTelemetry@@SAPEBGPEBG@Z"}
 {"/rva":132272,"/size":0,"/vaddr":6442583216,"@id":"?UCBreakCyclicReferences@CD3D12Resource@@UEAAXXZ"}
@@ -18,8 +18,8 @@
 {"/procedure_size":140,"/rva":383796,"/size":140,"/vaddr":6442834740,"@id":"FindIndex<SAdapterDesc,<lambda_f5cc6fc6491178edc6f28114bd153880> >"}
 {"/procedure_size":98,"/rva":126452,"/size":98,"/vaddr":6442577396,"@id":"GetKernelCachedGpuPreference"}
 {"/procedure_size":232,"/rva":122296,"/size":232,"/vaddr":6442573240,"@id":"PerAppUserSettingsHelper::QueryUserSettings"}
-{"/rva":729264,"/size":0,"/vaddr":6443180208,"@id":"_GUID_45d64a29_a63e_4cb6_b498_5781d298cb4f"}
-{"/rva":825512,"/size":0,"/vaddr":6443276456,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_core_com_l1_1_0_dll"}
+{"/rva":729248,"/size":0,"/vaddr":6443180192,"@id":"_GUID_45d64a29_a63e_4cb6_b498_5781d298cb4f"}
+{"/rva":825496,"/size":0,"/vaddr":6443276440,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_core_com_l1_1_0_dll"}
 {"/rva":660680,"/size":0,"/vaddr":6443111624,"@id":"__imp_RtlLookupFunctionEntry"}
 {"/rva":163750,"/size":18,"/vaddr":6442614694,"@id":"__imp_load_D3DKMTGetPostCompositionCaps"}
 {"/procedure_size":12,"/rva":196196,"/size":12,"/vaddr":6442647140,"@id":"`CDXGISwapChain::GetDirectFlipAddRefedOutput'::`1'::dtor$1"}

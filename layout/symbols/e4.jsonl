@@ -5,9 +5,9 @@
 {"/rva":647672,"/size":0,"/vaddr":6443098616,"@id":"??_7bad_alloc@std@@6B@"}
 {"/rva":674480,"/size":0,"/vaddr":6443125424,"@id":"??_C@_0BA@DOCPFFJG@not?5a?5directory@"}
 {"/rva":671232,"/size":0,"/vaddr":6443122176,"@id":"??_C@_0BE@ILNEDMHP@D3DKMTSubmitCommand@"}
-{"/rva":751968,"/size":0,"/vaddr":6443202912,"@id":"??_C@_0BG@FJABMDMA@SDB?5is?5not?5compressed@"}
+{"/rva":751952,"/size":0,"/vaddr":6443202896,"@id":"??_C@_0BG@FJABMDMA@SDB?5is?5not?5compressed@"}
 {"/rva":683000,"/size":0,"/vaddr":6443133944,"@id":"??_C@_0DI@DPJBLGEK@StringCchPrintfW?5failed?5to?5conc@"}
-{"/rva":726352,"/size":0,"/vaddr":6443177296,"@id":"??_C@_0JJ@KMDAEFOI@DXGI_SWAP_CHAIN_DESC?3?3BufferDes@"}
+{"/rva":726336,"/size":0,"/vaddr":6443177280,"@id":"??_C@_0JJ@KMDAEFOI@DXGI_SWAP_CHAIN_DESC?3?3BufferDes@"}
 {"/rva":669568,"/size":0,"/vaddr":6443120512,"@id":"??_C@_0O@IDGMJKKG@D3DKMTPresent@"}
 {"/rva":182448,"/size":0,"/vaddr":6442633392,"@id":"?AddRef@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WGA@EAAKXZ"}
 {"/rva":349200,"/size":48,"/vaddr":6442800144,"@id":"?GetDesc1@CDXGIHMDEmulatedOutput@@UEAAJPEAUDXGI_OUTPUT_DESC1@@@Z"}
@@ -22,7 +22,7 @@
 {"/rva":649064,"/size":0,"/vaddr":6443100008,"@id":"Feature_Servicing_Dcr_24_02_NonSec__private_requiresFeatures"}
 {"/rva":679128,"/size":0,"/vaddr":6443130072,"@id":"IDXGISwapChain_GetLastPresentCount_Stop"}
 {"/rva":597976,"/size":312,"/vaddr":6443048920,"@id":"SdbpGetExeEntryFlags"}
-{"/rva":721376,"/size":0,"/vaddr":6443172320,"@id":"_GUID_117e202d_a859_4c89_873b_c2aa566788e3"}
+{"/rva":721360,"/size":0,"/vaddr":6443172304,"@id":"_GUID_117e202d_a859_4c89_873b_c2aa566788e3"}
 {"/rva":708008,"/size":0,"/vaddr":6443158952,"@id":"_GUID_a06eb39a_50da_425b_8c31_4eecd6c270f3"}
 {"/rva":898040,"/size":0,"/vaddr":6443348984,"@id":"__imp_RegisterClassA"}
 {"/rva":660104,"/size":0,"/vaddr":6443111048,"@id":"__imp__onexit"}
@@ -33,5 +33,5 @@
 {"/procedure_size":32,"/rva":478835,"/size":32,"/vaddr":6442929779,"@id":"`std::vector<IDXGIResource *,std::allocator<IDXGIResource *> >::resize'::`1'::catch$0"}
 {"/procedure_size":122,"/rva":78116,"/size":122,"/vaddr":6442529060,"@id":"wil::details::EnabledStateManager::RecordCachedUsageUnderLock"}
 {"/rva":658568,"/size":0,"/vaddr":6443109512,"@id":"api-ms-win-core-delayload-l1-1-1_NULL_THUNK_DATA"}
-{"/rva":826072,"/size":0,"/vaddr":6443277016,"@id":"api-ms-win-dx-d3dkmt-l1-1-3_NULL_THUNK_DATA_DLN"}
+{"/rva":826056,"/size":0,"/vaddr":6443277000,"@id":"api-ms-win-dx-d3dkmt-l1-1-3_NULL_THUNK_DATA_DLN"}
 {"/rva":898216,"/size":0,"/vaddr":6443349160,"@id":"ext-ms-win-rtcore-ntuser-dc-access-l1-1-0_NULL_THUNK_DATA_DLA"}

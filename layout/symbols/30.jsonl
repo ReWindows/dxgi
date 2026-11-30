@@ -1,10 +1,10 @@
 {"/rva":389284,"/size":84,"/vaddr":6442840228,"@id":"??1CDXGISurfaceDIBSection@@QEAA@XZ"}
 {"/rva":655088,"/size":0,"/vaddr":6443106032,"@id":"??_7?$CUseCountedObject@VCD3D12Resource@@@@6BIDXGIResourceInternal2@@@"}
-{"/rva":719104,"/size":0,"/vaddr":6443170048,"@id":"??_C@_04HCDDPBNL@TRUE@"}
+{"/rva":719088,"/size":0,"/vaddr":6443170032,"@id":"??_C@_04HCDDPBNL@TRUE@"}
 {"/rva":680392,"/size":0,"/vaddr":6443131336,"@id":"??_C@_0CB@DNCHCCOL@Occluder?5wnd?5?$CI?8Code?8?5is?5HWND?$CJ?3?$CF@"}
 {"/rva":669584,"/size":0,"/vaddr":6443120528,"@id":"??_C@_0CD@FFEDGJNA@D3DKMTSetContextSchedulingPrior@"}
 {"/rva":687704,"/size":0,"/vaddr":6443138648,"@id":"??_C@_0CN@BKAMMBMC@SDB?5Handle?5count?5was?5decremente@"}
-{"/rva":746200,"/size":0,"/vaddr":6443197144,"@id":"??_C@_0N@LMENPNMJ@SdbpSearchDB@"}
+{"/rva":746184,"/size":0,"/vaddr":6443197128,"@id":"??_C@_0N@LMENPNMJ@SdbpSearchDB@"}
 {"/rva":133824,"/size":0,"/vaddr":6442584768,"@id":"??_E?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@UEAAPEAXI@Z"}
 {"/rva":28348,"/size":0,"/vaddr":6442479292,"@id":"?InsertNotificationRecord@NotificationRegistry@@AEAAJPEAUNotificationRecord@1@_NAEAK@Z"}
 {"/rva":439920,"/size":28,"/vaddr":6442890864,"@id":"?QueryInterface@CPublicUseCountWatcher@@UEAAJAEBU_GUID@@PEAPEAX@Z"}

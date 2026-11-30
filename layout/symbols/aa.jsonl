@@ -1,10 +1,10 @@
 {"/rva":26360,"/size":0,"/vaddr":6442477304,"@id":"??0?$CComPtrBase@VCDXGIAdapter@@@ATL@@IEAA@PEAVCDXGIAdapter@@@Z"}
 {"/rva":41588,"/size":64,"/vaddr":6442492532,"@id":"??0CDXGKernelEnumeration@@QEAA@XZ"}
 {"/rva":642816,"/size":0,"/vaddr":6443093760,"@id":"??_7?$CComObject@VCDXGIFactory@@@ATL@@6BIDXGIFactoryInternal@@@"}
-{"/rva":711512,"/size":0,"/vaddr":6443162456,"@id":"??_C@_08JEPPKPKG@R8_UNORM@"}
-{"/rva":724856,"/size":0,"/vaddr":6443175800,"@id":"??_C@_0CA@DIDMJCOM@DCompositionCreateSurfaceHandle@"}
+{"/rva":711496,"/size":0,"/vaddr":6443162440,"@id":"??_C@_08JEPPKPKG@R8_UNORM@"}
+{"/rva":724840,"/size":0,"/vaddr":6443175784,"@id":"??_C@_0CA@DIDMJCOM@DCompositionCreateSurfaceHandle@"}
 {"/rva":683264,"/size":0,"/vaddr":6443134208,"@id":"??_C@_0CD@JCPPHMHK@RtlUpcaseUnicodeString?5failed?5?$FL@"}
-{"/rva":749720,"/size":0,"/vaddr":6443200664,"@id":"??_C@_0CP@DHCDBBNC@RtlStringCchCopyW?5failed?5to?5cop@"}
+{"/rva":749704,"/size":0,"/vaddr":6443200648,"@id":"??_C@_0CP@DHCDBBNC@RtlStringCchCopyW?5failed?5to?5cop@"}
 {"/rva":108104,"/size":0,"/vaddr":6442559048,"@id":"?DXGIThrowFailure@@YAXJ@Z"}
 {"/rva":49072,"/size":16,"/vaddr":6442500016,"@id":"?EnumAdapters1@CDXGIFactory@@UEAAJIPEAPEAUIDXGIAdapter1@@@Z"}
 {"/rva":184608,"/size":16,"/vaddr":6442635552,"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@WHI@EAAKXZ"}
@@ -12,7 +12,7 @@
 {"/rva":32752,"/size":112,"/vaddr":6442483696,"@id":"?erase@?$list@UNotificationRecord@NotificationRegistry@@V?$allocator@UNotificationRecord@NotificationRegistry@@@std@@@std@@QEAA?AV?$_List_iterator@V?$_List_val@U?$_List_simple_types@UNotificationRecord@NotificationRegistry@@@std@@@std@@@2@V?$_List_const_iterator@V?$_List_val@U?$_List_simple_types@UNotificationRecord@NotificationRegistry@@@std@@@std@@@2@@Z"}
 {"/rva":856640,"/size":0,"/vaddr":6443307584,"@id":"?machineStoreProbe@?1??IsFeatureConfigured@details@wil@@YA_NPEAUwil_FeatureState@@I_NW4wil_FeatureStore@@PEAH@Z@4Twil_details_FeatureStateCache@@A"}
 {"/rva":173264,"/size":260,"/vaddr":6442624208,"@id":"AslStringPatternMatchExA"}
-{"/rva":719512,"/size":0,"/vaddr":6443170456,"@id":"EventDestroyOutput"}
+{"/rva":719496,"/size":0,"/vaddr":6443170440,"@id":"EventDestroyOutput"}
 {"/procedure_size":16,"/rva":490070,"/size":16,"/vaddr":6442941014,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$3"}
 {"/procedure_size":12,"/rva":406027,"/size":12,"/vaddr":6442856971,"@id":"`CDXGIFactory::OnAltEnter'::`1'::dtor$1"}
 {"/procedure_size":37,"/rva":346266,"/size":37,"/vaddr":6442797210,"@id":"`CDXGIOutput::FindClosestMatchingMode1'::`1'::catch$1"}

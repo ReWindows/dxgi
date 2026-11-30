@@ -1,7 +1,7 @@
 {"/rva":651248,"/size":0,"/vaddr":6443102192,"@id":"??_7?$CLockedIndirectFactoryChild@VCDXGIAdapter@@@@6B@"}
-{"/rva":711760,"/size":0,"/vaddr":6443162704,"@id":"??_C@_09ONOCEOIH@BC3_UNORM@"}
-{"/rva":747832,"/size":0,"/vaddr":6443198776,"@id":"??_C@_0CD@HGLBPPCA@Failed?5to?5create?5file?5mapping?5?$FL@"}
-{"/rva":713056,"/size":0,"/vaddr":6443164000,"@id":"??_C@_0P@JNMILKLK@ASTC_8X5_UNORM@"}
+{"/rva":711744,"/size":0,"/vaddr":6443162688,"@id":"??_C@_09ONOCEOIH@BC3_UNORM@"}
+{"/rva":747816,"/size":0,"/vaddr":6443198760,"@id":"??_C@_0CD@HGLBPPCA@Failed?5to?5create?5file?5mapping?5?$FL@"}
+{"/rva":713040,"/size":0,"/vaddr":6443163984,"@id":"??_C@_0P@JNMILKLK@ASTC_8X5_UNORM@"}
 {"/rva":182448,"/size":16,"/vaddr":6442633392,"@id":"?AddRef@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WGA@EAAKXZ"}
 {"/rva":504384,"/size":0,"/vaddr":6442955328,"@id":"?QueryInterface@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":184656,"/size":16,"/vaddr":6442635600,"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@WJA@EAAKXZ"}
@@ -9,8 +9,8 @@
 {"/rva":185696,"/size":12,"/vaddr":6442636640,"@id":"?SetPrivateDataInterface@CD3D12Resource@@W7EAAJAEBU_GUID@@PEBUIUnknown@@@Z"}
 {"/rva":81380,"/size":0,"/vaddr":6442532324,"@id":"?SubscribeFeatureStateCacheToConfigurationChanges@EnabledStateManager@details@wil@@QEAAXPEATwil_details_FeatureStateCache@@W4wil_FeatureChangeTime@@I@Z"}
 {"/rva":859512,"/size":0,"/vaddr":6443310456,"@id":"?id@?$numpunct@G@std@@2V0locale@2@A"}
-{"/rva":720088,"/size":0,"/vaddr":6443171032,"@id":"CreateDXGIFactory_Stop"}
-{"/rva":719880,"/size":0,"/vaddr":6443170824,"@id":"IDXGISwapChain_SetMaximumFrameLatency_Stop"}
+{"/rva":720072,"/size":0,"/vaddr":6443171016,"@id":"CreateDXGIFactory_Stop"}
+{"/rva":719864,"/size":0,"/vaddr":6443170808,"@id":"IDXGISwapChain_SetMaximumFrameLatency_Stop"}
 {"/rva":609652,"/size":96,"/vaddr":6443060596,"@id":"SdbGetFirstChild"}
 {"/rva":680888,"/size":0,"/vaddr":6443131832,"@id":"_GUID_8ffde202_a0e7_45df_9e01_e837801b5ea0"}
 {"/rva":660840,"/size":0,"/vaddr":6443111784,"@id":"__guard_check_icall_fptr"}

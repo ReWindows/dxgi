@@ -1,8 +1,8 @@
 {"/rva":321040,"/size":276,"/vaddr":6442771984,"@id":"??$StretchScanline@$0FL@$0FL@@@YAXPEAEII0II@Z"}
 {"/rva":106976,"/size":0,"/vaddr":6442557920,"@id":"??1?$CComPtr@VIWarpPrivateAPI@@@ATL@@QEAA@XZ"}
 {"/rva":643200,"/size":0,"/vaddr":6443094144,"@id":"??_7?$CComObject@VCDXGIAdapter@@@ATL@@6BIDXGIAdapterDWM@@@"}
-{"/rva":738760,"/size":0,"/vaddr":6443189704,"@id":"??_C@_0BE@CENIDAKN@AslpFileGetChecksum@"}
-{"/rva":708552,"/size":0,"/vaddr":6443159496,"@id":"??_C@_1CO@KPOKBNLL@?$AAC?$AAa?$AAp?$AAa?$AAb?$AAi?$AAl?$AAi?$AAt?$AAy?$AAA?$AAl?$AAw?$AAa?$AAy@"}
+{"/rva":738744,"/size":0,"/vaddr":6443189688,"@id":"??_C@_0BE@CENIDAKN@AslpFileGetChecksum@"}
+{"/rva":708544,"/size":0,"/vaddr":6443159488,"@id":"??_C@_1CO@KPOKBNLL@?$AAC?$AAa?$AAp?$AAa?$AAb?$AAi?$AAl?$AAi?$AAt?$AAy?$AAA?$AAl?$AAw?$AAa?$AAy@"}
 {"/rva":507440,"/size":68,"/vaddr":6442958384,"@id":"?CreateSharedHandle@CD3D12Fence@@UEAAJPEBU_SECURITY_ATTRIBUTES@@KPEBGPEAPEAX@Z"}
 {"/rva":125888,"/size":76,"/vaddr":6442576832,"@id":"?EnsureRemoteCachedResultIsUptodate@@YAXXZ"}
 {"/rva":288056,"/size":0,"/vaddr":6442739000,"@id":"?InternalRelease@?$ComPtr@UICompositionTargetHostPartner@Composition@UI@Windows@@@WRL@Microsoft@@IEAAKXZ"}
@@ -20,8 +20,8 @@
 {"/rva":313424,"/size":168,"/vaddr":6442764368,"@id":"McTemplateU0ppqpt_EtwEventWriteTransfer"}
 {"/rva":590928,"/size":784,"/vaddr":6443041872,"@id":"SdbpCheckMatchingFiles"}
 {"/rva":622196,"/size":352,"/vaddr":6443073140,"@id":"SdbpGetNextIndexedRecord"}
-{"/rva":831880,"/size":0,"/vaddr":6443282824,"@id":"__IMPORT_DESCRIPTOR_ntdll"}
-{"/rva":832560,"/size":0,"/vaddr":6443283504,"@id":"__NULL_IMPORT_DESCRIPTOR"}
+{"/rva":831864,"/size":0,"/vaddr":6443282808,"@id":"__IMPORT_DESCRIPTOR_ntdll"}
+{"/rva":832544,"/size":0,"/vaddr":6443283488,"@id":"__NULL_IMPORT_DESCRIPTOR"}
 {"/rva":897056,"/size":0,"/vaddr":6443348000,"@id":"__imp_GetCurrentApplicationUserModelId"}
 {"/rva":658864,"/size":0,"/vaddr":6443109808,"@id":"__imp_GetModuleFileNameA"}
 {"/rva":162935,"/size":0,"/vaddr":6442613879,"@id":"__tailMerge_ext_ms_win_rtcore_ntuser_dpi_l1_1_0_dll"}

@@ -3,7 +3,7 @@
 {"/rva":308032,"/size":12,"/vaddr":6442758976,"@id":"??1?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@QEAA@XZ"}
 {"/rva":682008,"/size":0,"/vaddr":6443132952,"@id":"??_C@_0CN@BNHJBMMP@QAI?5for?5KMTQAITYPE_DLIST_DRIVER@"}
 {"/rva":687344,"/size":0,"/vaddr":6443138288,"@id":"??_C@_0DJ@BEFCHLOA@AslPathWildcardFindFirst?1Next?5f@"}
-{"/rva":711072,"/size":0,"/vaddr":6443162016,"@id":"??_C@_0N@FHAFDHAO@R16G16_UNORM@"}
+{"/rva":711056,"/size":0,"/vaddr":6443162000,"@id":"??_C@_0N@FHAFDHAO@R16G16_UNORM@"}
 {"/rva":674208,"/size":0,"/vaddr":6443125152,"@id":"??_C@_0P@FLLDBIDK@is?5a?5directory@"}
 {"/rva":300832,"/size":80,"/vaddr":6442751776,"@id":"?GetFrameMoveRects@CDXGIOutputDuplication@@UEAAJIPEAUDXGI_OUTDUPL_MOVE_RECT@@PEAI@Z"}
 {"/rva":154148,"/size":28,"/vaddr":6442605092,"@id":"?HasTransparency@@YA_NW4DXGI_ALPHA_MODE@@@Z"}

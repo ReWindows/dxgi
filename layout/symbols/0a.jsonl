@@ -3,7 +3,7 @@
 {"/rva":106976,"/size":0,"/vaddr":6442557920,"@id":"??1?$CComPtr@VCDXGIOutput@@@ATL@@QEAA@XZ"}
 {"/rva":144700,"/size":0,"/vaddr":6442595644,"@id":"??1CPrepWin32Sentinel@CDXGISwapChain@@QEAA@XZ"}
 {"/rva":685696,"/size":0,"/vaddr":6443136640,"@id":"??_C@_0CB@CMIBIGNK@AslpFileGetPeExportNameAttribut@"}
-{"/rva":746864,"/size":0,"/vaddr":6443197808,"@id":"??_C@_0CH@KHIGAPEJ@Failed?5to?5convert?5tagref?50x?$CFx?5t@"}
+{"/rva":746848,"/size":0,"/vaddr":6443197792,"@id":"??_C@_0CH@KHIGAPEJ@Failed?5to?5convert?5tagref?50x?$CFx?5t@"}
 {"/rva":685904,"/size":0,"/vaddr":6443136848,"@id":"??_C@_0EJ@OJACHLNP@RtlImageDirectoryEntryToData?5re@"}
 {"/rva":181008,"/size":16,"/vaddr":6442631952,"@id":"?AddRef@?$CComObject@VCDXGIOutput@@@ATL@@WHA@EAAKXZ"}
 {"/rva":368552,"/size":140,"/vaddr":6442819496,"@id":"?DXGIOutputMessage@@YAXP6AXPEBD@ZIKKPEAX0@Z"}
@@ -12,7 +12,7 @@
 {"/rva":103792,"/size":0,"/vaddr":6442554736,"@id":"?IsMaximizedWindowedFullscreenEnabled@CDXGISwapChain@@QEBA_NXZ"}
 {"/rva":381980,"/size":68,"/vaddr":6442832924,"@id":"?reserve@?$vector@PEAVCDXGISwapChain@@V?$allocator@PEAVCDXGISwapChain@@@std@@@std@@QEAAX_K@Z"}
 {"/procedure_size":214,"/rva":20172,"/size":214,"/vaddr":6442471116,"@id":"CreatePresentLimitSemaphore"}
-{"/rva":710336,"/size":0,"/vaddr":6443161280,"@id":"WNF_DX_REMOTE_ADAPTER_STOP"}
+{"/rva":710320,"/size":0,"/vaddr":6443161264,"@id":"WNF_DX_REMOTE_ADAPTER_STOP"}
 {"/procedure_size":84,"/rva":204349,"/size":84,"/vaddr":6442655293,"@id":"__DllMainCRTStartup$filt$0"}
 {"/rva":898136,"/size":0,"/vaddr":6443349080,"@id":"__imp_CreateRectRgnIndirect"}
 {"/rva":159687,"/size":21,"/vaddr":6442610631,"@id":"__imp_load_DeleteDC"}
@@ -22,4 +22,4 @@
 {"/procedure_size":12,"/rva":348801,"/size":12,"/vaddr":6442799745,"@id":"`CDXGIOutput::FindClosestMatchingModeImpl'::`1'::dtor$0"}
 {"/procedure_size":19,"/rva":201120,"/size":19,"/vaddr":6442652064,"@id":"`SAdapterDesc::SAdapterDesc'::`1'::dtor$1"}
 {"/procedure_size":393,"/rva":85564,"/size":393,"/vaddr":6442536508,"@id":"wil::details_abi::RecordWnfUsageIndex"}
-{"/rva":826968,"/size":0,"/vaddr":6443277912,"@id":"ext-ms-win-rtcore-ntuser-cursor-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":826952,"/size":0,"/vaddr":6443277896,"@id":"ext-ms-win-rtcore-ntuser-cursor-l1-1-0_NULL_THUNK_DATA_DLN"}

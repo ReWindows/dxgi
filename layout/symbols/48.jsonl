@@ -1,4 +1,4 @@
-{"/rva":721848,"/size":0,"/vaddr":6443172792,"@id":"??_C@_0DB@BDLNFOML@Unexpected?5result?5from?5MsgWaitF@"}
+{"/rva":721832,"/size":0,"/vaddr":6443172776,"@id":"??_C@_0DB@BDLNFOML@Unexpected?5result?5from?5MsgWaitF@"}
 {"/rva":681680,"/size":0,"/vaddr":6443132624,"@id":"??_C@_0EN@FILBFGLC@onecore?2windows?2directx?2databas@"}
 {"/rva":708288,"/size":0,"/vaddr":6443159232,"@id":"??_C@_1BI@HCCAONKE@?$AAF?$AAi?$AAl?$AAe?$AAV?$AAe?$AAr?$AAs?$AAi?$AAo?$AAn@"}
 {"/rva":308336,"/size":64,"/vaddr":6442759280,"@id":"??_G?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@UEAAPEAXI@Z"}
@@ -9,8 +9,8 @@
 {"/rva":42096,"/size":32,"/vaddr":6442493040,"@id":"?WddmVersion@CDXGIBaseAdapter@@UEAA?AW4_QAI_DRIVERVERSION@@XZ"}
 {"/procedure_size":40,"/rva":560969,"/size":40,"/vaddr":6443011913,"@id":"AslpFileGetChecksum$filt$0"}
 {"/rva":552688,"/size":556,"/vaddr":6443003632,"@id":"AslpPathWildcardAllocMatchNode"}
-{"/rva":708328,"/size":0,"/vaddr":6443159272,"@id":"Feature_Servicing_Dcr_23_06_NonSec_logged_traits"}
-{"/rva":824712,"/size":0,"/vaddr":6443275656,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_draw_l1_1_0_dll"}
+{"/rva":708320,"/size":0,"/vaddr":6443159264,"@id":"Feature_Servicing_Dcr_23_06_NonSec_logged_traits"}
+{"/rva":824696,"/size":0,"/vaddr":6443275640,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_draw_l1_1_0_dll"}
 {"/rva":159217,"/size":18,"/vaddr":6442610161,"@id":"__imp_load_QueryDisplayConfig"}
 {"/procedure_size":12,"/rva":314713,"/size":12,"/vaddr":6442765657,"@id":"`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC1>'::`1'::dtor$1"}
 {"/procedure_size":12,"/rva":424914,"/size":12,"/vaddr":6442875858,"@id":"`CDXGISwapChain::EnsureChildDeviceInternal'::`1'::dtor$1"}

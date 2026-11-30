@@ -1,10 +1,10 @@
 {"/rva":413320,"/size":72,"/vaddr":6442864264,"@id":"??4?$CComPtrEx@VCDXGIOutput@@@@QEAAPEAVCDXGIOutput@@PEAV1@@Z"}
 {"/rva":667968,"/size":0,"/vaddr":6443118912,"@id":"??_C@_0BK@MJKPLLNF@D3DKMTSetVidPnSourceOwner@"}
-{"/rva":737568,"/size":0,"/vaddr":6443188512,"@id":"??_C@_0BL@MHNFPBOP@Version?5block?5has?5bad?5size@"}
-{"/rva":738728,"/size":0,"/vaddr":6443189672,"@id":"??_C@_0BN@LNMNHIOO@AslpFileQuery16BitModuleName@"}
-{"/rva":751904,"/size":0,"/vaddr":6443202848,"@id":"??_C@_0DN@KMAJDPML@SDB?5compression?5algorithm?5does?5@"}
-{"/rva":711120,"/size":0,"/vaddr":6443162064,"@id":"??_C@_0M@CAOABGPB@R16G16_SINT@"}
-{"/rva":723968,"/size":0,"/vaddr":6443174912,"@id":"??_C@_0N@LPBABFEB@IDXGIFactory@"}
+{"/rva":737552,"/size":0,"/vaddr":6443188496,"@id":"??_C@_0BL@MHNFPBOP@Version?5block?5has?5bad?5size@"}
+{"/rva":738712,"/size":0,"/vaddr":6443189656,"@id":"??_C@_0BN@LNMNHIOO@AslpFileQuery16BitModuleName@"}
+{"/rva":751888,"/size":0,"/vaddr":6443202832,"@id":"??_C@_0DN@KMAJDPML@SDB?5compression?5algorithm?5does?5@"}
+{"/rva":711104,"/size":0,"/vaddr":6443162048,"@id":"??_C@_0M@CAOABGPB@R16G16_SINT@"}
+{"/rva":723952,"/size":0,"/vaddr":6443174896,"@id":"??_C@_0N@LPBABFEB@IDXGIFactory@"}
 {"/rva":678664,"/size":0,"/vaddr":6443129608,"@id":"??_C@_1BI@PKOCHLJN@?$AA?$FL?$AA?$CF?$AAh?$AAs?$AA?$CI?$AA?$CF?$AAh?$AAs?$AA?$CJ?$AA?$FN?$AA?6@"}
 {"/rva":66080,"/size":1536,"/vaddr":6442517024,"@id":"?AdjustEnumForHybrid@?$CAdjustEnumForHybrid@UCDXGIFactoryWrapper@@@@QEAAXXZ"}
 {"/rva":706976,"/size":0,"/vaddr":6443157920,"@id":"?DXGI_D3D_Equivalencies@@3QBUSDXGI_D3D@@B"}
@@ -23,7 +23,7 @@
 {"/rva":579740,"/size":236,"/vaddr":6443030684,"@id":"SdbpGetPermLayerKeysWithSignature"}
 {"/rva":587164,"/size":96,"/vaddr":6443038108,"@id":"SdbpGetTagHeadSize"}
 {"/rva":518768,"/size":176,"/vaddr":6442969712,"@id":"TraceLoggingRegisterEx_EventRegister_EventSetInformation"}
-{"/rva":832400,"/size":0,"/vaddr":6443283344,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processenvironment-l1-1-0"}
+{"/rva":832384,"/size":0,"/vaddr":6443283328,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processenvironment-l1-1-0"}
 {"/rva":897984,"/size":0,"/vaddr":6443348928,"@id":"__imp_GetWindowDisplayAffinity"}
 {"/rva":660312,"/size":0,"/vaddr":6443111256,"@id":"__imp_RtlUpcaseUnicodeString"}
 {"/procedure_size":12,"/rva":204197,"/size":12,"/vaddr":6442655141,"@id":"`CDXGIFactory::CreateSoftwareAdapter'::`1'::dtor$0"}

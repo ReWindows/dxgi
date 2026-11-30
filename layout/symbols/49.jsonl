@@ -1,9 +1,9 @@
 {"/rva":656064,"/size":0,"/vaddr":6443107008,"@id":"??_7CD3D12Device@@6BID3D12LifetimeOwner@@@"}
 {"/rva":674272,"/size":0,"/vaddr":6443125216,"@id":"??_C@_0BE@IFNCKGE@network?5unreachable@"}
-{"/rva":750760,"/size":0,"/vaddr":6443201704,"@id":"??_C@_0BJ@MNECNDBL@SdbpGetNextIndexedRecord@"}
-{"/rva":752688,"/size":0,"/vaddr":6443203632,"@id":"??_C@_0EN@DKEABMJJ@NtQueryValueKey?5failed?5to?5get?5r@"}
-{"/rva":743696,"/size":0,"/vaddr":6443194640,"@id":"??_C@_1LG@BFHGLIHL@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
-{"/rva":723584,"/size":0,"/vaddr":6443174528,"@id":"?CHECK_EXCLUSIVE_MODE_MUTEX_NAME@CModule@@1QBGB"}
+{"/rva":750744,"/size":0,"/vaddr":6443201688,"@id":"??_C@_0BJ@MNECNDBL@SdbpGetNextIndexedRecord@"}
+{"/rva":752672,"/size":0,"/vaddr":6443203616,"@id":"??_C@_0EN@DKEABMJJ@NtQueryValueKey?5failed?5to?5get?5r@"}
+{"/rva":743680,"/size":0,"/vaddr":6443194624,"@id":"??_C@_1LG@BFHGLIHL@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
+{"/rva":723568,"/size":0,"/vaddr":6443174512,"@id":"?CHECK_EXCLUSIVE_MODE_MUTEX_NAME@CModule@@1QBGB"}
 {"/rva":133040,"/size":0,"/vaddr":6442583984,"@id":"?PIXGetCaptureState@@YAIXZ"}
 {"/rva":185520,"/size":0,"/vaddr":6442636464,"@id":"?QueryInterface@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":33744,"/size":28,"/vaddr":6442484688,"@id":"?SetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter4@@@@UEAAJAEBU_GUID@@IPEBX@Z"}
@@ -12,7 +12,7 @@
 {"/rva":178332,"/size":72,"/vaddr":6442629276,"@id":"AslpMemorySpanCheckBounds"}
 {"/procedure_size":339,"/rva":60380,"/size":339,"/vaddr":6442511324,"@id":"CDriverBlockList::IsAdapterBlocked"}
 {"/procedure_size":163,"/rva":26548,"/size":163,"/vaddr":6442477492,"@id":"CModule::MaximizedWindowedModeFullscreenEnabledForGameDVR"}
-{"/rva":831940,"/size":0,"/vaddr":6443282884,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-synch-l1-1-0"}
+{"/rva":831924,"/size":0,"/vaddr":6443282868,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-synch-l1-1-0"}
 {"/rva":661888,"/size":0,"/vaddr":6443112832,"@id":"__guard_fids_table"}
 {"/rva":659800,"/size":0,"/vaddr":6443110744,"@id":"__imp_AddAccessAllowedAce"}
 {"/rva":897376,"/size":0,"/vaddr":6443348320,"@id":"__imp_ConvertStringSidToSidW"}
