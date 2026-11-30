@@ -18,11 +18,11 @@ extern "C" {
 #  define WINDISSECT_C_STANDARD __STDC_VERSION__
 #endif
 
-// Export: ApplyCompatResolutionQuirking (ABI unverified)
-// Export: DXGIDeclareAdapterRemovalSupport (ABI unverified)
 // Export: DXGIReportAdapterConfiguration (ABI unverified)
 // Export: CompatValue (ABI unverified)
 // Export: CompatString (ABI unverified)
+// Export: ApplyCompatResolutionQuirking (ABI unverified)
+// Export: DXGIDeclareAdapterRemovalSupport (ABI unverified)
 // Export: CreateDXGIFactory (ABI unverified)
 // Export: CreateDXGIFactory1 (ABI unverified)
 // Export: CreateDXGIFactory2 (ABI unverified)

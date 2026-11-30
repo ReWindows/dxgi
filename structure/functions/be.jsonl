@@ -9,11 +9,11 @@
 {"@id":"?GetPresentationEffectsInfo@CDXGISwapChain@@UEAAXPEAUDXGI_PRESENT_EFFECTS_INFO@@@Z","symbol_ids":["?GetPresentationEffectsInfo@CDXGISwapChain@@UEAAXPEAUDXGI_PRESENT_EFFECTS_INFO@@@Z"]}
 {"@id":"?InitMutex@CDXGIMutexInSeparateThread@@QEAAJPEBG@Z","symbol_ids":["?InitMutex@CDXGIMutexInSeparateThread@@QEAAJPEBG@Z"]}
 {"@id":"?InitializeSwapChainBuffers@CDXGISwapChain@@QEAAXAEBUTConstructorArgs@1@@Z","symbol_ids":["?InitializeSwapChainBuffers@CDXGISwapChain@@QEAAXAEBUTConstructorArgs@1@@Z"]}
-{"@id":"?_Change_array@?$vector@V?$unique_ptr@XUvirtualalloc_deleter@wil@@@wistd@@V?$allocator@V?$unique_ptr@XUvirtualalloc_deleter@wil@@@wistd@@@std@@@std@@AEAAXQEAV?$unique_ptr@XUvirtualalloc_deleter@wil@@@wistd@@_K1@Z","symbol_ids":["?_Change_array@?$vector@V?$unique_ptr@XUvirtualalloc_deleter@wil@@@wistd@@V?$allocator@V?$unique_ptr@XUvirtualalloc_deleter@wil@@@wistd@@@std@@@std@@AEAAXQEAV?$unique_ptr@XUvirtualalloc_deleter@wil@@@wistd@@_K1@Z"]}
 {"@id":"?resize@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAX_KG@Z","symbol_ids":["?resize@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAX_KG@Z"]}
 {"@id":"Feature_CompatPreallocatedVelocity55922058__private_IsEnabledFallback","symbol_ids":["Feature_CompatPreallocatedVelocity55922058__private_IsEnabledFallback"]}
 {"@id":"__imp_load_CreateCompatibleDC","symbol_ids":["__imp_load_CreateCompatibleDC"]}
 {"@id":"`CDXGIOutput::WaitForLinkConfigDone'::`1'::dtor$0","symbol_ids":["`CDXGIOutput::WaitForLinkConfigDone'::`1'::dtor$0"]}
 {"@id":"`CDXGIOutputDuplication::AcquireNextFrame'::`1'::catch$28","symbol_ids":["`CDXGIOutputDuplication::AcquireNextFrame'::`1'::catch$28"]}
+{"@id":"`CDXGIOutputDuplication::Initialize'::`1'::dtor$1","symbol_ids":["`CDXGIOutputDuplication::Initialize'::`1'::dtor$1","`CDXGISwapChain::BindToDwm'::`1'::dtor$0"]}
 {"@id":"`EnsurePackageRegistered'::`1'::dtor$1","symbol_ids":["`EnsurePackageRegistered'::`1'::dtor$1"]}
 {"@id":"`dynamic atexit destructor for 'wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::s_apartmentStorage''","symbol_ids":["`dynamic atexit destructor for 'wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::s_apartmentStorage''"]}

@@ -15,6 +15,7 @@
 {"@id":"_o_pow","symbol_ids":["_o_pow","pow"]}
 {"@id":"`CD3D12Device::OpenSharedResource'::`1'::catch$3","symbol_ids":["`CD3D12Device::OpenSharedResource'::`1'::catch$3"]}
 {"@id":"`CDXGIFactory::EnumAdapterByLuid'::`1'::catch$4","symbol_ids":["`CDXGIFactory::EnumAdapterByLuid'::`1'::catch$4"]}
+{"@id":"`CDXGIOutput::SetDisplaySurfaceInternal'::`1'::dtor$0","symbol_ids":["`CDXGIOutput::SetDisplaySurfaceInternal'::`1'::dtor$0"]}
 {"@id":"`CDXGISwapChain::CreateProxyFlipHelper'::`1'::dtor$5","symbol_ids":["`CDXGISwapChain::CreateProxyFlipHelper'::`1'::dtor$5"]}
 {"@id":"`CDXGITelemetryHelper::LogEffectCreation'::`1'::dtor$0","symbol_ids":["`CDXGITelemetryHelper::LogEffectCreation'::`1'::dtor$0"]}
 {"@id":"`wil::details::ResultFromCaughtException_CppWinRt'::`1'::catch$2","symbol_ids":["`wil::details::ResultFromCaughtException_CppWinRt'::`1'::catch$2"]}

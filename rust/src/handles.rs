@@ -1016,6 +1016,9 @@ pub struct DXGIContractHr_class_DXGIContract_class_Valid_0___class_Valid__214702
 pub struct DXGIContractHr_class_DXGIContract_class_Valid_0___class_Valid__2147024882___class_Valid__2005270527___class_Valid__2005270524___class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp___class_DXGIContractHrBase { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct DXGIContract_class_Valid_0___class_Valid__1073741811___class_Valid__1073741130___class_Valid__1073741801___class_Valid__1073741653___class_Valid__1073741790___class_Valid__1073741637___class_Valid__2147483611___class_Valid__1073740008___class_Valid__1071774909___class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct DXGIContract_class_Valid_0___class_Valid__2005270527___class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -1038,9 +1041,6 @@ pub struct DXGI_EFFECT_STATE { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct DetourBehaviors { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct DetourCacheInfo { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct DxgiTipTests__tip_DxgiEffectsTipTest { _opaque: [u8; 0] }
@@ -1325,7 +1325,7 @@ pub struct lambda_5a9d584c5c1711b0b2473a68e2a5f072 { _opaque: [u8; 0] }
 pub struct lambda_aa194dc0bf891154933407eb98fb868a { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct lambda_b70241e9b5ebaad244db3e52d52cab17 { _opaque: [u8; 0] }
+pub struct lambda_c9b5a091376c3c5fb2cb89f1e6cdd813 { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct lambda_d51448ba32f8ef42e59400edd4566183 { _opaque: [u8; 0] }
@@ -1368,9 +1368,6 @@ pub struct tip2_tip_test_class_tip2__details__merged_data_struct_DxgiTipTests___
 
 #[repr(C)]
 pub struct tip2_tip_test_class_tip2__details__merged_data_struct_DxgiTipTests___tip_DxgiSrPerfModeTest__struct_DxgiTipTests___tip_DxgiSrPerfModeTest { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct tip2_vector_nothrow_struct_tip2__test_flag { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct tson { _opaque: [u8; 0] }

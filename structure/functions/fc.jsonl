@@ -16,6 +16,6 @@
 {"@id":"RoGetActivationFactory","symbol_ids":["RoGetActivationFactory","WINRT_IMPL_RoGetActivationFactory"]}
 {"@id":"TrySubmitThreadpoolCallback","symbol_ids":["TrySubmitThreadpoolCallback","WINRT_IMPL_TrySubmitThreadpoolCallback"]}
 {"@id":"__imp_load_GetPackagesByPackageFamily","symbol_ids":["__imp_load_GetPackagesByPackageFamily"]}
-{"@id":"`CDXGIAdapter::RegisterVideoMemoryBudgetChangeNotificationEvent'::`1'::dtor$0","symbol_ids":["`CDXGIAdapter::RegisterVideoMemoryBudgetChangeNotificationEvent'::`1'::dtor$0","`CDXGIFactory::TryCreateWatchdogThread'::`1'::dtor$0","`CDXGIOutput::ReleaseOwnershipImpl'::`1'::dtor$2","`CDXGIOutput::TakeOwnershipImpl'::`1'::dtor$0"]}
+{"@id":"`CDXGIAdapter::RegisterVideoMemoryBudgetChangeNotificationEvent'::`1'::dtor$0","symbol_ids":["`CDXGIAdapter::RegisterVideoMemoryBudgetChangeNotificationEvent'::`1'::dtor$0","`CDXGIFactory::TryCreateWatchdogThread'::`1'::dtor$0","`CDXGIOutput::ReleaseOwnershipImpl'::`1'::dtor$2"]}
 {"@id":"`CDXGIIndirectSwapChain::AddBuffer'::`1'::catch$5","symbol_ids":["`CDXGIIndirectSwapChain::AddBuffer'::`1'::catch$5"]}
 {"@id":"`CUseCountedObject<CD3D12Fence>::CUseCountedObject<CD3D12Fence>'::`1'::dtor$0","symbol_ids":["`CUseCountedObject<CD3D12Fence>::CUseCountedObject<CD3D12Fence>'::`1'::dtor$0"]}

@@ -15,4 +15,4 @@
 {"@id":"SdbpCheckOSKind","symbol_ids":["SdbpCheckOSKind"]}
 {"@id":"`CD3D12Device::Blt'::`1'::catch$0","symbol_ids":["`CD3D12Device::Blt'::`1'::catch$0"]}
 {"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$13","symbol_ids":["`CD3D12Device::CD3D12Device'::`1'::dtor$13"]}
-{"@id":"`CHDRConverterDx11::Initialize'::`1'::catch$9","symbol_ids":["`CHDRConverterDx11::Initialize'::`1'::catch$9","`CHDRConverterDx12::Initialize'::`1'::catch$16","`CHDRConverterDx12::Initialize'::`1'::catch$17"]}
+{"@id":"`CHDRConverterDx11::Initialize'::`1'::catch$9","symbol_ids":["`CHDRConverterDx11::Initialize'::`1'::catch$9","`CHDRConverterDx12::Initialize'::`1'::catch$4","`CHDRConverterDx12::Initialize'::`1'::catch$5"]}

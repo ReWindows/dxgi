@@ -13,7 +13,7 @@
 {"@id":"?GetParent@CDXGIOutput@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?GetParent@CDXGIOutput@@UEAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?IsMPOAllowed@CDXGIOutput@@QEAA_NXZ","symbol_ids":["?IsMPOAllowed@CDXGIOutput@@QEAA_NXZ"]}
 {"@id":"?WaitOnGPU@WaitableFence@SREffectRenderPassDx12@@QEAAJPEAUID3D12CommandQueue@@@Z","symbol_ids":["?WaitOnGPU@WaitableFence@SREffectRenderPassDx12@@QEAAJPEAUID3D12CommandQueue@@@Z"]}
+{"@id":"?_Change_array@?$vector@PEAVCDXGIFactory@@V?$allocator@PEAVCDXGIFactory@@@std@@@std@@AEAAXQEAPEAVCDXGIFactory@@_K1@Z","symbol_ids":["?_Change_array@?$vector@PEAVCDXGIFactory@@V?$allocator@PEAVCDXGIFactory@@@std@@@std@@AEAAXQEAPEAVCDXGIFactory@@_K1@Z","?_Change_array@?$vector@PEAVCDXGISwapChain@@V?$allocator@PEAVCDXGISwapChain@@@std@@@std@@AEAAXQEAPEAVCDXGISwapChain@@_K1@Z","?_Change_array@?$vector@PEAXV?$allocator@PEAX@std@@@std@@AEAAXQEAPEAX_K1@Z"]}
 {"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_TIPAddUsedFeatureStates@@@details@wil@@QEAA_NXZ","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_TIPAddUsedFeatureStates@@@details@wil@@QEAA_NXZ"]}
 {"@id":"Feature_CompatPreallocatedVelocity55922063__private_IsEnabledFallback","symbol_ids":["Feature_CompatPreallocatedVelocity55922063__private_IsEnabledFallback"]}
 {"@id":"`CD3D12Device::PresentExtended'::`1'::dtor$1","symbol_ids":["`CD3D12Device::PresentExtended'::`1'::dtor$1"]}
-{"@id":"`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$7","symbol_ids":["`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$7"]}

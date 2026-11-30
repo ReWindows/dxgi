@@ -13,5 +13,3 @@
 {"@id":"AslPathCleanUstr","symbol_ids":["AslPathCleanUstr"]}
 {"@id":"AslpFileQuery16BitModuleName","symbol_ids":["AslpFileQuery16BitModuleName"]}
 {"@id":"SdbGetMergeRedirectPath","symbol_ids":["SdbGetMergeRedirectPath"]}
-{"@id":"`CDXGIFactory::CreateOutputFromHandle'::`1'::dtor$0","symbol_ids":["`CDXGIFactory::CreateOutputFromHandle'::`1'::dtor$0","`CDXGIFactory::CreateSwapChainValidate'::`1'::dtor$0","`CDXGIFactory::EnumAdapterByGpuPreference'::`1'::dtor$1","`CDXGIFactory::ValidateSwapChainSource'::`1'::dtor$0","`CSREffect::UpdateStatusCB'::`1'::dtor$0"]}
-{"@id":"`CDXGIFactory::CreateSwapChainImpl'::`1'::dtor$5","symbol_ids":["`CDXGIFactory::CreateSwapChainImpl'::`1'::dtor$5","`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC1>'::`1'::dtor$0","`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC>'::`1'::dtor$0"]}

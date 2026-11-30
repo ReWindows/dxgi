@@ -1,4 +1,5 @@
 {"@id":"??0CDXGIModeDesc@@QEAA@AEBUDXGI_MODE_DESC1@@@Z","symbol_ids":["??0CDXGIModeDesc@@QEAA@AEBUDXGI_MODE_DESC1@@@Z"]}
+{"@id":"??1_Reallocation_guard2@?$vector@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V?$allocator@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@@std@@QEAA@XZ","symbol_ids":["??1_Reallocation_guard2@?$vector@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V?$allocator@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@@std@@QEAA@XZ"]}
 {"@id":"?CreateDXGIFactoryImpl@@YAJIPEAPEAUIDXGIFactory1@@@Z","symbol_ids":["?CreateDXGIFactoryImpl@@YAJIPEAPEAUIDXGIFactory1@@@Z"]}
 {"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_IddCx_1_11_D3d12@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_IddCx_1_11_D3d12@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
 {"@id":"?GetDeviceRemovedReason@CD3D12Device@@UEAAJXZ","symbol_ids":["?GetDeviceRemovedReason@CD3D12Device@@UEAAJXZ"]}
@@ -9,3 +10,4 @@
 {"@id":"FullscreenWatchdogThreadWorker","symbol_ids":["FullscreenWatchdogThreadWorker"]}
 {"@id":"_guard_xfg_dispatch_icall_nop","symbol_ids":["_guard_xfg_dispatch_icall_nop"]}
 {"@id":"`CDXGISwapChain::ScenarioResizeTarget'::`1'::dtor$0","symbol_ids":["`CDXGISwapChain::ScenarioResizeTarget'::`1'::dtor$0"]}
+{"@id":"`FullscreenWatchdogThreadWorker'::`1'::dtor$4","symbol_ids":["`FullscreenWatchdogThreadWorker'::`1'::dtor$4","`SREffectRenderPassDx12::CDSRProvider::GetDSRDevice'::`1'::dtor$2"]}

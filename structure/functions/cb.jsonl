@@ -10,5 +10,6 @@
 {"@id":"AslPathToSystemPathBuf","symbol_ids":["AslPathToSystemPathBuf"]}
 {"@id":"McGenEventUnregister_EtwEventUnregister","symbol_ids":["McGenEventUnregister_EtwEventUnregister"]}
 {"@id":"__imp_load_MsgWaitForMultipleObjects","symbol_ids":["__imp_load_MsgWaitForMultipleObjects"]}
-{"@id":"`CDXGIFactory::DumpObject'::`1'::dtor$0","symbol_ids":["`CDXGIFactory::DumpObject'::`1'::dtor$0","`CDXGISwapChain::CreateEffectsD3D12DeviceAndQueue'::`1'::dtor$6","`SREffectRenderPassDx12::CShaderResourceBuilder::MakeSysMemHeapAndResource'::`1'::dtor$2"]}
+{"@id":"`CDXGIFactory::DumpObject'::`1'::dtor$0","symbol_ids":["`CDXGIFactory::DumpObject'::`1'::dtor$0","`CDXGISwapChain::CreateEffectsD3D12DeviceAndQueue'::`1'::dtor$6","`CDXGISwapChain::PrepareWindowedBltPresent'::`1'::dtor$2","`SREffectRenderPassDx12::CShaderResourceBuilder::MakeSysMemHeapAndResource'::`1'::dtor$2"]}
 {"@id":"`My_EnumDisplaySettingsExW'::`1'::dtor$0","symbol_ids":["`My_EnumDisplaySettingsExW'::`1'::dtor$0"]}
+{"@id":"`wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::apartment_variable_storage::apartment_variable_storage'::`1'::dtor$8","symbol_ids":["`wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::apartment_variable_storage::apartment_variable_storage'::`1'::dtor$8"]}

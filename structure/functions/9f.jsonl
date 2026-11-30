@@ -1,3 +1,4 @@
+{"@id":"??$_Fill_zero_memset@PEAI@std@@YAXPEAI_K@Z","symbol_ids":["??$_Fill_zero_memset@PEAI@std@@YAXPEAI_K@Z"]}
 {"@id":"??0?$CComPtr@UID3D12CommandAllocator@@@ATL@@QEAA@XZ","symbol_ids":["??0?$CComPtr@UID3D12CommandAllocator@@@ATL@@QEAA@XZ","??0?$CComPtr@UID3D12CommandQueue@@@ATL@@QEAA@XZ","??0?$CComPtr@UID3D12DeviceChild@@@ATL@@QEAA@XZ","??0?$CComPtr@UIDXGIKeyedMutex@@@ATL@@QEAA@XZ","??0?$CComPtr@UIDXGIResource@@@ATL@@QEAA@XZ","??0?$unique_usecntptr@UIDXGIResource@@@@QEAA@XZ","??0SafeHANDLE@@QEAA@XZ"]}
 {"@id":"??0?$atomic@P6AXPEAX@Z@std@@QEAA@Q6AXPEAX@Z@Z","symbol_ids":["??0?$atomic@P6AXPEAX@Z@std@@QEAA@Q6AXPEAX@Z@Z"]}
 {"@id":"??0CETWEvent_IDXGISwapChain_GetFrameStatistics@@QEAA@PEAXPEBUDXGI_FRAME_STATISTICS@@@Z","symbol_ids":["??0CETWEvent_IDXGISwapChain_GetFrameStatistics@@QEAA@PEAXPEBUDXGI_FRAME_STATISTICS@@@Z"]}
@@ -6,7 +7,6 @@
 {"@id":"??_ECSREffectImpl@@UEAAPEAXI@Z","symbol_ids":["??_ECSREffectImpl@@UEAAPEAXI@Z","??_GCSREffectImpl@@UEAAPEAXI@Z"]}
 {"@id":"?AddRef@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@WLI@EAAKXZ","symbol_ids":["?AddRef@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@WLI@EAAKXZ","?AddRef@?$CComObject@VCDXGIOutput@@@ATL@@WLI@EAAKXZ"]}
 {"@id":"?CleanupThread@?$ThreadAffinitizedWorkerThread@W4MUTEX_COMMANDS@@@@IEAAXXZ","symbol_ids":["?CleanupThread@?$ThreadAffinitizedWorkerThread@W4MUTEX_COMMANDS@@@@IEAAXXZ"]}
-{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_AutoSR_NotificationsConfig@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_AutoSR_NotificationsConfig@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
 {"@id":"?GetColorSpace@CDXGISwapChain@@UEAA?AW4DXGI_MULTIPLANE_OVERLAY_YCbCr_FLAGS@@XZ","symbol_ids":["?GetColorSpace@CDXGISwapChain@@UEAA?AW4DXGI_MULTIPLANE_OVERLAY_YCbCr_FLAGS@@XZ"]}
 {"@id":"?GetPrimaryVidPnSourceId@CDXGIBaseAdapter@@UEAAIXZ","symbol_ids":["?GetPrimaryVidPnSourceId@CDXGIBaseAdapter@@UEAAIXZ"]}
 {"@id":"?WrapProcessHandle@@YA?AUProcessHandle@Internal@Handles@Foundation@Windows@winrt@@PEAX@Z","symbol_ids":["?WrapProcessHandle@@YA?AUProcessHandle@Internal@Handles@Foundation@Windows@winrt@@PEAX@Z"]}

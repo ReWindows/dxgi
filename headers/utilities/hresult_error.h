@@ -6,6 +6,9 @@ namespace winrt {
 class hresult_error {
 public:
     // Category: Ctor | Source: PDB Internal
+    // Symbol: ??0hresult_error@winrt@@QEAA@Uhresult@1@Utake_ownership_from_abi_t@1@AEBUslim_source_location@impl@1@@Z
+    hresult_error(::winrt::hresult, ::winrt::take_ownership_from_abi_t, ::winrt::impl::slim_source_location const &);
+    // Category: Ctor | Source: PDB Internal
     // Symbol: ??0hresult_error@winrt@@QEAA@AEBU01@@Z
     hresult_error(::winrt::hresult_error const &);
     // Category: Ctor | Source: PDB Internal
@@ -14,9 +17,6 @@ public:
     // Category: Ctor | Source: PDB Internal
     // Symbol: ??0hresult_error@winrt@@QEAA@Uhresult@1@AEBUslim_source_location@impl@1@@Z
     hresult_error(::winrt::hresult, ::winrt::impl::slim_source_location const &);
-    // Category: Ctor | Source: PDB Internal
-    // Symbol: ??0hresult_error@winrt@@QEAA@Uhresult@1@Utake_ownership_from_abi_t@1@AEBUslim_source_location@impl@1@@Z
-    hresult_error(::winrt::hresult, ::winrt::take_ownership_from_abi_t, ::winrt::impl::slim_source_location const &);
     // Category: Method | Source: PDB Internal
     // Symbol: ?message@hresult_error@winrt@@QEBA?AUhstring@2@XZ
     ::winrt::hstring message() const;

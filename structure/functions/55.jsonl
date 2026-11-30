@@ -1,6 +1,7 @@
 {"@id":"??$WritePixel@$0FJ@@@YAXPEAEPEBM@Z","symbol_ids":["??$WritePixel@$0FJ@@@YAXPEAEPEBM@Z"]}
 {"@id":"??0?$CComPtrBase@UID3D12LifetimeTracker@@@ATL@@IEAA@PEAUID3D12LifetimeTracker@@@Z","symbol_ids":["??0?$CComPtrBase@UID3D12LifetimeTracker@@@ATL@@IEAA@PEAUID3D12LifetimeTracker@@@Z","??0?$CComPtrBase@UIDXGILightweightDevice@@@ATL@@IEAA@PEAUIDXGILightweightDevice@@@Z","??0?$CComPtrBase@UIDXGIResource@@@ATL@@IEAA@PEAUIDXGIResource@@@Z"]}
 {"@id":"??0CDXGIIndirectSwapChain@@QEAA@AEBUTConstructorArgs@0@PEAUILockOwner@@@Z","symbol_ids":["??0CDXGIIndirectSwapChain@@QEAA@AEBUTConstructorArgs@0@PEAUILockOwner@@@Z"]}
+{"@id":"??1_Reallocation_guard2@?$vector@GV?$allocator@G@std@@@std@@QEAA@XZ","symbol_ids":["??1_Reallocation_guard2@?$vector@GV?$allocator@G@std@@@std@@QEAA@XZ"]}
 {"@id":"??4?$unique_ptr@XUprocess_heap_deleter@wil@@@wistd@@QEAAAEAV01@$$QEAV01@@Z","symbol_ids":["??4?$unique_ptr@XUprocess_heap_deleter@wil@@@wistd@@QEAAAEAV01@$$QEAV01@@Z"]}
 {"@id":"??4?$unique_refcntptr@UID3D11InputLayout@@$0A@@@QEAAPEAUID3D11InputLayout@@AEAV?$CComPtr@UID3D11InputLayout@@@ATL@@@Z","symbol_ids":["??4?$unique_refcntptr@UID3D11InputLayout@@$0A@@@QEAAPEAUID3D11InputLayout@@AEAV?$CComPtr@UID3D11InputLayout@@@ATL@@@Z","??4?$unique_refcntptr@UID3D11PixelShader@@$0A@@@QEAAPEAUID3D11PixelShader@@AEAV?$CComPtr@UID3D11PixelShader@@@ATL@@@Z","??4?$unique_refcntptr@UID3D11SamplerState@@$0A@@@QEAAPEAUID3D11SamplerState@@AEAV?$CComPtr@UID3D11SamplerState@@@ATL@@@Z","??4?$unique_refcntptr@UID3D11VertexShader@@$0A@@@QEAAPEAUID3D11VertexShader@@AEAV?$CComPtr@UID3D11VertexShader@@@ATL@@@Z"]}
 {"@id":"??_E?$heap_implements@UApartmentObserver@?1??ensure_current_apartment_variables@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@QEAAPEAUapartment_variable_storage@345@XZ@@impl@winrt@@W7EAAPEAXI@Z","symbol_ids":["??_E?$heap_implements@UApartmentObserver@?1??ensure_current_apartment_variables@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@QEAAPEAUapartment_variable_storage@345@XZ@@impl@winrt@@W7EAAPEAXI@Z"]}
@@ -16,6 +17,5 @@
 {"@id":"SdbpGetPathAppPatchPreRS3","symbol_ids":["SdbpGetPathAppPatchPreRS3"]}
 {"@id":"__imp_load_SysFreeString","symbol_ids":["__imp_load_SysFreeString"]}
 {"@id":"__scrt_initialize_default_local_stdio_options","symbol_ids":["__scrt_initialize_default_local_stdio_options"]}
-{"@id":"`DetourCacheInfo::DetourCacheInfo'::`1'::dtor$0","symbol_ids":["`DetourCacheInfo::DetourCacheInfo'::`1'::dtor$0"]}
 {"@id":"memcpy_s","symbol_ids":["memcpy_s"]}
 {"@id":"wil::details::`dynamic initializer for 'g_header_init_WilInitialize_ResultMacros_DesktopOrSystem''","symbol_ids":["wil::details::`dynamic initializer for 'g_header_init_WilInitialize_ResultMacros_DesktopOrSystem''"]}

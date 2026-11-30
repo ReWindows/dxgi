@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":513648,"/size":152,"@id":"??$_Reallocate@$0A@@?$vector@PEAVCDXGIFactory@@V?$allocator@PEAVCDXGIFactory@@@std@@@std@@AEAAXAEA_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":518836,"/size":24,"@id":"??0atomic_ref_count@impl@winrt@@QEAA@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":379840,"/size":68,"@id":"?CreateSharedHandle@CD3D12Fence@@UEAAJPEBU_SECURITY_ATTRIBUTES@@KPEBGPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":408792,"/size":76,"@id":"?IsRGBColorSpace@CDXGIColorSpaceHelper@@SA_NW4DXGI_COLOR_SPACE_TYPE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":658720,"/size":32,"@id":"?QueryInterface@?$CComObject@VCDXGILightweightDevice@@@ATL@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":233984,"/size":112,"@id":"?StringCchCopyW@@YAJPEAG_KPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":806984,"/size":400,"@id":"AslpFileGetCrcChecksum"}
-{"/cfg_edges":[],"/instructions":[],"/rva":306596,"/size":168,"@id":"McTemplateU0ppqpt_EtwEventWriteTransfer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":689168,"/size":688,"@id":"SdbpCheckMatchingFiles"}
-{"/cfg_edges":[],"/instructions":[],"/rva":824894,"/size":16,"@id":"`CDXGISwapChain::ScenarioResizeTarget'::`1'::dtor$13"}
-{"/cfg_edges":[],"/instructions":[],"/rva":826096,"/size":12,"@id":"`CMTUseCountedObject<CDXGISwapChainApplicationClass>::CMTUseCountedObject<CDXGISwapChainApplicationClass>'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":822603,"/size":12,"@id":"`std::_Tree_temp_node<std::allocator<std::_Tree_node<std::pair<_LUID const ,bool>,void *> > >::_Tree_temp_node<std::allocator<std::_Tree_node<std::pair<_LUID const ,bool>,void *> > ><std::piecewise_construct_t const &,std::tuple<_LUID const &>,std::tuple<> >'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":533956,"/size":128,"@id":"??$_Reallocate@$0A@@?$vector@PEAVCDXGIFactory@@V?$allocator@PEAVCDXGIFactory@@@std@@@std@@AEAAXAEA_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":538496,"/size":24,"@id":"??0atomic_ref_count@impl@winrt@@QEAA@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":368992,"/size":68,"@id":"?CreateSharedHandle@CD3D12Fence@@UEAAJPEBU_SECURITY_ATTRIBUTES@@KPEBGPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":401052,"/size":76,"@id":"?IsRGBColorSpace@CDXGIColorSpaceHelper@@SA_NW4DXGI_COLOR_SPACE_TYPE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":663840,"/size":32,"@id":"?QueryInterface@?$CComObject@VCDXGILightweightDevice@@@ATL@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":232112,"/size":128,"@id":"?StringCchCopyW@@YAJPEAG_KPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":802432,"/size":400,"@id":"AslpFileGetCrcChecksum"}
+{"/cfg_edges":[],"/instructions":[],"/rva":302220,"/size":168,"@id":"McTemplateU0ppqpt_EtwEventWriteTransfer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":691328,"/size":704,"@id":"SdbpCheckMatchingFiles"}
+{"/cfg_edges":[],"/instructions":[],"/rva":824475,"/size":16,"@id":"`CDXGISwapChain::ScenarioResizeTarget'::`1'::dtor$13"}
+{"/cfg_edges":[],"/instructions":[],"/rva":822552,"/size":12,"@id":"`CMTUseCountedObject<CDXGISwapChainApplicationClass>::CMTUseCountedObject<CDXGISwapChainApplicationClass>'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":826432,"/size":12,"@id":"`std::_Tree_temp_node<std::allocator<std::_Tree_node<std::pair<_LUID const ,bool>,void *> > >::_Tree_temp_node<std::allocator<std::_Tree_node<std::pair<_LUID const ,bool>,void *> > ><std::piecewise_construct_t const &,std::tuple<_LUID const &>,std::tuple<> >'::`1'::dtor$1"}

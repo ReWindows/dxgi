@@ -16,7 +16,6 @@
 {"@id":"SdbpCheckMatchingWildcardRegistryEntry","symbol_ids":["SdbpCheckMatchingWildcardRegistryEntry"]}
 {"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$6","symbol_ids":["`CD3D12Device::CD3D12Device'::`1'::dtor$6"]}
 {"@id":"`CD3D12Device::CreateSurfaceInternalExtended'::`1'::catch$24","symbol_ids":["`CD3D12Device::CreateSurfaceInternalExtended'::`1'::catch$24"]}
-{"@id":"`CD3D12Device::CreateSurfaceInternalExtended'::`1'::dtor$6","symbol_ids":["`CD3D12Device::CreateSurfaceInternalExtended'::`1'::dtor$6","`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$1","`CDXGISwapChain::CreateEffectsD3D12DeviceAndQueue'::`1'::dtor$11"]}
 {"@id":"`dynamic initializer for 'CPaperWhiteBrightnessListener::s_Singleton''","symbol_ids":["`dynamic initializer for 'CPaperWhiteBrightnessListener::s_Singleton''"]}
 {"@id":"`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$2","symbol_ids":["`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$2"]}
 {"@id":"std::_Func_impl_no_alloc<<lambda_118ec12306b1fd365d32913d80dcee15>,void>::_Target_type","symbol_ids":["std::_Func_impl_no_alloc<<lambda_118ec12306b1fd365d32913d80dcee15>,void>::_Target_type"]}

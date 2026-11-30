@@ -10,8 +10,7 @@
 {"@id":"?TryCreateWatchdogThread@CDXGIFactory@@QEAAXXZ","symbol_ids":["?TryCreateWatchdogThread@CDXGIFactory@@QEAAXXZ"]}
 {"@id":"?TryGetValueInternal@SemaphoreValue@details_abi@wil@@CAJPEBG_NPEA_KPEA_N@Z","symbol_ids":["?TryGetValueInternal@SemaphoreValue@details_abi@wil@@CAJPEBG_NPEA_KPEA_N@Z"]}
 {"@id":"?_InternalQueryInterface@CD3D12Resource@@QEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?_InternalQueryInterface@CD3D12Resource@@QEAAJAEBU_GUID@@PEAPEAX@Z"]}
-{"@id":"?load@?$_Atomic_storage@I$03@std@@QEBAIW4memory_order@2@@Z","symbol_ids":["?load@?$_Atomic_storage@I$03@std@@QEBAIW4memory_order@2@@Z"]}
-{"@id":"?load@?$_Atomic_storage@W4AsyncStatus@Foundation@Windows@winrt@@$03@std@@QEBA?AW4AsyncStatus@Foundation@Windows@winrt@@W4memory_order@2@@Z","symbol_ids":["?load@?$_Atomic_storage@W4AsyncStatus@Foundation@Windows@winrt@@$03@std@@QEBA?AW4AsyncStatus@Foundation@Windows@winrt@@W4memory_order@2@@Z"]}
+{"@id":"?load@?$_Atomic_storage@I$03@std@@QEBAIW4memory_order@2@@Z","symbol_ids":["?load@?$_Atomic_storage@I$03@std@@QEBAIW4memory_order@2@@Z","?load@?$_Atomic_storage@W4AsyncStatus@Foundation@Windows@winrt@@$03@std@@QEBA?AW4AsyncStatus@Foundation@Windows@winrt@@W4memory_order@2@@Z"]}
 {"@id":"_tlgDefineProvider_annotation__Tlgg_hDXGITraceLoggingProviderProv","symbol_ids":["_tlgDefineProvider_annotation__Tlgg_hDXGITraceLoggingProviderProv"]}
 {"@id":"`CDXGILightweightDevice::CreateForAdapter'::`1'::dtor$0","symbol_ids":["`CDXGILightweightDevice::CreateForAdapter'::`1'::dtor$0"]}
 {"@id":"`FindGameConfigFromStoreAndFeatures'::`1'::catch$5","symbol_ids":["`FindGameConfigFromStoreAndFeatures'::`1'::catch$5"]}

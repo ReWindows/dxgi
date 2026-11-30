@@ -10,5 +10,5 @@
 {"@id":"AslFileMappingGetImageTypeEx$filt$0","symbol_ids":["AslFileMappingGetImageTypeEx$filt$0"]}
 {"@id":"SdbpResolveMatchingFile","symbol_ids":["SdbpResolveMatchingFile"]}
 {"@id":"_initialize_narrow_environment","symbol_ids":["_initialize_narrow_environment","_o__initialize_narrow_environment"]}
+{"@id":"`CDXGIFactory::EnumAdapterImpl'::`1'::catch$7","symbol_ids":["`CDXGIFactory::EnumAdapterImpl'::`1'::catch$7"]}
 {"@id":"`CDXGIFactory::OnAltEnter'::`1'::catch$6","symbol_ids":["`CDXGIFactory::OnAltEnter'::`1'::catch$6"]}
-{"@id":"`CDXGISwapChain::CreateProxyFlipHelper'::`1'::dtor$7","symbol_ids":["`CDXGISwapChain::CreateProxyFlipHelper'::`1'::dtor$7","`CDXGISwapChain::PresentImplCore'::`1'::dtor$34"]}

@@ -1,18 +1,20 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":294548,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_RELEASEKEYEDMUTEX *)>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":577552,"/size":528,"@id":"??$get_runtime_activation_factory_impl@$0A@@impl@winrt@@YA?AUhresult@1@AEBUhstring@param@1@AEBUguid@1@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":431264,"/size":16,"@id":"??1?$map@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@V?$vector@KV?$allocator@K@std@@@2@U?$less@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@2@V?$allocator@U?$pair@$$CBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@V?$vector@KV?$allocator@K@std@@@2@@std@@@2@@std@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":330660,"/size":64,"@id":"??1CPaperWhiteBrightnessListener@@AEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":327128,"/size":72,"@id":"??1GameConfigStore@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":582816,"/size":32,"@id":"?AddRef@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WKI@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":157596,"/size":100,"@id":"?GetAdapterLuid@CDXGIOutput@@QEBA?AU_LUID@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":336448,"/size":32,"@id":"?GetDDIHandle@CD3D12Resource@@UEAAJPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":543648,"/size":32,"@id":"?HandleWindowedSwapEffectUpgradeCompatIssue@CModule@@QEAAXW4WINDOWEDSWAPEFFECTUPGRADE_REASON@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":729588,"/size":504,"@id":"?Initialize@CRenderPassQuad@RenderPassDx12@@QEAAJW4DXGI_FORMAT@@0PEAUID3D12Device4@@PEAUID3D12CommandQueue@@AEAV?$shared_ptr@VCGrfxPipelineState@RenderPassDx12@@@std@@AEAV?$shared_ptr@VCShaderResourceBuilderDx12@RenderPassDx12@@@7@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":506064,"/size":144,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_D3DAndDXGIReportRGBMPOSupport@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":264036,"/size":376,"@id":"?ReportUsageToServiceDirect@details@wil@@YAHPEAUwil_details_FeatureReportingCache@@IHHW4wil_details_ServiceReportingKind@@I_KE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":648464,"/size":120,"@id":"?UnregisterVideoMemoryBudgetChangeNotification@CDXGIAdapter@@UEAAXK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":566352,"/size":48,"@id":"?decrement_strong@?$weak_ref@$00$00@impl@winrt@@QEAAIXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":809344,"/size":460,"@id":"AslpFileGetImageResourceDirectoryRoot"}
-{"/cfg_edges":[],"/instructions":[],"/rva":695852,"/size":832,"@id":"SdbpGetRegistryMatchingAttributes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":457788,"/size":139,"@id":"__imp_load_SetRestrictedErrorInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":612508,"/size":35,"@id":"wil::details::lambda_call<<lambda_2b13c13514ed2bd696bcfa39aba2ce20> >::~lambda_call<<lambda_2b13c13514ed2bd696bcfa39aba2ce20> >"}
+{"/cfg_edges":[],"/instructions":[],"/rva":290168,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_RELEASEKEYEDMUTEX *)>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":587500,"/size":536,"@id":"??$get_runtime_activation_factory_impl@$0A@@impl@winrt@@YA?AUhresult@1@AEBUhstring@param@1@AEBUguid@1@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":436548,"/size":12,"@id":"??1?$map@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@V?$vector@KV?$allocator@K@std@@@2@U?$less@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@2@V?$allocator@U?$pair@$$CBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@V?$vector@KV?$allocator@K@std@@@2@@std@@@2@@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":323252,"/size":64,"@id":"??1CPaperWhiteBrightnessListener@@AEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":319576,"/size":72,"@id":"??1GameConfigStore@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":592448,"/size":32,"@id":"?AddRef@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WKI@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203096,"/size":104,"@id":"?GetAdapterLuid@CDXGIOutput@@QEBA?AU_LUID@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":328944,"/size":32,"@id":"?GetDDIHandle@CD3D12Resource@@UEAAJPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":557952,"/size":32,"@id":"?HandleWindowedSwapEffectUpgradeCompatIssue@CModule@@QEAAXW4WINDOWEDSWAPEFFECTUPGRADE_REASON@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":726588,"/size":496,"@id":"?Initialize@CRenderPassQuad@RenderPassDx12@@QEAAJW4DXGI_FORMAT@@0PEAUID3D12Device4@@PEAUID3D12CommandQueue@@AEAV?$shared_ptr@VCGrfxPipelineState@RenderPassDx12@@@std@@AEAV?$shared_ptr@VCShaderResourceBuilderDx12@RenderPassDx12@@@7@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":526124,"/size":144,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_D3DAndDXGIReportRGBMPOSupport@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":256352,"/size":348,"@id":"?ReportUsageToServiceDirect@details@wil@@YAHPEAUwil_details_FeatureReportingCache@@IHHW4wil_details_ServiceReportingKind@@I_KE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":654848,"/size":120,"@id":"?UnregisterVideoMemoryBudgetChangeNotification@CDXGIAdapter@@UEAAXK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":93892,"/size":52,"@id":"?_Alloc_sentinel_and_proxy@?$_Tree@V?$_Tmap_traits@U?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@U?$less@U?$pair@U_LUID@@_K@std@@@2@V?$allocator@U?$pair@$$CBU?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@@std@@@2@$0A@@std@@@std@@IEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":577744,"/size":48,"@id":"?decrement_strong@?$weak_ref@$00$00@impl@winrt@@QEAAIXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":804908,"/size":460,"@id":"AslpFileGetImageResourceDirectoryRoot"}
+{"/cfg_edges":[],"/instructions":[],"/rva":696716,"/size":824,"@id":"SdbpGetRegistryMatchingAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477484,"/size":139,"@id":"__imp_load_SetRestrictedErrorInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":822606,"/size":12,"@id":"`CDXGISwapChain::InitializeSwapChainDeviceState'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":621628,"/size":35,"@id":"wil::details::lambda_call<<lambda_2b13c13514ed2bd696bcfa39aba2ce20> >::~lambda_call<<lambda_2b13c13514ed2bd696bcfa39aba2ce20> >"}

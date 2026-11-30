@@ -15,7 +15,8 @@
 {"@id":"?ResizeBuffers@CDXGISwapChain@@UEAAJIIIW4DXGI_FORMAT@@I@Z","symbol_ids":["?ResizeBuffers@CDXGISwapChain@@UEAAJIIIW4DXGI_FORMAT@@I@Z"]}
 {"@id":"?_GetEntries@?$CDXGIUseCountedDeviceSubObjectImpl@UIDXGISwapChain5@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ","symbol_ids":["?_GetEntries@?$CDXGIUseCountedDeviceSubObjectImpl@UIDXGISwapChain5@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ"]}
 {"@id":"Feature_CompatPreallocatedVelocity55922075__private_IsEnabledDeviceUsageNoInline","symbol_ids":["Feature_CompatPreallocatedVelocity55922075__private_IsEnabledDeviceUsageNoInline"]}
-{"@id":"Feature_EnsureVerBlockCanHoldFixedInfo__private_IsEnabledFallback","symbol_ids":["Feature_EnsureVerBlockCanHoldFixedInfo__private_IsEnabledFallback"]}
 {"@id":"__imp_load_D3DKMTAdjustFullscreenGamma","symbol_ids":["__imp_load_D3DKMTAdjustFullscreenGamma"]}
 {"@id":"__imp_load_D3DKMTQueryVidPnExclusiveOwnership","symbol_ids":["__imp_load_D3DKMTQueryVidPnExclusiveOwnership"]}
+{"@id":"`anonymous namespace'::__GSGetV3FrameOffset","symbol_ids":["`anonymous namespace'::__GSGetV3FrameOffset"]}
 {"@id":"initialize_legacy_wide_specifiers","symbol_ids":["initialize_legacy_wide_specifiers"]}
+{"@id":"strncmp","symbol_ids":["strncmp"]}

@@ -1,14 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":173984,"/size":48,"@id":"??1?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter5@@@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":612732,"/size":56,"@id":"??1?$test_data_control@V?$merged_data@U_tip_DxgiEffectsTipTest@DxgiTipTests@@U12@@details@tip2@@@tip2@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":221336,"/size":36,"@id":"??1?$unique_storage@U?$resource_policy@PEAUHINSTANCE__@@P6AHPEAU1@@Z$1?FreeLibrary@@YAH0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":724088,"/size":72,"@id":"??1?$vector@_NV?$allocator@_N@std@@@std@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":475520,"/size":36,"@id":"??1_Reallocation_guard@?$vector@EV?$allocator@E@std@@@std@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":378552,"/size":88,"@id":"??1_com_error@@UEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":524656,"/size":32,"@id":"?Close@?$produce@Upromise_type@?$coroutine_traits@UIAsyncAction@Foundation@Windows@winrt@@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@experimental@std@@UIAsyncInfo@Foundation@Windows@winrt@@@impl@winrt@@UEAAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":745104,"/size":32,"@id":"?GetDesc@CSREffect@@UEAA?AUDXGI_EFFECT_DESC@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":480544,"/size":32,"@id":"?QueryInterface@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@WLA@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":457957,"/size":18,"@id":"__imp_load_CoCreateFreeThreadedMarshaler"}
-{"/cfg_edges":[],"/instructions":[],"/rva":453782,"/size":18,"@id":"__imp_load_GetWindowRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":825299,"/size":12,"@id":"`CDXGISwapChain::UnbindFromDwm'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":564688,"/size":1168,"@id":"wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::clear_all_apartments_async$_ResumeCoro$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":751004,"/size":55,"@id":"wil::details::lambda_call<<lambda_575a0b66242a4007f24d3b2973daea09> >::~lambda_call<<lambda_575a0b66242a4007f24d3b2973daea09> >"}
+{"/cfg_edges":[],"/instructions":[],"/rva":100760,"/size":48,"@id":"??1?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter5@@@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":621852,"/size":56,"@id":"??1?$test_data_control@V?$merged_data@U_tip_DxgiEffectsTipTest@DxgiTipTests@@U12@@details@tip2@@@tip2@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":117360,"/size":48,"@id":"??1?$unique_storage@U?$resource_policy@PEAUHINSTANCE__@@P6AHPEAU1@@Z$1?FreeLibrary@@YAH0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":722028,"/size":72,"@id":"??1?$vector@_NV?$allocator@_N@std@@@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":367880,"/size":88,"@id":"??1_com_error@@UEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":543264,"/size":32,"@id":"?Close@?$produce@Upromise_type@?$coroutine_traits@UIAsyncAction@Foundation@Windows@winrt@@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@experimental@std@@UIAsyncInfo@Foundation@Windows@winrt@@@impl@winrt@@UEAAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":740720,"/size":32,"@id":"?GetDesc@CSREffect@@UEAA?AUDXGI_EFFECT_DESC@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":499088,"/size":32,"@id":"?QueryInterface@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@WLA@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477653,"/size":18,"@id":"__imp_load_CoCreateFreeThreadedMarshaler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":473478,"/size":18,"@id":"__imp_load_GetWindowRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":824072,"/size":12,"@id":"`CDXGISwapChain::UnbindFromDwm'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":576032,"/size":1136,"@id":"wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::clear_all_apartments_async$_ResumeCoro$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":746696,"/size":55,"@id":"wil::details::lambda_call<<lambda_575a0b66242a4007f24d3b2973daea09> >::~lambda_call<<lambda_575a0b66242a4007f24d3b2973daea09> >"}

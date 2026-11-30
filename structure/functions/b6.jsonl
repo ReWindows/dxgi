@@ -11,5 +11,6 @@
 {"@id":"?close@?$handle_type@Uheap_traits@impl@winrt@@@winrt@@QEAAXXZ","symbol_ids":["?close@?$handle_type@Uheap_traits@impl@winrt@@@winrt@@QEAAXXZ"]}
 {"@id":"McTemplateU0pqpp_EtwEventWriteTransfer","symbol_ids":["McTemplateU0pqpp_EtwEventWriteTransfer"]}
 {"@id":"`CDXGIAdapter::CheckInterfaceSupport'::`1'::catch$3","symbol_ids":["`CDXGIAdapter::CheckInterfaceSupport'::`1'::catch$3"]}
+{"@id":"`CModule::IsSystemOrNonGameProcess'::`1'::dtor$1","symbol_ids":["`CModule::IsSystemOrNonGameProcess'::`1'::dtor$1","`CModule::ShowNotification'::`1'::dtor$1"]}
 {"@id":"`wil::details::ResultFromCaughtException_CppWinRt'::`1'::catch$4","symbol_ids":["`wil::details::ResultFromCaughtException_CppWinRt'::`1'::catch$4"]}
 {"@id":"std::find_if<enum DXGI_FORMAT const *,<lambda_cb3b151c3fc5cf6dbe4f2fa6865fc8b8> >","symbol_ids":["std::find_if<enum DXGI_FORMAT const *,<lambda_cb3b151c3fc5cf6dbe4f2fa6865fc8b8> >"]}

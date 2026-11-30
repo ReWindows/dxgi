@@ -12,4 +12,5 @@
 {"@id":"AslpFileVerQueryBlock","symbol_ids":["AslpFileVerQueryBlock"]}
 {"@id":"__scrt_dllmain_uninitialize_critical","symbol_ids":["__scrt_dllmain_uninitialize_critical"]}
 {"@id":"`ATL::CComObject<CDXGIOutputDuplication>::CreateInstance'::`1'::catch$2","symbol_ids":["`ATL::CComObject<CDXGIOutputDuplication>::CreateInstance'::`1'::catch$2"]}
+{"@id":"`CDXGISwapChain::CreateEffectsD3D12DeviceAndQueue'::`1'::dtor$11","symbol_ids":["`CDXGISwapChain::CreateEffectsD3D12DeviceAndQueue'::`1'::dtor$11"]}
 {"@id":"`CDXGISwapChain::EffectsInfo::EffectsInfo'::`1'::dtor$0","symbol_ids":["`CDXGISwapChain::EffectsInfo::EffectsInfo'::`1'::dtor$0"]}

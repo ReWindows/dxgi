@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 62 member(s).
+// Reconstructed from dxgi.dll by Windissect. 64 member(s).
 class CModule {
 public:
     class DetourInfo;
@@ -41,6 +41,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?EnsureDxDbMetadata@CModule@@QEAAXXZ
     void EnsureDxDbMetadata();
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?EnsureEffectsConfig@CModule@@QEAAXXZ
+    void EnsureEffectsConfig();
     // Category: Method | Source: PDB Internal
     // Symbol: ?EnsureModeChangeOnLaunchPreference@CModule@@QEAAXXZ
     void EnsureModeChangeOnLaunchPreference();
@@ -186,6 +189,9 @@ private:
     // Category: Method | Source: PDB Internal
     // Symbol: ?CompatShimLoggingEnabled@CModule@@AEAA_NXZ
     bool CompatShimLoggingEnabled();
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?EnsureGameConfig@CModule@@AEAAXXZ
+    void EnsureGameConfig();
     // Category: Method | Source: PDB Internal
     // Symbol: ?QueryMaximizedWindowedFullscreen@CModule@@AEAAXXZ
     void QueryMaximizedWindowedFullscreen();

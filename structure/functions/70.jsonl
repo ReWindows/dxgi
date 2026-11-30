@@ -12,5 +12,6 @@
 {"@id":"?ProcessShutdown@EnabledStateManager@details@wil@@QEAAXXZ","symbol_ids":["?ProcessShutdown@EnabledStateManager@details@wil@@QEAAXXZ"]}
 {"@id":"?_GetEntries@?$CDXGIUseCountedDeviceSubObjectImpl@UIDXGIIndirectSwapChain@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ","symbol_ids":["?_GetEntries@?$CDXGIUseCountedDeviceSubObjectImpl@UIDXGIIndirectSwapChain@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ"]}
 {"@id":"?clear@?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@QEAAXXZ","symbol_ids":["?clear@?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@QEAAXXZ"]}
-{"@id":"`CDXGISwapChain::CreateEffectsD3D12DeviceAndQueue'::`1'::dtor$7","symbol_ids":["`CDXGISwapChain::CreateEffectsD3D12DeviceAndQueue'::`1'::dtor$7","`CDXGISwapChain::SetFullscreenState'::`1'::dtor$5","`CSREffectDx12::GetExtOutputData'::`1'::dtor$1"]}
+{"@id":"`CDXGISwapChain::CreateEffectsD3D12DeviceAndQueue'::`1'::dtor$7","symbol_ids":["`CDXGISwapChain::CreateEffectsD3D12DeviceAndQueue'::`1'::dtor$7","`CDXGISwapChain::SetFullscreenState'::`1'::dtor$5","`CDXGISwapChain::SetHybridCrossAdapterFlip'::`1'::dtor$0","`CSREffectDx12::GetExtOutputData'::`1'::dtor$1","`StereoModuleData::EvalAvailability'::`1'::dtor$1"]}
+{"@id":"`CModule::IsSystemOrNonGameProcess'::`1'::dtor$14","symbol_ids":["`CModule::IsSystemOrNonGameProcess'::`1'::dtor$14"]}
 {"@id":"`CSREffectDx12::Initialize'::`1'::dtor$1","symbol_ids":["`CSREffectDx12::Initialize'::`1'::dtor$1"]}

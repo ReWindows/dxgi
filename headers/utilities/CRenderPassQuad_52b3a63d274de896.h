@@ -1,10 +1,13 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 6 member(s).
+// Reconstructed from dxgi.dll by Windissect. 7 member(s).
 namespace RenderPassDx12 {
 class CRenderPassQuad {
 public:
+    // Category: Ctor | Source: PDB Internal
+    // Symbol: ??0CRenderPassQuad@RenderPassDx12@@QEAA@XZ
+    CRenderPassQuad();
     // Category: Method | Source: PDB Internal
     // Symbol: ?Cleanup@CRenderPassQuad@RenderPassDx12@@QEAAX_N@Z
     void Cleanup(bool);

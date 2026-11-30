@@ -7,6 +7,7 @@
 {"@id":"?Render@CRenderPassQuad@RenderPassDx12@@QEAAJPEAUID3D12CommandQueue@@PEAUID3D12Resource@@II1@Z","symbol_ids":["?Render@CRenderPassQuad@RenderPassDx12@@QEAAJPEAUID3D12CommandQueue@@PEAUID3D12Resource@@II1@Z"]}
 {"@id":"AslpMemorySpanCheckBounds","symbol_ids":["AslpMemorySpanCheckBounds"]}
 {"@id":"Feature_MissingMatcherBehaviorIgnoreAndDoNotCache__private_IsEnabledDeviceUsageNoInline","symbol_ids":["Feature_MissingMatcherBehaviorIgnoreAndDoNotCache__private_IsEnabledDeviceUsageNoInline"]}
+{"@id":"Feature_Servicing_MSRC131691__private_IsEnabledFallback","symbol_ids":["Feature_Servicing_MSRC131691__private_IsEnabledFallback"]}
 {"@id":"SdbpGetVelocityState","symbol_ids":["SdbpGetVelocityState"]}
 {"@id":"`CDXGIAdapter::EnumOutputsImpl'::`1'::catch$5","symbol_ids":["`CDXGIAdapter::EnumOutputsImpl'::`1'::catch$5"]}
 {"@id":"`CDXGIFactory::OnPrintScreen'::`1'::dtor$0","symbol_ids":["`CDXGIFactory::OnPrintScreen'::`1'::dtor$0"]}

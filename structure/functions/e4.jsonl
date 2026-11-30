@@ -7,6 +7,7 @@
 {"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_IdSwapChainUserModeSync@@@details@wil@@QEAA_NXZ","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_IdSwapChainUserModeSync@@@details@wil@@QEAA_NXZ"]}
 {"@id":"__imp_load_D3DKMTGetMultiPlaneOverlayCaps","symbol_ids":["__imp_load_D3DKMTGetMultiPlaneOverlayCaps"]}
 {"@id":"__imp_load_RoActivateInstance","symbol_ids":["__imp_load_RoActivateInstance"]}
+{"@id":"`CDXGIFactory::ApplicationPresentationModeImpl'::`1'::dtor$0","symbol_ids":["`CDXGIFactory::ApplicationPresentationModeImpl'::`1'::dtor$0","`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$1","`CDXGISwapChain::CreateProxyFlipHelper'::`1'::dtor$7"]}
 {"@id":"`CDXGIOutput::GetModeList'::`1'::catch$1","symbol_ids":["`CDXGIOutput::GetModeList'::`1'::catch$1"]}
 {"@id":"`CDXGISwapChain::EffectsInfo::EffectsInfo'::`1'::dtor$1","symbol_ids":["`CDXGISwapChain::EffectsInfo::EffectsInfo'::`1'::dtor$1"]}
 {"@id":"`CDXGISwapChain::PresentImplCore'::`1'::dtor$4","symbol_ids":["`CDXGISwapChain::PresentImplCore'::`1'::dtor$4"]}

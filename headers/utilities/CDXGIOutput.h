@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 87 member(s).
+// Reconstructed from dxgi.dll by Windissect. 86 member(s).
 class CDXGIOutput {
 public:
     // Category: Ctor | Source: PDB Internal
@@ -211,9 +211,6 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?SetSyncRefreshCountWaitTarget@CDXGIOutput@@UEAAJI@Z
     virtual long SetSyncRefreshCountWaitTarget(unsigned int);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?SupportsGamma@CDXGIOutput@@QEBA_NXZ
-    bool SupportsGamma() const;
     // Category: Method | Source: PDB Internal
     // Symbol: ?SupportsOverlays@CDXGIOutput@@UEAAHXZ
     virtual int SupportsOverlays();

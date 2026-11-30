@@ -14,7 +14,6 @@
 {"@id":"?Release@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAAXXZ","symbol_ids":["?Release@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAAXXZ"]}
 {"@id":"?_Calculate_growth@?$vector@UCDXGIEnumeratedMode@@V?$allocator@UCDXGIEnumeratedMode@@@std@@@std@@AEBA_K_K@Z","symbol_ids":["?_Calculate_growth@?$vector@UCDXGIEnumeratedMode@@V?$allocator@UCDXGIEnumeratedMode@@@std@@@std@@AEBA_K_K@Z"]}
 {"@id":"AslpFileGetCrcChecksum$filt$0","symbol_ids":["AslpFileGetCrcChecksum$filt$0"]}
-{"@id":"AslpFileGetExeWrapper$filt$0","symbol_ids":["AslpFileGetExeWrapper$filt$0"]}
 {"@id":"AslpFileMappingGetFileKind","symbol_ids":["AslpFileMappingGetFileKind"]}
 {"@id":"RtlStringCchCopyNW","symbol_ids":["RtlStringCchCopyNW"]}
 {"@id":"SdbReadDWORDTag","symbol_ids":["SdbReadDWORDTag"]}

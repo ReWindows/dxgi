@@ -19,7 +19,7 @@
 {"@id":"_o_terminate","symbol_ids":["_o_terminate","terminate"]}
 {"@id":"`CD3D12Device::InitCommandList'::`1'::dtor$0","symbol_ids":["`CD3D12Device::InitCommandList'::`1'::dtor$0","`CD3D12Device::InitCommandList'::`1'::dtor$1","`CD3D12Device::InitCommandList'::`1'::dtor$2","`CD3D12Device::InitCommandList'::`1'::dtor$3"]}
 {"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$2","symbol_ids":["`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$2"]}
-{"@id":"`CLazyModule::DCompositionInfo::SetSwapChain'::`1'::dtor$0","symbol_ids":["`CLazyModule::DCompositionInfo::SetSwapChain'::`1'::dtor$0"]}
+{"@id":"`CLazyModule::DCompositionInfo::SetSwapChain'::`1'::dtor$0","symbol_ids":["`CLazyModule::DCompositionInfo::SetSwapChain'::`1'::dtor$0","`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$7"]}
 {"@id":"`GetAppCompatString'::`1'::dtor$0","symbol_ids":["`GetAppCompatString'::`1'::dtor$0"]}
 {"@id":"`SREffectRenderPassDx12::CShaderResourceBuilder::MakeSysMemHeapAndResource'::`1'::dtor$0","symbol_ids":["`SREffectRenderPassDx12::CShaderResourceBuilder::MakeSysMemHeapAndResource'::`1'::dtor$0"]}
 {"@id":"`wil::details::ResultFromCaughtException_CppWinRt'::`1'::catch$6","symbol_ids":["`wil::details::ResultFromCaughtException_CppWinRt'::`1'::catch$6"]}

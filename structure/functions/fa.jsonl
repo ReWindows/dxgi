@@ -13,4 +13,6 @@
 {"@id":"HeapAlloc","symbol_ids":["HeapAlloc","WINRT_IMPL_HeapAlloc"]}
 {"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$4","symbol_ids":["`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$4"]}
 {"@id":"`CModule::ShouldShowNotification'::`1'::dtor$0","symbol_ids":["`CModule::ShouldShowNotification'::`1'::dtor$0"]}
+{"@id":"`anonymous namespace'::_Find_seq::_Search_cmpeq<`anonymous namespace'::_Find_seq::_Find_seq_traits_avx_2,unsigned short>","symbol_ids":["`anonymous namespace'::_Find_seq::_Search_cmpeq<`anonymous namespace'::_Find_seq::_Find_seq_traits_avx_2,unsigned short>"]}
+{"@id":"`anonymous namespace'::_Finding::_Find_impl<`anonymous namespace'::_Finding::_Find_traits_1,0,unsigned char>","symbol_ids":["`anonymous namespace'::_Finding::_Find_impl<`anonymous namespace'::_Finding::_Find_traits_1,0,unsigned char>"]}
 {"@id":"`std::list<NotificationRegistry::NotificationRecord,std::allocator<NotificationRegistry::NotificationRecord> >::_Emplace<NotificationRegistry::NotificationRecord>'::`1'::dtor$1","symbol_ids":["`std::list<NotificationRegistry::NotificationRecord,std::allocator<NotificationRegistry::NotificationRecord> >::_Emplace<NotificationRegistry::NotificationRecord>'::`1'::dtor$1"]}
