@@ -6,8 +6,10 @@
 {"@id":"?Unmap@CSourceBitsExistingDXGISurface@@UEAAXXZ","symbol_ids":["?Unmap@CSourceBitsExistingDXGISurface@@UEAAXXZ"]}
 {"@id":"?UnregisterStereoStatusWinRTDisplayPropertiesCB@CDXGIFactory@@UEAAXXZ","symbol_ids":["?UnregisterStereoStatusWinRTDisplayPropertiesCB@CDXGIFactory@@UEAAXXZ"]}
 {"@id":"?WaitForFence@CD3D12Device@@UEAAJPEAUIDXGIFenceInternal@@_KI@Z","symbol_ids":["?WaitForFence@CD3D12Device@@UEAAJPEAUIDXGIFenceInternal@@_KI@Z"]}
+{"@id":"?get_if@?$apartment_variable@UDisplayMuxAppPreference@Internal@Display@Devices@Windows@winrt@@$0A@Uapartment_variable_platform@wil@@@wil@@QEAAPEAUDisplayMuxAppPreference@Internal@Display@Devices@Windows@winrt@@XZ","symbol_ids":["?get_if@?$apartment_variable@UDisplayMuxAppPreference@Internal@Display@Devices@Windows@winrt@@$0A@Uapartment_variable_platform@wil@@@wil@@QEAAPEAUDisplayMuxAppPreference@Internal@Display@Devices@Windows@winrt@@XZ"]}
 {"@id":"SdbGetBinaryTagData","symbol_ids":["SdbGetBinaryTagData"]}
 {"@id":"__imp_load_GetWindowCompositionAttribute","symbol_ids":["__imp_load_GetWindowCompositionAttribute"]}
 {"@id":"`CDXGISwapChain::CreateBuffers'::`1'::dtor$1","symbol_ids":["`CDXGISwapChain::CreateBuffers'::`1'::dtor$1"]}
 {"@id":"`dynamic initializer for 'g_DXGKernel''","symbol_ids":["`dynamic initializer for 'g_DXGKernel''"]}
+{"@id":"`winrt::impl::promise_base<std::experimental::coroutine_traits<winrt::Windows::Foundation::IAsyncAction,wil::details::apartment_variable_base<0,wil::apartment_variable_platform> *>::promise_type,winrt::Windows::Foundation::IAsyncAction,void>::unhandled_exception'::`1'::catch$3","symbol_ids":["`winrt::impl::promise_base<std::experimental::coroutine_traits<winrt::Windows::Foundation::IAsyncAction,wil::details::apartment_variable_base<0,wil::apartment_variable_platform> *>::promise_type,winrt::Windows::Foundation::IAsyncAction,void>::unhandled_exception'::`1'::catch$3"]}
 {"@id":"memcmp","symbol_ids":["memcmp"]}

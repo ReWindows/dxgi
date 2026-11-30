@@ -1,8 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":469384,"/size":132,"@id":"??1?$ThreadLocalStorage@UThreadLocalData@details_abi@wil@@@details_abi@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26352,"/size":1872,"@id":"?FillInDesc@SAdapterDesc@@AEAAXAEBU_DISPLAYCONFIG_GET_DISPLAY_INFO@@AEBU_D3DKMT_ADAPTERINFO@@P6AJPEBU_D3DKMT_QUERYADAPTERINFO@@@ZP6AJPEAU_D3DKMT_QUERYVIDEOMEMORYINFO@@@Z@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":61680,"/size":192,"@id":"?HRESULTFromNTSTATUS@@YAJJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":21120,"/size":636,"@id":"?RecordJournalImpl@CModule@@QEAAXIPEBD_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":451136,"/size":80,"@id":"?detour_gen_brk@@YAPEAEPEAE0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":701104,"/size":176,"@id":"AslHashFree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":467297,"/size":18,"@id":"__imp_load_DwmpUpdateProxyWindowForCapture"}
-{"/cfg_edges":[],"/instructions":[],"/rva":718862,"/size":12,"@id":"`<lambda_d254e9632de685c8c421165889285038>::operator()'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":471016,"/size":132,"@id":"??1?$ThreadLocalStorage@UThreadLocalData@details_abi@wil@@@details_abi@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":516748,"/size":156,"@id":"??1?$apartment_variable_base@$0A@Uapartment_variable_platform@wil@@@details@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26448,"/size":1872,"@id":"?FillInDesc@SAdapterDesc@@AEAAXAEBU_DISPLAYCONFIG_GET_DISPLAY_INFO@@AEBU_D3DKMT_ADAPTERINFO@@P6AJPEBU_D3DKMT_QUERYADAPTERINFO@@@ZP6AJPEAU_D3DKMT_QUERYVIDEOMEMORYINFO@@@Z@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":61792,"/size":192,"@id":"?HRESULTFromNTSTATUS@@YAJJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21216,"/size":636,"@id":"?RecordJournalImpl@CModule@@QEAAXIPEBD_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":451488,"/size":80,"@id":"?detour_gen_brk@@YAPEAEPEAE0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":726000,"/size":176,"@id":"AslHashFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":467777,"/size":18,"@id":"__imp_load_DwmpUpdateProxyWindowForCapture"}
+{"/cfg_edges":[],"/instructions":[],"/rva":744270,"/size":12,"@id":"`<lambda_d254e9632de685c8c421165889285038>::operator()'::`1'::dtor$1"}

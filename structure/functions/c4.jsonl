@@ -9,6 +9,7 @@
 {"@id":"?QueryDxgGameConfigStore@@YA?AUDxgGameConfig@@PEAUIGameConfigStore@ExecutionModel@@@Z","symbol_ids":["?QueryDxgGameConfigStore@@YA?AUDxgGameConfig@@PEAUIGameConfigStore@ExecutionModel@@@Z"]}
 {"@id":"?SetRotation@CDXGISwapChain@@UEAAJW4DXGI_MODE_ROTATION@@@Z","symbol_ids":["?SetRotation@CDXGISwapChain@@UEAAJW4DXGI_MODE_ROTATION@@@Z"]}
 {"@id":"?WaitCallback@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_WAIT@@K@Z","symbol_ids":["?WaitCallback@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_WAIT@@K@Z"]}
+{"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_DisplayMux_PostGeRtmFixes@@@details@wil@@QEAA_NXZ","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_DisplayMux_PostGeRtmFixes@@@details@wil@@QEAA_NXZ"]}
 {"@id":"DetourCodeFromPointer","symbol_ids":["DetourCodeFromPointer"]}
 {"@id":"__imp_load_EnumDisplayMonitors","symbol_ids":["__imp_load_EnumDisplayMonitors"]}
 {"@id":"`CDXGIFactory::ApplyDynamicSwitchPreference'::`1'::dtor$0","symbol_ids":["`CDXGIFactory::ApplyDynamicSwitchPreference'::`1'::dtor$0"]}

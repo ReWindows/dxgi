@@ -9,3 +9,4 @@
 {"@id":"__imp_load_CoCreateFreeThreadedMarshaler","symbol_ids":["__imp_load_CoCreateFreeThreadedMarshaler"]}
 {"@id":"__imp_load_GetWindowRect","symbol_ids":["__imp_load_GetWindowRect"]}
 {"@id":"`CDXGISwapChain::UnbindFromDwm'::`1'::dtor$1","symbol_ids":["`CDXGISwapChain::UnbindFromDwm'::`1'::dtor$1"]}
+{"@id":"`wil::details::apartment_variable_base<0,wil::apartment_variable_platform>::get_or_create<winrt::Windows::Devices::Display::Internal::DisplayMuxAppPreference>'::`1'::dtor$1","symbol_ids":["`wil::details::apartment_variable_base<0,wil::apartment_variable_platform>::get_or_create<winrt::Windows::Devices::Display::Internal::DisplayMuxAppPreference>'::`1'::dtor$1"]}

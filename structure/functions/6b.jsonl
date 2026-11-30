@@ -6,6 +6,7 @@
 {"@id":"?ReadAutoHDRRegConfig@CHDRConverter@@CAXPEA_NPEAW4MAXTVNITS@@PEAUSCREEN_SPLIT_MODES_VALUE@@@Z","symbol_ids":["?ReadAutoHDRRegConfig@CHDRConverter@@CAXPEA_NPEAW4MAXTVNITS@@PEAUSCREEN_SPLIT_MODES_VALUE@@@Z"]}
 {"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_SwapEffectUpgradeCompatTracking@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_SwapEffectUpgradeCompatTracking@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"?StringCbPrintfW@@YAJPEAG_KPEBGZZ","symbol_ids":["?StringCbPrintfW@@YAJPEAG_KPEBGZZ"]}
+{"@id":"?hresult_from_win32@impl@winrt@@YAHI@Z","symbol_ids":["?hresult_from_win32@impl@winrt@@YAHI@Z"]}
 {"@id":"AslpMemoryCheckBounds","symbol_ids":["AslpMemoryCheckBounds"]}
 {"@id":"SdbpReadStringRef","symbol_ids":["SdbpReadStringRef"]}
 {"@id":"_DllMainCRTStartup","symbol_ids":["_DllMainCRTStartup"]}

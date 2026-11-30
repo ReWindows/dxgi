@@ -1,4 +1,7 @@
 {"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(D3DDDI_UPDATEALLOCPROPERTY *)>","symbol_ids":["<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(D3DDDI_UPDATEALLOCPROPERTY *)>"]}
+{"@id":"??$any_cast@UDisplayMuxAppPreference@Internal@Display@Devices@Windows@winrt@@@std@@YAPEAUDisplayMuxAppPreference@Internal@Display@Devices@Windows@winrt@@QEAVany@0@@Z","symbol_ids":["??$any_cast@UDisplayMuxAppPreference@Internal@Display@Devices@Windows@winrt@@@std@@YAPEAUDisplayMuxAppPreference@Internal@Display@Devices@Windows@winrt@@QEAVany@0@@Z"]}
+{"@id":"??0bad_any_cast@std@@QEAA@XZ","symbol_ids":["??0bad_any_cast@std@@QEAA@XZ"]}
+{"@id":"??0bad_cast@std@@QEAA@AEBV01@@Z","symbol_ids":["??0bad_cast@std@@QEAA@AEBV01@@Z","??0invalid_argument@std@@QEAA@AEBV01@@Z","??0logic_error@std@@QEAA@AEBV01@@Z"]}
 {"@id":"??0hresult_error@winrt@@QEAA@AEBU01@@Z","symbol_ids":["??0hresult_error@winrt@@QEAA@AEBU01@@Z"]}
 {"@id":"??0hresult_error@winrt@@QEAA@Uhresult@1@Utake_ownership_from_abi_t@1@@Z","symbol_ids":["??0hresult_error@winrt@@QEAA@Uhresult@1@Utake_ownership_from_abi_t@1@@Z"]}
 {"@id":"?CreateSwapChain@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC@@PEAPEAUIDXGISwapChain@@@Z","symbol_ids":["?CreateSwapChain@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC@@PEAPEAUIDXGISwapChain@@@Z"]}
@@ -11,3 +14,4 @@
 {"@id":"SdbpCheckUptoStringVersion","symbol_ids":["SdbpCheckUptoStringVersion"]}
 {"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIAdapter4>::SetPrivateDataHelper'::`1'::dtor$1","symbol_ids":["`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIAdapter4>::SetPrivateDataHelper'::`1'::dtor$1","`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIOutput6>::SetPrivateDataHelper'::`1'::dtor$2","`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIFactory7>::SetPrivateDataHelper'::`1'::dtor$2","`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGILightweightDevice>::SetPrivateDataHelper'::`1'::dtor$2","`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIOutputDuplication>::SetPrivateDataHelper'::`1'::dtor$2","`CDXGIUseCountedObjectImpl<ILockOwner,IDXGIIndirectSwapChain>::SetPrivateDataHelper'::`1'::dtor$2","`CDXGIUseCountedObjectImpl<ILockOwner,IDXGISwapChain4>::SetPrivateDataHelper'::`1'::dtor$2"]}
 {"@id":"`SwapChainWindowEventHook'::`1'::dtor$0","symbol_ids":["`SwapChainWindowEventHook'::`1'::dtor$0","`SwapChainWindowEventHook'::`1'::dtor$1"]}
+{"@id":"`wil::details::ResultFromCaughtException_CppWinRt'::`1'::catch$7","symbol_ids":["`wil::details::ResultFromCaughtException_CppWinRt'::`1'::catch$7"]}

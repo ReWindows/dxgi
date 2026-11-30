@@ -1,17 +1,19 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":488788,"/size":276,"@id":"??$StretchScanline@$0FH@$0BM@@@YAXPEAEII0II@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":573668,"/size":256,"@id":"??$_Emplace@U?$pair@U?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@@std@@@?$_Tree@V?$_Tmap_traits@U?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@U?$less@U?$pair@U_LUID@@_K@std@@@2@V?$allocator@U?$pair@$$CBU?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@@std@@@2@$0A@@std@@@std@@IEAA?AU?$pair@PEAU?$_Tree_node@U?$pair@$$CBU?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@@std@@PEAX@std@@_N@1@$$QEAU?$pair@U?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":85276,"/size":656,"@id":"??0SAdapterDesc@@QEAA@$$QEAU0@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":347560,"/size":80,"@id":"??1AdapterEnumFactoryData@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":329304,"/size":48,"@id":"?CloseHandle@details@wil@@YAXPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":91028,"/size":276,"@id":"?GetModuleInfo@@YA_NPEADPEA_K1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":269188,"/size":304,"@id":"?Read@UsageIndexProperty@details_abi@wil@@QEAA_NAEAPEAEPEAE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":550032,"/size":32,"@id":"?Release@?$CComObject@VCDXGIAdapter@@@ATL@@WIA@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":523864,"/size":132,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_CadBugs@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":368800,"/size":112,"@id":"?WilApiImpl_RecordFeatureUsage@details@wil@@YAXIIIPEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":97988,"/size":60,"@id":"?_Calculate_growth@?$vector@W4DXGI_DETOUR_CALL_ID@@V?$allocator@W4DXGI_DETOUR_CALL_ID@@@std@@@std@@AEBA_K_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":507140,"/size":196,"@id":"Microsoft::WRL::Details::Make<Microsoft::WRL::Details::DelegateArgTraits<long (__cdecl Windows::Foundation::ITypedEventHandler_impl<Windows::Foundation::Internal::AggregateType<Windows::UI::Composition::Core::CompositorController *,Windows::UI::Composition::Core::ICompositorController *>,IInspectable *>::*)(Windows::UI::Composition::Core::ICompositorController *,IInspectable *)>::DelegateInvokeHelper<Microsoft::WRL::Implements<Microsoft::WRL::RuntimeClassFlags<2>,Windows::Foundation::ITypedEventHandler<Windows::UI::Composition::Core::CompositorController *,IInspectable *>,Microsoft::WRL::FtmBase>,<lambda_2fb88d9e1efb7a932300a94effb7b3bb> &,-1,Windows::UI::Composition::Core::ICompositorController *,IInspectable *>,<lambda_2fb88d9e1efb7a932300a94effb7b3bb> &>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":292352,"/size":52,"@id":"RtlStringCchLengthW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":467652,"/size":12,"@id":"__acrt_initialize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":465522,"/size":18,"@id":"__imp_load_D3DKMTDispMgrSourceOperation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":719876,"/size":19,"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$7"}
-{"/cfg_edges":[],"/instructions":[],"/rva":724413,"/size":16,"@id":"`CDXGISwapChain::CPrepWin32Sentinel::CPrepWin32Sentinel'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":493140,"/size":276,"@id":"??$StretchScanline@$0FH@$0BM@@@YAXPEAEII0II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":598436,"/size":256,"@id":"??$_Emplace@U?$pair@U?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@@std@@@?$_Tree@V?$_Tmap_traits@U?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@U?$less@U?$pair@U_LUID@@_K@std@@@2@V?$allocator@U?$pair@$$CBU?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@@std@@@2@$0A@@std@@@std@@IEAA?AU?$pair@PEAU?$_Tree_node@U?$pair@$$CBU?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@@std@@PEAX@std@@_N@1@$$QEAU?$pair@U?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":85388,"/size":656,"@id":"??0SAdapterDesc@@QEAA@$$QEAU0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":345752,"/size":80,"@id":"??1AdapterEnumFactoryData@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":517756,"/size":16,"@id":"??1slim_lock_guard@winrt@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":519328,"/size":32,"@id":"?AddRef@?$implements_delegate@UAsyncActionCompletedHandler@Foundation@Windows@winrt@@V<lambda_cc934bcfcfb2415fd654dddf326e340e>@@@impl@winrt@@UEAAIXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":327496,"/size":48,"@id":"?CloseHandle@details@wil@@YAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":91140,"/size":276,"@id":"?GetModuleInfo@@YA_NPEADPEA_K1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":269300,"/size":304,"@id":"?Read@UsageIndexProperty@details_abi@wil@@QEAA_NAEAPEAEPEAE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":573120,"/size":32,"@id":"?Release@?$CComObject@VCDXGIAdapter@@@ATL@@WIA@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":535596,"/size":132,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_CadBugs@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":366992,"/size":112,"@id":"?WilApiImpl_RecordFeatureUsage@details@wil@@YAXIIIPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":98100,"/size":60,"@id":"?_Calculate_growth@?$vector@W4DXGI_DETOUR_CALL_ID@@V?$allocator@W4DXGI_DETOUR_CALL_ID@@@std@@@std@@AEBA_K_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":511608,"/size":196,"@id":"Microsoft::WRL::Details::Make<Microsoft::WRL::Details::DelegateArgTraits<long (__cdecl Windows::Foundation::ITypedEventHandler_impl<Windows::Foundation::Internal::AggregateType<Windows::UI::Composition::Core::CompositorController *,Windows::UI::Composition::Core::ICompositorController *>,IInspectable *>::*)(Windows::UI::Composition::Core::ICompositorController *,IInspectable *)>::DelegateInvokeHelper<Microsoft::WRL::Implements<Microsoft::WRL::RuntimeClassFlags<2>,Windows::Foundation::ITypedEventHandler<Windows::UI::Composition::Core::CompositorController *,IInspectable *>,Microsoft::WRL::FtmBase>,<lambda_2fb88d9e1efb7a932300a94effb7b3bb> &,-1,Windows::UI::Composition::Core::ICompositorController *,IInspectable *>,<lambda_2fb88d9e1efb7a932300a94effb7b3bb> &>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":285076,"/size":52,"@id":"RtlStringCchLengthW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":468144,"/size":12,"@id":"__acrt_initialize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":465994,"/size":18,"@id":"__imp_load_D3DKMTDispMgrSourceOperation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":745284,"/size":19,"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$7"}
+{"/cfg_edges":[],"/instructions":[],"/rva":749821,"/size":16,"@id":"`CDXGISwapChain::CPrepWin32Sentinel::CPrepWin32Sentinel'::`1'::dtor$0"}

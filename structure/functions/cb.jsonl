@@ -11,3 +11,4 @@
 {"@id":"__imp_load_MsgWaitForMultipleObjects","symbol_ids":["__imp_load_MsgWaitForMultipleObjects"]}
 {"@id":"`My_EnumDisplaySettingsExW'::`1'::dtor$0","symbol_ids":["`My_EnumDisplaySettingsExW'::`1'::dtor$0"]}
 {"@id":"`std::vector<unsigned long,std::allocator<unsigned long> >::_Emplace_reallocate<unsigned long const &>'::`1'::catch$0","symbol_ids":["`std::vector<unsigned long,std::allocator<unsigned long> >::_Emplace_reallocate<unsigned long const &>'::`1'::catch$0"]}
+{"@id":"`wil::details::apartment_variable_base<0,wil::apartment_variable_platform>::clear_all_apartments_async$_ResumeCoro$1'::`1'::catch$21","symbol_ids":["`wil::details::apartment_variable_base<0,wil::apartment_variable_platform>::clear_all_apartments_async$_ResumeCoro$1'::`1'::catch$21"]}

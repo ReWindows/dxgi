@@ -7,4 +7,5 @@
 {"@id":"AslpFileGetImageCodeSectionHeader","symbol_ids":["AslpFileGetImageCodeSectionHeader"]}
 {"@id":"`CD3D12Device::GetCaps'::`1'::catch$5","symbol_ids":["`CD3D12Device::GetCaps'::`1'::catch$5"]}
 {"@id":"`CDXGIFactory::EnumAdapterByGpuPreference'::`1'::catch$5","symbol_ids":["`CDXGIFactory::EnumAdapterByGpuPreference'::`1'::catch$5"]}
-{"@id":"`CLazyModule::CLazyModule'::`1'::dtor$9","symbol_ids":["`CLazyModule::CLazyModule'::`1'::dtor$9"]}
+{"@id":"`CLazyModule::CLazyModule'::`1'::dtor$9","symbol_ids":["`CLazyModule::CLazyModule'::`1'::dtor$9","`wil::details::apartment_variable_base<0,wil::apartment_variable_platform>::apartment_variable_storage::apartment_variable_storage'::`1'::dtor$8"]}
+{"@id":"`wil::details::ResultFromCaughtException_CppWinRt'::`1'::catch$10","symbol_ids":["`wil::details::ResultFromCaughtException_CppWinRt'::`1'::catch$10"]}

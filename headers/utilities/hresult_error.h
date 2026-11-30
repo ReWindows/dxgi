@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 5 member(s).
+// Reconstructed from dxgi.dll by Windissect. 9 member(s).
 namespace winrt {
 class hresult_error {
 public:
@@ -9,8 +9,20 @@ public:
     // Symbol: ??0hresult_error@winrt@@QEAA@AEBU01@@Z
     hresult_error(::winrt::hresult_error const &);
     // Category: Ctor | Source: PDB Internal
+    // Symbol: ??0hresult_error@winrt@@QEAA@Uhresult@1@@Z
+    hresult_error(::winrt::hresult);
+    // Category: Ctor | Source: PDB Internal
+    // Symbol: ??0hresult_error@winrt@@QEAA@Uhresult@1@AEBUhstring@param@1@@Z
+    hresult_error(::winrt::hresult, ::winrt::param::hstring const &);
+    // Category: Ctor | Source: PDB Internal
     // Symbol: ??0hresult_error@winrt@@QEAA@Uhresult@1@Utake_ownership_from_abi_t@1@@Z
     hresult_error(::winrt::hresult, ::winrt::take_ownership_from_abi_t);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?message@hresult_error@winrt@@QEBA?AUhstring@2@XZ
+    ::winrt::hstring message() const;
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?to_abi@hresult_error@winrt@@QEBA?AUhresult@2@XZ
+    ::winrt::hresult to_abi() const;
     // Category: Dtor | Source: PDB Internal
     // Symbol: ??1hresult_error@winrt@@QEAA@XZ
     ~hresult_error();

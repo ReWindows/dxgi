@@ -1,18 +1,20 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":305708,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_QUERYRESOURCEINFOFROMNTHANDLE *)>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":592132,"/size":172,"@id":"??$_Construct@$00PEBD@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEAAXQEBD_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":119460,"/size":32,"@id":"??0CPublicUseCountWatcher@@QEAA@PEAVCPublicUseCountWatcherBase@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":366340,"/size":44,"@id":"??1CComSafeDeleteCriticalSection@ATL@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":624080,"/size":148,"@id":"??1CHDRConverterDx12@@UEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":87428,"/size":44,"@id":"??1SAdapterDesc@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":155912,"/size":92,"@id":"??4?$CComPtr@UID3D12CommandQueue@@@ATL@@QEAAPEAUID3D12CommandQueue@@AEBV01@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":298976,"/size":60,"@id":"??_E?$CComObject@VCDXGIAdapter@@@ATL@@UEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":417552,"/size":848,"@id":"?EmulateScalingNone@CDXGISwapChain@@QEAAXAEAU_D3DKMT_PRESENT@@AEAU_D3DKMT_DIRTYREGIONS@@AEBUtagRECT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":143500,"/size":2216,"@id":"?InitEffects@CDXGISwapChain@@AEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":319488,"/size":48,"@id":"?MaximizedWindowedSwapEffectTransitionEnabled@@YA_NAEBUSAdapterDesc@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":58416,"/size":1328,"@id":"?PresentBuffer@CDXGISwapChain@@UEAAJIII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":550272,"/size":32,"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@WMA@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":414968,"/size":280,"@id":"?SetDecodeBuffer@CDXGISwapChain@@IEAAXPEAUIDXGIResource@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":453504,"/size":368,"@id":"DetourTransactionAbort"}
-{"/cfg_edges":[],"/instructions":[],"/rva":366784,"/size":296,"@id":"McGenControlCallbackV2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":464109,"/size":139,"@id":"__imp_load_CloseServiceHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":358096,"/size":89,"@id":"wil::details::`dynamic initializer for 'g_featureStateManager''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":303900,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_QUERYRESOURCEINFOFROMNTHANDLE *)>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":616900,"/size":172,"@id":"??$_Construct@$00PEBD@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEAAXQEBD_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":119572,"/size":32,"@id":"??0CPublicUseCountWatcher@@QEAA@PEAVCPublicUseCountWatcherBase@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":364532,"/size":44,"@id":"??1CComSafeDeleteCriticalSection@ATL@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":648976,"/size":148,"@id":"??1CHDRConverterDx12@@UEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":87540,"/size":44,"@id":"??1SAdapterDesc@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":156024,"/size":92,"@id":"??4?$CComPtr@UID3D12CommandQueue@@@ATL@@QEAAPEAUID3D12CommandQueue@@AEBV01@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":297168,"/size":60,"@id":"??_E?$CComObject@VCDXGIAdapter@@@ATL@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":519416,"/size":56,"@id":"?AddRef@?$root_implements@UApartmentObserver@?1??ensure_current_apartment_variables@?$apartment_variable_base@$0A@Uapartment_variable_platform@wil@@@details@wil@@QEAAPEAUapartment_variable_storage@345@XZ@UIApartmentShutdown@@@impl@winrt@@QEAAIXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":415824,"/size":848,"@id":"?EmulateScalingNone@CDXGISwapChain@@QEAAXAEAU_D3DKMT_PRESENT@@AEAU_D3DKMT_DIRTYREGIONS@@AEBUtagRECT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":143612,"/size":2216,"@id":"?InitEffects@CDXGISwapChain@@AEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":317680,"/size":48,"@id":"?MaximizedWindowedSwapEffectTransitionEnabled@@YA_NAEBUSAdapterDesc@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":58528,"/size":1328,"@id":"?PresentBuffer@CDXGISwapChain@@UEAAJIII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":573360,"/size":32,"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@WMA@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":413240,"/size":280,"@id":"?SetDecodeBuffer@CDXGISwapChain@@IEAAXPEAUIDXGIResource@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":453856,"/size":368,"@id":"DetourTransactionAbort"}
+{"/cfg_edges":[],"/instructions":[],"/rva":364976,"/size":296,"@id":"McGenControlCallbackV2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":464636,"/size":139,"@id":"__imp_load_CloseServiceHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":759508,"/size":12,"@id":"`std::rethrow_exception'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":356288,"/size":89,"@id":"wil::details::`dynamic initializer for 'g_featureStateManager''"}

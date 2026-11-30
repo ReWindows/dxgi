@@ -11,4 +11,5 @@
 {"@id":"?WaitForAll@CHDRConverterDx11@@UEAAJXZ","symbol_ids":["?WaitForAll@CHDRConverterDx11@@UEAAJXZ"]}
 {"@id":"_initterm","symbol_ids":["_initterm"]}
 {"@id":"`CDXGISwapChain::EnsureChildDeviceInternal'::`1'::dtor$2","symbol_ids":["`CDXGISwapChain::EnsureChildDeviceInternal'::`1'::dtor$2"]}
+{"@id":"`dynamic atexit destructor for 'wil::details::apartment_variable_base<0,wil::apartment_variable_platform>::s_apartmentStorage''","symbol_ids":["`dynamic atexit destructor for 'wil::details::apartment_variable_base<0,wil::apartment_variable_platform>::s_apartmentStorage''"]}
 {"@id":"`dynamic initializer for 'g_Telemetry''","symbol_ids":["`dynamic initializer for 'g_Telemetry''"]}

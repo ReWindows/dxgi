@@ -11,6 +11,7 @@
 {"@id":"?SearchStringForValueName@@YAHAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@PEBDPEA_KPEAD@Z","symbol_ids":["?SearchStringForValueName@@YAHAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@PEBDPEA_KPEAD@Z"]}
 {"@id":"?_Calculate_growth@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEBA_K_K@Z","symbol_ids":["?_Calculate_growth@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEBA_K_K@Z"]}
 {"@id":"?_GetEntries@?$CDXGIUseCountedObjectImpl@UILockOwner@@UIDXGIIndirectSwapChain@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ","symbol_ids":["?_GetEntries@?$CDXGIUseCountedObjectImpl@UILockOwner@@UIDXGIIndirectSwapChain@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ","?_GetEntries@?$CDXGIUseCountedObjectImpl@UILockOwner@@UIDXGISwapChain4@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ"]}
+{"@id":"AslpFileIsArm64XBinary","symbol_ids":["AslpFileIsArm64XBinary"]}
 {"@id":"IsXboxGetMultiplaneOverlayPriorityPresent","symbol_ids":["IsXboxGetMultiplaneOverlayPriorityPresent"]}
 {"@id":"`CD3D12Device::OpenSharedResource1'::`1'::catch$5","symbol_ids":["`CD3D12Device::OpenSharedResource1'::`1'::catch$5"]}
 {"@id":"`DoModeChangeOnLaunch'::`1'::dtor$1","symbol_ids":["`DoModeChangeOnLaunch'::`1'::dtor$1"]}

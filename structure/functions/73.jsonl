@@ -13,3 +13,4 @@
 {"@id":"SdbpGetManifestedMergeStubAlloc","symbol_ids":["SdbpGetManifestedMergeStubAlloc"]}
 {"@id":"__imp_load_ConvertStringSecurityDescriptorToSecurityDescriptorW","symbol_ids":["__imp_load_ConvertStringSecurityDescriptorToSecurityDescriptorW"]}
 {"@id":"`CDXGISwapChain::CCreateFullscreenSentinel::~CCreateFullscreenSentinel'::`1'::catch$2","symbol_ids":["`CDXGISwapChain::CCreateFullscreenSentinel::~CCreateFullscreenSentinel'::`1'::catch$2"]}
+{"@id":"`wil::details::ResultFromCaughtException_CppWinRt'::`1'::catch$0","symbol_ids":["`wil::details::ResultFromCaughtException_CppWinRt'::`1'::catch$0"]}

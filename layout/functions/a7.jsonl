@@ -1,18 +1,18 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":217148,"/size":48,"@id":"??0?$CComPtrBase@UID3D12CommandQueue@@@ATL@@IEAA@PEAUID3D12CommandQueue@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":260468,"/size":188,"@id":"??1FeatureStateManager@details@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":625488,"/size":16,"@id":"?AddRef@CHDRConverter@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41776,"/size":224,"@id":"?CompatValueOrDefault@@YA_KPEBD_K_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":79888,"/size":196,"@id":"?CreateInstance@?$CComObject@VCDXGIFactory@@@ATL@@SAJPEAPEAV12@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":363012,"/size":332,"@id":"?EnsureRenderResourceForNode@CRenderPassQuad@RenderPassDx12@@AEAAJPEAUID3D12CommandQueue@@PEAPEAUID3D12GraphicsCommandList@@PEAPEAUID3D12DescriptorHeap@@2@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":498384,"/size":160,"@id":"?FindClosestMatchingMode1@CDXGIOutput@@UEAAJPEBUDXGI_MODE_DESC1@@PEAU2@PEAUIUnknown@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":517480,"/size":256,"@id":"?GetCachedVariantState@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_PresentationEffectsUX@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":563280,"/size":288,"@id":"?GetSourceSize@CDXGISwapChain@@UEAAJPEAI0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":157708,"/size":56,"@id":"?InvertSwapEffect@@YA?AW4DXGI_SWAP_EFFECT@@W41@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":649388,"/size":72,"@id":"?RegisterPaperWhiteBrightnessCallback@CPaperWhiteBrightnessListener@@SAJV?$function@$$A6AXXZ@std@@AEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":551952,"/size":20,"@id":"?SetPrivateDataInterface@CDXGISwapChain@@WII@EAAJAEBU_GUID@@PEBUIUnknown@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":642544,"/size":104,"@id":"?_Make_iter@?$vector@_NV?$allocator@_N@std@@@std@@QEAA?AV?$_Vb_iterator@U?$_Wrap_alloc@V?$allocator@I@std@@@std@@@2@V?$_Vb_const_iterator@U?$_Wrap_alloc@V?$allocator@I@std@@@std@@@2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":607048,"/size":588,"@id":"SdbpGetMatchingTextAttributes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":466701,"/size":18,"@id":"__imp_load_WriteUserSetting"}
-{"/cfg_edges":[],"/instructions":[],"/rva":717151,"/size":12,"@id":"`CDXGISwapChain::PresentMultiplaneOverlayInternal'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":726110,"/size":12,"@id":"`CMTUseCountedObject<CDXGISwapChainDWMClass<CDXGISwapChainDWMLegacy> >::CMTUseCountedObject<CDXGISwapChainDWMClass<CDXGISwapChainDWMLegacy> >'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":727785,"/size":12,"@id":"`GameConfigStore::GameConfigStore'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":217260,"/size":48,"@id":"??0?$CComPtrBase@UID3D12CommandQueue@@@ATL@@IEAA@PEAUID3D12CommandQueue@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":260580,"/size":188,"@id":"??1FeatureStateManager@details@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":650384,"/size":16,"@id":"?AddRef@CHDRConverter@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41888,"/size":224,"@id":"?CompatValueOrDefault@@YA_KPEBD_K_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":80000,"/size":196,"@id":"?CreateInstance@?$CComObject@VCDXGIFactory@@@ATL@@SAJPEAPEAV12@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":361204,"/size":332,"@id":"?EnsureRenderResourceForNode@CRenderPassQuad@RenderPassDx12@@AEAAJPEAUID3D12CommandQueue@@PEAPEAUID3D12GraphicsCommandList@@PEAPEAUID3D12DescriptorHeap@@2@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":502736,"/size":160,"@id":"?FindClosestMatchingMode1@CDXGIOutput@@UEAAJPEBUDXGI_MODE_DESC1@@PEAU2@PEAUIUnknown@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":526596,"/size":256,"@id":"?GetCachedVariantState@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_PresentationEffectsUX@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":588048,"/size":288,"@id":"?GetSourceSize@CDXGISwapChain@@UEAAJPEAI0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":157820,"/size":56,"@id":"?InvertSwapEffect@@YA?AW4DXGI_SWAP_EFFECT@@W41@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":674284,"/size":72,"@id":"?RegisterPaperWhiteBrightnessCallback@CPaperWhiteBrightnessListener@@SAJV?$function@$$A6AXXZ@std@@AEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":575552,"/size":20,"@id":"?SetPrivateDataInterface@CDXGISwapChain@@WII@EAAJAEBU_GUID@@PEBUIUnknown@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":667440,"/size":104,"@id":"?_Make_iter@?$vector@_NV?$allocator@_N@std@@@std@@QEAA?AV?$_Vb_iterator@U?$_Wrap_alloc@V?$allocator@I@std@@@std@@@2@V?$_Vb_const_iterator@U?$_Wrap_alloc@V?$allocator@I@std@@@std@@@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":631784,"/size":588,"@id":"SdbpGetMatchingTextAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":467185,"/size":18,"@id":"__imp_load_WriteUserSetting"}
+{"/cfg_edges":[],"/instructions":[],"/rva":742559,"/size":12,"@id":"`CDXGISwapChain::PresentMultiplaneOverlayInternal'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":751518,"/size":12,"@id":"`CMTUseCountedObject<CDXGISwapChainDWMClass<CDXGISwapChainDWMLegacy> >::CMTUseCountedObject<CDXGISwapChainDWMClass<CDXGISwapChainDWMLegacy> >'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":753193,"/size":12,"@id":"`GameConfigStore::GameConfigStore'::`1'::dtor$0"}

@@ -3,6 +3,7 @@
 {"@id":"?ReleaseMarshalData@FtmBase@WRL@Microsoft@@UEAAJPEAUIStream@@@Z","symbol_ids":["?ReleaseMarshalData@FtmBase@WRL@Microsoft@@UEAAJPEAUIStream@@@Z"]}
 {"@id":"?_Cache@?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z","symbol_ids":["?_Cache@?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z"]}
 {"@id":"?_Destroy@?$_Ref_count_obj2@VCGrfxPipelineState@RenderPassDx12@@@std@@EEAAXXZ","symbol_ids":["?_Destroy@?$_Ref_count_obj2@VCGrfxPipelineState@RenderPassDx12@@@std@@EEAAXXZ","?_Destroy@?$_Ref_count_obj2@VCGrfxPipelineState@SREffectRenderPassDx12@@@std@@EEAAXXZ"]}
+{"@id":"?resume_apartment_callback@impl@winrt@@YAHPEAUcom_callback_args@12@@Z","symbol_ids":["?resume_apartment_callback@impl@winrt@@YAHPEAUcom_callback_args@12@@Z"]}
 {"@id":"SdbTagRefToTagID","symbol_ids":["SdbTagRefToTagID"]}
 {"@id":"SdbpMatchList","symbol_ids":["SdbpMatchList"]}
 {"@id":"`SREffectRenderPassDx12::CDSRProvider::GetDSRDevice'::`1'::dtor$0","symbol_ids":["`SREffectRenderPassDx12::CDSRProvider::GetDSRDevice'::`1'::dtor$0"]}

@@ -8,6 +8,7 @@
 {"@id":"?GetMultiplaneOverlayCaps@CDXGIOutput@@UEAAJPEAUIUnknown@@PEAUDXGI_MULTIPLANE_OVERLAY_CAPS@@@Z","symbol_ids":["?GetMultiplaneOverlayCaps@CDXGIOutput@@UEAAJPEAUIUnknown@@PEAUDXGI_MULTIPLANE_OVERLAY_CAPS@@@Z"]}
 {"@id":"?ProcessCommand@CDXGIMutexInSeparateThread@@MEAAJW4MUTEX_COMMANDS@@@Z","symbol_ids":["?ProcessCommand@CDXGIMutexInSeparateThread@@MEAAJW4MUTEX_COMMANDS@@@Z"]}
 {"@id":"?QueryInterface@?$CComObject@VCDXGIOutput@@@ATL@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@?$CComObject@VCDXGIOutput@@@ATL@@UEAAJAEBU_GUID@@PEAPEAX@Z"]}
+{"@id":"?QueryInterface@?$weak_source@$00$00@impl@winrt@@UEAAHAEBUguid@3@PEAPEAX@Z","symbol_ids":["?QueryInterface@?$weak_source@$00$00@impl@winrt@@UEAAHAEBUguid@3@PEAPEAX@Z"]}
 {"@id":"AslpProcessMatchRegNode","symbol_ids":["AslpProcessMatchRegNode"]}
 {"@id":"__imp_load_D3DKMTGetProperties","symbol_ids":["__imp_load_D3DKMTGetProperties"]}
 {"@id":"`CDXGIAdapter::CheckInterfaceSupport'::`1'::dtor$1","symbol_ids":["`CDXGIAdapter::CheckInterfaceSupport'::`1'::dtor$1"]}
@@ -17,3 +18,4 @@
 {"@id":"`CDXGISwapChain::HybridInfo::HybridInfo'::`1'::dtor$2","symbol_ids":["`CDXGISwapChain::HybridInfo::HybridInfo'::`1'::dtor$2"]}
 {"@id":"`CDXGISwapChain::InitEffects'::`1'::dtor$0","symbol_ids":["`CDXGISwapChain::InitEffects'::`1'::dtor$0"]}
 {"@id":"`CUseCountedObject<CD3D12Fence>::CUseCountedObject<CD3D12Fence>'::`1'::dtor$2","symbol_ids":["`CUseCountedObject<CD3D12Fence>::CUseCountedObject<CD3D12Fence>'::`1'::dtor$2"]}
+{"@id":"`winrt::impl::invoke<winrt::Windows::Foundation::AsyncActionCompletedHandler,winrt::impl::promise_base<std::experimental::coroutine_traits<winrt::Windows::Foundation::IAsyncAction,wil::details::apartment_variable_base<0,wil::apartment_variable_platform> *>::promise_type,winrt::Windows::Foundation::IAsyncAction,void>,enum winrt::Windows::Foundation::AsyncStatus>'::`1'::catch$6","symbol_ids":["`winrt::impl::invoke<winrt::Windows::Foundation::AsyncActionCompletedHandler,winrt::impl::promise_base<std::experimental::coroutine_traits<winrt::Windows::Foundation::IAsyncAction,wil::details::apartment_variable_base<0,wil::apartment_variable_platform> *>::promise_type,winrt::Windows::Foundation::IAsyncAction,void>,enum winrt::Windows::Foundation::AsyncStatus>'::`1'::catch$6"]}

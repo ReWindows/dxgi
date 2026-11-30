@@ -5,9 +5,11 @@
 {"@id":"?CreateSwapPoolInternal@CDXGIFactory@@UEAAJPEAUIUnknown@@PEBXPEAPEAU2@@Z","symbol_ids":["?CreateSwapPoolInternal@CDXGIFactory@@UEAAJPEAUIUnknown@@PEBXPEAPEAU2@@Z"]}
 {"@id":"?DXGIDumpJournal@@YAXP6AXPEBD@Z@Z","symbol_ids":["?DXGIDumpJournal@@YAXP6AXPEBD@Z@Z","DXGIDumpJournal"]}
 {"@id":"?FinalConstruct@CDXGIFactory@@QEAAJXZ","symbol_ids":["?FinalConstruct@CDXGIFactory@@QEAAJXZ"]}
+{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_DisplayMux_PostGeRtmFixes@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_DisplayMux_PostGeRtmFixes@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
 {"@id":"?InlineIsEqualGUID@@YAHAEBU_GUID@@0@Z","symbol_ids":["?InlineIsEqualGUID@@YAHAEBU_GUID@@0@Z"]}
 {"@id":"?LogSetColorSpace1ChangeEvent@CDXGITelemetryHelper@@QEAAXAEBU_LUID@@W4DXGI_COLOR_SPACE_TYPE@@_N2@Z","symbol_ids":["?LogSetColorSpace1ChangeEvent@CDXGITelemetryHelper@@QEAAXAEBU_LUID@@W4DXGI_COLOR_SPACE_TYPE@@_N2@Z"]}
 {"@id":"?OpenIndirectSwapChainFromHandle@CDXGIFactory@@UEAAJPEAUIDXGIDevice@@PEAX1W4DXGI_INTERNAL_INDIRECT_SWAP_CHAIN_FLAG@@KPEAPEAUIDXGIIndirectSwapChain@@@Z","symbol_ids":["?OpenIndirectSwapChainFromHandle@CDXGIFactory@@UEAAJPEAUIDXGIDevice@@PEAX1W4DXGI_INTERNAL_INDIRECT_SWAP_CHAIN_FLAG@@KPEAPEAUIDXGIIndirectSwapChain@@@Z"]}
+{"@id":"?Release@?$implements@UApartmentObserver@?1??ensure_current_apartment_variables@?$apartment_variable_base@$0A@Uapartment_variable_platform@wil@@@details@wil@@QEAAPEAUapartment_variable_storage@345@XZ@UIApartmentShutdown@@@winrt@@UEAAKXZ","symbol_ids":["?Release@?$implements@UApartmentObserver@?1??ensure_current_apartment_variables@?$apartment_variable_base@$0A@Uapartment_variable_platform@wil@@@details@wil@@QEAAPEAUapartment_variable_storage@345@XZ@UIApartmentShutdown@@@winrt@@UEAAKXZ"]}
 {"@id":"?ResizeWindow@CDXGISwapChain@@IEAAXPEAVCDXGIOutput@@J@Z","symbol_ids":["?ResizeWindow@CDXGISwapChain@@IEAAXPEAVCDXGIOutput@@J@Z"]}
 {"@id":"?SwapBuffers@CDXGISwapChain@@UEAAJII@Z","symbol_ids":["?SwapBuffers@CDXGISwapChain@@UEAAJII@Z"]}
 {"@id":"?UCQueryInterface@CDXGISwapChain@@UEAAJKAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?UCQueryInterface@CDXGISwapChain@@UEAAJKAEBU_GUID@@PEAPEAX@Z"]}

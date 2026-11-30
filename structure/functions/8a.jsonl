@@ -6,5 +6,6 @@
 {"@id":"?Dupe@NotificationRecord@NotificationRegistry@@QEAA_NXZ","symbol_ids":["?Dupe@NotificationRecord@NotificationRegistry@@QEAA_NXZ"]}
 {"@id":"?IsStereoEnabled@CDXGIFactory@@UEAAHXZ","symbol_ids":["?IsStereoEnabled@CDXGIFactory@@UEAAHXZ"]}
 {"@id":"?_Break@CComObjectRootBase@ATL@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z","symbol_ids":["?_Break@CComObjectRootBase@ATL@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z"]}
+{"@id":"?make_marshaler@impl@winrt@@YAHPEAUtype@?$abi@UIUnknown@Foundation@Windows@winrt@@X@12@PEAPEAX@Z","symbol_ids":["?make_marshaler@impl@winrt@@YAHPEAUtype@?$abi@UIUnknown@Foundation@Windows@winrt@@X@12@PEAPEAX@Z"]}
 {"@id":"__imp_load_OffsetRect","symbol_ids":["__imp_load_OffsetRect"]}
 {"@id":"`CD3D12Device::CreateSurfaceInternalExtended'::`1'::dtor$3","symbol_ids":["`CD3D12Device::CreateSurfaceInternalExtended'::`1'::dtor$3","`CD3D12Device::OpenSharedResource1Extended'::`1'::dtor$0","`CDXGIFactory::ApplicationPresentationModeImpl'::`1'::dtor$0","`CDXGIIndirectSwapChain::AddBuffer'::`1'::dtor$0","`CDXGISwapChain::CreateProxyFlipHelper'::`1'::dtor$3","`CDXGITelemetryHelper::LogDXGI2FactoryCreateAttempt'::`1'::dtor$0"]}

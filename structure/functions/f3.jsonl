@@ -1,4 +1,5 @@
-{"@id":"??1bad_alloc@std@@UEAA@XZ","symbol_ids":["??1bad_alloc@std@@UEAA@XZ","??1bad_array_new_length@std@@UEAA@XZ","??1invalid_argument@std@@UEAA@XZ"]}
+{"@id":"??1?$list@U?$pair@QEAU?$apartment_variable_base@$0A@Uapartment_variable_platform@wil@@@details@wil@@Vany@std@@@std@@V?$allocator@U?$pair@QEAU?$apartment_variable_base@$0A@Uapartment_variable_platform@wil@@@details@wil@@Vany@std@@@std@@@2@@std@@QEAA@XZ","symbol_ids":["??1?$list@U?$pair@QEAU?$apartment_variable_base@$0A@Uapartment_variable_platform@wil@@@details@wil@@Vany@std@@@std@@V?$allocator@U?$pair@QEAU?$apartment_variable_base@$0A@Uapartment_variable_platform@wil@@@details@wil@@Vany@std@@@std@@@2@@std@@QEAA@XZ"]}
+{"@id":"??1bad_alloc@std@@UEAA@XZ","symbol_ids":["??1bad_alloc@std@@UEAA@XZ","??1bad_any_cast@std@@UEAA@XZ","??1bad_array_new_length@std@@UEAA@XZ","??1invalid_argument@std@@UEAA@XZ"]}
 {"@id":"?EnsureSRConfig@@YAXXZ","symbol_ids":["?EnsureSRConfig@@YAXXZ"]}
 {"@id":"?EnsureSubscribedToFeatureConfigurationChangesImpl@EnabledStateManager@details@wil@@AEAAIXZ","symbol_ids":["?EnsureSubscribedToFeatureConfigurationChangesImpl@EnabledStateManager@details@wil@@AEAAIXZ"]}
 {"@id":"?Init@OcclusionModuleData@@QEAAXXZ","symbol_ids":["?Init@OcclusionModuleData@@QEAAXXZ"]}
@@ -7,3 +8,4 @@
 {"@id":"AslpFileLargeMapCreate","symbol_ids":["AslpFileLargeMapCreate"]}
 {"@id":"SdbpCloseLocalDatabaseEx","symbol_ids":["SdbpCloseLocalDatabaseEx"]}
 {"@id":"`CDXGISwapChain::SetSourceSize'::`2'::SAPIETWHelper::~SAPIETWHelper","symbol_ids":["`CDXGISwapChain::SetSourceSize'::`2'::SAPIETWHelper::~SAPIETWHelper"]}
+{"@id":"`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$4","symbol_ids":["`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$4"]}

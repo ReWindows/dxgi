@@ -17,3 +17,4 @@
 {"@id":"`CDXGIFactory::FinalConstruct'::`1'::catch$6","symbol_ids":["`CDXGIFactory::FinalConstruct'::`1'::catch$6"]}
 {"@id":"`CLazyModule::DCompositionInfo::DCompositionInfo'::`1'::dtor$3","symbol_ids":["`CLazyModule::DCompositionInfo::DCompositionInfo'::`1'::dtor$3"]}
 {"@id":"`My_EnumDisplaySettingsExA'::`1'::dtor$1","symbol_ids":["`My_EnumDisplaySettingsExA'::`1'::dtor$1","`My_EnumDisplaySettingsExW'::`1'::dtor$1"]}
+{"@id":"`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$1","symbol_ids":["`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$1"]}

@@ -6,7 +6,7 @@
 {"@id":"??1?$CAtlDllModuleT@VCModule@@@ATL@@UEAA@XZ","symbol_ids":["??1?$CAtlDllModuleT@VCModule@@@ATL@@UEAA@XZ"]}
 {"@id":"??1?$unique_refcntptr@UID3D11Buffer@@$0A@@@QEAA@XZ","symbol_ids":["??1?$unique_refcntptr@UID3D11Buffer@@$0A@@@QEAA@XZ","??1?$unique_refcntptr@UID3D11InputLayout@@$0A@@@QEAA@XZ","??1?$unique_refcntptr@UID3D11PixelShader@@$0A@@@QEAA@XZ","??1?$unique_refcntptr@UID3D11Query@@$0A@@@QEAA@XZ","??1?$unique_refcntptr@UID3D11RenderTargetView@@$0A@@@QEAA@XZ","??1?$unique_refcntptr@UID3D11SamplerState@@$0A@@@QEAA@XZ","??1?$unique_refcntptr@UID3D11ShaderResourceView@@$0A@@@QEAA@XZ","??1?$unique_refcntptr@UID3D11Texture2D@@$0A@@@QEAA@XZ","??1?$unique_refcntptr@UID3D11Texture3D@@$0A@@@QEAA@XZ","??1?$unique_refcntptr@UID3D11VertexShader@@$0A@@@QEAA@XZ","??1?$unique_refcntptr@UID3DDeviceContextState@@$0A@@@QEAA@XZ"]}
 {"@id":"??1hresult_error@winrt@@QEAA@XZ","symbol_ids":["??1hresult_error@winrt@@QEAA@XZ"]}
-{"@id":"??4?$com_ptr@UIRestrictedErrorInfo@impl@winrt@@@winrt@@QEAAAEAU01@$$QEAU01@@Z","symbol_ids":["??4?$com_ptr@UIRestrictedErrorInfo@impl@winrt@@@winrt@@QEAAAEAU01@$$QEAU01@@Z","??4DisplayMuxAppPreference@Internal@Display@Devices@Windows@winrt@@QEAAAEAU012345@$$QEAU012345@@Z"]}
+{"@id":"??4?$com_ptr@UIRestrictedErrorInfo@impl@winrt@@@winrt@@QEAAAEAU01@$$QEAU01@@Z","symbol_ids":["??4?$com_ptr@UIRestrictedErrorInfo@impl@winrt@@@winrt@@QEAAAEAU01@$$QEAU01@@Z","??4IUnknown@Foundation@Windows@winrt@@QEAAAEAU0123@$$QEAU0123@@Z"]}
 {"@id":"?Acquire@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@SAJPEBDPEAPEAV123@@Z","symbol_ids":["?Acquire@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@SAJPEBDPEAPEAV123@@Z"]}
 {"@id":"?Copy0F78@CDetourDis@@IEAAPEAEPEBUCOPYENTRY@1@PEAE1@Z","symbol_ids":["?Copy0F78@CDetourDis@@IEAAPEAEPEBUCOPYENTRY@1@PEAE1@Z"]}
 {"@id":"?GetDisplayModeList@CDXGIOutput@@UEAAJW4DXGI_FORMAT@@IPEAIPEAUDXGI_MODE_DESC@@@Z","symbol_ids":["?GetDisplayModeList@CDXGIOutput@@UEAAJW4DXGI_FORMAT@@IPEAIPEAUDXGI_MODE_DESC@@@Z"]}
@@ -20,7 +20,6 @@
 {"@id":"SdbpCheckMatchingTextEntry","symbol_ids":["SdbpCheckMatchingTextEntry"]}
 {"@id":"__imp_load_EqualRgn","symbol_ids":["__imp_load_EqualRgn"]}
 {"@id":"__imp_load_QueryServiceStatus","symbol_ids":["__imp_load_QueryServiceStatus"]}
-{"@id":"`<lambda_c4e744bf58a35be5cf99c2ac25b6b249>::operator()'::`1'::dtor$7","symbol_ids":["`<lambda_c4e744bf58a35be5cf99c2ac25b6b249>::operator()'::`1'::dtor$7"]}
 {"@id":"`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::dtor$1","symbol_ids":["`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::dtor$1","`CDXGISwapChain::ScenarioResizeTarget'::`1'::dtor$0"]}
 {"@id":"`CHDRConverter::InitializeInternal'::`1'::catch$11","symbol_ids":["`CHDRConverter::InitializeInternal'::`1'::catch$11"]}
 {"@id":"`SREffectRenderPassDx12::CDSRProvider::CacheExtensionDllPath'::`1'::catch$3","symbol_ids":["`SREffectRenderPassDx12::CDSRProvider::CacheExtensionDllPath'::`1'::catch$3"]}

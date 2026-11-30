@@ -19,3 +19,4 @@
 {"@id":"`CModule::InsertFactory'::`1'::dtor$0","symbol_ids":["`CModule::InsertFactory'::`1'::dtor$0"]}
 {"@id":"`HasAnyHdrOutputPaths'::`1'::dtor$0","symbol_ids":["`HasAnyHdrOutputPaths'::`1'::dtor$0"]}
 {"@id":"`dynamic atexit destructor for 'ProxyWindowClass''","symbol_ids":["`dynamic atexit destructor for 'ProxyWindowClass''"]}
+{"@id":"`std::vector<winrt::apartment_context,std::allocator<winrt::apartment_context> >::_Emplace_reallocate<winrt::apartment_context const &>'::`1'::catch$2","symbol_ids":["`std::vector<winrt::apartment_context,std::allocator<winrt::apartment_context> >::_Emplace_reallocate<winrt::apartment_context const &>'::`1'::catch$2"]}

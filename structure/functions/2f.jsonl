@@ -1,4 +1,5 @@
 {"@id":"<lambda_42547ba947c2675bd18c9d9b6f25f959>::operator()","symbol_ids":["<lambda_42547ba947c2675bd18c9d9b6f25f959>::operator()"]}
+{"@id":"<lambda_51374124ddefb15ca8944c73701f94e5>::<lambda_invoker_cdecl><void *>","symbol_ids":["<lambda_51374124ddefb15ca8944c73701f94e5>::<lambda_invoker_cdecl><void *>"]}
 {"@id":"??0exception@std@@QEAA@AEBV01@@Z","symbol_ids":["??0exception@std@@QEAA@AEBV01@@Z"]}
 {"@id":"?AddRef@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WIA@EAAKXZ","symbol_ids":["?AddRef@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WIA@EAAKXZ"]}
 {"@id":"?GetFrameStatisticsImpl@CDXGIOutput@@QEAAJPEAUDXGI_FRAME_STATISTICS@@@Z","symbol_ids":["?GetFrameStatisticsImpl@CDXGIOutput@@QEAAJPEAUDXGI_FRAME_STATISTICS@@@Z"]}

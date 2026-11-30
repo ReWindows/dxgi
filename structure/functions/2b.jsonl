@@ -6,5 +6,7 @@
 {"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@WMI@EAAKXZ","symbol_ids":["?Release@?$CComObject@VCDXGIFactory@@@ATL@@WMI@EAAKXZ"]}
 {"@id":"?WaitForVBlank@CDXGIOutput@@UEAAJXZ","symbol_ids":["?WaitForVBlank@CDXGIOutput@@UEAAJXZ"]}
 {"@id":"?WorkerThread@?$ThreadAffinitizedWorkerThread@W4MUTEX_COMMANDS@@@@KAKPEAX@Z","symbol_ids":["?WorkerThread@?$ThreadAffinitizedWorkerThread@W4MUTEX_COMMANDS@@@@KAKPEAX@Z","?WorkerThread@?$ThreadAffinitizedWorkerThread@W4ProxyWindowCommands@@@@KAKPEAX@Z"]}
+{"@id":"?deallocate@?$allocator@Uapartment_context@winrt@@@std@@QEAAXQEAUapartment_context@winrt@@_K@Z","symbol_ids":["?deallocate@?$allocator@Uapartment_context@winrt@@@std@@QEAAXQEAUapartment_context@winrt@@_K@Z"]}
+{"@id":"?what@bad_any_cast@std@@UEBAPEBDXZ","symbol_ids":["?what@bad_any_cast@std@@UEBAPEBDXZ"]}
 {"@id":"?wil_details_GetKernelBaseProcAddress@@YAP6A_JXZPEBD@Z","symbol_ids":["?wil_details_GetKernelBaseProcAddress@@YAP6A_JXZPEBD@Z"]}
 {"@id":"`CSREffectDx12::InitializeSREngine'::`1'::dtor$0","symbol_ids":["`CSREffectDx12::InitializeSREngine'::`1'::dtor$0"]}

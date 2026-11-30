@@ -12,4 +12,5 @@
 {"@id":"?SetVideoMemoryReservation@CDXGIAdapter@@UEAAJIW4DXGI_MEMORY_SEGMENT_GROUP@@_K@Z","symbol_ids":["?SetVideoMemoryReservation@CDXGIAdapter@@UEAAJIW4DXGI_MEMORY_SEGMENT_GROUP@@_K@Z"]}
 {"@id":"?__ArrayUnwind@@YAXPEAX_K1P6AX0@Z@Z","symbol_ids":["?__ArrayUnwind@@YAXPEAX_K1P6AX0@Z@Z"]}
 {"@id":"`CD3D12Device::GetCaps'::`1'::catch$6","symbol_ids":["`CD3D12Device::GetCaps'::`1'::catch$6"]}
+{"@id":"`wil::details::apartment_variable_base<0,wil::apartment_variable_platform>::apartment_variable_storage::apartment_variable_storage'::`1'::dtor$0","symbol_ids":["`wil::details::apartment_variable_base<0,wil::apartment_variable_platform>::apartment_variable_storage::apartment_variable_storage'::`1'::dtor$0"]}
 {"@id":"`wil::details_abi::RecordWnfUsageIndex'::`1'::dtor$0","symbol_ids":["`wil::details_abi::RecordWnfUsageIndex'::`1'::dtor$0"]}

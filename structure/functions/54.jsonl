@@ -9,6 +9,5 @@
 {"@id":"AslEnvExpandStrings","symbol_ids":["AslEnvExpandStrings"]}
 {"@id":"__imp_load_IntersectRect","symbol_ids":["__imp_load_IntersectRect"]}
 {"@id":"__imp_load_SetWindowPos","symbol_ids":["__imp_load_SetWindowPos"]}
-{"@id":"`<lambda_c4e744bf58a35be5cf99c2ac25b6b249>::operator()'::`1'::dtor$0","symbol_ids":["`<lambda_c4e744bf58a35be5cf99c2ac25b6b249>::operator()'::`1'::dtor$0"]}
 {"@id":"``eh vector constructor iterator''::`1'::fin$0","symbol_ids":["``eh vector constructor iterator''::`1'::fin$0"]}
 {"@id":"wistd::__function::__func<<lambda_48a931fcc893f118b9e5b9b355fe0f6a>,void __cdecl(void)>::__clone","symbol_ids":["wistd::__function::__func<<lambda_48a931fcc893f118b9e5b9b355fe0f6a>,void __cdecl(void)>::__clone","wistd::__function::__func<<lambda_48a931fcc893f118b9e5b9b355fe0f6a>,void __cdecl(void)>::__move","wistd::__function::__func<<lambda_67ce6895419849e590f732c0a7bf86e7>,void __cdecl(void)>::__clone","wistd::__function::__func<<lambda_67ce6895419849e590f732c0a7bf86e7>,void __cdecl(void)>::__move"]}

@@ -10,6 +10,7 @@
 {"@id":"?GetAppCompatString@@YAHPEA_KPEAD_N@Z","symbol_ids":["?GetAppCompatString@@YAHPEA_KPEAD_N@Z"]}
 {"@id":"?IsPassthrough@CSREffectDx12@@UEBA_NXZ","symbol_ids":["?IsPassthrough@CSREffectDx12@@UEBA_NXZ"]}
 {"@id":"?IsWindowedInternal@CDXGISwapChain@@QEBA_NXZ","symbol_ids":["?IsWindowedInternal@CDXGISwapChain@@QEBA_NXZ"]}
+{"@id":"?RecognizeCaughtExceptionFromCallback@details@wil@@YAJPEAG_K@Z","symbol_ids":["?RecognizeCaughtExceptionFromCallback@details@wil@@YAJPEAG_K@Z"]}
 {"@id":"?StringCchCatW@@YAJPEAG_KPEBG@Z","symbol_ids":["?StringCchCatW@@YAJPEAG_KPEBG@Z"]}
 {"@id":"?UpdatePrintScreenHandling@CDXGISwapChain@@IEAAXXZ","symbol_ids":["?UpdatePrintScreenHandling@CDXGISwapChain@@IEAAXXZ"]}
 {"@id":"?Write@UsageIndexProperty@details_abi@wil@@QEBA_NAEAPEAEPEAE@Z","symbol_ids":["?Write@UsageIndexProperty@details_abi@wil@@QEBA_NAEAPEAEPEAE@Z"]}

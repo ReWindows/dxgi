@@ -3,6 +3,7 @@
 {"@id":"??1?$unique_usecntptr@UIDXGIFenceInternal@@@@QEAA@XZ","symbol_ids":["??1?$unique_usecntptr@UIDXGIFenceInternal@@@@QEAA@XZ"]}
 {"@id":"??1?$vector@UDISPLAYCONFIG_PATH_INFO@@V?$allocator@UDISPLAYCONFIG_PATH_INFO@@@std@@@std@@QEAA@XZ","symbol_ids":["??1?$vector@UDISPLAYCONFIG_PATH_INFO@@V?$allocator@UDISPLAYCONFIG_PATH_INFO@@@std@@@std@@QEAA@XZ"]}
 {"@id":"??1CDXGIMutexInSeparateThread@@QEAA@XZ","symbol_ids":["??1CDXGIMutexInSeparateThread@@QEAA@XZ"]}
+{"@id":"??1agile_ref_fallback@impl@winrt@@QEAA@XZ","symbol_ids":["??1agile_ref_fallback@impl@winrt@@QEAA@XZ"]}
 {"@id":"?ClearDetour@CModule@@QEAAJW4DXGI_DETOUR_CALL_ID@@@Z","symbol_ids":["?ClearDetour@CModule@@QEAAJW4DXGI_DETOUR_CALL_ID@@@Z"]}
 {"@id":"?CreateSwapChainForHwnd@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAUHWND__@@PEBUDXGI_SWAP_CHAIN_DESC1@@PEBUDXGI_SWAP_CHAIN_FULLSCREEN_DESC@@PEAUIDXGIOutput@@PEAPEAUIDXGISwapChain1@@@Z","symbol_ids":["?CreateSwapChainForHwnd@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAUHWND__@@PEBUDXGI_SWAP_CHAIN_DESC1@@PEBUDXGI_SWAP_CHAIN_FULLSCREEN_DESC@@PEAUIDXGIOutput@@PEAPEAUIDXGISwapChain1@@@Z"]}
 {"@id":"?DumpProducer@CDXGIFactory@@UEAAJXZ","symbol_ids":["?DumpProducer@CDXGIFactory@@UEAAJXZ"]}
@@ -13,6 +14,7 @@
 {"@id":"?Release@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WHI@EAAKXZ","symbol_ids":["?Release@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WHI@EAAKXZ"]}
 {"@id":"?ReleaseUseBuffer@CDXGISwapChain@@KAXPEAUIUnknown@@@Z","symbol_ids":["?ReleaseUseBuffer@CDXGISwapChain@@KAXPEAUIUnknown@@@Z"]}
 {"@id":"?Unregister@NotificationRegistry@@QEAAJK@Z","symbol_ids":["?Unregister@NotificationRegistry@@QEAAJK@Z"]}
+{"@id":"?_Alloc_sentinel_and_proxy@?$list@U?$pair@QEAU?$apartment_variable_base@$0A@Uapartment_variable_platform@wil@@@details@wil@@Vany@std@@@std@@V?$allocator@U?$pair@QEAU?$apartment_variable_base@$0A@Uapartment_variable_platform@wil@@@details@wil@@Vany@std@@@std@@@2@@std@@AEAAXXZ","symbol_ids":["?_Alloc_sentinel_and_proxy@?$list@U?$pair@QEAU?$apartment_variable_base@$0A@Uapartment_variable_platform@wil@@@details@wil@@Vany@std@@@std@@V?$allocator@U?$pair@QEAU?$apartment_variable_base@$0A@Uapartment_variable_platform@wil@@@details@wil@@Vany@std@@@std@@@2@@std@@AEAAXXZ"]}
 {"@id":"?_InternalQueryInterface@CDXGISwapChainApplicationClass@@QEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?_InternalQueryInterface@CDXGISwapChainApplicationClass@@QEAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"SdbpCheckBackupApplicationAttributes","symbol_ids":["SdbpCheckBackupApplicationAttributes"]}
 {"@id":"_o__wcsnicmp","symbol_ids":["_o__wcsnicmp","_wcsnicmp"]}

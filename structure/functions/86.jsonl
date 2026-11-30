@@ -14,3 +14,4 @@
 {"@id":"?__private_GetVariant@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_WindowedSwapEffectUpgrade@@@details@wil@@QEAA?AW4Variant_DXGI_WindowedSwapEffectUpgrade@@W4VariantReportingKind@3@_N@Z","symbol_ids":["?__private_GetVariant@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_WindowedSwapEffectUpgrade@@@details@wil@@QEAA?AW4Variant_DXGI_WindowedSwapEffectUpgrade@@W4VariantReportingKind@3@_N@Z"]}
 {"@id":"LoadLibraryW","symbol_ids":["LoadLibraryW","WINRT_IMPL_LoadLibraryW"]}
 {"@id":"`CLazyModule::DCompositionInfo::DCompositionInfo'::`1'::dtor$2","symbol_ids":["`CLazyModule::DCompositionInfo::DCompositionInfo'::`1'::dtor$2"]}
+{"@id":"`wil::details::apartment_variable_base<0,wil::apartment_variable_platform>::apartment_variable_storage::apartment_variable_storage'::`1'::dtor$1","symbol_ids":["`wil::details::apartment_variable_base<0,wil::apartment_variable_platform>::apartment_variable_storage::apartment_variable_storage'::`1'::dtor$1"]}

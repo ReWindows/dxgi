@@ -14,6 +14,8 @@
 {"@id":"DXGIInitializeDevMode","symbol_ids":["DXGIInitializeDevMode"]}
 {"@id":"SdbGetPathCustomSdb","symbol_ids":["SdbGetPathCustomSdb"]}
 {"@id":"__C_specific_handler_noexcept","symbol_ids":["__C_specific_handler_noexcept"]}
+{"@id":"`<lambda_71f8be10b1b0bfd2fa206cffc032fc1c>::operator()'::`1'::catch$28","symbol_ids":["`<lambda_71f8be10b1b0bfd2fa206cffc032fc1c>::operator()'::`1'::catch$28"]}
 {"@id":"`CDXGIBaseAdapter::CDXGIBaseAdapter'::`1'::dtor$0","symbol_ids":["`CDXGIBaseAdapter::CDXGIBaseAdapter'::`1'::dtor$0"]}
 {"@id":"`CLazyModule::DCompositionInfo::DCompositionInfo'::`1'::dtor$9","symbol_ids":["`CLazyModule::DCompositionInfo::DCompositionInfo'::`1'::dtor$9"]}
 {"@id":"`CSourceBitsDIBSection::CSourceBitsDIBSection'::`1'::dtor$0","symbol_ids":["`CSourceBitsDIBSection::CSourceBitsDIBSection'::`1'::dtor$0"]}
+{"@id":"`wil::details::ResultFromCaughtException_CppWinRt'::`1'::catch$1","symbol_ids":["`wil::details::ResultFromCaughtException_CppWinRt'::`1'::catch$1"]}

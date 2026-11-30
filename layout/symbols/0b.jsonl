@@ -1,16 +1,20 @@
-{"/rva":489616,"/size":0,"/vaddr":6442940560,"@id":"??$StretchScanline@$0FH@$0FH@@@YAXPEAEII0II@Z"}
-{"/rva":763144,"/size":0,"/vaddr":6443214088,"@id":"??_7CLockOwner@@6B@"}
-{"/rva":806464,"/size":0,"/vaddr":6443257408,"@id":"??_C@_0BA@DGGOEOBA@Snapped?5Desktop@"}
-{"/rva":802600,"/size":0,"/vaddr":6443253544,"@id":"??_C@_0BH@KJGIKKIM@OsThunkDDISetGammaRamp@"}
-{"/rva":821760,"/size":0,"/vaddr":6443272704,"@id":"??_C@_0BO@BKONLPA@Failed?5to?5get?5the?5database?5id@"}
-{"/rva":61872,"/size":32,"/vaddr":6442512816,"@id":"?IsIndirectOutput@CDXGIOutput@@QEAA_NXZ"}
-{"/rva":956544,"/size":0,"/vaddr":6443407488,"@id":"?winrt_activation_handler@@3P6AHPEAXAEBUguid@winrt@@PEAPEAX@_EEA"}
-{"/rva":695300,"/size":120,"/vaddr":6443146244,"@id":"RtlStringCbCopyNW"}
-{"/rva":928496,"/size":0,"/vaddr":6443379440,"@id":"_CTA2?AVbad_alloc@std@@"}
-{"/rva":939796,"/size":0,"/vaddr":6443390740,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-util-l1-1-0"}
-{"/rva":955672,"/size":0,"/vaddr":6443406616,"@id":"__hmod__ext_ms_win_rtcore_gdi_rgn_l1_1_0_dll"}
-{"/rva":1007736,"/size":0,"/vaddr":6443458680,"@id":"__imp_CoCreateInstance"}
-{"/procedure_size":12,"/rva":723942,"/size":12,"/vaddr":6443174886,"@id":"`CDXGIOutput::GetOwnerDevice'::`1'::dtor$0"}
-{"/procedure_size":35,"/rva":370864,"/size":35,"/vaddr":6442821808,"@id":"`dynamic initializer for 's_ConstantBuffer''"}
-{"/procedure_size":56,"/rva":734709,"/size":56,"/vaddr":6443185653,"@id":"`std::vector<wistd::unique_ptr<void,wil::virtualalloc_deleter>,std::allocator<wistd::unique_ptr<void,wil::virtualalloc_deleter> > >::_Emplace_reallocate<wistd::unique_ptr<void,wil::virtualalloc_deleter> >'::`1'::catch$0"}
-{"/rva":447568,"/size":12,"/vaddr":6442898512,"@id":"memset"}
+{"/rva":493968,"/size":0,"/vaddr":6442944912,"@id":"??$StretchScanline@$0FH@$0FH@@@YAXPEAEII0II@Z"}
+{"/rva":555712,"/size":148,"/vaddr":6443006656,"@id":"??0DisplayMuxAppPreference@Internal@Display@Devices@Windows@winrt@@QEAA@AEBUguid@5@AEBUhstring@param@5@AEBW4DisplayMuxAppPreferenceKind@12345@AEBW4DisplayMuxAppPreferenceOptions@12345@AEBV?$duration@_JU?$ratio@$00$0JIJGIA@@std@@@chrono@std@@@Z"}
+{"/rva":792024,"/size":0,"/vaddr":6443242968,"@id":"??_7?$promise_base@Upromise_type@?$coroutine_traits@UIAsyncAction@Foundation@Windows@winrt@@PEAU?$apartment_variable_base@$0A@Uapartment_variable_platform@wil@@@details@wil@@@experimental@std@@UIAsyncAction@Foundation@Windows@winrt@@X@impl@winrt@@6B@"}
+{"/rva":792376,"/size":0,"/vaddr":6443243320,"@id":"??_7CLockOwner@@6B@"}
+{"/rva":836688,"/size":0,"/vaddr":6443287632,"@id":"??_C@_0BA@DGGOEOBA@Snapped?5Desktop@"}
+{"/rva":832232,"/size":0,"/vaddr":6443283176,"@id":"??_C@_0BH@KJGIKKIM@OsThunkDDISetGammaRamp@"}
+{"/rva":852000,"/size":0,"/vaddr":6443302944,"@id":"??_C@_0BO@BKONLPA@Failed?5to?5get?5the?5database?5id@"}
+{"/rva":61984,"/size":32,"/vaddr":6442512928,"@id":"?IsIndirectOutput@CDXGIOutput@@QEAA_NXZ"}
+{"/rva":537216,"/size":48,"/vaddr":6442988160,"@id":"?UnmarshalInterface@marshaler@?1??make_marshaler@impl@winrt@@YAHPEAUtype@?$abi@UIUnknown@Foundation@Windows@winrt@@X@34@PEAPEAX@Z@UEAAHPEAXAEBUguid@4@1@Z"}
+{"/rva":993808,"/size":0,"/vaddr":6443444752,"@id":"?winrt_activation_handler@@3P6AHPEAXAEBUguid@winrt@@PEAPEAX@_EEA"}
+{"/rva":720196,"/size":120,"/vaddr":6443171140,"@id":"RtlStringCbCopyNW"}
+{"/rva":962656,"/size":0,"/vaddr":6443413600,"@id":"_CTA2?AVbad_alloc@std@@"}
+{"/rva":974420,"/size":0,"/vaddr":6443425364,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-util-l1-1-0"}
+{"/rva":992792,"/size":0,"/vaddr":6443443736,"@id":"__hmod__ext_ms_win_rtcore_gdi_rgn_l1_1_0_dll"}
+{"/rva":1044568,"/size":0,"/vaddr":6443495512,"@id":"__imp_CoCreateInstance"}
+{"/procedure_size":12,"/rva":749350,"/size":12,"/vaddr":6443200294,"@id":"`CDXGIOutput::GetOwnerDevice'::`1'::dtor$0"}
+{"/procedure_size":35,"/rva":369056,"/size":35,"/vaddr":6442820000,"@id":"`dynamic initializer for 's_ConstantBuffer''"}
+{"/procedure_size":56,"/rva":763650,"/size":56,"/vaddr":6443214594,"@id":"`std::vector<wistd::unique_ptr<void,wil::virtualalloc_deleter>,std::allocator<wistd::unique_ptr<void,wil::virtualalloc_deleter> > >::_Emplace_reallocate<wistd::unique_ptr<void,wil::virtualalloc_deleter> >'::`1'::catch$0"}
+{"/procedure_size":44,"/rva":758252,"/size":44,"/vaddr":6443209196,"@id":"`winrt::impl::produce<std::experimental::coroutine_traits<winrt::Windows::Foundation::IAsyncAction,wil::details::apartment_variable_base<0,wil::apartment_variable_platform> *>::promise_type,winrt::Windows::Foundation::IAsyncInfo>::Cancel'::`1'::catch$0"}
+{"/rva":447920,"/size":12,"/vaddr":6442898864,"@id":"memset"}
