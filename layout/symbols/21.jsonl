@@ -1,4 +1,4 @@
-{"/rva":160336,"/size":340,"/vaddr":6442611280,"@id":"??$QueryDirectXDatabaseTyped@W4GENERAL_DRIVER_PREFERENCE@@$0?IAAAAAAA@@@YAJPEAVSdbHelper@@W4DX_DATABASE_QUERY_TYPE@@PEBGP6AXJPEBD3H@Z_N55AEAW4GENERAL_DRIVER_PREFERENCE@@@Z"}
+{"/rva":160468,"/size":340,"/vaddr":6442611412,"@id":"??$QueryDirectXDatabaseTyped@W4GENERAL_DRIVER_PREFERENCE@@$0?IAAAAAAA@@@YAJPEAVSdbHelper@@W4DX_DATABASE_QUERY_TYPE@@PEBGP6AXJPEBD3H@Z_N55AEAW4GENERAL_DRIVER_PREFERENCE@@@Z"}
 {"/rva":12112,"/size":0,"/vaddr":6442463056,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAHAAAO@@@V?$Valid@$0IIHKAAAB@@@VNoOp@@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@@@VDXGIContractHrBase@@@@QEAAJXZ"}
 {"/rva":662400,"/size":0,"/vaddr":6443113344,"@id":"??_C@_0BD@LIAIMLDI@D3DKMTCloseAdapter@"}
 {"/rva":665304,"/size":0,"/vaddr":6443116248,"@id":"??_C@_0N@IFLPBIOP@message?5size@"}
@@ -10,8 +10,8 @@
 {"/rva":649496,"/size":0,"/vaddr":6443100440,"@id":"__imp_CloseHandle"}
 {"/rva":884792,"/size":0,"/vaddr":6443335736,"@id":"__imp_CoTaskMemFree"}
 {"/rva":650496,"/size":0,"/vaddr":6443101440,"@id":"__imp_GetSidSubAuthority"}
-{"/procedure_size":40,"/rva":347395,"/size":40,"/vaddr":6442798339,"@id":"`CDXGIOutput::GetDisplaySurfaceDataForDIB'::`1'::catch$8"}
-{"/procedure_size":12,"/rva":369278,"/size":12,"/vaddr":6442820222,"@id":"`CLazyModule::DCompositionInfo::SetSwapChain'::`1'::dtor$2"}
-{"/procedure_size":16,"/rva":186416,"/size":16,"/vaddr":6442637360,"@id":"`dynamic atexit destructor for 'g_Telemetry''"}
-{"/procedure_size":32,"/rva":179103,"/size":32,"/vaddr":6442630047,"@id":"`std::_Tree_alloc<0,std::_Tree_base_types<std::pair<_LUID const ,int>,std::allocator<std::pair<_LUID const ,int> > > >::_Buyheadnode'::`1'::catch$0"}
+{"/procedure_size":40,"/rva":347523,"/size":40,"/vaddr":6442798467,"@id":"`CDXGIOutput::GetDisplaySurfaceDataForDIB'::`1'::catch$8"}
+{"/procedure_size":12,"/rva":369470,"/size":12,"/vaddr":6442820414,"@id":"`CLazyModule::DCompositionInfo::SetSwapChain'::`1'::dtor$2"}
+{"/procedure_size":16,"/rva":186544,"/size":16,"/vaddr":6442637488,"@id":"`dynamic atexit destructor for 'g_Telemetry''"}
+{"/procedure_size":32,"/rva":179231,"/size":32,"/vaddr":6442630175,"@id":"`std::_Tree_alloc<0,std::_Tree_base_types<std::pair<_LUID const ,int>,std::allocator<std::pair<_LUID const ,int> > > >::_Buyheadnode'::`1'::catch$0"}
 {"/rva":649384,"/size":0,"/vaddr":6443100328,"@id":"api-ms-win-core-errorhandling-l1-1-0_NULL_THUNK_DATA"}

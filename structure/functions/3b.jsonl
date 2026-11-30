@@ -4,6 +4,7 @@
 {"@id":"?InitializeSwapChainWindowState@CDXGISwapChain@@QEAAXXZ","symbol_ids":["?InitializeSwapChainWindowState@CDXGISwapChain@@QEAAXXZ","CDXGISwapChain::InitializeSwapChainWindowState"]}
 {"@id":"?ReleaseAndAcquireBuffer@CDXGIIndirectSwapChain@@UEAAJIPEAXPEAIPEAPEAUIDXGIResource@@@Z","symbol_ids":["?ReleaseAndAcquireBuffer@CDXGIIndirectSwapChain@@UEAAJIPEAXPEAIPEAPEAUIDXGIResource@@@Z"]}
 {"@id":"?RemoveDevice@CD3D12Device@@UEAAXJ@Z","symbol_ids":["?RemoveDevice@CD3D12Device@@UEAAXJ@Z"]}
+{"@id":"?SafeDecrementReference@CComMultiThreadModelNoCS@ATL@@SAKPEAJ@Z","symbol_ids":["?SafeDecrementReference@CComMultiThreadModelNoCS@ATL@@SAKPEAJ@Z","?SafeUnknownDecrementReference@Details@WRL@Microsoft@@YAKAECJ@Z"]}
 {"@id":"?SetupIndirectSwapChain@CDXGISwapChain@@AEAAJHPEAVCDXGIOutput@@PEA_N@Z","symbol_ids":["?SetupIndirectSwapChain@CDXGISwapChain@@AEAAJHPEAVCDXGIOutput@@PEA_N@Z"]}
 {"@id":"McTemplateU0ppD4_EtwEventWriteTransfer","symbol_ids":["McTemplateU0ppD4_EtwEventWriteTransfer"]}
 {"@id":"__imp_load_CreateWindowExA","symbol_ids":["__imp_load_CreateWindowExA"]}

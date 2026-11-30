@@ -2,6 +2,7 @@
 {"@id":"??1NotificationRegistry@@QEAA@XZ","symbol_ids":["??1NotificationRegistry@@QEAA@XZ","??1OcclusionFactoryData@@QEAA@XZ","??1StereoFactoryData@@QEAA@XZ"]}
 {"@id":"?FlipHybridPrimary@CDXGISwapChain@@AEAAJPEAUIDXGIResource@@IIPEAU_D3DKMT_PRESENT@@@Z","symbol_ids":["?FlipHybridPrimary@CDXGISwapChain@@AEAAJPEAUIDXGIResource@@IIPEAU_D3DKMT_PRESENT@@@Z"]}
 {"@id":"?ReCreateSwapchainBufferForProtection@CDXGISwapChain@@IEAAJPEAUIDXGIResource@@@Z","symbol_ids":["?ReCreateSwapchainBufferForProtection@CDXGISwapChain@@IEAAJPEAUIDXGIResource@@@Z"]}
+{"@id":"?SafeUnknownIncrementReference@Details@WRL@Microsoft@@YAKAECJ@Z","symbol_ids":["?SafeUnknownIncrementReference@Details@WRL@Microsoft@@YAKAECJ@Z"]}
 {"@id":"?_Delegate@CComObjectRootBase@ATL@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z","symbol_ids":["?_Delegate@CComObjectRootBase@ATL@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z"]}
 {"@id":"?wil_details_RtlRegisterFeatureConfigurationChangeNotification@@YAJP6AXPEAX@Z0PEA_KPEAPEAX@Z","symbol_ids":["?wil_details_RtlRegisterFeatureConfigurationChangeNotification@@YAJP6AXPEAX@Z0PEA_KPEAPEAX@Z"]}
 {"@id":"AslpFileHasSecuromWrapper","symbol_ids":["AslpFileHasSecuromWrapper"]}

@@ -1,20 +1,20 @@
-{"/rva":328612,"/size":108,"/vaddr":6442779556,"@id":"??1CETWEvent_IDXGIOutput_GetDisplaySurfaceData@@QEAA@XZ"}
-{"/rva":277840,"/size":60,"/vaddr":6442728784,"@id":"??1ResultException@wil@@UEAA@XZ"}
-{"/rva":729504,"/size":0,"/vaddr":6443180448,"@id":"??_C@_0BL@OFGAADAD@Flags?3?$CFd?$DL?5DatabasePath?3?$CFws@"}
+{"/rva":328740,"/size":108,"/vaddr":6442779684,"@id":"??1CETWEvent_IDXGIOutput_GetDisplaySurfaceData@@QEAA@XZ"}
+{"/rva":277968,"/size":60,"/vaddr":6442728912,"@id":"??1ResultException@wil@@UEAA@XZ"}
+{"/rva":729488,"/size":0,"/vaddr":6443180432,"@id":"??_C@_0BL@OFGAADAD@Flags?3?$CFd?$DL?5DatabasePath?3?$CFws@"}
 {"/rva":658000,"/size":0,"/vaddr":6443108944,"@id":"??_C@_0BP@MPEHDPCO@D3DKMTGetMultisampleMethodList@"}
-{"/rva":411492,"/size":348,"/vaddr":6442862436,"@id":"?BltRegion@CDXGISwapChain@@QEAAXPEAUIDXGIResource@@0PEBUSUBRESOURCE_BLT_MAP@@PEAUHRGN__@@PEBUtagPOINT@@@Z"}
+{"/rva":411684,"/size":348,"/vaddr":6442862628,"@id":"?BltRegion@CDXGISwapChain@@QEAAXPEAUIDXGIResource@@0PEBUSUBRESOURCE_BLT_MAP@@PEAUHRGN__@@PEBUtagPOINT@@@Z"}
 {"/rva":44352,"/size":32,"/vaddr":6442495296,"@id":"?GetMultiplaneOverlayCaps@CDXGISwapChainDWMLegacy@@UEAAJPEAUDXGI_MULTIPLANE_OVERLAY_CAPS@@@Z"}
-{"/rva":480144,"/size":128,"/vaddr":6442931088,"@id":"?LogMultiSwapChainPresentEvent@CDXGITelemetryHelper@@QEAAXXZ"}
-{"/rva":164880,"/size":16,"/vaddr":6442615824,"@id":"?QueryInterface@?$CComObject@VCDXGIFactory@@@ATL@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":165328,"/size":16,"/vaddr":6442616272,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WHI@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":436624,"/size":174,"/vaddr":6442887568,"@id":"?ReleaseRedirectionSurface@CDXGISwapChain@@IEAAXXZ"}
-{"/rva":499724,"/size":164,"/vaddr":6442950668,"@id":"?ReturnCreatedFence@CD3D12Device@@AEAAJJPEAUID3D12Fence@@_NAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":480336,"/size":128,"/vaddr":6442931280,"@id":"?LogMultiSwapChainPresentEvent@CDXGITelemetryHelper@@QEAAXXZ"}
+{"/rva":165008,"/size":16,"/vaddr":6442615952,"@id":"?QueryInterface@?$CComObject@VCDXGIFactory@@@ATL@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":165456,"/size":16,"/vaddr":6442616400,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WHI@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":436816,"/size":174,"/vaddr":6442887760,"@id":"?ReleaseRedirectionSurface@CDXGISwapChain@@IEAAXXZ"}
+{"/rva":499916,"/size":164,"/vaddr":6442950860,"@id":"?ReturnCreatedFence@CD3D12Device@@AEAAJJPEAUID3D12Fence@@_NAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":36940,"/size":0,"/vaddr":6442487884,"@id":"?clear@?$list@UNotificationRecord@NotificationRegistry@@V?$allocator@UNotificationRecord@NotificationRegistry@@@std@@@std@@QEAAXXZ"}
 {"/rva":835168,"/size":0,"/vaddr":6443286112,"@id":"?s_pfnRtlDllShutdownInProgress@?1??RtlDllShutdownInProgress@details@wil@@YAEXZ@4P6AEXZEA"}
 {"/procedure_size":39,"/rva":7552,"/size":39,"/vaddr":6442458496,"@id":"ConvertComputePreemptionEnum"}
 {"/rva":706928,"/size":0,"/vaddr":6443157872,"@id":"IDXGISwapChainPartner_SetTargetRect_Stop"}
 {"/rva":649936,"/size":0,"/vaddr":6443100880,"@id":"__imp_RegGetValueW"}
 {"/rva":668000,"/size":0,"/vaddr":6443118944,"@id":"__sz_ext_ms_win_ntuser_window_l1_1_0_dll"}
-{"/procedure_size":12,"/rva":370858,"/size":12,"/vaddr":6442821802,"@id":"`CLazyModule::DCompositionInfo::UpdateComposition'::`1'::dtor$2"}
-{"/procedure_size":16,"/rva":328002,"/size":16,"/vaddr":6442778946,"@id":"`CSourceBitsExistingDXGISurface::CSourceBitsExistingDXGISurface'::`1'::dtor$2"}
-{"/procedure_size":12,"/rva":181526,"/size":12,"/vaddr":6442632470,"@id":"`std::_Insertion_sort1<SAdapterDesc *,SAdapterDesc>'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":371050,"/size":12,"/vaddr":6442821994,"@id":"`CLazyModule::DCompositionInfo::UpdateComposition'::`1'::dtor$2"}
+{"/procedure_size":16,"/rva":328130,"/size":16,"/vaddr":6442779074,"@id":"`CSourceBitsExistingDXGISurface::CSourceBitsExistingDXGISurface'::`1'::dtor$2"}
+{"/procedure_size":12,"/rva":181654,"/size":12,"/vaddr":6442632598,"@id":"`std::_Insertion_sort1<SAdapterDesc *,SAdapterDesc>'::`1'::dtor$0"}

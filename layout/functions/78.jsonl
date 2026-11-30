@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":474376,"/size":284,"@id":"??$Write@U?$_tlgWrapperByVal@$03@@U?$_tlgWrapperByVal@$00@@U1@U1@U1@U_tlgWrapperPtrSize@@U3@U3@U3@U3@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EtwEventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$03@@AEBU?$_tlgWrapperByVal@$00@@333AEBU_tlgWrapperPtrSize@@5555@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":474568,"/size":284,"@id":"??$Write@U?$_tlgWrapperByVal@$03@@U?$_tlgWrapperByVal@$00@@U1@U1@U1@U_tlgWrapperPtrSize@@U3@U3@U3@U3@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EtwEventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$03@@AEBU?$_tlgWrapperByVal@$00@@333AEBU_tlgWrapperPtrSize@@5555@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":121624,"/size":124,"@id":"??0CDestructionNotifier@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":277952,"/size":48,"@id":"??_E?$__base@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":329808,"/size":128,"@id":"??_ECSourceBitsDIBSection@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":278080,"/size":48,"@id":"??_E?$__base@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":329936,"/size":128,"@id":"??_ECSourceBitsDIBSection@@UEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":126672,"/size":16,"@id":"?AddRef@?$CDXGIIUnknownNotifier@VCDXGISwapChain@@VCDXGIFactory@@@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":565600,"/size":144,"@id":"RtlDownlevelGetNtSystemRoot"}
-{"/cfg_edges":[],"/instructions":[],"/rva":568896,"/size":164,"@id":"SdbGetDatabaseGUID"}
-{"/cfg_edges":[],"/instructions":[],"/rva":611972,"/size":92,"@id":"SdbpInsertSDBLookupEntry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":151764,"/size":218,"@id":"__security_init_cookie"}
+{"/cfg_edges":[],"/instructions":[],"/rva":565792,"/size":144,"@id":"RtlDownlevelGetNtSystemRoot"}
+{"/cfg_edges":[],"/instructions":[],"/rva":569088,"/size":164,"@id":"SdbGetDatabaseGUID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":612164,"/size":92,"@id":"SdbpInsertSDBLookupEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":151796,"/size":218,"@id":"__security_init_cookie"}
