@@ -1,9 +1,14 @@
-{"@id":"??$_Resize_reallocate@U_Value_init_tag@std@@@?$vector@EV?$allocator@E@std@@@std@@AEAAX_KAEBU_Value_init_tag@1@@Z","symbol_ids":["??$_Resize_reallocate@U_Value_init_tag@std@@@?$vector@EV?$allocator@E@std@@@std@@AEAAX_KAEBU_Value_init_tag@1@@Z"]}
-{"@id":"??1any@std@@QEAA@XZ","symbol_ids":["??1any@std@@QEAA@XZ"]}
-{"@id":"??1hresult_access_denied@winrt@@QEAA@XZ","symbol_ids":["??1hresult_access_denied@winrt@@QEAA@XZ","??1hresult_canceled@winrt@@QEAA@XZ","??1hresult_changed_state@winrt@@QEAA@XZ","??1hresult_class_not_available@winrt@@QEAA@XZ","??1hresult_class_not_registered@winrt@@QEAA@XZ","??1hresult_illegal_delegate_assignment@winrt@@QEAA@XZ","??1hresult_illegal_method_call@winrt@@QEAA@XZ","??1hresult_illegal_state_change@winrt@@QEAA@XZ","??1hresult_invalid_argument@winrt@@QEAA@XZ","??1hresult_no_interface@winrt@@QEAA@XZ","??1hresult_not_implemented@winrt@@QEAA@XZ","??1hresult_out_of_bounds@winrt@@QEAA@XZ","??1hresult_wrong_thread@winrt@@QEAA@XZ"]}
-{"@id":"??_E?$TComObject@VCD3D12Device@@@@UEAAPEAXI@Z","symbol_ids":["??_E?$TComObject@VCD3D12Device@@@@UEAAPEAXI@Z","??_G?$TComObject@VCD3D12Device@@@@UEAAPEAXI@Z"]}
-{"@id":"?RegDWORD@@YA_NPEAUHKEY__@@PEBDPEAK@Z","symbol_ids":["?RegDWORD@@YA_NPEAUHKEY__@@PEBDPEAK@Z"]}
-{"@id":"AslRegistryOpenKey_UStr","symbol_ids":["AslRegistryOpenKey_UStr"]}
-{"@id":"ScopeExit<<lambda_79ce777087515479c6e1a642acdc8fa0> >::~ScopeExit<<lambda_79ce777087515479c6e1a642acdc8fa0> >","symbol_ids":["ScopeExit<<lambda_79ce777087515479c6e1a642acdc8fa0> >::~ScopeExit<<lambda_79ce777087515479c6e1a642acdc8fa0> >"]}
-{"@id":"`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::dtor$8","symbol_ids":["`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::dtor$8"]}
-{"@id":"`CModule::IsPresentEffectsBlocked'::`1'::dtor$2","symbol_ids":["`CModule::IsPresentEffectsBlocked'::`1'::dtor$2","`CModule::ShowNotification'::`1'::dtor$1"]}
+{"@id":"sub_00046244","symbol_ids":["sub_00046244"]}
+{"@id":"sub_0004BE00","symbol_ids":["sub_0004BE00"]}
+{"@id":"sub_00058B7C","symbol_ids":["sub_00058B7C"]}
+{"@id":"sub_0006A724","symbol_ids":["sub_0006A724"]}
+{"@id":"sub_0006B160","symbol_ids":["sub_0006B160"]}
+{"@id":"sub_0006BE14","symbol_ids":["sub_0006BE14"]}
+{"@id":"sub_0007176B","symbol_ids":["sub_0007176B"]}
+{"@id":"sub_00077B3C","symbol_ids":["sub_00077B3C"]}
+{"@id":"sub_00084010","symbol_ids":["sub_00084010"]}
+{"@id":"sub_00095FE0","symbol_ids":["sub_00095FE0"]}
+{"@id":"sub_000977A0","symbol_ids":["sub_000977A0"]}
+{"@id":"sub_000AF540","symbol_ids":["sub_000AF540"]}
+{"@id":"sub_000D0B92","symbol_ids":["sub_000D0B92"]}
+{"@id":"sub_000D1AD9","symbol_ids":["sub_000D1AD9"]}

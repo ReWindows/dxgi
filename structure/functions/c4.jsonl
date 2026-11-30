@@ -1,22 +1,16 @@
-{"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_QUERYRESOURCEINFO *)>","symbol_ids":["<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_QUERYRESOURCEINFO *)>"]}
-{"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_SETCONTEXTINPROCESSSCHEDULINGPRIORITY const *)>","symbol_ids":["<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_SETCONTEXTINPROCESSSCHEDULINGPRIORITY const *)>"]}
-{"@id":"??$StretchScanline@$0FI@$0FJ@@@YAXPEAEII0II@Z","symbol_ids":["??$StretchScanline@$0FI@$0FJ@@@YAXPEAEII0II@Z"]}
-{"@id":"??$_Freenode@V?$allocator@U?$_List_node@UNotificationRecord@NotificationRegistry@@PEAX@std@@@std@@@?$_List_node@UNotificationRecord@NotificationRegistry@@PEAX@std@@SAXAEAV?$allocator@U?$_List_node@UNotificationRecord@NotificationRegistry@@PEAX@std@@@1@PEAU01@@Z","symbol_ids":["??$_Freenode@V?$allocator@U?$_List_node@UNotificationRecord@NotificationRegistry@@PEAX@std@@@std@@@?$_List_node@UNotificationRecord@NotificationRegistry@@PEAX@std@@SAXAEAV?$allocator@U?$_List_node@UNotificationRecord@NotificationRegistry@@PEAX@std@@@1@PEAU01@@Z"]}
-{"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAF@@@VNoOp@@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@@@@@YAII@Z","symbol_ids":["??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAF@@@VNoOp@@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@@@@@YAII@Z"]}
-{"@id":"??1CETWEvent_IDXGISwapChain_SetFullscreenState@@QEAA@XZ","symbol_ids":["??1CETWEvent_IDXGISwapChain_SetFullscreenState@@QEAA@XZ"]}
-{"@id":"??1_Reallocation_guard@?$vector@USRVariantInfo@SREffectRenderPassDx12@@V?$allocator@USRVariantInfo@SREffectRenderPassDx12@@@std@@@std@@QEAA@XZ","symbol_ids":["??1_Reallocation_guard@?$vector@USRVariantInfo@SREffectRenderPassDx12@@V?$allocator@USRVariantInfo@SREffectRenderPassDx12@@@std@@@std@@QEAA@XZ"]}
-{"@id":"?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WPA@EAAKXZ","symbol_ids":["?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WPA@EAAKXZ"]}
-{"@id":"?GetEffectsConfig@CModule@@QEAA?AUDXGI_EFFECT_CONFIG@@XZ","symbol_ids":["?GetEffectsConfig@CModule@@QEAA?AUDXGI_EFFECT_CONFIG@@XZ"]}
-{"@id":"?LogCreateSwapChainDWMEvent@CDXGITelemetryHelper@@QEAAXPEAVCDXGIAdapter@@PEAUIUnknown@@PEBUDXGI_SWAP_CHAIN_DESC_INTERNAL@@PEAPEAUIDXGISwapChainDWM@@J@Z","symbol_ids":["?LogCreateSwapChainDWMEvent@CDXGITelemetryHelper@@QEAAXPEAVCDXGIAdapter@@PEAUIUnknown@@PEBUDXGI_SWAP_CHAIN_DESC_INTERNAL@@PEAPEAUIDXGISwapChainDWM@@J@Z"]}
-{"@id":"?QueryDxgGameConfigStore@@YA?AUDxgGameConfig@@PEAUIGameConfigStore@ExecutionModel@@@Z","symbol_ids":["?QueryDxgGameConfigStore@@YA?AUDxgGameConfig@@PEAUIGameConfigStore@ExecutionModel@@@Z"]}
-{"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WMA@EAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WMA@EAAJAEBU_GUID@@PEAPEAX@Z"]}
-{"@id":"?SetRotation@CDXGISwapChain@@UEAAJW4DXGI_MODE_ROTATION@@@Z","symbol_ids":["?SetRotation@CDXGISwapChain@@UEAAJW4DXGI_MODE_ROTATION@@@Z"]}
-{"@id":"?WaitCallback@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_WAIT@@K@Z","symbol_ids":["?WaitCallback@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_WAIT@@K@Z"]}
-{"@id":"?clear@?$vector_nothrow@VStoredFailureInfo@wil@@@tip2@@QEAAXXZ","symbol_ids":["?clear@?$vector_nothrow@VStoredFailureInfo@wil@@@tip2@@QEAAXXZ"]}
-{"@id":"DetourCodeFromPointer","symbol_ids":["DetourCodeFromPointer"]}
-{"@id":"Feature_EnsureVerBlockCanHoldFixedInfo__private_IsEnabledDeviceUsageNoInline","symbol_ids":["Feature_EnsureVerBlockCanHoldFixedInfo__private_IsEnabledDeviceUsageNoInline"]}
-{"@id":"SdbpCheckContainment","symbol_ids":["SdbpCheckContainment"]}
-{"@id":"__imp_load_EnumDisplayMonitors","symbol_ids":["__imp_load_EnumDisplayMonitors"]}
-{"@id":"`CDXGIFactory::ApplyDynamicSwitchPreference'::`1'::dtor$0","symbol_ids":["`CDXGIFactory::ApplyDynamicSwitchPreference'::`1'::dtor$0"]}
-{"@id":"`CDXGIFactory::FinalConstruct'::`1'::dtor$0","symbol_ids":["`CDXGIFactory::FinalConstruct'::`1'::dtor$0"]}
-{"@id":"`dynamic initializer for 'g_CompatStringCache''","symbol_ids":["`dynamic initializer for 'g_CompatStringCache''"]}
+{"@id":"sub_00010B48","symbol_ids":["sub_00010B48"]}
+{"@id":"sub_00028900","symbol_ids":["sub_00028900"]}
+{"@id":"sub_0003B9F0","symbol_ids":["sub_0003B9F0"]}
+{"@id":"sub_0003F3EC","symbol_ids":["sub_0003F3EC"]}
+{"@id":"sub_00041924","symbol_ids":["sub_00041924"]}
+{"@id":"sub_0004C46C","symbol_ids":["sub_0004C46C"]}
+{"@id":"sub_0005A890","symbol_ids":["sub_0005A890"]}
+{"@id":"sub_0006923C","symbol_ids":["sub_0006923C"]}
+{"@id":"sub_0006D4F8","symbol_ids":["sub_0006D4F8"]}
+{"@id":"sub_00072324","symbol_ids":["sub_00072324"]}
+{"@id":"sub_00082EEC","symbol_ids":["sub_00082EEC"]}
+{"@id":"sub_00089018","symbol_ids":["sub_00089018"]}
+{"@id":"sub_00089740","symbol_ids":["sub_00089740"]}
+{"@id":"sub_000A630C","symbol_ids":["sub_000A630C"]}
+{"@id":"sub_000D02AB","symbol_ids":["sub_000D02AB"]}
+{"@id":"sub_000D1007","symbol_ids":["sub_000D1007"]}

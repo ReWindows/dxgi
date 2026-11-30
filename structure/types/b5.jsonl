@@ -1,1 +1,0 @@
-{"@id":"ATL::CComObject<class CDXGIOutputDuplication>","confidence":"certain","evidence_symbol":"?CreateInstance@?$CComObject@VCDXGIOutputDuplication@@@ATL@@SAJPEAPEAV12@@Z","identity":"vftable","kind":"allocation-size-evidence","name":"ATL::CComObject<class CDXGIOutputDuplication>","size":400,"source":"pe-allocation-vftable-dataflow"}

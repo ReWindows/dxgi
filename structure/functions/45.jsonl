@@ -1,24 +1,21 @@
-{"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_CREATEALLOCATION *)>","symbol_ids":["<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_CREATEALLOCATION *)>"]}
-{"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_GETALLOCATIONPRIORITY const *)>","symbol_ids":["<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_GETALLOCATIONPRIORITY const *)>"]}
-{"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_SETDISPLAYPRIVATEDRIVERFORMAT const *)>","symbol_ids":["<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_SETDISPLAYPRIVATEDRIVERFORMAT const *)>"]}
-{"@id":"??$_Find_last@USGuid@@@?$_Hash@V?$_Umap_traits@USGuid@@VCPrivateData@@V?$_Uhash_compare@USGuid@@V?$hash@USGuid@@@std@@U?$equal_to@USGuid@@@3@@std@@V?$allocator@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@4@$0A@@std@@@std@@IEBA?AU?$_Hash_find_last_result@PEAU?$_List_node@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@PEAX@std@@@1@AEBUSGuid@@_K@Z","symbol_ids":["??$_Find_last@USGuid@@@?$_Hash@V?$_Umap_traits@USGuid@@VCPrivateData@@V?$_Uhash_compare@USGuid@@V?$hash@USGuid@@@std@@U?$equal_to@USGuid@@@3@@std@@V?$allocator@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@4@$0A@@std@@@std@@IEBA?AU?$_Hash_find_last_result@PEAU?$_List_node@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@PEAX@std@@@1@AEBUSGuid@@_K@Z"]}
-{"@id":"??$_Pop_heap_hole_by_index@PEAUSAdapterDesc@@U1@U?$less@X@std@@@std@@YAXPEAUSAdapterDesc@@_J1$$QEAU1@U?$less@X@0@@Z","symbol_ids":["??$_Pop_heap_hole_by_index@PEAUSAdapterDesc@@U1@U?$less@X@std@@@std@@YAXPEAUSAdapterDesc@@_J1$$QEAU1@U?$less@X@0@@Z"]}
-{"@id":"??1?$unique_ptr@VCHDRConverterImpl@@U?$default_delete@VCHDRConverterImpl@@@std@@@std@@QEAA@XZ","symbol_ids":["??1?$unique_ptr@VCHDRConverterImpl@@U?$default_delete@VCHDRConverterImpl@@@std@@@std@@QEAA@XZ","??1?$unique_ptr@VCSREffectImpl@@U?$default_delete@VCSREffectImpl@@@std@@@std@@QEAA@XZ"]}
-{"@id":"??1?$wnf_subscription_state@UAUTOHDR_STRENGTH_WNF@@@details@wil@@UEAA@XZ","symbol_ids":["??1?$wnf_subscription_state@UAUTOHDR_STRENGTH_WNF@@@details@wil@@UEAA@XZ","??1?$wnf_subscription_state@UDXGI_EFFECT_CONFIG@@@details@wil@@UEAA@XZ","??1?$wnf_subscription_state@Uempty_wnf_state@details@wil@@@details@wil@@UEAA@XZ"]}
-{"@id":"??_ECSREffectDx12@@UEAAPEAXI@Z","symbol_ids":["??_ECSREffectDx12@@UEAAPEAXI@Z","??_GCSREffectDx12@@UEAAPEAXI@Z"]}
-{"@id":"?BitsOfDeepestColorChannel@CDXGIFormat@@SAIW4DXGI_FORMAT@@@Z","symbol_ids":["?BitsOfDeepestColorChannel@CDXGIFormat@@SAIW4DXGI_FORMAT@@@Z"]}
-{"@id":"?CheckMultiplaneOverlaySupport@CDXGISwapChain@@UEAAJIPEBUDXGI_CHECK_MULTIPLANEOVERLAYSUPPORT_PLANE_INFO@@PEAH1@Z","symbol_ids":["?CheckMultiplaneOverlaySupport@CDXGISwapChain@@UEAAJIPEBUDXGI_CHECK_MULTIPLANEOVERLAYSUPPORT_PLANE_INFO@@PEAH1@Z"]}
-{"@id":"?DwmUpdateProxyWindow@@YAXPEAUHWND__@@0@Z","symbol_ids":["?DwmUpdateProxyWindow@@YAXPEAUHWND__@@0@Z"]}
-{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_26_02_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_26_02_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
-{"@id":"?GetGITPtr@CAtlModule@ATL@@UEAAJPEAPEAUIGlobalInterfaceTable@@@Z","symbol_ids":["?GetGITPtr@CAtlModule@ATL@@UEAAJPEAPEAUIGlobalInterfaceTable@@@Z"]}
-{"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WNA@EAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WNA@EAAJAEBU_GUID@@PEAPEAX@Z"]}
-{"@id":"?SetColorSpace@CDXGISwapChain@@UEAAJW4DXGI_MULTIPLANE_OVERLAY_YCbCr_FLAGS@@@Z","symbol_ids":["?SetColorSpace@CDXGISwapChain@@UEAAJW4DXGI_MULTIPLANE_OVERLAY_YCbCr_FLAGS@@@Z"]}
-{"@id":"?UCUseAddReferenceCounter@@YAXPEAUIUnknown@@@Z","symbol_ids":["?UCUseAddReferenceCounter@@YAXPEAUIUnknown@@@Z"]}
-{"@id":"?reset@?$unique_storage@U?$resource_policy@PEAUwnf_subscription_state_base@details@wil@@P6AXPEAU123@@Z$1?delete_wnf_subscription_state@23@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAU123@PEAU123@$0A@$$T@details@wil@@@details@wil@@QEAAXPEAUwnf_subscription_state_base@23@@Z","symbol_ids":["?reset@?$unique_storage@U?$resource_policy@PEAUwnf_subscription_state_base@details@wil@@P6AXPEAU123@@Z$1?delete_wnf_subscription_state@23@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAU123@PEAU123@$0A@$$T@details@wil@@@details@wil@@QEAAXPEAUwnf_subscription_state_base@23@@Z"]}
-{"@id":"?resume_apartment_sync@impl@winrt@@YA_NAEBU?$com_ptr@UIContextCallback@impl@winrt@@@2@U?$coroutine_handle@X@experimental@std@@PEAH@Z","symbol_ids":["?resume_apartment_sync@impl@winrt@@YA_NAEBU?$com_ptr@UIContextCallback@impl@winrt@@@2@U?$coroutine_handle@X@experimental@std@@PEAH@Z"]}
-{"@id":"AslpFileQueryVersionString","symbol_ids":["AslpFileQueryVersionString"]}
-{"@id":"RoTransformError","symbol_ids":["RoTransformError","WINRT_IMPL_RoTransformError"]}
-{"@id":"SdbGetTagDataSize","symbol_ids":["SdbGetTagDataSize"]}
-{"@id":"__imp_load_SetClipboardData","symbol_ids":["__imp_load_SetClipboardData"]}
-{"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$9","symbol_ids":["`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$9"]}
-{"@id":"`CDXGISwapChain::CheckPresentDurationSupport'::`2'::SAPIETWHelper::~SAPIETWHelper","symbol_ids":["`CDXGISwapChain::CheckPresentDurationSupport'::`2'::SAPIETWHelper::~SAPIETWHelper"]}
+{"@id":"sub_0000F614","symbol_ids":["sub_0000F614"]}
+{"@id":"sub_00012190","symbol_ids":["sub_00012190"]}
+{"@id":"sub_00035134","symbol_ids":["sub_00035134"]}
+{"@id":"sub_0003D14C","symbol_ids":["sub_0003D14C"]}
+{"@id":"sub_0004FD00","symbol_ids":["sub_0004FD00"]}
+{"@id":"sub_000562E4","symbol_ids":["sub_000562E4"]}
+{"@id":"sub_0006D468","symbol_ids":["sub_0006D468"]}
+{"@id":"sub_0007343C","symbol_ids":["sub_0007343C"]}
+{"@id":"sub_0007F4A4","symbol_ids":["sub_0007F4A4"]}
+{"@id":"sub_00096EE0","symbol_ids":["sub_00096EE0"]}
+{"@id":"sub_0009B1FC","symbol_ids":["sub_0009B1FC"]}
+{"@id":"sub_0009F75C","symbol_ids":["sub_0009F75C"]}
+{"@id":"sub_000A2DE8","symbol_ids":["sub_000A2DE8"]}
+{"@id":"sub_000A3088","symbol_ids":["sub_000A3088"]}
+{"@id":"sub_000A56C0","symbol_ids":["sub_000A56C0"]}
+{"@id":"sub_000AAB40","symbol_ids":["sub_000AAB40"]}
+{"@id":"sub_000B27C4","symbol_ids":["sub_000B27C4"]}
+{"@id":"sub_000B93D4","symbol_ids":["sub_000B93D4"]}
+{"@id":"sub_000BB064","symbol_ids":["sub_000BB064"]}
+{"@id":"sub_000C0E38","symbol_ids":["sub_000C0E38"]}
+{"@id":"sub_000CFFBF","symbol_ids":["sub_000CFFBF"]}

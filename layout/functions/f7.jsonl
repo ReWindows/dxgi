@@ -1,15 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":313532,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_SIGNALSYNCHRONIZATIONOBJECT const *)>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":319472,"/size":112,"@id":"??1?$unique_usecntptr@UIDXGIResource@@@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":156068,"/size":676,"@id":"??RAdapterPerfSorter@@QEBA_NAEBU?$pair@PEBUSAdapterDesc@@I@std@@0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":159104,"/size":1380,"@id":"?CreateProxyFlipHelper@CDXGISwapChain@@AEAAJPEBUDXGI_SURFACE_DESC@@IIIIIPEAXPEBIPEAPEAUIDXGIResource@@_N4@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51260,"/size":308,"@id":"?EvaluateBufferUpgradeEligibility@CModule@@QEAA_N_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":320240,"/size":112,"@id":"?GetAdapterCapabilities@CDXGIBaseAdapter@@UEAAXPEAUDXGI_ADAPTER_CAPABILITIES@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":515096,"/size":2352,"@id":"?GetDisplaySurfaceDataCore@CDXGIOutput@@AEAAJW4DXGI_GETDISPLAYSURFACEDATA_VERSION@@IPEAUIDXGIResource@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":635808,"/size":32,"@id":"?GetHardwareProtectionCaps@CD3D12Device@@UEAAXPEAH0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":223988,"/size":92,"@id":"?IsMaximizedWindowedUpgradesEnabled@CDXGISwapChain@@QEBA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":257932,"/size":56,"@id":"?ProcessShutdownInProgress@wil@@YA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":811496,"/size":460,"@id":"AslpPathWildcardMakeLeaves"}
-{"/cfg_edges":[],"/instructions":[],"/rva":457344,"/size":384,"@id":"DetourDetach"}
-{"/cfg_edges":[],"/instructions":[],"/rva":434128,"/size":240,"@id":"SdbGetNextChild"}
-{"/cfg_edges":[],"/instructions":[],"/rva":837769,"/size":30,"@id":"`ATL::CComObject<CDXGIOutput>::CreateInstance'::`1'::catch$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":847843,"/size":30,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGIIndirectSwapChain>::SetPrivateDataHelper'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":77864,"/size":1558,"@id":"sub_00013028"}
+{"/cfg_edges":[],"/instructions":[],"/rva":363724,"/size":63,"@id":"sub_00058CCC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":438812,"/size":34,"@id":"sub_0006B21C"}
+{"/cfg_edges":[],"/instructions":[],"/rva":454304,"/size":1492,"@id":"sub_0006EEA0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":654080,"/size":23,"@id":"sub_0009FB00"}
+{"/cfg_edges":[],"/instructions":[],"/rva":688468,"/size":105,"@id":"sub_000A8154"}
+{"/cfg_edges":[],"/instructions":[],"/rva":695588,"/size":604,"@id":"sub_000A9D24"}
+{"/cfg_edges":[],"/instructions":[],"/rva":749424,"/size":9,"@id":"sub_000B6F70"}

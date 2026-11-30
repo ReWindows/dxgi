@@ -1,15 +1,8 @@
-{"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_SIGNALSYNCHRONIZATIONOBJECT const *)>","symbol_ids":["<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_SIGNALSYNCHRONIZATIONOBJECT const *)>"]}
-{"@id":"??1?$unique_usecntptr@UIDXGIResource@@@@QEAA@XZ","symbol_ids":["??1?$unique_usecntptr@UIDXGIResource@@@@QEAA@XZ"]}
-{"@id":"??RAdapterPerfSorter@@QEBA_NAEBU?$pair@PEBUSAdapterDesc@@I@std@@0@Z","symbol_ids":["??RAdapterPerfSorter@@QEBA_NAEBU?$pair@PEBUSAdapterDesc@@I@std@@0@Z"]}
-{"@id":"?CreateProxyFlipHelper@CDXGISwapChain@@AEAAJPEBUDXGI_SURFACE_DESC@@IIIIIPEAXPEBIPEAPEAUIDXGIResource@@_N4@Z","symbol_ids":["?CreateProxyFlipHelper@CDXGISwapChain@@AEAAJPEBUDXGI_SURFACE_DESC@@IIIIIPEAXPEBIPEAPEAUIDXGIResource@@_N4@Z"]}
-{"@id":"?EvaluateBufferUpgradeEligibility@CModule@@QEAA_N_N@Z","symbol_ids":["?EvaluateBufferUpgradeEligibility@CModule@@QEAA_N_N@Z"]}
-{"@id":"?GetAdapterCapabilities@CDXGIBaseAdapter@@UEAAXPEAUDXGI_ADAPTER_CAPABILITIES@@@Z","symbol_ids":["?GetAdapterCapabilities@CDXGIBaseAdapter@@UEAAXPEAUDXGI_ADAPTER_CAPABILITIES@@@Z"]}
-{"@id":"?GetDisplaySurfaceDataCore@CDXGIOutput@@AEAAJW4DXGI_GETDISPLAYSURFACEDATA_VERSION@@IPEAUIDXGIResource@@@Z","symbol_ids":["?GetDisplaySurfaceDataCore@CDXGIOutput@@AEAAJW4DXGI_GETDISPLAYSURFACEDATA_VERSION@@IPEAUIDXGIResource@@@Z"]}
-{"@id":"?GetHardwareProtectionCaps@CD3D12Device@@UEAAXPEAH0@Z","symbol_ids":["?GetHardwareProtectionCaps@CD3D12Device@@UEAAXPEAH0@Z"]}
-{"@id":"?IsMaximizedWindowedUpgradesEnabled@CDXGISwapChain@@QEBA_NXZ","symbol_ids":["?IsMaximizedWindowedUpgradesEnabled@CDXGISwapChain@@QEBA_NXZ"]}
-{"@id":"?ProcessShutdownInProgress@wil@@YA_NXZ","symbol_ids":["?ProcessShutdownInProgress@wil@@YA_NXZ"]}
-{"@id":"AslpPathWildcardMakeLeaves","symbol_ids":["AslpPathWildcardMakeLeaves"]}
-{"@id":"DetourDetach","symbol_ids":["DetourDetach"]}
-{"@id":"SdbGetNextChild","symbol_ids":["SdbGetNextChild"]}
-{"@id":"`ATL::CComObject<CDXGIOutput>::CreateInstance'::`1'::catch$1","symbol_ids":["`ATL::CComObject<CDXGIOutput>::CreateInstance'::`1'::catch$1"]}
-{"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGIIndirectSwapChain>::SetPrivateDataHelper'::`1'::dtor$0","symbol_ids":["`CDXGIUseCountedObjectImpl<ILockOwner,IDXGIIndirectSwapChain>::SetPrivateDataHelper'::`1'::dtor$0"]}
+{"@id":"sub_00013028","symbol_ids":["sub_00013028"]}
+{"@id":"sub_00058CCC","symbol_ids":["sub_00058CCC"]}
+{"@id":"sub_0006B21C","symbol_ids":["sub_0006B21C"]}
+{"@id":"sub_0006EEA0","symbol_ids":["sub_0006EEA0"]}
+{"@id":"sub_0009FB00","symbol_ids":["sub_0009FB00"]}
+{"@id":"sub_000A8154","symbol_ids":["sub_000A8154"]}
+{"@id":"sub_000A9D24","symbol_ids":["sub_000A9D24"]}
+{"@id":"sub_000B6F70","symbol_ids":["sub_000B6F70"]}

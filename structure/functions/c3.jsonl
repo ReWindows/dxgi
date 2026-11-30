@@ -1,15 +1,10 @@
-{"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_CHECKMULTIPLANEOVERLAYSUPPORT *)>","symbol_ids":["<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_CHECKMULTIPLANEOVERLAYSUPPORT *)>"]}
-{"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_SETALLOCATIONPRIORITY const *)>","symbol_ids":["<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_SETALLOCATIONPRIORITY const *)>"]}
-{"@id":"??$_Try_emplace@AEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@$$V@?$map@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V?$vector@KV?$allocator@K@std@@@2@U?$less@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@V?$allocator@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V?$vector@KV?$allocator@K@std@@@2@@std@@@2@@std@@AEAA?AU?$pair@PEAU?$_Tree_node@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V?$vector@KV?$allocator@K@std@@@2@@std@@PEAX@std@@_N@1@AEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@1@@Z","symbol_ids":["??$_Try_emplace@AEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@$$V@?$map@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V?$vector@KV?$allocator@K@std@@@2@U?$less@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@V?$allocator@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V?$vector@KV?$allocator@K@std@@@2@@std@@@2@@std@@AEAA?AU?$pair@PEAU?$_Tree_node@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V?$vector@KV?$allocator@K@std@@@2@@std@@PEAX@std@@_N@1@AEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@1@@Z"]}
-{"@id":"?CreateTrackedFenceExtended@CDXGISwapChain@@QEAAJ_KPEBU_SECURITY_ATTRIBUTES@@KIPEAPEAUIDXGIFenceInternal@@PEAPEAX@Z","symbol_ids":["?CreateTrackedFenceExtended@CDXGISwapChain@@QEAAJ_KPEBU_SECURITY_ATTRIBUTES@@KIPEAPEAUIDXGIFenceInternal@@PEAPEAX@Z"]}
-{"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_DisplayBugBundle_2506@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_DisplayBugBundle_2506@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
-{"@id":"?GetDesc@CD3D12Device@@UEAAJPEAUIDXGIResource@@PEAUDXGI_SURFACE_DESC@@PEAI@Z","symbol_ids":["?GetDesc@CD3D12Device@@UEAAJPEAUIDXGIResource@@PEAUDXGI_SURFACE_DESC@@PEAI@Z"]}
-{"@id":"?QueryInterface@?$CComObject@VCDXGIFactory@@@ATL@@WOI@EAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@?$CComObject@VCDXGIFactory@@@ATL@@WOI@EAAJAEBU_GUID@@PEAPEAX@Z"]}
-{"@id":"?SupportsGamma@CDXGIOutput@@QEBA_NXZ","symbol_ids":["?SupportsGamma@CDXGIOutput@@QEBA_NXZ"]}
-{"@id":"AslpPathWildcardFreeFindContext","symbol_ids":["AslpPathWildcardFreeFindContext"]}
-{"@id":"McTemplateU0pquuPR3ppqqqqtxPR3pxuuqtqqqqqd_EtwEventWriteTransfer","symbol_ids":["McTemplateU0pquuPR3ppqqqqtxPR3pxuuqtqqqqqd_EtwEventWriteTransfer"]}
-{"@id":"__imp_load_QueryFinalDynamicSwitchPreferenceDecision","symbol_ids":["__imp_load_QueryFinalDynamicSwitchPreferenceDecision"]}
-{"@id":"_execute_onexit_table","symbol_ids":["_execute_onexit_table","_o__execute_onexit_table"]}
-{"@id":"`<lambda_0490b9be1a0a603955fef8d9e50949d6>::operator()'::`1'::dtor$2","symbol_ids":["`<lambda_0490b9be1a0a603955fef8d9e50949d6>::operator()'::`1'::dtor$2","`<lambda_84ef8592e2c65bfd3eb2a99af7e462c5>::operator()'::`1'::dtor$2","`winrt::impl::factory_cache_entry<winrt::Windows::Devices::Display::Internal::DisplayMuxAppPreference,winrt::Windows::Devices::Display::Internal::IDisplayMuxAppPreferenceFactory2>::call<<lambda_3064d8def775c34a153ac9d1100e8714> &>'::`1'::dtor$3","`winrt::impl::factory_cache_entry<winrt::Windows::Devices::Display::Internal::DisplayMuxAppPreference,winrt::Windows::Devices::Display::Internal::IDisplayMuxAppPreferenceFactory>::call<<lambda_930bbcfd942319ce1be20bd9a1fa45c9> &>'::`1'::dtor$3"]}
-{"@id":"`CDXGIFactory::MakeWindowAssociation'::`1'::dtor$0","symbol_ids":["`CDXGIFactory::MakeWindowAssociation'::`1'::dtor$0"]}
-{"@id":"`CDXGIOutputDuplication::Initialize'::`1'::catch$29","symbol_ids":["`CDXGIOutputDuplication::Initialize'::`1'::catch$29"]}
+{"@id":"sub_00007610","symbol_ids":["sub_00007610"]}
+{"@id":"sub_00026124","symbol_ids":["sub_00026124"]}
+{"@id":"sub_00035DB0","symbol_ids":["sub_00035DB0"]}
+{"@id":"sub_0003C1A4","symbol_ids":["sub_0003C1A4"]}
+{"@id":"sub_00042F90","symbol_ids":["sub_00042F90"]}
+{"@id":"sub_00047A24","symbol_ids":["sub_00047A24"]}
+{"@id":"sub_0008A3D4","symbol_ids":["sub_0008A3D4"]}
+{"@id":"sub_00095E00","symbol_ids":["sub_00095E00"]}
+{"@id":"sub_0009A458","symbol_ids":["sub_0009A458"]}
+{"@id":"sub_0009DAF4","symbol_ids":["sub_0009DAF4"]}

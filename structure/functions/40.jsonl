@@ -1,16 +1,17 @@
-{"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_OPENSYNCOBJECTFROMNTHANDLE2 *)>","symbol_ids":["<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_OPENSYNCOBJECTFROMNTHANDLE2 *)>"]}
-{"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_UNLOCK2 const *)>","symbol_ids":["<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_UNLOCK2 const *)>"]}
-{"@id":"??$_Allocate@$0BA@U_Default_allocate_traits@std@@@std@@YAPEAX_K@Z","symbol_ids":["??$_Allocate@$0BA@U_Default_allocate_traits@std@@@std@@YAPEAX_K@Z"]}
-{"@id":"??$_Move_backward_unchecked@PEAUSAdapterDesc@@PEAU1@@std@@YAPEAUSAdapterDesc@@PEAU1@00@Z","symbol_ids":["??$_Move_backward_unchecked@PEAUSAdapterDesc@@PEAU1@@std@@YAPEAUSAdapterDesc@@PEAU1@00@Z"]}
-{"@id":"??$get_or_create@UDisplayMuxAppPreference@Internal@Display@Devices@Windows@winrt@@@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@QEAAAEAVany@std@@$$QEAU?$any_maker@UDisplayMuxAppPreference@Internal@Display@Devices@Windows@winrt@@@12@@Z","symbol_ids":["??$get_or_create@UDisplayMuxAppPreference@Internal@Display@Devices@Windows@winrt@@@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@QEAAAEAVany@std@@$$QEAU?$any_maker@UDisplayMuxAppPreference@Internal@Display@Devices@Windows@winrt@@@12@@Z"]}
-{"@id":"??0hresult_error@winrt@@QEAA@Uhresult@1@AEBUhstring@param@1@AEBUslim_source_location@impl@1@@Z","symbol_ids":["??0hresult_error@winrt@@QEAA@Uhresult@1@AEBUhstring@param@1@AEBUslim_source_location@impl@1@@Z"]}
-{"@id":"??1?$pair@U_GUID@@VCPrivateData@@@std@@QEAA@XZ","symbol_ids":["??1?$pair@U_GUID@@VCPrivateData@@@std@@QEAA@XZ"]}
-{"@id":"??1CETWEvent_IDXGIOutput_GetFrameStatistics@@QEAA@XZ","symbol_ids":["??1CETWEvent_IDXGIOutput_GetFrameStatistics@@QEAA@XZ"]}
-{"@id":"??A?$vector@UDISPLAYCONFIG_MODE_INFO@@V?$allocator@UDISPLAYCONFIG_MODE_INFO@@@std@@@std@@QEAAAEAUDISPLAYCONFIG_MODE_INFO@@_K@Z","symbol_ids":["??A?$vector@UDISPLAYCONFIG_MODE_INFO@@V?$allocator@UDISPLAYCONFIG_MODE_INFO@@@std@@@std@@QEAAAEAUDISPLAYCONFIG_MODE_INFO@@_K@Z"]}
-{"@id":"?CheckOcclusion@CDXGIFactory@@SAJPEAUHWND__@@0PEA_N1@Z","symbol_ids":["?CheckOcclusion@CDXGIFactory@@SAJPEAUHWND__@@0PEA_N1@Z"]}
-{"@id":"?GetFrameStatisticsPartner@CDXGISwapChain@@UEAAJPEAUDXGI_FRAME_STATISTICS_PARTNER@@@Z","symbol_ids":["?GetFrameStatisticsPartner@CDXGISwapChain@@UEAAJPEAUDXGI_FRAME_STATISTICS_PARTNER@@@Z"]}
-{"@id":"?PrepUser@CPrepWin32Sentinel@CDXGISwapChain@@AEAAJAEBUDXGI_OUTPUT_DESC@@PEBVCDXGIModeDesc@@@Z","symbol_ids":["?PrepUser@CPrepWin32Sentinel@CDXGISwapChain@@AEAAJAEBUDXGI_OUTPUT_DESC@@PEBVCDXGIModeDesc@@@Z"]}
-{"@id":"IsShell_IsLockedPresent","symbol_ids":["IsShell_IsLockedPresent"]}
-{"@id":"`CDXGIIndirectSwapChain::AddBuffer12'::`1'::catch$0","symbol_ids":["`CDXGIIndirectSwapChain::AddBuffer12'::`1'::catch$0"]}
-{"@id":"`CDXGIIndirectSwapChain::Create'::`1'::dtor$0","symbol_ids":["`CDXGIIndirectSwapChain::Create'::`1'::dtor$0","`CDXGIIndirectSwapChain::Create'::`1'::dtor$1"]}
-{"@id":"`CDXGIOutput::DuplicateOutputInternal'::`1'::catch$5","symbol_ids":["`CDXGIOutput::DuplicateOutputInternal'::`1'::catch$5"]}
+{"@id":"sub_000038CC","symbol_ids":["sub_000038CC"]}
+{"@id":"sub_0003CB60","symbol_ids":["sub_0003CB60"]}
+{"@id":"sub_0004E034","symbol_ids":["sub_0004E034"]}
+{"@id":"sub_0004F10C","symbol_ids":["sub_0004F10C"]}
+{"@id":"sub_00052E14","symbol_ids":["sub_00052E14"]}
+{"@id":"sub_000608E0","symbol_ids":["sub_000608E0"]}
+{"@id":"sub_0006CA5C","symbol_ids":["sub_0006CA5C"]}
+{"@id":"sub_00072F9C","symbol_ids":["sub_00072F9C"]}
+{"@id":"sub_0007ED68","symbol_ids":["sub_0007ED68"]}
+{"@id":"sub_0008012C","symbol_ids":["sub_0008012C"]}
+{"@id":"sub_00082794","symbol_ids":["sub_00082794"]}
+{"@id":"sub_0008E2F8","symbol_ids":["sub_0008E2F8"]}
+{"@id":"sub_00094558","symbol_ids":["sub_00094558"]}
+{"@id":"sub_0009C818","symbol_ids":["sub_0009C818"]}
+{"@id":"sub_000A030C","symbol_ids":["sub_000A030C"]}
+{"@id":"sub_000B7388","symbol_ids":["sub_000B7388"]}
+{"@id":"sub_000D09B0","symbol_ids":["sub_000D09B0"]}

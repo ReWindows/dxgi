@@ -1,1 +1,0 @@
-{"@id":"CHDRConverterDx11","confidence":"certain","evidence_symbol":"?InitializeInternal@CHDRConverter@@AEAAJPEAUIUnknown@@AEBW4DXGI_FORMAT@@1I@Z","identity":"vftable","kind":"allocation-size-evidence","name":"CHDRConverterDx11","size":32,"source":"pe-allocation-vftable-dataflow"}

@@ -1,21 +1,17 @@
-{"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_SIGNALSYNCHRONIZATIONOBJECTFROMGPU2 const *)>","symbol_ids":["<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_SIGNALSYNCHRONIZATIONOBJECTFROMGPU2 const *)>"]}
-{"@id":"??$make_unique_hlocal_nothrow@$$BY0A@G@wil@@YA?AV?$unique_ptr@$$BY0A@GU?$function_deleter@P6APEAXPEAX@Z$1?LocalFree@@YAPEAX0@Z@wil@@@wistd@@_K@Z","symbol_ids":["??$make_unique_hlocal_nothrow@$$BY0A@G@wil@@YA?AV?$unique_ptr@$$BY0A@GU?$function_deleter@P6APEAXPEAX@Z$1?LocalFree@@YAPEAX0@Z@wil@@@wistd@@_K@Z"]}
-{"@id":"??0?$producer_convert@UApartmentObserver@?1??ensure_current_apartment_variables@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@QEAAPEAUapartment_variable_storage@345@XZ@UIApartmentShutdown@@X@impl@winrt@@QEAA@XZ","symbol_ids":["??0?$producer_convert@UApartmentObserver@?1??ensure_current_apartment_variables@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@QEAAPEAUapartment_variable_storage@345@XZ@UIApartmentShutdown@@X@impl@winrt@@QEAA@XZ"]}
-{"@id":"??1SemaphoreValue@details_abi@wil@@QEAA@XZ","symbol_ids":["??1SemaphoreValue@details_abi@wil@@QEAA@XZ"]}
-{"@id":"?CreateEffect@SREffect@@YAJIPEAPEAUISwapChainEffect@@@Z","symbol_ids":["?CreateEffect@SREffect@@YAJIPEAPEAUISwapChainEffect@@@Z"]}
-{"@id":"?DestroyPrimarySurface@CDXGISwapChain@@IEAAXXZ","symbol_ids":["?DestroyPrimarySurface@CDXGISwapChain@@IEAAXXZ"]}
-{"@id":"?Execute@CHDRConverter@@UEAAJPEBUDXGI_EFFECT_EXECUTE_PARAMS@@@Z","symbol_ids":["?Execute@CHDRConverter@@UEAAJPEBUDXGI_EFFECT_EXECUTE_PARAMS@@@Z"]}
-{"@id":"?GetDevice@?$CDXGIDeviceSubObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter5@@@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?GetDevice@?$CDXGIDeviceSubObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter5@@@@UEAAJAEBU_GUID@@PEAPEAX@Z","?GetDevice@?$CDXGIDeviceSubObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput6@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"]}
-{"@id":"?InitThunks@CDXGIIndirectSwapChain@@AEAAJXZ","symbol_ids":["?InitThunks@CDXGIIndirectSwapChain@@AEAAJXZ"]}
-{"@id":"?QueryInterface@?$CComCachedTearOffObject@VCDXGISwapChainDWMLegacy@@@ATL@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@?$CComCachedTearOffObject@VCDXGISwapChainDWMLegacy@@@ATL@@UEAAJAEBU_GUID@@PEAPEAX@Z"]}
-{"@id":"?Release@CSREffect@@UEAAKXZ","symbol_ids":["?Release@CSREffect@@UEAAKXZ"]}
-{"@id":"?RemoveComposition@DCompositionInfo@CLazyModule@@QEAAJ_NPEA_N@Z","symbol_ids":["?RemoveComposition@DCompositionInfo@CLazyModule@@QEAAJ_NPEA_N@Z"]}
-{"@id":"CoCreateFreeThreadedMarshaler","symbol_ids":["CoCreateFreeThreadedMarshaler","WINRT_IMPL_CoCreateFreeThreadedMarshaler"]}
-{"@id":"SdbpCheckMatchingWildcardRegistryEntry","symbol_ids":["SdbpCheckMatchingWildcardRegistryEntry"]}
-{"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$6","symbol_ids":["`CD3D12Device::CD3D12Device'::`1'::dtor$6"]}
-{"@id":"`CD3D12Device::CreateSurfaceInternalExtended'::`1'::catch$24","symbol_ids":["`CD3D12Device::CreateSurfaceInternalExtended'::`1'::catch$24"]}
-{"@id":"`CD3D12Device::CreateSurfaceInternalExtended'::`1'::dtor$6","symbol_ids":["`CD3D12Device::CreateSurfaceInternalExtended'::`1'::dtor$6","`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$1","`CDXGISwapChain::CreateEffectsD3D12DeviceAndQueue'::`1'::dtor$11"]}
-{"@id":"`dynamic initializer for 'CPaperWhiteBrightnessListener::s_Singleton''","symbol_ids":["`dynamic initializer for 'CPaperWhiteBrightnessListener::s_Singleton''"]}
-{"@id":"`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$2","symbol_ids":["`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$2"]}
-{"@id":"std::_Func_impl_no_alloc<<lambda_118ec12306b1fd365d32913d80dcee15>,void>::_Target_type","symbol_ids":["std::_Func_impl_no_alloc<<lambda_118ec12306b1fd365d32913d80dcee15>,void>::_Target_type"]}
-{"@id":"wil::details::lambda_call<<lambda_b460c24b2bb26aefceb3ff2377f03601> >::~lambda_call<<lambda_b460c24b2bb26aefceb3ff2377f03601> >","symbol_ids":["wil::details::lambda_call<<lambda_b460c24b2bb26aefceb3ff2377f03601> >::~lambda_call<<lambda_b460c24b2bb26aefceb3ff2377f03601> >"]}
+{"@id":"sub_0000BD48","symbol_ids":["sub_0000BD48"]}
+{"@id":"sub_0002EF70","symbol_ids":["sub_0002EF70"]}
+{"@id":"sub_00034FE8","symbol_ids":["sub_00034FE8"]}
+{"@id":"sub_0003EA88","symbol_ids":["sub_0003EA88"]}
+{"@id":"sub_0004B1DC","symbol_ids":["sub_0004B1DC"]}
+{"@id":"sub_0004E160","symbol_ids":["sub_0004E160"]}
+{"@id":"sub_000511A0","symbol_ids":["sub_000511A0"]}
+{"@id":"sub_000589BC","symbol_ids":["sub_000589BC"]}
+{"@id":"sub_0005B580","symbol_ids":["sub_0005B580"]}
+{"@id":"sub_00081DA4","symbol_ids":["sub_00081DA4"]}
+{"@id":"sub_00086060","symbol_ids":["sub_00086060"]}
+{"@id":"sub_00089C90","symbol_ids":["sub_00089C90"]}
+{"@id":"sub_00097A40","symbol_ids":["sub_00097A40"]}
+{"@id":"sub_000B5400","symbol_ids":["sub_000B5400"]}
+{"@id":"sub_000BD51C","symbol_ids":["sub_000BD51C"]}
+{"@id":"sub_000D01A9","symbol_ids":["sub_000D01A9"]}
+{"@id":"sub_000D08C8","symbol_ids":["sub_000D08C8"]}

@@ -1,17 +1,15 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":315508,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_OPENNTHANDLEFROMNAME *)>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":404064,"/size":32,"@id":"??$CopyDMF@$0A@@@YAXAEAVCDXGIModeDesc@@AEBV0@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":506376,"/size":260,"@id":"??$StretchScanline@$0FI@$0FF@@@YAXPEAEII0II@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":507852,"/size":148,"@id":"??$StretchScanline@$0FJ@$0FF@@@YAXPEAEII0II@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":532172,"/size":48,"@id":"??1?$ComPtr@U?$ITypedEventHandler@PEAVCompositorController@Core@Composition@UI@Windows@@PEAUIInspectable@@@Foundation@Windows@@@WRL@Microsoft@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":16208,"/size":52,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAB@@@V?$Valid@$0IIHKAACC@@@V?$Valid@$0IHKAAAI@@@V?$Valid@$0IIHKAACF@@@V?$Valid@$0IIHKAAAE@@@V?$Valid@$0IIHKAAAC@@@V?$Valid@$0IAAHAAAO@@@V?$Valid@$0IAAAEAAF@@@V?$Valid@$0IIHKAAAF@@@V?$Valid@$0IIHGABHM@@@V?$Valid@$0IIHLAAAC@@@V?$Valid@$0IAAHAAFH@@@V?$Valid@$0IIHGAIGK@@@V?$Valid@$0IIHGAIHK@@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@@@VDXGIContractHrBase@@@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26500,"/size":1996,"@id":"?CreateSwapChainValidate@CDXGIFactory@@IEAAXPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC_INTERNAL@@PEAVCDXGIOutput@@_NPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":215984,"/size":640,"@id":"?Init@AdapterEnumModuleData@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":249072,"/size":444,"@id":"?InitBufferUpgradeEligibility@CModule@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":330592,"/size":32,"@id":"?Lock@CAtlModule@ATL@@UEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":249608,"/size":168,"@id":"?Release@?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":425296,"/size":16,"@id":"?_GetEntries@?$CDXGIResourceImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter5@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":801820,"/size":240,"@id":"AslEnvGetProcessWowInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":448948,"/size":72,"@id":"_Init_thread_notify"}
-{"/cfg_edges":[],"/instructions":[],"/rva":465719,"/size":139,"@id":"__imp_load_GetWindowInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":844182,"/size":30,"@id":"`CDXGISwapChain::CCreateFullscreenSentinel::~CCreateFullscreenSentinel'::`1'::catch$3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":853576,"/size":16,"@id":"`std::_Hash<std::_Umap_traits<wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *,std::any,std::_Uhash_compare<wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *,std::hash<wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *>,std::equal_to<wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *> >,std::allocator<std::pair<wil::details::apartment_variable_base<1,wil::apartment_variable_platform> * const,std::any> >,0> >::_Hash<std::_Umap_traits<wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *,std::any,std::_Uhash_compare<wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *,std::hash<wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *>,std::equal_to<wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *> >,std::allocator<std::pair<wil::details::apartment_variable_base<1,wil::apartment_variable_platform> * const,std::any> >,0> >'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":145392,"/size":971,"@id":"sub_000237F0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174480,"/size":231,"@id":"sub_0002A990"}
+{"/cfg_edges":[],"/instructions":[],"/rva":229152,"/size":365,"@id":"sub_00037F20"}
+{"/cfg_edges":[],"/instructions":[],"/rva":245344,"/size":9,"@id":"sub_0003BE60"}
+{"/cfg_edges":[],"/instructions":[],"/rva":314700,"/size":190,"@id":"sub_0004CD4C"}
+{"/cfg_edges":[],"/instructions":[],"/rva":315160,"/size":98,"@id":"sub_0004CF18"}
+{"/cfg_edges":[],"/instructions":[],"/rva":532944,"/size":19,"@id":"sub_000821D0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":556208,"/size":18,"@id":"sub_00087CB0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":600000,"/size":300,"@id":"sub_000927C0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":669232,"/size":461,"@id":"sub_000A3630"}
+{"/cfg_edges":[],"/instructions":[],"/rva":672108,"/size":1149,"@id":"sub_000A416C"}
+{"/cfg_edges":[],"/instructions":[],"/rva":687572,"/size":146,"@id":"sub_000A7DD4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":823516,"/size":8,"@id":"sub_000C90DC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":848529,"/size":126,"@id":"sub_000CF291"}
+{"/cfg_edges":[],"/instructions":[],"/rva":852849,"/size":40,"@id":"sub_000D0371"}

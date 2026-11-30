@@ -1,20 +1,11 @@
-{"@id":"<lambda_7f06873cfc7caffe38a265eafd58a136>::operator()<long (__cdecl*)(_D3DKMT_CLOSEADAPTER const *)>","symbol_ids":["<lambda_7f06873cfc7caffe38a265eafd58a136>::operator()<long (__cdecl*)(_D3DKMT_CLOSEADAPTER const *)>"]}
-{"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_SETDISPLAYMODE const *)>","symbol_ids":["<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_SETDISPLAYMODE const *)>"]}
-{"@id":"??$Sample@$0BI@@@YAXPEAEPEAM@Z","symbol_ids":["??$Sample@$0BI@@@YAXPEAEPEAM@Z"]}
-{"@id":"??$_Uninitialized_move@PEAV?$CComPtr@UID3D11Fence@@@ATL@@V?$allocator@V?$CComPtr@UID3D11Fence@@@ATL@@@std@@@std@@YAPEAV?$CComPtr@UID3D11Fence@@@ATL@@QEAV12@0PEAV12@AEAV?$allocator@V?$CComPtr@UID3D11Fence@@@ATL@@@0@@Z","symbol_ids":["??$_Uninitialized_move@PEAV?$CComPtr@UID3D11Fence@@@ATL@@V?$allocator@V?$CComPtr@UID3D11Fence@@@ATL@@@std@@@std@@YAPEAV?$CComPtr@UID3D11Fence@@@ATL@@QEAV12@0PEAV12@AEAV?$allocator@V?$CComPtr@UID3D11Fence@@@ATL@@@0@@Z","??$_Uninitialized_move@PEAV?$CComPtr@UID3D12DescriptorHeap@@@ATL@@V?$allocator@V?$CComPtr@UID3D12DescriptorHeap@@@ATL@@@std@@@std@@YAPEAV?$CComPtr@UID3D12DescriptorHeap@@@ATL@@QEAV12@0PEAV12@AEAV?$allocator@V?$CComPtr@UID3D12DescriptorHeap@@@ATL@@@0@@Z","??$_Uninitialized_move@PEAV?$CComPtr@UID3D12GraphicsCommandList@@@ATL@@V?$allocator@V?$CComPtr@UID3D12GraphicsCommandList@@@ATL@@@std@@@std@@YAPEAV?$CComPtr@UID3D12GraphicsCommandList@@@ATL@@QEAV12@0PEAV12@AEAV?$allocator@V?$CComPtr@UID3D12GraphicsCommandList@@@ATL@@@0@@Z","??$_Uninitialized_move@PEAV?$CComPtr@UID3D12Heap@@@ATL@@V?$allocator@V?$CComPtr@UID3D12Heap@@@ATL@@@std@@@std@@YAPEAV?$CComPtr@UID3D12Heap@@@ATL@@QEAV12@0PEAV12@AEAV?$allocator@V?$CComPtr@UID3D12Heap@@@ATL@@@0@@Z","??$_Uninitialized_move@PEAV?$CComPtr@UID3D12Resource@@@ATL@@V?$allocator@V?$CComPtr@UID3D12Resource@@@ATL@@@std@@@std@@YAPEAV?$CComPtr@UID3D12Resource@@@ATL@@QEAV12@0PEAV12@AEAV?$allocator@V?$CComPtr@UID3D12Resource@@@ATL@@@0@@Z"]}
-{"@id":"??0CSourceBitsDIBSection@@QEAA@AEBUDXGI_SURFACE_DESC@@PEAPEAUHDC__@@@Z","symbol_ids":["??0CSourceBitsDIBSection@@QEAA@AEBUDXGI_SURFACE_DESC@@PEAPEAUHDC__@@@Z"]}
-{"@id":"??0DCompositionSprite@CLazyModule@@QEAA@$$QEAU01@@Z","symbol_ids":["??0DCompositionSprite@CLazyModule@@QEAA@$$QEAU01@@Z"]}
-{"@id":"??1CETWEvent_IDXGISwapChain_GetContainingOutput@@QEAA@XZ","symbol_ids":["??1CETWEvent_IDXGISwapChain_GetContainingOutput@@QEAA@XZ"]}
-{"@id":"?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WOI@EAAKXZ","symbol_ids":["?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WOI@EAAKXZ"]}
-{"@id":"?OnPrintScreen@CDXGISwapChain@@QEAAH_K@Z","symbol_ids":["?OnPrintScreen@CDXGISwapChain@@QEAAH_K@Z"]}
-{"@id":"?Release@?$CComObject@VCDXGIOutput@@@ATL@@WLA@EAAKXZ","symbol_ids":["?Release@?$CComObject@VCDXGIOutput@@@ATL@@WLA@EAAKXZ"]}
-{"@id":"?Release@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WLA@EAAKXZ","symbol_ids":["?Release@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WLA@EAAKXZ"]}
-{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_AutoSR_ProxyCreateOn12@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_AutoSR_ProxyCreateOn12@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
-{"@id":"RtlUnicodeStringCopy","symbol_ids":["RtlUnicodeStringCopy"]}
-{"@id":"SdbReleaseDatabase$filt$0","symbol_ids":["SdbReleaseDatabase$filt$0"]}
-{"@id":"`<lambda_5ba781288c6404e3e8a0f12cc20d39a7>::operator()'::`1'::dtor$2","symbol_ids":["`<lambda_5ba781288c6404e3e8a0f12cc20d39a7>::operator()'::`1'::dtor$2"]}
-{"@id":"`CDXGIOutput::GetActivePathAndMode'::`1'::dtor$1","symbol_ids":["`CDXGIOutput::GetActivePathAndMode'::`1'::dtor$1"]}
-{"@id":"`CDXGISwapChain::PresentImplCore'::`1'::dtor$9","symbol_ids":["`CDXGISwapChain::PresentImplCore'::`1'::dtor$9"]}
-{"@id":"`RenderPassDx12::CRenderPassQuad::CreateCBSRDescriptor'::`1'::catch$0","symbol_ids":["`RenderPassDx12::CRenderPassQuad::CreateCBSRDescriptor'::`1'::catch$0","`RenderPassDx12::CRenderPassQuad::CreateRenderTargetDescriptor'::`1'::catch$0","`RenderPassDx12::CRenderPassQuad::Initialize'::`1'::catch$2","`SREffectRenderPassDx12::CShaderRenderPass::CreateCBSRDescriptor'::`1'::catch$0","`SREffectRenderPassDx12::CShaderRenderPass::CreateRenderTargetDescriptor'::`1'::catch$0","`SREffectRenderPassDx12::CShaderRenderPass::Initialize'::`1'::catch$2"]}
-{"@id":"`SAdapterDesc::GetAdapterIndexByGpuPreference'::`1'::dtor$0","symbol_ids":["`SAdapterDesc::GetAdapterIndexByGpuPreference'::`1'::dtor$0"]}
-{"@id":"`wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::apartment_variable_storage::apartment_variable_storage'::`1'::dtor$1","symbol_ids":["`wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::apartment_variable_storage::apartment_variable_storage'::`1'::dtor$1"]}
+{"@id":"sub_000032E0","symbol_ids":["sub_000032E0"]}
+{"@id":"sub_000398C0","symbol_ids":["sub_000398C0"]}
+{"@id":"sub_000404F8","symbol_ids":["sub_000404F8"]}
+{"@id":"sub_0004C520","symbol_ids":["sub_0004C520"]}
+{"@id":"sub_00058A70","symbol_ids":["sub_00058A70"]}
+{"@id":"sub_0005C8B0","symbol_ids":["sub_0005C8B0"]}
+{"@id":"sub_000787E8","symbol_ids":["sub_000787E8"]}
+{"@id":"sub_0007F28C","symbol_ids":["sub_0007F28C"]}
+{"@id":"sub_00086EA4","symbol_ids":["sub_00086EA4"]}
+{"@id":"sub_0008BFC8","symbol_ids":["sub_0008BFC8"]}
+{"@id":"sub_000AF8D8","symbol_ids":["sub_000AF8D8"]}
