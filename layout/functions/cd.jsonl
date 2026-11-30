@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":532352,"/size":160,"@id":"?AdjustPresentLimitSemaphore@CD3D12Device@@AEAAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":532448,"/size":160,"@id":"?AdjustPresentLimitSemaphore@CD3D12Device@@AEAAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":60496,"/size":395,"@id":"?FinalRelease@CDXGIOutput@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":435796,"/size":350,"@id":"?GetListOfNotPresentingFullscreenSwapChains@CDXGIFactory@@QEAAXPEAV?$list@PEAVCDXGISwapChain@@V?$allocator@PEAVCDXGISwapChain@@@std@@@std@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":435892,"/size":350,"@id":"?GetListOfNotPresentingFullscreenSwapChains@CDXGIFactory@@QEAAXPEAV?$list@PEAVCDXGISwapChain@@V?$allocator@PEAVCDXGISwapChain@@@std@@@std@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":23632,"/size":196,"@id":"?SetHybridCrossAdapterFlip@CDXGISwapChain@@AEAAJ_NAEBU_LUID@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":546064,"/size":48,"@id":"?UCAddUse@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":193248,"/size":12,"@id":"`ATL::CComObject<CDXGIFactory>::CreateInstance'::`1'::dtor$3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":456179,"/size":12,"@id":"`CDXGISwapChain::CreateProxyFlipHelper'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":200176,"/size":95,"@id":"`__ArrayUnwind'::`1'::filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":200784,"/size":12,"@id":"`dynamic atexit destructor for 'ProxyWindowClass''#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":417109,"/size":56,"@id":"`std::vector<SAdapterDesc,std::allocator<SAdapterDesc> >::_Emplace_reallocate<SAdapterDesc const &>'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":546160,"/size":48,"@id":"?UCAddUse@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":193344,"/size":12,"@id":"`ATL::CComObject<CDXGIFactory>::CreateInstance'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":456275,"/size":12,"@id":"`CDXGISwapChain::CreateProxyFlipHelper'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200272,"/size":95,"@id":"`__ArrayUnwind'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200880,"/size":12,"@id":"`dynamic atexit destructor for 'ProxyWindowClass''#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":417205,"/size":56,"@id":"`std::vector<SAdapterDesc,std::allocator<SAdapterDesc> >::_Emplace_reallocate<SAdapterDesc const &>'::`1'::catch$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":164760,"/size":84,"@id":"swscanf_s"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4448,"/size":16,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeStagingSRUMFeatureReporting''"}

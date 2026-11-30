@@ -2,10 +2,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":127796,"/size":92,"@id":"??1GameConfigStore@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":92368,"/size":64,"@id":"?GetAdapterLuid@CDXGIOutput@@QEBA?AU_LUID@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":133952,"/size":32,"@id":"?GetDDIHandle@CD3D12Resource@@UEAAJPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":599436,"/size":542,"@id":"?Initialize@CRenderPassQuad@RenderPassDx12@@QEAAJW4DXGI_FORMAT@@0PEAUID3D12Device4@@PEAUID3D12CommandQueue@@AEAV?$shared_ptr@VCGrfxPipelineState@RenderPassDx12@@@std@@AEAV?$shared_ptr@VCShaderResourceBuilderDx12@RenderPassDx12@@@7@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":599532,"/size":542,"@id":"?Initialize@CRenderPassQuad@RenderPassDx12@@QEAAJW4DXGI_FORMAT@@0PEAUID3D12Device4@@PEAUID3D12CommandQueue@@AEAV?$shared_ptr@VCGrfxPipelineState@RenderPassDx12@@@std@@AEAV?$shared_ptr@VCShaderResourceBuilderDx12@RenderPassDx12@@@7@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":31068,"/size":337,"@id":"?ReportUsageToServiceDirect@details@wil@@YAHPEAUwil_details_FeatureReportingCache@@IHHW4wil_details_ServiceReportingKind@@I_KE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":504528,"/size":220,"@id":"?UnregisterVideoMemoryBudgetChangeNotification@CDXGIAdapter@@UEAAXK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":563224,"/size":812,"@id":"SdbpGetRegistryMatchingAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504624,"/size":220,"@id":"?UnregisterVideoMemoryBudgetChangeNotification@CDXGIAdapter@@UEAAXK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":563320,"/size":812,"@id":"SdbpGetRegistryMatchingAttributes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":171653,"/size":139,"@id":"__imp_load_SetRestrictedErrorInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":371158,"/size":62,"@id":"`CDXGIOutput::DuplicateOutputInternal'::`1'::catch$4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":191252,"/size":12,"@id":"`CDXGISwapChain::InitializeSwapChainDeviceState'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":371254,"/size":62,"@id":"`CDXGIOutput::DuplicateOutputInternal'::`1'::catch$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":191348,"/size":12,"@id":"`CDXGISwapChain::InitializeSwapChainDeviceState'::`1'::dtor$0"}

@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":395140,"/size":84,"@id":"??1?$list@PEAVCDXGIAdapter@@V?$allocator@PEAVCDXGIAdapter@@@std@@@std@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":211716,"/size":291,"@id":"?ApplicationPresentationModeImpl@CDXGIFactory@@QEAAJPEAUHWND__@@PEAXPEAW4DXGI_APPLICATION_PRESENT_MODE@@AEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":469952,"/size":240,"@id":"?GetRotation@CDXGISwapChain@@UEAAJPEAW4DXGI_MODE_ROTATION@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":395236,"/size":84,"@id":"??1?$list@PEAVCDXGIAdapter@@V?$allocator@PEAVCDXGIAdapter@@@std@@@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211812,"/size":291,"@id":"?ApplicationPresentationModeImpl@CDXGIFactory@@QEAAJPEAUHWND__@@PEAXPEAW4DXGI_APPLICATION_PRESENT_MODE@@AEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":470048,"/size":240,"@id":"?GetRotation@CDXGISwapChain@@UEAAJPEAW4DXGI_MODE_ROTATION@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":125120,"/size":64,"@id":"?wil_details_GetNtDllModuleHandle@@YAPEAUHINSTANCE__@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":534424,"/size":30,"@id":"`CD3D12Device::CreateFence'::`1'::catch$7"}
-{"/cfg_edges":[],"/instructions":[],"/rva":431045,"/size":12,"@id":"`CDXGIFactory::DumpObject'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":436158,"/size":75,"@id":"`CDXGIFactory::GetListOfNotPresentingFullscreenSwapChains'::`1'::catch$23"}
-{"/cfg_edges":[],"/instructions":[],"/rva":328125,"/size":12,"@id":"`CDXGIOutputDuplication::Initialize'::`1'::dtor$6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":534520,"/size":30,"@id":"`CD3D12Device::CreateFence'::`1'::catch$7"}
+{"/cfg_edges":[],"/instructions":[],"/rva":431141,"/size":12,"@id":"`CDXGIFactory::DumpObject'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":436254,"/size":75,"@id":"`CDXGIFactory::GetListOfNotPresentingFullscreenSwapChains'::`1'::catch$23"}
+{"/cfg_edges":[],"/instructions":[],"/rva":328221,"/size":12,"@id":"`CDXGIOutputDuplication::Initialize'::`1'::dtor$6"}
 {"/cfg_edges":[],"/instructions":[],"/rva":162568,"/size":32,"@id":"atexit"}

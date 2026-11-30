@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":590836,"/size":84,"@id":"??$_Uninitialized_fill_n@V?$allocator@I@std@@@std@@YAPEAIPEAI_KAEBIAEAV?$allocator@I@0@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":333028,"/size":124,"@id":"??0?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@QEAA@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":590932,"/size":84,"@id":"??$_Uninitialized_fill_n@V?$allocator@I@std@@@std@@YAPEAIPEAI_KAEBIAEAV?$allocator@I@0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":333124,"/size":124,"@id":"??0?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@QEAA@PEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":127392,"/size":22,"@id":"??1?$CComPtr@UIDXGIResource@@@ATL@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":497952,"/size":48,"@id":"?GetParent@CDXGISwapChainDWMLegacy@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":330840,"/size":208,"@id":"?InitThread@?$ThreadAffinitizedWorkerThread@W4MUTEX_COMMANDS@@@@IEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":438432,"/size":32,"@id":"?LOLeave@CDXGIFactory@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":498048,"/size":48,"@id":"?GetParent@CDXGISwapChainDWMLegacy@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":330936,"/size":208,"@id":"?InitThread@?$ThreadAffinitizedWorkerThread@W4MUTEX_COMMANDS@@@@IEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":438528,"/size":32,"@id":"?LOLeave@CDXGIFactory@@UEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":121808,"/size":173,"@id":"?RegisterOcclusionStatusEvent@CDXGIFactory@@UEAAJPEAXPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":119952,"/size":112,"@id":"?WilApiImpl_GetFeatureEnabledState@details@wil@@YA?AW4FEATURE_ENABLED_STATE@@IW4FEATURE_CHANGE_TIME@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":414344,"/size":108,"@id":"?_Reallocate_exactly@?$vector@PEAVCDXGISwapChain@@V?$allocator@PEAVCDXGISwapChain@@@std@@@std@@AEAAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":573688,"/size":164,"@id":"SdbpGetProcessHostGuestArchitectures"}
+{"/cfg_edges":[],"/instructions":[],"/rva":414440,"/size":108,"@id":"?_Reallocate_exactly@?$vector@PEAVCDXGISwapChain@@V?$allocator@PEAVCDXGISwapChain@@@std@@@std@@AEAAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":573784,"/size":164,"@id":"SdbpGetProcessHostGuestArchitectures"}

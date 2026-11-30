@@ -1,14 +1,14 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":347576,"/size":260,"@id":"??$StretchScanline@$0FI@$0BI@@@YAXPEAEII0II@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":581632,"/size":96,"@id":"??1CHDRConverterDx11@@UEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":361760,"/size":64,"@id":"??_E?$CComObject@VCDXGIOutputDuplication@@@ATL@@UEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":441008,"/size":32,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":338028,"/size":136,"@id":"?_Change_array@?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@AEAAXQEAUSOutputDesc@@_K1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":347672,"/size":260,"@id":"??$StretchScanline@$0FI@$0BI@@@YAXPEAEII0II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":581728,"/size":96,"@id":"??1CHDRConverterDx11@@UEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":361856,"/size":64,"@id":"??_E?$CComObject@VCDXGIOutputDuplication@@@ATL@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":441104,"/size":32,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":338124,"/size":136,"@id":"?_Change_array@?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@AEAAXQEAUSOutputDesc@@_K1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":31564,"/size":64,"@id":"?destroy@?$manually_managed_shutdown_aware_object@VFeatureStateManager@details@wil@@@wil@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":552084,"/size":685,"@id":"SdbInitDatabaseEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":568196,"/size":12,"@id":"SdbOpenDatabase"}
-{"/cfg_edges":[],"/instructions":[],"/rva":572880,"/size":256,"@id":"SdbpGetPathCustomSdb"}
+{"/cfg_edges":[],"/instructions":[],"/rva":552180,"/size":685,"@id":"SdbInitDatabaseEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":568292,"/size":12,"@id":"SdbOpenDatabase"}
+{"/cfg_edges":[],"/instructions":[],"/rva":572976,"/size":256,"@id":"SdbpGetPathCustomSdb"}
 {"/cfg_edges":[],"/instructions":[],"/rva":164536,"/size":12,"@id":"_o_ceil"}
-{"/cfg_edges":[],"/instructions":[],"/rva":198980,"/size":30,"@id":"`ATL::CComCreator<ATL::CComCachedTearOffObject<CDXGISwapChainDWMLegacy> >::CreateInstance'::`1'::catch$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":197603,"/size":12,"@id":"`CDestructionNotifier::Destroy'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":412249,"/size":12,"@id":"`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":434977,"/size":99,"@id":"`FullscreenWatchdogThreadWorker'::`1'::catch$61"}
+{"/cfg_edges":[],"/instructions":[],"/rva":199076,"/size":30,"@id":"`ATL::CComCreator<ATL::CComCachedTearOffObject<CDXGISwapChainDWMLegacy> >::CreateInstance'::`1'::catch$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197699,"/size":12,"@id":"`CDestructionNotifier::Destroy'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":412345,"/size":12,"@id":"`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":435073,"/size":99,"@id":"`FullscreenWatchdogThreadWorker'::`1'::catch$61"}

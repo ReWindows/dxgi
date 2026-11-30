@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":221504,"/size":32,"@id":"?QueryInterface@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":190048,"/size":32,"@id":"?SetPrivateData@CDXGISwapChain@@WLI@EAAJAEBU_GUID@@IPEBX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":191136,"/size":16,"@id":"?SetPrivateDataInterface@CD3D12Resource@@W7EAAJAEBU_GUID@@PEBUIUnknown@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":221600,"/size":32,"@id":"?QueryInterface@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":190144,"/size":32,"@id":"?SetPrivateData@CDXGISwapChain@@WLI@EAAJAEBU_GUID@@IPEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":191232,"/size":16,"@id":"?SetPrivateDataInterface@CD3D12Resource@@W7EAAJAEBU_GUID@@PEBUIUnknown@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":36800,"/size":260,"@id":"?SubscribeFeatureStateCacheToConfigurationChanges@EnabledStateManager@details@wil@@QEAAXPEATwil_details_FeatureStateCache@@W4wil_FeatureChangeTime@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":412936,"/size":108,"@id":"?_Change_array@?$vector@GV?$allocator@G@std@@@std@@AEAAXQEAG_K1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":566856,"/size":96,"@id":"SdbGetFirstChild"}
+{"/cfg_edges":[],"/instructions":[],"/rva":413032,"/size":108,"@id":"?_Change_array@?$vector@GV?$allocator@G@std@@@std@@AEAAXQEAG_K1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":566952,"/size":96,"@id":"SdbGetFirstChild"}
 {"/cfg_edges":[],"/instructions":[],"/rva":169147,"/size":139,"@id":"__imp_load_OpenClipboard"}
 {"/cfg_edges":[],"/instructions":[],"/rva":164378,"/size":12,"@id":"_cexit"}
 {"/cfg_edges":[],"/instructions":[],"/rva":175222,"/size":12,"@id":"`CD3D12Device::OpenSharedResource1Extended'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":379318,"/size":43,"@id":"`CDXGIOutput::GetDisplaySurfaceDataForDIB'::`1'::catch$10"}
+{"/cfg_edges":[],"/instructions":[],"/rva":379414,"/size":43,"@id":"`CDXGIOutput::GetDisplaySurfaceDataForDIB'::`1'::catch$10"}
