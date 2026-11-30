@@ -7,6 +7,8 @@
 {"@id":"?DuplicateOutput1@CDXGIOutput@@UEAAJPEAUIUnknown@@IIPEBW4DXGI_FORMAT@@PEAPEAUIDXGIOutputDuplication@@@Z","symbol_ids":["?DuplicateOutput1@CDXGIOutput@@UEAAJPEAUIUnknown@@IIPEBW4DXGI_FORMAT@@PEAPEAUIDXGIOutputDuplication@@@Z"]}
 {"@id":"?DuplicateOutput@CDXGIOutput@@UEAAJPEAUIUnknown@@PEAPEAUIDXGIOutputDuplication@@@Z","symbol_ids":["?DuplicateOutput@CDXGIOutput@@UEAAJPEAUIUnknown@@PEAPEAUIDXGIOutputDuplication@@@Z"]}
 {"@id":"?FLOAT_to_SRGB@@YAMM@Z","symbol_ids":["?FLOAT_to_SRGB@@YAMM@Z"]}
+{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_MTestUx15@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_MTestUx15@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
+{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_03_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_03_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
 {"@id":"?InitThread@?$ThreadAffinitizedWorkerThread@W4ProxyWindowCommands@@@@IEAAJXZ","symbol_ids":["?InitThread@?$ThreadAffinitizedWorkerThread@W4ProxyWindowCommands@@@@IEAAJXZ"]}
 {"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@W7EAAKXZ","symbol_ids":["?Release@?$CComObject@VCDXGIFactory@@@ATL@@W7EAAKXZ"]}
 {"@id":"?Release@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WHI@EAAKXZ","symbol_ids":["?Release@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WHI@EAAKXZ"]}
@@ -18,3 +20,4 @@
 {"@id":"`CDXGISwapChain::PresentImpl'::`1'::dtor$2","symbol_ids":["`CDXGISwapChain::PresentImpl'::`1'::dtor$2"]}
 {"@id":"`wil::details::ResultFromCaughtException_CppWinRt'::`1'::catch$2","symbol_ids":["`wil::details::ResultFromCaughtException_CppWinRt'::`1'::catch$2"]}
 {"@id":"`wil::details::apartment_variable_base<0,wil::apartment_variable_platform>::clear_all_apartments_async$_ResumeCoro$1'::`1'::dtor$3","symbol_ids":["`wil::details::apartment_variable_base<0,wil::apartment_variable_platform>::clear_all_apartments_async$_ResumeCoro$1'::`1'::dtor$3"]}
+{"@id":"tip_details_GetKernelBaseModuleHandle","symbol_ids":["tip_details_GetKernelBaseModuleHandle"]}

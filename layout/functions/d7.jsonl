@@ -1,11 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":301052,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_PRESENT_MULTIPLANE_OVERLAY2 const *)>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49560,"/size":344,"@id":"??$_Resize_reallocate@U_Value_init_tag@std@@@?$vector@UDISPLAYCONFIG_PATH_INFO@@V?$allocator@UDISPLAYCONFIG_PATH_INFO@@@std@@@std@@AEAAX_KAEBU_Value_init_tag@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":355736,"/size":60,"@id":"??$_Uninitialized_value_construct_n@V?$allocator@UDISPLAYCONFIG_MODE_INFO@@@std@@@std@@YAPEAUDISPLAYCONFIG_MODE_INFO@@PEAU1@_KAEAV?$allocator@UDISPLAYCONFIG_MODE_INFO@@@0@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":611612,"/size":332,"@id":"?Convert@CD3D12Device@@QEAAJPEAUIDXGIResource@@II0PEAUID3D12Fence@@_KPEAUISwapChainEffect@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":376988,"/size":6444,"@id":"?ConvertingRotatingStretchBltImpl@@YAXAEBUDXGI_MAPPED_RECT@@AEBUDXGI_SURFACE_DESC@@W4DXGI_MODE_ROTATION@@01PEAUIDXGIFactory@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":217696,"/size":64,"@id":"?GetFrameStatisticsMedia@CDXGISwapChain@@UEAAJPEAUDXGI_FRAME_STATISTICS_MEDIA@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":326212,"/size":48,"@id":"?ReleaseMutex@details@wil@@YAXPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":248456,"/size":160,"@id":"?Unsubscribe@SubscriptionList@details_abi@wil@@QEAAXAEAVsrwlock@3@PEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":430468,"/size":348,"@id":"?WaitForLinkConfigDone@CDXGIOutput@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":657408,"/size":9,"@id":"std::_Func_impl_no_alloc<<lambda_118ec12306b1fd365d32913d80dcee15>,void>::_Do_call"}
-{"/cfg_edges":[],"/instructions":[],"/rva":366048,"/size":96,"@id":"wil_StagingConfig_LogStagedFeatureUsage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":294348,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_PRESENT_MULTIPLANE_OVERLAY2 const *)>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50216,"/size":344,"@id":"??$_Resize_reallocate@U_Value_init_tag@std@@@?$vector@UDISPLAYCONFIG_PATH_INFO@@V?$allocator@UDISPLAYCONFIG_PATH_INFO@@@std@@@std@@AEAAX_KAEBU_Value_init_tag@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":351096,"/size":60,"@id":"??$_Uninitialized_value_construct_n@V?$allocator@UDISPLAYCONFIG_MODE_INFO@@@std@@@std@@YAPEAUDISPLAYCONFIG_MODE_INFO@@PEAU1@_KAEAV?$allocator@UDISPLAYCONFIG_MODE_INFO@@@0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":644124,"/size":332,"@id":"?Convert@CD3D12Device@@QEAAJPEAUIDXGIResource@@II0PEAUID3D12Fence@@_KPEAUISwapChainEffect@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":374188,"/size":6444,"@id":"?ConvertingRotatingStretchBltImpl@@YAXAEBUDXGI_MAPPED_RECT@@AEBUDXGI_SURFACE_DESC@@W4DXGI_MODE_ROTATION@@01PEAUIDXGIFactory@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":509152,"/size":236,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_12_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203456,"/size":64,"@id":"?GetFrameStatisticsMedia@CDXGISwapChain@@UEAAJPEAUDXGI_FRAME_STATISTICS_MEDIA@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":319508,"/size":48,"@id":"?ReleaseMutex@details@wil@@YAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":235832,"/size":160,"@id":"?Unsubscribe@SubscriptionList@details_abi@wil@@QEAAXAEAVsrwlock@3@PEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":431460,"/size":348,"@id":"?WaitForLinkConfigDone@CDXGIOutput@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":689920,"/size":9,"@id":"std::_Func_impl_no_alloc<<lambda_118ec12306b1fd365d32913d80dcee15>,void>::_Do_call"}
+{"/cfg_edges":[],"/instructions":[],"/rva":361520,"/size":96,"@id":"wil_StagingConfig_LogStagedFeatureUsage"}

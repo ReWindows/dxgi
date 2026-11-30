@@ -16,4 +16,3 @@
 {"@id":"__imp_load_GetWindow","symbol_ids":["__imp_load_GetWindow"]}
 {"@id":"__scrt_dllmain_crt_thread_detach","symbol_ids":["__scrt_dllmain_crt_thread_detach"]}
 {"@id":"wil::details::`dynamic initializer for 'g_enabledStateManager''","symbol_ids":["wil::details::`dynamic initializer for 'g_enabledStateManager''"]}
-{"@id":"wil::details::lambda_call<<lambda_7d08c9e141bab4f1070d8a6da5c829f1> >::~lambda_call<<lambda_7d08c9e141bab4f1070d8a6da5c829f1> >","symbol_ids":["wil::details::lambda_call<<lambda_7d08c9e141bab4f1070d8a6da5c829f1> >::~lambda_call<<lambda_7d08c9e141bab4f1070d8a6da5c829f1> >"]}

@@ -1,17 +1,18 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":300900,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_WAITFORSYNCHRONIZATIONOBJECTFROMGPU const *)>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":674292,"/size":200,"@id":"??$_Emplace@U?$pair@KV?$function@$$A6AXXZ@std@@@std@@@?$_Tree@V?$_Tmap_traits@KV?$function@$$A6AXXZ@std@@U?$less@K@2@V?$allocator@U?$pair@$$CBKV?$function@$$A6AXXZ@std@@@std@@@2@$0A@@std@@@std@@IEAA?AU?$pair@PEAU?$_Tree_node@U?$pair@$$CBKV?$function@$$A6AXXZ@std@@@std@@PEAX@std@@_N@1@$$QEAU?$pair@KV?$function@$$A6AXXZ@std@@@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":318320,"/size":520,"@id":"??$emplace@AEBUSOutputDesc@@@?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@QEAA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@USOutputDesc@@@std@@@std@@@1@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@USOutputDesc@@@std@@@std@@@1@AEBUSOutputDesc@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":294348,"/size":160,"@id":"??0?$CUseCountedObject@VCD3D12Resource@@@@QEAA@PEAXAEBUTConstructorArgs@CD3D12Resource@@PEAUILockOwner@@AEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":518676,"/size":64,"@id":"??0hstring@winrt@@QEAA@AEBU01@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":501292,"/size":108,"@id":"??1CETWEvent_IDXGIOutput_TakeOwnership@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":659880,"/size":84,"@id":"??1CGrfxPipelineState@RenderPassDx12@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":426588,"/size":96,"@id":"??R?$unique_usecntptr_deleter@UID3D11DeviceContext5@@@@QEBAXPEAUID3D11DeviceContext5@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":520704,"/size":64,"@id":"??_E?$promise_base@Upromise_type@?$coroutine_traits@UIAsyncAction@Foundation@Windows@winrt@@PEAU?$apartment_variable_base@$0A@Uapartment_variable_platform@wil@@@details@wil@@@experimental@std@@UIAsyncAction@Foundation@Windows@winrt@@X@impl@winrt@@UEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":594896,"/size":36,"@id":"?UCQueryInterface@CPublicUseCountWatcher@@UEAAJKAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":548452,"/size":76,"@id":"?get_apartment_type@impl@winrt@@YA?AU?$pair@HH@std@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":468557,"/size":12,"@id":"TrySubmitThreadpoolCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":465278,"/size":139,"@id":"__imp_load_GetPackagesByPackageFamily"}
-{"/cfg_edges":[],"/instructions":[],"/rva":749056,"/size":12,"@id":"`CDXGIAdapter::RegisterVideoMemoryBudgetChangeNotificationEvent'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":764499,"/size":50,"@id":"`CDXGIIndirectSwapChain::AddBuffer'::`1'::catch$5"}
-{"/cfg_edges":[],"/instructions":[],"/rva":764744,"/size":12,"@id":"`CUseCountedObject<CD3D12Fence>::CUseCountedObject<CD3D12Fence>'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":759903,"/size":40,"@id":"`std::vector<SOutputDesc,std::allocator<SOutputDesc> >::_Emplace_reallocate<SOutputDesc>'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":294196,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_WAITFORSYNCHRONIZATIONOBJECTFROMGPU const *)>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":706804,"/size":200,"@id":"??$_Emplace@U?$pair@KV?$function@$$A6AXXZ@std@@@std@@@?$_Tree@V?$_Tmap_traits@KV?$function@$$A6AXXZ@std@@U?$less@K@2@V?$allocator@U?$pair@$$CBKV?$function@$$A6AXXZ@std@@@std@@@2@$0A@@std@@@std@@IEAA?AU?$pair@PEAU?$_Tree_node@U?$pair@$$CBKV?$function@$$A6AXXZ@std@@@std@@PEAX@std@@_N@1@$$QEAU?$pair@KV?$function@$$A6AXXZ@std@@@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":311616,"/size":520,"@id":"??$emplace@AEBUSOutputDesc@@@?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@QEAA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@USOutputDesc@@@std@@@std@@@1@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@USOutputDesc@@@std@@@std@@@1@AEBUSOutputDesc@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":287644,"/size":160,"@id":"??0?$CUseCountedObject@VCD3D12Resource@@@@QEAA@PEAXAEBUTConstructorArgs@CD3D12Resource@@PEAUILockOwner@@AEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":539604,"/size":64,"@id":"??0hstring@winrt@@QEAA@AEBU01@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":358240,"/size":48,"@id":"??1?$unique_storage@U?$resource_policy@PEAU_RTL_CRITICAL_SECTION@@P6AXPEAU1@@Z$1?LeaveCriticalSection@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":502748,"/size":108,"@id":"??1CETWEvent_IDXGIOutput_TakeOwnership@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":692392,"/size":84,"@id":"??1CGrfxPipelineState@RenderPassDx12@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":427580,"/size":96,"@id":"??R?$unique_usecntptr_deleter@UID3D11DeviceContext5@@@@QEBAXPEAUID3D11DeviceContext5@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":541632,"/size":64,"@id":"??_E?$promise_base@Upromise_type@?$coroutine_traits@UIAsyncAction@Foundation@Windows@winrt@@PEAU?$apartment_variable_base@$0A@Uapartment_variable_platform@wil@@@details@wil@@@experimental@std@@UIAsyncAction@Foundation@Windows@winrt@@X@impl@winrt@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":620352,"/size":36,"@id":"?UCQueryInterface@CPublicUseCountWatcher@@UEAAJKAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":569556,"/size":76,"@id":"?get_apartment_type@impl@winrt@@YA?AU?$pair@HH@std@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":469597,"/size":12,"@id":"TrySubmitThreadpoolCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":466270,"/size":139,"@id":"__imp_load_GetPackagesByPackageFamily"}
+{"/cfg_edges":[],"/instructions":[],"/rva":781536,"/size":12,"@id":"`CDXGIAdapter::RegisterVideoMemoryBudgetChangeNotificationEvent'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":796995,"/size":50,"@id":"`CDXGIIndirectSwapChain::AddBuffer'::`1'::catch$5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":797240,"/size":12,"@id":"`CUseCountedObject<CD3D12Fence>::CUseCountedObject<CD3D12Fence>'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":792399,"/size":40,"@id":"`std::vector<SOutputDesc,std::allocator<SOutputDesc> >::_Emplace_reallocate<SOutputDesc>'::`1'::catch$0"}

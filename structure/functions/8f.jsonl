@@ -18,3 +18,4 @@
 {"@id":"`CDXGIFactory::ApplyDynamicSwitchPreference'::`1'::dtor$1","symbol_ids":["`CDXGIFactory::ApplyDynamicSwitchPreference'::`1'::dtor$1"]}
 {"@id":"`CDXGIOutput::FindClosestMatchingModeImpl'::`1'::catch$11","symbol_ids":["`CDXGIOutput::FindClosestMatchingModeImpl'::`1'::catch$11"]}
 {"@id":"`std::_Hash<std::_Umap_traits<HWND__ *,CLazyModule::DCompositionInfo,std::_Uhash_compare<HWND__ *,std::hash<HWND__ *>,std::equal_to<HWND__ *> >,std::allocator<std::pair<HWND__ * const,CLazyModule::DCompositionInfo> >,0> >::emplace<HWND__ * &,CLazyModule::DCompositionInfo>'::`1'::dtor$1","symbol_ids":["`std::_Hash<std::_Umap_traits<HWND__ *,CLazyModule::DCompositionInfo,std::_Uhash_compare<HWND__ *,std::hash<HWND__ *>,std::equal_to<HWND__ *> >,std::allocator<std::pair<HWND__ * const,CLazyModule::DCompositionInfo> >,0> >::emplace<HWND__ * &,CLazyModule::DCompositionInfo>'::`1'::dtor$1"]}
+{"@id":"memcpy_s#1","symbol_ids":["memcpy_s"]}

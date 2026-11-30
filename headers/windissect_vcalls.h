@@ -6080,6 +6080,30 @@ inline void CLockOwner_vslot_4_LOLeave(void* self) {
     return function_ptr(self);
 }
 
+// Slot 0; identity_ambiguous=false; ABI-equivalent=true.
+inline void tip2__details__merged_data_struct_DxgiTipTests___tip_DxgiEffectsTipTest__struct_4ab022fbb827738a_vslot_0_evaluate(void* self) {
+    using Fn = void (*)(void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[0]));
+    function_ptr(self);
+}
+
+// Slot 2; identity_ambiguous=false; ABI-equivalent=true.
+inline void tip2__details__merged_data_struct_DxgiTipTests___tip_DxgiEffectsTipTest__struct_4ab022fbb827738a_vslot_2_deserialize(void* self, void* p0) {
+    using Fn = void (*)(void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[2]));
+    function_ptr(self, p0);
+}
+
+// Slot 3; identity_ambiguous=false; ABI-equivalent=true.
+inline void tip2__details__merged_data_struct_DxgiTipTests___tip_DxgiEffectsTipTest__struct_4ab022fbb827738a_vslot_3_on_result(void* self, const void* p0) {
+    using Fn = void (*)(void*, const void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[3]));
+    function_ptr(self, p0);
+}
+
 // Slot 3; identity_ambiguous=false; ABI-equivalent=true.
 [[nodiscard]] inline std::int32_t CDestructionNotifier_vslot_3_RegisterDestructionCallback_10(void* self, void* p0, void* p1, void* p2) {
     using Fn = std::int32_t (*)(void*, void*, void*, void*);

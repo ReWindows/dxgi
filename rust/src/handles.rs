@@ -1019,6 +1019,9 @@ pub struct DXGI_EFFECT_STATE { _opaque: [u8; 0] }
 pub struct DetourBehaviors { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct DxgiTipTests__tip_DxgiEffectsTipTest { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct EnumAdapterByGpuPreferenceInfo { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -1296,6 +1299,45 @@ pub struct lambda_d93655bd33d44513d4ad201382c30aa7 { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct lambda_fee8cea507d2413a58be13acfb66740a { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct tip2_details { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct tip2_details_merged_data_struct_DxgiTipTests___tip_DxgiEffectsTipTest__struct_DxgiTipTests___tip_DxgiEffectsTipTest { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct tip2_details_shared_data_0__0__0 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct tip2_test_data_control_class_tip2__details__merged_data_struct_DxgiTipTests___tip_DxgiEffectsTipTest__struct_DxgiTipTests___tip_DxgiEffectsTipTest { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct tip2_test_state { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct tip2_tip_test_class_tip2__details__merged_data_struct_DxgiTipTests___tip_DxgiEffectsTipTest__struct_DxgiTipTests___tip_DxgiEffectsTipTest { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct tip2_vector_nothrow_struct_tip2__test_flag { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct tson { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct tson_details_stack_enum_tson__output_archive__node_type { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct tson_input_archive { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct tson_output_archive { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct tson_read_buffer { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct tson_write_buffer { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct type_info { _opaque: [u8; 0] }

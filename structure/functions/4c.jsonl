@@ -18,3 +18,4 @@
 {"@id":"`CDXGIFactory::MakeWindowAssociation'::`1'::catch$9","symbol_ids":["`CDXGIFactory::MakeWindowAssociation'::`1'::catch$9"]}
 {"@id":"`CLazyModule::InsertSwapChain'::`1'::catch$3","symbol_ids":["`CLazyModule::InsertSwapChain'::`1'::catch$3"]}
 {"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeResultHeader''","symbol_ids":["wil::details::`dynamic initializer for 'g_header_init_InitializeResultHeader''"]}
+{"@id":"wil::details::lambda_call<<lambda_74753ff78bc835b420b51fd1fc88bfc6> >::~lambda_call<<lambda_74753ff78bc835b420b51fd1fc88bfc6> >","symbol_ids":["wil::details::lambda_call<<lambda_74753ff78bc835b420b51fd1fc88bfc6> >::~lambda_call<<lambda_74753ff78bc835b420b51fd1fc88bfc6> >"]}

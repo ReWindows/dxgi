@@ -4,6 +4,7 @@
 {"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_AutoSR_Allow10BitAlways@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_AutoSR_Allow10BitAlways@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"?SetMaximumFrameLatency@CDXGISwapChain@@UEAAJI@Z","symbol_ids":["?SetMaximumFrameLatency@CDXGISwapChain@@UEAAJI@Z"]}
 {"@id":"?SetOrdinalAndTakeRef@CDXGIAdapter@@QEAAXIPEAVCDXGIFactory@@PEAUHINSTANCE__@@@Z","symbol_ids":["?SetOrdinalAndTakeRef@CDXGIAdapter@@QEAAXIPEAVCDXGIFactory@@PEAUHINSTANCE__@@@Z"]}
+{"@id":"?push_back@write_buffer@tson@@QEAA_NPEBX_K@Z","symbol_ids":["?push_back@write_buffer@tson@@QEAA_NPEBX_K@Z"]}
 {"@id":"?what@ResultException@wil@@UEBAPEBDXZ","symbol_ids":["?what@ResultException@wil@@UEBAPEBDXZ"]}
 {"@id":"DetourTransactionCommit","symbol_ids":["DetourTransactionCommit"]}
 {"@id":"SdbpGetMappedTagData","symbol_ids":["SdbpGetMappedTagData"]}

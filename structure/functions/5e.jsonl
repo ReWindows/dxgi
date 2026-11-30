@@ -10,6 +10,7 @@
 {"@id":"?LogEffectCreation@CDXGITelemetryHelper@@QEAAXAEBU_LUID@@AEBUDXGI_EFFECT_DESC@@W4DXGI_FORMAT@@2W4DXGI_COLOR_SPACE_TYPE@@3IIIIUPACKAGE_VERSION@@W4DXGI_EFFECT_FAIL_REASON@@J@Z","symbol_ids":["?LogEffectCreation@CDXGITelemetryHelper@@QEAAXAEBU_LUID@@AEBUDXGI_EFFECT_DESC@@W4DXGI_FORMAT@@2W4DXGI_COLOR_SPACE_TYPE@@3IIIIUPACKAGE_VERSION@@W4DXGI_EFFECT_FAIL_REASON@@J@Z"]}
 {"@id":"?OpenSharedResource1Extended@CD3D12Device@@QEAAJPEAXIAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?OpenSharedResource1Extended@CD3D12Device@@QEAAJPEAXIAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?ProxyBuffer@?$CFlipPresentToDWM@UCDXGISwapChainWrapper@@@@QEAAPEAUIDXGIResource@@XZ","symbol_ids":["?ProxyBuffer@?$CFlipPresentToDWM@UCDXGISwapChainWrapper@@@@QEAAPEAUIDXGIResource@@XZ"]}
+{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_09_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_09_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"?__scrt_throw_std_bad_alloc@@YAXXZ","symbol_ids":["?__scrt_throw_std_bad_alloc@@YAXXZ"]}
 {"@id":"ATL::`dynamic initializer for '_AtlComModule''","symbol_ids":["ATL::`dynamic initializer for '_AtlComModule''"]}
 {"@id":"AslPathWildcardFindClose","symbol_ids":["AslPathWildcardFindClose"]}

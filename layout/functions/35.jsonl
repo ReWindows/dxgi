@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":312488,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_PINDIRECTFLIPRESOURCES const *)>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":496708,"/size":148,"@id":"??$StretchScanline@$0FJ@$0BI@@@YAXPEAEII0II@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":498476,"/size":176,"@id":"??$_Make_heap_unchecked@PEAUCDXGIEnumeratedMode@@U?$less@VCDXGIModeDesc@@@std@@@std@@YAXPEAUCDXGIEnumeratedMode@@0U?$less@VCDXGIModeDesc@@@0@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":519752,"/size":44,"@id":"??1DynamicSwitchPreferenceData@CModule@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":165348,"/size":120,"@id":"?FlushDevice@CDXGIIndirectSwapChain@@AEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":698920,"/size":208,"@id":"?GetExtensionPackagePath@@YAJAEAV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEAUPACKAGE_VERSION@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":512980,"/size":60,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_UxAccOptimization@@@details@wil@@QEAA_NW4ReportingKind@3@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":463998,"/size":133,"@id":"FreeLibrary"}
-{"/cfg_edges":[],"/instructions":[],"/rva":461199,"/size":18,"@id":"__imp_load_GetDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":757139,"/size":30,"@id":"`CModule::SDKLoadLibraryW'::`1'::catch$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":305784,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_PINDIRECTFLIPRESOURCES const *)>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":498164,"/size":148,"@id":"??$StretchScanline@$0FJ@$0BI@@@YAXPEAEII0II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":499932,"/size":176,"@id":"??$_Make_heap_unchecked@PEAUCDXGIEnumeratedMode@@U?$less@VCDXGIModeDesc@@@std@@@std@@YAXPEAUCDXGIEnumeratedMode@@0U?$less@VCDXGIModeDesc@@@0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":540680,"/size":44,"@id":"??1DynamicSwitchPreferenceData@CModule@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":151108,"/size":120,"@id":"?FlushDevice@CDXGIIndirectSwapChain@@AEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":731400,"/size":208,"@id":"?GetExtensionPackagePath@@YAJAEAV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEAUPACKAGE_VERSION@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":601968,"/size":60,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_UxAccOptimization@@@details@wil@@QEAA_NW4ReportingKind@3@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":464990,"/size":133,"@id":"FreeLibrary"}
+{"/cfg_edges":[],"/instructions":[],"/rva":462191,"/size":18,"@id":"__imp_load_GetDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":789626,"/size":30,"@id":"`CModule::SDKLoadLibraryW'::`1'::catch$1"}

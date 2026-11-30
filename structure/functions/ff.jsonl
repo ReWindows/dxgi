@@ -5,6 +5,7 @@
 {"@id":"??1?$pair@QEAU?$apartment_variable_base@$0A@Uapartment_variable_platform@wil@@@details@wil@@Vany@std@@@std@@QEAA@XZ","symbol_ids":["??1?$pair@QEAU?$apartment_variable_base@$0A@Uapartment_variable_platform@wil@@@details@wil@@Vany@std@@@std@@QEAA@XZ"]}
 {"@id":"?DeInit@StereoModuleData@@QEAAXXZ","symbol_ids":["?DeInit@StereoModuleData@@QEAAXXZ"]}
 {"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGIEnableFullScreenInRemoteSession@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGIEnableFullScreenInRemoteSession@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
+{"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_SettingsDel@@@details@wil@@QEAA_NW4ReportingKind@3@@Z","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_SettingsDel@@@details@wil@@QEAA_NW4ReportingKind@3@@Z"]}
 {"@id":"DetourIsHelperProcess","symbol_ids":["DetourIsHelperProcess"]}
 {"@id":"SdbpOpenLocalDatabaseEx","symbol_ids":["SdbpOpenLocalDatabaseEx"]}
 {"@id":"ULongLongMult","symbol_ids":["ULongLongMult"]}

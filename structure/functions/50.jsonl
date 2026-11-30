@@ -4,6 +4,7 @@
 {"@id":"?GetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput6@@@@UEAAJAEBU_GUID@@PEAIPEAX@Z","symbol_ids":["?GetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput6@@@@UEAAJAEBU_GUID@@PEAIPEAX@Z"]}
 {"@id":"?IsGameConfigStoreApplication@@YA_NUDxgGameConfig@@@Z","symbol_ids":["?IsGameConfigStoreApplication@@YA_NUDxgGameConfig@@@Z"]}
 {"@id":"?SetPrivateDataInterface@CDXGIFactory@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z","symbol_ids":["?SetPrivateDataInterface@CDXGIFactory@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"]}
+{"@id":"?make_string_tag@tson@@YA?AUansistring_tag@1@PEBD@Z","symbol_ids":["?make_string_tag@tson@@YA?AUansistring_tag@1@PEBD@Z"]}
 {"@id":"DXGIGetDebugInterface1","symbol_ids":["DXGIGetDebugInterface1"]}
 {"@id":"RtlFileMapFree","symbol_ids":["RtlFileMapFree"]}
 {"@id":"`CAdjustEnumForHybrid<CDXGIFactoryWrapper>::AdjustEnumForHybrid'::`1'::dtor$1","symbol_ids":["`CAdjustEnumForHybrid<CDXGIFactoryWrapper>::AdjustEnumForHybrid'::`1'::dtor$1"]}

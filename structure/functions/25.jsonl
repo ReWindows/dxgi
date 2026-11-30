@@ -1,5 +1,6 @@
 {"@id":"?AcquireNextIndirectBuffer@CDXGISwapChain@@AEAAJXZ","symbol_ids":["?AcquireNextIndirectBuffer@CDXGISwapChain@@AEAAJXZ"]}
 {"@id":"?AutomaticUnsychronizedFlips@CDXGISwapChain@@IEBA_NXZ","symbol_ids":["?AutomaticUnsychronizedFlips@CDXGISwapChain@@IEBA_NXZ"]}
+{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_07_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_07_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
 {"@id":"?UCUseReleaseReferenceCounter@@YAXPEAUIUnknown@@@Z","symbol_ids":["?UCUseReleaseReferenceCounter@@YAXPEAUIUnknown@@@Z"]}
 {"@id":"?reserve@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAX_K@Z","symbol_ids":["?reserve@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAX_K@Z"]}
 {"@id":"AslpFileGet16BitModuleName","symbol_ids":["AslpFileGet16BitModuleName"]}

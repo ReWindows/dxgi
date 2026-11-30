@@ -12,6 +12,7 @@
 {"@id":"?Release@?$weak_ref@$00$00@impl@winrt@@UEAAIXZ","symbol_ids":["?Release@?$weak_ref@$00$00@impl@winrt@@UEAAIXZ"]}
 {"@id":"?ShouldExitThread@?$ThreadAffinitizedWorkerThread@W4MUTEX_COMMANDS@@@@MEAA_NXZ","symbol_ids":["?ShouldExitThread@?$ThreadAffinitizedWorkerThread@W4MUTEX_COMMANDS@@@@MEAA_NXZ","?ShouldExitThread@?$ThreadAffinitizedWorkerThread@W4ProxyWindowCommands@@@@MEAA_NXZ"]}
 {"@id":"?TakeOwnership@CDXGIOutput@@UEAAJPEAUIUnknown@@H@Z","symbol_ids":["?TakeOwnership@CDXGIOutput@@UEAAJPEAUIUnknown@@H@Z"]}
+{"@id":"?search@input_archive@tson@@AEAA_NXZ","symbol_ids":["?search@input_archive@tson@@AEAA_NXZ"]}
 {"@id":"AslStringXmlSanitize","symbol_ids":["AslStringXmlSanitize"]}
 {"@id":"IsDwmSetWindowAttributePresent","symbol_ids":["IsDwmSetWindowAttributePresent"]}
 {"@id":"SdbFindNextTag","symbol_ids":["SdbFindNextTag"]}

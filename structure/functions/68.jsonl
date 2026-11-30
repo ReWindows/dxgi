@@ -9,7 +9,9 @@
 {"@id":"?Init@CDXGISurfaceDIBSection@@QEAAJII@Z","symbol_ids":["?Init@CDXGISurfaceDIBSection@@QEAAJII@Z"]}
 {"@id":"?QueueBackgroundUsageReporting@EnabledStateManager@details@wil@@QEAAXIPEAUwil_details_FeatureReportingCache@@@Z","symbol_ids":["?QueueBackgroundUsageReporting@EnabledStateManager@details@wil@@QEAAXIPEAUwil_details_FeatureReportingCache@@@Z"]}
 {"@id":"?RegisterEvent@NotificationRegistry@@QEAAJPEAX_NPEAK@Z","symbol_ids":["?RegisterEvent@NotificationRegistry@@QEAAJPEAX_NPEAK@Z"]}
+{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_06_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_06_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"?UnregisterOcclusionStatus@CDXGIFactory@@UEAAXK@Z","symbol_ids":["?UnregisterOcclusionStatus@CDXGIFactory@@UEAAXK@Z"]}
+{"@id":"?start@?$shared_data@$0A@$0A@$0A@@details@tip2@@AEAA?AU_GUID@@XZ","symbol_ids":["?start@?$shared_data@$0A@$0A@$0A@@details@tip2@@AEAA?AU_GUID@@XZ"]}
 {"@id":"AslPathWildcardFindFirst","symbol_ids":["AslPathWildcardFindFirst"]}
 {"@id":"AslpFileLargeEnsureLargeFileMapping","symbol_ids":["AslpFileLargeEnsureLargeFileMapping"]}
 {"@id":"SdbGetMergeStubPath","symbol_ids":["SdbGetMergeStubPath"]}

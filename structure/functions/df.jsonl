@@ -6,6 +6,7 @@
 {"@id":"?GetSourceRect@CDXGISwapChain@@UEAAJPEAUtagRECT@@@Z","symbol_ids":["?GetSourceRect@CDXGISwapChain@@UEAAJPEAUtagRECT@@@Z"]}
 {"@id":"?InitializeDX12InterfaceSupport@CDXGISwapChain@@AEAAXXZ","symbol_ids":["?InitializeDX12InterfaceSupport@CDXGISwapChain@@AEAAXXZ"]}
 {"@id":"?Release@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WKI@EAAKXZ","symbol_ids":["?Release@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WKI@EAAKXZ"]}
+{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_10_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_10_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"?SetEffectTypeUserMode@DXGI_EFFECT_STATE@@QEAAXEW4DXGI_EFFECT_MODE@@@Z","symbol_ids":["?SetEffectTypeUserMode@DXGI_EFFECT_STATE@@QEAAXEW4DXGI_EFFECT_MODE@@@Z"]}
 {"@id":"?SetMetaData@CDXGIIndirectSwapChain@@UEAAJIPEAXH@Z","symbol_ids":["?SetMetaData@CDXGIIndirectSwapChain@@UEAAJIPEAXH@Z"]}
 {"@id":"?WaitForIdle@EffectsInfo@CDXGISwapChain@@QEAAXXZ","symbol_ids":["?WaitForIdle@EffectsInfo@CDXGISwapChain@@QEAAXXZ"]}

@@ -12,4 +12,5 @@
 {"@id":"AslpFileLargeGetCrcChecksum","symbol_ids":["AslpFileLargeGetCrcChecksum"]}
 {"@id":"SdbpCheckAttribute","symbol_ids":["SdbpCheckAttribute"]}
 {"@id":"__imp_load_CoInitializeEx","symbol_ids":["__imp_load_CoInitializeEx"]}
+{"@id":"`CDXGISwapChain::InitEffects'::`1'::dtor$3","symbol_ids":["`CDXGISwapChain::InitEffects'::`1'::dtor$3"]}
 {"@id":"`CDXGISwapChain::PresentImpl'::`1'::dtor$0","symbol_ids":["`CDXGISwapChain::PresentImpl'::`1'::dtor$0"]}
