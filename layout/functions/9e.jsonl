@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":228880,"/size":288,"@id":"??$_Resize_reallocate@U_Value_init_tag@std@@@?$vector@EV?$allocator@E@std@@@std@@AEAAX_KAEBU_Value_init_tag@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":465828,"/size":72,"@id":"??1any@std@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":520548,"/size":12,"@id":"??1hresult_access_denied@winrt@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":614080,"/size":60,"@id":"??_E?$TComObject@VCD3D12Device@@@@UEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":677656,"/size":128,"@id":"?RegDWORD@@YA_NPEAUHKEY__@@PEBDPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":793692,"/size":80,"@id":"AslRegistryOpenKey_UStr"}
-{"/cfg_edges":[],"/instructions":[],"/rva":130984,"/size":108,"@id":"ScopeExit<<lambda_79ce777087515479c6e1a642acdc8fa0> >::~ScopeExit<<lambda_79ce777087515479c6e1a642acdc8fa0> >"}
-{"/cfg_edges":[],"/instructions":[],"/rva":818899,"/size":12,"@id":"`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::dtor$8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":228912,"/size":288,"@id":"??$_Resize_reallocate@U_Value_init_tag@std@@@?$vector@EV?$allocator@E@std@@@std@@AEAAX_KAEBU_Value_init_tag@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":465860,"/size":72,"@id":"??1any@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":520580,"/size":12,"@id":"??1hresult_access_denied@winrt@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":616496,"/size":60,"@id":"??_E?$TComObject@VCD3D12Device@@@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":680232,"/size":128,"@id":"?RegDWORD@@YA_NPEAUHKEY__@@PEBDPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":796252,"/size":80,"@id":"AslRegistryOpenKey_UStr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":131016,"/size":108,"@id":"ScopeExit<<lambda_79ce777087515479c6e1a642acdc8fa0> >::~ScopeExit<<lambda_79ce777087515479c6e1a642acdc8fa0> >"}
+{"/cfg_edges":[],"/instructions":[],"/rva":821459,"/size":12,"@id":"`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::dtor$8"}

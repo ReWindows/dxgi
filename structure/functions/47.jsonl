@@ -12,6 +12,7 @@
 {"@id":"?EnsureShaderResourceForNode@CShaderResourceBuilderDx12@RenderPassDx12@@QEAAJPEAUID3D12CommandQueue@@@Z","symbol_ids":["?EnsureShaderResourceForNode@CShaderResourceBuilderDx12@RenderPassDx12@@QEAAJPEAUID3D12CommandQueue@@@Z"]}
 {"@id":"?GetParent@CDXGIOutputDuplication@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?GetParent@CDXGIOutputDuplication@@UEAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?IsAdapterDriverVersionBlocked@CDriverBlockList@@AEBA_NAEBUSAdapterDesc@@PEAX@Z","symbol_ids":["?IsAdapterDriverVersionBlocked@CDriverBlockList@@AEBA_NAEBUSAdapterDesc@@PEAX@Z"]}
+{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_AutoSR_LimitDllLoad@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_AutoSR_LimitDllLoad@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"DXGIDeclareAdapterRemovalSupport","symbol_ids":["DXGIDeclareAdapterRemovalSupport"]}
 {"@id":"Feature_CompatPreallocatedVelocity55922068__private_IsEnabledFallback","symbol_ids":["Feature_CompatPreallocatedVelocity55922068__private_IsEnabledFallback"]}
 {"@id":"SdbpFindMatcher","symbol_ids":["SdbpFindMatcher"]}

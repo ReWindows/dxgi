@@ -2,6 +2,7 @@
 {"@id":"??1CLock@CCriticalSection@@QEAA@XZ","symbol_ids":["??1CLock@CCriticalSection@@QEAA@XZ"]}
 {"@id":"??_Etype_info@@UEAAPEAXI@Z","symbol_ids":["??_Etype_info@@UEAAPEAXI@Z","??_Gtype_info@@UEAAPEAXI@Z"]}
 {"@id":"?GetAdapterKernelHandle@CD3D12Device@@AEAAJPEAI@Z","symbol_ids":["?GetAdapterKernelHandle@CD3D12Device@@AEAAJPEAI@Z"]}
+{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_TestUxGate@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_TestUxGate@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
 {"@id":"?GetParent@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGILightweightDevice@@@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?GetParent@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGILightweightDevice@@@@UEAAJAEBU_GUID@@PEAPEAX@Z","?GetParent@CDXGIFactory@@UEAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?IsAdapterBlocked@CDriverBlockList@@QEAA_NAEBUSAdapterDesc@@PEAPEAX@Z","symbol_ids":["?IsAdapterBlocked@CDriverBlockList@@QEAA_NAEBUSAdapterDesc@@PEAPEAX@Z"]}
 {"@id":"?IsColorFormatLinear@@YA_NW4DXGI_FORMAT@@@Z","symbol_ids":["?IsColorFormatLinear@@YA_NW4DXGI_FORMAT@@@Z"]}

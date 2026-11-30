@@ -1,17 +1,17 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":266256,"/size":152,"@id":"??$EnsureCoalescedTimer@VEnabledStateManager@details@wil@@@details@wil@@YAXAEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_TP_TIMER@@P6AXPEAU1@@Z$1?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@1@AEA_NPEAVEnabledStateManager@01@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":488820,"/size":204,"@id":"??$StretchScanline@$0BM@$0BI@@@YAXPEAEII0II@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":345608,"/size":100,"@id":"??$_Traits_find@U?$char_traits@D@std@@@std@@YA_KQEBD_K101@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":580880,"/size":32,"@id":"?AddRef@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WMA@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":712368,"/size":144,"@id":"?CheckSupport@AutoHDR@@YAJIQEAX_KPEAX1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":584544,"/size":144,"@id":"?CreateSwapChainDDAFromHandle@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC1@@PEAXPEAPEAUIDXGISwapChainDWM1@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":387184,"/size":32,"@id":"?D3DKMTEscape@CDXGKernelEnumeration@@UEAAJPEBU_D3DKMT_ESCAPE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":257112,"/size":216,"@id":"?RecordFeatureUsage@FeatureStateData@details_abi@wil@@QEAA_NIW4wil_details_ServiceReportingKind@@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":601024,"/size":16,"@id":"?Release@?$CComObject@VCDXGIAdapter@@@ATL@@W7EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":478748,"/size":492,"@id":"?SetHandleIntegrityLevel@@YAJPEAX0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":604656,"/size":20,"@id":"?SetPrivateDataInterface@CDXGISwapChain@@WLI@EAAJAEBU_GUID@@PEBUIUnknown@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":640156,"/size":308,"@id":"?write_name@output_archive@tson@@AEAA_N_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":390688,"/size":616,"@id":"AslFileMappingCreate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":682748,"/size":1500,"@id":"SdbQueryDataExTagID"}
-{"/cfg_edges":[],"/instructions":[],"/rva":820408,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":825863,"/size":12,"@id":"`CModule::CModule'::`1'::dtor$9"}
-{"/cfg_edges":[],"/instructions":[],"/rva":830686,"/size":12,"@id":"`winrt::impl::produce<std::experimental::coroutine_traits<winrt::Windows::Foundation::IAsyncAction,wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *>::promise_type,winrt::Windows::Foundation::IAsyncAction>::GetResults'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":266400,"/size":152,"@id":"??$EnsureCoalescedTimer@VEnabledStateManager@details@wil@@@details@wil@@YAXAEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_TP_TIMER@@P6AXPEAU1@@Z$1?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@1@AEA_NPEAVEnabledStateManager@01@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":488852,"/size":204,"@id":"??$StretchScanline@$0BM@$0BI@@@YAXPEAEII0II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":345400,"/size":100,"@id":"??$_Traits_find@U?$char_traits@D@std@@@std@@YA_KQEBD_K101@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":583296,"/size":32,"@id":"?AddRef@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WMA@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":714944,"/size":144,"@id":"?CheckSupport@AutoHDR@@YAJIQEAX_KPEAX1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":586960,"/size":144,"@id":"?CreateSwapChainDDAFromHandle@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC1@@PEAXPEAPEAUIDXGISwapChainDWM1@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":387024,"/size":32,"@id":"?D3DKMTEscape@CDXGKernelEnumeration@@UEAAJPEBU_D3DKMT_ESCAPE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":257256,"/size":216,"@id":"?RecordFeatureUsage@FeatureStateData@details_abi@wil@@QEAA_NIW4wil_details_ServiceReportingKind@@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":603440,"/size":16,"@id":"?Release@?$CComObject@VCDXGIAdapter@@@ATL@@W7EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":478780,"/size":492,"@id":"?SetHandleIntegrityLevel@@YAJPEAX0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":607072,"/size":20,"@id":"?SetPrivateDataInterface@CDXGISwapChain@@WLI@EAAJAEBU_GUID@@PEBUIUnknown@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":642732,"/size":308,"@id":"?write_name@output_archive@tson@@AEAA_N_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":390528,"/size":616,"@id":"AslFileMappingCreate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":685324,"/size":1500,"@id":"SdbQueryDataExTagID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":822968,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":828423,"/size":12,"@id":"`CModule::CModule'::`1'::dtor$9"}
+{"/cfg_edges":[],"/instructions":[],"/rva":833246,"/size":12,"@id":"`winrt::impl::produce<std::experimental::coroutine_traits<winrt::Windows::Foundation::IAsyncAction,wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *>::promise_type,winrt::Windows::Foundation::IAsyncAction>::GetResults'::`1'::dtor$0"}

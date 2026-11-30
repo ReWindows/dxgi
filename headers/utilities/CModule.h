@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 60 member(s).
+// Reconstructed from dxgi.dll by Windissect. 62 member(s).
 class CModule {
 public:
     class DetourInfo;
@@ -93,6 +93,9 @@ public:
     // Symbol: ?InsertFactory@CModule@@QEAAXPEAVCDXGIFactory@@@Z
     void InsertFactory(CDXGIFactory *);
     // Category: Accessor | Source: PDB Internal
+    // Symbol: ?IsPresentEffectsAdapterApplicable@CModule@@QEAA_NW4DXGI_EFFECT_TYPE@@PEAVCDXGIAdapter@@@Z
+    bool IsPresentEffectsAdapterApplicable(int, CDXGIAdapter *);
+    // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsPresentEffectsDeviceApplicable@CModule@@QEAA_NW4DXGI_EFFECT_TYPE@@@Z
     bool IsPresentEffectsDeviceApplicable(int);
     // Category: Accessor | Source: PDB Internal
@@ -104,6 +107,9 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsPresentEffectsPackagePresent@CModule@@QEBA_NXZ
     bool IsPresentEffectsPackagePresent() const;
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?IsPresentEffectsValidGame@CModule@@QEAA_NXZ
+    bool IsPresentEffectsValidGame();
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsPresentEffectsValidPowerState@CModule@@QEAA_NW4DXGI_EFFECT_TYPE@@@Z
     bool IsPresentEffectsValidPowerState(int);

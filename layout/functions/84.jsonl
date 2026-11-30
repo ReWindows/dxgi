@@ -1,24 +1,24 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":521048,"/size":50,"@id":"<lambda_071a04d8bb0df081b0465a6044f50b74>::operator()"}
-{"/cfg_edges":[],"/instructions":[],"/rva":330532,"/size":552,"@id":"??$IsCaptureEnabled@$$A6AJIAEBU_GUID@@PEAPEAX@Z@DXCapture@@YAP6AJIAEBU_GUID@@PEAPEAX@ZP6AJI01@ZPEBD3@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":351852,"/size":212,"@id":"??0CETWEvent_IDXGIFactory_GetWindowAssociation@@QEAA@PEAXPEBQEAUHWND__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":147288,"/size":132,"@id":"?IsDriverUpdateInProgress@CDXGIBaseAdapter@@QEAAJAEA_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":212944,"/size":48,"@id":"?Register@CDXGITelemetryHelper@@UEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":549652,"/size":220,"@id":"?RemoveAllComposition@DCompositionInfo@CLazyModule@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":351164,"/size":192,"@id":"?SetCurrentSwapchainBuffer@CD3D12Device@@QEAAXPEAUIDXGIResource@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":315696,"/size":120,"@id":"?StringCchPrintfA@@YAJPEAD_KPEBDZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":439640,"/size":20,"@id":"?__scrt_initialize_type_info@@YAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":266152,"/size":104,"@id":"?acquire@?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@QEBA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@@2@PEAKKH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":804552,"/size":236,"@id":"AslpFileGetVersionAttributes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":569348,"/size":1148,"@id":"McTemplateU0ppppuuPR5ppqqqqqqqqqqptqqtxxPR5PR5pxuquqtqqqqqdqttuu_EtwEventWriteTransfer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":452013,"/size":18,"@id":"__imp_load_DwmpDxgiIsThreadDesktopComposited"}
-{"/cfg_edges":[],"/instructions":[],"/rva":452787,"/size":18,"@id":"__imp_load_SystemParametersInfoA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":833388,"/size":69,"@id":"`<lambda_90af1088b8d25291c5793fec8f4e12c6>::operator()'::`1'::catch$16"}
-{"/cfg_edges":[],"/instructions":[],"/rva":821325,"/size":12,"@id":"`CAdjustEnumForHybrid<CDXGIFactoryWrapper>::AdjustEnumForHybrid'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":819521,"/size":12,"@id":"`CDXGIIndirectSwapChain::FlushDevice'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":815701,"/size":12,"@id":"`CDXGIOutput::FindClosestMatchingModeImpl'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":820533,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$6"}
-{"/cfg_edges":[],"/instructions":[],"/rva":817954,"/size":30,"@id":"`CDXGISwapChain::GetCASOTelemetry'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":831597,"/size":12,"@id":"`CModule::ShowNotification'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":369168,"/size":25,"@id":"`dynamic initializer for 'SREffectRenderPassDx12::CDSRProvider::s_Instance''"}
-{"/cfg_edges":[],"/instructions":[],"/rva":350512,"/size":128,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeStagingHeaderInternalApi''"}
-{"/cfg_edges":[],"/instructions":[],"/rva":711728,"/size":107,"@id":"wistd::__function::__func<<lambda_ef1c81ff75ce52b009c67057cfa1bddf>,void __cdecl(AUTOHDR_STRENGTH_WNF const &)>::operator()"}
+{"/cfg_edges":[],"/instructions":[],"/rva":521080,"/size":50,"@id":"<lambda_071a04d8bb0df081b0465a6044f50b74>::operator()"}
+{"/cfg_edges":[],"/instructions":[],"/rva":330324,"/size":552,"@id":"??$IsCaptureEnabled@$$A6AJIAEBU_GUID@@PEAPEAX@Z@DXCapture@@YAP6AJIAEBU_GUID@@PEAPEAX@ZP6AJI01@ZPEBD3@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":351644,"/size":212,"@id":"??0CETWEvent_IDXGIFactory_GetWindowAssociation@@QEAA@PEAXPEBQEAUHWND__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":147320,"/size":132,"@id":"?IsDriverUpdateInProgress@CDXGIBaseAdapter@@QEAAJAEA_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212976,"/size":48,"@id":"?Register@CDXGITelemetryHelper@@UEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":551476,"/size":220,"@id":"?RemoveAllComposition@DCompositionInfo@CLazyModule@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":350956,"/size":192,"@id":"?SetCurrentSwapchainBuffer@CD3D12Device@@QEAAXPEAUIDXGIResource@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":315488,"/size":120,"@id":"?StringCchPrintfA@@YAJPEAD_KPEBDZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":439672,"/size":20,"@id":"?__scrt_initialize_type_info@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":266296,"/size":104,"@id":"?acquire@?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@QEBA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@@2@PEAKKH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":807112,"/size":236,"@id":"AslpFileGetVersionAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":571764,"/size":1148,"@id":"McTemplateU0ppppuuPR5ppqqqqqqqqqqptqqtxxPR5PR5pxuquqtqqqqqdqttuu_EtwEventWriteTransfer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":452045,"/size":18,"@id":"__imp_load_DwmpDxgiIsThreadDesktopComposited"}
+{"/cfg_edges":[],"/instructions":[],"/rva":452819,"/size":18,"@id":"__imp_load_SystemParametersInfoA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":835948,"/size":69,"@id":"`<lambda_90af1088b8d25291c5793fec8f4e12c6>::operator()'::`1'::catch$16"}
+{"/cfg_edges":[],"/instructions":[],"/rva":823885,"/size":12,"@id":"`CAdjustEnumForHybrid<CDXGIFactoryWrapper>::AdjustEnumForHybrid'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":822081,"/size":12,"@id":"`CDXGIIndirectSwapChain::FlushDevice'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":818261,"/size":12,"@id":"`CDXGIOutput::FindClosestMatchingModeImpl'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":823093,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":820514,"/size":30,"@id":"`CDXGISwapChain::GetCASOTelemetry'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":834157,"/size":12,"@id":"`CModule::ShowNotification'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":368960,"/size":25,"@id":"`dynamic initializer for 'SREffectRenderPassDx12::CDSRProvider::s_Instance''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":350304,"/size":128,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeStagingHeaderInternalApi''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":714304,"/size":107,"@id":"wistd::__function::__func<<lambda_ef1c81ff75ce52b009c67057cfa1bddf>,void __cdecl(AUTOHDR_STRENGTH_WNF const &)>::operator()"}
