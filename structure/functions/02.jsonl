@@ -10,7 +10,6 @@
 {"@id":"?LogCreateSwapChainForCompositionSurfaceHandleEvent@CDXGITelemetryHelper@@QEAAXPEAVCDXGIAdapter@@PEAUIUnknown@@PEBUDXGI_SWAP_CHAIN_DESC1@@PEAPEAUIDXGISwapChain1@@J@Z","symbol_ids":["?LogCreateSwapChainForCompositionSurfaceHandleEvent@CDXGITelemetryHelper@@QEAAXPEAVCDXGIAdapter@@PEAUIUnknown@@PEBUDXGI_SWAP_CHAIN_DESC1@@PEAPEAUIDXGISwapChain1@@J@Z"]}
 {"@id":"?QIDecode@CDXGISwapChain@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z","symbol_ids":["?QIDecode@CDXGISwapChain@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z"]}
 {"@id":"?Release@CPublicUseCountWatcher@@UEAAKXZ","symbol_ids":["?Release@CPublicUseCountWatcher@@UEAAKXZ"]}
-{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_BufferUpgrades_Optimizations@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_BufferUpgrades_Optimizations@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"?ValidateSwapChainSource@CDXGIFactory@@QEAAJPEAUIUnknown@@PEAUSWAP_CHAIN_CREATION_SOURCE@@@Z","symbol_ids":["?ValidateSwapChainSource@CDXGIFactory@@QEAAJPEAUIUnknown@@PEAUSWAP_CHAIN_CREATION_SOURCE@@@Z"]}
 {"@id":"Feature_CompatPreallocatedVelocity55922065__private_IsEnabledFallback","symbol_ids":["Feature_CompatPreallocatedVelocity55922065__private_IsEnabledFallback"]}
 {"@id":"Feature_CompatPreallocatedVelocity55922077__private_IsEnabledFallback","symbol_ids":["Feature_CompatPreallocatedVelocity55922077__private_IsEnabledFallback"]}
@@ -19,7 +18,6 @@
 {"@id":"__imp_load_ChangeDisplaySettingsExW","symbol_ids":["__imp_load_ChangeDisplaySettingsExW"]}
 {"@id":"__imp_load_UnregisterUserSettingChangedCallback","symbol_ids":["__imp_load_UnregisterUserSettingChangedCallback"]}
 {"@id":"_guard_check_icall_nop","symbol_ids":["_guard_check_icall_nop"]}
-{"@id":"`<lambda_dde64e9c02caa841aa962913299db40f>::operator()'::`1'::dtor$2","symbol_ids":["`<lambda_dde64e9c02caa841aa962913299db40f>::operator()'::`1'::dtor$2"]}
 {"@id":"`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$0","symbol_ids":["`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$0"]}
 {"@id":"`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$5","symbol_ids":["`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$5"]}
 {"@id":"std::_Func_impl_no_alloc<<lambda_118ec12306b1fd365d32913d80dcee15>,void>::_Delete_this","symbol_ids":["std::_Func_impl_no_alloc<<lambda_118ec12306b1fd365d32913d80dcee15>,void>::_Delete_this"]}

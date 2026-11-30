@@ -17,7 +17,6 @@
 {"@id":"Feature_Arm64XMatching__private_IsEnabledDeviceUsageNoInline","symbol_ids":["Feature_Arm64XMatching__private_IsEnabledDeviceUsageNoInline"]}
 {"@id":"IsPostMessageAPresent","symbol_ids":["IsPostMessageAPresent"]}
 {"@id":"McTemplateU0pqqqqqqqtppu_EtwEventWriteTransfer","symbol_ids":["McTemplateU0pqqqqqqqtppu_EtwEventWriteTransfer"]}
-{"@id":"`<lambda_b92962a088e52f6b10adf0f7a5c7d1d1>::operator()'::`1'::dtor$3","symbol_ids":["`<lambda_b92962a088e52f6b10adf0f7a5c7d1d1>::operator()'::`1'::dtor$3"]}
 {"@id":"`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC>'::`1'::dtor$0","symbol_ids":["`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC>'::`1'::dtor$0"]}
 {"@id":"`CModule::CModule'::`1'::dtor$0","symbol_ids":["`CModule::CModule'::`1'::dtor$0"]}
 {"@id":"`std::vector<ID3D12Resource *,std::allocator<ID3D12Resource *> >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$0","symbol_ids":["`std::vector<ID3D12Resource *,std::allocator<ID3D12Resource *> >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$0"]}

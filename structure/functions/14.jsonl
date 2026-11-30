@@ -10,7 +10,6 @@
 {"@id":"?Initialize@CSREffect@@UEAAJQEAX_KPEAX1@Z","symbol_ids":["?Initialize@CSREffect@@UEAAJQEAX_KPEAX1@Z"]}
 {"@id":"?My_QueryDisplayConfig@@YAJIPEAIPEAUDISPLAYCONFIG_PATH_INFO@@0PEAUDISPLAYCONFIG_MODE_INFO@@PEAW4DISPLAYCONFIG_TOPOLOGY_ID@@@Z","symbol_ids":["?My_QueryDisplayConfig@@YAJIPEAIPEAUDISPLAYCONFIG_PATH_INFO@@0PEAUDISPLAYCONFIG_MODE_INFO@@PEAW4DISPLAYCONFIG_TOPOLOGY_ID@@@Z"]}
 {"@id":"?Release@?$CComObject@VCDXGIAdapter@@@ATL@@WEMI@EAAKXZ","symbol_ids":["?Release@?$CComObject@VCDXGIAdapter@@@ATL@@WEMI@EAAKXZ"]}
-{"@id":"?reset@?$unique_ptr@VCHDRConverterImpl@@U?$default_delete@VCHDRConverterImpl@@@std@@@std@@QEAAXPEAVCHDRConverterImpl@@@Z","symbol_ids":["?reset@?$unique_ptr@VCHDRConverterImpl@@U?$default_delete@VCHDRConverterImpl@@@std@@@std@@QEAAXPEAVCHDRConverterImpl@@@Z"]}
 {"@id":"IsDwmpUpdateProxyWindowForCapturePresent","symbol_ids":["IsDwmpUpdateProxyWindowForCapturePresent"]}
 {"@id":"IsGetClientRectPresent","symbol_ids":["IsGetClientRectPresent","IsIsWindowPresent"]}
 {"@id":"McTemplateU0ptttq_EtwEventWriteTransfer","symbol_ids":["McTemplateU0ptttq_EtwEventWriteTransfer"]}

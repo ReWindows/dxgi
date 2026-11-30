@@ -13,3 +13,4 @@
 {"@id":"__crt_debugger_hook","symbol_ids":["__crt_debugger_hook"]}
 {"@id":"__stdio_common_vswscanf","symbol_ids":["__stdio_common_vswscanf","_o___stdio_common_vswscanf"]}
 {"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$8","symbol_ids":["`CDXGIFactory::CDXGIFactory'::`1'::dtor$8"]}
+{"@id":"`CModule::ShowNotification'::`1'::dtor$0","symbol_ids":["`CModule::ShowNotification'::`1'::dtor$0"]}

@@ -1,3 +1,5 @@
+{"@id":"<lambda_5ba781288c6404e3e8a0f12cc20d39a7>::operator()","symbol_ids":["<lambda_5ba781288c6404e3e8a0f12cc20d39a7>::operator()"]}
+{"@id":"<lambda_c6f6054f2fee33c0e996924998e7c506>::operator()","symbol_ids":["<lambda_c6f6054f2fee33c0e996924998e7c506>::operator()"]}
 {"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_LOCK2 *)>","symbol_ids":["<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_LOCK2 *)>"]}
 {"@id":"??$?RV?$nvp@AEAE@tson@@@output_archive@tson@@QEAAAEAV01@$$QEAV?$nvp@AEAE@1@@Z","symbol_ids":["??$?RV?$nvp@AEAE@tson@@@output_archive@tson@@QEAAAEAV01@$$QEAV?$nvp@AEAE@1@@Z"]}
 {"@id":"??$WritePixel@$0FG@@@YAXPEAEPEBM@Z","symbol_ids":["??$WritePixel@$0FG@@@YAXPEAEPEBM@Z"]}
@@ -10,7 +12,6 @@
 {"@id":"?GetDevice@CDXGISwapChain@@WIA@EAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?GetDevice@CDXGISwapChain@@WIA@EAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?Release@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@UEAAKXZ","symbol_ids":["?Release@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@UEAAKXZ"]}
 {"@id":"?Release@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@W7EAAKXZ","symbol_ids":["?Release@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@W7EAAKXZ"]}
-{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_DXGI_AutoHDR_HDR10SaturationFix@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_DXGI_AutoHDR_HDR10SaturationFix@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"?ShowNotification@CDXGISwapChain@@AEAAXK@Z","symbol_ids":["?ShowNotification@CDXGISwapChain@@AEAAXK@Z"]}
 {"@id":"?WriteEffectApplicableFlag@CModule@@QEAAXW4DXGI_EFFECT_TYPE@@@Z","symbol_ids":["?WriteEffectApplicableFlag@CModule@@QEAAXW4DXGI_EFFECT_TYPE@@@Z"]}
 {"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_IddCx_1_11_D3d12@@@details@wil@@QEAA_NW4ReportingKind@3@@Z","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_IddCx_1_11_D3d12@@@details@wil@@QEAA_NW4ReportingKind@3@@Z"]}

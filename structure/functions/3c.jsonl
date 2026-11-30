@@ -19,6 +19,5 @@
 {"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_DxDBHelper_AppStatus@@@details@wil@@QEAA_NXZ","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_DxDBHelper_AppStatus@@@details@wil@@QEAA_NXZ"]}
 {"@id":"__imp_load_MonitorFromRect","symbol_ids":["__imp_load_MonitorFromRect"]}
 {"@id":"_get_startup_argv_mode","symbol_ids":["_get_startup_argv_mode"]}
-{"@id":"`<lambda_b92962a088e52f6b10adf0f7a5c7d1d1>::operator()'::`1'::dtor$5","symbol_ids":["`<lambda_b92962a088e52f6b10adf0f7a5c7d1d1>::operator()'::`1'::dtor$5"]}
 {"@id":"`CopySrcToStagingSurface'::`1'::dtor$1","symbol_ids":["`CopySrcToStagingSurface'::`1'::dtor$1"]}
 {"@id":"`wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::get_or_create<winrt::Windows::Devices::Display::Internal::DisplayMuxAppPreference>'::`1'::dtor$3","symbol_ids":["`wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::get_or_create<winrt::Windows::Devices::Display::Internal::DisplayMuxAppPreference>'::`1'::dtor$3"]}

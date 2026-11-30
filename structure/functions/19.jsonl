@@ -6,11 +6,11 @@
 {"@id":"?AddAppCompatPolicy@@YAXPEBGPEBU_EVENT_DESCRIPTOR@@0@Z","symbol_ids":["?AddAppCompatPolicy@@YAXPEBGPEBU_EVENT_DESCRIPTOR@@0@Z"]}
 {"@id":"?New@?$CDXGIIUnknownNotifier@VCDXGISwapChain@@VCDXGIFactory@@@@SAPEAV1@PEAVCDXGISwapChain@@PEAVCDXGIFactory@@P6AX10@Z@Z","symbol_ids":["?New@?$CDXGIIUnknownNotifier@VCDXGISwapChain@@VCDXGIFactory@@@@SAPEAV1@PEAVCDXGISwapChain@@PEAVCDXGIFactory@@P6AX10@Z@Z"]}
 {"@id":"?Release@?$CComObject@VCDXGIOutputDuplication@@@ATL@@W7EAAKXZ","symbol_ids":["?Release@?$CComObject@VCDXGIOutputDuplication@@@ATL@@W7EAAKXZ"]}
-{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_DXGI_AutoHDR_BindCrashFix@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_DXGI_AutoHDR_BindCrashFix@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"?Retrieve@CPrivateData@@QEBAXPEAX@Z","symbol_ids":["?Retrieve@CPrivateData@@QEBAXPEAX@Z"]}
 {"@id":"?get_local_iids@?$implements@Upromise_type@?$coroutine_traits@UIAsyncAction@Foundation@Windows@winrt@@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@experimental@std@@UIAsyncAction@Foundation@Windows@winrt@@UIAsyncInfo@678@@winrt@@UEBA?AU?$pair@IPEBUguid@winrt@@@std@@XZ","symbol_ids":["?get_local_iids@?$implements@Upromise_type@?$coroutine_traits@UIAsyncAction@Foundation@Windows@winrt@@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@experimental@std@@UIAsyncAction@Foundation@Windows@winrt@@UIAsyncInfo@678@@winrt@@UEBA?AU?$pair@IPEBUguid@winrt@@@std@@XZ"]}
 {"@id":"AslFileFreeAttributes","symbol_ids":["AslFileFreeAttributes"]}
 {"@id":"SdbpRemoveSDBLookupEntry","symbol_ids":["SdbpRemoveSDBLookupEntry"]}
 {"@id":"_Init_thread_header","symbol_ids":["_Init_thread_header"]}
 {"@id":"__scrt_dllmain_crt_thread_attach","symbol_ids":["__scrt_dllmain_crt_thread_attach"]}
+{"@id":"`<lambda_5ba781288c6404e3e8a0f12cc20d39a7>::operator()'::`1'::dtor$7","symbol_ids":["`<lambda_5ba781288c6404e3e8a0f12cc20d39a7>::operator()'::`1'::dtor$7"]}
 {"@id":"`CDXGISwapChain::EffectsInfo::WaitForIdle'::`1'::dtor$0","symbol_ids":["`CDXGISwapChain::EffectsInfo::WaitForIdle'::`1'::dtor$0"]}

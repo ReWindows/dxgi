@@ -14,5 +14,6 @@
 {"@id":"ProxyWndProc","symbol_ids":["ProxyWndProc"]}
 {"@id":"SdbGetPathSystemSdb","symbol_ids":["SdbGetPathSystemSdb"]}
 {"@id":"__chkstk","symbol_ids":["__chkstk","_alloca_probe"]}
+{"@id":"`CModule::ShowNotification'::`1'::dtor$2","symbol_ids":["`CModule::ShowNotification'::`1'::dtor$2"]}
 {"@id":"`std::vector<CDXGIEnumeratedMode,std::allocator<CDXGIEnumeratedMode> >::_Emplace_reallocate<CDXGIEnumeratedMode>'::`1'::catch$0","symbol_ids":["`std::vector<CDXGIEnumeratedMode,std::allocator<CDXGIEnumeratedMode> >::_Emplace_reallocate<CDXGIEnumeratedMode>'::`1'::catch$0"]}
 {"@id":"`std::vector<SAdapterDesc,std::allocator<SAdapterDesc> >::_Reallocate<0>'::`1'::catch$0","symbol_ids":["`std::vector<SAdapterDesc,std::allocator<SAdapterDesc> >::_Reallocate<0>'::`1'::catch$0"]}

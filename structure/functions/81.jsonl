@@ -7,9 +7,11 @@
 {"@id":"?GetEffectTypeUserMode@DXGI_EFFECT_STATE@@QEAA?AW4DXGI_EFFECT_MODE@@E@Z","symbol_ids":["?GetEffectTypeUserMode@DXGI_EFFECT_STATE@@QEAA?AW4DXGI_EFFECT_MODE@@E@Z"]}
 {"@id":"?GetTrustLevel@?$produce_base@Upromise_type@?$coroutine_traits@UIAsyncAction@Foundation@Windows@winrt@@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@experimental@std@@UIAsyncAction@Foundation@Windows@winrt@@X@impl@winrt@@UEAAHPEAW4TrustLevel@Foundation@Windows@3@@Z","symbol_ids":["?GetTrustLevel@?$produce_base@Upromise_type@?$coroutine_traits@UIAsyncAction@Foundation@Windows@winrt@@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@experimental@std@@UIAsyncAction@Foundation@Windows@winrt@@X@impl@winrt@@UEAAHPEAW4TrustLevel@Foundation@Windows@3@@Z"]}
 {"@id":"?IsEqualObject@?$CComPtrBase@UIUnknown@@@ATL@@QEAA_NPEAUIUnknown@@@Z","symbol_ids":["?IsEqualObject@?$CComPtrBase@UIUnknown@@@ATL@@QEAA_NPEAUIUnknown@@@Z"]}
+{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_DxgiFenceWarningFixCD@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_DxgiFenceWarningFixCD@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"?RestoreDesktopMode@CPrepWin32Sentinel@CDXGISwapChain@@AEAAXPEAVCDXGIOutput@@@Z","symbol_ids":["?RestoreDesktopMode@CPrepWin32Sentinel@CDXGISwapChain@@AEAAXPEAVCDXGIOutput@@@Z"]}
 {"@id":"?UpdateStatusCB@CSREffect@@AEAAJPEAUIDXGIResource@@0@Z","symbol_ids":["?UpdateStatusCB@CSREffect@@AEAAJPEAUIDXGIResource@@0@Z"]}
 {"@id":"?WaitForAll@CHDRConverterDx11@@UEAAJXZ","symbol_ids":["?WaitForAll@CHDRConverterDx11@@UEAAJXZ"]}
 {"@id":"_initterm","symbol_ids":["_initterm"]}
 {"@id":"`CDXGISwapChain::EnsureChildDeviceInternal'::`1'::dtor$2","symbol_ids":["`CDXGISwapChain::EnsureChildDeviceInternal'::`1'::dtor$2"]}
+{"@id":"`CSREffectDx12::GetExtOutputData'::`1'::dtor$0","symbol_ids":["`CSREffectDx12::GetExtOutputData'::`1'::dtor$0"]}
 {"@id":"`dynamic initializer for 'g_Telemetry''","symbol_ids":["`dynamic initializer for 'g_Telemetry''"]}

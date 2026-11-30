@@ -14,9 +14,7 @@
 {"@id":"?RemoveAppCompatPolicy@@YAXPEAPEBGIPEBG@Z","symbol_ids":["?RemoveAppCompatPolicy@@YAXPEAPEBGIPEBG@Z"]}
 {"@id":"?ShouldExitThread@ProxyWindow@@UEAA_NXZ","symbol_ids":["?ShouldExitThread@ProxyWindow@@UEAA_NXZ"]}
 {"@id":"?TryTakeModeChangeLock@CModule@@QEAA_NXZ","symbol_ids":["?TryTakeModeChangeLock@CModule@@QEAA_NXZ"]}
-{"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_AutoSR_PostGeRTM@@@details@wil@@QEAA_NXZ","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_AutoSR_PostGeRTM@@@details@wil@@QEAA_NXZ"]}
 {"@id":"AslFileMappingGetImageTypeEx","symbol_ids":["AslFileMappingGetImageTypeEx"]}
 {"@id":"Feature_DisableCrcChecksumBoot__private_IsEnabledFallback","symbol_ids":["Feature_DisableCrcChecksumBoot__private_IsEnabledFallback"]}
 {"@id":"McTemplateU0pqqqqqqq_EtwEventWriteTransfer","symbol_ids":["McTemplateU0pqqqqqqq_EtwEventWriteTransfer"]}
-{"@id":"`<lambda_b92962a088e52f6b10adf0f7a5c7d1d1>::operator()'::`1'::dtor$2","symbol_ids":["`<lambda_b92962a088e52f6b10adf0f7a5c7d1d1>::operator()'::`1'::dtor$2"]}
 {"@id":"`CDXGIFactory::CreateSoftwareAdapter'::`1'::catch$7","symbol_ids":["`CDXGIFactory::CreateSoftwareAdapter'::`1'::catch$7"]}

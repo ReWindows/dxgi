@@ -5,6 +5,7 @@
 {"@id":"?CreateSwapPoolInternal@CDXGIFactory@@UEAAJPEAUIUnknown@@PEBXPEAPEAU2@@Z","symbol_ids":["?CreateSwapPoolInternal@CDXGIFactory@@UEAAJPEAUIUnknown@@PEBXPEAPEAU2@@Z"]}
 {"@id":"?DXGIDumpJournal@@YAXP6AXPEBD@Z@Z","symbol_ids":["?DXGIDumpJournal@@YAXP6AXPEBD@Z@Z","DXGIDumpJournal"]}
 {"@id":"?FinalConstruct@CDXGIFactory@@QEAAJXZ","symbol_ids":["?FinalConstruct@CDXGIFactory@@QEAAJXZ"]}
+{"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_SrExtendedConfig@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_SrExtendedConfig@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
 {"@id":"?InlineIsEqualGUID@@YAHAEBU_GUID@@0@Z","symbol_ids":["?InlineIsEqualGUID@@YAHAEBU_GUID@@0@Z"]}
 {"@id":"?LogSetColorSpace1ChangeEvent@CDXGITelemetryHelper@@QEAAXAEBU_LUID@@W4DXGI_COLOR_SPACE_TYPE@@_N2@Z","symbol_ids":["?LogSetColorSpace1ChangeEvent@CDXGITelemetryHelper@@QEAAXAEBU_LUID@@W4DXGI_COLOR_SPACE_TYPE@@_N2@Z"]}
 {"@id":"?OpenIndirectSwapChainFromHandle@CDXGIFactory@@UEAAJPEAUIDXGIDevice@@PEAX1W4DXGI_INTERNAL_INDIRECT_SWAP_CHAIN_FLAG@@KPEAPEAUIDXGIIndirectSwapChain@@@Z","symbol_ids":["?OpenIndirectSwapChainFromHandle@CDXGIFactory@@UEAAJPEAUIDXGIDevice@@PEAX1W4DXGI_INTERNAL_INDIRECT_SWAP_CHAIN_FLAG@@KPEAPEAUIDXGIIndirectSwapChain@@@Z"]}

@@ -15,5 +15,6 @@
 {"@id":"SdbpCheckFromVersion","symbol_ids":["SdbpCheckFromVersion"]}
 {"@id":"__std_exception_destroy","symbol_ids":["__std_exception_destroy","_o___std_exception_destroy"]}
 {"@id":"__stdio_common_vswprintf","symbol_ids":["__stdio_common_vswprintf","_o___stdio_common_vswprintf"]}
+{"@id":"`<lambda_5ba781288c6404e3e8a0f12cc20d39a7>::operator()'::`1'::catch$35","symbol_ids":["`<lambda_5ba781288c6404e3e8a0f12cc20d39a7>::operator()'::`1'::catch$35","`<lambda_5ba781288c6404e3e8a0f12cc20d39a7>::operator()'::`1'::catch$36"]}
 {"@id":"`CDXGIIndirectSwapChain::AddBuffer'::`1'::catch$6","symbol_ids":["`CDXGIIndirectSwapChain::AddBuffer'::`1'::catch$6"]}
 {"@id":"`CDXGISwapChain::GetFrameStatisticsCore'::`1'::dtor$1","symbol_ids":["`CDXGISwapChain::GetFrameStatisticsCore'::`1'::dtor$1"]}

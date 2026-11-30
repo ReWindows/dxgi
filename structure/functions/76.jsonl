@@ -17,7 +17,6 @@
 {"@id":"AslStringXmlSanitize","symbol_ids":["AslStringXmlSanitize"]}
 {"@id":"IsDwmSetWindowAttributePresent","symbol_ids":["IsDwmSetWindowAttributePresent"]}
 {"@id":"SdbFindNextTag","symbol_ids":["SdbFindNextTag"]}
-{"@id":"`<lambda_b92962a088e52f6b10adf0f7a5c7d1d1>::operator()'::`1'::dtor$4","symbol_ids":["`<lambda_b92962a088e52f6b10adf0f7a5c7d1d1>::operator()'::`1'::dtor$4"]}
 {"@id":"`ATL::CComCriticalSection::Init'::`1'::filt$0","symbol_ids":["`ATL::CComCriticalSection::Init'::`1'::filt$0"]}
 {"@id":"`CD3D12Device::CreateFence'::`1'::catch$8","symbol_ids":["`CD3D12Device::CreateFence'::`1'::catch$8"]}
 {"@id":"`CDXGIOutputDuplication::AcquireNextFrame'::`1'::dtor$1","symbol_ids":["`CDXGIOutputDuplication::AcquireNextFrame'::`1'::dtor$1"]}

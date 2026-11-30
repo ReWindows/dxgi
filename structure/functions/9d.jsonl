@@ -1,4 +1,3 @@
-{"@id":"<lambda_2b25bf025416f3485990e11fe46ea9c9>::<lambda_invoker_cdecl><void *>","symbol_ids":["<lambda_2b25bf025416f3485990e11fe46ea9c9>::<lambda_invoker_cdecl><void *>"]}
 {"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_OPENKEYEDMUTEX2 *)>","symbol_ids":["<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_OPENKEYEDMUTEX2 *)>"]}
 {"@id":"??$StretchScanline@$0BI@$0BI@@@YAXPEAEII0II@Z","symbol_ids":["??$StretchScanline@$0BI@$0BI@@@YAXPEAEII0II@Z"]}
 {"@id":"??4?$unique_refcntptr@UID3D11PixelShader@@$0A@@@QEAAPEAUID3D11PixelShader@@PEAU1@@Z","symbol_ids":["??4?$unique_refcntptr@UID3D11PixelShader@@$0A@@@QEAAPEAUID3D11PixelShader@@PEAU1@@Z","??4?$unique_refcntptr@UID3D11SamplerState@@$0A@@@QEAAPEAUID3D11SamplerState@@PEAU1@@Z","??4?$unique_refcntptr@UID3D11Texture2D@@$0A@@@QEAAPEAUID3D11Texture2D@@PEAU1@@Z","??4?$unique_refcntptr@UID3D11VertexShader@@$0A@@@QEAAPEAUID3D11VertexShader@@PEAU1@@Z"]}

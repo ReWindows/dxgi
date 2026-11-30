@@ -8,6 +8,7 @@
 {"@id":"?PromoteWindowHelper@ProxyWindow@@AEAAJPEAUHWND__@@@Z","symbol_ids":["?PromoteWindowHelper@ProxyWindow@@AEAAJPEAUHWND__@@@Z"]}
 {"@id":"?RemoveBuffer@CDXGIIndirectSwapChain@@UEAAJPEAUIDXGIResource@@@Z","symbol_ids":["?RemoveBuffer@CDXGIIndirectSwapChain@@UEAAJPEAUIDXGIResource@@@Z"]}
 {"@id":"?Reset@EffectsInfo@CDXGISwapChain@@QEAAXXZ","symbol_ids":["?Reset@EffectsInfo@CDXGISwapChain@@QEAAXXZ"]}
+{"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_25_11_NonSec@@@details@wil@@QEAA_NW4ReportingKind@3@@Z","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_25_11_NonSec@@@details@wil@@QEAA_NW4ReportingKind@3@@Z"]}
 {"@id":"?on_result@?$shared_data@$0A@$0A@$0A@@details@tip2@@AEAAXAEAUTipReportingInfo@@@Z","symbol_ids":["?on_result@?$shared_data@$0A@$0A@$0A@@details@tip2@@AEAAXAEAUTipReportingInfo@@@Z"]}
 {"@id":"__imp_load_GetProcessUIContextInformation","symbol_ids":["__imp_load_GetProcessUIContextInformation"]}
 {"@id":"`CDXGIAdapter::CheckInterfaceSupport'::`1'::catch$2","symbol_ids":["`CDXGIAdapter::CheckInterfaceSupport'::`1'::catch$2"]}

@@ -7,12 +7,12 @@
 {"@id":"?InsertSwapChain@CLazyModule@@QEAAJPEAVCDXGISwapChain@@@Z","symbol_ids":["?InsertSwapChain@CLazyModule@@QEAAJPEAVCDXGISwapChain@@@Z"]}
 {"@id":"?IsCurrent@CDXGIFactory@@UEAAHXZ","symbol_ids":["?IsCurrent@CDXGIFactory@@UEAAHXZ"]}
 {"@id":"?ReleaseFrame@CDXGIOutputDuplication@@UEAAJXZ","symbol_ids":["?ReleaseFrame@CDXGIOutputDuplication@@UEAAJXZ"]}
-{"@id":"?__private_IsEnabledPreCheck@?$FeatureImpl@U__WilFeatureTraits_Feature_AutoSR_PostGeRTM@@@details@wil@@QEAA_NXZ","symbol_ids":["?__private_IsEnabledPreCheck@?$FeatureImpl@U__WilFeatureTraits_Feature_AutoSR_PostGeRTM@@@details@wil@@QEAA_NXZ","?__private_IsEnabledPreCheck@?$FeatureImpl@U__WilFeatureTraits_Feature_AutoSR_v2@@@details@wil@@QEAA_NXZ"]}
 {"@id":"?put@?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAUHKEY__@@P6AJPEAU1@@Z$1?RegCloseKey@@YAJ0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@wil@@QEAAPEAPEAUHKEY__@@XZ","symbol_ids":["?put@?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAUHKEY__@@P6AJPEAU1@@Z$1?RegCloseKey@@YAJ0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@wil@@QEAAPEAPEAUHKEY__@@XZ"]}
 {"@id":"?reserve@heap_buffer@details_abi@wil@@QEAA_N_K@Z","symbol_ids":["?reserve@heap_buffer@details_abi@wil@@QEAA_N_K@Z"]}
 {"@id":"?serialize@?$shared_data@$0A@$0A@$0A@@details@tip2@@AEAAXAEAVoutput_archive@tson@@W4serialize_options@23@@Z","symbol_ids":["?serialize@?$shared_data@$0A@$0A@$0A@@details@tip2@@AEAAXAEAVoutput_archive@tson@@W4serialize_options@23@@Z"]}
 {"@id":"Feature_WordStormingArm64Fix__private_IsEnabledDeviceUsageNoInline","symbol_ids":["Feature_WordStormingArm64Fix__private_IsEnabledDeviceUsageNoInline"]}
 {"@id":"McTemplateU0pqqqq_EtwEventWriteTransfer","symbol_ids":["McTemplateU0pqqqq_EtwEventWriteTransfer"]}
 {"@id":"SdbpGetProcessHistory","symbol_ids":["SdbpGetProcessHistory"]}
+{"@id":"`<lambda_5ba781288c6404e3e8a0f12cc20d39a7>::operator()'::`1'::dtor$0","symbol_ids":["`<lambda_5ba781288c6404e3e8a0f12cc20d39a7>::operator()'::`1'::dtor$0"]}
 {"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$3","symbol_ids":["`CDXGIFactory::CDXGIFactory'::`1'::dtor$3"]}
 {"@id":"`CDXGISwapChain::ComposePartialPresentation'::`1'::catch$8","symbol_ids":["`CDXGISwapChain::ComposePartialPresentation'::`1'::catch$8"]}

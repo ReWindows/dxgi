@@ -16,6 +16,7 @@
 {"@id":"McTemplateU0ppppuuPR5ppqqqqqqqqqqptqqtxxPR5PR5pxuquqtqqqqqdq_EtwEventWriteTransfer","symbol_ids":["McTemplateU0ppppuuPR5ppqqqqqqqqqqptqqtxxPR5PR5pxuquqtqqqqqdq_EtwEventWriteTransfer"]}
 {"@id":"McTemplateU0qdqs_EtwEventWriteTransfer","symbol_ids":["McTemplateU0qdqs_EtwEventWriteTransfer"]}
 {"@id":"_o__seh_filter_dll","symbol_ids":["_o__seh_filter_dll","_seh_filter_dll"]}
+{"@id":"`<lambda_5ba781288c6404e3e8a0f12cc20d39a7>::operator()'::`1'::dtor$4","symbol_ids":["`<lambda_5ba781288c6404e3e8a0f12cc20d39a7>::operator()'::`1'::dtor$4"]}
 {"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$14","symbol_ids":["`CD3D12Device::CD3D12Device'::`1'::dtor$14"]}
 {"@id":"`CD3D12Device::CreateSurfaceInternalExtended'::`1'::catch$25","symbol_ids":["`CD3D12Device::CreateSurfaceInternalExtended'::`1'::catch$25"]}
 {"@id":"`CDXGIOutputDuplication::AcquireNextFrame'::`1'::dtor$0","symbol_ids":["`CDXGIOutputDuplication::AcquireNextFrame'::`1'::dtor$0","`CDXGIOutputDuplication::AcquireNextFrame'::`1'::dtor$2"]}

@@ -1,4 +1,3 @@
-{"@id":"<lambda_e26aa26d04583dc24e698d6264eb63c5>::operator()","symbol_ids":["<lambda_e26aa26d04583dc24e698d6264eb63c5>::operator()"]}
 {"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_FLUSHHEAPTRANSITIONS *)>","symbol_ids":["<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_FLUSHHEAPTRANSITIONS *)>"]}
 {"@id":"??$StretchScanline@$0FH@$0FJ@@@YAXPEAEII0II@Z","symbol_ids":["??$StretchScanline@$0FH@$0FJ@@@YAXPEAEII0II@Z","??$StretchScanline@$0FL@$0FJ@@@YAXPEAEII0II@Z"]}
 {"@id":"??$_Sort_unchecked@PEAUCDXGIEnumeratedMode@@U?$less@VCDXGIModeDesc@@@std@@@std@@YAXPEAUCDXGIEnumeratedMode@@0_JU?$less@VCDXGIModeDesc@@@0@@Z","symbol_ids":["??$_Sort_unchecked@PEAUCDXGIEnumeratedMode@@U?$less@VCDXGIModeDesc@@@std@@@std@@YAXPEAUCDXGIEnumeratedMode@@0_JU?$less@VCDXGIModeDesc@@@0@@Z"]}
@@ -16,7 +15,7 @@
 {"@id":"Feature_CompatPreallocatedVelocity55922060__private_IsEnabledDeviceUsageNoInline","symbol_ids":["Feature_CompatPreallocatedVelocity55922060__private_IsEnabledDeviceUsageNoInline"]}
 {"@id":"__imp_load_D3DKMTGetProperties","symbol_ids":["__imp_load_D3DKMTGetProperties"]}
 {"@id":"`CDXGIAdapter::CheckInterfaceSupport'::`1'::dtor$1","symbol_ids":["`CDXGIAdapter::CheckInterfaceSupport'::`1'::dtor$1"]}
-{"@id":"`CDXGIFactory::CreateSwapChainForHwndImpl'::`1'::dtor$1","symbol_ids":["`CDXGIFactory::CreateSwapChainForHwndImpl'::`1'::dtor$1","`CDXGIOutputDuplication::Initialize'::`1'::dtor$1","`CDXGISwapChain::CreateFullscreenObjects'::`1'::dtor$0","`CDXGISwapChain::SetHybridCrossAdapterFlip'::`1'::dtor$0","`SREffectRenderPassDx12::CDSRProvider::CacheVariantInfo'::`1'::dtor$0"]}
+{"@id":"`CDXGIFactory::CreateSwapChainForHwndImpl'::`1'::dtor$1","symbol_ids":["`CDXGIFactory::CreateSwapChainForHwndImpl'::`1'::dtor$1","`CDXGIOutputDuplication::Initialize'::`1'::dtor$1","`CDXGISwapChain::CreateFullscreenObjects'::`1'::dtor$0","`CDXGISwapChain::SetHybridCrossAdapterFlip'::`1'::dtor$0","`CSREffectDx12::GetExtOutputData'::`1'::dtor$1","`SREffectRenderPassDx12::CDSRProvider::CacheVariantInfo'::`1'::dtor$0"]}
 {"@id":"`CDXGIOutput::DuplicateOutputInternal'::`1'::catch$6","symbol_ids":["`CDXGIOutput::DuplicateOutputInternal'::`1'::catch$6"]}
 {"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$10","symbol_ids":["`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$10"]}
 {"@id":"`CDXGISwapChain::HybridInfo::HybridInfo'::`1'::dtor$2","symbol_ids":["`CDXGISwapChain::HybridInfo::HybridInfo'::`1'::dtor$2"]}
