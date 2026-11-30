@@ -1277,7 +1277,13 @@ pub struct lambda_0374aa0a5d1201b2358c6bce99369c58 { _opaque: [u8; 0] }
 pub struct lambda_152aa9d2a3a0648fa2fa7fcef514b376 { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct lambda_16e90beb890bb5a0f3e760349136ba81 { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct lambda_1ad7ecfab602a777ecf020873216a663 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct lambda_3064d8def775c34a153ac9d1100e8714 { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct lambda_3915500291b996df859f033cea9be35b { _opaque: [u8; 0] }
@@ -1299,9 +1305,6 @@ pub struct lambda_aa194dc0bf891154933407eb98fb868a { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct lambda_b70241e9b5ebaad244db3e52d52cab17 { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct lambda_cc934bcfcfb2415fd654dddf326e340e { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct lambda_d51448ba32f8ef42e59400edd4566183 { _opaque: [u8; 0] }
@@ -1421,7 +1424,19 @@ pub struct winrt_Windows_Devices_Display_Internal_DisplayMuxAppPreference { _opa
 pub struct winrt_Windows_Devices_Display_Internal_IDisplayMuxAppPreferenceFactory { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct winrt_Windows_Devices_Display_Internal_IDisplayMuxAppPreferenceFactory2 { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct winrt_Windows_Foundation_AsyncActionCompletedHandler { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct winrt_Windows_Foundation_Handles_Internal_IProcessHandle { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct winrt_Windows_Foundation_Handles_Internal_ProcessHandle { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct winrt_Windows_Foundation_IActivationFactory { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct winrt_Windows_Foundation_IAsyncAction { _opaque: [u8; 0] }
@@ -1446,9 +1461,6 @@ pub struct winrt_com_ptr_struct_winrt__impl__IContextCallback { _opaque: [u8; 0]
 
 #[repr(C)]
 pub struct winrt_com_ptr_struct_winrt__impl__IErrorInfo { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct winrt_com_ptr_struct_winrt__impl__IGlobalInterfaceTable { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct winrt_com_ptr_struct_winrt__impl__ILanguageExceptionErrorInfo2 { _opaque: [u8; 0] }
@@ -1532,31 +1544,28 @@ pub struct winrt_hstring { _opaque: [u8; 0] }
 pub struct winrt_impl { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct winrt_impl_agile_ref_fallback { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct winrt_impl_atomic_ref_count { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct winrt_impl_consume_Windows_Devices_Display_Internal_IDisplayMuxAppPreference_struct_winrt__Windows__Devices__Display__Internal__IDisplayMuxAppPreference { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct winrt_impl_delegate_struct_winrt__Windows__Foundation__AsyncActionCompletedHandler__class__lambda_cc934bcfcfb2415fd654dddf326e340e { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct winrt_impl_error_info_fallback { _opaque: [u8; 0] }
+pub struct winrt_impl_delegate_struct_winrt__Windows__Foundation__AsyncActionCompletedHandler__class__lambda_16e90beb890bb5a0f3e760349136ba81 { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct winrt_impl_factory_count_guard { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct winrt_impl_implements_delegate_struct_winrt__Windows__Foundation__AsyncActionCompletedHandler__class__lambda_cc934bcfcfb2415fd654dddf326e340e { _opaque: [u8; 0] }
+pub struct winrt_impl_implements_delegate_base { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct winrt_impl_notify_awaiter_struct_winrt__apartment_context { _opaque: [u8; 0] }
+pub struct winrt_impl_implements_delegate_struct_winrt__Windows__Foundation__AsyncActionCompletedHandler__class__lambda_16e90beb890bb5a0f3e760349136ba81 { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct winrt_impl_producer_ref_struct_winrt__Windows__Foundation__IAsyncAction { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct winrt_impl_slim_source_location { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct winrt_impl_weak_ref_1__1 { _opaque: [u8; 0] }

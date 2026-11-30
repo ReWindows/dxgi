@@ -3,13 +3,13 @@
 {"@id":"??0bad_any_cast@std@@QEAA@XZ","symbol_ids":["??0bad_any_cast@std@@QEAA@XZ"]}
 {"@id":"??0bad_cast@std@@QEAA@AEBV01@@Z","symbol_ids":["??0bad_cast@std@@QEAA@AEBV01@@Z","??0invalid_argument@std@@QEAA@AEBV01@@Z","??0logic_error@std@@QEAA@AEBV01@@Z"]}
 {"@id":"??0hresult_error@winrt@@QEAA@AEBU01@@Z","symbol_ids":["??0hresult_error@winrt@@QEAA@AEBU01@@Z"]}
-{"@id":"??0hresult_error@winrt@@QEAA@Uhresult@1@Utake_ownership_from_abi_t@1@@Z","symbol_ids":["??0hresult_error@winrt@@QEAA@Uhresult@1@Utake_ownership_from_abi_t@1@@Z"]}
 {"@id":"?CreateSwapChain@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC@@PEAPEAUIDXGISwapChain@@@Z","symbol_ids":["?CreateSwapChain@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC@@PEAPEAUIDXGISwapChain@@@Z"]}
 {"@id":"?GetDevice@?$CDXGIDeviceSubObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter4@@@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?GetDevice@?$CDXGIDeviceSubObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter4@@@@UEAAJAEBU_GUID@@PEAPEAX@Z","?GetDevice@?$CDXGIDeviceSubObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput6@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?OpenSharedResource@CD3D12Device@@UEAAJPEAXHAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?OpenSharedResource@CD3D12Device@@UEAAJPEAXHAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?SetPrivateDataInterface@CDXGISwapChain@@WIA@EAAJAEBU_GUID@@PEBUIUnknown@@@Z","symbol_ids":["?SetPrivateDataInterface@CDXGISwapChain@@WIA@EAAJAEBU_GUID@@PEBUIUnknown@@@Z"]}
 {"@id":"?UCReleaseUse@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@UEAAKXZ","symbol_ids":["?UCReleaseUse@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@UEAAKXZ"]}
 {"@id":"?push_back@heap_buffer@details_abi@wil@@QEAA_NPEBX_K@Z","symbol_ids":["?push_back@heap_buffer@details_abi@wil@@QEAA_NPEBX_K@Z"]}
+{"@id":"?throw_last_error@winrt@@YAXAEBUslim_source_location@impl@1@@Z","symbol_ids":["?throw_last_error@winrt@@YAXAEBUslim_source_location@impl@1@@Z"]}
 {"@id":"McTemplateU0puPR1_EtwEventWriteTransfer","symbol_ids":["McTemplateU0puPR1_EtwEventWriteTransfer"]}
 {"@id":"SdbpCheckUptoStringVersion","symbol_ids":["SdbpCheckUptoStringVersion"]}
 {"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIAdapter4>::SetPrivateDataHelper'::`1'::dtor$1","symbol_ids":["`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIAdapter4>::SetPrivateDataHelper'::`1'::dtor$1","`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIOutput6>::SetPrivateDataHelper'::`1'::dtor$2","`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIFactory7>::SetPrivateDataHelper'::`1'::dtor$2","`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGILightweightDevice>::SetPrivateDataHelper'::`1'::dtor$2","`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIOutputDuplication>::SetPrivateDataHelper'::`1'::dtor$2","`CDXGIUseCountedObjectImpl<ILockOwner,IDXGIIndirectSwapChain>::SetPrivateDataHelper'::`1'::dtor$2","`CDXGIUseCountedObjectImpl<ILockOwner,IDXGISwapChain4>::SetPrivateDataHelper'::`1'::dtor$2"]}

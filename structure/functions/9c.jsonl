@@ -13,5 +13,4 @@
 {"@id":"?close_reset@?$close_invoke_helper@$00P6AHPEAX@Z$1?CloseHandle@@YAH0@ZPEAX@details@wil@@SAXPEAX@Z","symbol_ids":["?close_reset@?$close_invoke_helper@$00P6AHPEAX@Z$1?CloseHandle@@YAH0@ZPEAX@details@wil@@SAXPEAX@Z"]}
 {"@id":"SdbpCheckRuntimePlatformImpl","symbol_ids":["SdbpCheckRuntimePlatformImpl"]}
 {"@id":"__scrt_release_startup_lock","symbol_ids":["__scrt_release_startup_lock"]}
-{"@id":"`<lambda_2c737f46e25d363a9a2fba0c102ed635>::operator()'::`1'::catch$28","symbol_ids":["`<lambda_2c737f46e25d363a9a2fba0c102ed635>::operator()'::`1'::catch$28"]}
 {"@id":"`CMTUseCountedObject<CDXGISwapChainApplicationClass>::CMTUseCountedObject<CDXGISwapChainApplicationClass>'::`1'::dtor$1","symbol_ids":["`CMTUseCountedObject<CDXGISwapChainApplicationClass>::CMTUseCountedObject<CDXGISwapChainApplicationClass>'::`1'::dtor$1"]}

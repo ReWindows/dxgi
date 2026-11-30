@@ -8,6 +8,7 @@
 {"@id":"?Init@HardwareContentProtectionTeardownModuleData@@QEAAJXZ","symbol_ids":["?Init@HardwareContentProtectionTeardownModuleData@@QEAAJXZ"]}
 {"@id":"?RegisterDestructionCallback@CDestructionNotifier@@UEAAJP6AXPEAX@Z0PEAI@Z","symbol_ids":["?RegisterDestructionCallback@CDestructionNotifier@@UEAAJP6AXPEAX@Z0PEAI@Z"]}
 {"@id":"?ReleaseLock@CLockedFactoryChild@@UEAAXXZ","symbol_ids":["?ReleaseLock@CLockedFactoryChild@@UEAAXXZ"]}
+{"@id":"?query_interface_common@?$root_implements@UApartmentObserver@?1??ensure_current_apartment_variables@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@QEAAPEAUapartment_variable_storage@345@XZ@UIApartmentShutdown@@@impl@winrt@@AEAAHAEBUguid@3@PEAPEAX@Z","symbol_ids":["?query_interface_common@?$root_implements@UApartmentObserver@?1??ensure_current_apartment_variables@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@QEAAPEAUapartment_variable_storage@345@XZ@UIApartmentShutdown@@@impl@winrt@@AEAAHAEBUguid@3@PEAPEAX@Z"]}
 {"@id":"AslLogCallPrintf","symbol_ids":["AslLogCallPrintf"]}
 {"@id":"RtlFileMapMapView","symbol_ids":["RtlFileMapMapView"]}
 {"@id":"`CDXGIFactory::FinalRelease'::`1'::dtor$0","symbol_ids":["`CDXGIFactory::FinalRelease'::`1'::dtor$0","`CModule::LoadEffects'::`1'::dtor$0"]}

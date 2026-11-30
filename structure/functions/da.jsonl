@@ -1,5 +1,6 @@
 {"@id":"??$_Deallocate@$0BA@$0A@@std@@YAXPEAX_K@Z","symbol_ids":["??$_Deallocate@$0BA@$0A@@std@@YAXPEAX_K@Z"]}
 {"@id":"??$_Reallocate@$0A@@?$vector@PEAVCDXGIFactory@@V?$allocator@PEAVCDXGIFactory@@@std@@@std@@AEAAXAEA_K@Z","symbol_ids":["??$_Reallocate@$0A@@?$vector@PEAVCDXGIFactory@@V?$allocator@PEAVCDXGIFactory@@@std@@@std@@AEAAXAEA_K@Z","??$_Reallocate@$0A@@?$vector@PEAVCDXGISwapChain@@V?$allocator@PEAVCDXGISwapChain@@@std@@@std@@AEAAXAEA_K@Z"]}
+{"@id":"??0hresult_illegal_method_call@winrt@@QEAA@Utake_ownership_from_abi_t@1@AEBUslim_source_location@impl@1@@Z","symbol_ids":["??0hresult_illegal_method_call@winrt@@QEAA@Utake_ownership_from_abi_t@1@AEBUslim_source_location@impl@1@@Z"]}
 {"@id":"?CreateSharedHandle@CD3D12Fence@@UEAAJPEBU_SECURITY_ATTRIBUTES@@KPEBGPEAPEAX@Z","symbol_ids":["?CreateSharedHandle@CD3D12Fence@@UEAAJPEBU_SECURITY_ATTRIBUTES@@KPEBGPEAPEAX@Z"]}
 {"@id":"?QueryInterface@?$CComObject@VCDXGILightweightDevice@@@ATL@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@?$CComObject@VCDXGILightweightDevice@@@ATL@@UEAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_TestUx32@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_TestUx32@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}

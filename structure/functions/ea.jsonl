@@ -20,3 +20,4 @@
 {"@id":"`CD3D12Device::CreateSurfaceInternalExtended'::`1'::catch$25","symbol_ids":["`CD3D12Device::CreateSurfaceInternalExtended'::`1'::catch$25"]}
 {"@id":"`CDXGIOutputDuplication::AcquireNextFrame'::`1'::dtor$0","symbol_ids":["`CDXGIOutputDuplication::AcquireNextFrame'::`1'::dtor$0","`CDXGIOutputDuplication::AcquireNextFrame'::`1'::dtor$2"]}
 {"@id":"`SAdapterDesc::SAdapterDesc'::`1'::dtor$0","symbol_ids":["`SAdapterDesc::SAdapterDesc'::`1'::dtor$0"]}
+{"@id":"`WrapProcessHandle'::`1'::dtor$1","symbol_ids":["`WrapProcessHandle'::`1'::dtor$1"]}

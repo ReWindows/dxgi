@@ -7,7 +7,6 @@
 {"@id":"?OpenKernelHandle@CDXGIAdapter@@UEAAJPEAPEAX@Z","symbol_ids":["?OpenKernelHandle@CDXGIAdapter@@UEAAJPEAPEAX@Z"]}
 {"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WKI@EAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WKI@EAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_24_01_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_24_01_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
-{"@id":"?resume_background@impl@winrt@@YA@U?$coroutine_handle@X@experimental@std@@@Z","symbol_ids":["?resume_background@impl@winrt@@YA@U?$coroutine_handle@X@experimental@std@@@Z"]}
 {"@id":"AslpFileGetNtHeaderAttributes","symbol_ids":["AslpFileGetNtHeaderAttributes"]}
 {"@id":"GetLastError","symbol_ids":["GetLastError","WINRT_IMPL_GetLastError"]}
 {"@id":"SdbpCheckMatchingRegistryEntry","symbol_ids":["SdbpCheckMatchingRegistryEntry"]}

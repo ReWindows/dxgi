@@ -1,7 +1,6 @@
 {"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_ACQUIREKEYEDMUTEX2 *)>","symbol_ids":["<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_ACQUIREKEYEDMUTEX2 *)>"]}
 {"@id":"??$_Copy_impl@UDisplayMuxAppPreference@Internal@Display@Devices@Windows@winrt@@@_Any_small_RTTI@std@@SAXQEAXQEBX@Z","symbol_ids":["??$_Copy_impl@UDisplayMuxAppPreference@Internal@Display@Devices@Windows@winrt@@@_Any_small_RTTI@std@@SAXQEAXQEBX@Z"]}
 {"@id":"??$_Get_size_of_n@$03@std@@YA_K_K@Z","symbol_ids":["??$_Get_size_of_n@$03@std@@YA_K_K@Z"]}
-{"@id":"??0hresult_error@winrt@@QEAA@Uhresult@1@AEBUhstring@param@1@@Z","symbol_ids":["??0hresult_error@winrt@@QEAA@Uhresult@1@AEBUhstring@param@1@@Z"]}
 {"@id":"??1?$CDXGIUseCountedObjectImpl@UILockOwner@@UIDXGIIndirectSwapChain@@@@QEAA@XZ","symbol_ids":["??1?$CDXGIUseCountedObjectImpl@UILockOwner@@UIDXGIIndirectSwapChain@@@@QEAA@XZ"]}
 {"@id":"??1?$CDelegatingUseCountedObject@VCD3D12Resource@@@@UEAA@XZ","symbol_ids":["??1?$CDelegatingUseCountedObject@VCD3D12Resource@@@@UEAA@XZ"]}
 {"@id":"??1?$_Alloc_construct_ptr@V?$allocator@U?$_Tree_node@U?$pair@$$CBKV?$function@$$A6AXXZ@std@@@std@@PEAX@std@@@std@@@std@@QEAA@XZ","symbol_ids":["??1?$_Alloc_construct_ptr@V?$allocator@U?$_Tree_node@U?$pair@$$CBKV?$function@$$A6AXXZ@std@@@std@@PEAX@std@@@std@@@std@@QEAA@XZ"]}

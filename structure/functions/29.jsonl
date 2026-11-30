@@ -21,7 +21,6 @@
 {"@id":"?_Destroy@?$_Ref_count_obj2@VCShaderResourceBuilderDx12@RenderPassDx12@@@std@@EEAAXXZ","symbol_ids":["?_Destroy@?$_Ref_count_obj2@VCShaderResourceBuilderDx12@RenderPassDx12@@@std@@EEAAXXZ"]}
 {"@id":"?delete_wnf_subscription_state@details@wil@@YAXPEAUwnf_subscription_state_base@12@@Z","symbol_ids":["?delete_wnf_subscription_state@details@wil@@YAXPEAUwnf_subscription_state_base@12@@Z"]}
 {"@id":"?ensure_current_apartment_variables@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@QEAAPEAUapartment_variable_storage@123@XZ","symbol_ids":["?ensure_current_apartment_variables@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@QEAAPEAUapartment_variable_storage@123@XZ"]}
-{"@id":"?throw_last_error@winrt@@YAXXZ","symbol_ids":["?throw_last_error@winrt@@YAXXZ"]}
 {"@id":"?winrt_throw_hresult@wil@@YAXIPEBD0PEAXUhresult@winrt@@@Z","symbol_ids":["?winrt_throw_hresult@wil@@YAXIPEBD0PEAXUhresult@winrt@@@Z"]}
 {"@id":"DetourAttachEx","symbol_ids":["DetourAttachEx"]}
 {"@id":"__imp_load_CoGetObjectContext","symbol_ids":["__imp_load_CoGetObjectContext"]}

@@ -1,4 +1,3 @@
-{"@id":"??$?0V<lambda_cc934bcfcfb2415fd654dddf326e340e>@@@AsyncActionCompletedHandler@Foundation@Windows@winrt@@QEAA@V<lambda_cc934bcfcfb2415fd654dddf326e340e>@@@Z","symbol_ids":["??$?0V<lambda_cc934bcfcfb2415fd654dddf326e340e>@@@AsyncActionCompletedHandler@Foundation@Windows@winrt@@QEAA@V<lambda_cc934bcfcfb2415fd654dddf326e340e>@@@Z"]}
 {"@id":"??0NotificationRegistry@@QEAA@XZ","symbol_ids":["??0NotificationRegistry@@QEAA@XZ"]}
 {"@id":"??1ObjectLock@?$CMTUseCountedObjectRootEx@UILockOwner@@@@QEAA@XZ","symbol_ids":["??1ObjectLock@?$CMTUseCountedObjectRootEx@UILockOwner@@@@QEAA@XZ"]}
 {"@id":"?Blt@CD3D12Device@@UEAAJPEAUIDXGIResource@@PEBUtagRECT@@1I01PEBUSUBRESOURCE_BLT_MAP@@_KII@Z","symbol_ids":["?Blt@CD3D12Device@@UEAAJPEAUIDXGIResource@@PEBUtagRECT@@1I01PEBUSUBRESOURCE_BLT_MAP@@_KII@Z"]}
@@ -10,6 +9,7 @@
 {"@id":"?UpdateHDRConvertCB@CHDRConverterDx11@@UEAAJ_NPEBUHDRConvertCb@@@Z","symbol_ids":["?UpdateHDRConvertCB@CHDRConverterDx11@@UEAAJ_NPEBUHDRConvertCb@@@Z"]}
 {"@id":"?_FailFast_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z","symbol_ids":["?_FailFast_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z"]}
 {"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_TestLabVal@@@details@wil@@QEAA_NW4ReportingKind@3@@Z","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_TestLabVal@@@details@wil@@QEAA_NW4ReportingKind@3@@Z"]}
+{"@id":"?query_interface_common@?$root_implements@Upromise_type@?$coroutine_traits@UIAsyncAction@Foundation@Windows@winrt@@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@experimental@std@@UIAsyncAction@Foundation@Windows@winrt@@UIAsyncInfo@678@@impl@winrt@@AEAAHAEBUguid@3@PEAPEAX@Z","symbol_ids":["?query_interface_common@?$root_implements@Upromise_type@?$coroutine_traits@UIAsyncAction@Foundation@Windows@winrt@@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@experimental@std@@UIAsyncAction@Foundation@Windows@winrt@@UIAsyncInfo@678@@impl@winrt@@AEAAHAEBUguid@3@PEAPEAX@Z"]}
 {"@id":"AslFileNotFound","symbol_ids":["AslFileNotFound"]}
 {"@id":"__imp_load_OpenPackageInfoByFullName","symbol_ids":["__imp_load_OpenPackageInfoByFullName"]}
 {"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$18","symbol_ids":["`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$18"]}

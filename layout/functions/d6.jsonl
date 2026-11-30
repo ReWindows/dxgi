@@ -1,14 +1,14 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":298692,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_FREEGPUVIRTUALADDRESS const *)>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":716724,"/size":224,"@id":"??$?0$$V@?$_Ref_count_obj2@VCShaderResourceBuilderDx12@RenderPassDx12@@@std@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":742472,"/size":236,"@id":"??$_Reallocate_grow_by@V<lambda_65e615be2a453ca0576c979606f46740>@@PEBD_K@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEAAAEAV01@_KV<lambda_65e615be2a453ca0576c979606f46740>@@PEBD_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":291092,"/size":76,"@id":"??$_Uninitialized_move@PEAUCDXGIEnumeratedMode@@V?$allocator@UCDXGIEnumeratedMode@@@std@@@std@@YAPEAUCDXGIEnumeratedMode@@QEAU1@0PEAU1@AEAV?$allocator@UCDXGIEnumeratedMode@@@0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":298772,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_FREEGPUVIRTUALADDRESS const *)>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":724244,"/size":224,"@id":"??$?0$$V@?$_Ref_count_obj2@VCShaderResourceBuilderDx12@RenderPassDx12@@@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":749992,"/size":236,"@id":"??$_Reallocate_grow_by@V<lambda_65e615be2a453ca0576c979606f46740>@@PEBD_K@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEAAAEAV01@_KV<lambda_65e615be2a453ca0576c979606f46740>@@PEBD_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":291172,"/size":76,"@id":"??$_Uninitialized_move@PEAUCDXGIEnumeratedMode@@V?$allocator@UCDXGIEnumeratedMode@@@std@@@std@@YAPEAUCDXGIEnumeratedMode@@QEAU1@0PEAU1@AEAV?$allocator@UCDXGIEnumeratedMode@@@0@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":57684,"/size":76,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0MAAAAAAN@@@V?$Valid@$0MAAAACLG@@@V?$Valid@$0MABOAAAG@@@V?$Valid@$0MABOAAAF@@@V?$Valid@$0MABOAAAM@@@VNoOp@@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@@@@@YAII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":95036,"/size":96,"@id":"??1ProxyFlipInfo@CDXGISwapChain@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":95116,"/size":96,"@id":"??1ProxyFlipInfo@CDXGISwapChain@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":36960,"/size":112,"@id":"??2@YAPEAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":756540,"/size":236,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_25_03_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":521596,"/size":240,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_NiwTest@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":221788,"/size":292,"@id":"?IsEnabled@?$CTelemetryThrottler@$01@@QEAA_NI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":342628,"/size":528,"@id":"?LogDXGI2FactoryCreateAttempt@CDXGITelemetryHelper@@QEAAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":567520,"/size":144,"@id":"?QueryInterface@?$implements_delegate@UAsyncActionCompletedHandler@Foundation@Windows@winrt@@V<lambda_cc934bcfcfb2415fd654dddf326e340e>@@@impl@winrt@@UEAAHAEBUguid@3@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":499040,"/size":236,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_25_03_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":503440,"/size":240,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_NiwTest@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":221868,"/size":292,"@id":"?IsEnabled@?$CTelemetryThrottler@$01@@QEAA_NI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":342708,"/size":528,"@id":"?LogDXGI2FactoryCreateAttempt@CDXGITelemetryHelper@@QEAAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7888,"/size":220,"@id":"?RecordHRESULTAlwaysLongWideMessage@@YAJJPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":464906,"/size":18,"@id":"__imp_load_DefWindowProcA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":471527,"/size":133,"@id":"RoGetAgileReference"}
+{"/cfg_edges":[],"/instructions":[],"/rva":465114,"/size":18,"@id":"__imp_load_DefWindowProcA"}

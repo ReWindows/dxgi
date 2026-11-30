@@ -11,5 +11,4 @@
 {"@id":"?SetDisplaySurfaceInternal@CDXGIOutput@@QEAAJPEAUIDXGIResource@@@Z","symbol_ids":["?SetDisplaySurfaceInternal@CDXGIOutput@@QEAAJPEAUIDXGIResource@@@Z"]}
 {"@id":"?append@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAAEAV12@_KD@Z","symbol_ids":["?append@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAAEAV12@_KD@Z"]}
 {"@id":"McTemplateU0pq_EtwEventWriteTransfer","symbol_ids":["McTemplateU0pq_EtwEventWriteTransfer","McTemplateU0pt_EtwEventWriteTransfer"]}
-{"@id":"`<lambda_2c737f46e25d363a9a2fba0c102ed635>::operator()'::`1'::dtor$2","symbol_ids":["`<lambda_2c737f46e25d363a9a2fba0c102ed635>::operator()'::`1'::dtor$2"]}
 {"@id":"`UpgradeSwapEffect'::`1'::dtor$0","symbol_ids":["`UpgradeSwapEffect'::`1'::dtor$0"]}

@@ -16,4 +16,5 @@
 {"@id":"?resume_apartment@impl@winrt@@YA@AEBUresume_apartment_context@12@U?$coroutine_handle@X@experimental@std@@PEAH@Z","symbol_ids":["?resume_apartment@impl@winrt@@YA@AEBUresume_apartment_context@12@U?$coroutine_handle@X@experimental@std@@PEAH@Z"]}
 {"@id":"SdbInitDatabaseEx$filt$1","symbol_ids":["SdbInitDatabaseEx$filt$1"]}
 {"@id":"_onexit","symbol_ids":["_onexit"]}
+{"@id":"`WrapProcessHandle'::`1'::dtor$2","symbol_ids":["`WrapProcessHandle'::`1'::dtor$2"]}
 {"@id":"wil_details_FeatureReporting_RecordUsageInCache","symbol_ids":["wil_details_FeatureReporting_RecordUsageInCache"]}

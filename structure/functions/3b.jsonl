@@ -8,6 +8,7 @@
 {"@id":"?InitializeSwapChainCreationStateFullScreen@CDXGISwapChain@@QEAAJPEAUDXGI_SWAP_CHAIN_DESC_INTERNAL@@@Z","symbol_ids":["?InitializeSwapChainCreationStateFullScreen@CDXGISwapChain@@QEAAJPEAUDXGI_SWAP_CHAIN_DESC_INTERNAL@@@Z"]}
 {"@id":"?InitializeSwapChainWindowState@CDXGISwapChain@@QEAAXXZ","symbol_ids":["?InitializeSwapChainWindowState@CDXGISwapChain@@QEAAXXZ"]}
 {"@id":"?RegisterForApartmentShutdown@apartment_variable_platform@wil@@SA@PEAUIApartmentShutdown@@@Z","symbol_ids":["?RegisterForApartmentShutdown@apartment_variable_platform@wil@@SA@PEAUIApartmentShutdown@@@Z"]}
+{"@id":"?Release@?$implements_delegate@UAsyncActionCompletedHandler@Foundation@Windows@winrt@@V<lambda_16e90beb890bb5a0f3e760349136ba81>@@@impl@winrt@@UEAAIXZ","symbol_ids":["?Release@?$implements_delegate@UAsyncActionCompletedHandler@Foundation@Windows@winrt@@V<lambda_16e90beb890bb5a0f3e760349136ba81>@@@impl@winrt@@UEAAIXZ"]}
 {"@id":"?ReleaseAndAcquireBuffer@CDXGIIndirectSwapChain@@UEAAJIPEAXPEAIPEAPEAUIDXGIResource@@@Z","symbol_ids":["?ReleaseAndAcquireBuffer@CDXGIIndirectSwapChain@@UEAAJIPEAXPEAIPEAPEAUIDXGIResource@@@Z"]}
 {"@id":"?RemoveDevice@CD3D12Device@@UEAAXJ@Z","symbol_ids":["?RemoveDevice@CD3D12Device@@UEAAXJ@Z"]}
 {"@id":"?SetupIndirectSwapChain@CDXGISwapChain@@AEAAJHPEAVCDXGIOutput@@PEA_N@Z","symbol_ids":["?SetupIndirectSwapChain@CDXGISwapChain@@AEAAJHPEAVCDXGIOutput@@PEA_N@Z"]}
@@ -21,5 +22,4 @@
 {"@id":"`ATL::CComObject<CDXGIAdapter>::CreateInstance'::`1'::catch$1","symbol_ids":["`ATL::CComObject<CDXGIAdapter>::CreateInstance'::`1'::catch$1"]}
 {"@id":"`CDXGIFactory::CreateSwapChainValidate'::`1'::dtor$4","symbol_ids":["`CDXGIFactory::CreateSwapChainValidate'::`1'::dtor$4"]}
 {"@id":"`CDXGIFactory::SampleAdaptersWorker'::`1'::dtor$2","symbol_ids":["`CDXGIFactory::SampleAdaptersWorker'::`1'::dtor$2"]}
-{"@id":"`winrt::Windows::Foundation::AsyncActionCompletedHandler::AsyncActionCompletedHandler<<lambda_cc934bcfcfb2415fd654dddf326e340e> >'::`1'::dtor$0","symbol_ids":["`winrt::Windows::Foundation::AsyncActionCompletedHandler::AsyncActionCompletedHandler<<lambda_cc934bcfcfb2415fd654dddf326e340e> >'::`1'::dtor$0"]}
 {"@id":"detour_alloc_region_from_hi","symbol_ids":["detour_alloc_region_from_hi"]}

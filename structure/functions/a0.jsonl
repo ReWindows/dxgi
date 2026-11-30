@@ -14,6 +14,7 @@
 {"@id":"?ShowNotification@CDXGISwapChain@@AEAAXK@Z","symbol_ids":["?ShowNotification@CDXGISwapChain@@AEAAXK@Z"]}
 {"@id":"?WriteEffectApplicableFlag@CModule@@QEAAXW4DXGI_EFFECT_TYPE@@@Z","symbol_ids":["?WriteEffectApplicableFlag@CModule@@QEAAXW4DXGI_EFFECT_TYPE@@@Z"]}
 {"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_IddCx_1_11_D3d12@@@details@wil@@QEAA_NW4ReportingKind@3@@Z","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_IddCx_1_11_D3d12@@@details@wil@@QEAA_NW4ReportingKind@3@@Z"]}
+{"@id":"?current@slim_source_location@impl@winrt@@SA?AU123@IQEBD0@Z","symbol_ids":["?current@slim_source_location@impl@winrt@@SA?AU123@IQEBD0@Z"]}
 {"@id":"__imp_load_CreateDCW","symbol_ids":["__imp_load_CreateDCW"]}
 {"@id":"_o_tolower","symbol_ids":["_o_tolower","tolower"]}
 {"@id":"`CDXGISwapChain::PresentMultiplaneOverlayInternal'::`1'::dtor$1","symbol_ids":["`CDXGISwapChain::PresentMultiplaneOverlayInternal'::`1'::dtor$1"]}

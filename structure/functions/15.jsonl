@@ -21,6 +21,7 @@
 {"@id":"?_Tidy@?$_Func_class@X$$V@std@@IEAAXXZ","symbol_ids":["?_Tidy@?$_Func_class@X$$V@std@@IEAAXXZ"]}
 {"@id":"?__private_GetVariant@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_SwapEffectUpgradeCompatTracking@@@details@wil@@QEAA?AW4Variant_DXGI_SwapEffectUpgradeCompatTracking@@W4VariantReportingKind@3@_N@Z","symbol_ids":["?__private_GetVariant@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_SwapEffectUpgradeCompatTracking@@@details@wil@@QEAA?AW4Variant_DXGI_SwapEffectUpgradeCompatTracking@@W4VariantReportingKind@3@_N@Z"]}
 {"@id":"?write_string_bytes@output_archive@tson@@AEAAX_KPEAX0@Z","symbol_ids":["?write_string_bytes@output_archive@tson@@AEAAX_KPEAX0@Z"]}
+{"@id":"Feature_FolderEncryptionMasterArm64Fix__private_IsEnabledDeviceUsageNoInline","symbol_ids":["Feature_FolderEncryptionMasterArm64Fix__private_IsEnabledDeviceUsageNoInline"]}
 {"@id":"RtlUnicodeStringValidateWorker","symbol_ids":["RtlUnicodeStringValidateWorker"]}
 {"@id":"SdbpCheckMatchingTextEntry","symbol_ids":["SdbpCheckMatchingTextEntry"]}
 {"@id":"__imp_load_EqualRgn","symbol_ids":["__imp_load_EqualRgn"]}

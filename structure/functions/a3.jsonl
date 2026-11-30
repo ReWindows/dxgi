@@ -15,5 +15,6 @@
 {"@id":"?ResultStringSize@details@wil@@YA_KPEBG@Z","symbol_ids":["?ResultStringSize@details@wil@@YA_KPEBG@Z"]}
 {"@id":"AslComputeCrc32","symbol_ids":["AslComputeCrc32"]}
 {"@id":"__imp_load_CreateRectRgnIndirect","symbol_ids":["__imp_load_CreateRectRgnIndirect"]}
+{"@id":"__imp_load_RoGetAgileReference","symbol_ids":["__imp_load_RoGetAgileReference"]}
 {"@id":"__std_exception_copy","symbol_ids":["__std_exception_copy","_o___std_exception_copy"]}
 {"@id":"`CUseCountedObject<CD3D12Resource>::CUseCountedObject<CD3D12Resource>'::`1'::dtor$2","symbol_ids":["`CUseCountedObject<CD3D12Resource>::CUseCountedObject<CD3D12Resource>'::`1'::dtor$2"]}

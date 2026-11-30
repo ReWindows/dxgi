@@ -14,7 +14,6 @@
 {"@id":"Feature_CompatPreallocatedVelocity55922070__private_IsEnabledDeviceUsageNoInline","symbol_ids":["Feature_CompatPreallocatedVelocity55922070__private_IsEnabledDeviceUsageNoInline"]}
 {"@id":"SdbReadQWORDTag","symbol_ids":["SdbReadQWORDTag"]}
 {"@id":"SdbpGetStringTableItemFromStringRef","symbol_ids":["SdbpGetStringTableItemFromStringRef"]}
-{"@id":"SysAllocString","symbol_ids":["SysAllocString","WINRT_IMPL_SysAllocString"]}
 {"@id":"__imp_load_DCompositionCreateSurfaceHandle","symbol_ids":["__imp_load_DCompositionCreateSurfaceHandle"]}
 {"@id":"__imp_load_GetDeviceCaps","symbol_ids":["__imp_load_GetDeviceCaps"]}
 {"@id":"__scrt_initialize_crt","symbol_ids":["__scrt_initialize_crt"]}

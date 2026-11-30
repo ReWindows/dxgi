@@ -12,6 +12,7 @@
 {"@id":"?LogHighDpiCompatShimEvent_Worker@CDXGITelemetryHelper@@AEAAXW4DXGI_TLM_HIGH_DPI_SHIM_API@@@Z","symbol_ids":["?LogHighDpiCompatShimEvent_Worker@CDXGITelemetryHelper@@AEAAXW4DXGI_TLM_HIGH_DPI_SHIM_API@@@Z"]}
 {"@id":"?PresentFullscreenFlip@CDXGISwapChain@@AEAAJPEAUIDXGIResource@@0IIPEAU_D3DKMT_PRESENT@@@Z","symbol_ids":["?PresentFullscreenFlip@CDXGISwapChain@@AEAAJPEAUIDXGIResource@@0IIPEAU_D3DKMT_PRESENT@@@Z"]}
 {"@id":"?RecordHRESULTAlways@@YAXJPEBD0H@Z","symbol_ids":["?RecordHRESULTAlways@@YAXJPEBD0H@Z","?RecordJournal@@YAXIPEBD_N@Z"]}
+{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_25_05_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_25_05_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"AslEnvGetSysNativeDirPathForGuestBuf","symbol_ids":["AslEnvGetSysNativeDirPathForGuestBuf"]}
 {"@id":"Feature_CompatPreallocatedVelocity55922061__private_IsEnabledFallback","symbol_ids":["Feature_CompatPreallocatedVelocity55922061__private_IsEnabledFallback"]}
 {"@id":"__imp_load_RoGetMatchingRestrictedErrorInfo","symbol_ids":["__imp_load_RoGetMatchingRestrictedErrorInfo"]}

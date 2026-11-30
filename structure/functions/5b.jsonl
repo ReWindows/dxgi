@@ -12,7 +12,6 @@
 {"@id":"?advance@read_buffer@tson@@QEAAPEAEXZ","symbol_ids":["?advance@read_buffer@tson@@QEAAPEAEXZ"]}
 {"@id":"AslpFileHasSecuromWrapper","symbol_ids":["AslpFileHasSecuromWrapper"]}
 {"@id":"__CxxFrameHandler4","symbol_ids":["__CxxFrameHandler4"]}
-{"@id":"`<lambda_2c737f46e25d363a9a2fba0c102ed635>::operator()'::`1'::dtor$1","symbol_ids":["`<lambda_2c737f46e25d363a9a2fba0c102ed635>::operator()'::`1'::dtor$1"]}
 {"@id":"`CD3D12Device::PresentExtended'::`1'::dtor$0","symbol_ids":["`CD3D12Device::PresentExtended'::`1'::dtor$0"]}
 {"@id":"`CDXGISwapChain::DestroyBackBuffers'::`1'::dtor$4","symbol_ids":["`CDXGISwapChain::DestroyBackBuffers'::`1'::dtor$4","`CDXGISwapChain::DestroyWindowedProxy'::`1'::dtor$10","`CDXGISwapChain::DestroyWindowedProxy'::`1'::dtor$4","`CDXGISwapChain::DestroyWindowedProxy'::`1'::dtor$6","`CDXGISwapChain::DestroyWindowedProxy'::`1'::dtor$8","`CDXGISwapChain::ReleaseRedirectionSurface'::`1'::dtor$1"]}
 {"@id":"`CDXGISwapChain::InitDirectFlip'::`1'::dtor$1","symbol_ids":["`CDXGISwapChain::InitDirectFlip'::`1'::dtor$1","`CModule::RegisterDetourCall'::`1'::dtor$0"]}

@@ -15,5 +15,4 @@
 {"@id":"?WaitOnGPU@WaitableFence@SREffectRenderPassDx12@@QEAAJPEAUID3D12CommandQueue@@@Z","symbol_ids":["?WaitOnGPU@WaitableFence@SREffectRenderPassDx12@@QEAAJPEAUID3D12CommandQueue@@@Z"]}
 {"@id":"?__private_GetVariant@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_WindowedSwapEffectUpgrade@@@details@wil@@QEAA?AW4Variant_DXGI_WindowedSwapEffectUpgrade@@W4VariantReportingKind@3@_N@Z","symbol_ids":["?__private_GetVariant@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_WindowedSwapEffectUpgrade@@@details@wil@@QEAA?AW4Variant_DXGI_WindowedSwapEffectUpgrade@@W4VariantReportingKind@3@_N@Z"]}
 {"@id":"Feature_CompatPreallocatedVelocity55922063__private_IsEnabledFallback","symbol_ids":["Feature_CompatPreallocatedVelocity55922063__private_IsEnabledFallback"]}
-{"@id":"LoadLibraryW","symbol_ids":["LoadLibraryW","WINRT_IMPL_LoadLibraryW"]}
 {"@id":"`CLazyModule::DCompositionInfo::DCompositionInfo'::`1'::dtor$2","symbol_ids":["`CLazyModule::DCompositionInfo::DCompositionInfo'::`1'::dtor$2"]}

@@ -10,6 +10,7 @@
 {"@id":"?precreate_hstring_on_heap@impl@winrt@@YAPEAUshared_hstring_header@12@I@Z","symbol_ids":["?precreate_hstring_on_heap@impl@winrt@@YAPEAUshared_hstring_header@12@I@Z"]}
 {"@id":"?resume_background_callback@impl@winrt@@YAXPEAX0@Z","symbol_ids":["?resume_background_callback@impl@winrt@@YAXPEAX0@Z"]}
 {"@id":"AslpFileGetVersionBlockImageOnly$filt$0","symbol_ids":["AslpFileGetVersionBlockImageOnly$filt$0"]}
+{"@id":"LoadLibraryExW","symbol_ids":["LoadLibraryExW","WINRT_IMPL_LoadLibraryExW"]}
 {"@id":"__imp_load_DrvQueryAdapterPopulationUniqueness","symbol_ids":["__imp_load_DrvQueryAdapterPopulationUniqueness"]}
 {"@id":"__imp_load_GetWindowLongPtrA","symbol_ids":["__imp_load_GetWindowLongPtrA"]}
 {"@id":"__imp_load_IsWindow","symbol_ids":["__imp_load_IsWindow"]}

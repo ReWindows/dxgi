@@ -8,8 +8,10 @@
 {"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_SwapEffectUpgradeCompatTracking@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_SwapEffectUpgradeCompatTracking@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"?StringCbPrintfW@@YAJPEAG_KPEBGZZ","symbol_ids":["?StringCbPrintfW@@YAJPEAG_KPEBGZZ"]}
 {"@id":"?hresult_from_win32@impl@winrt@@YAHI@Z","symbol_ids":["?hresult_from_win32@impl@winrt@@YAHI@Z"]}
+{"@id":"?submit_threadpool_callback@impl@winrt@@YA@P6AXPEAX0@Z0@Z","symbol_ids":["?submit_threadpool_callback@impl@winrt@@YA@P6AXPEAX0@Z0@Z"]}
 {"@id":"AslpMemoryCheckBounds","symbol_ids":["AslpMemoryCheckBounds"]}
 {"@id":"SdbpReadStringRef","symbol_ids":["SdbpReadStringRef"]}
 {"@id":"_DllMainCRTStartup","symbol_ids":["_DllMainCRTStartup"]}
 {"@id":"_tlgEnableCallback","symbol_ids":["_tlgEnableCallback"]}
+{"@id":"`winrt::impl::apartment_awaiter::await_suspend'::`1'::dtor$0","symbol_ids":["`winrt::impl::apartment_awaiter::await_suspend'::`1'::dtor$0","`winrt::impl::factory_cache_entry<winrt::Windows::Devices::Display::Internal::DisplayMuxAppPreference,winrt::Windows::Devices::Display::Internal::IDisplayMuxAppPreferenceFactory2>::call<<lambda_3064d8def775c34a153ac9d1100e8714> &>'::`1'::dtor$0"]}
 {"@id":"dllmain_crt_dispatch","symbol_ids":["dllmain_crt_dispatch"]}

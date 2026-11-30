@@ -1,1 +1,0 @@
-{"@id":"winrt::impl::agile_ref_fallback","confidence":"certain","evidence_symbol":"?fallback_RoGetAgileReference@impl@winrt@@YAHIAEBUguid@2@PEAXPEAPEAX@Z","identity":"vftable","kind":"allocation-size-evidence","name":"winrt::impl::agile_ref_fallback","size":24,"source":"pe-allocation-vftable-dataflow"}

@@ -7,7 +7,6 @@
 {"@id":"?GetUMDDeviceSize@CDXGIBaseAdapter@@UEAA_KIII@Z","symbol_ids":["?GetUMDDeviceSize@CDXGIBaseAdapter@@UEAA_KIII@Z"]}
 {"@id":"?RecordHRESULT@@YAJJPEBD@Z","symbol_ids":["?RecordHRESULT@@YAJJPEBD@Z"]}
 {"@id":"?UCReleaseUse@CPublicUseCountWatcher@@UEAAKXZ","symbol_ids":["?UCReleaseUse@CPublicUseCountWatcher@@UEAAKXZ"]}
-{"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_TestConfVar@@@details@wil@@QEAA_NW4ReportingKind@3@@Z","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_TestConfVar@@@details@wil@@QEAA_NW4ReportingKind@3@@Z"]}
 {"@id":"AslEnvExpandStrings","symbol_ids":["AslEnvExpandStrings"]}
 {"@id":"Feature_CompatPreallocatedVelocity55922062__private_IsEnabledFallback","symbol_ids":["Feature_CompatPreallocatedVelocity55922062__private_IsEnabledFallback"]}
 {"@id":"__imp_load_IntersectRect","symbol_ids":["__imp_load_IntersectRect"]}

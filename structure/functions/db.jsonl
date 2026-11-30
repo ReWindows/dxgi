@@ -1,4 +1,5 @@
 {"@id":"??0bad_any_cast@std@@QEAA@AEBV01@@Z","symbol_ids":["??0bad_any_cast@std@@QEAA@AEBV01@@Z"]}
+{"@id":"??0hresult_illegal_method_call@winrt@@QEAA@AEBUslim_source_location@impl@1@@Z","symbol_ids":["??0hresult_illegal_method_call@winrt@@QEAA@AEBUslim_source_location@impl@1@@Z"]}
 {"@id":"??1?$CComObject@VCDXGIAdapter@@@ATL@@UEAA@XZ","symbol_ids":["??1?$CComObject@VCDXGIAdapter@@@ATL@@UEAA@XZ"]}
 {"@id":"??1?$_Tree@V?$_Tmap_traits@U_LUID@@_NU?$less@U_LUID@@@std@@V?$allocator@U?$pair@$$CBU_LUID@@_N@std@@@3@$0A@@std@@@std@@QEAA@XZ","symbol_ids":["??1?$_Tree@V?$_Tmap_traits@U_LUID@@_NU?$less@U_LUID@@@std@@V?$allocator@U?$pair@$$CBU_LUID@@_N@std@@@3@$0A@@std@@@std@@QEAA@XZ"]}
 {"@id":"??1?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@QEAA@XZ","symbol_ids":["??1?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@QEAA@XZ"]}
@@ -9,9 +10,11 @@
 {"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_EnableIddCx111@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_EnableIddCx111@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_05_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_05_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"?Set@AutoHRGN@@QEAAAEAV1@PEBUtagRECT@@@Z","symbol_ids":["?Set@AutoHRGN@@QEAAAEAV1@PEBUtagRECT@@@Z"]}
+{"@id":"?await_suspend@awaitable@?1??resume_background@winrt@@YA@XZ@QEBAXU?$coroutine_handle@X@experimental@std@@@Z","symbol_ids":["?await_suspend@awaitable@?1??resume_background@winrt@@YA@XZ@QEBAXU?$coroutine_handle@X@experimental@std@@@Z"]}
 {"@id":"CoGetObjectContext","symbol_ids":["CoGetObjectContext","WINRT_IMPL_CoGetObjectContext"]}
 {"@id":"SdbFindFirstTag","symbol_ids":["SdbFindFirstTag"]}
 {"@id":"SdbpCheckApplicationTypeAttributes","symbol_ids":["SdbpCheckApplicationTypeAttributes"]}
+{"@id":"`<lambda_67544e2c0b827767d386428f929007ce>::operator()'::`1'::catch$50","symbol_ids":["`<lambda_67544e2c0b827767d386428f929007ce>::operator()'::`1'::catch$50"]}
 {"@id":"`CDXGISwapChain::PresentImplCore'::`1'::dtor$2","symbol_ids":["`CDXGISwapChain::PresentImplCore'::`1'::dtor$2"]}
 {"@id":"`CDXGISwapChain::SetFullscreenState'::`1'::dtor$0","symbol_ids":["`CDXGISwapChain::SetFullscreenState'::`1'::dtor$0"]}
 {"@id":"`CModule::CModule'::`1'::dtor$2","symbol_ids":["`CModule::CModule'::`1'::dtor$2"]}

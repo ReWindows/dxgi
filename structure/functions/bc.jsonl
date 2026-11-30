@@ -14,4 +14,3 @@
 {"@id":"MultiByteToWideChar","symbol_ids":["MultiByteToWideChar","WINRT_IMPL_MultiByteToWideChar"]}
 {"@id":"__imp_load_LoadCursorA","symbol_ids":["__imp_load_LoadCursorA"]}
 {"@id":"`CopySrcToStagingSurface'::`1'::dtor$4","symbol_ids":["`CopySrcToStagingSurface'::`1'::dtor$4"]}
-{"@id":"std::unique_ptr<std::tuple<<lambda_2c737f46e25d363a9a2fba0c102ed635> >,std::default_delete<std::tuple<<lambda_2c737f46e25d363a9a2fba0c102ed635> > > >::~unique_ptr<std::tuple<<lambda_2c737f46e25d363a9a2fba0c102ed635> >,std::default_delete<std::tuple<<lambda_2c737f46e25d363a9a2fba0c102ed635> > > >","symbol_ids":["std::unique_ptr<std::tuple<<lambda_2c737f46e25d363a9a2fba0c102ed635> >,std::default_delete<std::tuple<<lambda_2c737f46e25d363a9a2fba0c102ed635> > > >::~unique_ptr<std::tuple<<lambda_2c737f46e25d363a9a2fba0c102ed635> >,std::default_delete<std::tuple<<lambda_2c737f46e25d363a9a2fba0c102ed635> > > >"]}

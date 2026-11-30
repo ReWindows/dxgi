@@ -6,3 +6,4 @@
 {"@id":"Feature_CompatPreallocatedVelocity55922053__private_IsEnabledFallback","symbol_ids":["Feature_CompatPreallocatedVelocity55922053__private_IsEnabledFallback"]}
 {"@id":"`CD3D12Device::PresentExtended'::`1'::catch$10","symbol_ids":["`CD3D12Device::PresentExtended'::`1'::catch$10"]}
 {"@id":"`CDXGIFactory::CreateIndirectSwapChainWithLockOwnerImpl'::`1'::catch$5","symbol_ids":["`CDXGIFactory::CreateIndirectSwapChainWithLockOwnerImpl'::`1'::catch$5"]}
+{"@id":"`winrt::impl::delegate<winrt::Windows::Foundation::AsyncActionCompletedHandler,<lambda_16e90beb890bb5a0f3e760349136ba81> >::Invoke'::`1'::dtor$0","symbol_ids":["`winrt::impl::delegate<winrt::Windows::Foundation::AsyncActionCompletedHandler,<lambda_16e90beb890bb5a0f3e760349136ba81> >::Invoke'::`1'::dtor$0"]}
