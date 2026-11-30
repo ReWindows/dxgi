@@ -10,13 +10,13 @@
 {"@id":"?GetDevice@CDXGISwapChain@@WIA@EAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?GetDevice@CDXGISwapChain@@WIA@EAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?Release@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@UEAAKXZ","symbol_ids":["?Release@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@UEAAKXZ"]}
 {"@id":"?Release@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@W7EAAKXZ","symbol_ids":["?Release@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@W7EAAKXZ"]}
-{"@id":"?ShowNotification@CDXGISwapChain@@AEAAXK@Z","symbol_ids":["?ShowNotification@CDXGISwapChain@@AEAAXK@Z"]}
 {"@id":"?WriteEffectApplicableFlag@CModule@@QEAAXW4DXGI_EFFECT_TYPE@@@Z","symbol_ids":["?WriteEffectApplicableFlag@CModule@@QEAAXW4DXGI_EFFECT_TYPE@@@Z"]}
 {"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_IddCx_1_11_D3d12@@@details@wil@@QEAA_NW4ReportingKind@3@@Z","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_IddCx_1_11_D3d12@@@details@wil@@QEAA_NW4ReportingKind@3@@Z"]}
 {"@id":"?current@slim_source_location@impl@winrt@@SA?AU123@IQEBD0@Z","symbol_ids":["?current@slim_source_location@impl@winrt@@SA?AU123@IQEBD0@Z"]}
 {"@id":"Feature_4095108409__private_IsEnabledFallback","symbol_ids":["Feature_4095108409__private_IsEnabledFallback"]}
 {"@id":"__imp_load_CreateDCW","symbol_ids":["__imp_load_CreateDCW"]}
 {"@id":"_o_tolower","symbol_ids":["_o_tolower","tolower"]}
+{"@id":"`CDXGISwapChain::PresentMultiplaneOverlayInternal'::`1'::dtor$1","symbol_ids":["`CDXGISwapChain::PresentMultiplaneOverlayInternal'::`1'::dtor$1"]}
 {"@id":"`CDXGISwapChain::ScenarioResizeTarget'::`1'::dtor$5","symbol_ids":["`CDXGISwapChain::ScenarioResizeTarget'::`1'::dtor$5"]}
 {"@id":"`std::vector<DISPLAYCONFIG_PATH_INFO,std::allocator<DISPLAYCONFIG_PATH_INFO> >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$0","symbol_ids":["`std::vector<DISPLAYCONFIG_PATH_INFO,std::allocator<DISPLAYCONFIG_PATH_INFO> >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$0"]}
 {"@id":"std::_Min_element_unchecked<CDXGIEnumeratedMode *,<lambda_a43ebdf1276c53d5e4adc4ac6ae99089> >","symbol_ids":["std::_Min_element_unchecked<CDXGIEnumeratedMode *,<lambda_a43ebdf1276c53d5e4adc4ac6ae99089> >"]}

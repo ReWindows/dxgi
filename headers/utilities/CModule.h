@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 63 member(s).
+// Reconstructed from dxgi.dll by Windissect. 66 member(s).
 class CModule {
 public:
     class DetourInfo;
@@ -87,17 +87,23 @@ public:
     // Symbol: ?InitPresentEffectsPackageVersion@CModule@@QEAAXXZ
     void InitPresentEffectsPackageVersion();
     // Category: Method | Source: PDB Internal
+    // Symbol: ?InitVBlankVirtualization@CModule@@QEAAXXZ
+    void InitVBlankVirtualization();
+    // Category: Method | Source: PDB Internal
     // Symbol: ?InitWindowedSwapEffectUpgrade@CModule@@QEAAXXZ
     void InitWindowedSwapEffectUpgrade();
     // Category: Method | Source: PDB Internal
     // Symbol: ?InsertFactory@CModule@@QEAAXPEAVCDXGIFactory@@@Z
     void InsertFactory(CDXGIFactory *);
     // Category: Accessor | Source: PDB Internal
+    // Symbol: ?IsPluggedIn@CModule@@QEAAEXZ
+    unsigned char IsPluggedIn();
+    // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsPresentEffectsAdapterApplicable@CModule@@QEAA_NW4DXGI_EFFECT_TYPE@@PEAVCDXGIAdapter@@@Z
     bool IsPresentEffectsAdapterApplicable(int, CDXGIAdapter *);
     // Category: Accessor | Source: PDB Internal
-    // Symbol: ?IsPresentEffectsDeviceApplicable@CModule@@QEAA_NW4DXGI_EFFECT_TYPE@@@Z
-    bool IsPresentEffectsDeviceApplicable(int);
+    // Symbol: ?IsPresentEffectsDeviceApplicable@CModule@@QEAA_NW4DXGI_EFFECT_TYPE@@PEA_N@Z
+    bool IsPresentEffectsDeviceApplicable(int, bool *);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsPresentEffectsDisabledByPreference@CModule@@QEAA_NW4DXGI_EFFECT_TYPE@@@Z
     bool IsPresentEffectsDisabledByPreference(int);
@@ -132,9 +138,6 @@ public:
     // Symbol: ?MaximizedWindowedSwapEffectTransition@CModule@@QEBA_NAEBUSAdapterDesc@@@Z
     bool MaximizedWindowedSwapEffectTransition(SAdapterDesc const &) const;
     // Category: Method | Source: PDB Internal
-    // Symbol: ?ReapplyLaunchMode@CModule@@QEAAJXZ
-    long ReapplyLaunchMode();
-    // Category: Method | Source: PDB Internal
     // Symbol: ?RecordJournalImpl@CModule@@QEAAXIPEBD_N@Z
     void RecordJournalImpl(unsigned int, char const *, bool);
     // Category: Method | Source: PDB Internal
@@ -168,6 +171,9 @@ public:
     // Symbol: ?TryTakeModeChangeLock@CModule@@QEAA_NXZ
     bool TryTakeModeChangeLock();
     // Category: Method | Source: PDB Internal
+    // Symbol: ?UpdatePresentEffectsPerAppState@CModule@@QEAAXUDXGI_EFFECT_STATE@@@Z
+    void UpdatePresentEffectsPerAppState(DXGI_EFFECT_STATE);
+    // Category: Method | Source: PDB Internal
     // Symbol: ?UpdateSystemPowerStatus@CModule@@QEAAJXZ
     long UpdateSystemPowerStatus();
     // Category: Method | Source: PDB Internal
@@ -189,6 +195,9 @@ private:
     // Category: Method | Source: PDB Internal
     // Symbol: ?CompatShimLoggingEnabled@CModule@@AEAA_NXZ
     bool CompatShimLoggingEnabled();
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?EnsureGameConfig@CModule@@AEAAXXZ
+    void EnsureGameConfig();
     // Category: Method | Source: PDB Internal
     // Symbol: ?QueryMaximizedWindowedFullscreen@CModule@@AEAAXXZ
     void QueryMaximizedWindowedFullscreen();

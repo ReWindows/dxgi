@@ -1,1 +1,2 @@
-{"/evidence_rva":643344,"/identity_address":6443305168,"@id":"ATL::CComObject<class CDXGILightweightDevice>"}
+{"/evidence_rva":660672,"/identity_address":6443330248,"@id":"ATL::CComObject<class CDXGILightweightDevice>"}
+{"/evidence_rva":589292,"/identity_address":6443329592,"@id":"`int __cdecl winrt::impl::make_marshaler(struct winrt::impl::abi<struct winrt::Windows::Foundation::IUnknown, void>::type *, void * *)'::`2'::marshaler"}

@@ -10,6 +10,5 @@
 {"@id":"SdbpGetPathCustomSdb","symbol_ids":["SdbpGetPathCustomSdb"]}
 {"@id":"_o_ceil","symbol_ids":["_o_ceil","ceil"]}
 {"@id":"`ATL::CComCreator<ATL::CComCachedTearOffObject<CDXGISwapChainDWMLegacy> >::CreateInstance'::`1'::catch$1","symbol_ids":["`ATL::CComCreator<ATL::CComCachedTearOffObject<CDXGISwapChainDWMLegacy> >::CreateInstance'::`1'::catch$1"]}
-{"@id":"`CDXGISwapChain::PresentImplCore'::`1'::dtor$30","symbol_ids":["`CDXGISwapChain::PresentImplCore'::`1'::dtor$30"]}
 {"@id":"`CDestructionNotifier::Destroy'::`1'::dtor$0","symbol_ids":["`CDestructionNotifier::Destroy'::`1'::dtor$0"]}
 {"@id":"wil_details_RtlRegisterFeatureConfigurationChangeNotification","symbol_ids":["wil_details_RtlRegisterFeatureConfigurationChangeNotification"]}

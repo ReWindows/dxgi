@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 3 member(s).
+// Reconstructed from dxgi.dll by Windissect. 4 member(s).
 class CDXGISwapChainWrapper {
 public:
     // Category: Method | Source: PDB Internal
@@ -13,4 +13,7 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsCrossAdapterResourceSupported@CDXGISwapChainWrapper@@QEAA_NXZ
     bool IsCrossAdapterResourceSupported();
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?UseHybridCrossAdapterScanOut@CDXGISwapChainWrapper@@QEAA_NXZ
+    bool UseHybridCrossAdapterScanOut();
 };

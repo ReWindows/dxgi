@@ -1,6 +1,7 @@
 {"@id":"??1?$vector@U?$pair@PEBUSAdapterDesc@@I@std@@V?$allocator@U?$pair@PEBUSAdapterDesc@@I@std@@@2@@std@@QEAA@XZ","symbol_ids":["??1?$vector@U?$pair@PEBUSAdapterDesc@@I@std@@V?$allocator@U?$pair@PEBUSAdapterDesc@@I@std@@@2@@std@@QEAA@XZ"]}
 {"@id":"?DestroyProxyWindowImpl@ProxyWindow@@AEAAXXZ","symbol_ids":["?DestroyProxyWindowImpl@ProxyWindow@@AEAAXXZ"]}
 {"@id":"?EmulateXBOXBehavior@CDXGISwapChain@@UEAAXH@Z","symbol_ids":["?EmulateXBOXBehavior@CDXGISwapChain@@UEAAXH@Z"]}
+{"@id":"?Execute@CSREffectDx12@@UEAAJPEBUDXGI_EFFECT_EXECUTE_PARAMS@@AEBUSRModeRequest@@@Z","symbol_ids":["?Execute@CSREffectDx12@@UEAAJPEBUDXGI_EFFECT_EXECUTE_PARAMS@@AEBUSRModeRequest@@@Z"]}
 {"@id":"?GetAllFrontBuffers@CDXGIFactory@@QEAAJPEAUHDC__@@0PEAUtagRECT@@AEAV?$list@PEAVCDXGIOutput@@V?$allocator@PEAVCDXGIOutput@@@std@@@std@@@Z","symbol_ids":["?GetAllFrontBuffers@CDXGIFactory@@QEAAJPEAUHDC__@@0PEAUtagRECT@@AEAV?$list@PEAVCDXGIOutput@@V?$allocator@PEAVCDXGIOutput@@@std@@@std@@@Z"]}
 {"@id":"?GetCompensatedMaxLuminance@CHDRConverter@@AEAAJAEAM@Z","symbol_ids":["?GetCompensatedMaxLuminance@CHDRConverter@@AEAAJAEAM@Z"]}
 {"@id":"?GetShared@?$ProcessLocalStorage@VFeatureStateData@details_abi@wil@@@details_abi@wil@@QEAAPEAVFeatureStateData@23@XZ","symbol_ids":["?GetShared@?$ProcessLocalStorage@VFeatureStateData@details_abi@wil@@@details_abi@wil@@QEAAPEAVFeatureStateData@23@XZ"]}
@@ -15,4 +16,4 @@
 {"@id":"CDXGISwapChain::WithChildDevice<long,<lambda_72ebb1e61c294d7c0a349f4bd1d25456> >","symbol_ids":["CDXGISwapChain::WithChildDevice<long,<lambda_72ebb1e61c294d7c0a349f4bd1d25456> >"]}
 {"@id":"RtlStringLengthWorkerW","symbol_ids":["RtlStringLengthWorkerW"]}
 {"@id":"__scrt_dllmain_before_initialize_c","symbol_ids":["__scrt_dllmain_before_initialize_c"]}
-{"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$1","symbol_ids":["`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$1"]}
+{"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$1","symbol_ids":["`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$1","`CDXGISwapChain::CreateEffectsD3D12DeviceAndQueue'::`1'::dtor$11"]}

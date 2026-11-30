@@ -1,7 +1,6 @@
 {"@id":"??$_Allocate_manually_vector_aligned@U_Default_allocate_traits@std@@@std@@YAPEAX_K@Z","symbol_ids":["??$_Allocate_manually_vector_aligned@U_Default_allocate_traits@std@@@std@@YAPEAX_K@Z"]}
 {"@id":"??1?$lock_guard@Vmutex@std@@@std@@QEAA@XZ","symbol_ids":["??1?$lock_guard@Vmutex@std@@@std@@QEAA@XZ"]}
 {"@id":"?Combine@AutoHRGN@@QEAAHPEAUHRGN__@@H@Z","symbol_ids":["?Combine@AutoHRGN@@QEAAHPEAUHRGN__@@H@Z"]}
-{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_26_07_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_26_07_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
 {"@id":"?Initialize@CSREffectDx12@@UEAAJAEBUDXGI_EFFECT_DATA_COMMON_IN@@AEAUDXGI_EFFECT_DATA_COMMON_OUT@@@Z","symbol_ids":["?Initialize@CSREffectDx12@@UEAAJAEBUDXGI_EFFECT_DATA_COMMON_IN@@AEAUDXGI_EFFECT_DATA_COMMON_OUT@@@Z"]}
 {"@id":"?Return_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z","symbol_ids":["?Return_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z"]}
 {"@id":"?Unmap@CSourceBitsExistingDXGISurface@@UEAAXXZ","symbol_ids":["?Unmap@CSourceBitsExistingDXGISurface@@UEAAXXZ"]}

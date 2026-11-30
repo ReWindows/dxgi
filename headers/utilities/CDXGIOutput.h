@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 87 member(s).
+// Reconstructed from dxgi.dll by Windissect. 85 member(s).
 class CDXGIOutput {
 public:
     // Category: Ctor | Source: PDB Internal
@@ -243,12 +243,6 @@ protected:
     // Symbol: ?SetGamma@CDXGIOutput@@IEAAJI@Z
     long SetGamma(unsigned int);
 private:
-    // Category: Accessor | Source: PDB Internal
-    // Symbol: ?GetDescImpl@CDXGIOutput@@AEAAJAEAY0CA@$$CBGPEAUDXGI_OUTPUT_DESC1@@@Z
-    long GetDescImpl(unsigned short const (&)[32], DXGI_OUTPUT_DESC1*);
-    // Category: Accessor | Source: PDB Internal
-    // Symbol: ?GetDescImplFromGDI@CDXGIOutput@@AEAAXAEAY0CA@$$CBGPEAUDXGI_OUTPUT_DESC1@@@Z
-    void GetDescImplFromGDI(unsigned short const (&)[32], DXGI_OUTPUT_DESC1*);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetDisplaySurfaceDataCore@CDXGIOutput@@AEAAJW4DXGI_GETDISPLAYSURFACEDATA_VERSION@@IPEAUIDXGIResource@@@Z
     long GetDisplaySurfaceDataCore(int, unsigned int, IDXGIResource *);

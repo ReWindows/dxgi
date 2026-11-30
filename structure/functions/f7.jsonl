@@ -1,5 +1,4 @@
 {"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_SIGNALSYNCHRONIZATIONOBJECT const *)>","symbol_ids":["<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_SIGNALSYNCHRONIZATIONOBJECT const *)>"]}
-{"@id":"??$make_exception_ptr@Uhresult_canceled@winrt@@@std@@YA?AVexception_ptr@0@Uhresult_canceled@winrt@@@Z","symbol_ids":["??$make_exception_ptr@Uhresult_canceled@winrt@@@std@@YA?AVexception_ptr@0@Uhresult_canceled@winrt@@@Z"]}
 {"@id":"??1?$unique_usecntptr@UIDXGIResource@@@@QEAA@XZ","symbol_ids":["??1?$unique_usecntptr@UIDXGIResource@@@@QEAA@XZ"]}
 {"@id":"??RAdapterPerfSorter@@QEBA_NAEBU?$pair@PEBUSAdapterDesc@@I@std@@0@Z","symbol_ids":["??RAdapterPerfSorter@@QEBA_NAEBU?$pair@PEBUSAdapterDesc@@I@std@@0@Z"]}
 {"@id":"?CreateProxyFlipHelper@CDXGISwapChain@@AEAAJPEBUDXGI_SURFACE_DESC@@IIIIIPEAXPEBIPEAPEAUIDXGIResource@@_N4@Z","symbol_ids":["?CreateProxyFlipHelper@CDXGISwapChain@@AEAAJPEBUDXGI_SURFACE_DESC@@IIIIIPEAXPEBIPEAPEAUIDXGIResource@@_N4@Z"]}
@@ -7,10 +6,12 @@
 {"@id":"?GetAdapterCapabilities@CDXGIBaseAdapter@@UEAAXPEAUDXGI_ADAPTER_CAPABILITIES@@@Z","symbol_ids":["?GetAdapterCapabilities@CDXGIBaseAdapter@@UEAAXPEAUDXGI_ADAPTER_CAPABILITIES@@@Z"]}
 {"@id":"?GetDisplaySurfaceDataCore@CDXGIOutput@@AEAAJW4DXGI_GETDISPLAYSURFACEDATA_VERSION@@IPEAUIDXGIResource@@@Z","symbol_ids":["?GetDisplaySurfaceDataCore@CDXGIOutput@@AEAAJW4DXGI_GETDISPLAYSURFACEDATA_VERSION@@IPEAUIDXGIResource@@@Z"]}
 {"@id":"?GetHardwareProtectionCaps@CD3D12Device@@UEAAXPEAH0@Z","symbol_ids":["?GetHardwareProtectionCaps@CD3D12Device@@UEAAXPEAH0@Z"]}
+{"@id":"?GetLocal@?$ThreadLocalStorage@UThreadLocalData@details_abi@wil@@@details_abi@wil@@QEAAPEAUThreadLocalData@23@_N@Z","symbol_ids":["?GetLocal@?$ThreadLocalStorage@UThreadLocalData@details_abi@wil@@@details_abi@wil@@QEAAPEAUThreadLocalData@23@_N@Z"]}
 {"@id":"?IsMaximizedWindowedUpgradesEnabled@CDXGISwapChain@@QEBA_NXZ","symbol_ids":["?IsMaximizedWindowedUpgradesEnabled@CDXGISwapChain@@QEBA_NXZ"]}
 {"@id":"?ProcessShutdownInProgress@wil@@YA_NXZ","symbol_ids":["?ProcessShutdownInProgress@wil@@YA_NXZ"]}
 {"@id":"?_Tidy@?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@AEAAXXZ","symbol_ids":["?_Tidy@?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@AEAAXXZ"]}
 {"@id":"AslpPathWildcardMakeLeaves","symbol_ids":["AslpPathWildcardMakeLeaves"]}
 {"@id":"DetourDetach","symbol_ids":["DetourDetach"]}
+{"@id":"Feature_CompatPreallocatedVelocity64251963__private_IsEnabledDeviceUsageNoInline","symbol_ids":["Feature_CompatPreallocatedVelocity64251963__private_IsEnabledDeviceUsageNoInline"]}
 {"@id":"SdbGetNextChild","symbol_ids":["SdbGetNextChild"]}
 {"@id":"`ATL::CComObject<CDXGIOutput>::CreateInstance'::`1'::catch$1","symbol_ids":["`ATL::CComObject<CDXGIOutput>::CreateInstance'::`1'::catch$1"]}

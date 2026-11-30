@@ -6,6 +6,7 @@
 {"@id":"?QueueBackgroundSRUMUsageReporting@FeatureStateManager@details@wil@@QEAAXIGI@Z","symbol_ids":["?QueueBackgroundSRUMUsageReporting@FeatureStateManager@details@wil@@QEAAXIGI@Z"]}
 {"@id":"?SetPrivateData@CDXGISwapChain@@UEAAJAEBU_GUID@@IPEBX@Z","symbol_ids":["?SetPrivateData@CDXGISwapChain@@UEAAJAEBU_GUID@@IPEBX@Z"]}
 {"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2147942487>,Valid<2147942414>,Valid<2289696770>,Valid<2289696802>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,`CDXGIAdapter::EnumOutputs2'::`2'::SAPIETWHelper>::operator long","symbol_ids":["DXGIContractHr<DXGIContract<Valid<0>,Valid<2147942487>,Valid<2147942414>,Valid<2289696770>,Valid<2289696802>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,`CDXGIAdapter::EnumOutputs2'::`2'::SAPIETWHelper>::operator long"]}
+{"@id":"Feature_CompatPreallocatedVelocity64251992__private_IsEnabledFallback","symbol_ids":["Feature_CompatPreallocatedVelocity64251992__private_IsEnabledFallback"]}
 {"@id":"SdbGetDatabaseID","symbol_ids":["SdbGetDatabaseID"]}
 {"@id":"__scrt_uninitialize_crt","symbol_ids":["__scrt_uninitialize_crt"]}
 {"@id":"`CDXGISwapChain::BindToDwm'::`1'::dtor$1","symbol_ids":["`CDXGISwapChain::BindToDwm'::`1'::dtor$1"]}

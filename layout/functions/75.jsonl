@@ -1,20 +1,22 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":283188,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_QUERYVIDEOMEMORYINFO *)>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":294928,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(unsigned int,unsigned int const *,_OBJECT_ATTRIBUTES *,unsigned long,void * *)>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":373664,"/size":16,"@id":"?<lambda_invoker_cdecl>@<lambda_0374aa0a5d1201b2358c6bce99369c58>@@CA@PEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":483520,"/size":136,"@id":"??$Sample@$0FJ@@@YAXPEAEPEAM@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":487120,"/size":276,"@id":"??$StretchScanline@$0FH@$0BI@@@YAXPEAEII0II@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":375632,"/size":32,"@id":"??$_Destroy_impl@UDisplayMuxAppPreference@Internal@Display@Devices@Windows@winrt@@@_Any_small_RTTI@std@@SAXQEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":699316,"/size":44,"@id":"??R?$default_delete@VCHDRConverterImpl@@@std@@QEBAXPEAVCHDRConverterImpl@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":23168,"/size":128,"@id":"?CleanupThread@?$ThreadAffinitizedWorkerThread@W4ProxyWindowCommands@@@@IEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31408,"/size":136,"@id":"?CreateDXGIFactoryActualImpl1@@YAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":524248,"/size":184,"@id":"?DestroySprite@DCompositionInfo@CLazyModule@@AEAAX_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":387920,"/size":5,"@id":"?GetControllingUnknown@?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@UEAAPEAUIUnknown@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":614176,"/size":160,"@id":"?GetMultiplaneOverlayPriority@CDXGISwapChain@@IEAAXPEAH0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":663152,"/size":48,"@id":"?GetParent@CD3D12Resource@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":616176,"/size":92,"@id":"?IsTemporaryMonoSupported@CDXGISwapChain@@UEAAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":625088,"/size":52,"@id":"?deserialize@?$merged_data@U_tip_DxgiEffectsTipTest@DxgiTipTests@@U12@@details@tip2@@EEAAXAEAVinput_archive@tson@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":65156,"/size":108,"@id":"?resize@?$vector@UDISPLAYCONFIG_MODE_INFO@@V?$allocator@UDISPLAYCONFIG_MODE_INFO@@@std@@@std@@QEAAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":440170,"/size":12,"@id":"__std_terminate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":803665,"/size":19,"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":806592,"/size":12,"@id":"`CDXGISwapChain::PresentImplCore'::`1'::dtor$5"}
-{"/cfg_edges":[],"/instructions":[],"/rva":824240,"/size":12,"@id":"`CHDRConverter::Initialize'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":326168,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_QUERYVIDEOMEMORYINFO *)>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":337904,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(unsigned int,unsigned int const *,_OBJECT_ATTRIBUTES *,unsigned long,void * *)>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":416336,"/size":16,"@id":"?<lambda_invoker_cdecl>@<lambda_0374aa0a5d1201b2358c6bce99369c58>@@CA@PEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":524400,"/size":136,"@id":"??$Sample@$0FJ@@@YAXPEAEPEAM@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":528000,"/size":276,"@id":"??$StretchScanline@$0FH@$0BI@@@YAXPEAEII0II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":428896,"/size":12,"@id":"??$_Destroy_impl@UDisplayMuxAppPreference@Internal@Display@Devices@Windows@winrt@@@_Any_small_RTTI@std@@SAXQEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":597988,"/size":24,"@id":"??0?$producer@UApartmentObserver@?1??ensure_current_apartment_variables@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@QEAAPEAUapartment_variable_storage@345@XZ@UIApartmentShutdown@@X@impl@winrt@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":715508,"/size":44,"@id":"??R?$default_delete@VCHDRConverterImpl@@@std@@QEBAXPEAVCHDRConverterImpl@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":80636,"/size":128,"@id":"?CleanupThread@?$ThreadAffinitizedWorkerThread@W4ProxyWindowCommands@@@@IEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":64160,"/size":156,"@id":"?CreateDXGIFactoryActualImpl1@@YAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":562736,"/size":192,"@id":"?DestroySprite@DCompositionInfo@CLazyModule@@AEAAX_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":433152,"/size":5,"@id":"?GetControllingUnknown@?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@UEAAPEAUIUnknown@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":431636,"/size":156,"@id":"?GetMultiplaneOverlayPriority@CDXGISwapChain@@IEAAXPEAH0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":676608,"/size":48,"@id":"?GetParent@CD3D12Resource@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":635856,"/size":84,"@id":"?IsTemporaryMonoSupported@CDXGISwapChain@@UEAAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":644096,"/size":52,"@id":"?deserialize@?$merged_data@U_tip_DxgiEffectsTipTest@DxgiTipTests@@U12@@details@tip2@@EEAAXAEAVinput_archive@tson@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":365848,"/size":120,"@id":"?resize@?$vector@UDISPLAYCONFIG_MODE_INFO@@V?$allocator@UDISPLAYCONFIG_MODE_INFO@@@std@@@std@@QEAAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":483210,"/size":12,"@id":"__std_terminate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":829703,"/size":19,"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":829424,"/size":12,"@id":"`CDXGISwapChain::PresentImplCore'::`1'::dtor$5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":850223,"/size":12,"@id":"`CHDRConverter::Initialize'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":625132,"/size":26,"@id":"wil::details::lambda_call<<lambda_cd0d691e3f1a06e2b255ce482c7f544b> >::~lambda_call<<lambda_cd0d691e3f1a06e2b255ce482c7f544b> >"}

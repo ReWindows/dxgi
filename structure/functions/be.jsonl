@@ -13,5 +13,4 @@
 {"@id":"Feature_CompatPreallocatedVelocity55922058__private_IsEnabledFallback","symbol_ids":["Feature_CompatPreallocatedVelocity55922058__private_IsEnabledFallback"]}
 {"@id":"__imp_load_CreateCompatibleDC","symbol_ids":["__imp_load_CreateCompatibleDC"]}
 {"@id":"`CDXGIOutput::WaitForLinkConfigDone'::`1'::dtor$0","symbol_ids":["`CDXGIOutput::WaitForLinkConfigDone'::`1'::dtor$0"]}
-{"@id":"`CDXGIOutputDuplication::AcquireNextFrame'::`1'::catch$28","symbol_ids":["`CDXGIOutputDuplication::AcquireNextFrame'::`1'::catch$28"]}
 {"@id":"`dynamic atexit destructor for 'wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::s_apartmentStorage''","symbol_ids":["`dynamic atexit destructor for 'wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::s_apartmentStorage''"]}

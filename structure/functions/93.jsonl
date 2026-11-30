@@ -8,6 +8,7 @@
 {"@id":"?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WJA@EAAKXZ","symbol_ids":["?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WJA@EAAKXZ"]}
 {"@id":"?Cleanup@CRegistryWatcher@@AEAAXXZ","symbol_ids":["?Cleanup@CRegistryWatcher@@AEAAXXZ"]}
 {"@id":"?Close@SafeHANDLE@@QEAAXXZ","symbol_ids":["?Close@SafeHANDLE@@QEAAXXZ"]}
+{"@id":"?EnsureGameConfig@CModule@@AEAAXXZ","symbol_ids":["?EnsureGameConfig@CModule@@AEAAXXZ"]}
 {"@id":"?EnsureTextureTableSize@CDXGIIndirectSwapChain@@AEAAJI_N@Z","symbol_ids":["?EnsureTextureTableSize@CDXGIIndirectSwapChain@@AEAAJI_N@Z"]}
 {"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_EnableIddCx111@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_EnableIddCx111@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
 {"@id":"?GetDeviceRemovedReason@CDXGILightweightDevice@@UEAAJXZ","symbol_ids":["?GetDeviceRemovedReason@CDXGILightweightDevice@@UEAAJXZ"]}

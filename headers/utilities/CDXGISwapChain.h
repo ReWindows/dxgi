@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 276 member(s).
+// Reconstructed from dxgi.dll by Windissect. 277 member(s).
 class CDXGISwapChain {
 public:
     class CCreateFullscreenSentinel;
@@ -307,17 +307,20 @@ public:
     // Symbol: ?IsOutputVariableRefreshRate@CDXGISwapChain@@QEAA_NXZ
     bool IsOutputVariableRefreshRate();
     // Category: Accessor | Source: PDB Internal
+    // Symbol: ?IsRotationExplicit@CDXGISwapChain@@QEBA_NXZ
+    bool IsRotationExplicit() const;
+    // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsTemporaryMonoSupported@CDXGISwapChain@@UEAAHXZ
     virtual int IsTemporaryMonoSupported();
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsTemporaryMonoSupportedImpl@CDXGISwapChain@@QEAAHXZ
     int IsTemporaryMonoSupportedImpl();
     // Category: Accessor | Source: PDB Internal
-    // Symbol: ?IsValidSwapChainColorSpace@CDXGISwapChain@@SA_NW4DXGI_COLOR_SPACE_TYPE@@@Z
-    static bool IsValidSwapChainColorSpace(int);
-    // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsValidSwapChainColorSpace@CDXGISwapChain@@SA_NW4DXGI_FORMAT@@W4DXGI_COLOR_SPACE_TYPE@@@Z
     static bool IsValidSwapChainColorSpace(int, int);
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?IsValidSwapChainColorSpace@CDXGISwapChain@@SA_NW4DXGI_COLOR_SPACE_TYPE@@@Z
+    static bool IsValidSwapChainColorSpace(int);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsWaitForQueuedPresentPending@CDXGISwapChain@@QEAA_NXZ
     bool IsWaitForQueuedPresentPending();
@@ -572,8 +575,14 @@ protected:
     // Symbol: ?DestroyWindowedProxy@CDXGISwapChain@@IEAAXXZ
     void DestroyWindowedProxy();
     // Category: Method | Source: PDB Internal
+    // Symbol: ?DeviceInternalPresent@CDXGISwapChain@@IEAAJPEBUDXGI_PRESENTSURFACE@@IPEAUIDXGIResource@@PEAXII@Z
+    long DeviceInternalPresent(DXGI_PRESENTSURFACE const *, unsigned int, IDXGIResource *, void *, unsigned int, unsigned int);
+    // Category: Method | Source: PDB Internal
     // Symbol: ?ExplicitSynch@CDXGISwapChain@@IEAAXI@Z
     void ExplicitSynch(unsigned int);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?FlipPresentHandleTransform@CDXGISwapChain@@IEAAXAEAU_D3DKMT_FLIPMODEL_PRESENTHISTORYTOKEN@@@Z
+    void FlipPresentHandleTransform(_D3DKMT_FLIPMODEL_PRESENTHISTORYTOKEN &);
     // Category: Method | Source: PDB Internal
     // Symbol: ?FlipPresentToDWM@CDXGISwapChain@@IEAAJPEBU?$SPresentArgsCore@UCDXGISwapChainWrapper@@@@IIAEAIIPEBUtagRECT@@PEBUDXGI_SCROLL_RECT@@AEBUDXGI_INTERNAL_CONTENT_PROTECTION@@@Z
     long FlipPresentToDWM(WindissectOpaque const *, unsigned int, unsigned int, unsigned int &, unsigned int, tagRECT const *, DXGI_SCROLL_RECT const *, DXGI_INTERNAL_CONTENT_PROTECTION const &);
@@ -610,9 +619,6 @@ protected:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsVariableRefreshRateOverrideEligible@CDXGISwapChain@@IEAA_NI@Z
     bool IsVariableRefreshRateOverrideEligible(unsigned int);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?PrepareFlipCustomDuration@CDXGISwapChain@@IEAAXPEBU?$SPresentArgsCore@UCDXGISwapChainWrapper@@@@IPEAU_D3DKMT_FLIPMODEL_PRESENTHISTORYTOKEN@@@Z
-    void PrepareFlipCustomDuration(WindissectOpaque const *, unsigned int, _D3DKMT_FLIPMODEL_PRESENTHISTORYTOKEN *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?ReCreateSwapchainBufferForProtection@CDXGISwapChain@@IEAAJPEAUIDXGIResource@@@Z
     long ReCreateSwapchainBufferForProtection(IDXGIResource *);
@@ -728,9 +734,6 @@ private:
     // Category: Method | Source: PDB Internal
     // Symbol: ?ShouldTerminateOnIndirectStall@CDXGISwapChain@@AEAA_NXZ
     bool ShouldTerminateOnIndirectStall();
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?ShowNotification@CDXGISwapChain@@AEAAXK@Z
-    void ShowNotification(unsigned long);
     // Category: Method | Source: PDB Internal
     // Symbol: ?UnregisterSettingsChangedCallbacks@CDXGISwapChain@@AEAAXXZ
     void UnregisterSettingsChangedCallbacks();

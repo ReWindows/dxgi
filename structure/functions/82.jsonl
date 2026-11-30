@@ -8,10 +8,11 @@
 {"@id":"?Destroy@CDestructionNotifier@@QEAAXXZ","symbol_ids":["?Destroy@CDestructionNotifier@@QEAAXXZ"]}
 {"@id":"?DuplicateHandleSameAccess@@YAJPEAXPEAPEAX@Z","symbol_ids":["?DuplicateHandleSameAccess@@YAJPEAXPEAPEAX@Z"]}
 {"@id":"?FindClosestMatchingModeImpl@CDXGIOutput@@QEAAJAEBUDXGI_MODE_DESC1@@AEAUCDXGIEnumeratedMode@@PEAUIUnknown@@K@Z","symbol_ids":["?FindClosestMatchingModeImpl@CDXGIOutput@@QEAAJAEBUDXGI_MODE_DESC1@@AEAUCDXGIEnumeratedMode@@PEAUIUnknown@@K@Z"]}
+{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_ValUxPerf2@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_ValUxPerf2@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"?UCReleaseUse@?$CUseCountedObject@VCD3D12Resource@@@@UEAAKXZ","symbol_ids":["?UCReleaseUse@?$CUseCountedObject@VCD3D12Resource@@@@UEAAKXZ"]}
 {"@id":"?WaitOnCPU@WaitableFence@SREffectRenderPassDx12@@QEAAJAEB_K@Z","symbol_ids":["?WaitOnCPU@WaitableFence@SREffectRenderPassDx12@@QEAAJAEB_K@Z"]}
-{"@id":"?_Change_array@?$vector@V?$CComPtr@UID3D11Fence@@@ATL@@V?$allocator@V?$CComPtr@UID3D11Fence@@@ATL@@@std@@@std@@AEAAXQEAV?$CComPtr@UID3D11Fence@@@ATL@@_K1@Z","symbol_ids":["?_Change_array@?$vector@V?$CComPtr@UID3D11Fence@@@ATL@@V?$allocator@V?$CComPtr@UID3D11Fence@@@ATL@@@std@@@std@@AEAAXQEAV?$CComPtr@UID3D11Fence@@@ATL@@_K1@Z","?_Change_array@?$vector@V?$CComPtr@UID3D12Fence@@@ATL@@V?$allocator@V?$CComPtr@UID3D12Fence@@@ATL@@@std@@@std@@AEAAXQEAV?$CComPtr@UID3D12Fence@@@ATL@@_K1@Z"]}
 {"@id":"AslpFileGetFileKindDetailAttribute","symbol_ids":["AslpFileGetFileKindDetailAttribute"]}
+{"@id":"Feature_CompatPreallocatedVelocity64251972__private_IsEnabledFallback","symbol_ids":["Feature_CompatPreallocatedVelocity64251972__private_IsEnabledFallback"]}
 {"@id":"McTemplateU0ppq_EtwEventWriteTransfer","symbol_ids":["McTemplateU0ppq_EtwEventWriteTransfer"]}
 {"@id":"`CDXGIAdapter::EnumOutputsImpl'::`1'::dtor$0","symbol_ids":["`CDXGIAdapter::EnumOutputsImpl'::`1'::dtor$0"]}
 {"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$2","symbol_ids":["`CDXGIFactory::CDXGIFactory'::`1'::dtor$2"]}

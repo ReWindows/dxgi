@@ -1,14 +1,15 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":600908,"/size":108,"@id":"??$?RV?$nvp@AEAN@tson@@@output_archive@tson@@QEAAAEAV01@$$QEAV?$nvp@AEAN@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":699084,"/size":56,"@id":"??1WaitableFence@RenderPassDx12@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":375872,"/size":52,"@id":"?AddRef@?$CUseCountedObject@VCD3D12Fence@@@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":522136,"/size":124,"@id":"?AtlCallTermFunc@ATL@@YAXPEAU_ATL_MODULE70@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":644196,"/size":68,"@id":"?FindTableSlot12@CDXGIIndirectSwapChain@@AEAA_NPEAUID3D12Resource@@PEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":421520,"/size":24,"@id":"?QueryInterface@?$CComObject@VCDXGIOutputDuplication@@@ATL@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":221824,"/size":416,"@id":"?SetColorSpace1@CDXGISwapChain@@UEAAJW4DXGI_COLOR_SPACE_TYPE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":506400,"/size":28,"@id":"?SetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGILightweightDevice@@@@UEAAJAEBU_GUID@@IPEBX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":337868,"/size":172,"@id":"McTemplateU0pqqZRZRx_EtwEventWriteTransfer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":460119,"/size":139,"@id":"__imp_load_QueryDirectXDatabaseConfig"}
-{"/cfg_edges":[],"/instructions":[],"/rva":821617,"/size":47,"@id":"`CDXGIFactory::OnPrintScreen'::`1'::catch$7"}
-{"/cfg_edges":[],"/instructions":[],"/rva":820704,"/size":12,"@id":"`std::_Hash<std::_Umap_traits<wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *,std::any,std::_Uhash_compare<wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *,std::hash<wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *>,std::equal_to<wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *> >,std::allocator<std::pair<wil::details::apartment_variable_base<1,wil::apartment_variable_platform> * const,std::any> >,0> >::emplace<std::pair<wil::details::apartment_variable_base<1,wil::apartment_variable_platform> * const,std::any> >'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":824528,"/size":12,"@id":"`std::_Tree_temp_node<std::allocator<std::_Tree_node<std::pair<unsigned long const ,std::function<void __cdecl(void)> >,void *> > >::_Tree_temp_node<std::allocator<std::_Tree_node<std::pair<unsigned long const ,std::function<void __cdecl(void)> >,void *> > ><std::pair<unsigned long,std::function<void __cdecl(void)> > >'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":819705,"/size":62,"@id":"`wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::clear_all_apartments_async$_ResumeCoro$1'::`1'::catch$11"}
+{"/cfg_edges":[],"/instructions":[],"/rva":754184,"/size":140,"@id":"<lambda_5cc498264bf0869366fed44667e553da>::operator()"}
+{"/cfg_edges":[],"/instructions":[],"/rva":622884,"/size":108,"@id":"??$?RV?$nvp@AEAN@tson@@@output_archive@tson@@QEAAAEAV01@$$QEAV?$nvp@AEAN@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":715280,"/size":56,"@id":"??1WaitableFence@RenderPassDx12@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":420736,"/size":52,"@id":"?AddRef@?$CUseCountedObject@VCD3D12Fence@@@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":561000,"/size":124,"@id":"?AtlCallTermFunc@ATL@@YAXPEAU_ATL_MODULE70@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":661420,"/size":64,"@id":"?FindTableSlot12@CDXGIIndirectSwapChain@@AEAA_NPEAUID3D12Resource@@PEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":462992,"/size":32,"@id":"?QueryInterface@?$CComObject@VCDXGIOutputDuplication@@@ATL@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":303216,"/size":416,"@id":"?SetColorSpace1@CDXGISwapChain@@UEAAJW4DXGI_COLOR_SPACE_TYPE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":548928,"/size":28,"@id":"?SetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGILightweightDevice@@@@UEAAJAEBU_GUID@@IPEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":375468,"/size":172,"@id":"McTemplateU0pqqZRZRx_EtwEventWriteTransfer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":503159,"/size":139,"@id":"__imp_load_QueryDirectXDatabaseConfig"}
+{"/cfg_edges":[],"/instructions":[],"/rva":848506,"/size":47,"@id":"`CDXGIFactory::OnPrintScreen'::`1'::catch$7"}
+{"/cfg_edges":[],"/instructions":[],"/rva":847476,"/size":12,"@id":"`std::_Hash<std::_Umap_traits<wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *,std::any,std::_Uhash_compare<wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *,std::hash<wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *>,std::equal_to<wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *> >,std::allocator<std::pair<wil::details::apartment_variable_base<1,wil::apartment_variable_platform> * const,std::any> >,0> >::emplace<std::pair<wil::details::apartment_variable_base<1,wil::apartment_variable_platform> * const,std::any> >'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":850511,"/size":12,"@id":"`std::_Tree_temp_node<std::allocator<std::_Tree_node<std::pair<unsigned long const ,std::function<void __cdecl(void)> >,void *> > >::_Tree_temp_node<std::allocator<std::_Tree_node<std::pair<unsigned long const ,std::function<void __cdecl(void)> >,void *> > ><std::pair<unsigned long,std::function<void __cdecl(void)> > >'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":846459,"/size":62,"@id":"`wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::clear_all_apartments_async$_ResumeCoro$1'::`1'::catch$11"}

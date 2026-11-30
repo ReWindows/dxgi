@@ -7,6 +7,7 @@
 {"@id":"?LoadThunks@CDXGIBaseAdapter@@IEAA_NXZ","symbol_ids":["?LoadThunks@CDXGIBaseAdapter@@IEAA_NXZ"]}
 {"@id":"?LogCompatShimModeChangeInfo@CDXGITelemetryHelper@@QEAAXAEBUCompatShimModeChangeInfo@@@Z","symbol_ids":["?LogCompatShimModeChangeInfo@CDXGITelemetryHelper@@QEAAXAEBUCompatShimModeChangeInfo@@@Z"]}
 {"@id":"?Present@CDXGISwapChainDWMLegacy@@UEAAJII@Z","symbol_ids":["?Present@CDXGISwapChainDWMLegacy@@UEAAJII@Z"]}
+{"@id":"?SwapChainIndexToPresent@?$CFlipPresentToDWM@UCDXGISwapChainWrapper@@@@QEAAIXZ","symbol_ids":["?SwapChainIndexToPresent@?$CFlipPresentToDWM@UCDXGISwapChainWrapper@@@@QEAAIXZ"]}
 {"@id":"AslRegistryOpenSubKey","symbol_ids":["AslRegistryOpenSubKey"]}
 {"@id":"__imp_load_RoRegisterForApartmentShutdown","symbol_ids":["__imp_load_RoRegisterForApartmentShutdown"]}
 {"@id":"__raise_securityfailure","symbol_ids":["__raise_securityfailure"]}

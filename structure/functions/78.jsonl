@@ -4,9 +4,7 @@
 {"@id":"??_ECSourceBitsDIBSection@@UEAAPEAXI@Z","symbol_ids":["??_ECSourceBitsDIBSection@@UEAAPEAXI@Z","??_GCSourceBitsDIBSection@@UEAAPEAXI@Z"]}
 {"@id":"?AddRef@?$CDXGIIUnknownNotifier@VCDXGISwapChain@@VCDXGIFactory@@@@UEAAKXZ","symbol_ids":["?AddRef@?$CDXGIIUnknownNotifier@VCDXGISwapChain@@VCDXGIFactory@@@@UEAAKXZ","?AddRef@?$CDXGIIUnknownNotifier@XVCDXGIOutput@@@@UEAAKXZ"]}
 {"@id":"?CopyF3@CDetourDis@@IEAAPEAEPEBUCOPYENTRY@1@PEAE1@Z","symbol_ids":["?CopyF3@CDetourDis@@IEAAPEAEPEBUCOPYENTRY@1@PEAE1@Z"]}
-{"@id":"?IsPresentEffectsDeviceApplicable@CModule@@QEAA_NW4DXGI_EFFECT_TYPE@@@Z","symbol_ids":["?IsPresentEffectsDeviceApplicable@CModule@@QEAA_NW4DXGI_EFFECT_TYPE@@@Z"]}
 {"@id":"?consume_expected_marker@input_archive@tson@@AEAA_NW4archive_marker@details@2@J@Z","symbol_ids":["?consume_expected_marker@input_archive@tson@@AEAA_NW4archive_marker@details@2@J@Z"]}
-{"@id":"?evaluate@?$shared_data@$0A@$0A@$0A@@details@tip2@@AEAAXXZ","symbol_ids":["?evaluate@?$shared_data@$0A@$0A@$0A@@details@tip2@@AEAAXXZ"]}
 {"@id":"DetourTransactionCommitEx","symbol_ids":["DetourTransactionCommitEx"]}
 {"@id":"RtlDownlevelGetNtSystemRoot","symbol_ids":["RtlDownlevelGetNtSystemRoot"]}
 {"@id":"__security_init_cookie","symbol_ids":["__security_init_cookie"]}

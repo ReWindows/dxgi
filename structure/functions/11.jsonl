@@ -18,3 +18,4 @@
 {"@id":"`CDXGISwapChain::HybridInfo::HybridInfo'::`1'::dtor$7","symbol_ids":["`CDXGISwapChain::HybridInfo::HybridInfo'::`1'::dtor$7"]}
 {"@id":"`CDXGISwapChain::PresentImplCore'::`1'::dtor$0","symbol_ids":["`CDXGISwapChain::PresentImplCore'::`1'::dtor$0"]}
 {"@id":"`CLazyModule::ETWRundown'::`1'::dtor$1","symbol_ids":["`CLazyModule::ETWRundown'::`1'::dtor$1"]}
+{"@id":"`winrt::impl::promise_base<std::experimental::coroutine_traits<winrt::Windows::Foundation::IAsyncAction,wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *>::promise_type,winrt::Windows::Foundation::IAsyncAction,void>::unhandled_exception'::`1'::catch$6","symbol_ids":["`winrt::impl::promise_base<std::experimental::coroutine_traits<winrt::Windows::Foundation::IAsyncAction,wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *>::promise_type,winrt::Windows::Foundation::IAsyncAction,void>::unhandled_exception'::`1'::catch$6"]}

@@ -1,12 +1,15 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 14 member(s).
+// Reconstructed from dxgi.dll by Windissect. 18 member(s).
 class CSREffect {
 public:
     // Category: Refcount | Source: PDB Internal
     // Symbol: ?AddRef@CSREffect@@UEAAKXZ
     virtual unsigned long AddRef();
+    // Category: Ctor | Source: PDB Internal
+    // Symbol: ??0CSREffect@@QEAA@_N@Z
+    CSREffect(bool);
     // Category: Method | Source: PDB Internal
     // Symbol: ?Execute@CSREffect@@UEAAJPEBUDXGI_EFFECT_EXECUTE_PARAMS@@@Z
     virtual long Execute(DXGI_EFFECT_EXECUTE_PARAMS const *);
@@ -42,9 +45,18 @@ private:
     // Symbol: ?Cleanup@CSREffect@@AEAAX_N@Z
     void Cleanup(bool);
     // Category: Method | Source: PDB Internal
+    // Symbol: ?SnapshotModeRequestState@CSREffect@@AEAA?AUSRModeRequest@@XZ
+    SRModeRequest SnapshotModeRequestState();
+    // Category: Method | Source: PDB Internal
     // Symbol: ?UpdateConfig@CSREffect@@AEAAXUDXGI_EFFECT_CONFIG@@@Z
     void UpdateConfig(DXGI_EFFECT_CONFIG);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?UpdateStatusCB@CSREffect@@AEAAJPEAUIDXGIResource@@0@Z
-    long UpdateStatusCB(IDXGIResource *, IDXGIResource *);
+    // Symbol: ?UpdateGlobalModeRequestState@CSREffect@@AEAAX_N@Z
+    void UpdateGlobalModeRequestState(bool);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?UpdatePerAppModeRequestState@CSREffect@@AEAAXW4DXGI_EFFECT_QUALITY_MODE@@@Z
+    void UpdatePerAppModeRequestState(int);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?UpdateStatusCB@CSREffect@@AEAAJPEAUIUnknown@@0@Z
+    long UpdateStatusCB(IUnknown *, IUnknown *);
 };

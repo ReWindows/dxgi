@@ -14,6 +14,8 @@
 {"@id":"?RecordHRESULTAlways@@YAXJPEBD0H@Z","symbol_ids":["?RecordHRESULTAlways@@YAXJPEBD0H@Z","?RecordJournal@@YAXIPEBD_N@Z"]}
 {"@id":"AslEnvGetSysNativeDirPathForGuestBuf","symbol_ids":["AslEnvGetSysNativeDirPathForGuestBuf"]}
 {"@id":"Feature_CompatPreallocatedVelocity55922061__private_IsEnabledFallback","symbol_ids":["Feature_CompatPreallocatedVelocity55922061__private_IsEnabledFallback"]}
+{"@id":"Feature_CompatPreallocatedVelocity64251980__private_IsEnabledDeviceUsageNoInline","symbol_ids":["Feature_CompatPreallocatedVelocity64251980__private_IsEnabledDeviceUsageNoInline"]}
 {"@id":"__imp_load_RoGetMatchingRestrictedErrorInfo","symbol_ids":["__imp_load_RoGetMatchingRestrictedErrorInfo"]}
 {"@id":"_vsnprintf","symbol_ids":["_vsnprintf"]}
 {"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$10","symbol_ids":["`CD3D12Device::CD3D12Device'::`1'::dtor$10"]}
+{"@id":"`CD3D12Device::PresentExtended'::`1'::catch$14","symbol_ids":["`CD3D12Device::PresentExtended'::`1'::catch$14"]}

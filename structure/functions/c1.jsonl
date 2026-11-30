@@ -3,6 +3,7 @@
 {"@id":"?ThrowFailure@@YAXJ@Z","symbol_ids":["?ThrowFailure@@YAXJ@Z"]}
 {"@id":"?WilApiImpl_GetFeatureVariant@details@wil@@YAIIW4FEATURE_CHANGE_TIME@@PEAIPEAH2@Z","symbol_ids":["?WilApiImpl_GetFeatureVariant@details@wil@@YAIIW4FEATURE_CHANGE_TIME@@PEAIPEAH2@Z"]}
 {"@id":"DXGIReportAdapterConfiguration","symbol_ids":["DXGIReportAdapterConfiguration"]}
+{"@id":"Feature_CompatPreallocatedVelocity64251980__private_IsEnabledFallback","symbol_ids":["Feature_CompatPreallocatedVelocity64251980__private_IsEnabledFallback"]}
 {"@id":"GetSwapChainFromHwnd","symbol_ids":["GetSwapChainFromHwnd"]}
 {"@id":"McTemplateU0ppF6_EtwEventWriteTransfer","symbol_ids":["McTemplateU0ppF6_EtwEventWriteTransfer"]}
 {"@id":"`<lambda_90af1088b8d25291c5793fec8f4e12c6>::operator()'::`1'::dtor$2","symbol_ids":["`<lambda_90af1088b8d25291c5793fec8f4e12c6>::operator()'::`1'::dtor$2"]}

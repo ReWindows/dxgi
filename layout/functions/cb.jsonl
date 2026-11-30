@@ -1,16 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":491432,"/size":152,"@id":"??$StretchScanline@$0FJ@$0FJ@@@YAXPEAEII0II@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":143752,"/size":164,"@id":"??0CETWEvent_IDXGIOutput_ReleaseOwnership@@QEAA@PEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26652,"/size":104,"@id":"?AtlComQIPtrAssign@ATL@@YAPEAUIUnknown@@PEAPEAU2@PEAU2@AEBU_GUID@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34912,"/size":832,"@id":"?CompatString@@YAHPEBDPEA_KPEAD_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":328640,"/size":584,"@id":"?Convert@CHDRConverterDx12@@UEAAJPEAUIUnknown@@PEAUIDXGIResource@@II1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":526156,"/size":168,"@id":"?EnsureDxDbMetadata@CModule@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":252204,"/size":464,"@id":"?HrToNtStatus@details@wil@@YAJJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":480480,"/size":32,"@id":"?QueryInterface@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@WIA@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":617744,"/size":16,"@id":"?QueryInterface@?$TComObject@VCD3D12Device@@@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":548484,"/size":132,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_26_08_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":264760,"/size":192,"@id":"AslPathToSystemPathBuf"}
-{"/cfg_edges":[],"/instructions":[],"/rva":18288,"/size":52,"@id":"McGenEventUnregister_EtwEventUnregister"}
-{"/cfg_edges":[],"/instructions":[],"/rva":456779,"/size":139,"@id":"__imp_load_MsgWaitForMultipleObjects"}
-{"/cfg_edges":[],"/instructions":[],"/rva":821245,"/size":12,"@id":"`CDXGIFactory::DumpObject'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":824144,"/size":12,"@id":"`My_EnumDisplaySettingsExW'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":824044,"/size":40,"@id":"`std::vector<unsigned long,std::allocator<unsigned long> >::_Emplace_reallocate<unsigned long const &>'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":532312,"/size":152,"@id":"??$StretchScanline@$0FJ@$0FJ@@@YAXPEAEII0II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":167328,"/size":164,"@id":"??0CETWEvent_IDXGIOutput_ReleaseOwnership@@QEAA@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":358680,"/size":136,"@id":"?AtlComQIPtrAssign@ATL@@YAPEAUIUnknown@@PEAPEAU2@PEAU2@AEBU_GUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":66032,"/size":372,"@id":"?CompatString@@YAHPEBDPEA_KPEAD_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":564616,"/size":168,"@id":"?EnsureDxDbMetadata@CModule@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":296536,"/size":472,"@id":"?HrToNtStatus@details@wil@@YAJJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":521376,"/size":32,"@id":"?QueryInterface@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@WIA@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":637648,"/size":16,"@id":"?QueryInterface@?$TComObject@VCD3D12Device@@@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":311272,"/size":192,"@id":"AslPathToSystemPathBuf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":349328,"/size":52,"@id":"McGenEventUnregister_EtwEventUnregister"}
+{"/cfg_edges":[],"/instructions":[],"/rva":499819,"/size":139,"@id":"__imp_load_MsgWaitForMultipleObjects"}
+{"/cfg_edges":[],"/instructions":[],"/rva":848134,"/size":12,"@id":"`CDXGIFactory::DumpObject'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":850045,"/size":40,"@id":"`std::vector<unsigned long,std::allocator<unsigned long> >::_Emplace_reallocate<unsigned long const &>'::`1'::catch$0"}

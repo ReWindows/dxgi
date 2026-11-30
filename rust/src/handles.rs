@@ -146,13 +146,7 @@ pub struct ATL_CComPtrBase_struct_ID3D11VertexShader { _opaque: [u8; 0] }
 pub struct ATL_CComPtrBase_struct_ID3D12CommandAllocator { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct ATL_CComPtrBase_struct_ID3D12CommandListPresent_RS5 { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct ATL_CComPtrBase_struct_ID3D12CommandQueue { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct ATL_CComPtrBase_struct_ID3D12CommandQueuePresent_RS5 { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct ATL_CComPtrBase_struct_ID3D12CompatibilityDevice { _opaque: [u8; 0] }
@@ -183,9 +177,6 @@ pub struct ATL_CComPtrBase_struct_ID3D12Device5 { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct ATL_CComPtrBase_struct_ID3D12DeviceChild { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct ATL_CComPtrBase_struct_ID3D12DeviceDriverDetails_RS5 { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct ATL_CComPtrBase_struct_ID3D12DeviceFactory { _opaque: [u8; 0] }
@@ -291,9 +282,6 @@ pub struct ATL_CComPtrBase_struct_IDXGISurface { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct ATL_CComPtrBase_struct_IDXGISurface2 { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct ATL_CComPtrBase_struct_IDXGISwapChain { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct ATL_CComPtrBase_struct_IDXGISwapChainDWM1 { _opaque: [u8; 0] }
@@ -989,6 +977,9 @@ pub struct DXGIContractHr_class_DXGIContract_class_Valid_0___class_Valid__200527
 pub struct DXGIContractHr_class_DXGIContract_class_Valid_0___class_Valid__2005270527___class_Valid__2005270494___class_Valid_142213128___class_Valid__2005270491___class_Valid__2005270524___class_Valid__2005270526___class_Valid__2147024882___class_Valid__2147467259___class_Valid__2005270523___class_Valid__2005532292___class_Valid__2005204990___class_Valid__2147024809___class_Valid__2005530518___class_Valid__2005530502___class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp___class_DXGIContractHrBase { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct DXGIContractHr_class_DXGIContract_class_Valid_0___class_Valid__2005270527___class_Valid__2005270523___class_Valid__2005270517___class_Valid__2005270524___class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp___class_DXGIContractHrBase { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct DXGIContractHr_class_DXGIContract_class_Valid_0___class_Valid__2005270527___class_Valid__2147024809___class_Valid_142213121___class_Valid_142213129___class_Valid_142213125___class_Valid_142213127___class_Valid__2005270523___class_Valid__2005270486___class_Valid__2147024882___class_Valid__2005532292___class_Valid__2005270524___class_Valid__2005270494___class_Valid__2005270518___class_Valid_142213130___class_Valid_142213167___class_NoOp__class_NoOp__class_NoOp__class_NoOp___class_DXGIContractHrBase { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -1065,6 +1056,9 @@ pub struct IDXGILightweightDevice { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct LockOwnerLock { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct MODEL_PACKAGE_PREFERENCE { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct Microsoft_WRL_ComPtr_struct_IActivationFactory { _opaque: [u8; 0] }
@@ -1427,12 +1421,6 @@ pub struct unique_usecntptr_deleter_struct_IDXGIFenceInternal { _opaque: [u8; 0]
 pub struct unique_usecntptr_deleter_struct_IDXGIResource { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct unique_usecntptr_struct_ID3D11DeviceContext5 { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct unique_usecntptr_struct_ID3D11Fence { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct unique_usecntptr_struct_IDXGIFenceInternal { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -1443,6 +1431,9 @@ pub struct winrt { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct winrt_Windows_Devices_Display_Internal_DisplayMuxAppPreference { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct winrt_Windows_Devices_Display_Internal_IDisplayMuxAppPreference { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct winrt_Windows_Devices_Display_Internal_IDisplayMuxAppPreferenceFactory2 { _opaque: [u8; 0] }
@@ -1514,9 +1505,6 @@ pub struct winrt_handle_type_struct_winrt__impl__heap_traits { _opaque: [u8; 0] 
 pub struct winrt_handle_type_struct_winrt__impl__hstring_traits { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct winrt_hresult { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct winrt_hresult_access_denied { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -1566,9 +1554,6 @@ pub struct winrt_impl { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct winrt_impl_atomic_ref_count { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct winrt_impl_consume_Windows_Devices_Display_Internal_IDisplayMuxAppPreference_struct_winrt__Windows__Devices__Display__Internal__IDisplayMuxAppPreference { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct winrt_impl_delegate_struct_winrt__Windows__Foundation__AsyncActionCompletedHandler__class__lambda_16e90beb890bb5a0f3e760349136ba81 { _opaque: [u8; 0] }

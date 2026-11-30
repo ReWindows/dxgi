@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 7 member(s).
+// Reconstructed from dxgi.dll by Windissect. 6 member(s).
 namespace SREffectRenderPassDx12 {
 class WaitableFence {
 public:
@@ -17,9 +17,6 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?WaitOnCPU@WaitableFence@SREffectRenderPassDx12@@QEAAJAEB_K@Z
     long WaitOnCPU(uint64_t const &);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?WaitOnCPU@WaitableFence@SREffectRenderPassDx12@@QEAAJXZ
-    long WaitOnCPU();
     // Category: Method | Source: PDB Internal
     // Symbol: ?WaitOnGPU@WaitableFence@SREffectRenderPassDx12@@QEAAJPEAUID3D12CommandQueue@@@Z
     long WaitOnGPU(ID3D12CommandQueue *);

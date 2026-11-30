@@ -7,7 +7,6 @@
 {"@id":"?CreateCBSRDescriptor@CShaderRenderPass@SREffectRenderPassDx12@@AEAAJXZ","symbol_ids":["?CreateCBSRDescriptor@CShaderRenderPass@SREffectRenderPassDx12@@AEAAJXZ"]}
 {"@id":"?DeviceSupportsCrossAdapterRT@@YA_NPEAUID3D12Device@@@Z","symbol_ids":["?DeviceSupportsCrossAdapterRT@@YA_NPEAUID3D12Device@@@Z"]}
 {"@id":"?GetAdapterHandle@CDXGIOutput@@QEBAIXZ","symbol_ids":["?GetAdapterHandle@CDXGIOutput@@QEBAIXZ"]}
-{"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_TestLoc03@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_TestLoc03@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
 {"@id":"?GetFailureLogString@wil@@YAJPEAG_KAEBUFailureInfo@1@@Z","symbol_ids":["?GetFailureLogString@wil@@YAJPEAG_KAEBUFailureInfo@1@@Z"]}
 {"@id":"?IsFullscreenDDAAllowed@CDXGISwapChain@@IEAA_NXZ","symbol_ids":["?IsFullscreenDDAAllowed@CDXGISwapChain@@IEAA_NXZ"]}
 {"@id":"?IsWindowCloaked@@YAHPEAUHWND__@@@Z","symbol_ids":["?IsWindowCloaked@@YAHPEAUHWND__@@@Z"]}

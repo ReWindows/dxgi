@@ -5,6 +5,7 @@
 {"@id":"?Cleanup@CShaderResourceBuilderDx12@RenderPassDx12@@QEAAX_N@Z","symbol_ids":["?Cleanup@CShaderResourceBuilderDx12@RenderPassDx12@@QEAAX_N@Z"]}
 {"@id":"?FlipHybridPrimary@CDXGISwapChain@@AEAAJPEAUIDXGIResource@@IIPEAU_D3DKMT_PRESENT@@@Z","symbol_ids":["?FlipHybridPrimary@CDXGISwapChain@@AEAAJPEAUIDXGIResource@@IIPEAU_D3DKMT_PRESENT@@@Z"]}
 {"@id":"?ReCreateSwapchainBufferForProtection@CDXGISwapChain@@IEAAJPEAUIDXGIResource@@@Z","symbol_ids":["?ReCreateSwapchainBufferForProtection@CDXGISwapChain@@IEAAJPEAUIDXGIResource@@@Z"]}
+{"@id":"?SafeUnknownIncrementReference@Details@WRL@Microsoft@@YAKAECJ@Z","symbol_ids":["?SafeUnknownIncrementReference@Details@WRL@Microsoft@@YAKAECJ@Z"]}
 {"@id":"?Validate@?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAB@@@VNoOp@@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@@@SA_NI@Z","symbol_ids":["?Validate@?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAB@@@VNoOp@@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@@@SA_NI@Z"]}
 {"@id":"?_Delegate@CComObjectRootBase@ATL@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z","symbol_ids":["?_Delegate@CComObjectRootBase@ATL@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z"]}
 {"@id":"?advance@read_buffer@tson@@QEAAPEAEXZ","symbol_ids":["?advance@read_buffer@tson@@QEAAPEAEXZ"]}

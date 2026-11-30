@@ -7,6 +7,7 @@
 {"@id":"?SetHardwareProtection@CDXGISwapChain@@UEAAJH@Z","symbol_ids":["?SetHardwareProtection@CDXGISwapChain@@UEAAJH@Z"]}
 {"@id":"?SetPrivateFrameDuration@CDXGISwapChainDWMLegacy@@UEAAJII@Z","symbol_ids":["?SetPrivateFrameDuration@CDXGISwapChainDWMLegacy@@UEAAJII@Z"]}
 {"@id":"?close@?$handle_type@Uheap_traits@impl@winrt@@@winrt@@QEAAXXZ","symbol_ids":["?close@?$handle_type@Uheap_traits@impl@winrt@@@winrt@@QEAAXXZ"]}
+{"@id":"Feature_CompatPreallocatedVelocity64251967__private_IsEnabledDeviceUsageNoInline","symbol_ids":["Feature_CompatPreallocatedVelocity64251967__private_IsEnabledDeviceUsageNoInline"]}
 {"@id":"McTemplateU0pqpp_EtwEventWriteTransfer","symbol_ids":["McTemplateU0pqpp_EtwEventWriteTransfer"]}
 {"@id":"`CDXGIAdapter::CheckInterfaceSupport'::`1'::catch$3","symbol_ids":["`CDXGIAdapter::CheckInterfaceSupport'::`1'::catch$3"]}
 {"@id":"`CModule::IsSystemOrNonGameProcess'::`1'::dtor$1","symbol_ids":["`CModule::IsSystemOrNonGameProcess'::`1'::dtor$1"]}

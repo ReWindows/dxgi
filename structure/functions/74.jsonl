@@ -12,4 +12,5 @@
 {"@id":"?_InternalQueryInterface@CD3D12Resource@@QEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?_InternalQueryInterface@CD3D12Resource@@QEAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"_tlgDefineProvider_annotation__Tlgg_hDXGITraceLoggingProviderProv","symbol_ids":["_tlgDefineProvider_annotation__Tlgg_hDXGITraceLoggingProviderProv"]}
 {"@id":"`CDXGILightweightDevice::CreateForAdapter'::`1'::dtor$0","symbol_ids":["`CDXGILightweightDevice::CreateForAdapter'::`1'::dtor$0"]}
+{"@id":"`CDXGIOutputDuplication::AcquireNextFrame'::`1'::dtor$3","symbol_ids":["`CDXGIOutputDuplication::AcquireNextFrame'::`1'::dtor$3","`ResolvingNonConvertingCopy'::`1'::dtor$0"]}
 {"@id":"`FindGameConfigFromStoreAndFeatures'::`1'::catch$5","symbol_ids":["`FindGameConfigFromStoreAndFeatures'::`1'::catch$5"]}

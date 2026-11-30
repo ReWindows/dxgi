@@ -10,8 +10,8 @@
 {"@id":"?SetPrivateDataInterface@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput6@@@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z","symbol_ids":["?SetPrivateDataInterface@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput6@@@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"]}
 {"@id":"?_Calculate_growth@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@CA_K_K00@Z","symbol_ids":["?_Calculate_growth@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@CA_K_K00@Z"]}
 {"@id":"?get_local_iids@?$implements@UApartmentObserver@?1??ensure_current_apartment_variables@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@QEAAPEAUapartment_variable_storage@345@XZ@UIApartmentShutdown@@@winrt@@UEBA?AU?$pair@IPEBUguid@winrt@@@std@@XZ","symbol_ids":["?get_local_iids@?$implements@UApartmentObserver@?1??ensure_current_apartment_variables@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@QEAAPEAUapartment_variable_storage@345@XZ@UIApartmentShutdown@@@winrt@@UEBA?AU?$pair@IPEBUguid@winrt@@@std@@XZ"]}
-{"@id":"?message_from_hresult@impl@winrt@@YA?AUhstring@2@Uhresult@2@@Z","symbol_ids":["?message_from_hresult@impl@winrt@@YA?AUhstring@2@Uhresult@2@@Z"]}
 {"@id":"AslpFileGetExeWrapperAttribute","symbol_ids":["AslpFileGetExeWrapperAttribute"]}
+{"@id":"Feature_CompatPreallocatedVelocity64251986__private_IsEnabledDeviceUsageNoInline","symbol_ids":["Feature_CompatPreallocatedVelocity64251986__private_IsEnabledDeviceUsageNoInline"]}
 {"@id":"__current_exception_context","symbol_ids":["__current_exception_context"]}
 {"@id":"__imp_load_QueryDirectXDatabase","symbol_ids":["__imp_load_QueryDirectXDatabase"]}
 {"@id":"`wil::details::RecognizeCaughtExceptionFromCallback'::`1'::catch$0","symbol_ids":["`wil::details::RecognizeCaughtExceptionFromCallback'::`1'::catch$0"]}

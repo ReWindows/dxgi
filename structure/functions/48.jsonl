@@ -6,10 +6,10 @@
 {"@id":"?_Tidy@?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@AEAAXXZ","symbol_ids":["?_Tidy@?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@AEAAXXZ"]}
 {"@id":"AslpFileGetChecksum$filt$0","symbol_ids":["AslpFileGetChecksum$filt$0","AslpFileGetClrVersion$filt$0","AslpFileHasActiveMarkWrapper$filt$0","AslpFileLargeGetChecksum$filt$0"]}
 {"@id":"AslpPathWildcardAllocMatchNode","symbol_ids":["AslpPathWildcardAllocMatchNode"]}
+{"@id":"Feature_CompatPreallocatedVelocity64251958__private_IsEnabledDeviceUsageNoInline","symbol_ids":["Feature_CompatPreallocatedVelocity64251958__private_IsEnabledDeviceUsageNoInline"]}
 {"@id":"__imp_load_QueryDisplayConfig","symbol_ids":["__imp_load_QueryDisplayConfig"]}
 {"@id":"__scrt_dllmain_uninitialize_c","symbol_ids":["__scrt_dllmain_uninitialize_c"]}
 {"@id":"`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC1>'::`1'::dtor$1","symbol_ids":["`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC1>'::`1'::dtor$1","`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC>'::`1'::dtor$1"]}
 {"@id":"`dynamic atexit destructor for 'g_DetourCacheInfo''","symbol_ids":["`dynamic atexit destructor for 'g_DetourCacheInfo''"]}
-{"@id":"`std::vector<ATL::CComPtr<ID3D11Fence>,std::allocator<ATL::CComPtr<ID3D11Fence> > >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$0","symbol_ids":["`std::vector<ATL::CComPtr<ID3D11Fence>,std::allocator<ATL::CComPtr<ID3D11Fence> > >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$0"]}
 {"@id":"wil::details::`dynamic atexit destructor for 'g_featureStateManager''","symbol_ids":["wil::details::`dynamic atexit destructor for 'g_featureStateManager''"]}
 {"@id":"wil::details::`dynamic atexit destructor for 'g_processLocalData''","symbol_ids":["wil::details::`dynamic atexit destructor for 'g_processLocalData''"]}

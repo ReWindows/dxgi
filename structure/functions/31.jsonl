@@ -13,6 +13,7 @@
 {"@id":"?SetDisplaySurface@CDXGIOutput@@UEAAJPEAUIDXGISurface@@@Z","symbol_ids":["?SetDisplaySurface@CDXGIOutput@@UEAAJPEAUIDXGISurface@@@Z"]}
 {"@id":"?WarpEndSystemMemoryCreation@CDXGIOutputDuplication@@AEAAXPEAVIWarpPrivateAPI@@J@Z","symbol_ids":["?WarpEndSystemMemoryCreation@CDXGIOutputDuplication@@AEAAXPEAVIWarpPrivateAPI@@J@Z"]}
 {"@id":"Feature_CompatPreallocatedVelocity55922071__private_IsEnabledDeviceUsageNoInline","symbol_ids":["Feature_CompatPreallocatedVelocity55922071__private_IsEnabledDeviceUsageNoInline"]}
+{"@id":"Feature_CompatPreallocatedVelocity64251951__private_IsEnabledFallback","symbol_ids":["Feature_CompatPreallocatedVelocity64251951__private_IsEnabledFallback"]}
 {"@id":"FormatMessageW","symbol_ids":["FormatMessageW","WINRT_IMPL_FormatMessageW"]}
 {"@id":"GetPayloadSectionFromModule","symbol_ids":["GetPayloadSectionFromModule"]}
 {"@id":"SdbpFindFirstNamedTagHelper","symbol_ids":["SdbpFindFirstNamedTagHelper"]}

@@ -5,9 +5,7 @@
 {"@id":"?My_GetDC@@YAPEAUHDC__@@PEAUHWND__@@@Z","symbol_ids":["?My_GetDC@@YAPEAUHDC__@@PEAUHWND__@@@Z"]}
 {"@id":"?Present@CD3D12Device@@UEAAJPEBUDXGI_PRESENTSURFACE@@IPEAUIDXGIResource@@PEAXIIPEAI@Z","symbol_ids":["?Present@CD3D12Device@@UEAAJPEBUDXGI_PRESENTSURFACE@@IPEAUIDXGIResource@@PEAXIIPEAI@Z"]}
 {"@id":"?QueryMaximizedWindowedFullscreen@CModule@@AEAAXXZ","symbol_ids":["?QueryMaximizedWindowedFullscreen@CModule@@AEAAXXZ"]}
-{"@id":"?ReapplyLaunchMode@CModule@@QEAAJXZ","symbol_ids":["?ReapplyLaunchMode@CModule@@QEAAJXZ"]}
 {"@id":"?UpdateHDRConvertCB@CHDRConverterDx12@@UEAAJ_NPEBUHDRConvertCb@@@Z","symbol_ids":["?UpdateHDRConvertCB@CHDRConverterDx12@@UEAAJ_NPEBUHDRConvertCb@@@Z"]}
-{"@id":"?_InternalQueryInterface@CDXGIOutput@@QEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?_InternalQueryInterface@CDXGIOutput@@QEAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"CreateDXGIFactory","symbol_ids":["CreateDXGIFactory"]}
 {"@id":"McTemplateU0pqqqqqqqq_EtwEventWriteTransfer","symbol_ids":["McTemplateU0pqqqqqqqq_EtwEventWriteTransfer"]}
 {"@id":"SdbReadBinaryTag","symbol_ids":["SdbReadBinaryTag"]}

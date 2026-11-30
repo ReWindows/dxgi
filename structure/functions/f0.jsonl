@@ -1,6 +1,6 @@
 {"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_QUERYRESOURCEINFOFROMNTHANDLE *)>","symbol_ids":["<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_QUERYRESOURCEINFOFROMNTHANDLE *)>"]}
 {"@id":"??$_Construct@$00PEBD@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEAAXQEBD_K@Z","symbol_ids":["??$_Construct@$00PEBD@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEAAXQEBD_K@Z"]}
-{"@id":"??$_Uninitialized_move@PEAUPlaneFlipAwaySignal@CDXGISwapChain@@V?$allocator@UPlaneFlipAwaySignal@CDXGISwapChain@@@std@@@std@@YAPEAUPlaneFlipAwaySignal@CDXGISwapChain@@QEAU12@0PEAU12@AEAV?$allocator@UPlaneFlipAwaySignal@CDXGISwapChain@@@0@@Z","symbol_ids":["??$_Uninitialized_move@PEAUPlaneFlipAwaySignal@CDXGISwapChain@@V?$allocator@UPlaneFlipAwaySignal@CDXGISwapChain@@@std@@@std@@YAPEAUPlaneFlipAwaySignal@CDXGISwapChain@@QEAU12@0PEAU12@AEAV?$allocator@UPlaneFlipAwaySignal@CDXGISwapChain@@@0@@Z"]}
+{"@id":"??0CPublicUseCountWatcher@@QEAA@PEAVCPublicUseCountWatcherBase@@@Z","symbol_ids":["??0CPublicUseCountWatcher@@QEAA@PEAVCPublicUseCountWatcherBase@@@Z"]}
 {"@id":"??1CComSafeDeleteCriticalSection@ATL@@QEAA@XZ","symbol_ids":["??1CComSafeDeleteCriticalSection@ATL@@QEAA@XZ"]}
 {"@id":"??1CHDRConverterDx12@@UEAA@XZ","symbol_ids":["??1CHDRConverterDx12@@UEAA@XZ"]}
 {"@id":"??1SAdapterDesc@@QEAA@XZ","symbol_ids":["??1SAdapterDesc@@QEAA@XZ"]}
@@ -11,9 +11,9 @@
 {"@id":"?MaximizedWindowedSwapEffectTransitionEnabled@@YA_NAEBUSAdapterDesc@@@Z","symbol_ids":["?MaximizedWindowedSwapEffectTransitionEnabled@@YA_NAEBUSAdapterDesc@@@Z"]}
 {"@id":"?PresentBuffer@CDXGISwapChain@@UEAAJIII@Z","symbol_ids":["?PresentBuffer@CDXGISwapChain@@UEAAJIII@Z"]}
 {"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@WMA@EAAKXZ","symbol_ids":["?Release@?$CComObject@VCDXGIFactory@@@ATL@@WMA@EAAKXZ"]}
+{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_AutoSR_AutoHDR@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_AutoSR_AutoHDR@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"?SetDecodeBuffer@CDXGISwapChain@@IEAAXPEAUIDXGIResource@@@Z","symbol_ids":["?SetDecodeBuffer@CDXGISwapChain@@IEAAXPEAUIDXGIResource@@@Z"]}
 {"@id":"DetourTransactionAbort","symbol_ids":["DetourTransactionAbort"]}
 {"@id":"McGenControlCallbackV2","symbol_ids":["McGenControlCallbackV2"]}
 {"@id":"__imp_load_CloseServiceHandle","symbol_ids":["__imp_load_CloseServiceHandle"]}
-{"@id":"`std::rethrow_exception'::`1'::dtor$0","symbol_ids":["`std::rethrow_exception'::`1'::dtor$0"]}
 {"@id":"wil::details::`dynamic initializer for 'g_featureStateManager''","symbol_ids":["wil::details::`dynamic initializer for 'g_featureStateManager''"]}

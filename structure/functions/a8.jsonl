@@ -14,7 +14,6 @@
 {"@id":"?SupportsOverlays@CDXGIOutput@@UEAAHXZ","symbol_ids":["?SupportsOverlays@CDXGIOutput@@UEAAHXZ"]}
 {"@id":"?_Calculate_growth@?$vector@PEAXV?$allocator@PEAX@std@@@std@@AEBA_K_K@Z","symbol_ids":["?_Calculate_growth@?$vector@PEAXV?$allocator@PEAX@std@@@std@@AEBA_K_K@Z"]}
 {"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_CompatShimLogging@@@details@wil@@QEAA_NXZ","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_CompatShimLogging@@@details@wil@@QEAA_NXZ"]}
-{"@id":"?deallocate@?$allocator@PEAUID3D12Resource@@@std@@QEAAXQEAPEAUID3D12Resource@@_K@Z","symbol_ids":["?deallocate@?$allocator@PEAUID3D12Resource@@@std@@QEAAXQEAPEAUID3D12Resource@@_K@Z","?deallocate@?$allocator@PEAX@std@@QEAAXQEAPEAX_K@Z","?deallocate@?$allocator@V?$CComPtr@UID3D11Fence@@@ATL@@@std@@QEAAXQEAV?$CComPtr@UID3D11Fence@@@ATL@@_K@Z","?deallocate@?$allocator@V?$CComPtr@UID3D12Fence@@@ATL@@@std@@QEAAXQEAV?$CComPtr@UID3D12Fence@@@ATL@@_K@Z"]}
 {"@id":"AslEnvGetSystem32DirPathBuf","symbol_ids":["AslEnvGetSystem32DirPathBuf"]}
 {"@id":"AslRegistryEnumKey","symbol_ids":["AslRegistryEnumKey"]}
 {"@id":"AslpFileGetImageNtHeader","symbol_ids":["AslpFileGetImageNtHeader"]}

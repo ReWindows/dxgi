@@ -54,8 +54,8 @@ private:
     // Symbol: ?DeterminePaperWhiteNits@CHDRConverter@@AEAAJAEAM@Z
     long DeterminePaperWhiteNits(float &);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?ExecuteInternal@CHDRConverter@@AEAAJPEAUIUnknown@@PEAUIDXGIResource@@II1@Z
-    long ExecuteInternal(IUnknown *, IDXGIResource *, unsigned int, unsigned int, IDXGIResource *);
+    // Symbol: ?ExecuteInternal@CHDRConverter@@AEAAJPEAUIUnknown@@0II0@Z
+    long ExecuteInternal(IUnknown *, IUnknown *, unsigned int, unsigned int, IUnknown *);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetCompensatedMaxLuminance@CHDRConverter@@AEAAJAEAM@Z
     long GetCompensatedMaxLuminance(float &);

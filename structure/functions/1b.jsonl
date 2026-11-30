@@ -9,7 +9,6 @@
 {"@id":"?StopIndirectDisplaySession@CDXGIIndirectSwapChain@@UEAAXPEAUIDXGIOutput@@PEAUIUnknown@@@Z","symbol_ids":["?StopIndirectDisplaySession@CDXGIIndirectSwapChain@@UEAAXPEAUIDXGIOutput@@PEAUIUnknown@@@Z"]}
 {"@id":"?wil_details_WriteSRUMWnfUsageBuffer@@YAJPEAV?$heap_vector@Uwil_details_FeatureUsageSRUM@@@details_abi@wil@@@Z","symbol_ids":["?wil_details_WriteSRUMWnfUsageBuffer@@YAJPEAV?$heap_vector@Uwil_details_FeatureUsageSRUM@@@details_abi@wil@@@Z"]}
 {"@id":"AslPathCleanUstr","symbol_ids":["AslPathCleanUstr"]}
-{"@id":"AslpFileGetCrcChecksumBoot$filt$0","symbol_ids":["AslpFileGetCrcChecksumBoot$filt$0"]}
 {"@id":"AslpFileQuery16BitModuleName","symbol_ids":["AslpFileQuery16BitModuleName"]}
 {"@id":"SdbGetMergeRedirectPath","symbol_ids":["SdbGetMergeRedirectPath"]}
 {"@id":"`CDXGIFactory::CreateOutputFromHandle'::`1'::dtor$0","symbol_ids":["`CDXGIFactory::CreateOutputFromHandle'::`1'::dtor$0","`CDXGIFactory::CreateSwapChainValidate'::`1'::dtor$0","`CDXGIFactory::EnumAdapterByGpuPreference'::`1'::dtor$1","`CDXGIFactory::ValidateSwapChainSource'::`1'::dtor$0","`CSREffect::UpdateStatusCB'::`1'::dtor$0"]}

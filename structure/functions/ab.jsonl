@@ -7,6 +7,7 @@
 {"@id":"?IsGetDescCacheDirty@CDXGIOutput@@SA_NKKAEAUDXGI_OUTPUT_DESC1@@@Z","symbol_ids":["?IsGetDescCacheDirty@CDXGIOutput@@SA_NKKAEAUDXGI_OUTPUT_DESC1@@@Z"]}
 {"@id":"?Release@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WKI@EAAKXZ","symbol_ids":["?Release@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WKI@EAAKXZ"]}
 {"@id":"?RotateBackBufferIdentities@?$CRotateBackBufferIdentities@UCDXGISwapChainWrapper@@@@QEAAJ_N@Z","symbol_ids":["?RotateBackBufferIdentities@?$CRotateBackBufferIdentities@UCDXGISwapChainWrapper@@@@QEAAJ_N@Z"]}
+{"@id":"?SelectVariant@CDSRProvider@SREffectRenderPassDx12@@QEAA_NAEBUSRSwapChainInfo@2@AEBUDSR_SUPERRES_VARIANT_DESC_INTERNAL@@AEBUDSR_SIZE@@W4DXGI_FORMAT@@W4DXGI_EFFECT_QUALITY_MODE@@PEAU4@@Z","symbol_ids":["?SelectVariant@CDSRProvider@SREffectRenderPassDx12@@QEAA_NAEBUSRSwapChainInfo@2@AEBUDSR_SUPERRES_VARIANT_DESC_INTERNAL@@AEBUDSR_SIZE@@W4DXGI_FORMAT@@W4DXGI_EFFECT_QUALITY_MODE@@PEAU4@@Z"]}
 {"@id":"?UseProxyFlipCore@CDXGISwapChain@@AEBA_NPEBVCDDI_PRIMARY_DESC@@@Z","symbol_ids":["?UseProxyFlipCore@CDXGISwapChain@@AEBA_NPEBVCDDI_PRIMARY_DESC@@@Z"]}
 {"@id":"?find@?$_Tree@V?$_Tmap_traits@PEAUHWND__@@_NU?$less@PEAUHWND__@@@std@@V?$allocator@U?$pair@QEAUHWND__@@_N@std@@@3@$0A@@std@@@std@@QEAA?AV?$_Tree_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAUHWND__@@_N@std@@@std@@@std@@@2@AEBQEAUHWND__@@@Z","symbol_ids":["?find@?$_Tree@V?$_Tmap_traits@PEAUHWND__@@_NU?$less@PEAUHWND__@@@std@@V?$allocator@U?$pair@QEAUHWND__@@_N@std@@@3@$0A@@std@@@std@@QEAA?AV?$_Tree_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAUHWND__@@_N@std@@@std@@@std@@@2@AEBQEAUHWND__@@@Z"]}
 {"@id":"__imp_load_GdiEntry13","symbol_ids":["__imp_load_GdiEntry13"]}
@@ -14,4 +15,4 @@
 {"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$11","symbol_ids":["`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$11"]}
 {"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$14","symbol_ids":["`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$14"]}
 {"@id":"`CDXGISwapChain::ScenarioResizeBuffers'::`1'::catch$2","symbol_ids":["`CDXGISwapChain::ScenarioResizeBuffers'::`1'::catch$2"]}
-{"@id":"`CSREffectDx12::InitializeSREngine'::`1'::dtor$2","symbol_ids":["`CSREffectDx12::InitializeSREngine'::`1'::dtor$2"]}
+{"@id":"`SREffectRenderPassDx12::CDSRProvider::GetDSRDevice'::`1'::dtor$1","symbol_ids":["`SREffectRenderPassDx12::CDSRProvider::GetDSRDevice'::`1'::dtor$1"]}

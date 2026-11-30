@@ -11,3 +11,4 @@
 {"@id":"`CDXGIOutputDuplication::CDXGIOutputDuplication'::`1'::dtor$2","symbol_ids":["`CDXGIOutputDuplication::CDXGIOutputDuplication'::`1'::dtor$2"]}
 {"@id":"`CDXGISwapChain::CreateWindowedIntermediateProxy'::`1'::dtor$0","symbol_ids":["`CDXGISwapChain::CreateWindowedIntermediateProxy'::`1'::dtor$0"]}
 {"@id":"`CModule::CModule'::`1'::dtor$1","symbol_ids":["`CModule::CModule'::`1'::dtor$1"]}
+{"@id":"`winrt::impl::resume_apartment'::`1'::dtor$1","symbol_ids":["`winrt::impl::resume_apartment'::`1'::dtor$1"]}

@@ -1,19 +1,18 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":567280,"/size":72,"@id":"??$?0Uhstring@winrt@@$0A@@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAA@AEBUhstring@winrt@@AEBV?$allocator@G@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":383340,"/size":116,"@id":"??$_Erase_tree@V?$allocator@U?$_Tree_node@U?$pair@$$CBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@V?$vector@KV?$allocator@K@std@@@2@@std@@PEAX@std@@@std@@@?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@V?$vector@KV?$allocator@K@std@@@2@@std@@@std@@@std@@QEAAXAEAV?$allocator@U?$_Tree_node@U?$pair@$$CBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@V?$vector@KV?$allocator@K@std@@@2@@std@@PEAX@std@@@1@PEAU?$_Tree_node@U?$pair@$$CBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@V?$vector@KV?$allocator@K@std@@@2@@std@@PEAX@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":528568,"/size":76,"@id":"?GetApartmentId@apartment_variable_platform@wil@@SA_KXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":396928,"/size":640,"@id":"?InitWindowedSwapEffectUpgrade@CModule@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":662368,"/size":16,"@id":"?QueryInterface@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":481056,"/size":32,"@id":"?Release@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@WII@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":329224,"/size":1324,"@id":"?Render@CRenderPassQuad@RenderPassDx12@@QEAAJPEAUID3D12CommandQueue@@PEAUID3D12Resource@@II1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":188576,"/size":28,"@id":"?SetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter4@@@@UEAAJAEBU_GUID@@IPEBX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":799520,"/size":72,"@id":"AslpMemorySpanCheckBounds"}
-{"/cfg_edges":[],"/instructions":[],"/rva":672452,"/size":48,"@id":"Feature_MissingMatcherBehaviorIgnoreAndDoNotCache__private_IsEnabledDeviceUsageNoInline"}
-{"/cfg_edges":[],"/instructions":[],"/rva":784968,"/size":20,"@id":"Feature_Servicing_MSRC131691__private_IsEnabledFallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":681632,"/size":504,"@id":"SdbpGetVelocityState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":804968,"/size":40,"@id":"`CDXGIAdapter::EnumOutputsImpl'::`1'::catch$5"}
-{"/cfg_edges":[],"/instructions":[],"/rva":821563,"/size":12,"@id":"`CDXGIFactory::OnPrintScreen'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":802604,"/size":12,"@id":"`CDXGISwapChain::CreateProxyFlipHelper'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":818722,"/size":12,"@id":"`GetCompatString'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":820218,"/size":155,"@id":"`winrt::to_hresult'::`1'::catch$16"}
-{"/cfg_edges":[],"/instructions":[],"/rva":10496,"/size":44,"@id":"wil::details::`dynamic initializer for 'g_header_init_WilInitialize_CppWinRT''"}
-{"/cfg_edges":[],"/instructions":[],"/rva":722112,"/size":9,"@id":"wistd::__function::__func<<lambda_48a931fcc893f118b9e5b9b355fe0f6a>,void __cdecl(void)>::operator()"}
+{"/cfg_edges":[],"/instructions":[],"/rva":592568,"/size":72,"@id":"??$?0Uhstring@winrt@@$0A@@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAA@AEBUhstring@winrt@@AEBV?$allocator@G@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":409652,"/size":124,"@id":"??$_Erase_tree@V?$allocator@U?$_Tree_node@U?$pair@$$CBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@V?$vector@KV?$allocator@K@std@@@2@@std@@PEAX@std@@@std@@@?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@V?$vector@KV?$allocator@K@std@@@2@@std@@@std@@@std@@QEAAXAEAV?$allocator@U?$_Tree_node@U?$pair@$$CBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@V?$vector@KV?$allocator@K@std@@@2@@std@@PEAX@std@@@1@PEAU?$_Tree_node@U?$pair@$$CBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@V?$vector@KV?$allocator@K@std@@@2@@std@@PEAX@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":565600,"/size":76,"@id":"?GetApartmentId@apartment_variable_platform@wil@@SA_KXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":299288,"/size":728,"@id":"?InitWindowedSwapEffectUpgrade@CModule@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":675824,"/size":16,"@id":"?QueryInterface@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":521936,"/size":32,"@id":"?Release@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@WII@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":288908,"/size":1324,"@id":"?Render@CRenderPassQuad@RenderPassDx12@@QEAAJPEAUID3D12CommandQueue@@PEAUID3D12Resource@@II1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":164208,"/size":28,"@id":"?SetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter4@@@@UEAAJAEBU_GUID@@IPEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":825780,"/size":72,"@id":"AslpMemorySpanCheckBounds"}
+{"/cfg_edges":[],"/instructions":[],"/rva":811432,"/size":20,"@id":"Feature_Servicing_MSRC131691__private_IsEnabledFallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":696528,"/size":896,"@id":"SdbpGetVelocityState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":832267,"/size":40,"@id":"`CDXGIAdapter::EnumOutputsImpl'::`1'::catch$5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":848452,"/size":12,"@id":"`CDXGIFactory::OnPrintScreen'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":839609,"/size":12,"@id":"`CDXGISwapChain::CreateProxyFlipHelper'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":838430,"/size":12,"@id":"`GetCompatString'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":846972,"/size":155,"@id":"`winrt::to_hresult'::`1'::catch$16"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10320,"/size":44,"@id":"wil::details::`dynamic initializer for 'g_header_init_WilInitialize_CppWinRT''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":739296,"/size":9,"@id":"wistd::__function::__func<<lambda_48a931fcc893f118b9e5b9b355fe0f6a>,void __cdecl(void)>::operator()"}

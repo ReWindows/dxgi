@@ -2,6 +2,7 @@
 {"@id":"??1?$CComPtr@VCDXGIAdapter@@@ATL@@QEAA@XZ","symbol_ids":["??1?$CComPtr@VCDXGIAdapter@@@ATL@@QEAA@XZ","??1?$CComPtr@VCDXGIFactory@@@ATL@@QEAA@XZ","??1?$CComPtr@VCDXGIOutput@@@ATL@@QEAA@XZ","??1?$CComPtr@VCDXGISwapChain@@@ATL@@QEAA@XZ","??1?$CComPtrEx@VCDXGIOutput@@@@QEAA@XZ"]}
 {"@id":"??1?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput6@@@@QEAA@XZ","symbol_ids":["??1?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput6@@@@QEAA@XZ"]}
 {"@id":"??1factory_count_guard@impl@winrt@@QEAA@XZ","symbol_ids":["??1factory_count_guard@impl@winrt@@QEAA@XZ"]}
+{"@id":"?DeviceInternalPresent@CDXGISwapChain@@IEAAJPEBUDXGI_PRESENTSURFACE@@IPEAUIDXGIResource@@PEAXII@Z","symbol_ids":["?DeviceInternalPresent@CDXGISwapChain@@IEAAJPEBUDXGI_PRESENTSURFACE@@IPEAUIDXGIResource@@PEAXII@Z"]}
 {"@id":"?FreeTableSlot@CDXGIIndirectSwapChain@@AEAAXI@Z","symbol_ids":["?FreeTableSlot@CDXGIIndirectSwapChain@@AEAAXI@Z"]}
 {"@id":"?GetCompatShimInfo@CModule@@QEAAXPEAUDXGI_COMPATSHIM_INFO@@@Z","symbol_ids":["?GetCompatShimInfo@CModule@@QEAAXPEAUDXGI_COMPATSHIM_INFO@@@Z"]}
 {"@id":"?GetDisplayModeList1@CDXGIOutput@@UEAAJW4DXGI_FORMAT@@IPEAIPEAUDXGI_MODE_DESC1@@@Z","symbol_ids":["?GetDisplayModeList1@CDXGIOutput@@UEAAJW4DXGI_FORMAT@@IPEAIPEAUDXGI_MODE_DESC1@@@Z"]}

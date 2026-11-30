@@ -11,8 +11,10 @@
 {"@id":"?UseHybridCrossAdapterDirectFlip@CDXGISwapChain@@AEBA_NXZ","symbol_ids":["?UseHybridCrossAdapterDirectFlip@CDXGISwapChain@@AEBA_NXZ"]}
 {"@id":"?WaitForVBlankOrObjects@CDXGIOutput@@UEAAJIPEBQEAX@Z","symbol_ids":["?WaitForVBlankOrObjects@CDXGIOutput@@UEAAJIPEBQEAX@Z"]}
 {"@id":"?__private_GetVariant@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_CompatShimLogging@@@details@wil@@QEAA?AW4Variant_DXGI_CompatShimLogging@@W4VariantReportingKind@3@_N@Z","symbol_ids":["?__private_GetVariant@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_CompatShimLogging@@@details@wil@@QEAA?AW4Variant_DXGI_CompatShimLogging@@W4VariantReportingKind@3@_N@Z"]}
-{"@id":"?push_back@?$vector@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V?$allocator@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@@std@@QEAAX$$QEAV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@2@@Z","symbol_ids":["?push_back@?$vector@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V?$allocator@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@@std@@QEAAX$$QEAV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@2@@Z"]}
 {"@id":"AslpFileLargeGetCrcChecksum","symbol_ids":["AslpFileLargeGetCrcChecksum"]}
 {"@id":"SdbpCheckAttribute","symbol_ids":["SdbpCheckAttribute"]}
 {"@id":"__imp_load_CoInitializeEx","symbol_ids":["__imp_load_CoInitializeEx"]}
 {"@id":"`CDXGISwapChain::InitEffects'::`1'::dtor$3","symbol_ids":["`CDXGISwapChain::InitEffects'::`1'::dtor$3"]}
+{"@id":"`CDXGISwapChain::PresentImpl'::`1'::dtor$0","symbol_ids":["`CDXGISwapChain::PresentImpl'::`1'::dtor$0"]}
+{"@id":"`CModule::InsertFactory'::`1'::dtor$2","symbol_ids":["`CModule::InsertFactory'::`1'::dtor$2"]}
+{"@id":"`winrt::impl::promise_base<std::experimental::coroutine_traits<winrt::Windows::Foundation::IAsyncAction,wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *>::promise_type,winrt::Windows::Foundation::IAsyncAction,void>::unhandled_exception'::`1'::catch$7","symbol_ids":["`winrt::impl::promise_base<std::experimental::coroutine_traits<winrt::Windows::Foundation::IAsyncAction,wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *>::promise_type,winrt::Windows::Foundation::IAsyncAction,void>::unhandled_exception'::`1'::catch$7"]}

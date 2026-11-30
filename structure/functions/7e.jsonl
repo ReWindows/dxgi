@@ -9,6 +9,7 @@
 {"@id":"?_Log_GetLastError@in1diag3@details@wil@@YAXPEAXIPEBD@Z","symbol_ids":["?_Log_GetLastError@in1diag3@details@wil@@YAXPEAXIPEBD@Z"]}
 {"@id":"?serialize_data@?$shared_data@$0A@$0A@$0A@@details@tip2@@AEAAPEBDAEAVwrite_buffer@tson@@W4serialize_options@23@@Z","symbol_ids":["?serialize_data@?$shared_data@$0A@$0A@$0A@@details@tip2@@AEAAPEBDAEAVwrite_buffer@tson@@W4serialize_options@23@@Z"]}
 {"@id":"AslpFileMakeStringVersionAttributes","symbol_ids":["AslpFileMakeStringVersionAttributes"]}
+{"@id":"Feature_CompatPreallocatedVelocity64251982__private_IsEnabledFallback","symbol_ids":["Feature_CompatPreallocatedVelocity64251982__private_IsEnabledFallback"]}
 {"@id":"__imp_load_RoTransformError","symbol_ids":["__imp_load_RoTransformError"]}
 {"@id":"`CDXGISwapChain::GetContainingOutputImpl'::`1'::dtor$1","symbol_ids":["`CDXGISwapChain::GetContainingOutputImpl'::`1'::dtor$1"]}
 {"@id":"`CDXGISwapChain::ScenarioResizeTarget'::`1'::dtor$3","symbol_ids":["`CDXGISwapChain::ScenarioResizeTarget'::`1'::dtor$3"]}
