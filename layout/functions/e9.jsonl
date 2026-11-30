@@ -1,18 +1,18 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":298884,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_WAITFORSYNCHRONIZATIONOBJECTFROMCPU const *)>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":363164,"/size":52,"@id":"??0EffectCreationInfo@CModule@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":500472,"/size":108,"@id":"??1CETWEvent_IDXGIOutput_GetDisplaySurfaceData@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":471624,"/size":64,"@id":"??1ResultException@wil@@UEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":333256,"/size":104,"@id":"??4?$CComPtr@UID3D12Fence@@@ATL@@QEAAPEAUID3D12Fence@@PEAU2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":471936,"/size":64,"@id":"??_E?$__base@$$A6AXAEBUAUTOHDR_STRENGTH_WNF@@@Z@__function@wistd@@UEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":182240,"/size":608,"@id":"?BltRegion@CDXGISwapChain@@QEAAXPEAUIDXGIResource@@0PEBUSUBRESOURCE_BLT_MAP@@PEAUHRGN__@@PEBUtagPOINT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":696188,"/size":132,"@id":"?GetAspectRatioCorrectDimensions@@YAXAEBI000PEAUtagRECT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":395600,"/size":32,"@id":"?GetMultiplaneOverlayCaps@CDXGISwapChainDWMLegacy@@UEAAJPEAUDXGI_MULTIPLANE_OVERLAY_CAPS@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":441648,"/size":128,"@id":"?LogMultiSwapChainPresentEvent@CDXGITelemetryHelper@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":571936,"/size":16,"@id":"?QueryInterface@?$CComObject@VCDXGIFactory@@@ATL@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":572560,"/size":16,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WHI@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":102400,"/size":176,"@id":"?ReleaseRedirectionSurface@CDXGISwapChain@@IEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":252324,"/size":216,"@id":"?ReportVariantUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_PresentationEffects@@@details@wil@@QEAAX_NW4Variant_DXGI_PresentationEffects@@W4VariantReportingKind@3@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":536432,"/size":80,"@id":"?Resolve@?$weak_ref@$00$00@impl@winrt@@UEAAHAEBUguid@3@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":439756,"/size":180,"@id":"?ReturnCreatedFence@CD3D12Device@@AEAAJJPEAUID3D12Fence@@_NAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":577520,"/size":56,"@id":"?_Throw_bad_any_cast@std@@YAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":545120,"/size":96,"@id":"?find_interface@?$implements@Upromise_type@?$coroutine_traits@UIAsyncAction@Foundation@Windows@winrt@@PEAU?$apartment_variable_base@$0A@Uapartment_variable_platform@wil@@@details@wil@@@experimental@std@@UIAsyncAction@Foundation@Windows@winrt@@UIAsyncInfo@678@@winrt@@UEBAPEAXAEBUguid@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":297556,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_WAITFORSYNCHRONIZATIONOBJECTFROMCPU const *)>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":361356,"/size":52,"@id":"??0EffectCreationInfo@CModule@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":500860,"/size":108,"@id":"??1CETWEvent_IDXGIOutput_GetDisplaySurfaceData@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":471896,"/size":64,"@id":"??1ResultException@wil@@UEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":331448,"/size":104,"@id":"??4?$CComPtr@UID3D12Fence@@@ATL@@QEAAPEAUID3D12Fence@@PEAU2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":472208,"/size":64,"@id":"??_E?$__base@$$A6AXAEBUAUTOHDR_STRENGTH_WNF@@@Z@__function@wistd@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":182192,"/size":608,"@id":"?BltRegion@CDXGISwapChain@@QEAAXPEAUIDXGIResource@@0PEBUSUBRESOURCE_BLT_MAP@@PEAUHRGN__@@PEBUtagPOINT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":697136,"/size":132,"@id":"?GetAspectRatioCorrectDimensions@@YAXAEBI000PEAUtagRECT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":395152,"/size":32,"@id":"?GetMultiplaneOverlayCaps@CDXGISwapChainDWMLegacy@@UEAAJPEAUDXGI_MULTIPLANE_OVERLAY_CAPS@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":441904,"/size":128,"@id":"?LogMultiSwapChainPresentEvent@CDXGITelemetryHelper@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":573728,"/size":16,"@id":"?QueryInterface@?$CComObject@VCDXGIFactory@@@ATL@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":574352,"/size":16,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WHI@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":102352,"/size":176,"@id":"?ReleaseRedirectionSurface@CDXGISwapChain@@IEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":250452,"/size":216,"@id":"?ReportVariantUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_PresentationEffects@@@details@wil@@QEAAX_NW4Variant_DXGI_PresentationEffects@@W4VariantReportingKind@3@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":539216,"/size":80,"@id":"?Resolve@?$weak_ref@$00$00@impl@winrt@@UEAAHAEBUguid@3@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":440012,"/size":180,"@id":"?ReturnCreatedFence@CD3D12Device@@AEAAJJPEAUID3D12Fence@@_NAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":579040,"/size":56,"@id":"?_Throw_bad_any_cast@std@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":547904,"/size":96,"@id":"?find_interface@?$implements@Upromise_type@?$coroutine_traits@UIAsyncAction@Foundation@Windows@winrt@@PEAU?$apartment_variable_base@$0A@Uapartment_variable_platform@wil@@@details@wil@@@experimental@std@@UIAsyncAction@Foundation@Windows@winrt@@UIAsyncInfo@678@@winrt@@UEBAPEAXAEBUguid@2@@Z"}

@@ -1,14 +1,14 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":308788,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_SETDISPLAYMODE const *)>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":488944,"/size":128,"@id":"??$Sample@$0BI@@@YAXPEAEPEAM@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":500124,"/size":348,"@id":"??0CSourceBitsDIBSection@@QEAA@AEBUDXGI_SURFACE_DESC@@PEAPEAUHDC__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":514992,"/size":64,"@id":"??0DCompositionSprite@CLazyModule@@QEAA@$$QEAU01@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":52716,"/size":108,"@id":"??1CETWEvent_IDXGISwapChain_GetContainingOutput@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":524368,"/size":88,"@id":"?ErrorCode@?$promise_base@Upromise_type@?$coroutine_traits@UIAsyncAction@Foundation@Windows@winrt@@PEAU?$apartment_variable_base@$0A@Uapartment_variable_platform@wil@@@details@wil@@@experimental@std@@UIAsyncAction@Foundation@Windows@winrt@@X@impl@winrt@@QEAA?AUhresult@3@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":588892,"/size":256,"@id":"?OnPrintScreen@CDXGISwapChain@@QEAAH_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":572672,"/size":32,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WJI@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":271240,"/size":152,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_PresentationEffects@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":542548,"/size":208,"@id":"?clear@?$apartment_variable_base@$0A@Uapartment_variable_platform@wil@@@details@wil@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":720516,"/size":200,"@id":"RtlUnicodeStringCopy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":763001,"/size":22,"@id":"SdbReleaseDatabase$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":744004,"/size":12,"@id":"`CDXGIOutput::GetActivePathAndMode'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":743456,"/size":12,"@id":"`SAdapterDesc::GetAdapterIndexByGpuPreference'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":307460,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_SETDISPLAYMODE const *)>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":489216,"/size":128,"@id":"??$Sample@$0BI@@@YAXPEAEPEAM@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":500512,"/size":348,"@id":"??0CSourceBitsDIBSection@@QEAA@AEBUDXGI_SURFACE_DESC@@PEAPEAUHDC__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":517408,"/size":64,"@id":"??0DCompositionSprite@CLazyModule@@QEAA@$$QEAU01@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52668,"/size":108,"@id":"??1CETWEvent_IDXGISwapChain_GetContainingOutput@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":527152,"/size":88,"@id":"?ErrorCode@?$promise_base@Upromise_type@?$coroutine_traits@UIAsyncAction@Foundation@Windows@winrt@@PEAU?$apartment_variable_base@$0A@Uapartment_variable_platform@wil@@@details@wil@@@experimental@std@@UIAsyncAction@Foundation@Windows@winrt@@X@impl@winrt@@QEAA?AUhresult@3@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":590300,"/size":256,"@id":"?OnPrintScreen@CDXGISwapChain@@QEAAH_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":574464,"/size":32,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WJI@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":269368,"/size":152,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_PresentationEffects@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":545332,"/size":208,"@id":"?clear@?$apartment_variable_base@$0A@Uapartment_variable_platform@wil@@@details@wil@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":723504,"/size":200,"@id":"RtlUnicodeStringCopy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":766012,"/size":22,"@id":"SdbReleaseDatabase$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":746996,"/size":12,"@id":"`CDXGIOutput::GetActivePathAndMode'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":746448,"/size":12,"@id":"`SAdapterDesc::GetAdapterIndexByGpuPreference'::`1'::dtor$0"}

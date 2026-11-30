@@ -1,16 +1,16 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":303748,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_RELEASEKEYEDMUTEX2 *)>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":83556,"/size":188,"@id":"??$_Reallocate@$0A@@?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@AEAAXAEA_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":419384,"/size":168,"@id":"?EmulateDirtyRectPresentVistaBlt@CDXGISwapChain@@QEAAJPEBUtagRECT@@IPEAU2@PEBUSUBRESOURCE_BLT_MAP@@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":345648,"/size":60,"@id":"?GetContentProtection@CD3D12Device@@UEAA?AUDXGI_INTERNAL_CONTENT_PROTECTION@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":527776,"/size":80,"@id":"?GetErrorDetails@error_info_fallback@impl@winrt@@UEAAHPEAPEAGPEAH00@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":140368,"/size":32,"@id":"?WddmVersion@CDXGIBaseAdapter@@UEAA?AW4_QAI_DRIVERVERSION@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":87364,"/size":176,"@id":"?_Tidy@?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@AEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":545360,"/size":64,"@id":"?get_ErrorCode@?$produce@Upromise_type@?$coroutine_traits@UIAsyncAction@Foundation@Windows@winrt@@PEAU?$apartment_variable_base@$0A@Uapartment_variable_platform@wil@@@details@wil@@@experimental@std@@UIAsyncInfo@Foundation@Windows@winrt@@@impl@winrt@@UEAAHPEAUhresult@3@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":754701,"/size":40,"@id":"AslpFileGetChecksum$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":718320,"/size":668,"@id":"AslpPathWildcardAllocMatchNode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":459269,"/size":18,"@id":"__imp_load_QueryDisplayConfig"}
-{"/cfg_edges":[],"/instructions":[],"/rva":444568,"/size":56,"@id":"__scrt_dllmain_uninitialize_c"}
-{"/cfg_edges":[],"/instructions":[],"/rva":750593,"/size":12,"@id":"`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC1>'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":392752,"/size":32,"@id":"`dynamic atexit destructor for 'g_DetourCacheInfo''"}
-{"/cfg_edges":[],"/instructions":[],"/rva":260832,"/size":54,"@id":"wil::details::`dynamic atexit destructor for 'g_featureStateManager''"}
-{"/cfg_edges":[],"/instructions":[],"/rva":377216,"/size":31,"@id":"wil::details::`dynamic atexit destructor for 'g_processLocalData''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":302420,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_RELEASEKEYEDMUTEX2 *)>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":83508,"/size":188,"@id":"??$_Reallocate@$0A@@?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@AEAAXAEA_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":419592,"/size":168,"@id":"?EmulateDirtyRectPresentVistaBlt@CDXGISwapChain@@QEAAJPEBUtagRECT@@IPEAU2@PEBUSUBRESOURCE_BLT_MAP@@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":343840,"/size":60,"@id":"?GetContentProtection@CD3D12Device@@UEAA?AUDXGI_INTERNAL_CONTENT_PROTECTION@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":530560,"/size":80,"@id":"?GetErrorDetails@error_info_fallback@impl@winrt@@UEAAHPEAPEAGPEAH00@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":140320,"/size":32,"@id":"?WddmVersion@CDXGIBaseAdapter@@UEAA?AW4_QAI_DRIVERVERSION@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":87316,"/size":176,"@id":"?_Tidy@?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@AEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":548144,"/size":64,"@id":"?get_ErrorCode@?$produce@Upromise_type@?$coroutine_traits@UIAsyncAction@Foundation@Windows@winrt@@PEAU?$apartment_variable_base@$0A@Uapartment_variable_platform@wil@@@details@wil@@@experimental@std@@UIAsyncInfo@Foundation@Windows@winrt@@@impl@winrt@@UEAAHPEAUhresult@3@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":757709,"/size":40,"@id":"AslpFileGetChecksum$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":721308,"/size":668,"@id":"AslpPathWildcardAllocMatchNode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":459525,"/size":18,"@id":"__imp_load_QueryDisplayConfig"}
+{"/cfg_edges":[],"/instructions":[],"/rva":444824,"/size":56,"@id":"__scrt_dllmain_uninitialize_c"}
+{"/cfg_edges":[],"/instructions":[],"/rva":757175,"/size":12,"@id":"`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC1>'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":392304,"/size":32,"@id":"`dynamic atexit destructor for 'g_DetourCacheInfo''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":258960,"/size":54,"@id":"wil::details::`dynamic atexit destructor for 'g_featureStateManager''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":375504,"/size":31,"@id":"wil::details::`dynamic atexit destructor for 'g_processLocalData''"}

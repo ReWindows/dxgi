@@ -1,18 +1,18 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":313208,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_OPENNTHANDLEFROMNAME *)>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":409248,"/size":20,"@id":"??$CopyDMF@$0A@@@YAXAEAVCDXGIModeDesc@@AEBV0@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":495256,"/size":260,"@id":"??$StretchScanline@$0FI@$0FF@@@YAXPEAEII0II@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":496732,"/size":148,"@id":"??$StretchScanline@$0FJ@$0FF@@@YAXPEAEII0II@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":484640,"/size":388,"@id":"??$_Emplace_reallocate@USOutputDesc@@@?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@AEAAPEAUSOutputDesc@@QEAU2@$$QEAU2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":470212,"/size":88,"@id":"??$_Freenode@V?$allocator@U?$_List_node@U?$pair@QEAU?$apartment_variable_base@$0A@Uapartment_variable_platform@wil@@@details@wil@@Vany@std@@@std@@PEAX@std@@@std@@@?$_List_node@U?$pair@QEAU?$apartment_variable_base@$0A@Uapartment_variable_platform@wil@@@details@wil@@Vany@std@@@std@@PEAX@std@@SAXAEAV?$allocator@U?$_List_node@U?$pair@QEAU?$apartment_variable_base@$0A@Uapartment_variable_platform@wil@@@details@wil@@Vany@std@@@std@@PEAX@std@@@1@PEAU01@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":516524,"/size":44,"@id":"??1?$ComPtr@U?$ITypedEventHandler@PEAVCompositorController@Core@Composition@UI@Windows@@PEAUIInspectable@@@Foundation@Windows@@@WRL@Microsoft@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":242724,"/size":52,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAB@@@V?$Valid@$0IIHKAACC@@@V?$Valid@$0IHKAAAI@@@V?$Valid@$0IIHKAACF@@@V?$Valid@$0IIHKAAAE@@@V?$Valid@$0IIHKAAAC@@@V?$Valid@$0IAAHAAAO@@@V?$Valid@$0IAAAEAAF@@@V?$Valid@$0IIHKAAAF@@@V?$Valid@$0IIHGABHM@@@V?$Valid@$0IIHLAAAC@@@V?$Valid@$0IAAHAAFH@@@V?$Valid@$0IIHGAIGK@@@V?$Valid@$0IIHGAIHK@@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@@@VDXGIContractHrBase@@@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":128552,"/size":1808,"@id":"?CreateSwapChainValidate@CDXGIFactory@@IEAAXPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC_INTERNAL@@PEAVCDXGIOutput@@_NPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":99232,"/size":636,"@id":"?Init@AdapterEnumModuleData@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":258208,"/size":444,"@id":"?InitBufferUpgradeEligibility@CModule@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":338192,"/size":32,"@id":"?Lock@CAtlModule@ATL@@UEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":409548,"/size":788,"@id":"?LogFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@2@AEBUResultStatus@12@PEBG_NPEAG_KPEAD7PEAUFailureInfo@2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":271984,"/size":168,"@id":"?Release@?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":536000,"/size":212,"@id":"?ReportVariantUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_PresentationEffectsUX@@@details@wil@@QEAAX_NW4Variant_DXGI_PresentationEffectsUX@@W4VariantReportingKind@3@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":709324,"/size":240,"@id":"AslEnvGetProcessWowInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":461759,"/size":139,"@id":"__imp_load_GetWindowInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":749879,"/size":30,"@id":"`CDXGISwapChain::CCreateFullscreenSentinel::~CCreateFullscreenSentinel'::`1'::catch$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":311880,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_OPENNTHANDLEFROMNAME *)>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":409456,"/size":20,"@id":"??$CopyDMF@$0A@@@YAXAEAVCDXGIModeDesc@@AEBV0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":495528,"/size":260,"@id":"??$StretchScanline@$0FI@$0FF@@@YAXPEAEII0II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":497004,"/size":148,"@id":"??$StretchScanline@$0FJ@$0FF@@@YAXPEAEII0II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":484912,"/size":388,"@id":"??$_Emplace_reallocate@USOutputDesc@@@?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@AEAAPEAUSOutputDesc@@QEAU2@$$QEAU2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":470484,"/size":88,"@id":"??$_Freenode@V?$allocator@U?$_List_node@U?$pair@QEAU?$apartment_variable_base@$0A@Uapartment_variable_platform@wil@@@details@wil@@Vany@std@@@std@@PEAX@std@@@std@@@?$_List_node@U?$pair@QEAU?$apartment_variable_base@$0A@Uapartment_variable_platform@wil@@@details@wil@@Vany@std@@@std@@PEAX@std@@SAXAEAV?$allocator@U?$_List_node@U?$pair@QEAU?$apartment_variable_base@$0A@Uapartment_variable_platform@wil@@@details@wil@@Vany@std@@@std@@PEAX@std@@@1@PEAU01@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":518940,"/size":44,"@id":"??1?$ComPtr@U?$ITypedEventHandler@PEAVCompositorController@Core@Composition@UI@Windows@@PEAUIInspectable@@@Foundation@Windows@@@WRL@Microsoft@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":240804,"/size":52,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAB@@@V?$Valid@$0IIHKAACC@@@V?$Valid@$0IHKAAAI@@@V?$Valid@$0IIHKAACF@@@V?$Valid@$0IIHKAAAE@@@V?$Valid@$0IIHKAAAC@@@V?$Valid@$0IAAHAAAO@@@V?$Valid@$0IAAAEAAF@@@V?$Valid@$0IIHKAAAF@@@V?$Valid@$0IIHGABHM@@@V?$Valid@$0IIHLAAAC@@@V?$Valid@$0IAAHAAFH@@@V?$Valid@$0IIHGAIGK@@@V?$Valid@$0IIHGAIHK@@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@@@VDXGIContractHrBase@@@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128504,"/size":1808,"@id":"?CreateSwapChainValidate@CDXGIFactory@@IEAAXPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC_INTERNAL@@PEAVCDXGIOutput@@_NPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":99184,"/size":636,"@id":"?Init@AdapterEnumModuleData@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":256336,"/size":444,"@id":"?InitBufferUpgradeEligibility@CModule@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":336384,"/size":32,"@id":"?Lock@CAtlModule@ATL@@UEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":409756,"/size":788,"@id":"?LogFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@2@AEBUResultStatus@12@PEBG_NPEAG_KPEAD7PEAUFailureInfo@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":270112,"/size":168,"@id":"?Release@?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":538784,"/size":212,"@id":"?ReportVariantUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_PresentationEffectsUX@@@details@wil@@QEAAX_NW4Variant_DXGI_PresentationEffectsUX@@W4VariantReportingKind@3@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":712312,"/size":240,"@id":"AslEnvGetProcessWowInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":462015,"/size":139,"@id":"__imp_load_GetWindowInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":752871,"/size":30,"@id":"`CDXGISwapChain::CCreateFullscreenSentinel::~CCreateFullscreenSentinel'::`1'::catch$3"}

@@ -16,5 +16,6 @@
 {"@id":"IsPostMessageAPresent","symbol_ids":["IsPostMessageAPresent"]}
 {"@id":"McTemplateU0pqqqqqqqtppu_EtwEventWriteTransfer","symbol_ids":["McTemplateU0pqqqqqqqtppu_EtwEventWriteTransfer"]}
 {"@id":"`CDXGIOutput::CheckOverlaySupport'::`1'::catch$12","symbol_ids":["`CDXGIOutput::CheckOverlaySupport'::`1'::catch$12"]}
+{"@id":"`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC>'::`1'::dtor$0","symbol_ids":["`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC>'::`1'::dtor$0"]}
 {"@id":"`CModule::CModule'::`1'::dtor$0","symbol_ids":["`CModule::CModule'::`1'::dtor$0"]}
 {"@id":"`wil::details::apartment_variable_base<0,wil::apartment_variable_platform>::apartment_variable_storage::apartment_variable_storage'::`1'::dtor$7","symbol_ids":["`wil::details::apartment_variable_base<0,wil::apartment_variable_platform>::apartment_variable_storage::apartment_variable_storage'::`1'::dtor$7"]}

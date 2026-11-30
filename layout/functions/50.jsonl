@@ -1,13 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":657840,"/size":100,"@id":"??$make_shared@VCGrfxPipelineState@RenderPassDx12@@$$V@std@@YA?AV?$shared_ptr@VCGrfxPipelineState@RenderPassDx12@@@0@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":331680,"/size":64,"@id":"??0CLockedDLLGlobals@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":471796,"/size":48,"@id":"??1apartment_variable_storage@?$apartment_variable_base@$0A@Uapartment_variable_platform@wil@@@details@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":485856,"/size":244,"@id":"?GetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput6@@@@UEAAJAEBU_GUID@@PEAIPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":274208,"/size":32,"@id":"?IsGameConfigStoreApplication@@YA_NUDxgGameConfig@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":575456,"/size":48,"@id":"?SetPrivateDataInterface@CDXGIFactory@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":548848,"/size":84,"@id":"DXGIGetDebugInterface1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":408808,"/size":136,"@id":"RtlFileMapFree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":752593,"/size":12,"@id":"`CAdjustEnumForHybrid<CDXGIFactoryWrapper>::AdjustEnumForHybrid'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":757321,"/size":33,"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$5"}
-{"/cfg_edges":[],"/instructions":[],"/rva":749648,"/size":43,"@id":"`CFlipPresentToDWM<CDXGISwapChainWrapper>::FlipPresentCore'::`1'::catch$6"}
-{"/cfg_edges":[],"/instructions":[],"/rva":396256,"/size":12,"@id":"`dynamic atexit destructor for 'g_Module''"}
-{"/cfg_edges":[],"/instructions":[],"/rva":445392,"/size":88,"@id":"sprintf_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":659536,"/size":100,"@id":"??$make_shared@VCGrfxPipelineState@RenderPassDx12@@$$V@std@@YA?AV?$shared_ptr@VCGrfxPipelineState@RenderPassDx12@@@0@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":329872,"/size":64,"@id":"??0CLockedDLLGlobals@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":472068,"/size":48,"@id":"??1apartment_variable_storage@?$apartment_variable_base@$0A@Uapartment_variable_platform@wil@@@details@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":486128,"/size":244,"@id":"?GetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput6@@@@UEAAJAEBU_GUID@@PEAIPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":272336,"/size":32,"@id":"?IsGameConfigStoreApplication@@YA_NUDxgGameConfig@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":576976,"/size":48,"@id":"?SetPrivateDataInterface@CDXGIFactory@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":551632,"/size":84,"@id":"DXGIGetDebugInterface1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":409016,"/size":136,"@id":"RtlFileMapFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":755354,"/size":12,"@id":"`CAdjustEnumForHybrid<CDXGIFactoryWrapper>::AdjustEnumForHybrid'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":760332,"/size":33,"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":752640,"/size":43,"@id":"`CFlipPresentToDWM<CDXGISwapChainWrapper>::FlipPresentCore'::`1'::catch$6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":395808,"/size":12,"@id":"`dynamic atexit destructor for 'g_Module''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":445648,"/size":88,"@id":"sprintf_s"}

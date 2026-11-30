@@ -22,6 +22,6 @@
 {"@id":"__imp_load_MonitorFromWindow","symbol_ids":["__imp_load_MonitorFromWindow"]}
 {"@id":"`<lambda_71f8be10b1b0bfd2fa206cffc032fc1c>::operator()'::`1'::dtor$3","symbol_ids":["`<lambda_71f8be10b1b0bfd2fa206cffc032fc1c>::operator()'::`1'::dtor$3","`winrt::impl::delegate<winrt::Windows::Foundation::AsyncActionCompletedHandler,<lambda_cc934bcfcfb2415fd654dddf326e340e> >::Invoke'::`1'::dtor$0"]}
 {"@id":"`ATL::CComObject<CDXGIHMDEmulatedOutput>::CreateInstance'::`1'::catch$1","symbol_ids":["`ATL::CComObject<CDXGIHMDEmulatedOutput>::CreateInstance'::`1'::catch$1","`ATL::CComObject<CDXGILightweightDevice>::CreateInstance'::`1'::catch$1","`CPaperWhiteBrightnessListener::RegisterCallback'::`1'::catch$19","`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$6","`wil::details::ResultFromCaughtException_CppWinRt'::`1'::catch$12"]}
-{"@id":"`CDXGIFactory::EnumAdapterImpl'::`1'::dtor$0","symbol_ids":["`CDXGIFactory::EnumAdapterImpl'::`1'::dtor$0","`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC>'::`1'::dtor$0"]}
+{"@id":"`CDXGIFactory::EnumAdapterImpl'::`1'::dtor$0","symbol_ids":["`CDXGIFactory::EnumAdapterImpl'::`1'::dtor$0"]}
 {"@id":"`CDXGIIndirectSwapChain::EnsureTextureTableSize'::`1'::catch$0","symbol_ids":["`CDXGIIndirectSwapChain::EnsureTextureTableSize'::`1'::catch$0"]}
 {"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$3","symbol_ids":["`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$3"]}

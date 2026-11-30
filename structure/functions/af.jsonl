@@ -13,7 +13,7 @@
 {"@id":"McTemplateU0pqppu_EtwEventWriteTransfer","symbol_ids":["McTemplateU0pqppu_EtwEventWriteTransfer"]}
 {"@id":"`<lambda_71f8be10b1b0bfd2fa206cffc032fc1c>::operator()'::`1'::dtor$0","symbol_ids":["`<lambda_71f8be10b1b0bfd2fa206cffc032fc1c>::operator()'::`1'::dtor$0"]}
 {"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$0","symbol_ids":["`CD3D12Device::CD3D12Device'::`1'::dtor$0"]}
-{"@id":"`CD3D12Device::OpenFence'::`1'::catch$7","symbol_ids":["`CD3D12Device::OpenFence'::`1'::catch$7","`CSREffect::Initialize'::`1'::catch$19"]}
+{"@id":"`CD3D12Device::OpenFence'::`1'::catch$7","symbol_ids":["`CD3D12Device::OpenFence'::`1'::catch$7","`CSREffect::Initialize'::`1'::catch$27"]}
 {"@id":"`CD3D12Device::SetCurrentSwapchainBuffer'::`1'::dtor$0","symbol_ids":["`CD3D12Device::SetCurrentSwapchainBuffer'::`1'::dtor$0","`CRotateBackBufferIdentities<CDXGISwapChainWrapper>::RotateBackBufferIdentities'::`1'::dtor$0"]}
 {"@id":"`CDXGIOutputDuplication::Initialize'::`1'::dtor$4","symbol_ids":["`CDXGIOutputDuplication::Initialize'::`1'::dtor$4"]}
 {"@id":"`CDXGISwapChain::PresentBuffer'::`2'::SAPIETWHelper::~SAPIETWHelper","symbol_ids":["`CDXGISwapChain::PresentBuffer'::`2'::SAPIETWHelper::~SAPIETWHelper"]}

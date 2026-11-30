@@ -1,6 +1,7 @@
 {"@id":"?DestroyWindowedProxy@CDXGISwapChain@@IEAAXXZ","symbol_ids":["?DestroyWindowedProxy@CDXGISwapChain@@IEAAXXZ"]}
 {"@id":"?EnumOutputsImpl@CDXGIAdapter@@IEAAJIIPEAPEAUIDXGIOutput@@@Z","symbol_ids":["?EnumOutputsImpl@CDXGIAdapter@@IEAAJIIPEAPEAUIDXGIOutput@@@Z"]}
 {"@id":"?Flush@CD3D12Device@@UEAAHI@Z","symbol_ids":["?Flush@CD3D12Device@@UEAAHI@Z"]}
+{"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_AutoSR_Allow10BitAlways@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_AutoSR_Allow10BitAlways@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
 {"@id":"?IsIndirectUsingPrimaries@CDXGISwapChain@@AEAA_NPEAUIDXGIOutput@@@Z","symbol_ids":["?IsIndirectUsingPrimaries@CDXGISwapChain@@AEAA_NPEAUIDXGIOutput@@@Z"]}
 {"@id":"?IsOutputVariableRefreshRate@CDXGISwapChain@@QEAA_NXZ","symbol_ids":["?IsOutputVariableRefreshRate@CDXGISwapChain@@QEAA_NXZ"]}
 {"@id":"?NotifyPaperWhiteBrightnessChange@CPaperWhiteBrightnessListener@@AEAAXW4NotificationType@1@@Z","symbol_ids":["?NotifyPaperWhiteBrightnessChange@CPaperWhiteBrightnessListener@@AEAAXW4NotificationType@1@@Z"]}

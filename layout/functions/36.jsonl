@@ -1,15 +1,15 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":485588,"/size":236,"@id":"?CreateInstance@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@SAJPEAPEAV12@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":363216,"/size":604,"@id":"?CreateSoftwareAdapter@CDXGIFactory@@UEAAJPEAUHINSTANCE__@@PEAPEAUIDXGIAdapter@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":475896,"/size":88,"@id":"?MaybeGetExceptionString@details@wil@@YAXAEBUhresult_error@winrt@@PEAG_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":437512,"/size":260,"@id":"?QueueBackgroundSRUMUsageReporting@FeatureStateManager@details@wil@@QEAAXIGI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":127264,"/size":28,"@id":"?SetPrivateData@CDXGISwapChain@@UEAAJAEBU_GUID@@IPEBX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":542296,"/size":60,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_DXGI_AutoSRUndoResQuirksIfNoPackage@@@details@wil@@QEAA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":547104,"/size":16,"@id":"?query_interface_tearoff@?$root_implements@UApartmentObserver@?1??ensure_current_apartment_variables@?$apartment_variable_base@$0A@Uapartment_variable_platform@wil@@@details@wil@@QEAAPEAUapartment_variable_storage@345@XZ@UIApartmentShutdown@@@impl@winrt@@MEBAHAEBUguid@3@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":485860,"/size":236,"@id":"?CreateInstance@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@SAJPEAPEAV12@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":361408,"/size":604,"@id":"?CreateSoftwareAdapter@CDXGIFactory@@UEAAJPEAUHINSTANCE__@@PEAPEAUIDXGIAdapter@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":476168,"/size":88,"@id":"?MaybeGetExceptionString@details@wil@@YAXAEBUhresult_error@winrt@@PEAG_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":437768,"/size":260,"@id":"?QueueBackgroundSRUMUsageReporting@FeatureStateManager@details@wil@@QEAAXIGI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127216,"/size":28,"@id":"?SetPrivateData@CDXGISwapChain@@UEAAJAEBU_GUID@@IPEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":545080,"/size":60,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_DXGI_AutoSRUndoResQuirksIfNoPackage@@@details@wil@@QEAA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":549888,"/size":16,"@id":"?query_interface_tearoff@?$root_implements@UApartmentObserver@?1??ensure_current_apartment_variables@?$apartment_variable_base@$0A@Uapartment_variable_platform@wil@@@details@wil@@QEAAPEAUapartment_variable_storage@345@XZ@UIApartmentShutdown@@@impl@winrt@@MEBAHAEBUguid@3@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8880,"/size":70,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2147942487>,Valid<2147942414>,Valid<2289696770>,Valid<2289696802>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,`CDXGIAdapter::EnumOutputs2'::`2'::SAPIETWHelper>::operator long"}
-{"/cfg_edges":[],"/instructions":[],"/rva":636856,"/size":272,"@id":"SdbGetDatabaseID"}
-{"/cfg_edges":[],"/instructions":[],"/rva":445068,"/size":48,"@id":"__scrt_uninitialize_crt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":748981,"/size":12,"@id":"`CDXGISwapChain::BindToDwm'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":750065,"/size":12,"@id":"`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::dtor$6"}
-{"/cfg_edges":[],"/instructions":[],"/rva":750322,"/size":60,"@id":"`CDXGISwapChain::ScenarioResizeTarget'::`1'::catch$26"}
-{"/cfg_edges":[],"/instructions":[],"/rva":763145,"/size":40,"@id":"`std::vector<unsigned int,std::allocator<unsigned int> >::_Resize_reallocate<unsigned int>'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":447256,"/size":131,"@id":"capture_previous_context"}
+{"/cfg_edges":[],"/instructions":[],"/rva":638552,"/size":272,"@id":"SdbGetDatabaseID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":445324,"/size":48,"@id":"__scrt_uninitialize_crt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":751973,"/size":12,"@id":"`CDXGISwapChain::BindToDwm'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":753057,"/size":12,"@id":"`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::dtor$6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":753314,"/size":60,"@id":"`CDXGISwapChain::ScenarioResizeTarget'::`1'::catch$26"}
+{"/cfg_edges":[],"/instructions":[],"/rva":766156,"/size":40,"@id":"`std::vector<unsigned int,std::allocator<unsigned int> >::_Resize_reallocate<unsigned int>'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":447512,"/size":131,"@id":"capture_previous_context"}

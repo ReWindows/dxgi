@@ -1,15 +1,15 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":332156,"/size":196,"@id":"??0CETWEvent_CreateDXGIFactory1@@QEAA@AEBU_GUID@@PEBQEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":432196,"/size":48,"@id":"??1?$_Tree@V?$_Tmap_traits@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@V?$vector@KV?$allocator@K@std@@@2@U?$less@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@2@V?$allocator@U?$pair@$$CBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@V?$vector@KV?$allocator@K@std@@@2@@std@@@2@$0A@@std@@@std@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":683564,"/size":684,"@id":"??1CShaderResourceBuilder@SREffectRenderPassDx12@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":559024,"/size":32,"@id":"?AddRef@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WII@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":563360,"/size":736,"@id":"?DumpObject@CDXGIFactory@@UEAAJPEAUIUnknown@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":414912,"/size":104,"@id":"?GenerateBlockListAdapterString@CDriverBlockList@@AEBAXAEBUSAdapterDesc@@_NPEAG_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":368080,"/size":44,"@id":"?GetEffectTypeUserMode@DXGI_EFFECT_STATE@@QEAA?AW4DXGI_EFFECT_MODE@@E@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":351156,"/size":144,"@id":"?IsEqualObject@?$CComPtrBase@UIUnknown@@@ATL@@QEAA_NPEAUIUnknown@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":591968,"/size":256,"@id":"?RestoreDesktopMode@CPrepWin32Sentinel@CDXGISwapChain@@AEAAXPEAVCDXGIOutput@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":679568,"/size":560,"@id":"?UpdateStatusCB@CSREffect@@AEAAJPEAUIDXGIResource@@0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":672048,"/size":72,"@id":"?WaitForAll@CHDRConverterDx11@@UEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":447462,"/size":12,"@id":"_initterm"}
-{"/cfg_edges":[],"/instructions":[],"/rva":753247,"/size":12,"@id":"`CDXGISwapChain::EnsureChildDeviceInternal'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":764304,"/size":12,"@id":"`dynamic atexit destructor for 'wil::details::apartment_variable_base<0,wil::apartment_variable_platform>::s_apartmentStorage''"}
-{"/cfg_edges":[],"/instructions":[],"/rva":396032,"/size":12,"@id":"`dynamic initializer for 'g_Telemetry''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":330348,"/size":196,"@id":"??0CETWEvent_CreateDXGIFactory1@@QEAA@AEBU_GUID@@PEBQEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":432452,"/size":48,"@id":"??1?$_Tree@V?$_Tmap_traits@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@V?$vector@KV?$allocator@K@std@@@2@U?$less@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@2@V?$allocator@U?$pair@$$CBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@V?$vector@KV?$allocator@K@std@@@2@@std@@@2@$0A@@std@@@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":685212,"/size":708,"@id":"??1CShaderResourceBuilder@SREffectRenderPassDx12@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":561584,"/size":32,"@id":"?AddRef@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WII@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":565920,"/size":736,"@id":"?DumpObject@CDXGIFactory@@UEAAJPEAUIUnknown@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":415120,"/size":104,"@id":"?GenerateBlockListAdapterString@CDriverBlockList@@AEBAXAEBUSAdapterDesc@@_NPEAG_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":366272,"/size":44,"@id":"?GetEffectTypeUserMode@DXGI_EFFECT_STATE@@QEAA?AW4DXGI_EFFECT_MODE@@E@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":349348,"/size":144,"@id":"?IsEqualObject@?$CComPtrBase@UIUnknown@@@ATL@@QEAA_NPEAUIUnknown@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":593376,"/size":256,"@id":"?RestoreDesktopMode@CPrepWin32Sentinel@CDXGISwapChain@@AEAAXPEAVCDXGIOutput@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":681392,"/size":560,"@id":"?UpdateStatusCB@CSREffect@@AEAAJPEAUIDXGIResource@@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":673744,"/size":72,"@id":"?WaitForAll@CHDRConverterDx11@@UEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":447718,"/size":12,"@id":"_initterm"}
+{"/cfg_edges":[],"/instructions":[],"/rva":756008,"/size":12,"@id":"`CDXGISwapChain::EnsureChildDeviceInternal'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":767312,"/size":12,"@id":"`dynamic atexit destructor for 'wil::details::apartment_variable_base<0,wil::apartment_variable_platform>::s_apartmentStorage''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":395584,"/size":12,"@id":"`dynamic initializer for 'g_Telemetry''"}

@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 7 member(s).
+// Reconstructed from dxgi.dll by Windissect. 9 member(s).
 namespace SREffectRenderPassDx12 {
 class CShaderResourceBuilder {
 public:
@@ -17,9 +17,12 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetOutputResNoRef@CShaderResourceBuilder@SREffectRenderPassDx12@@QEAAJIIPEAPEAUID3D12Resource@@@Z
     long GetOutputResNoRef(unsigned int, unsigned int, ID3D12Resource * *);
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?GetSrcFormatIntNoRef@CShaderResourceBuilder@SREffectRenderPassDx12@@QEAAJIIPEAPEAUID3D12Resource@@@Z
+    long GetSrcFormatIntNoRef(unsigned int, unsigned int, ID3D12Resource * *);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?Initialize@CShaderResourceBuilder@SREffectRenderPassDx12@@QEAAJPEAUID3D12Device4@@PEAUID3D12CommandQueue@@W4DXGI_FORMAT@@IAEBUDSR_SIZE@@@Z
-    long Initialize(ID3D12Device4*, ID3D12CommandQueue *, int, unsigned int, DSR_SIZE const &);
+    // Symbol: ?Initialize@CShaderResourceBuilder@SREffectRenderPassDx12@@QEAAJPEAUID3D12Device4@@PEAUID3D12CommandQueue@@W4DXGI_FORMAT@@2IAEBUDSR_SIZE@@3@Z
+    long Initialize(ID3D12Device4*, ID3D12CommandQueue *, int, int, unsigned int, DSR_SIZE const &, DSR_SIZE const &);
     // Category: Dtor | Source: PDB Internal
     // Symbol: ??1CShaderResourceBuilder@SREffectRenderPassDx12@@QEAA@XZ
     ~CShaderResourceBuilder();
@@ -27,5 +30,8 @@ private:
     // Category: Method | Source: PDB Internal
     // Symbol: ?CreateResources@CShaderResourceBuilder@SREffectRenderPassDx12@@AEAAJI@Z
     long CreateResources(unsigned int);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?MakeSysMemHeapAndResource@CShaderResourceBuilder@SREffectRenderPassDx12@@AEAAJPEAUID3D12Device4@@HHW4DXGI_FORMAT@@_NPEAPEAUID3D12Resource@@@Z
+    long MakeSysMemHeapAndResource(ID3D12Device4*, int, int, int, bool, ID3D12Resource * *);
 };
 } // namespace SREffectRenderPassDx12

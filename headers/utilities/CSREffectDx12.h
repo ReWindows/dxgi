@@ -1,12 +1,9 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 14 member(s).
+// Reconstructed from dxgi.dll by Windissect. 13 member(s).
 class CSREffectDx12 {
 public:
-    // Category: Ctor | Source: PDB Internal
-    // Symbol: ??0CSREffectDx12@@QEAA@_N@Z
-    CSREffectDx12(bool);
     // Category: Method | Source: PDB Internal
     // Symbol: ?CheckSupport@CSREffectDx12@@SAJW4DXGI_EFFECT_TYPE@@QEAX_KPEAX2@Z
     static long CheckSupport(int, void * const, uint64_t, void *, uint64_t);
@@ -36,8 +33,8 @@ public:
     virtual ~CSREffectDx12();
 private:
     // Category: Method | Source: PDB Internal
-    // Symbol: ?InitializeCommon@CSREffectDx12@@AEAAJUDSR_SIZE@@@Z
-    long InitializeCommon(DSR_SIZE);
+    // Symbol: ?InitializeCommon@CSREffectDx12@@AEAAJXZ
+    long InitializeCommon();
     // Category: Method | Source: PDB Internal
     // Symbol: ?InitializeSREngine@CSREffectDx12@@AEAAJAEBUDXGI_EFFECT_DATA_UPSCALER_IN@@AEAUDXGI_EFFECT_DATA_UPSCALER_OUT@@PEAPEAUIDSRSuperResEngine@@PEAPEAUIDSRSuperResUpscaler@@@Z
     long InitializeSREngine(DXGI_EFFECT_DATA_UPSCALER_IN const &, DXGI_EFFECT_DATA_UPSCALER_OUT &, IDSRSuperResEngine * *, IDSRSuperResUpscaler * *);

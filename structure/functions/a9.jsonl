@@ -16,5 +16,4 @@
 {"@id":"`CDXGIAdapter::RegisterHardwareContentProtectionTeardownStatusEvent'::`1'::dtor$4","symbol_ids":["`CDXGIAdapter::RegisterHardwareContentProtectionTeardownStatusEvent'::`1'::dtor$4","`CDXGIFactory::OnAltEnter'::`1'::dtor$3"]}
 {"@id":"`CDXGIAdapter::SetOrdinalAndTakeRef'::`1'::dtor$1","symbol_ids":["`CDXGIAdapter::SetOrdinalAndTakeRef'::`1'::dtor$1"]}
 {"@id":"detour_is_imported","symbol_ids":["detour_is_imported"]}
-{"@id":"wil::details::lambda_call<<lambda_84b814b2e64ebfc89cbcb598b57c6b49> >::~lambda_call<<lambda_84b814b2e64ebfc89cbcb598b57c6b49> >","symbol_ids":["wil::details::lambda_call<<lambda_84b814b2e64ebfc89cbcb598b57c6b49> >::~lambda_call<<lambda_84b814b2e64ebfc89cbcb598b57c6b49> >"]}
 {"@id":"wil_details_FeatureReporting_ReportUsageToService","symbol_ids":["wil_details_FeatureReporting_ReportUsageToService"]}

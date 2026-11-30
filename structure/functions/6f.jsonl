@@ -13,4 +13,3 @@
 {"@id":"SdbpValidateRootTagSizes","symbol_ids":["SdbpValidateRootTagSizes"]}
 {"@id":"`CDXGIOutput::TakeRef'::`1'::dtor$1","symbol_ids":["`CDXGIOutput::TakeRef'::`1'::dtor$1"]}
 {"@id":"`CDelegatingUseCountedObject<CD3D12Resource>::CreateInstance'::`1'::dtor$0","symbol_ids":["`CDelegatingUseCountedObject<CD3D12Resource>::CreateInstance'::`1'::dtor$0","`CMTUseCountedObject<CDXGIIndirectSwapChain>::CreateInstance'::`1'::dtor$0","`CMTUseCountedObject<CDXGISwapChainDWMClass<CDXGISwapChainDWMLegacy> >::CreateInstance'::`1'::dtor$0","`CUseCountedObject<CD3D12Resource>::CreateInstance'::`1'::dtor$0"]}
-{"@id":"wil::scope_exit<<lambda_84b814b2e64ebfc89cbcb598b57c6b49> >","symbol_ids":["wil::scope_exit<<lambda_84b814b2e64ebfc89cbcb598b57c6b49> >"]}

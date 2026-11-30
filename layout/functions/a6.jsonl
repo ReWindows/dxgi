@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":368960,"/size":96,"@id":"??1?$vector@UCDXGIEnumeratedMode@@V?$allocator@UCDXGIEnumeratedMode@@@std@@@std@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":676008,"/size":68,"@id":"??1CSREffect@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":402320,"/size":112,"@id":"?GetBaseAdapter@CD3D12Device@@AEAAJAEAV?$CComPtr@UIDXGIAdapter@@@ATL@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":652964,"/size":1116,"@id":"?InitializeInternal@CHDRConverter@@AEAAJPEAUIUnknown@@AEBW4DXGI_FORMAT@@1I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":279088,"/size":32,"@id":"?ReleaseLock@?$CLockedIndirectFactoryChild@VCDXGIAdapter@@@@UEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":574688,"/size":16,"@id":"?ResizeBuffers@CDXGISwapChain@@WHI@EAAJIIIW4DXGI_FORMAT@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":479892,"/size":264,"@id":"?message@hresult_error@winrt@@QEBA?AUhstring@2@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":442996,"/size":16,"@id":"__local_stdio_printf_options"}
+{"/cfg_edges":[],"/instructions":[],"/rva":368496,"/size":80,"@id":"??1?$vector@UCDXGIEnumeratedMode@@V?$allocator@UCDXGIEnumeratedMode@@@std@@@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":677600,"/size":68,"@id":"??1CSREffect@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":401872,"/size":112,"@id":"?GetBaseAdapter@CD3D12Device@@AEAAJAEAV?$CComPtr@UIDXGIAdapter@@@ATL@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":654660,"/size":1116,"@id":"?InitializeInternal@CHDRConverter@@AEAAJPEAUIUnknown@@AEBW4DXGI_FORMAT@@1I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":277216,"/size":32,"@id":"?ReleaseLock@?$CLockedIndirectFactoryChild@VCDXGIAdapter@@@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":576208,"/size":16,"@id":"?ResizeBuffers@CDXGISwapChain@@WHI@EAAJIIIW4DXGI_FORMAT@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":480164,"/size":264,"@id":"?message@hresult_error@winrt@@QEBA?AUhstring@2@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":443252,"/size":16,"@id":"__local_stdio_printf_options"}

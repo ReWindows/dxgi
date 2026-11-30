@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 43 member(s).
+// Reconstructed from dxgi.dll by Windissect. 44 member(s).
 class CModule {
 public:
     class DetourInfo;
@@ -14,6 +14,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?ApplyModeChangeOnLaunch@CModule@@QEAAJXZ
     long ApplyModeChangeOnLaunch();
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?ApplyModeChangeOnLaunchPreference@CModule@@QEAAXAEAW4ModeChangeOnLaunchType@@@Z
+    void ApplyModeChangeOnLaunchPreference(int &);
     // Category: Method | Source: PDB Internal
     // Symbol: ?ApplyResolutionFilterQuirks@CModule@@QEAAJXZ
     long ApplyResolutionFilterQuirks();

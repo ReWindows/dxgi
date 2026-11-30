@@ -6,6 +6,7 @@
 {"@id":"?CheckSupport@CHDRConverterDx11@@SAJPEAUIUnknown@@@Z","symbol_ids":["?CheckSupport@CHDRConverterDx11@@SAJPEAUIUnknown@@@Z"]}
 {"@id":"?DXGIThrowFailure@@YAXJ@Z","symbol_ids":["?DXGIThrowFailure@@YAXJ@Z"]}
 {"@id":"?EnumAdapters1@CDXGIFactory@@UEAAJIPEAPEAUIDXGIAdapter1@@@Z","symbol_ids":["?EnumAdapters1@CDXGIFactory@@UEAAJIPEAPEAUIDXGIAdapter1@@@Z"]}
+{"@id":"?Initialize@CShaderResourceBuilder@SREffectRenderPassDx12@@QEAAJPEAUID3D12Device4@@PEAUID3D12CommandQueue@@W4DXGI_FORMAT@@2IAEBUDSR_SIZE@@3@Z","symbol_ids":["?Initialize@CShaderResourceBuilder@SREffectRenderPassDx12@@QEAAJPEAUID3D12Device4@@PEAUID3D12CommandQueue@@W4DXGI_FORMAT@@2IAEBUDSR_SIZE@@3@Z"]}
 {"@id":"?Release@marshaler@?1??make_marshaler@impl@winrt@@YAHPEAUtype@?$abi@UIUnknown@Foundation@Windows@winrt@@X@34@PEAPEAX@Z@UEAAIXZ","symbol_ids":["?Release@marshaler@?1??make_marshaler@impl@winrt@@YAHPEAUtype@?$abi@UIUnknown@Foundation@Windows@winrt@@X@34@PEAPEAX@Z@UEAAIXZ"]}
 {"@id":"?SetPrimaryDesc@ProxyFlipInfo@CDXGISwapChain@@QEAAXPEBVCDDI_PRIMARY_DESC@@@Z","symbol_ids":["?SetPrimaryDesc@ProxyFlipInfo@CDXGISwapChain@@QEAAXPEBVCDDI_PRIMARY_DESC@@@Z"]}
 {"@id":"?_Calculate_growth@?$vector@IV?$allocator@I@std@@@std@@AEBA_K_K@Z","symbol_ids":["?_Calculate_growth@?$vector@IV?$allocator@I@std@@@std@@AEBA_K_K@Z"]}

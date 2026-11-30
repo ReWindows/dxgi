@@ -3,6 +3,7 @@
 {"@id":"??$ReportFailure_NtStatus@$00@details@wil@@YAJPEAXIPEBD110J@Z","symbol_ids":["??$ReportFailure_NtStatus@$00@details@wil@@YAJPEAXIPEBD110J@Z"]}
 {"@id":"??$StretchScanline@$0FH@$09@@YAXPEAEII0II@Z","symbol_ids":["??$StretchScanline@$0FH@$09@@YAXPEAEII0II@Z","??$StretchScanline@$0FL@$09@@YAXPEAEII0II@Z"]}
 {"@id":"??$_Erase@PEAUHWND__@@@?$_Hash@V?$_Umap_traits@PEAUHWND__@@UDCompositionInfo@CLazyModule@@V?$_Uhash_compare@PEAUHWND__@@U?$hash@PEAUHWND__@@@std@@U?$equal_to@PEAUHWND__@@@3@@std@@V?$allocator@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@@5@$0A@@std@@@std@@AEAA_KAEBQEAUHWND__@@@Z","symbol_ids":["??$_Erase@PEAUHWND__@@@?$_Hash@V?$_Umap_traits@PEAUHWND__@@UDCompositionInfo@CLazyModule@@V?$_Uhash_compare@PEAUHWND__@@U?$hash@PEAUHWND__@@@std@@U?$equal_to@PEAUHWND__@@@3@@std@@V?$allocator@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@@5@$0A@@std@@@std@@AEAA_KAEBQEAUHWND__@@@Z"]}
+{"@id":"??$_Get_size_of_n@$0CM@@std@@YA_K_K@Z","symbol_ids":["??$_Get_size_of_n@$0CM@@std@@YA_K_K@Z"]}
 {"@id":"??1AutoHSDB@@QEAA@XZ","symbol_ids":["??1AutoHSDB@@QEAA@XZ"]}
 {"@id":"?DXGI_SDK_MSG@@YAXPEAVCDXGIFactory@@W4DXGI_Message_Id@@ZZ","symbol_ids":["?DXGI_SDK_MSG@@YAXPEAVCDXGIFactory@@W4DXGI_Message_Id@@ZZ"]}
 {"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_CadBugs@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_CadBugs@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
@@ -21,6 +22,5 @@
 {"@id":"SdbpCheckRuntimePlatform","symbol_ids":["SdbpCheckRuntimePlatform"]}
 {"@id":"_guard_dispatch_icall$thunk$10345483385596137414","symbol_ids":["_guard_dispatch_icall$thunk$10345483385596137414"]}
 {"@id":"`CModule::CModule'::`1'::dtor$3","symbol_ids":["`CModule::CModule'::`1'::dtor$3"]}
-{"@id":"`CSREffectDx12::InitializeCommon'::`1'::catch$2","symbol_ids":["`CSREffectDx12::InitializeCommon'::`1'::catch$2"]}
 {"@id":"`CUseCountedObject<CD3D12Resource>::CUseCountedObject<CD3D12Resource>'::`1'::dtor$0","symbol_ids":["`CUseCountedObject<CD3D12Resource>::CUseCountedObject<CD3D12Resource>'::`1'::dtor$0"]}
 {"@id":"`wil::details::ResultFromCaughtException_CppWinRt'::`1'::catch$3","symbol_ids":["`wil::details::ResultFromCaughtException_CppWinRt'::`1'::catch$3"]}

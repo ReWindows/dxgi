@@ -11,4 +11,5 @@
 {"@id":"SdbReadWORDTag","symbol_ids":["SdbReadWORDTag"]}
 {"@id":"__imp_load_SysAllocString","symbol_ids":["__imp_load_SysAllocString"]}
 {"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$15","symbol_ids":["`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$15"]}
+{"@id":"`CSREffectDx12::InitializeCommon'::`1'::catch$10","symbol_ids":["`CSREffectDx12::InitializeCommon'::`1'::catch$10"]}
 {"@id":"`wil::apartment_variable_platform::RegisterForApartmentShutdown'::`1'::dtor$0","symbol_ids":["`wil::apartment_variable_platform::RegisterForApartmentShutdown'::`1'::dtor$0"]}
