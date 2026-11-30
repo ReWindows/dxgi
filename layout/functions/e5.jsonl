@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":300792,"/size":260,"@id":"??$StretchScanline@$0FI@$0BI@@@YAXPEAEII0II@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":314128,"/size":64,"@id":"??_E?$CComObject@VCDXGIOutputDuplication@@@ATL@@UEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":388688,"/size":32,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":388672,"/size":32,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":23300,"/size":64,"@id":"?destroy@?$manually_managed_shutdown_aware_object@VFeatureStateManager@details@wil@@@wil@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":549236,"/size":481,"@id":"SdbInitDatabaseEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":549240,"/size":481,"@id":"SdbInitDatabaseEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":582592,"/size":240,"@id":"SdbpGetPathCustomSdb"}
 {"/cfg_edges":[],"/instructions":[],"/rva":182348,"/size":27,"@id":"`ATL::CComCreator<ATL::CComCachedTearOffObject<CDXGISwapChainDWMLegacy> >::CreateInstance'::`1'::catch$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":178880,"/size":12,"@id":"`CDestructionNotifier::Destroy'::`1'::dtor$0"}

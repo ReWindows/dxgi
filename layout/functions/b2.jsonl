@@ -1,12 +1,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":311180,"/size":176,"@id":"??0CETWEvent_IDXGIOutput_GetGammaControlCapabilities@@QEAA@PEAXPEAUDXGI_GAMMA_CONTROL_CAPABILITIES@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":347792,"/size":68,"@id":"??1?$unordered_map@PEAUHWND__@@UDCompositionInfo@CLazyModule@@U?$hash@PEAUHWND__@@@std@@U?$equal_to@PEAUHWND__@@@5@V?$allocator@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@@5@@std@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":312964,"/size":104,"@id":"??1CETWEvent_IDXGIOutput_GetDisplayModeList@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":397164,"/size":256,"@id":"?AppPreventedFlip@CDXGISwapChain@@QEBAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":397148,"/size":256,"@id":"?AppPreventedFlip@CDXGISwapChain@@QEBAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":380816,"/size":128,"@id":"?EscapeCB@@YAJPEAXPEBU_D3DDDICB_ESCAPE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":113840,"/size":128,"@id":"?GetDesc1@CDXGIOutput@@UEAAJPEAUDXGI_OUTPUT_DESC1@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":136272,"/size":226,"@id":"?GetFullscreenState@CDXGISwapChain@@UEAAJPEAHPEAPEAUIDXGIOutput@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":172864,"/size":16,"@id":"?Release@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WKA@EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":106392,"/size":1748,"@id":"?ValidateResizeBuffers@CDXGISwapChain@@QEBAJW4EResizeEntryPoint@@IIIW4DXGI_FORMAT@@IPEBIPEBQEAUIUnknown@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":151996,"/size":44,"@id":"?_Xout_of_range@std@@YAXPEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":467225,"/size":19,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$9"}
+{"/cfg_edges":[],"/instructions":[],"/rva":467209,"/size":19,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$9"}
 {"/cfg_edges":[],"/instructions":[],"/rva":182706,"/size":41,"@id":"`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::dtor$4"}

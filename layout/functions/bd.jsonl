@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":309136,"/size":92,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0MAAAAAAN@@@V?$Valid@$0MABOADAE@@@V?$Valid@$0MABOADDD@@@V?$Valid@$0MAAAACLG@@@V?$Valid@$0MABOAAAC@@@V?$Valid@$0MABOADEB@@@VNoOp@@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@@@@@YAII@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":131312,"/size":16,"@id":"?CreateSubresourceSurface@CD3D12Resource@@UEAAJIPEAPEAUIDXGISurface2@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":16324,"/size":60,"@id":"?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAXPEAU_TP_TIMER@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":455872,"/size":288,"@id":"?UCQueryInterface@CDXGIIndirectSwapChain@@UEAAJKAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":525864,"/size":220,"@id":"RtlFileMapInitializeByNtPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":455856,"/size":288,"@id":"?UCQueryInterface@CDXGIIndirectSwapChain@@UEAAJKAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":525868,"/size":220,"@id":"RtlFileMapInitializeByNtPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":575844,"/size":164,"@id":"SdbReadWORDTag"}
 {"/cfg_edges":[],"/instructions":[],"/rva":180416,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$15"}

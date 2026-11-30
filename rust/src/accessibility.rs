@@ -65,7 +65,7 @@ pub unsafe fn ThreadAffinitizedWorkerThread_enum_ProxyWindowCommands_WorkerThrea
 
 /// Accessor | PDB Internal | ABI __cdecl | ?SetBufferDesc@ProxyFlipInfo@CDXGISwapChain@@QEAAXAEBUBACK_BUFFER_DESC@@@Z
 pub unsafe fn CDXGISwapChain_ProxyFlipInfo_SetBufferDesc(this: *mut CDXGISwapChain_ProxyFlipInfo, p0: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0x6898c);
+    let address = crate::resolve(0x6897c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CDXGISwapChain_ProxyFlipInfo, *mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(this, p0)
@@ -73,7 +73,7 @@ pub unsafe fn CDXGISwapChain_ProxyFlipInfo_SetBufferDesc(this: *mut CDXGISwapCha
 
 /// Accessor | PDB Internal | ABI __cdecl | ?SetPrimaryDesc@ProxyFlipInfo@CDXGISwapChain@@QEAAXPEBVCDDI_PRIMARY_DESC@@@Z
 pub unsafe fn CDXGISwapChain_ProxyFlipInfo_SetPrimaryDesc(this: *mut CDXGISwapChain_ProxyFlipInfo, p0: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0x68e80);
+    let address = crate::resolve(0x68e70);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CDXGISwapChain_ProxyFlipInfo, *mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(this, p0)
@@ -81,7 +81,7 @@ pub unsafe fn CDXGISwapChain_ProxyFlipInfo_SetPrimaryDesc(this: *mut CDXGISwapCh
 
 /// Dtor | PDB Internal | ABI __cdecl | ??1ProxyWindow@@QEAA@XZ
 pub unsafe fn ProxyWindow_ProxyWindow(this: *mut ProxyWindow) -> () {
-    let address = crate::resolve(0x76614);
+    let address = crate::resolve(0x76604);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ProxyWindow) -> () = ::core::mem::transmute(address);
     f(this)
@@ -89,7 +89,7 @@ pub unsafe fn ProxyWindow_ProxyWindow(this: *mut ProxyWindow) -> () {
 
 /// Method | PDB Internal | ABI __cdecl | ?CreateProxyWindowImpl@ProxyWindow@@AEAAJAEBUCreationParams@1@@Z
 pub unsafe fn ProxyWindow_CreateProxyWindowImpl(this: *mut ProxyWindow, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x76704);
+    let address = crate::resolve(0x766f4);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ProxyWindow, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -97,7 +97,7 @@ pub unsafe fn ProxyWindow_CreateProxyWindowImpl(this: *mut ProxyWindow, p0: *mut
 
 /// Method | PDB Internal | ABI __cdecl | ?DestroyProxyWindowImpl@ProxyWindow@@AEAAXXZ
 pub unsafe fn ProxyWindow_DestroyProxyWindowImpl(this: *mut ProxyWindow) -> () {
-    let address = crate::resolve(0x7695c);
+    let address = crate::resolve(0x7694c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ProxyWindow) -> () = ::core::mem::transmute(address);
     f(this)
@@ -105,7 +105,7 @@ pub unsafe fn ProxyWindow_DestroyProxyWindowImpl(this: *mut ProxyWindow) -> () {
 
 /// Method | PDB Internal | ABI __cdecl | ?PromoteWindowHelper@ProxyWindow@@AEAAJPEAUHWND__@@@Z
 pub unsafe fn ProxyWindow_PromoteWindowHelper(this: *mut ProxyWindow, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x769fc);
+    let address = crate::resolve(0x769ec);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ProxyWindow, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -113,7 +113,7 @@ pub unsafe fn ProxyWindow_PromoteWindowHelper(this: *mut ProxyWindow, p0: *mut :
 
 /// Method | PDB Internal | ABI __cdecl | ?ShouldExitThread@ProxyWindow@@UEAA_NXZ
 pub unsafe fn ProxyWindow_ShouldExitThread(this: *mut ProxyWindow) -> bool {
-    let address = crate::resolve(0x76c40);
+    let address = crate::resolve(0x76c30);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ProxyWindow) -> bool = ::core::mem::transmute(address);
     f(this)

@@ -4,19 +4,19 @@
 {"/rva":667832,"/size":0,"/vaddr":6443118776,"@id":"??_C@_09EKICPNJI@BC6H_UF16@"}
 {"/rva":627768,"/size":0,"/vaddr":6443078712,"@id":"??_C@_0BN@PLKAPGAL@SetupDiDestroyDeviceInfoList@"}
 {"/rva":633472,"/size":0,"/vaddr":6443084416,"@id":"??_C@_0BP@IFGNNDCL@GetRealPtrPtrCreateDXGIFactory@"}
-{"/rva":697888,"/size":0,"/vaddr":6443148832,"@id":"??_C@_0BP@OPFHMINM@Failed?5to?5close?5local?5database@"}
+{"/rva":697944,"/size":0,"/vaddr":6443148888,"@id":"??_C@_0BP@OPFHMINM@Failed?5to?5close?5local?5database@"}
 {"/rva":642720,"/size":0,"/vaddr":6443093664,"@id":"??_C@_0CJ@MDAFCIPD@QueryAdapterInfo?5for?5segment?5si@"}
 {"/rva":170208,"/size":16,"/vaddr":6442621152,"@id":"?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WLI@EAAKXZ"}
 {"/rva":6848,"/size":0,"/vaddr":6442457792,"@id":"?AddRef@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@UEAAKXZ"}
 {"/rva":116880,"/size":144,"/vaddr":6442567824,"@id":"?Release@?$CComObject@VCDXGIAdapter@@@ATL@@UEAAKXZ"}
-{"/rva":429104,"/size":236,"/vaddr":6442880048,"@id":"?SetDestSize@CDXGISwapChain@@UEAAJII@Z"}
+{"/rva":429088,"/size":236,"/vaddr":6442880032,"@id":"?SetDestSize@CDXGISwapChain@@UEAAJII@Z"}
 {"/rva":16864,"/size":0,"/vaddr":6442467808,"@id":"?SetHDRMetaData@CDXGISwapChain@@UEAAJW4DXGI_HDR_METADATA_TYPE@@IPEAX@Z"}
-{"/rva":390624,"/size":44,"/vaddr":6442841568,"@id":"?SetPrivateDataInterface@CDXGISwapChain@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"}
+{"/rva":390608,"/size":44,"/vaddr":6442841552,"@id":"?SetPrivateDataInterface@CDXGISwapChain@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"}
 {"/procedure_size":5,"/rva":184880,"/size":5,"/vaddr":6442635824,"@id":"ATL::`dynamic atexit destructor for '_AtlBaseModule''"}
 {"/procedure_size":323,"/rva":120288,"/size":323,"/vaddr":6442571232,"@id":"CDriverBlockList::QueryBlockListDatabase"}
 {"/rva":569820,"/size":868,"/vaddr":6443020764,"@id":"SdbpSearchDbForPackage"}
 {"/procedure_size":108,"/rva":116380,"/size":108,"/vaddr":6442567324,"@id":"StringCchCopyA"}
-{"/rva":785324,"/size":0,"/vaddr":6443236268,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-debug-l1-1-0"}
+{"/rva":785260,"/size":0,"/vaddr":6443236204,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-debug-l1-1-0"}
 {"/rva":852464,"/size":0,"/vaddr":6443303408,"@id":"__imp_SetClipboardData"}
 {"/rva":157632,"/size":139,"/vaddr":6442608576,"@id":"__imp_load_DeleteObject"}
 {"/rva":155711,"/size":18,"/vaddr":6442606655,"@id":"__imp_load_DwmpDxGetWindowSharedSurface"}

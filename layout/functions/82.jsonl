@@ -6,8 +6,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":71952,"/size":107,"@id":"?Destroy@CDestructionNotifier@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":13264,"/size":140,"@id":"?DuplicateHandleSameAccess@@YAJPEAXPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":328488,"/size":1866,"@id":"?FindClosestMatchingModeImpl@CDXGIOutput@@QEAAJAEBUDXGI_MODE_DESC1@@AEAUCDXGIEnumeratedMode@@PEAUIUnknown@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":482384,"/size":64,"@id":"?UCReleaseUse@?$CUseCountedObject@VCD3D12Resource@@@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":530372,"/size":132,"@id":"AslpFileGetFileKindDetailAttribute"}
+{"/cfg_edges":[],"/instructions":[],"/rva":482368,"/size":64,"@id":"?UCReleaseUse@?$CUseCountedObject@VCD3D12Resource@@@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":530376,"/size":132,"@id":"AslpFileGetFileKindDetailAttribute"}
 {"/cfg_edges":[],"/instructions":[],"/rva":178672,"/size":27,"@id":"`ATL::CComObject<CDXGIAdapter>::CreateInstance'::`1'::catch$30"}
 {"/cfg_edges":[],"/instructions":[],"/rva":178096,"/size":12,"@id":"`CDXGIAdapter::EnumOutputsImpl'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":176992,"/size":19,"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$2"}

@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":294912,"/size":48,"@id":"??$Sample@$0BM@@@YAXPEAEPEAM@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":383980,"/size":148,"@id":"?GetCurrentFeatureEnabledState@?$Feature@U__WilFeatureTraits_Feature_DXGI_DList_Reparenting_Decision@@@wil@@CA?AW4wil_details_CachedFeatureEnabledState@@_NPEAW4wil_details_CachedHasNotificationState@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":383980,"/size":132,"@id":"?GetCurrentFeatureEnabledState@?$Feature@U__WilFeatureTraits_Feature_DXGI_DList_Reparenting_Decision@@@wil@@CA?AW4wil_details_CachedFeatureEnabledState@@_NPEAW4wil_details_CachedHasNotificationState@@PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":339776,"/size":32,"@id":"?QueryInterface@?$CDXGIIUnknownNotifier@VCDXGISwapChain@@VCDXGIFactory@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":101920,"/size":80,"@id":"?Release@?$CDXGIIUnknownNotifier@VCDXGISwapChain@@VCDXGIFactory@@@@UEAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":32852,"/size":91,"@id":"?TryGetPointer@SemaphoreValue@details_abi@wil@@SAJPEBGPEAPEAX@Z"}

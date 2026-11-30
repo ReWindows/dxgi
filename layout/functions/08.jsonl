@@ -1,12 +1,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":364816,"/size":221,"@id":"??$_Make_heap@PEAUSAdapterDesc@@_JU1@@std@@YAXPEAUSAdapterDesc@@0PEA_J0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":484648,"/size":24,"@id":"??1CRegistryWatcher@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":448512,"/size":64,"@id":"?Abandon@CDXGIIndirectSwapChain@@UEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":396920,"/size":97,"@id":"?AddUse@?$unique_usecntptr@UIDXGIResource@@@@AEAAXPEAUIDXGIResource@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":484632,"/size":24,"@id":"??1CRegistryWatcher@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":448496,"/size":64,"@id":"?Abandon@CDXGIIndirectSwapChain@@UEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":396904,"/size":97,"@id":"?AddUse@?$unique_usecntptr@UIDXGIResource@@@@AEAAXPEAUIDXGIResource@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":132336,"/size":16,"@id":"?GetEvictionPriority@CD3D12Resource@@UEAAJPEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":479024,"/size":76,"@id":"?Present@CD3D12Device@@UEAAJPEBUDXGI_PRESENTSURFACE@@IPEAUIDXGIResource@@PEAXIIPEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":479008,"/size":76,"@id":"?Present@CD3D12Device@@UEAAJPEBUDXGI_PRESENTSURFACE@@IPEAUIDXGIResource@@PEAXIIPEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":51280,"/size":779,"@id":"?QueryMaximizedWindowedFullscreen@CModule@@AEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":119280,"/size":160,"@id":"CreateDXGIFactory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":575340,"/size":188,"@id":"SdbReadBinaryTag"}
 {"/cfg_edges":[],"/instructions":[],"/rva":183149,"/size":12,"@id":"`AdapterEnumWnfCallback'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":415630,"/size":12,"@id":"`CDXGISwapChain::OnPrintScreen'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":415614,"/size":12,"@id":"`CDXGISwapChain::OnPrintScreen'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":309352,"/size":135,"@id":"std::remove_if<std::_Vector_iterator<std::_Vector_val<std::_Simple_types<CDXGIEnumeratedMode> > >,<lambda_bec204ad8990658612c367a265bb9869> >"}

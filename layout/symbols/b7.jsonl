@@ -1,10 +1,10 @@
 {"/rva":130460,"/size":20,"/vaddr":6442581404,"@id":"??$?0PEAX$$V@?$unique_any_t@V?$unique_storage@U?$handle_null_resource_policy@P6AHPEAX@Z$1?CloseHandle@@YAH0@Z@details@wil@@@details@wil@@@wil@@QEAA@$$QEAPEAX@Z"}
 {"/rva":293848,"/size":641,"/vaddr":6442744792,"@id":"??$GetDisplayModeListImpl@UDXGI_MODE_DESC@@@CDXGIOutput@@QEAAJW4DXGI_FORMAT@@IPEAIPEAUDXGI_MODE_DESC@@_N@Z"}
 {"/rva":151780,"/size":56,"/vaddr":6442602724,"@id":"??0out_of_range@std@@QEAA@PEBD@Z"}
-{"/rva":686120,"/size":0,"/vaddr":6443137064,"@id":"??_C@_0BE@MJPLEBLE@AslEnvExpandStrings@"}
+{"/rva":686016,"/size":0,"/vaddr":6443136960,"@id":"??_C@_0BE@MJPLEBLE@AslEnvExpandStrings@"}
 {"/rva":668648,"/size":0,"/vaddr":6443119592,"@id":"??_C@_0BE@MKGNOLED@ASTC_6X5_UNORM_SRGB@"}
 {"/rva":643736,"/size":0,"/vaddr":6443094680,"@id":"??_C@_0DE@JIGHFANM@QueryDirectXDatabase?5called?5wit@"}
-{"/rva":710064,"/size":0,"/vaddr":6443161008,"@id":"??_C@_0DH@GKPGDJOL@No?5expand?5callback?5method?5set?4?5@"}
+{"/rva":710008,"/size":0,"/vaddr":6443160952,"@id":"??_C@_0DH@GKPGDJOL@No?5expand?5callback?5method?5set?4?5@"}
 {"/rva":170320,"/size":0,"/vaddr":6442621264,"@id":"?AddRef@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WHI@EAAKXZ"}
 {"/rva":102576,"/size":0,"/vaddr":6442553520,"@id":"?FinalRelease@CDXGISwapChain@@QEAAXXZ"}
 {"/rva":131312,"/size":0,"/vaddr":6442582256,"@id":"?GetSharedHandle@?$CDXGIResourceImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput6@@@@UEAAJPEA_K@Z"}
@@ -20,5 +20,5 @@
 {"/rva":162354,"/size":18,"/vaddr":6442613298,"@id":"__imp_load_GetApplicationUserModelId"}
 {"/rva":638576,"/size":0,"/vaddr":6443089520,"@id":"__sz_ext_ms_win_ntuser_windowclass_l1_1_0_dll"}
 {"/procedure_size":12,"/rva":175328,"/size":12,"/vaddr":6442626272,"@id":"`CDXGISwapChain::GetContainingOutputImpl'::`1'::dtor$3"}
-{"/rva":780112,"/size":0,"/vaddr":6443231056,"@id":"ext-ms-onecore-dcomp-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":780048,"/size":0,"/vaddr":6443230992,"@id":"ext-ms-onecore-dcomp-l1-1-0_NULL_THUNK_DATA_DLN"}
 {"/rva":852392,"/size":0,"/vaddr":6443303336,"@id":"ext-ms-win-ntuser-keyboard-l1-1-0_NULL_THUNK_DATA_DLA"}

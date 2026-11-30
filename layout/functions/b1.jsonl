@@ -5,11 +5,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":150964,"/size":28,"@id":"?HasTransparency@@YA_NW4DXGI_ALPHA_MODE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":172368,"/size":16,"@id":"?Release@?$CComObject@VCDXGIAdapter@@@ATL@@WEII@EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":291124,"/size":192,"@id":"?_Reserve@?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@IEAAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":505776,"/size":288,"@id":"AslDoesDirectoryExistNtPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":511120,"/size":220,"@id":"AslStringPatternMatchW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":531640,"/size":40,"@id":"AslpFileGetImageNtHeader$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":505780,"/size":288,"@id":"AslDoesDirectoryExistNtPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":511124,"/size":220,"@id":"AslStringPatternMatchW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":531644,"/size":40,"@id":"AslpFileGetImageNtHeader$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":584888,"/size":60,"@id":"SdbFindNextStringIndexedTag"}
-{"/cfg_edges":[],"/instructions":[],"/rva":395762,"/size":12,"@id":"`<lambda_4f6df00467cbe2667467aaf5acf46b87>::operator()'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":395746,"/size":12,"@id":"`<lambda_4f6df00467cbe2667467aaf5acf46b87>::operator()'::`1'::dtor$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":175396,"/size":12,"@id":"`CDXGIFactory::CreateSwapChainValidate'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":183010,"/size":12,"@id":"`CDXGIOutput::TakeOwnershipImpl'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":180466,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$17"}

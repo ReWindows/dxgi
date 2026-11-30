@@ -5,8 +5,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":29716,"/size":144,"@id":"?RecordFeatureUsage@FeatureStateData@details_abi@wil@@QEAA_NIW4wil_details_ServiceReportingKind@@_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":172336,"/size":16,"@id":"?Release@?$CComObject@VCDXGIAdapter@@@ATL@@W7EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":285740,"/size":388,"@id":"?SetHandleIntegrityLevel@@YAJPEAX0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":523200,"/size":592,"@id":"AslFileMappingCreate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":552340,"/size":1472,"@id":"SdbQueryDataExTagID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":523204,"/size":592,"@id":"AslFileMappingCreate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":552344,"/size":1472,"@id":"SdbQueryDataExTagID"}
 {"/cfg_edges":[],"/instructions":[],"/rva":586748,"/size":276,"@id":"SdbpGetFirstIndexedRecord"}
 {"/cfg_edges":[],"/instructions":[],"/rva":568736,"/size":1084,"@id":"SdbpSearchDB"}
 {"/cfg_edges":[],"/instructions":[],"/rva":154848,"/size":80,"@id":"_FindPESection"}

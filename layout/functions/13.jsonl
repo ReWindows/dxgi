@@ -3,10 +3,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":132288,"/size":32,"@id":"?CheckPresentDurationSupport@CD3D12Device@@UEAAJIIPEAI0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":336112,"/size":596,"@id":"?GetGammaControlCapabilities@CDXGIOutput@@UEAAJPEAUDXGI_GAMMA_CONTROL_CAPABILITIES@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":108752,"/size":155,"@id":"?GetLastPresentCount@CDXGISwapChain@@UEAAJPEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":444016,"/size":80,"@id":"?IsValidWindowMessage@NotificationRecord@NotificationRegistry@@QEBA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":421472,"/size":80,"@id":"?QIXAML@CDXGISwapChain@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":444000,"/size":80,"@id":"?IsValidWindowMessage@NotificationRecord@NotificationRegistry@@QEBA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":421456,"/size":80,"@id":"?QIXAML@CDXGISwapChain@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":172624,"/size":16,"@id":"?Release@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WII@EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":122656,"/size":68,"@id":"?_Tidy@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAX_N_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":541080,"/size":368,"@id":"SdbFindNextLayer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":478435,"/size":37,"@id":"`CD3D12Device::OpenFence'::`1'::catch$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":541084,"/size":368,"@id":"SdbFindNextLayer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":478419,"/size":37,"@id":"`CD3D12Device::OpenFence'::`1'::catch$4"}
 {"/cfg_edges":[],"/instructions":[],"/rva":179970,"/size":12,"@id":"`CDXGIOutput::ReleaseOwnershipImpl'::`1'::dtor$2"}

@@ -4,5 +4,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":108240,"/size":160,"@id":"?IsCurrent@CDXGIFactory@@UEAAHXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":283152,"/size":431,"@id":"?ReleaseFrame@CDXGIOutputDuplication@@UEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":30648,"/size":172,"@id":"?reserve@heap_buffer@details_abi@wil@@QEAA_N_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":546996,"/size":744,"@id":"SdbpGetProcessHistory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":547000,"/size":744,"@id":"SdbpGetProcessHistory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":177024,"/size":19,"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$3"}

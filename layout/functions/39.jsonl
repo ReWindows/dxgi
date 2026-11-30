@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":309496,"/size":93,"@id":"??0?$CComObject@VCDXGIOutputDuplication@@@ATL@@QEAA@PEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":443232,"/size":32,"@id":"?BitsPerPixel@CDXGIFormat@@SAIW4DXGI_FORMAT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":443216,"/size":32,"@id":"?BitsPerPixel@CDXGIFormat@@SAIW4DXGI_FORMAT@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":352756,"/size":76,"@id":"?GetSwapChain@CLazyModule@@QEAAPEAVCDXGISwapChain@@PEAUHWND__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":15360,"/size":48,"@id":"?InitialConfigCallback@@YAJU_WNF_STATE_NAME@@KPEAU_WNF_TYPE_ID@@PEAXPEBXK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":394572,"/size":115,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,Valid<2147942487>,Valid<142213121>,Valid<142213129>,Valid<142213125>,Valid<142213127>,Valid<2289696773>,Valid<2289696810>,Valid<2147942414>,Valid<2289435004>,Valid<2289696772>,Valid<2289696802>,Valid<2289696778>,Valid<142213130>,Valid<142213167>,NoOp,NoOp,NoOp,NoOp>,`CDXGISwapChain::PresentBuffer'::`2'::SAPIETWHelper>::operator long"}
+{"/cfg_edges":[],"/instructions":[],"/rva":394556,"/size":115,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,Valid<2147942487>,Valid<142213121>,Valid<142213129>,Valid<142213125>,Valid<142213127>,Valid<2289696773>,Valid<2289696810>,Valid<2147942414>,Valid<2289435004>,Valid<2289696772>,Valid<2289696802>,Valid<2289696778>,Valid<142213130>,Valid<142213167>,NoOp,NoOp,NoOp,NoOp>,`CDXGISwapChain::PresentBuffer'::`2'::SAPIETWHelper>::operator long"}
 {"/cfg_edges":[],"/instructions":[],"/rva":162372,"/size":18,"@id":"__imp_load_GetCurrentPackageFamilyName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":325513,"/size":27,"@id":"`ATL::CComObject<CDXGIOutputDuplication>::CreateInstance'::`1'::catch$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":294513,"/size":37,"@id":"`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC>'::`1'::catch$4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":412476,"/size":12,"@id":"`CDXGISwapChain::GetMonitorRect'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":412460,"/size":12,"@id":"`CDXGISwapChain::GetMonitorRect'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4912,"/size":12,"@id":"`dynamic initializer for 'DirectXDatabaseHelperTelemetry::m_piiFilter''"}
 {"/cfg_edges":[],"/instructions":[],"/rva":166690,"/size":30,"@id":"powf"}

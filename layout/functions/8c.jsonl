@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":293152,"/size":585,"@id":"??$GetDisplayModeListImpl@UDXGI_MODE_DESC1@@@CDXGIOutput@@QEAAJW4DXGI_FORMAT@@IPEAIPEAUDXGI_MODE_DESC1@@_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":154360,"/size":12,"@id":"??0exception@@QEAA@AEBV0@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":467744,"/size":68,"@id":"??1?$CUseCountedObject@VCD3D12Resource@@@@UEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":467728,"/size":68,"@id":"??1?$CUseCountedObject@VCD3D12Resource@@@@UEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":173248,"/size":16,"@id":"?AddRef@?$CUseCountedObject@VCD3D12Resource@@@@WBI@EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":26024,"/size":125,"@id":"?GetThreadLocalDataCache@details_abi@wil@@YAPEAUThreadLocalData@12@_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":36696,"/size":310,"@id":"?Iterate@RawUsageIndex@details_abi@wil@@QEBA_NV?$function@$$A6A_NPEAX_K01I@Z@wistd@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":495036,"/size":788,"@id":"?PiiFilterpAddProfiles@@YAJPEAU_PII_FILTER@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":495040,"/size":788,"@id":"?PiiFilterpAddProfiles@@YAJPEAU_PII_FILTER@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":171808,"/size":16,"@id":"?QueryInterface@?$CComObject@VCDXGIAdapter@@@ATL@@WEII@EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":25428,"/size":56,"@id":"?RecordUsage@?$UsageIndex@W4wil_details_ServiceReportingKind@@I$0A@@details_abi@wil@@QEAA_NW4wil_details_ServiceReportingKind@@II@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":162197,"/size":139,"@id":"__imp_load_GetCurrentApplicationUserModelId"}

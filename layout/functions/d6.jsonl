@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":101068,"/size":92,"@id":"??1ProxyFlipInfo@CDXGISwapChain@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":53520,"/size":44,"@id":"??2@YAPEAX_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":93592,"/size":152,"@id":"?IsEnabled@?$CTelemetryThrottler@$01@@QEAA_NI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":459912,"/size":668,"@id":"?LogDXGI2FactoryCreateAttempt@CDXGITelemetryHelper@@QEAAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":459896,"/size":668,"@id":"?LogDXGI2FactoryCreateAttempt@CDXGITelemetryHelper@@QEAAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":353808,"/size":224,"@id":"?RecordHRESULTAlwaysLongWideMessage@@YAJJPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":116848,"/size":32,"@id":"?SwapEffectSequential@@YA_NW4DXGI_SWAP_EFFECT@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":159062,"/size":18,"@id":"__imp_load_DefWindowProcA"}

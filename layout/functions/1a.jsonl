@@ -4,9 +4,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":169040,"/size":16,"@id":"?QueryInterface@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@WII@EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":111856,"/size":167,"@id":"?RegisterWNFNotificationStartingFromCurrentState@WNFHelper@@YAJU_WNF_STATE_NAME@@PEAXP6AJ0KPEAU_WNF_TYPE_ID@@1PEBXK@ZPEAJPEAPEAU_WNF_USER_SUBSCRIPTION@@45@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":148800,"/size":245,"@id":"?Release@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":389740,"/size":585,"@id":"?SetPrivateDataHelper@?$CDXGIUseCountedObjectImpl@UILockOwner@@UIDXGIIndirectSwapChain@@@@IEAAJAEBU_GUID@@IPEBXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":389724,"/size":585,"@id":"?SetPrivateDataHelper@?$CDXGIUseCountedObjectImpl@UILockOwner@@UIDXGIIndirectSwapChain@@@@IEAAJAEBU_GUID@@IPEBXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":343348,"/size":88,"@id":"?erase@?$vector@UCDXGIEnumeratedMode@@V?$allocator@UCDXGIEnumeratedMode@@@std@@@std@@QEAA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@UCDXGIEnumeratedMode@@@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@UCDXGIEnumeratedMode@@@std@@@std@@@2@0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":435576,"/size":132,"@id":"McTemplateU0ppD4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":435560,"/size":132,"@id":"McTemplateU0ppD4"}
 {"/cfg_edges":[],"/instructions":[],"/rva":584948,"/size":212,"@id":"SdbGetIndex"}
 {"/cfg_edges":[],"/instructions":[],"/rva":564840,"/size":400,"@id":"SdbpReleaseSearchDBContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":179397,"/size":19,"@id":"`CLazyModule::CLazyModule'::`1'::dtor$4"}

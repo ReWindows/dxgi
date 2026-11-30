@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":21552,"/size":384,"@id":"??0?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@QEAA@PEAXAEBUTConstructorArgs@CDXGISwapChain@@PEAUILockOwner@@AEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":369572,"/size":148,"@id":"??1CDXGIBaseAdapter@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":448448,"/size":64,"@id":"??_E?$CComObject@VCDXGILightweightDevice@@@ATL@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":448432,"/size":64,"@id":"??_E?$CComObject@VCDXGILightweightDevice@@@ATL@@UEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":6608,"/size":224,"@id":"?AcquireBuffer@CDXGISwapChain@@UEAAJPEAUIDXGIResource@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":268192,"/size":68,"@id":"?FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":135344,"/size":24,"@id":"?QueryInterface@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":32096,"/size":80,"@id":"?RtlDllShutdownInProgress@details@wil@@YAEXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":445936,"/size":144,"@id":"?UnregisterHardwareContentProtectionTeardownStatus@CDXGIAdapter@@UEAAXK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":530504,"/size":408,"@id":"AslpFileGetHeaderAttributesNE"}
+{"/cfg_edges":[],"/instructions":[],"/rva":445920,"/size":144,"@id":"?UnregisterHardwareContentProtectionTeardownStatus@CDXGIAdapter@@UEAAXK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":530508,"/size":408,"@id":"AslpFileGetHeaderAttributesNE"}
 {"/cfg_edges":[],"/instructions":[],"/rva":334716,"/size":12,"@id":"`CDXGIOutput::GetDisplaySurfaceDataForDIB'::`1'::dtor$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":354333,"/size":12,"@id":"`CLazyModule::DCompositionInfo::RemoveAllComposition'::`1'::dtor$0"}

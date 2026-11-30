@@ -6,11 +6,11 @@
 {"/rva":679824,"/size":0,"/vaddr":6443130768,"@id":"??_C@_0BB@NKHAGAAA@?4?4?4_FLIP_DISCARD@"}
 {"/rva":669088,"/size":0,"/vaddr":6443120032,"@id":"??_C@_0BD@HBCICEFI@ASTC_10X6_TYPELESS@"}
 {"/rva":679888,"/size":0,"/vaddr":6443130832,"@id":"??_C@_0BJ@FMGLLDGM@DXGIWatchdogThreadWindow@"}
-{"/rva":708800,"/size":0,"/vaddr":6443159744,"@id":"??_C@_0BN@IHIKDBOD@SdbFindFirstStringIndexedTag@"}
-{"/rva":707032,"/size":0,"/vaddr":6443157976,"@id":"??_C@_0CI@LNODDOGE@Invalid?5sdb?5lookup?5total?5buffer@"}
+{"/rva":708856,"/size":0,"/vaddr":6443159800,"@id":"??_C@_0BN@IHIKDBOD@SdbFindFirstStringIndexedTag@"}
+{"/rva":706936,"/size":0,"/vaddr":6443157880,"@id":"??_C@_0CI@LNODDOGE@Invalid?5sdb?5lookup?5total?5buffer@"}
 {"/rva":633312,"/size":0,"/vaddr":6443084256,"@id":"??_C@_1DE@BFEIANFH@?$AAD?$AAi?$AAr?$AAe?$AAc?$AAt?$AAX?$AAU?$AAs?$AAe?$AAr?$AAG?$AAl?$AAo?$AAb@"}
 {"/rva":331168,"/size":32,"/vaddr":6442782112,"@id":"?GetDisplaySurfaceData1@CDXGIOutput@@UEAAJPEAUIDXGIResource@@@Z"}
-{"/rva":412704,"/size":32,"/vaddr":6442863648,"@id":"?GetParent@CDXGISwapChain@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":412688,"/size":32,"/vaddr":6442863632,"@id":"?GetParent@CDXGISwapChain@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":172016,"/size":16,"/vaddr":6442622960,"@id":"?QueryInterface@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":360440,"/size":181,"/vaddr":6442811384,"@id":"?_Reallocate@?$vector@_KV?$allocator@_K@std@@@std@@IEAAX_K@Z"}
 {"/rva":801928,"/size":0,"/vaddr":6443252872,"@id":"__hmod__ext_ms_win_ntuser_misc_l1_2_0_dll"}
@@ -20,4 +20,4 @@
 {"/rva":852968,"/size":0,"/vaddr":6443303912,"@id":"__imp_ReleaseDC"}
 {"/rva":802096,"/size":0,"/vaddr":6443253040,"@id":"__native_startup_state"}
 {"/rva":623416,"/size":0,"/vaddr":6443074360,"@id":"__xi_z"}
-{"/procedure_size":12,"/rva":474634,"/size":12,"/vaddr":6442925578,"@id":"`CD3D12Device::EnsureCommandList'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":474618,"/size":12,"/vaddr":6442925562,"@id":"`CD3D12Device::EnsureCommandList'::`1'::dtor$0"}

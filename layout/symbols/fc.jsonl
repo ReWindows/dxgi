@@ -1,24 +1,24 @@
-{"/rva":466176,"/size":168,"/vaddr":6442917120,"@id":"??0?$CUseCountedObject@VCD3D12Resource@@@@QEAA@PEAXAEBUTConstructorArgs@CD3D12Resource@@PEAUILockOwner@@AEBU_GUID@@PEAPEAX@Z"}
+{"/rva":466160,"/size":168,"/vaddr":6442917104,"@id":"??0?$CUseCountedObject@VCD3D12Resource@@@@QEAA@PEAXAEBUTConstructorArgs@CD3D12Resource@@PEAUILockOwner@@AEBU_GUID@@PEAPEAX@Z"}
 {"/rva":276288,"/size":0,"/vaddr":6442727232,"@id":"??1?$CComPtr@UID3D11Texture2D@@@ATL@@QEAA@XZ"}
 {"/rva":313692,"/size":104,"/vaddr":6442764636,"@id":"??1CETWEvent_IDXGIOutput_TakeOwnership@@QEAA@XZ"}
 {"/rva":603704,"/size":0,"/vaddr":6443054648,"@id":"??_7CDXGISwapChainApplicationClass@@6BIDXGISwapChainDWM1@@@"}
 {"/rva":628552,"/size":0,"/vaddr":6443079496,"@id":"??_C@_06FNAJFFKA@Hybrid@"}
-{"/rva":693816,"/size":0,"/vaddr":6443144760,"@id":"??_C@_0BG@NGDGBFBB@Version?5block?5invalid@"}
+{"/rva":693720,"/size":0,"/vaddr":6443144664,"@id":"??_C@_0BG@NGDGBFBB@Version?5block?5invalid@"}
 {"/rva":635424,"/size":0,"/vaddr":6443086368,"@id":"??_C@_0BH@CAKOHOMI@argument?5list?5too?5long@"}
 {"/rva":631632,"/size":0,"/vaddr":6443082576,"@id":"??_C@_0BK@OGDEJGGH@D3DKMTSetStablePowerState@"}
 {"/rva":633664,"/size":0,"/vaddr":6443084608,"@id":"??_C@_1DE@NHMBIJHP@?$AAD?$AAX?$AAG?$AA?3?$AAP?$AAC?$AAI?$AA_?$AAV?$AAE?$AAN?$AA_?$AA?$CF?$AA0?$AA4@"}
 {"/rva":349160,"/size":80,"/vaddr":6442800104,"@id":"?CanCastTo@FtmBase@WRL@Microsoft@@IEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":131312,"/size":0,"/vaddr":6442582256,"@id":"?Map@CD3D12Resource@@UEAAJPEAUDXGI_MAPPED_RECT@@I@Z"}
-{"/rva":433840,"/size":36,"/vaddr":6442884784,"@id":"?UCQueryInterface@CPublicUseCountWatcher@@UEAAJKAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":434892,"/size":76,"/vaddr":6442885836,"@id":"?UpdateMaxMinRect@FullscreenPresentInfo@@QEAAX_NAEAUtagRECT@@AEBU2@@Z"}
+{"/rva":433824,"/size":36,"/vaddr":6442884768,"@id":"?UCQueryInterface@CPublicUseCountWatcher@@UEAAJKAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":434876,"/size":76,"/vaddr":6442885820,"@id":"?UpdateMaxMinRect@FullscreenPresentInfo@@QEAAX_NAEAUtagRECT@@AEBU2@@Z"}
 {"/rva":617488,"/size":0,"/vaddr":6443068432,"@id":"?_entries@?1??_GetEntries@CDXGILightweightDevice@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B"}
 {"/procedure_size":43,"/rva":21184,"/size":43,"/vaddr":6442472128,"@id":"CMTUseCountedObject<CDXGISwapChainApplicationClass>::`scalar deleting destructor'"}
-{"/rva":778840,"/size":0,"/vaddr":6443229784,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntuser_uicontext_ext_l1_1_0_dll"}
+{"/rva":778776,"/size":0,"/vaddr":6443229720,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntuser_uicontext_ext_l1_1_0_dll"}
 {"/rva":852864,"/size":0,"/vaddr":6443303808,"@id":"__imp_GetDeviceCaps"}
-{"/rva":711992,"/size":0,"/vaddr":6443162936,"@id":"__real@3d000000"}
+{"/rva":711928,"/size":0,"/vaddr":6443162872,"@id":"__real@3d000000"}
 {"/rva":160008,"/size":0,"/vaddr":6442610952,"@id":"__tailMerge_ext_ms_win_ntuser_private_l1_1_1_dll"}
-{"/procedure_size":12,"/rva":445130,"/size":12,"/vaddr":6442896074,"@id":"`CDXGIAdapter::RegisterVideoMemoryBudgetChangeNotificationEvent'::`1'::dtor$0"}
-{"/procedure_size":50,"/rva":449270,"/size":50,"/vaddr":6442900214,"@id":"`CDXGIIndirectSwapChain::AddBuffer'::`1'::catch$5"}
-{"/procedure_size":12,"/rva":466134,"/size":12,"/vaddr":6442917078,"@id":"`CUseCountedObject<CD3D12Fence>::CUseCountedObject<CD3D12Fence>'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":445114,"/size":12,"/vaddr":6442896058,"@id":"`CDXGIAdapter::RegisterVideoMemoryBudgetChangeNotificationEvent'::`1'::dtor$0"}
+{"/procedure_size":50,"/rva":449254,"/size":50,"/vaddr":6442900198,"@id":"`CDXGIIndirectSwapChain::AddBuffer'::`1'::catch$5"}
+{"/procedure_size":12,"/rva":466118,"/size":12,"/vaddr":6442917062,"@id":"`CUseCountedObject<CD3D12Fence>::CUseCountedObject<CD3D12Fence>'::`1'::dtor$0"}
 {"/procedure_size":15,"/rva":184704,"/size":15,"/vaddr":6442635648,"@id":"`dynamic atexit destructor for 'std::_Error_objects<int>::_System_object''"}
 {"/procedure_size":119,"/rva":32272,"/size":119,"/vaddr":6442483216,"@id":"wil::Feature<__WilFeatureTraits_Feature_DXGI_eFSE_Enablement_Policy>::GetCurrentFeatureEnabledState"}

@@ -5,11 +5,11 @@
 {"/rva":617256,"/size":0,"/vaddr":6443068200,"@id":"??_7?$CComObject@VCDXGILightweightDevice@@@ATL@@6BCDestructionNotifier@@@"}
 {"/rva":632600,"/size":0,"/vaddr":6443083544,"@id":"??_C@_0BH@GFAEMOML@D3DKMTSetStereoEnabled@"}
 {"/rva":679720,"/size":0,"/vaddr":6443130664,"@id":"??_C@_0N@MCPMONHO@?4?4?4_CENTERED@"}
-{"/rva":469024,"/size":0,"/vaddr":6442919968,"@id":"??_E?$CUseCountedObject@VCD3D12Fence@@@@UEAAPEAXI@Z"}
+{"/rva":469008,"/size":0,"/vaddr":6442919952,"@id":"??_E?$CUseCountedObject@VCD3D12Fence@@@@UEAAPEAXI@Z"}
 {"/rva":124592,"/size":0,"/vaddr":6442575536,"@id":"?EnumAdapters@CDXGIFactory@@UEAAJIPEAPEAUIDXGIAdapter@@@Z"}
 {"/rva":26572,"/size":84,"/vaddr":6442477516,"@id":"?OnTimer@EnabledStateManager@details@wil@@QEAAXXZ"}
 {"/rva":73276,"/size":80,"/vaddr":6442524220,"@id":"?PerfClass@SAdapterDesc@@QEBA?AW4ADAPTER_PERFORMANCE_CLASS@@XZ"}
-{"/rva":439008,"/size":32,"/vaddr":6442889952,"@id":"?QueryInterface@?$TComObject@VCD3D12Device@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":438992,"/size":32,"/vaddr":6442889936,"@id":"?QueryInterface@?$TComObject@VCD3D12Device@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":611144,"/size":0,"/vaddr":6443062088,"@id":"?_entries@?1??_GetEntries@?$CDXGIUseCountedDeviceSubObjectImpl@UIDXGIIndirectSwapChain@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B"}
 {"/rva":683344,"/size":0,"/vaddr":6443134288,"@id":"AE_PCA_DX_SHIM_APPLIED_HIGHDPIAWARE_EVENT"}
 {"/procedure_size":232,"/rva":150176,"/size":232,"/vaddr":6442601120,"@id":"AdapterEnumModuleData::Init"}
@@ -18,6 +18,6 @@
 {"/procedure_size":58,"/rva":287032,"/size":58,"/vaddr":6442737976,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,`CDXGISwapChain::SetMaximumFrameLatency'::`2'::SAPIETWHelper>::operator="}
 {"/procedure_size":25,"/rva":7692,"/size":25,"/vaddr":6442458636,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,`CDXGISwapChain::SetSourceSize'::`2'::SAPIETWHelper>::operator long"}
 {"/rva":629792,"/size":0,"/vaddr":6443080736,"@id":"_GUID_7b7166ec_21c7_44ae_b21a_c9ae321ae369"}
-{"/rva":785884,"/size":0,"/vaddr":6443236828,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-delayload-l1-1-0"}
+{"/rva":785820,"/size":0,"/vaddr":6443236764,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-delayload-l1-1-0"}
 {"/rva":621104,"/size":0,"/vaddr":6443072048,"@id":"__imp_GetModuleHandleExW"}
 {"/rva":622984,"/size":0,"/vaddr":6443073928,"@id":"__imp_NtQueryInformationProcess"}

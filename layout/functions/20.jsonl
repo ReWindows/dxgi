@@ -3,10 +3,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":311964,"/size":341,"@id":"??0CSourceBitsDIBSection@@QEAA@AEBUDXGI_SURFACE_DESC@@PEAPEAUHDC__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":347216,"/size":64,"@id":"??0DCompositionSprite@CLazyModule@@QEAA@$$QEAU01@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":149656,"/size":46,"@id":"??1CETWEvent_IDXGISwapChain_GetContainingOutput@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":415440,"/size":190,"@id":"?OnPrintScreen@CDXGISwapChain@@QEAAH_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":415424,"/size":190,"@id":"?OnPrintScreen@CDXGISwapChain@@QEAAH_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":172288,"/size":16,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WJI@EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":146984,"/size":181,"@id":"?_Reserve@?$vector@UDISPLAYCONFIG_PATH_INFO@@V?$allocator@UDISPLAYCONFIG_PATH_INFO@@@std@@@std@@IEAAX_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":273296,"/size":80,"@id":"?default_error_condition@_System_error_category@std@@UEBA?AVerror_condition@2@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":522688,"/size":184,"@id":"RtlUnicodeStringCopy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":522692,"/size":184,"@id":"RtlUnicodeStringCopy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":572414,"/size":22,"@id":"SdbReleaseDatabase$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":464962,"/size":12,"@id":"`SAdapterDesc::GetAdapterIndexByGpuPreference'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":464946,"/size":12,"@id":"`SAdapterDesc::GetAdapterIndexByGpuPreference'::`1'::dtor$0"}

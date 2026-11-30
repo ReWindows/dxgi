@@ -3,10 +3,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":67984,"/size":948,"@id":"?EnumAdapterImpl@CDXGIFactory@@QEAAJIPEAPEAUIDXGIAdapter1@@_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":288432,"/size":160,"@id":"?RegisterDestructionCallback@CDestructionNotifier@@UEAAJP6AXPEAX@Z0PEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":120016,"/size":24,"@id":"?ReleaseLock@CLockedFactoryChild@@UEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":523152,"/size":48,"@id":"AslLogCallPrintf"}
-{"/cfg_edges":[],"/instructions":[],"/rva":490012,"/size":184,"@id":"QueryIsAppRequestingHighPerfGpuByExport"}
-{"/cfg_edges":[],"/instructions":[],"/rva":526084,"/size":468,"@id":"RtlFileMapMapView"}
-{"/cfg_edges":[],"/instructions":[],"/rva":543004,"/size":152,"@id":"SdbLayerGetExtraFlags"}
+{"/cfg_edges":[],"/instructions":[],"/rva":523156,"/size":48,"@id":"AslLogCallPrintf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":490016,"/size":184,"@id":"QueryIsAppRequestingHighPerfGpuByExport"}
+{"/cfg_edges":[],"/instructions":[],"/rva":526088,"/size":468,"@id":"RtlFileMapMapView"}
+{"/cfg_edges":[],"/instructions":[],"/rva":543008,"/size":152,"@id":"SdbLayerGetExtraFlags"}
 {"/cfg_edges":[],"/instructions":[],"/rva":581248,"/size":112,"@id":"SdbpFindSDBLookupEntry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":450484,"/size":27,"@id":"`ATL::CComObject<CDXGILightweightDevice>::CreateInstance'::`1'::catch$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":450468,"/size":27,"@id":"`ATL::CComObject<CDXGILightweightDevice>::CreateInstance'::`1'::catch$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":178898,"/size":12,"@id":"`CDXGIFactory::FinalRelease'::`1'::dtor$0"}

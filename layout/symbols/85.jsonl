@@ -1,9 +1,9 @@
 {"/rva":295704,"/size":148,"/vaddr":6442746648,"@id":"??$StretchScanline@$09$0FF@@@YAXPEAEII0II@Z"}
 {"/rva":617936,"/size":0,"/vaddr":6443068880,"@id":"??_7?$CUseCountedObject@VCD3D12Resource@@@@6BIDXGIResource1@@@"}
-{"/rva":703184,"/size":0,"/vaddr":6443154128,"@id":"??_C@_0CM@KNENAJOM@Failed?5to?5find?5Attribute?5to?5use@"}
-{"/rva":709088,"/size":0,"/vaddr":6443160032,"@id":"??_C@_0CP@NDDLDDHN@Failed?5to?5get?5an?5index?5for?5tag?5@"}
+{"/rva":703104,"/size":0,"/vaddr":6443154048,"@id":"??_C@_0CM@KNENAJOM@Failed?5to?5find?5Attribute?5to?5use@"}
+{"/rva":709144,"/size":0,"/vaddr":6443160088,"@id":"??_C@_0CP@NDDLDDHN@Failed?5to?5get?5an?5index?5for?5tag?5@"}
 {"/rva":168976,"/size":0,"/vaddr":6442619920,"@id":"?AddRef@?$CComObject@VCDXGIAdapter@@@ATL@@W7EAAKXZ"}
-{"/rva":440528,"/size":144,"/vaddr":6442891472,"@id":"?GetFrontBufferRenderingCapability@CDXGISwapChain@@UEAA?AW4DXGI_FRONT_BUFFER_RENDERING_CAPABILITY@@XZ"}
+{"/rva":440512,"/size":144,"/vaddr":6442891456,"@id":"?GetFrontBufferRenderingCapability@CDXGISwapChain@@UEAA?AW4DXGI_FRONT_BUFFER_RENDERING_CAPABILITY@@XZ"}
 {"/rva":8432,"/size":0,"/vaddr":6442459376,"@id":"?Init@StereoModuleData@@QEAAXPEA_N0@Z"}
 {"/rva":7724,"/size":276,"/vaddr":6442458668,"@id":"?LogSetMaximumFrameLatency@CDXGITelemetryHelper@@QEAAXAEBU_LUID@@II@Z"}
 {"/rva":270124,"/size":68,"/vaddr":6442721068,"@id":"?ReportFailure_Hr@details@wil@@YAXPEAXIPEBD110W4FailureType@2@J@Z"}
@@ -11,7 +11,7 @@
 {"/rva":23208,"/size":92,"/vaddr":6442474152,"@id":"?reset@?$unique_storage@U?$resource_policy@PEAU_TP_TIMER@@P6AXPEAU1@@Z$1?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAAXPEAU_TP_TIMER@@@Z"}
 {"/rva":675544,"/size":0,"/vaddr":6443126488,"@id":"EventPresentStop"}
 {"/rva":677200,"/size":0,"/vaddr":6443128144,"@id":"IDXGISwapChain_GetFullscreenState_Start"}
-{"/rva":550448,"/size":116,"/vaddr":6443001392,"@id":"SdbpGetCurrentOSKind"}
+{"/rva":550452,"/size":116,"/vaddr":6443001396,"@id":"SdbpGetCurrentOSKind"}
 {"/rva":633128,"/size":0,"/vaddr":6443084072,"@id":"_GUID_79cf2233_7536_4948_9d36_1e4692dc5760"}
 {"/rva":621936,"/size":0,"/vaddr":6443072880,"@id":"__imp_D3DKMTQueryVidPnExclusiveOwnership"}
 {"/rva":622792,"/size":0,"/vaddr":6443073736,"@id":"__imp_RtlUnicodeStringToInteger"}

@@ -6,6 +6,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":360016,"/size":88,"@id":"?_Hashval@?$_Hash@V?$_Umap_traits@PEAUHWND__@@UDCompositionInfo@CLazyModule@@V?$_Uhash_compare@PEAUHWND__@@U?$hash@PEAUHWND__@@@std@@U?$equal_to@PEAUHWND__@@@3@@std@@V?$allocator@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@@5@$0A@@std@@@std@@IEBA_KAEBQEAUHWND__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":273840,"/size":64,"@id":"?message@_Iostream_error_category@std@@UEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@2@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":151444,"/size":88,"@id":"?reset@?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@QEAAXPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":529748,"/size":373,"@id":"AslpFileGetExeWrapper"}
-{"/cfg_edges":[],"/instructions":[],"/rva":489120,"/size":256,"@id":"QueryDirectXDatabase"}
+{"/cfg_edges":[],"/instructions":[],"/rva":529752,"/size":373,"@id":"AslpFileGetExeWrapper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":489124,"/size":256,"@id":"QueryDirectXDatabase"}
 {"/cfg_edges":[],"/instructions":[],"/rva":175328,"/size":12,"@id":"`CDXGIFactory::CreateSwapChainValidate'::`1'::dtor$2"}

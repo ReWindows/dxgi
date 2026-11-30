@@ -1,12 +1,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":367844,"/size":72,"@id":"??$rotate@PEAW4DXGI_GPU_PREFERENCE@@@std@@YAPEAW4DXGI_GPU_PREFERENCE@@PEAW41@00@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":466388,"/size":684,"@id":"??0CD3D12Device@@QEAA@AEBUTConstructorArgs@0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":466372,"/size":684,"@id":"??0CD3D12Device@@QEAA@AEBUTConstructorArgs@0@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":170256,"/size":16,"@id":"?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WNA@EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":141628,"/size":128,"@id":"?ApplyHighDPIAwareShim@@YA_NPEAUHMONITOR__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":16384,"/size":140,"@id":"?CheckDirectFlipSupport@CDXGISwapChain@@UEAAJIPEAUIDXGIResource@@PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":349792,"/size":48,"@id":"?D3DKMTGetCachedHybridQueryValue@CDXGKernelEnumeration@@UEAAJPEAU_D3DKMT_HYBRID_LIST@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":28988,"/size":196,"@id":"?QueueBackgroundUsageReporting@EnabledStateManager@details@wil@@QEAAXIAEATwil_details_FeaturePropertyCache@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":389204,"/size":96,"@id":"?ReportUsageToService@?$Feature@U__WilFeatureTraits_Feature_DXGI_2DListQueries@@@wil@@CAX_NW4ReportingKind@2@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":492248,"/size":296,"@id":"?SearchStringForValueName@@YAHPEBG0PEA_KPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":389188,"/size":96,"@id":"?ReportUsageToService@?$Feature@U__WilFeatureTraits_Feature_DXGI_2DListQueries@@@wil@@CAX_NW4ReportingKind@2@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":492252,"/size":296,"@id":"?SearchStringForValueName@@YAHPEBG0PEA_KPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":355952,"/size":64,"@id":"?SetAppCompatStringPointer@@YAX_KPEBD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":573464,"/size":204,"@id":"SdbFindFirstNamedTag"}
 {"/cfg_edges":[],"/instructions":[],"/rva":184800,"/size":5,"@id":"wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''"}

@@ -2,9 +2,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":369720,"/size":64,"@id":"??1CDXGISurfaceDIBSection@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":132448,"/size":43,"@id":"??_E?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@UEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":111188,"/size":251,"@id":"?InsertNotificationRecord@NotificationRegistry@@AEAAJPEAUNotificationRecord@1@_NAEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":421552,"/size":28,"@id":"?QueryInterface@CPublicUseCountWatcher@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":532060,"/size":292,"@id":"AslpFileGetPeExportNameExeWrapper"}
-{"/cfg_edges":[],"/instructions":[],"/rva":552164,"/size":176,"@id":"SdbQueryDataEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":421536,"/size":28,"@id":"?QueryInterface@CPublicUseCountWatcher@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":532064,"/size":292,"@id":"AslpFileGetPeExportNameExeWrapper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":552168,"/size":176,"@id":"SdbQueryDataEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":159116,"/size":18,"@id":"__imp_load_SetWindowDisplayAffinity"}
 {"/cfg_edges":[],"/instructions":[],"/rva":178816,"/size":12,"@id":"`ATL::CComObject<CDXGIAdapter>::CreateInstance'::`1'::dtor$4"}
 {"/cfg_edges":[],"/instructions":[],"/rva":175661,"/size":12,"@id":"`CDXGIFactory::CreateSwapChainImpl'::`1'::dtor$3"}

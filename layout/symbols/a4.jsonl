@@ -3,7 +3,7 @@
 {"/rva":666096,"/size":0,"/vaddr":6443117040,"@id":"??_C@_0BG@CMFJKBCJ@R32G32B32A32_TYPELESS@"}
 {"/rva":630536,"/size":0,"/vaddr":6443081480,"@id":"??_C@_0BO@KEICCEKA@D3DKMTConfigureSharedResource@"}
 {"/rva":684672,"/size":0,"/vaddr":6443135616,"@id":"??_C@_0CE@JDECMALI@D3DKMTCacheHybridQueryValue?5fai@"}
-{"/rva":693760,"/size":0,"/vaddr":6443144704,"@id":"??_C@_0DC@KHINOBN@Exception?5retrieving?5version?5bl@"}
+{"/rva":693808,"/size":0,"/vaddr":6443144752,"@id":"??_C@_0DC@KHINOBN@Exception?5retrieving?5version?5bl@"}
 {"/rva":668632,"/size":0,"/vaddr":6443119576,"@id":"??_C@_0P@IDABIKAJ@ASTC_6X5_UNORM@"}
 {"/rva":639824,"/size":0,"/vaddr":6443090768,"@id":"??_C@_1DC@MFHOKFOG@?$AA?$CF?$AAh?$AAs?$AA?$CI?$AA?$CF?$AAd?$AA?$CJ?$AA?5?$AAt?$AAi?$AAd?$AA?$CI?$AA?$CF?$AAx?$AA?$CJ@"}
 {"/rva":637392,"/size":0,"/vaddr":6443088336,"@id":"??_C@_1EA@GKKENJKN@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAg?$AAd?$AAi?$AA?9@"}
@@ -17,13 +17,13 @@
 {"/rva":801960,"/size":0,"/vaddr":6443252904,"@id":"__hmod__ext_ms_win_rtcore_ntuser_dpi_l1_1_0_dll"}
 {"/rva":621608,"/size":0,"/vaddr":6443072552,"@id":"__imp_AcquireSRWLockShared"}
 {"/rva":623112,"/size":0,"/vaddr":6443074056,"@id":"__imp_RtlIsCriticalSectionLockedByThread"}
-{"/procedure_size":12,"/rva":477530,"/size":12,"/vaddr":6442928474,"@id":"`CD3D12Device::InitCommandList'::`1'::dtor$1"}
-{"/procedure_size":27,"/rva":445142,"/size":27,"/vaddr":6442896086,"@id":"`CDXGIAdapter::RegisterVideoMemoryBudgetChangeNotificationEvent'::`1'::catch$4"}
-{"/procedure_size":12,"/rva":402554,"/size":12,"/vaddr":6442853498,"@id":"`CDXGISwapChain::CreateHybridFSSurfaces'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":477514,"/size":12,"/vaddr":6442928458,"@id":"`CD3D12Device::InitCommandList'::`1'::dtor$1"}
+{"/procedure_size":27,"/rva":445126,"/size":27,"/vaddr":6442896070,"@id":"`CDXGIAdapter::RegisterVideoMemoryBudgetChangeNotificationEvent'::`1'::catch$4"}
+{"/procedure_size":12,"/rva":402538,"/size":12,"/vaddr":6442853482,"@id":"`CDXGISwapChain::CreateHybridFSSurfaces'::`1'::dtor$1"}
 {"/procedure_size":12,"/rva":349630,"/size":12,"/vaddr":6442800574,"@id":"`CLazyModule::DCompositionInfo::ConfigureRelativeSize'::`1'::dtor$0"}
 {"/procedure_size":12,"/rva":355497,"/size":12,"/vaddr":6442806441,"@id":"`CModule::SDKLoadLibraryW'::`1'::dtor$0"}
 {"/procedure_size":12,"/rva":382442,"/size":12,"/vaddr":6442833386,"@id":"`FullscreenWatchdogThreadWorker'::`1'::dtor$3"}
 {"/procedure_size":12,"/rva":338957,"/size":12,"/vaddr":6442789901,"@id":"`IsCompatibleWithDevice'::`1'::dtor$1"}
 {"/procedure_size":12,"/rva":4128,"/size":12,"/vaddr":6442455072,"@id":"`dynamic initializer for 'std::_Error_objects<int>::_System_object''"}
 {"/procedure_size":226,"/rva":151048,"/size":226,"/vaddr":6442601992,"@id":"wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData>::MakeAndInitialize"}
-{"/rva":784184,"/size":0,"/vaddr":6443235128,"@id":"api-ms-win-rtcore-ntuser-private-l1-1-7_NULL_THUNK_DATA_DLB"}
+{"/rva":784120,"/size":0,"/vaddr":6443235064,"@id":"api-ms-win-rtcore-ntuser-private-l1-1-7_NULL_THUNK_DATA_DLB"}

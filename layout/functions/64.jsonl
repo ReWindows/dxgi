@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":67080,"/size":52,"@id":"??$_Uninit_move@PEAU?$pair@PEBUSAdapterDesc@@I@std@@PEAU12@V?$allocator@U?$pair@PEBUSAdapterDesc@@I@std@@@2@U12@@std@@YAPEAU?$pair@PEBUSAdapterDesc@@I@0@PEAU10@00AEAU?$_Wrap_alloc@V?$allocator@U?$pair@PEBUSAdapterDesc@@I@std@@@std@@@0@0U_Nonscalar_ptr_iterator_tag@0@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":375760,"/size":160,"@id":"?CreateSwapChainDWMFromHandle@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC1@@PEAUDXGI_SWAP_CHAIN_FULLSCREEN_DESC@@PEAXPEAPEAUIDXGISwapChainDWM@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":133584,"/size":48,"@id":"?DXGI_SDK_MSG_SWAPCHAIN@@YAXPEAUIDXGIDebugProducer@@W4DXGI_Message_Id@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":410800,"/size":48,"@id":"?GetCurrentProxySurface@CDXGISwapChain@@IEAAPEAUIDXGIResource@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":410784,"/size":48,"@id":"?GetCurrentProxySurface@CDXGISwapChain@@IEAAPEAUIDXGIResource@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":288112,"/size":48,"@id":"?IsLda@CDXGIBaseAdapter@@UEAA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":129416,"/size":252,"@id":"?LogDeviceRemovalSupportStatus@CDXGITelemetryHelper@@QEAAX_NJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":131088,"/size":32,"@id":"?RecordFailFast@details@wil@@YAHJ@Z"}
@@ -13,4 +13,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":176416,"/size":27,"@id":"`CDXGIFactory::FinalConstruct'::`1'::catch$6"}
 {"/cfg_edges":[],"/instructions":[],"/rva":175505,"/size":37,"@id":"`CDXGIOutput::CheckOverlayColorSpaceSupport'::`1'::catch$4"}
 {"/cfg_edges":[],"/instructions":[],"/rva":169538,"/size":51,"@id":"`FindGameConfigFromStoreAndFeatures'::`1'::catch$4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":458198,"/size":32,"@id":"`std::vector<ATL::CComPtr<IDXGIResource>,std::allocator<ATL::CComPtr<IDXGIResource> > >::resize'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":458182,"/size":32,"@id":"`std::vector<ATL::CComPtr<IDXGIResource>,std::allocator<ATL::CComPtr<IDXGIResource> > >::resize'::`1'::catch$0"}

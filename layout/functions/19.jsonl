@@ -4,4 +4,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":169296,"/size":16,"@id":"?Release@?$CComObject@VCDXGIOutputDuplication@@@ATL@@W7EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":288716,"/size":92,"@id":"?Retrieve@CPrivateData@@QEBAXPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":583912,"/size":104,"@id":"SdbpRemoveSDBLookupEntry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":439586,"/size":32,"@id":"`std::vector<unsigned __int64,std::allocator<unsigned __int64> >::resize'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":439570,"/size":32,"@id":"`std::vector<unsigned __int64,std::allocator<unsigned __int64> >::resize'::`1'::catch$0"}

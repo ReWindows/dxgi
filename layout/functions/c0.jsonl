@@ -8,6 +8,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":30820,"/size":193,"@id":"?wil_QueryFeatureState@@YAHPEAUwil_FeatureState@@IHW4wil_FeatureStore@@PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":362752,"/size":256,"@id":"?wil_details_SetPropertyCacheUsageCallback@@YAHPEATwil_details_FeaturePropertyCache@@PEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":154821,"/size":27,"@id":"_amsg_exit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":427830,"/size":12,"@id":"`CDXGISwapChain::ScenarioResizeTarget'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":427814,"/size":12,"@id":"`CDXGISwapChain::ScenarioResizeTarget'::`1'::dtor$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":181367,"/size":32,"@id":"`std::_List_buy<NotificationRegistry::NotificationRecord,std::allocator<NotificationRegistry::NotificationRecord> >::_Buynode<NotificationRegistry::NotificationRecord>'::`1'::catch$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":177241,"/size":12,"@id":"`std::_Sort<SAdapterDesc *,__int64>'::`1'::dtor$0"}

@@ -7,10 +7,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":108400,"/size":333,"@id":"?AtlInternalQueryInterface@ATL@@YAJPEAXPEBU_ATL_INTMAP_ENTRY@1@AEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":163380,"/size":156,"@id":"?GetCurrentFeatureEnabledState@?$Feature@U__WilFeatureTraits_Feature_DXGI_DxDb_Reparenting_Custom@@@wil@@CA?AW4wil_details_CachedFeatureEnabledState@@_NPEAW4wil_details_CachedHasNotificationState@@PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":172048,"/size":16,"@id":"?QueryInterface@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WIA@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":424096,"/size":912,"@id":"?ResizeBuffers1@CDXGISwapChain@@UEAAJIIIW4DXGI_FORMAT@@IPEBIPEBQEAUIUnknown@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":424080,"/size":912,"@id":"?ResizeBuffers1@CDXGISwapChain@@UEAAJIIIW4DXGI_FORMAT@@IPEBIPEBQEAUIUnknown@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":355600,"/size":352,"@id":"?SearchStringForValueName@@YAHAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@PEBDPEA_KPEAD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":132048,"/size":16,"@id":"?_GetEntries@?$CDXGIUseCountedObjectImpl@UILockOwner@@UIDXGIIndirectSwapChain@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":362104,"/size":124,"@id":"?push_back@?$vector@PEAVCDXGISwapChain@@V?$allocator@PEAVCDXGISwapChain@@@std@@@std@@QEAAXAEBQEAVCDXGISwapChain@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":161552,"/size":84,"@id":"IsXboxGetMultiplaneOverlayPriorityPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":427878,"/size":57,"@id":"`CDXGISwapChain::ScenarioResizeTarget'::`1'::catch$18"}
+{"/cfg_edges":[],"/instructions":[],"/rva":427862,"/size":57,"@id":"`CDXGISwapChain::ScenarioResizeTarget'::`1'::catch$18"}
 {"/cfg_edges":[],"/instructions":[],"/rva":359747,"/size":12,"@id":"`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$9"}

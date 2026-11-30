@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":76896,"/size":465,"@id":"?CheckInterfaceSupport@CDXGIAdapter@@UEAAJAEBU_GUID@@PEAT_LARGE_INTEGER@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":269176,"/size":44,"@id":"?InternalRelease@?$ComPtr@UIActivationFactory@@@WRL@Microsoft@@IEAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":122416,"/size":32,"@id":"?RecordReturn@details@wil@@YAHJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":526552,"/size":976,"@id":"AslFileAllocAndGetAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":526556,"/size":976,"@id":"AslFileAllocAndGetAttributes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":582272,"/size":320,"@id":"SdbpGetPathAppraiser"}
 {"/cfg_edges":[],"/instructions":[],"/rva":183947,"/size":84,"@id":"__DllMainCRTStartup$filt$4"}
 {"/cfg_edges":[],"/instructions":[],"/rva":179270,"/size":12,"@id":"`CDXGIFactory::MakeWindowAssociation'::`1'::dtor$1"}

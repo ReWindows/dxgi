@@ -3,10 +3,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":375456,"/size":304,"@id":"?CreateSwapChainDWM@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC1@@PEAUDXGI_SWAP_CHAIN_FULLSCREEN_DESC@@PEAUIDXGIOutput@@PEAPEAUIDXGISwapChainDWM@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":52256,"/size":290,"@id":"?GetAppCompatString@@YAHPEA_KPEAD_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":87956,"/size":44,"@id":"?IsWindowedInternal@CDXGISwapChain@@QEBA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":494416,"/size":440,"@id":"?PiiFilterpAddEnvironment@@YAJPEAU_PII_FILTER@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":434968,"/size":264,"@id":"?UpdatePrintScreenHandling@CDXGISwapChain@@IEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":494420,"/size":440,"@id":"?PiiFilterpAddEnvironment@@YAJPEAU_PII_FILTER@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":434952,"/size":264,"@id":"?UpdatePrintScreenHandling@CDXGISwapChain@@IEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":38260,"/size":172,"@id":"?Write@UsageIndexProperty@details_abi@wil@@QEBA_NAEAPEAEPEAE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":442464,"/size":464,"@id":"McTemplateU0ppqqqqqqqqqqqqqqqqq"}
+{"/cfg_edges":[],"/instructions":[],"/rva":442448,"/size":464,"@id":"McTemplateU0ppqqqqqqqqqqqqqqqqq"}
 {"/cfg_edges":[],"/instructions":[],"/rva":574372,"/size":268,"@id":"SdbpFindNextNamedTag"}
 {"/cfg_edges":[],"/instructions":[],"/rva":159170,"/size":18,"@id":"__imp_load_GetForegroundWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":166720,"/size":32,"@id":"_guard_dispatch_icall_nop"}

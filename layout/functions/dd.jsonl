@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":468852,"/size":108,"@id":"??1SwapChainAssistantLocals@CD3D12Device@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":468836,"/size":108,"@id":"??1SwapChainAssistantLocals@CD3D12Device@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":169008,"/size":16,"@id":"?AddRef@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@WJA@EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":83588,"/size":201,"@id":"?GetDeviceAdapter@CDXGIFactory@@QEAA?AV?$CComPtr@VCDXGIAdapter@@@ATL@@PEAUIUnknown@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":415952,"/size":715,"@id":"?PrepareWindowedBltCrossAdapterSurface@CDXGISwapChain@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":484556,"/size":92,"@id":"?RegDWORDPresentAndNonZero@@YA_NPEAUHKEY__@@PEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":415936,"/size":715,"@id":"?PrepareWindowedBltCrossAdapterSurface@CDXGISwapChain@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":484540,"/size":92,"@id":"?RegDWORDPresentAndNonZero@@YA_NPEAUHKEY__@@PEBD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":150032,"/size":144,"@id":"?RegisterAdaptersChangedEvent@CDXGIFactory@@UEAAJPEAXPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":173472,"/size":16,"@id":"?Release@?$CUseCountedObject@VCD3D12Resource@@@@WBI@EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":173088,"/size":16,"@id":"?Release@?$TComObject@VCD3D12Device@@@@W7EAAKXZ"}

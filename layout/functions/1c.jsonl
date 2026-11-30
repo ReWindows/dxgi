@@ -1,13 +1,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":121236,"/size":120,"@id":"??$_Insert_at@AEAU?$pair@$$CBU_LUID@@H@std@@PEAU?$_Tree_node@U?$pair@$$CBU_LUID@@H@std@@PEAX@2@@?$_Tree@V?$_Tmap_traits@U_LUID@@HU?$less@U_LUID@@@std@@V?$allocator@U?$pair@$$CBU_LUID@@H@std@@@3@$0A@@std@@@std@@IEAA?AV?$_Tree_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBU_LUID@@H@std@@@std@@@std@@@1@_NPEAU?$_Tree_node@U?$pair@$$CBU_LUID@@H@std@@PEAX@1@AEAU?$pair@$$CBU_LUID@@H@1@1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5252,"/size":50,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAB@@@V?$Valid@$0IIHKAAAF@@@V?$Valid@$0IIHKAAAL@@@V?$Valid@$0IIHKAAAE@@@VNoOp@@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@@@VDXGIContractHrBase@@@@QEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":117024,"/size":186,"@id":"?GetDesc1@CDXGIAdapter@@UEAAJPEAUDXGI_ADAPTER_DESC1@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":476428,"/size":1090,"@id":"?InitCommandList@CD3D12Device@@AEAAXIW4QueueType@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":443892,"/size":103,"@id":"?IsStereoEnabledInternal@StereoModuleData@@SA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":476412,"/size":1090,"@id":"?InitCommandList@CD3D12Device@@AEAAXIW4QueueType@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":443876,"/size":103,"@id":"?IsStereoEnabledInternal@StereoModuleData@@SA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":172384,"/size":16,"@id":"?Release@?$CComObject@VCDXGIAdapter@@@ATL@@WII@EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":271696,"/size":156,"@id":"?WilFailFast@details@wil@@YAXAEBUFailureInfo@2@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":34012,"/size":92,"@id":"?reset@?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@QEAAXPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":553812,"/size":240,"@id":"SdbpCheckExe"}
-{"/cfg_edges":[],"/instructions":[],"/rva":545576,"/size":288,"@id":"SdbpGetMatchingPackage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":553816,"/size":240,"@id":"SdbpCheckExe"}
+{"/cfg_edges":[],"/instructions":[],"/rva":545580,"/size":288,"@id":"SdbpGetMatchingPackage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":159044,"/size":18,"@id":"__imp_load_UnhookWindowsHookEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":358063,"/size":12,"@id":"`CLazyModule::DCompositionInfo::UpdateComposition'::`1'::dtor$7"}
 {"/cfg_edges":[],"/instructions":[],"/rva":182240,"/size":12,"@id":"`CMTUseCountedObject<CDXGISwapChainApplicationClass>::CreateInstance'::`1'::dtor$0"}

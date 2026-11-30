@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":71020,"/size":535,"@id":"??1?$CComObject@VCDXGIAdapter@@@ATL@@UEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":369152,"/size":136,"@id":"??1?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":154468,"/size":115,"@id":"??_L@YAXPEAX_KHP6AX0@Z2@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":427996,"/size":132,"@id":"?Set@AutoHRGN@@QEAAAEAV1@PEBUtagRECT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":427980,"/size":132,"@id":"?Set@AutoHRGN@@QEAAAEAV1@PEBUtagRECT@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":573668,"/size":120,"@id":"SdbFindFirstTag"}
 {"/cfg_edges":[],"/instructions":[],"/rva":176064,"/size":41,"@id":"`CDXGISwapChain::PresentImplCore'::`1'::dtor$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":182508,"/size":12,"@id":"`CDXGISwapChain::SetFullscreenState'::`1'::dtor$0"}

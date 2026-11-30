@@ -5,7 +5,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":280080,"/size":400,"@id":"?GetFramePointerShape@CDXGIOutputDuplication@@UEAAJIPEAXPEAIPEAUDXGI_OUTDUPL_POINTER_SHAPE_INFO@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":352672,"/size":84,"@id":"?GetMarshalSizeMax@FtmBase@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAXK1KPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":287960,"/size":36,"@id":"?IsD3D10Level9@@YA_NPEAUHINSTANCE__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":529120,"/size":40,"@id":"AslpFileGetClrVersion$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":529124,"/size":40,"@id":"AslpFileGetClrVersion$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":585496,"/size":224,"@id":"SdbpBinarySearchFirst"}
 {"/cfg_edges":[],"/instructions":[],"/rva":578360,"/size":64,"@id":"SdbpCheckUptoVersion"}
 {"/cfg_edges":[],"/instructions":[],"/rva":374445,"/size":12,"@id":"`CDXGIFactory::CreateOutputFromHandle'::`1'::dtor$2"}

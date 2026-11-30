@@ -2,8 +2,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":142596,"/size":41,"@id":"?GetDesiredOwnership@CDXGISwapChain@@IEAA?AW4Ownership@CDXGIOutput@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":136092,"/size":168,"@id":"?InitializeSwapChainCreationStateFullScreen@CDXGISwapChain@@QEAAJPEAUDXGI_SWAP_CHAIN_DESC_INTERNAL@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":130404,"/size":47,"@id":"?InitializeSwapChainWindowState@CDXGISwapChain@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":454144,"/size":480,"@id":"?ReleaseAndAcquireBuffer@CDXGIIndirectSwapChain@@UEAAJIPEAXPEAIPEAPEAUIDXGIResource@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":481472,"/size":28,"@id":"?RemoveDevice@CD3D12Device@@UEAAXJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":454128,"/size":480,"@id":"?ReleaseAndAcquireBuffer@CDXGIIndirectSwapChain@@UEAAJIPEAXPEAIPEAPEAUIDXGIResource@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":481456,"/size":28,"@id":"?RemoveDevice@CD3D12Device@@UEAAXJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":292456,"/size":164,"@id":"McTemplateU0ppqpt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":159080,"/size":18,"@id":"__imp_load_CreateWindowExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":177632,"/size":12,"@id":"`CDXGIFactory::SampleAdaptersWorker'::`1'::dtor$2"}

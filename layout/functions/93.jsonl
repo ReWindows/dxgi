@@ -1,12 +1,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":47644,"/size":53,"@id":"?Cleanup@CRegistryWatcher@@AEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":89956,"/size":44,"@id":"?Close@SafeHANDLE@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":450852,"/size":145,"@id":"?EnsureTextureTableSize@CDXGIIndirectSwapChain@@AEAAJI_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":451824,"/size":176,"@id":"?GetDeviceRemovedReason@CDXGILightweightDevice@@UEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":440704,"/size":160,"@id":"?GetLogicalSurfaceHandle@CDXGISwapChain@@UEAAJPEA_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":450836,"/size":145,"@id":"?EnsureTextureTableSize@CDXGIIndirectSwapChain@@AEAAJI_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":451808,"/size":176,"@id":"?GetDeviceRemovedReason@CDXGILightweightDevice@@UEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":440688,"/size":160,"@id":"?GetLogicalSurfaceHandle@CDXGISwapChain@@UEAAJPEA_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":163668,"/size":96,"@id":"?ReportUsageToService@?$Feature@U__WilFeatureTraits_Feature_19H2_Rollback@@@wil@@CAX_NW4ReportingKind@2@_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":361884,"/size":220,"@id":"?find@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEBA_KPEBD_K1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":537996,"/size":132,"@id":"AslpHasStarForceWrapper"}
-{"/cfg_edges":[],"/instructions":[],"/rva":505408,"/size":136,"@id":"RtlStringCchCatW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":538000,"/size":132,"@id":"AslpHasStarForceWrapper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":505412,"/size":136,"@id":"RtlStringCchCatW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":585880,"/size":532,"@id":"SdbpFindFirstIndexedWildCardTag"}
 {"/cfg_edges":[],"/instructions":[],"/rva":364420,"/size":12,"@id":"_TlgDefineProvider_annotation__Tlgg_hDXGITraceLoggingProviderProv"}
 {"/cfg_edges":[],"/instructions":[],"/rva":160666,"/size":139,"@id":"__imp_load_RoGetActivationFactory"}

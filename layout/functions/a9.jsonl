@@ -3,12 +3,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":282628,"/size":188,"@id":"?IsEqualObject@?$CComPtrBase@UIDXGISurface@@@ATL@@QEAA_NPEAUIUnknown@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":91508,"/size":19,"@id":"?IsSoftware@SAdapterDesc@@QEBA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":131344,"/size":16,"@id":"?RetireUsage@CDXGIBaseAdapter@@UEAAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":516764,"/size":2932,"@id":"AslPathWildcardFindNext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":394388,"/size":57,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,`CDXGISwapChain::GetLastPresentCount'::`2'::SAPIETWHelper>::operator="}
-{"/cfg_edges":[],"/instructions":[],"/rva":540384,"/size":696,"@id":"SdbExeGetExtraFlags"}
+{"/cfg_edges":[],"/instructions":[],"/rva":516768,"/size":2932,"@id":"AslPathWildcardFindNext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":394372,"/size":57,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,`CDXGISwapChain::GetLastPresentCount'::`2'::SAPIETWHelper>::operator="}
+{"/cfg_edges":[],"/instructions":[],"/rva":540388,"/size":696,"@id":"SdbExeGetExtraFlags"}
 {"/cfg_edges":[],"/instructions":[],"/rva":583200,"/size":168,"@id":"SdbpGetPathSystem"}
 {"/cfg_edges":[],"/instructions":[],"/rva":160135,"/size":139,"@id":"__imp_load_GetProcessDpiAwarenessInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":474856,"/size":12,"@id":"`CD3D12Device::GetAdapterKernelHandle'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":478689,"/size":37,"@id":"`CD3D12Device::OpenSharedResource1'::`1'::catch$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":474840,"/size":12,"@id":"`CD3D12Device::GetAdapterKernelHandle'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":478673,"/size":37,"@id":"`CD3D12Device::OpenSharedResource1'::`1'::catch$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":181570,"/size":12,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIAdapter4>::SetPrivateDataHelper'::`1'::dtor$6"}
 {"/cfg_edges":[],"/instructions":[],"/rva":359699,"/size":12,"@id":"`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$5"}

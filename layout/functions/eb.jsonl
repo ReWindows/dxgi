@@ -2,8 +2,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":364580,"/size":236,"@id":"??$_Adjust_heap@PEAUSAdapterDesc@@_JU1@@std@@YAXPEAUSAdapterDesc@@_J1$$QEAU1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":312324,"/size":113,"@id":"??0CSourceBitsExistingDXGISurface@@QEAA@PEAUIDXGIResource@@W4DXGI_MODE_ROTATION@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":94816,"/size":52,"@id":"?NotifyAll@NotificationRegistry@@QEBAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":481024,"/size":32,"@id":"?Release@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":481008,"/size":32,"@id":"?Release@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@UEAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":133124,"/size":357,"@id":"?ReleaseOwnershipImpl@CDXGIOutput@@QEAAX_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":52552,"/size":236,"@id":"?wil_details_RecordUsageInPropertyCache@@YA?AUwil_details_RecordUsageResult@@PEATwil_details_FeaturePropertyCache@@W4wil_details_ServiceReportingKind@@II@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":467152,"/size":16,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$5"}
-{"/cfg_edges":[],"/instructions":[],"/rva":470897,"/size":27,"@id":"`CD3D12Device::CreateFence'::`1'::catch$5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":467136,"/size":16,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":470881,"/size":27,"@id":"`CD3D12Device::CreateFence'::`1'::catch$5"}

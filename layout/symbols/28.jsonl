@@ -1,6 +1,6 @@
 {"/rva":276884,"/size":60,"/vaddr":6442727828,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAACG@@@V?$Valid@$0IIHKAAAB@@@VNoOp@@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@@@VDXGIContractHrBase@@@@QEAAJXZ"}
 {"/rva":667880,"/size":0,"/vaddr":6443118824,"@id":"??_C@_09GJKIEAHN@BC7_UNORM@"}
-{"/rva":697048,"/size":0,"/vaddr":6443147992,"@id":"??_C@_0BB@KGODMEPP@SdbTagIDToTagRef@"}
+{"/rva":697008,"/size":0,"/vaddr":6443147952,"@id":"??_C@_0BB@KGODMEPP@SdbTagIDToTagRef@"}
 {"/rva":633880,"/size":0,"/vaddr":6443084824,"@id":"??_C@_0CB@GELMIPNC@DisableMaximizedWindowedUpgrade@"}
 {"/rva":634960,"/size":0,"/vaddr":6443085904,"@id":"??_C@_0M@EGEKIIMP@interrupted@"}
 {"/rva":638864,"/size":0,"/vaddr":6443089808,"@id":"??_C@_1EK@GNBGAIJN@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAo?$AAn?$AAe?$AAc?$AAo?$AAr?$AAe?$AA?9@"}
@@ -8,19 +8,19 @@
 {"/rva":125196,"/size":92,"/vaddr":6442576140,"@id":"?FindBasicRender@CDXGIFactory@@AEAAXAEAI@Z"}
 {"/rva":338528,"/size":0,"/vaddr":6442789472,"@id":"?GetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGIFactory7@@@@UEAAJAEBU_GUID@@PEAIPEAX@Z"}
 {"/rva":69092,"/size":0,"/vaddr":6442520036,"@id":"?OpenAdapter@CDXGIAdapter@@IEAAXXZ"}
-{"/rva":454624,"/size":432,"/vaddr":6442905568,"@id":"?ReleaseBuffer@CDXGIIndirectSwapChain@@UEAAJIPEAX@Z"}
+{"/rva":454608,"/size":432,"/vaddr":6442905552,"@id":"?ReleaseBuffer@CDXGIIndirectSwapChain@@UEAAJIPEAX@Z"}
 {"/rva":113304,"/size":0,"/vaddr":6442564248,"@id":"?Set@CPrivateData@@IEAAXPEBXII@Z"}
 {"/rva":110112,"/size":0,"/vaddr":6442561056,"@id":"?_Chain@?$CMTUseCountedObjectRootEx@UILockOwner@@@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z"}
 {"/rva":131552,"/size":16,"/vaddr":6442582496,"@id":"?_GetEntries@CDXGIOutput@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ"}
-{"/rva":439180,"/size":128,"/vaddr":6442890124,"@id":"?_Reserve@?$vector@_KV?$allocator@_K@std@@@std@@IEAAX_K@Z"}
+{"/rva":439164,"/size":128,"/vaddr":6442890108,"@id":"?_Reserve@?$vector@_KV?$allocator@_K@std@@@std@@IEAAX_K@Z"}
 {"/rva":802224,"/size":0,"/vaddr":6443253168,"@id":"?s_hrErrorLast@?1??RecordException@details@wil@@YAHJ@Z@4JC"}
 {"/procedure_size":88,"/rva":94052,"/size":88,"/vaddr":6442544996,"@id":"ATL::CComPtr<IUnknown>::operator=<IDXGIFactory1>"}
-{"/rva":537188,"/size":100,"/vaddr":6442988132,"@id":"AslpFileVerBlockGetValueOffset"}
-{"/procedure_size":57,"/rva":394388,"/size":57,"/vaddr":6442845332,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,`CDXGISwapChain::GetMatrixTransform'::`2'::SAPIETWHelper>::operator="}
-{"/rva":547740,"/size":264,"/vaddr":6442998684,"@id":"SdbpOpenNthLocalDatabase"}
+{"/rva":537192,"/size":100,"/vaddr":6442988136,"@id":"AslpFileVerBlockGetValueOffset"}
+{"/procedure_size":57,"/rva":394372,"/size":57,"/vaddr":6442845316,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,`CDXGISwapChain::GetMatrixTransform'::`2'::SAPIETWHelper>::operator="}
+{"/rva":547744,"/size":264,"/vaddr":6442998688,"@id":"SdbpOpenNthLocalDatabase"}
 {"/rva":852800,"/size":0,"/vaddr":6443303744,"@id":"__imp_GetClassNameA"}
 {"/rva":621840,"/size":0,"/vaddr":6443072784,"@id":"__imp_GetFileVersionInfoSizeExW"}
 {"/rva":159242,"/size":18,"/vaddr":6442610186,"@id":"__imp_load_RemovePropW"}
-{"/procedure_size":12,"/rva":423621,"/size":12,"/vaddr":6442874565,"@id":"`CDXGISwapChain::ReleaseRedirectionSurface'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":423605,"/size":12,"/vaddr":6442874549,"@id":"`CDXGISwapChain::ReleaseRedirectionSurface'::`1'::dtor$1"}
 {"/procedure_size":32,"/rva":178578,"/size":32,"/vaddr":6442629522,"@id":"`std::_List_buy<CDXGIOutput *,std::allocator<CDXGIOutput *> >::_Buynode<CDXGIOutput * const &>'::`1'::catch$0"}
 {"/procedure_size":130,"/rva":113004,"/size":130,"/vaddr":6442563948,"@id":"std::_Hash<std::_Umap_traits<SGuid,CPrivateData,std::_Uhash_compare<SGuid,std::hash<SGuid>,std::equal_to<SGuid> >,std::allocator<std::pair<SGuid const ,CPrivateData> >,0> >::insert<std::pair<_GUID,CPrivateData> >"}

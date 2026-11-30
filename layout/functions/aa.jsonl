@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":128968,"/size":56,"@id":"??0CDXGKernelEnumeration@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":90148,"/size":17,"@id":"?DXGIThrowFailure@@YAXJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":67968,"/size":16,"@id":"?EnumAdapters1@CDXGIFactory@@UEAAJIPEAPEAUIDXGIAdapter1@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":429696,"/size":96,"@id":"?SetPrimaryDesc@ProxyFlipInfo@CDXGISwapChain@@QEAAXPEBVCDDI_PRIMARY_DESC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":429680,"/size":96,"@id":"?SetPrimaryDesc@ProxyFlipInfo@CDXGISwapChain@@QEAAXPEBVCDDI_PRIMARY_DESC@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":127060,"/size":112,"@id":"?erase@?$list@UNotificationRecord@NotificationRegistry@@V?$allocator@UNotificationRecord@NotificationRegistry@@@std@@@std@@QEAA?AV?$_List_iterator@V?$_List_val@U?$_List_simple_types@UNotificationRecord@NotificationRegistry@@@std@@@std@@@2@V?$_List_const_iterator@V?$_List_val@U?$_List_simple_types@UNotificationRecord@NotificationRegistry@@@std@@@std@@@2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":467120,"/size":16,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":387095,"/size":12,"@id":"`CDXGIFactory::OnAltEnter'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":467104,"/size":16,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":387079,"/size":12,"@id":"`CDXGIFactory::OnAltEnter'::`1'::dtor$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":327737,"/size":37,"@id":"`CDXGIOutput::FindClosestMatchingMode1'::`1'::catch$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":431180,"/size":12,"@id":"`CDXGISwapChain::SetupIndirectSwapChain'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":431164,"/size":12,"@id":"`CDXGISwapChain::SetupIndirectSwapChain'::`1'::dtor$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":154785,"/size":12,"@id":"memcpy"}

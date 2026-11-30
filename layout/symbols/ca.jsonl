@@ -1,19 +1,19 @@
 {"/rva":294960,"/size":0,"/vaddr":6442745904,"@id":"??$Sample@$0FH@@@YAXPEAEPEAM@Z"}
 {"/rva":102060,"/size":0,"/vaddr":6442553004,"@id":"??1HybridInfo@CDXGISwapChain@@QEAA@XZ"}
 {"/rva":667296,"/size":0,"/vaddr":6443118240,"@id":"??_C@_08BLCNBBC@A8_UNORM@"}
-{"/rva":644648,"/size":0,"/vaddr":6443095592,"@id":"??_C@_0CF@FHOJMFII@AslpPathWildcardPeekNode?5failed@"}
-{"/rva":692880,"/size":0,"/vaddr":6443143824,"@id":"??_C@_0CJ@NLHCGEFK@AslpFileGetVersionAttributes?5fa@"}
+{"/rva":644704,"/size":0,"/vaddr":6443095648,"@id":"??_C@_0CF@FHOJMFII@AslpPathWildcardPeekNode?5failed@"}
+{"/rva":692864,"/size":0,"/vaddr":6443143808,"@id":"??_C@_0CJ@NLHCGEFK@AslpFileGetVersionAttributes?5fa@"}
 {"/rva":631000,"/size":0,"/vaddr":6443081944,"@id":"??_C@_0CM@GCOOPFAM@D3DKMTGetContextInProcessSchedu@"}
 {"/rva":349240,"/size":198,"/vaddr":6442800184,"@id":"?CheckDxgiDebugDll@@YAXXZ"}
 {"/rva":76896,"/size":0,"/vaddr":6442527840,"@id":"?CheckInterfaceSupport@CDXGIAdapter@@UEAAJAEBU_GUID@@PEAT_LARGE_INTEGER@@@Z"}
 {"/rva":102048,"/size":0,"/vaddr":6442552992,"@id":"?DeviceCompletedHWNDFullscreenTransition@CD3D12Device@@UEAAXXZ"}
 {"/rva":269176,"/size":0,"/vaddr":6442720120,"@id":"?InternalRelease@?$ComPtr@UIActivationFactory@@@WRL@Microsoft@@IEAAKXZ"}
 {"/rva":122416,"/size":32,"/vaddr":6442573360,"@id":"?RecordReturn@details@wil@@YAHJ@Z"}
-{"/rva":526552,"/size":976,"/vaddr":6442977496,"@id":"AslFileAllocAndGetAttributes"}
-{"/procedure_size":44,"/rva":394932,"/size":44,"/vaddr":6442845876,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,`CDXGISwapChain::SetDestSize'::`2'::SAPIETWHelper>::operator long"}
+{"/rva":526556,"/size":976,"/vaddr":6442977500,"@id":"AslFileAllocAndGetAttributes"}
+{"/procedure_size":44,"/rva":394916,"/size":44,"/vaddr":6442845860,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,`CDXGISwapChain::SetDestSize'::`2'::SAPIETWHelper>::operator long"}
 {"/rva":675128,"/size":0,"/vaddr":6443126072,"@id":"IDXGIOutput_SetGammaControl_Stop"}
 {"/rva":582272,"/size":320,"/vaddr":6443033216,"@id":"SdbpGetPathAppraiser"}
-{"/rva":779064,"/size":0,"/vaddr":6443230008,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_rtcore_gdi_rgn_l1_1_0_dll"}
+{"/rva":779000,"/size":0,"/vaddr":6443229944,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_rtcore_gdi_rgn_l1_1_0_dll"}
 {"/procedure_size":84,"/rva":183947,"/size":84,"/vaddr":6442634891,"@id":"__DllMainCRTStartup$filt$4"}
 {"/rva":801792,"/size":0,"/vaddr":6443252736,"@id":"__hmod__ext_ms_win_gdi_dc_l1_2_0_dll"}
 {"/rva":622096,"/size":0,"/vaddr":6443073040,"@id":"__imp_InitializeSid"}

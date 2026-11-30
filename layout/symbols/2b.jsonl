@@ -1,8 +1,8 @@
 {"/rva":310576,"/size":176,"/vaddr":6442761520,"@id":"??0CETWEvent_IDXGIOutput_GetDisplaySurfaceData@@QEAA@PEAXPEAUIDXGISurface@@@Z"}
-{"/rva":703232,"/size":0,"/vaddr":6443154176,"@id":"??_C@_0BH@KAMGBCKK@SdbpSearchDbForPackage@"}
+{"/rva":703288,"/size":0,"/vaddr":6443154232,"@id":"??_C@_0BH@KAMGBCKK@SdbpSearchDbForPackage@"}
 {"/rva":634464,"/size":0,"/vaddr":6443085408,"@id":"??_C@_0BH@KEFGLDAF@function?5not?5supported@"}
 {"/rva":627712,"/size":0,"/vaddr":6443078656,"@id":"??_C@_0BI@OBHODKML@MaxFrameLatencyIncrease@"}
-{"/rva":700584,"/size":0,"/vaddr":6443151528,"@id":"??_C@_0CJ@GFAHPFCA@Failed?5to?5read?5TAG_EXE_ID?5for?5t@"}
+{"/rva":700504,"/size":0,"/vaddr":6443151448,"@id":"??_C@_0CJ@GFAHPFCA@Failed?5to?5read?5TAG_EXE_ID?5for?5t@"}
 {"/rva":6904,"/size":0,"/vaddr":6442457848,"@id":"?FillModeDescFromDesktopWithKernel@CDXGIOutput@@QEAAXPEAUDXGI_MODE_DESC1@@PEAW4DXGI_MODE_ROTATION@@@Z"}
 {"/rva":171552,"/size":16,"/vaddr":6442622496,"@id":"?GetFrameStatistics@CDXGISwapChain@@WHI@EAAJPEAUDXGI_FRAME_STATISTICS@@@Z"}
 {"/rva":172512,"/size":16,"/vaddr":6442623456,"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@WMI@EAAKXZ"}
@@ -13,8 +13,8 @@
 {"/procedure_size":105,"/rva":23412,"/size":105,"/vaddr":6442474356,"@id":"AdapterEnumModuleData::DeInit"}
 {"/rva":676608,"/size":0,"/vaddr":6443127552,"@id":"_GUID_1ae27891_516c_4b9e_8018_b5f8d846685e"}
 {"/rva":664408,"/size":0,"/vaddr":6443115352,"@id":"_GUID_94d99bdb_f1f8_4ab0_b236_7da0170edab1"}
-{"/rva":462976,"/size":64,"/vaddr":6442913920,"@id":"_TlgCreateWsz"}
-{"/rva":779480,"/size":0,"/vaddr":6443230424,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_rtcore_ntuser_private_l1_1_7_dll"}
+{"/rva":462960,"/size":64,"/vaddr":6442913904,"@id":"_TlgCreateWsz"}
+{"/rva":779416,"/size":0,"/vaddr":6443230360,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_rtcore_ntuser_private_l1_1_7_dll"}
 {"/rva":621080,"/size":0,"/vaddr":6443072024,"@id":"__imp_GetModuleFileNameW"}
 {"/rva":620736,"/size":0,"/vaddr":6443071680,"@id":"__imp_GlobalAddAtomA"}
 {"/rva":162034,"/size":0,"/vaddr":6442612978,"@id":"__tailMerge_ext_ms_win_shell32_shellfolders_l1_1_0_dll"}

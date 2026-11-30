@@ -7,9 +7,9 @@
 {"/rva":669232,"/size":0,"/vaddr":6443120176,"@id":"??_C@_0BA@JPGLGOPN@ASTC_10X8_FLOAT@"}
 {"/rva":634408,"/size":0,"/vaddr":6443085352,"@id":"??_C@_0BD@IJDJKDEA@no?5space?5on?5device@"}
 {"/rva":668568,"/size":0,"/vaddr":6443119512,"@id":"??_C@_0BE@NLBAIBDK@ASTC_5X5_UNORM_SRGB@"}
-{"/rva":708560,"/size":0,"/vaddr":6443159504,"@id":"??_C@_0BF@OLFGCMLN@SdbResolveDatabaseEx@"}
-{"/rva":688024,"/size":0,"/vaddr":6443138968,"@id":"??_C@_0BP@IGMENLEL@AslRegistryOpenKey?5failed?5?$FL?$CFx?$FN@"}
-{"/rva":691992,"/size":0,"/vaddr":6443142936,"@id":"??_C@_0CB@ICACCOAC@RtlUnicodeStringCopy?5failed?5?$FL?$CFx@"}
+{"/rva":708472,"/size":0,"/vaddr":6443159416,"@id":"??_C@_0BF@OLFGCMLN@SdbResolveDatabaseEx@"}
+{"/rva":688048,"/size":0,"/vaddr":6443138992,"@id":"??_C@_0BP@IGMENLEL@AslRegistryOpenKey?5failed?5?$FL?$CFx?$FN@"}
+{"/rva":692048,"/size":0,"/vaddr":6443142992,"@id":"??_C@_0CB@ICACCOAC@RtlUnicodeStringCopy?5failed?5?$FL?$CFx@"}
 {"/rva":640032,"/size":0,"/vaddr":6443090976,"@id":"??_C@_0CP@OFGCECEN@internal?2sdk?2inc?2wil?2opensource@"}
 {"/rva":635200,"/size":0,"/vaddr":6443086144,"@id":"??_C@_0N@IMHKKLEM@not_a_socket@"}
 {"/rva":349100,"/size":0,"/vaddr":6442800044,"@id":"?Attach@?$CComPtrBase@UIDXGIResource@@@ATL@@QEAAXPEAUIDXGIResource@@@Z"}
@@ -17,18 +17,18 @@
 {"/rva":287996,"/size":116,"/vaddr":6442738940,"@id":"?IsDesktopAccessible@CDXGIAdapter@@QEBAHI@Z"}
 {"/rva":140760,"/size":0,"/vaddr":6442591704,"@id":"?PrepWin32AndReturnAddRefedOutput@CPrepWin32Sentinel@CDXGISwapChain@@AEAAXPEAVCDXGIOutput@@PEBUDXGI_MODE_DESC1@@PEAUCDXGIEnumeratedMode@@II_NPEAPEAV3@@Z"}
 {"/rva":269776,"/size":16,"/vaddr":6442720720,"@id":"?RecordSRUMFeatureUsage@details@wil@@YAXIII@Z"}
-{"/rva":441712,"/size":32,"/vaddr":6442892656,"@id":"?SetFrontBufferRenderingMode@CDXGISwapChainDWMLegacy@@UEAAJH@Z"}
+{"/rva":441696,"/size":32,"/vaddr":6442892640,"@id":"?SetFrontBufferRenderingMode@CDXGISwapChainDWMLegacy@@UEAAJH@Z"}
 {"/rva":172928,"/size":16,"/vaddr":6442623872,"@id":"?SetPrivateData@CDXGISwapChain@@WHI@EAAJAEBU_GUID@@IPEBX@Z"}
-{"/rva":432348,"/size":56,"/vaddr":6442883292,"@id":"?SyncIntervalToDDIFlipInterval@@YA?AW4D3DDDI_FLIPINTERVAL_TYPE@@I@Z"}
-{"/rva":439624,"/size":36,"/vaddr":6442890568,"@id":"?ULongLongMult@@YAJ_K0PEA_K@Z"}
+{"/rva":432332,"/size":56,"/vaddr":6442883276,"@id":"?SyncIntervalToDDIFlipInterval@@YA?AW4D3DDDI_FLIPINTERVAL_TYPE@@I@Z"}
+{"/rva":439608,"/size":36,"/vaddr":6442890552,"@id":"?ULongLongMult@@YAJ_K0PEA_K@Z"}
 {"/rva":802192,"/size":0,"/vaddr":6443253136,"@id":"?g_pfnGetContextAndNotifyFailure@details@wil@@3P6AXPEAUFailureInfo@2@PEAD_K@ZEA"}
 {"/rva":343852,"/size":0,"/vaddr":6442794796,"@id":"?push_back@?$vector@UCDXGIEnumeratedMode@@V?$allocator@UCDXGIEnumeratedMode@@@std@@@std@@QEAAX$$QEAUCDXGIEnumeratedMode@@@Z"}
-{"/rva":538128,"/size":116,"/vaddr":6442989072,"@id":"AslpImageRvaToVa"}
+{"/rva":538132,"/size":116,"/vaddr":6442989076,"@id":"AslpImageRvaToVa"}
 {"/rva":676832,"/size":0,"/vaddr":6443127776,"@id":"IDXGIOutput_TakeOwnership_Start"}
 {"/rva":560704,"/size":88,"/vaddr":6443011648,"@id":"SdbpCheckRuntimePlatform"}
 {"/rva":684528,"/size":0,"/vaddr":6443135472,"@id":"_GUID_3fd03d36_4eb1_424a_a582_494ecb8ba813"}
 {"/rva":620904,"/size":0,"/vaddr":6443071848,"@id":"__imp_GetLongPathNameW"}
-{"/procedure_size":12,"/rva":466344,"/size":12,"/vaddr":6442917288,"@id":"`CUseCountedObject<CD3D12Resource>::CUseCountedObject<CD3D12Resource>'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":466328,"/size":12,"/vaddr":6442917272,"@id":"`CUseCountedObject<CD3D12Resource>::CUseCountedObject<CD3D12Resource>'::`1'::dtor$0"}
 {"/procedure_size":12,"/rva":325272,"/size":12,"/vaddr":6442776216,"@id":"`CopySrcToStagingSurface'::`1'::dtor$0"}
 {"/procedure_size":46,"/rva":181820,"/size":46,"/vaddr":6442632764,"@id":"`std::_Hash<std::_Umap_traits<SGuid,CPrivateData,std::_Uhash_compare<SGuid,std::hash<SGuid>,std::equal_to<SGuid> >,std::allocator<std::pair<SGuid const ,CPrivateData> >,0> >::_Insert<std::pair<SGuid const ,CPrivateData> &,std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<SGuid const ,CPrivateData> > > > >'::`1'::catch$0"}
 {"/procedure_size":310,"/rva":53572,"/size":310,"/vaddr":6442504516,"@id":"std::_Sort<SAdapterDesc *,__int64>"}
