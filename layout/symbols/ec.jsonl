@@ -6,8 +6,8 @@
 {"/rva":674392,"/size":0,"/vaddr":6443125336,"@id":"??_C@_0BF@JOEMLKFM@ShimExceptionHandler@"}
 {"/rva":665040,"/size":0,"/vaddr":6443115984,"@id":"??_C@_0BI@BNCLIGPB@executable?5format?5error@"}
 {"/rva":696272,"/size":0,"/vaddr":6443147216,"@id":"??_C@_0BKF@JJCHIOL@DXGI_SWAP_CHAIN_DESC?$HL?5SwapChain@"}
-{"/rva":724384,"/size":0,"/vaddr":6443175328,"@id":"??_C@_0BN@FFFIIJNI@AslpFileGetVersionAttributes@"}
-{"/rva":672672,"/size":0,"/vaddr":6443123616,"@id":"??_C@_0DF@HKFMDIFG@QueryDListForApplication1?5was?5n@"}
+{"/rva":724456,"/size":0,"/vaddr":6443175400,"@id":"??_C@_0BN@FFFIIJNI@AslpFileGetVersionAttributes@"}
+{"/rva":672608,"/size":0,"/vaddr":6443123552,"@id":"??_C@_0DF@HKFMDIFG@QueryDListForApplication1?5was?5n@"}
 {"/rva":663640,"/size":0,"/vaddr":6443114584,"@id":"??_C@_0P@FDINDDOK@no?5such?5device@"}
 {"/rva":486592,"/size":225,"/vaddr":6442937536,"@id":"?CreateFence@CD3D12Device@@UEAAJ_KIPEAPEAUIDXGIFenceInternal@@@Z"}
 {"/rva":27500,"/size":0,"/vaddr":6442478444,"@id":"?SetPrivateDataHelper@?$CDXGIUseCountedObjectImpl@UILockOwner@@UIDXGISwapChain4@@@@IEAAJAEBU_GUID@@IPEBXI@Z"}

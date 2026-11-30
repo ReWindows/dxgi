@@ -3,8 +3,8 @@
 {"/rva":705584,"/size":0,"/vaddr":6443156528,"@id":"??_C@_04HCDDPBNL@TRUE@"}
 {"/rva":671080,"/size":0,"/vaddr":6443122024,"@id":"??_C@_0CB@DNCHCCOL@Occluder?5wnd?5?$CI?8Code?8?5is?5HWND?$CJ?3?$CF@"}
 {"/rva":660560,"/size":0,"/vaddr":6443111504,"@id":"??_C@_0CD@FFEDGJNA@D3DKMTSetContextSchedulingPrior@"}
-{"/rva":674600,"/size":0,"/vaddr":6443125544,"@id":"??_C@_0CN@BKAMMBMC@SDB?5Handle?5count?5was?5decremente@"}
-{"/rva":734896,"/size":0,"/vaddr":6443185840,"@id":"??_C@_0N@LMENPNMJ@SdbpSearchDB@"}
+{"/rva":674512,"/size":0,"/vaddr":6443125456,"@id":"??_C@_0CN@BKAMMBMC@SDB?5Handle?5count?5was?5decremente@"}
+{"/rva":734880,"/size":0,"/vaddr":6443185824,"@id":"??_C@_0N@LMENPNMJ@SdbpSearchDB@"}
 {"/rva":135184,"/size":0,"/vaddr":6442586128,"@id":"??_E?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@UEAAPEAXI@Z"}
 {"/rva":28508,"/size":0,"/vaddr":6442479452,"@id":"?InsertNotificationRecord@NotificationRegistry@@AEAAJPEAUNotificationRecord@1@_NAEAK@Z"}
 {"/rva":432544,"/size":28,"/vaddr":6442883488,"@id":"?QueryInterface@CPublicUseCountWatcher@@UEAAJAEBU_GUID@@PEAPEAX@Z"}

@@ -6,8 +6,8 @@
 {"/rva":710704,"/size":0,"/vaddr":6443161648,"@id":"??_C@_0BB@NKHAGAAA@?4?4?4_FLIP_DISCARD@"}
 {"/rva":699728,"/size":0,"/vaddr":6443150672,"@id":"??_C@_0BD@HBCICEFI@ASTC_10X6_TYPELESS@"}
 {"/rva":710768,"/size":0,"/vaddr":6443161712,"@id":"??_C@_0BJ@FMGLLDGM@DXGIWatchdogThreadWindow@"}
-{"/rva":739536,"/size":0,"/vaddr":6443190480,"@id":"??_C@_0BN@IHIKDBOD@SdbFindFirstStringIndexedTag@"}
-{"/rva":737776,"/size":0,"/vaddr":6443188720,"@id":"??_C@_0CI@LNODDOGE@Invalid?5sdb?5lookup?5total?5buffer@"}
+{"/rva":739520,"/size":0,"/vaddr":6443190464,"@id":"??_C@_0BN@IHIKDBOD@SdbFindFirstStringIndexedTag@"}
+{"/rva":737752,"/size":0,"/vaddr":6443188696,"@id":"??_C@_0CI@LNODDOGE@Invalid?5sdb?5lookup?5total?5buffer@"}
 {"/rva":662904,"/size":0,"/vaddr":6443113848,"@id":"??_C@_1DE@BFEIANFH@?$AAD?$AAi?$AAr?$AAe?$AAc?$AAt?$AAX?$AAU?$AAs?$AAe?$AAr?$AAG?$AAl?$AAo?$AAb@"}
 {"/rva":341760,"/size":32,"/vaddr":6442792704,"@id":"?GetDisplaySurfaceData1@CDXGIOutput@@UEAAJPEAUIDXGIResource@@@Z"}
 {"/rva":423904,"/size":32,"/vaddr":6442874848,"@id":"?GetParent@CDXGISwapChain@@UEAAJAEBU_GUID@@PEAPEAX@Z"}

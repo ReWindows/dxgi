@@ -1,13 +1,13 @@
 {"/rva":624496,"/size":0,"/vaddr":6443075440,"@id":"??_7?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@6BCDestructionNotifier@@@"}
 {"/rva":697776,"/size":0,"/vaddr":6443148720,"@id":"??_C@_09CGBLLNDM@R16_FLOAT@"}
 {"/rva":664272,"/size":0,"/vaddr":6443115216,"@id":"??_C@_0BB@KKNHPPIN@host_unreachable@"}
-{"/rva":736048,"/size":0,"/vaddr":6443186992,"@id":"??_C@_0BD@JHCOCPMA@SdbFindFirstTagRef@"}
+{"/rva":736056,"/size":0,"/vaddr":6443187000,"@id":"??_C@_0BD@JHCOCPMA@SdbFindFirstTagRef@"}
 {"/rva":710560,"/size":0,"/vaddr":6443161504,"@id":"??_C@_0BG@EADBNEHB@?4?4?4_LOWER_FIELD_FIRST@"}
 {"/rva":665584,"/size":0,"/vaddr":6443116528,"@id":"??_C@_0BI@OHIEJAAB@operation?5not?5permitted@"}
-{"/rva":738384,"/size":0,"/vaddr":6443189328,"@id":"??_C@_0BM@KAMLNOAN@AslGuidToString?5failed?5?$FL?$CFx?$FN@"}
-{"/rva":734792,"/size":0,"/vaddr":6443185736,"@id":"??_C@_0CA@HPEIOKBP@SdbCheckForChildRuntimePlatform@"}
-{"/rva":732872,"/size":0,"/vaddr":6443183816,"@id":"??_C@_0CH@BOKKFDNE@Failed?5to?5get?5TAG_REG_VALUE_DAT@"}
-{"/rva":740728,"/size":0,"/vaddr":6443191672,"@id":"??_C@_0CI@PFNDBMLC@Failed?5to?5convert?5EXE?5id?5to?5str@"}
+{"/rva":738368,"/size":0,"/vaddr":6443189312,"@id":"??_C@_0BM@KAMLNOAN@AslGuidToString?5failed?5?$FL?$CFx?$FN@"}
+{"/rva":734776,"/size":0,"/vaddr":6443185720,"@id":"??_C@_0CA@HPEIOKBP@SdbCheckForChildRuntimePlatform@"}
+{"/rva":732856,"/size":0,"/vaddr":6443183800,"@id":"??_C@_0CH@BOKKFDNE@Failed?5to?5get?5TAG_REG_VALUE_DAT@"}
+{"/rva":740640,"/size":0,"/vaddr":6443191584,"@id":"??_C@_0CI@PFNDBMLC@Failed?5to?5convert?5EXE?5id?5to?5str@"}
 {"/rva":659936,"/size":0,"/vaddr":6443110880,"@id":"??_C@_0CP@IJFJHHED@RtlUnsubscribeWnfNotificationWa@"}
 {"/rva":663624,"/size":0,"/vaddr":6443114568,"@id":"??_C@_0M@MIDIAGJP@file?5exists@"}
 {"/rva":172432,"/size":16,"/vaddr":6442623376,"@id":"?AddRef@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WGI@EAAKXZ"}
@@ -34,5 +34,5 @@
 {"/procedure_size":12,"/rva":456478,"/size":12,"/vaddr":6442907422,"@id":"`NotificationRegistry::RegisterWindowMessageA'::`1'::dtor$0"}
 {"/procedure_size":48,"/rva":405548,"/size":48,"/vaddr":6442856492,"@id":"wil::details::lambda_call<<lambda_935c178b36fb44754034cb3e78593c84> >::~lambda_call<<lambda_935c178b36fb44754034cb3e78593c84> >"}
 {"/rva":649720,"/size":0,"/vaddr":6443100664,"@id":"api-ms-win-core-processenvironment-l1-1-0_NULL_THUNK_DATA"}
-{"/rva":813416,"/size":0,"/vaddr":6443264360,"@id":"api-ms-win-gdi-dpiinfo-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":813384,"/size":0,"/vaddr":6443264328,"@id":"api-ms-win-gdi-dpiinfo-l1-1-0_NULL_THUNK_DATA_DLN"}
 {"/rva":885424,"/size":0,"/vaddr":6443336368,"@id":"ext-ms-win-ntuser-misc-l1-2-0_NULL_THUNK_DATA_DLA"}

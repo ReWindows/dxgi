@@ -1,10 +1,10 @@
 {"/rva":730192,"/size":0,"/vaddr":6443181136,"@id":"??_C@_0BA@FCOGLIBF@Bad?5index?50x?$CFlx@"}
 {"/rva":696976,"/size":0,"/vaddr":6443147920,"@id":"??_C@_0BC@IBPEJGGK@R16G16B16A16_UINT@"}
-{"/rva":737648,"/size":0,"/vaddr":6443188592,"@id":"??_C@_0BJ@NNJJDALA@SdbpCreateSDBLookupEntry@"}
+{"/rva":737624,"/size":0,"/vaddr":6443188568,"@id":"??_C@_0BJ@NNJJDALA@SdbpCreateSDBLookupEntry@"}
 {"/rva":658152,"/size":0,"/vaddr":6443109096,"@id":"??_C@_0BN@KPNNOOOA@D3DKMTOutputDuplReleaseFrame@"}
 {"/rva":662168,"/size":0,"/vaddr":6443113112,"@id":"??_C@_0CF@CBPHPBJO@D3DKMTOpenSyncObjectNtHandleFro@"}
-{"/rva":733800,"/size":0,"/vaddr":6443184744,"@id":"??_C@_0CI@OJKHAKHB@Failed?5to?5allocate?5memory?5for?5t@"}
-{"/rva":739096,"/size":0,"/vaddr":6443190040,"@id":"??_C@_0DO@KLLBMCFK@GetPathFunction?5?$CIfor?5SdbFileTyp@"}
+{"/rva":733784,"/size":0,"/vaddr":6443184728,"@id":"??_C@_0CI@OJKHAKHB@Failed?5to?5allocate?5memory?5for?5t@"}
+{"/rva":739080,"/size":0,"/vaddr":6443190024,"@id":"??_C@_0DO@KLLBMCFK@GetPathFunction?5?$CIfor?5SdbFileTyp@"}
 {"/rva":657216,"/size":0,"/vaddr":6443108160,"@id":"??_C@_1BI@BLOGEHMP@?$AAa?$AAp?$AAp?$AAh?$AAe?$AAl?$AAp?$AA?4?$AAd?$AAl?$AAl@"}
 {"/rva":135184,"/size":0,"/vaddr":6442586128,"@id":"??_G?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@UEAAPEAXI@Z"}
 {"/rva":328432,"/size":32,"/vaddr":6442779376,"@id":"?CloserDMF@?$CCloserDMF@$00@@UEBA_NAEBVCDXGIModeDesc@@0@Z"}
@@ -22,8 +22,8 @@
 {"/procedure_size":241,"/rva":125796,"/size":241,"/vaddr":6442576740,"@id":"CDriverBlockList::IsAdapterDriverVersionBlocked"}
 {"/rva":602596,"/size":140,"/vaddr":6443053540,"@id":"SdbpReadMappedData"}
 {"/rva":715600,"/size":0,"/vaddr":6443166544,"@id":"_GUID_0a753dcf_c4d8_4b91_adf6_be5a60d95a76"}
-{"/rva":708792,"/size":0,"/vaddr":6443159736,"@id":"_GUID_712bd56d_86ff_4b71_91e1_c13b274ff2a2"}
-{"/rva":812496,"/size":0,"/vaddr":6443263440,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_rtcore_ntuser_synch_l1_1_0_dll"}
+{"/rva":708376,"/size":0,"/vaddr":6443159320,"@id":"_GUID_712bd56d_86ff_4b71_91e1_c13b274ff2a2"}
+{"/rva":812464,"/size":0,"/vaddr":6443263408,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_rtcore_ntuser_synch_l1_1_0_dll"}
 {"/rva":834600,"/size":0,"/vaddr":6443285544,"@id":"__hmod__ext_ms_win_ntuser_message_l1_1_0_dll"}
 {"/rva":834872,"/size":0,"/vaddr":6443285816,"@id":"__hmod__ext_ms_win_shell32_shellfolders_l1_1_0_dll"}
 {"/rva":160364,"/size":18,"/vaddr":6442611308,"@id":"__imp_load_SubtractRect"}

@@ -1,8 +1,8 @@
 {"/rva":88012,"/size":0,"/vaddr":6442538956,"@id":"??1FeatureStateManager@details@wil@@QEAA@XZ"}
-{"/rva":727808,"/size":0,"/vaddr":6443178752,"@id":"??_C@_0BH@JNFEACBL@NULL?5pguidDB?5passed?5in@"}
-{"/rva":720080,"/size":0,"/vaddr":6443171024,"@id":"??_C@_0CE@POHKCGHE@NtSetInformationProcess?5failed?5@"}
-{"/rva":738344,"/size":0,"/vaddr":6443189288,"@id":"??_C@_0CF@BLDLFBBK@Bad?5value?5type?50x?$CFlx?5for?5index?5@"}
-{"/rva":727064,"/size":0,"/vaddr":6443178008,"@id":"??_C@_0CN@BPAIAFGD@AslFileMappingGetFileKindDetail@"}
+{"/rva":727824,"/size":0,"/vaddr":6443178768,"@id":"??_C@_0BH@JNFEACBL@NULL?5pguidDB?5passed?5in@"}
+{"/rva":720088,"/size":0,"/vaddr":6443171032,"@id":"??_C@_0CE@POHKCGHE@NtSetInformationProcess?5failed?5@"}
+{"/rva":738328,"/size":0,"/vaddr":6443189272,"@id":"??_C@_0CF@BLDLFBBK@Bad?5value?5type?50x?$CFlx?5for?5index?5@"}
+{"/rva":726968,"/size":0,"/vaddr":6443177912,"@id":"??_C@_0CN@BPAIAFGD@AslFileMappingGetFileKindDetail@"}
 {"/rva":45104,"/size":0,"/vaddr":6442496048,"@id":"?CreateInstance@?$CComObject@VCDXGIFactory@@@ATL@@SAJPEAPEAV12@@Z"}
 {"/rva":338256,"/size":154,"/vaddr":6442789200,"@id":"?FindClosestMatchingMode1@CDXGIOutput@@UEAAJPEBUDXGI_MODE_DESC1@@PEAU2@PEAUIUnknown@@@Z"}
 {"/rva":424464,"/size":320,"/vaddr":6442875408,"@id":"?GetSourceSize@CDXGISwapChain@@UEAAJPEAI0@Z"}
@@ -13,7 +13,7 @@
 {"/rva":446676,"/size":116,"/vaddr":6442897620,"@id":"?reset@?$unique_storage@U?$handle_null_resource_policy@P6AHPEAX@Z$1?CloseHandle@@YAH0@Z@details@wil@@@details@wil@@QEAAXPEAX@Z"}
 {"/procedure_size":524,"/rva":137608,"/size":524,"/vaddr":6442588552,"@id":"CDXGISwapChain::~CDXGISwapChain"}
 {"/procedure_size":202,"/rva":109872,"/size":202,"/vaddr":6442560816,"@id":"CLazyModule::InsertSwapChain"}
-{"/rva":834992,"/size":0,"/vaddr":6443285936,"@id":"HotPatchSpareGlobal14"}
+{"/rva":834984,"/size":0,"/vaddr":6443285928,"@id":"HotPatchSpareGlobal14"}
 {"/rva":123552,"/size":216,"/vaddr":6442574496,"@id":"QueryUserGlobalSettings"}
 {"/rva":590200,"/size":596,"/vaddr":6443041144,"@id":"SdbpGetMatchingTextAttributes"}
 {"/rva":651848,"/size":0,"/vaddr":6443102792,"@id":"__guard_eh_cont_table"}

@@ -31,5 +31,5 @@
 {"/procedure_size":12,"/rva":193177,"/size":12,"/vaddr":6442644121,"@id":"`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::dtor$1"}
 {"/procedure_size":107,"/rva":69936,"/size":107,"/vaddr":6442520880,"@id":"std::_List_alloc<0,std::_List_base_types<CDXGISwapChain *,std::allocator<CDXGISwapChain *> > >::_Buynode0"}
 {"/procedure_size":6,"/rva":510908,"/size":6,"/vaddr":6442961852,"@id":"wil::details::lambda_call<<lambda_fc993dcf03fe33592c482812689c978f> >::release"}
-{"/rva":817192,"/size":0,"/vaddr":6443268136,"@id":"ext-ms-onecore-dcomp-l1-1-0_NULL_THUNK_DATA_DLB"}
-{"/rva":817208,"/size":0,"/vaddr":6443268152,"@id":"ext-ms-win-ntuser-rectangle-ext-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":817160,"/size":0,"/vaddr":6443268104,"@id":"ext-ms-onecore-dcomp-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":817176,"/size":0,"/vaddr":6443268120,"@id":"ext-ms-win-ntuser-rectangle-ext-l1-1-0_NULL_THUNK_DATA_DLB"}

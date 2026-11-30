@@ -1,10 +1,10 @@
 {"/rva":698936,"/size":0,"/vaddr":6443149880,"@id":"??_C@_0BC@CEPJGAND@R10G10B10X2_SNORM@"}
 {"/rva":664128,"/size":0,"/vaddr":6443115072,"@id":"??_C@_0BE@DLHHIBGN@bad_file_descriptor@"}
-{"/rva":738432,"/size":0,"/vaddr":6443189376,"@id":"??_C@_0BJ@GFHGNMMI@SdbpGetCustomSdbFileName@"}
+{"/rva":738416,"/size":0,"/vaddr":6443189360,"@id":"??_C@_0BJ@GFHGNMMI@SdbpGetCustomSdbFileName@"}
 {"/rva":662096,"/size":0,"/vaddr":6443113040,"@id":"??_C@_0BJ@NHJIIFGM@D3DKMTDestroyAllocation2@"}
-{"/rva":674352,"/size":0,"/vaddr":6443125296,"@id":"??_C@_0CB@KOMIGNHG@AslStringXmlSanitize?5failed?5?$FL?$CFx@"}
+{"/rva":674272,"/size":0,"/vaddr":6443125216,"@id":"??_C@_0CB@KOMIGNHG@AslStringXmlSanitize?5failed?5?$FL?$CFx@"}
 {"/rva":673360,"/size":0,"/vaddr":6443124304,"@id":"??_C@_0CH@ODFKIKJM@SdbInitDatabaseEx?5for?5FOD?5DxDb?5@"}
-{"/rva":708488,"/size":0,"/vaddr":6443159432,"@id":"??_C@_0DD@GGIPFIDH@QAI?5for?5KMTQAITYPE_CHECKDRIVERU@"}
+{"/rva":708584,"/size":0,"/vaddr":6443159528,"@id":"??_C@_0DD@GGIPFIDH@QAI?5for?5KMTQAITYPE_CHECKDRIVERU@"}
 {"/rva":713632,"/size":0,"/vaddr":6443164576,"@id":"??_C@_0EH@BEPFFIL@Invalid?5DisplayModeDesc?5and?5Dis@"}
 {"/rva":665656,"/size":0,"/vaddr":6443116600,"@id":"??_C@_0L@BLPOFLNJ@owner?5dead@"}
 {"/rva":693356,"/size":0,"/vaddr":6443144300,"@id":"??_C@_15EFGCAOOD@?$AAD?$AA?3@"}
@@ -22,7 +22,7 @@
 {"/rva":848368,"/size":0,"/vaddr":6443299312,"@id":"?wrapper@?1??Instance@DirectXDatabaseHelperTelemetry@@KAPEAV2@XZ@4V?$static_lazy@VDirectXDatabaseHelperTelemetry@@@details@wil@@A"}
 {"/rva":706240,"/size":0,"/vaddr":6443157184,"@id":"IDXGISwapChainPartner_PresentBuffer_Start"}
 {"/rva":599900,"/size":276,"/vaddr":6443050844,"@id":"SdbpFindNextNamedTag"}
-{"/rva":819536,"/size":0,"/vaddr":6443270480,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-sysinfo-l1-1-0"}
+{"/rva":819504,"/size":0,"/vaddr":6443270448,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-sysinfo-l1-1-0"}
 {"/rva":650048,"/size":0,"/vaddr":6443100992,"@id":"__imp_CreateMutexW"}
 {"/rva":885864,"/size":0,"/vaddr":6443336808,"@id":"__imp_SetRectRgn"}
 {"/rva":163334,"/size":18,"/vaddr":6442614278,"@id":"__imp_load_GetForegroundWindow"}

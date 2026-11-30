@@ -3,7 +3,7 @@
 {"/rva":108928,"/size":0,"/vaddr":6442559872,"@id":"??1?$CComPtr@UID3D11Texture2D@@@ATL@@QEAA@XZ"}
 {"/rva":327132,"/size":108,"/vaddr":6442778076,"@id":"??1CETWEvent_IDXGIOutput_TakeOwnership@@QEAA@XZ"}
 {"/rva":657688,"/size":0,"/vaddr":6443108632,"@id":"??_C@_06FNAJFFKA@Hybrid@"}
-{"/rva":724984,"/size":0,"/vaddr":6443175928,"@id":"??_C@_0BG@NGDGBFBB@Version?5block?5invalid@"}
+{"/rva":724888,"/size":0,"/vaddr":6443175832,"@id":"??_C@_0BG@NGDGBFBB@Version?5block?5invalid@"}
 {"/rva":664784,"/size":0,"/vaddr":6443115728,"@id":"??_C@_0BH@CAKOHOMI@argument?5list?5too?5long@"}
 {"/rva":661960,"/size":0,"/vaddr":6443112904,"@id":"??_C@_0BK@OGDEJGGH@D3DKMTSetStablePowerState@"}
 {"/rva":663248,"/size":0,"/vaddr":6443114192,"@id":"??_C@_1DE@NHMBIJHP@?$AAD?$AAX?$AAG?$AA?3?$AAP?$AAC?$AAI?$AA_?$AAV?$AAE?$AAN?$AA_?$AA?$CF?$AA0?$AA4@"}
@@ -12,9 +12,9 @@
 {"/rva":445104,"/size":40,"/vaddr":6442896048,"@id":"?UCQueryInterface@CPublicUseCountWatcher@@UEAAJKAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":446252,"/size":76,"/vaddr":6442897196,"@id":"?UpdateMaxMinRect@FullscreenPresentInfo@@QEAAX_NAEAUtagRECT@@AEBU2@@Z"}
 {"/rva":646032,"/size":0,"/vaddr":6443096976,"@id":"?_entries@?1??_GetEntries@CDXGILightweightDevice@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B"}
-{"/rva":811888,"/size":0,"/vaddr":6443262832,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntuser_uicontext_ext_l1_1_0_dll"}
+{"/rva":811856,"/size":0,"/vaddr":6443262800,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntuser_uicontext_ext_l1_1_0_dll"}
 {"/rva":885808,"/size":0,"/vaddr":6443336752,"@id":"__imp_GetDeviceCaps"}
-{"/rva":742712,"/size":0,"/vaddr":6443193656,"@id":"__real@3d000000"}
+{"/rva":742680,"/size":0,"/vaddr":6443193624,"@id":"__real@3d000000"}
 {"/rva":164172,"/size":0,"/vaddr":6442615116,"@id":"__tailMerge_ext_ms_win_ntuser_private_l1_1_1_dll"}
 {"/procedure_size":12,"/rva":456346,"/size":12,"/vaddr":6442907290,"@id":"`CDXGIAdapter::RegisterVideoMemoryBudgetChangeNotificationEvent'::`1'::dtor$0"}
 {"/procedure_size":56,"/rva":461545,"/size":56,"/vaddr":6442912489,"@id":"`CDXGIIndirectSwapChain::AddBuffer'::`1'::catch$5"}

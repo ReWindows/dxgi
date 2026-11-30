@@ -1,12 +1,12 @@
 {"/rva":41920,"/size":132,"/vaddr":6442492864,"@id":"??0CAtlComModule@ATL@@QEAA@XZ"}
 {"/rva":358648,"/size":28,"/vaddr":6442809592,"@id":"??1bad_alloc@std@@UEAA@XZ"}
 {"/rva":696728,"/size":0,"/vaddr":6443147672,"@id":"??_C@_07NFANNNEC@UNKNOWN@"}
-{"/rva":730936,"/size":0,"/vaddr":6443181880,"@id":"??_C@_0BC@NKFEAICB@SdbGetTagDataSize@"}
+{"/rva":730912,"/size":0,"/vaddr":6443181856,"@id":"??_C@_0BC@NKFEAICB@SdbGetTagDataSize@"}
 {"/rva":705784,"/size":0,"/vaddr":6443156728,"@id":"??_C@_0BI@CFPLBAOH@invalid?5string?5position@"}
-{"/rva":737680,"/size":0,"/vaddr":6443188624,"@id":"??_C@_0CC@POIAEFHB@Invalid?5sdb?5lookup?5buffer?5reque@"}
-{"/rva":708448,"/size":0,"/vaddr":6443159392,"@id":"??_C@_0CE@HHOBGNNA@OsThunkDDIOpenAdapterFromDevice@"}
+{"/rva":737656,"/size":0,"/vaddr":6443188600,"@id":"??_C@_0CC@POIAEFHB@Invalid?5sdb?5lookup?5buffer?5reque@"}
+{"/rva":708544,"/size":0,"/vaddr":6443159488,"@id":"??_C@_0CE@HHOBGNNA@OsThunkDDIOpenAdapterFromDevice@"}
 {"/rva":667856,"/size":0,"/vaddr":6443118800,"@id":"??_C@_1EA@MBNDIBGH@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAn?$AAt?$AAu?$AAs@"}
-{"/rva":737840,"/size":0,"/vaddr":6443188784,"@id":"??_C@_1KK@JIFOLFGD@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
+{"/rva":737824,"/size":0,"/vaddr":6443188768,"@id":"??_C@_1KK@JIFOLFGD@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
 {"/rva":79084,"/size":0,"/vaddr":6442530028,"@id":"?EnsureSubscribedToFeatureConfigurationChangesImpl@EnabledStateManager@details@wil@@AEAAIXZ"}
 {"/rva":421876,"/size":168,"/vaddr":6442872820,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_WindowAndDisplayMismatchShim@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
 {"/rva":32748,"/size":0,"/vaddr":6442483692,"@id":"?Init@OcclusionModuleData@@QEAAXXZ"}
@@ -24,4 +24,4 @@
 {"/procedure_size":37,"/rva":392805,"/size":37,"/vaddr":6442843749,"@id":"`CDXGIFactory::EnumOutputByLuid'::`1'::catch$4"}
 {"/procedure_size":104,"/rva":32364,"/size":104,"/vaddr":6442483308,"@id":"std::_Tree<std::_Tmap_traits<_LUID,int,std::less<_LUID>,std::allocator<std::pair<_LUID const ,int> >,0> >::_Insert_hint<std::pair<_LUID const ,int> &,std::_Tree_node<std::pair<_LUID const ,int>,void *> *>"}
 {"/procedure_size":176,"/rva":124776,"/size":176,"/vaddr":6442575720,"@id":"wil::details::FeatureImpl<__WilFeatureTraits_Feature_DXGI_eFSE_Enablement_Policy>::ReportVariantUsage"}
-{"/rva":817976,"/size":0,"/vaddr":6443268920,"@id":"ext-ms-win-ntuser-private-l1-1-1_NULL_THUNK_DATA_DLB"}
+{"/rva":817944,"/size":0,"/vaddr":6443268888,"@id":"ext-ms-win-ntuser-private-l1-1-1_NULL_THUNK_DATA_DLB"}

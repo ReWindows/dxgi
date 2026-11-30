@@ -5,11 +5,11 @@
 {"/rva":289476,"/size":0,"/vaddr":6442740420,"@id":"??1?$vector@EV?$allocator@E@std@@@std@@QEAA@XZ"}
 {"/rva":697712,"/size":0,"/vaddr":6443148656,"@id":"??_C@_09MDENFGED@R8G8_UINT@"}
 {"/rva":663744,"/size":0,"/vaddr":6443114688,"@id":"??_C@_0BB@FCMFBGOM@invalid?5argument@"}
-{"/rva":721392,"/size":0,"/vaddr":6443172336,"@id":"??_C@_0BO@MJBMPELG@RtlGUIDFromString?5failed?5?$FL?$CFx?$FN@"}
-{"/rva":672480,"/size":0,"/vaddr":6443123424,"@id":"??_C@_0CF@GKOGIDHL@User?5GpuPreference?5value?5is?5inv@"}
-{"/rva":721680,"/size":0,"/vaddr":6443172624,"@id":"??_C@_0CJ@FKBOKAKO@Ansi?5string?5is?5too?5long?5to?5conv@"}
-{"/rva":732160,"/size":0,"/vaddr":6443183104,"@id":"??_C@_0CN@HKBNFJHO@Unable?5to?5allocate?5memory?5for?5d@"}
-{"/rva":737296,"/size":0,"/vaddr":6443188240,"@id":"??_C@_1BI@KKFMLODM@?$AAm?$AAs?$AAi?$AAm?$AAa?$AAi?$AAn?$AA?4?$AAs?$AAd?$AAb@"}
+{"/rva":721416,"/size":0,"/vaddr":6443172360,"@id":"??_C@_0BO@MJBMPELG@RtlGUIDFromString?5failed?5?$FL?$CFx?$FN@"}
+{"/rva":672568,"/size":0,"/vaddr":6443123512,"@id":"??_C@_0CF@GKOGIDHL@User?5GpuPreference?5value?5is?5inv@"}
+{"/rva":721632,"/size":0,"/vaddr":6443172576,"@id":"??_C@_0CJ@FKBOKAKO@Ansi?5string?5is?5too?5long?5to?5conv@"}
+{"/rva":732144,"/size":0,"/vaddr":6443183088,"@id":"??_C@_0CN@HKBNFJHO@Unable?5to?5allocate?5memory?5for?5d@"}
+{"/rva":737272,"/size":0,"/vaddr":6443188216,"@id":"??_C@_1BI@KKFMLODM@?$AAm?$AAs?$AAi?$AAm?$AAa?$AAi?$AAn?$AA?4?$AAs?$AAd?$AAb@"}
 {"/rva":275888,"/size":0,"/vaddr":6442726832,"@id":"??_G_System_error_category@std@@UEAAPEAXI@Z"}
 {"/rva":109872,"/size":0,"/vaddr":6442560816,"@id":"?InsertSwapChain@CLazyModule@@QEAAJPEAVCDXGISwapChain@@@Z"}
 {"/rva":120800,"/size":160,"/vaddr":6442571744,"@id":"?IsCurrent@CDXGIFactory@@UEAAHXZ"}
@@ -25,4 +25,4 @@
 {"/procedure_size":206,"/rva":60328,"/size":206,"/vaddr":6442511272,"@id":"std::vector<SOutputDesc,std::allocator<SOutputDesc> >::vector<SOutputDesc,std::allocator<SOutputDesc> >"}
 {"/procedure_size":205,"/rva":79648,"/size":205,"/vaddr":6442530592,"@id":"wil_StagingConfig_QueryFeatureState"}
 {"/rva":885736,"/size":0,"/vaddr":6443336680,"@id":"ext-ms-win-ntuser-window-l1-1-1_NULL_THUNK_DATA_DLA"}
-{"/rva":817504,"/size":0,"/vaddr":6443268448,"@id":"ext-ms-win-rtcore-gdi-object-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":817472,"/size":0,"/vaddr":6443268416,"@id":"ext-ms-win-rtcore-gdi-object-l1-1-0_NULL_THUNK_DATA_DLB"}

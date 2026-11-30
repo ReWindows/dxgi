@@ -1,5 +1,5 @@
 {"/rva":708272,"/size":0,"/vaddr":6443159216,"@id":"??_C@_0DB@BDLNFOML@Unexpected?5result?5from?5MsgWaitF@"}
-{"/rva":672400,"/size":0,"/vaddr":6443123344,"@id":"??_C@_0EN@FILBFGLC@onecore?2windows?2directx?2databas@"}
+{"/rva":672368,"/size":0,"/vaddr":6443123312,"@id":"??_C@_0EN@FILBFGLC@onecore?2windows?2directx?2databas@"}
 {"/rva":694992,"/size":0,"/vaddr":6443145936,"@id":"??_C@_1BI@HCCAONKE@?$AAF?$AAi?$AAl?$AAe?$AAV?$AAe?$AAr?$AAs?$AAi?$AAo?$AAn@"}
 {"/rva":300480,"/size":64,"/vaddr":6442751424,"@id":"??_G?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@UEAAPEAXI@Z"}
 {"/rva":415884,"/size":148,"/vaddr":6442866828,"@id":"?EmulateDirtyRectPresentVistaBlt@CDXGISwapChain@@QEAAJPEBUtagRECT@@IPEAU2@PEBUSUBRESOURCE_BLT_MAP@@_K@Z"}
@@ -9,7 +9,7 @@
 {"/rva":42256,"/size":32,"/vaddr":6442493200,"@id":"?WddmVersion@CDXGIBaseAdapter@@UEAA?AW4_QAI_DRIVERVERSION@@XZ"}
 {"/procedure_size":40,"/rva":553069,"/size":40,"/vaddr":6443004013,"@id":"AslpFileGetChecksum$filt$0"}
 {"/rva":545024,"/size":556,"/vaddr":6442995968,"@id":"AslpPathWildcardAllocMatchNode"}
-{"/rva":812016,"/size":0,"/vaddr":6443262960,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_draw_l1_1_0_dll"}
+{"/rva":811984,"/size":0,"/vaddr":6443262928,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_draw_l1_1_0_dll"}
 {"/rva":160593,"/size":18,"/vaddr":6442611537,"@id":"__imp_load_QueryDisplayConfig"}
 {"/procedure_size":12,"/rva":306857,"/size":12,"/vaddr":6442757801,"@id":"`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC1>'::`1'::dtor$1"}
 {"/procedure_size":12,"/rva":417522,"/size":12,"/vaddr":6442868466,"@id":"`CDXGISwapChain::EnsureChildDeviceInternal'::`1'::dtor$1"}

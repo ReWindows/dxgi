@@ -2,10 +2,10 @@
 {"/rva":42420,"/size":0,"/vaddr":6442493364,"@id":"??1?$CComObject@VCDXGIOutput@@@ATL@@UEAA@XZ"}
 {"/rva":484088,"/size":64,"/vaddr":6442935032,"@id":"??1CProtectFinalConstruct@?$CUseCountedObject@VCD3D12Fence@@@@QEAA@XZ"}
 {"/rva":698736,"/size":0,"/vaddr":6443149680,"@id":"??_C@_0BC@KAIFEACE@D16_UNORM_S8_UINT@"}
-{"/rva":723728,"/size":0,"/vaddr":6443174672,"@id":"??_C@_0BK@JBDFECNJ@File?5mapping?5invalid?5?$FL?$CFx?$FN@"}
+{"/rva":723776,"/size":0,"/vaddr":6443174720,"@id":"??_C@_0BK@JBDFECNJ@File?5mapping?5invalid?5?$FL?$CFx?$FN@"}
 {"/rva":670632,"/size":0,"/vaddr":6443121576,"@id":"??_C@_0BN@DAMPDNCI@GameConfigStore?5API?5failure?4@"}
-{"/rva":738224,"/size":0,"/vaddr":6443189168,"@id":"??_C@_0CN@BBNCHMCF@Bad?5value?5for?5?$CC?$CFws?$CC?5?9?$DO?5?$CC?$CFws?$CC?5fo@"}
-{"/rva":725064,"/size":0,"/vaddr":6443176008,"@id":"??_C@_1DE@OJGPGHCL@?$AA?2?$AAS?$AAt?$AAr?$AAi?$AAn?$AAg?$AAF?$AAi?$AAl?$AAe?$AAI?$AAn?$AAf?$AAo@"}
+{"/rva":738208,"/size":0,"/vaddr":6443189152,"@id":"??_C@_0CN@BBNCHMCF@Bad?5value?5for?5?$CC?$CFws?$CC?5?9?$DO?5?$CC?$CFws?$CC?5fo@"}
+{"/rva":725144,"/size":0,"/vaddr":6443176088,"@id":"??_C@_1DE@OJGPGHCL@?$AA?2?$AAS?$AAt?$AAr?$AAi?$AAn?$AAg?$AAF?$AAi?$AAl?$AAe?$AAI?$AAn?$AAf?$AAo@"}
 {"/rva":492336,"/size":64,"/vaddr":6442943280,"@id":"?GetMultiplaneOverlayCaps@CD3D12Device@@UEAAJIPEAUDXGI_MULTIPLANE_OVERLAY_CAPS@@PEAH@Z"}
 {"/rva":278832,"/size":256,"/vaddr":6442729776,"@id":"?GetThreadContext@ThreadFailureCallbackHolder@details@wil@@SA_NPEAUFailureInfo@3@PEAV123@PEAD_K@Z"}
 {"/rva":140416,"/size":0,"/vaddr":6442591360,"@id":"?SetFullscreenState@CDXGISwapChain@@UEAAJHPEAUIDXGIOutput@@@Z"}
@@ -20,6 +20,6 @@
 {"/rva":166189,"/size":139,"/vaddr":6442617133,"@id":"__imp_load_GetCurrentDpiInfo"}
 {"/rva":163617,"/size":18,"/vaddr":6442614561,"@id":"__imp_load_RegisterClassA"}
 {"/procedure_size":273,"/rva":34588,"/size":273,"/vaddr":6442485532,"@id":"std::vector<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<SGuid const ,CPrivateData> > > >,std::_Wrap_alloc<std::allocator<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<SGuid const ,CPrivateData> > > > > > >::_Insert_n"}
-{"/rva":813208,"/size":0,"/vaddr":6443264152,"@id":"api-ms-win-core-winrt-error-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":813176,"/size":0,"/vaddr":6443264120,"@id":"api-ms-win-core-winrt-error-l1-1-0_NULL_THUNK_DATA_DLN"}
 {"/rva":885800,"/size":0,"/vaddr":6443336744,"@id":"ext-ms-win-ntuser-windowclass-l1-1-0_NULL_THUNK_DATA_DLA"}
 {"/rva":885832,"/size":0,"/vaddr":6443336776,"@id":"ext-ms-win-rtcore-gdi-object-l1-1-0_NULL_THUNK_DATA_DLA"}

@@ -4,8 +4,8 @@
 {"/rva":643384,"/size":0,"/vaddr":6443094328,"@id":"??_7?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@6BIDXGIOutputPartner@@@"}
 {"/rva":646200,"/size":0,"/vaddr":6443097144,"@id":"??_7?$CUseCountedObject@VCD3D12Fence@@@@6BIDXGIFenceInternal@@@"}
 {"/rva":705712,"/size":0,"/vaddr":6443156656,"@id":"??_C@_07DCLBNMLN@generic@"}
-{"/rva":719328,"/size":0,"/vaddr":6443170272,"@id":"??_C@_0CD@LDGCFCIP@RtlInitUnicodeStringEx?5failed?5?$FL@"}
-{"/rva":732120,"/size":0,"/vaddr":6443183064,"@id":"??_C@_13JOFGPIOO@?$AA?4@"}
+{"/rva":719336,"/size":0,"/vaddr":6443170280,"@id":"??_C@_0CD@LDGCFCIP@RtlInitUnicodeStringEx?5failed?5?$FL@"}
+{"/rva":732104,"/size":0,"/vaddr":6443183048,"@id":"??_C@_13JOFGPIOO@?$AA?4@"}
 {"/rva":155936,"/size":0,"/vaddr":6442606880,"@id":"??_Eout_of_range@std@@UEAAPEAXI@Z"}
 {"/rva":171280,"/size":12,"/vaddr":6442622224,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$Implements@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$ITypedEventHandler@PEAVCompositorController@Core@Composition@UI@Windows@@PEAUIInspectable@@@Foundation@Windows@@VFtmBase@23@@23@@Details@WRL@Microsoft@@W7EAAKXZ"}
 {"/rva":361172,"/size":663,"/vaddr":6442812116,"@id":"?ETWRundown@CLazyModule@@QEAAXXZ"}

@@ -4,11 +4,11 @@
 {"/rva":505664,"/size":104,"/vaddr":6442956608,"@id":"??1Completer@?$static_lazy@VDirectXDatabaseHelperLogging@@@details@wil@@QEAA@XZ"}
 {"/rva":714752,"/size":0,"/vaddr":6443165696,"@id":"??_C@_0BG@NHMENJCF@D3DKMTCreateSwapChain@"}
 {"/rva":658312,"/size":0,"/vaddr":6443109256,"@id":"??_C@_0BH@HOCECBJL@D3DKMTCreateOutputDupl@"}
-{"/rva":729000,"/size":0,"/vaddr":6443179944,"@id":"??_C@_0BM@DEACGBBP@Failed?5to?5open?5the?5database@"}
-{"/rva":740304,"/size":0,"/vaddr":6443191248,"@id":"??_C@_0BM@GAEKEDHL@Index?5missing?5TAG_INDEX_TAG@"}
+{"/rva":729104,"/size":0,"/vaddr":6443180048,"@id":"??_C@_0BM@DEACGBBP@Failed?5to?5open?5the?5database@"}
+{"/rva":740288,"/size":0,"/vaddr":6443191232,"@id":"??_C@_0BM@GAEKEDHL@Index?5missing?5TAG_INDEX_TAG@"}
 {"/rva":659792,"/size":0,"/vaddr":6443110736,"@id":"??_C@_0BM@NCADCKIN@SetupDiEnumDeviceInterfaces@"}
 {"/rva":657696,"/size":0,"/vaddr":6443108640,"@id":"??_C@_0BP@JNOHIJEG@FullscreenProxyWindowPromotion@"}
-{"/rva":723856,"/size":0,"/vaddr":6443174800,"@id":"??_C@_0CJ@PBGCEEG@AslFileMappingGetImageTypeEx?5fa@"}
+{"/rva":723872,"/size":0,"/vaddr":6443174816,"@id":"??_C@_0CJ@PBGCEEG@AslFileMappingGetImageTypeEx?5fa@"}
 {"/rva":662552,"/size":0,"/vaddr":6443113496,"@id":"??_C@_0CK@FIAHEAHF@D3DKMTSignalSynchronizationObje@"}
 {"/rva":715456,"/size":0,"/vaddr":6443166400,"@id":"??_C@_1DG@DGGODPIP@?$AAI?$AAn?$AAt?$AAe?$AAr?$AAn?$AAa?$AAl?$AA?5?$AAD?$AAX?$AAG?$AAI?$AA?5?$AAC@"}
 {"/rva":172448,"/size":16,"/vaddr":6442623392,"@id":"?AddRef@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WHA@EAAKXZ"}
@@ -25,7 +25,7 @@
 {"/procedure_size":96,"/rva":84448,"/size":96,"/vaddr":6442535392,"@id":"StringVPrintfWorkerW"}
 {"/rva":709024,"/size":0,"/vaddr":6443159968,"@id":"_GUID_aba496dd_b617_4cb8_a866_bc44d7eb1fa2"}
 {"/rva":849084,"/size":0,"/vaddr":6443300028,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxulmvxlivfzkUdrmwldhUwrivxgcUwctUxlnnlmUivtrhgibdzgxsviUlyquivUznwGEUkxsOlyq@RegistryWatcher"}
-{"/rva":819436,"/size":0,"/vaddr":6443270380,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-synch-l1-2-1"}
+{"/rva":819404,"/size":0,"/vaddr":6443270348,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-synch-l1-2-1"}
 {"/rva":885992,"/size":0,"/vaddr":6443336936,"@id":"__imp_DisplayConfigGetDeviceInfo"}
 {"/rva":166934,"/size":0,"/vaddr":6442617878,"@id":"__tailMerge_ext_ms_win_dwmapidxgi_ext_l1_1_1_dll"}
 {"/rva":162973,"/size":0,"/vaddr":6442613917,"@id":"__tailMerge_ext_ms_win_ntuser_window_l1_1_1_dll"}

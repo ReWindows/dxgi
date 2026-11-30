@@ -1,6 +1,6 @@
 {"/rva":358264,"/size":120,"/vaddr":6442809208,"@id":"??1CDriverBlockList@@QEAA@XZ"}
-{"/rva":719264,"/size":0,"/vaddr":6443170208,"@id":"??_C@_0BK@GEIFCLB@AslRegistryGetUInt32_UStr@"}
-{"/rva":736464,"/size":0,"/vaddr":6443187408,"@id":"??_C@_0EO@JEMFMFJL@Trying?5to?5read?5mapped?5data?5past@"}
+{"/rva":719272,"/size":0,"/vaddr":6443170216,"@id":"??_C@_0BK@GEIFCLB@AslRegistryGetUInt32_UStr@"}
+{"/rva":736336,"/size":0,"/vaddr":6443187280,"@id":"??_C@_0EO@JEMFMFJL@Trying?5to?5read?5mapped?5data?5past@"}
 {"/rva":665496,"/size":0,"/vaddr":6443116440,"@id":"??_C@_0N@POEIPGGF@not?5a?5socket@"}
 {"/rva":699512,"/size":0,"/vaddr":6443150456,"@id":"??_C@_0P@BDEHLNFJ@ASTC_8X6_UNORM@"}
 {"/rva":134544,"/size":32,"/vaddr":6442585488,"@id":"?CreateSwapPoolInternal@CDXGIFactory@@UEAAJPEAUIUnknown@@PEBXPEAPEAU2@@Z"}
@@ -20,7 +20,7 @@
 {"/rva":715152,"/size":0,"/vaddr":6443166096,"@id":"_GUID_8346a835_a87d_42de_80d3_404471a7989c"}
 {"/rva":884960,"/size":0,"/vaddr":6443335904,"@id":"__imp_D3DKMTSetVidPnSourceHwProtection"}
 {"/rva":651176,"/size":0,"/vaddr":6443102120,"@id":"__imp_RtlGetVersion"}
-{"/rva":742736,"/size":0,"/vaddr":6443193680,"@id":"__real@4019999a"}
+{"/rva":742704,"/size":0,"/vaddr":6443193648,"@id":"__real@4019999a"}
 {"/procedure_size":12,"/rva":194215,"/size":12,"/vaddr":6442645159,"@id":"`ATL::CComCreator<ATL::CComCachedTearOffObject<CDXGISwapChainDWMLegacy> >::CreateInstance'::`1'::dtor$0"}
 {"/procedure_size":12,"/rva":462743,"/size":12,"/vaddr":6442913687,"@id":"`ATL::CComObject<CDXGILightweightDevice>::CreateInstance'::`1'::dtor$0"}
 {"/procedure_size":55,"/rva":190011,"/size":55,"/vaddr":6442640955,"@id":"`CDXGIFactory::EnumAdapterImpl'::`1'::catch$6"}

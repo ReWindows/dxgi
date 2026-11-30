@@ -4,10 +4,10 @@
 {"/rva":644136,"/size":0,"/vaddr":6443095080,"@id":"??_7CSourceBitsDIBSection@@6B@"}
 {"/rva":635656,"/size":0,"/vaddr":6443086600,"@id":"??_7_Generic_error_category@std@@6B@"}
 {"/rva":698888,"/size":0,"/vaddr":6443149832,"@id":"??_C@_0BH@MKCKCMMO@R10G10B10A2_UNORM_SRGB@"}
-{"/rva":736152,"/size":0,"/vaddr":6443187096,"@id":"??_C@_0BH@OMOHPKII@Failed?5to?5get?5root?5tag@"}
+{"/rva":736112,"/size":0,"/vaddr":6443187056,"@id":"??_C@_0BH@OMOHPKII@Failed?5to?5get?5root?5tag@"}
 {"/rva":663152,"/size":0,"/vaddr":6443114096,"@id":"??_C@_0BM@JGIECGKA@CreateDXGIFactory2Generated@"}
-{"/rva":742024,"/size":0,"/vaddr":6443192968,"@id":"??_C@_0CH@BKGLEDLN@FindFirstFile?5failed?5for?5?$CFws?5?$FLG@"}
-{"/rva":724096,"/size":0,"/vaddr":6443175040,"@id":"??_C@_0CK@DPLOEAPE@AslpFileGetHeaderAttributesPE?5f@"}
+{"/rva":741968,"/size":0,"/vaddr":6443192912,"@id":"??_C@_0CH@BKGLEDLN@FindFirstFile?5failed?5for?5?$CFws?5?$FLG@"}
+{"/rva":724176,"/size":0,"/vaddr":6443175120,"@id":"??_C@_0CK@DPLOEAPE@AslpFileGetHeaderAttributesPE?5f@"}
 {"/rva":712544,"/size":0,"/vaddr":6443163488,"@id":"??_C@_0EG@BCNNGPPO@CheckMultiplaneOverlaySupportIn@"}
 {"/rva":484736,"/size":0,"/vaddr":6442935680,"@id":"??_E?$CUseCountedObject@VCD3D12Resource@@@@UEAAPEAXI@Z"}
 {"/rva":33744,"/size":160,"/vaddr":6442484688,"@id":"?CreateDXGIFactoryActualImpl@@YAJAEBU_GUID@@PEAPEAX@Z"}
@@ -21,6 +21,6 @@
 {"/rva":562296,"/size":540,"/vaddr":6443013240,"@id":"AslpFileVerQueryBlock"}
 {"/procedure_size":206,"/rva":36224,"/size":206,"/vaddr":6442487168,"@id":"CreateDXGIFactoryActualImpl2"}
 {"/rva":831488,"/size":0,"/vaddr":6443282432,"@id":"DXGIEtwProviderGuid_Context"}
-{"/rva":811856,"/size":0,"/vaddr":6443262800,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_rtcore_ntuser_sysparams_l1_1_0_dll"}
+{"/rva":811824,"/size":0,"/vaddr":6443262768,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_rtcore_ntuser_sysparams_l1_1_0_dll"}
 {"/rva":834696,"/size":0,"/vaddr":6443285640,"@id":"__hmod__ext_ms_win_ntuser_gui_l1_1_0_dll"}
 {"/rva":649464,"/size":0,"/vaddr":6443100408,"@id":"api-ms-win-core-file-l1-1-0_NULL_THUNK_DATA"}

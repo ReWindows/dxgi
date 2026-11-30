@@ -1,7 +1,7 @@
 {"/rva":308812,"/size":148,"/vaddr":6442759756,"@id":"??$StretchScanline@$09$0FF@@@YAXPEAEII0II@Z"}
 {"/rva":646480,"/size":0,"/vaddr":6443097424,"@id":"??_7?$CUseCountedObject@VCD3D12Resource@@@@6BIDXGIResource1@@@"}
-{"/rva":735040,"/size":0,"/vaddr":6443185984,"@id":"??_C@_0CM@KNENAJOM@Failed?5to?5find?5Attribute?5to?5use@"}
-{"/rva":739824,"/size":0,"/vaddr":6443190768,"@id":"??_C@_0CP@NDDLDDHN@Failed?5to?5get?5an?5index?5for?5tag?5@"}
+{"/rva":735024,"/size":0,"/vaddr":6443185968,"@id":"??_C@_0CM@KNENAJOM@Failed?5to?5find?5Attribute?5to?5use@"}
+{"/rva":739808,"/size":0,"/vaddr":6443190752,"@id":"??_C@_0CP@NDDLDDHN@Failed?5to?5get?5an?5index?5for?5tag?5@"}
 {"/rva":669128,"/size":0,"/vaddr":6443120072,"@id":"??_C@_1CK@CBPMMHFK@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAm?$AAf?$AA?9?$AAp?$AAa?$AAl?$AA?9?$AAl@"}
 {"/rva":170944,"/size":0,"/vaddr":6442621888,"@id":"?AddRef@?$CComObject@VCDXGIAdapter@@@ATL@@W7EAAKXZ"}
 {"/rva":451920,"/size":144,"/vaddr":6442902864,"@id":"?GetFrontBufferRenderingCapability@CDXGISwapChain@@UEAA?AW4DXGI_FRONT_BUFFER_RENDERING_CAPABILITY@@XZ"}

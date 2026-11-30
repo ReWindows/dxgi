@@ -1,12 +1,12 @@
 {"/rva":309108,"/size":0,"/vaddr":6442760052,"@id":"??$StretchScanline@$09$0FI@@@YAXPEAEII0II@Z"}
 {"/rva":68164,"/size":0,"/vaddr":6442519108,"@id":"??$_Sort@PEAU?$pair@PEBUSAdapterDesc@@I@std@@_JVAdapterPerfSorter@@@std@@YAXPEAU?$pair@PEBUSAdapterDesc@@I@0@0_JVAdapterPerfSorter@@@Z"}
-{"/rva":734208,"/size":0,"/vaddr":6443185152,"@id":"??_C@_0BG@PMEDILFH@SdbpCheckMatchingText@"}
-{"/rva":720144,"/size":0,"/vaddr":6443171088,"@id":"??_C@_0BI@PJFNHHGO@AslHardErrorModeDisable@"}
+{"/rva":734192,"/size":0,"/vaddr":6443185136,"@id":"??_C@_0BG@PMEDILFH@SdbpCheckMatchingText@"}
+{"/rva":720152,"/size":0,"/vaddr":6443171096,"@id":"??_C@_0BI@PJFNHHGO@AslHardErrorModeDisable@"}
 {"/rva":659608,"/size":0,"/vaddr":6443110552,"@id":"??_C@_0BO@KHIJPDMA@DisableProcessWindowsGhosting@"}
 {"/rva":730520,"/size":0,"/vaddr":6443181464,"@id":"??_C@_0CC@HDCHADND@Can?8t?5find?5LIBRARY?5tag?5in?5main?5@"}
-{"/rva":722880,"/size":0,"/vaddr":6443173824,"@id":"??_C@_0CH@MMHNBCOF@Failed?5to?5compute?5the?5path?5leng@"}
-{"/rva":721896,"/size":0,"/vaddr":6443172840,"@id":"??_C@_0CJ@HGKEFLOG@RtlUnicodeStringToAnsiString?5fa@"}
-{"/rva":734664,"/size":0,"/vaddr":6443185608,"@id":"??_C@_0DO@BALLOGPG@SdbpCheckRuntimePlatformImpl?5fa@"}
+{"/rva":722968,"/size":0,"/vaddr":6443173912,"@id":"??_C@_0CH@MMHNBCOF@Failed?5to?5compute?5the?5path?5leng@"}
+{"/rva":721928,"/size":0,"/vaddr":6443172872,"@id":"??_C@_0CJ@HGKEFLOG@RtlUnicodeStringToAnsiString?5fa@"}
+{"/rva":734648,"/size":0,"/vaddr":6443185592,"@id":"??_C@_0DO@BALLOGPG@SdbpCheckRuntimePlatformImpl?5fa@"}
 {"/rva":419648,"/size":224,"/vaddr":6442870592,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGIEnableFullScreenInRemoteSession@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
 {"/rva":131216,"/size":0,"/vaddr":6442582160,"@id":"?_Tidy@?$vector@UDISPLAYCONFIG_MODE_INFO@@V?$allocator@UDISPLAYCONFIG_MODE_INFO@@@std@@@std@@IEAAXXZ"}
 {"/rva":640000,"/size":0,"/vaddr":6443090944,"@id":"?_entries@?1??_GetEntries@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGILightweightDevice@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B"}

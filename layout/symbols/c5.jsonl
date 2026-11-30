@@ -18,7 +18,7 @@
 {"/rva":670080,"/size":0,"/vaddr":6443121024,"@id":"EventReCreateSwapChainBufferForHardwareProtection"}
 {"/procedure_size":29,"/rva":132104,"/size":29,"/vaddr":6442583048,"@id":"SdbHelper::ReleaseDatabase"}
 {"/rva":585248,"/size":312,"/vaddr":6443036192,"@id":"SdbpCheckMatchingText"}
-{"/rva":708120,"/size":0,"/vaddr":6443159064,"@id":"_GUID_30961379_4609_4a41_998e_54fe567ee0c1"}
+{"/rva":708160,"/size":0,"/vaddr":6443159104,"@id":"_GUID_30961379_4609_4a41_998e_54fe567ee0c1"}
 {"/rva":650312,"/size":0,"/vaddr":6443101256,"@id":"__imp_WaitForThreadpoolTimerCallbacks"}
 {"/rva":669184,"/size":0,"/vaddr":6443120128,"@id":"__sz_ext_ms_mf_pal_l2_1_0_dll"}
 {"/procedure_size":114,"/rva":82304,"/size":114,"/vaddr":6442533248,"@id":"wil::details::WilApiImpl_GetFeatureVariant"}

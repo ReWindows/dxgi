@@ -1,11 +1,11 @@
 {"/rva":358676,"/size":0,"/vaddr":6442809620,"@id":"??4?$ComPtr@UIDCompositionDevice@@@WRL@Microsoft@@QEAAAEAV012@AEBV012@@Z"}
 {"/rva":635704,"/size":0,"/vaddr":6443086648,"@id":"??_7error_category@std@@6B@"}
 {"/rva":663488,"/size":0,"/vaddr":6443114432,"@id":"??_C@_0BA@HJFBIPMP@?$CIUnknown?3?50x?$CFx?$CJ@"}
-{"/rva":723584,"/size":0,"/vaddr":6443174528,"@id":"??_C@_0CB@GHEHFDAF@AslFileMappingEnsure?5failed?5?$FL?$CFx@"}
-{"/rva":732760,"/size":0,"/vaddr":6443183704,"@id":"??_C@_0CC@CENPHDLK@SdbpGetRegistryMatchingAttribut@"}
+{"/rva":723568,"/size":0,"/vaddr":6443174512,"@id":"??_C@_0CB@GHEHFDAF@AslFileMappingEnsure?5failed?5?$FL?$CFx@"}
+{"/rva":732744,"/size":0,"/vaddr":6443183688,"@id":"??_C@_0CC@CENPHDLK@SdbpGetRegistryMatchingAttribut@"}
 {"/rva":710664,"/size":0,"/vaddr":6443161608,"@id":"??_C@_0M@GMDHMDJJ@?4?4?4_DISCARD@"}
 {"/rva":669080,"/size":0,"/vaddr":6443120024,"@id":"??_C@_1CK@JJEAKADP@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAm?$AAf?$AA?9?$AAp?$AAa?$AAl?$AA?9?$AAl@"}
-{"/rva":718056,"/size":0,"/vaddr":6443169000,"@id":"??_C@_1DA@NDENMJEC@?$AAC?$AAo?$AAm?$AAm?$AAo?$AAn?$AAP?$AAr?$AAo?$AAg?$AAr?$AAa?$AAm?$AAF?$AAi@"}
+{"/rva":717976,"/size":0,"/vaddr":6443168920,"@id":"??_C@_1DA@NDENMJEC@?$AAC?$AAo?$AAm?$AAm?$AAo?$AAn?$AAP?$AAr?$AAo?$AAg?$AAr?$AAa?$AAm?$AAF?$AAi@"}
 {"/rva":383824,"/size":64,"/vaddr":6442834768,"@id":"??_G?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@UEAAPEAXI@Z"}
 {"/rva":18432,"/size":0,"/vaddr":6442469376,"@id":"?CheckPresentDurationSupport@CDXGISwapChain@@UEAAJIPEAI0@Z"}
 {"/rva":487344,"/size":156,"/vaddr":6442938288,"@id":"?CreateInstance@?$CUseCountedObject@VCD3D12Resource@@@@SAXAEBUTConstructorArgs@CD3D12Resource@@PEAUILockOwner@@PEAX2AEBU_GUID@@PEAPEAX@Z"}
@@ -16,7 +16,7 @@
 {"/procedure_size":25,"/rva":4704,"/size":25,"/vaddr":6442455648,"@id":"ATL::`dynamic initializer for '_AtlBaseModule''"}
 {"/procedure_size":40,"/rva":550400,"/size":40,"/vaddr":6443001344,"@id":"AslpFileMappingGetFileKind$filt$0"}
 {"/rva":579684,"/size":180,"/vaddr":6443030628,"@id":"SdbCheckForChildRuntimePlatform"}
-{"/rva":811192,"/size":0,"/vaddr":6443262136,"@id":"_CT??_R0?AVlength_error@std@@@8??0length_error@std@@QEAA@AEBV01@@Z24"}
+{"/rva":811160,"/size":0,"/vaddr":6443262104,"@id":"_CT??_R0?AVlength_error@std@@@8??0length_error@std@@QEAA@AEBV01@@Z24"}
 {"/rva":705478,"/size":0,"/vaddr":6443156422,"@id":"_TraceLoggingMetadataEnd"}
 {"/rva":649680,"/size":0,"/vaddr":6443100624,"@id":"__imp_FormatMessageW"}
 {"/procedure_size":12,"/rva":394719,"/size":12,"/vaddr":6442845663,"@id":"`FullscreenWatchdogThreadWorker'::`1'::dtor$0"}

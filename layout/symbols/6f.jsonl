@@ -20,4 +20,4 @@
 {"/rva":659880,"/size":0,"/vaddr":6443110824,"@id":"_GUID_770aae78_f26f_4dba_a829_253c83d1b387"}
 {"/rva":651192,"/size":0,"/vaddr":6443102136,"@id":"__imp_NtClose"}
 {"/procedure_size":12,"/rva":487153,"/size":12,"/vaddr":6442938097,"@id":"`CDelegatingUseCountedObject<CD3D12Resource>::CreateInstance'::`1'::dtor$0"}
-{"/rva":814200,"/size":0,"/vaddr":6443265144,"@id":"ext-ms-win-rtcore-gdi-object-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":814168,"/size":0,"/vaddr":6443265112,"@id":"ext-ms-win-rtcore-gdi-object-l1-1-0_NULL_THUNK_DATA_DLN"}

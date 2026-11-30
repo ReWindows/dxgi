@@ -1,11 +1,11 @@
 {"/rva":316252,"/size":0,"/vaddr":6442767196,"@id":"??$StretchScanline@$0FJ@$0FI@@@YAXPEAEII0II@Z"}
 {"/rva":53340,"/size":0,"/vaddr":6442504284,"@id":"??$_Sort@PEAUSAdapterDesc@@_J@std@@YAXPEAUSAdapterDesc@@0_J@Z"}
 {"/rva":660136,"/size":0,"/vaddr":6443111080,"@id":"??_C@_0BC@JCGNABJD@D3D11CreateDevice@"}
-{"/rva":739200,"/size":0,"/vaddr":6443190144,"@id":"??_C@_0BE@MNHDHJED@SdbGetPathCustomSdb@"}
+{"/rva":739184,"/size":0,"/vaddr":6443190128,"@id":"??_C@_0BE@MNHDHJED@SdbGetPathCustomSdb@"}
 {"/rva":662264,"/size":0,"/vaddr":6443113208,"@id":"??_C@_0BO@KINNAICC@D3DKMTUpdateGpuVirtualAddress@"}
-{"/rva":733232,"/size":0,"/vaddr":6443184176,"@id":"??_C@_0CC@LIDIMCMP@Failed?5to?5construct?5full?5key?5pa@"}
-{"/rva":716488,"/size":0,"/vaddr":6443167432,"@id":"??_C@_0DO@NADKGCLI@RegOpenKeyExW?5failed?5to?5open?5DX@"}
-{"/rva":722112,"/size":0,"/vaddr":6443173056,"@id":"??_C@_0EI@JIJOEHKO@AslPathCleanUstr?5failed?5with?5so@"}
+{"/rva":733216,"/size":0,"/vaddr":6443184160,"@id":"??_C@_0CC@LIDIMCMP@Failed?5to?5construct?5full?5key?5pa@"}
+{"/rva":716448,"/size":0,"/vaddr":6443167392,"@id":"??_C@_0DO@NADKGCLI@RegOpenKeyExW?5failed?5to?5open?5DX@"}
+{"/rva":722048,"/size":0,"/vaddr":6443172992,"@id":"??_C@_0EI@JIJOEHKO@AslPathCleanUstr?5failed?5with?5so@"}
 {"/rva":409848,"/size":52,"/vaddr":6442860792,"@id":"?CheckMonitorPowerAndVidPnOwnership@CDXGISwapChain@@QEAAJXZ"}
 {"/rva":461608,"/size":645,"/vaddr":6442912552,"@id":"?Create@CDXGIIndirectSwapChain@@AEAAXPEBU_SECURITY_ATTRIBUTES@@KPEBGKPEAPEAUIDXGIResource@@PEAX@Z"}
 {"/rva":386124,"/size":595,"/vaddr":6442837068,"@id":"?CreateOutputFromHandle@CDXGIFactory@@QEAAJPEAUIUnknown@@PEAXPEAPEAUIDXGIOutput@@@Z"}
@@ -29,4 +29,4 @@
 {"/procedure_size":12,"/rva":188222,"/size":12,"/vaddr":6442639166,"@id":"`std::_List_buy<std::pair<SGuid const ,CPrivateData>,std::allocator<std::pair<SGuid const ,CPrivateData> > >::_Buynode<std::pair<_GUID,CPrivateData> >'::`1'::dtor$0"}
 {"/procedure_size":12,"/rva":191764,"/size":12,"/vaddr":6442642708,"@id":"`wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData>::Acquire'::`1'::dtor$0"}
 {"/rva":835112,"/size":0,"/vaddr":6443286056,"@id":"g_wil_details_pfnRtlRegisterFeatureConfigurationChangeNotification"}
-{"/rva":813704,"/size":0,"/vaddr":6443264648,"@id":"ext-ms-win-ntuser-keyboard-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":813672,"/size":0,"/vaddr":6443264616,"@id":"ext-ms-win-ntuser-keyboard-l1-1-0_NULL_THUNK_DATA_DLN"}

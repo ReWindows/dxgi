@@ -16,7 +16,7 @@
 {"/procedure_size":36,"/rva":130348,"/size":36,"/vaddr":6442581292,"@id":"ATL::CSimpleArray<unsigned short,ATL::CSimpleArrayEqualHelper<unsigned short> >::RemoveAll"}
 {"/procedure_size":58,"/rva":406128,"/size":58,"/vaddr":6442857072,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,`CDXGISwapChain::GetSourceSize'::`2'::SAPIETWHelper>::operator="}
 {"/rva":707952,"/size":0,"/vaddr":6443158896,"@id":"EventFindClosestMatchingModeStart"}
-{"/rva":835096,"/size":0,"/vaddr":6443286040,"@id":"HotPatchSpareGlobal7"}
+{"/rva":835088,"/size":0,"/vaddr":6443286032,"@id":"HotPatchSpareGlobal7"}
 {"/rva":670008,"/size":0,"/vaddr":6443120952,"@id":"IDXGIAdapter_GetDesc_Stop"}
 {"/rva":706464,"/size":0,"/vaddr":6443157408,"@id":"IDXGIFactory_CreateSwapChain_Stop"}
 {"/rva":649520,"/size":0,"/vaddr":6443100464,"@id":"__imp_HeapFree"}

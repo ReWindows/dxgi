@@ -6,7 +6,7 @@
 {"/rva":669384,"/size":0,"/vaddr":6443120328,"@id":"??_C@_08KFPKLAKH@ReturnHr@"}
 {"/rva":664424,"/size":0,"/vaddr":6443115368,"@id":"??_C@_0BC@LEEIKBAL@filename_too_long@"}
 {"/rva":665632,"/size":0,"/vaddr":6443116576,"@id":"??_C@_0BG@OEMDKMEE@operation?5would?5block@"}
-{"/rva":724240,"/size":0,"/vaddr":6443175184,"@id":"??_C@_0CO@JIHIPGME@AslpFileGetPeExportNameExeWrapp@"}
+{"/rva":724128,"/size":0,"/vaddr":6443175072,"@id":"??_C@_0CO@JIHIPGME@AslpFileGetPeExportNameExeWrapp@"}
 {"/rva":711200,"/size":0,"/vaddr":6443162144,"@id":"??_C@_0ED@IODECFCH@Software?2Microsoft?2Windows?5NT?2C@"}
 {"/rva":667664,"/size":0,"/vaddr":6443118608,"@id":"??_C@_1EA@PGANHBFF@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAn?$AAt?$AAu?$AAs@"}
 {"/rva":465384,"/size":28,"/vaddr":6442916328,"@id":"?IsNonSequenceConsumer@CDXGIIndirectSwapChain@@AEAA_NXZ"}
@@ -14,7 +14,7 @@
 {"/procedure_size":115,"/rva":130224,"/size":115,"/vaddr":6442581168,"@id":"ATL::CAtlWinModule::~CAtlWinModule"}
 {"/procedure_size":125,"/rva":149984,"/size":125,"/vaddr":6442600928,"@id":"CDXGISwapChain::PrepareResizeBuffers"}
 {"/rva":574016,"/size":172,"/vaddr":6443024960,"@id":"SdbGuestHostArchsToRuntimePlatformFlag"}
-{"/rva":811656,"/size":0,"/vaddr":6443262600,"@id":"_CTA1J"}
+{"/rva":811624,"/size":0,"/vaddr":6443262568,"@id":"_CTA1J"}
 {"/procedure_size":35,"/rva":195015,"/size":35,"/vaddr":6442645959,"@id":"__DllMainCRTStartup$fin$8"}
 {"/procedure_size":12,"/rva":188919,"/size":12,"/vaddr":6442639863,"@id":"`ATL::CComObject<CDXGIOutput>::CreateInstance'::`1'::dtor$0"}
 {"/procedure_size":87,"/rva":340969,"/size":87,"/vaddr":6442791913,"@id":"`CDXGIOutput::FindClosestMatchingModeImpl'::`1'::catch$23"}

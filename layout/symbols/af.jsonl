@@ -4,8 +4,8 @@
 {"/rva":663216,"/size":0,"/vaddr":6443114160,"@id":"??_C@_0BM@PGGEAKB@CreateDXGIFactory1Generated@"}
 {"/rva":658336,"/size":0,"/vaddr":6443109280,"@id":"??_C@_0CA@JHAENPOO@D3DKMTCheckSharedResourceAccess@"}
 {"/rva":729656,"/size":0,"/vaddr":6443180600,"@id":"??_C@_0DD@CMGMLIII@Database?5not?5specified?5with?5the@"}
-{"/rva":741384,"/size":0,"/vaddr":6443192328,"@id":"??_C@_17OAIDBDBP@?$AAc?$AA?3?$AA?2@"}
-{"/rva":737320,"/size":0,"/vaddr":6443188264,"@id":"??_C@_1BI@HCAFFIGB@?$AAd?$AAr?$AAv?$AAm?$AAa?$AAi?$AAn?$AA?4?$AAs?$AAd?$AAb@"}
+{"/rva":741304,"/size":0,"/vaddr":6443192248,"@id":"??_C@_17OAIDBDBP@?$AAc?$AA?3?$AA?2@"}
+{"/rva":737296,"/size":0,"/vaddr":6443188240,"@id":"??_C@_1BI@HCAFFIGB@?$AAd?$AAr?$AAv?$AAm?$AAa?$AAi?$AAn?$AA?4?$AAs?$AAd?$AAb@"}
 {"/rva":391760,"/size":529,"/vaddr":6442842704,"@id":"?EnumAdapterByGpuPreference@CDXGIFactory@@UEAAJIW4DXGI_GPU_PREFERENCE@@AEBU_GUID@@PEAPEAX@Z"}
 {"/rva":175456,"/size":16,"/vaddr":6442626400,"@id":"?GetPrivateData@CD3D12Resource@@W7EAAJAEBU_GUID@@PEAIPEAX@Z"}
 {"/rva":493600,"/size":304,"/vaddr":6442944544,"@id":"?InsertImplicitSync@CD3D12Device@@UEAAJXZ"}
@@ -29,5 +29,5 @@
 {"/procedure_size":12,"/rva":185799,"/size":12,"/vaddr":6442636743,"@id":"`CDXGIFactory::CreateSwapChainDWMImpl'::`1'::dtor$0"}
 {"/procedure_size":27,"/rva":467885,"/size":27,"/vaddr":6442918829,"@id":"`CDXGILightweightDevice::ReleaseFromSwapChain'::`1'::catch$1"}
 {"/procedure_size":46,"/rva":295466,"/size":46,"/vaddr":6442746410,"@id":"`CDXGIOutputDuplication::Initialize'::`1'::dtor$4"}
-{"/rva":834936,"/size":0,"/vaddr":6443285880,"@id":"g_ExpectedAlgorithm"}
+{"/rva":834944,"/size":0,"/vaddr":6443285888,"@id":"g_ExpectedAlgorithm"}
 {"/rva":848776,"/size":0,"/vaddr":6443299720,"@id":"g_wil_details_pfnRtlNotifyFeatureUsage"}
