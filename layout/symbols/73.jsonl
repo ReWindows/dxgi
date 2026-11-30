@@ -1,8 +1,8 @@
 {"/rva":298600,"/size":0,"/vaddr":6442749544,"@id":"??$StretchScanline@$0BM@$0FJ@@@YAXPEAEII0II@Z"}
 {"/rva":276384,"/size":0,"/vaddr":6442727328,"@id":"??1?$CComPtr@VCDXGIFactory@@@ATL@@QEAA@XZ"}
-{"/rva":667344,"/size":0,"/vaddr":6443118288,"@id":"??_C@_08ILLALEIN@R1_UNORM@"}
-{"/rva":692360,"/size":0,"/vaddr":6443143304,"@id":"??_C@_0CK@IADOKJDF@AslpFileMappingGetFileKind?5fail@"}
-{"/rva":698568,"/size":0,"/vaddr":6443149512,"@id":"??_C@_0DA@HOLOMLCJ@Failed?5to?5query?5__COMPAT_LAYER?5@"}
+{"/rva":667792,"/size":0,"/vaddr":6443118736,"@id":"??_C@_08ILLALEIN@R1_UNORM@"}
+{"/rva":692776,"/size":0,"/vaddr":6443143720,"@id":"??_C@_0CK@IADOKJDF@AslpFileMappingGetFileKind?5fail@"}
+{"/rva":698648,"/size":0,"/vaddr":6443149592,"@id":"??_C@_0DA@HOLOMLCJ@Failed?5to?5query?5__COMPAT_LAYER?5@"}
 {"/rva":641952,"/size":0,"/vaddr":6443092896,"@id":"??_C@_0EK@BABOHNAK@Indirect?5FS?5transition?3?5indirec@"}
 {"/rva":49404,"/size":0,"/vaddr":6442500348,"@id":"?CompatValueImpl@@YAHPEBDPEA_K_N@Z"}
 {"/rva":484940,"/size":216,"/vaddr":6442935884,"@id":"?CreateProxyWindow@ProxyWindow@@QEAAJPEAUHWND__@@AEBUtagRECT@@W4ProxyWindowBehavior@@@Z"}
@@ -10,7 +10,7 @@
 {"/rva":130564,"/size":88,"/vaddr":6442581508,"@id":"?MaximizedWindowedSwapEffectTransition@CModule@@QEBA_NAEBUSAdapterDesc@@_N@Z"}
 {"/rva":444128,"/size":208,"/vaddr":6442895072,"@id":"?RegisterOcclusionStatusWindow@CDXGIFactory@@UEAAJPEAUHWND__@@IPEAK@Z"}
 {"/rva":484740,"/size":176,"/vaddr":6442935684,"@id":"?WaitWorker@@YAXPEAVCRegistryWatcher@@PEAU_TP_WAIT@@@Z"}
-{"/rva":537868,"/size":180,"/vaddr":6442988812,"@id":"AslpFileVerStringBlockGetValue"}
+{"/rva":537888,"/size":180,"/vaddr":6442988832,"@id":"AslpFileVerStringBlockGetValue"}
 {"/rva":622208,"/size":0,"/vaddr":6443073152,"@id":"__imp_??0exception@@QEAA@AEBQEBD@Z"}
 {"/rva":162305,"/size":139,"/vaddr":6442613249,"@id":"__imp_load_ConvertStringSecurityDescriptorToSecurityDescriptorW"}
 {"/procedure_size":27,"/rva":183947,"/size":27,"/vaddr":6442634891,"@id":"`CDXGISwapChain::CCreateFullscreenSentinel::~CCreateFullscreenSentinel'::`1'::catch$2"}

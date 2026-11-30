@@ -5,7 +5,7 @@
 {"/rva":173168,"/size":16,"/vaddr":6442624112,"@id":"?QueryInterface@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WKI@EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":74328,"/size":200,"/vaddr":6442525272,"@id":"?RemoveOutput@CDXGIAdapter@@QEAAXPEAVCDXGIOutput@@@Z"}
 {"/rva":102912,"/size":0,"/vaddr":6442553856,"@id":"?Unmap@CSourceBitsDIBSection@@UEAAXXZ"}
-{"/rva":677184,"/size":0,"/vaddr":6443128128,"@id":"EventCreateSwapChain"}
+{"/rva":677632,"/size":0,"/vaddr":6443128576,"@id":"EventCreateSwapChain"}
 {"/procedure_size":32,"/rva":131932,"/size":32,"/vaddr":6442582876,"@id":"WindowClass::~WindowClass"}
 {"/rva":620960,"/size":0,"/vaddr":6443071904,"@id":"__imp_CloseHandle"}
 {"/rva":852016,"/size":0,"/vaddr":6443302960,"@id":"__imp_CoTaskMemFree"}

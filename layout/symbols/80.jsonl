@@ -1,6 +1,6 @@
 {"/rva":102912,"/size":0,"/vaddr":6442553856,"@id":"??1?$CUseCountedObjectRootEx@UILockOwner@@@@QEAA@XZ"}
-{"/rva":678784,"/size":0,"/vaddr":6443129728,"@id":"??_C@_0BE@NGOIOOF@LazyAttachToMonitor@"}
-{"/rva":683848,"/size":0,"/vaddr":6443134792,"@id":"??_C@_0BO@IMKBDLAF@D3DKMTSetDodIndirectSwapchain@"}
+{"/rva":679232,"/size":0,"/vaddr":6443130176,"@id":"??_C@_0BE@NGOIOOF@LazyAttachToMonitor@"}
+{"/rva":684296,"/size":0,"/vaddr":6443135240,"@id":"??_C@_0BO@IMKBDLAF@D3DKMTSetDodIndirectSwapchain@"}
 {"/rva":635880,"/size":0,"/vaddr":6443086824,"@id":"??_C@_0N@KIIEAAIO@network?5down@"}
 {"/rva":469120,"/size":64,"/vaddr":6442920064,"@id":"??_G?$CUseCountedObject@VCD3D12Resource@@@@UEAAPEAXI@Z"}
 {"/rva":171344,"/size":0,"/vaddr":6442622288,"@id":"?AddRef@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WBA@EAAKXZ"}

@@ -1,11 +1,11 @@
 {"/rva":276384,"/size":48,"/vaddr":6442727328,"@id":"??1?$CComQIPtr@UIDXGIResourceInternal@@$1?_GUID_79d2046c_22ef_451b_9e74_2245d9c760ea@@3U__s_GUID@@B@ATL@@QEAA@XZ"}
-{"/rva":695140,"/size":0,"/vaddr":6443146084,"@id":"??_C@_04MBIOBMOF@?4ps4@"}
-{"/rva":668388,"/size":0,"/vaddr":6443119332,"@id":"??_C@_04MCDDAEBE@V408@"}
-{"/rva":668920,"/size":0,"/vaddr":6443119864,"@id":"??_C@_0BE@JKNEJPPI@ASTC_8X6_UNORM_SRGB@"}
+{"/rva":695060,"/size":0,"/vaddr":6443146004,"@id":"??_C@_04MBIOBMOF@?4ps4@"}
+{"/rva":668836,"/size":0,"/vaddr":6443119780,"@id":"??_C@_04MCDDAEBE@V408@"}
+{"/rva":669368,"/size":0,"/vaddr":6443120312,"@id":"??_C@_0BE@JKNEJPPI@ASTC_8X6_UNORM_SRGB@"}
 {"/rva":629376,"/size":0,"/vaddr":6443080320,"@id":"??_C@_0BJ@FJOLBEPH@D3DKMTCreateDCFromMemory@"}
-{"/rva":677624,"/size":0,"/vaddr":6443128568,"@id":"??_C@_0CI@KBIHEJNJ@D3D11CreateDeviceExternalImplem@"}
+{"/rva":678072,"/size":0,"/vaddr":6443129016,"@id":"??_C@_0CI@KBIHEJNJ@D3D11CreateDeviceExternalImplem@"}
 {"/rva":643920,"/size":0,"/vaddr":6443094864,"@id":"??_C@_0DG@BKICLANP@DirectXDatabase?5query?5GpuPrefer@"}
-{"/rva":667512,"/size":0,"/vaddr":6443118456,"@id":"??_C@_0N@EEACABID@BC3_TYPELESS@"}
+{"/rva":667960,"/size":0,"/vaddr":6443118904,"@id":"??_C@_0N@EEACABID@BC3_TYPELESS@"}
 {"/rva":174224,"/size":16,"/vaddr":6442625168,"@id":"?AddRef@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@WBI@EAAKXZ"}
 {"/rva":171328,"/size":16,"/vaddr":6442622272,"@id":"?AddRef@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@W7EAAKXZ"}
 {"/rva":171408,"/size":16,"/vaddr":6442622352,"@id":"?AddRef@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WJA@EAAKXZ"}
@@ -24,7 +24,7 @@
 {"/rva":512036,"/size":112,"/vaddr":6442962980,"@id":"AslStringXmlSanitize"}
 {"/procedure_size":346,"/rva":117360,"/size":346,"/vaddr":6442568304,"@id":"CDXGISwapChain::GetBuffer"}
 {"/rva":156692,"/size":84,"/vaddr":6442607636,"@id":"IsDwmSetWindowAttributePresent"}
-{"/rva":574012,"/size":160,"/vaddr":6443024956,"@id":"SdbFindNextTag"}
+{"/rva":574028,"/size":160,"/vaddr":6443024972,"@id":"SdbFindNextTag"}
 {"/rva":620928,"/size":0,"/vaddr":6443071872,"@id":"__imp_FindClose"}
 {"/procedure_size":32,"/rva":177415,"/size":32,"/vaddr":6442628359,"@id":"`ATL::CComCriticalSection::Init'::`1'::filt$0"}
 {"/procedure_size":12,"/rva":278892,"/size":12,"/vaddr":6442729836,"@id":"`CDXGIOutputDuplication::AcquireNextFrame'::`1'::dtor$1"}

@@ -11,7 +11,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":145032,"/size":179,"@id":"?ReleaseHybridFSSurfaces@CDXGISwapChain@@AEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":458084,"/size":146,"@id":"?resize@?$vector@V?$CComPtr@UIDXGIResource@@@ATL@@V?$allocator@V?$CComPtr@UIDXGIResource@@@ATL@@@std@@@std@@QEAAX_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":511392,"/size":152,"@id":"AslStringSearchA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":561020,"/size":664,"@id":"SdbpCreateSearchDBContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":561036,"/size":664,"@id":"SdbpCreateSearchDBContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":351484,"/size":12,"@id":"`CLazyModule::ETWRundown'::`1'::dtor$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":315920,"/size":12,"@id":"`ConvertingRotatingStretchBlt'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":184364,"/size":39,"@id":"`std::_Uninit_def_fill_n<DISPLAYCONFIG_MODE_INFO *,unsigned __int64,std::allocator<DISPLAYCONFIG_MODE_INFO>,DISPLAYCONFIG_MODE_INFO>'::`1'::catch$0"}

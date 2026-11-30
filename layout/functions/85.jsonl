@@ -6,6 +6,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":270220,"/size":68,"@id":"?ReportFailure_Hr@details@wil@@YAXPEAXIPEBD110W4FailureType@2@J@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":15084,"/size":12,"@id":"?ValidFlipFormat@@YA_NW4DXGI_FORMAT@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":24072,"/size":92,"@id":"?reset@?$unique_storage@U?$resource_policy@PEAU_TP_TIMER@@P6AXPEAU1@@Z$1?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAAXPEAU_TP_TIMER@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":550500,"/size":116,"@id":"SdbpGetCurrentOSKind"}
+{"/cfg_edges":[],"/instructions":[],"/rva":550520,"/size":116,"@id":"SdbpGetCurrentOSKind"}
 {"/cfg_edges":[],"/instructions":[],"/rva":178372,"/size":12,"@id":"`CDXGIFactory::SampleAdapters'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":358179,"/size":12,"@id":"`CLazyModule::DCompositionInfo::UpdateComposition'::`1'::dtor$6"}

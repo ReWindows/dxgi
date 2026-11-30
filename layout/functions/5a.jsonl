@@ -5,8 +5,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":414984,"/size":40,"@id":"?IsTemporaryMonoSupportedImpl@CDXGISwapChain@@QEAAHXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":107124,"/size":124,"@id":"?PrepareResizeBuffers@CDXGISwapChain@@QEAAXIIIW4DXGI_FORMAT@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":465768,"/size":188,"@id":"?ProcessVideoMemoryReporting@@YAXP6AJPEAU_D3DKMT_QUERYVIDEOMEMORYINFO@@@ZIPEAU_D3DKMT_SEGMENTSIZEINFO@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":585768,"/size":160,"@id":"SdbpBinarySearchUnique"}
-{"/cfg_edges":[],"/instructions":[],"/rva":587072,"/size":140,"@id":"SdbpGetIndex"}
+{"/cfg_edges":[],"/instructions":[],"/rva":585784,"/size":160,"@id":"SdbpBinarySearchUnique"}
+{"/cfg_edges":[],"/instructions":[],"/rva":587088,"/size":140,"@id":"SdbpGetIndex"}
 {"/cfg_edges":[],"/instructions":[],"/rva":160168,"/size":18,"@id":"__imp_load_GetAncestor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":177382,"/size":27,"@id":"`ATL::CComObject<CDXGIFactory>::CreateInstance'::`1'::catch$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":453511,"/size":12,"@id":"`CDXGIIndirectSwapChain::Open'::`1'::dtor$0"}

@@ -5,7 +5,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":125344,"/size":160,"@id":"?MonitorEnumProc@CDXGIOutput@@CAHPEAUHMONITOR__@@PEAUHDC__@@PEAUtagRECT@@_J@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":173248,"/size":16,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":525426,"/size":40,"@id":"AslFileMappingGetImageTypeEx$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":565288,"/size":816,"@id":"SdbpResolveMatchingFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":565304,"/size":816,"@id":"SdbpResolveMatchingFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":480913,"/size":12,"@id":"`CD3D12Device::PresentExtended'::`1'::dtor$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":387219,"/size":48,"@id":"`CDXGIFactory::OnAltEnter'::`1'::catch$6"}
 {"/cfg_edges":[],"/instructions":[],"/rva":460624,"/size":12,"@id":"`CDXGITelemetryHelper::LogDXGI2FactoryCreateAttempt'::`1'::dtor$1"}

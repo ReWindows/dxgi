@@ -1,10 +1,10 @@
 {"/rva":365992,"/size":172,"/vaddr":6442816936,"@id":"??$_Push_heap@PEAUSAdapterDesc@@_JU1@@std@@YAXPEAUSAdapterDesc@@_J1$$QEAU1@@Z"}
 {"/rva":135916,"/size":0,"/vaddr":6442586860,"@id":"??0?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@QEAA@PEAXAEBUTConstructorArgs@CDXGISwapChain@@PEAUILockOwner@@AEBU_GUID@@PEAPEAX@Z"}
 {"/rva":347692,"/size":0,"/vaddr":6442798636,"@id":"??1?$ComPtr@UICompositionSurface@Composition@UI@Windows@@@WRL@Microsoft@@QEAA@XZ"}
-{"/rva":667864,"/size":0,"/vaddr":6443118808,"@id":"??_C@_09EKICPNJI@BC6H_UF16@"}
+{"/rva":668312,"/size":0,"/vaddr":6443119256,"@id":"??_C@_09EKICPNJI@BC6H_UF16@"}
 {"/rva":627768,"/size":0,"/vaddr":6443078712,"@id":"??_C@_0BN@PLKAPGAL@SetupDiDestroyDeviceInfoList@"}
 {"/rva":633472,"/size":0,"/vaddr":6443084416,"@id":"??_C@_0BP@IFGNNDCL@GetRealPtrPtrCreateDXGIFactory@"}
-{"/rva":697936,"/size":0,"/vaddr":6443148880,"@id":"??_C@_0BP@OPFHMINM@Failed?5to?5close?5local?5database@"}
+{"/rva":697992,"/size":0,"/vaddr":6443148936,"@id":"??_C@_0BP@OPFHMINM@Failed?5to?5close?5local?5database@"}
 {"/rva":642752,"/size":0,"/vaddr":6443093696,"@id":"??_C@_0CJ@MDAFCIPD@QueryAdapterInfo?5for?5segment?5si@"}
 {"/rva":171248,"/size":16,"/vaddr":6442622192,"@id":"?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WLI@EAAKXZ"}
 {"/rva":7712,"/size":0,"/vaddr":6442458656,"@id":"?AddRef@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@UEAAKXZ"}
@@ -14,9 +14,9 @@
 {"/rva":390736,"/size":44,"/vaddr":6442841680,"@id":"?SetPrivateDataInterface@CDXGISwapChain@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"}
 {"/procedure_size":5,"/rva":185936,"/size":5,"/vaddr":6442636880,"@id":"ATL::`dynamic atexit destructor for '_AtlBaseModule''"}
 {"/procedure_size":323,"/rva":121152,"/size":323,"/vaddr":6442572096,"@id":"CDriverBlockList::QueryBlockListDatabase"}
-{"/rva":569868,"/size":868,"/vaddr":6443020812,"@id":"SdbpSearchDbForPackage"}
+{"/rva":569884,"/size":868,"/vaddr":6443020828,"@id":"SdbpSearchDbForPackage"}
 {"/procedure_size":108,"/rva":117244,"/size":108,"/vaddr":6442568188,"@id":"StringCchCopyA"}
-{"/rva":785356,"/size":0,"/vaddr":6443236300,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-debug-l1-1-0"}
+{"/rva":785292,"/size":0,"/vaddr":6443236236,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-debug-l1-1-0"}
 {"/rva":852464,"/size":0,"/vaddr":6443303408,"@id":"__imp_SetClipboardData"}
 {"/rva":158576,"/size":139,"/vaddr":6442609520,"@id":"__imp_load_DeleteObject"}
 {"/rva":156655,"/size":18,"/vaddr":6442607599,"@id":"__imp_load_DwmpDxGetWindowSharedSurface"}

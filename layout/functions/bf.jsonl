@@ -9,9 +9,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":172816,"/size":16,"@id":"?QueryInterface@?$CComObject@VCDXGIAdapter@@@ATL@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":132608,"/size":16,"@id":"?Rotation@CSourceBitsExistingDXGISurface@@UEAA?AW4DXGI_MODE_ROTATION@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":105632,"/size":261,"@id":"?ScenarioResizeBuffers@CDXGISwapChain@@IEAAJIPEBIPEBQEAUIUnknown@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":559520,"/size":300,"@id":"SdbpCheckMatchingWildcardRegistry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":586460,"/size":336,"@id":"SdbpFindNextIndexedWildCardTag"}
-{"/cfg_edges":[],"/instructions":[],"/rva":572996,"/size":232,"@id":"SdbpOpenDatabaseInMemory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":559536,"/size":300,"@id":"SdbpCheckMatchingWildcardRegistry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":586476,"/size":336,"@id":"SdbpFindNextIndexedWildCardTag"}
+{"/cfg_edges":[],"/instructions":[],"/rva":573012,"/size":232,"@id":"SdbpOpenDatabaseInMemory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":180123,"/size":46,"@id":"`CDXGIBaseAdapter::InstanceThunks'::`1'::catch$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":177520,"/size":27,"@id":"`CDXGIFactory::FinalConstruct'::`1'::catch$8"}
 {"/cfg_edges":[],"/instructions":[],"/rva":290181,"/size":12,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIOutput6>::SetPrivateDataHelper'::`1'::dtor$0"}

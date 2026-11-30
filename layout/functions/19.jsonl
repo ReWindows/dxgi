@@ -3,5 +3,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":101792,"/size":140,"@id":"?New@?$CDXGIIUnknownNotifier@VCDXGISwapChain@@VCDXGIFactory@@@@SAPEAV1@PEAVCDXGISwapChain@@PEAVCDXGIFactory@@P6AX10@Z@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":170336,"/size":16,"@id":"?Release@?$CComObject@VCDXGIOutputDuplication@@@ATL@@W7EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":288812,"/size":92,"@id":"?Retrieve@CPrivateData@@QEBAXPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":583960,"/size":104,"@id":"SdbpRemoveSDBLookupEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":583976,"/size":104,"@id":"SdbpRemoveSDBLookupEntry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":439618,"/size":32,"@id":"`std::vector<unsigned __int64,std::allocator<unsigned __int64> >::resize'::`1'::catch$0"}

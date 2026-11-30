@@ -2,8 +2,8 @@
 {"/rva":40464,"/size":0,"/vaddr":6442491408,"@id":"??0?$SPresentArgsCore@UCDXGISwapChainWrapper@@@@QEAA@PEAUCDXGISwapChainWrapper@@W4EPresentEntryPoint@@USPresentFlags@@I@Z"}
 {"/rva":139712,"/size":0,"/vaddr":6442590656,"@id":"??1CCreateFullscreenSentinel@CDXGISwapChain@@QEAA@XZ"}
 {"/rva":630712,"/size":0,"/vaddr":6443081656,"@id":"??_C@_0BI@IHIPINJM@D3DKMTReleaseKeyedMutex@"}
-{"/rva":708912,"/size":0,"/vaddr":6443159856,"@id":"??_C@_0BK@EPBAEFNO@SdbpGetFirstIndexedRecord@"}
-{"/rva":709216,"/size":0,"/vaddr":6443160160,"@id":"??_C@_0CE@KINBPPGK@Failed?5to?5get?5index?5by?5tag?5id?50@"}
+{"/rva":709000,"/size":0,"/vaddr":6443159944,"@id":"??_C@_0BK@EPBAEFNO@SdbpGetFirstIndexedRecord@"}
+{"/rva":709288,"/size":0,"/vaddr":6443160232,"@id":"??_C@_0CE@KINBPPGK@Failed?5to?5get?5index?5by?5tag?5id?50@"}
 {"/rva":348768,"/size":64,"/vaddr":6442799712,"@id":"??_Gbad_alloc@std@@UEAAPEAXI@Z"}
 {"/rva":129236,"/size":44,"/vaddr":6442580180,"@id":"?FreeProcessHeap@details@wil@@YAXPEAX@Z"}
 {"/rva":33136,"/size":0,"/vaddr":6442484080,"@id":"?GetCurrentFeatureEnabledState@?$Feature@U__WilFeatureTraits_Feature_DXGI_eFSE_Enablement_Policy@@@wil@@CA?AW4wil_details_CachedFeatureEnabledState@@_NPEAW4wil_details_CachedHasNotificationState@@PEAH@Z"}
@@ -17,7 +17,7 @@
 {"/rva":361316,"/size":180,"/vaddr":6442812260,"@id":"?equal_range@?$_Hash@V?$_Umap_traits@PEAUHWND__@@UDCompositionInfo@CLazyModule@@V?$_Uhash_compare@PEAUHWND__@@U?$hash@PEAUHWND__@@@std@@U?$equal_to@PEAUHWND__@@@3@@std@@V?$allocator@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@@5@$0A@@std@@@std@@QEAA?AU?$pair@V?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@@std@@@std@@@std@@V12@@2@AEBQEAUHWND__@@@Z"}
 {"/rva":811280,"/size":0,"/vaddr":6443262224,"@id":"?g_DirectXSdb@@3VSdbHelper@@A"}
 {"/procedure_size":343,"/rva":18016,"/size":343,"/vaddr":6442468960,"@id":"CDXGISwapChain::Present"}
-{"/rva":664360,"/size":0,"/vaddr":6443115304,"@id":"WNF_DX_GPM_TARGET"}
+{"/rva":664568,"/size":0,"/vaddr":6443115512,"@id":"WNF_DX_GPM_TARGET"}
 {"/rva":633968,"/size":0,"/vaddr":6443084912,"@id":"_GUID_fc4f7700_8c88_43fb_aa4f_44c4a584dc19"}
 {"/rva":159934,"/size":18,"/vaddr":6442610878,"@id":"__imp_load_IsWindowVisible"}
 {"/rva":636992,"/size":0,"/vaddr":6443087936,"@id":"__sz_ext_ms_win_ntuser_rectangle_ext_l1_1_0_dll"}

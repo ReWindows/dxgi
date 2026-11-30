@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":479056,"/size":76,"@id":"?Present@CD3D12Device@@UEAAJPEBUDXGI_PRESENTSURFACE@@IPEAUIDXGIResource@@PEAXIIPEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":52144,"/size":779,"@id":"?QueryMaximizedWindowedFullscreen@CModule@@AEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":120144,"/size":160,"@id":"CreateDXGIFactory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":575388,"/size":188,"@id":"SdbReadBinaryTag"}
+{"/cfg_edges":[],"/instructions":[],"/rva":575404,"/size":188,"@id":"SdbReadBinaryTag"}
 {"/cfg_edges":[],"/instructions":[],"/rva":184207,"/size":12,"@id":"`AdapterEnumWnfCallback'::`1'::dtor$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":415662,"/size":12,"@id":"`CDXGISwapChain::OnPrintScreen'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":309448,"/size":135,"@id":"std::remove_if<std::_Vector_iterator<std::_Vector_val<std::_Simple_types<CDXGIEnumeratedMode> > >,<lambda_bec204ad8990658612c367a265bb9869> >"}

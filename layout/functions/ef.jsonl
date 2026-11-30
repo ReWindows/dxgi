@@ -5,6 +5,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":111760,"/size":169,"@id":"?RegisterOcclusionStatusEvent@CDXGIFactory@@UEAAJPEAXPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":356636,"/size":1483,"@id":"?UpdateComposition@DCompositionInfo@CLazyModule@@QEAAJ_NPEAUIUnknown@@PEAUHWND__@@1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":272364,"/size":56,"@id":"?_FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":545444,"/size":184,"@id":"SdbpGetLayerFlags"}
-{"/cfg_edges":[],"/instructions":[],"/rva":583416,"/size":164,"@id":"SdbpGetProcessHostGuestArchitectures"}
+{"/cfg_edges":[],"/instructions":[],"/rva":545464,"/size":184,"@id":"SdbpGetLayerFlags"}
+{"/cfg_edges":[],"/instructions":[],"/rva":583432,"/size":164,"@id":"SdbpGetProcessHostGuestArchitectures"}
 {"/cfg_edges":[],"/instructions":[],"/rva":402622,"/size":12,"@id":"`CDXGISwapChain::CreateHybridFSSurfaces'::`1'::dtor$4"}

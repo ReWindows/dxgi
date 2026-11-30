@@ -7,6 +7,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":389852,"/size":585,"@id":"?SetPrivateDataHelper@?$CDXGIUseCountedObjectImpl@UILockOwner@@UIDXGIIndirectSwapChain@@@@IEAAJAEBU_GUID@@IPEBXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":343444,"/size":88,"@id":"?erase@?$vector@UCDXGIEnumeratedMode@@V?$allocator@UCDXGIEnumeratedMode@@@std@@@std@@QEAA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@UCDXGIEnumeratedMode@@@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@UCDXGIEnumeratedMode@@@std@@@std@@@2@0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":435608,"/size":132,"@id":"McTemplateU0ppD4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":584996,"/size":212,"@id":"SdbGetIndex"}
-{"/cfg_edges":[],"/instructions":[],"/rva":564888,"/size":400,"@id":"SdbpReleaseSearchDBContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":585012,"/size":212,"@id":"SdbGetIndex"}
+{"/cfg_edges":[],"/instructions":[],"/rva":564904,"/size":400,"@id":"SdbpReleaseSearchDBContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":180437,"/size":19,"@id":"`CLazyModule::CLazyModule'::`1'::dtor$4"}

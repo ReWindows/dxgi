@@ -2,9 +2,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":8272,"/size":275,"@id":"?SetMaximumFrameLatency@CDXGISwapChain@@UEAAJI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":288904,"/size":664,"@id":"?SetOrdinalAndTakeRef@CDXGIAdapter@@QEAAXIPEAVCDXGIFactory@@PEAUHINSTANCE__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":274192,"/size":184,"@id":"?what@ResultException@wil@@UEBAPEBDXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":542867,"/size":22,"@id":"SdbGetMatchingExeEx$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":576160,"/size":132,"@id":"SdbpGetMappedTagData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":581696,"/size":240,"@id":"SdbpGetPathAppPatch"}
+{"/cfg_edges":[],"/instructions":[],"/rva":542887,"/size":22,"@id":"SdbGetMatchingExeEx$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":576176,"/size":132,"@id":"SdbpGetMappedTagData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":581712,"/size":240,"@id":"SdbpGetPathAppPatch"}
 {"/cfg_edges":[],"/instructions":[],"/rva":157301,"/size":18,"@id":"__imp_load_GetMonitorInfoW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":473782,"/size":40,"@id":"`CD3D12Device::CreateSurfaceInternalExtended'::`1'::catch$11"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4624,"/size":25,"@id":"`dynamic initializer for 'g_Module''"}

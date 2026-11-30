@@ -7,8 +7,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":426124,"/size":324,"@id":"?RotateBackBufferIdentities@CDXGISwapChain@@QEAAJPEBU?$SPresentArgsCore@UCDXGISwapChainWrapper@@@@_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":174528,"/size":16,"@id":"?SetPrivateData@CD3D12Resource@@W7EAAJAEBU_GUID@@IPEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":356144,"/size":405,"@id":"?SetSwapChain@DCompositionInfo@CLazyModule@@AEAAJ_NPEAUIUnknown@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":539004,"/size":244,"@id":"AslpFileLargeGetChecksumAttributes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":581408,"/size":288,"@id":"SdbpGetCustomSdbFileName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":539024,"/size":244,"@id":"AslpFileLargeGetChecksumAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":581424,"/size":288,"@id":"SdbpGetCustomSdbFileName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":35052,"/size":89,"@id":"StringVPrintfWorkerW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":181633,"/size":19,"@id":"`CDXGISwapChain::HybridInfo::HybridInfo'::`1'::dtor$3"}
 {"/cfg_edges":[],"/instructions":[],"/rva":358119,"/size":12,"@id":"`CLazyModule::DCompositionInfo::UpdateComposition'::`1'::dtor$0"}

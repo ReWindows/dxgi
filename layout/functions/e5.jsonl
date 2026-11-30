@@ -2,8 +2,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":314224,"/size":64,"@id":"??_E?$CComObject@VCDXGIOutputDuplication@@@ATL@@UEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":388800,"/size":32,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":24164,"/size":64,"@id":"?destroy@?$manually_managed_shutdown_aware_object@VFeatureStateManager@details@wil@@@wil@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":549288,"/size":481,"@id":"SdbInitDatabaseEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":582640,"/size":240,"@id":"SdbpGetPathCustomSdb"}
+{"/cfg_edges":[],"/instructions":[],"/rva":549308,"/size":481,"@id":"SdbInitDatabaseEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":582656,"/size":240,"@id":"SdbpGetPathCustomSdb"}
 {"/cfg_edges":[],"/instructions":[],"/rva":183388,"/size":27,"@id":"`ATL::CComCreator<ATL::CComCachedTearOffObject<CDXGISwapChainDWMLegacy> >::CreateInstance'::`1'::catch$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":179920,"/size":12,"@id":"`CDestructionNotifier::Destroy'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":180652,"/size":16,"@id":"`CDriverBlockList::CDriverBlockList'::`1'::dtor$1"}

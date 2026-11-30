@@ -9,7 +9,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":127792,"/size":99,"@id":"?UnregisterOcclusionStatus@CDXGIFactory@@UEAAXK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":360040,"/size":44,"@id":"?_End@?$_Hash@V?$_Umap_traits@PEAUHWND__@@UDCompositionInfo@CLazyModule@@V?$_Uhash_compare@PEAUHWND__@@U?$hash@PEAUHWND__@@@std@@U?$equal_to@PEAUHWND__@@@3@@std@@V?$allocator@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@@5@$0A@@std@@@std@@IEAA?AV?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@@std@@@std@@@2@_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":515356,"/size":1460,"@id":"AslPathWildcardFindFirst"}
-{"/cfg_edges":[],"/instructions":[],"/rva":538416,"/size":312,"@id":"AslpFileLargeEnsureLargeFileMapping"}
+{"/cfg_edges":[],"/instructions":[],"/rva":538436,"/size":312,"@id":"AslpFileLargeEnsureLargeFileMapping"}
 {"/cfg_edges":[],"/instructions":[],"/rva":177364,"/size":12,"@id":"`ATL::CComObject<CDXGIOutput>::CComObject<CDXGIOutput>'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":342007,"/size":12,"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIFactory7>::SetPrivateDataHelper'::`1'::dtor$3"}
 {"/cfg_edges":[],"/instructions":[],"/rva":403500,"/size":12,"@id":"`CDXGISwapChain::CreateProxyFlipHelper'::`1'::dtor$1"}

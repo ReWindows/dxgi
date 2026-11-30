@@ -1,11 +1,11 @@
 {"/rva":303176,"/size":0,"/vaddr":6442754120,"@id":"??$StretchScanline@$0FJ@$0FI@@@YAXPEAEII0II@Z"}
 {"/rva":54436,"/size":0,"/vaddr":6442505380,"@id":"??$_Sort@PEAUSAdapterDesc@@_J@std@@YAXPEAUSAdapterDesc@@0_J@Z"}
 {"/rva":628072,"/size":0,"/vaddr":6443079016,"@id":"??_C@_0BC@JCGNABJD@D3D11CreateDevice@"}
-{"/rva":708512,"/size":0,"/vaddr":6443159456,"@id":"??_C@_0BE@MNHDHJED@SdbGetPathCustomSdb@"}
+{"/rva":708456,"/size":0,"/vaddr":6443159400,"@id":"??_C@_0BE@MNHDHJED@SdbGetPathCustomSdb@"}
 {"/rva":631936,"/size":0,"/vaddr":6443082880,"@id":"??_C@_0BO@KINNAICC@D3DKMTUpdateGpuVirtualAddress@"}
-{"/rva":701424,"/size":0,"/vaddr":6443152368,"@id":"??_C@_0CC@LIDIMCMP@Failed?5to?5construct?5full?5key?5pa@"}
-{"/rva":685336,"/size":0,"/vaddr":6443136280,"@id":"??_C@_0DO@NADKGCLI@RegOpenKeyExW?5failed?5to?5open?5DX@"}
-{"/rva":690992,"/size":0,"/vaddr":6443141936,"@id":"??_C@_0EI@JIJOEHKO@AslPathCleanUstr?5failed?5with?5so@"}
+{"/rva":701488,"/size":0,"/vaddr":6443152432,"@id":"??_C@_0CC@LIDIMCMP@Failed?5to?5construct?5full?5key?5pa@"}
+{"/rva":685744,"/size":0,"/vaddr":6443136688,"@id":"??_C@_0DO@NADKGCLI@RegOpenKeyExW?5failed?5to?5open?5DX@"}
+{"/rva":691360,"/size":0,"/vaddr":6443142304,"@id":"??_C@_0EI@JIJOEHKO@AslPathCleanUstr?5failed?5with?5so@"}
 {"/rva":398104,"/size":52,"/vaddr":6442849048,"@id":"?CheckMonitorPowerAndVidPnOwnership@CDXGISwapChain@@QEAAJXZ"}
 {"/rva":449360,"/size":646,"/vaddr":6442900304,"@id":"?Create@CDXGIIndirectSwapChain@@AEAAXPEBU_SECURITY_ATTRIBUTES@@KPEBGKPEAPEAUIDXGIResource@@PEAX@Z"}
 {"/rva":373960,"/size":589,"/vaddr":6442824904,"@id":"?CreateOutputFromHandle@CDXGIFactory@@QEAAJPEAUIUnknown@@PEAXPEAPEAUIDXGIOutput@@@Z"}
@@ -15,7 +15,7 @@
 {"/rva":611192,"/size":0,"/vaddr":6443062136,"@id":"?_entries@?1??_GetEntries@?$CDXGIUseCountedDeviceSubObjectImpl@UIDXGISwapChain4@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B"}
 {"/procedure_size":40,"/rva":525426,"/size":40,"/vaddr":6442976370,"@id":"AslFileMappingGetImageTypeEx$filt$0"}
 {"/procedure_size":44,"/rva":394940,"/size":44,"/vaddr":6442845884,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,`CDXGISwapChain::GetSourceRect'::`2'::SAPIETWHelper>::operator long"}
-{"/rva":565288,"/size":816,"/vaddr":6443016232,"@id":"SdbpResolveMatchingFile"}
+{"/rva":565304,"/size":816,"/vaddr":6443016248,"@id":"SdbpResolveMatchingFile"}
 {"/rva":623080,"/size":0,"/vaddr":6443074024,"@id":"__imp_RtlQueryWnfStateData"}
 {"/rva":852808,"/size":0,"/vaddr":6443303752,"@id":"__imp_SetWindowLongPtrA"}
 {"/rva":621632,"/size":0,"/vaddr":6443072576,"@id":"__imp_TryEnterCriticalSection"}
@@ -23,4 +23,4 @@
 {"/procedure_size":48,"/rva":387219,"/size":48,"/vaddr":6442838163,"@id":"`CDXGIFactory::OnAltEnter'::`1'::catch$6"}
 {"/procedure_size":12,"/rva":460624,"/size":12,"/vaddr":6442911568,"@id":"`CDXGITelemetryHelper::LogDXGI2FactoryCreateAttempt'::`1'::dtor$1"}
 {"/procedure_size":12,"/rva":182758,"/size":12,"/vaddr":6442633702,"@id":"`std::_List_buy<std::pair<SGuid const ,CPrivateData>,std::allocator<std::pair<SGuid const ,CPrivateData> > >::_Buynode<std::pair<_GUID,CPrivateData> >'::`1'::dtor$0"}
-{"/rva":780312,"/size":0,"/vaddr":6443231256,"@id":"ext-ms-win-ntuser-keyboard-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":780248,"/size":0,"/vaddr":6443231192,"@id":"ext-ms-win-ntuser-keyboard-l1-1-0_NULL_THUNK_DATA_DLN"}

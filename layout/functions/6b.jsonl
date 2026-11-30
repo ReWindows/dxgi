@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":121588,"/size":118,"@id":"?StringCbPrintfW@@YAJPEAG_KPEBGZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":273828,"/size":44,"@id":"?length@?$char_traits@D@std@@SA_KPEBD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":508880,"/size":164,"@id":"AslRegistryOpenKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":554104,"/size":280,"@id":"SdbpCheckForMatch"}
-{"/cfg_edges":[],"/instructions":[],"/rva":576756,"/size":172,"@id":"SdbpReadStringRef"}
+{"/cfg_edges":[],"/instructions":[],"/rva":554124,"/size":276,"@id":"SdbpCheckForMatch"}
+{"/cfg_edges":[],"/instructions":[],"/rva":576772,"/size":172,"@id":"SdbpReadStringRef"}
 {"/cfg_edges":[],"/instructions":[],"/rva":153728,"/size":68,"@id":"_DllMainCRTStartup"}
 {"/cfg_edges":[],"/instructions":[],"/rva":394024,"/size":38,"@id":"wil::details::lambda_call<<lambda_7309058108ccf5c8b757d109e911d927> >::~lambda_call<<lambda_7309058108ccf5c8b757d109e911d927> >"}

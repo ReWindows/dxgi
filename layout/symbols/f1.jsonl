@@ -1,7 +1,7 @@
 {"/rva":605728,"/size":0,"/vaddr":6443056672,"@id":"??_7?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@6BIUseCounted2@@@"}
-{"/rva":668760,"/size":0,"/vaddr":6443119704,"@id":"??_C@_0BE@HHKHIHIN@ASTC_6X6_UNORM_SRGB@"}
-{"/rva":706904,"/size":0,"/vaddr":6443157848,"@id":"??_C@_1DA@BPGKBCBD@?$AAD?$AAa?$AAt?$AAa?$AAb?$AAa?$AAs?$AAe?$AAR?$AAu?$AAn?$AAt?$AAi?$AAm?$AAe@"}
-{"/rva":687120,"/size":0,"/vaddr":6443138064,"@id":"??_C@_1O@OBJINMIH@?$AAP?$AAu?$AAb?$AAl?$AAi?$AAc@"}
+{"/rva":669208,"/size":0,"/vaddr":6443120152,"@id":"??_C@_0BE@HHKHIHIN@ASTC_6X6_UNORM_SRGB@"}
+{"/rva":706936,"/size":0,"/vaddr":6443157880,"@id":"??_C@_1DA@BPGKBCBD@?$AAD?$AAa?$AAt?$AAa?$AAb?$AAa?$AAs?$AAe?$AAR?$AAu?$AAn?$AAt?$AAi?$AAm?$AAe@"}
+{"/rva":687520,"/size":0,"/vaddr":6443138464,"@id":"??_C@_1O@OBJINMIH@?$AAP?$AAu?$AAb?$AAl?$AAi?$AAc@"}
 {"/rva":171280,"/size":16,"/vaddr":6442622224,"@id":"?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WMI@EAAKXZ"}
 {"/rva":450024,"/size":208,"/vaddr":6442900968,"@id":"?CreateForAdapter@CDXGILightweightDevice@@SAXPEAUIDXGIAdapter@@PEAPEAUIDXGILightweightDevice@@@Z"}
 {"/rva":408912,"/size":112,"/vaddr":6442859856,"@id":"?GetBackBufferImplicitRotationCount@CDXGISwapChain@@UEAAIXZ"}
@@ -17,7 +17,7 @@
 {"/rva":291840,"/size":176,"/vaddr":6442742784,"@id":"?push_back@?$vector@UCallbackRecord@CDestructionNotifier@@V?$allocator@UCallbackRecord@CDestructionNotifier@@@std@@@std@@QEAAX$$QEAUCallbackRecord@CDestructionNotifier@@@Z"}
 {"/rva":443296,"/size":240,"/vaddr":6442894240,"@id":"DXGIInitializeDevMode"}
 {"/rva":436596,"/size":124,"/vaddr":6442887540,"@id":"McTemplateU0pqq"}
-{"/rva":578532,"/size":208,"/vaddr":6443029476,"@id":"SdbGetPathCustomSdb"}
+{"/rva":578548,"/size":208,"/vaddr":6443029492,"@id":"SdbGetPathCustomSdb"}
 {"/rva":642256,"/size":0,"/vaddr":6443093200,"@id":"_GUID_917600da_f58c_4c33_98d8_3e15b390fa24"}
 {"/rva":815936,"/size":0,"/vaddr":6443266880,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxulmvxlivfzkUdrmwldhUwrivxgcUwctUwDwBBUxlnnlmUivtrhgibUlyquivUznwGEUkxsOlyq@Registry"}
 {"/rva":637600,"/size":0,"/vaddr":6443088544,"@id":"__sz_ext_ms_win_rtcore_gdi_object_l1_1_0_dll"}

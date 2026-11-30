@@ -7,5 +7,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":121876,"/size":110,"@id":"?find@?$_Tree@V?$_Tmap_traits@U_LUID@@_NU?$less@U_LUID@@@std@@V?$allocator@U?$pair@$$CBU_LUID@@_N@std@@@3@$0A@@std@@@std@@QEAA?AV?$_Tree_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBU_LUID@@_N@std@@@std@@@std@@@2@AEBU_LUID@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":163376,"/size":16,"@id":"FindClose"}
 {"/cfg_edges":[],"/instructions":[],"/rva":156432,"/size":84,"@id":"IsDwmpDxgiIsThreadDesktopCompositedPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":583580,"/size":292,"@id":"SdbpGetSystemSdbFilePath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":583596,"/size":292,"@id":"SdbpGetSystemSdbFilePath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":178299,"/size":27,"@id":"`CDXGIFactory::SampleAdapters'::`1'::catch$5"}

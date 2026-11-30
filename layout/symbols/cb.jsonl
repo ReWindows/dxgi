@@ -1,13 +1,13 @@
 {"/rva":303324,"/size":148,"/vaddr":6442754268,"@id":"??$StretchScanline@$0FJ@$0FJ@@@YAXPEAEII0II@Z"}
 {"/rva":149568,"/size":0,"/vaddr":6442600512,"@id":"??$_Uninit_move@PEAUDISPLAYCONFIG_MODE_INFO@@PEAU1@V?$allocator@UDISPLAYCONFIG_MODE_INFO@@@std@@U1@@std@@YAPEAUDISPLAYCONFIG_MODE_INFO@@PEAU1@00AEAU?$_Wrap_alloc@V?$allocator@UDISPLAYCONFIG_MODE_INFO@@@std@@@0@0U_Nonscalar_ptr_iterator_tag@0@@Z"}
-{"/rva":679800,"/size":0,"/vaddr":6443130744,"@id":"??_C@_0BJ@KBAPDFOC@?4?4?4_ASPECT?9RATIO?9STRETCH@"}
+{"/rva":680248,"/size":0,"/vaddr":6443131192,"@id":"??_C@_0BJ@KBAPDFOC@?4?4?4_ASPECT?9RATIO?9STRETCH@"}
 {"/rva":629128,"/size":0,"/vaddr":6443080072,"@id":"??_C@_0BM@CHIOLFNB@D3DKMTOutputDuplGetMetaData@"}
-{"/rva":706624,"/size":0,"/vaddr":6443157568,"@id":"??_C@_0BN@OPBEPIGD@SdbpGetMappedStringFromTable@"}
-{"/rva":690504,"/size":0,"/vaddr":6443141448,"@id":"??_C@_0CA@FFNDHPE@RtlStringCchPrintfW?5failed?5?$FL?$CFx?$FN@"}
-{"/rva":693072,"/size":0,"/vaddr":6443144016,"@id":"??_C@_0CL@EKGKCEOD@AslpFileGetClrVersionAttribute?5@"}
-{"/rva":698352,"/size":0,"/vaddr":6443149296,"@id":"??_C@_0EB@DLEPLANM@Failed?5to?5add?5the?5match?3?5layer?5@"}
-{"/rva":681216,"/size":0,"/vaddr":6443132160,"@id":"??_C@_0EC@PFDJPDJG@CheckMultiplaneOverlaySupportIn@"}
-{"/rva":705152,"/size":0,"/vaddr":6443156096,"@id":"??_C@_1BI@NLDFJKDE@?$AAp?$AAc?$AAa?$AAm?$AAa?$AAi?$AAn?$AA?4?$AAs?$AAd?$AAb@"}
+{"/rva":706576,"/size":0,"/vaddr":6443157520,"@id":"??_C@_0BN@OPBEPIGD@SdbpGetMappedStringFromTable@"}
+{"/rva":690784,"/size":0,"/vaddr":6443141728,"@id":"??_C@_0CA@FFNDHPE@RtlStringCchPrintfW?5failed?5?$FL?$CFx?$FN@"}
+{"/rva":693584,"/size":0,"/vaddr":6443144528,"@id":"??_C@_0CL@EKGKCEOD@AslpFileGetClrVersionAttribute?5@"}
+{"/rva":698288,"/size":0,"/vaddr":6443149232,"@id":"??_C@_0EB@DLEPLANM@Failed?5to?5add?5the?5match?3?5layer?5@"}
+{"/rva":681664,"/size":0,"/vaddr":6443132608,"@id":"??_C@_0EC@PFDJPDJG@CheckMultiplaneOverlaySupportIn@"}
+{"/rva":705168,"/size":0,"/vaddr":6443156112,"@id":"??_C@_1BI@NLDFJKDE@?$AAp?$AAc?$AAa?$AAm?$AAa?$AAi?$AAn?$AA?4?$AAs?$AAd?$AAb@"}
 {"/rva":95012,"/size":0,"/vaddr":6442545956,"@id":"?AtlComQIPtrAssign@ATL@@YAPEAUIUnknown@@PEAPEAU2@PEAU2@AEBU_GUID@@@Z"}
 {"/rva":52944,"/size":0,"/vaddr":6442503888,"@id":"?CompatString@@YAHPEBDPEA_KPEAD_N@Z"}
 {"/rva":132624,"/size":0,"/vaddr":6442583568,"@id":"?GetRdpAdapter@CDXGIAdapter@@UEAAPEAUIDXGIAdapter1@@XZ"}
@@ -19,14 +19,14 @@
 {"/rva":515004,"/size":288,"/vaddr":6442965948,"@id":"AslPathToSystemPathBuf"}
 {"/procedure_size":58,"/rva":113804,"/size":58,"/vaddr":6442564748,"@id":"CPrivateData::~CPrivateData"}
 {"/procedure_size":44,"/rva":394940,"/size":44,"/vaddr":6442845884,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,`CDXGISwapChain::GetDestSize'::`2'::SAPIETWHelper>::operator long"}
-{"/rva":677120,"/size":0,"/vaddr":6443128064,"@id":"IDXGISwapChainPartner_GetTargetRect_Start"}
+{"/rva":677568,"/size":0,"/vaddr":6443128512,"@id":"IDXGISwapChainPartner_GetTargetRect_Start"}
 {"/rva":640176,"/size":0,"/vaddr":6443091120,"@id":"IDXGISwapChain_GetBuffer_Start"}
 {"/procedure_size":82,"/rva":34704,"/size":82,"/vaddr":6442485648,"@id":"StringCopyWorkerW"}
-{"/rva":680208,"/size":0,"/vaddr":6443131152,"@id":"_GUID_50c83a1c_e072_4c48_87b0_3630fa36a6d0"}
+{"/rva":680656,"/size":0,"/vaddr":6443131600,"@id":"_GUID_50c83a1c_e072_4c48_87b0_3630fa36a6d0"}
 {"/rva":852760,"/size":0,"/vaddr":6443303704,"@id":"__imp_GetLayeredWindowAttributes"}
 {"/rva":621560,"/size":0,"/vaddr":6443072504,"@id":"__imp_ReleaseMutex"}
 {"/rva":161332,"/size":139,"/vaddr":6442612276,"@id":"__imp_load_MsgWaitForMultipleObjects"}
-{"/rva":712068,"/size":0,"/vaddr":6443163012,"@id":"__real@40400000"}
+{"/rva":712004,"/size":0,"/vaddr":6443162948,"@id":"__real@40400000"}
 {"/procedure_size":54,"/rva":372334,"/size":54,"/vaddr":6442823278,"@id":"`CDXGIFactory::ApplicationPresentationModeImpl'::`1'::catch$2"}
 {"/procedure_size":12,"/rva":378808,"/size":12,"/vaddr":6442829752,"@id":"`CDXGIFactory::DumpObject'::`1'::dtor$0"}
 {"/procedure_size":213,"/rva":67724,"/size":213,"/vaddr":6442518668,"@id":"std::vector<std::pair<SAdapterDesc const *,unsigned int>,std::allocator<std::pair<SAdapterDesc const *,unsigned int> > >::_Reallocate"}

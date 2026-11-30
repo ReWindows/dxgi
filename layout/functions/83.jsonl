@@ -5,7 +5,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":154888,"/size":12,"@id":"??_M@YAXPEAX_K1P6AX0@Z@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":429584,"/size":96,"@id":"?SetPresentDuration@CDXGISwapChain@@UEAAJI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8556,"/size":25,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,`CDXGISwapChain::GetMaximumFrameLatency'::`2'::SAPIETWHelper>::operator long"}
-{"/cfg_edges":[],"/instructions":[],"/rva":574688,"/size":176,"@id":"InitOnceGetStringTableOffset"}
+{"/cfg_edges":[],"/instructions":[],"/rva":574704,"/size":176,"@id":"InitOnceGetStringTableOffset"}
 {"/cfg_edges":[],"/instructions":[],"/rva":380888,"/size":37,"@id":"`CDXGIFactory::EnumWarpAdapter'::`1'::catch$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":184514,"/size":37,"@id":"`CDXGISwapChainDWMClass<CDXGISwapChainDWMLegacy>::_Cache'::`1'::fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":179664,"/size":32,"@id":"`std::_List_alloc<0,std::_List_base_types<CDXGIAdapter *,std::allocator<CDXGIAdapter *> > >::_Buynode0'::`1'::catch$0"}

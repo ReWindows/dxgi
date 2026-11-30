@@ -5,7 +5,7 @@
 {"/rva":113804,"/size":0,"/vaddr":6442564748,"@id":"??1CPrivateData@@QEAA@XZ"}
 {"/rva":102912,"/size":0,"/vaddr":6442553856,"@id":"??1SGuid@@QEAA@XZ"}
 {"/rva":641576,"/size":0,"/vaddr":6443092520,"@id":"??_C@_0BG@HNKKKEPI@Reparenting?5occurred?4@"}
-{"/rva":688736,"/size":0,"/vaddr":6443139680,"@id":"??_C@_0BO@KHIHGBEI@NtOpenKey?5failed?5for?5?$CFws?5?$FL?$CFx?$FN@"}
+{"/rva":689184,"/size":0,"/vaddr":6443140128,"@id":"??_C@_0BO@KHIHGBEI@NtOpenKey?5failed?5for?5?$CFws?5?$FL?$CFx?$FN@"}
 {"/rva":314448,"/size":140,"/vaddr":6442765392,"@id":"??_GCSourceBitsExistingDXGISurface@@UEAAPEAXI@Z"}
 {"/rva":397456,"/size":136,"/vaddr":6442848400,"@id":"?Blt@CDXGISwapChainWrapper@@QEAAXPEAUIDXGIDeviceInternal3@@PEAUIDXGIResource@@1K@Z"}
 {"/rva":13116,"/size":0,"/vaddr":6442464060,"@id":"?CheckFlipRedirected@CDXGISwapChain@@QEAAXXZ"}
@@ -21,9 +21,9 @@
 {"/procedure_size":503,"/rva":73024,"/size":503,"/vaddr":6442523968,"@id":"CDXGIOutput::TakeRef"}
 {"/procedure_size":29,"/rva":14936,"/size":29,"/vaddr":6442465880,"@id":"CDXGISwapChain::IsHwndBinding"}
 {"/procedure_size":44,"/rva":394940,"/size":44,"/vaddr":6442845884,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,`CDXGISwapChain::SetSourceRect'::`2'::SAPIETWHelper>::operator long"}
-{"/rva":676960,"/size":0,"/vaddr":6443127904,"@id":"EventReportOutput"}
-{"/rva":571592,"/size":84,"/vaddr":6443022536,"@id":"SdbGetTagFromTagID"}
-{"/rva":664160,"/size":0,"/vaddr":6443115104,"@id":"_GUID_6f66a9a0_bece_4ee8_b11b_990eb38ed976"}
+{"/rva":677408,"/size":0,"/vaddr":6443128352,"@id":"EventReportOutput"}
+{"/rva":571608,"/size":84,"/vaddr":6443022552,"@id":"SdbGetTagFromTagID"}
+{"/rva":664368,"/size":0,"/vaddr":6443115312,"@id":"_GUID_6f66a9a0_bece_4ee8_b11b_990eb38ed976"}
 {"/rva":622720,"/size":0,"/vaddr":6443073664,"@id":"__imp_LdrResSearchResource"}
 {"/rva":622312,"/size":0,"/vaddr":6443073256,"@id":"__imp__wcsnicmp"}
 {"/procedure_size":12,"/rva":439004,"/size":12,"/vaddr":6442889948,"@id":"`TComObject<CD3D12Device>::CreateInstance'::`1'::dtor$2"}

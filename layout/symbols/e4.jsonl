@@ -6,9 +6,9 @@
 {"/rva":611128,"/size":0,"/vaddr":6443062072,"@id":"??_7bad_alloc@std@@6B@"}
 {"/rva":636120,"/size":0,"/vaddr":6443087064,"@id":"??_C@_0BA@DOCPFFJG@not?5a?5directory@"}
 {"/rva":631880,"/size":0,"/vaddr":6443082824,"@id":"??_C@_0BE@ILNEDMHP@D3DKMTSubmitCommand@"}
-{"/rva":710168,"/size":0,"/vaddr":6443161112,"@id":"??_C@_0BG@FJABMDMA@SDB?5is?5not?5compressed@"}
-{"/rva":644360,"/size":0,"/vaddr":6443095304,"@id":"??_C@_0DI@DPJBLGEK@StringCchPrintfW?5failed?5to?5conc@"}
-{"/rva":682160,"/size":0,"/vaddr":6443133104,"@id":"??_C@_0JJ@KMDAEFOI@DXGI_SWAP_CHAIN_DESC?3?3BufferDes@"}
+{"/rva":710240,"/size":0,"/vaddr":6443161184,"@id":"??_C@_0BG@FJABMDMA@SDB?5is?5not?5compressed@"}
+{"/rva":644336,"/size":0,"/vaddr":6443095280,"@id":"??_C@_0DI@DPJBLGEK@StringCchPrintfW?5failed?5to?5conc@"}
+{"/rva":682608,"/size":0,"/vaddr":6443133552,"@id":"??_C@_0JJ@KMDAEFOI@DXGI_SWAP_CHAIN_DESC?3?3BufferDes@"}
 {"/rva":630216,"/size":0,"/vaddr":6443081160,"@id":"??_C@_0O@IDGMJKKG@D3DKMTPresent@"}
 {"/rva":330864,"/size":48,"/vaddr":6442781808,"@id":"?GetDesc1@CDXGIHMDEmulatedOutput@@UEAAJPEAUDXGI_OUTPUT_DESC1@@@Z"}
 {"/rva":385148,"/size":196,"/vaddr":6442836092,"@id":"?GetOutputFromWindow@CDXGIFactory@@QEAAPEAVCDXGIOutput@@PEAUHWND__@@AEAV?$list@PEAVCDXGIOutput@@V?$allocator@PEAVCDXGIOutput@@@std@@@std@@@Z"}
@@ -21,9 +21,9 @@
 {"/procedure_size":123,"/rva":114168,"/size":123,"/vaddr":6442565112,"@id":"CPrivateData::Set"}
 {"/rva":640144,"/size":0,"/vaddr":6443091088,"@id":"IDXGISwapChain_GetLastPresentCount_Stop"}
 {"/rva":344856,"/size":220,"/vaddr":6442795800,"@id":"McTemplateU0pqqqqqqq"}
-{"/rva":562000,"/size":316,"/vaddr":6443012944,"@id":"SdbpGetExeEntryFlags"}
-{"/rva":677096,"/size":0,"/vaddr":6443128040,"@id":"_GUID_117e202d_a859_4c89_873b_c2aa566788e3"}
-{"/rva":664408,"/size":0,"/vaddr":6443115352,"@id":"_GUID_a06eb39a_50da_425b_8c31_4eecd6c270f3"}
+{"/rva":562016,"/size":316,"/vaddr":6443012960,"@id":"SdbpGetExeEntryFlags"}
+{"/rva":677544,"/size":0,"/vaddr":6443128488,"@id":"_GUID_117e202d_a859_4c89_873b_c2aa566788e3"}
+{"/rva":664616,"/size":0,"/vaddr":6443115560,"@id":"_GUID_a06eb39a_50da_425b_8c31_4eecd6c270f3"}
 {"/rva":852824,"/size":0,"/vaddr":6443303768,"@id":"__imp_RegisterClassA"}
 {"/rva":622512,"/size":0,"/vaddr":6443073456,"@id":"__imp__onexit"}
 {"/procedure_size":12,"/rva":372322,"/size":12,"/vaddr":6442823266,"@id":"`CDXGIFactory::ApplicationPresentationModeImpl'::`1'::dtor$0"}

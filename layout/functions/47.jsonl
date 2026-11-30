@@ -7,7 +7,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":120904,"/size":240,"@id":"?IsAdapterDriverVersionBlocked@CDriverBlockList@@AEBA_NAEBUSAdapterDesc@@PEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":130208,"/size":104,"@id":"DXGIDeclareAdapterRemovalSupport"}
 {"/cfg_edges":[],"/instructions":[],"/rva":496112,"/size":296,"@id":"PiiFilterCreate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":561684,"/size":128,"@id":"SdbpFindMatcher"}
+{"/cfg_edges":[],"/instructions":[],"/rva":561700,"/size":128,"@id":"SdbpFindMatcher"}
 {"/cfg_edges":[],"/instructions":[],"/rva":158540,"/size":18,"@id":"__imp_load_BitBlt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":159880,"/size":18,"@id":"__imp_load_GetClientRect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":155280,"/size":12,"@id":"_purecall"}

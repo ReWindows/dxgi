@@ -1,9 +1,9 @@
 {"/rva":348116,"/size":156,"/vaddr":6442799060,"@id":"??1DCompositionInfo@CLazyModule@@QEAA@XZ"}
 {"/rva":370200,"/size":0,"/vaddr":6442821144,"@id":"??1NotificationRegistry@@QEAA@XZ"}
-{"/rva":615376,"/size":0,"/vaddr":6443066320,"@id":"??_7_com_error@@6B@"}
-{"/rva":667752,"/size":0,"/vaddr":6443118696,"@id":"??_C@_0BC@BFKLBICG@B8G8R8A8_TYPELESS@"}
-{"/rva":704272,"/size":0,"/vaddr":6443155216,"@id":"??_C@_0BD@KOHBFPLO@SdbpReadMappedData@"}
-{"/rva":693336,"/size":0,"/vaddr":6443144280,"@id":"??_C@_0BI@BMLCACDA@AslpFileGetVersionBlock@"}
+{"/rva":615504,"/size":0,"/vaddr":6443066448,"@id":"??_7_com_error@@6B@"}
+{"/rva":668200,"/size":0,"/vaddr":6443119144,"@id":"??_C@_0BC@BFKLBICG@B8G8R8A8_TYPELESS@"}
+{"/rva":704096,"/size":0,"/vaddr":6443155040,"@id":"??_C@_0BD@KOHBFPLO@SdbpReadMappedData@"}
+{"/rva":693832,"/size":0,"/vaddr":6443144776,"@id":"??_C@_0BI@BMLCACDA@AslpFileGetVersionBlock@"}
 {"/rva":641632,"/size":0,"/vaddr":6443092576,"@id":"??_C@_0BK@GBBBGMLH@Only?51?5adapter?5on?5device?4@"}
 {"/rva":628288,"/size":0,"/vaddr":6443079232,"@id":"??_C@_17ONNCDEJM@?$AA_?$AAp?$AA0@"}
 {"/rva":407104,"/size":1687,"/vaddr":6442858048,"@id":"?FlipHybridPrimary@CDXGISwapChain@@AEAAJPEAUIDXGIResource@@IIPEAU_D3DKMT_PRESENT@@@Z"}
@@ -13,7 +13,7 @@
 {"/rva":799440,"/size":0,"/vaddr":6443250384,"@id":"?data@?$_CComChainData@V?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGIFactory7@@@@VCDXGIFactory@@@ATL@@2U_ATL_CHAINDATA@2@A"}
 {"/rva":534452,"/size":132,"/vaddr":6442985396,"@id":"AslpFileHasSecuromWrapper"}
 {"/procedure_size":10,"/rva":134392,"/size":10,"/vaddr":6442585336,"@id":"CETWEvent_IDXGIOutput_ReleaseOwnership::~CETWEvent_IDXGIOutput_ReleaseOwnership"}
-{"/rva":680320,"/size":0,"/vaddr":6443131264,"@id":"_GUID_17426d54_b74a_425d_ac5e_220c7b9e4079"}
+{"/rva":680768,"/size":0,"/vaddr":6443131712,"@id":"_GUID_17426d54_b74a_425d_ac5e_220c7b9e4079"}
 {"/procedure_size":12,"/rva":480849,"/size":12,"/vaddr":6442931793,"@id":"`CD3D12Device::PresentExtended'::`1'::dtor$0"}
 {"/procedure_size":12,"/rva":176368,"/size":12,"/vaddr":6442627312,"@id":"`CDXGIFactory::CreateSwapChainValidate'::`1'::dtor$3"}
 {"/procedure_size":12,"/rva":385090,"/size":12,"/vaddr":6442836034,"@id":"`CDXGIFactory::GetOutput'::`1'::dtor$0"}

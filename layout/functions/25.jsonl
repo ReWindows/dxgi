@@ -7,8 +7,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":118696,"/size":40,"@id":"?KMTGpuPreferenceToDXGIGpuPreference@@YA?AW4GENERAL_GPU_PREFERENCE@@W4_D3DKMT_GPU_PREFERENCE_QUERY_STATE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":360348,"/size":179,"@id":"?_Reallocate@?$vector@GV?$allocator@G@std@@@std@@IEAAX_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":527808,"/size":228,"@id":"AslpFileGet16BitModuleName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":577116,"/size":776,"@id":"SdbpCheckAllAttributes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":554592,"/size":448,"@id":"SdbpCheckMatchingDir"}
+{"/cfg_edges":[],"/instructions":[],"/rva":577132,"/size":776,"@id":"SdbpCheckAllAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":554608,"/size":448,"@id":"SdbpCheckMatchingDir"}
 {"/cfg_edges":[],"/instructions":[],"/rva":157391,"/size":18,"@id":"__imp_load_DisplayConfigGetDeviceInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":160204,"/size":18,"@id":"__imp_load_SetPropW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":309926,"/size":16,"@id":"`CClosestMMHelper::CClosestMMHelper'::`1'::dtor$0"}

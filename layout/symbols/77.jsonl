@@ -12,9 +12,9 @@
 {"/rva":132208,"/size":0,"/vaddr":6442583152,"@id":"?SetHardwareProtection@CD3D12Device@@UEAAJPEAUIDXGIResource@@H@Z"}
 {"/rva":271520,"/size":96,"/vaddr":6442722464,"@id":"?ThrowResultExceptionInternal@details@wil@@YAXAEBUFailureInfo@2@@Z"}
 {"/rva":815496,"/size":0,"/vaddr":6443266440,"@id":"?g_pfnRaiseFailFastException@details@wil@@3P6AXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@ZEA"}
-{"/rva":549800,"/size":96,"/vaddr":6443000744,"@id":"SdbpCleanupLocalDatabaseSupport"}
+{"/rva":549820,"/size":96,"/vaddr":6443000764,"@id":"SdbpCleanupLocalDatabaseSupport"}
 {"/rva":633080,"/size":0,"/vaddr":6443084024,"@id":"_GUID_189819f1_1db6_4b57_be54_1821339b85f7"}
-{"/rva":779152,"/size":0,"/vaddr":6443230096,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntuser_message_l1_1_0_dll"}
+{"/rva":779088,"/size":0,"/vaddr":6443230032,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntuser_message_l1_1_0_dll"}
 {"/rva":852040,"/size":0,"/vaddr":6443302984,"@id":"__imp_CoUninitialize"}
 {"/rva":622952,"/size":0,"/vaddr":6443073896,"@id":"__imp_ZwEnumerateKey"}
 {"/rva":622216,"/size":0,"/vaddr":6443073160,"@id":"__imp___CxxFrameHandler3"}

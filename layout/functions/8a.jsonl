@@ -9,7 +9,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":456416,"/size":28,"@id":"?_Break@CComObjectRootBase@ATL@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":442960,"/size":132,"@id":"McTemplateU0pqt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":437168,"/size":220,"@id":"McTemplateU0pqtpppuq"}
-{"/cfg_edges":[],"/instructions":[],"/rva":543868,"/size":108,"@id":"SdbTagIDToTagRef"}
+{"/cfg_edges":[],"/instructions":[],"/rva":543888,"/size":108,"@id":"SdbTagIDToTagRef"}
 {"/cfg_edges":[],"/instructions":[],"/rva":157126,"/size":18,"@id":"__imp_load_OffsetRect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":473702,"/size":41,"@id":"`CD3D12Device::CreateSurfaceInternalExtended'::`1'::dtor$3"}
 {"/cfg_edges":[],"/instructions":[],"/rva":186016,"/size":29,"@id":"`dynamic atexit destructor for 'DirectXDatabaseHelperTelemetry::m_piiFilter''"}

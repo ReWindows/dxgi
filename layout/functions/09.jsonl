@@ -11,11 +11,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":271616,"/size":80,"@id":"?UpdateCount@UsageIndexProperty@details_abi@wil@@QEAAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":457184,"/size":112,"@id":"?_Tidy@?$vector@V?$CComPtr@UIDXGIResource@@@ATL@@V?$allocator@V?$CComPtr@UIDXGIResource@@@ATL@@@std@@@std@@IEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":274064,"/size":16,"@id":"?name@_Generic_error_category@std@@UEBAPEBDXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":537012,"/size":228,"@id":"AslpFileStringTokenize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":549769,"/size":22,"@id":"SdbInitDatabaseEx$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":560144,"/size":608,"@id":"SdbpCheckPackageAttributes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":576056,"/size":104,"@id":"SdbpGetMappedStringFromTable"}
-{"/cfg_edges":[],"/instructions":[],"/rva":573364,"/size":148,"@id":"SdbpValidateAndApplyCompatFlags"}
+{"/cfg_edges":[],"/instructions":[],"/rva":537032,"/size":228,"@id":"AslpFileStringTokenize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":549789,"/size":22,"@id":"SdbInitDatabaseEx$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":560160,"/size":608,"@id":"SdbpCheckPackageAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":576072,"/size":104,"@id":"SdbpGetMappedStringFromTable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":573380,"/size":148,"@id":"SdbpValidateAndApplyCompatFlags"}
 {"/cfg_edges":[],"/instructions":[],"/rva":179824,"/size":12,"@id":"`ATL::CComObject<CDXGIAdapter>::CreateInstance'::`1'::dtor$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":178640,"/size":12,"@id":"`CDXGIFactory::SampleAdaptersWorker'::`1'::dtor$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":290193,"/size":12,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIOutput6>::SetPrivateDataHelper'::`1'::dtor$6"}

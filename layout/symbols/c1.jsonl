@@ -1,11 +1,11 @@
 {"/rva":63664,"/size":152,"/vaddr":6442514608,"@id":"??$_Uninit_copy@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@USOutputDesc@@@std@@@std@@@std@@PEAUSOutputDesc@@V?$allocator@USOutputDesc@@@2@@std@@YAPEAUSOutputDesc@@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@USOutputDesc@@@std@@@std@@@0@0PEAU1@AEAU?$_Wrap_alloc@V?$allocator@USOutputDesc@@@std@@@0@U_Nonscalar_ptr_iterator_tag@0@@Z"}
 {"/rva":7184,"/size":0,"/vaddr":6442458128,"@id":"??4?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAHAAFH@@@V?$Valid@$0IIHKAACG@@@V?$Valid@$0IIHKAAAB@@@V?$Valid@$0IIHKAAAE@@@VNoOp@@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@@@VDXGIContractHrBase@@@@QEAA?AV0@J@Z"}
-{"/rva":613696,"/size":0,"/vaddr":6443064640,"@id":"??_7CLockedObject@@6B@"}
+{"/rva":613824,"/size":0,"/vaddr":6443064768,"@id":"??_7CLockedObject@@6B@"}
 {"/rva":634840,"/size":0,"/vaddr":6443085784,"@id":"??_C@_0BB@JOANDNCK@connection_reset@"}
-{"/rva":666224,"/size":0,"/vaddr":6443117168,"@id":"??_C@_0BD@GOAMEGLN@R32G32B32_TYPELESS@"}
-{"/rva":709368,"/size":0,"/vaddr":6443160312,"@id":"??_C@_0CI@HKBLJLNI@Failed?5to?5get?5the?5child?5index?5f@"}
-{"/rva":709320,"/size":0,"/vaddr":6443160264,"@id":"??_C@_0CN@DLEDMNBL@PDB?5was?5not?5supplied?5for?5InitOn@"}
-{"/rva":666792,"/size":0,"/vaddr":6443117736,"@id":"??_C@_0O@NCLAPPGJ@R8G8B8A8_SINT@"}
+{"/rva":666672,"/size":0,"/vaddr":6443117616,"@id":"??_C@_0BD@GOAMEGLN@R32G32B32_TYPELESS@"}
+{"/rva":709448,"/size":0,"/vaddr":6443160392,"@id":"??_C@_0CI@HKBLJLNI@Failed?5to?5get?5the?5child?5index?5f@"}
+{"/rva":709240,"/size":0,"/vaddr":6443160184,"@id":"??_C@_0CN@DLEDMNBL@PDB?5was?5not?5supplied?5for?5InitOn@"}
+{"/rva":667240,"/size":0,"/vaddr":6443118184,"@id":"??_C@_0O@NCLAPPGJ@R8G8B8A8_SINT@"}
 {"/rva":155588,"/size":117,"/vaddr":6442606532,"@id":"??__C@YAXPEAX0_KHP6AX00@ZP6AX0@Z@Z"}
 {"/rva":380192,"/size":413,"/vaddr":6442831136,"@id":"?EnumOutputByLuid@CDXGIFactory@@UEAAJU_LUID@@AEBU_GUID@@PEAPEAX@Z"}
 {"/rva":132208,"/size":0,"/vaddr":6442583152,"@id":"?QueryScanoutCaps@CD3D12Device@@UEAAJPEAUIDXGIResource@@IIIPEAW4DXGI_INTERNAL_SCANOUT_FLAGS@@@Z"}

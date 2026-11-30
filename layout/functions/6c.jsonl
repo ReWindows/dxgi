@@ -15,7 +15,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":29392,"/size":116,"@id":"?WilApiImpl_GetFeatureEnabledState@details@wil@@YA?AW4FEATURE_ENABLED_STATE@@IW4FEATURE_CHANGE_TIME@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":63816,"/size":251,"@id":"?_Reallocate@?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@IEAAX_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":274080,"/size":16,"@id":"?name@_Iostream_error_category@std@@UEBAPEBDXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":543616,"/size":252,"@id":"SdbQueryGetExtraFlags"}
+{"/cfg_edges":[],"/instructions":[],"/rva":543636,"/size":252,"@id":"SdbQueryGetExtraFlags"}
 {"/cfg_edges":[],"/instructions":[],"/rva":155872,"/size":96,"@id":"_IsNonwritableInCurrentImage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":450504,"/size":12,"@id":"`ATL::CComObject<CDXGILightweightDevice>::CreateInstance'::`1'::dtor$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":293857,"/size":37,"@id":"`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC1>'::`1'::catch$4"}

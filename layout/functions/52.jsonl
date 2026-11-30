@@ -8,7 +8,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":132416,"/size":16,"@id":"?_GetEntries@?$CDXGIResourceImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter4@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4752,"/size":25,"@id":"ATL::`dynamic initializer for '_AtlWinModule''"}
 {"/cfg_edges":[],"/instructions":[],"/rva":24228,"/size":48,"@id":"McGenEventUnregister"}
-{"/cfg_edges":[],"/instructions":[],"/rva":576928,"/size":188,"@id":"SdbpReadTagData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":576944,"/size":188,"@id":"SdbpReadTagData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":157409,"/size":18,"@id":"__imp_load_MonitorFromWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":287526,"/size":27,"@id":"`ATL::CComObject<CDXGIHMDEmulatedOutput>::CreateInstance'::`1'::catch$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":179600,"/size":12,"@id":"`CDXGIFactory::EnumAdapterImpl'::`1'::dtor$0"}

@@ -1,8 +1,8 @@
 {"/rva":310672,"/size":176,"/vaddr":6442761616,"@id":"??0CETWEvent_IDXGIOutput_GetDisplaySurfaceData@@QEAA@PEAXPEAUIDXGISurface@@@Z"}
-{"/rva":703280,"/size":0,"/vaddr":6443154224,"@id":"??_C@_0BH@KAMGBCKK@SdbpSearchDbForPackage@"}
+{"/rva":703336,"/size":0,"/vaddr":6443154280,"@id":"??_C@_0BH@KAMGBCKK@SdbpSearchDbForPackage@"}
 {"/rva":634464,"/size":0,"/vaddr":6443085408,"@id":"??_C@_0BH@KEFGLDAF@function?5not?5supported@"}
 {"/rva":627712,"/size":0,"/vaddr":6443078656,"@id":"??_C@_0BI@OBHODKML@MaxFrameLatencyIncrease@"}
-{"/rva":700632,"/size":0,"/vaddr":6443151576,"@id":"??_C@_0CJ@GFAHPFCA@Failed?5to?5read?5TAG_EXE_ID?5for?5t@"}
+{"/rva":700552,"/size":0,"/vaddr":6443151496,"@id":"??_C@_0CJ@GFAHPFCA@Failed?5to?5read?5TAG_EXE_ID?5for?5t@"}
 {"/rva":7768,"/size":0,"/vaddr":6442458712,"@id":"?FillModeDescFromDesktopWithKernel@CDXGIOutput@@QEAAXPEAUDXGI_MODE_DESC1@@PEAW4DXGI_MODE_ROTATION@@@Z"}
 {"/rva":172592,"/size":16,"/vaddr":6442623536,"@id":"?GetFrameStatistics@CDXGISwapChain@@WHI@EAAJPEAUDXGI_FRAME_STATISTICS@@@Z"}
 {"/rva":173552,"/size":16,"/vaddr":6442624496,"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@WMI@EAAKXZ"}
@@ -11,10 +11,10 @@
 {"/rva":165024,"/size":40,"/vaddr":6442615968,"@id":"?__private_IsEnabled@?$Feature@U__WilFeatureTraits_Feature_DXGI_DxDb_Reparenting_Custom@@@wil@@SA_NXZ"}
 {"/rva":273536,"/size":64,"/vaddr":6442724480,"@id":"?equivalent@error_category@std@@UEBA_NHAEBVerror_condition@2@@Z"}
 {"/procedure_size":105,"/rva":24276,"/size":105,"/vaddr":6442475220,"@id":"AdapterEnumModuleData::DeInit"}
-{"/rva":676656,"/size":0,"/vaddr":6443127600,"@id":"_GUID_1ae27891_516c_4b9e_8018_b5f8d846685e"}
-{"/rva":664440,"/size":0,"/vaddr":6443115384,"@id":"_GUID_94d99bdb_f1f8_4ab0_b236_7da0170edab1"}
+{"/rva":677104,"/size":0,"/vaddr":6443128048,"@id":"_GUID_1ae27891_516c_4b9e_8018_b5f8d846685e"}
+{"/rva":664648,"/size":0,"/vaddr":6443115592,"@id":"_GUID_94d99bdb_f1f8_4ab0_b236_7da0170edab1"}
 {"/rva":463008,"/size":64,"/vaddr":6442913952,"@id":"_TlgCreateWsz"}
-{"/rva":779504,"/size":0,"/vaddr":6443230448,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_rtcore_ntuser_private_l1_1_7_dll"}
+{"/rva":779440,"/size":0,"/vaddr":6443230384,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_rtcore_ntuser_private_l1_1_7_dll"}
 {"/rva":621080,"/size":0,"/vaddr":6443072024,"@id":"__imp_GetModuleFileNameW"}
 {"/rva":620736,"/size":0,"/vaddr":6443071680,"@id":"__imp_GlobalAddAtomA"}
 {"/rva":162978,"/size":0,"/vaddr":6442613922,"@id":"__tailMerge_ext_ms_win_shell32_shellfolders_l1_1_0_dll"}

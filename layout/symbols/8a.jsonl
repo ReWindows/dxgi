@@ -2,8 +2,8 @@
 {"/rva":295504,"/size":148,"/vaddr":6442746448,"@id":"??$StretchScanline@$09$0BI@@@YAXPEAEII0II@Z"}
 {"/rva":347692,"/size":0,"/vaddr":6442798636,"@id":"??1?$ComPtr@UIActivationFactory@@@WRL@Microsoft@@QEAA@XZ"}
 {"/rva":632768,"/size":0,"/vaddr":6443083712,"@id":"??_C@_0BC@BIKDFCBM@SdbInitDatabaseEx@"}
-{"/rva":704752,"/size":0,"/vaddr":6443155696,"@id":"??_C@_0BP@DEIGBGOF@Failed?5to?5read?5database?5header@"}
-{"/rva":700440,"/size":0,"/vaddr":6443151384,"@id":"??_C@_0CK@FOPFGKMP@Unable?5to?5parse?5executable?5path@"}
+{"/rva":704672,"/size":0,"/vaddr":6443155616,"@id":"??_C@_0BP@DEIGBGOF@Failed?5to?5read?5database?5header@"}
+{"/rva":700352,"/size":0,"/vaddr":6443151296,"@id":"??_C@_0CK@FOPFGKMP@Unable?5to?5parse?5executable?5path@"}
 {"/rva":628048,"/size":0,"/vaddr":6443078992,"@id":"??_C@_1BE@FHHGECGN@?$AAd?$AA3?$AAd?$AA1?$AA1?$AA?4?$AAd?$AAl?$AAl@"}
 {"/rva":486768,"/size":56,"/vaddr":6442937712,"@id":"??_GTraceLoggingProvider@wil@@MEAAPEAXI@Z"}
 {"/rva":52000,"/size":0,"/vaddr":6442502944,"@id":"?CompatValue@@YAHPEBDPEA_K@Z"}
@@ -13,12 +13,12 @@
 {"/rva":487700,"/size":120,"/vaddr":6442938644,"@id":"?ReportFailure_NtStatus@details@wil@@YAJPEAXIPEBD110W4FailureType@2@J@Z"}
 {"/rva":456416,"/size":28,"/vaddr":6442907360,"@id":"?_Break@CComObjectRootBase@ATL@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z"}
 {"/rva":815744,"/size":0,"/vaddr":6443266688,"@id":"?g_pfnOriginateCallback@details@wil@@3P6AXAEBUFailureInfo@2@@ZEA"}
-{"/rva":710432,"/size":0,"/vaddr":6443161376,"@id":"CLSID_ImmersiveShell"}
-{"/rva":675752,"/size":0,"/vaddr":6443126696,"@id":"EventDestroySwapChain"}
+{"/rva":710408,"/size":0,"/vaddr":6443161352,"@id":"CLSID_ImmersiveShell"}
+{"/rva":676200,"/size":0,"/vaddr":6443127144,"@id":"EventDestroySwapChain"}
 {"/rva":442960,"/size":132,"/vaddr":6442893904,"@id":"McTemplateU0pqt"}
 {"/rva":437168,"/size":220,"/vaddr":6442888112,"@id":"McTemplateU0pqtpppuq"}
-{"/rva":543868,"/size":108,"/vaddr":6442994812,"@id":"SdbTagIDToTagRef"}
-{"/rva":785716,"/size":0,"/vaddr":6443236660,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-dx-d3dkmt-l1-1-4"}
+{"/rva":543888,"/size":108,"/vaddr":6442994832,"@id":"SdbTagIDToTagRef"}
+{"/rva":785652,"/size":0,"/vaddr":6443236596,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-dx-d3dkmt-l1-1-4"}
 {"/rva":622808,"/size":0,"/vaddr":6443073752,"@id":"__imp_RtlCopyUnicodeString"}
 {"/rva":622936,"/size":0,"/vaddr":6443073880,"@id":"__imp_ZwClose"}
 {"/rva":157126,"/size":18,"/vaddr":6442608070,"@id":"__imp_load_OffsetRect"}

@@ -9,7 +9,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":270536,"/size":320,"@id":"?Set@ThreadLocalFailureInfo@details_abi@wil@@QEAAXAEBUFailureInfo@3@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":125152,"/size":68,"@id":"?wil_details_SetPropertyFlagCallback@@YAHPEATwil_details_FeaturePropertyCache@@PEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":31884,"/size":71,"@id":"?wil_details_StagingConfig_AreAnyFeaturesConfigured@@YAHPEAUwil_details_StagingConfig@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":541664,"/size":1203,"@id":"SdbGetMatchingExeEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":541684,"/size":1203,"@id":"SdbGetMatchingExeEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":373881,"/size":27,"@id":"`CDXGIFactory::CreateIndirectSwapChainImpl'::`1'::catch$7"}
 {"/cfg_edges":[],"/instructions":[],"/rva":178432,"/size":74,"@id":"`CDXGIFactory::SampleAdaptersWorker'::`1'::catch$5"}
 {"/cfg_edges":[],"/instructions":[],"/rva":178982,"/size":23,"@id":"`std::vector<SOutputDesc,std::allocator<SOutputDesc> >::_Insert_n'::`1'::catch$1"}

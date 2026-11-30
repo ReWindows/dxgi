@@ -8,5 +8,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":147896,"/size":181,"@id":"?_Reserve@?$vector@UDISPLAYCONFIG_PATH_INFO@@V?$allocator@UDISPLAYCONFIG_PATH_INFO@@@std@@@std@@IEAAX_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":273392,"/size":80,"@id":"?default_error_condition@_System_error_category@std@@UEBA?AVerror_condition@2@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":522740,"/size":184,"@id":"RtlUnicodeStringCopy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":572462,"/size":22,"@id":"SdbReleaseDatabase$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":572478,"/size":22,"@id":"SdbReleaseDatabase$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":464994,"/size":12,"@id":"`SAdapterDesc::GetAdapterIndexByGpuPreference'::`1'::dtor$0"}

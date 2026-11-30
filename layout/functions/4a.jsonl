@@ -5,5 +5,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":173504,"/size":16,"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@WLA@EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":390592,"/size":48,"@id":"?SetPrivateDataInterface@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter4@@@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":507952,"/size":580,"@id":"AslRegistryGetStringExpand"}
-{"/cfg_edges":[],"/instructions":[],"/rva":579732,"/size":368,"@id":"SdbpCreateSDBLookupEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":579748,"/size":368,"@id":"SdbpCreateSDBLookupEntry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":467314,"/size":12,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$12"}

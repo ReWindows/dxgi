@@ -1,6 +1,6 @@
 {"/rva":482760,"/size":228,"/vaddr":6442933704,"@id":"??0CD3D12Resource@@QEAA@AEBUTConstructorArgs@0@PEAUILockOwner@@@Z"}
 {"/rva":595328,"/size":0,"/vaddr":6443046272,"@id":"??_7?$CComObject@VCDXGIAdapter@@@ATL@@6BIDXGIAdapterInternal2@@@"}
-{"/rva":669040,"/size":0,"/vaddr":6443119984,"@id":"??_C@_0BD@OIMKECFJ@ASTC_10X5_TYPELESS@"}
+{"/rva":669488,"/size":0,"/vaddr":6443120432,"@id":"??_C@_0BD@OIMKECFJ@ASTC_10X5_TYPELESS@"}
 {"/rva":150352,"/size":0,"/vaddr":6442601296,"@id":"?GetContainingOutput@CDXGISwapChain@@UEAAJPEAPEAUIDXGIOutput@@@Z"}
 {"/rva":132624,"/size":0,"/vaddr":6442583568,"@id":"?GetCurrentBackBufferIndex@CDXGISwapChainDWMLegacy@@UEAAIXZ"}
 {"/rva":330912,"/size":48,"/vaddr":6442781856,"@id":"?GetDesc@CDXGIHMDEmulatedOutput@@UEAAJPEAUDXGI_OUTPUT_DESC@@@Z"}
@@ -13,11 +13,11 @@
 {"/procedure_size":218,"/rva":7248,"/size":218,"/vaddr":6442458192,"@id":"CDXGISwapChain::GetFrameLatencyWaitableObject"}
 {"/procedure_size":30,"/rva":22840,"/size":30,"/vaddr":6442473784,"@id":"CMTUseCountedObject<CDXGISwapChainApplicationClass>::CFinalReleaseSentinel::~CFinalReleaseSentinel"}
 {"/rva":640312,"/size":0,"/vaddr":6443091256,"@id":"EventOverrideSyncInterval"}
-{"/rva":676152,"/size":0,"/vaddr":6443127096,"@id":"EventProfileStop"}
+{"/rva":676600,"/size":0,"/vaddr":6443127544,"@id":"EventProfileStop"}
 {"/rva":640344,"/size":0,"/vaddr":6443091288,"@id":"EventReCreateSwapChainBufferForHardwareProtection"}
 {"/procedure_size":27,"/rva":131412,"/size":27,"/vaddr":6442582356,"@id":"SdbHelper::ReleaseDatabase"}
-{"/rva":557472,"/size":304,"/vaddr":6443008416,"@id":"SdbpCheckMatchingText"}
-{"/rva":677456,"/size":0,"/vaddr":6443128400,"@id":"_GUID_30961379_4609_4a41_998e_54fe567ee0c1"}
+{"/rva":557488,"/size":304,"/vaddr":6443008432,"@id":"SdbpCheckMatchingText"}
+{"/rva":677904,"/size":0,"/vaddr":6443128848,"@id":"_GUID_30961379_4609_4a41_998e_54fe567ee0c1"}
 {"/rva":621776,"/size":0,"/vaddr":6443072720,"@id":"__imp_WaitForThreadpoolTimerCallbacks"}
 {"/rva":639520,"/size":0,"/vaddr":6443090464,"@id":"__sz_ext_ms_mf_pal_l2_1_0_dll"}
 {"/procedure_size":98,"/rva":28624,"/size":98,"/vaddr":6442479568,"@id":"wil::details::WilApiImpl_GetFeatureVariant"}

@@ -5,11 +5,11 @@
 {"/rva":286840,"/size":44,"/vaddr":6442737784,"@id":"??1CDXGIOutput@@QEAA@XZ"}
 {"/rva":313684,"/size":104,"/vaddr":6442764628,"@id":"??1CETWEvent_IDXGIOutput_SetGammaControl@@QEAA@XZ"}
 {"/rva":371552,"/size":97,"/vaddr":6442822496,"@id":"??R?$unique_usecntptr_deleter@UIDXGIResource@@@@QEBAXPEAUIDXGIResource@@@Z"}
-{"/rva":686200,"/size":0,"/vaddr":6443137144,"@id":"??_C@_0BF@CBLFNIKF@AslEnvExpandStrings2@"}
+{"/rva":686576,"/size":0,"/vaddr":6443137520,"@id":"??_C@_0BF@CBLFNIKF@AslEnvExpandStrings2@"}
 {"/rva":634320,"/size":0,"/vaddr":6443085264,"@id":"??_C@_0BI@NGCEHDD@device?5or?5resource?5busy@"}
-{"/rva":687824,"/size":0,"/vaddr":6443138768,"@id":"??_C@_0CF@MHINMGAF@ZwQuerySystemInformation?5failed@"}
-{"/rva":681296,"/size":0,"/vaddr":6443132240,"@id":"??_C@_0EM@MHBMMGHI@CheckMultiplaneOverlaySupportIn@"}
-{"/rva":705224,"/size":0,"/vaddr":6443156168,"@id":"??_C@_1BM@LELLGBMA@?$AAa?$AAp?$AAp?$AAr?$AAa?$AAi?$AAs?$AAe?$AAr?$AA?4?$AAs?$AAd?$AAb@"}
+{"/rva":688208,"/size":0,"/vaddr":6443139152,"@id":"??_C@_0CF@MHINMGAF@ZwQuerySystemInformation?5failed@"}
+{"/rva":681744,"/size":0,"/vaddr":6443132688,"@id":"??_C@_0EM@MHBMMGHI@CheckMultiplaneOverlaySupportIn@"}
+{"/rva":705264,"/size":0,"/vaddr":6443156208,"@id":"??_C@_1BM@LELLGBMA@?$AAa?$AAp?$AAp?$AAr?$AAa?$AAi?$AAs?$AAe?$AAr?$AA?4?$AAs?$AAd?$AAb@"}
 {"/rva":637328,"/size":0,"/vaddr":6443088272,"@id":"??_C@_1EA@HIBBHGED@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAg?$AAd?$AAi?$AA?9@"}
 {"/rva":78280,"/size":184,"/vaddr":6442529224,"@id":"?GetUMDVersion@CDXGIBaseAdapter@@SA?AT_LARGE_INTEGER@@QEAG@Z"}
 {"/rva":269940,"/size":122,"/vaddr":6442720884,"@id":"?Release@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAAXXZ"}
@@ -18,9 +18,9 @@
 {"/rva":525472,"/size":287,"/vaddr":6442976416,"@id":"AslpFileMappingGetFileKind"}
 {"/procedure_size":539,"/rva":74700,"/size":539,"/vaddr":6442525644,"@id":"CDXGIOutput::GetMultiplaneOverlayCapsInternal"}
 {"/rva":522308,"/size":152,"/vaddr":6442973252,"@id":"RtlStringCchCopyNW"}
-{"/rva":575576,"/size":156,"/vaddr":6443026520,"@id":"SdbReadDWORDTag"}
+{"/rva":575592,"/size":156,"/vaddr":6443026536,"@id":"SdbReadDWORDTag"}
 {"/procedure_size":19,"/rva":181481,"/size":19,"/vaddr":6442632425,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$16"}
 {"/procedure_size":12,"/rva":176683,"/size":12,"/vaddr":6442627627,"@id":"`CDXGISwapChain::CreateFullscreenObjects'::`1'::dtor$0"}
 {"/procedure_size":12,"/rva":176683,"/size":12,"/vaddr":6442627627,"@id":"`CDXGITelemetryHelper::LogCreateSwapChainEvent_Worker'::`1'::dtor$0"}
-{"/rva":802136,"/size":0,"/vaddr":6443253080,"@id":"g_ExpandCallback"}
+{"/rva":802144,"/size":0,"/vaddr":6443253088,"@id":"g_ExpandCallback"}
 {"/procedure_size":120,"/rva":122100,"/size":120,"/vaddr":6442573044,"@id":"std::_Tree<std::_Tmap_traits<_LUID,bool,std::less<_LUID>,std::allocator<std::pair<_LUID const ,bool> >,0> >::_Insert_at<std::pair<_LUID const ,bool> &,std::_Tree_node<std::pair<_LUID const ,bool>,void *> *>"}

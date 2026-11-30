@@ -10,6 +10,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":51524,"/size":246,"@id":"?_Reallocate@?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@IEAAX_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":512036,"/size":112,"@id":"AslStringXmlSanitize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":156692,"/size":84,"@id":"IsDwmSetWindowAttributePresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":574012,"/size":160,"@id":"SdbFindNextTag"}
+{"/cfg_edges":[],"/instructions":[],"/rva":574028,"/size":160,"@id":"SdbFindNextTag"}
 {"/cfg_edges":[],"/instructions":[],"/rva":177415,"/size":32,"@id":"`ATL::CComCriticalSection::Init'::`1'::filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":278892,"/size":12,"@id":"`CDXGIOutputDuplication::AcquireNextFrame'::`1'::dtor$1"}

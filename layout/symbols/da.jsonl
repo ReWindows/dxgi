@@ -1,7 +1,7 @@
 {"/rva":300116,"/size":276,"/vaddr":6442751060,"@id":"??$StretchScanline@$0FL@$0FL@@@YAXPEAEII0II@Z"}
 {"/rva":276384,"/size":0,"/vaddr":6442727328,"@id":"??1?$CComPtr@VIWarpPrivateAPI@@@ATL@@QEAA@XZ"}
 {"/rva":595280,"/size":0,"/vaddr":6443046224,"@id":"??_7?$CComObject@VCDXGIAdapter@@@ATL@@6BIDXGIAdapterDWM@@@"}
-{"/rva":695952,"/size":0,"/vaddr":6443146896,"@id":"??_C@_0BE@CENIDAKN@AslpFileGetChecksum@"}
+{"/rva":696000,"/size":0,"/vaddr":6443146944,"@id":"??_C@_0BE@CENIDAKN@AslpFileGetChecksum@"}
 {"/rva":484000,"/size":68,"/vaddr":6442934944,"@id":"?CreateSharedHandle@CD3D12Fence@@UEAAJPEBU_SECURITY_ATTRIBUTES@@KPEBGPEAPEAX@Z"}
 {"/rva":131072,"/size":0,"/vaddr":6442582016,"@id":"?EnsureRemoteCachedResultIsUptodate@@YAXXZ"}
 {"/rva":269272,"/size":0,"/vaddr":6442720216,"@id":"?InternalRelease@?$ComPtr@UICompositionTargetHostPartner@Composition@UI@Windows@@@WRL@Microsoft@@IEAAKXZ"}
@@ -17,10 +17,10 @@
 {"/rva":529616,"/size":138,"/vaddr":6442980560,"@id":"AslpFileGetCrcChecksum"}
 {"/procedure_size":140,"/rva":17248,"/size":140,"/vaddr":6442468192,"@id":"CDXGISwapChain::CheckDirectFlipSupport"}
 {"/rva":640296,"/size":0,"/vaddr":6443091240,"@id":"IDXGISwapChain_Present_Start"}
-{"/rva":555040,"/size":736,"/vaddr":6443005984,"@id":"SdbpCheckMatchingFiles"}
-{"/rva":587212,"/size":412,"/vaddr":6443038156,"@id":"SdbpGetNextIndexedRecord"}
-{"/rva":785176,"/size":0,"/vaddr":6443236120,"@id":"__IMPORT_DESCRIPTOR_ntdll"}
-{"/rva":785936,"/size":0,"/vaddr":6443236880,"@id":"__NULL_IMPORT_DESCRIPTOR"}
+{"/rva":555056,"/size":736,"/vaddr":6443006000,"@id":"SdbpCheckMatchingFiles"}
+{"/rva":587228,"/size":412,"/vaddr":6443038172,"@id":"SdbpGetNextIndexedRecord"}
+{"/rva":785112,"/size":0,"/vaddr":6443236056,"@id":"__IMPORT_DESCRIPTOR_ntdll"}
+{"/rva":785872,"/size":0,"/vaddr":6443236816,"@id":"__NULL_IMPORT_DESCRIPTOR"}
 {"/rva":851992,"/size":0,"/vaddr":6443302936,"@id":"__imp_GetCurrentApplicationUserModelId"}
 {"/rva":621112,"/size":0,"/vaddr":6443072056,"@id":"__imp_GetModuleFileNameA"}
 {"/rva":161091,"/size":0,"/vaddr":6442612035,"@id":"__tailMerge_ext_ms_win_rtcore_ntuser_dpi_l1_1_0_dll"}

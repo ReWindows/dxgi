@@ -3,6 +3,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":369280,"/size":136,"@id":"??1?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":155412,"/size":115,"@id":"??_L@YAXPEAX_KHP6AX0@Z2@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":428028,"/size":132,"@id":"?Set@AutoHRGN@@QEAAAEAV1@PEBUtagRECT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":573716,"/size":120,"@id":"SdbFindFirstTag"}
+{"/cfg_edges":[],"/instructions":[],"/rva":573732,"/size":120,"@id":"SdbFindFirstTag"}
 {"/cfg_edges":[],"/instructions":[],"/rva":177104,"/size":41,"@id":"`CDXGISwapChain::PresentImplCore'::`1'::dtor$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":183548,"/size":12,"@id":"`CDXGISwapChain::SetFullscreenState'::`1'::dtor$0"}

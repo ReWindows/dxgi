@@ -3,9 +3,9 @@
 {"/rva":75248,"/size":0,"/vaddr":6442526192,"@id":"??1CDXGIFactory@@QEAA@XZ"}
 {"/rva":394828,"/size":112,"/vaddr":6442845772,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAB@@@V?$Valid@$0IHKAAAI@@@V?$Valid@$0IIHKAAAF@@@V?$Valid@$0IIHGABHM@@@V?$Valid@$0IIHLAAAC@@@V?$Valid@$0IIHKAACC@@@V?$Valid@$0IIHGAIGK@@@V?$Valid@$0IIHGAIHK@@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@@@VDXGIContractHrBase@@@@QEAAJXZ"}
 {"/rva":634232,"/size":0,"/vaddr":6443085176,"@id":"??_C@_07FGBEOIHI@?4?4?4_DWM@"}
-{"/rva":705960,"/size":0,"/vaddr":6443156904,"@id":"??_C@_0BC@NCDLJHHM@SdbpReadStringRef@"}
-{"/rva":696896,"/size":0,"/vaddr":6443147840,"@id":"??_C@_0BM@BMFDPFJN@AslpFileLargeGetCrcChecksum@"}
-{"/rva":702544,"/size":0,"/vaddr":6443153488,"@id":"??_C@_0BO@FMBINIHJ@Failed?5to?5read?5HWID?5attribute@"}
+{"/rva":706024,"/size":0,"/vaddr":6443156968,"@id":"??_C@_0BC@NCDLJHHM@SdbpReadStringRef@"}
+{"/rva":696840,"/size":0,"/vaddr":6443147784,"@id":"??_C@_0BM@BMFDPFJN@AslpFileLargeGetCrcChecksum@"}
+{"/rva":702576,"/size":0,"/vaddr":6443153520,"@id":"??_C@_0BO@FMBINIHJ@Failed?5to?5read?5HWID?5attribute@"}
 {"/rva":631096,"/size":0,"/vaddr":6443082040,"@id":"??_C@_0BP@HCMJMLEA@D3DKMTUnpinDirectFlipResources@"}
 {"/rva":637264,"/size":0,"/vaddr":6443088208,"@id":"??_C@_1EA@MAKNBBCG@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAg?$AAd?$AAi?$AA?9@"}
 {"/rva":314448,"/size":0,"/vaddr":6442765392,"@id":"??_ECSourceBitsExistingDXGISurface@@UEAAPEAXI@Z"}
@@ -19,7 +19,7 @@
 {"/rva":10952,"/size":0,"/vaddr":6442461896,"@id":"?ValidateSwapChainSource@CDXGIFactory@@QEAAJPEAUIUnknown@@PEAUSWAP_CHAIN_CREATION_SOURCE@@@Z"}
 {"/procedure_size":46,"/rva":104724,"/size":46,"/vaddr":6442555668,"@id":"CDXGISwapChain::InitializeSwapChainCompositionState"}
 {"/procedure_size":333,"/rva":135916,"/size":333,"/vaddr":6442586860,"@id":"CMTUseCountedObject<CDXGISwapChainDWMClass<CDXGISwapChainDWMLegacy> >::CMTUseCountedObject<CDXGISwapChainDWMClass<CDXGISwapChainDWMLegacy> >"}
-{"/rva":570868,"/size":224,"/vaddr":6443021812,"@id":"SdbCloseDatabaseRead"}
+{"/rva":570884,"/size":224,"/vaddr":6443021828,"@id":"SdbCloseDatabaseRead"}
 {"/rva":167524,"/size":146,"/vaddr":6442618468,"@id":"__GSHandlerCheck_SEH"}
 {"/rva":852608,"/size":0,"/vaddr":6443303552,"@id":"__imp_GetPropW"}
 {"/rva":157463,"/size":18,"/vaddr":6442608407,"@id":"__imp_load_ChangeDisplaySettingsExW"}

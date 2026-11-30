@@ -5,7 +5,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":35148,"/size":116,"@id":"?EnsureSubscribedToProcessWideUsageFlushUnderLock@FeatureStateManager@details@wil@@AEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":388592,"/size":208,"@id":"?OpenIndirectSwapChainFromName@CDXGIFactory@@UEAAJPEAUIDXGIDevice@@KHPEBGPEAXW4DXGI_INTERNAL_INDIRECT_SWAP_CHAIN_FLAG@@KPEAPEAUIDXGIIndirectSwapChain@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":483904,"/size":24,"@id":"?SetPrivateDataInterface@CD3D12Resource@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":535964,"/size":441,"@id":"AslpFileQueryExportName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":535984,"/size":441,"@id":"AslpFileQueryExportName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":157864,"/size":84,"@id":"IsCreateDCWPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":380876,"/size":12,"@id":"`CDXGIFactory::EnumWarpAdapter'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":183461,"/size":12,"@id":"`CDXGIOutput::ReleaseOwnershipImpl'::`1'::dtor$0"}

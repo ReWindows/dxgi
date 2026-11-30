@@ -9,7 +9,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":9072,"/size":58,"@id":"?QIDecode@CDXGISwapChain@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":109888,"/size":96,"@id":"?Release@CPublicUseCountWatcher@@UEAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10952,"/size":171,"@id":"?ValidateSwapChainSource@CDXGIFactory@@QEAAJPEAUIUnknown@@PEAUSWAP_CHAIN_CREATION_SOURCE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":570868,"/size":224,"@id":"SdbCloseDatabaseRead"}
+{"/cfg_edges":[],"/instructions":[],"/rva":570884,"/size":224,"@id":"SdbCloseDatabaseRead"}
 {"/cfg_edges":[],"/instructions":[],"/rva":167524,"/size":146,"@id":"__GSHandlerCheck_SEH"}
 {"/cfg_edges":[],"/instructions":[],"/rva":157463,"/size":18,"@id":"__imp_load_ChangeDisplaySettingsExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":408803,"/size":12,"@id":"`CDXGISwapChain::FlipHybridPrimary'::`1'::dtor$2"}

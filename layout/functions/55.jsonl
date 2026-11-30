@@ -5,5 +5,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":76692,"/size":196,"@id":"?RemoveFactory@CModule@@QEAAXPEAVCDXGIFactory@@AEA_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":85844,"/size":95,"@id":"?UpgradeBufferCount@@YAIW4DXGI_SWAP_EFFECT@@0AEBUDXGI_SWAP_CHAIN_DESC_INTERNAL@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":511544,"/size":156,"@id":"AslStringSearchW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":581936,"/size":384,"@id":"SdbpGetPathAppPatchPreRS3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":581952,"/size":384,"@id":"SdbpGetPathAppPatchPreRS3"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4400,"/size":71,"@id":"wil::details::`dynamic initializer for 'g_header_init_WilInitialize_ResultMacros_DesktopOrSystem''"}

@@ -8,7 +8,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":505828,"/size":288,"@id":"AslDoesDirectoryExistNtPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":511172,"/size":220,"@id":"AslStringPatternMatchW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":531692,"/size":40,"@id":"AslpFileGetImageNtHeader$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":584936,"/size":60,"@id":"SdbFindNextStringIndexedTag"}
+{"/cfg_edges":[],"/instructions":[],"/rva":584952,"/size":60,"@id":"SdbFindNextStringIndexedTag"}
 {"/cfg_edges":[],"/instructions":[],"/rva":395770,"/size":12,"@id":"`<lambda_4f6df00467cbe2667467aaf5acf46b87>::operator()'::`1'::dtor$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":176436,"/size":12,"@id":"`CDXGIFactory::CreateSwapChainValidate'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":184068,"/size":12,"@id":"`CDXGIOutput::TakeOwnershipImpl'::`1'::dtor$0"}

@@ -6,5 +6,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":95312,"/size":154,"@id":"?RetrieveKMTHandle@@YAIPEAUIUnknown@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":523972,"/size":208,"@id":"AslFileMappingEnsure"}
 {"/cfg_edges":[],"/instructions":[],"/rva":520248,"/size":148,"@id":"AslpAllocMatchNode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":537340,"/size":528,"@id":"AslpFileVerQueryBlock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":537360,"/size":528,"@id":"AslpFileVerQueryBlock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":176837,"/size":12,"@id":"`wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData>::Release'::`1'::dtor$0"}

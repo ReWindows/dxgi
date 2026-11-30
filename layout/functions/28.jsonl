@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":114168,"/size":123,"@id":"?Set@CPrivateData@@IEAAXPEBXII@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":110976,"/size":80,"@id":"?_Chain@?$CMTUseCountedObjectRootEx@UILockOwner@@@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":132448,"/size":16,"@id":"?_GetEntries@CDXGIOutput@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":537240,"/size":100,"@id":"AslpFileVerBlockGetValueOffset"}
-{"/cfg_edges":[],"/instructions":[],"/rva":547792,"/size":264,"@id":"SdbpOpenNthLocalDatabase"}
+{"/cfg_edges":[],"/instructions":[],"/rva":537260,"/size":100,"@id":"AslpFileVerBlockGetValueOffset"}
+{"/cfg_edges":[],"/instructions":[],"/rva":547812,"/size":264,"@id":"SdbpOpenNthLocalDatabase"}
 {"/cfg_edges":[],"/instructions":[],"/rva":160186,"/size":18,"@id":"__imp_load_RemovePropW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":423653,"/size":12,"@id":"`CDXGISwapChain::ReleaseRedirectionSurface'::`1'::dtor$1"}

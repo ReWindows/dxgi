@@ -1,9 +1,9 @@
 {"/rva":309948,"/size":196,"/vaddr":6442760892,"@id":"??0CDXGIModeDesc@@QEAA@AEBU_devicemodeW@@@Z"}
-{"/rva":706728,"/size":0,"/vaddr":6443157672,"@id":"??_C@_0BD@EDJAJPBP@SdbpCheckAttribute@"}
-{"/rva":674936,"/size":0,"/vaddr":6443125880,"@id":"??_C@_0BH@EEDPADAA@RaiseFailFastException@"}
-{"/rva":707456,"/size":0,"/vaddr":6443158400,"@id":"??_C@_0BK@LIPEHNAO@Db?5entry?5disabled?5?$CI?$CC?$CFws?$CC?$CJ@"}
-{"/rva":692200,"/size":0,"/vaddr":6443143144,"@id":"??_C@_0BL@DFNMDNKJ@AslpPathWildcardMakeLeaves@"}
-{"/rva":693296,"/size":0,"/vaddr":6443144240,"@id":"??_C@_0CE@JDNKILHD@AslpFileGetVersionBlock?5failed?5@"}
+{"/rva":706784,"/size":0,"/vaddr":6443157728,"@id":"??_C@_0BD@EDJAJPBP@SdbpCheckAttribute@"}
+{"/rva":675384,"/size":0,"/vaddr":6443126328,"@id":"??_C@_0BH@EEDPADAA@RaiseFailFastException@"}
+{"/rva":707560,"/size":0,"/vaddr":6443158504,"@id":"??_C@_0BK@LIPEHNAO@Db?5entry?5disabled?5?$CI?$CC?$CFws?$CC?$CJ@"}
+{"/rva":692640,"/size":0,"/vaddr":6443143584,"@id":"??_C@_0BL@DFNMDNKJ@AslpPathWildcardMakeLeaves@"}
+{"/rva":693680,"/size":0,"/vaddr":6443144624,"@id":"??_C@_0CE@JDNKILHD@AslpFileGetVersionBlock?5failed?5@"}
 {"/rva":171184,"/size":16,"/vaddr":6442622128,"@id":"?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WJI@EAAKXZ"}
 {"/rva":400012,"/size":56,"/vaddr":6442850956,"@id":"?CreateCompositionSurface@CDXGISwapChain@@IEAAJPEAPEAX@Z"}
 {"/rva":473840,"/size":0,"/vaddr":6442924784,"@id":"?Delete@?$CUseCountedObject@VCD3D12Fence@@@@SAXPEAV1@@Z"}
@@ -17,8 +17,8 @@
 {"/rva":456444,"/size":181,"/vaddr":6442907388,"@id":"?_Reallocate@?$vector@IV?$allocator@I@std@@@std@@IEAAX_K@Z"}
 {"/rva":488888,"/size":80,"/vaddr":6442939832,"@id":"?cleanup@?$static_lazy@VDirectXDatabaseHelperLogging@@@details@wil@@QEAAXXZ"}
 {"/rva":497060,"/size":5192,"/vaddr":6442948004,"@id":"AslEnvBuildBasic"}
-{"/rva":664520,"/size":0,"/vaddr":6443115464,"@id":"_GUID_3d3e0379_f9de_4d58_bb6c_18d62992f1a6"}
-{"/rva":779792,"/size":0,"/vaddr":6443230736,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_shell32_shellfolders_l1_1_0_dll"}
+{"/rva":664728,"/size":0,"/vaddr":6443115672,"@id":"_GUID_3d3e0379_f9de_4d58_bb6c_18d62992f1a6"}
+{"/rva":779728,"/size":0,"/vaddr":6443230672,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_shell32_shellfolders_l1_1_0_dll"}
 {"/rva":621216,"/size":0,"/vaddr":6443072160,"@id":"__imp_CreateThread"}
 {"/rva":853112,"/size":0,"/vaddr":6443304056,"@id":"__imp_SHGetKnownFolderPath"}
 {"/rva":160644,"/size":139,"/vaddr":6442611588,"@id":"__imp_load_RegisterHotKey"}

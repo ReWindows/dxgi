@@ -7,7 +7,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":17728,"/size":110,"@id":"?SetHDRMetaData@CDXGISwapChain@@UEAAJW4DXGI_HDR_METADATA_TYPE@@IPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":390736,"/size":44,"@id":"?SetPrivateDataInterface@CDXGISwapChain@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":185936,"/size":5,"@id":"ATL::`dynamic atexit destructor for '_AtlBaseModule''"}
-{"/cfg_edges":[],"/instructions":[],"/rva":569868,"/size":868,"@id":"SdbpSearchDbForPackage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":569884,"/size":868,"@id":"SdbpSearchDbForPackage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":158576,"/size":139,"@id":"__imp_load_DeleteObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":156655,"/size":18,"@id":"__imp_load_DwmpDxGetWindowSharedSurface"}
 {"/cfg_edges":[],"/instructions":[],"/rva":334800,"/size":12,"@id":"`CDXGIOutput::GetDisplaySurfaceDataForDIB'::`1'::dtor$1"}

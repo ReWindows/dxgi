@@ -10,7 +10,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":510804,"/size":160,"@id":"AslStringFindChar"}
 {"/cfg_edges":[],"/instructions":[],"/rva":532404,"/size":180,"@id":"AslpFileGetVersionAttributes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":131448,"/size":64,"@id":"PiiFilterDelete"}
-{"/cfg_edges":[],"/instructions":[],"/rva":545916,"/size":444,"@id":"SdbpGetNamedLayerFromExe"}
+{"/cfg_edges":[],"/instructions":[],"/rva":545936,"/size":444,"@id":"SdbpGetNamedLayerFromExe"}
 {"/cfg_edges":[],"/instructions":[],"/rva":156516,"/size":139,"@id":"__imp_load_DwmpDxgiIsThreadDesktopComposited"}
 {"/cfg_edges":[],"/instructions":[],"/rva":157427,"/size":18,"@id":"__imp_load_SystemParametersInfoA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":179168,"/size":12,"@id":"`CAdjustEnumForHybrid<CDXGIFactoryWrapper>::AdjustEnumForHybrid'::`1'::dtor$0"}

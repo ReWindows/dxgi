@@ -10,4 +10,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":355224,"/size":401,"@id":"?SDKLoadLibraryW@CModule@@QEAAPEAUHINSTANCE__@@PEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":455276,"/size":196,"@id":"?SetForOutput@CDXGIIndirectSwapChain@@QEAAJPEAUIDXGIOutput@@PEAUIUnknown@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":17844,"/size":31,"@id":"?WilApi_UnsubscribeFeatureStateChangeNotification@details@wil@@YAXPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":578472,"/size":60,"@id":"SdbpCheckVersion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":578488,"/size":60,"@id":"SdbpCheckVersion"}

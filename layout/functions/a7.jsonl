@@ -8,7 +8,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":435308,"/size":96,"@id":"?reset@?$unique_storage@U?$handle_null_resource_policy@P6AHPEAX@Z$1?CloseHandle@@YAH0@Z@details@wil@@@details@wil@@QEAAXPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":393148,"/size":156,"@id":"McTemplateU0ptqs64"}
 {"/cfg_edges":[],"/instructions":[],"/rva":118992,"/size":224,"@id":"QueryUserGlobalSettings"}
-{"/cfg_edges":[],"/instructions":[],"/rva":562316,"/size":584,"@id":"SdbpGetMatchingTextAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":562332,"/size":584,"@id":"SdbpGetMatchingTextAttributes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":421437,"/size":12,"@id":"`CDXGISwapChain::PresentMultiplaneOverlayInternal'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":183316,"/size":12,"@id":"`CMTUseCountedObject<CDXGISwapChainDWMClass<CDXGISwapChainDWMLegacy> >::CMTUseCountedObject<CDXGISwapChainDWMClass<CDXGISwapChainDWMLegacy> >'::`1'::dtor$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":180869,"/size":12,"@id":"`GameConfigStore::GameConfigStore'::`1'::dtor$0"}

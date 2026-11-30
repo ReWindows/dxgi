@@ -1,6 +1,6 @@
 {"/rva":347692,"/size":0,"/vaddr":6442798636,"@id":"??1?$ComPtr@UIVisual2@Composition@UI@Windows@@@WRL@Microsoft@@QEAA@XZ"}
 {"/rva":635936,"/size":0,"/vaddr":6443086880,"@id":"??_C@_0BA@PFFCAOFK@no?5buffer?5space@"}
-{"/rva":668440,"/size":0,"/vaddr":6443119384,"@id":"??_C@_0BE@LPHNIDFH@ASTC_4X4_UNORM_SRGB@"}
+{"/rva":668888,"/size":0,"/vaddr":6443119832,"@id":"??_C@_0BE@LPHNIDFH@ASTC_4X4_UNORM_SRGB@"}
 {"/rva":640704,"/size":0,"/vaddr":6443091648,"@id":"??_C@_0CO@BMBOKJAJ@Unexpected?5error?5while?5querying@"}
 {"/rva":633728,"/size":0,"/vaddr":6443084672,"@id":"??_C@_1EM@HAHCIFAE@?$AAD?$AAX?$AAG?$AA?3?$AAP?$AAC?$AAI?$AA_?$AAV?$AAE?$AAN?$AA_?$AA?$CF?$AA0?$AA4@"}
 {"/rva":23536,"/size":148,"/vaddr":6442474480,"@id":"??_GEnabledStateManager@details@wil@@QEAAPEAXI@Z"}
@@ -13,7 +13,7 @@
 {"/rva":173568,"/size":16,"/vaddr":6442624512,"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@WNA@EAAKXZ"}
 {"/rva":512148,"/size":88,"/vaddr":6442963092,"@id":"AslUnicodeStringFree"}
 {"/rva":529220,"/size":396,"/vaddr":6442980164,"@id":"AslpFileGetClrVersionAttribute"}
-{"/rva":535364,"/size":256,"/vaddr":6442986308,"@id":"AslpFileQuery16BitDescription"}
+{"/rva":535384,"/size":256,"/vaddr":6442986328,"@id":"AslpFileQuery16BitDescription"}
 {"/procedure_size":152,"/rva":110256,"/size":152,"/vaddr":6442561200,"@id":"CDXGIOutput::WaitForVBlank"}
 {"/procedure_size":292,"/rva":82960,"/size":292,"/vaddr":6442533904,"@id":"CLazyModule::CLazyModule"}
 {"/procedure_size":43,"/rva":136280,"/size":43,"/vaddr":6442587224,"@id":"CMTUseCountedObject<CDXGISwapChainDWMClass<CDXGISwapChainDWMLegacy> >::CFinalReleaseSentinel::~CFinalReleaseSentinel"}

@@ -8,5 +8,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":132880,"/size":32,"@id":"?UCAddUse@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@UEAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":433520,"/size":32,"@id":"?UCEstablishCyclicReferences@CDXGIIndirectSwapChain@@UEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":530964,"/size":524,"@id":"AslpFileGetHeaderAttributesPE"}
-{"/cfg_edges":[],"/instructions":[],"/rva":560064,"/size":80,"@id":"SdbpCheckOSKind"}
+{"/cfg_edges":[],"/instructions":[],"/rva":560080,"/size":80,"@id":"SdbpCheckOSKind"}
 {"/cfg_edges":[],"/instructions":[],"/rva":470023,"/size":37,"@id":"`CD3D12Device::Blt'::`1'::catch$0"}

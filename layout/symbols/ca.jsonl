@@ -1,8 +1,8 @@
 {"/rva":295056,"/size":0,"/vaddr":6442746000,"@id":"??$Sample@$0FH@@@YAXPEAEPEAM@Z"}
 {"/rva":102924,"/size":0,"/vaddr":6442553868,"@id":"??1HybridInfo@CDXGISwapChain@@QEAA@XZ"}
-{"/rva":667328,"/size":0,"/vaddr":6443118272,"@id":"??_C@_08BLCNBBC@A8_UNORM@"}
-{"/rva":644680,"/size":0,"/vaddr":6443095624,"@id":"??_C@_0CF@FHOJMFII@AslpPathWildcardPeekNode?5failed@"}
-{"/rva":692928,"/size":0,"/vaddr":6443143872,"@id":"??_C@_0CJ@NLHCGEFK@AslpFileGetVersionAttributes?5fa@"}
+{"/rva":667776,"/size":0,"/vaddr":6443118720,"@id":"??_C@_08BLCNBBC@A8_UNORM@"}
+{"/rva":644728,"/size":0,"/vaddr":6443095672,"@id":"??_C@_0CF@FHOJMFII@AslpPathWildcardPeekNode?5failed@"}
+{"/rva":693344,"/size":0,"/vaddr":6443144288,"@id":"??_C@_0CJ@NLHCGEFK@AslpFileGetVersionAttributes?5fa@"}
 {"/rva":631000,"/size":0,"/vaddr":6443081944,"@id":"??_C@_0CM@GCOOPFAM@D3DKMTGetContextInProcessSchedu@"}
 {"/rva":349340,"/size":198,"/vaddr":6442800284,"@id":"?CheckDxgiDebugDll@@YAXXZ"}
 {"/rva":77760,"/size":0,"/vaddr":6442528704,"@id":"?CheckInterfaceSupport@CDXGIAdapter@@UEAAJAEBU_GUID@@PEAT_LARGE_INTEGER@@@Z"}
@@ -11,9 +11,9 @@
 {"/rva":123332,"/size":28,"/vaddr":6442574276,"@id":"?RecordReturn@details@wil@@YAHJ@Z"}
 {"/rva":526604,"/size":976,"/vaddr":6442977548,"@id":"AslFileAllocAndGetAttributes"}
 {"/procedure_size":44,"/rva":394940,"/size":44,"/vaddr":6442845884,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,`CDXGISwapChain::SetDestSize'::`2'::SAPIETWHelper>::operator long"}
-{"/rva":675160,"/size":0,"/vaddr":6443126104,"@id":"IDXGIOutput_SetGammaControl_Stop"}
-{"/rva":582320,"/size":320,"/vaddr":6443033264,"@id":"SdbpGetPathAppraiser"}
-{"/rva":779088,"/size":0,"/vaddr":6443230032,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_rtcore_gdi_rgn_l1_1_0_dll"}
+{"/rva":675608,"/size":0,"/vaddr":6443126552,"@id":"IDXGIOutput_SetGammaControl_Stop"}
+{"/rva":582336,"/size":320,"/vaddr":6443033280,"@id":"SdbpGetPathAppraiser"}
+{"/rva":779024,"/size":0,"/vaddr":6443229968,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_rtcore_gdi_rgn_l1_1_0_dll"}
 {"/procedure_size":84,"/rva":185005,"/size":84,"/vaddr":6442635949,"@id":"__DllMainCRTStartup$filt$4"}
 {"/rva":801792,"/size":0,"/vaddr":6443252736,"@id":"__hmod__ext_ms_win_gdi_dc_l1_2_0_dll"}
 {"/rva":622096,"/size":0,"/vaddr":6443073040,"@id":"__imp_InitializeSid"}

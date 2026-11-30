@@ -1,5 +1,5 @@
-{"/rva":644752,"/size":0,"/vaddr":6443095696,"@id":"??_C@_0BP@JCGJLENG@RtlArrayInitialize?5failed?5?$FL?$CFx?$FN@"}
-{"/rva":704648,"/size":0,"/vaddr":6443155592,"@id":"??_C@_0DD@LMDIBKL@Failed?5to?5open?5SDB?5?9?5File?5size?5@"}
+{"/rva":644800,"/size":0,"/vaddr":6443095744,"@id":"??_C@_0BP@JCGJLENG@RtlArrayInitialize?5failed?5?$FL?$CFx?$FN@"}
+{"/rva":704576,"/size":0,"/vaddr":6443155520,"@id":"??_C@_0DD@LMDIBKL@Failed?5to?5open?5SDB?5?9?5File?5size?5@"}
 {"/rva":132624,"/size":0,"/vaddr":6442583568,"@id":"?DoNothingWnfCallbackFn@WNFHelper@@YAJU_WNF_STATE_NAME@@KPEAU_WNF_TYPE_ID@@PEAXPEBXK@Z"}
 {"/rva":133248,"/size":32,"/vaddr":6442584192,"@id":"?GetLUID@CD3D12Device@@UEAA?AU_LUID@@XZ"}
 {"/rva":92436,"/size":48,"/vaddr":6442543380,"@id":"?InternalGetAdapterDesc@CDXGIBaseAdapter@@QEAAAEBUSAdapterDesc@@XZ"}
@@ -16,7 +16,7 @@
 {"/rva":457700,"/size":154,"/vaddr":6442908644,"@id":"?resize@?$vector@IV?$allocator@I@std@@@std@@QEAAX_K@Z"}
 {"/rva":275068,"/size":488,"/vaddr":6442726012,"@id":"?wil_details_WriteSRUMWnfUsageBuffer@@YAJPEAV?$heap_vector@Uwil_details_FeatureUsageSRUM@@@details_abi@wil@@@Z"}
 {"/rva":513304,"/size":760,"/vaddr":6442964248,"@id":"AslPathCleanUstr"}
-{"/rva":535668,"/size":250,"/vaddr":6442986612,"@id":"AslpFileQuery16BitModuleName"}
+{"/rva":535688,"/size":250,"/vaddr":6442986632,"@id":"AslpFileQuery16BitModuleName"}
 {"/rva":163352,"/size":12,"/vaddr":6442614296,"@id":"FindFirstFileW"}
 {"/rva":356080,"/size":64,"/vaddr":6442807024,"@id":"SetAppCompatStringPointer"}
 {"/rva":852848,"/size":0,"/vaddr":6443303792,"@id":"__imp_GetWindowLongA"}

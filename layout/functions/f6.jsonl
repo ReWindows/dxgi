@@ -6,8 +6,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":173376,"/size":16,"@id":"?Release@?$CComObject@VCDXGIAdapter@@@ATL@@W7EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":285836,"/size":388,"@id":"?SetHandleIntegrityLevel@@YAJPEAX0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":523252,"/size":592,"@id":"AslFileMappingCreate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":552392,"/size":1472,"@id":"SdbQueryDataExTagID"}
-{"/cfg_edges":[],"/instructions":[],"/rva":586796,"/size":276,"@id":"SdbpGetFirstIndexedRecord"}
-{"/cfg_edges":[],"/instructions":[],"/rva":568784,"/size":1084,"@id":"SdbpSearchDB"}
+{"/cfg_edges":[],"/instructions":[],"/rva":552412,"/size":1472,"@id":"SdbQueryDataExTagID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":586812,"/size":276,"@id":"SdbpGetFirstIndexedRecord"}
+{"/cfg_edges":[],"/instructions":[],"/rva":568800,"/size":1084,"@id":"SdbpSearchDB"}
 {"/cfg_edges":[],"/instructions":[],"/rva":155792,"/size":80,"@id":"_FindPESection"}
 {"/cfg_edges":[],"/instructions":[],"/rva":181046,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$1"}

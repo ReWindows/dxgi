@@ -2,10 +2,10 @@
 {"/rva":91088,"/size":0,"/vaddr":6442542032,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAHAAFH@@@V?$Valid@$0IAAHAAAO@@@V?$Valid@$0IIHKAAAF@@@V?$Valid@$0IIHGABHM@@@V?$Valid@$0IIHLAAAC@@@V?$Valid@$0IHKAAAE@@@VNoOp@@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@@@@@YAII@Z"}
 {"/rva":370184,"/size":16,"/vaddr":6442821128,"@id":"??1NotificationRecord@NotificationRegistry@@QEAA@XZ"}
 {"/rva":7184,"/size":0,"/vaddr":6442458128,"@id":"??4?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAHAAFH@@@V?$Valid@$0IIHKAACG@@@V?$Valid@$0IIHKAAAD@@@V?$Valid@$0IIHKAAAB@@@VNoOp@@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@@@VDXGIContractHrBase@@@@QEAA?AV0@J@Z"}
-{"/rva":697528,"/size":0,"/vaddr":6443148472,"@id":"??_C@_0BI@DFOPLOPH@Failed?5to?5open?5key?5?$FL?$CFx?$FN@"}
-{"/rva":692640,"/size":0,"/vaddr":6443143584,"@id":"??_C@_0BL@NAHDDPEI@Exception?5encountered?5?$FL?$CFx?$FN@"}
-{"/rva":685096,"/size":0,"/vaddr":6443136040,"@id":"??_C@_0CB@PGLNDACN@SearchStringForValueName?5failed@"}
-{"/rva":644640,"/size":0,"/vaddr":6443095584,"@id":"??_C@_0CI@FJNDACIF@RtlArrayGet?5failed?5to?5get?5the?5n@"}
+{"/rva":697696,"/size":0,"/vaddr":6443148640,"@id":"??_C@_0BI@DFOPLOPH@Failed?5to?5open?5key?5?$FL?$CFx?$FN@"}
+{"/rva":692992,"/size":0,"/vaddr":6443143936,"@id":"??_C@_0BL@NAHDDPEI@Exception?5encountered?5?$FL?$CFx?$FN@"}
+{"/rva":685704,"/size":0,"/vaddr":6443136648,"@id":"??_C@_0CB@PGLNDACN@SearchStringForValueName?5failed@"}
+{"/rva":644664,"/size":0,"/vaddr":6443095608,"@id":"??_C@_0CI@FJNDACIF@RtlArrayGet?5failed?5to?5get?5the?5n@"}
 {"/rva":639024,"/size":0,"/vaddr":6443089968,"@id":"??_C@_1EK@MHBPMABG@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAo?$AAn?$AAe?$AAc?$AAo?$AAr?$AAe?$AA?9@"}
 {"/rva":371824,"/size":200,"/vaddr":6442822768,"@id":"?ApplicationPresentationMode@CDXGIFactory@@UEAAJPEAUHWND__@@PEAXPEAW4DXGI_APPLICATION_PRESENT_MODE@@AEBU_GUID@@PEAPEAX@Z"}
 {"/rva":325792,"/size":48,"/vaddr":6442776736,"@id":"?DuplicateOutput1@CDXGIOutput@@UEAAJPEAUIUnknown@@IIPEBW4DXGI_FORMAT@@PEAPEAUIDXGIOutputDuplication@@@Z"}

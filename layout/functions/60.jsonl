@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":431232,"/size":160,"@id":"?ShouldTerminateOnIndirectStall@CDXGISwapChain@@AEAA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":33092,"/size":36,"@id":"?WilApi_GetFeatureVariant@details@wil@@YAIIW4FEATURE_CHANGE_TIME@@PEAIPEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":507196,"/size":292,"@id":"AslRegistryGetKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":573228,"/size":136,"@id":"SdbpReadMappedData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":573244,"/size":136,"@id":"SdbpReadMappedData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":157144,"/size":18,"@id":"__imp_load_SubtractRect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":325597,"/size":12,"@id":"`ATL::CComObject<CDXGIOutputDuplication>::CreateInstance'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":183177,"/size":61,"@id":"`CDXGIFactory::CreateSoftwareAdapter'::`1'::catch$6"}

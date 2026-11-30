@@ -2,11 +2,11 @@
 {"/rva":276432,"/size":0,"/vaddr":6442727376,"@id":"??1?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGIFactory7@@@@QEAA@XZ"}
 {"/rva":348272,"/size":40,"/vaddr":6442799216,"@id":"??1DCompositionSprite@CLazyModule@@QEAA@XZ"}
 {"/rva":486716,"/size":52,"/vaddr":6442937660,"@id":"??1TraceLoggingProvider@wil@@MEAA@XZ"}
-{"/rva":667984,"/size":0,"/vaddr":6443118928,"@id":"??_C@_04FNFACBFK@P016@"}
-{"/rva":678536,"/size":0,"/vaddr":6443129480,"@id":"??_C@_0BG@KOFFNKGF@DXGIGetDebugInterface@"}
-{"/rva":688000,"/size":0,"/vaddr":6443138944,"@id":"??_C@_0CL@KEPLONEJ@AslRegistryOpenSubKey?5passed?5ba@"}
+{"/rva":668432,"/size":0,"/vaddr":6443119376,"@id":"??_C@_04FNFACBFK@P016@"}
+{"/rva":678984,"/size":0,"/vaddr":6443129928,"@id":"??_C@_0BG@KOFFNKGF@DXGIGetDebugInterface@"}
+{"/rva":688496,"/size":0,"/vaddr":6443139440,"@id":"??_C@_0CL@KEPLONEJ@AslRegistryOpenSubKey?5passed?5ba@"}
 {"/rva":642032,"/size":0,"/vaddr":6443092976,"@id":"??_C@_0FL@PFCBBLEF@Unexpected?5failure?5to?5EnsureChi@"}
-{"/rva":687000,"/size":0,"/vaddr":6443137944,"@id":"??_C@_1BK@CECDDAML@?$AAP?$AAr?$AAo?$AAg?$AAr?$AAa?$AAm?$AAF?$AAi?$AAl?$AAe?$AAs@"}
+{"/rva":687368,"/size":0,"/vaddr":6443138312,"@id":"??_C@_1BK@CECDDAML@?$AAP?$AAr?$AAo?$AAg?$AAr?$AAa?$AAm?$AAF?$AAi?$AAl?$AAe?$AAs@"}
 {"/rva":155576,"/size":12,"/vaddr":6442606520,"@id":"??__C@YAXPEAX0_K1P6AX00@ZP6AX0@Z@Z"}
 {"/rva":170016,"/size":0,"/vaddr":6442620960,"@id":"?AddRef@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@W7EAAKXZ"}
 {"/rva":33264,"/size":0,"/vaddr":6442484208,"@id":"?GetCurrentFeatureEnabledState@?$Feature@U__WilFeatureTraits_Feature_DXGI_eFSE_OnByDefaultWithPromotion@@@wil@@CA?AW4wil_details_CachedFeatureEnabledState@@_NPEAW4wil_details_CachedHasNotificationState@@PEAH@Z"}

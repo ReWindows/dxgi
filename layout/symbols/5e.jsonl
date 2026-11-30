@@ -1,6 +1,6 @@
 {"/rva":394520,"/size":60,"/vaddr":6442845464,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAB@@@V?$Valid@$0IAAAEAAC@@@VNoOp@@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@@@VDXGIContractHrBase@@@@QEAAJXZ"}
 {"/rva":606880,"/size":0,"/vaddr":6443057824,"@id":"??_7?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@6BIDXGISwapChainXAML@@@"}
-{"/rva":706272,"/size":0,"/vaddr":6443157216,"@id":"??_C@_0ED@DCMDCLGF@RtlRunOnceExecuteOnce?5failed?5fo@"}
+{"/rva":706384,"/size":0,"/vaddr":6443157328,"@id":"??_C@_0ED@DCMDCLGF@RtlRunOnceExecuteOnce?5failed?5fo@"}
 {"/rva":637792,"/size":0,"/vaddr":6443088736,"@id":"??_C@_1EC@KKIIOCKE@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAn?$AAt?$AAu?$AAs@"}
 {"/rva":35972,"/size":0,"/vaddr":6442486916,"@id":"?DllMainInt@CModule@@QEAAHPEAUHINSTANCE__@@KPEAX@Z"}
 {"/rva":132992,"/size":16,"/vaddr":6442583936,"@id":"?GetColorSpace1@CDXGISwapChain@@UEAA?AW4DXGI_COLOR_SPACE_TYPE@@XZ"}
@@ -13,11 +13,11 @@
 {"/rva":515292,"/size":64,"/vaddr":6442966236,"@id":"AslPathWildcardFindClose"}
 {"/procedure_size":109,"/rva":77632,"/size":109,"/vaddr":6442528576,"@id":"CDXGIFactory::QIFactory"}
 {"/rva":489604,"/size":460,"/vaddr":6442940548,"@id":"QueryIHVDListAnswer"}
-{"/rva":572836,"/size":160,"/vaddr":6443023780,"@id":"SdbpGetNextTagId"}
-{"/rva":684496,"/size":0,"/vaddr":6443135440,"@id":"_GUID_5b160d0f_ac1b_4185_8ba8_b3ae42a5a455"}
+{"/rva":572852,"/size":160,"/vaddr":6443023796,"@id":"SdbpGetNextTagId"}
+{"/rva":684944,"/size":0,"/vaddr":6443135888,"@id":"_GUID_5b160d0f_ac1b_4185_8ba8_b3ae42a5a455"}
 {"/rva":622688,"/size":0,"/vaddr":6443073632,"@id":"__imp_RtlpEnsureBufferSize"}
 {"/rva":158908,"/size":18,"/vaddr":6442609852,"@id":"__imp_load_GetRegionData"}
-{"/rva":712104,"/size":0,"/vaddr":6443163048,"@id":"__real@43ff0000"}
+{"/rva":712040,"/size":0,"/vaddr":6443162984,"@id":"__real@43ff0000"}
 {"/rva":639200,"/size":0,"/vaddr":6443090144,"@id":"__sz_api_ms_win_core_winrt_l1_1_0_dll"}
 {"/procedure_size":55,"/rva":181928,"/size":55,"/vaddr":6442632872,"@id":"`CDXGIFactory::CreateSwapChainImpl'::`1'::catch$14"}
 {"/procedure_size":12,"/rva":380125,"/size":12,"/vaddr":6442831069,"@id":"`CDXGIFactory::EnumAdapterByGpuPreference'::`1'::dtor$1"}

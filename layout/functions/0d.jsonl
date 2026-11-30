@@ -10,7 +10,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":86416,"/size":323,"@id":"?UnbindFromDwm@CDXGISwapChain@@QEAAX_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":343004,"/size":209,"@id":"?_Reallocate@?$vector@UCDXGIEnumeratedMode@@V?$allocator@UCDXGIEnumeratedMode@@@std@@@std@@IEAAX_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":512600,"/size":128,"@id":"RtlStringCchPrintfW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":587872,"/size":232,"@id":"SdbpQueryAppCompatFlagsByExeID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":587888,"/size":232,"@id":"SdbpQueryAppCompatFlagsByExeID"}
 {"/cfg_edges":[],"/instructions":[],"/rva":377905,"/size":12,"@id":"`CDXGIFactory::CreateSwapChainForHwndImpl'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":184622,"/size":41,"@id":"`CDXGISwapChain::GetContainingOutputImpl'::`1'::dtor$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":183479,"/size":63,"@id":"`CDXGISwapChain::SetFullscreenState'::`1'::catch$22"}

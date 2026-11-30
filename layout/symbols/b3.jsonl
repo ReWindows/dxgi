@@ -1,11 +1,11 @@
 {"/rva":276384,"/size":0,"/vaddr":6442727328,"@id":"??1?$CComPtr@UIDXGIOutputDuplication@@@ATL@@QEAA@XZ"}
 {"/rva":102568,"/size":0,"/vaddr":6442553512,"@id":"??1CDestructionNotifier@@QEAA@XZ"}
-{"/rva":614840,"/size":0,"/vaddr":6443065784,"@id":"??_7ResultException@wil@@6B@"}
+{"/rva":614968,"/size":0,"/vaddr":6443065912,"@id":"??_7ResultException@wil@@6B@"}
 {"/rva":635144,"/size":0,"/vaddr":6443086088,"@id":"??_C@_0BA@FDIJKJCL@no_buffer_space@"}
-{"/rva":690488,"/size":0,"/vaddr":6443141432,"@id":"??_C@_0BA@KEOLBOEM@AslGuidToString@"}
-{"/rva":691344,"/size":0,"/vaddr":6443142288,"@id":"??_C@_0BO@EGIGDNGO@RtlStringCbCopyNW?5failed?5?$FL?$CFx?$FN@"}
-{"/rva":693496,"/size":0,"/vaddr":6443144440,"@id":"??_C@_1BK@GKLIJHC@?$AAD?$AAi?$AAd?$AA?5?$AAn?$AAo?$AAt?$AA?5?$AAf?$AAi?$AAn?$AAd@"}
-{"/rva":694072,"/size":0,"/vaddr":6443145016,"@id":"??_C@_1DC@HCLBMGIA@?$AA?2?$AAV?$AAa?$AAr?$AAF?$AAi?$AAl?$AAe?$AAI?$AAn?$AAf?$AAo?$AA?2?$AAT?$AAr@"}
+{"/rva":690992,"/size":0,"/vaddr":6443141936,"@id":"??_C@_0BA@KEOLBOEM@AslGuidToString@"}
+{"/rva":691840,"/size":0,"/vaddr":6443142784,"@id":"??_C@_0BO@EGIGDNGO@RtlStringCbCopyNW?5failed?5?$FL?$CFx?$FN@"}
+{"/rva":693984,"/size":0,"/vaddr":6443144928,"@id":"??_C@_1BK@GKLIJHC@?$AAD?$AAi?$AAd?$AA?5?$AAn?$AAo?$AAt?$AA?5?$AAf?$AAi?$AAn?$AAd@"}
+{"/rva":644872,"/size":0,"/vaddr":6443095816,"@id":"??_C@_1DC@HCLBMGIA@?$AA?2?$AAV?$AAa?$AAr?$AAF?$AAi?$AAl?$AAe?$AAI?$AAn?$AAf?$AAo?$AA?2?$AAT?$AAr@"}
 {"/rva":174240,"/size":16,"/vaddr":6442625184,"@id":"?AddRef@?$CUseCountedObject@VCD3D12Fence@@@@W7EAAKXZ"}
 {"/rva":46992,"/size":0,"/vaddr":6442497936,"@id":"?ComposePartialPresentation@CDXGISwapChain@@QEAAJAEAU_D3DKMT_DIRTYREGIONS@@KAEAIIPEBUtagRECT@@PEBUDXGI_SCROLL_RECT@@@Z"}
 {"/rva":12840,"/size":0,"/vaddr":6442463784,"@id":"?ConvertGraphicsPreemptionEnum@@YA?AW4DXGI_GRAPHICS_PREEMPTION_GRANULARITY@@W4_D3DKMDT_GRAPHICS_PREEMPTION_GRANULARITY@@@Z"}
@@ -20,7 +20,7 @@
 {"/rva":458084,"/size":146,"/vaddr":6442909028,"@id":"?resize@?$vector@V?$CComPtr@UIDXGIResource@@@ATL@@V?$allocator@V?$CComPtr@UIDXGIResource@@@ATL@@@std@@@std@@QEAAX_K@Z"}
 {"/rva":511392,"/size":152,"/vaddr":6442962336,"@id":"AslStringSearchA"}
 {"/procedure_size":46,"/rva":106516,"/size":46,"/vaddr":6442557460,"@id":"CETWEvent_IDXGISwapChain_ResizeBuffers::~CETWEvent_IDXGISwapChain_ResizeBuffers"}
-{"/rva":561020,"/size":664,"/vaddr":6443011964,"@id":"SdbpCreateSearchDBContext"}
+{"/rva":561036,"/size":664,"/vaddr":6443011980,"@id":"SdbpCreateSearchDBContext"}
 {"/rva":621528,"/size":0,"/vaddr":6443072472,"@id":"__imp_CreateSemaphoreExW"}
 {"/rva":620984,"/size":0,"/vaddr":6443071928,"@id":"__imp_GetProcessHeap"}
 {"/rva":622352,"/size":0,"/vaddr":6443073296,"@id":"__imp_wcsstr"}

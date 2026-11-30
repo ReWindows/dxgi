@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":14876,"/size":60,"@id":"?GetAdapterLuid@CDXGIOutput@@QEBA?AU_LUID@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":133328,"/size":16,"@id":"?GetDDIHandle@CD3D12Resource@@UEAAJPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":446304,"/size":144,"@id":"?UnregisterVideoMemoryBudgetChangeNotification@CDXGIAdapter@@UEAAXK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":562900,"/size":800,"@id":"SdbpGetRegistryMatchingAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":562916,"/size":800,"@id":"SdbpGetRegistryMatchingAttributes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":14976,"/size":108,"@id":"_TlgEnableCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":161888,"/size":139,"@id":"__imp_load_SetRestrictedErrorInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":279045,"/size":98,"@id":"`CDXGIOutputDuplication::AcquireNextFrame'::`1'::catch$25"}

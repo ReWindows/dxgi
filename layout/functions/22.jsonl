@@ -8,5 +8,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":4720,"/size":25,"@id":"ATL::`dynamic initializer for '_AtlBaseModule''"}
 {"/cfg_edges":[],"/instructions":[],"/rva":525759,"/size":40,"@id":"AslpFileMappingGetFileKind$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":436868,"/size":300,"@id":"McTemplateU0pqqqqqqqtppu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":552036,"/size":180,"@id":"SdbCheckForChildRuntimePlatform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":552056,"/size":180,"@id":"SdbCheckForChildRuntimePlatform"}
 {"/cfg_edges":[],"/instructions":[],"/rva":382464,"/size":12,"@id":"`FullscreenWatchdogThreadWorker'::`1'::dtor$0"}

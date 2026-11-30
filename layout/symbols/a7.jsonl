@@ -1,8 +1,8 @@
 {"/rva":23684,"/size":0,"/vaddr":6442474628,"@id":"??1FeatureStateManager@details@wil@@QEAA@XZ"}
-{"/rva":697120,"/size":0,"/vaddr":6443148064,"@id":"??_C@_0BH@JNFEACBL@NULL?5pguidDB?5passed?5in@"}
-{"/rva":688944,"/size":0,"/vaddr":6443139888,"@id":"??_C@_0CE@POHKCGHE@NtSetInformationProcess?5failed?5@"}
-{"/rva":707656,"/size":0,"/vaddr":6443158600,"@id":"??_C@_0CF@BLDLFBBK@Bad?5value?5type?50x?$CFlx?5for?5index?5@"}
-{"/rva":696376,"/size":0,"/vaddr":6443147320,"@id":"??_C@_0CN@BPAIAFGD@AslFileMappingGetFileKindDetail@"}
+{"/rva":697136,"/size":0,"/vaddr":6443148080,"@id":"??_C@_0BH@JNFEACBL@NULL?5pguidDB?5passed?5in@"}
+{"/rva":689328,"/size":0,"/vaddr":6443140272,"@id":"??_C@_0CE@POHKCGHE@NtSetInformationProcess?5failed?5@"}
+{"/rva":707592,"/size":0,"/vaddr":6443158536,"@id":"??_C@_0CF@BLDLFBBK@Bad?5value?5type?50x?$CFlx?5for?5index?5@"}
+{"/rva":696280,"/size":0,"/vaddr":6443147224,"@id":"??_C@_0CN@BPAIAFGD@AslFileMappingGetFileKindDetail@"}
 {"/rva":50788,"/size":0,"/vaddr":6442501732,"@id":"?CreateInstance@?$CComObject@VCDXGIFactory@@@ATL@@SAJPEAPEAV12@@Z"}
 {"/rva":327680,"/size":153,"/vaddr":6442778624,"@id":"?FindClosestMatchingMode1@CDXGIOutput@@UEAAJPEBUDXGI_MODE_DESC1@@PEAU2@PEAUIUnknown@@@Z"}
 {"/rva":413280,"/size":320,"/vaddr":6442864224,"@id":"?GetSourceSize@CDXGISwapChain@@UEAAJPEAI0@Z"}
@@ -16,7 +16,7 @@
 {"/procedure_size":203,"/rva":92484,"/size":203,"/vaddr":6442543428,"@id":"CLazyModule::InsertSwapChain"}
 {"/rva":393148,"/size":156,"/vaddr":6442844092,"@id":"McTemplateU0ptqs64"}
 {"/rva":118992,"/size":224,"/vaddr":6442569936,"@id":"QueryUserGlobalSettings"}
-{"/rva":562316,"/size":584,"/vaddr":6443013260,"@id":"SdbpGetMatchingTextAttributes"}
+{"/rva":562332,"/size":584,"/vaddr":6443013276,"@id":"SdbpGetMatchingTextAttributes"}
 {"/rva":622656,"/size":0,"/vaddr":6443073600,"@id":"__imp_RtlAnsiStringToUnicodeString"}
 {"/rva":639104,"/size":0,"/vaddr":6443090048,"@id":"__sz_api_ms_win_rtcore_ntuser_synch_l1_1_0_dll"}
 {"/procedure_size":12,"/rva":421437,"/size":12,"/vaddr":6442872381,"@id":"`CDXGISwapChain::PresentMultiplaneOverlayInternal'::`1'::dtor$0"}

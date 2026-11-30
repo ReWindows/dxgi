@@ -5,5 +5,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":17188,"/size":60,"@id":"?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAXPEAU_TP_TIMER@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":455904,"/size":288,"@id":"?UCQueryInterface@CDXGIIndirectSwapChain@@UEAAJKAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":525916,"/size":220,"@id":"RtlFileMapInitializeByNtPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":575892,"/size":164,"@id":"SdbReadWORDTag"}
+{"/cfg_edges":[],"/instructions":[],"/rva":575908,"/size":164,"@id":"SdbReadWORDTag"}
 {"/cfg_edges":[],"/instructions":[],"/rva":181456,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$15"}

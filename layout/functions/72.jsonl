@@ -8,6 +8,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":132960,"/size":16,"@id":"?_GetEntries@CDXGISwapChain@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":493204,"/size":164,"@id":"AslPackageAliasEncode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":514584,"/size":420,"@id":"AslPathSplit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":582880,"/size":368,"@id":"SdbpGetPathCustomSdbPreRS3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":582896,"/size":368,"@id":"SdbpGetPathCustomSdbPreRS3"}
 {"/cfg_edges":[],"/instructions":[],"/rva":177346,"/size":12,"@id":"`ATL::CComObject<CDXGIFactory>::CreateInstance'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":473755,"/size":27,"@id":"`CD3D12Device::CreateSurfaceInternalExtended'::`1'::catch$10"}

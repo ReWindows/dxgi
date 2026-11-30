@@ -6,6 +6,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":283792,"/size":152,"@id":"?UnMapDesktopSurface@CDXGIOutputDuplication@@UEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":523844,"/size":128,"@id":"AslFileMappingDelete"}
 {"/cfg_edges":[],"/instructions":[],"/rva":524180,"/size":208,"@id":"AslFileMappingEnsureMappedAs"}
-{"/cfg_edges":[],"/instructions":[],"/rva":584732,"/size":204,"@id":"SdbFindFirstStringIndexedTag"}
+{"/cfg_edges":[],"/instructions":[],"/rva":584748,"/size":204,"@id":"SdbFindFirstStringIndexedTag"}
 {"/cfg_edges":[],"/instructions":[],"/rva":185696,"/size":32,"@id":"_IsNonwritableInCurrentImage$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":367557,"/size":12,"@id":"`std::_Unguarded_partition<SAdapterDesc *>'::`1'::dtor$4"}

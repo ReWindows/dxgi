@@ -3,19 +3,19 @@
 {"/rva":84660,"/size":0,"/vaddr":6442535604,"@id":"??0?$CComPtrBase@UID3D12LifetimeTracker@@@ATL@@IEAA@PEAUID3D12LifetimeTracker@@@Z"}
 {"/rva":446988,"/size":528,"/vaddr":6442897932,"@id":"??0CDXGIIndirectSwapChain@@QEAA@AEBUTConstructorArgs@0@PEAUILockOwner@@@Z"}
 {"/rva":276384,"/size":0,"/vaddr":6442727328,"@id":"??1?$CComPtr@UIDXGILightweightDevice@@@ATL@@QEAA@XZ"}
-{"/rva":667952,"/size":0,"/vaddr":6443118896,"@id":"??_C@_04IJHIHDPK@Y410@"}
+{"/rva":668400,"/size":0,"/vaddr":6443119344,"@id":"??_C@_04IJHIHDPK@Y410@"}
 {"/rva":635976,"/size":0,"/vaddr":6443086920,"@id":"??_C@_07PLECNNKG@no?5link@"}
-{"/rva":669472,"/size":0,"/vaddr":6443120416,"@id":"??_C@_0BE@IGIKIGHA@ASTC_12X12_TYPELESS@"}
-{"/rva":710584,"/size":0,"/vaddr":6443161528,"@id":"??_C@_0BK@MJABDLLC@AslPathIsOnRemovableMedia@"}
-{"/rva":644560,"/size":0,"/vaddr":6443095504,"@id":"??_C@_1BC@MAMPPFNN@?$AA?2?$AA?$DP?$AA?$DP?$AA?2?$AAU?$AAN?$AAC?$AA?2@"}
-{"/rva":707120,"/size":0,"/vaddr":6443158064,"@id":"??_C@_1BC@OEIIADGE@?$AA?2?$AAL?$AAa?$AAy?$AAe?$AAr?$AAs?$AA?2@"}
-{"/rva":686288,"/size":0,"/vaddr":6443137232,"@id":"??_C@_1CM@JBIGCHCD@?$AA?$CF?$AAs?$AAy?$AAs?$AAt?$AAe?$AAm?$AAr?$AAo?$AAo?$AAt?$AA?$CF?$AA?2?$AAs?$AAy@"}
+{"/rva":669920,"/size":0,"/vaddr":6443120864,"@id":"??_C@_0BE@IGIKIGHA@ASTC_12X12_TYPELESS@"}
+{"/rva":710616,"/size":0,"/vaddr":6443161560,"@id":"??_C@_0BK@MJABDLLC@AslPathIsOnRemovableMedia@"}
+{"/rva":644552,"/size":0,"/vaddr":6443095496,"@id":"??_C@_1BC@MAMPPFNN@?$AA?2?$AA?$DP?$AA?$DP?$AA?2?$AAU?$AAN?$AAC?$AA?2@"}
+{"/rva":707304,"/size":0,"/vaddr":6443158248,"@id":"??_C@_1BC@OEIIADGE@?$AA?2?$AAL?$AAa?$AAy?$AAe?$AAr?$AAs?$AA?2@"}
+{"/rva":686792,"/size":0,"/vaddr":6443137736,"@id":"??_C@_1CM@JBIGCHCD@?$AA?$CF?$AAs?$AAy?$AAs?$AAt?$AAe?$AAm?$AAr?$AAo?$AAo?$AAt?$AA?$CF?$AA?2?$AAs?$AAy@"}
 {"/rva":133072,"/size":16,"/vaddr":6442584016,"@id":"?CheckMultiPlaneOverlayColorSpaceSupport@CD3D12Device@@UEAAXIW4DXGI_FORMAT@@W4DXGI_COLOR_SPACE_TYPE@@PEAH@Z"}
 {"/rva":174368,"/size":16,"/vaddr":6442625312,"@id":"?QueryInterface@?$CUseCountedObject@VCD3D12Resource@@@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":76692,"/size":196,"/vaddr":6442527636,"@id":"?RemoveFactory@CModule@@QEAAXPEAVCDXGIFactory@@AEA_N@Z"}
 {"/rva":85844,"/size":0,"/vaddr":6442536788,"@id":"?UpgradeBufferCount@@YAIW4DXGI_SWAP_EFFECT@@0AEBUDXGI_SWAP_CHAIN_DESC_INTERNAL@@@Z"}
 {"/rva":511544,"/size":156,"/vaddr":6442962488,"@id":"AslStringSearchW"}
 {"/procedure_size":139,"/rva":17040,"/size":139,"/vaddr":6442467984,"@id":"CDXGISwapChain::SetRotation"}
-{"/rva":676632,"/size":0,"/vaddr":6443127576,"@id":"IDXGISwapChainPartner_SetColorSpace_Start"}
-{"/rva":581936,"/size":384,"/vaddr":6443032880,"@id":"SdbpGetPathAppPatchPreRS3"}
+{"/rva":677080,"/size":0,"/vaddr":6443128024,"@id":"IDXGISwapChainPartner_SetColorSpace_Start"}
+{"/rva":581952,"/size":384,"/vaddr":6443032896,"@id":"SdbpGetPathAppPatchPreRS3"}
 {"/procedure_size":71,"/rva":4400,"/size":71,"/vaddr":6442455344,"@id":"wil::details::`dynamic initializer for 'g_header_init_WilInitialize_ResultMacros_DesktopOrSystem''"}

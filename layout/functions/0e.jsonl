@@ -6,6 +6,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":173360,"/size":16,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WKI@EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":531740,"/size":326,"@id":"AslpFileGetNtHeaderAttributes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":161320,"/size":12,"@id":"GetLastError"}
-{"/cfg_edges":[],"/instructions":[],"/rva":556076,"/size":500,"@id":"SdbpCheckMatchingRegistryEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":556092,"/size":500,"@id":"SdbpCheckMatchingRegistryEntry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":178000,"/size":19,"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":377953,"/size":12,"@id":"`CDXGIFactory::CreateSwapChainForHwndImpl'::`1'::dtor$4"}

@@ -9,4 +9,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":142676,"/size":709,"@id":"?TakeOwnershipImpl@CDXGIOutput@@QEAAJPEAUIUnknown@@PEAVCDXGISwapChain@@W4Ownership@1@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":456192,"/size":224,"@id":"?UnOrderedPresent@CDXGIIndirectSwapChain@@UEAAJPEAUIDXGIResource@@IPEAX1_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":91896,"/size":151,"@id":"?UpgradeSwapEffect@@YA?AW4DXGI_SWAP_EFFECT@@_NAEBUDXGI_SWAP_CHAIN_DESC_INTERNAL@@V?$CComPtr@VCDXGIAdapter@@@ATL@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":572492,"/size":344,"@id":"SdbpCreateSearchPathPartsFromPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":572508,"/size":344,"@id":"SdbpCreateSearchPathPartsFromPath"}

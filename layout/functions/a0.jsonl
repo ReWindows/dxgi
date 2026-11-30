@@ -5,7 +5,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":172560,"/size":16,"@id":"?GetDevice@CDXGISwapChain@@WIA@EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":288688,"/size":124,"@id":"?Release@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@UEAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":174416,"/size":16,"@id":"?Release@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@W7EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":589216,"/size":732,"@id":"AslPathBuildSignatureForInternetFileLongpath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":551140,"/size":396,"@id":"SdbpResolveInitSdbPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":589232,"/size":732,"@id":"AslPathBuildSignatureForInternetFileLongpath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":551160,"/size":396,"@id":"SdbpResolveInitSdbPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":157948,"/size":18,"@id":"__imp_load_CreateDCW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":427898,"/size":12,"@id":"`CDXGISwapChain::ScenarioResizeTarget'::`1'::dtor$5"}

@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":415180,"/size":292,"@id":"?NotifyPerformanceMonitor@CTelemetryHelper@@QEAAXIU_LUID@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":428544,"/size":360,"@id":"?SetColorSpace@CDXGISwapChain@@UEAAJW4DXGI_MULTIPLANE_OVERLAY_YCbCr_FLAGS@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":360916,"/size":132,"@id":"?_Reserve@?$vector@PEAVCDXGIFactory@@V?$allocator@PEAVCDXGIFactory@@@std@@@std@@IEAAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":536452,"/size":560,"@id":"AslpFileQueryVersionString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":575156,"/size":232,"@id":"SdbGetTagDataSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":536472,"/size":560,"@id":"AslpFileQueryVersionString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":575172,"/size":232,"@id":"SdbGetTagDataSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":160608,"/size":18,"@id":"__imp_load_SetClipboardData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":181246,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$9"}

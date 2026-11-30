@@ -10,7 +10,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":151992,"/size":226,"@id":"?MakeAndInitialize@?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@CAJPEBG$$QEAV?$unique_any_t@V?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@@3@PEAPEAV123@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":40096,"/size":354,"@id":"?PresentDWM@CDXGISwapChain@@UEAAJIIIPEBUtagRECT@@IPEBUDXGI_SCROLL_RECT@@PEAUIDXGIResource@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":104824,"/size":123,"@id":"?SendStatusTelemetry@CDXGISwapChain@@IEBAX_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":534856,"/size":508,"@id":"AslpFileMakeStringVersionAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":534856,"/size":528,"@id":"AslpFileMakeStringVersionAttributes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":184575,"/size":41,"@id":"`CDXGISwapChain::GetContainingOutputImpl'::`1'::dtor$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":183584,"/size":57,"@id":"`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::catch$24"}
 {"/cfg_edges":[],"/instructions":[],"/rva":427874,"/size":12,"@id":"`CDXGISwapChain::ScenarioResizeTarget'::`1'::dtor$3"}

@@ -8,9 +8,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":445856,"/size":112,"@id":"?UnregisterAdaptersChangedEvent@CDXGIFactory@@UEAAJK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":28624,"/size":98,"@id":"?WilApiImpl_GetFeatureVariant@details@wil@@YAIIW4FEATURE_CHANGE_TIME@@PEAIPEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":155552,"/size":12,"@id":"?what@exception@@UEBAPEBDXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":572208,"/size":254,"@id":"SdbReleaseDatabase"}
-{"/cfg_edges":[],"/instructions":[],"/rva":578784,"/size":948,"@id":"SdbResolveDatabaseEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":550360,"/size":140,"@id":"SdbpGetBinaryRuntimePlatform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":572224,"/size":254,"@id":"SdbReleaseDatabase"}
+{"/cfg_edges":[],"/instructions":[],"/rva":578800,"/size":948,"@id":"SdbResolveDatabaseEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":550380,"/size":140,"@id":"SdbpGetBinaryRuntimePlatform"}
 {"/cfg_edges":[],"/instructions":[],"/rva":160626,"/size":18,"@id":"__imp_load_CloseClipboard"}
 {"/cfg_edges":[],"/instructions":[],"/rva":474735,"/size":52,"@id":"`CD3D12Device::Flush'::`1'::catch$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":402598,"/size":12,"@id":"`CDXGISwapChain::CreateHybridFSSurfaces'::`1'::dtor$2"}

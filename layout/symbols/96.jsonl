@@ -1,6 +1,6 @@
-{"/rva":675096,"/size":0,"/vaddr":6443126040,"@id":"??_C@_06FHFOAHML@system@"}
-{"/rva":702344,"/size":0,"/vaddr":6443153288,"@id":"??_C@_0BG@IFOMCLGM@Unknown?5file?5encoding@"}
-{"/rva":686256,"/size":0,"/vaddr":6443137200,"@id":"??_C@_0BP@FBDBOKFK@AslpEnvResolveVars?5failed?5?$FL?$CFx?$FN@"}
+{"/rva":675544,"/size":0,"/vaddr":6443126488,"@id":"??_C@_06FHFOAHML@system@"}
+{"/rva":702400,"/size":0,"/vaddr":6443153344,"@id":"??_C@_0BG@IFOMCLGM@Unknown?5file?5encoding@"}
+{"/rva":686664,"/size":0,"/vaddr":6443137608,"@id":"??_C@_0BP@FBDBOKFK@AslpEnvResolveVars?5failed?5?$FL?$CFx?$FN@"}
 {"/rva":629656,"/size":0,"/vaddr":6443080600,"@id":"??_C@_0CA@IKEDNEKH@D3DKMTOpenAdapterFromDeviceName@"}
 {"/rva":469328,"/size":52,"/vaddr":6442920272,"@id":"?AddRef@?$CUseCountedObject@VCD3D12Resource@@@@UEAAKXZ"}
 {"/rva":91120,"/size":0,"/vaddr":6442542064,"@id":"?CreateSurfaceInternalExtended@CDXGISwapChain@@QEAAJPEAUIDXGISwapChainInternal@@PEAUIUseCounted2@@PEBUDXGI_SURFACE_DESC@@IIIIPEAXPEBIPEAPEAUIDXGIResource@@_N@Z"}
@@ -15,8 +15,8 @@
 {"/rva":164904,"/size":40,"/vaddr":6442615848,"@id":"?__private_IsEnabled@?$Feature@U__WilFeatureTraits_Feature_19H2_Enablement@@@wil@@SA_NW4ReportingKind@2@@Z"}
 {"/rva":810752,"/size":0,"/vaddr":6443261696,"@id":"?depth@?4??SetLastError@wil@@YAXAEBUFailureInfo@2@@Z@4JC"}
 {"/rva":457388,"/size":124,"/vaddr":6442908332,"@id":"?erase@?$vector@IV?$allocator@I@std@@@std@@QEAA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@I@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@I@std@@@std@@@2@0@Z"}
-{"/rva":778960,"/size":0,"/vaddr":6443229904,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_rtcore_gdi_devcaps_l1_1_0_dll"}
-{"/rva":785756,"/size":0,"/vaddr":6443236700,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-gdi-dpiinfo-l1-1-0"}
+{"/rva":778896,"/size":0,"/vaddr":6443229840,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_rtcore_gdi_devcaps_l1_1_0_dll"}
+{"/rva":785692,"/size":0,"/vaddr":6443236636,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-gdi-dpiinfo-l1-1-0"}
 {"/rva":852440,"/size":0,"/vaddr":6443303384,"@id":"__imp_AttachThreadInput"}
 {"/rva":621000,"/size":0,"/vaddr":6443071944,"@id":"__imp_HeapReAlloc"}
 {"/rva":623056,"/size":0,"/vaddr":6443074000,"@id":"__imp_RtlInitUnicodeString"}

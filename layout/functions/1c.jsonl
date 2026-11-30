@@ -6,8 +6,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":173424,"/size":16,"@id":"?Release@?$CComObject@VCDXGIAdapter@@@ATL@@WII@EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":271792,"/size":156,"@id":"?WilFailFast@details@wil@@YAXAEBUFailureInfo@2@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":34876,"/size":92,"@id":"?reset@?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@QEAAXPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":553864,"/size":240,"@id":"SdbpCheckExe"}
-{"/cfg_edges":[],"/instructions":[],"/rva":545628,"/size":288,"@id":"SdbpGetMatchingPackage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":553884,"/size":240,"@id":"SdbpCheckExe"}
+{"/cfg_edges":[],"/instructions":[],"/rva":545648,"/size":288,"@id":"SdbpGetMatchingPackage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":159988,"/size":18,"@id":"__imp_load_UnhookWindowsHookEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":358191,"/size":12,"@id":"`CLazyModule::DCompositionInfo::UpdateComposition'::`1'::dtor$7"}
 {"/cfg_edges":[],"/instructions":[],"/rva":183280,"/size":12,"@id":"`CMTUseCountedObject<CDXGISwapChainApplicationClass>::CreateInstance'::`1'::dtor$0"}

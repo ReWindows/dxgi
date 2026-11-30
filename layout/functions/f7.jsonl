@@ -8,7 +8,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":92180,"/size":162,"@id":"?MaximizedWindowedModeFullscreenEnabledForGameDVR@CModule@@QEBA_NAEBUSAdapterDesc@@_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":30516,"/size":64,"@id":"?ProcessShutdownInProgress@wil@@YA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":521436,"/size":468,"@id":"AslpPathWildcardMakeLeaves"}
-{"/cfg_edges":[],"/instructions":[],"/rva":571452,"/size":140,"@id":"SdbGetNextChild"}
+{"/cfg_edges":[],"/instructions":[],"/rva":571468,"/size":140,"@id":"SdbGetNextChild"}
 {"/cfg_edges":[],"/instructions":[],"/rva":490248,"/size":56,"@id":"_TlgCreateSz"}
 {"/cfg_edges":[],"/instructions":[],"/rva":177313,"/size":27,"@id":"`ATL::CComObject<CDXGIOutput>::CreateInstance'::`1'::catch$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":429557,"/size":12,"@id":"`CDXGISwapChain::SetHybridCrossAdapterFlip'::`1'::dtor$0"}

@@ -1,7 +1,7 @@
 {"/rva":295800,"/size":148,"/vaddr":6442746744,"@id":"??$StretchScanline@$09$0FF@@@YAXPEAEII0II@Z"}
-{"/rva":617936,"/size":0,"/vaddr":6443068880,"@id":"??_7?$CUseCountedObject@VCD3D12Resource@@@@6BIDXGIResource1@@@"}
-{"/rva":703232,"/size":0,"/vaddr":6443154176,"@id":"??_C@_0CM@KNENAJOM@Failed?5to?5find?5Attribute?5to?5use@"}
-{"/rva":709136,"/size":0,"/vaddr":6443160080,"@id":"??_C@_0CP@NDDLDDHN@Failed?5to?5get?5an?5index?5for?5tag?5@"}
+{"/rva":618064,"/size":0,"/vaddr":6443069008,"@id":"??_7?$CUseCountedObject@VCD3D12Resource@@@@6BIDXGIResource1@@@"}
+{"/rva":703152,"/size":0,"/vaddr":6443154096,"@id":"??_C@_0CM@KNENAJOM@Failed?5to?5find?5Attribute?5to?5use@"}
+{"/rva":709192,"/size":0,"/vaddr":6443160136,"@id":"??_C@_0CP@NDDLDDHN@Failed?5to?5get?5an?5index?5for?5tag?5@"}
 {"/rva":170016,"/size":0,"/vaddr":6442620960,"@id":"?AddRef@?$CComObject@VCDXGIAdapter@@@ATL@@W7EAAKXZ"}
 {"/rva":440560,"/size":144,"/vaddr":6442891504,"@id":"?GetFrontBufferRenderingCapability@CDXGISwapChain@@UEAA?AW4DXGI_FRONT_BUFFER_RENDERING_CAPABILITY@@XZ"}
 {"/rva":9296,"/size":0,"/vaddr":6442460240,"@id":"?Init@StereoModuleData@@QEAAXPEA_N0@Z"}
@@ -9,9 +9,9 @@
 {"/rva":270220,"/size":68,"/vaddr":6442721164,"@id":"?ReportFailure_Hr@details@wil@@YAXPEAXIPEBD110W4FailureType@2@J@Z"}
 {"/rva":15084,"/size":0,"/vaddr":6442466028,"@id":"?ValidFlipFormat@@YA_NW4DXGI_FORMAT@@@Z"}
 {"/rva":24072,"/size":92,"/vaddr":6442475016,"@id":"?reset@?$unique_storage@U?$resource_policy@PEAU_TP_TIMER@@P6AXPEAU1@@Z$1?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAAXPEAU_TP_TIMER@@@Z"}
-{"/rva":675576,"/size":0,"/vaddr":6443126520,"@id":"EventPresentStop"}
-{"/rva":677248,"/size":0,"/vaddr":6443128192,"@id":"IDXGISwapChain_GetFullscreenState_Start"}
-{"/rva":550500,"/size":116,"/vaddr":6443001444,"@id":"SdbpGetCurrentOSKind"}
+{"/rva":676024,"/size":0,"/vaddr":6443126968,"@id":"EventPresentStop"}
+{"/rva":677696,"/size":0,"/vaddr":6443128640,"@id":"IDXGISwapChain_GetFullscreenState_Start"}
+{"/rva":550520,"/size":116,"/vaddr":6443001464,"@id":"SdbpGetCurrentOSKind"}
 {"/rva":633128,"/size":0,"/vaddr":6443084072,"@id":"_GUID_79cf2233_7536_4948_9d36_1e4692dc5760"}
 {"/rva":621936,"/size":0,"/vaddr":6443072880,"@id":"__imp_D3DKMTQueryVidPnExclusiveOwnership"}
 {"/rva":622792,"/size":0,"/vaddr":6443073736,"@id":"__imp_RtlUnicodeStringToInteger"}

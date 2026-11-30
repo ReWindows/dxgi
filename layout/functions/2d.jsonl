@@ -4,6 +4,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":150208,"/size":100,"@id":"?QueryInterface@?$CComCachedTearOffObject@VCDXGISwapChainDWMLegacy@@@ATL@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":354480,"/size":124,"@id":"?RemoveComposition@DCompositionInfo@CLazyModule@@QEAAJ_NPEA_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":32116,"/size":369,"@id":"?wil_details_StagingConfig_Load@@YAJPEAUwil_details_StagingConfig@@W4wil_FeatureStore@@_KPEAXH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":559820,"/size":244,"@id":"SdbpCheckMatchingWildcardRegistryEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":559836,"/size":244,"@id":"SdbpCheckMatchingWildcardRegistryEntry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":467200,"/size":19,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$6"}
 {"/cfg_edges":[],"/instructions":[],"/rva":390489,"/size":12,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGIIndirectSwapChain>::SetPrivateDataHelper'::`1'::dtor$2"}

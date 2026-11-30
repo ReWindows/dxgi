@@ -11,7 +11,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":344492,"/size":164,"@id":"McTemplateU0pqqqq"}
 {"/cfg_edges":[],"/instructions":[],"/rva":364352,"/size":156,"@id":"McTemplateU0qdqs64"}
 {"/cfg_edges":[],"/instructions":[],"/rva":486256,"/size":232,"@id":"ProxyWndProc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":548056,"/size":760,"@id":"SdbGetItemFromItemRef"}
-{"/cfg_edges":[],"/instructions":[],"/rva":578740,"/size":44,"@id":"SdbGetPathSystemSdb"}
+{"/cfg_edges":[],"/instructions":[],"/rva":548076,"/size":760,"@id":"SdbGetItemFromItemRef"}
+{"/cfg_edges":[],"/instructions":[],"/rva":578756,"/size":44,"@id":"SdbGetPathSystemSdb"}
 {"/cfg_edges":[],"/instructions":[],"/rva":167792,"/size":80,"@id":"__chkstk"}
 {"/cfg_edges":[],"/instructions":[],"/rva":184281,"/size":32,"@id":"`std::vector<DISPLAYCONFIG_MODE_INFO,std::allocator<DISPLAYCONFIG_MODE_INFO> >::resize'::`1'::catch$0"}

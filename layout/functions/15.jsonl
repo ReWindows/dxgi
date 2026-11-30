@@ -11,6 +11,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":112416,"/size":94,"@id":"?_Buynode0@?$_List_alloc@$0A@U?$_List_base_types@UNotificationRecord@NotificationRegistry@@V?$allocator@UNotificationRecord@NotificationRegistry@@@std@@@std@@@std@@QEAAPEAU?$_List_node@UNotificationRecord@NotificationRegistry@@PEAX@2@PEAU32@0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":67724,"/size":213,"@id":"?_Reallocate@?$vector@U?$pair@PEBUSAdapterDesc@@I@std@@V?$allocator@U?$pair@PEBUSAdapterDesc@@I@std@@@2@@std@@IEAAX_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":523032,"/size":55,"@id":"RtlUnicodeStringValidateWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":557776,"/size":976,"@id":"SdbpCheckMatchingTextEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":557792,"/size":976,"@id":"SdbpCheckMatchingTextEntry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":158890,"/size":18,"@id":"__imp_load_EqualRgn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":183699,"/size":12,"@id":"`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::dtor$1"}

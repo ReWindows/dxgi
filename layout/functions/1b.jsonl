@@ -11,7 +11,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":457700,"/size":154,"@id":"?resize@?$vector@IV?$allocator@I@std@@@std@@QEAAX_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":275068,"/size":488,"@id":"?wil_details_WriteSRUMWnfUsageBuffer@@YAJPEAV?$heap_vector@Uwil_details_FeatureUsageSRUM@@@details_abi@wil@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":513304,"/size":760,"@id":"AslPathCleanUstr"}
-{"/cfg_edges":[],"/instructions":[],"/rva":535668,"/size":250,"@id":"AslpFileQuery16BitModuleName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":535688,"/size":250,"@id":"AslpFileQuery16BitModuleName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":163352,"/size":12,"@id":"FindFirstFileW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":374549,"/size":12,"@id":"`CDXGIFactory::CreateOutputFromHandle'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":182053,"/size":12,"@id":"`CDXGIFactory::CreateSwapChainImpl'::`1'::dtor$5"}

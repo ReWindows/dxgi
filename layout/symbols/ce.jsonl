@@ -1,7 +1,7 @@
 {"/rva":22416,"/size":0,"/vaddr":6442473360,"@id":"??0?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@QEAA@PEAXAEBUTConstructorArgs@CDXGISwapChain@@PEAUILockOwner@@AEBU_GUID@@PEAPEAX@Z"}
 {"/rva":369700,"/size":148,"/vaddr":6442820644,"@id":"??1CDXGIBaseAdapter@@QEAA@XZ"}
-{"/rva":617688,"/size":0,"/vaddr":6443068632,"@id":"??_7?$CUseCountedObject@VCD3D12Fence@@@@6BIUseCounted@@@"}
-{"/rva":704904,"/size":0,"/vaddr":6443155848,"@id":"??_C@_0BN@MMDIANPF@Reading?5from?5unfinished?5list@"}
+{"/rva":617816,"/size":0,"/vaddr":6443068760,"@id":"??_7?$CUseCountedObject@VCD3D12Fence@@@@6BIUseCounted@@@"}
+{"/rva":704944,"/size":0,"/vaddr":6443155888,"@id":"??_C@_0BN@MMDIANPF@Reading?5from?5unfinished?5list@"}
 {"/rva":448480,"/size":0,"/vaddr":6442899424,"@id":"??_E?$CComObject@VCDXGILightweightDevice@@@ATL@@UEAAPEAXI@Z"}
 {"/rva":7472,"/size":0,"/vaddr":6442458416,"@id":"?AcquireBuffer@CDXGISwapChain@@UEAAJPEAUIDXGIResource@@I@Z"}
 {"/rva":171440,"/size":16,"/vaddr":6442622384,"@id":"?AddRef@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WKA@EAAKXZ"}
@@ -9,7 +9,7 @@
 {"/rva":136256,"/size":24,"/vaddr":6442587200,"@id":"?QueryInterface@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":32960,"/size":80,"/vaddr":6442483904,"@id":"?RtlDllShutdownInProgress@details@wil@@YAEXZ"}
 {"/rva":445968,"/size":144,"/vaddr":6442896912,"@id":"?UnregisterHardwareContentProtectionTeardownStatus@CDXGIAdapter@@UEAAXK@Z"}
-{"/rva":615328,"/size":0,"/vaddr":6443066272,"@id":"?_entries@?1??_GetEntries@CDXGIHMDEmulatedOutput@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B"}
+{"/rva":615456,"/size":0,"/vaddr":6443066400,"@id":"?_entries@?1??_GetEntries@CDXGIHMDEmulatedOutput@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B"}
 {"/rva":604560,"/size":0,"/vaddr":6443055504,"@id":"?_entries@?1??_GetEntries@CDXGIOutput@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B"}
 {"/rva":802228,"/size":0,"/vaddr":6443253172,"@id":"?s_fModuleValid@?1??GetCurrentModuleName@details@wil@@YAPEBDXZ@4_NC"}
 {"/rva":530556,"/size":408,"/vaddr":6442981500,"@id":"AslpFileGetHeaderAttributesNE"}

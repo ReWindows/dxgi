@@ -5,8 +5,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":31464,"/size":48,"@id":"?ensure@heap_buffer@details_abi@wil@@QEAA_N_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":436268,"/size":156,"@id":"McTemplateU0pqpp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":345316,"/size":172,"@id":"McTemplateU0qqqqx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":538296,"/size":120,"@id":"RtlStringCbLengthW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":555776,"/size":300,"@id":"SdbpCheckMatchingRegistry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":538316,"/size":120,"@id":"RtlStringCbLengthW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":555792,"/size":300,"@id":"SdbpCheckMatchingRegistry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":477574,"/size":12,"@id":"`CD3D12Device::InitCommandList'::`1'::dtor$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":432362,"/size":12,"@id":"`SwapChainWindowEventHook'::`1'::dtor$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":185776,"/size":24,"@id":"wil::details::`dynamic atexit destructor for 'g_enabledStateManager''"}

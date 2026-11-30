@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":353728,"/size":144,"@id":"?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$Implements@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$ITypedEventHandler@PEAVCompositorController@Core@Composition@UI@Windows@@PEAUIInspectable@@@Foundation@Windows@@VFtmBase@23@@23@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":442080,"/size":32,"@id":"?SetLatencyHint@CDXGISwapChainDWMLegacy@@UEAAJW4DXGI_LATENCY_HINT@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":272852,"/size":56,"@id":"?assign@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAAEAV12@PEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":580100,"/size":1196,"@id":"SdbpEnumUserSdb"}
+{"/cfg_edges":[],"/instructions":[],"/rva":580116,"/size":1196,"@id":"SdbpEnumUserSdb"}
 {"/cfg_edges":[],"/instructions":[],"/rva":163105,"/size":18,"@id":"__imp_load_CoUninitialize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":159222,"/size":18,"@id":"__imp_load_TranslateMessage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":449261,"/size":41,"@id":"`CDXGIIndirectSwapChain::AddBuffer'::`1'::catch$4"}

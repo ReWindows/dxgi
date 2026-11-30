@@ -9,8 +9,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":282912,"/size":336,"@id":"?MapDesktopSurface@CDXGIOutputDuplication@@UEAAJPEAUDXGI_MAPPED_RECT@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":134544,"/size":88,"@id":"?SetLastError@ThreadLocalData@details_abi@wil@@QEAAXAEBUFailureInfo@3@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":122372,"/size":52,"@id":"?Unlock@ObjectLock@?$CMTUseCountedObjectRootEx@UILockOwner@@@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":590836,"/size":428,"@id":"AslPathIsOnRemovableMedia"}
-{"/cfg_edges":[],"/instructions":[],"/rva":546596,"/size":452,"@id":"SdbpGetPermLayersInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":590852,"/size":428,"@id":"AslPathIsOnRemovableMedia"}
+{"/cfg_edges":[],"/instructions":[],"/rva":546616,"/size":452,"@id":"SdbpGetPermLayersInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":278880,"/size":12,"@id":"`CDXGIOutputDuplication::AcquireNextFrame'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":418460,"/size":12,"@id":"`CDXGISwapChain::PrepareWindowedBltPresent'::`1'::dtor$3"}
 {"/cfg_edges":[],"/instructions":[],"/rva":178690,"/size":19,"@id":"`SAdapterDesc::SAdapterDesc'::`1'::dtor$0"}
