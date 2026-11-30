@@ -4,7 +4,7 @@
 {"/rva":591656,"/size":508,"/vaddr":6443042600,"@id":"??1CShaderResourceBuilderDx12@RenderPassDx12@@QEAA@XZ"}
 {"/rva":732528,"/size":0,"/vaddr":6443183472,"@id":"??_C@_0DI@CDKBMAJG@Failed?5to?5write?5AUTOHDR_ENABLE?5@"}
 {"/rva":739184,"/size":0,"/vaddr":6443190128,"@id":"??_C@_0EE@JDBHMHFA@Attempt?5to?5release?5SDB?5handle?5t@"}
-{"/rva":691976,"/size":0,"/vaddr":6443142920,"@id":"??_C@_0M@MGLIEHCI@D3DKMTEvict@"}
+{"/rva":691992,"/size":0,"/vaddr":6443142936,"@id":"??_C@_0M@MGLIEHCI@D3DKMTEvict@"}
 {"/rva":714232,"/size":0,"/vaddr":6443165176,"@id":"??_R4exception@std@@6B@"}
 {"/rva":448492,"/size":52,"/vaddr":6442899436,"@id":"?AddAppCompatHighDPIAwareRegKey@@YAXXZ"}
 {"/rva":139760,"/size":48,"/vaddr":6442590704,"@id":"?CheckDwmVidPnOwnership@CDXGISwapChainDWMLegacy@@UEAAJPEAH@Z"}

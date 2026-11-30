@@ -3,7 +3,7 @@
 {"/rva":360892,"/size":108,"/vaddr":6442811836,"@id":"??1CETWEvent_IDXGIOutput_GetGammaControlCapabilities@@QEAA@XZ"}
 {"/rva":727872,"/size":0,"/vaddr":6443178816,"@id":"??_C@_04HIBGFPH@NULL@"}
 {"/rva":736888,"/size":0,"/vaddr":6443187832,"@id":"??_C@_0BF@JLNLEIIN@Failed?5to?5read?5value@"}
-{"/rva":693576,"/size":0,"/vaddr":6443144520,"@id":"??_C@_0CA@MFMGDCBA@D3DKMTOpenSynchronizationObject@"}
+{"/rva":693544,"/size":0,"/vaddr":6443144488,"@id":"??_C@_0CA@MFMGDCBA@D3DKMTOpenSynchronizationObject@"}
 {"/rva":709072,"/size":0,"/vaddr":6443160016,"@id":"??_C@_1BI@LCMGNPAJ@?$AAf?$AAr?$AAx?$AAm?$AAa?$AAi?$AAn?$AA?4?$AAs?$AAd?$AAb@"}
 {"/rva":592528,"/size":124,"/vaddr":6443043472,"@id":"?Cleanup@CHDRConverterDx12@@UEAAX_N@Z"}
 {"/rva":41920,"/size":40,"/vaddr":6442492864,"@id":"?DoesProcessHaveAnyAdapterBlockList@@YAHXZ"}

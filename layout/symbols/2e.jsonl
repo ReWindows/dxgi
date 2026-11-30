@@ -3,7 +3,7 @@
 {"/rva":174468,"/size":0,"/vaddr":6442625412,"@id":"??1?$CComPtrBase@UID3D12CompatibilityDeviceInternal@@@ATL@@QEAA@XZ"}
 {"/rva":321344,"/size":24,"/vaddr":6442772288,"@id":"??1?$lock_guard@Vmutex@std@@@std@@QEAA@XZ"}
 {"/rva":742408,"/size":0,"/vaddr":6443193352,"@id":"??_C@_0BI@GGKGBHLM@Error?5reading?5size?5data@"}
-{"/rva":693512,"/size":0,"/vaddr":6443144456,"@id":"??_C@_0BP@LLGBIEFD@D3DKMTQueryAllocationResidency@"}
+{"/rva":693288,"/size":0,"/vaddr":6443144232,"@id":"??_C@_0BP@LLGBIEFD@D3DKMTQueryAllocationResidency@"}
 {"/rva":739944,"/size":0,"/vaddr":6443190888,"@id":"??_C@_0DL@FBOPHJOL@Failed?5to?5create?5file?5mapping?5f@"}
 {"/rva":452620,"/size":96,"/vaddr":6442903564,"@id":"?Combine@AutoHRGN@@QEAAHPEAUHRGN__@@H@Z"}
 {"/rva":315476,"/size":44,"/vaddr":6442766420,"@id":"?Return_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z"}

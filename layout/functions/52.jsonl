@@ -7,7 +7,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":510384,"/size":235,"@id":"?CreateInstance@?$CComObject@VCDXGILightweightDevice@@@ATL@@SAJPEAPEAV12@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":371540,"/size":128,"@id":"?FillModeDescFromDesktopWithQDC@CDXGIOutput@@QEAAXAEAUDXGI_MODE_DESC1@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":465392,"/size":176,"@id":"?GetCurrentVariantState@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_CrossAdapterScanOut@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":150832,"/size":40,"@id":"?GetFullscreenStateNonInvasive@CDXGISwapChain@@QEAAXPEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":150888,"/size":40,"@id":"?GetFullscreenStateNonInvasive@CDXGISwapChain@@QEAAXPEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":174720,"/size":32,"@id":"?GetLUID@SwapChainAssistant@@UEAA?AU_LUID@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":384320,"/size":96,"@id":"?Map@CSourceBitsExistingDXGISurface@@UEAAXIPEAUDXGI_MAPPED_RECT@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":70224,"/size":2325,"@id":"?PresentMultiplaneOverlayInternal@CDXGISwapChain@@QEAAJPEBU?$SPresentArgsCore@UCDXGISwapChainWrapper@@@@W4DXGI_HDR_METADATA_TYPE@@PEBXIPEBU_DXGI_PRESENT_MULTIPLANE_OVERLAY@@@Z"}

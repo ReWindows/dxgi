@@ -6,7 +6,7 @@
 {"/rva":5276,"/size":0,"/vaddr":6442456220,"@id":"??1?$CComPtrBase@UID3D12Fence@@@ATL@@QEAA@XZ"}
 {"/rva":666816,"/size":0,"/vaddr":6443117760,"@id":"??_7?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@6BIDXGISwapChainDWM1@@@"}
 {"/rva":680392,"/size":0,"/vaddr":6443131336,"@id":"??_7CHDRConverterDx12@@6B@"}
-{"/rva":694288,"/size":0,"/vaddr":6443145232,"@id":"??_C@_0CJ@CILJKCOK@D3DKMTSignalSynchronizationObje@"}
+{"/rva":694336,"/size":0,"/vaddr":6443145280,"@id":"??_C@_0CJ@CILJKCOK@D3DKMTSignalSynchronizationObje@"}
 {"/rva":734368,"/size":0,"/vaddr":6443185312,"@id":"??_C@_0CP@EHMAOBBM@CDXGILightweightDevice?3?3GetDevi@"}
 {"/rva":308076,"/size":389,"/vaddr":6442759020,"@id":"?Acquire@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@SAJPEBDPEAPEAV123@@Z"}
 {"/rva":183312,"/size":0,"/vaddr":6442634256,"@id":"?AddRef@?$CComObject@VCDXGILightweightDevice@@@ATL@@W7EAAKXZ"}
@@ -20,7 +20,7 @@
 {"/rva":704396,"/size":0,"/vaddr":6443155340,"@id":"Feature_Mercury_App_Restore_logged_traits"}
 {"/procedure_size":56,"/rva":630592,"/size":56,"/vaddr":6443081536,"@id":"RtlUnicodeStringValidateWorker"}
 {"/rva":559480,"/size":1000,"/vaddr":6443010424,"@id":"SdbpCheckMatchingTextEntry"}
-{"/rva":708584,"/size":0,"/vaddr":6443159528,"@id":"_GUID_595e39d1_2724_4663_99b1_da969de28364"}
+{"/rva":708568,"/size":0,"/vaddr":6443159512,"@id":"_GUID_595e39d1_2724_4663_99b1_da969de28364"}
 {"/rva":855336,"/size":0,"/vaddr":6443306280,"@id":"__hmod__ext_ms_win_gdi_draw_l1_1_0_dll"}
 {"/rva":681904,"/size":0,"/vaddr":6443132848,"@id":"__imp_LeaveCriticalSection"}
 {"/rva":683048,"/size":0,"/vaddr":6443133992,"@id":"__imp_RtlPublishWnfStateData"}

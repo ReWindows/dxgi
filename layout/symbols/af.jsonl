@@ -3,7 +3,7 @@
 {"/rva":675176,"/size":0,"/vaddr":6443126120,"@id":"??_7?$CCloserDMF@$03@@6B@"}
 {"/rva":676592,"/size":0,"/vaddr":6443127536,"@id":"??_7?$TComObject@VCD3D12Device@@@@6BID3D12LifetimeOwner@@@"}
 {"/rva":694848,"/size":0,"/vaddr":6443145792,"@id":"??_C@_0BM@PGGEAKB@CreateDXGIFactory1Generated@"}
-{"/rva":691040,"/size":0,"/vaddr":6443141984,"@id":"??_C@_0CA@JHAENPOO@D3DKMTCheckSharedResourceAccess@"}
+{"/rva":690976,"/size":0,"/vaddr":6443141920,"@id":"??_C@_0CA@JHAENPOO@D3DKMTCheckSharedResourceAccess@"}
 {"/rva":709024,"/size":0,"/vaddr":6443159968,"@id":"??_C@_1BI@HCAFFIGB@?$AAd?$AAr?$AAv?$AAm?$AAa?$AAi?$AAn?$AA?4?$AAs?$AAd?$AAb@"}
 {"/rva":431920,"/size":532,"/vaddr":6442882864,"@id":"?EnumAdapterByGpuPreference@CDXGIFactory@@UEAAJIW4DXGI_GPU_PREFERENCE@@AEBU_GUID@@PEAPEAX@Z"}
 {"/rva":190720,"/size":32,"/vaddr":6442641664,"@id":"?GetPrivateData@CD3D12Resource@@W7EAAJAEBU_GUID@@PEAIPEAX@Z"}
@@ -16,7 +16,7 @@
 {"/rva":389300,"/size":60,"/vaddr":6442840244,"@id":"?gammaToLinear@@YAMM@Z"}
 {"/rva":493280,"/size":172,"/vaddr":6442944224,"@id":"McTemplateU0pqppu_EtwEventWriteTransfer"}
 {"/rva":727992,"/size":0,"/vaddr":6443178936,"@id":"_GUID_41e7d1f2_a591_4f7b_a2e5_fa9c843e1c12"}
-{"/rva":708552,"/size":0,"/vaddr":6443159496,"@id":"_GUID_dc7dca35_2196_414d_9f53_617884032a60"}
+{"/rva":708600,"/size":0,"/vaddr":6443159544,"@id":"_GUID_dc7dca35_2196_414d_9f53_617884032a60"}
 {"/rva":682104,"/size":0,"/vaddr":6443133048,"@id":"__imp_GetSystemDirectoryW"}
 {"/rva":902168,"/size":0,"/vaddr":6443353112,"@id":"__imp_IsWindowVisible"}
 {"/procedure_size":16,"/rva":530376,"/size":16,"/vaddr":6442981320,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$0"}

@@ -2,7 +2,7 @@
 {"/rva":422600,"/size":32,"/vaddr":6442873544,"@id":"??1?$unique_ptr@XU?$default_delete@X@std@@@std@@QEAA@XZ"}
 {"/rva":581876,"/size":260,"/vaddr":6443032820,"@id":"??1CRenderPassQuad@RenderPassDx11@@QEAA@XZ"}
 {"/rva":607588,"/size":68,"/vaddr":6443058532,"@id":"??4?$unique_refcntptr@UID3D11VertexShader@@$0A@@@QEAAPEAUID3D11VertexShader@@AEAV?$CComPtr@UID3D11VertexShader@@@ATL@@@Z"}
-{"/rva":692160,"/size":0,"/vaddr":6443143104,"@id":"??_C@_0BD@FIMFKKGN@D3DKMTOpenResource@"}
+{"/rva":692088,"/size":0,"/vaddr":6443143032,"@id":"??_C@_0BD@FIMFKKGN@D3DKMTOpenResource@"}
 {"/rva":705352,"/size":0,"/vaddr":6443156296,"@id":"??_C@_0CD@CILKKMBD@Failed?5to?5get?5manifested?5stub?5?$FL@"}
 {"/rva":728448,"/size":0,"/vaddr":6443179392,"@id":"??_C@_0N@FAPOJBGA@DList?5Escape@"}
 {"/rva":10112,"/size":0,"/vaddr":6442461056,"@id":"?CreateSwapChainForComposition@CDXGIFactory@@UEAAJPEAUIUnknown@@PEBUDXGI_SWAP_CHAIN_DESC1@@PEAUIDXGIOutput@@PEAPEAUIDXGISwapChain1@@@Z"}

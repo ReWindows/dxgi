@@ -2,10 +2,10 @@
 {"/rva":89120,"/size":0,"/vaddr":6442540064,"@id":"??1?$CComPtr@UIUnknown@@@ATL@@QEAA@XZ"}
 {"/rva":5276,"/size":0,"/vaddr":6442456220,"@id":"??1?$CComPtrBase@UIDXGIObject@@@ATL@@QEAA@XZ"}
 {"/rva":333748,"/size":36,"/vaddr":6442784692,"@id":"??1?$_Alloc_construct_ptr@V?$allocator@U?$_List_node@PEAVCDXGISwapChain@@PEAX@std@@@std@@@std@@QEAA@XZ"}
-{"/rva":665160,"/size":0,"/vaddr":6443116104,"@id":"??_7CDXGISwapChainApplicationClass@@6BIDXGIDecodeSwapChain@@@"}
+{"/rva":665064,"/size":0,"/vaddr":6443116008,"@id":"??_7CDXGISwapChainApplicationClass@@6BIDXGIDecodeSwapChain@@@"}
 {"/rva":728600,"/size":0,"/vaddr":6443179544,"@id":"??_C@_08ONNIPCO@?4?4?4_NONE@"}
 {"/rva":737672,"/size":0,"/vaddr":6443188616,"@id":"??_C@_0BN@KHFLFJPK@Failed?5to?5read?5encoding?5type@"}
-{"/rva":691192,"/size":0,"/vaddr":6443142136,"@id":"??_C@_0CE@CPBPFGKP@D3DKMTOpenAdapterFromGdiDisplay@"}
+{"/rva":691272,"/size":0,"/vaddr":6443142216,"@id":"??_C@_0CE@CPBPFGKP@D3DKMTOpenAdapterFromGdiDisplay@"}
 {"/rva":742128,"/size":0,"/vaddr":6443193072,"@id":"??_C@_1CE@DAGHINBE@?$AA_?$AA_?$AAP?$AAR?$AAO?$AAC?$AAE?$AAS?$AAS?$AA_?$AAH?$AAI?$AAS?$AAT?$AAO@"}
 {"/rva":321824,"/size":2234,"/vaddr":6442772768,"@id":"?AcquireNextFrame@CDXGIOutputDuplication@@UEAAJIPEAUDXGI_OUTDUPL_FRAME_INFO@@PEAPEAUIDXGIResource@@@Z"}
 {"/rva":510060,"/size":291,"/vaddr":6442961004,"@id":"?CreateForAdapter@CDXGILightweightDevice@@SAXU?$pair@U_LUID@@_K@std@@PEAPEAUIDXGILightweightDevice@@@Z"}

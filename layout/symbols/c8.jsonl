@@ -3,9 +3,9 @@
 {"/rva":89120,"/size":0,"/vaddr":6442540064,"@id":"??1?$CComPtr@UID3D12Resource@@@ATL@@QEAA@XZ"}
 {"/rva":307076,"/size":76,"/vaddr":6442758020,"@id":"??1?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@QEAA@XZ"}
 {"/rva":665256,"/size":0,"/vaddr":6443116200,"@id":"??_7CDXGISwapChain@@6BIDXGISwapChainDWM1@@@"}
-{"/rva":692256,"/size":0,"/vaddr":6443143200,"@id":"??_C@_0BE@HJNCHNLH@D3DKMTDestroyDevice@"}
+{"/rva":692184,"/size":0,"/vaddr":6443143128,"@id":"??_C@_0BE@HJNCHNLH@D3DKMTDestroyDevice@"}
 {"/rva":770856,"/size":0,"/vaddr":6443221800,"@id":"??_C@_0BO@DIKIPDLF@RtlFileMapMapView?5failed?5?$FL?$CFx?$FN@"}
-{"/rva":693544,"/size":0,"/vaddr":6443144488,"@id":"??_C@_0CA@IFMPNMBI@D3DKMTPresentMultiPlaneOverlay2@"}
+{"/rva":693576,"/size":0,"/vaddr":6443144520,"@id":"??_C@_0CA@IFMPNMBI@D3DKMTPresentMultiPlaneOverlay2@"}
 {"/rva":702000,"/size":0,"/vaddr":6443152944,"@id":"??_C@_0CN@MADGJNDG@Leaving?5fullscreen?5due?5to?5loss?5@"}
 {"/rva":725880,"/size":0,"/vaddr":6443176824,"@id":"??_C@_0DL@EGPMHODO@Failed?5loading?5the?5UMD?5while?5dr@"}
 {"/rva":712752,"/size":0,"/vaddr":6443163696,"@id":"??_C@_0P@CBLIPKFC@B4G4R4X4_UNORM@"}

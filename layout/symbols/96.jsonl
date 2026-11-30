@@ -1,6 +1,6 @@
 {"/rva":737864,"/size":0,"/vaddr":6443188808,"@id":"??_C@_0BG@IFOMCLGM@Unknown?5file?5encoding@"}
 {"/rva":765656,"/size":0,"/vaddr":6443216600,"@id":"??_C@_0BP@FBDBOKFK@AslpEnvResolveVars?5failed?5?$FL?$CFx?$FN@"}
-{"/rva":690976,"/size":0,"/vaddr":6443141920,"@id":"??_C@_0CA@IKEDNEKH@D3DKMTOpenAdapterFromDeviceName@"}
+{"/rva":691040,"/size":0,"/vaddr":6443141984,"@id":"??_C@_0CA@IKEDNEKH@D3DKMTOpenAdapterFromDeviceName@"}
 {"/rva":732640,"/size":0,"/vaddr":6443183584,"@id":"??_C@_0CO@MNOJOKLH@Passthrough?5only?5supported?5for?5@"}
 {"/rva":532288,"/size":64,"/vaddr":6442983232,"@id":"?AddRef@?$CUseCountedObject@VCD3D12Resource@@@@UEAAKXZ"}
 {"/rva":24528,"/size":0,"/vaddr":6442475472,"@id":"?CreateSurfaceInternalExtended@CDXGISwapChain@@QEAAJPEAUIDXGISwapChainInternal@@PEAUIUseCounted2@@PEBUDXGI_SURFACE_DESC@@IIIIPEAXPEBIPEAPEAUIDXGIResource@@_N@Z"}

@@ -20,7 +20,7 @@
 {"/rva":442016,"/size":28,"/vaddr":6442892960,"@id":"?SetPrivateData@?$CDXGIUseCountedObjectImpl@UILockOwner@@UIDXGIIndirectSwapChain@@@@UEAAJAEBU_GUID@@IPEBX@Z"}
 {"/rva":604352,"/size":152,"/vaddr":6443055296,"@id":"?WaitForAll@CHDRConverterDx12@@UEAAJXZ"}
 {"/rva":36464,"/size":336,"/vaddr":6442487408,"@id":"?WilApiImpl_SubscribeFeatureStateChangeNotification@details@wil@@YAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z"}
-{"/rva":30612,"/size":0,"/vaddr":6442481556,"@id":"?_Insert_new_node_before@?$_Hash@V?$_Umap_traits@USGuid@@VCPrivateData@@V?$_Uhash_compare@USGuid@@V?$hash@USGuid@@@std@@U?$equal_to@USGuid@@@3@@std@@V?$allocator@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@4@$0A@@std@@@std@@IEAAPEAU?$_List_node@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@PEAX@2@_KQEAU32@1@Z"}
+{"/rva":30556,"/size":0,"/vaddr":6442481500,"@id":"?_Insert_new_node_before@?$_Hash@V?$_Umap_traits@USGuid@@VCPrivateData@@V?$_Uhash_compare@USGuid@@V?$hash@USGuid@@@std@@U?$equal_to@USGuid@@@3@@std@@V?$allocator@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@4@$0A@@std@@@std@@IEAAPEAU?$_List_node@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@PEAX@2@_KQEAU32@1@Z"}
 {"/rva":173488,"/size":40,"/vaddr":6442624432,"@id":"?__scrt_throw_std_bad_array_new_length@@YAXXZ"}
 {"/rva":631428,"/size":280,"/vaddr":6443082372,"@id":"AslRegistryBuildMachinePath"}
 {"/procedure_size":50,"/rva":108364,"/size":50,"/vaddr":6442559308,"@id":"CDestructionNotifier::~CDestructionNotifier"}

@@ -2,7 +2,7 @@
 {"/rva":110096,"/size":0,"/vaddr":6442561040,"@id":"??0?$SPresentArgsCore@UCDXGISwapChainWrapper@@@@QEAA@PEAUCDXGISwapChainWrapper@@W4EPresentEntryPoint@@USPresentFlags@@I@Z"}
 {"/rva":581200,"/size":172,"/vaddr":6443032144,"@id":"??0CHDRConverter@@QEAA@XZ"}
 {"/rva":149352,"/size":0,"/vaddr":6442600296,"@id":"??1CCreateFullscreenSentinel@CDXGISwapChain@@QEAA@XZ"}
-{"/rva":692568,"/size":0,"/vaddr":6443143512,"@id":"??_C@_0BI@IHIPINJM@D3DKMTReleaseKeyedMutex@"}
+{"/rva":692592,"/size":0,"/vaddr":6443143536,"@id":"??_C@_0BI@IHIPINJM@D3DKMTReleaseKeyedMutex@"}
 {"/rva":308000,"/size":0,"/vaddr":6442758944,"@id":"??_Gbad_alloc@std@@UEAAPEAXI@Z"}
 {"/rva":128900,"/size":60,"/vaddr":6442579844,"@id":"?FreeProcessHeap@details@wil@@YAXPEAX@Z"}
 {"/rva":441040,"/size":96,"/vaddr":6442891984,"@id":"?QueryInterface@CLockOwner@@UEAAJAEBU_GUID@@PEAPEAX@Z"}

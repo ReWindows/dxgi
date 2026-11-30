@@ -7,7 +7,7 @@
 {"/rva":665256,"/size":0,"/vaddr":6443116200,"@id":"??_7CDXGISwapChainApplicationClass@@6BIDXGISwapChainDWM1@@@"}
 {"/rva":690392,"/size":0,"/vaddr":6443141336,"@id":"??_C@_06FNAJFFKA@Hybrid@"}
 {"/rva":771256,"/size":0,"/vaddr":6443222200,"@id":"??_C@_0BG@NGDGBFBB@Version?5block?5invalid@"}
-{"/rva":692904,"/size":0,"/vaddr":6443143848,"@id":"??_C@_0BK@OGDEJGGH@D3DKMTSetStablePowerState@"}
+{"/rva":692872,"/size":0,"/vaddr":6443143816,"@id":"??_C@_0BK@OGDEJGGH@D3DKMTSetStablePowerState@"}
 {"/rva":727232,"/size":0,"/vaddr":6443178176,"@id":"??_C@_1DE@NHMBIJHP@?$AAD?$AAX?$AAG?$AA?3?$AAP?$AAC?$AAI?$AA_?$AAV?$AAE?$AAN?$AA_?$AA?$CF?$AA0?$AA4@"}
 {"/rva":133712,"/size":16,"/vaddr":6442584656,"@id":"?Map@CD3D12Resource@@UEAAJPEAUDXGI_MAPPED_RECT@@I@Z"}
 {"/rva":190016,"/size":32,"/vaddr":6442640960,"@id":"?SetPrivateData@CDXGISwapChain@@WLA@EAAJAEBU_GUID@@IPEBX@Z"}

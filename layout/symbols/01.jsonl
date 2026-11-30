@@ -1,7 +1,7 @@
 {"/rva":669816,"/size":0,"/vaddr":6443120760,"@id":"??_7?$__base@$$A6AXXZ@__function@wistd@@6B@"}
 {"/rva":739840,"/size":0,"/vaddr":6443190784,"@id":"??_C@_0CA@IINJBIKG@Failed?5to?5allocate?5DB?5structure@"}
 {"/rva":728936,"/size":0,"/vaddr":6443179880,"@id":"??_C@_0DJ@CAEMBKMJ@Failed?5to?5find?5adapter?5or?5outpu@"}
-{"/rva":692008,"/size":0,"/vaddr":6443142952,"@id":"??_C@_0N@JKIEGGBK@D3DKMTEscape@"}
+{"/rva":692040,"/size":0,"/vaddr":6443142984,"@id":"??_C@_0N@JKIEGGBK@D3DKMTEscape@"}
 {"/rva":532032,"/size":0,"/vaddr":6442982976,"@id":"??_E?$CDelegatingUseCountedObject@VCD3D12Resource@@@@UEAAPEAXI@Z"}
 {"/rva":190432,"/size":32,"/vaddr":6442641376,"@id":"?AddRef@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@W7EAAKXZ"}
 {"/rva":133360,"/size":16,"/vaddr":6442584304,"@id":"?GetKernelContextHandle@CDXGILightweightDevice@@UEAAPEAXXZ"}

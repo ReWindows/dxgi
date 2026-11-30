@@ -2,7 +2,7 @@
 {"/rva":591036,"/size":64,"/vaddr":6443041980,"@id":"??$_Uninitialized_move@PEAV?$unique_ptr@VCRenderPassQuad@RenderPassDx12@@U?$default_delete@VCRenderPassQuad@RenderPassDx12@@@std@@@std@@V?$allocator@V?$unique_ptr@VCRenderPassQuad@RenderPassDx12@@U?$default_delete@VCRenderPassQuad@RenderPassDx12@@@std@@@std@@@2@@std@@YAPEAV?$unique_ptr@VCRenderPassQuad@RenderPassDx12@@U?$default_delete@VCRenderPassQuad@RenderPassDx12@@@std@@@0@QEAV10@0PEAV10@AEAV?$allocator@V?$unique_ptr@VCRenderPassQuad@RenderPassDx12@@U?$default_delete@VCRenderPassQuad@RenderPassDx12@@@std@@@std@@@0@@Z"}
 {"/rva":5276,"/size":0,"/vaddr":6442456220,"@id":"??1?$CComPtrBase@UID3D12DebugDeviceInternal@@@ATL@@QEAA@XZ"}
 {"/rva":5276,"/size":0,"/vaddr":6442456220,"@id":"??1?$CComPtrBase@UID3D12GraphicsCommandList@@@ATL@@QEAA@XZ"}
-{"/rva":690720,"/size":0,"/vaddr":6443141664,"@id":"??_C@_0BK@DCIDCCLM@D3DKMTDestroyDCFromMemory@"}
+{"/rva":690688,"/size":0,"/vaddr":6443141632,"@id":"??_C@_0BK@DCIDCCLM@D3DKMTDestroyDCFromMemory@"}
 {"/rva":705888,"/size":0,"/vaddr":6443156832,"@id":"??_C@_0BM@DKMICFPO@SdbpFindFirstNamedTagHelper@"}
 {"/rva":736744,"/size":0,"/vaddr":6443187688,"@id":"??_C@_0BM@HFKENLAH@Unknown?5registry?5value?5type@"}
 {"/rva":711008,"/size":0,"/vaddr":6443161952,"@id":"??_C@_0M@EIENNJIE@R32G32_UINT@"}

@@ -5,8 +5,8 @@
 {"/rva":667896,"/size":0,"/vaddr":6443118840,"@id":"??_7?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@6BIDXGISwapChainInternal@@@"}
 {"/rva":743280,"/size":0,"/vaddr":6443194224,"@id":"??_C@_0BB@LJNHMANB@SdbReadBinaryTag@"}
 {"/rva":736264,"/size":0,"/vaddr":6443187208,"@id":"??_C@_0BC@IOBBHNBA@Invalid?5path?5size@"}
-{"/rva":692872,"/size":0,"/vaddr":6443143816,"@id":"??_C@_0BK@PBPHFHJC@D3DKMTReclaimAllocations2@"}
-{"/rva":690752,"/size":0,"/vaddr":6443141696,"@id":"??_C@_0BL@DACNIOFC@D3DKMTSetVidPnSourceOwner1@"}
+{"/rva":692904,"/size":0,"/vaddr":6443143848,"@id":"??_C@_0BK@PBPHFHJC@D3DKMTReclaimAllocations2@"}
+{"/rva":690784,"/size":0,"/vaddr":6443141728,"@id":"??_C@_0BL@DACNIOFC@D3DKMTSetVidPnSourceOwner1@"}
 {"/rva":711312,"/size":0,"/vaddr":6443162256,"@id":"??_C@_0P@HPHKJPIM@R8G8B8A8_SNORM@"}
 {"/rva":511832,"/size":272,"/vaddr":6442962776,"@id":"?FinalConstruct@CDXGIIndirectSwapChain@@QEAAXAEBUTConstructorArgs@1@@Z"}
 {"/rva":133680,"/size":0,"/vaddr":6442584624,"@id":"?LUCCompleteLayerConstruction@?$CUseCountedObject@VCD3D12Fence@@@@UEAAJXZ"}

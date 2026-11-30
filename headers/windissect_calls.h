@@ -20,7 +20,7 @@ if (base == nullptr) return nullptr;
 const auto pe = *reinterpret_cast<const std::uint32_t*>(base + 0x3c);
 const auto live_timestamp = *reinterpret_cast<const std::uint32_t*>(base + pe + 8);
 const auto image_size = *reinterpret_cast<const std::uint32_t*>(base + pe + 80);
-if (live_timestamp != 411433630U || rva >= image_size) return nullptr;
+if (live_timestamp != 4158366301U || rva >= image_size) return nullptr;
 return base + rva;
 }
 inline ResolveRva resolver = nullptr; // Explicit identity/lifetime-validating resolver required.
@@ -34,7 +34,7 @@ const void* address = resolver(rva);
 if (address == nullptr) std::abort();
 return address;
 }
-namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "b1cff81b4f9edaac70535ff521c17e5b71c2faa2163014b44a96aec9d998cb3a"; }
+namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "1c42f8f5103bd08c2b513145e81c43d3f0ef182946f3d3f27390886a6101e293"; }
 
 // RVA 0x13F0; ??R?$unique_usecntptr_deleter@UIDXGIFenceInternal@@@@QEBAXPEAUIDXGIFenceInternal@@@Z; PDB internal.
 inline void unique_usecntptr_deleter_struct_IDXGIFenceInternal__operator(const void* self, void* p0) {
@@ -1135,10 +1135,10 @@ inline void CDXGISwapChain_InitializeSwapChainState(void* self, const void* p0) 
     return target(self, p0, p1);
 }
 
-// RVA 0x19DB0; ?MaximizedWindowedSwapEffectTransition@CModule@@QEBA_NAEBUSAdapterDesc@@@Z; PDB internal.
+// RVA 0x19D98; ?MaximizedWindowedSwapEffectTransition@CModule@@QEBA_NAEBUSAdapterDesc@@@Z; PDB internal.
 [[nodiscard]] inline bool CModule_MaximizedWindowedSwapEffectTransition(const void* self, const void* p0) {
     using Fn = bool (*)(const void*, const void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x19DB0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x19D98U)));
     return target(self, p0);
 }
 
@@ -2808,10 +2808,10 @@ inline void CDXGISwapChainDWMClass_class_CDXGISwapChainDWMLegacy__FinalConstruct
     return target(p0);
 }
 
-// RVA 0x24D30; ?GetFullscreenStateNonInvasive@CDXGISwapChain@@QEAAXPEAH@Z; PDB internal.
+// RVA 0x24D68; ?GetFullscreenStateNonInvasive@CDXGISwapChain@@QEAAXPEAH@Z; PDB internal.
 inline void CDXGISwapChain_GetFullscreenStateNonInvasive(void* self, void* p0) {
     using Fn = void (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24D30U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24D68U)));
     target(self, p0);
 }
 

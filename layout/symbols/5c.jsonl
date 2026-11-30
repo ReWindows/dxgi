@@ -27,4 +27,4 @@
 {"/rva":697936,"/size":0,"/vaddr":6443148880,"@id":"__sz_ext_ms_win_ntuser_keyboard_l1_1_0_dll"}
 {"/procedure_size":43,"/rva":534134,"/size":43,"/vaddr":6442985078,"@id":"`CD3D12Device::Convert'::`1'::catch$1"}
 {"/rva":183184,"/size":12,"/vaddr":6442634128,"@id":"memchr"}
-{"/procedure_size":64,"/rva":30612,"/size":64,"/vaddr":6442481556,"@id":"std::_Hash<std::_Umap_traits<SGuid,CPrivateData,std::_Uhash_compare<SGuid,std::hash<SGuid>,std::equal_to<SGuid> >,std::allocator<std::pair<SGuid const ,CPrivateData> >,0> >::_Insert_new_node_before"}
+{"/procedure_size":64,"/rva":30556,"/size":64,"/vaddr":6442481500,"@id":"std::_Hash<std::_Umap_traits<SGuid,CPrivateData,std::_Uhash_compare<SGuid,std::hash<SGuid>,std::equal_to<SGuid> >,std::allocator<std::pair<SGuid const ,CPrivateData> >,0> >::_Insert_new_node_before"}

@@ -4,7 +4,7 @@
 {"/rva":212946,"/size":58,"/vaddr":6442663890,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAB@@@V?$Valid@$0IIHKAAAE@@@VNoOp@@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@@@VDXGIContractHrBase@@@@QEAAJXZ"}
 {"/rva":774344,"/size":0,"/vaddr":6443225288,"@id":"??_C@_0BG@LIBOPAO@CrcFileStart?5?5?3?5?$CFI64u@"}
 {"/rva":735600,"/size":0,"/vaddr":6443186544,"@id":"??_C@_0BH@INEBNGDF@SdbpResolveInitSdbPath@"}
-{"/rva":692592,"/size":0,"/vaddr":6443143536,"@id":"??_C@_0BI@KBFOJPNF@D3DKMTAcquireKeyedMutex@"}
+{"/rva":692568,"/size":0,"/vaddr":6443143512,"@id":"??_C@_0BI@KBFOJPNF@D3DKMTAcquireKeyedMutex@"}
 {"/rva":736424,"/size":0,"/vaddr":6443187368,"@id":"??_C@_0BL@MDKIPEHO@Failed?5to?5get?5key?5path?5tag@"}
 {"/rva":766800,"/size":0,"/vaddr":6443217744,"@id":"??_C@_0BN@CGGIFPNM@AslPathCleanUstr?5failed?5?$FL?$CFx?$FN@"}
 {"/rva":771824,"/size":0,"/vaddr":6443222768,"@id":"??_C@_0BN@OIJGCAOH@VersionBlock?5not?5long?5enough@"}
@@ -35,5 +35,5 @@
 {"/procedure_size":30,"/rva":195595,"/size":30,"/vaddr":6442646539,"@id":"`CDriverBlockList::IsAdapterBlocked'::`1'::catch$12"}
 {"/procedure_size":12,"/rva":581182,"/size":12,"/vaddr":6443032126,"@id":"`wil::details::wnf_subscription_state<wil::details::empty_wnf_state>::wnf_subscription_state<wil::details::empty_wnf_state>'::`1'::dtor$0"}
 {"/procedure_size":9,"/rva":588480,"/size":9,"/vaddr":6443039424,"@id":"std::_Func_impl_no_alloc<<lambda_a5ad325909a9b604f5c4c7fe2f01ae01>,void>::_Do_call"}
-{"/procedure_size":50,"/rva":30556,"/size":50,"/vaddr":6442481500,"@id":"std::_Hash<std::_Umap_traits<SGuid,CPrivateData,std::_Uhash_compare<SGuid,std::hash<SGuid>,std::equal_to<SGuid> >,std::allocator<std::pair<SGuid const ,CPrivateData> >,0> >::_Find_last<SGuid>"}
+{"/procedure_size":50,"/rva":30628,"/size":50,"/vaddr":6442481572,"@id":"std::_Hash<std::_Umap_traits<SGuid,CPrivateData,std::_Uhash_compare<SGuid,std::hash<SGuid>,std::equal_to<SGuid> >,std::allocator<std::pair<SGuid const ,CPrivateData> >,0> >::_Find_last<SGuid>"}
 {"/rva":902376,"/size":0,"/vaddr":6443353320,"@id":"ext-ms-win-rtcore-ntuser-cursor-l1-1-0_NULL_THUNK_DATA_DLA"}

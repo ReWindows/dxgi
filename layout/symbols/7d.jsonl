@@ -24,7 +24,7 @@
 {"/rva":700336,"/size":0,"/vaddr":6443151280,"@id":"CreateDXGIFactory1_Stop"}
 {"/procedure_size":34,"/rva":586824,"/size":34,"/vaddr":6443037768,"@id":"IsValueInRange"}
 {"/procedure_size":254,"/rva":122100,"/size":254,"/vaddr":6442573044,"@id":"NotificationRegistry::InsertNotificationRecord"}
-{"/rva":708632,"/size":0,"/vaddr":6443159576,"@id":"_GUID_a6d2316f_af6f_49f0_a8a8_a0c474f10236"}
+{"/rva":708520,"/size":0,"/vaddr":6443159464,"@id":"_GUID_a6d2316f_af6f_49f0_a8a8_a0c474f10236"}
 {"/rva":682016,"/size":0,"/vaddr":6443132960,"@id":"__imp_AcquireSRWLockExclusive"}
 {"/rva":168918,"/size":18,"/vaddr":6442619862,"@id":"__imp_load_AdjustWindowRectEx"}
 {"/rva":168936,"/size":139,"/vaddr":6442619880,"@id":"__imp_load_GetWindowLongA"}

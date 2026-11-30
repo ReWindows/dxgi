@@ -1,7 +1,7 @@
 {"/rva":5276,"/size":48,"/vaddr":6442456220,"@id":"??1?$CComPtrBase@VIWarpPrivateAPI@@@ATL@@QEAA@XZ"}
 {"/rva":711192,"/size":0,"/vaddr":6443162136,"@id":"??_C@_0BB@GDFFGCHG@R10G10B10A2_UINT@"}
 {"/rva":712360,"/size":0,"/vaddr":6443163304,"@id":"??_C@_0BE@BCLBMGNI@B8G8R8X8_UNORM_SRGB@"}
-{"/rva":693448,"/size":0,"/vaddr":6443144392,"@id":"??_C@_0BP@GCDLJBNC@D3DKMTPresentMultiPlaneOverlay@"}
+{"/rva":693352,"/size":0,"/vaddr":6443144296,"@id":"??_C@_0BP@GCDLJBNC@D3DKMTPresentMultiPlaneOverlay@"}
 {"/rva":766424,"/size":0,"/vaddr":6443217368,"@id":"??_C@_0CC@GHFNBBNG@AslpPathGetFormatInfo?5failed?5?$FL?$CF@"}
 {"/rva":766832,"/size":0,"/vaddr":6443217776,"@id":"??_C@_0CC@NDNNDPAJ@Failed?5to?5split?5the?5wildcard?5pa@"}
 {"/rva":770984,"/size":0,"/vaddr":6443221928,"@id":"??_C@_0DB@HCBHNBKL@?$CFls?5version?5block?5after?5re?9mapp@"}

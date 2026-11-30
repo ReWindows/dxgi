@@ -3,7 +3,7 @@
 {"/rva":734176,"/size":0,"/vaddr":6443185120,"@id":"??_C@_0BH@PDOGNOBO@D3DKMTAbandonSwapChain@"}
 {"/rva":738160,"/size":0,"/vaddr":6443189104,"@id":"??_C@_0BP@CDICMPJK@Failed?5to?5resolve?5matching?5dir@"}
 {"/rva":771072,"/size":0,"/vaddr":6443222016,"@id":"??_C@_0CD@MLDHNGPC@LdrResFindResource?5failed?5?$CFls?5?$FL@"}
-{"/rva":694128,"/size":0,"/vaddr":6443145072,"@id":"??_C@_0CE@OFJAMHM@D3DKMTWaitForSynchronizationObj@"}
+{"/rva":694088,"/size":0,"/vaddr":6443145032,"@id":"??_C@_0CE@OFJAMHM@D3DKMTWaitForSynchronizationObj@"}
 {"/rva":740768,"/size":0,"/vaddr":6443191712,"@id":"??_C@_0CF@OLEHGKON@SdbpGetProcessHostGuestArchitec@"}
 {"/rva":699640,"/size":0,"/vaddr":6443150584,"@id":"??_C@_1BG@MCLOHHAM@?$AAM?$AAs?$AAg?$AA?3?$AA?$FL?$AA?$CF?$AAw?$AAs?$AA?$FN?$AA?5@"}
 {"/rva":532032,"/size":64,"/vaddr":6442982976,"@id":"??_G?$CDelegatingUseCountedObject@VCD3D12Resource@@@@UEAAPEAXI@Z"}

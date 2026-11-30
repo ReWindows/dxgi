@@ -2,7 +2,7 @@
 {"/rva":360568,"/size":108,"/vaddr":6442811512,"@id":"??1CETWEvent_IDXGIOutput_GetDisplaySurfaceData@@QEAA@XZ"}
 {"/rva":307556,"/size":64,"/vaddr":6442758500,"@id":"??1ResultException@wil@@UEAA@XZ"}
 {"/rva":735368,"/size":0,"/vaddr":6443186312,"@id":"??_C@_0BL@OFGAADAD@Flags?3?$CFd?$DL?5DatabasePath?3?$CFws@"}
-{"/rva":693480,"/size":0,"/vaddr":6443144424,"@id":"??_C@_0BP@MPEHDPCO@D3DKMTGetMultisampleMethodList@"}
+{"/rva":693320,"/size":0,"/vaddr":6443144264,"@id":"??_C@_0BP@MPEHDPCO@D3DKMTGetMultisampleMethodList@"}
 {"/rva":732864,"/size":0,"/vaddr":6443183808,"@id":"??_C@_0CH@MCDBOGHK@Failed?5to?5write?5notification?5ET@"}
 {"/rva":307808,"/size":0,"/vaddr":6442758752,"@id":"??_E?$__base@$$A6AXAEBUAUTOHDR_STRENGTH_WNF@@@Z@__function@wistd@@UEAAPEAXI@Z"}
 {"/rva":7168,"/size":0,"/vaddr":6442458112,"@id":"?BltRegion@CDXGISwapChain@@QEAAXPEAUIDXGIResource@@0PEBUSUBRESOURCE_BLT_MAP@@PEAUHRGN__@@PEBUtagPOINT@@@Z"}

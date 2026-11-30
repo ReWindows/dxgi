@@ -3,7 +3,7 @@
 {"/rva":26600,"/size":128,"/vaddr":6442477544,"@id":"??1EnabledStateManager@details@wil@@QEAA@XZ"}
 {"/rva":321512,"/size":68,"/vaddr":6442772456,"@id":"??4?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAACG@@@V?$Valid@$0IIHKAAAB@@@VNoOp@@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@@@VDXGIContractHrBase@@@@QEAA?AV0@J@Z"}
 {"/rva":740832,"/size":0,"/vaddr":6443191776,"@id":"??_C@_0BL@IPDIPDIN@AslPathCombine?5failed?5?$FL?$CFx?$FN@"}
-{"/rva":694248,"/size":0,"/vaddr":6443145192,"@id":"??_C@_0CF@LGEFNLIA@D3DKMTCheckMultiPlaneOverlaySup@"}
+{"/rva":694208,"/size":0,"/vaddr":6443145152,"@id":"??_C@_0CF@LGEFNLIA@D3DKMTCheckMultiPlaneOverlaySup@"}
 {"/rva":703224,"/size":0,"/vaddr":6443154168,"@id":"??_C@_0DH@GCFOKFCL@QueryAdapterInfo?5for?5paravirtua@"}
 {"/rva":398448,"/size":201,"/vaddr":6442849392,"@id":"?DXGIGetDebugInterface1Impl@@YAJIAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":324564,"/size":12,"/vaddr":6442775508,"@id":"?Error@_com_error@@QEBAJXZ"}

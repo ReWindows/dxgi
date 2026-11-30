@@ -5,8 +5,8 @@
 {"/rva":321512,"/size":0,"/vaddr":6442772456,"@id":"??4?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAB@@@V?$Valid@$0IAAAEAAC@@@VNoOp@@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@@@VDXGIContractHrBase@@@@QEAA?AV0@J@Z"}
 {"/rva":769912,"/size":0,"/vaddr":6443220856,"@id":"??_C@_0BF@GCAEIEGC@AslFileMappingEnsure@"}
 {"/rva":695624,"/size":0,"/vaddr":6443146568,"@id":"??_C@_0BG@CDNFDJGI@Non?9zero?5return?5value@"}
-{"/rva":692448,"/size":0,"/vaddr":6443143392,"@id":"??_C@_0BH@IMNNIPOD@D3DKMTCreateAllocation@"}
-{"/rva":693848,"/size":0,"/vaddr":6443144792,"@id":"??_C@_0CD@EMCPLKCK@D3DKMTCreateSynchronizationObje@"}
+{"/rva":692400,"/size":0,"/vaddr":6443143344,"@id":"??_C@_0BH@IMNNIPOD@D3DKMTCreateAllocation@"}
+{"/rva":693968,"/size":0,"/vaddr":6443144912,"@id":"??_C@_0CD@EMCPLKCK@D3DKMTCreateSynchronizationObje@"}
 {"/rva":729424,"/size":0,"/vaddr":6443180368,"@id":"??_C@_0GH@LCFCJJGA@CheckMultiplaneOverlaySupportIn@"}
 {"/rva":429040,"/size":348,"/vaddr":6442879984,"@id":"?CreateSwapChainForHwnd@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAUHWND__@@PEBUDXGI_SWAP_CHAIN_DESC1@@PEBUDXGI_SWAP_CHAIN_FULLSCREEN_DESC@@PEAUIDXGIOutput@@PEAPEAUIDXGISwapChain1@@@Z"}
 {"/rva":431120,"/size":558,"/vaddr":6442882064,"@id":"?DumpProducer@CDXGIFactory@@UEAAJXZ"}

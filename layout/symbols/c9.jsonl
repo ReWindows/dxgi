@@ -5,7 +5,7 @@
 {"/rva":5276,"/size":0,"/vaddr":6442456220,"@id":"??1?$CComPtrBase@UIDXGIOutput@@@ATL@@QEAA@XZ"}
 {"/rva":333748,"/size":0,"/vaddr":6442784692,"@id":"??1?$_Alloc_construct_ptr@V?$allocator@U?$_List_node@PEAVCDXGIFactory@@PEAX@std@@@std@@@std@@QEAA@XZ"}
 {"/rva":669816,"/size":0,"/vaddr":6443120760,"@id":"??_7?$__base@$$A6AXAEBUAUTOHDR_STRENGTH_WNF@@@Z@__function@wistd@@6B@"}
-{"/rva":692088,"/size":0,"/vaddr":6443143032,"@id":"??_C@_0BD@BIKEOMAO@D3DKMTMakeResident@"}
+{"/rva":692160,"/size":0,"/vaddr":6443143104,"@id":"??_C@_0BD@BIKEOMAO@D3DKMTMakeResident@"}
 {"/rva":743304,"/size":0,"/vaddr":6443194248,"@id":"??_C@_0BF@BPPGAGIB@Error?5reading?5buffer@"}
 {"/rva":689880,"/size":0,"/vaddr":6443140824,"@id":"??_C@_0BF@DGEDNFJE@DisableBufferUpgrade@"}
 {"/rva":736824,"/size":0,"/vaddr":6443187768,"@id":"??_C@_0BK@JNHKJALB@Failed?5to?5allocate?5memory@"}

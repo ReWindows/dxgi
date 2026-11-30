@@ -4,7 +4,7 @@
 {"/rva":669752,"/size":0,"/vaddr":6443120696,"@id":"??_7exception@std@@6B@"}
 {"/rva":712864,"/size":0,"/vaddr":6443163808,"@id":"??_C@_0BC@CEPJGAND@R10G10B10X2_SNORM@"}
 {"/rva":740688,"/size":0,"/vaddr":6443191632,"@id":"??_C@_0BJ@GFHGNMMI@SdbpGetCustomSdbFileName@"}
-{"/rva":692744,"/size":0,"/vaddr":6443143688,"@id":"??_C@_0BJ@NHJIIFGM@D3DKMTDestroyAllocation2@"}
+{"/rva":692808,"/size":0,"/vaddr":6443143752,"@id":"??_C@_0BJ@NHJIIFGM@D3DKMTDestroyAllocation2@"}
 {"/rva":771680,"/size":0,"/vaddr":6443222624,"@id":"??_C@_0CB@KOMIGNHG@AslStringXmlSanitize?5failed?5?$FL?$CFx@"}
 {"/rva":725776,"/size":0,"/vaddr":6443176720,"@id":"??_C@_0DD@GGIPFIDH@QAI?5for?5KMTQAITYPE_CHECKDRIVERU@"}
 {"/rva":731952,"/size":0,"/vaddr":6443182896,"@id":"??_C@_0EH@BEPFFIL@Invalid?5DisplayModeDesc?5and?5Dis@"}

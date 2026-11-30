@@ -3,7 +3,7 @@
 {"/rva":530804,"/size":60,"/vaddr":6442981748,"@id":"??0ScopedD3D12InternalDeviceChildCreation@@QEAA@PEAUID3D12DebugDeviceInternal@@@Z"}
 {"/rva":713912,"/size":0,"/vaddr":6443164856,"@id":"??_C@_0BE@NOOGDPLB@ASTC_12X10_TYPELESS@"}
 {"/rva":737640,"/size":0,"/vaddr":6443188584,"@id":"??_C@_0BN@CECBNFLP@Failed?5to?5read?5text?5encoding@"}
-{"/rva":693688,"/size":0,"/vaddr":6443144632,"@id":"??_C@_0CC@PKOMPEGH@D3DKMTOpenSyncObjectFromNtHandl@"}
+{"/rva":693768,"/size":0,"/vaddr":6443144712,"@id":"??_C@_0CC@PKOMPEGH@D3DKMTOpenSyncObjectFromNtHandl@"}
 {"/rva":730608,"/size":0,"/vaddr":6443181552,"@id":"??_C@_0GF@NKGMICKB@CheckMultiplaneOverlaySupportIn@"}
 {"/rva":741112,"/size":0,"/vaddr":6443192056,"@id":"??_C@_1BG@GDIBOBAP@?$AA?2?$AAC?$AAu?$AAs?$AAt?$AAo?$AAm?$AAS?$AAD?$AAB@"}
 {"/rva":185248,"/size":32,"/vaddr":6442636192,"@id":"?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WMA@EAAKXZ"}

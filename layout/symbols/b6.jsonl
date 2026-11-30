@@ -5,7 +5,7 @@
 {"/rva":771280,"/size":0,"/vaddr":6443222224,"@id":"??_C@_0BL@FACOOBH@Version?5block?5out?5of?5range@"}
 {"/rva":741992,"/size":0,"/vaddr":6443192936,"@id":"??_C@_0CB@HAJBCKAO@Failed?5to?5get?5database?5type?5?$FL?$CFx@"}
 {"/rva":695192,"/size":0,"/vaddr":6443146136,"@id":"??_C@_0DD@GONHIDAN@SOFTWARE?2Microsoft?2Windows?2Curr@"}
-{"/rva":691992,"/size":0,"/vaddr":6443142936,"@id":"??_C@_0M@ELMKLKEM@D3DKMTLock2@"}
+{"/rva":691976,"/size":0,"/vaddr":6443142920,"@id":"??_C@_0M@ELMKLKEM@D3DKMTLock2@"}
 {"/rva":772000,"/size":0,"/vaddr":6443222944,"@id":"??_C@_1DE@NNMFAEGC@?$AA?2?$AAS?$AAt?$AAr?$AAi?$AAn?$AAg?$AAF?$AAi?$AAl?$AAe?$AAI?$AAn?$AAf?$AAo@"}
 {"/rva":714272,"/size":0,"/vaddr":6443165216,"@id":"??_R3exception@std@@8"}
 {"/rva":185632,"/size":0,"/vaddr":6442636576,"@id":"?AddRef@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WLI@EAAKXZ"}

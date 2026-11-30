@@ -3,7 +3,7 @@
 {"/rva":711864,"/size":0,"/vaddr":6443162808,"@id":"??_C@_08BLCNBBC@A8_UNORM@"}
 {"/rva":706344,"/size":0,"/vaddr":6443157288,"@id":"??_C@_0CF@FHOJMFII@AslpPathWildcardPeekNode?5failed@"}
 {"/rva":770400,"/size":0,"/vaddr":6443221344,"@id":"??_C@_0CJ@NLHCGEFK@AslpFileGetVersionAttributes?5fa@"}
-{"/rva":694624,"/size":0,"/vaddr":6443145568,"@id":"??_C@_0CM@GCOOPFAM@D3DKMTGetContextInProcessSchedu@"}
+{"/rva":694576,"/size":0,"/vaddr":6443145520,"@id":"??_C@_0CM@GCOOPFAM@D3DKMTGetContextInProcessSchedu@"}
 {"/rva":397404,"/size":241,"/vaddr":6442848348,"@id":"?CheckDxgiDebugDll@@YAXXZ"}
 {"/rva":89472,"/size":0,"/vaddr":6442540416,"@id":"?CheckInterfaceSupport@CDXGIAdapter@@UEAAJAEBU_GUID@@PEAT_LARGE_INTEGER@@@Z"}
 {"/rva":133072,"/size":16,"/vaddr":6442584016,"@id":"?DeviceCompletedHWNDFullscreenTransition@CD3D12Device@@UEAAXXZ"}

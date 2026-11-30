@@ -2,7 +2,7 @@
 {"/rva":445800,"/size":36,"/vaddr":6442896744,"@id":"??1AutoSecurityDescriptor@@QEAA@XZ"}
 {"/rva":711040,"/size":0,"/vaddr":6443161984,"@id":"??_C@_0BC@HALOGJDF@R32G8X24_TYPELESS@"}
 {"/rva":767928,"/size":0,"/vaddr":6443218872,"@id":"??_C@_0BF@BEDJKLON@AslRegistryGetString@"}
-{"/rva":692808,"/size":0,"/vaddr":6443143752,"@id":"??_C@_0BJ@BEEOAEJD@D3DKMTReleaseKeyedMutex2@"}
+{"/rva":692744,"/size":0,"/vaddr":6443143688,"@id":"??_C@_0BJ@BEEOAEJD@D3DKMTReleaseKeyedMutex2@"}
 {"/rva":742592,"/size":0,"/vaddr":6443193536,"@id":"??_C@_0CK@EFGNGJNF@TagID?50x?$CF08X?0?5Tag?5?$CF04X?5not?5STRI@"}
 {"/rva":371872,"/size":96,"/vaddr":6442822816,"@id":"?FindClosestMatchingMode1@CDXGIHMDEmulatedOutput@@UEAAJPEBUDXGI_MODE_DESC1@@PEAU2@PEAUIUnknown@@@Z"}
 {"/rva":312052,"/size":0,"/vaddr":6442762996,"@id":"?InternalRelease@?$ComPtr@UIMarshal@@@WRL@Microsoft@@IEAAKXZ"}

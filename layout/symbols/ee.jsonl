@@ -5,10 +5,10 @@
 {"/rva":677968,"/size":0,"/vaddr":6443128912,"@id":"??_7?$CDelegatingUseCountedObject@VCD3D12Resource@@@@6BIDXGIResourceInternal2@@@"}
 {"/rva":750704,"/size":0,"/vaddr":6443201648,"@id":"??_C@_08JPMAAECC@POSITION@"}
 {"/rva":766096,"/size":0,"/vaddr":6443217040,"@id":"??_C@_0BD@FJEPFPIH@AslpEnvResolveVars@"}
-{"/rva":692664,"/size":0,"/vaddr":6443143608,"@id":"??_C@_0BI@FNIANDGB@D3DKMTDestroyAllocation@"}
+{"/rva":692496,"/size":0,"/vaddr":6443143440,"@id":"??_C@_0BI@FNIANDGB@D3DKMTDestroyAllocation@"}
 {"/rva":690600,"/size":0,"/vaddr":6443141544,"@id":"??_C@_0BI@KPHJHNBJ@D3DKMTDestroyOutputDupl@"}
-{"/rva":690848,"/size":0,"/vaddr":6443141792,"@id":"??_C@_0BN@CGPPDHPJ@D3DKMTCheckMonitorPowerState@"}
-{"/rva":693288,"/size":0,"/vaddr":6443144232,"@id":"??_C@_0BP@PBGODMBF@D3DKMTRegisterTrimNotification@"}
+{"/rva":690912,"/size":0,"/vaddr":6443141856,"@id":"??_C@_0BN@CGPPDHPJ@D3DKMTCheckMonitorPowerState@"}
+{"/rva":693512,"/size":0,"/vaddr":6443144456,"@id":"??_C@_0BP@PBGODMBF@D3DKMTRegisterTrimNotification@"}
 {"/rva":770208,"/size":0,"/vaddr":6443221152,"@id":"??_C@_0CA@FHIHKCPF@AslFileMappingGetFileKindDetail@"}
 {"/rva":740536,"/size":0,"/vaddr":6443191480,"@id":"??_C@_0CF@LECMDEAC@Failed?5to?5allocate?5search?5path?5@"}
 {"/rva":703128,"/size":0,"/vaddr":6443154072,"@id":"??_C@_0CJ@DOCCADHP@QueryAdapterInfo?5for?5AdapterTyp@"}

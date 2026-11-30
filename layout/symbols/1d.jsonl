@@ -4,7 +4,7 @@
 {"/rva":348616,"/size":0,"/vaddr":6442799560,"@id":"??$StretchScanline@$0FI@$0FI@@@YAXPEAEII0II@Z"}
 {"/rva":212246,"/size":74,"/vaddr":6442663190,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAAEAAB@@@V?$Valid@$0IAAHAAFH@@@V?$Valid@$0IIHKAAAF@@@V?$Valid@$0IIHKAAAB@@@VNoOp@@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@@@@@YAII@Z"}
 {"/rva":127424,"/size":0,"/vaddr":6442578368,"@id":"??0?$CComPtr@UIDXGIResource@@@ATL@@QEAA@XZ"}
-{"/rva":664792,"/size":0,"/vaddr":6443115736,"@id":"??_7CDXGISwapChainApplicationClass@@6BIDXGISwapChainInternal@@@"}
+{"/rva":664744,"/size":0,"/vaddr":6443115688,"@id":"??_7CDXGISwapChainApplicationClass@@6BIDXGISwapChainInternal@@@"}
 {"/rva":750736,"/size":0,"/vaddr":6443201680,"@id":"??_C@_08CMDKBPJM@TEXCOORD@"}
 {"/rva":736160,"/size":0,"/vaddr":6443187104,"@id":"??_C@_0BI@GDKMDOJI@SdbpResolveMatchingFile@"}
 {"/rva":705624,"/size":0,"/vaddr":6443156568,"@id":"??_C@_0BI@JDJLOLIB@RtlSizeTAdd?5failed?5?$FL?$CFx?$FN@"}

@@ -25,7 +25,7 @@
 {"/rva":724928,"/size":0,"/vaddr":6443175872,"@id":"EventReportOutput"}
 {"/rva":865064,"/size":0,"/vaddr":6443316008,"@id":"Feature_Mercury_App_Restore__private_featureState"}
 {"/rva":221882,"/size":82,"/vaddr":6442672826,"@id":"SdbGetTagFromTagID"}
-{"/rva":708616,"/size":0,"/vaddr":6443159560,"@id":"_GUID_6f66a9a0_bece_4ee8_b11b_990eb38ed976"}
+{"/rva":708536,"/size":0,"/vaddr":6443159480,"@id":"_GUID_6f66a9a0_bece_4ee8_b11b_990eb38ed976"}
 {"/rva":682936,"/size":0,"/vaddr":6443133880,"@id":"__imp_?_Xbad_function_call@std@@YAXXZ"}
 {"/rva":683344,"/size":0,"/vaddr":6443134288,"@id":"__imp_LdrResSearchResource"}
 {"/rva":682376,"/size":0,"/vaddr":6443133320,"@id":"__imp__wcsnicmp"}

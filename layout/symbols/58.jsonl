@@ -7,7 +7,7 @@
 {"/rva":733560,"/size":0,"/vaddr":6443184504,"@id":"??_C@_0BM@NCADCKIN@SetupDiEnumDeviceInterfaces@"}
 {"/rva":690192,"/size":0,"/vaddr":6443141136,"@id":"??_C@_0BP@JNOHIJEG@FullscreenProxyWindowPromotion@"}
 {"/rva":770240,"/size":0,"/vaddr":6443221184,"@id":"??_C@_0CJ@PBGCEEG@AslFileMappingGetImageTypeEx?5fa@"}
-{"/rva":694480,"/size":0,"/vaddr":6443145424,"@id":"??_C@_0CK@FIAHEAHF@D3DKMTSignalSynchronizationObje@"}
+{"/rva":694432,"/size":0,"/vaddr":6443145376,"@id":"??_C@_0CK@FIAHEAHF@D3DKMTSignalSynchronizationObje@"}
 {"/rva":734784,"/size":0,"/vaddr":6443185728,"@id":"??_C@_1DG@DGGODPIP@?$AAI?$AAn?$AAt?$AAe?$AAr?$AAn?$AAa?$AAl?$AA?5?$AAD?$AAX?$AAG?$AAI?$AA?5?$AAC@"}
 {"/rva":156108,"/size":0,"/vaddr":6442607052,"@id":"?GetConfigValueFromBuffer@@YAIPEBXK@Z"}
 {"/rva":314876,"/size":279,"/vaddr":6442765820,"@id":"?RecordUsage@RawUsageIndex@details_abi@wil@@QEAA_NPEAX_K01I@Z"}

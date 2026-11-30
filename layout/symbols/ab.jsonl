@@ -1,6 +1,6 @@
 {"/rva":16664,"/size":0,"/vaddr":6442467608,"@id":"??1CFinalReleaseSentinel@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@QEAA@XZ"}
 {"/rva":737304,"/size":0,"/vaddr":6443188248,"@id":"??_C@_0BK@HKIGDGDG@SdbpCheckMatchingRegistry@"}
-{"/rva":693096,"/size":0,"/vaddr":6443144040,"@id":"??_C@_0BM@FDHGAEJK@D3DKMTQueryClockCalibration@"}
+{"/rva":693128,"/size":0,"/vaddr":6443144072,"@id":"??_C@_0BM@FDHGAEJK@D3DKMTQueryClockCalibration@"}
 {"/rva":737520,"/size":0,"/vaddr":6443188464,"@id":"??_C@_0CB@NCGBPGGF@Failed?5to?5get?5text?5to?5match?5blo@"}
 {"/rva":427232,"/size":352,"/vaddr":6442878176,"@id":"?CreateSwapChainDDA@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC1@@PEAUIDXGIOutput@@PEAPEAUIDXGISwapChainDWM1@@@Z"}
 {"/rva":334560,"/size":64,"/vaddr":6442785504,"@id":"?GetAdapterRole@CDXGIAdapter@@UEAA?AW4DXGI_INTERNAL_ADAPTER_ROLES@@XZ"}

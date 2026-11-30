@@ -13,7 +13,7 @@
 {"/rva":642292,"/size":388,"/vaddr":6443093236,"@id":"AslpFileGetExeWrapper"}
 {"/procedure_size":615,"/rva":142884,"/size":615,"/vaddr":6442593828,"@id":"CDXGIOutput::SetDisplaySurfaceInternal"}
 {"/procedure_size":161,"/rva":52096,"/size":161,"/vaddr":6442503040,"@id":"CompatString"}
-{"/rva":708600,"/size":0,"/vaddr":6443159544,"@id":"_GUID_00cddea8_939b_4b83_a340_a685226666cc"}
+{"/rva":708552,"/size":0,"/vaddr":6443159496,"@id":"_GUID_00cddea8_939b_4b83_a340_a685226666cc"}
 {"/rva":838696,"/size":0,"/vaddr":6443289640,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-handle-l1-1-0"}
 {"/rva":855280,"/size":0,"/vaddr":6443306224,"@id":"__hmod__ext_ms_win_ntuser_uicontext_ext_l1_1_0_dll"}
 {"/rva":683216,"/size":0,"/vaddr":6443134160,"@id":"__imp_RtlUpcaseUnicodeChar"}

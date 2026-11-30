@@ -1,7 +1,7 @@
 {"/rva":320580,"/size":270,"/vaddr":6442771524,"@id":"??0CDXGIOutputDuplication@@QEAA@XZ"}
 {"/rva":689856,"/size":0,"/vaddr":6443140800,"@id":"??_C@_0BG@HNCABHDM@BufferUpgradeOverride@"}
 {"/rva":693192,"/size":0,"/vaddr":6443144136,"@id":"??_C@_0BN@MLHCIMAI@D3DKMTPinDirectFlipResources@"}
-{"/rva":693808,"/size":0,"/vaddr":6443144752,"@id":"??_C@_0CD@NLDCMNCK@D3DKMTSignalSynchronizationObje@"}
+{"/rva":694008,"/size":0,"/vaddr":6443144952,"@id":"??_C@_0CD@NLDCMNCK@D3DKMTSignalSynchronizationObje@"}
 {"/rva":396032,"/size":0,"/vaddr":6442846976,"@id":"??_E?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$Implements@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$ITypedEventHandler@PEAVCompositorController@Core@Composition@UI@Windows@@PEAUIInspectable@@@Foundation@Windows@@VFtmBase@23@@23@@WRL@Microsoft@@UEAAPEAXI@Z"}
 {"/rva":185824,"/size":32,"/vaddr":6442636768,"@id":"?AddRef@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@WBA@EAAKXZ"}
 {"/rva":132576,"/size":32,"/vaddr":6442583520,"@id":"?AddRef@SwapChainAssistant@@UEAAKXZ"}

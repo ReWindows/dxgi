@@ -9,8 +9,8 @@
 {"/rva":678240,"/size":0,"/vaddr":6443129184,"@id":"??_7?$CDelegatingUseCountedObject@VCD3D12Resource@@@@6BIUseCounted@@@"}
 {"/rva":742880,"/size":0,"/vaddr":6443193824,"@id":"??_C@_0BF@BCCGBNAE@No?5stringtable?5in?5DB@"}
 {"/rva":701680,"/size":0,"/vaddr":6443152624,"@id":"??_C@_0BH@EEHHNMDB@Shell_SecondaryTrayWnd@"}
-{"/rva":693128,"/size":0,"/vaddr":6443144072,"@id":"??_C@_0BM@HDDGNAAE@D3DKMTGetAllocationPriority@"}
-{"/rva":693648,"/size":0,"/vaddr":6443144592,"@id":"??_C@_0CB@CLBOFFJO@D3DKMTOpenSyncObjectFromNtHandl@"}
+{"/rva":693096,"/size":0,"/vaddr":6443144040,"@id":"??_C@_0BM@HDDGNAAE@D3DKMTGetAllocationPriority@"}
+{"/rva":693608,"/size":0,"/vaddr":6443144552,"@id":"??_C@_0CB@CLBOFFJO@D3DKMTOpenSyncObjectFromNtHandl@"}
 {"/rva":700888,"/size":0,"/vaddr":6443151832,"@id":"??_C@_0CH@DOEBJMDJ@QueryDisplayConfig?5failed?5unexp@"}
 {"/rva":712032,"/size":0,"/vaddr":6443162976,"@id":"??_C@_0P@LANIGNLE@BC2_UNORM_SRGB@"}
 {"/rva":459476,"/size":655,"/vaddr":6442910420,"@id":"?EnsureChildDeviceInternal@CDXGISwapChain@@QEAAJPEAUIDXGIAdapter@@W4DXGI_INTERNAL_CHILD_DEVICE_TYPE@@@Z"}
