@@ -8,8 +8,9 @@
 {"@id":"?Release@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WMA@EAAKXZ","symbol_ids":["?Release@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WMA@EAAKXZ"]}
 {"@id":"?SetMarkerIfRenderInstrumentationEnabled@CD3D12Device@@UEAAXW4DXGI_INTERNAL_MARKER_OP@@@Z","symbol_ids":["?SetMarkerIfRenderInstrumentationEnabled@CD3D12Device@@UEAAXW4DXGI_INTERNAL_MARKER_OP@@@Z"]}
 {"@id":"?SetPrivateDataInterface@CD3D12Resource@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z","symbol_ids":["?SetPrivateDataInterface@CD3D12Resource@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"]}
-{"@id":"?wil_details_FeatureReporting_IncrementUsageInCache@@YAXPEAUwil_details_FeatureReportingCache@@W4wil_details_ServiceReportingKind@@IPEAUwil_details_RecordUsageResult@@@Z","symbol_ids":["?wil_details_FeatureReporting_IncrementUsageInCache@@YAXPEAUwil_details_FeatureReportingCache@@W4wil_details_ServiceReportingKind@@IPEAUwil_details_RecordUsageResult@@@Z"]}
+{"@id":"?wil_details_FeatureReporting_IncrementUsageInCache@@YAXPEAUwil_details_FeatureReportingCache@@W4wil_details_ServiceReportingKind@@IPEAUwil_details_RecordUsageResult@@@Z","symbol_ids":["?wil_details_FeatureReporting_IncrementUsageInCache@@YAXPEAUwil_details_FeatureReportingCache@@W4wil_details_ServiceReportingKind@@IPEAUwil_details_RecordUsageResult@@@Z","wil_details_FeatureReporting_IncrementUsageInCache"]}
 {"@id":"AslpFileQueryExportName","symbol_ids":["AslpFileQueryExportName"]}
+{"@id":"Feature_Servicing_MercuryNewSdbTagsForBackup__private_IsEnabled","symbol_ids":["Feature_Servicing_MercuryNewSdbTagsForBackup__private_IsEnabled"]}
 {"@id":"IsCreateDCWPresent","symbol_ids":["IsCreateDCWPresent"]}
 {"@id":"`CDXGIFactory::EnumWarpAdapter'::`1'::dtor$0","symbol_ids":["`CDXGIFactory::EnumWarpAdapter'::`1'::dtor$0"]}
 {"@id":"`CDXGIOutput::ReleaseOwnershipImpl'::`1'::dtor$0","symbol_ids":["`CDXGIOutput::ReleaseOwnershipImpl'::`1'::dtor$0"]}

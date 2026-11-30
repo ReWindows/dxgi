@@ -1,21 +1,21 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":388020,"/size":92,"@id":"??$_Erase_tree@V?$allocator@U?$_Tree_node@U?$pair@$$CBU?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@@std@@PEAX@std@@@std@@@?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBU?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@@std@@@std@@@std@@QEAAXAEAV?$allocator@U?$_Tree_node@U?$pair@$$CBU?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@@std@@PEAX@std@@@1@PEAU?$_Tree_node@U?$pair@$$CBU?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@@std@@PEAX@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":502716,"/size":220,"@id":"??$_Resize_reallocate@U_Value_init_tag@std@@@?$vector@PEAUIDXGIResource@@V?$allocator@PEAUIDXGIResource@@@std@@@std@@AEAAX_KAEBU_Value_init_tag@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":173544,"/size":11,"@id":"??3@YAXPEAXW4align_val_t@std@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":443724,"/size":60,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAB@@@V?$Valid@$0IAAAEAAC@@@VNoOp@@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@@@VDXGIContractHrBase@@@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":391828,"/size":92,"@id":"??$_Erase_tree@V?$allocator@U?$_Tree_node@U?$pair@$$CBU?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@@std@@PEAX@std@@@std@@@?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBU?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@@std@@@std@@@std@@QEAAXAEAV?$allocator@U?$_Tree_node@U?$pair@$$CBU?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@@std@@PEAX@std@@@1@PEAU?$_Tree_node@U?$pair@$$CBU?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@@std@@PEAX@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":505884,"/size":220,"@id":"??$_Resize_reallocate@U_Value_init_tag@std@@@?$vector@PEAUIDXGIResource@@V?$allocator@PEAUIDXGIResource@@@std@@@std@@AEAAX_KAEBU_Value_init_tag@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":173528,"/size":11,"@id":"??3@YAXPEAXW4align_val_t@std@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":447036,"/size":60,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAB@@@V?$Valid@$0IAAAEAAC@@@VNoOp@@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@@@VDXGIContractHrBase@@@@QEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":117488,"/size":1392,"@id":"?DllMainInt@CModule@@QEAAHPEAUHINSTANCE__@@KPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":460128,"/size":16,"@id":"?GetColorSpace1@CDXGISwapChain@@UEAA?AW4DXGI_COLOR_SPACE_TYPE@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":463376,"/size":16,"@id":"?GetColorSpace1@CDXGISwapChain@@UEAA?AW4DXGI_COLOR_SPACE_TYPE@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":127456,"/size":96,"@id":"?GetDesc2@CDXGIAdapter@@UEAAJPEAUDXGI_ADAPTER_DESC2@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":120064,"/size":323,"@id":"?IsFeatureConfigured@details@wil@@YA_NPEAUwil_FeatureState@@I_NW4wil_FeatureStore@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":175408,"/size":396,"@id":"?OpenSharedResource1Extended@CD3D12Device@@QEAAJPEAXIAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":186048,"/size":32,"@id":"?Release@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WMI@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":173464,"/size":40,"@id":"?__scrt_throw_std_bad_alloc@@YAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":4960,"/size":25,"@id":"ATL::`dynamic initializer for '_AtlComModule''"}
-{"/cfg_edges":[],"/instructions":[],"/rva":619568,"/size":68,"@id":"AslPathWildcardFindClose"}
-{"/cfg_edges":[],"/instructions":[],"/rva":566768,"/size":160,"@id":"SdbpGetNextTagId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":167620,"/size":18,"@id":"__imp_load_GetRegionData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":162944,"/size":424,"@id":"__isa_available_init"}
-{"/cfg_edges":[],"/instructions":[],"/rva":539182,"/size":30,"@id":"`CD3D12Device::OpenSharedResource1'::`1'::catch$4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":429136,"/size":12,"@id":"`CDXGIFactory::EnumAdapterByGpuPreference'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":337433,"/size":46,"@id":"`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC>'::`1'::catch$17"}
-{"/cfg_edges":[],"/instructions":[],"/rva":441051,"/size":12,"@id":"`CDXGISwapChain::WithChildDevice<long,<lambda_72ebb1e61c294d7c0a349f4bd1d25456> >'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":304701,"/size":12,"@id":"`wil::details_abi::ProcessLocalStorageData<wil::details_abi::ProcessLocalData>::Acquire'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174784,"/size":396,"@id":"?OpenSharedResource1Extended@CD3D12Device@@QEAAJPEAXIAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":189808,"/size":32,"@id":"?Release@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WMI@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":173448,"/size":40,"@id":"?__scrt_throw_std_bad_alloc@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4992,"/size":25,"@id":"ATL::`dynamic initializer for '_AtlComModule''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":622528,"/size":68,"@id":"AslPathWildcardFindClose"}
+{"/cfg_edges":[],"/instructions":[],"/rva":569520,"/size":160,"@id":"SdbpGetNextTagId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":167604,"/size":18,"@id":"__imp_load_GetRegionData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":162928,"/size":424,"@id":"__isa_available_init"}
+{"/cfg_edges":[],"/instructions":[],"/rva":542350,"/size":30,"@id":"`CD3D12Device::OpenSharedResource1'::`1'::catch$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":432448,"/size":12,"@id":"`CDXGIFactory::EnumAdapterByGpuPreference'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":341241,"/size":46,"@id":"`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC>'::`1'::catch$17"}
+{"/cfg_edges":[],"/instructions":[],"/rva":444363,"/size":12,"@id":"`CDXGISwapChain::WithChildDevice<long,<lambda_72ebb1e61c294d7c0a349f4bd1d25456> >'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":308461,"/size":12,"@id":"`wil::details_abi::ProcessLocalStorageData<wil::details_abi::ProcessLocalData>::Acquire'::`1'::dtor$1"}

@@ -2,6 +2,7 @@
 {"@id":"??4?$unique_refcntptr@UID3D11PixelShader@@$0A@@@QEAAPEAUID3D11PixelShader@@PEAU1@@Z","symbol_ids":["??4?$unique_refcntptr@UID3D11PixelShader@@$0A@@@QEAAPEAUID3D11PixelShader@@PEAU1@@Z"]}
 {"@id":"?CheckPowerState@CDXGIOutput@@QEAAJPEA_N@Z","symbol_ids":["?CheckPowerState@CDXGIOutput@@QEAAJPEA_N@Z","CDXGIOutput::CheckPowerState"]}
 {"@id":"?QueryInterface@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@W7EAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@W7EAAJAEBU_GUID@@PEAPEAX@Z","?QueryInterface@?$CUseCountedObject@VCD3D12Resource@@@@W7EAAJAEBU_GUID@@PEAPEAX@Z"]}
+{"@id":"Feature_Mercury_App_Backup__private_IsEnabled","symbol_ids":["Feature_Mercury_App_Backup__private_IsEnabled"]}
 {"@id":"__imp_load_D3DKMTGetPostCompositionCaps","symbol_ids":["__imp_load_D3DKMTGetPostCompositionCaps"]}
 {"@id":"`CDXGISwapChain::RecreateWindowedBuffers'::`1'::dtor$0","symbol_ids":["`CDXGISwapChain::RecreateWindowedBuffers'::`1'::dtor$0"]}
 {"@id":"`CompatString'::`1'::catch$8","symbol_ids":["`CompatString'::`1'::catch$8"]}

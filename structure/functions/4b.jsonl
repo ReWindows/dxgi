@@ -7,6 +7,7 @@
 {"@id":"?GetDwmDescImpl@CDXGIOutput@@AEAAJW4DISPLAYCONFIG_DEVICE_INFO_TYPE_INTERNAL@@PEAUDXGI_OUTPUT_DWM_DESC@@@Z","symbol_ids":["?GetDwmDescImpl@CDXGIOutput@@AEAAJW4DISPLAYCONFIG_DEVICE_INFO_TYPE_INTERNAL@@PEAUDXGI_OUTPUT_DWM_DESC@@@Z","CDXGIOutput::GetDwmDescImpl"]}
 {"@id":"?StringCchPrintfA@details@wil@@YAJPEAD_KPEBDZZ","symbol_ids":["?StringCchPrintfA@details@wil@@YAJPEAD_KPEBDZZ"]}
 {"@id":"?_Log_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z","symbol_ids":["?_Log_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z"]}
+{"@id":"SdbpCheckFromStringVersion","symbol_ids":["SdbpCheckFromStringVersion"]}
 {"@id":"SdbpInitializeSearchDBContext","symbol_ids":["SdbpInitializeSearchDBContext"]}
 {"@id":"`CD3D12Device::GetCaps'::`1'::dtor$0","symbol_ids":["`CD3D12Device::GetCaps'::`1'::dtor$0"]}
 {"@id":"`CDXGIAdapter::RegisterVideoMemoryBudgetChangeNotificationEvent'::`1'::catch$24","symbol_ids":["`CDXGIAdapter::RegisterVideoMemoryBudgetChangeNotificationEvent'::`1'::catch$24"]}

@@ -3,6 +3,7 @@
 {"@id":"?GetOutputWindowForBind@CDXGISwapChain@@QEBAPEAUHWND__@@XZ","symbol_ids":["?GetOutputWindowForBind@CDXGISwapChain@@QEBAPEAUHWND__@@XZ","CDXGISwapChain::GetOutputWindowForBind"]}
 {"@id":"?Set@AutoHRGN@@QEAAAEAV1@PEBUtagRECT@@@Z","symbol_ids":["?Set@AutoHRGN@@QEAAAEAV1@PEBUtagRECT@@@Z"]}
 {"@id":"SdbFindFirstTag","symbol_ids":["SdbFindFirstTag"]}
+{"@id":"SdbpCheckApplicationTypeAttributes","symbol_ids":["SdbpCheckApplicationTypeAttributes"]}
 {"@id":"`CDXGIAdapter::RegisterHardwareContentProtectionTeardownStatusEvent'::`1'::catch$24","symbol_ids":["`CDXGIAdapter::RegisterHardwareContentProtectionTeardownStatusEvent'::`1'::catch$24"]}
 {"@id":"`CDXGISwapChain::PresentImplCore'::`1'::dtor$2","symbol_ids":["`CDXGISwapChain::PresentImplCore'::`1'::dtor$2"]}
 {"@id":"`CDXGISwapChain::SetFullscreenState'::`1'::dtor$0","symbol_ids":["`CDXGISwapChain::SetFullscreenState'::`1'::dtor$0"]}

@@ -1,19 +1,19 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":123104,"/size":155,"@id":"??$IsCaptureEnabled@$$A6AJIAEBU_GUID@@PEAPEAX@Z@DXCapture@@YAP6AJIAEBU_GUID@@PEAPEAX@ZP6AJI01@ZPEBD3@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":418120,"/size":200,"@id":"??0CETWEvent_IDXGIFactory_GetWindowAssociation@@QEAA@PEAXPEBQEAUHWND__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":90580,"/size":122,"@id":"?IsDriverUpdateInProgress@CDXGIBaseAdapter@@QEAAJAEA_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":521360,"/size":48,"@id":"?Register@CDXGITelemetryHelper@@UEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":401472,"/size":221,"@id":"?RemoveAllComposition@DCompositionInfo@CLazyModule@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":542512,"/size":251,"@id":"?SetCurrentSwapchainBuffer@CD3D12Device@@QEAAXPEAUIDXGIResource@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":421432,"/size":200,"@id":"??0CETWEvent_IDXGIFactory_GetWindowAssociation@@QEAA@PEAXPEBQEAUHWND__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":90596,"/size":122,"@id":"?IsDriverUpdateInProgress@CDXGIBaseAdapter@@QEAAJAEA_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":524528,"/size":48,"@id":"?Register@CDXGITelemetryHelper@@UEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":405280,"/size":221,"@id":"?RemoveAllComposition@DCompositionInfo@CLazyModule@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":545680,"/size":251,"@id":"?SetCurrentSwapchainBuffer@CD3D12Device@@QEAAXPEAUIDXGIResource@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":141904,"/size":94,"@id":"?StringCchPrintfA@@YAJPEAD_KPEBDZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":163548,"/size":20,"@id":"?__scrt_initialize_type_info@@YAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37796,"/size":77,"@id":"?acquire@?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@QEBA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@@2@PEAKKH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":642072,"/size":180,"@id":"AslpFileGetVersionAttributes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":165244,"/size":139,"@id":"__imp_load_DwmpDxgiIsThreadDesktopComposited"}
-{"/cfg_edges":[],"/instructions":[],"/rva":166139,"/size":18,"@id":"__imp_load_SystemParametersInfoA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":191232,"/size":12,"@id":"`CAdjustEnumForHybrid<CDXGIFactoryWrapper>::AdjustEnumForHybrid'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":533915,"/size":12,"@id":"`CD3D12Device::CreateSurfaceInternalExtended'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":215942,"/size":12,"@id":"`CDXGIIndirectSwapChain::FlushDevice'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":370902,"/size":12,"@id":"`CDXGIOutput::FindClosestMatchingModeImpl'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":192869,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$6"}
-{"/cfg_edges":[],"/instructions":[],"/rva":458921,"/size":12,"@id":"`CDXGISwapChain::FlipHybridPrimary'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":4320,"/size":86,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeStagingHeaderInternalApi''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":163532,"/size":20,"@id":"?__scrt_initialize_type_info@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37812,"/size":77,"@id":"?acquire@?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@QEBA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@@2@PEAKKH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":645032,"/size":180,"@id":"AslpFileGetVersionAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":165228,"/size":139,"@id":"__imp_load_DwmpDxgiIsThreadDesktopComposited"}
+{"/cfg_edges":[],"/instructions":[],"/rva":166123,"/size":18,"@id":"__imp_load_SystemParametersInfoA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":194992,"/size":12,"@id":"`CAdjustEnumForHybrid<CDXGIFactoryWrapper>::AdjustEnumForHybrid'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":537083,"/size":12,"@id":"`CD3D12Device::CreateSurfaceInternalExtended'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":219702,"/size":12,"@id":"`CDXGIIndirectSwapChain::FlushDevice'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":374710,"/size":12,"@id":"`CDXGIOutput::FindClosestMatchingModeImpl'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196629,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":462169,"/size":12,"@id":"`CDXGISwapChain::FlipHybridPrimary'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4320,"/size":114,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeStagingHeaderInternalApi''"}

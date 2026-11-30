@@ -7,3 +7,4 @@
 {"@id":"_DllMainCRTStartup","symbol_ids":["_DllMainCRTStartup"]}
 {"@id":"_tlgEnableCallback","symbol_ids":["_tlgEnableCallback"]}
 {"@id":"dllmain_crt_dispatch","symbol_ids":["dllmain_crt_dispatch"]}
+{"@id":"wil_details_GetNtDllModuleHandle","symbol_ids":["wil_details_GetNtDllModuleHandle"]}

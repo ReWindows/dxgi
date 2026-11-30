@@ -1,17 +1,17 @@
-{"/rva":354196,"/size":184,"/vaddr":6442805140,"@id":"??0CETWEvent_IDXGIOutput_GetDisplaySurfaceData@@QEAA@PEAXPEAUIDXGISurface@@@Z"}
-{"/rva":726544,"/size":0,"/vaddr":6443177488,"@id":"??_C@_0BI@OBHODKML@MaxFrameLatencyIncrease@"}
-{"/rva":8972,"/size":0,"/vaddr":6442459916,"@id":"?FillModeDescFromDesktopWithKernel@CDXGIOutput@@QEAAXPEAUDXGI_MODE_DESC1@@PEAW4DXGI_MODE_ROTATION@@@Z"}
-{"/rva":185248,"/size":32,"/vaddr":6442636192,"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@WMI@EAAKXZ"}
+{"/rva":358004,"/size":184,"/vaddr":6442808948,"@id":"??0CETWEvent_IDXGIOutput_GetDisplaySurfaceData@@QEAA@PEAXPEAUIDXGISurface@@@Z"}
+{"/rva":731392,"/size":0,"/vaddr":6443182336,"@id":"??_C@_0BI@OBHODKML@MaxFrameLatencyIncrease@"}
+{"/rva":9004,"/size":0,"/vaddr":6442459948,"@id":"?FillModeDescFromDesktopWithKernel@CDXGIOutput@@QEAAXPEAUDXGI_MODE_DESC1@@PEAW4DXGI_MODE_ROTATION@@@Z"}
+{"/rva":189008,"/size":32,"/vaddr":6442639952,"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@WMI@EAAKXZ"}
 {"/rva":110304,"/size":0,"/vaddr":6442561248,"@id":"?WaitForVBlank@CDXGIOutput@@UEAAJXZ"}
-{"/rva":327968,"/size":256,"/vaddr":6442778912,"@id":"?WorkerThread@?$ThreadAffinitizedWorkerThread@W4MUTEX_COMMANDS@@@@KAKPEAX@Z"}
-{"/procedure_size":28,"/rva":208800,"/size":28,"/vaddr":6442659744,"@id":"ScopeExit<<lambda_a06ba5e1be42e3d6206d9103905196a3> >::~ScopeExit<<lambda_a06ba5e1be42e3d6206d9103905196a3> >"}
-{"/rva":719768,"/size":0,"/vaddr":6443170712,"@id":"_GUID_1ae27891_516c_4b9e_8018_b5f8d846685e"}
-{"/rva":703832,"/size":0,"/vaddr":6443154776,"@id":"_GUID_94d99bdb_f1f8_4ab0_b236_7da0170edab1"}
-{"/rva":826896,"/size":0,"/vaddr":6443277840,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_rtcore_ntuser_private_l1_1_7_dll"}
-{"/rva":677056,"/size":0,"/vaddr":6443128000,"@id":"__imp_GetModuleFileNameW"}
-{"/rva":676688,"/size":0,"/vaddr":6443127632,"@id":"__imp_GlobalAddAtomA"}
-{"/rva":173868,"/size":0,"/vaddr":6442624812,"@id":"__scrt_stub_for_acrt_thread_detach"}
-{"/procedure_size":12,"/rva":189952,"/size":12,"/vaddr":6442640896,"@id":"`CDXGIFactory::FinalConstruct'::`1'::dtor$5"}
-{"/procedure_size":40,"/rva":188105,"/size":40,"/vaddr":6442639049,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGISwapChain4>::SetPrivateDataHelper'::`1'::catch$34"}
-{"/procedure_size":46,"/rva":191328,"/size":46,"/vaddr":6442642272,"@id":"`std::vector<std::pair<SAdapterDesc const *,unsigned int>,std::allocator<std::pair<SAdapterDesc const *,unsigned int> > >::_Emplace_reallocate<std::pair<SAdapterDesc const *,unsigned int> >'::`1'::catch$9"}
-{"/procedure_size":141,"/rva":32016,"/size":141,"/vaddr":6442482960,"@id":"wil::details_abi::UsageIndexProperty::Read"}
+{"/rva":331776,"/size":256,"/vaddr":6442782720,"@id":"?WorkerThread@?$ThreadAffinitizedWorkerThread@W4MUTEX_COMMANDS@@@@KAKPEAX@Z"}
+{"/procedure_size":28,"/rva":212560,"/size":28,"/vaddr":6442663504,"@id":"ScopeExit<<lambda_a06ba5e1be42e3d6206d9103905196a3> >::~ScopeExit<<lambda_a06ba5e1be42e3d6206d9103905196a3> >"}
+{"/rva":724608,"/size":0,"/vaddr":6443175552,"@id":"_GUID_1ae27891_516c_4b9e_8018_b5f8d846685e"}
+{"/rva":708776,"/size":0,"/vaddr":6443159720,"@id":"_GUID_94d99bdb_f1f8_4ab0_b236_7da0170edab1"}
+{"/rva":831672,"/size":0,"/vaddr":6443282616,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_rtcore_ntuser_private_l1_1_7_dll"}
+{"/rva":681512,"/size":0,"/vaddr":6443132456,"@id":"__imp_GetModuleFileNameW"}
+{"/rva":681152,"/size":0,"/vaddr":6443132096,"@id":"__imp_GlobalAddAtomA"}
+{"/rva":173852,"/size":0,"/vaddr":6442624796,"@id":"__scrt_stub_for_acrt_thread_detach"}
+{"/procedure_size":12,"/rva":193712,"/size":12,"/vaddr":6442644656,"@id":"`CDXGIFactory::FinalConstruct'::`1'::dtor$5"}
+{"/procedure_size":40,"/rva":191865,"/size":40,"/vaddr":6442642809,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGISwapChain4>::SetPrivateDataHelper'::`1'::catch$34"}
+{"/procedure_size":46,"/rva":195088,"/size":46,"/vaddr":6442646032,"@id":"`std::vector<std::pair<SAdapterDesc const *,unsigned int>,std::allocator<std::pair<SAdapterDesc const *,unsigned int> > >::_Emplace_reallocate<std::pair<SAdapterDesc const *,unsigned int> >'::`1'::catch$9"}
+{"/procedure_size":141,"/rva":32032,"/size":141,"/vaddr":6442482976,"@id":"wil::details_abi::UsageIndexProperty::Read"}
