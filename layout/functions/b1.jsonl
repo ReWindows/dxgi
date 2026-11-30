@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":276364,"/size":40,"@id":"??0bad_alloc@std@@QEAA@AEBV01@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":277500,"/size":40,"@id":"??0bad_alloc@std@@QEAA@AEBV01@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":205268,"/size":64,"@id":"??0bad_alloc@std@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":205332,"/size":12,"@id":"??1?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":212048,"/size":80,"@id":"?GetFrameMoveRects@CDXGIOutputDuplication@@UEAAJIPEAUDXGI_OUTDUPL_MOVE_RECT@@PEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212160,"/size":80,"@id":"?GetFrameMoveRects@CDXGIOutputDuplication@@UEAAJIPEAUDXGI_OUTDUPL_MOVE_RECT@@PEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":114908,"/size":28,"@id":"?HasTransparency@@YA_NW4DXGI_ALPHA_MODE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":55900,"/size":127,"@id":"?_Reserve@?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@IEAAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":295671,"/size":54,"@id":"`CDXGIFactory::ApplicationPresentationMode'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":296807,"/size":54,"@id":"`CDXGIFactory::ApplicationPresentationMode'::`1'::catch$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":137554,"/size":12,"@id":"`CDXGIFactory::CreateSwapChainValidate'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":134870,"/size":12,"@id":"`CDXGIOutput::TakeOwnershipImpl'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":133671,"/size":19,"@id":"`CLazyModule::CLazyModule'::`1'::dtor$3"}

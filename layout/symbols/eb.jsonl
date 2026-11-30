@@ -1,6 +1,6 @@
-{"/rva":286552,"/size":228,"/vaddr":6442737496,"@id":"??$_Adjust_heap@PEAUSAdapterDesc@@_JU1@@std@@YAXPEAUSAdapterDesc@@_J1$$QEAU1@@Z"}
-{"/rva":243532,"/size":113,"/vaddr":6442694476,"@id":"??0CSourceBitsExistingDXGISurface@@QEAA@PEAUIDXGIResource@@W4DXGI_MODE_ROTATION@@@Z"}
-{"/rva":291976,"/size":240,"/vaddr":6442742920,"@id":"??1?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@QEAA@XZ"}
+{"/rva":287688,"/size":228,"/vaddr":6442738632,"@id":"??$_Adjust_heap@PEAUSAdapterDesc@@_JU1@@std@@YAXPEAUSAdapterDesc@@_J1$$QEAU1@@Z"}
+{"/rva":243868,"/size":113,"/vaddr":6442694812,"@id":"??0CSourceBitsExistingDXGISurface@@QEAA@PEAUIDXGIResource@@W4DXGI_MODE_ROTATION@@@Z"}
+{"/rva":293112,"/size":240,"/vaddr":6442744056,"@id":"??1?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@QEAA@XZ"}
 {"/rva":382392,"/size":0,"/vaddr":6442833336,"@id":"??_7?$CComObject@VCDXGIFactory@@@ATL@@6BIDXGIFactoryDWM2@@@"}
 {"/rva":441832,"/size":0,"/vaddr":6442892776,"@id":"??_C@_0BC@IEBKMPEL@B8G8R8X8_TYPELESS?$AA@"}
 {"/rva":410224,"/size":0,"/vaddr":6442861168,"@id":"??_C@_0BM@PGGEAKB@CreateDXGIFactory1Generated?$AA@"}
@@ -12,8 +12,8 @@
 {"/rva":518600,"/size":0,"/vaddr":6442969544,"@id":"?_pAtlModule@ATL@@3PEAVCAtlModule@1@EA"}
 {"/procedure_size":26,"/rva":12684,"/size":26,"/vaddr":6442463628,"@id":"CDXGISwapChain::AutomaticUnsychronizedFlips"}
 {"/procedure_size":86,"/rva":98332,"/size":86,"/vaddr":6442549276,"@id":"CDXGITelemetryHelper::LogResizeBuffersFullscreenProxyModeEvent"}
-{"/rva":130832,"/size":16,"/vaddr":6442581776,"@id":"DXGID3D10RegisterLayers"}
-{"/rva":433520,"/size":0,"/vaddr":6442884464,"@id":"EventCreateAdapter"}
+{"/rva":133024,"/size":16,"/vaddr":6442583968,"@id":"DXGID3D10RegisterLayers"}
+{"/rva":433536,"/size":0,"/vaddr":6442884480,"@id":"EventCreateAdapter"}
 {"/rva":437016,"/size":0,"/vaddr":6442887960,"@id":"_GUID_a8be2ac4_199f_4946_b331_79599fb98de7"}
 {"/rva":549088,"/size":0,"/vaddr":6443000032,"@id":"__imp_LoadIconA"}
 {"/rva":403272,"/size":0,"/vaddr":6442854216,"@id":"__imp_RtlCaptureContext"}

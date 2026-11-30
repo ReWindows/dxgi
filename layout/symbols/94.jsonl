@@ -1,13 +1,13 @@
-{"/rva":233712,"/size":16,"/vaddr":6442684656,"@id":"??$UnspecifiedDMF@$00@@YA_NAEBVCDXGIModeDesc@@@Z"}
+{"/rva":234048,"/size":16,"/vaddr":6442684992,"@id":"??$UnspecifiedDMF@$00@@YA_NAEBVCDXGIModeDesc@@@Z"}
 {"/rva":205232,"/size":36,"/vaddr":6442656176,"@id":"??1?$CComObjectRootExDxgi@VCComMultiThreadModelDxgi@@@@QEAA@XZ"}
 {"/rva":202724,"/size":28,"/vaddr":6442653668,"@id":"??1CLockedDLLGlobals@@QEAA@XZ"}
 {"/rva":205792,"/size":32,"/vaddr":6442656736,"@id":"??1COptLock@CCriticalSection@@QEAA@XZ"}
 {"/rva":381784,"/size":0,"/vaddr":6442832728,"@id":"??_7?$CMTUseCountedObject@VCDXGISwapChain@@@@6BIDXGISwapChainPartner@@@"}
 {"/rva":409448,"/size":0,"/vaddr":6442860392,"@id":"??_C@_0O@GMGODMIH@D3DKMTUnlock2?$AA@"}
-{"/rva":247120,"/size":28,"/vaddr":6442698064,"@id":"?CloserDMF@?$CCloserDMF@$0A@@@UEBA_NAEBVCDXGIModeDesc@@0@Z"}
-{"/rva":131008,"/size":16,"/vaddr":6442581952,"@id":"?GetDesc@CSourceBitsDIBSection@@UEAAXPEAUDXGI_SURFACE_DESC@@@Z"}
-{"/rva":132224,"/size":16,"/vaddr":6442583168,"@id":"?QueryInterface@?$CComObject@VCDXGIFactory@@@ATL@@WKA@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":322960,"/size":144,"/vaddr":6442773904,"@id":"?SetPrivateData@?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAJAEBU_GUID@@IPEBX@Z"}
+{"/rva":247456,"/size":28,"/vaddr":6442698400,"@id":"?CloserDMF@?$CCloserDMF@$0A@@@UEBA_NAEBVCDXGIModeDesc@@0@Z"}
+{"/rva":130960,"/size":16,"/vaddr":6442581904,"@id":"?GetDesc@CSourceBitsDIBSection@@UEAAXPEAUDXGI_SURFACE_DESC@@@Z"}
+{"/rva":132208,"/size":16,"/vaddr":6442583152,"@id":"?QueryInterface@?$CComObject@VCDXGIFactory@@@ATL@@WKA@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":323840,"/size":144,"/vaddr":6442774784,"@id":"?SetPrivateData@?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAJAEBU_GUID@@IPEBX@Z"}
 {"/rva":26272,"/size":48,"/vaddr":6442477216,"@id":"?UCAddUse@CPublicUseCountWatcher@@UEAAKXZ"}
 {"/rva":516360,"/size":0,"/vaddr":6442967304,"@id":"?data@?$_CComChainData@V?$CDXGIUseCountedObjectImpl@UILockOwner@@UIDXGISwapChain4@@@@V1@@ATL@@2U_ATL_CHAINDATA@2@A"}
 {"/rva":50224,"/size":104,"/vaddr":6442501168,"@id":"?remove@?$list@PEAVCDXGIAdapter@@V?$allocator@PEAVCDXGIAdapter@@@std@@@std@@QEAAXAEBQEAVCDXGIAdapter@@@Z"}
@@ -17,4 +17,4 @@
 {"/rva":409648,"/size":0,"/vaddr":6442860592,"@id":"_GUID_7abb6563_02bc_47c4_8ef9_acc4795edbcf"}
 {"/rva":444152,"/size":0,"/vaddr":6442895096,"@id":"__ResolveDelayLoadedAPIFlags"}
 {"/rva":549680,"/size":0,"/vaddr":6443000624,"@id":"__imp_MonitorFromWindow"}
-{"/procedure_size":12,"/rva":372024,"/size":12,"/vaddr":6442822968,"@id":"`CDXGI2Factory::CreateDisplaySwapChain'::`1'::dtor$2"}
+{"/procedure_size":12,"/rva":372280,"/size":12,"/vaddr":6442823224,"@id":"`CDXGI2Factory::CreateDisplaySwapChain'::`1'::dtor$2"}

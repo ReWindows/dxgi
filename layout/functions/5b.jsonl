@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":205848,"/size":56,"@id":"??1NotificationRegistry@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":112624,"/size":115,"@id":"?GetContainingOutputImpl@CDXGISwapChain@@QEAAJPEAPEAUIDXGIOutput@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":346156,"/size":576,"@id":"?ReCreateSwapchainBufferForProtection@CDXGISwapChain@@IEAAJPEAUIDXGIResource@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":325664,"/size":44,"@id":"?_Delegate@CComObjectRootBase@ATL@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":289702,"/size":16,"@id":"`CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList>::CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList>'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":346252,"/size":576,"@id":"?ReCreateSwapchainBufferForProtection@CDXGISwapChain@@IEAAJPEAUIDXGIResource@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":325760,"/size":44,"@id":"?_Delegate@CComObjectRootBase@ATL@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":290838,"/size":16,"@id":"`CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList>::CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList>'::`1'::dtor$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":137590,"/size":12,"@id":"`CDXGIFactory::CreateSwapChainValidate'::`1'::dtor$3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":313165,"/size":12,"@id":"`CDXGIFactory::GetOutput'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":223934,"/size":37,"@id":"`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC1>'::`1'::catch$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":314269,"/size":12,"@id":"`CDXGIFactory::GetOutput'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":224254,"/size":37,"@id":"`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC1>'::`1'::catch$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":140191,"/size":12,"@id":"`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::dtor$7"}
 {"/cfg_edges":[],"/instructions":[],"/rva":140360,"/size":12,"@id":"`CDXGISwapChain::SetFullscreenState'::`1'::dtor$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":138333,"/size":19,"@id":"`CDXGISwapChain::~CDXGISwapChain'::`1'::dtor$6"}

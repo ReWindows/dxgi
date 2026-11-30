@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":20088,"/size":61,"@id":"??1?$list@PEAVCDXGIAdapter@@V?$allocator@PEAVCDXGIAdapter@@@std@@@std@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":342912,"/size":192,"@id":"?GetRotation@CDXGISwapChain@@UEAAJPEAW4DXGI_MODE_ROTATION@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":343008,"/size":192,"@id":"?GetRotation@CDXGISwapChain@@UEAAJPEAW4DXGI_MODE_ROTATION@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":62020,"/size":703,"@id":"?SampleAdaptersWorker@CDXGIFactory@@AEAAJP6AJPEBU_D3DKMT_CLOSEADAPTER@@@ZP6AJPEBU_D3DKMT_ENUMADAPTERS2@@@ZP6AJPEBU_D3DKMT_QUERYADAPTERINFO@@@ZPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":101904,"/size":50,"@id":"?_Erase@?$_Tree@V?$_Tmap_traits@U_LUID@@_NU?$less@U_LUID@@@std@@V?$allocator@U?$pair@$$CBU_LUID@@_N@std@@@3@$0A@@std@@@std@@IEAAXPEAU?$_Tree_node@U?$pair@$$CBU_LUID@@_N@std@@PEAX@2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":358804,"/size":132,"@id":"Template_pqqq"}
+{"/cfg_edges":[],"/instructions":[],"/rva":358900,"/size":132,"@id":"Template_pqqq"}
 {"/cfg_edges":[],"/instructions":[],"/rva":134648,"/size":27,"@id":"`ATL::CComObject<CDXGIFactory>::CreateInstance'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":306566,"/size":12,"@id":"`CDXGIFactory::DumpObject'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":263798,"/size":40,"@id":"`CDXGIOutput::GetDisplaySurfaceDataForDIB'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":214603,"/size":12,"@id":"`CDXGIOutputDuplication::Initialize'::`1'::dtor$6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":307702,"/size":12,"@id":"`CDXGIFactory::DumpObject'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":264134,"/size":40,"@id":"`CDXGIOutput::GetDisplaySurfaceDataForDIB'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214715,"/size":12,"@id":"`CDXGIOutputDuplication::Initialize'::`1'::dtor$6"}
 {"/cfg_edges":[],"/instructions":[],"/rva":135877,"/size":32,"@id":"`std::vector<SOutputDesc,std::allocator<SOutputDesc> >::_Reallocate'::`1'::catch$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":122520,"/size":30,"@id":"atexit"}

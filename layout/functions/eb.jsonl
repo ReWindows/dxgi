@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":286552,"/size":228,"@id":"??$_Adjust_heap@PEAUSAdapterDesc@@_JU1@@std@@YAXPEAUSAdapterDesc@@_J1$$QEAU1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":243532,"/size":113,"@id":"??0CSourceBitsExistingDXGISurface@@QEAA@PEAUIDXGIResource@@W4DXGI_MODE_ROTATION@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":291976,"/size":240,"@id":"??1?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":287688,"/size":228,"@id":"??$_Adjust_heap@PEAUSAdapterDesc@@_JU1@@std@@YAXPEAUSAdapterDesc@@_J1$$QEAU1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":243868,"/size":113,"@id":"??0CSourceBitsExistingDXGISurface@@QEAA@PEAUIDXGIResource@@W4DXGI_MODE_ROTATION@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":293112,"/size":240,"@id":"??1?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10268,"/size":52,"@id":"?AdjustColorSpaceForXBOX@CDXGISwapChain@@QEAAXPEAW4DXGI_COLOR_SPACE_TYPE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":98792,"/size":52,"@id":"?NotifyAll@NotificationRegistry@@QEBAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":106108,"/size":512,"@id":"?ReleaseOwnershipImpl@CDXGIOutput@@QEAAX_N@Z"}

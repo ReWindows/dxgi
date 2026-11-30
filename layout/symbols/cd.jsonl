@@ -4,14 +4,14 @@
 {"/rva":408456,"/size":0,"/vaddr":6442859400,"@id":"??_C@_0BL@OEPGDCKF@D3DKMTMapGpuVirtualAddress?$AA@"}
 {"/rva":407744,"/size":0,"/vaddr":6442858688,"@id":"??_C@_0CC@PKOMPEGH@D3DKMTOpenSyncObjectFromNtHandle@"}
 {"/rva":441184,"/size":0,"/vaddr":6442892128,"@id":"??_C@_0N@EJCDBEHA@R16_TYPELESS?$AA@"}
-{"/rva":312184,"/size":269,"/vaddr":6442763128,"@id":"?GetListOfNotPresentingFullscreenSwapChains@CDXGIFactory@@QEAAXPEAV?$list@PEAVCDXGISwapChain@@V?$allocator@PEAVCDXGISwapChain@@@std@@@std@@@Z"}
-{"/rva":130832,"/size":0,"/vaddr":6442581776,"@id":"?Map@?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAJPEAUDXGI_MAPPED_RECT@@I@Z"}
+{"/rva":313288,"/size":269,"/vaddr":6442764232,"@id":"?GetListOfNotPresentingFullscreenSwapChains@CDXGIFactory@@QEAAXPEAV?$list@PEAVCDXGISwapChain@@V?$allocator@PEAVCDXGISwapChain@@@std@@@std@@@Z"}
+{"/rva":133024,"/size":0,"/vaddr":6442583968,"@id":"?Map@?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAJPEAUDXGI_MAPPED_RECT@@I@Z"}
 {"/rva":133152,"/size":16,"/vaddr":6442584096,"@id":"?SetPrivateDataInterface@CDXGISwapChain@@WHI@EAAJAEBU_GUID@@PEBUIUnknown@@@Z"}
 {"/rva":411424,"/size":0,"/vaddr":6442862368,"@id":"_GUID_79d2046c_22ef_451b_9e74_2245d9c760ea"}
 {"/rva":402728,"/size":0,"/vaddr":6442853672,"@id":"__imp_D3DKMTEscape"}
 {"/rva":549704,"/size":0,"/vaddr":6443000648,"@id":"__imp_EnumDisplayDevicesW"}
 {"/rva":402176,"/size":0,"/vaddr":6442853120,"@id":"__imp_GetCurrentThreadId"}
 {"/rva":403152,"/size":0,"/vaddr":6442854096,"@id":"__imp_tolower"}
-{"/procedure_size":12,"/rva":336457,"/size":12,"/vaddr":6442787401,"@id":"`CDXGISwapChain::CreateProxyFlipHelper'::`1'::dtor$2"}
+{"/procedure_size":12,"/rva":336553,"/size":12,"/vaddr":6442787497,"@id":"`CDXGISwapChain::CreateProxyFlipHelper'::`1'::dtor$2"}
 {"/procedure_size":12,"/rva":137992,"/size":12,"/vaddr":6442588936,"@id":"`CDXGISwapChain::PresentImplCore'::`1'::dtor$6"}
 {"/procedure_size":66,"/rva":142237,"/size":66,"/vaddr":6442593181,"@id":"`__ArrayUnwind'::`1'::filt$0"}

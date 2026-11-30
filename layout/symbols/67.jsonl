@@ -1,6 +1,6 @@
 {"/rva":24088,"/size":0,"/vaddr":6442475032,"@id":"??$IsCaptureEnabled@$$A6AJAEBU_GUID@@PEAPEAX@Z@DXCapture@@YAP6AJAEBU_GUID@@PEAPEAX@ZP6AJ01@ZPEBD3@Z"}
 {"/rva":114312,"/size":0,"/vaddr":6442565256,"@id":"??0CDDI_PRIMARY_DESC@@QEAA@IAEBUDXGI_MODE_DESC1@@W4DXGI_MODE_ROTATION@@I@Z"}
-{"/rva":244156,"/size":104,"/vaddr":6442695100,"@id":"??1CETWEvent_IDXGIOutput_FindClosestMatchingMode@@QEAA@XZ"}
+{"/rva":244492,"/size":104,"/vaddr":6442695436,"@id":"??1CETWEvent_IDXGIOutput_FindClosestMatchingMode@@QEAA@XZ"}
 {"/rva":410352,"/size":0,"/vaddr":6442861296,"@id":"??_C@_0CA@IKEDNEKH@D3DKMTOpenAdapterFromDeviceName?$AA@"}
 {"/rva":122240,"/size":64,"/vaddr":6442573184,"@id":"??_Gtype_info@@UEAAPEAXI@Z"}
 {"/rva":109952,"/size":0,"/vaddr":6442560896,"@id":"?CreateFullscreenObjects@CDXGISwapChain@@IEAAXPEAVCDXGIOutput@@PEBUCDXGIEnumeratedMode@@IIPEBI@Z"}

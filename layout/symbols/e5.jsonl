@@ -1,11 +1,11 @@
-{"/rva":230248,"/size":260,"/vaddr":6442681192,"@id":"??$StretchScanline@$0FI@$0BI@@@YAXPEAEII0II@Z"}
+{"/rva":229788,"/size":260,"/vaddr":6442680732,"@id":"??$StretchScanline@$0FI@$0BI@@@YAXPEAEII0II@Z"}
 {"/rva":381968,"/size":0,"/vaddr":6442832912,"@id":"??_7?$CMTUseCountedObject@VCDXGISwapChain@@@@6BIDXGIDecodeSwapChain@@@"}
 {"/rva":436792,"/size":0,"/vaddr":6442887736,"@id":"??_C@_1CI@LPELOEIL@?$AAI?$AAn?$AAt?$AAe?$AAr?$AAn?$AAa?$AAl?$AA?5?$AAD?$AAX?$AAG?$AAI?$AA?5?$AAF?$AAe?$AAn?$AAc?$AAe?$AA?$AA@"}
 {"/rva":415936,"/size":0,"/vaddr":6442866880,"@id":"??_C@_1EA@MBNDIBGH@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAn?$AAt?$AAu?$AAs?$AAe?$AAr?$AA?9?$AAw?$AAi?$AAn?$AAd?$AAo?$AAw?$AA?9?$AAl?$AA1?$AA?9?$AA1?$AA?9?$AA4?$AA?$AA@"}
-{"/rva":245376,"/size":0,"/vaddr":6442696320,"@id":"??_E?$CComObject@VCDXGIOutputDuplication@@@ATL@@UEAAPEAXI@Z"}
-{"/rva":368876,"/size":220,"/vaddr":6442819820,"@id":"?LogCreateSwapChainDDAEvent@CDXGITelemetryHelper@@QEAAXPEBUDXGI_SWAP_CHAIN_DESC1@@PEAPEAUIDXGISwapChainDWM1@@J@Z"}
-{"/rva":321312,"/size":32,"/vaddr":6442772256,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":433296,"/size":0,"/vaddr":6442884240,"@id":"EventCheckMultiplaneOverlaySupportPlane"}
+{"/rva":245712,"/size":0,"/vaddr":6442696656,"@id":"??_E?$CComObject@VCDXGIOutputDuplication@@@ATL@@UEAAPEAXI@Z"}
+{"/rva":369132,"/size":220,"/vaddr":6442820076,"@id":"?LogCreateSwapChainDDAEvent@CDXGITelemetryHelper@@QEAAXPEBUDXGI_SWAP_CHAIN_DESC1@@PEAPEAUIDXGISwapChainDWM1@@J@Z"}
+{"/rva":322224,"/size":32,"/vaddr":6442773168,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":433312,"/size":0,"/vaddr":6442884256,"@id":"EventCheckMultiplaneOverlaySupportPlane"}
 {"/procedure_size":80,"/rva":16748,"/size":80,"/vaddr":6442467692,"@id":"HRESULTFromNTSTATUS"}
 {"/rva":444016,"/size":0,"/vaddr":6442894960,"@id":"_GUID_c3c9aa92_fcf0_4ac8_b351_99dd48e98eee"}
 {"/rva":500288,"/size":0,"/vaddr":6442951232,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_dwmapidxgi_ext_l1_1_0_dll"}
@@ -14,11 +14,11 @@
 {"/rva":415344,"/size":0,"/vaddr":6442866288,"@id":"__sz_ext_ms_win_rtcore_gdi_devcaps_l1_1_0_dll"}
 {"/rva":126064,"/size":128,"/vaddr":6442577008,"@id":"__tailMerge_ext_ms_win_gdi_dc_l1_2_0_dll"}
 {"/rva":124672,"/size":128,"/vaddr":6442575616,"@id":"__tailMerge_ext_ms_win_ntuser_rectangle_ext_l1_1_0_dll"}
-{"/procedure_size":12,"/rva":370721,"/size":12,"/vaddr":6442821665,"@id":"`ATL::CComObject<CDXGI2Enumeration>::~CComObject<CDXGI2Enumeration>'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":370977,"/size":12,"/vaddr":6442821921,"@id":"`ATL::CComObject<CDXGI2Enumeration>::~CComObject<CDXGI2Enumeration>'::`1'::dtor$0"}
 {"/procedure_size":27,"/rva":136746,"/size":27,"/vaddr":6442587690,"@id":"`CDXGIFactory::FinalConstruct'::`1'::catch$0"}
-{"/procedure_size":48,"/rva":317152,"/size":48,"/vaddr":6442768096,"@id":"`CDXGIFactory::OnAltEnter'::`1'::catch$0"}
+{"/procedure_size":48,"/rva":318000,"/size":48,"/vaddr":6442768944,"@id":"`CDXGIFactory::OnAltEnter'::`1'::catch$0"}
 {"/procedure_size":12,"/rva":135189,"/size":12,"/vaddr":6442586133,"@id":"`CDestructionNotifier::Destroy'::`1'::dtor$0"}
 {"/procedure_size":16,"/rva":135748,"/size":16,"/vaddr":6442586692,"@id":"`CDriverBlockList::CDriverBlockList'::`1'::dtor$1"}
-{"/procedure_size":12,"/rva":282113,"/size":12,"/vaddr":6442733057,"@id":"`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$3"}
-{"/procedure_size":12,"/rva":299531,"/size":12,"/vaddr":6442750475,"@id":"`TComObject<CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList> >::CreateInstance'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":283249,"/size":12,"/vaddr":6442734193,"@id":"`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$3"}
+{"/procedure_size":12,"/rva":300667,"/size":12,"/vaddr":6442751611,"@id":"`TComObject<CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList> >::CreateInstance'::`1'::dtor$0"}
 {"/procedure_size":61,"/rva":20088,"/size":61,"/vaddr":6442471032,"@id":"std::list<CDXGIOutput * __ptr64,std::allocator<CDXGIOutput * __ptr64> >::~list<CDXGIOutput * __ptr64,std::allocator<CDXGIOutput * __ptr64> >"}

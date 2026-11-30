@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":57136,"/size":16,"@id":"?DisplayConfigGetDeviceInfo@CDXGKernelEnumeration@@EEAAJPEAUDISPLAYCONFIG_DEVICE_INFO_HEADER@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":42240,"/size":160,"@id":"?EnumOutputs2@CDXGIAdapter@@UEAAJIIPEAPEAUIDXGIOutput@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":355924,"/size":300,"@id":"?UpdateEmulatedFrameStatistics@CDXGISwapChain@@QEAAJPEAUDXGI_FRAME_STATISTICS@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":356020,"/size":300,"@id":"?UpdateEmulatedFrameStatistics@CDXGISwapChain@@QEAAJPEAUDXGI_FRAME_STATISTICS@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":56456,"/size":504,"@id":"?_Insert_n@?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@IEAA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@USOutputDesc@@@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@USOutputDesc@@@std@@@std@@@2@_KAEBUSOutputDesc@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":271216,"/size":209,"@id":"?_Reallocate@?$vector@UDISPLAYCONFIG_PATH_INFO@@V?$allocator@UDISPLAYCONFIG_PATH_INFO@@@std@@@std@@IEAAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":272352,"/size":209,"@id":"?_Reallocate@?$vector@UDISPLAYCONFIG_PATH_INFO@@V?$allocator@UDISPLAYCONFIG_PATH_INFO@@@std@@@std@@IEAAX_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":205468,"/size":60,"@id":"?_Ufill@?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@IEAAPEAUSOutputDesc@@PEAU3@_KPEBU3@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":138948,"/size":12,"@id":"`CDXGISwapChain::FinalConstruct'::`1'::dtor$6"}
-{"/cfg_edges":[],"/instructions":[],"/rva":290753,"/size":12,"@id":"`CUseCountedObject<CD3D12ResourceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList> >::CUseCountedObject<CD3D12ResourceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList> >'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":326782,"/size":12,"@id":"`std::vector<SAdapterDesc,std::allocator<SAdapterDesc> >::_Insert_n'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":291889,"/size":12,"@id":"`CUseCountedObject<CD3D12ResourceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList> >::CUseCountedObject<CD3D12ResourceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList> >'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":326878,"/size":12,"@id":"`std::vector<SAdapterDesc,std::allocator<SAdapterDesc> >::_Insert_n'::`1'::dtor$0"}

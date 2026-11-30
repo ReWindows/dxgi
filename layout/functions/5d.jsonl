@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":228956,"/size":244,"@id":"??$StretchScanline@$0FH@$09@@YAXPEAEII0II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":232432,"/size":244,"@id":"??$StretchScanline@$0FH@$09@@YAXPEAEII0II@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":206824,"/size":40,"@id":"??1AutoHSDB@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":330484,"/size":60,"@id":"?Attach@?$CComPtrBase@UIDXGIResource@@@ATL@@QEAAXPEAUIDXGIResource@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":330580,"/size":60,"@id":"?Attach@?$CComPtrBase@UIDXGIResource@@@ATL@@QEAAXPEAUIDXGIResource@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":114852,"/size":47,"@id":"?DXGI_SDK_MSG@@YAXPEAVCDXGIFactory@@W4DXGI_Message_Id@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":39128,"/size":92,"@id":"?IsDesktopAccessible@CDXGIAdapter@@QEBAHI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":108496,"/size":507,"@id":"?PrepWin32AndReturnAddRefedOutput@CPrepWin32Sentinel@CDXGISwapChain@@AEAAXPEAVCDXGIOutput@@PEBUDXGI_MODE_DESC1@@PEAUCDXGIEnumeratedMode@@II_NPEAPEAV3@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":133088,"/size":16,"@id":"?SetPrivateData@CDXGISwapChain@@WHI@EAAJAEBU_GUID@@IPEBX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":355392,"/size":56,"@id":"?SyncIntervalToDDIFlipInterval@@YA?AW4D3DDDI_FLIPINTERVAL_TYPE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":272600,"/size":192,"@id":"?push_back@?$vector@UCDXGIEnumeratedMode@@V?$allocator@UCDXGIEnumeratedMode@@@std@@@std@@QEAAX$$QEAUCDXGIEnumeratedMode@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":355488,"/size":56,"@id":"?SyncIntervalToDDIFlipInterval@@YA?AW4D3DDDI_FLIPINTERVAL_TYPE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":273736,"/size":192,"@id":"?push_back@?$vector@UCDXGIEnumeratedMode@@V?$allocator@UCDXGIEnumeratedMode@@@std@@@std@@QEAAX$$QEAUCDXGIEnumeratedMode@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":139020,"/size":46,"@id":"`CDXGISwapChain::CreateBuffers'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":254248,"/size":12,"@id":"`CopySrcToStagingSurface'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":288891,"/size":12,"@id":"`std::_Unguarded_partition<SAdapterDesc * __ptr64>'::`1'::dtor$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":254584,"/size":12,"@id":"`CopySrcToStagingSurface'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":290027,"/size":12,"@id":"`std::_Unguarded_partition<SAdapterDesc * __ptr64>'::`1'::dtor$4"}

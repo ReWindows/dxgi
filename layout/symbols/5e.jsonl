@@ -1,14 +1,14 @@
 {"/rva":96692,"/size":0,"/vaddr":6442547636,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAB@@@V?$Valid@$0IAAAEAAC@@@VNoOp@@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@@@VDXGIContractHrBase@@@@QEAAJXZ"}
 {"/rva":438964,"/size":0,"/vaddr":6442889908,"@id":"??_C@_01CLKCMJKC@?5?$AA@"}
 {"/rva":409920,"/size":0,"/vaddr":6442860864,"@id":"??_C@_0BH@GFAEMOML@D3DKMTSetStereoEnabled?$AA@"}
-{"/rva":414184,"/size":0,"/vaddr":6442865128,"@id":"??_C@_0P@IPFDMIFL@text?5file?5busy?$AA@"}
+{"/rva":414456,"/size":0,"/vaddr":6442865400,"@id":"??_C@_0P@IPFDMIFL@text?5file?5busy?$AA@"}
 {"/rva":58252,"/size":0,"/vaddr":6442509196,"@id":"?DllMainInt@CModule@@QEAAHPEAUHINSTANCE__@@KPEAX@Z"}
 {"/rva":133280,"/size":16,"/vaddr":6442584224,"@id":"?GetColorSpace1@CDXGISwapChain@@UEAA?AW4DXGI_COLOR_SPACE_TYPE@@XZ"}
 {"/rva":40672,"/size":0,"/vaddr":6442491616,"@id":"?GetDesc2@CDXGIAdapter@@UEAAJPEAUDXGI_ADAPTER_DESC2@@@Z"}
-{"/rva":131872,"/size":16,"/vaddr":6442582816,"@id":"?GetDevice@CDXGISwapChain@@WII@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":131856,"/size":16,"/vaddr":6442582800,"@id":"?GetDevice@CDXGISwapChain@@WII@EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":83664,"/size":0,"/vaddr":6442534608,"@id":"?ValidatePresent@CDXGISwapChain@@QEAAJPEBUSPresentArgs@@IPEBUtagRECT@@IPEBUDXGI_SCROLL_RECT@@AEBUDXGI_INTERNAL_CONTENT_PROTECTION@@PEAUIDXGIResource@@AEA_N@Z"}
-{"/rva":282536,"/size":128,"/vaddr":6442733480,"@id":"?_Grow@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAA_N_K_N@Z"}
-{"/rva":221880,"/size":120,"/vaddr":6442672824,"@id":"?erase@?$list@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@V?$allocator@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@2@@std@@QEAA?AV?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@2@V?$_List_const_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@2@@Z"}
+{"/rva":283672,"/size":128,"/vaddr":6442734616,"@id":"?_Grow@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAA_N_K_N@Z"}
+{"/rva":222200,"/size":120,"/vaddr":6442673144,"@id":"?erase@?$list@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@V?$allocator@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@2@@std@@QEAA?AV?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@2@V?$_List_const_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@2@@Z"}
 {"/procedure_size":25,"/rva":4352,"/size":25,"/vaddr":6442455296,"@id":"ATL::`dynamic initializer for '_AtlComModule''"}
 {"/procedure_size":109,"/rva":30880,"/size":109,"/vaddr":6442481824,"@id":"CDXGIFactory::QIFactory"}
 {"/rva":436912,"/size":0,"/vaddr":6442887856,"@id":"_GUID_5b160d0f_ac1b_4185_8ba8_b3ae42a5a455"}

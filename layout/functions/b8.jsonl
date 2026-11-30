@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":130832,"/size":16,"@id":"?CreateSubresourceSurface@?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAJIPEAPEAUIDXGISurface2@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133024,"/size":16,"@id":"?CreateSubresourceSurface@?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAJIPEAPEAUIDXGISurface2@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":96176,"/size":48,"@id":"?GetHardwareProtection@CDXGISwapChain@@UEAAJPEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":131984,"/size":16,"@id":"?GetParent@CDXGISwapChain@@WIA@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":370439,"/size":12,"@id":"`ATL::CComObject<CDXGI2Factory>::CComObject<CDXGI2Factory>'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":292435,"/size":12,"@id":"`CMTUseCountedObject<CDXGIIndirectSwapChain>::~CMTUseCountedObject<CDXGIIndirectSwapChain>'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":275215,"/size":32,"@id":"`std::_List_buy<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo>,std::allocator<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo> > >::_Buynode<HWND__ * __ptr64 & __ptr64,CLazyModule::DCompositionInfo>'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":131968,"/size":16,"@id":"?GetParent@CDXGISwapChain@@WIA@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":370695,"/size":12,"@id":"`ATL::CComObject<CDXGI2Factory>::CComObject<CDXGI2Factory>'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":293571,"/size":12,"@id":"`CMTUseCountedObject<CDXGIIndirectSwapChain>::~CMTUseCountedObject<CDXGIIndirectSwapChain>'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":276351,"/size":32,"@id":"`std::_List_buy<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo>,std::allocator<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo> > >::_Buynode<HWND__ * __ptr64 & __ptr64,CLazyModule::DCompositionInfo>'::`1'::catch$0"}

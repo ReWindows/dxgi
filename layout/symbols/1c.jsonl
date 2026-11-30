@@ -1,13 +1,13 @@
 {"/rva":17080,"/size":0,"/vaddr":6442468024,"@id":"??4?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAB@@@VNoOp@@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@@@USAPIETWHelper@?1??CheckPresentDurationSupport@CDXGISwapChain@@UEAAJIPEAI0@Z@@@QEAA?AV0@J@Z"}
 {"/rva":206184,"/size":64,"/vaddr":6442657128,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAB@@@V?$Valid@$0IIHKAAAF@@@V?$Valid@$0IIHKAAAL@@@V?$Valid@$0IIHKAAAE@@@VNoOp@@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@@@VDXGIContractHrBase@@@@QEAAJXZ"}
-{"/rva":412224,"/size":0,"/vaddr":6442863168,"@id":"??_C@_0BC@ENOOLCNF@not?5enough?5memory?$AA@"}
+{"/rva":412496,"/size":0,"/vaddr":6442863440,"@id":"??_C@_0BC@ENOOLCNF@not?5enough?5memory?$AA@"}
 {"/rva":437744,"/size":0,"/vaddr":6442888688,"@id":"??_C@_0CA@FDPHJDKL@D3DKMTGetCachedHybridQueryValue?$AA@"}
 {"/rva":41184,"/size":0,"/vaddr":6442492128,"@id":"?GetDesc1@CDXGIAdapter@@UEAAJPEAUDXGI_ADAPTER_DESC1@@@Z"}
-{"/rva":360656,"/size":71,"/vaddr":6442811600,"@id":"?IsStereoEnabledInternal@StereoModuleData@@SA_NXZ"}
-{"/rva":130832,"/size":0,"/vaddr":6442581776,"@id":"?Map@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAJPEAUIDXGIResource@@IPEAUDXGI_MAPPED_RECT@@I@Z"}
-{"/rva":132592,"/size":16,"/vaddr":6442583536,"@id":"?Release@?$CComObject@VCDXGIAdapter@@@ATL@@WII@EAAKXZ"}
+{"/rva":360752,"/size":71,"/vaddr":6442811696,"@id":"?IsStereoEnabledInternal@StereoModuleData@@SA_NXZ"}
+{"/rva":133024,"/size":0,"/vaddr":6442583968,"@id":"?Map@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAJPEAUIDXGIResource@@IPEAUDXGI_MAPPED_RECT@@I@Z"}
+{"/rva":132576,"/size":16,"/vaddr":6442583520,"@id":"?Release@?$CComObject@VCDXGIAdapter@@@ATL@@WII@EAAKXZ"}
 {"/rva":505816,"/size":0,"/vaddr":6442956760,"@id":"__IMPORT_DESCRIPTOR_KERNELBASE"}
 {"/rva":128224,"/size":32,"/vaddr":6442579168,"@id":"__imp_load_UnhookWindowsHookEx"}
 {"/rva":130672,"/size":80,"/vaddr":6442581616,"@id":"_alloca_probe"}
 {"/procedure_size":12,"/rva":139854,"/size":12,"/vaddr":6442590798,"@id":"`CDXGISwapChain::CPrepWin32Sentinel::PrepWin32AndReturnAddRefedOutput'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":287297,"/size":12,"/vaddr":6442738241,"@id":"`std::_Med3<SAdapterDesc * __ptr64>'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":288433,"/size":12,"/vaddr":6442739377,"@id":"`std::_Med3<SAdapterDesc * __ptr64>'::`1'::dtor$0"}

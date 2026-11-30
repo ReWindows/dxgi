@@ -8,5 +8,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":120288,"/size":112,"@id":"?message@_System_error_category@std@@UEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@2@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":121252,"/size":588,"@id":"__DllMainCRTStartup"}
 {"/cfg_edges":[],"/instructions":[],"/rva":127248,"/size":32,"@id":"__imp_load_ReleaseDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":244076,"/size":19,"@id":"`CDXGIOutputDuplication::~CDXGIOutputDuplication'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":244412,"/size":19,"@id":"`CDXGIOutputDuplication::~CDXGIOutputDuplication'::`1'::dtor$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":139598,"/size":19,"@id":"`CDXGISwapChain::HybridInfo::HybridInfo'::`1'::dtor$5"}

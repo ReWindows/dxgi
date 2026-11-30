@@ -1,6 +1,6 @@
-{"/rva":228456,"/size":176,"/vaddr":6442679400,"@id":"??$StretchScanline@$0BN@$0FL@@@YAXPEAEII0II@Z"}
-{"/rva":230508,"/size":0,"/vaddr":6442681452,"@id":"??$StretchScanline@$0FI@$0BM@@@YAXPEAEII0II@Z"}
-{"/rva":231288,"/size":0,"/vaddr":6442682232,"@id":"??$StretchScanline@$0FI@$0FI@@@YAXPEAEII0II@Z"}
+{"/rva":228580,"/size":176,"/vaddr":6442679524,"@id":"??$StretchScanline@$0BN@$0FL@@@YAXPEAEII0II@Z"}
+{"/rva":230048,"/size":0,"/vaddr":6442680992,"@id":"??$StretchScanline@$0FI@$0BM@@@YAXPEAEII0II@Z"}
+{"/rva":230828,"/size":0,"/vaddr":6442681772,"@id":"??$StretchScanline@$0FI@$0FI@@@YAXPEAEII0II@Z"}
 {"/rva":96448,"/size":0,"/vaddr":6442547392,"@id":"??0?$CComPtr@UIDXGIResource@@@ATL@@QEAA@XZ"}
 {"/rva":383240,"/size":0,"/vaddr":6442834184,"@id":"??_7?$CComObject@VCDXGIAdapter@@@ATL@@6B@"}
 {"/rva":443136,"/size":0,"/vaddr":6442894080,"@id":"??_C@_0BA@EGOHLCM@ASTC_10X5_FLOAT?$AA@"}
@@ -8,10 +8,10 @@
 {"/rva":436280,"/size":0,"/vaddr":6442887224,"@id":"??_C@_0BA@JFNIOLAK@string?5too?5long?$AA@"}
 {"/rva":24416,"/size":144,"/vaddr":6442475360,"@id":"??_G?$unordered_map@USGuid@@VCPrivateData@@V?$hash@USGuid@@@std@@U?$equal_to@USGuid@@@4@V?$allocator@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@4@@std@@QEAAPEAXI@Z"}
 {"/rva":516376,"/size":0,"/vaddr":6442967320,"@id":"??_R0?AVlogic_error@std@@@8"}
-{"/rva":295092,"/size":124,"/vaddr":6442746036,"@id":"?AdjustPresentLimitSemaphore@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@AEAAXI@Z"}
-{"/rva":133024,"/size":16,"/vaddr":6442583968,"@id":"?ResizeTarget@CDXGISwapChain@@WHI@EAAJPEBUDXGI_MODE_DESC@@@Z"}
+{"/rva":296228,"/size":124,"/vaddr":6442747172,"@id":"?AdjustPresentLimitSemaphore@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@AEAAXI@Z"}
+{"/rva":133008,"/size":16,"/vaddr":6442583952,"@id":"?ResizeTarget@CDXGISwapChain@@WHI@EAAJPEBUDXGI_MODE_DESC@@@Z"}
 {"/rva":133040,"/size":32,"/vaddr":6442583984,"@id":"?SetPresentPreWaitAndPostSignal@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAXI_K0@Z"}
-{"/rva":216440,"/size":60,"/vaddr":6442667384,"@id":"?WarpBeginSystemMemoryCreation@CDXGIOutputDuplication@@AEAAXPEAVIWarpPrivateAPI@@@Z"}
+{"/rva":216552,"/size":60,"/vaddr":6442667496,"@id":"?WarpBeginSystemMemoryCreation@CDXGIOutputDuplication@@AEAAXPEAVIWarpPrivateAPI@@@Z"}
 {"/procedure_size":452,"/rva":107184,"/size":452,"/vaddr":6442558128,"@id":"CDXGIFactory::CreateSwapChainDWM"}
 {"/rva":123094,"/size":14,"/vaddr":6442574038,"@id":"__C_specific_handler"}
 {"/rva":128816,"/size":32,"/vaddr":6442579760,"@id":"__imp_load_GetClassNameA"}

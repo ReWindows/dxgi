@@ -2,10 +2,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":49860,"/size":312,"@id":"??0CDXGIBaseAdapter@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":206156,"/size":28,"@id":"??1?$unique_ptr@UIDXGIResource@@U?$unique_usecntptr_deleter@UIDXGIResource@@@@@std@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":202916,"/size":48,"@id":"?SetPreviousBackBufferInitialized@CDXGISwapChain@@IEAAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":362480,"/size":144,"@id":"?VideoMemoryBudgetCallback@@YAJU_WNF_STATE_NAME@@KPEAU_WNF_TYPE_ID@@PEAXPEBXK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":362576,"/size":144,"@id":"?VideoMemoryBudgetCallback@@YAJU_WNF_STATE_NAME@@KPEAU_WNF_TYPE_ID@@PEAXPEBXK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":119840,"/size":32,"@id":"?equivalent@error_category@std@@UEBA_NAEBVerror_code@2@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":126832,"/size":128,"@id":"__tailMerge_ext_ms_win_rtcore_gdi_rgn_l1_1_0_dll"}
-{"/cfg_edges":[],"/instructions":[],"/rva":295659,"/size":12,"@id":"`CDXGIFactory::ApplicationPresentationMode'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":256316,"/size":12,"@id":"`CDXGIOutput::FillModeDescFromDesktopWithQDC'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":296795,"/size":12,"@id":"`CDXGIFactory::ApplicationPresentationMode'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":256652,"/size":12,"@id":"`CDXGIOutput::FillModeDescFromDesktopWithQDC'::`1'::dtor$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":140384,"/size":68,"@id":"`CDXGISwapChain::SetFullscreenState'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":287724,"/size":12,"@id":"`std::_Pop_heap_0<SAdapterDesc * __ptr64,SAdapterDesc>'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":288860,"/size":12,"@id":"`std::_Pop_heap_0<SAdapterDesc * __ptr64,SAdapterDesc>'::`1'::dtor$0"}

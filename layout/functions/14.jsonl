@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":118680,"/size":40,"@id":"??0length_error@std@@QEAA@AEBV01@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":363908,"/size":234,"@id":"??1CDXGILightweightDevice@@IEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":296740,"/size":384,"@id":"?CloseAndSubmitCommandList@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@AEAAXIW4QueueType@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":314160,"/size":16,"@id":"?GetPrivateData@CDXGISwapChain@@UEAAJAEBU_GUID@@PEAIPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":363904,"/size":234,"@id":"??1CDXGILightweightDevice@@IEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":297876,"/size":384,"@id":"?CloseAndSubmitCommandList@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@AEAAXIW4QueueType@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":315008,"/size":16,"@id":"?GetPrivateData@CDXGISwapChain@@UEAAJAEBU_GUID@@PEAIPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":128532,"/size":92,"@id":"IsGetClientRectPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":124896,"/size":32,"@id":"__imp_load_IsRectEmpty"}
 {"/cfg_edges":[],"/instructions":[],"/rva":136246,"/size":37,"@id":"`CDXGIFactory::SampleAdapters'::`1'::catch$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":268005,"/size":27,"@id":"`CDXGIOutput::ModifyGammaControl'::`1'::catch$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":324581,"/size":12,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGIIndirectSwapChain>::SetPrivateDataHelper'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":268341,"/size":27,"@id":"`CDXGIOutput::ModifyGammaControl'::`1'::catch$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":324673,"/size":12,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGIIndirectSwapChain>::SetPrivateDataHelper'::`1'::dtor$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":134600,"/size":12,"@id":"`CMTUseCountedObject<CDXGISwapChain>::CMTUseCountedObject<CDXGISwapChain>'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":245747,"/size":16,"@id":"`CSourceBitsExistingDXGISurface::`scalar deleting destructor''::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":246083,"/size":16,"@id":"`CSourceBitsExistingDXGISurface::`scalar deleting destructor''::`1'::dtor$1"}

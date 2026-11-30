@@ -1,11 +1,11 @@
 {"/rva":442512,"/size":0,"/vaddr":6442893456,"@id":"??_C@_0BC@EFHICFOB@ASTC_5X4_TYPELESS?$AA@"}
-{"/rva":414360,"/size":0,"/vaddr":6442865304,"@id":"??_C@_0M@MIDIAGJP@file?5exists?$AA@"}
+{"/rva":412248,"/size":0,"/vaddr":6442863192,"@id":"??_C@_0M@MIDIAGJP@file?5exists?$AA@"}
 {"/rva":92796,"/size":64,"/vaddr":6442543740,"@id":"?DestroyPrimarySurface@CDXGISwapChain@@IEAAXXZ"}
-{"/rva":366884,"/size":308,"/vaddr":6442817828,"@id":"?InitThunks@CDXGIIndirectSwapChain@@AEAAJXZ"}
+{"/rva":367184,"/size":308,"/vaddr":6442818128,"@id":"?InitThunks@CDXGIIndirectSwapChain@@AEAAJXZ"}
 {"/rva":101268,"/size":0,"/vaddr":6442552212,"@id":"?_Reserve@?$vector@U_D3DKMT_ADAPTERINFO@@V?$allocator@U_D3DKMT_ADAPTERINFO@@@std@@@std@@IEAAX_K@Z"}
 {"/procedure_size":245,"/rva":58000,"/size":245,"/vaddr":6442508944,"@id":"CModule::QueryMaximizedWindowedFullscreen"}
 {"/rva":417208,"/size":0,"/vaddr":6442868152,"@id":"WNF_DX_MODE_CHANGE_NOTIFICATION"}
-{"/procedure_size":16,"/rva":220817,"/size":16,"/vaddr":6442671761,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIOutput5>::SetPrivateDataHelper'::`1'::dtor$7"}
-{"/procedure_size":40,"/rva":262817,"/size":40,"/vaddr":6442713761,"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::catch$0"}
-{"/procedure_size":12,"/rva":324593,"/size":12,"/vaddr":6442775537,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGIIndirectSwapChain>::SetPrivateDataHelper'::`1'::dtor$2"}
+{"/procedure_size":16,"/rva":221137,"/size":16,"/vaddr":6442672081,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIOutput5>::SetPrivateDataHelper'::`1'::dtor$7"}
+{"/procedure_size":40,"/rva":263153,"/size":40,"/vaddr":6442714097,"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::catch$0"}
+{"/procedure_size":12,"/rva":324685,"/size":12,"/vaddr":6442775629,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGIIndirectSwapChain>::SetPrivateDataHelper'::`1'::dtor$2"}
 {"/procedure_size":30,"/rva":50428,"/size":30,"/vaddr":6442501372,"@id":"std::_Uninit_move<SOutputDesc * __ptr64,SOutputDesc * __ptr64,std::allocator<SOutputDesc>,SOutputDesc>"}

@@ -1,7 +1,7 @@
 {"/rva":442384,"/size":0,"/vaddr":6442893328,"@id":"??_C@_0BC@NAHIMGAA@B10G10R10A2_UNORM?$AA@"}
 {"/rva":406496,"/size":0,"/vaddr":6442857440,"@id":"??_C@_0BN@PLKAPGAL@SetupDiDestroyDeviceInfoList?$AA@"}
 {"/rva":435064,"/size":0,"/vaddr":6442886008,"@id":"??_C@_0DB@BDLNFOML@Unexpected?5result?5from?5MsgWaitFo@"}
-{"/rva":245792,"/size":753,"/vaddr":6442696736,"@id":"?CheckOverlaySupport@CDXGIOutput@@UEAAJW4DXGI_FORMAT@@PEAUIUnknown@@PEAI@Z"}
+{"/rva":246128,"/size":753,"/vaddr":6442697072,"@id":"?CheckOverlaySupport@CDXGIOutput@@UEAAJW4DXGI_FORMAT@@PEAUIUnknown@@PEAI@Z"}
 {"/procedure_size":52,"/rva":23284,"/size":52,"/vaddr":6442474228,"@id":"ATL::CAtlBaseModule::~CAtlBaseModule"}
 {"/procedure_size":165,"/rva":28500,"/size":165,"/vaddr":6442479444,"@id":"ATL::CComObject<CDXGIFactory>::CreateInstance"}
 {"/procedure_size":183,"/rva":62972,"/size":183,"/vaddr":6442513916,"@id":"CDXGIFactory::Initialize"}

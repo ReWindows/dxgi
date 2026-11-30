@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":225768,"/size":156,"@id":"??$StretchScanline@$09$0BM@@@YAXPEAEII0II@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":235988,"/size":192,"@id":"??$_Make_heap@PEAUCDXGIEnumeratedMode@@_JU1@U?$less@VCDXGIModeDesc@@@std@@@std@@YAXPEAUCDXGIEnumeratedMode@@0U?$less@VCDXGIModeDesc@@@0@PEA_J0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":226096,"/size":156,"@id":"??$StretchScanline@$09$0BM@@@YAXPEAEII0II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":236324,"/size":192,"@id":"??$_Make_heap@PEAUCDXGIEnumeratedMode@@_JU1@U?$less@VCDXGIModeDesc@@@std@@@std@@YAXPEAUCDXGIEnumeratedMode@@0U?$less@VCDXGIModeDesc@@@0@PEA_J0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":50464,"/size":65,"@id":"??$_Uninit_move@PEAUSAdapterDesc@@PEAU1@V?$allocator@USAdapterDesc@@@std@@U1@@std@@YAPEAUSAdapterDesc@@PEAU1@00AEAU?$_Wrap_alloc@V?$allocator@USAdapterDesc@@@std@@@0@0U_Nonscalar_ptr_iterator_tag@0@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":333188,"/size":77,"@id":"?CreateFocusProxyWindow@CDXGISwapChain@@QEAAXAEBUtagRECT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":131792,"/size":16,"@id":"?GetDesc@CDXGISwapChain@@WHI@EAAJPEAUDXGI_SWAP_CHAIN_DESC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":333284,"/size":77,"@id":"?CreateFocusProxyWindow@CDXGISwapChain@@QEAAXAEBUtagRECT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":131776,"/size":16,"@id":"?GetDesc@CDXGISwapChain@@WHI@EAAJPEAUDXGI_SWAP_CHAIN_DESC@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":119460,"/size":268,"@id":"?assign@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAAEAV12@PEBD_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":123760,"/size":128,"@id":"__tailMerge_api_ms_win_security_sddl_l1_1_0_dll"}
-{"/cfg_edges":[],"/instructions":[],"/rva":348159,"/size":12,"@id":"`CDXGISwapChain::ReleaseUseBuffer'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":348255,"/size":12,"@id":"`CDXGISwapChain::ReleaseUseBuffer'::`1'::dtor$1"}

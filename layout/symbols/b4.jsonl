@@ -1,12 +1,12 @@
-{"/rva":225104,"/size":0,"/vaddr":6442676048,"@id":"??$Sample@$0BM@@@YAXPEAEPEAM@Z"}
-{"/rva":414480,"/size":0,"/vaddr":6442865424,"@id":"??_C@_0BB@FCMFBGOM@invalid?5argument?$AA@"}
+{"/rva":225424,"/size":0,"/vaddr":6442676368,"@id":"??$Sample@$0BM@@@YAXPEAEPEAM@Z"}
+{"/rva":412368,"/size":0,"/vaddr":6442863312,"@id":"??_C@_0BB@FCMFBGOM@invalid?5argument?$AA@"}
 {"/rva":411360,"/size":0,"/vaddr":6442862304,"@id":"??_C@_0BO@KHIJPDMA@DisableProcessWindowsGhosting?$AA@"}
 {"/rva":438392,"/size":0,"/vaddr":6442889336,"@id":"??_C@_0O@DDGAJDPF@?4?4?4_STRETCHED?$AA@"}
-{"/rva":268240,"/size":0,"/vaddr":6442719184,"@id":"?QueryInterface@?$CDXGIIUnknownNotifier@VCDXGISwapChain@@VCDXGIFactory@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":322160,"/size":0,"/vaddr":6442773104,"@id":"?QueryInterface@?$CDXGIIUnknownNotifier@VCDXGISwapChain@@VCDXGIFactory@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":22016,"/size":116,"/vaddr":6442472960,"@id":"?Release@?$CDXGIIUnknownNotifier@VCDXGISwapChain@@VCDXGIFactory@@@@UEAAKXZ"}
-{"/rva":220204,"/size":589,"/vaddr":6442671148,"@id":"?SetPrivateDataHelper@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput5@@@@IEAAJAEBU_GUID@@IPEBXI@Z"}
+{"/rva":220524,"/size":589,"/vaddr":6442671468,"@id":"?SetPrivateDataHelper@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput5@@@@IEAAJAEBU_GUID@@IPEBXI@Z"}
 {"/rva":21320,"/size":0,"/vaddr":6442472264,"@id":"?allocate@?$_Wrap_alloc@U?$_Wrap_alloc@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@std@@@std@@@std@@@std@@QEAAPEAV?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@2@_K@Z"}
 {"/procedure_size":165,"/rva":9032,"/size":165,"/vaddr":6442459976,"@id":"CDXGIEnumeratedMode::CDXGIEnumeratedMode"}
 {"/procedure_size":115,"/rva":8068,"/size":115,"/vaddr":6442459012,"@id":"CDXGISwapChain::IsValidSwapChainColorSpace"}
-{"/rva":434304,"/size":0,"/vaddr":6442885248,"@id":"EventResizeBuffersStop"}
+{"/rva":434320,"/size":0,"/vaddr":6442885264,"@id":"EventResizeBuffersStop"}
 {"/procedure_size":37,"/rva":134533,"/size":37,"/vaddr":6442585477,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGISwapChain4>::SetPrivateDataHelper'::`1'::catch$1"}

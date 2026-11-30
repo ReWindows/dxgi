@@ -3,18 +3,18 @@
 {"/rva":440184,"/size":0,"/vaddr":6442891128,"@id":"??_C@_0BD@KNGKKEJM@R32G32B32A32_FLOAT?$AA@"}
 {"/rva":406976,"/size":0,"/vaddr":6442857920,"@id":"??_C@_0CK@NLBGMFII@D3DKMTGetResourcePresentPrivateD@"}
 {"/rva":443056,"/size":0,"/vaddr":6442894000,"@id":"??_C@_0P@HMCPDIAP@ASTC_8X8_FLOAT?$AA@"}
-{"/rva":131328,"/size":16,"/vaddr":6442582272,"@id":"?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WMI@EAAKXZ"}
+{"/rva":131280,"/size":16,"/vaddr":6442582224,"@id":"?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WMI@EAAKXZ"}
 {"/rva":364972,"/size":217,"/vaddr":6442815916,"@id":"?CreateForAdapter@CDXGILightweightDevice@@SAXPEAUIDXGIAdapter@@PEAPEAUIDXGILightweightDevice@@@Z"}
-{"/rva":132064,"/size":16,"/vaddr":6442583008,"@id":"?GetPrivateData@CDXGISwapChain@@WII@EAAJAEBU_GUID@@PEAIPEAX@Z"}
-{"/rva":130832,"/size":0,"/vaddr":6442581776,"@id":"?GetUsage@?$CDXGIResourceImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput5@@@@UEAAJPEAI@Z"}
-{"/rva":132128,"/size":16,"/vaddr":6442583072,"@id":"?Present@CDXGISwapChain@@WHI@EAAJII@Z"}
-{"/rva":367872,"/size":112,"/vaddr":6442818816,"@id":"?Release@?$CComObject@VCDXGILightweightDevice@@@ATL@@UEAAKXZ"}
+{"/rva":132048,"/size":16,"/vaddr":6442582992,"@id":"?GetPrivateData@CDXGISwapChain@@WII@EAAJAEBU_GUID@@PEAIPEAX@Z"}
+{"/rva":133024,"/size":0,"/vaddr":6442583968,"@id":"?GetUsage@?$CDXGIResourceImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput5@@@@UEAAJPEAI@Z"}
+{"/rva":132112,"/size":16,"/vaddr":6442583056,"@id":"?Present@CDXGISwapChain@@WHI@EAAJII@Z"}
+{"/rva":368176,"/size":112,"/vaddr":6442819120,"@id":"?Release@?$CComObject@VCDXGILightweightDevice@@@ATL@@UEAAKXZ"}
 {"/rva":21380,"/size":100,"/vaddr":6442472324,"@id":"?_Buynode0@?$_List_alloc@$0A@U?$_List_base_types@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@V?$allocator@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@@2@@std@@@std@@QEAAPEAU?$_List_node@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@PEAX@2@PEAU32@0@Z"}
-{"/rva":216848,"/size":112,"/vaddr":6442667792,"@id":"?_Reserve@?$vector@EV?$allocator@E@std@@@std@@IEAAX_K@Z"}
-{"/rva":222184,"/size":176,"/vaddr":6442673128,"@id":"?push_back@?$vector@UCallbackRecord@CDestructionNotifier@@V?$allocator@UCallbackRecord@CDestructionNotifier@@@std@@@std@@QEAAX$$QEAUCallbackRecord@CDestructionNotifier@@@Z"}
-{"/rva":360064,"/size":256,"/vaddr":6442811008,"@id":"DXGIInitializeDevMode"}
+{"/rva":216960,"/size":112,"/vaddr":6442667904,"@id":"?_Reserve@?$vector@EV?$allocator@E@std@@@std@@IEAAX_K@Z"}
+{"/rva":222504,"/size":176,"/vaddr":6442673448,"@id":"?push_back@?$vector@UCallbackRecord@CDestructionNotifier@@V?$allocator@UCallbackRecord@CDestructionNotifier@@@std@@@std@@QEAAX$$QEAUCallbackRecord@CDestructionNotifier@@@Z"}
+{"/rva":360160,"/size":256,"/vaddr":6442811104,"@id":"DXGIInitializeDevMode"}
 {"/rva":415424,"/size":0,"/vaddr":6442866368,"@id":"__sz_ext_ms_win_rtcore_gdi_object_l1_1_0_dll"}
 {"/procedure_size":12,"/rva":135524,"/size":12,"/vaddr":6442586468,"@id":"`CDXGIBaseAdapter::CDXGIBaseAdapter'::`1'::dtor$0"}
-{"/procedure_size":87,"/rva":259245,"/size":87,"/vaddr":6442710189,"@id":"`CDXGIOutput::FindClosestMatchingModeImpl'::`1'::catch$0"}
-{"/procedure_size":12,"/rva":290264,"/size":12,"/vaddr":6442741208,"@id":"`CDelegatingUseCountedObject<CD3D12ResourceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList> >::CDelegatingUseCountedObject<CD3D12ResourceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList> >'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":243513,"/size":12,"/vaddr":6442694457,"@id":"`CSourceBitsDIBSection::CSourceBitsDIBSection'::`1'::dtor$0"}
+{"/procedure_size":87,"/rva":259581,"/size":87,"/vaddr":6442710525,"@id":"`CDXGIOutput::FindClosestMatchingModeImpl'::`1'::catch$0"}
+{"/procedure_size":12,"/rva":291400,"/size":12,"/vaddr":6442742344,"@id":"`CDelegatingUseCountedObject<CD3D12ResourceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList> >::CDelegatingUseCountedObject<CD3D12ResourceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList> >'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":243849,"/size":12,"/vaddr":6442694793,"@id":"`CSourceBitsDIBSection::CSourceBitsDIBSection'::`1'::dtor$0"}

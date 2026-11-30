@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":233164,"/size":272,"@id":"??$StretchScanline@$0FH@$0FG@@@YAXPEAEII0II@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":233792,"/size":176,"@id":"??$WritePixel@$09@@YAXPEAEPEBM@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":363076,"/size":384,"@id":"??0GDI_THUNKS@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":233220,"/size":272,"@id":"??$StretchScanline@$0FH@$0FG@@@YAXPEAEII0II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":234128,"/size":176,"@id":"??$WritePixel@$09@@YAXPEAEPEBM@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":363172,"/size":384,"@id":"??0GDI_THUNKS@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":98496,"/size":36,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAHAAFH@@@V?$Valid@$0IAAHAAAO@@@V?$Valid@$0IIHKAAAC@@@V?$Valid@$0IIHKAACC@@@VNoOp@@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@@@USAPIETWHelper@?1??EnumOutputs2@CDXGIAdapter@@UEAAJIIPEAPEAUIDXGIOutput@@@Z@@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":259792,"/size":160,"@id":"?GetDisplayModeList@CDXGIOutput@@UEAAJW4DXGI_FORMAT@@IPEAIPEAUDXGI_MODE_DESC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":260128,"/size":160,"@id":"?GetDisplayModeList@CDXGIOutput@@UEAAJW4DXGI_FORMAT@@IPEAIPEAUDXGI_MODE_DESC@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":203804,"/size":48,"@id":"?IsDWMPlane@CDXGISwapChain@@AEBA_NI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":103392,"/size":88,"@id":"?_Buyheadnode@?$_Tree_alloc@$0A@U?$_Tree_base_types@U?$pair@$$CBU_LUID@@_N@std@@V?$allocator@U?$pair@$$CBU_LUID@@_N@std@@@2@@std@@@std@@QEAAPEAU?$_Tree_node@U?$pair@$$CBU_LUID@@_N@std@@PEAX@2@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":37284,"/size":100,"@id":"?_Buynode0@?$_List_alloc@$0A@U?$_List_base_types@UNotificationRecord@NotificationRegistry@@V?$allocator@UNotificationRecord@NotificationRegistry@@@std@@@std@@@std@@QEAAPEAU?$_List_node@UNotificationRecord@NotificationRegistry@@PEAX@2@PEAU32@0@Z"}

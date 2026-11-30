@@ -1,13 +1,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":25520,"/size":100,"@id":"??$_Buynode@U?$pair@U_GUID@@VCPrivateData@@@std@@@?$_List_buy@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@V?$allocator@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@2@@std@@QEAAPEAU?$_List_node@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@PEAX@1@PEAU21@0$$QEAU?$pair@U_GUID@@VCPrivateData@@@1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":50536,"/size":247,"@id":"??$_Insertion_sort1@PEAUSAdapterDesc@@U1@@std@@YAXPEAUSAdapterDesc@@00@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":101760,"/size":56,"@id":"??$_Uninit_def_fill_n@PEAU_D3DKMT_ADAPTERINFO@@_KV?$allocator@U_D3DKMT_ADAPTERINFO@@@std@@U1@@std@@YAXPEAU_D3DKMT_ADAPTERINFO@@_KAEAU?$_Wrap_alloc@V?$allocator@U_D3DKMT_ADAPTERINFO@@@std@@@0@0U_Nonscalar_ptr_iterator_tag@0@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":243820,"/size":244,"@id":"??1CDXGIOutputDuplication@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":244156,"/size":244,"@id":"??1CDXGIOutputDuplication@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":69084,"/size":87,"@id":"?ChildDeviceInternal@CDXGISwapChain@@QEAAPEAUIUnknown@@PEAVCDXGIOutput@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":372980,"/size":148,"@id":"?Enable@CDXGI2Display@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":132992,"/size":16,"@id":"?Release@?$CUseCountedObject@V?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@WBA@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":373236,"/size":148,"@id":"?Enable@CDXGI2Display@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132976,"/size":16,"@id":"?Release@?$CUseCountedObject@V?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@WBA@EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":142608,"/size":5,"@id":"ATL::`dynamic atexit destructor for '_AtlComModule''"}
 {"/cfg_edges":[],"/instructions":[],"/rva":124608,"/size":32,"@id":"__imp_load_DCompositionCreateSurfaceHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":126192,"/size":32,"@id":"__imp_load_GetDeviceCaps"}
 {"/cfg_edges":[],"/instructions":[],"/rva":134987,"/size":12,"@id":"`ATL::CComObject<CDXGIAdapter>::~CComObject<CDXGIAdapter>'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":298631,"/size":27,"@id":"`CDXGIFactory::CreateIndirectSwapChainImpl'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":317128,"/size":12,"@id":"`CDXGIFactory::OnAltEnter'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":299767,"/size":27,"@id":"`CDXGIFactory::CreateIndirectSwapChainImpl'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":317976,"/size":12,"@id":"`CDXGIFactory::OnAltEnter'::`1'::dtor$0"}

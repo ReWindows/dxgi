@@ -2,9 +2,9 @@
 {"/rva":406696,"/size":0,"/vaddr":6442857640,"@id":"??_C@_0BA@HDCMPNLF@EnumWARPOutputs?$AA@"}
 {"/rva":407464,"/size":0,"/vaddr":6442858408,"@id":"??_C@_0CE@BFFMGIAO@D3DKMTQueryResourceInfoFromNtHan@"}
 {"/rva":28500,"/size":0,"/vaddr":6442479444,"@id":"?CreateInstance@?$CComObject@VCDXGIFactory@@@ATL@@SAJPEAPEAV12@@Z"}
-{"/rva":305504,"/size":68,"/vaddr":6442756448,"@id":"?CreateTrackedFence@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAJ_KPEBU_SECURITY_ATTRIBUTES@@KIPEAPEAUDXGI_INTERNAL_TRACKED_FENCE@@PEAPEAX@Z"}
-{"/rva":256544,"/size":128,"/vaddr":6442707488,"@id":"?FindClosestMatchingMode1@CDXGIOutput@@UEAAJPEBUDXGI_MODE_DESC1@@PEAU2@PEAUIUnknown@@@Z"}
-{"/rva":343312,"/size":288,"/vaddr":6442794256,"@id":"?GetSourceSize@CDXGISwapChain@@UEAAJPEAI0@Z"}
+{"/rva":306640,"/size":68,"/vaddr":6442757584,"@id":"?CreateTrackedFence@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAJ_KPEBU_SECURITY_ATTRIBUTES@@KIPEAPEAUDXGI_INTERNAL_TRACKED_FENCE@@PEAPEAX@Z"}
+{"/rva":256880,"/size":128,"/vaddr":6442707824,"@id":"?FindClosestMatchingMode1@CDXGIOutput@@UEAAJPEBUDXGI_MODE_DESC1@@PEAU2@PEAUIUnknown@@@Z"}
+{"/rva":343408,"/size":288,"/vaddr":6442794352,"@id":"?GetSourceSize@CDXGISwapChain@@UEAAJPEAI0@Z"}
 {"/rva":133184,"/size":16,"/vaddr":6442584128,"@id":"?SetPrivateDataInterface@CDXGISwapChain@@WII@EAAJAEBU_GUID@@PEBUIUnknown@@@Z"}
 {"/rva":6636,"/size":64,"/vaddr":6442457580,"@id":"?lower_bound@?$_Tree@V?$_Tmap_traits@U_LUID@@_NU?$less@U_LUID@@@std@@V?$allocator@U?$pair@$$CBU_LUID@@_N@std@@@3@$0A@@std@@@std@@QEAA?AV?$_Tree_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBU_LUID@@_N@std@@@std@@@std@@@2@AEBU_LUID@@@Z"}
 {"/procedure_size":375,"/rva":84600,"/size":375,"/vaddr":6442535544,"@id":"CDXGISwapChain::~CDXGISwapChain"}
@@ -13,5 +13,5 @@
 {"/procedure_size":12,"/rva":141369,"/size":12,"/vaddr":6442592313,"@id":"`CDXGISwapChain::PresentMultiplaneOverlayInternal'::`1'::dtor$0"}
 {"/procedure_size":12,"/rva":141215,"/size":12,"/vaddr":6442592159,"@id":"`GameConfigStore::GameConfigStore'::`1'::dtor$0"}
 {"/procedure_size":23,"/rva":133935,"/size":23,"/vaddr":6442584879,"@id":"`std::vector<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo> > > >,std::_Wrap_alloc<std::allocator<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo> > > > > > >::_Insert_n'::`1'::catch$1"}
-{"/procedure_size":12,"/rva":294541,"/size":12,"/vaddr":6442745485,"@id":"`unique_usecntptr_deleter<IDXGIResource>::operator()'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":295677,"/size":12,"/vaddr":6442746621,"@id":"`unique_usecntptr_deleter<IDXGIResource>::operator()'::`1'::dtor$0"}
 {"/rva":548888,"/size":0,"/vaddr":6442999832,"@id":"api-ms-win-rtcore-ntuser-synch-l1-1-0_NULL_THUNK_DATA_DLA"}

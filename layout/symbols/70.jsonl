@@ -5,9 +5,9 @@
 {"/rva":408584,"/size":0,"/vaddr":6442859528,"@id":"??_C@_0BK@PBPHFHJC@D3DKMTReclaimAllocations2?$AA@"}
 {"/rva":410016,"/size":0,"/vaddr":6442860960,"@id":"??_C@_0BP@IFGNNDCL@GetRealPtrPtrCreateDXGIFactory?$AA@"}
 {"/rva":409528,"/size":0,"/vaddr":6442860472,"@id":"??_C@_0M@ELMKLKEM@D3DKMTLock2?$AA@"}
-{"/rva":304480,"/size":1024,"/vaddr":6442755424,"@id":"?CreateSwapChain_SDK_MSG@@YAXPEAVCDXGIFactory@@W4DXGI_Message_Id@@PEBUDXGI_SWAP_CHAIN_DESC_INTERNAL@@@Z"}
-{"/rva":257168,"/size":133,"/vaddr":6442708112,"@id":"?FindClosestMatchingModeFromDesktop@CDXGIOutput@@UEAAJPEBUDXGI_MODE_DESC1@@PEAU2@PEAUIUnknown@@@Z"}
-{"/rva":313632,"/size":256,"/vaddr":6442764576,"@id":"?GetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGIOutputDuplication@@@@UEAAJAEBU_GUID@@PEAIPEAX@Z"}
+{"/rva":305616,"/size":1024,"/vaddr":6442756560,"@id":"?CreateSwapChain_SDK_MSG@@YAXPEAVCDXGIFactory@@W4DXGI_Message_Id@@PEBUDXGI_SWAP_CHAIN_DESC_INTERNAL@@@Z"}
+{"/rva":257504,"/size":133,"/vaddr":6442708448,"@id":"?FindClosestMatchingModeFromDesktop@CDXGIOutput@@UEAAJPEBUDXGI_MODE_DESC1@@PEAU2@PEAUIUnknown@@@Z"}
+{"/rva":366928,"/size":256,"/vaddr":6442817872,"@id":"?GetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGIOutputDuplication@@@@UEAAJAEBU_GUID@@PEAIPEAX@Z"}
 {"/rva":91712,"/size":0,"/vaddr":6442542656,"@id":"?InitDirectFlip@CDXGISwapChain@@IEAAXXZ"}
 {"/rva":6700,"/size":100,"/vaddr":6442457644,"@id":"?_Buynode0@?$_Tree_buy@U?$pair@$$CBU_LUID@@_N@std@@V?$allocator@U?$pair@$$CBU_LUID@@_N@std@@@2@@std@@QEAAPEAU?$_Tree_node@U?$pair@$$CBU_LUID@@_N@std@@PEAX@2@XZ"}
 {"/rva":133232,"/size":16,"/vaddr":6442584176,"@id":"?_GetEntries@?$CDXGIUseCountedDeviceSubObjectImpl@UIDXGIIndirectSwapChain@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ"}
@@ -16,5 +16,5 @@
 {"/procedure_size":171,"/rva":17176,"/size":171,"/vaddr":6442468120,"@id":"CDXGIFactory::ValidateSwapChainSource"}
 {"/rva":549000,"/size":0,"/vaddr":6442999944,"@id":"__imp_DeleteDC"}
 {"/rva":401928,"/size":0,"/vaddr":6442852872,"@id":"__imp_UnhandledExceptionFilter"}
-{"/procedure_size":96,"/rva":259332,"/size":96,"/vaddr":6442710276,"@id":"`CDXGIOutput::FindClosestMatchingModeImpl'::`1'::catch$1"}
+{"/procedure_size":96,"/rva":259668,"/size":96,"/vaddr":6442710612,"@id":"`CDXGIOutput::FindClosestMatchingModeImpl'::`1'::catch$1"}
 {"/procedure_size":35,"/rva":135953,"/size":35,"/vaddr":6442586897,"@id":"`std::vector<SOutputDesc,std::allocator<SOutputDesc> >::_Insert_n'::`1'::catch$0"}

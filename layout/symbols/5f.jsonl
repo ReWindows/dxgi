@@ -1,4 +1,4 @@
-{"/rva":227576,"/size":176,"/vaddr":6442678520,"@id":"??$StretchScanline@$0BI@$0FL@@@YAXPEAEII0II@Z"}
+{"/rva":227904,"/size":176,"/vaddr":6442678848,"@id":"??$StretchScanline@$0BI@$0FL@@@YAXPEAEII0II@Z"}
 {"/rva":206016,"/size":0,"/vaddr":6442656960,"@id":"??1?$CComPtr@UIDXGISurface1@@@ATL@@QEAA@XZ"}
 {"/rva":206320,"/size":0,"/vaddr":6442657264,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAB@@@VNoOp@@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@@@USAPIETWHelper@?1??GetMaximumFrameLatency@CDXGISwapChain@@UEAAJPEAI@Z@@@QEAAJXZ"}
 {"/rva":444136,"/size":0,"/vaddr":6442895080,"@id":"??_C@_04EBKMHHBE@Size?$AA@"}
@@ -8,12 +8,12 @@
 {"/rva":119808,"/size":32,"/vaddr":6442570752,"@id":"?default_error_condition@error_category@std@@UEBA?AVerror_condition@2@H@Z"}
 {"/procedure_size":27,"/rva":114656,"/size":27,"/vaddr":6442565600,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,DXGIContractHrBase>::operator long"}
 {"/procedure_size":27,"/rva":113740,"/size":27,"/vaddr":6442564684,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,Valid<2289696772>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,DXGIContractHrBase>::operator long"}
-{"/rva":432848,"/size":0,"/vaddr":6442883792,"@id":"IID_IDXGIOutput"}
+{"/rva":432864,"/size":0,"/vaddr":6442883808,"@id":"IID_IDXGIOutput"}
 {"/rva":435360,"/size":0,"/vaddr":6442886304,"@id":"_GUID_80a07424_ab52_42eb_833c_0c42fd282d98"}
 {"/rva":505636,"/size":0,"/vaddr":6442956580,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-quirks-l1-1-0"}
 {"/rva":549320,"/size":0,"/vaddr":6443000264,"@id":"__imp_SetForegroundWindow"}
 {"/rva":128416,"/size":32,"/vaddr":6442579360,"@id":"__imp_load_CallNextHookEx"}
 {"/rva":126384,"/size":128,"/vaddr":6442577328,"@id":"__tailMerge_ext_ms_win_gdi_draw_l1_1_1_dll"}
-{"/procedure_size":12,"/rva":308223,"/size":12,"/vaddr":6442759167,"@id":"`CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList>::EnsureChildDevice'::`1'::dtor$3"}
+{"/procedure_size":12,"/rva":309359,"/size":12,"/vaddr":6442760303,"@id":"`CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList>::EnsureChildDevice'::`1'::dtor$3"}
 {"/procedure_size":67,"/rva":137481,"/size":67,"/vaddr":6442588425,"@id":"`CDXGIFactory::CreateSwapChainImpl'::`1'::catch$1"}
 {"/rva":501952,"/size":0,"/vaddr":6442952896,"@id":"ext-ms-win-rtcore-ntuser-sysparams-l1-1-0_NULL_THUNK_DATA_DLN"}

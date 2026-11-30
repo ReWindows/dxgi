@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":286464,"/size":16,"@id":"??$MakeScopeExit@V<lambda_078b72dd94abf7d63532289aa0d2321f>@@@@YA?AU?$ScopeExit@V<lambda_078b72dd94abf7d63532289aa0d2321f>@@@@$$QEAV<lambda_078b72dd94abf7d63532289aa0d2321f>@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":328588,"/size":111,"@id":"??1?$AutoHDC@V?$CComPtr@UIDXGISurface1@@@ATL@@@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":292216,"/size":88,"@id":"??1?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":287600,"/size":16,"@id":"??$MakeScopeExit@V<lambda_078b72dd94abf7d63532289aa0d2321f>@@@@YA?AU?$ScopeExit@V<lambda_078b72dd94abf7d63532289aa0d2321f>@@@@$$QEAV<lambda_078b72dd94abf7d63532289aa0d2321f>@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":328684,"/size":111,"@id":"??1?$AutoHDC@V?$CComPtr@UIDXGISurface1@@@ATL@@@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":293352,"/size":88,"@id":"??1?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":6052,"/size":44,"@id":"??1AutoSecurityDescriptor@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":368416,"/size":16,"@id":"?SetGlobalMetaData@CDXGIIndirectSwapChain@@UEAAJIPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":357520,"/size":468,"@id":"Template_ppqqqqqqqqqqqqqqqqq"}
+{"/cfg_edges":[],"/instructions":[],"/rva":368720,"/size":16,"@id":"?SetGlobalMetaData@CDXGIIndirectSwapChain@@UEAAJIPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":357616,"/size":468,"@id":"Template_ppqqqqqqqqqqqqqqqqq"}
 {"/cfg_edges":[],"/instructions":[],"/rva":135083,"/size":12,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIAdapter3>::SetPrivateDataHelper'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":246545,"/size":12,"@id":"`CDXGIOutput::CheckOverlaySupport'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":321245,"/size":12,"@id":"`QueryHybridDiscreteList'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":246881,"/size":12,"@id":"`CDXGIOutput::CheckOverlaySupport'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":322093,"/size":12,"@id":"`QueryHybridDiscreteList'::`1'::dtor$0"}

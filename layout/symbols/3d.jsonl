@@ -3,13 +3,13 @@
 {"/rva":411968,"/size":0,"/vaddr":6442862912,"@id":"??_C@_0CB@DNCHCCOL@Occluder?5wnd?5?$CI?8Code?8?5is?5HWND?$CJ?3?$CFs@"}
 {"/rva":442456,"/size":0,"/vaddr":6442893400,"@id":"??_C@_0P@ELFOFKKK@ASTC_4X4_UNORM?$AA@"}
 {"/rva":416288,"/size":0,"/vaddr":6442867232,"@id":"??_C@_1EK@MHBPMABG@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAo?$AAn?$AAe?$AAc?$AAo?$AAr?$AAe?$AA?9?$AAs?$AAh?$AAe?$AAl?$AAl?$AAc?$AAh?$AAr?$AAo?$AAm?$AAe?$AAa?$AAp?$AAi?$AA?9?$AAl?$AA1@"}
-{"/rva":341584,"/size":80,"/vaddr":6442792528,"@id":"?GetHwnd@CDXGISwapChain@@UEAAJPEAPEAUHWND__@@@Z"}
-{"/rva":369096,"/size":312,"/vaddr":6442820040,"@id":"?LogCreateSwapChainEvent@CDXGITelemetryHelper@@QEAAXV?$CComPtr@VCDXGIAdapter@@@ATL@@PEAUIUnknown@@PEBUDXGI_SWAP_CHAIN_DESC@@PEAPEAUIDXGISwapChain@@J@Z"}
+{"/rva":341680,"/size":80,"/vaddr":6442792624,"@id":"?GetHwnd@CDXGISwapChain@@UEAAJPEAPEAUHWND__@@@Z"}
+{"/rva":369352,"/size":312,"/vaddr":6442820296,"@id":"?LogCreateSwapChainEvent@CDXGITelemetryHelper@@QEAAXV?$CComPtr@VCDXGIAdapter@@@ATL@@PEAUIUnknown@@PEBUDXGI_SWAP_CHAIN_DESC@@PEAPEAUIDXGISwapChain@@J@Z"}
 {"/rva":32376,"/size":0,"/vaddr":6442483320,"@id":"?SetDisplaySurfaceInternal@CDXGIOutput@@QEAAJPEAUIDXGIResource@@@Z"}
-{"/rva":283408,"/size":184,"/vaddr":6442734352,"@id":"?append@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAAEAV12@_KD@Z"}
+{"/rva":284544,"/size":184,"/vaddr":6442735488,"@id":"?append@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAAEAV12@_KD@Z"}
 {"/rva":19224,"/size":0,"/vaddr":6442470168,"@id":"?clear@?$list@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@V?$allocator@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@@2@@std@@QEAAXXZ"}
 {"/rva":527400,"/size":0,"/vaddr":6442978344,"@id":"?g_ShimmedAppCompatStringBufferLength@@3_KA"}
 {"/rva":505696,"/size":0,"/vaddr":6442956640,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-profile-l1-1-0"}
 {"/rva":549328,"/size":0,"/vaddr":6443000272,"@id":"__imp_GetAncestor"}
 {"/rva":549360,"/size":0,"/vaddr":6443000304,"@id":"__imp_SetWindowPos"}
-{"/procedure_size":12,"/rva":263762,"/size":12,"/vaddr":6442714706,"@id":"`CDXGIOutput::GetDisplaySurfaceDataForDIB'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":264098,"/size":12,"/vaddr":6442715042,"@id":"`CDXGIOutput::GetDisplaySurfaceDataForDIB'::`1'::dtor$0"}

@@ -1,9 +1,9 @@
 {"/rva":382312,"/size":0,"/vaddr":6442833256,"@id":"??_7?$CComObject@VCDXGIFactory@@@ATL@@6BIDXGIDebugProducer@@@"}
-{"/rva":131552,"/size":16,"/vaddr":6442582496,"@id":"?AddRef@?$CMTUseCountedObject@VCDXGISwapChain@@@@WKA@EAAKXZ"}
-{"/rva":211156,"/size":396,"/vaddr":6442662100,"@id":"?FinalRelease@CDXGIOutputDuplication@@QEAAXXZ"}
+{"/rva":131504,"/size":16,"/vaddr":6442582448,"@id":"?AddRef@?$CMTUseCountedObject@VCDXGISwapChain@@@@WKA@EAAKXZ"}
+{"/rva":211268,"/size":396,"/vaddr":6442662212,"@id":"?FinalRelease@CDXGIOutputDuplication@@QEAAXXZ"}
 {"/rva":36144,"/size":0,"/vaddr":6442487088,"@id":"?IsIndependentFlipSupported@CDXGIOutput@@UEAAHXZ"}
 {"/rva":102192,"/size":152,"/vaddr":6442553136,"@id":"?MonitorEnumProc@CDXGIOutputBase@@KAHPEAUHMONITOR__@@PEAUHDC__@@PEAUtagRECT@@_J@Z"}
-{"/rva":282664,"/size":88,"/vaddr":6442733608,"@id":"?_Hashval@?$_Hash@V?$_Umap_traits@PEAUHWND__@@UDCompositionInfo@CLazyModule@@V?$_Uhash_compare@PEAUHWND__@@U?$hash@PEAUHWND__@@@std@@U?$equal_to@PEAUHWND__@@@3@@std@@V?$allocator@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@@5@$0A@@std@@@std@@IEBA_KAEBQEAUHWND__@@@Z"}
+{"/rva":283800,"/size":88,"/vaddr":6442734744,"@id":"?_Hashval@?$_Hash@V?$_Umap_traits@PEAUHWND__@@UDCompositionInfo@CLazyModule@@V?$_Uhash_compare@PEAUHWND__@@U?$hash@PEAUHWND__@@@std@@U?$equal_to@PEAUHWND__@@@3@@std@@V?$allocator@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@@5@$0A@@std@@@std@@IEBA_KAEBQEAUHWND__@@@Z"}
 {"/rva":120208,"/size":80,"/vaddr":6442571152,"@id":"?message@_Iostream_error_category@std@@UEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@2@H@Z"}
 {"/procedure_size":961,"/rva":32376,"/size":961,"/vaddr":6442483320,"@id":"CDXGIOutput::SetDisplaySurfaceInternal"}
 {"/procedure_size":178,"/rva":99728,"/size":178,"/vaddr":6442550672,"@id":"CompatString"}

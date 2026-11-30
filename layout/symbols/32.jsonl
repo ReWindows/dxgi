@@ -1,13 +1,13 @@
 {"/rva":206516,"/size":60,"/vaddr":6442657460,"@id":"??1?$CComPtr@VCDXGIAdapter@@@ATL@@QEAA@XZ"}
-{"/rva":370844,"/size":36,"/vaddr":6442821788,"@id":"??1CDXGI2Factory@@QEAA@XZ"}
+{"/rva":371100,"/size":36,"/vaddr":6442822044,"@id":"??1CDXGI2Factory@@QEAA@XZ"}
 {"/rva":409024,"/size":0,"/vaddr":6442859968,"@id":"??_C@_0BI@CEGKHHPC@D3DKMTQueryResourceInfo?$AA@"}
-{"/rva":412912,"/size":0,"/vaddr":6442863856,"@id":"??_C@_0N@IMHKKLEM@not_a_socket?$AA@"}
-{"/rva":130800,"/size":0,"/vaddr":6442581744,"@id":"?AddRef@?$CComObject@VCDXGIAdapter@@@ATL@@WII@EAAKXZ"}
-{"/rva":259696,"/size":96,"/vaddr":6442710640,"@id":"?GetDisplayModeList1@CDXGIOutput@@UEAAJW4DXGI_FORMAT@@IPEAIPEAUDXGI_MODE_DESC1@@@Z"}
-{"/rva":433360,"/size":0,"/vaddr":6442884304,"@id":"IDXGIOutput_GetDisplayModeList_Start"}
+{"/rva":413184,"/size":0,"/vaddr":6442864128,"@id":"??_C@_0N@IMHKKLEM@not_a_socket?$AA@"}
+{"/rva":130784,"/size":0,"/vaddr":6442581728,"@id":"?AddRef@?$CComObject@VCDXGIAdapter@@@ATL@@WII@EAAKXZ"}
+{"/rva":260032,"/size":96,"/vaddr":6442710976,"@id":"?GetDisplayModeList1@CDXGIOutput@@UEAAJW4DXGI_FORMAT@@IPEAIPEAUDXGI_MODE_DESC1@@@Z"}
+{"/rva":433376,"/size":0,"/vaddr":6442884320,"@id":"IDXGIOutput_GetDisplayModeList_Start"}
 {"/rva":505556,"/size":0,"/vaddr":6442956500,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-version-l1-1-0"}
 {"/rva":549736,"/size":0,"/vaddr":6443000680,"@id":"__imp_ChangeDisplaySettingsExW"}
 {"/rva":128384,"/size":32,"/vaddr":6442579328,"@id":"__imp_load_GetWindowDisplayAffinity"}
 {"/procedure_size":12,"/rva":136527,"/size":12,"/vaddr":6442587471,"@id":"`CDXGIFactory::CreateSoftwareAdapter'::`1'::dtor$1"}
-{"/procedure_size":16,"/rva":245763,"/size":16,"/vaddr":6442696707,"@id":"`CSourceBitsExistingDXGISurface::`scalar deleting destructor''::`1'::dtor$2"}
-{"/procedure_size":12,"/rva":287309,"/size":12,"/vaddr":6442738253,"@id":"`std::_Med3<SAdapterDesc * __ptr64>'::`1'::dtor$1"}
+{"/procedure_size":16,"/rva":246099,"/size":16,"/vaddr":6442697043,"@id":"`CSourceBitsExistingDXGISurface::`scalar deleting destructor''::`1'::dtor$2"}
+{"/procedure_size":12,"/rva":288445,"/size":12,"/vaddr":6442739389,"@id":"`std::_Med3<SAdapterDesc * __ptr64>'::`1'::dtor$1"}

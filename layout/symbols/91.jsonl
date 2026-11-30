@@ -2,12 +2,12 @@
 {"/rva":435952,"/size":0,"/vaddr":6442886896,"@id":"??_C@_0BA@JGONBGBC@DLLMergeDisable?$AA@"}
 {"/rva":411912,"/size":0,"/vaddr":6442862856,"@id":"??_C@_0BD@BIHMAAEH@Contract?5breached?$CB?$AA@"}
 {"/rva":407904,"/size":0,"/vaddr":6442858848,"@id":"??_C@_0CB@CBHGJEJA@D3DKMTUnregisterTrimNotification@"}
-{"/rva":245440,"/size":48,"/vaddr":6442696384,"@id":"??_GCSourceBits@@UEAAPEAXI@Z"}
+{"/rva":245776,"/size":48,"/vaddr":6442696720,"@id":"??_GCSourceBits@@UEAAPEAXI@Z"}
 {"/rva":4544,"/size":64,"/vaddr":6442455488,"@id":"?CompositionEnabled@@YA_NXZ"}
-{"/rva":305572,"/size":44,"/vaddr":6442756516,"@id":"?Delete@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@SAXPEAV1@@Z"}
-{"/rva":313424,"/size":48,"/vaddr":6442764368,"@id":"?GetParent@?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":327424,"/size":132,"/vaddr":6442778368,"@id":"?erase@?$vector@_KV?$allocator@_K@std@@@std@@QEAA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@_K@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@_K@std@@@std@@@2@0@Z"}
-{"/rva":273240,"/size":168,"/vaddr":6442724184,"@id":"?toFloat32_AsUINT32Bits@float16@@QEBAIXZ"}
+{"/rva":306708,"/size":44,"/vaddr":6442757652,"@id":"?Delete@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@SAXPEAV1@@Z"}
+{"/rva":314528,"/size":48,"/vaddr":6442765472,"@id":"?GetParent@?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":327520,"/size":132,"/vaddr":6442778464,"@id":"?erase@?$vector@_KV?$allocator@_K@std@@@std@@QEAA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@_K@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@_K@std@@@std@@@2@0@Z"}
+{"/rva":274376,"/size":168,"/vaddr":6442725320,"@id":"?toFloat32_AsUINT32Bits@float16@@QEBAIXZ"}
 {"/procedure_size":151,"/rva":38712,"/size":151,"/vaddr":6442489656,"@id":"CDXGIAdapter::NumOutputs"}
 {"/rva":437320,"/size":0,"/vaddr":6442888264,"@id":"_GUID_2633066b_4514_4c7a_8fd8_12ea98059d18"}
 {"/rva":437128,"/size":0,"/vaddr":6442888072,"@id":"_GUID_7632e1f5_ee65_4dca_87fd_84cd75f8838d"}

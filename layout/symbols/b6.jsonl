@@ -1,9 +1,9 @@
-{"/rva":223168,"/size":32,"/vaddr":6442674112,"@id":"??$EqualDMF@$03@@YA_NAEBVCDXGIModeDesc@@0@Z"}
-{"/rva":414584,"/size":0,"/vaddr":6442865528,"@id":"??_C@_0BC@NJECKMKE@no?5lock?5available?$AA@"}
+{"/rva":223488,"/size":32,"/vaddr":6442674432,"@id":"??$EqualDMF@$03@@YA_NAEBVCDXGIModeDesc@@0@Z"}
+{"/rva":412472,"/size":0,"/vaddr":6442863416,"@id":"??_C@_0BC@NJECKMKE@no?5lock?5available?$AA@"}
 {"/rva":409776,"/size":0,"/vaddr":6442860720,"@id":"??_C@_0BO@DGIGPKCK@OsThunkDDISetVIDPnSourceOwner?$AA@"}
-{"/rva":246704,"/size":144,"/vaddr":6442697648,"@id":"?CloserDMF@?$CCloserDMF@$01@@UEBA_NAEBVCDXGIModeDesc@@0@Z"}
-{"/rva":341664,"/size":272,"/vaddr":6442792608,"@id":"?GetMatrixTransform@CDXGISwapChain@@UEAAJPEAUDXGI_MATRIX_3X2_F@@@Z"}
-{"/rva":352112,"/size":208,"/vaddr":6442803056,"@id":"?SetHardwareProtection@CDXGISwapChain@@UEAAJH@Z"}
+{"/rva":247040,"/size":144,"/vaddr":6442697984,"@id":"?CloserDMF@?$CCloserDMF@$01@@UEBA_NAEBVCDXGIModeDesc@@0@Z"}
+{"/rva":341760,"/size":272,"/vaddr":6442792704,"@id":"?GetMatrixTransform@CDXGISwapChain@@UEAAJPEAUDXGI_MATRIX_3X2_F@@@Z"}
+{"/rva":352208,"/size":208,"/vaddr":6442803152,"@id":"?SetHardwareProtection@CDXGISwapChain@@UEAAJH@Z"}
 {"/rva":387408,"/size":0,"/vaddr":6442838352,"@id":"?_entries@?1??_GetEntries@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGIOutputDuplication@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B"}
 {"/rva":387184,"/size":0,"/vaddr":6442838128,"@id":"?_entries@?1??_GetEntries@?$CDXGIResourceImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter3@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B"}
 {"/procedure_size":39,"/rva":84524,"/size":39,"/vaddr":6442535468,"@id":"CDXGISwapChain::MakeWindowAssociation"}
@@ -11,5 +11,5 @@
 {"/rva":401984,"/size":0,"/vaddr":6442852928,"@id":"__imp_GetHandleInformation"}
 {"/procedure_size":27,"/rva":140812,"/size":27,"/vaddr":6442591756,"@id":"`CompatString'::`1'::catch$0"}
 {"/procedure_size":12,"/rva":136147,"/size":12,"/vaddr":6442587091,"@id":"`StereoModuleData::EvalAvailability'::`1'::dtor$1"}
-{"/procedure_size":37,"/rva":282447,"/size":37,"/vaddr":6442733391,"@id":"`std::basic_string<char,std::char_traits<char>,std::allocator<char> >::_Copy'::`1'::catch$0"}
+{"/procedure_size":37,"/rva":283583,"/size":37,"/vaddr":6442734527,"@id":"`std::basic_string<char,std::char_traits<char>,std::allocator<char> >::_Copy'::`1'::catch$0"}
 {"/procedure_size":106,"/rva":56252,"/size":106,"/vaddr":6442507196,"@id":"std::vector<SOutputDesc,std::allocator<SOutputDesc> >::push_back"}

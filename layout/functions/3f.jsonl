@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":223200,"/size":16,"@id":"??$EqualDMF@$0A@@@YA_NAEBVCDXGIModeDesc@@0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":369428,"/size":228,"@id":"?LogCreateSwapChainForCoreWindowEvent@CDXGITelemetryHelper@@QEAAXPEBUDXGI_SWAP_CHAIN_DESC1@@PEAPEAUIDXGISwapChain1@@J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":223520,"/size":16,"@id":"??$EqualDMF@$0A@@@YA_NAEBVCDXGIModeDesc@@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":369684,"/size":228,"@id":"?LogCreateSwapChainForCoreWindowEvent@CDXGITelemetryHelper@@QEAAXPEBUDXGI_SWAP_CHAIN_DESC1@@PEAPEAUIDXGISwapChain1@@J@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":205344,"/size":124,"@id":"?_Buy@?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@IEAA_N_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":138924,"/size":12,"@id":"`CDXGISwapChain::FinalConstruct'::`1'::dtor$4"}
 {"/cfg_edges":[],"/instructions":[],"/rva":133639,"/size":16,"@id":"`CLazyModule::CLazyModule'::`1'::dtor$9"}

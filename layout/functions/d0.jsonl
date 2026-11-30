@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":104308,"/size":108,"@id":"??0ProxyFlipInfo@CDXGISwapChain@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":38600,"/size":21,"@id":"?DetermineThunkVersion@@YA?AW4DXGI_THUNKS_VERSION@@PEAUHINSTANCE__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":221308,"/size":209,"@id":"?_Reallocate@?$vector@UCallbackRecord@CDestructionNotifier@@V?$allocator@UCallbackRecord@CDestructionNotifier@@@std@@@std@@IEAAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":221628,"/size":209,"@id":"?_Reallocate@?$vector@UCallbackRecord@CDestructionNotifier@@V?$allocator@UCallbackRecord@CDestructionNotifier@@@std@@@std@@IEAAX_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":119072,"/size":44,"@id":"?_Xlength_error@std@@YAXPEBD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":126544,"/size":32,"@id":"__imp_load_StretchBlt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":308708,"/size":12,"@id":"`CDXGIFactory::EnumAdapterByLuid'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":364173,"/size":19,"@id":"`CDXGILightweightDevice::~CDXGILightweightDevice'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":309844,"/size":12,"@id":"`CDXGIFactory::EnumAdapterByLuid'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":364169,"/size":19,"@id":"`CDXGILightweightDevice::~CDXGILightweightDevice'::`1'::dtor$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":134737,"/size":16,"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIFactory5>::~CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIFactory5>'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":139714,"/size":27,"@id":"`NotificationRegistry::InsertNotificationRecord'::`1'::catch$0"}

@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":232424,"/size":156,"@id":"??$StretchScanline@$0FJ@$0FG@@@YAXPEAEII0II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":231964,"/size":156,"@id":"??$StretchScanline@$0FJ@$0FG@@@YAXPEAEII0II@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":31656,"/size":274,"@id":"??1?$CComObject@VCDXGIOutput@@@ATL@@UEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":132304,"/size":16,"@id":"?QueryInterface@?$CComObject@VCDXGIFactory@@@ATL@@WMI@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132288,"/size":16,"@id":"?QueryInterface@?$CComObject@VCDXGIFactory@@@ATL@@WMI@EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":112752,"/size":571,"@id":"?SetFullscreenState@CDXGISwapChain@@UEAAJHPEAUIDXGIOutput@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":84992,"/size":24,"@id":"?UCBreakCyclicReferences@CDXGIIndirectSwapChain@@UEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":128848,"/size":32,"@id":"__imp_load_RegisterClassA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":364192,"/size":16,"@id":"`CDXGILightweightDevice::~CDXGILightweightDevice'::`1'::dtor$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":364188,"/size":16,"@id":"`CDXGILightweightDevice::~CDXGILightweightDevice'::`1'::dtor$4"}
 {"/cfg_edges":[],"/instructions":[],"/rva":139759,"/size":34,"@id":"`CDXGIOutput::CheckOverlayColorSpaceSupport'::`1'::catch$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":138257,"/size":19,"@id":"`CDXGISwapChain::~CDXGISwapChain'::`1'::dtor$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":134031,"/size":23,"@id":"`std::_Uninit_fill_n<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo> > > > * __ptr64,unsigned __int64,std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo> > > >,std::_Wrap_alloc<std::allocator<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo> > > > > >,std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo> > > > >'::`1'::catch$0"}

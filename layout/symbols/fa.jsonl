@@ -1,20 +1,20 @@
-{"/rva":328936,"/size":0,"/vaddr":6442779880,"@id":"??4?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAB@@@VNoOp@@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@@@USAPIETWHelper@?1??GetTargetRect@CDXGISwapChain@@UEAAJPEAUtagRECT@@@Z@@@QEAA?AV0@J@Z"}
+{"/rva":329032,"/size":0,"/vaddr":6442779976,"@id":"??4?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAB@@@VNoOp@@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@@@USAPIETWHelper@?1??GetTargetRect@CDXGISwapChain@@UEAAJPEAUtagRECT@@@Z@@@QEAA?AV0@J@Z"}
 {"/rva":381720,"/size":0,"/vaddr":6442832664,"@id":"??_7?$CMTUseCountedObject@VCDXGISwapChain@@@@6BIDXGISwapChainXAML@@@"}
-{"/rva":414312,"/size":0,"/vaddr":6442865256,"@id":"??_C@_0BE@MIEJDDNH@wrong?5protocol?5type?$AA@"}
+{"/rva":414584,"/size":0,"/vaddr":6442865528,"@id":"??_C@_0BE@MIEJDDNH@wrong?5protocol?5type?$AA@"}
 {"/rva":409144,"/size":0,"/vaddr":6442860088,"@id":"??_C@_0BG@CJFKHCEK@D3DKMTInvalidateCache?$AA@"}
-{"/rva":412816,"/size":0,"/vaddr":6442863760,"@id":"??_C@_0O@EHNDLHIG@network_reset?$AA@"}
-{"/rva":371104,"/size":0,"/vaddr":6442822048,"@id":"??_E?$CComObject@VCDXGI2Factory@@@ATL@@UEAAPEAXI@Z"}
-{"/rva":211552,"/size":64,"/vaddr":6442662496,"@id":"?GetFrameDirtyRects@CDXGIOutputDuplication@@UEAAJIPEAUtagRECT@@PEAI@Z"}
+{"/rva":413088,"/size":0,"/vaddr":6442864032,"@id":"??_C@_0O@EHNDLHIG@network_reset?$AA@"}
+{"/rva":371360,"/size":0,"/vaddr":6442822304,"@id":"??_E?$CComObject@VCDXGI2Factory@@@ATL@@UEAAPEAXI@Z"}
+{"/rva":211664,"/size":64,"/vaddr":6442662608,"@id":"?GetFrameDirtyRects@CDXGIOutputDuplication@@UEAAJIPEAUtagRECT@@PEAI@Z"}
 {"/rva":98688,"/size":104,"/vaddr":6442549632,"@id":"?OcclusionWnfCallback@@YAJU_WNF_STATE_NAME@@KPEAU_WNF_TYPE_ID@@PEAXPEBXK@Z"}
-{"/rva":130928,"/size":16,"/vaddr":6442581872,"@id":"?Release@?$CComObject@VCDXGIOutput@@@ATL@@WJA@EAAKXZ"}
+{"/rva":130896,"/size":16,"/vaddr":6442581840,"@id":"?Release@?$CComObject@VCDXGIOutput@@@ATL@@WJA@EAAKXZ"}
 {"/rva":35984,"/size":0,"/vaddr":6442486928,"@id":"?SetSyncRefreshCountWaitTarget@CDXGIOutput@@UEAAJI@Z"}
 {"/procedure_size":730,"/rva":94592,"/size":730,"/vaddr":6442545536,"@id":"CDXGISwapChain::PresentDWM"}
 {"/rva":416768,"/size":0,"/vaddr":6442867712,"@id":"_GUID_035f3ab4_482e_4e50_b41f_8a7f8bd8960b"}
 {"/rva":549128,"/size":0,"/vaddr":6443000072,"@id":"__imp_DispatchMessageA"}
 {"/rva":402976,"/size":0,"/vaddr":6442853920,"@id":"__imp_wcscspn"}
 {"/procedure_size":27,"/rva":136822,"/size":27,"/vaddr":6442587766,"@id":"`CDXGIFactory::FinalConstruct'::`1'::catch$2"}
-{"/procedure_size":12,"/rva":323870,"/size":12,"/vaddr":6442774814,"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIFactory5>::SetPrivateDataHelper'::`1'::dtor$3"}
-{"/procedure_size":12,"/rva":255187,"/size":12,"/vaddr":6442706131,"@id":"`CDXGIOutput::DuplicateOutput1'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":210806,"/size":12,"/vaddr":6442661750,"@id":"`CDXGIOutputDuplication::AcquireNextFrame'::`1'::dtor$5"}
+{"/procedure_size":12,"/rva":270926,"/size":12,"/vaddr":6442721870,"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIFactory5>::SetPrivateDataHelper'::`1'::dtor$3"}
+{"/procedure_size":12,"/rva":255523,"/size":12,"/vaddr":6442706467,"@id":"`CDXGIOutput::DuplicateOutput1'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":210918,"/size":12,"/vaddr":6442661862,"@id":"`CDXGIOutputDuplication::AcquireNextFrame'::`1'::dtor$5"}
 {"/procedure_size":19,"/rva":138563,"/size":19,"/vaddr":6442589507,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$4"}
-{"/procedure_size":12,"/rva":290765,"/size":12,"/vaddr":6442741709,"@id":"`CUseCountedObject<CD3D12ResourceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList> >::CUseCountedObject<CD3D12ResourceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList> >'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":291901,"/size":12,"/vaddr":6442742845,"@id":"`CUseCountedObject<CD3D12ResourceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList> >::CUseCountedObject<CD3D12ResourceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList> >'::`1'::dtor$1"}

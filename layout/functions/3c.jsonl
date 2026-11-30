@@ -1,12 +1,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":96904,"/size":128,"@id":"??0ObjectLock@CDXGISwapChain@@QEAA@PEAV1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":219000,"/size":92,"@id":"?AtlComPtrAssign@ATL@@YAPEAUIUnknown@@PEAPEAU2@PEAU2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":219320,"/size":92,"@id":"?AtlComPtrAssign@ATL@@YAPEAUIUnknown@@PEAPEAU2@PEAU2@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":29448,"/size":40,"@id":"?Init@CComCriticalSection@ATL@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":212652,"/size":1879,"@id":"?Initialize@CDXGIOutputDuplication@@QEAAJPEAUIUnknown@@PEAVCDXGIBaseAdapter@@PEAVCDXGIOutput@@AEBUDXGI_OUTDUPL_DESC@@IPEBW4DXGI_FORMAT@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":131088,"/size":16,"@id":"?Rotation@CSourceBits@@UEAA?AW4DXGI_MODE_ROTATION@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":359716,"/size":172,"@id":"Template_ptttq"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212764,"/size":1879,"@id":"?Initialize@CDXGIOutputDuplication@@QEAAJPEAUIUnknown@@PEAVCDXGIBaseAdapter@@PEAVCDXGIOutput@@AEBUDXGI_OUTDUPL_DESC@@IPEBW4DXGI_FORMAT@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":131040,"/size":16,"@id":"?Rotation@CSourceBits@@UEAA?AW4DXGI_MODE_ROTATION@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":359812,"/size":172,"@id":"Template_ptttq"}
 {"/cfg_edges":[],"/instructions":[],"/rva":125408,"/size":32,"@id":"__imp_load_MonitorFromRect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":126672,"/size":128,"@id":"__tailMerge_ext_ms_win_rtcore_gdi_object_l1_1_0_dll"}
-{"/cfg_edges":[],"/instructions":[],"/rva":262857,"/size":34,"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::catch$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":339876,"/size":12,"@id":"`CDXGISwapChain::FlipHybridPrimary'::`1'::dtor$3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":298905,"/size":12,"@id":"`CDelegatingUseCountedObject<CD3D12ResourceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList> >::CreateInstance'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":254260,"/size":12,"@id":"`CopySrcToStagingSurface'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":263193,"/size":34,"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::catch$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":339972,"/size":12,"@id":"`CDXGISwapChain::FlipHybridPrimary'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":300041,"/size":12,"@id":"`CDelegatingUseCountedObject<CD3D12ResourceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList> >::CreateInstance'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":254596,"/size":12,"@id":"`CopySrcToStagingSurface'::`1'::dtor$1"}

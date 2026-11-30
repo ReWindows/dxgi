@@ -1,14 +1,14 @@
-{"/rva":328052,"/size":92,"/vaddr":6442778996,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAHAAAO@@@V?$Valid@$0IIHKAAAF@@@V?$Valid@$0IHKAAAG@@@V?$Valid@$0IHKAAAH@@@V?$Valid@$0IIHKAAAK@@@V?$Valid@$0IHKAAAB@@@V?$Valid@$0IHKAAAK@@@V?$Valid@$0IHKAACP@@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@@@@@YAII@Z"}
+{"/rva":328148,"/size":92,"/vaddr":6442779092,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAHAAAO@@@V?$Valid@$0IIHKAAAF@@@V?$Valid@$0IHKAAAG@@@V?$Valid@$0IHKAAAH@@@V?$Valid@$0IIHKAAAK@@@V?$Valid@$0IHKAAAB@@@V?$Valid@$0IHKAAAK@@@V?$Valid@$0IHKAACP@@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@@@@@YAII@Z"}
 {"/rva":38628,"/size":32,"/vaddr":6442489572,"@id":"??1UniqueHMODULE@@QEAA@XZ"}
 {"/rva":383720,"/size":0,"/vaddr":6442834664,"@id":"??_7logic_error@std@@6B@"}
 {"/rva":441736,"/size":0,"/vaddr":6442892680,"@id":"??_C@_0P@EDNENDDP@B8G8R8X8_UNORM?$AA@"}
 {"/rva":18992,"/size":0,"/vaddr":6442469936,"@id":"?Init@HardwareContentProtectionTeardownModuleData@@QEAAJXZ"}
-{"/rva":220016,"/size":160,"/vaddr":6442670960,"@id":"?RegisterDestructionCallback@CDestructionNotifier@@UEAAJP6AXPEAX@Z0PEAI@Z"}
+{"/rva":220336,"/size":160,"/vaddr":6442671280,"@id":"?RegisterDestructionCallback@CDestructionNotifier@@UEAAJP6AXPEAX@Z0PEAI@Z"}
 {"/rva":60288,"/size":24,"/vaddr":6442511232,"@id":"?ReleaseLock@CLockedFactoryChild@@UEAAXXZ"}
 {"/procedure_size":77,"/rva":10328,"/size":77,"/vaddr":6442461272,"@id":"CDXGISwapChain::IsColorSpaceSupported"}
 {"/procedure_size":22,"/rva":84572,"/size":22,"/vaddr":6442535516,"@id":"CDXGISwapChain::IsMaximizedWindowedFullscreenEnabled"}
 {"/procedure_size":136,"/rva":108244,"/size":136,"/vaddr":6442559188,"@id":"OcclusionModuleData::Init"}
-{"/rva":434768,"/size":0,"/vaddr":6442885712,"@id":"WKPDID_D3DDebugObjectNameW"}
+{"/rva":434784,"/size":0,"/vaddr":6442885728,"@id":"WKPDID_D3DDebugObjectNameW"}
 {"/rva":549336,"/size":0,"/vaddr":6443000280,"@id":"__imp_CallNextHookEx"}
 {"/rva":549064,"/size":0,"/vaddr":6443000008,"@id":"__imp_CreateCompatibleBitmap"}
 {"/rva":402832,"/size":0,"/vaddr":6442853776,"@id":"__imp_InitializeAcl"}

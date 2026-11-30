@@ -1,17 +1,17 @@
-{"/rva":226080,"/size":156,"/vaddr":6442677024,"@id":"??$StretchScanline@$09$0FG@@@YAXPEAEII0II@Z"}
-{"/rva":228280,"/size":0,"/vaddr":6442679224,"@id":"??$StretchScanline@$0BM@$0FG@@@YAXPEAEII0II@Z"}
-{"/rva":233164,"/size":272,"/vaddr":6442684108,"@id":"??$StretchScanline@$0FL@$0FG@@@YAXPEAEII0II@Z"}
+{"/rva":226408,"/size":156,"/vaddr":6442677352,"@id":"??$StretchScanline@$09$0FG@@@YAXPEAEII0II@Z"}
+{"/rva":228404,"/size":0,"/vaddr":6442679348,"@id":"??$StretchScanline@$0BM@$0FG@@@YAXPEAEII0II@Z"}
+{"/rva":233220,"/size":272,"/vaddr":6442684164,"@id":"??$StretchScanline@$0FL@$0FG@@@YAXPEAEII0II@Z"}
 {"/rva":24852,"/size":0,"/vaddr":6442475796,"@id":"??$_Insert@AEAU?$pair@$$CBUSGuid@@VCPrivateData@@@std@@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@2@@?$_Hash@V?$_Umap_traits@USGuid@@VCPrivateData@@V?$_Uhash_compare@USGuid@@V?$hash@USGuid@@@std@@U?$equal_to@USGuid@@@3@@std@@V?$allocator@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@4@$0A@@std@@@std@@IEAA?AU?$pair@V?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@std@@_N@1@AEAU?$pair@$$CBUSGuid@@VCPrivateData@@@1@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@1@@Z"}
-{"/rva":240360,"/size":192,"/vaddr":6442691304,"@id":"??$remove_if@V?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@UCDXGIEnumeratedMode@@@std@@@std@@@std@@V?$unary_negate@V?$binder2nd@V?$pointer_to_binary_function@VCDXGIModeDesc@@V1@_NP6A_NAEBV1@0@Z@std@@@std@@@2@@std@@YA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@UCDXGIEnumeratedMode@@@std@@@std@@@0@V10@0V?$unary_negate@V?$binder2nd@V?$pointer_to_binary_function@VCDXGIModeDesc@@V1@_NP6A_NAEBV1@0@Z@std@@@std@@@0@@Z"}
+{"/rva":240696,"/size":192,"/vaddr":6442691640,"@id":"??$remove_if@V?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@UCDXGIEnumeratedMode@@@std@@@std@@@std@@V?$unary_negate@V?$binder2nd@V?$pointer_to_binary_function@VCDXGIModeDesc@@V1@_NP6A_NAEBV1@0@Z@std@@@std@@@2@@std@@YA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@UCDXGIEnumeratedMode@@@std@@@std@@@0@V10@0V?$unary_negate@V?$binder2nd@V?$pointer_to_binary_function@VCDXGIModeDesc@@V1@_NP6A_NAEBV1@0@Z@std@@@std@@@0@@Z"}
 {"/rva":56364,"/size":0,"/vaddr":6442507308,"@id":"??4?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@QEAAAEAV01@$$QEAV01@@Z"}
 {"/rva":443176,"/size":0,"/vaddr":6442894120,"@id":"??_C@_0BA@PAADOLKL@ASTC_10X6_UNORM?$AA@"}
 {"/rva":440584,"/size":0,"/vaddr":6442891528,"@id":"??_C@_0BJ@FIIBKELG@R32_FLOAT_X8X24_TYPELESS?$AA@"}
 {"/rva":437776,"/size":0,"/vaddr":6442888720,"@id":"??_C@_0BM@GIONIBEO@D3DKMTCacheHybridQueryValue?$AA@"}
 {"/rva":435968,"/size":0,"/vaddr":6442886912,"@id":"??_C@_0BN@DAMPDNCI@GameConfigStore?5API?5failure?4?$AA@"}
 {"/rva":406880,"/size":0,"/vaddr":6442857824,"@id":"??_C@_0CM@IMOMPLCK@D3DKMTSetContextInProcessSchedul@"}
-{"/rva":335288,"/size":336,"/vaddr":6442786232,"@id":"?CreatePresentViaGdiTempSurface@CDXGISwapChain@@AEAAXXZ"}
-{"/rva":131024,"/size":32,"/vaddr":6442581968,"@id":"?Map@CSourceBitsDIBSection@@UEAAXIPEAUDXGI_MAPPED_RECT@@@Z"}
-{"/rva":220176,"/size":28,"/vaddr":6442671120,"@id":"?SetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput5@@@@UEAAJAEBU_GUID@@IPEBX@Z"}
+{"/rva":335384,"/size":336,"/vaddr":6442786328,"@id":"?CreatePresentViaGdiTempSurface@CDXGISwapChain@@AEAAXXZ"}
+{"/rva":130976,"/size":32,"/vaddr":6442581920,"@id":"?Map@CSourceBitsDIBSection@@UEAAXIPEAUDXGI_MAPPED_RECT@@@Z"}
+{"/rva":220496,"/size":28,"/vaddr":6442671440,"@id":"?SetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput5@@@@UEAAJAEBU_GUID@@IPEBX@Z"}
 {"/rva":96304,"/size":80,"/vaddr":6442547248,"@id":"?TakeLock@?$CLockedIndirectFactoryChild@VCDXGIAdapter@@@@UEAAXXZ"}
 {"/rva":202964,"/size":380,"/vaddr":6442653908,"@id":"?TransitionBackBuffer0ForProtection@CDXGISwapChain@@QEAAJXZ"}
 {"/procedure_size":301,"/rva":51232,"/size":301,"/vaddr":6442502176,"@id":"CDriverBlockList::CDriverBlockList"}
@@ -22,7 +22,7 @@
 {"/rva":444236,"/size":0,"/vaddr":6442895180,"@id":"__real@447fc000"}
 {"/rva":124176,"/size":128,"/vaddr":6442575120,"@id":"__tailMerge_ext_ms_win_dwmapidxgi_ext_l1_1_0_dll"}
 {"/procedure_size":12,"/rva":136728,"/size":12,"/vaddr":6442587672,"@id":"`CDXGIFactory::FinalRelease'::`1'::dtor$1"}
-{"/procedure_size":12,"/rva":257103,"/size":12,"/vaddr":6442708047,"@id":"`CDXGIOutput::FindClosestMatchingMode'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":369944,"/size":12,"/vaddr":6442820888,"@id":"`CDXGITelemetryHelper::LogCreateSwapChainForHwndEvent'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":257439,"/size":12,"/vaddr":6442708383,"@id":"`CDXGIOutput::FindClosestMatchingMode'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":370200,"/size":12,"/vaddr":6442821144,"@id":"`CDXGITelemetryHelper::LogCreateSwapChainForHwndEvent'::`1'::dtor$0"}
 {"/procedure_size":15,"/rva":142480,"/size":15,"/vaddr":6442593424,"@id":"`dynamic atexit destructor for 'std::_Error_objects<int>::_Iostream_object''"}
 {"/rva":401936,"/size":0,"/vaddr":6442852880,"@id":"api-ms-win-core-errorhandling-l1-1-1_NULL_THUNK_DATA"}

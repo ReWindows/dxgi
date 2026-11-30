@@ -1,17 +1,17 @@
-{"/rva":231956,"/size":156,"/vaddr":6442682900,"@id":"??$StretchScanline@$0FJ@$0BI@@@YAXPEAEII0II@Z"}
+{"/rva":231496,"/size":156,"/vaddr":6442682440,"@id":"??$StretchScanline@$0FJ@$0BI@@@YAXPEAEII0II@Z"}
 {"/rva":380928,"/size":0,"/vaddr":6442831872,"@id":"??_7CModule@@6B@"}
 {"/rva":105952,"/size":124,"/vaddr":6442556896,"@id":"?FlushDevice@CDXGIIndirectSwapChain@@AEAAXXZ"}
-{"/rva":374624,"/size":0,"/vaddr":6442825568,"@id":"?Release@?$CComObject@VCDXGI2Enumeration@@@ATL@@UEAAKXZ"}
+{"/rva":374880,"/size":0,"/vaddr":6442825824,"@id":"?Release@?$CComObject@VCDXGI2Enumeration@@@ATL@@UEAAKXZ"}
 {"/procedure_size":720,"/rva":39232,"/size":720,"/vaddr":6442490176,"@id":"CDXGIAdapter::CheckInterfaceSupport"}
 {"/procedure_size":290,"/rva":8736,"/size":290,"/vaddr":6442459680,"@id":"CDXGIOutput::CheckOverlayColorSpaceSupport"}
 {"/procedure_size":47,"/rva":114852,"/size":47,"/vaddr":6442565796,"@id":"DXGI_SDK_MSG"}
-{"/rva":434864,"/size":0,"/vaddr":6442885808,"@id":"IDXGISwapChain_GetMaximumFrameLatency_Start"}
-{"/rva":433216,"/size":0,"/vaddr":6442884160,"@id":"IDXGISwapChain_ResizeTarget_Start"}
+{"/rva":434880,"/size":0,"/vaddr":6442885824,"@id":"IDXGISwapChain_GetMaximumFrameLatency_Start"}
+{"/rva":433232,"/size":0,"/vaddr":6442884176,"@id":"IDXGISwapChain_ResizeTarget_Start"}
 {"/rva":500176,"/size":0,"/vaddr":6442951120,"@id":"_TI1J"}
 {"/rva":518448,"/size":0,"/vaddr":6442969392,"@id":"__hmod__ext_ms_win_rtcore_ntuser_cursor_l1_1_0_dll"}
 {"/rva":401904,"/size":0,"/vaddr":6442852848,"@id":"__imp_GetLastError"}
 {"/rva":127088,"/size":32,"/vaddr":6442578032,"@id":"__imp_load_GetDC"}
-{"/procedure_size":12,"/rva":323858,"/size":12,"/vaddr":6442774802,"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGILightweightDevice>::SetPrivateDataHelper'::`1'::dtor$2"}
+{"/procedure_size":12,"/rva":270914,"/size":12,"/vaddr":6442721858,"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGILightweightDevice>::SetPrivateDataHelper'::`1'::dtor$2"}
 {"/procedure_size":12,"/rva":138936,"/size":12,"/vaddr":6442589880,"@id":"`CDXGISwapChain::FinalConstruct'::`1'::dtor$5"}
 {"/procedure_size":51,"/rva":135612,"/size":51,"/vaddr":6442586556,"@id":"`std::_Uninit_move<SAdapterDesc * __ptr64,SAdapterDesc * __ptr64,std::allocator<SAdapterDesc>,SAdapterDesc>'::`1'::catch$0"}
 {"/rva":548984,"/size":0,"/vaddr":6442999928,"@id":"ext-ms-win-dwmapidxgi-ext-l1-1-0_NULL_THUNK_DATA_DLA"}

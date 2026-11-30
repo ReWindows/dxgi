@@ -1,11 +1,11 @@
 {"/rva":397168,"/size":0,"/vaddr":6442848112,"@id":"??_7?$CCloserDMF@$02@@6B@"}
 {"/rva":443032,"/size":0,"/vaddr":6442893976,"@id":"??_C@_0BE@GADCJDEI@ASTC_8X8_UNORM_SRGB?$AA@"}
-{"/rva":254280,"/size":196,"/vaddr":6442705224,"@id":"?CreateInstance@?$CComObject@VCDXGIOutputDuplication@@@ATL@@SAJPEAPEAV12@@Z"}
-{"/rva":132240,"/size":16,"/vaddr":6442583184,"@id":"?QueryInterface@?$CComObject@VCDXGIFactory@@@ATL@@WKI@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":254616,"/size":196,"/vaddr":6442705560,"@id":"?CreateInstance@?$CComObject@VCDXGIOutputDuplication@@@ATL@@SAJPEAPEAV12@@Z"}
+{"/rva":132224,"/size":16,"/vaddr":6442583168,"@id":"?QueryInterface@?$CComObject@VCDXGIFactory@@@ATL@@WKI@EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":60312,"/size":32,"/vaddr":6442511256,"@id":"?SwapEffectFlip@@YA_NW4DXGI_SWAP_EFFECT@@@Z"}
 {"/rva":105920,"/size":16,"/vaddr":6442556864,"@id":"?_GetEntries@?$CDXGIResourceImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput5@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ"}
 {"/procedure_size":92,"/rva":39128,"/size":92,"/vaddr":6442490072,"@id":"CDXGIAdapter::IsDesktopAccessible"}
-{"/rva":434656,"/size":0,"/vaddr":6442885600,"@id":"IDXGISwapChain_SetMaximumFrameLatency_Start"}
+{"/rva":434672,"/size":0,"/vaddr":6442885616,"@id":"IDXGISwapChain_SetMaximumFrameLatency_Start"}
 {"/rva":124048,"/size":96,"/vaddr":6442574992,"@id":"IsDwmpDxgiIsThreadDesktopCompositedPresent"}
 {"/procedure_size":140,"/rva":22496,"/size":140,"/vaddr":6442473440,"@id":"UpgradeSwapEffect"}
 {"/rva":402464,"/size":0,"/vaddr":6442853408,"@id":"__imp_OpenMutexW"}

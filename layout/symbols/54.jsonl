@@ -3,8 +3,8 @@
 {"/rva":398080,"/size":0,"/vaddr":6442849024,"@id":"??_7?$CUseCountedObject@V?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@6BIDXGIResource1@@@"}
 {"/rva":443152,"/size":0,"/vaddr":6442894096,"@id":"??_C@_0BD@HBCICEFI@ASTC_10X6_TYPELESS?$AA@"}
 {"/rva":105792,"/size":0,"/vaddr":6442556736,"@id":"?ConvertToKMT@CDXGISwapChain@@SAXPEBUDXGI_MULTIPLANE_OVERLAY_ATTRIBUTES@@PEAU_D3DKMT_MULTIPLANE_OVERLAY_ATTRIBUTES3@@@Z"}
-{"/rva":339984,"/size":84,"/vaddr":6442790928,"@id":"?GetBackgroundColor@CDXGISwapChain@@UEAAJPEAU_D3DCOLORVALUE@@@Z"}
-{"/rva":219520,"/size":97,"/vaddr":6442670464,"@id":"?GetUMDDeviceSize@CDXGIBaseAdapter@@UEAA_KIII@Z"}
+{"/rva":340080,"/size":84,"/vaddr":6442791024,"@id":"?GetBackgroundColor@CDXGISwapChain@@UEAAJPEAU_D3DCOLORVALUE@@@Z"}
+{"/rva":219840,"/size":97,"/vaddr":6442670784,"@id":"?GetUMDDeviceSize@CDXGIBaseAdapter@@UEAA_KIII@Z"}
 {"/rva":26208,"/size":64,"/vaddr":6442477152,"@id":"?UCReleaseUse@CPublicUseCountWatcher@@UEAAKXZ"}
 {"/rva":96780,"/size":0,"/vaddr":6442547724,"@id":"?Unlock@ObjectLock@CDXGISwapChain@@QEAAXXZ"}
 {"/procedure_size":45,"/rva":99080,"/size":45,"/vaddr":6442550024,"@id":"NotificationRegistry::NotificationRecord::Notify"}

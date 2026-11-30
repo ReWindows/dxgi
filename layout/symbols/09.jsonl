@@ -4,11 +4,11 @@
 {"/rva":436032,"/size":0,"/vaddr":6442886976,"@id":"??_C@_0BG@KOFFNKGF@DXGIGetDebugInterface?$AA@"}
 {"/rva":442776,"/size":0,"/vaddr":6442893720,"@id":"??_C@_0P@NIOINOK@ASTC_6X6_UNORM?$AA@"}
 {"/rva":56968,"/size":0,"/vaddr":6442507912,"@id":"?GetAdapterAndSourceInfo@@YAJPEAUDISPLAYCONFIG_DEVICE_INFO_HEADER@@@Z"}
-{"/rva":259984,"/size":244,"/vaddr":6442710928,"@id":"?GetDisplaySurfaceData@CDXGIOutput@@UEAAJPEAUIDXGISurface@@@Z"}
+{"/rva":260320,"/size":244,"/vaddr":6442711264,"@id":"?GetDisplaySurfaceData@CDXGIOutput@@UEAAJPEAUIDXGISurface@@@Z"}
 {"/rva":204736,"/size":376,"/vaddr":6442655680,"@id":"?GetFrameStatisticsDWM@CDXGIOutput@@UEAAJPEAUDXGI_FRAME_STATISTICS_DWM@@@Z"}
-{"/rva":316496,"/size":32,"/vaddr":6442767440,"@id":"?LOTryEnter@CDXGIFactory@@UEAAHXZ"}
+{"/rva":317344,"/size":32,"/vaddr":6442768288,"@id":"?LOTryEnter@CDXGIFactory@@UEAAHXZ"}
 {"/rva":111572,"/size":0,"/vaddr":6442562516,"@id":"?ScenarioEnterOrLeaveFullscreen@CDXGISwapChain@@QEAAJPEAVCDXGIOutput@@_N@Z"}
-{"/rva":368668,"/size":132,"/vaddr":6442819612,"@id":"?StopIndirectDisplaySession@CDXGIIndirectSwapChain@@QEAAXPEAUIDXGIOutput@@PEAUIUnknown@@@Z"}
+{"/rva":368924,"/size":132,"/vaddr":6442819868,"@id":"?StopIndirectDisplaySession@CDXGIIndirectSwapChain@@QEAAXPEAUIDXGIOutput@@PEAUIUnknown@@@Z"}
 {"/rva":27136,"/size":48,"/vaddr":6442478080,"@id":"?UCReleaseUse@?$CMTUseCountedObject@VCDXGISwapChain@@@@UEAAKXZ"}
 {"/rva":120400,"/size":16,"/vaddr":6442571344,"@id":"?name@_Generic_error_category@std@@UEBAPEBDXZ"}
 {"/procedure_size":87,"/rva":69084,"/size":87,"/vaddr":6442520028,"@id":"CDXGISwapChain::ChildDeviceInternal"}
@@ -23,4 +23,4 @@
 {"/procedure_size":19,"/rva":208269,"/size":19,"/vaddr":6442659213,"@id":"`CDXGIOutputDuplication::CDXGIOutputDuplication'::`1'::dtor$3"}
 {"/procedure_size":12,"/rva":138876,"/size":12,"/vaddr":6442589820,"@id":"`CDXGISwapChain::FinalConstruct'::`1'::dtor$0"}
 {"/procedure_size":32,"/rva":133748,"/size":32,"/vaddr":6442584692,"@id":"`std::_List_buy<CDXGIOutput * __ptr64,std::allocator<CDXGIOutput * __ptr64> >::_Buynode<CDXGIOutput * __ptr64 const & __ptr64>'::`1'::catch$0"}
-{"/procedure_size":32,"/rva":283012,"/size":32,"/vaddr":6442733956,"@id":"`std::vector<unsigned short,std::allocator<unsigned short> >::_Reallocate'::`1'::catch$0"}
+{"/procedure_size":32,"/rva":284148,"/size":32,"/vaddr":6442735092,"@id":"`std::vector<unsigned short,std::allocator<unsigned short> >::_Reallocate'::`1'::catch$0"}

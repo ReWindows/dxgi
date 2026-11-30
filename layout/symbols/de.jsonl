@@ -2,14 +2,14 @@
 {"/rva":438328,"/size":0,"/vaddr":6442889272,"@id":"??_C@_0BA@FHBLEDFD@?4?4?4_PROGRESSIVE?$AA@"}
 {"/rva":410048,"/size":0,"/vaddr":6442860992,"@id":"??_C@_0BL@HOPAKHIE@CreateDXGIFactoryGenerated?$AA@"}
 {"/rva":407424,"/size":0,"/vaddr":6442858368,"@id":"??_C@_0CE@DDGNOCPD@D3DKMTSetDisplayPrivateDriverFor@"}
-{"/rva":264528,"/size":448,"/vaddr":6442715472,"@id":"?GetGammaControl@CDXGIOutput@@UEAAJPEAUDXGI_GAMMA_CONTROL@@@Z"}
-{"/rva":312512,"/size":48,"/vaddr":6442763456,"@id":"?GetMultiplaneOverlayCaps@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAJIPEAUDXGI_MULTIPLANE_OVERLAY_CAPS@@PEAH@Z"}
+{"/rva":264864,"/size":448,"/vaddr":6442715808,"@id":"?GetGammaControl@CDXGIOutput@@UEAAJPEAUDXGI_GAMMA_CONTROL@@@Z"}
+{"/rva":313616,"/size":48,"/vaddr":6442764560,"@id":"?GetMultiplaneOverlayCaps@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAJIPEAUDXGI_MULTIPLANE_OVERLAY_CAPS@@PEAH@Z"}
 {"/rva":98844,"/size":0,"/vaddr":6442549788,"@id":"?InsertNotificationRecord@NotificationRegistry@@AEAAJPEAUNotificationRecord@1@_N@Z"}
-{"/rva":322332,"/size":244,"/vaddr":6442773276,"@id":"?ReparentOutputs@@YAXPEAUSAdapterDesc@@0@Z"}
-{"/rva":322576,"/size":16,"/vaddr":6442773520,"@id":"?ResolveSharedResource@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAXPEAUIDXGIResource@@@Z"}
+{"/rva":323212,"/size":244,"/vaddr":6442774156,"@id":"?ReparentOutputs@@YAXPEAUSAdapterDesc@@0@Z"}
+{"/rva":323456,"/size":16,"/vaddr":6442774400,"@id":"?ResolveSharedResource@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAXPEAUIDXGIResource@@@Z"}
 {"/procedure_size":27,"/rva":96692,"/size":27,"/vaddr":6442547636,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,Valid<2147500034>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,DXGIContractHrBase>::operator long"}
 {"/rva":411656,"/size":0,"/vaddr":6442862600,"@id":"GUID_KMT_HANDLE"}
-{"/rva":433392,"/size":0,"/vaddr":6442884336,"@id":"IDXGIAdapter_CheckInterfaceSupport_Stop"}
+{"/rva":433408,"/size":0,"/vaddr":6442884352,"@id":"IDXGIAdapter_CheckInterfaceSupport_Stop"}
 {"/rva":122816,"/size":52,"/vaddr":6442573760,"@id":"_ValidateImageBase"}
 {"/rva":430896,"/size":0,"/vaddr":6442881840,"@id":"__xmm@ffffffff80000002ffffffff80000001"}
 {"/rva":402912,"/size":0,"/vaddr":6442853856,"@id":"api-ms-win-security-base-l1-2-0_NULL_THUNK_DATA"}

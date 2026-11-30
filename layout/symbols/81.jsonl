@@ -6,12 +6,12 @@
 {"/rva":417160,"/size":0,"/vaddr":6442868104,"@id":"??_C@_0CJ@IIAOHMBL@RtlUnsubscribeWnfStateChangeNoti@"}
 {"/rva":435016,"/size":0,"/vaddr":6442885960,"@id":"??_C@_0CO@OPHEEHK@Unexpected?5result?5from?5WaitForMu@"}
 {"/rva":105360,"/size":0,"/vaddr":6442556304,"@id":"?DeviceCompletedHWNDFullscreenTransition@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAXXZ"}
-{"/rva":305728,"/size":814,"/vaddr":6442756672,"@id":"?DumpObject@CDXGIFactory@@UEAAJPEAUIUnknown@@@Z"}
+{"/rva":306864,"/size":814,"/vaddr":6442757808,"@id":"?DumpObject@CDXGIFactory@@UEAAJPEAUIUnknown@@@Z"}
 {"/rva":6868,"/size":104,"/vaddr":6442457812,"@id":"?GenerateBlockListAdapterString@CDriverBlockList@@AEBAXAEBUSAdapterDesc@@_NPEAG_K@Z"}
 {"/rva":24248,"/size":0,"/vaddr":6442475192,"@id":"?IsEqualObject@?$CComPtrBase@UIUnknown@@@ATL@@QEAA_NPEAUIUnknown@@@Z"}
 {"/rva":102504,"/size":108,"/vaddr":6442553448,"@id":"?MaximizedWindowedFullscreenGame@@YA_NXZ"}
-{"/rva":349276,"/size":128,"/vaddr":6442800220,"@id":"?RestoreDesktopMode@CPrepWin32Sentinel@CDXGISwapChain@@AEAAXPEAVCDXGIOutput@@@Z"}
-{"/rva":272172,"/size":116,"/vaddr":6442723116,"@id":"?erase@?$vector@UDISPLAYCONFIG_PATH_INFO@@V?$allocator@UDISPLAYCONFIG_PATH_INFO@@@std@@@std@@QEAA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@UDISPLAYCONFIG_PATH_INFO@@@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@UDISPLAYCONFIG_PATH_INFO@@@std@@@std@@@2@0@Z"}
+{"/rva":349372,"/size":128,"/vaddr":6442800316,"@id":"?RestoreDesktopMode@CPrepWin32Sentinel@CDXGISwapChain@@AEAAXPEAVCDXGIOutput@@@Z"}
+{"/rva":273308,"/size":116,"/vaddr":6442724252,"@id":"?erase@?$vector@UDISPLAYCONFIG_PATH_INFO@@V?$allocator@UDISPLAYCONFIG_PATH_INFO@@@std@@@std@@QEAA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@UDISPLAYCONFIG_PATH_INFO@@@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@UDISPLAYCONFIG_PATH_INFO@@@std@@@std@@@2@0@Z"}
 {"/procedure_size":303,"/rva":113936,"/size":303,"/vaddr":6442564880,"@id":"CDXGISwapChain::BuildBackBufferPrimaryDescs"}
 {"/rva":505516,"/size":0,"/vaddr":6442956460,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-sysinfo-l1-2-1"}
 {"/rva":402720,"/size":0,"/vaddr":6442853664,"@id":"__imp_GdiEntry13"}

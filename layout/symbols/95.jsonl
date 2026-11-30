@@ -1,8 +1,8 @@
 {"/rva":411088,"/size":0,"/vaddr":6442862032,"@id":"??_C@_0CE@HJAFEAFG@D3DKMTSetSyncRefreshCountWaitTar@"}
-{"/rva":361792,"/size":256,"/vaddr":6442812736,"@id":"?SetStereoEnabled@CDXGIFactory@@UEAAXH@Z"}
+{"/rva":361888,"/size":256,"/vaddr":6442812832,"@id":"?SetStereoEnabled@CDXGIFactory@@UEAAXH@Z"}
 {"/rva":20732,"/size":0,"/vaddr":6442471676,"@id":"?_Ufill@?$vector@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@std@@U?$_Wrap_alloc@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@std@@@std@@@2@@std@@IEAAPEAV?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@2@PEAV32@_KPEBV32@@Z"}
 {"/procedure_size":308,"/rva":21552,"/size":308,"/vaddr":6442472496,"@id":"CDXGIFactory::SwapChainDeath"}
-{"/rva":433056,"/size":0,"/vaddr":6442884000,"@id":"IDXGIFactory_EnumAdapters_Start"}
+{"/rva":433072,"/size":0,"/vaddr":6442884016,"@id":"IDXGIFactory_EnumAdapters_Start"}
 {"/rva":549368,"/size":0,"/vaddr":6443000312,"@id":"__imp_CreateWindowExA"}
 {"/rva":124640,"/size":32,"/vaddr":6442575584,"@id":"__imp_load_SetRect"}
 {"/procedure_size":19,"/rva":208250,"/size":19,"/vaddr":6442659194,"@id":"`CDXGIOutputDuplication::CDXGIOutputDuplication'::`1'::dtor$2"}
