@@ -8,4 +8,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":644896,"/size":16,"@id":"?ResizeBuffers@CDXGISwapChainDWMLegacy@@UEAAJIIIW4DXGI_FORMAT@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":480320,"/size":344,"@id":"?Set@ThreadLocalFailureInfo@details_abi@wil@@QEAAXAEBUFailureInfo@3@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":682680,"/size":48,"@id":"Feature_CompatPreallocatedVelocity55922068__private_IsEnabledDeviceUsageNoInline"}
-{"/cfg_edges":[],"/instructions":[],"/rva":807552,"/size":92,"@id":"`CDXGIFactory::SampleAdaptersWorker'::`1'::catch$5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":807712,"/size":92,"@id":"`CDXGIFactory::SampleAdaptersWorker'::`1'::catch$5"}

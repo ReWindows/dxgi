@@ -6,12 +6,12 @@
 {"/rva":910696,"/size":0,"/vaddr":6443361640,"@id":"??_C@_0BC@FKDIPMFO@ASTC_8X6_TYPELESS@"}
 {"/rva":910376,"/size":0,"/vaddr":6443361320,"@id":"??_C@_0BC@IEPGPKCB@ASTC_5X5_TYPELESS@"}
 {"/rva":904168,"/size":0,"/vaddr":6443355112,"@id":"??_C@_0BJ@NAJOHCJH@UnBindCompositionSurface@"}
-{"/rva":957080,"/size":0,"/vaddr":6443408024,"@id":"??_C@_0BL@BKIMFMMM@AslpFileMappingGetFileKind@"}
+{"/rva":957128,"/size":0,"/vaddr":6443408072,"@id":"??_C@_0BL@BKIMFMMM@AslpFileMappingGetFileKind@"}
 {"/rva":923448,"/size":0,"/vaddr":6443374392,"@id":"??_C@_0CE@HLHNCJNF@Failed?5to?5get?5runtime?5platform?5@"}
-{"/rva":948392,"/size":0,"/vaddr":6443399336,"@id":"??_C@_0DN@JLKIHJFA@?5?5Shader?5pass?5SRC?50x?$CFp?5?$CFlldx?$CFd?5@"}
+{"/rva":948440,"/size":0,"/vaddr":6443399384,"@id":"??_C@_0DN@JLKIHJFA@?5?5Shader?5pass?5SRC?50x?$CFp?5?$CFlldx?$CFd?5@"}
 {"/rva":474848,"/size":0,"/vaddr":6442925792,"@id":"??_E?$__base@$$A6AXAEBUDXGI_EFFECT_CONFIG@@@Z@__function@wistd@@UEAAPEAXI@Z"}
 {"/rva":414592,"/size":372,"/vaddr":6442865536,"@id":"?ApplyModeChangeOnLaunch@CModule@@QEAAJXZ"}
-{"/rva":744596,"/size":348,"/vaddr":6443195540,"@id":"?CacheExtensionDllPath@CDSRProvider@SREffectRenderPassDx12@@IEAAXXZ"}
+{"/rva":744756,"/size":348,"/vaddr":6443195700,"@id":"?CacheExtensionDllPath@CDSRProvider@SREffectRenderPassDx12@@IEAAXXZ"}
 {"/rva":322896,"/size":240,"/vaddr":6442773840,"@id":"?CreateIndirectSwapChain@CDXGIFactory@@UEAAJPEAUIDXGIDevice@@KPEAPEAUIDXGIResource@@PEAXW4DXGI_INTERNAL_INDIRECT_SWAP_CHAIN_FLAG@@PEBU_SECURITY_ATTRIBUTES@@KPEBGPEAPEAXPEAPEAUIDXGIIndirectSwapChain@@@Z"}
 {"/rva":522748,"/size":216,"/vaddr":6442973692,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_02_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
 {"/rva":358140,"/size":44,"/vaddr":6442809084,"@id":"?GetDesc@CD3D12Resource@@QEAA?AUD3D12_RESOURCE_DESC@@XZ"}
@@ -32,4 +32,4 @@
 {"/rva":866064,"/size":0,"/vaddr":6443317008,"@id":"__xt_z"}
 {"/rva":450494,"/size":0,"/vaddr":6442901438,"@id":"_callnewh"}
 {"/rva":450676,"/size":0,"/vaddr":6442901620,"@id":"_o_ceilf"}
-{"/procedure_size":37,"/rva":822283,"/size":37,"/vaddr":6443273227,"@id":"`CDXGIOutput::GetDisplaySurfaceDataForDIB'::`1'::catch$11"}
+{"/procedure_size":37,"/rva":822443,"/size":37,"/vaddr":6443273387,"@id":"`CDXGIOutput::GetDisplaySurfaceDataForDIB'::`1'::catch$11"}

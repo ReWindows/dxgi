@@ -9,8 +9,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":145440,"/size":5136,"@id":"?FlipPresentToDWM@CDXGISwapChain@@IEAAJPEBU?$SPresentArgsCore@UCDXGISwapChainWrapper@@@@IIAEAIIPEBUtagRECT@@PEBUDXGI_SCROLL_RECT@@AEBUDXGI_INTERNAL_CONTENT_PROTECTION@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":277516,"/size":40,"@id":"?UseHybridCrossAdapterDirectFlip@CDXGISwapChain@@AEBA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":347584,"/size":192,"@id":"?WaitForVBlankOrObjects@CDXGIOutput@@UEAAJIPEBQEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":805412,"/size":448,"@id":"AslpFileLargeGetCrcChecksum"}
+{"/cfg_edges":[],"/instructions":[],"/rva":805572,"/size":448,"@id":"AslpFileLargeGetCrcChecksum"}
 {"/cfg_edges":[],"/instructions":[],"/rva":705180,"/size":612,"@id":"SdbpCheckAttribute"}
 {"/cfg_edges":[],"/instructions":[],"/rva":471034,"/size":18,"@id":"__imp_load_CoInitializeEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":812312,"/size":12,"@id":"`CDXGISwapChain::InitEffects'::`1'::dtor$3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":807120,"/size":12,"@id":"`CDXGISwapChain::PresentImpl'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":812472,"/size":12,"@id":"`CDXGISwapChain::InitEffects'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":807280,"/size":12,"@id":"`CDXGISwapChain::PresentImpl'::`1'::dtor$0"}

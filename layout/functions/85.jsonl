@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":496092,"/size":148,"@id":"??$StretchScanline@$09$0FF@@@YAXPEAEII0II@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":358248,"/size":32,"@id":"??1?$ProcessLocalStorage@VFeatureStateData@details_abi@wil@@@details_abi@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":709440,"/size":48,"@id":"??1SyncLockExclusive@Details@Wrappers@WRL@Microsoft@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":709488,"/size":48,"@id":"??1SyncLockExclusive@Details@Wrappers@WRL@Microsoft@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":363644,"/size":20,"@id":"??A?$vector@UDISPLAYCONFIG_PATH_INFO@@V?$allocator@UDISPLAYCONFIG_PATH_INFO@@@std@@@std@@QEAAAEAUDISPLAYCONFIG_PATH_INFO@@_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":552196,"/size":60,"@id":"??RAsyncActionCompletedHandler@Foundation@Windows@winrt@@QEBA@AEBUIAsyncAction@123@AEBW4AsyncStatus@123@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":488864,"/size":16,"@id":"?AddRef@?$CComObject@VCDXGIAdapter@@@ATL@@W7EAAKXZ"}
@@ -15,4 +15,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":466443,"/size":12,"@id":"GetProcAddress"}
 {"/cfg_edges":[],"/instructions":[],"/rva":102280,"/size":64,"@id":"McGenEventRegister_EtwEventRegister"}
 {"/cfg_edges":[],"/instructions":[],"/rva":467832,"/size":18,"@id":"__imp_load_OpenSCManagerA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":810370,"/size":12,"@id":"`CDXGIFactory::SampleAdapters'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":810530,"/size":12,"@id":"`CDXGIFactory::SampleAdapters'::`1'::dtor$0"}

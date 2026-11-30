@@ -12,5 +12,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":443780,"/size":120,"@id":"AslFileFreeAttributes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":704404,"/size":80,"@id":"SdbpRemoveSDBLookupEntry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":447252,"/size":48,"@id":"__scrt_dllmain_crt_thread_attach"}
-{"/cfg_edges":[],"/instructions":[],"/rva":819208,"/size":12,"@id":"`CDXGISwapChain::EffectsInfo::WaitForIdle'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":829080,"/size":12,"@id":"`CSREffectDx12::InitializeSREngine'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":819368,"/size":12,"@id":"`CDXGISwapChain::EffectsInfo::WaitForIdle'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":829240,"/size":12,"@id":"`CSREffectDx12::InitializeSREngine'::`1'::dtor$1"}

@@ -8,10 +8,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":635832,"/size":60,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_CompSwapchainRenderAndPresentSync@@@details@wil@@QEAA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":577368,"/size":208,"@id":"?clear@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":469541,"/size":139,"@id":"__imp_load_XboxGetMultiplaneOverlayPriority"}
-{"/cfg_edges":[],"/instructions":[],"/rva":814870,"/size":30,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIAdapter4>::SetPrivateDataHelper'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":812064,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$20"}
-{"/cfg_edges":[],"/instructions":[],"/rva":809536,"/size":48,"@id":"`CDXGISwapChain::PresentImplCore'::`1'::dtor$3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":822769,"/size":12,"@id":"`CLazyModule::DCompositionInfo::DCompositionInfo'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":823870,"/size":47,"@id":"`wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::clear_all_apartments_async$_ResumeCoro$1'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":815030,"/size":30,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIAdapter4>::SetPrivateDataHelper'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":812224,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$20"}
+{"/cfg_edges":[],"/instructions":[],"/rva":809696,"/size":48,"@id":"`CDXGISwapChain::PresentImplCore'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":822929,"/size":12,"@id":"`CLazyModule::DCompositionInfo::DCompositionInfo'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":824030,"/size":47,"@id":"`wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::clear_all_apartments_async$_ResumeCoro$1'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":695228,"/size":136,"@id":"wil_details_FeatureReporting_ReportUsageToServiceDirect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":253984,"/size":160,"@id":"wil_details_MapReportingKind"}

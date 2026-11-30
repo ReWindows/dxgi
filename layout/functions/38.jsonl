@@ -9,6 +9,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":461124,"/size":84,"@id":"IsDwmpDxgiIsThreadDesktopCompositedPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":409232,"/size":304,"@id":"SdbpGetSystemSdbFilePath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":471237,"/size":18,"@id":"__imp_load_CoGetApartmentType"}
-{"/cfg_edges":[],"/instructions":[],"/rva":810406,"/size":30,"@id":"`CDXGIFactory::SampleAdapters'::`1'::catch$5"}
-{"/cfg_edges":[],"/instructions":[],"/rva":818576,"/size":12,"@id":"`CDXGISwapChain::WaitForFenceOnCPU'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":821337,"/size":54,"@id":"`wil::details::ResultFromCaughtException_CppWinRt'::`1'::catch$9"}
+{"/cfg_edges":[],"/instructions":[],"/rva":810566,"/size":30,"@id":"`CDXGIFactory::SampleAdapters'::`1'::catch$5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":818736,"/size":12,"@id":"`CDXGISwapChain::WaitForFenceOnCPU'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":821497,"/size":54,"@id":"`wil::details::ResultFromCaughtException_CppWinRt'::`1'::catch$9"}

@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":375072,"/size":724,"@id":"??$GetDisplayModeListImpl@UDXGI_MODE_DESC@@@CDXGIOutput@@QEAAJW4DXGI_FORMAT@@IPEAIPEAUDXGI_MODE_DESC@@_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":386704,"/size":48,"@id":"??1SyncLockShared@Details@Wrappers@WRL@Microsoft@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":593744,"/size":16,"@id":"?AddRef@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WHI@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":719472,"/size":192,"@id":"?Cleanup@CRenderPassQuad@RenderPassDx12@@QEAAX_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":719584,"/size":192,"@id":"?Cleanup@CRenderPassQuad@RenderPassDx12@@QEAAX_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":104088,"/size":564,"@id":"?CreateWindowedProxyWorker@CDXGISwapChain@@IEAAXPEBIIAEBUBACK_BUFFER_DESC@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":160512,"/size":1816,"@id":"?FinalRelease@CDXGISwapChain@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":489248,"/size":236,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_UMADedicatedMemoryShim@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
@@ -9,5 +9,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":403536,"/size":16,"@id":"?UCAddUse@?$CUseCountedObject@VCD3D12Fence@@@@UEAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":545084,"/size":68,"@id":"?linearToGamma@@YAMM@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":467500,"/size":139,"@id":"__imp_load_D3DKMTSetProperties"}
-{"/cfg_edges":[],"/instructions":[],"/rva":808882,"/size":12,"@id":"`CDXGISwapChain::GetContainingOutputImpl'::`1'::dtor$3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":813137,"/size":36,"@id":"`std::vector<unsigned char,std::allocator<unsigned char> >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":809042,"/size":12,"@id":"`CDXGISwapChain::GetContainingOutputImpl'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":813297,"/size":36,"@id":"`std::vector<unsigned char,std::allocator<unsigned char> >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$0"}

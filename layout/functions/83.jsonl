@@ -12,7 +12,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":635212,"/size":20,"@id":"?SupportsDeferredWait@EffectsInfo@CDXGISwapChain@@QEAA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":635892,"/size":60,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_DisplayBugBundle_2501@@@details@wil@@QEAA_NW4ReportingKind@3@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":704656,"/size":176,"@id":"InitOnceGetStringTableOffset"}
-{"/cfg_edges":[],"/instructions":[],"/rva":808190,"/size":12,"@id":"`CDXGIBaseAdapter::CDXGIBaseAdapter'::`1'::dtor$4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":817849,"/size":41,"@id":"`CDXGISwapChainDWMClass<CDXGISwapChainDWMLegacy>::_Cache'::`1'::fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":822875,"/size":16,"@id":"`CLazyModule::DCompositionInfo::DCompositionInfo'::`1'::dtor$5"}
-{"/cfg_edges":[],"/instructions":[],"/rva":821277,"/size":54,"@id":"`wil::details::ResultFromCaughtException_CppWinRt'::`1'::catch$8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":808350,"/size":12,"@id":"`CDXGIBaseAdapter::CDXGIBaseAdapter'::`1'::dtor$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":818009,"/size":41,"@id":"`CDXGISwapChainDWMClass<CDXGISwapChainDWMLegacy>::_Cache'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":823035,"/size":16,"@id":"`CLazyModule::DCompositionInfo::DCompositionInfo'::`1'::dtor$5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":821437,"/size":54,"@id":"`wil::details::ResultFromCaughtException_CppWinRt'::`1'::catch$8"}

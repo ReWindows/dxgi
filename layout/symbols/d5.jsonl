@@ -6,12 +6,12 @@
 {"/rva":376444,"/size":108,"/vaddr":6442827388,"@id":"??1CETWEvent_IDXGISwapChain_ResizeBuffers@@QEAA@XZ"}
 {"/rva":848448,"/size":0,"/vaddr":6443299392,"@id":"??_7?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@6BIUseCounted2@@@"}
 {"/rva":898916,"/size":0,"/vaddr":6443349860,"@id":"??_C@_06HCAKHJJK@Height@"}
-{"/rva":954744,"/size":0,"/vaddr":6443405688,"@id":"??_C@_0BH@OPOBNJHD@AslDoesFileExistNtPath@"}
+{"/rva":954792,"/size":0,"/vaddr":6443405736,"@id":"??_C@_0BH@OPOBNJHD@AslDoesFileExistNtPath@"}
 {"/rva":899224,"/size":0,"/vaddr":6443350168,"@id":"??_C@_0CD@LHLBBGDM@Failed?5to?5acquire?5mode?5change?5l@"}
-{"/rva":947728,"/size":0,"/vaddr":6443398672,"@id":"??_C@_0EG@IMLMNFLM@Enumerated?5variant?5?$CFd?3?5ID?5?$CFd?0?5R@"}
+{"/rva":947776,"/size":0,"/vaddr":6443398720,"@id":"??_C@_0EG@IMLMNFLM@Enumerated?5variant?5?$CFd?3?5ID?5?$CFd?0?5R@"}
 {"/rva":891936,"/size":0,"/vaddr":6443342880,"@id":"??_C@_0M@NIAMCPON@SymFromName@"}
 {"/rva":474912,"/size":0,"/vaddr":6442925856,"@id":"??_E?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAAPEAXI@Z"}
-{"/rva":746080,"/size":336,"/vaddr":6443197024,"@id":"?Cleanup@CSREffectDx12@@UEAAX_N@Z"}
+{"/rva":746240,"/size":336,"/vaddr":6443197184,"@id":"?Cleanup@CSREffectDx12@@UEAAX_N@Z"}
 {"/rva":364848,"/size":76,"/vaddr":6442815792,"@id":"?CloseKernelHandle@CDXGIAdapter@@UEAAJPEAX@Z"}
 {"/rva":250384,"/size":32,"/vaddr":6442701328,"@id":"?EnsureSubscribedToFeatureConfigurationChanges@details@wil@@YAIXZ"}
 {"/rva":246756,"/size":52,"/vaddr":6442697700,"@id":"?GetLastErrorFailHr@details@wil@@YAJXZ"}
@@ -34,5 +34,5 @@
 {"/rva":1123104,"/size":0,"/vaddr":6443574048,"@id":"__imp_SelectObject"}
 {"/rva":463825,"/size":139,"/vaddr":6442914769,"@id":"__imp_load_ReleaseDC"}
 {"/rva":895328,"/size":0,"/vaddr":6443346272,"@id":"__sz_api_ms_win_core_winrt_error_l1_1_1_dll"}
-{"/procedure_size":40,"/rva":812143,"/size":40,"/vaddr":6443263087,"@id":"`CD3D12Device::WaitForFence'::`1'::catch$1"}
-{"/procedure_size":19,"/rva":817430,"/size":19,"/vaddr":6443268374,"@id":"`CDXGISwapChain::HybridInfo::HybridInfo'::`1'::dtor$5"}
+{"/procedure_size":40,"/rva":812303,"/size":40,"/vaddr":6443263247,"@id":"`CD3D12Device::WaitForFence'::`1'::catch$1"}
+{"/procedure_size":19,"/rva":817590,"/size":19,"/vaddr":6443268534,"@id":"`CDXGISwapChain::HybridInfo::HybridInfo'::`1'::dtor$5"}

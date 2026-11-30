@@ -16,6 +16,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":456160,"/size":192,"@id":"DetourCodeFromPointer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":684512,"/size":224,"@id":"SdbpCheckContainment"}
 {"/cfg_edges":[],"/instructions":[],"/rva":462079,"/size":18,"@id":"__imp_load_EnumDisplayMonitors"}
-{"/cfg_edges":[],"/instructions":[],"/rva":825406,"/size":12,"@id":"`CDXGIFactory::ApplyDynamicSwitchPreference'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":810149,"/size":12,"@id":"`CDXGIFactory::FinalConstruct'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":825566,"/size":12,"@id":"`CDXGIFactory::ApplyDynamicSwitchPreference'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":810309,"/size":12,"@id":"`CDXGIFactory::FinalConstruct'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":386160,"/size":12,"@id":"`dynamic initializer for 'g_CompatStringCache''"}

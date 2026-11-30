@@ -13,12 +13,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":572032,"/size":16,"@id":"?ShouldExitThread@?$ThreadAffinitizedWorkerThread@W4MUTEX_COMMANDS@@@@MEAA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":544352,"/size":240,"@id":"?TakeOwnership@CDXGIOutput@@UEAAJPEAUIUnknown@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":641100,"/size":260,"@id":"?search@input_archive@tson@@AEAA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":788476,"/size":108,"@id":"AslStringXmlSanitize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":788636,"/size":108,"@id":"AslStringXmlSanitize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":461452,"/size":205,"@id":"IsDwmSetWindowAttributePresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":704484,"/size":172,"@id":"SdbFindNextTag"}
-{"/cfg_edges":[],"/instructions":[],"/rva":810111,"/size":32,"@id":"`ATL::CComCriticalSection::Init'::`1'::filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":818979,"/size":30,"@id":"`CD3D12Device::CreateFence'::`1'::catch$8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":809004,"/size":12,"@id":"`CDXGIOutputDuplication::AcquireNextFrame'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":815369,"/size":12,"@id":"`std::_Hash<std::_Umap_traits<SGuid,CPrivateData,std::_Uhash_compare<SGuid,std::hash<SGuid>,std::equal_to<SGuid> >,std::allocator<std::pair<SGuid const ,CPrivateData> >,0> >::emplace<std::pair<_GUID,CPrivateData> >'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":826562,"/size":59,"@id":"`std::vector<ATL::CComPtr<ID3D12DescriptorHeap>,std::allocator<ATL::CComPtr<ID3D12DescriptorHeap> > >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":811100,"/size":36,"@id":"`std::vector<enum DXGI_DETOUR_CALL_ID,std::allocator<enum DXGI_DETOUR_CALL_ID> >::_Emplace_reallocate<enum DXGI_DETOUR_CALL_ID const &>'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":810271,"/size":32,"@id":"`ATL::CComCriticalSection::Init'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":819139,"/size":30,"@id":"`CD3D12Device::CreateFence'::`1'::catch$8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":809164,"/size":12,"@id":"`CDXGIOutputDuplication::AcquireNextFrame'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":815529,"/size":12,"@id":"`std::_Hash<std::_Umap_traits<SGuid,CPrivateData,std::_Uhash_compare<SGuid,std::hash<SGuid>,std::equal_to<SGuid> >,std::allocator<std::pair<SGuid const ,CPrivateData> >,0> >::emplace<std::pair<_GUID,CPrivateData> >'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":826722,"/size":59,"@id":"`std::vector<ATL::CComPtr<ID3D12DescriptorHeap>,std::allocator<ATL::CComPtr<ID3D12DescriptorHeap> > >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":811260,"/size":36,"@id":"`std::vector<enum DXGI_DETOUR_CALL_ID,std::allocator<enum DXGI_DETOUR_CALL_ID> >::_Emplace_reallocate<enum DXGI_DETOUR_CALL_ID const &>'::`1'::catch$0"}

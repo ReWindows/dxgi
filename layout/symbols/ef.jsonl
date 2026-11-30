@@ -1,5 +1,5 @@
-{"/procedure_size":92,"/rva":744432,"/size":92,"/vaddr":6443195376,"@id":"<lambda_fc495f93e7d916ff11cf6448a90295b6>::operator()"}
-{"/rva":717952,"/size":84,"/vaddr":6443168896,"@id":"??$_Uninitialized_fill_n@V?$allocator@I@std@@@std@@YAPEAIPEAI_KAEBIAEAV?$allocator@I@0@@Z"}
+{"/procedure_size":92,"/rva":744592,"/size":92,"/vaddr":6443195536,"@id":"<lambda_fc495f93e7d916ff11cf6448a90295b6>::operator()"}
+{"/rva":718064,"/size":84,"/vaddr":6443169008,"@id":"??$_Uninitialized_fill_n@V?$allocator@I@std@@@std@@YAPEAIPEAI_KAEBIAEAV?$allocator@I@0@@Z"}
 {"/rva":326288,"/size":0,"/vaddr":6442777232,"@id":"??1?$CComPtr@UIDXGIDevice2@@@ATL@@QEAA@XZ"}
 {"/rva":326288,"/size":0,"/vaddr":6442777232,"@id":"??1?$CComPtr@UIDXGIResource@@@ATL@@QEAA@XZ"}
 {"/rva":54956,"/size":0,"/vaddr":6442505900,"@id":"??1?$CComPtrBase@UID3D11Device1@@@ATL@@QEAA@XZ"}
@@ -10,11 +10,11 @@
 {"/rva":913380,"/size":0,"/vaddr":6443364324,"@id":"??_C@_05EFCIJCKE@GetDC@"}
 {"/rva":902808,"/size":0,"/vaddr":6443353752,"@id":"??_C@_08PKNMCIHL@AppOnHMD@"}
 {"/rva":911352,"/size":0,"/vaddr":6443362296,"@id":"??_C@_0BB@DGMIMGAI@ASTC_12X12_UNORM@"}
-{"/rva":954176,"/size":0,"/vaddr":6443405120,"@id":"??_C@_0CA@NNDPHLIO@FilePath?3?5?8?$CFws?8?5?5Pattern?3?5?8?$CFws?8@"}
-{"/rva":959912,"/size":0,"/vaddr":6443410856,"@id":"??_C@_0CH@FAEAGNAP@AslpFileQueryVersionString?5fail@"}
+{"/rva":954224,"/size":0,"/vaddr":6443405168,"@id":"??_C@_0CA@NNDPHLIO@FilePath?3?5?8?$CFws?8?5?5Pattern?3?5?8?$CFws?8@"}
+{"/rva":959960,"/size":0,"/vaddr":6443410904,"@id":"??_C@_0CH@FAEAGNAP@AslpFileQueryVersionString?5fail@"}
 {"/rva":888408,"/size":0,"/vaddr":6443339352,"@id":"??_C@_0CL@PMMBPIOK@D3DKMTQueryVidPnExclusiveOwners@"}
 {"/rva":914392,"/size":0,"/vaddr":6443365336,"@id":"??_C@_0DL@CHKJMHHK@SdbpResolveInitSdbPath?5failed?5t@"}
-{"/rva":744944,"/size":1136,"/vaddr":6443195888,"@id":"?CheckSupport@CSREffectDx12@@SAJW4DXGI_EFFECT_TYPE@@QEAX_KPEAX2@Z"}
+{"/rva":745104,"/size":1136,"/vaddr":6443196048,"@id":"?CheckSupport@CSREffectDx12@@SAJW4DXGI_EFFECT_TYPE@@QEAX_KPEAX2@Z"}
 {"/rva":561200,"/size":336,"/vaddr":6443012144,"@id":"?GetCachedVariantState@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_SwapEffectUpgradeCompatTracking@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
 {"/rva":644800,"/size":32,"/vaddr":6443095744,"@id":"?GetParent@CDXGISwapChainDWMLegacy@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":396028,"/size":208,"/vaddr":6442846972,"@id":"?InitThread@?$ThreadAffinitizedWorkerThread@W4MUTEX_COMMANDS@@@@IEAAJXZ"}
@@ -30,10 +30,10 @@
 {"/rva":704240,"/size":164,"/vaddr":6443155184,"@id":"SdbpGetProcessHostGuestArchitectures"}
 {"/rva":888936,"/size":0,"/vaddr":6443339880,"@id":"_GUID_50c7f8e9_a63f_4035_9801_b96e733347de"}
 {"/rva":875432,"/size":0,"/vaddr":6443326376,"@id":"_GUID_7778752f_5de8_4589_9b5f_cabad2b25b95"}
-{"/rva":1034288,"/size":0,"/vaddr":6443485232,"@id":"_TI3?AVbad_any_cast@std@@"}
-{"/rva":1046660,"/size":0,"/vaddr":6443497604,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-libraryloader-l1-2-1"}
-{"/rva":1046220,"/size":0,"/vaddr":6443497164,"@id":"__IMPORT_DESCRIPTOR_msvcp_win"}
+{"/rva":1034440,"/size":0,"/vaddr":6443485384,"@id":"_TI3?AVbad_any_cast@std@@"}
+{"/rva":1046820,"/size":0,"/vaddr":6443497764,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-libraryloader-l1-2-1"}
+{"/rva":1046380,"/size":0,"/vaddr":6443497324,"@id":"__IMPORT_DESCRIPTOR_msvcp_win"}
 {"/rva":865768,"/size":0,"/vaddr":6443316712,"@id":"__guard_xfg_dispatch_icall_fptr"}
-{"/rva":963156,"/size":0,"/vaddr":6443414100,"@id":"__real@427c0000"}
-{"/procedure_size":71,"/rva":821034,"/size":71,"/vaddr":6443271978,"@id":"`wil::details::ResultFromCaughtException_CppWinRt'::`1'::catch$5"}
-{"/procedure_size":44,"/rva":823016,"/size":44,"/vaddr":6443273960,"@id":"`winrt::impl::produce<std::experimental::coroutine_traits<winrt::Windows::Foundation::IAsyncAction,wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *>::promise_type,winrt::Windows::Foundation::IAsyncInfo>::Cancel'::`1'::catch$0"}
+{"/rva":963204,"/size":0,"/vaddr":6443414148,"@id":"__real@427c0000"}
+{"/procedure_size":71,"/rva":821194,"/size":71,"/vaddr":6443272138,"@id":"`wil::details::ResultFromCaughtException_CppWinRt'::`1'::catch$5"}
+{"/procedure_size":44,"/rva":823176,"/size":44,"/vaddr":6443274120,"@id":"`winrt::impl::produce<std::experimental::coroutine_traits<winrt::Windows::Foundation::IAsyncAction,wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *>::promise_type,winrt::Windows::Foundation::IAsyncInfo>::Cancel'::`1'::catch$0"}

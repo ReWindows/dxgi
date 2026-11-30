@@ -11,9 +11,9 @@
 {"/rva":924272,"/size":0,"/vaddr":6443375216,"@id":"??_C@_0BF@BPPGAGIB@Error?5reading?5buffer@"}
 {"/rva":880368,"/size":0,"/vaddr":6443331312,"@id":"??_C@_0BF@DGEDNFJE@DisableBufferUpgrade@"}
 {"/rva":916040,"/size":0,"/vaddr":6443366984,"@id":"??_C@_0BK@JNHKJALB@Failed?5to?5allocate?5memory@"}
-{"/rva":949768,"/size":0,"/vaddr":6443400712,"@id":"??_C@_0BM@PCMBBFBD@Created?5queue?5for?5SR?5engine@"}
+{"/rva":949816,"/size":0,"/vaddr":6443400760,"@id":"??_C@_0BM@PCMBBFBD@Created?5queue?5for?5SR?5engine@"}
 {"/rva":923528,"/size":0,"/vaddr":6443374472,"@id":"??_C@_0DF@OGEFBPKL@SdbGetPathCustomSdb?5failed?5to?5g@"}
-{"/rva":962560,"/size":0,"/vaddr":6443413504,"@id":"??_C@_0EK@BBGMMJCF@AslpFileLargeGetChecksumAttribu@"}
+{"/rva":962608,"/size":0,"/vaddr":6443413552,"@id":"??_C@_0EK@BBGMMJCF@AslpFileLargeGetChecksumAttribu@"}
 {"/rva":593680,"/size":32,"/vaddr":6443044624,"@id":"?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WNA@EAAKXZ"}
 {"/rva":395232,"/size":352,"/vaddr":6442846176,"@id":"?ApplyHighDPIAwareShim@@YA_NPEAUHMONITOR__@@@Z"}
 {"/rva":341632,"/size":164,"/vaddr":6442792576,"@id":"?CheckDirectFlipSupport@CDXGISwapChain@@UEAAJIPEAUIDXGIResource@@PEAH@Z"}
@@ -28,7 +28,7 @@
 {"/rva":1078792,"/size":0,"/vaddr":6443529736,"@id":"Feature_TestConfNum__private_reporting"}
 {"/rva":1122760,"/size":0,"/vaddr":6443573704,"@id":"__imp_MsgWaitForMultipleObjects"}
 {"/rva":865648,"/size":0,"/vaddr":6443316592,"@id":"__imp_ZwCreateSection"}
-{"/rva":963164,"/size":0,"/vaddr":6443414108,"@id":"__real@43160000"}
+{"/rva":963212,"/size":0,"/vaddr":6443414156,"@id":"__real@43160000"}
 {"/rva":464253,"/size":0,"/vaddr":6442915197,"@id":"__tailMerge_ext_ms_win_ntuser_sysparams_ext_l1_1_1_dll"}
-{"/procedure_size":44,"/rva":823406,"/size":44,"/vaddr":6443274350,"@id":"`winrt::impl::produce<std::experimental::coroutine_traits<winrt::Windows::Foundation::IAsyncAction,wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *>::promise_type,winrt::Windows::Foundation::IAsyncAction>::GetResults'::`1'::catch$1"}
+{"/procedure_size":44,"/rva":823566,"/size":44,"/vaddr":6443274510,"@id":"`winrt::impl::produce<std::experimental::coroutine_traits<winrt::Windows::Foundation::IAsyncAction,wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *>::promise_type,winrt::Windows::Foundation::IAsyncAction>::GetResults'::`1'::catch$1"}
 {"/procedure_size":12,"/rva":386304,"/size":12,"/vaddr":6442837248,"@id":"wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''"}

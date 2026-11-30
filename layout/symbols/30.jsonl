@@ -8,7 +8,7 @@
 {"/rva":882192,"/size":0,"/vaddr":6443333136,"@id":"??_C@_1CO@LBFGEKON@?$AAD?$AAi?$AAs?$AAa?$AAb?$AAl?$AAe?$AAD?$AAo?$AAu?$AAb?$AAl?$AAe?$AAQ?$AAu@"}
 {"/rva":159792,"/size":0,"/vaddr":6442610736,"@id":"??_E?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@UEAAPEAXI@Z"}
 {"/rva":1063096,"/size":0,"/vaddr":6443514040,"@id":"??_R0?AUhresult_illegal_state_change@winrt@@@8"}
-{"/rva":963784,"/size":0,"/vaddr":6443414728,"@id":"??_R1A@?0A@EA@bad_alloc@std@@8"}
+{"/rva":963912,"/size":0,"/vaddr":6443414856,"@id":"??_R1A@?0A@EA@bad_alloc@std@@8"}
 {"/rva":96120,"/size":232,"/vaddr":6442547064,"@id":"?InsertNotificationRecord@NotificationRegistry@@AEAAJPEAUNotificationRecord@1@_NAEAK@Z"}
 {"/rva":630640,"/size":28,"/vaddr":6443081584,"@id":"?QueryInterface@CPublicUseCountWatcher@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":568272,"/size":60,"/vaddr":6443019216,"@id":"?QueryInterface@marshaler@?1??make_marshaler@impl@winrt@@YAHPEAUtype@?$abi@UIUnknown@Foundation@Windows@winrt@@X@34@PEAPEAX@Z@UEAAHAEBUguid@4@1@Z"}
@@ -18,11 +18,11 @@
 {"/rva":863824,"/size":0,"/vaddr":6443314768,"@id":"__imp_RegNotifyChangeKeyValue"}
 {"/rva":864512,"/size":0,"/vaddr":6443315456,"@id":"__imp__wcsicmp"}
 {"/rva":464960,"/size":18,"/vaddr":6442915904,"@id":"__imp_load_SetWindowDisplayAffinity"}
-{"/procedure_size":12,"/rva":809850,"/size":12,"/vaddr":6443260794,"@id":"`CDXGIFactory::CreateSwapChainImpl'::`1'::dtor$3"}
-{"/procedure_size":12,"/rva":814295,"/size":12,"/vaddr":6443265239,"@id":"`CDXGIOutput::TakeOwnershipImpl'::`1'::dtor$1"}
-{"/procedure_size":12,"/rva":812764,"/size":12,"/vaddr":6443263708,"@id":"`CDXGISwapChain::BindToDwm'::`1'::dtor$2"}
-{"/procedure_size":39,"/rva":814250,"/size":39,"/vaddr":6443265194,"@id":"`CDXGISwapChain::CreateFullscreenObjects'::`1'::dtor$2"}
-{"/procedure_size":12,"/rva":828652,"/size":12,"/vaddr":6443279596,"@id":"`CPaperWhiteBrightnessListener::RegisterCallback'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":828178,"/size":12,"/vaddr":6443279122,"@id":"`std::map<std::basic_string<char,std::char_traits<char>,std::allocator<char> >,std::vector<unsigned long,std::allocator<unsigned long> >,std::less<std::basic_string<char,std::char_traits<char>,std::allocator<char> > >,std::allocator<std::pair<std::basic_string<char,std::char_traits<char>,std::allocator<char> > const ,std::vector<unsigned long,std::allocator<unsigned long> > > > >::_Try_emplace<std::basic_string<char,std::char_traits<char>,std::allocator<char> > const &>'::`1'::dtor$1"}
-{"/procedure_size":39,"/rva":822543,"/size":39,"/vaddr":6443273487,"@id":"`std::vector<unsigned short,std::allocator<unsigned short> >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$0"}
+{"/procedure_size":12,"/rva":810010,"/size":12,"/vaddr":6443260954,"@id":"`CDXGIFactory::CreateSwapChainImpl'::`1'::dtor$3"}
+{"/procedure_size":12,"/rva":814455,"/size":12,"/vaddr":6443265399,"@id":"`CDXGIOutput::TakeOwnershipImpl'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":812924,"/size":12,"/vaddr":6443263868,"@id":"`CDXGISwapChain::BindToDwm'::`1'::dtor$2"}
+{"/procedure_size":39,"/rva":814410,"/size":39,"/vaddr":6443265354,"@id":"`CDXGISwapChain::CreateFullscreenObjects'::`1'::dtor$2"}
+{"/procedure_size":12,"/rva":828812,"/size":12,"/vaddr":6443279756,"@id":"`CPaperWhiteBrightnessListener::RegisterCallback'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":828338,"/size":12,"/vaddr":6443279282,"@id":"`std::map<std::basic_string<char,std::char_traits<char>,std::allocator<char> >,std::vector<unsigned long,std::allocator<unsigned long> >,std::less<std::basic_string<char,std::char_traits<char>,std::allocator<char> > >,std::allocator<std::pair<std::basic_string<char,std::char_traits<char>,std::allocator<char> > const ,std::vector<unsigned long,std::allocator<unsigned long> > > > >::_Try_emplace<std::basic_string<char,std::char_traits<char>,std::allocator<char> > const &>'::`1'::dtor$1"}
+{"/procedure_size":39,"/rva":822703,"/size":39,"/vaddr":6443273647,"@id":"`std::vector<unsigned short,std::allocator<unsigned short> >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$0"}
 {"/rva":494720,"/size":240,"/vaddr":6442945664,"@id":"wil_details_FeatureReporting_IncrementOpportunityInCache"}

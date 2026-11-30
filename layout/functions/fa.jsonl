@@ -8,7 +8,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":400016,"/size":44,"@id":"?Release@SwapChainAssistant@@UEAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":17296,"/size":160,"@id":"?SetSyncRefreshCountWaitTarget@CDXGIOutput@@UEAAJI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":466280,"/size":12,"@id":"HeapAlloc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":821667,"/size":40,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIOutput6>::SetPrivateDataHelper'::`1'::catch$7"}
-{"/cfg_edges":[],"/instructions":[],"/rva":811627,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":809696,"/size":12,"@id":"`CDXGISwapChain::PresentImplCore'::`1'::dtor$28"}
-{"/cfg_edges":[],"/instructions":[],"/rva":811012,"/size":12,"@id":"`std::list<NotificationRegistry::NotificationRecord,std::allocator<NotificationRegistry::NotificationRecord> >::_Emplace<NotificationRegistry::NotificationRecord>'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":821827,"/size":40,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIOutput6>::SetPrivateDataHelper'::`1'::catch$7"}
+{"/cfg_edges":[],"/instructions":[],"/rva":811787,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":809856,"/size":12,"@id":"`CDXGISwapChain::PresentImplCore'::`1'::dtor$28"}
+{"/cfg_edges":[],"/instructions":[],"/rva":811172,"/size":12,"@id":"`std::list<NotificationRegistry::NotificationRecord,std::allocator<NotificationRegistry::NotificationRecord> >::_Emplace<NotificationRegistry::NotificationRecord>'::`1'::dtor$1"}

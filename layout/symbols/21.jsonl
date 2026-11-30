@@ -12,14 +12,14 @@
 {"/rva":249584,"/size":352,"/vaddr":6442700528,"@id":"?ReportVariantUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_BufferUpgrades@@@details@wil@@QEAAX_NW4Variant_DXGI_BufferUpgrades@@W4VariantReportingKind@3@_K@Z"}
 {"/rva":396000,"/size":0,"/vaddr":6442846944,"@id":"?Unmap@CSourceBitsDIBSection@@UEAAXXZ"}
 {"/rva":896696,"/size":0,"/vaddr":6443347640,"@id":"EventCreateSwapChain"}
-{"/rva":1033960,"/size":0,"/vaddr":6443484904,"@id":"_TI2?AUhresult_illegal_delegate_assignment@winrt@@"}
+{"/rva":1034112,"/size":0,"/vaddr":6443485056,"@id":"_TI2?AUhresult_illegal_delegate_assignment@winrt@@"}
 {"/rva":863288,"/size":0,"/vaddr":6443314232,"@id":"__imp_CloseHandle"}
 {"/rva":1122464,"/size":0,"/vaddr":6443573408,"@id":"__imp_CoTaskMemFree"}
 {"/rva":864984,"/size":0,"/vaddr":6443315928,"@id":"__imp_GetSidSubAuthority"}
-{"/procedure_size":12,"/rva":818915,"/size":12,"/vaddr":6443269859,"@id":"`CLazyModule::DCompositionInfo::SetSwapChain'::`1'::dtor$2"}
-{"/procedure_size":12,"/rva":819226,"/size":12,"/vaddr":6443270170,"@id":"`SREffectRenderPassDx12::CDSRProvider::GetDSRDevice'::`1'::dtor$3"}
+{"/procedure_size":12,"/rva":819075,"/size":12,"/vaddr":6443270019,"@id":"`CLazyModule::DCompositionInfo::SetSwapChain'::`1'::dtor$2"}
+{"/procedure_size":12,"/rva":819386,"/size":12,"/vaddr":6443270330,"@id":"`SREffectRenderPassDx12::CDSRProvider::GetDSRDevice'::`1'::dtor$3"}
 {"/procedure_size":16,"/rva":385568,"/size":16,"/vaddr":6442836512,"@id":"`dynamic atexit destructor for 'g_Telemetry''"}
-{"/procedure_size":12,"/rva":822588,"/size":12,"/vaddr":6443273532,"@id":"`std::map<HWND__ *,bool,std::less<HWND__ *>,std::allocator<std::pair<HWND__ * const,bool> > >::_Try_emplace<HWND__ * const &>'::`1'::dtor$2"}
+{"/procedure_size":12,"/rva":822748,"/size":12,"/vaddr":6443273692,"@id":"`std::map<HWND__ *,bool,std::less<HWND__ *>,std::allocator<std::pair<HWND__ * const,bool> > >::_Try_emplace<HWND__ * const &>'::`1'::dtor$2"}
 {"/rva":1066928,"/size":0,"/vaddr":6443517872,"@id":"g_wil_details_internalGetFeatureVariant"}
 {"/procedure_size":29,"/rva":445904,"/size":29,"/vaddr":6442896848,"@id":"initialize_msvcrt_compatibility"}
 {"/rva":863200,"/size":0,"/vaddr":6443314144,"@id":"api-ms-win-core-errorhandling-l1-1-0_NULL_THUNK_DATA"}

@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":398904,"/size":664,"@id":"??$GetDisplayModeListImpl@UDXGI_MODE_DESC1@@@CDXGIOutput@@QEAAJW4DXGI_FORMAT@@IPEAIPEAUDXGI_MODE_DESC1@@_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":264404,"/size":52,"@id":"??0heap_buffer@details_abi@wil@@QEAA@$$QEAU012@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":666452,"/size":68,"@id":"??1?$CUseCountedObject@VCD3D12Resource@@@@UEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":736384,"/size":300,"@id":"??1CShaderRenderPass@SREffectRenderPassDx12@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":736544,"/size":300,"@id":"??1CShaderRenderPass@SREffectRenderPassDx12@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":470380,"/size":84,"@id":"??2@YAPEAX_KW4align_val_t@std@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":667184,"/size":16,"@id":"?AddRef@?$CUseCountedObject@VCD3D12Resource@@@@WBI@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":748076,"/size":688,"@id":"?CreateResources@CShaderResourceBuilder@SREffectRenderPassDx12@@AEAAJI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":748236,"/size":688,"@id":"?CreateResources@CShaderResourceBuilder@SREffectRenderPassDx12@@AEAAJI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":490424,"/size":232,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_VendorId_Shim@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":530712,"/size":216,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_WOSFixes@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":477636,"/size":204,"@id":"?GetThreadLocalDataCache@details_abi@wil@@YAPEAUThreadLocalData@12@_N@Z"}

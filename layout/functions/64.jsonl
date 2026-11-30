@@ -15,8 +15,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":614432,"/size":64,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_IddCx_1_11_D3d12@@@details@wil@@QEAA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":639664,"/size":36,"@id":"?reset@?$com_ptr_t@V?$merged_data@U_tip_DxgiEffectsTipTest@DxgiTipTests@@U12@@details@tip2@@Uerr_returncode_policy@wil@@@wil@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":464870,"/size":18,"@id":"__imp_load_SetWindowsHookExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":807990,"/size":12,"@id":"`CDXGIAdapter::EnumOutputsImpl'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":810203,"/size":40,"@id":"`CDXGIFactory::FinalConstruct'::`1'::catch$6"}
-{"/cfg_edges":[],"/instructions":[],"/rva":822831,"/size":16,"@id":"`CLazyModule::DCompositionInfo::DCompositionInfo'::`1'::dtor$3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":828214,"/size":12,"@id":"`My_EnumDisplaySettingsExA'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":820216,"/size":77,"@id":"`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":808150,"/size":12,"@id":"`CDXGIAdapter::EnumOutputsImpl'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":810363,"/size":40,"@id":"`CDXGIFactory::FinalConstruct'::`1'::catch$6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":822991,"/size":16,"@id":"`CLazyModule::DCompositionInfo::DCompositionInfo'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":828374,"/size":12,"@id":"`My_EnumDisplaySettingsExA'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":820376,"/size":77,"@id":"`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$1"}

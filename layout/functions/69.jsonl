@@ -15,10 +15,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":579424,"/size":240,"@id":"?fallback_RoGetAgileReference@impl@winrt@@YAHIAEBUguid@2@PEAXPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":580176,"/size":64,"@id":"?get_ErrorCode@?$produce@Upromise_type@?$coroutine_traits@UIAsyncAction@Foundation@Windows@winrt@@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@experimental@std@@UIAsyncInfo@Foundation@Windows@winrt@@@impl@winrt@@UEAAHPEAUhresult@3@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":484336,"/size":28,"@id":"?what@exception@std@@UEBAPEBDXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":804212,"/size":48,"@id":"Feature_Arm64XMatching__private_IsEnabledDeviceUsageNoInline"}
+{"/cfg_edges":[],"/instructions":[],"/rva":804372,"/size":48,"@id":"Feature_Arm64XMatching__private_IsEnabledDeviceUsageNoInline"}
 {"/cfg_edges":[],"/instructions":[],"/rva":464036,"/size":205,"@id":"IsPostMessageAPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":643580,"/size":300,"@id":"McTemplateU0pqqqqqqqtppu_EtwEventWriteTransfer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":817896,"/size":12,"@id":"`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC>'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":818048,"/size":12,"@id":"`CModule::CModule'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":826404,"/size":36,"@id":"`std::vector<ID3D12Resource *,std::allocator<ID3D12Resource *> >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":823923,"/size":47,"@id":"`wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::clear_all_apartments_async$_ResumeCoro$1'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":818056,"/size":12,"@id":"`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC>'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":818208,"/size":12,"@id":"`CModule::CModule'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":826564,"/size":36,"@id":"`std::vector<ID3D12Resource *,std::allocator<ID3D12Resource *> >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":824083,"/size":47,"@id":"`wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::clear_all_apartments_async$_ResumeCoro$1'::`1'::dtor$1"}

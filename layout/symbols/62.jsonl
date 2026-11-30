@@ -24,14 +24,14 @@
 {"/rva":581936,"/size":92,"/vaddr":6443032880,"@id":"?reset@?$unique_storage@U?$resource_policy@PEAUHINSTANCE__@@P6AHPEAU1@@Z$1?FreeLibrary@@YAH0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAAXPEAUHINSTANCE__@@@Z"}
 {"/rva":484912,"/size":36,"/vaddr":6442935856,"@id":"?winrt_to_hresult@wil@@YAHPEAX@Z"}
 {"/rva":898304,"/size":0,"/vaddr":6443349248,"@id":"AE_PCA_DX_SHIM_APPLIED_HIGHDPIAWARE_EVENT"}
-{"/rva":793240,"/size":808,"/vaddr":6443244184,"@id":"AslpFileGetCrcChecksumBoot"}
+{"/rva":793400,"/size":808,"/vaddr":6443244344,"@id":"AslpFileGetCrcChecksumBoot"}
 {"/procedure_size":59,"/rva":344968,"/size":59,"/vaddr":6442795912,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,`CDXGISwapChain::SetMaximumFrameLatency'::`2'::SAPIETWHelper>::operator="}
 {"/procedure_size":43,"/rva":227288,"/size":43,"/vaddr":6442678232,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,`CDXGISwapChain::SetSourceSize'::`2'::SAPIETWHelper>::operator long"}
-{"/rva":1036808,"/size":0,"/vaddr":6443487752,"@id":"Feature_Standalone_25_03_NonSec__private_descriptor"}
+{"/rva":1036960,"/size":0,"/vaddr":6443487904,"@id":"Feature_Standalone_25_03_NonSec__private_descriptor"}
 {"/rva":888456,"/size":0,"/vaddr":6443339400,"@id":"_GUID_7b7166ec_21c7_44ae_b21a_c9ae321ae369"}
-{"/rva":1047100,"/size":0,"/vaddr":6443498044,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-delayload-l1-1-0"}
+{"/rva":1047260,"/size":0,"/vaddr":6443498204,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-delayload-l1-1-0"}
 {"/rva":1122800,"/size":0,"/vaddr":6443573744,"@id":"__imp_CloseServiceHandle"}
 {"/rva":863504,"/size":0,"/vaddr":6443314448,"@id":"__imp_GetModuleHandleExW"}
 {"/rva":865312,"/size":0,"/vaddr":6443316256,"@id":"__imp_NtQueryInformationProcess"}
 {"/rva":864808,"/size":0,"/vaddr":6443315752,"@id":"__imp___std_exception_destroy"}
-{"/procedure_size":30,"/rva":820081,"/size":30,"/vaddr":6443271025,"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIOutputDuplication>::SetPrivateDataHelper'::`1'::catch$6"}
+{"/procedure_size":30,"/rva":820241,"/size":30,"/vaddr":6443271185,"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIOutputDuplication>::SetPrivateDataHelper'::`1'::catch$6"}

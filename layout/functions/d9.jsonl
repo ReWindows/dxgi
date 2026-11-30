@@ -18,8 +18,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":470968,"/size":18,"@id":"__imp_load_SHGetKnownFolderPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":450530,"/size":12,"@id":"_crt_atexit"}
 {"/cfg_edges":[],"/instructions":[],"/rva":450724,"/size":12,"@id":"_o_terminate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":812258,"/size":12,"@id":"`CD3D12Device::InitCommandList'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":811577,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":823589,"/size":12,"@id":"`CLazyModule::DCompositionInfo::SetSwapChain'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":829188,"/size":12,"@id":"`SREffectRenderPassDx12::CShaderResourceBuilder::MakeSysMemHeapAndResource'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":821111,"/size":77,"@id":"`wil::details::ResultFromCaughtException_CppWinRt'::`1'::catch$6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":812418,"/size":12,"@id":"`CD3D12Device::InitCommandList'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":811737,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":823749,"/size":12,"@id":"`CLazyModule::DCompositionInfo::SetSwapChain'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":829348,"/size":12,"@id":"`SREffectRenderPassDx12::CShaderResourceBuilder::MakeSysMemHeapAndResource'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":821271,"/size":77,"@id":"`wil::details::ResultFromCaughtException_CppWinRt'::`1'::catch$6"}

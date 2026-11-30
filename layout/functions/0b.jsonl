@@ -4,8 +4,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":62592,"/size":32,"@id":"?IsIndirectOutput@CDXGIOutput@@QEAA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":572096,"/size":48,"@id":"?UnmarshalInterface@marshaler@?1??make_marshaler@impl@winrt@@YAHPEAUtype@?$abi@UIUnknown@Foundation@Windows@winrt@@X@34@PEAPEAX@Z@UEAAHPEAXAEBUguid@4@1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":581920,"/size":16,"@id":"?query_interface_tearoff@?$root_implements@UApartmentObserver@?1??ensure_current_apartment_variables@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@QEAAPEAUapartment_variable_storage@345@XZ@UIApartmentShutdown@@@impl@winrt@@MEBAHAEBUguid@3@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":784828,"/size":120,"@id":"RtlStringCbCopyNW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":812568,"/size":12,"@id":"`CDXGIOutput::GetOwnerDevice'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":784988,"/size":120,"@id":"RtlStringCbCopyNW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":812728,"/size":12,"@id":"`CDXGIOutput::GetOwnerDevice'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":364032,"/size":17,"@id":"`dynamic initializer for 's_ConstantBuffer''"}
-{"/cfg_edges":[],"/instructions":[],"/rva":828884,"/size":56,"@id":"`std::vector<wistd::unique_ptr<void,wil::virtualalloc_deleter>,std::allocator<wistd::unique_ptr<void,wil::virtualalloc_deleter> > >::_Emplace_reallocate<wistd::unique_ptr<void,wil::virtualalloc_deleter> >'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":829044,"/size":56,"@id":"`std::vector<wistd::unique_ptr<void,wil::virtualalloc_deleter>,std::allocator<wistd::unique_ptr<void,wil::virtualalloc_deleter> > >::_Emplace_reallocate<wistd::unique_ptr<void,wil::virtualalloc_deleter> >'::`1'::catch$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":450784,"/size":12,"@id":"memset"}

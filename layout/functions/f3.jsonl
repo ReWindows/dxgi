@@ -1,13 +1,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":616092,"/size":140,"@id":"??$?RV?$nvp@AEAD@tson@@@output_archive@tson@@QEAAAEAV01@$$QEAV?$nvp@AEAD@1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":474756,"/size":28,"@id":"??1bad_alloc@std@@UEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":737516,"/size":628,"@id":"?EnsureSRConfig@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":737676,"/size":628,"@id":"?EnsureSRConfig@@YAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":361160,"/size":232,"@id":"?EnsureSubscribedToFeatureConfigurationChangesImpl@EnabledStateManager@details@wil@@AEAAIXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":525340,"/size":216,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_24_02_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":94716,"/size":200,"@id":"?Init@OcclusionModuleData@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":609856,"/size":16,"@id":"?Release@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@W7EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":613152,"/size":400,"@id":"?_Forced_rehash@?$_Hash@V?$_Umap_traits@_KUapartment_variable_storage@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@V?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KUapartment_variable_storage@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@std@@@6@$0A@@std@@@std@@IEAAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":773016,"/size":48,"@id":"?clear@?$vector@V?$unique_ptr@XUvirtualalloc_deleter@wil@@@wistd@@V?$allocator@V?$unique_ptr@XUvirtualalloc_deleter@wil@@@wistd@@@std@@@std@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":805860,"/size":552,"@id":"AslpFileLargeMapCreate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":773176,"/size":48,"@id":"?clear@?$vector@V?$unique_ptr@XUvirtualalloc_deleter@wil@@@wistd@@V?$allocator@V?$unique_ptr@XUvirtualalloc_deleter@wil@@@wistd@@@std@@@std@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":806020,"/size":552,"@id":"AslpFileLargeMapCreate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":680916,"/size":148,"@id":"SdbpCloseLocalDatabaseEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":619108,"/size":34,"@id":"`CDXGISwapChain::SetSourceSize'::`2'::SAPIETWHelper::~SAPIETWHelper"}
-{"/cfg_edges":[],"/instructions":[],"/rva":820486,"/size":77,"@id":"`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":820646,"/size":77,"@id":"`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$4"}

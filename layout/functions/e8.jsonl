@@ -9,7 +9,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":11968,"/size":1072,"@id":"?Present1@?QIDXGISwapChain4@@CDXGISwapChain@@UEAAJIIPEBUDXGI_PRESENT_PARAMETERS@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":485712,"/size":168,"@id":"?UnMapDesktopSurface@CDXGIOutputDuplication@@UEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":635700,"/size":72,"@id":"?__private_GetVariant@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_CDSVirtualMode@@@details@wil@@QEAA?AW4Variant_DXGI_CDSVirtualMode@@W4VariantReportingKind@3@_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":788764,"/size":120,"@id":"AslFileMappingDelete"}
-{"/cfg_edges":[],"/instructions":[],"/rva":788884,"/size":208,"@id":"AslFileMappingEnsureMappedAs"}
-{"/cfg_edges":[],"/instructions":[],"/rva":812675,"/size":47,"@id":"`CDXGISwapChain::CreateBuffers'::`1'::catch$6"}
-{"/cfg_edges":[],"/instructions":[],"/rva":829206,"/size":12,"@id":"`WriteResourceToDisk'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":788924,"/size":120,"@id":"AslFileMappingDelete"}
+{"/cfg_edges":[],"/instructions":[],"/rva":789044,"/size":208,"@id":"AslFileMappingEnsureMappedAs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":812835,"/size":47,"@id":"`CDXGISwapChain::CreateBuffers'::`1'::catch$6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":829366,"/size":12,"@id":"`WriteResourceToDisk'::`1'::dtor$0"}

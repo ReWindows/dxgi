@@ -5,8 +5,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":537024,"/size":124,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_NiwTest@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":542016,"/size":124,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_ValConf@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":363792,"/size":120,"@id":"?_Cache@?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":726976,"/size":16,"@id":"?_Destroy@?$_Ref_count_obj2@VCGrfxPipelineState@RenderPassDx12@@@std@@EEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":727088,"/size":16,"@id":"?_Destroy@?$_Ref_count_obj2@VCGrfxPipelineState@RenderPassDx12@@@std@@EEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":582256,"/size":32,"@id":"?resume_apartment_callback@impl@winrt@@YAHPEAUcom_callback_args@12@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":410764,"/size":208,"@id":"SdbTagRefToTagID"}
 {"/cfg_edges":[],"/instructions":[],"/rva":693560,"/size":392,"@id":"SdbpMatchList"}
-{"/cfg_edges":[],"/instructions":[],"/rva":829062,"/size":12,"@id":"`SREffectRenderPassDx12::CDSRProvider::GetDSRDevice'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":829222,"/size":12,"@id":"`SREffectRenderPassDx12::CDSRProvider::GetDSRDevice'::`1'::dtor$0"}

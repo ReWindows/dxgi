@@ -1,6 +1,6 @@
 {"/rva":498272,"/size":0,"/vaddr":6442949216,"@id":"??$StretchScanline@$0BM@$0BM@@@YAXPEAEII0II@Z"}
 {"/rva":409620,"/size":204,"/vaddr":6442860564,"@id":"??$StretchScanline@$0BN@$0FJ@@@YAXPEAEII0II@Z"}
-{"/rva":717764,"/size":188,"/vaddr":6443168708,"@id":"??$_Resize_reallocate@I@?$vector@IV?$allocator@I@std@@@std@@AEAAX_KAEBI@Z"}
+{"/rva":717876,"/size":188,"/vaddr":6443168820,"@id":"??$_Resize_reallocate@I@?$vector@IV?$allocator@I@std@@@std@@AEAAX_KAEBI@Z"}
 {"/rva":278488,"/size":108,"/vaddr":6442729432,"@id":"??1CETWEvent_IDXGISwapChain_GetDesc@@QEAA@XZ"}
 {"/rva":909064,"/size":0,"/vaddr":6443360008,"@id":"??_C@_08HCCGBDO@R16_SINT@"}
 {"/rva":897024,"/size":0,"/vaddr":6443347968,"@id":"??_C@_08KFPKLAKH@ReturnHr@"}
@@ -14,9 +14,9 @@
 {"/rva":1078712,"/size":0,"/vaddr":6443529656,"@id":"Feature_CompatPreallocatedVelocity55922052__private_reporting"}
 {"/rva":438260,"/size":176,"/vaddr":6442889204,"@id":"SdbGuestHostArchsToRuntimePlatformFlag"}
 {"/rva":471123,"/size":0,"/vaddr":6442922067,"@id":"SysStringLen"}
-{"/rva":1034408,"/size":0,"/vaddr":6443485352,"@id":"_CTA1J"}
+{"/rva":1034560,"/size":0,"/vaddr":6443485504,"@id":"_CTA1J"}
 {"/rva":471084,"/size":0,"/vaddr":6442922028,"@id":"__scrt_stub_for_is_c_termination_complete"}
-{"/procedure_size":30,"/rva":810167,"/size":30,"/vaddr":6443261111,"@id":"`CDXGIFactory::FinalConstruct'::`1'::catch$5"}
-{"/procedure_size":12,"/rva":811358,"/size":12,"/vaddr":6443262302,"@id":"`CMTUseCountedObject<CDXGIIndirectSwapChain>::CMTUseCountedObject<CDXGIIndirectSwapChain>'::`1'::dtor$1"}
-{"/procedure_size":12,"/rva":810879,"/size":12,"/vaddr":6443261823,"@id":"`CModule::EnsureDetour'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":810563,"/size":12,"/vaddr":6443261507,"@id":"`FullscreenWatchdogThreadWorker'::`1'::dtor$8"}
+{"/procedure_size":30,"/rva":810327,"/size":30,"/vaddr":6443261271,"@id":"`CDXGIFactory::FinalConstruct'::`1'::catch$5"}
+{"/procedure_size":12,"/rva":811518,"/size":12,"/vaddr":6443262462,"@id":"`CMTUseCountedObject<CDXGIIndirectSwapChain>::CMTUseCountedObject<CDXGIIndirectSwapChain>'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":811039,"/size":12,"/vaddr":6443261983,"@id":"`CModule::EnsureDetour'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":810723,"/size":12,"/vaddr":6443261667,"@id":"`FullscreenWatchdogThreadWorker'::`1'::dtor$8"}

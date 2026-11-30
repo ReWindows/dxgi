@@ -11,5 +11,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":352432,"/size":136,"@id":"?WaitForFence@WaitableFence@RenderPassDx12@@QEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":581488,"/size":52,"@id":"?put_Completed@?$produce@Upromise_type@?$coroutine_traits@UIAsyncAction@Foundation@Windows@winrt@@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@experimental@std@@UIAsyncAction@Foundation@Windows@winrt@@@impl@winrt@@UEAAHPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":463264,"/size":18,"@id":"__imp_load_SetStretchBltMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":808379,"/size":37,"@id":"`std::vector<CDXGIEnumeratedMode,std::allocator<CDXGIEnumeratedMode> >::_Emplace_reallocate<CDXGIEnumeratedMode const &>'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":808539,"/size":37,"@id":"`std::vector<CDXGIEnumeratedMode,std::allocator<CDXGIEnumeratedMode> >::_Emplace_reallocate<CDXGIEnumeratedMode const &>'::`1'::catch$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":446456,"/size":304,"@id":"dllmain_dispatch"}

@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":264456,"/size":44,"@id":"??0?$unique_ptr@XUprocess_heap_deleter@wil@@@wistd@@QEAA@$$QEAV01@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":550524,"/size":124,"@id":"??0marshaler@?1??make_marshaler@impl@winrt@@YAHPEAUtype@?$abi@UIUnknown@Foundation@Windows@winrt@@X@23@PEAPEAX@Z@QEAA@0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":397468,"/size":12,"@id":"??1?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAUHINSTANCE__@@P6AHPEAU1@@Z$1?FreeLibrary@@YAH0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":709760,"/size":64,"@id":"??R?$default_delete@VCRenderPassQuad@RenderPassDx11@@@std@@QEBAXPEAVCRenderPassQuad@RenderPassDx11@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":709808,"/size":64,"@id":"??R?$default_delete@VCRenderPassQuad@RenderPassDx11@@@std@@QEBAXPEAVCRenderPassQuad@RenderPassDx11@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":594208,"/size":32,"@id":"?AddRef@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WJI@EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":554560,"/size":44,"@id":"?Cancel@?$produce@Upromise_type@?$coroutine_traits@UIAsyncAction@Foundation@Windows@winrt@@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@experimental@std@@UIAsyncInfo@Foundation@Windows@winrt@@@impl@winrt@@UEAAHXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":365968,"/size":32,"@id":"?CloserDMF@?$CCloserDMF@$00@@UEBA_NAEBVCDXGIModeDesc@@0@Z"}
@@ -15,11 +15,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":634616,"/size":180,"@id":"?ShouldTerminateOnIndirectStall@CDXGISwapChain@@AEAA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":442224,"/size":36,"@id":"?_Min@?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBKV?$function@$$A6AXXZ@std@@@std@@@std@@@std@@SAPEAU?$_Tree_node@U?$pair@$$CBKV?$function@$$A6AXXZ@std@@@std@@PEAX@2@PEAU32@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":283456,"/size":280,"@id":"AslRegistryGetKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":796680,"/size":228,"@id":"AslpFileGetPeExportNameAttribute"}
+{"/cfg_edges":[],"/instructions":[],"/rva":796840,"/size":228,"@id":"AslpFileGetPeExportNameAttribute"}
 {"/cfg_edges":[],"/instructions":[],"/rva":286004,"/size":140,"@id":"SdbpReadMappedData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":461904,"/size":139,"@id":"__imp_load_SubtractRect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":450470,"/size":12,"@id":"_aligned_free"}
-{"/cfg_edges":[],"/instructions":[],"/rva":816008,"/size":30,"@id":"`ATL::CComObject<CDXGIOutputDuplication>::CreateInstance'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":817650,"/size":120,"@id":"`CDXGIFactory::CreateSoftwareAdapter'::`1'::catch$6"}
-{"/cfg_edges":[],"/instructions":[],"/rva":807650,"/size":12,"@id":"`CDriverBlockList::IsAdapterBlocked'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":810951,"/size":12,"@id":"`NotificationRegistry::RegisterEvent'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":816168,"/size":30,"@id":"`ATL::CComObject<CDXGIOutputDuplication>::CreateInstance'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":817810,"/size":120,"@id":"`CDXGIFactory::CreateSoftwareAdapter'::`1'::catch$6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":807810,"/size":12,"@id":"`CDriverBlockList::IsAdapterBlocked'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":811111,"/size":12,"@id":"`NotificationRegistry::RegisterEvent'::`1'::dtor$0"}

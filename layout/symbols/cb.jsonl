@@ -4,10 +4,10 @@
 {"/rva":902976,"/size":0,"/vaddr":6443353920,"@id":"??_C@_0BJ@KBAPDFOC@?4?4?4_ASPECT?9RATIO?9STRETCH@"}
 {"/rva":873392,"/size":0,"/vaddr":6443324336,"@id":"??_C@_0BM@CHIOLFNB@D3DKMTOutputDuplGetMetaData@"}
 {"/rva":881488,"/size":0,"/vaddr":6443332432,"@id":"??_C@_0BN@OPBEPIGD@SdbpGetMappedStringFromTable@"}
-{"/rva":956552,"/size":0,"/vaddr":6443407496,"@id":"??_C@_0CA@FFNDHPE@RtlStringCchPrintfW?5failed?5?$FL?$CFx?$FN@"}
-{"/rva":948920,"/size":0,"/vaddr":6443399864,"@id":"??_C@_0CE@DCKMBHBM@Info?3?5failed?5to?5write?5frame?5to?5@"}
-{"/rva":953424,"/size":0,"/vaddr":6443404368,"@id":"??_C@_0CE@FAEPDLBG@Failed?5to?5allocate?5path?5string?5@"}
-{"/rva":957456,"/size":0,"/vaddr":6443408400,"@id":"??_C@_0CL@EKGKCEOD@AslpFileGetClrVersionAttribute?5@"}
+{"/rva":956600,"/size":0,"/vaddr":6443407544,"@id":"??_C@_0CA@FFNDHPE@RtlStringCchPrintfW?5failed?5?$FL?$CFx?$FN@"}
+{"/rva":948968,"/size":0,"/vaddr":6443399912,"@id":"??_C@_0CE@DCKMBHBM@Info?3?5failed?5to?5write?5frame?5to?5@"}
+{"/rva":953472,"/size":0,"/vaddr":6443404416,"@id":"??_C@_0CE@FAEPDLBG@Failed?5to?5allocate?5path?5string?5@"}
+{"/rva":957504,"/size":0,"/vaddr":6443408448,"@id":"??_C@_0CL@EKGKCEOD@AslpFileGetClrVersionAttribute?5@"}
 {"/rva":904528,"/size":0,"/vaddr":6443355472,"@id":"??_C@_0EC@PFDJPDJG@CheckMultiplaneOverlaySupportIn@"}
 {"/rva":883184,"/size":0,"/vaddr":6443334128,"@id":"??_C@_1BI@NLDFJKDE@?$AAp?$AAc?$AAa?$AAm?$AAa?$AAi?$AAn?$AA?4?$AAs?$AAd?$AAb@"}
 {"/rva":342088,"/size":104,"/vaddr":6442793032,"@id":"?AtlComQIPtrAssign@ATL@@YAPEAUIUnknown@@PEAPEAU2@PEAU2@AEBU_GUID@@@Z"}
@@ -18,7 +18,7 @@
 {"/rva":491472,"/size":32,"/vaddr":6442942416,"@id":"?QueryInterface@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@WIA@EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":630608,"/size":16,"/vaddr":6443081552,"@id":"?QueryInterface@?$TComObject@VCD3D12Device@@@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":538272,"/size":124,"/vaddr":6442989216,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_07_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
-{"/rva":772572,"/size":64,"/vaddr":6443223516,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_AutoSR_PostGeRTM@@@details@wil@@QEAA_NW4ReportingKind@3@@Z"}
+{"/rva":772732,"/size":64,"/vaddr":6443223676,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_AutoSR_PostGeRTM@@@details@wil@@QEAA_NW4ReportingKind@3@@Z"}
 {"/rva":1060944,"/size":0,"/vaddr":6443511888,"@id":"?data@?$_CComChainData@V?$CDXGIDeviceSubObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter4@@@@V?$CDXGIResourceImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter4@@@@@ATL@@2U_ATL_CHAINDATA@2@A"}
 {"/rva":280968,"/size":192,"/vaddr":6442731912,"@id":"AslPathToSystemPathBuf"}
 {"/rva":918520,"/size":0,"/vaddr":6443369464,"@id":"Feature_CompatPreallocatedVelocity55922071_logged_traits"}
@@ -30,8 +30,8 @@
 {"/rva":864056,"/size":0,"/vaddr":6443315000,"@id":"__imp_ReleaseMutex"}
 {"/rva":466739,"/size":139,"/vaddr":6442917683,"@id":"__imp_load_MsgWaitForMultipleObjects"}
 {"/rva":891264,"/size":0,"/vaddr":6443342208,"@id":"__real@40400000"}
-{"/procedure_size":12,"/rva":825590,"/size":12,"/vaddr":6443276534,"@id":"`CDXGIFactory::DumpObject'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":828232,"/size":12,"/vaddr":6443279176,"@id":"`My_EnumDisplaySettingsExW'::`1'::dtor$0"}
-{"/procedure_size":40,"/rva":828132,"/size":40,"/vaddr":6443279076,"@id":"`std::vector<unsigned long,std::allocator<unsigned long> >::_Emplace_reallocate<unsigned long const &>'::`1'::catch$0"}
-{"/procedure_size":16,"/rva":816959,"/size":16,"/vaddr":6443267903,"@id":"`wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::apartment_variable_storage::apartment_variable_storage'::`1'::dtor$8"}
+{"/procedure_size":12,"/rva":825750,"/size":12,"/vaddr":6443276694,"@id":"`CDXGIFactory::DumpObject'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":828392,"/size":12,"/vaddr":6443279336,"@id":"`My_EnumDisplaySettingsExW'::`1'::dtor$0"}
+{"/procedure_size":40,"/rva":828292,"/size":40,"/vaddr":6443279236,"@id":"`std::vector<unsigned long,std::allocator<unsigned long> >::_Emplace_reallocate<unsigned long const &>'::`1'::catch$0"}
+{"/procedure_size":16,"/rva":817119,"/size":16,"/vaddr":6443268063,"@id":"`wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::apartment_variable_storage::apartment_variable_storage'::`1'::dtor$8"}
 {"/rva":864352,"/size":0,"/vaddr":6443315296,"@id":"api-ms-win-core-util-l1-1-0_NULL_THUNK_DATA"}

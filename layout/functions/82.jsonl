@@ -10,11 +10,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":179876,"/size":2316,"@id":"?FindClosestMatchingModeImpl@CDXGIOutput@@QEAAJAEBUDXGI_MODE_DESC1@@AEAUCDXGIEnumeratedMode@@PEAUIUnknown@@K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":571392,"/size":44,"@id":"?Resolve@agile_ref_fallback@impl@winrt@@UEAAHAEBUguid@3@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":673104,"/size":64,"@id":"?UCReleaseUse@?$CUseCountedObject@VCD3D12Resource@@@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":770584,"/size":156,"@id":"?WaitOnCPU@WaitableFence@SREffectRenderPassDx12@@QEAAJAEB_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":770744,"/size":156,"@id":"?WaitOnCPU@WaitableFence@SREffectRenderPassDx12@@QEAAJAEB_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":659880,"/size":116,"@id":"?_Change_array@?$vector@V?$CComPtr@UID3D11Fence@@@ATL@@V?$allocator@V?$CComPtr@UID3D11Fence@@@ATL@@@std@@@std@@AEAAXQEAV?$CComPtr@UID3D11Fence@@@ATL@@_K1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":794252,"/size":132,"@id":"AslpFileGetFileKindDetailAttribute"}
+{"/cfg_edges":[],"/instructions":[],"/rva":794412,"/size":132,"@id":"AslpFileGetFileKindDetailAttribute"}
 {"/cfg_edges":[],"/instructions":[],"/rva":344828,"/size":140,"@id":"McTemplateU0ppq_EtwEventWriteTransfer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":807972,"/size":12,"@id":"`CDXGIAdapter::EnumOutputsImpl'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":809911,"/size":19,"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":817455,"/size":50,"@id":"`CDXGISwapChain::HybridInfo::HybridInfo'::`1'::dtor$6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":808132,"/size":12,"@id":"`CDXGIAdapter::EnumOutputsImpl'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":810071,"/size":19,"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":817615,"/size":50,"@id":"`CDXGISwapChain::HybridInfo::HybridInfo'::`1'::dtor$6"}
 {"/cfg_edges":[],"/instructions":[],"/rva":485304,"/size":96,"@id":"wil_RtlStagingConfig_RecordFeatureUsage"}

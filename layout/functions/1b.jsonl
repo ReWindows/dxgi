@@ -10,9 +10,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":631504,"/size":136,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_CompSwapchainRenderAndPresentSync@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":658992,"/size":112,"@id":"?StopIndirectDisplaySession@CDXGIIndirectSwapChain@@UEAAXPEAUIDXGIOutput@@PEAUIUnknown@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":484364,"/size":484,"@id":"?wil_details_WriteSRUMWnfUsageBuffer@@YAJPEAV?$heap_vector@Uwil_details_FeatureUsageSRUM@@@details_abi@wil@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":776340,"/size":780,"@id":"AslPathCleanUstr"}
-{"/cfg_edges":[],"/instructions":[],"/rva":829288,"/size":43,"@id":"AslpFileGetCrcChecksumBoot$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":801512,"/size":260,"@id":"AslpFileQuery16BitModuleName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":776500,"/size":780,"@id":"AslPathCleanUstr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":829448,"/size":43,"@id":"AslpFileGetCrcChecksumBoot$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":801672,"/size":260,"@id":"AslpFileQuery16BitModuleName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":696968,"/size":432,"@id":"SdbGetMergeRedirectPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":814834,"/size":12,"@id":"`CDXGIFactory::CreateOutputFromHandle'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":815060,"/size":12,"@id":"`CDXGIFactory::CreateSwapChainImpl'::`1'::dtor$5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":814994,"/size":12,"@id":"`CDXGIFactory::CreateOutputFromHandle'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":815220,"/size":12,"@id":"`CDXGIFactory::CreateSwapChainImpl'::`1'::dtor$5"}

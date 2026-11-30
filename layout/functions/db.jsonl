@@ -12,6 +12,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":471255,"/size":12,"@id":"CoGetObjectContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":286432,"/size":116,"@id":"SdbFindFirstTag"}
 {"/cfg_edges":[],"/instructions":[],"/rva":683656,"/size":776,"@id":"SdbpCheckApplicationTypeAttributes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":809472,"/size":48,"@id":"`CDXGISwapChain::PresentImplCore'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":815644,"/size":12,"@id":"`CDXGISwapChain::SetFullscreenState'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":818091,"/size":19,"@id":"`CModule::CModule'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":809632,"/size":48,"@id":"`CDXGISwapChain::PresentImplCore'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":815804,"/size":12,"@id":"`CDXGISwapChain::SetFullscreenState'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":818251,"/size":19,"@id":"`CModule::CModule'::`1'::dtor$2"}

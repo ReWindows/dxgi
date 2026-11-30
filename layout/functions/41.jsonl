@@ -9,10 +9,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":634080,"/size":52,"@id":"?SetAlphaMode@CDXGISwapChain@@UEAAXW4DXGI_ALPHA_MODE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10304,"/size":480,"@id":"?SetColorSpaceInternal@CDXGISwapChain@@QEAAJW4DXGI_COLOR_SPACE_TYPE@@_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":249512,"/size":72,"@id":"?__private_GetVariant@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_BufferUpgrades@@@details@wil@@QEAA?AW4Variant_DXGI_BufferUpgrades@@W4VariantReportingKind@3@_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":772876,"/size":140,"@id":"?append@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAAEAV12@QEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":773036,"/size":140,"@id":"?append@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAAEAV12@QEBD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":411292,"/size":468,"@id":"AslEnvVarQuery"}
 {"/cfg_edges":[],"/instructions":[],"/rva":683088,"/size":48,"@id":"Feature_CompatPreallocatedVelocity55922074__private_IsEnabledDeviceUsageNoInline"}
 {"/cfg_edges":[],"/instructions":[],"/rva":583748,"/size":164,"@id":"McTemplateU0zh_EtwEventWriteTransfer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":818774,"/size":40,"@id":"`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC1>'::`1'::catch$3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":818141,"/size":19,"@id":"`CModule::CModule'::`1'::dtor$4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":823539,"/size":44,"@id":"`winrt::impl::root_implements<std::experimental::coroutine_traits<winrt::Windows::Foundation::IAsyncAction,wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *>::promise_type,winrt::Windows::Foundation::IAsyncAction,winrt::Windows::Foundation::IAsyncInfo>::NonDelegatingGetRuntimeClassName'::`1'::catch$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":818934,"/size":40,"@id":"`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC1>'::`1'::catch$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":818301,"/size":19,"@id":"`CModule::CModule'::`1'::dtor$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":823699,"/size":44,"@id":"`winrt::impl::root_implements<std::experimental::coroutine_traits<winrt::Windows::Foundation::IAsyncAction,wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *>::promise_type,winrt::Windows::Foundation::IAsyncAction,winrt::Windows::Foundation::IAsyncInfo>::NonDelegatingGetRuntimeClassName'::`1'::catch$2"}

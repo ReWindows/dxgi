@@ -14,10 +14,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":439944,"/size":60,"@id":"?_Throw_bad_array_new_length@std@@YAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":391328,"/size":12,"@id":"ATL::`dynamic atexit destructor for '_AtlBaseModule''"}
 {"/cfg_edges":[],"/instructions":[],"/rva":321108,"/size":200,"@id":"McTemplateU0ppqz_EtwEventWriteTransfer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":804444,"/size":65,"@id":"RtlStringLengthWorkerW#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":804604,"/size":65,"@id":"RtlStringLengthWorkerW#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":463457,"/size":139,"@id":"__imp_load_DeleteObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":461431,"/size":21,"@id":"__imp_load_DwmpDxGetWindowSharedSurface"}
-{"/cfg_edges":[],"/instructions":[],"/rva":823164,"/size":12,"@id":"`CDXGISwapChain::ETWWrite'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":823352,"/size":12,"@id":"`FindPackagePathAndInfo'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":824082,"/size":62,"@id":"`wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::clear_all_apartments_async$_ResumeCoro$1'::`1'::catch$21"}
+{"/cfg_edges":[],"/instructions":[],"/rva":823324,"/size":12,"@id":"`CDXGISwapChain::ETWWrite'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":823512,"/size":12,"@id":"`FindPackagePathAndInfo'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":824242,"/size":62,"@id":"`wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::clear_all_apartments_async$_ResumeCoro$1'::`1'::catch$21"}
 {"/cfg_edges":[],"/instructions":[],"/rva":695728,"/size":352,"@id":"wil_details_GetCurrentFeatureEnabledState"}

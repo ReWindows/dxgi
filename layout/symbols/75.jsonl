@@ -4,7 +4,7 @@
 {"/rva":495520,"/size":136,"/vaddr":6442946464,"@id":"??$Sample@$0FJ@@@YAXPEAEPEAM@Z"}
 {"/rva":499120,"/size":0,"/vaddr":6442950064,"@id":"??$StretchScanline@$0FH@$0BI@@@YAXPEAEII0II@Z"}
 {"/rva":398240,"/size":0,"/vaddr":6442849184,"@id":"??$_Destroy_impl@UDisplayMuxAppPreference@Internal@Display@Devices@Windows@winrt@@@_Any_small_RTTI@std@@SAXQEAX@Z"}
-{"/rva":709716,"/size":0,"/vaddr":6443160660,"@id":"??R?$default_delete@VCHDRConverterImpl@@@std@@QEBAXPEAVCHDRConverterImpl@@@Z"}
+{"/rva":709764,"/size":0,"/vaddr":6443160708,"@id":"??R?$default_delete@VCHDRConverterImpl@@@std@@QEBAXPEAVCHDRConverterImpl@@@Z"}
 {"/rva":858144,"/size":0,"/vaddr":6443309088,"@id":"??_7?$merged_data@U_tip_DxgiEffectsTipTest@DxgiTipTests@@U12@@details@tip2@@6B@"}
 {"/rva":906964,"/size":0,"/vaddr":6443357908,"@id":"??_C@_06CEHAOENB@reason@"}
 {"/rva":908112,"/size":0,"/vaddr":6443359056,"@id":"??_C@_0BG@BNGENENG@R16G16B16A16_TYPELESS@"}
@@ -22,13 +22,13 @@
 {"/rva":636784,"/size":124,"/vaddr":6443087728,"@id":"?deserialize@?$merged_data@U_tip_DxgiEffectsTipTest@DxgiTipTests@@U12@@details@tip2@@EEAAXAEAVinput_archive@tson@@@Z"}
 {"/rva":51204,"/size":108,"/vaddr":6442502148,"@id":"?resize@?$vector@UDISPLAYCONFIG_MODE_INFO@@V?$allocator@UDISPLAYCONFIG_MODE_INFO@@@std@@@std@@QEAAX_K@Z"}
 {"/rva":871760,"/size":0,"/vaddr":6443322704,"@id":"EventDXGIJournalEntry"}
-{"/rva":1034848,"/size":0,"/vaddr":6443485792,"@id":"Feature_CompatPreallocatedVelocity55922072__private_descriptor"}
+{"/rva":1035000,"/size":0,"/vaddr":6443485944,"@id":"Feature_CompatPreallocatedVelocity55922072__private_descriptor"}
 {"/rva":466280,"/size":12,"/vaddr":6442917224,"@id":"WINRT_IMPL_HeapAlloc"}
 {"/rva":466220,"/size":12,"/vaddr":6442917164,"@id":"WINRT_IMPL_HeapFree"}
 {"/rva":1066424,"/size":0,"/vaddr":6443517368,"@id":"__hmod__ext_ms_win_ntuser_rectangle_ext_l1_1_0_dll"}
 {"/rva":1122664,"/size":0,"/vaddr":6443573608,"@id":"__imp_D3DKMTGetMultiPlaneOverlayCaps"}
 {"/rva":450362,"/size":12,"/vaddr":6442901306,"@id":"__std_terminate"}
-{"/procedure_size":19,"/rva":809961,"/size":19,"/vaddr":6443260905,"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$4"}
-{"/procedure_size":12,"/rva":809664,"/size":12,"/vaddr":6443260608,"@id":"`CDXGISwapChain::PresentImplCore'::`1'::dtor$5"}
-{"/procedure_size":12,"/rva":828328,"/size":12,"/vaddr":6443279272,"@id":"`CHDRConverter::Initialize'::`1'::dtor$0"}
+{"/procedure_size":19,"/rva":810121,"/size":19,"/vaddr":6443261065,"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$4"}
+{"/procedure_size":12,"/rva":809824,"/size":12,"/vaddr":6443260768,"@id":"`CDXGISwapChain::PresentImplCore'::`1'::dtor$5"}
+{"/procedure_size":12,"/rva":828488,"/size":12,"/vaddr":6443279432,"@id":"`CHDRConverter::Initialize'::`1'::dtor$0"}
 {"/rva":1122792,"/size":0,"/vaddr":6443573736,"@id":"api-ms-win-security-sddl-l1-1-0_NULL_THUNK_DATA_DLA"}

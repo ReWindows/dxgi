@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":265712,"/size":40,"@id":"?<lambda_invoker_cdecl>@<lambda_152aa9d2a3a0648fa2fa7fcef514b376>@@CA@PEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":707620,"/size":56,"@id":"??$_Destroy_range@V?$allocator@V?$unique_ptr@VCRenderPassQuad@RenderPassDx12@@U?$default_delete@VCRenderPassQuad@RenderPassDx12@@@std@@@std@@@std@@@std@@YAXPEAV?$unique_ptr@VCRenderPassQuad@RenderPassDx12@@U?$default_delete@VCRenderPassQuad@RenderPassDx12@@@std@@@0@QEAV10@AEAV?$allocator@V?$unique_ptr@VCRenderPassQuad@RenderPassDx12@@U?$default_delete@VCRenderPassQuad@RenderPassDx12@@@std@@@std@@@0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":707668,"/size":56,"@id":"??$_Destroy_range@V?$allocator@V?$unique_ptr@VCRenderPassQuad@RenderPassDx12@@U?$default_delete@VCRenderPassQuad@RenderPassDx12@@@std@@@std@@@std@@@std@@YAXPEAV?$unique_ptr@VCRenderPassQuad@RenderPassDx12@@U?$default_delete@VCRenderPassQuad@RenderPassDx12@@@std@@@0@QEAV10@AEAV?$allocator@V?$unique_ptr@VCRenderPassQuad@RenderPassDx12@@U?$default_delete@VCRenderPassQuad@RenderPassDx12@@@std@@@std@@@0@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":87344,"/size":128,"@id":"??0CAtlWinModule@ATL@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":378880,"/size":1028,"@id":"??0CModule@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":354948,"/size":108,"@id":"??1CETWEvent_IDXGIFactory_CreateSoftwareAdapter@@QEAA@XZ"}
@@ -13,10 +13,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":706468,"/size":72,"@id":"SdbpCheckUptoVersion"}
 {"/cfg_edges":[],"/instructions":[],"/rva":471135,"/size":18,"@id":"__imp_load_SysStringLen"}
 {"/cfg_edges":[],"/instructions":[],"/rva":447164,"/size":60,"@id":"__scrt_dllmain_after_initialize_c"}
-{"/cfg_edges":[],"/instructions":[],"/rva":826231,"/size":30,"@id":"`CD3D12Device::OpenSharedResource'::`1'::catch$4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":809850,"/size":12,"@id":"`CDXGIFactory::CreateOutputFromHandle'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":825626,"/size":40,"@id":"`CDXGIFactory::DumpObject'::`1'::catch$9"}
-{"/cfg_edges":[],"/instructions":[],"/rva":816216,"/size":40,"@id":"`CDXGIOutput::CheckOverlayColorSpaceSupport'::`1'::catch$7"}
-{"/cfg_edges":[],"/instructions":[],"/rva":810509,"/size":12,"@id":"`FullscreenWatchdogThreadWorker'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":826114,"/size":12,"@id":"`wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::ensure_current_apartment_variables'::`1'::dtor$3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":823016,"/size":44,"@id":"`winrt::impl::delegate<winrt::Windows::Foundation::AsyncActionCompletedHandler,<lambda_cc934bcfcfb2415fd654dddf326e340e> >::Invoke'::`1'::catch$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":826391,"/size":30,"@id":"`CD3D12Device::OpenSharedResource'::`1'::catch$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":810010,"/size":12,"@id":"`CDXGIFactory::CreateOutputFromHandle'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":825786,"/size":40,"@id":"`CDXGIFactory::DumpObject'::`1'::catch$9"}
+{"/cfg_edges":[],"/instructions":[],"/rva":816376,"/size":40,"@id":"`CDXGIOutput::CheckOverlayColorSpaceSupport'::`1'::catch$7"}
+{"/cfg_edges":[],"/instructions":[],"/rva":810669,"/size":12,"@id":"`FullscreenWatchdogThreadWorker'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":826274,"/size":12,"@id":"`wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::ensure_current_apartment_variables'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":823176,"/size":44,"@id":"`winrt::impl::delegate<winrt::Windows::Foundation::AsyncActionCompletedHandler,<lambda_cc934bcfcfb2415fd654dddf326e340e> >::Invoke'::`1'::catch$3"}

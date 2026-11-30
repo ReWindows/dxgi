@@ -6,7 +6,7 @@
 {"/rva":922488,"/size":0,"/vaddr":6443373432,"@id":"??_C@_0BH@LKDDBBBN@SdbpGetPathMergeSource@"}
 {"/rva":917176,"/size":0,"/vaddr":6443368120,"@id":"??_C@_0CD@LALAIDGB@No?5device?5query?5callback?5specif@"}
 {"/rva":885480,"/size":0,"/vaddr":6443336424,"@id":"??_C@_0N@KAHODLNE@D3DKMTUnlock@"}
-{"/rva":952416,"/size":0,"/vaddr":6443403360,"@id":"??_C@_1BG@IBFJLDBC@?$AA?$CF?$AAs?$AAy?$AAs?$AAt?$AAe?$AAm?$AA3?$AA2?$AA?$CF@"}
+{"/rva":952464,"/size":0,"/vaddr":6443403408,"@id":"??_C@_1BG@IBFJLDBC@?$AA?$CF?$AAs?$AAy?$AAs?$AAt?$AAe?$AAm?$AA3?$AA2?$AA?$CF@"}
 {"/rva":876304,"/size":0,"/vaddr":6443327248,"@id":"??_C@_1DO@FGKBOGGE@?$AAI?$AAn?$AAt?$AAe?$AAr?$AAn?$AAa?$AAl?$AA?5?$AAD?$AAX?$AAG?$AAI?$AA?5?$AAC@"}
 {"/rva":593552,"/size":32,"/vaddr":6443044496,"@id":"?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WLA@EAAKXZ"}
 {"/rva":255476,"/size":144,"/vaddr":6442706420,"@id":"?EnsureSubscribedToUsageFlush@EnabledStateManager@details@wil@@QEAAXP6AXPEAX@Z@Z"}
@@ -30,8 +30,8 @@
 {"/rva":470739,"/size":18,"/vaddr":6442921683,"@id":"__imp_load_LoadCursorW"}
 {"/rva":463964,"/size":18,"/vaddr":6442914908,"@id":"__imp_load_PeekMessageA"}
 {"/rva":469819,"/size":18,"/vaddr":6442920763,"@id":"__imp_load_QueryUserSettings"}
-{"/rva":952128,"/size":0,"/vaddr":6443403072,"@id":"__pfnDefaultDliFailureHook2"}
+{"/rva":952176,"/size":0,"/vaddr":6443403120,"@id":"__pfnDefaultDliFailureHook2"}
 {"/rva":446848,"/size":36,"/vaddr":6442897792,"@id":"__security_check_cookie"}
-{"/procedure_size":47,"/rva":824290,"/size":47,"/vaddr":6443275234,"@id":"`winrt::to_hresult'::`1'::catch$13"}
+{"/procedure_size":47,"/rva":824450,"/size":47,"/vaddr":6443275394,"@id":"`winrt::to_hresult'::`1'::catch$13"}
 {"/rva":247568,"/size":300,"/vaddr":6442698512,"@id":"wil_RtlStagingConfig_QueryFeatureState"}
-{"/procedure_size":20,"/rva":716272,"/size":20,"/vaddr":6443167216,"@id":"wistd::__function::__func<<lambda_ef1c81ff75ce52b009c67057cfa1bddf>,void __cdecl(AUTOHDR_STRENGTH_WNF const &)>::__clone"}
+{"/procedure_size":20,"/rva":716384,"/size":20,"/vaddr":6443167328,"@id":"wistd::__function::__func<<lambda_ef1c81ff75ce52b009c67057cfa1bddf>,void __cdecl(AUTOHDR_STRENGTH_WNF const &)>::__clone"}

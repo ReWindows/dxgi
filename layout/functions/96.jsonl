@@ -7,7 +7,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":479444,"/size":32,"@id":"?RecordLog@details@wil@@YAHJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":609488,"/size":32,"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@WLI@EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":355656,"/size":60,"@id":"?RestoreOriginalMode@CModule@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":810879,"/size":12,"@id":"`CDXGIAdapter::RegisterHardwareContentProtectionTeardownStatusEvent'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":816793,"/size":16,"@id":"`CLazyModule::CLazyModule'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":828490,"/size":30,"@id":"`CSREffectDx12::Initialize'::`1'::catch$13"}
+{"/cfg_edges":[],"/instructions":[],"/rva":811039,"/size":12,"@id":"`CDXGIAdapter::RegisterHardwareContentProtectionTeardownStatusEvent'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":816953,"/size":16,"@id":"`CLazyModule::CLazyModule'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":828650,"/size":30,"@id":"`CSREffectDx12::Initialize'::`1'::catch$13"}
 {"/cfg_edges":[],"/instructions":[],"/rva":394880,"/size":12,"@id":"`dynamic atexit destructor for 'g_DXGKernel''"}

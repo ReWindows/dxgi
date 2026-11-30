@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":591172,"/size":36,"@id":"??1?$_Alloc_construct_ptr@V?$allocator@U?$_List_node@U?$pair@$$CB_KUapartment_variable_storage@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@std@@PEAX@std@@@std@@@std@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":349392,"/size":32,"@id":"??1LockOwnerLock@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":400368,"/size":188,"@id":"?CreateFence@CD3D12Device@@UEAAJ_KIPEAPEAUIDXGIFenceInternal@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":767776,"/size":64,"@id":"?Log_GetLastErrorIfFalseMsg@in1diag3@details@wil@@YA_NPEAXIPEBD_N1ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":767936,"/size":64,"@id":"?Log_GetLastErrorIfFalseMsg@in1diag3@details@wil@@YA_NPEAXIPEBD_N1ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":216136,"/size":868,"@id":"?SetPrivateDataHelper@?$CDXGIUseCountedObjectImpl@UILockOwner@@UIDXGISwapChain4@@@@IEAAJAEBU_GUID@@IPEBXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":611536,"/size":48,"@id":"?SetPrivateDataInterface@?$CDXGIUseCountedObjectImpl@UILockOwner@@UIDXGIIndirectSwapChain@@@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":482260,"/size":28,"@id":"?_FailFast_GetLastError@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
@@ -11,5 +11,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":681932,"/size":48,"@id":"Feature_CompatPreallocatedVelocity55922055__private_IsEnabledDeviceUsageNoInline"}
 {"/cfg_edges":[],"/instructions":[],"/rva":682048,"/size":20,"@id":"Feature_CompatPreallocatedVelocity55922056__private_IsEnabledFallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":450482,"/size":12,"@id":"_aligned_malloc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":813829,"/size":55,"@id":"`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::catch$27"}
-{"/cfg_edges":[],"/instructions":[],"/rva":811340,"/size":12,"@id":"`CMTUseCountedObject<CDXGIIndirectSwapChain>::CMTUseCountedObject<CDXGIIndirectSwapChain>'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":813989,"/size":55,"@id":"`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::catch$27"}
+{"/cfg_edges":[],"/instructions":[],"/rva":811500,"/size":12,"@id":"`CMTUseCountedObject<CDXGIIndirectSwapChain>::CMTUseCountedObject<CDXGIIndirectSwapChain>'::`1'::dtor$0"}

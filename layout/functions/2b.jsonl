@@ -9,4 +9,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":398544,"/size":272,"@id":"?WorkerThread@?$ThreadAffinitizedWorkerThread@W4MUTEX_COMMANDS@@@@KAKPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":615808,"/size":16,"@id":"?what@bad_any_cast@std@@UEBAPEBDXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":358656,"/size":112,"@id":"?wil_details_GetKernelBaseProcAddress@@YAP6A_JXZPEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":829152,"/size":12,"@id":"`CSREffectDx12::InitializeSREngine'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":829312,"/size":12,"@id":"`CSREffectDx12::InitializeSREngine'::`1'::dtor$0"}

@@ -13,7 +13,7 @@
 {"/rva":409140,"/size":92,"/vaddr":6442860084,"@id":"?InitializeDX12InterfaceSupport@CDXGISwapChain@@AEAAXXZ"}
 {"/rva":610112,"/size":32,"/vaddr":6443061056,"@id":"?Release@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WKI@EAAKXZ"}
 {"/rva":538644,"/size":124,"/vaddr":6442989588,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_10_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
-{"/rva":769692,"/size":132,"/vaddr":6443220636,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_TestGateImp@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
+{"/rva":769852,"/size":132,"/vaddr":6443220796,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_TestGateImp@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
 {"/rva":383824,"/size":64,"/vaddr":6442834768,"@id":"?SetEffectTypeUserMode@DXGI_EFFECT_STATE@@QEAAXEW4DXGI_EFFECT_MODE@@@Z"}
 {"/rva":139984,"/size":124,"/vaddr":6442590928,"@id":"?SetMetaData@CDXGIIndirectSwapChain@@UEAAJIPEAXH@Z"}
 {"/rva":429788,"/size":308,"/vaddr":6442880732,"@id":"?WaitForIdle@EffectsInfo@CDXGISwapChain@@QEAAXXZ"}
@@ -22,11 +22,11 @@
 {"/rva":683136,"/size":20,"/vaddr":6443134080,"@id":"Feature_CompatPreallocatedVelocity55922074__private_IsEnabledFallback"}
 {"/rva":896872,"/size":0,"/vaddr":6443347816,"@id":"IDXGIOutput_GetDisplaySurfaceData_Stop"}
 {"/procedure_size":83,"/rva":283364,"/size":83,"/vaddr":6442734308,"@id":"RtlStringCopyWorkerW"}
-{"/rva":784948,"/size":40,"/vaddr":6443235892,"@id":"RtlUShortAdd"}
+{"/rva":785108,"/size":40,"/vaddr":6443236052,"@id":"RtlUShortAdd"}
 {"/rva":878776,"/size":0,"/vaddr":6443329720,"@id":"_GUID_54ec77fa_1377_44e6_8c32_88fd5f44c84c"}
-{"/rva":1034376,"/size":0,"/vaddr":6443485320,"@id":"_TI1?AV_com_error@@"}
+{"/rva":1034528,"/size":0,"/vaddr":6443485472,"@id":"_TI1?AV_com_error@@"}
 {"/rva":1123432,"/size":0,"/vaddr":6443574376,"@id":"__imp_DestroyWindow"}
 {"/rva":462847,"/size":139,"/vaddr":6442913791,"@id":"__imp_load_SelectObject"}
-{"/procedure_size":12,"/rva":809022,"/size":12,"/vaddr":6443259966,"@id":"`CDXGIFactory::EnumOutputByLuid'::`1'::dtor$1"}
-{"/procedure_size":44,"/rva":821517,"/size":44,"/vaddr":6443272461,"@id":"`std::vector<CDestructionNotifier::CallbackRecord,std::allocator<CDestructionNotifier::CallbackRecord> >::_Emplace_reallocate<CDestructionNotifier::CallbackRecord>'::`1'::catch$0"}
-{"/rva":1044632,"/size":0,"/vaddr":6443495576,"@id":"api-ms-win-core-winrt-error-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/procedure_size":12,"/rva":809182,"/size":12,"/vaddr":6443260126,"@id":"`CDXGIFactory::EnumOutputByLuid'::`1'::dtor$1"}
+{"/procedure_size":44,"/rva":821677,"/size":44,"/vaddr":6443272621,"@id":"`std::vector<CDestructionNotifier::CallbackRecord,std::allocator<CDestructionNotifier::CallbackRecord> >::_Emplace_reallocate<CDestructionNotifier::CallbackRecord>'::`1'::catch$0"}
+{"/rva":1044784,"/size":0,"/vaddr":6443495728,"@id":"api-ms-win-core-winrt-error-l1-1-0_NULL_THUNK_DATA_DLB"}

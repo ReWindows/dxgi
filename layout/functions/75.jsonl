@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":495520,"/size":136,"@id":"??$Sample@$0FJ@@@YAXPEAEPEAM@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":499120,"/size":276,"@id":"??$StretchScanline@$0FH@$0BI@@@YAXPEAEII0II@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":398240,"/size":32,"@id":"??$_Destroy_impl@UDisplayMuxAppPreference@Internal@Display@Devices@Windows@winrt@@@_Any_small_RTTI@std@@SAXQEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":709716,"/size":44,"@id":"??R?$default_delete@VCHDRConverterImpl@@@std@@QEBAXPEAVCHDRConverterImpl@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":709764,"/size":44,"@id":"??R?$default_delete@VCHDRConverterImpl@@@std@@QEBAXPEAVCHDRConverterImpl@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":95992,"/size":128,"@id":"?CleanupThread@?$ThreadAffinitizedWorkerThread@W4ProxyWindowCommands@@@@IEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":81488,"/size":136,"@id":"?CreateDXGIFactoryActualImpl1@@YAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":556152,"/size":184,"@id":"?DestroySprite@DCompositionInfo@CLazyModule@@AEAAX_N@Z"}
@@ -15,6 +15,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":636784,"/size":124,"@id":"?deserialize@?$merged_data@U_tip_DxgiEffectsTipTest@DxgiTipTests@@U12@@details@tip2@@EEAAXAEAVinput_archive@tson@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":51204,"/size":108,"@id":"?resize@?$vector@UDISPLAYCONFIG_MODE_INFO@@V?$allocator@UDISPLAYCONFIG_MODE_INFO@@@std@@@std@@QEAAX_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":450362,"/size":12,"@id":"__std_terminate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":809961,"/size":19,"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":809664,"/size":12,"@id":"`CDXGISwapChain::PresentImplCore'::`1'::dtor$5"}
-{"/cfg_edges":[],"/instructions":[],"/rva":828328,"/size":12,"@id":"`CHDRConverter::Initialize'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":810121,"/size":19,"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":809824,"/size":12,"@id":"`CDXGISwapChain::PresentImplCore'::`1'::dtor$5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":828488,"/size":12,"@id":"`CHDRConverter::Initialize'::`1'::dtor$0"}

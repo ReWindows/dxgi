@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":623632,"/size":20,"@id":"?EmulateXBOXBehavior@CDXGISwapChain@@UEAAXH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":600584,"/size":664,"@id":"?GetAllFrontBuffers@CDXGIFactory@@QEAAJPEAUHDC__@@0PEAUtagRECT@@AEAV?$list@PEAVCDXGIOutput@@V?$allocator@PEAVCDXGIOutput@@@std@@@std@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":625836,"/size":340,"@id":"?GetCachedVariantState@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_CDSVirtualMode@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":712276,"/size":300,"@id":"?GetCompensatedMaxLuminance@CHDRConverter@@AEAAJAEAM@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":712324,"/size":300,"@id":"?GetCompensatedMaxLuminance@CHDRConverter@@AEAAJAEAM@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":244692,"/size":88,"@id":"?GetShared@?$ProcessLocalStorage@VFeatureStateData@details_abi@wil@@@details_abi@wil@@QEAAPEAVFeatureStateData@23@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":604752,"/size":16,"@id":"?GetVidPnSourceId@CDXGIFactory@@UEAAIPEAUIDXGIOutput@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":326328,"/size":244,"@id":"?InsertFactory@CModule@@QEAAXPEAVCDXGIFactory@@@Z"}
@@ -17,4 +17,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":616732,"/size":176,"@id":"CDXGISwapChain::WithChildDevice<long,<lambda_72ebb1e61c294d7c0a349f4bd1d25456> >"}
 {"/cfg_edges":[],"/instructions":[],"/rva":283096,"/size":65,"@id":"RtlStringLengthWorkerW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":447224,"/size":28,"@id":"__scrt_dllmain_before_initialize_c"}
-{"/cfg_edges":[],"/instructions":[],"/rva":822013,"/size":12,"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":822173,"/size":12,"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$1"}

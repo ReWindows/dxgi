@@ -7,10 +7,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":123616,"/size":2192,"@id":"?InitializeSwapChainState@CDXGISwapChain@@QEAAXAEBUTConstructorArgs@1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":277664,"/size":48,"@id":"?IsWARP@CDXGIBaseAdapter@@UEAA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":634288,"/size":328,"@id":"?SetSourceSize@CDXGISwapChain@@UEAAJII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":732144,"/size":160,"@id":"?UpdateHDRConvertCB@CHDRConverterDx11@@UEAAJ_NPEBUHDRConvertCb@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":732256,"/size":160,"@id":"?UpdateHDRConvertCB@CHDRConverterDx11@@UEAAJ_NPEBUHDRConvertCb@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":575764,"/size":32,"@id":"?_FailFast_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":772816,"/size":60,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_TestLabVal@@@details@wil@@QEAA_NW4ReportingKind@3@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":786688,"/size":44,"@id":"AslFileNotFound"}
+{"/cfg_edges":[],"/instructions":[],"/rva":772976,"/size":60,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_TestLabVal@@@details@wil@@QEAA_NW4ReportingKind@3@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":786848,"/size":44,"@id":"AslFileNotFound"}
 {"/cfg_edges":[],"/instructions":[],"/rva":467868,"/size":18,"@id":"__imp_load_OpenPackageInfoByFullName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":812039,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$18"}
+{"/cfg_edges":[],"/instructions":[],"/rva":812199,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$18"}
 {"/cfg_edges":[],"/instructions":[],"/rva":263712,"/size":120,"@id":"wil_details_NtQueryWnfStateData"}

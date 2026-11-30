@@ -9,9 +9,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":134832,"/size":204,"@id":"?RetrieveKMTHandle@@YAIPEAUIUnknown@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":634132,"/size":156,"@id":"?SetEffectsPassthrough@CDXGISwapChain@@AEAAX_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":434152,"/size":216,"@id":"AslFileMappingEnsure"}
-{"/cfg_edges":[],"/instructions":[],"/rva":782624,"/size":156,"@id":"AslpAllocMatchNode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":803228,"/size":492,"@id":"AslpFileVerQueryBlock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":782784,"/size":156,"@id":"AslpAllocMatchNode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":803388,"/size":492,"@id":"AslpFileVerQueryBlock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":447488,"/size":28,"@id":"__scrt_dllmain_uninitialize_critical"}
-{"/cfg_edges":[],"/instructions":[],"/rva":816044,"/size":30,"@id":"`ATL::CComObject<CDXGIOutputDuplication>::CreateInstance'::`1'::catch$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":807344,"/size":12,"@id":"`CDXGISwapChain::CreateEffectsD3D12DeviceAndQueue'::`1'::dtor$11"}
-{"/cfg_edges":[],"/instructions":[],"/rva":819354,"/size":19,"@id":"`CDXGISwapChain::EffectsInfo::EffectsInfo'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":816204,"/size":30,"@id":"`ATL::CComObject<CDXGIOutputDuplication>::CreateInstance'::`1'::catch$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":807504,"/size":12,"@id":"`CDXGISwapChain::CreateEffectsD3D12DeviceAndQueue'::`1'::dtor$11"}
+{"/cfg_edges":[],"/instructions":[],"/rva":819514,"/size":19,"@id":"`CDXGISwapChain::EffectsInfo::EffectsInfo'::`1'::dtor$0"}

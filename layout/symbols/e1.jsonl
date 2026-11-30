@@ -26,12 +26,12 @@
 {"/rva":855376,"/size":0,"/vaddr":6443306320,"@id":"?_entries@?1??_GetEntries@CDXGIIndirectSwapChain@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B"}
 {"/rva":1079872,"/size":0,"/vaddr":6443530816,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_Standalone_25_04_NonSec@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_25_04_NonSec@@@details@3@XZ@4V453@A"}
 {"/rva":256676,"/size":236,"/vaddr":6442707620,"@id":"?push_back@heap_buffer@details_abi@wil@@QEAA_NPEBX_K@Z"}
-{"/rva":1035296,"/size":0,"/vaddr":6443486240,"@id":"Feature_CompatPreallocatedVelocity55922063__private_descriptor"}
+{"/rva":1035448,"/size":0,"/vaddr":6443486392,"@id":"Feature_CompatPreallocatedVelocity55922063__private_descriptor"}
 {"/rva":376552,"/size":152,"/vaddr":6442827496,"@id":"McTemplateU0puPR1_EtwEventWriteTransfer"}
 {"/rva":706160,"/size":308,"/vaddr":6443157104,"@id":"SdbpCheckUptoStringVersion"}
 {"/rva":877672,"/size":0,"/vaddr":6443328616,"@id":"_GUID_9b7e4c8f_342c_4106_a19f_4f2704f689f0"}
 {"/rva":1123552,"/size":0,"/vaddr":6443574496,"@id":"__imp_RemovePropW"}
-{"/procedure_size":12,"/rva":814906,"/size":12,"/vaddr":6443265850,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIAdapter4>::SetPrivateDataHelper'::`1'::dtor$1"}
-{"/procedure_size":12,"/rva":811040,"/size":12,"/vaddr":6443261984,"@id":"`SwapChainWindowEventHook'::`1'::dtor$0"}
-{"/procedure_size":77,"/rva":821194,"/size":77,"/vaddr":6443272138,"@id":"`wil::details::ResultFromCaughtException_CppWinRt'::`1'::catch$7"}
-{"/rva":1038952,"/size":0,"/vaddr":6443489896,"@id":"api-ms-win-core-com-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/procedure_size":12,"/rva":815066,"/size":12,"/vaddr":6443266010,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIAdapter4>::SetPrivateDataHelper'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":811200,"/size":12,"/vaddr":6443262144,"@id":"`SwapChainWindowEventHook'::`1'::dtor$0"}
+{"/procedure_size":77,"/rva":821354,"/size":77,"/vaddr":6443272298,"@id":"`wil::details::ResultFromCaughtException_CppWinRt'::`1'::catch$7"}
+{"/rva":1039104,"/size":0,"/vaddr":6443490048,"@id":"api-ms-win-core-com-l1-1-0_NULL_THUNK_DATA_DLN"}

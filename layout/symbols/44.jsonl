@@ -5,7 +5,7 @@
 {"/rva":549632,"/size":0,"/vaddr":6443000576,"@id":"??0hresult_illegal_method_call@winrt@@QEAA@AEBU01@@Z"}
 {"/rva":506952,"/size":108,"/vaddr":6442957896,"@id":"??1CETWEvent_IDXGIOutput_GetGammaControl@@QEAA@XZ"}
 {"/rva":109536,"/size":80,"/vaddr":6442560480,"@id":"??1CProtectFinalConstruct@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@QEAA@XZ"}
-{"/rva":949104,"/size":0,"/vaddr":6443400048,"@id":"??_C@_0BA@EPFPDCFC@SR?5Mode?3?51?9Copy@"}
+{"/rva":949152,"/size":0,"/vaddr":6443400096,"@id":"??_C@_0BA@EPFPDCFC@SR?5Mode?3?51?9Copy@"}
 {"/rva":880776,"/size":0,"/vaddr":6443331720,"@id":"??_C@_0BN@DEFCDLII@RtlQueryFeatureConfiguration@"}
 {"/rva":916488,"/size":0,"/vaddr":6443367432,"@id":"??_C@_0CD@CMJHNGOF@Failed?5to?5check?5MATCHING_REG?5en@"}
 {"/rva":905328,"/size":0,"/vaddr":6443356272,"@id":"??_C@_0M@JDNPPALH@minuser?4dll@"}
@@ -23,7 +23,7 @@
 {"/rva":468025,"/size":18,"/vaddr":6442918969,"@id":"__imp_load_IsOneCoreTransformMode"}
 {"/rva":466298,"/size":0,"/vaddr":6442917242,"@id":"__tailMerge_oleaut32_dll"}
 {"/rva":450446,"/size":12,"/vaddr":6442901390,"@id":"_o___stdio_common_vswprintf"}
-{"/procedure_size":12,"/rva":814784,"/size":12,"/vaddr":6443265728,"@id":"`CDXGISwapChain::GetFrameStatisticsCore'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":813926,"/size":12,"/vaddr":6443264870,"@id":"`CDXGISwapChain::ScenarioResizeTarget'::`1'::dtor$4"}
-{"/procedure_size":12,"/rva":828634,"/size":12,"/vaddr":6443279578,"@id":"`std::function<void __cdecl(void)>::function<void __cdecl(void)>'::`1'::dtor$0"}
-{"/procedure_size":30,"/rva":820652,"/size":30,"/vaddr":6443271596,"@id":"`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$6"}
+{"/procedure_size":12,"/rva":814944,"/size":12,"/vaddr":6443265888,"@id":"`CDXGISwapChain::GetFrameStatisticsCore'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":814086,"/size":12,"/vaddr":6443265030,"@id":"`CDXGISwapChain::ScenarioResizeTarget'::`1'::dtor$4"}
+{"/procedure_size":12,"/rva":828794,"/size":12,"/vaddr":6443279738,"@id":"`std::function<void __cdecl(void)>::function<void __cdecl(void)>'::`1'::dtor$0"}
+{"/procedure_size":30,"/rva":820812,"/size":30,"/vaddr":6443271756,"@id":"`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$6"}

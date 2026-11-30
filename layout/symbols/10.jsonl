@@ -5,9 +5,9 @@
 {"/rva":338168,"/size":0,"/vaddr":6442789112,"@id":"??1AdapterEnumFactoryData@@QEAA@XZ"}
 {"/rva":551884,"/size":16,"/vaddr":6443002828,"@id":"??1slim_lock_guard@winrt@@QEAA@XZ"}
 {"/rva":906992,"/size":0,"/vaddr":6443357936,"@id":"??_C@_07CPCPJPKL@version@"}
-{"/rva":947528,"/size":0,"/vaddr":6443398472,"@id":"??_C@_0BE@FGJIIGDE@Creating?5DSR?5device@"}
+{"/rva":947576,"/size":0,"/vaddr":6443398520,"@id":"??_C@_0BE@FGJIIGDE@Creating?5DSR?5device@"}
 {"/rva":910976,"/size":0,"/vaddr":6443361920,"@id":"??_C@_0BF@EEIGEJII@ASTC_10X6_UNORM_SRGB@"}
-{"/rva":947352,"/size":0,"/vaddr":6443398296,"@id":"??_C@_0CF@JNEOIIPD@?5?5Writing?5entire?5resource?5?$CI?$CFd?5b@"}
+{"/rva":947400,"/size":0,"/vaddr":6443398344,"@id":"??_C@_0CF@JNEOIIPD@?5?5Writing?5entire?5resource?5?$CI?$CFd?5b@"}
 {"/rva":872256,"/size":0,"/vaddr":6443323200,"@id":"??_C@_0CL@MKIFBCLB@QueryAdapterInfo?5for?5WDDM_1_3_C@"}
 {"/rva":912896,"/size":0,"/vaddr":6443363840,"@id":"??_C@_0EK@BLBDNGFA@For?5Wddm?5remote?5sessions?5only?5i@"}
 {"/rva":880160,"/size":0,"/vaddr":6443331104,"@id":"??_C@_0FD@DGMPAIKA@CheckMultiplaneOverlaySupportIn@"}
@@ -17,8 +17,8 @@
 {"/rva":892000,"/size":0,"/vaddr":6443342944,"@id":"??_C@_1EC@EFNHIMIH@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAd?$AAw?$AAm?$AAa@"}
 {"/rva":553456,"/size":32,"/vaddr":6443004400,"@id":"?AddRef@?$implements_delegate@UAsyncActionCompletedHandler@Foundation@Windows@winrt@@V<lambda_cc934bcfcfb2415fd654dddf326e340e>@@@impl@winrt@@UEAAIXZ"}
 {"/rva":246284,"/size":48,"/vaddr":6442697228,"@id":"?CloseHandle@details@wil@@YAXPEAX@Z"}
-{"/rva":755672,"/size":236,"/vaddr":6443206616,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_AutoSR_Allow10BitAlways@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
-{"/rva":756852,"/size":236,"/vaddr":6443207796,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_TestGateImp@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
+{"/rva":755832,"/size":236,"/vaddr":6443206776,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_AutoSR_Allow10BitAlways@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
+{"/rva":757012,"/size":236,"/vaddr":6443207956,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_TestGateImp@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
 {"/rva":91748,"/size":276,"/vaddr":6442542692,"@id":"?GetModuleInfo@@YA_NPEADPEA_K1@Z"}
 {"/rva":428896,"/size":0,"/vaddr":6442879840,"@id":"?InternalRelease@?$ComPtr@UICompositorDesktopInterop@Desktop@Composition@UI@Windows@@@WRL@Microsoft@@IEAAKXZ"}
 {"/rva":260176,"/size":304,"/vaddr":6442711120,"@id":"?Read@UsageIndexProperty@details_abi@wil@@QEAA_NAEAPEAEPEAE@Z"}
@@ -37,8 +37,8 @@
 {"/rva":283044,"/size":52,"/vaddr":6442733988,"@id":"RtlStringCchLengthW"}
 {"/rva":471072,"/size":0,"/vaddr":6442922016,"@id":"__acrt_initialize"}
 {"/rva":468876,"/size":18,"/vaddr":6442919820,"@id":"__imp_load_D3DKMTDispMgrSourceOperation"}
-{"/rva":952128,"/size":0,"/vaddr":6443403072,"@id":"__pfnDliFailureHook2"}
-{"/procedure_size":19,"/rva":810036,"/size":19,"/vaddr":6443260980,"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$7"}
-{"/procedure_size":16,"/rva":814129,"/size":16,"/vaddr":6443265073,"@id":"`CDXGISwapChain::CPrepWin32Sentinel::CPrepWin32Sentinel'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":813433,"/size":12,"/vaddr":6443264377,"@id":"`CDXGISwapChain::MakeWindowAssociation'::`1'::dtor$0"}
+{"/rva":952176,"/size":0,"/vaddr":6443403120,"@id":"__pfnDliFailureHook2"}
+{"/procedure_size":19,"/rva":810196,"/size":19,"/vaddr":6443261140,"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$7"}
+{"/procedure_size":16,"/rva":814289,"/size":16,"/vaddr":6443265233,"@id":"`CDXGISwapChain::CPrepWin32Sentinel::CPrepWin32Sentinel'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":813593,"/size":12,"/vaddr":6443264537,"@id":"`CDXGISwapChain::MakeWindowAssociation'::`1'::dtor$0"}
 {"/rva":863120,"/size":0,"/vaddr":6443314064,"@id":"api-ms-win-core-debug-l1-1-0_NULL_THUNK_DATA"}

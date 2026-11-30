@@ -17,7 +17,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":408624,"/size":152,"@id":"?SupportsOverlays@CDXGIOutput@@UEAAHXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":365876,"/size":92,"@id":"?WilApi_GetFeatureVariant@details@wil@@YAIIW4FEATURE_CHANGE_TIME@@PEAIPEAH2@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":660976,"/size":24,"@id":"?deallocate@?$allocator@PEAUID3D12Resource@@@std@@QEAAXQEAPEAUID3D12Resource@@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":774612,"/size":340,"@id":"AslEnvGetSystem32DirPathBuf"}
-{"/cfg_edges":[],"/instructions":[],"/rva":786732,"/size":188,"@id":"AslRegistryEnumKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":774772,"/size":340,"@id":"AslEnvGetSystem32DirPathBuf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":786892,"/size":188,"@id":"AslRegistryEnumKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":431764,"/size":220,"@id":"AslpFileGetImageNtHeader"}
-{"/cfg_edges":[],"/instructions":[],"/rva":817215,"/size":47,"@id":"`CDXGISwapChain::HybridInfo::HybridInfo'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":817375,"/size":47,"@id":"`CDXGISwapChain::HybridInfo::HybridInfo'::`1'::dtor$0"}

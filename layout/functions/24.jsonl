@@ -16,5 +16,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":493296,"/size":96,"@id":"?SetVideoMemoryReservation@CDXGIAdapter@@UEAAJIW4DXGI_MEMORY_SEGMENT_GROUP@@_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":446996,"/size":104,"@id":"?__ArrayUnwind@@YAXPEAX_K1P6AX0@Z@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":681776,"/size":20,"@id":"Feature_CompatPreallocatedVelocity55922052__private_IsEnabledFallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":818666,"/size":30,"@id":"`CD3D12Device::GetCaps'::`1'::catch$6"}
-{"/cfg_edges":[],"/instructions":[],"/rva":815626,"/size":12,"@id":"`wil::details_abi::RecordWnfUsageIndex'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":818826,"/size":30,"@id":"`CD3D12Device::GetCaps'::`1'::catch$6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":815786,"/size":12,"@id":"`wil::details_abi::RecordWnfUsageIndex'::`1'::dtor$0"}

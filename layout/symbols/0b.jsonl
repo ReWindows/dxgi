@@ -11,12 +11,12 @@
 {"/rva":581920,"/size":0,"/vaddr":6443032864,"@id":"?query_interface_tearoff@?$root_implements@UApartmentObserver@?1??ensure_current_apartment_variables@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@QEAAPEAUapartment_variable_storage@345@XZ@UIApartmentShutdown@@@impl@winrt@@MEBAHAEBUguid@3@PEAPEAX@Z"}
 {"/rva":1067008,"/size":0,"/vaddr":6443517952,"@id":"?winrt_activation_handler@@3P6AHPEAXAEBUguid@winrt@@PEAPEAX@_EEA"}
 {"/rva":861864,"/size":0,"/vaddr":6443312808,"@id":"Feature_CompatPreallocatedVelocity55922073__private_requiresFeatures"}
-{"/rva":784828,"/size":120,"/vaddr":6443235772,"@id":"RtlStringCbCopyNW"}
-{"/rva":1032408,"/size":0,"/vaddr":6443483352,"@id":"_CTA2?AVbad_alloc@std@@"}
-{"/rva":1046820,"/size":0,"/vaddr":6443497764,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-util-l1-1-0"}
+{"/rva":784988,"/size":120,"/vaddr":6443235932,"@id":"RtlStringCbCopyNW"}
+{"/rva":1032560,"/size":0,"/vaddr":6443483504,"@id":"_CTA2?AVbad_alloc@std@@"}
+{"/rva":1046980,"/size":0,"/vaddr":6443497924,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-util-l1-1-0"}
 {"/rva":1066520,"/size":0,"/vaddr":6443517464,"@id":"__hmod__ext_ms_win_rtcore_gdi_rgn_l1_1_0_dll"}
 {"/rva":1122408,"/size":0,"/vaddr":6443573352,"@id":"__imp_CoCreateInstance"}
-{"/procedure_size":12,"/rva":812568,"/size":12,"/vaddr":6443263512,"@id":"`CDXGIOutput::GetOwnerDevice'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":812728,"/size":12,"/vaddr":6443263672,"@id":"`CDXGIOutput::GetOwnerDevice'::`1'::dtor$0"}
 {"/procedure_size":17,"/rva":364032,"/size":17,"/vaddr":6442814976,"@id":"`dynamic initializer for 's_ConstantBuffer''"}
-{"/procedure_size":56,"/rva":828884,"/size":56,"/vaddr":6443279828,"@id":"`std::vector<wistd::unique_ptr<void,wil::virtualalloc_deleter>,std::allocator<wistd::unique_ptr<void,wil::virtualalloc_deleter> > >::_Emplace_reallocate<wistd::unique_ptr<void,wil::virtualalloc_deleter> >'::`1'::catch$0"}
+{"/procedure_size":56,"/rva":829044,"/size":56,"/vaddr":6443279988,"@id":"`std::vector<wistd::unique_ptr<void,wil::virtualalloc_deleter>,std::allocator<wistd::unique_ptr<void,wil::virtualalloc_deleter> > >::_Emplace_reallocate<wistd::unique_ptr<void,wil::virtualalloc_deleter> >'::`1'::catch$0"}
 {"/rva":450784,"/size":12,"/vaddr":6442901728,"@id":"memset"}

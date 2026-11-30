@@ -23,7 +23,7 @@
 {"/rva":1067952,"/size":0,"/vaddr":6443518896,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_Servicing_Dcr_24_06_NonSec@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_24_06_NonSec@@@details@3@XZ@4V453@A"}
 {"/rva":483956,"/size":0,"/vaddr":6442934900,"@id":"?unconditional_release_ref@?$com_ptr@Utype@?$abi@UIUnknown@Foundation@Windows@winrt@@X@impl@winrt@@@winrt@@AEAAXXZ"}
 {"/procedure_size":55,"/rva":88192,"/size":55,"/vaddr":6442539136,"@id":"ATL::`dynamic initializer for '_AtlComModule''"}
-{"/rva":777488,"/size":68,"/vaddr":6443228432,"@id":"AslPathWildcardFindClose"}
+{"/rva":777648,"/size":68,"/vaddr":6443228592,"@id":"AslPathWildcardFindClose"}
 {"/rva":682000,"/size":48,"/vaddr":6443132944,"@id":"Feature_CompatPreallocatedVelocity55922056__private_IsEnabledDeviceUsageNoInline"}
 {"/rva":425556,"/size":180,"/vaddr":6442876500,"@id":"SdbpGetNextTagId"}
 {"/rva":876216,"/size":0,"/vaddr":6443327160,"@id":"_GUID_5b160d0f_ac1b_4185_8ba8_b3ae42a5a455"}
@@ -32,8 +32,8 @@
 {"/rva":448596,"/size":436,"/vaddr":6442899540,"@id":"__isa_available_init"}
 {"/rva":891268,"/size":0,"/vaddr":6443342212,"@id":"__real@43ff0000"}
 {"/rva":894752,"/size":0,"/vaddr":6443345696,"@id":"__sz_api_ms_win_core_winrt_l1_1_0_dll"}
-{"/procedure_size":40,"/rva":818335,"/size":40,"/vaddr":6443269279,"@id":"`CD3D12Device::OpenSharedResource1'::`1'::catch$4"}
-{"/procedure_size":12,"/rva":814834,"/size":12,"/vaddr":6443265778,"@id":"`CDXGIFactory::EnumAdapterByGpuPreference'::`1'::dtor$1"}
-{"/procedure_size":12,"/rva":826132,"/size":12,"/vaddr":6443277076,"@id":"`CDXGISwapChain::WithChildDevice<long,<lambda_72ebb1e61c294d7c0a349f4bd1d25456> >'::`1'::dtor$2"}
-{"/procedure_size":74,"/rva":810581,"/size":74,"/vaddr":6443261525,"@id":"`FullscreenWatchdogThreadWorker'::`1'::catch$16"}
+{"/procedure_size":40,"/rva":818495,"/size":40,"/vaddr":6443269439,"@id":"`CD3D12Device::OpenSharedResource1'::`1'::catch$4"}
+{"/procedure_size":12,"/rva":814994,"/size":12,"/vaddr":6443265938,"@id":"`CDXGIFactory::EnumAdapterByGpuPreference'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":826292,"/size":12,"/vaddr":6443277236,"@id":"`CDXGISwapChain::WithChildDevice<long,<lambda_72ebb1e61c294d7c0a349f4bd1d25456> >'::`1'::dtor$2"}
+{"/procedure_size":74,"/rva":810741,"/size":74,"/vaddr":6443261685,"@id":"`FullscreenWatchdogThreadWorker'::`1'::catch$16"}
 {"/rva":1067160,"/size":0,"/vaddr":6443518104,"@id":"g_wil_details_ensureSubscribedToFeatureConfigurationChanges"}

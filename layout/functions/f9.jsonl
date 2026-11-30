@@ -6,4 +6,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":645296,"/size":352,"@id":"?SetPlaneFlipAwaySignals@CDXGISwapChain@@UEAAJIPEBU_DXGI_PRESENT_PLANE_FLIP_AWAY_SIGNAL@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":87752,"/size":220,"@id":"?_Change_array@?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@AEAAXQEAUSAdapterDesc@@_K1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":88256,"/size":1495,"@id":"FullscreenWatchdogThreadWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":807104,"/size":16,"@id":"_guard_xfg_dispatch_icall_nop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":807264,"/size":16,"@id":"_guard_xfg_dispatch_icall_nop"}

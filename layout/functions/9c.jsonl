@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":37632,"/size":308,"@id":"??0CDXGIBaseAdapter@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":473384,"/size":224,"@id":"??0ResultException@wil@@QEAA@AEBV01@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":95896,"/size":96,"@id":"??1?$unique_ptr@UIDXGIResource@@U?$unique_usecntptr_deleter@UIDXGIResource@@@@@std@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":749048,"/size":344,"@id":"?EnsureRenderResourceForNode@CShaderRenderPass@SREffectRenderPassDx12@@AEAAJPEAUID3D12CommandQueue@@PEAPEAUID3D12GraphicsCommandList@@PEAPEAUID3D12DescriptorHeap@@2@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":749208,"/size":344,"@id":"?EnsureRenderResourceForNode@CShaderRenderPass@SREffectRenderPassDx12@@AEAAJPEAUID3D12CommandQueue@@PEAPEAUID3D12GraphicsCommandList@@PEAPEAUID3D12DescriptorHeap@@2@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":558772,"/size":88,"@id":"?EnsureStackSnapshot@?$DelegateTraits@$0?0@WRL@Microsoft@@SAXJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":51476,"/size":828,"@id":"?GetActivePathAndMode@CDXGIOutput@@QEAAJAEAUDISPLAYCONFIG_PATH_INFO@@AEAUDISPLAYCONFIG_MODE_INFO@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":565496,"/size":168,"@id":"?InitDedicatedMemoryForUMA@CModule@@QEAAXXZ"}
@@ -13,5 +13,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":636400,"/size":60,"@id":"?close_reset@?$close_invoke_helper@$00P6AHPEAX@Z$1?CloseHandle@@YAH0@ZPEAX@details@wil@@SAXPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":690632,"/size":184,"@id":"SdbpCheckRuntimePlatformImpl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":447888,"/size":44,"@id":"__scrt_release_startup_lock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":825322,"/size":78,"@id":"`<lambda_2c737f46e25d363a9a2fba0c102ed635>::operator()'::`1'::catch$28"}
-{"/cfg_edges":[],"/instructions":[],"/rva":812125,"/size":12,"@id":"`CMTUseCountedObject<CDXGISwapChainApplicationClass>::CMTUseCountedObject<CDXGISwapChainApplicationClass>'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":825482,"/size":78,"@id":"`<lambda_2c737f46e25d363a9a2fba0c102ed635>::operator()'::`1'::catch$28"}
+{"/cfg_edges":[],"/instructions":[],"/rva":812285,"/size":12,"@id":"`CMTUseCountedObject<CDXGISwapChainApplicationClass>::CMTUseCountedObject<CDXGISwapChainApplicationClass>'::`1'::dtor$1"}

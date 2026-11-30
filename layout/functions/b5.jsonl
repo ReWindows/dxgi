@@ -9,5 +9,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":26872,"/size":112,"@id":"McTemplateU0pp_EtwEventWriteTransfer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":696296,"/size":200,"@id":"RtlStringCchCatNW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":465490,"/size":18,"@id":"__imp_load_EmptyClipboard"}
-{"/cfg_edges":[],"/instructions":[],"/rva":817405,"/size":19,"@id":"`CDXGISwapChain::HybridInfo::HybridInfo'::`1'::dtor$4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":822390,"/size":40,"@id":"`std::vector<CDXGIFactory *,std::allocator<CDXGIFactory *> >::_Emplace_reallocate<CDXGIFactory * const &>'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":817565,"/size":19,"@id":"`CDXGISwapChain::HybridInfo::HybridInfo'::`1'::dtor$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":822550,"/size":40,"@id":"`std::vector<CDXGIFactory *,std::allocator<CDXGIFactory *> >::_Emplace_reallocate<CDXGIFactory * const &>'::`1'::catch$0"}

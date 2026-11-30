@@ -5,12 +5,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":562400,"/size":80,"@id":"?GetErrorDetails@error_info_fallback@impl@winrt@@UEAAHPEAPEAGPEAH00@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":225728,"/size":32,"@id":"?WddmVersion@CDXGIBaseAdapter@@UEAA?AW4_QAI_DRIVERVERSION@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":87972,"/size":176,"@id":"?_Tidy@?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@AEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":819290,"/size":40,"@id":"AslpFileGetChecksum$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":782952,"/size":668,"@id":"AslpPathWildcardAllocMatchNode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":819450,"/size":40,"@id":"AslpFileGetChecksum$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":783112,"/size":668,"@id":"AslpPathWildcardAllocMatchNode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":462133,"/size":18,"@id":"__imp_load_QueryDisplayConfig"}
 {"/cfg_edges":[],"/instructions":[],"/rva":447432,"/size":56,"@id":"__scrt_dllmain_uninitialize_c"}
-{"/cfg_edges":[],"/instructions":[],"/rva":818756,"/size":12,"@id":"`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC1>'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":818916,"/size":12,"@id":"`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC1>'::`1'::dtor$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":383920,"/size":32,"@id":"`dynamic atexit destructor for 'g_DetourCacheInfo''"}
-{"/cfg_edges":[],"/instructions":[],"/rva":826446,"/size":49,"@id":"`std::vector<ATL::CComPtr<ID3D11Fence>,std::allocator<ATL::CComPtr<ID3D11Fence> > >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":826606,"/size":49,"@id":"`std::vector<ATL::CComPtr<ID3D11Fence>,std::allocator<ATL::CComPtr<ID3D11Fence> > >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":251088,"/size":54,"@id":"wil::details::`dynamic atexit destructor for 'g_featureStateManager''"}
 {"/cfg_edges":[],"/instructions":[],"/rva":366000,"/size":31,"@id":"wil::details::`dynamic atexit destructor for 'g_processLocalData''"}

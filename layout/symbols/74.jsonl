@@ -7,9 +7,9 @@
 {"/rva":857464,"/size":0,"/vaddr":6443308408,"@id":"??_7error_info_fallback@impl@winrt@@6BIErrorInfo@12@@"}
 {"/rva":880720,"/size":0,"/vaddr":6443331664,"@id":"??_C@_0BO@ELAFCPOP@RtlDisownModuleHeapAllocation@"}
 {"/rva":882576,"/size":0,"/vaddr":6443333520,"@id":"??_C@_0BP@NMDKNKHC@Failed?5to?5allocate?5basic?5info?4@"}
-{"/rva":956944,"/size":0,"/vaddr":6443407888,"@id":"??_C@_0CF@GGCNCAGG@AslpFileGetImageNtHeader?5failed@"}
-{"/rva":963496,"/size":0,"/vaddr":6443414440,"@id":"??_R3type_info@@8"}
-{"/rva":748764,"/size":164,"/vaddr":6443199708,"@id":"?DEBUGPRINT@@YAXPEBDZZ"}
+{"/rva":956992,"/size":0,"/vaddr":6443407936,"@id":"??_C@_0CF@GGCNCAGG@AslpFileGetImageNtHeader?5failed@"}
+{"/rva":963624,"/size":0,"/vaddr":6443414568,"@id":"??_R3type_info@@8"}
+{"/rva":748924,"/size":164,"/vaddr":6443199868,"@id":"?DEBUGPRINT@@YAXPEBDZZ"}
 {"/rva":183620,"/size":272,"/vaddr":6442634564,"@id":"?FillModeDescFromDesktop@CDXGIOutput@@QEAAXAEAVCDXGIModeDesc@@K@Z"}
 {"/rva":559168,"/size":992,"/vaddr":6443010112,"@id":"?FindPackagePathAndInfo@@YAJPEBGPEADPEA_KPEAUPACKAGE_VERSION@@@Z"}
 {"/rva":656464,"/size":12,"/vaddr":6443107408,"@id":"?GetHandle@CDXGIIndirectSwapChain@@UEAAPEAXXZ"}
@@ -22,14 +22,14 @@
 {"/rva":245520,"/size":764,"/vaddr":6442696464,"@id":"?TryGetValueInternal@SemaphoreValue@details_abi@wil@@CAJPEBG_NPEA_KPEA_N@Z"}
 {"/rva":294748,"/size":308,"/vaddr":6442745692,"@id":"?_InternalQueryInterface@CD3D12Resource@@QEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":896240,"/size":0,"/vaddr":6443347184,"@id":"IID_IDXGIAdapter"}
-{"/rva":1032712,"/size":0,"/vaddr":6443483656,"@id":"_CT??_R0?AVlogic_error@std@@@8??0logic_error@std@@QEAA@AEBV01@@Z24"}
+{"/rva":1032864,"/size":0,"/vaddr":6443483808,"@id":"_CT??_R0?AVlogic_error@std@@@8??0logic_error@std@@QEAA@AEBV01@@Z24"}
 {"/rva":883648,"/size":0,"/vaddr":6443334592,"@id":"_GUID_a4966eed_76db_44da_84c1_ee9a7afb20a8"}
 {"/rva":1123240,"/size":0,"/vaddr":6443574184,"@id":"__imp_PostMessageA"}
 {"/rva":872556,"/size":0,"/vaddr":6443323500,"@id":"__real@461c4000"}
 {"/rva":471084,"/size":9,"/vaddr":6442922028,"@id":"_is_c_termination_complete"}
 {"/rva":450422,"/size":12,"/vaddr":6442901366,"@id":"_o___stdio_common_vsprintf"}
 {"/rva":583912,"/size":24,"/vaddr":6443034856,"@id":"_tlgDefineProvider_annotation__Tlgg_hDXGITraceLoggingProviderProv"}
-{"/procedure_size":12,"/rva":826890,"/size":12,"/vaddr":6443277834,"@id":"`CDXGILightweightDevice::CreateForAdapter'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":809022,"/size":12,"/vaddr":6443259966,"@id":"`CDXGIOutputDuplication::AcquireNextFrame'::`1'::dtor$3"}
-{"/procedure_size":51,"/rva":823295,"/size":51,"/vaddr":6443274239,"@id":"`FindGameConfigFromStoreAndFeatures'::`1'::catch$5"}
-{"/procedure_size":12,"/rva":824911,"/size":12,"/vaddr":6443275855,"@id":"`winrt::impl::factory_cache_entry<winrt::Windows::Devices::Display::Internal::DisplayMuxAppPreference,winrt::Windows::Devices::Display::Internal::IDisplayMuxAppPreferenceFactory>::call<<lambda_930bbcfd942319ce1be20bd9a1fa45c9> &>'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":827050,"/size":12,"/vaddr":6443277994,"@id":"`CDXGILightweightDevice::CreateForAdapter'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":809182,"/size":12,"/vaddr":6443260126,"@id":"`CDXGIOutputDuplication::AcquireNextFrame'::`1'::dtor$3"}
+{"/procedure_size":51,"/rva":823455,"/size":51,"/vaddr":6443274399,"@id":"`FindGameConfigFromStoreAndFeatures'::`1'::catch$5"}
+{"/procedure_size":12,"/rva":825071,"/size":12,"/vaddr":6443276015,"@id":"`winrt::impl::factory_cache_entry<winrt::Windows::Devices::Display::Internal::DisplayMuxAppPreference,winrt::Windows::Devices::Display::Internal::IDisplayMuxAppPreferenceFactory>::call<<lambda_930bbcfd942319ce1be20bd9a1fa45c9> &>'::`1'::dtor$0"}

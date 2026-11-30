@@ -15,9 +15,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":404396,"/size":68,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_CDSVirtualMode@@@details@wil@@QEAA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":82700,"/size":76,"@id":"?reserve@?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@QEAAX_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":458816,"/size":176,"@id":"DetourUpdateThread"}
-{"/cfg_edges":[],"/instructions":[],"/rva":823697,"/size":12,"@id":"`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":816735,"/size":30,"@id":"`CModule::InsertFactory'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":823456,"/size":25,"@id":"`HasAnyHdrOutputPaths'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":823857,"/size":12,"@id":"`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":816895,"/size":30,"@id":"`CModule::InsertFactory'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":823616,"/size":25,"@id":"`HasAnyHdrOutputPaths'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":390912,"/size":12,"@id":"`dynamic atexit destructor for 'ProxyWindowClass''"}
-{"/cfg_edges":[],"/instructions":[],"/rva":822436,"/size":52,"@id":"`std::vector<winrt::apartment_context,std::allocator<winrt::apartment_context> >::_Emplace_reallocate<winrt::apartment_context const &>'::`1'::catch$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":822596,"/size":52,"@id":"`std::vector<winrt::apartment_context,std::allocator<winrt::apartment_context> >::_Emplace_reallocate<winrt::apartment_context const &>'::`1'::catch$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":585408,"/size":44,"@id":"std::thread::_Invoke<std::tuple<<lambda_2c737f46e25d363a9a2fba0c102ed635> >,0>"}

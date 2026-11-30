@@ -17,8 +17,8 @@
 {"/rva":898056,"/size":0,"/vaddr":6443349000,"@id":"_GUID_30d5a829_7fa4_4026_83bb_d75bae4ea99e"}
 {"/rva":864304,"/size":0,"/vaddr":6443315248,"@id":"__imp_CloseThreadpoolTimer"}
 {"/rva":864456,"/size":0,"/vaddr":6443315400,"@id":"__imp__o__invalid_parameter_noinfo_noreturn"}
-{"/procedure_size":40,"/rva":818933,"/size":40,"/vaddr":6443269877,"@id":"`CD3D12Device::CreateFence'::`1'::catch$7"}
-{"/procedure_size":12,"/rva":825608,"/size":12,"/vaddr":6443276552,"@id":"`CDXGIFactory::DumpObject'::`1'::dtor$2"}
-{"/procedure_size":12,"/rva":812764,"/size":12,"/vaddr":6443263708,"@id":"`CDXGIOutputDuplication::Initialize'::`1'::dtor$6"}
-{"/procedure_size":41,"/rva":824864,"/size":41,"/vaddr":6443275808,"@id":"`winrt::impl::promise_base<std::experimental::coroutine_traits<winrt::Windows::Foundation::IAsyncAction,wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *>::promise_type,winrt::Windows::Foundation::IAsyncAction,void>::unhandled_exception'::`1'::catch$4"}
+{"/procedure_size":40,"/rva":819093,"/size":40,"/vaddr":6443270037,"@id":"`CD3D12Device::CreateFence'::`1'::catch$7"}
+{"/procedure_size":12,"/rva":825768,"/size":12,"/vaddr":6443276712,"@id":"`CDXGIFactory::DumpObject'::`1'::dtor$2"}
+{"/procedure_size":12,"/rva":812924,"/size":12,"/vaddr":6443263868,"@id":"`CDXGIOutputDuplication::Initialize'::`1'::dtor$6"}
+{"/procedure_size":41,"/rva":825024,"/size":41,"/vaddr":6443275968,"@id":"`winrt::impl::promise_base<std::experimental::coroutine_traits<winrt::Windows::Foundation::IAsyncAction,wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *>::promise_type,winrt::Windows::Foundation::IAsyncAction,void>::unhandled_exception'::`1'::catch$4"}
 {"/rva":448044,"/size":36,"/vaddr":6442898988,"@id":"atexit"}

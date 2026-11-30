@@ -12,5 +12,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":448496,"/size":100,"@id":"__GSHandlerCheckCommon"}
 {"/cfg_edges":[],"/instructions":[],"/rva":468218,"/size":139,"@id":"__imp_load_CoIncrementMTAUsage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":470757,"/size":18,"@id":"__imp_load_GetPropW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":823264,"/size":25,"@id":"`FindGameConfigFromStoreAndFeatures'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":824254,"/size":12,"@id":"`winrt::impl::resume_apartment_on_threadpool'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":823424,"/size":25,"@id":"`FindGameConfigFromStoreAndFeatures'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":824414,"/size":12,"@id":"`winrt::impl::resume_apartment_on_threadpool'::`1'::dtor$0"}

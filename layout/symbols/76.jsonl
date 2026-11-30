@@ -2,7 +2,7 @@
 {"/rva":235984,"/size":308,"/vaddr":6442686928,"@id":"??$Write@U?$_tlgWrapperByVal@$07@@U?$_tlgWrapperByVal@$03@@U?$_tlgWrapperByVal@$00@@U2@U1@U2@U2@U2@U2@U2@U2@U2@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EtwEventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$07@@AEBU?$_tlgWrapperByVal@$03@@AEBU?$_tlgWrapperByVal@$00@@434444444@Z"}
 {"/rva":549632,"/size":0,"/vaddr":6443000576,"@id":"??0hresult_invalid_argument@winrt@@QEAA@AEBU01@@Z"}
 {"/rva":326288,"/size":40,"/vaddr":6442777232,"@id":"??1?$CComQIPtr@UIDXGIResourceInternal@@$1?_GUID_79d2046c_22ef_451b_9e74_2245d9c760ea@@3U__s_GUID@@B@ATL@@QEAA@XZ"}
-{"/rva":960560,"/size":0,"/vaddr":6443411504,"@id":"??_C@_04MBIOBMOF@?4ps4@"}
+{"/rva":960608,"/size":0,"/vaddr":6443411552,"@id":"??_C@_04MBIOBMOF@?4ps4@"}
 {"/rva":910244,"/size":0,"/vaddr":6443361188,"@id":"??_C@_04MCDDAEBE@V408@"}
 {"/rva":910736,"/size":0,"/vaddr":6443361680,"@id":"??_C@_0BE@JKNEJPPI@ASTC_8X6_UNORM_SRGB@"}
 {"/rva":907008,"/size":0,"/vaddr":6443357952,"@id":"??_C@_0BF@PJADHGGF@reason?3?3not_eligible@"}
@@ -22,14 +22,14 @@
 {"/rva":572032,"/size":0,"/vaddr":6443022976,"@id":"?ShouldExitThread@?$ThreadAffinitizedWorkerThread@W4MUTEX_COMMANDS@@@@MEAA_NXZ"}
 {"/rva":544352,"/size":240,"/vaddr":6442995296,"@id":"?TakeOwnership@CDXGIOutput@@UEAAJPEAUIUnknown@@H@Z"}
 {"/rva":641100,"/size":260,"/vaddr":6443092044,"@id":"?search@input_archive@tson@@AEAA_NXZ"}
-{"/rva":788476,"/size":108,"/vaddr":6443239420,"@id":"AslStringXmlSanitize"}
+{"/rva":788636,"/size":108,"/vaddr":6443239580,"@id":"AslStringXmlSanitize"}
 {"/rva":461452,"/size":205,"/vaddr":6442912396,"@id":"IsDwmSetWindowAttributePresent"}
 {"/rva":704484,"/size":172,"/vaddr":6443155428,"@id":"SdbFindNextTag"}
 {"/rva":864440,"/size":0,"/vaddr":6443315384,"@id":"__imp__initialize_onexit_table"}
 {"/rva":469692,"/size":0,"/vaddr":6442920636,"@id":"__tailMerge_ext_ms_win_dx_dxdbhelper_l1_1_0_dll"}
-{"/procedure_size":32,"/rva":810111,"/size":32,"/vaddr":6443261055,"@id":"`ATL::CComCriticalSection::Init'::`1'::filt$0"}
-{"/procedure_size":30,"/rva":818979,"/size":30,"/vaddr":6443269923,"@id":"`CD3D12Device::CreateFence'::`1'::catch$8"}
-{"/procedure_size":12,"/rva":809004,"/size":12,"/vaddr":6443259948,"@id":"`CDXGIOutputDuplication::AcquireNextFrame'::`1'::dtor$1"}
-{"/procedure_size":12,"/rva":815369,"/size":12,"/vaddr":6443266313,"@id":"`std::_Hash<std::_Umap_traits<SGuid,CPrivateData,std::_Uhash_compare<SGuid,std::hash<SGuid>,std::equal_to<SGuid> >,std::allocator<std::pair<SGuid const ,CPrivateData> >,0> >::emplace<std::pair<_GUID,CPrivateData> >'::`1'::dtor$0"}
-{"/procedure_size":59,"/rva":826562,"/size":59,"/vaddr":6443277506,"@id":"`std::vector<ATL::CComPtr<ID3D12DescriptorHeap>,std::allocator<ATL::CComPtr<ID3D12DescriptorHeap> > >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$2"}
-{"/procedure_size":36,"/rva":811100,"/size":36,"/vaddr":6443262044,"@id":"`std::vector<enum DXGI_DETOUR_CALL_ID,std::allocator<enum DXGI_DETOUR_CALL_ID> >::_Emplace_reallocate<enum DXGI_DETOUR_CALL_ID const &>'::`1'::catch$0"}
+{"/procedure_size":32,"/rva":810271,"/size":32,"/vaddr":6443261215,"@id":"`ATL::CComCriticalSection::Init'::`1'::filt$0"}
+{"/procedure_size":30,"/rva":819139,"/size":30,"/vaddr":6443270083,"@id":"`CD3D12Device::CreateFence'::`1'::catch$8"}
+{"/procedure_size":12,"/rva":809164,"/size":12,"/vaddr":6443260108,"@id":"`CDXGIOutputDuplication::AcquireNextFrame'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":815529,"/size":12,"/vaddr":6443266473,"@id":"`std::_Hash<std::_Umap_traits<SGuid,CPrivateData,std::_Uhash_compare<SGuid,std::hash<SGuid>,std::equal_to<SGuid> >,std::allocator<std::pair<SGuid const ,CPrivateData> >,0> >::emplace<std::pair<_GUID,CPrivateData> >'::`1'::dtor$0"}
+{"/procedure_size":59,"/rva":826722,"/size":59,"/vaddr":6443277666,"@id":"`std::vector<ATL::CComPtr<ID3D12DescriptorHeap>,std::allocator<ATL::CComPtr<ID3D12DescriptorHeap> > >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$2"}
+{"/procedure_size":36,"/rva":811260,"/size":36,"/vaddr":6443262204,"@id":"`std::vector<enum DXGI_DETOUR_CALL_ID,std::allocator<enum DXGI_DETOUR_CALL_ID> >::_Emplace_reallocate<enum DXGI_DETOUR_CALL_ID const &>'::`1'::catch$0"}

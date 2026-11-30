@@ -1,11 +1,11 @@
-{"/rva":740668,"/size":192,"/vaddr":6443191612,"@id":"??$ReportFailure_GetLastErrorMsg@$01@details@wil@@YAKPEAXIPEBD1101PEAD@Z"}
+{"/rva":740828,"/size":192,"/vaddr":6443191772,"@id":"??$ReportFailure_GetLastErrorMsg@$01@details@wil@@YAKPEAXIPEBD1101PEAD@Z"}
 {"/rva":546828,"/size":116,"/vaddr":6442997772,"@id":"??$_Reallocate@$0A@@?$vector@PEAVCDXGISwapChain@@V?$allocator@PEAVCDXGISwapChain@@@std@@@std@@AEAAXAEA_K@Z"}
 {"/rva":901608,"/size":0,"/vaddr":6443352552,"@id":"??$guid_v@UAsyncActionCompletedHandler@Foundation@Windows@winrt@@@impl@winrt@@3Uguid@2@B"}
 {"/rva":213156,"/size":92,"/vaddr":6442664100,"@id":"??1?$_Hash@V?$_Umap_traits@USGuid@@VCPrivateData@@V?$_Uhash_compare@USGuid@@V?$hash@USGuid@@@std@@U?$equal_to@USGuid@@@3@@std@@V?$allocator@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@4@$0A@@std@@@std@@QEAA@XZ"}
 {"/rva":276800,"/size":80,"/vaddr":6442727744,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAB@@@V?$Valid@$0IIHKAAAF@@@V?$Valid@$0IIHKAAAL@@@V?$Valid@$0IIHKAAAE@@@VNoOp@@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@@@VDXGIContractHrBase@@@@QEAAJXZ"}
 {"/rva":919776,"/size":0,"/vaddr":6443370720,"@id":"??_C@_0BF@PMGCDKMO@SdbpGetFileTimestamp@"}
-{"/rva":962720,"/size":0,"/vaddr":6443413664,"@id":"??_C@_0BJ@HBFAEJPP@AslpFileLargeGetChecksum@"}
-{"/rva":962240,"/size":0,"/vaddr":6443413184,"@id":"??_C@_0CN@DHBHKMFP@Invalid?5COR20?5Metadata?5signatur@"}
+{"/rva":962768,"/size":0,"/vaddr":6443413712,"@id":"??_C@_0BJ@HBFAEJPP@AslpFileLargeGetChecksum@"}
+{"/rva":962288,"/size":0,"/vaddr":6443413232,"@id":"??_C@_0CN@DHBHKMFP@Invalid?5COR20?5Metadata?5signatur@"}
 {"/rva":905904,"/size":0,"/vaddr":6443356848,"@id":"??_C@_0DF@MOPOFMHC@onecoreuap?2windows?2directx?2dxg?2@"}
 {"/rva":890056,"/size":0,"/vaddr":6443341000,"@id":"??_C@_0M@IMGMGFCB@OpenAdapter@"}
 {"/rva":919936,"/size":0,"/vaddr":6443370880,"@id":"??_C@_1BG@MHFKHKPF@?$AA?2?$AAA?$AAp?$AAp?$AAP?$AAa?$AAt?$AAc?$AAh?$AA?2@"}
@@ -24,12 +24,12 @@
 {"/rva":1078632,"/size":0,"/vaddr":6443529576,"@id":"Feature_CompatPreallocatedVelocity55922063__private_reporting"}
 {"/rva":471225,"/size":12,"/vaddr":6442922169,"@id":"WINRT_IMPL_CoGetApartmentType"}
 {"/rva":1078508,"/size":0,"/vaddr":6443529452,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxulmvxlivUvmwfhviUexPyrmzirvhUhixUzgoHBUzgohUivgzroUlyquivUznwGEUhgwzucOlyq@atls"}
-{"/rva":1046960,"/size":0,"/vaddr":6443497904,"@id":"__IMPORT_DESCRIPTOR_KERNELBASE"}
+{"/rva":1047120,"/size":0,"/vaddr":6443498064,"@id":"__IMPORT_DESCRIPTOR_KERNELBASE"}
 {"/rva":464888,"/size":18,"/vaddr":6442915832,"@id":"__imp_load_UnhookWindowsHookEx"}
-{"/rva":806880,"/size":84,"/vaddr":6443257824,"@id":"_alloca_probe"}
-{"/procedure_size":12,"/rva":814111,"/size":12,"/vaddr":6443265055,"@id":"`CDXGISwapChain::CPrepWin32Sentinel::PrepWin32AndReturnAddRefedOutput'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":823661,"/size":12,"/vaddr":6443274605,"@id":"`CLazyModule::DCompositionInfo::UpdateComposition'::`1'::dtor$7"}
-{"/procedure_size":12,"/rva":812089,"/size":12,"/vaddr":6443263033,"@id":"`CMTUseCountedObject<CDXGISwapChainApplicationClass>::CreateInstance'::`1'::dtor$0"}
-{"/procedure_size":20,"/rva":740464,"/size":20,"/vaddr":6443191408,"@id":"wistd::__function::__func<<lambda_b326a604cb4376426c9e92a5480c926f>,void __cdecl(DXGI_EFFECT_CONFIG const &)>::__move"}
+{"/rva":807040,"/size":84,"/vaddr":6443257984,"@id":"_alloca_probe"}
+{"/procedure_size":12,"/rva":814271,"/size":12,"/vaddr":6443265215,"@id":"`CDXGISwapChain::CPrepWin32Sentinel::PrepWin32AndReturnAddRefedOutput'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":823821,"/size":12,"/vaddr":6443274765,"@id":"`CLazyModule::DCompositionInfo::UpdateComposition'::`1'::dtor$7"}
+{"/procedure_size":12,"/rva":812249,"/size":12,"/vaddr":6443263193,"@id":"`CMTUseCountedObject<CDXGISwapChainApplicationClass>::CreateInstance'::`1'::dtor$0"}
+{"/procedure_size":20,"/rva":740624,"/size":20,"/vaddr":6443191568,"@id":"wistd::__function::__func<<lambda_b326a604cb4376426c9e92a5480c926f>,void __cdecl(DXGI_EFFECT_CONFIG const &)>::__move"}
 {"/rva":1122736,"/size":0,"/vaddr":6443573680,"@id":"api-ms-win-gdi-dpiinfo-l1-1-0_NULL_THUNK_DATA_DLA"}
-{"/rva":1039472,"/size":0,"/vaddr":6443490416,"@id":"ext-ms-win-dx-dxdbhelper-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":1039624,"/size":0,"/vaddr":6443490568,"@id":"ext-ms-win-dx-dxdbhelper-l1-1-0_NULL_THUNK_DATA_DLN"}

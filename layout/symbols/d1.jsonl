@@ -6,7 +6,7 @@
 {"/rva":898568,"/size":0,"/vaddr":6443349512,"@id":"??_C@_0BG@JNNEFMPH@HDR?9SDR?5quirk?5applied@"}
 {"/rva":924952,"/size":0,"/vaddr":6443375896,"@id":"??_C@_17LGGGMOOB@?$AA?$CF?$AAh?$AAs@"}
 {"/rva":883408,"/size":0,"/vaddr":6443334352,"@id":"??_C@_1BE@LPJLIEJJ@?$AAa?$AAc?$AAr?$AAe?$AAs?$AA?4?$AAd?$AAl?$AAl@"}
-{"/rva":953000,"/size":0,"/vaddr":6443403944,"@id":"??_C@_1BE@MJECBGNO@?$AA?2?$AAS?$AAy?$AAs?$AAW?$AAO?$AAW?$AA6?$AA4@"}
+{"/rva":953048,"/size":0,"/vaddr":6443403992,"@id":"??_C@_1BE@MJECBGNO@?$AA?2?$AAS?$AAy?$AAs?$AAW?$AAO?$AAW?$AA6?$AA4@"}
 {"/rva":881304,"/size":0,"/vaddr":6443332248,"@id":"??_C@_1CE@NMBJJGCH@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
 {"/rva":552336,"/size":80,"/vaddr":6443003280,"@id":"??_G?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$Implements@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$ITypedEventHandler@PEAVCompositorController@Core@Composition@UI@Windows@@PEAUIInspectable@@@Foundation@Windows@@VFtmBase@23@@23@@WRL@Microsoft@@UEAAPEAXI@Z"}
 {"/rva":556336,"/size":48,"/vaddr":6443007280,"@id":"?DisconnectObject@FtmBase@WRL@Microsoft@@UEAAJK@Z"}
@@ -27,8 +27,8 @@
 {"/rva":864088,"/size":0,"/vaddr":6443315032,"@id":"__imp_InitializeCriticalSection"}
 {"/rva":865656,"/size":0,"/vaddr":6443316600,"@id":"__imp_RtlInitString"}
 {"/rva":864560,"/size":0,"/vaddr":6443315504,"@id":"__imp__o_free"}
-{"/rva":963100,"/size":0,"/vaddr":6443414044,"@id":"__real@3f000000"}
-{"/procedure_size":12,"/rva":815215,"/size":12,"/vaddr":6443266159,"@id":"`CDXGIFactory::CreateOutputFromHandle'::`1'::dtor$1"}
-{"/procedure_size":19,"/rva":811602,"/size":19,"/vaddr":6443262546,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$3"}
-{"/procedure_size":12,"/rva":810723,"/size":12,"/vaddr":6443261667,"@id":"`CLazyModule::InsertSwapChain'::`1'::dtor$1"}
+{"/rva":963148,"/size":0,"/vaddr":6443414092,"@id":"__real@3f000000"}
+{"/procedure_size":12,"/rva":815375,"/size":12,"/vaddr":6443266319,"@id":"`CDXGIFactory::CreateOutputFromHandle'::`1'::dtor$1"}
+{"/procedure_size":19,"/rva":811762,"/size":19,"/vaddr":6443262706,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$3"}
+{"/procedure_size":12,"/rva":810883,"/size":12,"/vaddr":6443261827,"@id":"`CLazyModule::InsertSwapChain'::`1'::dtor$1"}
 {"/rva":1123248,"/size":0,"/vaddr":6443574192,"@id":"ext-ms-win-ntuser-message-l1-1-0_NULL_THUNK_DATA_DLA"}

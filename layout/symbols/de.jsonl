@@ -2,7 +2,7 @@
 {"/rva":488372,"/size":140,"/vaddr":6442939316,"@id":"??$erase@V?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@std@@$0A@@?$_Hash@V?$_Umap_traits@USGuid@@VCPrivateData@@V?$_Uhash_compare@USGuid@@V?$hash@USGuid@@@std@@U?$equal_to@USGuid@@@3@@std@@V?$allocator@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@4@$0A@@std@@@std@@QEAA?AV?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@1@V21@@Z"}
 {"/rva":389416,"/size":0,"/vaddr":6442840360,"@id":"??1?$CComPtr@UIDSRDevice@@@ATL@@QEAA@XZ"}
 {"/rva":551172,"/size":32,"/vaddr":6443002116,"@id":"??1?$root_implements@Upromise_type@?$coroutine_traits@UIAsyncAction@Foundation@Windows@winrt@@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@experimental@std@@UIAsyncAction@Foundation@Windows@winrt@@UIAsyncInfo@678@@impl@winrt@@MEAA@XZ"}
-{"/rva":946824,"/size":0,"/vaddr":6443397768,"@id":"??_C@_0BA@IJDOFLGG@AutoSR?4DebugLog@"}
+{"/rva":946872,"/size":0,"/vaddr":6443397816,"@id":"??_C@_0BA@IJDOFLGG@AutoSR?4DebugLog@"}
 {"/rva":898504,"/size":0,"/vaddr":6443349448,"@id":"??_C@_0BL@GOIGLPKN@unordered_map?1set?5too?5long@"}
 {"/rva":914176,"/size":0,"/vaddr":6443365120,"@id":"??_C@_0DC@EODMJGNB@SdbGuestTargetPlatformFlagsToRu@"}
 {"/rva":897656,"/size":0,"/vaddr":6443348600,"@id":"??_C@_1DE@FGOLBAGE@?$AAw?$AAi?$AAn?$AAr?$AAt?$AA?3?$AA?3?$AAh?$AAr?$AAe?$AAs?$AAu?$AAl?$AAt?$AA_@"}
@@ -27,6 +27,6 @@
 {"/rva":465050,"/size":18,"/vaddr":6442915994,"@id":"__imp_load_GetDesktopWindow"}
 {"/rva":469256,"/size":18,"/vaddr":6442920200,"@id":"__imp_load_PropVariantClear"}
 {"/rva":874640,"/size":0,"/vaddr":6443325584,"@id":"__xmm@ffffffff80000002ffffffff80000001"}
-{"/procedure_size":30,"/rva":812800,"/size":30,"/vaddr":6443263744,"@id":"`CDXGISwapChain::InitDirectFlip'::`1'::catch$10"}
-{"/procedure_size":12,"/rva":816323,"/size":12,"/vaddr":6443267267,"@id":"`CUseCountedObject<CD3D12Resource>::CUseCountedObject<CD3D12Resource>'::`1'::dtor$1"}
+{"/procedure_size":30,"/rva":812960,"/size":30,"/vaddr":6443263904,"@id":"`CDXGISwapChain::InitDirectFlip'::`1'::catch$10"}
+{"/procedure_size":12,"/rva":816483,"/size":12,"/vaddr":6443267427,"@id":"`CUseCountedObject<CD3D12Resource>::CUseCountedObject<CD3D12Resource>'::`1'::dtor$1"}
 {"/rva":1122936,"/size":0,"/vaddr":6443573880,"@id":"ext-ms-win-dwmapidxgi-ext-l1-1-1_NULL_THUNK_DATA_DLA"}

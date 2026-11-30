@@ -3,8 +3,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":391360,"/size":112,"@id":"??8@YA_NAEBUDXGI_DDI_MODE_DESC@@0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":488912,"/size":20,"@id":"?AddRef@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@WII@EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":593920,"/size":32,"@id":"?AddRef@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WKI@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":747312,"/size":464,"@id":"?CreateCBSRDescriptor@CShaderRenderPass@SREffectRenderPassDx12@@AEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":748928,"/size":120,"@id":"?DeviceSupportsCrossAdapterRT@@YA_NPEAUID3D12Device@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":747472,"/size":464,"@id":"?CreateCBSRDescriptor@CShaderRenderPass@SREffectRenderPassDx12@@AEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":749088,"/size":120,"@id":"?DeviceSupportsCrossAdapterRT@@YA_NPEAUID3D12Device@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":57760,"/size":28,"@id":"?GetAdapterHandle@CDXGIOutput@@QEBAIXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":476676,"/size":712,"@id":"?GetFailureLogString@wil@@YAJPEAG_KAEBUFailureInfo@1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":63424,"/size":160,"@id":"?IsFullscreenDDAAllowed@CDXGISwapChain@@IEAA_NXZ"}
@@ -16,7 +16,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":166940,"/size":1048,"@id":"McTemplateU0ppppuuPR5ppqqqqqqqqqqptqqtxxPR5PR5pxuquqtqqqqqdq_EtwEventWriteTransfer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":17456,"/size":224,"@id":"McTemplateU0qdqs_EtwEventWriteTransfer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":450616,"/size":12,"@id":"_o__seh_filter_dll"}
-{"/cfg_edges":[],"/instructions":[],"/rva":827429,"/size":33,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$14"}
-{"/cfg_edges":[],"/instructions":[],"/rva":827701,"/size":43,"@id":"`CD3D12Device::CreateSurfaceInternalExtended'::`1'::catch$25"}
-{"/cfg_edges":[],"/instructions":[],"/rva":808986,"/size":12,"@id":"`CDXGIOutputDuplication::AcquireNextFrame'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":807362,"/size":19,"@id":"`SAdapterDesc::SAdapterDesc'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":827589,"/size":33,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$14"}
+{"/cfg_edges":[],"/instructions":[],"/rva":827861,"/size":43,"@id":"`CD3D12Device::CreateSurfaceInternalExtended'::`1'::catch$25"}
+{"/cfg_edges":[],"/instructions":[],"/rva":809146,"/size":12,"@id":"`CDXGIOutputDuplication::AcquireNextFrame'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":807522,"/size":19,"@id":"`SAdapterDesc::SAdapterDesc'::`1'::dtor$0"}

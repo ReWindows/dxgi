@@ -13,7 +13,7 @@
 {"/rva":243112,"/size":72,"/vaddr":6442694056,"@id":"?__private_GetVariant@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_PresentationEffects@@@details@wil@@QEAA?AW4Variant_DXGI_PresentationEffects@@W4VariantReportingKind@3@_N@Z"}
 {"/rva":396000,"/size":0,"/vaddr":6442846944,"@id":"?on_result@?$merged_data@U_tip_DxgiEffectsTipTest@DxgiTipTests@@U12@@details@tip2@@EEAAXAEBUTipReportingInfo@@@Z"}
 {"/rva":188480,"/size":3096,"/vaddr":6442639424,"@id":"DXGIReportAdapterConfiguration"}
-{"/rva":1034624,"/size":0,"/vaddr":6443485568,"@id":"Feature_CompatPreallocatedVelocity55922076__private_descriptor"}
+{"/rva":1034776,"/size":0,"/vaddr":6443485720,"@id":"Feature_CompatPreallocatedVelocity55922076__private_descriptor"}
 {"/procedure_size":109,"/rva":93092,"/size":109,"/vaddr":6442544036,"@id":"GetSwapChainFromHwnd"}
 {"/rva":437692,"/size":140,"/vaddr":6442888636,"@id":"McTemplateU0ppF6_EtwEventWriteTransfer"}
 {"/rva":1066568,"/size":0,"/vaddr":6443517512,"@id":"__hmod__ext_ms_win_ntuser_sysparams_ext_l1_1_1_dll"}

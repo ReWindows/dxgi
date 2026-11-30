@@ -7,6 +7,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":21872,"/size":636,"@id":"?RecordJournalImpl@CModule@@QEAAXIPEBD_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":454352,"/size":80,"@id":"?detour_gen_brk@@YAPEAEPEAE0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":638732,"/size":264,"@id":"?finishNode@output_archive@tson@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":790632,"/size":176,"@id":"AslHashFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":790792,"/size":176,"@id":"AslHashFree"}
 {"/cfg_edges":[],"/instructions":[],"/rva":470721,"/size":18,"@id":"__imp_load_DwmpUpdateProxyWindowForCapture"}
-{"/cfg_edges":[],"/instructions":[],"/rva":809022,"/size":12,"@id":"`<lambda_d254e9632de685c8c421165889285038>::operator()'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":809182,"/size":12,"@id":"`<lambda_d254e9632de685c8c421165889285038>::operator()'::`1'::dtor$1"}

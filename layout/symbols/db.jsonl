@@ -8,7 +8,7 @@
 {"/rva":324640,"/size":108,"/vaddr":6442775584,"@id":"??1CETWEvent_CreateDXGIFactory1@@QEAA@XZ"}
 {"/rva":923984,"/size":0,"/vaddr":6443374928,"@id":"??_C@_0BO@EDLAABLF@Error?5getting?5ptr?5to?5tag?5data@"}
 {"/rva":881896,"/size":0,"/vaddr":6443332840,"@id":"??_C@_0CG@PDEBNNFA@Buffer?5too?5small?4?5Avail?3?5?$CFd?0?5Ne@"}
-{"/rva":960424,"/size":0,"/vaddr":6443411368,"@id":"??_C@_0DL@MCGFOHLO@AslpFileHasActiveMarkWrapper?5fa@"}
+{"/rva":960472,"/size":0,"/vaddr":6443411416,"@id":"??_C@_0DL@MCGFOHLO@AslpFileHasActiveMarkWrapper?5fa@"}
 {"/rva":910440,"/size":0,"/vaddr":6443361384,"@id":"??_C@_0P@GIDGDBAK@ASTC_5X5_UNORM@"}
 {"/rva":897072,"/size":0,"/vaddr":6443348016,"@id":"??_C@_1CC@NCIPMFAO@?$AA?$CF?$AAh?$AAs?$AA?$CI?$AA?$CF?$AAu?$AA?$CJ?$AA?2?$AA?$CF?$AAh?$AAs?$AA?$CB?$AA?$CF?$AAp?$AA?3@"}
 {"/rva":523828,"/size":216,"/vaddr":6442974772,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_07_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
@@ -26,8 +26,8 @@
 {"/rva":864592,"/size":0,"/vaddr":6443315536,"@id":"__imp__o_powf"}
 {"/rva":469553,"/size":0,"/vaddr":6442920497,"@id":"__tailMerge_dcomp_dll"}
 {"/rva":471072,"/size":0,"/vaddr":6442922016,"@id":"__vcrt_uninitialize"}
-{"/procedure_size":12,"/rva":809283,"/size":12,"/vaddr":6443260227,"@id":"`CDXGISwapChain::DestroyBackBuffers'::`1'::dtor$0"}
-{"/procedure_size":48,"/rva":809472,"/size":48,"/vaddr":6443260416,"@id":"`CDXGISwapChain::PresentImplCore'::`1'::dtor$2"}
-{"/procedure_size":12,"/rva":815644,"/size":12,"/vaddr":6443266588,"@id":"`CDXGISwapChain::SetFullscreenState'::`1'::dtor$0"}
-{"/procedure_size":19,"/rva":818091,"/size":19,"/vaddr":6443269035,"@id":"`CModule::CModule'::`1'::dtor$2"}
+{"/procedure_size":12,"/rva":809443,"/size":12,"/vaddr":6443260387,"@id":"`CDXGISwapChain::DestroyBackBuffers'::`1'::dtor$0"}
+{"/procedure_size":48,"/rva":809632,"/size":48,"/vaddr":6443260576,"@id":"`CDXGISwapChain::PresentImplCore'::`1'::dtor$2"}
+{"/procedure_size":12,"/rva":815804,"/size":12,"/vaddr":6443266748,"@id":"`CDXGISwapChain::SetFullscreenState'::`1'::dtor$0"}
+{"/procedure_size":19,"/rva":818251,"/size":19,"/vaddr":6443269195,"@id":"`CModule::CModule'::`1'::dtor$2"}
 {"/rva":864408,"/size":0,"/vaddr":6443315352,"@id":"api-ms-win-core-version-l1-1-1_NULL_THUNK_DATA"}

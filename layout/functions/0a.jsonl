@@ -18,5 +18,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":444640,"/size":84,"@id":"?reserve@?$vector@PEAVCDXGISwapChain@@V?$allocator@PEAVCDXGISwapChain@@@std@@@std@@QEAAX_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":462603,"/size":21,"@id":"__imp_load_DeleteDC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":447328,"/size":104,"@id":"__scrt_dllmain_exception_filter"}
-{"/cfg_edges":[],"/instructions":[],"/rva":812294,"/size":12,"@id":"`CDXGISwapChain::InitEffects'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":807387,"/size":19,"@id":"`SAdapterDesc::SAdapterDesc'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":812454,"/size":12,"@id":"`CDXGISwapChain::InitEffects'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":807547,"/size":19,"@id":"`SAdapterDesc::SAdapterDesc'::`1'::dtor$1"}

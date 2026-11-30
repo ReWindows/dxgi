@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":355984,"/size":16,"@id":"??0?$CComPtr@UID3D12CommandAllocator@@@ATL@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":396568,"/size":36,"@id":"??1?$_Alloc_construct_ptr@V?$allocator@U?$_List_node@UNotificationRecord@NotificationRegistry@@PEAX@std@@@std@@@std@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":289708,"/size":260,"@id":"??1CLazyModule@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":736912,"/size":64,"@id":"??_ECSREffectImpl@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":737072,"/size":64,"@id":"??_ECSREffectImpl@@UEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":344244,"/size":140,"@id":"?CleanupThread@?$ThreadAffinitizedWorkerThread@W4MUTEX_COMMANDS@@@@IEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":626192,"/size":96,"@id":"?GetColorSpace@CDXGISwapChain@@UEAA?AW4DXGI_MULTIPLANE_OVERLAY_YCbCr_FLAGS@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":417392,"/size":188,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_BufferUpgrades_DX12LDA@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
@@ -9,4 +9,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":608800,"/size":32,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WJA@EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":570640,"/size":136,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_DXGI_AutoSRUndoResQuirksIfNoPackage@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":615756,"/size":52,"@id":"?unconditional_release_ref@?$com_ptr@UIApartmentShutdown@@@winrt@@AEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":804260,"/size":20,"@id":"Feature_Arm64XMatching__private_IsEnabledFallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":804420,"/size":20,"@id":"Feature_Arm64XMatching__private_IsEnabledFallback"}

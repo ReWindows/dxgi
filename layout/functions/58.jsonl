@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":497004,"/size":180,"@id":"??$StretchScanline@$0BI@$0BM@@@YAXPEAEII0II@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":244456,"/size":32,"@id":"??1?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":744544,"/size":52,"@id":"??_E?$_Ref_count_obj2@VCShaderResourceBuilder@SREffectRenderPassDx12@@@std@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":744704,"/size":52,"@id":"??_E?$_Ref_count_obj2@VCShaderResourceBuilder@SREffectRenderPassDx12@@@std@@UEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":556384,"/size":36,"@id":"?DisconnectObject@marshaler@?1??make_marshaler@impl@winrt@@YAHPEAUtype@?$abi@UIUnknown@Foundation@Windows@winrt@@X@34@PEAPEAX@Z@UEAAHI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":243764,"/size":264,"@id":"?GetCachedVariantState@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_PresentationEffects@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":383724,"/size":52,"@id":"?GetConfigValueFromBuffer@@YAIPEBXK@Z"}
@@ -10,10 +10,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":672928,"/size":16,"@id":"?SetPrivateData@CD3D12Resource@@W7EAAJAEBU_GUID@@IPEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":573776,"/size":1504,"@id":"?UpdateGlobalDCompositionInfo@CLazyModule@@QEAAXPEBVCDXGISwapChain@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":103316,"/size":40,"@id":"?reset@?$unique_ptr@UIDXGIResource@@U?$unique_usecntptr_deleter@UIDXGIResource@@@@@std@@QEAAXPEAUIDXGIResource@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":805168,"/size":244,"@id":"AslpFileLargeGetChecksumAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":805328,"/size":244,"@id":"AslpFileLargeGetChecksumAttributes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":702248,"/size":152,"@id":"SdbpGetCustomSdbFileName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":245424,"/size":87,"@id":"StringVPrintfWorkerW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":809076,"/size":95,"@id":"`CDXGIOutputDuplication::AcquireNextFrame'::`1'::catch$27"}
-{"/cfg_edges":[],"/instructions":[],"/rva":817349,"/size":50,"@id":"`CDXGISwapChain::HybridInfo::HybridInfo'::`1'::dtor$3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":815251,"/size":30,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGISwapChain4>::SetPrivateDataHelper'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":823625,"/size":12,"@id":"`CLazyModule::DCompositionInfo::UpdateComposition'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":809236,"/size":95,"@id":"`CDXGIOutputDuplication::AcquireNextFrame'::`1'::catch$27"}
+{"/cfg_edges":[],"/instructions":[],"/rva":817509,"/size":50,"@id":"`CDXGISwapChain::HybridInfo::HybridInfo'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":815411,"/size":30,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGISwapChain4>::SetPrivateDataHelper'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":823785,"/size":12,"@id":"`CLazyModule::DCompositionInfo::UpdateComposition'::`1'::dtor$0"}

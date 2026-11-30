@@ -1,6 +1,6 @@
 {"/procedure_size":145,"/rva":306668,"/size":145,"/vaddr":6442757612,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_DESTROYCONTEXT const *)>"}
 {"/procedure_size":145,"/rva":312408,"/size":145,"/vaddr":6442763352,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_OPENRESOURCEFROMNTHANDLE *)>"}
-{"/rva":742548,"/size":212,"/vaddr":6443193492,"@id":"??$_Reallocate_grow_by@V<lambda_7f96eb1dcf99da5daec8c2467d2d5499>@@$$V@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEAAAEAV01@_KV<lambda_7f96eb1dcf99da5daec8c2467d2d5499>@@@Z"}
+{"/rva":742708,"/size":212,"/vaddr":6443193652,"@id":"??$_Reallocate_grow_by@V<lambda_7f96eb1dcf99da5daec8c2467d2d5499>@@$$V@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEAAAEAV01@_KV<lambda_7f96eb1dcf99da5daec8c2467d2d5499>@@@Z"}
 {"/rva":115056,"/size":192,"/vaddr":6442566000,"@id":"??$emplace@AEBUSAdapterDesc@@@?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@QEAA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@USAdapterDesc@@@std@@@std@@@1@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@USAdapterDesc@@@std@@@std@@@1@AEBUSAdapterDesc@@@Z"}
 {"/rva":551216,"/size":32,"/vaddr":6443002160,"@id":"??1?$unique_ptr@$$BY0A@PEAGU?$default_delete@$$BY0A@PEAG@std@@@std@@QEAA@XZ"}
 {"/rva":844912,"/size":0,"/vaddr":6443295856,"@id":"??_7?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@6B@"}
@@ -25,9 +25,9 @@
 {"/rva":377572,"/size":20,"/vaddr":6442828516,"@id":"DllMain"}
 {"/rva":575280,"/size":104,"/vaddr":6443026224,"@id":"UpdateHMDEmulationStatus"}
 {"/rva":1123488,"/size":0,"/vaddr":6443574432,"@id":"__imp_GetWindow"}
-{"/procedure_size":12,"/rva":810285,"/size":12,"/vaddr":6443261229,"@id":"`AdapterEnumWnfCallback'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":815441,"/size":12,"/vaddr":6443266385,"@id":"`CDXGIFactory::EnumAdapterByGpuPreference'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":809040,"/size":12,"/vaddr":6443259984,"@id":"`CHDRConverterDx11::Initialize'::`1'::dtor$0"}
-{"/procedure_size":23,"/rva":716080,"/size":23,"/vaddr":6443167024,"@id":"std::_Func_impl_no_alloc<<lambda_118ec12306b1fd365d32913d80dcee15>,void>::_Copy"}
+{"/procedure_size":12,"/rva":810445,"/size":12,"/vaddr":6443261389,"@id":"`AdapterEnumWnfCallback'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":815601,"/size":12,"/vaddr":6443266545,"@id":"`CDXGIFactory::EnumAdapterByGpuPreference'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":809200,"/size":12,"/vaddr":6443260144,"@id":"`CHDRConverterDx11::Initialize'::`1'::dtor$0"}
+{"/procedure_size":23,"/rva":716192,"/size":23,"/vaddr":6443167136,"@id":"std::_Func_impl_no_alloc<<lambda_118ec12306b1fd365d32913d80dcee15>,void>::_Copy"}
 {"/rva":440188,"/size":140,"/vaddr":6442891132,"@id":"wil_details_NtUpdateWnfStateData"}
 {"/rva":1123168,"/size":0,"/vaddr":6443574112,"@id":"ext-ms-win-gdi-draw-l1-1-1_NULL_THUNK_DATA_DLA"}

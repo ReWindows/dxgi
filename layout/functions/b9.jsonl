@@ -8,9 +8,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":553544,"/size":56,"@id":"?AddRef@?$root_implements@UApartmentObserver@?1??ensure_current_apartment_variables@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@QEAAPEAUapartment_variable_storage@345@XZ@UIApartmentShutdown@@@impl@winrt@@QEAAIXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":459808,"/size":64,"@id":"?CopyBytesSegment@CDetourDis@@IEAAPEAEPEBUCOPYENTRY@1@PEAE1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":410152,"/size":360,"@id":"?InferBackbufferDimensions@CDXGISwapChain@@IEAAXPEAUHWND__@@PEAI1_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":713040,"/size":292,"@id":"?Initialize@CHDRConverter@@UEAAJQEAX_KPEAX1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":713088,"/size":292,"@id":"?Initialize@CHDRConverter@@UEAAJQEAX_KPEAX1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":260996,"/size":444,"@id":"?LowerBound@RawUsageIndex@details_abi@wil@@AEAAPEAEPEAE_KPEAX1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":769308,"/size":136,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_DXGI_AutoSRVerticalTearing@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":769468,"/size":136,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_DXGI_AutoSRVerticalTearing@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":646016,"/size":32,"@id":"?SwapBuffers@CDXGISwapChainDWMLegacy@@UEAAJII@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":481604,"/size":44,"@id":"?ThrowResultException@wil@@YAXAEBUFailureInfo@1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":481744,"/size":108,"@id":"?WilDynamicLoadRaiseFailFastException@details@wil@@YAXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z"}
@@ -18,8 +18,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":347532,"/size":52,"@id":"?ensure@heap_buffer@details_abi@wil@@QEAA_N_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":696228,"/size":48,"@id":"Feature_SdbValidateRootTagsOnOpen__private_IsEnabledDeviceUsageNoInline"}
 {"/cfg_edges":[],"/instructions":[],"/rva":643880,"/size":220,"@id":"McTemplateU0pqtpppuq_EtwEventWriteTransfer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":804348,"/size":96,"@id":"RtlStringCbLengthW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":804508,"/size":96,"@id":"RtlStringCbLengthW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":686016,"/size":300,"@id":"SdbpCheckMatchingRegistry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":703776,"/size":272,"@id":"SdbpGetPathMergeSource"}
-{"/cfg_edges":[],"/instructions":[],"/rva":817932,"/size":40,"@id":"`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC>'::`1'::catch$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":818092,"/size":40,"@id":"`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC>'::`1'::catch$3"}
 {"/cfg_edges":[],"/instructions":[],"/rva":251024,"/size":47,"@id":"wil::details::`dynamic atexit destructor for 'g_enabledStateManager''"}

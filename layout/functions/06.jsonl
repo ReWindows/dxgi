@@ -5,7 +5,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":357224,"/size":48,"@id":"??1?$_Tree@V?$_Tmap_traits@KV?$function@$$A6AXXZ@std@@U?$less@K@2@V?$allocator@U?$pair@$$CBKV?$function@$$A6AXXZ@std@@@std@@@2@$0A@@std@@@std@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":551708,"/size":36,"@id":"??1error_info_fallback@impl@winrt@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":593616,"/size":32,"@id":"?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WMA@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":746964,"/size":72,"@id":"?Cleanup@WaitableFence@SREffectRenderPassDx12@@QEAAX_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":747124,"/size":72,"@id":"?Cleanup@WaitableFence@SREffectRenderPassDx12@@QEAAX_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":475712,"/size":304,"@id":"?CreateFromValueInternal@SemaphoreValue@details_abi@wil@@AEAAJPEBG_N_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":276484,"/size":204,"@id":"?FillModeDescFromRemoteDesktop@CDXGIOutput@@QEAAXPEAUDXGI_MODE_DESC1@@PEAW4DXGI_MODE_ROTATION@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":386224,"/size":48,"@id":"?GetDesc@CDXGIOutputDuplication@@UEAAXPEAUDXGI_OUTDUPL_DESC@@@Z"}
@@ -15,5 +15,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":444880,"/size":16,"@id":"?ReleaseModeChangeLock@CModule@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":614008,"/size":304,"@id":"?_Unchecked_erase@?$_Hash@V?$_Umap_traits@_KUapartment_variable_storage@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@V?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KUapartment_variable_storage@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@std@@@6@$0A@@std@@@std@@AEAAPEAU?$_List_node@U?$pair@$$CB_KUapartment_variable_storage@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@std@@PEAX@2@PEAU32@QEAU32@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":463632,"/size":18,"@id":"__imp_load_CombineRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":808918,"/size":62,"@id":"`CDXGIOutputDuplication::ReleaseFrame'::`1'::catch$5"}
-{"/cfg_edges":[],"/instructions":[],"/rva":824676,"/size":135,"@id":"`winrt::to_hresult'::`1'::catch$17"}
+{"/cfg_edges":[],"/instructions":[],"/rva":809078,"/size":62,"@id":"`CDXGIOutputDuplication::ReleaseFrame'::`1'::catch$5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":824836,"/size":135,"@id":"`winrt::to_hresult'::`1'::catch$17"}

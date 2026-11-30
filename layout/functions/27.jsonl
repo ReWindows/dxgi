@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":644628,"/size":60,"@id":"??$_Uninitialized_value_construct_n@V?$allocator@UPlaneFlipAwaySignal@CDXGISwapChain@@@std@@@std@@YAPEAUPlaneFlipAwaySignal@CDXGISwapChain@@PEAU12@_KAEAV?$allocator@UPlaneFlipAwaySignal@CDXGISwapChain@@@0@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":437968,"/size":104,"@id":"??0CDXGIModeDesc@@QEAA@AEBUDXGI_MODE_DESC@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":443720,"/size":60,"@id":"?Attach@?$CComPtrBase@VCD3D12Device@@@ATL@@QEAAXPEAVCD3D12Device@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":737092,"/size":140,"@id":"?Cleanup@CSREffect@@AEAAX_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":737252,"/size":140,"@id":"?Cleanup@CSREffect@@AEAAX_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":34556,"/size":660,"@id":"?EnumAdapterImpl@CDXGIFactory@@QEAAJIPEAPEAUIDXGIAdapter1@@_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":440720,"/size":40,"@id":"?FromResult@ResultStatus@details@wil@@SA?AU123@J@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":249108,"/size":68,"@id":"?HasAnyHdrOutput@CModule@@QEAA_NXZ"}
@@ -9,5 +9,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":491616,"/size":272,"@id":"?RegisterDestructionCallback@CDestructionNotifier@@UEAAJP6AXPEAX@Z0PEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":277488,"/size":28,"@id":"?ReleaseLock@CLockedFactoryChild@@UEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":286144,"/size":48,"@id":"AslLogCallPrintf"}
-{"/cfg_edges":[],"/instructions":[],"/rva":790140,"/size":492,"@id":"RtlFileMapMapView"}
-{"/cfg_edges":[],"/instructions":[],"/rva":817125,"/size":12,"@id":"`CDXGIFactory::FinalRelease'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":790300,"/size":492,"@id":"RtlFileMapMapView"}
+{"/cfg_edges":[],"/instructions":[],"/rva":817285,"/size":12,"@id":"`CDXGIFactory::FinalRelease'::`1'::dtor$0"}
