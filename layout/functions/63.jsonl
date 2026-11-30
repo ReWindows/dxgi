@@ -1,14 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":547140,"/size":332,"@id":"??1CD3D12Resource@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":501120,"/size":64,"@id":"?CheckPresentDurationSupport@CDXGISwapChainDWMLegacy@@UEAAJIPEAI0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":591824,"/size":84,"@id":"?Cleanup@CHDRConverterDx11@@UEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35652,"/size":39,"@id":"?ConvertComputePreemptionEnum@@YA?AW4DXGI_COMPUTE_PREEMPTION_GRANULARITY@@W4_D3DKMDT_COMPUTE_PREEMPTION_GRANULARITY@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":118936,"/size":1937,"@id":"?LogCreateSwapChainEvent_Worker@CDXGITelemetryHelper@@AEAAXPEAVCDXGIAdapter@@PEAUIUnknown@@PEBUDXGI_SWAP_CHAIN_DESC_INTERNAL@@1JW4DXGI_TLM_CREATE_SWAP_CHAIN_API@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":500512,"/size":16,"@id":"?ResolveSharedResource@CD3D12Device@@UEAAXPEAUIDXGIResource@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":416384,"/size":503,"@id":"?SetSwapChain@DCompositionInfo@CLazyModule@@AEAAJPEBVCDXGISwapChain@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":506048,"/size":112,"@id":"?UnregisterStereoStatus@CDXGIFactory@@UEAAXK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":417048,"/size":1767,"@id":"?UpdateComposition@DCompositionInfo@CLazyModule@@QEAAJPEBVCDXGISwapChain@@PEAUHWND__@@PEAUIUnknown@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":500844,"/size":147,"@id":"?resize@?$vector@_KV?$allocator@_K@std@@@std@@QEAAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":551136,"/size":273,"@id":"ProxyWndProc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29264,"/size":44,"@id":"SdbGetPathSystemSdb"}
-{"/cfg_edges":[],"/instructions":[],"/rva":194544,"/size":96,"@id":"__chkstk"}
-{"/cfg_edges":[],"/instructions":[],"/rva":207559,"/size":32,"@id":"`std::vector<DISPLAYCONFIG_PATH_INFO,std::allocator<DISPLAYCONFIG_PATH_INFO> >::resize'::`1'::catch$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":353436,"/size":220,"@id":"??$_Push_heap_by_index@PEAUCDXGIEnumeratedMode@@U1@U?$less@VCDXGIModeDesc@@@std@@@std@@YAXPEAUCDXGIEnumeratedMode@@_J1$$QEAU1@U?$less@VCDXGIModeDesc@@@0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":545100,"/size":324,"@id":"??1CD3D12Resource@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":496112,"/size":64,"@id":"?CheckPresentDurationSupport@CDXGISwapChainDWMLegacy@@UEAAJIPEAI0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":527176,"/size":68,"@id":"?ConvertComputePreemptionEnum@@YA?AW4DXGI_COMPUTE_PREEMPTION_GRANULARITY@@W4_D3DKMDT_COMPUTE_PREEMPTION_GRANULARITY@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":99084,"/size":2073,"@id":"?LogCreateSwapChainEvent_Worker@CDXGITelemetryHelper@@AEAAXPEAVCDXGIAdapter@@PEAUIUnknown@@PEBUDXGI_SWAP_CHAIN_DESC_INTERNAL@@1JW4DXGI_TLM_CREATE_SWAP_CHAIN_API@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":495072,"/size":16,"@id":"?ResolveSharedResource@CD3D12Device@@UEAAXPEAUIDXGIResource@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":405728,"/size":533,"@id":"?SetSwapChain@DCompositionInfo@CLazyModule@@AEAAJPEBVCDXGISwapChain@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":502800,"/size":112,"@id":"?UnregisterStereoStatus@CDXGIFactory@@UEAAXK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":406728,"/size":1784,"@id":"?UpdateComposition@DCompositionInfo@CLazyModule@@QEAAJPEBVCDXGISwapChain@@PEAUHWND__@@PEAUIUnknown@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":549440,"/size":273,"@id":"ProxyWndProc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":569288,"/size":44,"@id":"SdbGetPathSystemSdb"}
+{"/cfg_edges":[],"/instructions":[],"/rva":570320,"/size":124,"@id":"SdbpCleanupUserSDBCache"}
+{"/cfg_edges":[],"/instructions":[],"/rva":182672,"/size":84,"@id":"__chkstk"}

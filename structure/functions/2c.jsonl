@@ -4,8 +4,8 @@
 {"@id":"?Swap@RawUsageIndex@details_abi@wil@@QEAAXAEAV123@@Z","symbol_ids":["?Swap@RawUsageIndex@details_abi@wil@@QEAAXAEAV123@@Z"]}
 {"@id":"?TakeRef@CDXGIOutput@@QEAAXAEBUSOutputDesc@@PEAVCDXGIAdapter@@@Z","symbol_ids":["?TakeRef@CDXGIOutput@@QEAAXAEBUSOutputDesc@@PEAVCDXGIAdapter@@@Z","CDXGIOutput::TakeRef"]}
 {"@id":"?_FailFastImmediate_Unexpected@in1diag3@details@wil@@YAXXZ","symbol_ids":["?_FailFastImmediate_Unexpected@in1diag3@details@wil@@YAXXZ"]}
-{"@id":"?_Tidy@?$vector@_KV?$allocator@_K@std@@@std@@IEAAXXZ","symbol_ids":["?_Tidy@?$vector@_KV?$allocator@_K@std@@@std@@IEAAXXZ","std::vector<unsigned __int64,std::allocator<unsigned __int64> >::_Tidy"]}
 {"@id":"AslGuidToString_UStr","symbol_ids":["AslGuidToString_UStr"]}
+{"@id":"AslRegistryGetUInt32","symbol_ids":["AslRegistryGetUInt32"]}
 {"@id":"SdbpCheckMatchingRegistryValue","symbol_ids":["SdbpCheckMatchingRegistryValue"]}
 {"@id":"SdbpCheckRuntimePlatformV2Impl","symbol_ids":["SdbpCheckRuntimePlatformV2Impl"]}
 {"@id":"SdbpGetTagHeadSize","symbol_ids":["SdbpGetTagHeadSize"]}
@@ -14,5 +14,5 @@
 {"@id":"`CDXGISwapChain::SetFullscreenState'::`1'::dtor$1","symbol_ids":["`CDXGISwapChain::SetFullscreenState'::`1'::dtor$1"]}
 {"@id":"`CDXGISwapChain::ValidatePresent'::`1'::dtor$1","symbol_ids":["`CDXGISwapChain::ValidatePresent'::`1'::dtor$1"]}
 {"@id":"`CUseCountedObject<CD3D12Fence>::CUseCountedObject<CD3D12Fence>'::`1'::dtor$1","symbol_ids":["`CUseCountedObject<CD3D12Fence>::CUseCountedObject<CD3D12Fence>'::`1'::dtor$1"]}
-{"@id":"`std::_Hash<std::_Umap_traits<SGuid,CPrivateData,std::_Uhash_compare<SGuid,std::hash<SGuid>,std::equal_to<SGuid> >,std::allocator<std::pair<SGuid const ,CPrivateData> >,0> >::_Insert<std::pair<SGuid const ,CPrivateData> &,std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<SGuid const ,CPrivateData> > > > >'::`1'::catch$1","symbol_ids":["`std::_Hash<std::_Umap_traits<SGuid,CPrivateData,std::_Uhash_compare<SGuid,std::hash<SGuid>,std::equal_to<SGuid> >,std::allocator<std::pair<SGuid const ,CPrivateData> >,0> >::_Insert<std::pair<SGuid const ,CPrivateData> &,std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<SGuid const ,CPrivateData> > > > >'::`1'::catch$1"]}
-{"@id":"`std::vector<DISPLAYCONFIG_MODE_INFO,std::allocator<DISPLAYCONFIG_MODE_INFO> >::resize'::`1'::catch$4","symbol_ids":["`std::vector<DISPLAYCONFIG_MODE_INFO,std::allocator<DISPLAYCONFIG_MODE_INFO> >::resize'::`1'::catch$4"]}
+{"@id":"`std::_Hash<std::_Umap_traits<SGuid,CPrivateData,std::_Uhash_compare<SGuid,std::hash<SGuid>,std::equal_to<SGuid> >,std::allocator<std::pair<SGuid const ,CPrivateData> >,0> >::_Hash<std::_Umap_traits<SGuid,CPrivateData,std::_Uhash_compare<SGuid,std::hash<SGuid>,std::equal_to<SGuid> >,std::allocator<std::pair<SGuid const ,CPrivateData> >,0> >'::`1'::dtor$1","symbol_ids":["`std::_Hash<std::_Umap_traits<SGuid,CPrivateData,std::_Uhash_compare<SGuid,std::hash<SGuid>,std::equal_to<SGuid> >,std::allocator<std::pair<SGuid const ,CPrivateData> >,0> >::_Hash<std::_Umap_traits<SGuid,CPrivateData,std::_Uhash_compare<SGuid,std::hash<SGuid>,std::equal_to<SGuid> >,std::allocator<std::pair<SGuid const ,CPrivateData> >,0> >'::`1'::dtor$1"]}
+{"@id":"`std::vector<unsigned int,std::allocator<unsigned int> >::_Resize_reallocate<unsigned int>'::`1'::catch$7","symbol_ids":["`std::vector<unsigned int,std::allocator<unsigned int> >::_Resize_reallocate<unsigned int>'::`1'::catch$7"]}

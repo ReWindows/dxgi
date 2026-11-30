@@ -1,12 +1,14 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":433424,"/size":197,"@id":"<lambda_f64cec922c4038b7541aaa25ba1fc1b0>::operator()"}
-{"/cfg_edges":[],"/instructions":[],"/rva":359744,"/size":180,"@id":"??$StretchScanline@$0BM@$0FJ@@@YAXPEAEII0II@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":63164,"/size":137,"@id":"?CompatValueImpl@@YAHPEBDPEA_K_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":549324,"/size":228,"@id":"?CreateProxyWindow@ProxyWindow@@QEAAJPEAUHWND__@@AEBUtagRECT@@W4ProxyWindowBehavior@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":114472,"/size":120,"@id":"?InsertSwapChain@CDXGIFactory@@QEAAXPEAVCDXGISwapChain@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":503968,"/size":208,"@id":"?RegisterOcclusionStatusWindow@CDXGIFactory@@UEAAJPEAUHWND__@@IPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":110480,"/size":104,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_BufferUpgrades@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":549092,"/size":208,"@id":"?WaitWorker@@YAXPEAVCRegistryWatcher@@PEAU_TP_WAIT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":629896,"/size":180,"@id":"AslpFileVerStringBlockGetValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":405968,"/size":59,"@id":"Microsoft::WRL::Details::DelegateArgTraits<long (__cdecl Windows::Foundation::ITypedEventHandler_impl<Windows::Foundation::Internal::AggregateType<Windows::UI::Composition::Core::CompositorController *,Windows::UI::Composition::Core::ICompositorController *>,IInspectable *>::*)(Windows::UI::Composition::Core::ICompositorController *,IInspectable *)>::DelegateInvokeHelper<Microsoft::WRL::Implements<Microsoft::WRL::RuntimeClassFlags<2>,Windows::Foundation::ITypedEventHandler<Windows::UI::Composition::Core::CompositorController *,IInspectable *>,Microsoft::WRL::FtmBase>,<lambda_2fb88d9e1efb7a932300a94effb7b3bb> &,-1,Windows::UI::Composition::Core::ICompositorController *,IInspectable *>::`scalar deleting destructor'"}
-{"/cfg_edges":[],"/instructions":[],"/rva":190341,"/size":139,"@id":"__imp_load_ConvertStringSecurityDescriptorToSecurityDescriptorW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":212097,"/size":30,"@id":"`CDXGISwapChain::CCreateFullscreenSentinel::~CCreateFullscreenSentinel'::`1'::catch$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":422176,"/size":197,"@id":"<lambda_f64cec922c4038b7541aaa25ba1fc1b0>::operator()"}
+{"/cfg_edges":[],"/instructions":[],"/rva":343312,"/size":180,"@id":"??$StretchScanline@$0BM@$0FJ@@@YAXPEAEII0II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":395696,"/size":184,"@id":"?CompatValueImpl@@YAHPEBDPEA_K_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":547644,"/size":224,"@id":"?CreateProxyWindow@ProxyWindow@@QEAAJPEAUHWND__@@AEBUtagRECT@@W4ProxyWindowBehavior@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":186832,"/size":32,"@id":"?GetDevice@CDXGISwapChain@@WLI@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":106608,"/size":137,"@id":"?InsertSwapChain@CDXGIFactory@@QEAAXPEAVCDXGISwapChain@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":500512,"/size":208,"@id":"?RegisterOcclusionStatusWindow@CDXGIFactory@@UEAAJPEAUHWND__@@IPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20580,"/size":112,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_BufferUpgrades@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":547412,"/size":208,"@id":"?WaitWorker@@YAXPEAVCRegistryWatcher@@PEAU_TP_WAIT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":649276,"/size":180,"@id":"AslpFileVerStringBlockGetValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":393984,"/size":64,"@id":"Microsoft::WRL::Details::DelegateArgTraits<long (__cdecl Windows::Foundation::ITypedEventHandler_impl<Windows::Foundation::Internal::AggregateType<Windows::UI::Composition::Core::CompositorController *,Windows::UI::Composition::Core::ICompositorController *>,IInspectable *>::*)(Windows::UI::Composition::Core::ICompositorController *,IInspectable *)>::DelegateInvokeHelper<Microsoft::WRL::Implements<Microsoft::WRL::RuntimeClassFlags<2>,Windows::Foundation::ITypedEventHandler<Windows::UI::Composition::Core::CompositorController *,IInspectable *>,Microsoft::WRL::FtmBase>,<lambda_2fb88d9e1efb7a932300a94effb7b3bb> &,-1,Windows::UI::Composition::Core::ICompositorController *,IInspectable *>::`scalar deleting destructor'"}
+{"/cfg_edges":[],"/instructions":[],"/rva":178056,"/size":1052,"@id":"SdbpGetManifestedMergeStubAlloc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":173545,"/size":139,"@id":"__imp_load_ConvertStringSecurityDescriptorToSecurityDescriptorW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":199368,"/size":30,"@id":"`CDXGISwapChain::CCreateFullscreenSentinel::~CCreateFullscreenSentinel'::`1'::catch$2"}

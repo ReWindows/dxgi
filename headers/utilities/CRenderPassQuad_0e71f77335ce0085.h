@@ -6,8 +6,8 @@ namespace RenderPassDx11 {
 class CRenderPassQuad {
 public:
     // Category: Method | Source: PDB Internal
-    // Symbol: ?Cleanup@CRenderPassQuad@RenderPassDx11@@QEAAXXZ
-    void Cleanup();
+    // Symbol: ?Cleanup@CRenderPassQuad@RenderPassDx11@@QEAAX_N@Z
+    void Cleanup(bool);
     // Category: Method | Source: PDB Internal
     // Symbol: ?Initialize@CRenderPassQuad@RenderPassDx11@@QEAAJ_NW4DXGI_FORMAT@@1PEAUID3D11Device1@@_KPEBE34@Z
     long Initialize(bool, int, int, ID3D11Device1*, uint64_t, unsigned char const *, uint64_t, unsigned char const *);

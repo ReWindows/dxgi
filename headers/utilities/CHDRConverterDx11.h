@@ -8,8 +8,8 @@ public:
     // Symbol: ?CheckSupport@CHDRConverterDx11@@SAJPEAUIUnknown@@@Z
     static long CheckSupport(IUnknown *);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?Cleanup@CHDRConverterDx11@@UEAAXXZ
-    virtual void Cleanup();
+    // Symbol: ?Cleanup@CHDRConverterDx11@@UEAAX_N@Z
+    virtual void Cleanup(bool);
     // Category: Method | Source: PDB Internal
     // Symbol: ?Convert@CHDRConverterDx11@@UEAAJPEAUID3D12CommandQueue@@PEAUIDXGIResource@@II1@Z
     virtual long Convert(ID3D12CommandQueue *, IDXGIResource *, unsigned int, unsigned int, IDXGIResource *);

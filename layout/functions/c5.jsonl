@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":546876,"/size":241,"@id":"??0CD3D12Resource@@QEAA@AEBUTConstructorArgs@0@PEAUILockOwner@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":472736,"/size":220,"@id":"?GetContainingOutput@CDXGISwapChain@@UEAAJPEAPEAUIDXGIOutput@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":160128,"/size":16,"@id":"?GetCurrentBackBufferIndex@CDXGISwapChainDWMLegacy@@UEAAIXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":473904,"/size":160,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGIEnableFullScreenInRemoteSession@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":388112,"/size":48,"@id":"?GetDesc@CDXGIHMDEmulatedOutput@@UEAAJPEAUDXGI_OUTPUT_DESC@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":93056,"/size":768,"@id":"?GetFrameStatisticsDWM@CDXGISwapChain@@UEAAJPEAUDXGI_FRAME_STATISTICS_DWM@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":110920,"/size":108,"@id":"?IsValidSwapChainColorSpace@CDXGISwapChain@@SA_NW4DXGI_FORMAT@@W4DXGI_COLOR_SPACE_TYPE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":193840,"/size":112,"@id":"?QueryInterface@SwapChainAssistant@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":201936,"/size":32,"@id":"?Release@?$TComObject@VCD3D12Device@@@@WBA@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":516592,"/size":128,"@id":"?SetForOutput@CDXGIIndirectSwapChain@@UEAAJIII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":555888,"/size":312,"@id":"SdbpCheckMatchingText"}
+{"/cfg_edges":[],"/instructions":[],"/rva":544836,"/size":241,"@id":"??0CD3D12Resource@@QEAA@AEBUTConstructorArgs@0@PEAUILockOwner@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":462480,"/size":220,"@id":"?GetContainingOutput@CDXGISwapChain@@UEAAJPEAPEAUIDXGIOutput@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":134544,"/size":16,"@id":"?GetCurrentBackBufferIndex@CDXGISwapChainDWMLegacy@@UEAAIXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":373232,"/size":48,"@id":"?GetDesc@CDXGIHMDEmulatedOutput@@UEAAJPEAUDXGI_OUTPUT_DESC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":72848,"/size":696,"@id":"?GetFrameStatisticsDWM@CDXGISwapChain@@UEAAJPEAUDXGI_FRAME_STATISTICS_DWM@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23064,"/size":151,"@id":"?IsValidSwapChainColorSpace@CDXGISwapChain@@SA_NW4DXGI_FORMAT@@W4DXGI_COLOR_SPACE_TYPE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":189920,"/size":32,"@id":"?Release@?$TComObject@VCD3D12Device@@@@WBA@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514336,"/size":128,"@id":"?SetForOutput@CDXGIIndirectSwapChain@@UEAAJIII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":557600,"/size":312,"@id":"SdbpCheckMatchingText"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197630,"/size":37,"@id":"`NotificationRegistry::InsertNotificationRecord'::`1'::catch$54"}
+{"/cfg_edges":[],"/instructions":[],"/rva":192620,"/size":12,"@id":"`std::_Hash<std::_Umap_traits<SGuid,CPrivateData,std::_Uhash_compare<SGuid,std::hash<SGuid>,std::equal_to<SGuid> >,std::allocator<std::pair<SGuid const ,CPrivateData> >,0> >::emplace<std::pair<_GUID,CPrivateData> >'::`1'::dtor$2"}

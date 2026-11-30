@@ -1,9 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":354112,"/size":16,"@id":"??$CopyDMF@$01@@YAXAEAVCDXGIModeDesc@@AEBV0@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":105040,"/size":1507,"@id":"?BindToDwm@CDXGISwapChain@@IEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":149024,"/size":392,"@id":"?LoadUMD@CDXGIBaseAdapter@@UEAAJW4_KMTUMDVERSION@@PEAPEAUHINSTANCE__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":5680,"/size":329,"@id":"?Present1@?QIDXGISwapChain4@@CDXGISwapChain@@UEAAJIIPEBUDXGI_PRESENT_PARAMETERS@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":344848,"/size":160,"@id":"?UnMapDesktopSurface@CDXGIOutputDuplication@@UEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":21168,"/size":120,"@id":"AslFileMappingDelete"}
-{"/cfg_edges":[],"/instructions":[],"/rva":19904,"/size":140,"@id":"AslFileMappingEnsureMappedAs"}
-{"/cfg_edges":[],"/instructions":[],"/rva":213344,"/size":32,"@id":"_IsNonwritableInCurrentImage$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":429677,"/size":12,"@id":"`std::_Unguarded_partition<SAdapterDesc *>'::`1'::dtor$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":337568,"/size":16,"@id":"??$CopyDMF@$01@@YAXAEAVCDXGIModeDesc@@AEBV0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":503632,"/size":272,"@id":"??$_Eqrange@U?$pair@U_LUID@@_K@std@@@?$_Tree@V?$_Tmap_traits@U?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@U?$less@U?$pair@U_LUID@@_K@std@@@2@V?$allocator@U?$pair@$$CBU?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@@std@@@2@$0A@@std@@@std@@IEBA?AU?$pair@PEAU?$_Tree_node@U?$pair@$$CBU?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@@std@@PEAX@std@@PEAU12@@1@AEBU?$pair@U_LUID@@_K@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":605868,"/size":68,"@id":"??4?$unique_refcntptr@UID3D11RenderTargetView@@$0A@@@QEAAPEAUID3D11RenderTargetView@@AEAV?$CComPtr@UID3D11RenderTargetView@@@ATL@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23940,"/size":1447,"@id":"?BindToDwm@CDXGISwapChain@@IEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":186992,"/size":32,"@id":"?GetParent@CDXGISwapChain@@WLA@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":93728,"/size":363,"@id":"?LoadUMD@CDXGIBaseAdapter@@UEAAJW4_KMTUMDVERSION@@PEAPEAUHINSTANCE__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11120,"/size":324,"@id":"?Present1@?QIDXGISwapChain4@@CDXGISwapChain@@UEAAJIIPEBUDXGI_PRESENT_PARAMETERS@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":327360,"/size":196,"@id":"?UnMapDesktopSurface@CDXGIOutputDuplication@@UEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":634528,"/size":152,"@id":"AslFileMappingDelete"}
+{"/cfg_edges":[],"/instructions":[],"/rva":634888,"/size":208,"@id":"AslFileMappingEnsureMappedAs"}

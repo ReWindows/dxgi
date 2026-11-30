@@ -2,10 +2,13 @@
 {"@id":"??1CHDRConverterDx11@@UEAA@XZ","symbol_ids":["??1CHDRConverterDx11@@UEAA@XZ"]}
 {"@id":"??_E?$CComObject@VCDXGIOutputDuplication@@@ATL@@UEAAPEAXI@Z","symbol_ids":["??_E?$CComObject@VCDXGIOutputDuplication@@@ATL@@UEAAPEAXI@Z","??_G?$CComObject@VCDXGIOutputDuplication@@@ATL@@UEAAPEAXI@Z"]}
 {"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"]}
+{"@id":"?_Change_array@?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@AEAAXQEAUSOutputDesc@@_K1@Z","symbol_ids":["?_Change_array@?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@AEAAXQEAUSOutputDesc@@_K1@Z"]}
 {"@id":"?destroy@?$manually_managed_shutdown_aware_object@VFeatureStateManager@details@wil@@@wil@@QEAAXXZ","symbol_ids":["?destroy@?$manually_managed_shutdown_aware_object@VFeatureStateManager@details@wil@@@wil@@QEAAXXZ"]}
 {"@id":"SdbInitDatabaseEx","symbol_ids":["SdbInitDatabaseEx"]}
+{"@id":"SdbOpenDatabase","symbol_ids":["SdbOpenDatabase"]}
 {"@id":"SdbpGetPathCustomSdb","symbol_ids":["SdbpGetPathCustomSdb"]}
+{"@id":"_o_ceil","symbol_ids":["_o_ceil","ceil"]}
 {"@id":"`ATL::CComCreator<ATL::CComCachedTearOffObject<CDXGISwapChainDWMLegacy> >::CreateInstance'::`1'::catch$1","symbol_ids":["`ATL::CComCreator<ATL::CComCachedTearOffObject<CDXGISwapChainDWMLegacy> >::CreateInstance'::`1'::catch$1"]}
 {"@id":"`CDestructionNotifier::Destroy'::`1'::dtor$0","symbol_ids":["`CDestructionNotifier::Destroy'::`1'::dtor$0"]}
 {"@id":"`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$3","symbol_ids":["`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$3"]}
-{"@id":"std::_Func_impl<std::_Callable_obj<<lambda_a5ad325909a9b604f5c4c7fe2f01ae01>,0>,std::allocator<std::_Func_class<void,std::_Nil,std::_Nil,std::_Nil,std::_Nil,std::_Nil,std::_Nil,std::_Nil> >,void,std::_Nil,std::_Nil,std::_Nil,std::_Nil,std::_Nil,std::_Nil,std::_Nil>::`scalar deleting destructor'","symbol_ids":["std::_Func_impl<std::_Callable_obj<<lambda_a5ad325909a9b604f5c4c7fe2f01ae01>,0>,std::allocator<std::_Func_class<void,std::_Nil,std::_Nil,std::_Nil,std::_Nil,std::_Nil,std::_Nil,std::_Nil> >,void,std::_Nil,std::_Nil,std::_Nil,std::_Nil,std::_Nil,std::_Nil,std::_Nil>::`scalar deleting destructor'"]}
+{"@id":"`FullscreenWatchdogThreadWorker'::`1'::catch$61","symbol_ids":["`FullscreenWatchdogThreadWorker'::`1'::catch$61"]}

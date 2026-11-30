@@ -1,15 +1,15 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":221200,"/size":64,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAACG@@@V?$Valid@$0IIHKAAAB@@@VNoOp@@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@@@VDXGIContractHrBase@@@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":574240,"/size":468,"@id":"?CheckSupport@CHDRConverter@@UEAAJAEAU_LUID@@IPEAUIUnknown@@AEBW4DXGI_FORMAT@@AEBW4DXGI_COLOR_SPACE_TYPE@@AEAW44@AEAW45@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":152284,"/size":80,"@id":"?FindBasicRender@CDXGIFactory@@AEAAXAEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":396224,"/size":272,"@id":"?GetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGIFactory7@@@@UEAAJAEBU_GUID@@PEAIPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":583748,"/size":1164,"@id":"?Initialize@C3DLutBuilderDx12@RenderPassDx12@@QEAAJPEAUID3D12Device4@@PEAUID3D12CommandQueue@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":71044,"/size":154,"@id":"?OpenAdapter@CDXGIAdapter@@IEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":515472,"/size":480,"@id":"?ReleaseBuffer@CDXGIIndirectSwapChain@@UEAAJIPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":154648,"/size":134,"@id":"?Set@CPrivateData@@IEAAXPEBXII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":136784,"/size":96,"@id":"?_Chain@?$CMTUseCountedObjectRootEx@UILockOwner@@@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":158816,"/size":16,"@id":"?_GetEntries@CDXGIOutput@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":629252,"/size":104,"@id":"AslpFileVerBlockGetValueOffset"}
-{"/cfg_edges":[],"/instructions":[],"/rva":186942,"/size":18,"@id":"__imp_load_RemovePropW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":484874,"/size":12,"@id":"`CDXGISwapChain::ReleaseRedirectionSurface'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":222749,"/size":23,"@id":"`std::_Uninit_move<GpuPreferenceAdapterInfo *,GpuPreferenceAdapterInfo *,std::allocator<GpuPreferenceAdapterInfo>,GpuPreferenceAdapterInfo>'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":580000,"/size":9,"@id":"std::_Func_impl<std::_Callable_obj<<lambda_a5ad325909a9b604f5c4c7fe2f01ae01>,0>,std::allocator<std::_Func_class<void,std::_Nil,std::_Nil,std::_Nil,std::_Nil,std::_Nil,std::_Nil,std::_Nil> >,void,std::_Nil,std::_Nil,std::_Nil,std::_Nil,std::_Nil,std::_Nil,std::_Nil>::_Do_call"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207650,"/size":62,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAACG@@@V?$Valid@$0IIHKAAAB@@@VNoOp@@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@@@VDXGIContractHrBase@@@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":581872,"/size":492,"@id":"?CheckSupport@CHDRConverter@@UEAAJAEAU_LUID@@IPEAUIUnknown@@AEBW4DXGI_FORMAT@@AEBW4DXGI_COLOR_SPACE_TYPE@@AEAW44@AEAW45@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128920,"/size":80,"@id":"?FindBasicRender@CDXGIFactory@@AEAAXAEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":381632,"/size":272,"@id":"?GetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGIFactory7@@@@UEAAJAEBU_GUID@@PEAIPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":61672,"/size":146,"@id":"?OpenAdapter@CDXGIAdapter@@IEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":183248,"/size":32,"@id":"?Release@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@WLI@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":189344,"/size":32,"@id":"?Release@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WLI@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513312,"/size":496,"@id":"?ReleaseBuffer@CDXGIIndirectSwapChain@@UEAAJIPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33280,"/size":152,"@id":"?Set@CPrivateData@@IEAAXPEBXII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":410776,"/size":192,"@id":"?_Assign_grow@?$_Hash_vec@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@@std@@@std@@@std@@@std@@@std@@QEAAX_KV?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@@std@@@std@@@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":111568,"/size":96,"@id":"?_Chain@?$CMTUseCountedObjectRootEx@UILockOwner@@@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133312,"/size":16,"@id":"?_GetEntries@CDXGIOutput@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":648660,"/size":104,"@id":"AslpFileVerBlockGetValueOffset"}
+{"/cfg_edges":[],"/instructions":[],"/rva":170146,"/size":18,"@id":"__imp_load_RemovePropW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477290,"/size":12,"@id":"`CDXGISwapChain::ReleaseRedirectionSurface'::`1'::dtor$1"}

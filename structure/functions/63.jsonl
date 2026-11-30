@@ -1,14 +1,13 @@
+{"@id":"??$_Push_heap_by_index@PEAUCDXGIEnumeratedMode@@U1@U?$less@VCDXGIModeDesc@@@std@@@std@@YAXPEAUCDXGIEnumeratedMode@@_J1$$QEAU1@U?$less@VCDXGIModeDesc@@@0@@Z","symbol_ids":["??$_Push_heap_by_index@PEAUCDXGIEnumeratedMode@@U1@U?$less@VCDXGIModeDesc@@@std@@@std@@YAXPEAUCDXGIEnumeratedMode@@_J1$$QEAU1@U?$less@VCDXGIModeDesc@@@0@@Z"]}
 {"@id":"??1CD3D12Resource@@QEAA@XZ","symbol_ids":["??1CD3D12Resource@@QEAA@XZ"]}
 {"@id":"?CheckPresentDurationSupport@CDXGISwapChainDWMLegacy@@UEAAJIPEAI0@Z","symbol_ids":["?CheckPresentDurationSupport@CDXGISwapChainDWMLegacy@@UEAAJIPEAI0@Z"]}
-{"@id":"?Cleanup@CHDRConverterDx11@@UEAAXXZ","symbol_ids":["?Cleanup@CHDRConverterDx11@@UEAAXXZ"]}
-{"@id":"?ConvertComputePreemptionEnum@@YA?AW4DXGI_COMPUTE_PREEMPTION_GRANULARITY@@W4_D3DKMDT_COMPUTE_PREEMPTION_GRANULARITY@@@Z","symbol_ids":["?ConvertComputePreemptionEnum@@YA?AW4DXGI_COMPUTE_PREEMPTION_GRANULARITY@@W4_D3DKMDT_COMPUTE_PREEMPTION_GRANULARITY@@@Z","ConvertComputePreemptionEnum"]}
+{"@id":"?ConvertComputePreemptionEnum@@YA?AW4DXGI_COMPUTE_PREEMPTION_GRANULARITY@@W4_D3DKMDT_COMPUTE_PREEMPTION_GRANULARITY@@@Z","symbol_ids":["?ConvertComputePreemptionEnum@@YA?AW4DXGI_COMPUTE_PREEMPTION_GRANULARITY@@W4_D3DKMDT_COMPUTE_PREEMPTION_GRANULARITY@@@Z"]}
 {"@id":"?LogCreateSwapChainEvent_Worker@CDXGITelemetryHelper@@AEAAXPEAVCDXGIAdapter@@PEAUIUnknown@@PEBUDXGI_SWAP_CHAIN_DESC_INTERNAL@@1JW4DXGI_TLM_CREATE_SWAP_CHAIN_API@@@Z","symbol_ids":["?LogCreateSwapChainEvent_Worker@CDXGITelemetryHelper@@AEAAXPEAVCDXGIAdapter@@PEAUIUnknown@@PEBUDXGI_SWAP_CHAIN_DESC_INTERNAL@@1JW4DXGI_TLM_CREATE_SWAP_CHAIN_API@@@Z","CDXGITelemetryHelper::LogCreateSwapChainEvent_Worker"]}
 {"@id":"?ResolveSharedResource@CD3D12Device@@UEAAXPEAUIDXGIResource@@@Z","symbol_ids":["?ResolveSharedResource@CD3D12Device@@UEAAXPEAUIDXGIResource@@@Z"]}
 {"@id":"?SetSwapChain@DCompositionInfo@CLazyModule@@AEAAJPEBVCDXGISwapChain@@@Z","symbol_ids":["?SetSwapChain@DCompositionInfo@CLazyModule@@AEAAJPEBVCDXGISwapChain@@@Z"]}
 {"@id":"?UnregisterStereoStatus@CDXGIFactory@@UEAAXK@Z","symbol_ids":["?UnregisterStereoStatus@CDXGIFactory@@UEAAXK@Z"]}
 {"@id":"?UpdateComposition@DCompositionInfo@CLazyModule@@QEAAJPEBVCDXGISwapChain@@PEAUHWND__@@PEAUIUnknown@@@Z","symbol_ids":["?UpdateComposition@DCompositionInfo@CLazyModule@@QEAAJPEBVCDXGISwapChain@@PEAUHWND__@@PEAUIUnknown@@@Z"]}
-{"@id":"?resize@?$vector@_KV?$allocator@_K@std@@@std@@QEAAX_K@Z","symbol_ids":["?resize@?$vector@_KV?$allocator@_K@std@@@std@@QEAAX_K@Z"]}
 {"@id":"ProxyWndProc","symbol_ids":["ProxyWndProc"]}
 {"@id":"SdbGetPathSystemSdb","symbol_ids":["SdbGetPathSystemSdb"]}
+{"@id":"SdbpCleanupUserSDBCache","symbol_ids":["SdbpCleanupUserSDBCache"]}
 {"@id":"__chkstk","symbol_ids":["__chkstk","_alloca_probe"]}
-{"@id":"`std::vector<DISPLAYCONFIG_PATH_INFO,std::allocator<DISPLAYCONFIG_PATH_INFO> >::resize'::`1'::catch$2","symbol_ids":["`std::vector<DISPLAYCONFIG_PATH_INFO,std::allocator<DISPLAYCONFIG_PATH_INFO> >::resize'::`1'::catch$2"]}

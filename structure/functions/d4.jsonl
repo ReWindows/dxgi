@@ -1,11 +1,12 @@
 {"@id":"??$StretchScanline@$0FH@$0FJ@@@YAXPEAEII0II@Z","symbol_ids":["??$StretchScanline@$0FH@$0FJ@@@YAXPEAEII0II@Z","??$StretchScanline@$0FL@$0FJ@@@YAXPEAEII0II@Z"]}
+{"@id":"??$_Sort_unchecked@PEAUCDXGIEnumeratedMode@@U?$less@VCDXGIModeDesc@@@std@@@std@@YAXPEAUCDXGIEnumeratedMode@@0_JU?$less@VCDXGIModeDesc@@@0@@Z","symbol_ids":["??$_Sort_unchecked@PEAUCDXGIEnumeratedMode@@U?$less@VCDXGIModeDesc@@@std@@@std@@YAXPEAUCDXGIEnumeratedMode@@0_JU?$less@VCDXGIModeDesc@@@0@@Z"]}
 {"@id":"??_Ewnf_subscription_state_base@details@wil@@UEAAPEAXI@Z","symbol_ids":["??_Ewnf_subscription_state_base@details@wil@@UEAAPEAXI@Z","??_Gwnf_subscription_state_base@details@wil@@UEAAPEAXI@Z"]}
 {"@id":"?AddRef@?$TComObject@VCD3D12Device@@@@WBA@EAAKXZ","symbol_ids":["?AddRef@?$TComObject@VCD3D12Device@@@@WBA@EAAKXZ"]}
 {"@id":"?GetMonitorRect@CDXGISwapChain@@IEBAHPEAUHWND__@@PEAUtagRECT@@@Z","symbol_ids":["?GetMonitorRect@CDXGISwapChain@@IEBAHPEAUHWND__@@PEAUtagRECT@@@Z"]}
 {"@id":"?GetMultiplaneOverlayCaps@CDXGIOutput@@UEAAJPEAUIUnknown@@PEAUDXGI_MULTIPLANE_OVERLAY_CAPS@@@Z","symbol_ids":["?GetMultiplaneOverlayCaps@CDXGIOutput@@UEAAJPEAUIUnknown@@PEAUDXGI_MULTIPLANE_OVERLAY_CAPS@@@Z","CDXGIOutput::GetMultiplaneOverlayCaps"]}
 {"@id":"?ProcessCommand@CDXGIMutexInSeparateThread@@MEAAJW4MUTEX_COMMANDS@@@Z","symbol_ids":["?ProcessCommand@CDXGIMutexInSeparateThread@@MEAAJW4MUTEX_COMMANDS@@@Z"]}
+{"@id":"?QueryInterface@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@WLI@EAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@WLI@EAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?QueryInterface@?$CComObject@VCDXGIOutput@@@ATL@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@?$CComObject@VCDXGIOutput@@@ATL@@UEAAJAEBU_GUID@@PEAPEAX@Z"]}
-{"@id":"?_Reserve@?$vector@UGpuPreferenceAdapterInfo@@V?$allocator@UGpuPreferenceAdapterInfo@@@std@@@std@@IEAAX_K@Z","symbol_ids":["?_Reserve@?$vector@UGpuPreferenceAdapterInfo@@V?$allocator@UGpuPreferenceAdapterInfo@@@std@@@std@@IEAAX_K@Z"]}
 {"@id":"AslpProcessMatchRegNode","symbol_ids":["AslpProcessMatchRegNode"]}
 {"@id":"DXGID3D10CreateDevice","symbol_ids":["DXGID3D10CreateDevice"]}
 {"@id":"__imp_load_D3DKMTGetProperties","symbol_ids":["__imp_load_D3DKMTGetProperties"]}

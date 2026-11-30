@@ -1,5 +1,3 @@
-{"@id":"??$_Med3@PEAUSAdapterDesc@@@std@@YAXPEAUSAdapterDesc@@00@Z","symbol_ids":["??$_Med3@PEAUSAdapterDesc@@@std@@YAXPEAUSAdapterDesc@@00@Z"]}
-{"@id":"??1CETWEvent_CreateDXGIFactory@@QEAA@XZ","symbol_ids":["??1CETWEvent_CreateDXGIFactory@@QEAA@XZ","CETWEvent_CreateDXGIFactory::~CETWEvent_CreateDXGIFactory"]}
 {"@id":"?GetBufferLayoutInfoTest@CDXGISwapChain@@UEAAXPEAUDXGI_BUFFER_LAYOUT_INFO_TEST@@@Z","symbol_ids":["?GetBufferLayoutInfoTest@CDXGISwapChain@@UEAAXPEAUDXGI_BUFFER_LAYOUT_INFO_TEST@@@Z"]}
 {"@id":"?GetName@CD3D11FormatHelper@@SAPEBDW4DXGI_FORMAT@@_N@Z","symbol_ids":["?GetName@CD3D11FormatHelper@@SAPEBDW4DXGI_FORMAT@@_N@Z"]}
 {"@id":"?GetPrivateData@CDXGIFactory@@UEAAJAEBU_GUID@@PEAIPEAX@Z","symbol_ids":["?GetPrivateData@CDXGIFactory@@UEAAJAEBU_GUID@@PEAIPEAX@Z"]}
@@ -10,5 +8,3 @@
 {"@id":"RtlStringCchCopyW","symbol_ids":["RtlStringCchCopyW"]}
 {"@id":"__imp_load_UnionRect","symbol_ids":["__imp_load_UnionRect"]}
 {"@id":"`CDXGISwapChain::GetMatrixTransform'::`2'::SAPIETWHelper::~SAPIETWHelper","symbol_ids":["`CDXGISwapChain::GetMatrixTransform'::`2'::SAPIETWHelper::~SAPIETWHelper"]}
-{"@id":"`dynamic initializer for 'std::_Error_objects<int>::_Generic_object''","symbol_ids":["`dynamic initializer for 'std::_Error_objects<int>::_Generic_object''"]}
-{"@id":"ceil","symbol_ids":["ceil"]}

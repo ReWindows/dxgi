@@ -1,10 +1,10 @@
+{"@id":"??$_Uninitialized_fill_n@V?$allocator@I@std@@@std@@YAPEAIPEAI_KAEBIAEAV?$allocator@I@0@@Z","symbol_ids":["??$_Uninitialized_fill_n@V?$allocator@I@std@@@std@@YAPEAIPEAI_KAEBIAEAV?$allocator@I@0@@Z"]}
 {"@id":"??0?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@QEAA@PEAX@Z","symbol_ids":["??0?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@QEAA@PEAX@Z"]}
 {"@id":"??1?$CComPtr@UIDXGIResource@@@ATL@@QEAA@XZ","symbol_ids":["??1?$CComPtr@UIDXGIResource@@@ATL@@QEAA@XZ","ATL::CComPtr<IDXGIResource>::~CComPtr<IDXGIResource>"]}
 {"@id":"?GetParent@CDXGISwapChainDWMLegacy@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?GetParent@CDXGISwapChainDWMLegacy@@UEAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?InitThread@?$ThreadAffinitizedWorkerThread@W4MUTEX_COMMANDS@@@@IEAAJXZ","symbol_ids":["?InitThread@?$ThreadAffinitizedWorkerThread@W4MUTEX_COMMANDS@@@@IEAAJXZ"]}
 {"@id":"?LOLeave@CDXGIFactory@@UEAAXXZ","symbol_ids":["?LOLeave@CDXGIFactory@@UEAAXXZ"]}
 {"@id":"?RegisterOcclusionStatusEvent@CDXGIFactory@@UEAAJPEAXPEAK@Z","symbol_ids":["?RegisterOcclusionStatusEvent@CDXGIFactory@@UEAAJPEAXPEAK@Z","CDXGIFactory::RegisterOcclusionStatusEvent"]}
-{"@id":"?Release@?$CComObject@VCDXGIOutput@@@ATL@@WHA@EAAKXZ","symbol_ids":["?Release@?$CComObject@VCDXGIOutput@@@ATL@@WHA@EAAKXZ"]}
 {"@id":"?WilApiImpl_GetFeatureEnabledState@details@wil@@YA?AW4FEATURE_ENABLED_STATE@@IW4FEATURE_CHANGE_TIME@@PEAH@Z","symbol_ids":["?WilApiImpl_GetFeatureEnabledState@details@wil@@YA?AW4FEATURE_ENABLED_STATE@@IW4FEATURE_CHANGE_TIME@@PEAH@Z"]}
+{"@id":"?_Reallocate_exactly@?$vector@PEAVCDXGISwapChain@@V?$allocator@PEAVCDXGISwapChain@@@std@@@std@@AEAAX_K@Z","symbol_ids":["?_Reallocate_exactly@?$vector@PEAVCDXGISwapChain@@V?$allocator@PEAVCDXGISwapChain@@@std@@@std@@AEAAX_K@Z"]}
 {"@id":"SdbpGetProcessHostGuestArchitectures","symbol_ids":["SdbpGetProcessHostGuestArchitectures"]}
-{"@id":"`CHDRConverter::Initialize'::`1'::dtor$25","symbol_ids":["`CHDRConverter::Initialize'::`1'::dtor$25"]}

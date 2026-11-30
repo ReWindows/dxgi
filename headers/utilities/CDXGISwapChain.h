@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 254 member(s).
+// Reconstructed from dxgi.dll by Windissect. 258 member(s).
 class CDXGISwapChain {
 public:
     class BufferConverterInfo;
@@ -279,6 +279,9 @@ public:
     // Symbol: ?IsCrossAdapterScanOutEligible@CDXGISwapChain@@QEBA_NPEBUSAdapterDesc@@@Z
     bool IsCrossAdapterScanOutEligible(SAdapterDesc const *) const;
     // Category: Accessor | Source: PDB Internal
+    // Symbol: ?IsDWM@CDXGISwapChain@@QEBA_NXZ
+    bool IsDWM() const;
+    // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsDwmVailSwapChain@CDXGISwapChain@@QEBA_NXZ
     bool IsDwmVailSwapChain() const;
     // Category: Accessor | Source: PDB Internal
@@ -300,8 +303,8 @@ public:
     // Symbol: ?IsMaximizedWindowedUpgradesEnabled@CDXGISwapChain@@QEBA_NXZ
     bool IsMaximizedWindowedUpgradesEnabled() const;
     // Category: Accessor | Source: PDB Internal
-    // Symbol: ?IsRotationExplicit@CDXGISwapChain@@QEBA_NXZ
-    bool IsRotationExplicit() const;
+    // Symbol: ?IsOutputVariableRefreshRate@CDXGISwapChain@@QEAA_NXZ
+    bool IsOutputVariableRefreshRate();
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsTemporaryMonoSupported@CDXGISwapChain@@UEAAHXZ
     virtual int IsTemporaryMonoSupported();
@@ -314,6 +317,9 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsValidSwapChainColorSpace@CDXGISwapChain@@SA_NW4DXGI_COLOR_SPACE_TYPE@@@Z
     static bool IsValidSwapChainColorSpace(int);
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?IsWaitForQueuedPresentPending@CDXGISwapChain@@QEAA_NXZ
+    bool IsWaitForQueuedPresentPending();
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsWindowedInternal@CDXGISwapChain@@QEBA_NXZ
     bool IsWindowedInternal() const;
@@ -553,6 +559,9 @@ protected:
     // Symbol: ?ExplicitSynch@CDXGISwapChain@@IEAAXI@Z
     void ExplicitSynch(unsigned int);
     // Category: Method | Source: PDB Internal
+    // Symbol: ?FlipPresentHandleTransform@CDXGISwapChain@@IEAAXAEAU_D3DKMT_FLIPMODEL_PRESENTHISTORYTOKEN@@@Z
+    void FlipPresentHandleTransform(_D3DKMT_FLIPMODEL_PRESENTHISTORYTOKEN &);
+    // Category: Method | Source: PDB Internal
     // Symbol: ?FlipPresentToDWM@CDXGISwapChain@@IEAAJPEBU?$SPresentArgsCore@UCDXGISwapChainWrapper@@@@IIAEAIIPEBUtagRECT@@PEBUDXGI_SCROLL_RECT@@AEBUDXGI_INTERNAL_CONTENT_PROTECTION@@@Z
     long FlipPresentToDWM(WindissectOpaque const *, unsigned int, unsigned int, unsigned int &, unsigned int, tagRECT const *, DXGI_SCROLL_RECT const *, DXGI_INTERNAL_CONTENT_PROTECTION const &);
     // Category: Accessor | Source: PDB Internal
@@ -594,9 +603,6 @@ protected:
     // Category: Method | Source: PDB Internal
     // Symbol: ?ReleaseUseBuffer@CDXGISwapChain@@KAXPEAUIUnknown@@@Z
     static void ReleaseUseBuffer(IUnknown *);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?ResetBlitParameters@CDXGISwapChain@@IEAAXXZ
-    void ResetBlitParameters();
     // Category: Method | Source: PDB Internal
     // Symbol: ?ResizeWindow@CDXGISwapChain@@IEAAXPEAVCDXGIOutput@@J@Z
     void ResizeWindow(CDXGIOutput *, long);
@@ -652,12 +658,12 @@ private:
     // Category: Method | Source: PDB Internal
     // Symbol: ?InitCrossAdapterFence@CDXGISwapChain@@AEAAJAEAUCrossAdapterFence@1@@Z
     long InitCrossAdapterFence(WindissectOpaque &);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?InitializeDX12InterfaceSupport@CDXGISwapChain@@AEAAXXZ
-    void InitializeDX12InterfaceSupport();
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsDWMPlane@CDXGISwapChain@@AEBA_NI@Z
     bool IsDWMPlane(unsigned int) const;
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?IsFullscreenIndirectSwapChain@CDXGISwapChain@@AEBA_NXZ
+    bool IsFullscreenIndirectSwapChain() const;
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsIndirectUsingPrimaries@CDXGISwapChain@@AEAA_NPEAUIDXGIOutput@@@Z
     bool IsIndirectUsingPrimaries(IDXGIOutput *);
@@ -673,6 +679,9 @@ private:
     // Category: Method | Source: PDB Internal
     // Symbol: ?ReleaseLastIndirectBuffer@CDXGISwapChain@@AEAAJIPEAX@Z
     long ReleaseLastIndirectBuffer(unsigned int, void *);
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?SetBufferConverterPassthrough@CDXGISwapChain@@AEAAX_N@Z
+    void SetBufferConverterPassthrough(bool);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?SetHybridCrossAdapterFlip@CDXGISwapChain@@AEAAJ_NAEBU_LUID@@@Z
     long SetHybridCrossAdapterFlip(bool, _LUID const &);

@@ -1,8 +1,11 @@
 {"@id":"??$WritePixel@$0FF@@@YAXPEAEPEBM@Z","symbol_ids":["??$WritePixel@$0FF@@@YAXPEAEPEBM@Z"]}
+{"@id":"??$_Lower_bound_duplicate@U_LUID@@@?$_Tree@V?$_Tmap_traits@U_LUID@@_NU?$less@U_LUID@@@std@@V?$allocator@U?$pair@$$CBU_LUID@@_N@std@@@3@$0A@@std@@@std@@IEBA_NQEAU?$_Tree_node@U?$pair@$$CBU_LUID@@_N@std@@PEAX@1@AEBU_LUID@@@Z","symbol_ids":["??$_Lower_bound_duplicate@U_LUID@@@?$_Tree@V?$_Tmap_traits@U_LUID@@_NU?$less@U_LUID@@@std@@V?$allocator@U?$pair@$$CBU_LUID@@_N@std@@@3@$0A@@std@@@std@@IEBA_NQEAU?$_Tree_node@U?$pair@$$CBU_LUID@@_N@std@@PEAX@1@AEBU_LUID@@@Z"]}
 {"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAHAAFH@@@V?$Valid@$0IIHKAACG@@@V?$Valid@$0IIHKAAAB@@@V?$Valid@$0IIHKAAAE@@@VNoOp@@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@@@VDXGIContractHrBase@@@@QEAAJXZ","symbol_ids":["??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAHAAFH@@@V?$Valid@$0IIHKAACG@@@V?$Valid@$0IIHKAAAB@@@V?$Valid@$0IIHKAAAE@@@VNoOp@@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@@@VDXGIContractHrBase@@@@QEAAJXZ"]}
 {"@id":"?AcquireExclusiveModeMutex@CModule@@QEAAJXZ","symbol_ids":["?AcquireExclusiveModeMutex@CModule@@QEAAJXZ"]}
+{"@id":"?AddRef@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@WKI@EAAKXZ","symbol_ids":["?AddRef@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@WKI@EAAKXZ"]}
 {"@id":"?Record@UsageIndexes@details_abi@wil@@QEAAXXZ","symbol_ids":["?Record@UsageIndexes@details_abi@wil@@QEAAXXZ","wil::details_abi::UsageIndexes::Record"]}
 {"@id":"?SetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput6@@@@UEAAJAEBU_GUID@@IPEBX@Z","symbol_ids":["?SetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput6@@@@UEAAJAEBU_GUID@@IPEBX@Z"]}
 {"@id":"ATL::`dynamic atexit destructor for '_AtlWinModule''","symbol_ids":["ATL::`dynamic atexit destructor for '_AtlWinModule''"]}
 {"@id":"AslRegistryGetUInt32_UStr","symbol_ids":["AslRegistryGetUInt32_UStr"]}
 {"@id":"__imp_load_EnumDisplaySettingsW","symbol_ids":["__imp_load_EnumDisplaySettingsW"]}
+{"@id":"`dllmain_dispatch'::`1'::filt$0","symbol_ids":["`dllmain_dispatch'::`1'::filt$0"]}

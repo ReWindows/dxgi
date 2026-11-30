@@ -1,10 +1,7 @@
-{"@id":"?AddRef@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WII@EAAKXZ","symbol_ids":["?AddRef@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WII@EAAKXZ"]}
 {"@id":"?DumpObject@CDXGIFactory@@UEAAJPEAUIUnknown@@@Z","symbol_ids":["?DumpObject@CDXGIFactory@@UEAAJPEAUIUnknown@@@Z"]}
 {"@id":"?GenerateBlockListAdapterString@CDriverBlockList@@AEBAXAEBUSAdapterDesc@@_NPEAG_K@Z","symbol_ids":["?GenerateBlockListAdapterString@CDriverBlockList@@AEBAXAEBUSAdapterDesc@@_NPEAG_K@Z"]}
 {"@id":"?RestoreDesktopMode@CPrepWin32Sentinel@CDXGISwapChain@@AEAAXPEAVCDXGIOutput@@@Z","symbol_ids":["?RestoreDesktopMode@CPrepWin32Sentinel@CDXGISwapChain@@AEAAXPEAVCDXGIOutput@@@Z"]}
 {"@id":"?WaitForAll@CHDRConverterDx11@@UEAAJXZ","symbol_ids":["?WaitForAll@CHDRConverterDx11@@UEAAJXZ"]}
-{"@id":"?_Xbad_function_call@std@@YAXXZ","symbol_ids":["?_Xbad_function_call@std@@YAXXZ"]}
-{"@id":"?erase@?$vector@UDISPLAYCONFIG_PATH_INFO@@V?$allocator@UDISPLAYCONFIG_PATH_INFO@@@std@@@std@@QEAA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@UDISPLAYCONFIG_PATH_INFO@@@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@UDISPLAYCONFIG_PATH_INFO@@@std@@@std@@@2@0@Z","symbol_ids":["?erase@?$vector@UDISPLAYCONFIG_PATH_INFO@@V?$allocator@UDISPLAYCONFIG_PATH_INFO@@@std@@@std@@QEAA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@UDISPLAYCONFIG_PATH_INFO@@@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@UDISPLAYCONFIG_PATH_INFO@@@std@@@std@@@2@0@Z"]}
 {"@id":"_initterm","symbol_ids":["_initterm"]}
 {"@id":"`CDXGISwapChain::EnsureChildDeviceInternal'::`1'::dtor$2","symbol_ids":["`CDXGISwapChain::EnsureChildDeviceInternal'::`1'::dtor$2"]}
 {"@id":"`dynamic initializer for 'g_Telemetry''","symbol_ids":["`dynamic initializer for 'g_Telemetry''"]}

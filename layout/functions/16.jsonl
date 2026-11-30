@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":407412,"/size":68,"@id":"?Attach@?$ComPtr@UIDCompositionVisual@@@WRL@Microsoft@@QEAAXPEAUIDCompositionVisual@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":473664,"/size":112,"@id":"?GetCurrentBackBufferIndex@CDXGISwapChain@@UEAAIXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":547632,"/size":128,"@id":"?GetDesc@CD3D12Resource@@UEAAJPEAUDXGI_SURFACE_DESC@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":22368,"/size":96,"@id":"?QIMedia@CDXGISwapChain@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":200752,"/size":32,"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@WKI@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":74700,"/size":227,"@id":"?_Reallocate@?$vector@U_D3DKMT_ADAPTERINFO@@V?$allocator@U_D3DKMT_ADAPTERINFO@@@std@@@std@@IEAAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":503052,"/size":132,"@id":"McTemplateU0pqt_EtwEventWriteTransfer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":208107,"/size":12,"@id":"`CDXGIFactory::CreateSwapChainDWMImpl'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":351161,"/size":12,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIOutput6>::SetPrivateDataHelper'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":343592,"/size":12,"@id":"`CDXGIOutputDuplication::Initialize'::`1'::dtor$3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":599564,"/size":32,"@id":"`std::_Tree_buy<std::pair<unsigned long const ,std::function<void __cdecl(void)> >,std::allocator<std::pair<unsigned long const ,std::function<void __cdecl(void)> > > >::_Buynode0'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":395368,"/size":68,"@id":"?Attach@?$ComPtr@UIDCompositionVisual@@@WRL@Microsoft@@QEAAXPEAUIDCompositionVisual@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211024,"/size":128,"@id":"?GetCurrentBackBufferIndex@CDXGISwapChain@@UEAAIXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":545584,"/size":128,"@id":"?GetDesc@CD3D12Resource@@UEAAJPEAUDXGI_SURFACE_DESC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":474800,"/size":96,"@id":"?QIMedia@CDXGISwapChain@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":497996,"/size":132,"@id":"McTemplateU0pqt_EtwEventWriteTransfer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":199893,"/size":24,"@id":"__scrt_is_nonwritable_in_current_image$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":165824,"/size":12,"@id":"_o_free"}
+{"/cfg_edges":[],"/instructions":[],"/rva":190968,"/size":12,"@id":"`CDXGIFactory::CreateSwapChainDWMImpl'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":335412,"/size":12,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIOutput6>::SetPrivateDataHelper'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":326087,"/size":12,"@id":"`CDXGIOutputDuplication::Initialize'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":509673,"/size":30,"@id":"`DXGICreateLightweightDeviceForAdapter'::`1'::catch$3"}

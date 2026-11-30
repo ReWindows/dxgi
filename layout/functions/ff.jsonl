@@ -1,15 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":591340,"/size":110,"@id":"<lambda_9f80c61c55da0cf6eed480dd69c9458e>::operator()"}
-{"/cfg_edges":[],"/instructions":[],"/rva":97512,"/size":204,"@id":"??$_Sort@PEAU?$pair@PEBUSAdapterDesc@@I@std@@_JVAdapterPerfSorter@@@std@@YAXPEAU?$pair@PEBUSAdapterDesc@@I@0@0_JVAdapterPerfSorter@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":470992,"/size":224,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGIEnableFullScreenInRemoteSession@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":146124,"/size":100,"@id":"?_Tidy@?$vector@UDISPLAYCONFIG_MODE_INFO@@V?$allocator@UDISPLAYCONFIG_MODE_INFO@@@std@@@std@@IEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":552096,"/size":444,"@id":"SdbpOpenLocalDatabaseEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":563268,"/size":40,"@id":"ULongLongMult"}
-{"/cfg_edges":[],"/instructions":[],"/rva":544689,"/size":43,"@id":"`CD3D12Device::PresentExtended'::`1'::catch$21"}
-{"/cfg_edges":[],"/instructions":[],"/rva":442413,"/size":12,"@id":"`CDXGIFactory::EnumOutputByLuid'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":449564,"/size":12,"@id":"`CDXGIFactory::OnPrintScreen'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":399913,"/size":12,"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIFactory7>::SetPrivateDataHelper'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":208722,"/size":50,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$12"}
-{"/cfg_edges":[],"/instructions":[],"/rva":444386,"/size":12,"@id":"`FullscreenWatchdogThreadWorker'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":196376,"/size":28,"@id":"`HasAnyHdrOutputPaths'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":204288,"/size":32,"@id":"`std::_List_alloc<0,std::_List_base_types<CDXGIOutput *,std::allocator<CDXGIOutput *> > >::_Buynode0'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":205942,"/size":32,"@id":"`std::vector<_D3DKMT_ADAPTERINFO,std::allocator<_D3DKMT_ADAPTERINFO> >::_Reallocate'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":606408,"/size":110,"@id":"<lambda_9f80c61c55da0cf6eed480dd69c9458e>::operator()"}
+{"/cfg_edges":[],"/instructions":[],"/rva":613456,"/size":209,"@id":"??$?0U?$pair@KV?$function@$$A6AXXZ@std@@@std@@@?$_Tree_temp_node@V?$allocator@U?$_Tree_node@U?$pair@$$CBKV?$function@$$A6AXXZ@std@@@std@@PEAX@std@@@std@@@std@@QEAA@AEAV?$allocator@U?$_Tree_node@U?$pair@$$CBKV?$function@$$A6AXXZ@std@@@std@@PEAX@std@@@1@PEAU?$_Tree_node@U?$pair@$$CBKV?$function@$$A6AXXZ@std@@@std@@PEAX@1@$$QEAU?$pair@KV?$function@$$A6AXXZ@std@@@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":551752,"/size":456,"@id":"SdbpOpenLocalDatabaseEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":565048,"/size":40,"@id":"ULongLongMult"}
+{"/cfg_edges":[],"/instructions":[],"/rva":543010,"/size":43,"@id":"`CD3D12Device::PresentExtended'::`1'::catch$21"}
+{"/cfg_edges":[],"/instructions":[],"/rva":431389,"/size":12,"@id":"`CDXGIFactory::EnumOutputByLuid'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":439040,"/size":12,"@id":"`CDXGIFactory::OnPrintScreen'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":385540,"/size":12,"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIFactory7>::SetPrivateDataHelper'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":191740,"/size":50,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$12"}
+{"/cfg_edges":[],"/instructions":[],"/rva":433449,"/size":12,"@id":"`FullscreenWatchdogThreadWorker'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":184632,"/size":28,"@id":"`HasAnyHdrOutputPaths'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":593217,"/size":30,"@id":"`RenderPassDx12::CRenderPassQuad::CreateCBSRDescriptor'::`1'::catch$4"}

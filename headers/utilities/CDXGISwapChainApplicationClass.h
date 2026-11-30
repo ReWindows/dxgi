@@ -1,12 +1,15 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 4 member(s).
+// Reconstructed from dxgi.dll by Windissect. 5 member(s).
 class CDXGISwapChainApplicationClass {
 public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?ApplySwapChainCreationStateFullScreen@CDXGISwapChainApplicationClass@@UEAAJPEAUDXGI_SWAP_CHAIN_DESC_INTERNAL@@@Z
     virtual long ApplySwapChainCreationStateFullScreen(DXGI_SWAP_CHAIN_DESC_INTERNAL *);
+    // Category: Ctor | Source: PDB Internal
+    // Symbol: ??0CDXGISwapChainApplicationClass@@QEAA@AEBUTConstructorArgs@CDXGISwapChain@@PEAUILockOwner@@@Z
+    CDXGISwapChainApplicationClass(WindissectOpaque const &, ILockOwner *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?FinalConstruct@CDXGISwapChainApplicationClass@@QEAAXAEBUTConstructorArgs@CDXGISwapChain@@@Z
     void FinalConstruct(WindissectOpaque const &);

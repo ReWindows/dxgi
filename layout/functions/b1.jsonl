@@ -1,14 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":405076,"/size":48,"@id":"??0bad_alloc@std@@QEAA@AEBV01@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":405124,"/size":72,"@id":"??0bad_alloc@std@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":347952,"/size":12,"@id":"??1?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":340992,"/size":80,"@id":"?GetFrameMoveRects@CDXGIOutputDuplication@@UEAAJIPEAUDXGI_OUTDUPL_MOVE_RECT@@PEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":178924,"/size":36,"@id":"?HasTransparency@@YA_NW4DXGI_ALPHA_MODE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":221302,"/size":154,"@id":"?_Reserve@?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@IEAAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":613176,"/size":328,"@id":"AslDoesDirectoryExistNtPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":623577,"/size":40,"@id":"AslpFileGetImageNtHeader$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":204160,"/size":69,"@id":"`CDXGIAdapter::EnumOutputsImpl'::`1'::catch$6"}
-{"/cfg_edges":[],"/instructions":[],"/rva":209298,"/size":12,"@id":"`CDXGIFactory::CreateSwapChainValidate'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":208380,"/size":12,"@id":"`CDXGIOutput::TakeOwnershipImpl'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":208878,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$17"}
-{"/cfg_edges":[],"/instructions":[],"/rva":203556,"/size":19,"@id":"`CLazyModule::CLazyModule'::`1'::dtor$3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":519363,"/size":32,"@id":"`std::vector<unsigned int,std::allocator<unsigned int> >::resize'::`1'::catch$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":318960,"/size":40,"@id":"??0bad_alloc@std@@QEAA@AEBV01@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":392836,"/size":40,"@id":"??0bad_alloc@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":331868,"/size":12,"@id":"??1?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":606340,"/size":68,"@id":"??4?$unique_refcntptr@UID3DDeviceContextState@@$0A@@@QEAAPEAUID3DDeviceContextState@@AEAV?$CComPtr@UID3DDeviceContextState@@@ATL@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":323504,"/size":80,"@id":"?GetFrameMoveRects@CDXGIOutputDuplication@@UEAAJIPEAUDXGI_OUTDUPL_MOVE_RECT@@PEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":336792,"/size":176,"@id":"?_Unchecked_erase@?$_Hash@V?$_Umap_traits@USGuid@@VCPrivateData@@V?$_Uhash_compare@USGuid@@V?$hash@USGuid@@@std@@U?$equal_to@USGuid@@@3@@std@@V?$allocator@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@4@$0A@@std@@@std@@AEAAPEAU?$_List_node@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@PEAX@2@PEAU32@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":629484,"/size":320,"@id":"AslDoesDirectoryExistNtPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":630044,"/size":40,"@id":"AslFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":642973,"/size":40,"@id":"AslpFileGetImageNtHeader$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":190914,"/size":12,"@id":"`CDXGIFactory::CreateSwapChainValidate'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":193392,"/size":37,"@id":"`CDXGIFactory::MakeWindowAssociation'::`1'::catch$52"}
+{"/cfg_edges":[],"/instructions":[],"/rva":191896,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$17"}
+{"/cfg_edges":[],"/instructions":[],"/rva":192976,"/size":19,"@id":"`CLazyModule::CLazyModule'::`1'::dtor$3"}

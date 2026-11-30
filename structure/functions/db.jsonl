@@ -1,11 +1,8 @@
-{"@id":"??$_Unguarded_partition@PEAUCDXGIEnumeratedMode@@U?$less@VCDXGIModeDesc@@@std@@@std@@YA?AU?$pair@PEAUCDXGIEnumeratedMode@@PEAU1@@0@PEAUCDXGIEnumeratedMode@@0U?$less@VCDXGIModeDesc@@@0@@Z","symbol_ids":["??$_Unguarded_partition@PEAUCDXGIEnumeratedMode@@U?$less@VCDXGIModeDesc@@@std@@@std@@YA?AU?$pair@PEAUCDXGIEnumeratedMode@@PEAU1@@0@PEAUCDXGIEnumeratedMode@@0U?$less@VCDXGIModeDesc@@@0@@Z"]}
 {"@id":"??0?$CComPtrBase@UIDXGIResource@@@ATL@@IEAA@PEAUIDXGIResource@@@Z","symbol_ids":["??0?$CComPtrBase@UIDXGIResource@@@ATL@@IEAA@PEAUIDXGIResource@@@Z"]}
 {"@id":"??1?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@QEAA@XZ","symbol_ids":["??1?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@QEAA@XZ"]}
-{"@id":"??_L@YAXPEAX_KHP6AX0@Z2@Z","symbol_ids":["??_L@YAXPEAX_KHP6AX0@Z2@Z"]}
 {"@id":"?GetOutputWindowForBind@CDXGISwapChain@@QEBAPEAUHWND__@@XZ","symbol_ids":["?GetOutputWindowForBind@CDXGISwapChain@@QEBAPEAUHWND__@@XZ","CDXGISwapChain::GetOutputWindowForBind"]}
-{"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@WII@EAAKXZ","symbol_ids":["?Release@?$CComObject@VCDXGIFactory@@@ATL@@WII@EAAKXZ"]}
 {"@id":"?Set@AutoHRGN@@QEAAAEAV1@PEBUtagRECT@@@Z","symbol_ids":["?Set@AutoHRGN@@QEAAAEAV1@PEBUtagRECT@@@Z"]}
-{"@id":"?push_back@?$vector@V?$unique_ptr@VCRenderPassQuad@RenderPassDx12@@U?$default_delete@VCRenderPassQuad@RenderPassDx12@@@std@@@std@@V?$allocator@V?$unique_ptr@VCRenderPassQuad@RenderPassDx12@@U?$default_delete@VCRenderPassQuad@RenderPassDx12@@@std@@@std@@@2@@std@@QEAAX$$QEAV?$unique_ptr@VCRenderPassQuad@RenderPassDx12@@U?$default_delete@VCRenderPassQuad@RenderPassDx12@@@std@@@2@@Z","symbol_ids":["?push_back@?$vector@V?$unique_ptr@VCRenderPassQuad@RenderPassDx12@@U?$default_delete@VCRenderPassQuad@RenderPassDx12@@@std@@@std@@V?$allocator@V?$unique_ptr@VCRenderPassQuad@RenderPassDx12@@U?$default_delete@VCRenderPassQuad@RenderPassDx12@@@std@@@std@@@2@@std@@QEAAX$$QEAV?$unique_ptr@VCRenderPassQuad@RenderPassDx12@@U?$default_delete@VCRenderPassQuad@RenderPassDx12@@@std@@@2@@Z"]}
 {"@id":"SdbFindFirstTag","symbol_ids":["SdbFindFirstTag"]}
+{"@id":"`CDXGIAdapter::RegisterHardwareContentProtectionTeardownStatusEvent'::`1'::catch$24","symbol_ids":["`CDXGIAdapter::RegisterHardwareContentProtectionTeardownStatusEvent'::`1'::catch$24"]}
 {"@id":"`CDXGISwapChain::PresentImplCore'::`1'::dtor$2","symbol_ids":["`CDXGISwapChain::PresentImplCore'::`1'::dtor$2"]}
 {"@id":"`CDXGISwapChain::SetFullscreenState'::`1'::dtor$0","symbol_ids":["`CDXGISwapChain::SetFullscreenState'::`1'::dtor$0"]}

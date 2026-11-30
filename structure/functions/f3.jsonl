@@ -1,9 +1,11 @@
 {"@id":"??0CAtlComModule@ATL@@QEAA@XZ","symbol_ids":["??0CAtlComModule@ATL@@QEAA@XZ"]}
-{"@id":"??1bad_alloc@std@@UEAA@XZ","symbol_ids":["??1bad_alloc@std@@UEAA@XZ"]}
+{"@id":"??1bad_alloc@std@@UEAA@XZ","symbol_ids":["??1bad_alloc@std@@UEAA@XZ","??1bad_array_new_length@std@@UEAA@XZ"]}
+{"@id":"?AddRef@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WNI@EAAKXZ","symbol_ids":["?AddRef@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WNI@EAAKXZ","?AddRef@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WNI@EAAKXZ"]}
 {"@id":"?EnsureSubscribedToFeatureConfigurationChangesImpl@EnabledStateManager@details@wil@@AEAAIXZ","symbol_ids":["?EnsureSubscribedToFeatureConfigurationChangesImpl@EnabledStateManager@details@wil@@AEAAIXZ","wil::details::EnabledStateManager::EnsureSubscribedToFeatureConfigurationChangesImpl"]}
-{"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_WindowAndDisplayMismatchShim@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_WindowAndDisplayMismatchShim@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
 {"@id":"?Init@OcclusionModuleData@@QEAAXXZ","symbol_ids":["?Init@OcclusionModuleData@@QEAAXXZ","OcclusionModuleData::Init"]}
 {"@id":"?Release@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@W7EAAKXZ","symbol_ids":["?Release@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@W7EAAKXZ"]}
 {"@id":"AslpFileLargeMapCreate","symbol_ids":["AslpFileLargeMapCreate"]}
 {"@id":"AslpFileQueryExportName$filt$0","symbol_ids":["AslpFileQueryExportName$filt$0"]}
 {"@id":"SdbpCloseLocalDatabaseEx","symbol_ids":["SdbpCloseLocalDatabaseEx"]}
+{"@id":"`CDXGISwapChain::SetSourceSize'::`2'::SAPIETWHelper::~SAPIETWHelper","symbol_ids":["`CDXGISwapChain::SetSourceSize'::`2'::SAPIETWHelper::~SAPIETWHelper"]}
+{"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGIIndirectSwapChain>::SetPrivateDataHelper'::`1'::catch$34","symbol_ids":["`CDXGIUseCountedObjectImpl<ILockOwner,IDXGIIndirectSwapChain>::SetPrivateDataHelper'::`1'::catch$34"]}

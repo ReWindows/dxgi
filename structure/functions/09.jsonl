@@ -1,3 +1,4 @@
+{"@id":"??$_Resize_reallocate@U_Value_init_tag@std@@@?$vector@PEAUHDRConvertCb@@V?$allocator@PEAUHDRConvertCb@@@std@@@std@@AEAAX_KAEBU_Value_init_tag@1@@Z","symbol_ids":["??$_Resize_reallocate@U_Value_init_tag@std@@@?$vector@PEAUHDRConvertCb@@V?$allocator@PEAUHDRConvertCb@@@std@@@std@@AEAAX_KAEBU_Value_init_tag@1@@Z"]}
 {"@id":"??0CDXGITelemetryHelper@@QEAA@XZ","symbol_ids":["??0CDXGITelemetryHelper@@QEAA@XZ"]}
 {"@id":"?Compare@UsageIndexProperty@details_abi@wil@@QEBAHPEAX_K@Z","symbol_ids":["?Compare@UsageIndexProperty@details_abi@wil@@QEBAHPEAX_K@Z"]}
 {"@id":"?CreateSurfaceInternal@CD3D12Device@@UEAAJPEAUIDXGISwapChainInternal@@PEAUIUseCounted2@@PEAXPEBUDXGI_SURFACE_DESC@@IIII2PEAPEAUIDXGIResource@@@Z","symbol_ids":["?CreateSurfaceInternal@CD3D12Device@@UEAAJPEAUIDXGISwapChainInternal@@PEAUIUseCounted2@@PEAXPEBUDXGI_SURFACE_DESC@@IIII2PEAPEAUIDXGIResource@@@Z"]}
@@ -6,21 +7,16 @@
 {"@id":"?GetFrameStatisticsDWM@CDXGIOutput@@UEAAJPEAUDXGI_FRAME_STATISTICS_DWM@@@Z","symbol_ids":["?GetFrameStatisticsDWM@CDXGIOutput@@UEAAJPEAUDXGI_FRAME_STATISTICS_DWM@@@Z"]}
 {"@id":"?GetSharedHandle@CD3D12Resource@@UEAAJPEAPEAX@Z","symbol_ids":["?GetSharedHandle@CD3D12Resource@@UEAAJPEAPEAX@Z"]}
 {"@id":"?LOTryEnter@CDXGIFactory@@UEAAHXZ","symbol_ids":["?LOTryEnter@CDXGIFactory@@UEAAHXZ"]}
-{"@id":"?QueryInterface@?$CComObject@VCDXGIAdapter@@@ATL@@WGI@EAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@?$CComObject@VCDXGIAdapter@@@ATL@@WGI@EAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?ScenarioEnterOrLeaveFullscreen@CDXGISwapChain@@QEAAJPEAVCDXGIOutput@@_N@Z","symbol_ids":["?ScenarioEnterOrLeaveFullscreen@CDXGISwapChain@@QEAAJPEAVCDXGIOutput@@_N@Z","CDXGISwapChain::ScenarioEnterOrLeaveFullscreen"]}
-{"@id":"?SetPrivateDataInterface@CDXGISwapChain@@WFI@EAAJAEBU_GUID@@PEBUIUnknown@@@Z","symbol_ids":["?SetPrivateDataInterface@CDXGISwapChain@@WFI@EAAJAEBU_GUID@@PEBUIUnknown@@@Z"]}
-{"@id":"?UpdateCount@UsageIndexProperty@details_abi@wil@@QEAAXI@Z","symbol_ids":["?UpdateCount@UsageIndexProperty@details_abi@wil@@QEAAXI@Z","wil::details_abi::UsageIndexProperty::UpdateCount"]}
-{"@id":"?_Tidy@?$vector@V?$CComPtr@UIDXGIResource@@@ATL@@V?$allocator@V?$CComPtr@UIDXGIResource@@@ATL@@@std@@@std@@IEAAXXZ","symbol_ids":["?_Tidy@?$vector@V?$CComPtr@UIDXGIResource@@@ATL@@V?$allocator@V?$CComPtr@UIDXGIResource@@@ATL@@@std@@@std@@IEAAXXZ"]}
-{"@id":"?name@_Generic_error_category@std@@UEBAPEBDXZ","symbol_ids":["?name@_Generic_error_category@std@@UEBAPEBDXZ"]}
+{"@id":"?UpdateCount@UsageIndexProperty@details_abi@wil@@QEAAXI@Z","symbol_ids":["?UpdateCount@UsageIndexProperty@details_abi@wil@@QEAAXI@Z"]}
 {"@id":"AslpFileStringTokenize","symbol_ids":["AslpFileStringTokenize"]}
 {"@id":"McTemplateU0qqqqx_EtwEventWriteTransfer","symbol_ids":["McTemplateU0qqqqx_EtwEventWriteTransfer"]}
 {"@id":"SdbInitDatabaseEx$filt$0","symbol_ids":["SdbInitDatabaseEx$filt$0"]}
 {"@id":"SdbpCheckPackageAttributes","symbol_ids":["SdbpCheckPackageAttributes"]}
 {"@id":"SdbpGetMappedStringFromTable","symbol_ids":["SdbpGetMappedStringFromTable"]}
 {"@id":"SdbpValidateAndApplyCompatFlags","symbol_ids":["SdbpValidateAndApplyCompatFlags"]}
-{"@id":"`ATL::CComObject<CDXGIAdapter>::CreateInstance'::`1'::dtor$2","symbol_ids":["`ATL::CComObject<CDXGIAdapter>::CreateInstance'::`1'::dtor$2"]}
 {"@id":"`CDXGIFactory::SampleAdaptersWorker'::`1'::dtor$1","symbol_ids":["`CDXGIFactory::SampleAdaptersWorker'::`1'::dtor$1"]}
 {"@id":"`CDXGIOutputDuplication::CDXGIOutputDuplication'::`1'::dtor$0","symbol_ids":["`CDXGIOutputDuplication::CDXGIOutputDuplication'::`1'::dtor$0"]}
 {"@id":"`CDXGIOutputDuplication::CDXGIOutputDuplication'::`1'::dtor$3","symbol_ids":["`CDXGIOutputDuplication::CDXGIOutputDuplication'::`1'::dtor$3"]}
-{"@id":"`CHDRConverter::Initialize'::`1'::catch$27","symbol_ids":["`CHDRConverter::Initialize'::`1'::catch$27"]}
-{"@id":"`std::vector<unsigned short,std::allocator<unsigned short> >::_Reallocate'::`1'::catch$0","symbol_ids":["`std::vector<unsigned short,std::allocator<unsigned short> >::_Reallocate'::`1'::catch$0"]}
+{"@id":"`CHDRConverterDx12::Initialize'::`1'::catch$20","symbol_ids":["`CHDRConverterDx12::Initialize'::`1'::catch$20"]}
+{"@id":"`RenderPassDx12::CRenderPassQuad::CreateRenderTargetDescriptor'::`1'::catch$0","symbol_ids":["`RenderPassDx12::CRenderPassQuad::CreateRenderTargetDescriptor'::`1'::catch$0"]}

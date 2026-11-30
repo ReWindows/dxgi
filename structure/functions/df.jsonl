@@ -3,12 +3,12 @@
 {"@id":"?AddRef@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@WBA@EAAKXZ","symbol_ids":["?AddRef@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@WBA@EAAKXZ"]}
 {"@id":"?GetDeviceFlipExSemaphoreHandle@CDXGISwapChain@@QEAAPEAXXZ","symbol_ids":["?GetDeviceFlipExSemaphoreHandle@CDXGISwapChain@@QEAAPEAXXZ","CDXGISwapChain::GetDeviceFlipExSemaphoreHandle"]}
 {"@id":"?GetSourceRect@CDXGISwapChain@@UEAAJPEAUtagRECT@@@Z","symbol_ids":["?GetSourceRect@CDXGISwapChain@@UEAAJPEAUtagRECT@@@Z"]}
-{"@id":"?InitializeDX12InterfaceSupport@CDXGISwapChain@@AEAAXXZ","symbol_ids":["?InitializeDX12InterfaceSupport@CDXGISwapChain@@AEAAXXZ"]}
+{"@id":"?Release@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WKI@EAAKXZ","symbol_ids":["?Release@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WKI@EAAKXZ"]}
 {"@id":"?SetMetaData@CDXGIIndirectSwapChain@@UEAAJIPEAXH@Z","symbol_ids":["?SetMetaData@CDXGIIndirectSwapChain@@UEAAJIPEAXH@Z"]}
 {"@id":"?wil_details_NtUpdateWnfStateData@@YAJPEBU__WIL__WNF_STATE_NAME@@PEBXKPEBU__WIL__WNF_TYPE_ID@@1KK@Z","symbol_ids":["?wil_details_NtUpdateWnfStateData@@YAJPEBU__WIL__WNF_STATE_NAME@@PEBXKPEBU__WIL__WNF_TYPE_ID@@1KK@Z"]}
-{"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,`CDXGISwapChain::CheckPresentDurationSupport'::`2'::SAPIETWHelper>::operator=","symbol_ids":["DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,`CDXGISwapChain::CheckPresentDurationSupport'::`2'::SAPIETWHelper>::operator=","DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,`CDXGISwapChain::GetMaximumFrameLatency'::`2'::SAPIETWHelper>::operator=","DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,`CDXGISwapChain::SetMaximumFrameLatency'::`2'::SAPIETWHelper>::operator="]}
+{"@id":"AslPathGetFileNamePart","symbol_ids":["AslPathGetFileNamePart"]}
 {"@id":"RtlStringCopyWorkerW","symbol_ids":["RtlStringCopyWorkerW"]}
 {"@id":"RtlUShortAdd","symbol_ids":["RtlUShortAdd"]}
-{"@id":"__DllMainCRTStartup$filt$7","symbol_ids":["__DllMainCRTStartup$filt$7"]}
 {"@id":"__imp_load_SelectObject","symbol_ids":["__imp_load_SelectObject"]}
 {"@id":"`CDXGIFactory::EnumOutputByLuid'::`1'::dtor$1","symbol_ids":["`CDXGIFactory::EnumOutputByLuid'::`1'::dtor$1"]}
+{"@id":"`std::vector<unsigned short,std::allocator<unsigned short> >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$11","symbol_ids":["`std::vector<unsigned short,std::allocator<unsigned short> >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$11"]}

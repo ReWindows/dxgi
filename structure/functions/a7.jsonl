@@ -1,18 +1,20 @@
 {"@id":"??0?$CComPtrBase@UID3D12CommandQueue@@@ATL@@IEAA@PEAUID3D12CommandQueue@@@Z","symbol_ids":["??0?$CComPtrBase@UID3D12CommandQueue@@@ATL@@IEAA@PEAUID3D12CommandQueue@@@Z"]}
 {"@id":"??1FeatureStateManager@details@wil@@QEAA@XZ","symbol_ids":["??1FeatureStateManager@details@wil@@QEAA@XZ","wil::details::FeatureStateManager::~FeatureStateManager"]}
 {"@id":"?AddRef@CHDRConverter@@UEAAKXZ","symbol_ids":["?AddRef@CHDRConverter@@UEAAKXZ"]}
-{"@id":"?CompatValueOrDefault@@YA_KPEBD_K_N@Z","symbol_ids":["?CompatValueOrDefault@@YA_KPEBD_K_N@Z"]}
 {"@id":"?CreateInstance@?$CComObject@VCDXGIFactory@@@ATL@@SAJPEAPEAV12@@Z","symbol_ids":["?CreateInstance@?$CComObject@VCDXGIFactory@@@ATL@@SAJPEAPEAV12@@Z","ATL::CComObject<CDXGIFactory>::CreateInstance"]}
+{"@id":"?EnsureRenderResourceForNode@CRenderPassQuad@RenderPassDx12@@AEAAJPEAUID3D12CommandQueue@@PEAPEAUID3D12GraphicsCommandList@@PEAPEAUID3D12DescriptorHeap@@2@Z","symbol_ids":["?EnsureRenderResourceForNode@CRenderPassQuad@RenderPassDx12@@AEAAJPEAUID3D12CommandQueue@@PEAPEAUID3D12GraphicsCommandList@@PEAPEAUID3D12DescriptorHeap@@2@Z"]}
 {"@id":"?FindClosestMatchingMode1@CDXGIOutput@@UEAAJPEBUDXGI_MODE_DESC1@@PEAU2@PEAUIUnknown@@@Z","symbol_ids":["?FindClosestMatchingMode1@CDXGIOutput@@UEAAJPEBUDXGI_MODE_DESC1@@PEAU2@PEAUIUnknown@@@Z"]}
 {"@id":"?GetSourceSize@CDXGISwapChain@@UEAAJPEAI0@Z","symbol_ids":["?GetSourceSize@CDXGISwapChain@@UEAAJPEAI0@Z"]}
 {"@id":"?InvertSwapEffect@@YA?AW4DXGI_SWAP_EFFECT@@W41@@Z","symbol_ids":["?InvertSwapEffect@@YA?AW4DXGI_SWAP_EFFECT@@W41@@Z","InvertSwapEffect"]}
 {"@id":"?RegisterPaperWhiteBrightnessCallback@CPaperWhiteBrightnessListener@@SAJV?$function@$$A6AXXZ@std@@AEAK@Z","symbol_ids":["?RegisterPaperWhiteBrightnessCallback@CPaperWhiteBrightnessListener@@SAJV?$function@$$A6AXXZ@std@@AEAK@Z"]}
+{"@id":"?ResizeBuffers@CDXGISwapChain@@WKI@EAAJIIIW4DXGI_FORMAT@@I@Z","symbol_ids":["?ResizeBuffers@CDXGISwapChain@@WKI@EAAJIIIW4DXGI_FORMAT@@I@Z"]}
 {"@id":"?RotateResourceIdentities@CD3D12Device@@UEAAJPEAUIDXGIResource@@PEBQEAU2@I@Z","symbol_ids":["?RotateResourceIdentities@CD3D12Device@@UEAAJPEAUIDXGIResource@@PEBQEAU2@I@Z"]}
+{"@id":"?_Make_iter@?$vector@_NV?$allocator@_N@std@@@std@@QEAA?AV?$_Vb_iterator@U?$_Wrap_alloc@V?$allocator@I@std@@@std@@@2@V?$_Vb_const_iterator@U?$_Wrap_alloc@V?$allocator@I@std@@@std@@@2@@Z","symbol_ids":["?_Make_iter@?$vector@_NV?$allocator@_N@std@@@std@@QEAA?AV?$_Vb_iterator@U?$_Wrap_alloc@V?$allocator@I@std@@@std@@@2@V?$_Vb_const_iterator@U?$_Wrap_alloc@V?$allocator@I@std@@@std@@@2@@Z"]}
 {"@id":"SdbpGetMatchingTextAttributes","symbol_ids":["SdbpGetMatchingTextAttributes"]}
 {"@id":"__imp_load_WriteUserSetting","symbol_ids":["__imp_load_WriteUserSetting"]}
 {"@id":"`CDXGIOutput::CheckOverlaySupport'::`1'::catch$9","symbol_ids":["`CDXGIOutput::CheckOverlaySupport'::`1'::catch$9"]}
-{"@id":"`CDXGISwapChain::PresentImplCore'::`1'::dtor$13","symbol_ids":["`CDXGISwapChain::PresentImplCore'::`1'::dtor$13"]}
 {"@id":"`CDXGISwapChain::PresentMultiplaneOverlayInternal'::`1'::dtor$0","symbol_ids":["`CDXGISwapChain::PresentMultiplaneOverlayInternal'::`1'::dtor$0"]}
 {"@id":"`CMTUseCountedObject<CDXGISwapChainDWMClass<CDXGISwapChainDWMLegacy> >::CMTUseCountedObject<CDXGISwapChainDWMClass<CDXGISwapChainDWMLegacy> >'::`1'::dtor$1","symbol_ids":["`CMTUseCountedObject<CDXGISwapChainDWMClass<CDXGISwapChainDWMLegacy> >::CMTUseCountedObject<CDXGISwapChainDWMClass<CDXGISwapChainDWMLegacy> >'::`1'::dtor$1"]}
 {"@id":"`GameConfigStore::GameConfigStore'::`1'::dtor$0","symbol_ids":["`GameConfigStore::GameConfigStore'::`1'::dtor$0"]}
+{"@id":"`std::vector<CDestructionNotifier::CallbackRecord,std::allocator<CDestructionNotifier::CallbackRecord> >::_Emplace_reallocate<CDestructionNotifier::CallbackRecord>'::`1'::catch$8","symbol_ids":["`std::vector<CDestructionNotifier::CallbackRecord,std::allocator<CDestructionNotifier::CallbackRecord> >::_Emplace_reallocate<CDestructionNotifier::CallbackRecord>'::`1'::catch$8"]}
 {"@id":"`unique_usecntptr_deleter<IDXGIResource>::operator()'::`1'::dtor$0","symbol_ids":["`unique_usecntptr_deleter<IDXGIResource>::operator()'::`1'::dtor$0"]}

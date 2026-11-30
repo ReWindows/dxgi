@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 69 member(s).
+// Reconstructed from dxgi.dll by Windissect. 68 member(s).
 class CD3D12Device {
 public:
     class SPerQueueTypeData;
@@ -133,9 +133,6 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?OpenSharedResource1@CD3D12Device@@UEAAJPEAXAEBU_GUID@@PEAPEAX@Z
     virtual long OpenSharedResource1(void *, _GUID const &, void * *);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?OpenSharedResource1Extended@CD3D12Device@@QEAAJPEAXIAEBU_GUID@@PEAPEAX@Z
-    long OpenSharedResource1Extended(void *, unsigned int, _GUID const &, void * *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?Present@CD3D12Device@@UEAAJPEBUDXGI_PRESENTSURFACE@@IPEAUIDXGIResource@@PEAXIIPEAI@Z
     virtual long Present(DXGI_PRESENTSURFACE const *, unsigned int, IDXGIResource *, void *, unsigned int, unsigned int, unsigned int *);

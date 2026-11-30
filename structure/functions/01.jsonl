@@ -13,5 +13,3 @@
 {"@id":"`CDXGISwapChain::InitializeSwapChainWindowState'::`1'::dtor$0","symbol_ids":["`CDXGISwapChain::InitializeSwapChainWindowState'::`1'::dtor$0"]}
 {"@id":"`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$4","symbol_ids":["`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$4"]}
 {"@id":"`CUseCountedObject<CD3D12Fence>::CreateInstance'::`1'::dtor$0","symbol_ids":["`CUseCountedObject<CD3D12Fence>::CreateInstance'::`1'::dtor$0"]}
-{"@id":"`std::_Med3<SAdapterDesc *>'::`1'::dtor$0","symbol_ids":["`std::_Med3<SAdapterDesc *>'::`1'::dtor$0"]}
-{"@id":"`std::vector<DISPLAYCONFIG_MODE_INFO,std::allocator<DISPLAYCONFIG_MODE_INFO> >::_Reallocate'::`1'::catch$0","symbol_ids":["`std::vector<DISPLAYCONFIG_MODE_INFO,std::allocator<DISPLAYCONFIG_MODE_INFO> >::_Reallocate'::`1'::catch$0"]}

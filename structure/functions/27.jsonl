@@ -1,7 +1,9 @@
 {"@id":"??1UniqueHMODULE@@QEAA@XZ","symbol_ids":["??1UniqueHMODULE@@QEAA@XZ"]}
 {"@id":"?EnumAdapterImpl@CDXGIFactory@@QEAAJIPEAPEAUIDXGIAdapter1@@_N@Z","symbol_ids":["?EnumAdapterImpl@CDXGIFactory@@QEAAJIPEAPEAUIDXGIAdapter1@@_N@Z","CDXGIFactory::EnumAdapterImpl"]}
 {"@id":"?HasAnyHdrOutput@CModule@@QEAA_NXZ","symbol_ids":["?HasAnyHdrOutput@CModule@@QEAA_NXZ"]}
+{"@id":"?Init@HardwareContentProtectionTeardownModuleData@@QEAAJXZ","symbol_ids":["?Init@HardwareContentProtectionTeardownModuleData@@QEAAJXZ"]}
 {"@id":"?RegisterDestructionCallback@CDestructionNotifier@@UEAAJP6AXPEAX@Z0PEAI@Z","symbol_ids":["?RegisterDestructionCallback@CDestructionNotifier@@UEAAJP6AXPEAX@Z0PEAI@Z"]}
 {"@id":"?ReleaseLock@CLockedFactoryChild@@UEAAXXZ","symbol_ids":["?ReleaseLock@CLockedFactoryChild@@UEAAXXZ"]}
 {"@id":"AslLogCallPrintf","symbol_ids":["AslLogCallPrintf"]}
 {"@id":"RtlFileMapMapView","symbol_ids":["RtlFileMapMapView"]}
+{"@id":"`CDXGIFactory::FinalRelease'::`1'::dtor$0","symbol_ids":["`CDXGIFactory::FinalRelease'::`1'::dtor$0"]}

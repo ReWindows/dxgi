@@ -1,9 +1,10 @@
-{"@id":"??1CPaperWhiteBrightnessListener@@AEAA@XZ","symbol_ids":["??1CPaperWhiteBrightnessListener@@AEAA@XZ"]}
+{"@id":"??1CPaperWhiteBrightnessListener@@AEAA@XZ","symbol_ids":["??1CPaperWhiteBrightnessListener@@AEAA@XZ","CPaperWhiteBrightnessListener::~CPaperWhiteBrightnessListener"]}
 {"@id":"??1GameConfigStore@@QEAA@XZ","symbol_ids":["??1GameConfigStore@@QEAA@XZ"]}
 {"@id":"?GetAdapterLuid@CDXGIOutput@@QEBA?AU_LUID@@XZ","symbol_ids":["?GetAdapterLuid@CDXGIOutput@@QEBA?AU_LUID@@XZ"]}
 {"@id":"?GetDDIHandle@CD3D12Resource@@UEAAJPEAPEAX@Z","symbol_ids":["?GetDDIHandle@CD3D12Resource@@UEAAJPEAPEAX@Z"]}
+{"@id":"?Initialize@CRenderPassQuad@RenderPassDx12@@QEAAJW4DXGI_FORMAT@@0PEAUID3D12Device4@@PEAUID3D12CommandQueue@@AEAV?$shared_ptr@VCGrfxPipelineState@RenderPassDx12@@@std@@AEAV?$shared_ptr@VCShaderResourceBuilderDx12@RenderPassDx12@@@7@@Z","symbol_ids":["?Initialize@CRenderPassQuad@RenderPassDx12@@QEAAJW4DXGI_FORMAT@@0PEAUID3D12Device4@@PEAUID3D12CommandQueue@@AEAV?$shared_ptr@VCGrfxPipelineState@RenderPassDx12@@@std@@AEAV?$shared_ptr@VCShaderResourceBuilderDx12@RenderPassDx12@@@7@@Z"]}
+{"@id":"?ReportUsageToServiceDirect@details@wil@@YAHPEAUwil_details_FeatureReportingCache@@IHHW4wil_details_ServiceReportingKind@@I_KE@Z","symbol_ids":["?ReportUsageToServiceDirect@details@wil@@YAHPEAUwil_details_FeatureReportingCache@@IHHW4wil_details_ServiceReportingKind@@I_KE@Z","wil::details::ReportUsageToServiceDirect"]}
 {"@id":"?UnregisterVideoMemoryBudgetChangeNotification@CDXGIAdapter@@UEAAXK@Z","symbol_ids":["?UnregisterVideoMemoryBudgetChangeNotification@CDXGIAdapter@@UEAAXK@Z"]}
-{"@id":"?_Reset@?$_Func_class@XU_Nil@std@@U12@U12@U12@U12@U12@U12@@std@@IEAAXAEBV12@@Z","symbol_ids":["?_Reset@?$_Func_class@XU_Nil@std@@U12@U12@U12@U12@U12@U12@@std@@IEAAXAEBV12@@Z"]}
 {"@id":"SdbpGetRegistryMatchingAttributes","symbol_ids":["SdbpGetRegistryMatchingAttributes"]}
 {"@id":"__imp_load_SetRestrictedErrorInfo","symbol_ids":["__imp_load_SetRestrictedErrorInfo"]}
 {"@id":"`CDXGIOutput::DuplicateOutputInternal'::`1'::catch$4","symbol_ids":["`CDXGIOutput::DuplicateOutputInternal'::`1'::catch$4"]}

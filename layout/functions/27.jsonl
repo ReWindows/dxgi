@@ -1,7 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":157144,"/size":40,"@id":"??1UniqueHMODULE@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":70096,"/size":898,"@id":"?EnumAdapterImpl@CDXGIFactory@@QEAAJIPEAPEAUIDXGIAdapter1@@_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":154520,"/size":64,"@id":"?HasAnyHdrOutput@CModule@@QEAA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":349392,"/size":192,"@id":"?RegisterDestructionCallback@CDestructionNotifier@@UEAAJP6AXPEAX@Z0PEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":149968,"/size":32,"@id":"?ReleaseLock@CLockedFactoryChild@@UEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":21472,"/size":48,"@id":"AslLogCallPrintf"}
-{"/cfg_edges":[],"/instructions":[],"/rva":20272,"/size":456,"@id":"RtlFileMapMapView"}
+{"/cfg_edges":[],"/instructions":[],"/rva":131616,"/size":48,"@id":"??1UniqueHMODULE@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":59952,"/size":977,"@id":"?EnumAdapterImpl@CDXGIFactory@@QEAAJIPEAPEAUIDXGIAdapter1@@_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":401388,"/size":64,"@id":"?HasAnyHdrOutput@CModule@@QEAA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":499036,"/size":156,"@id":"?Init@HardwareContentProtectionTeardownModuleData@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":333344,"/size":224,"@id":"?RegisterDestructionCallback@CDestructionNotifier@@UEAAJP6AXPEAX@Z0PEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":125712,"/size":32,"@id":"?ReleaseLock@CLockedFactoryChild@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":615900,"/size":60,"@id":"AslLogCallPrintf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":636836,"/size":492,"@id":"RtlFileMapMapView"}
+{"/cfg_edges":[],"/instructions":[],"/rva":193456,"/size":12,"@id":"`CDXGIFactory::FinalRelease'::`1'::dtor$0"}

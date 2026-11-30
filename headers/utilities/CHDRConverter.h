@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 15 member(s).
+// Reconstructed from dxgi.dll by Windissect. 16 member(s).
 class CHDRConverter {
 public:
     // Category: Refcount | Source: PDB Internal
@@ -16,6 +16,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?Convert@CHDRConverter@@UEAAJPEAUIUnknown@@PEAUID3D12CommandQueue@@PEAUIDXGIResource@@II2@Z
     virtual long Convert(IUnknown *, ID3D12CommandQueue *, IDXGIResource *, unsigned int, unsigned int, IDXGIResource *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?Flush@CHDRConverter@@UEAAJXZ
+    virtual long Flush();
     // Category: Method | Source: PDB Internal
     // Symbol: ?Initialize@CHDRConverter@@UEAAJPEAUIUnknown@@PEAUID3D12CommandQueue@@AEBW4DXGI_FORMAT@@2I@Z
     virtual long Initialize(IUnknown *, ID3D12CommandQueue *, int const &, int const &, unsigned int);
@@ -33,8 +36,8 @@ public:
     ~CHDRConverter();
 private:
     // Category: Method | Source: PDB Internal
-    // Symbol: ?Cleanup@CHDRConverter@@AEAAXXZ
-    void Cleanup();
+    // Symbol: ?Cleanup@CHDRConverter@@AEAAX_N@Z
+    void Cleanup(bool);
     // Category: Method | Source: PDB Internal
     // Symbol: ?DeterminePaperWhiteNits@CHDRConverter@@AEAAJAEAM@Z
     long DeterminePaperWhiteNits(float &);

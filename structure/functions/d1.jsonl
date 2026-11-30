@@ -8,5 +8,5 @@
 {"@id":"?WilApi_GetFeatureEnabledState@details@wil@@YA?AW4FEATURE_ENABLED_STATE@@IW4FEATURE_CHANGE_TIME@@PEAH@Z","symbol_ids":["?WilApi_GetFeatureEnabledState@details@wil@@YA?AW4FEATURE_ENABLED_STATE@@IW4FEATURE_CHANGE_TIME@@PEAH@Z","wil::details::WilApi_GetFeatureEnabledState"]}
 {"@id":"`CDXGIFactory::CreateOutputFromHandle'::`1'::dtor$1","symbol_ids":["`CDXGIFactory::CreateOutputFromHandle'::`1'::dtor$1"]}
 {"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$3","symbol_ids":["`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$3"]}
-{"@id":"`CHDRConverterDx12::Initialize'::`1'::dtor$1","symbol_ids":["`CHDRConverterDx12::Initialize'::`1'::dtor$1"]}
+{"@id":"`CLazyModule::CLazyModule'::`1'::dtor$22","symbol_ids":["`CLazyModule::CLazyModule'::`1'::dtor$22"]}
 {"@id":"`wil::details_abi::RawUsageIndex::RecordUsage'::`1'::dtor$0","symbol_ids":["`wil::details_abi::RawUsageIndex::RecordUsage'::`1'::dtor$0"]}

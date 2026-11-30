@@ -28,9 +28,6 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?InitWindowedSwapEffectUpgrade@CModule@@QEAAXXZ
     void InitWindowedSwapEffectUpgrade();
-    // Category: Accessor | Source: PDB Internal
-    // Symbol: ?IsCASOForceDisabled@CModule@@QEBA_NXZ
-    bool IsCASOForceDisabled() const;
     // Category: Method | Source: PDB Internal
     // Symbol: ?MaximizedWindowedModeFullscreenEnabled@CModule@@QEBA_NAEBUSAdapterDesc@@_N@Z
     bool MaximizedWindowedModeFullscreenEnabled(SAdapterDesc const &, bool) const;
@@ -50,8 +47,11 @@ public:
     // Symbol: ?SDKLoadLibraryW@CModule@@QEAAPEAUHINSTANCE__@@PEBG@Z
     HINSTANCE__* SDKLoadLibraryW(unsigned short const *);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?WindowedSwapEffectUpgradeEnabled@CModule@@QEBA_NXZ
-    bool WindowedSwapEffectUpgradeEnabled() const;
+    // Symbol: ?WindowedSwapEffectUpgradePerAppDisabled@CModule@@QEBA_NXZ
+    bool WindowedSwapEffectUpgradePerAppDisabled() const;
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?WindowedSwapEffectUpgradeWriteApplicableFlag@CModule@@QEAAXXZ
+    void WindowedSwapEffectUpgradeWriteApplicableFlag();
     // Category: Dtor | Source: PDB Internal
     // Symbol: ??1CModule@@UEAA@XZ
     virtual ~CModule();

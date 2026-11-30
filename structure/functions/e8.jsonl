@@ -1,9 +1,10 @@
 {"@id":"??$CopyDMF@$01@@YAXAEAVCDXGIModeDesc@@AEBV0@@Z","symbol_ids":["??$CopyDMF@$01@@YAXAEAVCDXGIModeDesc@@AEBV0@@Z"]}
+{"@id":"??$_Eqrange@U?$pair@U_LUID@@_K@std@@@?$_Tree@V?$_Tmap_traits@U?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@U?$less@U?$pair@U_LUID@@_K@std@@@2@V?$allocator@U?$pair@$$CBU?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@@std@@@2@$0A@@std@@@std@@IEBA?AU?$pair@PEAU?$_Tree_node@U?$pair@$$CBU?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@@std@@PEAX@std@@PEAU12@@1@AEBU?$pair@U_LUID@@_K@1@@Z","symbol_ids":["??$_Eqrange@U?$pair@U_LUID@@_K@std@@@?$_Tree@V?$_Tmap_traits@U?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@U?$less@U?$pair@U_LUID@@_K@std@@@2@V?$allocator@U?$pair@$$CBU?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@@std@@@2@$0A@@std@@@std@@IEBA?AU?$pair@PEAU?$_Tree_node@U?$pair@$$CBU?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@@std@@PEAX@std@@PEAU12@@1@AEBU?$pair@U_LUID@@_K@1@@Z"]}
+{"@id":"??4?$unique_refcntptr@UID3D11RenderTargetView@@$0A@@@QEAAPEAUID3D11RenderTargetView@@AEAV?$CComPtr@UID3D11RenderTargetView@@@ATL@@@Z","symbol_ids":["??4?$unique_refcntptr@UID3D11RenderTargetView@@$0A@@@QEAAPEAUID3D11RenderTargetView@@AEAV?$CComPtr@UID3D11RenderTargetView@@@ATL@@@Z"]}
 {"@id":"?BindToDwm@CDXGISwapChain@@IEAAJXZ","symbol_ids":["?BindToDwm@CDXGISwapChain@@IEAAJXZ","CDXGISwapChain::BindToDwm"]}
+{"@id":"?GetParent@CDXGISwapChain@@WLA@EAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?GetParent@CDXGISwapChain@@WLA@EAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?LoadUMD@CDXGIBaseAdapter@@UEAAJW4_KMTUMDVERSION@@PEAPEAUHINSTANCE__@@@Z","symbol_ids":["?LoadUMD@CDXGIBaseAdapter@@UEAAJW4_KMTUMDVERSION@@PEAPEAUHINSTANCE__@@@Z","CDXGIBaseAdapter::LoadUMD"]}
 {"@id":"?Present1@?QIDXGISwapChain4@@CDXGISwapChain@@UEAAJIIPEBUDXGI_PRESENT_PARAMETERS@@@Z","symbol_ids":["?Present1@?QIDXGISwapChain4@@CDXGISwapChain@@UEAAJIIPEBUDXGI_PRESENT_PARAMETERS@@@Z","CDXGISwapChain::[IDXGISwapChain4]::Present1"]}
 {"@id":"?UnMapDesktopSurface@CDXGIOutputDuplication@@UEAAJXZ","symbol_ids":["?UnMapDesktopSurface@CDXGIOutputDuplication@@UEAAJXZ"]}
 {"@id":"AslFileMappingDelete","symbol_ids":["AslFileMappingDelete"]}
 {"@id":"AslFileMappingEnsureMappedAs","symbol_ids":["AslFileMappingEnsureMappedAs"]}
-{"@id":"_IsNonwritableInCurrentImage$filt$0","symbol_ids":["_IsNonwritableInCurrentImage$filt$0"]}
-{"@id":"`std::_Unguarded_partition<SAdapterDesc *>'::`1'::dtor$4","symbol_ids":["`std::_Unguarded_partition<SAdapterDesc *>'::`1'::dtor$4"]}

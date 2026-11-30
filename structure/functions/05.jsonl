@@ -1,3 +1,4 @@
+{"@id":"??$emplace@AEBUSAdapterDesc@@@?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@QEAA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@USAdapterDesc@@@std@@@std@@@1@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@USAdapterDesc@@@std@@@std@@@1@AEBUSAdapterDesc@@@Z","symbol_ids":["??$emplace@AEBUSAdapterDesc@@@?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@QEAA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@USAdapterDesc@@@std@@@std@@@1@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@USAdapterDesc@@@std@@@std@@@1@AEBUSAdapterDesc@@@Z"]}
 {"@id":"??_ECModule@@UEAAPEAXI@Z","symbol_ids":["??_ECModule@@UEAAPEAXI@Z","??_GCModule@@UEAAPEAXI@Z"]}
 {"@id":"?AddRef@?$CUseCountedObject@VCD3D12Resource@@@@WBA@EAAKXZ","symbol_ids":["?AddRef@?$CUseCountedObject@VCD3D12Resource@@@@WBA@EAAKXZ"]}
 {"@id":"?CheckCompositionColorSpaceSupport@CD3D12Device@@UEAAXW4DXGI_FORMAT@@W4DXGI_COLOR_SPACE_TYPE@@01PEAH@Z","symbol_ids":["?CheckCompositionColorSpaceSupport@CD3D12Device@@UEAAXW4DXGI_FORMAT@@W4DXGI_COLOR_SPACE_TYPE@@01PEAH@Z"]}
@@ -8,9 +9,8 @@
 {"@id":"?ProcessShutdown@FeatureStateData@details_abi@wil@@QEAAXXZ","symbol_ids":["?ProcessShutdown@FeatureStateData@details_abi@wil@@QEAAXXZ"]}
 {"@id":"?Release@?$CUseCountedObject@VCD3D12Fence@@@@W7EAAKXZ","symbol_ids":["?Release@?$CUseCountedObject@VCD3D12Fence@@@@W7EAAKXZ"]}
 {"@id":"?UCDestroy@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@UEAAXXZ","symbol_ids":["?UCDestroy@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@UEAAXXZ"]}
-{"@id":"?UnsubscribeProcessWideUsageFlush@details@wil@@YAXPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z","symbol_ids":["?UnsubscribeProcessWideUsageFlush@details@wil@@YAXPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z"]}
-{"@id":"?_Insert_n@?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@IEAA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@USAdapterDesc@@@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@USAdapterDesc@@@std@@@std@@@2@_KAEBUSAdapterDesc@@@Z","symbol_ids":["?_Insert_n@?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@IEAA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@USAdapterDesc@@@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@USAdapterDesc@@@std@@@std@@@2@_KAEBUSAdapterDesc@@@Z"]}
 {"@id":"?make@float16@@SA?AV1@PEBM@Z","symbol_ids":["?make@float16@@SA?AV1@PEBM@Z"]}
 {"@id":"DllMain","symbol_ids":["DllMain"]}
-{"@id":"`AdapterEnumWnfCallback'::`1'::dtor$0","symbol_ids":["`AdapterEnumWnfCallback'::`1'::dtor$0","`CDXGIFactory::FinalRelease'::`1'::dtor$0"]}
+{"@id":"`AdapterEnumWnfCallback'::`1'::dtor$0","symbol_ids":["`AdapterEnumWnfCallback'::`1'::dtor$0"]}
 {"@id":"`CDXGIFactory::EnumAdapterByGpuPreference'::`1'::dtor$0","symbol_ids":["`CDXGIFactory::EnumAdapterByGpuPreference'::`1'::dtor$0"]}
+{"@id":"`CHDRConverterDx11::Initialize'::`1'::dtor$0","symbol_ids":["`CHDRConverterDx11::Initialize'::`1'::dtor$0"]}

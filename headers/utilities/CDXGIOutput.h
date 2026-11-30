@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 77 member(s).
+// Reconstructed from dxgi.dll by Windissect. 79 member(s).
 class CDXGIOutput {
 public:
     // Category: Ctor | Source: PDB Internal
@@ -20,8 +20,8 @@ public:
     // Symbol: ?CheckOverlaySupport@CDXGIOutput@@UEAAJW4DXGI_FORMAT@@PEAUIUnknown@@PEAI@Z
     virtual long CheckOverlaySupport(int, IUnknown *, unsigned int *);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?CheckPowerState@CDXGIOutput@@QEAAJXZ
-    long CheckPowerState();
+    // Symbol: ?CheckPowerState@CDXGIOutput@@QEAAJPEA_N@Z
+    long CheckPowerState(bool *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?DestroyAllDuplicateOutputKernelContexts@CDXGIOutput@@QEAAXXZ
     void DestroyAllDuplicateOutputKernelContexts();
@@ -74,14 +74,17 @@ public:
     // Symbol: ?ForgetThisPrimary@CDXGIOutput@@SAXPEAV1@PEAX@Z
     static void ForgetThisPrimary(CDXGIOutput *, void *);
     // Category: Accessor | Source: PDB Internal
+    // Symbol: ?GetAdapterHandle@CDXGIOutput@@QEBAIXZ
+    unsigned int GetAdapterHandle() const;
+    // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetAdapterLuid@CDXGIOutput@@QEBA?AU_LUID@@XZ
     _LUID GetAdapterLuid() const;
     // Category: Accessor | Source: PDB Internal
-    // Symbol: ?GetDesc@CDXGIOutput@@UEAAJPEAUDXGI_OUTPUT_DWM_DESC@@@Z
-    virtual long GetDesc(DXGI_OUTPUT_DWM_DESC *);
-    // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetDesc@CDXGIOutput@@UEAAJPEAUDXGI_OUTPUT_DESC@@@Z
     virtual long GetDesc(DXGI_OUTPUT_DESC *);
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?GetDesc@CDXGIOutput@@UEAAJPEAUDXGI_OUTPUT_DWM_DESC@@@Z
+    virtual long GetDesc(DXGI_OUTPUT_DWM_DESC *);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetDesc1@CDXGIOutput@@UEAAJPEAUDXGI_OUTPUT_DESC1@@@Z
     virtual long GetDesc1(DXGI_OUTPUT_DESC1*);
@@ -202,6 +205,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?TakeRef@CDXGIOutput@@QEAAXAEBUSOutputDesc@@PEAVCDXGIAdapter@@@Z
     void TakeRef(SOutputDesc const &, CDXGIAdapter *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?WaitForLinkConfigDone@CDXGIOutput@@QEAAJXZ
+    long WaitForLinkConfigDone();
     // Category: Method | Source: PDB Internal
     // Symbol: ?WaitForVBlank@CDXGIOutput@@UEAAJXZ
     virtual long WaitForVBlank();

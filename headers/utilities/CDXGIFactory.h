@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 87 member(s).
+// Reconstructed from dxgi.dll by Windissect. 85 member(s).
 class CDXGIFactory {
 public:
     // Category: Method | Source: PDB Internal
@@ -10,9 +10,6 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?ApplicationPresentationModeImpl@CDXGIFactory@@QEAAJPEAUHWND__@@PEAXPEAW4DXGI_APPLICATION_PRESENT_MODE@@AEBU_GUID@@PEAPEAX@Z
     long ApplicationPresentationModeImpl(HWND__*, void *, int *, _GUID const &, void * *);
-    // Category: Ctor | Source: PDB Internal
-    // Symbol: ??0CDXGIFactory@@QEAA@XZ
-    CDXGIFactory();
     // Category: Method | Source: PDB Internal
     // Symbol: ?CheckFeatureSupport@CDXGIFactory@@UEAAJW4DXGI_FEATURE@@PEAXI@Z
     virtual long CheckFeatureSupport(int, void *, unsigned int);
@@ -232,9 +229,6 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?ValidateSwapChainSource@CDXGIFactory@@QEAAJPEAUIUnknown@@PEAUSWAP_CHAIN_CREATION_SOURCE@@@Z
     long ValidateSwapChainSource(IUnknown *, SWAP_CHAIN_CREATION_SOURCE *);
-    // Category: Dtor | Source: PDB Internal
-    // Symbol: ??1CDXGIFactory@@QEAA@XZ
-    ~CDXGIFactory();
 protected:
     // Category: Method | Source: PDB Internal
     // Symbol: ?CreateSwapChainDWMImpl@CDXGIFactory@@IEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC_INTERNAL@@PEAPEAUIDXGISwapChainDWM@@@Z

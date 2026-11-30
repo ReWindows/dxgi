@@ -1,15 +1,15 @@
 {
   "dependencies": [
     "KERNELBASE.dll",
-    "msvcrt.dll",
+    "msvcp_win.dll",
     "ntdll.dll",
     "win32u.dll"
   ],
   "file": "dxgi.dll",
   "machine": "0x8664",
   "pdb_age": 1,
-  "pdb_guid": "9B10EFD6A39CCE7AEEB271C2741347F4",
+  "pdb_guid": "FA77DEB025ED4DD7B60C08E0121622FF",
   "pdb_name": "dxgi.pdb",
-  "sha256": "6b6a7f3884a0f0e08c3ec3a01884a6d46a53d3715b6955736d56a1132273fd76",
-  "timestamp": "2222158537"
+  "sha256": "b847ebed7f873d4a6d3d173a35cfafb86b87a509d51fa786cf396d9f4076e333",
+  "timestamp": "3300923607"
 }

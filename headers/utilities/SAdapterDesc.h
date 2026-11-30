@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 9 member(s).
+// Reconstructed from dxgi.dll by Windissect. 8 member(s).
 class SAdapterDesc {
 public:
     // Category: Method | Source: PDB Internal
