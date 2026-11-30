@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":426096,"/size":48,"@id":"??0ScopedD3D12InternalDeviceChildCreation@@QEAA@PEAUID3D12DebugDeviceInternal@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":330724,"/size":48,"@id":"??1?$_Tree@V?$_Tmap_traits@KV?$function@$$A6AXXZ@std@@U?$less@K@2@V?$allocator@U?$pair@$$CBKV?$function@$$A6AXXZ@std@@@std@@@2@$0A@@std@@@std@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":582080,"/size":32,"@id":"?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WMA@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":755940,"/size":76,"@id":"?Cleanup@WaitableFence@SREffectRenderPassDx12@@QEAAX_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":756580,"/size":76,"@id":"?Cleanup@WaitableFence@SREffectRenderPassDx12@@QEAAX_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":465304,"/size":296,"@id":"?CreateFromValueInternal@SemaphoreValue@details_abi@wil@@AEAAJPEBG_N_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":25352,"/size":200,"@id":"?FillModeDescFromRemoteDesktop@CDXGIOutput@@QEAAXPEAUDXGI_MODE_DESC1@@PEAW4DXGI_MODE_ROTATION@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":369408,"/size":40,"@id":"?GetDesc@CDXGIOutputDuplication@@UEAAXPEAUDXGI_OUTDUPL_DESC@@@Z"}
@@ -13,4 +13,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":430596,"/size":16,"@id":"?ReleaseModeChangeLock@CModule@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":608076,"/size":312,"@id":"?_Unchecked_erase@?$_Hash@V?$_Umap_traits@_KUapartment_variable_storage@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@V?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KUapartment_variable_storage@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@std@@@6@$0A@@std@@@std@@AEAAPEAU?$_List_node@U?$pair@$$CB_KUapartment_variable_storage@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@std@@PEAX@2@PEAU32@QEAU32@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":452616,"/size":18,"@id":"__imp_load_CombineRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":837976,"/size":156,"@id":"`winrt::to_hresult'::`1'::catch$17"}
+{"/cfg_edges":[],"/instructions":[],"/rva":838616,"/size":156,"@id":"`winrt::to_hresult'::`1'::catch$17"}

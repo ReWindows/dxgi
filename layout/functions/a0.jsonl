@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":610092,"/size":84,"@id":"??$?RV?$nvp@AEAE@tson@@@output_archive@tson@@QEAAAEAV01@$$QEAV?$nvp@AEAE@1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":493344,"/size":148,"@id":"??$WritePixel@$0FG@@@YAXPEAEPEBM@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":350732,"/size":72,"@id":"??1?$_Hash_vec@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@std@@@std@@@std@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":750652,"/size":120,"@id":"??1CGrfxPipelineState@SREffectRenderPassDx12@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":751292,"/size":120,"@id":"??1CGrfxPipelineState@SREffectRenderPassDx12@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":520936,"/size":60,"@id":"??1_Reallocation_guard@?$vector@Uapartment_context@winrt@@V?$allocator@Uapartment_context@winrt@@@std@@@std@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":614272,"/size":96,"@id":"?AddUseBuffer@CDXGISwapChain@@KAXPEAUIUnknown@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":497664,"/size":376,"@id":"?CopySrcToStagingSurface@@YAPEAVCSourceBits@@PEAUIDXGIDeviceInternal3@@PEAUIDXGIResource@@PEAUDXGI_SURFACE_DESC@@IPEBUSUBRESOURCE_BLT_MAP@@W4DXGI_MODE_ROTATION@@@Z"}
@@ -16,5 +16,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":566316,"/size":24,"@id":"?current@slim_source_location@impl@winrt@@SA?AU123@IQEBD0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":451692,"/size":139,"@id":"__imp_load_CreateDCW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":439552,"/size":12,"@id":"_o_tolower"}
-{"/cfg_edges":[],"/instructions":[],"/rva":824236,"/size":12,"@id":"`CDXGISwapChain::ScenarioResizeTarget'::`1'::dtor$5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":824876,"/size":12,"@id":"`CDXGISwapChain::ScenarioResizeTarget'::`1'::dtor$5"}
 {"/cfg_edges":[],"/instructions":[],"/rva":15744,"/size":105,"@id":"std::_Min_element_unchecked<CDXGIEnumeratedMode *,<lambda_a43ebdf1276c53d5e4adc4ac6ae99089> >"}

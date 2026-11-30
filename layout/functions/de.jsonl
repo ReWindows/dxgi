@@ -12,5 +12,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":422388,"/size":488,"@id":"SdbpSafeAllocAndConcatW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":454034,"/size":18,"@id":"__imp_load_GetDesktopWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":458427,"/size":18,"@id":"__imp_load_PropVariantClear"}
-{"/cfg_edges":[],"/instructions":[],"/rva":823210,"/size":30,"@id":"`CDXGISwapChain::InitDirectFlip'::`1'::catch$10"}
-{"/cfg_edges":[],"/instructions":[],"/rva":829630,"/size":12,"@id":"`CUseCountedObject<CD3D12Resource>::CUseCountedObject<CD3D12Resource>'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":823850,"/size":30,"@id":"`CDXGISwapChain::InitDirectFlip'::`1'::catch$10"}
+{"/cfg_edges":[],"/instructions":[],"/rva":830270,"/size":12,"@id":"`CUseCountedObject<CD3D12Resource>::CUseCountedObject<CD3D12Resource>'::`1'::dtor$1"}

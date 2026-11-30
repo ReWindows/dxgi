@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":196528,"/size":36,"@id":"??$BinaryCompatValue@$0BP@@@YA_NAEAY0BP@$$CBD_N1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":485524,"/size":148,"@id":"??$StretchScanline@$09$0FH@@@YAXPEAEII0II@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":720900,"/size":188,"@id":"??$_Copy_backward_unchecked@V?$_Vb_iterator@U?$_Wrap_alloc@V?$allocator@I@std@@@std@@@std@@V12@@std@@YA?AV?$_Vb_iterator@U?$_Wrap_alloc@V?$allocator@I@std@@@std@@@0@V10@00@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":721540,"/size":188,"@id":"??$_Copy_backward_unchecked@V?$_Vb_iterator@U?$_Wrap_alloc@V?$allocator@I@std@@@std@@@std@@V12@@std@@YA?AV?$_Vb_iterator@U?$_Wrap_alloc@V?$allocator@I@std@@@std@@@0@V10@00@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":378440,"/size":56,"@id":"??$_Destroy_range@V?$allocator@UPlaneFlipAwaySignal@CDXGISwapChain@@@std@@@std@@YAXPEAUPlaneFlipAwaySignal@CDXGISwapChain@@QEAU12@AEAV?$allocator@UPlaneFlipAwaySignal@CDXGISwapChain@@@0@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":669000,"/size":608,"@id":"??$_Partition_by_median_guess_unchecked@PEAU?$pair@PEBUSAdapterDesc@@I@std@@VAdapterPerfSorter@@@std@@YA?AU?$pair@PEAU?$pair@PEBUSAdapterDesc@@I@std@@PEAU12@@0@PEAU?$pair@PEBUSAdapterDesc@@I@0@0VAdapterPerfSorter@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":463240,"/size":40,"@id":"??0bad_array_new_length@std@@QEAA@AEBV01@@Z"}
@@ -9,7 +9,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":37360,"/size":1172,"@id":"?Present@CDXGISwapChain@@UEAAJII@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":600256,"/size":32,"@id":"?QueryInterface@?$CComObject@VCDXGIAdapter@@@ATL@@WFBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":675488,"/size":16,"@id":"?Release@?$CUseCountedObject@VCD3D12Resource@@@@W7EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":797532,"/size":104,"@id":"RtlWideCharArrayCopyStringWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":798172,"/size":104,"@id":"RtlWideCharArrayCopyStringWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":452598,"/size":18,"@id":"__imp_load_SetRectRgn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":439226,"/size":12,"@id":"__std_type_info_destroy_list"}
-{"/cfg_edges":[],"/instructions":[],"/rva":825003,"/size":12,"@id":"`CDXGIFactory::GetDeviceAdapter'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":825643,"/size":12,"@id":"`CDXGIFactory::GetDeviceAdapter'::`1'::dtor$2"}

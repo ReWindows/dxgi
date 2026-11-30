@@ -21,7 +21,7 @@
 {"/rva":377024,"/size":0,"/vaddr":6442827968,"@id":"?SetTransitionalPrimaryResource@CD3D12Device@@UEAAXPEAUIDXGIResource@@@Z"}
 {"/rva":563748,"/size":88,"/vaddr":6443014692,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_TestUxGate@@@details@wil@@QEAA_NW4ReportingKind@3@@Z"}
 {"/rva":1106952,"/size":0,"/vaddr":6443557896,"@id":"?g_processLocalData@details@wil@@3V?$ProcessLocalStorage@UProcessLocalData@details_abi@wil@@@details_abi@2@A"}
-{"/rva":809164,"/size":348,"/vaddr":6443260108,"@id":"AslpFileGetNtHeaderAttributes"}
+{"/rva":809804,"/size":348,"/vaddr":6443260748,"@id":"AslpFileGetNtHeaderAttributes"}
 {"/rva":1123984,"/size":0,"/vaddr":6443574928,"@id":"Feature_CompatPreallocatedVelocity55922056__private_reporting"}
 {"/rva":1123976,"/size":0,"/vaddr":6443574920,"@id":"Feature_CompatPreallocatedVelocity55922057__private_reporting"}
 {"/rva":933568,"/size":0,"/vaddr":6443384512,"@id":"Feature_EnsureVerBlockCanHoldFixedInfo_logged_traits"}
@@ -38,11 +38,11 @@
 {"/rva":878424,"/size":0,"/vaddr":6443329368,"@id":"__imp_WaitForSingleObjectEx"}
 {"/rva":879128,"/size":0,"/vaddr":6443330072,"@id":"__imp__o__aligned_malloc"}
 {"/rva":439088,"/size":32,"/vaddr":6442890032,"@id":"__scrt_is_ucrt_dll_in_use"}
-{"/procedure_size":19,"/rva":827588,"/size":19,"/vaddr":6443278532,"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$1"}
-{"/procedure_size":12,"/rva":825021,"/size":12,"/vaddr":6443275965,"@id":"`CDXGIFactory::CreateSwapChainForHwndImpl'::`1'::dtor$4"}
-{"/procedure_size":12,"/rva":821716,"/size":12,"/vaddr":6443272660,"@id":"`CDXGIFactory::CreateSwapChainImpl'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":825320,"/size":12,"/vaddr":6443276264,"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIOutputDuplication>::SetPrivateDataHelper'::`1'::dtor$3"}
-{"/procedure_size":12,"/rva":821734,"/size":12,"/vaddr":6443272678,"@id":"`CDXGISwapChain::CreateEffectsD3D12DeviceAndQueue'::`1'::dtor$0"}
-{"/procedure_size":19,"/rva":831026,"/size":19,"/vaddr":6443281970,"@id":"`CModule::CModule'::`1'::dtor$6"}
-{"/procedure_size":16,"/rva":838508,"/size":16,"/vaddr":6443289452,"@id":"`wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::apartment_variable_storage::apartment_variable_storage'::`1'::dtor$7"}
+{"/procedure_size":19,"/rva":828228,"/size":19,"/vaddr":6443279172,"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":825661,"/size":12,"/vaddr":6443276605,"@id":"`CDXGIFactory::CreateSwapChainForHwndImpl'::`1'::dtor$4"}
+{"/procedure_size":12,"/rva":822356,"/size":12,"/vaddr":6443273300,"@id":"`CDXGIFactory::CreateSwapChainImpl'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":825960,"/size":12,"/vaddr":6443276904,"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIOutputDuplication>::SetPrivateDataHelper'::`1'::dtor$3"}
+{"/procedure_size":12,"/rva":822374,"/size":12,"/vaddr":6443273318,"@id":"`CDXGISwapChain::CreateEffectsD3D12DeviceAndQueue'::`1'::dtor$0"}
+{"/procedure_size":19,"/rva":831666,"/size":19,"/vaddr":6443282610,"@id":"`CModule::CModule'::`1'::dtor$6"}
+{"/procedure_size":16,"/rva":839148,"/size":16,"/vaddr":6443290092,"@id":"`wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::apartment_variable_storage::apartment_variable_storage'::`1'::dtor$7"}
 {"/rva":878504,"/size":0,"/vaddr":6443329448,"@id":"api-ms-win-core-synch-l1-2-1_NULL_THUNK_DATA"}

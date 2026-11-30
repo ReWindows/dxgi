@@ -11,8 +11,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":343344,"/size":80,"@id":"?IsHDREnabled@CDXGISwapChain@@QEAA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":306764,"/size":196,"@id":"?IsProcessDWM@@YAHXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":207296,"/size":248,"@id":"?ReleaseHybridFSSurfaces@CDXGISwapChain@@AEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":782576,"/size":1636,"@id":"?WriteResourceToDisk@@YAJPEAUID3D12Resource@@IIPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":783216,"/size":1636,"@id":"?WriteResourceToDisk@@YAJPEAUID3D12Resource@@IIPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":319864,"/size":84,"@id":"?_Rrotate@?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBU_LUID@@_N@std@@@std@@@std@@QEAAXPEAU?$_Tree_node@U?$pair@$$CBU_LUID@@_N@std@@PEAX@2@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":430132,"/size":32,"@id":"?_Xlength@?$vector@EV?$allocator@E@std@@@std@@CAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":831934,"/size":12,"@id":"`CLazyModule::ETWRundown'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":832574,"/size":12,"@id":"`CLazyModule::ETWRundown'::`1'::dtor$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":442656,"/size":632,"@id":"detour_alloc_trampoline"}

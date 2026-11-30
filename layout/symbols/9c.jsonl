@@ -19,7 +19,7 @@
 {"/rva":902160,"/size":0,"/vaddr":6443353104,"@id":"??_C@_0FA@MKFAIKNI@onecoreuap?2windows?2directx?2dxg?2@"}
 {"/rva":920496,"/size":0,"/vaddr":6443371440,"@id":"??_C@_0O@CFCCAJBO@Shell_TrayWnd@"}
 {"/rva":926416,"/size":0,"/vaddr":6443377360,"@id":"??_C@_0P@KJCDHMJB@R8G8B8A8_UNORM@"}
-{"/rva":758588,"/size":340,"/vaddr":6443209532,"@id":"?EnsureRenderResourceForNode@CShaderRenderPass@SREffectRenderPassDx12@@AEAAJPEAUID3D12CommandQueue@@PEAPEAUID3D12GraphicsCommandList@@PEAPEAUID3D12DescriptorHeap@@2@Z"}
+{"/rva":759228,"/size":340,"/vaddr":6443210172,"@id":"?EnsureRenderResourceForNode@CShaderRenderPass@SREffectRenderPassDx12@@AEAAJPEAUID3D12CommandQueue@@PEAPEAUID3D12GraphicsCommandList@@PEAPEAUID3D12DescriptorHeap@@2@Z"}
 {"/rva":529296,"/size":92,"/vaddr":6442980240,"@id":"?EnsureStackSnapshot@?$DelegateTraits@$0?0@WRL@Microsoft@@SAXJ@Z"}
 {"/rva":34904,"/size":856,"/vaddr":6442485848,"@id":"?GetActivePathAndMode@CDXGIOutput@@QEAAJAEAUDISPLAYCONFIG_PATH_INFO@@AEAUDISPLAYCONFIG_MODE_INFO@@@Z"}
 {"/rva":401364,"/size":164,"/vaddr":6442852308,"@id":"?InitDedicatedMemoryForUMA@CModule@@QEAAXXZ"}
@@ -29,8 +29,8 @@
 {"/rva":194752,"/size":144,"/vaddr":6442645696,"@id":"?VideoMemoryBudgetCallback@@YAJU_WNF_STATE_NAME@@KPEAU_WNF_TYPE_ID@@PEAXPEBXK@Z"}
 {"/rva":1114896,"/size":0,"/vaddr":6443565840,"@id":"?_AtlWinModule@ATL@@3VCAtlWinModule@1@A"}
 {"/rva":636260,"/size":60,"/vaddr":6443087204,"@id":"?close_reset@?$close_invoke_helper@$00P6AHPEAX@Z$1?CloseHandle@@YAH0@ZPEAX@details@wil@@SAXPEAX@Z"}
-{"/rva":1079360,"/size":0,"/vaddr":6443530304,"@id":"Feature_CompatPreallocatedVelocity55922078__private_descriptor"}
-{"/rva":1079048,"/size":0,"/vaddr":6443529992,"@id":"Feature_SingleAdapterHybridMode__descriptor"}
+{"/rva":1079376,"/size":0,"/vaddr":6443530320,"@id":"Feature_CompatPreallocatedVelocity55922078__private_descriptor"}
+{"/rva":1079064,"/size":0,"/vaddr":6443530008,"@id":"Feature_SingleAdapterHybridMode__descriptor"}
 {"/rva":1112472,"/size":0,"/vaddr":6443563416,"@id":"Feature_Standalone_26_07_NonSec__private_lastUsedTickCount"}
 {"/rva":694748,"/size":180,"/vaddr":6443145692,"@id":"SdbpCheckRuntimePlatformImpl"}
 {"/rva":889672,"/size":0,"/vaddr":6443340616,"@id":"_GUID_aec22fb8_76f3_4639_9be0_28eb43a67a2e"}
@@ -40,9 +40,9 @@
 {"/rva":1168656,"/size":0,"/vaddr":6443619600,"@id":"__imp_SetWindowsHookExW"}
 {"/rva":435784,"/size":44,"/vaddr":6442886728,"@id":"__scrt_release_startup_lock"}
 {"/rva":452453,"/size":0,"/vaddr":6442903397,"@id":"__tailMerge_ext_ms_win_rtcore_gdi_rgn_l1_1_0_dll"}
-{"/procedure_size":30,"/rva":835015,"/size":30,"/vaddr":6443285959,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIAdapter5>::SetPrivateDataHelper'::`1'::dtor$0"}
-{"/procedure_size":30,"/rva":832552,"/size":30,"/vaddr":6443283496,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIOutput6>::SetPrivateDataHelper'::`1'::catch$6"}
-{"/procedure_size":12,"/rva":825474,"/size":12,"/vaddr":6443276418,"@id":"`CMTUseCountedObject<CDXGISwapChainApplicationClass>::CMTUseCountedObject<CDXGISwapChainApplicationClass>'::`1'::dtor$1"}
-{"/procedure_size":44,"/rva":835868,"/size":44,"/vaddr":6443286812,"@id":"`winrt::impl::produce<std::experimental::coroutine_traits<winrt::Windows::Foundation::IAsyncAction,wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *>::promise_type,winrt::Windows::Foundation::IAsyncAction>::put_Completed'::`1'::catch$0"}
-{"/rva":1089272,"/size":0,"/vaddr":6443540216,"@id":"ext-ms-win-ntuser-gui-l1-1-0_NULL_THUNK_DATA_DLB"}
-{"/rva":1089304,"/size":0,"/vaddr":6443540248,"@id":"ext-ms-win-rtcore-ntuser-dpi-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/procedure_size":30,"/rva":835655,"/size":30,"/vaddr":6443286599,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIAdapter5>::SetPrivateDataHelper'::`1'::dtor$0"}
+{"/procedure_size":30,"/rva":833192,"/size":30,"/vaddr":6443284136,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIOutput6>::SetPrivateDataHelper'::`1'::catch$6"}
+{"/procedure_size":12,"/rva":826114,"/size":12,"/vaddr":6443277058,"@id":"`CMTUseCountedObject<CDXGISwapChainApplicationClass>::CMTUseCountedObject<CDXGISwapChainApplicationClass>'::`1'::dtor$1"}
+{"/procedure_size":44,"/rva":836508,"/size":44,"/vaddr":6443287452,"@id":"`winrt::impl::produce<std::experimental::coroutine_traits<winrt::Windows::Foundation::IAsyncAction,wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *>::promise_type,winrt::Windows::Foundation::IAsyncAction>::put_Completed'::`1'::catch$0"}
+{"/rva":1089344,"/size":0,"/vaddr":6443540288,"@id":"ext-ms-win-ntuser-gui-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":1089376,"/size":0,"/vaddr":6443540320,"@id":"ext-ms-win-rtcore-ntuser-dpi-l1-1-0_NULL_THUNK_DATA_DLB"}

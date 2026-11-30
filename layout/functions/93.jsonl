@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":461424,"/size":268,"@id":"??$ReportFailure_CaughtExceptionCommon@$00@details@wil@@YA?AUResultStatus@01@PEAXIPEBD110PEAG_KW4SupportedExceptions@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":712744,"/size":104,"@id":"??$ReportFailure_HrMsg@$01@details@wil@@YAXPEAXIPEBD110J1PEAD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":713384,"/size":104,"@id":"??$ReportFailure_HrMsg@$01@details@wil@@YAXPEAXIPEBD110J1PEAD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":493668,"/size":372,"@id":"??$_Pop_heap_hole_by_index@PEAUCDXGIEnumeratedMode@@U1@U?$less@VCDXGIModeDesc@@@std@@@std@@YAXPEAUCDXGIEnumeratedMode@@_J1$$QEAU1@U?$less@VCDXGIModeDesc@@@0@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":749084,"/size":300,"@id":"??$_Resize_reallocate@U_Value_init_tag@std@@@?$vector@USRVariantInfo@SREffectRenderPassDx12@@V?$allocator@USRVariantInfo@SREffectRenderPassDx12@@@std@@@std@@AEAAX_KAEBU_Value_init_tag@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":713032,"/size":488,"@id":"??$make_wnf_subscription_state@UAUTOHDR_STRENGTH_WNF@@@details@wil@@YAJAEBU_WNF_STATE_NAME@@$$QEAV?$function@$$A6AXAEBUAUTOHDR_STRENGTH_WNF@@@Z@wistd@@KPEAPEAU?$wnf_subscription_state@UAUTOHDR_STRENGTH_WNF@@@01@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":740724,"/size":488,"@id":"??$make_wnf_subscription_state@UDXGI_EFFECT_CONFIG@@@details@wil@@YAJAEBU_WNF_STATE_NAME@@$$QEAV?$function@$$A6AXAEBUDXGI_EFFECT_CONFIG@@@Z@wistd@@KPEAPEAU?$wnf_subscription_state@UDXGI_EFFECT_CONFIG@@@01@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":749724,"/size":300,"@id":"??$_Resize_reallocate@U_Value_init_tag@std@@@?$vector@USRVariantInfo@SREffectRenderPassDx12@@V?$allocator@USRVariantInfo@SREffectRenderPassDx12@@@std@@@std@@AEAAX_KAEBU_Value_init_tag@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":713672,"/size":488,"@id":"??$make_wnf_subscription_state@UAUTOHDR_STRENGTH_WNF@@@details@wil@@YAJAEBU_WNF_STATE_NAME@@$$QEAV?$function@$$A6AXAEBUAUTOHDR_STRENGTH_WNF@@@Z@wistd@@KPEAPEAU?$wnf_subscription_state@UAUTOHDR_STRENGTH_WNF@@@01@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":741364,"/size":488,"@id":"??$make_wnf_subscription_state@UDXGI_EFFECT_CONFIG@@@details@wil@@YAJAEBU_WNF_STATE_NAME@@$$QEAV?$function@$$A6AXAEBUDXGI_EFFECT_CONFIG@@@Z@wistd@@KPEAPEAU?$wnf_subscription_state@UDXGI_EFFECT_CONFIG@@@01@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":678056,"/size":48,"@id":"??1?$_Tree_temp_node@V?$allocator@U?$_Tree_node@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V?$vector@KV?$allocator@K@std@@@2@@std@@PEAX@std@@@std@@@std@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":300832,"/size":136,"@id":"?Cleanup@CRegistryWatcher@@AEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":203896,"/size":52,"@id":"?Close@SafeHANDLE@@QEAAXXZ"}
@@ -17,5 +17,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":277244,"/size":120,"@id":"RtlStringCchCatW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":457492,"/size":18,"@id":"__imp_load_RoGetActivationFactory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":128576,"/size":176,"@id":"_tlgWriteTransfer_EtwEventWriteTransfer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":821888,"/size":19,"@id":"`CDXGIOutputDuplication::CDXGIOutputDuplication'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":838156,"/size":49,"@id":"`winrt::impl::promise_base<std::experimental::coroutine_traits<winrt::Windows::Foundation::IAsyncAction,wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *>::promise_type,winrt::Windows::Foundation::IAsyncAction,void>::unhandled_exception'::`1'::catch$5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":822528,"/size":19,"@id":"`CDXGIOutputDuplication::CDXGIOutputDuplication'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":838796,"/size":49,"@id":"`winrt::impl::promise_base<std::experimental::coroutine_traits<winrt::Windows::Foundation::IAsyncAction,wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *>::promise_type,winrt::Windows::Foundation::IAsyncAction,void>::unhandled_exception'::`1'::catch$5"}

@@ -17,10 +17,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":460523,"/size":18,"@id":"__imp_load_SHGetKnownFolderPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":439346,"/size":12,"@id":"_crt_atexit"}
 {"/cfg_edges":[],"/instructions":[],"/rva":439540,"/size":12,"@id":"_o_terminate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":823381,"/size":12,"@id":"`CD3D12Device::InitCommandList'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":825553,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":836739,"/size":12,"@id":"`CLazyModule::DCompositionInfo::SetSwapChain'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":836288,"/size":12,"@id":"`GetAppCompatString'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":841417,"/size":12,"@id":"`SREffectRenderPassDx12::CShaderResourceBuilder::MakeSysMemHeapAndResource'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":834523,"/size":95,"@id":"`wil::details::ResultFromCaughtException_CppWinRt'::`1'::catch$6"}
-{"/cfg_edges":[],"/instructions":[],"/rva":836529,"/size":12,"@id":"`winrt::impl::delegate<winrt::Windows::Foundation::AsyncActionCompletedHandler,<lambda_dc4921c5914f1dac0ac69065375e73ef> >::Invoke'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":824021,"/size":12,"@id":"`CD3D12Device::InitCommandList'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":826193,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":837379,"/size":12,"@id":"`CLazyModule::DCompositionInfo::SetSwapChain'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":836928,"/size":12,"@id":"`GetAppCompatString'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":842057,"/size":12,"@id":"`SREffectRenderPassDx12::CShaderResourceBuilder::MakeSysMemHeapAndResource'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":835163,"/size":95,"@id":"`wil::details::ResultFromCaughtException_CppWinRt'::`1'::catch$6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":837169,"/size":12,"@id":"`winrt::impl::delegate<winrt::Windows::Foundation::AsyncActionCompletedHandler,<lambda_dc4921c5914f1dac0ac69065375e73ef> >::Invoke'::`1'::dtor$0"}

@@ -5,7 +5,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":169484,"/size":12,"@id":"??1?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":305480,"/size":104,"@id":"??1CETWEvent_CreateDXGIFactory1@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":537908,"/size":204,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_AutoSR_LimitDllLoad@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":768412,"/size":1072,"@id":"?GetExtOutputData@CSREffectDx12@@AEAAJAEBUDXGI_EFFECT_DATA_UPSCALER_IN@@AEAUDXGI_EFFECT_DATA_UPSCALER_OUT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":769052,"/size":1072,"@id":"?GetExtOutputData@CSREffectDx12@@AEAAJAEBUDXGI_EFFECT_DATA_UPSCALER_IN@@AEAUDXGI_EFFECT_DATA_UPSCALER_OUT@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":33052,"/size":56,"@id":"?GetOutputWindowForBind@CDXGISwapChain@@QEBAPEAUHWND__@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":599376,"/size":288,"@id":"?OpenIndirectSwapChainFromHandle12@CDXGIFactory@@UEAAJPEAUID3D12Device@@PEAX1W4DXGI_INTERNAL_INDIRECT_SWAP_CHAIN_FLAG@@KPEAPEAUIDXGIIndirectSwapChain@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":602944,"/size":140,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_EnableIddCx111@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
@@ -14,6 +14,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":460809,"/size":12,"@id":"CoGetObjectContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":275004,"/size":116,"@id":"SdbFindFirstTag"}
 {"/cfg_edges":[],"/instructions":[],"/rva":687448,"/size":776,"@id":"SdbpCheckApplicationTypeAttributes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":822192,"/size":48,"@id":"`CDXGISwapChain::PresentImplCore'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":829243,"/size":12,"@id":"`CDXGISwapChain::SetFullscreenState'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":830926,"/size":19,"@id":"`CModule::CModule'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":822832,"/size":48,"@id":"`CDXGISwapChain::PresentImplCore'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":829883,"/size":12,"@id":"`CDXGISwapChain::SetFullscreenState'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":831566,"/size":19,"@id":"`CModule::CModule'::`1'::dtor$2"}

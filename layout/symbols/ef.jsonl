@@ -1,4 +1,4 @@
-{"/rva":722916,"/size":84,"/vaddr":6443173860,"@id":"??$_Uninitialized_fill_n@V?$allocator@I@std@@@std@@YAPEAIPEAI_KAEBIAEAV?$allocator@I@0@@Z"}
+{"/rva":723556,"/size":84,"/vaddr":6443174500,"@id":"??$_Uninitialized_fill_n@V?$allocator@I@std@@@std@@YAPEAIPEAI_KAEBIAEAV?$allocator@I@0@@Z"}
 {"/rva":381092,"/size":0,"/vaddr":6442832036,"@id":"??1<lambda_dc4921c5914f1dac0ac69065375e73ef>@@QEAA@XZ"}
 {"/rva":310448,"/size":0,"/vaddr":6442761392,"@id":"??1?$CComPtr@UIDXGIDevice2@@@ATL@@QEAA@XZ"}
 {"/rva":310448,"/size":0,"/vaddr":6442761392,"@id":"??1?$CComPtr@UIDXGIResource@@@ATL@@QEAA@XZ"}
@@ -13,7 +13,7 @@
 {"/rva":1004784,"/size":0,"/vaddr":6443455728,"@id":"??_C@_0CH@FAEAGNAP@AslpFileQueryVersionString?5fail@"}
 {"/rva":889344,"/size":0,"/vaddr":6443340288,"@id":"??_C@_0CL@PMMBPIOK@D3DKMTQueryVidPnExclusiveOwners@"}
 {"/rva":932432,"/size":0,"/vaddr":6443383376,"@id":"??_C@_0DL@CHKJMHHK@SdbpResolveInitSdbPath?5failed?5t@"}
-{"/rva":754304,"/size":704,"/vaddr":6443205248,"@id":"?CheckSupport@CSREffectDx12@@SAJW4DXGI_EFFECT_TYPE@@QEAX_KPEAX2@Z"}
+{"/rva":754944,"/size":704,"/vaddr":6443205888,"@id":"?CheckSupport@CSREffectDx12@@SAJW4DXGI_EFFECT_TYPE@@QEAX_KPEAX2@Z"}
 {"/rva":645104,"/size":32,"/vaddr":6443096048,"@id":"?GetParent@CDXGISwapChainDWMLegacy@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":377124,"/size":216,"/vaddr":6442828068,"@id":"?InitThread@?$ThreadAffinitizedWorkerThread@W4MUTEX_COMMANDS@@@@IEAAJXZ"}
 {"/rva":597424,"/size":32,"/vaddr":6443048368,"@id":"?LOLeave@CDXGIFactory@@UEAAXXZ"}
@@ -24,15 +24,15 @@
 {"/rva":904048,"/size":0,"/vaddr":6443354992,"@id":"EventResizeBuffersStart"}
 {"/rva":1125552,"/size":0,"/vaddr":6443576496,"@id":"Feature_UxAccOptimization__private_featureState"}
 {"/rva":910504,"/size":0,"/vaddr":6443361448,"@id":"IDXGIOutput_GetGammaControlCapabilities_Start"}
-{"/rva":709088,"/size":164,"/vaddr":6443160032,"@id":"SdbpGetProcessHostGuestArchitectures"}
+{"/rva":709728,"/size":164,"/vaddr":6443160672,"@id":"SdbpGetProcessHostGuestArchitectures"}
 {"/rva":890392,"/size":0,"/vaddr":6443341336,"@id":"_GUID_50c7f8e9_a63f_4035_9801_b96e733347de"}
 {"/rva":904568,"/size":0,"/vaddr":6443355512,"@id":"_GUID_7778752f_5de8_4589_9b5f_cabad2b25b95"}
-{"/rva":1078328,"/size":0,"/vaddr":6443529272,"@id":"_TI3?AVbad_any_cast@std@@"}
-{"/rva":1091828,"/size":0,"/vaddr":6443542772,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-libraryloader-l1-2-1"}
-{"/rva":1091388,"/size":0,"/vaddr":6443542332,"@id":"__IMPORT_DESCRIPTOR_msvcp_win"}
+{"/rva":1078344,"/size":0,"/vaddr":6443529288,"@id":"_TI3?AVbad_any_cast@std@@"}
+{"/rva":1091892,"/size":0,"/vaddr":6443542836,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-libraryloader-l1-2-1"}
+{"/rva":1091452,"/size":0,"/vaddr":6443542396,"@id":"__IMPORT_DESCRIPTOR_msvcp_win"}
 {"/rva":880088,"/size":0,"/vaddr":6443331032,"@id":"__guard_xfg_dispatch_icall_fptr"}
 {"/rva":1007756,"/size":0,"/vaddr":6443458700,"@id":"__real@427c0000"}
-{"/procedure_size":12,"/rva":831119,"/size":12,"/vaddr":6443282063,"@id":"`CModule::CModule'::`1'::dtor$10"}
-{"/procedure_size":30,"/rva":841345,"/size":30,"/vaddr":6443292289,"@id":"`CSREffectDx12::InitializeCommon'::`1'::catch$12"}
-{"/procedure_size":71,"/rva":834446,"/size":71,"/vaddr":6443285390,"@id":"`wil::details::ResultFromCaughtException_CppWinRt'::`1'::catch$5"}
-{"/procedure_size":44,"/rva":835868,"/size":44,"/vaddr":6443286812,"@id":"`winrt::impl::produce<std::experimental::coroutine_traits<winrt::Windows::Foundation::IAsyncAction,wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *>::promise_type,winrt::Windows::Foundation::IAsyncInfo>::Cancel'::`1'::catch$0"}
+{"/procedure_size":12,"/rva":831759,"/size":12,"/vaddr":6443282703,"@id":"`CModule::CModule'::`1'::dtor$10"}
+{"/procedure_size":30,"/rva":841985,"/size":30,"/vaddr":6443292929,"@id":"`CSREffectDx12::InitializeCommon'::`1'::catch$12"}
+{"/procedure_size":71,"/rva":835086,"/size":71,"/vaddr":6443286030,"@id":"`wil::details::ResultFromCaughtException_CppWinRt'::`1'::catch$5"}
+{"/procedure_size":44,"/rva":836508,"/size":44,"/vaddr":6443287452,"@id":"`winrt::impl::produce<std::experimental::coroutine_traits<winrt::Windows::Foundation::IAsyncAction,wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *>::promise_type,winrt::Windows::Foundation::IAsyncInfo>::Cancel'::`1'::catch$0"}

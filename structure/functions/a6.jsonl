@@ -7,5 +7,6 @@
 {"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_WebColorSpaces@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_WebColorSpaces@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"?message@hresult_error@winrt@@QEBA?AUhstring@2@XZ","symbol_ids":["?message@hresult_error@winrt@@QEBA?AUhstring@2@XZ"]}
 {"@id":"RoOriginateLanguageException","symbol_ids":["RoOriginateLanguageException","WINRT_IMPL_RoOriginateLanguageException"]}
+{"@id":"SdbpValidateSdbSizeWithRootTags","symbol_ids":["SdbpValidateSdbSizeWithRootTags"]}
 {"@id":"__local_stdio_printf_options","symbol_ids":["__local_stdio_printf_options"]}
 {"@id":"`wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::ensure_current_apartment_variables'::`1'::dtor$2","symbol_ids":["`wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::ensure_current_apartment_variables'::`1'::dtor$2"]}

@@ -25,15 +25,15 @@
 {"/rva":1123912,"/size":0,"/vaddr":6443574856,"@id":"Feature_CompatPreallocatedVelocity55922067__private_reporting"}
 {"/rva":1123896,"/size":0,"/vaddr":6443574840,"@id":"Feature_CompatPreallocatedVelocity55922069__private_reporting"}
 {"/rva":933680,"/size":0,"/vaddr":6443384624,"@id":"Feature_Standalone_26_09_NonSec_logged_traits"}
-{"/rva":1081992,"/size":0,"/vaddr":6443532936,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_rtcore_gdi_devcaps_l1_1_0_dll"}
-{"/rva":1091408,"/size":0,"/vaddr":6443542352,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-crt-runtime-l1-1-0"}
+{"/rva":1082064,"/size":0,"/vaddr":6443533008,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_rtcore_gdi_devcaps_l1_1_0_dll"}
+{"/rva":1091472,"/size":0,"/vaddr":6443542416,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-crt-runtime-l1-1-0"}
 {"/rva":1168448,"/size":0,"/vaddr":6443619392,"@id":"__imp_AttachThreadInput"}
 {"/rva":877576,"/size":0,"/vaddr":6443328520,"@id":"__imp_HeapReAlloc"}
 {"/rva":879840,"/size":0,"/vaddr":6443330784,"@id":"__imp_RtlInitUnicodeString"}
 {"/rva":880000,"/size":0,"/vaddr":6443330944,"@id":"__imp_RtlxAnsiStringToUnicodeSize"}
 {"/procedure_size":40,"/rva":436368,"/size":40,"/vaddr":6442887312,"@id":"__scrt_uninitialize_thread_safe_statics"}
 {"/rva":439226,"/size":12,"/vaddr":6442890170,"@id":"_o___std_type_info_destroy_list"}
-{"/procedure_size":12,"/rva":823691,"/size":12,"/vaddr":6443274635,"@id":"`CDXGIAdapter::RegisterHardwareContentProtectionTeardownStatusEvent'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":821312,"/size":12,"/vaddr":6443272256,"@id":"`CDXGISwapChain::CreateEffectsD3D12DeviceAndQueue'::`1'::dtor$5"}
-{"/procedure_size":16,"/rva":828192,"/size":16,"/vaddr":6443279136,"@id":"`CLazyModule::CLazyModule'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":824331,"/size":12,"/vaddr":6443275275,"@id":"`CDXGIAdapter::RegisterHardwareContentProtectionTeardownStatusEvent'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":821952,"/size":12,"/vaddr":6443272896,"@id":"`CDXGISwapChain::CreateEffectsD3D12DeviceAndQueue'::`1'::dtor$5"}
+{"/procedure_size":16,"/rva":828832,"/size":16,"/vaddr":6443279776,"@id":"`CLazyModule::CLazyModule'::`1'::dtor$1"}
 {"/procedure_size":12,"/rva":327200,"/size":12,"/vaddr":6442778144,"@id":"`dynamic atexit destructor for 'g_DXGKernel''"}

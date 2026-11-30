@@ -12,6 +12,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":626716,"/size":548,"@id":"?PrepUser@CPrepWin32Sentinel@CDXGISwapChain@@AEAAJAEBUDXGI_OUTPUT_DESC@@PEBVCDXGIModeDesc@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":506208,"/size":144,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_DesktopDWMCursor@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":455120,"/size":84,"@id":"IsShell_IsLockedPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":839822,"/size":50,"@id":"`CDXGIIndirectSwapChain::AddBuffer12'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":840067,"/size":12,"@id":"`CDXGIIndirectSwapChain::Create'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":821455,"/size":65,"@id":"`CDXGIOutput::DuplicateOutputInternal'::`1'::catch$5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":840462,"/size":50,"@id":"`CDXGIIndirectSwapChain::AddBuffer12'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":840707,"/size":12,"@id":"`CDXGIIndirectSwapChain::Create'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":822095,"/size":65,"@id":"`CDXGIOutput::DuplicateOutputInternal'::`1'::catch$5"}

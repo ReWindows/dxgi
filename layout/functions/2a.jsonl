@@ -16,9 +16,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":632596,"/size":452,"@id":"?UpdateAppStatus@CDXGISwapChain@@AEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":192824,"/size":76,"@id":"?reserve@?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@QEAAX_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":447696,"/size":192,"@id":"DetourUpdateThread"}
-{"/cfg_edges":[],"/instructions":[],"/rva":827302,"/size":12,"@id":"`CDXGIFactory::EnumAdapterImpl'::`1'::dtor$4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":826481,"/size":12,"@id":"`CDXGIFactory::GetListOfNotPresentingFullscreenSwapChains'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":836919,"/size":12,"@id":"`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":836493,"/size":30,"@id":"`CModule::InsertFactory'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":836392,"/size":25,"@id":"`HasAnyHdrOutputPaths'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":827942,"/size":12,"@id":"`CDXGIFactory::EnumAdapterImpl'::`1'::dtor$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":827121,"/size":12,"@id":"`CDXGIFactory::GetListOfNotPresentingFullscreenSwapChains'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":837559,"/size":12,"@id":"`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":837133,"/size":30,"@id":"`CModule::InsertFactory'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":837032,"/size":25,"@id":"`HasAnyHdrOutputPaths'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":359744,"/size":44,"@id":"`dynamic atexit destructor for 'ProxyWindowClass''"}

@@ -2,7 +2,7 @@
 {"/rva":357452,"/size":204,"/vaddr":6442808396,"@id":"??$StretchScanline@$0BN@$0FL@@@YAXPEAEII0II@Z"}
 {"/rva":490388,"/size":0,"/vaddr":6442941332,"@id":"??$StretchScanline@$0FI@$0BM@@@YAXPEAEII0II@Z"}
 {"/rva":491168,"/size":0,"/vaddr":6442942112,"@id":"??$StretchScanline@$0FI@$0FI@@@YAXPEAEII0II@Z"}
-{"/rva":722472,"/size":224,"/vaddr":6443173416,"@id":"??$_Fill_vbool@V?$_Vb_iterator@U?$_Wrap_alloc@V?$allocator@I@std@@@std@@@std@@@std@@YAXV?$_Vb_iterator@U?$_Wrap_alloc@V?$allocator@I@std@@@std@@@0@V10@_N@Z"}
+{"/rva":723112,"/size":224,"/vaddr":6443174056,"@id":"??$_Fill_vbool@V?$_Vb_iterator@U?$_Wrap_alloc@V?$allocator@I@std@@@std@@@std@@@std@@YAXV?$_Vb_iterator@U?$_Wrap_alloc@V?$allocator@I@std@@@std@@@0@V10@_N@Z"}
 {"/rva":118068,"/size":76,"/vaddr":6442569012,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAAEAAB@@@V?$Valid@$0IAAHAAFH@@@V?$Valid@$0IIHKAAAF@@@V?$Valid@$0IIHKAAAB@@@VNoOp@@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@@@@@YAII@Z"}
 {"/rva":336832,"/size":0,"/vaddr":6442787776,"@id":"??0?$CComPtr@UIDXGIResource@@@ATL@@QEAA@XZ"}
 {"/rva":579412,"/size":76,"/vaddr":6443030356,"@id":"??0hstring@param@winrt@@QEAA@AEBV?$basic_string_view@GU?$char_traits@G@std@@@std@@@Z"}
@@ -10,25 +10,25 @@
 {"/rva":857224,"/size":0,"/vaddr":6443308168,"@id":"??_7CDXGISwapChainApplicationClass@@6BIDXGISwapChainInternal@@@"}
 {"/rva":950168,"/size":0,"/vaddr":6443401112,"@id":"??_C@_08CMDKBPJM@TEXCOORD@"}
 {"/rva":933992,"/size":0,"/vaddr":6443384936,"@id":"??_C@_0BI@GDKMDOJI@SdbpResolveMatchingFile@"}
-{"/rva":938536,"/size":0,"/vaddr":6443389480,"@id":"??_C@_0BI@JDJLOLIB@RtlSizeTAdd?5failed?5?$FL?$CFx?$FN@"}
+{"/rva":938528,"/size":0,"/vaddr":6443389472,"@id":"??_C@_0BI@JDJLOLIB@RtlSizeTAdd?5failed?5?$FL?$CFx?$FN@"}
 {"/rva":902576,"/size":0,"/vaddr":6443353520,"@id":"??_C@_0BN@NHIGIJMD@D3DKMTOutputDuplGetFrameInfo@"}
 {"/rva":905552,"/size":0,"/vaddr":6443356496,"@id":"??_C@_0CH@KPGAADEN@TagID?50x?$CF08X?0?5Tag?5?$CF04X?5not?5BINA@"}
 {"/rva":888760,"/size":0,"/vaddr":6443339704,"@id":"??_C@_0DA@GOGEHOLL@QueryAdapterInfo?5for?5UMD?5driver@"}
 {"/rva":893984,"/size":0,"/vaddr":6443344928,"@id":"??_C@_0EL@KPKLJHE@CheckMultiplaneOverlaySupportIn@"}
 {"/rva":922504,"/size":0,"/vaddr":6443373448,"@id":"??_C@_0L@GMPLCCII@user32?4dll@"}
-{"/rva":941144,"/size":0,"/vaddr":6443392088,"@id":"??_C@_1O@KKPPJBFG@?$AAC?$AAu?$AAs?$AAt?$AAo?$AAm@"}
+{"/rva":941280,"/size":0,"/vaddr":6443392224,"@id":"??_C@_1O@KKPPJBFG@?$AAC?$AAu?$AAs?$AAt?$AAo?$AAm@"}
 {"/rva":174172,"/size":44,"/vaddr":6442625116,"@id":"??_G?$unordered_map@USGuid@@VCPrivateData@@V?$hash@USGuid@@@std@@U?$equal_to@USGuid@@@4@V?$allocator@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@4@@std@@QEAAPEAXI@Z"}
 {"/rva":1107288,"/size":0,"/vaddr":6443558232,"@id":"??_R0?AVlogic_error@std@@@8"}
 {"/rva":1008408,"/size":0,"/vaddr":6443459352,"@id":"??_R3bad_array_new_length@std@@8"}
 {"/rva":448016,"/size":608,"/vaddr":6442898960,"@id":"?CopyBytes@CDetourDis@@IEAAPEAEPEBUCOPYENTRY@1@PEAE1@Z"}
 {"/rva":261220,"/size":428,"/vaddr":6442712164,"@id":"?GetValueFromSemaphore@SemaphoreValue@details_abi@wil@@CAJPEAXPEAJ@Z"}
-{"/rva":735136,"/size":2192,"/vaddr":6443186080,"@id":"?Initialize@CRenderPassQuad@RenderPassDx11@@QEAAJ_NW4DXGI_FORMAT@@1PEAUID3D11Device1@@_KPEBE34@Z"}
+{"/rva":735776,"/size":2192,"/vaddr":6443186720,"@id":"?Initialize@CRenderPassQuad@RenderPassDx11@@QEAAJ_NW4DXGI_FORMAT@@1PEAUID3D11Device1@@_KPEBE34@Z"}
 {"/rva":1123760,"/size":0,"/vaddr":6443574704,"@id":"?Real_QueryDisplayConfig@@3P6AJIPEAIPEAUDISPLAYCONFIG_PATH_INFO@@0PEAUDISPLAYCONFIG_MODE_INFO@@PEAW4DISPLAYCONFIG_TOPOLOGY_ID@@@ZEA"}
 {"/rva":475904,"/size":60,"/vaddr":6442926848,"@id":"?WarpBeginSystemMemoryCreation@CDXGIOutputDuplication@@AEAAXPEAVIWarpPrivateAPI@@@Z"}
 {"/rva":471956,"/size":68,"/vaddr":6442922900,"@id":"?assign@shared_buffer@details@wil@@AEAAXPEAJ_K@Z"}
 {"/rva":641552,"/size":0,"/vaddr":6443092496,"@id":"?serialize@?$merged_data@U_tip_DxgiEffectsTipTest@DxgiTipTests@@U12@@details@tip2@@EEAAXAEAVoutput_archive@tson@@W4serialize_options@23@@Z"}
-{"/rva":789384,"/size":368,"/vaddr":6443240328,"@id":"AslPathCombine"}
-{"/rva":805492,"/size":448,"/vaddr":6443256436,"@id":"AslpFileGetClrVersion"}
+{"/rva":790024,"/size":368,"/vaddr":6443240968,"@id":"AslPathCombine"}
+{"/rva":806132,"/size":448,"/vaddr":6443257076,"@id":"AslpFileGetClrVersion"}
 {"/rva":1112496,"/size":0,"/vaddr":6443563440,"@id":"Feature_TestUex12__private_cppFeatureState"}
 {"/rva":145648,"/size":88,"/vaddr":6442596592,"@id":"McTemplateU0q_EtwEventWriteTransfer"}
 {"/procedure_size":28,"/rva":519788,"/size":28,"/vaddr":6442970732,"@id":"Microsoft::WRL::Details::MakeAllocator<Microsoft::WRL::Details::DelegateArgTraits<long (__cdecl Windows::Foundation::ITypedEventHandler_impl<Windows::Foundation::Internal::AggregateType<Windows::UI::Composition::Core::CompositorController *,Windows::UI::Composition::Core::ICompositorController *>,IInspectable *>::*)(Windows::UI::Composition::Core::ICompositorController *,IInspectable *)>::DelegateInvokeHelper<Microsoft::WRL::Implements<Microsoft::WRL::RuntimeClassFlags<2>,Windows::Foundation::ITypedEventHandler<Windows::UI::Composition::Core::CompositorController *,IInspectable *>,Microsoft::WRL::FtmBase>,<lambda_2fb88d9e1efb7a932300a94effb7b3bb> &,-1,Windows::UI::Composition::Core::ICompositorController *,IInspectable *> >::~MakeAllocator<Microsoft::WRL::Details::DelegateArgTraits<long (__cdecl Windows::Foundation::ITypedEventHandler_impl<Windows::Foundation::Internal::AggregateType<Windows::UI::Composition::Core::CompositorController *,Windows::UI::Composition::Core::ICompositorController *>,IInspectable *>::*)(Windows::UI::Composition::Core::ICompositorController *,IInspectable *)>::DelegateInvokeHelper<Microsoft::WRL::Implements<Microsoft::WRL::RuntimeClassFlags<2>,Windows::Foundation::ITypedEventHandler<Windows::UI::Composition::Core::CompositorController *,IInspectable *>,Microsoft::WRL::FtmBase>,<lambda_2fb88d9e1efb7a932300a94effb7b3bb> &,-1,Windows::UI::Composition::Core::ICompositorController *,IInspectable *> >"}
@@ -37,10 +37,10 @@
 {"/rva":460719,"/size":18,"/vaddr":6442911663,"@id":"__imp_load_GetErrorInfo"}
 {"/rva":434996,"/size":64,"/vaddr":6442885940,"@id":"__scrt_acquire_startup_lock"}
 {"/rva":459793,"/size":0,"/vaddr":6442910737,"@id":"__tailMerge_ext_ms_win_appmodel_shellexecute_l1_1_0_dll"}
-{"/procedure_size":19,"/rva":832248,"/size":19,"/vaddr":6443283192,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$7"}
-{"/procedure_size":42,"/rva":840297,"/size":42,"/vaddr":6443291241,"@id":"`CD3D12Device::CreateSurfaceInternalExtended'::`1'::dtor$4"}
-{"/procedure_size":39,"/rva":823246,"/size":39,"/vaddr":6443274190,"@id":"`CDXGISwapChain::GetDirectFlipAddRefedOutput'::`1'::dtor$0"}
-{"/procedure_size":16,"/rva":828170,"/size":16,"/vaddr":6443279114,"@id":"`CLazyModule::CLazyModule'::`1'::dtor$0"}
+{"/procedure_size":19,"/rva":832888,"/size":19,"/vaddr":6443283832,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$7"}
+{"/procedure_size":42,"/rva":840937,"/size":42,"/vaddr":6443291881,"@id":"`CD3D12Device::CreateSurfaceInternalExtended'::`1'::dtor$4"}
+{"/procedure_size":39,"/rva":823886,"/size":39,"/vaddr":6443274830,"@id":"`CDXGISwapChain::GetDirectFlipAddRefedOutput'::`1'::dtor$0"}
+{"/procedure_size":16,"/rva":828810,"/size":16,"/vaddr":6443279754,"@id":"`CLazyModule::CLazyModule'::`1'::dtor$0"}
 {"/procedure_size":25,"/rva":368320,"/size":25,"/vaddr":6442819264,"@id":"`dynamic initializer for 'g_DetourCacheInfo''"}
-{"/procedure_size":12,"/rva":838468,"/size":12,"/vaddr":6443289412,"@id":"`wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::apartment_variable_storage::apartment_variable_storage'::`1'::dtor$0"}
-{"/rva":1089160,"/size":0,"/vaddr":6443540104,"@id":"ext-ms-win-ntuser-windowclass-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/procedure_size":12,"/rva":839108,"/size":12,"/vaddr":6443290052,"@id":"`wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::apartment_variable_storage::apartment_variable_storage'::`1'::dtor$0"}
+{"/rva":1089232,"/size":0,"/vaddr":6443540176,"@id":"ext-ms-win-ntuser-windowclass-l1-1-0_NULL_THUNK_DATA_DLB"}

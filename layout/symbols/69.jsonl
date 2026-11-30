@@ -21,7 +21,7 @@
 {"/rva":473936,"/size":28,"/vaddr":6442924880,"@id":"?what@exception@std@@UEBAPEBDXZ"}
 {"/rva":901088,"/size":0,"/vaddr":6443352032,"@id":"CreateDXGIFactory1_Start"}
 {"/rva":888368,"/size":0,"/vaddr":6443339312,"@id":"EventGetFrameStatistics"}
-{"/rva":817788,"/size":52,"/vaddr":6443268732,"@id":"Feature_Arm64XMatching__private_IsEnabledDeviceUsageNoInline"}
+{"/rva":818428,"/size":52,"/vaddr":6443269372,"@id":"Feature_Arm64XMatching__private_IsEnabledDeviceUsageNoInline"}
 {"/rva":1112848,"/size":0,"/vaddr":6443563792,"@id":"Feature_AutoSR_AppStatusResFix__private_cppFeatureState"}
 {"/rva":453020,"/size":205,"/vaddr":6442903964,"@id":"IsPostMessageAPresent"}
 {"/rva":643824,"/size":300,"/vaddr":6443094768,"@id":"McTemplateU0pqqqqqqqtppu_EtwEventWriteTransfer"}
@@ -30,8 +30,8 @@
 {"/rva":1168328,"/size":0,"/vaddr":6443619272,"@id":"__imp_StretchBlt"}
 {"/rva":878680,"/size":0,"/vaddr":6443329624,"@id":"__imp_VerQueryValueW"}
 {"/rva":878776,"/size":0,"/vaddr":6443329720,"@id":"__imp__o__register_onexit_function"}
-{"/procedure_size":12,"/rva":838302,"/size":12,"/vaddr":6443289246,"@id":"`<lambda_87ee263a8f242531fe88d87186f66bd1>::operator()'::`1'::dtor$2"}
-{"/procedure_size":12,"/rva":825284,"/size":12,"/vaddr":6443276228,"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIFactory8>::SetPrivateDataHelper'::`1'::dtor$1"}
-{"/procedure_size":12,"/rva":825057,"/size":12,"/vaddr":6443276001,"@id":"`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC>'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":830883,"/size":12,"/vaddr":6443281827,"@id":"`CModule::CModule'::`1'::dtor$0"}
-{"/procedure_size":47,"/rva":837026,"/size":47,"/vaddr":6443287970,"@id":"`wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::clear_all_apartments_async$_ResumeCoro$1'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":838942,"/size":12,"/vaddr":6443289886,"@id":"`<lambda_87ee263a8f242531fe88d87186f66bd1>::operator()'::`1'::dtor$2"}
+{"/procedure_size":12,"/rva":825924,"/size":12,"/vaddr":6443276868,"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIFactory8>::SetPrivateDataHelper'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":825697,"/size":12,"/vaddr":6443276641,"@id":"`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC>'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":831523,"/size":12,"/vaddr":6443282467,"@id":"`CModule::CModule'::`1'::dtor$0"}
+{"/procedure_size":47,"/rva":837666,"/size":47,"/vaddr":6443288610,"@id":"`wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::clear_all_apartments_async$_ResumeCoro$1'::`1'::dtor$1"}

@@ -13,9 +13,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":381680,"/size":32,"@id":"?SetPrivateFrameDuration@CDXGISwapChain@@UEAAJII@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":639228,"/size":64,"@id":"?make_string_tag@tson@@YA?AUstring_tag@1@PEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":455204,"/size":12,"@id":"HeapFree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":835837,"/size":25,"@id":"`<lambda_071a04d8bb0df081b0465a6044f50b74>::operator()'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":829811,"/size":12,"@id":"`CDXGIAdapter::CheckInterfaceSupport'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":825039,"/size":12,"@id":"`CDXGIFactory::CreateSwapChainImpl'::`1'::dtor$4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":829488,"/size":54,"@id":"`CDXGISwapChain::IsColorSpaceSupported'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":836901,"/size":12,"@id":"`CLazyModule::DCompositionInfo::UpdateComposition'::`1'::dtor$8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":837531,"/size":12,"@id":"`winrt::impl::promise_base<std::experimental::coroutine_traits<winrt::Windows::Foundation::IAsyncAction,wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *>::promise_type,winrt::Windows::Foundation::IAsyncAction,void>::rethrow_if_failed'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":836477,"/size":25,"@id":"`<lambda_071a04d8bb0df081b0465a6044f50b74>::operator()'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":830451,"/size":12,"@id":"`CDXGIAdapter::CheckInterfaceSupport'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":825679,"/size":12,"@id":"`CDXGIFactory::CreateSwapChainImpl'::`1'::dtor$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":830128,"/size":54,"@id":"`CDXGISwapChain::IsColorSpaceSupported'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":837541,"/size":12,"@id":"`CLazyModule::DCompositionInfo::UpdateComposition'::`1'::dtor$8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":838171,"/size":12,"@id":"`winrt::impl::promise_base<std::experimental::coroutine_traits<winrt::Windows::Foundation::IAsyncAction,wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *>::promise_type,winrt::Windows::Foundation::IAsyncAction,void>::rethrow_if_failed'::`1'::dtor$1"}

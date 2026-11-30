@@ -13,6 +13,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":265864,"/size":52,"@id":"?WilApi_RecordFeatureUsage@details@wil@@YAXIIIPEBD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":269692,"/size":860,"@id":"SdbOpenDatabaseEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":453962,"/size":18,"@id":"__imp_load_GetWindowDisplayAffinity"}
-{"/cfg_edges":[],"/instructions":[],"/rva":830404,"/size":12,"@id":"`CDXGIFactory::CreateSoftwareAdapter'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":839714,"/size":12,"@id":"`CDXGISwapChain::OpenResourceFor11On12'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":822683,"/size":43,"@id":"`CFlipPresentToDWM<CDXGISwapChainWrapper>::FlipPresentCore'::`1'::catch$7"}
+{"/cfg_edges":[],"/instructions":[],"/rva":831044,"/size":12,"@id":"`CDXGIFactory::CreateSoftwareAdapter'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":840354,"/size":12,"@id":"`CDXGISwapChain::OpenResourceFor11On12'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":823323,"/size":43,"@id":"`CFlipPresentToDWM<CDXGISwapChainWrapper>::FlipPresentCore'::`1'::catch$7"}

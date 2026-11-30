@@ -5,12 +5,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":173244,"/size":88,"@id":"??1CDXGIBaseAdapter@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":651168,"/size":64,"@id":"??_E?$CComObject@VCDXGILightweightDevice@@@ATL@@UEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":82592,"/size":464,"@id":"?AcquireBuffer@CDXGISwapChain@@UEAAJPEAUIDXGIResource@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":725492,"/size":636,"@id":"?CreateCBSRDescriptor@CRenderPassQuad@RenderPassDx12@@AEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":726132,"/size":636,"@id":"?CreateCBSRDescriptor@CRenderPassQuad@RenderPassDx12@@AEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":465660,"/size":36,"@id":"?FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":151024,"/size":32,"@id":"?QueryInterface@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":257040,"/size":68,"@id":"?RtlDllShutdownInProgress@details@wil@@YAEXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":648176,"/size":128,"@id":"?UnregisterHardwareContentProtectionTeardownStatus@CDXGIAdapter@@UEAAXK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":807656,"/size":424,"@id":"AslpFileGetHeaderAttributesNE"}
-{"/cfg_edges":[],"/instructions":[],"/rva":840531,"/size":40,"@id":"`CD3D12Device::OpenFence'::`1'::catch$6"}
-{"/cfg_edges":[],"/instructions":[],"/rva":835511,"/size":12,"@id":"`CDXGIOutput::GetDisplaySurfaceDataForDIB'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":833020,"/size":20,"@id":"`dllmain_crt_process_detach'::`1'::fin$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":808296,"/size":424,"@id":"AslpFileGetHeaderAttributesNE"}
+{"/cfg_edges":[],"/instructions":[],"/rva":841171,"/size":40,"@id":"`CD3D12Device::OpenFence'::`1'::catch$6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":836151,"/size":12,"@id":"`CDXGIOutput::GetDisplaySurfaceDataForDIB'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":833660,"/size":20,"@id":"`dllmain_crt_process_detach'::`1'::fin$1"}

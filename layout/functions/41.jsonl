@@ -14,7 +14,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":394796,"/size":448,"@id":"AslEnvVarQuery"}
 {"/cfg_edges":[],"/instructions":[],"/rva":685392,"/size":52,"@id":"Feature_CompatPreallocatedVelocity55922074__private_IsEnabledDeviceUsageNoInline"}
 {"/cfg_edges":[],"/instructions":[],"/rva":572080,"/size":164,"@id":"McTemplateU0zh_EtwEventWriteTransfer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":823192,"/size":12,"@id":"`CDXGIFactory::CreateSwapChainForCompositionImpl'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":831527,"/size":40,"@id":"`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC1>'::`1'::catch$3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":830976,"/size":19,"@id":"`CModule::CModule'::`1'::dtor$4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":836689,"/size":44,"@id":"`winrt::impl::root_implements<std::experimental::coroutine_traits<winrt::Windows::Foundation::IAsyncAction,wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *>::promise_type,winrt::Windows::Foundation::IAsyncAction,winrt::Windows::Foundation::IAsyncInfo>::NonDelegatingGetRuntimeClassName'::`1'::catch$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":823832,"/size":12,"@id":"`CDXGIFactory::CreateSwapChainForCompositionImpl'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":832167,"/size":40,"@id":"`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC1>'::`1'::catch$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":831616,"/size":19,"@id":"`CModule::CModule'::`1'::dtor$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":837329,"/size":44,"@id":"`winrt::impl::root_implements<std::experimental::coroutine_traits<winrt::Windows::Foundation::IAsyncAction,wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *>::promise_type,winrt::Windows::Foundation::IAsyncAction,winrt::Windows::Foundation::IAsyncInfo>::NonDelegatingGetRuntimeClassName'::`1'::catch$2"}

@@ -35,8 +35,8 @@
 {"/rva":878544,"/size":0,"/vaddr":6443329488,"@id":"__imp_GetSystemDirectoryA"}
 {"/rva":458047,"/size":18,"/vaddr":6442908991,"@id":"__imp_load_D3DKMTDispMgrSourceOperation"}
 {"/rva":996760,"/size":0,"/vaddr":6443447704,"@id":"__pfnDliFailureHook2"}
-{"/procedure_size":19,"/rva":827738,"/size":19,"/vaddr":6443278682,"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$7"}
-{"/procedure_size":16,"/rva":824421,"/size":16,"/vaddr":6443275365,"@id":"`CDXGISwapChain::CPrepWin32Sentinel::CPrepWin32Sentinel'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":824641,"/size":12,"/vaddr":6443275585,"@id":"`CDXGISwapChain::MakeWindowAssociation'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":836671,"/size":12,"/vaddr":6443287615,"@id":"`CModule::IsSystemOrNonGameProcess'::`1'::dtor$9"}
+{"/procedure_size":19,"/rva":828378,"/size":19,"/vaddr":6443279322,"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$7"}
+{"/procedure_size":16,"/rva":825061,"/size":16,"/vaddr":6443276005,"@id":"`CDXGISwapChain::CPrepWin32Sentinel::CPrepWin32Sentinel'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":825281,"/size":12,"/vaddr":6443276225,"@id":"`CDXGISwapChain::MakeWindowAssociation'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":837311,"/size":12,"/vaddr":6443288255,"@id":"`CModule::IsSystemOrNonGameProcess'::`1'::dtor$9"}
 {"/rva":877360,"/size":0,"/vaddr":6443328304,"@id":"api-ms-win-core-debug-l1-1-0_NULL_THUNK_DATA"}

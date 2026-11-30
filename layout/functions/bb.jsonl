@@ -2,13 +2,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":430480,"/size":60,"@id":"??1?$ScopedDxDbUserSetting@$0BC@UDXDB_APP_STATUS@@@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":369312,"/size":48,"@id":"?AddRef@?$CComContainedObject@VCDXGISwapChainDWMLegacy@@@ATL@@UEAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":596880,"/size":32,"@id":"?GetSummaryInfoQueueMessageID@CDXGIFactory@@UEAAXPEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":729452,"/size":1960,"@id":"?Initialize@CShaderResourceBuilderDx12@RenderPassDx12@@QEAAJPEAUID3D12Device4@@PEAUID3D12CommandQueue@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":719012,"/size":684,"@id":"?OnPaperWhiteBrightnessChange@CHDRConverter@@AEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":730092,"/size":1960,"@id":"?Initialize@CShaderResourceBuilderDx12@RenderPassDx12@@QEAAJPEAUID3D12Device4@@PEAUID3D12CommandQueue@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":719652,"/size":684,"@id":"?OnPaperWhiteBrightnessChange@CHDRConverter@@AEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":259384,"/size":200,"@id":"?ProcessHeapAlloc@details@wil@@YAPEAXK_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":506000,"/size":16,"@id":"?QueryInterface@?$CComObject@VCDXGIOutputDuplication@@@ATL@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":645520,"/size":32,"@id":"?SetHardwareProtection@CDXGISwapChainDWMLegacy@@UEAAJH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":509048,"/size":88,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_DesktopDWMCursor@@@details@wil@@QEAA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":438116,"/size":20,"@id":"__crt_debugger_hook"}
 {"/cfg_edges":[],"/instructions":[],"/rva":439274,"/size":12,"@id":"__stdio_common_vswscanf"}
-{"/cfg_edges":[],"/instructions":[],"/rva":827763,"/size":19,"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":836811,"/size":12,"@id":"`CModule::ShowNotification'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":828403,"/size":19,"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":837451,"/size":12,"@id":"`CModule::ShowNotification'::`1'::dtor$0"}

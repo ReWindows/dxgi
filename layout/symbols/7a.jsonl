@@ -18,8 +18,8 @@
 {"/rva":623456,"/size":32,"/vaddr":6443074400,"@id":"?GetParent@CDXGISwapChain@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":600640,"/size":16,"/vaddr":6443051584,"@id":"?QueryInterface@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":393572,"/size":60,"/vaddr":6442844516,"@id":"?_Fnv1a_append_bytes@std@@YA_K_KQEBE_K@Z"}
-{"/rva":1125648,"/size":0,"/vaddr":6443576592,"@id":"Feature_261863737__private_featureState"}
-{"/rva":1078016,"/size":0,"/vaddr":6443528960,"@id":"_CTA2?AUhresult_canceled@winrt@@"}
+{"/rva":1125656,"/size":0,"/vaddr":6443576600,"@id":"Feature_261863737__private_featureState"}
+{"/rva":1078032,"/size":0,"/vaddr":6443528976,"@id":"_CTA2?AUhresult_canceled@winrt@@"}
 {"/rva":880336,"/size":0,"/vaddr":6443331280,"@id":"__PLEASE_LINK_WITH_legacy_stdio_wide_specifiers.lib"}
 {"/rva":880096,"/size":0,"/vaddr":6443331040,"@id":"__guard_xfg_table_dispatch_icall_fptr"}
 {"/rva":1111784,"/size":0,"/vaddr":6443562728,"@id":"__hmod__ext_ms_win_ntuser_misc_l1_2_0_dll"}
@@ -28,6 +28,6 @@
 {"/rva":1168984,"/size":0,"/vaddr":6443619928,"@id":"__imp_ReleaseDC"}
 {"/rva":459063,"/size":18,"/vaddr":6442910007,"@id":"__imp_load_QueryUserGlobalSettings"}
 {"/rva":880360,"/size":0,"/vaddr":6443331304,"@id":"__xi_z"}
-{"/procedure_size":12,"/rva":821716,"/size":12,"/vaddr":6443272660,"@id":"`CD3D12Device::EnsureCommandList'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":822356,"/size":12,"/vaddr":6443273300,"@id":"`CD3D12Device::EnsureCommandList'::`1'::dtor$0"}
 {"/procedure_size":489,"/rva":432160,"/size":489,"/vaddr":6442883104,"@id":"`anonymous namespace'::__std_search_impl<`anonymous namespace'::_Find_traits_1,unsigned char>"}
-{"/procedure_size":38,"/rva":835793,"/size":38,"/vaddr":6443286737,"@id":"`winrt::impl::invoke<winrt::Windows::Foundation::AsyncActionCompletedHandler,winrt::impl::promise_base<std::experimental::coroutine_traits<winrt::Windows::Foundation::IAsyncAction,wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *>::promise_type,winrt::Windows::Foundation::IAsyncAction,void>,enum winrt::Windows::Foundation::AsyncStatus>'::`1'::catch$6"}
+{"/procedure_size":38,"/rva":836433,"/size":38,"/vaddr":6443287377,"@id":"`winrt::impl::invoke<winrt::Windows::Foundation::AsyncActionCompletedHandler,winrt::impl::promise_base<std::experimental::coroutine_traits<winrt::Windows::Foundation::IAsyncAction,wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *>::promise_type,winrt::Windows::Foundation::IAsyncAction,void>,enum winrt::Windows::Foundation::AsyncStatus>'::`1'::catch$6"}

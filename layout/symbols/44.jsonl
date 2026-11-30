@@ -14,7 +14,7 @@
 {"/rva":177152,"/size":332,"/vaddr":6442628096,"@id":"?EnumOutputs@CDXGIAdapter@@UEAAJIPEAPEAUIDXGIOutput@@@Z"}
 {"/rva":289372,"/size":1716,"/vaddr":6442740316,"@id":"?FillOutThunks@CDXGIBaseAdapter@@QEBA?AUDXGI_THUNKS_WIN9@@W4DXGI_THUNKS_VERSION@@@Z"}
 {"/rva":499756,"/size":232,"/vaddr":6442950700,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_DesktopDWMCursor@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
-{"/rva":766772,"/size":192,"/vaddr":6443217716,"@id":"?GetCurrentOverlay@CShaderRenderPass@SREffectRenderPassDx12@@AEAAPEBUDDSData@@XZ"}
+{"/rva":767412,"/size":192,"/vaddr":6443218356,"@id":"?GetCurrentOverlay@CShaderRenderPass@SREffectRenderPassDx12@@AEAAPEBUDDSData@@XZ"}
 {"/rva":646280,"/size":168,"/vaddr":6443097224,"@id":"?Init@VideoMemoryBudgetModuleData@@QEAAJXZ"}
 {"/rva":412740,"/size":48,"/vaddr":6442863684,"@id":"?IsWinComp@CLazyModule@@QEAA_NPEAUIUnknown@@@Z"}
 {"/rva":647576,"/size":88,"/vaddr":6443098520,"@id":"?RegisterWindowMessageA@NotificationRegistry@@QEAAJPEAUHWND__@@IPEAK@Z"}
@@ -27,7 +27,7 @@
 {"/rva":910224,"/size":0,"/vaddr":6443361168,"@id":"__sz_api_ms_win_core_com_l1_1_1_dll"}
 {"/rva":455282,"/size":0,"/vaddr":6442906226,"@id":"__tailMerge_oleaut32_dll"}
 {"/rva":439262,"/size":12,"/vaddr":6442890206,"@id":"_o___stdio_common_vswprintf"}
-{"/procedure_size":12,"/rva":829390,"/size":12,"/vaddr":6443280334,"@id":"`CDXGISwapChain::GetFrameStatisticsCore'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":824218,"/size":12,"/vaddr":6443275162,"@id":"`CDXGISwapChain::ScenarioResizeTarget'::`1'::dtor$4"}
-{"/procedure_size":12,"/rva":841074,"/size":12,"/vaddr":6443292018,"@id":"`std::function<void __cdecl(void)>::function<void __cdecl(void)>'::`1'::dtor$0"}
-{"/procedure_size":30,"/rva":834046,"/size":30,"/vaddr":6443284990,"@id":"`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$6"}
+{"/procedure_size":12,"/rva":830030,"/size":12,"/vaddr":6443280974,"@id":"`CDXGISwapChain::GetFrameStatisticsCore'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":824858,"/size":12,"/vaddr":6443275802,"@id":"`CDXGISwapChain::ScenarioResizeTarget'::`1'::dtor$4"}
+{"/procedure_size":12,"/rva":841714,"/size":12,"/vaddr":6443292658,"@id":"`std::function<void __cdecl(void)>::function<void __cdecl(void)>'::`1'::dtor$0"}
+{"/procedure_size":30,"/rva":834686,"/size":30,"/vaddr":6443285630,"@id":"`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$6"}

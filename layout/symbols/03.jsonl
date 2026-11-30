@@ -25,22 +25,22 @@
 {"/rva":675456,"/size":16,"/vaddr":6443126400,"@id":"?Release@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@WBI@EAAKXZ"}
 {"/rva":602736,"/size":32,"/vaddr":6443053680,"@id":"?Release@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WNA@EAAKXZ"}
 {"/rva":304608,"/size":32,"/vaddr":6442755552,"@id":"?ReleaseLock@CDXGIFactory@@UEAAXXZ"}
-{"/rva":732256,"/size":252,"/vaddr":6443183200,"@id":"?_Insert_n@?$vector@_NV?$allocator@_N@std@@@std@@QEAA?AV?$_Vb_iterator@U?$_Wrap_alloc@V?$allocator@I@std@@@std@@@2@V?$_Vb_const_iterator@U?$_Wrap_alloc@V?$allocator@I@std@@@std@@@2@_KAEB_N@Z"}
+{"/rva":732896,"/size":252,"/vaddr":6443183840,"@id":"?_Insert_n@?$vector@_NV?$allocator@_N@std@@@std@@QEAA?AV?$_Vb_iterator@U?$_Wrap_alloc@V?$allocator@I@std@@@std@@@2@V?$_Vb_const_iterator@U?$_Wrap_alloc@V?$allocator@I@std@@@std@@@2@_KAEB_N@Z"}
 {"/rva":430132,"/size":0,"/vaddr":6442881076,"@id":"?_Xlength@?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@CAXXZ"}
 {"/rva":430132,"/size":0,"/vaddr":6442881076,"@id":"?_Xlength@?$vector@V?$CComPtr@UID3D12Fence@@@ATL@@V?$allocator@V?$CComPtr@UID3D12Fence@@@ATL@@@std@@@std@@CAXXZ"}
 {"/rva":566060,"/size":172,"/vaddr":6443017004,"@id":"?create_key@?$reg_view_t@Uerr_exception_policy@wil@@@reg_view_details@reg@wil@@QEBAXPEBGPEAPEAUHKEY__@@W4key_access@34@@Z"}
-{"/rva":1124600,"/size":0,"/vaddr":6443575544,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_WebColorSpaces@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_WebColorSpaces@@@details@3@XZ@4V453@A"}
-{"/rva":720500,"/size":92,"/vaddr":6443171444,"@id":"?reset@?$unique_storage@U?$resource_policy@PEAU_WNF_USER_SUBSCRIPTION@@P6AJPEAU1@@Z$1?RtlUnsubscribeWnfStateChangeNotification@@YAJ0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAAXPEAU_WNF_USER_SUBSCRIPTION@@@Z"}
+{"/rva":1124616,"/size":0,"/vaddr":6443575560,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_WebColorSpaces@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_WebColorSpaces@@@details@3@XZ@4V453@A"}
+{"/rva":721140,"/size":92,"/vaddr":6443172084,"@id":"?reset@?$unique_storage@U?$resource_policy@PEAU_WNF_USER_SUBSCRIPTION@@P6AJPEAU1@@Z$1?RtlUnsubscribeWnfStateChangeNotification@@YAJ0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAAXPEAU_WNF_USER_SUBSCRIPTION@@@Z"}
 {"/rva":325340,"/size":64,"/vaddr":6442776284,"@id":"?reset@?$unique_usecntptr@UIDXGIFenceInternal@@@@QEAAXPEAUIDXGIFenceInternal@@@Z"}
 {"/rva":377504,"/size":152,"/vaddr":6442828448,"@id":"DXGIDisableVBlankVirtualization"}
 {"/rva":685680,"/size":52,"/vaddr":6443136624,"@id":"Feature_CompatPreallocatedVelocity55922078__private_IsEnabledDeviceUsageNoInline"}
 {"/rva":377380,"/size":124,"/vaddr":6442828324,"@id":"McTemplateU0pqq_EtwEventWriteTransfer"}
 {"/rva":455276,"/size":0,"/vaddr":6442906220,"@id":"SysFreeString"}
-{"/rva":1078288,"/size":0,"/vaddr":6443529232,"@id":"_CT??_R0?AVbad_cast@std@@@8??0bad_cast@std@@QEAA@AEBV01@@Z24"}
-{"/rva":1082056,"/size":0,"/vaddr":6443533000,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_draw_l1_1_1_dll"}
+{"/rva":1078304,"/size":0,"/vaddr":6443529248,"@id":"_CT??_R0?AVbad_cast@std@@@8??0bad_cast@std@@QEAA@AEBV01@@Z24"}
+{"/rva":1082128,"/size":0,"/vaddr":6443533072,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_draw_l1_1_1_dll"}
 {"/rva":877464,"/size":0,"/vaddr":6443328408,"@id":"__imp_CreateFileA"}
 {"/rva":1168728,"/size":0,"/vaddr":6443619672,"@id":"__imp_GetForegroundWindow"}
 {"/rva":879360,"/size":0,"/vaddr":6443330304,"@id":"__imp_SetSecurityDescriptorSacl"}
 {"/rva":455102,"/size":18,"/vaddr":6442906046,"@id":"__imp_load_SetProcessDpiAwarenessInternal"}
-{"/procedure_size":12,"/rva":828655,"/size":12,"/vaddr":6443279599,"@id":"`CModule::ClearDetour'::`1'::dtor$1"}
-{"/procedure_size":11,"/rva":742304,"/size":11,"/vaddr":6443193248,"@id":"wistd::__function::__func<<lambda_b326a604cb4376426c9e92a5480c926f>,void __cdecl(DXGI_EFFECT_CONFIG const &)>::operator()"}
+{"/procedure_size":12,"/rva":829295,"/size":12,"/vaddr":6443280239,"@id":"`CModule::ClearDetour'::`1'::dtor$1"}
+{"/procedure_size":11,"/rva":742944,"/size":11,"/vaddr":6443193888,"@id":"wistd::__function::__func<<lambda_b326a604cb4376426c9e92a5480c926f>,void __cdecl(DXGI_EFFECT_CONFIG const &)>::operator()"}

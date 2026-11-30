@@ -7,7 +7,7 @@
 {"/rva":870960,"/size":0,"/vaddr":6443321904,"@id":"??_7?$produce_base@Upromise_type@?$coroutine_traits@UIAsyncAction@Foundation@Windows@winrt@@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@experimental@std@@UIAsyncAction@Foundation@Windows@winrt@@X@impl@winrt@@6B@"}
 {"/rva":857552,"/size":0,"/vaddr":6443308496,"@id":"??_7CDXGISwapChain@@6BIDXGISwapChainTest@@@"}
 {"/rva":926352,"/size":0,"/vaddr":6443377296,"@id":"??_C@_0BC@FNLKHIFC@R8G8B8A8_TYPELESS@"}
-{"/rva":942016,"/size":0,"/vaddr":6443392960,"@id":"??_C@_0BO@OHGFJCDI@Failed?5to?5open?5Key?5?$CC?$CFws?$CC?5?$FL?$CFx?$FN@"}
+{"/rva":942144,"/size":0,"/vaddr":6443393088,"@id":"??_C@_0BO@OHGFJCDI@Failed?5to?5open?5Key?5?$CC?$CFws?$CC?5?$FL?$CFx?$FN@"}
 {"/rva":916624,"/size":0,"/vaddr":6443367568,"@id":"??_C@_0CJ@HDCPKPGK@Failed?5to?5disable?5effects?5globa@"}
 {"/rva":888712,"/size":0,"/vaddr":6443339656,"@id":"??_C@_0CL@HDHOMJFJ@QueryAdapterInfo?5for?5WDDM_1_2_C@"}
 {"/rva":928480,"/size":0,"/vaddr":6443379424,"@id":"??_C@_0P@HHGMBKIO@ASTC_6X6_FLOAT@"}
@@ -20,19 +20,19 @@
 {"/rva":561576,"/size":304,"/vaddr":6443012520,"@id":"?_Insert_node@?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBW4DX_DATABASE_QUERY_TYPE@@UDX_DATABASE_SETTING_CHANGE_CALLBACK@@@std@@@std@@@std@@QEAAPEAU?$_Tree_node@U?$pair@$$CBW4DX_DATABASE_QUERY_TYPE@@UDX_DATABASE_SETTING_CHANGE_CALLBACK@@@std@@PEAX@2@U?$_Tree_id@PEAU?$_Tree_node@U?$pair@$$CBW4DX_DATABASE_QUERY_TYPE@@UDX_DATABASE_SETTING_CHANGE_CALLBACK@@@std@@PEAX@std@@@2@QEAU32@@Z"}
 {"/rva":1123000,"/size":0,"/vaddr":6443573944,"@id":"?g_bSuccessfullyLoadedDLL@@3_NA"}
 {"/rva":1112224,"/size":0,"/vaddr":6443563168,"@id":"?g_pThreadFailureCallbacks@details@wil@@3PEAV?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@2@EA"}
-{"/rva":800884,"/size":124,"/vaddr":6443251828,"@id":"AslFileMappingDelete"}
-{"/rva":801008,"/size":208,"/vaddr":6443251952,"@id":"AslFileMappingEnsureMappedAs"}
+{"/rva":801524,"/size":124,"/vaddr":6443252468,"@id":"AslFileMappingDelete"}
+{"/rva":801648,"/size":208,"/vaddr":6443252592,"@id":"AslFileMappingEnsureMappedAs"}
 {"/rva":906128,"/size":0,"/vaddr":6443357072,"@id":"DETOUR_EXE_HELPER_GUID"}
 {"/rva":911712,"/size":0,"/vaddr":6443362656,"@id":"DIRECTSR_EXT_CONFIG_GUID"}
 {"/rva":876064,"/size":0,"/vaddr":6443327008,"@id":"Feature_SdbValidateRootTagsOnOpen__private_requiresFeatures"}
-{"/rva":1078112,"/size":0,"/vaddr":6443529056,"@id":"_CTA1?AUhresult_error@winrt@@"}
+{"/rva":1078128,"/size":0,"/vaddr":6443529072,"@id":"_CTA1?AUhresult_error@winrt@@"}
 {"/rva":1168696,"/size":0,"/vaddr":6443619640,"@id":"__imp_DefWindowProcA"}
 {"/rva":1168824,"/size":0,"/vaddr":6443619768,"@id":"__imp_UnregisterClassA"}
 {"/rva":879944,"/size":0,"/vaddr":6443330888,"@id":"__imp_ZwOpenFile"}
 {"/rva":878848,"/size":0,"/vaddr":6443329792,"@id":"__imp__o_ceilf"}
 {"/rva":908992,"/size":0,"/vaddr":6443359936,"@id":"__sz_api_ms_win_dx_d3dkmt_l1_1_0_dll"}
 {"/rva":458586,"/size":0,"/vaddr":6442909530,"@id":"__tailMerge_ext_ms_mf_pal_l2_1_0_dll"}
-{"/procedure_size":12,"/rva":841453,"/size":12,"/vaddr":6443292397,"@id":"`WriteResourceToDisk'::`1'::dtor$0"}
-{"/procedure_size":44,"/rva":835868,"/size":44,"/vaddr":6443286812,"@id":"`winrt::impl::produce<std::experimental::coroutine_traits<winrt::Windows::Foundation::IAsyncAction,wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *>::promise_type,winrt::Windows::Foundation::IAsyncInfo>::get_Status'::`1'::catch$0"}
-{"/rva":1089392,"/size":0,"/vaddr":6443540336,"@id":"api-ms-win-dx-d3dkmt-l1-1-1_NULL_THUNK_DATA_DLB"}
-{"/rva":1088680,"/size":0,"/vaddr":6443539624,"@id":"ext-ms-win-gdi-dc-create-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/procedure_size":12,"/rva":842093,"/size":12,"/vaddr":6443293037,"@id":"`WriteResourceToDisk'::`1'::dtor$0"}
+{"/procedure_size":44,"/rva":836508,"/size":44,"/vaddr":6443287452,"@id":"`winrt::impl::produce<std::experimental::coroutine_traits<winrt::Windows::Foundation::IAsyncAction,wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *>::promise_type,winrt::Windows::Foundation::IAsyncInfo>::get_Status'::`1'::catch$0"}
+{"/rva":1089464,"/size":0,"/vaddr":6443540408,"@id":"api-ms-win-dx-d3dkmt-l1-1-1_NULL_THUNK_DATA_DLB"}
+{"/rva":1088752,"/size":0,"/vaddr":6443539696,"@id":"ext-ms-win-gdi-dc-create-l1-1-0_NULL_THUNK_DATA_DLB"}

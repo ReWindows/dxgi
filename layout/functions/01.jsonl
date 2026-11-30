@@ -11,6 +11,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":217480,"/size":120,"@id":"?Reset@EffectsInfo@CDXGISwapChain@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":639336,"/size":96,"@id":"?on_result@?$shared_data@$0A@$0A@$0A@@details@tip2@@AEAAXAEAUTipReportingInfo@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":451346,"/size":18,"@id":"__imp_load_GetProcessUIContextInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":829847,"/size":40,"@id":"`CDXGIAdapter::CheckInterfaceSupport'::`1'::catch$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":832769,"/size":12,"@id":"`CDXGIFactory::SampleAdapters'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":823673,"/size":12,"@id":"`CDXGISwapChain::InitializeSwapChainWindowState'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":830487,"/size":40,"@id":"`CDXGIAdapter::CheckInterfaceSupport'::`1'::catch$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":833409,"/size":12,"@id":"`CDXGIFactory::SampleAdapters'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":824313,"/size":12,"@id":"`CDXGISwapChain::InitializeSwapChainWindowState'::`1'::dtor$0"}

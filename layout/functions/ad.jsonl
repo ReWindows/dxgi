@@ -7,7 +7,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":211256,"/size":152,"@id":"?ClearDetour@CModule@@QEAAJW4DXGI_DETOUR_CALL_ID@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":131456,"/size":396,"@id":"?CreateSwapChainForHwnd@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAUHWND__@@PEBUDXGI_SWAP_CHAIN_DESC1@@PEBUDXGI_SWAP_CHAIN_FULLSCREEN_DESC@@PEAUIDXGIOutput@@PEAPEAUIDXGISwapChain1@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":591712,"/size":464,"@id":"?DumpProducer@CDXGIFactory@@UEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":743824,"/size":76,"@id":"?Flush@CSREffect@@UEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":744464,"/size":76,"@id":"?Flush@CSREffect@@UEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":367392,"/size":32,"@id":"?GetBuffer@CDXGISwapChainDWMLegacy@@UEAAJIAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":543392,"/size":32,"@id":"?GetTrustLevel@?$produce_base@Upromise_type@?$coroutine_traits@UIAsyncAction@Foundation@Windows@winrt@@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@experimental@std@@UIAsyncInfo@Foundation@Windows@winrt@@X@impl@winrt@@UEAAHPEAW4TrustLevel@Foundation@Windows@3@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":124696,"/size":768,"@id":"?Initialize@CDXGIFactory@@QEAAJI@Z"}
@@ -19,5 +19,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":688224,"/size":48,"@id":"SdbpCheckBackupApplicationAttributes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":474648,"/size":84,"@id":"TestReport"}
 {"/cfg_edges":[],"/instructions":[],"/rva":439468,"/size":12,"@id":"_o__wcsnicmp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":829053,"/size":12,"@id":"`CDXGISwapChain::FinalRelease'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":835954,"/size":25,"@id":"`DoModeChangeOnLaunch'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":829693,"/size":12,"@id":"`CDXGISwapChain::FinalRelease'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":836594,"/size":25,"@id":"`DoModeChangeOnLaunch'::`1'::dtor$0"}

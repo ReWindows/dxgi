@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":520000,"/size":32,"@id":"??1?$_Uninitialized_backout_al@V?$allocator@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@std@@@std@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":365704,"/size":32,"@id":"??1?$unique_ptr@XU?$default_delete@X@std@@@std@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":520400,"/size":84,"@id":"??1?$vector@Uapartment_context@winrt@@V?$allocator@Uapartment_context@winrt@@@std@@@std@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":714260,"/size":184,"@id":"??1CRenderPassQuad@RenderPassDx11@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":714900,"/size":184,"@id":"??1CRenderPassQuad@RenderPassDx11@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":478204,"/size":96,"@id":"??1_Clear_guard@?$_Hash@V?$_Umap_traits@USGuid@@VCPrivateData@@V?$_Uhash_compare@USGuid@@V?$hash@USGuid@@@std@@U?$equal_to@USGuid@@@3@@std@@V?$allocator@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@4@$0A@@std@@@std@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":106848,"/size":120,"@id":"??4?$unique_usecntptr@UIDXGIResource@@@@QEAAAEAU0@$$QEAU0@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":587088,"/size":560,"@id":"?CreateSwapChainForComposition@CDXGIFactory@@UEAAJPEAUIUnknown@@PEBUDXGI_SWAP_CHAIN_DESC1@@PEAUIDXGIOutput@@PEAPEAUIDXGISwapChain1@@@Z"}
@@ -16,4 +16,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":452580,"/size":18,"@id":"__imp_load_CreateRectRgnIndirect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":460972,"/size":18,"@id":"__imp_load_RoGetAgileReference"}
 {"/cfg_edges":[],"/instructions":[],"/rva":439202,"/size":12,"@id":"__std_exception_copy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":829648,"/size":12,"@id":"`CUseCountedObject<CD3D12Resource>::CUseCountedObject<CD3D12Resource>'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":830288,"/size":12,"@id":"`CUseCountedObject<CD3D12Resource>::CUseCountedObject<CD3D12Resource>'::`1'::dtor$2"}

@@ -14,5 +14,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":661968,"/size":36,"@id":"?_Break@CComObjectRootBase@ATL@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":567584,"/size":176,"@id":"?make_marshaler@impl@winrt@@YAHPEAUtype@?$abi@UIUnknown@Foundation@Windows@winrt@@X@12@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":450870,"/size":18,"@id":"__imp_load_OffsetRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":822732,"/size":12,"@id":"`CD3D12Device::CreateSurfaceInternalExtended'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":823372,"/size":12,"@id":"`CD3D12Device::CreateSurfaceInternalExtended'::`1'::dtor$3"}
 {"/cfg_edges":[],"/instructions":[],"/rva":432656,"/size":525,"@id":"`anonymous namespace'::__std_search_impl<`anonymous namespace'::_Find_traits_2,unsigned short>"}

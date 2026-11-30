@@ -12,10 +12,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":555120,"/size":12,"@id":"?ShouldExitThread@?$ThreadAffinitizedWorkerThread@W4MUTEX_COMMANDS@@@@MEAA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":508736,"/size":256,"@id":"?TakeOwnership@CDXGIOutput@@UEAAJPEAUIUnknown@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":641300,"/size":252,"@id":"?search@input_archive@tson@@AEAA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":800596,"/size":108,"@id":"AslStringXmlSanitize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":801236,"/size":108,"@id":"AslStringXmlSanitize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":450436,"/size":205,"@id":"IsDwmSetWindowAttributePresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":709336,"/size":168,"@id":"SdbFindNextTag"}
-{"/cfg_edges":[],"/instructions":[],"/rva":827813,"/size":32,"@id":"`ATL::CComCriticalSection::Init'::`1'::filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":831817,"/size":30,"@id":"`CD3D12Device::CreateFence'::`1'::catch$8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":822831,"/size":12,"@id":"`CDXGIOutputDuplication::AcquireNextFrame'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":829936,"/size":12,"@id":"`std::_Hash<std::_Umap_traits<SGuid,CPrivateData,std::_Uhash_compare<SGuid,std::hash<SGuid>,std::equal_to<SGuid> >,std::allocator<std::pair<SGuid const ,CPrivateData> >,0> >::emplace<std::pair<_GUID,CPrivateData> >'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":709976,"/size":168,"@id":"SdbFindNextTag"}
+{"/cfg_edges":[],"/instructions":[],"/rva":828453,"/size":32,"@id":"`ATL::CComCriticalSection::Init'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":832457,"/size":30,"@id":"`CD3D12Device::CreateFence'::`1'::catch$8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":823471,"/size":12,"@id":"`CDXGIOutputDuplication::AcquireNextFrame'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":830576,"/size":12,"@id":"`std::_Hash<std::_Umap_traits<SGuid,CPrivateData,std::_Uhash_compare<SGuid,std::hash<SGuid>,std::equal_to<SGuid> >,std::allocator<std::pair<SGuid const ,CPrivateData> >,0> >::emplace<std::pair<_GUID,CPrivateData> >'::`1'::dtor$0"}

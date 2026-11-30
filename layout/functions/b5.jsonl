@@ -6,6 +6,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":562956,"/size":88,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_AutoSR_2608@@@details@wil@@QEAA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":685156,"/size":20,"@id":"Feature_CompatPreallocatedVelocity55922070__private_IsEnabledFallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":150356,"/size":108,"@id":"McTemplateU0pp_EtwEventWriteTransfer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":700756,"/size":200,"@id":"RtlStringCchCatNW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":700828,"/size":200,"@id":"RtlStringCchCatNW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":454474,"/size":18,"@id":"__imp_load_EmptyClipboard"}
-{"/cfg_edges":[],"/instructions":[],"/rva":830224,"/size":19,"@id":"`CDXGISwapChain::HybridInfo::HybridInfo'::`1'::dtor$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":830864,"/size":19,"@id":"`CDXGISwapChain::HybridInfo::HybridInfo'::`1'::dtor$4"}

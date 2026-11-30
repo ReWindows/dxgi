@@ -10,11 +10,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":347104,"/size":184,"@id":"?OpenKernelHandle@CDXGIAdapter@@UEAAJPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":601040,"/size":32,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WKI@EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":563748,"/size":88,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_TestUxGate@@@details@wil@@QEAA_NW4ReportingKind@3@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":809164,"/size":348,"@id":"AslpFileGetNtHeaderAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":809804,"/size":348,"@id":"AslpFileGetNtHeaderAttributes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":455228,"/size":12,"@id":"GetLastError"}
 {"/cfg_edges":[],"/instructions":[],"/rva":690156,"/size":516,"@id":"SdbpCheckMatchingRegistryEntry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":439088,"/size":32,"@id":"__scrt_is_ucrt_dll_in_use"}
-{"/cfg_edges":[],"/instructions":[],"/rva":827588,"/size":19,"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":825021,"/size":12,"@id":"`CDXGIFactory::CreateSwapChainForHwndImpl'::`1'::dtor$4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":831026,"/size":19,"@id":"`CModule::CModule'::`1'::dtor$6"}
-{"/cfg_edges":[],"/instructions":[],"/rva":838508,"/size":16,"@id":"`wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::apartment_variable_storage::apartment_variable_storage'::`1'::dtor$7"}
+{"/cfg_edges":[],"/instructions":[],"/rva":828228,"/size":19,"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":825661,"/size":12,"@id":"`CDXGIFactory::CreateSwapChainForHwndImpl'::`1'::dtor$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":831666,"/size":19,"@id":"`CModule::CModule'::`1'::dtor$6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":839148,"/size":16,"@id":"`wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::apartment_variable_storage::apartment_variable_storage'::`1'::dtor$7"}

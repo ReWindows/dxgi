@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":374220,"/size":132,"@id":"?DestroyProxyWindowImpl@ProxyWindow@@AEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":618624,"/size":20,"@id":"?EmulateXBOXBehavior@CDXGISwapChain@@UEAAXH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":592912,"/size":656,"@id":"?GetAllFrontBuffers@CDXGIFactory@@QEAAJPEAUHDC__@@0PEAUtagRECT@@AEAV?$list@PEAVCDXGIOutput@@V?$allocator@PEAVCDXGIOutput@@@std@@@std@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":717084,"/size":308,"@id":"?GetCompensatedMaxLuminance@CHDRConverter@@AEAAJAEAM@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":717724,"/size":308,"@id":"?GetCompensatedMaxLuminance@CHDRConverter@@AEAAJAEAM@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":594576,"/size":20,"@id":"?GetCurrentBackBufferIndex@CDXGISwapChain@@WKI@EAAIXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":259616,"/size":92,"@id":"?GetShared@?$ProcessLocalStorage@VFeatureStateData@details_abi@wil@@@details_abi@wil@@QEAAPEAVFeatureStateData@23@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":596928,"/size":16,"@id":"?GetVidPnSourceId@CDXGIFactory@@UEAAIPEAUIDXGIOutput@@@Z"}

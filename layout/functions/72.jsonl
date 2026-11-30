@@ -10,16 +10,16 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":209868,"/size":60,"@id":"?DestroyMutex@CDXGIMutexInSeparateThread@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":465696,"/size":100,"@id":"?FormatNtStatusMsg@details@wil@@YAXJPEAGK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":401528,"/size":1660,"@id":"?InitPresentEffectsEligibility@CModule@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":780920,"/size":72,"@id":"?Return_HrMsg@in1diag3@details@wil@@YAXPEAXIPEBDJ1ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":780992,"/size":128,"@id":"?SetPassthrough@CSREffectDx12@@UEAAJH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":781560,"/size":72,"@id":"?Return_HrMsg@in1diag3@details@wil@@YAXPEAXIPEBDJ1ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":781632,"/size":128,"@id":"?SetPassthrough@CSREffectDx12@@UEAAJH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":83056,"/size":320,"@id":"?UseProxyFlip@CDXGISwapChain@@AEBA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":304336,"/size":16,"@id":"?_GetEntries@CDXGISwapChain@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":685536,"/size":52,"@id":"Feature_CompatPreallocatedVelocity55922076__private_IsEnabledDeviceUsageNoInline"}
 {"/cfg_edges":[],"/instructions":[],"/rva":455240,"/size":12,"@id":"ReleaseSRWLockExclusive"}
-{"/cfg_edges":[],"/instructions":[],"/rva":708240,"/size":384,"@id":"SdbpGetPathCustomSdbPreRS3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":827498,"/size":30,"@id":"`ATL::CComObject<CDXGIFactory>::CreateInstance'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":835259,"/size":43,"@id":"`CDXGIOutput::FindClosestMatchingModeFromDesktop'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":826236,"/size":12,"@id":"`CDXGISwapChain::CreateEffectsD3D12DeviceAndQueue'::`1'::dtor$8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":829279,"/size":12,"@id":"`CDXGISwapChain::SetFullscreenState'::`1'::dtor$4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":832966,"/size":23,"@id":"`dllmain_crt_process_attach'::`1'::fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":840726,"/size":12,"@id":"`std::map<std::basic_string<char,std::char_traits<char>,std::allocator<char> >,std::vector<unsigned long,std::allocator<unsigned long> >,std::less<std::basic_string<char,std::char_traits<char>,std::allocator<char> > >,std::allocator<std::pair<std::basic_string<char,std::char_traits<char>,std::allocator<char> > const ,std::vector<unsigned long,std::allocator<unsigned long> > > > >::_Try_emplace<std::basic_string<char,std::char_traits<char>,std::allocator<char> > const &>'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":708880,"/size":384,"@id":"SdbpGetPathCustomSdbPreRS3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":828138,"/size":30,"@id":"`ATL::CComObject<CDXGIFactory>::CreateInstance'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":835899,"/size":43,"@id":"`CDXGIOutput::FindClosestMatchingModeFromDesktop'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":826876,"/size":12,"@id":"`CDXGISwapChain::CreateEffectsD3D12DeviceAndQueue'::`1'::dtor$8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":829919,"/size":12,"@id":"`CDXGISwapChain::SetFullscreenState'::`1'::dtor$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":833606,"/size":23,"@id":"`dllmain_crt_process_attach'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":841366,"/size":12,"@id":"`std::map<std::basic_string<char,std::char_traits<char>,std::allocator<char> >,std::vector<unsigned long,std::allocator<unsigned long> >,std::less<std::basic_string<char,std::char_traits<char>,std::allocator<char> > >,std::allocator<std::pair<std::basic_string<char,std::char_traits<char>,std::allocator<char> > const ,std::vector<unsigned long,std::allocator<unsigned long> > > > >::_Try_emplace<std::basic_string<char,std::char_traits<char>,std::allocator<char> > const &>'::`1'::dtor$2"}

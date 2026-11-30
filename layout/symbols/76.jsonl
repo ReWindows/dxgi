@@ -24,13 +24,13 @@
 {"/rva":508736,"/size":256,"/vaddr":6442959680,"@id":"?TakeOwnership@CDXGIOutput@@UEAAJPEAUIUnknown@@H@Z"}
 {"/rva":1108840,"/size":0,"/vaddr":6443559784,"@id":"?g_ShimmedAppCompatStringUniqueness@@3IA"}
 {"/rva":641300,"/size":252,"/vaddr":6443092244,"@id":"?search@input_archive@tson@@AEAA_NXZ"}
-{"/rva":800596,"/size":108,"/vaddr":6443251540,"@id":"AslStringXmlSanitize"}
+{"/rva":801236,"/size":108,"/vaddr":6443252180,"@id":"AslStringXmlSanitize"}
 {"/rva":1113256,"/size":0,"/vaddr":6443564200,"@id":"Feature_AutoSR_Telemetry2606__private_cppFeatureState"}
 {"/rva":450436,"/size":205,"/vaddr":6442901380,"@id":"IsDwmSetWindowAttributePresent"}
-{"/rva":709336,"/size":168,"/vaddr":6443160280,"@id":"SdbFindNextTag"}
+{"/rva":709976,"/size":168,"/vaddr":6443160920,"@id":"SdbFindNextTag"}
 {"/rva":878744,"/size":0,"/vaddr":6443329688,"@id":"__imp__initialize_onexit_table"}
 {"/rva":458918,"/size":0,"/vaddr":6442909862,"@id":"__tailMerge_ext_ms_win_dx_dxdbhelper_l1_1_0_dll"}
-{"/procedure_size":32,"/rva":827813,"/size":32,"/vaddr":6443278757,"@id":"`ATL::CComCriticalSection::Init'::`1'::filt$0"}
-{"/procedure_size":30,"/rva":831817,"/size":30,"/vaddr":6443282761,"@id":"`CD3D12Device::CreateFence'::`1'::catch$8"}
-{"/procedure_size":12,"/rva":822831,"/size":12,"/vaddr":6443273775,"@id":"`CDXGIOutputDuplication::AcquireNextFrame'::`1'::dtor$1"}
-{"/procedure_size":12,"/rva":829936,"/size":12,"/vaddr":6443280880,"@id":"`std::_Hash<std::_Umap_traits<SGuid,CPrivateData,std::_Uhash_compare<SGuid,std::hash<SGuid>,std::equal_to<SGuid> >,std::allocator<std::pair<SGuid const ,CPrivateData> >,0> >::emplace<std::pair<_GUID,CPrivateData> >'::`1'::dtor$0"}
+{"/procedure_size":32,"/rva":828453,"/size":32,"/vaddr":6443279397,"@id":"`ATL::CComCriticalSection::Init'::`1'::filt$0"}
+{"/procedure_size":30,"/rva":832457,"/size":30,"/vaddr":6443283401,"@id":"`CD3D12Device::CreateFence'::`1'::catch$8"}
+{"/procedure_size":12,"/rva":823471,"/size":12,"/vaddr":6443274415,"@id":"`CDXGIOutputDuplication::AcquireNextFrame'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":830576,"/size":12,"/vaddr":6443281520,"@id":"`std::_Hash<std::_Umap_traits<SGuid,CPrivateData,std::_Uhash_compare<SGuid,std::hash<SGuid>,std::equal_to<SGuid> >,std::allocator<std::pair<SGuid const ,CPrivateData> >,0> >::emplace<std::pair<_GUID,CPrivateData> >'::`1'::dtor$0"}

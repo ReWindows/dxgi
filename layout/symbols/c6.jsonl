@@ -20,19 +20,19 @@
 {"/rva":911568,"/size":0,"/vaddr":6443362512,"@id":"DXGI_DEBUG_DXGI"}
 {"/rva":1125464,"/size":0,"/vaddr":6443576408,"@id":"Feature_CompatPreallocatedVelocity55922057__private_featureState"}
 {"/rva":888608,"/size":0,"/vaddr":6443339552,"@id":"IDXGISwapChain_GetLastPresentCount_Start"}
-{"/rva":701876,"/size":260,"/vaddr":6443152820,"@id":"SdbReleaseDatabase"}
-{"/rva":706172,"/size":932,"/vaddr":6443157116,"@id":"SdbResolveDatabaseEx"}
+{"/rva":701948,"/size":260,"/vaddr":6443152892,"@id":"SdbReleaseDatabase"}
+{"/rva":706808,"/size":932,"/vaddr":6443157752,"@id":"SdbResolveDatabaseEx"}
 {"/rva":423320,"/size":132,"/vaddr":6442874264,"@id":"SdbpGetBinaryRuntimePlatform"}
-{"/rva":702480,"/size":188,"/vaddr":6443153424,"@id":"SdbpGetDatabaseRuntimePlatform"}
-{"/rva":1092268,"/size":0,"/vaddr":6443543212,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-path-l1-1-0"}
+{"/rva":702552,"/size":188,"/vaddr":6443153496,"@id":"SdbpGetDatabaseRuntimePlatform"}
+{"/rva":1092332,"/size":0,"/vaddr":6443543276,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-path-l1-1-0"}
 {"/rva":1111960,"/size":0,"/vaddr":6443562904,"@id":"__hmod__api_ms_win_core_winrt_error_l1_1_0_dll"}
 {"/rva":1111864,"/size":0,"/vaddr":6443562808,"@id":"__hmod__api_ms_win_dx_d3dkmt_l1_1_0_dll"}
 {"/rva":454510,"/size":139,"/vaddr":6442905454,"@id":"__imp_load_CloseClipboard"}
-{"/procedure_size":47,"/rva":840478,"/size":47,"/vaddr":6443291422,"@id":"`CD3D12Device::Flush'::`1'::catch$0"}
-{"/procedure_size":12,"/rva":828380,"/size":12,"/vaddr":6443279324,"@id":"`CDXGISwapChain::GetContainingOutputImpl'::`1'::dtor$0"}
-{"/procedure_size":30,"/rva":825248,"/size":30,"/vaddr":6443276192,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGISwapChain5>::SetPrivateDataHelper'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":836070,"/size":12,"/vaddr":6443287014,"@id":"`CLazyModule::DCompositionInfo::EnsureSprite'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":821628,"/size":12,"/vaddr":6443272572,"@id":"`CreateDXGIFactoryActualImpl2'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":838338,"/size":12,"/vaddr":6443289282,"@id":"`std::_Hash<std::_Umap_traits<unsigned __int64,wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::apartment_variable_storage,std::_Uhash_compare<unsigned __int64,std::hash<unsigned __int64>,std::equal_to<unsigned __int64> >,std::allocator<std::pair<unsigned __int64 const ,wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::apartment_variable_storage> >,0> >::emplace<std::pair<unsigned __int64 const ,wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::apartment_variable_storage> >'::`1'::dtor$1"}
+{"/procedure_size":47,"/rva":841118,"/size":47,"/vaddr":6443292062,"@id":"`CD3D12Device::Flush'::`1'::catch$0"}
+{"/procedure_size":12,"/rva":829020,"/size":12,"/vaddr":6443279964,"@id":"`CDXGISwapChain::GetContainingOutputImpl'::`1'::dtor$0"}
+{"/procedure_size":30,"/rva":825888,"/size":30,"/vaddr":6443276832,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGISwapChain5>::SetPrivateDataHelper'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":836710,"/size":12,"/vaddr":6443287654,"@id":"`CLazyModule::DCompositionInfo::EnsureSprite'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":822268,"/size":12,"/vaddr":6443273212,"@id":"`CreateDXGIFactoryActualImpl2'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":838978,"/size":12,"/vaddr":6443289922,"@id":"`std::_Hash<std::_Umap_traits<unsigned __int64,wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::apartment_variable_storage,std::_Uhash_compare<unsigned __int64,std::hash<unsigned __int64>,std::equal_to<unsigned __int64> >,std::allocator<std::pair<unsigned __int64 const ,wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::apartment_variable_storage> >,0> >::emplace<std::pair<unsigned __int64 const ,wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::apartment_variable_storage> >'::`1'::dtor$1"}
 {"/rva":878056,"/size":0,"/vaddr":6443329000,"@id":"api-ms-win-core-quirks-l1-1-0_NULL_THUNK_DATA"}
 {"/rva":1168000,"/size":0,"/vaddr":6443618944,"@id":"dcomp_NULL_THUNK_DATA_DLA"}

@@ -14,8 +14,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":430720,"/size":16,"@id":"?_GetEntries@CDXGIOutput@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":385100,"/size":88,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_1_7_API@@@details@wil@@QEAA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":563976,"/size":148,"@id":"?append@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAAEAV12@QEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":784848,"/size":20,"@id":"?evaluate@?$merged_data@U_tip_DxgiSrPerfModeTest@DxgiTipTests@@U12@@details@tip2@@EEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":816464,"/size":116,"@id":"AslpFileVerBlockGetValueOffset"}
+{"/cfg_edges":[],"/instructions":[],"/rva":785488,"/size":20,"@id":"?evaluate@?$merged_data@U_tip_DxgiSrPerfModeTest@DxgiTipTests@@U12@@details@tip2@@EEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":817104,"/size":116,"@id":"AslpFileVerBlockGetValueOffset"}
 {"/cfg_edges":[],"/instructions":[],"/rva":420632,"/size":58,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,`CDXGISwapChain::GetMatrixTransform'::`2'::SAPIETWHelper>::operator="}
 {"/cfg_edges":[],"/instructions":[],"/rva":454070,"/size":18,"@id":"__imp_load_RemovePropW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":827434,"/size":58,"@id":"`CDXGIFactory::EnumAdapterImpl'::`1'::catch$11"}
+{"/cfg_edges":[],"/instructions":[],"/rva":828074,"/size":58,"@id":"`CDXGIFactory::EnumAdapterImpl'::`1'::catch$11"}

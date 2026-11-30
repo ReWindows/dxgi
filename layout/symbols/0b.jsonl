@@ -15,14 +15,14 @@
 {"/rva":875536,"/size":0,"/vaddr":6443326480,"@id":"Feature_CompatPreallocatedVelocity55922073__private_requiresFeatures"}
 {"/rva":1113324,"/size":0,"/vaddr":6443564268,"@id":"Feature_DXGI_OptimizedInit__private_lastUsedTickCount"}
 {"/rva":1112624,"/size":0,"/vaddr":6443563568,"@id":"Feature_EnableIddCx111__private_lastUsedTickCount"}
-{"/rva":796844,"/size":120,"/vaddr":6443247788,"@id":"RtlStringCbCopyNW"}
-{"/rva":1076496,"/size":0,"/vaddr":6443527440,"@id":"_CTA2?AVbad_alloc@std@@"}
-{"/rva":1083368,"/size":0,"/vaddr":6443534312,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_appmodel_shellexecute_l1_1_0_dll"}
-{"/rva":1092028,"/size":0,"/vaddr":6443542972,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-util-l1-1-0"}
+{"/rva":797484,"/size":120,"/vaddr":6443248428,"@id":"RtlStringCbCopyNW"}
+{"/rva":1076512,"/size":0,"/vaddr":6443527456,"@id":"_CTA2?AVbad_alloc@std@@"}
+{"/rva":1083440,"/size":0,"/vaddr":6443534384,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_appmodel_shellexecute_l1_1_0_dll"}
+{"/rva":1092092,"/size":0,"/vaddr":6443543036,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-util-l1-1-0"}
 {"/rva":1111672,"/size":0,"/vaddr":6443562616,"@id":"__hmod__ext_ms_win_rtcore_gdi_rgn_l1_1_0_dll"}
 {"/rva":1167472,"/size":0,"/vaddr":6443618416,"@id":"__imp_CoCreateInstance"}
-{"/procedure_size":12,"/rva":821437,"/size":12,"/vaddr":6443272381,"@id":"`CDXGIOutput::GetOwnerDevice'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":827851,"/size":12,"/vaddr":6443278795,"@id":"`GetCompatString'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":822077,"/size":12,"/vaddr":6443273021,"@id":"`CDXGIOutput::GetOwnerDevice'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":828491,"/size":12,"/vaddr":6443279435,"@id":"`GetCompatString'::`1'::dtor$0"}
 {"/procedure_size":55,"/rva":341840,"/size":55,"/vaddr":6442792784,"@id":"`dynamic initializer for 's_ConstantBuffer''"}
 {"/rva":439588,"/size":12,"/vaddr":6442890532,"@id":"memset"}
-{"/rva":1084216,"/size":0,"/vaddr":6443535160,"@id":"ext-ms-win-appmodel-shellexecute-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":1084288,"/size":0,"/vaddr":6443535232,"@id":"ext-ms-win-appmodel-shellexecute-l1-1-0_NULL_THUNK_DATA_DLN"}

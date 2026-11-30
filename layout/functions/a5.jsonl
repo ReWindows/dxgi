@@ -6,9 +6,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":309360,"/size":188,"@id":"?MonitorEnumProc@CDXGIOutput@@CAHPEAUHMONITOR__@@PEAUHDC__@@PEAUtagRECT@@_J@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":601024,"/size":16,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":605056,"/size":32,"@id":"?SetPrivateDataInterface@CDXGISwapChain@@WLA@EAAJAEBU_GUID@@PEBUIUnknown@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":732176,"/size":48,"@id":"?_Delete_this@?$_Ref_count_obj2@VCGrfxPipelineState@RenderPassDx12@@@std@@EEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":841489,"/size":36,"@id":"AslFileMappingGetImageTypeEx$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":732816,"/size":48,"@id":"?_Delete_this@?$_Ref_count_obj2@VCGrfxPipelineState@RenderPassDx12@@@std@@EEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":842129,"/size":36,"@id":"AslFileMappingGetImageTypeEx$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":698696,"/size":812,"@id":"SdbpResolveMatchingFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":439370,"/size":12,"@id":"_initialize_narrow_environment"}
-{"/cfg_edges":[],"/instructions":[],"/rva":839025,"/size":50,"@id":"`CDXGIFactory::OnAltEnter'::`1'::catch$6"}
-{"/cfg_edges":[],"/instructions":[],"/rva":822480,"/size":12,"@id":"`CDXGISwapChain::CreateProxyFlipHelper'::`1'::dtor$7"}
+{"/cfg_edges":[],"/instructions":[],"/rva":839665,"/size":50,"@id":"`CDXGIFactory::OnAltEnter'::`1'::catch$6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":823120,"/size":12,"@id":"`CDXGISwapChain::CreateProxyFlipHelper'::`1'::dtor$7"}

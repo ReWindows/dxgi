@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":217968,"/size":40,"@id":"??1?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":582048,"/size":32,"@id":"?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WBAA@EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":448832,"/size":112,"@id":"?CopyBytesJump@CDetourDis@@IEAAPEAEPEBUCOPYENTRY@1@PEAE1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":756760,"/size":540,"@id":"?CreateOverlayResource@CShaderResourceBuilder@SREffectRenderPassDx12@@AEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":757400,"/size":540,"@id":"?CreateOverlayResource@CShaderResourceBuilder@SREffectRenderPassDx12@@AEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":654860,"/size":200,"@id":"?DXGICreateLightweightDeviceForAdapter@@YAJPEAUIDXGIAdapter@@_KPEAPEAUIDXGILightweightDevice@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":117528,"/size":100,"@id":"?DestroyOwnedBuffer@CDXGISwapChain@@KAXPEAUIUnknown@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":405376,"/size":592,"@id":"?EvaluateDynamicSwitch@CDXGIFactory@@AEAA?AU_DYNAMIC_SWITCH_DECISION@@XZ"}
@@ -21,7 +21,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":453746,"/size":18,"@id":"__imp_load_GetLayeredWindowAttributes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":459920,"/size":20,"@id":"__imp_load_ShellExecuteExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":454667,"/size":139,"@id":"__imp_load_UnregisterHotKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":840744,"/size":12,"@id":"`My_EnumDisplaySettingsExA'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":829426,"/size":12,"@id":"`wil::details_abi::FeatureStateData::ProcessShutdown'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":836088,"/size":12,"@id":"`winrt::impl::promise_base<std::experimental::coroutine_traits<winrt::Windows::Foundation::IAsyncAction,wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *>::promise_type,winrt::Windows::Foundation::IAsyncAction,void>::ErrorCode'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":841384,"/size":12,"@id":"`My_EnumDisplaySettingsExA'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":830066,"/size":12,"@id":"`wil::details_abi::FeatureStateData::ProcessShutdown'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":836728,"/size":12,"@id":"`winrt::impl::promise_base<std::experimental::coroutine_traits<winrt::Windows::Foundation::IAsyncAction,wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *>::promise_type,winrt::Windows::Foundation::IAsyncAction,void>::ErrorCode'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":368224,"/size":12,"@id":"wil::details::`dynamic initializer for 'g_processLocalData''"}

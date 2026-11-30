@@ -14,5 +14,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":458011,"/size":18,"@id":"__imp_load_DrvQueryAdapterPopulationUniqueness"}
 {"/cfg_edges":[],"/instructions":[],"/rva":460366,"/size":18,"@id":"__imp_load_GetWindowLongPtrA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":453589,"/size":18,"@id":"__imp_load_IsWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":832462,"/size":30,"@id":"`CDXGISwapChain::GetMultiplaneOverlayPriority'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":823152,"/size":34,"@id":"`MaximizedWindowedModeFullscreenEnabled'::`1'::catch$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":833102,"/size":30,"@id":"`CDXGISwapChain::GetMultiplaneOverlayPriority'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":823792,"/size":34,"@id":"`MaximizedWindowedModeFullscreenEnabled'::`1'::catch$1"}

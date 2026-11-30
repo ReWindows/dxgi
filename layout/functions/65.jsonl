@@ -15,7 +15,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":242128,"/size":1536,"@id":"?ResizeBuffers@CDXGISwapChain@@UEAAJIIIW4DXGI_FORMAT@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":384048,"/size":16,"@id":"?_GetEntries@?$CDXGIUseCountedDeviceSubObjectImpl@UIDXGISwapChain5@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":685464,"/size":52,"@id":"Feature_CompatPreallocatedVelocity55922075__private_IsEnabledDeviceUsageNoInline"}
-{"/cfg_edges":[],"/instructions":[],"/rva":817912,"/size":20,"@id":"Feature_EnsureVerBlockCanHoldFixedInfo__private_IsEnabledFallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":818552,"/size":20,"@id":"Feature_EnsureVerBlockCanHoldFixedInfo__private_IsEnabledFallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":456170,"/size":139,"@id":"__imp_load_D3DKMTAdjustFullscreenGamma"}
 {"/cfg_edges":[],"/instructions":[],"/rva":458029,"/size":18,"@id":"__imp_load_D3DKMTQueryVidPnExclusiveOwnership"}
 {"/cfg_edges":[],"/instructions":[],"/rva":433744,"/size":29,"@id":"initialize_legacy_wide_specifiers"}

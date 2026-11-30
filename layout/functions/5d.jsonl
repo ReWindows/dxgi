@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":284772,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_MARKDEVICEASERROR *)>"}
 {"/cfg_edges":[],"/instructions":[],"/rva":89552,"/size":40,"@id":"??$IsFlipModel@$0A@@CDXGISwapChain@@QEBA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":712848,"/size":128,"@id":"??$ReportFailure_NtStatus@$00@details@wil@@YAJPEAXIPEBD110J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":713488,"/size":128,"@id":"??$ReportFailure_NtStatus@$00@details@wil@@YAJPEAXIPEBD110J@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":488020,"/size":236,"@id":"??$StretchScanline@$0FH@$09@@YAXPEAEII0II@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":174572,"/size":68,"@id":"??$_Deallocate@$0BA@@std@@YAXPEAX_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":412136,"/size":172,"@id":"??$_Erase@PEAUHWND__@@@?$_Hash@V?$_Umap_traits@PEAUHWND__@@UDCompositionInfo@CLazyModule@@V?$_Uhash_compare@PEAUHWND__@@U?$hash@PEAUHWND__@@@std@@U?$equal_to@PEAUHWND__@@@3@@std@@V?$allocator@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@@5@$0A@@std@@@std@@AEAA_KAEBQEAUHWND__@@@Z"}
@@ -17,10 +17,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":233792,"/size":64,"@id":"?SyncIntervalToDDIFlipInterval@@YA?AW4D3DDDI_FLIPINTERVAL_TYPE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":176560,"/size":176,"@id":"?_Assign_grow@?$_Hash_vec@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@std@@@std@@@std@@QEAAX_KV?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@2@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":345424,"/size":80,"@id":"?_Lrotate@?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBKV?$function@$$A6AXXZ@std@@@std@@@std@@@std@@QEAAXPEAU?$_Tree_node@U?$pair@$$CBKV?$function@$$A6AXXZ@std@@@std@@PEAX@2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":733004,"/size":160,"@id":"?_Trim@?$vector@_NV?$allocator@_N@std@@@std@@QEAAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":817312,"/size":304,"@id":"AslpImageRvaToVa"}
+{"/cfg_edges":[],"/instructions":[],"/rva":733644,"/size":160,"@id":"?_Trim@?$vector@_NV?$allocator@_N@std@@@std@@QEAAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":817952,"/size":304,"@id":"AslpImageRvaToVa"}
 {"/cfg_edges":[],"/instructions":[],"/rva":694640,"/size":108,"@id":"SdbpCheckRuntimePlatform"}
 {"/cfg_edges":[],"/instructions":[],"/rva":843792,"/size":4080,"@id":"_guard_dispatch_icall$thunk$10345483385596137414"}
-{"/cfg_edges":[],"/instructions":[],"/rva":830951,"/size":19,"@id":"`CModule::CModule'::`1'::dtor$3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":829612,"/size":12,"@id":"`CUseCountedObject<CD3D12Resource>::CUseCountedObject<CD3D12Resource>'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":834326,"/size":54,"@id":"`wil::details::ResultFromCaughtException_CppWinRt'::`1'::catch$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":831591,"/size":19,"@id":"`CModule::CModule'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":830252,"/size":12,"@id":"`CUseCountedObject<CD3D12Resource>::CUseCountedObject<CD3D12Resource>'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":834966,"/size":54,"@id":"`wil::details::ResultFromCaughtException_CppWinRt'::`1'::catch$3"}

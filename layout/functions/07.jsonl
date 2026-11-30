@@ -5,6 +5,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":655060,"/size":104,"@id":"?DoesDeviceSupportWddm2@CDXGIIndirectSwapChain@@AEAA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":251420,"/size":160,"@id":"?RecordFeatureUsage@FeatureStateManager@details@wil@@QEAAXIW4wil_details_ServiceReportingKind@@_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":566736,"/size":144,"@id":"?get_Completed@?$produce@Upromise_type@?$coroutine_traits@UIAsyncAction@Foundation@Windows@winrt@@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@experimental@std@@UIAsyncAction@Foundation@Windows@winrt@@@impl@winrt@@UEAAHPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":813708,"/size":276,"@id":"AslpFileMakeBinVersionAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":814348,"/size":276,"@id":"AslpFileMakeBinVersionAttributes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":683952,"/size":52,"@id":"Feature_CompatPreallocatedVelocity55922052__private_IsEnabledDeviceUsageNoInline"}
-{"/cfg_edges":[],"/instructions":[],"/rva":832273,"/size":19,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":832913,"/size":19,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$8"}

@@ -10,14 +10,14 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":674668,"/size":356,"@id":"?OpenSharedResource1Extended@CD3D12Device@@QEAAJPEAXIAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":302180,"/size":88,"@id":"?ProxyBuffer@?$CFlipPresentToDWM@UCDXGISwapChainWrapper@@@@QEAAPEAUIDXGIResource@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":602704,"/size":32,"@id":"?Release@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WMI@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":745920,"/size":92,"@id":"?SetPassthrough@CSREffect@@UEAAJH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":746560,"/size":92,"@id":"?SetPassthrough@CSREffect@@UEAAJH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":460040,"/size":40,"@id":"?__scrt_throw_std_bad_alloc@@YAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":350128,"/size":55,"@id":"ATL::`dynamic initializer for '_AtlComModule''"}
-{"/cfg_edges":[],"/instructions":[],"/rva":789752,"/size":72,"@id":"AslPathWildcardFindClose"}
+{"/cfg_edges":[],"/instructions":[],"/rva":790392,"/size":72,"@id":"AslPathWildcardFindClose"}
 {"/cfg_edges":[],"/instructions":[],"/rva":684240,"/size":52,"@id":"Feature_CompatPreallocatedVelocity55922056__private_IsEnabledDeviceUsageNoInline"}
-{"/cfg_edges":[],"/instructions":[],"/rva":704640,"/size":140,"@id":"SdbpGetNextTagId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":704712,"/size":140,"@id":"SdbpGetNextTagId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":452652,"/size":139,"@id":"__imp_load_GetRegionData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":437156,"/size":676,"@id":"__isa_available_init"}
-{"/cfg_edges":[],"/instructions":[],"/rva":831261,"/size":40,"@id":"`CD3D12Device::OpenSharedResource1'::`1'::catch$4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":839597,"/size":12,"@id":"`CDXGISwapChain::WithChildDevice<long,<lambda_72ebb1e61c294d7c0a349f4bd1d25456> >'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":826660,"/size":77,"@id":"`FullscreenWatchdogThreadWorker'::`1'::catch$16"}
+{"/cfg_edges":[],"/instructions":[],"/rva":831901,"/size":40,"@id":"`CD3D12Device::OpenSharedResource1'::`1'::catch$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":840237,"/size":12,"@id":"`CDXGISwapChain::WithChildDevice<long,<lambda_72ebb1e61c294d7c0a349f4bd1d25456> >'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":827300,"/size":77,"@id":"`FullscreenWatchdogThreadWorker'::`1'::catch$16"}

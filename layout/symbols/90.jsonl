@@ -25,7 +25,7 @@
 {"/rva":684960,"/size":52,"/vaddr":6443135904,"@id":"Feature_CompatPreallocatedVelocity55922068__private_IsEnabledDeviceUsageNoInline"}
 {"/rva":1125368,"/size":0,"/vaddr":6443576312,"@id":"Feature_CompatPreallocatedVelocity55922071__private_featureState"}
 {"/rva":904656,"/size":0,"/vaddr":6443355600,"@id":"_GUID_ea828e37_ef99_4da2_88cd_ce3bcaffa576"}
-{"/rva":1076672,"/size":0,"/vaddr":6443527616,"@id":"_TI2?AVResultException@wil@@"}
+{"/rva":1076688,"/size":0,"/vaddr":6443527632,"@id":"_TI2?AVResultException@wil@@"}
 {"/rva":1168240,"/size":0,"/vaddr":6443619184,"@id":"__imp_RegisterUserSettingChangedCallback"}
 {"/rva":1007784,"/size":0,"/vaddr":6443458728,"@id":"__real@459c4000"}
 {"/rva":1168888,"/size":0,"/vaddr":6443619832,"@id":"ext-ms-win-rtcore-gdi-devcaps-l1-1-0_NULL_THUNK_DATA_DLA"}

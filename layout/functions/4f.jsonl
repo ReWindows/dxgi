@@ -1,14 +1,14 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":511720,"/size":180,"@id":"??$_Construct@$01PEBG@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEAAXQEBG_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":308328,"/size":220,"@id":"??0CETWEvent_IDXGIAdapter_CheckInterfaceSupport@@QEAA@PEAXAEBU_GUID@@PEB_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":750596,"/size":56,"@id":"??1?$unique_ptr@XUvirtualalloc_deleter@wil@@@wistd@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":751236,"/size":56,"@id":"??1?$unique_ptr@XUvirtualalloc_deleter@wil@@@wistd@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":374352,"/size":116,"@id":"?DriverSupportsOverlays@CD3D12Device@@UEAAHXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":592720,"/size":192,"@id":"?EnumWarpAdapter@CDXGIFactory@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":500528,"/size":48,"@id":"?GetDesc@CSourceBitsExistingDXGISurface@@UEAAXPEAUDXGI_SURFACE_DESC@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":732508,"/size":384,"@id":"?_Insert_x@?$vector@_NV?$allocator@_N@std@@@std@@QEAA_KV?$_Vb_const_iterator@U?$_Wrap_alloc@V?$allocator@I@std@@@std@@@2@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":733148,"/size":384,"@id":"?_Insert_x@?$vector@_NV?$allocator@_N@std@@@std@@QEAA_KV?$_Vb_const_iterator@U?$_Wrap_alloc@V?$allocator@I@std@@@std@@@2@_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":637212,"/size":116,"@id":"?ensure_data@?$tip_test@V?$merged_data@U_tip_DxgiEffectsTipTest@DxgiTipTests@@U12@@details@tip2@@@tip2@@AEBAAEAV?$com_ptr_t@V?$merged_data@U_tip_DxgiEffectsTipTest@DxgiTipTests@@U12@@details@tip2@@Uerr_returncode_policy@wil@@@wil@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":643384,"/size":60,"@id":"?write_type@output_archive@tson@@AEAA_N_NW4archive_marker@details@2@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":693216,"/size":752,"@id":"SdbpCheckMatchingWildcardFiles"}
 {"/cfg_edges":[],"/instructions":[],"/rva":452984,"/size":18,"@id":"__imp_load_DispatchMessageA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":438136,"/size":372,"@id":"__scrt_fastfail"}
-{"/cfg_edges":[],"/instructions":[],"/rva":832733,"/size":12,"@id":"`TComObject<CD3D12Device>::CreateInstance'::`1'::dtor$3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":839615,"/size":12,"@id":"`std::map<enum DX_DATABASE_QUERY_TYPE,DX_DATABASE_SETTING_CHANGE_CALLBACK,std::less<enum DX_DATABASE_QUERY_TYPE>,std::allocator<std::pair<enum DX_DATABASE_QUERY_TYPE const ,DX_DATABASE_SETTING_CHANGE_CALLBACK> > >::_Try_emplace<enum DX_DATABASE_QUERY_TYPE const &>'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":833373,"/size":12,"@id":"`TComObject<CD3D12Device>::CreateInstance'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":840255,"/size":12,"@id":"`std::map<enum DX_DATABASE_QUERY_TYPE,DX_DATABASE_SETTING_CHANGE_CALLBACK,std::less<enum DX_DATABASE_QUERY_TYPE>,std::allocator<std::pair<enum DX_DATABASE_QUERY_TYPE const ,DX_DATABASE_SETTING_CHANGE_CALLBACK> > >::_Try_emplace<enum DX_DATABASE_QUERY_TYPE const &>'::`1'::dtor$2"}

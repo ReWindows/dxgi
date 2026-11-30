@@ -13,5 +13,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":567544,"/size":12,"@id":"?load@?$_Atomic_storage@I$03@std@@QEBAIW4memory_order@2@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":567556,"/size":16,"@id":"?load@?$_Atomic_storage@W4AsyncStatus@Foundation@Windows@winrt@@$03@std@@QEBA?AW4AsyncStatus@Foundation@Windows@winrt@@W4memory_order@2@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":572244,"/size":12,"@id":"_tlgDefineProvider_annotation__Tlgg_hDXGITraceLoggingProviderProv"}
-{"/cfg_edges":[],"/instructions":[],"/rva":840085,"/size":12,"@id":"`CDXGILightweightDevice::CreateForAdapter'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":836183,"/size":51,"@id":"`FindGameConfigFromStoreAndFeatures'::`1'::catch$5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":840725,"/size":12,"@id":"`CDXGILightweightDevice::CreateForAdapter'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":836823,"/size":51,"@id":"`FindGameConfigFromStoreAndFeatures'::`1'::catch$5"}

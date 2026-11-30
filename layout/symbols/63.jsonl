@@ -27,11 +27,11 @@
 {"/rva":911248,"/size":0,"/vaddr":6443362192,"@id":"EventReportSwapChain"}
 {"/procedure_size":302,"/rva":370752,"/size":302,"/vaddr":6442821696,"@id":"ProxyWndProc"}
 {"/rva":430668,"/size":52,"/vaddr":6442881612,"@id":"SdbGetPathSystemSdb"}
-{"/rva":820592,"/size":0,"/vaddr":6443271536,"@id":"__chkstk"}
+{"/rva":821232,"/size":0,"/vaddr":6443272176,"@id":"__chkstk"}
 {"/rva":1112024,"/size":0,"/vaddr":6443562968,"@id":"__hmod__ext_ms_win_dx_dxdbhelper_l1_1_2_dll"}
 {"/rva":878416,"/size":0,"/vaddr":6443329360,"@id":"__imp_OpenSemaphoreW"}
 {"/rva":878176,"/size":0,"/vaddr":6443329120,"@id":"__imp_StrRStrIW"}
 {"/rva":889408,"/size":0,"/vaddr":6443340352,"@id":"__real@3f800000"}
-{"/procedure_size":12,"/rva":836847,"/size":12,"/vaddr":6443287791,"@id":"`CModule::ShowNotification'::`1'::dtor$2"}
-{"/procedure_size":30,"/rva":840930,"/size":30,"/vaddr":6443291874,"@id":"`RenderPassDx12::CRenderPassQuad::Initialize'::`1'::catch$2"}
-{"/procedure_size":12,"/rva":838284,"/size":12,"/vaddr":6443289228,"@id":"`winrt::impl::factory_cache_entry<winrt::Windows::Devices::Display::Internal::DisplayMuxAppPreference,winrt::Windows::Devices::Display::Internal::IDisplayMuxAppPreferenceFactory2>::call<<lambda_3064d8def775c34a153ac9d1100e8714> &>'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":837487,"/size":12,"/vaddr":6443288431,"@id":"`CModule::ShowNotification'::`1'::dtor$2"}
+{"/procedure_size":30,"/rva":841570,"/size":30,"/vaddr":6443292514,"@id":"`RenderPassDx12::CRenderPassQuad::Initialize'::`1'::catch$2"}
+{"/procedure_size":12,"/rva":838924,"/size":12,"/vaddr":6443289868,"@id":"`winrt::impl::factory_cache_entry<winrt::Windows::Devices::Display::Internal::DisplayMuxAppPreference,winrt::Windows::Devices::Display::Internal::IDisplayMuxAppPreferenceFactory2>::call<<lambda_3064d8def775c34a153ac9d1100e8714> &>'::`1'::dtor$0"}

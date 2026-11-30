@@ -8,7 +8,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":476120,"/size":456,"@id":"?DxSecurityAttributesCreate@@YAXPEAU_DX_SECURITY_ATTRIBUTES@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":676032,"/size":32,"@id":"?GetDevice@CD3D12Resource@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":372128,"/size":120,"@id":"?HasDDAClient@CDXGIOutput@@UEAAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":739216,"/size":508,"@id":"?RegisterCallback@CPaperWhiteBrightnessListener@@AEAAJV?$function@$$A6AXXZ@std@@AEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":739856,"/size":508,"@id":"?RegisterCallback@CPaperWhiteBrightnessListener@@AEAAJV?$function@$$A6AXXZ@std@@AEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":658768,"/size":16,"@id":"?Release@?$CComObject@VCDXGILightweightDevice@@@ATL@@W7EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":481376,"/size":32,"@id":"?SetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter5@@@@UEAAJAEBU_GUID@@IPEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":347392,"/size":64,"@id":"?SwapChainDeath@CDXGIFactory@@SAXPEAV1@PEAVCDXGISwapChain@@@Z"}

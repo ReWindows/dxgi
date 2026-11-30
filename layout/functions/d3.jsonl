@@ -7,9 +7,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":153112,"/size":548,"@id":"?FinalConstruct@CDXGIIndirectSwapChain@@QEAAXAEBUTConstructorArgs@1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":627504,"/size":16,"@id":"?QueryInterface@?$TComObject@VCD3D12Device@@@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":369904,"/size":16,"@id":"?_GetEntries@?$CDXGIResourceImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput6@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":813020,"/size":260,"@id":"AslpFileHasActiveMarkWrapper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":813660,"/size":260,"@id":"AslpFileHasActiveMarkWrapper"}
 {"/cfg_edges":[],"/instructions":[],"/rva":437052,"/size":104,"@id":"__GSHandlerCheckCommon"}
 {"/cfg_edges":[],"/instructions":[],"/rva":457166,"/size":18,"@id":"__imp_load_CoIncrementMTAUsage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":460312,"/size":18,"@id":"__imp_load_GetPropW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":836152,"/size":25,"@id":"`FindGameConfigFromStoreAndFeatures'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":837513,"/size":12,"@id":"`winrt::impl::resume_apartment_on_threadpool'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":836792,"/size":25,"@id":"`FindGameConfigFromStoreAndFeatures'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":838153,"/size":12,"@id":"`winrt::impl::resume_apartment_on_threadpool'::`1'::dtor$0"}

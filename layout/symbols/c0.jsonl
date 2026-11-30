@@ -1,14 +1,14 @@
 {"/procedure_size":191,"/rva":326112,"/size":191,"/vaddr":6442777056,"@id":"<lambda_7f06873cfc7caffe38a265eafd58a136>::operator()<long (__cdecl*)(_D3DKMT_OPENADAPTERFROMDEVICENAME *)>"}
 {"/rva":152184,"/size":196,"/vaddr":6442603128,"@id":"??0?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@QEAA@PEAXAEBUTConstructorArgs@CDXGIIndirectSwapChain@@PEAUILockOwner@@AEBU_GUID@@PEAPEAX@Z"}
 {"/rva":310448,"/size":0,"/vaddr":6442761392,"@id":"??1?$CComPtr@UIDXGIObject@@@ATL@@QEAA@XZ"}
-{"/rva":724132,"/size":40,"/vaddr":6443175076,"@id":"??4?$_Vb_reference@U?$_Wrap_alloc@V?$allocator@I@std@@@std@@@std@@QEAAAEAV01@_N@Z"}
+{"/rva":724772,"/size":40,"/vaddr":6443175716,"@id":"??4?$_Vb_reference@U?$_Wrap_alloc@V?$allocator@I@std@@@std@@@std@@QEAAAEAV01@_N@Z"}
 {"/rva":1005304,"/size":0,"/vaddr":6443456248,"@id":"??_C@_0BG@HGDCKIPM@AslpFileGetExeWrapper@"}
 {"/rva":965632,"/size":0,"/vaddr":6443416576,"@id":"??_C@_0BJ@FOFGNME@reason?3?3pref_not_honored@"}
-{"/rva":942224,"/size":0,"/vaddr":6443393168,"@id":"??_C@_0BK@BHKCJLNO@Can?8t?5get?5the?5name?5string@"}
+{"/rva":942352,"/size":0,"/vaddr":6443393296,"@id":"??_C@_0BK@BHKCJLNO@Can?8t?5get?5the?5name?5string@"}
 {"/rva":891592,"/size":0,"/vaddr":6443342536,"@id":"??_C@_0CB@HBKKKJEC@D3DKMTRemoveSurfaceFromSwapChai@"}
 {"/rva":936224,"/size":0,"/vaddr":6443387168,"@id":"??_C@_0CF@BEDMFANE@Failed?5to?5check?5file?5attributes@"}
 {"/rva":903744,"/size":0,"/vaddr":6443354688,"@id":"??_C@_0EM@LJEEEFBC@onecoreuap?2windows?2directx?2dxg?2@"}
-{"/rva":940824,"/size":0,"/vaddr":6443391768,"@id":"??_C@_1BG@OGGJFFOD@?$AAA?$AAp?$AAp?$AAP?$AAa?$AAt?$AAc?$AAh?$AA6?$AA4@"}
+{"/rva":940960,"/size":0,"/vaddr":6443391904,"@id":"??_C@_1BG@OGGJFFOD@?$AAA?$AAp?$AAp?$AAP?$AAa?$AAt?$AAc?$AAh?$AA6?$AA4@"}
 {"/rva":967128,"/size":0,"/vaddr":6443418072,"@id":"??_C@_1DM@PBHBLMGN@?$AAD?$AAX?$AAG?$AAI?$AA?5?$AAE?$AAf?$AAf?$AAe?$AAc?$AAt?$AA?5?$AAc?$AAo?$AAm@"}
 {"/rva":902352,"/size":0,"/vaddr":6443353296,"@id":"??_C@_1FE@CCFODBMH@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAc?$AAo?$AAr?$AAe@"}
 {"/rva":919984,"/size":0,"/vaddr":6443370928,"@id":"??_C@_1GG@NLJEKKOH@?$AAS?$AAO?$AAF?$AAT?$AAW?$AAA?$AAR?$AAE?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs@"}
@@ -21,10 +21,10 @@
 {"/rva":319460,"/size":320,"/vaddr":6442770404,"@id":"?_Insert_node@?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBU_LUID@@_N@std@@@std@@@std@@QEAAPEAU?$_Tree_node@U?$pair@$$CBU_LUID@@_N@std@@PEAX@2@U?$_Tree_id@PEAU?$_Tree_node@U?$pair@$$CBU_LUID@@_N@std@@PEAX@std@@@2@QEAU32@@Z"}
 {"/rva":34388,"/size":128,"/vaddr":6442485332,"@id":"?resize@?$vector@UDISPLAYCONFIG_PATH_INFO@@V?$allocator@UDISPLAYCONFIG_PATH_INFO@@@std@@@std@@QEAAX_K@Z"}
 {"/rva":1183752,"/size":0,"/vaddr":6443634696,"@id":"?s_pbModuleEnd@CDetourDis@@1PEAEEA"}
-{"/rva":787864,"/size":52,"/vaddr":6443238808,"@id":"Feature_261863737__private_IsEnabledDeviceUsageNoInline"}
-{"/rva":1079640,"/size":0,"/vaddr":6443530584,"@id":"Feature_CompatPreallocatedVelocity55922073__private_descriptor"}
+{"/rva":788504,"/size":52,"/vaddr":6443239448,"@id":"Feature_261863737__private_IsEnabledDeviceUsageNoInline"}
+{"/rva":1079656,"/size":0,"/vaddr":6443530600,"@id":"Feature_CompatPreallocatedVelocity55922073__private_descriptor"}
 {"/rva":933592,"/size":0,"/vaddr":6443384536,"@id":"Feature_SdbValidateRootTagsOnOpen_logged_traits"}
-{"/rva":1077440,"/size":0,"/vaddr":6443528384,"@id":"_CTA2?AUhresult_class_not_available@winrt@@"}
-{"/procedure_size":30,"/rva":840577,"/size":30,"/vaddr":6443291521,"@id":"`CD3D12Device::OpenSharedResource1Extended'::`1'::dtor$1"}
-{"/procedure_size":12,"/rva":824182,"/size":12,"/vaddr":6443275126,"@id":"`CDXGISwapChain::ScenarioResizeTarget'::`1'::dtor$2"}
-{"/rva":1084128,"/size":0,"/vaddr":6443535072,"@id":"api-ms-win-shlwapi-winrt-storage-l1-1-1_NULL_THUNK_DATA_DLN"}
+{"/rva":1077456,"/size":0,"/vaddr":6443528400,"@id":"_CTA2?AUhresult_class_not_available@winrt@@"}
+{"/procedure_size":30,"/rva":841217,"/size":30,"/vaddr":6443292161,"@id":"`CD3D12Device::OpenSharedResource1Extended'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":824822,"/size":12,"/vaddr":6443275766,"@id":"`CDXGISwapChain::ScenarioResizeTarget'::`1'::dtor$2"}
+{"/rva":1084200,"/size":0,"/vaddr":6443535144,"@id":"api-ms-win-shlwapi-winrt-storage-l1-1-1_NULL_THUNK_DATA_DLN"}

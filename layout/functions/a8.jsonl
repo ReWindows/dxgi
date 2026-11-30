@@ -12,11 +12,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":393632,"/size":152,"@id":"?SupportsOverlays@CDXGIOutput@@UEAAHXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":383888,"/size":64,"@id":"?_Calculate_growth@?$vector@PEAXV?$allocator@PEAX@std@@@std@@AEBA_K_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":563396,"/size":88,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_CompatShimLogging@@@details@wil@@QEAA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":786772,"/size":340,"@id":"AslEnvGetSystem32DirPathBuf"}
-{"/cfg_edges":[],"/instructions":[],"/rva":798692,"/size":188,"@id":"AslRegistryEnumKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":787412,"/size":340,"@id":"AslEnvGetSystem32DirPathBuf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":799332,"/size":188,"@id":"AslRegistryEnumKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":427660,"/size":204,"@id":"AslpFileGetImageNtHeader"}
-{"/cfg_edges":[],"/instructions":[],"/rva":830034,"/size":47,"@id":"`CDXGISwapChain::HybridInfo::HybridInfo'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":826624,"/size":12,"@id":"`CDXGISwapChain::PrepareWindowedBltPresent'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":831001,"/size":19,"@id":"`CModule::CModule'::`1'::dtor$5"}
-{"/cfg_edges":[],"/instructions":[],"/rva":836034,"/size":12,"@id":"`EnsurePackageRegistered'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":841744,"/size":12,"@id":"`GetCompatString'::`2'::`dynamic atexit destructor for 's_cachedFull''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":830674,"/size":47,"@id":"`CDXGISwapChain::HybridInfo::HybridInfo'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":827264,"/size":12,"@id":"`CDXGISwapChain::PrepareWindowedBltPresent'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":831641,"/size":19,"@id":"`CModule::CModule'::`1'::dtor$5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":836674,"/size":12,"@id":"`EnsurePackageRegistered'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":842384,"/size":12,"@id":"`GetCompatString'::`2'::`dynamic atexit destructor for 's_cachedFull''"}

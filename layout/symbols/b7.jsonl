@@ -4,9 +4,9 @@
 {"/rva":370692,"/size":60,"/vaddr":6442821636,"@id":"??1SyncLockShared@Details@Wrappers@WRL@Microsoft@@QEAA@XZ"}
 {"/rva":996792,"/size":0,"/vaddr":6443447736,"@id":"??_C@_0BE@MJPLEBLE@AslEnvExpandStrings@"}
 {"/rva":928336,"/size":0,"/vaddr":6443379280,"@id":"??_C@_0BE@MKGNOLED@ASTC_6X5_UNORM_SRGB@"}
-{"/rva":942872,"/size":0,"/vaddr":6443393816,"@id":"??_C@_0DH@GKPGDJOL@No?5expand?5callback?5method?5set?4?5@"}
-{"/rva":742336,"/size":64,"/vaddr":6443193280,"@id":"??_GCSREffectDx12@@UEAAPEAXI@Z"}
-{"/rva":724608,"/size":192,"/vaddr":6443175552,"@id":"?Cleanup@CRenderPassQuad@RenderPassDx12@@QEAAX_N@Z"}
+{"/rva":943000,"/size":0,"/vaddr":6443393944,"@id":"??_C@_0DH@GKPGDJOL@No?5expand?5callback?5method?5set?4?5@"}
+{"/rva":742976,"/size":64,"/vaddr":6443193920,"@id":"??_GCSREffectDx12@@UEAAPEAXI@Z"}
+{"/rva":725248,"/size":192,"/vaddr":6443176192,"@id":"?Cleanup@CRenderPassQuad@RenderPassDx12@@QEAAX_N@Z"}
 {"/rva":339848,"/size":532,"/vaddr":6442790792,"@id":"?CreateWindowedProxyWorker@CDXGISwapChain@@IEAAXPEBIIAEBUBACK_BUFFER_DESC@@@Z"}
 {"/rva":219036,"/size":1792,"/vaddr":6442669980,"@id":"?FinalRelease@CDXGISwapChain@@QEAAXXZ"}
 {"/rva":392704,"/size":0,"/vaddr":6442843648,"@id":"?GetSharedHandle@?$CDXGIResourceImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput6@@@@UEAAJPEA_K@Z"}
@@ -23,7 +23,7 @@
 {"/rva":877432,"/size":0,"/vaddr":6443328376,"@id":"__imp_RaiseException"}
 {"/rva":456345,"/size":139,"/vaddr":6442907289,"@id":"__imp_load_D3DKMTSetProperties"}
 {"/rva":908352,"/size":0,"/vaddr":6443359296,"@id":"__sz_ext_ms_win_ntuser_windowclass_l1_1_0_dll"}
-{"/procedure_size":47,"/rva":823745,"/size":47,"/vaddr":6443274689,"@id":"`CDXGISwapChain::CreateBuffers'::`1'::catch$8"}
-{"/procedure_size":12,"/rva":828488,"/size":12,"/vaddr":6443279432,"@id":"`CDXGISwapChain::GetContainingOutputImpl'::`1'::dtor$3"}
-{"/rva":1084200,"/size":0,"/vaddr":6443535144,"@id":"ext-ms-onecore-dcomp-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/procedure_size":47,"/rva":824385,"/size":47,"/vaddr":6443275329,"@id":"`CDXGISwapChain::CreateBuffers'::`1'::catch$8"}
+{"/procedure_size":12,"/rva":829128,"/size":12,"/vaddr":6443280072,"@id":"`CDXGISwapChain::GetContainingOutputImpl'::`1'::dtor$3"}
+{"/rva":1084272,"/size":0,"/vaddr":6443535216,"@id":"ext-ms-onecore-dcomp-l1-1-0_NULL_THUNK_DATA_DLN"}
 {"/rva":1168392,"/size":0,"/vaddr":6443619336,"@id":"ext-ms-win-ntuser-keyboard-l1-1-0_NULL_THUNK_DATA_DLA"}

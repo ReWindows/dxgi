@@ -9,8 +9,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":303148,"/size":100,"@id":"?Retrieve@CPrivateData@@QEBAXPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":567264,"/size":28,"@id":"?get_local_iids@?$implements@Upromise_type@?$coroutine_traits@UIAsyncAction@Foundation@Windows@winrt@@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@experimental@std@@UIAsyncAction@Foundation@Windows@winrt@@UIAsyncInfo@678@@winrt@@UEBA?AU?$pair@IPEBUguid@winrt@@@std@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":429088,"/size":120,"@id":"AslFileFreeAttributes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":709252,"/size":84,"@id":"SdbpRemoveSDBLookupEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":709892,"/size":84,"@id":"SdbpRemoveSDBLookupEntry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":436520,"/size":108,"@id":"_Init_thread_header"}
 {"/cfg_edges":[],"/instructions":[],"/rva":435148,"/size":48,"@id":"__scrt_dllmain_crt_thread_attach"}
-{"/cfg_edges":[],"/instructions":[],"/rva":827320,"/size":108,"@id":"`CDXGIFactory::EnumAdapterImpl'::`1'::catch$10"}
-{"/cfg_edges":[],"/instructions":[],"/rva":829035,"/size":12,"@id":"`CDXGISwapChain::EffectsInfo::WaitForIdle'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":827960,"/size":108,"@id":"`CDXGIFactory::EnumAdapterImpl'::`1'::catch$10"}
+{"/cfg_edges":[],"/instructions":[],"/rva":829675,"/size":12,"@id":"`CDXGISwapChain::EffectsInfo::WaitForIdle'::`1'::dtor$0"}

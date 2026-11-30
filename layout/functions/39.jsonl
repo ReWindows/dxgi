@@ -9,6 +9,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":685248,"/size":52,"@id":"Feature_CompatPreallocatedVelocity55922072__private_IsEnabledDeviceUsageNoInline"}
 {"/cfg_edges":[],"/instructions":[],"/rva":210236,"/size":200,"@id":"TraceLoggingRegisterEx_EtwEventRegister_EtwEventSetInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":456816,"/size":18,"@id":"__imp_load_GetCurrentPackageFamilyName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":830834,"/size":43,"@id":"`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC>'::`1'::catch$4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":824037,"/size":60,"@id":"`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::catch$26"}
+{"/cfg_edges":[],"/instructions":[],"/rva":831474,"/size":43,"@id":"`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC>'::`1'::catch$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":824677,"/size":60,"@id":"`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::catch$26"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10480,"/size":16,"@id":"tip2::details::`dynamic initializer for 'g_header_init_tip_initialize_exceptions''"}

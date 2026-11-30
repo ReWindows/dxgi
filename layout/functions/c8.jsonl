@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":291708,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_QUERYADAPTERINFO const *)>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":721088,"/size":1076,"@id":"??$_Copy_vbool@V?$_Vb_iterator@U?$_Wrap_alloc@V?$allocator@I@std@@@std@@@std@@V12@@std@@YA?AV?$_Vb_iterator@U?$_Wrap_alloc@V?$allocator@I@std@@@std@@@0@V10@00@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":721728,"/size":1076,"@id":"??$_Copy_vbool@V?$_Vb_iterator@U?$_Wrap_alloc@V?$allocator@I@std@@@std@@@std@@V12@@std@@YA?AV?$_Vb_iterator@U?$_Wrap_alloc@V?$allocator@I@std@@@std@@@0@V10@00@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":75016,"/size":432,"@id":"??$_Emplace_reallocate@AEBUSOutputDesc@@@?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@AEAAPEAUSOutputDesc@@QEAU2@AEBU2@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":575836,"/size":88,"@id":"??$com_query@UIProcessHandleWrapperFactory@Internal@Handles@Foundation@Windows@@PEAUIUnknown@@@wil@@YA?AV?$com_ptr_t@UIProcessHandleWrapperFactory@Internal@Handles@Foundation@Windows@@Uerr_exception_policy@wil@@@0@$$QEAPEAUIUnknown@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":250360,"/size":288,"@id":"??0UsageIndexes@details_abi@wil@@QEAA@XZ"}
@@ -11,6 +11,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":319080,"/size":60,"@id":"?attach@UniqueHMODULE@@QEAAXPEAUHINSTANCE__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":437016,"/size":36,"@id":"__GSHandlerCheck"}
 {"/cfg_edges":[],"/instructions":[],"/rva":454299,"/size":18,"@id":"__imp_load_SetWindowLongA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":838530,"/size":12,"@id":"`<lambda_90af1088b8d25291c5793fec8f4e12c6>::operator()'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":821290,"/size":12,"@id":"`CDXGIOutput::TakeOwnershipImpl'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":822128,"/size":48,"@id":"`CDXGISwapChain::PresentImplCore'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":839170,"/size":12,"@id":"`<lambda_90af1088b8d25291c5793fec8f4e12c6>::operator()'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":821930,"/size":12,"@id":"`CDXGIOutput::TakeOwnershipImpl'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":822768,"/size":48,"@id":"`CDXGISwapChain::PresentImplCore'::`1'::dtor$1"}

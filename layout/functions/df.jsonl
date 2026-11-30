@@ -14,5 +14,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":429272,"/size":56,"@id":"AslPathGetFileNamePart"}
 {"/cfg_edges":[],"/instructions":[],"/rva":685444,"/size":20,"@id":"Feature_CompatPreallocatedVelocity55922074__private_IsEnabledFallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":277364,"/size":83,"@id":"RtlStringCopyWorkerW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":796964,"/size":40,"@id":"RtlUShortAdd"}
+{"/cfg_edges":[],"/instructions":[],"/rva":797604,"/size":40,"@id":"RtlUShortAdd"}
 {"/cfg_edges":[],"/instructions":[],"/rva":451831,"/size":139,"@id":"__imp_load_SelectObject"}

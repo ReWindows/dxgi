@@ -12,13 +12,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":606740,"/size":48,"@id":"?_Bump_erased@_Range_eraser@?$_Hash@V?$_Umap_traits@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@Vany@std@@V?$_Uhash_compare@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@U?$hash@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@std@@U?$equal_to@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@5@@5@V?$allocator@U?$pair@QEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@Vany@std@@@std@@@5@$0A@@std@@@std@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":347824,"/size":120,"@id":"?_Cache@CComObjectRootBase@ATL@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":347016,"/size":56,"@id":"?_Calculate_growth@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@CA_K_K00@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":733288,"/size":292,"@id":"?erase@?$vector@_NV?$allocator@_N@std@@@std@@QEAA?AV?$_Vb_iterator@U?$_Wrap_alloc@V?$allocator@I@std@@@std@@@2@V?$_Vb_const_iterator@U?$_Wrap_alloc@V?$allocator@I@std@@@std@@@2@0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":799748,"/size":344,"@id":"AslStringAnsiToUnicode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":733928,"/size":292,"@id":"?erase@?$vector@_NV?$allocator@_N@std@@@std@@QEAA?AV?$_Vb_iterator@U?$_Wrap_alloc@V?$allocator@I@std@@@std@@@2@V?$_Vb_const_iterator@U?$_Wrap_alloc@V?$allocator@I@std@@@std@@@2@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":800388,"/size":344,"@id":"AslStringAnsiToUnicode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":685732,"/size":20,"@id":"Feature_CompatPreallocatedVelocity55922078__private_IsEnabledFallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":276096,"/size":176,"@id":"SdbGetStringTagPtr"}
 {"/cfg_edges":[],"/instructions":[],"/rva":682020,"/size":236,"@id":"SdbGuestTargetPlatformFlagsToRuntimePlatformFlags"}
 {"/cfg_edges":[],"/instructions":[],"/rva":439456,"/size":12,"@id":"_o__wcsicmp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":823727,"/size":12,"@id":"`<lambda_d254e9632de685c8c421165889285038>::operator()'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":832135,"/size":16,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":824367,"/size":12,"@id":"`<lambda_d254e9632de685c8c421165889285038>::operator()'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":832775,"/size":16,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":142268,"/size":26,"@id":"`CDXGIAdapter::EnumOutputs2'::`2'::SAPIETWHelper::~SAPIETWHelper"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10448,"/size":25,"@id":"`dynamic initializer for 'wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::s_apartmentStorage''"}

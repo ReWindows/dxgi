@@ -12,6 +12,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":346104,"/size":104,"@id":"?Validate@?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAHAAFH@@@V?$Valid@$0IAAHAAAO@@@V?$Valid@$0IIHKAAAB@@@V?$Valid@$0IIHKAAAF@@@V?$Valid@$0IIHGABHM@@@V?$Valid@$0IIHLAAAC@@@V?$Valid@$0IIHKAACC@@@V?$Valid@$0IIHGAIGK@@@V?$Valid@$0IIHGAIHK@@@V?$Valid@$0IIHKAACF@@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@@@SA_NI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":333632,"/size":148,"@id":"?WaitForFence@WaitableFence@RenderPassDx12@@QEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":568480,"/size":52,"@id":"?put_Completed@?$produce@Upromise_type@?$coroutine_traits@UIAsyncAction@Foundation@Windows@winrt@@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@experimental@std@@UIAsyncAction@Foundation@Windows@winrt@@@impl@winrt@@UEAAHPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":785196,"/size":40,"@id":"?reset@?$com_ptr_t@V?$merged_data@U_tip_DxgiSrPerfModeTest@DxgiTipTests@@U12@@details@tip2@@Uerr_returncode_policy@wil@@@wil@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":785836,"/size":40,"@id":"?reset@?$com_ptr_t@V?$merged_data@U_tip_DxgiSrPerfModeTest@DxgiTipTests@@U12@@details@tip2@@Uerr_returncode_policy@wil@@@wil@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":452248,"/size":18,"@id":"__imp_load_SetStretchBltMode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":434364,"/size":295,"@id":"dllmain_dispatch"}

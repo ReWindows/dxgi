@@ -28,7 +28,7 @@
 {"/rva":910360,"/size":0,"/vaddr":6443361304,"@id":"DIRECTSR_EXT_CPUVA"}
 {"/rva":1125424,"/size":0,"/vaddr":6443576368,"@id":"Feature_CompatPreallocatedVelocity55922063__private_featureState"}
 {"/rva":1123864,"/size":0,"/vaddr":6443574808,"@id":"Feature_CompatPreallocatedVelocity55922073__private_reporting"}
-{"/rva":1078784,"/size":0,"/vaddr":6443529728,"@id":"Feature_DXGI_1_7_API__descriptor"}
+{"/rva":1078800,"/size":0,"/vaddr":6443529744,"@id":"Feature_DXGI_1_7_API__descriptor"}
 {"/rva":31784,"/size":200,"/vaddr":6442482728,"@id":"McTemplateU0pqqqqqq_EtwEventWriteTransfer"}
 {"/procedure_size":55,"/rva":216236,"/size":55,"/vaddr":6442667180,"@id":"ScopeExit<<lambda_cb495fc412b160a1037eb8bc6b3a731b> >::~ScopeExit<<lambda_cb495fc412b160a1037eb8bc6b3a731b> >"}
 {"/rva":879344,"/size":0,"/vaddr":6443330288,"@id":"__imp_InitializeSecurityDescriptor"}
@@ -40,9 +40,9 @@
 {"/rva":1021176,"/size":0,"/vaddr":6443472120,"@id":"__rtc_tzz"}
 {"/rva":438100,"/size":16,"/vaddr":6442889044,"@id":"__scrt_get_dyn_tls_init_callback"}
 {"/rva":905744,"/size":0,"/vaddr":6443356688,"@id":"_pDefaultRawDllMain"}
-{"/procedure_size":12,"/rva":831361,"/size":12,"/vaddr":6443282305,"@id":"`CD3D12Device::GetCaps'::`1'::dtor$1"}
-{"/procedure_size":12,"/rva":821716,"/size":12,"/vaddr":6443272660,"@id":"`CDXGISwapChain::AddUseBuffer'::`1'::dtor$0"}
-{"/procedure_size":30,"/rva":824443,"/size":30,"/vaddr":6443275387,"@id":"`CDXGISwapChain::CPrepWin32Sentinel::~CPrepWin32Sentinel'::`1'::catch$2"}
-{"/procedure_size":32,"/rva":833392,"/size":32,"/vaddr":6443284336,"@id":"`GetPayloadSectionFromModule'::`1'::filt$0"}
-{"/procedure_size":12,"/rva":829954,"/size":12,"/vaddr":6443280898,"@id":"`std::_Hash<std::_Umap_traits<SGuid,CPrivateData,std::_Uhash_compare<SGuid,std::hash<SGuid>,std::equal_to<SGuid> >,std::allocator<std::pair<SGuid const ,CPrivateData> >,0> >::emplace<std::pair<_GUID,CPrivateData> >'::`1'::dtor$1"}
-{"/procedure_size":12,"/rva":838374,"/size":12,"/vaddr":6443289318,"@id":"`std::_Hash<std::_Umap_traits<wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *,std::any,std::_Uhash_compare<wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *,std::hash<wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *>,std::equal_to<wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *> >,std::allocator<std::pair<wil::details::apartment_variable_base<1,wil::apartment_variable_platform> * const,std::any> >,0> >::emplace<std::pair<wil::details::apartment_variable_base<1,wil::apartment_variable_platform> * const,std::any> >'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":832001,"/size":12,"/vaddr":6443282945,"@id":"`CD3D12Device::GetCaps'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":822356,"/size":12,"/vaddr":6443273300,"@id":"`CDXGISwapChain::AddUseBuffer'::`1'::dtor$0"}
+{"/procedure_size":30,"/rva":825083,"/size":30,"/vaddr":6443276027,"@id":"`CDXGISwapChain::CPrepWin32Sentinel::~CPrepWin32Sentinel'::`1'::catch$2"}
+{"/procedure_size":32,"/rva":834032,"/size":32,"/vaddr":6443284976,"@id":"`GetPayloadSectionFromModule'::`1'::filt$0"}
+{"/procedure_size":12,"/rva":830594,"/size":12,"/vaddr":6443281538,"@id":"`std::_Hash<std::_Umap_traits<SGuid,CPrivateData,std::_Uhash_compare<SGuid,std::hash<SGuid>,std::equal_to<SGuid> >,std::allocator<std::pair<SGuid const ,CPrivateData> >,0> >::emplace<std::pair<_GUID,CPrivateData> >'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":839014,"/size":12,"/vaddr":6443289958,"@id":"`std::_Hash<std::_Umap_traits<wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *,std::any,std::_Uhash_compare<wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *,std::hash<wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *>,std::equal_to<wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *> >,std::allocator<std::pair<wil::details::apartment_variable_base<1,wil::apartment_variable_platform> * const,std::any> >,0> >::emplace<std::pair<wil::details::apartment_variable_base<1,wil::apartment_variable_platform> * const,std::any> >'::`1'::dtor$1"}

@@ -12,12 +12,12 @@
 {"/rva":377024,"/size":0,"/vaddr":6442827968,"@id":"?on_result@?$merged_data@U_tip_DxgiEffectsTipTest@DxgiTipTests@@U12@@details@tip2@@EEAAXAEBUTipReportingInfo@@@Z"}
 {"/rva":569716,"/size":12,"/vaddr":6443020660,"@id":"?store@?$_Atomic_storage@W4AsyncStatus@Foundation@Windows@winrt@@$03@std@@QEAAXW4AsyncStatus@Foundation@Windows@winrt@@W4memory_order@2@@Z"}
 {"/rva":186304,"/size":3048,"/vaddr":6442637248,"@id":"DXGIReportAdapterConfiguration"}
-{"/rva":1079472,"/size":0,"/vaddr":6443530416,"@id":"Feature_CompatPreallocatedVelocity55922076__private_descriptor"}
-{"/rva":1080760,"/size":0,"/vaddr":6443531704,"@id":"Feature_EnsureVerBlockCanHoldFixedInfo__private_descriptor"}
+{"/rva":1079488,"/size":0,"/vaddr":6443530432,"@id":"Feature_CompatPreallocatedVelocity55922076__private_descriptor"}
+{"/rva":1080776,"/size":0,"/vaddr":6443531720,"@id":"Feature_EnsureVerBlockCanHoldFixedInfo__private_descriptor"}
 {"/rva":933688,"/size":0,"/vaddr":6443384632,"@id":"Feature_Standalone_26_08_NonSec_logged_traits"}
 {"/procedure_size":115,"/rva":202528,"/size":115,"/vaddr":6442653472,"@id":"GetSwapChainFromHwnd"}
 {"/rva":423684,"/size":140,"/vaddr":6442874628,"@id":"McTemplateU0ppF6_EtwEventWriteTransfer"}
 {"/rva":1111720,"/size":0,"/vaddr":6443562664,"@id":"__hmod__ext_ms_win_ntuser_sysparams_ext_l1_1_1_dll"}
 {"/rva":1169008,"/size":0,"/vaddr":6443619952,"@id":"__imp_SetProcessDpiAwarenessInternal"}
 {"/rva":908592,"/size":0,"/vaddr":6443359536,"@id":"__sz_ext_ms_win_rtcore_ntuser_dpi_l1_1_0_dll"}
-{"/procedure_size":12,"/rva":838548,"/size":12,"/vaddr":6443289492,"@id":"`<lambda_90af1088b8d25291c5793fec8f4e12c6>::operator()'::`1'::dtor$2"}
+{"/procedure_size":12,"/rva":839188,"/size":12,"/vaddr":6443290132,"@id":"`<lambda_90af1088b8d25291c5793fec8f4e12c6>::operator()'::`1'::dtor$2"}

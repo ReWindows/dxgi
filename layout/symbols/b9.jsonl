@@ -12,16 +12,16 @@
 {"/rva":913440,"/size":0,"/vaddr":6443364384,"@id":"??_C@_0BK@KCCCKDGG@IsInternalTopology?5failed@"}
 {"/rva":932168,"/size":0,"/vaddr":6443383112,"@id":"??_C@_0BN@HINDECJ@SdbpGetBinaryRuntimePlatform@"}
 {"/rva":887888,"/size":0,"/vaddr":6443338832,"@id":"??_C@_0BN@OEIKNGKM@OsThunkDDIGetDisplayModeList@"}
-{"/rva":941584,"/size":0,"/vaddr":6443392528,"@id":"??_C@_0BP@KPCJCHPL@AslStringDuplicate?5failed?5?$FL?$CFx?$FN@"}
+{"/rva":941720,"/size":0,"/vaddr":6443392664,"@id":"??_C@_0BP@KPCJCHPL@AslStringDuplicate?5failed?5?$FL?$CFx?$FN@"}
 {"/rva":912752,"/size":0,"/vaddr":6443363696,"@id":"??_C@_0CH@HELKHJEI@onecore?2internal?2sdk?2inc?2wil?1St@"}
 {"/rva":934592,"/size":0,"/vaddr":6443385536,"@id":"??_C@_1CM@EHGFELKK@?$AAd?$AAb?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AAD?$AAe?$AAf?$AAa?$AAu@"}
-{"/rva":742400,"/size":64,"/vaddr":6443193344,"@id":"??_GCSREffectImpl@@UEAAPEAXI@Z"}
+{"/rva":743040,"/size":64,"/vaddr":6443193984,"@id":"??_GCSREffectImpl@@UEAAPEAXI@Z"}
 {"/rva":523112,"/size":0,"/vaddr":6442974056,"@id":"?AddRef@?$root_implements@UApartmentObserver@?1??ensure_current_apartment_variables@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@QEAAPEAUapartment_variable_storage@345@XZ@UIApartmentShutdown@@@impl@winrt@@QEAAIXZ"}
 {"/rva":448688,"/size":64,"/vaddr":6442899632,"@id":"?CopyBytesSegment@CDetourDis@@IEAAPEAEPEBUCOPYENTRY@1@PEAE1@Z"}
 {"/rva":532396,"/size":332,"/vaddr":6442983340,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_AutoSR_ShellExecAsync@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
 {"/rva":535052,"/size":332,"/vaddr":6442985996,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_TestLoc02@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
 {"/rva":395980,"/size":348,"/vaddr":6442846924,"@id":"?InferBackbufferDimensions@CDXGISwapChain@@IEAAXPEAUHWND__@@PEAI1_N@Z"}
-{"/rva":717440,"/size":292,"/vaddr":6443168384,"@id":"?Initialize@CHDRConverter@@UEAAJQEAX_KPEAX1@Z"}
+{"/rva":718080,"/size":292,"/vaddr":6443169024,"@id":"?Initialize@CHDRConverter@@UEAAJQEAX_KPEAX1@Z"}
 {"/rva":254760,"/size":496,"/vaddr":6442705704,"@id":"?LowerBound@RawUsageIndex@details_abi@wil@@AEAAPEAEPEAE_KPEAX1@Z"}
 {"/rva":645952,"/size":32,"/vaddr":6443096896,"@id":"?SwapBuffers@CDXGISwapChainDWMLegacy@@UEAAJII@Z"}
 {"/rva":471400,"/size":40,"/vaddr":6442922344,"@id":"?ThrowResultException@wil@@YAXAEBUFailureInfo@1@@Z"}
@@ -30,12 +30,12 @@
 {"/rva":259124,"/size":48,"/vaddr":6442710068,"@id":"?ensure@heap_buffer@details_abi@wil@@QEAA_N_K@Z"}
 {"/rva":417836,"/size":52,"/vaddr":6442868780,"@id":"Feature_SdbValidateRootTagsOnOpen__private_IsEnabledDeviceUsageNoInline"}
 {"/rva":644124,"/size":220,"/vaddr":6443095068,"@id":"McTemplateU0pqtpppuq_EtwEventWriteTransfer"}
-{"/rva":817932,"/size":100,"/vaddr":6443268876,"@id":"RtlStringCbLengthW"}
+{"/rva":818572,"/size":100,"/vaddr":6443269516,"@id":"RtlStringCbLengthW"}
 {"/rva":689856,"/size":300,"/vaddr":6443140800,"@id":"SdbpCheckMatchingRegistry"}
-{"/rva":708624,"/size":272,"/vaddr":6443159568,"@id":"SdbpGetPathMergeSource"}
+{"/rva":709264,"/size":272,"/vaddr":6443160208,"@id":"SdbpGetPathMergeSource"}
 {"/rva":950296,"/size":0,"/vaddr":6443401240,"@id":"_GUID_c54a6b66_72df_4ee8_8be5_a946a1429214"}
 {"/rva":878536,"/size":0,"/vaddr":6443329480,"@id":"__imp_GlobalMemoryStatusEx"}
 {"/rva":879136,"/size":0,"/vaddr":6443330080,"@id":"__imp__aligned_free"}
-{"/procedure_size":12,"/rva":823381,"/size":12,"/vaddr":6443274325,"@id":"`CD3D12Device::InitCommandList'::`1'::dtor$2"}
-{"/procedure_size":40,"/rva":830788,"/size":40,"/vaddr":6443281732,"@id":"`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC>'::`1'::catch$3"}
+{"/procedure_size":12,"/rva":824021,"/size":12,"/vaddr":6443274965,"@id":"`CD3D12Device::InitCommandList'::`1'::dtor$2"}
+{"/procedure_size":40,"/rva":831428,"/size":40,"/vaddr":6443282372,"@id":"`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC>'::`1'::catch$3"}
 {"/procedure_size":41,"/rva":251200,"/size":41,"/vaddr":6442702144,"@id":"wil::details::`dynamic atexit destructor for 'g_enabledStateManager''"}

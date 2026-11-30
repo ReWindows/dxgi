@@ -13,6 +13,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":265796,"/size":68,"@id":"?WilApi_RecordFeatureUsageReports@details@wil@@YAXPEAU__WIL_RTL_FEATURE_USAGE_DATA@@_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":370752,"/size":302,"@id":"ProxyWndProc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":430668,"/size":52,"@id":"SdbGetPathSystemSdb"}
-{"/cfg_edges":[],"/instructions":[],"/rva":820592,"/size":84,"@id":"__chkstk"}
-{"/cfg_edges":[],"/instructions":[],"/rva":836847,"/size":12,"@id":"`CModule::ShowNotification'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":838284,"/size":12,"@id":"`winrt::impl::factory_cache_entry<winrt::Windows::Devices::Display::Internal::DisplayMuxAppPreference,winrt::Windows::Devices::Display::Internal::IDisplayMuxAppPreferenceFactory2>::call<<lambda_3064d8def775c34a153ac9d1100e8714> &>'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":821232,"/size":84,"@id":"__chkstk"}
+{"/cfg_edges":[],"/instructions":[],"/rva":837487,"/size":12,"@id":"`CModule::ShowNotification'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":838924,"/size":12,"@id":"`winrt::impl::factory_cache_entry<winrt::Windows::Devices::Display::Internal::DisplayMuxAppPreference,winrt::Windows::Devices::Display::Internal::IDisplayMuxAppPreferenceFactory2>::call<<lambda_3064d8def775c34a153ac9d1100e8714> &>'::`1'::dtor$0"}

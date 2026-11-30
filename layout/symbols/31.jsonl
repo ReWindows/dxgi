@@ -22,7 +22,7 @@
 {"/rva":449216,"/size":64,"/vaddr":6442900160,"@id":"?CopyF2@CDetourDis@@IEAAPEAEPEBUCOPYENTRY@1@PEAE1@Z"}
 {"/rva":211604,"/size":680,"/vaddr":6442662548,"@id":"?EnsureChildDeviceInternal@CDXGISwapChain@@QEAAJPEAUIDXGIAdapter@@W4DXGI_INTERNAL_CHILD_DEVICE_TYPE@@@Z"}
 {"/rva":537684,"/size":224,"/vaddr":6442988628,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_AutoSR_2608@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
-{"/rva":780516,"/size":192,"/vaddr":6443231460,"@id":"?MemcpySubresource@@YAXPEBUD3D12_MEMCPY_DEST@@PEBUD3D12_SUBRESOURCE_DATA@@_KII@Z"}
+{"/rva":781156,"/size":192,"/vaddr":6443232100,"@id":"?MemcpySubresource@@YAXPEBUD3D12_MEMCPY_DEST@@PEBUD3D12_SUBRESOURCE_DATA@@_KII@Z"}
 {"/rva":304432,"/size":120,"/vaddr":6442755376,"@id":"?Release@?$CComObject@VCDXGIOutput@@@ATL@@UEAAKXZ"}
 {"/rva":507200,"/size":224,"/vaddr":6442958144,"@id":"?SetDisplaySurface@CDXGIOutput@@UEAAJPEAUIDXGISurface@@@Z"}
 {"/rva":475964,"/size":156,"/vaddr":6442926908,"@id":"?WarpEndSystemMemoryCreation@CDXGIOutputDuplication@@AEAAXPEAVIWarpPrivateAPI@@J@Z"}
@@ -33,7 +33,7 @@
 {"/rva":904896,"/size":0,"/vaddr":6443355840,"@id":"_GUID_ca4f6eec_aeea_43ae_9a6f_9b56c56ffe2d"}
 {"/rva":459238,"/size":139,"/vaddr":6442910182,"@id":"__imp_load_QueryFullPreferenceData"}
 {"/rva":454016,"/size":18,"/vaddr":6442904960,"@id":"__imp_load_SetForegroundWindow"}
-{"/procedure_size":12,"/rva":827570,"/size":12,"/vaddr":6443278514,"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":835326,"/size":12,"/vaddr":6443286270,"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$2"}
-{"/procedure_size":12,"/rva":823851,"/size":12,"/vaddr":6443274795,"@id":"`CDXGISwapChain::DestroyWindowedProxy'::`1'::dtor$6"}
-{"/procedure_size":12,"/rva":828655,"/size":12,"/vaddr":6443279599,"@id":"`CModule::ClearAllDetours'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":828210,"/size":12,"/vaddr":6443279154,"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":835966,"/size":12,"/vaddr":6443286910,"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$2"}
+{"/procedure_size":12,"/rva":824491,"/size":12,"/vaddr":6443275435,"@id":"`CDXGISwapChain::DestroyWindowedProxy'::`1'::dtor$6"}
+{"/procedure_size":12,"/rva":829295,"/size":12,"/vaddr":6443280239,"@id":"`CModule::ClearAllDetours'::`1'::dtor$1"}

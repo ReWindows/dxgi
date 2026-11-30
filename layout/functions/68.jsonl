@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":178696,"/size":212,"@id":"??0?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@QEAA@AEBV01@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":578796,"/size":64,"@id":"??0CLockOwner@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":580080,"/size":128,"@id":"??1_Clear_guard@?$_Hash@V?$_Umap_traits@_KUapartment_variable_storage@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@V?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KUapartment_variable_storage@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@std@@@6@$0A@@std@@@std@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":724072,"/size":60,"@id":"??1_Reallocation_guard@?$vector@V?$unique_ptr@VCRenderPassQuad@RenderPassDx12@@U?$default_delete@VCRenderPassQuad@RenderPassDx12@@@std@@@std@@V?$allocator@V?$unique_ptr@VCRenderPassQuad@RenderPassDx12@@U?$default_delete@VCRenderPassQuad@RenderPassDx12@@@std@@@std@@@2@@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":724712,"/size":60,"@id":"??1_Reallocation_guard@?$vector@V?$unique_ptr@VCRenderPassQuad@RenderPassDx12@@U?$default_delete@VCRenderPassQuad@RenderPassDx12@@@std@@@std@@V?$allocator@V?$unique_ptr@VCRenderPassQuad@RenderPassDx12@@U?$default_delete@VCRenderPassQuad@RenderPassDx12@@@std@@@std@@@2@@std@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":521212,"/size":52,"@id":"??2@YAPEAX_KAEBUnothrow_t@std@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":78896,"/size":1888,"@id":"?AcquireNextFrame@CDXGIOutputDuplication@@UEAAJIPEAUDXGI_OUTDUPL_FRAME_INFO@@PEAPEAUIDXGIResource@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":653996,"/size":296,"@id":"?CreateForAdapter@CDXGILightweightDevice@@SAXU?$pair@U_LUID@@_K@std@@PEAPEAUIDXGILightweightDevice@@@Z"}
@@ -17,9 +17,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":391280,"/size":16,"@id":"?_GetEntries@?$CDXGIUseCountedObjectImpl@UILockOwner@@UIDXGISwapChain5@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":642232,"/size":436,"@id":"?start@?$shared_data@$0A@$0A@$0A@@details@tip2@@AEAA?AU_GUID@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":569816,"/size":56,"@id":"?subtract_final_reference@?$root_implements@UApartmentObserver@?1??ensure_current_apartment_variables@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@QEAAPEAUapartment_variable_storage@345@XZ@UIApartmentShutdown@@@impl@winrt@@IEAAIXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":789824,"/size":1460,"@id":"AslPathWildcardFindFirst"}
-{"/cfg_edges":[],"/instructions":[],"/rva":818104,"/size":428,"@id":"AslpFileLargeEnsureLargeFileMapping"}
+{"/cfg_edges":[],"/instructions":[],"/rva":790464,"/size":1460,"@id":"AslPathWildcardFindFirst"}
+{"/cfg_edges":[],"/instructions":[],"/rva":818744,"/size":428,"@id":"AslpFileLargeEnsureLargeFileMapping"}
 {"/cfg_edges":[],"/instructions":[],"/rva":426656,"/size":332,"@id":"SdbGetMergeStubPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":830645,"/size":12,"@id":"`CDXGISwapChain::CreateProxyFlipHelper'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":836475,"/size":12,"@id":"`CModule::InitPresentEffectsPackageVersion'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":831285,"/size":12,"@id":"`CDXGISwapChain::CreateProxyFlipHelper'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":837115,"/size":12,"@id":"`CModule::InitPresentEffectsPackageVersion'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":431280,"/size":351,"@id":"`anonymous namespace'::__std_find_last_trivial_impl<`anonymous namespace'::_Find_traits_2,unsigned short>"}

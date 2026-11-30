@@ -6,16 +6,16 @@
 {"/rva":871632,"/size":0,"/vaddr":6443322576,"@id":"??_7?$heap_implements@UApartmentObserver@?1??ensure_current_apartment_variables@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@QEAAPEAUapartment_variable_storage@345@XZ@@impl@winrt@@6B?$root_implements@UApartmentObserver@?1??ensure_current_apartment_variables@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@QEAAPEAUapartment_variable_storage@345@XZ@UIApartmentShutdown@@@12@@"}
 {"/rva":901912,"/size":0,"/vaddr":6443352856,"@id":"??_C@_04FABLJDN@Name@"}
 {"/rva":968800,"/size":0,"/vaddr":6443419744,"@id":"??_C@_0BE@CKMLBPNK@Created?5SR?5upscaler@"}
-{"/rva":940768,"/size":0,"/vaddr":6443391712,"@id":"??_C@_0BE@MLFMMAEH@SdbpGetPathAppPatch@"}
+{"/rva":940904,"/size":0,"/vaddr":6443391848,"@id":"??_C@_0BE@MLFMMAEH@SdbpGetPathAppPatch@"}
 {"/rva":920568,"/size":0,"/vaddr":6443371512,"@id":"??_C@_0CG@CKDLDGKN@?$CIcont?4?$CJ?5Occluder?5PID?3?5?$CFd?0?5currP@"}
 {"/rva":914512,"/size":0,"/vaddr":6443365456,"@id":"??_C@_0DF@IDMGEJIG@No?5mode?5found?5within?5allowed?5de@"}
 {"/rva":913120,"/size":0,"/vaddr":6443364064,"@id":"??_C@_1CC@FPOAMNMP@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?5?$AAA?$AAd?$AAa?$AAp?$AAt?$AAe@"}
 {"/rva":904672,"/size":0,"/vaddr":6443355616,"@id":"??_C@_1GC@DHMOBHLM@?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt?$AAC@"}
-{"/rva":715216,"/size":0,"/vaddr":6443166160,"@id":"??_E?$wnf_subscription_state@UAUTOHDR_STRENGTH_WNF@@@details@wil@@UEAAPEAXI@Z"}
+{"/rva":715856,"/size":0,"/vaddr":6443166800,"@id":"??_E?$wnf_subscription_state@UAUTOHDR_STRENGTH_WNF@@@details@wil@@UEAAPEAXI@Z"}
 {"/rva":259708,"/size":576,"/vaddr":6442710652,"@id":"?Acquire@?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@SAJPEBDPEAPEAV123@@Z"}
 {"/rva":522960,"/size":48,"/vaddr":6442973904,"@id":"?AddCommonRGSReplacements@?$CAtlModuleT@VCModule@@@ATL@@UEAAJPEAUIRegistrarBase@@@Z"}
 {"/rva":307504,"/size":0,"/vaddr":6442758448,"@id":"?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@UEAAKXZ"}
-{"/rva":742464,"/size":116,"/vaddr":6443193408,"@id":"?CheckSupport@SREffect@@YAJIQEAX_KPEAX1@Z"}
+{"/rva":743104,"/size":116,"/vaddr":6443194048,"@id":"?CheckSupport@SREffect@@YAJIQEAX_KPEAX1@Z"}
 {"/rva":128752,"/size":500,"/vaddr":6442579696,"@id":"?CreateSwapChain@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC@@PEAUIDXGIOutput@@PEAPEAUIDXGISwapChainDWM@@@Z"}
 {"/rva":117628,"/size":136,"/vaddr":6442568572,"@id":"?IntermediateProxyFlipBlit@?$CFlipPresentToDWM@UCDXGISwapChainWrapper@@@@QEAAXXZ"}
 {"/rva":546464,"/size":124,"/vaddr":6442997408,"@id":"?IsSelfhostModeEnabled@CModule@@QEAA_NXZ"}
@@ -27,16 +27,16 @@
 {"/rva":562868,"/size":88,"/vaddr":6443013812,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_AutoSR_2607@@@details@wil@@QEAA_NXZ"}
 {"/rva":848112,"/size":0,"/vaddr":6443299056,"@id":"?s_FormatDetail@CD3D11FormatHelper@@0QBUFORMAT_DETAIL@1@B"}
 {"/rva":458397,"/size":0,"/vaddr":6442909341,"@id":"CoTaskMemAlloc"}
-{"/rva":1078544,"/size":0,"/vaddr":6443529488,"@id":"Feature_AutoSR_LoadFromPath__descriptor"}
+{"/rva":1078560,"/size":0,"/vaddr":6443529504,"@id":"Feature_AutoSR_LoadFromPath__descriptor"}
 {"/rva":1123856,"/size":0,"/vaddr":6443574800,"@id":"Feature_CompatPreallocatedVelocity55922074__private_reporting"}
 {"/rva":911392,"/size":0,"/vaddr":6443362336,"@id":"IDXGIOutput_FindClosestMatchingMode_Stop"}
 {"/rva":891480,"/size":0,"/vaddr":6443342424,"@id":"IDXGISwapChainPartner_SetSourceRect_Start"}
 {"/rva":454052,"/size":18,"/vaddr":6442904996,"@id":"__imp_load_GetAncestor"}
-{"/procedure_size":30,"/rva":827534,"/size":30,"/vaddr":6443278478,"@id":"`ATL::CComObject<CDXGIFactory>::CreateInstance'::`1'::catch$1"}
-{"/procedure_size":12,"/rva":826218,"/size":12,"/vaddr":6443277162,"@id":"`CDXGIIndirectSwapChain::Open'::`1'::dtor$0"}
-{"/procedure_size":37,"/rva":821330,"/size":37,"/vaddr":6443272274,"@id":"`CDXGIOutput::CheckOverlayColorSpaceSupport'::`1'::catch$6"}
-{"/procedure_size":19,"/rva":825678,"/size":19,"/vaddr":6443276622,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$7"}
-{"/procedure_size":12,"/rva":826236,"/size":12,"/vaddr":6443277180,"@id":"`CDXGISwapChain::SetupIndirectSwapChain'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":823691,"/size":12,"/vaddr":6443274635,"@id":"`SubsequentConfigCallback'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":835739,"/size":12,"/vaddr":6443286683,"@id":"`std::_Hash<std::_Umap_traits<HWND__ *,CLazyModule::DCompositionInfo,std::_Uhash_compare<HWND__ *,std::hash<HWND__ *>,std::equal_to<HWND__ *> >,std::allocator<std::pair<HWND__ * const,CLazyModule::DCompositionInfo> >,0> >::emplace<HWND__ * &,CLazyModule::DCompositionInfo>'::`1'::dtor$0"}
-{"/procedure_size":54,"/rva":834887,"/size":54,"/vaddr":6443285831,"@id":"`wil::details::ResultFromCaughtException_CppWinRt'::`1'::catch$11"}
+{"/procedure_size":30,"/rva":828174,"/size":30,"/vaddr":6443279118,"@id":"`ATL::CComObject<CDXGIFactory>::CreateInstance'::`1'::catch$1"}
+{"/procedure_size":12,"/rva":826858,"/size":12,"/vaddr":6443277802,"@id":"`CDXGIIndirectSwapChain::Open'::`1'::dtor$0"}
+{"/procedure_size":37,"/rva":821970,"/size":37,"/vaddr":6443272914,"@id":"`CDXGIOutput::CheckOverlayColorSpaceSupport'::`1'::catch$6"}
+{"/procedure_size":19,"/rva":826318,"/size":19,"/vaddr":6443277262,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$7"}
+{"/procedure_size":12,"/rva":826876,"/size":12,"/vaddr":6443277820,"@id":"`CDXGISwapChain::SetupIndirectSwapChain'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":824331,"/size":12,"/vaddr":6443275275,"@id":"`SubsequentConfigCallback'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":836379,"/size":12,"/vaddr":6443287323,"@id":"`std::_Hash<std::_Umap_traits<HWND__ *,CLazyModule::DCompositionInfo,std::_Uhash_compare<HWND__ *,std::hash<HWND__ *>,std::equal_to<HWND__ *> >,std::allocator<std::pair<HWND__ * const,CLazyModule::DCompositionInfo> >,0> >::emplace<HWND__ * &,CLazyModule::DCompositionInfo>'::`1'::dtor$0"}
+{"/procedure_size":54,"/rva":835527,"/size":54,"/vaddr":6443286471,"@id":"`wil::details::ResultFromCaughtException_CppWinRt'::`1'::catch$11"}

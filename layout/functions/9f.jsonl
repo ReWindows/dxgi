@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":268048,"/size":208,"@id":"??0CETWEvent_IDXGISwapChain_GetFrameStatistics@@QEAA@PEAXPEBUDXGI_FRAME_STATISTICS@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":373808,"/size":36,"@id":"??1?$_Alloc_construct_ptr@V?$allocator@U?$_List_node@UNotificationRecord@NotificationRegistry@@PEAX@std@@@std@@@std@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":174216,"/size":268,"@id":"??1CLazyModule@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":742400,"/size":64,"@id":"??_ECSREffectImpl@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":743040,"/size":64,"@id":"??_ECSREffectImpl@@UEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":478560,"/size":20,"@id":"?AddRef@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@WLI@EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":209928,"/size":152,"@id":"?CleanupThread@?$ThreadAffinitizedWorkerThread@W4MUTEX_COMMANDS@@@@IEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":532064,"/size":332,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_AutoSR_NotificationsConfig@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
@@ -11,5 +11,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":345840,"/size":128,"@id":"?GetPrimaryVidPnSourceId@CDXGIBaseAdapter@@UEAAIXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":606452,"/size":244,"@id":"?WrapProcessHandle@@YA?AUProcessHandle@Internal@Handles@Foundation@Windows@winrt@@PEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":609580,"/size":52,"@id":"?unconditional_release_ref@?$com_ptr@UIApartmentShutdown@@@winrt@@AEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":817840,"/size":20,"@id":"Feature_Arm64XMatching__private_IsEnabledFallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":839453,"/size":12,"@id":"`CDXGIFactory::SetSingleAdapterHybridModeInitial'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":818480,"/size":20,"@id":"Feature_Arm64XMatching__private_IsEnabledFallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":840093,"/size":12,"@id":"`CDXGIFactory::SetSingleAdapterHybridModeInitial'::`1'::dtor$0"}

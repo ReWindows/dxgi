@@ -28,6 +28,6 @@
 {"/rva":454034,"/size":18,"/vaddr":6442904978,"@id":"__imp_load_GetDesktopWindow"}
 {"/rva":458427,"/size":18,"/vaddr":6442909371,"@id":"__imp_load_PropVariantClear"}
 {"/rva":901376,"/size":0,"/vaddr":6443352320,"@id":"__xmm@ffffffff80000002ffffffff80000001"}
-{"/procedure_size":30,"/rva":823210,"/size":30,"/vaddr":6443274154,"@id":"`CDXGISwapChain::InitDirectFlip'::`1'::catch$10"}
-{"/procedure_size":12,"/rva":829630,"/size":12,"/vaddr":6443280574,"@id":"`CUseCountedObject<CD3D12Resource>::CUseCountedObject<CD3D12Resource>'::`1'::dtor$1"}
+{"/procedure_size":30,"/rva":823850,"/size":30,"/vaddr":6443274794,"@id":"`CDXGISwapChain::InitDirectFlip'::`1'::catch$10"}
+{"/procedure_size":12,"/rva":830270,"/size":12,"/vaddr":6443281214,"@id":"`CUseCountedObject<CD3D12Resource>::CUseCountedObject<CD3D12Resource>'::`1'::dtor$1"}
 {"/rva":1168088,"/size":0,"/vaddr":6443619032,"@id":"ext-ms-win-dwmapidxgi-ext-l1-1-1_NULL_THUNK_DATA_DLA"}

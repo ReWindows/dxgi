@@ -13,8 +13,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":33664,"/size":192,"@id":"?WaitForVBlankOrObjects@CDXGIOutput@@UEAAJIPEBQEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":562796,"/size":72,"@id":"?__private_GetVariant@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_CompatShimLogging@@@details@wil@@QEAA?AW4Variant_DXGI_CompatShimLogging@@W4VariantReportingKind@3@_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":568308,"/size":80,"@id":"?push_back@?$vector@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V?$allocator@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@@std@@QEAAX$$QEAV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":819008,"/size":536,"@id":"AslpFileLargeGetCrcChecksum"}
-{"/cfg_edges":[],"/instructions":[],"/rva":710732,"/size":588,"@id":"SdbpCheckAttribute"}
+{"/cfg_edges":[],"/instructions":[],"/rva":819648,"/size":536,"@id":"AslpFileLargeGetCrcChecksum"}
+{"/cfg_edges":[],"/instructions":[],"/rva":711372,"/size":588,"@id":"SdbpCheckAttribute"}
 {"/cfg_edges":[],"/instructions":[],"/rva":460577,"/size":19,"@id":"__imp_load_CoInitializeEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":824931,"/size":12,"@id":"`CDXGISwapChain::InitEffects'::`1'::dtor$3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":822035,"/size":12,"@id":"`CDXGISwapChain::PresentImpl'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":825571,"/size":12,"@id":"`CDXGISwapChain::InitEffects'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":822675,"/size":12,"@id":"`CDXGISwapChain::PresentImpl'::`1'::dtor$0"}

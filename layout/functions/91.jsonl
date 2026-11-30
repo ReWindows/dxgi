@@ -10,5 +10,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":91048,"/size":192,"@id":"?InitializeSwapChainDeviceState@CDXGISwapChain@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":509624,"/size":164,"@id":"?toFloat32_AsUINT32Bits@float16@@QEBAIXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":460384,"/size":139,"@id":"__imp_load_AttachThreadInput"}
-{"/cfg_edges":[],"/instructions":[],"/rva":828134,"/size":12,"@id":"`AdapterEnumWnfCallback'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":834947,"/size":62,"@id":"`CDXGIOutputDuplication::ReleaseFrame'::`1'::catch$6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":828774,"/size":12,"@id":"`AdapterEnumWnfCallback'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":835587,"/size":62,"@id":"`CDXGIOutputDuplication::ReleaseFrame'::`1'::catch$6"}

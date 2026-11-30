@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":740560,"/size":108,"@id":"?<lambda_invoker_cdecl>@<lambda_3915500291b996df859f033cea9be35b>@@CAJU_WNF_STATE_NAME@@KPEAU_WNF_TYPE_ID@@PEAXPEBXK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":746884,"/size":100,"@id":"??$?HDU?$char_traits@D@std@@V?$allocator@D@1@@std@@YA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@0@$$QEAV10@QEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":741200,"/size":108,"@id":"?<lambda_invoker_cdecl>@<lambda_3915500291b996df859f033cea9be35b>@@CAJU_WNF_STATE_NAME@@KPEAU_WNF_TYPE_ID@@PEAXPEBXK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":747524,"/size":100,"@id":"??$?HDU?$char_traits@D@std@@V?$allocator@D@1@@std@@YA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@0@$$QEAV10@QEBD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":181088,"/size":916,"@id":"??0SAdapterDesc@@QEAA@AEBU0@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":175384,"/size":104,"@id":"??1CETWEvent_IDXGIFactory_MakeWindowAssociation@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":430612,"/size":56,"@id":"??1CETWEvent_IDXGIOutput_ReleaseOwnership@@QEAA@XZ"}
@@ -11,8 +11,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":342192,"/size":300,"@id":"?SearchStringForValueName@@YAHAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@PEBDPEA_KPEAD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":338704,"/size":16,"@id":"?_GetEntries@?$CDXGIUseCountedObjectImpl@UILockOwner@@UIDXGIIndirectSwapChain@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":568084,"/size":224,"@id":"?originate@hresult_error@winrt@@AEAAXUhresult@2@PEAXAEBUslim_source_location@impl@2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":813280,"/size":428,"@id":"AslpFileIsArm64XBinary"}
+{"/cfg_edges":[],"/instructions":[],"/rva":813920,"/size":428,"@id":"AslpFileIsArm64XBinary"}
 {"/cfg_edges":[],"/instructions":[],"/rva":458508,"/size":205,"@id":"IsXboxGetMultiplaneOverlayPriorityPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":831307,"/size":30,"@id":"`CD3D12Device::OpenSharedResource1'::`1'::catch$5"}
-{"/cfg_edges":[],"/instructions":[],"/rva":836601,"/size":46,"@id":"`CModule::IsSystemOrNonGameProcess'::`1'::dtor$5"}
-{"/cfg_edges":[],"/instructions":[],"/rva":835985,"/size":25,"@id":"`DoModeChangeOnLaunch'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":831947,"/size":30,"@id":"`CD3D12Device::OpenSharedResource1'::`1'::catch$5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":837241,"/size":46,"@id":"`CModule::IsSystemOrNonGameProcess'::`1'::dtor$5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":836625,"/size":25,"@id":"`DoModeChangeOnLaunch'::`1'::dtor$1"}

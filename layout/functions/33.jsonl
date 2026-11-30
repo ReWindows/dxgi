@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":129548,"/size":148,"@id":"??$Write@U?$_tlgWrapperByVal@$03@@U?$_tlgWrapperByVal@$00@@U1@U1@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EtwEventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$03@@AEBU?$_tlgWrapperByVal@$00@@33@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4884,"/size":912,"@id":"??$Write@U?$_tlgWrapperByVal@$03@@U?$_tlgWrapperByVal@$00@@U?$_tlgWrapperByVal@$07@@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@U1@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EtwEventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$03@@AEBU?$_tlgWrapperByVal@$00@@AEBU?$_tlgWrapperByVal@$07@@3333333333333333333333333333333333@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":723336,"/size":112,"@id":"??0CD3DX12_BLEND_DESC@@QEAA@UCD3DX12_DEFAULT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":723976,"/size":112,"@id":"??0CD3DX12_BLEND_DESC@@QEAA@UCD3DX12_DEFAULT@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":496680,"/size":56,"@id":"??1_Reallocation_guard@?$vector@UDISPLAYCONFIG_PATH_INFO@@V?$allocator@UDISPLAYCONFIG_PATH_INFO@@@std@@@std@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":526092,"/size":120,"@id":"?DXGI_SDK_MSG_CORE@@YAXPEAUIDXGIDebugProducer@@W4DXGI_Message_Id@@PEAD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":299576,"/size":880,"@id":"?FinalRelease@CDXGIFactory@@QEAAXXZ"}
@@ -8,7 +8,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":625584,"/size":772,"@id":"?OnSettingsChanged@CDXGISwapChain@@QEAAXPEAUDX_DATABASE_SETTING_CHANGE_PAYLOAD@@_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":563044,"/size":88,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_AutoSR_LimitDllLoad@@@details@wil@@QEAA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":442048,"/size":128,"@id":"DetourFindPayloadEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":797004,"/size":160,"@id":"RtlUnicodeStringCbCatStringN"}
+{"/cfg_edges":[],"/instructions":[],"/rva":797644,"/size":160,"@id":"RtlUnicodeStringCbCatStringN"}
 {"/cfg_edges":[],"/instructions":[],"/rva":331248,"/size":68,"@id":"__delayLoadHelper2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":454317,"/size":139,"@id":"__imp_load_UnregisterClassA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":439444,"/size":12,"@id":"_o__stricmp"}

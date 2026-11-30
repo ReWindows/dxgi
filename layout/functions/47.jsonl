@@ -19,5 +19,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":436700,"/size":100,"@id":"_Init_thread_wait_v2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":452284,"/size":18,"@id":"__imp_load_BitBlt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":453764,"/size":18,"@id":"__imp_load_GetClientRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":832113,"/size":16,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":829775,"/size":30,"@id":"`EnumAdapterByGpuPreferenceInfo::PrepareInfoForTelemetry'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":832753,"/size":16,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":830415,"/size":30,"@id":"`EnumAdapterByGpuPreferenceInfo::PrepareInfoForTelemetry'::`1'::catch$0"}

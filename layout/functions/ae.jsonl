@@ -8,11 +8,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":101536,"/size":2128,"@id":"?InitializeSwapChainState@CDXGISwapChain@@QEAAXAEBUTConstructorArgs@1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":268256,"/size":48,"@id":"?IsWARP@CDXGIBaseAdapter@@UEAA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":631840,"/size":328,"@id":"?SetSourceSize@CDXGISwapChain@@UEAAJII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":737328,"/size":160,"@id":"?UpdateHDRConvertCB@CHDRConverterDx11@@UEAAJ_NPEBUHDRConvertCb@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":737968,"/size":160,"@id":"?UpdateHDRConvertCB@CHDRConverterDx11@@UEAAJ_NPEBUHDRConvertCb@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":561048,"/size":32,"@id":"?_FailFast_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":568700,"/size":276,"@id":"?query_interface_common@?$root_implements@Upromise_type@?$coroutine_traits@UIAsyncAction@Foundation@Windows@winrt@@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@experimental@std@@UIAsyncAction@Foundation@Windows@winrt@@UIAsyncInfo@678@@impl@winrt@@AEAAHAEBUguid@3@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":798648,"/size":44,"@id":"AslFileNotFound"}
+{"/cfg_edges":[],"/instructions":[],"/rva":799288,"/size":44,"@id":"AslFileNotFound"}
 {"/cfg_edges":[],"/instructions":[],"/rva":456852,"/size":139,"@id":"__imp_load_OpenPackageInfoByFullName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":826046,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$18"}
-{"/cfg_edges":[],"/instructions":[],"/rva":841309,"/size":12,"@id":"`CSREffectDx12::GetExtOutputData'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":826686,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$18"}
+{"/cfg_edges":[],"/instructions":[],"/rva":841949,"/size":12,"@id":"`CSREffectDx12::GetExtOutputData'::`1'::dtor$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":249212,"/size":120,"@id":"wil_details_NtQueryWnfStateData"}

@@ -161,7 +161,7 @@ pub unsafe fn CDriverBlockList_IsAdapterBlocked(this: *mut CDriverBlockList, p0:
 
 /// Method | PDB Internal | ABI __cdecl | ?UnregisterCallback@CPaperWhiteBrightnessListener@@AEAAXK@Z
 pub unsafe fn CPaperWhiteBrightnessListener_UnregisterCallback(this: *mut CPaperWhiteBrightnessListener, p0: u32) -> () {
-    let address = crate::resolve(0xb498c);
+    let address = crate::resolve(0xb4c0c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CPaperWhiteBrightnessListener, u32) -> () = ::core::mem::transmute(address);
     f(this, p0)

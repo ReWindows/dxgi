@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":712560,"/size":108,"@id":"?<lambda_invoker_cdecl>@<lambda_4146d786afcd68c5de756375352707a8>@@CAJU_WNF_STATE_NAME@@KPEAU_WNF_TYPE_ID@@PEAXPEBXK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":713200,"/size":108,"@id":"?<lambda_invoker_cdecl>@<lambda_4146d786afcd68c5de756375352707a8>@@CAJU_WNF_STATE_NAME@@KPEAU_WNF_TYPE_ID@@PEAXPEBXK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":578936,"/size":160,"@id":"??0any@std@@QEAA@$$QEAV01@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":122304,"/size":36,"@id":"??1AutoUnbindFromDWM@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":299212,"/size":364,"@id":"??1CDXGIFactory@@QEAA@XZ"}
@@ -12,12 +12,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":131852,"/size":408,"@id":"?ValidateSwapChainSource@CDXGIFactory@@QEAAJPEAUIUnknown@@PEAUSWAP_CHAIN_CREATION_SOURCE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":684868,"/size":20,"@id":"Feature_CompatPreallocatedVelocity55922065__private_IsEnabledFallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":685660,"/size":20,"@id":"Feature_CompatPreallocatedVelocity55922077__private_IsEnabledFallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":700956,"/size":212,"@id":"SdbCloseDatabaseRead"}
-{"/cfg_edges":[],"/instructions":[],"/rva":820440,"/size":152,"@id":"__GSHandlerCheck_SEH"}
+{"/cfg_edges":[],"/instructions":[],"/rva":701028,"/size":212,"@id":"SdbCloseDatabaseRead"}
+{"/cfg_edges":[],"/instructions":[],"/rva":821080,"/size":152,"@id":"__GSHandlerCheck_SEH"}
 {"/cfg_edges":[],"/instructions":[],"/rva":451207,"/size":139,"@id":"__imp_load_ChangeDisplaySettingsExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":459781,"/size":139,"@id":"__imp_load_UnregisterUserSettingChangedCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":439120,"/size":22,"@id":"_guard_check_icall_nop"}
-{"/cfg_edges":[],"/instructions":[],"/rva":833499,"/size":93,"@id":"`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":833960,"/size":80,"@id":"`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$5"}
-{"/cfg_edges":[],"/instructions":[],"/rva":720352,"/size":24,"@id":"std::_Func_impl_no_alloc<<lambda_118ec12306b1fd365d32913d80dcee15>,void>::_Delete_this"}
+{"/cfg_edges":[],"/instructions":[],"/rva":834139,"/size":93,"@id":"`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":834600,"/size":80,"@id":"`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":720992,"/size":24,"@id":"std::_Func_impl_no_alloc<<lambda_118ec12306b1fd365d32913d80dcee15>,void>::_Delete_this"}
 {"/cfg_edges":[],"/instructions":[],"/rva":516636,"/size":98,"@id":"std::transform<std::_String_iterator<std::_String_val<std::_Simple_types<unsigned short> > >,std::_String_iterator<std::_String_val<std::_Simple_types<unsigned short> > >,<lambda_01db74707358126853e6347459c9c92f> >"}

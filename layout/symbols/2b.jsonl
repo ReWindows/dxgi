@@ -14,19 +14,19 @@
 {"/rva":380080,"/size":0,"/vaddr":6442831024,"@id":"?WorkerThread@?$ThreadAffinitizedWorkerThread@W4MUTEX_COMMANDS@@@@KAKPEAX@Z"}
 {"/rva":609632,"/size":16,"/vaddr":6443060576,"@id":"?what@bad_any_cast@std@@UEBAPEBDXZ"}
 {"/rva":343072,"/size":100,"/vaddr":6442794016,"@id":"?wil_details_GetKernelBaseProcAddress@@YAP6A_JXZPEBD@Z"}
-{"/rva":1076256,"/size":0,"/vaddr":6443527200,"@id":"_CTA3?AVinvalid_argument@std@@"}
+{"/rva":1076272,"/size":0,"/vaddr":6443527216,"@id":"_CTA3?AVinvalid_argument@std@@"}
 {"/rva":911536,"/size":0,"/vaddr":6443362480,"@id":"_GUID_1ae27891_516c_4b9e_8018_b5f8d846685e"}
 {"/rva":988328,"/size":0,"/vaddr":6443439272,"@id":"_GUID_61f307d3_d34e_4e7c_8374_3ba4de23cccb"}
 {"/rva":900576,"/size":0,"/vaddr":6443351520,"@id":"_GUID_94d99bdb_f1f8_4ab0_b236_7da0170edab1"}
-{"/rva":1082952,"/size":0,"/vaddr":6443533896,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_rtcore_ntuser_private_l1_1_7_dll"}
+{"/rva":1083024,"/size":0,"/vaddr":6443533968,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_rtcore_ntuser_private_l1_1_7_dll"}
 {"/rva":877736,"/size":0,"/vaddr":6443328680,"@id":"__imp_GetModuleFileNameW"}
 {"/rva":877312,"/size":0,"/vaddr":6443328256,"@id":"__imp_GlobalAddAtomA"}
 {"/rva":460596,"/size":0,"/vaddr":6442911540,"@id":"__scrt_stub_for_acrt_thread_detach"}
 {"/rva":460396,"/size":0,"/vaddr":6442911340,"@id":"__tailMerge_ext_ms_win_shell32_shellfolders_l1_1_0_dll"}
-{"/procedure_size":12,"/rva":838566,"/size":12,"/vaddr":6443289510,"@id":"`<lambda_90af1088b8d25291c5793fec8f4e12c6>::operator()'::`1'::dtor$3"}
-{"/procedure_size":12,"/rva":825302,"/size":12,"/vaddr":6443276246,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIAdapter5>::SetPrivateDataHelper'::`1'::dtor$2"}
-{"/procedure_size":30,"/rva":835015,"/size":30,"/vaddr":6443285959,"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIFactory8>::SetPrivateDataHelper'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":829739,"/size":12,"/vaddr":6443280683,"@id":"`CModule::LoadEffects'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":841381,"/size":12,"/vaddr":6443292325,"@id":"`CSREffectDx12::InitializeSREngine'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":839206,"/size":12,"/vaddr":6443290150,"@id":"`<lambda_90af1088b8d25291c5793fec8f4e12c6>::operator()'::`1'::dtor$3"}
+{"/procedure_size":12,"/rva":825942,"/size":12,"/vaddr":6443276886,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIAdapter5>::SetPrivateDataHelper'::`1'::dtor$2"}
+{"/procedure_size":30,"/rva":835655,"/size":30,"/vaddr":6443286599,"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIFactory8>::SetPrivateDataHelper'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":830379,"/size":12,"/vaddr":6443281323,"@id":"`CModule::LoadEffects'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":842021,"/size":12,"/vaddr":6443292965,"@id":"`CSREffectDx12::InitializeSREngine'::`1'::dtor$0"}
 {"/procedure_size":250,"/rva":431648,"/size":250,"/vaddr":6442882592,"@id":"`anonymous namespace'::__std_find_trivial_impl<`anonymous namespace'::_Find_traits_1,unsigned char>"}
 {"/procedure_size":44,"/rva":573120,"/size":44,"/vaddr":6443024064,"@id":"std::thread::_Invoke<std::tuple<<lambda_90af1088b8d25291c5793fec8f4e12c6> >,0>"}

@@ -3,7 +3,7 @@
 {"/rva":308328,"/size":220,"/vaddr":6442759272,"@id":"??0CETWEvent_IDXGIAdapter_CheckInterfaceSupport@@QEAA@PEAXAEBU_GUID@@PEB_J@Z"}
 {"/rva":310448,"/size":0,"/vaddr":6442761392,"@id":"??1?$CComPtr@UIDXGIDevice@@@ATL@@QEAA@XZ"}
 {"/rva":40476,"/size":0,"/vaddr":6442491420,"@id":"??1?$CComPtrBase@UID3D11SamplerState@@@ATL@@QEAA@XZ"}
-{"/rva":750596,"/size":56,"/vaddr":6443201540,"@id":"??1?$unique_ptr@XUvirtualalloc_deleter@wil@@@wistd@@QEAA@XZ"}
+{"/rva":751236,"/size":56,"/vaddr":6443202180,"@id":"??1?$unique_ptr@XUvirtualalloc_deleter@wil@@@wistd@@QEAA@XZ"}
 {"/rva":924528,"/size":0,"/vaddr":6443375472,"@id":"??_C@_06EOMHCNPI@errors@"}
 {"/rva":1002048,"/size":0,"/vaddr":6443452992,"@id":"??_C@_0BN@LMNDINKP@AslFileAllocAndGetAttributes@"}
 {"/rva":892280,"/size":0,"/vaddr":6443343224,"@id":"??_C@_0CB@IFFDCBBP@SetupDiGetDeviceInterfaceDetail@"}
@@ -16,14 +16,14 @@
 {"/rva":374352,"/size":116,"/vaddr":6442825296,"@id":"?DriverSupportsOverlays@CD3D12Device@@UEAAHXZ"}
 {"/rva":592720,"/size":192,"/vaddr":6443043664,"@id":"?EnumWarpAdapter@CDXGIFactory@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":500528,"/size":48,"/vaddr":6442951472,"@id":"?GetDesc@CSourceBitsExistingDXGISurface@@UEAAXPEAUDXGI_SURFACE_DESC@@@Z"}
-{"/rva":732508,"/size":384,"/vaddr":6443183452,"@id":"?_Insert_x@?$vector@_NV?$allocator@_N@std@@@std@@QEAA_KV?$_Vb_const_iterator@U?$_Wrap_alloc@V?$allocator@I@std@@@std@@@2@_K@Z"}
+{"/rva":733148,"/size":384,"/vaddr":6443184092,"@id":"?_Insert_x@?$vector@_NV?$allocator@_N@std@@@std@@QEAA_KV?$_Vb_const_iterator@U?$_Wrap_alloc@V?$allocator@I@std@@@std@@@2@_K@Z"}
 {"/rva":637212,"/size":116,"/vaddr":6443088156,"@id":"?ensure_data@?$tip_test@V?$merged_data@U_tip_DxgiEffectsTipTest@DxgiTipTests@@U12@@details@tip2@@@tip2@@AEBAAEAV?$com_ptr_t@V?$merged_data@U_tip_DxgiEffectsTipTest@DxgiTipTests@@U12@@details@tip2@@Uerr_returncode_policy@wil@@@wil@@XZ"}
 {"/rva":643384,"/size":60,"/vaddr":6443094328,"@id":"?write_type@output_archive@tson@@AEAA_N_NW4archive_marker@details@2@@Z"}
 {"/rva":875872,"/size":0,"/vaddr":6443326816,"@id":"Feature_CompatPreallocatedVelocity55922057__private_requiresFeatures"}
 {"/rva":1125312,"/size":0,"/vaddr":6443576256,"@id":"Feature_CompatPreallocatedVelocity55922078__private_featureState"}
 {"/rva":693216,"/size":752,"/vaddr":6443144160,"@id":"SdbpCheckMatchingWildcardFiles"}
 {"/rva":455276,"/size":133,"/vaddr":6442906220,"@id":"WINRT_IMPL_SysFreeString"}
-{"/rva":1077848,"/size":0,"/vaddr":6443528792,"@id":"_TI2?AUhresult_illegal_state_change@winrt@@"}
+{"/rva":1077864,"/size":0,"/vaddr":6443528808,"@id":"_TI2?AUhresult_illegal_state_change@winrt@@"}
 {"/rva":1109920,"/size":0,"/vaddr":6443560864,"@id":"__favor"}
 {"/rva":1167712,"/size":0,"/vaddr":6443618656,"@id":"__imp_D3DKMTAdjustFullscreenGamma"}
 {"/rva":878112,"/size":0,"/vaddr":6443329056,"@id":"__imp_RegSetValueExW"}
@@ -33,6 +33,6 @@
 {"/rva":878920,"/size":0,"/vaddr":6443329864,"@id":"__imp__o_wcsftime"}
 {"/rva":452984,"/size":18,"/vaddr":6442903928,"@id":"__imp_load_DispatchMessageA"}
 {"/rva":438136,"/size":372,"/vaddr":6442889080,"@id":"__scrt_fastfail"}
-{"/procedure_size":12,"/rva":823363,"/size":12,"/vaddr":6443274307,"@id":"`CDXGIFactory::GetDeviceAdapter'::`1'::dtor$1"}
-{"/procedure_size":12,"/rva":832733,"/size":12,"/vaddr":6443283677,"@id":"`TComObject<CD3D12Device>::CreateInstance'::`1'::dtor$3"}
-{"/procedure_size":12,"/rva":839615,"/size":12,"/vaddr":6443290559,"@id":"`std::map<enum DX_DATABASE_QUERY_TYPE,DX_DATABASE_SETTING_CHANGE_CALLBACK,std::less<enum DX_DATABASE_QUERY_TYPE>,std::allocator<std::pair<enum DX_DATABASE_QUERY_TYPE const ,DX_DATABASE_SETTING_CHANGE_CALLBACK> > >::_Try_emplace<enum DX_DATABASE_QUERY_TYPE const &>'::`1'::dtor$2"}
+{"/procedure_size":12,"/rva":824003,"/size":12,"/vaddr":6443274947,"@id":"`CDXGIFactory::GetDeviceAdapter'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":833373,"/size":12,"/vaddr":6443284317,"@id":"`TComObject<CD3D12Device>::CreateInstance'::`1'::dtor$3"}
+{"/procedure_size":12,"/rva":840255,"/size":12,"/vaddr":6443291199,"@id":"`std::map<enum DX_DATABASE_QUERY_TYPE,DX_DATABASE_SETTING_CHANGE_CALLBACK,std::less<enum DX_DATABASE_QUERY_TYPE>,std::allocator<std::pair<enum DX_DATABASE_QUERY_TYPE const ,DX_DATABASE_SETTING_CHANGE_CALLBACK> > >::_Try_emplace<enum DX_DATABASE_QUERY_TYPE const &>'::`1'::dtor$2"}

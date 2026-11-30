@@ -16,9 +16,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":597228,"/size":84,"@id":"?IsPowerSettingsForcingPowerSavingGpuPreference@CDXGIFactory@@SA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":419772,"/size":60,"@id":"?_Tidy@?$_Func_class@X$$V@std@@IEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":643208,"/size":176,"@id":"?write_string_bytes@output_archive@tson@@AEAAX_KPEAX0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":797468,"/size":56,"@id":"RtlUnicodeStringValidateWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":798108,"/size":56,"@id":"RtlUnicodeStringValidateWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":691916,"/size":1300,"@id":"SdbpCheckMatchingTextEntry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":452634,"/size":18,"@id":"__imp_load_EqualRgn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":456623,"/size":18,"@id":"__imp_load_QueryServiceStatus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":823887,"/size":12,"@id":"`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":841200,"/size":49,"@id":"`SREffectRenderPassDx12::CDSRProvider::CacheExtensionDllPath'::`1'::catch$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":824527,"/size":12,"@id":"`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":841840,"/size":49,"@id":"`SREffectRenderPassDx12::CDSRProvider::CacheExtensionDllPath'::`1'::catch$3"}

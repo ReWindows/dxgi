@@ -11,6 +11,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":369920,"/size":192,"@id":"McTemplateU0ptpppuq_EtwEventWriteTransfer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":460617,"/size":12,"@id":"SetErrorInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":433200,"/size":16,"@id":"__std_find_last_trivial_2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":832201,"/size":16,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$5"}
-{"/cfg_edges":[],"/instructions":[],"/rva":841164,"/size":12,"@id":"`CSREffect::Initialize'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":837450,"/size":12,"@id":"`wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::clear_all_apartments_async'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":832841,"/size":16,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":841804,"/size":12,"@id":"`CSREffect::Initialize'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":838090,"/size":12,"@id":"`wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::clear_all_apartments_async'::`1'::dtor$2"}

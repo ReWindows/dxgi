@@ -8,7 +8,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":449216,"/size":64,"@id":"?CopyF2@CDetourDis@@IEAAPEAEPEBUCOPYENTRY@1@PEAE1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":211604,"/size":680,"@id":"?EnsureChildDeviceInternal@CDXGISwapChain@@QEAAJPEAUIDXGIAdapter@@W4DXGI_INTERNAL_CHILD_DEVICE_TYPE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":537684,"/size":224,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_AutoSR_2608@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":780516,"/size":192,"@id":"?MemcpySubresource@@YAXPEBUD3D12_MEMCPY_DEST@@PEBUD3D12_SUBRESOURCE_DATA@@_KII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":781156,"/size":192,"@id":"?MemcpySubresource@@YAXPEBUD3D12_MEMCPY_DEST@@PEBUD3D12_SUBRESOURCE_DATA@@_KII@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":304432,"/size":120,"@id":"?Release@?$CComObject@VCDXGIOutput@@@ATL@@UEAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":507200,"/size":224,"@id":"?SetDisplaySurface@CDXGIOutput@@UEAAJPEAUIDXGISurface@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":475964,"/size":156,"@id":"?WarpEndSystemMemoryCreation@CDXGIOutputDuplication@@AEAAXPEAVIWarpPrivateAPI@@J@Z"}
@@ -18,6 +18,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":275508,"/size":232,"@id":"SdbpFindFirstNamedTagHelper"}
 {"/cfg_edges":[],"/instructions":[],"/rva":459238,"/size":139,"@id":"__imp_load_QueryFullPreferenceData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":454016,"/size":18,"@id":"__imp_load_SetForegroundWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":827570,"/size":12,"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":835326,"/size":12,"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":828655,"/size":12,"@id":"`CModule::ClearAllDetours'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":828210,"/size":12,"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":835966,"/size":12,"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":829295,"/size":12,"@id":"`CModule::ClearAllDetours'::`1'::dtor$1"}

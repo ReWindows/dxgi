@@ -23,7 +23,7 @@
 {"/rva":108960,"/size":96,"/vaddr":6442559904,"@id":"?IsMaximizedWindowedUpgradesEnabled@CDXGISwapChain@@QEBA_NXZ"}
 {"/rva":251968,"/size":56,"/vaddr":6442702912,"@id":"?ProcessShutdownInProgress@wil@@YA_NXZ"}
 {"/rva":169184,"/size":136,"/vaddr":6442620128,"@id":"?_Tidy@?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@AEAAXXZ"}
-{"/rva":795968,"/size":460,"/vaddr":6443246912,"@id":"AslpPathWildcardMakeLeaves"}
+{"/rva":796608,"/size":460,"/vaddr":6443247552,"@id":"AslpPathWildcardMakeLeaves"}
 {"/rva":445232,"/size":384,"/vaddr":6442896176,"@id":"DetourDetach"}
 {"/rva":1124056,"/size":0,"/vaddr":6443575000,"@id":"Feature_CompatMatchingContainment__private_reporting"}
 {"/rva":1113024,"/size":0,"/vaddr":6443563968,"@id":"Feature_TestLoc03__private_lastUsedTickCount"}
@@ -31,10 +31,10 @@
 {"/rva":879432,"/size":0,"/vaddr":6443330376,"@id":"__imp_GetLengthSid"}
 {"/rva":878856,"/size":0,"/vaddr":6443329800,"@id":"__imp_free"}
 {"/rva":1108680,"/size":0,"/vaddr":6443559624,"@id":"__isa_enabled"}
-{"/rva":1078488,"/size":0,"/vaddr":6443529432,"@id":"__pobjMapEntryLast"}
-{"/procedure_size":30,"/rva":827086,"/size":30,"/vaddr":6443278030,"@id":"`ATL::CComObject<CDXGIOutput>::CreateInstance'::`1'::catch$1"}
-{"/procedure_size":12,"/rva":821646,"/size":12,"/vaddr":6443272590,"@id":"`CDXGISwapChain::IsWaitForQueuedPresentPending'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":821610,"/size":12,"/vaddr":6443272554,"@id":"`CDXGISwapChain::SetHybridCrossAdapterFlip'::`1'::dtor$0"}
-{"/procedure_size":30,"/rva":832516,"/size":30,"/vaddr":6443283460,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGIIndirectSwapChain>::SetPrivateDataHelper'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":826624,"/size":12,"/vaddr":6443277568,"@id":"`SREffectRenderPassDx12::CDSRProvider::GetDSRDevice'::`1'::dtor$2"}
-{"/rva":1084504,"/size":0,"/vaddr":6443535448,"@id":"ext-ms-win-gdi-draw-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":1078504,"/size":0,"/vaddr":6443529448,"@id":"__pobjMapEntryLast"}
+{"/procedure_size":30,"/rva":827726,"/size":30,"/vaddr":6443278670,"@id":"`ATL::CComObject<CDXGIOutput>::CreateInstance'::`1'::catch$1"}
+{"/procedure_size":12,"/rva":822286,"/size":12,"/vaddr":6443273230,"@id":"`CDXGISwapChain::IsWaitForQueuedPresentPending'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":822250,"/size":12,"/vaddr":6443273194,"@id":"`CDXGISwapChain::SetHybridCrossAdapterFlip'::`1'::dtor$0"}
+{"/procedure_size":30,"/rva":833156,"/size":30,"/vaddr":6443284100,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGIIndirectSwapChain>::SetPrivateDataHelper'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":827264,"/size":12,"/vaddr":6443278208,"@id":"`SREffectRenderPassDx12::CDSRProvider::GetDSRDevice'::`1'::dtor$2"}
+{"/rva":1084576,"/size":0,"/vaddr":6443535520,"@id":"ext-ms-win-gdi-draw-l1-1-0_NULL_THUNK_DATA_DLN"}

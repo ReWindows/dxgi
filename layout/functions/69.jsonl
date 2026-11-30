@@ -15,9 +15,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":375360,"/size":120,"@id":"?GetVBlankEvent@CDXGIOutput@@UEAAJPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":566880,"/size":64,"@id":"?get_ErrorCode@?$produce@Upromise_type@?$coroutine_traits@UIAsyncAction@Foundation@Windows@winrt@@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@experimental@std@@UIAsyncInfo@Foundation@Windows@winrt@@@impl@winrt@@UEAAHPEAUhresult@3@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":473936,"/size":28,"@id":"?what@exception@std@@UEBAPEBDXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":817788,"/size":52,"@id":"Feature_Arm64XMatching__private_IsEnabledDeviceUsageNoInline"}
+{"/cfg_edges":[],"/instructions":[],"/rva":818428,"/size":52,"@id":"Feature_Arm64XMatching__private_IsEnabledDeviceUsageNoInline"}
 {"/cfg_edges":[],"/instructions":[],"/rva":453020,"/size":205,"@id":"IsPostMessageAPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":643824,"/size":300,"@id":"McTemplateU0pqqqqqqqtppu_EtwEventWriteTransfer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":838302,"/size":12,"@id":"`<lambda_87ee263a8f242531fe88d87186f66bd1>::operator()'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":830883,"/size":12,"@id":"`CModule::CModule'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":837026,"/size":47,"@id":"`wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::clear_all_apartments_async$_ResumeCoro$1'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":838942,"/size":12,"@id":"`<lambda_87ee263a8f242531fe88d87186f66bd1>::operator()'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":831523,"/size":12,"@id":"`CModule::CModule'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":837666,"/size":47,"@id":"`wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::clear_all_apartments_async$_ResumeCoro$1'::`1'::dtor$1"}

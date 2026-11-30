@@ -8,6 +8,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":553728,"/size":132,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_TestLoc02@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":554556,"/size":60,"@id":"?RestoreOriginalMode@CModule@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":436368,"/size":40,"@id":"__scrt_uninitialize_thread_safe_statics"}
-{"/cfg_edges":[],"/instructions":[],"/rva":823691,"/size":12,"@id":"`CDXGIAdapter::RegisterHardwareContentProtectionTeardownStatusEvent'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":828192,"/size":16,"@id":"`CLazyModule::CLazyModule'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":824331,"/size":12,"@id":"`CDXGIAdapter::RegisterHardwareContentProtectionTeardownStatusEvent'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":828832,"/size":16,"@id":"`CLazyModule::CLazyModule'::`1'::dtor$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":327200,"/size":12,"@id":"`dynamic atexit destructor for 'g_DXGKernel''"}

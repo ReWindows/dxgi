@@ -30,7 +30,7 @@
 {"/rva":878408,"/size":0,"/vaddr":6443329352,"@id":"__imp_ReleaseMutex"}
 {"/rva":455723,"/size":139,"/vaddr":6442906667,"@id":"__imp_load_MsgWaitForMultipleObjects"}
 {"/rva":904984,"/size":0,"/vaddr":6443355928,"@id":"__real@40400000"}
-{"/procedure_size":12,"/rva":838861,"/size":12,"/vaddr":6443289805,"@id":"`CDXGIFactory::DumpObject'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":840780,"/size":12,"/vaddr":6443291724,"@id":"`My_EnumDisplaySettingsExW'::`1'::dtor$0"}
-{"/procedure_size":16,"/rva":828358,"/size":16,"/vaddr":6443279302,"@id":"`wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::apartment_variable_storage::apartment_variable_storage'::`1'::dtor$8"}
+{"/procedure_size":12,"/rva":839501,"/size":12,"/vaddr":6443290445,"@id":"`CDXGIFactory::DumpObject'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":841420,"/size":12,"/vaddr":6443292364,"@id":"`My_EnumDisplaySettingsExW'::`1'::dtor$0"}
+{"/procedure_size":16,"/rva":828998,"/size":16,"/vaddr":6443279942,"@id":"`wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::apartment_variable_storage::apartment_variable_storage'::`1'::dtor$8"}
 {"/rva":878656,"/size":0,"/vaddr":6443329600,"@id":"api-ms-win-core-util-l1-1-0_NULL_THUNK_DATA"}

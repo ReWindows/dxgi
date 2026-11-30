@@ -5,7 +5,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":349868,"/size":48,"@id":"??1?$_List_node_emplace_op2@V?$allocator@U?$_List_node@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@PEAX@std@@@std@@@std@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":496200,"/size":104,"@id":"??1CETWEvent_IDXGIOutput_SetGammaControl@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":252176,"/size":108,"@id":"??R?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAA_N$$QEAPEAX$$QEA_K01$$QEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":759040,"/size":7556,"@id":"?Execute@CShaderRenderPass@SREffectRenderPassDx12@@QEAAJPEBUDXGI_EFFECT_EXECUTE_PARAMS@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":759680,"/size":7556,"@id":"?Execute@CShaderRenderPass@SREffectRenderPassDx12@@QEAAJPEBUDXGI_EFFECT_EXECUTE_PARAMS@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":309072,"/size":196,"@id":"?GetUMDVersion@CDXGIBaseAdapter@@SA?AT_LARGE_INTEGER@@QEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":543520,"/size":96,"@id":"?GetUnmarshalClass@marshaler@?1??make_marshaler@impl@winrt@@YAHPEAUtype@?$abi@UIUnknown@Foundation@Windows@winrt@@X@34@PEAPEAX@Z@UEAAHAEBUguid@4@PEAXI3IPEAU74@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":125840,"/size":64,"@id":"?LogCreateSwapChainForCompositionEvent@CDXGITelemetryHelper@@QEAAXPEAVCDXGIAdapter@@PEAUIUnknown@@PEBUDXGI_SWAP_CHAIN_DESC_INTERNAL@@PEAPEAUIDXGISwapChain1@@J@Z"}
@@ -13,11 +13,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":550072,"/size":200,"@id":"?RegisterDetourCall@CModule@@QEAAXAEBUDetourCallInfo@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":469368,"/size":152,"@id":"?Release@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":331316,"/size":76,"@id":"?_Calculate_growth@?$vector@UCDXGIEnumeratedMode@@V?$allocator@UCDXGIEnumeratedMode@@@std@@@std@@AEBA_K_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":841531,"/size":36,"@id":"AslpFileGetCrcChecksum$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":841573,"/size":36,"@id":"AslpFileGetExeWrapper$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":842171,"/size":36,"@id":"AslpFileGetCrcChecksum$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":842213,"/size":36,"@id":"AslpFileGetExeWrapper$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":381268,"/size":300,"@id":"AslpFileMappingGetFileKind"}
 {"/cfg_edges":[],"/instructions":[],"/rva":685824,"/size":124,"@id":"RtlStringCchCopyNW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":269344,"/size":156,"@id":"SdbReadDWORDTag"}
-{"/cfg_edges":[],"/instructions":[],"/rva":825996,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$16"}
-{"/cfg_edges":[],"/instructions":[],"/rva":824985,"/size":12,"@id":"`CDXGITelemetryHelper::LogCreateSwapChainEvent_Worker'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":840173,"/size":12,"@id":"`CDXGITelemetryHelper::LogEffectCreation'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":826636,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$16"}
+{"/cfg_edges":[],"/instructions":[],"/rva":825625,"/size":12,"@id":"`CDXGITelemetryHelper::LogCreateSwapChainEvent_Worker'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":840813,"/size":12,"@id":"`CDXGITelemetryHelper::LogEffectCreation'::`1'::dtor$2"}

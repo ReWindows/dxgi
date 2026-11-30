@@ -22,10 +22,10 @@
 {"/rva":879104,"/size":0,"/vaddr":6443330048,"@id":"__imp__cexit"}
 {"/rva":460791,"/size":18,"/vaddr":6442911735,"@id":"__imp_load_CoGetApartmentType"}
 {"/rva":906640,"/size":0,"/vaddr":6443357584,"@id":"__sz_ext_ms_win_rtcore_ntuser_sysparams_l1_1_0_dll"}
-{"/procedure_size":30,"/rva":832787,"/size":30,"/vaddr":6443283731,"@id":"`CDXGIFactory::SampleAdapters'::`1'::catch$5"}
-{"/procedure_size":12,"/rva":839786,"/size":12,"/vaddr":6443290730,"@id":"`CDXGISwapChain::WaitForFenceOnCPU'::`1'::dtor$0"}
-{"/procedure_size":30,"/rva":840930,"/size":30,"/vaddr":6443291874,"@id":"`SREffectRenderPassDx12::CShaderRenderPass::Initialize'::`1'::catch$2"}
-{"/procedure_size":54,"/rva":834767,"/size":54,"/vaddr":6443285711,"@id":"`wil::details::ResultFromCaughtException_CppWinRt'::`1'::catch$9"}
-{"/procedure_size":54,"/rva":837244,"/size":54,"/vaddr":6443288188,"@id":"`wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::clear_all_apartments_async$_ResumeCoro$1'::`1'::catch$13"}
+{"/procedure_size":30,"/rva":833427,"/size":30,"/vaddr":6443284371,"@id":"`CDXGIFactory::SampleAdapters'::`1'::catch$5"}
+{"/procedure_size":12,"/rva":840426,"/size":12,"/vaddr":6443291370,"@id":"`CDXGISwapChain::WaitForFenceOnCPU'::`1'::dtor$0"}
+{"/procedure_size":30,"/rva":841570,"/size":30,"/vaddr":6443292514,"@id":"`SREffectRenderPassDx12::CShaderRenderPass::Initialize'::`1'::catch$2"}
+{"/procedure_size":54,"/rva":835407,"/size":54,"/vaddr":6443286351,"@id":"`wil::details::ResultFromCaughtException_CppWinRt'::`1'::catch$9"}
+{"/procedure_size":54,"/rva":837884,"/size":54,"/vaddr":6443288828,"@id":"`wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::clear_all_apartments_async$_ResumeCoro$1'::`1'::catch$13"}
 {"/rva":1167656,"/size":0,"/vaddr":6443618600,"@id":"api-ms-win-core-winrt-string-l1-1-0_NULL_THUNK_DATA_DLA"}
-{"/rva":1089568,"/size":0,"/vaddr":6443540512,"@id":"api-ms-win-core-winrt-string-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":1089640,"/size":0,"/vaddr":6443540584,"@id":"api-ms-win-core-winrt-string-l1-1-0_NULL_THUNK_DATA_DLB"}

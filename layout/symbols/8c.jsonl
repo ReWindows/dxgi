@@ -2,7 +2,7 @@
 {"/rva":248836,"/size":52,"/vaddr":6442699780,"@id":"??0heap_buffer@details_abi@wil@@QEAA@$$QEAU012@@Z"}
 {"/rva":670740,"/size":68,"/vaddr":6443121684,"@id":"??1?$CUseCountedObject@VCD3D12Resource@@@@UEAA@XZ"}
 {"/rva":418704,"/size":48,"/vaddr":6442869648,"@id":"??1?$_Tree@V?$_Tmap_traits@W4DX_DATABASE_QUERY_TYPE@@UDX_DATABASE_SETTING_CHANGE_CALLBACK@@U?$less@W4DX_DATABASE_QUERY_TYPE@@@std@@V?$allocator@U?$pair@$$CBW4DX_DATABASE_QUERY_TYPE@@UDX_DATABASE_SETTING_CHANGE_CALLBACK@@@std@@@4@$0A@@std@@@std@@QEAA@XZ"}
-{"/rva":741916,"/size":332,"/vaddr":6443192860,"@id":"??1CShaderRenderPass@SREffectRenderPassDx12@@QEAA@XZ"}
+{"/rva":742556,"/size":332,"/vaddr":6443193500,"@id":"??1CShaderRenderPass@SREffectRenderPassDx12@@QEAA@XZ"}
 {"/rva":521076,"/size":0,"/vaddr":6442972020,"@id":"??1hresult_invalid_argument@winrt@@QEAA@XZ"}
 {"/rva":459940,"/size":84,"/vaddr":6442910884,"@id":"??2@YAPEAX_KW4align_val_t@std@@@Z"}
 {"/rva":902976,"/size":0,"/vaddr":6443353920,"@id":"??_C@_0BF@LHPGOMGF@D3DKMTSetDisplayMode@"}
@@ -12,7 +12,7 @@
 {"/rva":928400,"/size":0,"/vaddr":6443379344,"@id":"??_C@_0P@PJODBNGN@ASTC_6X5_FLOAT@"}
 {"/rva":614128,"/size":60,"/vaddr":6443065072,"@id":"??_G?$TComObject@VCD3D12Device@@@@UEAAPEAXI@Z"}
 {"/rva":671504,"/size":16,"/vaddr":6443122448,"@id":"?AddRef@?$CUseCountedObject@VCD3D12Resource@@@@WBI@EAAKXZ"}
-{"/rva":757604,"/size":700,"/vaddr":6443208548,"@id":"?CreateResources@CShaderResourceBuilder@SREffectRenderPassDx12@@AEAAJI@Z"}
+{"/rva":758244,"/size":700,"/vaddr":6443209188,"@id":"?CreateResources@CShaderResourceBuilder@SREffectRenderPassDx12@@AEAAJI@Z"}
 {"/rva":479228,"/size":180,"/vaddr":6442930172,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_VendorId_Shim@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
 {"/rva":467272,"/size":200,"/vaddr":6442918216,"@id":"?GetThreadLocalDataCache@details_abi@wil@@YAPEAUThreadLocalData@12@_N@Z"}
 {"/rva":252340,"/size":304,"/vaddr":6442703284,"@id":"?Iterate@RawUsageIndex@details_abi@wil@@QEBA_NV?$function@$$A6A_NPEAX_K01I@Z@wistd@@@Z"}
@@ -29,5 +29,5 @@
 {"/rva":878392,"/size":0,"/vaddr":6443329336,"@id":"__imp_WaitForSingleObject"}
 {"/rva":456357,"/size":0,"/vaddr":6442907301,"@id":"__tailMerge_api_ms_win_service_management_l1_1_0_dll"}
 {"/rva":453462,"/size":0,"/vaddr":6442904406,"@id":"__tailMerge_ext_ms_win_ntuser_window_l1_1_0_dll"}
-{"/procedure_size":12,"/rva":835703,"/size":12,"/vaddr":6443286647,"@id":"`std::vector<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,std::allocator<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > > >::_Construct_n<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const *,std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const *>'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":836343,"/size":12,"/vaddr":6443287287,"@id":"`std::vector<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,std::allocator<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > > >::_Construct_n<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const *,std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const *>'::`1'::dtor$1"}
 {"/rva":1112752,"/size":0,"/vaddr":6443563696,"@id":"g_wil_details_apiRecordFeatureUsage"}
