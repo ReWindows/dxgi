@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":316712,"/size":140,"@id":"??$StretchScanline@$09$09@@YAXPEAEII0II@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":366720,"/size":36,"@id":"??1CWriterLock@CSRWLock@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":168256,"/size":16,"@id":"?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WKA@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":288208,"/size":64,"@id":"?NotifyFailure@TraceLoggingProvider@wil@@EEAA_NAEBUFailureInfo@2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":170096,"/size":16,"@id":"?QueryInterface@?$CComObject@VCDXGIFactory@@@ATL@@WLI@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":506000,"/size":260,"@id":"?ReturnCreatedResource@CD3D12Device@@AEAAJJPEAUIUnknown@@PEAUIDXGISwapChainInternal@@PEAUIUseCounted2@@_NAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":311648,"/size":48,"@id":"?SetPrivateDataInterface@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput6@@@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":164416,"/size":192,"@id":"?get@?$static_lazy@VFeatureLogging@details@wil@@@details@wil@@QEAAPEAVFeatureLogging@23@P6AXXZ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":581424,"/size":76,"@id":"SdbpGetSdbFileFromInitSdbFlags"}
-{"/cfg_edges":[],"/instructions":[],"/rva":615568,"/size":32,"@id":"SdbpUserSDBLookupCompareEntries"}
-{"/cfg_edges":[],"/instructions":[],"/rva":443156,"/size":12,"@id":"`CDXGISwapChain::ReleaseUseBuffer'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":385567,"/size":12,"@id":"`std::_Med3<SAdapterDesc *>'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":315768,"/size":140,"@id":"??$StretchScanline@$09$09@@YAXPEAEII0II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":365776,"/size":36,"@id":"??1CWriterLock@CSRWLock@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":168432,"/size":16,"@id":"?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WKA@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":287264,"/size":64,"@id":"?NotifyFailure@TraceLoggingProvider@wil@@EEAA_NAEBUFailureInfo@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":170272,"/size":16,"@id":"?QueryInterface@?$CComObject@VCDXGIFactory@@@ATL@@WLI@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":505056,"/size":260,"@id":"?ReturnCreatedResource@CD3D12Device@@AEAAJJPEAUIUnknown@@PEAUIDXGISwapChainInternal@@PEAUIUseCounted2@@_NAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":310704,"/size":48,"@id":"?SetPrivateDataInterface@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput6@@@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":165200,"/size":192,"@id":"?get@?$static_lazy@VFeatureLogging@details@wil@@@details@wil@@QEAAPEAVFeatureLogging@23@P6AXXZ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":580480,"/size":76,"@id":"SdbpGetSdbFileFromInitSdbFlags"}
+{"/cfg_edges":[],"/instructions":[],"/rva":614624,"/size":32,"@id":"SdbpUserSDBLookupCompareEntries"}
+{"/cfg_edges":[],"/instructions":[],"/rva":442212,"/size":12,"@id":"`CDXGISwapChain::ReleaseUseBuffer'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":384623,"/size":12,"@id":"`std::_Med3<SAdapterDesc *>'::`1'::dtor$2"}

@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":490044,"/size":169,"@id":"??0?$CUseCountedObject@VCD3D12Resource@@@@QEAA@PEAXAEBUTConstructorArgs@CD3D12Resource@@PEAUILockOwner@@AEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":335468,"/size":108,"@id":"??1CETWEvent_IDXGIOutput_TakeOwnership@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":367824,"/size":84,"@id":"?CanCastTo@FtmBase@WRL@Microsoft@@IEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":453392,"/size":40,"@id":"?UCQueryInterface@CPublicUseCountWatcher@@UEAAJKAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":454540,"/size":76,"@id":"?UpdateMaxMinRect@FullscreenPresentInfo@@QEAAX_NAEAUtagRECT@@AEBU2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":464634,"/size":12,"@id":"`CDXGIAdapter::RegisterVideoMemoryBudgetChangeNotificationEvent'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":469833,"/size":56,"@id":"`CDXGIIndirectSwapChain::AddBuffer'::`1'::catch$5"}
-{"/cfg_edges":[],"/instructions":[],"/rva":489999,"/size":12,"@id":"`CUseCountedObject<CD3D12Fence>::CUseCountedObject<CD3D12Fence>'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":191328,"/size":16,"@id":"`dynamic atexit destructor for 'std::_Error_objects<int>::_System_object''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":489100,"/size":169,"@id":"??0?$CUseCountedObject@VCD3D12Resource@@@@QEAA@PEAXAEBUTConstructorArgs@CD3D12Resource@@PEAUILockOwner@@AEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":334524,"/size":108,"@id":"??1CETWEvent_IDXGIOutput_TakeOwnership@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":366880,"/size":84,"@id":"?CanCastTo@FtmBase@WRL@Microsoft@@IEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":452448,"/size":40,"@id":"?UCQueryInterface@CPublicUseCountWatcher@@UEAAJKAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":453596,"/size":76,"@id":"?UpdateMaxMinRect@FullscreenPresentInfo@@QEAAX_NAEAUtagRECT@@AEBU2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":463690,"/size":12,"@id":"`CDXGIAdapter::RegisterVideoMemoryBudgetChangeNotificationEvent'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":468889,"/size":56,"@id":"`CDXGIIndirectSwapChain::AddBuffer'::`1'::catch$5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":489055,"/size":12,"@id":"`CUseCountedObject<CD3D12Fence>::CUseCountedObject<CD3D12Fence>'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":191520,"/size":16,"@id":"`dynamic atexit destructor for 'std::_Error_objects<int>::_System_object''"}

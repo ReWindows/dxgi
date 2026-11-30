@@ -77,11 +77,11 @@ public:
     // Symbol: ?GetAdapterLuid@CDXGIOutput@@QEBA?AU_LUID@@XZ
     _LUID GetAdapterLuid() const;
     // Category: Accessor | Source: PDB Internal
-    // Symbol: ?GetDesc@CDXGIOutput@@UEAAJPEAUDXGI_OUTPUT_DESC@@@Z
-    virtual long GetDesc(DXGI_OUTPUT_DESC *);
-    // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetDesc@CDXGIOutput@@UEAAJPEAUDXGI_OUTPUT_DWM_DESC@@@Z
     virtual long GetDesc(DXGI_OUTPUT_DWM_DESC *);
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?GetDesc@CDXGIOutput@@UEAAJPEAUDXGI_OUTPUT_DESC@@@Z
+    virtual long GetDesc(DXGI_OUTPUT_DESC *);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetDesc1@CDXGIOutput@@UEAAJPEAUDXGI_OUTPUT_DESC1@@@Z
     virtual long GetDesc1(DXGI_OUTPUT_DESC1*);

@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":168320,"/size":16,"@id":"?AddRef@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@W7EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":56096,"/size":206,"@id":"?CreateDXGIFactoryActualImpl2@@YAJIAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":368448,"/size":64,"@id":"?D3DKMTCacheHybridQueryValue@CDXGKernelEnumeration@@UEAAJPEAU_D3DKMT_HYBRID_LIST@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26832,"/size":32,"@id":"?GetFrameStatisticsDWM@CDXGISwapChainDWMLegacy@@UEAAJPEAUDXGI_FRAME_STATISTICS_DWM@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":433348,"/size":92,"@id":"?IncrementPresentCount@CDXGISwapChain@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":128572,"/size":52,"@id":"?IsRemoteDevice@@YAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":474380,"/size":460,"@id":"?ProcessAcquire@CDXGIIndirectSwapChain@@AEAAJPEAU_D3DKMT_ACQUIRESWAPCHAIN@@PEAIPEAPEAUIDXGIResource@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":170592,"/size":16,"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@WJI@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":171040,"/size":16,"@id":"?SetPrivateData@CDXGISwapChain@@WFI@EAAJAEBU_GUID@@IPEBX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":157027,"/size":139,"@id":"__imp_load_SetStretchBltMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":185536,"/size":27,"@id":"`CompatString'::`1'::catch$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":184054,"/size":32,"@id":"`std::vector<DISPLAYCONFIG_PATH_INFO,std::allocator<DISPLAYCONFIG_PATH_INFO> >::_Reallocate'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":168496,"/size":16,"@id":"?AddRef@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@W7EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33440,"/size":206,"@id":"?CreateDXGIFactoryActualImpl2@@YAJIAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":367504,"/size":64,"@id":"?D3DKMTCacheHybridQueryValue@CDXGKernelEnumeration@@UEAAJPEAU_D3DKMT_HYBRID_LIST@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":109088,"/size":32,"@id":"?GetFrameStatisticsDWM@CDXGISwapChainDWMLegacy@@UEAAJPEAUDXGI_FRAME_STATISTICS_DWM@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":432404,"/size":92,"@id":"?IncrementPresentCount@CDXGISwapChain@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":106760,"/size":52,"@id":"?IsRemoteDevice@@YAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":473436,"/size":460,"@id":"?ProcessAcquire@CDXGIIndirectSwapChain@@AEAAJPEAU_D3DKMT_ACQUIRESWAPCHAIN@@PEAIPEAPEAUIDXGIResource@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":170768,"/size":16,"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@WJI@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":171216,"/size":16,"@id":"?SetPrivateData@CDXGISwapChain@@WFI@EAAJAEBU_GUID@@IPEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":157811,"/size":139,"@id":"__imp_load_SetStretchBltMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":184528,"/size":27,"@id":"`CompatString'::`1'::catch$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":182854,"/size":32,"@id":"`std::vector<DISPLAYCONFIG_PATH_INFO,std::allocator<DISPLAYCONFIG_PATH_INFO> >::_Reallocate'::`1'::catch$0"}

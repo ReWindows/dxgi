@@ -1,14 +1,14 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":328260,"/size":396,"@id":"??$_Sort@PEAUCDXGIEnumeratedMode@@_JU?$less@VCDXGIModeDesc@@@std@@@std@@YAXPEAUCDXGIEnumeratedMode@@0_JU?$less@VCDXGIModeDesc@@@0@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":132832,"/size":292,"@id":"??1?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@UEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":18064,"/size":174,"@id":"?CheckHardwareCompositionSupport@CDXGIOutput@@UEAAJPEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":460112,"/size":32,"@id":"?GetCompositionSurface@CDXGISwapChainDWMLegacy@@UEAAJPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":431040,"/size":240,"@id":"?GetFullscreenDesc@CDXGISwapChain@@UEAAJPEAUDXGI_SWAP_CHAIN_FULLSCREEN_DESC@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":167072,"/size":16,"@id":"?Release@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@WHA@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42032,"/size":82,"@id":"?StringCbPrintfW@@YAJPEAG_KPEBGZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":294316,"/size":36,"@id":"?length@?$char_traits@D@std@@SA_KPEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":538584,"/size":176,"@id":"AslRegistryOpenKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":587388,"/size":276,"@id":"SdbpCheckForMatch"}
-{"/cfg_edges":[],"/instructions":[],"/rva":584700,"/size":172,"@id":"SdbpReadStringRef"}
-{"/cfg_edges":[],"/instructions":[],"/rva":152288,"/size":68,"@id":"_DllMainCRTStartup"}
-{"/cfg_edges":[],"/instructions":[],"/rva":11456,"/size":96,"@id":"_tlgEnableCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":477569,"/size":32,"@id":"`std::_Tree_buy<std::pair<std::pair<_LUID,unsigned __int64> const ,IDXGILightweightDevice *>,std::allocator<std::pair<std::pair<_LUID,unsigned __int64> const ,IDXGILightweightDevice *> > >::_Buynode0'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":327316,"/size":396,"@id":"??$_Sort@PEAUCDXGIEnumeratedMode@@_JU?$less@VCDXGIModeDesc@@@std@@@std@@YAXPEAUCDXGIEnumeratedMode@@0_JU?$less@VCDXGIModeDesc@@@0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132332,"/size":292,"@id":"??1?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@UEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23216,"/size":174,"@id":"?CheckHardwareCompositionSupport@CDXGIOutput@@UEAAJPEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":459168,"/size":32,"@id":"?GetCompositionSurface@CDXGISwapChainDWMLegacy@@UEAAJPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":430096,"/size":240,"@id":"?GetFullscreenDesc@CDXGISwapChain@@UEAAJPEAUDXGI_SWAP_CHAIN_FULLSCREEN_DESC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":167248,"/size":16,"@id":"?Release@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@WHA@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":123472,"/size":82,"@id":"?StringCbPrintfW@@YAJPEAG_KPEBGZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":293372,"/size":36,"@id":"?length@?$char_traits@D@std@@SA_KPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":537640,"/size":176,"@id":"AslRegistryOpenKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":586444,"/size":276,"@id":"SdbpCheckForMatch"}
+{"/cfg_edges":[],"/instructions":[],"/rva":583756,"/size":172,"@id":"SdbpReadStringRef"}
+{"/cfg_edges":[],"/instructions":[],"/rva":153072,"/size":68,"@id":"_DllMainCRTStartup"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16608,"/size":96,"@id":"_tlgEnableCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":476625,"/size":32,"@id":"`std::_Tree_buy<std::pair<std::pair<_LUID,unsigned __int64> const ,IDXGILightweightDevice *>,std::allocator<std::pair<std::pair<_LUID,unsigned __int64> const ,IDXGILightweightDevice *> > >::_Buynode0'::`1'::catch$0"}

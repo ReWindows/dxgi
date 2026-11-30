@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":418188,"/size":1528,"@id":"?CheckMultiplaneOverlaySupportInternal@CDXGISwapChain@@QEAAJIPEBUDXGI_CHECK_MULTIPLANEOVERLAYSUPPORT_PLANE_INFO@@PEAH11@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":500192,"/size":160,"@id":"?GetDesc@CD3D12Device@@UEAAJPEAUIDXGIResource@@PEAUDXGI_SURFACE_DESC@@PEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":169760,"/size":16,"@id":"?GetPrivateData@CDXGISwapChain@@WFI@EAAJAEBU_GUID@@PEAIPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":541560,"/size":360,"@id":"AslStringUpcaseToMultiByteN"}
-{"/cfg_edges":[],"/instructions":[],"/rva":551192,"/size":256,"@id":"AslpPathWildcardFreeFindContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":184698,"/size":12,"@id":"`CDXGIFactory::MakeWindowAssociation'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":187658,"/size":32,"@id":"`std::vector<SOutputDesc,std::allocator<SOutputDesc> >::vector<SOutputDesc,std::allocator<SOutputDesc> >'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":417244,"/size":1528,"@id":"?CheckMultiplaneOverlaySupportInternal@CDXGISwapChain@@QEAAJIPEBUDXGI_CHECK_MULTIPLANEOVERLAYSUPPORT_PLANE_INFO@@PEAH11@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":499248,"/size":160,"@id":"?GetDesc@CD3D12Device@@UEAAJPEAUIDXGIResource@@PEAUDXGI_SURFACE_DESC@@PEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":169936,"/size":16,"@id":"?GetPrivateData@CDXGISwapChain@@WFI@EAAJAEBU_GUID@@PEAIPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":540616,"/size":360,"@id":"AslStringUpcaseToMultiByteN"}
+{"/cfg_edges":[],"/instructions":[],"/rva":550248,"/size":256,"@id":"AslpPathWildcardFreeFindContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":183498,"/size":12,"@id":"`CDXGIFactory::MakeWindowAssociation'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":186714,"/size":32,"@id":"`std::vector<SOutputDesc,std::allocator<SOutputDesc> >::vector<SOutputDesc,std::allocator<SOutputDesc> >'::`1'::catch$0"}

@@ -1,14 +1,14 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":337072,"/size":128,"@id":"?CloserDMF@?$CCloserDMF@$03@@UEBA_NAEBVCDXGIModeDesc@@0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":395920,"/size":320,"@id":"?CreateSwapChainDWM@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC1@@PEAUDXGI_SWAP_CHAIN_FULLSCREEN_DESC@@PEAUIDXGIOutput@@PEAPEAUIDXGISwapChainDWM@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":66800,"/size":303,"@id":"?GetAppCompatString@@YAHPEA_KPEAD_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":116184,"/size":44,"@id":"?IsWindowedInternal@CDXGISwapChain@@QEBA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":524000,"/size":496,"@id":"?PiiFilterpAddEnvironment@@YAJPEAU_PII_FILTER@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":454616,"/size":304,"@id":"?UpdatePrintScreenHandling@CDXGISwapChain@@IEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":101792,"/size":188,"@id":"?Write@UsageIndexProperty@details_abi@wil@@QEBA_NAEAPEAEPEAE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":605516,"/size":276,"@id":"SdbpFindNextNamedTag"}
-{"/cfg_edges":[],"/instructions":[],"/rva":158758,"/size":18,"@id":"__imp_load_GetForegroundWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":166784,"/size":32,"@id":"_guard_dispatch_icall_nop"}
-{"/cfg_edges":[],"/instructions":[],"/rva":394194,"/size":12,"@id":"`CDXGIFactory::CreateIndirectSwapChainImpl'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":425834,"/size":12,"@id":"`CDXGISwapChain::EnsureChildDeviceInternal'::`1'::dtor$3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":181538,"/size":12,"@id":"`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":191199,"/size":47,"@id":"``eh vector copy constructor iterator''::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":336128,"/size":128,"@id":"?CloserDMF@?$CCloserDMF@$03@@UEBA_NAEBVCDXGIModeDesc@@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":394976,"/size":320,"@id":"?CreateSwapChainDWM@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC1@@PEAUDXGI_SWAP_CHAIN_FULLSCREEN_DESC@@PEAUIDXGIOutput@@PEAPEAUIDXGISwapChainDWM@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44864,"/size":303,"@id":"?GetAppCompatString@@YAHPEA_KPEAD_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":94456,"/size":44,"@id":"?IsWindowedInternal@CDXGISwapChain@@QEBA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":523056,"/size":496,"@id":"?PiiFilterpAddEnvironment@@YAJPEAU_PII_FILTER@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":453672,"/size":304,"@id":"?UpdatePrintScreenHandling@CDXGISwapChain@@IEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":79952,"/size":188,"@id":"?Write@UsageIndexProperty@details_abi@wil@@QEBA_NAEAPEAEPEAE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":604572,"/size":276,"@id":"SdbpFindNextNamedTag"}
+{"/cfg_edges":[],"/instructions":[],"/rva":159542,"/size":18,"@id":"__imp_load_GetForegroundWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":166960,"/size":32,"@id":"_guard_dispatch_icall_nop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":393250,"/size":12,"@id":"`CDXGIFactory::CreateIndirectSwapChainImpl'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":424890,"/size":12,"@id":"`CDXGISwapChain::EnsureChildDeviceInternal'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":181891,"/size":12,"@id":"`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":191400,"/size":47,"@id":"``eh vector copy constructor iterator''::`1'::fin$0"}

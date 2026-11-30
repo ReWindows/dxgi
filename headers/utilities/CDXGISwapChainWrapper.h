@@ -1,13 +1,10 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 2 member(s).
+// Reconstructed from dxgi.dll by Windissect. 1 member(s).
 class CDXGISwapChainWrapper {
 public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?Blt@CDXGISwapChainWrapper@@QEAAXPEAUIDXGIDeviceInternal3@@PEAUIDXGIResource@@1K@Z
     void Blt(IDXGIDeviceInternal3*, IDXGIResource *, IDXGIResource *, unsigned long);
-    // Category: Accessor | Source: PDB Internal
-    // Symbol: ?IsCrossAdapterResourceSupported@CDXGISwapChainWrapper@@QEAA_NXZ
-    bool IsCrossAdapterResourceSupported();
 };

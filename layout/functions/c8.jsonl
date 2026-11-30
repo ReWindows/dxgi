@@ -1,15 +1,15 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":412724,"/size":63,"@id":"<lambda_2b7f275a70c4f14d647b475750b688b8>::operator()<ATL::CComPtr<IDXGILightweightDevice> >"}
-{"/cfg_edges":[],"/instructions":[],"/rva":102108,"/size":100,"@id":"??0UsageIndexes@details_abi@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":282592,"/size":160,"@id":"??1?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":163168,"/size":64,"@id":"??_EDirectXDatabaseHelperLogging@@UEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":168272,"/size":16,"@id":"?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WKI@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":495472,"/size":132,"@id":"?CreateInstance@?$CUseCountedObject@VCD3D12Fence@@@@SAXAEBUTConstructorArgs@CD3D12Fence@@PEAUILockOwner@@PEAX2AEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":405168,"/size":160,"@id":"?GetSharedResourceAdapterLuid@CDXGIFactory@@UEAAJPEAXPEAU_LUID@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":56416,"/size":393,"@id":"?MakeWindowAssociation@CDXGIFactory@@UEAAJPEAUHWND__@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":377220,"/size":1550,"@id":"?UpdateGlobalDCompositionInfo@CLazyModule@@QEAAXPEAUHWND__@@PEAUIUnknown@@_N1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":56308,"/size":43,"@id":"?attach@UniqueHMODULE@@QEAAXPEAUHINSTANCE__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":154872,"/size":36,"@id":"__GSHandlerCheck"}
-{"/cfg_edges":[],"/instructions":[],"/rva":159059,"/size":18,"@id":"__imp_load_SetWindowLongA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":501867,"/size":12,"@id":"`CD3D12Device::InitCommandList'::`1'::dtor$3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":182768,"/size":12,"@id":"`CDXGIOutput::TakeOwnershipImpl'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":187376,"/size":42,"@id":"`CDXGISwapChain::PresentImplCore'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":411780,"/size":63,"@id":"<lambda_2b7f275a70c4f14d647b475750b688b8>::operator()<ATL::CComPtr<IDXGILightweightDevice> >"}
+{"/cfg_edges":[],"/instructions":[],"/rva":80268,"/size":100,"@id":"??0UsageIndexes@details_abi@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":281680,"/size":160,"@id":"??1?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":163952,"/size":64,"@id":"??_EDirectXDatabaseHelperLogging@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":168448,"/size":16,"@id":"?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WKI@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":494528,"/size":132,"@id":"?CreateInstance@?$CUseCountedObject@VCD3D12Fence@@@@SAXAEBUTConstructorArgs@CD3D12Fence@@PEAUILockOwner@@PEAX2AEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":404224,"/size":160,"@id":"?GetSharedResourceAdapterLuid@CDXGIFactory@@UEAAJPEAXPEAU_LUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33760,"/size":393,"@id":"?MakeWindowAssociation@CDXGIFactory@@UEAAJPEAUHWND__@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":376276,"/size":1550,"@id":"?UpdateGlobalDCompositionInfo@CLazyModule@@QEAAXPEAUHWND__@@PEAUIUnknown@@_N1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33652,"/size":43,"@id":"?attach@UniqueHMODULE@@QEAAXPEAUHINSTANCE__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":155656,"/size":36,"@id":"__GSHandlerCheck"}
+{"/cfg_edges":[],"/instructions":[],"/rva":159843,"/size":18,"@id":"__imp_load_SetWindowLongA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":500923,"/size":12,"@id":"`CD3D12Device::InitCommandList'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":184624,"/size":12,"@id":"`CDXGIOutput::TakeOwnershipImpl'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":186400,"/size":42,"@id":"`CDXGISwapChain::PresentImplCore'::`1'::dtor$1"}

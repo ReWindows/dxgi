@@ -1,29 +1,29 @@
-{"/rva":297552,"/size":0,"/vaddr":6442748496,"@id":"??1?$CComPtr@UIDXGIFactory1@@@ATL@@QEAA@XZ"}
-{"/rva":297552,"/size":0,"/vaddr":6442748496,"@id":"??1?$CComPtr@UIDXGIFactory@@@ATL@@QEAA@XZ"}
-{"/rva":492440,"/size":72,"/vaddr":6442943384,"@id":"??1CProtectFinalConstruct@?$CUseCountedObject@VCD3D12Resource@@@@QEAA@XZ"}
-{"/rva":628056,"/size":0,"/vaddr":6443079000,"@id":"??_7?$CComObject@VCDXGIFactory@@@ATL@@6BILockOwner@@@"}
+{"/rva":296608,"/size":0,"/vaddr":6442747552,"@id":"??1?$CComPtr@UIDXGIFactory1@@@ATL@@QEAA@XZ"}
+{"/rva":296608,"/size":0,"/vaddr":6442747552,"@id":"??1?$CComPtr@UIDXGIFactory@@@ATL@@QEAA@XZ"}
+{"/rva":491496,"/size":72,"/vaddr":6442942440,"@id":"??1CProtectFinalConstruct@?$CUseCountedObject@VCD3D12Resource@@@@QEAA@XZ"}
+{"/rva":627216,"/size":0,"/vaddr":6443078160,"@id":"??_7?$CComObject@VCDXGIFactory@@@ATL@@6BILockOwner@@@"}
 {"/rva":647432,"/size":0,"/vaddr":6443098376,"@id":"??_7TraceLoggingProvider@wil@@6B@"}
-{"/rva":703440,"/size":0,"/vaddr":6443154384,"@id":"??_C@_0BG@MGPPECGM@ASTC_10X10_UNORM_SRGB@"}
+{"/rva":703456,"/size":0,"/vaddr":6443154400,"@id":"??_C@_0BG@MGPPECGM@ASTC_10X10_UNORM_SRGB@"}
 {"/rva":735832,"/size":0,"/vaddr":6443186776,"@id":"??_C@_0BH@MDHELOIN@Error?5reading?5tag?5data@"}
-{"/rva":738624,"/size":0,"/vaddr":6443189568,"@id":"??_C@_0BN@IOMIMCFC@Failed?5to?5read?5text?5to?5match@"}
-{"/rva":737144,"/size":0,"/vaddr":6443188088,"@id":"??_C@_0CK@GPOFALJN@Failed?5to?5allocate?5process?5hist@"}
-{"/rva":738168,"/size":0,"/vaddr":6443189112,"@id":"??_C@_0DA@IPBPJHH@Failed?5to?5read?5MATCHING_WILDCAR@"}
-{"/rva":722640,"/size":0,"/vaddr":6443173584,"@id":"??_C@_0HA@EFIDDFNE@Invalid?5combination?5of?5Host?1Cur@"}
-{"/rva":148172,"/size":0,"/vaddr":6442599116,"@id":"?CreateSwapChain_SDK_MSG@@YAXPEAVCDXGIFactory@@W4DXGI_Message_Id@@PEBUDXGI_SWAP_CHAIN_DESC_INTERNAL@@@Z"}
-{"/rva":106808,"/size":0,"/vaddr":6442557752,"@id":"?EnsureSubscribedToStateChangesUnderLock@FeatureStateManager@details@wil@@CAJAEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU__WIL__WNF_USER_SUBSCRIPTION@@P6AXPEAU1@@Z$1?UnsubscribeWilWnf@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@3@U__WIL__WNF_STATE_NAME@@PEAX@Z"}
-{"/rva":347280,"/size":164,"/vaddr":6442798224,"@id":"?FindClosestMatchingModeFromDesktop@CDXGIOutput@@UEAAJPEBUDXGI_MODE_DESC1@@PEAU2@PEAUIUnknown@@@Z"}
-{"/rva":284960,"/size":68,"/vaddr":6442735904,"@id":"?GetCurrentModuleName@details@wil@@YAPEBDXZ"}
-{"/rva":357424,"/size":256,"/vaddr":6442808368,"@id":"?GetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGIOutputDuplication@@@@UEAAJAEBU_GUID@@PEAIPEAX@Z"}
-{"/rva":122484,"/size":0,"/vaddr":6442573428,"@id":"?InitDirectFlip@CDXGISwapChain@@IEAAXXZ"}
-{"/rva":54680,"/size":84,"/vaddr":6442505624,"@id":"?_Buynode0@?$_Tree_buy@U?$pair@$$CBU_LUID@@_N@std@@V?$allocator@U?$pair@$$CBU_LUID@@_N@std@@@2@@std@@QEAAPEAU?$_Tree_node@U?$pair@$$CBU_LUID@@_N@std@@PEAX@2@XZ"}
-{"/rva":129920,"/size":16,"/vaddr":6442580864,"@id":"?_GetEntries@?$CDXGIUseCountedDeviceSubObjectImpl@UIDXGIIndirectSwapChain@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ"}
-{"/rva":37508,"/size":184,"/vaddr":6442488452,"@id":"?_Reallocate@?$vector@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@@std@@@std@@@std@@U?$_Wrap_alloc@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@@std@@@std@@@std@@@std@@@2@@std@@IEAAX_K@Z"}
-{"/rva":412136,"/size":96,"/vaddr":6442863080,"@id":"?clear@?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@QEAAXXZ"}
-{"/rva":382728,"/size":232,"/vaddr":6442833672,"@id":"?wil_details_FeatureReporting_IncrementOpportunityInCache@@YAXPEAUwil_details_FeatureReportingCache@@W4wil_details_ServiceReportingKind@@IPEAUwil_details_RecordUsageResult@@@Z"}
-{"/procedure_size":172,"/rva":15684,"/size":172,"/vaddr":6442466628,"@id":"CDXGIFactory::ValidateSwapChainSource"}
+{"/rva":738544,"/size":0,"/vaddr":6443189488,"@id":"??_C@_0BN@IOMIMCFC@Failed?5to?5read?5text?5to?5match@"}
+{"/rva":737112,"/size":0,"/vaddr":6443188056,"@id":"??_C@_0CK@GPOFALJN@Failed?5to?5allocate?5process?5hist@"}
+{"/rva":738256,"/size":0,"/vaddr":6443189200,"@id":"??_C@_0DA@IPBPJHH@Failed?5to?5read?5MATCHING_WILDCAR@"}
+{"/rva":722592,"/size":0,"/vaddr":6443173536,"@id":"??_C@_0HA@EFIDDFNE@Invalid?5combination?5of?5Host?1Cur@"}
+{"/rva":148956,"/size":0,"/vaddr":6442599900,"@id":"?CreateSwapChain_SDK_MSG@@YAXPEAVCDXGIFactory@@W4DXGI_Message_Id@@PEBUDXGI_SWAP_CHAIN_DESC_INTERNAL@@@Z"}
+{"/rva":84968,"/size":0,"/vaddr":6442535912,"@id":"?EnsureSubscribedToStateChangesUnderLock@FeatureStateManager@details@wil@@CAJAEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU__WIL__WNF_USER_SUBSCRIPTION@@P6AXPEAU1@@Z$1?UnsubscribeWilWnf@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@3@U__WIL__WNF_STATE_NAME@@PEAX@Z"}
+{"/rva":346336,"/size":164,"/vaddr":6442797280,"@id":"?FindClosestMatchingModeFromDesktop@CDXGIOutput@@UEAAJPEBUDXGI_MODE_DESC1@@PEAU2@PEAUIUnknown@@@Z"}
+{"/rva":284016,"/size":68,"/vaddr":6442734960,"@id":"?GetCurrentModuleName@details@wil@@YAPEBDXZ"}
+{"/rva":356480,"/size":256,"/vaddr":6442807424,"@id":"?GetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGIOutputDuplication@@@@UEAAJAEBU_GUID@@PEAIPEAX@Z"}
+{"/rva":100756,"/size":0,"/vaddr":6442551700,"@id":"?InitDirectFlip@CDXGISwapChain@@IEAAXXZ"}
+{"/rva":32024,"/size":84,"/vaddr":6442482968,"@id":"?_Buynode0@?$_Tree_buy@U?$pair@$$CBU_LUID@@_N@std@@V?$allocator@U?$pair@$$CBU_LUID@@_N@std@@@2@@std@@QEAAPEAU?$_Tree_node@U?$pair@$$CBU_LUID@@_N@std@@PEAX@2@XZ"}
+{"/rva":130688,"/size":16,"/vaddr":6442581632,"@id":"?_GetEntries@?$CDXGIUseCountedDeviceSubObjectImpl@UIDXGIIndirectSwapChain@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ"}
+{"/rva":36088,"/size":184,"/vaddr":6442487032,"@id":"?_Reallocate@?$vector@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@@std@@@std@@@std@@U?$_Wrap_alloc@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@@std@@@std@@@std@@@std@@@2@@std@@IEAAX_K@Z"}
+{"/rva":411192,"/size":96,"/vaddr":6442862136,"@id":"?clear@?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@QEAAXXZ"}
+{"/rva":381784,"/size":232,"/vaddr":6442832728,"@id":"?wil_details_FeatureReporting_IncrementOpportunityInCache@@YAXPEAUwil_details_FeatureReportingCache@@W4wil_details_ServiceReportingKind@@IPEAUwil_details_RecordUsageResult@@@Z"}
+{"/procedure_size":172,"/rva":20836,"/size":172,"/vaddr":6442471780,"@id":"CDXGIFactory::ValidateSwapChainSource"}
 {"/rva":889304,"/size":0,"/vaddr":6443340248,"@id":"__imp_DeleteDC"}
 {"/rva":653464,"/size":0,"/vaddr":6443104408,"@id":"__imp_UnhandledExceptionFilter"}
-{"/procedure_size":27,"/rva":502793,"/size":27,"/vaddr":6442953737,"@id":"`CD3D12Device::OpenFence'::`1'::catch$5"}
-{"/procedure_size":12,"/rva":378866,"/size":12,"/vaddr":6442829810,"@id":"`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$10"}
-{"/procedure_size":74,"/rva":387928,"/size":74,"/vaddr":6442838872,"@id":"`std::_Uninit_fill_n<SAdapterDesc *,unsigned __int64,SAdapterDesc,std::allocator<SAdapterDesc>,SAdapterDesc>'::`1'::catch$1"}
-{"/procedure_size":35,"/rva":187855,"/size":35,"/vaddr":6442638799,"@id":"`std::vector<SOutputDesc,std::allocator<SOutputDesc> >::_Insert_n'::`1'::catch$0"}
+{"/procedure_size":27,"/rva":501849,"/size":27,"/vaddr":6442952793,"@id":"`CD3D12Device::OpenFence'::`1'::catch$5"}
+{"/procedure_size":12,"/rva":377922,"/size":12,"/vaddr":6442828866,"@id":"`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$10"}
+{"/procedure_size":74,"/rva":386984,"/size":74,"/vaddr":6442837928,"@id":"`std::_Uninit_fill_n<SAdapterDesc *,unsigned __int64,SAdapterDesc,std::allocator<SAdapterDesc>,SAdapterDesc>'::`1'::catch$1"}
+{"/procedure_size":35,"/rva":186911,"/size":35,"/vaddr":6442637855,"@id":"`std::vector<SOutputDesc,std::allocator<SOutputDesc> >::_Insert_n'::`1'::catch$0"}
