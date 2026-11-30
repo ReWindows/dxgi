@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":257496,"/size":357,"@id":"?GetOwnerDevice@CDXGIOutput@@AEAAJPEAPEAUIDXGIDeviceInternal3@@PEAPEAUILockOwner@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":128304,"/size":16,"@id":"?GetParent@CDXGISwapChain@@WDA@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":220081,"/size":16,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIOutput4>::SetPrivateDataHelper'::`1'::dtor$7"}
-{"/cfg_edges":[],"/instructions":[],"/rva":261385,"/size":12,"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIFactory4>::SetPrivateDataHelper'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":258813,"/size":37,"@id":"`CDXGIOutput::ModifyGammaControl'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":355536,"/size":37,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGIIndirectSwapChain>::SetPrivateDataHelper'::`1'::catch$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":280163,"/size":12,"@id":"`std::_Unguarded_partition<SAdapterDesc * __ptr64>'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":257608,"/size":357,"@id":"?GetOwnerDevice@CDXGIOutput@@AEAAJPEAPEAUIDXGIDeviceInternal3@@PEAPEAUILockOwner@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128272,"/size":16,"@id":"?GetParent@CDXGISwapChain@@WDA@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":220209,"/size":16,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIOutput4>::SetPrivateDataHelper'::`1'::dtor$7"}
+{"/cfg_edges":[],"/instructions":[],"/rva":301321,"/size":12,"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIFactory4>::SetPrivateDataHelper'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":258925,"/size":37,"@id":"`CDXGIOutput::ModifyGammaControl'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":302160,"/size":37,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGIIndirectSwapChain>::SetPrivateDataHelper'::`1'::catch$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":279539,"/size":12,"@id":"`std::_Unguarded_partition<SAdapterDesc * __ptr64>'::`1'::dtor$3"}

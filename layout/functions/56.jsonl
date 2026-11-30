@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":19988,"/size":36,"@id":"??0CLockedDLLWatchdogThread@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":240816,"/size":128,"@id":"?CloserDMF@?$CCloserDMF@$03@@UEBA_NAEBVCDXGIModeDesc@@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":240928,"/size":128,"@id":"?CloserDMF@?$CCloserDMF@$03@@UEBA_NAEBVCDXGIModeDesc@@0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":110992,"/size":507,"@id":"?CreateSwapChainDWM@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC1@@PEAUDXGI_SWAP_CHAIN_FULLSCREEN_DESC@@PEAUIDXGIOutput@@PEAPEAUIDXGISwapChainDWM@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":103320,"/size":287,"@id":"?GetAppCompatString@@YAHPEA_KPEAD_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":77132,"/size":48,"@id":"?IsWindowedInternal@CDXGISwapChain@@QEBA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":101320,"/size":16,"@id":"?MaximizedWindowedModeFullscreenEnabledForGameDVR@CModule@@QEBA_NPEAVCDXGIAdapter@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":339704,"/size":264,"@id":"?UpdatePrintScreenHandling@CDXGISwapChain@@IEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":340520,"/size":264,"@id":"?UpdatePrintScreenHandling@CDXGISwapChain@@IEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":127280,"/size":32,"@id":"_guard_dispatch_icall_nop"}
-{"/cfg_edges":[],"/instructions":[],"/rva":284847,"/size":12,"@id":"`CDXGIFactory::CreateIndirectSwapChainImpl'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":372982,"/size":12,"@id":"`CDXGILightweightDevice::~CDXGILightweightDevice'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":284223,"/size":12,"@id":"`CDXGIFactory::CreateIndirectSwapChainImpl'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":373190,"/size":12,"@id":"`CDXGILightweightDevice::~CDXGILightweightDevice'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":137251,"/size":12,"@id":"`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::dtor$0"}

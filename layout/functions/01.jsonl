@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":359472,"/size":64,"@id":"??_E?$CDelegatingUseCountedObject@VCD3D12Resource@@@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":359616,"/size":64,"@id":"??_E?$CDelegatingUseCountedObject@VCD3D12Resource@@@@UEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":129584,"/size":16,"@id":"?AddRef@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@W7EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":65796,"/size":292,"@id":"?AdjustEnumForHybrid@CDXGIFactory@@AEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":129936,"/size":22,"@id":"?GetKernelContextHandle@CDXGILightweightDevice@@UEAAPEAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":258136,"/size":215,"@id":"?IsCompatibleWithDevice@@YA_NPEAUIUnknown@@PEAUIDXGIDeviceSubObject@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":275168,"/size":36,"@id":"?copy@?$char_traits@D@std@@SAPEADPEADPEBD_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":258248,"/size":215,"@id":"?IsCompatibleWithDevice@@YA_NPEAUIUnknown@@PEAUIDXGIDeviceSubObject@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":274544,"/size":36,"@id":"?copy@?$char_traits@D@std@@SAPEADPEADPEBD_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":126752,"/size":32,"@id":"__imp_load_BindCompositionSurface"}
 {"/cfg_edges":[],"/instructions":[],"/rva":134280,"/size":12,"@id":"`CDXGIFactory::SampleAdapters'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":273263,"/size":12,"@id":"`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":262152,"/size":32,"@id":"`std::vector<DISPLAYCONFIG_MODE_INFO,std::allocator<DISPLAYCONFIG_MODE_INFO> >::_Reallocate'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":272639,"/size":12,"@id":"`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":261528,"/size":32,"@id":"`std::vector<DISPLAYCONFIG_MODE_INFO,std::allocator<DISPLAYCONFIG_MODE_INFO> >::_Reallocate'::`1'::catch$0"}

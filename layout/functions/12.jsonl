@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":356756,"/size":16,"@id":"??$MakeScopeExit@V<lambda_48283c0c6b61cc7a0f157533709862e0>@@@@YA?AU?$ScopeExit@V<lambda_48283c0c6b61cc7a0f157533709862e0>@@@@$$QEAV<lambda_48283c0c6b61cc7a0f157533709862e0>@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":232912,"/size":160,"@id":"??$WritePixel@$0FF@@@YAXPEAEPEBM@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":347212,"/size":275,"@id":"??0?$CMTUseCountedObject@VCDXGISwapPool@@@@QEAA@PEAXAEBUTConstructorArgs@CDXGISwapPool@@PEAUILockOwner@@AEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":209920,"/size":84,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAHAAFH@@@V?$Valid@$0IIHKAACG@@@V?$Valid@$0IIHKAAAB@@@V?$Valid@$0IIHKAAAE@@@VNoOp@@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@@@VDXGIContractHrBase@@@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":267068,"/size":148,"@id":"?AcquireExclusiveModeMutex@CModule@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":356900,"/size":16,"@id":"??$MakeScopeExit@V<lambda_48283c0c6b61cc7a0f157533709862e0>@@@@YA?AU?$ScopeExit@V<lambda_48283c0c6b61cc7a0f157533709862e0>@@@@$$QEAV<lambda_48283c0c6b61cc7a0f157533709862e0>@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":233024,"/size":160,"@id":"??$WritePixel@$0FF@@@YAXPEAEPEBM@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":348028,"/size":275,"@id":"??0?$CMTUseCountedObject@VCDXGISwapPool@@@@QEAA@PEAXAEBUTConstructorArgs@CDXGISwapPool@@PEAUILockOwner@@AEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210048,"/size":84,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAHAAFH@@@V?$Valid@$0IIHKAACG@@@V?$Valid@$0IIHKAAAB@@@V?$Valid@$0IIHKAAAE@@@VNoOp@@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@@@VDXGIContractHrBase@@@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":266444,"/size":148,"@id":"?AcquireExclusiveModeMutex@CModule@@QEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":104676,"/size":85,"@id":"?LogResizeBuffersFullscreenProxyModeEvent@CDXGITelemetryHelper@@QEAAXPEAUDXGI_SWAP_CHAIN_DESC_INTERNAL@@PEAUIDXGIResource@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":138864,"/size":5,"@id":"ATL::`dynamic atexit destructor for '_AtlWinModule''"}

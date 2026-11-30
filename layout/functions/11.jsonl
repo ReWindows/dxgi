@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":208556,"/size":140,"@id":"??1CThreadLock@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":313068,"/size":600,"@id":"?CreateProxyFlipHelper@CDXGISwapChain@@AEAAJPEBUDXGI_SURFACE_DESC@@IIIIIPEAXPEBIPEAPEAUIDXGIResource@@_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":375424,"/size":220,"@id":"?FinalRelease@CDXGIIndirectSwapChain@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":220121,"/size":12,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIOutput4>::SetPrivateDataHelper'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208684,"/size":140,"@id":"??1CThreadLock@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":313948,"/size":600,"@id":"?CreateProxyFlipHelper@CDXGISwapChain@@AEAAJPEBUDXGI_SURFACE_DESC@@IIIIIPEAXPEBIPEAPEAUIDXGIResource@@_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":375632,"/size":220,"@id":"?FinalRelease@CDXGIIndirectSwapChain@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":220249,"/size":12,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIOutput4>::SetPrivateDataHelper'::`1'::dtor$3"}
 {"/cfg_edges":[],"/instructions":[],"/rva":135568,"/size":12,"@id":"`CDXGISwapChain::PresentImplCore'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":269168,"/size":12,"@id":"`CLazyModule::ETWRundown'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":268544,"/size":12,"@id":"`CLazyModule::ETWRundown'::`1'::dtor$1"}

@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":229888,"/size":260,"@id":"??$StretchScanline@$0FI@$0FJ@@@YAXPEAEII0II@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":304260,"/size":56,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAF@@@VNoOp@@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@@@@@YAII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":230252,"/size":260,"@id":"??$StretchScanline@$0FI@$0FJ@@@YAXPEAEII0II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":305140,"/size":56,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAF@@@VNoOp@@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@@@@@YAII@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":118284,"/size":46,"@id":"??1CETWEvent_IDXGISwapChain_SetFullscreenState@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5904,"/size":162,"@id":"?SetRotation@CDXGISwapChain@@UEAAJW4DXGI_MODE_ROTATION@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":134639,"/size":12,"@id":"`CDXGIFactory::FinalConstruct'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":299777,"/size":57,"@id":"`CDXGIFactory::OnPrintScreen'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":299153,"/size":57,"@id":"`CDXGIFactory::OnPrintScreen'::`1'::catch$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4144,"/size":34,"@id":"`dynamic initializer for 'g_CompatStringCache''"}

@@ -4,5 +4,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":136102,"/size":49,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$5"}
 {"/cfg_edges":[],"/instructions":[],"/rva":137169,"/size":38,"@id":"`CDXGISwapChain::CreateFullscreenObjects'::`1'::dtor$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":136344,"/size":12,"@id":"`CDXGISwapChain::FinalConstruct'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":348212,"/size":12,"@id":"`CDXGISwapPool::CDXGISwapPool'::`1'::dtor$4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":340257,"/size":32,"@id":"`std::vector<unsigned char,std::allocator<unsigned char> >::_Reallocate'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":349028,"/size":12,"@id":"`CDXGISwapPool::CDXGISwapPool'::`1'::dtor$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":341073,"/size":32,"@id":"`std::vector<unsigned char,std::allocator<unsigned char> >::_Reallocate'::`1'::catch$0"}

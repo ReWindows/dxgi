@@ -1,15 +1,15 @@
 {"/rva":21056,"/size":16,"/vaddr":6442472000,"@id":"??$UnspecifiedDMF@$01@@YA_NAEBVCDXGIModeDesc@@@Z"}
-{"/rva":304520,"/size":196,"/vaddr":6442755464,"@id":"??0CETWEvent_IDXGISwapChain_ResizeTarget@@QEAA@PEAXPEBUDXGI_MODE_DESC@@@Z"}
-{"/rva":431728,"/size":0,"/vaddr":6442882672,"@id":"??_C@_08CADMHNAL@IUnknown?$AA@"}
+{"/rva":305400,"/size":196,"/vaddr":6442756344,"@id":"??0CETWEvent_IDXGISwapChain_ResizeTarget@@QEAA@PEAXPEBUDXGI_MODE_DESC@@@Z"}
+{"/rva":431760,"/size":0,"/vaddr":6442882704,"@id":"??_C@_08CADMHNAL@IUnknown?$AA@"}
 {"/rva":388432,"/size":0,"/vaddr":6442839376,"@id":"??_C@_0BH@DMMLCMAM@D3DKMTOfferAllocations?$AA@"}
 {"/rva":387184,"/size":0,"/vaddr":6442838128,"@id":"??_C@_0CC@IOHNCFKB@D3DKMTCreateSynchronizationObjec@"}
 {"/rva":118704,"/size":56,"/vaddr":6442569648,"@id":"??_Gout_of_range@std@@UEAAPEAXI@Z"}
 {"/rva":508336,"/size":0,"/vaddr":6442959280,"@id":"??_R0?AVexception@@@8"}
-{"/rva":127936,"/size":16,"/vaddr":6442578880,"@id":"?AddRef@?$CMTUseCountedObject@VCDXGISwapChain@@@@WDI@EAAKXZ"}
-{"/rva":344528,"/size":288,"/vaddr":6442795472,"@id":"?EvaluatePathCandidate@@YA?AW4PATH_CANDIDATE_EVALUATION@@PEBD0PEA_K@Z"}
+{"/rva":127920,"/size":16,"/vaddr":6442578864,"@id":"?AddRef@?$CMTUseCountedObject@VCDXGISwapChain@@@@WDI@EAAKXZ"}
+{"/rva":345344,"/size":288,"/vaddr":6442796288,"@id":"?EvaluatePathCandidate@@YA?AW4PATH_CANDIDATE_EVALUATION@@PEBD0PEA_K@Z"}
 {"/rva":54640,"/size":0,"/vaddr":6442505584,"@id":"?GetDesc@CDXGIBaseAdapter@@UEAAJPEAUDXGI_ADAPTER_DESC@@@Z"}
-{"/rva":259984,"/size":160,"/vaddr":6442710928,"@id":"?SetGamma@CDXGIOutput@@IEAAJI@Z"}
+{"/rva":260128,"/size":160,"/vaddr":6442711072,"@id":"?SetGamma@CDXGIOutput@@IEAAJI@Z"}
 {"/rva":381848,"/size":0,"/vaddr":6442832792,"@id":"__imp_InitializeCriticalSection"}
-{"/rva":441332,"/size":0,"/vaddr":6442892276,"@id":"__real@3f000000"}
+{"/rva":441348,"/size":0,"/vaddr":6442892292,"@id":"__real@3f000000"}
 {"/procedure_size":19,"/rva":136064,"/size":19,"/vaddr":6442587008,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$3"}
 {"/procedure_size":44,"/rva":39940,"/size":44,"/vaddr":6442490884,"@id":"operator new"}

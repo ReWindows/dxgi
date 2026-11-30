@@ -49,7 +49,7 @@ pub unsafe fn CDriverBlockList_CDriverBlockList_2() -> () {
 
 /// Dtor | PDB Internal | ABI __cdecl | ??1CETWEvent_IDXGIOutput_GetDisplayModeList@@QEAA@XZ
 pub unsafe fn CETWEvent_IDXGIOutput_GetDisplayModeList_CETWEvent_IDXGIOutput_GetDisplayModeList(this: *mut CETWEvent_IDXGIOutput_GetDisplayModeList) -> () {
-    let address = crate::resolve(0x3a58c);
+    let address = crate::resolve(0x3a5fc);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CETWEvent_IDXGIOutput_GetDisplayModeList) -> () = ::core::mem::transmute(address);
     f(this)
@@ -57,7 +57,7 @@ pub unsafe fn CETWEvent_IDXGIOutput_GetDisplayModeList_CETWEvent_IDXGIOutput_Get
 
 /// Dtor | PDB Internal | ABI __cdecl | ??1CommandListWrapper@@QEAA@XZ
 pub unsafe fn CommandListWrapper_CommandListWrapper(this: *mut CommandListWrapper) -> () {
-    let address = crate::resolve(0x57b90);
+    let address = crate::resolve(0x57c20);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CommandListWrapper) -> () = ::core::mem::transmute(address);
     f(this)
@@ -65,7 +65,7 @@ pub unsafe fn CommandListWrapper_CommandListWrapper(this: *mut CommandListWrappe
 
 /// Method | PDB Internal | ABI __cdecl | ?Reset@CommandListWrapper@@QEAAXPEAUID3D12Device@@PEAUID3D12CommandAllocator@@@Z
 pub unsafe fn CommandListWrapper_Reset(this: *mut CommandListWrapper, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0x5a5a4);
+    let address = crate::resolve(0x5a634);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CommandListWrapper, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(this, p0, p1)

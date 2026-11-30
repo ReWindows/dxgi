@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":224976,"/size":156,"@id":"??$StretchScanline@$09$0FH@@@YAXPEAEII0II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":224940,"/size":156,"@id":"??$StretchScanline@$09$0FH@@@YAXPEAEII0II@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":110316,"/size":212,"@id":"?LogCreateSwapChainEvent@CDXGITelemetryHelper@@QEAAXPEBUDXGI_SWAP_CHAIN_DESC@@PEAPEAUIDXGISwapChainDWM@@J@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":73136,"/size":716,"@id":"?Present@CDXGISwapChain@@UEAAJII@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":129824,"/size":16,"@id":"?Release@?$CUseCountedObject@VCD3D12Resource@@@@W7EAAKXZ"}

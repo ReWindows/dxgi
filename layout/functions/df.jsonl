@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":321664,"/size":208,"@id":"?GetSourceRect@CDXGISwapChain@@UEAAJPEAUtagRECT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":378668,"/size":212,"@id":"?LogCreateSwapChainEvent@CDXGITelemetryHelper@@QEAAXPEBUDXGI_SWAP_CHAIN_DESC@@PEAPEAUIDXGISwapChain@@J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":351792,"/size":76,"@id":"?Present@CDXGISwapPool@@UEAAJIPEBQEAUIDXGISwapBuffer@@I0PEBUtagPOINT@@0PEBUtagRECT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":325312,"/size":1680,"@id":"?PresentMultiplaneOverlayInternal@CDXGISwapChain@@UEAAJIIIPEBU_DXGI_PRESENT_MULTIPLANE_OVERLAY@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":341328,"/size":128,"@id":"Template_ppD4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":322544,"/size":208,"@id":"?GetSourceRect@CDXGISwapChain@@UEAAJPEAUtagRECT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":378780,"/size":212,"@id":"?LogCreateSwapChainEvent@CDXGITelemetryHelper@@QEAAXPEBUDXGI_SWAP_CHAIN_DESC@@PEAPEAUIDXGISwapChain@@J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":352704,"/size":76,"@id":"?Present@CDXGISwapPool@@UEAAJIPEBQEAUIDXGISwapBuffer@@I0PEBUtagPOINT@@0PEBUtagRECT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":326192,"/size":1680,"@id":"?PresentMultiplaneOverlayInternal@CDXGISwapChain@@UEAAJIIIPEBU_DXGI_PRESENT_MULTIPLANE_OVERLAY@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":342144,"/size":128,"@id":"Template_ppD4"}
 {"/cfg_edges":[],"/instructions":[],"/rva":138329,"/size":93,"@id":"__DllMainCRTStartup$filt$7"}
 {"/cfg_edges":[],"/instructions":[],"/rva":125632,"/size":32,"@id":"__imp_load_SelectObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":359039,"/size":19,"@id":"`CD3D12Device::~CD3D12Device'::`1'::dtor$6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":359183,"/size":19,"@id":"`CD3D12Device::~CD3D12Device'::`1'::dtor$6"}
 {"/cfg_edges":[],"/instructions":[],"/rva":131591,"/size":32,"@id":"`std::_List_buy<std::pair<SGuid const ,CPrivateData>,std::allocator<std::pair<SGuid const ,CPrivateData> > >::_Buynode<std::pair<_GUID,CPrivateData> >'::`1'::catch$0"}

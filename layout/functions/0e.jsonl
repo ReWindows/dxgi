@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":221680,"/size":16,"@id":"??$EqualDMF@$01@@YA_NAEBVCDXGIModeDesc@@0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":127808,"/size":16,"@id":"?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WHA@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":344928,"/size":140,"@id":"?HardwareContentProtectionTeardownCallback@@YAJU_WNF_STATE_NAME@@KPEAU_WNF_TYPE_ID@@PEAXPEBXK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":366556,"/size":436,"@id":"?InitCommandList@CD3D12Device@@AEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":221808,"/size":16,"@id":"??$EqualDMF@$01@@YA_NAEBVCDXGIModeDesc@@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127792,"/size":16,"@id":"?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WHA@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":345744,"/size":140,"@id":"?HardwareContentProtectionTeardownCallback@@YAJU_WNF_STATE_NAME@@KPEAU_WNF_TYPE_ID@@PEAXPEBXK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":366636,"/size":436,"@id":"?InitCommandList@CD3D12Device@@AEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":44976,"/size":167,"@id":"?OpenKernelHandle@CDXGIAdapter@@UEAAJPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":134928,"/size":19,"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":288676,"/size":12,"@id":"`CDXGIFactory::CreateSwapChainForHwndImpl'::`1'::dtor$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":288052,"/size":12,"@id":"`CDXGIFactory::CreateSwapChainForHwndImpl'::`1'::dtor$4"}
 {"/cfg_edges":[],"/instructions":[],"/rva":133903,"/size":12,"@id":"`CDXGIFactory::CreateSwapChainImpl'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":134292,"/size":27,"@id":"`CDXGIFactory::SampleAdapters'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":261425,"/size":12,"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIFactory4>::SetPrivateDataHelper'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":301361,"/size":12,"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIFactory4>::SetPrivateDataHelper'::`1'::dtor$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":137402,"/size":64,"@id":"`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":280139,"/size":12,"@id":"`std::_Unguarded_partition<SAdapterDesc * __ptr64>'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":279515,"/size":12,"@id":"`std::_Unguarded_partition<SAdapterDesc * __ptr64>'::`1'::dtor$1"}

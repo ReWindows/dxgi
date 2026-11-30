@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":226160,"/size":176,"@id":"??$StretchScanline@$0BI@$0FH@@@YAXPEAEII0II@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":237756,"/size":232,"@id":"??0CETWEvent_IDXGIOutput_SetGammaControl@@QEAA@PEAXPEBUDXGI_GAMMA_CONTROL@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":281648,"/size":68,"@id":"??1?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@UEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":209436,"/size":16,"@id":"??1?$auto_ptr@V?$CDXGIIUnknownNotifier@VCDXGISwapChain@@VCDXGIFactory@@@@@std@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":128736,"/size":16,"@id":"?Release@?$CComObject@VCDXGIAdapter@@@ATL@@WECA@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":254267,"/size":12,"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":285110,"/size":34,"@id":"`CMTUseCountedObject<CDXGIIndirectSwapChain>::CreateInstance'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":226280,"/size":176,"@id":"??$StretchScanline@$0BI@$0FH@@@YAXPEAEII0II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":237868,"/size":232,"@id":"??0CETWEvent_IDXGIOutput_SetGammaControl@@QEAA@PEAXPEBUDXGI_GAMMA_CONTROL@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":281024,"/size":68,"@id":"??1?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@UEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209564,"/size":16,"@id":"??1?$auto_ptr@V?$CDXGIIUnknownNotifier@VCDXGISwapChain@@VCDXGIFactory@@@@@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128704,"/size":16,"@id":"?Release@?$CComObject@VCDXGIAdapter@@@ATL@@WECA@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":254379,"/size":12,"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":284486,"/size":34,"@id":"`CMTUseCountedObject<CDXGIIndirectSwapChain>::CreateInstance'::`1'::dtor$2"}

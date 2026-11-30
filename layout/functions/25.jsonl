@@ -2,9 +2,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":14256,"/size":48,"@id":"??1?$vector@PEAVCDXGIFactory@@V?$allocator@PEAVCDXGIFactory@@@std@@@std@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":106288,"/size":109,"@id":"??1CAtlWinModule@ATL@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":18800,"/size":104,"@id":"??1CProtectFinalConstruct@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":305672,"/size":280,"@id":"?AcquireNextIndirectBuffer@CDXGISwapChain@@AEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":274100,"/size":180,"@id":"?_Reallocate@?$vector@GV?$allocator@G@std@@@std@@IEAAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":276448,"/size":16,"@id":"DXGID3D10GetLayeredDeviceSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":306552,"/size":280,"@id":"?AcquireNextIndirectBuffer@CDXGISwapChain@@AEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":273476,"/size":180,"@id":"?_Reallocate@?$vector@GV?$allocator@G@std@@@std@@IEAAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":275824,"/size":16,"@id":"DXGID3D10GetLayeredDeviceSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":131432,"/size":16,"@id":"`CClosestMMHelper::CClosestMMHelper'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":291415,"/size":43,"@id":"`CDXGIFactory::DumpProducer'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":266418,"/size":32,"@id":"`std::_Tree<std::_Tmap_traits<_LUID,bool,std::less<_LUID>,std::allocator<std::pair<_LUID const ,bool> >,0> >::_Insert_nohint<std::pair<_LUID const ,bool> & __ptr64,std::_Tree_node<std::pair<_LUID const ,bool>,void * __ptr64> * __ptr64>'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":290791,"/size":43,"@id":"`CDXGIFactory::DumpProducer'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":265794,"/size":32,"@id":"`std::_Tree<std::_Tmap_traits<_LUID,bool,std::less<_LUID>,std::allocator<std::pair<_LUID const ,bool> >,0> >::_Insert_nohint<std::pair<_LUID const ,bool> & __ptr64,std::_Tree_node<std::pair<_LUID const ,bool>,void * __ptr64> * __ptr64>'::`1'::catch$0"}

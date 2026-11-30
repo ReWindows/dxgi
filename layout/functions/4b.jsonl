@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":235612,"/size":64,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0MAAAAAAN@@@V?$Valid@$0MAAAACLG@@@VNoOp@@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@@@@@YAII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":236528,"/size":272,"@id":"??0CETWEvent_IDXGIOutput_GetDisplayModeList@@QEAA@PEAXW4DXGI_FORMAT@@IPEBIPEBUDXGI_MODE_DESC@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":312444,"/size":216,"@id":"?CreatePresentLimitSemaphore@@YAJPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":292024,"/size":88,"@id":"?EnumAdapterFromHandle@CDXGIFactory@@QEAAJIPEAPEAUIDXGIAdapter@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":235724,"/size":64,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0MAAAAAAN@@@V?$Valid@$0MAAAACLG@@@VNoOp@@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@@@@@YAII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":236640,"/size":272,"@id":"??0CETWEvent_IDXGIOutput_GetDisplayModeList@@QEAA@PEAXW4DXGI_FORMAT@@IPEBIPEBUDXGI_MODE_DESC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":313324,"/size":216,"@id":"?CreatePresentLimitSemaphore@@YAJPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":291400,"/size":88,"@id":"?EnumAdapterFromHandle@CDXGIFactory@@QEAAJIPEAPEAUIDXGIAdapter@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":122844,"/size":12,"@id":"__CxxFrameHandler3"}
 {"/cfg_edges":[],"/instructions":[],"/rva":137366,"/size":12,"@id":"`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::dtor$5"}
 {"/cfg_edges":[],"/instructions":[],"/rva":135792,"/size":12,"@id":"`CDXGISwapChain::ValidatePresent'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":269156,"/size":12,"@id":"`CLazyModule::ETWRundown'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":280812,"/size":12,"@id":"`CMTUseCountedObject<CDXGIIndirectSwapChain>::CMTUseCountedObject<CDXGIIndirectSwapChain>'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":280187,"/size":12,"@id":"`std::_Unguarded_partition<SAdapterDesc * __ptr64>'::`1'::dtor$5"}
-{"/cfg_edges":[],"/instructions":[],"/rva":280436,"/size":28,"@id":"`std::_Uninit_fill_n<SAdapterDesc * __ptr64,unsigned __int64,SAdapterDesc,std::allocator<SAdapterDesc>,SAdapterDesc>'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":268532,"/size":12,"@id":"`CLazyModule::ETWRundown'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":280188,"/size":12,"@id":"`CMTUseCountedObject<CDXGIIndirectSwapChain>::CMTUseCountedObject<CDXGIIndirectSwapChain>'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":279563,"/size":12,"@id":"`std::_Unguarded_partition<SAdapterDesc * __ptr64>'::`1'::dtor$5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":279812,"/size":28,"@id":"`std::_Uninit_fill_n<SAdapterDesc * __ptr64,unsigned __int64,SAdapterDesc,std::allocator<SAdapterDesc>,SAdapterDesc>'::`1'::dtor$0"}

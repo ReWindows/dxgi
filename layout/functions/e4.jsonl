@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":21008,"/size":16,"@id":"??$CopyDMF@$00@@YAXAEAVCDXGIModeDesc@@AEBV0@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":304716,"/size":132,"@id":"??0CMapHelper@@QEAA@PEAUIDXGIDeviceInternal3@@PEAUIDXGIResource@@II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":305596,"/size":132,"@id":"??0CMapHelper@@QEAA@PEAUIDXGIDeviceInternal3@@PEAUIDXGIResource@@II@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":129808,"/size":16,"@id":"?Release@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@WBA@EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":66096,"/size":365,"@id":"?SampleAdapters@CDXGIFactory@@IEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":132272,"/size":32,"@id":"`CDXGIOutput::GetModeList'::`1'::catch$1"}

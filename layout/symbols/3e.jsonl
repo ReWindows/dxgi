@@ -1,10 +1,10 @@
 {"/rva":55504,"/size":60,"/vaddr":6442506448,"@id":"??0SOutputDesc@@QEAA@IPEBG_N1@Z"}
-{"/rva":266696,"/size":104,"/vaddr":6442717640,"@id":"??0_com_error@@QEAA@AEBV0@@Z"}
-{"/rva":208136,"/size":40,"/vaddr":6442659080,"@id":"??1?$CDXGIResourceImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter3@@@@QEAA@XZ"}
-{"/rva":438736,"/size":0,"/vaddr":6442889680,"@id":"??_C@_0BB@FGGDOPNA@ASTC_10X10_FLOAT?$AA@"}
+{"/rva":266072,"/size":104,"/vaddr":6442717016,"@id":"??0_com_error@@QEAA@AEBV0@@Z"}
+{"/rva":208264,"/size":40,"/vaddr":6442659208,"@id":"??1?$CDXGIResourceImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter3@@@@QEAA@XZ"}
+{"/rva":438768,"/size":0,"/vaddr":6442889712,"@id":"??_C@_0BB@FGGDOPNA@ASTC_10X10_FLOAT?$AA@"}
 {"/rva":398536,"/size":0,"/vaddr":6442849480,"@id":"??_C@_0P@DIIFGFCG@stream?5timeout?$AA@"}
-{"/rva":128208,"/size":16,"/vaddr":6442579152,"@id":"?GetDevice@CDXGISwapChain@@WDI@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":331064,"/size":1204,"/vaddr":6442782008,"@id":"?ScenarioResizeTarget@CDXGISwapChain@@IEAAJPEBUDXGI_MODE_DESC1@@@Z"}
+{"/rva":128176,"/size":16,"/vaddr":6442579120,"@id":"?GetDevice@CDXGISwapChain@@WDI@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":331880,"/size":1204,"/vaddr":6442782824,"@id":"?ScenarioResizeTarget@CDXGISwapChain@@IEAAJPEBUDXGI_MODE_DESC1@@@Z"}
 {"/rva":14796,"/size":0,"/vaddr":6442465740,"@id":"?_Insert_n@?$vector@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@std@@U?$_Wrap_alloc@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@std@@@std@@@2@@std@@IEAA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@std@@@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@std@@@std@@@std@@@2@_KAEBV?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@2@@Z"}
 {"/procedure_size":898,"/rva":29728,"/size":898,"/vaddr":6442480672,"@id":"CDXGIOutput::TakeOwnershipImpl"}
 {"/rva":540944,"/size":0,"/vaddr":6442991888,"@id":"__imp_CreateDCW"}
@@ -14,5 +14,5 @@
 {"/rva":126816,"/size":20,"/vaddr":6442577760,"@id":"__imp_load_QueryCompositionSurfaceStatistics"}
 {"/rva":123374,"/size":12,"/vaddr":6442574318,"@id":"_unlock"}
 {"/procedure_size":12,"/rva":134362,"/size":12,"/vaddr":6442585306,"@id":"`CDXGIFactory::SampleAdaptersWorker'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":280127,"/size":12,"/vaddr":6442731071,"@id":"`std::_Unguarded_partition<SAdapterDesc * __ptr64>'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":279503,"/size":12,"/vaddr":6442730447,"@id":"`std::_Unguarded_partition<SAdapterDesc * __ptr64>'::`1'::dtor$0"}
 {"/procedure_size":247,"/rva":55564,"/size":247,"/vaddr":6442506508,"@id":"std::_Insertion_sort1<SAdapterDesc * __ptr64,SAdapterDesc>"}

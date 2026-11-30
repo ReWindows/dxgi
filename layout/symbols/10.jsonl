@@ -1,21 +1,21 @@
-{"/rva":231476,"/size":0,"/vaddr":6442682420,"@id":"??$StretchScanline@$0FH@$0BM@@@YAXPEAEII0II@Z"}
-{"/rva":234816,"/size":71,"/vaddr":6442685760,"@id":"??$_Uninit_def_fill_n@PEAUDISPLAYCONFIG_MODE_INFO@@_KV?$allocator@UDISPLAYCONFIG_MODE_INFO@@@std@@U1@@std@@YAXPEAUDISPLAYCONFIG_MODE_INFO@@_KAEAU?$_Wrap_alloc@V?$allocator@UDISPLAYCONFIG_MODE_INFO@@@std@@@0@0U_Nonscalar_ptr_iterator_tag@0@@Z"}
-{"/rva":435888,"/size":0,"/vaddr":6442886832,"@id":"??_C@_0BC@HALOGJDF@R32G8X24_TYPELESS?$AA@"}
-{"/rva":437824,"/size":0,"/vaddr":6442888768,"@id":"??_C@_0BE@LPHNIDFH@ASTC_4X4_UNORM_SRGB?$AA@"}
+{"/rva":231868,"/size":0,"/vaddr":6442682812,"@id":"??$StretchScanline@$0FH@$0BM@@@YAXPEAEII0II@Z"}
+{"/rva":234928,"/size":71,"/vaddr":6442685872,"@id":"??$_Uninit_def_fill_n@PEAUDISPLAYCONFIG_MODE_INFO@@_KV?$allocator@UDISPLAYCONFIG_MODE_INFO@@@std@@U1@@std@@YAXPEAUDISPLAYCONFIG_MODE_INFO@@_KAEAU?$_Wrap_alloc@V?$allocator@UDISPLAYCONFIG_MODE_INFO@@@std@@@0@0U_Nonscalar_ptr_iterator_tag@0@@Z"}
+{"/rva":435920,"/size":0,"/vaddr":6442886864,"@id":"??_C@_0BC@HALOGJDF@R32G8X24_TYPELESS?$AA@"}
+{"/rva":437856,"/size":0,"/vaddr":6442888800,"@id":"??_C@_0BE@LPHNIDFH@ASTC_4X4_UNORM_SRGB?$AA@"}
 {"/rva":395248,"/size":0,"/vaddr":6442846192,"@id":"??_C@_0BK@NDOCBPGE@no?5such?5file?5or?5directory?$AA@"}
 {"/rva":100140,"/size":252,"/vaddr":6442551084,"@id":"?GetModuleInfo@@YA_NPEADPEA_K1@Z"}
 {"/rva":107844,"/size":0,"/vaddr":6442558788,"@id":"?QueryMaximizedWindowedModeFromGameConfigStore@@YA_NPEAUIGameConfigStore@ExecutionModel@@@Z"}
-{"/rva":206960,"/size":56,"/vaddr":6442657904,"@id":"?UCEstablishCyclicReferences@CDXGISwapPool@@UEAAXXZ"}
+{"/rva":207088,"/size":56,"/vaddr":6442658032,"@id":"?UCEstablishCyclicReferences@CDXGISwapPool@@UEAAXXZ"}
 {"/rva":23944,"/size":104,"/vaddr":6442474888,"@id":"?_Buynode0@?$_List_alloc@$0A@U?$_List_base_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@V?$allocator@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@2@@std@@@std@@QEAAPEAU?$_List_node@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@PEAX@2@PEAU32@0@Z"}
 {"/rva":23408,"/size":0,"/vaddr":6442474352,"@id":"?_Hashval@?$_Hash@V?$_Umap_traits@USGuid@@VCPrivateData@@V?$_Uhash_compare@USGuid@@V?$hash@USGuid@@@std@@U?$equal_to@USGuid@@@3@@std@@V?$allocator@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@4@$0A@@std@@@std@@IEBA_KAEBUSGuid@@@Z"}
 {"/procedure_size":365,"/rva":66096,"/size":365,"/vaddr":6442517040,"@id":"CDXGIFactory::SampleAdapters"}
-{"/rva":267632,"/size":128,"/vaddr":6442718576,"@id":"DXGIDumpJournal"}
-{"/rva":425976,"/size":0,"/vaddr":6442876920,"@id":"IDXGIOutput_GetGammaControlCapabilities_Stop"}
-{"/rva":424552,"/size":0,"/vaddr":6442875496,"@id":"IID_IDXGIDevice"}
+{"/rva":267008,"/size":128,"/vaddr":6442717952,"@id":"DXGIDumpJournal"}
+{"/rva":426008,"/size":0,"/vaddr":6442876952,"@id":"IDXGIOutput_GetGammaControlCapabilities_Stop"}
+{"/rva":424584,"/size":0,"/vaddr":6442875528,"@id":"IID_IDXGIDevice"}
 {"/rva":120380,"/size":612,"/vaddr":6442571324,"@id":"_CRT_INIT"}
-{"/rva":441304,"/size":0,"/vaddr":6442892248,"@id":"__pfnDliFailureHook2"}
+{"/rva":441320,"/size":0,"/vaddr":6442892264,"@id":"__pfnDliFailureHook2"}
 {"/procedure_size":19,"/rva":135042,"/size":19,"/vaddr":6442585986,"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$7"}
-{"/procedure_size":131,"/rva":286193,"/size":131,"/vaddr":6442737137,"@id":"`CDXGIFactory::CreateSoftwareAdapter'::`1'::catch$0"}
+{"/procedure_size":131,"/rva":285569,"/size":131,"/vaddr":6442736513,"@id":"`CDXGIFactory::CreateSoftwareAdapter'::`1'::catch$0"}
 {"/procedure_size":16,"/rva":137135,"/size":16,"/vaddr":6442588079,"@id":"`CDXGISwapChain::CPrepWin32Sentinel::CPrepWin32Sentinel'::`1'::dtor$0"}
 {"/procedure_size":12,"/rva":135810,"/size":12,"/vaddr":6442586754,"@id":"`CDXGISwapChain::MakeWindowAssociation'::`1'::dtor$0"}
-{"/procedure_size":51,"/rva":280464,"/size":51,"/vaddr":6442731408,"@id":"`std::_Uninit_fill_n<SAdapterDesc * __ptr64,unsigned __int64,SAdapterDesc,std::allocator<SAdapterDesc>,SAdapterDesc>'::`1'::catch$0"}
+{"/procedure_size":51,"/rva":279840,"/size":51,"/vaddr":6442730784,"@id":"`std::_Uninit_fill_n<SAdapterDesc * __ptr64,unsigned __int64,SAdapterDesc,std::allocator<SAdapterDesc>,SAdapterDesc>'::`1'::catch$0"}

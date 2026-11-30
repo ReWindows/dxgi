@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":129776,"/size":16,"@id":"?QueryInterface@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":128928,"/size":16,"@id":"?Release@?$CMTUseCountedObject@VCDXGISwapChain@@@@WCI@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":335556,"/size":760,"@id":"?SetupIndirectSwapChain@CDXGISwapChain@@AEAAJHPEAVCDXGIOutput@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":299753,"/size":12,"@id":"`CDXGIFactory::OnPrintScreen'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":312425,"/size":12,"@id":"`CDXGISwapChain::CreateHybridFSSurfaces'::`1'::dtor$6"}
-{"/cfg_edges":[],"/instructions":[],"/rva":313668,"/size":12,"@id":"`CDXGISwapChain::CreateProxyFlipHelper'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":314954,"/size":12,"@id":"`CDXGISwapChain::EnsureChildDeviceInternal'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129760,"/size":16,"@id":"?QueryInterface@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128896,"/size":16,"@id":"?Release@?$CMTUseCountedObject@VCDXGISwapChain@@@@WCI@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":336372,"/size":760,"@id":"?SetupIndirectSwapChain@CDXGISwapChain@@AEAAJHPEAVCDXGIOutput@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":299129,"/size":12,"@id":"`CDXGIFactory::OnPrintScreen'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":313305,"/size":12,"@id":"`CDXGISwapChain::CreateHybridFSSurfaces'::`1'::dtor$6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":314548,"/size":12,"@id":"`CDXGISwapChain::CreateProxyFlipHelper'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":315834,"/size":12,"@id":"`CDXGISwapChain::EnsureChildDeviceInternal'::`1'::dtor$0"}

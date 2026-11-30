@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":209452,"/size":108,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0MAAAAAAN@@@V?$Valid@$0MAAAACLG@@@V?$Valid@$0MAAAAABH@@@V?$Valid@$0MAAAAAKL@@@V?$Valid@$0MAAAAACC@@@V?$Valid@$0MAAAAALL@@@V?$Valid@$0IAAAAACF@@@V?$Valid@$0MAAAAHBI@@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@@@@@YAII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209580,"/size":108,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0MAAAAAAN@@@V?$Valid@$0MAAAACLG@@@V?$Valid@$0MAAAAABH@@@V?$Valid@$0MAAAAAKL@@@V?$Valid@$0MAAAAACC@@@V?$Valid@$0MAAAAALL@@@V?$Valid@$0IAAAAACF@@@V?$Valid@$0MAAAAHBI@@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@@@@@YAII@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":118632,"/size":24,"@id":"??1length_error@std@@UEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":317472,"/size":128,"@id":"?GetBackgroundColor@CDXGISwapChain@@UEAAJPEAU_D3DCOLORVALUE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":218960,"/size":108,"@id":"?GetUMDDeviceSize@CDXGIBaseAdapter@@UEAA_KIII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":318352,"/size":128,"@id":"?GetBackgroundColor@CDXGISwapChain@@UEAAJPEAU_D3DCOLORVALUE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":219088,"/size":108,"@id":"?GetUMDDeviceSize@CDXGIBaseAdapter@@UEAA_KIII@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":13600,"/size":80,"@id":"?UCReleaseUse@CPublicUseCountWatcher@@UEAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":124768,"/size":32,"@id":"__imp_load_SetWindowPos"}
 {"/cfg_edges":[],"/instructions":[],"/rva":135218,"/size":12,"@id":"`CDXGISwapChain::CreateSurfaceInternalExtended'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":348176,"/size":12,"@id":"`CDXGISwapPool::CDXGISwapPool'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":348992,"/size":12,"@id":"`CDXGISwapPool::CDXGISwapPool'::`1'::dtor$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":138618,"/size":44,"@id":"``eh vector constructor iterator''::`1'::fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":132689,"/size":32,"@id":"`std::_List_alloc<0,std::_List_base_types<NotificationRegistry::NotificationRecord,std::allocator<NotificationRegistry::NotificationRecord> > >::_Buynode0'::`1'::catch$0"}

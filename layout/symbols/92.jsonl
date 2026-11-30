@@ -1,14 +1,14 @@
-{"/rva":225808,"/size":176,"/vaddr":6442676752,"@id":"??$StretchScanline@$0BI@$0FG@@@YAXPEAEII0II@Z"}
-{"/rva":436744,"/size":0,"/vaddr":6442887688,"@id":"??_C@_0BD@JFOHDLOO@R9G9B9E5_SHAREDEXP?$AA@"}
+{"/rva":225928,"/size":176,"/vaddr":6442676872,"@id":"??$StretchScanline@$0BI@$0FG@@@YAXPEAEII0II@Z"}
+{"/rva":436776,"/size":0,"/vaddr":6442887720,"@id":"??_C@_0BD@JFOHDLOO@R9G9B9E5_SHAREDEXP?$AA@"}
 {"/rva":16728,"/size":0,"/vaddr":6442467672,"@id":"?DestroyOwnedBuffer@CDXGISwapChain@@KAXPEAUIUnknown@@@Z"}
 {"/rva":112960,"/size":0,"/vaddr":6442563904,"@id":"?GetResourceParent@CDXGISwapChain@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":323080,"/size":56,"/vaddr":6442774024,"@id":"?IsRedirected@CDXGISwapChain@@IEBA_NXZ"}
-{"/rva":354784,"/size":32,"/vaddr":6442805728,"@id":"?Release@CSwapBuffer@@UEAAKXZ"}
+{"/rva":323960,"/size":56,"/vaddr":6442774904,"@id":"?IsRedirected@CDXGISwapChain@@IEBA_NXZ"}
+{"/rva":355696,"/size":32,"/vaddr":6442806640,"@id":"?Release@CSwapBuffer@@UEAAKXZ"}
 {"/rva":43100,"/size":0,"/vaddr":6442494044,"@id":"?erase@?$list@PEAVCDXGISwapChain@@V?$allocator@PEAVCDXGISwapChain@@@std@@@std@@QEAA?AV?$_List_iterator@V?$_List_val@U?$_List_simple_types@PEAVCDXGISwapChain@@@std@@@std@@@2@V?$_List_const_iterator@V?$_List_val@U?$_List_simple_types@PEAVCDXGISwapChain@@@std@@@std@@@2@@Z"}
-{"/rva":425304,"/size":0,"/vaddr":6442876248,"@id":"EventPresentMultiplaneOverlayStop"}
-{"/rva":400416,"/size":0,"/vaddr":6442851360,"@id":"EventSetHardwareProtectionFailure"}
+{"/rva":425336,"/size":0,"/vaddr":6442876280,"@id":"EventPresentMultiplaneOverlayStop"}
+{"/rva":400432,"/size":0,"/vaddr":6442851376,"@id":"EventSetHardwareProtectionFailure"}
 {"/rva":122832,"/size":12,"/vaddr":6442573776,"@id":"_CxxThrowException"}
 {"/rva":390280,"/size":0,"/vaddr":6442841224,"@id":"_GUID_9b7e4a00_342c_4106_a19f_4f2704f689f0"}
 {"/rva":124432,"/size":32,"/vaddr":6442575376,"@id":"__imp_load_GetLayeredWindowAttributes"}
-{"/procedure_size":16,"/rva":261409,"/size":16,"/vaddr":6442712353,"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIFactory4>::SetPrivateDataHelper'::`1'::dtor$7"}
+{"/procedure_size":16,"/rva":301345,"/size":16,"/vaddr":6442752289,"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIFactory4>::SetPrivateDataHelper'::`1'::dtor$7"}
 {"/procedure_size":69,"/rva":16972,"/size":69,"/vaddr":6442467916,"@id":"std::basic_string<char,std::char_traits<char>,std::allocator<char> >::_Tidy"}

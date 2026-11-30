@@ -1,14 +1,14 @@
-{"/rva":427456,"/size":0,"/vaddr":6442878400,"@id":"??_7?$CMTUseCountedObject@VCDXGISwapPool@@@@6BIUseCounted2@@@"}
+{"/rva":427488,"/size":0,"/vaddr":6442878432,"@id":"??_7?$CMTUseCountedObject@VCDXGISwapPool@@@@6BIUseCounted2@@@"}
 {"/rva":387536,"/size":0,"/vaddr":6442838480,"@id":"??_C@_0BP@IBBILBEC@D3DKMTOpenResourceFromNtHandle?$AA@"}
 {"/rva":391696,"/size":0,"/vaddr":6442842640,"@id":"??_C@_0CB@GKCGDMFP@D3DKMTWaitForVerticalBlankEvent2@"}
 {"/rva":508176,"/size":0,"/vaddr":6442959120,"@id":"??_R0?AVout_of_range@std@@@8"}
-{"/rva":274320,"/size":0,"/vaddr":6442725264,"@id":"?_Reallocate@?$vector@PEAVCDXGIFactory@@V?$allocator@PEAVCDXGIFactory@@@std@@@std@@IEAAX_K@Z"}
+{"/rva":273696,"/size":0,"/vaddr":6442724640,"@id":"?_Reallocate@?$vector@PEAVCDXGIFactory@@V?$allocator@PEAVCDXGIFactory@@@std@@@std@@IEAAX_K@Z"}
 {"/procedure_size":203,"/rva":70560,"/size":203,"/vaddr":6442521504,"@id":"ATL::CComObject<CDXGIAdapter>::CComObject<CDXGIAdapter>"}
-{"/rva":401680,"/size":0,"/vaddr":6442852624,"@id":"WNF_DX_STEREO_CONFIG"}
-{"/rva":495816,"/size":0,"/vaddr":6442946760,"@id":"_TI3?AVlength_error@std@@"}
+{"/rva":401696,"/size":0,"/vaddr":6442852640,"@id":"WNF_DX_STEREO_CONFIG"}
+{"/rva":495832,"/size":0,"/vaddr":6442946776,"@id":"_TI3?AVlength_error@std@@"}
 {"/rva":123904,"/size":32,"/vaddr":6442574848,"@id":"__imp_load_TranslateMessage"}
 {"/rva":382480,"/size":0,"/vaddr":6442833424,"@id":"__imp_malloc"}
-{"/rva":441372,"/size":0,"/vaddr":6442892316,"@id":"__real@437f0000"}
-{"/procedure_size":12,"/rva":261397,"/size":12,"/vaddr":6442712341,"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIFactory4>::SetPrivateDataHelper'::`1'::dtor$6"}
+{"/rva":441388,"/size":0,"/vaddr":6442892332,"@id":"__real@437f0000"}
+{"/procedure_size":12,"/rva":301333,"/size":12,"/vaddr":6442752277,"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIFactory4>::SetPrivateDataHelper'::`1'::dtor$6"}
 {"/procedure_size":32,"/rva":132240,"/size":32,"/vaddr":6442583184,"@id":"`CDXGIOutput::GetModeList'::`1'::catch$0"}
 {"/procedure_size":23,"/rva":130332,"/size":23,"/vaddr":6442581276,"@id":"`std::vector<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<SGuid const ,CPrivateData> > > >,std::_Wrap_alloc<std::allocator<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<SGuid const ,CPrivateData> > > > > > >::_Insert_n'::`1'::catch$1"}

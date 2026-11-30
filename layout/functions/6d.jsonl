@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":223376,"/size":176,"@id":"??$Sample@$09@@YAXPEAEPEAM@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":281192,"/size":260,"@id":"??0CETWEvent_IDXGIFactory_CreateSwapChain@@QEAA@PEAXPEBUIUnknown@@PEBUDXGI_SWAP_CHAIN_DESC@@PEBQEAUIDXGISwapChain@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":358520,"/size":423,"@id":"??1CD3D12Device@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":223504,"/size":176,"@id":"??$Sample@$09@@YAXPEAEPEAM@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":280568,"/size":260,"@id":"??0CETWEvent_IDXGIFactory_CreateSwapChain@@QEAA@PEAXPEBUIUnknown@@PEBUDXGI_SWAP_CHAIN_DESC@@PEBQEAUIDXGISwapChain@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":358664,"/size":423,"@id":"??1CD3D12Device@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":44032,"/size":68,"@id":"??1CPrivateData@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":129344,"/size":16,"@id":"?GetParent@CDXGISwapPool@@WCI@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129376,"/size":16,"@id":"?GetParent@CDXGISwapPool@@WCI@EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":13552,"/size":48,"@id":"?IsValidSwapChainColorSpace@CDXGISwapChain@@SA_NW4DXGI_COLOR_SPACE_TYPE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":106068,"/size":111,"@id":"?ReadVersionInfoBlock@@YAXQEAGPEAPEAE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":285307,"/size":34,"@id":"`TComObject<CD3D12Device>::CreateInstance'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":284683,"/size":34,"@id":"`TComObject<CD3D12Device>::CreateInstance'::`1'::dtor$2"}

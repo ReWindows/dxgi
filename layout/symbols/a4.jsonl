@@ -1,14 +1,14 @@
-{"/rva":231748,"/size":0,"/vaddr":6442682692,"@id":"??$StretchScanline@$0FH@$0FF@@@YAXPEAEII0II@Z"}
+{"/rva":227904,"/size":0,"/vaddr":6442678848,"@id":"??$StretchScanline@$0FH@$0FF@@@YAXPEAEII0II@Z"}
 {"/rva":17512,"/size":0,"/vaddr":6442468456,"@id":"??1?$auto_ptr@X@std@@QEAA@XZ"}
-{"/rva":240104,"/size":104,"/vaddr":6442691048,"@id":"??R?$unary_negate@V?$binder2nd@V?$pointer_to_binary_function@VCDXGIModeDesc@@V1@_NP6A_NAEBV1@0@Z@std@@@std@@@std@@QEBA_NAEBVCDXGIModeDesc@@@Z"}
+{"/rva":240216,"/size":104,"/vaddr":6442691160,"@id":"??R?$unary_negate@V?$binder2nd@V?$pointer_to_binary_function@VCDXGIModeDesc@@V1@_NP6A_NAEBV1@0@Z@std@@@std@@@std@@QEBA_NAEBVCDXGIModeDesc@@@Z"}
 {"/rva":386128,"/size":0,"/vaddr":6442837072,"@id":"??_C@_1EM@HAHCIFAE@?$AAD?$AAX?$AAG?$AA?3?$AAP?$AAC?$AAI?$AA_?$AAV?$AAE?$AAN?$AA_?$AA?$CF?$AA0?$AA4?$AAX?$AA?$CG?$AAD?$AAE?$AAV?$AA_?$AA?$CF?$AA0?$AA4?$AAX?$AA?$CG?$AAS?$AAU?$AAB?$AAS?$AAY?$AAS@"}
 {"/rva":70848,"/size":24,"/vaddr":6442521792,"@id":"?QueryInterface@?$CComObject@VCDXGIAdapter@@@ATL@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":426264,"/size":0,"/vaddr":6442877208,"@id":"IDXGISwapChain_GetFrameLatencyWaitableObject_Start"}
+{"/rva":426296,"/size":0,"/vaddr":6442877240,"@id":"IDXGISwapChain_GetFrameLatencyWaitableObject_Start"}
 {"/rva":509896,"/size":0,"/vaddr":6442960840,"@id":"__hmod__ext_ms_win_rtcore_ntuser_dpi_l1_1_0_dll"}
 {"/rva":381896,"/size":0,"/vaddr":6442832840,"@id":"__imp_AcquireSRWLockShared"}
 {"/rva":382656,"/size":0,"/vaddr":6442833600,"@id":"__imp_RtlIsCriticalSectionLockedByThread"}
-{"/procedure_size":12,"/rva":312365,"/size":12,"/vaddr":6442763309,"@id":"`CDXGISwapChain::CreateHybridFSSurfaces'::`1'::dtor$1"}
-{"/procedure_size":12,"/rva":271577,"/size":12,"/vaddr":6442722521,"@id":"`CModule::SDKLoadLibraryW'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":294004,"/size":12,"/vaddr":6442744948,"@id":"`FullscreenWatchdogThreadWorker'::`1'::dtor$3"}
-{"/procedure_size":12,"/rva":258363,"/size":12,"/vaddr":6442709307,"@id":"`IsCompatibleWithDevice'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":313245,"/size":12,"/vaddr":6442764189,"@id":"`CDXGISwapChain::CreateHybridFSSurfaces'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":270953,"/size":12,"/vaddr":6442721897,"@id":"`CModule::SDKLoadLibraryW'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":293380,"/size":12,"/vaddr":6442744324,"@id":"`FullscreenWatchdogThreadWorker'::`1'::dtor$3"}
+{"/procedure_size":12,"/rva":258475,"/size":12,"/vaddr":6442709419,"@id":"`IsCompatibleWithDevice'::`1'::dtor$1"}
 {"/procedure_size":12,"/rva":4128,"/size":12,"/vaddr":6442455072,"@id":"`dynamic initializer for 'std::_Error_objects<int>::_System_object''"}

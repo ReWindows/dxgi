@@ -1,12 +1,12 @@
 {"/rva":98704,"/size":0,"/vaddr":6442549648,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAHAAAO@@@V?$Valid@$0IIHKAAAF@@@V?$Valid@$0IHKAAAG@@@V?$Valid@$0IHKAAAH@@@V?$Valid@$0IIHKAAAK@@@V?$Valid@$0IHKAAAB@@@V?$Valid@$0IHKAAAK@@@V?$Valid@$0IHKAACP@@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@@@@@YAII@Z"}
 {"/rva":393544,"/size":0,"/vaddr":6442844488,"@id":"??_7logic_error@std@@6B@"}
-{"/rva":437088,"/size":0,"/vaddr":6442888032,"@id":"??_C@_0P@EDNENDDP@B8G8R8X8_UNORM?$AA@"}
+{"/rva":437120,"/size":0,"/vaddr":6442888064,"@id":"??_C@_0P@EDNENDDP@B8G8R8X8_UNORM?$AA@"}
 {"/rva":5400,"/size":0,"/vaddr":6442456344,"@id":"?Init@HardwareContentProtectionTeardownModuleData@@QEAAJXZ"}
 {"/rva":103940,"/size":652,"/vaddr":6442554884,"@id":"?LogCreateSwapChainEvent_Worker@CDXGITelemetryHelper@@AEAAXPEAUDXGI_SWAP_CHAIN_DESC_INTERNAL@@_NJW4DXGI_TLM_CREATE_SWAP_CHAIN_API@@@Z"}
 {"/rva":55376,"/size":24,"/vaddr":6442506320,"@id":"?ReleaseLock@CLockedFactoryChild@@UEAAXXZ"}
 {"/procedure_size":112,"/rva":89836,"/size":112,"/vaddr":6442540780,"@id":"CDXGISwapChain::IsMaximizedWindowedFullscreenEnabled"}
 {"/procedure_size":136,"/rva":109924,"/size":136,"/vaddr":6442560868,"@id":"OcclusionModuleData::Init"}
-{"/rva":424792,"/size":0,"/vaddr":6442875736,"@id":"WKPDID_D3DDebugObjectNameW"}
+{"/rva":424824,"/size":0,"/vaddr":6442875768,"@id":"WKPDID_D3DDebugObjectNameW"}
 {"/rva":541144,"/size":0,"/vaddr":6442992088,"@id":"__imp_CallNextHookEx"}
 {"/rva":540760,"/size":0,"/vaddr":6442991704,"@id":"__imp_CreateCompatibleBitmap"}
 {"/rva":382176,"/size":0,"/vaddr":6442833120,"@id":"__imp_InitializeAcl"}
