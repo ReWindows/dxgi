@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":382740,"/size":84,"@id":"??1CDXGISurfaceDIBSection@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":383716,"/size":84,"@id":"??1CDXGISurfaceDIBSection@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":131008,"/size":44,"@id":"??_E?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@UEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":47820,"/size":252,"@id":"?InsertNotificationRecord@NotificationRegistry@@AEAAJPEAUNotificationRecord@1@_NAEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":433472,"/size":28,"@id":"?QueryInterface@CPublicUseCountWatcher@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":558100,"/size":292,"@id":"AslpFileGetPeExportNameExeWrapper"}
-{"/cfg_edges":[],"/instructions":[],"/rva":581000,"/size":176,"@id":"SdbQueryDataEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":434448,"/size":28,"@id":"?QueryInterface@CPublicUseCountWatcher@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":558788,"/size":292,"@id":"AslpFileGetPeExportNameExeWrapper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":581688,"/size":176,"@id":"SdbQueryDataEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":155104,"/size":18,"@id":"__imp_load_SetWindowDisplayAffinity"}
-{"/cfg_edges":[],"/instructions":[],"/rva":179376,"/size":12,"@id":"`ATL::CComObject<CDXGIAdapter>::CreateInstance'::`1'::dtor$4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":174335,"/size":12,"@id":"`CDXGIFactory::CreateSwapChainImpl'::`1'::dtor$3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":181316,"/size":12,"@id":"`CDXGIOutput::TakeOwnershipImpl'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":176426,"/size":39,"@id":"`CDXGISwapChain::CreateFullscreenObjects'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":175359,"/size":32,"@id":"`std::_List_alloc<0,std::_List_base_types<std::pair<HWND__ * const,CLazyModule::DCompositionInfo>,std::allocator<std::pair<HWND__ * const,CLazyModule::DCompositionInfo> > > >::_Buynode0'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":180352,"/size":12,"@id":"`ATL::CComObject<CDXGIAdapter>::CreateInstance'::`1'::dtor$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":175311,"/size":12,"@id":"`CDXGIFactory::CreateSwapChainImpl'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":182292,"/size":12,"@id":"`CDXGIOutput::TakeOwnershipImpl'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":177402,"/size":39,"@id":"`CDXGISwapChain::CreateFullscreenObjects'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":176335,"/size":32,"@id":"`std::_List_alloc<0,std::_List_base_types<std::pair<HWND__ * const,CLazyModule::DCompositionInfo>,std::allocator<std::pair<HWND__ * const,CLazyModule::DCompositionInfo> > > >::_Buynode0'::`1'::catch$0"}

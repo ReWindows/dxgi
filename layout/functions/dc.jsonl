@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":379260,"/size":978,"@id":"??$_Unguarded_partition@PEAUSAdapterDesc@@@std@@YA?AU?$pair@PEAUSAdapterDesc@@PEAU1@@0@PEAUSAdapterDesc@@0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":445712,"/size":32,"@id":"?UCEstablishCyclicReferences@CPublicUseCountWatcher@@UEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":372880,"/size":80,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_eFSE_Enablement_Policy@@@details@wil@@QEAA_NW4ReportingKind@3@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":618168,"/size":1260,"@id":"AslPathIsTemporaryInternetFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":548652,"/size":101,"@id":"RtlUnicodeStringValidateDestWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":483614,"/size":16,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":178704,"/size":19,"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$6"}
-{"/cfg_edges":[],"/instructions":[],"/rva":177039,"/size":32,"@id":"`std::_Tree_alloc<0,std::_Tree_base_types<std::pair<_LUID const ,bool>,std::allocator<std::pair<_LUID const ,bool> > > >::_Buyheadnode'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":404374,"/size":148,"@id":"`std::vector<SAdapterDesc,std::allocator<SAdapterDesc> >::_Insert_n'::`1'::catch$6"}
-{"/cfg_edges":[],"/instructions":[],"/rva":179480,"/size":32,"@id":"`std::vector<_D3DKMT_ADAPTERINFO,std::allocator<_D3DKMT_ADAPTERINFO> >::resize'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":380236,"/size":978,"@id":"??$_Unguarded_partition@PEAUSAdapterDesc@@@std@@YA?AU?$pair@PEAUSAdapterDesc@@PEAU1@@0@PEAUSAdapterDesc@@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":446688,"/size":32,"@id":"?UCEstablishCyclicReferences@CPublicUseCountWatcher@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":373856,"/size":80,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_eFSE_Enablement_Policy@@@details@wil@@QEAA_NW4ReportingKind@3@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":618856,"/size":1260,"@id":"AslPathIsTemporaryInternetFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":549340,"/size":101,"@id":"RtlUnicodeStringValidateDestWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":484590,"/size":16,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":179680,"/size":19,"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":178015,"/size":32,"@id":"`std::_Tree_alloc<0,std::_Tree_base_types<std::pair<_LUID const ,bool>,std::allocator<std::pair<_LUID const ,bool> > > >::_Buyheadnode'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":405350,"/size":148,"@id":"`std::vector<SAdapterDesc,std::allocator<SAdapterDesc> >::_Insert_n'::`1'::catch$6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":180456,"/size":32,"@id":"`std::vector<_D3DKMT_ADAPTERINFO,std::allocator<_D3DKMT_ADAPTERINFO> >::resize'::`1'::catch$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4208,"/size":30,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeResultExceptions''"}

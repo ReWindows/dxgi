@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":290352,"/size":40,"@id":"??1?$lock_guard@Vmutex@std@@@std@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":412388,"/size":72,"@id":"?Combine@AutoHRGN@@QEAAHPEAUHRGN__@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":283428,"/size":60,"@id":"?Return_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":353888,"/size":56,"@id":"?Unmap@CSourceBitsExistingDXGISurface@@UEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":458368,"/size":80,"@id":"?UnregisterStereoStatusWinRTDisplayPropertiesCB@CDXGIFactory@@UEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":499392,"/size":246,"@id":"?WaitForFence@CD3D12Device@@UEAAJPEAUIDXGIFenceInternal@@_KI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":578320,"/size":116,"@id":"SdbGetBinaryTagData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":291328,"/size":40,"@id":"??1?$lock_guard@Vmutex@std@@@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":413364,"/size":72,"@id":"?Combine@AutoHRGN@@QEAAHPEAUHRGN__@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":284404,"/size":60,"@id":"?Return_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":354864,"/size":56,"@id":"?Unmap@CSourceBitsExistingDXGISurface@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":459344,"/size":80,"@id":"?UnregisterStereoStatusWinRTDisplayPropertiesCB@CDXGIFactory@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":500368,"/size":246,"@id":"?WaitForFence@CD3D12Device@@UEAAJPEAUIDXGIFenceInternal@@_KI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":579008,"/size":116,"@id":"SdbGetBinaryTagData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":155984,"/size":139,"@id":"__imp_load_GetWindowCompositionAttribute"}
-{"/cfg_edges":[],"/instructions":[],"/rva":402526,"/size":16,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGIIndirectSwapChain>::SetPrivateDataHelper'::`1'::dtor$7"}
+{"/cfg_edges":[],"/instructions":[],"/rva":403502,"/size":16,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGIIndirectSwapChain>::SetPrivateDataHelper'::`1'::dtor$7"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4576,"/size":25,"@id":"`dynamic initializer for 'g_DXGKernel''"}
-{"/cfg_edges":[],"/instructions":[],"/rva":177171,"/size":39,"@id":"`std::_Uninit_def_fill_n<DISPLAYCONFIG_PATH_INFO *,unsigned __int64,std::allocator<DISPLAYCONFIG_PATH_INFO>,DISPLAYCONFIG_PATH_INFO>'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":159950,"/size":12,"@id":"memcmp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":178147,"/size":39,"@id":"`std::_Uninit_def_fill_n<DISPLAYCONFIG_PATH_INFO *,unsigned __int64,std::allocator<DISPLAYCONFIG_PATH_INFO>,DISPLAYCONFIG_PATH_INFO>'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":160862,"/size":12,"@id":"memcmp"}

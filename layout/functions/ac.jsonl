@@ -1,13 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":500320,"/size":48,"@id":"?CreateSharedHandleInternal@CD3D12Resource@@UEAAJPEBU_SECURITY_ATTRIBUTES@@KPEBGPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":162912,"/size":16,"@id":"?GetLastPresentCount@CDXGISwapChain@@WFI@EAAJPEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":501296,"/size":48,"@id":"?CreateSharedHandleInternal@CD3D12Resource@@UEAAJPEBU_SECURITY_ATTRIBUTES@@KPEBGPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":163824,"/size":16,"@id":"?GetLastPresentCount@CDXGISwapChain@@WFI@EAAJPEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10880,"/size":280,"@id":"?SetMaximumFrameLatency@CDXGISwapChain@@UEAAJI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":302812,"/size":644,"@id":"?SetOrdinalAndTakeRef@CDXGIAdapter@@QEAAXIPEAVCDXGIFactory@@PEAUHINSTANCE__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":287552,"/size":184,"@id":"?what@ResultException@wil@@UEBAPEBDXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":569204,"/size":22,"@id":"SdbGetMatchingExeEx$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":579616,"/size":132,"@id":"SdbpGetMappedTagData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":608720,"/size":240,"@id":"SdbpGetPathAppPatch"}
+{"/cfg_edges":[],"/instructions":[],"/rva":303788,"/size":644,"@id":"?SetOrdinalAndTakeRef@CDXGIAdapter@@QEAAXIPEAVCDXGIFactory@@PEAUHINSTANCE__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":288528,"/size":184,"@id":"?what@ResultException@wil@@UEBAPEBDXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":569892,"/size":22,"@id":"SdbGetMatchingExeEx$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":580304,"/size":132,"@id":"SdbpGetMappedTagData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":609408,"/size":240,"@id":"SdbpGetPathAppPatch"}
 {"/cfg_edges":[],"/instructions":[],"/rva":152345,"/size":18,"@id":"__imp_load_GetMonitorInfoW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":490589,"/size":40,"@id":"`CD3D12Device::CreateSurfaceInternalExtended'::`1'::catch$11"}
+{"/cfg_edges":[],"/instructions":[],"/rva":491565,"/size":40,"@id":"`CD3D12Device::CreateSurfaceInternalExtended'::`1'::catch$11"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4608,"/size":25,"@id":"`dynamic initializer for 'g_Module''"}
-{"/cfg_edges":[],"/instructions":[],"/rva":471011,"/size":32,"@id":"`std::vector<ATL::CComPtr<IDXGIResource>,std::allocator<ATL::CComPtr<IDXGIResource> > >::_Reallocate'::`1'::catch$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":375201,"/size":32,"@id":"`std::vector<unsigned short,std::allocator<unsigned short> >::resize'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":471987,"/size":32,"@id":"`std::vector<ATL::CComPtr<IDXGIResource>,std::allocator<ATL::CComPtr<IDXGIResource> > >::_Reallocate'::`1'::catch$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":376177,"/size":32,"@id":"`std::vector<unsigned short,std::allocator<unsigned short> >::resize'::`1'::catch$0"}

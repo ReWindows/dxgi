@@ -1,19 +1,19 @@
-{"/rva":325204,"/size":240,"/vaddr":6442776148,"@id":"??0CETWEvent_IDXGIOutput_GetGammaControl@@QEAA@PEAXPEBUDXGI_GAMMA_CONTROL@@@Z"}
-{"/rva":290128,"/size":0,"/vaddr":6442741072,"@id":"??1?$CComPtr@UID3D11On12ResourceInternal@@@ATL@@QEAA@XZ"}
-{"/rva":721800,"/size":0,"/vaddr":6443172744,"@id":"??_C@_0BI@LPPODAJD@Failed?5to?5open?5dir?5?$FL?$CFx?$FN@"}
-{"/rva":656936,"/size":0,"/vaddr":6443107880,"@id":"??_C@_0CC@IOHNCFKB@D3DKMTCreateSynchronizationObje@"}
-{"/rva":726136,"/size":0,"/vaddr":6443177080,"@id":"??_C@_0CE@GMBEPIJD@AslpFileLargeEnsureLargeFileMap@"}
-{"/rva":722928,"/size":0,"/vaddr":6443173872,"@id":"??_C@_0DA@JAHKPBMF@AslpFileMakeStringVersionAttrib@"}
-{"/rva":709640,"/size":0,"/vaddr":6443160584,"@id":"??_C@_0DO@CABHNGJK@CheckMultiplaneOverlaySupportIn@"}
+{"/rva":326180,"/size":240,"/vaddr":6442777124,"@id":"??0CETWEvent_IDXGIOutput_GetGammaControl@@QEAA@PEAXPEBUDXGI_GAMMA_CONTROL@@@Z"}
+{"/rva":291104,"/size":0,"/vaddr":6442742048,"@id":"??1?$CComPtr@UID3D11On12ResourceInternal@@@ATL@@QEAA@XZ"}
+{"/rva":722040,"/size":0,"/vaddr":6443172984,"@id":"??_C@_0BI@LPPODAJD@Failed?5to?5open?5dir?5?$FL?$CFx?$FN@"}
+{"/rva":657080,"/size":0,"/vaddr":6443108024,"@id":"??_C@_0CC@IOHNCFKB@D3DKMTCreateSynchronizationObje@"}
+{"/rva":726352,"/size":0,"/vaddr":6443177296,"@id":"??_C@_0CE@GMBEPIJD@AslpFileLargeEnsureLargeFileMap@"}
+{"/rva":723192,"/size":0,"/vaddr":6443174136,"@id":"??_C@_0DA@JAHKPBMF@AslpFileMakeStringVersionAttrib@"}
+{"/rva":710088,"/size":0,"/vaddr":6443161032,"@id":"??_C@_0DO@CABHNGJK@CheckMultiplaneOverlaySupportIn@"}
 {"/rva":125440,"/size":0,"/vaddr":6442576384,"@id":"?AddRef@?$CComObject@VCDXGIAdapter@@@ATL@@UEAAKXZ"}
-{"/rva":163504,"/size":16,"/vaddr":6442614448,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":446072,"/size":792,"/vaddr":6442897016,"@id":"?UpdateDirectScanoutEligibilityInfo@CDXGISwapChain@@IEAAXUtagRECT@@W4DXGI_MODE_ROTATION@@@Z"}
+{"/rva":164416,"/size":16,"/vaddr":6442615360,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":447048,"/size":792,"/vaddr":6442897992,"@id":"?UpdateDirectScanoutEligibilityInfo@CDXGISwapChain@@IEAAXUtagRECT@@W4DXGI_MODE_ROTATION@@@Z"}
 {"/rva":147944,"/size":48,"/vaddr":6442598888,"@id":"?_Syserror_map@std@@YAPEBDH@Z"}
 {"/rva":640000,"/size":0,"/vaddr":6443090944,"@id":"?_entries@?1??_GetEntries@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGIFactory7@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B"}
-{"/rva":703568,"/size":0,"/vaddr":6443154512,"@id":"EventGetMultiplaneOverlayCaps"}
-{"/rva":605188,"/size":68,"/vaddr":6443056132,"@id":"SdbpCheckFromVersion"}
-{"/rva":649432,"/size":0,"/vaddr":6443100376,"@id":"__imp_FreeLibrary"}
-{"/procedure_size":12,"/rva":497834,"/size":12,"/vaddr":6442948778,"@id":"`CD3D12Device::PresentExtended'::`1'::dtor$3"}
-{"/procedure_size":86,"/rva":179834,"/size":86,"/vaddr":6442630778,"@id":"`CDXGIFactory::SampleAdaptersWorker'::`1'::catch$8"}
-{"/procedure_size":12,"/rva":180112,"/size":12,"/vaddr":6442631056,"@id":"`CDXGISwapChain::GetFrameStatisticsCore'::`1'::dtor$1"}
-{"/procedure_size":32,"/rva":175167,"/size":32,"/vaddr":6442626111,"@id":"`std::_List_buy<std::pair<SGuid const ,CPrivateData>,std::allocator<std::pair<SGuid const ,CPrivateData> > >::_Buynode<std::pair<_GUID,CPrivateData> >'::`1'::catch$2"}
+{"/rva":704016,"/size":0,"/vaddr":6443154960,"@id":"EventGetMultiplaneOverlayCaps"}
+{"/rva":605876,"/size":68,"/vaddr":6443056820,"@id":"SdbpCheckFromVersion"}
+{"/rva":649576,"/size":0,"/vaddr":6443100520,"@id":"__imp_FreeLibrary"}
+{"/procedure_size":12,"/rva":498810,"/size":12,"/vaddr":6442949754,"@id":"`CD3D12Device::PresentExtended'::`1'::dtor$3"}
+{"/procedure_size":86,"/rva":180810,"/size":86,"/vaddr":6442631754,"@id":"`CDXGIFactory::SampleAdaptersWorker'::`1'::catch$8"}
+{"/procedure_size":12,"/rva":181088,"/size":12,"/vaddr":6442632032,"@id":"`CDXGISwapChain::GetFrameStatisticsCore'::`1'::dtor$1"}
+{"/procedure_size":32,"/rva":176143,"/size":32,"/vaddr":6442627087,"@id":"`std::_List_buy<std::pair<SGuid const ,CPrivateData>,std::allocator<std::pair<SGuid const ,CPrivateData> > >::_Buynode<std::pair<_GUID,CPrivateData> >'::`1'::catch$2"}

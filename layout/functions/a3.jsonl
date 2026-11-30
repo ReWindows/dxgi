@@ -1,16 +1,16 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":472780,"/size":200,"@id":"??$Write@U?$_tlgWrapperByVal@$03@@U1@U1@U1@U1@U1@U1@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EtwEventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$03@@333333@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":389072,"/size":400,"@id":"?CreateSwapChainForComposition@CDXGIFactory@@UEAAJPEAUIUnknown@@PEBUDXGI_SWAP_CHAIN_DESC1@@PEAUIDXGIOutput@@PEAPEAUIDXGISwapChain1@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":473756,"/size":200,"@id":"??$Write@U?$_tlgWrapperByVal@$03@@U1@U1@U1@U1@U1@U1@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EtwEventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$03@@333333@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":390048,"/size":400,"@id":"?CreateSwapChainForComposition@CDXGIFactory@@UEAAJPEAUIUnknown@@PEBUDXGI_SWAP_CHAIN_DESC1@@PEAUIDXGIOutput@@PEAPEAUIDXGISwapChain1@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":130676,"/size":147,"@id":"?DestroyFocusProxyWindow@CDXGISwapChain@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11696,"/size":409,"@id":"?RegisterHardwareContentProtectionTeardownStatusEvent@CDXGIAdapter@@UEAAJPEAXPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":163920,"/size":16,"@id":"?Release@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WBA@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":351456,"/size":16,"@id":"?ReleaseOwnership@CDXGIOutput@@UEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":283332,"/size":44,"@id":"?ResultStringSize@details@wil@@YA_KPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":164832,"/size":16,"@id":"?Release@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WBA@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":352432,"/size":16,"@id":"?ReleaseOwnership@CDXGIOutput@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":284308,"/size":44,"@id":"?ResultStringSize@details@wil@@YA_KPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":34376,"/size":141,"@id":"?_Init@?$_Hash@V?$_Umap_traits@PEAUHWND__@@UDCompositionInfo@CLazyModule@@V?$_Uhash_compare@PEAUHWND__@@U?$hash@PEAUHWND__@@@std@@U?$equal_to@PEAUHWND__@@@3@@std@@V?$allocator@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@@5@$0A@@std@@@std@@IEAAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":530772,"/size":76,"@id":"AslComputeCrc32"}
-{"/cfg_edges":[],"/instructions":[],"/rva":171988,"/size":352,"@id":"QueryIsAppRequestingHighPerfGPUByExport"}
-{"/cfg_edges":[],"/instructions":[],"/rva":548184,"/size":124,"@id":"RtlUnicodeStringCatString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":531460,"/size":76,"@id":"AslComputeCrc32"}
+{"/cfg_edges":[],"/instructions":[],"/rva":172968,"/size":352,"@id":"QueryIsAppRequestingHighPerfGPUByExport"}
+{"/cfg_edges":[],"/instructions":[],"/rva":548872,"/size":124,"@id":"RtlUnicodeStringCatString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":153759,"/size":139,"@id":"__imp_load_CreateRectRgnIndirect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":292699,"/size":12,"@id":"`CDXGIOutputDuplication::AcquireNextFrame'::`1'::dtor$4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":482853,"/size":12,"@id":"`CUseCountedObject<CD3D12Resource>::CUseCountedObject<CD3D12Resource>'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":178192,"/size":32,"@id":"`std::vector<SAdapterDesc,std::allocator<SAdapterDesc> >::_Reallocate'::`1'::catch$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":506492,"/size":25,"@id":"wil::details::lambda_call<<lambda_fc993dcf03fe33592c482812689c978f> >::~lambda_call<<lambda_fc993dcf03fe33592c482812689c978f> >"}
+{"/cfg_edges":[],"/instructions":[],"/rva":293675,"/size":12,"@id":"`CDXGIOutputDuplication::AcquireNextFrame'::`1'::dtor$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":483829,"/size":12,"@id":"`CUseCountedObject<CD3D12Resource>::CUseCountedObject<CD3D12Resource>'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":179168,"/size":32,"@id":"`std::vector<SAdapterDesc,std::allocator<SAdapterDesc> >::_Reallocate'::`1'::catch$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":507468,"/size":25,"@id":"wil::details::lambda_call<<lambda_fc993dcf03fe33592c482812689c978f> >::~lambda_call<<lambda_fc993dcf03fe33592c482812689c978f> >"}

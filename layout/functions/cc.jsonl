@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":277324,"/size":176,"@id":"?Clear@ThreadLocalData@details_abi@wil@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":399552,"/size":1127,"@id":"?OnPrintScreen@CDXGIFactory@@QEAAH_KPEAUHWND__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":164224,"/size":16,"@id":"?Release@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WII@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":468576,"/size":225,"@id":"?ReleaseFromSwapChain@CDXGILightweightDevice@@UEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":510412,"/size":356,"@id":"?ReportTraceLoggingFailure@TraceLoggingProvider@wil@@IEAAXAEBUFailureInfo@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":278300,"/size":176,"@id":"?Clear@ThreadLocalData@details_abi@wil@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":400528,"/size":1127,"@id":"?OnPrintScreen@CDXGIFactory@@QEAAH_KPEAUHWND__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":165136,"/size":16,"@id":"?Release@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WII@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":469552,"/size":225,"@id":"?ReleaseFromSwapChain@CDXGILightweightDevice@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":511152,"/size":356,"@id":"?ReportTraceLoggingFailure@TraceLoggingProvider@wil@@IEAAXAEBUFailureInfo@2@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":158309,"/size":18,"@id":"__imp_load_CoCreateInstance"}
-{"/cfg_edges":[],"/instructions":[],"/rva":345340,"/size":40,"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::catch$17"}
-{"/cfg_edges":[],"/instructions":[],"/rva":177369,"/size":32,"@id":"`std::_Tree_buy<std::pair<_LUID const ,int>,std::allocator<std::pair<_LUID const ,int> > >::_Buynode<std::pair<_LUID,int> >'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":346316,"/size":40,"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::catch$17"}
+{"/cfg_edges":[],"/instructions":[],"/rva":178345,"/size":32,"@id":"`std::_Tree_buy<std::pair<_LUID const ,int>,std::allocator<std::pair<_LUID const ,int> > >::_Buynode<std::pair<_LUID,int> >'::`1'::catch$0"}

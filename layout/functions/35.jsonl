@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":316572,"/size":148,"@id":"??$StretchScanline@$0FJ@$0BI@@@YAXPEAEII0II@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":465008,"/size":112,"@id":"?FlushDevice@CDXGIIndirectSwapChain@@AEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":511768,"/size":132,"@id":"?__private_IsVariantEqual@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_2DListQueries@@@details@wil@@QEAA_NW4Variant_DXGI_2DListQueries@@W4VariantReportingKind@3@_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":317548,"/size":148,"@id":"??$StretchScanline@$0FJ@$0BI@@@YAXPEAEII0II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":465984,"/size":112,"@id":"?FlushDevice@CDXGIIndirectSwapChain@@AEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":512448,"/size":132,"@id":"?__private_IsVariantEqual@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_2DListQueries@@@details@wil@@QEAA_NW4Variant_DXGI_2DListQueries@@W4VariantReportingKind@3@_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":153970,"/size":139,"@id":"__imp_load_GetDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":467480,"/size":12,"@id":"`CDXGIIndirectSwapChain::ProcessAcquire'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":367116,"/size":27,"@id":"`CModule::SDKLoadLibraryW'::`1'::catch$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":468456,"/size":12,"@id":"`CDXGIIndirectSwapChain::ProcessAcquire'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":368092,"/size":27,"@id":"`CModule::SDKLoadLibraryW'::`1'::catch$1"}
