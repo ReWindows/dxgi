@@ -6,6 +6,6 @@
 {"@id":"`CDXGIFactory::CreateSwapChainForHwndImpl'::`1'::dtor$4","symbol_ids":["`CDXGIFactory::CreateSwapChainForHwndImpl'::`1'::dtor$4"]}
 {"@id":"`CDXGIFactory::CreateSwapChainImpl'::`1'::dtor$0","symbol_ids":["`CDXGIFactory::CreateSwapChainImpl'::`1'::dtor$0"]}
 {"@id":"`CDXGIFactory::SampleAdapters'::`1'::catch$0","symbol_ids":["`CDXGIFactory::SampleAdapters'::`1'::catch$0"]}
-{"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIFactory4>::SetPrivateDataHelper'::`1'::dtor$1","symbol_ids":["`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIFactory4>::SetPrivateDataHelper'::`1'::dtor$1","`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGILightweightDevice>::SetPrivateDataHelper'::`1'::dtor$1","`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIOutputDuplication>::SetPrivateDataHelper'::`1'::dtor$1"]}
+{"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGILightweightDevice>::SetPrivateDataHelper'::`1'::dtor$7","symbol_ids":["`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGILightweightDevice>::SetPrivateDataHelper'::`1'::dtor$7","`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIOutputDuplication>::SetPrivateDataHelper'::`1'::dtor$7"]}
 {"@id":"`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::catch$0","symbol_ids":["`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::catch$0"]}
 {"@id":"`std::_Unguarded_partition<SAdapterDesc * __ptr64>'::`1'::dtor$1","symbol_ids":["`std::_Unguarded_partition<SAdapterDesc * __ptr64>'::`1'::dtor$1"]}

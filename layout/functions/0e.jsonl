@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":234080,"/size":16,"@id":"??$EqualDMF@$01@@YA_NAEBVCDXGIModeDesc@@0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":140544,"/size":16,"@id":"?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WHA@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":350144,"/size":140,"@id":"?HardwareContentProtectionTeardownCallback@@YAJU_WNF_STATE_NAME@@KPEAU_WNF_TYPE_ID@@PEAXPEBXK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42624,"/size":167,"@id":"?OpenKernelHandle@CDXGIAdapter@@UEAAJPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":147344,"/size":19,"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":298788,"/size":12,"@id":"`CDXGIFactory::CreateSwapChainForHwndImpl'::`1'::dtor$4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":146359,"/size":12,"@id":"`CDXGIFactory::CreateSwapChainImpl'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":146708,"/size":27,"@id":"`CDXGIFactory::SampleAdapters'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":385537,"/size":12,"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIFactory4>::SetPrivateDataHelper'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":148111,"/size":57,"@id":"`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":291743,"/size":12,"@id":"`std::_Unguarded_partition<SAdapterDesc * __ptr64>'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":229584,"/size":16,"@id":"??$EqualDMF@$01@@YA_NAEBVCDXGIModeDesc@@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":151296,"/size":16,"@id":"?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WHA@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":347088,"/size":140,"@id":"?HardwareContentProtectionTeardownCallback@@YAJU_WNF_STATE_NAME@@KPEAU_WNF_TYPE_ID@@PEAXPEBXK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45200,"/size":167,"@id":"?OpenKernelHandle@CDXGIAdapter@@UEAAJPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":158032,"/size":19,"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":295300,"/size":12,"@id":"`CDXGIFactory::CreateSwapChainForHwndImpl'::`1'::dtor$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":157047,"/size":12,"@id":"`CDXGIFactory::CreateSwapChainImpl'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":157396,"/size":27,"@id":"`CDXGIFactory::SampleAdapters'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":269281,"/size":16,"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGILightweightDevice>::SetPrivateDataHelper'::`1'::dtor$7"}
+{"/cfg_edges":[],"/instructions":[],"/rva":158787,"/size":57,"@id":"`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":288175,"/size":12,"@id":"`std::_Unguarded_partition<SAdapterDesc * __ptr64>'::`1'::dtor$1"}

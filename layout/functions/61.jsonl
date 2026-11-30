@@ -1,11 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":238384,"/size":176,"@id":"??$StretchScanline@$0BI@$0FJ@@@YAXPEAEII0II@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":71536,"/size":400,"@id":"??0CDXGIFactory@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":280176,"/size":684,"@id":"?ETWRundown@CLazyModule@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":332724,"/size":284,"@id":"?InternalUCQueryInterface@@YAJPEAXPEBU_ATL_INTMAP_ENTRY@ATL@@KAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":227904,"/size":64,"@id":"?ReleaseLock@?$CLockedIndirectFactoryChild@VCDXGIOutput@@@@UEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":230544,"/size":92,"@id":"?WorkerThread@CDXGIMutexInSeparateThread@@KAKPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":135588,"/size":12,"@id":"_XcptFilter"}
-{"/cfg_edges":[],"/instructions":[],"/rva":145215,"/size":40,"@id":"`CDXGIAdapter::CheckInterfaceSupport'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":147875,"/size":79,"@id":"`CDXGISwapChain::ScenarioResizeBuffers'::`1'::catch$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":150203,"/size":12,"@id":"`RetrieveKMTHandle'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":152352,"/size":12,"@id":"`dynamic atexit destructor for 'g_CompatStringCache''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":233880,"/size":176,"@id":"??$StretchScanline@$0BI@$0FJ@@@YAXPEAEII0II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":74832,"/size":384,"@id":"??0CDXGIFactory@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":276480,"/size":684,"@id":"?ETWRundown@CLazyModule@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":329716,"/size":284,"@id":"?InternalUCQueryInterface@@YAJPEAXPEBU_ATL_INTMAP_ENTRY@ATL@@KAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":223408,"/size":64,"@id":"?ReleaseLock@?$CLockedIndirectFactoryChild@VCDXGIOutput@@@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":308160,"/size":32,"@id":"?SetPrivateData@CDXGIFactory@@UEAAJAEBU_GUID@@IPEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":226048,"/size":92,"@id":"?WorkerThread@CDXGIMutexInSeparateThread@@KAKPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":146356,"/size":12,"@id":"_XcptFilter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":155903,"/size":40,"@id":"`CDXGIAdapter::CheckInterfaceSupport'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":158551,"/size":79,"@id":"`CDXGISwapChain::ScenarioResizeBuffers'::`1'::catch$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":160815,"/size":12,"@id":"`RetrieveKMTHandle'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":162992,"/size":12,"@id":"`dynamic atexit destructor for 'g_CompatStringCache''"}

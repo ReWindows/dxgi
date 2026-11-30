@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":140592,"/size":16,"@id":"?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WII@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":141216,"/size":16,"@id":"?QueryInterface@?$CComObject@VCDXGIFactory@@@ATL@@WGA@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":141520,"/size":16,"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@WFI@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":344692,"/size":348,"@id":"?SynchronizeCurrentDisplayProperties@CDXGISwapChain@@IEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40820,"/size":108,"@id":"?_Buynode0@?$_List_alloc@$0A@U?$_List_base_types@PEAVCDXGIAdapter@@V?$allocator@PEAVCDXGIAdapter@@@std@@@std@@@std@@QEAAPEAU?$_List_node@PEAVCDXGIAdapter@@PEAX@2@PEAU32@0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":147502,"/size":12,"@id":"`ATL::CComObject<CDXGIAdapter>::CComObject<CDXGIAdapter>'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":322977,"/size":12,"@id":"`CDXGISwapChain::CreateHybridFSSurfaces'::`1'::dtor$3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":143381,"/size":12,"@id":"`CreateDXGIFactoryActualImpl2'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":151344,"/size":16,"@id":"?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WII@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":152016,"/size":16,"@id":"?QueryInterface@?$CComObject@VCDXGIFactory@@@ATL@@WGA@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":152320,"/size":16,"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@WFI@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":341636,"/size":348,"@id":"?SynchronizeCurrentDisplayProperties@CDXGISwapChain@@IEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43396,"/size":108,"@id":"?_Buynode0@?$_List_alloc@$0A@U?$_List_base_types@PEAVCDXGIAdapter@@V?$allocator@PEAVCDXGIAdapter@@@std@@@std@@@std@@QEAAPEAU?$_List_node@PEAVCDXGIAdapter@@PEAX@2@PEAU32@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":158190,"/size":12,"@id":"`ATL::CComObject<CDXGIAdapter>::CComObject<CDXGIAdapter>'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":320193,"/size":12,"@id":"`CDXGISwapChain::CreateHybridFSSurfaces'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":154149,"/size":12,"@id":"`CreateDXGIFactoryActualImpl2'::`1'::dtor$1"}

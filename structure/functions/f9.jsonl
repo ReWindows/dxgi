@@ -3,7 +3,7 @@
 {"@id":"?CreateDXGIFactoryImpl@@YAJIPEAPEAUIDXGIFactory1@@@Z","symbol_ids":["?CreateDXGIFactoryImpl@@YAJIPEAPEAUIDXGIFactory1@@@Z","CreateDXGIFactoryImpl"]}
 {"@id":"?GetDeviceRemovedReason@CD3D12Device@@UEAAJXZ","symbol_ids":["?GetDeviceRemovedReason@CD3D12Device@@UEAAJXZ"]}
 {"@id":"?Release@?$CComObject@VCDXGIOutput@@@ATL@@WEA@EAAKXZ","symbol_ids":["?Release@?$CComObject@VCDXGIOutput@@@ATL@@WEA@EAAKXZ"]}
-{"@id":"?UnbindFromDwm@CDXGISwapChain@@QEAAXXZ","symbol_ids":["?UnbindFromDwm@CDXGISwapChain@@QEAAXXZ","CDXGISwapChain::UnbindFromDwm"]}
+{"@id":"?UnbindFromDwm@CDXGISwapChain@@QEAAXXZ","symbol_ids":["?UnbindFromDwm@CDXGISwapChain@@QEAAXXZ"]}
 {"@id":"FullscreenWatchdogThreadWorker","symbol_ids":["FullscreenWatchdogThreadWorker"]}
 {"@id":"`CD3D12Resource::CD3D12Resource'::`1'::dtor$0","symbol_ids":["`CD3D12Resource::CD3D12Resource'::`1'::dtor$0"]}
 {"@id":"`CDXGIOutputDuplication::ReleaseFrame'::`1'::dtor$0","symbol_ids":["`CDXGIOutputDuplication::ReleaseFrame'::`1'::dtor$0"]}

@@ -1,10 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":120368,"/size":20,"@id":"??1?$unique_usecntptr@UIDXGIResource@@@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":388240,"/size":692,"@id":"?CreateDisplaySwapChain@CDXGI2Factory@@UEAAJPEAUIUnknown@@PEAUIDXGI2PreviewDisplay@@PEBUDXGI2_PREVIEW_SWAPCHAIN_DESC@@PEAPEAUIDXGISwapChain@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":323440,"/size":940,"@id":"?CreateProxyFlipHelper@CDXGISwapChain@@AEAAJPEBUDXGI_SURFACE_DESC@@IIIIIPEAXPEBIPEAPEAUIDXGIResource@@_N4@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46112,"/size":112,"@id":"?GetAdapterCapabilities@CDXGIBaseAdapter@@UEAAXPEAUDXGI_ADAPTER_CAPABILITIES@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":264292,"/size":2544,"@id":"?GetDisplaySurfaceDataCore@CDXGIOutput@@AEAAJW4DXGI_GETDISPLAYSURFACEDATA_VERSION@@IPEAUIDXGIResource@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":140976,"/size":16,"@id":"?GetHardwareProtectionCaps@CD3D12Device@@UEAAXPEAH0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":145045,"/size":12,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIAdapter3>::SetPrivateDataHelper'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":144585,"/size":27,"@id":"`CDXGIOutput::StereoModesPresent'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":360649,"/size":12,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGIIndirectSwapChain>::SetPrivateDataHelper'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":313341,"/size":101,"@id":"`std::vector<SAdapterDesc,std::allocator<SAdapterDesc> >::_Insert_n'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":130032,"/size":20,"@id":"??1?$unique_usecntptr@UIDXGIResource@@@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":384784,"/size":692,"@id":"?CreateDisplaySwapChain@CDXGI2Factory@@UEAAJPEAUIUnknown@@PEAUIDXGI2PreviewDisplay@@PEBUDXGI2_PREVIEW_SWAPCHAIN_DESC@@PEAPEAUIDXGISwapChain@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":320656,"/size":783,"@id":"?CreateProxyFlipHelper@CDXGISwapChain@@AEAAJPEBUDXGI_SURFACE_DESC@@IIIIIPEAXPEBIPEAPEAUIDXGIResource@@_N4@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48688,"/size":112,"@id":"?GetAdapterCapabilities@CDXGIBaseAdapter@@UEAAXPEAUDXGI_ADAPTER_CAPABILITIES@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":259780,"/size":2544,"@id":"?GetDisplaySurfaceDataCore@CDXGIOutput@@AEAAJW4DXGI_GETDISPLAYSURFACEDATA_VERSION@@IPEAUIDXGIResource@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":151760,"/size":16,"@id":"?GetHardwareProtectionCaps@CD3D12Device@@UEAAXPEAH0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":155733,"/size":12,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIAdapter3>::SetPrivateDataHelper'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":357577,"/size":12,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGIIndirectSwapChain>::SetPrivateDataHelper'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":310493,"/size":101,"@id":"`std::vector<SAdapterDesc,std::allocator<SAdapterDesc> >::_Insert_n'::`1'::catch$0"}

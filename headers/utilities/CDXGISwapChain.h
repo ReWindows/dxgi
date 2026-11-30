@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 202 member(s).
+// Reconstructed from dxgi.dll by Windissect. 206 member(s).
 class CDXGISwapChain {
 public:
     class CCreateFullscreenSentinel;
@@ -214,6 +214,9 @@ public:
     // Symbol: ?IsCompositionBinding@CDXGISwapChain@@QEBA_NXZ
     bool IsCompositionBinding() const;
     // Category: Accessor | Source: PDB Internal
+    // Symbol: ?IsHMD@CDXGISwapChain@@QEBA_NXZ
+    bool IsHMD() const;
+    // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsMaximizedWindowedFullscreenEnabled@CDXGISwapChain@@QEBA_NXZ
     bool IsMaximizedWindowedFullscreenEnabled() const;
     // Category: Accessor | Source: PDB Internal
@@ -385,6 +388,12 @@ protected:
     // Category: Method | Source: PDB Internal
     // Symbol: ?AddUseBuffer@CDXGISwapChain@@KAXPEAUIUnknown@@@Z
     static void AddUseBuffer(IUnknown *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?AllowUnsychronizedFlips@CDXGISwapChain@@IEBA_NXZ
+    bool AllowUnsychronizedFlips() const;
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?AutomaticUnsychronizedFlips@CDXGISwapChain@@IEBA_NXZ
+    bool AutomaticUnsychronizedFlips() const;
     // Category: Method | Source: PDB Internal
     // Symbol: ?BindToDwm@CDXGISwapChain@@IEAAJXZ
     long BindToDwm();

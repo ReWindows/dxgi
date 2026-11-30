@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 77 member(s).
+// Reconstructed from dxgi.dll by Windissect. 79 member(s).
 class CDXGIFactory {
 public:
     // Category: Method | Source: PDB Internal
@@ -10,6 +10,9 @@ public:
     // Category: Ctor | Source: PDB Internal
     // Symbol: ??0CDXGIFactory@@QEAA@XZ
     CDXGIFactory();
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?CheckFeatureSupport@CDXGIFactory@@UEAAJW4DXGI_FEATURE@@PEAXI@Z
+    virtual long CheckFeatureSupport(int, void *, unsigned int);
     // Category: Method | Source: PDB Internal
     // Symbol: ?CheckOcclusion@CDXGIFactory@@QEAAJPEAUHWND__@@0PEA_N@Z
     long CheckOcclusion(HWND__*, HWND__*, bool *);
@@ -88,6 +91,9 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetDeviceAdapter@CDXGIFactory@@QEAA?AV?$CComPtr@VCDXGIAdapter@@@ATL@@PEAUIUnknown@@@Z
     WindissectOpaque GetDeviceAdapter(IUnknown *);
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?GetHybridIntegratedAdapterDesc@CDXGIFactory@@QEBAPEBUSAdapterDesc@@XZ
+    SAdapterDesc const * GetHybridIntegratedAdapterDesc() const;
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetParent@CDXGIFactory@@UEAAJAEBU_GUID@@PEAPEAX@Z
     virtual long GetParent(_GUID const &, void * *);

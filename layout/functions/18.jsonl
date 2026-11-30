@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":129268,"/size":396,"@id":"?ConvertToKMT@CDXGISwapChain@@SAXPEBUDXGI_MULTIPLANE_OVERLAY_ATTRIBUTES@@PEAU_D3DKMT_MULTIPLANE_OVERLAY_ATTRIBUTES2@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":330432,"/size":264,"@id":"?GetMaximumFrameLatency@CDXGISwapChain@@UEAAJPEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":8384,"/size":36,"@id":"?IsYUVSwapChain@CDXGISwapChain@@QEBA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":295987,"/size":12,"@id":"`CDXGIFactory::CreateIndirectSwapChainImpl'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":146419,"/size":55,"@id":"`CDXGIFactory::CreateSwapChainImpl'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":140036,"/size":396,"@id":"?ConvertToKMT@CDXGISwapChain@@SAXPEBUDXGI_MULTIPLANE_OVERLAY_ATTRIBUTES@@PEAU_D3DKMT_MULTIPLANE_OVERLAY_ATTRIBUTES2@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":327456,"/size":264,"@id":"?GetMaximumFrameLatency@CDXGISwapChain@@UEAAJPEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8512,"/size":36,"@id":"?IsYUVSwapChain@CDXGISwapChain@@QEBA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":292499,"/size":12,"@id":"`CDXGIFactory::CreateIndirectSwapChainImpl'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":157107,"/size":55,"@id":"`CDXGIFactory::CreateSwapChainImpl'::`1'::catch$0"}

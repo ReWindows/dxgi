@@ -1,9 +1,9 @@
-{"/rva":363900,"/size":44,"/vaddr":6442814844,"@id":"??1?$CDelegatingUseCountedObject@VCD3D12Resource@@@@UEAA@XZ"}
-{"/rva":401248,"/size":0,"/vaddr":6442852192,"@id":"??_C@_0BD@CCEDDPFJ@D3DKMTCreateDevice?$AA@"}
-{"/rva":77552,"/size":48,"/vaddr":6442528496,"@id":"?GetHardwareProtection@CDXGISwapChain@@UEAAJPEAH@Z"}
-{"/procedure_size":149,"/rva":69536,"/size":149,"/vaddr":6442520480,"@id":"CDXGIFactory::EnumAdapters"}
-{"/procedure_size":326,"/rva":20384,"/size":326,"/vaddr":6442471328,"@id":"CDXGIOutput::CheckOverlaySupport"}
-{"/procedure_size":12,"/rva":387176,"/size":12,"/vaddr":6442838120,"@id":"`ATL::CComObject<CDXGI2Factory>::CComObject<CDXGI2Factory>'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":366530,"/size":12,"/vaddr":6442817474,"@id":"`CD3D12Device::Blt'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":355732,"/size":12,"/vaddr":6442806676,"@id":"`CDXGISwapPool::CreateSwapBuffer'::`1'::dtor$3"}
-{"/procedure_size":32,"/rva":277547,"/size":32,"/vaddr":6442728491,"@id":"`std::_List_buy<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo>,std::allocator<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo> > >::_Buynode<HWND__ * __ptr64 & __ptr64,CLazyModule::DCompositionInfo>'::`1'::catch$0"}
+{"/rva":360816,"/size":44,"/vaddr":6442811760,"@id":"??1?$CDelegatingUseCountedObject@VCD3D12Resource@@@@UEAA@XZ"}
+{"/rva":401232,"/size":0,"/vaddr":6442852176,"@id":"??_C@_0BD@CCEDDPFJ@D3DKMTCreateDevice?$AA@"}
+{"/rva":81184,"/size":48,"/vaddr":6442532128,"@id":"?GetHardwareProtection@CDXGISwapChain@@UEAAJPEAH@Z"}
+{"/procedure_size":149,"/rva":72832,"/size":149,"/vaddr":6442523776,"@id":"CDXGIFactory::EnumAdapters"}
+{"/procedure_size":326,"/rva":22976,"/size":326,"/vaddr":6442473920,"@id":"CDXGIOutput::CheckOverlaySupport"}
+{"/procedure_size":12,"/rva":383720,"/size":12,"/vaddr":6442834664,"@id":"`ATL::CComObject<CDXGI2Factory>::CComObject<CDXGI2Factory>'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":363426,"/size":12,"/vaddr":6442814370,"@id":"`CD3D12Device::Blt'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":352676,"/size":12,"/vaddr":6442803620,"@id":"`CDXGISwapPool::CreateSwapBuffer'::`1'::dtor$3"}
+{"/procedure_size":32,"/rva":273851,"/size":32,"/vaddr":6442724795,"@id":"`std::_List_buy<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo>,std::allocator<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo> > >::_Buynode<HWND__ * __ptr64 & __ptr64,CLazyModule::DCompositionInfo>'::`1'::catch$0"}

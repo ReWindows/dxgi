@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":370528,"/size":64,"@id":"?Delete@?$CUseCountedObject@VCD3D12Resource@@@@SAXPEAV1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":306976,"/size":16,"@id":"?GetSummaryInfoQueueMessageID@CDXGIFactory@@UEAAXPEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":389251,"/size":27,"@id":"`ATL::CComObject<CDXGI2Display>::CreateInstance'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":147477,"/size":19,"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":149591,"/size":19,"@id":"`CDXGISwapChain::HybridInfo::~HybridInfo'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":367600,"/size":64,"@id":"?Delete@?$CUseCountedObject@VCD3D12Resource@@@@SAXPEAV1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":303440,"/size":16,"@id":"?GetSummaryInfoQueueMessageID@CDXGIFactory@@UEAAXPEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":385795,"/size":27,"@id":"`ATL::CComObject<CDXGI2Display>::CreateInstance'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":158165,"/size":19,"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":160263,"/size":19,"@id":"`CDXGISwapChain::HybridInfo::~HybridInfo'::`1'::dtor$2"}

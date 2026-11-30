@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":69060,"/size":172,"@id":"?ClearAdapters@CDXGIFactory@@AEAAXP6AJPEBU_D3DKMT_CLOSEADAPTER@@@Z@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":367696,"/size":128,"@id":"?CreateSharedHandle@CD3D12Resource@@UEAAJPEBU_SECURITY_ATTRIBUTES@@KPEBGPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":116732,"/size":132,"@id":"?SetPrimarySurfacePrivateData@@YAXPEAUIDXGIResource@@IAEBVCDDI_PRIMARY_DESC@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":63288,"/size":72,"@id":"?reserve@?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@QEAAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":144944,"/size":12,"@id":"`ATL::CComObject<CDXGIFactory>::CComObject<CDXGIFactory>'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":149678,"/size":19,"@id":"`CDXGISwapChain::HybridInfo::~HybridInfo'::`1'::dtor$5"}
-{"/cfg_edges":[],"/instructions":[],"/rva":284815,"/size":12,"@id":"`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":146079,"/size":12,"@id":"`CModule::InsertFactory'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":72356,"/size":172,"@id":"?ClearAdapters@CDXGIFactory@@AEAAXP6AJPEBU_D3DKMT_CLOSEADAPTER@@@Z@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":364768,"/size":128,"@id":"?CreateSharedHandle@CD3D12Resource@@UEAAJPEBU_SECURITY_ATTRIBUTES@@KPEBGPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132600,"/size":132,"@id":"?SetPrimarySurfacePrivateData@@YAXPEAUIDXGIResource@@IAEBVCDDI_PRIMARY_DESC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":65864,"/size":72,"@id":"?reserve@?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@QEAAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":155632,"/size":12,"@id":"`ATL::CComObject<CDXGIFactory>::CComObject<CDXGIFactory>'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":160350,"/size":19,"@id":"`CDXGISwapChain::HybridInfo::~HybridInfo'::`1'::dtor$5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":281243,"/size":12,"@id":"`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":156767,"/size":12,"@id":"`CModule::InsertFactory'::`1'::dtor$0"}

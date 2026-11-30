@@ -1,7 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":328992,"/size":128,"@id":"?GetCurrentBackBufferIndex@CDXGISwapChain@@UEAAIXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":372256,"/size":144,"@id":"?GetDesc@CD3D12Resource@@UEAAJPEAUDXGI_SURFACE_DESC@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":17040,"/size":96,"@id":"?QIMedia@CDXGISwapChain@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":310612,"/size":131,"@id":"?QueryHybridDiscreteList@@YAHPEAGI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":118380,"/size":224,"@id":"?_Reallocate@?$vector@U_D3DKMT_ADAPTERINFO@@V?$allocator@U_D3DKMT_ADAPTERINFO@@@std@@@std@@IEAAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":346676,"/size":136,"@id":"Template_ppF6"}
-{"/cfg_edges":[],"/instructions":[],"/rva":226230,"/size":12,"@id":"`CDXGIOutputDuplication::Initialize'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":326016,"/size":128,"@id":"?GetCurrentBackBufferIndex@CDXGISwapChain@@UEAAIXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":369264,"/size":144,"@id":"?GetDesc@CD3D12Resource@@UEAAJPEAUDXGI_SURFACE_DESC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19648,"/size":96,"@id":"?QIMedia@CDXGISwapChain@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":307076,"/size":131,"@id":"?QueryHybridDiscreteList@@YAHPEAGI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128076,"/size":224,"@id":"?_Reallocate@?$vector@U_D3DKMT_ADAPTERINFO@@V?$allocator@U_D3DKMT_ADAPTERINFO@@@std@@@std@@IEAAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":343620,"/size":136,"@id":"Template_ppF6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":221734,"/size":12,"@id":"`CDXGIOutputDuplication::Initialize'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214165,"/size":12,"@id":"`std::unordered_map<SGuid,CPrivateData,std::hash<SGuid>,std::equal_to<SGuid>,std::allocator<std::pair<SGuid const ,CPrivateData> > >::unordered_map<SGuid,CPrivateData,std::hash<SGuid>,std::equal_to<SGuid>,std::allocator<std::pair<SGuid const ,CPrivateData> > >'::`1'::dtor$1"}

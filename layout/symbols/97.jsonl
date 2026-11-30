@@ -1,9 +1,9 @@
-{"/rva":451240,"/size":0,"/vaddr":6442902184,"@id":"??_C@_0BC@NAHIMGAA@B10G10R10A2_UNORM?$AA@"}
-{"/rva":398008,"/size":0,"/vaddr":6442848952,"@id":"??_C@_0BN@PLKAPGAL@SetupDiDestroyDeviceInfoList?$AA@"}
-{"/rva":318768,"/size":1052,"/vaddr":6442769712,"@id":"?CheckMultiplaneOverlaySupportInternal@CDXGISwapChain@@UEAAJIPEBUDXGI_CHECK_MULTIPLANEOVERLAYSUPPORT_PLANE_INFO@@PEAH11@Z"}
-{"/rva":20384,"/size":0,"/vaddr":6442471328,"@id":"?CheckOverlaySupport@CDXGIOutput@@UEAAJW4DXGI_FORMAT@@PEAUIUnknown@@PEAI@Z"}
-{"/procedure_size":52,"/rva":120068,"/size":52,"/vaddr":6442571012,"@id":"ATL::CAtlBaseModule::~CAtlBaseModule"}
-{"/procedure_size":163,"/rva":39476,"/size":163,"/vaddr":6442490420,"@id":"ATL::CComObject<CDXGIFactory>::CreateInstance"}
-{"/procedure_size":102,"/rva":72624,"/size":102,"/vaddr":6442523568,"@id":"CDXGISwapChain::IsFullscreenDDAAllowed"}
-{"/procedure_size":12,"/rva":145664,"/size":12,"/vaddr":6442596608,"@id":"`std::_Insertion_sort1<SAdapterDesc * __ptr64,SAdapterDesc>'::`1'::dtor$0"}
-{"/rva":514272,"/size":0,"/vaddr":6442965216,"@id":"ext-ms-win-dwmapidxgi-ext-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":451544,"/size":0,"/vaddr":6442902488,"@id":"??_C@_0BC@NAHIMGAA@B10G10R10A2_UNORM?$AA@"}
+{"/rva":397992,"/size":0,"/vaddr":6442848936,"@id":"??_C@_0BN@PLKAPGAL@SetupDiDestroyDeviceInfoList?$AA@"}
+{"/rva":315984,"/size":1052,"/vaddr":6442766928,"@id":"?CheckMultiplaneOverlaySupportInternal@CDXGISwapChain@@UEAAJIPEBUDXGI_CHECK_MULTIPLANEOVERLAYSUPPORT_PLANE_INFO@@PEAH11@Z"}
+{"/rva":22976,"/size":0,"/vaddr":6442473920,"@id":"?CheckOverlaySupport@CDXGIOutput@@UEAAJW4DXGI_FORMAT@@PEAUIUnknown@@PEAI@Z"}
+{"/procedure_size":52,"/rva":129764,"/size":52,"/vaddr":6442580708,"@id":"ATL::CAtlBaseModule::~CAtlBaseModule"}
+{"/procedure_size":163,"/rva":42052,"/size":163,"/vaddr":6442492996,"@id":"ATL::CComObject<CDXGIFactory>::CreateInstance"}
+{"/procedure_size":102,"/rva":75904,"/size":102,"/vaddr":6442526848,"@id":"CDXGISwapChain::IsFullscreenDDAAllowed"}
+{"/procedure_size":12,"/rva":156352,"/size":12,"/vaddr":6442607296,"@id":"`std::_Insertion_sort1<SAdapterDesc * __ptr64,SAdapterDesc>'::`1'::dtor$0"}
+{"/rva":513800,"/size":0,"/vaddr":6442964744,"@id":"ext-ms-win-dwmapidxgi-ext-l1-1-0_NULL_THUNK_DATA_DLN"}

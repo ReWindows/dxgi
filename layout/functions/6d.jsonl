@@ -1,8 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":235776,"/size":176,"@id":"??$Sample@$09@@YAXPEAEPEAM@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":292580,"/size":260,"@id":"??0CETWEvent_IDXGIFactory_CreateSwapChain@@QEAA@PEAXPEBUIUnknown@@PEBUDXGI_SWAP_CHAIN_DESC@@PEBQEAUIDXGISwapChain@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":364000,"/size":340,"@id":"??1CD3D12Device@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25644,"/size":78,"@id":"??1CPrivateData@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":366824,"/size":236,"@id":"?CommandListSubmitted@CD3D12Device@@AEAAXIW4QueueType@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":142112,"/size":16,"@id":"?GetParent@CDXGISwapPool@@WCI@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":19800,"/size":32,"@id":"?IsValidSwapChainColorSpace@CDXGISwapChain@@SA_NW4DXGI_COLOR_SPACE_TYPE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":296459,"/size":34,"@id":"`TComObject<CD3D12Device>::CreateInstance'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":231280,"/size":176,"@id":"??$Sample@$09@@YAXPEAEPEAM@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":289012,"/size":260,"@id":"??0CETWEvent_IDXGIFactory_CreateSwapChain@@QEAA@PEAXPEBUIUnknown@@PEBUDXGI_SWAP_CHAIN_DESC@@PEBQEAUIDXGISwapChain@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":360916,"/size":304,"@id":"??1CD3D12Device@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28364,"/size":78,"@id":"??1CPrivateData@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":314464,"/size":20,"@id":"?AllowUnsychronizedFlips@CDXGISwapChain@@IEBA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":363872,"/size":88,"@id":"?CommandListSubmitted@CD3D12Device@@AEAAXIW4QueueType@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":152880,"/size":16,"@id":"?GetParent@CDXGISwapPool@@WCI@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22392,"/size":32,"@id":"?IsValidSwapChainColorSpace@CDXGISwapChain@@SA_NW4DXGI_COLOR_SPACE_TYPE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":292971,"/size":34,"@id":"`TComObject<CD3D12Device>::CreateInstance'::`1'::dtor$2"}

@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":362136,"/size":172,"@id":"??0?$CUseCountedObject@VCD3D12Resource@@@@QEAA@PEAXAEBUTConstructorArgs@CD3D12Resource@@PEAUID3D12LayeredDevice@@AEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":142000,"/size":16,"@id":"?AddRef@?$CMTUseCountedObject@VCDXGISwapPool@@@@WDA@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":357052,"/size":898,"@id":"?PresentBlits@CDXGISwapPool@@QEAAXIPEBQEAUIDXGISwapBuffer@@PEBUtagPOINT@@0PEBUtagRECT@@_K_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":376880,"/size":32,"@id":"?QueryInterface@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":142624,"/size":16,"@id":"?SetPrivateDataInterface@CD3D12Resource@@W7EAAJAEBU_GUID@@PEBUIUnknown@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":358955,"/size":12,"@id":"`CDXGISwapPool::PresentNewFrontBuffers'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":359064,"/size":172,"@id":"??0?$CUseCountedObject@VCD3D12Resource@@@@QEAA@PEAXAEBUTConstructorArgs@CD3D12Resource@@PEAUID3D12LayeredDevice@@AEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":152800,"/size":16,"@id":"?AddRef@?$CMTUseCountedObject@VCDXGISwapPool@@@@WDA@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":353980,"/size":898,"@id":"?PresentBlits@CDXGISwapPool@@QEAAXIPEBQEAUIDXGISwapBuffer@@PEBUtagPOINT@@0PEBUtagRECT@@_K_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":373872,"/size":32,"@id":"?QueryInterface@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":153392,"/size":16,"@id":"?SetPrivateDataInterface@CD3D12Resource@@W7EAAJAEBU_GUID@@PEBUIUnknown@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":355883,"/size":12,"@id":"`CDXGISwapPool::PresentNewFrontBuffers'::`1'::dtor$0"}

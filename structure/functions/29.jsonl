@@ -4,3 +4,4 @@
 {"@id":"?DestroyBackBuffers@CDXGISwapChain@@IEAAXXZ","symbol_ids":["?DestroyBackBuffers@CDXGISwapChain@@IEAAXXZ","CDXGISwapChain::DestroyBackBuffers"]}
 {"@id":"?Release@?$CUseCountedObject@VCD3D12Resource@@@@UEAAKXZ","symbol_ids":["?Release@?$CUseCountedObject@VCD3D12Resource@@@@UEAAKXZ"]}
 {"@id":"?ReleaseLastIndirectBuffer@CDXGISwapChain@@AEAAJIPEAX@Z","symbol_ids":["?ReleaseLastIndirectBuffer@CDXGISwapChain@@AEAAJIPEAX@Z"]}
+{"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGILightweightDevice>::SetPrivateDataHelper'::`1'::dtor$6","symbol_ids":["`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGILightweightDevice>::SetPrivateDataHelper'::`1'::dtor$6","`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIOutputDuplication>::SetPrivateDataHelper'::`1'::dtor$6"]}

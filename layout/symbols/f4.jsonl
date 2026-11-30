@@ -1,14 +1,13 @@
-{"/rva":440704,"/size":0,"/vaddr":6442891648,"@id":"??_7?$CMTUseCountedObject@VCDXGISwapPool@@@@6BIUseCounted2@@@"}
-{"/rva":400032,"/size":0,"/vaddr":6442850976,"@id":"??_C@_0BP@IBBILBEC@D3DKMTOpenResourceFromNtHandle?$AA@"}
-{"/rva":403264,"/size":0,"/vaddr":6442854208,"@id":"??_C@_0CB@GKCGDMFP@D3DKMTWaitForVerticalBlankEvent2@"}
+{"/rva":441632,"/size":0,"/vaddr":6442892576,"@id":"??_7?$CMTUseCountedObject@VCDXGISwapPool@@@@6BIUseCounted2@@@"}
+{"/rva":400016,"/size":0,"/vaddr":6442850960,"@id":"??_C@_0BP@IBBILBEC@D3DKMTOpenResourceFromNtHandle?$AA@"}
+{"/rva":403256,"/size":0,"/vaddr":6442854200,"@id":"??_C@_0CB@GKCGDMFP@D3DKMTWaitForVerticalBlankEvent2@"}
 {"/rva":524568,"/size":0,"/vaddr":6442975512,"@id":"??_R0?AVout_of_range@std@@@8"}
-{"/rva":313532,"/size":0,"/vaddr":6442764476,"@id":"?_Reallocate@?$vector@PEAVCDXGIFactory@@V?$allocator@PEAVCDXGIFactory@@@std@@@std@@IEAAX_K@Z"}
-{"/procedure_size":182,"/rva":72128,"/size":182,"/vaddr":6442523072,"@id":"ATL::CComObject<CDXGIAdapter>::CComObject<CDXGIAdapter>"}
-{"/rva":413944,"/size":0,"/vaddr":6442864888,"@id":"WNF_DX_STEREO_CONFIG"}
-{"/rva":513176,"/size":0,"/vaddr":6442964120,"@id":"_TI3?AVlength_error@std@@"}
-{"/rva":136624,"/size":32,"/vaddr":6442587568,"@id":"__imp_load_TranslateMessage"}
+{"/rva":310684,"/size":0,"/vaddr":6442761628,"@id":"?_Reallocate@?$vector@PEAVCDXGIFactory@@V?$allocator@PEAVCDXGIFactory@@@std@@@std@@IEAAX_K@Z"}
+{"/procedure_size":182,"/rva":75408,"/size":182,"/vaddr":6442526352,"@id":"ATL::CComObject<CDXGIAdapter>::CComObject<CDXGIAdapter>"}
+{"/rva":414624,"/size":0,"/vaddr":6442865568,"@id":"WNF_DX_STEREO_CONFIG"}
+{"/rva":512704,"/size":0,"/vaddr":6442963648,"@id":"_TI3?AVlength_error@std@@"}
+{"/rva":147392,"/size":32,"/vaddr":6442598336,"@id":"__imp_load_TranslateMessage"}
 {"/rva":394768,"/size":0,"/vaddr":6442845712,"@id":"__imp_malloc"}
-{"/rva":455276,"/size":0,"/vaddr":6442906220,"@id":"__real@437f0000"}
-{"/procedure_size":12,"/rva":385509,"/size":12,"/vaddr":6442836453,"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIFactory4>::SetPrivateDataHelper'::`1'::dtor$6"}
-{"/procedure_size":32,"/rva":144656,"/size":32,"/vaddr":6442595600,"@id":"`CDXGIOutput::GetModeList'::`1'::catch$0"}
-{"/procedure_size":23,"/rva":143752,"/size":23,"/vaddr":6442594696,"@id":"`std::vector<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<SGuid const ,CPrivateData> > > >,std::_Wrap_alloc<std::allocator<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<SGuid const ,CPrivateData> > > > > > >::_Insert_n'::`1'::catch$1"}
+{"/rva":455372,"/size":0,"/vaddr":6442906316,"@id":"__real@437f0000"}
+{"/procedure_size":32,"/rva":155344,"/size":32,"/vaddr":6442606288,"@id":"`CDXGIOutput::GetModeList'::`1'::catch$0"}
+{"/procedure_size":23,"/rva":154520,"/size":23,"/vaddr":6442605464,"@id":"`std::vector<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<SGuid const ,CPrivateData> > > >,std::_Wrap_alloc<std::allocator<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<SGuid const ,CPrivateData> > > > > > >::_Insert_n'::`1'::catch$1"}

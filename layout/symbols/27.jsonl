@@ -1,17 +1,16 @@
-{"/rva":314712,"/size":92,"/vaddr":6442765656,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAHAAAO@@@V?$Valid@$0IIHKAAAF@@@V?$Valid@$0IHKAAAG@@@V?$Valid@$0IHKAAAH@@@V?$Valid@$0IIHKAAAK@@@V?$Valid@$0IHKAAAB@@@V?$Valid@$0IHKAAAK@@@V?$Valid@$0IHKAACP@@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@@@@@YAII@Z"}
-{"/rva":53512,"/size":32,"/vaddr":6442504456,"@id":"??1UniqueHMODULE@@QEAA@XZ"}
-{"/rva":405912,"/size":0,"/vaddr":6442856856,"@id":"??_7logic_error@std@@6B@"}
-{"/rva":450592,"/size":0,"/vaddr":6442901536,"@id":"??_C@_0P@EDNENDDP@B8G8R8X8_UNORM?$AA@"}
-{"/rva":14888,"/size":0,"/vaddr":6442465832,"@id":"?Init@HardwareContentProtectionTeardownModuleData@@QEAAJXZ"}
-{"/rva":109088,"/size":0,"/vaddr":6442560032,"@id":"?LogCreateSwapChainEvent_Worker@CDXGITelemetryHelper@@AEAAXPEAUDXGI_SWAP_CHAIN_DESC_INTERNAL@@_NJW4DXGI_TLM_CREATE_SWAP_CHAIN_API@@@Z"}
-{"/rva":63392,"/size":32,"/vaddr":6442514336,"@id":"?ReleaseLock@CLockedFactoryChild@@UEAAXXZ"}
-{"/procedure_size":112,"/rva":97956,"/size":112,"/vaddr":6442548900,"@id":"CDXGISwapChain::IsMaximizedWindowedFullscreenEnabled"}
-{"/procedure_size":136,"/rva":125888,"/size":136,"/vaddr":6442576832,"@id":"OcclusionModuleData::Init"}
-{"/rva":438120,"/size":0,"/vaddr":6442889064,"@id":"WKPDID_D3DDebugObjectNameW"}
+{"/rva":311864,"/size":92,"/vaddr":6442762808,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAHAAAO@@@V?$Valid@$0IIHKAAAF@@@V?$Valid@$0IHKAAAG@@@V?$Valid@$0IHKAAAH@@@V?$Valid@$0IIHKAAAK@@@V?$Valid@$0IHKAAAB@@@V?$Valid@$0IHKAAAK@@@V?$Valid@$0IHKAACP@@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@@@@@YAII@Z"}
+{"/rva":56088,"/size":32,"/vaddr":6442507032,"@id":"??1UniqueHMODULE@@QEAA@XZ"}
+{"/rva":405880,"/size":0,"/vaddr":6442856824,"@id":"??_7logic_error@std@@6B@"}
+{"/rva":450896,"/size":0,"/vaddr":6442901840,"@id":"??_C@_0P@EDNENDDP@B8G8R8X8_UNORM?$AA@"}
+{"/rva":17496,"/size":0,"/vaddr":6442468440,"@id":"?Init@HardwareContentProtectionTeardownModuleData@@QEAAJXZ"}
+{"/rva":119792,"/size":0,"/vaddr":6442570736,"@id":"?LogCreateSwapChainEvent_Worker@CDXGITelemetryHelper@@AEAAXPEAUDXGI_SWAP_CHAIN_DESC_INTERNAL@@_NJW4DXGI_TLM_CREATE_SWAP_CHAIN_API@@@Z"}
+{"/rva":65968,"/size":32,"/vaddr":6442516912,"@id":"?ReleaseLock@CLockedFactoryChild@@UEAAXXZ"}
+{"/procedure_size":136,"/rva":136720,"/size":136,"/vaddr":6442587664,"@id":"OcclusionModuleData::Init"}
+{"/rva":439056,"/size":0,"/vaddr":6442890000,"@id":"WKPDID_D3DDebugObjectNameW"}
 {"/rva":561640,"/size":0,"/vaddr":6443012584,"@id":"__imp_CallNextHookEx"}
 {"/rva":561152,"/size":0,"/vaddr":6443012096,"@id":"__imp_CreateCompatibleBitmap"}
 {"/rva":394464,"/size":0,"/vaddr":6442845408,"@id":"__imp_InitializeAcl"}
 {"/rva":394072,"/size":0,"/vaddr":6442845016,"@id":"__imp_RegCloseKey"}
-{"/procedure_size":12,"/rva":146998,"/size":12,"/vaddr":6442597942,"@id":"`CDXGIFactory::FinalRelease'::`1'::dtor$0"}
-{"/procedure_size":49,"/rva":149629,"/size":49,"/vaddr":6442600573,"@id":"`CDXGISwapChain::HybridInfo::~HybridInfo'::`1'::dtor$4"}
-{"/procedure_size":23,"/rva":143848,"/size":23,"/vaddr":6442594792,"@id":"`std::_Uninit_fill_n<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<SGuid const ,CPrivateData> > > > * __ptr64,unsigned __int64,std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<SGuid const ,CPrivateData> > > >,std::_Wrap_alloc<std::allocator<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<SGuid const ,CPrivateData> > > > > >,std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<SGuid const ,CPrivateData> > > > >'::`1'::catch$0"}
+{"/procedure_size":12,"/rva":157686,"/size":12,"/vaddr":6442608630,"@id":"`CDXGIFactory::FinalRelease'::`1'::dtor$0"}
+{"/procedure_size":49,"/rva":160301,"/size":49,"/vaddr":6442611245,"@id":"`CDXGISwapChain::HybridInfo::~HybridInfo'::`1'::dtor$4"}
+{"/procedure_size":23,"/rva":154616,"/size":23,"/vaddr":6442605560,"@id":"`std::_Uninit_fill_n<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<SGuid const ,CPrivateData> > > > * __ptr64,unsigned __int64,std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<SGuid const ,CPrivateData> > > >,std::_Wrap_alloc<std::allocator<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<SGuid const ,CPrivateData> > > > > >,std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<SGuid const ,CPrivateData> > > > >'::`1'::catch$0"}

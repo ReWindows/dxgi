@@ -1,14 +1,13 @@
-{"/rva":407720,"/size":0,"/vaddr":6442858664,"@id":"??_C@_0BP@LKNGHENJ@resource?5unavailable?5try?5again?$AA@"}
-{"/rva":446480,"/size":0,"/vaddr":6442897424,"@id":"??_C@_1BO@PACJAFFB@?$AAk?$AAi?$AAn?$AAe?$AAc?$AAt?$AAR?$AAe?$AAq?$AAu?$AAi?$AAr?$AAe?$AAd?$AA?$AA@"}
-{"/rva":142096,"/size":0,"/vaddr":6442593040,"@id":"?GetDevice@CDXGISwapChain@@WCI@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":305564,"/size":411,"/vaddr":6442756508,"@id":"?GetOutput@CDXGIFactory@@AEAA?AV?$CComPtr@UIDXGIOutput@@@ATL@@AEBU_LUID@@I@Z"}
-{"/rva":46336,"/size":0,"/vaddr":6442497280,"@id":"?InstanceThunks@CDXGIBaseAdapter@@UEAAJW4DXGI_THUNKS_VERSION@@PEAIIPEAX@Z"}
-{"/rva":12752,"/size":0,"/vaddr":6442463696,"@id":"?RegisterStereoStatusEvent@CDXGIFactory@@UEAAJPEAXPEAK@Z"}
-{"/rva":120224,"/size":0,"/vaddr":6442571168,"@id":"?RemoveAll@?$CSimpleArray@GV?$CSimpleArrayEqualHelper@G@ATL@@@ATL@@QEAAXXZ"}
-{"/rva":273000,"/size":152,"/vaddr":6442723944,"@id":"?SetHudSupported@CDXGIOutput@@QEBAX_N@Z"}
-{"/rva":142640,"/size":16,"/vaddr":6442593584,"@id":"?UCAddUse@?$CUseCountedObject@VCD3D12Resource@@@@UEAAKXZ"}
-{"/procedure_size":625,"/rva":95888,"/size":625,"/vaddr":6442546832,"@id":"CDXGISwapChain::ValidatePresent"}
-{"/rva":137680,"/size":32,"/vaddr":6442588624,"@id":"__imp_load_DestroyWindow"}
-{"/procedure_size":12,"/rva":144049,"/size":12,"/vaddr":6442594993,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGISwapChain3>::SetPrivateDataHelper'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":143955,"/size":12,"/vaddr":6442594899,"@id":"`std::make_pair<_GUID const & __ptr64,CPrivateData>'::`1'::dtor$0"}
-{"/procedure_size":62,"/rva":24592,"/size":62,"/vaddr":6442475536,"@id":"std::_Uninit_move<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<SGuid const ,CPrivateData> > > > * __ptr64,std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<SGuid const ,CPrivateData> > > > * __ptr64,std::_Wrap_alloc<std::allocator<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<SGuid const ,CPrivateData> > > > > >,std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<SGuid const ,CPrivateData> > > > >"}
+{"/rva":407688,"/size":0,"/vaddr":6442858632,"@id":"??_C@_0BP@LKNGHENJ@resource?5unavailable?5try?5again?$AA@"}
+{"/rva":447008,"/size":0,"/vaddr":6442897952,"@id":"??_C@_1BO@PACJAFFB@?$AAk?$AAi?$AAn?$AAe?$AAc?$AAt?$AAR?$AAe?$AAq?$AAu?$AAi?$AAr?$AAe?$AAd?$AA?$AA@"}
+{"/rva":151696,"/size":0,"/vaddr":6442602640,"@id":"?GetDevice@CDXGISwapChain@@WCI@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":302028,"/size":411,"/vaddr":6442752972,"@id":"?GetOutput@CDXGIFactory@@AEAA?AV?$CComPtr@UIDXGIOutput@@@ATL@@AEBU_LUID@@I@Z"}
+{"/rva":48912,"/size":0,"/vaddr":6442499856,"@id":"?InstanceThunks@CDXGIBaseAdapter@@UEAAJW4DXGI_THUNKS_VERSION@@PEAIIPEAX@Z"}
+{"/rva":15360,"/size":0,"/vaddr":6442466304,"@id":"?RegisterStereoStatusEvent@CDXGIFactory@@UEAAJPEAXPEAK@Z"}
+{"/rva":129900,"/size":0,"/vaddr":6442580844,"@id":"?RemoveAll@?$CSimpleArray@GV?$CSimpleArrayEqualHelper@G@ATL@@@ATL@@QEAAXXZ"}
+{"/rva":268488,"/size":152,"/vaddr":6442719432,"@id":"?SetHudSupported@CDXGIOutput@@QEBAX_N@Z"}
+{"/rva":153408,"/size":16,"/vaddr":6442604352,"@id":"?UCAddUse@?$CUseCountedObject@VCD3D12Resource@@@@UEAAKXZ"}
+{"/rva":148448,"/size":32,"/vaddr":6442599392,"@id":"__imp_load_DestroyWindow"}
+{"/procedure_size":12,"/rva":154817,"/size":12,"/vaddr":6442605761,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGISwapChain3>::SetPrivateDataHelper'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":154723,"/size":12,"/vaddr":6442605667,"@id":"`std::make_pair<_GUID const & __ptr64,CPrivateData>'::`1'::dtor$0"}
+{"/procedure_size":62,"/rva":27312,"/size":62,"/vaddr":6442478256,"@id":"std::_Uninit_move<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<SGuid const ,CPrivateData> > > > * __ptr64,std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<SGuid const ,CPrivateData> > > > * __ptr64,std::_Wrap_alloc<std::allocator<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<SGuid const ,CPrivateData> > > > > >,std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<SGuid const ,CPrivateData> > > > >"}

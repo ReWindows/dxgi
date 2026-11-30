@@ -1,14 +1,14 @@
-{"/rva":245648,"/size":0,"/vaddr":6442696592,"@id":"??$WritePixel@$0FH@@@YAXPEAEPEBM@Z"}
-{"/rva":217736,"/size":12,"/vaddr":6442668680,"@id":"??1?$vector@_KV?$allocator@_K@std@@@std@@QEAA@XZ"}
-{"/rva":444416,"/size":0,"/vaddr":6442895360,"@id":"?EXCLUSIVE_MODE_MUTEX_NAME@CModule@@1QBGB"}
-{"/rva":141904,"/size":0,"/vaddr":6442592848,"@id":"?UCAddUse@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@UEAAKXZ"}
-{"/rva":123740,"/size":0,"/vaddr":6442574684,"@id":"?ValidModeDesc@@YA_NPEAUDXGI_MODE_DESC1@@PEAUIDXGIDeviceInternal3@@PEBDPEAUIDXGIFactory@@@Z"}
-{"/rva":313752,"/size":144,"/vaddr":6442764696,"@id":"?_Reserve@?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@IEAAX_K@Z"}
-{"/rva":274580,"/size":108,"/vaddr":6442725524,"@id":"?erase@?$vector@UDISPLAYCONFIG_MODE_INFO@@V?$allocator@UDISPLAYCONFIG_MODE_INFO@@@std@@@std@@QEAA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@UDISPLAYCONFIG_MODE_INFO@@@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@UDISPLAYCONFIG_MODE_INFO@@@std@@@std@@@2@0@Z"}
-{"/procedure_size":503,"/rva":30520,"/size":503,"/vaddr":6442481464,"@id":"CDXGIOutput::FindClosestMatchingModeImpl"}
-{"/procedure_size":27,"/rva":107668,"/size":27,"/vaddr":6442558612,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2147942487>,Valid<2147942414>,Valid<2289696769>,Valid<2289696773>,Valid<2289435004>,Valid<2289762306>,Valid<2289696802>,Valid<2289436778>,Valid<2289436794>,Valid<2289696805>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,DXGIContractHrBase>::operator long"}
+{"/rva":241136,"/size":0,"/vaddr":6442692080,"@id":"??$WritePixel@$0FH@@@YAXPEAEPEBM@Z"}
+{"/rva":213252,"/size":12,"/vaddr":6442664196,"@id":"??1?$vector@_KV?$allocator@_K@std@@@std@@QEAA@XZ"}
+{"/rva":444944,"/size":0,"/vaddr":6442895888,"@id":"?EXCLUSIVE_MODE_MUTEX_NAME@CModule@@1QBGB"}
+{"/rva":153056,"/size":0,"/vaddr":6442604000,"@id":"?UCAddUse@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@UEAAKXZ"}
+{"/rva":134540,"/size":0,"/vaddr":6442585484,"@id":"?ValidModeDesc@@YA_NPEAUDXGI_MODE_DESC1@@PEAUIDXGIDeviceInternal3@@PEBDPEAUIDXGIFactory@@@Z"}
+{"/rva":310904,"/size":144,"/vaddr":6442761848,"@id":"?_Reserve@?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@IEAAX_K@Z"}
+{"/rva":270884,"/size":108,"/vaddr":6442721828,"@id":"?erase@?$vector@UDISPLAYCONFIG_MODE_INFO@@V?$allocator@UDISPLAYCONFIG_MODE_INFO@@@std@@@std@@QEAA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@UDISPLAYCONFIG_MODE_INFO@@@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@UDISPLAYCONFIG_MODE_INFO@@@std@@@std@@@2@0@Z"}
+{"/procedure_size":503,"/rva":33240,"/size":503,"/vaddr":6442484184,"@id":"CDXGIOutput::FindClosestMatchingModeImpl"}
+{"/procedure_size":27,"/rva":118376,"/size":27,"/vaddr":6442569320,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2147942487>,Valid<2147942414>,Valid<2289696769>,Valid<2289696773>,Valid<2289435004>,Valid<2289762306>,Valid<2289696802>,Valid<2289436778>,Valid<2289436794>,Valid<2289696805>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,DXGIContractHrBase>::operator long"}
 {"/rva":526400,"/size":0,"/vaddr":6442977344,"@id":"Microsoft_Windows_DXGIHandle"}
 {"/rva":393600,"/size":0,"/vaddr":6442844544,"@id":"__imp_DelayLoadFailureHook"}
 {"/rva":393944,"/size":0,"/vaddr":6442844888,"@id":"__imp_QueryPerformanceFrequency"}
-{"/rva":134884,"/size":164,"/vaddr":6442585828,"@id":"_onexit"}
+{"/rva":145652,"/size":164,"/vaddr":6442596596,"@id":"_onexit"}
 {"/rva":393760,"/size":0,"/vaddr":6442844704,"@id":"api-ms-win-core-heap-l2-1-0_NULL_THUNK_DATA"}

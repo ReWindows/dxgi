@@ -5,6 +5,5 @@
 {"@id":"?ConvertInvalidPresentCountToZero@CDXGISwapChain@@IEBAII@Z","symbol_ids":["?ConvertInvalidPresentCountToZero@CDXGISwapChain@@IEBAII@Z"]}
 {"@id":"?FindClosestMatchingMode@CDXGIOutput@@UEAAJPEBUDXGI_MODE_DESC@@PEAU2@PEAUIUnknown@@@Z","symbol_ids":["?FindClosestMatchingMode@CDXGIOutput@@UEAAJPEBUDXGI_MODE_DESC@@PEAU2@PEAUIUnknown@@@Z"]}
 {"@id":"?GetPrivateData@CD3D12Resource@@UEAAJAEBU_GUID@@PEAIPEAX@Z","symbol_ids":["?GetPrivateData@CD3D12Resource@@UEAAJAEBU_GUID@@PEAIPEAX@Z"]}
-{"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$10","symbol_ids":["`CD3D12Device::CD3D12Device'::`1'::dtor$10"]}
 {"@id":"`CDXGISwapChain::~CDXGISwapChain'::`1'::dtor$3","symbol_ids":["`CDXGISwapChain::~CDXGISwapChain'::`1'::dtor$3"]}
 {"@id":"`std::_List_buy<NotificationRegistry::NotificationRecord,std::allocator<NotificationRegistry::NotificationRecord> >::_Buynode<NotificationRegistry::NotificationRecord const & __ptr64>'::`1'::catch$0","symbol_ids":["`std::_List_buy<NotificationRegistry::NotificationRecord,std::allocator<NotificationRegistry::NotificationRecord> >::_Buynode<NotificationRegistry::NotificationRecord const & __ptr64>'::`1'::catch$0"]}

@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":240456,"/size":272,"@id":"??$StretchScanline@$0FH@$0BM@@@YAXPEAEII0II@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":247216,"/size":71,"@id":"??$_Uninit_def_fill_n@PEAUDISPLAYCONFIG_MODE_INFO@@_KV?$allocator@UDISPLAYCONFIG_MODE_INFO@@@std@@U1@@std@@YAXPEAUDISPLAYCONFIG_MODE_INFO@@_KAEAU?$_Wrap_alloc@V?$allocator@UDISPLAYCONFIG_MODE_INFO@@@std@@@0@0U_Nonscalar_ptr_iterator_tag@0@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":118016,"/size":252,"@id":"?GetModuleInfo@@YA_NPEADPEA_K1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":122164,"/size":148,"@id":"?QueryMaximizedWindowedModeFromGameConfigStore@@YA_NPEAUIGameConfigStore@ExecutionModel@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25112,"/size":100,"@id":"?_Buynode0@?$_List_alloc@$0A@U?$_List_base_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@V?$allocator@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@2@@std@@@std@@QEAAPEAU?$_List_node@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@PEAX@2@PEAU32@0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":23652,"/size":82,"@id":"?_Hashval@?$_Hash@V?$_Umap_traits@USGuid@@VCPrivateData@@V?$_Uhash_compare@USGuid@@V?$hash@USGuid@@@std@@U?$equal_to@USGuid@@@3@@std@@V?$allocator@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@4@$0A@@std@@@std@@IEBA_KAEBUSGuid@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":133084,"/size":612,"@id":"_CRT_INIT"}
-{"/cfg_edges":[],"/instructions":[],"/rva":147458,"/size":19,"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$7"}
-{"/cfg_edges":[],"/instructions":[],"/rva":143018,"/size":122,"@id":"`CDXGIFactory::CreateSoftwareAdapter'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":232509,"/size":12,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIOutput5>::SetPrivateDataHelper'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":150487,"/size":16,"@id":"`CDXGISwapChain::CPrepWin32Sentinel::CPrepWin32Sentinel'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":292060,"/size":51,"@id":"`std::_Uninit_fill_n<SAdapterDesc * __ptr64,unsigned __int64,SAdapterDesc,std::allocator<SAdapterDesc>,SAdapterDesc>'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":235952,"/size":272,"@id":"??$StretchScanline@$0FH@$0BM@@@YAXPEAEII0II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":242704,"/size":71,"@id":"??$_Uninit_def_fill_n@PEAUDISPLAYCONFIG_MODE_INFO@@_KV?$allocator@UDISPLAYCONFIG_MODE_INFO@@@std@@U1@@std@@YAXPEAUDISPLAYCONFIG_MODE_INFO@@_KAEAU?$_Wrap_alloc@V?$allocator@UDISPLAYCONFIG_MODE_INFO@@@std@@@0@0U_Nonscalar_ptr_iterator_tag@0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127712,"/size":252,"@id":"?GetModuleInfo@@YA_NPEADPEA_K1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":131996,"/size":148,"@id":"?QueryMaximizedWindowedModeFromGameConfigStore@@YA_NPEAUIGameConfigStore@ExecutionModel@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27832,"/size":100,"@id":"?_Buynode0@?$_List_alloc@$0A@U?$_List_base_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@V?$allocator@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@2@@std@@@std@@QEAAPEAU?$_List_node@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@PEAX@2@PEAU32@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26244,"/size":82,"@id":"?_Hashval@?$_Hash@V?$_Umap_traits@USGuid@@VCPrivateData@@V?$_Uhash_compare@USGuid@@V?$hash@USGuid@@@std@@U?$equal_to@USGuid@@@3@@std@@V?$allocator@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@4@$0A@@std@@@std@@IEBA_KAEBUSGuid@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":143852,"/size":612,"@id":"_CRT_INIT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":158146,"/size":19,"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$7"}
+{"/cfg_edges":[],"/instructions":[],"/rva":153786,"/size":122,"@id":"`CDXGIFactory::CreateSoftwareAdapter'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":228013,"/size":12,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIOutput5>::SetPrivateDataHelper'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":161159,"/size":16,"@id":"`CDXGISwapChain::CPrepWin32Sentinel::CPrepWin32Sentinel'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":288492,"/size":51,"@id":"`std::_Uninit_fill_n<SAdapterDesc * __ptr64,unsigned __int64,SAdapterDesc,std::allocator<SAdapterDesc>,SAdapterDesc>'::`1'::catch$0"}

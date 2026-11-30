@@ -1,14 +1,13 @@
-{"/rva":451808,"/size":0,"/vaddr":6442902752,"@id":"??_C@_0BE@JKNEJPPI@ASTC_8X6_UNORM_SRGB?$AA@"}
-{"/rva":398112,"/size":0,"/vaddr":6442849056,"@id":"??_C@_0BF@GADNDGCJ@SetupDiGetClassDevsW?$AA@"}
-{"/rva":140624,"/size":0,"/vaddr":6442591568,"@id":"?AddRef@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@W7EAAKXZ"}
-{"/rva":142048,"/size":0,"/vaddr":6442592992,"@id":"?GetUsage@?$CDXGIResourceImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter3@@@@UEAAJPEAI@Z"}
+{"/rva":452112,"/size":0,"/vaddr":6442903056,"@id":"??_C@_0BE@JKNEJPPI@ASTC_8X6_UNORM_SRGB?$AA@"}
+{"/rva":398096,"/size":0,"/vaddr":6442849040,"@id":"??_C@_0BF@GADNDGCJ@SetupDiGetClassDevsW?$AA@"}
+{"/rva":151376,"/size":0,"/vaddr":6442602320,"@id":"?AddRef@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@W7EAAKXZ"}
+{"/rva":151920,"/size":0,"/vaddr":6442602864,"@id":"?GetUsage@?$CDXGIResourceImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter3@@@@UEAAJPEAI@Z"}
 {"/rva":534736,"/size":0,"/vaddr":6442985680,"@id":"?IDHOT_CTRL_SNAPDESKTOP@@3HB"}
-{"/procedure_size":559,"/rva":43652,"/size":559,"/vaddr":6442494596,"@id":"CDXGIAdapter::SetOrdinalAndTakeRef"}
-{"/procedure_size":103,"/rva":114964,"/size":103,"/vaddr":6442565908,"@id":"CDXGISwapChain::CPrepWin32Sentinel::PrepUser"}
-{"/rva":437608,"/size":0,"/vaddr":6442888552,"@id":"IDXGIAdapter_EnumOutputs2_Start"}
-{"/rva":413408,"/size":0,"/vaddr":6442864352,"@id":"_GUID_0ec870a6_5d7e_4c22_8cfc_5baae07616ed"}
-{"/rva":517324,"/size":0,"/vaddr":6442968268,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-file-l1-2-1"}
-{"/procedure_size":37,"/rva":385600,"/size":37,"/vaddr":6442836544,"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIFactory4>::SetPrivateDataHelper'::`1'::catch$1"}
-{"/procedure_size":12,"/rva":362116,"/size":12,"/vaddr":6442813060,"@id":"`CDelegatingUseCountedObject<CD3D12Resource>::CDelegatingUseCountedObject<CD3D12Resource>'::`1'::dtor$0"}
-{"/procedure_size":338,"/rva":26924,"/size":338,"/vaddr":6442477868,"@id":"std::_Sort<CDXGIEnumeratedMode * __ptr64,__int64,std::less<CDXGIModeDesc> >"}
-{"/procedure_size":111,"/rva":17708,"/size":111,"/vaddr":6442468652,"@id":"std::map<_LUID,bool,std::less<_LUID>,std::allocator<std::pair<_LUID const ,bool> > >::operator[]"}
+{"/procedure_size":559,"/rva":46228,"/size":559,"/vaddr":6442497172,"@id":"CDXGIAdapter::SetOrdinalAndTakeRef"}
+{"/procedure_size":103,"/rva":124792,"/size":103,"/vaddr":6442575736,"@id":"CDXGISwapChain::CPrepWin32Sentinel::PrepUser"}
+{"/rva":438560,"/size":0,"/vaddr":6442889504,"@id":"IDXGIAdapter_EnumOutputs2_Start"}
+{"/rva":413832,"/size":0,"/vaddr":6442864776,"@id":"_GUID_0ec870a6_5d7e_4c22_8cfc_5baae07616ed"}
+{"/rva":516860,"/size":0,"/vaddr":6442967804,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-file-l1-2-1"}
+{"/procedure_size":12,"/rva":359044,"/size":12,"/vaddr":6442809988,"@id":"`CDelegatingUseCountedObject<CD3D12Resource>::CDelegatingUseCountedObject<CD3D12Resource>'::`1'::dtor$0"}
+{"/procedure_size":338,"/rva":29644,"/size":338,"/vaddr":6442480588,"@id":"std::_Sort<CDXGIEnumeratedMode * __ptr64,__int64,std::less<CDXGIModeDesc> >"}
+{"/procedure_size":111,"/rva":20316,"/size":111,"/vaddr":6442471260,"@id":"std::map<_LUID,bool,std::less<_LUID>,std::allocator<std::pair<_LUID const ,bool> > >::operator[]"}

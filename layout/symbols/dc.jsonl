@@ -1,15 +1,15 @@
-{"/rva":290812,"/size":919,"/vaddr":6442741756,"@id":"??$_Unguarded_partition@PEAUSAdapterDesc@@@std@@YA?AU?$pair@PEAUSAdapterDesc@@PEAU1@@0@PEAUSAdapterDesc@@0@Z"}
-{"/rva":404352,"/size":0,"/vaddr":6442855296,"@id":"??_7?$CMTUseCountedObject@VCDXGISwapChain@@@@6BIDXGISwapChainMedia@@@"}
-{"/rva":410384,"/size":0,"/vaddr":6442861328,"@id":"??_C@_0BA@PFFCAOFK@no?5buffer?5space?$AA@"}
-{"/rva":413304,"/size":0,"/vaddr":6442864248,"@id":"??_C@_0BN@OEIKNGKM@OsThunkDDIGetDisplayModeList?$AA@"}
-{"/rva":345104,"/size":64,"/vaddr":6442796048,"@id":"?UCEstablishCyclicReferences@CPublicUseCountWatcher@@UEAAXXZ"}
-{"/rva":438408,"/size":0,"/vaddr":6442889352,"@id":"IDXGISwapChainPartner_SetColorSpace_Stop"}
-{"/procedure_size":27,"/rva":381635,"/size":27,"/vaddr":6442832579,"@id":"`ATL::CComObject<CDXGILightweightDevice>::CreateInstance'::`1'::catch$0"}
-{"/procedure_size":16,"/rva":362954,"/size":16,"/vaddr":6442813898,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$4"}
-{"/procedure_size":19,"/rva":147439,"/size":19,"/vaddr":6442598383,"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$6"}
-{"/procedure_size":12,"/rva":356484,"/size":12,"/vaddr":6442807428,"@id":"`CDXGIFactory::CreateSwapPoolInternal'::`1'::dtor$1"}
-{"/procedure_size":12,"/rva":146221,"/size":12,"/vaddr":6442597165,"@id":"`CDXGIFactory::MakeWindowAssociation'::`1'::dtor$2"}
-{"/procedure_size":12,"/rva":151049,"/size":12,"/vaddr":6442601993,"@id":"`GameConfigStore::~GameConfigStore'::`1'::dtor$0"}
-{"/procedure_size":32,"/rva":151067,"/size":32,"/vaddr":6442602011,"@id":"`std::_Tree_alloc<0,std::_Tree_base_types<std::pair<_LUID const ,bool>,std::allocator<std::pair<_LUID const ,bool> > > >::_Buyheadnode'::`1'::catch$0"}
-{"/procedure_size":32,"/rva":150672,"/size":32,"/vaddr":6442601616,"@id":"`std::vector<_D3DKMT_ADAPTERINFO,std::allocator<_D3DKMT_ADAPTERINFO> >::resize'::`1'::catch$0"}
-{"/procedure_size":32,"/rva":392600,"/size":32,"/vaddr":6442843544,"@id":"`std::vector<std::pair<unsigned int,SOutputDesc>,std::allocator<std::pair<unsigned int,SOutputDesc> > >::_Reallocate'::`1'::catch$0"}
+{"/rva":287244,"/size":919,"/vaddr":6442738188,"@id":"??$_Unguarded_partition@PEAUSAdapterDesc@@@std@@YA?AU?$pair@PEAUSAdapterDesc@@PEAU1@@0@PEAUSAdapterDesc@@0@Z"}
+{"/rva":404328,"/size":0,"/vaddr":6442855272,"@id":"??_7?$CMTUseCountedObject@VCDXGISwapChain@@@@6BIDXGISwapChainMedia@@@"}
+{"/rva":410352,"/size":0,"/vaddr":6442861296,"@id":"??_C@_0BA@PFFCAOFK@no?5buffer?5space?$AA@"}
+{"/rva":413728,"/size":0,"/vaddr":6442864672,"@id":"??_C@_0BN@OEIKNGKM@OsThunkDDIGetDisplayModeList?$AA@"}
+{"/rva":342048,"/size":64,"/vaddr":6442792992,"@id":"?UCEstablishCyclicReferences@CPublicUseCountWatcher@@UEAAXXZ"}
+{"/rva":439344,"/size":0,"/vaddr":6442890288,"@id":"IDXGISwapChainPartner_SetColorSpace_Stop"}
+{"/procedure_size":27,"/rva":378627,"/size":27,"/vaddr":6442829571,"@id":"`ATL::CComObject<CDXGILightweightDevice>::CreateInstance'::`1'::catch$0"}
+{"/procedure_size":16,"/rva":359866,"/size":16,"/vaddr":6442810810,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$4"}
+{"/procedure_size":19,"/rva":158127,"/size":19,"/vaddr":6442609071,"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$6"}
+{"/procedure_size":12,"/rva":353428,"/size":12,"/vaddr":6442804372,"@id":"`CDXGIFactory::CreateSwapPoolInternal'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":156909,"/size":12,"/vaddr":6442607853,"@id":"`CDXGIFactory::MakeWindowAssociation'::`1'::dtor$2"}
+{"/procedure_size":12,"/rva":161681,"/size":12,"/vaddr":6442612625,"@id":"`GameConfigStore::~GameConfigStore'::`1'::dtor$0"}
+{"/procedure_size":32,"/rva":161699,"/size":32,"/vaddr":6442612643,"@id":"`std::_Tree_alloc<0,std::_Tree_base_types<std::pair<_LUID const ,bool>,std::allocator<std::pair<_LUID const ,bool> > > >::_Buyheadnode'::`1'::catch$0"}
+{"/procedure_size":32,"/rva":161344,"/size":32,"/vaddr":6442612288,"@id":"`std::vector<_D3DKMT_ADAPTERINFO,std::allocator<_D3DKMT_ADAPTERINFO> >::resize'::`1'::catch$0"}
+{"/procedure_size":32,"/rva":389144,"/size":32,"/vaddr":6442840088,"@id":"`std::vector<std::pair<unsigned int,SOutputDesc>,std::allocator<std::pair<unsigned int,SOutputDesc> > >::_Reallocate'::`1'::catch$0"}

@@ -1,15 +1,15 @@
-{"/rva":237680,"/size":176,"/vaddr":6442688624,"@id":"??$StretchScanline@$0BI@$0BI@@@YAXPEAEII0II@Z"}
-{"/rva":443656,"/size":0,"/vaddr":6442894600,"@id":"??_C@_0CG@KHGPOPBI@DXGI?5Error?5?$CF08x?3?5?$CI?$CFd?$EA?$CFd?$CJ?5at?5?$CFp?5?9@"}
-{"/rva":449648,"/size":0,"/vaddr":6442900592,"@id":"??_C@_0O@FNPAAKMJ@R8G8B8A8_UINT?$AA@"}
-{"/rva":446616,"/size":0,"/vaddr":6442897560,"@id":"??_C@_1BG@CFPHFOIE@?$AAk?$AAi?$AAn?$AAe?$AAc?$AAt?$AAF?$AAa?$AAc?$AAe?$AA?$AA@"}
-{"/rva":142480,"/size":0,"/vaddr":6442593424,"@id":"?QueryInterface@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":37856,"/size":0,"/vaddr":6442488800,"@id":"?UCBreakCyclicReferences@CD3D12Resource@@UEAAXXZ"}
-{"/rva":228568,"/size":161,"/vaddr":6442679512,"@id":"?_Reallocate@?$vector@EV?$allocator@E@std@@@std@@IEAAX_K@Z"}
+{"/rva":233176,"/size":176,"/vaddr":6442684120,"@id":"??$StretchScanline@$0BI@$0BI@@@YAXPEAEII0II@Z"}
+{"/rva":444184,"/size":0,"/vaddr":6442895128,"@id":"??_C@_0CG@KHGPOPBI@DXGI?5Error?5?$CF08x?3?5?$CI?$CFd?$EA?$CFd?$CJ?5at?5?$CFp?5?9@"}
+{"/rva":449952,"/size":0,"/vaddr":6442900896,"@id":"??_C@_0O@FNPAAKMJ@R8G8B8A8_UINT?$AA@"}
+{"/rva":447144,"/size":0,"/vaddr":6442898088,"@id":"??_C@_1BG@CFPHFOIE@?$AAk?$AAi?$AAn?$AAe?$AAc?$AAt?$AAF?$AAa?$AAc?$AAe?$AA?$AA@"}
+{"/rva":153248,"/size":0,"/vaddr":6442604192,"@id":"?QueryInterface@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":40432,"/size":0,"/vaddr":6442491376,"@id":"?UCBreakCyclicReferences@CD3D12Resource@@UEAAXXZ"}
+{"/rva":224072,"/size":161,"/vaddr":6442675016,"@id":"?_Reallocate@?$vector@EV?$allocator@E@std@@@std@@IEAAX_K@Z"}
 {"/rva":524416,"/size":0,"/vaddr":6442975360,"@id":"?g_CompatStringCache@@3V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@A"}
-{"/rva":229008,"/size":121,"/vaddr":6442679952,"@id":"?resize@?$vector@EV?$allocator@E@std@@@std@@QEAAX_K@Z"}
-{"/procedure_size":179,"/rva":70420,"/size":179,"/vaddr":6442521364,"@id":"CDXGIFactory::FinalConstruct"}
-{"/procedure_size":159,"/rva":116332,"/size":159,"/vaddr":6442567276,"@id":"CDXGIModeDesc::CDXGIModeDesc"}
-{"/rva":455192,"/size":0,"/vaddr":6442906136,"@id":"_GUID_45d64a29_a63e_4cb6_b498_5781d298cb4f"}
+{"/rva":224512,"/size":121,"/vaddr":6442675456,"@id":"?resize@?$vector@EV?$allocator@E@std@@@std@@QEAAX_K@Z"}
+{"/procedure_size":179,"/rva":73716,"/size":179,"/vaddr":6442524660,"@id":"CDXGIFactory::FinalConstruct"}
+{"/procedure_size":159,"/rva":126156,"/size":159,"/vaddr":6442577100,"@id":"CDXGIModeDesc::CDXGIModeDesc"}
+{"/rva":455288,"/size":0,"/vaddr":6442906232,"@id":"_GUID_45d64a29_a63e_4cb6_b498_5781d298cb4f"}
 {"/rva":394872,"/size":0,"/vaddr":6442845816,"@id":"__imp_RtlLookupFunctionEntry"}
 {"/procedure_size":31,"/rva":4256,"/size":31,"/vaddr":6442455200,"@id":"`dynamic initializer for 'IDHOT_CTRL_SNAPDESKTOP''"}
-{"/procedure_size":32,"/rva":146097,"/size":32,"/vaddr":6442597041,"@id":"`std::vector<SAdapterDesc,std::allocator<SAdapterDesc> >::_Reallocate'::`1'::catch$0"}
+{"/procedure_size":32,"/rva":156785,"/size":32,"/vaddr":6442607729,"@id":"`std::vector<SAdapterDesc,std::allocator<SAdapterDesc> >::_Reallocate'::`1'::catch$0"}

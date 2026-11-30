@@ -3,6 +3,7 @@
 {"@id":"?ETWRundown@CLazyModule@@QEAAXXZ","symbol_ids":["?ETWRundown@CLazyModule@@QEAAXXZ"]}
 {"@id":"?InternalUCQueryInterface@@YAJPEAXPEBU_ATL_INTMAP_ENTRY@ATL@@KAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?InternalUCQueryInterface@@YAJPEAXPEBU_ATL_INTMAP_ENTRY@ATL@@KAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?ReleaseLock@?$CLockedIndirectFactoryChild@VCDXGIOutput@@@@UEAAXXZ","symbol_ids":["?ReleaseLock@?$CLockedIndirectFactoryChild@VCDXGIOutput@@@@UEAAXXZ"]}
+{"@id":"?SetPrivateData@CDXGIFactory@@UEAAJAEBU_GUID@@IPEBX@Z","symbol_ids":["?SetPrivateData@CDXGIFactory@@UEAAJAEBU_GUID@@IPEBX@Z"]}
 {"@id":"?WorkerThread@CDXGIMutexInSeparateThread@@KAKPEAX@Z","symbol_ids":["?WorkerThread@CDXGIMutexInSeparateThread@@KAKPEAX@Z"]}
 {"@id":"_XcptFilter","symbol_ids":["_XcptFilter"]}
 {"@id":"`CDXGIAdapter::CheckInterfaceSupport'::`1'::catch$0","symbol_ids":["`CDXGIAdapter::CheckInterfaceSupport'::`1'::catch$0"]}

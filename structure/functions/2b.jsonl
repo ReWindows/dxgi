@@ -1,6 +1,7 @@
 {"@id":"??$_Remove_if@PEAUCDXGIEnumeratedMode@@V?$unary_negate@V?$binder2nd@V?$pointer_to_binary_function@VCDXGIModeDesc@@V1@_NP6A_NAEBV1@0@Z@std@@@std@@@std@@@std@@YAPEAUCDXGIEnumeratedMode@@PEAU1@0V?$unary_negate@V?$binder2nd@V?$pointer_to_binary_function@VCDXGIModeDesc@@V1@_NP6A_NAEBV1@0@Z@std@@@std@@@0@@Z","symbol_ids":["??$_Remove_if@PEAUCDXGIEnumeratedMode@@V?$unary_negate@V?$binder2nd@V?$pointer_to_binary_function@VCDXGIModeDesc@@V1@_NP6A_NAEBV1@0@Z@std@@@std@@@std@@@std@@YAPEAUCDXGIEnumeratedMode@@PEAU1@0V?$unary_negate@V?$binder2nd@V?$pointer_to_binary_function@VCDXGIModeDesc@@V1@_NP6A_NAEBV1@0@Z@std@@@std@@@0@@Z"]}
 {"@id":"??0CETWEvent_IDXGIOutput_GetDisplaySurfaceData@@QEAA@PEAXPEAUIDXGISurface@@@Z","symbol_ids":["??0CETWEvent_IDXGIOutput_GetDisplaySurfaceData@@QEAA@PEAXPEAUIDXGISurface@@@Z"]}
 {"@id":"?FillModeDescFromDesktopWithKernel@CDXGIOutput@@QEAAXPEAUDXGI_MODE_DESC1@@PEAW4DXGI_MODE_ROTATION@@@Z","symbol_ids":["?FillModeDescFromDesktopWithKernel@CDXGIOutput@@QEAAXPEAUDXGI_MODE_DESC1@@PEAW4DXGI_MODE_ROTATION@@@Z","CDXGIOutput::FillModeDescFromDesktopWithKernel"]}
+{"@id":"?IsHMD@CDXGISwapChain@@QEBA_NXZ","symbol_ids":["?IsHMD@CDXGISwapChain@@QEBA_NXZ"]}
 {"@id":"?WaitForVBlank@CDXGIOutput@@UEAAJXZ","symbol_ids":["?WaitForVBlank@CDXGIOutput@@UEAAJXZ","CDXGIOutput::WaitForVBlank"]}
 {"@id":"?equivalent@error_category@std@@UEBA_NHAEBVerror_condition@2@@Z","symbol_ids":["?equivalent@error_category@std@@UEBA_NHAEBVerror_condition@2@@Z"]}
 {"@id":"Template_pqpp","symbol_ids":["Template_pqpp"]}

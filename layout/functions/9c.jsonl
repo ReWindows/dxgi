@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":54116,"/size":30,"@id":"??$_Uninit_move@PEAUSOutputDesc@@PEAU1@V?$allocator@USOutputDesc@@@std@@U1@@std@@YAPEAUSOutputDesc@@PEAU1@00AEAU?$_Wrap_alloc@V?$allocator@USOutputDesc@@@std@@@0@0U_Nonscalar_ptr_iterator_tag@0@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":52996,"/size":284,"@id":"??0CDXGIBaseAdapter@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":218128,"/size":28,"@id":"??1?$unique_ptr@UIDXGIResource@@U?$unique_usecntptr_deleter@UIDXGIResource@@@@@std@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":214828,"/size":48,"@id":"?SetPreviousBackBufferInitialized@CDXGISwapChain@@IEAAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":352256,"/size":140,"@id":"?VideoMemoryBudgetCallback@@YAJU_WNF_STATE_NAME@@KPEAU_WNF_TYPE_ID@@PEAXPEBXK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":132272,"/size":32,"@id":"?equivalent@error_category@std@@UEBA_NAEBVerror_code@2@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":294395,"/size":12,"@id":"`CDXGIFactory::ApplicationPresentationMode'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":262782,"/size":12,"@id":"`CDXGIOutput::FillModeDescFromDesktopWithQDC'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":142864,"/size":12,"@id":"`CDXGISwapChain::FlipPresentToDWM'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":148654,"/size":68,"@id":"`CDXGISwapChain::SetFullscreenState'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":290612,"/size":12,"@id":"`std::_Pop_heap_0<SAdapterDesc * __ptr64,SAdapterDesc>'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56692,"/size":30,"@id":"??$_Uninit_move@PEAUSOutputDesc@@PEAU1@V?$allocator@USOutputDesc@@@std@@U1@@std@@YAPEAUSOutputDesc@@PEAU1@00AEAU?$_Wrap_alloc@V?$allocator@USOutputDesc@@@std@@@0@0U_Nonscalar_ptr_iterator_tag@0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55572,"/size":284,"@id":"??0CDXGIBaseAdapter@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213636,"/size":28,"@id":"??1?$unique_ptr@UIDXGIResource@@U?$unique_usecntptr_deleter@UIDXGIResource@@@@@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210376,"/size":48,"@id":"?SetPreviousBackBufferInitialized@CDXGISwapChain@@IEAAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":349200,"/size":140,"@id":"?VideoMemoryBudgetCallback@@YAJU_WNF_STATE_NAME@@KPEAU_WNF_TYPE_ID@@PEAXPEBXK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":143040,"/size":32,"@id":"?equivalent@error_category@std@@UEBA_NAEBVerror_code@2@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":290875,"/size":12,"@id":"`CDXGIFactory::ApplicationPresentationMode'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":258270,"/size":12,"@id":"`CDXGIOutput::FillModeDescFromDesktopWithQDC'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":153632,"/size":12,"@id":"`CDXGISwapChain::FlipPresentToDWM'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":159326,"/size":68,"@id":"`CDXGISwapChain::SetFullscreenState'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":287044,"/size":12,"@id":"`std::_Pop_heap_0<SAdapterDesc * __ptr64,SAdapterDesc>'::`1'::dtor$0"}

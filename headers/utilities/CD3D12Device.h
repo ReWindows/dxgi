@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 57 member(s).
+// Reconstructed from dxgi.dll by Windissect. 58 member(s).
 class CD3D12Device {
 public:
     class ObjectLock;
@@ -173,6 +173,9 @@ private:
     // Category: Method | Source: PDB Internal
     // Symbol: ?EnsureCommandList@CD3D12Device@@AEAAXW4QueueType@1@@Z
     void EnsureCommandList(int);
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?GetPerQueueTypeData@CD3D12Device@@AEAAAEAUSPerQueueTypeData@1@W4QueueType@1@@Z
+    WindissectOpaque & GetPerQueueTypeData(int);
     // Category: Method | Source: PDB Internal
     // Symbol: ?InitCommandList@CD3D12Device@@AEAAXIW4QueueType@1@@Z
     void InitCommandList(unsigned int, int);

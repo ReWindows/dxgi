@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":116096,"/size":16,"@id":"??$UnspecifiedDMF@$01@@YA_NAEBVCDXGIModeDesc@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":315100,"/size":196,"@id":"??0CETWEvent_IDXGISwapChain_ResizeTarget@@QEAA@PEAXPEBUDXGI_MODE_DESC@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":140688,"/size":16,"@id":"?AddRef@?$CMTUseCountedObject@VCDXGISwapChain@@@@WDI@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":349748,"/size":288,"@id":"?EvaluatePathCandidate@@YA?AW4PATH_CANDIDATE_EVALUATION@@PEBD0PEA_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":52544,"/size":286,"@id":"?GetDesc@CDXGIBaseAdapter@@UEAAJPEAUDXGI_ADAPTER_DESC@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":272368,"/size":160,"@id":"?SetGamma@CDXGIOutput@@IEAAJI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":232457,"/size":12,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIOutput5>::SetPrivateDataHelper'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":149001,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":125920,"/size":16,"@id":"??$UnspecifiedDMF@$01@@YA_NAEBVCDXGIModeDesc@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":312252,"/size":196,"@id":"??0CETWEvent_IDXGISwapChain_ResizeTarget@@QEAA@PEAXPEBUDXGI_MODE_DESC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":151440,"/size":16,"@id":"?AddRef@?$CMTUseCountedObject@VCDXGISwapChain@@@@WDI@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":346692,"/size":288,"@id":"?EvaluatePathCandidate@@YA?AW4PATH_CANDIDATE_EVALUATION@@PEBD0PEA_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55120,"/size":286,"@id":"?GetDesc@CDXGIBaseAdapter@@UEAAJPEAUDXGI_ADAPTER_DESC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":267856,"/size":160,"@id":"?SetGamma@CDXGIOutput@@IEAAJI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":227961,"/size":12,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIOutput5>::SetPrivateDataHelper'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":159673,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$3"}

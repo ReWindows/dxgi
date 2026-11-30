@@ -1,18 +1,17 @@
-{"/rva":362136,"/size":172,"/vaddr":6442813080,"@id":"??0?$CUseCountedObject@VCD3D12Resource@@@@QEAA@PEAXAEBUTConstructorArgs@CD3D12Resource@@PEAUID3D12LayeredDevice@@AEBU_GUID@@PEAPEAX@Z"}
-{"/rva":442352,"/size":0,"/vaddr":6442893296,"@id":"??_7?$CComObject@VCDXGILightweightDevice@@@ATL@@6B@"}
-{"/rva":401752,"/size":0,"/vaddr":6442852696,"@id":"??_C@_0BC@BIKDFCBM@SdbInitDatabaseEx?$AA@"}
-{"/rva":399840,"/size":0,"/vaddr":6442850784,"@id":"??_C@_0CA@MFMGDCBA@D3DKMTOpenSynchronizationObject?$AA@"}
-{"/rva":446640,"/size":0,"/vaddr":6442897584,"@id":"??_C@_1CA@CAHJKGDE@?$AAs?$AAh?$AAe?$AAl?$AAl?$AAE?$AAx?$AAp?$AAe?$AAr?$AAi?$AAe?$AAn?$AAc?$AAe?$AA?$AA@"}
-{"/rva":142000,"/size":16,"/vaddr":6442592944,"@id":"?AddRef@?$CMTUseCountedObject@VCDXGISwapPool@@@@WDA@EAAKXZ"}
-{"/rva":357052,"/size":898,"/vaddr":6442807996,"@id":"?PresentBlits@CDXGISwapPool@@QEAAXIPEBQEAUIDXGISwapBuffer@@PEBUtagPOINT@@0PEBUtagRECT@@_K_N@Z"}
-{"/rva":376880,"/size":0,"/vaddr":6442827824,"@id":"?QueryInterface@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":360060,"/size":589,"/vaddr":6442811004,"@id":"?SetPrivateDataHelper@?$CDXGIUseCountedObjectImpl@UILockOwner@@UIDXGISwapPool@@@@IEAAJAEBU_GUID@@IPEBXI@Z"}
-{"/rva":142624,"/size":16,"/vaddr":6442593568,"@id":"?SetPrivateDataInterface@CD3D12Resource@@W7EAAJAEBU_GUID@@PEBUIUnknown@@@Z"}
-{"/rva":435528,"/size":0,"/vaddr":6442886472,"@id":"?_TlgEvent@?5??LogDllAttachEvent@CTelemetryHelper@@QEAAXXZ@4U<unnamed-type-_TlgEvent>@?5??12@QEAAXXZ@B"}
-{"/procedure_size":15,"/rva":8420,"/size":15,"/vaddr":6442459364,"@id":"CDXGISwapChain::HybridDirectFlipMode"}
-{"/rva":438856,"/size":0,"/vaddr":6442889800,"@id":"CreateDXGIFactory_Stop"}
-{"/rva":438920,"/size":0,"/vaddr":6442889864,"@id":"IDXGISwapChain_SetMaximumFrameLatency_Stop"}
+{"/rva":359064,"/size":172,"/vaddr":6442810008,"@id":"??0?$CUseCountedObject@VCD3D12Resource@@@@QEAA@PEAXAEBUTConstructorArgs@CD3D12Resource@@PEAUID3D12LayeredDevice@@AEBU_GUID@@PEAPEAX@Z"}
+{"/rva":442888,"/size":0,"/vaddr":6442893832,"@id":"??_7?$CComObject@VCDXGILightweightDevice@@@ATL@@6B@"}
+{"/rva":401736,"/size":0,"/vaddr":6442852680,"@id":"??_C@_0BC@BIKDFCBM@SdbInitDatabaseEx?$AA@"}
+{"/rva":399824,"/size":0,"/vaddr":6442850768,"@id":"??_C@_0CA@MFMGDCBA@D3DKMTOpenSynchronizationObject?$AA@"}
+{"/rva":447168,"/size":0,"/vaddr":6442898112,"@id":"??_C@_1CA@CAHJKGDE@?$AAs?$AAh?$AAe?$AAl?$AAl?$AAE?$AAx?$AAp?$AAe?$AAr?$AAi?$AAe?$AAn?$AAc?$AAe?$AA?$AA@"}
+{"/rva":152800,"/size":16,"/vaddr":6442603744,"@id":"?AddRef@?$CMTUseCountedObject@VCDXGISwapPool@@@@WDA@EAAKXZ"}
+{"/rva":353980,"/size":898,"/vaddr":6442804924,"@id":"?PresentBlits@CDXGISwapPool@@QEAAXIPEBQEAUIDXGISwapBuffer@@PEBUtagPOINT@@0PEBUtagRECT@@_K_N@Z"}
+{"/rva":373872,"/size":0,"/vaddr":6442824816,"@id":"?QueryInterface@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":356988,"/size":589,"/vaddr":6442807932,"@id":"?SetPrivateDataHelper@?$CDXGIUseCountedObjectImpl@UILockOwner@@UIDXGISwapPool@@@@IEAAJAEBU_GUID@@IPEBXI@Z"}
+{"/rva":153392,"/size":16,"/vaddr":6442604336,"@id":"?SetPrivateDataInterface@CD3D12Resource@@W7EAAJAEBU_GUID@@PEBUIUnknown@@@Z"}
+{"/rva":436472,"/size":0,"/vaddr":6442887416,"@id":"?_TlgEvent@?5??LogDllAttachEvent@CTelemetryHelper@@QEAAXXZ@4U<unnamed-type-_TlgEvent>@?5??12@QEAAXXZ@B"}
+{"/rva":439776,"/size":0,"/vaddr":6442890720,"@id":"CreateDXGIFactory_Stop"}
+{"/rva":439840,"/size":0,"/vaddr":6442890784,"@id":"IDXGISwapChain_SetMaximumFrameLatency_Stop"}
 {"/rva":395032,"/size":0,"/vaddr":6442845976,"@id":"__guard_check_icall_fptr"}
 {"/rva":393432,"/size":0,"/vaddr":6442844376,"@id":"__imp_UnregisterHotKey"}
-{"/procedure_size":12,"/rva":358955,"/size":12,"/vaddr":6442809899,"@id":"`CDXGISwapPool::PresentNewFrontBuffers'::`1'::dtor$0"}
-{"/procedure_size":539,"/rva":27280,"/size":539,"/vaddr":6442478224,"@id":"std::_Insertion_sort1<CDXGIEnumeratedMode * __ptr64,std::less<CDXGIModeDesc>,CDXGIEnumeratedMode>"}
+{"/procedure_size":12,"/rva":355883,"/size":12,"/vaddr":6442806827,"@id":"`CDXGISwapPool::PresentNewFrontBuffers'::`1'::dtor$0"}
+{"/procedure_size":539,"/rva":30000,"/size":539,"/vaddr":6442480944,"@id":"std::_Insertion_sort1<CDXGIEnumeratedMode * __ptr64,std::less<CDXGIModeDesc>,CDXGIEnumeratedMode>"}

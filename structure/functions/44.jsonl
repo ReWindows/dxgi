@@ -1,4 +1,5 @@
 {"@id":"??1CETWEvent_IDXGIOutput_GetGammaControl@@QEAA@XZ","symbol_ids":["??1CETWEvent_IDXGIOutput_GetGammaControl@@QEAA@XZ"]}
+{"@id":"?CommandListSubmitted@SPerQueueTypeData@CD3D12Device@@QEAAXXZ","symbol_ids":["?CommandListSubmitted@SPerQueueTypeData@CD3D12Device@@QEAAXXZ"]}
 {"@id":"?EnumOutputs@CDXGIAdapter@@UEAAJIPEAPEAUIDXGIOutput@@@Z","symbol_ids":["?EnumOutputs@CDXGIAdapter@@UEAAJIPEAPEAUIDXGIOutput@@@Z","CDXGIAdapter::EnumOutputs"]}
 {"@id":"?FillOutThunks@CDXGIBaseAdapter@@QEBA?AUDXGI_THUNKS_WIN9@@W4DXGI_THUNKS_VERSION@@@Z","symbol_ids":["?FillOutThunks@CDXGIBaseAdapter@@QEBA?AUDXGI_THUNKS_WIN9@@W4DXGI_THUNKS_VERSION@@@Z","CDXGIBaseAdapter::FillOutThunks"]}
 {"@id":"?Init@VideoMemoryBudgetModuleData@@QEAAJXZ","symbol_ids":["?Init@VideoMemoryBudgetModuleData@@QEAAJXZ"]}

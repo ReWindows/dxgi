@@ -1,5 +1,4 @@
 {"@id":"??$EqualDMF@$0A@@@YA_NAEBVCDXGIModeDesc@@0@Z","symbol_ids":["??$EqualDMF@$0A@@@YA_NAEBVCDXGIModeDesc@@0@Z"]}
-{"@id":"??1?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGIFactory4@@@@QEAA@XZ","symbol_ids":["??1?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGIFactory4@@@@QEAA@XZ","CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIFactory4>::~CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIFactory4>"]}
 {"@id":"?LogCreateSwapChainForCoreWindowEvent@CDXGITelemetryHelper@@QEAAXPEBUDXGI_SWAP_CHAIN_DESC1@@PEAPEAUIDXGISwapChain1@@J@Z","symbol_ids":["?LogCreateSwapChainForCoreWindowEvent@CDXGITelemetryHelper@@QEAAXPEBUDXGI_SWAP_CHAIN_DESC1@@PEAPEAUIDXGISwapChain1@@J@Z"]}
 {"@id":"?_Buy@?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@IEAA_N_K@Z","symbol_ids":["?_Buy@?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@IEAA_N_K@Z"]}
 {"@id":"`CDXGISwapChain::FinalConstruct'::`1'::dtor$4","symbol_ids":["`CDXGISwapChain::FinalConstruct'::`1'::dtor$4"]}

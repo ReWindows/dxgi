@@ -1,15 +1,16 @@
-{"/rva":244420,"/size":0,"/vaddr":6442695364,"@id":"??$StretchScanline@$0FH@$0FI@@@YAXPEAEII0II@Z"}
-{"/rva":244420,"/size":0,"/vaddr":6442695364,"@id":"??$StretchScanline@$0FH@$0FL@@@YAXPEAEII0II@Z"}
-{"/rva":410952,"/size":0,"/vaddr":6442861896,"@id":"??_C@_0BO@HACHBEKI@too?5many?5files?5open?5in?5system?$AA@"}
-{"/rva":131360,"/size":0,"/vaddr":6442582304,"@id":"??_Eerror_category@std@@UEAAPEAXI@Z"}
-{"/rva":296512,"/size":384,"/vaddr":6442747456,"@id":"?CreateSwapChain@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC@@PEAPEAUIDXGISwapChain@@@Z"}
-{"/rva":37856,"/size":0,"/vaddr":6442488800,"@id":"?FlushDeletion@CD3D12Device@@UEAAXPEAUIDXGIResource@@PEBQEAU2@IW4DXGI_INTERNAL_FLUSH_DELETION_REASON@@@Z"}
-{"/rva":141056,"/size":16,"/vaddr":6442592000,"@id":"?GetParent@CDXGISwapChain@@WDI@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":374608,"/size":208,"/vaddr":6442825552,"@id":"?OpenSharedResource@CD3D12Device@@UEAAJPEAXHAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":232608,"/size":48,"/vaddr":6442683552,"@id":"?SetPrivateDataInterface@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput5@@@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"}
-{"/rva":312128,"/size":48,"/vaddr":6442763072,"@id":"?UCReleaseUse@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@UEAAKXZ"}
-{"/rva":444480,"/size":0,"/vaddr":6442895424,"@id":"?_entries@?1??_GetEntries@CDXGIIndirectSwapChain@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B"}
-{"/rva":401424,"/size":0,"/vaddr":6442852368,"@id":"_GUID_9b7e4c8f_342c_4106_a19f_4f2704f689f0"}
-{"/procedure_size":12,"/rva":144101,"/size":12,"/vaddr":6442595045,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGISwapChain3>::SetPrivateDataHelper'::`1'::dtor$2"}
-{"/procedure_size":12,"/rva":151239,"/size":12,"/vaddr":6442602183,"@id":"`SwapChainWindowEventHook'::`1'::dtor$0"}
-{"/procedure_size":23,"/rva":247491,"/size":23,"/vaddr":6442698435,"@id":"`std::_Uninit_move<DISPLAYCONFIG_MODE_INFO * __ptr64,DISPLAYCONFIG_MODE_INFO * __ptr64,std::allocator<DISPLAYCONFIG_MODE_INFO>,DISPLAYCONFIG_MODE_INFO>'::`1'::catch$0"}
+{"/rva":239916,"/size":0,"/vaddr":6442690860,"@id":"??$StretchScanline@$0FH@$0FI@@@YAXPEAEII0II@Z"}
+{"/rva":239916,"/size":0,"/vaddr":6442690860,"@id":"??$StretchScanline@$0FH@$0FL@@@YAXPEAEII0II@Z"}
+{"/rva":410920,"/size":0,"/vaddr":6442861864,"@id":"??_C@_0BO@HACHBEKI@too?5many?5files?5open?5in?5system?$AA@"}
+{"/rva":142128,"/size":0,"/vaddr":6442593072,"@id":"??_Eerror_category@std@@UEAAPEAXI@Z"}
+{"/rva":293024,"/size":384,"/vaddr":6442743968,"@id":"?CreateSwapChain@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC@@PEAPEAUIDXGISwapChain@@@Z"}
+{"/rva":40432,"/size":0,"/vaddr":6442491376,"@id":"?FlushDeletion@CD3D12Device@@UEAAXPEAUIDXGIResource@@PEBQEAU2@IW4DXGI_INTERNAL_FLUSH_DELETION_REASON@@@Z"}
+{"/rva":151840,"/size":16,"/vaddr":6442602784,"@id":"?GetParent@CDXGISwapChain@@WDI@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":371600,"/size":208,"/vaddr":6442822544,"@id":"?OpenSharedResource@CD3D12Device@@UEAAJPEAXHAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":308220,"/size":535,"/vaddr":6442759164,"@id":"?SetPrivateDataHelper@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGIFactory5@@@@IEAAJAEBU_GUID@@IPEBXI@Z"}
+{"/rva":228112,"/size":48,"/vaddr":6442679056,"@id":"?SetPrivateDataInterface@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput5@@@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"}
+{"/rva":309280,"/size":48,"/vaddr":6442760224,"@id":"?UCReleaseUse@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@UEAAKXZ"}
+{"/rva":445008,"/size":0,"/vaddr":6442895952,"@id":"?_entries@?1??_GetEntries@CDXGIIndirectSwapChain@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B"}
+{"/rva":401408,"/size":0,"/vaddr":6442852352,"@id":"_GUID_9b7e4c8f_342c_4106_a19f_4f2704f689f0"}
+{"/procedure_size":12,"/rva":154869,"/size":12,"/vaddr":6442605813,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGISwapChain3>::SetPrivateDataHelper'::`1'::dtor$2"}
+{"/procedure_size":12,"/rva":161871,"/size":12,"/vaddr":6442612815,"@id":"`SwapChainWindowEventHook'::`1'::dtor$0"}
+{"/procedure_size":23,"/rva":242979,"/size":23,"/vaddr":6442693923,"@id":"`std::_Uninit_move<DISPLAYCONFIG_MODE_INFO * __ptr64,DISPLAYCONFIG_MODE_INFO * __ptr64,std::allocator<DISPLAYCONFIG_MODE_INFO>,DISPLAYCONFIG_MODE_INFO>'::`1'::catch$0"}

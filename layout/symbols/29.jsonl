@@ -1,9 +1,9 @@
-{"/rva":39072,"/size":0,"/vaddr":6442490016,"@id":"??1?$list@PEAVCDXGIOutput@@V?$allocator@PEAVCDXGIOutput@@@std@@@std@@QEAA@XZ"}
-{"/rva":293508,"/size":44,"/vaddr":6442744452,"@id":"??1CFinalReleaseSentinel@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@QEAA@XZ"}
-{"/rva":316604,"/size":506,"/vaddr":6442767548,"@id":"?AddAppCompatHighDPIAwareRegKey@@YAXXZ"}
-{"/rva":80576,"/size":0,"/vaddr":6442531520,"@id":"?ChooseAndAddRefTargetOutput@CDXGISwapChain@@IEAAXPEAVCDXGIOutput@@PEAPEAV2@@Z"}
-{"/rva":73568,"/size":0,"/vaddr":6442524512,"@id":"?DestroyBackBuffers@CDXGISwapChain@@IEAAXXZ"}
-{"/rva":377104,"/size":256,"/vaddr":6442828048,"@id":"?Release@?$CUseCountedObject@VCD3D12Resource@@@@UEAAKXZ"}
-{"/rva":336700,"/size":100,"/vaddr":6442787644,"@id":"?ReleaseLastIndirectBuffer@CDXGISwapChain@@AEAAJIPEAX@Z"}
+{"/rva":41648,"/size":0,"/vaddr":6442492592,"@id":"??1?$list@PEAVCDXGIOutput@@V?$allocator@PEAVCDXGIOutput@@@std@@@std@@QEAA@XZ"}
+{"/rva":289988,"/size":44,"/vaddr":6442740932,"@id":"??1CFinalReleaseSentinel@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@QEAA@XZ"}
+{"/rva":313756,"/size":506,"/vaddr":6442764700,"@id":"?AddAppCompatHighDPIAwareRegKey@@YAXXZ"}
+{"/rva":84240,"/size":0,"/vaddr":6442535184,"@id":"?ChooseAndAddRefTargetOutput@CDXGISwapChain@@IEAAXPEAVCDXGIOutput@@PEAPEAV2@@Z"}
+{"/rva":76848,"/size":0,"/vaddr":6442527792,"@id":"?DestroyBackBuffers@CDXGISwapChain@@IEAAXXZ"}
+{"/rva":374032,"/size":256,"/vaddr":6442824976,"@id":"?Release@?$CUseCountedObject@VCD3D12Resource@@@@UEAAKXZ"}
+{"/rva":333752,"/size":100,"/vaddr":6442784696,"@id":"?ReleaseLastIndirectBuffer@CDXGISwapChain@@AEAAJIPEAX@Z"}
 {"/rva":393400,"/size":0,"/vaddr":6442844344,"@id":"__imp_EnumDisplayMonitors"}
-{"/procedure_size":12,"/rva":385509,"/size":12,"/vaddr":6442836453,"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGILightweightDevice>::SetPrivateDataHelper'::`1'::dtor$6"}
+{"/procedure_size":12,"/rva":269269,"/size":12,"/vaddr":6442720213,"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGILightweightDevice>::SetPrivateDataHelper'::`1'::dtor$6"}

@@ -1,18 +1,18 @@
-{"/rva":217904,"/size":0,"/vaddr":6442668848,"@id":"??1?$CComPtr@UIDXGIDevice@@@ATL@@QEAA@XZ"}
-{"/rva":450056,"/size":0,"/vaddr":6442901000,"@id":"??_C@_09CGBLLNDM@R16_FLOAT?$AA@"}
-{"/rva":399200,"/size":0,"/vaddr":6442850144,"@id":"??_C@_0CF@CBPHPBJO@D3DKMTOpenSyncObjectNtHandleFrom@"}
-{"/rva":140432,"/size":0,"/vaddr":6442591376,"@id":"?AddRef@?$CComObject@VCDXGI2Factory@@@ATL@@UEAAKXZ"}
-{"/rva":299904,"/size":64,"/vaddr":6442750848,"@id":"?DriverSupportsOverlays@CD3D12Device@@UEAAHXZ"}
-{"/rva":302224,"/size":210,"/vaddr":6442753168,"@id":"?EnumWarpAdapter@CDXGIFactory@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":263632,"/size":96,"/vaddr":6442714576,"@id":"?GetDesc@CSourceBitsExistingDXGISurface@@UEAAXPEAUDXGI_SURFACE_DESC@@@Z"}
-{"/rva":29480,"/size":112,"/vaddr":6442480424,"@id":"?GetHMonitor@CDXGIOutput@@QEAAPEAUHMONITOR__@@XZ"}
-{"/rva":392144,"/size":208,"/vaddr":6442843088,"@id":"?WaitForVBlank@CDXGI2Display@@UEAAJXZ"}
-{"/procedure_size":88,"/rva":31032,"/size":88,"/vaddr":6442481976,"@id":"CDXGIOutput::FindClosestMatchingModeDwm"}
-{"/procedure_size":1378,"/rva":98440,"/size":1378,"/vaddr":6442549384,"@id":"CDXGISwapChain::CDXGISwapChain"}
-{"/rva":414064,"/size":0,"/vaddr":6442865008,"@id":"_GUID_b4ef5cd1_53f9_4181_8d8a_eca4dfdc59df"}
+{"/rva":118320,"/size":0,"/vaddr":6442569264,"@id":"??1?$CComPtr@UIDXGIDevice@@@ATL@@QEAA@XZ"}
+{"/rva":450360,"/size":0,"/vaddr":6442901304,"@id":"??_C@_09CGBLLNDM@R16_FLOAT?$AA@"}
+{"/rva":399184,"/size":0,"/vaddr":6442850128,"@id":"??_C@_0CF@CBPHPBJO@D3DKMTOpenSyncObjectNtHandleFrom@"}
+{"/rva":151056,"/size":0,"/vaddr":6442602000,"@id":"?AddRef@?$CComObject@VCDXGI2Factory@@@ATL@@UEAAKXZ"}
+{"/rva":296416,"/size":64,"/vaddr":6442747360,"@id":"?DriverSupportsOverlays@CD3D12Device@@UEAAHXZ"}
+{"/rva":298736,"/size":210,"/vaddr":6442749680,"@id":"?EnumWarpAdapter@CDXGIFactory@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":259120,"/size":96,"/vaddr":6442710064,"@id":"?GetDesc@CSourceBitsExistingDXGISurface@@UEAAXPEAUDXGI_SURFACE_DESC@@@Z"}
+{"/rva":32200,"/size":112,"/vaddr":6442483144,"@id":"?GetHMonitor@CDXGIOutput@@QEAAPEAUHMONITOR__@@XZ"}
+{"/rva":388688,"/size":208,"/vaddr":6442839632,"@id":"?WaitForVBlank@CDXGI2Display@@UEAAJXZ"}
+{"/procedure_size":88,"/rva":33752,"/size":88,"/vaddr":6442484696,"@id":"CDXGIOutput::FindClosestMatchingModeDwm"}
+{"/procedure_size":1378,"/rva":105592,"/size":1378,"/vaddr":6442556536,"@id":"CDXGISwapChain::CDXGISwapChain"}
+{"/rva":414904,"/size":0,"/vaddr":6442865848,"@id":"_GUID_b4ef5cd1_53f9_4181_8d8a_eca4dfdc59df"}
 {"/rva":561272,"/size":0,"/vaddr":6443012216,"@id":"__imp_D3DKMTAdjustFullscreenGamma"}
 {"/rva":393592,"/size":0,"/vaddr":6442844536,"@id":"__imp_ResolveDelayLoadedAPI"}
-{"/rva":136656,"/size":20,"/vaddr":6442587600,"@id":"__imp_load_DispatchMessageA"}
-{"/procedure_size":12,"/rva":146636,"/size":12,"/vaddr":6442597580,"@id":"`CDXGIFactory::GetDeviceAdapter'::`1'::dtor$1"}
-{"/procedure_size":23,"/rva":143819,"/size":23,"/vaddr":6442594763,"@id":"`std::_Uninit_move<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<SGuid const ,CPrivateData> > > > * __ptr64,std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<SGuid const ,CPrivateData> > > > * __ptr64,std::_Wrap_alloc<std::allocator<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<SGuid const ,CPrivateData> > > > > >,std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<SGuid const ,CPrivateData> > > > >'::`1'::catch$0"}
-{"/procedure_size":57,"/rva":313454,"/size":57,"/vaddr":6442764398,"@id":"`std::vector<SAdapterDesc,std::allocator<SAdapterDesc> >::_Insert_n'::`1'::catch$1"}
+{"/rva":147424,"/size":20,"/vaddr":6442598368,"@id":"__imp_load_DispatchMessageA"}
+{"/procedure_size":12,"/rva":157324,"/size":12,"/vaddr":6442608268,"@id":"`CDXGIFactory::GetDeviceAdapter'::`1'::dtor$1"}
+{"/procedure_size":23,"/rva":154587,"/size":23,"/vaddr":6442605531,"@id":"`std::_Uninit_move<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<SGuid const ,CPrivateData> > > > * __ptr64,std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<SGuid const ,CPrivateData> > > > * __ptr64,std::_Wrap_alloc<std::allocator<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<SGuid const ,CPrivateData> > > > > >,std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<SGuid const ,CPrivateData> > > > >'::`1'::catch$0"}
+{"/procedure_size":57,"/rva":310606,"/size":57,"/vaddr":6442761550,"@id":"`std::vector<SAdapterDesc,std::allocator<SAdapterDesc> >::_Insert_n'::`1'::catch$1"}

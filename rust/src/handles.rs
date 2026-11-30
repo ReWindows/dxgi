@@ -56,6 +56,9 @@ pub struct ATL_CComObject_class_CDXGIOutput { _opaque: [u8; 0] }
 pub struct ATL_CComObject_class_CDXGIOutputDuplication { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct ATL_CComPtrBase_class_CDXGIAdapter { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct ATL_CComPtrBase_class_CDXGIOutput { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -347,7 +350,7 @@ pub struct CDXGIObjectImpl_class_ATL__CComMultiThreadModelNoCS__struct_IDXGIAdap
 pub struct CDXGIObjectImpl_class_ATL__CComMultiThreadModelNoCS__struct_IDXGIOutput5 { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct CDXGIObjectImpl_class_CComMultiThreadModelDxgi__struct_IDXGIFactory4 { _opaque: [u8; 0] }
+pub struct CDXGIObjectImpl_class_CComMultiThreadModelDxgi__struct_IDXGIFactory5 { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct CDXGIObjectImpl_class_CComMultiThreadModelDxgi__struct_IDXGILightweightDevice { _opaque: [u8; 0] }

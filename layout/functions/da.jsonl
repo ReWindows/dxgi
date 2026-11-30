@@ -1,6 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":387356,"/size":172,"@id":"??1?$CComObject@VCDXGI2Enumeration@@@ATL@@UEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":384080,"/size":32,"@id":"?QueryInterface@?$CComObject@VCDXGILightweightDevice@@@ATL@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":62752,"/size":128,"@id":"?StringCchCopyW@@YAJPEAG_KPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":136800,"/size":128,"@id":"__tailMerge_ext_ms_win_rtcore_ntuser_dpi_l1_1_0_dll"}
-{"/cfg_edges":[],"/instructions":[],"/rva":387661,"/size":12,"@id":"`ATL::CComObject<CDXGI2Factory>::~CComObject<CDXGI2Factory>'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":360713,"/size":12,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGIIndirectSwapChain>::SetPrivateDataHelper'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":383900,"/size":172,"@id":"??1?$CComObject@VCDXGI2Enumeration@@@ATL@@UEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":381440,"/size":32,"@id":"?QueryInterface@?$CComObject@VCDXGILightweightDevice@@@ATL@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":65328,"/size":128,"@id":"?StringCchCopyW@@YAJPEAG_KPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":147568,"/size":128,"@id":"__tailMerge_ext_ms_win_rtcore_ntuser_dpi_l1_1_0_dll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":384205,"/size":12,"@id":"`ATL::CComObject<CDXGI2Factory>::~CComObject<CDXGI2Factory>'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":308830,"/size":37,"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIFactory5>::SetPrivateDataHelper'::`1'::catch$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":357641,"/size":12,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGIIndirectSwapChain>::SetPrivateDataHelper'::`1'::dtor$3"}

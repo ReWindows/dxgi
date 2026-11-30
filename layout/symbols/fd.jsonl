@@ -1,28 +1,28 @@
-{"/rva":237064,"/size":156,"/vaddr":6442688008,"@id":"??$StretchScanline@$09$0FG@@@YAXPEAEII0II@Z"}
-{"/rva":238912,"/size":0,"/vaddr":6442689856,"@id":"??$StretchScanline@$0BM@$0FG@@@YAXPEAEII0II@Z"}
-{"/rva":244148,"/size":272,"/vaddr":6442695092,"@id":"??$StretchScanline@$0FL@$0FG@@@YAXPEAEII0II@Z"}
-{"/rva":23420,"/size":0,"/vaddr":6442474364,"@id":"??$_Insert@AEAU?$pair@$$CBUSGuid@@VCPrivateData@@@std@@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@2@@?$_Hash@V?$_Umap_traits@USGuid@@VCPrivateData@@V?$_Uhash_compare@USGuid@@V?$hash@USGuid@@@std@@U?$equal_to@USGuid@@@3@@std@@V?$allocator@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@4@$0A@@std@@@std@@IEAA?AU?$pair@V?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@std@@_N@1@AEAU?$pair@$$CBUSGuid@@VCPrivateData@@@1@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@1@@Z"}
-{"/rva":248128,"/size":192,"/vaddr":6442699072,"@id":"??$remove_if@V?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@UCDXGIEnumeratedMode@@@std@@@std@@@std@@V?$unary_negate@V?$binder2nd@V?$pointer_to_binary_function@VCDXGIModeDesc@@V1@_NP6A_NAEBV1@0@Z@std@@@std@@@2@@std@@YA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@UCDXGIEnumeratedMode@@@std@@@std@@@0@V10@0V?$unary_negate@V?$binder2nd@V?$pointer_to_binary_function@VCDXGIModeDesc@@V1@_NP6A_NAEBV1@0@Z@std@@@std@@@0@@Z"}
-{"/rva":252276,"/size":141,"/vaddr":6442703220,"@id":"??1CSourceBitsExistingDXGISurface@@UEAA@XZ"}
-{"/rva":452032,"/size":0,"/vaddr":6442902976,"@id":"??_C@_0BA@PAADOLKL@ASTC_10X6_UNORM?$AA@"}
-{"/rva":449440,"/size":0,"/vaddr":6442900384,"@id":"??_C@_0BJ@FIIBKELG@R32_FLOAT_X8X24_TYPELESS?$AA@"}
-{"/rva":445296,"/size":0,"/vaddr":6442896240,"@id":"??_C@_0BM@GIONIBEO@D3DKMTCacheHybridQueryValue?$AA@"}
-{"/rva":443792,"/size":0,"/vaddr":6442894736,"@id":"??_C@_0BN@DAMPDNCI@GameConfigStore?5API?5failure?4?$AA@"}
-{"/rva":398776,"/size":0,"/vaddr":6442849720,"@id":"??_C@_0CM@IMOMPLCK@D3DKMTSetContextInProcessSchedul@"}
-{"/rva":365296,"/size":64,"/vaddr":6442816240,"@id":"?AddRef@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@UEAAKXZ"}
-{"/rva":323032,"/size":408,"/vaddr":6442773976,"@id":"?CreatePresentViaGdiTempSurface@CDXGISwapChain@@AEAAXXZ"}
-{"/rva":140336,"/size":32,"/vaddr":6442591280,"@id":"?Map@CSourceBitsDIBSection@@UEAAXIPEAUDXGI_MAPPED_RECT@@@Z"}
-{"/rva":141760,"/size":16,"/vaddr":6442592704,"@id":"?Release@?$CMTUseCountedObject@VCDXGISwapChain@@@@WFI@EAAKXZ"}
-{"/rva":231840,"/size":28,"/vaddr":6442682784,"@id":"?SetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput5@@@@UEAAJAEBU_GUID@@IPEBX@Z"}
-{"/rva":63424,"/size":0,"/vaddr":6442514368,"@id":"?TakeLock@?$CLockedIndirectFactoryChild@VCDXGIAdapter@@@@UEAAXXZ"}
-{"/rva":215116,"/size":484,"/vaddr":6442666060,"@id":"?TransitionBackBuffer0ForProtection@CDXGISwapChain@@QEAAJXZ"}
-{"/procedure_size":301,"/rva":54988,"/size":301,"/vaddr":6442505932,"@id":"CDriverBlockList::CDriverBlockList"}
-{"/rva":397992,"/size":0,"/vaddr":6442848936,"@id":"GUID_DISPLAY_DEVICE_ARRIVAL"}
-{"/rva":139168,"/size":20,"/vaddr":6442590112,"@id":"__imp_load_DwmpDxUpdateWindowSharedSurface"}
-{"/rva":455284,"/size":0,"/vaddr":6442906228,"@id":"__real@447fc000"}
-{"/rva":139008,"/size":128,"/vaddr":6442589952,"@id":"__tailMerge_ext_ms_win_dwmapidxgi_ext_l1_1_0_dll"}
-{"/procedure_size":12,"/rva":147010,"/size":12,"/vaddr":6442597954,"@id":"`CDXGIFactory::FinalRelease'::`1'::dtor$1"}
-{"/procedure_size":12,"/rva":263567,"/size":12,"/vaddr":6442714511,"@id":"`CDXGIOutput::FindClosestMatchingMode'::`1'::dtor$0"}
-{"/procedure_size":15,"/rva":152304,"/size":15,"/vaddr":6442603248,"@id":"`dynamic atexit destructor for 'std::_Error_objects<int>::_Iostream_object''"}
-{"/procedure_size":1944,"/rva":35328,"/size":1944,"/vaddr":6442486272,"@id":"std::_Unguarded_partition<CDXGIEnumeratedMode * __ptr64,std::less<CDXGIModeDesc> >"}
+{"/rva":232560,"/size":156,"/vaddr":6442683504,"@id":"??$StretchScanline@$09$0FG@@@YAXPEAEII0II@Z"}
+{"/rva":234556,"/size":0,"/vaddr":6442685500,"@id":"??$StretchScanline@$0BM@$0FG@@@YAXPEAEII0II@Z"}
+{"/rva":239644,"/size":272,"/vaddr":6442690588,"@id":"??$StretchScanline@$0FL@$0FG@@@YAXPEAEII0II@Z"}
+{"/rva":26012,"/size":0,"/vaddr":6442476956,"@id":"??$_Insert@AEAU?$pair@$$CBUSGuid@@VCPrivateData@@@std@@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@2@@?$_Hash@V?$_Umap_traits@USGuid@@VCPrivateData@@V?$_Uhash_compare@USGuid@@V?$hash@USGuid@@@std@@U?$equal_to@USGuid@@@3@@std@@V?$allocator@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@4@$0A@@std@@@std@@IEAA?AU?$pair@V?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@std@@_N@1@AEAU?$pair@$$CBUSGuid@@VCPrivateData@@@1@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@1@@Z"}
+{"/rva":243616,"/size":192,"/vaddr":6442694560,"@id":"??$remove_if@V?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@UCDXGIEnumeratedMode@@@std@@@std@@@std@@V?$unary_negate@V?$binder2nd@V?$pointer_to_binary_function@VCDXGIModeDesc@@V1@_NP6A_NAEBV1@0@Z@std@@@std@@@2@@std@@YA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@UCDXGIEnumeratedMode@@@std@@@std@@@0@V10@0V?$unary_negate@V?$binder2nd@V?$pointer_to_binary_function@VCDXGIModeDesc@@V1@_NP6A_NAEBV1@0@Z@std@@@std@@@0@@Z"}
+{"/rva":247764,"/size":141,"/vaddr":6442698708,"@id":"??1CSourceBitsExistingDXGISurface@@UEAA@XZ"}
+{"/rva":452336,"/size":0,"/vaddr":6442903280,"@id":"??_C@_0BA@PAADOLKL@ASTC_10X6_UNORM?$AA@"}
+{"/rva":449744,"/size":0,"/vaddr":6442900688,"@id":"??_C@_0BJ@FIIBKELG@R32_FLOAT_X8X24_TYPELESS?$AA@"}
+{"/rva":445840,"/size":0,"/vaddr":6442896784,"@id":"??_C@_0BM@GIONIBEO@D3DKMTCacheHybridQueryValue?$AA@"}
+{"/rva":444320,"/size":0,"/vaddr":6442895264,"@id":"??_C@_0BN@DAMPDNCI@GameConfigStore?5API?5failure?4?$AA@"}
+{"/rva":398760,"/size":0,"/vaddr":6442849704,"@id":"??_C@_0CM@IMOMPLCK@D3DKMTSetContextInProcessSchedul@"}
+{"/rva":362192,"/size":64,"/vaddr":6442813136,"@id":"?AddRef@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@UEAAKXZ"}
+{"/rva":320248,"/size":408,"/vaddr":6442771192,"@id":"?CreatePresentViaGdiTempSurface@CDXGISwapChain@@AEAAXXZ"}
+{"/rva":151088,"/size":32,"/vaddr":6442602032,"@id":"?Map@CSourceBitsDIBSection@@UEAAXIPEAUDXGI_MAPPED_RECT@@@Z"}
+{"/rva":152560,"/size":16,"/vaddr":6442603504,"@id":"?Release@?$CMTUseCountedObject@VCDXGISwapChain@@@@WFI@EAAKXZ"}
+{"/rva":227344,"/size":28,"/vaddr":6442678288,"@id":"?SetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput5@@@@UEAAJAEBU_GUID@@IPEBX@Z"}
+{"/rva":66000,"/size":0,"/vaddr":6442516944,"@id":"?TakeLock@?$CLockedIndirectFactoryChild@VCDXGIAdapter@@@@UEAAXXZ"}
+{"/rva":210664,"/size":484,"/vaddr":6442661608,"@id":"?TransitionBackBuffer0ForProtection@CDXGISwapChain@@QEAAJXZ"}
+{"/procedure_size":301,"/rva":57564,"/size":301,"/vaddr":6442508508,"@id":"CDriverBlockList::CDriverBlockList"}
+{"/rva":397976,"/size":0,"/vaddr":6442848920,"@id":"GUID_DISPLAY_DEVICE_ARRIVAL"}
+{"/rva":149936,"/size":20,"/vaddr":6442600880,"@id":"__imp_load_DwmpDxUpdateWindowSharedSurface"}
+{"/rva":455380,"/size":0,"/vaddr":6442906324,"@id":"__real@447fc000"}
+{"/rva":149776,"/size":128,"/vaddr":6442600720,"@id":"__tailMerge_ext_ms_win_dwmapidxgi_ext_l1_1_0_dll"}
+{"/procedure_size":12,"/rva":157698,"/size":12,"/vaddr":6442608642,"@id":"`CDXGIFactory::FinalRelease'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":259055,"/size":12,"/vaddr":6442709999,"@id":"`CDXGIOutput::FindClosestMatchingMode'::`1'::dtor$0"}
+{"/procedure_size":15,"/rva":162944,"/size":15,"/vaddr":6442613888,"@id":"`dynamic atexit destructor for 'std::_Error_objects<int>::_Iostream_object''"}
+{"/procedure_size":1944,"/rva":37904,"/size":1944,"/vaddr":6442488848,"@id":"std::_Unguarded_partition<CDXGIEnumeratedMode * __ptr64,std::less<CDXGIModeDesc> >"}
 {"/rva":393648,"/size":0,"/vaddr":6442844592,"@id":"api-ms-win-core-errorhandling-l1-1-1_NULL_THUNK_DATA"}

@@ -7,7 +7,6 @@
 {"@id":"?CheckInterfaceSupport@CDXGIAdapter@@UEAAJAEBU_GUID@@PEAT_LARGE_INTEGER@@@Z","symbol_ids":["?CheckInterfaceSupport@CDXGIAdapter@@UEAAJAEBU_GUID@@PEAT_LARGE_INTEGER@@@Z","CDXGIAdapter::CheckInterfaceSupport"]}
 {"@id":"__DllMainCRTStartup$filt$4","symbol_ids":["__DllMainCRTStartup$filt$4"]}
 {"@id":"`CDXGIFactory::MakeWindowAssociation'::`1'::dtor$1","symbol_ids":["`CDXGIFactory::MakeWindowAssociation'::`1'::dtor$1"]}
-{"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIFactory4>::SetPrivateDataHelper'::`1'::dtor$3","symbol_ids":["`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIFactory4>::SetPrivateDataHelper'::`1'::dtor$3","`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGILightweightDevice>::SetPrivateDataHelper'::`1'::dtor$3","`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIOutputDuplication>::SetPrivateDataHelper'::`1'::dtor$3"]}
 {"@id":"`CDXGISwapChain::BindToDwm'::`1'::dtor$0","symbol_ids":["`CDXGISwapChain::BindToDwm'::`1'::dtor$0"]}
 {"@id":"`CDXGISwapChain::HybridInfo::~HybridInfo'::`1'::dtor$1","symbol_ids":["`CDXGISwapChain::HybridInfo::~HybridInfo'::`1'::dtor$1"]}
 {"@id":"`CLazyModule::CLazyModule'::`1'::dtor$8","symbol_ids":["`CLazyModule::CLazyModule'::`1'::dtor$8"]}

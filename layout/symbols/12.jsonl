@@ -1,15 +1,15 @@
-{"/rva":361972,"/size":16,"/vaddr":6442812916,"@id":"??$MakeScopeExit@V<lambda_48283c0c6b61cc7a0f157533709862e0>@@@@YA?AU?$ScopeExit@V<lambda_48283c0c6b61cc7a0f157533709862e0>@@@@$$QEAV<lambda_48283c0c6b61cc7a0f157533709862e0>@@@Z"}
-{"/rva":245312,"/size":160,"/vaddr":6442696256,"@id":"??$WritePixel@$0FF@@@YAXPEAEPEBM@Z"}
-{"/rva":352492,"/size":275,"/vaddr":6442803436,"@id":"??0?$CMTUseCountedObject@VCDXGISwapPool@@@@QEAA@PEAXAEBUTConstructorArgs@CDXGISwapPool@@PEAUILockOwner@@AEBU_GUID@@PEAPEAX@Z"}
-{"/rva":217904,"/size":0,"/vaddr":6442668848,"@id":"??1?$CComPtr@UILockOwner@@@ATL@@QEAA@XZ"}
-{"/rva":219604,"/size":76,"/vaddr":6442670548,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAHAAFH@@@V?$Valid@$0IIHKAACG@@@V?$Valid@$0IIHKAAAB@@@V?$Valid@$0IIHKAAAE@@@VNoOp@@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@@@VDXGIContractHrBase@@@@QEAAJXZ"}
-{"/rva":439968,"/size":0,"/vaddr":6442890912,"@id":"??_7?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@6BIDXGIIndirectSwapChain@@@"}
-{"/rva":408304,"/size":0,"/vaddr":6442859248,"@id":"??_C@_0BE@JFNJIDNF@network_unreachable?$AA@"}
-{"/rva":411584,"/size":0,"/vaddr":6442862528,"@id":"??_C@_1EA@FMAELJNO@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAn?$AAt?$AAu?$AAs?$AAe?$AAr?$AA?9?$AAw?$AAi?$AAn?$AAd?$AAo?$AAw?$AA?9?$AAl?$AA1?$AA?9?$AA1?$AA?9?$AA3?$AA?$AA@"}
-{"/rva":278780,"/size":148,"/vaddr":6442729724,"@id":"?AcquireExclusiveModeMutex@CModule@@QEAAJXZ"}
-{"/rva":109276,"/size":0,"/vaddr":6442560220,"@id":"?LogResizeBuffersFullscreenProxyModeEvent@CDXGITelemetryHelper@@QEAAXPEAUDXGI_SWAP_CHAIN_DESC_INTERNAL@@PEAUIDXGIResource@@@Z"}
-{"/procedure_size":5,"/rva":152416,"/size":5,"/vaddr":6442603360,"@id":"ATL::`dynamic atexit destructor for '_AtlWinModule''"}
-{"/procedure_size":153,"/rva":112660,"/size":153,"/vaddr":6442563604,"@id":"CMTUseCountedObject<CDXGISwapChain>::CreateInstance"}
-{"/rva":437688,"/size":0,"/vaddr":6442888632,"@id":"IDXGISwapChain_SetSourceSize_Start"}
-{"/procedure_size":12,"/rva":148250,"/size":12,"/vaddr":6442599194,"@id":"`CDXGISwapChain::ValidateResizeBuffers'::`1'::dtor$2"}
-{"/procedure_size":61,"/rva":39072,"/size":61,"/vaddr":6442490016,"@id":"std::list<CDXGIFactory * __ptr64,std::allocator<CDXGIFactory * __ptr64> >::~list<CDXGIFactory * __ptr64,std::allocator<CDXGIFactory * __ptr64> >"}
+{"/rva":358900,"/size":16,"/vaddr":6442809844,"@id":"??$MakeScopeExit@V<lambda_48283c0c6b61cc7a0f157533709862e0>@@@@YA?AU?$ScopeExit@V<lambda_48283c0c6b61cc7a0f157533709862e0>@@@@$$QEAV<lambda_48283c0c6b61cc7a0f157533709862e0>@@@Z"}
+{"/rva":240800,"/size":160,"/vaddr":6442691744,"@id":"??$WritePixel@$0FF@@@YAXPEAEPEBM@Z"}
+{"/rva":349436,"/size":275,"/vaddr":6442800380,"@id":"??0?$CMTUseCountedObject@VCDXGISwapPool@@@@QEAA@PEAXAEBUTConstructorArgs@CDXGISwapPool@@PEAUILockOwner@@AEBU_GUID@@PEAPEAX@Z"}
+{"/rva":118320,"/size":0,"/vaddr":6442569264,"@id":"??1?$CComPtr@UILockOwner@@@ATL@@QEAA@XZ"}
+{"/rva":215100,"/size":76,"/vaddr":6442666044,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAHAAFH@@@V?$Valid@$0IIHKAACG@@@V?$Valid@$0IIHKAAAB@@@V?$Valid@$0IIHKAAAE@@@VNoOp@@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@@@VDXGIContractHrBase@@@@QEAAJXZ"}
+{"/rva":440904,"/size":0,"/vaddr":6442891848,"@id":"??_7?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@6BIDXGIIndirectSwapChain@@@"}
+{"/rva":408272,"/size":0,"/vaddr":6442859216,"@id":"??_C@_0BE@JFNJIDNF@network_unreachable?$AA@"}
+{"/rva":411552,"/size":0,"/vaddr":6442862496,"@id":"??_C@_1EA@FMAELJNO@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAn?$AAt?$AAu?$AAs?$AAe?$AAr?$AA?9?$AAw?$AAi?$AAn?$AAd?$AAo?$AAw?$AA?9?$AAl?$AA1?$AA?9?$AA1?$AA?9?$AA3?$AA?$AA@"}
+{"/rva":275084,"/size":148,"/vaddr":6442726028,"@id":"?AcquireExclusiveModeMutex@CModule@@QEAAJXZ"}
+{"/rva":119980,"/size":0,"/vaddr":6442570924,"@id":"?LogResizeBuffersFullscreenProxyModeEvent@CDXGITelemetryHelper@@QEAAXPEAUDXGI_SWAP_CHAIN_DESC_INTERNAL@@PEAUIDXGIResource@@@Z"}
+{"/procedure_size":5,"/rva":163056,"/size":5,"/vaddr":6442614000,"@id":"ATL::`dynamic atexit destructor for '_AtlWinModule''"}
+{"/procedure_size":153,"/rva":123192,"/size":153,"/vaddr":6442574136,"@id":"CMTUseCountedObject<CDXGISwapChain>::CreateInstance"}
+{"/rva":438640,"/size":0,"/vaddr":6442889584,"@id":"IDXGISwapChain_SetSourceSize_Start"}
+{"/procedure_size":12,"/rva":158926,"/size":12,"/vaddr":6442609870,"@id":"`CDXGISwapChain::ValidateResizeBuffers'::`1'::dtor$2"}
+{"/procedure_size":61,"/rva":41648,"/size":61,"/vaddr":6442492592,"@id":"std::list<CDXGIFactory * __ptr64,std::allocator<CDXGIFactory * __ptr64> >::~list<CDXGIFactory * __ptr64,std::allocator<CDXGIFactory * __ptr64> >"}

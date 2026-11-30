@@ -1,21 +1,21 @@
-{"/rva":445800,"/size":0,"/vaddr":6442896744,"@id":"??_C@_0BA@DABIIJOB@?4?4?4_Composition?$AA@"}
-{"/rva":445752,"/size":0,"/vaddr":6442896696,"@id":"??_C@_0BA@HJFBIPMP@?$CIUnknown?3?50x?$CFx?$CJ?$AA@"}
-{"/rva":409920,"/size":0,"/vaddr":6442860864,"@id":"??_C@_0M@KGHGGJGL@bad?5address?$AA@"}
-{"/rva":140528,"/size":16,"/vaddr":6442591472,"@id":"?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WGI@EAAKXZ"}
-{"/rva":229256,"/size":272,"/vaddr":6442680200,"@id":"?CreateMandatoryAcl@@YAJPEAXPEAPEAU_ACL@@@Z"}
-{"/rva":45356,"/size":0,"/vaddr":6442496300,"@id":"?EnumOutputsImpl@CDXGIAdapter@@IEAAJIIPEAPEAUIDXGIOutput@@@Z"}
-{"/rva":371856,"/size":47,"/vaddr":6442822800,"@id":"?Flush@CD3D12Device@@UEAAHI@Z"}
-{"/rva":141072,"/size":16,"/vaddr":6442592016,"@id":"?GetPrivateData@CDXGISwapChain@@WDA@EAAJAEBU_GUID@@PEAIPEAX@Z"}
-{"/rva":141168,"/size":16,"/vaddr":6442592112,"@id":"?QueryInterface@?$CComObject@VCDXGIFactory@@@ATL@@WEI@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":227968,"/size":64,"/vaddr":6442678912,"@id":"?TakeLock@?$CLockedIndirectFactoryChild@VCDXGIOutput@@@@UEAAXXZ"}
+{"/rva":446328,"/size":0,"/vaddr":6442897272,"@id":"??_C@_0BA@DABIIJOB@?4?4?4_Composition?$AA@"}
+{"/rva":413960,"/size":0,"/vaddr":6442864904,"@id":"??_C@_0BA@HJFBIPMP@?$CIUnknown?3?50x?$CFx?$CJ?$AA@"}
+{"/rva":409888,"/size":0,"/vaddr":6442860832,"@id":"??_C@_0M@KGHGGJGL@bad?5address?$AA@"}
+{"/rva":151280,"/size":16,"/vaddr":6442602224,"@id":"?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WGI@EAAKXZ"}
+{"/rva":224760,"/size":272,"/vaddr":6442675704,"@id":"?CreateMandatoryAcl@@YAJPEAXPEAPEAU_ACL@@@Z"}
+{"/rva":47932,"/size":0,"/vaddr":6442498876,"@id":"?EnumOutputsImpl@CDXGIAdapter@@IEAAJIIPEAPEAUIDXGIOutput@@@Z"}
+{"/rva":368864,"/size":47,"/vaddr":6442819808,"@id":"?Flush@CD3D12Device@@UEAAHI@Z"}
+{"/rva":151856,"/size":16,"/vaddr":6442602800,"@id":"?GetPrivateData@CDXGISwapChain@@WDA@EAAJAEBU_GUID@@PEAIPEAX@Z"}
+{"/rva":151968,"/size":16,"/vaddr":6442602912,"@id":"?QueryInterface@?$CComObject@VCDXGIFactory@@@ATL@@WEI@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":223472,"/size":64,"/vaddr":6442674416,"@id":"?TakeLock@?$CLockedIndirectFactoryChild@VCDXGIOutput@@@@UEAAXXZ"}
 {"/rva":534752,"/size":0,"/vaddr":6442985696,"@id":"?_AtlBaseModule@ATL@@3VCAtlBaseModule@1@A"}
-{"/rva":438152,"/size":0,"/vaddr":6442889096,"@id":"CreateDXGIFactory1_Stop"}
-{"/procedure_size":157,"/rva":113660,"/size":157,"/vaddr":6442564604,"@id":"NotificationRegistry::InsertNotificationRecord"}
-{"/rva":443280,"/size":0,"/vaddr":6442894224,"@id":"_GUID_a6d2316f_af6f_49f0_a8a8_a0c474f10236"}
-{"/rva":139820,"/size":154,"/vaddr":6442590764,"@id":"__GSHandlerCheck_EH"}
+{"/rva":439088,"/size":0,"/vaddr":6442890032,"@id":"CreateDXGIFactory1_Stop"}
+{"/procedure_size":157,"/rva":124204,"/size":157,"/vaddr":6442575148,"@id":"NotificationRegistry::InsertNotificationRecord"}
+{"/rva":443808,"/size":0,"/vaddr":6442894752,"@id":"_GUID_a6d2316f_af6f_49f0_a8a8_a0c474f10236"}
+{"/rva":150588,"/size":154,"/vaddr":6442601532,"@id":"__GSHandlerCheck_EH"}
 {"/rva":394184,"/size":0,"/vaddr":6442845128,"@id":"__imp_AcquireSRWLockExclusive"}
 {"/rva":561416,"/size":0,"/vaddr":6443012360,"@id":"__imp_DwmpDxUpdateWindowSharedSurface"}
-{"/rva":137712,"/size":20,"/vaddr":6442588656,"@id":"__imp_load_AdjustWindowRectEx"}
-{"/procedure_size":12,"/rva":144962,"/size":12,"/vaddr":6442595906,"@id":"`ATL::CComObject<CDXGIAdapter>::CreateInstance'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":291803,"/size":12,"/vaddr":6442742747,"@id":"`std::_Unguarded_partition<SAdapterDesc * __ptr64>'::`1'::dtor$6"}
-{"/procedure_size":23,"/rva":247387,"/size":23,"/vaddr":6442698331,"@id":"`std::_Uninit_def_fill_n<DISPLAYCONFIG_PATH_INFO * __ptr64,unsigned __int64,std::allocator<DISPLAYCONFIG_PATH_INFO>,DISPLAYCONFIG_PATH_INFO>'::`1'::catch$0"}
+{"/rva":148480,"/size":20,"/vaddr":6442599424,"@id":"__imp_load_AdjustWindowRectEx"}
+{"/procedure_size":12,"/rva":155650,"/size":12,"/vaddr":6442606594,"@id":"`ATL::CComObject<CDXGIAdapter>::CreateInstance'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":288235,"/size":12,"/vaddr":6442739179,"@id":"`std::_Unguarded_partition<SAdapterDesc * __ptr64>'::`1'::dtor$6"}
+{"/procedure_size":23,"/rva":242875,"/size":23,"/vaddr":6442693819,"@id":"`std::_Uninit_def_fill_n<DISPLAYCONFIG_PATH_INFO * __ptr64,unsigned __int64,std::allocator<DISPLAYCONFIG_PATH_INFO>,DISPLAYCONFIG_PATH_INFO>'::`1'::catch$0"}

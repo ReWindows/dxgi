@@ -1,4 +1,4 @@
-{"@id":"??1?$CComPtr@UIDXGIAdapter@@@ATL@@QEAA@XZ","symbol_ids":["??1?$CComPtr@UIDXGIAdapter@@@ATL@@QEAA@XZ","??1?$CComPtr@VCDXGIAdapter@@@ATL@@QEAA@XZ"]}
+{"@id":"??1?$CComPtr@UIDXGIAdapter@@@ATL@@QEAA@XZ","symbol_ids":["??1?$CComPtr@UIDXGIAdapter@@@ATL@@QEAA@XZ","ATL::CComPtr<IDXGIAdapter>::~CComPtr<IDXGIAdapter>"]}
 {"@id":"?CreateDXGIFactoryActualImpl2@@YAJIAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?CreateDXGIFactoryActualImpl2@@YAJIAEBU_GUID@@PEAPEAX@Z","CreateDXGIFactoryActualImpl2"]}
 {"@id":"?CreateDisplayEnumeration@CDXGI2Factory@@UEAAJIPEAPEAUIDXGI2PreviewDisplayEnumeration@@@Z","symbol_ids":["?CreateDisplayEnumeration@CDXGI2Factory@@UEAAJIPEAPEAUIDXGI2PreviewDisplayEnumeration@@@Z"]}
 {"@id":"?HmdDisplayControl@@YAJPEAU_D3DKMT_HMD_DISPLAY_CONTROL@@@Z","symbol_ids":["?HmdDisplayControl@@YAJPEAU_D3DKMT_HMD_DISPLAY_CONTROL@@@Z"]}

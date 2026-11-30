@@ -7,6 +7,7 @@
 {"@id":"?Rotation@CSourceBitsExistingDXGISurface@@UEAA?AW4DXGI_MODE_ROTATION@@XZ","symbol_ids":["?Rotation@CSourceBitsExistingDXGISurface@@UEAA?AW4DXGI_MODE_ROTATION@@XZ"]}
 {"@id":"?ScenarioResizeBuffers@CDXGISwapChain@@IEAAJIPEBIPEBQEAUIUnknown@@@Z","symbol_ids":["?ScenarioResizeBuffers@CDXGISwapChain@@IEAAJIPEBIPEBQEAUIUnknown@@@Z","CDXGISwapChain::ScenarioResizeBuffers"]}
 {"@id":"`CDXGIIndirectSwapChain::CDXGIIndirectSwapChain'::`1'::dtor$0","symbol_ids":["`CDXGIIndirectSwapChain::CDXGIIndirectSwapChain'::`1'::dtor$0"]}
+{"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIFactory5>::SetPrivateDataHelper'::`1'::dtor$2","symbol_ids":["`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIFactory5>::SetPrivateDataHelper'::`1'::dtor$2"]}
 {"@id":"`CDXGIOutputDuplication::ReleaseFrame'::`1'::catch$0","symbol_ids":["`CDXGIOutputDuplication::ReleaseFrame'::`1'::catch$0"]}
 {"@id":"`CLazyModule::CLazyModule'::`1'::dtor$2","symbol_ids":["`CLazyModule::CLazyModule'::`1'::dtor$2"]}
 {"@id":"`std::_Make_heap<SAdapterDesc * __ptr64,__int64,SAdapterDesc>'::`1'::dtor$0","symbol_ids":["`std::_Make_heap<SAdapterDesc * __ptr64,__int64,SAdapterDesc>'::`1'::dtor$0"]}

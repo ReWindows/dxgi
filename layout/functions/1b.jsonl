@@ -1,8 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":365120,"/size":56,"@id":"??_EInterfaceAndModuleRef@@UEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":326064,"/size":1808,"@id":"?FlipHybridPrimary@CDXGISwapChain@@AEAAJPEAUIDXGIResource@@IPEAU_D3DKMT_PRESENT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51980,"/size":52,"@id":"?InternalGetAdapterDesc@CDXGIBaseAdapter@@QEAAAEBUSAdapterDesc@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":53280,"/size":124,"@id":"?QIFactory@CDXGIFactory@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":146383,"/size":12,"@id":"`CDXGIFactory::CreateSwapChainImpl'::`1'::dtor$5"}
-{"/cfg_edges":[],"/instructions":[],"/rva":232533,"/size":27,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIOutput5>::SetPrivateDataHelper'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":357974,"/size":12,"@id":"`CDXGISwapPool::PresentBlits'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":150233,"/size":34,"@id":"`CMTUseCountedObject<CDXGISwapChain>::CreateInstance'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":362016,"/size":56,"@id":"??_EInterfaceAndModuleRef@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":323124,"/size":1808,"@id":"?FlipHybridPrimary@CDXGISwapChain@@AEAAJPEAUIDXGIResource@@IPEAU_D3DKMT_PRESENT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":369816,"/size":40,"@id":"?GetPerQueueTypeData@CD3D12Device@@AEAAAEAUSPerQueueTypeData@1@W4QueueType@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":54556,"/size":52,"@id":"?InternalGetAdapterDesc@CDXGIBaseAdapter@@QEAAAEBUSAdapterDesc@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55856,"/size":124,"@id":"?QIFactory@CDXGIFactory@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":157071,"/size":12,"@id":"`CDXGIFactory::CreateSwapChainImpl'::`1'::dtor$5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":228037,"/size":27,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIOutput5>::SetPrivateDataHelper'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":354902,"/size":12,"@id":"`CDXGISwapPool::PresentBlits'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":160905,"/size":34,"@id":"`CMTUseCountedObject<CDXGISwapChain>::CreateInstance'::`1'::dtor$2"}

@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":218464,"/size":80,"@id":"??1?$CComPtr@UIDXGIAdapter@@@ATL@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":22160,"/size":282,"@id":"?CreateDXGIFactoryActualImpl2@@YAJIAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":388128,"/size":112,"@id":"?CreateDisplayEnumeration@CDXGI2Factory@@UEAAJIPEAPEAUIDXGI2PreviewDisplayEnumeration@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":390784,"/size":96,"@id":"?HmdDisplayControl@@YAJPEAU_D3DKMT_HMD_DISPLAY_CONTROL@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":123316,"/size":96,"@id":"?IsRemoteDevice@@YAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":142208,"/size":16,"@id":"?Release@?$CMTUseCountedObject@VCDXGISwapPool@@@@W7EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":138320,"/size":32,"@id":"__imp_load_SetStretchBltMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":148384,"/size":12,"@id":"`CDXGISwapChain::PresentImplCore'::`1'::dtor$12"}
-{"/cfg_edges":[],"/instructions":[],"/rva":150583,"/size":27,"@id":"`CompatString'::`1'::catch$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":274225,"/size":32,"@id":"`std::vector<DISPLAYCONFIG_PATH_INFO,std::allocator<DISPLAYCONFIG_PATH_INFO> >::_Reallocate'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":131456,"/size":62,"@id":"??1?$CComPtr@UIDXGIAdapter@@@ATL@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24752,"/size":282,"@id":"?CreateDXGIFactoryActualImpl2@@YAJIAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":384672,"/size":112,"@id":"?CreateDisplayEnumeration@CDXGI2Factory@@UEAAJIPEAPEAUIDXGI2PreviewDisplayEnumeration@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":387328,"/size":96,"@id":"?HmdDisplayControl@@YAJPEAU_D3DKMT_HMD_DISPLAY_CONTROL@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133972,"/size":96,"@id":"?IsRemoteDevice@@YAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":152976,"/size":16,"@id":"?Release@?$CMTUseCountedObject@VCDXGISwapPool@@@@W7EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149088,"/size":32,"@id":"__imp_load_SetStretchBltMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":159056,"/size":12,"@id":"`CDXGISwapChain::PresentImplCore'::`1'::dtor$12"}
+{"/cfg_edges":[],"/instructions":[],"/rva":161255,"/size":27,"@id":"`CompatString'::`1'::catch$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":270529,"/size":32,"@id":"`std::vector<DISPLAYCONFIG_PATH_INFO,std::allocator<DISPLAYCONFIG_PATH_INFO> >::_Reallocate'::`1'::catch$0"}

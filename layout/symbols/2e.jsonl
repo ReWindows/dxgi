@@ -1,13 +1,13 @@
-{"/rva":122664,"/size":72,"/vaddr":6442573608,"@id":"?Combine@AutoHRGN@@QEAAHPEAUHRGN__@@H@Z"}
-{"/rva":140848,"/size":16,"/vaddr":6442591792,"@id":"?GetBuffer@CDXGISwapChain@@WCI@EAAJIAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":140992,"/size":16,"/vaddr":6442591936,"@id":"?GetLastPresentCount@CDXGISwapChain@@WCI@EAAJPEAI@Z"}
-{"/rva":273520,"/size":80,"/vaddr":6442724464,"@id":"?Unmap@CSourceBitsExistingDXGISurface@@UEAAXXZ"}
-{"/rva":352080,"/size":64,"/vaddr":6442803024,"@id":"?UnregisterStereoStatusWinRTDisplayPropertiesCB@CDXGIFactory@@UEAAXXZ"}
-{"/rva":405864,"/size":0,"/vaddr":6442856808,"@id":"DXGIEtwProviderGuid"}
-{"/procedure_size":37,"/rva":302446,"/size":37,"/vaddr":6442753390,"@id":"`CDXGIFactory::EnumWarpAdapter'::`1'::catch$0"}
-{"/procedure_size":12,"/rva":149444,"/size":12,"/vaddr":6442600388,"@id":"`CDXGISwapChain::CreateBuffers'::`1'::dtor$1"}
-{"/procedure_size":16,"/rva":360673,"/size":16,"/vaddr":6442811617,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGIIndirectSwapChain>::SetPrivateDataHelper'::`1'::dtor$7"}
-{"/procedure_size":16,"/rva":360673,"/size":16,"/vaddr":6442811617,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGISwapPool>::SetPrivateDataHelper'::`1'::dtor$7"}
-{"/procedure_size":40,"/rva":143631,"/size":40,"/vaddr":6442594575,"@id":"`std::_Hash<std::_Umap_traits<SGuid,CPrivateData,std::_Uhash_compare<SGuid,std::hash<SGuid>,std::equal_to<SGuid> >,std::allocator<std::pair<SGuid const ,CPrivateData> >,0> >::_Insert<std::pair<SGuid const ,CPrivateData> & __ptr64,std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<SGuid const ,CPrivateData> > > > >'::`1'::catch$1"}
-{"/rva":139986,"/size":12,"/vaddr":6442590930,"@id":"memcmp"}
-{"/procedure_size":425,"/rva":38048,"/size":425,"/vaddr":6442488992,"@id":"std::_Med3<CDXGIEnumeratedMode * __ptr64,std::less<CDXGIModeDesc> >"}
+{"/rva":132496,"/size":80,"/vaddr":6442583440,"@id":"?Combine@AutoHRGN@@QEAAHPEAUHRGN__@@H@Z"}
+{"/rva":151600,"/size":16,"/vaddr":6442602544,"@id":"?GetBuffer@CDXGISwapChain@@WCI@EAAJIAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":151776,"/size":16,"/vaddr":6442602720,"@id":"?GetLastPresentCount@CDXGISwapChain@@WCI@EAAJPEAI@Z"}
+{"/rva":269824,"/size":80,"/vaddr":6442720768,"@id":"?Unmap@CSourceBitsExistingDXGISurface@@UEAAXXZ"}
+{"/rva":349024,"/size":64,"/vaddr":6442799968,"@id":"?UnregisterStereoStatusWinRTDisplayPropertiesCB@CDXGIFactory@@UEAAXXZ"}
+{"/rva":405832,"/size":0,"/vaddr":6442856776,"@id":"DXGIEtwProviderGuid"}
+{"/procedure_size":37,"/rva":298958,"/size":37,"/vaddr":6442749902,"@id":"`CDXGIFactory::EnumWarpAdapter'::`1'::catch$0"}
+{"/procedure_size":12,"/rva":160116,"/size":12,"/vaddr":6442611060,"@id":"`CDXGISwapChain::CreateBuffers'::`1'::dtor$1"}
+{"/procedure_size":16,"/rva":357601,"/size":16,"/vaddr":6442808545,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGIIndirectSwapChain>::SetPrivateDataHelper'::`1'::dtor$7"}
+{"/procedure_size":16,"/rva":357601,"/size":16,"/vaddr":6442808545,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGISwapPool>::SetPrivateDataHelper'::`1'::dtor$7"}
+{"/procedure_size":40,"/rva":154399,"/size":40,"/vaddr":6442605343,"@id":"`std::_Hash<std::_Umap_traits<SGuid,CPrivateData,std::_Uhash_compare<SGuid,std::hash<SGuid>,std::equal_to<SGuid> >,std::allocator<std::pair<SGuid const ,CPrivateData> >,0> >::_Insert<std::pair<SGuid const ,CPrivateData> & __ptr64,std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<SGuid const ,CPrivateData> > > > >'::`1'::catch$1"}
+{"/rva":150754,"/size":12,"/vaddr":6442601698,"@id":"memcmp"}
+{"/procedure_size":425,"/rva":40624,"/size":425,"/vaddr":6442491568,"@id":"std::_Med3<CDXGIEnumeratedMode * __ptr64,std::less<CDXGIModeDesc> >"}

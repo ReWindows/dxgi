@@ -5,4 +5,5 @@
 {"@id":"?GetAdapterHandle@CDXGIOutput@@QEAAIXZ","symbol_ids":["?GetAdapterHandle@CDXGIOutput@@QEAAIXZ"]}
 {"@id":"?IsWindowTransparent@@YAHPEAUHWND__@@PEAUtagWINDOWINFO@@@Z","symbol_ids":["?IsWindowTransparent@@YAHPEAUHWND__@@PEAUtagWINDOWINFO@@@Z"]}
 {"@id":"__delayLoadHelper2","symbol_ids":["__delayLoadHelper2"]}
+{"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIFactory5>::SetPrivateDataHelper'::`1'::catch$0","symbol_ids":["`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIFactory5>::SetPrivateDataHelper'::`1'::catch$0"]}
 {"@id":"pre_c_init","symbol_ids":["pre_c_init"]}
