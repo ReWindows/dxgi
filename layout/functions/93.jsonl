@@ -1,4 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":111700,"/size":56,"@id":"?Cleanup@CRegistryWatcher@@AEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":413856,"/size":160,"@id":"?GetDeviceRemovedReason@CDXGILightweightDevice@@UEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":405488,"/size":96,"@id":"?GetLogicalSurfaceHandle@CDXGISwapChain@@UEAAJPEA_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":326068,"/size":216,"@id":"?find@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEBA_KPEBD_K1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":111700,"/size":53,"@id":"?Cleanup@CRegistryWatcher@@AEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":415008,"/size":160,"@id":"?GetDeviceRemovedReason@CDXGILightweightDevice@@UEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":406640,"/size":96,"@id":"?GetLogicalSurfaceHandle@CDXGISwapChain@@UEAAJPEA_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":326812,"/size":216,"@id":"?find@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEBA_KPEBD_K1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":116080,"/size":3,"@id":"_TlgDefineProvider_annotation__Tlgg_hDXGITraceLoggingProviderProv"}
+{"/cfg_edges":[],"/instructions":[],"/rva":338488,"/size":54,"@id":"`CDXGIFactory::ApplicationPresentationModeImpl'::`1'::catch$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":144350,"/size":34,"@id":"`CDXGIOutput::CheckOverlaySupport'::`1'::catch$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":250899,"/size":19,"@id":"`CDXGIOutputDuplication::CDXGIOutputDuplication'::`1'::dtor$1"}

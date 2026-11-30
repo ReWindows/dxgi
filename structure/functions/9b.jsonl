@@ -1,8 +1,9 @@
 {"@id":"??1?$CMTUseCountedObject@VCDXGISwapChain@@@@UEAA@XZ","symbol_ids":["??1?$CMTUseCountedObject@VCDXGISwapChain@@@@UEAA@XZ"]}
 {"@id":"??1CDXGKernelEnumeration@@QEAA@XZ","symbol_ids":["??1CDXGKernelEnumeration@@QEAA@XZ"]}
 {"@id":"??_E_com_error@@UEAAPEAXI@Z","symbol_ids":["??_E_com_error@@UEAAPEAXI@Z","??_G_com_error@@UEAAPEAXI@Z"]}
-{"@id":"?CreateSwapChainImpl@CDXGIFactory@@IEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC_INTERNAL@@_NPEAVCDXGIOutput@@PEAUIDXGIResource@@AEBU_GUID@@PEAPEAX@Z","symbol_ids":["?CreateSwapChainImpl@CDXGIFactory@@IEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC_INTERNAL@@_NPEAVCDXGIOutput@@PEAUIDXGIResource@@AEBU_GUID@@PEAPEAX@Z"]}
-{"@id":"?EnumAdapterByLuid@CDXGIFactory@@UEAAJU_LUID@@AEBU_GUID@@PEAPEAX@Z","symbol_ids":["?EnumAdapterByLuid@CDXGIFactory@@UEAAJU_LUID@@AEBU_GUID@@PEAPEAX@Z"]}
-{"@id":"?LogDllAttachEvent@CTelemetryHelper@@QEAAXXZ","symbol_ids":["?LogDllAttachEvent@CTelemetryHelper@@QEAAXXZ"]}
-{"@id":"?RecordWnfUsageIndex@details_abi@wil@@YAXPEBU__WIL__WNF_STATE_NAME@@_KAEBVRawUsageIndex@12@@Z","symbol_ids":["?RecordWnfUsageIndex@details_abi@wil@@YAXPEBU__WIL__WNF_STATE_NAME@@_KAEBVRawUsageIndex@12@@Z"]}
-{"@id":"?TakeOwnershipImpl@CDXGIOutput@@QEAAJPEAUIUnknown@@PEAVCDXGISwapChain@@W4Ownership@1@H@Z","symbol_ids":["?TakeOwnershipImpl@CDXGIOutput@@QEAAJPEAUIUnknown@@PEAVCDXGISwapChain@@W4Ownership@1@H@Z"]}
+{"@id":"?CreateSwapChainImpl@CDXGIFactory@@IEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC_INTERNAL@@_NPEAVCDXGIOutput@@PEAUIDXGIResource@@AEBU_GUID@@PEAPEAX@Z","symbol_ids":["?CreateSwapChainImpl@CDXGIFactory@@IEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC_INTERNAL@@_NPEAVCDXGIOutput@@PEAUIDXGIResource@@AEBU_GUID@@PEAPEAX@Z","CDXGIFactory::CreateSwapChainImpl"]}
+{"@id":"?EnumAdapterByLuid@CDXGIFactory@@UEAAJU_LUID@@AEBU_GUID@@PEAPEAX@Z","symbol_ids":["?EnumAdapterByLuid@CDXGIFactory@@UEAAJU_LUID@@AEBU_GUID@@PEAPEAX@Z","CDXGIFactory::EnumAdapterByLuid"]}
+{"@id":"?LogDllAttachEvent@CTelemetryHelper@@QEAAXXZ","symbol_ids":["?LogDllAttachEvent@CTelemetryHelper@@QEAAXXZ","CTelemetryHelper::LogDllAttachEvent"]}
+{"@id":"?RecordWnfUsageIndex@details_abi@wil@@YAXPEBU__WIL__WNF_STATE_NAME@@_KAEBVRawUsageIndex@12@@Z","symbol_ids":["?RecordWnfUsageIndex@details_abi@wil@@YAXPEBU__WIL__WNF_STATE_NAME@@_KAEBVRawUsageIndex@12@@Z","wil::details_abi::RecordWnfUsageIndex"]}
+{"@id":"?TakeOwnershipImpl@CDXGIOutput@@QEAAJPEAUIUnknown@@PEAVCDXGISwapChain@@W4Ownership@1@H@Z","symbol_ids":["?TakeOwnershipImpl@CDXGIOutput@@QEAAJPEAUIUnknown@@PEAVCDXGISwapChain@@W4Ownership@1@H@Z","CDXGIOutput::TakeOwnershipImpl"]}
+{"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGISwapChain4>::SetPrivateDataHelper'::`1'::dtor$2","symbol_ids":["`CDXGIUseCountedObjectImpl<ILockOwner,IDXGISwapChain4>::SetPrivateDataHelper'::`1'::dtor$2"]}

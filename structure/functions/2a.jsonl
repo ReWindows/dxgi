@@ -1,7 +1,14 @@
+{"@id":"<lambda_395b8c38dee70e6dfe044506095802dc>::operator()","symbol_ids":["<lambda_395b8c38dee70e6dfe044506095802dc>::operator()"]}
 {"@id":"??1CFinalReleaseSentinel@?$CUseCountedObject@V?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@QEAA@XZ","symbol_ids":["??1CFinalReleaseSentinel@?$CUseCountedObject@V?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@QEAA@XZ"]}
-{"@id":"?ClearAdapters@CDXGIFactory@@AEAAXP6AJPEBU_D3DKMT_CLOSEADAPTER@@@Z@Z","symbol_ids":["?ClearAdapters@CDXGIFactory@@AEAAXP6AJPEBU_D3DKMT_CLOSEADAPTER@@@Z@Z"]}
+{"@id":"?ClearAdapters@CDXGIFactory@@AEAAXP6AJPEBU_D3DKMT_CLOSEADAPTER@@@Z@Z","symbol_ids":["?ClearAdapters@CDXGIFactory@@AEAAXP6AJPEBU_D3DKMT_CLOSEADAPTER@@@Z@Z","CDXGIFactory::ClearAdapters"]}
 {"@id":"?FindGameConfigFromStoreAndFeatures@@YA?AUDxgGameConfig@@XZ","symbol_ids":["?FindGameConfigFromStoreAndFeatures@@YA?AUDxgGameConfig@@XZ"]}
-{"@id":"?FlipPresentCore@?$CFlipPresentToDWM@UCDXGISwapChainWrapper@@@@QEAAJXZ","symbol_ids":["?FlipPresentCore@?$CFlipPresentToDWM@UCDXGISwapChainWrapper@@@@QEAAJXZ"]}
+{"@id":"?FlipPresentCore@?$CFlipPresentToDWM@UCDXGISwapChainWrapper@@@@QEAAJXZ","symbol_ids":["?FlipPresentCore@?$CFlipPresentToDWM@UCDXGISwapChainWrapper@@@@QEAAJXZ","CFlipPresentToDWM<CDXGISwapChainWrapper>::FlipPresentCore"]}
 {"@id":"?Release@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@WBA@EAAKXZ","symbol_ids":["?Release@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@WBA@EAAKXZ"]}
 {"@id":"?SetPrimarySurfacePrivateData@@YAXPEAUIDXGIResource@@IAEBVCDDI_PRIMARY_DESC@@@Z","symbol_ids":["?SetPrimarySurfacePrivateData@@YAXPEAUIDXGIResource@@IAEBVCDDI_PRIMARY_DESC@@@Z"]}
-{"@id":"?SetPrivateDataHelper@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter4@@@@IEAAJAEBU_GUID@@IPEBXI@Z","symbol_ids":["?SetPrivateDataHelper@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter4@@@@IEAAJAEBU_GUID@@IPEBXI@Z"]}
+{"@id":"?SetPrivateDataHelper@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter4@@@@IEAAJAEBU_GUID@@IPEBXI@Z","symbol_ids":["?SetPrivateDataHelper@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter4@@@@IEAAJAEBU_GUID@@IPEBXI@Z","CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIAdapter4>::SetPrivateDataHelper"]}
+{"@id":"`ATL::CComObject<CDXGIFactory>::CComObject<CDXGIFactory>'::`1'::dtor$0","symbol_ids":["`ATL::CComObject<CDXGIFactory>::CComObject<CDXGIFactory>'::`1'::dtor$0","`ATL::CComObject<CDXGIFactory>::~CComObject<CDXGIFactory>'::`1'::dtor$0"]}
+{"@id":"`CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList>::InitCommandList'::`1'::dtor$2","symbol_ids":["`CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList>::InitCommandList'::`1'::dtor$2"]}
+{"@id":"`CDXGISwapChain::HybridInfo::~HybridInfo'::`1'::dtor$5","symbol_ids":["`CDXGISwapChain::HybridInfo::~HybridInfo'::`1'::dtor$5"]}
+{"@id":"`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$0","symbol_ids":["`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$0"]}
+{"@id":"`CModule::InsertFactory'::`1'::dtor$0","symbol_ids":["`CModule::InsertFactory'::`1'::dtor$0"]}
+{"@id":"`dynamic atexit destructor for 'ProxyWindowClass''","symbol_ids":["`dynamic atexit destructor for 'ProxyWindowClass''"]}

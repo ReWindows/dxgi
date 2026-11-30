@@ -1,10 +1,15 @@
 {"/rva":111488,"/size":0,"/vaddr":6442562432,"@id":"??1?$CComPtr@UID3D11Texture2D@@@ATL@@QEAA@XZ"}
-{"/rva":334380,"/size":124,"/vaddr":6442785324,"@id":"??1?$CUseCountedObject@V?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@UEAA@XZ"}
+{"/rva":335344,"/size":48,"/vaddr":6442786288,"@id":"??1?$CUseCountedObject@V?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@UEAA@XZ"}
 {"/rva":287524,"/size":96,"/vaddr":6442738468,"@id":"??1CETWEvent_IDXGIOutput_TakeOwnership@@QEAA@XZ"}
-{"/rva":401024,"/size":32,"/vaddr":6442851968,"@id":"?UCQueryInterface@CPublicUseCountWatcher@@UEAAJKAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":402076,"/size":68,"/vaddr":6442853020,"@id":"?UpdateMaxMinRect@FullscreenPresentInfo@@QEAAX_NAEAUtagRECT@@AEBU2@@Z"}
-{"/rva":445456,"/size":0,"/vaddr":6442896400,"@id":"?_entries@?1??_GetEntries@CDXGILightweightDevice@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B"}
-{"/rva":556840,"/size":0,"/vaddr":6443007784,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntuser_uicontext_ext_l1_1_0_dll"}
+{"/rva":402176,"/size":32,"/vaddr":6442853120,"@id":"?UCQueryInterface@CPublicUseCountWatcher@@UEAAJKAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":403228,"/size":68,"/vaddr":6442854172,"@id":"?UpdateMaxMinRect@FullscreenPresentInfo@@QEAAX_NAEAUtagRECT@@AEBU2@@Z"}
+{"/rva":445440,"/size":0,"/vaddr":6442896384,"@id":"?_entries@?1??_GetEntries@CDXGILightweightDevice@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B"}
+{"/procedure_size":13,"/rva":18788,"/size":13,"/vaddr":6442469732,"@id":"CMTUseCountedObject<CDXGISwapChain>::CFinalReleaseSentinel::~CFinalReleaseSentinel"}
+{"/rva":556896,"/size":0,"/vaddr":6443007840,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntuser_uicontext_ext_l1_1_0_dll"}
 {"/rva":615136,"/size":0,"/vaddr":6443066080,"@id":"__imp_GetDeviceCaps"}
-{"/rva":496292,"/size":0,"/vaddr":6442947236,"@id":"__real@3d000000"}
+{"/rva":496308,"/size":0,"/vaddr":6442947252,"@id":"__real@3d000000"}
 {"/rva":137184,"/size":0,"/vaddr":6442588128,"@id":"__tailMerge_ext_ms_win_ntuser_private_l1_1_1_dll"}
+{"/procedure_size":12,"/rva":409930,"/size":12,"/vaddr":6442860874,"@id":"`CDXGIAdapter::RegisterVideoMemoryBudgetChangeNotificationEvent'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":333573,"/size":12,"/vaddr":6442784517,"@id":"`TComObject<CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList> >::TComObject<CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList> >'::`1'::dtor$1"}
+{"/procedure_size":15,"/rva":152288,"/size":15,"/vaddr":6442603232,"@id":"`dynamic atexit destructor for 'std::_Error_objects<int>::_System_object''"}
+{"/procedure_size":219,"/rva":104756,"/size":219,"/vaddr":6442555700,"@id":"std::_Hash<std::_Umap_traits<SGuid,CPrivateData,std::_Uhash_compare<SGuid,std::hash<SGuid>,std::equal_to<SGuid> >,std::allocator<std::pair<SGuid const ,CPrivateData> >,0> >::_Insert<std::pair<SGuid const ,CPrivateData> & __ptr64,std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<SGuid const ,CPrivateData> > > > >"}

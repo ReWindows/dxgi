@@ -3,3 +3,6 @@
 {"@id":"?FinalConstruct@CDXGIIndirectSwapChain@@QEAAXAEBUTConstructorArgs@1@@Z","symbol_ids":["?FinalConstruct@CDXGIIndirectSwapChain@@QEAAXAEBUTConstructorArgs@1@@Z"]}
 {"@id":"?_GetEntries@?$CDXGIResourceImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput6@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ","symbol_ids":["?_GetEntries@?$CDXGIResourceImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput6@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ"]}
 {"@id":"__GSHandlerCheckCommon","symbol_ids":["__GSHandlerCheckCommon"]}
+{"@id":"`CDXGIOutputDuplication::Initialize'::`1'::dtor$0","symbol_ids":["`CDXGIOutputDuplication::Initialize'::`1'::dtor$0"]}
+{"@id":"`CDXGISwapChain::CreateHybridFSSurfaces'::`1'::dtor$5","symbol_ids":["`CDXGISwapChain::CreateHybridFSSurfaces'::`1'::dtor$5"]}
+{"@id":"`FindGameConfigFromStoreAndFeatures'::`1'::dtor$0","symbol_ids":["`FindGameConfigFromStoreAndFeatures'::`1'::dtor$0"]}

@@ -1,8 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":410768,"/size":184,"@id":"??1CDXGIIndirectSwapChain@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":411920,"/size":131,"@id":"??1CDXGIIndirectSwapChain@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":287332,"/size":96,"@id":"??1CETWEvent_IDXGIOutput_SetDisplaySurface@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":81088,"/size":16,"@id":"?DisplayConfigGetDeviceInfo@CDXGKernelEnumeration@@UEAAJPEAUDISPLAYCONFIG_DEVICE_INFO_HEADER@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":56304,"/size":368,"@id":"?GetDesc@CDXGISwapChain@@UEAAJPEAUDXGI_SWAP_CHAIN_DESC@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":405584,"/size":576,"@id":"?PresentMultiplaneOverlay@CDXGISwapChain@@UEAAJIIW4DXGI_HDR_METADATA_TYPE@@PEBXIPEBU_DXGI_PRESENT_MULTIPLANE_OVERLAY@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56304,"/size":358,"@id":"?GetDesc@CDXGISwapChain@@UEAAJPEAUDXGI_SWAP_CHAIN_DESC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":406736,"/size":576,"@id":"?PresentMultiplaneOverlay@CDXGISwapChain@@UEAAJIIW4DXGI_HDR_METADATA_TYPE@@PEBXIPEBU_DXGI_PRESENT_MULTIPLANE_OVERLAY@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":247344,"/size":84,"@id":"?RtlNtStatusToDosErrorNoTeb@details@wil@@YAKJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":139912,"/size":280,"@id":"?UnbindFromDwm@CDXGISwapChain@@QEAAX_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":312804,"/size":244,"@id":"?_Reallocate@?$vector@UCDXGIEnumeratedMode@@V?$allocator@UCDXGIEnumeratedMode@@@std@@@std@@IEAAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":139912,"/size":267,"@id":"?UnbindFromDwm@CDXGISwapChain@@QEAAX_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":313332,"/size":209,"@id":"?_Reallocate@?$vector@UCDXGIEnumeratedMode@@V?$allocator@UCDXGIEnumeratedMode@@@std@@@std@@IEAAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":347891,"/size":12,"@id":"`CDXGIFactory::CreateSwapChainForHwndImpl'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":148044,"/size":37,"@id":"`CFlipPresentToDWM<CDXGISwapChainWrapper>::FlipPresentCore'::`1'::catch$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":144615,"/size":12,"@id":"`wil::details_abi::RawUsageIndex::Iterate'::`1'::dtor$0"}

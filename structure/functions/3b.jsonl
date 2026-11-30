@@ -6,3 +6,9 @@
 {"@id":"?ReleaseAndAcquireBuffer@CDXGIIndirectSwapChain@@UEAAJIPEAXPEAIPEAPEAUIDXGIResource@@@Z","symbol_ids":["?ReleaseAndAcquireBuffer@CDXGIIndirectSwapChain@@UEAAJIPEAXPEAIPEAPEAUIDXGIResource@@@Z"]}
 {"@id":"McTemplateU0ppqpt","symbol_ids":["McTemplateU0ppqpt"]}
 {"@id":"__imp_load_CreateWindowExA","symbol_ids":["__imp_load_CreateWindowExA"]}
+{"@id":"`ATL::CComObject<CDXGIAdapter>::CreateInstance'::`1'::catch$1","symbol_ids":["`ATL::CComObject<CDXGIAdapter>::CreateInstance'::`1'::catch$1"]}
+{"@id":"`ATL::CComObject<CDXGIAdapter>::~CComObject<CDXGIAdapter>'::`1'::dtor$13","symbol_ids":["`ATL::CComObject<CDXGIAdapter>::~CComObject<CDXGIAdapter>'::`1'::dtor$13"]}
+{"@id":"`CDXGIFactory::CreateSwapChainValidate'::`1'::dtor$4","symbol_ids":["`CDXGIFactory::CreateSwapChainValidate'::`1'::dtor$4"]}
+{"@id":"`CDXGIFactory::SampleAdaptersWorker'::`1'::dtor$2","symbol_ids":["`CDXGIFactory::SampleAdaptersWorker'::`1'::dtor$2"]}
+{"@id":"`CDXGISwapChain::CCreateFullscreenSentinel::~CCreateFullscreenSentinel'::`1'::catch$1","symbol_ids":["`CDXGISwapChain::CCreateFullscreenSentinel::~CCreateFullscreenSentinel'::`1'::catch$1"]}
+{"@id":"`CDXGISwapChain::PresentViaGDI'::`1'::catch$5","symbol_ids":["`CDXGISwapChain::PresentViaGDI'::`1'::catch$5"]}

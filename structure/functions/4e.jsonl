@@ -1,6 +1,6 @@
 {"@id":"?CloseAdapters@CDXGIFactory@@AEAAXAEAU_D3DKMT_ENUMADAPTERS2@@P6AJPEBU_D3DKMT_CLOSEADAPTER@@@Z@Z","symbol_ids":["?CloseAdapters@CDXGIFactory@@AEAAXAEAU_D3DKMT_ENUMADAPTERS2@@P6AJPEBU_D3DKMT_CLOSEADAPTER@@@Z@Z"]}
-{"@id":"?NTStatusToHResult@@YAJJ@Z","symbol_ids":["?NTStatusToHResult@@YAJJ@Z"]}
-{"@id":"?NonCachedIsRemoteDevice@@YA_JXZ","symbol_ids":["?NonCachedIsRemoteDevice@@YA_JXZ"]}
+{"@id":"?NTStatusToHResult@@YAJJ@Z","symbol_ids":["?NTStatusToHResult@@YAJJ@Z","NTStatusToHResult"]}
+{"@id":"?NonCachedIsRemoteDevice@@YA_JXZ","symbol_ids":["?NonCachedIsRemoteDevice@@YA_JXZ","NonCachedIsRemoteDevice"]}
 {"@id":"?ReportVariantUsageToService@?$Feature@U__WilFeatureTraits_Feature_DXGI_GameConfigStore_Override@@@wil@@CAX_NW4Variant_DXGI_GameConfigStore_Override@@W4VariantReportingKind@2@_K@Z","symbol_ids":["?ReportVariantUsageToService@?$Feature@U__WilFeatureTraits_Feature_DXGI_GameConfigStore_Override@@@wil@@CAX_NW4Variant_DXGI_GameConfigStore_Override@@W4VariantReportingKind@2@_K@Z"]}
 {"@id":"?TransformDirtyRegions@CDXGISwapChain@@QEAAXAEAU_D3DKMT_DIRTYREGIONS@@PEBUtagRECT@@@Z","symbol_ids":["?TransformDirtyRegions@CDXGISwapChain@@QEAAXAEAU_D3DKMT_DIRTYREGIONS@@PEBUtagRECT@@@Z"]}
 {"@id":"ceilf","symbol_ids":["ceilf"]}

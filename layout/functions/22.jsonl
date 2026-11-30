@@ -1,5 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":9232,"/size":176,"@id":"?CheckPresentDurationSupport@CDXGISwapChain@@UEAAJIPEAI0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":142112,"/size":16,"@id":"?GetBuffer@CDXGISwapChain@@WHI@EAAJIAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":417756,"/size":240,"@id":"?LogCreateSwapChainEvent@CDXGITelemetryHelper@@QEAAXPEAVCDXGIAdapter@@PEAUIUnknown@@PEBUDXGI_SWAP_CHAIN_DESC@@PEAPEAUIDXGISwapChain@@J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":363696,"/size":32,"@id":"?QueryHybridVetoList@@YAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9232,"/size":167,"@id":"?CheckPresentDurationSupport@CDXGISwapChain@@UEAAJIPEAI0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":142096,"/size":16,"@id":"?GetBuffer@CDXGISwapChain@@WHI@EAAJIAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":418108,"/size":240,"@id":"?LogCreateSwapChainEvent@CDXGITelemetryHelper@@QEAAXPEAVCDXGIAdapter@@PEAUIUnknown@@PEBUDXGI_SWAP_CHAIN_DESC@@PEAPEAUIDXGISwapChain@@J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":365136,"/size":32,"@id":"?QueryHybridVetoList@@YAHXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":94240,"/size":12,"@id":"?Unlock@CAtlModule@ATL@@UEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4688,"/size":25,"@id":"ATL::`dynamic initializer for '_AtlBaseModule''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":354460,"/size":12,"@id":"`FullscreenWatchdogThreadWorker'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":150335,"/size":35,"@id":"`std::_Tree<std::_Tmap_traits<_LUID,bool,std::less<_LUID>,std::allocator<std::pair<_LUID const ,bool> >,0> >::_Insert_hint<std::pair<_LUID const ,bool> & __ptr64,std::_Tree_node<std::pair<_LUID const ,bool>,void * __ptr64> * __ptr64>'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":331369,"/size":12,"@id":"`std::_Unguarded_partition<SAdapterDesc * __ptr64>'::`1'::dtor$2"}

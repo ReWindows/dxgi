@@ -1,8 +1,10 @@
 {"@id":"??0CDXGIOutputDuplication@@QEAA@XZ","symbol_ids":["??0CDXGIOutputDuplication@@QEAA@XZ"]}
 {"@id":"?AddRef@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@WBA@EAAKXZ","symbol_ids":["?AddRef@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@WBA@EAAKXZ"]}
 {"@id":"?AddRef@?$CMTUseCountedObject@VCDXGISwapChain@@@@WJI@EAAKXZ","symbol_ids":["?AddRef@?$CMTUseCountedObject@VCDXGISwapChain@@@@WJI@EAAKXZ"]}
-{"@id":"?GetCachedVariantState@?$Feature@U__WilFeatureTraits_Feature_DXGI_GameConfigStore_Override@@@wil@@CA?AW4Variant_DXGI_GameConfigStore_Override@@XZ","symbol_ids":["?GetCachedVariantState@?$Feature@U__WilFeatureTraits_Feature_DXGI_GameConfigStore_Override@@@wil@@CA?AW4Variant_DXGI_GameConfigStore_Override@@XZ"]}
-{"@id":"?GetDeviceFlipExSemaphoreHandle@CDXGISwapChain@@QEAAPEAXXZ","symbol_ids":["?GetDeviceFlipExSemaphoreHandle@CDXGISwapChain@@QEAAPEAXXZ"]}
+{"@id":"?GetCachedVariantState@?$Feature@U__WilFeatureTraits_Feature_DXGI_GameConfigStore_Override@@@wil@@CA?AW4Variant_DXGI_GameConfigStore_Override@@XZ","symbol_ids":["?GetCachedVariantState@?$Feature@U__WilFeatureTraits_Feature_DXGI_GameConfigStore_Override@@@wil@@CA?AW4Variant_DXGI_GameConfigStore_Override@@XZ","wil::Feature<__WilFeatureTraits_Feature_DXGI_GameConfigStore_Override>::GetCachedVariantState"]}
+{"@id":"?GetDeviceFlipExSemaphoreHandle@CDXGISwapChain@@QEAAPEAXXZ","symbol_ids":["?GetDeviceFlipExSemaphoreHandle@CDXGISwapChain@@QEAAPEAXXZ","CDXGISwapChain::GetDeviceFlipExSemaphoreHandle"]}
 {"@id":"?GetSourceRect@CDXGISwapChain@@UEAAJPEAUtagRECT@@@Z","symbol_ids":["?GetSourceRect@CDXGISwapChain@@UEAAJPEAUtagRECT@@@Z"]}
 {"@id":"?wil_details_NtUpdateWnfStateData@@YAJPEBU__WIL__WNF_STATE_NAME@@PEBXKPEBU__WIL__WNF_TYPE_ID@@1KK@Z","symbol_ids":["?wil_details_NtUpdateWnfStateData@@YAJPEBU__WIL__WNF_STATE_NAME@@PEBXKPEBU__WIL__WNF_TYPE_ID@@1KK@Z"]}
+{"@id":"__DllMainCRTStartup$filt$7","symbol_ids":["__DllMainCRTStartup$filt$7"]}
 {"@id":"__imp_load_SelectObject","symbol_ids":["__imp_load_SelectObject"]}
+{"@id":"`CDXGIFactory::EnumOutputByLuid'::`1'::dtor$1","symbol_ids":["`CDXGIFactory::EnumOutputByLuid'::`1'::dtor$1"]}

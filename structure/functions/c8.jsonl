@@ -1,10 +1,14 @@
 {"@id":"??0UsageIndexes@details_abi@wil@@QEAA@XZ","symbol_ids":["??0UsageIndexes@details_abi@wil@@QEAA@XZ"]}
 {"@id":"??1?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@QEAA@XZ","symbol_ids":["??1?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@QEAA@XZ"]}
-{"@id":"??1?$shutdown_aware_object@VFeatureStateManager@details@wil@@@wil@@QEAA@XZ","symbol_ids":["??1?$shutdown_aware_object@VFeatureStateManager@details@wil@@@wil@@QEAA@XZ"]}
+{"@id":"??1?$shutdown_aware_object@VFeatureStateManager@details@wil@@@wil@@QEAA@XZ","symbol_ids":["??1?$shutdown_aware_object@VFeatureStateManager@details@wil@@@wil@@QEAA@XZ","wil::shutdown_aware_object<wil::details::FeatureStateManager>::~shutdown_aware_object<wil::details::FeatureStateManager>"]}
 {"@id":"?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WKI@EAAKXZ","symbol_ids":["?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WKI@EAAKXZ"]}
 {"@id":"?GetSharedResourceAdapterLuid@CDXGIFactory@@UEAAJPEAXPEAU_LUID@@@Z","symbol_ids":["?GetSharedResourceAdapterLuid@CDXGIFactory@@UEAAJPEAXPEAU_LUID@@@Z"]}
-{"@id":"?MakeWindowAssociation@CDXGIFactory@@UEAAJPEAUHWND__@@I@Z","symbol_ids":["?MakeWindowAssociation@CDXGIFactory@@UEAAJPEAUHWND__@@I@Z"]}
+{"@id":"?MakeWindowAssociation@CDXGIFactory@@UEAAJPEAUHWND__@@I@Z","symbol_ids":["?MakeWindowAssociation@CDXGIFactory@@UEAAJPEAUHWND__@@I@Z","CDXGIFactory::MakeWindowAssociation"]}
 {"@id":"?UpdateGlobalDCompositionInfo@CLazyModule@@QEAAXPEAUHWND__@@PEAUIUnknown@@_N1@Z","symbol_ids":["?UpdateGlobalDCompositionInfo@CLazyModule@@QEAAXPEAUHWND__@@PEAUIUnknown@@_N1@Z"]}
 {"@id":"?attach@UniqueHMODULE@@QEAAXPEAUHINSTANCE__@@@Z","symbol_ids":["?attach@UniqueHMODULE@@QEAAXPEAUHINSTANCE__@@@Z"]}
 {"@id":"__GSHandlerCheck","symbol_ids":["__GSHandlerCheck"]}
 {"@id":"__imp_load_SetWindowLongA","symbol_ids":["__imp_load_SetWindowLongA"]}
+{"@id":"`CDXGIAdapter::EnumOutputsImpl'::`1'::catch$3","symbol_ids":["`CDXGIAdapter::EnumOutputsImpl'::`1'::catch$3"]}
+{"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIFactory5>::SetPrivateDataHelper'::`1'::dtor$7","symbol_ids":["`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIFactory5>::SetPrivateDataHelper'::`1'::dtor$7","`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGILightweightDevice>::SetPrivateDataHelper'::`1'::dtor$7","`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIOutputDuplication>::SetPrivateDataHelper'::`1'::dtor$7"]}
+{"@id":"`CDXGIOutput::TakeOwnershipImpl'::`1'::dtor$2","symbol_ids":["`CDXGIOutput::TakeOwnershipImpl'::`1'::dtor$2"]}
+{"@id":"`CDXGISwapChain::PresentImplCore'::`1'::dtor$1","symbol_ids":["`CDXGISwapChain::PresentImplCore'::`1'::dtor$1"]}

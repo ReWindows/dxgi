@@ -1,5 +1,8 @@
+{"@id":"??0_com_error@@QEAA@JPEAUIErrorInfo@@_N@Z","symbol_ids":["??0_com_error@@QEAA@JPEAUIErrorInfo@@_N@Z"]}
 {"@id":"?IsRectInSize@@YA_NPEBUtagRECT@@II@Z","symbol_ids":["?IsRectInSize@@YA_NPEBUtagRECT@@II@Z"]}
-{"@id":"?Notify@NotificationRecord@NotificationRegistry@@QEBA_NXZ","symbol_ids":["?Notify@NotificationRecord@NotificationRegistry@@QEBA_NXZ"]}
+{"@id":"?Notify@NotificationRecord@NotificationRegistry@@QEBA_NXZ","symbol_ids":["?Notify@NotificationRecord@NotificationRegistry@@QEBA_NXZ","NotificationRegistry::NotificationRecord::Notify"]}
 {"@id":"?StringCchCopyA@@YAJPEAD_KPEBD@Z","symbol_ids":["?StringCchCopyA@@YAJPEAD_KPEBD@Z"]}
 {"@id":"?_Copy@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAX_K0@Z","symbol_ids":["?_Copy@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAX_K0@Z"]}
 {"@id":"?gammaToLinear@@YAMM@Z","symbol_ids":["?gammaToLinear@@YAMM@Z"]}
+{"@id":"`CDXGIFactory::CreateSwapChainDWMImpl'::`1'::dtor$0","symbol_ids":["`CDXGIFactory::CreateSwapChainDWMImpl'::`1'::dtor$0"]}
+{"@id":"`CDXGIOutputDuplication::Initialize'::`1'::dtor$4","symbol_ids":["`CDXGIOutputDuplication::Initialize'::`1'::dtor$4"]}

@@ -1,8 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":283492,"/size":240,"@id":"??0CClosestMMHelper@@QEAA@AEBUDXGI_MODE_DESC1@@AEBVCDXGIModeDesc@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":283492,"/size":223,"@id":"??0CClosestMMHelper@@QEAA@AEBUDXGI_MODE_DESC1@@AEBVCDXGIModeDesc@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":97720,"/size":40,"@id":"??3@YAXPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":287936,"/size":48,"@id":"??_ECSourceBits@@UEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":131748,"/size":8,"@id":"??_M@YAXPEAX_K1P6AX0@Z@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":81224,"/size":172,"@id":"?AdapterSupportsMaximizedWindowedModeForGameDVR@@YA_NIP6AJPEBU_D3DKMT_QUERYADAPTERINFO@@@Z@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":347952,"/size":32,"@id":"?DriverSupportsOverlays@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":396256,"/size":96,"@id":"?SetPresentDuration@CDXGISwapChain@@UEAAJI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":366000,"/size":32,"@id":"?SetPrivateDataInterface@?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":349088,"/size":32,"@id":"?DriverSupportsOverlays@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":397408,"/size":96,"@id":"?SetPresentDuration@CDXGISwapChain@@UEAAJI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":367472,"/size":32,"@id":"?SetPrivateDataInterface@?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":148652,"/size":12,"@id":"`CDXGIBaseAdapter::CDXGIBaseAdapter'::`1'::dtor$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":144691,"/size":12,"@id":"`CDXGIOutput::GetMultiplaneOverlayCapsInternal'::`1'::dtor$0"}

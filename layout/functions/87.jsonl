@@ -1,9 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":114884,"/size":20,"@id":"??1?$ProcessLocalStorage@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":22688,"/size":48,"@id":"??_E?$CMTUseCountedObject@VCDXGISwapChain@@@@UEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":77536,"/size":1040,"@id":"?FillInDesc@SAdapterDesc@@AEAAXAEBU_DISPLAYCONFIG_GET_DISPLAY_INFO@@AEBU_D3DKMT_ADAPTERINFO@@P6AJPEBU_D3DKMT_QUERYADAPTERINFO@@@ZP6AJPEAU_D3DKMT_QUERYVIDEOMEMORYINFO@@@Z@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22688,"/size":43,"@id":"??_E?$CMTUseCountedObject@VCDXGISwapChain@@@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":77536,"/size":1034,"@id":"?FillInDesc@SAdapterDesc@@AEAAXAEBU_DISPLAYCONFIG_GET_DISPLAY_INFO@@AEBU_D3DKMT_ADAPTERINFO@@P6AJPEBU_D3DKMT_QUERYADAPTERINFO@@@ZP6AJPEAU_D3DKMT_QUERYVIDEOMEMORYINFO@@@Z@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":115760,"/size":16,"@id":"?GetHardwareProtectionCaps@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAXPEAH0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":13080,"/size":88,"@id":"?HRESULTFromNTSTATUS@@YAJJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47256,"/size":376,"@id":"?RecordJournalImpl@CModule@@QEAAXIPEBD_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":364608,"/size":32,"@id":"?RemoveDevice@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAXJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":395744,"/size":44,"@id":"?SetCurrentSwapchainBuffer@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@QEAAXPEAUIDXGIResource@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":324908,"/size":120,"@id":"?_Reserve@?$vector@GV?$allocator@G@std@@@std@@IEAAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13080,"/size":80,"@id":"?HRESULTFromNTSTATUS@@YAJJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47256,"/size":363,"@id":"?RecordJournalImpl@CModule@@QEAAXIPEBD_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":366080,"/size":32,"@id":"?RemoveDevice@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAXJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":396896,"/size":44,"@id":"?SetCurrentSwapchainBuffer@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@QEAAXPEAUIDXGIResource@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":325652,"/size":120,"@id":"?_Reserve@?$vector@GV?$allocator@G@std@@@std@@IEAAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":246396,"/size":12,"@id":"`wil::details_abi::ProcessLocalStorageData<wil::details_abi::ProcessLocalData>::Release'::`1'::dtor$0"}

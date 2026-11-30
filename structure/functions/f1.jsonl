@@ -9,3 +9,6 @@
 {"@id":"?push_back@?$vector@UCallbackRecord@CDestructionNotifier@@V?$allocator@UCallbackRecord@CDestructionNotifier@@@std@@@std@@QEAAX$$QEAUCallbackRecord@CDestructionNotifier@@@Z","symbol_ids":["?push_back@?$vector@UCallbackRecord@CDestructionNotifier@@V?$allocator@UCallbackRecord@CDestructionNotifier@@@std@@@std@@QEAAX$$QEAUCallbackRecord@CDestructionNotifier@@@Z"]}
 {"@id":"DXGIInitializeDevMode","symbol_ids":["DXGIInitializeDevMode"]}
 {"@id":"McTemplateU0pqq","symbol_ids":["McTemplateU0pqq"]}
+{"@id":"`CDXGIBaseAdapter::CDXGIBaseAdapter'::`1'::dtor$0","symbol_ids":["`CDXGIBaseAdapter::CDXGIBaseAdapter'::`1'::dtor$0"]}
+{"@id":"`CDelegatingUseCountedObject<CD3D12ResourceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList> >::CDelegatingUseCountedObject<CD3D12ResourceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList> >'::`1'::dtor$0","symbol_ids":["`CDelegatingUseCountedObject<CD3D12ResourceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList> >::CDelegatingUseCountedObject<CD3D12ResourceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList> >'::`1'::dtor$0"]}
+{"@id":"`CSourceBitsDIBSection::CSourceBitsDIBSection'::`1'::dtor$0","symbol_ids":["`CSourceBitsDIBSection::CSourceBitsDIBSection'::`1'::dtor$0"]}

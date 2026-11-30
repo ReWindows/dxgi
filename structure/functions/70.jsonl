@@ -2,7 +2,9 @@
 {"@id":"?CreateSwapChain_SDK_MSG@@YAXPEAVCDXGIFactory@@W4DXGI_Message_Id@@PEBUDXGI_SWAP_CHAIN_DESC_INTERNAL@@@Z","symbol_ids":["?CreateSwapChain_SDK_MSG@@YAXPEAVCDXGIFactory@@W4DXGI_Message_Id@@PEBUDXGI_SWAP_CHAIN_DESC_INTERNAL@@@Z"]}
 {"@id":"?FindClosestMatchingModeFromDesktop@CDXGIOutput@@UEAAJPEBUDXGI_MODE_DESC1@@PEAU2@PEAUIUnknown@@@Z","symbol_ids":["?FindClosestMatchingModeFromDesktop@CDXGIOutput@@UEAAJPEBUDXGI_MODE_DESC1@@PEAU2@PEAUIUnknown@@@Z"]}
 {"@id":"?GetCurrentModuleName@details@wil@@YAPEBDXZ","symbol_ids":["?GetCurrentModuleName@details@wil@@YAPEBDXZ"]}
-{"@id":"?InitDirectFlip@CDXGISwapChain@@IEAAXXZ","symbol_ids":["?InitDirectFlip@CDXGISwapChain@@IEAAXXZ"]}
+{"@id":"?InitDirectFlip@CDXGISwapChain@@IEAAXXZ","symbol_ids":["?InitDirectFlip@CDXGISwapChain@@IEAAXXZ","CDXGISwapChain::InitDirectFlip"]}
 {"@id":"?_Buynode0@?$_Tree_buy@U?$pair@$$CBU_LUID@@_N@std@@V?$allocator@U?$pair@$$CBU_LUID@@_N@std@@@2@@std@@QEAAPEAU?$_Tree_node@U?$pair@$$CBU_LUID@@_N@std@@PEAX@2@XZ","symbol_ids":["?_Buynode0@?$_Tree_buy@U?$pair@$$CBU_LUID@@_N@std@@V?$allocator@U?$pair@$$CBU_LUID@@_N@std@@@2@@std@@QEAAPEAU?$_Tree_node@U?$pair@$$CBU_LUID@@_N@std@@PEAX@2@XZ"]}
 {"@id":"?_GetEntries@?$CDXGIUseCountedDeviceSubObjectImpl@UIDXGIIndirectSwapChain@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ","symbol_ids":["?_GetEntries@?$CDXGIUseCountedDeviceSubObjectImpl@UIDXGIIndirectSwapChain@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ"]}
 {"@id":"?clear@?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@QEAAXXZ","symbol_ids":["?clear@?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@QEAAXXZ"]}
+{"@id":"`CDXGIFactory::~CDXGIFactory'::`1'::dtor$11","symbol_ids":["`CDXGIFactory::~CDXGIFactory'::`1'::dtor$11"]}
+{"@id":"`std::vector<SOutputDesc,std::allocator<SOutputDesc> >::_Insert_n'::`1'::catch$0","symbol_ids":["`std::vector<SOutputDesc,std::allocator<SOutputDesc> >::_Insert_n'::`1'::catch$0"]}

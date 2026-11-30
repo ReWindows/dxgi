@@ -1,20 +1,22 @@
 {"/rva":279520,"/size":164,"/vaddr":6442730464,"@id":"??$_Median@PEAUCDXGIEnumeratedMode@@U?$less@VCDXGIModeDesc@@@std@@@std@@YAXPEAUCDXGIEnumeratedMode@@00U?$less@VCDXGIModeDesc@@@0@@Z"}
-{"/rva":331764,"/size":268,"/vaddr":6442782708,"@id":"??0?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@QEAA@AEBUTConstructorArgs@0@PEAUILockOwner@@@Z"}
-{"/rva":443928,"/size":0,"/vaddr":6442894872,"@id":"??_7?$CDelegatingUseCountedObject@V?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@6BIDXGISurface@@@"}
-{"/rva":487200,"/size":0,"/vaddr":6442938144,"@id":"??_C@_0BE@JONHPENG@map?1set?$DMT?$DO?5too?5long?$AA@"}
-{"/rva":459664,"/size":0,"/vaddr":6442910608,"@id":"??_C@_0BG@DHPCNBJB@address?5not?5available?$AA@"}
-{"/rva":491264,"/size":0,"/vaddr":6442942208,"@id":"??_C@_0BI@DLHILJEA@GetDC?5on?5window?5failed?4?$AA@"}
-{"/rva":494752,"/size":0,"/vaddr":6442945696,"@id":"??_C@_0P@NOHOKGPA@ASTC_5X4_FLOAT?$AA@"}
-{"/rva":140896,"/size":16,"/vaddr":6442591840,"@id":"?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WLA@EAAKXZ"}
-{"/rva":35000,"/size":136,"/vaddr":6442485944,"@id":"?EnsureSubscribedToUsageFlush@EnabledStateManager@details@wil@@QEAAXP6AXPEAX@Z@Z"}
-{"/rva":382432,"/size":240,"/vaddr":6442833376,"@id":"?GetDestSize@CDXGISwapChain@@UEAAJPEAI0@Z"}
+{"/rva":332500,"/size":282,"/vaddr":6442783444,"@id":"??0?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@QEAA@AEBUTConstructorArgs@0@PEAUILockOwner@@@Z"}
+{"/rva":444184,"/size":0,"/vaddr":6442895128,"@id":"??_7?$CDelegatingUseCountedObject@V?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@6BIDXGISurface@@@"}
+{"/rva":487216,"/size":0,"/vaddr":6442938160,"@id":"??_C@_0BE@JONHPENG@map?1set?$DMT?$DO?5too?5long?$AA@"}
+{"/rva":459648,"/size":0,"/vaddr":6442910592,"@id":"??_C@_0BG@DHPCNBJB@address?5not?5available?$AA@"}
+{"/rva":491280,"/size":0,"/vaddr":6442942224,"@id":"??_C@_0BI@DLHILJEA@GetDC?5on?5window?5failed?4?$AA@"}
+{"/rva":494768,"/size":0,"/vaddr":6442945712,"@id":"??_C@_0P@NOHOKGPA@ASTC_5X4_FLOAT?$AA@"}
+{"/rva":140880,"/size":16,"/vaddr":6442591824,"@id":"?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WLA@EAAKXZ"}
+{"/rva":35000,"/size":0,"/vaddr":6442485944,"@id":"?EnsureSubscribedToUsageFlush@EnabledStateManager@details@wil@@QEAAXP6AXPEAX@Z@Z"}
+{"/rva":383632,"/size":240,"/vaddr":6442834576,"@id":"?GetDestSize@CDXGISwapChain@@UEAAJPEAI0@Z"}
 {"/rva":235616,"/size":80,"/vaddr":6442686560,"@id":"?IncrementPresentCount@CDXGISwapChain@@IEAAXXZ"}
 {"/rva":83456,"/size":112,"/vaddr":6442534400,"@id":"?SetAdapterCapabilities@CDXGIBaseAdapter@@UEAAXPEAUDXGI_ADAPTER_CAPABILITIES@@@Z"}
-{"/rva":93132,"/size":116,"/vaddr":6442544076,"@id":"?_Buynode0@?$_List_alloc@$0A@U?$_List_base_types@PEAVCDXGISwapChain@@V?$allocator@PEAVCDXGISwapChain@@@std@@@std@@@std@@QEAAPEAU?$_List_node@PEAVCDXGISwapChain@@PEAX@2@PEAU32@0@Z"}
+{"/rva":93132,"/size":0,"/vaddr":6442544076,"@id":"?_Buynode0@?$_List_alloc@$0A@U?$_List_base_types@PEAVCDXGISwapChain@@V?$allocator@PEAVCDXGISwapChain@@@std@@@std@@@std@@QEAAPEAU?$_List_node@PEAVCDXGISwapChain@@PEAX@2@PEAU32@0@Z"}
+{"/procedure_size":67,"/rva":44056,"/size":67,"/vaddr":6442495000,"@id":"ThreadAffinitizedWorkerThread<enum ProxyWindowCommands>::CleanupThread"}
 {"/rva":575712,"/size":0,"/vaddr":6443026656,"@id":"__hmod__api_ms_win_security_sddl_l1_1_0_dll"}
 {"/rva":614784,"/size":0,"/vaddr":6443065728,"@id":"__imp_EqualRect"}
 {"/rva":614984,"/size":0,"/vaddr":6443065928,"@id":"__imp_GetWindowThreadProcessId"}
 {"/rva":138038,"/size":12,"/vaddr":6442588982,"@id":"__imp_load_LoadCursorW"}
 {"/rva":135589,"/size":133,"/vaddr":6442586533,"@id":"__imp_load_PeekMessageA"}
-{"/rva":496280,"/size":0,"/vaddr":6442947224,"@id":"__pfnDefaultDliFailureHook2"}
+{"/rva":496296,"/size":0,"/vaddr":6442947240,"@id":"__pfnDefaultDliFailureHook2"}
 {"/rva":131280,"/size":30,"/vaddr":6442582224,"@id":"__security_check_cookie"}
+{"/procedure_size":77,"/rva":23856,"/size":77,"/vaddr":6442474800,"@id":"wil::mutex_t<wil::details::unique_storage<wil::details::resource_policy<void * __ptr64,void (__cdecl*)(void * __ptr64),&wil::details::CloseHandle,wistd::integral_constant<unsigned __int64,0>,void * __ptr64,0,std::nullptr_t> >,wil::err_returncode_policy>::acquire"}

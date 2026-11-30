@@ -1,4 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":266240,"/size":16,"@id":"??$EqualDMF@$01@@YA_NAEBVCDXGIModeDesc@@0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":407392,"/size":144,"@id":"?HardwareContentProtectionTeardownCallback@@YAJU_WNF_STATE_NAME@@KPEAU_WNF_TYPE_ID@@PEAXPEBXK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":385072,"/size":260,"@id":"?InitCrossAdapterFence@CDXGISwapChain@@AEAAJAEAUCrossAdapterFence@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":408544,"/size":144,"@id":"?HardwareContentProtectionTeardownCallback@@YAJU_WNF_STATE_NAME@@KPEAU_WNF_TYPE_ID@@PEAXPEBXK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":386272,"/size":245,"@id":"?InitCrossAdapterFence@CDXGISwapChain@@AEAAJAEAUCrossAdapterFence@1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":89536,"/size":144,"@id":"?OpenKernelHandle@CDXGIAdapter@@UEAAJPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":146420,"/size":19,"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":347939,"/size":12,"@id":"`CDXGIFactory::CreateSwapChainForHwndImpl'::`1'::dtor$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":146972,"/size":12,"@id":"`CDXGIFactory::CreateSwapChainImpl'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":331357,"/size":12,"@id":"`std::_Unguarded_partition<SAdapterDesc * __ptr64>'::`1'::dtor$1"}

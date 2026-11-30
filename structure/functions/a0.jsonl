@@ -6,3 +6,6 @@
 {"@id":"?Release@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@UEAAKXZ","symbol_ids":["?Release@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@UEAAKXZ"]}
 {"@id":"?Release@InterfaceAndModuleRef@@UEAAKXZ","symbol_ids":["?Release@InterfaceAndModuleRef@@UEAAKXZ"]}
 {"@id":"__imp_load_CreateDCW","symbol_ids":["__imp_load_CreateDCW"]}
+{"@id":"`CDXGISwapChain::DestroyBackBuffers'::`1'::dtor$12","symbol_ids":["`CDXGISwapChain::DestroyBackBuffers'::`1'::dtor$12"]}
+{"@id":"`CDXGISwapChain::ScenarioResizeTarget'::`1'::dtor$5","symbol_ids":["`CDXGISwapChain::ScenarioResizeTarget'::`1'::dtor$5"]}
+{"@id":"`CDXGISwapChain::~CDXGISwapChain'::`1'::dtor$0","symbol_ids":["`CDXGISwapChain::~CDXGISwapChain'::`1'::dtor$0"]}

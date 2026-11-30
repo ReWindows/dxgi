@@ -7,3 +7,4 @@
 {"@id":"?ShouldExitThread@ProxyWindow@@UEAA_NXZ","symbol_ids":["?ShouldExitThread@ProxyWindow@@UEAA_NXZ"]}
 {"@id":"?_Tidy@?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@IEAAXXZ","symbol_ids":["?_Tidy@?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@IEAAXXZ"]}
 {"@id":"McTemplateU0pq","symbol_ids":["McTemplateU0pq","McTemplateU0pt"]}
+{"@id":"`std::_Uninit_move<DISPLAYCONFIG_PATH_INFO * __ptr64,DISPLAYCONFIG_PATH_INFO * __ptr64,std::allocator<DISPLAYCONFIG_PATH_INFO>,DISPLAYCONFIG_PATH_INFO>'::`1'::catch$0","symbol_ids":["`std::_Uninit_move<DISPLAYCONFIG_PATH_INFO * __ptr64,DISPLAYCONFIG_PATH_INFO * __ptr64,std::allocator<DISPLAYCONFIG_PATH_INFO>,DISPLAYCONFIG_PATH_INFO>'::`1'::catch$0"]}

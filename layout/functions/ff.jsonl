@@ -1,1 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":107356,"/size":84,"@id":"?DeInit@StereoModuleData@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":107356,"/size":82,"@id":"?DeInit@StereoModuleData@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":352352,"/size":12,"@id":"`CDXGIFactory::EnumOutputByLuid'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":362362,"/size":12,"@id":"`CDXGIFactory::OnPrintScreen'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":145426,"/size":52,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$12"}
+{"/cfg_edges":[],"/instructions":[],"/rva":370592,"/size":12,"@id":"`CDXGISwapChain::WithChildDevice<long,<lambda_72ebb1e61c294d7c0a349f4bd1d25456> >'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":354484,"/size":12,"@id":"`FullscreenWatchdogThreadWorker'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":150434,"/size":32,"@id":"`std::vector<_D3DKMT_ADAPTERINFO,std::allocator<_D3DKMT_ADAPTERINFO> >::_Reallocate'::`1'::catch$0"}

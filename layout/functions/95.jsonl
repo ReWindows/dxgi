@@ -1,3 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":408896,"/size":224,"@id":"?SetStereoEnabled@CDXGIFactory@@UEAAXH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":410048,"/size":224,"@id":"?SetStereoEnabled@CDXGIFactory@@UEAAXH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":133655,"/size":133,"@id":"__imp_load_SetRect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":138086,"/size":12,"@id":"__imp_load_SetWindowLongPtrA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":250918,"/size":19,"@id":"`CDXGIOutputDuplication::CDXGIOutputDuplication'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":143951,"/size":12,"@id":"`CDXGISwapChain::SetFullscreenState'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":144603,"/size":12,"@id":"`wil::details_abi::FeatureStateData::RecordUsage'::`1'::dtor$0"}

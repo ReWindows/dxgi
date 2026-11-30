@@ -1,5 +1,10 @@
 {"@id":"??$StretchScanline@$0BI@$0BM@@@YAXPEAEII0II@Z","symbol_ids":["??$StretchScanline@$0BI@$0BM@@@YAXPEAEII0II@Z","??$StretchScanline@$0BI@$0BN@@@YAXPEAEII0II@Z"]}
 {"@id":"??$_Pop_heap_0@PEAUSAdapterDesc@@U1@@std@@YAXPEAUSAdapterDesc@@00@Z","symbol_ids":["??$_Pop_heap_0@PEAUSAdapterDesc@@U1@@std@@YAXPEAUSAdapterDesc@@00@Z"]}
-{"@id":"?GetConfigValueFromBuffer@@YAIPEBXK@Z","symbol_ids":["?GetConfigValueFromBuffer@@YAIPEBXK@Z"]}
-{"@id":"?RecordUsage@RawUsageIndex@details_abi@wil@@QEAA_NPEAX_K01I@Z","symbol_ids":["?RecordUsage@RawUsageIndex@details_abi@wil@@QEAA_NPEAX_K01I@Z"]}
+{"@id":"?GetConfigValueFromBuffer@@YAIPEBXK@Z","symbol_ids":["?GetConfigValueFromBuffer@@YAIPEBXK@Z","GetConfigValueFromBuffer"]}
+{"@id":"?RecordUsage@RawUsageIndex@details_abi@wil@@QEAA_NPEAX_K01I@Z","symbol_ids":["?RecordUsage@RawUsageIndex@details_abi@wil@@QEAA_NPEAX_K01I@Z","wil::details_abi::RawUsageIndex::RecordUsage"]}
 {"@id":"?RotateBackBufferIdentities@CDXGISwapChain@@QEAAJPEBU?$SPresentArgsCore@UCDXGISwapChainWrapper@@@@_N@Z","symbol_ids":["?RotateBackBufferIdentities@CDXGISwapChain@@QEAAJPEBU?$SPresentArgsCore@UCDXGISwapChainWrapper@@@@_N@Z"]}
+{"@id":"StringVPrintfWorkerW","symbol_ids":["StringVPrintfWorkerW"]}
+{"@id":"`CDXGISwapChain::HybridInfo::HybridInfo'::`1'::dtor$3","symbol_ids":["`CDXGISwapChain::HybridInfo::HybridInfo'::`1'::dtor$3"]}
+{"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGISwapChain4>::SetPrivateDataHelper'::`1'::dtor$0","symbol_ids":["`CDXGIUseCountedObjectImpl<ILockOwner,IDXGISwapChain4>::SetPrivateDataHelper'::`1'::dtor$0"]}
+{"@id":"`CMTUseCountedObject<CDXGISwapChain>::CreateInstance'::`1'::dtor$0","symbol_ids":["`CMTUseCountedObject<CDXGISwapChain>::CreateInstance'::`1'::dtor$0"]}
+{"@id":"`CreateDXGIFactoryActualImpl'::`1'::dtor$0","symbol_ids":["`CreateDXGIFactoryActualImpl'::`1'::dtor$0","`CreateDXGIFactoryActualImpl1'::`1'::dtor$0"]}

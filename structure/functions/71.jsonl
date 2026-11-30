@@ -1,6 +1,9 @@
-{"@id":"??0CDriverBlockList@@QEAA@XZ","symbol_ids":["??0CDriverBlockList@@QEAA@XZ"]}
+{"@id":"??0CDriverBlockList@@QEAA@XZ","symbol_ids":["??0CDriverBlockList@@QEAA@XZ","CDriverBlockList::CDriverBlockList"]}
 {"@id":"??1?$CComObject@VCDXGIOutputDuplication@@@ATL@@UEAA@XZ","symbol_ids":["??1?$CComObject@VCDXGIOutputDuplication@@@ATL@@UEAA@XZ"]}
 {"@id":"??1?$function@$$A6A_NPEAX_K01I@Z@wistd@@QEAA@XZ","symbol_ids":["??1?$function@$$A6A_NPEAX_K01I@Z@wistd@@QEAA@XZ"]}
 {"@id":"??1CETWEvent_IDXGIOutput_SetGammaControl@@QEAA@XZ","symbol_ids":["??1CETWEvent_IDXGIOutput_SetGammaControl@@QEAA@XZ"]}
 {"@id":"??R?$unique_usecntptr_deleter@UIDXGIResource@@@@QEBAXPEAUIDXGIResource@@@Z","symbol_ids":["??R?$unique_usecntptr_deleter@UIDXGIResource@@@@QEBAXPEAUIDXGIResource@@@Z"]}
 {"@id":"?Release@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAAXXZ","symbol_ids":["?Release@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAAXXZ"]}
+{"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$16","symbol_ids":["`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$16"]}
+{"@id":"`CDXGISwapChain::CreateFullscreenObjects'::`1'::dtor$0","symbol_ids":["`CDXGISwapChain::CreateFullscreenObjects'::`1'::dtor$0"]}
+{"@id":"`CDXGITelemetryHelper::LogCreateSwapChainEvent_Worker'::`1'::dtor$0","symbol_ids":["`CDXGITelemetryHelper::LogCreateSwapChainEvent_Worker'::`1'::dtor$0"]}

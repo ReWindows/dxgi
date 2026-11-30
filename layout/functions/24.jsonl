@@ -1,8 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":334808,"/size":16,"@id":"??1CFinalReleaseSentinel@?$TComObject@V?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":335772,"/size":16,"@id":"??1CFinalReleaseSentinel@?$TComObject@V?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":132118,"/size":6,"@id":"??1exception@@UEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":107440,"/size":480,"@id":"?EvalAvailability@StereoModuleData@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":262896,"/size":32,"@id":"?QueryInterface@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":391968,"/size":40,"@id":"?Release@?$CComPtrBase@UIDXGIDeviceInternal3@@@ATL@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":321464,"/size":464,"@id":"?RemoveGlobalDCompositionInfo@CLazyModule@@QEAAXPEAUHWND__@@PEAUIUnknown@@_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":310536,"/size":488,"@id":"?ResolvingNonConvertingCopy@@YAXPEAUIDXGIDeviceInternal3@@PEAUIDXGIResource@@1PEBUSUBRESOURCE_BLT_MAP@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":365416,"/size":40,"@id":"?Release@?$CComPtrBase@UIDXGIDeviceInternal3@@@ATL@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":321992,"/size":452,"@id":"?RemoveGlobalDCompositionInfo@CLazyModule@@QEAAXPEAUHWND__@@PEAUIUnknown@@_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":310280,"/size":475,"@id":"?ResolvingNonConvertingCopy@@YAXPEAUIDXGIDeviceInternal3@@PEAUIDXGIResource@@1PEBUSUBRESOURCE_BLT_MAP@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":264000,"/size":144,"@id":"?SetVideoMemoryReservation@CDXGIAdapter@@UEAAJIW4DXGI_MEMORY_SEGMENT_GROUP@@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":146698,"/size":19,"@id":"`CDXGIFactory::~CDXGIFactory'::`1'::dtor$6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":146717,"/size":19,"@id":"`CDXGIFactory::~CDXGIFactory'::`1'::dtor$7"}
+{"/cfg_edges":[],"/instructions":[],"/rva":144591,"/size":12,"@id":"`wil::details_abi::RecordWnfUsageIndex'::`1'::dtor$0"}

@@ -1,10 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":274576,"/size":132,"@id":"??$StretchScanline@$0FJ@$09@@YAXPEAEII0II@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":110944,"/size":16,"@id":"??1?$CComPtr@UID3D12CommandQueue@@@ATL@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":98576,"/size":76,"@id":"??1CAtlComModule@ATL@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40488,"/size":376,"@id":"?GetDescImplFromGDI@CDXGIOutput@@AEAAXAEAY0CA@$$CBGPEAUDXGI_OUTPUT_DESC1@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":60752,"/size":4524,"@id":"?PresentImplCore@CDXGISwapChain@@QEAAJPEBU?$SPresentArgsCore@UCDXGISwapChainWrapper@@@@IPEBUtagRECT@@IPEBUDXGI_SCROLL_RECT@@PEAUIDXGIResource@@AEAUPresentResultActions@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":274844,"/size":132,"@id":"??$StretchScanline@$0FJ@$09@@YAXPEAEII0II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":110944,"/size":13,"@id":"??1?$CComPtr@UID3D12CommandQueue@@@ATL@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":98576,"/size":73,"@id":"??1CAtlComModule@ATL@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40488,"/size":373,"@id":"?GetDescImplFromGDI@CDXGIOutput@@AEAAXAEAY0CA@$$CBGPEAUDXGI_OUTPUT_DESC1@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60752,"/size":4522,"@id":"?PresentImplCore@CDXGISwapChain@@QEAAJPEBU?$SPresentArgsCore@UCDXGISwapChainWrapper@@@@IPEBUtagRECT@@IPEBUDXGI_SCROLL_RECT@@PEAUIDXGIResource@@AEAUPresentResultActions@1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":68192,"/size":12,"@id":"?ReleaseLock@CDXGIFactory@@UEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":259636,"/size":116,"@id":"?erase@?$vector@EV?$allocator@E@std@@@std@@QEAA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@E@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@E@std@@@std@@@2@0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":122556,"/size":52,"@id":"?reset@?$unique_usecntptr@UIDXGIFenceInternal@@@@QEAAXPEAUIDXGIFenceInternal@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":122556,"/size":51,"@id":"?reset@?$unique_usecntptr@UIDXGIFenceInternal@@@@QEAAXPEAUIDXGIFenceInternal@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":132802,"/size":14,"@id":"__dllonexit"}
 {"/cfg_edges":[],"/instructions":[],"/rva":137438,"/size":14,"@id":"__imp_load_SetProcessDpiAwarenessInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149120,"/size":16,"@id":"`CDestructionNotifier::~CDestructionNotifier'::`1'::dtor$0"}

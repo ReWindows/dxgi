@@ -8,3 +8,6 @@
 {"@id":"?UnregisterDestructionCallback@CDestructionNotifier@@UEAAJI@Z","symbol_ids":["?UnregisterDestructionCallback@CDestructionNotifier@@UEAAJI@Z"]}
 {"@id":"?_GetEntries@?$CDXGIDeviceSubObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter4@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ","symbol_ids":["?_GetEntries@?$CDXGIDeviceSubObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter4@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ"]}
 {"@id":"__imp_load_SetWindowsHookExW","symbol_ids":["__imp_load_SetWindowsHookExW"]}
+{"@id":"`CDXGIAdapter::EnumOutputsImpl'::`1'::dtor$1","symbol_ids":["`CDXGIAdapter::EnumOutputsImpl'::`1'::dtor$1"]}
+{"@id":"`CDXGISwapChain::PresentImpl'::`1'::dtor$5","symbol_ids":["`CDXGISwapChain::PresentImpl'::`1'::dtor$5"]}
+{"@id":"`FindGameConfigFromStoreAndFeatures'::`1'::catch$2","symbol_ids":["`FindGameConfigFromStoreAndFeatures'::`1'::catch$2"]}

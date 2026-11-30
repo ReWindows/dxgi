@@ -1,12 +1,17 @@
 {"/rva":111488,"/size":0,"/vaddr":6442562432,"@id":"??1?$CComPtr@UIDCompositionVisual@@@ATL@@QEAA@XZ"}
 {"/rva":238268,"/size":0,"/vaddr":6442689212,"@id":"??1?$list@PEAVCDXGIAdapter@@V?$allocator@PEAVCDXGIAdapter@@@std@@@std@@QEAA@XZ"}
-{"/rva":486568,"/size":0,"/vaddr":6442937512,"@id":"??_C@_0CF@IFOGLCOI@IDXGIOutput?3?3FindClosestMatching@"}
-{"/rva":459248,"/size":0,"/vaddr":6442910192,"@id":"??_C@_0M@EGEKIIMP@interrupted?$AA@"}
-{"/rva":337156,"/size":412,"/vaddr":6442788100,"@id":"?ApplicationPresentationModeImpl@CDXGIFactory@@QEAAJPEAUHWND__@@PEAXPEAW4DXGI_APPLICATION_PRESENT_MODE@@AEBU_GUID@@PEAPEAX@Z"}
-{"/rva":40204,"/size":284,"/vaddr":6442491148,"@id":"?GetDescImpl@CDXGIOutput@@AEAAJAEAY0CA@$$CBGPEAUDXGI_OUTPUT_DESC1@@@Z"}
-{"/rva":384176,"/size":176,"/vaddr":6442835120,"@id":"?GetRotation@CDXGISwapChain@@UEAAJPEAW4DXGI_MODE_ROTATION@@@Z"}
+{"/rva":486584,"/size":0,"/vaddr":6442937528,"@id":"??_C@_0CF@IFOGLCOI@IDXGIOutput?3?3FindClosestMatching@"}
+{"/rva":459232,"/size":0,"/vaddr":6442910176,"@id":"??_C@_0M@EGEKIIMP@interrupted?$AA@"}
+{"/rva":338132,"/size":344,"/vaddr":6442789076,"@id":"?ApplicationPresentationModeImpl@CDXGIFactory@@QEAAJPEAUHWND__@@PEAXPEAW4DXGI_APPLICATION_PRESENT_MODE@@AEBU_GUID@@PEAPEAX@Z"}
+{"/rva":40204,"/size":0,"/vaddr":6442491148,"@id":"?GetDescImpl@CDXGIOutput@@AEAAJAEAY0CA@$$CBGPEAUDXGI_OUTPUT_DESC1@@@Z"}
+{"/rva":385376,"/size":176,"/vaddr":6442836320,"@id":"?GetRotation@CDXGISwapChain@@UEAAJPEAW4DXGI_MODE_ROTATION@@@Z"}
 {"/rva":104356,"/size":80,"/vaddr":6442555300,"@id":"?_Erase@?$_Tree@V?$_Tmap_traits@U_LUID@@_NU?$less@U_LUID@@@std@@V?$allocator@U?$pair@$$CBU_LUID@@_N@std@@@3@$0A@@std@@@std@@IEAAXPEAU?$_Tree_node@U?$pair@$$CBU_LUID@@_N@std@@PEAX@2@@Z"}
 {"/rva":34300,"/size":44,"/vaddr":6442485244,"@id":"?wil_details_GetNtDllModuleHandle@@YAPEAUHINSTANCE__@@XZ"}
-{"/rva":448128,"/size":0,"/vaddr":6442899072,"@id":"__imp_CloseThreadpoolTimer"}
-{"/rva":448472,"/size":0,"/vaddr":6442899416,"@id":"__imp__XcptFilter"}
+{"/procedure_size":144,"/rva":89536,"/size":144,"/vaddr":6442540480,"@id":"CDXGIAdapter::OpenKernelHandle"}
+{"/rva":448112,"/size":0,"/vaddr":6442899056,"@id":"__imp_CloseThreadpoolTimer"}
+{"/rva":448456,"/size":0,"/vaddr":6442899400,"@id":"__imp__XcptFilter"}
+{"/procedure_size":12,"/rva":349958,"/size":12,"/vaddr":6442800902,"@id":"`CDXGIFactory::DumpObject'::`1'::dtor$2"}
+{"/procedure_size":12,"/rva":257307,"/size":12,"/vaddr":6442708251,"@id":"`CDXGIOutputDuplication::Initialize'::`1'::dtor$6"}
+{"/procedure_size":32,"/rva":148467,"/size":32,"/vaddr":6442599411,"@id":"`std::vector<SOutputDesc,std::allocator<SOutputDesc> >::_Reallocate'::`1'::catch$0"}
 {"/rva":132088,"/size":24,"/vaddr":6442583032,"@id":"atexit"}
+{"/procedure_size":69,"/rva":111536,"/size":69,"/vaddr":6442562480,"@id":"wil::details_abi::ThreadLocalStorage<wil::details::ThreadFailureCallbackHolder * __ptr64>::~ThreadLocalStorage<wil::details::ThreadFailureCallbackHolder * __ptr64>"}

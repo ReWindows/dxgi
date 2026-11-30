@@ -1,18 +1,27 @@
 {"/rva":426008,"/size":0,"/vaddr":6442876952,"@id":"??_7?$CMTUseCountedObject@VCDXGISwapChain@@@@6BIDXGISwapChain4@@@"}
-{"/rva":460200,"/size":0,"/vaddr":6442911144,"@id":"??_C@_0BE@IFNCKGE@network?5unreachable?$AA@"}
-{"/rva":491376,"/size":0,"/vaddr":6442942320,"@id":"??_C@_0EK@BABOHNAK@Indirect?5FS?5transition?3?5indirect@"}
-{"/rva":494136,"/size":0,"/vaddr":6442945080,"@id":"??_C@_0P@KNPHNOKH@BC7_UNORM_SRGB?$AA@"}
-{"/rva":116144,"/size":188,"/vaddr":6442567088,"@id":"?CheckDwmVidPnOwnership@CDXGISwapChain@@UEAAJPEAH@Z"}
+{"/rva":460184,"/size":0,"/vaddr":6442911128,"@id":"??_C@_0BE@IFNCKGE@network?5unreachable?$AA@"}
+{"/rva":491392,"/size":0,"/vaddr":6442942336,"@id":"??_C@_0EK@BABOHNAK@Indirect?5FS?5transition?3?5indirect@"}
+{"/rva":494152,"/size":0,"/vaddr":6442945096,"@id":"??_C@_0P@KNPHNOKH@BC7_UNORM_SRGB?$AA@"}
+{"/rva":116144,"/size":0,"/vaddr":6442567088,"@id":"?CheckDwmVidPnOwnership@CDXGISwapChain@@UEAAJPEAH@Z"}
 {"/rva":113648,"/size":192,"/vaddr":6442564592,"@id":"?DescToInternalDesc@CDXGISwapChain@@SA?AUDXGI_SWAP_CHAIN_DESC_INTERNAL@@W4ESwapChainType@@PEBUDXGI_SWAP_CHAIN_DESC1@@PEBUDXGI_SWAP_CHAIN_FULLSCREEN_DESC@@@Z"}
 {"/rva":245924,"/size":144,"/vaddr":6442696868,"@id":"?OnStateChange@EnabledStateManager@details@wil@@QEAAXXZ"}
-{"/rva":143232,"/size":16,"/vaddr":6442594176,"@id":"?Release@?$CMTUseCountedObject@VCDXGISwapChain@@@@WJI@EAAKXZ"}
+{"/rva":143216,"/size":16,"/vaddr":6442594160,"@id":"?Release@?$CMTUseCountedObject@VCDXGISwapChain@@@@WJI@EAAKXZ"}
 {"/rva":246408,"/size":260,"/vaddr":6442697352,"@id":"?ReportFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@2@JPEBGW4ReportFailureOptions@12@@Z"}
 {"/rva":247152,"/size":24,"/vaddr":6442698096,"@id":"?Return_GetLastError@in1diag3@details@wil@@YAJPEAXIPEBD@Z"}
-{"/rva":111608,"/size":92,"/vaddr":6442562552,"@id":"?SetDWORDWatch@CRegistryWatcher@@QEAAJPEAUHKEY__@@PEBD1_NP6AX2KPEAX@Z3@Z"}
+{"/rva":111608,"/size":0,"/vaddr":6442562552,"@id":"?SetDWORDWatch@CRegistryWatcher@@QEAAJPEAUHKEY__@@PEBD1_NP6AX2KPEAX@Z3@Z"}
 {"/rva":573712,"/size":0,"/vaddr":6443024656,"@id":"?data@?$_CComChainData@V?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter4@@@@V?$CDXGIDeviceSubObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter4@@@@@ATL@@2U_ATL_CHAINDATA@2@A"}
 {"/rva":576208,"/size":0,"/vaddr":6443027152,"@id":"?g_wil_details_internalSubscribeFeatureStateChangeNotification@@3P6AXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@ZEA"}
-{"/rva":486064,"/size":0,"/vaddr":6442937008,"@id":"_GUID_f13ebcd1_672c_4f8b_a631_9539ca748d71"}
-{"/rva":448944,"/size":0,"/vaddr":6442899888,"@id":"__imp_NtQueryCompositionSurfaceStatistics"}
+{"/procedure_size":139,"/rva":13488,"/size":139,"/vaddr":6442464432,"@id":"CDXGIFactory::RegisterStereoStatusEvent"}
+{"/rva":486080,"/size":0,"/vaddr":6442937024,"@id":"_GUID_f13ebcd1_672c_4f8b_a631_9539ca748d71"}
+{"/rva":448928,"/size":0,"/vaddr":6442899872,"@id":"__imp_NtQueryCompositionSurfaceStatistics"}
 {"/rva":615072,"/size":0,"/vaddr":6443066016,"@id":"__imp_SetWindowLongA"}
 {"/rva":136737,"/size":0,"/vaddr":6442587681,"@id":"__tailMerge_ext_ms_win_ntuser_misc_l1_2_0_dll"}
-{"/rva":560808,"/size":0,"/vaddr":6443011752,"@id":"ext-ms-win-gdi-draw-l1-1-1_NULL_THUNK_DATA_DLB"}
+{"/procedure_size":12,"/rva":364884,"/size":12,"/vaddr":6442815828,"@id":"`CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList>::PresentExtended'::`1'::dtor$1"}
+{"/procedure_size":19,"/rva":145260,"/size":19,"/vaddr":6442596204,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$5"}
+{"/procedure_size":38,"/rva":143570,"/size":38,"/vaddr":6442594514,"@id":"`CDXGISwapChain::CreateFullscreenObjects'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":145597,"/size":12,"/vaddr":6442596541,"@id":"`CDXGISwapChain::FinalConstruct'::`1'::dtor$2"}
+{"/procedure_size":57,"/rva":369511,"/size":57,"/vaddr":6442820455,"@id":"`std::vector<SAdapterDesc,std::allocator<SAdapterDesc> >::_Insert_n'::`1'::catch$3"}
+{"/procedure_size":32,"/rva":259491,"/size":32,"/vaddr":6442710435,"@id":"`std::vector<unsigned char,std::allocator<unsigned char> >::_Reallocate'::`1'::catch$0"}
+{"/procedure_size":101,"/rva":75920,"/size":101,"/vaddr":6442526864,"@id":"std::vector<SAdapterDesc,std::allocator<SAdapterDesc> >::push_back"}
+{"/procedure_size":125,"/rva":28988,"/size":125,"/vaddr":6442479932,"@id":"wil_details_FeaturePropertyCache_ReportUsageToService"}
+{"/rva":560864,"/size":0,"/vaddr":6443011808,"@id":"ext-ms-win-gdi-draw-l1-1-1_NULL_THUNK_DATA_DLB"}

@@ -1,5 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":284808,"/size":224,"@id":"??0CETWEvent_IDXGIOutput_GetGammaControl@@QEAA@PEAXPEBUDXGI_GAMMA_CONTROL@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":115552,"/size":16,"@id":"?AddRef@?$CComObject@VCDXGIAdapter@@@ATL@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":142256,"/size":16,"@id":"?GetLastPresentCount@CDXGISwapChain@@WHI@EAAJPEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":142688,"/size":16,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":142240,"/size":16,"@id":"?GetLastPresentCount@CDXGISwapChain@@WHI@EAAJPEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":142656,"/size":16,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":129880,"/size":40,"@id":"?_Syserror_map@std@@YAPEBDH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":147020,"/size":55,"@id":"`CDXGIFactory::CreateSwapChainImpl'::`1'::catch$5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":148124,"/size":12,"@id":"`CDXGISwapChain::GetFrameStatisticsCore'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":145036,"/size":19,"@id":"`CDXGISwapChain::~CDXGISwapChain'::`1'::dtor$9"}

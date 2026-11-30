@@ -4,3 +4,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":260260,"/size":336,"@id":"?InitMutex@CDXGIMutexInSeparateThread@@QEAAJPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":129872,"/size":8,"@id":"?name@_System_error_category@std@@UEBAPEBDXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":134326,"/size":133,"@id":"__imp_load_CreateCompatibleDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":257214,"/size":12,"@id":"`CDXGIOutputDuplication::Initialize'::`1'::dtor$1"}

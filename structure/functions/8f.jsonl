@@ -1,8 +1,10 @@
 {"@id":"??4?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@QEAAAEAV01@AEBV01@@Z","symbol_ids":["??4?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@QEAAAEAV01@AEBV01@@Z"]}
 {"@id":"?CloserDMF@?$CCloserDMF@$02@@UEBA_NAEBVCDXGIModeDesc@@0@Z","symbol_ids":["?CloserDMF@?$CCloserDMF@$02@@UEBA_NAEBVCDXGIModeDesc@@0@Z"]}
 {"@id":"?GetMetaData@CDXGIIndirectSwapChain@@UEAAJIPEAXPEAI@Z","symbol_ids":["?GetMetaData@CDXGIIndirectSwapChain@@UEAAJIPEAXPEAI@Z"]}
-{"@id":"?IsCompositionBinding@CDXGISwapChain@@QEBA_NXZ","symbol_ids":["?IsCompositionBinding@CDXGISwapChain@@QEBA_NXZ"]}
+{"@id":"?IsCompositionBinding@CDXGISwapChain@@QEBA_NXZ","symbol_ids":["?IsCompositionBinding@CDXGISwapChain@@QEBA_NXZ","CDXGISwapChain::IsCompositionBinding"]}
 {"@id":"?Release@?$CMTUseCountedObject@VCDXGISwapChain@@@@WKA@EAAKXZ","symbol_ids":["?Release@?$CMTUseCountedObject@VCDXGISwapChain@@@@WKA@EAAKXZ"]}
 {"@id":"?SetPrivateFrameDuration@CDXGISwapChain@@UEAAJI@Z","symbol_ids":["?SetPrivateFrameDuration@CDXGISwapChain@@UEAAJI@Z"]}
 {"@id":"?_Xran@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEBAXXZ","symbol_ids":["?_Xran@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEBAXXZ"]}
-{"@id":"?wil_details_FeaturePropertyCache_ReportUsageToServiceDirect@@YAHPEATwil_details_FeaturePropertyCache@@IW4wil_details_ServiceReportingKind@@I_K@Z","symbol_ids":["?wil_details_FeaturePropertyCache_ReportUsageToServiceDirect@@YAHPEATwil_details_FeaturePropertyCache@@IW4wil_details_ServiceReportingKind@@I_K@Z"]}
+{"@id":"?wil_details_FeaturePropertyCache_ReportUsageToServiceDirect@@YAHPEATwil_details_FeaturePropertyCache@@IW4wil_details_ServiceReportingKind@@I_K@Z","symbol_ids":["?wil_details_FeaturePropertyCache_ReportUsageToServiceDirect@@YAHPEATwil_details_FeaturePropertyCache@@IW4wil_details_ServiceReportingKind@@I_K@Z","wil_details_FeaturePropertyCache_ReportUsageToServiceDirect"]}
+{"@id":"`ATL::CComObject<CDXGIAdapter>::~CComObject<CDXGIAdapter>'::`1'::dtor$12","symbol_ids":["`ATL::CComObject<CDXGIAdapter>::~CComObject<CDXGIAdapter>'::`1'::dtor$12"]}
+{"@id":"`CSourceBitsExistingDXGISurface::CSourceBitsExistingDXGISurface'::`1'::dtor$0","symbol_ids":["`CSourceBitsExistingDXGISurface::CSourceBitsExistingDXGISurface'::`1'::dtor$0"]}

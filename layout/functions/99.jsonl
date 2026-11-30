@@ -1,6 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":98652,"/size":96,"@id":"??0CAtlWinModule@ATL@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45188,"/size":528,"@id":"??0CModule@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":115200,"/size":48,"@id":"??1CETWEvent_IDXGIFactory_CreateSoftwareAdapter@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":141136,"/size":16,"@id":"?AddRef@?$CMTUseCountedObject@VCDXGISwapChain@@@@WJA@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":98652,"/size":94,"@id":"??0CAtlWinModule@ATL@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45188,"/size":527,"@id":"??0CModule@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":115200,"/size":46,"@id":"??1CETWEvent_IDXGIFactory_CreateSoftwareAdapter@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":141120,"/size":16,"@id":"?AddRef@?$CMTUseCountedObject@VCDXGISwapChain@@@@WJA@EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":254688,"/size":512,"@id":"?GetFramePointerShape@CDXGIOutputDuplication@@UEAAJIPEAXPEAIPEAUDXGI_OUTDUPL_POINTER_SHAPE_INFO@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":262796,"/size":36,"@id":"?IsD3D10Level9@@YA_NPEAUHINSTANCE__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":312358,"/size":37,"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIFactory5>::SetPrivateDataHelper'::`1'::catch$14"}
+{"/cfg_edges":[],"/instructions":[],"/rva":305480,"/size":40,"@id":"`CDXGIOutput::GetDisplaySurfaceDataForDIB'::`1'::catch$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":354472,"/size":12,"@id":"`FullscreenWatchdogThreadWorker'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":150175,"/size":12,"@id":"`StereoModuleData::EvalAvailability'::`1'::dtor$0"}

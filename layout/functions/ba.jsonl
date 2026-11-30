@@ -1,9 +1,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":277136,"/size":224,"@id":"??$WritePixel@$0BM@@@YAXPEAEPEBM@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":113280,"/size":24,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAHAAFH@@@V?$Valid@$0IAAHAAAO@@@V?$Valid@$0IIHKAAAF@@@V?$Valid@$0IIHGABHM@@@V?$Valid@$0IIHLAAAC@@@V?$Valid@$0IHKAAAE@@@VNoOp@@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@@@@@YAII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":336960,"/size":196,"@id":"?ApplicationPresentationMode@CDXGIFactory@@UEAAJPEAUHWND__@@PEAXPEAW4DXGI_APPLICATION_PRESENT_MODE@@AEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":337936,"/size":196,"@id":"?ApplicationPresentationMode@CDXGIFactory@@UEAAJPEAUHWND__@@PEAXPEAW4DXGI_APPLICATION_PRESENT_MODE@@AEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":296240,"/size":48,"@id":"?DuplicateOutput1@CDXGIOutput@@UEAAJPEAUIUnknown@@IIPEBW4DXGI_FORMAT@@PEAPEAUIDXGIOutputDuplication@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":296288,"/size":52,"@id":"?DuplicateOutput@CDXGIOutput@@UEAAJPEAUIUnknown@@PEAPEAUIDXGIOutputDuplication@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":379484,"/size":64,"@id":"?FLOAT_to_SRGB@@YAMM@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":142912,"/size":16,"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@W7EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":380684,"/size":64,"@id":"?FLOAT_to_SRGB@@YAMM@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":142896,"/size":16,"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@W7EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":28772,"/size":92,"@id":"?ReportUsageToService@?$Feature@U__WilFeatureTraits_Feature_DXGI_GameConfigStore_Override@@@wil@@CAX_NW4ReportingKind@2@_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":122520,"/size":36,"@id":"?close@SafeHANDLE@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":349946,"/size":12,"@id":"`CDXGIFactory::DumpObject'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":150055,"/size":12,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIAdapter4>::SetPrivateDataHelper'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":144112,"/size":12,"@id":"`CDXGIOutput::SetDisplaySurfaceInternal'::`1'::dtor$0"}

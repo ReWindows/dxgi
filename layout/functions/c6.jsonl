@@ -1,8 +1,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":241280,"/size":140,"@id":"??$WriteResultString@PEBD@details@wil@@YAPEAEPEAE0PEBDPEAPEBD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":93412,"/size":220,"@id":"??0?$CComObject@VCDXGIAdapter@@@ATL@@QEAA@PEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":411252,"/size":48,"@id":"??1DEVICE_HANDLE@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":143216,"/size":16,"@id":"?Release@?$CMTUseCountedObject@VCDXGISwapChain@@@@WJA@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":321928,"/size":140,"@id":"?ReportJournal@CModule@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25280,"/size":100,"@id":"?WilApiImpl_GetFeatureVariant@details@wil@@YAIIW4FEATURE_CHANGE_TIME@@PEAIPEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":412404,"/size":48,"@id":"??1DEVICE_HANDLE@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":143200,"/size":16,"@id":"?Release@?$CMTUseCountedObject@VCDXGISwapChain@@@@WJA@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":322456,"/size":140,"@id":"?ReportJournal@CModule@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25280,"/size":98,"@id":"?WilApiImpl_GetFeatureVariant@details@wil@@YAIIW4FEATURE_CHANGE_TIME@@PEAIPEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":132320,"/size":6,"@id":"?what@exception@@UEBAPEBDXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":136882,"/size":12,"@id":"__imp_load_CloseClipboard"}
+{"/cfg_edges":[],"/instructions":[],"/rva":332322,"/size":16,"@id":"`CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList>::CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList>'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":377633,"/size":12,"@id":"`CDXGISwapChain::CreateHybridFSSurfaces'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":143903,"/size":12,"@id":"`CDXGISwapChain::GetContainingOutputImpl'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":144278,"/size":12,"@id":"`CMTUseCountedObject<CDXGISwapChain>::CMTUseCountedObject<CDXGISwapChain>'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":144254,"/size":12,"@id":"`CreateDXGIFactoryActualImpl2'::`1'::dtor$0"}

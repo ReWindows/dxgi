@@ -1,2 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":266320,"/size":12,"@id":"??$EqualDMF@$0A@@@YA_NAEBVCDXGIModeDesc@@0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":238116,"/size":152,"@id":"?_Buy@?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@IEAA_N_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":147960,"/size":37,"@id":"`CDXGIFactory::FinalConstruct'::`1'::catch$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":304550,"/size":34,"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::catch$7"}
+{"/cfg_edges":[],"/instructions":[],"/rva":145621,"/size":12,"@id":"`CDXGISwapChain::FinalConstruct'::`1'::dtor$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149346,"/size":16,"@id":"`CLazyModule::CLazyModule'::`1'::dtor$9"}
+{"/cfg_edges":[],"/instructions":[],"/rva":150402,"/size":32,"@id":"`std::_Tree_buy<std::pair<_LUID const ,bool>,std::allocator<std::pair<_LUID const ,bool> > >::_Buynode<std::pair<_LUID,bool> >'::`1'::catch$0"}

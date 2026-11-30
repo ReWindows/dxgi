@@ -2,8 +2,10 @@
 {"@id":"??1ObjectLock@?$CMTUseCountedObjectRootEx@UILockOwner@@@@QEAA@XZ","symbol_ids":["??1ObjectLock@?$CMTUseCountedObjectRootEx@UILockOwner@@@@QEAA@XZ"]}
 {"@id":"?CheckPresentDurationSupport@CDXGISwapChain@@WBI@EAAJIPEAI0@Z","symbol_ids":["?CheckPresentDurationSupport@CDXGISwapChain@@WBI@EAAJIPEAI0@Z"]}
 {"@id":"?DescToDesc1@CDXGISwapChain@@SAXPEBUDXGI_SWAP_CHAIN_DESC@@PEAUDXGI_SWAP_CHAIN_DESC1@@PEAUDXGI_SWAP_CHAIN_FULLSCREEN_DESC@@@Z","symbol_ids":["?DescToDesc1@CDXGISwapChain@@SAXPEBUDXGI_SWAP_CHAIN_DESC@@PEAUDXGI_SWAP_CHAIN_DESC1@@PEAUDXGI_SWAP_CHAIN_FULLSCREEN_DESC@@@Z"]}
-{"@id":"?FinalConstruct@CDXGISwapChain@@QEAAXAEBUTConstructorArgs@1@@Z","symbol_ids":["?FinalConstruct@CDXGISwapChain@@QEAAXAEBUTConstructorArgs@1@@Z"]}
+{"@id":"?FinalConstruct@CDXGISwapChain@@QEAAXAEBUTConstructorArgs@1@@Z","symbol_ids":["?FinalConstruct@CDXGISwapChain@@QEAAXAEBUTConstructorArgs@1@@Z","CDXGISwapChain::FinalConstruct"]}
 {"@id":"?IsWARP@CDXGIBaseAdapter@@UEAA_NXZ","symbol_ids":["?IsWARP@CDXGIBaseAdapter@@UEAA_NXZ"]}
 {"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChain@@@@WIA@EAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChain@@@@WIA@EAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?SetSourceSize@CDXGISwapChain@@UEAAJII@Z","symbol_ids":["?SetSourceSize@CDXGISwapChain@@UEAAJII@Z"]}
 {"@id":"?_Lrotate@?$_Tree@V?$_Tmap_traits@U_LUID@@_NU?$less@U_LUID@@@std@@V?$allocator@U?$pair@$$CBU_LUID@@_N@std@@@3@$0A@@std@@@std@@IEAAXPEAU?$_Tree_node@U?$pair@$$CBU_LUID@@_N@std@@PEAX@2@@Z","symbol_ids":["?_Lrotate@?$_Tree@V?$_Tmap_traits@U_LUID@@_NU?$less@U_LUID@@@std@@V?$allocator@U?$pair@$$CBU_LUID@@_N@std@@@3@$0A@@std@@@std@@IEAAXPEAU?$_Tree_node@U?$pair@$$CBU_LUID@@_N@std@@PEAX@2@@Z"]}
+{"@id":"`CDXGIFactory::MakeWindowAssociation'::`1'::catch$6","symbol_ids":["`CDXGIFactory::MakeWindowAssociation'::`1'::catch$6"]}
+{"@id":"`std::_List_buy<CDXGIAdapter * __ptr64,std::allocator<CDXGIAdapter * __ptr64> >::_Buynode<CDXGIAdapter * __ptr64 const & __ptr64>'::`1'::catch$0","symbol_ids":["`std::_List_buy<CDXGIAdapter * __ptr64,std::allocator<CDXGIAdapter * __ptr64> >::_Buynode<CDXGIAdapter * __ptr64 const & __ptr64>'::`1'::catch$0","`std::_List_buy<CDXGISwapChain * __ptr64,std::allocator<CDXGISwapChain * __ptr64> >::_Buynode<CDXGISwapChain * __ptr64 const & __ptr64>'::`1'::catch$0"]}

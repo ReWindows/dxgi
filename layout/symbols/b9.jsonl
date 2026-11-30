@@ -1,10 +1,15 @@
 {"/rva":41416,"/size":184,"/vaddr":6442492360,"@id":"??0CDXGIOutput@@QEAA@XZ"}
-{"/rva":486960,"/size":0,"/vaddr":6442937904,"@id":"??_C@_0CA@GKEEKOLD@DXGIGetDebugInterface1Generated?$AA@"}
-{"/rva":488936,"/size":0,"/vaddr":6442939880,"@id":"??_C@_0L@NCHPIEFJ@?4?4?4_IGNORE?$AA@"}
-{"/rva":486784,"/size":0,"/vaddr":6442937728,"@id":"??_C@_0N@FDJGKJEO@D3DBehaviors?$AA@"}
-{"/rva":35864,"/size":220,"/vaddr":6442486808,"@id":"?LowerBound@RawUsageIndex@details_abi@wil@@AEAAPEAEPEAE_KPEAX1@Z"}
-{"/rva":75088,"/size":224,"/vaddr":6442526032,"@id":"?RemoveAdapter@CDXGIFactory@@QEAAXPEAVCDXGIAdapter@@@Z"}
+{"/rva":486976,"/size":0,"/vaddr":6442937920,"@id":"??_C@_0CA@GKEEKOLD@DXGIGetDebugInterface1Generated?$AA@"}
+{"/rva":488952,"/size":0,"/vaddr":6442939896,"@id":"??_C@_0L@NCHPIEFJ@?4?4?4_IGNORE?$AA@"}
+{"/rva":486800,"/size":0,"/vaddr":6442937744,"@id":"??_C@_0N@FDJGKJEO@D3DBehaviors?$AA@"}
+{"/rva":35864,"/size":0,"/vaddr":6442486808,"@id":"?LowerBound@RawUsageIndex@details_abi@wil@@AEAAPEAEPEAE_KPEAX1@Z"}
+{"/rva":75088,"/size":0,"/vaddr":6442526032,"@id":"?RemoveAdapter@CDXGIFactory@@QEAAXPEAVCDXGIAdapter@@@Z"}
 {"/rva":35696,"/size":48,"/vaddr":6442486640,"@id":"?ensure@heap_buffer@details_abi@wil@@QEAA_N_K@Z"}
-{"/rva":403864,"/size":136,"/vaddr":6442854808,"@id":"McTemplateU0pqpp"}
-{"/rva":316252,"/size":160,"/vaddr":6442767196,"@id":"McTemplateU0qqqqx"}
-{"/rva":448072,"/size":0,"/vaddr":6442899016,"@id":"__imp_GlobalMemoryStatusEx"}
+{"/procedure_size":614,"/rva":68204,"/size":614,"/vaddr":6442519148,"@id":"CDXGIFactory::~CDXGIFactory"}
+{"/procedure_size":108,"/rva":8960,"/size":108,"/vaddr":6442459904,"@id":"CDXGISwapChain::SetHDRMetaData"}
+{"/rva":405124,"/size":136,"/vaddr":6442856068,"@id":"McTemplateU0pqpp"}
+{"/rva":316780,"/size":160,"/vaddr":6442767724,"@id":"McTemplateU0qqqqx"}
+{"/rva":448056,"/size":0,"/vaddr":6442899000,"@id":"__imp_GlobalMemoryStatusEx"}
+{"/procedure_size":43,"/rva":268045,"/size":43,"/vaddr":6442718989,"@id":"`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC>'::`1'::catch$3"}
+{"/procedure_size":12,"/rva":401050,"/size":12,"/vaddr":6442851994,"@id":"`SwapChainWindowEventHook'::`1'::dtor$2"}
+{"/procedure_size":5,"/rva":152304,"/size":5,"/vaddr":6442603248,"@id":"wil::details::`dynamic atexit destructor for 'g_enabledStateManager''"}

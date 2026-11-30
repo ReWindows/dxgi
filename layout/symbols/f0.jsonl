@@ -1,19 +1,24 @@
 {"/rva":239040,"/size":52,"/vaddr":6442689984,"@id":"??1SAdapterDesc@@QEAA@XZ"}
-{"/rva":441504,"/size":0,"/vaddr":6442892448,"@id":"??_7CLockedFactoryChild@@6B@"}
-{"/rva":494728,"/size":0,"/vaddr":6442945672,"@id":"??_C@_0BE@GIGFILP@ASTC_5X4_UNORM_SRGB?$AA@"}
-{"/rva":460992,"/size":0,"/vaddr":6442911936,"@id":"??_C@_0BI@NGCEHDD@device?5or?5resource?5busy?$AA@"}
-{"/rva":453840,"/size":0,"/vaddr":6442904784,"@id":"??_C@_0CA@JHAENPOO@D3DKMTCheckSharedResourceAccess?$AA@"}
-{"/rva":495072,"/size":0,"/vaddr":6442946016,"@id":"??_C@_0P@OHCKCNNO@ASTC_8X5_FLOAT?$AA@"}
+{"/rva":441760,"/size":0,"/vaddr":6442892704,"@id":"??_7CLockedFactoryChild@@6B@"}
+{"/rva":494744,"/size":0,"/vaddr":6442945688,"@id":"??_C@_0BE@GIGFILP@ASTC_5X4_UNORM_SRGB?$AA@"}
+{"/rva":460976,"/size":0,"/vaddr":6442911920,"@id":"??_C@_0BI@NGCEHDD@device?5or?5resource?5busy?$AA@"}
+{"/rva":453824,"/size":0,"/vaddr":6442904768,"@id":"??_C@_0CA@JHAENPOO@D3DKMTCheckSharedResourceAccess?$AA@"}
+{"/rva":495088,"/size":0,"/vaddr":6442946032,"@id":"??_C@_0P@OHCKCNNO@ASTC_8X5_FLOAT?$AA@"}
 {"/rva":93632,"/size":0,"/vaddr":6442544576,"@id":"??_E?$CComObject@VCDXGIAdapter@@@ATL@@UEAAPEAXI@Z"}
 {"/rva":287984,"/size":112,"/vaddr":6442738928,"@id":"??_GCSourceBitsDIBSection@@UEAAPEAXI@Z"}
-{"/rva":378004,"/size":780,"/vaddr":6442828948,"@id":"?EmulateScalingNone@CDXGISwapChain@@QEAAXAEAU_D3DKMT_PRESENT@@AEAU_D3DKMT_DIRTYREGIONS@@AEBUtagRECT@@@Z"}
-{"/rva":387072,"/size":572,"/vaddr":6442838016,"@id":"?PresentBuffer@CDXGISwapChain@@UEAAJIII@Z"}
+{"/rva":379204,"/size":780,"/vaddr":6442830148,"@id":"?EmulateScalingNone@CDXGISwapChain@@QEAAXAEAU_D3DKMT_PRESENT@@AEAU_D3DKMT_DIRTYREGIONS@@AEBUtagRECT@@@Z"}
+{"/rva":388272,"/size":572,"/vaddr":6442839216,"@id":"?PresentBuffer@CDXGISwapChain@@UEAAJIII@Z"}
 {"/rva":115440,"/size":0,"/vaddr":6442566384,"@id":"?PresentMultiplaneOverlay@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAJPEAUIDXGIResource@@IPEBU_DXGI_PRESENT_MULTIPLANE_OVERLAY@@PEAX@Z"}
-{"/rva":143008,"/size":16,"/vaddr":6442593952,"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@WMA@EAAKXZ"}
-{"/rva":395788,"/size":228,"/vaddr":6442846732,"@id":"?SetDecodeBuffer@CDXGISwapChain@@IEAAXPEAUIDXGIResource@@@Z"}
+{"/rva":142992,"/size":16,"/vaddr":6442593936,"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@WMA@EAAKXZ"}
+{"/rva":396940,"/size":206,"/vaddr":6442847884,"@id":"?SetDecodeBuffer@CDXGISwapChain@@IEAAXPEAUIDXGIResource@@@Z"}
 {"/rva":574064,"/size":0,"/vaddr":6443025008,"@id":"?data@?$_CComChainData@VCDXGIOutput@@VCDXGIHMDEmulatedOutput@@@ATL@@2U_ATL_CHAINDATA@2@A"}
 {"/rva":30244,"/size":124,"/vaddr":6442481188,"@id":"?wil_details_NtQueryWnfStateData@@YAJPEBU__WIL__WNF_STATE_NAME@@PEBU__WIL__WNF_TYPE_ID@@PEBXPEAKPEAX3@Z"}
-{"/rva":484328,"/size":0,"/vaddr":6442935272,"@id":"IDXGIOutput_GetGammaControl_Start"}
-{"/rva":327264,"/size":296,"/vaddr":6442778208,"@id":"McGenControlCallbackV2"}
-{"/rva":447216,"/size":0,"/vaddr":6442898160,"@id":"__imp_OutputDebugStringW"}
-{"/rva":461104,"/size":0,"/vaddr":6442912048,"@id":"__sz_api_ms_win_security_sddl_l1_1_0_dll"}
+{"/procedure_size":1419,"/rva":50020,"/size":1419,"/vaddr":6442500964,"@id":"CDXGISwapChain::FinalConstruct"}
+{"/rva":484344,"/size":0,"/vaddr":6442935288,"@id":"IDXGIOutput_GetGammaControl_Start"}
+{"/rva":328000,"/size":296,"/vaddr":6442778944,"@id":"McGenControlCallbackV2"}
+{"/rva":447200,"/size":0,"/vaddr":6442898144,"@id":"__imp_OutputDebugStringW"}
+{"/rva":461088,"/size":0,"/vaddr":6442912032,"@id":"__sz_api_ms_win_security_sddl_l1_1_0_dll"}
+{"/procedure_size":74,"/rva":147365,"/size":74,"/vaddr":6442598309,"@id":"`CDXGIFactory::SampleAdaptersWorker'::`1'::catch$3"}
+{"/procedure_size":12,"/rva":144100,"/size":12,"/vaddr":6442595044,"@id":"`CDXGIIUnknownNotifier<void,CDXGIOutput>::New'::`1'::dtor$0"}
+{"/procedure_size":24,"/rva":113280,"/size":24,"/vaddr":6442564224,"@id":"dxgi_check<DXGIContract<Valid<0>,Valid<2147942487>,Valid<2147942414>,Valid<2289696773>,Valid<2289435004>,Valid<2289762306>,Valid<142213124>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp> >"}
+{"/procedure_size":25,"/rva":4176,"/size":25,"/vaddr":6442455120,"@id":"wil::details::`dynamic initializer for 'g_featureStateManager''"}

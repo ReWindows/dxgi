@@ -1,11 +1,13 @@
 {"/rva":268432,"/size":96,"/vaddr":6442719376,"@id":"??$Sample@$0FL@@@YAXPEAEPEAM@Z"}
-{"/rva":277680,"/size":240,"/vaddr":6442728624,"@id":"??$WritePixel@$0FJ@@@YAXPEAEPEBM@Z"}
-{"/rva":114440,"/size":164,"/vaddr":6442565384,"@id":"??0?$CFinalConstructHybridInfo@UCDXGISwapChainWrapper@@@@QEAA@PEAUCDXGISwapChainWrapper@@@Z"}
-{"/rva":409712,"/size":284,"/vaddr":6442860656,"@id":"??0CDXGIIndirectSwapChain@@QEAA@AEBUTConstructorArgs@0@PEAUILockOwner@@@Z"}
+{"/rva":277904,"/size":232,"/vaddr":6442728848,"@id":"??$WritePixel@$0FJ@@@YAXPEAEPEBM@Z"}
+{"/rva":114440,"/size":0,"/vaddr":6442565384,"@id":"??0?$CFinalConstructHybridInfo@UCDXGISwapChainWrapper@@@@QEAA@PEAUCDXGISwapChainWrapper@@@Z"}
+{"/rva":410864,"/size":232,"/vaddr":6442861808,"@id":"??0CDXGIIndirectSwapChain@@QEAA@AEBUTConstructorArgs@0@PEAUILockOwner@@@Z"}
 {"/rva":111488,"/size":0,"/vaddr":6442562432,"@id":"??1?$CComPtr@UIDXGILightweightDevice@@@ATL@@QEAA@XZ"}
 {"/rva":28292,"/size":64,"/vaddr":6442479236,"@id":"??4?$unique_ptr@XUprocess_heap_deleter@wil@@@wistd@@QEAAAEAV01@$$QEAV01@@Z"}
-{"/rva":494184,"/size":0,"/vaddr":6442945128,"@id":"??_C@_04LAKIGNM@P010?$AA@"}
-{"/rva":464576,"/size":0,"/vaddr":6442915520,"@id":"??_C@_0BJ@ICLKOEPE@OsThunkDDIGetDeviceState?$AA@"}
-{"/rva":455776,"/size":0,"/vaddr":6442906720,"@id":"??_C@_0BJ@OLGCIBFB@D3DKMTReclaimAllocations?$AA@"}
-{"/rva":110524,"/size":96,"/vaddr":6442561468,"@id":"?UpgradeBufferCount@@YAIW4DXGI_SWAP_EFFECT@@0AEBUDXGI_SWAP_CHAIN_DESC_INTERNAL@@@Z"}
-{"/rva":485192,"/size":0,"/vaddr":6442936136,"@id":"IDXGISwapChainPartner_SetColorSpace_Start"}
+{"/rva":494200,"/size":0,"/vaddr":6442945144,"@id":"??_C@_04LAKIGNM@P010?$AA@"}
+{"/rva":464560,"/size":0,"/vaddr":6442915504,"@id":"??_C@_0BJ@ICLKOEPE@OsThunkDDIGetDeviceState?$AA@"}
+{"/rva":455760,"/size":0,"/vaddr":6442906704,"@id":"??_C@_0BJ@OLGCIBFB@D3DKMTReclaimAllocations?$AA@"}
+{"/rva":110524,"/size":0,"/vaddr":6442561468,"@id":"?UpgradeBufferCount@@YAIW4DXGI_SWAP_EFFECT@@0AEBUDXGI_SWAP_CHAIN_DESC_INTERNAL@@@Z"}
+{"/procedure_size":103,"/rva":8048,"/size":103,"/vaddr":6442458992,"@id":"CDXGISwapChain::SetRotation"}
+{"/rva":485208,"/size":0,"/vaddr":6442936152,"@id":"IDXGISwapChainPartner_SetColorSpace_Start"}
+{"/procedure_size":57,"/rva":4384,"/size":57,"/vaddr":6442455328,"@id":"wil::details::`dynamic initializer for 'g_header_init_WilInitialize_ResultMacros_DesktopOrSystem''"}

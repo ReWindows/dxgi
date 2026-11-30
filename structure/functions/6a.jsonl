@@ -1,3 +1,4 @@
+{"@id":"<lambda_4acbc82402014b2d4c356edc25e0df58>::<lambda_invoker_cdecl>","symbol_ids":["<lambda_4acbc82402014b2d4c356edc25e0df58>::<lambda_invoker_cdecl>"]}
 {"@id":"?DXGIGetDebugInterface1Impl@@YAJIAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?DXGIGetDebugInterface1Impl@@YAJIAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?GetFrameStatisticsDWMImpl@CDXGIOutput@@QEAAJPEAUDXGI_FRAME_STATISTICS_DWM@@@Z","symbol_ids":["?GetFrameStatisticsDWMImpl@CDXGIOutput@@QEAAJPEAUDXGI_FRAME_STATISTICS_DWM@@@Z"]}
 {"@id":"?Open@CDXGIIndirectSwapChain@@AEAAXPEAXKHPEBG0K@Z","symbol_ids":["?Open@CDXGIIndirectSwapChain@@AEAAXPEAXKHPEBG0K@Z"]}
@@ -7,3 +8,5 @@
 {"@id":"?SwapChainProxyIndexToPresent@?$CFlipPresentToDWM@UCDXGISwapChainWrapper@@@@QEAAIXZ","symbol_ids":["?SwapChainProxyIndexToPresent@?$CFlipPresentToDWM@UCDXGISwapChainWrapper@@@@QEAAIXZ"]}
 {"@id":"McTemplateU0pqqq","symbol_ids":["McTemplateU0pqqq"]}
 {"@id":"McTemplateU0pqqqqqqqtpp","symbol_ids":["McTemplateU0pqqqqqqqtpp"]}
+{"@id":"`CompatString'::`1'::dtor$0","symbol_ids":["`CompatString'::`1'::dtor$0"]}
+{"@id":"`std::vector<CDestructionNotifier::CallbackRecord,std::allocator<CDestructionNotifier::CallbackRecord> >::_Reallocate'::`1'::catch$0","symbol_ids":["`std::vector<CDestructionNotifier::CallbackRecord,std::allocator<CDestructionNotifier::CallbackRecord> >::_Reallocate'::`1'::catch$0"]}

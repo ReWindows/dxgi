@@ -1,9 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":273296,"/size":256,"@id":"??$StretchScanline@$0FI@$0BM@@@YAXPEAEII0II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":273564,"/size":256,"@id":"??$StretchScanline@$0FI@$0BM@@@YAXPEAEII0II@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":101480,"/size":152,"@id":"??_G?$unordered_map@USGuid@@VCPrivateData@@V?$hash@USGuid@@@std@@U?$equal_to@USGuid@@@4@V?$allocator@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@4@@std@@QEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":336828,"/size":132,"@id":"?AdjustPresentLimitSemaphore@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@AEAAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29116,"/size":260,"@id":"?GetValueFromSemaphore@SemaphoreValue@details_abi@wil@@CAJPEAXPEAJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":143328,"/size":16,"@id":"?ResizeTarget@CDXGISwapChain@@WHI@EAAJPEBUDXGI_MODE_DESC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":337804,"/size":132,"@id":"?AdjustPresentLimitSemaphore@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@AEAAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29116,"/size":256,"@id":"?GetValueFromSemaphore@SemaphoreValue@details_abi@wil@@CAJPEAXPEAJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":143312,"/size":16,"@id":"?ResizeTarget@CDXGISwapChain@@WHI@EAAJPEBUDXGI_MODE_DESC@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":259140,"/size":52,"@id":"?WarpBeginSystemMemoryCreation@CDXGIOutputDuplication@@AEAAXPEAVIWarpPrivateAPI@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":248892,"/size":60,"@id":"?assign@shared_buffer@details@wil@@AEAAXPEAJ_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":132309,"/size":11,"@id":"__C_specific_handler"}
 {"/cfg_edges":[],"/instructions":[],"/rva":136677,"/size":12,"@id":"__imp_load_GetClassNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":148152,"/size":38,"@id":"`CDXGISwapChain::GetDirectFlipAddRefedOutput'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":145055,"/size":49,"@id":"`CDXGISwapChain::~CDXGISwapChain'::`1'::dtor$10"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149302,"/size":16,"@id":"`CLazyModule::CLazyModule'::`1'::dtor$0"}

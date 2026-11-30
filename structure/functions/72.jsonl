@@ -2,7 +2,12 @@
 {"@id":"??0CETWEvent_IDXGIOutput_TakeOwnership@@QEAA@PEAXPEBUIUnknown@@H@Z","symbol_ids":["??0CETWEvent_IDXGIOutput_TakeOwnership@@QEAA@PEAXPEBUIUnknown@@H@Z"]}
 {"@id":"?AddRef@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@UEAAKXZ","symbol_ids":["?AddRef@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@UEAAKXZ"]}
 {"@id":"?ApplyCompatResolutionQuirking@@YAXPEAI0@Z","symbol_ids":["?ApplyCompatResolutionQuirking@@YAXPEAI0@Z","ApplyCompatResolutionQuirking"]}
-{"@id":"?DestroyMutex@CDXGIMutexInSeparateThread@@QEAAXXZ","symbol_ids":["?DestroyMutex@CDXGIMutexInSeparateThread@@QEAAXXZ"]}
-{"@id":"?UseProxyFlip@CDXGISwapChain@@AEAA_NXZ","symbol_ids":["?UseProxyFlip@CDXGISwapChain@@AEAA_NXZ"]}
-{"@id":"?WilApi_GetFeatureEnabledState@details@wil@@YA?AW4FEATURE_ENABLED_STATE@@IW4FEATURE_CHANGE_TIME@@@Z","symbol_ids":["?WilApi_GetFeatureEnabledState@details@wil@@YA?AW4FEATURE_ENABLED_STATE@@IW4FEATURE_CHANGE_TIME@@@Z"]}
+{"@id":"?DestroyMutex@CDXGIMutexInSeparateThread@@QEAAXXZ","symbol_ids":["?DestroyMutex@CDXGIMutexInSeparateThread@@QEAAXXZ","CDXGIMutexInSeparateThread::DestroyMutex"]}
+{"@id":"?UseProxyFlip@CDXGISwapChain@@AEAA_NXZ","symbol_ids":["?UseProxyFlip@CDXGISwapChain@@AEAA_NXZ","CDXGISwapChain::UseProxyFlip"]}
+{"@id":"?WilApi_GetFeatureEnabledState@details@wil@@YA?AW4FEATURE_ENABLED_STATE@@IW4FEATURE_CHANGE_TIME@@@Z","symbol_ids":["?WilApi_GetFeatureEnabledState@details@wil@@YA?AW4FEATURE_ENABLED_STATE@@IW4FEATURE_CHANGE_TIME@@@Z","wil::details::WilApi_GetFeatureEnabledState"]}
 {"@id":"?_Destroy@?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@IEAAXPEAUSAdapterDesc@@0@Z","symbol_ids":["?_Destroy@?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@IEAAXPEAUSAdapterDesc@@0@Z"]}
+{"@id":"`ATL::CComObject<CDXGIFactory>::CreateInstance'::`1'::dtor$0","symbol_ids":["`ATL::CComObject<CDXGIFactory>::CreateInstance'::`1'::dtor$0"]}
+{"@id":"`AutoHDC<ATL::CComPtr<IDXGISurface1> >::~AutoHDC<ATL::CComPtr<IDXGISurface1> >'::`1'::dtor$0","symbol_ids":["`AutoHDC<ATL::CComPtr<IDXGISurface1> >::~AutoHDC<ATL::CComPtr<IDXGISurface1> >'::`1'::dtor$0"]}
+{"@id":"`CDXGIFactory::EnumAdapterByLuid'::`1'::catch$1","symbol_ids":["`CDXGIFactory::EnumAdapterByLuid'::`1'::catch$1"]}
+{"@id":"`CDXGIOutput::FindClosestMatchingModeFromDesktop'::`1'::catch$0","symbol_ids":["`CDXGIOutput::FindClosestMatchingModeFromDesktop'::`1'::catch$0"]}
+{"@id":"`CDXGISwapChain::DestroyBackBuffers'::`1'::dtor$8","symbol_ids":["`CDXGISwapChain::DestroyBackBuffers'::`1'::dtor$8"]}

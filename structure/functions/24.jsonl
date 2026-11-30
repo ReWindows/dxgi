@@ -1,8 +1,11 @@
 {"@id":"??1CFinalReleaseSentinel@?$TComObject@V?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@QEAA@XZ","symbol_ids":["??1CFinalReleaseSentinel@?$TComObject@V?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@QEAA@XZ"]}
 {"@id":"??1exception@@UEAA@XZ","symbol_ids":["??1exception@@UEAA@XZ"]}
-{"@id":"?EvalAvailability@StereoModuleData@@QEAAXXZ","symbol_ids":["?EvalAvailability@StereoModuleData@@QEAAXXZ"]}
+{"@id":"?EvalAvailability@StereoModuleData@@QEAAXXZ","symbol_ids":["?EvalAvailability@StereoModuleData@@QEAAXXZ","StereoModuleData::EvalAvailability"]}
 {"@id":"?QueryInterface@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@UEAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?Release@?$CComPtrBase@UIDXGIDeviceInternal3@@@ATL@@QEAAXXZ","symbol_ids":["?Release@?$CComPtrBase@UIDXGIDeviceInternal3@@@ATL@@QEAAXXZ","?Release@?$CComPtrBase@UIDXGIIndirectSwapChain@@@ATL@@QEAAXXZ","?Release@?$CComPtrBase@UIDXGILightweightDevice@@@ATL@@QEAAXXZ"]}
 {"@id":"?RemoveGlobalDCompositionInfo@CLazyModule@@QEAAXPEAUHWND__@@PEAUIUnknown@@_N@Z","symbol_ids":["?RemoveGlobalDCompositionInfo@CLazyModule@@QEAAXPEAUHWND__@@PEAUIUnknown@@_N@Z"]}
 {"@id":"?ResolvingNonConvertingCopy@@YAXPEAUIDXGIDeviceInternal3@@PEAUIDXGIResource@@1PEBUSUBRESOURCE_BLT_MAP@@@Z","symbol_ids":["?ResolvingNonConvertingCopy@@YAXPEAUIDXGIDeviceInternal3@@PEAUIDXGIResource@@1PEBUSUBRESOURCE_BLT_MAP@@@Z"]}
 {"@id":"?SetVideoMemoryReservation@CDXGIAdapter@@UEAAJIW4DXGI_MEMORY_SEGMENT_GROUP@@_K@Z","symbol_ids":["?SetVideoMemoryReservation@CDXGIAdapter@@UEAAJIW4DXGI_MEMORY_SEGMENT_GROUP@@_K@Z"]}
+{"@id":"`CDXGIFactory::~CDXGIFactory'::`1'::dtor$6","symbol_ids":["`CDXGIFactory::~CDXGIFactory'::`1'::dtor$6"]}
+{"@id":"`CDXGIFactory::~CDXGIFactory'::`1'::dtor$7","symbol_ids":["`CDXGIFactory::~CDXGIFactory'::`1'::dtor$7"]}
+{"@id":"`wil::details_abi::RecordWnfUsageIndex'::`1'::dtor$0","symbol_ids":["`wil::details_abi::RecordWnfUsageIndex'::`1'::dtor$0"]}

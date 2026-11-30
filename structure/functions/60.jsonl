@@ -4,6 +4,11 @@
 {"@id":"?GetHMonitor@CDXGIHMDEmulatedOutput@@UEAAPEAUHMONITOR__@@XZ","symbol_ids":["?GetHMonitor@CDXGIHMDEmulatedOutput@@UEAAPEAUHMONITOR__@@XZ"]}
 {"@id":"?IsModernApp@@YAHXZ","symbol_ids":["?IsModernApp@@YAHXZ"]}
 {"@id":"?ShouldTerminateOnIndirectStall@CDXGISwapChain@@AEAA_NXZ","symbol_ids":["?ShouldTerminateOnIndirectStall@CDXGISwapChain@@AEAA_NXZ"]}
-{"@id":"?WilApi_GetFeatureVariant@details@wil@@YAIIW4FEATURE_CHANGE_TIME@@PEAIPEAH@Z","symbol_ids":["?WilApi_GetFeatureVariant@details@wil@@YAIIW4FEATURE_CHANGE_TIME@@PEAIPEAH@Z"]}
-{"@id":"?push_back@?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@QEAAXAEBUSOutputDesc@@@Z","symbol_ids":["?push_back@?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@QEAAXAEBUSOutputDesc@@@Z"]}
+{"@id":"?WilApi_GetFeatureVariant@details@wil@@YAIIW4FEATURE_CHANGE_TIME@@PEAIPEAH@Z","symbol_ids":["?WilApi_GetFeatureVariant@details@wil@@YAIIW4FEATURE_CHANGE_TIME@@PEAIPEAH@Z","wil::details::WilApi_GetFeatureVariant"]}
+{"@id":"?push_back@?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@QEAAXAEBUSOutputDesc@@@Z","symbol_ids":["?push_back@?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@QEAAXAEBUSOutputDesc@@@Z","std::vector<SOutputDesc,std::allocator<SOutputDesc> >::push_back"]}
 {"@id":"__imp_load_SubtractRect","symbol_ids":["__imp_load_SubtractRect"]}
+{"@id":"`ATL::CComObject<CDXGIOutputDuplication>::CreateInstance'::`1'::dtor$0","symbol_ids":["`ATL::CComObject<CDXGIOutputDuplication>::CreateInstance'::`1'::dtor$0"]}
+{"@id":"`CDXGIFactory::~CDXGIFactory'::`1'::dtor$12","symbol_ids":["`CDXGIFactory::~CDXGIFactory'::`1'::dtor$12"]}
+{"@id":"`CDXGISwapChain::IsIndirectUsingPrimaries'::`1'::dtor$0","symbol_ids":["`CDXGISwapChain::IsIndirectUsingPrimaries'::`1'::dtor$0"]}
+{"@id":"`CDriverBlockList::IsAdapterBlocked'::`1'::dtor$1","symbol_ids":["`CDriverBlockList::IsAdapterBlocked'::`1'::dtor$1"]}
+{"@id":"`FullscreenWatchdogThreadWorker'::`1'::catch$10","symbol_ids":["`FullscreenWatchdogThreadWorker'::`1'::catch$10"]}

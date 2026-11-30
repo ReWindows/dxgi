@@ -2,9 +2,11 @@
 {"@id":"?IsOutputReparented@CDXGIOutput@@QEBA_NXZ","symbol_ids":["?IsOutputReparented@CDXGIOutput@@QEBA_NXZ"]}
 {"@id":"?IsRemoteOutput@CDXGIOutput@@QEAA_NXZ","symbol_ids":["?IsRemoteOutput@CDXGIOutput@@QEAA_NXZ"]}
 {"@id":"?Release@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@W7EAAKXZ","symbol_ids":["?Release@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@W7EAAKXZ"]}
-{"@id":"?SampleAdapters@CDXGIFactory@@QEAAJXZ","symbol_ids":["?SampleAdapters@CDXGIFactory@@QEAAJXZ"]}
+{"@id":"?SampleAdapters@CDXGIFactory@@QEAAJXZ","symbol_ids":["?SampleAdapters@CDXGIFactory@@QEAAJXZ","CDXGIFactory::SampleAdapters"]}
 {"@id":"?SetFailureInfo@StoredFailureInfo@wil@@QEAAXAEBUFailureInfo@2@@Z","symbol_ids":["?SetFailureInfo@StoredFailureInfo@wil@@QEAAXAEBUFailureInfo@2@@Z"]}
 {"@id":"?SetPrivateData@CDXGISwapChain@@WII@EAAJAEBU_GUID@@IPEBX@Z","symbol_ids":["?SetPrivateData@CDXGISwapChain@@WII@EAAJAEBU_GUID@@IPEBX@Z"]}
 {"@id":"?SubscribeUnderLock@SubscriptionList@details_abi@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z","symbol_ids":["?SubscribeUnderLock@SubscriptionList@details_abi@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z"]}
 {"@id":"?wil_details_SetPropertyCacheOpportunityCallback@@YAHPEATwil_details_FeaturePropertyCache@@PEAX@Z","symbol_ids":["?wil_details_SetPropertyCacheOpportunityCallback@@YAHPEATwil_details_FeaturePropertyCache@@PEAX@Z"]}
 {"@id":"IsGetProcessUIContextInformationPresent","symbol_ids":["IsGetProcessUIContextInformationPresent"]}
+{"@id":"__DllMainCRTStartup$filt$1","symbol_ids":["__DllMainCRTStartup$filt$1"]}
+{"@id":"`CDXGIOutput::DuplicateOutputInternal'::`1'::catch$2","symbol_ids":["`CDXGIOutput::DuplicateOutputInternal'::`1'::catch$2"]}

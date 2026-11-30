@@ -1,5 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":238748,"/size":96,"@id":"??1?$list@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@V?$allocator@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@2@@std@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":239684,"/size":64,"@id":"??1DXGILogMarkerHelper@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":413252,"/size":240,"@id":"?FinalConstruct@CDXGIIndirectSwapChain@@QEAAXAEBUTConstructorArgs@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":414404,"/size":240,"@id":"?FinalConstruct@CDXGIIndirectSwapChain@@QEAAXAEBUTConstructorArgs@1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":101472,"/size":8,"@id":"?_GetEntries@?$CDXGIResourceImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput6@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":132848,"/size":91,"@id":"__GSHandlerCheckCommon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":257202,"/size":12,"@id":"`CDXGIOutputDuplication::Initialize'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":377669,"/size":12,"@id":"`CDXGISwapChain::CreateHybridFSSurfaces'::`1'::dtor$5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":144516,"/size":12,"@id":"`FindGameConfigFromStoreAndFeatures'::`1'::dtor$0"}
