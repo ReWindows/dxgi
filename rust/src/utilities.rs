@@ -511,35 +511,35 @@ pub unsafe fn CDXGISwapChain_Present(this: *mut CDXGISwapChain, p0: u32, p1: u32
     f(this, p0, p1)
 }
 
-/// Accessor | PDB Internal | ABI __cdecl | ?SetMatrixTransform@CDXGISwapChain@@UEAAJPEBUDXGI_MATRIX_3X2_F@@@Z
-pub unsafe fn CDXGISwapChain_SetMatrixTransform(this: *mut CDXGISwapChain, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x5290);
-    assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
-    let f: unsafe extern "C" fn(*mut CDXGISwapChain, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
-    f(this, p0)
-}
-
-/// Accessor | PDB Internal | ABI __cdecl | ?GetMaximumFrameLatency@CDXGISwapChain@@UEAAJPEAI@Z
-pub unsafe fn CDXGISwapChain_GetMaximumFrameLatency(this: *mut CDXGISwapChain, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x53c0);
-    assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
-    let f: unsafe extern "C" fn(*mut CDXGISwapChain, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
-    f(this, p0)
-}
-
 /// Accessor | PDB Internal | ABI __cdecl | ?GetFrameLatencyWaitableObject@CDXGISwapChain@@UEAAPEAXXZ
 pub unsafe fn CDXGISwapChain_GetFrameLatencyWaitableObject(this: *mut CDXGISwapChain) -> *mut ::core::ffi::c_void {
-    let address = crate::resolve(0x5460);
+    let address = crate::resolve(0x5290);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CDXGISwapChain) -> *mut ::core::ffi::c_void = ::core::mem::transmute(address);
     f(this)
 }
 
+/// Accessor | PDB Internal | ABI __cdecl | ?SetMatrixTransform@CDXGISwapChain@@UEAAJPEBUDXGI_MATRIX_3X2_F@@@Z
+pub unsafe fn CDXGISwapChain_SetMatrixTransform(this: *mut CDXGISwapChain, p0: *mut ::core::ffi::c_void) -> i32 {
+    let address = crate::resolve(0x53a0);
+    assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
+    let f: unsafe extern "C" fn(*mut CDXGISwapChain, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
+    f(this, p0)
+}
+
 /// Accessor | PDB Internal | ABI __cdecl | ?SetMaximumFrameLatency@CDXGISwapChain@@UEAAJI@Z
 pub unsafe fn CDXGISwapChain_SetMaximumFrameLatency(this: *mut CDXGISwapChain, p0: u32) -> i32 {
-    let address = crate::resolve(0x5570);
+    let address = crate::resolve(0x54d0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CDXGISwapChain, u32) -> i32 = ::core::mem::transmute(address);
+    f(this, p0)
+}
+
+/// Accessor | PDB Internal | ABI __cdecl | ?GetMaximumFrameLatency@CDXGISwapChain@@UEAAJPEAI@Z
+pub unsafe fn CDXGISwapChain_GetMaximumFrameLatency(this: *mut CDXGISwapChain, p0: *mut ::core::ffi::c_void) -> i32 {
+    let address = crate::resolve(0x55e0);
+    assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
+    let f: unsafe extern "C" fn(*mut CDXGISwapChain, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
 }
 
@@ -1449,7 +1449,7 @@ pub unsafe fn CDXGITelemetryHelper_CDXGITelemetryHelper_2(this: *mut CDXGITeleme
 
 /// Method | PDB Internal | ABI __cdecl | ?LogResizeBuffersFullscreenProxyModeEvent@CDXGITelemetryHelper@@QEAAXPEAUDXGI_SWAP_CHAIN_DESC_INTERNAL@@PEAUIDXGIResource@@@Z
 pub unsafe fn CDXGITelemetryHelper_LogResizeBuffersFullscreenProxyModeEvent(this: *mut CDXGITelemetryHelper, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0x8f0c);
+    let address = crate::resolve(0x90b4);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CDXGITelemetryHelper, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -2487,20 +2487,20 @@ pub unsafe fn CDXGIFactory_CDXGIFactory() -> () {
     f()
 }
 
-/// Method | PDB Internal | ABI __cdecl | ?UnregisterOcclusionStatus@CDXGIFactory@@UEAAXK@Z
-pub unsafe fn CDXGIFactory_UnregisterOcclusionStatus(this: *mut CDXGIFactory, p0: u32) -> () {
-    let address = crate::resolve(0x135b0);
-    assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
-    let f: unsafe extern "C" fn(*mut CDXGIFactory, u32) -> () = ::core::mem::transmute(address);
-    f(this, p0)
-}
-
 /// Method | PDB Internal | ABI __cdecl | ?RegisterOcclusionStatusEvent@CDXGIFactory@@UEAAJPEAXPEAK@Z
 pub unsafe fn CDXGIFactory_RegisterOcclusionStatusEvent(this: *mut CDXGIFactory, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x13620);
+    let address = crate::resolve(0x135b0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CDXGIFactory, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1)
+}
+
+/// Method | PDB Internal | ABI __cdecl | ?UnregisterOcclusionStatus@CDXGIFactory@@UEAAXK@Z
+pub unsafe fn CDXGIFactory_UnregisterOcclusionStatus(this: *mut CDXGIFactory, p0: u32) -> () {
+    let address = crate::resolve(0x13660);
+    assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
+    let f: unsafe extern "C" fn(*mut CDXGIFactory, u32) -> () = ::core::mem::transmute(address);
+    f(this, p0)
 }
 
 /// Accessor | PDB Internal | ABI __cdecl | ?IsStereoEnabled@CDXGIFactory@@UEAAHXZ
@@ -2799,17 +2799,17 @@ pub unsafe fn CDXGISwapChain_GetResourceParent(this: *mut CDXGISwapChain, p0: *m
     f(this, p0, p1)
 }
 
-/// Accessor | PDB Internal | ABI __cdecl | ?GetMultiplaneOverlayCaps@CDXGISwapChain@@UEAAJPEAUDXGI_MULTIPLANE_OVERLAY_CAPS@@@Z
-pub unsafe fn CDXGISwapChain_GetMultiplaneOverlayCaps(this: *mut CDXGISwapChain, p0: *mut ::core::ffi::c_void) -> i32 {
+/// Accessor | PDB Internal | ABI __cdecl | ?GetFrameStatisticsDWM@CDXGISwapChain@@UEAAJPEAUDXGI_FRAME_STATISTICS_DWM@@@Z
+pub unsafe fn CDXGISwapChain_GetFrameStatisticsDWM(this: *mut CDXGISwapChain, p0: *mut ::core::ffi::c_void) -> i32 {
     let address = crate::resolve(0x199f0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CDXGISwapChain, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
 }
 
-/// Accessor | PDB Internal | ABI __cdecl | ?GetFrameStatisticsDWM@CDXGISwapChain@@UEAAJPEAUDXGI_FRAME_STATISTICS_DWM@@@Z
-pub unsafe fn CDXGISwapChain_GetFrameStatisticsDWM(this: *mut CDXGISwapChain, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x19a60);
+/// Accessor | PDB Internal | ABI __cdecl | ?GetMultiplaneOverlayCaps@CDXGISwapChain@@UEAAJPEAUDXGI_MULTIPLANE_OVERLAY_CAPS@@@Z
+pub unsafe fn CDXGISwapChain_GetMultiplaneOverlayCaps(this: *mut CDXGISwapChain, p0: *mut ::core::ffi::c_void) -> i32 {
+    let address = crate::resolve(0x19c20);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CDXGISwapChain, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -2855,17 +2855,9 @@ pub unsafe fn CDXGISwapChain_FinalRelease(this: *mut CDXGISwapChain) -> () {
     f(this)
 }
 
-/// Method | PDB Internal | ABI __cdecl | ?DestroyFocusProxyWindow@CDXGISwapChain@@QEAAXXZ
-pub unsafe fn CDXGISwapChain_DestroyFocusProxyWindow(this: *mut CDXGISwapChain) -> () {
-    let address = crate::resolve(0x1ac8c);
-    assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
-    let f: unsafe extern "C" fn(*mut CDXGISwapChain) -> () = ::core::mem::transmute(address);
-    f(this)
-}
-
 /// Method | PDB Internal | ABI __cdecl | ?DestroyPrimarySurface@CDXGISwapChain@@IEAAXXZ
 pub unsafe fn CDXGISwapChain_DestroyPrimarySurface(this: *mut CDXGISwapChain) -> () {
-    let address = crate::resolve(0x1ad00);
+    let address = crate::resolve(0x1ac8c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CDXGISwapChain) -> () = ::core::mem::transmute(address);
     f(this)
@@ -2873,7 +2865,15 @@ pub unsafe fn CDXGISwapChain_DestroyPrimarySurface(this: *mut CDXGISwapChain) ->
 
 /// Method | PDB Internal | ABI __cdecl | ?DestroyBackBuffers@CDXGISwapChain@@IEAAXXZ
 pub unsafe fn CDXGISwapChain_DestroyBackBuffers(this: *mut CDXGISwapChain) -> () {
-    let address = crate::resolve(0x1ad48);
+    let address = crate::resolve(0x1acd4);
+    assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
+    let f: unsafe extern "C" fn(*mut CDXGISwapChain) -> () = ::core::mem::transmute(address);
+    f(this)
+}
+
+/// Method | PDB Internal | ABI __cdecl | ?DestroyFocusProxyWindow@CDXGISwapChain@@QEAAXXZ
+pub unsafe fn CDXGISwapChain_DestroyFocusProxyWindow(this: *mut CDXGISwapChain) -> () {
+    let address = crate::resolve(0x1ada8);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CDXGISwapChain) -> () = ::core::mem::transmute(address);
     f(this)
@@ -2919,17 +2919,17 @@ pub unsafe fn CDXGISwapChainDWMLegacy_PresentDWM(this: *mut CDXGISwapChainDWMLeg
     f(this, p0, p1, p2, p3, p4, p5, p6, p7)
 }
 
-/// Accessor | PDB Internal | ABI __cdecl | ?GetFrameStatisticsDWM@CDXGISwapChainDWMLegacy@@UEAAJPEAUDXGI_FRAME_STATISTICS_DWM@@@Z
-pub unsafe fn CDXGISwapChainDWMLegacy_GetFrameStatisticsDWM(this: *mut CDXGISwapChainDWMLegacy, p0: *mut ::core::ffi::c_void) -> i32 {
+/// Accessor | PDB Internal | ABI __cdecl | ?GetMultiplaneOverlayCaps@CDXGISwapChainDWMLegacy@@UEAAJPEAUDXGI_MULTIPLANE_OVERLAY_CAPS@@@Z
+pub unsafe fn CDXGISwapChainDWMLegacy_GetMultiplaneOverlayCaps(this: *mut CDXGISwapChainDWMLegacy, p0: *mut ::core::ffi::c_void) -> i32 {
     let address = crate::resolve(0x1b2e0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CDXGISwapChainDWMLegacy, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
 }
 
-/// Accessor | PDB Internal | ABI __cdecl | ?GetMultiplaneOverlayCaps@CDXGISwapChainDWMLegacy@@UEAAJPEAUDXGI_MULTIPLANE_OVERLAY_CAPS@@@Z
-pub unsafe fn CDXGISwapChainDWMLegacy_GetMultiplaneOverlayCaps(this: *mut CDXGISwapChainDWMLegacy, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x1b320);
+/// Accessor | PDB Internal | ABI __cdecl | ?GetFrameStatisticsDWM@CDXGISwapChainDWMLegacy@@UEAAJPEAUDXGI_FRAME_STATISTICS_DWM@@@Z
+pub unsafe fn CDXGISwapChainDWMLegacy_GetFrameStatisticsDWM(this: *mut CDXGISwapChainDWMLegacy, p0: *mut ::core::ffi::c_void) -> i32 {
+    let address = crate::resolve(0x1b2f0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CDXGISwapChainDWMLegacy, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -3799,20 +3799,20 @@ pub unsafe fn CDXGISwapChainDWMLegacy_GetContainingOutput(this: *mut CDXGISwapCh
     f(this, p0)
 }
 
-/// Accessor | PDB Internal | ABI __cdecl | ?GetDesc@CDXGISwapChainDWMLegacy@@UEAAJPEAUDXGI_SWAP_CHAIN_DESC@@@Z
-pub unsafe fn CDXGISwapChainDWMLegacy_GetDesc(this: *mut CDXGISwapChainDWMLegacy, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x21540);
-    assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
-    let f: unsafe extern "C" fn(*mut CDXGISwapChainDWMLegacy, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
-    f(this, p0)
-}
-
 /// Accessor | PDB Internal | ABI __cdecl | ?GetBuffer@CDXGISwapChainDWMLegacy@@UEAAJIAEBU_GUID@@PEAPEAX@Z
 pub unsafe fn CDXGISwapChainDWMLegacy_GetBuffer(this: *mut CDXGISwapChainDWMLegacy, p0: u32, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x21570);
+    let address = crate::resolve(0x21540);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CDXGISwapChainDWMLegacy, u32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
+}
+
+/// Accessor | PDB Internal | ABI __cdecl | ?GetDesc@CDXGISwapChainDWMLegacy@@UEAAJPEAUDXGI_SWAP_CHAIN_DESC@@@Z
+pub unsafe fn CDXGISwapChainDWMLegacy_GetDesc(this: *mut CDXGISwapChainDWMLegacy, p0: *mut ::core::ffi::c_void) -> i32 {
+    let address = crate::resolve(0x21570);
+    assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
+    let f: unsafe extern "C" fn(*mut CDXGISwapChainDWMLegacy, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
+    f(this, p0)
 }
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetHardwareProtection@CDXGISwapChainDWMLegacy@@UEAAJPEAH@Z
@@ -3911,20 +3911,20 @@ pub unsafe fn CDXGISwapChain_GetContainingOutputImpl(this: *mut CDXGISwapChain, 
     f(this, p0, p1)
 }
 
-/// Accessor | PDB Internal | ABI __cdecl | ?SetFullscreenState@CDXGISwapChain@@UEAAJHPEAUIDXGIOutput@@@Z
-pub unsafe fn CDXGISwapChain_SetFullscreenState(this: *mut CDXGISwapChain, p0: i32, p1: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x22440);
-    assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
-    let f: unsafe extern "C" fn(*mut CDXGISwapChain, i32, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
-    f(this, p0, p1)
-}
-
 /// Accessor | PDB Internal | ABI __cdecl | ?GetFullscreenStateNonInvasive@CDXGISwapChain@@QEAAXPEAH@Z
 pub unsafe fn CDXGISwapChain_GetFullscreenStateNonInvasive(this: *mut CDXGISwapChain, p0: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0x226bc);
+    let address = crate::resolve(0x2243c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CDXGISwapChain, *mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(this, p0)
+}
+
+/// Accessor | PDB Internal | ABI __cdecl | ?SetFullscreenState@CDXGISwapChain@@UEAAJHPEAUIDXGIOutput@@@Z
+pub unsafe fn CDXGISwapChain_SetFullscreenState(this: *mut CDXGISwapChain, p0: i32, p1: *mut ::core::ffi::c_void) -> i32 {
+    let address = crate::resolve(0x22460);
+    assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
+    let f: unsafe extern "C" fn(*mut CDXGISwapChain, i32, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
+    f(this, p0, p1)
 }
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetHardwareProtection@CDXGISwapChain@@UEAAJPEAH@Z

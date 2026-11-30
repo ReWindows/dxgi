@@ -13,7 +13,7 @@
 {"/rva":162384,"/size":16,"/vaddr":6442613328,"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@W7EAAKXZ"}
 {"/rva":162576,"/size":16,"/vaddr":6442613520,"@id":"?Release@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WHI@EAAKXZ"}
 {"/rva":626716,"/size":0,"/vaddr":6443077660,"@id":"?lastThread@?1??SetLastError@wil@@YAXAEBUFailureInfo@2@@Z@4IC"}
-{"/procedure_size":99,"/rva":79280,"/size":99,"/vaddr":6442530224,"@id":"CDXGIFactory::UnregisterOcclusionStatus"}
+{"/procedure_size":99,"/rva":79456,"/size":99,"/vaddr":6442530400,"@id":"CDXGIFactory::UnregisterOcclusionStatus"}
 {"/rva":518576,"/size":0,"/vaddr":6442969520,"@id":"IDXGIOutput_GetDesc_Start"}
 {"/rva":475384,"/size":0,"/vaddr":6442926328,"@id":"__imp_GetModuleHandleA"}
 {"/procedure_size":12,"/rva":350601,"/size":12,"/vaddr":6442801545,"@id":"`CDXGIFactory::DumpObject'::`1'::dtor$1"}

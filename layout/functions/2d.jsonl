@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":36604,"/size":16,"@id":"??1CDXGITelemetryHelper@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":446020,"/size":176,"@id":"?CreateProxyWindow@ProxyWindow@@QEAAXPEAUHWND__@@AEBUtagRECT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":109824,"/size":72,"@id":"?DestroyPrimarySurface@CDXGISwapChain@@IEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":109708,"/size":72,"@id":"?DestroyPrimarySurface@CDXGISwapChain@@IEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":431780,"/size":468,"@id":"?InitThunks@CDXGIIndirectSwapChain@@AEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":143888,"/size":112,"@id":"?QueryInterface@?$CComCachedTearOffObject@VCDXGISwapChainDWMLegacy@@@ATL@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":25144,"/size":181,"@id":"?_Reserve@?$vector@U_D3DKMT_ADAPTERINFO@@V?$allocator@U_D3DKMT_ADAPTERINFO@@@std@@@std@@IEAAX_K@Z"}

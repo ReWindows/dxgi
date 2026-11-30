@@ -2,7 +2,7 @@
 {"/rva":340640,"/size":48,"/vaddr":6442791584,"@id":"??1CFinalReleaseSentinel@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@QEAA@XZ"}
 {"/rva":367332,"/size":44,"/vaddr":6442818276,"@id":"?AddAppCompatHighDPIAwareRegKey@@YAXXZ"}
 {"/rva":129920,"/size":48,"/vaddr":6442580864,"@id":"?CheckDwmVidPnOwnership@CDXGISwapChainDWMLegacy@@UEAAJPEAH@Z"}
-{"/rva":109896,"/size":0,"/vaddr":6442560840,"@id":"?DestroyBackBuffers@CDXGISwapChain@@IEAAXXZ"}
+{"/rva":109780,"/size":0,"/vaddr":6442560724,"@id":"?DestroyBackBuffers@CDXGISwapChain@@IEAAXXZ"}
 {"/rva":250728,"/size":220,"/vaddr":6442701672,"@id":"?K32GetModuleInformation@details@wil@@YA_NPEAXPEAIPEAD_K@Z"}
 {"/rva":401492,"/size":76,"/vaddr":6442852436,"@id":"?ReleaseLastIndirectBuffer@CDXGISwapChain@@AEAAJIPEAX@Z"}
 {"/rva":615104,"/size":0,"/vaddr":6443066048,"@id":"?data@?$_CComChainData@VCDXGISwapChain@@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@ATL@@2U_ATL_CHAINDATA@2@A"}

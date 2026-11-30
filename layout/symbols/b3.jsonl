@@ -8,7 +8,7 @@
 {"/rva":71720,"/size":56,"/vaddr":6442522664,"@id":"?ConvertGraphicsPreemptionEnum@@YA?AW4DXGI_GRAPHICS_PREEMPTION_GRANULARITY@@W4_D3DKMDT_GRAPHICS_PREEMPTION_GRANULARITY@@@Z"}
 {"/rva":430228,"/size":32,"/vaddr":6442881172,"@id":"?DXGICreateLightweightDeviceForAdapter@@YAJPEAUIDXGIAdapter@@PEAPEAUIDXGILightweightDevice@@@Z"}
 {"/rva":385568,"/size":256,"/vaddr":6442836512,"@id":"?GetDesc1@CDXGISwapChain@@UEAAJPEAUDXGI_SWAP_CHAIN_DESC1@@@Z"}
-{"/rva":21600,"/size":0,"/vaddr":6442472544,"@id":"?GetFrameLatencyWaitableObject@CDXGISwapChain@@UEAAPEAXXZ"}
+{"/rva":21136,"/size":0,"/vaddr":6442472080,"@id":"?GetFrameLatencyWaitableObject@CDXGISwapChain@@UEAAPEAXXZ"}
 {"/rva":315868,"/size":200,"/vaddr":6442766812,"@id":"?GetMonitorRect@CDXGIOutput@@QEAAXPEAUtagRECT@@@Z"}
 {"/rva":28052,"/size":164,"/vaddr":6442478996,"@id":"?IsProcessDWM@@YAHXZ"}
 {"/rva":162656,"/size":16,"/vaddr":6442613600,"@id":"?Release@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WKA@EAAKXZ"}

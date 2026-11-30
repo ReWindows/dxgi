@@ -12,7 +12,7 @@
 {"/rva":421472,"/size":32,"/vaddr":6442872416,"@id":"?GetParent@CDXGISwapChainDWMLegacy@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":446692,"/size":0,"/vaddr":6442897636,"@id":"?InitThread@?$ThreadAffinitizedWorkerThread@W4MUTEX_COMMANDS@@@@IEAAJXZ"}
 {"/rva":357840,"/size":16,"/vaddr":6442808784,"@id":"?LOLeave@CDXGIFactory@@UEAAXXZ"}
-{"/rva":79392,"/size":0,"/vaddr":6442530336,"@id":"?RegisterOcclusionStatusEvent@CDXGIFactory@@UEAAJPEAXPEAK@Z"}
+{"/rva":79280,"/size":0,"/vaddr":6442530224,"@id":"?RegisterOcclusionStatusEvent@CDXGIFactory@@UEAAJPEAXPEAK@Z"}
 {"/rva":32560,"/size":0,"/vaddr":6442483504,"@id":"?Unmap@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAXPEAUIDXGIResource@@I@Z"}
 {"/rva":255652,"/size":76,"/vaddr":6442706596,"@id":"?_FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
 {"/rva":626304,"/size":0,"/vaddr":6443077248,"@id":"?g_aNULLs@@3PAPEAXA"}

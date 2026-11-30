@@ -3,7 +3,7 @@
 {"/rva":525224,"/size":0,"/vaddr":6442976168,"@id":"??_C@_0DI@NDIHEMGO@SetForegroundWindow?5failed?5to?5sw@"}
 {"/rva":487152,"/size":0,"/vaddr":6442938096,"@id":"??_C@_0M@MIDIAGJP@file?5exists?$AA@"}
 {"/rva":446020,"/size":176,"/vaddr":6442896964,"@id":"?CreateProxyWindow@ProxyWindow@@QEAAXPEAUHWND__@@AEBUtagRECT@@@Z"}
-{"/rva":109824,"/size":72,"/vaddr":6442560768,"@id":"?DestroyPrimarySurface@CDXGISwapChain@@IEAAXXZ"}
+{"/rva":109708,"/size":72,"/vaddr":6442560652,"@id":"?DestroyPrimarySurface@CDXGISwapChain@@IEAAXXZ"}
 {"/rva":431780,"/size":468,"/vaddr":6442882724,"@id":"?InitThunks@CDXGIIndirectSwapChain@@AEAAJXZ"}
 {"/rva":143888,"/size":112,"/vaddr":6442594832,"@id":"?QueryInterface@?$CComCachedTearOffObject@VCDXGISwapChainDWMLegacy@@@ATL@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":25144,"/size":0,"/vaddr":6442476088,"@id":"?_Reserve@?$vector@U_D3DKMT_ADAPTERINFO@@V?$allocator@U_D3DKMT_ADAPTERINFO@@@std@@@std@@IEAAX_K@Z"}

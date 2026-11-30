@@ -10,7 +10,7 @@
 {"/rva":493504,"/size":0,"/vaddr":6442944448,"@id":"??_C@_0O@CFCCAJBO@Shell_TrayWnd?$AA@"}
 {"/rva":347504,"/size":380,"/vaddr":6442798448,"@id":"?CreateSwapChainForHwnd@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAUHWND__@@PEBUDXGI_SWAP_CHAIN_DESC1@@PEBUDXGI_SWAP_CHAIN_FULLSCREEN_DESC@@PEAUIDXGIOutput@@PEAPEAUIDXGISwapChain1@@@Z"}
 {"/rva":350672,"/size":470,"/vaddr":6442801616,"@id":"?DumpProducer@CDXGIFactory@@UEAAJXZ"}
-{"/rva":136560,"/size":48,"/vaddr":6442587504,"@id":"?GetBuffer@CDXGISwapChainDWMLegacy@@UEAAJIAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":136512,"/size":48,"/vaddr":6442587456,"@id":"?GetBuffer@CDXGISwapChainDWMLegacy@@UEAAJIAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":76152,"/size":0,"/vaddr":6442527096,"@id":"?Initialize@CDXGIFactory@@QEAAJI@Z"}
 {"/rva":159072,"/size":16,"/vaddr":6442610016,"@id":"?QueryInterface@?$CComObject@VCDXGIOutput@@@ATL@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":162752,"/size":16,"/vaddr":6442613696,"@id":"?Release@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WHI@EAAKXZ"}

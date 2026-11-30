@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":243436,"/size":128,"@id":"??1?$multimap@VGDIDeviceMapKey@@USAdapterHandle@@U?$less@VGDIDeviceMapKey@@@std@@V?$allocator@U?$pair@$$CBVGDIDeviceMapKey@@USAdapterHandle@@@std@@@4@@std@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":250360,"/size":240,"@id":"?GetThreadContext@ThreadFailureCallbackHolder@details@wil@@SA_NPEAUFailureInfo@3@PEAV123@PEAD_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":161952,"/size":16,"@id":"?QueryInterface@?$CComObject@VCDXGIFactory@@@ATL@@WMI@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":140352,"/size":633,"@id":"?SetFullscreenState@CDXGISwapChain@@UEAAJHPEAUIDXGIOutput@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":140384,"/size":633,"@id":"?SetFullscreenState@CDXGISwapChain@@UEAAJHPEAUIDXGIOutput@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":104288,"/size":20,"@id":"?UCBreakCyclicReferences@CDXGIIndirectSwapChain@@UEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":155781,"/size":12,"@id":"__imp_load_RegisterClassA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":165266,"/size":23,"@id":"`std::_Uninit_fill_n<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo> > > > * __ptr64,unsigned __int64,std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo> > > >,std::_Wrap_alloc<std::allocator<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo> > > > > >,std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo> > > > >'::`1'::catch$0"}

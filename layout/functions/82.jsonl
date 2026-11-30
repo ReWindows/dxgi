@@ -5,7 +5,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":45000,"/size":104,"@id":"?Destroy@CDestructionNotifier@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10600,"/size":132,"@id":"?DuplicateHandleSameAccess@@YAJPEAXPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":306208,"/size":1811,"@id":"?FindClosestMatchingModeImpl@CDXGIOutput@@QEAAJAEBUDXGI_MODE_DESC1@@AEAUCDXGIEnumeratedMode@@PEAUIUnknown@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36696,"/size":424,"@id":"?LogResizeBuffers@CDXGITelemetryHelper@@QEAAXU_LUID@@IIIW4DXGI_FORMAT@@11IJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36620,"/size":424,"@id":"?LogResizeBuffers@CDXGITelemetryHelper@@QEAAXU_LUID@@IIIW4DXGI_FORMAT@@11IJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":434504,"/size":184,"@id":"?SetMetaData@CDXGIIndirectSwapChain@@QEAAJIPEAX_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":166468,"/size":12,"@id":"`CDXGIAdapter::EnumOutputsImpl'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":168319,"/size":19,"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$2"}

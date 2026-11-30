@@ -1,6 +1,6 @@
 {"/rva":520352,"/size":0,"/vaddr":6442971296,"@id":"??_C@_0BD@OLBABOEK@vector?$DMT?$DO?5too?5long?$AA@"}
 {"/rva":523888,"/size":0,"/vaddr":6442974832,"@id":"??_C@_0ED@IODECFCH@Software?2Microsoft?2Windows?5NT?2Cu@"}
-{"/rva":21872,"/size":0,"/vaddr":6442472816,"@id":"?SetMaximumFrameLatency@CDXGISwapChain@@UEAAJI@Z"}
+{"/rva":21712,"/size":0,"/vaddr":6442472656,"@id":"?SetMaximumFrameLatency@CDXGISwapChain@@UEAAJI@Z"}
 {"/rva":61252,"/size":0,"/vaddr":6442512196,"@id":"?SetOrdinalAndTakeRef@CDXGIAdapter@@QEAAXIPEAVCDXGIFactory@@PEAUHINSTANCE__@@@Z"}
 {"/rva":256224,"/size":176,"/vaddr":6442707168,"@id":"?what@ResultException@wil@@UEBAPEBDXZ"}
 {"/rva":493640,"/size":0,"/vaddr":6442944584,"@id":"_GUID_80906844_f894_448e_8bbe_35a086b38ca8"}

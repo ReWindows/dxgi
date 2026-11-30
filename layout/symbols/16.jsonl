@@ -1,6 +1,6 @@
 {"/rva":278604,"/size":172,"/vaddr":6442729548,"@id":"??$StretchScanline@$0BN@$0BN@@@YAXPEAEII0II@Z"}
 {"/rva":24220,"/size":0,"/vaddr":6442475164,"@id":"??4?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAB@@@V?$Valid@$0IIHKAAAF@@@V?$Valid@$0IIHKAAAL@@@V?$Valid@$0IIHKAAAE@@@VNoOp@@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@@@VDXGIContractHrBase@@@@QEAA?AV0@J@Z"}
-{"/rva":470392,"/size":0,"/vaddr":6442921336,"@id":"??_7?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@6BCDestructionNotifier@@@"}
+{"/rva":470376,"/size":0,"/vaddr":6442921320,"@id":"??_7?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@6BCDestructionNotifier@@@"}
 {"/rva":483152,"/size":0,"/vaddr":6442934096,"@id":"??_C@_0BG@DBALCGFP@D3DKMTOpenKeyedMutex2?$AA@"}
 {"/rva":520544,"/size":0,"/vaddr":6442971488,"@id":"??_C@_0CI@KBIHEJNJ@D3D11CreateDeviceExternalImpleme@"}
 {"/rva":374368,"/size":221,"/vaddr":6442825312,"@id":"?CreateInstance@?$CDelegatingUseCountedObject@V?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@SAXAEBUTConstructorArgs@?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@PEAUILockOwner@@PEAX2AEBU_GUID@@PEAPEAX@Z"}

@@ -3,7 +3,7 @@
 {"/rva":529096,"/size":0,"/vaddr":6442980040,"@id":"??_C@_0BH@IMMEGKOO@R10G10B10_6E4_A2_FLOAT?$AA@"}
 {"/rva":492328,"/size":0,"/vaddr":6442943272,"@id":"??_C@_1BM@EAHLIJPA@?$AA?$CI?$AAc?$AAa?$AAl?$AAl?$AAe?$AAr?$AA?3?$AA?5?$AA?$CF?$AAp?$AA?$CJ?$AA?5?$AA?$AA@"}
 {"/rva":346608,"/size":416,"/vaddr":6442797552,"@id":"?CreateSwapChainForComposition@CDXGIFactory@@UEAAJPEAUIUnknown@@PEBUDXGI_SWAP_CHAIN_DESC1@@PEAUIDXGIOutput@@PEAPEAUIDXGISwapChain1@@@Z"}
-{"/rva":109708,"/size":0,"/vaddr":6442560652,"@id":"?DestroyFocusProxyWindow@CDXGISwapChain@@QEAAXXZ"}
+{"/rva":109992,"/size":0,"/vaddr":6442560936,"@id":"?DestroyFocusProxyWindow@CDXGISwapChain@@QEAAXXZ"}
 {"/rva":9440,"/size":0,"/vaddr":6442460384,"@id":"?RegisterHardwareContentProtectionTeardownStatusEvent@CDXGIAdapter@@UEAAJPEAXPEAK@Z"}
 {"/rva":162560,"/size":16,"/vaddr":6442613504,"@id":"?Release@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WBA@EAAKXZ"}
 {"/rva":317488,"/size":8,"/vaddr":6442768432,"@id":"?ReleaseOwnership@CDXGIOutput@@UEAAXXZ"}

@@ -11,7 +11,7 @@
 {"/rva":45000,"/size":0,"/vaddr":6442495944,"@id":"?Destroy@CDestructionNotifier@@QEAAXXZ"}
 {"/rva":10600,"/size":132,"/vaddr":6442461544,"@id":"?DuplicateHandleSameAccess@@YAJPEAXPEAPEAX@Z"}
 {"/rva":306208,"/size":1811,"/vaddr":6442757152,"@id":"?FindClosestMatchingModeImpl@CDXGIOutput@@QEAAJAEBUDXGI_MODE_DESC1@@AEAUCDXGIEnumeratedMode@@PEAUIUnknown@@K@Z"}
-{"/rva":36696,"/size":424,"/vaddr":6442487640,"@id":"?LogResizeBuffers@CDXGITelemetryHelper@@QEAAXU_LUID@@IIIW4DXGI_FORMAT@@11IJ@Z"}
+{"/rva":36620,"/size":424,"/vaddr":6442487564,"@id":"?LogResizeBuffers@CDXGITelemetryHelper@@QEAAXU_LUID@@IIIW4DXGI_FORMAT@@11IJ@Z"}
 {"/rva":434504,"/size":184,"/vaddr":6442885448,"@id":"?SetMetaData@CDXGIIndirectSwapChain@@QEAAJIPEAX_N@Z"}
 {"/procedure_size":272,"/rva":83832,"/size":272,"/vaddr":6442534776,"@id":"CDXGISwapChain::CreateAdditionalBackBuffer"}
 {"/rva":475760,"/size":0,"/vaddr":6442926704,"@id":"__imp_CreateEventA"}

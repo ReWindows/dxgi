@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":357264,"/size":292,"@id":"?Init@CDXGISurfaceDIBSection@@QEAAJII@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":26216,"/size":76,"@id":"?RegisterEvent@NotificationRegistry@@QEAAJPEAX_NPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":402008,"/size":88,"@id":"?ReportUsageToService@?$Feature@U__WilFeatureTraits_Feature_DXGI_WindowAndDisplayMismatchShim@@@wil@@CAX_NW4ReportingKind@2@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":79280,"/size":99,"@id":"?UnregisterOcclusionStatus@CDXGIFactory@@UEAAXK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":79456,"/size":99,"@id":"?UnregisterOcclusionStatus@CDXGIFactory@@UEAAXK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":332000,"/size":36,"@id":"?_End@?$_Hash@V?$_Umap_traits@PEAUHWND__@@UDCompositionInfo@CLazyModule@@V?$_Uhash_compare@PEAUHWND__@@U?$hash@PEAUHWND__@@@std@@U?$equal_to@PEAUHWND__@@@3@@std@@V?$allocator@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@@5@$0A@@std@@@std@@IEAA?AV?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@@std@@@std@@@2@_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":166066,"/size":12,"@id":"`ATL::CComObject<CDXGIOutput>::CComObject<CDXGIOutput>'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":375819,"/size":12,"@id":"`CDXGISwapChain::CreateProxyFlipHelper'::`1'::dtor$1"}

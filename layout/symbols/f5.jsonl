@@ -8,7 +8,7 @@
 {"/rva":160400,"/size":0,"/vaddr":6442611344,"@id":"?AddRef@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@W7EAAKXZ"}
 {"/rva":39568,"/size":0,"/vaddr":6442490512,"@id":"?CreateDXGIFactoryActualImpl2@@YAJIAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":325504,"/size":48,"/vaddr":6442776448,"@id":"?D3DKMTCacheHybridQueryValue@CDXGKernelEnumeration@@UEAAJPEAU_D3DKMT_HYBRID_LIST@@@Z"}
-{"/rva":111328,"/size":64,"/vaddr":6442562272,"@id":"?GetFrameStatisticsDWM@CDXGISwapChainDWMLegacy@@UEAAJPEAUDXGI_FRAME_STATISTICS_DWM@@@Z"}
+{"/rva":111344,"/size":64,"/vaddr":6442562288,"@id":"?GetFrameStatisticsDWM@CDXGISwapChainDWMLegacy@@UEAAJPEAUDXGI_FRAME_STATISTICS_DWM@@@Z"}
 {"/rva":239832,"/size":84,"/vaddr":6442690776,"@id":"?IncrementPresentCount@CDXGISwapChain@@QEAAXXZ"}
 {"/rva":135700,"/size":88,"/vaddr":6442586644,"@id":"?IsRemoteDevice@@YAHXZ"}
 {"/rva":432952,"/size":444,"/vaddr":6442883896,"@id":"?ProcessAcquire@CDXGIIndirectSwapChain@@AEAAJPEAU_D3DKMT_ACQUIRESWAPCHAIN@@PEAIPEAPEAUIDXGIResource@@@Z"}

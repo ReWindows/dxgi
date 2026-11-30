@@ -4,7 +4,7 @@
 {"/rva":342032,"/size":48,"/vaddr":6442792976,"@id":"??_G?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@UEAAPEAXI@Z"}
 {"/rva":429560,"/size":240,"/vaddr":6442880504,"@id":"?CreateInstance@?$CComObject@VCDXGILightweightDevice@@@ATL@@SAJPEAPEAV12@@Z"}
 {"/rva":304620,"/size":430,"/vaddr":6442755564,"@id":"?FillModeDescFromDesktopWithQDC@CDXGIOutput@@QEAAXAEAUDXGI_MODE_DESC1@@I@Z"}
-{"/rva":140988,"/size":36,"/vaddr":6442591932,"@id":"?GetFullscreenStateNonInvasive@CDXGISwapChain@@QEAAXPEAH@Z"}
+{"/rva":140348,"/size":36,"/vaddr":6442591292,"@id":"?GetFullscreenStateNonInvasive@CDXGISwapChain@@QEAAXPEAH@Z"}
 {"/rva":316640,"/size":80,"/vaddr":6442767584,"@id":"?Map@CSourceBitsExistingDXGISurface@@UEAAXIPEAUDXGI_MAPPED_RECT@@@Z"}
 {"/rva":397300,"/size":1991,"/vaddr":6442848244,"@id":"?PresentMultiplaneOverlayInternal@CDXGISwapChain@@QEAAJPEBU?$SPresentArgsCore@UCDXGISwapChainWrapper@@@@W4DXGI_HDR_METADATA_TYPE@@PEBXIPEBU_DXGI_PRESENT_MULTIPLANE_OVERLAY@@@Z"}
 {"/rva":41632,"/size":16,"/vaddr":6442492576,"@id":"?_GetEntries@?$CDXGIResourceImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter4@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ"}

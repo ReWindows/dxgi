@@ -4,11 +4,11 @@
 {"/rva":136640,"/size":0,"/vaddr":6442587584,"@id":"?GetContainingOutput@CDXGISwapChain@@UEAAJPEAPEAUIDXGIOutput@@@Z"}
 {"/rva":129168,"/size":0,"/vaddr":6442580112,"@id":"?GetCurrentBackBufferIndex@CDXGISwapChainDWMLegacy@@UEAAIXZ"}
 {"/rva":308480,"/size":48,"/vaddr":6442759424,"@id":"?GetDesc@CDXGIHMDEmulatedOutput@@UEAAJPEAUDXGI_OUTPUT_DESC@@@Z"}
-{"/rva":105056,"/size":0,"/vaddr":6442556000,"@id":"?GetFrameStatisticsDWM@CDXGISwapChain@@UEAAJPEAUDXGI_FRAME_STATISTICS_DWM@@@Z"}
+{"/rva":104944,"/size":0,"/vaddr":6442555888,"@id":"?GetFrameStatisticsDWM@CDXGISwapChain@@UEAAJPEAUDXGI_FRAME_STATISTICS_DWM@@@Z"}
 {"/rva":11008,"/size":0,"/vaddr":6442461952,"@id":"?IsValidSwapChainColorSpace@CDXGISwapChain@@SA_NW4DXGI_FORMAT@@W4DXGI_COLOR_SPACE_TYPE@@@Z"}
 {"/rva":333008,"/size":76,"/vaddr":6442783952,"@id":"?_Rrotate@?$_Tree@V?$_Tmap_traits@U_LUID@@_NU?$less@U_LUID@@@std@@V?$allocator@U?$pair@$$CBU_LUID@@_N@std@@@3@$0A@@std@@@std@@IEAAXPEAU?$_Tree_node@U?$pair@$$CBU_LUID@@_N@std@@PEAX@2@@Z"}
 {"/procedure_size":300,"/rva":9440,"/size":300,"/vaddr":6442460384,"@id":"CDXGIAdapter::RegisterHardwareContentProtectionTeardownStatusEvent"}
-{"/procedure_size":271,"/rva":21600,"/size":271,"/vaddr":6442472544,"@id":"CDXGISwapChain::GetFrameLatencyWaitableObject"}
+{"/procedure_size":271,"/rva":21136,"/size":271,"/vaddr":6442472080,"@id":"CDXGISwapChain::GetFrameLatencyWaitableObject"}
 {"/procedure_size":30,"/rva":12744,"/size":30,"/vaddr":6442463688,"@id":"CMTUseCountedObject<CDXGISwapChainApplicationClass>::CFinalReleaseSentinel::~CFinalReleaseSentinel"}
 {"/rva":519576,"/size":0,"/vaddr":6442970520,"@id":"EventProfileStop"}
 {"/rva":492960,"/size":0,"/vaddr":6442943904,"@id":"EventReCreateSwapChainBufferForHardwareProtection"}

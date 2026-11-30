@@ -9,10 +9,10 @@
 {"/rva":488248,"/size":0,"/vaddr":6442939192,"@id":"??_C@_0P@LDMLAFHI@address?5in?5use?$AA@"}
 {"/rva":151560,"/size":109,"/vaddr":6442602504,"@id":"??_L@YAXPEAX_KHP6AX0@Z2@Z"}
 {"/rva":405156,"/size":140,"/vaddr":6442856100,"@id":"?Set@AutoHRGN@@QEAAAEAV1@PEBUtagRECT@@@Z"}
-{"/procedure_size":169,"/rva":79392,"/size":169,"/vaddr":6442530336,"@id":"CDXGIFactory::RegisterOcclusionStatusEvent"}
+{"/procedure_size":169,"/rva":79280,"/size":169,"/vaddr":6442530224,"@id":"CDXGIFactory::RegisterOcclusionStatusEvent"}
 {"/procedure_size":168,"/rva":136832,"/size":168,"/vaddr":6442587776,"@id":"CDXGISwapChain::InitializeSwapChainCreationStateFullScreen"}
 {"/procedure_size":57,"/rva":25888,"/size":57,"/vaddr":6442476832,"@id":"CDXGISwapChain::ObjectLock::Unlock"}
-{"/procedure_size":633,"/rva":140352,"/size":633,"/vaddr":6442591296,"@id":"CDXGISwapChain::SetFullscreenState"}
+{"/procedure_size":633,"/rva":140384,"/size":633,"/vaddr":6442591328,"@id":"CDXGISwapChain::SetFullscreenState"}
 {"/rva":157411,"/size":0,"/vaddr":6442608355,"@id":"__tailMerge_dcomp_dll"}
 {"/procedure_size":40,"/rva":397205,"/size":40,"/vaddr":6442848149,"@id":"`CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList>::PresentExtended'::`1'::catch$9"}
 {"/procedure_size":12,"/rva":163339,"/size":12,"/vaddr":6442614283,"@id":"`CDXGISwapChain::DestroyBackBuffers'::`1'::dtor$0"}

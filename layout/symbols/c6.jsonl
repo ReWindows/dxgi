@@ -14,7 +14,7 @@
 {"/rva":122528,"/size":0,"/vaddr":6442573472,"@id":"?WilApiImpl_GetFeatureVariant@details@wil@@YAIIW4FEATURE_CHANGE_TIME@@PEAIPEAH@Z"}
 {"/rva":151680,"/size":6,"/vaddr":6442602624,"@id":"?what@exception@@UEBAPEBDXZ"}
 {"/procedure_size":833,"/rva":137032,"/size":833,"/vaddr":6442587976,"@id":"CDXGISwapChain::CreateFullscreenObjects"}
-{"/procedure_size":159,"/rva":21440,"/size":159,"/vaddr":6442472384,"@id":"CDXGISwapChain::GetMaximumFrameLatency"}
+{"/procedure_size":159,"/rva":21984,"/size":159,"/vaddr":6442472928,"@id":"CDXGISwapChain::GetMaximumFrameLatency"}
 {"/procedure_size":1597,"/rva":37428,"/size":1597,"/vaddr":6442488372,"@id":"CDXGITelemetryHelper::LogCreateSwapChainEvent_Worker"}
 {"/rva":520176,"/size":0,"/vaddr":6442971120,"@id":"DXGI_DEBUG_DXGI"}
 {"/rva":518128,"/size":0,"/vaddr":6442969072,"@id":"IDXGISwapChain_GetLastPresentCount_Start"}

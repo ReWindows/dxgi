@@ -13,7 +13,7 @@
 {"/rva":142768,"/size":20,"/vaddr":6442593712,"@id":"?QueryInterface@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":120048,"/size":72,"/vaddr":6442570992,"@id":"?RtlDllShutdownInProgress@details@wil@@YAEXZ"}
 {"/rva":425616,"/size":144,"/vaddr":6442876560,"@id":"?UnregisterHardwareContentProtectionTeardownStatus@CDXGIAdapter@@UEAAXK@Z"}
-{"/rva":470712,"/size":0,"/vaddr":6442921656,"@id":"?_entries@?1??_GetEntries@CDXGIHMDEmulatedOutput@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B"}
+{"/rva":470696,"/size":0,"/vaddr":6442921640,"@id":"?_entries@?1??_GetEntries@CDXGIHMDEmulatedOutput@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B"}
 {"/rva":454832,"/size":0,"/vaddr":6442905776,"@id":"?_entries@?1??_GetEntries@CDXGIOutput@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B"}
 {"/rva":626713,"/size":0,"/vaddr":6443077657,"@id":"?s_fModuleValid@?1??GetCurrentModuleName@details@wil@@YAPEBDXZ@4_NC"}
 {"/procedure_size":270,"/rva":13136,"/size":270,"/vaddr":6442464080,"@id":"CDXGIOutput::FillModeDescFromDesktopWithKernel"}

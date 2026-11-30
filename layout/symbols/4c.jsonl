@@ -10,7 +10,7 @@
 {"/rva":424688,"/size":176,"/vaddr":6442875632,"@id":"?RegisterStereoStatusWindow@CDXGIFactory@@UEAAJPEAUHWND__@@IPEAK@Z"}
 {"/rva":615272,"/size":0,"/vaddr":6443066216,"@id":"?id@?$num_put@DV?$back_insert_iterator@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@std@@@std@@2V0locale@2@A"}
 {"/procedure_size":30,"/rva":26816,"/size":30,"/vaddr":6442477760,"@id":"ATL::CComPtr<IDXGIResource>::~CComPtr<IDXGIResource>"}
-{"/procedure_size":298,"/rva":21136,"/size":298,"/vaddr":6442472080,"@id":"CDXGISwapChain::SetMatrixTransform"}
+{"/procedure_size":298,"/rva":21408,"/size":298,"/vaddr":6442472352,"@id":"CDXGISwapChain::SetMatrixTransform"}
 {"/rva":8780,"/size":152,"/vaddr":6442459724,"@id":"_TlgWrite"}
 {"/rva":475848,"/size":0,"/vaddr":6442926792,"@id":"__imp_InitializeCriticalSectionEx"}
 {"/rva":150736,"/size":372,"/vaddr":6442601680,"@id":"__report_gsfailure"}

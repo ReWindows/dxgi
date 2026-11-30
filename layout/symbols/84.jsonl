@@ -18,7 +18,7 @@
 {"/rva":519560,"/size":0,"/vaddr":6442970504,"@id":"EventCheckMultiplaneOverlaySupportStop"}
 {"/rva":492752,"/size":0,"/vaddr":6442943696,"@id":"IDXGIOutput_GetDesc_Stop"}
 {"/rva":520112,"/size":0,"/vaddr":6442971056,"@id":"IDXGISwapChainPartner_CheckPresentDurationSupport_Stop"}
-{"/rva":518144,"/size":0,"/vaddr":6442969088,"@id":"IDXGISwapChain_GetMatrixTransform_Stop"}
+{"/rva":518176,"/size":0,"/vaddr":6442969120,"@id":"IDXGISwapChain_GetMatrixTransform_Stop"}
 {"/rva":659840,"/size":0,"/vaddr":6443110784,"@id":"__imp_GetWindowCompositionAttribute"}
 {"/rva":152378,"/size":133,"/vaddr":6442603322,"@id":"__imp_load_DwmpDxgiIsThreadDesktopComposited"}
 {"/rva":153169,"/size":12,"/vaddr":6442604113,"@id":"__imp_load_SystemParametersInfoA"}

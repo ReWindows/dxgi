@@ -8,7 +8,7 @@
 {"/rva":136608,"/size":32,"/vaddr":6442587552,"@id":"?GetHardwareProtection@CDXGISwapChainDWMLegacy@@UEAAJPEAH@Z"}
 {"/rva":445228,"/size":96,"/vaddr":6442896172,"@id":"?GetUnderlyingHwnd@@YAPEAUHWND__@@PEAUIUnknown@@@Z"}
 {"/rva":135472,"/size":128,"/vaddr":6442586416,"@id":"?GetVBlankEvent@CDXGIOutput@@UEAAJPEAPEAX@Z"}
-{"/procedure_size":550,"/rva":105056,"/size":550,"/vaddr":6442556000,"@id":"CDXGISwapChain::GetFrameStatisticsDWM"}
+{"/procedure_size":550,"/rva":104944,"/size":550,"/vaddr":6442555888,"@id":"CDXGISwapChain::GetFrameStatisticsDWM"}
 {"/rva":519000,"/size":0,"/vaddr":6442969944,"@id":"CreateDXGIFactory1_Start"}
 {"/rva":492864,"/size":0,"/vaddr":6442943808,"@id":"EventGetFrameStatistics"}
 {"/rva":154852,"/size":78,"/vaddr":6442605796,"@id":"IsPostMessageAPresent"}

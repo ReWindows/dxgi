@@ -20,7 +20,7 @@ if (base == nullptr) return nullptr;
 const auto pe = *reinterpret_cast<const std::uint32_t*>(base + 0x3c);
 const auto live_timestamp = *reinterpret_cast<const std::uint32_t*>(base + pe + 8);
 const auto image_size = *reinterpret_cast<const std::uint32_t*>(base + pe + 80);
-if (live_timestamp != 3369783641U || rva >= image_size) return nullptr;
+if (live_timestamp != 3416812680U || rva >= image_size) return nullptr;
 return base + rva;
 }
 inline ResolveRva resolver = nullptr; // Explicit identity/lifetime-validating resolver required.
@@ -34,7 +34,7 @@ const void* address = resolver(rva);
 if (address == nullptr) std::abort();
 return address;
 }
-namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "69dbff30c11056838dbe8fe515e67ef7e34114492ca11b8f5d76e09af6f3fe34"; }
+namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "c97c2319b26ba6c050c64d400872c49cb5d6ef6e3328a067f429e22b0c165d60"; }
 
 // RVA 0x1D4C; ?ValidateSwapChainSource@CDXGIFactory@@QEAAJPEAUIUnknown@@PEAUSWAP_CHAIN_CREATION_SOURCE@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CDXGIFactory_ValidateSwapChainSource(void* self, void* p0, void* p1) {
@@ -302,31 +302,31 @@ inline void CDXGISwapChain_CheckFlipRedirected(void* self) {
     return target(self, p0, p1);
 }
 
-// RVA 0x5290; ?SetMatrixTransform@CDXGISwapChain@@UEAAJPEBUDXGI_MATRIX_3X2_F@@@Z; PDB internal.
-[[nodiscard]] inline std::int32_t CDXGISwapChain_SetMatrixTransform(void* self, const void* p0) {
-    using Fn = std::int32_t (*)(void*, const void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5290U)));
-    return target(self, p0);
-}
-
-// RVA 0x53C0; ?GetMaximumFrameLatency@CDXGISwapChain@@UEAAJPEAI@Z; PDB internal.
-[[nodiscard]] inline std::int32_t CDXGISwapChain_GetMaximumFrameLatency(void* self, void* p0) {
-    using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x53C0U)));
-    return target(self, p0);
-}
-
-// RVA 0x5460; ?GetFrameLatencyWaitableObject@CDXGISwapChain@@UEAAPEAXXZ; PDB internal.
+// RVA 0x5290; ?GetFrameLatencyWaitableObject@CDXGISwapChain@@UEAAPEAXXZ; PDB internal.
 [[nodiscard]] inline void* CDXGISwapChain_GetFrameLatencyWaitableObject(void* self) {
     using Fn = void* (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5460U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5290U)));
     return target(self);
 }
 
-// RVA 0x5570; ?SetMaximumFrameLatency@CDXGISwapChain@@UEAAJI@Z; PDB internal.
+// RVA 0x53A0; ?SetMatrixTransform@CDXGISwapChain@@UEAAJPEBUDXGI_MATRIX_3X2_F@@@Z; PDB internal.
+[[nodiscard]] inline std::int32_t CDXGISwapChain_SetMatrixTransform(void* self, const void* p0) {
+    using Fn = std::int32_t (*)(void*, const void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x53A0U)));
+    return target(self, p0);
+}
+
+// RVA 0x54D0; ?SetMaximumFrameLatency@CDXGISwapChain@@UEAAJI@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CDXGISwapChain_SetMaximumFrameLatency(void* self, std::uint32_t p0) {
     using Fn = std::int32_t (*)(void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5570U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x54D0U)));
+    return target(self, p0);
+}
+
+// RVA 0x55E0; ?GetMaximumFrameLatency@CDXGISwapChain@@UEAAJPEAI@Z; PDB internal.
+[[nodiscard]] inline std::int32_t CDXGISwapChain_GetMaximumFrameLatency(void* self, void* p0) {
+    using Fn = std::int32_t (*)(void*, void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x55E0U)));
     return target(self, p0);
 }
 
@@ -743,10 +743,10 @@ inline void CPrivateData_Set(void* self, const void* p0, std::uint32_t p1, std::
     target(self, p0, p1, p2);
 }
 
-// RVA 0x8F0C; ?LogResizeBuffersFullscreenProxyModeEvent@CDXGITelemetryHelper@@QEAAXPEAUDXGI_SWAP_CHAIN_DESC_INTERNAL@@PEAUIDXGIResource@@@Z; PDB internal.
+// RVA 0x90B4; ?LogResizeBuffersFullscreenProxyModeEvent@CDXGITelemetryHelper@@QEAAXPEAUDXGI_SWAP_CHAIN_DESC_INTERNAL@@PEAUIDXGIResource@@@Z; PDB internal.
 inline void CDXGITelemetryHelper_LogResizeBuffersFullscreenProxyModeEvent(void* self, void* p0, void* p1) {
     using Fn = void (*)(void*, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x8F0CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x90B4U)));
     target(self, p0, p1);
 }
 
@@ -1471,18 +1471,18 @@ inline void CDXGIFactory_InsertSwapChain(void* self, void* p0) {
     target(self, p0);
 }
 
-// RVA 0x135B0; ?UnregisterOcclusionStatus@CDXGIFactory@@UEAAXK@Z; PDB internal.
-inline void CDXGIFactory_UnregisterOcclusionStatus(void* self, std::uint32_t p0) {
-    using Fn = void (*)(void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x135B0U)));
-    target(self, p0);
-}
-
-// RVA 0x13620; ?RegisterOcclusionStatusEvent@CDXGIFactory@@UEAAJPEAXPEAK@Z; PDB internal.
+// RVA 0x135B0; ?RegisterOcclusionStatusEvent@CDXGIFactory@@UEAAJPEAXPEAK@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CDXGIFactory_RegisterOcclusionStatusEvent(void* self, void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x13620U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x135B0U)));
     return target(self, p0, p1);
+}
+
+// RVA 0x13660; ?UnregisterOcclusionStatus@CDXGIFactory@@UEAAXK@Z; PDB internal.
+inline void CDXGIFactory_UnregisterOcclusionStatus(void* self, std::uint32_t p0) {
+    using Fn = void (*)(void*, std::uint32_t);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x13660U)));
+    target(self, p0);
 }
 
 // RVA 0x136D0; ?IsStereoEnabled@CDXGIFactory@@UEAAHXZ; PDB internal.
@@ -1730,17 +1730,17 @@ inline void CDXGISwapChain_UCBreakCyclicReferences(void* self) {
     return target(self, p0, p1);
 }
 
-// RVA 0x199F0; ?GetMultiplaneOverlayCaps@CDXGISwapChain@@UEAAJPEAUDXGI_MULTIPLANE_OVERLAY_CAPS@@@Z; PDB internal.
-[[nodiscard]] inline std::int32_t CDXGISwapChain_GetMultiplaneOverlayCaps(void* self, void* p0) {
+// RVA 0x199F0; ?GetFrameStatisticsDWM@CDXGISwapChain@@UEAAJPEAUDXGI_FRAME_STATISTICS_DWM@@@Z; PDB internal.
+[[nodiscard]] inline std::int32_t CDXGISwapChain_GetFrameStatisticsDWM(void* self, void* p0) {
     using Fn = std::int32_t (*)(void*, void*);
     auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x199F0U)));
     return target(self, p0);
 }
 
-// RVA 0x19A60; ?GetFrameStatisticsDWM@CDXGISwapChain@@UEAAJPEAUDXGI_FRAME_STATISTICS_DWM@@@Z; PDB internal.
-[[nodiscard]] inline std::int32_t CDXGISwapChain_GetFrameStatisticsDWM(void* self, void* p0) {
+// RVA 0x19C20; ?GetMultiplaneOverlayCaps@CDXGISwapChain@@UEAAJPEAUDXGI_MULTIPLANE_OVERLAY_CAPS@@@Z; PDB internal.
+[[nodiscard]] inline std::int32_t CDXGISwapChain_GetMultiplaneOverlayCaps(void* self, void* p0) {
     using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x19A60U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x19C20U)));
     return target(self, p0);
 }
 
@@ -1772,24 +1772,24 @@ inline void CDXGISwapChain_FinalRelease(void* self) {
     target(self);
 }
 
-// RVA 0x1AC8C; ?DestroyFocusProxyWindow@CDXGISwapChain@@QEAAXXZ; PDB internal.
-inline void CDXGISwapChain_DestroyFocusProxyWindow(void* self) {
+// RVA 0x1AC8C; ?DestroyPrimarySurface@CDXGISwapChain@@IEAAXXZ; PDB internal.
+inline void CDXGISwapChain_DestroyPrimarySurface(void* self) {
     using Fn = void (*)(void*);
     auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1AC8CU)));
     target(self);
 }
 
-// RVA 0x1AD00; ?DestroyPrimarySurface@CDXGISwapChain@@IEAAXXZ; PDB internal.
-inline void CDXGISwapChain_DestroyPrimarySurface(void* self) {
+// RVA 0x1ACD4; ?DestroyBackBuffers@CDXGISwapChain@@IEAAXXZ; PDB internal.
+inline void CDXGISwapChain_DestroyBackBuffers(void* self) {
     using Fn = void (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1AD00U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1ACD4U)));
     target(self);
 }
 
-// RVA 0x1AD48; ?DestroyBackBuffers@CDXGISwapChain@@IEAAXXZ; PDB internal.
-inline void CDXGISwapChain_DestroyBackBuffers(void* self) {
+// RVA 0x1ADA8; ?DestroyFocusProxyWindow@CDXGISwapChain@@QEAAXXZ; PDB internal.
+inline void CDXGISwapChain_DestroyFocusProxyWindow(void* self) {
     using Fn = void (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1AD48U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1ADA8U)));
     target(self);
 }
 
@@ -1828,17 +1828,17 @@ inline void CDXGISwapChain_SendStatusTelemetry(const void* self, bool p0) {
     return target(self, p0, p1, p2, p3, p4, p5, p6, p7);
 }
 
-// RVA 0x1B2E0; ?GetFrameStatisticsDWM@CDXGISwapChainDWMLegacy@@UEAAJPEAUDXGI_FRAME_STATISTICS_DWM@@@Z; PDB internal.
-[[nodiscard]] inline std::int32_t CDXGISwapChainDWMLegacy_GetFrameStatisticsDWM(void* self, void* p0) {
+// RVA 0x1B2E0; ?GetMultiplaneOverlayCaps@CDXGISwapChainDWMLegacy@@UEAAJPEAUDXGI_MULTIPLANE_OVERLAY_CAPS@@@Z; PDB internal.
+[[nodiscard]] inline std::int32_t CDXGISwapChainDWMLegacy_GetMultiplaneOverlayCaps(void* self, void* p0) {
     using Fn = std::int32_t (*)(void*, void*);
     auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1B2E0U)));
     return target(self, p0);
 }
 
-// RVA 0x1B320; ?GetMultiplaneOverlayCaps@CDXGISwapChainDWMLegacy@@UEAAJPEAUDXGI_MULTIPLANE_OVERLAY_CAPS@@@Z; PDB internal.
-[[nodiscard]] inline std::int32_t CDXGISwapChainDWMLegacy_GetMultiplaneOverlayCaps(void* self, void* p0) {
+// RVA 0x1B2F0; ?GetFrameStatisticsDWM@CDXGISwapChainDWMLegacy@@UEAAJPEAUDXGI_FRAME_STATISTICS_DWM@@@Z; PDB internal.
+[[nodiscard]] inline std::int32_t CDXGISwapChainDWMLegacy_GetFrameStatisticsDWM(void* self, void* p0) {
     using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1B320U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1B2F0U)));
     return target(self, p0);
 }
 
@@ -2745,18 +2745,18 @@ inline void CDXGIOutput_ForgetThisPrimary(void* p0, void* p1) {
     return target(self, p0);
 }
 
-// RVA 0x21540; ?GetDesc@CDXGISwapChainDWMLegacy@@UEAAJPEAUDXGI_SWAP_CHAIN_DESC@@@Z; PDB internal.
-[[nodiscard]] inline std::int32_t CDXGISwapChainDWMLegacy_GetDesc(void* self, void* p0) {
-    using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x21540U)));
-    return target(self, p0);
-}
-
-// RVA 0x21570; ?GetBuffer@CDXGISwapChainDWMLegacy@@UEAAJIAEBU_GUID@@PEAPEAX@Z; PDB internal.
+// RVA 0x21540; ?GetBuffer@CDXGISwapChainDWMLegacy@@UEAAJIAEBU_GUID@@PEAPEAX@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CDXGISwapChainDWMLegacy_GetBuffer(void* self, std::uint32_t p0, const void* p1, void* p2) {
     using Fn = std::int32_t (*)(void*, std::uint32_t, const void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x21570U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x21540U)));
     return target(self, p0, p1, p2);
+}
+
+// RVA 0x21570; ?GetDesc@CDXGISwapChainDWMLegacy@@UEAAJPEAUDXGI_SWAP_CHAIN_DESC@@@Z; PDB internal.
+[[nodiscard]] inline std::int32_t CDXGISwapChainDWMLegacy_GetDesc(void* self, void* p0) {
+    using Fn = std::int32_t (*)(void*, void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x21570U)));
+    return target(self, p0);
 }
 
 // RVA 0x215A0; ?GetHardwareProtection@CDXGISwapChainDWMLegacy@@UEAAJPEAH@Z; PDB internal.
@@ -2843,18 +2843,18 @@ inline void CDXGISwapChain_ResizeWindow(void* self, void* p0, std::int32_t p1) {
     return target(self, p0, p1);
 }
 
-// RVA 0x22440; ?SetFullscreenState@CDXGISwapChain@@UEAAJHPEAUIDXGIOutput@@@Z; PDB internal.
-[[nodiscard]] inline std::int32_t CDXGISwapChain_SetFullscreenState(void* self, std::int32_t p0, void* p1) {
-    using Fn = std::int32_t (*)(void*, std::int32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x22440U)));
-    return target(self, p0, p1);
-}
-
-// RVA 0x226BC; ?GetFullscreenStateNonInvasive@CDXGISwapChain@@QEAAXPEAH@Z; PDB internal.
+// RVA 0x2243C; ?GetFullscreenStateNonInvasive@CDXGISwapChain@@QEAAXPEAH@Z; PDB internal.
 inline void CDXGISwapChain_GetFullscreenStateNonInvasive(void* self, void* p0) {
     using Fn = void (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x226BCU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2243CU)));
     target(self, p0);
+}
+
+// RVA 0x22460; ?SetFullscreenState@CDXGISwapChain@@UEAAJHPEAUIDXGIOutput@@@Z; PDB internal.
+[[nodiscard]] inline std::int32_t CDXGISwapChain_SetFullscreenState(void* self, std::int32_t p0, void* p1) {
+    using Fn = std::int32_t (*)(void*, std::int32_t, void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x22460U)));
+    return target(self, p0, p1);
 }
 
 // RVA 0x226E0; ?GetHardwareProtection@CDXGISwapChain@@UEAAJPEAH@Z; PDB internal.
