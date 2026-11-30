@@ -6,7 +6,6 @@
 {"@id":"?QueryInterface@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z","?QueryInterface@?$CUseCountedObject@VCD3D12Resource@@@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?Release@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@WII@EAAKXZ","symbol_ids":["?Release@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@WII@EAAKXZ"]}
 {"@id":"?Render@CRenderPassQuad@RenderPassDx12@@QEAAJPEAUID3D12CommandQueue@@PEAUID3D12Resource@@II1@Z","symbol_ids":["?Render@CRenderPassQuad@RenderPassDx12@@QEAAJPEAUID3D12CommandQueue@@PEAUID3D12Resource@@II1@Z"]}
-{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_WOSFixes@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_WOSFixes@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"?SetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter4@@@@UEAAJAEBU_GUID@@IPEBX@Z","symbol_ids":["?SetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter4@@@@UEAAJAEBU_GUID@@IPEBX@Z"]}
 {"@id":"AslpMemorySpanCheckBounds","symbol_ids":["AslpMemorySpanCheckBounds"]}
 {"@id":"SdbpGetVelocityState","symbol_ids":["SdbpGetVelocityState"]}

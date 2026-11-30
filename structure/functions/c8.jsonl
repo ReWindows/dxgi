@@ -1,4 +1,3 @@
-{"@id":"<lambda_04ffceb48afff20fb6de0db9dedf9f80>::<lambda_invoker_cdecl><void *>","symbol_ids":["<lambda_04ffceb48afff20fb6de0db9dedf9f80>::<lambda_invoker_cdecl><void *>"]}
 {"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_QUERYADAPTERINFO const *)>","symbol_ids":["<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_QUERYADAPTERINFO const *)>"]}
 {"@id":"??$ReportFailure_Hr@$02@details@wil@@YAXPEAXIPEBD110J@Z","symbol_ids":["??$ReportFailure_Hr@$02@details@wil@@YAXPEAXIPEBD110J@Z"]}
 {"@id":"??$_Emplace_reallocate@AEBUSOutputDesc@@@?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@AEAAPEAUSOutputDesc@@QEAU2@AEBU2@@Z","symbol_ids":["??$_Emplace_reallocate@AEBUSOutputDesc@@@?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@AEAAPEAUSOutputDesc@@QEAU2@AEBU2@@Z"]}

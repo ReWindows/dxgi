@@ -6,7 +6,6 @@
 {"@id":"?GetFrameStatistics@CDXGISwapChain@@WHI@EAAJPEAUDXGI_FRAME_STATISTICS@@@Z","symbol_ids":["?GetFrameStatistics@CDXGISwapChain@@WHI@EAAJPEAUDXGI_FRAME_STATISTICS@@@Z"]}
 {"@id":"?GetPathId@CDXGIOutput@@QEAAIXZ","symbol_ids":["?GetPathId@CDXGIOutput@@QEAAIXZ"]}
 {"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@WMI@EAAKXZ","symbol_ids":["?Release@?$CComObject@VCDXGIFactory@@@ATL@@WMI@EAAKXZ"]}
-{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_12_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_12_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"?WaitForVBlank@CDXGIOutput@@UEAAJXZ","symbol_ids":["?WaitForVBlank@CDXGIOutput@@UEAAJXZ"]}
 {"@id":"?WorkerThread@?$ThreadAffinitizedWorkerThread@W4MUTEX_COMMANDS@@@@KAKPEAX@Z","symbol_ids":["?WorkerThread@?$ThreadAffinitizedWorkerThread@W4MUTEX_COMMANDS@@@@KAKPEAX@Z","?WorkerThread@?$ThreadAffinitizedWorkerThread@W4ProxyWindowCommands@@@@KAKPEAX@Z"]}
 {"@id":"?what@bad_any_cast@std@@UEBAPEBDXZ","symbol_ids":["?what@bad_any_cast@std@@UEBAPEBDXZ"]}

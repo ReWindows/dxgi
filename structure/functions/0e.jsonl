@@ -7,7 +7,6 @@
 {"@id":"?NonDelegatingGetRuntimeClassName@?$root_implements@Upromise_type@?$coroutine_traits@UIAsyncAction@Foundation@Windows@winrt@@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@experimental@std@@UIAsyncAction@Foundation@Windows@winrt@@UIAsyncInfo@678@@impl@winrt@@IEAAHPEAPEAX@Z","symbol_ids":["?NonDelegatingGetRuntimeClassName@?$root_implements@Upromise_type@?$coroutine_traits@UIAsyncAction@Foundation@Windows@winrt@@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@experimental@std@@UIAsyncAction@Foundation@Windows@winrt@@UIAsyncInfo@678@@impl@winrt@@IEAAHPEAPEAX@Z"]}
 {"@id":"?OpenKernelHandle@CDXGIAdapter@@UEAAJPEAPEAX@Z","symbol_ids":["?OpenKernelHandle@CDXGIAdapter@@UEAAJPEAPEAX@Z"]}
 {"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WKI@EAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WKI@EAAJAEBU_GUID@@PEAPEAX@Z"]}
-{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_24_01_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_24_01_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"AslpFileGetNtHeaderAttributes","symbol_ids":["AslpFileGetNtHeaderAttributes"]}
 {"@id":"GetLastError","symbol_ids":["GetLastError","WINRT_IMPL_GetLastError"]}
 {"@id":"SdbpCheckMatchingRegistryEntry","symbol_ids":["SdbpCheckMatchingRegistryEntry"]}

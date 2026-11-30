@@ -8,7 +8,6 @@
 {"@id":"??1apartment_variable_storage@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@QEAA@XZ","symbol_ids":["??1apartment_variable_storage@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@QEAA@XZ"]}
 {"@id":"?CheckDirectFlipSupport@CD3D12Device@@UEAAJIPEAUIDXGIResource@@0PEAH@Z","symbol_ids":["?CheckDirectFlipSupport@CD3D12Device@@UEAAJIPEAUIDXGIResource@@0PEAH@Z"]}
 {"@id":"?DriverSupportsKernelOverlayCaps@CDXGIOutput@@QEAA_NXZ","symbol_ids":["?DriverSupportsKernelOverlayCaps@CDXGIOutput@@QEAA_NXZ"]}
-{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_10_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_10_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
 {"@id":"?GetDSRDeviceFactory@@YAJPEAPEAUID3D12DSRDeviceFactory@@@Z","symbol_ids":["?GetDSRDeviceFactory@@YAJPEAPEAUID3D12DSRDeviceFactory@@@Z"]}
 {"@id":"?GetParent@CDXGIOutput@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?GetParent@CDXGIOutput@@UEAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?IsMPOAllowed@CDXGIOutput@@QEAA_NXZ","symbol_ids":["?IsMPOAllowed@CDXGIOutput@@QEAA_NXZ"]}

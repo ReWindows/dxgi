@@ -4,16 +4,15 @@
 {"@id":"??$_Freenode@V?$allocator@U?$_List_node@UNotificationRecord@NotificationRegistry@@PEAX@std@@@std@@@?$_List_node@UNotificationRecord@NotificationRegistry@@PEAX@std@@SAXAEAV?$allocator@U?$_List_node@UNotificationRecord@NotificationRegistry@@PEAX@std@@@1@PEAU01@@Z","symbol_ids":["??$_Freenode@V?$allocator@U?$_List_node@UNotificationRecord@NotificationRegistry@@PEAX@std@@@std@@@?$_List_node@UNotificationRecord@NotificationRegistry@@PEAX@std@@SAXAEAV?$allocator@U?$_List_node@UNotificationRecord@NotificationRegistry@@PEAX@std@@@1@PEAU01@@Z"]}
 {"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAF@@@VNoOp@@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@@@@@YAII@Z","symbol_ids":["??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAF@@@VNoOp@@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@@@@@YAII@Z"]}
 {"@id":"??1CETWEvent_IDXGISwapChain_SetFullscreenState@@QEAA@XZ","symbol_ids":["??1CETWEvent_IDXGISwapChain_SetFullscreenState@@QEAA@XZ"]}
-{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_04_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_04_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
 {"@id":"?LogCreateSwapChainDWMEvent@CDXGITelemetryHelper@@QEAAXPEAVCDXGIAdapter@@PEAUIUnknown@@PEBUDXGI_SWAP_CHAIN_DESC_INTERNAL@@PEAPEAUIDXGISwapChainDWM@@J@Z","symbol_ids":["?LogCreateSwapChainDWMEvent@CDXGITelemetryHelper@@QEAAXPEAVCDXGIAdapter@@PEAUIUnknown@@PEBUDXGI_SWAP_CHAIN_DESC_INTERNAL@@PEAPEAUIDXGISwapChainDWM@@J@Z"]}
 {"@id":"?QueryDxgGameConfigStore@@YA?AUDxgGameConfig@@PEAUIGameConfigStore@ExecutionModel@@@Z","symbol_ids":["?QueryDxgGameConfigStore@@YA?AUDxgGameConfig@@PEAUIGameConfigStore@ExecutionModel@@@Z"]}
 {"@id":"?SetRotation@CDXGISwapChain@@UEAAJW4DXGI_MODE_ROTATION@@@Z","symbol_ids":["?SetRotation@CDXGISwapChain@@UEAAJW4DXGI_MODE_ROTATION@@@Z"]}
 {"@id":"?WaitCallback@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_WAIT@@K@Z","symbol_ids":["?WaitCallback@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_WAIT@@K@Z"]}
-{"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_DisplayMux_PostGeRtmFixes@@@details@wil@@QEAA_NXZ","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_DisplayMux_PostGeRtmFixes@@@details@wil@@QEAA_NXZ"]}
 {"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_UxPerfImp@@@details@wil@@QEAA_NW4ReportingKind@3@@Z","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_UxPerfImp@@@details@wil@@QEAA_NW4ReportingKind@3@@Z"]}
 {"@id":"?clear@?$vector_nothrow@VStoredFailureInfo@wil@@@tip2@@QEAAXXZ","symbol_ids":["?clear@?$vector_nothrow@VStoredFailureInfo@wil@@@tip2@@QEAAXXZ"]}
 {"@id":"?push_node@input_archive@tson@@AEAAXXZ","symbol_ids":["?push_node@input_archive@tson@@AEAAXXZ"]}
 {"@id":"DetourCodeFromPointer","symbol_ids":["DetourCodeFromPointer"]}
+{"@id":"Feature_EnsureVerBlockCanHoldFixedInfo__private_IsEnabledDeviceUsageNoInline","symbol_ids":["Feature_EnsureVerBlockCanHoldFixedInfo__private_IsEnabledDeviceUsageNoInline"]}
 {"@id":"SdbpCheckContainment","symbol_ids":["SdbpCheckContainment"]}
 {"@id":"__imp_load_EnumDisplayMonitors","symbol_ids":["__imp_load_EnumDisplayMonitors"]}
 {"@id":"`CDXGIFactory::ApplyDynamicSwitchPreference'::`1'::dtor$0","symbol_ids":["`CDXGIFactory::ApplyDynamicSwitchPreference'::`1'::dtor$0"]}

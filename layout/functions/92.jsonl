@@ -1,27 +1,26 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":528580,"/size":180,"@id":"??$StretchScanline@$0BI@$0FG@@@YAXPEAEII0II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504564,"/size":180,"@id":"??$StretchScanline@$0BI@$0FG@@@YAXPEAEII0II@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4592,"/size":128,"@id":"??$Write@U?$_tlgWrapperByVal@$03@@U?$_tlgWrapperByVal@$00@@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EtwEventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$03@@AEBU?$_tlgWrapperByVal@$00@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":318152,"/size":40,"@id":"??1?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":462208,"/size":112,"@id":"?CopyBytesJump@CDetourDis@@IEAAPEAEPEBUCOPYENTRY@1@PEAE1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":682084,"/size":200,"@id":"?DXGICreateLightweightDeviceForAdapter@@YAJPEAUIDXGIAdapter@@_KPEAPEAUIDXGILightweightDevice@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":267852,"/size":100,"@id":"?DestroyOwnedBuffer@CDXGISwapChain@@KAXPEAUIUnknown@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":392168,"/size":440,"@id":"?EvaluateDynamicSwitch@CDXGIFactory@@AEAA?AU_DYNAMIC_SWITCH_DECISION@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":572848,"/size":240,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_DllInitFilter@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":575712,"/size":176,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_Future@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":351024,"/size":112,"@id":"?GetHMonitor@CDXGIOutput@@UEAAPEAUHMONITOR__@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":671488,"/size":32,"@id":"?GetLogicalSurfaceHandle@CDXGISwapChainDWMLegacy@@UEAAJPEA_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":339504,"/size":64,"@id":"?GetResourceParent@CDXGISwapChain@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":384276,"/size":44,"@id":"?IsRedirected@CDXGISwapChain@@IEBA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":392608,"/size":60,"@id":"?ProcessCommand@ProxyWindow@@UEAAJW4ProxyWindowCommands@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":518684,"/size":124,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_03_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":389668,"/size":304,"@id":"?WaitForFenceOnCPU@CDXGISwapChain@@QEBAJPEAUIDXGIFenceInternal@@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":598228,"/size":104,"@id":"?clear_all_apartments_async@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@QEAA?AUIAsyncAction@Foundation@Windows@winrt@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":709964,"/size":20,"@id":"Feature_WordStormingArm64Fix__private_IsEnabledFallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":473036,"/size":133,"@id":"_CxxThrowException"}
-{"/cfg_edges":[],"/instructions":[],"/rva":452024,"/size":80,"@id":"_RTC_Terminate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":467034,"/size":18,"@id":"__imp_load_GetLayeredWindowAttributes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":467955,"/size":139,"@id":"__imp_load_UnregisterHotKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":859710,"/size":12,"@id":"`My_EnumDisplaySettingsExA'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":857583,"/size":12,"@id":"`std::_Tree_temp_node<std::allocator<std::_Tree_node<std::pair<enum DX_DATABASE_QUERY_TYPE const ,DX_DATABASE_SETTING_CHANGE_CALLBACK>,void *> > >::_Tree_temp_node<std::allocator<std::_Tree_node<std::pair<enum DX_DATABASE_QUERY_TYPE const ,DX_DATABASE_SETTING_CHANGE_CALLBACK>,void *> > ><std::piecewise_construct_t const &,std::tuple<enum DX_DATABASE_QUERY_TYPE const &>,std::tuple<> >'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":846641,"/size":12,"@id":"`wil::details_abi::FeatureStateData::ProcessShutdown'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":854451,"/size":12,"@id":"`winrt::impl::promise_base<std::experimental::coroutine_traits<winrt::Windows::Foundation::IAsyncAction,wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *>::promise_type,winrt::Windows::Foundation::IAsyncAction,void>::ErrorCode'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":384336,"/size":12,"@id":"wil::details::`dynamic initializer for 'g_processLocalData''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":318664,"/size":40,"@id":"??1?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":462400,"/size":112,"@id":"?CopyBytesJump@CDetourDis@@IEAAPEAEPEBUCOPYENTRY@1@PEAE1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":659108,"/size":200,"@id":"?DXGICreateLightweightDeviceForAdapter@@YAJPEAUIDXGIAdapter@@_KPEAPEAUIDXGILightweightDevice@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":268364,"/size":100,"@id":"?DestroyOwnedBuffer@CDXGISwapChain@@KAXPEAUIUnknown@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":392632,"/size":440,"@id":"?EvaluateDynamicSwitch@CDXGIFactory@@AEAA?AU_DYNAMIC_SWITCH_DECISION@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":549344,"/size":240,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_DllInitFilter@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":552476,"/size":176,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_Future@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":351584,"/size":112,"@id":"?GetHMonitor@CDXGIOutput@@UEAAPEAUHMONITOR__@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":648512,"/size":32,"@id":"?GetLogicalSurfaceHandle@CDXGISwapChainDWMLegacy@@UEAAJPEA_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":340016,"/size":64,"@id":"?GetResourceParent@CDXGISwapChain@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":384740,"/size":44,"@id":"?IsRedirected@CDXGISwapChain@@IEBA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":393072,"/size":60,"@id":"?ProcessCommand@ProxyWindow@@UEAAJW4ProxyWindowCommands@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":390132,"/size":304,"@id":"?WaitForFenceOnCPU@CDXGISwapChain@@QEBAJPEAUIDXGIFenceInternal@@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":576180,"/size":104,"@id":"?clear_all_apartments_async@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@QEAA?AUIAsyncAction@Foundation@Windows@winrt@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":687596,"/size":20,"@id":"Feature_WordStormingArm64Fix__private_IsEnabledFallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":473391,"/size":133,"@id":"_CxxThrowException"}
+{"/cfg_edges":[],"/instructions":[],"/rva":452120,"/size":68,"@id":"_RTC_Terminate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":467346,"/size":18,"@id":"__imp_load_GetLayeredWindowAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":468267,"/size":139,"@id":"__imp_load_UnregisterHotKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":838876,"/size":12,"@id":"`My_EnumDisplaySettingsExA'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":836767,"/size":12,"@id":"`std::_Tree_temp_node<std::allocator<std::_Tree_node<std::pair<enum DX_DATABASE_QUERY_TYPE const ,DX_DATABASE_SETTING_CHANGE_CALLBACK>,void *> > >::_Tree_temp_node<std::allocator<std::_Tree_node<std::pair<enum DX_DATABASE_QUERY_TYPE const ,DX_DATABASE_SETTING_CHANGE_CALLBACK>,void *> > ><std::piecewise_construct_t const &,std::tuple<enum DX_DATABASE_QUERY_TYPE const &>,std::tuple<> >'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":825825,"/size":12,"@id":"`wil::details_abi::FeatureStateData::ProcessShutdown'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":833683,"/size":12,"@id":"`winrt::impl::promise_base<std::experimental::coroutine_traits<winrt::Windows::Foundation::IAsyncAction,wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *>::promise_type,winrt::Windows::Foundation::IAsyncAction,void>::ErrorCode'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":384800,"/size":12,"@id":"wil::details::`dynamic initializer for 'g_processLocalData''"}

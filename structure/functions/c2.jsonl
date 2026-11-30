@@ -4,12 +4,10 @@
 {"@id":"?CreateInstance@?$CComObject@VCDXGIAdapter@@@ATL@@SAJPEAPEAV12@@Z","symbol_ids":["?CreateInstance@?$CComObject@VCDXGIAdapter@@@ATL@@SAJPEAPEAV12@@Z"]}
 {"@id":"?FinalRelease@CDXGIAdapter@@QEAAXXZ","symbol_ids":["?FinalRelease@CDXGIAdapter@@QEAAXXZ"]}
 {"@id":"?FindOutputCounts@@YAJAEAV?$vector@UDISPLAYCONFIG_PATH_INFO@@V?$allocator@UDISPLAYCONFIG_PATH_INFO@@@std@@@std@@AEAV?$map@U_LUID@@HU?$less@U_LUID@@@std@@V?$allocator@U?$pair@$$CBU_LUID@@H@std@@@3@@2@AEAU_LUID@@@Z","symbol_ids":["?FindOutputCounts@@YAJAEAV?$vector@UDISPLAYCONFIG_PATH_INFO@@V?$allocator@UDISPLAYCONFIG_PATH_INFO@@@std@@@std@@AEAV?$map@U_LUID@@HU?$less@U_LUID@@@std@@V?$allocator@U?$pair@$$CBU_LUID@@H@std@@@3@@2@AEAU_LUID@@@Z"]}
-{"@id":"?GetPresentEffectsPackageVersion@CModule@@QEAA?AUPACKAGE_VERSION@@XZ","symbol_ids":["?GetPresentEffectsPackageVersion@CModule@@QEAA?AUPACKAGE_VERSION@@XZ"]}
 {"@id":"?LoadThunks@CDXGIBaseAdapter@@IEAA_NXZ","symbol_ids":["?LoadThunks@CDXGIBaseAdapter@@IEAA_NXZ"]}
 {"@id":"?LogCompatShimModeChangeInfo@CDXGITelemetryHelper@@QEAAXAEBUCompatShimModeChangeInfo@@@Z","symbol_ids":["?LogCompatShimModeChangeInfo@CDXGITelemetryHelper@@QEAAXAEBUCompatShimModeChangeInfo@@@Z"]}
 {"@id":"?Present@CDXGISwapChainDWMLegacy@@UEAAJII@Z","symbol_ids":["?Present@CDXGISwapChainDWMLegacy@@UEAAJII@Z"]}
 {"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_WindowedSwapEffectUpgrade@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_WindowedSwapEffectUpgrade@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
-{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_UxSettingTest@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_UxSettingTest@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"AslRegistryOpenSubKey","symbol_ids":["AslRegistryOpenSubKey"]}
 {"@id":"__imp_load_RoRegisterForApartmentShutdown","symbol_ids":["__imp_load_RoRegisterForApartmentShutdown"]}
 {"@id":"__raise_securityfailure","symbol_ids":["__raise_securityfailure"]}

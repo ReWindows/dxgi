@@ -11,7 +11,6 @@
 {"@id":"?LogGpuPreferenceInfo@CDXGITelemetryHelper@@QEAAXAEBUEnumAdapterByGpuPreferenceInfo@@W4ADAPTER_ENUM_ORDER@@W4GPU_PREFERENCE_DECIDING_FACTOR@@@Z","symbol_ids":["?LogGpuPreferenceInfo@CDXGITelemetryHelper@@QEAAXAEBUEnumAdapterByGpuPreferenceInfo@@W4ADAPTER_ENUM_ORDER@@W4GPU_PREFERENCE_DECIDING_FACTOR@@@Z"]}
 {"@id":"?QueryVideoMemoryInfo@CDXGIAdapter@@UEAAJIW4DXGI_MEMORY_SEGMENT_GROUP@@PEAUDXGI_QUERY_VIDEO_MEMORY_INFO@@@Z","symbol_ids":["?QueryVideoMemoryInfo@CDXGIAdapter@@UEAAJIW4DXGI_MEMORY_SEGMENT_GROUP@@PEAUDXGI_QUERY_VIDEO_MEMORY_INFO@@@Z"]}
 {"@id":"?Release@CLockOwner@@UEAAKXZ","symbol_ids":["?Release@CLockOwner@@UEAAKXZ"]}
-{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_DisplayBugBundle_2507@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_DisplayBugBundle_2507@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"?SetPrivateData@CD3D12Resource@@UEAAJAEBU_GUID@@IPEBX@Z","symbol_ids":["?SetPrivateData@CD3D12Resource@@UEAAJAEBU_GUID@@IPEBX@Z"]}
 {"@id":"?SwapChainWindowEventHook@@YA_JH_K_J@Z","symbol_ids":["?SwapChainWindowEventHook@@YA_JH_K_J@Z"]}
 {"@id":"__imp_load_CoTaskMemAlloc","symbol_ids":["__imp_load_CoTaskMemAlloc"]}

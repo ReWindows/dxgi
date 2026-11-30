@@ -18,5 +18,5 @@
 {"@id":"MicrosoftTelemetryAssertTriggeredNoArgs","symbol_ids":["MicrosoftTelemetryAssertTriggeredNoArgs"]}
 {"@id":"`CDXGISwapChain::CreateEffectsD3D12DeviceAndQueue'::`1'::dtor$10","symbol_ids":["`CDXGISwapChain::CreateEffectsD3D12DeviceAndQueue'::`1'::dtor$10"]}
 {"@id":"`CompatString'::`1'::dtor$0","symbol_ids":["`CompatString'::`1'::dtor$0"]}
-{"@id":"`EffectVersionToString'::`1'::dtor$0","symbol_ids":["`EffectVersionToString'::`1'::dtor$0"]}
+{"@id":"`EffectVersionToString'::`1'::dtor$0","symbol_ids":["`EffectVersionToString'::`1'::dtor$0","`PackageVersionToString'::`1'::dtor$0"]}
 {"@id":"std::_Func_impl_no_alloc<<lambda_118ec12306b1fd365d32913d80dcee15>,void>::_Get","symbol_ids":["std::_Func_impl_no_alloc<<lambda_118ec12306b1fd365d32913d80dcee15>,void>::_Get"]}

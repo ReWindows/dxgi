@@ -1,22 +1,22 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":50840,"/size":44,"@id":"??0?$unordered_map@USGuid@@VCPrivateData@@V?$hash@USGuid@@@std@@U?$equal_to@USGuid@@@4@V?$allocator@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@4@@std@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":381448,"/size":40,"@id":"??1?$_Alloc_construct_ptr@V?$allocator@U?$_List_node@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@PEAX@std@@@std@@@std@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":476924,"/size":40,"@id":"??1?$object_without_destructor_on_shutdown@V?$unordered_map@_KUapartment_variable_storage@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@U?$hash@_K@std@@U?$equal_to@_K@6@V?$allocator@U?$pair@$$CB_KUapartment_variable_storage@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@std@@@6@@std@@@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":559040,"/size":20,"@id":"??1exception_ptr@std@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":614992,"/size":16,"@id":"?AddRef@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WBA@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":188588,"/size":456,"@id":"?CloseAndSubmitCommandList@CD3D12Device@@AEAAXIW4QueueType@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":57364,"/size":208,"@id":"?ConvertNTStatusToHResult@CDXGIOutputDuplication@@AEAAJJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":624608,"/size":16,"@id":"?GetContainingOutput@CDXGISwapChain@@WHI@EAAJPEAPEAUIDXGIOutput@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":324112,"/size":144,"@id":"?GetParent@CDXGIBaseAdapter@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":656972,"/size":340,"@id":"?RegisterSettingsChangedCallback@CDXGISwapChain@@AEAAXW4DX_DATABASE_QUERY_TYPE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":800736,"/size":72,"@id":"?ResourceBarrier@@YAXPEAUID3D12GraphicsCommandList@@PEAUID3D12Resource@@W4D3D12_RESOURCE_STATES@@2@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":482352,"/size":256,"@id":"?ResultFromCaughtExceptionInternal@details@wil@@YA?AUResultStatus@12@PEAG_KPEA_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":635876,"/size":76,"@id":"?TryApplyPreference@?$consume_Windows_Devices_Display_Internal_IDisplayMuxAppPreference@UIDisplayMuxAppPreference@Internal@Display@Devices@Windows@winrt@@@impl@winrt@@QEBA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":333516,"/size":84,"@id":"?_Lrotate@?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBU_LUID@@_N@std@@@std@@@std@@QEAAXPEAU?$_Tree_node@U?$pair@$$CBU_LUID@@_N@std@@PEAX@2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":755064,"/size":216,"@id":"?resize@?$vector@_NV?$allocator@_N@std@@@std@@QEAAX_K_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":818304,"/size":220,"@id":"AslGuidToString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":463200,"/size":196,"@id":"DetourCopyInstruction"}
-{"/cfg_edges":[],"/instructions":[],"/rva":315960,"/size":104,"@id":"McTemplateU0p_EtwEventWriteTransfer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":849839,"/size":19,"@id":"`CD3D12Device::SPerQueueTypeData::SPerQueueTypeData'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":850934,"/size":44,"@id":"``eh vector destructor iterator''::`1'::fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":856326,"/size":12,"@id":"`wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::get_or_create<winrt::Windows::Devices::Display::Internal::DisplayMuxAppPreference>'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":856088,"/size":12,"@id":"`winrt::impl::promise_base<std::experimental::coroutine_traits<winrt::Windows::Foundation::IAsyncAction,wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *>::promise_type,winrt::Windows::Foundation::IAsyncAction,void>::unhandled_exception'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51464,"/size":44,"@id":"??0?$unordered_map@USGuid@@VCPrivateData@@V?$hash@USGuid@@@std@@U?$equal_to@USGuid@@@4@V?$allocator@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@4@@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":381912,"/size":40,"@id":"??1?$_Alloc_construct_ptr@V?$allocator@U?$_List_node@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@PEAX@std@@@std@@@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477276,"/size":40,"@id":"??1?$object_without_destructor_on_shutdown@V?$unordered_map@_KUapartment_variable_storage@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@U?$hash@_K@std@@U?$equal_to@_K@6@V?$allocator@U?$pair@$$CB_KUapartment_variable_storage@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@std@@@6@@std@@@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":534992,"/size":20,"@id":"??1exception_ptr@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":592544,"/size":16,"@id":"?AddRef@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WBA@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":189452,"/size":456,"@id":"?CloseAndSubmitCommandList@CD3D12Device@@AEAAXIW4QueueType@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57988,"/size":208,"@id":"?ConvertNTStatusToHResult@CDXGIOutputDuplication@@AEAAJJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":601200,"/size":16,"@id":"?GetContainingOutput@CDXGISwapChain@@WHI@EAAJPEAPEAUIDXGIOutput@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":324624,"/size":144,"@id":"?GetParent@CDXGIBaseAdapter@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":633420,"/size":340,"@id":"?RegisterSettingsChangedCallback@CDXGISwapChain@@AEAAXW4DX_DATABASE_QUERY_TYPE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":779824,"/size":72,"@id":"?ResourceBarrier@@YAXPEAUID3D12GraphicsCommandList@@PEAUID3D12Resource@@W4D3D12_RESOURCE_STATES@@2@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":482704,"/size":256,"@id":"?ResultFromCaughtExceptionInternal@details@wil@@YA?AUResultStatus@12@PEAG_KPEA_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":610948,"/size":76,"@id":"?TryApplyPreference@?$consume_Windows_Devices_Display_Internal_IDisplayMuxAppPreference@UIDisplayMuxAppPreference@Internal@Display@Devices@Windows@winrt@@@impl@winrt@@QEBA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":334028,"/size":84,"@id":"?_Lrotate@?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBU_LUID@@_N@std@@@std@@@std@@QEAAXPEAU?$_Tree_node@U?$pair@$$CBU_LUID@@_N@std@@PEAX@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":732632,"/size":216,"@id":"?resize@?$vector@_NV?$allocator@_N@std@@@std@@QEAAX_K_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":797408,"/size":220,"@id":"AslGuidToString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":463504,"/size":204,"@id":"DetourCopyInstruction"}
+{"/cfg_edges":[],"/instructions":[],"/rva":316472,"/size":104,"@id":"McTemplateU0p_EtwEventWriteTransfer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":829083,"/size":19,"@id":"`CD3D12Device::SPerQueueTypeData::SPerQueueTypeData'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":830178,"/size":44,"@id":"``eh vector destructor iterator''::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":835576,"/size":12,"@id":"`wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::get_or_create<winrt::Windows::Devices::Display::Internal::DisplayMuxAppPreference>'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":835338,"/size":12,"@id":"`winrt::impl::promise_base<std::experimental::coroutine_traits<winrt::Windows::Foundation::IAsyncAction,wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *>::promise_type,winrt::Windows::Foundation::IAsyncAction,void>::unhandled_exception'::`1'::dtor$0"}

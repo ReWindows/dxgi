@@ -1,16 +1,15 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":291596,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_SIGNALSYNCHRONIZATIONOBJECTFROMGPU const *)>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":378800,"/size":96,"@id":"??$_Erase_tree@V?$allocator@U?$_Tree_node@U?$pair@QEAUHWND__@@_N@std@@PEAX@std@@@std@@@?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAUHWND__@@_N@std@@@std@@@std@@QEAAXAEAV?$allocator@U?$_Tree_node@U?$pair@QEAUHWND__@@_N@std@@PEAX@std@@@1@PEAU?$_Tree_node@U?$pair@QEAUHWND__@@_N@std@@PEAX@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":340372,"/size":492,"@id":"??0HybridInfo@CDXGISwapChain@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":679152,"/size":400,"@id":"?AddBuffer12@CDXGIIndirectSwapChain@@UEAAJPEAUID3D12Resource@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":644896,"/size":28,"@id":"?CheckMultiplaneOverlaySupport@CD3D12Device@@UEAAJPEAUIDXGIResource@@IPEBUDXGI_CHECK_MULTIPLANEOVERLAYSUPPORT_PLANE_INFO@@PEAH2PEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":387384,"/size":56,"@id":"?Delete@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@SAXPEAV1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37940,"/size":432,"@id":"?GetAdapterIndexByGpuPreference@SAdapterDesc@@SAIIW4DXGI_GPU_PREFERENCE@@AEBV?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@PEAV?$vector@U?$pair@PEBUSAdapterDesc@@I@std@@V?$allocator@U?$pair@PEBUSAdapterDesc@@I@std@@@2@@4@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":571128,"/size":236,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_Future@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":506380,"/size":188,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_22_12_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":104724,"/size":180,"@id":"?InitializeSwapChainDeviceState@CDXGISwapChain@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":800196,"/size":132,"@id":"?RectCoversResource@@YA_NAEBUtagRECT@@AEBUD3D12_RESOURCE_DESC@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":596172,"/size":28,"@id":"?__private_IsEnabledPreCheck@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_CDSVirtualMode@@@details@wil@@QEAA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":598404,"/size":64,"@id":"?current_exception@std@@YA?AVexception_ptr@1@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":550140,"/size":148,"@id":"?toFloat32_AsUINT32Bits@float16@@QEBAIXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":473277,"/size":139,"@id":"__imp_load_AttachThreadInput"}
-{"/cfg_edges":[],"/instructions":[],"/rva":840052,"/size":12,"@id":"`AdapterEnumWnfCallback'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":292108,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_SIGNALSYNCHRONIZATIONOBJECTFROMGPU const *)>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":379264,"/size":96,"@id":"??$_Erase_tree@V?$allocator@U?$_Tree_node@U?$pair@QEAUHWND__@@_N@std@@PEAX@std@@@std@@@?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAUHWND__@@_N@std@@@std@@@std@@QEAAXAEAV?$allocator@U?$_Tree_node@U?$pair@QEAUHWND__@@_N@std@@PEAX@std@@@1@PEAU?$_Tree_node@U?$pair@QEAUHWND__@@_N@std@@PEAX@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":340884,"/size":492,"@id":"??0HybridInfo@CDXGISwapChain@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":656176,"/size":400,"@id":"?AddBuffer12@CDXGIIndirectSwapChain@@UEAAJPEAUID3D12Resource@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":619696,"/size":28,"@id":"?CheckMultiplaneOverlaySupport@CD3D12Device@@UEAAJPEAUIDXGIResource@@IPEBUDXGI_CHECK_MULTIPLANEOVERLAYSUPPORT_PLANE_INFO@@PEAH2PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":387848,"/size":56,"@id":"?Delete@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@SAXPEAV1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38568,"/size":432,"@id":"?GetAdapterIndexByGpuPreference@SAdapterDesc@@SAIIW4DXGI_GPU_PREFERENCE@@AEBV?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@PEAV?$vector@U?$pair@PEBUSAdapterDesc@@I@std@@V?$allocator@U?$pair@PEBUSAdapterDesc@@I@std@@@2@@4@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":547676,"/size":236,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_Future@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":105580,"/size":180,"@id":"?InitializeSwapChainDeviceState@CDXGISwapChain@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":779284,"/size":132,"@id":"?RectCoversResource@@YA_NAEBUtagRECT@@AEBUD3D12_RESOURCE_DESC@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":574124,"/size":28,"@id":"?__private_IsEnabledPreCheck@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_CDSVirtualMode@@@details@wil@@QEAA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":576356,"/size":64,"@id":"?current_exception@std@@YA?AVexception_ptr@1@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":526092,"/size":148,"@id":"?toFloat32_AsUINT32Bits@float16@@QEBAIXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":473632,"/size":139,"@id":"__imp_load_AttachThreadInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":819300,"/size":12,"@id":"`AdapterEnumWnfCallback'::`1'::dtor$1"}

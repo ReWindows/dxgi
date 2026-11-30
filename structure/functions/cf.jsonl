@@ -10,7 +10,6 @@
 {"@id":"?get_marshaler@marshaler@?1??make_marshaler@impl@winrt@@YAHPEAUtype@?$abi@UIUnknown@Foundation@Windows@winrt@@X@34@PEAPEAX@Z@CA?AU?$com_ptr@UIMarshal@impl@winrt@@@4@XZ","symbol_ids":["?get_marshaler@marshaler@?1??make_marshaler@impl@winrt@@YAHPEAUtype@?$abi@UIUnknown@Foundation@Windows@winrt@@X@34@PEAPEAX@Z@CA?AU?$com_ptr@UIMarshal@impl@winrt@@@4@XZ"]}
 {"@id":"?reset@shared_buffer@details@wil@@QEAAXXZ","symbol_ids":["?reset@shared_buffer@details@wil@@QEAAXXZ"]}
 {"@id":"AslpFileLargeMapDelete","symbol_ids":["AslpFileLargeMapDelete"]}
-{"@id":"`<lambda_67544e2c0b827767d386428f929007ce>::operator()'::`1'::dtor$0","symbol_ids":["`<lambda_67544e2c0b827767d386428f929007ce>::operator()'::`1'::dtor$0"]}
 {"@id":"`CDXGIOutput::ModifyGammaControl'::`1'::catch$0","symbol_ids":["`CDXGIOutput::ModifyGammaControl'::`1'::catch$0"]}
 {"@id":"`WriteResourceToDisk'::`1'::dtor$1","symbol_ids":["`WriteResourceToDisk'::`1'::dtor$1"]}
 {"@id":"`std::vector<DISPLAYCONFIG_MODE_INFO,std::allocator<DISPLAYCONFIG_MODE_INFO> >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$0","symbol_ids":["`std::vector<DISPLAYCONFIG_MODE_INFO,std::allocator<DISPLAYCONFIG_MODE_INFO> >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$0"]}

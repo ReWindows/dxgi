@@ -1,22 +1,22 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":289316,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(D3DDDI_DESTROYPAGINGQUEUE *)>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":641256,"/size":180,"@id":"??$_Reallocate_grow_by@V<lambda_9013ee9e23efe4882b67eff5b0ecf103>@@$$V@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEAAAEAV01@_KV<lambda_9013ee9e23efe4882b67eff5b0ecf103>@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":396256,"/size":20,"@id":"??1IDisplayMuxAppPreferenceFactory@Internal@Display@Devices@Windows@winrt@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":390596,"/size":92,"@id":"??4?$CComPtrEx@VCDXGIOutput@@@@QEAAPEAVCDXGIOutput@@PEAV1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":624640,"/size":16,"@id":"?GetCurrentBackBufferIndex@CDXGISwapChain@@WHI@EAAIXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":375312,"/size":24,"@id":"?GetDesc@CDXGIOutput@@UEAAJPEAUDXGI_OUTPUT_DWM_DESC@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":766656,"/size":64,"@id":"?IsPassthrough@CSREffect@@UEAAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":250568,"/size":76,"@id":"?Swap@RawUsageIndex@details_abi@wil@@QEAAXAEAV123@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41664,"/size":824,"@id":"?TakeRef@CDXGIOutput@@QEAAXAEBUSOutputDesc@@PEAVCDXGIAdapter@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":484852,"/size":16,"@id":"?_FailFastImmediate_Unexpected@in1diag3@details@wil@@YAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":599568,"/size":20,"@id":"?increment_reference@implements_delegate_base@impl@winrt@@QEAAIXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":818524,"/size":356,"@id":"AslGuidToString_UStr"}
-{"/cfg_edges":[],"/instructions":[],"/rva":279724,"/size":136,"@id":"AslRegistryGetUInt32"}
-{"/cfg_edges":[],"/instructions":[],"/rva":713296,"/size":944,"@id":"SdbpCheckMatchingRegistryValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":278816,"/size":220,"@id":"SdbpGetTagHeadSize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":848460,"/size":12,"@id":"`CDXGIFactory::CreateSoftwareAdapter'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":846695,"/size":12,"@id":"`CDXGISwapChain::SetFullscreenState'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":858636,"/size":12,"@id":"`CUseCountedObject<CD3D12Fence>::CUseCountedObject<CD3D12Fence>'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":857457,"/size":12,"@id":"`WrapProcessHandle'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":839770,"/size":16,"@id":"`std::_Hash<std::_Umap_traits<SGuid,CPrivateData,std::_Uhash_compare<SGuid,std::hash<SGuid>,std::equal_to<SGuid> >,std::allocator<std::pair<SGuid const ,CPrivateData> >,0> >::_Hash<std::_Umap_traits<SGuid,CPrivateData,std::_Uhash_compare<SGuid,std::hash<SGuid>,std::equal_to<SGuid> >,std::allocator<std::pair<SGuid const ,CPrivateData> >,0> >'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":860274,"/size":36,"@id":"`std::vector<void *,std::allocator<void *> >::_Emplace_reallocate<void * &>'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":176912,"/size":88,"@id":"std::find_if<CDXGIEnumeratedMode *,std::_Ref_fn<<lambda_bec204ad8990658612c367a265bb9869> > >"}
+{"/cfg_edges":[],"/instructions":[],"/rva":289828,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(D3DDDI_DESTROYPAGINGQUEUE *)>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":616024,"/size":180,"@id":"??$_Reallocate_grow_by@V<lambda_9013ee9e23efe4882b67eff5b0ecf103>@@$$V@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEAAAEAV01@_KV<lambda_9013ee9e23efe4882b67eff5b0ecf103>@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":396720,"/size":20,"@id":"??1IDisplayMuxAppPreferenceFactory@Internal@Display@Devices@Windows@winrt@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":391060,"/size":92,"@id":"??4?$CComPtrEx@VCDXGIOutput@@@@QEAAPEAVCDXGIOutput@@PEAV1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":601232,"/size":16,"@id":"?GetCurrentBackBufferIndex@CDXGISwapChain@@WHI@EAAIXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":375744,"/size":24,"@id":"?GetDesc@CDXGIOutput@@UEAAJPEAUDXGI_OUTPUT_DWM_DESC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":744800,"/size":64,"@id":"?IsPassthrough@CSREffect@@UEAAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":246744,"/size":76,"@id":"?Swap@RawUsageIndex@details_abi@wil@@QEAAXAEAV123@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42288,"/size":824,"@id":"?TakeRef@CDXGIOutput@@QEAAXAEBUSOutputDesc@@PEAVCDXGIAdapter@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":485204,"/size":16,"@id":"?_FailFastImmediate_Unexpected@in1diag3@details@wil@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":577520,"/size":20,"@id":"?increment_reference@implements_delegate_base@impl@winrt@@QEAAIXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":797628,"/size":356,"@id":"AslGuidToString_UStr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":280236,"/size":136,"@id":"AslRegistryGetUInt32"}
+{"/cfg_edges":[],"/instructions":[],"/rva":690928,"/size":944,"@id":"SdbpCheckMatchingRegistryValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":279328,"/size":220,"@id":"SdbpGetTagHeadSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":827704,"/size":12,"@id":"`CDXGIFactory::CreateSoftwareAdapter'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":825879,"/size":12,"@id":"`CDXGISwapChain::SetFullscreenState'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":837802,"/size":12,"@id":"`CUseCountedObject<CD3D12Fence>::CUseCountedObject<CD3D12Fence>'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":836641,"/size":12,"@id":"`WrapProcessHandle'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":819018,"/size":16,"@id":"`std::_Hash<std::_Umap_traits<SGuid,CPrivateData,std::_Uhash_compare<SGuid,std::hash<SGuid>,std::equal_to<SGuid> >,std::allocator<std::pair<SGuid const ,CPrivateData> >,0> >::_Hash<std::_Umap_traits<SGuid,CPrivateData,std::_Uhash_compare<SGuid,std::hash<SGuid>,std::equal_to<SGuid> >,std::allocator<std::pair<SGuid const ,CPrivateData> >,0> >'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":839422,"/size":36,"@id":"`std::vector<void *,std::allocator<void *> >::_Emplace_reallocate<void * &>'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":177776,"/size":88,"@id":"std::find_if<CDXGIEnumeratedMode *,std::_Ref_fn<<lambda_bec204ad8990658612c367a265bb9869> > >"}

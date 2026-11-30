@@ -8,7 +8,6 @@
 {"@id":"?AtlComPtrAssign@ATL@@YAPEAUIUnknown@@PEAPEAU2@PEAU2@@Z","symbol_ids":["?AtlComPtrAssign@ATL@@YAPEAUIUnknown@@PEAPEAU2@PEAU2@@Z"]}
 {"@id":"?Create@CDXGIIndirectSwapChain@@AEAAXPEBU_SECURITY_ATTRIBUTES@@KPEBGKPEAPEAUIDXGIResource@@PEAXPEAPEAUID3D12Resource@@@Z","symbol_ids":["?Create@CDXGIIndirectSwapChain@@AEAAXPEBU_SECURITY_ATTRIBUTES@@KPEBGKPEAPEAUIDXGIResource@@PEAXPEAPEAUID3D12Resource@@@Z"]}
 {"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_DxDBHelper_AppStatus@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_DxDBHelper_AppStatus@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
-{"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_10_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_10_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
 {"@id":"?Init@CComCriticalSection@ATL@@QEAAJXZ","symbol_ids":["?Init@CComCriticalSection@ATL@@QEAAJXZ"]}
 {"@id":"?Initialize@CDXGIOutputDuplication@@QEAAJPEAUIUnknown@@PEAVCDXGIBaseAdapter@@PEAVCDXGIOutput@@AEBUDXGI_OUTDUPL_DESC@@IPEBW4DXGI_FORMAT@@I@Z","symbol_ids":["?Initialize@CDXGIOutputDuplication@@QEAAJPEAUIUnknown@@PEAVCDXGIBaseAdapter@@PEAVCDXGIOutput@@AEBUDXGI_OUTDUPL_DESC@@IPEBW4DXGI_FORMAT@@I@Z"]}
 {"@id":"?LogTakeOwnershipCall@CDXGITelemetryHelper@@QEAAXXZ","symbol_ids":["?LogTakeOwnershipCall@CDXGITelemetryHelper@@QEAAXXZ"]}
@@ -20,6 +19,7 @@
 {"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_DxDBHelper_AppStatus@@@details@wil@@QEAA_NXZ","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_DxDBHelper_AppStatus@@@details@wil@@QEAA_NXZ"]}
 {"@id":"__imp_load_MonitorFromRect","symbol_ids":["__imp_load_MonitorFromRect"]}
 {"@id":"_get_startup_argv_mode","symbol_ids":["_get_startup_argv_mode"]}
+{"@id":"`<lambda_b92962a088e52f6b10adf0f7a5c7d1d1>::operator()'::`1'::dtor$5","symbol_ids":["`<lambda_b92962a088e52f6b10adf0f7a5c7d1d1>::operator()'::`1'::dtor$5"]}
 {"@id":"`CDXGIOutput::CheckOverlaySupport'::`1'::catch$17","symbol_ids":["`CDXGIOutput::CheckOverlaySupport'::`1'::catch$17"]}
 {"@id":"`CopySrcToStagingSurface'::`1'::dtor$1","symbol_ids":["`CopySrcToStagingSurface'::`1'::dtor$1"]}
 {"@id":"`wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::get_or_create<winrt::Windows::Devices::Display::Internal::DisplayMuxAppPreference>'::`1'::dtor$3","symbol_ids":["`wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::get_or_create<winrt::Windows::Devices::Display::Internal::DisplayMuxAppPreference>'::`1'::dtor$3"]}

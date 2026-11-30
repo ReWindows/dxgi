@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 53 member(s).
+// Reconstructed from dxgi.dll by Windissect. 54 member(s).
 class CModule {
 public:
     class DetourInfo;
@@ -44,9 +44,6 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetBufferUpgradeNotificationShown@CModule@@QEBA_NXZ
     bool GetBufferUpgradeNotificationShown() const;
-    // Category: Accessor | Source: PDB Internal
-    // Symbol: ?GetPresentEffectsPackageVersion@CModule@@QEAA?AUPACKAGE_VERSION@@XZ
-    PACKAGE_VERSION GetPresentEffectsPackageVersion();
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetUsersAppGPUPreference@CModule@@SA?AW4DXGI_GPU_PREFERENCE@@XZ
     static int GetUsersAppGPUPreference();
@@ -92,6 +89,9 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsPresentEffectsPackagePresent@CModule@@QEBA_NXZ
     bool IsPresentEffectsPackagePresent() const;
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?IsPresentEffectsValidPowerState@CModule@@QEAA_NW4DXGI_EFFECT_TYPE@@@Z
+    bool IsPresentEffectsValidPowerState(int);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsWindowedSwapEffectUpgradeRequired@CModule@@QEAA_NXZ
     bool IsWindowedSwapEffectUpgradeRequired();
@@ -140,6 +140,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?TryTakeModeChangeLock@CModule@@QEAA_NXZ
     bool TryTakeModeChangeLock();
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?UpdateSystemPowerStatus@CModule@@QEAAJXZ
+    long UpdateSystemPowerStatus();
     // Category: Method | Source: PDB Internal
     // Symbol: ?UpdateWindowedSwapEffectUpgrade@CModule@@QEAAXPEAUHWND__@@@Z
     void UpdateWindowedSwapEffectUpgrade(HWND__*);

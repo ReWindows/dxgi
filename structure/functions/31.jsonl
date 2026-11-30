@@ -7,6 +7,7 @@
 {"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAHAAFH@@@V?$Valid@$0IAAHAAAF@@@V?$Valid@$0IIHKAAAE@@@V?$Valid@$0IIHKAACC@@@V?$Valid@$0IIHKAACI@@@V?$Valid@$0IIHKAADC@@@VNoOp@@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@@@VDXGIContractHrBase@@@@QEAAJXZ","symbol_ids":["??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAHAAFH@@@V?$Valid@$0IAAHAAAF@@@V?$Valid@$0IIHKAAAE@@@V?$Valid@$0IIHKAACC@@@V?$Valid@$0IIHKAACI@@@V?$Valid@$0IIHKAADC@@@VNoOp@@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@@@VDXGIContractHrBase@@@@QEAAJXZ"]}
 {"@id":"?CopyF2@CDetourDis@@IEAAPEAEPEBUCOPYENTRY@1@PEAE1@Z","symbol_ids":["?CopyF2@CDetourDis@@IEAAPEAEPEBUCOPYENTRY@1@PEAE1@Z"]}
 {"@id":"?EnsureChildDeviceInternal@CDXGISwapChain@@QEAAJPEAUIDXGIAdapter@@W4DXGI_INTERNAL_CHILD_DEVICE_TYPE@@@Z","symbol_ids":["?EnsureChildDeviceInternal@CDXGISwapChain@@QEAAJPEAUIDXGIAdapter@@W4DXGI_INTERNAL_CHILD_DEVICE_TYPE@@@Z"]}
+{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_UxLabTest@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_UxLabTest@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
 {"@id":"?Release@?$CComObject@VCDXGIOutput@@@ATL@@UEAAKXZ","symbol_ids":["?Release@?$CComObject@VCDXGIOutput@@@ATL@@UEAAKXZ"]}
 {"@id":"?SetDisplaySurface@CDXGIOutput@@UEAAJPEAUIDXGISurface@@@Z","symbol_ids":["?SetDisplaySurface@CDXGIOutput@@UEAAJPEAUIDXGISurface@@@Z"]}
 {"@id":"?WarpEndSystemMemoryCreation@CDXGIOutputDuplication@@AEAAXPEAVIWarpPrivateAPI@@J@Z","symbol_ids":["?WarpEndSystemMemoryCreation@CDXGIOutputDuplication@@AEAAXPEAVIWarpPrivateAPI@@J@Z"]}
@@ -16,7 +17,6 @@
 {"@id":"SdbpFindFirstNamedTagHelper","symbol_ids":["SdbpFindFirstNamedTagHelper"]}
 {"@id":"__imp_load_QueryFullPreferenceData","symbol_ids":["__imp_load_QueryFullPreferenceData"]}
 {"@id":"__imp_load_SetForegroundWindow","symbol_ids":["__imp_load_SetForegroundWindow"]}
-{"@id":"`<lambda_67544e2c0b827767d386428f929007ce>::operator()'::`1'::dtor$8","symbol_ids":["`<lambda_67544e2c0b827767d386428f929007ce>::operator()'::`1'::dtor$8"]}
 {"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$0","symbol_ids":["`CDXGIFactory::CDXGIFactory'::`1'::dtor$0"]}
 {"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$2","symbol_ids":["`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$2"]}
 {"@id":"`CModule::ClearAllDetours'::`1'::dtor$1","symbol_ids":["`CModule::ClearAllDetours'::`1'::dtor$1","`CModule::ClearDetour'::`1'::dtor$1","`CModule::EnsureDetour'::`1'::dtor$1"]}

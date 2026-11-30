@@ -5,13 +5,11 @@
 {"@id":"?Cleanup@CHDRConverterDx12@@UEAAX_N@Z","symbol_ids":["?Cleanup@CHDRConverterDx12@@UEAAX_N@Z"]}
 {"@id":"?CopyVexCommon@CDetourDis@@IEAAPEAEEPEAE0@Z","symbol_ids":["?CopyVexCommon@CDetourDis@@IEAAPEAEEPEAE0@Z"]}
 {"@id":"?DoesProcessHaveAnyAdapterBlockList@@YAHXZ","symbol_ids":["?DoesProcessHaveAnyAdapterBlockList@@YAHXZ"]}
-{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_DisplayMux_Static_Enabled@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_DisplayMux_Static_Enabled@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
-{"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_MTestUx14@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_MTestUx14@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
-{"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_07_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_07_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
 {"@id":"?GetEnabledMask@EffectsInfo@CDXGISwapChain@@QEBAIXZ","symbol_ids":["?GetEnabledMask@EffectsInfo@CDXGISwapChain@@QEBAIXZ"]}
 {"@id":"?GetPresentationEffectsInfo@CDXGISwapChain@@UEAAXPEAUDXGI_PRESENT_EFFECTS_INFO@@@Z","symbol_ids":["?GetPresentationEffectsInfo@CDXGISwapChain@@UEAAXPEAUDXGI_PRESENT_EFFECTS_INFO@@@Z"]}
 {"@id":"?InitMutex@CDXGIMutexInSeparateThread@@QEAAJPEBG@Z","symbol_ids":["?InitMutex@CDXGIMutexInSeparateThread@@QEAAJPEBG@Z"]}
 {"@id":"?InitializeSwapChainBuffers@CDXGISwapChain@@QEAAXAEBUTConstructorArgs@1@@Z","symbol_ids":["?InitializeSwapChainBuffers@CDXGISwapChain@@QEAAXAEBUTConstructorArgs@1@@Z"]}
+{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_UxLabTest@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_UxLabTest@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"?resize@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAX_KG@Z","symbol_ids":["?resize@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAX_KG@Z"]}
 {"@id":"Feature_CompatPreallocatedVelocity55922058__private_IsEnabledFallback","symbol_ids":["Feature_CompatPreallocatedVelocity55922058__private_IsEnabledFallback"]}
 {"@id":"__imp_load_CreateCompatibleDC","symbol_ids":["__imp_load_CreateCompatibleDC"]}

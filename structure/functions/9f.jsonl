@@ -12,3 +12,4 @@
 {"@id":"?unconditional_release_ref@?$com_ptr@UIApartmentShutdown@@@winrt@@AEAAXXZ","symbol_ids":["?unconditional_release_ref@?$com_ptr@UIApartmentShutdown@@@winrt@@AEAAXXZ"]}
 {"@id":"Feature_Arm64XMatching__private_IsEnabledFallback","symbol_ids":["Feature_Arm64XMatching__private_IsEnabledFallback"]}
 {"@id":"Feature_FoxitScreenRecorderArm64Fix__private_IsEnabledFallback","symbol_ids":["Feature_FoxitScreenRecorderArm64Fix__private_IsEnabledFallback"]}
+{"@id":"`<lambda_574a0692f1bc823f5d2e581a8c16f891>::operator()'::`1'::dtor$2","symbol_ids":["`<lambda_574a0692f1bc823f5d2e581a8c16f891>::operator()'::`1'::dtor$2"]}

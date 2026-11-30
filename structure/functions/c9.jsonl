@@ -11,5 +11,6 @@
 {"@id":"?SetAppCompatStringPointer@@YAX_KPEBD@Z","symbol_ids":["?SetAppCompatStringPointer@@YAX_KPEBD@Z","SetAppCompatStringPointer"]}
 {"@id":"DetourFindFunction","symbol_ids":["DetourFindFunction"]}
 {"@id":"Feature_CompatPreallocatedVelocity55922058__private_IsEnabledDeviceUsageNoInline","symbol_ids":["Feature_CompatPreallocatedVelocity55922058__private_IsEnabledDeviceUsageNoInline"]}
+{"@id":"QueryCompositionSurfaceStatistics","symbol_ids":["QueryCompositionSurfaceStatistics"]}
 {"@id":"`winrt::impl::produce<std::experimental::coroutine_traits<winrt::Windows::Foundation::IAsyncAction,wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *>::promise_type,winrt::Windows::Foundation::IAsyncAction>::GetResults'::`1'::catch$1","symbol_ids":["`winrt::impl::produce<std::experimental::coroutine_traits<winrt::Windows::Foundation::IAsyncAction,wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *>::promise_type,winrt::Windows::Foundation::IAsyncAction>::GetResults'::`1'::catch$1"]}
 {"@id":"wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''","symbol_ids":["wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''"]}

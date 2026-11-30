@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 269 member(s).
+// Reconstructed from dxgi.dll by Windissect. 271 member(s).
 class CDXGISwapChain {
 public:
     class CCreateFullscreenSentinel;
@@ -331,8 +331,8 @@ public:
     // Symbol: ?OnPrintScreen@CDXGISwapChain@@QEAAH_K@Z
     int OnPrintScreen(uint64_t);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?OnSettingsChanged@CDXGISwapChain@@QEAAXUDX_DATABASE_SETTING_CHANGE_PAYLOAD@@@Z
-    void OnSettingsChanged(DX_DATABASE_SETTING_CHANGE_PAYLOAD);
+    // Symbol: ?OnSettingsChanged@CDXGISwapChain@@QEAAXPEAUDX_DATABASE_SETTING_CHANGE_PAYLOAD@@_N@Z
+    void OnSettingsChanged(DX_DATABASE_SETTING_CHANGE_PAYLOAD *, bool);
     // Category: Method | Source: PDB Internal
     // Symbol: ?PrepareResizeBuffers@CDXGISwapChain@@QEAAXIIIW4DXGI_FORMAT@@@Z
     void PrepareResizeBuffers(unsigned int, unsigned int, unsigned int, int);
@@ -681,11 +681,17 @@ private:
     // Symbol: ?OpenResourceFor11On12@CDXGISwapChain@@AEAAJPEAUIDXGIResource@@AEAU?$unique_usecntptr@UIDXGIResource@@@@@Z
     long OpenResourceFor11On12(IDXGIResource *, WindissectOpaque &);
     // Category: Method | Source: PDB Internal
+    // Symbol: ?PowerNotificationCallback@CDXGISwapChain@@CAKPEAXK0@Z
+    static unsigned long PowerNotificationCallback(void *, unsigned long, void *);
+    // Category: Method | Source: PDB Internal
     // Symbol: ?PrepareIndirectPresent@CDXGISwapChain@@AEAAJI@Z
     long PrepareIndirectPresent(unsigned int);
     // Category: Method | Source: PDB Internal
     // Symbol: ?PresentFullscreenFlip@CDXGISwapChain@@AEAAJPEAUIDXGIResource@@0IIPEAU_D3DKMT_PRESENT@@@Z
     long PresentFullscreenFlip(IDXGIResource *, IDXGIResource *, unsigned int, unsigned int, _D3DKMT_PRESENT *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?RegisterPowerNotificationCallback@CDXGISwapChain@@AEAAXXZ
+    void RegisterPowerNotificationCallback();
     // Category: Method | Source: PDB Internal
     // Symbol: ?RegisterSettingsChangedCallback@CDXGISwapChain@@AEAAXW4DX_DATABASE_QUERY_TYPE@@@Z
     void RegisterSettingsChangedCallback(int);

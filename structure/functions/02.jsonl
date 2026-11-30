@@ -8,7 +8,6 @@
 {"@id":"?DestroyAllDuplicateOutputKernelContexts@CDXGIOutput@@QEAAXXZ","symbol_ids":["?DestroyAllDuplicateOutputKernelContexts@CDXGIOutput@@QEAAXXZ"]}
 {"@id":"?GetCASOTelemetry@CDXGISwapChain@@QEBAXPEAW4HYBRID_DFLIP_MODE@@PEAHPEAIPEAW4CASO_FALLBACK_REASON@@@Z","symbol_ids":["?GetCASOTelemetry@CDXGISwapChain@@QEBAXPEAW4HYBRID_DFLIP_MODE@@PEAHPEAIPEAW4CASO_FALLBACK_REASON@@@Z"]}
 {"@id":"?LogCreateSwapChainForCompositionSurfaceHandleEvent@CDXGITelemetryHelper@@QEAAXPEAVCDXGIAdapter@@PEAUIUnknown@@PEBUDXGI_SWAP_CHAIN_DESC1@@PEAPEAUIDXGISwapChain1@@J@Z","symbol_ids":["?LogCreateSwapChainForCompositionSurfaceHandleEvent@CDXGITelemetryHelper@@QEAAXPEAVCDXGIAdapter@@PEAUIUnknown@@PEBUDXGI_SWAP_CHAIN_DESC1@@PEAPEAUIDXGISwapChain1@@J@Z"]}
-{"@id":"?OnSettingsChanged@CDXGISwapChain@@QEAAXUDX_DATABASE_SETTING_CHANGE_PAYLOAD@@@Z","symbol_ids":["?OnSettingsChanged@CDXGISwapChain@@QEAAXUDX_DATABASE_SETTING_CHANGE_PAYLOAD@@@Z"]}
 {"@id":"?QIDecode@CDXGISwapChain@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z","symbol_ids":["?QIDecode@CDXGISwapChain@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z"]}
 {"@id":"?Release@CPublicUseCountWatcher@@UEAAKXZ","symbol_ids":["?Release@CPublicUseCountWatcher@@UEAAKXZ"]}
 {"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_BufferUpgrades_Optimizations@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_BufferUpgrades_Optimizations@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
@@ -20,7 +19,7 @@
 {"@id":"__imp_load_ChangeDisplaySettingsExW","symbol_ids":["__imp_load_ChangeDisplaySettingsExW"]}
 {"@id":"__imp_load_UnregisterUserSettingChangedCallback","symbol_ids":["__imp_load_UnregisterUserSettingChangedCallback"]}
 {"@id":"_guard_check_icall_nop","symbol_ids":["_guard_check_icall_nop"]}
-{"@id":"`<lambda_67544e2c0b827767d386428f929007ce>::operator()'::`1'::dtor$2","symbol_ids":["`<lambda_67544e2c0b827767d386428f929007ce>::operator()'::`1'::dtor$2"]}
+{"@id":"`<lambda_dde64e9c02caa841aa962913299db40f>::operator()'::`1'::dtor$2","symbol_ids":["`<lambda_dde64e9c02caa841aa962913299db40f>::operator()'::`1'::dtor$2"]}
 {"@id":"`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$0","symbol_ids":["`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$0"]}
 {"@id":"`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$5","symbol_ids":["`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$5"]}
 {"@id":"std::_Func_impl_no_alloc<<lambda_118ec12306b1fd365d32913d80dcee15>,void>::_Delete_this","symbol_ids":["std::_Func_impl_no_alloc<<lambda_118ec12306b1fd365d32913d80dcee15>,void>::_Delete_this"]}

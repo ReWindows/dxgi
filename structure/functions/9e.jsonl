@@ -8,5 +8,4 @@
 {"@id":"AslRegistryOpenKey_UStr","symbol_ids":["AslRegistryOpenKey_UStr"]}
 {"@id":"Feature_DoYouCopyFix__private_IsEnabledFallback","symbol_ids":["Feature_DoYouCopyFix__private_IsEnabledFallback"]}
 {"@id":"ScopeExit<<lambda_79ce777087515479c6e1a642acdc8fa0> >::~ScopeExit<<lambda_79ce777087515479c6e1a642acdc8fa0> >","symbol_ids":["ScopeExit<<lambda_79ce777087515479c6e1a642acdc8fa0> >::~ScopeExit<<lambda_79ce777087515479c6e1a642acdc8fa0> >"]}
-{"@id":"`<lambda_67544e2c0b827767d386428f929007ce>::operator()'::`1'::dtor$4","symbol_ids":["`<lambda_67544e2c0b827767d386428f929007ce>::operator()'::`1'::dtor$4"]}
 {"@id":"`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::dtor$8","symbol_ids":["`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::dtor$8"]}

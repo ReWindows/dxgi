@@ -1,4 +1,3 @@
-{"@id":"<lambda_e0098115c2cf91e96db1809f9b3aa446>::operator()","symbol_ids":["<lambda_e0098115c2cf91e96db1809f9b3aa446>::operator()"]}
 {"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_UNPINDIRECTFLIPRESOURCES const *)>","symbol_ids":["<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_UNPINDIRECTFLIPRESOURCES const *)>"]}
 {"@id":"?<lambda_invoker_cdecl>@<lambda_1ad7ecfab602a777ecf020873216a663>@@CA@PEAX@Z","symbol_ids":["?<lambda_invoker_cdecl>@<lambda_1ad7ecfab602a777ecf020873216a663>@@CA@PEAX@Z"]}
 {"@id":"??$WritePixel@$0FH@@@YAXPEAEPEBM@Z","symbol_ids":["??$WritePixel@$0FH@@@YAXPEAEPEBM@Z","??$WritePixel@$0FI@@@YAXPEAEPEBM@Z","??$WritePixel@$0FL@@@YAXPEAEPEBM@Z"]}
