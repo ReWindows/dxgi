@@ -1,18 +1,18 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":319968,"/size":248,"@id":"??$_Push_heap@PEAUCDXGIEnumeratedMode@@_JU1@U?$less@VCDXGIModeDesc@@@std@@@std@@YAXPEAUCDXGIEnumeratedMode@@_J1$$QEAU1@U?$less@VCDXGIModeDesc@@@0@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":128704,"/size":47,"@id":"??1CETWEvent_IDXGIFactory_EnumAdapters@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":131964,"/size":76,"@id":"?BlitOcclusionWarn@CLazyModule@@QEAAXPEAVCDXGIFactory@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43136,"/size":263,"@id":"?CreateAdditionalBackBuffer@CDXGISwapChain@@IEAAXPEBI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":514620,"/size":136,"@id":"?FindSubstring@@YA_KPEBG0_K1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":293856,"/size":28,"@id":"?GetParent@CDXGIOutputDuplication@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":125380,"/size":241,"@id":"?IsAdapterDriverVersionBlocked@CDriverBlockList@@AEBA_NAEBUSAdapterDesc@@PEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50464,"/size":144,"@id":"DXGIDeclareAdapterRemovalSupport"}
-{"/cfg_edges":[],"/instructions":[],"/rva":520584,"/size":316,"@id":"PiiFilterCreate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":589968,"/size":132,"@id":"SdbpFindMatcher"}
-{"/cfg_edges":[],"/instructions":[],"/rva":161472,"/size":18,"@id":"__imp_load_BitBlt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":162812,"/size":18,"@id":"__imp_load_GetClientRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":158128,"/size":12,"@id":"_purecall"}
-{"/cfg_edges":[],"/instructions":[],"/rva":483078,"/size":16,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":495389,"/size":37,"@id":"`CD3D12Device::OpenSharedResource'::`1'::catch$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":370898,"/size":12,"@id":"`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$6"}
-{"/cfg_edges":[],"/instructions":[],"/rva":189207,"/size":27,"@id":"`EnumAdapterByGpuPreferenceInfo::PrepareInfoForTelemetry'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":191744,"/size":39,"@id":"`std::_Uninit_def_fill_n<_D3DKMT_ADAPTERINFO *,unsigned __int64,std::allocator<_D3DKMT_ADAPTERINFO>,_D3DKMT_ADAPTERINFO>'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":319552,"/size":248,"@id":"??$_Push_heap@PEAUCDXGIEnumeratedMode@@_JU1@U?$less@VCDXGIModeDesc@@@std@@@std@@YAXPEAUCDXGIEnumeratedMode@@_J1$$QEAU1@U?$less@VCDXGIModeDesc@@@0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129488,"/size":47,"@id":"??1CETWEvent_IDXGIFactory_EnumAdapters@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":114164,"/size":76,"@id":"?BlitOcclusionWarn@CLazyModule@@QEAAXPEAVCDXGIFactory@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":109600,"/size":263,"@id":"?CreateAdditionalBackBuffer@CDXGISwapChain@@IEAAXPEBI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514204,"/size":136,"@id":"?FindSubstring@@YA_KPEBG0_K1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":293440,"/size":28,"@id":"?GetParent@CDXGIOutputDuplication@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":125796,"/size":241,"@id":"?IsAdapterDriverVersionBlocked@CDriverBlockList@@AEBA_NAEBUSAdapterDesc@@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33600,"/size":144,"@id":"DXGIDeclareAdapterRemovalSupport"}
+{"/cfg_edges":[],"/instructions":[],"/rva":520168,"/size":316,"@id":"PiiFilterCreate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":589552,"/size":132,"@id":"SdbpFindMatcher"}
+{"/cfg_edges":[],"/instructions":[],"/rva":161760,"/size":18,"@id":"__imp_load_BitBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":163100,"/size":18,"@id":"__imp_load_GetClientRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":158416,"/size":12,"@id":"_purecall"}
+{"/cfg_edges":[],"/instructions":[],"/rva":482662,"/size":16,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":494973,"/size":37,"@id":"`CD3D12Device::OpenSharedResource'::`1'::catch$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":370482,"/size":12,"@id":"`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":188835,"/size":27,"@id":"`EnumAdapterByGpuPreferenceInfo::PrepareInfoForTelemetry'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":191360,"/size":39,"@id":"`std::_Uninit_def_fill_n<_D3DKMT_ADAPTERINFO *,unsigned __int64,std::allocator<_D3DKMT_ADAPTERINFO>,_D3DKMT_ADAPTERINFO>'::`1'::catch$0"}

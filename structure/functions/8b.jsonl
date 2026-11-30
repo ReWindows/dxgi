@@ -1,6 +1,5 @@
 {"@id":"??0CETWEvent_IDXGIOutput_GetGammaControl@@QEAA@PEAXPEBUDXGI_GAMMA_CONTROL@@@Z","symbol_ids":["??0CETWEvent_IDXGIOutput_GetGammaControl@@QEAA@PEAXPEBUDXGI_GAMMA_CONTROL@@@Z"]}
 {"@id":"?AddRef@?$CComObject@VCDXGIAdapter@@@ATL@@UEAAKXZ","symbol_ids":["?AddRef@?$CComObject@VCDXGIAdapter@@@ATL@@UEAAKXZ","?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@UEAAKXZ","?AddRef@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@UEAAKXZ","?AddRef@?$CComObject@VCDXGILightweightDevice@@@ATL@@UEAAKXZ","?AddRef@?$CComObject@VCDXGIOutput@@@ATL@@UEAAKXZ","?AddRef@?$CComObject@VCDXGIOutputDuplication@@@ATL@@UEAAKXZ"]}
-{"@id":"?IsHwndUnderlying@CDXGISwapChain@@QEBA_NXZ","symbol_ids":["?IsHwndUnderlying@CDXGISwapChain@@QEBA_NXZ"]}
 {"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?UpdateDirectScanoutEligibilityInfo@CDXGISwapChain@@IEAAXUtagRECT@@W4DXGI_MODE_ROTATION@@@Z","symbol_ids":["?UpdateDirectScanoutEligibilityInfo@CDXGISwapChain@@IEAAXUtagRECT@@W4DXGI_MODE_ROTATION@@@Z"]}
 {"@id":"?_Syserror_map@std@@YAPEBDH@Z","symbol_ids":["?_Syserror_map@std@@YAPEBDH@Z"]}

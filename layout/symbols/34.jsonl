@@ -1,6 +1,6 @@
-{"/rva":55216,"/size":0,"/vaddr":6442506160,"@id":"??0CLazyModule@@QEAA@XZ"}
-{"/rva":88536,"/size":228,"/vaddr":6442539480,"@id":"??0FeatureStateManager@details@wil@@QEAA@XZ"}
-{"/rva":275960,"/size":40,"/vaddr":6442726904,"@id":"??1RawUsageIndex@details_abi@wil@@QEAA@XZ"}
+{"/rva":38352,"/size":0,"/vaddr":6442489296,"@id":"??0CLazyModule@@QEAA@XZ"}
+{"/rva":71848,"/size":228,"/vaddr":6442522792,"@id":"??0FeatureStateManager@details@wil@@QEAA@XZ"}
+{"/rva":275592,"/size":40,"/vaddr":6442726536,"@id":"??1RawUsageIndex@details_abi@wil@@QEAA@XZ"}
 {"/rva":665712,"/size":0,"/vaddr":6443116656,"@id":"??_C@_0BG@EICBIHDP@read?5only?5file?5system@"}
 {"/rva":663792,"/size":0,"/vaddr":6443114736,"@id":"??_C@_0BK@NDOCBPGE@no?5such?5file?5or?5directory@"}
 {"/rva":726560,"/size":0,"/vaddr":6443177504,"@id":"??_C@_0CA@ECIAAMCP@AslpFileGetChecksum?5failed?5?$FL?$CFx?$FN@"}
@@ -9,26 +9,26 @@
 {"/rva":698456,"/size":0,"/vaddr":6443149400,"@id":"??_C@_0O@IGGGPHEM@BC6H_TYPELESS@"}
 {"/rva":728560,"/size":0,"/vaddr":6443179504,"@id":"??_C@_13GEEGGHPK@?$AA?$DM@"}
 {"/rva":705512,"/size":0,"/vaddr":6443156456,"@id":"??_C@_1CA@FACHHHED@?$AAD?$AAX?$AAE?$AAn?$AAa?$AAb?$AAl?$AAe?$AAC?$AAa?$AAp?$AAt?$AAu?$AAr?$AAe@"}
-{"/rva":276256,"/size":48,"/vaddr":6442727200,"@id":"??_Gerror_category@std@@UEAAPEAXI@Z"}
-{"/rva":507248,"/size":180,"/vaddr":6442958192,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_2DListQueries@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
-{"/rva":10852,"/size":0,"/vaddr":6442461796,"@id":"?GetDirectFlipAddRefedOutput@CDXGISwapChain@@IEAA?AV?$CComPtr@UIDXGIOutput@@@ATL@@XZ"}
-{"/rva":87168,"/size":0,"/vaddr":6442538112,"@id":"?GetSize@UsageIndexProperty@details_abi@wil@@QEBA_KXZ"}
-{"/rva":279592,"/size":0,"/vaddr":6442730536,"@id":"?InternalRelease@?$ComPtr@UICompositionSurfaceBrush@Composition@UI@Windows@@@WRL@Microsoft@@IEAAKXZ"}
-{"/rva":456384,"/size":378,"/vaddr":6442907328,"@id":"?RegisterVideoMemoryBudgetChangeNotificationEvent@CDXGIAdapter@@UEAAJPEAXPEAK@Z"}
-{"/rva":101240,"/size":188,"/vaddr":6442552184,"@id":"?SubscribeToUsageFlush@FeatureStateManager@details@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z@Z"}
-{"/rva":457168,"/size":290,"/vaddr":6442908112,"@id":"?SubsequentConfigCallback@@YAJU_WNF_STATE_NAME@@KPEAU_WNF_TYPE_ID@@PEAXPEBXK@Z"}
-{"/rva":370976,"/size":0,"/vaddr":6442821920,"@id":"?UpdateHMDEmulationStatus@@YAJ_N@Z"}
-{"/rva":47532,"/size":88,"/vaddr":6442498476,"@id":"?_Erase@?$_Tree@V?$_Tmap_traits@U_LUID@@HU?$less@U_LUID@@@std@@V?$allocator@U?$pair@$$CBU_LUID@@H@std@@@3@$0A@@std@@@std@@IEAAXPEAU?$_Tree_node@U?$pair@$$CBU_LUID@@H@std@@PEAX@2@@Z"}
-{"/rva":305440,"/size":0,"/vaddr":6442756384,"@id":"?push_back@?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@QEAAX$$QEAUSOutputDesc@@@Z"}
-{"/rva":545268,"/size":172,"/vaddr":6442996212,"@id":"AslpParsePattern"}
-{"/procedure_size":67,"/rva":16608,"/size":67,"/vaddr":6442467552,"@id":"CDXGISwapChain::SetColorSpace1"}
+{"/rva":275888,"/size":48,"/vaddr":6442726832,"@id":"??_Gerror_category@std@@UEAAPEAXI@Z"}
+{"/rva":506832,"/size":180,"/vaddr":6442957776,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_2DListQueries@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
+{"/rva":15444,"/size":0,"/vaddr":6442466388,"@id":"?GetDirectFlipAddRefedOutput@CDXGISwapChain@@IEAA?AV?$CComPtr@UIDXGIOutput@@@ATL@@XZ"}
+{"/rva":70480,"/size":0,"/vaddr":6442521424,"@id":"?GetSize@UsageIndexProperty@details_abi@wil@@QEBA_KXZ"}
+{"/rva":279176,"/size":0,"/vaddr":6442730120,"@id":"?InternalRelease@?$ComPtr@UICompositionSurfaceBrush@Composition@UI@Windows@@@WRL@Microsoft@@IEAAKXZ"}
+{"/rva":455968,"/size":378,"/vaddr":6442906912,"@id":"?RegisterVideoMemoryBudgetChangeNotificationEvent@CDXGIAdapter@@UEAAJPEAXPEAK@Z"}
+{"/rva":84552,"/size":188,"/vaddr":6442535496,"@id":"?SubscribeToUsageFlush@FeatureStateManager@details@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z@Z"}
+{"/rva":456752,"/size":290,"/vaddr":6442907696,"@id":"?SubsequentConfigCallback@@YAJU_WNF_STATE_NAME@@KPEAU_WNF_TYPE_ID@@PEAXPEBXK@Z"}
+{"/rva":370560,"/size":0,"/vaddr":6442821504,"@id":"?UpdateHMDEmulationStatus@@YAJ_N@Z"}
+{"/rva":30668,"/size":88,"/vaddr":6442481612,"@id":"?_Erase@?$_Tree@V?$_Tmap_traits@U_LUID@@HU?$less@U_LUID@@@std@@V?$allocator@U?$pair@$$CBU_LUID@@H@std@@@3@$0A@@std@@@std@@IEAAXPEAU?$_Tree_node@U?$pair@$$CBU_LUID@@H@std@@PEAX@2@@Z"}
+{"/rva":305024,"/size":0,"/vaddr":6442755968,"@id":"?push_back@?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@QEAAX$$QEAUSOutputDesc@@@Z"}
+{"/rva":544852,"/size":172,"/vaddr":6442995796,"@id":"AslpParsePattern"}
+{"/procedure_size":67,"/rva":21200,"/size":67,"/vaddr":6442472144,"@id":"CDXGISwapChain::SetColorSpace1"}
 {"/rva":835064,"/size":0,"/vaddr":6443286008,"@id":"HotPatchSpareGlobal10"}
 {"/rva":669856,"/size":0,"/vaddr":6443120800,"@id":"IDXGIOutput_GetFrameStatistics_Stop"}
 {"/rva":885640,"/size":0,"/vaddr":6443336584,"@id":"__imp_UnhookWindowsHookEx"}
-{"/rva":162848,"/size":18,"/vaddr":6442613792,"@id":"__imp_load_GetWindow"}
-{"/rva":742732,"/size":0,"/vaddr":6443193676,"@id":"__real@41f80000"}
-{"/procedure_size":12,"/rva":190824,"/size":12,"/vaddr":6442641768,"@id":"`CDXGIOutput::GetDwmDescImpl'::`1'::dtor$1"}
-{"/procedure_size":52,"/rva":193637,"/size":52,"/vaddr":6442644581,"@id":"`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::catch$25"}
-{"/procedure_size":123,"/rva":50264,"/size":123,"/vaddr":6442501208,"@id":"std::_Tree<std::_Tmap_traits<std::pair<_LUID,unsigned __int64>,IDXGILightweightDevice *,std::less<std::pair<_LUID,unsigned __int64> >,std::allocator<std::pair<std::pair<_LUID,unsigned __int64> const ,IDXGILightweightDevice *> >,0> >::erase"}
-{"/procedure_size":194,"/rva":98204,"/size":194,"/vaddr":6442549148,"@id":"wil::details::FeatureImpl<__WilFeatureTraits_Feature_DXGI_eFSE_Enablement_Policy>::GetCachedFeatureEnabledState"}
+{"/rva":163136,"/size":18,"/vaddr":6442614080,"@id":"__imp_load_GetWindow"}
+{"/rva":742764,"/size":0,"/vaddr":6443193708,"@id":"__real@41f80000"}
+{"/procedure_size":12,"/rva":190440,"/size":12,"/vaddr":6442641384,"@id":"`CDXGIOutput::GetDwmDescImpl'::`1'::dtor$1"}
+{"/procedure_size":52,"/rva":193119,"/size":52,"/vaddr":6442644063,"@id":"`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::catch$25"}
+{"/procedure_size":123,"/rva":33400,"/size":123,"/vaddr":6442484344,"@id":"std::_Tree<std::_Tmap_traits<std::pair<_LUID,unsigned __int64>,IDXGILightweightDevice *,std::less<std::pair<_LUID,unsigned __int64> >,std::allocator<std::pair<std::pair<_LUID,unsigned __int64> const ,IDXGILightweightDevice *> >,0> >::erase"}
+{"/procedure_size":194,"/rva":81516,"/size":194,"/vaddr":6442532460,"@id":"wil::details::FeatureImpl<__WilFeatureTraits_Feature_DXGI_eFSE_Enablement_Policy>::GetCachedFeatureEnabledState"}
 {"/procedure_size":25,"/rva":4144,"/size":25,"/vaddr":6442455088,"@id":"wil::details::`dynamic initializer for 'g_enabledStateManager''"}
