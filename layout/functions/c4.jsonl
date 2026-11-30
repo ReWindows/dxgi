@@ -1,15 +1,15 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":348972,"/size":260,"@id":"??$StretchScanline@$0FI@$0FJ@@@YAXPEAEII0II@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":212416,"/size":50,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAF@@@VNoOp@@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@@@@@YAII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":149444,"/size":47,"@id":"??1CETWEvent_IDXGISwapChain_SetFullscreenState@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":607392,"/size":68,"@id":"??4?$unique_refcntptr@UID3D11SamplerState@@$0A@@@QEAAPEAUID3D11SamplerState@@AEAV?$CComPtr@UID3D11SamplerState@@@ATL@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":185536,"/size":32,"@id":"?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WPA@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":126864,"/size":110,"@id":"?QueryDxgGameConfigStore@@YA?AUDxgGameConfig@@PEAUIGameConfigStore@ExecutionModel@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":188768,"/size":32,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WMA@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":486208,"/size":288,"@id":"?SetRotation@CDXGISwapChain@@UEAAJW4DXGI_MODE_ROTATION@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":133808,"/size":16,"@id":"?SetVSyncInterruptControlData@CD3D12Fence@@UEAAJU_LUID@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":549008,"/size":36,"@id":"?WaitCallback@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_WAIT@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":166015,"/size":18,"@id":"__imp_load_EnumDisplayMonitors"}
-{"/cfg_edges":[],"/instructions":[],"/rva":193744,"/size":12,"@id":"`CDXGIFactory::FinalConstruct'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":348812,"/size":260,"@id":"??$StretchScanline@$0FI@$0FJ@@@YAXPEAEII0II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212608,"/size":50,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAF@@@VNoOp@@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@@@@@YAII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149972,"/size":47,"@id":"??1CETWEvent_IDXGISwapChain_SetFullscreenState@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":607152,"/size":68,"@id":"??4?$unique_refcntptr@UID3D11SamplerState@@$0A@@@QEAAPEAUID3D11SamplerState@@AEAV?$CComPtr@UID3D11SamplerState@@@ATL@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":185744,"/size":32,"@id":"?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WPA@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127312,"/size":110,"@id":"?QueryDxgGameConfigStore@@YA?AUDxgGameConfig@@PEAUIGameConfigStore@ExecutionModel@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":188976,"/size":32,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WMA@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":486048,"/size":288,"@id":"?SetRotation@CDXGISwapChain@@UEAAJW4DXGI_MODE_ROTATION@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":134336,"/size":16,"@id":"?SetVSyncInterruptControlData@CD3D12Fence@@UEAAJU_LUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":548848,"/size":36,"@id":"?WaitCallback@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_WAIT@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":166543,"/size":18,"@id":"__imp_load_EnumDisplayMonitors"}
+{"/cfg_edges":[],"/instructions":[],"/rva":194000,"/size":12,"@id":"`CDXGIFactory::FinalConstruct'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4672,"/size":12,"@id":"`dynamic initializer for 'g_CompatStringCache''"}
-{"/cfg_edges":[],"/instructions":[],"/rva":417603,"/size":44,"@id":"`std::vector<GpuPreferenceAdapterInfo,std::allocator<GpuPreferenceAdapterInfo> >::_Emplace_reallocate<GpuPreferenceAdapterInfo>'::`1'::catch$17"}
-{"/cfg_edges":[],"/instructions":[],"/rva":332946,"/size":40,"@id":"`std::vector<SOutputDesc,std::allocator<SOutputDesc> >::_Emplace_reallocate<SOutputDesc>'::`1'::catch$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":417443,"/size":44,"@id":"`std::vector<GpuPreferenceAdapterInfo,std::allocator<GpuPreferenceAdapterInfo> >::_Emplace_reallocate<GpuPreferenceAdapterInfo>'::`1'::catch$17"}
+{"/cfg_edges":[],"/instructions":[],"/rva":332786,"/size":40,"@id":"`std::vector<SOutputDesc,std::allocator<SOutputDesc> >::_Emplace_reallocate<SOutputDesc>'::`1'::catch$2"}

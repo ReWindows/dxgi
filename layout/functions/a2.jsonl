@@ -1,18 +1,18 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":304472,"/size":120,"@id":"??$ReportFailure_Hr@$01@details@wil@@YAXPEAXIPEBD110J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":125744,"/size":78,"@id":"??1?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":144328,"/size":34,"@id":"??1CFinalReleaseSentinel@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":308032,"/size":64,"@id":"??_EResultException@wil@@UEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":159760,"/size":36,"@id":"?GetDesc@CDXGISwapChainDWMLegacy@@UEAAJPEAUDXGI_SWAP_CHAIN_DESC@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":187472,"/size":32,"@id":"?GetParent@CDXGISwapChain@@WKI@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":648871,"/size":40,"@id":"AslpFileQuery16BitModuleName$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":333804,"/size":34,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2147942487>,Valid<2147942414>,Valid<2289696770>,Valid<2289696802>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,`CDXGIAdapter::EnumOutputs2'::`2'::SAPIETWHelper>::~DXGIContractHr<DXGIContract<Valid<0>,Valid<2147942487>,Valid<2147942414>,Valid<2289696770>,Valid<2289696802>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,`CDXGIAdapter::EnumOutputs2'::`2'::SAPIETWHelper>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":172580,"/size":139,"@id":"__imp_load_XboxGetMultiplaneOverlayPriority"}
-{"/cfg_edges":[],"/instructions":[],"/rva":192023,"/size":30,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIAdapter4>::SetPrivateDataHelper'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":197480,"/size":12,"@id":"`CDXGISwapChain::InitializeSwapChainState'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":195984,"/size":48,"@id":"`CDXGISwapChain::PresentImplCore'::`1'::dtor$3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":394476,"/size":12,"@id":"`CLazyModule::DCompositionInfo::DCompositionInfo'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":617007,"/size":30,"@id":"`CPaperWhiteBrightnessListener::RegisterCallback'::`1'::catch$24"}
-{"/cfg_edges":[],"/instructions":[],"/rva":192435,"/size":40,"@id":"`std::vector<DISPLAYCONFIG_MODE_INFO,std::allocator<DISPLAYCONFIG_MODE_INFO> >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$10"}
-{"/cfg_edges":[],"/instructions":[],"/rva":581278,"/size":12,"@id":"`wil::details::wnf_subscription_state<AUTOHDR_STRENGTH_WNF>::wnf_subscription_state<AUTOHDR_STRENGTH_WNF>'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":178124,"/size":208,"@id":"wil_details_FeatureReporting_ReportUsageToServiceDirect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":179012,"/size":160,"@id":"wil_details_MapReportingKind"}
+{"/cfg_edges":[],"/instructions":[],"/rva":304200,"/size":120,"@id":"??$ReportFailure_Hr@$01@details@wil@@YAXPEAXIPEBD110J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":126192,"/size":78,"@id":"??1?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":144856,"/size":34,"@id":"??1CFinalReleaseSentinel@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":307840,"/size":64,"@id":"??_EResultException@wil@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":160288,"/size":36,"@id":"?GetDesc@CDXGISwapChainDWMLegacy@@UEAAJPEAUDXGI_SWAP_CHAIN_DESC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":187680,"/size":32,"@id":"?GetParent@CDXGISwapChain@@WKI@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":648631,"/size":40,"@id":"AslpFileQuery16BitModuleName$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":333644,"/size":34,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2147942487>,Valid<2147942414>,Valid<2289696770>,Valid<2289696802>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,`CDXGIAdapter::EnumOutputs2'::`2'::SAPIETWHelper>::~DXGIContractHr<DXGIContract<Valid<0>,Valid<2147942487>,Valid<2147942414>,Valid<2289696770>,Valid<2289696802>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,`CDXGIAdapter::EnumOutputs2'::`2'::SAPIETWHelper>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":173108,"/size":139,"@id":"__imp_load_XboxGetMultiplaneOverlayPriority"}
+{"/cfg_edges":[],"/instructions":[],"/rva":192231,"/size":30,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIAdapter4>::SetPrivateDataHelper'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197736,"/size":12,"@id":"`CDXGISwapChain::InitializeSwapChainState'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196240,"/size":48,"@id":"`CDXGISwapChain::PresentImplCore'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":394316,"/size":12,"@id":"`CLazyModule::DCompositionInfo::DCompositionInfo'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":616767,"/size":30,"@id":"`CPaperWhiteBrightnessListener::RegisterCallback'::`1'::catch$24"}
+{"/cfg_edges":[],"/instructions":[],"/rva":192643,"/size":40,"@id":"`std::vector<DISPLAYCONFIG_MODE_INFO,std::allocator<DISPLAYCONFIG_MODE_INFO> >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$10"}
+{"/cfg_edges":[],"/instructions":[],"/rva":581038,"/size":12,"@id":"`wil::details::wnf_subscription_state<AUTOHDR_STRENGTH_WNF>::wnf_subscription_state<AUTOHDR_STRENGTH_WNF>'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":178428,"/size":208,"@id":"wil_details_FeatureReporting_ReportUsageToServiceDirect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":179280,"/size":160,"@id":"wil_details_MapReportingKind"}

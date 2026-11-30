@@ -3,7 +3,7 @@
 {"@id":"?InsertSwapChain@CLazyModule@@QEAAJPEAVCDXGISwapChain@@@Z","symbol_ids":["?InsertSwapChain@CLazyModule@@QEAAJPEAVCDXGISwapChain@@@Z","CLazyModule::InsertSwapChain"]}
 {"@id":"?IsCurrent@CDXGIFactory@@UEAAHXZ","symbol_ids":["?IsCurrent@CDXGIFactory@@UEAAHXZ"]}
 {"@id":"?ReleaseFrame@CDXGIOutputDuplication@@UEAAJXZ","symbol_ids":["?ReleaseFrame@CDXGIOutputDuplication@@UEAAJXZ"]}
-{"@id":"?reserve@heap_buffer@details_abi@wil@@QEAA_N_K@Z","symbol_ids":["?reserve@heap_buffer@details_abi@wil@@QEAA_N_K@Z","wil::details_abi::heap_buffer::reserve"]}
+{"@id":"?reserve@heap_buffer@details_abi@wil@@QEAA_N_K@Z","symbol_ids":["?reserve@heap_buffer@details_abi@wil@@QEAA_N_K@Z"]}
 {"@id":"McTemplateU0pqqqq_EtwEventWriteTransfer","symbol_ids":["McTemplateU0pqqqq_EtwEventWriteTransfer"]}
 {"@id":"SdbpGetProcessHistory","symbol_ids":["SdbpGetProcessHistory"]}
 {"@id":"`CDXGISwapChain::ComposePartialPresentation'::`1'::catch$8","symbol_ids":["`CDXGISwapChain::ComposePartialPresentation'::`1'::catch$8"]}

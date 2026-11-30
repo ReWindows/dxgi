@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":532384,"/size":64,"@id":"?AddRef@?$CUseCountedObject@VCD3D12Resource@@@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":532224,"/size":64,"@id":"?AddRef@?$CUseCountedObject@VCD3D12Resource@@@@UEAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":24528,"/size":163,"@id":"?CreateSurfaceInternalExtended@CDXGISwapChain@@QEAAJPEAUIDXGISwapChainInternal@@PEAUIUseCounted2@@PEBUDXGI_SURFACE_DESC@@IIIIPEAXPEBIPEAPEAUIDXGIResource@@_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":379504,"/size":320,"@id":"?GetFrameStatistics@CDXGIOutput@@UEAAJPEAUDXGI_FRAME_STATISTICS@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":403948,"/size":20,"@id":"?IsDWM@CDXGISwapChain@@QEBA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":105940,"/size":72,"@id":"?QueryInterfaceTest@@YA_NPEAUIUnknown@@AEBU_GUID@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":314832,"/size":32,"@id":"?RecordLog@details@wil@@YAHJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":188928,"/size":32,"@id":"?Release@?$CComObject@VCDXGIAdapter@@@ATL@@WEPI@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":502067,"/size":12,"@id":"`CDXGIAdapter::RegisterHardwareContentProtectionTeardownStatusEvent'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":192640,"/size":16,"@id":"`CLazyModule::CLazyModule'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":197498,"/size":34,"@id":"`MaximizedWindowedModeFullscreenEnabled'::`1'::catch$16"}
-{"/cfg_edges":[],"/instructions":[],"/rva":200688,"/size":12,"@id":"`dynamic atexit destructor for 'g_DXGKernel''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":379344,"/size":320,"@id":"?GetFrameStatistics@CDXGIOutput@@UEAAJPEAUDXGI_FRAME_STATISTICS@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":403788,"/size":20,"@id":"?IsDWM@CDXGISwapChain@@QEBA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":106388,"/size":72,"@id":"?QueryInterfaceTest@@YA_NPEAUIUnknown@@AEBU_GUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":314660,"/size":32,"@id":"?RecordLog@details@wil@@YAHJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":189136,"/size":32,"@id":"?Release@?$CComObject@VCDXGIAdapter@@@ATL@@WEPI@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":501907,"/size":12,"@id":"`CDXGIAdapter::RegisterHardwareContentProtectionTeardownStatusEvent'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":192896,"/size":16,"@id":"`CLazyModule::CLazyModule'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197754,"/size":34,"@id":"`MaximizedWindowedModeFullscreenEnabled'::`1'::catch$16"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200944,"/size":12,"@id":"`dynamic atexit destructor for 'g_DXGKernel''"}

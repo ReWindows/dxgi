@@ -9,7 +9,6 @@
 {"@id":"?SubsequentConfigCallback@@YAJU_WNF_STATE_NAME@@KPEAU_WNF_TYPE_ID@@PEAXPEBXK@Z","symbol_ids":["?SubsequentConfigCallback@@YAJU_WNF_STATE_NAME@@KPEAU_WNF_TYPE_ID@@PEAXPEBXK@Z"]}
 {"@id":"?UpdateHMDEmulationStatus@@YAJ_N@Z","symbol_ids":["?UpdateHMDEmulationStatus@@YAJ_N@Z","UpdateHMDEmulationStatus"]}
 {"@id":"AslpParsePattern","symbol_ids":["AslpParsePattern"]}
-{"@id":"Feature_Mercury_App_Restore__private_IsEnabled","symbol_ids":["Feature_Mercury_App_Restore__private_IsEnabled"]}
 {"@id":"SdbpCheckSdbCapability","symbol_ids":["SdbpCheckSdbCapability"]}
 {"@id":"__imp_load_GetWindow","symbol_ids":["__imp_load_GetWindow"]}
 {"@id":"__scrt_dllmain_crt_thread_detach","symbol_ids":["__scrt_dllmain_crt_thread_detach"]}

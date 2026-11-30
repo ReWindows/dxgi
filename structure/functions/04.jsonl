@@ -4,7 +4,7 @@
 {"@id":"?Release@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@W7EAAKXZ","symbol_ids":["?Release@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@W7EAAKXZ"]}
 {"@id":"?SampleAdapters@CDXGIFactory@@QEAAJXZ","symbol_ids":["?SampleAdapters@CDXGIFactory@@QEAAJXZ","CDXGIFactory::SampleAdapters"]}
 {"@id":"?SetFailureInfo@StoredFailureInfo@wil@@QEAAXAEBUFailureInfo@2@@Z","symbol_ids":["?SetFailureInfo@StoredFailureInfo@wil@@QEAAXAEBUFailureInfo@2@@Z"]}
-{"@id":"?SubscribeUnderLock@SubscriptionList@details_abi@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z","symbol_ids":["?SubscribeUnderLock@SubscriptionList@details_abi@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z","wil::details_abi::SubscriptionList::SubscribeUnderLock"]}
+{"@id":"?SubscribeUnderLock@SubscriptionList@details_abi@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z","symbol_ids":["?SubscribeUnderLock@SubscriptionList@details_abi@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z"]}
 {"@id":"?construct@?$manually_managed_shutdown_aware_object@VEnabledStateManager@details@wil@@@wil@@QEAAXXZ","symbol_ids":["?construct@?$manually_managed_shutdown_aware_object@VEnabledStateManager@details@wil@@@wil@@QEAAXXZ"]}
 {"@id":"IsGetProcessUIContextInformationPresent","symbol_ids":["IsGetProcessUIContextInformationPresent"]}
 {"@id":"`ATL::CComObject<CDXGIFactory>::CreateInstance'::`1'::dtor$6","symbol_ids":["`ATL::CComObject<CDXGIFactory>::CreateInstance'::`1'::dtor$6"]}

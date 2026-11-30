@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":159712,"/size":48,"@id":"?AddRef@?$CComCachedTearOffObject@VCDXGISwapChainDWMLegacy@@@ATL@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":132928,"/size":16,"@id":"?UCDestroy@CPublicUseCountWatcher@@UEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":318384,"/size":48,"@id":"?__clone@?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEBAXPEAV?$__base@$$A6A_NPEAX_K01I@Z@23@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":627588,"/size":216,"@id":"AslRegWildcardFindFirst"}
-{"/cfg_edges":[],"/instructions":[],"/rva":640992,"/size":420,"@id":"AslpFileGetChecksumAttributes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":539198,"/size":30,"@id":"`CD3D12Device::GetCaps'::`1'::catch$5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":160240,"/size":48,"@id":"?AddRef@?$CComCachedTearOffObject@VCDXGISwapChainDWMLegacy@@@ATL@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133456,"/size":16,"@id":"?UCDestroy@CPublicUseCountWatcher@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":318224,"/size":48,"@id":"?__clone@?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEBAXPEAV?$__base@$$A6A_NPEAX_K01I@Z@23@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":627348,"/size":216,"@id":"AslRegWildcardFindFirst"}
+{"/cfg_edges":[],"/instructions":[],"/rva":640752,"/size":420,"@id":"AslpFileGetChecksumAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":539038,"/size":30,"@id":"`CD3D12Device::GetCaps'::`1'::catch$5"}

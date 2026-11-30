@@ -14,3 +14,4 @@
 {"@id":"`CDXGIFactory::FinalRelease'::`1'::dtor$1","symbol_ids":["`CDXGIFactory::FinalRelease'::`1'::dtor$1"]}
 {"@id":"`CDXGIFactory::SampleAdaptersWorker'::`1'::catch$54","symbol_ids":["`CDXGIFactory::SampleAdaptersWorker'::`1'::catch$54"]}
 {"@id":"`CDXGIOutput::FindClosestMatchingMode'::`1'::dtor$0","symbol_ids":["`CDXGIOutput::FindClosestMatchingMode'::`1'::dtor$0"]}
+{"@id":"`wil::details_abi::SubscriptionList::SubscribeUnderLock'::`1'::dtor$0","symbol_ids":["`wil::details_abi::SubscriptionList::SubscribeUnderLock'::`1'::dtor$0"]}

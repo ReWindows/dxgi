@@ -6,7 +6,7 @@
 {"@id":"?GetDFlipOutput@CDXGISwapChain@@UEAAPEAUIDXGIOutput@@XZ","symbol_ids":["?GetDFlipOutput@CDXGISwapChain@@UEAAPEAUIDXGIOutput@@XZ"]}
 {"@id":"?GetFrameStatistics@CDXGISwapChain@@UEAAJPEAUDXGI_FRAME_STATISTICS@@@Z","symbol_ids":["?GetFrameStatistics@CDXGISwapChain@@UEAAJPEAUDXGI_FRAME_STATISTICS@@@Z"]}
 {"@id":"?Init@CDXGISurfaceDIBSection@@QEAAJII@Z","symbol_ids":["?Init@CDXGISurfaceDIBSection@@QEAAJII@Z"]}
-{"@id":"?QueueBackgroundUsageReporting@EnabledStateManager@details@wil@@QEAAXIPEAUwil_details_FeatureReportingCache@@@Z","symbol_ids":["?QueueBackgroundUsageReporting@EnabledStateManager@details@wil@@QEAAXIPEAUwil_details_FeatureReportingCache@@@Z","wil::details::EnabledStateManager::QueueBackgroundUsageReporting"]}
+{"@id":"?QueueBackgroundUsageReporting@EnabledStateManager@details@wil@@QEAAXIPEAUwil_details_FeatureReportingCache@@@Z","symbol_ids":["?QueueBackgroundUsageReporting@EnabledStateManager@details@wil@@QEAAXIPEAUwil_details_FeatureReportingCache@@@Z"]}
 {"@id":"?RegisterEvent@NotificationRegistry@@QEAAJPEAX_NPEAK@Z","symbol_ids":["?RegisterEvent@NotificationRegistry@@QEAAJPEAX_NPEAK@Z"]}
 {"@id":"?UnregisterOcclusionStatus@CDXGIFactory@@UEAAXK@Z","symbol_ids":["?UnregisterOcclusionStatus@CDXGIFactory@@UEAAXK@Z","CDXGIFactory::UnregisterOcclusionStatus"]}
 {"@id":"AslPathWildcardFindFirst","symbol_ids":["AslPathWildcardFindFirst"]}

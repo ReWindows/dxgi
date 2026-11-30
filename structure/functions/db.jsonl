@@ -7,3 +7,4 @@
 {"@id":"`CDXGIAdapter::RegisterHardwareContentProtectionTeardownStatusEvent'::`1'::catch$24","symbol_ids":["`CDXGIAdapter::RegisterHardwareContentProtectionTeardownStatusEvent'::`1'::catch$24"]}
 {"@id":"`CDXGISwapChain::PresentImplCore'::`1'::dtor$2","symbol_ids":["`CDXGISwapChain::PresentImplCore'::`1'::dtor$2"]}
 {"@id":"`CDXGISwapChain::SetFullscreenState'::`1'::dtor$0","symbol_ids":["`CDXGISwapChain::SetFullscreenState'::`1'::dtor$0"]}
+{"@id":"`wil::details_abi::heap_buffer::reserve'::`1'::dtor$0","symbol_ids":["`wil::details_abi::heap_buffer::reserve'::`1'::dtor$0"]}
