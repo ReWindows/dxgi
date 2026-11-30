@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":304976,"/size":72,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAAEAAB@@@V?$Valid@$0IAAHAAFH@@@V?$Valid@$0IIHKAAAB@@@VNoOp@@V5@V5@V5@V5@V5@V5@V5@V5@V5@V5@V5@V5@V5@V5@V5@@@@@YAII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":235444,"/size":120,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0MAAAAAAN@@@V?$Valid@$0MAAAACLG@@@V?$Valid@$0MAAAAABH@@@V?$Valid@$0MAAAAAAB@@@V?$Valid@$0MABOAAAC@@@V?$Valid@$0MABOADDF@@@V?$Valid@$0MABOADFM@@@V?$Valid@$0EABOADEM@@@V?$Valid@$0MABOADDJ@@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@@@@@YAII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":304800,"/size":72,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAAEAAB@@@V?$Valid@$0IAAHAAFH@@@V?$Valid@$0IIHKAAAB@@@VNoOp@@V5@V5@V5@V5@V5@V5@V5@V5@V5@V5@V5@V5@V5@V5@V5@@@@@YAII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":235476,"/size":120,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0MAAAAAAN@@@V?$Valid@$0MAAAACLG@@@V?$Valid@$0MAAAAABH@@@V?$Valid@$0MAAAAAAB@@@V?$Valid@$0MABOAAAC@@@V?$Valid@$0MABOADDF@@@V?$Valid@$0MABOADFM@@@V?$Valid@$0EABOADEM@@@V?$Valid@$0MABOADDJ@@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@@@@@YAII@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":18032,"/size":204,"@id":"?ForgetThisPrimary@CDXGIOutput@@SAXPEAV1@PEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":128464,"/size":16,"@id":"?QueryInterface@?$CComObject@VCDXGIFactory@@@ATL@@WGI@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":346464,"/size":112,"@id":"?RegisterStereoStatusWinRTDisplayPropertiesCB@CDXGIFactory@@UEAAXPEAX0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":331440,"/size":292,"@id":"?ResizeTarget@CDXGISwapChain@@UEAAJPEBUDXGI_MODE_DESC@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":335488,"/size":256,"@id":"?SetSourceRect@CDXGISwapChain@@UEAAJPEBUtagRECT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24976,"/size":152,"@id":"CreateDXGIFactory1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":301397,"/size":27,"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIFactory4>::SetPrivateDataHelper'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128496,"/size":16,"@id":"?QueryInterface@?$CComObject@VCDXGIFactory@@@ATL@@WGI@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":346352,"/size":112,"@id":"?RegisterStereoStatusWinRTDisplayPropertiesCB@CDXGIFactory@@UEAAXPEAX0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":331328,"/size":292,"@id":"?ResizeTarget@CDXGISwapChain@@UEAAJPEBUDXGI_MODE_DESC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":335376,"/size":256,"@id":"?SetSourceRect@CDXGISwapChain@@UEAAJPEBUtagRECT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24880,"/size":152,"@id":"CreateDXGIFactory1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":261349,"/size":27,"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIFactory4>::SetPrivateDataHelper'::`1'::catch$0"}

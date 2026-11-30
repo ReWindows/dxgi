@@ -2,12 +2,12 @@
 {"/rva":401120,"/size":0,"/vaddr":6442852064,"@id":"??_C@_0CL@MKIFBCLB@QueryAdapterInfo?5for?5WDDM_1_3_CA@"}
 {"/rva":436504,"/size":0,"/vaddr":6442887448,"@id":"??_C@_0L@KENAKLPD@R8G8_UNORM?$AA@"}
 {"/rva":397928,"/size":0,"/vaddr":6442848872,"@id":"??_C@_0P@FLLDBIDK@is?5a?5directory?$AA@"}
-{"/rva":314580,"/size":196,"/vaddr":6442765524,"@id":"?EmulateDirtyRectPresentVistaBlt@CDXGISwapChain@@QEAAJPEBUtagRECT@@IPEAU2@PEBUSUBRESOURCE_BLT_MAP@@_K@Z"}
-{"/rva":294080,"/size":80,"/vaddr":6442745024,"@id":"?GetContentProtection@CD3D12Device@@UEAA?AUDXGI_INTERNAL_CONTENT_PROTECTION@@XZ"}
-{"/rva":207088,"/size":0,"/vaddr":6442658032,"@id":"?UCEstablishCyclicReferences@CDXGISwapChain@@UEAAXXZ"}
-{"/rva":54128,"/size":32,"/vaddr":6442505072,"@id":"?WddmVersion@CDXGIBaseAdapter@@UEAA?AW4_QAI_DRIVERVERSION@@XZ"}
-{"/procedure_size":171,"/rva":116352,"/size":171,"/vaddr":6442567296,"@id":"CDXGISwapChain::GetContainingOutputImpl"}
+{"/rva":314404,"/size":196,"/vaddr":6442765348,"@id":"?EmulateDirtyRectPresentVistaBlt@CDXGISwapChain@@QEAAJPEBUtagRECT@@IPEAU2@PEBUSUBRESOURCE_BLT_MAP@@_K@Z"}
+{"/rva":294640,"/size":80,"/vaddr":6442745584,"@id":"?GetContentProtection@CD3D12Device@@UEAA?AUDXGI_INTERNAL_CONTENT_PROTECTION@@XZ"}
+{"/rva":207104,"/size":0,"/vaddr":6442658048,"@id":"?UCEstablishCyclicReferences@CDXGISwapChain@@UEAAXXZ"}
+{"/rva":54032,"/size":32,"/vaddr":6442504976,"@id":"?WddmVersion@CDXGIBaseAdapter@@UEAA?AW4_QAI_DRIVERVERSION@@XZ"}
+{"/procedure_size":171,"/rva":116368,"/size":171,"/vaddr":6442567312,"@id":"CDXGISwapChain::GetContainingOutputImpl"}
 {"/rva":401784,"/size":0,"/vaddr":6442852728,"@id":"_GUID_bb7e35fa_01c2_44b2_9d3f_3004ed43c937"}
-{"/procedure_size":12,"/rva":222580,"/size":12,"/vaddr":6442673524,"@id":"`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC1>'::`1'::dtor$1"}
-{"/procedure_size":12,"/rva":362073,"/size":12,"/vaddr":6442813017,"@id":"`CUseCountedObject<CD3D12Resource>::CreateInstance'::`1'::dtor$0"}
-{"/procedure_size":23,"/rva":130239,"/size":23,"/vaddr":6442581183,"@id":"`std::_Uninit_move<_D3DKMT_ADAPTERINFO * __ptr64,_D3DKMT_ADAPTERINFO * __ptr64,std::allocator<_D3DKMT_ADAPTERINFO>,_D3DKMT_ADAPTERINFO>'::`1'::catch$0"}
+{"/procedure_size":12,"/rva":222596,"/size":12,"/vaddr":6442673540,"@id":"`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC1>'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":361865,"/size":12,"/vaddr":6442812809,"@id":"`CUseCountedObject<CD3D12Resource>::CreateInstance'::`1'::dtor$0"}
+{"/procedure_size":23,"/rva":130255,"/size":23,"/vaddr":6442581199,"@id":"`std::_Uninit_move<_D3DKMT_ADAPTERINFO * __ptr64,_D3DKMT_ADAPTERINFO * __ptr64,std::allocator<_D3DKMT_ADAPTERINFO>,_D3DKMT_ADAPTERINFO>'::`1'::catch$0"}

@@ -1,12 +1,12 @@
-{"/rva":207144,"/size":0,"/vaddr":6442658088,"@id":"??1?$CDXGIUseCountedDeviceSubObjectImpl@UIDXGIIndirectSwapChain@@@@QEAA@XZ"}
+{"/rva":207160,"/size":0,"/vaddr":6442658104,"@id":"??1?$CDXGIUseCountedDeviceSubObjectImpl@UIDXGIIndirectSwapChain@@@@QEAA@XZ"}
 {"/rva":385888,"/size":0,"/vaddr":6442836832,"@id":"??_7?$CComObject@VCDXGIAdapter@@@ATL@@6BIDXGIAdapterInternal2@@@"}
 {"/rva":398280,"/size":0,"/vaddr":6442849224,"@id":"??_C@_0BG@KDKHOPCO@operation?5in?5progress?$AA@"}
 {"/rva":438400,"/size":0,"/vaddr":6442889344,"@id":"??_C@_0P@GMNKPGL@ASTC_8X8_UNORM?$AA@"}
-{"/rva":113072,"/size":0,"/vaddr":6442564016,"@id":"?GetContainingOutput@CDXGISwapChain@@UEAAJPEAPEAUIDXGIOutput@@@Z"}
-{"/rva":75952,"/size":0,"/vaddr":6442526896,"@id":"?GetFrameStatisticsDWM@CDXGISwapChain@@UEAAJPEAUDXGI_FRAME_STATISTICS_DWM@@@Z"}
+{"/rva":113088,"/size":0,"/vaddr":6442564032,"@id":"?GetContainingOutput@CDXGISwapChain@@UEAAJPEAPEAUIDXGIOutput@@@Z"}
+{"/rva":75392,"/size":0,"/vaddr":6442526336,"@id":"?GetFrameStatisticsDWM@CDXGISwapChain@@UEAAJPEAUDXGI_FRAME_STATISTICS_DWM@@@Z"}
 {"/rva":13452,"/size":0,"/vaddr":6442464396,"@id":"?IsValidSwapChainColorSpace@CDXGISwapChain@@SA_NW4DXGI_FORMAT@@W4DXGI_COLOR_SPACE_TYPE@@@Z"}
-{"/rva":337324,"/size":700,"/vaddr":6442788268,"@id":"?StretchBlt@CDXGISwapChain@@AEAAJPEAUHDC__@@0PEBUtagRECT@@IAEBU3@@Z"}
-{"/rva":274252,"/size":84,"/vaddr":6442725196,"@id":"?_Rrotate@?$_Tree@V?$_Tmap_traits@U_LUID@@_NU?$less@U_LUID@@@std@@V?$allocator@U?$pair@$$CBU_LUID@@_N@std@@@3@$0A@@std@@@std@@IEAAXPEAU?$_Tree_node@U?$pair@$$CBU_LUID@@_N@std@@PEAX@2@@Z"}
+{"/rva":337212,"/size":700,"/vaddr":6442788156,"@id":"?StretchBlt@CDXGISwapChain@@AEAAJPEAUHDC__@@0PEBUtagRECT@@IAEBU3@@Z"}
+{"/rva":274812,"/size":84,"/vaddr":6442725756,"@id":"?_Rrotate@?$_Tree@V?$_Tmap_traits@U_LUID@@_NU?$less@U_LUID@@@std@@V?$allocator@U?$pair@$$CBU_LUID@@_N@std@@@3@$0A@@std@@@std@@IEAAXPEAU?$_Tree_node@U?$pair@$$CBU_LUID@@_N@std@@PEAX@2@@Z"}
 {"/procedure_size":283,"/rva":5072,"/size":283,"/vaddr":6442456016,"@id":"CDXGIAdapter::RegisterHardwareContentProtectionTeardownStatusEvent"}
 {"/rva":425640,"/size":0,"/vaddr":6442876584,"@id":"EventProfileStop"}
 {"/rva":400624,"/size":0,"/vaddr":6442851568,"@id":"EventReCreateSwapChainBufferForHardwareProtection"}

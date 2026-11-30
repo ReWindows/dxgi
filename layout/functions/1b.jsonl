@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":316468,"/size":1791,"@id":"?FlipHybridPrimary@CDXGISwapChain@@AEAAJPEAUIDXGIResource@@IPEAU_D3DKMT_PRESENT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":54084,"/size":44,"@id":"?InternalGetAdapterDesc@CDXGIBaseAdapter@@QEAAAEBUSAdapterDesc@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42720,"/size":124,"@id":"?QIFactory@CDXGIFactory@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":133927,"/size":12,"@id":"`CDXGIFactory::CreateSwapChainImpl'::`1'::dtor$5"}
-{"/cfg_edges":[],"/instructions":[],"/rva":353702,"/size":12,"@id":"`CDXGISwapPool::PresentBlits'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":130920,"/size":34,"@id":"`CMTUseCountedObject<CDXGISwapChain>::CreateInstance'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":316292,"/size":1791,"@id":"?FlipHybridPrimary@CDXGISwapChain@@AEAAJPEAUIDXGIResource@@IPEAU_D3DKMT_PRESENT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":53988,"/size":44,"@id":"?InternalGetAdapterDesc@CDXGIBaseAdapter@@QEAAAEBUSAdapterDesc@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42624,"/size":124,"@id":"?QIFactory@CDXGIFactory@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133943,"/size":12,"@id":"`CDXGIFactory::CreateSwapChainImpl'::`1'::dtor$5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":353494,"/size":12,"@id":"`CDXGISwapPool::PresentBlits'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":130936,"/size":34,"@id":"`CMTUseCountedObject<CDXGISwapChain>::CreateInstance'::`1'::dtor$2"}

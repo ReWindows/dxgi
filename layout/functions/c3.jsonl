@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":108924,"/size":27,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAB@@@VNoOp@@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@@@USAPIETWHelper@?1??SetMatrixTransform@CDXGISwapChain@@UEAAJPEBUDXGI_MATRIX_3X2_F@@@Z@@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":365696,"/size":160,"@id":"?GetDesc@CD3D12Device@@UEAAJPEAUIDXGIResource@@PEAUDXGI_SURFACE_DESC@@PEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":296504,"/size":108,"@id":"?IsWARP@@YA_NPEAUHINSTANCE__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":133741,"/size":12,"@id":"`CDXGIFactory::MakeWindowAssociation'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":373202,"/size":19,"@id":"`CDXGILightweightDevice::~CDXGILightweightDevice'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":223412,"/size":34,"@id":"`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC>'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":137275,"/size":12,"@id":"`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":133703,"/size":32,"@id":"`std::vector<SOutputDesc,std::allocator<SOutputDesc> >::vector<SOutputDesc,std::allocator<SOutputDesc> >'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":108940,"/size":27,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAB@@@VNoOp@@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@@@USAPIETWHelper@?1??SetMatrixTransform@CDXGISwapChain@@UEAAJPEBUDXGI_MATRIX_3X2_F@@@Z@@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":365488,"/size":160,"@id":"?GetDesc@CD3D12Device@@UEAAJPEAUIDXGIResource@@PEAUDXGI_SURFACE_DESC@@PEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":297064,"/size":108,"@id":"?IsWARP@@YA_NPEAUHINSTANCE__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133757,"/size":12,"@id":"`CDXGIFactory::MakeWindowAssociation'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":372930,"/size":19,"@id":"`CDXGILightweightDevice::~CDXGILightweightDevice'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":223428,"/size":34,"@id":"`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC>'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":137291,"/size":12,"@id":"`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133719,"/size":32,"@id":"`std::vector<SOutputDesc,std::allocator<SOutputDesc> >::vector<SOutputDesc,std::allocator<SOutputDesc> >'::`1'::catch$0"}

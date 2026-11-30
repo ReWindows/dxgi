@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":233360,"/size":192,"@id":"??$WritePixel@$0FH@@@YAXPEAEPEBM@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":129136,"/size":16,"@id":"?UCAddUse@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":20592,"/size":158,"@id":"?ValidModeDesc@@YA_NPEAUDXGI_MODE_DESC1@@PEAUIDXGIDeviceInternal3@@PEBDPEAUIDXGIFactory@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":304076,"/size":144,"@id":"?_Reserve@?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@IEAAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":262132,"/size":108,"@id":"?erase@?$vector@UDISPLAYCONFIG_MODE_INFO@@V?$allocator@UDISPLAYCONFIG_MODE_INFO@@@std@@@std@@QEAA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@UDISPLAYCONFIG_MODE_INFO@@@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@UDISPLAYCONFIG_MODE_INFO@@@std@@@std@@@2@0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":122052,"/size":164,"@id":"_onexit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":233392,"/size":192,"@id":"??$WritePixel@$0FH@@@YAXPEAEPEBM@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129552,"/size":16,"@id":"?UCAddUse@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20496,"/size":158,"@id":"?ValidModeDesc@@YA_NPEAUDXGI_MODE_DESC1@@PEAUIDXGIDeviceInternal3@@PEBDPEAUIDXGIFactory@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":303900,"/size":144,"@id":"?_Reserve@?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@IEAAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":262692,"/size":108,"@id":"?erase@?$vector@UDISPLAYCONFIG_MODE_INFO@@V?$allocator@UDISPLAYCONFIG_MODE_INFO@@@std@@@std@@QEAA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@UDISPLAYCONFIG_MODE_INFO@@@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@UDISPLAYCONFIG_MODE_INFO@@@std@@@std@@@2@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":122068,"/size":164,"@id":"_onexit"}

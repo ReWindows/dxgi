@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":109732,"/size":74,"@id":"??1_com_error@@UEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":129160,"/size":40,"@id":"?BackBufferSizedRect@CDXGISwapChain@@QEBA?AUtagRECT@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":207332,"/size":156,"@id":"?CheckPowerState@CDXGIOutput@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":124496,"/size":32,"@id":"__imp_load_GetWindowRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":334563,"/size":12,"@id":"`CDXGISwapChain::SetDecodeBuffer'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":135200,"/size":12,"@id":"`CDXGISwapChain::UnbindFromDwm'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":109748,"/size":74,"@id":"??1_com_error@@UEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129176,"/size":40,"@id":"?BackBufferSizedRect@CDXGISwapChain@@QEBA?AUtagRECT@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207348,"/size":156,"@id":"?CheckPowerState@CDXGIOutput@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":124512,"/size":32,"@id":"__imp_load_GetWindowRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":334451,"/size":12,"@id":"`CDXGISwapChain::SetDecodeBuffer'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":135198,"/size":12,"@id":"`CDXGISwapChain::UnbindFromDwm'::`1'::dtor$1"}

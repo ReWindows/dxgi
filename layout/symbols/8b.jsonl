@@ -1,13 +1,13 @@
-{"/rva":237284,"/size":232,"/vaddr":6442688228,"@id":"??0CETWEvent_IDXGIOutput_GetGammaControl@@QEAA@PEAXPEBUDXGI_GAMMA_CONTROL@@@Z"}
+{"/rva":237316,"/size":232,"/vaddr":6442688260,"@id":"??0CETWEvent_IDXGIOutput_GetGammaControl@@QEAA@PEAXPEBUDXGI_GAMMA_CONTROL@@@Z"}
 {"/rva":397704,"/size":0,"/vaddr":6442848648,"@id":"??_C@_0BB@IECNJNOI@connection?5reset?$AA@"}
 {"/rva":436112,"/size":0,"/vaddr":6442887056,"@id":"??_C@_0BC@FNLKHIFC@R8G8B8A8_TYPELESS?$AA@"}
 {"/rva":390456,"/size":0,"/vaddr":6442841400,"@id":"??_C@_0CA@GKGEJDCB@GetRealPtrPtrCreateDXGIFactory1?$AA@"}
 {"/rva":431680,"/size":0,"/vaddr":6442882624,"@id":"??_C@_0DN@HLLAFLFA@Factory?5creation?5failed?3?5DXGIDeb@"}
-{"/rva":127680,"/size":0,"/vaddr":6442578624,"@id":"?AddRef@?$CComObject@VCDXGIAdapter@@@ATL@@UEAAKXZ"}
-{"/rva":120224,"/size":48,"/vaddr":6442571168,"@id":"?_Syserror_map@std@@YAPEBDH@Z"}
+{"/rva":127728,"/size":0,"/vaddr":6442578672,"@id":"?AddRef@?$CComObject@VCDXGIAdapter@@@ATL@@UEAAKXZ"}
+{"/rva":120240,"/size":48,"/vaddr":6442571184,"@id":"?_Syserror_map@std@@YAPEBDH@Z"}
 {"/rva":426024,"/size":0,"/vaddr":6442876968,"@id":"EventGetMultiplaneOverlayCaps"}
 {"/rva":381504,"/size":0,"/vaddr":6442832448,"@id":"__imp_FreeLibrary"}
-{"/procedure_size":12,"/rva":369566,"/size":12,"/vaddr":6442820510,"@id":"`CD3D12Device::PresentExtended'::`1'::dtor$3"}
-{"/procedure_size":12,"/rva":130028,"/size":12,"/vaddr":6442580972,"@id":"`CDXGISwapChain::GetFrameStatisticsCore'::`1'::dtor$1"}
-{"/procedure_size":12,"/rva":135134,"/size":12,"/vaddr":6442586078,"@id":"`CDXGISwapChain::InitDirectFlip'::`1'::dtor$0"}
-{"/procedure_size":32,"/rva":132651,"/size":32,"/vaddr":6442583595,"@id":"`std::_List_alloc<0,std::_List_base_types<CDXGISwapChain * __ptr64,std::allocator<CDXGISwapChain * __ptr64> > >::_Buynode0'::`1'::catch$0"}
+{"/procedure_size":12,"/rva":369358,"/size":12,"/vaddr":6442820302,"@id":"`CD3D12Device::PresentExtended'::`1'::dtor$3"}
+{"/procedure_size":12,"/rva":130044,"/size":12,"/vaddr":6442580988,"@id":"`CDXGISwapChain::GetFrameStatisticsCore'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":136540,"/size":12,"/vaddr":6442587484,"@id":"`CDXGISwapChain::InitDirectFlip'::`1'::dtor$0"}
+{"/procedure_size":32,"/rva":132667,"/size":32,"/vaddr":6442583611,"@id":"`std::_List_alloc<0,std::_List_base_types<CDXGISwapChain * __ptr64,std::allocator<CDXGISwapChain * __ptr64> > >::_Buynode0'::`1'::catch$0"}

@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":19280,"/size":86,"@id":"??0CETWEvent_IDXGISwapChain_ResizeBuffers@@QEAA@PEAXIIIW4DXGI_FORMAT@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26784,"/size":64,"@id":"??_E?$CComObject@VCDXGIOutput@@@ATL@@UEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39820,"/size":114,"@id":"?CreateInstance@?$CComObject@VCDXGIAdapter@@@ATL@@SAJPEAPEAV12@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48252,"/size":1073,"@id":"?LoadThunks@CDXGIBaseAdapter@@IEAA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":128528,"/size":16,"@id":"?QueryInterface@?$CComObject@VCDXGIFactory@@@ATL@@WII@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":220528,"/size":88,"@id":"?_Reinsert@?$_Hash@V?$_Umap_traits@USGuid@@VCPrivateData@@V?$_Uhash_compare@USGuid@@V?$hash@USGuid@@@std@@U?$equal_to@USGuid@@@3@@std@@V?$allocator@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@4@$0A@@std@@@std@@IEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":122368,"/size":64,"@id":"__raise_securityfailure"}
-{"/cfg_edges":[],"/instructions":[],"/rva":294062,"/size":12,"@id":"`CDXGIFactory::GetAllFrontBuffers'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19184,"/size":86,"@id":"??0CETWEvent_IDXGISwapChain_ResizeBuffers@@QEAA@PEAXIIIW4DXGI_FORMAT@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26688,"/size":64,"@id":"??_E?$CComObject@VCDXGIOutput@@@ATL@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39724,"/size":114,"@id":"?CreateInstance@?$CComObject@VCDXGIAdapter@@@ATL@@SAJPEAPEAV12@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48156,"/size":1073,"@id":"?LoadThunks@CDXGIBaseAdapter@@IEAA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128560,"/size":16,"@id":"?QueryInterface@?$CComObject@VCDXGIFactory@@@ATL@@WII@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":220544,"/size":88,"@id":"?_Reinsert@?$_Hash@V?$_Umap_traits@USGuid@@VCPrivateData@@V?$_Uhash_compare@USGuid@@V?$hash@USGuid@@@std@@U?$equal_to@USGuid@@@3@@std@@V?$allocator@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@4@$0A@@std@@@std@@IEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":122384,"/size":64,"@id":"__raise_securityfailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":294622,"/size":12,"@id":"`CDXGIFactory::GetAllFrontBuffers'::`1'::dtor$0"}

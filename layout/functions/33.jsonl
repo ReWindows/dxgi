@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":235232,"/size":86,"@id":"??$_Uninit_move@PEAUDISPLAYCONFIG_PATH_INFO@@PEAU1@V?$allocator@UDISPLAYCONFIG_PATH_INFO@@@std@@U1@@std@@YAPEAUDISPLAYCONFIG_PATH_INFO@@PEAU1@00AEAU?$_Wrap_alloc@V?$allocator@UDISPLAYCONFIG_PATH_INFO@@@std@@@0@0U_Nonscalar_ptr_iterator_tag@0@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":267708,"/size":140,"@id":"?DXGI_SDK_MSG_CORE@@YAXPEAUIDXGIDebugProducer@@W4DXGI_Message_Id@@PEAD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":68316,"/size":512,"@id":"?FinalRelease@CDXGIFactory@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35708,"/size":36,"@id":"?GetAdapterHandle@CDXGIOutput@@QEAAIXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":296684,"/size":212,"@id":"?IsWindowTransparent@@YAHPEAUHWND__@@PEAUtagWINDOWINFO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":235264,"/size":86,"@id":"??$_Uninit_move@PEAUDISPLAYCONFIG_PATH_INFO@@PEAU1@V?$allocator@UDISPLAYCONFIG_PATH_INFO@@@std@@U1@@std@@YAPEAUDISPLAYCONFIG_PATH_INFO@@PEAU1@00AEAU?$_Wrap_alloc@V?$allocator@UDISPLAYCONFIG_PATH_INFO@@@std@@@0@0U_Nonscalar_ptr_iterator_tag@0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":268268,"/size":140,"@id":"?DXGI_SDK_MSG_CORE@@YAXPEAUIDXGIDebugProducer@@W4DXGI_Message_Id@@PEAD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":68220,"/size":512,"@id":"?FinalRelease@CDXGIFactory@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35612,"/size":36,"@id":"?GetAdapterHandle@CDXGIOutput@@QEAAIXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":297244,"/size":212,"@id":"?IsWindowTransparent@@YAHPEAUHWND__@@PEAUtagWINDOWINFO@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":19088,"/size":60,"@id":"__delayLoadHelper2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":120320,"/size":52,"@id":"pre_c_init"}
+{"/cfg_edges":[],"/instructions":[],"/rva":120336,"/size":52,"@id":"pre_c_init"}

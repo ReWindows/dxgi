@@ -1,14 +1,14 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":223856,"/size":96,"@id":"??$Sample@$0FH@@@YAXPEAEPEAM@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":358344,"/size":220,"@id":"??0CD3DX11ON12_RESOURCE_DESC_FROM11@@QEAA@AEBUD3D11_TEXTURE2D_DESC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":224096,"/size":96,"@id":"??$Sample@$0FH@@@YAXPEAEPEAM@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":358136,"/size":220,"@id":"??0CD3DX11ON12_RESOURCE_DESC_FROM11@@QEAA@AEBUD3D11_TEXTURE2D_DESC@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":15612,"/size":281,"@id":"??1HybridInfo@CDXGISwapChain@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":127728,"/size":16,"@id":"?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WFA@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":127760,"/size":16,"@id":"?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WGA@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":266780,"/size":208,"@id":"?CheckDxgiDebugDll@@YAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45152,"/size":718,"@id":"?CheckInterfaceSupport@CDXGIAdapter@@UEAAJAEBU_GUID@@PEAT_LARGE_INTEGER@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":138077,"/size":84,"@id":"__DllMainCRTStartup$filt$4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":133753,"/size":12,"@id":"`CDXGIFactory::MakeWindowAssociation'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":301385,"/size":12,"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIFactory4>::SetPrivateDataHelper'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127760,"/size":16,"@id":"?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WFA@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127792,"/size":16,"@id":"?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WGA@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":267340,"/size":208,"@id":"?CheckDxgiDebugDll@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45056,"/size":718,"@id":"?CheckInterfaceSupport@CDXGIAdapter@@UEAAJAEBU_GUID@@PEAT_LARGE_INTEGER@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138093,"/size":84,"@id":"__DllMainCRTStartup$filt$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133769,"/size":12,"@id":"`CDXGIFactory::MakeWindowAssociation'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":261337,"/size":12,"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIFactory4>::SetPrivateDataHelper'::`1'::dtor$3"}
 {"/cfg_edges":[],"/instructions":[],"/rva":136422,"/size":12,"@id":"`CDXGISwapChain::BindToDwm'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":130642,"/size":19,"@id":"`CDXGISwapChain::HybridInfo::~HybridInfo'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":136572,"/size":12,"@id":"`CLazyModule::CLazyModule'::`1'::dtor$8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":136924,"/size":32,"@id":"`std::_List_alloc<0,std::_List_base_types<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo>,std::allocator<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo> > > >::_Buynode0'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":130658,"/size":19,"@id":"`CDXGISwapChain::HybridInfo::~HybridInfo'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":136590,"/size":12,"@id":"`CLazyModule::CLazyModule'::`1'::dtor$8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":136940,"/size":32,"@id":"`std::_List_alloc<0,std::_List_base_types<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo>,std::allocator<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo> > > >::_Buynode0'::`1'::catch$0"}

@@ -5,12 +5,12 @@
 {"/rva":401024,"/size":0,"/vaddr":6442851968,"@id":"??_C@_0CJ@MDAFCIPD@QueryAdapterInfo?5for?5segment?5siz@"}
 {"/rva":431744,"/size":0,"/vaddr":6442882688,"@id":"??_C@_0N@LPBABFEB@IDXGIFactory?$AA@"}
 {"/rva":6304,"/size":0,"/vaddr":6442457248,"@id":"?CheckPresentDurationSupport@CDXGISwapChain@@UEAAJIPEAI0@Z"}
-{"/rva":299788,"/size":36,"/vaddr":6442750732,"@id":"?QueryHybridVetoList@@YAHXZ"}
-{"/rva":370864,"/size":112,"/vaddr":6442821808,"@id":"?SetDisplayMode@CD3D12Device@@UEAAJPEAUIDXGIResource@@@Z"}
-{"/rva":40208,"/size":32,"/vaddr":6442491152,"@id":"?Unlock@CAtlModule@ATL@@UEAAJXZ"}
+{"/rva":300348,"/size":36,"/vaddr":6442751292,"@id":"?QueryHybridVetoList@@YAHXZ"}
+{"/rva":370592,"/size":112,"/vaddr":6442821536,"@id":"?SetDisplayMode@CD3D12Device@@UEAAJPEAUIDXGIResource@@@Z"}
+{"/rva":40112,"/size":32,"/vaddr":6442491056,"@id":"?Unlock@CAtlModule@ATL@@UEAAJXZ"}
 {"/procedure_size":25,"/rva":4288,"/size":25,"/vaddr":6442455232,"@id":"ATL::`dynamic initializer for '_AtlBaseModule''"}
 {"/rva":495896,"/size":0,"/vaddr":6442946840,"@id":"_CT??_R0?AVlength_error@std@@@8??0length_error@std@@QEAA@AEBV01@@Z24"}
 {"/rva":422867,"/size":0,"/vaddr":6442873811,"@id":"_TraceLoggingMetadataEnd"}
-{"/procedure_size":12,"/rva":293257,"/size":12,"/vaddr":6442744201,"@id":"`FullscreenWatchdogThreadWorker'::`1'::dtor$0"}
-{"/procedure_size":35,"/rva":130046,"/size":35,"/vaddr":6442580990,"@id":"`std::_Tree<std::_Tmap_traits<_LUID,bool,std::less<_LUID>,std::allocator<std::pair<_LUID const ,bool> >,0> >::_Insert_hint<std::pair<_LUID const ,bool> & __ptr64,std::_Tree_node<std::pair<_LUID const ,bool>,void * __ptr64> * __ptr64>'::`1'::catch$0"}
-{"/procedure_size":12,"/rva":279527,"/size":12,"/vaddr":6442730471,"@id":"`std::_Unguarded_partition<SAdapterDesc * __ptr64>'::`1'::dtor$2"}
+{"/procedure_size":12,"/rva":293817,"/size":12,"/vaddr":6442744761,"@id":"`FullscreenWatchdogThreadWorker'::`1'::dtor$0"}
+{"/procedure_size":35,"/rva":130062,"/size":35,"/vaddr":6442581006,"@id":"`std::_Tree<std::_Tmap_traits<_LUID,bool,std::less<_LUID>,std::allocator<std::pair<_LUID const ,bool> >,0> >::_Insert_hint<std::pair<_LUID const ,bool> & __ptr64,std::_Tree_node<std::pair<_LUID const ,bool>,void * __ptr64> * __ptr64>'::`1'::catch$0"}
+{"/procedure_size":12,"/rva":280087,"/size":12,"/vaddr":6442731031,"@id":"`std::_Unguarded_partition<SAdapterDesc * __ptr64>'::`1'::dtor$2"}

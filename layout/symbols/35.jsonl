@@ -1,16 +1,16 @@
-{"/rva":230660,"/size":156,"/vaddr":6442681604,"@id":"??$StretchScanline@$0FJ@$0BI@@@YAXPEAEII0II@Z"}
+{"/rva":230440,"/size":156,"/vaddr":6442681384,"@id":"??$StretchScanline@$0FJ@$0BI@@@YAXPEAEII0II@Z"}
 {"/rva":392752,"/size":0,"/vaddr":6442843696,"@id":"??_7CModule@@6B@"}
-{"/rva":127904,"/size":16,"/vaddr":6442578848,"@id":"?AddRef@?$CMTUseCountedObject@VCDXGISwapChain@@@@WDA@EAAKXZ"}
-{"/rva":375852,"/size":134,"/vaddr":6442826796,"@id":"?FlushDevice@CDXGIIndirectSwapChain@@AEAAXXZ"}
-{"/rva":129312,"/size":0,"/vaddr":6442580256,"@id":"?GetContextResolver@CD3D12Device@@UEAAJPEAPEAX@Z"}
-{"/procedure_size":718,"/rva":45152,"/size":718,"/vaddr":6442496096,"@id":"CDXGIAdapter::CheckInterfaceSupport"}
+{"/rva":127936,"/size":16,"/vaddr":6442578880,"@id":"?AddRef@?$CMTUseCountedObject@VCDXGISwapChain@@@@WDA@EAAKXZ"}
+{"/rva":375580,"/size":134,"/vaddr":6442826524,"@id":"?FlushDevice@CDXGIIndirectSwapChain@@AEAAXXZ"}
+{"/rva":127456,"/size":0,"/vaddr":6442578400,"@id":"?GetContextResolver@CD3D12Device@@UEAAJPEAPEAX@Z"}
+{"/procedure_size":718,"/rva":45056,"/size":718,"/vaddr":6442496000,"@id":"CDXGIAdapter::CheckInterfaceSupport"}
 {"/procedure_size":324,"/rva":13120,"/size":324,"/vaddr":6442464064,"@id":"CDXGIOutput::CheckOverlayColorSpaceSupport"}
-{"/procedure_size":47,"/rva":118444,"/size":47,"/vaddr":6442569388,"@id":"DXGI_SDK_MSG"}
+{"/procedure_size":47,"/rva":118460,"/size":47,"/vaddr":6442569404,"@id":"DXGI_SDK_MSG"}
 {"/rva":425736,"/size":0,"/vaddr":6442876680,"@id":"IDXGISwapChain_GetMaximumFrameLatency_Start"}
 {"/rva":424456,"/size":0,"/vaddr":6442875400,"@id":"IDXGISwapChain_ResizeTarget_Start"}
 {"/rva":496320,"/size":0,"/vaddr":6442947264,"@id":"_TI1J"}
 {"/rva":381328,"/size":0,"/vaddr":6442832272,"@id":"__imp_GetLastError"}
-{"/procedure_size":12,"/rva":301373,"/size":12,"/vaddr":6442752317,"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGILightweightDevice>::SetPrivateDataHelper'::`1'::dtor$2"}
+{"/procedure_size":12,"/rva":261325,"/size":12,"/vaddr":6442712269,"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGILightweightDevice>::SetPrivateDataHelper'::`1'::dtor$2"}
 {"/procedure_size":12,"/rva":136380,"/size":12,"/vaddr":6442587324,"@id":"`CDXGISwapChain::FinalConstruct'::`1'::dtor$5"}
-{"/procedure_size":51,"/rva":133240,"/size":51,"/vaddr":6442584184,"@id":"`std::_Uninit_move<SAdapterDesc * __ptr64,SAdapterDesc * __ptr64,std::allocator<SAdapterDesc>,SAdapterDesc>'::`1'::catch$0"}
+{"/procedure_size":51,"/rva":133256,"/size":51,"/vaddr":6442584200,"@id":"`std::_Uninit_move<SAdapterDesc * __ptr64,SAdapterDesc * __ptr64,std::allocator<SAdapterDesc>,SAdapterDesc>'::`1'::catch$0"}
 {"/rva":540936,"/size":0,"/vaddr":6442991880,"@id":"ext-ms-win-dwmapidxgi-ext-l1-1-0_NULL_THUNK_DATA_DLA"}

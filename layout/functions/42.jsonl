@@ -1,14 +1,14 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":121716,"/size":112,"@id":"??_M@YAXPEAX_KHP6AX0@Z@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":129616,"/size":16,"@id":"?AddRef@?$CUseCountedObject@VCD3D12Resource@@@@W7EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":121732,"/size":112,"@id":"??_M@YAXPEAX_KHP6AX0@Z@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129632,"/size":16,"@id":"?AddRef@?$CUseCountedObject@VCD3D12Resource@@@@W7EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":13904,"/size":128,"@id":"?AddRef@CPublicUseCountWatcher@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":57540,"/size":89,"@id":"?Class@SAdapterDesc@@QEBA?AW4ADAPTER_CLASS@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":96032,"/size":399,"@id":"?CreateProxiesAndActivateFlip@CDXGISwapChain@@IEAAXPEBI_N1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":267552,"/size":156,"@id":"?DXGIRevertToSxS@@YAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31144,"/size":126,"@id":"?FindClosestMatchingModeValidate@CDXGIOutput@@QEAAXPEBXPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":295424,"/size":272,"@id":"?GetPrivateData@?$CDXGIUseCountedObjectImpl@UILockOwner@@UIDXGIIndirectSwapChain@@@@UEAAJAEBU_GUID@@PEAIPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":367740,"/size":1750,"@id":"?PresentExtended@CD3D12Device@@QEAAJPEBUDXGI_PRESENTSURFACE@@PEBQEAUIDXGIResource@@IPEAU3@PEAXIIPEAHPEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":128624,"/size":16,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChain@@@@WEA@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":74784,"/size":297,"@id":"?SetMatrixTransform@CDXGISwapChain@@UEAAJPEBUDXGI_MATRIX_3X2_F@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":357827,"/size":16,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":270965,"/size":27,"@id":"`CModule::SDKLoadLibraryW'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":138720,"/size":15,"@id":"`dynamic atexit destructor for 'std::_Error_objects<int>::_Generic_object''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57444,"/size":89,"@id":"?Class@SAdapterDesc@@QEBA?AW4ADAPTER_CLASS@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":95472,"/size":399,"@id":"?CreateProxiesAndActivateFlip@CDXGISwapChain@@IEAAXPEBI_N1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":268112,"/size":156,"@id":"?DXGIRevertToSxS@@YAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31048,"/size":126,"@id":"?FindClosestMatchingModeValidate@CDXGIOutput@@QEAAXPEBXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":295984,"/size":272,"@id":"?GetPrivateData@?$CDXGIUseCountedObjectImpl@UILockOwner@@UIDXGIIndirectSwapChain@@@@UEAAJAEBU_GUID@@PEAIPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":367532,"/size":1750,"@id":"?PresentExtended@CD3D12Device@@QEAAJPEBUDXGI_PRESENTSURFACE@@PEBQEAUIDXGIResource@@IPEAU3@PEAXIIPEAHPEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128656,"/size":16,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChain@@@@WEA@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":74224,"/size":297,"@id":"?SetMatrixTransform@CDXGISwapChain@@UEAAJPEBUDXGI_MATRIX_3X2_F@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":357619,"/size":16,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":271525,"/size":27,"@id":"`CModule::SDKLoadLibraryW'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138736,"/size":15,"@id":"`dynamic atexit destructor for 'std::_Error_objects<int>::_Generic_object''"}

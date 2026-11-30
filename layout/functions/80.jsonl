@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":211836,"/size":124,"@id":"?ConvertNTStatusToHResult@CDXGIOutputDuplication@@AEAAJJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":54192,"/size":262,"@id":"?GetParent@CDXGIBaseAdapter@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":127504,"/size":16,"@id":"?Release@?$CComObject@VCDXGIOutput@@@ATL@@WDI@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":301373,"/size":12,"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIFactory4>::SetPrivateDataHelper'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":353678,"/size":12,"@id":"`CDXGISwapPool::PresentBlits'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":138463,"/size":44,"@id":"``eh vector destructor iterator''::`1'::fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":136848,"/size":32,"@id":"`std::_List_alloc<0,std::_List_base_types<CDXGIFactory * __ptr64,std::allocator<CDXGIFactory * __ptr64> > >::_Buynode0'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211852,"/size":124,"@id":"?ConvertNTStatusToHResult@CDXGIOutputDuplication@@AEAAJJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":54096,"/size":262,"@id":"?GetParent@CDXGIBaseAdapter@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127520,"/size":16,"@id":"?Release@?$CComObject@VCDXGIOutput@@@ATL@@WDI@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":261325,"/size":12,"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIFactory4>::SetPrivateDataHelper'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":353470,"/size":12,"@id":"`CDXGISwapPool::PresentBlits'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138479,"/size":44,"@id":"``eh vector destructor iterator''::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":136864,"/size":32,"@id":"`std::_List_alloc<0,std::_List_base_types<CDXGIFactory * __ptr64,std::allocator<CDXGIFactory * __ptr64> > >::_Buynode0'::`1'::catch$0"}

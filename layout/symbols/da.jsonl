@@ -1,8 +1,8 @@
-{"/rva":232140,"/size":276,"/vaddr":6442683084,"@id":"??$StretchScanline@$0FL@$0FL@@@YAXPEAEII0II@Z"}
+{"/rva":228228,"/size":272,"/vaddr":6442679172,"@id":"??$StretchScanline@$0FL@$0FL@@@YAXPEAEII0II@Z"}
 {"/rva":435536,"/size":0,"/vaddr":6442886480,"@id":"??_C@_07NFANNNEC@UNKNOWN?$AA@"}
 {"/rva":438600,"/size":0,"/vaddr":6442889544,"@id":"??_C@_0BA@IKOBHMMP@ASTC_10X6_FLOAT?$AA@"}
-{"/rva":377520,"/size":32,"/vaddr":6442828464,"@id":"?QueryInterface@?$CComObject@VCDXGILightweightDevice@@@ATL@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":56588,"/size":128,"/vaddr":6442507532,"@id":"?StringCchCopyW@@YAJPEAG_KPEBG@Z"}
+{"/rva":377616,"/size":32,"/vaddr":6442828560,"@id":"?QueryInterface@?$CComObject@VCDXGILightweightDevice@@@ATL@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":56492,"/size":128,"/vaddr":6442507436,"@id":"?StringCchCopyW@@YAJPEAG_KPEBG@Z"}
 {"/rva":518936,"/size":0,"/vaddr":6442969880,"@id":"?g_ShimmedAppCompatString@@3PEBDEB"}
 {"/procedure_size":205,"/rva":6080,"/size":205,"/vaddr":6442457024,"@id":"CDXGISwapChain::CheckDirectFlipSupport"}
 {"/rva":400368,"/size":0,"/vaddr":6442851312,"@id":"IDXGISwapChain_Present_Start"}
@@ -10,8 +10,8 @@
 {"/rva":500088,"/size":0,"/vaddr":6442951032,"@id":"__NULL_IMPORT_DESCRIPTOR"}
 {"/rva":381552,"/size":0,"/vaddr":6442832496,"@id":"__imp_GetModuleFileNameA"}
 {"/rva":399504,"/size":0,"/vaddr":6442850448,"@id":"__sz_GDI32_dll"}
-{"/rva":124080,"/size":128,"/vaddr":6442575024,"@id":"__tailMerge_ext_ms_win_rtcore_ntuser_dpi_l1_1_0_dll"}
+{"/rva":124096,"/size":128,"/vaddr":6442575040,"@id":"__tailMerge_ext_ms_win_rtcore_ntuser_dpi_l1_1_0_dll"}
 {"/rva":412576,"/size":0,"/vaddr":6442863520,"@id":"__xmm@00000001000000010000000100000001"}
-{"/procedure_size":12,"/rva":302121,"/size":12,"/vaddr":6442753065,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGIIndirectSwapChain>::SetPrivateDataHelper'::`1'::dtor$3"}
-{"/procedure_size":32,"/rva":273878,"/size":32,"/vaddr":6442724822,"@id":"`std::vector<unsigned __int64,std::allocator<unsigned __int64> >::_Reallocate'::`1'::catch$0"}
-{"/procedure_size":24,"/rva":108288,"/size":24,"/vaddr":6442559232,"@id":"dxgi_check<DXGIContract<Valid<0>,Valid<2147942414>,Valid<2147942405>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp> >"}
+{"/procedure_size":12,"/rva":301945,"/size":12,"/vaddr":6442752889,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGIIndirectSwapChain>::SetPrivateDataHelper'::`1'::dtor$3"}
+{"/procedure_size":32,"/rva":274438,"/size":32,"/vaddr":6442725382,"@id":"`std::vector<unsigned __int64,std::allocator<unsigned __int64> >::_Reallocate'::`1'::catch$0"}
+{"/procedure_size":24,"/rva":108208,"/size":24,"/vaddr":6442559152,"@id":"dxgi_check<DXGIContract<Valid<0>,Valid<2147942414>,Valid<2147942405>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp> >"}

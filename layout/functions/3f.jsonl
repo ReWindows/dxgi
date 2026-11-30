@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":221888,"/size":16,"@id":"??$EqualDMF@$0A@@@YA_NAEBVCDXGIModeDesc@@0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":106920,"/size":48,"@id":"??1?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGIFactory4@@@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":378992,"/size":232,"@id":"?LogCreateSwapChainForCoreWindowEvent@CDXGITelemetryHelper@@QEAAXPEBUDXGI_SWAP_CHAIN_DESC1@@PEAPEAUIDXGISwapChain1@@J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":61280,"/size":105,"@id":"?_Buy@?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@IEAA_N_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":221904,"/size":16,"@id":"??$EqualDMF@$0A@@@YA_NAEBVCDXGIModeDesc@@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":106840,"/size":48,"@id":"??1?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGIFactory4@@@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":379040,"/size":232,"@id":"?LogCreateSwapChainForCoreWindowEvent@CDXGITelemetryHelper@@QEAAXPEBUDXGI_SWAP_CHAIN_DESC1@@PEAPEAUIDXGISwapChain1@@J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":61184,"/size":105,"@id":"?_Buy@?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@IEAA_N_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":136368,"/size":12,"@id":"`CDXGISwapChain::FinalConstruct'::`1'::dtor$4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":136584,"/size":16,"@id":"`CLazyModule::CLazyModule'::`1'::dtor$9"}
-{"/cfg_edges":[],"/instructions":[],"/rva":130125,"/size":32,"@id":"`std::_Tree_buy<std::pair<_LUID const ,bool>,std::allocator<std::pair<_LUID const ,bool> > >::_Buynode<std::pair<_LUID,bool> >'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":136602,"/size":16,"@id":"`CLazyModule::CLazyModule'::`1'::dtor$9"}
+{"/cfg_edges":[],"/instructions":[],"/rva":130141,"/size":32,"@id":"`std::_Tree_buy<std::pair<_LUID const ,bool>,std::allocator<std::pair<_LUID const ,bool> > >::_Buynode<std::pair<_LUID,bool> >'::`1'::catch$0"}

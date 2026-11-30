@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":223952,"/size":80,"@id":"??$Sample@$0FI@@@YAXPEAEPEAM@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":347932,"/size":66,"@id":"??$_Uninit_move@PEAU_D3DKMT_SCATTERBLT@@PEAU1@V?$allocator@U_D3DKMT_SCATTERBLT@@@std@@U1@@std@@YAPEAU_D3DKMT_SCATTERBLT@@PEAU1@00AEAU?$_Wrap_alloc@V?$allocator@U_D3DKMT_SCATTERBLT@@@std@@@0@0U_Nonscalar_ptr_iterator_tag@0@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":349240,"/size":28,"@id":"??1?$auto_ptr@UCSwapBuffer@@@std@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44588,"/size":148,"@id":"?NumOutputs@CDXGIAdapter@@QEAAII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":57048,"/size":102,"@id":"?push_back@?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@QEAAXAEBUSAdapterDesc@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":352128,"/size":12,"@id":"`CDXGIFactory::CreateSwapPoolInternal'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":307527,"/size":12,"@id":"`CDXGISwapChain::AddUseBuffer'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":223872,"/size":80,"@id":"??$Sample@$0FI@@@YAXPEAEPEAM@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":347820,"/size":66,"@id":"??$_Uninit_move@PEAU_D3DKMT_SCATTERBLT@@PEAU1@V?$allocator@U_D3DKMT_SCATTERBLT@@@std@@U1@@std@@YAPEAU_D3DKMT_SCATTERBLT@@PEAU1@00AEAU?$_Wrap_alloc@V?$allocator@U_D3DKMT_SCATTERBLT@@@std@@@0@0U_Nonscalar_ptr_iterator_tag@0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":349128,"/size":28,"@id":"??1?$auto_ptr@UCSwapBuffer@@@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44492,"/size":148,"@id":"?NumOutputs@CDXGIAdapter@@QEAAII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56952,"/size":102,"@id":"?push_back@?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@QEAAXAEBUSAdapterDesc@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":352016,"/size":12,"@id":"`CDXGIFactory::CreateSwapPoolInternal'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":307351,"/size":12,"@id":"`CDXGISwapChain::AddUseBuffer'::`1'::dtor$0"}

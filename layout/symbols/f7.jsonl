@@ -1,13 +1,13 @@
 {"/rva":438296,"/size":0,"/vaddr":6442889240,"@id":"??_C@_0BC@FKDIPMFO@ASTC_8X6_TYPELESS?$AA@"}
-{"/rva":49344,"/size":112,"/vaddr":6442500288,"@id":"?GetAdapterCapabilities@CDXGIBaseAdapter@@UEAAXPEAUDXGI_ADAPTER_CAPABILITIES@@@Z"}
-{"/rva":251780,"/size":2551,"/vaddr":6442702724,"@id":"?GetDisplaySurfaceDataCore@CDXGIOutput@@AEAAJW4DXGI_GETDISPLAYSURFACEDATA_VERSION@@IPEAUIDXGIResource@@@Z"}
-{"/rva":128208,"/size":16,"/vaddr":6442579152,"@id":"?GetHardwareProtectionCaps@CD3D12Device@@UEAAXPEAH0@Z"}
+{"/rva":49248,"/size":112,"/vaddr":6442500192,"@id":"?GetAdapterCapabilities@CDXGIBaseAdapter@@UEAAXPEAUDXGI_ADAPTER_CAPABILITIES@@@Z"}
+{"/rva":251812,"/size":2551,"/vaddr":6442702756,"@id":"?GetDisplaySurfaceDataCore@CDXGIOutput@@AEAAJW4DXGI_GETDISPLAYSURFACEDATA_VERSION@@IPEAUIDXGIResource@@@Z"}
+{"/rva":128240,"/size":16,"/vaddr":6442579184,"@id":"?GetHardwareProtectionCaps@CD3D12Device@@UEAAXPEAH0@Z"}
 {"/rva":382528,"/size":0,"/vaddr":6442833472,"@id":"__imp_??0exception@@QEAA@AEBQEBDH@Z"}
 {"/rva":382216,"/size":0,"/vaddr":6442833160,"@id":"__imp_GetLengthSid"}
 {"/rva":382496,"/size":0,"/vaddr":6442833440,"@id":"__imp_free"}
 {"/rva":382448,"/size":0,"/vaddr":6442833392,"@id":"__imp_memchr"}
 {"/rva":496360,"/size":0,"/vaddr":6442947304,"@id":"__pobjMapEntryLast"}
-{"/procedure_size":12,"/rva":132727,"/size":12,"/vaddr":6442583671,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIAdapter3>::SetPrivateDataHelper'::`1'::dtor$0"}
-{"/procedure_size":27,"/rva":132172,"/size":27,"/vaddr":6442583116,"@id":"`CDXGIOutput::StereoModesPresent'::`1'::catch$0"}
-{"/procedure_size":12,"/rva":302057,"/size":12,"/vaddr":6442753001,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGIIndirectSwapChain>::SetPrivateDataHelper'::`1'::dtor$0"}
-{"/procedure_size":101,"/rva":303885,"/size":101,"/vaddr":6442754829,"@id":"`std::vector<SAdapterDesc,std::allocator<SAdapterDesc> >::_Insert_n'::`1'::catch$0"}
+{"/procedure_size":12,"/rva":132743,"/size":12,"/vaddr":6442583687,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIAdapter3>::SetPrivateDataHelper'::`1'::dtor$0"}
+{"/procedure_size":27,"/rva":132188,"/size":27,"/vaddr":6442583132,"@id":"`CDXGIOutput::StereoModesPresent'::`1'::catch$0"}
+{"/procedure_size":12,"/rva":301881,"/size":12,"/vaddr":6442752825,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGIIndirectSwapChain>::SetPrivateDataHelper'::`1'::dtor$0"}
+{"/procedure_size":101,"/rva":303709,"/size":101,"/vaddr":6442754653,"@id":"`std::vector<SAdapterDesc,std::allocator<SAdapterDesc> >::_Insert_n'::`1'::catch$0"}

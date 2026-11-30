@@ -1,11 +1,11 @@
-{"/rva":228720,"/size":232,"/vaddr":6442679664,"@id":"??$StretchScanline@$0FI@$09@@YAXPEAEII0II@Z"}
-{"/rva":39420,"/size":0,"/vaddr":6442490364,"@id":"??$_Buynode@AEBQEAVCDXGIAdapter@@@?$_List_buy@PEAVCDXGIAdapter@@V?$allocator@PEAVCDXGIAdapter@@@std@@@std@@QEAAPEAU?$_List_node@PEAVCDXGIAdapter@@PEAX@1@PEAU21@0AEBQEAVCDXGIAdapter@@@Z"}
+{"/rva":228500,"/size":232,"/vaddr":6442679444,"@id":"??$StretchScanline@$0FI@$09@@YAXPEAEII0II@Z"}
+{"/rva":39324,"/size":0,"/vaddr":6442490268,"@id":"??$_Buynode@AEBQEAVCDXGIAdapter@@@?$_List_buy@PEAVCDXGIAdapter@@V?$allocator@PEAVCDXGIAdapter@@@std@@@std@@QEAAPEAU?$_List_node@PEAVCDXGIAdapter@@PEAX@1@PEAU21@0AEBQEAVCDXGIAdapter@@@Z"}
 {"/rva":388112,"/size":0,"/vaddr":6442839056,"@id":"??_C@_0BJ@BEEOAEJD@D3DKMTReleaseKeyedMutex2?$AA@"}
 {"/rva":437616,"/size":0,"/vaddr":6442888560,"@id":"??_C@_0P@IADADCBB@B5G5R5X1_UNORM?$AA@"}
 {"/rva":508368,"/size":0,"/vaddr":6442959312,"@id":"??_R0J@8"}
-{"/rva":129312,"/size":0,"/vaddr":6442580256,"@id":"?CreateSubresourceSurface@CD3D12Resource@@UEAAJIPEAPEAUIDXGISurface2@@@Z"}
-{"/rva":41216,"/size":32,"/vaddr":6442492160,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChain@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":378480,"/size":48,"/vaddr":6442829424,"@id":"?UCQueryInterface@CDXGIIndirectSwapChain@@UEAAJKAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":127456,"/size":0,"/vaddr":6442578400,"@id":"?CreateSubresourceSurface@CD3D12Resource@@UEAAJIPEAPEAUIDXGISurface2@@@Z"}
+{"/rva":41120,"/size":32,"/vaddr":6442492064,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChain@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":378528,"/size":48,"/vaddr":6442829472,"@id":"?UCQueryInterface@CDXGIIndirectSwapChain@@UEAAJKAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":422136,"/size":0,"/vaddr":6442873080,"@id":"?_TlgEvent@?L@??TraceLogExeVersionInfo@@YAXQEBU_TlgProvider_t@@QEADU_GUID@@@Z@4U<unnamed-type-_TlgEvent>@?L@??1@YAX012@Z@B"}
 {"/rva":425320,"/size":0,"/vaddr":6442876264,"@id":"EventCreateDirectFlipResource"}
 {"/rva":425816,"/size":0,"/vaddr":6442876760,"@id":"IDXGISwapChain_SetFullscreenState_Stop"}

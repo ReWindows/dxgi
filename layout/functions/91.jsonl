@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":15360,"/size":252,"@id":"??0HybridInfo@CDXGISwapChain@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":128032,"/size":32,"@id":"?CheckMultiplaneOverlaySupport@CD3D12Device@@UEAAJPEAUIDXGIResource@@IPEBUDXGI_CHECK_MULTIPLANEOVERLAYSUPPORT_PLANE_INFO@@PEAH2PEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":19424,"/size":60,"@id":"?CompositionEnabled@@YA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":289104,"/size":64,"@id":"?Delete@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@SAXPEAV1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":304408,"/size":132,"@id":"?erase@?$vector@_KV?$allocator@_K@std@@@std@@QEAA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@_K@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@_K@std@@@std@@@2@0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":263304,"/size":168,"@id":"?toFloat32_AsUINT32Bits@float16@@QEBAIXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":135266,"/size":88,"@id":"`CDXGISwapChain::ScenarioResizeBuffers'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":133342,"/size":16,"@id":"`CDriverBlockList::CDriverBlockList'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":131727,"/size":12,"@id":"`StereoModuleData::EvalAvailability'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":130773,"/size":32,"@id":"`std::_Tree_alloc<0,std::_Tree_base_types<std::pair<GDIDeviceMapKey const ,SAdapterHandle>,std::allocator<std::pair<GDIDeviceMapKey const ,SAdapterHandle> > > >::_Buyheadnode'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128064,"/size":32,"@id":"?CheckMultiplaneOverlaySupport@CD3D12Device@@UEAAJPEAUIDXGIResource@@IPEBUDXGI_CHECK_MULTIPLANEOVERLAYSUPPORT_PLANE_INFO@@PEAH2PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19328,"/size":60,"@id":"?CompositionEnabled@@YA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":289664,"/size":64,"@id":"?Delete@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@SAXPEAV1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":304232,"/size":132,"@id":"?erase@?$vector@_KV?$allocator@_K@std@@@std@@QEAA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@_K@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@_K@std@@@std@@@2@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":263864,"/size":168,"@id":"?toFloat32_AsUINT32Bits@float16@@QEBAIXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":135264,"/size":88,"@id":"`CDXGISwapChain::ScenarioResizeBuffers'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133358,"/size":16,"@id":"`CDriverBlockList::CDriverBlockList'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":131743,"/size":12,"@id":"`StereoModuleData::EvalAvailability'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":130789,"/size":32,"@id":"`std::_Tree_alloc<0,std::_Tree_base_types<std::pair<GDIDeviceMapKey const ,SAdapterHandle>,std::allocator<std::pair<GDIDeviceMapKey const ,SAdapterHandle> > > >::_Buyheadnode'::`1'::catch$0"}

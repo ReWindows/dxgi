@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":358564,"/size":44,"@id":"??1?$CDelegatingUseCountedObject@VCD3D12Resource@@@@UEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":113248,"/size":36,"@id":"?GetHardwareProtection@CDXGISwapChain@@UEAAJPEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":360859,"/size":12,"@id":"`CD3D12Device::Blt'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":351368,"/size":12,"@id":"`CDXGISwapPool::CreateSwapBuffer'::`1'::dtor$3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":265099,"/size":32,"@id":"`std::_List_buy<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo>,std::allocator<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo> > >::_Buynode<HWND__ * __ptr64 & __ptr64,CLazyModule::DCompositionInfo>'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":358356,"/size":44,"@id":"??1?$CDelegatingUseCountedObject@VCD3D12Resource@@@@UEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":113264,"/size":36,"@id":"?GetHardwareProtection@CDXGISwapChain@@UEAAJPEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":360651,"/size":12,"@id":"`CD3D12Device::Blt'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":351256,"/size":12,"@id":"`CDXGISwapPool::CreateSwapBuffer'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":265659,"/size":32,"@id":"`std::_List_buy<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo>,std::allocator<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo> > >::_Buynode<HWND__ * __ptr64 & __ptr64,CLazyModule::DCompositionInfo>'::`1'::catch$0"}

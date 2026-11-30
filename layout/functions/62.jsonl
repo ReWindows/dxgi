@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":11076,"/size":89,"@id":"??$_Insert_hint@AEAU?$pair@$$CBU_LUID@@_N@std@@PEAU?$_Tree_node@U?$pair@$$CBU_LUID@@_N@std@@PEAX@2@@?$_Tree@V?$_Tmap_traits@U_LUID@@_NU?$less@U_LUID@@@std@@V?$allocator@U?$pair@$$CBU_LUID@@_N@std@@@3@$0A@@std@@@std@@IEAA?AV?$_Tree_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBU_LUID@@_N@std@@@std@@@std@@@1@V?$_Tree_const_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBU_LUID@@_N@std@@@std@@@std@@@1@AEAU?$pair@$$CBU_LUID@@_N@1@PEAU?$_Tree_node@U?$pair@$$CBU_LUID@@_N@std@@PEAX@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":309652,"/size":184,"@id":"?CheckProcessForXboxCapability@@YAJPEAXW4_XboxCapability@@PEAH2@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":350212,"/size":158,"@id":"?CreateInstance@?$CMTUseCountedObject@VCDXGISwapPool@@@@SAXAEBUTConstructorArgs@CDXGISwapPool@@PEAUILockOwner@@PEAX2AEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":68016,"/size":149,"@id":"?EnumAdapters@CDXGIFactory@@UEAAJIPEAPEAUIDXGIAdapter@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":352608,"/size":96,"@id":"?GetResourceParent@CDXGISwapPool@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":354268,"/size":415,"@id":"?PresentNewFrontBuffers@CDXGISwapPool@@QEAAXIPEBQEAUIDXGISwapBuffer@@_K_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":299856,"/size":32,"@id":"?QueryInterface@?$TComObject@VCD3D12Device@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":304348,"/size":60,"@id":"?_Ufill@?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@IEAAPEAUSAdapterDesc@@PEAU3@_KPEBU3@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":372616,"/size":12,"@id":"`ATL::CComObject<CDXGILightweightDevice>::~CComObject<CDXGILightweightDevice>'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":309476,"/size":184,"@id":"?CheckProcessForXboxCapability@@YAJPEAXW4_XboxCapability@@PEAH2@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":350100,"/size":158,"@id":"?CreateInstance@?$CMTUseCountedObject@VCDXGISwapPool@@@@SAXAEBUTConstructorArgs@CDXGISwapPool@@PEAUILockOwner@@PEAX2AEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":67920,"/size":149,"@id":"?EnumAdapters@CDXGIFactory@@UEAAJIPEAPEAUIDXGIAdapter@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":352400,"/size":96,"@id":"?GetResourceParent@CDXGISwapPool@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":354060,"/size":415,"@id":"?PresentNewFrontBuffers@CDXGISwapPool@@QEAAXIPEBQEAUIDXGISwapBuffer@@_K_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":300448,"/size":32,"@id":"?QueryInterface@?$TComObject@VCD3D12Device@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":304172,"/size":60,"@id":"?_Ufill@?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@IEAAPEAUSAdapterDesc@@PEAU3@_KPEBU3@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":372344,"/size":12,"@id":"`ATL::CComObject<CDXGILightweightDevice>::~CComObject<CDXGILightweightDevice>'::`1'::dtor$0"}

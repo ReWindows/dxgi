@@ -1,10 +1,10 @@
 {"/rva":390088,"/size":0,"/vaddr":6442841032,"@id":"??_C@_0BD@JBPJCCEK@SdbReleaseDatabase?$AA@"}
 {"/rva":399376,"/size":0,"/vaddr":6442850320,"@id":"??_C@_1EA@HIBBHGED@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAg?$AAd?$AAi?$AA?9?$AAd?$AAc?$AA?9?$AAc?$AAr?$AAe?$AAa?$AAt?$AAe?$AA?9?$AAl?$AA1?$AA?9?$AA1?$AA?9?$AA1?$AA?$AA@"}
 {"/rva":400288,"/size":0,"/vaddr":6442851232,"@id":"??_C@_1EK@NFKKGPPI@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAo?$AAn?$AAe?$AAc?$AAo?$AAr?$AAe?$AA?9?$AAs?$AAh?$AAe?$AAl?$AAl?$AAc?$AAh?$AAr?$AAo?$AAm?$AAe?$AAa?$AAp?$AAi?$AA?9?$AAl?$AA1@"}
-{"/rva":284528,"/size":143,"/vaddr":6442735472,"@id":"?CreateInstance@?$TComObject@VCD3D12Device@@@@SAXAEBUTConstructorArgs@CD3D12Device@@PEAX1AEBU_GUID@@PEAPEAX@Z"}
-{"/rva":376192,"/size":32,"/vaddr":6442827136,"@id":"?GetGlobalMetaData@CDXGIIndirectSwapChain@@UEAAJIPEAXPEAI@Z"}
-{"/rva":219256,"/size":56,"/vaddr":6442670200,"@id":"?InlineIsEqualUnknown@ATL@@YAHAEBU_GUID@@@Z"}
-{"/rva":108112,"/size":0,"/vaddr":6442559056,"@id":"?UpgradeSwapEffect@@YA?AW4DXGI_SWAP_EFFECT@@AEBUDXGI_SWAP_CHAIN_DESC_INTERNAL@@V?$CComPtr@VCDXGIAdapter@@@ATL@@@Z"}
-{"/procedure_size":162,"/rva":34176,"/size":162,"/vaddr":6442485120,"@id":"CDXGIOutput::WaitForVBlank"}
-{"/procedure_size":296,"/rva":98964,"/size":296,"/vaddr":6442549908,"@id":"CLazyModule::CLazyModule"}
+{"/rva":285088,"/size":143,"/vaddr":6442736032,"@id":"?CreateInstance@?$TComObject@VCD3D12Device@@@@SAXAEBUTConstructorArgs@CD3D12Device@@PEAX1AEBU_GUID@@PEAPEAX@Z"}
+{"/rva":375920,"/size":32,"/vaddr":6442826864,"@id":"?GetGlobalMetaData@CDXGIIndirectSwapChain@@UEAAJIPEAXPEAI@Z"}
+{"/rva":219272,"/size":56,"/vaddr":6442670216,"@id":"?InlineIsEqualUnknown@ATL@@YAHAEBU_GUID@@@Z"}
+{"/rva":108032,"/size":0,"/vaddr":6442558976,"@id":"?UpgradeSwapEffect@@YA?AW4DXGI_SWAP_EFFECT@@AEBUDXGI_SWAP_CHAIN_DESC_INTERNAL@@V?$CComPtr@VCDXGIAdapter@@@ATL@@@Z"}
+{"/procedure_size":162,"/rva":34080,"/size":162,"/vaddr":6442485024,"@id":"CDXGIOutput::WaitForVBlank"}
+{"/procedure_size":296,"/rva":98872,"/size":296,"/vaddr":6442549816,"@id":"CLazyModule::CLazyModule"}
 {"/rva":540952,"/size":0,"/vaddr":6442991896,"@id":"__imp_CreateCompatibleDC"}

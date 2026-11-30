@@ -1,13 +1,13 @@
-{"/rva":279900,"/size":264,"/vaddr":6442730844,"@id":"??0?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@QEAA@PEAXAEBUTConstructorArgs@CDXGIIndirectSwapChain@@PEAUILockOwner@@AEBU_GUID@@PEAPEAX@Z"}
-{"/rva":208304,"/size":0,"/vaddr":6442659248,"@id":"??1?$CComPtr@UIDXGIObject@@@ATL@@QEAA@XZ"}
+{"/rva":280460,"/size":264,"/vaddr":6442731404,"@id":"??0?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@QEAA@PEAXAEBUTConstructorArgs@CDXGIIndirectSwapChain@@PEAUILockOwner@@AEBU_GUID@@PEAPEAX@Z"}
+{"/rva":208320,"/size":0,"/vaddr":6442659264,"@id":"??1?$CComPtr@UIDXGIObject@@@ATL@@QEAA@XZ"}
 {"/rva":437468,"/size":0,"/vaddr":6442888412,"@id":"??_C@_02HLJNLEKG@P8?$AA@"}
 {"/rva":435856,"/size":0,"/vaddr":6442886800,"@id":"??_C@_0BA@IHLNEHMF@R32G32_TYPELESS?$AA@"}
 {"/rva":433096,"/size":0,"/vaddr":6442884040,"@id":"??_C@_0DJ@CAEMBKMJ@Failed?5to?5find?5adapter?5or?5output@"}
-{"/rva":118704,"/size":0,"/vaddr":6442569648,"@id":"??_Elogic_error@std@@UEAAPEAXI@Z"}
-{"/rva":112632,"/size":0,"/vaddr":6442563576,"@id":"?FindClosestMatchingModeDwm@CDXGIOutput@@QEAAJAEBUDXGI_MODE_DESC1@@AEAUCDXGIEnumeratedMode@@PEAUIUnknown@@@Z"}
-{"/rva":129312,"/size":0,"/vaddr":6442580256,"@id":"?GetUsage@?$CDXGIResourceImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput4@@@@UEAAJPEAI@Z"}
-{"/rva":355776,"/size":301,"/vaddr":6442806720,"@id":"?SyncPresent@CDXGISwapPool@@UEAAJIPEBQEAUIDXGISwapBuffer@@I0PEBUtagPOINT@@0PEBUtagRECT@@_K@Z"}
-{"/rva":263036,"/size":230,"/vaddr":6442713980,"@id":"?resize@?$vector@UDISPLAYCONFIG_PATH_INFO@@V?$allocator@UDISPLAYCONFIG_PATH_INFO@@@std@@@std@@QEAAX_K@Z"}
-{"/rva":122880,"/size":16,"/vaddr":6442573824,"@id":"_amsg_exit"}
-{"/procedure_size":12,"/rva":333108,"/size":12,"/vaddr":6442784052,"@id":"`CDXGISwapChain::ScenarioResizeTarget'::`1'::dtor$2"}
+{"/rva":118720,"/size":0,"/vaddr":6442569664,"@id":"??_Elogic_error@std@@UEAAPEAXI@Z"}
+{"/rva":112648,"/size":0,"/vaddr":6442563592,"@id":"?FindClosestMatchingModeDwm@CDXGIOutput@@QEAAJAEBUDXGI_MODE_DESC1@@AEAUCDXGIEnumeratedMode@@PEAUIUnknown@@@Z"}
+{"/rva":127456,"/size":0,"/vaddr":6442578400,"@id":"?GetUsage@?$CDXGIResourceImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput4@@@@UEAAJPEAI@Z"}
+{"/rva":355568,"/size":301,"/vaddr":6442806512,"@id":"?SyncPresent@CDXGISwapPool@@UEAAJIPEBQEAUIDXGISwapBuffer@@I0PEBUtagPOINT@@0PEBUtagRECT@@_K@Z"}
+{"/rva":263596,"/size":230,"/vaddr":6442714540,"@id":"?resize@?$vector@UDISPLAYCONFIG_PATH_INFO@@V?$allocator@UDISPLAYCONFIG_PATH_INFO@@@std@@@std@@QEAAX_K@Z"}
+{"/rva":122896,"/size":16,"/vaddr":6442573840,"@id":"_amsg_exit"}
+{"/procedure_size":12,"/rva":332996,"/size":12,"/vaddr":6442783940,"@id":"`CDXGISwapChain::ScenarioResizeTarget'::`1'::dtor$2"}
 {"/procedure_size":50,"/rva":16216,"/size":50,"/vaddr":6442467160,"@id":"std::_Tree<std::_Tmap_traits<GDIDeviceMapKey,SAdapterHandle,std::less<GDIDeviceMapKey>,std::allocator<std::pair<GDIDeviceMapKey const ,SAdapterHandle> >,1> >::_Erase"}

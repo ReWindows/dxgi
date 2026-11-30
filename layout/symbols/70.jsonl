@@ -1,20 +1,20 @@
-{"/rva":20024,"/size":136,"/vaddr":6442470968,"@id":"??$make_pair@AEBU_GUID@@VCPrivateData@@@std@@YA?AU?$pair@U_GUID@@VCPrivateData@@@0@AEBU_GUID@@$$QEAVCPrivateData@@@Z"}
-{"/rva":209424,"/size":80,"/vaddr":6442660368,"@id":"??1?$CComPtr@UIDXGIFactory1@@@ATL@@QEAA@XZ"}
-{"/rva":208304,"/size":0,"/vaddr":6442659248,"@id":"??1?$CComPtr@UIDXGIFactory@@@ATL@@QEAA@XZ"}
-{"/rva":359380,"/size":76,"/vaddr":6442810324,"@id":"??1CProtectFinalConstruct@?$CUseCountedObject@VCD3D12Resource@@@@QEAA@XZ"}
+{"/rva":19928,"/size":136,"/vaddr":6442470872,"@id":"??$make_pair@AEBU_GUID@@VCPrivateData@@@std@@YA?AU?$pair@U_GUID@@VCPrivateData@@@0@AEBU_GUID@@$$QEAVCPrivateData@@@Z"}
+{"/rva":209440,"/size":80,"/vaddr":6442660384,"@id":"??1?$CComPtr@UIDXGIFactory1@@@ATL@@QEAA@XZ"}
+{"/rva":208320,"/size":0,"/vaddr":6442659264,"@id":"??1?$CComPtr@UIDXGIFactory@@@ATL@@QEAA@XZ"}
+{"/rva":359172,"/size":76,"/vaddr":6442810116,"@id":"??1CProtectFinalConstruct@?$CUseCountedObject@VCD3D12Resource@@@@QEAA@XZ"}
 {"/rva":391472,"/size":0,"/vaddr":6442842416,"@id":"??_7?$CComObject@VCDXGIFactory@@@ATL@@6BILockOwner@@@"}
 {"/rva":387920,"/size":0,"/vaddr":6442838864,"@id":"??_C@_0BK@PBPHFHJC@D3DKMTReclaimAllocations2?$AA@"}
 {"/rva":390328,"/size":0,"/vaddr":6442841272,"@id":"??_C@_0BP@IFGNNDCL@GetRealPtrPtrCreateDXGIFactory?$AA@"}
 {"/rva":388864,"/size":0,"/vaddr":6442839808,"@id":"??_C@_0M@ELMKLKEM@D3DKMTLock2?$AA@"}
-{"/rva":288072,"/size":1032,"/vaddr":6442739016,"@id":"?CreateSwapChain_SDK_MSG@@YAXPEAVCDXGIFactory@@W4DXGI_Message_Id@@PEBUDXGI_SWAP_CHAIN_DESC_INTERNAL@@@Z"}
-{"/rva":35264,"/size":0,"/vaddr":6442486208,"@id":"?FindClosestMatchingModeFromDesktop@CDXGIOutput@@UEAAJPEBUDXGI_MODE_DESC1@@PEAU2@PEAUIUnknown@@@Z"}
-{"/rva":257984,"/size":264,"/vaddr":6442708928,"@id":"?GetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGIOutputDuplication@@@@UEAAJAEBU_GUID@@PEAIPEAX@Z"}
-{"/rva":129392,"/size":16,"/vaddr":6442580336,"@id":"?GetPrivateData@CDXGISwapPool@@WCI@EAAJAEBU_GUID@@PEAIPEAX@Z"}
-{"/rva":71268,"/size":0,"/vaddr":6442522212,"@id":"?InitDirectFlip@CDXGISwapChain@@IEAAXXZ"}
+{"/rva":288632,"/size":1032,"/vaddr":6442739576,"@id":"?CreateSwapChain_SDK_MSG@@YAXPEAVCDXGIFactory@@W4DXGI_Message_Id@@PEBUDXGI_SWAP_CHAIN_DESC_INTERNAL@@@Z"}
+{"/rva":35168,"/size":0,"/vaddr":6442486112,"@id":"?FindClosestMatchingModeFromDesktop@CDXGIOutput@@UEAAJPEBUDXGI_MODE_DESC1@@PEAU2@PEAUIUnknown@@@Z"}
+{"/rva":376288,"/size":264,"/vaddr":6442827232,"@id":"?GetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGIOutputDuplication@@@@UEAAJAEBU_GUID@@PEAIPEAX@Z"}
+{"/rva":129376,"/size":16,"/vaddr":6442580320,"@id":"?GetPrivateData@CDXGISwapPool@@WCI@EAAJAEBU_GUID@@PEAIPEAX@Z"}
+{"/rva":98144,"/size":0,"/vaddr":6442549088,"@id":"?InitDirectFlip@CDXGISwapChain@@IEAAXXZ"}
 {"/rva":11332,"/size":100,"/vaddr":6442462276,"@id":"?_Buynode0@?$_Tree_buy@U?$pair@$$CBU_LUID@@_N@std@@V?$allocator@U?$pair@$$CBU_LUID@@_N@std@@@2@@std@@QEAAPEAU?$_Tree_node@U?$pair@$$CBU_LUID@@_N@std@@PEAX@2@XZ"}
-{"/rva":56972,"/size":76,"/vaddr":6442507916,"@id":"?clear@?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@QEAAXXZ"}
-{"/procedure_size":151,"/rva":65232,"/size":151,"/vaddr":6442516176,"@id":"CDXGIFactory::ValidateSwapChainSource"}
+{"/rva":56876,"/size":76,"/vaddr":6442507820,"@id":"?clear@?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@QEAAXXZ"}
+{"/procedure_size":151,"/rva":65136,"/size":151,"/vaddr":6442516080,"@id":"CDXGIFactory::ValidateSwapChainSource"}
 {"/rva":540960,"/size":0,"/vaddr":6442991904,"@id":"__imp_DeleteDC"}
 {"/rva":381352,"/size":0,"/vaddr":6442832296,"@id":"__imp_UnhandledExceptionFilter"}
-{"/procedure_size":96,"/rva":132049,"/size":96,"/vaddr":6442582993,"@id":"`CDXGIOutput::FindClosestMatchingModeImpl'::`1'::catch$1"}
-{"/procedure_size":35,"/rva":133601,"/size":35,"/vaddr":6442584545,"@id":"`std::vector<SOutputDesc,std::allocator<SOutputDesc> >::_Insert_n'::`1'::catch$0"}
+{"/procedure_size":96,"/rva":132065,"/size":96,"/vaddr":6442583009,"@id":"`CDXGIOutput::FindClosestMatchingModeImpl'::`1'::catch$1"}
+{"/procedure_size":35,"/rva":133617,"/size":35,"/vaddr":6442584561,"@id":"`std::vector<SOutputDesc,std::allocator<SOutputDesc> >::_Insert_n'::`1'::catch$0"}
