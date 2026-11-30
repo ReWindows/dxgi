@@ -1,16 +1,16 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":465764,"/size":210,"@id":"??0?$CUseCountedObject@VCD3D12Fence@@@@QEAA@PEAXAEBUTConstructorArgs@CD3D12Fence@@PEAUILockOwner@@AEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":465956,"/size":210,"@id":"??0?$CUseCountedObject@VCD3D12Fence@@@@QEAA@PEAXAEBUTConstructorArgs@CD3D12Fence@@PEAUILockOwner@@AEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":102912,"/size":3,"@id":"??1?$CComObjectRootEx@VCComMultiThreadModelNoCS@ATL@@@ATL@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":155244,"/size":12,"@id":"??1exception@@UEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":438560,"/size":12,"@id":"?ApplySwapChainCreationStateFullScreen@CDXGISwapChainApplicationClass@@UEAAJPEAUDXGI_SWAP_CHAIN_DESC_INTERNAL@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":155292,"/size":12,"@id":"??1exception@@UEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":438752,"/size":12,"@id":"?ApplySwapChainCreationStateFullScreen@CDXGISwapChainApplicationClass@@UEAAJPEAUDXGI_SWAP_CHAIN_DESC_INTERNAL@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":9572,"/size":289,"@id":"?EvalAvailability@StereoModuleData@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":133216,"/size":16,"@id":"?GetChildDevice@CD3D12Device@@UEAAPEAUIDXGIDeviceInternal3@@W4DXGI_INTERNAL_CHILD_DEVICE_TYPE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":386512,"/size":20,"@id":"?LOTryEnter@CLockOwner@@UEAAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":288352,"/size":32,"@id":"?QueryInterface@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":354412,"/size":455,"@id":"?RemoveGlobalDCompositionInfo@CLazyModule@@QEAAXPEAUHWND__@@PEAUIUnknown@@_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":339904,"/size":475,"@id":"?ResolvingNonConvertingCopy@@YAXPEAUIDXGIDeviceInternal3@@PEAUIDXGIResource@@1PEBUSUBRESOURCE_BLT_MAP@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":290240,"/size":96,"@id":"?SetVideoMemoryReservation@CDXGIAdapter@@UEAAJIW4DXGI_MEMORY_SEGMENT_GROUP@@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":176642,"/size":27,"@id":"`CDXGIAdapter::RegisterHardwareContentProtectionTeardownStatusEvent'::`1'::catch$4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":179280,"/size":107,"@id":"`CDXGIFactory::EnumAdapterImpl'::`1'::catch$5"}
-{"/cfg_edges":[],"/instructions":[],"/rva":382308,"/size":70,"@id":"`FullscreenWatchdogThreadWorker'::`1'::catch$17"}
-{"/cfg_edges":[],"/instructions":[],"/rva":367377,"/size":12,"@id":"`std::_Unguarded_partition<SAdapterDesc *>'::`1'::dtor$6"}
-{"/cfg_edges":[],"/instructions":[],"/rva":176711,"/size":12,"@id":"`wil::details_abi::RecordWnfUsageIndex'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":386704,"/size":20,"@id":"?LOTryEnter@CLockOwner@@UEAAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":288496,"/size":32,"@id":"?QueryInterface@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":354604,"/size":455,"@id":"?RemoveGlobalDCompositionInfo@CLazyModule@@QEAAXPEAUHWND__@@PEAUIUnknown@@_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":340048,"/size":475,"@id":"?ResolvingNonConvertingCopy@@YAXPEAUIDXGIDeviceInternal3@@PEAUIDXGIResource@@1PEBUSUBRESOURCE_BLT_MAP@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":290384,"/size":96,"@id":"?SetVideoMemoryReservation@CDXGIAdapter@@UEAAJIW4DXGI_MEMORY_SEGMENT_GROUP@@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":176786,"/size":27,"@id":"`CDXGIAdapter::RegisterHardwareContentProtectionTeardownStatusEvent'::`1'::catch$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":179424,"/size":107,"@id":"`CDXGIFactory::EnumAdapterImpl'::`1'::catch$5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":382500,"/size":70,"@id":"`FullscreenWatchdogThreadWorker'::`1'::catch$17"}
+{"/cfg_edges":[],"/instructions":[],"/rva":367569,"/size":12,"@id":"`std::_Unguarded_partition<SAdapterDesc *>'::`1'::dtor$6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":176855,"/size":12,"@id":"`wil::details_abi::RecordWnfUsageIndex'::`1'::dtor$0"}

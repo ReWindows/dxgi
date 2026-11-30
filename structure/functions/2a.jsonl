@@ -1,5 +1,6 @@
 {"@id":"<lambda_395b8c38dee70e6dfe044506095802dc>::operator()","symbol_ids":["<lambda_395b8c38dee70e6dfe044506095802dc>::operator()"]}
 {"@id":"??$_Uninit_def_fill_n@PEAV?$CComPtr@UIDXGIResource@@@ATL@@_KV?$allocator@V?$CComPtr@UIDXGIResource@@@ATL@@@std@@V12@@std@@YAXPEAV?$CComPtr@UIDXGIResource@@@ATL@@_KAEAU?$_Wrap_alloc@V?$allocator@V?$CComPtr@UIDXGIResource@@@ATL@@@std@@@0@0U_Nonscalar_ptr_iterator_tag@0@@Z","symbol_ids":["??$_Uninit_def_fill_n@PEAV?$CComPtr@UIDXGIResource@@@ATL@@_KV?$allocator@V?$CComPtr@UIDXGIResource@@@ATL@@@std@@V12@@std@@YAXPEAV?$CComPtr@UIDXGIResource@@@ATL@@_KAEAU?$_Wrap_alloc@V?$allocator@V?$CComPtr@UIDXGIResource@@@ATL@@@std@@@0@0U_Nonscalar_ptr_iterator_tag@0@@Z"]}
+{"@id":"?AddRef@CLockOwner@@UEAAKXZ","symbol_ids":["?AddRef@CLockOwner@@UEAAKXZ"]}
 {"@id":"?ClearAdapters@CDXGIFactory@@AEAAXP6AJPEBU_D3DKMT_CLOSEADAPTER@@@Z@Z","symbol_ids":["?ClearAdapters@CDXGIFactory@@AEAAXP6AJPEBU_D3DKMT_CLOSEADAPTER@@@Z@Z","CDXGIFactory::ClearAdapters"]}
 {"@id":"?CreateSharedHandle@CD3D12Resource@@UEAAJPEBU_SECURITY_ATTRIBUTES@@KPEBGPEAPEAX@Z","symbol_ids":["?CreateSharedHandle@CD3D12Resource@@UEAAJPEBU_SECURITY_ATTRIBUTES@@KPEBGPEAPEAX@Z"]}
 {"@id":"?FindGameConfigFromStoreAndFeatures@@YA?AUDxgGameConfig@@XZ","symbol_ids":["?FindGameConfigFromStoreAndFeatures@@YA?AUDxgGameConfig@@XZ"]}

@@ -1,16 +1,16 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":67944,"/size":52,"@id":"??$_Uninit_move@PEAU?$pair@PEBUSAdapterDesc@@I@std@@PEAU12@V?$allocator@U?$pair@PEBUSAdapterDesc@@I@std@@@2@U12@@std@@YAPEAU?$pair@PEBUSAdapterDesc@@I@0@PEAU10@00AEAU?$_Wrap_alloc@V?$allocator@U?$pair@PEBUSAdapterDesc@@I@std@@@std@@@0@0U_Nonscalar_ptr_iterator_tag@0@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":375696,"/size":160,"@id":"?CreateSwapChainDWMFromHandle@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC1@@PEAUDXGI_SWAP_CHAIN_FULLSCREEN_DESC@@PEAXPEAPEAUIDXGISwapChainDWM@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":134480,"/size":48,"@id":"?DXGI_SDK_MSG_SWAPCHAIN@@YAXPEAUIDXGIDebugProducer@@W4DXGI_Message_Id@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":410640,"/size":48,"@id":"?GetCurrentProxySurface@CDXGISwapChain@@IEAAPEAUIDXGIResource@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":288064,"/size":48,"@id":"?IsLda@CDXGIBaseAdapter@@UEAA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":375888,"/size":160,"@id":"?CreateSwapChainDWMFromHandle@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC1@@PEAUDXGI_SWAP_CHAIN_FULLSCREEN_DESC@@PEAXPEAPEAUIDXGISwapChainDWM@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":134496,"/size":48,"@id":"?DXGI_SDK_MSG_SWAPCHAIN@@YAXPEAUIDXGIDebugProducer@@W4DXGI_Message_Id@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":410832,"/size":48,"@id":"?GetCurrentProxySurface@CDXGISwapChain@@IEAAPEAUIDXGIResource@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":288208,"/size":48,"@id":"?IsLda@CDXGIBaseAdapter@@UEAA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":130312,"/size":252,"@id":"?LogDeviceRemovalSupportStatus@CDXGITelemetryHelper@@QEAAX_NJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":131984,"/size":32,"@id":"?RecordFailFast@details@wil@@YAHJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":355480,"/size":56,"@id":"?SafeAddUse@?$CMTUseCountedObjectRootEx@UILockOwner@@@@QEAAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":290336,"/size":176,"@id":"?UnregisterDestructionCallback@CDestructionNotifier@@UEAAJI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":355672,"/size":56,"@id":"?SafeAddUse@?$CMTUseCountedObjectRootEx@UILockOwner@@@@QEAAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":290480,"/size":176,"@id":"?UnregisterDestructionCallback@CDestructionNotifier@@UEAAJI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":132368,"/size":16,"@id":"?_GetEntries@?$CDXGIDeviceSubObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter4@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":159922,"/size":18,"@id":"__imp_load_SetWindowsHookExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":176256,"/size":12,"@id":"`CDXGIAdapter::EnumOutputsImpl'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":177312,"/size":27,"@id":"`CDXGIFactory::FinalConstruct'::`1'::catch$6"}
-{"/cfg_edges":[],"/instructions":[],"/rva":176401,"/size":37,"@id":"`CDXGIOutput::CheckOverlayColorSpaceSupport'::`1'::catch$4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":170434,"/size":51,"@id":"`FindGameConfigFromStoreAndFeatures'::`1'::catch$4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":458038,"/size":32,"@id":"`std::vector<ATL::CComPtr<IDXGIResource>,std::allocator<ATL::CComPtr<IDXGIResource> > >::resize'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":159970,"/size":18,"@id":"__imp_load_SetWindowsHookExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":176400,"/size":12,"@id":"`CDXGIAdapter::EnumOutputsImpl'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":177456,"/size":27,"@id":"`CDXGIFactory::FinalConstruct'::`1'::catch$6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":176545,"/size":37,"@id":"`CDXGIOutput::CheckOverlayColorSpaceSupport'::`1'::catch$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":170578,"/size":51,"@id":"`FindGameConfigFromStoreAndFeatures'::`1'::catch$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":458230,"/size":32,"@id":"`std::vector<ATL::CComPtr<IDXGIResource>,std::allocator<ATL::CComPtr<IDXGIResource> > >::resize'::`1'::catch$0"}

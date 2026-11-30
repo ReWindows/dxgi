@@ -1,8 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":347972,"/size":156,"@id":"??1DCompositionInfo@CLazyModule@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":370008,"/size":36,"@id":"??1NotificationRegistry@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":406912,"/size":1687,"@id":"?FlipHybridPrimary@CDXGISwapChain@@AEAAJPEAUIDXGIResource@@IIPEAU_D3DKMT_PRESENT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":421420,"/size":612,"@id":"?ReCreateSwapchainBufferForProtection@CDXGISwapChain@@IEAAJPEAUIDXGIResource@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":438976,"/size":44,"@id":"?_Delegate@CComObjectRootBase@ATL@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":534260,"/size":132,"@id":"AslpFileHasSecuromWrapper"}
-{"/cfg_edges":[],"/instructions":[],"/rva":480657,"/size":12,"@id":"`CD3D12Device::PresentExtended'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":384898,"/size":12,"@id":"`CDXGIFactory::GetOutput'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":348116,"/size":156,"@id":"??1DCompositionInfo@CLazyModule@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":370200,"/size":36,"@id":"??1NotificationRegistry@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":407104,"/size":1687,"@id":"?FlipHybridPrimary@CDXGISwapChain@@AEAAJPEAUIDXGIResource@@IIPEAU_D3DKMT_PRESENT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":421612,"/size":612,"@id":"?ReCreateSwapchainBufferForProtection@CDXGISwapChain@@IEAAJPEAUIDXGIResource@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":163448,"/size":56,"@id":"?SafeUnknownIncrementReference@Details@WRL@Microsoft@@YAKAECJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":439168,"/size":44,"@id":"?_Delegate@CComObjectRootBase@ATL@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":534452,"/size":132,"@id":"AslpFileHasSecuromWrapper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":480849,"/size":12,"@id":"`CD3D12Device::PresentExtended'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":385090,"/size":12,"@id":"`CDXGIFactory::GetOutput'::`1'::dtor$0"}

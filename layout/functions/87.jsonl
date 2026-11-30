@@ -2,8 +2,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":62368,"/size":1137,"@id":"?FillInDesc@SAdapterDesc@@AEAAXAEBU_DISPLAYCONFIG_GET_DISPLAY_INFO@@AEBU_D3DKMT_ADAPTERINFO@@P6AJPEBU_D3DKMT_QUERYADAPTERINFO@@@ZP6AJPEAU_D3DKMT_QUERYVIDEOMEMORYINFO@@@Z@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7096,"/size":80,"@id":"?HRESULTFromNTSTATUS@@YAJJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":110544,"/size":422,"@id":"?RecordJournalImpl@CModule@@QEAAXIPEBD_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":360596,"/size":128,"@id":"?_Reserve@?$vector@GV?$allocator@G@std@@@std@@IEAAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":509248,"/size":96,"@id":"AslGuidFromStringN"}
-{"/cfg_edges":[],"/instructions":[],"/rva":592204,"/size":188,"@id":"AslHashFree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":548624,"/size":22,"@id":"SdbGetItemFromItemRef$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":269918,"/size":12,"@id":"`wil::details_abi::ProcessLocalStorageData<wil::details_abi::ProcessLocalData>::Release'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":360788,"/size":128,"@id":"?_Reserve@?$vector@GV?$allocator@G@std@@@std@@IEAAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":509440,"/size":96,"@id":"AslGuidFromStringN"}
+{"/cfg_edges":[],"/instructions":[],"/rva":592396,"/size":188,"@id":"AslHashFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":548816,"/size":22,"@id":"SdbGetItemFromItemRef$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":270062,"/size":12,"@id":"`wil::details_abi::ProcessLocalStorageData<wil::details_abi::ProcessLocalData>::Release'::`1'::dtor$0"}

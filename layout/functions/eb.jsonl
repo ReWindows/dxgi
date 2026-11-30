@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":26576,"/size":30,"@id":"<lambda_152aa9d2a3a0648fa2fa7fcef514b376>::<lambda_invoker_cdecl>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":364516,"/size":236,"@id":"??$_Adjust_heap@PEAUSAdapterDesc@@_JU1@@std@@YAXPEAUSAdapterDesc@@_J1$$QEAU1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":312276,"/size":113,"@id":"??0CSourceBitsExistingDXGISurface@@QEAA@PEAUIDXGIResource@@W4DXGI_MODE_ROTATION@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":364708,"/size":236,"@id":"??$_Adjust_heap@PEAUSAdapterDesc@@_JU1@@std@@YAXPEAUSAdapterDesc@@_J1$$QEAU1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":312420,"/size":113,"@id":"??0CSourceBitsExistingDXGISurface@@QEAA@PEAUIDXGIResource@@W4DXGI_MODE_ROTATION@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":95680,"/size":52,"@id":"?NotifyAll@NotificationRegistry@@QEBAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":480864,"/size":32,"@id":"?Release@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":134020,"/size":357,"@id":"?ReleaseOwnershipImpl@CDXGIOutput@@QEAAX_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":481056,"/size":32,"@id":"?Release@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":134028,"/size":357,"@id":"?ReleaseOwnershipImpl@CDXGIOutput@@QEAAX_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":53416,"/size":236,"@id":"?wil_details_RecordUsageInPropertyCache@@YA?AUwil_details_RecordUsageResult@@PEATwil_details_FeaturePropertyCache@@W4wil_details_ServiceReportingKind@@II@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":466992,"/size":16,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$5"}
-{"/cfg_edges":[],"/instructions":[],"/rva":470737,"/size":27,"@id":"`CD3D12Device::CreateFence'::`1'::catch$5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":467184,"/size":16,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":470929,"/size":27,"@id":"`CD3D12Device::CreateFence'::`1'::catch$5"}

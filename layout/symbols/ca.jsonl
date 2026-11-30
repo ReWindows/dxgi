@@ -1,24 +1,24 @@
-{"/rva":294912,"/size":0,"/vaddr":6442745856,"@id":"??$Sample@$0FH@@@YAXPEAEPEAM@Z"}
+{"/rva":295056,"/size":0,"/vaddr":6442746000,"@id":"??$Sample@$0FH@@@YAXPEAEPEAM@Z"}
 {"/rva":102924,"/size":0,"/vaddr":6442553868,"@id":"??1HybridInfo@CDXGISwapChain@@QEAA@XZ"}
 {"/rva":667328,"/size":0,"/vaddr":6443118272,"@id":"??_C@_08BLCNBBC@A8_UNORM@"}
-{"/rva":644736,"/size":0,"/vaddr":6443095680,"@id":"??_C@_0CF@FHOJMFII@AslpPathWildcardPeekNode?5failed@"}
-{"/rva":692912,"/size":0,"/vaddr":6443143856,"@id":"??_C@_0CJ@NLHCGEFK@AslpFileGetVersionAttributes?5fa@"}
+{"/rva":644680,"/size":0,"/vaddr":6443095624,"@id":"??_C@_0CF@FHOJMFII@AslpPathWildcardPeekNode?5failed@"}
+{"/rva":692928,"/size":0,"/vaddr":6443143872,"@id":"??_C@_0CJ@NLHCGEFK@AslpFileGetVersionAttributes?5fa@"}
 {"/rva":631000,"/size":0,"/vaddr":6443081944,"@id":"??_C@_0CM@GCOOPFAM@D3DKMTGetContextInProcessSchedu@"}
-{"/rva":349176,"/size":198,"/vaddr":6442800120,"@id":"?CheckDxgiDebugDll@@YAXXZ"}
+{"/rva":349340,"/size":198,"/vaddr":6442800284,"@id":"?CheckDxgiDebugDll@@YAXXZ"}
 {"/rva":77760,"/size":0,"/vaddr":6442528704,"@id":"?CheckInterfaceSupport@CDXGIAdapter@@UEAAJAEBU_GUID@@PEAT_LARGE_INTEGER@@@Z"}
 {"/rva":102912,"/size":0,"/vaddr":6442553856,"@id":"?DeviceCompletedHWNDFullscreenTransition@CD3D12Device@@UEAAXXZ"}
-{"/rva":269128,"/size":0,"/vaddr":6442720072,"@id":"?InternalRelease@?$ComPtr@UIActivationFactory@@@WRL@Microsoft@@IEAAKXZ"}
+{"/rva":269272,"/size":0,"/vaddr":6442720216,"@id":"?InternalRelease@?$ComPtr@UIActivationFactory@@@WRL@Microsoft@@IEAAKXZ"}
 {"/rva":123332,"/size":28,"/vaddr":6442574276,"@id":"?RecordReturn@details@wil@@YAHJ@Z"}
-{"/rva":526412,"/size":976,"/vaddr":6442977356,"@id":"AslFileAllocAndGetAttributes"}
-{"/procedure_size":44,"/rva":394748,"/size":44,"/vaddr":6442845692,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,`CDXGISwapChain::SetDestSize'::`2'::SAPIETWHelper>::operator long"}
+{"/rva":526604,"/size":976,"/vaddr":6442977548,"@id":"AslFileAllocAndGetAttributes"}
+{"/procedure_size":44,"/rva":394940,"/size":44,"/vaddr":6442845884,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,`CDXGISwapChain::SetDestSize'::`2'::SAPIETWHelper>::operator long"}
 {"/rva":675160,"/size":0,"/vaddr":6443126104,"@id":"IDXGIOutput_SetGammaControl_Stop"}
-{"/rva":582128,"/size":320,"/vaddr":6443033072,"@id":"SdbpGetPathAppraiser"}
-{"/rva":779024,"/size":0,"/vaddr":6443229968,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_rtcore_gdi_rgn_l1_1_0_dll"}
-{"/procedure_size":84,"/rva":184861,"/size":84,"/vaddr":6442635805,"@id":"__DllMainCRTStartup$filt$4"}
+{"/rva":582320,"/size":320,"/vaddr":6443033264,"@id":"SdbpGetPathAppraiser"}
+{"/rva":779088,"/size":0,"/vaddr":6443230032,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_rtcore_gdi_rgn_l1_1_0_dll"}
+{"/procedure_size":84,"/rva":185005,"/size":84,"/vaddr":6442635949,"@id":"__DllMainCRTStartup$filt$4"}
 {"/rva":801792,"/size":0,"/vaddr":6443252736,"@id":"__hmod__ext_ms_win_gdi_dc_l1_2_0_dll"}
 {"/rva":622096,"/size":0,"/vaddr":6443073040,"@id":"__imp_InitializeSid"}
 {"/rva":621096,"/size":0,"/vaddr":6443072040,"@id":"__imp_LoadLibraryExW"}
-{"/procedure_size":12,"/rva":180166,"/size":12,"/vaddr":6442631110,"@id":"`CDXGIFactory::MakeWindowAssociation'::`1'::dtor$1"}
-{"/procedure_size":12,"/rva":176539,"/size":12,"/vaddr":6442627483,"@id":"`CDXGISwapChain::BindToDwm'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":180318,"/size":12,"/vaddr":6442631262,"@id":"`CLazyModule::CLazyModule'::`1'::dtor$8"}
+{"/procedure_size":12,"/rva":180310,"/size":12,"/vaddr":6442631254,"@id":"`CDXGIFactory::MakeWindowAssociation'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":176683,"/size":12,"/vaddr":6442627627,"@id":"`CDXGISwapChain::BindToDwm'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":180462,"/size":12,"/vaddr":6442631406,"@id":"`CLazyModule::CLazyModule'::`1'::dtor$8"}
 {"/rva":623176,"/size":0,"/vaddr":6443074120,"@id":"win32u_NULL_THUNK_DATA"}

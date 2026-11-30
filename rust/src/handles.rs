@@ -35,6 +35,9 @@ pub struct ATL_CComCritSecLock_class_ATL__CComCriticalSection { _opaque: [u8; 0]
 pub struct ATL_CComCriticalSection { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct ATL_CComMultiThreadModelNoCS { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct ATL_CComObjectRootBase { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -789,6 +792,9 @@ pub struct Microsoft_WRL_ComPtr_struct_Windows__UI__Core__ICoreWindow { _opaque:
 
 #[repr(C)]
 pub struct Microsoft_WRL_DelegateTraits__1 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct Microsoft_WRL_Details { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct Microsoft_WRL_Details_RuntimeClassImpl_struct_Microsoft__WRL__RuntimeClassFlags_2___1__0__0__struct_Microsoft__WRL__Implements_struct_Microsoft__WRL__RuntimeClassFlags_2___struct_Windows__Foundation__ITypedEventHandler_class_Windows__UI__Composition__Core__CompositorController____struct_IInspectable_____class_Microsoft__WRL__FtmBase { _opaque: [u8; 0] }

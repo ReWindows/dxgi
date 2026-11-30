@@ -1,21 +1,21 @@
-{"/rva":690712,"/size":0,"/vaddr":6443141656,"@id":"??_C@_0BD@NJPGHOHJ@AslStringDuplicate@"}
-{"/rva":704840,"/size":0,"/vaddr":6443155784,"@id":"??_C@_0BJ@GELLJEDM@SdbpOpenDatabaseInMemory@"}
-{"/rva":701416,"/size":0,"/vaddr":6443152360,"@id":"??_C@_0CB@NOENIKHC@Unknown?5registry?5value?5data?5typ@"}
+{"/rva":690688,"/size":0,"/vaddr":6443141632,"@id":"??_C@_0BD@NJPGHOHJ@AslStringDuplicate@"}
+{"/rva":704872,"/size":0,"/vaddr":6443155816,"@id":"??_C@_0BJ@GELLJEDM@SdbpOpenDatabaseInMemory@"}
+{"/rva":701360,"/size":0,"/vaddr":6443152304,"@id":"??_C@_0CB@NOENIKHC@Unknown?5registry?5value?5data?5typ@"}
 {"/rva":678168,"/size":0,"/vaddr":6443129112,"@id":"??_C@_0CF@IFOGLCOI@IDXGIOutput?3?3FindClosestMatchin@"}
-{"/rva":695824,"/size":0,"/vaddr":6443146768,"@id":"??_C@_0CJ@NGKNMDF@AslFileMappingEnsureMappedAs?5fa@"}
+{"/rva":695904,"/size":0,"/vaddr":6443146848,"@id":"??_C@_0CJ@NGKNMDF@AslFileMappingEnsureMappedAs?5fa@"}
 {"/rva":640944,"/size":0,"/vaddr":6443091888,"@id":"??_C@_0HB@JOMGHDED@Unexpected?5failure?5during?5Query@"}
-{"/rva":483184,"/size":48,"/vaddr":6442934128,"@id":"?CreateSharedHandleInternal@CD3D12Resource@@UEAAJPEBU_SECURITY_ATTRIBUTES@@KPEBGPEAPEAX@Z"}
+{"/rva":483376,"/size":48,"/vaddr":6442934320,"@id":"?CreateSharedHandleInternal@CD3D12Resource@@UEAAJPEBU_SECURITY_ATTRIBUTES@@KPEBGPEAPEAX@Z"}
 {"/rva":8272,"/size":0,"/vaddr":6442459216,"@id":"?SetMaximumFrameLatency@CDXGISwapChain@@UEAAJI@Z"}
-{"/rva":288760,"/size":664,"/vaddr":6442739704,"@id":"?SetOrdinalAndTakeRef@CDXGIAdapter@@QEAAXIPEAVCDXGIFactory@@PEAUHINSTANCE__@@@Z"}
-{"/rva":274048,"/size":184,"/vaddr":6442724992,"@id":"?what@ResultException@wil@@UEBAPEBDXZ"}
-{"/procedure_size":22,"/rva":542675,"/size":22,"/vaddr":6442993619,"@id":"SdbGetMatchingExeEx$filt$0"}
-{"/rva":575968,"/size":132,"/vaddr":6443026912,"@id":"SdbpGetMappedTagData"}
-{"/rva":581504,"/size":240,"/vaddr":6443032448,"@id":"SdbpGetPathAppPatch"}
-{"/rva":157253,"/size":18,"/vaddr":6442608197,"@id":"__imp_load_GetMonitorInfoW"}
-{"/procedure_size":40,"/rva":473590,"/size":40,"/vaddr":6442924534,"@id":"`CD3D12Device::CreateSurfaceInternalExtended'::`1'::catch$11"}
-{"/procedure_size":16,"/rva":183754,"/size":16,"/vaddr":6442634698,"@id":"`CDXGISwapChain::CPrepWin32Sentinel::~CPrepWin32Sentinel'::`1'::dtor$0"}
+{"/rva":288904,"/size":664,"/vaddr":6442739848,"@id":"?SetOrdinalAndTakeRef@CDXGIAdapter@@QEAAXIPEAVCDXGIFactory@@PEAUHINSTANCE__@@@Z"}
+{"/rva":274192,"/size":184,"/vaddr":6442725136,"@id":"?what@ResultException@wil@@UEBAPEBDXZ"}
+{"/procedure_size":22,"/rva":542867,"/size":22,"/vaddr":6442993811,"@id":"SdbGetMatchingExeEx$filt$0"}
+{"/rva":576160,"/size":132,"/vaddr":6443027104,"@id":"SdbpGetMappedTagData"}
+{"/rva":581696,"/size":240,"/vaddr":6443032640,"@id":"SdbpGetPathAppPatch"}
+{"/rva":157301,"/size":18,"/vaddr":6442608245,"@id":"__imp_load_GetMonitorInfoW"}
+{"/procedure_size":40,"/rva":473782,"/size":40,"/vaddr":6442924726,"@id":"`CD3D12Device::CreateSurfaceInternalExtended'::`1'::catch$11"}
+{"/procedure_size":16,"/rva":183898,"/size":16,"/vaddr":6442634842,"@id":"`CDXGISwapChain::CPrepWin32Sentinel::~CPrepWin32Sentinel'::`1'::dtor$0"}
 {"/procedure_size":25,"/rva":4624,"/size":25,"/vaddr":6442455568,"@id":"`dynamic initializer for 'g_Module''"}
-{"/procedure_size":32,"/rva":456698,"/size":32,"/vaddr":6442907642,"@id":"`std::vector<ATL::CComPtr<IDXGIResource>,std::allocator<ATL::CComPtr<IDXGIResource> > >::_Reallocate'::`1'::catch$1"}
-{"/procedure_size":32,"/rva":362384,"/size":32,"/vaddr":6442813328,"@id":"`std::vector<unsigned short,std::allocator<unsigned short> >::resize'::`1'::catch$0"}
+{"/procedure_size":32,"/rva":456890,"/size":32,"/vaddr":6442907834,"@id":"`std::vector<ATL::CComPtr<IDXGIResource>,std::allocator<ATL::CComPtr<IDXGIResource> > >::_Reallocate'::`1'::catch$1"}
+{"/procedure_size":32,"/rva":362576,"/size":32,"/vaddr":6442813520,"@id":"`std::vector<unsigned short,std::allocator<unsigned short> >::resize'::`1'::catch$0"}
 {"/procedure_size":27,"/rva":131692,"/size":27,"/vaddr":6442582636,"@id":"std::vector<unsigned __int64,std::allocator<unsigned __int64> >::_Tidy"}
 {"/rva":852080,"/size":0,"/vaddr":6443303024,"@id":"api-ms-win-core-winrt-error-l1-1-1_NULL_THUNK_DATA_DLA"}
