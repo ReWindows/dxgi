@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":28744,"/size":110,"@id":"??$_Sort@PEAUSAdapterDesc@@_J@std@@YAXPEAUSAdapterDesc@@0_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":240056,"/size":44,"@id":"?CheckMonitorPowerAndVidPnOwnership@CDXGISwapChain@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":430092,"/size":644,"@id":"?Create@CDXGIIndirectSwapChain@@AEAAXPEBU_SECURITY_ATTRIBUTES@@KPEBGKPEAPEAUIDXGIResource@@PEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":344900,"/size":636,"@id":"?CreateOutputFromHandle@CDXGIFactory@@QEAAJPEAUIUnknown@@PEAXPEAPEAUIDXGIOutput@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":239916,"/size":44,"@id":"?CheckMonitorPowerAndVidPnOwnership@CDXGISwapChain@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":428684,"/size":644,"@id":"?Create@CDXGIIndirectSwapChain@@AEAAXPEBU_SECURITY_ATTRIBUTES@@KPEBGKPEAPEAUIDXGIResource@@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":344388,"/size":636,"@id":"?CreateOutputFromHandle@CDXGIFactory@@QEAAJPEAUIUnknown@@PEAXPEAPEAUIDXGIOutput@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":30400,"/size":144,"@id":"?MonitorEnumProc@CDXGIOutput@@CAHPEAUHMONITOR__@@PEAUHDC__@@PEAUtagRECT@@_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":161712,"/size":16,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":415692,"/size":176,"@id":"McTemplateU0pqtppp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":358790,"/size":48,"@id":"`CDXGIFactory::OnAltEnter'::`1'::catch$6"}
-{"/cfg_edges":[],"/instructions":[],"/rva":440363,"/size":12,"@id":"`CDXGITelemetryHelper::LogDXGI2FactoryCreateAttempt'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":164809,"/size":28,"@id":"`std::_List_buy<std::pair<SGuid const ,CPrivateData>,std::allocator<std::pair<SGuid const ,CPrivateData> > >::_Buynode<std::pair<_GUID,CPrivateData> >'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":162192,"/size":16,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":414620,"/size":176,"@id":"McTemplateU0pqtppp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":358502,"/size":48,"@id":"`CDXGIFactory::OnAltEnter'::`1'::catch$6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":439863,"/size":12,"@id":"`CDXGITelemetryHelper::LogDXGI2FactoryCreateAttempt'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":165289,"/size":28,"@id":"`std::_List_buy<std::pair<SGuid const ,CPrivateData>,std::allocator<std::pair<SGuid const ,CPrivateData> > >::_Buynode<std::pair<_GUID,CPrivateData> >'::`1'::dtor$0"}

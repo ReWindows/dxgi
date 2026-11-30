@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":280628,"/size":268,"@id":"??$StretchScanline@$0FH@$0FH@@@YAXPEAEII0II@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":316881,"/size":12,"@id":"`CDXGIOutput::GetOwnerDevice'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":406221,"/size":52,"@id":"`CDXGISwapChain::ScenarioResizeTarget'::`1'::catch$24"}
-{"/cfg_edges":[],"/instructions":[],"/rva":322754,"/size":32,"@id":"`std::vector<DISPLAYCONFIG_PATH_INFO,std::allocator<DISPLAYCONFIG_PATH_INFO> >::resize'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":151206,"/size":6,"@id":"memset"}
+{"/cfg_edges":[],"/instructions":[],"/rva":283644,"/size":268,"@id":"??$StretchScanline@$0FH@$0FH@@@YAXPEAEII0II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":316385,"/size":12,"@id":"`CDXGIOutput::GetOwnerDevice'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":405101,"/size":52,"@id":"`CDXGISwapChain::ScenarioResizeTarget'::`1'::catch$24"}
+{"/cfg_edges":[],"/instructions":[],"/rva":322018,"/size":32,"@id":"`std::vector<DISPLAYCONFIG_PATH_INFO,std::allocator<DISPLAYCONFIG_PATH_INFO> >::resize'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":151686,"/size":6,"@id":"memset"}

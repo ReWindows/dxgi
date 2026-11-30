@@ -1,15 +1,15 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":323908,"/size":32,"@id":"??$_Allocate@D@std@@YAPEAD_KPEAD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":323172,"/size":32,"@id":"??$_Allocate@D@std@@YAPEAD_KPEAD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":31596,"/size":46,"@id":"??1CETWEvent_IDXGIAdapter_CheckInterfaceSupport@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":295516,"/size":80,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAHAAFH@@@V?$Valid@$0IAAHAAAF@@@V?$Valid@$0IIHKAAAE@@@V?$Valid@$0IIHKAACC@@@V?$Valid@$0IIHKAACI@@@V?$Valid@$0IIHKAADC@@@VNoOp@@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@@@VDXGIContractHrBase@@@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":381820,"/size":626,"@id":"?EnsureChildDeviceInternal@CDXGISwapChain@@QEAAJPEAUIDXGIAdapter@@W4DXGI_INTERNAL_CHILD_DEVICE_TYPE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":420192,"/size":32,"@id":"?GetMultiplaneOverlayGroupCaps@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAJIIPEAUDXGI_INTERNAL_MULTIPLANE_OVERLAY_GROUP_CAPS@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43776,"/size":164,"@id":"?Release@?$CComObject@VCDXGIOutput@@@ATL@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":318720,"/size":232,"@id":"?SetDisplaySurface@CDXGIOutput@@UEAAJPEAUIDXGISurface@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":267316,"/size":144,"@id":"?WarpEndSystemMemoryCreation@CDXGIOutputDuplication@@AEAAXPEAVIWarpPrivateAPI@@J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":295016,"/size":80,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAHAAFH@@@V?$Valid@$0IAAHAAAF@@@V?$Valid@$0IIHKAAAE@@@V?$Valid@$0IIHKAACC@@@V?$Valid@$0IIHKAACI@@@V?$Valid@$0IIHKAADC@@@VNoOp@@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@@@VDXGIContractHrBase@@@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":380700,"/size":626,"@id":"?EnsureChildDeviceInternal@CDXGISwapChain@@QEAAJPEAUIDXGIAdapter@@W4DXGI_INTERNAL_CHILD_DEVICE_TYPE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":419120,"/size":32,"@id":"?GetMultiplaneOverlayGroupCaps@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAJIIPEAUDXGI_INTERNAL_MULTIPLANE_OVERLAY_GROUP_CAPS@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45344,"/size":164,"@id":"?Release@?$CComObject@VCDXGIOutput@@@ATL@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":317984,"/size":232,"@id":"?SetDisplaySurface@CDXGIOutput@@UEAAJPEAUIDXGISurface@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":267188,"/size":144,"@id":"?WarpEndSystemMemoryCreation@CDXGIOutputDuplication@@AEAAXPEAVIWarpPrivateAPI@@J@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":32612,"/size":27,"@id":"?_Tidy@?$vector@EV?$allocator@E@std@@@std@@IEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":274032,"/size":144,"@id":"McTemplateU0pqqp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":155108,"/size":12,"@id":"__imp_load_SetForegroundWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":167728,"/size":12,"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":312126,"/size":12,"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":163362,"/size":49,"@id":"`CDXGISwapChain::HybridInfo::HybridInfo'::`1'::dtor$8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":364325,"/size":57,"@id":"`std::vector<SAdapterDesc,std::allocator<SAdapterDesc> >::_Insert_n'::`1'::catch$9"}
+{"/cfg_edges":[],"/instructions":[],"/rva":273536,"/size":144,"@id":"McTemplateU0pqqp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":155588,"/size":12,"@id":"__imp_load_SetForegroundWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":168288,"/size":12,"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":311630,"/size":12,"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":163842,"/size":49,"@id":"`CDXGISwapChain::HybridInfo::HybridInfo'::`1'::dtor$8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":363253,"/size":57,"@id":"`std::vector<SAdapterDesc,std::allocator<SAdapterDesc> >::_Insert_n'::`1'::catch$9"}

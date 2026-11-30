@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":46952,"/size":200,"@id":"??0CDXGIOutput@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":123780,"/size":200,"@id":"?LowerBound@RawUsageIndex@details_abi@wil@@AEAAPEAEPEAE_KPEAX1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":76884,"/size":226,"@id":"?RemoveAdapter@CDXGIFactory@@QEAAXPEAVCDXGIAdapter@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":424368,"/size":28,"@id":"?SwapBuffers@CDXGISwapChainDWMLegacy@@UEAAJII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":117084,"/size":44,"@id":"?ensure@heap_buffer@details_abi@wil@@QEAA_N_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":415048,"/size":136,"@id":"McTemplateU0pqpp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":323748,"/size":160,"@id":"McTemplateU0qqqqx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":410842,"/size":12,"@id":"`SwapChainWindowEventHook'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":170992,"/size":24,"@id":"wil::details::`dynamic atexit destructor for 'g_enabledStateManager''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48520,"/size":200,"@id":"??0CDXGIOutput@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":124260,"/size":200,"@id":"?LowerBound@RawUsageIndex@details_abi@wil@@AEAAPEAEPEAE_KPEAX1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":78452,"/size":226,"@id":"?RemoveAdapter@CDXGIFactory@@QEAAXPEAVCDXGIAdapter@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":422960,"/size":28,"@id":"?SwapBuffers@CDXGISwapChainDWMLegacy@@UEAAJII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":117564,"/size":44,"@id":"?ensure@heap_buffer@details_abi@wil@@QEAA_N_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":413976,"/size":136,"@id":"McTemplateU0pqpp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":323012,"/size":160,"@id":"McTemplateU0qqqqx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":409722,"/size":12,"@id":"`SwapChainWindowEventHook'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":171456,"/size":24,"@id":"wil::details::`dynamic atexit destructor for 'g_enabledStateManager''"}

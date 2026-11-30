@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":28364,"/size":68,"@id":"??1GameConfigStore@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":13080,"/size":56,"@id":"?GetAdapterLuid@CDXGIOutput@@QEBA?AU_LUID@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":427344,"/size":128,"@id":"?UnregisterVideoMemoryBudgetChangeNotification@CDXGIAdapter@@UEAAXK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":425936,"/size":128,"@id":"?UnregisterVideoMemoryBudgetChangeNotification@CDXGIAdapter@@UEAAXK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10512,"/size":88,"@id":"_TlgEnableCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":261585,"/size":98,"@id":"`CDXGIOutputDuplication::AcquireNextFrame'::`1'::catch$25"}
+{"/cfg_edges":[],"/instructions":[],"/rva":261457,"/size":98,"@id":"`CDXGIOutputDuplication::AcquireNextFrame'::`1'::catch$25"}

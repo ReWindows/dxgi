@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":245776,"/size":84,"@id":"??1?$CComPtr@UIDXGISwapChain@@@ATL@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":270656,"/size":248,"@id":"?GetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput6@@@@UEAAJAEBU_GUID@@PEAIPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":117952,"/size":16,"@id":"?IsGameConfigStoreApplication@@YA_NUDxgGameConfig@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":362768,"/size":40,"@id":"?SetPrivateDataInterface@CDXGIFactory@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":128704,"/size":16,"@id":"?UCAddUse@?$CUseCountedObject@V?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":335760,"/size":80,"@id":"DXGIGetDebugInterface1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":169500,"/size":12,"@id":"`CAdjustEnumForHybrid<CDXGIFactoryWrapper>::AdjustEnumForHybrid'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":312162,"/size":12,"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$5"}
-{"/cfg_edges":[],"/instructions":[],"/rva":169681,"/size":27,"@id":"`CLazyModule::InsertSwapChain'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":171120,"/size":12,"@id":"`dynamic atexit destructor for 'g_Module''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":245648,"/size":84,"@id":"??1?$CComPtr@UIDXGISwapChain@@@ATL@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":270160,"/size":248,"@id":"?GetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput6@@@@UEAAJAEBU_GUID@@PEAIPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118432,"/size":16,"@id":"?IsGameConfigStoreApplication@@YA_NUDxgGameConfig@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":361696,"/size":40,"@id":"?SetPrivateDataInterface@CDXGIFactory@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129184,"/size":16,"@id":"?UCAddUse@?$CUseCountedObject@V?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":335248,"/size":80,"@id":"DXGIGetDebugInterface1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":165948,"/size":12,"@id":"`CAdjustEnumForHybrid<CDXGIFactoryWrapper>::AdjustEnumForHybrid'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":311666,"/size":12,"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":170148,"/size":27,"@id":"`CLazyModule::InsertSwapChain'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":171584,"/size":12,"@id":"`dynamic atexit destructor for 'g_Module''"}

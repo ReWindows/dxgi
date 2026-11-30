@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":313620,"/size":268,"@id":"?GetFrameStatisticsImpl@CDXGIOutput@@QEAAJPEAUDXGI_FRAME_STATISTICS@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":313124,"/size":268,"@id":"?GetFrameStatisticsImpl@CDXGIOutput@@QEAAJPEAUDXGI_FRAME_STATISTICS@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":32420,"/size":92,"@id":"?IsRef@@YA_NPEAUHINSTANCE__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":400424,"/size":40,"@id":"?ProxyFlipBufferIndex@?$CFlipPresentToDWM@UCDXGISwapChainWrapper@@@@QEAAIXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":161520,"/size":16,"@id":"?QueryInterface@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":123980,"/size":513,"@id":"?RecordUsageInternal@RawUsageIndex@details_abi@wil@@AEAA_NPEAX_K01I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":399304,"/size":40,"@id":"?ProxyFlipBufferIndex@?$CFlipPresentToDWM@UCDXGISwapChainWrapper@@@@QEAAIXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":162000,"/size":16,"@id":"?QueryInterface@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":124460,"/size":513,"@id":"?RecordUsageInternal@RawUsageIndex@details_abi@wil@@AEAA_NPEAX_K01I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":25396,"/size":212,"@id":"?resize@?$vector@U_D3DKMT_ADAPTERINFO@@V?$allocator@U_D3DKMT_ADAPTERINFO@@@std@@@std@@QEAAX_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":30244,"/size":156,"@id":"TraceLoggingRegisterEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":398301,"/size":12,"@id":"`CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList>::PresentExtended'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":165810,"/size":12,"@id":"`CDXGIAdapter::CheckInterfaceSupport'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":166634,"/size":12,"@id":"`CDXGIFactory::CreateSwapChainImpl'::`1'::dtor$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":397181,"/size":12,"@id":"`CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList>::PresentExtended'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":166370,"/size":12,"@id":"`CDXGIAdapter::CheckInterfaceSupport'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":167194,"/size":12,"@id":"`CDXGIFactory::CreateSwapChainImpl'::`1'::dtor$4"}

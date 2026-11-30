@@ -1,22 +1,22 @@
-{"/rva":278756,"/size":172,"/vaddr":6442729700,"@id":"??$StretchScanline@$0BI@$0FJ@@@YAXPEAEII0II@Z"}
-{"/rva":77248,"/size":464,"/vaddr":6442528192,"@id":"??0CDXGIFactory@@QEAA@XZ"}
+{"/rva":278088,"/size":172,"/vaddr":6442729032,"@id":"??$StretchScanline@$0BI@$0FJ@@@YAXPEAEII0II@Z"}
+{"/rva":78816,"/size":464,"/vaddr":6442529760,"@id":"??0CDXGIFactory@@QEAA@XZ"}
 {"/rva":470264,"/size":0,"/vaddr":6442921208,"@id":"??_7?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@6BIDXGIOutputPartner@@@"}
-{"/rva":485592,"/size":0,"/vaddr":6442936536,"@id":"??_C@_0CE@CPBPFGKP@D3DKMTOpenAdapterFromGdiDisplayN@"}
+{"/rva":485576,"/size":0,"/vaddr":6442936520,"@id":"??_C@_0CE@CPBPFGKP@D3DKMTOpenAdapterFromGdiDisplayN@"}
 {"/rva":524128,"/size":0,"/vaddr":6442975072,"@id":"??_C@_0EM@IIBHLKDA@CheckMultiplaneOverlaySupportInt@"}
-{"/rva":147344,"/size":0,"/vaddr":6442598288,"@id":"??_Eout_of_range@std@@UEAAPEAXI@Z"}
-{"/rva":327168,"/size":671,"/vaddr":6442778112,"@id":"?ETWRundown@CLazyModule@@QEAAXXZ"}
-{"/rva":419120,"/size":416,"/vaddr":6442870064,"@id":"?EnsureChildDevice@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAJPEAUIDXGIAdapter@@W4DXGI_INTERNAL_CHILD_DEVICE_TYPE@@@Z"}
-{"/rva":249232,"/size":240,"/vaddr":6442700176,"@id":"?GetContextAndNotifyFailure@ThreadFailureCallbackHolder@details@wil@@SAXPEAUFailureInfo@3@PEAD_K@Z"}
-{"/rva":266928,"/size":32,"/vaddr":6442717872,"@id":"?ReleaseLock@?$CLockedIndirectFactoryChild@VCDXGIOutput@@@@UEAAXXZ"}
-{"/rva":361136,"/size":32,"/vaddr":6442812080,"@id":"?SetPrivateData@CDXGIFactory@@UEAAJAEBU_GUID@@IPEBX@Z"}
-{"/rva":272672,"/size":188,"/vaddr":6442723616,"@id":"?_Reserve@?$vector@UCallbackRecord@CDestructionNotifier@@V?$allocator@UCallbackRecord@CDestructionNotifier@@@std@@@std@@IEAAX_K@Z"}
-{"/procedure_size":1174,"/rva":73104,"/size":1174,"/vaddr":6442524048,"@id":"CDXGIFactory::SampleAdaptersWorker"}
+{"/rva":147824,"/size":0,"/vaddr":6442598768,"@id":"??_Eout_of_range@std@@UEAAPEAXI@Z"}
+{"/rva":326432,"/size":671,"/vaddr":6442777376,"@id":"?ETWRundown@CLazyModule@@QEAAXXZ"}
+{"/rva":418048,"/size":416,"/vaddr":6442868992,"@id":"?EnsureChildDevice@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAJPEAUIDXGIAdapter@@W4DXGI_INTERNAL_CHILD_DEVICE_TYPE@@@Z"}
+{"/rva":249104,"/size":240,"/vaddr":6442700048,"@id":"?GetContextAndNotifyFailure@ThreadFailureCallbackHolder@details@wil@@SAXPEAUFailureInfo@3@PEAD_K@Z"}
+{"/rva":266800,"/size":32,"/vaddr":6442717744,"@id":"?ReleaseLock@?$CLockedIndirectFactoryChild@VCDXGIOutput@@@@UEAAXXZ"}
+{"/rva":434688,"/size":20,"/vaddr":6442885632,"@id":"?SetPrivateData@CDXGIFactory@@UEAAJAEBU_GUID@@IPEBX@Z"}
+{"/rva":272176,"/size":188,"/vaddr":6442723120,"@id":"?_Reserve@?$vector@UCallbackRecord@CDestructionNotifier@@V?$allocator@UCallbackRecord@CDestructionNotifier@@@std@@@std@@IEAAX_K@Z"}
+{"/procedure_size":1174,"/rva":74672,"/size":1174,"/vaddr":6442525616,"@id":"CDXGIFactory::SampleAdaptersWorker"}
 {"/procedure_size":109,"/rva":42040,"/size":109,"/vaddr":6442492984,"@id":"CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIFactory6>::~CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIFactory6>"}
-{"/rva":151230,"/size":6,"/vaddr":6442602174,"@id":"_XcptFilter"}
+{"/rva":151710,"/size":6,"/vaddr":6442602654,"@id":"_XcptFilter"}
 {"/rva":660000,"/size":0,"/vaddr":6443110944,"@id":"__imp_AdjustWindowRectEx"}
 {"/rva":475744,"/size":0,"/vaddr":6442926688,"@id":"__imp_ReleaseSRWLockShared"}
 {"/rva":476744,"/size":0,"/vaddr":6442927688,"@id":"__imp_RtlVirtualUnwind"}
 {"/rva":475936,"/size":0,"/vaddr":6442926880,"@id":"__imp_WaitForMultipleObjects"}
-{"/procedure_size":12,"/rva":164456,"/size":12,"/vaddr":6442615400,"@id":"`CDXGISwapChainDWMClass<CDXGISwapChainDWMLegacy>::FinalConstruct'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":163520,"/size":12,"/vaddr":6442614464,"@id":"`RetrieveKMTHandle'::`1'::dtor$1"}
-{"/procedure_size":12,"/rva":171088,"/size":12,"/vaddr":6442622032,"@id":"`dynamic atexit destructor for 'g_CompatStringCache''"}
+{"/procedure_size":12,"/rva":164936,"/size":12,"/vaddr":6442615880,"@id":"`CDXGISwapChainDWMClass<CDXGISwapChainDWMLegacy>::FinalConstruct'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":164000,"/size":12,"/vaddr":6442614944,"@id":"`RetrieveKMTHandle'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":171552,"/size":12,"/vaddr":6442622496,"@id":"`dynamic atexit destructor for 'g_CompatStringCache''"}

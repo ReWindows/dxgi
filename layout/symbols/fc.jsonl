@@ -1,18 +1,18 @@
 {"/rva":31488,"/size":0,"/vaddr":6442482432,"@id":"??1?$CComPtr@UID3D11Texture2D@@@ATL@@QEAA@XZ"}
-{"/rva":366288,"/size":48,"/vaddr":6442817232,"@id":"??1?$CUseCountedObject@V?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@UEAA@XZ"}
-{"/rva":295328,"/size":96,"/vaddr":6442746272,"@id":"??1CETWEvent_IDXGIOutput_TakeOwnership@@QEAA@XZ"}
+{"/rva":365216,"/size":48,"/vaddr":6442816160,"@id":"??1?$CUseCountedObject@V?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@UEAA@XZ"}
+{"/rva":294828,"/size":96,"/vaddr":6442745772,"@id":"??1CETWEvent_IDXGIOutput_TakeOwnership@@QEAA@XZ"}
 {"/rva":450936,"/size":0,"/vaddr":6442901880,"@id":"??_7CDXGISwapChainApplicationClass@@6BIDXGISwapChainDWM1@@@"}
-{"/rva":411936,"/size":32,"/vaddr":6442862880,"@id":"?UCQueryInterface@CPublicUseCountWatcher@@UEAAJKAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":413052,"/size":68,"/vaddr":6442863996,"@id":"?UpdateMaxMinRect@FullscreenPresentInfo@@QEAAX_NAEAUtagRECT@@AEBU2@@Z"}
+{"/rva":410864,"/size":32,"/vaddr":6442861808,"@id":"?UCQueryInterface@CPublicUseCountWatcher@@UEAAJKAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":411980,"/size":68,"/vaddr":6442862924,"@id":"?UpdateMaxMinRect@FullscreenPresentInfo@@QEAAX_NAEAUtagRECT@@AEBU2@@Z"}
 {"/rva":473360,"/size":0,"/vaddr":6442924304,"@id":"?_entries@?1??_GetEntries@CDXGILightweightDevice@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B"}
-{"/rva":245548,"/size":8,"/vaddr":6442696492,"@id":"?deallocate@?$_Wrap_alloc@V?$allocator@U?$_List_node@UNotificationRecord@NotificationRegistry@@PEAX@std@@@std@@@std@@QEAAXPEAU?$_List_node@UNotificationRecord@NotificationRegistry@@PEAX@2@_K@Z"}
+{"/rva":245420,"/size":8,"/vaddr":6442696364,"@id":"?deallocate@?$_Wrap_alloc@V?$allocator@U?$_List_node@UNotificationRecord@NotificationRegistry@@PEAX@std@@@std@@@std@@QEAAXPEAU?$_List_node@UNotificationRecord@NotificationRegistry@@PEAX@2@_K@Z"}
 {"/procedure_size":43,"/rva":12144,"/size":43,"/vaddr":6442463088,"@id":"CMTUseCountedObject<CDXGISwapChainApplicationClass>::`scalar deleting destructor'"}
-{"/rva":599952,"/size":0,"/vaddr":6443050896,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntuser_uicontext_ext_l1_1_0_dll"}
+{"/rva":599912,"/size":0,"/vaddr":6443050856,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntuser_uicontext_ext_l1_1_0_dll"}
 {"/rva":660208,"/size":0,"/vaddr":6443111152,"@id":"__imp_GetDeviceCaps"}
 {"/rva":531124,"/size":0,"/vaddr":6442982068,"@id":"__real@3d000000"}
-{"/rva":155796,"/size":0,"/vaddr":6442606740,"@id":"__tailMerge_ext_ms_win_ntuser_private_l1_1_1_dll"}
-{"/procedure_size":12,"/rva":426650,"/size":12,"/vaddr":6442877594,"@id":"`CDXGIAdapter::RegisterVideoMemoryBudgetChangeNotificationEvent'::`1'::dtor$0"}
-{"/procedure_size":50,"/rva":430040,"/size":50,"/vaddr":6442880984,"@id":"`CDXGIIndirectSwapChain::AddBuffer'::`1'::catch$5"}
-{"/procedure_size":52,"/rva":164130,"/size":52,"/vaddr":6442615074,"@id":"`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::catch$30"}
-{"/procedure_size":15,"/rva":170976,"/size":15,"/vaddr":6442621920,"@id":"`dynamic atexit destructor for 'std::_Error_objects<int>::_System_object''"}
+{"/rva":156276,"/size":0,"/vaddr":6442607220,"@id":"__tailMerge_ext_ms_win_ntuser_private_l1_1_1_dll"}
+{"/procedure_size":12,"/rva":425242,"/size":12,"/vaddr":6442876186,"@id":"`CDXGIAdapter::RegisterVideoMemoryBudgetChangeNotificationEvent'::`1'::dtor$0"}
+{"/procedure_size":50,"/rva":428632,"/size":50,"/vaddr":6442879576,"@id":"`CDXGIIndirectSwapChain::AddBuffer'::`1'::catch$5"}
+{"/procedure_size":52,"/rva":164610,"/size":52,"/vaddr":6442615554,"@id":"`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::catch$30"}
+{"/procedure_size":15,"/rva":171440,"/size":15,"/vaddr":6442622384,"@id":"`dynamic atexit destructor for 'std::_Error_objects<int>::_System_object''"}
 {"/procedure_size":219,"/rva":33748,"/size":219,"/vaddr":6442484692,"@id":"std::_Hash<std::_Umap_traits<SGuid,CPrivateData,std::_Uhash_compare<SGuid,std::hash<SGuid>,std::equal_to<SGuid> >,std::allocator<std::pair<SGuid const ,CPrivateData> >,0> >::_Insert<std::pair<SGuid const ,CPrivateData> & __ptr64,std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<SGuid const ,CPrivateData> > > > >"}

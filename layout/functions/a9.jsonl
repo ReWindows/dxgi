@@ -1,13 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":113688,"/size":48,"@id":"??$_Buynode@AEBQEAVCDXGIFactory@@@?$_List_buy@PEAVCDXGIFactory@@V?$allocator@PEAVCDXGIFactory@@@std@@@std@@QEAAPEAU?$_List_node@PEAVCDXGIFactory@@PEAX@1@PEAU21@0AEBQEAVCDXGIFactory@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":126508,"/size":149,"@id":"??$_Insert_at@AEAU?$pair@$$CBU_LUID@@_N@std@@PEAU?$_Tree_node@U?$pair@$$CBU_LUID@@_N@std@@PEAX@2@@?$_Tree@V?$_Tmap_traits@U_LUID@@_NU?$less@U_LUID@@@std@@V?$allocator@U?$pair@$$CBU_LUID@@_N@std@@@3@$0A@@std@@@std@@IEAA?AV?$_Tree_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBU_LUID@@_N@std@@@std@@@std@@@1@_NPEAU?$_Tree_node@U?$pair@$$CBU_LUID@@_N@std@@PEAX@1@AEAU?$pair@$$CBU_LUID@@_N@1@1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":341856,"/size":396,"@id":"??4SAdapterDesc@@QEAAAEAU0@AEBU0@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":446692,"/size":424,"@id":"?CreateProxyWindowImpl@ProxyWindow@@AEAAXAEBUCreationParams@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":265464,"/size":232,"@id":"?IsEqualObject@?$CComPtrBase@UIDXGISurface@@@ATL@@QEAA_NPEAUIUnknown@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":65344,"/size":19,"@id":"?IsSoftware@SAdapterDesc@@QEBA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":128896,"/size":16,"@id":"?RetireUsage@CDXGIBaseAdapter@@UEAAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":157464,"/size":57,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,`CDXGISwapChain::GetLastPresentCount'::`2'::SAPIETWHelper>::operator="}
-{"/cfg_edges":[],"/instructions":[],"/rva":155917,"/size":133,"@id":"__imp_load_GetProcessDpiAwarenessInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":332042,"/size":12,"@id":"`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$5"}
-{"/cfg_edges":[],"/instructions":[],"/rva":165562,"/size":32,"@id":"`std::_List_alloc<0,std::_List_base_types<CDXGIAdapter * __ptr64,std::allocator<CDXGIAdapter * __ptr64> > >::_Buynode0'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":421490,"/size":32,"@id":"`std::vector<CDXGIFactory * __ptr64,std::allocator<CDXGIFactory * __ptr64> >::_Reallocate'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":243415,"/size":28,"@id":"`std::vector<SAdapterDesc,std::allocator<SAdapterDesc> >::push_back'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":115256,"/size":48,"@id":"??$_Buynode@AEBQEAVCDXGIFactory@@@?$_List_buy@PEAVCDXGIFactory@@V?$allocator@PEAVCDXGIFactory@@@std@@@std@@QEAAPEAU?$_List_node@PEAVCDXGIFactory@@PEAX@1@PEAU21@0AEBQEAVCDXGIFactory@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":126988,"/size":149,"@id":"??$_Insert_at@AEAU?$pair@$$CBU_LUID@@_N@std@@PEAU?$_Tree_node@U?$pair@$$CBU_LUID@@_N@std@@PEAX@2@@?$_Tree@V?$_Tmap_traits@U_LUID@@_NU?$less@U_LUID@@@std@@V?$allocator@U?$pair@$$CBU_LUID@@_N@std@@@3@$0A@@std@@@std@@IEAA?AV?$_Tree_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBU_LUID@@_N@std@@@std@@@std@@@1@_NPEAU?$_Tree_node@U?$pair@$$CBU_LUID@@_N@std@@PEAX@1@AEAU?$pair@$$CBU_LUID@@_N@1@1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":341344,"/size":396,"@id":"??4SAdapterDesc@@QEAAAEAU0@AEBU0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":446196,"/size":424,"@id":"?CreateProxyWindowImpl@ProxyWindow@@AEAAXAEBUCreationParams@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":265336,"/size":232,"@id":"?IsEqualObject@?$CComPtrBase@UIDXGISurface@@@ATL@@QEAA_NPEAUIUnknown@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":66912,"/size":19,"@id":"?IsSoftware@SAdapterDesc@@QEBA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129376,"/size":16,"@id":"?RetireUsage@CDXGIBaseAdapter@@UEAAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":157944,"/size":57,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,`CDXGISwapChain::GetLastPresentCount'::`2'::SAPIETWHelper>::operator="}
+{"/cfg_edges":[],"/instructions":[],"/rva":156397,"/size":133,"@id":"__imp_load_GetProcessDpiAwarenessInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":331306,"/size":12,"@id":"`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":166122,"/size":32,"@id":"`std::_List_alloc<0,std::_List_base_types<CDXGIAdapter * __ptr64,std::allocator<CDXGIAdapter * __ptr64> > >::_Buynode0'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":332730,"/size":32,"@id":"`std::vector<CDXGIFactory * __ptr64,std::allocator<CDXGIFactory * __ptr64> >::_Reallocate'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":243287,"/size":28,"@id":"`std::vector<SAdapterDesc,std::allocator<SAdapterDesc> >::push_back'::`1'::dtor$0"}

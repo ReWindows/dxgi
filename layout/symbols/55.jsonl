@@ -1,12 +1,12 @@
-{"/rva":276464,"/size":96,"/vaddr":6442727408,"@id":"??$Sample@$0FL@@@YAXPEAEPEAM@Z"}
-{"/rva":285856,"/size":220,"/vaddr":6442736800,"@id":"??$WritePixel@$0FJ@@@YAXPEAEPEBM@Z"}
-{"/rva":427920,"/size":256,"/vaddr":6442878864,"@id":"??0CDXGIIndirectSwapChain@@QEAA@AEBUTConstructorArgs@0@PEAUILockOwner@@@Z"}
+{"/rva":275968,"/size":96,"/vaddr":6442726912,"@id":"??$Sample@$0FL@@@YAXPEAEPEAM@Z"}
+{"/rva":285152,"/size":224,"/vaddr":6442736096,"@id":"??$WritePixel@$0FJ@@@YAXPEAEPEBM@Z"}
+{"/rva":426512,"/size":256,"/vaddr":6442877456,"@id":"??0CDXGIIndirectSwapChain@@QEAA@AEBUTConstructorArgs@0@PEAUILockOwner@@@Z"}
 {"/rva":31488,"/size":0,"/vaddr":6442482432,"@id":"??1?$CComPtr@UIDXGILightweightDevice@@@ATL@@QEAA@XZ"}
-{"/rva":128576,"/size":64,"/vaddr":6442579520,"@id":"??4?$unique_ptr@XUprocess_heap_deleter@wil@@@wistd@@QEAAAEAV01@$$QEAV01@@Z"}
+{"/rva":129056,"/size":64,"/vaddr":6442580000,"@id":"??4?$unique_ptr@XUprocess_heap_deleter@wil@@@wistd@@QEAAAEAV01@$$QEAV01@@Z"}
 {"/rva":528968,"/size":0,"/vaddr":6442979912,"@id":"??_C@_04LAKIGNM@P010?$AA@"}
 {"/rva":493120,"/size":0,"/vaddr":6442944064,"@id":"??_C@_0BJ@ICLKOEPE@OsThunkDDIGetDeviceState?$AA@"}
 {"/rva":483056,"/size":0,"/vaddr":6442934000,"@id":"??_C@_0BJ@OLGCIBFB@D3DKMTReclaimAllocations?$AA@"}
-{"/rva":123640,"/size":0,"/vaddr":6442574584,"@id":"?UpgradeBufferCount@@YAIW4DXGI_SWAP_EFFECT@@0AEBUDXGI_SWAP_CHAIN_DESC_INTERNAL@@@Z"}
+{"/rva":124120,"/size":0,"/vaddr":6442575064,"@id":"?UpgradeBufferCount@@YAIW4DXGI_SWAP_EFFECT@@0AEBUDXGI_SWAP_CHAIN_DESC_INTERNAL@@@Z"}
 {"/procedure_size":122,"/rva":22144,"/size":122,"/vaddr":6442473088,"@id":"CDXGISwapChain::SetRotation"}
 {"/rva":520040,"/size":0,"/vaddr":6442970984,"@id":"IDXGISwapChainPartner_SetColorSpace_Start"}
 {"/procedure_size":57,"/rva":4400,"/size":57,"/vaddr":6442455344,"@id":"wil::details::`dynamic initializer for 'g_header_init_WilInitialize_ResultMacros_DesktopOrSystem''"}

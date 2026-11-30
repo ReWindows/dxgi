@@ -1,12 +1,12 @@
-{"/rva":242940,"/size":0,"/vaddr":6442693884,"@id":"??1?$list@PEAVCDXGIOutput@@V?$allocator@PEAVCDXGIOutput@@@std@@@std@@QEAA@XZ"}
-{"/rva":341152,"/size":48,"/vaddr":6442792096,"@id":"??1CFinalReleaseSentinel@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@QEAA@XZ"}
-{"/rva":368404,"/size":44,"/vaddr":6442819348,"@id":"?AddAppCompatHighDPIAwareRegKey@@YAXXZ"}
-{"/rva":129440,"/size":48,"/vaddr":6442580384,"@id":"?CheckDwmVidPnOwnership@CDXGISwapChainDWMLegacy@@UEAAJPEAH@Z"}
-{"/rva":108328,"/size":0,"/vaddr":6442559272,"@id":"?DestroyBackBuffers@CDXGISwapChain@@IEAAXXZ"}
-{"/rva":250856,"/size":220,"/vaddr":6442701800,"@id":"?K32GetModuleInformation@details@wil@@YA_NPEAXPEAIPEAD_K@Z"}
-{"/rva":402612,"/size":76,"/vaddr":6442853556,"@id":"?ReleaseLastIndirectBuffer@CDXGISwapChain@@AEAAJIPEAX@Z"}
+{"/rva":242812,"/size":0,"/vaddr":6442693756,"@id":"??1?$list@PEAVCDXGIOutput@@V?$allocator@PEAVCDXGIOutput@@@std@@@std@@QEAA@XZ"}
+{"/rva":340640,"/size":48,"/vaddr":6442791584,"@id":"??1CFinalReleaseSentinel@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@QEAA@XZ"}
+{"/rva":367332,"/size":44,"/vaddr":6442818276,"@id":"?AddAppCompatHighDPIAwareRegKey@@YAXXZ"}
+{"/rva":129920,"/size":48,"/vaddr":6442580864,"@id":"?CheckDwmVidPnOwnership@CDXGISwapChainDWMLegacy@@UEAAJPEAH@Z"}
+{"/rva":109896,"/size":0,"/vaddr":6442560840,"@id":"?DestroyBackBuffers@CDXGISwapChain@@IEAAXXZ"}
+{"/rva":250728,"/size":220,"/vaddr":6442701672,"@id":"?K32GetModuleInformation@details@wil@@YA_NPEAXPEAIPEAD_K@Z"}
+{"/rva":401492,"/size":76,"/vaddr":6442852436,"@id":"?ReleaseLastIndirectBuffer@CDXGISwapChain@@AEAAJIPEAX@Z"}
 {"/rva":615104,"/size":0,"/vaddr":6443066048,"@id":"?data@?$_CComChainData@VCDXGISwapChain@@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@ATL@@2U_ATL_CHAINDATA@2@A"}
-{"/rva":120956,"/size":0,"/vaddr":6442571900,"@id":"?wil_details_StagingConfig_QueryFeatureState@@YAHPEAUwil_details_StagingConfig@@PEAUwil_FeatureState@@IH@Z"}
+{"/rva":121436,"/size":0,"/vaddr":6442572380,"@id":"?wil_details_StagingConfig_QueryFeatureState@@YAHPEAUwil_details_StagingConfig@@PEAUwil_FeatureState@@IH@Z"}
 {"/procedure_size":140,"/rva":9296,"/size":140,"/vaddr":6442460240,"@id":"CDXGIAdapter::QueryVideoMemoryInfo"}
-{"/procedure_size":139,"/rva":337064,"/size":139,"/vaddr":6442788008,"@id":"FindIndex<SAdapterDesc,<lambda_e424ac26298f72c174c910a2495b620c> >"}
+{"/procedure_size":139,"/rva":336552,"/size":139,"/vaddr":6442787496,"@id":"FindIndex<SAdapterDesc,<lambda_e424ac26298f72c174c910a2495b620c> >"}
 {"/rva":660360,"/size":0,"/vaddr":6443111304,"@id":"__imp_EnumDisplayMonitors"}

@@ -1,14 +1,14 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":246800,"/size":12,"@id":"<lambda_87c8d85798ea78242f0953b15d7cc197>::<lambda_invoker_cdecl>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":292936,"/size":172,"@id":"??0CETWEvent_IDXGIOutput_GetGammaControlCapabilities@@QEAA@PEAXPEAUDXGI_GAMMA_CONTROL_CAPABILITIES@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":245576,"/size":60,"@id":"??1?$unordered_map@PEAUHWND__@@UDCompositionInfo@CLazyModule@@U?$hash@PEAUHWND__@@@std@@U?$equal_to@PEAUHWND__@@@5@V?$allocator@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@@5@@std@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":294656,"/size":96,"@id":"??1CETWEvent_IDXGIOutput_GetDisplayModeList@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":369396,"/size":248,"@id":"?AppPreventedFlip@CDXGISwapChain@@QEBAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":353472,"/size":112,"@id":"?EscapeCB@@YAJPEAXPEBU_D3DDDICB_ESCAPE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49024,"/size":160,"@id":"?GetDesc1@CDXGIOutput@@UEAAJPEAUDXGI_OUTPUT_DESC1@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":140576,"/size":203,"@id":"?GetFullscreenState@CDXGISwapChain@@UEAAJPEAHPEAPEAUIDXGIOutput@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":316896,"/size":248,"@id":"?GetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGIFactory6@@@@UEAAJAEBU_GUID@@PEAIPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":162352,"/size":16,"@id":"?Release@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WKA@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":86824,"/size":550,"@id":"?ValidateResizeBuffers@CDXGISwapChain@@QEBAJW4EResizeEntryPoint@@IIIW4DXGI_FORMAT@@IPEBIPEBQEAUIUnknown@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":147460,"/size":36,"@id":"?_Xout_of_range@std@@YAXPEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":163999,"/size":38,"@id":"`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::dtor$4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":339567,"/size":12,"@id":"`std::_Unguarded_partition<SAdapterDesc * __ptr64>'::`1'::dtor$12"}
+{"/cfg_edges":[],"/instructions":[],"/rva":246672,"/size":12,"@id":"<lambda_87c8d85798ea78242f0953b15d7cc197>::<lambda_invoker_cdecl>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":292436,"/size":172,"@id":"??0CETWEvent_IDXGIOutput_GetGammaControlCapabilities@@QEAA@PEAXPEAUDXGI_GAMMA_CONTROL_CAPABILITIES@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":245448,"/size":60,"@id":"??1?$unordered_map@PEAUHWND__@@UDCompositionInfo@CLazyModule@@U?$hash@PEAUHWND__@@@std@@U?$equal_to@PEAUHWND__@@@5@V?$allocator@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@@5@@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":294156,"/size":96,"@id":"??1CETWEvent_IDXGIOutput_GetDisplayModeList@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":368324,"/size":248,"@id":"?AppPreventedFlip@CDXGISwapChain@@QEBAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":352960,"/size":112,"@id":"?EscapeCB@@YAJPEAXPEBU_D3DDDICB_ESCAPE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50592,"/size":160,"@id":"?GetDesc1@CDXGIOutput@@UEAAJPEAUDXGI_OUTPUT_DESC1@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":141056,"/size":203,"@id":"?GetFullscreenState@CDXGISwapChain@@UEAAJPEAHPEAPEAUIDXGIOutput@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":356224,"/size":256,"@id":"?GetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGIFactory6@@@@UEAAJAEBU_GUID@@PEAIPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":162832,"/size":16,"@id":"?Release@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WKA@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":88392,"/size":550,"@id":"?ValidateResizeBuffers@CDXGISwapChain@@QEBAJW4EResizeEntryPoint@@IIIW4DXGI_FORMAT@@IPEBIPEBQEAUIUnknown@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":147940,"/size":36,"@id":"?_Xout_of_range@std@@YAXPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":164479,"/size":38,"@id":"`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::dtor$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":339055,"/size":12,"@id":"`std::_Unguarded_partition<SAdapterDesc * __ptr64>'::`1'::dtor$12"}

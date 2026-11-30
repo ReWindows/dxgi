@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":31980,"/size":24,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAHAAAO@@@V?$Valid@$0IIHKAAAF@@@V?$Valid@$0IHKAAAG@@@V?$Valid@$0IHKAAAH@@@V?$Valid@$0IIHKAAAK@@@V?$Valid@$0IHKAAAB@@@V?$Valid@$0IHKAAAK@@@V?$Valid@$0IHKAACP@@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@@@@@YAII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":244396,"/size":24,"@id":"??1UniqueHMODULE@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":74960,"/size":468,"@id":"?EnumAdapterImpl@CDXGIFactory@@QEAAJIPEAPEAUIDXGIAdapter1@@_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":244268,"/size":24,"@id":"??1UniqueHMODULE@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":76528,"/size":468,"@id":"?EnumAdapterImpl@CDXGIFactory@@QEAAJIPEAPEAUIDXGIAdapter1@@_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":9768,"/size":143,"@id":"?Init@HardwareContentProtectionTeardownModuleData@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":271040,"/size":144,"@id":"?RegisterDestructionCallback@CDestructionNotifier@@UEAAJP6AXPEAX@Z0PEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51936,"/size":16,"@id":"?ReleaseLock@CLockedFactoryChild@@UEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":431232,"/size":27,"@id":"`ATL::CComObject<CDXGILightweightDevice>::CreateInstance'::`1'::catch$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":344627,"/size":27,"@id":"`CDXGIFactory::CreateIndirectSwapChainImpl'::`1'::catch$5"}
-{"/cfg_edges":[],"/instructions":[],"/rva":167590,"/size":12,"@id":"`CDXGIFactory::FinalRelease'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":165205,"/size":12,"@id":"`CDXGITelemetryHelper::LogCreateSwapChainEvent_Worker'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":324199,"/size":37,"@id":"`std::basic_string<char,std::char_traits<char>,std::allocator<char> >::_Construct<std::_Vector_iterator<std::_Vector_val<std::_Simple_types<unsigned short> > > >'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":270544,"/size":144,"@id":"?RegisterDestructionCallback@CDestructionNotifier@@UEAAJP6AXPEAX@Z0PEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":53504,"/size":16,"@id":"?ReleaseLock@CLockedFactoryChild@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":429824,"/size":27,"@id":"`ATL::CComObject<CDXGILightweightDevice>::CreateInstance'::`1'::catch$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":344115,"/size":27,"@id":"`CDXGIFactory::CreateIndirectSwapChainImpl'::`1'::catch$5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":168150,"/size":12,"@id":"`CDXGIFactory::FinalRelease'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":165685,"/size":12,"@id":"`CDXGITelemetryHelper::LogCreateSwapChainEvent_Worker'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":323463,"/size":37,"@id":"`std::basic_string<char,std::char_traits<char>,std::allocator<char> >::_Construct<std::_Vector_iterator<std::_Vector_val<std::_Simple_types<unsigned short> > > >'::`1'::catch$0"}

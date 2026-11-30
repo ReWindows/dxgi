@@ -1,17 +1,17 @@
-{"/procedure_size":44,"/rva":295596,"/size":44,"/vaddr":6442746540,"@id":"<lambda_bec204ad8990658612c367a265bb9869>::operator()"}
+{"/procedure_size":44,"/rva":295096,"/size":44,"/vaddr":6442746040,"@id":"<lambda_bec204ad8990658612c367a265bb9869>::operator()"}
 {"/rva":31488,"/size":0,"/vaddr":6442482432,"@id":"??1?$CComPtr@UIDXGIDevice@@@ATL@@QEAA@XZ"}
 {"/rva":528160,"/size":0,"/vaddr":6442979104,"@id":"??_C@_09CGBLLNDM@R16_FLOAT?$AA@"}
 {"/rva":482632,"/size":0,"/vaddr":6442933576,"@id":"??_C@_0CF@CBPHPBJO@D3DKMTOpenSyncObjectNtHandleFrom@"}
-{"/rva":353216,"/size":204,"/vaddr":6442804160,"@id":"?EnumWarpAdapter@CDXGIFactory@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":309024,"/size":48,"/vaddr":6442759968,"@id":"?GetDesc@CSourceBitsExistingDXGISurface@@UEAAXPEAUDXGI_SURFACE_DESC@@@Z"}
-{"/rva":162656,"/size":16,"/vaddr":6442613600,"@id":"?Release@?$CDelegatingUseCountedObject@V?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@W7EAAKXZ"}
+{"/rva":352704,"/size":204,"/vaddr":6442803648,"@id":"?EnumWarpAdapter@CDXGIFactory@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":308528,"/size":48,"/vaddr":6442759472,"@id":"?GetDesc@CSourceBitsExistingDXGISurface@@UEAAXPEAUDXGI_SURFACE_DESC@@@Z"}
+{"/rva":163136,"/size":16,"/vaddr":6442614080,"@id":"?Release@?$CDelegatingUseCountedObject@V?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@W7EAAKXZ"}
 {"/rva":32560,"/size":0,"/vaddr":6442483504,"@id":"?UCEstablishCyclicReferences@?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAXXZ"}
-{"/procedure_size":167,"/rva":45356,"/size":167,"/vaddr":6442496300,"@id":"CDXGIOutput::DriverSupportsKernelOverlayCaps"}
-{"/procedure_size":107,"/rva":134872,"/size":107,"/vaddr":6442585816,"@id":"CDXGIOutput::FindClosestMatchingModeDwm"}
-{"/procedure_size":1884,"/rva":105692,"/size":1884,"/vaddr":6442556636,"@id":"CDXGISwapChain::CDXGISwapChain"}
+{"/procedure_size":167,"/rva":46924,"/size":167,"/vaddr":6442497868,"@id":"CDXGIOutput::DriverSupportsKernelOverlayCaps"}
+{"/procedure_size":107,"/rva":135352,"/size":107,"/vaddr":6442586296,"@id":"CDXGIOutput::FindClosestMatchingModeDwm"}
+{"/procedure_size":1884,"/rva":107260,"/size":1884,"/vaddr":6442558204,"@id":"CDXGISwapChain::CDXGISwapChain"}
 {"/rva":492824,"/size":0,"/vaddr":6442943768,"@id":"WNF_PO_ENERGY_SAVER_STATE"}
 {"/rva":476144,"/size":0,"/vaddr":6442927088,"@id":"__imp_D3DKMTAdjustFullscreenGamma"}
 {"/rva":475152,"/size":0,"/vaddr":6442926096,"@id":"__imp_ResolveDelayLoadedAPI"}
-{"/rva":154346,"/size":12,"/vaddr":6442605290,"@id":"__imp_load_DispatchMessageA"}
-{"/procedure_size":12,"/rva":166837,"/size":12,"/vaddr":6442617781,"@id":"`CDXGIFactory::GetDeviceAdapter'::`1'::dtor$1"}
-{"/procedure_size":23,"/rva":164763,"/size":23,"/vaddr":6442615707,"@id":"`std::_Uninit_move<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<SGuid const ,CPrivateData> > > > * __ptr64,std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<SGuid const ,CPrivateData> > > > * __ptr64,std::_Wrap_alloc<std::allocator<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<SGuid const ,CPrivateData> > > > > >,std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<SGuid const ,CPrivateData> > > > >'::`1'::catch$0"}
+{"/rva":154826,"/size":12,"/vaddr":6442605770,"@id":"__imp_load_DispatchMessageA"}
+{"/procedure_size":12,"/rva":167397,"/size":12,"/vaddr":6442618341,"@id":"`CDXGIFactory::GetDeviceAdapter'::`1'::dtor$1"}
+{"/procedure_size":23,"/rva":165243,"/size":23,"/vaddr":6442616187,"@id":"`std::_Uninit_move<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<SGuid const ,CPrivateData> > > > * __ptr64,std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<SGuid const ,CPrivateData> > > > * __ptr64,std::_Wrap_alloc<std::allocator<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<SGuid const ,CPrivateData> > > > > >,std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<SGuid const ,CPrivateData> > > > >'::`1'::catch$0"}

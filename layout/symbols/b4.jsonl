@@ -1,14 +1,14 @@
-{"/rva":276416,"/size":0,"/vaddr":6442727360,"@id":"??$Sample@$0BM@@@YAXPEAEPEAM@Z"}
+{"/rva":275920,"/size":0,"/vaddr":6442726864,"@id":"??$Sample@$0BM@@@YAXPEAEPEAM@Z"}
 {"/rva":487272,"/size":0,"/vaddr":6442938216,"@id":"??_C@_0BB@FCMFBGOM@invalid?5argument?$AA@"}
 {"/rva":485128,"/size":0,"/vaddr":6442936072,"@id":"??_C@_0BO@KHIJPDMA@DisableProcessWindowsGhosting?$AA@"}
 {"/rva":523464,"/size":0,"/vaddr":6442974408,"@id":"??_C@_0O@DDGAJDPF@?4?4?4_STRETCHED?$AA@"}
 {"/rva":492536,"/size":0,"/vaddr":6442943480,"@id":"??_C@_13LBAGMAIH@?$AA?6?$AA?$AA@"}
-{"/rva":360704,"/size":0,"/vaddr":6442811648,"@id":"?QueryInterface@?$CDXGIIUnknownNotifier@VCDXGISwapChain@@VCDXGIFactory@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":360416,"/size":0,"/vaddr":6442811360,"@id":"?QueryInterface@?$CDXGIIUnknownNotifier@VCDXGISwapChain@@VCDXGIFactory@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":33504,"/size":112,"/vaddr":6442484448,"@id":"?Release@?$CDXGIIUnknownNotifier@VCDXGISwapChain@@VCDXGIFactory@@@@UEAAKXZ"}
-{"/rva":144008,"/size":0,"/vaddr":6442594952,"@id":"?TryGetPointer@SemaphoreValue@details_abi@wil@@SAJPEBGPEAPEAX@Z"}
+{"/rva":144488,"/size":0,"/vaddr":6442595432,"@id":"?TryGetPointer@SemaphoreValue@details_abi@wil@@SAJPEBGPEAPEAX@Z"}
 {"/rva":617160,"/size":0,"/vaddr":6443068104,"@id":"?g_wil_details_internalUnsubscribeFeatureStateChangeNotification@@3P6AXPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@ZEA"}
 {"/procedure_size":186,"/rva":14228,"/size":186,"/vaddr":6442465172,"@id":"CDXGIEnumeratedMode::CDXGIEnumeratedMode"}
 {"/procedure_size":115,"/rva":11008,"/size":115,"/vaddr":6442461952,"@id":"CDXGISwapChain::IsValidSwapChainColorSpace"}
-{"/procedure_size":44,"/rva":147072,"/size":44,"/vaddr":6442598016,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,`CDXGISwapChain::GetMatrixTransform'::`2'::SAPIETWHelper>::operator long"}
+{"/procedure_size":44,"/rva":147552,"/size":44,"/vaddr":6442598496,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,`CDXGISwapChain::GetMatrixTransform'::`2'::SAPIETWHelper>::operator long"}
 {"/rva":518952,"/size":0,"/vaddr":6442969896,"@id":"EventResizeBuffersStop"}
 {"/rva":660144,"/size":0,"/vaddr":6443111088,"@id":"__imp_GetWindowLongPtrA"}
