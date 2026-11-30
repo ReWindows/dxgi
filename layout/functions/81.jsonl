@@ -1,8 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":319504,"/size":814,"@id":"?DumpObject@CDXGIFactory@@UEAAJPEAUIUnknown@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":8572,"/size":96,"@id":"?GenerateBlockListAdapterString@CDriverBlockList@@AEBAXAEBUSAdapterDesc@@_NPEAG_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24460,"/size":47,"@id":"?IsEqualObject@?$CComPtrBase@UIUnknown@@@ATL@@QEAA_NPEAUIUnknown@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":19076,"/size":168,"@id":"?MaximizedWindowedFullscreenGame@@YA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":362164,"/size":124,"@id":"?RestoreDesktopMode@CPrepWin32Sentinel@CDXGISwapChain@@AEAAXPEAVCDXGIOutput@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":286244,"/size":100,"@id":"?erase@?$vector@UDISPLAYCONFIG_PATH_INFO@@V?$allocator@UDISPLAYCONFIG_PATH_INFO@@@std@@@std@@QEAA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@UDISPLAYCONFIG_PATH_INFO@@@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@UDISPLAYCONFIG_PATH_INFO@@@std@@@std@@@2@0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":119664,"/size":8,"@id":"_initterm"}
-{"/cfg_edges":[],"/instructions":[],"/rva":4224,"/size":25,"@id":"`dynamic initializer for 'g_Telemetry''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":347984,"/size":896,"@id":"?DumpObject@CDXGIFactory@@UEAAJPEAUIUnknown@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16748,"/size":96,"@id":"?GenerateBlockListAdapterString@CDriverBlockList@@AEBAXAEBUSAdapterDesc@@_NPEAG_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":393476,"/size":124,"@id":"?RestoreDesktopMode@CPrepWin32Sentinel@CDXGISwapChain@@AEAAXPEAVCDXGIOutput@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":314084,"/size":100,"@id":"?erase@?$vector@UDISPLAYCONFIG_PATH_INFO@@V?$allocator@UDISPLAYCONFIG_PATH_INFO@@@std@@@std@@QEAA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@UDISPLAYCONFIG_PATH_INFO@@@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@UDISPLAYCONFIG_PATH_INFO@@@std@@@std@@@2@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132784,"/size":6,"@id":"_initterm"}

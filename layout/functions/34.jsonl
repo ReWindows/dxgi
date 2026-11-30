@@ -1,9 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":24852,"/size":292,"@id":"??0CLazyModule@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":384500,"/size":92,"@id":"??1CDXGI2Enumeration@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":373520,"/size":378,"@id":"?RegisterVideoMemoryBudgetChangeNotificationEvent@CDXGIAdapter@@UEAAJPEAXPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":20288,"/size":195,"@id":"?SubsequentConfigCallback@@YAJU_WNF_STATE_NAME@@KPEAU_WNF_TYPE_ID@@PEAXPEBXK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":295744,"/size":112,"@id":"?UpdateHMDEmulationStatus@@YAJ_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":236884,"/size":332,"@id":"?push_back@?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@QEAAX$$QEAUSOutputDesc@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":123431,"/size":12,"@id":"__imp_load_GetWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":312389,"/size":31,"@id":"`CDelegatingUseCountedObject<CD3D12ResourceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList> >::CreateInstance'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":135375,"/size":12,"@id":"`CMTUseCountedObject<CDXGISwapChain>::~CMTUseCountedObject<CDXGISwapChain>'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":101972,"/size":292,"@id":"??0CLazyModule@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33104,"/size":88,"@id":"??0FeatureStateManager@details@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":240360,"/size":24,"@id":"??1RawUsageIndex@details_abi@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10784,"/size":512,"@id":"?GetDirectFlipAddRefedOutput@CDXGISwapChain@@IEAA?AV?$CComPtr@UIDXGIOutput@@@ATL@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38540,"/size":36,"@id":"?GetSize@UsageIndexProperty@details_abi@wil@@QEBA_KXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":408400,"/size":420,"@id":"?RegisterVideoMemoryBudgetChangeNotificationEvent@CDXGIAdapter@@UEAAJPEAXPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32252,"/size":144,"@id":"?SubscribeToUsageFlush@FeatureStateManager@details@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128128,"/size":196,"@id":"?SubsequentConfigCallback@@YAJU_WNF_STATE_NAME@@KPEAU_WNF_TYPE_ID@@PEAXPEBXK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":323952,"/size":112,"@id":"?UpdateHMDEmulationStatus@@YAJ_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23856,"/size":80,"@id":"?acquire@?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@QEBA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAX$0A@$$T@details@wil@@@details@wil@@@2@PEAKKH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":265320,"/size":332,"@id":"?push_back@?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@QEAAX$$QEAUSOutputDesc@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":136352,"/size":12,"@id":"__imp_load_GetWindow"}

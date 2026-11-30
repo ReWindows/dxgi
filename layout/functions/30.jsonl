@@ -1,11 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":306184,"/size":56,"@id":"??1CDXGISurfaceDIBSection@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":94976,"/size":49,"@id":"?AddRef@?$CMTUseCountedObject@VCDXGISwapChain@@@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":65868,"/size":202,"@id":"?CreateSurfaceInternalExtended@CDXGISwapChain@@QEAAJPEAUIDXGISwapChainInternal@@PEAUIUseCounted2@@PEAUIDXGISwapBufferInternal@@PEBUDXGI_SURFACE_DESC@@IIIIPEAXPEBIPEAPEAUIDXGIResource@@_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":359072,"/size":24,"@id":"?QueryInterface@CPublicUseCountWatcher@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":287440,"/size":196,"@id":"Template_ppqz"}
-{"/cfg_edges":[],"/instructions":[],"/rva":340696,"/size":152,"@id":"Template_pqqZRZR"}
-{"/cfg_edges":[],"/instructions":[],"/rva":123540,"/size":12,"@id":"__imp_load_SetWindowDisplayAffinity"}
-{"/cfg_edges":[],"/instructions":[],"/rva":132697,"/size":12,"@id":"`CDXGIFactory::CreateSwapChainImpl'::`1'::dtor$3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":135140,"/size":12,"@id":"`CDXGIOutput::TakeOwnershipImpl'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":134914,"/size":12,"@id":"`CDXGISwapChain::BindToDwm'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":128713,"/size":38,"@id":"`CDXGISwapChain::CreateFullscreenObjects'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":334504,"/size":56,"@id":"??1CDXGISurfaceDIBSection@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23040,"/size":52,"@id":"?AddRef@?$CMTUseCountedObject@VCDXGISwapChain@@@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":58420,"/size":204,"@id":"?CreateSurfaceInternalExtended@CDXGISwapChain@@QEAAJPEAUIDXGISwapChainInternal@@PEAUIUseCounted2@@PEAUIDXGISwapBufferInternal@@PEBUDXGI_SURFACE_DESC@@IIIIPEAXPEBIPEAPEAUIDXGIResource@@_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":390288,"/size":24,"@id":"?QueryInterface@CPublicUseCountWatcher@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":136448,"/size":12,"@id":"__imp_load_SetWindowDisplayAffinity"}

@@ -1,4 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":374016,"/size":224,"@id":"?SetStereoEnabled@CDXGIFactory@@UEAAXH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":120963,"/size":133,"@id":"__imp_load_SetRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":222122,"/size":19,"@id":"`CDXGIOutputDuplication::CDXGIOutputDuplication'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":129056,"/size":12,"@id":"`CDXGISwapChain::SetFullscreenState'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":408896,"/size":224,"@id":"?SetStereoEnabled@CDXGIFactory@@UEAAXH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133655,"/size":133,"@id":"__imp_load_SetRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138086,"/size":12,"@id":"__imp_load_SetWindowLongPtrA"}

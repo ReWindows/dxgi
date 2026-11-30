@@ -1,7 +1,2 @@
 {"@id":"??$EqualDMF@$0A@@@YA_NAEBVCDXGIModeDesc@@0@Z","symbol_ids":["??$EqualDMF@$0A@@@YA_NAEBVCDXGIModeDesc@@0@Z"]}
 {"@id":"?_Buy@?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@IEAA_N_K@Z","symbol_ids":["?_Buy@?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@IEAA_N_K@Z"]}
-{"@id":"`CDXGIFactory::FinalConstruct'::`1'::catch$3","symbol_ids":["`CDXGIFactory::FinalConstruct'::`1'::catch$3"]}
-{"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::catch$7","symbol_ids":["`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::catch$7"]}
-{"@id":"`CDXGISwapChain::FinalConstruct'::`1'::dtor$4","symbol_ids":["`CDXGISwapChain::FinalConstruct'::`1'::dtor$4"]}
-{"@id":"`CLazyModule::CLazyModule'::`1'::dtor$9","symbol_ids":["`CLazyModule::CLazyModule'::`1'::dtor$9"]}
-{"@id":"`std::_Tree_buy<std::pair<_LUID const ,bool>,std::allocator<std::pair<_LUID const ,bool> > >::_Buynode<std::pair<_LUID,bool> >'::`1'::catch$0","symbol_ids":["`std::_Tree_buy<std::pair<_LUID const ,bool>,std::allocator<std::pair<_LUID const ,bool> > >::_Buynode<std::pair<_LUID,bool> >'::`1'::catch$0"]}

@@ -1,12 +1,9 @@
 {"@id":"??1CETWEvent_IDXGIOutput_GetGammaControl@@QEAA@XZ","symbol_ids":["??1CETWEvent_IDXGIOutput_GetGammaControl@@QEAA@XZ"]}
-{"@id":"?EnumOutputs@CDXGIAdapter@@UEAAJIPEAPEAUIDXGIOutput@@@Z","symbol_ids":["?EnumOutputs@CDXGIAdapter@@UEAAJIPEAPEAUIDXGIOutput@@@Z","CDXGIAdapter::EnumOutputs"]}
-{"@id":"?FillOutThunks@CDXGIBaseAdapter@@QEBA?AUDXGI_THUNKS_WIN9@@W4DXGI_THUNKS_VERSION@@@Z","symbol_ids":["?FillOutThunks@CDXGIBaseAdapter@@QEBA?AUDXGI_THUNKS_WIN9@@W4DXGI_THUNKS_VERSION@@@Z","CDXGIBaseAdapter::FillOutThunks"]}
+{"@id":"?EnumOutputs@CDXGIAdapter@@UEAAJIPEAPEAUIDXGIOutput@@@Z","symbol_ids":["?EnumOutputs@CDXGIAdapter@@UEAAJIPEAPEAUIDXGIOutput@@@Z"]}
+{"@id":"?FillOutThunks@CDXGIBaseAdapter@@QEBA?AUDXGI_THUNKS_WIN9@@W4DXGI_THUNKS_VERSION@@@Z","symbol_ids":["?FillOutThunks@CDXGIBaseAdapter@@QEBA?AUDXGI_THUNKS_WIN9@@W4DXGI_THUNKS_VERSION@@@Z"]}
 {"@id":"?Init@VideoMemoryBudgetModuleData@@QEAAJXZ","symbol_ids":["?Init@VideoMemoryBudgetModuleData@@QEAAJXZ"]}
+{"@id":"?LogFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@2@JPEBG_NPEAG_KPEAD6PEAUFailureInfo@2@@Z","symbol_ids":["?LogFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@2@JPEBG_NPEAG_KPEAD6PEAUFailureInfo@2@@Z"]}
 {"@id":"?RegisterWindowMessageA@NotificationRegistry@@QEAAJPEAUHWND__@@IPEAK@Z","symbol_ids":["?RegisterWindowMessageA@NotificationRegistry@@QEAAJPEAUHWND__@@IPEAK@Z"]}
 {"@id":"?ResetBlitParameters@CDXGISwapChain@@IEAAXXZ","symbol_ids":["?ResetBlitParameters@CDXGISwapChain@@IEAAXXZ"]}
 {"@id":"?find@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEBA_KPEBD_K@Z","symbol_ids":["?find@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEBA_KPEBD_K@Z"]}
 {"@id":"?isfinitematrix@@YA_NAEBUDXGI_MATRIX_3X2_F@@@Z","symbol_ids":["?isfinitematrix@@YA_NAEBUDXGI_MATRIX_3X2_F@@@Z"]}
-{"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIOutput6>::SetPrivateDataHelper'::`1'::dtor$7","symbol_ids":["`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIOutput6>::SetPrivateDataHelper'::`1'::dtor$7"]}
-{"@id":"`CDXGISwapChain::GetFrameStatisticsCore'::`1'::dtor$0","symbol_ids":["`CDXGISwapChain::GetFrameStatisticsCore'::`1'::dtor$0"]}
-{"@id":"`CDXGISwapChain::ScenarioResizeTarget'::`1'::dtor$4","symbol_ids":["`CDXGISwapChain::ScenarioResizeTarget'::`1'::dtor$4"]}
-{"@id":"`CDXGISwapChain::~CDXGISwapChain'::`1'::dtor$1","symbol_ids":["`CDXGISwapChain::~CDXGISwapChain'::`1'::dtor$1"]}

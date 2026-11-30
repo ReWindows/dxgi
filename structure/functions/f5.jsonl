@@ -1,10 +1,7 @@
 {"@id":"??1?$CComPtr@UIDXGIAdapter@@@ATL@@QEAA@XZ","symbol_ids":["??1?$CComPtr@UIDXGIAdapter@@@ATL@@QEAA@XZ","??1?$CComPtr@VCDXGIAdapter@@@ATL@@QEAA@XZ"]}
-{"@id":"?CreateDXGIFactoryActualImpl2@@YAJIAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?CreateDXGIFactoryActualImpl2@@YAJIAEBU_GUID@@PEAPEAX@Z","CreateDXGIFactoryActualImpl2"]}
-{"@id":"?CreateDisplayEnumeration@CDXGI2Factory@@UEAAJIPEAPEAUIDXGI2PreviewDisplayEnumeration@@@Z","symbol_ids":["?CreateDisplayEnumeration@CDXGI2Factory@@UEAAJIPEAPEAUIDXGI2PreviewDisplayEnumeration@@@Z"]}
+{"@id":"?CreateDXGIFactoryActualImpl2@@YAJIAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?CreateDXGIFactoryActualImpl2@@YAJIAEBU_GUID@@PEAPEAX@Z"]}
+{"@id":"?D3DKMTCacheHybridQueryValue@CDXGKernelEnumeration@@UEAAJPEAU_D3DKMT_HYBRID_LIST@@@Z","symbol_ids":["?D3DKMTCacheHybridQueryValue@CDXGKernelEnumeration@@UEAAJPEAU_D3DKMT_HYBRID_LIST@@@Z"]}
 {"@id":"?HmdDisplayControl@@YAJPEAU_D3DKMT_HMD_DISPLAY_CONTROL@@@Z","symbol_ids":["?HmdDisplayControl@@YAJPEAU_D3DKMT_HMD_DISPLAY_CONTROL@@@Z"]}
 {"@id":"?IsRemoteDevice@@YAHXZ","symbol_ids":["?IsRemoteDevice@@YAHXZ"]}
 {"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@WJI@EAAKXZ","symbol_ids":["?Release@?$CComObject@VCDXGIFactory@@@ATL@@WJI@EAAKXZ"]}
 {"@id":"__imp_load_SetStretchBltMode","symbol_ids":["__imp_load_SetStretchBltMode"]}
-{"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIFactory5>::SetPrivateDataHelper'::`1'::dtor$6","symbol_ids":["`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIFactory5>::SetPrivateDataHelper'::`1'::dtor$6","`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGILightweightDevice>::SetPrivateDataHelper'::`1'::dtor$6","`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIOutputDuplication>::SetPrivateDataHelper'::`1'::dtor$6"]}
-{"@id":"`CompatString'::`1'::catch$1","symbol_ids":["`CompatString'::`1'::catch$1"]}
-{"@id":"`std::vector<DISPLAYCONFIG_PATH_INFO,std::allocator<DISPLAYCONFIG_PATH_INFO> >::_Reallocate'::`1'::catch$0","symbol_ids":["`std::vector<DISPLAYCONFIG_PATH_INFO,std::allocator<DISPLAYCONFIG_PATH_INFO> >::_Reallocate'::`1'::catch$0"]}

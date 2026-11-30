@@ -1,6 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":221512,"/size":88,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0MAAAAAAN@@@V?$Valid@$0MAAAACLG@@@V?$Valid@$0MAAAAABH@@@V?$Valid@$0MAAAACCF@@@V?$Valid@$0MAAAAAAB@@@V?$Valid@$0MAAAAACD@@@V?$Valid@$0MAAAAALL@@@VNoOp@@V9@V9@V9@V9@V9@V9@V9@V9@V9@V9@V9@@@@@YAII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31300,"/size":156,"@id":"??0CAtlBaseModule@ATL@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48032,"/size":611,"@id":"??0SOutputDesc@@QEAA@PEAU_DISPLAYCONFIG_GET_DISPLAY_INFO@@_N1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":363696,"/size":32,"@id":"?SetAlphaMode@CDXGISwapChain@@UEAAXW4DXGI_ALPHA_MODE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":297968,"/size":120,"@id":"?erase@?$vector@GV?$allocator@G@std@@@std@@QEAA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@G@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@G@std@@@std@@@2@0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":238613,"/size":43,"@id":"`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC1>'::`1'::catch$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":250308,"/size":88,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0MAAAAAAN@@@V?$Valid@$0MAAAACLG@@@V?$Valid@$0MAAAAABH@@@V?$Valid@$0MAAAACCF@@@V?$Valid@$0MAAAAAAB@@@V?$Valid@$0MAAAAACD@@@V?$Valid@$0MAAAAALL@@@VNoOp@@V9@V9@V9@V9@V9@V9@V9@V9@V9@V9@V9@@@@@YAII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":98200,"/size":156,"@id":"??0CAtlBaseModule@ATL@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":82048,"/size":624,"@id":"??0SOutputDesc@@QEAA@PEAU_DISPLAYCONFIG_GET_DISPLAY_INFO@@_N1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":395136,"/size":32,"@id":"?SetAlphaMode@CDXGISwapChain@@UEAAXW4DXGI_ALPHA_MODE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":325948,"/size":120,"@id":"?erase@?$vector@GV?$allocator@G@std@@@std@@QEAA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@G@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@G@std@@@std@@@2@0@Z"}

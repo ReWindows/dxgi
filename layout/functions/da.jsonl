@@ -1,7 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":384216,"/size":137,"@id":"??1?$CComObject@VCDXGI2Enumeration@@@ATL@@UEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":18944,"/size":32,"@id":"?IsRGBColorSpace@CDXGIColorSpaceHelper@@SA_NW4DXGI_COLOR_SPACE_TYPE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":379920,"/size":32,"@id":"?QueryInterface@?$CComObject@VCDXGILightweightDevice@@@ATL@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":235592,"/size":120,"@id":"?StringCchCopyW@@YAJPEAG_KPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":384454,"/size":12,"@id":"`ATL::CComObject<CDXGI2Factory>::~CComObject<CDXGI2Factory>'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":303392,"/size":19,"@id":"`CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList>::CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList>'::`1'::dtor$9"}
-{"/cfg_edges":[],"/instructions":[],"/rva":337841,"/size":12,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGIIndirectSwapChain>::SetPrivateDataHelper'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5080,"/size":56,"@id":"?IsRGBColorSpace@CDXGIColorSpaceHelper@@SA_NW4DXGI_COLOR_SPACE_TYPE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":415360,"/size":32,"@id":"?QueryInterface@?$CComObject@VCDXGILightweightDevice@@@ATL@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26880,"/size":60,"@id":"?StringCchCopyW@@YAJPEAG_KPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":249048,"/size":136,"@id":"?create@shared_buffer@details@wil@@QEAA_NPEBX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28864,"/size":124,"@id":"?wil_details_FeaturePropertyCache_ReportVariantUsageToService@@YAXPEAUwil_details_FeatureVariantPropertyCache@@IPEBUFEATURE_LOGGED_TRAITS@@HEW4wil_VariantReportingKind@@_K@Z"}

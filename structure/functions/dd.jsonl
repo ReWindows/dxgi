@@ -1,7 +1,4 @@
 {"@id":"?AddRef@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@WJA@EAAKXZ","symbol_ids":["?AddRef@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@WJA@EAAKXZ","?AddRef@?$CComObject@VCDXGIOutput@@@ATL@@WJA@EAAKXZ"]}
-{"@id":"?GetDeviceAdapter@CDXGIFactory@@QEAA?AV?$CComPtr@VCDXGIAdapter@@@ATL@@PEAUIUnknown@@@Z","symbol_ids":["?GetDeviceAdapter@CDXGIFactory@@QEAA?AV?$CComPtr@VCDXGIAdapter@@@ATL@@PEAUIUnknown@@@Z","CDXGIFactory::GetDeviceAdapter"]}
+{"@id":"?GetDeviceAdapter@CDXGIFactory@@QEAA?AV?$CComPtr@VCDXGIAdapter@@@ATL@@PEAUIUnknown@@@Z","symbol_ids":["?GetDeviceAdapter@CDXGIFactory@@QEAA?AV?$CComPtr@VCDXGIAdapter@@@ATL@@PEAUIUnknown@@@Z"]}
 {"@id":"?RegDWORDPresentAndNonZero@@YA_NPEAUHKEY__@@PEBD@Z","symbol_ids":["?RegDWORDPresentAndNonZero@@YA_NPEAUHKEY__@@PEBD@Z"]}
-{"@id":"Template_pqqqqqq","symbol_ids":["Template_pqqqqqq"]}
-{"@id":"`CDXGIAdapter::EnumOutputsImpl'::`1'::catch$2","symbol_ids":["`CDXGIAdapter::EnumOutputsImpl'::`1'::catch$2"]}
-{"@id":"`CDXGIOutputDuplication::Initialize'::`1'::dtor$5","symbol_ids":["`CDXGIOutputDuplication::Initialize'::`1'::dtor$5"]}
-{"@id":"`CompatString'::`1'::catch$2","symbol_ids":["`CompatString'::`1'::catch$2"]}
+{"@id":"?UpdateFullscreenPresentInfo@CDXGISwapChain@@IEAAXUtagRECT@@W4DXGI_MODE_ROTATION@@@Z","symbol_ids":["?UpdateFullscreenPresentInfo@CDXGISwapChain@@IEAAXUtagRECT@@W4DXGI_MODE_ROTATION@@@Z"]}

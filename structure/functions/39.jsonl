@@ -1,12 +1,8 @@
 {"@id":"??0?$CComObject@VCDXGIOutputDuplication@@@ATL@@QEAA@PEAX@Z","symbol_ids":["??0?$CComObject@VCDXGIOutputDuplication@@@ATL@@QEAA@PEAX@Z"]}
+{"@id":"??1SubscriptionList@details_abi@wil@@QEAA@XZ","symbol_ids":["??1SubscriptionList@details_abi@wil@@QEAA@XZ"]}
 {"@id":"?BitsPerPixel@CDXGIFormat@@SAIW4DXGI_FORMAT@@@Z","symbol_ids":["?BitsPerPixel@CDXGIFormat@@SAIW4DXGI_FORMAT@@@Z"]}
 {"@id":"?CreateSwapPoolInternal@CDXGIFactory@@UEAAJPEAUIUnknown@@PEBUDXGI_SWAP_POOL_DESC@@PEAPEAUIDXGISwapPool@@@Z","symbol_ids":["?CreateSwapPoolInternal@CDXGIFactory@@UEAAJPEAUIUnknown@@PEBUDXGI_SWAP_POOL_DESC@@PEAPEAUIDXGISwapPool@@@Z"]}
 {"@id":"?GetSwapChain@CLazyModule@@QEAAPEAVCDXGISwapChain@@PEAUHWND__@@@Z","symbol_ids":["?GetSwapChain@CLazyModule@@QEAAPEAVCDXGISwapChain@@PEAUHWND__@@@Z"]}
-{"@id":"?IncreaseBufferCountForeFSE@CDXGISwapChain@@QEAAXAEAI@Z","symbol_ids":["?IncreaseBufferCountForeFSE@CDXGISwapChain@@QEAAXAEAI@Z"]}
 {"@id":"?InitialConfigCallback@@YAJU_WNF_STATE_NAME@@KPEAU_WNF_TYPE_ID@@PEAXPEBXK@Z","symbol_ids":["?InitialConfigCallback@@YAJU_WNF_STATE_NAME@@KPEAU_WNF_TYPE_ID@@PEAXPEBXK@Z"]}
 {"@id":"?QueryInterface@?$CComObject@VCDXGIAdapter@@@ATL@@WEJA@EAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@?$CComObject@VCDXGIAdapter@@@ATL@@WEJA@EAAJAEBU_GUID@@PEAPEAX@Z"]}
-{"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,Valid<2147942487>,Valid<142213121>,Valid<142213129>,Valid<142213125>,Valid<142213127>,Valid<2289696773>,Valid<2289696810>,Valid<2147942414>,Valid<2289435004>,Valid<2289696772>,Valid<2289696802>,Valid<2289696778>,Valid<142213130>,Valid<142213167>,NoOp,NoOp,NoOp,NoOp>,`CDXGISwapChain::PresentBuffer'::`2'::SAPIETWHelper>::operator long","symbol_ids":["DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,Valid<2147942487>,Valid<142213121>,Valid<142213129>,Valid<142213125>,Valid<142213127>,Valid<2289696773>,Valid<2289696810>,Valid<2147942414>,Valid<2289435004>,Valid<2289696772>,Valid<2289696802>,Valid<2289696778>,Valid<142213130>,Valid<142213167>,NoOp,NoOp,NoOp,NoOp>,`CDXGISwapChain::PresentBuffer'::`2'::SAPIETWHelper>::operator long"]}
-{"@id":"Template_pqccPR3ppqqqqtxPR3pxc","symbol_ids":["Template_pqccPR3ppqqqqtxPR3pxc"]}
-{"@id":"`ATL::CComObject<CDXGIOutputDuplication>::CreateInstance'::`1'::catch$1","symbol_ids":["`ATL::CComObject<CDXGIOutputDuplication>::CreateInstance'::`1'::catch$1"]}
-{"@id":"`CDXGISwapChain::GetMonitorRect'::`1'::dtor$0","symbol_ids":["`CDXGISwapChain::GetMonitorRect'::`1'::dtor$0"]}
 {"@id":"powf","symbol_ids":["powf"]}

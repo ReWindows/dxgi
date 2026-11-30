@@ -1,7 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":378720,"/size":32,"@id":"?GetGlobalMetaData@CDXGIIndirectSwapChain@@UEAAJIPEAXPEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":234232,"/size":36,"@id":"?InlineIsEqualUnknown@ATL@@YAHAEBU_GUID@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":128128,"/size":16,"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@WNA@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":23816,"/size":140,"@id":"?UpgradeSwapEffect@@YA?AW4DXGI_SWAP_EFFECT@@AEBUDXGI_SWAP_CHAIN_DESC_INTERNAL@@V?$CComPtr@VCDXGIAdapter@@@ATL@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":133554,"/size":27,"@id":"`CDXGIFactory::FinalConstruct'::`1'::catch$4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":352839,"/size":78,"@id":"`CDXGISwapChain::FlipHybridPrimary'::`1'::catch$4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":130508,"/size":12,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGISwapChain4>::SetPrivateDataHelper'::`1'::dtor$6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":414016,"/size":32,"@id":"?GetGlobalMetaData@CDXGIIndirectSwapChain@@UEAAJIPEAXPEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":262760,"/size":36,"@id":"?InlineIsEqualUnknown@ATL@@YAHAEBU_GUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27384,"/size":568,"@id":"?NtStatusToHr@details@wil@@YAJJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":310132,"/size":252,"@id":"?OverwriteRef@CDXGIOutput@@QEAAXPEAVCDXGIAdapter@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":143040,"/size":16,"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@WNA@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18804,"/size":132,"@id":"?UpgradeSwapEffect@@YA?AW4DXGI_SWAP_EFFECT@@AEBUDXGI_SWAP_CHAIN_DESC_INTERNAL@@V?$CComPtr@VCDXGIAdapter@@@ATL@@@Z"}

@@ -1,7 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":106252,"/size":88,"@id":"??0CDXGIModeDesc@@QEAA@AEBUDXGI_MODE_DESC1@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32964,"/size":174,"@id":"?CreateDXGIFactoryImpl@@YAJIPEAPEAUIDXGIFactory1@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":83396,"/size":269,"@id":"?UnbindFromDwm@CDXGISwapChain@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":323760,"/size":1251,"@id":"FullscreenWatchdogThreadWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":229900,"/size":12,"@id":"`CDXGIOutputDuplication::ReleaseFrame'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":363513,"/size":12,"@id":"`CDXGISwapChain::ScenarioResizeTarget'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":325129,"/size":12,"@id":"`FullscreenWatchdogThreadWorker'::`1'::dtor$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":123688,"/size":88,"@id":"??0CDXGIModeDesc@@QEAA@AEBUDXGI_MODE_DESC1@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":95644,"/size":176,"@id":"?CreateDXGIFactoryImpl@@YAJIPEAPEAUIDXGIFactory1@@@Z"}

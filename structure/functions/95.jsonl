@@ -1,4 +1,3 @@
 {"@id":"?SetStereoEnabled@CDXGIFactory@@UEAAXH@Z","symbol_ids":["?SetStereoEnabled@CDXGIFactory@@UEAAXH@Z"]}
 {"@id":"__imp_load_SetRect","symbol_ids":["__imp_load_SetRect"]}
-{"@id":"`CDXGIOutputDuplication::CDXGIOutputDuplication'::`1'::dtor$2","symbol_ids":["`CDXGIOutputDuplication::CDXGIOutputDuplication'::`1'::dtor$2"]}
-{"@id":"`CDXGISwapChain::SetFullscreenState'::`1'::dtor$3","symbol_ids":["`CDXGISwapChain::SetFullscreenState'::`1'::dtor$3"]}
+{"@id":"__imp_load_SetWindowLongPtrA","symbol_ids":["__imp_load_SetWindowLongPtrA"]}

@@ -1,15 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":25820,"/size":56,"@id":"??$_Buynode@AEBQEAVCDXGIFactory@@@?$_List_buy@PEAVCDXGIFactory@@V?$allocator@PEAVCDXGIFactory@@@std@@@std@@QEAAPEAU?$_List_node@PEAVCDXGIFactory@@PEAX@1@PEAU21@0AEBQEAVCDXGIFactory@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":8204,"/size":120,"@id":"??$_Insert_at@AEAU?$pair@$$CBU_LUID@@_N@std@@PEAU?$_Tree_node@U?$pair@$$CBU_LUID@@_N@std@@PEAX@2@@?$_Tree@V?$_Tmap_traits@U_LUID@@_NU?$less@U_LUID@@@std@@V?$allocator@U?$pair@$$CBU_LUID@@_N@std@@@3@$0A@@std@@@std@@IEAA?AV?$_Tree_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBU_LUID@@_N@std@@@std@@@std@@@1@_NPEAU?$_Tree_node@U?$pair@$$CBU_LUID@@_N@std@@PEAX@1@AEAU?$pair@$$CBU_LUID@@_N@1@1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":254476,"/size":120,"@id":"??$min_element@V?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@UCDXGIEnumeratedMode@@@std@@@std@@@std@@VCInvokeCloserDMF@@@std@@YA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@UCDXGIEnumeratedMode@@@std@@@std@@@0@V10@0VCInvokeCloserDMF@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":307536,"/size":392,"@id":"??4SAdapterDesc@@QEAAAEAU0@AEBU0@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":228544,"/size":224,"@id":"?IsEqualObject@?$CComPtrBase@UIDXGISurface@@@ATL@@QEAA_NPEAUIUnknown@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50128,"/size":36,"@id":"?IsSoftware@SAdapterDesc@@QEBA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":104000,"/size":16,"@id":"?RetireUsage@CDXGIBaseAdapter@@UEAAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":124409,"/size":133,"@id":"__imp_load_GetProcessDpiAwarenessInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":133002,"/size":37,"@id":"`CDXGIFactory::SampleAdapters'::`1'::catch$3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":130664,"/size":12,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIAdapter4>::SetPrivateDataHelper'::`1'::dtor$6"}
-{"/cfg_edges":[],"/instructions":[],"/rva":128956,"/size":52,"@id":"`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::catch$12"}
-{"/cfg_edges":[],"/instructions":[],"/rva":295699,"/size":12,"@id":"`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$5"}
-{"/cfg_edges":[],"/instructions":[],"/rva":129840,"/size":32,"@id":"`std::_List_alloc<0,std::_List_base_types<CDXGIAdapter * __ptr64,std::allocator<CDXGIAdapter * __ptr64> > >::_Buynode0'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":296890,"/size":32,"@id":"`std::vector<CDXGIFactory * __ptr64,std::allocator<CDXGIFactory * __ptr64> >::_Reallocate'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":131712,"/size":28,"@id":"`std::vector<SAdapterDesc,std::allocator<SAdapterDesc> >::push_back'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43720,"/size":56,"@id":"??$_Buynode@AEBQEAVCDXGIFactory@@@?$_List_buy@PEAVCDXGIFactory@@V?$allocator@PEAVCDXGIFactory@@@std@@@std@@QEAAPEAU?$_List_node@PEAVCDXGIFactory@@PEAX@1@PEAU21@0AEBQEAVCDXGIFactory@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16272,"/size":120,"@id":"??$_Insert_at@AEAU?$pair@$$CBU_LUID@@_N@std@@PEAU?$_Tree_node@U?$pair@$$CBU_LUID@@_N@std@@PEAX@2@@?$_Tree@V?$_Tmap_traits@U_LUID@@_NU?$less@U_LUID@@@std@@V?$allocator@U?$pair@$$CBU_LUID@@_N@std@@@3@$0A@@std@@@std@@IEAA?AV?$_Tree_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBU_LUID@@_N@std@@@std@@@std@@@1@_NPEAU?$_Tree_node@U?$pair@$$CBU_LUID@@_N@std@@PEAX@1@AEAU?$pair@$$CBU_LUID@@_N@1@1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":282976,"/size":236,"@id":"??$min_element@V?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@UCDXGIEnumeratedMode@@@std@@@std@@@std@@VCInvokeCloserDMF@@@std@@YA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@UCDXGIEnumeratedMode@@@std@@@std@@@0@V10@0VCInvokeCloserDMF@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":335856,"/size":404,"@id":"??4SAdapterDesc@@QEAAAEAU0@AEBU0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":423264,"/size":484,"@id":"?CreateProxyWindowImpl@ProxyWindow@@AEAAXAEBUCreationParams@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":257368,"/size":232,"@id":"?IsEqualObject@?$CComPtrBase@UIDXGISurface@@@ATL@@QEAA_NPEAUIUnknown@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":239092,"/size":32,"@id":"?IsSoftware@SAdapterDesc@@QEBA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":115616,"/size":16,"@id":"?RetireUsage@CDXGIBaseAdapter@@UEAAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":137305,"/size":133,"@id":"__imp_load_GetProcessDpiAwarenessInternal"}

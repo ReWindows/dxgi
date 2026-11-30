@@ -1,8 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":4584,"/size":52,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAB@@@V?$Valid@$0IIHKAAAF@@@V?$Valid@$0IIHKAAAL@@@V?$Valid@$0IIHKAAAE@@@VNoOp@@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@@@VDXGIContractHrBase@@@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39744,"/size":186,"@id":"?GetDesc1@CDXGIAdapter@@UEAAJPEAUDXGI_ADAPTER_DESC1@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":372844,"/size":103,"@id":"?IsStereoEnabledInternal@StereoModuleData@@SA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":127984,"/size":16,"@id":"?Release@?$CComObject@VCDXGIAdapter@@@ATL@@WII@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":123479,"/size":25,"@id":"__imp_load_UnhookWindowsHookEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":239480,"/size":37,"@id":"`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC>'::`1'::catch$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":128592,"/size":12,"@id":"`CDXGISwapChain::CPrepWin32Sentinel::PrepWin32AndReturnAddRefedOutput'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":300813,"/size":12,"@id":"`std::_Med3<SAdapterDesc * __ptr64>'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4860,"/size":48,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAB@@@V?$Valid@$0IIHKAAAF@@@V?$Valid@$0IIHKAAAL@@@V?$Valid@$0IIHKAAAE@@@VNoOp@@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@@@VDXGIContractHrBase@@@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138212,"/size":1700,"@id":"?BindToDwm@CDXGISwapChain@@IEAAJ_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":91632,"/size":188,"@id":"?GetDesc1@CDXGIAdapter@@UEAAJPEAUDXGI_ADAPTER_DESC1@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":407724,"/size":116,"@id":"?IsStereoEnabledInternal@StereoModuleData@@SA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":142896,"/size":16,"@id":"?Release@?$CComObject@VCDXGIAdapter@@@ATL@@WII@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":402600,"/size":392,"@id":"McTemplateU0pccPR2ppqqqqtxPR2pxc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":136400,"/size":12,"@id":"__imp_load_UnhookWindowsHookEx"}

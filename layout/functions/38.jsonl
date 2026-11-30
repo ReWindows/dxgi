@@ -1,7 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":219836,"/size":24,"@id":"??1?$unique_ptr@UIDXGIFenceInternal@@U?$unique_usecntptr_deleter@UIDXGIFenceInternal@@@@@std@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":268172,"/size":197,"@id":"?CreateInstance@?$CComObject@VCDXGIOutputDuplication@@@ATL@@SAJPEAPEAV12@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":382580,"/size":228,"@id":"?LogCreateSwapChainForCoreWindowEvent@CDXGITelemetryHelper@@QEAAXPEAVCDXGIAdapter@@PEAUIUnknown@@PEBUDXGI_SWAP_CHAIN_DESC1@@PEAPEAUIDXGISwapChain1@@J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":127616,"/size":16,"@id":"?QueryInterface@?$CComObject@VCDXGIFactory@@@ATL@@WKI@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":93944,"/size":24,"@id":"?SwapEffectFlip@@YA_NW4DXGI_SWAP_EFFECT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":8096,"/size":108,"@id":"?find@?$_Tree@V?$_Tmap_traits@U_LUID@@_NU?$less@U_LUID@@@std@@V?$allocator@U?$pair@$$CBU_LUID@@_N@std@@@3@$0A@@std@@@std@@QEAA?AV?$_Tree_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBU_LUID@@_N@std@@@std@@@std@@@2@AEBU_LUID@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":120516,"/size":78,"@id":"IsDwmpDxgiIsThreadDesktopCompositedPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":116912,"/size":44,"@id":"??0?$CComPtrBase@UIDXGILightweightDevice@@@ATL@@IEAA@PEAUIDXGILightweightDevice@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":239536,"/size":24,"@id":"??1?$unique_ptr@UIDXGIFenceInternal@@U?$unique_usecntptr_deleter@UIDXGIFenceInternal@@@@@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":295892,"/size":236,"@id":"?CreateInstance@?$CComObject@VCDXGIOutputDuplication@@@ATL@@SAJPEAPEAV12@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":418212,"/size":228,"@id":"?LogCreateSwapChainForCoreWindowEvent@CDXGITelemetryHelper@@QEAAXPEAVCDXGIAdapter@@PEAUIUnknown@@PEBUDXGI_SWAP_CHAIN_DESC1@@PEAPEAUIDXGISwapChain1@@J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":142528,"/size":16,"@id":"?QueryInterface@?$CComObject@VCDXGIFactory@@@ATL@@WKI@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44124,"/size":24,"@id":"?SwapEffectFlip@@YA_NW4DXGI_SWAP_EFFECT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":248952,"/size":96,"@id":"?close_reset@?$resource_policy@PEAU__WIL__WNF_USER_SUBSCRIPTION@@P6AXPEAU1@@Z$1?UnsubscribeWilWnf@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@$0A@$$T@details@wil@@SAXPEAU__WIL__WNF_USER_SUBSCRIPTION@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16484,"/size":108,"@id":"?find@?$_Tree@V?$_Tmap_traits@U_LUID@@_NU?$less@U_LUID@@@std@@V?$allocator@U?$pair@$$CBU_LUID@@_N@std@@@3@$0A@@std@@@std@@QEAA?AV?$_Tree_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBU_LUID@@_N@std@@@std@@@std@@@2@AEBU_LUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133208,"/size":78,"@id":"IsDwmpDxgiIsThreadDesktopCompositedPresent"}

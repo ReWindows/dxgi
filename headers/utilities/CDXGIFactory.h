@@ -23,9 +23,6 @@ public:
     // Symbol: ?CreateDecodeSwapChainForCompositionSurfaceHandle@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAXPEAUDXGI_DECODE_SWAP_CHAIN_DESC@@PEAUIDXGIResource@@PEAUIDXGIOutput@@PEAPEAUIDXGIDecodeSwapChain@@@Z
     virtual long CreateDecodeSwapChainForCompositionSurfaceHandle(IUnknown *, void *, DXGI_DECODE_SWAP_CHAIN_DESC *, IDXGIResource *, IDXGIOutput *, IDXGIDecodeSwapChain * *);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?CreateDisplaySwapChainInternal@CDXGIFactory@@QEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC_INTERNAL@@PEAVCDXGIOutput@@AEBU_GUID@@PEAPEAX@Z
-    long CreateDisplaySwapChainInternal(IUnknown *, DXGI_SWAP_CHAIN_DESC_INTERNAL *, CDXGIOutput *, _GUID const &, void * *);
-    // Category: Method | Source: PDB Internal
     // Symbol: ?CreateIndirectSwapChain@CDXGIFactory@@UEAAJPEAUIDXGIDevice@@KPEAPEAUIDXGIResource@@PEAXW4DXGI_INTERNAL_INDIRECT_SWAP_CHAIN_FLAG@@PEBU_SECURITY_ATTRIBUTES@@KPEBGPEAPEAXPEAPEAUIDXGIIndirectSwapChain@@@Z
     virtual long CreateIndirectSwapChain(IDXGIDevice *, unsigned long, IDXGIResource * *, void *, int, _SECURITY_ATTRIBUTES const *, unsigned long, unsigned short const *, void * *, IDXGIIndirectSwapChain * *);
     // Category: Method | Source: PDB Internal
@@ -71,6 +68,9 @@ public:
     // Symbol: ?EnumAdapterByLuid@CDXGIFactory@@UEAAJU_LUID@@AEBU_GUID@@PEAPEAX@Z
     virtual long EnumAdapterByLuid(_LUID, _GUID const &, void * *);
     // Category: Method | Source: PDB Internal
+    // Symbol: ?EnumAdapterImpl@CDXGIFactory@@QEAAJIPEAPEAUIDXGIAdapter1@@_N@Z
+    long EnumAdapterImpl(unsigned int, IDXGIAdapter1* *, bool);
+    // Category: Method | Source: PDB Internal
     // Symbol: ?EnumAdapters@CDXGIFactory@@UEAAJIPEAPEAUIDXGIAdapter@@@Z
     virtual long EnumAdapters(unsigned int, IDXGIAdapter * *);
     // Category: Method | Source: PDB Internal
@@ -94,6 +94,9 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetDeviceAdapter@CDXGIFactory@@QEAA?AV?$CComPtr@VCDXGIAdapter@@@ATL@@PEAUIUnknown@@@Z
     WindissectOpaque GetDeviceAdapter(IUnknown *);
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?GetHybridIntegratedAdapterDesc@CDXGIFactory@@QEBAPEBUSAdapterDesc@@XZ
+    SAdapterDesc const * GetHybridIntegratedAdapterDesc() const;
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetParent@CDXGIFactory@@UEAAJAEBU_GUID@@PEAPEAX@Z
     virtual long GetParent(_GUID const &, void * *);
@@ -229,9 +232,6 @@ protected:
     void CreateSwapChainValidate(IUnknown *, DXGI_SWAP_CHAIN_DESC_INTERNAL *, CDXGIOutput *, bool, void * *);
 private:
     // Category: Method | Source: PDB Internal
-    // Symbol: ?AdjustEnumForHybrid@CDXGIFactory@@AEAAXXZ
-    void AdjustEnumForHybrid();
-    // Category: Method | Source: PDB Internal
     // Symbol: ?ClearAdapters@CDXGIFactory@@AEAAXP6AJPEBU_D3DKMT_CLOSEADAPTER@@@Z@Z
     void ClearAdapters(long ( *)(_D3DKMT_CLOSEADAPTER const *));
     // Category: Method | Source: PDB Internal
@@ -247,6 +247,6 @@ private:
     // Symbol: ?GetOutput@CDXGIFactory@@AEAA?AV?$CComPtr@UIDXGIOutput@@@ATL@@AEBU_LUID@@I@Z
     WindissectOpaque GetOutput(_LUID const &, unsigned int);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?SampleAdaptersWorker@CDXGIFactory@@AEAAJP6AJPEBU_D3DKMT_CLOSEADAPTER@@@ZP6AJPEBU_D3DKMT_ENUMADAPTERS2@@@ZP6AJPEBU_D3DKMT_QUERYADAPTERINFO@@@ZPEAPEAX@Z
-    long SampleAdaptersWorker(long ( *)(_D3DKMT_CLOSEADAPTER const *), long ( *)(_D3DKMT_ENUMADAPTERS2const *), long ( *)(_D3DKMT_QUERYADAPTERINFO const *), void * *);
+    // Symbol: ?SampleAdaptersWorker@CDXGIFactory@@AEAAJP6AJPEBU_D3DKMT_CLOSEADAPTER@@@ZP6AJPEBU_D3DKMT_ENUMADAPTERS2@@@ZP6AJPEBU_D3DKMT_QUERYADAPTERINFO@@@ZP6AJPEAU_D3DKMT_QUERYVIDEOMEMORYINFO@@@ZPEAPEAX@Z
+    long SampleAdaptersWorker(long ( *)(_D3DKMT_CLOSEADAPTER const *), long ( *)(_D3DKMT_ENUMADAPTERS2const *), long ( *)(_D3DKMT_QUERYADAPTERINFO const *), long ( *)(_D3DKMT_QUERYVIDEOMEMORYINFO *), void * *);
 };

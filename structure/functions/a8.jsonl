@@ -1,11 +1,6 @@
-{"@id":"??0CDXGISwapChain@@QEAA@AEBUTConstructorArgs@0@PEAUILockOwner@@@Z","symbol_ids":["??0CDXGISwapChain@@QEAA@AEBUTConstructorArgs@0@PEAUILockOwner@@@Z","CDXGISwapChain::CDXGISwapChain"]}
-{"@id":"?AddRef@?$CComObject@VCDXGI2Display@@@ATL@@UEAAKXZ","symbol_ids":["?AddRef@?$CComObject@VCDXGI2Display@@@ATL@@UEAAKXZ","?AddRef@?$CComObject@VCDXGI2Enumeration@@@ATL@@UEAAKXZ","?AddRef@?$CComObject@VCDXGI2Factory@@@ATL@@UEAAKXZ","?AddRef@?$TComObject@V?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@UEAAKXZ"]}
+{"@id":"??0CDXGISwapChain@@QEAA@AEBUTConstructorArgs@0@PEAUILockOwner@@@Z","symbol_ids":["??0CDXGISwapChain@@QEAA@AEBUTConstructorArgs@0@PEAUILockOwner@@@Z"]}
 {"@id":"?AddRef@?$CComObject@VCDXGIAdapter@@@ATL@@WEJA@EAAKXZ","symbol_ids":["?AddRef@?$CComObject@VCDXGIAdapter@@@ATL@@WEJA@EAAKXZ"]}
 {"@id":"?GetCompositionSurface@CDXGISwapChain@@UEAAJPEAPEAX@Z","symbol_ids":["?GetCompositionSurface@CDXGISwapChain@@UEAAJPEAPEAX@Z"]}
-{"@id":"?HResultFromNT@CDXGIIndirectSwapChain@@CAJJ@Z","symbol_ids":["?HResultFromNT@CDXGIIndirectSwapChain@@CAJJ@Z","CDXGIIndirectSwapChain::HResultFromNT"]}
+{"@id":"?HResultFromNT@CDXGIIndirectSwapChain@@CAJJ@Z","symbol_ids":["?HResultFromNT@CDXGIIndirectSwapChain@@CAJJ@Z"]}
 {"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@WKA@EAAKXZ","symbol_ids":["?Release@?$CComObject@VCDXGIFactory@@@ATL@@WKA@EAAKXZ"]}
 {"@id":"?SupportsOverlays@CDXGIOutput@@UEAAHXZ","symbol_ids":["?SupportsOverlays@CDXGIOutput@@UEAAHXZ"]}
-{"@id":"`CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList>::CreateSurfaceInternalExtended'::`1'::catch$3","symbol_ids":["`CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList>::CreateSurfaceInternalExtended'::`1'::catch$3"]}
-{"@id":"`CDXGI2Factory::CreateDisplaySwapChain'::`1'::dtor$0","symbol_ids":["`CDXGI2Factory::CreateDisplaySwapChain'::`1'::dtor$0"]}
-{"@id":"`CDXGISwapChain::HybridInfo::HybridInfo'::`1'::dtor$0","symbol_ids":["`CDXGISwapChain::HybridInfo::HybridInfo'::`1'::dtor$0"]}
-{"@id":"`CLazyModule::ETWRundown'::`1'::dtor$3","symbol_ids":["`CLazyModule::ETWRundown'::`1'::dtor$3"]}

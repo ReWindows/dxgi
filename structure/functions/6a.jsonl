@@ -4,5 +4,6 @@
 {"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChain@@@@WHI@EAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChain@@@@WHI@EAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChain@@@@WJI@EAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChain@@@@WJI@EAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?StringCbPrintfA@@YAJPEAD_KPEBDZZ","symbol_ids":["?StringCbPrintfA@@YAJPEAD_KPEBDZZ","?StringCchPrintfA@@YAJPEAD_KPEBDZZ"]}
-{"@id":"`CompatString'::`1'::dtor$0","symbol_ids":["`CompatString'::`1'::dtor$0"]}
-{"@id":"`std::vector<CDestructionNotifier::CallbackRecord,std::allocator<CDestructionNotifier::CallbackRecord> >::_Reallocate'::`1'::catch$0","symbol_ids":["`std::vector<CDestructionNotifier::CallbackRecord,std::allocator<CDestructionNotifier::CallbackRecord> >::_Reallocate'::`1'::catch$0"]}
+{"@id":"?SwapChainProxyIndexToPresent@?$CFlipPresentToDWM@UCDXGISwapChainWrapper@@@@QEAAIXZ","symbol_ids":["?SwapChainProxyIndexToPresent@?$CFlipPresentToDWM@UCDXGISwapChainWrapper@@@@QEAAIXZ"]}
+{"@id":"McTemplateU0pqqq","symbol_ids":["McTemplateU0pqqq"]}
+{"@id":"McTemplateU0pqqqqqqqtpp","symbol_ids":["McTemplateU0pqqqqqqqtpp"]}

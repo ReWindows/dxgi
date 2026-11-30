@@ -1,10 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":109336,"/size":115,"@id":"?GetContainingOutputImpl@CDXGISwapChain@@QEAAJPEAPEAUIDXGIOutput@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":359096,"/size":596,"@id":"?ReCreateSwapchainBufferForProtection@CDXGISwapChain@@IEAAJPEAUIDXGIResource@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":338944,"/size":36,"@id":"?_Delegate@CComObjectRootBase@ATL@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":303258,"/size":16,"@id":"`CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList>::CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList>'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":132879,"/size":12,"@id":"`CDXGIFactory::CreateSwapChainValidate'::`1'::dtor$3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":327365,"/size":12,"@id":"`CDXGIFactory::GetOutput'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":135044,"/size":12,"@id":"`CDXGISwapChain::DestroyBackBuffers'::`1'::dtor$4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":128887,"/size":12,"@id":"`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::dtor$7"}
-{"/cfg_edges":[],"/instructions":[],"/rva":129044,"/size":12,"@id":"`CDXGISwapChain::SetFullscreenState'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":134231,"/size":19,"@id":"`CDXGISwapChain::~CDXGISwapChain'::`1'::dtor$6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":379548,"/size":1716,"@id":"?FlipHybridPrimary@CDXGISwapChain@@AEAAJPEAUIDXGIResource@@IIPEAU_D3DKMT_PRESENT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":121468,"/size":116,"@id":"?GetContainingOutputImpl@CDXGISwapChain@@QEAAJPEAPEAUIDXGIOutput@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":390312,"/size":596,"@id":"?ReCreateSwapchainBufferForProtection@CDXGISwapChain@@IEAAJPEAUIDXGIResource@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":367024,"/size":36,"@id":"?_Delegate@CComObjectRootBase@ATL@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30452,"/size":76,"@id":"?_Tidy@?$_Func_class@_NPEAX_KPEAX_KIU_Nil@wistd@@U12@@wistd@@IEAAXXZ"}

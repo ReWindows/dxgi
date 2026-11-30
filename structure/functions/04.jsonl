@@ -1,10 +1,10 @@
 {"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IHKAAAB@@@V?$Valid@$0IIHKAAAB@@@V?$Valid@$0IIHKAAAF@@@V?$Valid@$0IIHKAAAL@@@V?$Valid@$0IIHKAAAE@@@VNoOp@@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@@@VDXGIContractHrBase@@@@QEAAJXZ","symbol_ids":["??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IHKAAAB@@@V?$Valid@$0IIHKAAAB@@@V?$Valid@$0IIHKAAAF@@@V?$Valid@$0IIHKAAAL@@@V?$Valid@$0IIHKAAAE@@@VNoOp@@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@@@VDXGIContractHrBase@@@@QEAAJXZ"]}
+{"@id":"?IsOutputReparented@CDXGIOutput@@QEBA_NXZ","symbol_ids":["?IsOutputReparented@CDXGIOutput@@QEBA_NXZ"]}
 {"@id":"?IsRemoteOutput@CDXGIOutput@@QEAA_NXZ","symbol_ids":["?IsRemoteOutput@CDXGIOutput@@QEAA_NXZ"]}
 {"@id":"?Release@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@W7EAAKXZ","symbol_ids":["?Release@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@W7EAAKXZ"]}
-{"@id":"?SampleAdapters@CDXGIFactory@@QEAAJXZ","symbol_ids":["?SampleAdapters@CDXGIFactory@@QEAAJXZ","CDXGIFactory::SampleAdapters"]}
+{"@id":"?SampleAdapters@CDXGIFactory@@QEAAJXZ","symbol_ids":["?SampleAdapters@CDXGIFactory@@QEAAJXZ"]}
+{"@id":"?SetFailureInfo@StoredFailureInfo@wil@@QEAAXAEBUFailureInfo@2@@Z","symbol_ids":["?SetFailureInfo@StoredFailureInfo@wil@@QEAAXAEBUFailureInfo@2@@Z"]}
 {"@id":"?SetPrivateData@CDXGISwapChain@@WII@EAAJAEBU_GUID@@IPEBX@Z","symbol_ids":["?SetPrivateData@CDXGISwapChain@@WII@EAAJAEBU_GUID@@IPEBX@Z"]}
+{"@id":"?SubscribeUnderLock@SubscriptionList@details_abi@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z","symbol_ids":["?SubscribeUnderLock@SubscriptionList@details_abi@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z"]}
+{"@id":"?wil_details_SetPropertyCacheOpportunityCallback@@YAHPEATwil_details_FeaturePropertyCache@@PEAX@Z","symbol_ids":["?wil_details_SetPropertyCacheOpportunityCallback@@YAHPEATwil_details_FeaturePropertyCache@@PEAX@Z"]}
 {"@id":"IsGetProcessUIContextInformationPresent","symbol_ids":["IsGetProcessUIContextInformationPresent"]}
-{"@id":"__DllMainCRTStartup$filt$1","symbol_ids":["__DllMainCRTStartup$filt$1"]}
-{"@id":"`ATL::CComObject<CDXGI2Display>::CreateInstance'::`1'::catch$1","symbol_ids":["`ATL::CComObject<CDXGI2Display>::CreateInstance'::`1'::catch$1"]}
-{"@id":"`CDXGIOutput::DuplicateOutputInternal'::`1'::catch$2","symbol_ids":["`CDXGIOutput::DuplicateOutputInternal'::`1'::catch$2"]}
-{"@id":"`CDXGISwapChain::PresentImpl'::`1'::dtor$4","symbol_ids":["`CDXGISwapChain::PresentImpl'::`1'::dtor$4"]}

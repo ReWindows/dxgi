@@ -1,11 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":93808,"/size":27,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAB@@@V?$Valid@$0IAAAEAAC@@@VNoOp@@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@@@VDXGIContractHrBase@@@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":86512,"/size":52,"@id":"?AddObjectToDebug@?$CLockedIndirectFactoryChild@VCDXGIAdapter@@@@IEAAXPEAUIUnknown@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":54700,"/size":900,"@id":"?DllMainInt@CModule@@QEAAHPEAUHINSTANCE__@@KPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":103936,"/size":16,"@id":"?GetColorSpace1@CDXGISwapChain@@UEAA?AW4DXGI_COLOR_SPACE_TYPE@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37504,"/size":96,"@id":"?GetDesc2@CDXGIAdapter@@UEAAJPEAUDXGI_ADAPTER_DESC2@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":127312,"/size":16,"@id":"?GetDevice@CDXGISwapChain@@WII@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":73504,"/size":525,"@id":"?ValidatePresent@CDXGISwapChain@@QEAAJPEBUSPresentArgs@@IPEBUtagRECT@@IPEBUDXGI_SCROLL_RECT@@AEBUDXGI_INTERNAL_CONTENT_PROTECTION@@PEAUIDXGIResource@@AEA_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":296216,"/size":120,"@id":"?_Grow@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAA_N_K_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":236436,"/size":104,"@id":"?erase@?$list@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@V?$allocator@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@2@@std@@QEAA?AV?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@2@V?$_List_const_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":4352,"/size":25,"@id":"ATL::`dynamic initializer for '_AtlComModule''"}
-{"/cfg_edges":[],"/instructions":[],"/rva":122619,"/size":12,"@id":"__imp_load_GetRegionData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":113304,"/size":28,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAB@@@V?$Valid@$0IAAAEAAC@@@VNoOp@@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@@@VDXGIContractHrBase@@@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47696,"/size":64,"@id":"?AddObjectToDebug@?$CLockedIndirectFactoryChild@VCDXGIAdapter@@@@IEAAXPEAUIUnknown@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46344,"/size":912,"@id":"?DllMainInt@CModule@@QEAAHPEAUHINSTANCE__@@KPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":115520,"/size":16,"@id":"?GetColorSpace1@CDXGISwapChain@@UEAA?AW4DXGI_COLOR_SPACE_TYPE@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":89360,"/size":96,"@id":"?GetDesc2@CDXGIAdapter@@UEAAJPEAUDXGI_ADAPTER_DESC2@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":142224,"/size":16,"@id":"?GetDevice@CDXGISwapChain@@WII@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":324424,"/size":112,"@id":"?_Grow@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAA_N_K_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":264864,"/size":104,"@id":"?erase@?$list@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@V?$allocator@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@2@@std@@QEAA?AV?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@2@V?$_List_const_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":135432,"/size":12,"@id":"__imp_load_GetRegionData"}

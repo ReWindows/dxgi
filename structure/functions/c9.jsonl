@@ -1,12 +1,9 @@
 {"@id":"?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WNA@EAAKXZ","symbol_ids":["?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WNA@EAAKXZ"]}
-{"@id":"?ApplyHighDPIAwareShim@@YA_NPEAUHMONITOR__@@@Z","symbol_ids":["?ApplyHighDPIAwareShim@@YA_NPEAUHMONITOR__@@@Z","ApplyHighDPIAwareShim"]}
+{"@id":"?ApplyHighDPIAwareShim@@YA_NPEAUHMONITOR__@@@Z","symbol_ids":["?ApplyHighDPIAwareShim@@YA_NPEAUHMONITOR__@@@Z"]}
 {"@id":"?CheckDirectFlipSupport@CDXGISwapChain@@UEAAJIPEAUIDXGIResource@@PEAH@Z","symbol_ids":["?CheckDirectFlipSupport@CDXGISwapChain@@UEAAJIPEAUIDXGIResource@@PEAH@Z"]}
+{"@id":"?D3DKMTGetCachedHybridQueryValue@CDXGKernelEnumeration@@UEAAJPEAU_D3DKMT_HYBRID_LIST@@@Z","symbol_ids":["?D3DKMTGetCachedHybridQueryValue@CDXGKernelEnumeration@@UEAAJPEAU_D3DKMT_HYBRID_LIST@@@Z"]}
 {"@id":"?IsValidScanoutFormat@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAJW4DXGI_FORMAT@@@Z","symbol_ids":["?IsValidScanoutFormat@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAJW4DXGI_FORMAT@@@Z"]}
-{"@id":"?QueryInterface@?$CComObject@VCDXGI2Display@@@ATL@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@?$CComObject@VCDXGI2Display@@@ATL@@UEAAJAEBU_GUID@@PEAPEAX@Z"]}
+{"@id":"?QueueBackgroundUsageReporting@EnabledStateManager@details@wil@@QEAAXIAEATwil_details_FeaturePropertyCache@@@Z","symbol_ids":["?QueueBackgroundUsageReporting@EnabledStateManager@details@wil@@QEAAXIAEATwil_details_FeaturePropertyCache@@@Z"]}
 {"@id":"?Release@?$CComObject@VCDXGIAdapter@@@ATL@@WEJA@EAAKXZ","symbol_ids":["?Release@?$CComObject@VCDXGIAdapter@@@ATL@@WEJA@EAAKXZ"]}
 {"@id":"?SetAppCompatStringPointer@@YAX_KPEBD@Z","symbol_ids":["?SetAppCompatStringPointer@@YAX_KPEBD@Z","SetAppCompatStringPointer"]}
 {"@id":"?WaitForFence@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAJPEAUIDXGIFenceInternal@@_KI@Z","symbol_ids":["?WaitForFence@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAJPEAUIDXGIFenceInternal@@_KI@Z"]}
-{"@id":"`CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList>::EnsureChildDevice'::`1'::dtor$0","symbol_ids":["`CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList>::EnsureChildDevice'::`1'::dtor$0"]}
-{"@id":"`CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList>::EnsureChildDevice'::`1'::dtor$1","symbol_ids":["`CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList>::EnsureChildDevice'::`1'::dtor$1"]}
-{"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGILightweightDevice>::~CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGILightweightDevice>'::`1'::dtor$0","symbol_ids":["`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGILightweightDevice>::~CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGILightweightDevice>'::`1'::dtor$0","`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIOutputDuplication>::~CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIOutputDuplication>'::`1'::dtor$0"]}
-{"@id":"`SAdapterDesc::SAdapterDesc'::`1'::dtor$2","symbol_ids":["`SAdapterDesc::SAdapterDesc'::`1'::dtor$2"]}

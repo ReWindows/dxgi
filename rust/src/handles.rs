@@ -32,15 +32,6 @@ pub struct ATL_CComCriticalSection { _opaque: [u8; 0] }
 pub struct ATL_CComObjectRootBase { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct ATL_CComObject_class_CDXGI2Display { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct ATL_CComObject_class_CDXGI2Enumeration { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct ATL_CComObject_class_CDXGI2Factory { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct ATL_CComObject_class_CDXGIAdapter { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -75,9 +66,6 @@ pub struct ATL_CComPtrBase_struct_IDXGIResource { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct ATL_CComPtrBase_struct_IDXGISurface { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct ATL_CComPtrBase_struct_IUnknown { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct ATL_CComPtr_class_CD3D12DeviceTemplate_struct_ID3D12Device__struct_ID3D12DeviceTest__struct_ID3D12GraphicsCommandList { _opaque: [u8; 0] }
@@ -134,9 +122,6 @@ pub struct ATL_CComPtr_struct_IDCompositionVisual { _opaque: [u8; 0] }
 pub struct ATL_CComPtr_struct_IDCompositionVisualPartner { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct ATL_CComPtr_struct_IDXGI2PreviewFactory { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct ATL_CComPtr_struct_IDXGIAdapter { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -188,6 +173,9 @@ pub struct ATL_CComPtr_struct_IDXGIOutputDuplication { _opaque: [u8; 0] }
 pub struct ATL_CComPtr_struct_IDXGIResource { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct ATL_CComPtr_struct_IDXGIResource1 { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct ATL_CComPtr_struct_IDXGIResourceInternal { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -234,6 +222,9 @@ pub struct AutoHSDB { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct AutoUnbindFromDWM { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct CAdjustEnumForHybrid_struct_CDXGIFactoryWrapper { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct CCloserDMF_0 { _opaque: [u8; 0] }
@@ -294,15 +285,6 @@ pub struct CD3DX11ON12_RESOURCE_DESC_FROM11 { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct CDDI_PRIMARY_DESC { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct CDXGI2Display { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct CDXGI2Enumeration { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct CDXGI2Factory { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct CDXGIAdapter { _opaque: [u8; 0] }
@@ -581,6 +563,9 @@ pub struct CSourceBitsExistingDXGISurface { _opaque: [u8; 0] }
 pub struct CTelemetryHelper { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct CTelemetryThrottler_2 { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct CThreadLock { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -653,7 +638,13 @@ pub struct DXGIContractHr_class_DXGIContract_class_Valid_0___class_Valid__214702
 pub struct DXGIContractHr_class_DXGIContract_class_Valid_0___class_Valid__2147024882___class_Valid__2005270527___class_Valid__2005270524___class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp__class_NoOp___class_DXGIContractHrBase { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct DXGIContract_class_Valid_0___class_Valid__2005270527___class_Valid__2147024809___class_Valid_142213121___class_Valid_142213129___class_Valid_142213125___class_Valid_142213127___class_Valid__2005270523___class_Valid__2005270486___class_Valid__2147024882___class_Valid__2005532292___class_Valid__2005270524___class_Valid__2005270494___class_Valid__2005270518___class_Valid_142213130___class_Valid_142213167___class_NoOp__class_NoOp__class_NoOp__class_NoOp { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct DXGILogMarkerHelper { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct FullscreenPresentInfo { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct GDI_THUNKS { _opaque: [u8; 0] }
@@ -698,6 +689,9 @@ pub struct SGuid { _opaque: [u8; 0] }
 pub struct SOutputDesc { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct SPresentArgsCore_struct_CDXGISwapChainWrapper { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct SafeHANDLE { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -726,6 +720,9 @@ pub struct UniqueHMODULE { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct VideoMemoryBudgetModuleData { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct WindowClass { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct com_error { _opaque: [u8; 0] }

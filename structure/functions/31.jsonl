@@ -1,6 +1,6 @@
 {"@id":"??$_Allocate@D@std@@YAPEAD_KPEAD@Z","symbol_ids":["??$_Allocate@D@std@@YAPEAD_KPEAD@Z"]}
 {"@id":"??1ADAPTER_HANDLE@@QEAA@XZ","symbol_ids":["??1ADAPTER_HANDLE@@QEAA@XZ"]}
-{"@id":"??1CETWEvent_IDXGIAdapter_CheckInterfaceSupport@@QEAA@XZ","symbol_ids":["??1CETWEvent_IDXGIAdapter_CheckInterfaceSupport@@QEAA@XZ","CETWEvent_IDXGIAdapter_CheckInterfaceSupport::~CETWEvent_IDXGIAdapter_CheckInterfaceSupport"]}
+{"@id":"??1CETWEvent_IDXGIAdapter_CheckInterfaceSupport@@QEAA@XZ","symbol_ids":["??1CETWEvent_IDXGIAdapter_CheckInterfaceSupport@@QEAA@XZ"]}
 {"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAHAAFH@@@V?$Valid@$0IAAHAAAF@@@V?$Valid@$0IIHKAAAE@@@V?$Valid@$0IIHKAACC@@@V?$Valid@$0IIHKAACI@@@V?$Valid@$0IIHKAADC@@@VNoOp@@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@@@VDXGIContractHrBase@@@@QEAAJXZ","symbol_ids":["??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAHAAFH@@@V?$Valid@$0IAAHAAAF@@@V?$Valid@$0IIHKAAAE@@@V?$Valid@$0IIHKAACC@@@V?$Valid@$0IIHKAACI@@@V?$Valid@$0IIHKAADC@@@VNoOp@@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@@@VDXGIContractHrBase@@@@QEAAJXZ"]}
 {"@id":"?EnsureChildDeviceInternal@CDXGISwapChain@@QEAAJPEAUIDXGIAdapter@@W4DXGI_INTERNAL_CHILD_DEVICE_TYPE@@@Z","symbol_ids":["?EnsureChildDeviceInternal@CDXGISwapChain@@QEAAJPEAUIDXGIAdapter@@W4DXGI_INTERNAL_CHILD_DEVICE_TYPE@@@Z"]}
 {"@id":"?GetMultiplaneOverlayGroupCaps@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAJIIPEAUDXGI_INTERNAL_MULTIPLANE_OVERLAY_GROUP_CAPS@@@Z","symbol_ids":["?GetMultiplaneOverlayGroupCaps@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAJIIPEAUDXGI_INTERNAL_MULTIPLANE_OVERLAY_GROUP_CAPS@@@Z"]}
@@ -8,9 +8,6 @@
 {"@id":"?SetDisplaySurface@CDXGIOutput@@UEAAJPEAUIDXGISurface@@@Z","symbol_ids":["?SetDisplaySurface@CDXGIOutput@@UEAAJPEAUIDXGISurface@@@Z"]}
 {"@id":"?WarpEndSystemMemoryCreation@CDXGIOutputDuplication@@AEAAXPEAVIWarpPrivateAPI@@J@Z","symbol_ids":["?WarpEndSystemMemoryCreation@CDXGIOutputDuplication@@AEAAXPEAVIWarpPrivateAPI@@J@Z"]}
 {"@id":"?_Buynode0@?$_List_alloc@$0A@U?$_List_base_types@PEAVCDXGIOutput@@V?$allocator@PEAVCDXGIOutput@@@std@@@std@@@std@@QEAAPEAU?$_List_node@PEAVCDXGIOutput@@PEAX@2@PEAU32@0@Z","symbol_ids":["?_Buynode0@?$_List_alloc@$0A@U?$_List_base_types@PEAVCDXGIOutput@@V?$allocator@PEAVCDXGIOutput@@@std@@@std@@@std@@QEAAPEAU?$_List_node@PEAVCDXGIOutput@@PEAX@2@PEAU32@0@Z"]}
-{"@id":"?_Tidy@?$vector@EV?$allocator@E@std@@@std@@IEAAXXZ","symbol_ids":["?_Tidy@?$vector@EV?$allocator@E@std@@@std@@IEAAXXZ","?_Tidy@?$vector@_KV?$allocator@_K@std@@@std@@IEAAXXZ","std::vector<unsigned __int64,std::allocator<unsigned __int64> >::_Tidy","std::vector<unsigned char,std::allocator<unsigned char> >::_Tidy"]}
-{"@id":"Template_pqqqqqqqtpp","symbol_ids":["Template_pqqqqqqqtpp"]}
+{"@id":"?_Tidy@?$vector@EV?$allocator@E@std@@@std@@IEAAXXZ","symbol_ids":["?_Tidy@?$vector@EV?$allocator@E@std@@@std@@IEAAXXZ","?_Tidy@?$vector@_KV?$allocator@_K@std@@@std@@IEAAXXZ"]}
+{"@id":"McTemplateU0pqqp","symbol_ids":["McTemplateU0pqqp"]}
 {"@id":"__imp_load_SetForegroundWindow","symbol_ids":["__imp_load_SetForegroundWindow"]}
-{"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$0","symbol_ids":["`CDXGIFactory::CDXGIFactory'::`1'::dtor$0"]}
-{"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$2","symbol_ids":["`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$2"]}
-{"@id":"`CDXGISwapChain::HybridInfo::~HybridInfo'::`1'::dtor$3","symbol_ids":["`CDXGISwapChain::HybridInfo::~HybridInfo'::`1'::dtor$3"]}

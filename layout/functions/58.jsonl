@@ -1,8 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":241500,"/size":172,"@id":"??$StretchScanline@$0BI@$0BM@@@YAXPEAEII0II@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":301048,"/size":176,"@id":"??$_Pop_heap_0@PEAUSAdapterDesc@@U1@@std@@YAXPEAUSAdapterDesc@@00@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":103504,"/size":31,"@id":"?GetConfigValueFromBuffer@@YAIPEBXK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":369212,"/size":400,"@id":"Template_pccPR2ppqqqqtxPR2pxc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":135471,"/size":19,"@id":"`CDXGISwapChain::HybridInfo::HybridInfo'::`1'::dtor$3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":130496,"/size":12,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGISwapChain4>::SetPrivateDataHelper'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":135827,"/size":12,"@id":"`CMTUseCountedObject<CDXGISwapChain>::CreateInstance'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":130484,"/size":12,"@id":"`CreateDXGIFactoryActualImpl'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":270036,"/size":172,"@id":"??$StretchScanline@$0BI@$0BM@@@YAXPEAEII0II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":329536,"/size":188,"@id":"??$_Pop_heap_0@PEAUSAdapterDesc@@U1@@std@@YAXPEAUSAdapterDesc@@00@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":115280,"/size":128,"@id":"?GetConfigValueFromBuffer@@YAIPEBXK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37004,"/size":248,"@id":"?RecordUsage@RawUsageIndex@details_abi@wil@@QEAA_NPEAX_K01I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":236168,"/size":328,"@id":"?RotateBackBufferIdentities@CDXGISwapChain@@QEAAJPEBU?$SPresentArgsCore@UCDXGISwapChainWrapper@@@@_N@Z"}

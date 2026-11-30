@@ -1,6 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":259952,"/size":593,"@id":"?CheckOverlaySupport@CDXGIOutput@@UEAAJW4DXGI_FORMAT@@PEAUIUnknown@@PEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":125520,"/size":32,"@id":"__guard_ss_verify_sp_default"}
-{"/cfg_edges":[],"/instructions":[],"/rva":312142,"/size":43,"@id":"`CDXGIFactory::CreateIndirectSwapChainImpl'::`1'::catch$4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":322997,"/size":37,"@id":"`CDXGIFactory::EnumOutputByLuid'::`1'::catch$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":357057,"/size":12,"@id":"`CDXGISwapChain::InitCrossAdapterFence'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":131439,"/size":12,"@id":"`std::_Insertion_sort1<SAdapterDesc * __ptr64,SAdapterDesc>'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5760,"/size":192,"@id":"?CheckOverlaySupport@CDXGIOutput@@UEAAJW4DXGI_FORMAT@@PEAUIUnknown@@PEAI@Z"}

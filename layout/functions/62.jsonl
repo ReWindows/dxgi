@@ -1,6 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":8324,"/size":92,"@id":"??$_Insert_hint@AEAU?$pair@$$CBU_LUID@@_N@std@@PEAU?$_Tree_node@U?$pair@$$CBU_LUID@@_N@std@@PEAX@2@@?$_Tree@V?$_Tmap_traits@U_LUID@@_NU?$less@U_LUID@@@std@@V?$allocator@U?$pair@$$CBU_LUID@@_N@std@@@3@$0A@@std@@@std@@IEAA?AV?$_Tree_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBU_LUID@@_N@std@@@std@@@std@@@1@V?$_Tree_const_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBU_LUID@@_N@std@@@std@@@std@@@1@AEAU?$pair@$$CBU_LUID@@_N@1@PEAU?$_Tree_node@U?$pair@$$CBU_LUID@@_N@std@@PEAX@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":93968,"/size":48,"@id":"??1?$CComPtrBase@VCDXGIOutput@@@ATL@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50164,"/size":392,"@id":"??4SAdapterDesc@@QEAAAEAU0@$$QEAU0@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":64192,"/size":149,"@id":"?EnumAdapters@CDXGIFactory@@UEAAJIPEAPEAUIDXGIAdapter@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":375736,"/size":12,"@id":"`ATL::CComObject<CDXGILightweightDevice>::~CComObject<CDXGILightweightDevice>'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":303702,"/size":16,"@id":"`CD3D12ResourceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList>::CD3D12ResourceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList>'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16392,"/size":92,"@id":"??$_Insert_hint@AEAU?$pair@$$CBU_LUID@@_N@std@@PEAU?$_Tree_node@U?$pair@$$CBU_LUID@@_N@std@@PEAX@2@@?$_Tree@V?$_Tmap_traits@U_LUID@@_NU?$less@U_LUID@@@std@@V?$allocator@U?$pair@$$CBU_LUID@@_N@std@@@3@$0A@@std@@@std@@IEAA?AV?$_Tree_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBU_LUID@@_N@std@@@std@@@std@@@1@V?$_Tree_const_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBU_LUID@@_N@std@@@std@@@std@@@1@AEAU?$pair@$$CBU_LUID@@_N@1@PEAU?$_Tree_node@U?$pair@$$CBU_LUID@@_N@std@@PEAX@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":113964,"/size":40,"@id":"??1?$CComPtrBase@VCDXGIOutput@@@ATL@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":76124,"/size":404,"@id":"??4SAdapterDesc@@QEAAAEAU0@$$QEAU0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":73712,"/size":160,"@id":"?EnumAdapters@CDXGIFactory@@UEAAJIPEAPEAUIDXGIAdapter@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34932,"/size":68,"@id":"?OnTimer@EnabledStateManager@details@wil@@QEAAXXZ"}

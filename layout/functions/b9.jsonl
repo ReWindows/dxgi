@@ -1,5 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":90772,"/size":156,"@id":"??0CDXGIOutput@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":57132,"/size":218,"@id":"?RemoveAdapter@CDXGIFactory@@QEAAXPEAVCDXGIAdapter@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":239517,"/size":43,"@id":"`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC>'::`1'::catch$3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":129362,"/size":12,"@id":"`MaximizedWindowedFullscreenGame'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":136194,"/size":12,"@id":"`SwapChainWindowEventHook'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41416,"/size":184,"@id":"??0CDXGIOutput@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35864,"/size":220,"@id":"?LowerBound@RawUsageIndex@details_abi@wil@@AEAAPEAEPEAE_KPEAX1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":75088,"/size":224,"@id":"?RemoveAdapter@CDXGIFactory@@QEAAXPEAVCDXGIAdapter@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35696,"/size":48,"@id":"?ensure@heap_buffer@details_abi@wil@@QEAA_N_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":403864,"/size":136,"@id":"McTemplateU0pqpp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":316252,"/size":160,"@id":"McTemplateU0qqqqx"}

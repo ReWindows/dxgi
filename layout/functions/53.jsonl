@@ -1,7 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":126256,"/size":16,"@id":"?AddRef@?$CMTUseCountedObject@VCDXGISwapChain@@@@WKA@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":259888,"/size":64,"@id":"?CheckOverlaySupport@CDXGIHMDEmulatedOutput@@UEAAJW4DXGI_FORMAT@@PEAUIUnknown@@PEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":225024,"/size":400,"@id":"?FinalRelease@CDXGIOutputDuplication@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":92192,"/size":158,"@id":"?IsIndependentFlipSupported@CDXGIOutput@@UEAAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":296336,"/size":84,"@id":"?_Hashval@?$_Hash@V?$_Umap_traits@PEAUHWND__@@UDCompositionInfo@CLazyModule@@V?$_Uhash_compare@PEAUHWND__@@U?$hash@PEAUHWND__@@@std@@U?$equal_to@PEAUHWND__@@@3@@std@@V?$allocator@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@@5@$0A@@std@@@std@@IEBA_KAEBQEAUHWND__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":116960,"/size":80,"@id":"?message@_Iostream_error_category@std@@UEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@2@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":132867,"/size":12,"@id":"`CDXGIFactory::CreateSwapChainValidate'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":141168,"/size":16,"@id":"?AddRef@?$CMTUseCountedObject@VCDXGISwapChain@@@@WKA@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":288352,"/size":64,"@id":"?CheckOverlaySupport@CDXGIHMDEmulatedOutput@@UEAAJW4DXGI_FORMAT@@PEAUIUnknown@@PEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":253728,"/size":400,"@id":"?FinalRelease@CDXGIOutputDuplication@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42976,"/size":176,"@id":"?IsIndependentFlipSupported@CDXGIOutput@@UEAAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":324536,"/size":84,"@id":"?_Hashval@?$_Hash@V?$_Umap_traits@PEAUHWND__@@UDCompositionInfo@CLazyModule@@V?$_Uhash_compare@PEAUHWND__@@U?$hash@PEAUHWND__@@@std@@U?$equal_to@PEAUHWND__@@@3@@std@@V?$allocator@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@@5@$0A@@std@@@std@@IEBA_KAEBQEAUHWND__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129616,"/size":128,"@id":"?message@_Iostream_error_category@std@@UEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@2@H@Z"}

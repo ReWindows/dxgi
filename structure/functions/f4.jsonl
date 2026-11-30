@@ -1,4 +1,2 @@
 {"@id":"?_Reallocate@?$vector@PEAVCDXGIFactory@@V?$allocator@PEAVCDXGIFactory@@@std@@@std@@IEAAX_K@Z","symbol_ids":["?_Reallocate@?$vector@PEAVCDXGIFactory@@V?$allocator@PEAVCDXGIFactory@@@std@@@std@@IEAAX_K@Z","?_Reallocate@?$vector@PEAVCDXGISwapChain@@V?$allocator@PEAVCDXGISwapChain@@@std@@@std@@IEAAX_K@Z","?_Reallocate@?$vector@_KV?$allocator@_K@std@@@std@@IEAAX_K@Z"]}
 {"@id":"__imp_load_TranslateMessage","symbol_ids":["__imp_load_TranslateMessage"]}
-{"@id":"`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC1>'::`1'::catch$2","symbol_ids":["`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC1>'::`1'::catch$2"]}
-{"@id":"`CDXGIOutput::GetModeList'::`1'::catch$0","symbol_ids":["`CDXGIOutput::GetModeList'::`1'::catch$0"]}

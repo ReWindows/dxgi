@@ -1,6 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":74452,"/size":379,"@id":"??1CDXGISwapChain@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":7940,"/size":155,"@id":"??A?$map@U_LUID@@_NU?$less@U_LUID@@@std@@V?$allocator@U?$pair@$$CBU_LUID@@_N@std@@@3@@std@@QEAAAEA_NAEBU_LUID@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":125648,"/size":16,"@id":"?QueryInterface@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":335744,"/size":256,"@id":"?Release@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":276774,"/size":12,"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":133593,"/size":12,"@id":"`CDXGISwapChain::ScenarioResizeBuffers'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":111756,"/size":24,"@id":"??1?$CComPtr@UIDXGIFenceInternal@@@ATL@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47900,"/size":436,"@id":"??1CDXGISwapChain@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16116,"/size":156,"@id":"??A?$map@U_LUID@@_NU?$less@U_LUID@@@std@@V?$allocator@U?$pair@$$CBU_LUID@@_N@std@@@3@@std@@QEAAAEA_NAEBU_LUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":140496,"/size":16,"@id":"?QueryInterface@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":364016,"/size":256,"@id":"?Release@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@UEAAKXZ"}

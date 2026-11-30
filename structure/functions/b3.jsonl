@@ -1,11 +1,8 @@
-{"@id":"??1CDestructionNotifier@@QEAA@XZ","symbol_ids":["??1CDestructionNotifier@@QEAA@XZ","CDestructionNotifier::~CDestructionNotifier"]}
-{"@id":"?ComposePartialPresentation@CDXGISwapChain@@QEAAJAEAU_D3DKMT_DIRTYREGIONS@@KAEAIIPEBUtagRECT@@PEBUDXGI_SCROLL_RECT@@@Z","symbol_ids":["?ComposePartialPresentation@CDXGISwapChain@@QEAAJAEAU_D3DKMT_DIRTYREGIONS@@KAEAIIPEBUtagRECT@@PEBUDXGI_SCROLL_RECT@@@Z","CDXGISwapChain::ComposePartialPresentation"]}
+{"@id":"??1CDestructionNotifier@@QEAA@XZ","symbol_ids":["??1CDestructionNotifier@@QEAA@XZ"]}
+{"@id":"?ComposePartialPresentation@CDXGISwapChain@@QEAAJAEAU_D3DKMT_DIRTYREGIONS@@KAEAIIPEBUtagRECT@@PEBUDXGI_SCROLL_RECT@@@Z","symbol_ids":["?ComposePartialPresentation@CDXGISwapChain@@QEAAJAEAU_D3DKMT_DIRTYREGIONS@@KAEAIIPEBUtagRECT@@PEBUDXGI_SCROLL_RECT@@@Z"]}
 {"@id":"?DXGICreateLightweightDeviceForAdapter@@YAJPEAUIDXGIAdapter@@PEAPEAUIDXGILightweightDevice@@@Z","symbol_ids":["?DXGICreateLightweightDeviceForAdapter@@YAJPEAUIDXGIAdapter@@PEAPEAUIDXGILightweightDevice@@@Z"]}
-{"@id":"?GetDesc1@CDXGISwapChain@@UEAAJPEAUDXGI_SWAP_CHAIN_DESC1@@@Z","symbol_ids":["?GetDesc1@CDXGISwapChain@@UEAAJPEAUDXGI_SWAP_CHAIN_DESC1@@@Z","CDXGISwapChain::GetDesc1"]}
-{"@id":"?GetFrameLatencyWaitableObject@CDXGISwapChain@@UEAAPEAXXZ","symbol_ids":["?GetFrameLatencyWaitableObject@CDXGISwapChain@@UEAAPEAXXZ","CDXGISwapChain::GetFrameLatencyWaitableObject"]}
+{"@id":"?GetDesc1@CDXGISwapChain@@UEAAJPEAUDXGI_SWAP_CHAIN_DESC1@@@Z","symbol_ids":["?GetDesc1@CDXGISwapChain@@UEAAJPEAUDXGI_SWAP_CHAIN_DESC1@@@Z"]}
+{"@id":"?GetFrameLatencyWaitableObject@CDXGISwapChain@@UEAAPEAXXZ","symbol_ids":["?GetFrameLatencyWaitableObject@CDXGISwapChain@@UEAAPEAXXZ"]}
 {"@id":"?GetMonitorRect@CDXGIOutput@@QEAAXPEAUtagRECT@@@Z","symbol_ids":["?GetMonitorRect@CDXGIOutput@@QEAAXPEAUtagRECT@@@Z"]}
 {"@id":"?IsProcessDWM@@YAHXZ","symbol_ids":["?IsProcessDWM@@YAHXZ"]}
-{"@id":"?ReleaseHybridFSSurfaces@CDXGISwapChain@@AEAAXXZ","symbol_ids":["?ReleaseHybridFSSurfaces@CDXGISwapChain@@AEAAXXZ","CDXGISwapChain::ReleaseHybridFSSurfaces"]}
-{"@id":"`CLazyModule::ETWRundown'::`1'::dtor$2","symbol_ids":["`CLazyModule::ETWRundown'::`1'::dtor$2"]}
-{"@id":"`ConvertingRotatingStretchBlt'::`1'::dtor$0","symbol_ids":["`ConvertingRotatingStretchBlt'::`1'::dtor$0"]}
-{"@id":"std::remove_if<std::_Vector_iterator<std::_Vector_val<std::_Simple_types<CDXGIEnumeratedMode> > >,<lambda_f95ccdc2c920af50f5d8092d5a692460> >","symbol_ids":["std::remove_if<std::_Vector_iterator<std::_Vector_val<std::_Simple_types<CDXGIEnumeratedMode> > >,<lambda_f95ccdc2c920af50f5d8092d5a692460> >"]}
+{"@id":"?ReleaseHybridFSSurfaces@CDXGISwapChain@@AEAAXXZ","symbol_ids":["?ReleaseHybridFSSurfaces@CDXGISwapChain@@AEAAXXZ"]}

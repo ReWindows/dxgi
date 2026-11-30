@@ -5,7 +5,3 @@
 {"@id":"?Release@?$CComObject@VCDXGIOutput@@@ATL@@W7EAAKXZ","symbol_ids":["?Release@?$CComObject@VCDXGIOutput@@@ATL@@W7EAAKXZ"]}
 {"@id":"?SetPresentPreWaitAndPostSignal@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAXPEAUIDXGIFenceInternal@@_K1@Z","symbol_ids":["?SetPresentPreWaitAndPostSignal@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAXPEAUIDXGIFenceInternal@@_K1@Z"]}
 {"@id":"?TakeLock@CLockedFactoryChild@@UEAAXXZ","symbol_ids":["?TakeLock@CLockedFactoryChild@@UEAAXXZ"]}
-{"@id":"FindIndex<SAdapterDesc,<lambda_27c641f1d697a3e08ea8a260e8c627cb> >","symbol_ids":["FindIndex<SAdapterDesc,<lambda_27c641f1d697a3e08ea8a260e8c627cb> >"]}
-{"@id":"`CDXGIIndirectSwapChain::CDXGIIndirectSwapChain'::`1'::dtor$1","symbol_ids":["`CDXGIIndirectSwapChain::CDXGIIndirectSwapChain'::`1'::dtor$1"]}
-{"@id":"`CDXGISwapChain::CreateHybridFSSurfaces'::`1'::dtor$0","symbol_ids":["`CDXGISwapChain::CreateHybridFSSurfaces'::`1'::dtor$0"]}
-{"@id":"`std::vector<SOutputDesc,std::allocator<SOutputDesc> >::operator='::`1'::catch$0","symbol_ids":["`std::vector<SOutputDesc,std::allocator<SOutputDesc> >::operator='::`1'::catch$0"]}

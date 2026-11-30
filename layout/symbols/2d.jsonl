@@ -1,9 +1,12 @@
-{"/rva":457984,"/size":0,"/vaddr":6442908928,"@id":"??_C@_0BC@EFHICFOB@ASTC_5X4_TYPELESS?$AA@"}
-{"/rva":425232,"/size":0,"/vaddr":6442876176,"@id":"??_C@_0M@MIDIAGJP@file?5exists?$AA@"}
-{"/rva":82924,"/size":56,"/vaddr":6442533868,"@id":"?DestroyPrimarySurface@CDXGISwapChain@@IEAAXXZ"}
-{"/rva":378968,"/size":304,"/vaddr":6442829912,"@id":"?InitThunks@CDXGIIndirectSwapChain@@AEAAJXZ"}
-{"/rva":99276,"/size":0,"/vaddr":6442550220,"@id":"?_Reserve@?$vector@U_D3DKMT_ADAPTERINFO@@V?$allocator@U_D3DKMT_ADAPTERINFO@@@std@@@std@@IEAAX_K@Z"}
-{"/procedure_size":245,"/rva":54452,"/size":245,"/vaddr":6442505396,"@id":"CModule::QueryMaximizedWindowedFullscreen"}
-{"/rva":430592,"/size":0,"/vaddr":6442881536,"@id":"WNF_DX_MODE_CHANGE_NOTIFICATION"}
-{"/procedure_size":12,"/rva":337829,"/size":12,"/vaddr":6442788773,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGIIndirectSwapChain>::SetPrivateDataHelper'::`1'::dtor$2"}
-{"/procedure_size":32,"/rva":130452,"/size":32,"/vaddr":6442581396,"@id":"`std::_List_buy<std::pair<SGuid const ,CPrivateData>,std::allocator<std::pair<SGuid const ,CPrivateData> > >::_Buynode<std::pair<_GUID,CPrivateData> >'::`1'::catch$3"}
+{"/rva":19096,"/size":16,"/vaddr":6442470040,"@id":"??1CDXGITelemetryHelper@@QEAA@XZ"}
+{"/rva":240316,"/size":44,"/vaddr":6442691260,"@id":"??1SemaphoreValue@details_abi@wil@@QEAA@XZ"}
+{"/rva":494688,"/size":0,"/vaddr":6442945632,"@id":"??_C@_0BC@EFHICFOB@ASTC_5X4_TYPELESS?$AA@"}
+{"/rva":490888,"/size":0,"/vaddr":6442941832,"@id":"??_C@_0DI@NDIHEMGO@SetForegroundWindow?5failed?5to?5sw@"}
+{"/rva":460936,"/size":0,"/vaddr":6442911880,"@id":"??_C@_0M@MIDIAGJP@file?5exists?$AA@"}
+{"/rva":423092,"/size":172,"/vaddr":6442874036,"@id":"?CreateProxyWindow@ProxyWindow@@QEAAXPEAUHWND__@@AEBUtagRECT@@@Z"}
+{"/rva":55416,"/size":56,"/vaddr":6442506360,"@id":"?DestroyPrimarySurface@CDXGISwapChain@@IEAAXXZ"}
+{"/rva":414388,"/size":336,"/vaddr":6442865332,"@id":"?InitThunks@CDXGIIndirectSwapChain@@AEAAJXZ"}
+{"/rva":108348,"/size":184,"/vaddr":6442559292,"@id":"?_Reserve@?$vector@U_D3DKMT_ADAPTERINFO@@V?$allocator@U_D3DKMT_ADAPTERINFO@@@std@@@std@@IEAAX_K@Z"}
+{"/rva":26264,"/size":512,"/vaddr":6442477208,"@id":"?wil_details_StagingConfig_Load@@YAJPEAUwil_details_StagingConfig@@W4wil_FeatureStore@@_KPEAXH@Z"}
+{"/rva":464264,"/size":0,"/vaddr":6442915208,"@id":"WNF_DX_MODE_CHANGE_NOTIFICATION"}
+{"/rva":558456,"/size":0,"/vaddr":6443009400,"@id":"ext-ms-win-rtcore-ntuser-dpi-l1-1-0_NULL_THUNK_DATA_DLN"}

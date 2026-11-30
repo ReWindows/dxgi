@@ -2,6 +2,3 @@
 {"@id":"?Release@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@WII@EAAKXZ","symbol_ids":["?Release@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@WII@EAAKXZ"]}
 {"@id":"?SetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter4@@@@UEAAJAEBU_GUID@@IPEBX@Z","symbol_ids":["?SetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter4@@@@UEAAJAEBU_GUID@@IPEBX@Z"]}
 {"@id":"?SetupIndirectSwapChain@CDXGISwapChain@@AEAAJHPEAVCDXGIOutput@@@Z","symbol_ids":["?SetupIndirectSwapChain@CDXGISwapChain@@AEAAJHPEAVCDXGIOutput@@@Z"]}
-{"@id":"`CDXGIFactory::OnPrintScreen'::`1'::dtor$0","symbol_ids":["`CDXGIFactory::OnPrintScreen'::`1'::dtor$0"]}
-{"@id":"`CDXGISwapChain::CreateProxyFlipHelper'::`1'::dtor$0","symbol_ids":["`CDXGISwapChain::CreateProxyFlipHelper'::`1'::dtor$0"]}
-{"@id":"`CDXGISwapChain::EnsureChildDeviceInternal'::`1'::dtor$0","symbol_ids":["`CDXGISwapChain::EnsureChildDeviceInternal'::`1'::dtor$0"]}

@@ -1,14 +1,12 @@
-{"/rva":341660,"/size":60,"/vaddr":6442792604,"@id":"??4?$CComPtrEx@VCDXGIOutput@@@@QEAAPEAVCDXGIOutput@@PEAV1@@Z"}
-{"/rva":423896,"/size":0,"/vaddr":6442874840,"@id":"??_C@_0BF@LHPGOMGF@D3DKMTSetDisplayMode?$AA@"}
-{"/rva":454944,"/size":0,"/vaddr":6442905888,"@id":"??_C@_1GC@DHMOBHLM@?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt?$AAC?$AAo?$AAn?$AAt?$AAr?$AAo?$AAl?$AAS?$AAe?$AAt?$AA?2?$AAC?$AAo?$AAn?$AAt?$AAr?$AAo?$AAl@"}
-{"/rva":442880,"/size":0,"/vaddr":6442893824,"@id":"?DXGI_D3D_Equivalencies@@3QBUSDXGI_D3D@@B"}
-{"/rva":91280,"/size":0,"/vaddr":6442542224,"@id":"?GetDesc@CDXGIOutput@@UEAAJPEAUDXGI_OUTPUT_DWM_DESC@@@Z"}
-{"/rva":90184,"/size":0,"/vaddr":6442541128,"@id":"?TakeRef@CDXGIOutput@@QEAAXAEBUSOutputDesc@@PEAVCDXGIAdapter@@@Z"}
-{"/rva":104496,"/size":0,"/vaddr":6442555440,"@id":"?_GetEntries@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGILightweightDevice@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ"}
-{"/rva":103388,"/size":0,"/vaddr":6442554332,"@id":"?_Tidy@?$vector@_KV?$allocator@_K@std@@@std@@IEAAXXZ"}
-{"/procedure_size":1820,"/rva":11376,"/size":1820,"/vaddr":6442462320,"@id":"CDXGISwapChain::FlipPresentToDWM"}
-{"/procedure_size":73,"/rva":306108,"/size":73,"/vaddr":6442757052,"@id":"ScopeExit<<lambda_b12545ee42dcd8889c93f3d6bef14271> >::~ScopeExit<<lambda_b12545ee42dcd8889c93f3d6bef14271> >"}
-{"/rva":569848,"/size":0,"/vaddr":6443020792,"@id":"__imp_GetWindowDisplayAffinity"}
-{"/procedure_size":12,"/rva":133259,"/size":12,"/vaddr":6442584203,"@id":"`CDXGIFactory::CreateSoftwareAdapter'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":129032,"/size":12,"/vaddr":6442579976,"@id":"`CDXGISwapChain::SetFullscreenState'::`1'::dtor$1"}
-{"/procedure_size":12,"/rva":135244,"/size":12,"/vaddr":6442586188,"@id":"`unique_usecntptr<IDXGIFenceInternal>::AddUse'::`1'::dtor$0"}
+{"/rva":370208,"/size":60,"/vaddr":6442821152,"@id":"??4?$CComPtrEx@VCDXGIOutput@@@@QEAAPEAVCDXGIOutput@@PEAV1@@Z"}
+{"/rva":454168,"/size":0,"/vaddr":6442905112,"@id":"??_C@_0BF@LHPGOMGF@D3DKMTSetDisplayMode?$AA@"}
+{"/rva":491488,"/size":0,"/vaddr":6442942432,"@id":"??_C@_1GC@DHMOBHLM@?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt?$AAC?$AAo?$AAn?$AAt?$AAr?$AAo?$AAl?$AAS?$AAe?$AAt?$AA?2?$AAC?$AAo?$AAn?$AAt?$AAr?$AAo?$AAl@"}
+{"/rva":75440,"/size":252,"/vaddr":6442526384,"@id":"?AdjustEnumForHybrid@?$CAdjustEnumForHybrid@UCDXGIFactoryWrapper@@@@QEAAXXZ"}
+{"/rva":477296,"/size":0,"/vaddr":6442928240,"@id":"?DXGI_D3D_Equivalencies@@3QBUSDXGI_D3D@@B"}
+{"/rva":41952,"/size":848,"/vaddr":6442492896,"@id":"?GetDesc@CDXGIOutput@@UEAAJPEAUDXGI_OUTPUT_DWM_DESC@@@Z"}
+{"/rva":37860,"/size":180,"/vaddr":6442488804,"@id":"?Swap@RawUsageIndex@details_abi@wil@@QEAAXAEAV123@@Z"}
+{"/rva":40864,"/size":428,"/vaddr":6442491808,"@id":"?TakeRef@CDXGIOutput@@QEAAXAEBUSOutputDesc@@PEAVCDXGIAdapter@@@Z"}
+{"/rva":248748,"/size":8,"/vaddr":6442699692,"@id":"?_FailFastImmediate_Unexpected@in1diag3@details@wil@@YAXXZ"}
+{"/rva":116048,"/size":0,"/vaddr":6442566992,"@id":"?_GetEntries@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGILightweightDevice@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ"}
+{"/rva":115172,"/size":28,"/vaddr":6442566116,"@id":"?_Tidy@?$vector@_KV?$allocator@_K@std@@@std@@IEAAXXZ"}
+{"/rva":615032,"/size":0,"/vaddr":6443065976,"@id":"__imp_GetWindowDisplayAffinity"}

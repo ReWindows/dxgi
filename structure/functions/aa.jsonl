@@ -1,6 +1,5 @@
-{"@id":"?DXGIThrowFailure@@YAXJ@Z","symbol_ids":["?DXGIThrowFailure@@YAXJ@Z","DXGIThrowFailure"]}
-{"@id":"?EnumAdapters1@CDXGIFactory@@UEAAJIPEAPEAUIDXGIAdapter1@@@Z","symbol_ids":["?EnumAdapters1@CDXGIFactory@@UEAAJIPEAPEAUIDXGIAdapter1@@@Z","CDXGIFactory::EnumAdapters1"]}
-{"@id":"`CDXGIFactory::OnAltEnter'::`1'::dtor$1","symbol_ids":["`CDXGIFactory::OnAltEnter'::`1'::dtor$1"]}
-{"@id":"`CDXGISwapChain::HybridInfo::~HybridInfo'::`1'::dtor$0","symbol_ids":["`CDXGISwapChain::HybridInfo::~HybridInfo'::`1'::dtor$0"]}
-{"@id":"`CDXGISwapChain::SetupIndirectSwapChain'::`1'::dtor$1","symbol_ids":["`CDXGISwapChain::SetupIndirectSwapChain'::`1'::dtor$1"]}
+{"@id":"??0CDXGKernelEnumeration@@QEAA@XZ","symbol_ids":["??0CDXGKernelEnumeration@@QEAA@XZ"]}
+{"@id":"?DXGIThrowFailure@@YAXJ@Z","symbol_ids":["?DXGIThrowFailure@@YAXJ@Z"]}
+{"@id":"?EnumAdapters1@CDXGIFactory@@UEAAJIPEAPEAUIDXGIAdapter1@@@Z","symbol_ids":["?EnumAdapters1@CDXGIFactory@@UEAAJIPEAPEAUIDXGIAdapter1@@@Z"]}
+{"@id":"?IsHybridReparented@CDXGIOutput@@QEAA_NXZ","symbol_ids":["?IsHybridReparented@CDXGIOutput@@QEAA_NXZ"]}
 {"@id":"memcpy","symbol_ids":["memcpy"]}

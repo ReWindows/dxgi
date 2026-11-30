@@ -5,8 +5,8 @@
 class CRegistryWatcher {
 public:
     // Category: Accessor | Source: PDB Internal
-    // Symbol: ?SetDWORDWatch@CRegistryWatcher@@QEAAJPEAUHKEY__@@PEBD1P6AX_NKPEAX@Z3@Z
-    long SetDWORDWatch(HKEY__*, char const *, char const *, void ( *)(bool, unsigned long, void *), void *);
+    // Symbol: ?SetDWORDWatch@CRegistryWatcher@@QEAAJPEAUHKEY__@@PEBD1_NP6AX2KPEAX@Z3@Z
+    long SetDWORDWatch(HKEY__*, char const *, char const *, bool, void ( *)(bool, unsigned long, void *), void *);
     // Category: Dtor | Source: PDB Internal
     // Symbol: ??1CRegistryWatcher@@QEAA@XZ
     ~CRegistryWatcher();

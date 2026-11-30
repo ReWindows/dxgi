@@ -1,7 +1,6 @@
 {"@id":"?CheckExclusiveOwnership@CDXGIOutput@@QEAAJXZ","symbol_ids":["?CheckExclusiveOwnership@CDXGIOutput@@QEAAJXZ"]}
+{"@id":"?OnSignaled@SubscriptionList@details_abi@wil@@QEAAXAEAVsrwlock@3@@Z","symbol_ids":["?OnSignaled@SubscriptionList@details_abi@wil@@QEAAXAEAVsrwlock@3@@Z"]}
 {"@id":"?__ArrayUnwind@@YAXPEAX_KHP6AX0@Z@Z","symbol_ids":["?__ArrayUnwind@@YAXPEAX_KHP6AX0@Z@Z"]}
 {"@id":"?default_error_condition@error_category@std@@UEBA?AVerror_condition@2@H@Z","symbol_ids":["?default_error_condition@error_category@std@@UEBA?AVerror_condition@2@H@Z"]}
+{"@id":"McTemplateU0ppppccPR5ppqqqqqqqqqqptqqtxxPR5PR5pxcq","symbol_ids":["McTemplateU0ppppccPR5ppqqqqqqqqqqptqqtxxPR5PR5pxcq"]}
 {"@id":"__imp_load_CallNextHookEx","symbol_ids":["__imp_load_CallNextHookEx"]}
-{"@id":"`CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList>::EnsureChildDevice'::`1'::dtor$3","symbol_ids":["`CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList>::EnsureChildDevice'::`1'::dtor$3"]}
-{"@id":"`CDXGI2Factory::CreateDisplaySwapChain'::`1'::catch$3","symbol_ids":["`CDXGI2Factory::CreateDisplaySwapChain'::`1'::catch$3"]}
-{"@id":"`CDXGIOutput::CheckOverlayColorSpaceSupport'::`1'::catch$2","symbol_ids":["`CDXGIOutput::CheckOverlayColorSpaceSupport'::`1'::catch$2"]}

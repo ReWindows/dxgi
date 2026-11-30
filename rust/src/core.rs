@@ -9,7 +9,7 @@ unsafe extern "C" {
 
 /// Dtor | PDB Internal | ABI __cdecl | ??1?$AutoHDC@PEAUHWND__@@@@QEAA@XZ
 pub unsafe fn AutoHDC_struct_HWND_AutoHDC_struct_HWND(this: *mut AutoHDC_struct_HWND) -> () {
-    let address = crate::resolve(0x5358c);
+    let address = crate::resolve(0x5a510);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut AutoHDC_struct_HWND) -> () = ::core::mem::transmute(address);
     f(this)

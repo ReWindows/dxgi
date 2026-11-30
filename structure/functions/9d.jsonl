@@ -1,6 +1,4 @@
 {"@id":"??$StretchScanline@$0BI@$0BI@@@YAXPEAEII0II@Z","symbol_ids":["??$StretchScanline@$0BI@$0BI@@@YAXPEAEII0II@Z"]}
 {"@id":"?_Reallocate@?$vector@EV?$allocator@E@std@@@std@@IEAAX_K@Z","symbol_ids":["?_Reallocate@?$vector@EV?$allocator@E@std@@@std@@IEAAX_K@Z"]}
 {"@id":"?resize@?$vector@EV?$allocator@E@std@@@std@@QEAAX_K@Z","symbol_ids":["?resize@?$vector@EV?$allocator@E@std@@@std@@QEAAX_K@Z"]}
-{"@id":"`TComObject<CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList> >::CreateInstance'::`1'::dtor$2","symbol_ids":["`TComObject<CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList> >::CreateInstance'::`1'::dtor$2"]}
-{"@id":"`dynamic initializer for 'IDHOT_CTRL_SNAPDESKTOP''","symbol_ids":["`dynamic initializer for 'IDHOT_CTRL_SNAPDESKTOP''"]}
-{"@id":"`std::vector<SAdapterDesc,std::allocator<SAdapterDesc> >::_Reallocate'::`1'::catch$0","symbol_ids":["`std::vector<SAdapterDesc,std::allocator<SAdapterDesc> >::_Reallocate'::`1'::catch$0"]}
+{"@id":"McTemplateU0p","symbol_ids":["McTemplateU0p"]}

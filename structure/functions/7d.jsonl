@@ -1,11 +1,7 @@
-{"@id":"?CreateMandatoryAcl@@YAJPEAXPEAPEAU_ACL@@@Z","symbol_ids":["?CreateMandatoryAcl@@YAJPEAXPEAPEAU_ACL@@@Z"]}
-{"@id":"?EnumOutputsImpl@CDXGIAdapter@@IEAAJIIPEAPEAUIDXGIOutput@@@Z","symbol_ids":["?EnumOutputsImpl@CDXGIAdapter@@IEAAJIIPEAPEAUIDXGIOutput@@@Z","CDXGIAdapter::EnumOutputsImpl"]}
+{"@id":"?EnumOutputsImpl@CDXGIAdapter@@IEAAJIIPEAPEAUIDXGIOutput@@@Z","symbol_ids":["?EnumOutputsImpl@CDXGIAdapter@@IEAAJIIPEAPEAUIDXGIOutput@@@Z"]}
 {"@id":"?IsIndirectUsingPrimaries@CDXGISwapChain@@AEAA_NPEAUIDXGIOutput@@@Z","symbol_ids":["?IsIndirectUsingPrimaries@CDXGISwapChain@@AEAA_NPEAUIDXGIOutput@@@Z"]}
 {"@id":"?TakeLock@?$CLockedIndirectFactoryChild@VCDXGIOutput@@@@UEAAXXZ","symbol_ids":["?TakeLock@?$CLockedIndirectFactoryChild@VCDXGIOutput@@@@UEAAXXZ"]}
 {"@id":"?_Chain@CComObjectRootBase@ATL@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z","symbol_ids":["?_Chain@CComObjectRootBase@ATL@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z"]}
 {"@id":"__GSHandlerCheck_EH","symbol_ids":["__GSHandlerCheck_EH"]}
 {"@id":"__imp_load_AdjustWindowRectEx","symbol_ids":["__imp_load_AdjustWindowRectEx"]}
 {"@id":"__imp_load_GetWindowLongA","symbol_ids":["__imp_load_GetWindowLongA"]}
-{"@id":"`ATL::CComObject<CDXGIAdapter>::CreateInstance'::`1'::dtor$0","symbol_ids":["`ATL::CComObject<CDXGIAdapter>::CreateInstance'::`1'::dtor$0"]}
-{"@id":"`std::_Unguarded_partition<SAdapterDesc * __ptr64>'::`1'::dtor$6","symbol_ids":["`std::_Unguarded_partition<SAdapterDesc * __ptr64>'::`1'::dtor$6"]}
-{"@id":"`std::_Uninit_def_fill_n<DISPLAYCONFIG_PATH_INFO * __ptr64,unsigned __int64,std::allocator<DISPLAYCONFIG_PATH_INFO>,DISPLAYCONFIG_PATH_INFO>'::`1'::catch$0","symbol_ids":["`std::_Uninit_def_fill_n<DISPLAYCONFIG_PATH_INFO * __ptr64,unsigned __int64,std::allocator<DISPLAYCONFIG_PATH_INFO>,DISPLAYCONFIG_PATH_INFO>'::`1'::catch$0"]}

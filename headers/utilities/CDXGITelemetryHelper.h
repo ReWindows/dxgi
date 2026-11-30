@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 15 member(s).
+// Reconstructed from dxgi.dll by Windissect. 18 member(s).
 class CDXGITelemetryHelper {
 public:
     // Category: Ctor | Source: PDB Internal
@@ -10,12 +10,6 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?LogCreateSwapChainDDAEvent@CDXGITelemetryHelper@@QEAAXPEAVCDXGIAdapter@@PEAUIUnknown@@PEBUDXGI_SWAP_CHAIN_DESC1@@PEAPEAUIDXGISwapChainDWM1@@J@Z
     void LogCreateSwapChainDDAEvent(CDXGIAdapter *, IUnknown *, DXGI_SWAP_CHAIN_DESC1const *, IDXGISwapChainDWM1* *, long);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?LogCreateSwapChainDWMEvent@CDXGITelemetryHelper@@QEAAXPEAVCDXGIAdapter@@PEAUIUnknown@@PEBUDXGI_SWAP_CHAIN_DESC1@@PEBUDXGI_SWAP_CHAIN_FULLSCREEN_DESC@@PEAPEAUIDXGISwapChainDWM@@J@Z
-    void LogCreateSwapChainDWMEvent(CDXGIAdapter *, IUnknown *, DXGI_SWAP_CHAIN_DESC1const *, DXGI_SWAP_CHAIN_FULLSCREEN_DESC const *, IDXGISwapChainDWM * *, long);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?LogCreateSwapChainDWMForwardEvent@CDXGITelemetryHelper@@QEAAXPEAVCDXGIAdapter@@PEAUIUnknown@@PEBUDXGI_SWAP_CHAIN_DESC@@PEAPEAUIDXGISwapChainDWM@@J@Z
-    void LogCreateSwapChainDWMForwardEvent(CDXGIAdapter *, IUnknown *, DXGI_SWAP_CHAIN_DESC const *, IDXGISwapChainDWM * *, long);
     // Category: Method | Source: PDB Internal
     // Symbol: ?LogCreateSwapChainEvent@CDXGITelemetryHelper@@QEAAXPEAVCDXGIAdapter@@PEAUIUnknown@@PEBUDXGI_SWAP_CHAIN_DESC@@PEAPEAUIDXGISwapChain@@J@Z
     void LogCreateSwapChainEvent(CDXGIAdapter *, IUnknown *, DXGI_SWAP_CHAIN_DESC const *, IDXGISwapChain * *, long);
@@ -32,6 +26,12 @@ public:
     // Symbol: ?LogCreateSwapChainForHwndEvent@CDXGITelemetryHelper@@QEAAXPEAVCDXGIAdapter@@PEAUIUnknown@@PEBUDXGI_SWAP_CHAIN_DESC1@@PEBUDXGI_SWAP_CHAIN_FULLSCREEN_DESC@@PEAPEAUIDXGISwapChain1@@J@Z
     void LogCreateSwapChainForHwndEvent(CDXGIAdapter *, IUnknown *, DXGI_SWAP_CHAIN_DESC1const *, DXGI_SWAP_CHAIN_FULLSCREEN_DESC const *, IDXGISwapChain1* *, long);
     // Category: Method | Source: PDB Internal
+    // Symbol: ?LogDXGI2FactoryCreateAttempt@CDXGITelemetryHelper@@QEAAXI@Z
+    void LogDXGI2FactoryCreateAttempt(unsigned int);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?LogFullscreenPresentInfo@CDXGITelemetryHelper@@QEAAXU_LUID@@AEBUFullscreenPresentInfo@@@Z
+    void LogFullscreenPresentInfo(_LUID, FullscreenPresentInfo const &);
+    // Category: Method | Source: PDB Internal
     // Symbol: ?LogMultiSwapChainPresentEvent@CDXGITelemetryHelper@@QEAAXXZ
     void LogMultiSwapChainPresentEvent();
     // Category: Method | Source: PDB Internal
@@ -41,12 +41,21 @@ public:
     // Symbol: ?LogSetColorSpace1ChangeEvent@CDXGITelemetryHelper@@QEAAXW4DXGI_COLOR_SPACE_TYPE@@_N@Z
     void LogSetColorSpace1ChangeEvent(int, bool);
     // Category: Method | Source: PDB Internal
+    // Symbol: ?LogSetMaximumFrameLatency@CDXGITelemetryHelper@@QEAAXU_LUID@@II@Z
+    void LogSetMaximumFrameLatency(_LUID, unsigned int, unsigned int);
+    // Category: Method | Source: PDB Internal
     // Symbol: ?LogSwapChainStatus@CDXGITelemetryHelper@@QEAAXAEBUSwapChainStatus@1@@Z
     void LogSwapChainStatus(WindissectOpaque const &);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?Register@CDXGITelemetryHelper@@UEAAJXZ
+    virtual long Register();
+    // Category: Dtor | Source: PDB Internal
+    // Symbol: ??1CDXGITelemetryHelper@@QEAA@XZ
+    ~CDXGITelemetryHelper();
 private:
     // Category: Method | Source: PDB Internal
-    // Symbol: ?LogCreateSwapChainEvent_Worker@CDXGITelemetryHelper@@AEAAXPEAVCDXGIAdapter@@PEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC_INTERNAL@@1JW4DXGI_TLM_CREATE_SWAP_CHAIN_API@@@Z
-    void LogCreateSwapChainEvent_Worker(CDXGIAdapter *, IUnknown *, DXGI_SWAP_CHAIN_DESC_INTERNAL *, IUnknown *, long, int);
+    // Symbol: ?LogCreateSwapChainEvent_Worker@CDXGITelemetryHelper@@AEAAXPEAVCDXGIAdapter@@PEAUIUnknown@@PEBUDXGI_SWAP_CHAIN_DESC_INTERNAL@@1JW4DXGI_TLM_CREATE_SWAP_CHAIN_API@@@Z
+    void LogCreateSwapChainEvent_Worker(CDXGIAdapter *, IUnknown *, DXGI_SWAP_CHAIN_DESC_INTERNAL const *, IUnknown *, long, int);
     // Category: Method | Source: PDB Internal
     // Symbol: ?LogHighDpiCompatShimEvent_Worker@CDXGITelemetryHelper@@AEAAXW4DXGI_TLM_HIGH_DPI_SHIM_API@@@Z
     void LogHighDpiCompatShimEvent_Worker(int);

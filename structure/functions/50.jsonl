@@ -1,8 +1,6 @@
 {"@id":"??1?$CComPtr@UIDXGISwapChain@@@ATL@@QEAA@XZ","symbol_ids":["??1?$CComPtr@UIDXGISwapChain@@@ATL@@QEAA@XZ"]}
+{"@id":"?GetCachedFeatureEnabledState@?$Feature@U__WilFeatureTraits_Feature_DXGI_GameConfigStore_Override@@@wil@@CA?AW4wil_details_CachedFeatureEnabledState@@_N@Z","symbol_ids":["?GetCachedFeatureEnabledState@?$Feature@U__WilFeatureTraits_Feature_DXGI_GameConfigStore_Override@@@wil@@CA?AW4wil_details_CachedFeatureEnabledState@@_N@Z"]}
 {"@id":"?GetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput6@@@@UEAAJAEBU_GUID@@PEAIPEAX@Z","symbol_ids":["?GetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput6@@@@UEAAJAEBU_GUID@@PEAIPEAX@Z"]}
 {"@id":"?SetPrivateDataInterface@CDXGIFactory@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z","symbol_ids":["?SetPrivateDataInterface@CDXGIFactory@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"]}
 {"@id":"?UCAddUse@?$CUseCountedObject@V?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@UEAAKXZ","symbol_ids":["?UCAddUse@?$CUseCountedObject@V?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@UEAAKXZ"]}
 {"@id":"DXGIGetDebugInterface1","symbol_ids":["DXGIGetDebugInterface1"]}
-{"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$5","symbol_ids":["`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$5"]}
-{"@id":"`CLazyModule::InsertSwapChain'::`1'::catch$0","symbol_ids":["`CLazyModule::InsertSwapChain'::`1'::catch$0"]}
-{"@id":"`dynamic atexit destructor for 'g_Module''","symbol_ids":["`dynamic atexit destructor for 'g_Module''"]}

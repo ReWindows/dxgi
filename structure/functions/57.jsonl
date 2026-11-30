@@ -1,14 +1,10 @@
 {"@id":"??0InterfaceAndModuleRef@@QEAA@PEAUIUnknown@@PEAUHINSTANCE__@@@Z","symbol_ids":["??0InterfaceAndModuleRef@@QEAA@PEAUIUnknown@@PEAUHINSTANCE__@@@Z"]}
 {"@id":"??1CDriverBlockList@@QEAA@XZ","symbol_ids":["??1CDriverBlockList@@QEAA@XZ"]}
 {"@id":"?DXGIDumpJournal@@YAXP6AXPEBD@Z@Z","symbol_ids":["?DXGIDumpJournal@@YAXP6AXPEBD@Z@Z","DXGIDumpJournal"]}
-{"@id":"?FinalConstruct@CDXGIFactory@@QEAAJXZ","symbol_ids":["?FinalConstruct@CDXGIFactory@@QEAAJXZ","CDXGIFactory::FinalConstruct"]}
+{"@id":"?FinalConstruct@CDXGIFactory@@QEAAJXZ","symbol_ids":["?FinalConstruct@CDXGIFactory@@QEAAJXZ"]}
 {"@id":"?InlineIsEqualGUID@@YAHAEBU_GUID@@0@Z","symbol_ids":["?InlineIsEqualGUID@@YAHAEBU_GUID@@0@Z"]}
 {"@id":"?OpenIndirectSwapChainFromHandle@CDXGIFactory@@UEAAJPEAUIDXGIDevice@@PEAX1W4DXGI_INTERNAL_INDIRECT_SWAP_CHAIN_FLAG@@KPEAPEAUIDXGIIndirectSwapChain@@@Z","symbol_ids":["?OpenIndirectSwapChainFromHandle@CDXGIFactory@@UEAAJPEAUIDXGIDevice@@PEAX1W4DXGI_INTERNAL_INDIRECT_SWAP_CHAIN_FLAG@@KPEAPEAUIDXGIIndirectSwapChain@@@Z"]}
-{"@id":"?ResizeWindow@CDXGISwapChain@@IEAAXPEAVCDXGIOutput@@J@Z","symbol_ids":["?ResizeWindow@CDXGISwapChain@@IEAAXPEAVCDXGIOutput@@J@Z","CDXGISwapChain::ResizeWindow"]}
+{"@id":"?ResizeWindow@CDXGISwapChain@@IEAAXPEAVCDXGIOutput@@J@Z","symbol_ids":["?ResizeWindow@CDXGISwapChain@@IEAAXPEAVCDXGIOutput@@J@Z"]}
 {"@id":"?SwapBuffers@CDXGISwapChain@@UEAAJII@Z","symbol_ids":["?SwapBuffers@CDXGISwapChain@@UEAAJII@Z"]}
 {"@id":"?UCAddUse@?$CDelegatingUseCountedObject@V?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@UEAAKXZ","symbol_ids":["?UCAddUse@?$CDelegatingUseCountedObject@V?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@UEAAKXZ"]}
 {"@id":"?UCQueryInterface@CDXGISwapChain@@UEAAJKAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?UCQueryInterface@CDXGISwapChain@@UEAAJKAEBU_GUID@@PEAPEAX@Z"]}
-{"@id":"`ATL::CComObject<CDXGILightweightDevice>::CreateInstance'::`1'::dtor$0","symbol_ids":["`ATL::CComObject<CDXGILightweightDevice>::CreateInstance'::`1'::dtor$0"]}
-{"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$0","symbol_ids":["`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$0"]}
-{"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$8","symbol_ids":["`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$8"]}
-{"@id":"`CDXGISwapChain::ScenarioResizeTarget'::`1'::dtor$1","symbol_ids":["`CDXGISwapChain::ScenarioResizeTarget'::`1'::dtor$1"]}

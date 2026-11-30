@@ -1,6 +1,1 @@
 {"@id":"?CheckOverlaySupport@CDXGIOutput@@UEAAJW4DXGI_FORMAT@@PEAUIUnknown@@PEAI@Z","symbol_ids":["?CheckOverlaySupport@CDXGIOutput@@UEAAJW4DXGI_FORMAT@@PEAUIUnknown@@PEAI@Z"]}
-{"@id":"__guard_ss_verify_sp_default","symbol_ids":["__guard_ss_verify_sp_default"]}
-{"@id":"`CDXGIFactory::CreateIndirectSwapChainImpl'::`1'::catch$4","symbol_ids":["`CDXGIFactory::CreateIndirectSwapChainImpl'::`1'::catch$4"]}
-{"@id":"`CDXGIFactory::EnumOutputByLuid'::`1'::catch$2","symbol_ids":["`CDXGIFactory::EnumOutputByLuid'::`1'::catch$2"]}
-{"@id":"`CDXGISwapChain::InitCrossAdapterFence'::`1'::dtor$0","symbol_ids":["`CDXGISwapChain::InitCrossAdapterFence'::`1'::dtor$0"]}
-{"@id":"`std::_Insertion_sort1<SAdapterDesc * __ptr64,SAdapterDesc>'::`1'::dtor$0","symbol_ids":["`std::_Insertion_sort1<SAdapterDesc * __ptr64,SAdapterDesc>'::`1'::dtor$0"]}

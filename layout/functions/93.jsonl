@@ -1,8 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":100500,"/size":53,"@id":"?Cleanup@CRegistryWatcher@@AEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":378560,"/size":160,"@id":"?GetDeviceRemovedReason@CDXGILightweightDevice@@UEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":16192,"/size":96,"@id":"?GetLogicalSurfaceHandle@CDXGISwapChain@@UEAAJPEA_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":298088,"/size":216,"@id":"?find@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEBA_KPEBD_K1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":104528,"/size":3,"@id":"_TlgDefineProvider_annotation__Tlgg_hDXGITraceLoggingProviderProv"}
-{"/cfg_edges":[],"/instructions":[],"/rva":309176,"/size":54,"@id":"`CDXGIFactory::ApplicationPresentationModeImpl'::`1'::catch$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":260569,"/size":34,"@id":"`CDXGIOutput::CheckOverlaySupport'::`1'::catch$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":222103,"/size":19,"@id":"`CDXGIOutputDuplication::CDXGIOutputDuplication'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":111700,"/size":56,"@id":"?Cleanup@CRegistryWatcher@@AEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":413856,"/size":160,"@id":"?GetDeviceRemovedReason@CDXGILightweightDevice@@UEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":405488,"/size":96,"@id":"?GetLogicalSurfaceHandle@CDXGISwapChain@@UEAAJPEA_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":326068,"/size":216,"@id":"?find@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEBA_KPEBD_K1@Z"}

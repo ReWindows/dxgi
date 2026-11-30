@@ -1,8 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":232772,"/size":59,"@id":"??$_Uninit_move@PEAUCallbackRecord@CDestructionNotifier@@PEAU12@V?$allocator@UCallbackRecord@CDestructionNotifier@@@std@@U12@@std@@YAPEAUCallbackRecord@CDestructionNotifier@@PEAU12@00AEAU?$_Wrap_alloc@V?$allocator@UCallbackRecord@CDestructionNotifier@@@std@@@0@0U_Nonscalar_ptr_iterator_tag@0@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47104,"/size":182,"@id":"?FinalRelease@CDXGIBaseAdapter@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":336848,"/size":48,"@id":"?SetDisplayMode@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAJPEAUIDXGIResource@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":117232,"/size":48,"@id":"?_Winerror_map@std@@YAPEBDH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":124714,"/size":133,"@id":"__imp_load_XboxGetMultiplaneOverlayPriority"}
-{"/cfg_edges":[],"/instructions":[],"/rva":130652,"/size":12,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIAdapter4>::SetPrivateDataHelper'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":258269,"/size":16,"@id":"`CDXGIOutputDuplication::~CDXGIOutputDuplication'::`1'::dtor$8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":133951,"/size":47,"@id":"`CDXGISwapChain::PresentImplCore'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":261560,"/size":84,"@id":"??$_Uninit_move@PEAUCallbackRecord@CDestructionNotifier@@PEAU12@V?$allocator@UCallbackRecord@CDestructionNotifier@@@std@@U12@@std@@YAPEAUCallbackRecord@CDestructionNotifier@@PEAU12@00AEAU?$_Wrap_alloc@V?$allocator@UCallbackRecord@CDestructionNotifier@@@std@@@0@0U_Nonscalar_ptr_iterator_tag@0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":111536,"/size":72,"@id":"??1?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":242416,"/size":48,"@id":"??_EResultException@wil@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":89208,"/size":152,"@id":"?FinalRelease@CDXGIBaseAdapter@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":364912,"/size":48,"@id":"?SetDisplayMode@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAJPEAUIDXGIResource@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129920,"/size":100,"@id":"?_Winerror_map@std@@YAPEBDH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":137610,"/size":133,"@id":"__imp_load_XboxGetMultiplaneOverlayPriority"}

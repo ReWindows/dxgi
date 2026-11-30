@@ -2,7 +2,5 @@
 {"@id":"??1CETWEvent_IDXGIOutput_GetGammaControlCapabilities@@QEAA@XZ","symbol_ids":["??1CETWEvent_IDXGIOutput_GetGammaControlCapabilities@@QEAA@XZ"]}
 {"@id":"?DoesProcessHaveAnyAdapterBlockList@@YAHXZ","symbol_ids":["?DoesProcessHaveAnyAdapterBlockList@@YAHXZ"]}
 {"@id":"?InitMutex@CDXGIMutexInSeparateThread@@QEAAJPEBG@Z","symbol_ids":["?InitMutex@CDXGIMutexInSeparateThread@@QEAAJPEBG@Z"]}
-{"@id":"?UpdateModeAndSource@CDXGI2Display@@QEAAXXZ","symbol_ids":["?UpdateModeAndSource@CDXGI2Display@@QEAAXXZ"]}
 {"@id":"?name@_System_error_category@std@@UEBAPEBDXZ","symbol_ids":["?name@_System_error_category@std@@UEBAPEBDXZ"]}
 {"@id":"__imp_load_CreateCompatibleDC","symbol_ids":["__imp_load_CreateCompatibleDC"]}
-{"@id":"`CDXGIOutputDuplication::Initialize'::`1'::dtor$1","symbol_ids":["`CDXGIOutputDuplication::Initialize'::`1'::dtor$1"]}

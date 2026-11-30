@@ -1,11 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":74852,"/size":1573,"@id":"??0CDXGISwapChain@@QEAA@AEBUTConstructorArgs@0@PEAUILockOwner@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":104128,"/size":16,"@id":"?AddRef@?$CComObject@VCDXGI2Display@@@ATL@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":125904,"/size":16,"@id":"?AddRef@?$CComObject@VCDXGIAdapter@@@ATL@@WEJA@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":353264,"/size":28,"@id":"?GetCompositionSurface@CDXGISwapChain@@UEAAJPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":103800,"/size":21,"@id":"?HResultFromNT@CDXGIIndirectSwapChain@@CAJJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":128032,"/size":16,"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@WKA@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":17552,"/size":144,"@id":"?SupportsOverlays@CDXGIOutput@@UEAAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":315522,"/size":49,"@id":"`CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList>::CreateSurfaceInternalExtended'::`1'::catch$3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":385539,"/size":12,"@id":"`CDXGI2Factory::CreateDisplaySwapChain'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":135387,"/size":46,"@id":"`CDXGISwapChain::HybridInfo::HybridInfo'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":292188,"/size":12,"@id":"`CLazyModule::ETWRundown'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48356,"/size":1664,"@id":"??0CDXGISwapChain@@QEAA@AEBUTConstructorArgs@0@PEAUILockOwner@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":140816,"/size":16,"@id":"?AddRef@?$CComObject@VCDXGIAdapter@@@ATL@@WEJA@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":405456,"/size":32,"@id":"?GetCompositionSurface@CDXGISwapChain@@UEAAJPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":414292,"/size":96,"@id":"?HResultFromNT@CDXGIIndirectSwapChain@@CAJJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":142944,"/size":16,"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@WKA@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5136,"/size":164,"@id":"?SupportsOverlays@CDXGIOutput@@UEAAHXZ"}

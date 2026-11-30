@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 72 member(s).
+// Reconstructed from dxgi.dll by Windissect. 77 member(s).
 class CDXGIOutput {
 public:
     // Category: Ctor | Source: PDB Internal
@@ -74,8 +74,8 @@ public:
     // Symbol: ?ForgetThisPrimary@CDXGIOutput@@SAXPEAV1@PEAX@Z
     static void ForgetThisPrimary(CDXGIOutput *, void *);
     // Category: Accessor | Source: PDB Internal
-    // Symbol: ?GetAdapterLuid@CDXGIOutput@@QEAA?AU_LUID@@XZ
-    _LUID GetAdapterLuid();
+    // Symbol: ?GetAdapterLuid@CDXGIOutput@@QEBA?AU_LUID@@XZ
+    _LUID GetAdapterLuid() const;
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetDesc@CDXGIOutput@@UEAAJPEAUDXGI_OUTPUT_DWM_DESC@@@Z
     virtual long GetDesc(DXGI_OUTPUT_DWM_DESC *);
@@ -140,17 +140,29 @@ public:
     // Symbol: ?HasDDAClient@CDXGIOutput@@UEAAHXZ
     virtual int HasDDAClient();
     // Category: Accessor | Source: PDB Internal
+    // Symbol: ?IsGetDescCacheDirty@CDXGIOutput@@SA_NKKAEAUDXGI_OUTPUT_DESC1@@@Z
+    static bool IsGetDescCacheDirty(unsigned long, unsigned long, DXGI_OUTPUT_DESC1&);
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?IsHybridReparented@CDXGIOutput@@QEAA_NXZ
+    bool IsHybridReparented();
+    // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsIndependentFlipSupported@CDXGIOutput@@UEAAHXZ
     virtual int IsIndependentFlipSupported();
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsMPOAllowed@CDXGIOutput@@QEAA_NXZ
     bool IsMPOAllowed();
     // Category: Accessor | Source: PDB Internal
+    // Symbol: ?IsOutputReparented@CDXGIOutput@@QEBA_NXZ
+    bool IsOutputReparented() const;
+    // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsRemoteOutput@CDXGIOutput@@QEAA_NXZ
     bool IsRemoteOutput();
     // Category: Method | Source: PDB Internal
     // Symbol: ?ModifyGammaControl@CDXGIOutput@@UEAAJPEBUDXGI_RGB@@0@Z
     virtual long ModifyGammaControl(DXGI_RGB const *, DXGI_RGB const *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?OverwriteRef@CDXGIOutput@@QEAAXPEAVCDXGIAdapter@@@Z
+    void OverwriteRef(CDXGIAdapter *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?ReleaseOwnership@CDXGIOutput@@UEAAXXZ
     virtual void ReleaseOwnership();
@@ -207,6 +219,9 @@ private:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetDescImpl@CDXGIOutput@@AEAAJAEAY0CA@$$CBGPEAUDXGI_OUTPUT_DESC1@@@Z
     long GetDescImpl(unsigned short const (&)[32], DXGI_OUTPUT_DESC1*);
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?GetDescImplFromGDI@CDXGIOutput@@AEAAXAEAY0CA@$$CBGPEAUDXGI_OUTPUT_DESC1@@@Z
+    void GetDescImplFromGDI(unsigned short const (&)[32], DXGI_OUTPUT_DESC1*);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetDisplaySurfaceDataCore@CDXGIOutput@@AEAAJW4DXGI_GETDISPLAYSURFACEDATA_VERSION@@IPEAUIDXGIResource@@@Z
     long GetDisplaySurfaceDataCore(int, unsigned int, IDXGIResource *);
