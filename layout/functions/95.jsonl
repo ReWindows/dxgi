@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":430260,"/size":200,"@id":"??$_Rotate@PEAW4DXGI_INTERNAL_ADAPTER_ROLES@@_JW41@@std@@YAXPEAW4DXGI_INTERNAL_ADAPTER_ROLES@@00PEA_J0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":433976,"/size":12,"@id":"??1CDXGISwapChainApplicationClass@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":507536,"/size":272,"@id":"?SetStereoEnabled@CDXGIFactory@@UEAAXH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":429652,"/size":200,"@id":"??$_Rotate@PEAW4DXGI_INTERNAL_ADAPTER_ROLES@@_JW41@@std@@YAXPEAW4DXGI_INTERNAL_ADAPTER_ROLES@@00PEA_J0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":433368,"/size":12,"@id":"??1CDXGISwapChainApplicationClass@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":506896,"/size":272,"@id":"?SetStereoEnabled@CDXGIFactory@@UEAAXH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":157280,"/size":32,"@id":"?_GetEntries@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGIFactory7@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":634500,"/size":58,"@id":"AslpFilePartialViewFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":633860,"/size":58,"@id":"AslpFilePartialViewFree"}
 {"/cfg_edges":[],"/instructions":[],"/rva":182135,"/size":139,"@id":"__imp_load_SetRect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":189929,"/size":18,"@id":"__imp_load_SetWindowLongPtrA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":338796,"/size":19,"@id":"`CDXGIOutputDuplication::CDXGIOutputDuplication'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":467232,"/size":46,"@id":"`CDXGISwapChain::CreateWindowedIntermediateProxy'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":209272,"/size":12,"@id":"`CDXGISwapChain::SetFullscreenState'::`1'::dtor$3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":405284,"/size":32,"@id":"`std::_List_buy<std::pair<HWND__ * const,CLazyModule::DCompositionInfo>,std::allocator<std::pair<HWND__ * const,CLazyModule::DCompositionInfo> > >::_Buynode<HWND__ * &,CLazyModule::DCompositionInfo>'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":338188,"/size":19,"@id":"`CDXGIOutputDuplication::CDXGIOutputDuplication'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":466624,"/size":46,"@id":"`CDXGISwapChain::CreateWindowedIntermediateProxy'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208664,"/size":12,"@id":"`CDXGISwapChain::SetFullscreenState'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":404676,"/size":32,"@id":"`std::_List_buy<std::pair<HWND__ * const,CLazyModule::DCompositionInfo>,std::allocator<std::pair<HWND__ * const,CLazyModule::DCompositionInfo> > >::_Buynode<HWND__ * &,CLazyModule::DCompositionInfo>'::`1'::catch$0"}

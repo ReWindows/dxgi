@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":177732,"/size":28,"@id":"??1bad_function_call@std@@UEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":154704,"/size":170,"@id":"?EnumOutputs2@CDXGIAdapter@@UEAAJIIPEAPEAUIDXGIOutput@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":497656,"/size":316,"@id":"?UpdateEmulatedFrameStatistics@CDXGISwapChain@@QEAAJPEAUDXGI_FRAME_STATISTICS@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":519860,"/size":68,"@id":"?_Buynode0@?$_Tree_buy@U?$pair@$$CBU?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@@std@@V?$allocator@U?$pair@$$CBU?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@@std@@@2@@std@@QEAAPEAU?$_Tree_node@U?$pair@$$CBU?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@@std@@PEAX@2@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":497016,"/size":316,"@id":"?UpdateEmulatedFrameStatistics@CDXGISwapChain@@QEAAJPEAUDXGI_FRAME_STATISTICS@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":519220,"/size":68,"@id":"?_Buynode0@?$_Tree_buy@U?$pair@$$CBU?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@@std@@V?$allocator@U?$pair@$$CBU?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@@std@@@2@@std@@QEAAPEAU?$_Tree_node@U?$pair@$$CBU?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@@std@@PEAX@2@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":72560,"/size":545,"@id":"?_Insert_n@?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@IEAA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@USOutputDesc@@@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@USOutputDesc@@@std@@@std@@@2@_KAEBUSOutputDesc@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":112108,"/size":200,"@id":"?_Reallocate@?$vector@UDISPLAYCONFIG_PATH_INFO@@V?$allocator@UDISPLAYCONFIG_PATH_INFO@@@std@@@std@@IEAAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":611976,"/size":124,"@id":"AslRegWildcardFindNext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":626015,"/size":40,"@id":"AslpFileGetNtHeaderAttributes$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":418819,"/size":12,"@id":"`CLazyModule::DCompositionInfo::SetSwapChain'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":455479,"/size":12,"@id":"`std::vector<SAdapterDesc,std::allocator<SAdapterDesc> >::_Insert_n'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":611336,"/size":124,"@id":"AslRegWildcardFindNext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":625375,"/size":40,"@id":"AslpFileGetNtHeaderAttributes$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":418211,"/size":12,"@id":"`CLazyModule::DCompositionInfo::SetSwapChain'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":454871,"/size":12,"@id":"`std::vector<SAdapterDesc,std::allocator<SAdapterDesc> >::_Insert_n'::`1'::dtor$0"}

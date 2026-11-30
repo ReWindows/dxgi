@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":356336,"/size":20,"@id":"??$EqualDMF@$0A@@@YA_NAEBUCDXGIEnumeratedMode@@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":355728,"/size":20,"@id":"??$EqualDMF@$0A@@@YA_NAEBUCDXGIEnumeratedMode@@0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":173124,"/size":34,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0MAAAAAAN@@@V?$Valid@$0MAAAACLG@@@V?$Valid@$0MAAAAACC@@@V?$Valid@$0MABOADAE@@@V?$Valid@$0MABOADEC@@@V?$Valid@$0MABOADDJ@@@VNoOp@@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@@@@@YAII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":195056,"/size":32,"@id":"?AddRef@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@W7EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":198720,"/size":32,"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@WLA@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":453744,"/size":48,"@id":"?SetPrivateDataInterface@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter4@@@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":532626,"/size":12,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$12"}
-{"/cfg_edges":[],"/instructions":[],"/rva":438089,"/size":49,"@id":"`CDXGIFactory::CreateIndirectSwapChainImpl'::`1'::catch$10"}
-{"/cfg_edges":[],"/instructions":[],"/rva":356971,"/size":43,"@id":"`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC1>'::`1'::catch$7"}
-{"/cfg_edges":[],"/instructions":[],"/rva":453665,"/size":30,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGIIndirectSwapChain>::SetPrivateDataHelper'::`1'::catch$17"}
-{"/cfg_edges":[],"/instructions":[],"/rva":207794,"/size":12,"@id":"`CPaperWhiteBrightnessListener::CPaperWhiteBrightnessListener'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":211792,"/size":12,"@id":"`dynamic atexit destructor for 'CPaperWhiteBrightnessListener::s_Singleton''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":194448,"/size":32,"@id":"?AddRef@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@W7EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198112,"/size":32,"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@WLA@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":453136,"/size":48,"@id":"?SetPrivateDataInterface@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter4@@@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":531986,"/size":12,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$12"}
+{"/cfg_edges":[],"/instructions":[],"/rva":437481,"/size":49,"@id":"`CDXGIFactory::CreateIndirectSwapChainImpl'::`1'::catch$10"}
+{"/cfg_edges":[],"/instructions":[],"/rva":356363,"/size":43,"@id":"`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC1>'::`1'::catch$7"}
+{"/cfg_edges":[],"/instructions":[],"/rva":453057,"/size":30,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGIIndirectSwapChain>::SetPrivateDataHelper'::`1'::catch$17"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207186,"/size":12,"@id":"`CPaperWhiteBrightnessListener::CPaperWhiteBrightnessListener'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211184,"/size":12,"@id":"`dynamic atexit destructor for 'CPaperWhiteBrightnessListener::s_Singleton''"}

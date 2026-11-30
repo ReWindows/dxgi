@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":356080,"/size":16,"@id":"??$CopyDMF@$01@@YAXAEAVCDXGIModeDesc@@AEBV0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":355472,"/size":16,"@id":"??$CopyDMF@$01@@YAXAEAVCDXGIModeDesc@@AEBV0@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":101120,"/size":1507,"@id":"?BindToDwm@CDXGISwapChain@@IEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":144480,"/size":392,"@id":"?LoadUMD@CDXGIBaseAdapter@@UEAAJW4_KMTUMDVERSION@@PEAPEAUHINSTANCE__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5696,"/size":329,"@id":"?Present1@?QIDXGISwapChain4@@CDXGISwapChain@@UEAAJIIPEBUDXGI_PRESENT_PARAMETERS@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":346816,"/size":160,"@id":"?UnMapDesktopSurface@CDXGIOutputDuplication@@UEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":346208,"/size":160,"@id":"?UnMapDesktopSurface@CDXGIOutputDuplication@@UEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":175168,"/size":79,"@id":"?wil_details_FeatureReporting_ReportUsageToService@@YAXPEAUwil_details_FeatureReportingCache@@IHHPEBUFEATURE_LOGGED_TRAITS@@HW4wil_ReportingKind@@_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":21472,"/size":120,"@id":"AslFileMappingDelete"}
 {"/cfg_edges":[],"/instructions":[],"/rva":20208,"/size":140,"@id":"AslFileMappingEnsureMappedAs"}
-{"/cfg_edges":[],"/instructions":[],"/rva":211264,"/size":32,"@id":"_IsNonwritableInCurrentImage$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":431837,"/size":12,"@id":"`std::_Unguarded_partition<SAdapterDesc *>'::`1'::dtor$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210656,"/size":32,"@id":"_IsNonwritableInCurrentImage$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":431229,"/size":12,"@id":"`std::_Unguarded_partition<SAdapterDesc *>'::`1'::dtor$4"}

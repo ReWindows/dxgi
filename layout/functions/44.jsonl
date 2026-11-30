@@ -1,14 +1,14 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":375664,"/size":108,"@id":"??1CETWEvent_IDXGIOutput_GetGammaControl@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":535976,"/size":144,"@id":"?CommandListSubmitted@SPerQueueTypeData@CD3D12Device@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":375056,"/size":108,"@id":"??1CETWEvent_IDXGIOutput_GetGammaControl@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":535336,"/size":144,"@id":"?CommandListSubmitted@SPerQueueTypeData@CD3D12Device@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":154928,"/size":132,"@id":"?EnumOutputs@CDXGIAdapter@@UEAAJIPEAPEAUIDXGIOutput@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":135104,"/size":3930,"@id":"?FillOutThunks@CDXGIBaseAdapter@@QEBA?AUDXGI_THUNKS_WIN9@@W4DXGI_THUNKS_VERSION@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":505948,"/size":156,"@id":"?Init@VideoMemoryBudgetModuleData@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":415564,"/size":52,"@id":"?IsWinComp@CLazyModule@@QEAA_NPEAUIUnknown@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":507428,"/size":78,"@id":"?RegisterWindowMessageA@NotificationRegistry@@QEAAJPEAUHWND__@@IPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":505308,"/size":156,"@id":"?Init@VideoMemoryBudgetModuleData@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":414956,"/size":52,"@id":"?IsWinComp@CLazyModule@@QEAA_NPEAUIUnknown@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":506788,"/size":78,"@id":"?RegisterWindowMessageA@NotificationRegistry@@QEAAJPEAUHWND__@@IPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":106528,"/size":92,"@id":"?ResetBlitParameters@CDXGISwapChain@@IEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":33256,"/size":184,"@id":"?isfinitematrix@@YA_NAEBUDXGI_MATRIX_3X2_F@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":187621,"/size":139,"@id":"__imp_load_IsOneCoreTransformMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":353089,"/size":12,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIOutput6>::SetPrivateDataHelper'::`1'::dtor$7"}
-{"/cfg_edges":[],"/instructions":[],"/rva":209968,"/size":12,"@id":"`CDXGISwapChain::GetFrameStatisticsCore'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":491198,"/size":12,"@id":"`CDXGISwapChain::ScenarioResizeTarget'::`1'::dtor$4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":431813,"/size":12,"@id":"`std::_Unguarded_partition<SAdapterDesc *>'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":352481,"/size":12,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIOutput6>::SetPrivateDataHelper'::`1'::dtor$7"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209360,"/size":12,"@id":"`CDXGISwapChain::GetFrameStatisticsCore'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":490558,"/size":12,"@id":"`CDXGISwapChain::ScenarioResizeTarget'::`1'::dtor$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":431205,"/size":12,"@id":"`std::_Unguarded_partition<SAdapterDesc *>'::`1'::dtor$0"}

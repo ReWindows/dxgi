@@ -1,15 +1,15 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":325172,"/size":124,"@id":"??$WriteResultString@PEBD@details@wil@@YAPEAEPEAE0PEBDPEAPEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":338896,"/size":12,"@id":"??1?$CComPtr@UID3D11Device@@@ATL@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":196896,"/size":32,"@id":"?GetLogicalSurfaceHandle@CDXGISwapChain@@WBA@EAAJPEA_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":324564,"/size":124,"@id":"??$WriteResultString@PEBD@details@wil@@YAPEAEPEAE0PEBDPEAPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":338288,"/size":12,"@id":"??1?$CComPtr@UID3D11Device@@@ATL@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196288,"/size":32,"@id":"?GetLogicalSurfaceHandle@CDXGISwapChain@@WBA@EAAJPEA_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":114372,"/size":92,"@id":"?MaximizedWindowedModeFullscreenEnabled@@YA_NAEBUSAdapterDesc@@PEAVCDXGIFactory@@PEBU_LUID@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":198272,"/size":32,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WIA@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":417136,"/size":144,"@id":"?ReportJournal@CModule@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":508128,"/size":128,"@id":"?UnregisterAdaptersChangedEvent@CDXGIFactory@@UEAAJK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197664,"/size":32,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WIA@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":416528,"/size":144,"@id":"?ReportJournal@CModule@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":507488,"/size":128,"@id":"?UnregisterAdaptersChangedEvent@CDXGIFactory@@UEAAJK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":180672,"/size":12,"@id":"?what@exception@@UEBAPEBDXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":21032,"/size":356,"@id":"SdbReleaseDatabase"}
-{"/cfg_edges":[],"/instructions":[],"/rva":566472,"/size":988,"@id":"SdbResolveDatabaseEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":565832,"/size":988,"@id":"SdbResolveDatabaseEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":185846,"/size":18,"@id":"__imp_load_CloseClipboard"}
-{"/cfg_edges":[],"/instructions":[],"/rva":540406,"/size":65,"@id":"`CD3D12Device::Flush'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":475505,"/size":12,"@id":"`CDXGISwapChain::GetContainingOutputImpl'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":413157,"/size":12,"@id":"`CLazyModule::DCompositionInfo::EnsureSprite'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":599962,"/size":32,"@id":"`std::_Tree<std::_Tmap_traits<unsigned long,std::function<void __cdecl(void)>,std::less<unsigned long>,std::allocator<std::pair<unsigned long const ,std::function<void __cdecl(void)> > >,0> >::_Insert_nohint<std::pair<unsigned long const ,std::function<void __cdecl(void)> > &,std::_Tree_node<std::pair<unsigned long const ,std::function<void __cdecl(void)> >,void *> *>'::`1'::catch$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":539766,"/size":65,"@id":"`CD3D12Device::Flush'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":474897,"/size":12,"@id":"`CDXGISwapChain::GetContainingOutputImpl'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":412549,"/size":12,"@id":"`CLazyModule::DCompositionInfo::EnsureSprite'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":599322,"/size":32,"@id":"`std::_Tree<std::_Tmap_traits<unsigned long,std::function<void __cdecl(void)>,std::less<unsigned long>,std::allocator<std::pair<unsigned long const ,std::function<void __cdecl(void)> > >,0> >::_Insert_nohint<std::pair<unsigned long const ,std::function<void __cdecl(void)> > &,std::_Tree_node<std::pair<unsigned long const ,std::function<void __cdecl(void)> >,void *> *>'::`1'::catch$2"}

@@ -1,4 +1,4 @@
-{"/rva":433892,"/size":84,"/vaddr":6442884836,"@id":"??1CDXGISurfaceDIBSection@@QEAA@XZ"}
+{"/rva":433284,"/size":84,"/vaddr":6442884228,"@id":"??1CDXGISurfaceDIBSection@@QEAA@XZ"}
 {"/rva":659528,"/size":0,"/vaddr":6443110472,"@id":"??_7?$CUseCountedObject@VCD3D12Resource@@@@6BIDXGIResourceInternal2@@@"}
 {"/rva":707600,"/size":0,"/vaddr":6443158544,"@id":"??_C@_04HCDDPBNL@TRUE@"}
 {"/rva":685224,"/size":0,"/vaddr":6443136168,"@id":"??_C@_0CB@DNCHCCOL@Occluder?5wnd?5?$CI?8Code?8?5is?5HWND?$CJ?3?$CF@"}
@@ -6,19 +6,19 @@
 {"/rva":723880,"/size":0,"/vaddr":6443174824,"@id":"??_C@_0CN@BKAMMBMC@SDB?5Handle?5count?5was?5decremente@"}
 {"/rva":159280,"/size":0,"/vaddr":6442610224,"@id":"??_E?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@UEAAPEAXI@Z"}
 {"/rva":123796,"/size":0,"/vaddr":6442574740,"@id":"?InsertNotificationRecord@NotificationRegistry@@AEAAJPEAUNotificationRecord@1@_NAEAK@Z"}
-{"/rva":484848,"/size":40,"/vaddr":6442935792,"@id":"?QueryInterface@CPublicUseCountWatcher@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":626064,"/size":292,"/vaddr":6443077008,"@id":"AslpFileGetPeExportNameExeWrapper"}
+{"/rva":484208,"/size":40,"/vaddr":6442935152,"@id":"?QueryInterface@CPublicUseCountWatcher@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":625424,"/size":292,"/vaddr":6443076368,"@id":"AslpFileGetPeExportNameExeWrapper"}
 {"/procedure_size":3930,"/rva":135104,"/size":3930,"/vaddr":6442586048,"@id":"CDXGIBaseAdapter::FillOutThunks"}
 {"/procedure_size":87,"/rva":173476,"/size":87,"/vaddr":6442624420,"@id":"CETWEvent_IDXGISwapChain_ResizeBuffers::CETWEvent_IDXGISwapChain_ResizeBuffers"}
 {"/procedure_size":150,"/rva":147160,"/size":150,"/vaddr":6442598104,"@id":"RetrieveKMTHandle"}
 {"/rva":662688,"/size":0,"/vaddr":6443113632,"@id":"__imp_RegNotifyChangeKeyValue"}
 {"/rva":663648,"/size":0,"/vaddr":6443114592,"@id":"__imp__wcsicmp"}
 {"/rva":185280,"/size":18,"/vaddr":6442636224,"@id":"__imp_load_SetWindowDisplayAffinity"}
-{"/procedure_size":12,"/rva":202864,"/size":12,"/vaddr":6442653808,"@id":"`ATL::CComObject<CDXGIAdapter>::CreateInstance'::`1'::dtor$4"}
-{"/procedure_size":12,"/rva":203945,"/size":12,"/vaddr":6442654889,"@id":"`CDXGIFactory::CreateSwapChainImpl'::`1'::dtor$3"}
-{"/procedure_size":12,"/rva":210228,"/size":12,"/vaddr":6442661172,"@id":"`CDXGIOutput::TakeOwnershipImpl'::`1'::dtor$1"}
-{"/procedure_size":12,"/rva":204614,"/size":12,"/vaddr":6442655558,"@id":"`CDXGISwapChain::BindToDwm'::`1'::dtor$2"}
-{"/procedure_size":39,"/rva":209912,"/size":39,"/vaddr":6442660856,"@id":"`CDXGISwapChain::CreateFullscreenObjects'::`1'::dtor$2"}
-{"/procedure_size":12,"/rva":601380,"/size":12,"/vaddr":6443052324,"@id":"`CPaperWhiteBrightnessListener::RegisterCallback'::`1'::dtor$0"}
-{"/procedure_size":32,"/rva":204946,"/size":32,"/vaddr":6442655890,"@id":"`std::_List_alloc<0,std::_List_base_types<std::pair<HWND__ * const,CLazyModule::DCompositionInfo>,std::allocator<std::pair<HWND__ * const,CLazyModule::DCompositionInfo> > > >::_Buynode0'::`1'::catch$0"}
-{"/procedure_size":23,"/rva":202000,"/size":23,"/vaddr":6442652944,"@id":"`std::_Uninit_move<SOutputDesc *,SOutputDesc *,std::allocator<SOutputDesc>,SOutputDesc>'::`1'::catch$0"}
+{"/procedure_size":12,"/rva":202256,"/size":12,"/vaddr":6442653200,"@id":"`ATL::CComObject<CDXGIAdapter>::CreateInstance'::`1'::dtor$4"}
+{"/procedure_size":12,"/rva":203337,"/size":12,"/vaddr":6442654281,"@id":"`CDXGIFactory::CreateSwapChainImpl'::`1'::dtor$3"}
+{"/procedure_size":12,"/rva":209620,"/size":12,"/vaddr":6442660564,"@id":"`CDXGIOutput::TakeOwnershipImpl'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":204006,"/size":12,"/vaddr":6442654950,"@id":"`CDXGISwapChain::BindToDwm'::`1'::dtor$2"}
+{"/procedure_size":39,"/rva":209304,"/size":39,"/vaddr":6442660248,"@id":"`CDXGISwapChain::CreateFullscreenObjects'::`1'::dtor$2"}
+{"/procedure_size":12,"/rva":600740,"/size":12,"/vaddr":6443051684,"@id":"`CPaperWhiteBrightnessListener::RegisterCallback'::`1'::dtor$0"}
+{"/procedure_size":32,"/rva":204338,"/size":32,"/vaddr":6442655282,"@id":"`std::_List_alloc<0,std::_List_base_types<std::pair<HWND__ * const,CLazyModule::DCompositionInfo>,std::allocator<std::pair<HWND__ * const,CLazyModule::DCompositionInfo> > > >::_Buynode0'::`1'::catch$0"}
+{"/procedure_size":23,"/rva":201392,"/size":23,"/vaddr":6442652336,"@id":"`std::_Uninit_move<SOutputDesc *,SOutputDesc *,std::allocator<SOutputDesc>,SOutputDesc>'::`1'::catch$0"}

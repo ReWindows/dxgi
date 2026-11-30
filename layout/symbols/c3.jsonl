@@ -3,12 +3,12 @@
 {"/rva":699944,"/size":0,"/vaddr":6443150888,"@id":"??_C@_09CBEIEOBJ@BC2_UNORM@"}
 {"/rva":712632,"/size":0,"/vaddr":6443163576,"@id":"??_C@_0BA@DABIIJOB@?4?4?4_Composition@"}
 {"/rva":683208,"/size":0,"/vaddr":6443134152,"@id":"??_C@_19NMAFMAH@?$AA?5?$AA?5?$AA?5?$AA?5@"}
-{"/rva":326336,"/size":64,"/vaddr":6442777280,"@id":"??_GResultException@wil@@UEAAPEAXI@Z"}
+{"/rva":325728,"/size":64,"/vaddr":6442776672,"@id":"??_GResultException@wil@@UEAAPEAXI@Z"}
 {"/rva":27640,"/size":0,"/vaddr":6442478584,"@id":"?CreateTrackedFenceExtended@CDXGISwapChain@@QEAAJ_KPEBU_SECURITY_ATTRIBUTES@@KIPEAPEAUIDXGIFenceInternal@@PEAPEAX@Z"}
-{"/rva":541696,"/size":176,"/vaddr":6442992640,"@id":"?GetDesc@CD3D12Device@@UEAAJPEAUIDXGIResource@@PEAUDXGI_SURFACE_DESC@@PEAI@Z"}
-{"/rva":197024,"/size":32,"/vaddr":6442647968,"@id":"?GetPrivateData@CDXGISwapChain@@WFI@EAAJAEBU_GUID@@PEAIPEAX@Z"}
+{"/rva":541056,"/size":176,"/vaddr":6442992000,"@id":"?GetDesc@CD3D12Device@@UEAAJPEAUIDXGIResource@@PEAUDXGI_SURFACE_DESC@@PEAI@Z"}
+{"/rva":196416,"/size":32,"/vaddr":6442647360,"@id":"?GetPrivateData@CDXGISwapChain@@WFI@EAAJAEBU_GUID@@PEAIPEAX@Z"}
 {"/rva":656416,"/size":0,"/vaddr":6443107360,"@id":"?_entries@?1??_GetEntries@CDXGISwapChainApplicationClass@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B"}
-{"/rva":612980,"/size":256,"/vaddr":6443063924,"@id":"AslpPathWildcardFreeFindContext"}
+{"/rva":612340,"/size":256,"/vaddr":6443063284,"@id":"AslpPathWildcardFreeFindContext"}
 {"/procedure_size":358,"/rva":87500,"/size":358,"/vaddr":6442538444,"@id":"CModule::EvaluateBufferUpgradeEligibility"}
 {"/procedure_size":26,"/rva":29872,"/size":26,"/vaddr":6442480816,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,`CDXGISwapChain::SetMatrixTransform'::`2'::SAPIETWHelper>::operator long"}
 {"/rva":672544,"/size":0,"/vaddr":6443123488,"@id":"_GUID_cbe8c719_71a3_40ed_a3ad_a05161dcb833"}
@@ -17,4 +17,4 @@
 {"/rva":881000,"/size":0,"/vaddr":6443331944,"@id":"__imp_QueryServiceConfigA"}
 {"/rva":663808,"/size":0,"/vaddr":6443114752,"@id":"__imp_ZwOpenKey"}
 {"/rva":830976,"/size":0,"/vaddr":6443281920,"@id":"__onexitend"}
-{"/procedure_size":12,"/rva":204054,"/size":12,"/vaddr":6442654998,"@id":"`CDXGIFactory::MakeWindowAssociation'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":203446,"/size":12,"/vaddr":6442654390,"@id":"`CDXGIFactory::MakeWindowAssociation'::`1'::dtor$0"}

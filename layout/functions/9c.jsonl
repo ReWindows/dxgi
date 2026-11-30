@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":73112,"/size":144,"@id":"??$_Uninit_move@PEAUSOutputDesc@@PEAU1@V?$allocator@USOutputDesc@@@std@@U1@@std@@YAPEAUSOutputDesc@@PEAU1@00AEAU?$_Wrap_alloc@V?$allocator@USOutputDesc@@@std@@@0@0U_Nonscalar_ptr_iterator_tag@0@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":325524,"/size":228,"@id":"??0ResultException@wil@@QEAA@AEBV01@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":433392,"/size":32,"@id":"??1?$unique_ptr@UIDXGIResource@@U?$unique_usecntptr_deleter@UIDXGIResource@@@@@std@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":413176,"/size":88,"@id":"?EnsureStackSnapshot@?$DelegateTraits@$0?0@WRL@Microsoft@@SAXJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":492948,"/size":52,"@id":"?SetPreviousBackBufferInitialized@CDXGISwapChain@@IEAAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":508736,"/size":156,"@id":"?VideoMemoryBudgetCallback@@YAJU_WNF_STATE_NAME@@KPEAU_WNF_TYPE_ID@@PEAXPEBXK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":336032,"/size":32,"@id":"?equivalent@error_category@std@@UEBA_NAEBVerror_code@2@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":561672,"/size":44,"@id":"SdbpCheckRuntimePlatformImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":208652,"/size":12,"@id":"`CMTUseCountedObject<CDXGISwapChainApplicationClass>::CMTUseCountedObject<CDXGISwapChainApplicationClass>'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":324916,"/size":228,"@id":"??0ResultException@wil@@QEAA@AEBV01@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":432784,"/size":32,"@id":"??1?$unique_ptr@UIDXGIResource@@U?$unique_usecntptr_deleter@UIDXGIResource@@@@@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":412568,"/size":88,"@id":"?EnsureStackSnapshot@?$DelegateTraits@$0?0@WRL@Microsoft@@SAXJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":492308,"/size":52,"@id":"?SetPreviousBackBufferInitialized@CDXGISwapChain@@IEAAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":508096,"/size":156,"@id":"?VideoMemoryBudgetCallback@@YAJU_WNF_STATE_NAME@@KPEAU_WNF_TYPE_ID@@PEAXPEBXK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":335424,"/size":32,"@id":"?equivalent@error_category@std@@UEBA_NAEBVerror_code@2@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":561032,"/size":44,"@id":"SdbpCheckRuntimePlatformImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208044,"/size":12,"@id":"`CMTUseCountedObject<CDXGISwapChainApplicationClass>::CMTUseCountedObject<CDXGISwapChainApplicationClass>'::`1'::dtor$1"}

@@ -1,6 +1,6 @@
-{"/rva":356096,"/size":32,"/vaddr":6442807040,"@id":"??$CopyDMF@$02@@YAXAEAVCDXGIModeDesc@@AEBV0@@Z"}
-{"/rva":358564,"/size":148,"/vaddr":6442809508,"@id":"??$StretchScanline@$09$0BI@@@YAXPEAEII0II@Z"}
-{"/rva":407220,"/size":0,"/vaddr":6442858164,"@id":"??1?$ComPtr@UIActivationFactory@@@WRL@Microsoft@@QEAA@XZ"}
+{"/rva":355488,"/size":32,"/vaddr":6442806432,"@id":"??$CopyDMF@$02@@YAXAEAVCDXGIModeDesc@@AEBV0@@Z"}
+{"/rva":357956,"/size":148,"/vaddr":6442808900,"@id":"??$StretchScanline@$09$0BI@@@YAXPEAEII0II@Z"}
+{"/rva":406612,"/size":0,"/vaddr":6442857556,"@id":"??1?$ComPtr@UIActivationFactory@@@WRL@Microsoft@@QEAA@XZ"}
 {"/rva":719960,"/size":0,"/vaddr":6443170904,"@id":"??_C@_0BC@BIKDFCBM@SdbInitDatabaseEx@"}
 {"/rva":724440,"/size":0,"/vaddr":6443175384,"@id":"??_C@_0BP@DEIGBGOF@Failed?5to?5read?5database?5header@"}
 {"/rva":714584,"/size":0,"/vaddr":6443165528,"@id":"??_C@_0DN@IHPLCKBK@CheckMPOSupportInternal?5failed?3@"}
@@ -8,10 +8,10 @@
 {"/rva":84048,"/size":0,"/vaddr":6442534992,"@id":"?CompatValue@@YAHPEBDPEA_K@Z"}
 {"/rva":124248,"/size":120,"/vaddr":6442575192,"@id":"?Dupe@NotificationRecord@NotificationRegistry@@QEAA_NXZ"}
 {"/rva":124720,"/size":0,"/vaddr":6442575664,"@id":"?IsStereoEnabled@CDXGIFactory@@UEAAHXZ"}
-{"/rva":519824,"/size":36,"/vaddr":6442970768,"@id":"?_Break@CComObjectRootBase@ATL@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z"}
+{"/rva":519184,"/size":36,"/vaddr":6442970128,"@id":"?_Break@CComObjectRootBase@ATL@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z"}
 {"/rva":682952,"/size":0,"/vaddr":6443133896,"@id":"CLSID_ImmersiveShell"}
 {"/rva":708392,"/size":0,"/vaddr":6443159336,"@id":"EventDestroySwapChain"}
-{"/rva":811408,"/size":0,"/vaddr":6443262352,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_dx_d3dkmt_l1_1_0_dll"}
+{"/rva":811376,"/size":0,"/vaddr":6443262320,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_dx_d3dkmt_l1_1_0_dll"}
 {"/rva":663800,"/size":0,"/vaddr":6443114744,"@id":"__imp_ZwClose"}
 {"/rva":182346,"/size":18,"/vaddr":6442633290,"@id":"__imp_load_OffsetRect"}
-{"/procedure_size":42,"/rva":539332,"/size":42,"/vaddr":6442990276,"@id":"`CD3D12Device::CreateSurfaceInternalExtended'::`1'::dtor$3"}
+{"/procedure_size":42,"/rva":538692,"/size":42,"/vaddr":6442989636,"@id":"`CD3D12Device::CreateSurfaceInternalExtended'::`1'::dtor$3"}

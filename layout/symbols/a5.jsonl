@@ -1,31 +1,31 @@
-{"/rva":366300,"/size":0,"/vaddr":6442817244,"@id":"??$StretchScanline@$0FJ@$0FI@@@YAXPEAEII0II@Z"}
+{"/rva":365692,"/size":0,"/vaddr":6442816636,"@id":"??$StretchScanline@$0FJ@$0FI@@@YAXPEAEII0II@Z"}
 {"/rva":80240,"/size":0,"/vaddr":6442531184,"@id":"??$_Sort@PEAUSAdapterDesc@@_J@std@@YAXPEAUSAdapterDesc@@0_J@Z"}
 {"/rva":672672,"/size":0,"/vaddr":6443123616,"@id":"??_C@_0BC@JCGNABJD@D3D11CreateDevice@"}
 {"/rva":725824,"/size":0,"/vaddr":6443176768,"@id":"??_C@_0BE@MNHDHJED@SdbGetPathCustomSdb@"}
 {"/rva":675640,"/size":0,"/vaddr":6443126584,"@id":"??_C@_0BO@KINNAICC@D3DKMTUpdateGpuVirtualAddress@"}
 {"/rva":721432,"/size":0,"/vaddr":6443172376,"@id":"??_C@_0CC@LIDIMCMP@Failed?5to?5construct?5full?5key?5pa@"}
 {"/rva":743776,"/size":0,"/vaddr":6443194720,"@id":"??_C@_0EI@JIJOEHKO@AslPathCleanUstr?5failed?5with?5so@"}
-{"/rva":463232,"/size":52,"/vaddr":6442914176,"@id":"?CheckMonitorPowerAndVidPnOwnership@CDXGISwapChain@@QEAAJXZ"}
-{"/rva":512108,"/size":692,"/vaddr":6442963052,"@id":"?Create@CDXGIIndirectSwapChain@@AEAAXPEBU_SECURITY_ATTRIBUTES@@KPEBGKPEAPEAUIDXGIResource@@PEAX@Z"}
-{"/rva":438144,"/size":597,"/vaddr":6442889088,"@id":"?CreateOutputFromHandle@CDXGIFactory@@QEAAJPEAUIUnknown@@PEAXPEAPEAUIDXGIOutput@@@Z"}
-{"/rva":475716,"/size":140,"/vaddr":6442926660,"@id":"?GetCrossAdapterFenceFlags@CDXGISwapChain@@AEAAIXZ"}
+{"/rva":462624,"/size":52,"/vaddr":6442913568,"@id":"?CheckMonitorPowerAndVidPnOwnership@CDXGISwapChain@@QEAAJXZ"}
+{"/rva":511468,"/size":692,"/vaddr":6442962412,"@id":"?Create@CDXGIIndirectSwapChain@@AEAAXPEBU_SECURITY_ATTRIBUTES@@KPEBGKPEAPEAUIDXGIResource@@PEAX@Z"}
+{"/rva":437536,"/size":597,"/vaddr":6442888480,"@id":"?CreateOutputFromHandle@CDXGIFactory@@QEAAJPEAUIUnknown@@PEAXPEAPEAUIDXGIOutput@@@Z"}
+{"/rva":475108,"/size":140,"/vaddr":6442926052,"@id":"?GetCrossAdapterFenceFlags@CDXGISwapChain@@AEAAIXZ"}
 {"/rva":146816,"/size":164,"/vaddr":6442597760,"@id":"?MonitorEnumProc@CDXGIOutput@@CAHPEAUHMONITOR__@@PEAUHDC__@@PEAUtagRECT@@_J@Z"}
-{"/rva":198080,"/size":32,"/vaddr":6442649024,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":197472,"/size":32,"/vaddr":6442648416,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":96552,"/size":0,"/vaddr":6442547496,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_eFSE_OnByDefaultWithPromotion@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
 {"/rva":154484,"/size":0,"/vaddr":6442605428,"@id":"?_Tidy@?$vector@PEAUIDXGIResource@@V?$allocator@PEAUIDXGIResource@@@std@@@std@@IEAAXXZ"}
 {"/rva":652168,"/size":0,"/vaddr":6443103112,"@id":"?_entries@?1??_GetEntries@?$CDXGIUseCountedDeviceSubObjectImpl@UIDXGISwapChain4@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B"}
 {"/rva":156784,"/size":0,"/vaddr":6442607728,"@id":"?destroy@?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAAXXZ"}
 {"/rva":841072,"/size":0,"/vaddr":6443292016,"@id":"?g_pfnTelemetryCallback@details@wil@@3P6AX_NAEBUFailureInfo@2@@_EEA"}
-{"/procedure_size":40,"/rva":620011,"/size":40,"/vaddr":6443070955,"@id":"AslFileMappingGetImageTypeEx$filt$0"}
-{"/procedure_size":45,"/rva":459864,"/size":45,"/vaddr":6442910808,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,`CDXGISwapChain::GetSourceRect'::`2'::SAPIETWHelper>::operator long"}
-{"/rva":564664,"/size":820,"/vaddr":6443015608,"@id":"SdbpResolveMatchingFile"}
+{"/procedure_size":40,"/rva":619371,"/size":40,"/vaddr":6443070315,"@id":"AslFileMappingGetImageTypeEx$filt$0"}
+{"/procedure_size":45,"/rva":459256,"/size":45,"/vaddr":6442910200,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,`CDXGISwapChain::GetSourceRect'::`2'::SAPIETWHelper>::operator long"}
+{"/rva":564024,"/size":820,"/vaddr":6443014968,"@id":"SdbpResolveMatchingFile"}
 {"/rva":881120,"/size":0,"/vaddr":6443332064,"@id":"__imp_QueryIsPowerSettingsForcingPowerSavingGPUPreference"}
 {"/rva":663920,"/size":0,"/vaddr":6443114864,"@id":"__imp_RtlQueryWnfStateData"}
 {"/rva":881728,"/size":0,"/vaddr":6443332672,"@id":"__imp_SetWindowLongPtrA"}
 {"/rva":662952,"/size":0,"/vaddr":6443113896,"@id":"__imp_TryEnterCriticalSection"}
-{"/procedure_size":12,"/rva":547084,"/size":12,"/vaddr":6442998028,"@id":"`CD3D12Device::PresentExtended'::`1'::dtor$2"}
-{"/procedure_size":58,"/rva":202640,"/size":58,"/vaddr":6442653584,"@id":"`CDXGIFactory::EnumAdapterImpl'::`1'::catch$7"}
-{"/procedure_size":12,"/rva":525928,"/size":12,"/vaddr":6442976872,"@id":"`CDXGITelemetryHelper::LogDXGI2FactoryCreateAttempt'::`1'::dtor$1"}
-{"/procedure_size":12,"/rva":204890,"/size":12,"/vaddr":6442655834,"@id":"`std::_List_buy<std::pair<SGuid const ,CPrivateData>,std::allocator<std::pair<SGuid const ,CPrivateData> > >::_Buynode<std::pair<_GUID,CPrivateData> >'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":200760,"/size":12,"/vaddr":6442651704,"@id":"`wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData>::Acquire'::`1'::dtor$0"}
-{"/rva":812752,"/size":0,"/vaddr":6443263696,"@id":"ext-ms-win-ntuser-keyboard-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/procedure_size":12,"/rva":546444,"/size":12,"/vaddr":6442997388,"@id":"`CD3D12Device::PresentExtended'::`1'::dtor$2"}
+{"/procedure_size":58,"/rva":202032,"/size":58,"/vaddr":6442652976,"@id":"`CDXGIFactory::EnumAdapterImpl'::`1'::catch$7"}
+{"/procedure_size":12,"/rva":525288,"/size":12,"/vaddr":6442976232,"@id":"`CDXGITelemetryHelper::LogDXGI2FactoryCreateAttempt'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":204282,"/size":12,"/vaddr":6442655226,"@id":"`std::_List_buy<std::pair<SGuid const ,CPrivateData>,std::allocator<std::pair<SGuid const ,CPrivateData> > >::_Buynode<std::pair<_GUID,CPrivateData> >'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":200152,"/size":12,"/vaddr":6442651096,"@id":"`wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData>::Acquire'::`1'::dtor$0"}
+{"/rva":812720,"/size":0,"/vaddr":6443263664,"@id":"ext-ms-win-ntuser-keyboard-l1-1-0_NULL_THUNK_DATA_DLN"}
