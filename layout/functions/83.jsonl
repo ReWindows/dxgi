@@ -1,8 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":254608,"/size":240,"@id":"??0CClosestMMHelper@@QEAA@AEBUDXGI_MODE_DESC1@@AEBVCDXGIModeDesc@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":255024,"/size":223,"@id":"??0CClosestMMHelper@@QEAA@AEBUDXGI_MODE_DESC1@@AEBVCDXGIModeDesc@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":32864,"/size":40,"@id":"??3@YAXPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":259056,"/size":48,"@id":"??_ECSourceBits@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":259472,"/size":48,"@id":"??_ECSourceBits@@UEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":118624,"/size":8,"@id":"??_M@YAXPEAX_K1P6AX0@Z@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":37116,"/size":172,"@id":"?AdapterSupportsMaximizedWindowedModeForGameDVR@@YA_NIP6AJPEBU_D3DKMT_QUERYADAPTERINFO@@@Z@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":319792,"/size":32,"@id":"?DriverSupportsOverlays@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":365424,"/size":96,"@id":"?SetPresentDuration@CDXGISwapChain@@UEAAJI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":338240,"/size":32,"@id":"?SetPrivateDataInterface@?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":319472,"/size":32,"@id":"?DriverSupportsOverlays@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":365104,"/size":96,"@id":"?SetPresentDuration@CDXGISwapChain@@UEAAJI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":337920,"/size":32,"@id":"?SetPrivateDataInterface@?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":131330,"/size":12,"@id":"`CDXGIBaseAdapter::CDXGIBaseAdapter'::`1'::dtor$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":135092,"/size":12,"@id":"`CDXGIOutput::GetMultiplaneOverlayCapsInternal'::`1'::dtor$0"}

@@ -1,10 +1,14 @@
 {"/rva":126160,"/size":16,"/vaddr":6442577104,"@id":"?AddRef@?$CMTUseCountedObject@VCDXGISwapChain@@@@WBA@EAAKXZ"}
 {"/rva":101484,"/size":68,"/vaddr":6442552428,"@id":"?Combine@AutoHRGN@@QEAAHPEAUHRGN__@@H@Z"}
 {"/rva":128432,"/size":16,"/vaddr":6442579376,"@id":"?SetPrivateData@?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@W7EAAJAEBU_GUID@@IPEBX@Z"}
-{"/rva":284832,"/size":48,"/vaddr":6442735776,"@id":"?Unmap@CSourceBitsExistingDXGISurface@@UEAAXXZ"}
-{"/rva":374800,"/size":80,"/vaddr":6442825744,"@id":"?UnregisterStereoStatusWinRTDisplayPropertiesCB@CDXGIFactory@@UEAAXXZ"}
-{"/rva":424992,"/size":0,"/vaddr":6442875936,"@id":"DXGIEtwProviderGuid"}
-{"/rva":519040,"/size":0,"/vaddr":6442969984,"@id":"__DELAY_IMPORT_DESCRIPTOR_dcomp_dll"}
+{"/rva":284512,"/size":48,"/vaddr":6442735456,"@id":"?Unmap@CSourceBitsExistingDXGISurface@@UEAAXXZ"}
+{"/rva":374480,"/size":80,"/vaddr":6442825424,"@id":"?UnregisterStereoStatusWinRTDisplayPropertiesCB@CDXGIFactory@@UEAAXXZ"}
+{"/procedure_size":52,"/rva":4584,"/size":52,"/vaddr":6442455528,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,Valid<2289696773>,Valid<2289696779>,Valid<2289696772>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,DXGIContractHrBase>::operator long"}
+{"/rva":425008,"/size":0,"/vaddr":6442875952,"@id":"DXGIEtwProviderGuid"}
+{"/rva":519056,"/size":0,"/vaddr":6442970000,"@id":"__DELAY_IMPORT_DESCRIPTOR_dcomp_dll"}
 {"/rva":124276,"/size":133,"/vaddr":6442575220,"@id":"__imp_load_GetWindowCompositionAttribute"}
-{"/rva":428368,"/size":0,"/vaddr":6442879312,"@id":"__sz_ext_ms_win_gdi_draw_l1_1_1_dll"}
+{"/rva":428400,"/size":0,"/vaddr":6442879344,"@id":"__sz_ext_ms_win_gdi_draw_l1_1_1_dll"}
+{"/procedure_size":12,"/rva":134926,"/size":12,"/vaddr":6442585870,"@id":"`CDXGISwapChain::CreateBuffers'::`1'::dtor$1"}
+{"/procedure_size":16,"/rva":337801,"/size":16,"/vaddr":6442788745,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGIIndirectSwapChain>::SetPrivateDataHelper'::`1'::dtor$7"}
+{"/procedure_size":40,"/rva":130300,"/size":40,"/vaddr":6442581244,"@id":"`std::_Hash<std::_Umap_traits<SGuid,CPrivateData,std::_Uhash_compare<SGuid,std::hash<SGuid>,std::equal_to<SGuid> >,std::allocator<std::pair<SGuid const ,CPrivateData> >,0> >::_Insert<std::pair<SGuid const ,CPrivateData> & __ptr64,std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<SGuid const ,CPrivateData> > > > >'::`1'::catch$1"}
 {"/rva":125302,"/size":6,"/vaddr":6442576246,"@id":"memcmp"}

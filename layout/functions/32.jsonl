@@ -1,5 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":125664,"/size":16,"@id":"?AddRef@?$CComObject@VCDXGIAdapter@@@ATL@@WII@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":273328,"/size":96,"@id":"?GetDisplayModeList1@CDXGIOutput@@UEAAJW4DXGI_FORMAT@@IPEAIPEAUDXGI_MODE_DESC1@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":381508,"/size":216,"@id":"?LogCreateSwapChainDDAEvent@CDXGITelemetryHelper@@QEAAXPEAVCDXGIAdapter@@PEAUIUnknown@@PEBUDXGI_SWAP_CHAIN_DESC1@@PEAPEAUIDXGISwapChainDWM1@@J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":335952,"/size":80,"@id":"?RegistryAppOnHMDChangedCallback@CDXGIFactory@@SAX_NKPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":125920,"/size":16,"@id":"?AddRef@?$CComObject@VCDXGIAdapter@@@ATL@@WII@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":273744,"/size":96,"@id":"?GetDisplayModeList1@CDXGIOutput@@UEAAJW4DXGI_FORMAT@@IPEAIPEAUDXGI_MODE_DESC1@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":381908,"/size":216,"@id":"?LogCreateSwapChainDDAEvent@CDXGITelemetryHelper@@QEAAXPEAVCDXGIAdapter@@PEAUIUnknown@@PEBUDXGI_SWAP_CHAIN_DESC1@@PEAPEAUIDXGISwapChainDWM1@@J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":335632,"/size":80,"@id":"?RegistryAppOnHMDChangedCallback@CDXGIFactory@@SAX_NKPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":123552,"/size":12,"@id":"__imp_load_GetWindowDisplayAffinity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133271,"/size":12,"@id":"`CDXGIFactory::CreateSoftwareAdapter'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":259795,"/size":16,"@id":"`CSourceBitsExistingDXGISurface::`scalar deleting destructor''::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":300825,"/size":12,"@id":"`std::_Med3<SAdapterDesc * __ptr64>'::`1'::dtor$1"}

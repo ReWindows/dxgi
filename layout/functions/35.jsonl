@@ -1,4 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":245756,"/size":144,"@id":"??$StretchScanline@$0FJ@$0BI@@@YAXPEAEII0II@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":103692,"/size":108,"@id":"?FlushDevice@CDXGIIndirectSwapChain@@AEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":387920,"/size":104,"@id":"?Release@?$CComObject@VCDXGI2Enumeration@@@ATL@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":246172,"/size":144,"@id":"??$StretchScanline@$0FJ@$0BI@@@YAXPEAEII0II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":103692,"/size":106,"@id":"?FlushDevice@CDXGIIndirectSwapChain@@AEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":388320,"/size":104,"@id":"?Release@?$CComObject@VCDXGI2Enumeration@@@ATL@@UEAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":122631,"/size":133,"@id":"__imp_load_GetDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":134866,"/size":12,"@id":"`CDXGISwapChain::FinalConstruct'::`1'::dtor$5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":294295,"/size":27,"@id":"`CModule::SDKLoadLibraryW'::`1'::catch$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":131388,"/size":51,"@id":"`std::_Uninit_move<SAdapterDesc * __ptr64,SAdapterDesc * __ptr64,std::allocator<SAdapterDesc>,SAdapterDesc>'::`1'::catch$0"}

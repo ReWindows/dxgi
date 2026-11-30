@@ -1,15 +1,21 @@
-{"/rva":301172,"/size":196,"/vaddr":6442752116,"@id":"??$_Median@PEAUSAdapterDesc@@@std@@YAXPEAUSAdapterDesc@@00@Z"}
-{"/rva":303056,"/size":716,"/vaddr":6442754000,"@id":"??0?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@QEAA@AEBUTConstructorArgs@0@@Z"}
-{"/rva":220628,"/size":52,"/vaddr":6442671572,"@id":"??1?$CComPtr@UIDXGIOutput@@@ATL@@QEAA@XZ"}
+{"/rva":300852,"/size":196,"/vaddr":6442751796,"@id":"??$_Median@PEAUSAdapterDesc@@@std@@YAXPEAUSAdapterDesc@@00@Z"}
+{"/rva":302736,"/size":506,"/vaddr":6442753680,"@id":"??0?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@QEAA@AEBUTConstructorArgs@0@@Z"}
+{"/rva":220676,"/size":52,"/vaddr":6442671620,"@id":"??1?$CComPtr@UIDXGIOutput@@@ATL@@QEAA@XZ"}
 {"/rva":396504,"/size":0,"/vaddr":6442847448,"@id":"??_7_System_error_category@std@@6B@"}
-{"/rva":457064,"/size":0,"/vaddr":6442908008,"@id":"??_C@_09DBHOKEID@BC4_SNORM?$AA@"}
-{"/rva":458944,"/size":0,"/vaddr":6442909888,"@id":"??_C@_0BE@IGIKIGHA@ASTC_12X12_TYPELESS?$AA@"}
-{"/rva":456264,"/size":0,"/vaddr":6442907208,"@id":"??_C@_0O@NCLAPPGJ@R8G8B8A8_SINT?$AA@"}
-{"/rva":451736,"/size":0,"/vaddr":6442902680,"@id":"??_C@_0P@BNDAFDPD@?4?4?4_CoreWindow?$AA@"}
-{"/rva":232996,"/size":172,"/vaddr":6442683940,"@id":"?CreateInstance@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@SAJPEAPEAV12@@Z"}
-{"/rva":64496,"/size":220,"/vaddr":6442515440,"@id":"?CreateSoftwareAdapter@CDXGIFactory@@UEAAJPEAUHINSTANCE__@@PEAPEAUIDXGIAdapter@@@Z"}
-{"/rva":273128,"/size":56,"/vaddr":6442724072,"@id":"?GetAdapterLuid@CDXGIOutput@@QEAA?AU_LUID@@XZ"}
-{"/rva":379092,"/size":196,"/vaddr":6442830036,"@id":"?GetMetaDataInternal@CDXGIIndirectSwapChain@@AEAAJIPEAXPEAI_N@Z"}
-{"/rva":10876,"/size":80,"/vaddr":6442461820,"@id":"?IsColorSpaceSupported@CDXGISwapChain@@QEAA_NW4DXGI_COLOR_SPACE_TYPE@@@Z"}
-{"/rva":337488,"/size":20,"/vaddr":6442788432,"@id":"?SetPrivateData@CDXGISwapChain@@UEAAJAEBU_GUID@@IPEBX@Z"}
-{"/rva":445912,"/size":0,"/vaddr":6442896856,"@id":"_TraceLoggingMetadata"}
+{"/rva":457096,"/size":0,"/vaddr":6442908040,"@id":"??_C@_09DBHOKEID@BC4_SNORM?$AA@"}
+{"/rva":458976,"/size":0,"/vaddr":6442909920,"@id":"??_C@_0BE@IGIKIGHA@ASTC_12X12_TYPELESS?$AA@"}
+{"/rva":456296,"/size":0,"/vaddr":6442907240,"@id":"??_C@_0O@NCLAPPGJ@R8G8B8A8_SINT?$AA@"}
+{"/rva":451768,"/size":0,"/vaddr":6442902712,"@id":"??_C@_0P@BNDAFDPD@?4?4?4_CoreWindow?$AA@"}
+{"/rva":233412,"/size":130,"/vaddr":6442684356,"@id":"?CreateInstance@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@SAJPEAPEAV12@@Z"}
+{"/rva":64496,"/size":0,"/vaddr":6442515440,"@id":"?CreateSoftwareAdapter@CDXGIFactory@@UEAAJPEAUHINSTANCE__@@PEAPEAUIDXGIAdapter@@@Z"}
+{"/rva":273544,"/size":56,"/vaddr":6442724488,"@id":"?GetAdapterLuid@CDXGIOutput@@QEAA?AU_LUID@@XZ"}
+{"/rva":378772,"/size":196,"/vaddr":6442829716,"@id":"?GetMetaDataInternal@CDXGIIndirectSwapChain@@AEAAJIPEAXPEAI_N@Z"}
+{"/rva":10876,"/size":0,"/vaddr":6442461820,"@id":"?IsColorSpaceSupported@CDXGISwapChain@@QEAA_NW4DXGI_COLOR_SPACE_TYPE@@@Z"}
+{"/rva":337168,"/size":20,"/vaddr":6442788112,"@id":"?SetPrivateData@CDXGISwapChain@@UEAAJAEBU_GUID@@IPEBX@Z"}
+{"/procedure_size":218,"/rva":57132,"/size":218,"/vaddr":6442508076,"@id":"CDXGIFactory::RemoveAdapter"}
+{"/procedure_size":36,"/rva":19040,"/size":36,"/vaddr":6442469984,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2147942487>,Valid<2147942414>,Valid<2289696770>,Valid<2289696802>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,`CDXGIAdapter::EnumOutputs2'::`2'::SAPIETWHelper>::operator long"}
+{"/rva":445944,"/size":0,"/vaddr":6442896888,"@id":"_TraceLoggingMetadata"}
+{"/procedure_size":12,"/rva":270091,"/size":12,"/vaddr":6442721035,"@id":"`CDXGIOutput::FillModeDescFromDesktopWithQDC'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":134902,"/size":12,"/vaddr":6442585846,"@id":"`CDXGISwapChain::BindToDwm'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":128875,"/size":12,"/vaddr":6442579819,"@id":"`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::dtor$6"}
+{"/procedure_size":12,"/rva":130440,"/size":12,"/vaddr":6442581384,"@id":"`std::_List_buy<std::pair<SGuid const ,CPrivateData>,std::allocator<std::pair<SGuid const ,CPrivateData> > >::_Buynode<std::pair<_GUID,CPrivateData> >'::`1'::dtor$1"}

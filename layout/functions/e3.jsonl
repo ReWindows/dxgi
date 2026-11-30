@@ -1,5 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":240492,"/size":144,"@id":"??$StretchScanline@$09$0FH@@@YAXPEAEII0II@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":13840,"/size":688,"@id":"?Present@CDXGISwapChain@@UEAAJII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":241052,"/size":144,"@id":"??$StretchScanline@$09$0FH@@@YAXPEAEII0II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13840,"/size":673,"@id":"?Present@CDXGISwapChain@@UEAAJII@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":99936,"/size":8,"@id":"?_GetEntries@?$CDXGIUseCountedDeviceSubObjectImpl@UIDXGISwapChain4@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29600,"/size":236,"@id":"?lower_bound@?$_Hash@V?$_Umap_traits@USGuid@@VCPrivateData@@V?$_Uhash_compare@USGuid@@V?$hash@USGuid@@@std@@U?$equal_to@USGuid@@@3@@std@@V?$allocator@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@4@$0A@@std@@@std@@QEAA?AV?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@2@AEBUSGuid@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29600,"/size":234,"@id":"?lower_bound@?$_Hash@V?$_Umap_traits@USGuid@@VCPrivateData@@V?$_Uhash_compare@USGuid@@V?$hash@USGuid@@@std@@U?$equal_to@USGuid@@@3@@std@@V?$allocator@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@4@$0A@@std@@@std@@QEAA?AV?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@2@AEBUSGuid@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":136719,"/size":102,"@id":"__DllMainCRTStartup$filt$6"}
 {"/cfg_edges":[],"/instructions":[],"/rva":122583,"/size":12,"@id":"__imp_load_SetRectRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":338802,"/size":40,"@id":"`CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList>::WaitForFence'::`1'::catch$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132927,"/size":12,"@id":"`CDXGIFactory::GetDeviceAdapter'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133075,"/size":12,"@id":"`CDXGIFactory::SampleAdaptersWorker'::`1'::dtor$3"}

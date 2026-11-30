@@ -1,9 +1,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":126144,"/size":16,"@id":"?AddRef@?$CMTUseCountedObject@VCDXGISwapChain@@@@W7EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":56620,"/size":56,"@id":"?ConvertComputePreemptionEnum@@YA?AW4DXGI_COMPUTE_PREEMPTION_GRANULARITY@@W4_D3DKMDT_COMPUTE_PREEMPTION_GRANULARITY@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":338720,"/size":48,"@id":"?Delete@?$CUseCountedObject@V?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@SAXPEAV1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":10956,"/size":420,"@id":"?GetDirectFlipAddRefedOutput@CDXGISwapChain@@IEAAPEAVCDXGIOutput@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":387192,"/size":520,"@id":"?Init@CDXGI2Display@@QEAAXPEAVCDXGI2Enumeration@@IUSOutputDesc@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":374704,"/size":96,"@id":"?UnregisterStereoStatus@CDXGIFactory@@UEAAXK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":338400,"/size":48,"@id":"?Delete@?$CUseCountedObject@V?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@SAXPEAV1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10956,"/size":417,"@id":"?GetDirectFlipAddRefedOutput@CDXGISwapChain@@IEAAPEAVCDXGIOutput@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":387592,"/size":520,"@id":"?Init@CDXGI2Display@@QEAAXPEAVCDXGI2Enumeration@@IUSOutputDesc@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":374384,"/size":96,"@id":"?UnregisterStereoStatus@CDXGIFactory@@UEAAXK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":25876,"/size":96,"@id":"?_Buynode0@?$_List_alloc@$0A@U?$_List_base_types@PEAVCDXGIFactory@@V?$allocator@PEAVCDXGIFactory@@@std@@@std@@@std@@QEAAPEAU?$_List_node@PEAVCDXGIFactory@@PEAX@2@PEAU32@0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":340824,"/size":192,"@id":"?resize@?$vector@_KV?$allocator@_K@std@@@std@@QEAAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":340504,"/size":157,"@id":"?resize@?$vector@_KV?$allocator@_K@std@@@std@@QEAAX_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":125552,"/size":80,"@id":"__chkstk"}
+{"/cfg_edges":[],"/instructions":[],"/rva":260603,"/size":37,"@id":"`CDXGIOutput::CheckOverlaySupport'::`1'::catch$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":355793,"/size":41,"@id":"`CDXGISwapChain::GetPresentViaGdiSrc'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":286985,"/size":32,"@id":"`std::vector<DISPLAYCONFIG_MODE_INFO,std::allocator<DISPLAYCONFIG_MODE_INFO> >::resize'::`1'::catch$0"}

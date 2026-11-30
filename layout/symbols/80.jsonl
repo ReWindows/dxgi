@@ -1,10 +1,13 @@
 {"/rva":103360,"/size":0,"/vaddr":6442554304,"@id":"??1?$CUseCountedObjectRootEx@UILockOwner@@@@QEAA@XZ"}
-{"/rva":421472,"/size":0,"/vaddr":6442872416,"@id":"??_C@_0BE@LBBDPMPA@D3DKMTCreateContext?$AA@"}
-{"/rva":420848,"/size":0,"/vaddr":6442871792,"@id":"??_C@_0BM@NMGMHFLK@MaximizedWindowedFullscreen?$AA@"}
-{"/rva":424280,"/size":0,"/vaddr":6442875224,"@id":"??_C@_0BN@NHIGIJMD@D3DKMTOutputDuplGetFrameInfo?$AA@"}
-{"/rva":450096,"/size":0,"/vaddr":6442901040,"@id":"??_C@_11LOCGONAA@?$AA?$AA@"}
-{"/rva":224840,"/size":136,"/vaddr":6442675784,"@id":"?ConvertNTStatusToHResult@CDXGIOutputDuplication@@AEAAJJ@Z"}
+{"/rva":421488,"/size":0,"/vaddr":6442872432,"@id":"??_C@_0BE@LBBDPMPA@D3DKMTCreateContext?$AA@"}
+{"/rva":420864,"/size":0,"/vaddr":6442871808,"@id":"??_C@_0BM@NMGMHFLK@MaximizedWindowedFullscreen?$AA@"}
+{"/rva":424296,"/size":0,"/vaddr":6442875240,"@id":"??_C@_0BN@NHIGIJMD@D3DKMTOutputDuplGetFrameInfo?$AA@"}
+{"/rva":450128,"/size":0,"/vaddr":6442901072,"@id":"??_C@_11LOCGONAA@?$AA?$AA@"}
+{"/rva":224888,"/size":136,"/vaddr":6442675832,"@id":"?ConvertNTStatusToHResult@CDXGIOutputDuplication@@AEAAJJ@Z"}
 {"/rva":127232,"/size":16,"/vaddr":6442578176,"@id":"?GetContainingOutput@CDXGISwapChain@@WHI@EAAJPEAPEAUIDXGIOutput@@@Z"}
-{"/rva":46832,"/size":272,"/vaddr":6442497776,"@id":"?GetParent@CDXGIBaseAdapter@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":415800,"/size":0,"/vaddr":6442866744,"@id":"__imp_??1exception@@UEAA@XZ"}
-{"/rva":415408,"/size":0,"/vaddr":6442866352,"@id":"api-ms-win-dx-d3dkmt-l1-1-3_NULL_THUNK_DATA"}
+{"/rva":46832,"/size":0,"/vaddr":6442497776,"@id":"?GetParent@CDXGIBaseAdapter@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/procedure_size":186,"/rva":39744,"/size":186,"/vaddr":6442490688,"@id":"CDXGIAdapter::GetDesc1"}
+{"/rva":415816,"/size":0,"/vaddr":6442866760,"@id":"__imp_??1exception@@UEAA@XZ"}
+{"/procedure_size":44,"/rva":136958,"/size":44,"/vaddr":6442587902,"@id":"``eh vector destructor iterator''::`1'::fin$0"}
+{"/procedure_size":32,"/rva":129904,"/size":32,"/vaddr":6442580848,"@id":"`std::_List_alloc<0,std::_List_base_types<CDXGIFactory * __ptr64,std::allocator<CDXGIFactory * __ptr64> > >::_Buynode0'::`1'::catch$0"}
+{"/rva":415424,"/size":0,"/vaddr":6442866368,"@id":"api-ms-win-dx-d3dkmt-l1-1-3_NULL_THUNK_DATA"}

@@ -1,7 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":102612,"/size":104,"@id":"??0ProxyFlipInfo@CDXGISwapChain@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37388,"/size":24,"@id":"?DetermineThunkVersion@@YA?AW4DXGI_THUNKS_VERSION@@PEAUHINSTANCE__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":382812,"/size":224,"@id":"?LogSetColorSpace1ChangeEvent@CDXGITelemetryHelper@@QEAAXW4DXGI_COLOR_SPACE_TYPE@@_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":235464,"/size":244,"@id":"?_Reallocate@?$vector@UCallbackRecord@CDestructionNotifier@@V?$allocator@UCallbackRecord@CDestructionNotifier@@@std@@@std@@IEAAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37388,"/size":21,"@id":"?DetermineThunkVersion@@YA?AW4DXGI_THUNKS_VERSION@@PEAUHINSTANCE__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":383212,"/size":224,"@id":"?LogSetColorSpace1ChangeEvent@CDXGITelemetryHelper@@QEAAXW4DXGI_COLOR_SPACE_TYPE@@_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":235880,"/size":209,"@id":"?_Reallocate@?$vector@UCallbackRecord@CDestructionNotifier@@V?$allocator@UCallbackRecord@CDestructionNotifier@@@std@@@std@@IEAAX_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":115888,"/size":36,"@id":"?_Xlength_error@std@@YAXPEBD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":124980,"/size":133,"@id":"__imp_load_DCompositionCreateDevice3"}
 {"/cfg_edges":[],"/instructions":[],"/rva":122281,"/size":12,"@id":"__imp_load_StretchBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":322484,"/size":12,"@id":"`CDXGIFactory::EnumAdapterByLuid'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":376337,"/size":19,"@id":"`CDXGILightweightDevice::~CDXGILightweightDevice'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":130636,"/size":16,"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIFactory5>::~CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIFactory5>'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129532,"/size":27,"@id":"`NotificationRegistry::InsertNotificationRecord'::`1'::catch$0"}

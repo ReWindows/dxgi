@@ -3,4 +3,5 @@
 {"@id":"?OpenSharedResource1@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAJPEAXAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?OpenSharedResource1@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAJPEAXAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?ReleaseLock@?$CLockedIndirectFactoryChild@VCDXGIAdapter@@@@UEAAXXZ","symbol_ids":["?ReleaseLock@?$CLockedIndirectFactoryChild@VCDXGIAdapter@@@@UEAAXXZ"]}
 {"@id":"?ResizeBuffers@CDXGISwapChain@@WHI@EAAJIIIW4DXGI_FORMAT@@I@Z","symbol_ids":["?ResizeBuffers@CDXGISwapChain@@WHI@EAAJIIIW4DXGI_FORMAT@@I@Z"]}
+{"@id":"`IsCompatibleWithDevice'::`1'::dtor$0","symbol_ids":["`IsCompatibleWithDevice'::`1'::dtor$0"]}
 {"@id":"pow","symbol_ids":["pow"]}

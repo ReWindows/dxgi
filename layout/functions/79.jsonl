@@ -1,8 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":341708,"/size":16,"@id":"??1?$AutoHDC@PEAUHWND__@@@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":341388,"/size":16,"@id":"??1?$AutoHDC@PEAUHWND__@@@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":111380,"/size":40,"@id":"??1CCreateFullscreenSentinel@CDXGISwapChain@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":313424,"/size":104,"@id":"?CreateSurfaceInternal@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAJPEAUIDXGISwapChainInternal@@PEAUIUseCounted2@@PEAUIDXGISwapBufferInternal@@PEBUDXGI_SURFACE_DESC@@IIIIPEAXPEAPEAUIDXGIResource@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":364048,"/size":216,"@id":"?SetBackgroundColor@CDXGISwapChain@@UEAAJPEBU_D3DCOLORVALUE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":297764,"/size":176,"@id":"?equal_range@?$_Hash@V?$_Umap_traits@PEAUHWND__@@UDCompositionInfo@CLazyModule@@V?$_Uhash_compare@PEAUHWND__@@U?$hash@PEAUHWND__@@@std@@U?$equal_to@PEAUHWND__@@@3@@std@@V?$allocator@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@@5@$0A@@std@@@std@@QEAA?AU?$pair@V?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@@std@@@std@@@std@@V12@@2@AEBQEAUHWND__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":369444,"/size":88,"@id":"Template_p"}
-{"/cfg_edges":[],"/instructions":[],"/rva":237108,"/size":92,"@id":"Template_q"}
+{"/cfg_edges":[],"/instructions":[],"/rva":313104,"/size":104,"@id":"?CreateSurfaceInternal@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAJPEAUIDXGISwapChainInternal@@PEAUIUseCounted2@@PEAUIDXGISwapBufferInternal@@PEBUDXGI_SURFACE_DESC@@IIIIPEAXPEAPEAUIDXGIResource@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":363728,"/size":216,"@id":"?SetBackgroundColor@CDXGISwapChain@@UEAAJPEBU_D3DCOLORVALUE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":297444,"/size":176,"@id":"?equal_range@?$_Hash@V?$_Umap_traits@PEAUHWND__@@UDCompositionInfo@CLazyModule@@V?$_Uhash_compare@PEAUHWND__@@U?$hash@PEAUHWND__@@@std@@U?$equal_to@PEAUHWND__@@@3@@std@@V?$allocator@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@@5@$0A@@std@@@std@@QEAA?AU?$pair@V?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@@std@@@std@@@std@@V12@@2@AEBQEAUHWND__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":369124,"/size":88,"@id":"Template_p"}
+{"/cfg_edges":[],"/instructions":[],"/rva":237524,"/size":92,"@id":"Template_q"}
 {"/cfg_edges":[],"/instructions":[],"/rva":123443,"/size":12,"@id":"__imp_load_IsWindowVisible"}
+{"/cfg_edges":[],"/instructions":[],"/rva":134212,"/size":19,"@id":"`CDXGISwapChain::~CDXGISwapChain'::`1'::dtor$5"}

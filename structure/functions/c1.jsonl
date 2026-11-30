@@ -6,3 +6,5 @@
 {"@id":"?StringCbCatA@@YAJPEAD_KPEBD@Z","symbol_ids":["?StringCbCatA@@YAJPEAD_KPEBD@Z"]}
 {"@id":"?_Reserve@?$vector@UCDXGIEnumeratedMode@@V?$allocator@UCDXGIEnumeratedMode@@@std@@@std@@IEAAX_K@Z","symbol_ids":["?_Reserve@?$vector@UCDXGIEnumeratedMode@@V?$allocator@UCDXGIEnumeratedMode@@@std@@@std@@IEAAX_K@Z"]}
 {"@id":"DXGIReportAdapterConfiguration","symbol_ids":["DXGIReportAdapterConfiguration"]}
+{"@id":"`CDXGIAdapter::RegisterVideoMemoryBudgetChangeNotificationEvent'::`1'::catch$2","symbol_ids":["`CDXGIAdapter::RegisterVideoMemoryBudgetChangeNotificationEvent'::`1'::catch$2"]}
+{"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIOutput6>::SetPrivateDataHelper'::`1'::catch$11","symbol_ids":["`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIOutput6>::SetPrivateDataHelper'::`1'::catch$11"]}

@@ -1,8 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":36996,"/size":120,"@id":"??1CDestructionNotifier@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":68032,"/size":560,"@id":"?ComposePartialPresentation@CDXGISwapChain@@QEAAJAEAU_D3DKMT_DIRTYREGIONS@@KAEAIIPEBUtagRECT@@PEBUDXGI_SCROLL_RECT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":378340,"/size":76,"@id":"?DXGICreateLightweightDeviceForAdapter@@YAJPEAUIDXGIAdapter@@PEAPEAUIDXGILightweightDevice@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":14528,"/size":192,"@id":"?GetDesc1@CDXGISwapChain@@UEAAJPEAUDXGI_SWAP_CHAIN_DESC1@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":68032,"/size":558,"@id":"?ComposePartialPresentation@CDXGISwapChain@@QEAAJAEAU_D3DKMT_DIRTYREGIONS@@KAEAIIPEBUtagRECT@@PEBUDXGI_SCROLL_RECT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":378020,"/size":32,"@id":"?DXGICreateLightweightDeviceForAdapter@@YAJPEAUIDXGIAdapter@@PEAPEAUIDXGILightweightDevice@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14528,"/size":178,"@id":"?GetDesc1@CDXGISwapChain@@UEAAJPEAUDXGI_SWAP_CHAIN_DESC1@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":15552,"/size":176,"@id":"?GetFrameLatencyWaitableObject@CDXGISwapChain@@UEAAPEAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":280592,"/size":200,"@id":"?GetMonitorRect@CDXGIOutput@@QEAAXPEAUtagRECT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":281008,"/size":200,"@id":"?GetMonitorRect@CDXGIOutput@@QEAAXPEAUtagRECT@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":19556,"/size":164,"@id":"?IsProcessDWM@@YAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":107996,"/size":152,"@id":"?ReleaseHybridFSSurfaces@CDXGISwapChain@@AEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":107996,"/size":150,"@id":"?ReleaseHybridFSSurfaces@CDXGISwapChain@@AEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":292176,"/size":12,"@id":"`CLazyModule::ETWRundown'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":261524,"/size":12,"@id":"`ConvertingRotatingStretchBlt'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":254624,"/size":117,"@id":"std::remove_if<std::_Vector_iterator<std::_Vector_val<std::_Simple_types<CDXGIEnumeratedMode> > >,<lambda_f95ccdc2c920af50f5d8092d5a692460> >"}

@@ -6,3 +6,6 @@
 {"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@WKI@EAAKXZ","symbol_ids":["?Release@?$CComObject@VCDXGIFactory@@@ATL@@WKI@EAAKXZ"]}
 {"@id":"?_Reallocate@?$vector@U_D3DKMT_ADAPTERINFO@@V?$allocator@U_D3DKMT_ADAPTERINFO@@@std@@@std@@IEAAX_K@Z","symbol_ids":["?_Reallocate@?$vector@U_D3DKMT_ADAPTERINFO@@V?$allocator@U_D3DKMT_ADAPTERINFO@@@std@@@std@@IEAAX_K@Z"]}
 {"@id":"Template_ppF6","symbol_ids":["Template_ppF6"]}
+{"@id":"`CDXGIFactory::CreateSwapChainDWMImpl'::`1'::dtor$1","symbol_ids":["`CDXGIFactory::CreateSwapChainDWMImpl'::`1'::dtor$1"]}
+{"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIOutput6>::SetPrivateDataHelper'::`1'::dtor$2","symbol_ids":["`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIOutput6>::SetPrivateDataHelper'::`1'::dtor$2"]}
+{"@id":"`CDXGIOutputDuplication::Initialize'::`1'::dtor$3","symbol_ids":["`CDXGIOutputDuplication::Initialize'::`1'::dtor$3"]}

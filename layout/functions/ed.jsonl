@@ -1,5 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":241600,"/size":172,"@id":"??$StretchScanline@$0BI@$0FH@@@YAXPEAEII0II@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":256492,"/size":224,"@id":"??0CETWEvent_IDXGIOutput_SetGammaControl@@QEAA@PEAXPEBUDXGI_GAMMA_CONTROL@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":306280,"/size":100,"@id":"??1?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@UEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":220716,"/size":8,"@id":"??1?$auto_ptr@V?$CDXGIIUnknownNotifier@VCDXGISwapChain@@VCDXGIFactory@@@@@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":242016,"/size":172,"@id":"??$StretchScanline@$0BI@$0FH@@@YAXPEAEII0II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":256908,"/size":224,"@id":"??0CETWEvent_IDXGIOutput_SetGammaControl@@QEAA@PEAXPEBUDXGI_GAMMA_CONTROL@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":305960,"/size":87,"@id":"??1?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@UEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":220764,"/size":8,"@id":"??1?$auto_ptr@V?$CDXGIIUnknownNotifier@VCDXGISwapChain@@VCDXGIFactory@@@@@std@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":128256,"/size":16,"@id":"?Release@?$CMTUseCountedObject@VCDXGISwapChain@@@@WHI@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":276822,"/size":12,"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":134711,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$13"}
+{"/cfg_edges":[],"/instructions":[],"/rva":312590,"/size":34,"@id":"`CMTUseCountedObject<CDXGIIndirectSwapChain>::CreateInstance'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":383590,"/size":23,"@id":"`std::_Uninit_move<std::pair<unsigned int,SOutputDesc> * __ptr64,std::pair<unsigned int,SOutputDesc> * __ptr64,std::allocator<std::pair<unsigned int,SOutputDesc> >,std::pair<unsigned int,SOutputDesc> >'::`1'::catch$0"}

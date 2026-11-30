@@ -3,3 +3,6 @@
 {"@id":"?SetPrivateDataInterface@CDXGIFactory@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z","symbol_ids":["?SetPrivateDataInterface@CDXGIFactory@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"]}
 {"@id":"?UCAddUse@?$CUseCountedObject@V?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@UEAAKXZ","symbol_ids":["?UCAddUse@?$CUseCountedObject@V?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@UEAAKXZ"]}
 {"@id":"DXGIGetDebugInterface1","symbol_ids":["DXGIGetDebugInterface1"]}
+{"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$5","symbol_ids":["`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$5"]}
+{"@id":"`CLazyModule::InsertSwapChain'::`1'::catch$0","symbol_ids":["`CLazyModule::InsertSwapChain'::`1'::catch$0"]}
+{"@id":"`dynamic atexit destructor for 'g_Module''","symbol_ids":["`dynamic atexit destructor for 'g_Module''"]}

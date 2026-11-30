@@ -1,8 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":290240,"/size":176,"@id":"??_ECModule@@UEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":79508,"/size":2388,"@id":"?CreateBuffers@CDXGISwapChain@@IEAAXPEAVCDXGIOutput@@PEBIPEBQEAUIUnknown@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":346764,"/size":1796,"@id":"?CreateHybridFSSurfaces@CDXGISwapChain@@AEAAJIIAEAUBACK_BUFFER_DESC@@AEAVCDDI_PRIMARY_DESC@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":330996,"/size":676,"@id":"?OnAltEnter@CDXGIFactory@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":335888,"/size":64,"@id":"?QueryInterface@InterfaceAndModuleRef@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":339300,"/size":1092,"@id":"?_Insert_n@?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@IEAA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@USAdapterDesc@@@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@USAdapterDesc@@@std@@@std@@@2@_KAEBUSAdapterDesc@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":286780,"/size":180,"@id":"?make@float16@@SA?AV1@PEBM@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":289920,"/size":176,"@id":"??_ECModule@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":79508,"/size":2386,"@id":"?CreateBuffers@CDXGISwapChain@@IEAAXPEAVCDXGIOutput@@PEBIPEBQEAUIUnknown@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":346444,"/size":1688,"@id":"?CreateHybridFSSurfaces@CDXGISwapChain@@AEAAJIIAEAUBACK_BUFFER_DESC@@AEAVCDDI_PRIMARY_DESC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":330676,"/size":602,"@id":"?OnAltEnter@CDXGIFactory@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":335568,"/size":64,"@id":"?QueryInterface@InterfaceAndModuleRef@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":338980,"/size":882,"@id":"?_Insert_n@?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@IEAA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@USAdapterDesc@@@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@USAdapterDesc@@@std@@@std@@@2@_KAEBUSAdapterDesc@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":286460,"/size":180,"@id":"?make@float16@@SA?AV1@PEBM@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":125144,"/size":16,"@id":"DllMain"}
+{"/cfg_edges":[],"/instructions":[],"/rva":131029,"/size":16,"@id":"`CDestructionNotifier::~CDestructionNotifier'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":253840,"/size":23,"@id":"`std::_Uninit_move<CDXGIEnumeratedMode * __ptr64,CDXGIEnumeratedMode * __ptr64,std::allocator<CDXGIEnumeratedMode>,CDXGIEnumeratedMode>'::`1'::catch$0"}

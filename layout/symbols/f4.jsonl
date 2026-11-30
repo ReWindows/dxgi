@@ -1,10 +1,13 @@
-{"/rva":422272,"/size":0,"/vaddr":6442873216,"@id":"??_C@_0BP@IBBILBEC@D3DKMTOpenResourceFromNtHandle?$AA@"}
-{"/rva":424416,"/size":0,"/vaddr":6442875360,"@id":"??_C@_0CB@GKCGDMFP@D3DKMTWaitForVerticalBlankEvent2@"}
+{"/rva":422288,"/size":0,"/vaddr":6442873232,"@id":"??_C@_0BP@IBBILBEC@D3DKMTOpenResourceFromNtHandle?$AA@"}
+{"/rva":424432,"/size":0,"/vaddr":6442875376,"@id":"??_C@_0CB@GKCGDMFP@D3DKMTWaitForVerticalBlankEvent2@"}
 {"/rva":532816,"/size":0,"/vaddr":6442983760,"@id":"??_R0?AVout_of_range@std@@@8"}
-{"/rva":297028,"/size":0,"/vaddr":6442747972,"@id":"?_Reallocate@?$vector@PEAVCDXGIFactory@@V?$allocator@PEAVCDXGIFactory@@@std@@@std@@IEAAX_K@Z"}
-{"/rva":430568,"/size":0,"/vaddr":6442881512,"@id":"WNF_DX_STEREO_CONFIG"}
-{"/rva":517704,"/size":0,"/vaddr":6442968648,"@id":"_TI3?AVlength_error@std@@"}
+{"/rva":296708,"/size":0,"/vaddr":6442747652,"@id":"?_Reallocate@?$vector@PEAVCDXGIFactory@@V?$allocator@PEAVCDXGIFactory@@@std@@@std@@IEAAX_K@Z"}
+{"/rva":430600,"/size":0,"/vaddr":6442881544,"@id":"WNF_DX_STEREO_CONFIG"}
+{"/rva":517720,"/size":0,"/vaddr":6442968664,"@id":"_TI3?AVlength_error@std@@"}
 {"/rva":122909,"/size":12,"/vaddr":6442573853,"@id":"__imp_load_TranslateMessage"}
-{"/rva":415760,"/size":0,"/vaddr":6442866704,"@id":"__imp_malloc"}
-{"/rva":459696,"/size":0,"/vaddr":6442910640,"@id":"__real@437f0000"}
+{"/rva":415776,"/size":0,"/vaddr":6442866720,"@id":"__imp_malloc"}
+{"/rva":459712,"/size":0,"/vaddr":6442910656,"@id":"__real@437f0000"}
 {"/rva":122015,"/size":0,"/vaddr":6442572959,"@id":"__tailMerge_ext_ms_win_rtcore_gdi_devcaps_l1_1_0_dll"}
+{"/procedure_size":37,"/rva":238576,"/size":37,"/vaddr":6442689520,"@id":"`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC1>'::`1'::catch$2"}
+{"/procedure_size":32,"/rva":280942,"/size":32,"/vaddr":6442731886,"@id":"`CDXGIOutput::GetModeList'::`1'::catch$0"}
+{"/procedure_size":23,"/rva":129968,"/size":23,"/vaddr":6442580912,"@id":"`std::vector<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<SGuid const ,CPrivateData> > > >,std::_Wrap_alloc<std::allocator<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<SGuid const ,CPrivateData> > > > > > >::_Insert_n'::`1'::catch$1"}

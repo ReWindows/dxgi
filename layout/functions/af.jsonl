@@ -1,5 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":357628,"/size":92,"@id":"?IsRectInSize@@YA_NPEBUtagRECT@@II@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":21040,"/size":48,"@id":"?Notify@NotificationRecord@NotificationRegistry@@QEBA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":357308,"/size":92,"@id":"?IsRectInSize@@YA_NPEBUtagRECT@@II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21040,"/size":45,"@id":"?Notify@NotificationRecord@NotificationRegistry@@QEBA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":28820,"/size":104,"@id":"?StringCchCopyA@@YAJPEAD_KPEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":296176,"/size":324,"@id":"?_Copy@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAX_K0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":286664,"/size":52,"@id":"?gammaToLinear@@YAMM@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":295856,"/size":235,"@id":"?_Copy@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAX_K0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":286344,"/size":52,"@id":"?gammaToLinear@@YAMM@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":135897,"/size":12,"@id":"`CDXGIFactory::CreateSwapChainDWMImpl'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":228470,"/size":12,"@id":"`CDXGIOutputDuplication::Initialize'::`1'::dtor$4"}

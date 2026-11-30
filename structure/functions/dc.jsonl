@@ -1,3 +1,8 @@
 {"@id":"??$_Unguarded_partition@PEAUSAdapterDesc@@@std@@YA?AU?$pair@PEAUSAdapterDesc@@PEAU1@@0@PEAUSAdapterDesc@@0@Z","symbol_ids":["??$_Unguarded_partition@PEAUSAdapterDesc@@@std@@YA?AU?$pair@PEAUSAdapterDesc@@PEAU1@@0@PEAUSAdapterDesc@@0@Z"]}
 {"@id":"?QueryInterface@?$CComObject@VCDXGIOutput@@@ATL@@WII@EAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@?$CComObject@VCDXGIOutput@@@ATL@@WII@EAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?UCEstablishCyclicReferences@CPublicUseCountWatcher@@UEAAXXZ","symbol_ids":["?UCEstablishCyclicReferences@CPublicUseCountWatcher@@UEAAXXZ"]}
+{"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$6","symbol_ids":["`CDXGIFactory::CDXGIFactory'::`1'::dtor$6"]}
+{"@id":"`CDXGIFactory::MakeWindowAssociation'::`1'::dtor$2","symbol_ids":["`CDXGIFactory::MakeWindowAssociation'::`1'::dtor$2"]}
+{"@id":"`std::_Tree_alloc<0,std::_Tree_base_types<std::pair<_LUID const ,bool>,std::allocator<std::pair<_LUID const ,bool> > > >::_Buyheadnode'::`1'::catch$0","symbol_ids":["`std::_Tree_alloc<0,std::_Tree_base_types<std::pair<_LUID const ,bool>,std::allocator<std::pair<_LUID const ,bool> > > >::_Buyheadnode'::`1'::catch$0"]}
+{"@id":"`std::vector<_D3DKMT_ADAPTERINFO,std::allocator<_D3DKMT_ADAPTERINFO> >::resize'::`1'::catch$0","symbol_ids":["`std::vector<_D3DKMT_ADAPTERINFO,std::allocator<_D3DKMT_ADAPTERINFO> >::resize'::`1'::catch$0"]}
+{"@id":"`std::vector<std::pair<unsigned int,SOutputDesc>,std::allocator<std::pair<unsigned int,SOutputDesc> > >::_Reallocate'::`1'::catch$0","symbol_ids":["`std::vector<std::pair<unsigned int,SOutputDesc>,std::allocator<std::pair<unsigned int,SOutputDesc> > >::_Reallocate'::`1'::catch$0"]}

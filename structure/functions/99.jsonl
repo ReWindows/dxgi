@@ -1,7 +1,10 @@
-{"@id":"??0CAtlWinModule@ATL@@QEAA@XZ","symbol_ids":["??0CAtlWinModule@ATL@@QEAA@XZ"]}
-{"@id":"??0CModule@@QEAA@XZ","symbol_ids":["??0CModule@@QEAA@XZ"]}
-{"@id":"??1CETWEvent_IDXGIFactory_CreateSoftwareAdapter@@QEAA@XZ","symbol_ids":["??1CETWEvent_IDXGIFactory_CreateSoftwareAdapter@@QEAA@XZ"]}
+{"@id":"??0CAtlWinModule@ATL@@QEAA@XZ","symbol_ids":["??0CAtlWinModule@ATL@@QEAA@XZ","ATL::CAtlWinModule::CAtlWinModule"]}
+{"@id":"??0CModule@@QEAA@XZ","symbol_ids":["??0CModule@@QEAA@XZ","CModule::CModule"]}
+{"@id":"??1CETWEvent_IDXGIFactory_CreateSoftwareAdapter@@QEAA@XZ","symbol_ids":["??1CETWEvent_IDXGIFactory_CreateSoftwareAdapter@@QEAA@XZ","CETWEvent_IDXGIFactory_CreateSoftwareAdapter::~CETWEvent_IDXGIFactory_CreateSoftwareAdapter"]}
 {"@id":"?AddRef@?$CMTUseCountedObject@VCDXGISwapChain@@@@WJA@EAAKXZ","symbol_ids":["?AddRef@?$CMTUseCountedObject@VCDXGISwapChain@@@@WJA@EAAKXZ"]}
 {"@id":"?GetFramePointerShape@CDXGIOutputDuplication@@UEAAJIPEAXPEAIPEAUDXGI_OUTDUPL_POINTER_SHAPE_INFO@@@Z","symbol_ids":["?GetFramePointerShape@CDXGIOutputDuplication@@UEAAJIPEAXPEAIPEAUDXGI_OUTDUPL_POINTER_SHAPE_INFO@@@Z"]}
 {"@id":"?IsD3D10Level9@@YA_NPEAUHINSTANCE__@@@Z","symbol_ids":["?IsD3D10Level9@@YA_NPEAUHINSTANCE__@@@Z"]}
-{"@id":"?PresentImpl@CDXGISwapChain@@QEAAJPEBUSPresentArgs@@IPEBUtagRECT@@IPEBUDXGI_SCROLL_RECT@@PEAUIDXGIResource@@@Z","symbol_ids":["?PresentImpl@CDXGISwapChain@@QEAAJPEBUSPresentArgs@@IPEBUtagRECT@@IPEBUDXGI_SCROLL_RECT@@PEAUIDXGIResource@@@Z"]}
+{"@id":"?PresentImpl@CDXGISwapChain@@QEAAJPEBUSPresentArgs@@IPEBUtagRECT@@IPEBUDXGI_SCROLL_RECT@@PEAUIDXGIResource@@@Z","symbol_ids":["?PresentImpl@CDXGISwapChain@@QEAAJPEBUSPresentArgs@@IPEBUtagRECT@@IPEBUDXGI_SCROLL_RECT@@PEAUIDXGIResource@@@Z","CDXGISwapChain::PresentImpl"]}
+{"@id":"`CDXGIOutput::GetDisplaySurfaceDataForDIB'::`1'::catch$3","symbol_ids":["`CDXGIOutput::GetDisplaySurfaceDataForDIB'::`1'::catch$3"]}
+{"@id":"`FullscreenWatchdogThreadWorker'::`1'::dtor$1","symbol_ids":["`FullscreenWatchdogThreadWorker'::`1'::dtor$1"]}
+{"@id":"`StereoModuleData::EvalAvailability'::`1'::dtor$0","symbol_ids":["`StereoModuleData::EvalAvailability'::`1'::dtor$0"]}

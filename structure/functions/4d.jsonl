@@ -1,8 +1,10 @@
 {"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0MAAAAAAN@@@V?$Valid@$0MAAAACLG@@@V?$Valid@$0MAAAAABH@@@V?$Valid@$0MAAAACCF@@@V?$Valid@$0MAAAAACD@@@V?$Valid@$0MAAAAALL@@@VNoOp@@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@@@@@YAII@Z","symbol_ids":["??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0MAAAAAAN@@@V?$Valid@$0MAAAACLG@@@V?$Valid@$0MAAAAABH@@@V?$Valid@$0MAAAACCF@@@V?$Valid@$0MAAAAACD@@@V?$Valid@$0MAAAAALL@@@VNoOp@@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@@@@@YAII@Z"]}
-{"@id":"??0GameConfigStore@@QEAA@XZ","symbol_ids":["??0GameConfigStore@@QEAA@XZ"]}
+{"@id":"??0GameConfigStore@@QEAA@XZ","symbol_ids":["??0GameConfigStore@@QEAA@XZ","GameConfigStore::GameConfigStore"]}
 {"@id":"??1?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@UEAA@XZ","symbol_ids":["??1?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@UEAA@XZ"]}
 {"@id":"??1CMapHelper@@QEAA@XZ","symbol_ids":["??1CMapHelper@@QEAA@XZ"]}
 {"@id":"?CreateIndirectSwapChain@CDXGIFactory@@UEAAJPEAUIDXGIDevice@@KPEAPEAUIDXGIResource@@PEAXW4DXGI_INTERNAL_INDIRECT_SWAP_CHAIN_FLAG@@PEBU_SECURITY_ATTRIBUTES@@KPEBGPEAPEAXPEAPEAUIDXGIIndirectSwapChain@@@Z","symbol_ids":["?CreateIndirectSwapChain@CDXGIFactory@@UEAAJPEAUIDXGIDevice@@KPEAPEAUIDXGIResource@@PEAXW4DXGI_INTERNAL_INDIRECT_SWAP_CHAIN_FLAG@@PEBU_SECURITY_ATTRIBUTES@@KPEBGPEAPEAXPEAPEAUIDXGIIndirectSwapChain@@@Z"]}
 {"@id":"?GetFrameStatisticsTest@CDXGISwapChain@@UEAAJPEAUDXGI_FRAME_STATISTICS_TEST@@@Z","symbol_ids":["?GetFrameStatisticsTest@CDXGISwapChain@@UEAAJPEAUDXGI_FRAME_STATISTICS_TEST@@@Z"]}
 {"@id":"?SDKLoadLibraryW@CModule@@QEAAPEAUHINSTANCE__@@PEBG@Z","symbol_ids":["?SDKLoadLibraryW@CModule@@QEAAPEAUHINSTANCE__@@PEBG@Z"]}
 {"@id":"?SetForOutput@CDXGIIndirectSwapChain@@QEAAJPEAUIDXGIOutput@@PEAUIUnknown@@@Z","symbol_ids":["?SetForOutput@CDXGIIndirectSwapChain@@QEAAJPEAUIDXGIOutput@@PEAUIUnknown@@@Z"]}
+{"@id":"`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$1","symbol_ids":["`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$1"]}
+{"@id":"`std::_Uninit_def_fill_n<_D3DKMT_ADAPTERINFO * __ptr64,unsigned __int64,std::allocator<_D3DKMT_ADAPTERINFO>,_D3DKMT_ADAPTERINFO>'::`1'::catch$0","symbol_ids":["`std::_Uninit_def_fill_n<_D3DKMT_ADAPTERINFO * __ptr64,unsigned __int64,std::allocator<_D3DKMT_ADAPTERINFO>,_D3DKMT_ADAPTERINFO>'::`1'::catch$0"]}

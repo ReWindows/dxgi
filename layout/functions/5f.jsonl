@@ -1,4 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":217404,"/size":160,"@id":"?CheckExclusiveOwnership@CDXGIOutput@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":217452,"/size":160,"@id":"?CheckExclusiveOwnership@CDXGIOutput@@QEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":118736,"/size":84,"@id":"?__ArrayUnwind@@YAXPEAX_KHP6AX0@Z@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":116576,"/size":16,"@id":"?default_error_condition@error_category@std@@UEBA?AVerror_condition@2@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":123564,"/size":12,"@id":"__imp_load_CallNextHookEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":321999,"/size":12,"@id":"`CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList>::EnsureChildDevice'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":385575,"/size":37,"@id":"`CDXGI2Factory::CreateDisplaySwapChain'::`1'::catch$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":135302,"/size":37,"@id":"`CDXGIOutput::CheckOverlayColorSpaceSupport'::`1'::catch$2"}

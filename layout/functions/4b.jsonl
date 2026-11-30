@@ -1,8 +1,16 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":253920,"/size":52,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0MAAAAAAN@@@V?$Valid@$0MAAAACLG@@@VNoOp@@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@@@@@YAII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":255296,"/size":264,"@id":"??0CETWEvent_IDXGIOutput_GetDisplayModeList@@QEAA@PEAXW4DXGI_FORMAT@@IPEBIPEBUDXGI_MODE_DESC@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":310932,"/size":84,"@id":"?CommandListSubmitted@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@AEAAXIW4QueueType@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":7500,"/size":196,"@id":"?CreatePresentLimitSemaphore@@YAJPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48644,"/size":52,"@id":"?GetDXGIColorSpaceFromDDIColorSpace@@YA?AW4DXGI_COLOR_SPACE_TYPE@@W4D3DDDI_COLOR_SPACE_TYPE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":254336,"/size":52,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0MAAAAAAN@@@V?$Valid@$0MAAAACLG@@@VNoOp@@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@@@@@YAII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":255712,"/size":264,"@id":"??0CETWEvent_IDXGIOutput_GetDisplayModeList@@QEAA@PEAXW4DXGI_FORMAT@@IPEBIPEBUDXGI_MODE_DESC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":310612,"/size":84,"@id":"?CommandListSubmitted@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@AEAAXIW4QueueType@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7500,"/size":194,"@id":"?CreatePresentLimitSemaphore@@YAJPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48644,"/size":49,"@id":"?GetDXGIColorSpaceFromDDIColorSpace@@YA?AW4DXGI_COLOR_SPACE_TYPE@@W4D3DDDI_COLOR_SPACE_TYPE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":26376,"/size":176,"@id":"?_Reallocate@?$vector@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@std@@U?$_Wrap_alloc@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@std@@@std@@@2@@std@@IEAAX_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":118556,"/size":36,"@id":"__CxxFrameHandler3"}
 {"/cfg_edges":[],"/instructions":[],"/rva":125504,"/size":16,"@id":"__guard_ss_verify_sp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132461,"/size":19,"@id":"`CDXGIFactory::~CDXGIFactory'::`1'::dtor$9"}
+{"/cfg_edges":[],"/instructions":[],"/rva":349417,"/size":12,"@id":"`CDXGISwapChain::CreateProxyFlipHelper'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128863,"/size":12,"@id":"`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::dtor$5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":134112,"/size":12,"@id":"`CDXGISwapChain::ValidatePresent'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":292152,"/size":12,"@id":"`CLazyModule::ETWRundown'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":304151,"/size":12,"@id":"`CMTUseCountedObject<CDXGIIndirectSwapChain>::CMTUseCountedObject<CDXGIIndirectSwapChain>'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":302357,"/size":12,"@id":"`std::_Unguarded_partition<SAdapterDesc * __ptr64>'::`1'::dtor$5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":302656,"/size":28,"@id":"`std::_Uninit_fill_n<SAdapterDesc * __ptr64,unsigned __int64,SAdapterDesc,std::allocator<SAdapterDesc>,SAdapterDesc>'::`1'::dtor$0"}

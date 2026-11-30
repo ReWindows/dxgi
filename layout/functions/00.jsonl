@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":94292,"/size":332,"@id":"??0?$CMTUseCountedObject@VCDXGISwapChain@@@@QEAA@PEAXAEBUTConstructorArgs@CDXGISwapChain@@PEAUILockOwner@@AEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":94292,"/size":326,"@id":"??0?$CMTUseCountedObject@VCDXGISwapChain@@@@QEAA@PEAXAEBUTConstructorArgs@CDXGISwapChain@@PEAUILockOwner@@AEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":19244,"/size":72,"@id":"??1GameConfigStore@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":112508,"/size":1892,"@id":"?PresentMultiplaneOverlayInternal@CDXGISwapChain@@QEAAJPEBUSPresentArgs@@W4DXGI_HDR_METADATA_TYPE@@PEBXIPEBU_DXGI_PRESENT_MULTIPLANE_OVERLAY@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":374880,"/size":128,"@id":"?UnregisterVideoMemoryBudgetChangeNotification@CDXGIAdapter@@UEAAXK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":112508,"/size":1885,"@id":"?PresentMultiplaneOverlayInternal@CDXGISwapChain@@QEAAJPEBUSPresentArgs@@W4DXGI_HDR_METADATA_TYPE@@PEBXIPEBU_DXGI_PRESENT_MULTIPLANE_OVERLAY@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":374560,"/size":128,"@id":"?UnregisterVideoMemoryBudgetChangeNotification@CDXGIAdapter@@UEAAXK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":101616,"/size":88,"@id":"_TlgEnableCallback"}

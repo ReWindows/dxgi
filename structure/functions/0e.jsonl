@@ -1,4 +1,8 @@
 {"@id":"??$EqualDMF@$01@@YA_NAEBVCDXGIModeDesc@@0@Z","symbol_ids":["??$EqualDMF@$01@@YA_NAEBVCDXGIModeDesc@@0@Z"]}
 {"@id":"?HardwareContentProtectionTeardownCallback@@YAJU_WNF_STATE_NAME@@KPEAU_WNF_TYPE_ID@@PEAXPEBXK@Z","symbol_ids":["?HardwareContentProtectionTeardownCallback@@YAJU_WNF_STATE_NAME@@KPEAU_WNF_TYPE_ID@@PEAXPEBXK@Z"]}
 {"@id":"?InitCrossAdapterFence@CDXGISwapChain@@AEAAJAEAUCrossAdapterFence@1@@Z","symbol_ids":["?InitCrossAdapterFence@CDXGISwapChain@@AEAAJAEAUCrossAdapterFence@1@@Z"]}
-{"@id":"?OpenKernelHandle@CDXGIAdapter@@UEAAJPEAPEAX@Z","symbol_ids":["?OpenKernelHandle@CDXGIAdapter@@UEAAJPEAPEAX@Z"]}
+{"@id":"?OpenKernelHandle@CDXGIAdapter@@UEAAJPEAPEAX@Z","symbol_ids":["?OpenKernelHandle@CDXGIAdapter@@UEAAJPEAPEAX@Z","CDXGIAdapter::OpenKernelHandle"]}
+{"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$1","symbol_ids":["`CDXGIFactory::CDXGIFactory'::`1'::dtor$1"]}
+{"@id":"`CDXGIFactory::CreateSwapChainForHwndImpl'::`1'::dtor$4","symbol_ids":["`CDXGIFactory::CreateSwapChainForHwndImpl'::`1'::dtor$4"]}
+{"@id":"`CDXGIFactory::CreateSwapChainImpl'::`1'::dtor$0","symbol_ids":["`CDXGIFactory::CreateSwapChainImpl'::`1'::dtor$0"]}
+{"@id":"`std::_Unguarded_partition<SAdapterDesc * __ptr64>'::`1'::dtor$1","symbol_ids":["`std::_Unguarded_partition<SAdapterDesc * __ptr64>'::`1'::dtor$1"]}

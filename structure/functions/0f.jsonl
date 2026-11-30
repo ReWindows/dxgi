@@ -6,3 +6,7 @@
 {"@id":"?WatchdogThreadWindowProc@@YA_JPEAUHWND__@@I_K_J@Z","symbol_ids":["?WatchdogThreadWindowProc@@YA_JPEAUHWND__@@I_K_J@Z"]}
 {"@id":"ApiSetQueryApiSetPresence","symbol_ids":["ApiSetQueryApiSetPresence"]}
 {"@id":"__imp_load_UnionRect","symbol_ids":["__imp_load_UnionRect"]}
+{"@id":"`CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList>::ExecuteVistaBlt'::`1'::dtor$0","symbol_ids":["`CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList>::ExecuteVistaBlt'::`1'::dtor$0"]}
+{"@id":"`CDXGISwapChain::~CDXGISwapChain'::`1'::dtor$7","symbol_ids":["`CDXGISwapChain::~CDXGISwapChain'::`1'::dtor$7"]}
+{"@id":"`dynamic initializer for 'std::_Error_objects<int>::_Generic_object''","symbol_ids":["`dynamic initializer for 'std::_Error_objects<int>::_Generic_object''"]}
+{"@id":"`std::_List_alloc<0,std::_List_base_types<CDXGIOutput * __ptr64,std::allocator<CDXGIOutput * __ptr64> > >::_Buynode0'::`1'::catch$0","symbol_ids":["`std::_List_alloc<0,std::_List_base_types<CDXGIOutput * __ptr64,std::allocator<CDXGIOutput * __ptr64> > >::_Buynode0'::`1'::catch$0"]}

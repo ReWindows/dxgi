@@ -2,3 +2,6 @@
 {"@id":"?__ArrayUnwind@@YAXPEAX_KHP6AX0@Z@Z","symbol_ids":["?__ArrayUnwind@@YAXPEAX_KHP6AX0@Z@Z"]}
 {"@id":"?default_error_condition@error_category@std@@UEBA?AVerror_condition@2@H@Z","symbol_ids":["?default_error_condition@error_category@std@@UEBA?AVerror_condition@2@H@Z"]}
 {"@id":"__imp_load_CallNextHookEx","symbol_ids":["__imp_load_CallNextHookEx"]}
+{"@id":"`CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList>::EnsureChildDevice'::`1'::dtor$3","symbol_ids":["`CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList>::EnsureChildDevice'::`1'::dtor$3"]}
+{"@id":"`CDXGI2Factory::CreateDisplaySwapChain'::`1'::catch$3","symbol_ids":["`CDXGI2Factory::CreateDisplaySwapChain'::`1'::catch$3"]}
+{"@id":"`CDXGIOutput::CheckOverlayColorSpaceSupport'::`1'::catch$2","symbol_ids":["`CDXGIOutput::CheckOverlayColorSpaceSupport'::`1'::catch$2"]}

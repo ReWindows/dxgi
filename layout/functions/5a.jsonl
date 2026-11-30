@@ -1,8 +1,17 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":383968,"/size":100,"@id":"??1?$CComObject@VCDXGI2Factory@@@ATL@@UEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":290656,"/size":32,"@id":"?AddCommonRGSReplacements@?$CAtlModuleT@VCModule@@@ATL@@UEAAJPEAUIRegistrarBase@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":389952,"/size":140,"@id":"?CreateProxyWindow@ProxyWindow@@QEAAXAEBUtagRECT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":111824,"/size":332,"@id":"?CreateSwapChain@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC@@PEAUIDXGIOutput@@PEAPEAUIDXGISwapChainDWM@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":357828,"/size":36,"@id":"?IsTemporaryMonoSupportedImpl@CDXGISwapChain@@QEAAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":66792,"/size":128,"@id":"?PrepareResizeBuffers@CDXGISwapChain@@QEAAXIIIW4DXGI_FORMAT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":372096,"/size":128,"@id":"Template_pqt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":384368,"/size":86,"@id":"??1?$CComObject@VCDXGI2Factory@@@ATL@@UEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":290336,"/size":32,"@id":"?AddCommonRGSReplacements@?$CAtlModuleT@VCModule@@@ATL@@UEAAJPEAUIRegistrarBase@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":390352,"/size":140,"@id":"?CreateProxyWindow@ProxyWindow@@QEAAXAEBUtagRECT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":111824,"/size":330,"@id":"?CreateSwapChain@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC@@PEAUIDXGIOutput@@PEAPEAUIDXGISwapChainDWM@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":357508,"/size":36,"@id":"?IsTemporaryMonoSupportedImpl@CDXGISwapChain@@QEAAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":66792,"/size":127,"@id":"?PrepareResizeBuffers@CDXGISwapChain@@QEAAXIIIW4DXGI_FORMAT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":371660,"/size":128,"@id":"Template_pqt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":123576,"/size":12,"@id":"__imp_load_GetAncestor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":130804,"/size":27,"@id":"`ATL::CComObject<CDXGIFactory>::CreateInstance'::`1'::catch$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":332602,"/size":45,"@id":"`CDXGIFactory::OnPrintScreen'::`1'::catch$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":379894,"/size":12,"@id":"`CDXGIIndirectSwapChain::Open'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":130755,"/size":37,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIAdapter4>::SetPrivateDataHelper'::`1'::catch$12"}
+{"/cfg_edges":[],"/instructions":[],"/rva":235368,"/size":37,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIOutput6>::SetPrivateDataHelper'::`1'::catch$12"}
+{"/cfg_edges":[],"/instructions":[],"/rva":134531,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$7"}
+{"/cfg_edges":[],"/instructions":[],"/rva":366428,"/size":12,"@id":"`CDXGISwapChain::SetupIndirectSwapChain'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129520,"/size":12,"@id":"`SubsequentConfigCallback'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":300837,"/size":12,"@id":"`std::_Med3<SAdapterDesc * __ptr64>'::`1'::dtor$2"}

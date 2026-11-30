@@ -1,9 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":118632,"/size":104,"@id":"??_M@YAXPEAX_KHP6AX0@Z@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":94192,"/size":80,"@id":"?AddRef@CPublicUseCountWatcher@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49300,"/size":92,"@id":"?Class@SAdapterDesc@@QEBA?AW4ADAPTER_CLASS@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":79116,"/size":392,"@id":"?CreateProxiesAndActivateFlip@CDXGISwapChain@@IEAAXPEBI_N1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":291552,"/size":148,"@id":"?DXGIRevertToSxS@@YAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":272936,"/size":192,"@id":"?FindClosestMatchingModeValidate@CDXGIOutput@@QEAAXPEBXPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":328144,"/size":256,"@id":"?GetPrivateData@?$CDXGIUseCountedObjectImpl@UILockOwner@@UIDXGIIndirectSwapChain@@@@UEAAJAEBU_GUID@@PEAIPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":15728,"/size":256,"@id":"?SetMatrixTransform@CDXGISwapChain@@UEAAJPEBUDXGI_MATRIX_3X2_F@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":234260,"/size":732,"@id":"?SetPrivateDataHelper@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput6@@@@IEAAJAEBU_GUID@@IPEBXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49300,"/size":90,"@id":"?Class@SAdapterDesc@@QEBA?AW4ADAPTER_CLASS@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":79116,"/size":391,"@id":"?CreateProxiesAndActivateFlip@CDXGISwapChain@@IEAAXPEBI_N1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":291232,"/size":148,"@id":"?DXGIRevertToSxS@@YAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":273352,"/size":192,"@id":"?FindClosestMatchingModeValidate@CDXGIOutput@@QEAAXPEBXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":327824,"/size":256,"@id":"?GetPrivateData@?$CDXGIUseCountedObjectImpl@UILockOwner@@UIDXGIIndirectSwapChain@@@@UEAAJAEBU_GUID@@PEAIPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15728,"/size":252,"@id":"?SetMatrixTransform@CDXGISwapChain@@UEAAJPEBUDXGI_MATRIX_3X2_F@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":234676,"/size":589,"@id":"?SetPrivateDataHelper@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput6@@@@IEAAJAEBU_GUID@@IPEBXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":363642,"/size":52,"@id":"`CDXGISwapChain::ScenarioResizeTarget'::`1'::catch$10"}
+{"/cfg_edges":[],"/instructions":[],"/rva":137184,"/size":15,"@id":"`dynamic atexit destructor for 'std::_Error_objects<int>::_Generic_object''"}

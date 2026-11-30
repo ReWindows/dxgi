@@ -5,3 +5,5 @@
 {"@id":"?Release@?$CComObject@VCDXGIAdapter@@@ATL@@W7EAAKXZ","symbol_ids":["?Release@?$CComObject@VCDXGIAdapter@@@ATL@@W7EAAKXZ"]}
 {"@id":"?SetHandleIntegrityLevel@@YAJPEAX0@Z","symbol_ids":["?SetHandleIntegrityLevel@@YAJPEAX0@Z"]}
 {"@id":"_FindPESection","symbol_ids":["_FindPESection"]}
+{"@id":"`CDXGIFactory::~CDXGIFactory'::`1'::dtor$5","symbol_ids":["`CDXGIFactory::~CDXGIFactory'::`1'::dtor$5"]}
+{"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$1","symbol_ids":["`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$1"]}

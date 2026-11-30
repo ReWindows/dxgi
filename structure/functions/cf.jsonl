@@ -1,3 +1,7 @@
 {"@id":"?GetOwnerDevice@CDXGIOutput@@AEAAJPEAPEAUIDXGIDeviceInternal3@@PEAPEAUILockOwner@@@Z","symbol_ids":["?GetOwnerDevice@CDXGIOutput@@AEAAJPEAPEAUIDXGIDeviceInternal3@@PEAPEAUILockOwner@@@Z"]}
 {"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChain@@@@WKA@EAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChain@@@@WKA@EAAJAEBU_GUID@@PEAPEAX@Z"]}
-{"@id":"?Release@CrossAdapterFence@CDXGISwapChain@@QEAAXXZ","symbol_ids":["?Release@CrossAdapterFence@CDXGISwapChain@@QEAAXXZ"]}
+{"@id":"?Release@CrossAdapterFence@CDXGISwapChain@@QEAAXXZ","symbol_ids":["?Release@CrossAdapterFence@CDXGISwapChain@@QEAAXXZ","CDXGISwapChain::CrossAdapterFence::Release"]}
+{"@id":"`CDXGIIUnknownNotifier<CDXGISwapChain,CDXGIFactory>::New'::`1'::dtor$0","symbol_ids":["`CDXGIIUnknownNotifier<CDXGISwapChain,CDXGIFactory>::New'::`1'::dtor$0","`CDXGIIUnknownNotifier<void,CDXGIOutput>::New'::`1'::dtor$0"]}
+{"@id":"`CDXGIOutput::ModifyGammaControl'::`1'::catch$0","symbol_ids":["`CDXGIOutput::ModifyGammaControl'::`1'::catch$0"]}
+{"@id":"`CDestructionNotifier::~CDestructionNotifier'::`1'::dtor$2","symbol_ids":["`CDestructionNotifier::~CDestructionNotifier'::`1'::dtor$2"]}
+{"@id":"`std::_Unguarded_partition<SAdapterDesc * __ptr64>'::`1'::dtor$3","symbol_ids":["`std::_Unguarded_partition<SAdapterDesc * __ptr64>'::`1'::dtor$3"]}

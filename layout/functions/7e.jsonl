@@ -1,9 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":247952,"/size":224,"@id":"??$WritePixel@$0BI@@@YAXPEAEPEBM@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":99716,"/size":44,"@id":"??$_Uninit_move@PEAU_D3DKMT_ADAPTERINFO@@PEAU1@V?$allocator@U_D3DKMT_ADAPTERINFO@@@std@@U1@@std@@YAPEAU_D3DKMT_ADAPTERINFO@@PEAU1@00AEAU?$_Wrap_alloc@V?$allocator@U_D3DKMT_ADAPTERINFO@@@std@@@0@0U_Nonscalar_ptr_iterator_tag@0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":248368,"/size":224,"@id":"??$WritePixel@$0BI@@@YAXPEAEPEBM@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":99716,"/size":30,"@id":"??$_Uninit_move@PEAU_D3DKMT_ADAPTERINFO@@PEAU1@V?$allocator@U_D3DKMT_ADAPTERINFO@@@std@@U1@@std@@YAPEAU_D3DKMT_ADAPTERINFO@@PEAU1@00AEAU?$_Wrap_alloc@V?$allocator@U_D3DKMT_ADAPTERINFO@@@std@@@0@0U_Nonscalar_ptr_iterator_tag@0@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":119218,"/size":6,"@id":"??0exception@@QEAA@AEBQEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":307188,"/size":32,"@id":"??1ScopedD3D12InternalDeviceChildCreation@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":125904,"/size":16,"@id":"?AddRef@?$CComObject@VCDXGIAdapter@@@ATL@@WEII@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":306868,"/size":32,"@id":"??1ScopedD3D12InternalDeviceChildCreation@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":125888,"/size":16,"@id":"?AddRef@?$CComObject@VCDXGIAdapter@@@ATL@@WEII@EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":126192,"/size":16,"@id":"?AddRef@?$CMTUseCountedObject@VCDXGISwapChain@@@@WIA@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":260720,"/size":400,"@id":"?ConvertingRotatingStretchBlt@@YAXPEAVCSourceBits@@PEAUIDXGIResource@@PEBUSUBRESOURCE_BLT_MAP@@PEAUIDXGIFactory@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":313360,"/size":64,"@id":"?CreateSharedHandle@?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAJPEBU_SECURITY_ATTRIBUTES@@KPEBGPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":84640,"/size":736,"@id":"?PresentDWM@CDXGISwapChain@@UEAAJIIIPEBUtagRECT@@IPEBUDXGI_SCROLL_RECT@@PEAUIDXGIResource@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":261136,"/size":388,"@id":"?ConvertingRotatingStretchBlt@@YAXPEAVCSourceBits@@PEAUIDXGIResource@@PEBUSUBRESOURCE_BLT_MAP@@PEAUIDXGIFactory@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":313040,"/size":64,"@id":"?CreateSharedHandle@?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAJPEBU_SECURITY_ATTRIBUTES@@KPEBGPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":84640,"/size":722,"@id":"?PresentDWM@CDXGISwapChain@@UEAAJIIIPEBUtagRECT@@IPEBUDXGI_SCROLL_RECT@@PEAUIDXGIResource@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":363549,"/size":12,"@id":"`CDXGISwapChain::ScenarioResizeTarget'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":257805,"/size":16,"@id":"`CSourceBitsExistingDXGISurface::CSourceBitsExistingDXGISurface'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129298,"/size":32,"@id":"`std::_Tree_buy<std::pair<_LUID const ,bool>,std::allocator<std::pair<_LUID const ,bool> > >::_Buynode0'::`1'::catch$0"}

@@ -1,5 +1,9 @@
-{"@id":"?CheckPresentDurationSupport@CDXGISwapChain@@UEAAJIPEAI0@Z","symbol_ids":["?CheckPresentDurationSupport@CDXGISwapChain@@UEAAJIPEAI0@Z"]}
+{"@id":"?CheckPresentDurationSupport@CDXGISwapChain@@UEAAJIPEAI0@Z","symbol_ids":["?CheckPresentDurationSupport@CDXGISwapChain@@UEAAJIPEAI0@Z","CDXGISwapChain::CheckPresentDurationSupport"]}
 {"@id":"?GetBuffer@CDXGISwapChain@@WHI@EAAJIAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?GetBuffer@CDXGISwapChain@@WHI@EAAJIAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?LogCreateSwapChainEvent@CDXGITelemetryHelper@@QEAAXPEAVCDXGIAdapter@@PEAUIUnknown@@PEBUDXGI_SWAP_CHAIN_DESC@@PEAPEAUIDXGISwapChain@@J@Z","symbol_ids":["?LogCreateSwapChainEvent@CDXGITelemetryHelper@@QEAAXPEAVCDXGIAdapter@@PEAUIUnknown@@PEBUDXGI_SWAP_CHAIN_DESC@@PEAPEAUIDXGISwapChain@@J@Z"]}
 {"@id":"?QueryHybridVetoList@@YAHXZ","symbol_ids":["?QueryHybridVetoList@@YAHXZ"]}
 {"@id":"?Unlock@CAtlModule@ATL@@UEAAJXZ","symbol_ids":["?Unlock@CAtlModule@ATL@@UEAAJXZ"]}
+{"@id":"ATL::`dynamic initializer for '_AtlBaseModule''","symbol_ids":["ATL::`dynamic initializer for '_AtlBaseModule''"]}
+{"@id":"`FullscreenWatchdogThreadWorker'::`1'::dtor$0","symbol_ids":["`FullscreenWatchdogThreadWorker'::`1'::dtor$0"]}
+{"@id":"`std::_Tree<std::_Tmap_traits<_LUID,bool,std::less<_LUID>,std::allocator<std::pair<_LUID const ,bool> >,0> >::_Insert_hint<std::pair<_LUID const ,bool> & __ptr64,std::_Tree_node<std::pair<_LUID const ,bool>,void * __ptr64> * __ptr64>'::`1'::catch$0","symbol_ids":["`std::_Tree<std::_Tmap_traits<_LUID,bool,std::less<_LUID>,std::allocator<std::pair<_LUID const ,bool> >,0> >::_Insert_hint<std::pair<_LUID const ,bool> & __ptr64,std::_Tree_node<std::pair<_LUID const ,bool>,void * __ptr64> * __ptr64>'::`1'::catch$0"]}
+{"@id":"`std::_Unguarded_partition<SAdapterDesc * __ptr64>'::`1'::dtor$2","symbol_ids":["`std::_Unguarded_partition<SAdapterDesc * __ptr64>'::`1'::dtor$2"]}

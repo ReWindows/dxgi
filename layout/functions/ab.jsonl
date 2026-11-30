@@ -1,4 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":384240,"/size":48,"@id":"??_E?$CComObject@VCDXGI2Enumeration@@@ATL@@UEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":316352,"/size":368,"@id":"?CreateSwapChainDDA@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC1@@PEAUIDXGIOutput@@PEAPEAUIDXGISwapChainDWM1@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":233344,"/size":64,"@id":"?GetAdapterRole@CDXGIAdapter@@UEAA?AW4DXGI_INTERNAL_ADAPTER_ROLES@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":220800,"/size":516,"@id":"?RotateBackBufferIdentities@?$CRotateBackBufferIdentities@UCDXGISwapChainWrapper@@@@QEAAJ_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":384640,"/size":48,"@id":"??_E?$CComObject@VCDXGI2Enumeration@@@ATL@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":316032,"/size":368,"@id":"?CreateSwapChainDDA@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC1@@PEAUIDXGIOutput@@PEAPEAUIDXGISwapChainDWM1@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":233760,"/size":64,"@id":"?GetAdapterRole@CDXGIAdapter@@UEAA?AW4DXGI_INTERNAL_ADAPTER_ROLES@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":220848,"/size":516,"@id":"?RotateBackBufferIdentities@?$CRotateBackBufferIdentities@UCDXGISwapChainWrapper@@@@QEAAJ_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":318359,"/size":12,"@id":"`CDXGIFactory::CreateSwapChainForHwndImpl'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132059,"/size":55,"@id":"`CDXGIFactory::EnumAdapters1'::`1'::catch$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":327377,"/size":38,"@id":"`CDXGIFactory::GetOutput'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":134640,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$11"}
+{"/cfg_edges":[],"/instructions":[],"/rva":134730,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$14"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133686,"/size":79,"@id":"`CDXGISwapChain::ScenarioResizeBuffers'::`1'::catch$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":283107,"/size":12,"@id":"`ResolvingNonConvertingCopy'::`1'::dtor$0"}

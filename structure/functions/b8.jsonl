@@ -2,3 +2,6 @@
 {"@id":"?GetHardwareProtection@CDXGISwapChain@@UEAAJPEAH@Z","symbol_ids":["?GetHardwareProtection@CDXGISwapChain@@UEAAJPEAH@Z"]}
 {"@id":"?GetParent@CDXGISwapChain@@WIA@EAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?GetParent@CDXGISwapChain@@WIA@EAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?Release@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@WJA@EAAKXZ","symbol_ids":["?Release@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@WJA@EAAKXZ"]}
+{"@id":"`ATL::CComObject<CDXGI2Factory>::CComObject<CDXGI2Factory>'::`1'::dtor$0","symbol_ids":["`ATL::CComObject<CDXGI2Factory>::CComObject<CDXGI2Factory>'::`1'::dtor$0"]}
+{"@id":"`CMTUseCountedObject<CDXGIIndirectSwapChain>::~CMTUseCountedObject<CDXGIIndirectSwapChain>'::`1'::dtor$0","symbol_ids":["`CMTUseCountedObject<CDXGIIndirectSwapChain>::~CMTUseCountedObject<CDXGIIndirectSwapChain>'::`1'::dtor$0"]}
+{"@id":"`std::_List_buy<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo>,std::allocator<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo> > >::_Buynode<HWND__ * __ptr64 & __ptr64,CLazyModule::DCompositionInfo>'::`1'::catch$0","symbol_ids":["`std::_List_buy<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo>,std::allocator<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo> > >::_Buynode<HWND__ * __ptr64 & __ptr64,CLazyModule::DCompositionInfo>'::`1'::catch$0"]}

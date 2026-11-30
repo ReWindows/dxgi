@@ -8,3 +8,4 @@
 {"@id":"?SetPrivateData@CDXGISwapChain@@WIA@EAAJAEBU_GUID@@IPEBX@Z","symbol_ids":["?SetPrivateData@CDXGISwapChain@@WIA@EAAJAEBU_GUID@@IPEBX@Z"]}
 {"@id":"__guard_ss_verify_failure_default","symbol_ids":["__guard_ss_verify_failure_default"]}
 {"@id":"__imp_load_GetWindowThreadProcessId","symbol_ids":["__imp_load_GetWindowThreadProcessId"]}
+{"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$5","symbol_ids":["`CDXGIFactory::CDXGIFactory'::`1'::dtor$5"]}

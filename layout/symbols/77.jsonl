@@ -1,9 +1,11 @@
-{"/rva":306560,"/size":96,"/vaddr":6442757504,"@id":"??1CETWEvent_IDXGIFactory_CreateSwapChain@@QEAA@XZ"}
-{"/rva":457752,"/size":0,"/vaddr":6442908696,"@id":"??_C@_0BH@MKCKCMMO@R10G10B10A2_UNORM_SRGB?$AA@"}
-{"/rva":313156,"/size":204,"/vaddr":6442764100,"@id":"?CreateInstance@?$TComObject@V?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@SAXAEBUTConstructorArgs@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@PEAX1AEBU_GUID@@PEAPEAX@Z"}
-{"/rva":321232,"/size":288,"/vaddr":6442772176,"@id":"?ETWWrite@CDXGIFactory@@QEAAXXZ"}
+{"/rva":306240,"/size":96,"/vaddr":6442757184,"@id":"??1CETWEvent_IDXGIFactory_CreateSwapChain@@QEAA@XZ"}
+{"/rva":457784,"/size":0,"/vaddr":6442908728,"@id":"??_C@_0BH@MKCKCMMO@R10G10B10A2_UNORM_SRGB?$AA@"}
+{"/rva":312836,"/size":143,"/vaddr":6442763780,"@id":"?CreateInstance@?$TComObject@V?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@SAXAEBUTConstructorArgs@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@PEAX1AEBU_GUID@@PEAPEAX@Z"}
+{"/rva":320912,"/size":288,"/vaddr":6442771856,"@id":"?ETWWrite@CDXGIFactory@@QEAAXXZ"}
 {"/rva":5792,"/size":76,"/vaddr":6442456736,"@id":"?IsWindowedStereoEnabled@CDXGIFactory@@UEAAHXZ"}
 {"/rva":22224,"/size":276,"/vaddr":6442473168,"@id":"?LogSwapChainStatus@CDXGITelemetryHelper@@QEAAXAEBUSwapChainStatus@1@@Z"}
-{"/rva":414232,"/size":0,"/vaddr":6442865176,"@id":"?_entries@?1??_GetEntries@CDXGI2Enumeration@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B"}
-{"/rva":420104,"/size":0,"/vaddr":6442871048,"@id":"_GUID_189819f1_1db6_4b57_be54_1821339b85f7"}
-{"/rva":415816,"/size":0,"/vaddr":6442866760,"@id":"__imp___CxxFrameHandler3"}
+{"/rva":414248,"/size":0,"/vaddr":6442865192,"@id":"?_entries@?1??_GetEntries@CDXGI2Enumeration@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B"}
+{"/rva":420120,"/size":0,"/vaddr":6442871064,"@id":"_GUID_189819f1_1db6_4b57_be54_1821339b85f7"}
+{"/rva":415832,"/size":0,"/vaddr":6442866776,"@id":"__imp___CxxFrameHandler3"}
+{"/procedure_size":12,"/rva":133801,"/size":12,"/vaddr":6442584745,"@id":"`CDXGISwapChain::ValidateResizeBuffers'::`1'::dtor$3"}
+{"/procedure_size":23,"/rva":136087,"/size":23,"/vaddr":6442587031,"@id":"`std::_Uninit_fill_n<SOutputDesc * __ptr64,unsigned __int64,SOutputDesc,std::allocator<SOutputDesc>,SOutputDesc>'::`1'::catch$0"}

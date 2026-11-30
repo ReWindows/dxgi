@@ -1,15 +1,20 @@
-{"/rva":221552,"/size":80,"/vaddr":6442672496,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0MAAAAAAN@@@V?$Valid@$0MAAAACLG@@@V?$Valid@$0MAAAAABH@@@V?$Valid@$0MAAAACCF@@@V?$Valid@$0MAAAAACD@@@V?$Valid@$0MAAAAALL@@@VNoOp@@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@@@@@YAII@Z"}
-{"/rva":19316,"/size":144,"/vaddr":6442470260,"@id":"??0GameConfigStore@@QEAA@XZ"}
-{"/rva":232584,"/size":168,"/vaddr":6442683528,"@id":"??1?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@UEAA@XZ"}
-{"/rva":341948,"/size":32,"/vaddr":6442792892,"@id":"??1CMapHelper@@QEAA@XZ"}
-{"/rva":458552,"/size":0,"/vaddr":6442909496,"@id":"??_C@_0BF@PJEMCFEG@ASTC_10X5_UNORM_SRGB?$AA@"}
-{"/rva":423976,"/size":0,"/vaddr":6442874920,"@id":"??_C@_0BH@KJKPNIBA@D3DKMTQueryAdapterInfo?$AA@"}
-{"/rva":420728,"/size":0,"/vaddr":6442871672,"@id":"??_C@_0CB@GELMIPNC@DisableMaximizedWindowedUpgrades@"}
-{"/rva":427104,"/size":0,"/vaddr":6442878048,"@id":"??_C@_0N@LGAPMMPI@not?5a?5stream?$AA@"}
+{"/rva":221600,"/size":80,"/vaddr":6442672544,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0MAAAAAAN@@@V?$Valid@$0MAAAACLG@@@V?$Valid@$0MAAAAABH@@@V?$Valid@$0MAAAACCF@@@V?$Valid@$0MAAAAACD@@@V?$Valid@$0MAAAAALL@@@VNoOp@@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@@@@@YAII@Z"}
+{"/rva":19316,"/size":0,"/vaddr":6442470260,"@id":"??0GameConfigStore@@QEAA@XZ"}
+{"/rva":232988,"/size":153,"/vaddr":6442683932,"@id":"??1?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@UEAA@XZ"}
+{"/rva":341628,"/size":32,"/vaddr":6442792572,"@id":"??1CMapHelper@@QEAA@XZ"}
+{"/rva":458584,"/size":0,"/vaddr":6442909528,"@id":"??_C@_0BF@PJEMCFEG@ASTC_10X5_UNORM_SRGB?$AA@"}
+{"/rva":423992,"/size":0,"/vaddr":6442874936,"@id":"??_C@_0BH@KJKPNIBA@D3DKMTQueryAdapterInfo?$AA@"}
+{"/rva":420744,"/size":0,"/vaddr":6442871688,"@id":"??_C@_0CB@GELMIPNC@DisableMaximizedWindowedUpgrades@"}
+{"/rva":427120,"/size":0,"/vaddr":6442878064,"@id":"??_C@_0N@LGAPMMPI@not?5a?5stream?$AA@"}
 {"/rva":115808,"/size":0,"/vaddr":6442566752,"@id":"??_Glength_error@std@@UEAAPEAXI@Z"}
-{"/rva":312016,"/size":224,"/vaddr":6442762960,"@id":"?CreateIndirectSwapChain@CDXGIFactory@@UEAAJPEAUIDXGIDevice@@KPEAPEAUIDXGIResource@@PEAXW4DXGI_INTERNAL_INDIRECT_SWAP_CHAIN_FLAG@@PEBU_SECURITY_ATTRIBUTES@@KPEBGPEAPEAXPEAPEAUIDXGIIndirectSwapChain@@@Z"}
-{"/rva":354608,"/size":64,"/vaddr":6442805552,"@id":"?GetFrameStatisticsTest@CDXGISwapChain@@UEAAJPEAUDXGI_FRAME_STATISTICS_TEST@@@Z"}
-{"/rva":294180,"/size":464,"/vaddr":6442745124,"@id":"?SDKLoadLibraryW@CModule@@QEAAPEAUHINSTANCE__@@PEBG@Z"}
-{"/rva":380640,"/size":192,"/vaddr":6442831584,"@id":"?SetForOutput@CDXGIIndirectSwapChain@@QEAAJPEAUIDXGIOutput@@PEAUIUnknown@@@Z"}
-{"/rva":452768,"/size":0,"/vaddr":6442903712,"@id":"_GUID_8c803e30_9e41_4ddf_b206_46f28e90e405"}
-{"/rva":415672,"/size":0,"/vaddr":6442866616,"@id":"__imp_swscanf_s"}
+{"/rva":311696,"/size":224,"/vaddr":6442762640,"@id":"?CreateIndirectSwapChain@CDXGIFactory@@UEAAJPEAUIDXGIDevice@@KPEAPEAUIDXGIResource@@PEAXW4DXGI_INTERNAL_INDIRECT_SWAP_CHAIN_FLAG@@PEBU_SECURITY_ATTRIBUTES@@KPEBGPEAPEAXPEAPEAUIDXGIIndirectSwapChain@@@Z"}
+{"/rva":354288,"/size":64,"/vaddr":6442805232,"@id":"?GetFrameStatisticsTest@CDXGISwapChain@@UEAAJPEAUDXGI_FRAME_STATISTICS_TEST@@@Z"}
+{"/rva":293860,"/size":423,"/vaddr":6442744804,"@id":"?SDKLoadLibraryW@CModule@@QEAAPEAUHINSTANCE__@@PEBG@Z"}
+{"/rva":380320,"/size":192,"/vaddr":6442831264,"@id":"?SetForOutput@CDXGIIndirectSwapChain@@QEAAJPEAUIDXGIOutput@@PEAUIUnknown@@@Z"}
+{"/procedure_size":62,"/rva":341776,"/size":62,"/vaddr":6442792720,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,`CDXGISwapChain::SetMatrixTransform'::`2'::SAPIETWHelper>::operator="}
+{"/rva":452800,"/size":0,"/vaddr":6442903744,"@id":"_GUID_8c803e30_9e41_4ddf_b206_46f28e90e405"}
+{"/rva":415688,"/size":0,"/vaddr":6442866632,"@id":"__imp_swscanf_s"}
+{"/procedure_size":16,"/rva":375823,"/size":16,"/vaddr":6442826767,"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIOutputDuplication>::~CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIOutputDuplication>'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":295651,"/size":12,"/vaddr":6442746595,"@id":"`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$1"}
+{"/procedure_size":39,"/rva":136016,"/size":39,"/vaddr":6442586960,"@id":"`std::_Uninit_def_fill_n<_D3DKMT_ADAPTERINFO * __ptr64,unsigned __int64,std::allocator<_D3DKMT_ADAPTERINFO>,_D3DKMT_ADAPTERINFO>'::`1'::catch$0"}
+{"/procedure_size":24,"/rva":103364,"/size":24,"/vaddr":6442554308,"@id":"dxgi_check<DXGIContract<Valid<0>,Valid<3221225485>,Valid<3221226166>,Valid<3221225506>,Valid<3223192324>,Valid<3223192386>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp> >"}

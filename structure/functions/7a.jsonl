@@ -2,3 +2,4 @@
 {"@id":"?GetDisplaySurfaceData1@CDXGIOutput@@UEAAJPEAUIDXGIResource@@@Z","symbol_ids":["?GetDisplaySurfaceData1@CDXGIOutput@@UEAAJPEAUIDXGIResource@@@Z"]}
 {"@id":"?GetParent@CDXGISwapChain@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?GetParent@CDXGISwapChain@@UEAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChain@@@@W7EAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChain@@@@W7EAAJAEBU_GUID@@PEAPEAX@Z"]}
+{"@id":"`CDXGISwapChain::CreateBuffers'::`1'::catch$4","symbol_ids":["`CDXGISwapChain::CreateBuffers'::`1'::catch$4"]}

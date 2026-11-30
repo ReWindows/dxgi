@@ -1,3 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":54068,"/size":20,"@id":"?DXGIThrowFailure@@YAXJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":57360,"/size":440,"@id":"?EnumAdapters1@CDXGIFactory@@UEAAJIPEAPEAUIDXGIAdapter1@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":54068,"/size":17,"@id":"?DXGIThrowFailure@@YAXJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57360,"/size":438,"@id":"?EnumAdapters1@CDXGIFactory@@UEAAJIPEAPEAUIDXGIAdapter1@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":331290,"/size":12,"@id":"`CDXGIFactory::OnAltEnter'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":135607,"/size":46,"@id":"`CDXGISwapChain::HybridInfo::~HybridInfo'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":366440,"/size":12,"@id":"`CDXGISwapChain::SetupIndirectSwapChain'::`1'::dtor$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":119230,"/size":6,"@id":"memcpy"}

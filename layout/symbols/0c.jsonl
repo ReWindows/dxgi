@@ -1,7 +1,12 @@
-{"/rva":420536,"/size":0,"/vaddr":6442871480,"@id":"??_C@_0BD@JBPJCCEK@SdbReleaseDatabase?$AA@"}
-{"/rva":428160,"/size":0,"/vaddr":6442879104,"@id":"??_C@_1EA@HIBBHGED@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAg?$AAd?$AAi?$AA?9?$AAd?$AAc?$AA?9?$AAc?$AAr?$AAe?$AAa?$AAt?$AAe?$AA?9?$AAl?$AA1?$AA?9?$AA1?$AA?9?$AA1?$AA?$AA@"}
-{"/rva":379040,"/size":32,"/vaddr":6442829984,"@id":"?GetGlobalMetaData@CDXGIIndirectSwapChain@@UEAAJIPEAXPEAI@Z"}
-{"/rva":233816,"/size":36,"/vaddr":6442684760,"@id":"?InlineIsEqualUnknown@ATL@@YAHAEBU_GUID@@@Z"}
+{"/rva":420552,"/size":0,"/vaddr":6442871496,"@id":"??_C@_0BD@JBPJCCEK@SdbReleaseDatabase?$AA@"}
+{"/rva":428192,"/size":0,"/vaddr":6442879136,"@id":"??_C@_1EA@HIBBHGED@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAg?$AAd?$AAi?$AA?9?$AAd?$AAc?$AA?9?$AAc?$AAr?$AAe?$AAa?$AAt?$AAe?$AA?9?$AAl?$AA1?$AA?9?$AA1?$AA?9?$AA1?$AA?$AA@"}
+{"/rva":378720,"/size":32,"/vaddr":6442829664,"@id":"?GetGlobalMetaData@CDXGIIndirectSwapChain@@UEAAJIPEAXPEAI@Z"}
+{"/rva":234232,"/size":36,"/vaddr":6442685176,"@id":"?InlineIsEqualUnknown@ATL@@YAHAEBU_GUID@@@Z"}
 {"/rva":128128,"/size":16,"/vaddr":6442579072,"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@WNA@EAAKXZ"}
-{"/rva":23816,"/size":152,"/vaddr":6442474760,"@id":"?UpgradeSwapEffect@@YA?AW4DXGI_SWAP_EFFECT@@AEBUDXGI_SWAP_CHAIN_DESC_INTERNAL@@V?$CComPtr@VCDXGIAdapter@@@ATL@@@Z"}
+{"/rva":23816,"/size":0,"/vaddr":6442474760,"@id":"?UpgradeSwapEffect@@YA?AW4DXGI_SWAP_EFFECT@@AEBUDXGI_SWAP_CHAIN_DESC_INTERNAL@@V?$CComPtr@VCDXGIAdapter@@@ATL@@@Z"}
+{"/procedure_size":160,"/rva":90976,"/size":160,"/vaddr":6442541920,"@id":"CDXGIOutput::WaitForVBlank"}
+{"/procedure_size":292,"/rva":24852,"/size":292,"/vaddr":6442475796,"@id":"CLazyModule::CLazyModule"}
 {"/rva":569488,"/size":0,"/vaddr":6443020432,"@id":"__imp_CreateCompatibleDC"}
+{"/procedure_size":27,"/rva":133554,"/size":27,"/vaddr":6442584498,"@id":"`CDXGIFactory::FinalConstruct'::`1'::catch$4"}
+{"/procedure_size":78,"/rva":352839,"/size":78,"/vaddr":6442803783,"@id":"`CDXGISwapChain::FlipHybridPrimary'::`1'::catch$4"}
+{"/procedure_size":12,"/rva":130508,"/size":12,"/vaddr":6442581452,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGISwapChain4>::SetPrivateDataHelper'::`1'::dtor$6"}

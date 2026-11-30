@@ -9,3 +9,6 @@
 {"@id":"?SetPrivateDataInterface@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput6@@@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z","symbol_ids":["?SetPrivateDataInterface@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput6@@@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"]}
 {"@id":"?_Reserve@?$vector@U?$pair@IUSOutputDesc@@@std@@V?$allocator@U?$pair@IUSOutputDesc@@@std@@@2@@std@@IEAAX_K@Z","symbol_ids":["?_Reserve@?$vector@U?$pair@IUSOutputDesc@@@std@@V?$allocator@U?$pair@IUSOutputDesc@@@std@@@2@@std@@IEAAX_K@Z"]}
 {"@id":"Template_pp","symbol_ids":["Template_pp"]}
+{"@id":"`CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList>::CreateSurfaceInternalExtended'::`1'::dtor$0","symbol_ids":["`CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList>::CreateSurfaceInternalExtended'::`1'::dtor$0"]}
+{"@id":"`CDXGIOutputDuplication::ReleaseFrame'::`1'::catch$1","symbol_ids":["`CDXGIOutputDuplication::ReleaseFrame'::`1'::catch$1"]}
+{"@id":"`CDXGISwapChain::ReleaseUseBuffer'::`1'::dtor$0","symbol_ids":["`CDXGISwapChain::ReleaseUseBuffer'::`1'::dtor$0"]}

@@ -3,3 +3,7 @@
 {"@id":"??1?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@UEAA@XZ","symbol_ids":["??1?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@UEAA@XZ"]}
 {"@id":"??1?$auto_ptr@V?$CDXGIIUnknownNotifier@VCDXGISwapChain@@VCDXGIFactory@@@@@std@@QEAA@XZ","symbol_ids":["??1?$auto_ptr@V?$CDXGIIUnknownNotifier@VCDXGISwapChain@@VCDXGIFactory@@@@@std@@QEAA@XZ"]}
 {"@id":"?Release@?$CMTUseCountedObject@VCDXGISwapChain@@@@WHI@EAAKXZ","symbol_ids":["?Release@?$CMTUseCountedObject@VCDXGISwapChain@@@@WHI@EAAKXZ"]}
+{"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$4","symbol_ids":["`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$4"]}
+{"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$13","symbol_ids":["`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$13"]}
+{"@id":"`CMTUseCountedObject<CDXGIIndirectSwapChain>::CreateInstance'::`1'::dtor$2","symbol_ids":["`CMTUseCountedObject<CDXGIIndirectSwapChain>::CreateInstance'::`1'::dtor$2"]}
+{"@id":"`std::_Uninit_move<std::pair<unsigned int,SOutputDesc> * __ptr64,std::pair<unsigned int,SOutputDesc> * __ptr64,std::allocator<std::pair<unsigned int,SOutputDesc> >,std::pair<unsigned int,SOutputDesc> >'::`1'::catch$0","symbol_ids":["`std::_Uninit_move<std::pair<unsigned int,SOutputDesc> * __ptr64,std::pair<unsigned int,SOutputDesc> * __ptr64,std::allocator<std::pair<unsigned int,SOutputDesc> >,std::pair<unsigned int,SOutputDesc> >'::`1'::catch$0"]}

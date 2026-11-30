@@ -1,8 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":254848,"/size":196,"@id":"??0CDXGIModeDesc@@QEAA@AEBU_devicemodeW@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":255264,"/size":196,"@id":"??0CDXGIModeDesc@@QEAA@AEBU_devicemodeW@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":125936,"/size":16,"@id":"?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WJI@EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":126288,"/size":16,"@id":"?AddRef@?$CUseCountedObject@V?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@W7EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":233168,"/size":176,"@id":"?ETWWrite@CDXGIAdapter@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":357964,"/size":292,"@id":"?PrepareIndirectPresent@CDXGISwapChain@@AEAAJI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":381024,"/size":40,"@id":"?SetPrivateDataInterface@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGILightweightDevice@@@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":233584,"/size":176,"@id":"?ETWWrite@CDXGIAdapter@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":357644,"/size":292,"@id":"?PrepareIndirectPresent@CDXGISwapChain@@AEAAJI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":283984,"/size":40,"@id":"?SetPrivateDataInterface@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGILightweightDevice@@@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":99944,"/size":84,"@id":"?_Buyheadnode@?$_Tree_alloc@$0A@U?$_Tree_base_types@U?$pair@$$CBVGDIDeviceMapKey@@USAdapterHandle@@@std@@V?$allocator@U?$pair@$$CBVGDIDeviceMapKey@@USAdapterHandle@@@std@@@2@@std@@@std@@QEAAPEAU?$_Tree_node@U?$pair@$$CBVGDIDeviceMapKey@@USAdapterHandle@@@std@@PEAX@2@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":123998,"/size":133,"@id":"__imp_load_RegisterHotKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":342923,"/size":27,"@id":"`AddAppCompatHighDPIAwareRegKey'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":338790,"/size":12,"@id":"`CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList>::WaitForFence'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":135433,"/size":19,"@id":"`CDXGISwapChain::HybridInfo::HybridInfo'::`1'::dtor$1"}

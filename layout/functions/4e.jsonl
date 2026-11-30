@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":310456,"/size":96,"@id":"?CloseAdapters@CDXGIFactory@@AEAAXAEAU_D3DKMT_ENUMADAPTERS2@@P6AJPEBU_D3DKMT_CLOSEADAPTER@@@Z@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":52468,"/size":92,"@id":"?NTStatusToHResult@@YAJJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":102972,"/size":180,"@id":"?NonCachedIsRemoteDevice@@YA_JXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":310136,"/size":96,"@id":"?CloseAdapters@CDXGIFactory@@AEAAXAEAU_D3DKMT_ENUMADAPTERS2@@P6AJPEBU_D3DKMT_CLOSEADAPTER@@@Z@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52468,"/size":90,"@id":"?NTStatusToHResult@@YAJJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":102972,"/size":179,"@id":"?NonCachedIsRemoteDevice@@YA_JXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":67472,"/size":404,"@id":"?TransformDirtyRegions@CDXGISwapChain@@QEAAXAEAU_D3DKMT_DIRTYREGIONS@@PEBUtagRECT@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":125296,"/size":6,"@id":"ceilf"}
 {"/cfg_edges":[],"/instructions":[],"/rva":118998,"/size":6,"@id":"memmove"}

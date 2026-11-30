@@ -3,3 +3,4 @@
 {"@id":"?Release@?$CDelegatingUseCountedObject@V?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@W7EAAKXZ","symbol_ids":["?Release@?$CDelegatingUseCountedObject@V?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@W7EAAKXZ"]}
 {"@id":"?WaitForVBlank@CDXGI2Display@@UEAAJXZ","symbol_ids":["?WaitForVBlank@CDXGI2Display@@UEAAJXZ"]}
 {"@id":"__imp_load_DispatchMessageA","symbol_ids":["__imp_load_DispatchMessageA"]}
+{"@id":"`CDXGIFactory::GetDeviceAdapter'::`1'::dtor$1","symbol_ids":["`CDXGIFactory::GetDeviceAdapter'::`1'::dtor$1"]}

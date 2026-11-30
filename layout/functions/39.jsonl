@@ -1,9 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":254500,"/size":108,"@id":"??0?$CComObject@VCDXGIOutputDuplication@@@ATL@@QEAA@PEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":372744,"/size":28,"@id":"?BitsPerPixel@CDXGIFormat@@SAIW4DXGI_FORMAT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":254916,"/size":93,"@id":"??0?$CComObject@VCDXGIOutputDuplication@@@ATL@@QEAA@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":372424,"/size":28,"@id":"?BitsPerPixel@CDXGIFormat@@SAIW4DXGI_FORMAT@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":104032,"/size":16,"@id":"?CreateSwapPoolInternal@CDXGIFactory@@UEAAJPEAUIUnknown@@PEBUDXGI_SWAP_POOL_DESC@@PEAPEAUIDXGISwapPool@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":219448,"/size":68,"@id":"?GetSwapChain@CLazyModule@@QEAAPEAVCDXGISwapChain@@PEAUHWND__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":357056,"/size":76,"@id":"?IncreaseBufferCountForeFSE@CDXGISwapChain@@QEAAXAEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":219496,"/size":68,"@id":"?GetSwapChain@CLazyModule@@QEAAPEAVCDXGISwapChain@@PEAUHWND__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":356736,"/size":76,"@id":"?IncreaseBufferCountForeFSE@CDXGISwapChain@@QEAAXAEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":103472,"/size":32,"@id":"?InitialConfigCallback@@YAJU_WNF_STATE_NAME@@KPEAU_WNF_TYPE_ID@@PEAXPEBXK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":127536,"/size":16,"@id":"?QueryInterface@?$CComObject@VCDXGIAdapter@@@ATL@@WEJA@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":370996,"/size":428,"@id":"Template_pqccPR3ppqqqqtxPR3pxc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":341840,"/size":113,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,Valid<2147942487>,Valid<142213121>,Valid<142213129>,Valid<142213125>,Valid<142213127>,Valid<2289696773>,Valid<2289696810>,Valid<2147942414>,Valid<2289435004>,Valid<2289696772>,Valid<2289696802>,Valid<2289696778>,Valid<142213130>,Valid<142213167>,NoOp,NoOp,NoOp,NoOp>,`CDXGISwapChain::PresentBuffer'::`2'::SAPIETWHelper>::operator long"}
+{"/cfg_edges":[],"/instructions":[],"/rva":370560,"/size":428,"@id":"Template_pqccPR3ppqqqqtxPR3pxc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":268381,"/size":27,"@id":"`ATL::CComObject<CDXGIOutputDuplication>::CreateInstance'::`1'::catch$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":355419,"/size":12,"@id":"`CDXGISwapChain::GetMonitorRect'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":125314,"/size":30,"@id":"powf"}

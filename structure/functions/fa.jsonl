@@ -2,4 +2,11 @@
 {"@id":"?GetFrameDirtyRects@CDXGIOutputDuplication@@UEAAJIPEAUtagRECT@@PEAI@Z","symbol_ids":["?GetFrameDirtyRects@CDXGIOutputDuplication@@UEAAJIPEAUtagRECT@@PEAI@Z"]}
 {"@id":"?OcclusionWnfCallback@@YAJU_WNF_STATE_NAME@@KPEAU_WNF_TYPE_ID@@PEAXPEBXK@Z","symbol_ids":["?OcclusionWnfCallback@@YAJU_WNF_STATE_NAME@@KPEAU_WNF_TYPE_ID@@PEAXPEBXK@Z"]}
 {"@id":"?Release@?$CComObject@VCDXGIOutput@@@ATL@@WJA@EAAKXZ","symbol_ids":["?Release@?$CComObject@VCDXGIOutput@@@ATL@@WJA@EAAKXZ"]}
-{"@id":"?SetSyncRefreshCountWaitTarget@CDXGIOutput@@UEAAJI@Z","symbol_ids":["?SetSyncRefreshCountWaitTarget@CDXGIOutput@@UEAAJI@Z"]}
+{"@id":"?SetSyncRefreshCountWaitTarget@CDXGIOutput@@UEAAJI@Z","symbol_ids":["?SetSyncRefreshCountWaitTarget@CDXGIOutput@@UEAAJI@Z","CDXGIOutput::SetSyncRefreshCountWaitTarget"]}
+{"@id":"`CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList>::CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList>'::`1'::dtor$11","symbol_ids":["`CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList>::CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList>'::`1'::dtor$11"]}
+{"@id":"`CDXGIFactory::CreateSwapChainImpl'::`1'::catch$6","symbol_ids":["`CDXGIFactory::CreateSwapChainImpl'::`1'::catch$6"]}
+{"@id":"`CDXGIFactory::FinalConstruct'::`1'::catch$2","symbol_ids":["`CDXGIFactory::FinalConstruct'::`1'::catch$2"]}
+{"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIFactory5>::SetPrivateDataHelper'::`1'::dtor$3","symbol_ids":["`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIFactory5>::SetPrivateDataHelper'::`1'::dtor$3","`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGILightweightDevice>::SetPrivateDataHelper'::`1'::dtor$3","`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIOutputDuplication>::SetPrivateDataHelper'::`1'::dtor$3"]}
+{"@id":"`CDXGIOutputDuplication::AcquireNextFrame'::`1'::dtor$5","symbol_ids":["`CDXGIOutputDuplication::AcquireNextFrame'::`1'::dtor$5"]}
+{"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$4","symbol_ids":["`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$4"]}
+{"@id":"`CUseCountedObject<CD3D12ResourceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList> >::CUseCountedObject<CD3D12ResourceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList> >'::`1'::dtor$1","symbol_ids":["`CUseCountedObject<CD3D12ResourceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList> >::CUseCountedObject<CD3D12ResourceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList> >'::`1'::dtor$1"]}

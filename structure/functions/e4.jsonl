@@ -2,3 +2,8 @@
 {"@id":"??0CMapHelper@@QEAA@PEAUIDXGIDeviceInternal3@@PEAUIDXGIResource@@II@Z","symbol_ids":["??0CMapHelper@@QEAA@PEAUIDXGIDeviceInternal3@@PEAUIDXGIResource@@II@Z"]}
 {"@id":"?GetDesc1@CDXGIHMDEmulatedOutput@@UEAAJPEAUDXGI_OUTPUT_DESC1@@@Z","symbol_ids":["?GetDesc1@CDXGIHMDEmulatedOutput@@UEAAJPEAUDXGI_OUTPUT_DESC1@@@Z"]}
 {"@id":"?GetOutputFromWindow@CDXGIFactory@@QEAAPEAVCDXGIOutput@@PEAUHWND__@@AEAV?$list@PEAVCDXGIOutput@@V?$allocator@PEAVCDXGIOutput@@@std@@@std@@@Z","symbol_ids":["?GetOutputFromWindow@CDXGIFactory@@QEAAPEAVCDXGIOutput@@PEAUHWND__@@AEAV?$list@PEAVCDXGIOutput@@V?$allocator@PEAVCDXGIOutput@@@std@@@std@@@Z"]}
+{"@id":"`CDXGIFactory::ApplicationPresentationModeImpl'::`1'::dtor$0","symbol_ids":["`CDXGIFactory::ApplicationPresentationModeImpl'::`1'::dtor$0"]}
+{"@id":"`CDXGIFactory::CreateDisplaySwapChainInternal'::`1'::dtor$0","symbol_ids":["`CDXGIFactory::CreateDisplaySwapChainInternal'::`1'::dtor$0"]}
+{"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIFactory5>::SetPrivateDataHelper'::`1'::catch$12","symbol_ids":["`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIFactory5>::SetPrivateDataHelper'::`1'::catch$12","`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGILightweightDevice>::SetPrivateDataHelper'::`1'::catch$12","`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIOutputDuplication>::SetPrivateDataHelper'::`1'::catch$12"]}
+{"@id":"`CDXGIOutput::GetModeList'::`1'::catch$1","symbol_ids":["`CDXGIOutput::GetModeList'::`1'::catch$1"]}
+{"@id":"`CDXGISwapChain::PresentImplCore'::`1'::dtor$4","symbol_ids":["`CDXGISwapChain::PresentImplCore'::`1'::dtor$4"]}

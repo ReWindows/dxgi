@@ -1,8 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":101952,"/size":48,"@id":"??1CETWEvent_IDXGISwapChain_ResizeBuffers@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":101952,"/size":46,"@id":"??1CETWEvent_IDXGISwapChain_ResizeBuffers@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":37600,"/size":80,"@id":"?CloseKernelHandle@CDXGIAdapter@@UEAAJPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":377964,"/size":376,"@id":"?CreateInternalDevice@CDXGILightweightDevice@@IEAAXU_LUID@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":14960,"/size":48,"@id":"?GetRestrictToOutput@CDXGISwapChain@@UEAAJPEAPEAUIDXGIOutput@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":74388,"/size":40,"@id":"?MakeWindowAssociation@CDXGISwapChain@@QEAAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33328,"/size":164,"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":377644,"/size":376,"@id":"?CreateInternalDevice@CDXGILightweightDevice@@IEAAXU_LUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14960,"/size":34,"@id":"?GetRestrictToOutput@CDXGISwapChain@@UEAAJPEAPEAUIDXGIOutput@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":74388,"/size":39,"@id":"?MakeWindowAssociation@CDXGISwapChain@@QEAAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33328,"/size":163,"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@UEAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":117040,"/size":112,"@id":"?message@_System_error_category@std@@UEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@2@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":117968,"/size":588,"@id":"__DllMainCRTStartup"}
 {"/cfg_edges":[],"/instructions":[],"/rva":122764,"/size":12,"@id":"__imp_load_ReleaseDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":273169,"/size":87,"@id":"`CDXGIOutput::FindClosestMatchingModeImpl'::`1'::catch$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":258212,"/size":19,"@id":"`CDXGIOutputDuplication::~CDXGIOutputDuplication'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":135539,"/size":19,"@id":"`CDXGISwapChain::HybridInfo::HybridInfo'::`1'::dtor$5"}

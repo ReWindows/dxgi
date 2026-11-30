@@ -1,8 +1,14 @@
-{"/rva":237344,"/size":32,"/vaddr":6442688288,"@id":"??$EqualDMF@$03@@YA_NAEBVCDXGIModeDesc@@0@Z"}
-{"/rva":425440,"/size":0,"/vaddr":6442876384,"@id":"??_C@_0BC@NJECKMKE@no?5lock?5available?$AA@"}
-{"/rva":260256,"/size":128,"/vaddr":6442711200,"@id":"?CloserDMF@?$CCloserDMF@$01@@UEBA_NAEBVCDXGIModeDesc@@0@Z"}
-{"/rva":354944,"/size":272,"/vaddr":6442805888,"@id":"?GetMatrixTransform@CDXGISwapChain@@UEAAJPEAUDXGI_MATRIX_3X2_F@@@Z"}
-{"/rva":365184,"/size":208,"/vaddr":6442816128,"@id":"?SetHardwareProtection@CDXGISwapChain@@UEAAJH@Z"}
+{"/rva":237760,"/size":32,"/vaddr":6442688704,"@id":"??$EqualDMF@$03@@YA_NAEBVCDXGIModeDesc@@0@Z"}
+{"/rva":425456,"/size":0,"/vaddr":6442876400,"@id":"??_C@_0BC@NJECKMKE@no?5lock?5available?$AA@"}
+{"/rva":260672,"/size":128,"/vaddr":6442711616,"@id":"?CloserDMF@?$CCloserDMF@$01@@UEBA_NAEBVCDXGIModeDesc@@0@Z"}
+{"/rva":354624,"/size":272,"/vaddr":6442805568,"@id":"?GetMatrixTransform@CDXGISwapChain@@UEAAJPEAUDXGI_MATRIX_3X2_F@@@Z"}
+{"/rva":364864,"/size":208,"/vaddr":6442815808,"@id":"?SetHardwareProtection@CDXGISwapChain@@UEAAJH@Z"}
 {"/rva":400000,"/size":0,"/vaddr":6442850944,"@id":"?_entries@?1??_GetEntries@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGIOutputDuplication@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B"}
-{"/rva":414544,"/size":0,"/vaddr":6442865488,"@id":"__imp_GetFileSize"}
-{"/rva":414560,"/size":0,"/vaddr":6442865504,"@id":"__imp_GetHandleInformation"}
+{"/procedure_size":39,"/rva":74388,"/size":39,"/vaddr":6442525332,"@id":"CDXGISwapChain::MakeWindowAssociation"}
+{"/rva":414560,"/size":0,"/vaddr":6442865504,"@id":"__imp_GetFileSize"}
+{"/rva":414576,"/size":0,"/vaddr":6442865520,"@id":"__imp_GetHandleInformation"}
+{"/procedure_size":12,"/rva":330069,"/size":12,"/vaddr":6442781013,"@id":"`CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList>::InitCommandList'::`1'::dtor$0"}
+{"/procedure_size":34,"/rva":131121,"/size":34,"/vaddr":6442582065,"@id":"`CDXGIAdapter::CheckInterfaceSupport'::`1'::catch$3"}
+{"/procedure_size":12,"/rva":129571,"/size":12,"/vaddr":6442580515,"@id":"`StereoModuleData::EvalAvailability'::`1'::dtor$1"}
+{"/procedure_size":37,"/rva":296140,"/size":37,"/vaddr":6442747084,"@id":"`std::basic_string<char,std::char_traits<char>,std::allocator<char> >::_Copy'::`1'::catch$0"}
+{"/procedure_size":165,"/rva":53264,"/size":165,"/vaddr":6442504208,"@id":"std::vector<SOutputDesc,std::allocator<SOutputDesc> >::push_back"}

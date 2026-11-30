@@ -1,9 +1,14 @@
-{"/rva":456952,"/size":0,"/vaddr":6442907896,"@id":"??_C@_09CBEIEOBJ@BC2_UNORM?$AA@"}
-{"/rva":424384,"/size":0,"/vaddr":6442875328,"@id":"??_C@_0BN@KPNNOOOA@D3DKMTOutputDuplReleaseFrame?$AA@"}
-{"/rva":62216,"/size":304,"/vaddr":6442513160,"@id":"?AdjustEnumForHybrid@CDXGIFactory@@AEAAXXZ"}
+{"/rva":456984,"/size":0,"/vaddr":6442907928,"@id":"??_C@_09CBEIEOBJ@BC2_UNORM?$AA@"}
+{"/rva":424400,"/size":0,"/vaddr":6442875344,"@id":"??_C@_0BN@KPNNOOOA@D3DKMTOutputDuplReleaseFrame?$AA@"}
+{"/rva":62216,"/size":0,"/vaddr":6442513160,"@id":"?AdjustEnumForHybrid@CDXGIFactory@@AEAAXXZ"}
 {"/rva":104112,"/size":16,"/vaddr":6442555056,"@id":"?GetKernelContextHandle@CDXGILightweightDevice@@UEAAPEAXXZ"}
-{"/rva":281368,"/size":232,"/vaddr":6442732312,"@id":"?IsCompatibleWithDevice@@YA_NPEAUIUnknown@@PEAUIDXGIDeviceSubObject@@@Z"}
-{"/rva":330920,"/size":76,"/vaddr":6442781864,"@id":"?NodeIndexFromQueue@@YAIPEAUID3D12CommandQueue@@@Z"}
+{"/rva":281784,"/size":204,"/vaddr":6442732728,"@id":"?IsCompatibleWithDevice@@YA_NPEAUIUnknown@@PEAUIDXGIDeviceSubObject@@@Z"}
+{"/rva":330600,"/size":76,"/vaddr":6442781544,"@id":"?NodeIndexFromQueue@@YAIPEAUID3D12CommandQueue@@@Z"}
 {"/rva":128240,"/size":16,"/vaddr":6442579184,"@id":"?Release@?$CMTUseCountedObject@VCDXGISwapChain@@@@WBA@EAAKXZ"}
+{"/procedure_size":392,"/rva":5392,"/size":392,"/vaddr":6442456336,"@id":"CDXGIFactory::CreateSwapChainForCompositionSurfaceHandle"}
 {"/rva":121421,"/size":135,"/vaddr":6442572365,"@id":"__imp_load_GetProcessUIContextInformation"}
-{"/rva":428112,"/size":0,"/vaddr":6442879056,"@id":"__sz_ext_ms_win_gdi_dc_create_l1_1_1_dll"}
+{"/rva":428144,"/size":0,"/vaddr":6442879088,"@id":"__sz_ext_ms_win_gdi_dc_create_l1_1_1_dll"}
+{"/procedure_size":40,"/rva":131081,"/size":40,"/vaddr":6442582025,"@id":"`CDXGIAdapter::CheckInterfaceSupport'::`1'::catch$2"}
+{"/procedure_size":12,"/rva":132963,"/size":12,"/vaddr":6442583907,"@id":"`CDXGIFactory::SampleAdapters'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":295687,"/size":12,"/vaddr":6442746631,"@id":"`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$4"}
+{"/procedure_size":32,"/rva":285384,"/size":32,"/vaddr":6442736328,"@id":"`std::vector<DISPLAYCONFIG_MODE_INFO,std::allocator<DISPLAYCONFIG_MODE_INFO> >::_Reallocate'::`1'::catch$0"}

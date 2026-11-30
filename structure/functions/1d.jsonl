@@ -5,3 +5,5 @@
 {"@id":"?WarpBeginSystemMemoryCreation@CDXGIOutputDuplication@@AEAAXPEAVIWarpPrivateAPI@@@Z","symbol_ids":["?WarpBeginSystemMemoryCreation@CDXGIOutputDuplication@@AEAAXPEAVIWarpPrivateAPI@@@Z"]}
 {"@id":"__C_specific_handler","symbol_ids":["__C_specific_handler"]}
 {"@id":"__imp_load_GetClassNameA","symbol_ids":["__imp_load_GetClassNameA"]}
+{"@id":"`CDXGISwapChain::~CDXGISwapChain'::`1'::dtor$10","symbol_ids":["`CDXGISwapChain::~CDXGISwapChain'::`1'::dtor$10"]}
+{"@id":"`CLazyModule::CLazyModule'::`1'::dtor$0","symbol_ids":["`CLazyModule::CLazyModule'::`1'::dtor$0"]}

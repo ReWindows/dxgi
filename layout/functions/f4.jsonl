@@ -1,2 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":297028,"/size":216,"@id":"?_Reallocate@?$vector@PEAVCDXGIFactory@@V?$allocator@PEAVCDXGIFactory@@@std@@@std@@IEAAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":296708,"/size":182,"@id":"?_Reallocate@?$vector@PEAVCDXGIFactory@@V?$allocator@PEAVCDXGIFactory@@@std@@@std@@IEAAX_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":122909,"/size":12,"@id":"__imp_load_TranslateMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":238576,"/size":37,"@id":"`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC1>'::`1'::catch$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":280942,"/size":32,"@id":"`CDXGIOutput::GetModeList'::`1'::catch$0"}

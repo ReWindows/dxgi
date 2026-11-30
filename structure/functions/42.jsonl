@@ -1,9 +1,11 @@
 {"@id":"??_M@YAXPEAX_KHP6AX0@Z@Z","symbol_ids":["??_M@YAXPEAX_KHP6AX0@Z@Z"]}
 {"@id":"?AddRef@CPublicUseCountWatcher@@UEAAKXZ","symbol_ids":["?AddRef@CPublicUseCountWatcher@@UEAAKXZ"]}
-{"@id":"?Class@SAdapterDesc@@QEBA?AW4ADAPTER_CLASS@@XZ","symbol_ids":["?Class@SAdapterDesc@@QEBA?AW4ADAPTER_CLASS@@XZ"]}
-{"@id":"?CreateProxiesAndActivateFlip@CDXGISwapChain@@IEAAXPEBI_N1@Z","symbol_ids":["?CreateProxiesAndActivateFlip@CDXGISwapChain@@IEAAXPEBI_N1@Z"]}
+{"@id":"?Class@SAdapterDesc@@QEBA?AW4ADAPTER_CLASS@@XZ","symbol_ids":["?Class@SAdapterDesc@@QEBA?AW4ADAPTER_CLASS@@XZ","SAdapterDesc::Class"]}
+{"@id":"?CreateProxiesAndActivateFlip@CDXGISwapChain@@IEAAXPEBI_N1@Z","symbol_ids":["?CreateProxiesAndActivateFlip@CDXGISwapChain@@IEAAXPEBI_N1@Z","CDXGISwapChain::CreateProxiesAndActivateFlip"]}
 {"@id":"?DXGIRevertToSxS@@YAHXZ","symbol_ids":["?DXGIRevertToSxS@@YAHXZ","DXGIRevertToSxS"]}
 {"@id":"?FindClosestMatchingModeValidate@CDXGIOutput@@QEAAXPEBXPEAX@Z","symbol_ids":["?FindClosestMatchingModeValidate@CDXGIOutput@@QEAAXPEBXPEAX@Z"]}
 {"@id":"?GetPrivateData@?$CDXGIUseCountedObjectImpl@UILockOwner@@UIDXGIIndirectSwapChain@@@@UEAAJAEBU_GUID@@PEAIPEAX@Z","symbol_ids":["?GetPrivateData@?$CDXGIUseCountedObjectImpl@UILockOwner@@UIDXGIIndirectSwapChain@@@@UEAAJAEBU_GUID@@PEAIPEAX@Z","?GetPrivateData@?$CDXGIUseCountedObjectImpl@UILockOwner@@UIDXGISwapChain4@@@@UEAAJAEBU_GUID@@PEAIPEAX@Z"]}
-{"@id":"?SetMatrixTransform@CDXGISwapChain@@UEAAJPEBUDXGI_MATRIX_3X2_F@@@Z","symbol_ids":["?SetMatrixTransform@CDXGISwapChain@@UEAAJPEBUDXGI_MATRIX_3X2_F@@@Z"]}
+{"@id":"?SetMatrixTransform@CDXGISwapChain@@UEAAJPEBUDXGI_MATRIX_3X2_F@@@Z","symbol_ids":["?SetMatrixTransform@CDXGISwapChain@@UEAAJPEBUDXGI_MATRIX_3X2_F@@@Z","CDXGISwapChain::SetMatrixTransform"]}
 {"@id":"?SetPrivateDataHelper@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput6@@@@IEAAJAEBU_GUID@@IPEBXI@Z","symbol_ids":["?SetPrivateDataHelper@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput6@@@@IEAAJAEBU_GUID@@IPEBXI@Z"]}
+{"@id":"`CDXGISwapChain::ScenarioResizeTarget'::`1'::catch$10","symbol_ids":["`CDXGISwapChain::ScenarioResizeTarget'::`1'::catch$10"]}
+{"@id":"`dynamic atexit destructor for 'std::_Error_objects<int>::_Generic_object''","symbol_ids":["`dynamic atexit destructor for 'std::_Error_objects<int>::_Generic_object''"]}

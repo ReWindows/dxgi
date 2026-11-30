@@ -3,3 +3,5 @@
 {"@id":"?ETWWrite@CDXGIFactory@@QEAAXXZ","symbol_ids":["?ETWWrite@CDXGIFactory@@QEAAXXZ"]}
 {"@id":"?IsWindowedStereoEnabled@CDXGIFactory@@UEAAHXZ","symbol_ids":["?IsWindowedStereoEnabled@CDXGIFactory@@UEAAHXZ"]}
 {"@id":"?LogSwapChainStatus@CDXGITelemetryHelper@@QEAAXAEBUSwapChainStatus@1@@Z","symbol_ids":["?LogSwapChainStatus@CDXGITelemetryHelper@@QEAAXAEBUSwapChainStatus@1@@Z"]}
+{"@id":"`CDXGISwapChain::ValidateResizeBuffers'::`1'::dtor$3","symbol_ids":["`CDXGISwapChain::ValidateResizeBuffers'::`1'::dtor$3"]}
+{"@id":"`std::_Uninit_fill_n<SOutputDesc * __ptr64,unsigned __int64,SOutputDesc,std::allocator<SOutputDesc>,SOutputDesc>'::`1'::catch$0","symbol_ids":["`std::_Uninit_fill_n<SOutputDesc * __ptr64,unsigned __int64,SOutputDesc,std::allocator<SOutputDesc>,SOutputDesc>'::`1'::catch$0"]}

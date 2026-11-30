@@ -1,6 +1,10 @@
-{"@id":"?AdjustEnumForHybrid@CDXGIFactory@@AEAAXXZ","symbol_ids":["?AdjustEnumForHybrid@CDXGIFactory@@AEAAXXZ"]}
+{"@id":"?AdjustEnumForHybrid@CDXGIFactory@@AEAAXXZ","symbol_ids":["?AdjustEnumForHybrid@CDXGIFactory@@AEAAXXZ","CDXGIFactory::AdjustEnumForHybrid"]}
 {"@id":"?GetKernelContextHandle@CDXGILightweightDevice@@UEAAPEAXXZ","symbol_ids":["?GetKernelContextHandle@CDXGILightweightDevice@@UEAAPEAXXZ"]}
 {"@id":"?IsCompatibleWithDevice@@YA_NPEAUIUnknown@@PEAUIDXGIDeviceSubObject@@@Z","symbol_ids":["?IsCompatibleWithDevice@@YA_NPEAUIUnknown@@PEAUIDXGIDeviceSubObject@@@Z"]}
 {"@id":"?NodeIndexFromQueue@@YAIPEAUID3D12CommandQueue@@@Z","symbol_ids":["?NodeIndexFromQueue@@YAIPEAUID3D12CommandQueue@@@Z"]}
 {"@id":"?Release@?$CMTUseCountedObject@VCDXGISwapChain@@@@WBA@EAAKXZ","symbol_ids":["?Release@?$CMTUseCountedObject@VCDXGISwapChain@@@@WBA@EAAKXZ"]}
 {"@id":"__imp_load_GetProcessUIContextInformation","symbol_ids":["__imp_load_GetProcessUIContextInformation"]}
+{"@id":"`CDXGIAdapter::CheckInterfaceSupport'::`1'::catch$2","symbol_ids":["`CDXGIAdapter::CheckInterfaceSupport'::`1'::catch$2"]}
+{"@id":"`CDXGIFactory::SampleAdapters'::`1'::dtor$1","symbol_ids":["`CDXGIFactory::SampleAdapters'::`1'::dtor$1"]}
+{"@id":"`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$4","symbol_ids":["`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$4"]}
+{"@id":"`std::vector<DISPLAYCONFIG_MODE_INFO,std::allocator<DISPLAYCONFIG_MODE_INFO> >::_Reallocate'::`1'::catch$0","symbol_ids":["`std::vector<DISPLAYCONFIG_MODE_INFO,std::allocator<DISPLAYCONFIG_MODE_INFO> >::_Reallocate'::`1'::catch$0"]}

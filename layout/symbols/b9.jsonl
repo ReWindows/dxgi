@@ -1,5 +1,10 @@
 {"/rva":90772,"/size":156,"/vaddr":6442541716,"@id":"??0CDXGIOutput@@QEAA@XZ"}
-{"/rva":450544,"/size":0,"/vaddr":6442901488,"@id":"??_C@_0CA@GKEEKOLD@DXGIGetDebugInterface1Generated?$AA@"}
-{"/rva":452008,"/size":0,"/vaddr":6442902952,"@id":"??_C@_0L@NCHPIEFJ@?4?4?4_IGNORE?$AA@"}
-{"/rva":450336,"/size":0,"/vaddr":6442901280,"@id":"??_C@_0N@FDJGKJEO@D3DBehaviors?$AA@"}
-{"/rva":57132,"/size":228,"/vaddr":6442508076,"@id":"?RemoveAdapter@CDXGIFactory@@QEAAXPEAVCDXGIAdapter@@@Z"}
+{"/rva":450576,"/size":0,"/vaddr":6442901520,"@id":"??_C@_0CA@GKEEKOLD@DXGIGetDebugInterface1Generated?$AA@"}
+{"/rva":452040,"/size":0,"/vaddr":6442902984,"@id":"??_C@_0L@NCHPIEFJ@?4?4?4_IGNORE?$AA@"}
+{"/rva":450368,"/size":0,"/vaddr":6442901312,"@id":"??_C@_0N@FDJGKJEO@D3DBehaviors?$AA@"}
+{"/rva":57132,"/size":0,"/vaddr":6442508076,"@id":"?RemoveAdapter@CDXGIFactory@@QEAAXPEAVCDXGIAdapter@@@Z"}
+{"/procedure_size":617,"/rva":59004,"/size":617,"/vaddr":6442509948,"@id":"CDXGIFactory::~CDXGIFactory"}
+{"/procedure_size":108,"/rva":16080,"/size":108,"/vaddr":6442467024,"@id":"CDXGISwapChain::SetHDRMetaData"}
+{"/procedure_size":43,"/rva":239517,"/size":43,"/vaddr":6442690461,"@id":"`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC>'::`1'::catch$3"}
+{"/procedure_size":12,"/rva":129362,"/size":12,"/vaddr":6442580306,"@id":"`MaximizedWindowedFullscreenGame'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":136194,"/size":12,"/vaddr":6442587138,"@id":"`SwapChainWindowEventHook'::`1'::dtor$2"}

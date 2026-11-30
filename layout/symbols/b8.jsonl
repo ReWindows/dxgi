@@ -1,7 +1,11 @@
-{"/rva":219568,"/size":0,"/vaddr":6442670512,"@id":"??1?$CComPtr@UIDXGIDevice1@@@ATL@@QEAA@XZ"}
-{"/rva":421328,"/size":0,"/vaddr":6442872272,"@id":"??_C@_0BD@CCEDDPFJ@D3DKMTCreateDevice?$AA@"}
+{"/rva":219616,"/size":0,"/vaddr":6442670560,"@id":"??1?$CComPtr@UIDXGIDevice1@@@ATL@@QEAA@XZ"}
+{"/rva":421344,"/size":0,"/vaddr":6442872288,"@id":"??_C@_0BD@CCEDDPFJ@D3DKMTCreateDevice?$AA@"}
 {"/rva":103856,"/size":0,"/vaddr":6442554800,"@id":"?CreateSubresourceSurface@?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAJIPEAPEAUIDXGISurface2@@@Z"}
 {"/rva":86192,"/size":32,"/vaddr":6442537136,"@id":"?GetHardwareProtection@CDXGISwapChain@@UEAAJPEAH@Z"}
 {"/rva":127392,"/size":16,"/vaddr":6442578336,"@id":"?GetParent@CDXGISwapChain@@WIA@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":125808,"/size":16,"/vaddr":6442576752,"@id":"?Release@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@WJA@EAAKXZ"}
-{"/rva":522544,"/size":0,"/vaddr":6442973488,"@id":"ext-ms-win-ntuser-windowclass-l1-1-1_NULL_THUNK_DATA_DLB"}
+{"/rva":125776,"/size":16,"/vaddr":6442576720,"@id":"?Release@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@WJA@EAAKXZ"}
+{"/procedure_size":149,"/rva":64192,"/size":149,"/vaddr":6442515136,"@id":"CDXGIFactory::EnumAdapters"}
+{"/procedure_size":12,"/rva":384083,"/size":12,"/vaddr":6442835027,"@id":"`ATL::CComObject<CDXGI2Factory>::CComObject<CDXGI2Factory>'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":306047,"/size":12,"/vaddr":6442756991,"@id":"`CMTUseCountedObject<CDXGIIndirectSwapChain>::~CMTUseCountedObject<CDXGIIndirectSwapChain>'::`1'::dtor$0"}
+{"/procedure_size":32,"/rva":288731,"/size":32,"/vaddr":6442739675,"@id":"`std::_List_buy<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo>,std::allocator<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo> > >::_Buynode<HWND__ * __ptr64 & __ptr64,CLazyModule::DCompositionInfo>'::`1'::catch$0"}
+{"/rva":522560,"/size":0,"/vaddr":6442973504,"@id":"ext-ms-win-ntuser-windowclass-l1-1-1_NULL_THUNK_DATA_DLB"}
