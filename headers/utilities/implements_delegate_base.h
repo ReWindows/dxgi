@@ -1,13 +1,16 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 3 member(s).
+// Reconstructed from dxgi.dll by Windissect. 4 member(s).
 namespace winrt::impl {
 class implements_delegate_base {
 public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?decrement_reference@implements_delegate_base@impl@winrt@@QEAAIXZ
     unsigned int decrement_reference();
+    // Category: Ctor | Source: PDB Internal
+    // Symbol: ??0implements_delegate_base@impl@winrt@@QEAA@XZ
+    implements_delegate_base();
     // Category: Method | Source: PDB Internal
     // Symbol: ?increment_reference@implements_delegate_base@impl@winrt@@QEAAIXZ
     unsigned int increment_reference();

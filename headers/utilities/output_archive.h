@@ -1,10 +1,13 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 17 member(s).
+// Reconstructed from dxgi.dll by Windissect. 15 member(s).
 namespace tson {
 class output_archive {
 public:
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?finish@output_archive@tson@@QEAAJXZ
+    long finish();
     // Category: Method | Source: PDB Internal
     // Symbol: ?finishNode@output_archive@tson@@QEAAXXZ
     void finishNode();

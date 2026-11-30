@@ -1,4 +1,5 @@
 {"@id":"??$?RUSGuid@@@?$_Uhash_compare@USGuid@@V?$hash@USGuid@@@std@@U?$equal_to@USGuid@@@3@@std@@QEBA_KAEBUSGuid@@@Z","symbol_ids":["??$?RUSGuid@@@?$_Uhash_compare@USGuid@@V?$hash@USGuid@@@std@@U?$equal_to@USGuid@@@3@@std@@QEBA_KAEBUSGuid@@@Z"]}
+{"@id":"??0?$atomic@I@std@@QEAA@I@Z","symbol_ids":["??0?$atomic@I@std@@QEAA@I@Z"]}
 {"@id":"??1CRegistryWatcher@@QEAA@XZ","symbol_ids":["??1CRegistryWatcher@@QEAA@XZ"]}
 {"@id":"?Abandon@CDXGIIndirectSwapChain@@UEAAJXZ","symbol_ids":["?Abandon@CDXGIIndirectSwapChain@@UEAAJXZ"]}
 {"@id":"?GetEvictionPriority@CD3D12Resource@@UEAAJPEAI@Z","symbol_ids":["?GetEvictionPriority@CD3D12Resource@@UEAAJPEAI@Z","?GetUsage@CD3D12Resource@@UEAAJPEAI@Z"]}
@@ -6,9 +7,9 @@
 {"@id":"?Present@CD3D12Device@@UEAAJPEBUDXGI_PRESENTSURFACE@@IPEAUIDXGIResource@@PEAXIIPEAI@Z","symbol_ids":["?Present@CD3D12Device@@UEAAJPEBUDXGI_PRESENTSURFACE@@IPEAUIDXGIResource@@PEAXIIPEAI@Z"]}
 {"@id":"?QueryMaximizedWindowedFullscreen@CModule@@AEAAXXZ","symbol_ids":["?QueryMaximizedWindowedFullscreen@CModule@@AEAAXXZ"]}
 {"@id":"?UpdateHDRConvertCB@CHDRConverterDx12@@UEAAJ_NPEBUHDRConvertCb@@@Z","symbol_ids":["?UpdateHDRConvertCB@CHDRConverterDx12@@UEAAJ_NPEBUHDRConvertCb@@@Z"]}
+{"@id":"?_InternalQueryInterface@CDXGIOutput@@QEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?_InternalQueryInterface@CDXGIOutput@@QEAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"CreateDXGIFactory","symbol_ids":["CreateDXGIFactory"]}
 {"@id":"McTemplateU0pqqqqqqqq_EtwEventWriteTransfer","symbol_ids":["McTemplateU0pqqqqqqqq_EtwEventWriteTransfer"]}
 {"@id":"SdbReadBinaryTag","symbol_ids":["SdbReadBinaryTag"]}
 {"@id":"_vsnwprintf","symbol_ids":["_vsnwprintf"]}
 {"@id":"`AdapterEnumWnfCallback'::`1'::dtor$2","symbol_ids":["`AdapterEnumWnfCallback'::`1'::dtor$2"]}
-{"@id":"std::remove_if<std::_Vector_iterator<std::_Vector_val<std::_Simple_types<CDXGIEnumeratedMode> > >,<lambda_bec204ad8990658612c367a265bb9869> >","symbol_ids":["std::remove_if<std::_Vector_iterator<std::_Vector_val<std::_Simple_types<CDXGIEnumeratedMode> > >,<lambda_bec204ad8990658612c367a265bb9869> >"]}

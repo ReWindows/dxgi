@@ -11,8 +11,8 @@ public:
     // Symbol: ?Cleanup@CHDRConverterDx11@@UEAAX_N@Z
     virtual void Cleanup(bool);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?Convert@CHDRConverterDx11@@UEAAJPEAUIUnknown@@0II0@Z
-    virtual long Convert(IUnknown *, IUnknown *, unsigned int, unsigned int, IUnknown *);
+    // Symbol: ?Convert@CHDRConverterDx11@@UEAAJPEAUIUnknown@@PEAUIDXGIResource@@II1@Z
+    virtual long Convert(IUnknown *, IDXGIResource *, unsigned int, unsigned int, IDXGIResource *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?Initialize@CHDRConverterDx11@@UEAAJ_NPEAUIUnknown@@AEBW4DXGI_FORMAT@@2I_KPEBE34@Z
     virtual long Initialize(bool, IUnknown *, int const &, int const &, unsigned int, uint64_t, unsigned char const *, uint64_t, unsigned char const *);

@@ -1,15 +1,12 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 27 member(s).
+// Reconstructed from dxgi.dll by Windissect. 25 member(s).
 class CDXGITelemetryHelper {
 public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?LogCompatShimModeChangeInfo@CDXGITelemetryHelper@@QEAAXAEBUCompatShimModeChangeInfo@@@Z
     void LogCompatShimModeChangeInfo(CompatShimModeChangeInfo const &);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?LogCompatString@CDXGITelemetryHelper@@QEAAXPEBD@Z
-    void LogCompatString(char const *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?LogCreateSwapChainDDAEvent@CDXGITelemetryHelper@@QEAAXPEAVCDXGIAdapter@@PEAUIUnknown@@PEBUDXGI_SWAP_CHAIN_DESC1@@PEAPEAUIDXGISwapChainDWM1@@J@Z
     void LogCreateSwapChainDDAEvent(CDXGIAdapter *, IUnknown *, DXGI_SWAP_CHAIN_DESC1const *, IDXGISwapChainDWM1* *, long);
@@ -20,17 +17,14 @@ public:
     // Symbol: ?LogCreateSwapChainEvent@CDXGITelemetryHelper@@QEAAXPEAVCDXGIAdapter@@PEAUIUnknown@@PEBUDXGI_SWAP_CHAIN_DESC@@PEAPEAUIDXGISwapChain@@J@Z
     void LogCreateSwapChainEvent(CDXGIAdapter *, IUnknown *, DXGI_SWAP_CHAIN_DESC const *, IDXGISwapChain * *, long);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?LogCreateSwapChainForCompositionEvent@CDXGITelemetryHelper@@QEAAXPEAVCDXGIAdapter@@PEAUIUnknown@@PEBUDXGI_SWAP_CHAIN_DESC1@@PEAPEAUIDXGISwapChain1@@J@Z
-    void LogCreateSwapChainForCompositionEvent(CDXGIAdapter *, IUnknown *, DXGI_SWAP_CHAIN_DESC1const *, IDXGISwapChain1* *, long);
+    // Symbol: ?LogCreateSwapChainForCompositionEvent@CDXGITelemetryHelper@@QEAAXPEAVCDXGIAdapter@@PEAUIUnknown@@PEBUDXGI_SWAP_CHAIN_DESC_INTERNAL@@PEAPEAUIDXGISwapChain1@@J@Z
+    void LogCreateSwapChainForCompositionEvent(CDXGIAdapter *, IUnknown *, DXGI_SWAP_CHAIN_DESC_INTERNAL const *, IDXGISwapChain1* *, long);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?LogCreateSwapChainForCompositionSurfaceHandleEvent@CDXGITelemetryHelper@@QEAAXPEAVCDXGIAdapter@@PEAUIUnknown@@PEBUDXGI_SWAP_CHAIN_DESC1@@PEAPEAUIDXGISwapChain1@@J@Z
-    void LogCreateSwapChainForCompositionSurfaceHandleEvent(CDXGIAdapter *, IUnknown *, DXGI_SWAP_CHAIN_DESC1const *, IDXGISwapChain1* *, long);
+    // Symbol: ?LogCreateSwapChainForCompositionSurfaceHandleEvent@CDXGITelemetryHelper@@QEAAXPEAVCDXGIAdapter@@PEAUIUnknown@@PEBUDXGI_SWAP_CHAIN_DESC_INTERNAL@@PEAPEAUIDXGISwapChain1@@J@Z
+    void LogCreateSwapChainForCompositionSurfaceHandleEvent(CDXGIAdapter *, IUnknown *, DXGI_SWAP_CHAIN_DESC_INTERNAL const *, IDXGISwapChain1* *, long);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?LogCreateSwapChainForCoreWindowEvent@CDXGITelemetryHelper@@QEAAXPEAVCDXGIAdapter@@PEAUIUnknown@@PEBUDXGI_SWAP_CHAIN_DESC1@@PEAPEAUIDXGISwapChain1@@J@Z
-    void LogCreateSwapChainForCoreWindowEvent(CDXGIAdapter *, IUnknown *, DXGI_SWAP_CHAIN_DESC1const *, IDXGISwapChain1* *, long);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?LogCreateSwapChainForHwndEvent@CDXGITelemetryHelper@@QEAAXPEAVCDXGIAdapter@@PEAUIUnknown@@PEBUDXGI_SWAP_CHAIN_DESC1@@PEBUDXGI_SWAP_CHAIN_FULLSCREEN_DESC@@PEAPEAUIDXGISwapChain1@@J@Z
-    void LogCreateSwapChainForHwndEvent(CDXGIAdapter *, IUnknown *, DXGI_SWAP_CHAIN_DESC1const *, DXGI_SWAP_CHAIN_FULLSCREEN_DESC const *, IDXGISwapChain1* *, long);
+    // Symbol: ?LogCreateSwapChainForHwndEvent@CDXGITelemetryHelper@@QEAAXPEAVCDXGIAdapter@@PEAUIUnknown@@PEBUDXGI_SWAP_CHAIN_DESC_INTERNAL@@PEAPEAUIDXGISwapChain1@@J@Z
+    void LogCreateSwapChainForHwndEvent(CDXGIAdapter *, IUnknown *, DXGI_SWAP_CHAIN_DESC_INTERNAL const *, IDXGISwapChain1* *, long);
     // Category: Method | Source: PDB Internal
     // Symbol: ?LogDXGI2FactoryCreateAttempt@CDXGITelemetryHelper@@QEAAXI@Z
     void LogDXGI2FactoryCreateAttempt(unsigned int);
@@ -38,8 +32,8 @@ public:
     // Symbol: ?LogDeviceRemovalSupportStatus@CDXGITelemetryHelper@@QEAAX_NJ@Z
     void LogDeviceRemovalSupportStatus(bool, long);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?LogEffectCreation@CDXGITelemetryHelper@@QEAAXAEBU_LUID@@AEBUDXGI_EFFECT_DESC@@W4DXGI_FORMAT@@2W4DXGI_COLOR_SPACE_TYPE@@3IIIIUPACKAGE_VERSION@@GGIIUSysConfigTelemetryInfo@@W4DXGI_EFFECT_FAIL_REASON@@_NJ@Z
-    void LogEffectCreation(_LUID const &, DXGI_EFFECT_DESC const &, int, int, int, int, unsigned int, unsigned int, unsigned int, unsigned int, PACKAGE_VERSION, unsigned short, unsigned short, unsigned int, unsigned int, SysConfigTelemetryInfo, int, bool, long);
+    // Symbol: ?LogEffectCreation@CDXGITelemetryHelper@@QEAAXAEBU_LUID@@AEBUDXGI_EFFECT_DESC@@W4DXGI_FORMAT@@2W4DXGI_COLOR_SPACE_TYPE@@3IIIIUPACKAGE_VERSION@@GGIIW4DXGI_EFFECT_FAIL_REASON@@J@Z
+    void LogEffectCreation(_LUID const &, DXGI_EFFECT_DESC const &, int, int, int, int, unsigned int, unsigned int, unsigned int, unsigned int, PACKAGE_VERSION, unsigned short, unsigned short, unsigned int, unsigned int, int, long);
     // Category: Method | Source: PDB Internal
     // Symbol: ?LogFullscreenPresentInfo@CDXGITelemetryHelper@@QEAAXAEBU_LUID@@AEBUFullscreenPresentInfo@@@Z
     void LogFullscreenPresentInfo(_LUID const &, FullscreenPresentInfo const &);

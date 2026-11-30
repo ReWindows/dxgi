@@ -1,20 +1,22 @@
 {"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(D3DDDI_DESTROYPAGINGQUEUE *)>","symbol_ids":["<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(D3DDDI_DESTROYPAGINGQUEUE *)>"]}
 {"@id":"??$_Reallocate_grow_by@V<lambda_9013ee9e23efe4882b67eff5b0ecf103>@@$$V@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEAAAEAV01@_KV<lambda_9013ee9e23efe4882b67eff5b0ecf103>@@@Z","symbol_ids":["??$_Reallocate_grow_by@V<lambda_9013ee9e23efe4882b67eff5b0ecf103>@@$$V@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEAAAEAV01@_KV<lambda_9013ee9e23efe4882b67eff5b0ecf103>@@@Z"]}
 {"@id":"??4?$CComPtrEx@VCDXGIOutput@@@@QEAAPEAVCDXGIOutput@@PEAV1@@Z","symbol_ids":["??4?$CComPtrEx@VCDXGIOutput@@@@QEAAPEAVCDXGIOutput@@PEAV1@@Z"]}
-{"@id":"?GetCurrentBackBufferIndex@CDXGISwapChain@@WHI@EAAIXZ","symbol_ids":["?GetCurrentBackBufferIndex@CDXGISwapChain@@WHI@EAAIXZ"]}
+{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_TestLoc1Perf@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_TestLoc1Perf@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
 {"@id":"?GetDesc@CDXGIOutput@@UEAAJPEAUDXGI_OUTPUT_DWM_DESC@@@Z","symbol_ids":["?GetDesc@CDXGIOutput@@UEAAJPEAUDXGI_OUTPUT_DWM_DESC@@@Z"]}
 {"@id":"?IsPassthrough@CSREffect@@UEAAHXZ","symbol_ids":["?IsPassthrough@CSREffect@@UEAAHXZ"]}
+{"@id":"?LogFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@2@AEBUResultStatus@12@PEBG_NPEAG_KPEAD7W4FailureFlags@2@PEAUFailureInfo@2@@Z","symbol_ids":["?LogFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@2@AEBUResultStatus@12@PEBG_NPEAG_KPEAD7W4FailureFlags@2@PEAUFailureInfo@2@@Z"]}
 {"@id":"?Swap@RawUsageIndex@details_abi@wil@@QEAAXAEAV123@@Z","symbol_ids":["?Swap@RawUsageIndex@details_abi@wil@@QEAAXAEAV123@@Z"]}
 {"@id":"?TakeRef@CDXGIOutput@@QEAAXAEBUSOutputDesc@@PEAVCDXGIAdapter@@@Z","symbol_ids":["?TakeRef@CDXGIOutput@@QEAAXAEBUSOutputDesc@@PEAVCDXGIAdapter@@@Z"]}
 {"@id":"?_FailFastImmediate_Unexpected@in1diag3@details@wil@@YAXXZ","symbol_ids":["?_FailFastImmediate_Unexpected@in1diag3@details@wil@@YAXXZ"]}
+{"@id":"?_GetEntries@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGILightweightDevice@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ","symbol_ids":["?_GetEntries@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGILightweightDevice@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ"]}
 {"@id":"?increment_reference@implements_delegate_base@impl@winrt@@QEAAIXZ","symbol_ids":["?increment_reference@implements_delegate_base@impl@winrt@@QEAAIXZ"]}
-{"@id":"?startNode@input_archive@tson@@QEAAXXZ","symbol_ids":["?startNode@input_archive@tson@@QEAAXXZ"]}
 {"@id":"AslGuidToString_UStr","symbol_ids":["AslGuidToString_UStr"]}
 {"@id":"AslRegistryGetUInt32","symbol_ids":["AslRegistryGetUInt32"]}
 {"@id":"SdbpCheckMatchingRegistryValue","symbol_ids":["SdbpCheckMatchingRegistryValue"]}
 {"@id":"SdbpGetTagHeadSize","symbol_ids":["SdbpGetTagHeadSize"]}
 {"@id":"__imp_load_AssocQueryStringW","symbol_ids":["__imp_load_AssocQueryStringW"]}
 {"@id":"`CDXGIFactory::CreateSoftwareAdapter'::`1'::dtor$0","symbol_ids":["`CDXGIFactory::CreateSoftwareAdapter'::`1'::dtor$0"]}
+{"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIAdapter5>::SetPrivateDataHelper'::`1'::dtor$1","symbol_ids":["`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIAdapter5>::SetPrivateDataHelper'::`1'::dtor$1","`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIOutput6>::SetPrivateDataHelper'::`1'::dtor$1","`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIFactory8>::SetPrivateDataHelper'::`1'::dtor$1","`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGILightweightDevice>::SetPrivateDataHelper'::`1'::dtor$1","`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIOutputDuplication>::SetPrivateDataHelper'::`1'::dtor$1","`CDXGIUseCountedObjectImpl<ILockOwner,IDXGIIndirectSwapChain>::SetPrivateDataHelper'::`1'::dtor$1","`CDXGIUseCountedObjectImpl<ILockOwner,IDXGISwapChain5>::SetPrivateDataHelper'::`1'::dtor$1"]}
 {"@id":"`CDXGISwapChain::SetFullscreenState'::`1'::dtor$1","symbol_ids":["`CDXGISwapChain::SetFullscreenState'::`1'::dtor$1"]}
 {"@id":"`CUseCountedObject<CD3D12Fence>::CUseCountedObject<CD3D12Fence>'::`1'::dtor$1","symbol_ids":["`CUseCountedObject<CD3D12Fence>::CUseCountedObject<CD3D12Fence>'::`1'::dtor$1"]}
 {"@id":"`WrapProcessHandle'::`1'::dtor$0","symbol_ids":["`WrapProcessHandle'::`1'::dtor$0"]}

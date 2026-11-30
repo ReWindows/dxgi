@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 13 member(s).
+// Reconstructed from dxgi.dll by Windissect. 10 member(s).
 namespace SREffectRenderPassDx12 {
 class CShaderResourceBuilder {
 public:
@@ -18,17 +18,11 @@ public:
     // Symbol: ?GetOutputResNoRef@CShaderResourceBuilder@SREffectRenderPassDx12@@QEAAJIIPEAPEAUID3D12Resource@@@Z
     long GetOutputResNoRef(unsigned int, unsigned int, ID3D12Resource * *);
     // Category: Accessor | Source: PDB Internal
-    // Symbol: ?GetOverlayResNoRef@CShaderResourceBuilder@SREffectRenderPassDx12@@QEAAJPEBUDDSData@@PEAUID3D12GraphicsCommandList@@PEAPEAUID3D12Resource@@@Z
-    long GetOverlayResNoRef(DDSData const *, ID3D12GraphicsCommandList *, ID3D12Resource * *);
-    // Category: Accessor | Source: PDB Internal
-    // Symbol: ?GetPassthroughSdrRtNoRef@CShaderResourceBuilder@SREffectRenderPassDx12@@QEAAJIIPEAPEAUID3D12Resource@@@Z
-    long GetPassthroughSdrRtNoRef(unsigned int, unsigned int, ID3D12Resource * *);
-    // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetSrcFormatIntNoRef@CShaderResourceBuilder@SREffectRenderPassDx12@@QEAAJIIPEAPEAUID3D12Resource@@@Z
     long GetSrcFormatIntNoRef(unsigned int, unsigned int, ID3D12Resource * *);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?Initialize@CShaderResourceBuilder@SREffectRenderPassDx12@@QEAAJPEAUID3D12Device4@@PEAUID3D12CommandQueue@@PEAXW4DXGI_FORMAT@@3IAEBUDSR_SIZE@@44@Z
-    long Initialize(ID3D12Device4*, ID3D12CommandQueue *, void *, int, int, unsigned int, DSR_SIZE const &, DSR_SIZE const &, DSR_SIZE const &);
+    // Symbol: ?Initialize@CShaderResourceBuilder@SREffectRenderPassDx12@@QEAAJPEAUID3D12Device4@@PEAUID3D12CommandQueue@@PEAXW4DXGI_FORMAT@@3IAEBUDSR_SIZE@@4@Z
+    long Initialize(ID3D12Device4*, ID3D12CommandQueue *, void *, int, int, unsigned int, DSR_SIZE const &, DSR_SIZE const &);
     // Category: Method | Source: PDB Internal
     // Symbol: ?UpdateShaderResource@CShaderResourceBuilder@SREffectRenderPassDx12@@QEAAXPEBUSRConstantBuffer@@@Z
     void UpdateShaderResource(SRConstantBuffer const *);
@@ -36,9 +30,6 @@ public:
     // Symbol: ??1CShaderResourceBuilder@SREffectRenderPassDx12@@QEAA@XZ
     ~CShaderResourceBuilder();
 private:
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?CreateOverlayResource@CShaderResourceBuilder@SREffectRenderPassDx12@@AEAAJXZ
-    long CreateOverlayResource();
     // Category: Method | Source: PDB Internal
     // Symbol: ?CreateResources@CShaderResourceBuilder@SREffectRenderPassDx12@@AEAAJI@Z
     long CreateResources(unsigned int);

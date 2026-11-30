@@ -1,12 +1,14 @@
 {"@id":"??0?$CComPtr@UID3D12CommandAllocator@@@ATL@@QEAA@XZ","symbol_ids":["??0?$CComPtr@UID3D12CommandAllocator@@@ATL@@QEAA@XZ","??0?$CComPtr@UID3D12CommandQueue@@@ATL@@QEAA@XZ","??0?$CComPtr@UID3D12DeviceChild@@@ATL@@QEAA@XZ","??0?$CComPtr@UIDXGIKeyedMutex@@@ATL@@QEAA@XZ","??0?$CComPtr@UIDXGIResource@@@ATL@@QEAA@XZ","??0?$unique_usecntptr@UIDXGIResource@@@@QEAA@XZ","??0SafeHANDLE@@QEAA@XZ"]}
+{"@id":"??0?$atomic@P6AXPEAX@Z@std@@QEAA@Q6AXPEAX@Z@Z","symbol_ids":["??0?$atomic@P6AXPEAX@Z@std@@QEAA@Q6AXPEAX@Z@Z"]}
 {"@id":"??0CETWEvent_IDXGISwapChain_GetFrameStatistics@@QEAA@PEAXPEBUDXGI_FRAME_STATISTICS@@@Z","symbol_ids":["??0CETWEvent_IDXGISwapChain_GetFrameStatistics@@QEAA@PEAXPEBUDXGI_FRAME_STATISTICS@@@Z"]}
 {"@id":"??1?$_Alloc_construct_ptr@V?$allocator@U?$_List_node@UNotificationRecord@NotificationRegistry@@PEAX@std@@@std@@@std@@QEAA@XZ","symbol_ids":["??1?$_Alloc_construct_ptr@V?$allocator@U?$_List_node@UNotificationRecord@NotificationRegistry@@PEAX@std@@@std@@@std@@QEAA@XZ","??1?$_Alloc_construct_ptr@V?$allocator@U?$_Tree_node@U?$pair@$$CBK_N@std@@PEAX@std@@@std@@@std@@QEAA@XZ","??1?$_Alloc_construct_ptr@V?$allocator@U?$_Tree_node@U?$pair@$$CBU_LUID@@H@std@@PEAX@std@@@std@@@std@@QEAA@XZ","??1?$_Alloc_construct_ptr@V?$allocator@U?$_Tree_node@U?$pair@$$CBU_LUID@@_N@std@@PEAX@std@@@std@@@std@@QEAA@XZ"]}
 {"@id":"??1CLazyModule@@QEAA@XZ","symbol_ids":["??1CLazyModule@@QEAA@XZ"]}
 {"@id":"??_ECSREffectImpl@@UEAAPEAXI@Z","symbol_ids":["??_ECSREffectImpl@@UEAAPEAXI@Z","??_GCSREffectImpl@@UEAAPEAXI@Z"]}
+{"@id":"?AddRef@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@WLI@EAAKXZ","symbol_ids":["?AddRef@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@WLI@EAAKXZ","?AddRef@?$CComObject@VCDXGIOutput@@@ATL@@WLI@EAAKXZ"]}
 {"@id":"?CleanupThread@?$ThreadAffinitizedWorkerThread@W4MUTEX_COMMANDS@@@@IEAAXXZ","symbol_ids":["?CleanupThread@?$ThreadAffinitizedWorkerThread@W4MUTEX_COMMANDS@@@@IEAAXXZ"]}
 {"@id":"?GetColorSpace@CDXGISwapChain@@UEAA?AW4DXGI_MULTIPLANE_OVERLAY_YCbCr_FLAGS@@XZ","symbol_ids":["?GetColorSpace@CDXGISwapChain@@UEAA?AW4DXGI_MULTIPLANE_OVERLAY_YCbCr_FLAGS@@XZ"]}
 {"@id":"?GetPrimaryVidPnSourceId@CDXGIBaseAdapter@@UEAAIXZ","symbol_ids":["?GetPrimaryVidPnSourceId@CDXGIBaseAdapter@@UEAAIXZ"]}
-{"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WJA@EAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WJA@EAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?WrapProcessHandle@@YA?AUProcessHandle@Internal@Handles@Foundation@Windows@winrt@@PEAX@Z","symbol_ids":["?WrapProcessHandle@@YA?AUProcessHandle@Internal@Handles@Foundation@Windows@winrt@@PEAX@Z"]}
 {"@id":"?unconditional_release_ref@?$com_ptr@UIApartmentShutdown@@@winrt@@AEAAXXZ","symbol_ids":["?unconditional_release_ref@?$com_ptr@UIApartmentShutdown@@@winrt@@AEAAXXZ"]}
 {"@id":"Feature_Arm64XMatching__private_IsEnabledFallback","symbol_ids":["Feature_Arm64XMatching__private_IsEnabledFallback"]}
+{"@id":"`CDXGIFactory::SetSingleAdapterHybridModeInitial'::`1'::dtor$0","symbol_ids":["`CDXGIFactory::SetSingleAdapterHybridModeInitial'::`1'::dtor$0"]}

@@ -1,13 +1,12 @@
 {"@id":"??0bad_alloc@std@@QEAA@AEBV01@@Z","symbol_ids":["??0bad_alloc@std@@QEAA@AEBV01@@Z"]}
 {"@id":"??0bad_alloc@std@@QEAA@XZ","symbol_ids":["??0bad_alloc@std@@QEAA@XZ"]}
 {"@id":"??0hresult_access_denied@winrt@@QEAA@AEBU01@@Z","symbol_ids":["??0hresult_access_denied@winrt@@QEAA@AEBU01@@Z","??0hresult_canceled@winrt@@QEAA@AEBU01@@Z","??0hresult_changed_state@winrt@@QEAA@AEBU01@@Z","??0hresult_class_not_available@winrt@@QEAA@AEBU01@@Z","??0hresult_class_not_registered@winrt@@QEAA@AEBU01@@Z","??0hresult_illegal_delegate_assignment@winrt@@QEAA@AEBU01@@Z","??0hresult_illegal_method_call@winrt@@QEAA@AEBU01@@Z","??0hresult_illegal_state_change@winrt@@QEAA@AEBU01@@Z","??0hresult_invalid_argument@winrt@@QEAA@AEBU01@@Z","??0hresult_no_interface@winrt@@QEAA@AEBU01@@Z","??0hresult_not_implemented@winrt@@QEAA@AEBU01@@Z","??0hresult_out_of_bounds@winrt@@QEAA@AEBU01@@Z","??0hresult_wrong_thread@winrt@@QEAA@AEBU01@@Z"]}
-{"@id":"??1?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@QEAA@XZ","symbol_ids":["??1?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@QEAA@XZ"]}
+{"@id":"??1?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@QEAA@XZ","symbol_ids":["??1?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@QEAA@XZ","?_Tidy@?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@AEAAXXZ"]}
 {"@id":"?Copy0F@CDetourDis@@IEAAPEAEPEBUCOPYENTRY@1@PEAE1@Z","symbol_ids":["?Copy0F@CDetourDis@@IEAAPEAEPEBUCOPYENTRY@1@PEAE1@Z"]}
 {"@id":"?CreateEffect@AutoHDR@@YAJIPEAPEAUISwapChainEffect@@@Z","symbol_ids":["?CreateEffect@AutoHDR@@YAJIPEAPEAUISwapChainEffect@@@Z"]}
+{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_DisplayBugBundle_2506@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_DisplayBugBundle_2506@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
 {"@id":"?GetFrameMoveRects@CDXGIOutputDuplication@@UEAAJIPEAUDXGI_OUTDUPL_MOVE_RECT@@PEAI@Z","symbol_ids":["?GetFrameMoveRects@CDXGIOutputDuplication@@UEAAJIPEAUDXGI_OUTDUPL_MOVE_RECT@@PEAI@Z"]}
 {"@id":"?PostCommand@?$ThreadAffinitizedWorkerThread@W4ProxyWindowCommands@@@@IEAAJW4ProxyWindowCommands@@PEBX@Z","symbol_ids":["?PostCommand@?$ThreadAffinitizedWorkerThread@W4ProxyWindowCommands@@@@IEAAJW4ProxyWindowCommands@@PEBX@Z"]}
-{"@id":"?Release@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@WIA@EAAKXZ","symbol_ids":["?Release@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@WIA@EAAKXZ"]}
-{"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_AutoSR_PackageAvailableNotification@@@details@wil@@QEAA_NXZ","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_AutoSR_PackageAvailableNotification@@@details@wil@@QEAA_NXZ"]}
 {"@id":"AslDoesDirectoryExistNtPath","symbol_ids":["AslDoesDirectoryExistNtPath"]}
 {"@id":"AslFree","symbol_ids":["AslFree"]}
 {"@id":"`CDXGIAdapter::EnumOutputsImpl'::`1'::catch$6","symbol_ids":["`CDXGIAdapter::EnumOutputsImpl'::`1'::catch$6"]}

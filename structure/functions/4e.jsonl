@@ -5,13 +5,9 @@
 {"@id":"??1CSREffectDx12@@UEAA@XZ","symbol_ids":["??1CSREffectDx12@@UEAA@XZ"]}
 {"@id":"??1test_state@tip2@@QEAA@XZ","symbol_ids":["??1test_state@tip2@@QEAA@XZ"]}
 {"@id":"?CloseAdapters@CDXGIFactory@@AEAAXAEAU_D3DKMT_ENUMADAPTERS2@@P6AJPEBU_D3DKMT_CLOSEADAPTER@@@Z@Z","symbol_ids":["?CloseAdapters@CDXGIFactory@@AEAAXAEAU_D3DKMT_ENUMADAPTERS2@@P6AJPEBU_D3DKMT_CLOSEADAPTER@@@Z@Z"]}
-{"@id":"?GetPassthroughSdrRtNoRef@CShaderResourceBuilder@SREffectRenderPassDx12@@QEAAJIIPEAPEAUID3D12Resource@@@Z","symbol_ids":["?GetPassthroughSdrRtNoRef@CShaderResourceBuilder@SREffectRenderPassDx12@@QEAAJIIPEAPEAUID3D12Resource@@@Z"]}
 {"@id":"?Initialize@CGrfxPipelineState@SREffectRenderPassDx12@@QEAAJPEAUID3D12Device4@@W4DXGI_FORMAT@@IPEBUD3D12_STATIC_SAMPLER_DESC@@_KPEBE34AEAUDIRECTSR_EXT_EXTENDED_DESC@@@Z","symbol_ids":["?Initialize@CGrfxPipelineState@SREffectRenderPassDx12@@QEAAJPEAUID3D12Device4@@W4DXGI_FORMAT@@IPEBUD3D12_STATIC_SAMPLER_DESC@@_KPEBE34AEAUDIRECTSR_EXT_EXTENDED_DESC@@@Z"]}
-{"@id":"?LogEffectCreationTelemetryHelper@@YAXAEBU_LUID@@AEBUDXGI_EFFECT_DESC@@QEAX_K23AEAUSysConfigTelemetryInfo@@_NJ@Z","symbol_ids":["?LogEffectCreationTelemetryHelper@@YAXAEBU_LUID@@AEBUDXGI_EFFECT_DESC@@QEAX_K23AEAUSysConfigTelemetryInfo@@_NJ@Z"]}
 {"@id":"?NTStatusToHResult@@YAJJ@Z","symbol_ids":["?NTStatusToHResult@@YAJJ@Z"]}
 {"@id":"?NonCachedIsRemoteDevice@@YA_JXZ","symbol_ids":["?NonCachedIsRemoteDevice@@YA_JXZ"]}
-{"@id":"?SetPrivateDataHelper@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGIFactory7@@@@IEAAJAEBU_GUID@@IPEBXI@Z","symbol_ids":["?SetPrivateDataHelper@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGIFactory7@@@@IEAAJAEBU_GUID@@IPEBXI@Z","?SetPrivateDataHelper@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGILightweightDevice@@@@IEAAJAEBU_GUID@@IPEBXI@Z","?SetPrivateDataHelper@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGIOutputDuplication@@@@IEAAJAEBU_GUID@@IPEBXI@Z"]}
 {"@id":"?TransformDirtyRegions@CDXGISwapChain@@QEAAXAEAU_D3DKMT_DIRTYREGIONS@@PEBUtagRECT@@@Z","symbol_ids":["?TransformDirtyRegions@CDXGISwapChain@@QEAAXAEAU_D3DKMT_DIRTYREGIONS@@PEBUtagRECT@@@Z"]}
 {"@id":"?top@?$stack@W4node_type@output_archive@tson@@@details@tson@@QEAAAEAW4node_type@output_archive@3@XZ","symbol_ids":["?top@?$stack@W4node_type@output_archive@tson@@@details@tson@@QEAAAEAW4node_type@output_archive@3@XZ"]}
-{"@id":"`GetCompatString'::`2'::`dynamic atexit destructor for 's_cachedShimOnly''","symbol_ids":["`GetCompatString'::`2'::`dynamic atexit destructor for 's_cachedShimOnly''"]}
 {"@id":"memmove","symbol_ids":["memmove"]}

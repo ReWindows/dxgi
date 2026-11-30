@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 97 member(s).
+// Reconstructed from dxgi.dll by Windissect. 105 member(s).
 class CDXGIFactory {
 public:
     // Category: Method | Source: PDB Internal
@@ -59,14 +59,26 @@ public:
     // Symbol: ?CreateSwapChainForComposition@CDXGIFactory@@UEAAJPEAUIUnknown@@PEBUDXGI_SWAP_CHAIN_DESC1@@PEAUIDXGIOutput@@PEAPEAUIDXGISwapChain1@@@Z
     virtual long CreateSwapChainForComposition(IUnknown *, DXGI_SWAP_CHAIN_DESC1const *, IDXGIOutput *, IDXGISwapChain1* *);
     // Category: Method | Source: PDB Internal
+    // Symbol: ?CreateSwapChainForComposition1@CDXGIFactory@@UEAAJPEAUIUnknown@@PEBUDXGI_SWAP_CHAIN_DESC2@@PEAUIDXGIOutput@@PEAPEAUIDXGISwapChain5@@@Z
+    virtual long CreateSwapChainForComposition1(IUnknown *, DXGI_SWAP_CHAIN_DESC2const *, IDXGIOutput *, IDXGISwapChain5* *);
+    // Category: Method | Source: PDB Internal
     // Symbol: ?CreateSwapChainForCompositionSurfaceHandle@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAXPEBUDXGI_SWAP_CHAIN_DESC1@@PEAUIDXGIOutput@@PEAPEAUIDXGISwapChain1@@@Z
     virtual long CreateSwapChainForCompositionSurfaceHandle(IUnknown *, void *, DXGI_SWAP_CHAIN_DESC1const *, IDXGIOutput *, IDXGISwapChain1* *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?CreateSwapChainForCompositionSurfaceHandle1@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAXPEBUDXGI_SWAP_CHAIN_DESC2@@PEAUIDXGIOutput@@PEAPEAUIDXGISwapChain5@@@Z
+    virtual long CreateSwapChainForCompositionSurfaceHandle1(IUnknown *, void *, DXGI_SWAP_CHAIN_DESC2const *, IDXGIOutput *, IDXGISwapChain5* *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?CreateSwapChainForCoreWindow@CDXGIFactory@@UEAAJPEAUIUnknown@@0PEBUDXGI_SWAP_CHAIN_DESC1@@PEAUIDXGIOutput@@PEAPEAUIDXGISwapChain1@@@Z
     virtual long CreateSwapChainForCoreWindow(IUnknown *, IUnknown *, DXGI_SWAP_CHAIN_DESC1const *, IDXGIOutput *, IDXGISwapChain1* *);
     // Category: Method | Source: PDB Internal
+    // Symbol: ?CreateSwapChainForCoreWindow1@CDXGIFactory@@UEAAJPEAUIUnknown@@0PEBUDXGI_SWAP_CHAIN_DESC2@@PEAUIDXGIOutput@@PEAPEAUIDXGISwapChain5@@@Z
+    virtual long CreateSwapChainForCoreWindow1(IUnknown *, IUnknown *, DXGI_SWAP_CHAIN_DESC2const *, IDXGIOutput *, IDXGISwapChain5* *);
+    // Category: Method | Source: PDB Internal
     // Symbol: ?CreateSwapChainForHwnd@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAUHWND__@@PEBUDXGI_SWAP_CHAIN_DESC1@@PEBUDXGI_SWAP_CHAIN_FULLSCREEN_DESC@@PEAUIDXGIOutput@@PEAPEAUIDXGISwapChain1@@@Z
     virtual long CreateSwapChainForHwnd(IUnknown *, HWND__*, DXGI_SWAP_CHAIN_DESC1const *, DXGI_SWAP_CHAIN_FULLSCREEN_DESC const *, IDXGIOutput *, IDXGISwapChain1* *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?CreateSwapChainForHwnd1@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAUHWND__@@PEBUDXGI_SWAP_CHAIN_DESC2@@PEBUDXGI_SWAP_CHAIN_FULLSCREEN_DESC@@PEAUIDXGIOutput@@PEAPEAUIDXGISwapChain5@@@Z
+    virtual long CreateSwapChainForHwnd1(IUnknown *, HWND__*, DXGI_SWAP_CHAIN_DESC2const *, DXGI_SWAP_CHAIN_FULLSCREEN_DESC const *, IDXGIOutput *, IDXGISwapChain5* *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?CreateSwapPoolInternal@CDXGIFactory@@UEAAJPEAUIUnknown@@PEBXPEAPEAU2@@Z
     virtual long CreateSwapPoolInternal(IUnknown *, void const *, IUnknown * *);
@@ -261,6 +273,15 @@ protected:
     // Symbol: ?CreateSwapChainDWMImpl@CDXGIFactory@@IEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC_INTERNAL@@PEAPEAUIDXGISwapChainDWM@@@Z
     long CreateSwapChainDWMImpl(IUnknown *, DXGI_SWAP_CHAIN_DESC_INTERNAL *, IDXGISwapChainDWM * *);
     // Category: Method | Source: PDB Internal
+    // Symbol: ?CreateSwapChainForCompositionImpl@CDXGIFactory@@IEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC_INTERNAL@@PEAUIDXGIOutput@@PEAPEAUIDXGISwapChain1@@@Z
+    long CreateSwapChainForCompositionImpl(IUnknown *, DXGI_SWAP_CHAIN_DESC_INTERNAL *, IDXGIOutput *, IDXGISwapChain1* *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?CreateSwapChainForCompositionSurfaceHandleImpl@CDXGIFactory@@IEAAJPEAUIUnknown@@PEAXPEAUDXGI_SWAP_CHAIN_DESC_INTERNAL@@PEAUIDXGIOutput@@PEAPEAUIDXGISwapChain1@@@Z
+    long CreateSwapChainForCompositionSurfaceHandleImpl(IUnknown *, void *, DXGI_SWAP_CHAIN_DESC_INTERNAL *, IDXGIOutput *, IDXGISwapChain1* *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?CreateSwapChainForCoreWindowImpl@CDXGIFactory@@IEAAJPEAUIUnknown@@0PEAUDXGI_SWAP_CHAIN_DESC_INTERNAL@@PEAUIDXGIOutput@@PEAPEAUIDXGISwapChain1@@@Z
+    long CreateSwapChainForCoreWindowImpl(IUnknown *, IUnknown *, DXGI_SWAP_CHAIN_DESC_INTERNAL *, IDXGIOutput *, IDXGISwapChain1* *);
+    // Category: Method | Source: PDB Internal
     // Symbol: ?CreateSwapChainForHwndImpl@CDXGIFactory@@IEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC_INTERNAL@@_NPEAUIDXGIOutput@@PEAPEAUIDXGISwapChain1@@@Z
     long CreateSwapChainForHwndImpl(IUnknown *, DXGI_SWAP_CHAIN_DESC_INTERNAL *, bool, IDXGIOutput *, IDXGISwapChain1* *);
     // Category: Method | Source: PDB Internal
@@ -295,6 +316,9 @@ private:
     // Symbol: ?GetOutput@CDXGIFactory@@AEAA?AV?$CComPtr@UIDXGIOutput@@@ATL@@AEBU_LUID@@I@Z
     WindissectOpaque GetOutput(_LUID const &, unsigned int);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?SampleAdaptersWorker@CDXGIFactory@@AEAAJP6AJPEBU_D3DKMT_CLOSEADAPTER@@@ZP6AJPEBU_D3DKMT_ENUMADAPTERS2@@@ZP6AJPEBU_D3DKMT_QUERYADAPTERINFO@@@ZP6AJPEAU_D3DKMT_QUERYVIDEOMEMORYINFO@@@ZPEAPEAX@Z
-    long SampleAdaptersWorker(long ( *)(_D3DKMT_CLOSEADAPTER const *), long ( *)(_D3DKMT_ENUMADAPTERS2const *), long ( *)(_D3DKMT_QUERYADAPTERINFO const *), long ( *)(_D3DKMT_QUERYVIDEOMEMORYINFO *), void * *);
+    // Symbol: ?SampleAdaptersWorker@CDXGIFactory@@AEAAJP6AJPEBU_D3DKMT_CLOSEADAPTER@@@ZP6AJPEBU_D3DKMT_ENUMADAPTERS2@@@ZP6AJPEBU_D3DKMT_QUERYADAPTERINFO@@@ZP6AJPEAU_D3DKMT_QUERYVIDEOMEMORYINFO@@@ZP6AJPEAU_D3DKMT_ISFEATUREENABLED@@@ZPEAPEAX@Z
+    long SampleAdaptersWorker(long ( *)(_D3DKMT_CLOSEADAPTER const *), long ( *)(_D3DKMT_ENUMADAPTERS2const *), long ( *)(_D3DKMT_QUERYADAPTERINFO const *), long ( *)(_D3DKMT_QUERYVIDEOMEMORYINFO *), long ( *)(_D3DKMT_ISFEATUREENABLED *), void * *);
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?SetSingleAdapterHybridModeInitial@CDXGIFactory@@AEAAXAEAUSAdapterDesc@@P6AJPEAU_D3DKMT_ISFEATUREENABLED@@@Z@Z
+    void SetSingleAdapterHybridModeInitial(SAdapterDesc &, long ( *)(_D3DKMT_ISFEATUREENABLED *));
 };

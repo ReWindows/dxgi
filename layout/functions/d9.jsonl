@@ -1,25 +1,29 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":327544,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_OPENSYNCHRONIZATIONOBJECT *)>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":359500,"/size":276,"@id":"??$Write@U?$_tlgWrapperByVal@$07@@U?$_tlgWrapperByVal@$03@@U?$_tlgWrapperByVal@$00@@U1@U1@U2@U2@U2@U2@U2@U2@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EtwEventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$07@@AEBU?$_tlgWrapperByVal@$03@@AEBU?$_tlgWrapperByVal@$00@@33444444@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":646948,"/size":256,"@id":"??$_Resize_reallocate@U_Value_init_tag@std@@@?$vector@PEAUID3D12Resource@@V?$allocator@PEAUID3D12Resource@@@std@@@std@@AEAAX_KAEBU_Value_init_tag@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":397308,"/size":260,"@id":"??0CETWEvent_IDXGIOutput_FindClosestMatchingMode@@QEAA@PEAXPEBUDXGI_MODE_DESC@@1PEBUIUnknown@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":438312,"/size":40,"@id":"??1?$CComPtrBase@UID3D11DeviceContext4@@@ATL@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":334192,"/size":112,"@id":"??1CETWEvent_IDXGISwapChain_GetBuffer@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":78748,"/size":48,"@id":"??1CrossAdapterFence@CDXGISwapChain@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":551184,"/size":48,"@id":"?AddRef@?$weak_source@$00$00@impl@winrt@@UEAAIXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":602912,"/size":32,"@id":"?GetParent@CDXGISwapChain@@WII@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":81732,"/size":340,"@id":"?LogGpuPreferenceInfo@CDXGITelemetryHelper@@QEAAXAEBUEnumAdapterByGpuPreferenceInfo@@W4ADAPTER_ENUM_ORDER@@W4GPU_PREFERENCE_DECIDING_FACTOR@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":314048,"/size":160,"@id":"?QueryVideoMemoryInfo@CDXGIAdapter@@UEAAJIW4DXGI_MEMORY_SEGMENT_GROUP@@PEAUDXGI_QUERY_VIDEO_MEMORY_INFO@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":368384,"/size":84,"@id":"?Release@CLockOwner@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":668368,"/size":128,"@id":"?SetPrivateData@CD3D12Resource@@UEAAJAEBU_GUID@@IPEBX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":261296,"/size":496,"@id":"?SwapChainWindowEventHook@@YA_JH_K_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":493349,"/size":18,"@id":"__imp_load_CoTaskMemAlloc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":487278,"/size":139,"@id":"__imp_load_CreateCompatibleBitmap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":495463,"/size":18,"@id":"__imp_load_SHGetKnownFolderPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":474258,"/size":12,"@id":"_crt_atexit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":474452,"/size":12,"@id":"_o_terminate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":820468,"/size":12,"@id":"`CD3D12Device::InitCommandList'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":826851,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":837447,"/size":12,"@id":"`CLazyModule::DCompositionInfo::SetSwapChain'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":842642,"/size":12,"@id":"`SREffectRenderPassDx12::CShaderResourceBuilder::MakeSysMemHeapAndResource'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":833213,"/size":12,"@id":"`std::vector<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,std::allocator<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > > >::vector<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,std::allocator<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > > >'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":834831,"/size":95,"@id":"`wil::details::ResultFromCaughtException_CppWinRt'::`1'::catch$6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":313908,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_OPENSYNCHRONIZATIONOBJECT *)>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11500,"/size":276,"@id":"??$Write@U?$_tlgWrapperByVal@$07@@U?$_tlgWrapperByVal@$03@@U?$_tlgWrapperByVal@$00@@U1@U1@U2@U2@U2@U2@U2@U2@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EtwEventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$07@@AEBU?$_tlgWrapperByVal@$03@@AEBU?$_tlgWrapperByVal@$00@@33444444@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":169136,"/size":272,"@id":"??0CETWEvent_IDXGIOutput_FindClosestMatchingMode@@QEAA@PEAXPEBUDXGI_MODE_DESC@@1PEBUIUnknown@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":592980,"/size":60,"@id":"??0hstring@winrt@@QEAA@PEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":424956,"/size":40,"@id":"??1?$CComPtrBase@UID3D11DeviceContext4@@@ATL@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":319488,"/size":112,"@id":"??1CETWEvent_IDXGISwapChain_GetBuffer@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":219784,"/size":48,"@id":"??1CrossAdapterFence@CDXGISwapChain@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":537552,"/size":48,"@id":"?AddRef@?$weak_source@$00$00@impl@winrt@@UEAAIXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":561140,"/size":48,"@id":"?IsForceComposeDx11Enabled@CModule@@QEBA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19168,"/size":340,"@id":"?LogGpuPreferenceInfo@CDXGITelemetryHelper@@QEAAXAEBUEnumAdapterByGpuPreferenceInfo@@W4ADAPTER_ENUM_ORDER@@W4GPU_PREFERENCE_DECIDING_FACTOR@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":617664,"/size":32,"@id":"?QueryInterface@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WNI@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":298432,"/size":160,"@id":"?QueryVideoMemoryInfo@CDXGIAdapter@@UEAAJIW4DXGI_MEMORY_SEGMENT_GROUP@@PEAUDXGI_QUERY_VIDEO_MEMORY_INFO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":355712,"/size":96,"@id":"?Release@CLockOwner@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":619632,"/size":132,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_DisplayBugBundle_2507@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":691440,"/size":128,"@id":"?SetPrivateData@CD3D12Resource@@UEAAJAEBU_GUID@@IPEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":218384,"/size":496,"@id":"?SwapChainWindowEventHook@@YA_JH_K_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":471881,"/size":18,"@id":"__imp_load_CoTaskMemAlloc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":465774,"/size":139,"@id":"__imp_load_CreateCompatibleBitmap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":471465,"/size":18,"@id":"__imp_load_DrvQueryPrivateDisplayChangeUniqueness"}
+{"/cfg_edges":[],"/instructions":[],"/rva":473975,"/size":18,"@id":"__imp_load_SHGetKnownFolderPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":452818,"/size":12,"@id":"_crt_atexit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":453012,"/size":12,"@id":"_o_terminate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":853715,"/size":12,"@id":"`<lambda_5ba781288c6404e3e8a0f12cc20d39a7>::operator()'::`1'::dtor$5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":839961,"/size":12,"@id":"`CD3D12Device::InitCommandList'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":836403,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":851915,"/size":12,"@id":"`CLazyModule::DCompositionInfo::SetSwapChain'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":856584,"/size":12,"@id":"`SREffectRenderPassDx12::CShaderResourceBuilder::MakeSysMemHeapAndResource'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":849801,"/size":77,"@id":"`wil::details::ResultFromCaughtException_CppWinRt'::`1'::catch$6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":851669,"/size":12,"@id":"`winrt::impl::delegate<winrt::Windows::Foundation::AsyncActionCompletedHandler,<lambda_dc4921c5914f1dac0ac69065375e73ef> >::Invoke'::`1'::dtor$0"}

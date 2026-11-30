@@ -1,11 +1,12 @@
 {"@id":"??$_Uninitialized_fill_n@V?$allocator@I@std@@@std@@YAPEAIPEAI_KAEBIAEAV?$allocator@I@0@@Z","symbol_ids":["??$_Uninitialized_fill_n@V?$allocator@I@std@@@std@@YAPEAIPEAI_KAEBIAEAV?$allocator@I@0@@Z"]}
-{"@id":"??1?$CComPtr@UIDXGIResource@@@ATL@@QEAA@XZ","symbol_ids":["??1?$CComPtr@UIDXGIResource@@@ATL@@QEAA@XZ"]}
+{"@id":"??1<lambda_dc4921c5914f1dac0ac69065375e73ef>@@QEAA@XZ","symbol_ids":["??1<lambda_dc4921c5914f1dac0ac69065375e73ef>@@QEAA@XZ","??1apartment_context@winrt@@QEAA@XZ"]}
 {"@id":"?CheckSupport@CSREffectDx12@@SAJW4DXGI_EFFECT_TYPE@@QEAX_KPEAX2@Z","symbol_ids":["?CheckSupport@CSREffectDx12@@SAJW4DXGI_EFFECT_TYPE@@QEAX_KPEAX2@Z"]}
+{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_SrExtendedConfig@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_SrExtendedConfig@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
+{"@id":"?GetCachedVariantState@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_SwapEffectUpgradeCompatTracking@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedVariantState@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_SwapEffectUpgradeCompatTracking@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
 {"@id":"?GetParent@CDXGISwapChainDWMLegacy@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?GetParent@CDXGISwapChainDWMLegacy@@UEAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?InitThread@?$ThreadAffinitizedWorkerThread@W4MUTEX_COMMANDS@@@@IEAAJXZ","symbol_ids":["?InitThread@?$ThreadAffinitizedWorkerThread@W4MUTEX_COMMANDS@@@@IEAAJXZ"]}
 {"@id":"?LOLeave@CDXGIFactory@@UEAAXXZ","symbol_ids":["?LOLeave@CDXGIFactory@@UEAAXXZ"]}
 {"@id":"?RegisterOcclusionStatusEvent@CDXGIFactory@@UEAAJPEAXPEAK@Z","symbol_ids":["?RegisterOcclusionStatusEvent@CDXGIFactory@@UEAAJPEAXPEAK@Z"]}
 {"@id":"?WilApiImpl_GetFeatureEnabledState@details@wil@@YA?AW4FEATURE_ENABLED_STATE@@IW4FEATURE_CHANGE_TIME@@PEAH@Z","symbol_ids":["?WilApiImpl_GetFeatureEnabledState@details@wil@@YA?AW4FEATURE_ENABLED_STATE@@IW4FEATURE_CHANGE_TIME@@PEAH@Z"]}
-{"@id":"Feature_4095108409__private_IsEnabledDeviceUsageNoInline","symbol_ids":["Feature_4095108409__private_IsEnabledDeviceUsageNoInline"]}
 {"@id":"SdbpGetProcessHostGuestArchitectures","symbol_ids":["SdbpGetProcessHostGuestArchitectures"]}
 {"@id":"`wil::details::ResultFromCaughtException_CppWinRt'::`1'::catch$5","symbol_ids":["`wil::details::ResultFromCaughtException_CppWinRt'::`1'::catch$5"]}

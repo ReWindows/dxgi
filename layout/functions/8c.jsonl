@@ -1,13 +1,14 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":414104,"/size":632,"@id":"??$GetDisplayModeListImpl@UDXGI_MODE_DESC1@@@CDXGIOutput@@QEAAJW4DXGI_FORMAT@@IPEAIPEAUDXGI_MODE_DESC1@@_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":268020,"/size":52,"@id":"??0heap_buffer@details_abi@wil@@QEAA@$$QEAU012@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":662920,"/size":68,"@id":"??1?$CUseCountedObject@VCD3D12Resource@@@@UEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":444552,"/size":48,"@id":"??1?$_Tree@V?$_Tmap_traits@W4DX_DATABASE_QUERY_TYPE@@UDX_DATABASE_SETTING_CHANGE_CALLBACK@@U?$less@W4DX_DATABASE_QUERY_TYPE@@@std@@V?$allocator@U?$pair@$$CBW4DX_DATABASE_QUERY_TYPE@@UDX_DATABASE_SETTING_CHANGE_CALLBACK@@@std@@@4@$0A@@std@@@std@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":733884,"/size":304,"@id":"??1CShaderRenderPass@SREffectRenderPassDx12@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":494880,"/size":84,"@id":"??2@YAPEAX_KW4align_val_t@std@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":663664,"/size":16,"@id":"?AddRef@?$CUseCountedObject@VCD3D12Resource@@@@WBI@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":752304,"/size":948,"@id":"?CreateResources@CShaderResourceBuilder@SREffectRenderPassDx12@@AEAAJI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":452040,"/size":140,"@id":"?GetThreadLocalDataCache@details_abi@wil@@YAPEAUThreadLocalData@12@_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":275080,"/size":308,"@id":"?Iterate@RawUsageIndex@details_abi@wil@@QEBA_NV?$function@$$A6A_NPEAX_K01I@Z@wistd@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":272072,"/size":56,"@id":"?RecordUsage@?$UsageIndex@W4wil_details_ServiceReportingKind@@I$0A@@details_abi@wil@@QEAA_NW4wil_details_ServiceReportingKind@@II@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":676304,"/size":48,"@id":"Feature_CompatPreallocatedVelocity55922067__private_IsEnabledDeviceUsageNoInline"}
-{"/cfg_edges":[],"/instructions":[],"/rva":678052,"/size":20,"@id":"Feature_CompatPreallocatedVelocity64251968__private_IsEnabledFallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":401456,"/size":644,"@id":"??$GetDisplayModeListImpl@UDXGI_MODE_DESC1@@@CDXGIOutput@@QEAAJW4DXGI_FORMAT@@IPEAIPEAUDXGI_MODE_DESC1@@_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":245612,"/size":52,"@id":"??0heap_buffer@details_abi@wil@@QEAA@$$QEAU012@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":685900,"/size":68,"@id":"??1?$CUseCountedObject@VCD3D12Resource@@@@UEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":430388,"/size":48,"@id":"??1?$_Tree@V?$_Tmap_traits@W4DX_DATABASE_QUERY_TYPE@@UDX_DATABASE_SETTING_CHANGE_CALLBACK@@U?$less@W4DX_DATABASE_QUERY_TYPE@@@std@@V?$allocator@U?$pair@$$CBW4DX_DATABASE_QUERY_TYPE@@UDX_DATABASE_SETTING_CHANGE_CALLBACK@@@std@@@4@$0A@@std@@@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":756960,"/size":332,"@id":"??1CShaderRenderPass@SREffectRenderPassDx12@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":473392,"/size":84,"@id":"??2@YAPEAX_KW4align_val_t@std@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":686672,"/size":16,"@id":"?AddRef@?$CUseCountedObject@VCD3D12Resource@@@@WBI@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":773208,"/size":712,"@id":"?CreateResources@CShaderResourceBuilder@SREffectRenderPassDx12@@AEAAJI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":497544,"/size":180,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_VendorId_Shim@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":480696,"/size":200,"@id":"?GetThreadLocalDataCache@details_abi@wil@@YAPEAUThreadLocalData@12@_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":258996,"/size":304,"@id":"?Iterate@RawUsageIndex@details_abi@wil@@QEBA_NV?$function@$$A6A_NPEAX_K01I@Z@wistd@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":258940,"/size":56,"@id":"?RecordUsage@?$UsageIndex@W4wil_details_ServiceReportingKind@@I$0A@@details_abi@wil@@QEAA_NW4wil_details_ServiceReportingKind@@II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":700072,"/size":52,"@id":"Feature_CompatPreallocatedVelocity55922067__private_IsEnabledDeviceUsageNoInline"}
+{"/cfg_edges":[],"/instructions":[],"/rva":850963,"/size":12,"@id":"`std::vector<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,std::allocator<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > > >::_Construct_n<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const *,std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const *>'::`1'::dtor$1"}

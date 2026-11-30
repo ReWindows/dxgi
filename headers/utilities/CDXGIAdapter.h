@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 26 member(s).
+// Reconstructed from dxgi.dll by Windissect. 29 member(s).
 class CDXGIAdapter {
 public:
     // Category: Method | Source: PDB Internal
@@ -34,9 +34,15 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetDesc3@CDXGIAdapter@@UEAAJPEAUDXGI_ADAPTER_DESC3@@@Z
     virtual long GetDesc3(DXGI_ADAPTER_DESC3*);
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?GetDesc4@CDXGIAdapter@@UEAAJPEAUDXGI_ADAPTER_DESC4@@@Z
+    virtual long GetDesc4(DXGI_ADAPTER_DESC4*);
     // Category: Accessor | Source: PE Export
     // Symbol: ?GetRdpAdapter@CDXGIAdapter@@UEAAPEAUIDXGIAdapter1@@XZ
     virtual IDXGIAdapter1* GetRdpAdapter();
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?GetSingleAdapterHybridMode@CDXGIAdapter@@UEAAJPEAW4DXGI_SINGLE_ADAPTER_HYBRID_MODE@@@Z
+    virtual long GetSingleAdapterHybridMode(int *);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsDesktopAccessible@CDXGIAdapter@@QEBAHI@Z
     int IsDesktopAccessible(unsigned int) const;
@@ -64,6 +70,9 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?SetOrdinalAndTakeRef@CDXGIAdapter@@QEAAXIPEAVCDXGIFactory@@PEAUHINSTANCE__@@@Z
     void SetOrdinalAndTakeRef(unsigned int, CDXGIFactory *, HINSTANCE__*);
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?SetSingleAdapterHybridMode@CDXGIAdapter@@UEAAJW4DXGI_SINGLE_ADAPTER_HYBRID_MODE@@@Z
+    virtual long SetSingleAdapterHybridMode(int);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?SetVideoMemoryReservation@CDXGIAdapter@@UEAAJIW4DXGI_MEMORY_SEGMENT_GROUP@@_K@Z
     virtual long SetVideoMemoryReservation(unsigned int, int, uint64_t);

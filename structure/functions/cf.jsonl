@@ -1,7 +1,9 @@
 {"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_GETCONTEXTSCHEDULINGPRIORITY *)>","symbol_ids":["<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_GETCONTEXTSCHEDULINGPRIORITY *)>"]}
 {"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_REGISTERTRIMNOTIFICATION *)>","symbol_ids":["<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_REGISTERTRIMNOTIFICATION *)>"]}
+{"@id":"??$_Traits_find_ch@U?$char_traits@D@std@@@std@@YA_KQEBD_K1D@Z","symbol_ids":["??$_Traits_find_ch@U?$char_traits@D@std@@@std@@YA_KQEBD_K1D@Z"]}
 {"@id":"?AddRef@?$TComObject@VCD3D12Device@@@@W7EAAKXZ","symbol_ids":["?AddRef@?$TComObject@VCD3D12Device@@@@W7EAAKXZ"]}
 {"@id":"?Cleanup@WaitableFence@RenderPassDx12@@QEAAX_N@Z","symbol_ids":["?Cleanup@WaitableFence@RenderPassDx12@@QEAAX_N@Z"]}
+{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_Settings_Bundle_2504@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_Settings_Bundle_2504@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
 {"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_UxAccOptimization@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_UxAccOptimization@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
 {"@id":"?GetOwnerDevice@CDXGIOutput@@AEAAJPEAPEAUIDXGIDeviceInternal3@@PEAPEAUILockOwner@@@Z","symbol_ids":["?GetOwnerDevice@CDXGIOutput@@AEAAJPEAPEAUIDXGIDeviceInternal3@@PEAPEAUILockOwner@@@Z"]}
 {"@id":"?Release@CrossAdapterFence@CDXGISwapChain@@QEAAXXZ","symbol_ids":["?Release@CrossAdapterFence@CDXGISwapChain@@QEAAXXZ"]}
@@ -11,4 +13,3 @@
 {"@id":"AslpFileLargeMapDelete","symbol_ids":["AslpFileLargeMapDelete"]}
 {"@id":"`CDXGIOutput::ModifyGammaControl'::`1'::catch$0","symbol_ids":["`CDXGIOutput::ModifyGammaControl'::`1'::catch$0"]}
 {"@id":"`WriteResourceToDisk'::`1'::dtor$1","symbol_ids":["`WriteResourceToDisk'::`1'::dtor$1"]}
-{"@id":"`std::vector<DISPLAYCONFIG_MODE_INFO,std::allocator<DISPLAYCONFIG_MODE_INFO> >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$0","symbol_ids":["`std::vector<DISPLAYCONFIG_MODE_INFO,std::allocator<DISPLAYCONFIG_MODE_INFO> >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$0"]}

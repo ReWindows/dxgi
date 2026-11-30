@@ -1,18 +1,12 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 33 member(s).
+// Reconstructed from dxgi.dll by Windissect. 31 member(s).
 class CD3D12Resource {
 public:
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?Acquire@CD3D12Resource@@QEAAXXZ
-    void Acquire();
     // Category: Ctor | Source: PDB Internal
     // Symbol: ??0CD3D12Resource@@QEAA@AEBUTConstructorArgs@0@PEAUILockOwner@@@Z
     CD3D12Resource(WindissectOpaque const &, ILockOwner *);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?CastFrom@CD3D12Resource@@SAPEAV1@PEAUIDXGIResource@@@Z
-    static CD3D12Resource * CastFrom(IDXGIResource *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?CreateSharedHandle@CD3D12Resource@@UEAAJPEBU_SECURITY_ATTRIBUTES@@KPEBGPEAPEAX@Z
     virtual long CreateSharedHandle(_SECURITY_ATTRIBUTES const *, unsigned long, unsigned short const *, void * *);

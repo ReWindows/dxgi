@@ -1,13 +1,10 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 6 member(s).
+// Reconstructed from dxgi.dll by Windissect. 5 member(s).
 namespace tson {
 class write_buffer {
 public:
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?finish@write_buffer@tson@@QEAAJXZ
-    long finish();
     // Category: Method | Source: PDB Internal
     // Symbol: ?push_back@write_buffer@tson@@QEAA_NPEBX_K@Z
     bool push_back(void const *, uint64_t);

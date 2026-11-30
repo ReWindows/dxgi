@@ -1,5 +1,6 @@
 {"@id":"??0?$merged_data@U_tip_DxgiEffectsTipTest@DxgiTipTests@@U12@@details@tip2@@QEAA@XZ","symbol_ids":["??0?$merged_data@U_tip_DxgiEffectsTipTest@DxgiTipTests@@U12@@details@tip2@@QEAA@XZ"]}
 {"@id":"??0CETWEvent_IDXGISwapChain_ResizeBuffers@@QEAA@PEAXIIIW4DXGI_FORMAT@@I@Z","symbol_ids":["??0CETWEvent_IDXGISwapChain_ResizeBuffers@@QEAA@PEAXIIIW4DXGI_FORMAT@@I@Z"]}
+{"@id":"??1_Reallocation_guard@?$vector@V?$unique_ptr@XUvirtualalloc_deleter@wil@@@wistd@@V?$allocator@V?$unique_ptr@XUvirtualalloc_deleter@wil@@@wistd@@@std@@@std@@QEAA@XZ","symbol_ids":["??1_Reallocation_guard@?$vector@V?$unique_ptr@XUvirtualalloc_deleter@wil@@@wistd@@V?$allocator@V?$unique_ptr@XUvirtualalloc_deleter@wil@@@wistd@@@std@@@std@@QEAA@XZ"]}
 {"@id":"??_E?$CComObject@VCDXGIOutput@@@ATL@@UEAAPEAXI@Z","symbol_ids":["??_E?$CComObject@VCDXGIOutput@@@ATL@@UEAAPEAXI@Z","??_G?$CComObject@VCDXGIOutput@@@ATL@@UEAAPEAXI@Z"]}
 {"@id":"?CreateInstance@?$CComObject@VCDXGIAdapter@@@ATL@@SAJPEAPEAV12@@Z","symbol_ids":["?CreateInstance@?$CComObject@VCDXGIAdapter@@@ATL@@SAJPEAPEAV12@@Z"]}
 {"@id":"?FinalRelease@CDXGIAdapter@@QEAAXXZ","symbol_ids":["?FinalRelease@CDXGIAdapter@@QEAAXXZ"]}
@@ -7,6 +8,8 @@
 {"@id":"?LoadThunks@CDXGIBaseAdapter@@IEAA_NXZ","symbol_ids":["?LoadThunks@CDXGIBaseAdapter@@IEAA_NXZ"]}
 {"@id":"?LogCompatShimModeChangeInfo@CDXGITelemetryHelper@@QEAAXAEBUCompatShimModeChangeInfo@@@Z","symbol_ids":["?LogCompatShimModeChangeInfo@CDXGITelemetryHelper@@QEAAXAEBUCompatShimModeChangeInfo@@@Z"]}
 {"@id":"?Present@CDXGISwapChainDWMLegacy@@UEAAJII@Z","symbol_ids":["?Present@CDXGISwapChainDWMLegacy@@UEAAJII@Z"]}
+{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_WindowedSwapEffectUpgrade@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_WindowedSwapEffectUpgrade@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
+{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_26_01_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_26_01_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"?SwapChainIndexToPresent@?$CFlipPresentToDWM@UCDXGISwapChainWrapper@@@@QEAAIXZ","symbol_ids":["?SwapChainIndexToPresent@?$CFlipPresentToDWM@UCDXGISwapChainWrapper@@@@QEAAIXZ"]}
 {"@id":"AslRegistryOpenSubKey","symbol_ids":["AslRegistryOpenSubKey"]}
 {"@id":"__imp_load_RoRegisterForApartmentShutdown","symbol_ids":["__imp_load_RoRegisterForApartmentShutdown"]}

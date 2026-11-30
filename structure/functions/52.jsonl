@@ -1,4 +1,3 @@
-{"@id":"??$make_unique@$$BY0A@PEAG$0A@@std@@YA?AV?$unique_ptr@$$BY0A@PEAGU?$default_delete@$$BY0A@PEAG@std@@@0@_K@Z","symbol_ids":["??$make_unique@$$BY0A@PEAG$0A@@std@@YA?AV?$unique_ptr@$$BY0A@PEAGU?$default_delete@$$BY0A@PEAG@std@@@0@_K@Z"]}
 {"@id":"??0?$vector@UDISPLAYCONFIG_MODE_INFO@@V?$allocator@UDISPLAYCONFIG_MODE_INFO@@@std@@@std@@QEAA@XZ","symbol_ids":["??0?$vector@UDISPLAYCONFIG_MODE_INFO@@V?$allocator@UDISPLAYCONFIG_MODE_INFO@@@std@@@std@@QEAA@XZ","??0?$vector@UDISPLAYCONFIG_PATH_INFO@@V?$allocator@UDISPLAYCONFIG_PATH_INFO@@@std@@@std@@QEAA@XZ"]}
 {"@id":"??0CETWEvent_CreateDXGIFactory@@QEAA@AEBU_GUID@@PEBQEAX@Z","symbol_ids":["??0CETWEvent_CreateDXGIFactory@@QEAA@AEBU_GUID@@PEBQEAX@Z"]}
 {"@id":"??0DCompositionInfo@CLazyModule@@QEAA@$$QEAU01@@Z","symbol_ids":["??0DCompositionInfo@CLazyModule@@QEAA@$$QEAU01@@Z"]}
@@ -15,11 +14,10 @@
 {"@id":"?PresentMultiplaneOverlayInternal@CDXGISwapChain@@QEAAJPEBU?$SPresentArgsCore@UCDXGISwapChainWrapper@@@@W4DXGI_HDR_METADATA_TYPE@@PEBXIPEBU_DXGI_PRESENT_MULTIPLANE_OVERLAY@@@Z","symbol_ids":["?PresentMultiplaneOverlayInternal@CDXGISwapChain@@QEAAJPEBU?$SPresentArgsCore@UCDXGISwapChainWrapper@@@@W4DXGI_HDR_METADATA_TYPE@@PEBXIPEBU_DXGI_PRESENT_MULTIPLANE_OVERLAY@@@Z"]}
 {"@id":"?QueryInterface@?$produce_base@Upromise_type@?$coroutine_traits@UIAsyncAction@Foundation@Windows@winrt@@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@experimental@std@@UIAsyncInfo@Foundation@Windows@winrt@@X@impl@winrt@@UEAAHAEBUguid@3@PEAPEAX@Z","symbol_ids":["?QueryInterface@?$produce_base@Upromise_type@?$coroutine_traits@UIAsyncAction@Foundation@Windows@winrt@@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@experimental@std@@UIAsyncInfo@Foundation@Windows@winrt@@X@impl@winrt@@UEAAHAEBUguid@3@PEAPEAX@Z"]}
 {"@id":"?Reset@CSREffect@@UEAAXXZ","symbol_ids":["?Reset@CSREffect@@UEAAXXZ"]}
-{"@id":"?_GetEntries@?$CDXGIResourceImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter4@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ","symbol_ids":["?_GetEntries@?$CDXGIResourceImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter4@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ"]}
 {"@id":"ATL::`dynamic initializer for '_AtlWinModule''","symbol_ids":["ATL::`dynamic initializer for '_AtlWinModule''"]}
 {"@id":"SdbpReadTagData","symbol_ids":["SdbpReadTagData"]}
 {"@id":"__imp_load_MonitorFromWindow","symbol_ids":["__imp_load_MonitorFromWindow"]}
 {"@id":"__imp_load_RoOriginateLanguageException","symbol_ids":["__imp_load_RoOriginateLanguageException"]}
 {"@id":"`ATL::CComObject<CDXGIHMDEmulatedOutput>::CreateInstance'::`1'::catch$1","symbol_ids":["`ATL::CComObject<CDXGIHMDEmulatedOutput>::CreateInstance'::`1'::catch$1","`ATL::CComObject<CDXGILightweightDevice>::CreateInstance'::`1'::catch$1","`CPaperWhiteBrightnessListener::RegisterCallback'::`1'::catch$19","`tip2::details::test_interface_with_exception_guard'::`1'::catch$0","`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$6","`wil::details::ResultFromCaughtException_CppWinRt'::`1'::catch$12"]}
-{"@id":"`CDXGIFactory::EnumAdapterImpl'::`1'::dtor$0","symbol_ids":["`CDXGIFactory::EnumAdapterImpl'::`1'::dtor$0","`CDXGIFactory::MakeWindowAssociation'::`1'::dtor$2"]}
+{"@id":"`CDXGIFactory::EnumAdapterImpl'::`1'::dtor$0","symbol_ids":["`CDXGIFactory::EnumAdapterImpl'::`1'::dtor$0"]}
 {"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$3","symbol_ids":["`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$3"]}

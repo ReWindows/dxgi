@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 85 member(s).
+// Reconstructed from dxgi.dll by Windissect. 87 member(s).
 class CDXGIOutput {
 public:
     // Category: Ctor | Source: PDB Internal
@@ -83,11 +83,11 @@ public:
     // Symbol: ?GetAdapterLuid@CDXGIOutput@@QEBA?AU_LUID@@XZ
     _LUID GetAdapterLuid() const;
     // Category: Accessor | Source: PDB Internal
-    // Symbol: ?GetDesc@CDXGIOutput@@UEAAJPEAUDXGI_OUTPUT_DESC@@@Z
-    virtual long GetDesc(DXGI_OUTPUT_DESC *);
-    // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetDesc@CDXGIOutput@@UEAAJPEAUDXGI_OUTPUT_DWM_DESC@@@Z
     virtual long GetDesc(DXGI_OUTPUT_DWM_DESC *);
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?GetDesc@CDXGIOutput@@UEAAJPEAUDXGI_OUTPUT_DESC@@@Z
+    virtual long GetDesc(DXGI_OUTPUT_DESC *);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetDesc1@CDXGIOutput@@UEAAJPEAUDXGI_OUTPUT_DESC1@@@Z
     virtual long GetDesc1(DXGI_OUTPUT_DESC1*);
@@ -212,6 +212,9 @@ public:
     // Symbol: ?SetSyncRefreshCountWaitTarget@CDXGIOutput@@UEAAJI@Z
     virtual long SetSyncRefreshCountWaitTarget(unsigned int);
     // Category: Method | Source: PDB Internal
+    // Symbol: ?SupportsGamma@CDXGIOutput@@QEBA_NXZ
+    bool SupportsGamma() const;
+    // Category: Method | Source: PDB Internal
     // Symbol: ?SupportsOverlays@CDXGIOutput@@UEAAHXZ
     virtual int SupportsOverlays();
     // Category: Method | Source: PDB Internal
@@ -243,6 +246,9 @@ protected:
     // Symbol: ?SetGamma@CDXGIOutput@@IEAAJI@Z
     long SetGamma(unsigned int);
 private:
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?GetDescImplFromGDI@CDXGIOutput@@AEAAXAEAY0CA@$$CBGPEAUDXGI_OUTPUT_DESC1@@@Z
+    void GetDescImplFromGDI(unsigned short const (&)[32], DXGI_OUTPUT_DESC1*);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetDisplaySurfaceDataCore@CDXGIOutput@@AEAAJW4DXGI_GETDISPLAYSURFACEDATA_VERSION@@IPEAUIDXGIResource@@@Z
     long GetDisplaySurfaceDataCore(int, unsigned int, IDXGIResource *);

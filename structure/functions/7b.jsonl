@@ -3,13 +3,14 @@
 {"@id":"??1?$vector@EV?$allocator@E@std@@@std@@QEAA@XZ","symbol_ids":["??1?$vector@EV?$allocator@E@std@@@std@@QEAA@XZ","??1?$vector@W4DXGI_DETOUR_CALL_ID@@V?$allocator@W4DXGI_DETOUR_CALL_ID@@@std@@@std@@QEAA@XZ"]}
 {"@id":"??Fatomic_ref_count@impl@winrt@@QEAAIXZ","symbol_ids":["??Fatomic_ref_count@impl@winrt@@QEAAIXZ"]}
 {"@id":"?CopyVex2@CDetourDis@@IEAAPEAEPEBUCOPYENTRY@1@PEAE1@Z","symbol_ids":["?CopyVex2@CDetourDis@@IEAAPEAEPEBUCOPYENTRY@1@PEAE1@Z"]}
-{"@id":"?GetPrivateData@CDXGISwapChain@@WHI@EAAJAEBU_GUID@@PEAIPEAX@Z","symbol_ids":["?GetPrivateData@CDXGISwapChain@@WHI@EAAJAEBU_GUID@@PEAIPEAX@Z"]}
 {"@id":"?InsertSwapChain@CLazyModule@@QEAAJPEAVCDXGISwapChain@@@Z","symbol_ids":["?InsertSwapChain@CLazyModule@@QEAAJPEAVCDXGISwapChain@@@Z"]}
+{"@id":"?IsCompositionUnderlying@CDXGISwapChain@@QEBA_NXZ","symbol_ids":["?IsCompositionUnderlying@CDXGISwapChain@@QEBA_NXZ"]}
 {"@id":"?IsCurrent@CDXGIFactory@@UEAAHXZ","symbol_ids":["?IsCurrent@CDXGIFactory@@UEAAHXZ"]}
 {"@id":"?ReleaseFrame@CDXGIOutputDuplication@@UEAAJXZ","symbol_ids":["?ReleaseFrame@CDXGIOutputDuplication@@UEAAJXZ"]}
 {"@id":"?put@?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAUHKEY__@@P6AJPEAU1@@Z$1?RegCloseKey@@YAJ0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@wil@@QEAAPEAPEAUHKEY__@@XZ","symbol_ids":["?put@?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAUHKEY__@@P6AJPEAU1@@Z$1?RegCloseKey@@YAJ0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@wil@@QEAAPEAPEAUHKEY__@@XZ"]}
 {"@id":"?reserve@heap_buffer@details_abi@wil@@QEAA_N_K@Z","symbol_ids":["?reserve@heap_buffer@details_abi@wil@@QEAA_N_K@Z"]}
 {"@id":"McTemplateU0pqqqq_EtwEventWriteTransfer","symbol_ids":["McTemplateU0pqqqq_EtwEventWriteTransfer"]}
 {"@id":"SdbpGetProcessHistory","symbol_ids":["SdbpGetProcessHistory"]}
+{"@id":"`<lambda_5ba781288c6404e3e8a0f12cc20d39a7>::operator()'::`1'::dtor$0","symbol_ids":["`<lambda_5ba781288c6404e3e8a0f12cc20d39a7>::operator()'::`1'::dtor$0"]}
 {"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$3","symbol_ids":["`CDXGIFactory::CDXGIFactory'::`1'::dtor$3"]}
 {"@id":"`CDXGISwapChain::ComposePartialPresentation'::`1'::catch$8","symbol_ids":["`CDXGISwapChain::ComposePartialPresentation'::`1'::catch$8"]}

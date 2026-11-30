@@ -3,20 +3,19 @@
 {"@id":"??1?$list@U?$pair@$$CB_KUapartment_variable_storage@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@std@@V?$allocator@U?$pair@$$CB_KUapartment_variable_storage@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@std@@@2@@std@@QEAA@XZ","symbol_ids":["??1?$list@U?$pair@$$CB_KUapartment_variable_storage@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@std@@V?$allocator@U?$pair@$$CB_KUapartment_variable_storage@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@std@@@2@@std@@QEAA@XZ"]}
 {"@id":"??1?$map@U?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@U?$less@U?$pair@U_LUID@@_K@std@@@2@V?$allocator@U?$pair@$$CBU?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@@std@@@2@@std@@QEAA@XZ","symbol_ids":["??1?$map@U?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@U?$less@U?$pair@U_LUID@@_K@std@@@2@V?$allocator@U?$pair@$$CBU?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@@std@@@2@@std@@QEAA@XZ"]}
 {"@id":"??1?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V?$vector@KV?$allocator@K@std@@@2@@std@@QEAA@XZ","symbol_ids":["??1?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V?$vector@KV?$allocator@K@std@@@2@@std@@QEAA@XZ"]}
-{"@id":"?AddRef@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WIA@EAAKXZ","symbol_ids":["?AddRef@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WIA@EAAKXZ"]}
 {"@id":"?ConfigureRelativeSize@DCompositionInfo@CLazyModule@@CAJPEAUIVisual@Composition@UI@Windows@@@Z","symbol_ids":["?ConfigureRelativeSize@DCompositionInfo@CLazyModule@@CAJPEAUIVisual@Composition@UI@Windows@@@Z"]}
 {"@id":"?DeInit@AdapterEnumModuleData@@QEAAXXZ","symbol_ids":["?DeInit@AdapterEnumModuleData@@QEAAXXZ"]}
 {"@id":"?EnsureDetour@CModule@@QEAAJW4DXGI_DETOUR_CALL_ID@@@Z","symbol_ids":["?EnsureDetour@CModule@@QEAAJW4DXGI_DETOUR_CALL_ID@@@Z"]}
 {"@id":"?GetCompositionSurface@CDXGISwapChain@@UEAAJPEAPEAX@Z","symbol_ids":["?GetCompositionSurface@CDXGISwapChain@@UEAAJPEAPEAX@Z"]}
 {"@id":"?GetRuntimeClassName@?$implements@Upromise_type@?$coroutine_traits@UIAsyncAction@Foundation@Windows@winrt@@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@experimental@std@@UIAsyncAction@Foundation@Windows@winrt@@UIAsyncInfo@678@@winrt@@EEBA?AUhstring@2@XZ","symbol_ids":["?GetRuntimeClassName@?$implements@Upromise_type@?$coroutine_traits@UIAsyncAction@Foundation@Windows@winrt@@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@experimental@std@@UIAsyncAction@Foundation@Windows@winrt@@UIAsyncInfo@678@@winrt@@EEBA?AUhstring@2@XZ"]}
 {"@id":"?HResultFromNT@CDXGIIndirectSwapChain@@CAJJ@Z","symbol_ids":["?HResultFromNT@CDXGIIndirectSwapChain@@CAJJ@Z"]}
-{"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@WKA@EAAKXZ","symbol_ids":["?Release@?$CComObject@VCDXGIFactory@@@ATL@@WKA@EAAKXZ"]}
 {"@id":"?SupportsOverlays@CDXGIOutput@@UEAAHXZ","symbol_ids":["?SupportsOverlays@CDXGIOutput@@UEAAHXZ"]}
+{"@id":"?WilApi_GetFeatureVariant@details@wil@@YAIIW4FEATURE_CHANGE_TIME@@PEAIPEAH2@Z","symbol_ids":["?WilApi_GetFeatureVariant@details@wil@@YAIIW4FEATURE_CHANGE_TIME@@PEAIPEAH2@Z"]}
 {"@id":"?_Calculate_growth@?$vector@PEAXV?$allocator@PEAX@std@@@std@@AEBA_K_K@Z","symbol_ids":["?_Calculate_growth@?$vector@PEAXV?$allocator@PEAX@std@@@std@@AEBA_K_K@Z"]}
-{"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_CompatShimLogging@@@details@wil@@QEAA_NXZ","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_CompatShimLogging@@@details@wil@@QEAA_NXZ"]}
 {"@id":"AslEnvGetSystem32DirPathBuf","symbol_ids":["AslEnvGetSystem32DirPathBuf"]}
 {"@id":"AslRegistryEnumKey","symbol_ids":["AslRegistryEnumKey"]}
 {"@id":"AslpFileGetImageNtHeader","symbol_ids":["AslpFileGetImageNtHeader"]}
 {"@id":"`CDXGISwapChain::HybridInfo::HybridInfo'::`1'::dtor$0","symbol_ids":["`CDXGISwapChain::HybridInfo::HybridInfo'::`1'::dtor$0"]}
+{"@id":"`CDXGISwapChain::PrepareWindowedBltPresent'::`1'::dtor$2","symbol_ids":["`CDXGISwapChain::PrepareWindowedBltPresent'::`1'::dtor$2","`FullscreenWatchdogThreadWorker'::`1'::dtor$4","`SREffectRenderPassDx12::CDSRProvider::GetDSRDevice'::`1'::dtor$2"]}
 {"@id":"`CModule::CModule'::`1'::dtor$5","symbol_ids":["`CModule::CModule'::`1'::dtor$5"]}
-{"@id":"`GetCompatString'::`2'::`dynamic atexit destructor for 's_cachedFull''","symbol_ids":["`GetCompatString'::`2'::`dynamic atexit destructor for 's_cachedFull''"]}
+{"@id":"`EnsurePackageRegistered'::`1'::dtor$0","symbol_ids":["`EnsurePackageRegistered'::`1'::dtor$0"]}
