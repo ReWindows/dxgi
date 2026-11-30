@@ -11,6 +11,7 @@
 {"@id":"?__private_GetVariant@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_BufferUpgrades@@@details@wil@@QEAA?AW4Variant_DXGI_BufferUpgrades@@W4VariantReportingKind@3@_N@Z","symbol_ids":["?__private_GetVariant@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_BufferUpgrades@@@details@wil@@QEAA?AW4Variant_DXGI_BufferUpgrades@@W4VariantReportingKind@3@_N@Z"]}
 {"@id":"?append@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAAEAV12@QEBD@Z","symbol_ids":["?append@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAAEAV12@QEBD@Z"]}
 {"@id":"AslEnvVarQuery","symbol_ids":["AslEnvVarQuery"]}
+{"@id":"Feature_CompatPreallocatedVelocity55922074__private_IsEnabledDeviceUsageNoInline","symbol_ids":["Feature_CompatPreallocatedVelocity55922074__private_IsEnabledDeviceUsageNoInline"]}
 {"@id":"McTemplateU0zh_EtwEventWriteTransfer","symbol_ids":["McTemplateU0zh_EtwEventWriteTransfer"]}
 {"@id":"`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC1>'::`1'::catch$3","symbol_ids":["`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC1>'::`1'::catch$3"]}
 {"@id":"`CModule::CModule'::`1'::dtor$4","symbol_ids":["`CModule::CModule'::`1'::dtor$4"]}

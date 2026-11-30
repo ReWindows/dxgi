@@ -1,15 +1,15 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":310792,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_GETMULTISAMPLEMETHODLIST *)>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":219932,"/size":276,"@id":"??1?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@UEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":350016,"/size":332,"@id":"?CheckHardwareCompositionSupport@CDXGIOutput@@UEAAJPEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":511164,"/size":236,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_24_03_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":639952,"/size":32,"@id":"?GetCompositionSurface@CDXGISwapChainDWMLegacy@@UEAAJPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":382768,"/size":292,"@id":"?GetFullscreenDesc@CDXGISwapChain@@UEAAJPEAUDXGI_SWAP_CHAIN_FULLSCREEN_DESC@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":701368,"/size":88,"@id":"?ReadAutoHDRRegConfig@CHDRConverter@@CAXPEA_NPEAW4MAXTVNITS@@PEAUSCREEN_SPLIT_MODES_VALUE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":566872,"/size":136,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_SwapEffectUpgradeCompatTracking@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":393840,"/size":120,"@id":"?StringCbPrintfW@@YAJPEAG_KPEBGZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":577160,"/size":24,"@id":"?hresult_from_win32@impl@winrt@@YAHI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":787644,"/size":60,"@id":"AslpMemoryCheckBounds"}
-{"/cfg_edges":[],"/instructions":[],"/rva":287176,"/size":172,"@id":"SdbpReadStringRef"}
-{"/cfg_edges":[],"/instructions":[],"/rva":445984,"/size":80,"@id":"_DllMainCRTStartup"}
-{"/cfg_edges":[],"/instructions":[],"/rva":347280,"/size":128,"@id":"_tlgEnableCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":445168,"/size":80,"@id":"dllmain_crt_dispatch"}
+{"/cfg_edges":[],"/instructions":[],"/rva":310280,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_GETMULTISAMPLEMETHODLIST *)>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":159852,"/size":276,"@id":"??1?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@UEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":347776,"/size":332,"@id":"?CheckHardwareCompositionSupport@CDXGIOutput@@UEAAJPEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514860,"/size":236,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_24_03_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":644736,"/size":32,"@id":"?GetCompositionSurface@CDXGISwapChainDWMLegacy@@UEAAJPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":377280,"/size":292,"@id":"?GetFullscreenDesc@CDXGISwapChain@@UEAAJPEAUDXGI_SWAP_CHAIN_FULLSCREEN_DESC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":715576,"/size":88,"@id":"?ReadAutoHDRRegConfig@CHDRConverter@@CAXPEA_NPEAW4MAXTVNITS@@PEAUSCREEN_SPLIT_MODES_VALUE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":570504,"/size":136,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_SwapEffectUpgradeCompatTracking@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":388784,"/size":120,"@id":"?StringCbPrintfW@@YAJPEAG_KPEBGZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":580904,"/size":24,"@id":"?hresult_from_win32@impl@winrt@@YAHI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":804020,"/size":60,"@id":"AslpMemoryCheckBounds"}
+{"/cfg_edges":[],"/instructions":[],"/rva":286888,"/size":172,"@id":"SdbpReadStringRef"}
+{"/cfg_edges":[],"/instructions":[],"/rva":446768,"/size":80,"@id":"_DllMainCRTStartup"}
+{"/cfg_edges":[],"/instructions":[],"/rva":345040,"/size":128,"@id":"_tlgEnableCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":445952,"/size":80,"@id":"dllmain_crt_dispatch"}

@@ -13,6 +13,7 @@
 {"@id":"?MaximizedWindowedSwapEffectTransitionEnabled@@YA_NAEBUSAdapterDesc@@@Z","symbol_ids":["?MaximizedWindowedSwapEffectTransitionEnabled@@YA_NAEBUSAdapterDesc@@@Z"]}
 {"@id":"?PresentBuffer@CDXGISwapChain@@UEAAJIII@Z","symbol_ids":["?PresentBuffer@CDXGISwapChain@@UEAAJIII@Z"]}
 {"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@WMA@EAAKXZ","symbol_ids":["?Release@?$CComObject@VCDXGIFactory@@@ATL@@WMA@EAAKXZ"]}
+{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_25_04_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_25_04_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_UxConfTest@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_UxConfTest@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"?SetDecodeBuffer@CDXGISwapChain@@IEAAXPEAUIDXGIResource@@@Z","symbol_ids":["?SetDecodeBuffer@CDXGISwapChain@@IEAAXPEAUIDXGIResource@@@Z"]}
 {"@id":"DetourTransactionAbort","symbol_ids":["DetourTransactionAbort"]}

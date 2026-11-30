@@ -12,6 +12,7 @@
 {"@id":"?SDKLoadLibraryW@CModule@@QEAAPEAUHINSTANCE__@@PEBG@Z","symbol_ids":["?SDKLoadLibraryW@CModule@@QEAAPEAUHINSTANCE__@@PEBG@Z"]}
 {"@id":"?SetForOutput@CDXGIIndirectSwapChain@@QEAAJPEAUIDXGIOutput@@PEAUIUnknown@@@Z","symbol_ids":["?SetForOutput@CDXGIIndirectSwapChain@@QEAAJPEAUIDXGIOutput@@PEAUIUnknown@@@Z"]}
 {"@id":"?WilApi_UnsubscribeFeatureStateChangeNotification@details@wil@@YAXPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z","symbol_ids":["?WilApi_UnsubscribeFeatureStateChangeNotification@details@wil@@YAXPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z"]}
+{"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_VendorId_Shim@@@details@wil@@QEAA_NXZ","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_VendorId_Shim@@@details@wil@@QEAA_NXZ"]}
 {"@id":"?close@?$handle_type@Uhstring_traits@impl@winrt@@@winrt@@QEAAXXZ","symbol_ids":["?close@?$handle_type@Uhstring_traits@impl@winrt@@@winrt@@QEAAXXZ"]}
 {"@id":"McTemplateU0pqqp_EtwEventWriteTransfer","symbol_ids":["McTemplateU0pqqp_EtwEventWriteTransfer"]}
 {"@id":"SdbpCheckVersion","symbol_ids":["SdbpCheckVersion"]}

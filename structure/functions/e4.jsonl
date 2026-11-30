@@ -7,6 +7,7 @@
 {"@id":"?SubscribeToEnabledStateChanges@FeatureStateManager@details@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z","symbol_ids":["?SubscribeToEnabledStateChanges@FeatureStateManager@details@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z"]}
 {"@id":"?WindowedSwapEffectUpgradeWriteApplicableFlag@CModule@@QEAAXXZ","symbol_ids":["?WindowedSwapEffectUpgradeWriteApplicableFlag@CModule@@QEAAXXZ"]}
 {"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_D3D11AndDXGIReportRGBMPOSupport@@@details@wil@@QEAA_NXZ","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_D3D11AndDXGIReportRGBMPOSupport@@@details@wil@@QEAA_NXZ"]}
+{"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_IdSwapChainUserModeSync@@@details@wil@@QEAA_NXZ","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_IdSwapChainUserModeSync@@@details@wil@@QEAA_NXZ"]}
 {"@id":"__imp_load_D3DKMTGetMultiPlaneOverlayCaps","symbol_ids":["__imp_load_D3DKMTGetMultiPlaneOverlayCaps"]}
 {"@id":"`CDXGIOutput::GetModeList'::`1'::catch$1","symbol_ids":["`CDXGIOutput::GetModeList'::`1'::catch$1"]}
 {"@id":"`CDXGISwapChain::EffectsInfo::EffectsInfo'::`1'::dtor$1","symbol_ids":["`CDXGISwapChain::EffectsInfo::EffectsInfo'::`1'::dtor$1"]}

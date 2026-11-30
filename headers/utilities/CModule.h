@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 44 member(s).
+// Reconstructed from dxgi.dll by Windissect. 46 member(s).
 class CModule {
 public:
     class DetourInfo;
@@ -60,6 +60,9 @@ public:
     // Symbol: ?InitBuiltInEffects@CModule@@QEAAXXZ
     void InitBuiltInEffects();
     // Category: Method | Source: PDB Internal
+    // Symbol: ?InitDedicatedMemoryForUMA@CModule@@QEAAXXZ
+    void InitDedicatedMemoryForUMA();
+    // Category: Method | Source: PDB Internal
     // Symbol: ?InitPresentEffectsDeviceApplicability@CModule@@QEAAXXZ
     void InitPresentEffectsDeviceApplicability();
     // Category: Method | Source: PDB Internal
@@ -104,6 +107,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?ReportJournal@CModule@@QEAAXXZ
     void ReportJournal();
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?ResetCompatValues@CModule@@QEAAXXZ
+    void ResetCompatValues();
     // Category: Method | Source: PDB Internal
     // Symbol: ?RestoreOriginalMode@CModule@@QEAAXXZ
     void RestoreOriginalMode();

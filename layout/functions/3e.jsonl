@@ -1,17 +1,18 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":644432,"/size":196,"@id":"??$_Resize_reallocate@U_Value_init_tag@std@@@?$vector@IV?$allocator@I@std@@@std@@AEAAX_KAEBU_Value_init_tag@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":644628,"/size":184,"@id":"??0CDXGILightweightDevice@@IEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":654172,"/size":164,"@id":"??0SOutputDesc@@QEAA@IPEBG_N1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":586756,"/size":72,"@id":"??0_com_error@@QEAA@AEBV0@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":95068,"/size":96,"@id":"?AddUse@?$unique_usecntptr@UIDXGIFenceInternal@@@@AEAAXPEAUIDXGIFenceInternal@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":697832,"/size":236,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_DXGI_AutoHDR_HDR10SaturationFix@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":227024,"/size":32,"@id":"?HybridDirectFlipMode@CDXGISwapChain@@QEBA?AW4HYBRID_DFLIP_MODE@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":370176,"/size":56,"@id":"?LifetimeStateUpdated@CD3D12Device@@UEAAXW4D3D12_LIFETIME_STATE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":362088,"/size":80,"@id":"?QueryDxgGameConfigStoreGPropHonorFSEWinCompat@@YA_NPEAUIGameConfigStore@ExecutionModel@@_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":184396,"/size":1520,"@id":"?ScenarioResizeTarget@CDXGISwapChain@@IEAAJPEBUDXGI_MODE_DESC1@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":265216,"/size":120,"@id":"?WriteWnfUsageBuffer@details_abi@wil@@YA_NPEBU__WIL__WNF_STATE_NAME@@KAEAVRawUsageIndex@12@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":648344,"/size":192,"@id":"?_Erase@?$_Tree@V?$_Tmap_traits@U?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@U?$less@U?$pair@U_LUID@@_K@std@@@2@V?$allocator@U?$pair@$$CBU?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@@std@@@2@$0A@@std@@@std@@AEAA_KU?$pair@PEAU?$_Tree_node@U?$pair@$$CBU?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@@std@@PEAX@std@@PEAU12@@2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":774432,"/size":228,"@id":"AslpFileGet16BitDescription"}
-{"/cfg_edges":[],"/instructions":[],"/rva":463234,"/size":18,"@id":"__imp_load_PostMessageA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":791028,"/size":12,"@id":"`CDXGIFactory::SampleAdaptersWorker'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":791284,"/size":30,"@id":"`CDriverBlockList::IsAdapterBlocked'::`1'::catch$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":806898,"/size":40,"@id":"`winrt::impl::promise_base<std::experimental::coroutine_traits<winrt::Windows::Foundation::IAsyncAction,wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *>::promise_type,winrt::Windows::Foundation::IAsyncAction,void>::ErrorCode'::`1'::catch$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":649216,"/size":196,"@id":"??$_Resize_reallocate@U_Value_init_tag@std@@@?$vector@IV?$allocator@I@std@@@std@@AEAAX_KAEBU_Value_init_tag@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":650540,"/size":184,"@id":"??0CDXGILightweightDevice@@IEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":665972,"/size":164,"@id":"??0SOutputDesc@@QEAA@IPEBG_N1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":590500,"/size":72,"@id":"??0_com_error@@QEAA@AEBV0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":95800,"/size":96,"@id":"?AddUse@?$unique_usecntptr@UIDXGIFenceInternal@@@@AEAAXPEAUIDXGIFenceInternal@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":712040,"/size":236,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_DXGI_AutoHDR_HDR10SaturationFix@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":166624,"/size":32,"@id":"?HybridDirectFlipMode@CDXGISwapChain@@QEBA?AW4HYBRID_DFLIP_MODE@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":364688,"/size":56,"@id":"?LifetimeStateUpdated@CD3D12Device@@UEAAXW4D3D12_LIFETIME_STATE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":607488,"/size":288,"@id":"?OpenIndirectSwapChainFromName12@CDXGIFactory@@UEAAJPEAUID3D12Device@@KHPEBGPEAXW4DXGI_INTERNAL_INDIRECT_SWAP_CHAIN_FLAG@@KPEAPEAUIDXGIIndirectSwapChain@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":359256,"/size":80,"@id":"?QueryDxgGameConfigStoreGPropHonorFSEWinCompat@@YA_NPEAUIGameConfigStore@ExecutionModel@@_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":170832,"/size":1520,"@id":"?ScenarioResizeTarget@CDXGISwapChain@@IEAAJPEBUDXGI_MODE_DESC1@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":264928,"/size":120,"@id":"?WriteWnfUsageBuffer@details_abi@wil@@YA_NPEBU__WIL__WNF_STATE_NAME@@KAEAVRawUsageIndex@12@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":659996,"/size":192,"@id":"?_Erase@?$_Tree@V?$_Tmap_traits@U?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@U?$less@U?$pair@U_LUID@@_K@std@@@2@V?$allocator@U?$pair@$$CBU?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@@std@@@2@$0A@@std@@@std@@AEAA_KU?$pair@PEAU?$_Tree_node@U?$pair@$$CBU?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@@std@@PEAX@std@@PEAU12@@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":790808,"/size":228,"@id":"AslpFileGet16BitDescription"}
+{"/cfg_edges":[],"/instructions":[],"/rva":464018,"/size":18,"@id":"__imp_load_PostMessageA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":807412,"/size":12,"@id":"`CDXGIFactory::SampleAdaptersWorker'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":807668,"/size":30,"@id":"`CDriverBlockList::IsAdapterBlocked'::`1'::catch$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":823218,"/size":40,"@id":"`winrt::impl::promise_base<std::experimental::coroutine_traits<winrt::Windows::Foundation::IAsyncAction,wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *>::promise_type,winrt::Windows::Foundation::IAsyncAction,void>::ErrorCode'::`1'::catch$1"}

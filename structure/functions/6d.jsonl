@@ -16,6 +16,7 @@
 {"@id":"?Validate@?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAHAAAO@@@V?$Valid@$0IIHKAAAF@@@V?$Valid@$0IAAAEAAF@@@V?$Valid@$0IIHKAACF@@@V?$Valid@$0IIHGAIHK@@@V?$Valid@$0IAAAEAAC@@@V?$Valid@$0IAAAEAAD@@@V?$Valid@$0IIHKAAAC@@@V?$Valid@$0IAAHAAFH@@@V?$Valid@$0IIHKAAAD@@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@@@SA_NI@Z","symbol_ids":["?Validate@?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAHAAAO@@@V?$Valid@$0IIHKAAAF@@@V?$Valid@$0IAAAEAAF@@@V?$Valid@$0IIHKAACF@@@V?$Valid@$0IIHGAIHK@@@V?$Valid@$0IAAAEAAC@@@V?$Valid@$0IAAAEAAD@@@V?$Valid@$0IIHKAAAC@@@V?$Valid@$0IAAHAAFH@@@V?$Valid@$0IIHKAAAD@@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@@@SA_NI@Z"]}
 {"@id":"?WaitForAll@CRenderPassQuad@RenderPassDx11@@QEAAJXZ","symbol_ids":["?WaitForAll@CRenderPassQuad@RenderPassDx11@@QEAAJXZ"]}
 {"@id":"AslpFileGetVersionBlock$filt$0","symbol_ids":["AslpFileGetVersionBlock$filt$0"]}
+{"@id":"Feature_CompatPreallocatedVelocity55922064__private_IsEnabledDeviceUsageNoInline","symbol_ids":["Feature_CompatPreallocatedVelocity55922064__private_IsEnabledDeviceUsageNoInline"]}
 {"@id":"SdbGetTagFromTagID","symbol_ids":["SdbGetTagFromTagID"]}
 {"@id":"__imp_load_QueryIsPowerSettingsForcingPowerSavingGPUPreference","symbol_ids":["__imp_load_QueryIsPowerSettingsForcingPowerSavingGPUPreference"]}
 {"@id":"`<lambda_d254e9632de685c8c421165889285038>::operator()'::`1'::dtor$2","symbol_ids":["`<lambda_d254e9632de685c8c421165889285038>::operator()'::`1'::dtor$2"]}

@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 93 member(s).
+// Reconstructed from dxgi.dll by Windissect. 97 member(s).
 class CDXGIFactory {
 public:
     // Category: Method | Source: PDB Internal
@@ -29,17 +29,20 @@ public:
     // Symbol: ?CreateIndirectSwapChain@CDXGIFactory@@UEAAJPEAUIDXGIDevice@@KPEAPEAUIDXGIResource@@PEAXW4DXGI_INTERNAL_INDIRECT_SWAP_CHAIN_FLAG@@PEBU_SECURITY_ATTRIBUTES@@KPEBGPEAPEAXPEAPEAUIDXGIIndirectSwapChain@@@Z
     virtual long CreateIndirectSwapChain(IDXGIDevice *, unsigned long, IDXGIResource * *, void *, int, _SECURITY_ATTRIBUTES const *, unsigned long, unsigned short const *, void * *, IDXGIIndirectSwapChain * *);
     // Category: Method | Source: PDB Internal
+    // Symbol: ?CreateIndirectSwapChain12@CDXGIFactory@@UEAAJPEAUID3D12Device@@KPEAPEAUID3D12Resource@@PEAXW4DXGI_INTERNAL_INDIRECT_SWAP_CHAIN_FLAG@@PEBU_SECURITY_ATTRIBUTES@@KPEBGPEAPEAXPEAPEAUIDXGIIndirectSwapChain@@@Z
+    virtual long CreateIndirectSwapChain12(ID3D12Device *, unsigned long, ID3D12Resource * *, void *, int, _SECURITY_ATTRIBUTES const *, unsigned long, unsigned short const *, void * *, IDXGIIndirectSwapChain * *);
+    // Category: Method | Source: PDB Internal
     // Symbol: ?CreateOutputFromHandle@CDXGIFactory@@QEAAJPEAUIUnknown@@PEAXPEAPEAUIDXGIOutput@@@Z
     long CreateOutputFromHandle(IUnknown *, void *, IDXGIOutput * *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?CreateSoftwareAdapter@CDXGIFactory@@UEAAJPEAUHINSTANCE__@@PEAPEAUIDXGIAdapter@@@Z
     virtual long CreateSoftwareAdapter(HINSTANCE__*, IDXGIAdapter * *);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?CreateSwapChain@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC@@PEAUIDXGIOutput@@PEAPEAUIDXGISwapChainDWM@@@Z
-    virtual long CreateSwapChain(IUnknown *, DXGI_SWAP_CHAIN_DESC *, IDXGIOutput *, IDXGISwapChainDWM * *);
-    // Category: Method | Source: PDB Internal
     // Symbol: ?CreateSwapChain@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC@@PEAPEAUIDXGISwapChain@@@Z
     virtual long CreateSwapChain(IUnknown *, DXGI_SWAP_CHAIN_DESC *, IDXGISwapChain * *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?CreateSwapChain@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC@@PEAUIDXGIOutput@@PEAPEAUIDXGISwapChainDWM@@@Z
+    virtual long CreateSwapChain(IUnknown *, DXGI_SWAP_CHAIN_DESC *, IDXGIOutput *, IDXGISwapChainDWM * *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?CreateSwapChainDDA@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC1@@PEAUIDXGIOutput@@PEAPEAUIDXGISwapChainDWM1@@@Z
     virtual long CreateSwapChainDDA(IUnknown *, DXGI_SWAP_CHAIN_DESC1*, IDXGIOutput *, IDXGISwapChainDWM1* *);
@@ -176,8 +179,14 @@ public:
     // Symbol: ?OpenIndirectSwapChainFromHandle@CDXGIFactory@@UEAAJPEAUIDXGIDevice@@PEAX1W4DXGI_INTERNAL_INDIRECT_SWAP_CHAIN_FLAG@@KPEAPEAUIDXGIIndirectSwapChain@@@Z
     virtual long OpenIndirectSwapChainFromHandle(IDXGIDevice *, void *, void *, int, unsigned long, IDXGIIndirectSwapChain * *);
     // Category: Method | Source: PDB Internal
+    // Symbol: ?OpenIndirectSwapChainFromHandle12@CDXGIFactory@@UEAAJPEAUID3D12Device@@PEAX1W4DXGI_INTERNAL_INDIRECT_SWAP_CHAIN_FLAG@@KPEAPEAUIDXGIIndirectSwapChain@@@Z
+    virtual long OpenIndirectSwapChainFromHandle12(ID3D12Device *, void *, void *, int, unsigned long, IDXGIIndirectSwapChain * *);
+    // Category: Method | Source: PDB Internal
     // Symbol: ?OpenIndirectSwapChainFromName@CDXGIFactory@@UEAAJPEAUIDXGIDevice@@KHPEBGPEAXW4DXGI_INTERNAL_INDIRECT_SWAP_CHAIN_FLAG@@KPEAPEAUIDXGIIndirectSwapChain@@@Z
     virtual long OpenIndirectSwapChainFromName(IDXGIDevice *, unsigned long, int, unsigned short const *, void *, int, unsigned long, IDXGIIndirectSwapChain * *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?OpenIndirectSwapChainFromName12@CDXGIFactory@@UEAAJPEAUID3D12Device@@KHPEBGPEAXW4DXGI_INTERNAL_INDIRECT_SWAP_CHAIN_FLAG@@KPEAPEAUIDXGIIndirectSwapChain@@@Z
+    virtual long OpenIndirectSwapChainFromName12(ID3D12Device *, unsigned long, int, unsigned short const *, void *, int, unsigned long, IDXGIIndirectSwapChain * *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?QIFactory@CDXGIFactory@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z
     static long QIFactory(void *, _GUID const &, void * *, uint64_t);
@@ -273,6 +282,9 @@ private:
     // Category: Method | Source: PDB Internal
     // Symbol: ?CreateIndirectSwapChainImpl@CDXGIFactory@@AEAAJPEAUIDXGIDevice@@AEBUTConstructorArgs@CDXGIIndirectSwapChain@@PEAPEAV4@@Z
     long CreateIndirectSwapChainImpl(IDXGIDevice *, WindissectOpaque const &, CDXGIIndirectSwapChain * *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?CreateIndirectSwapChainWithLockOwnerImpl@CDXGIFactory@@AEAAJPEAUILockOwner@@AEBUTConstructorArgs@CDXGIIndirectSwapChain@@PEAPEAV4@@Z
+    long CreateIndirectSwapChainWithLockOwnerImpl(ILockOwner *, WindissectOpaque const &, CDXGIIndirectSwapChain * *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?EvaluateDynamicSwitch@CDXGIFactory@@AEAA?AU_DYNAMIC_SWITCH_DECISION@@XZ
     _DYNAMIC_SWITCH_DECISION EvaluateDynamicSwitch();

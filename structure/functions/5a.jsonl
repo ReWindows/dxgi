@@ -11,6 +11,7 @@
 {"@id":"CoTaskMemAlloc","symbol_ids":["CoTaskMemAlloc","WINRT_IMPL_CoTaskMemAlloc"]}
 {"@id":"__imp_load_GetAncestor","symbol_ids":["__imp_load_GetAncestor"]}
 {"@id":"`ATL::CComObject<CDXGIFactory>::CreateInstance'::`1'::catch$1","symbol_ids":["`ATL::CComObject<CDXGIFactory>::CreateInstance'::`1'::catch$1"]}
+{"@id":"`CDXGIIndirectSwapChain::Open'::`1'::dtor$0","symbol_ids":["`CDXGIIndirectSwapChain::Open'::`1'::dtor$0"]}
 {"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIAdapter4>::SetPrivateDataHelper'::`1'::catch$12","symbol_ids":["`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIAdapter4>::SetPrivateDataHelper'::`1'::catch$12"]}
 {"@id":"`CDXGIOutput::CheckOverlayColorSpaceSupport'::`1'::catch$6","symbol_ids":["`CDXGIOutput::CheckOverlayColorSpaceSupport'::`1'::catch$6"]}
 {"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$7","symbol_ids":["`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$7"]}

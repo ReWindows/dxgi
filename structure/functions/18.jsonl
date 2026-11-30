@@ -9,6 +9,8 @@
 {"@id":"?_Change_array@?$vector@UPlaneFlipAwaySignal@CDXGISwapChain@@V?$allocator@UPlaneFlipAwaySignal@CDXGISwapChain@@@std@@@std@@AEAAXQEAUPlaneFlipAwaySignal@CDXGISwapChain@@_K1@Z","symbol_ids":["?_Change_array@?$vector@UPlaneFlipAwaySignal@CDXGISwapChain@@V?$allocator@UPlaneFlipAwaySignal@CDXGISwapChain@@@std@@@std@@AEAAXQEAUPlaneFlipAwaySignal@CDXGISwapChain@@_K1@Z"]}
 {"@id":"AslpMemoryRangeCheckBounds","symbol_ids":["AslpMemoryRangeCheckBounds"]}
 {"@id":"CoGetApartmentType","symbol_ids":["CoGetApartmentType","WINRT_IMPL_CoGetApartmentType"]}
+{"@id":"Feature_CompatPreallocatedVelocity55922054__private_IsEnabledDeviceUsageNoInline","symbol_ids":["Feature_CompatPreallocatedVelocity55922054__private_IsEnabledDeviceUsageNoInline"]}
+{"@id":"Feature_CompatPreallocatedVelocity55922055__private_IsEnabledFallback","symbol_ids":["Feature_CompatPreallocatedVelocity55922055__private_IsEnabledFallback"]}
 {"@id":"__imp_load_GetDisplayConfigBufferSizes","symbol_ids":["__imp_load_GetDisplayConfigBufferSizes"]}
 {"@id":"`CDXGISwapChain::GetMaximumFrameLatency'::`2'::SAPIETWHelper::~SAPIETWHelper","symbol_ids":["`CDXGISwapChain::GetMaximumFrameLatency'::`2'::SAPIETWHelper::~SAPIETWHelper"]}
 {"@id":"`CompatString'::`1'::catch$6","symbol_ids":["`CompatString'::`1'::catch$6"]}

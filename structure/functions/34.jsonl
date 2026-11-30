@@ -13,6 +13,7 @@
 {"@id":"?push_back@?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@QEAAX$$QEAUSOutputDesc@@@Z","symbol_ids":["?push_back@?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@QEAAX$$QEAUSOutputDesc@@@Z"]}
 {"@id":"AslpParsePattern","symbol_ids":["AslpParsePattern"]}
 {"@id":"CDXGISwapChain::WithChildDevice<IUnknown *,<lambda_2b7f275a70c4f14d647b475750b688b8> >","symbol_ids":["CDXGISwapChain::WithChildDevice<IUnknown *,<lambda_2b7f275a70c4f14d647b475750b688b8> >"]}
+{"@id":"Feature_CompatPreallocatedVelocity55922075__private_IsEnabledFallback","symbol_ids":["Feature_CompatPreallocatedVelocity55922075__private_IsEnabledFallback"]}
 {"@id":"SdbpCheckSdbCapability","symbol_ids":["SdbpCheckSdbCapability"]}
 {"@id":"__imp_load_GetWindow","symbol_ids":["__imp_load_GetWindow"]}
 {"@id":"__scrt_dllmain_crt_thread_detach","symbol_ids":["__scrt_dllmain_crt_thread_detach"]}

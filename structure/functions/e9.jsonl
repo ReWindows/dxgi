@@ -15,3 +15,4 @@
 {"@id":"?Resolve@?$weak_ref@$00$00@impl@winrt@@UEAAHAEBUguid@3@PEAPEAX@Z","symbol_ids":["?Resolve@?$weak_ref@$00$00@impl@winrt@@UEAAHAEBUguid@3@PEAPEAX@Z"]}
 {"@id":"?ReturnCreatedFence@CD3D12Device@@AEAAJJPEAUID3D12Fence@@_NAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?ReturnCreatedFence@CD3D12Device@@AEAAJJPEAUID3D12Fence@@_NAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?_Throw_bad_any_cast@std@@YAXXZ","symbol_ids":["?_Throw_bad_any_cast@std@@YAXXZ"]}
+{"@id":"Feature_CompatPreallocatedVelocity55922060__private_IsEnabledFallback","symbol_ids":["Feature_CompatPreallocatedVelocity55922060__private_IsEnabledFallback"]}

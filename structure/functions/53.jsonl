@@ -11,4 +11,5 @@
 {"@id":"?Reset@CHDRConverter@@UEAAXXZ","symbol_ids":["?Reset@CHDRConverter@@UEAAXXZ"]}
 {"@id":"AslpFileGetExeWrapper","symbol_ids":["AslpFileGetExeWrapper"]}
 {"@id":"AslpFileGetVersionBlockFromResourceRoot","symbol_ids":["AslpFileGetVersionBlockFromResourceRoot"]}
+{"@id":"Feature_CompatPreallocatedVelocity55922054__private_IsEnabledFallback","symbol_ids":["Feature_CompatPreallocatedVelocity55922054__private_IsEnabledFallback"]}
 {"@id":"`std::vector<enum DXGI_DETOUR_CALL_ID,std::allocator<enum DXGI_DETOUR_CALL_ID> >::_Emplace_reallocate<enum DXGI_DETOUR_CALL_ID>'::`1'::catch$0","symbol_ids":["`std::vector<enum DXGI_DETOUR_CALL_ID,std::allocator<enum DXGI_DETOUR_CALL_ID> >::_Emplace_reallocate<enum DXGI_DETOUR_CALL_ID>'::`1'::catch$0"]}

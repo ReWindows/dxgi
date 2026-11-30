@@ -101,6 +101,9 @@ pub struct ATL_CComPtrBase_struct_ID3D11DeviceContext { _opaque: [u8; 0] }
 pub struct ATL_CComPtrBase_struct_ID3D11DeviceContext1 { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct ATL_CComPtrBase_struct_ID3D11DeviceContext4 { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct ATL_CComPtrBase_struct_ID3D11DeviceContext5 { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -738,6 +741,9 @@ pub struct CETWEvent_CreateDXGIFactory1 { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct CETWEvent_IDXGIAdapter_CheckInterfaceSupport { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct CETWEvent_IDXGIAdapter_GetDesc { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct CETWEvent_IDXGIFactory_CreateSoftwareAdapter { _opaque: [u8; 0] }

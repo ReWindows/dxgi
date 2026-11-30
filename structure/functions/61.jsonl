@@ -11,6 +11,7 @@
 {"@id":"?LogHybridScanOutInfo@CDXGITelemetryHelper@@QEAAXAEBU_LUID@@AEBUHybridScanOutTelemetryInfo@@@Z","symbol_ids":["?LogHybridScanOutInfo@CDXGITelemetryHelper@@QEAAXAEBU_LUID@@AEBUHybridScanOutTelemetryInfo@@@Z"]}
 {"@id":"?ReleaseLock@?$CLockedIndirectFactoryChild@VCDXGIOutput@@@@UEAAXXZ","symbol_ids":["?ReleaseLock@?$CLockedIndirectFactoryChild@VCDXGIOutput@@@@UEAAXXZ"]}
 {"@id":"AslStringDuplicate","symbol_ids":["AslStringDuplicate"]}
+{"@id":"Feature_CompatPreallocatedVelocity55922062__private_IsEnabledDeviceUsageNoInline","symbol_ids":["Feature_CompatPreallocatedVelocity55922062__private_IsEnabledDeviceUsageNoInline"]}
 {"@id":"_initialize_onexit_table","symbol_ids":["_initialize_onexit_table","_o__initialize_onexit_table"]}
 {"@id":"_invalid_parameter_noinfo","symbol_ids":["_invalid_parameter_noinfo","_o__invalid_parameter_noinfo"]}
 {"@id":"`CD3D12Device::SPerQueueTypeData::SPerQueueTypeData'::`1'::dtor$0","symbol_ids":["`CD3D12Device::SPerQueueTypeData::SPerQueueTypeData'::`1'::dtor$0"]}

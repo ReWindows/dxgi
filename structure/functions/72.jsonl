@@ -13,6 +13,7 @@
 {"@id":"?Return_HrMsg@in1diag3@details@wil@@YAXPEAXIPEBDJ1ZZ","symbol_ids":["?Return_HrMsg@in1diag3@details@wil@@YAXPEAXIPEBDJ1ZZ"]}
 {"@id":"?UseProxyFlip@CDXGISwapChain@@AEBA_NXZ","symbol_ids":["?UseProxyFlip@CDXGISwapChain@@AEBA_NXZ"]}
 {"@id":"?_GetEntries@CDXGISwapChain@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ","symbol_ids":["?_GetEntries@CDXGISwapChain@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ"]}
+{"@id":"Feature_CompatPreallocatedVelocity55922076__private_IsEnabledDeviceUsageNoInline","symbol_ids":["Feature_CompatPreallocatedVelocity55922076__private_IsEnabledDeviceUsageNoInline"]}
 {"@id":"ReleaseSRWLockExclusive","symbol_ids":["ReleaseSRWLockExclusive","WINRT_IMPL_ReleaseSRWLockExclusive"]}
 {"@id":"SdbpGetPathCustomSdbPreRS3","symbol_ids":["SdbpGetPathCustomSdbPreRS3"]}
 {"@id":"`ATL::CComObject<CDXGIFactory>::CreateInstance'::`1'::dtor$0","symbol_ids":["`ATL::CComObject<CDXGIFactory>::CreateInstance'::`1'::dtor$0"]}

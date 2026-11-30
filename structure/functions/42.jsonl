@@ -14,6 +14,7 @@
 {"@id":"?_Cache@CComObjectRootBase@ATL@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z","symbol_ids":["?_Cache@CComObjectRootBase@ATL@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z"]}
 {"@id":"?erase@?$vector@_NV?$allocator@_N@std@@@std@@QEAA?AV?$_Vb_iterator@U?$_Wrap_alloc@V?$allocator@I@std@@@std@@@2@V?$_Vb_const_iterator@U?$_Wrap_alloc@V?$allocator@I@std@@@std@@@2@0@Z","symbol_ids":["?erase@?$vector@_NV?$allocator@_N@std@@@std@@QEAA?AV?$_Vb_iterator@U?$_Wrap_alloc@V?$allocator@I@std@@@std@@@2@V?$_Vb_const_iterator@U?$_Wrap_alloc@V?$allocator@I@std@@@std@@@2@0@Z"]}
 {"@id":"AslStringAnsiToUnicode","symbol_ids":["AslStringAnsiToUnicode"]}
+{"@id":"Feature_CompatPreallocatedVelocity55922078__private_IsEnabledFallback","symbol_ids":["Feature_CompatPreallocatedVelocity55922078__private_IsEnabledFallback"]}
 {"@id":"SdbGetStringTagPtr","symbol_ids":["SdbGetStringTagPtr"]}
 {"@id":"SdbGuestTargetPlatformFlagsToRuntimePlatformFlags","symbol_ids":["SdbGuestTargetPlatformFlagsToRuntimePlatformFlags"]}
 {"@id":"_o__wcsicmp","symbol_ids":["_o__wcsicmp","_wcsicmp"]}

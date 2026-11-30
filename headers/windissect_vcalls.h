@@ -984,27 +984,59 @@ inline void IUseCounted2_vslot_7_UCDestroy(void* self) {
     return function_ptr(self, p0);
 }
 
-// Slot 17; identity_ambiguous=true; ABI-equivalent=true.
-[[nodiscard]] inline void* IDXGIIndirectSwapChain_vslot_17_abi_equivalent(void* self, std::uint32_t p0) {
-    using Fn = void* (*)(void*, std::uint32_t);
+// Slot 16; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGIIndirectSwapChain_vslot_16_AcquireBuffer12(void* self, void* p0, void* p1, void* p2, void* p3, void* p4) {
+    using Fn = std::int32_t (*)(void*, void*, void*, void*, void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[16]));
+    return function_ptr(self, p0, p1, p2, p3, p4);
+}
+
+// Slot 17; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGIIndirectSwapChain_vslot_17_ReleaseAndAcquireBuffer12(void* self, std::uint32_t p0, void* p1, void* p2, void* p3, void* p4, void* p5, void* p6) {
+    using Fn = std::int32_t (*)(void*, std::uint32_t, void*, void*, void*, void*, void*, void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[17]));
-    return function_ptr(self, p0);
+    return function_ptr(self, p0, p1, p2, p3, p4, p5, p6);
 }
 
 // Slot 18; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t IDXGIIndirectSwapChain_vslot_18_LUCCompleteLayerConstruction(void* self) {
-    using Fn = std::int32_t (*)(void*);
+[[nodiscard]] inline std::int32_t IDXGIIndirectSwapChain_vslot_18_AddBuffer12(void* self, void* p0) {
+    using Fn = std::int32_t (*)(void*, void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[18]));
-    return function_ptr(self);
+    return function_ptr(self, p0);
 }
 
 // Slot 19; identity_ambiguous=false; ABI-equivalent=true.
-inline void IDXGIIndirectSwapChain_vslot_19_LUCBeginLayerDestruction(void* self) {
-    using Fn = void (*)(void*);
+[[nodiscard]] inline std::int32_t IDXGIIndirectSwapChain_vslot_19_RemoveBuffer12(void* self, void* p0) {
+    using Fn = std::int32_t (*)(void*, void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[19]));
+    return function_ptr(self, p0);
+}
+
+// Slot 22; identity_ambiguous=true; ABI-equivalent=true.
+[[nodiscard]] inline void* IDXGIIndirectSwapChain_vslot_22_abi_equivalent(void* self, std::uint32_t p0) {
+    using Fn = void* (*)(void*, std::uint32_t);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[22]));
+    return function_ptr(self, p0);
+}
+
+// Slot 23; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDXGIIndirectSwapChain_vslot_23_LUCCompleteLayerConstruction(void* self) {
+    using Fn = std::int32_t (*)(void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[23]));
+    return function_ptr(self);
+}
+
+// Slot 24; identity_ambiguous=false; ABI-equivalent=true.
+inline void IDXGIIndirectSwapChain_vslot_24_LUCBeginLayerDestruction(void* self) {
+    using Fn = void (*)(void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[24]));
     function_ptr(self);
 }
 
@@ -1141,6 +1173,14 @@ inline void CMTUseCountedObject_class_CDXGIIndirectSwapChain_vslot_7_StopIndirec
     using Fn = std::int32_t (*)(void*, std::uint32_t);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[4]));
+    return function_ptr(self, p0);
+}
+
+// Slot 0; identity_ambiguous=true; ABI-equivalent=true.
+[[nodiscard]] inline void* com_error_vslot_0_abi_equivalent(void* self, std::uint32_t p0) {
+    using Fn = void* (*)(void*, std::uint32_t);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[0]));
     return function_ptr(self, p0);
 }
 
@@ -2350,14 +2390,6 @@ inline void IDXGISwapChainTest_vslot_10_GetPresentationEffectsInfo_2(void* self,
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[9]));
     return function_ptr(self, p0, p1);
-}
-
-// Slot 0; identity_ambiguous=true; ABI-equivalent=true.
-[[nodiscard]] inline void* com_error_vslot_0_abi_equivalent(void* self, std::uint32_t p0) {
-    using Fn = void* (*)(void*, std::uint32_t);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[0]));
-    return function_ptr(self, p0);
 }
 
 // Slot 0; identity_ambiguous=false; ABI-equivalent=true.

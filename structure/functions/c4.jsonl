@@ -14,6 +14,7 @@
 {"@id":"?clear@?$vector_nothrow@VStoredFailureInfo@wil@@@tip2@@QEAAXXZ","symbol_ids":["?clear@?$vector_nothrow@VStoredFailureInfo@wil@@@tip2@@QEAAXXZ"]}
 {"@id":"?push_node@input_archive@tson@@AEAAXXZ","symbol_ids":["?push_node@input_archive@tson@@AEAAXXZ"]}
 {"@id":"DetourCodeFromPointer","symbol_ids":["DetourCodeFromPointer"]}
+{"@id":"SdbpCheckContainment","symbol_ids":["SdbpCheckContainment"]}
 {"@id":"__imp_load_EnumDisplayMonitors","symbol_ids":["__imp_load_EnumDisplayMonitors"]}
 {"@id":"`CDXGIFactory::ApplyDynamicSwitchPreference'::`1'::dtor$0","symbol_ids":["`CDXGIFactory::ApplyDynamicSwitchPreference'::`1'::dtor$0"]}
 {"@id":"`CDXGIFactory::FinalConstruct'::`1'::dtor$0","symbol_ids":["`CDXGIFactory::FinalConstruct'::`1'::dtor$0","`CDXGIOutput::TakeOwnershipImpl'::`1'::dtor$0"]}

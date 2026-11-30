@@ -11,6 +11,7 @@
 {"@id":"?PrepUser@CPrepWin32Sentinel@CDXGISwapChain@@AEAAJAEBUDXGI_OUTPUT_DESC@@PEBVCDXGIModeDesc@@@Z","symbol_ids":["?PrepUser@CPrepWin32Sentinel@CDXGISwapChain@@AEAAJAEBUDXGI_OUTPUT_DESC@@PEBVCDXGIModeDesc@@@Z"]}
 {"@id":"?fallback_RoOriginateLanguageException@hresult_error@winrt@@CAHHPEAX0@Z","symbol_ids":["?fallback_RoOriginateLanguageException@hresult_error@winrt@@CAHHPEAX0@Z"]}
 {"@id":"IsShell_IsLockedPresent","symbol_ids":["IsShell_IsLockedPresent"]}
-{"@id":"`CDXGIIndirectSwapChain::Create'::`1'::dtor$0","symbol_ids":["`CDXGIIndirectSwapChain::Create'::`1'::dtor$0","`CDXGIIndirectSwapChain::Open'::`1'::dtor$0"]}
+{"@id":"`CDXGIIndirectSwapChain::AddBuffer12'::`1'::catch$0","symbol_ids":["`CDXGIIndirectSwapChain::AddBuffer12'::`1'::catch$0"]}
+{"@id":"`CDXGIIndirectSwapChain::Create'::`1'::dtor$0","symbol_ids":["`CDXGIIndirectSwapChain::Create'::`1'::dtor$0","`CDXGIIndirectSwapChain::Create'::`1'::dtor$1"]}
 {"@id":"`CDXGIOutput::DuplicateOutputInternal'::`1'::catch$5","symbol_ids":["`CDXGIOutput::DuplicateOutputInternal'::`1'::catch$5"]}
 {"@id":"`std::vector<HDRConvertCb *,std::allocator<HDRConvertCb *> >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$0","symbol_ids":["`std::vector<HDRConvertCb *,std::allocator<HDRConvertCb *> >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$0","`std::vector<IDXGIResource *,std::allocator<IDXGIResource *> >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$0","`std::vector<unsigned __int64,std::allocator<unsigned __int64> >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$0","`std::vector<void *,std::allocator<void *> >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$0"]}
