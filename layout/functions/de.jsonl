@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":347664,"/size":288,"@id":"?GetGammaControl@CDXGIOutput@@UEAAJPEAUDXGI_GAMMA_CONTROL@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":281484,"/size":120,"@id":"?LogStringPrintf@details@wil@@YAPEAGPEAGPEBG1ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":172240,"/size":16,"@id":"?Release@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@WGI@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":481848,"/size":276,"@id":"?ReparentOutputs@@YAXPEAUSAdapterDesc@@0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":448580,"/size":132,"@id":"McTemplateU0ppp_EtwEventWriteTransfer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":159168,"/size":52,"@id":"_ValidateImageBase"}
-{"/cfg_edges":[],"/instructions":[],"/rva":163418,"/size":18,"@id":"__imp_load_GetDesktopWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":483249,"/size":12,"@id":"`CUseCountedObject<CD3D12Resource>::CUseCountedObject<CD3D12Resource>'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":346768,"/size":288,"@id":"?GetGammaControl@CDXGIOutput@@UEAAJPEAUDXGI_GAMMA_CONTROL@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":280588,"/size":120,"@id":"?LogStringPrintf@details@wil@@YAPEAGPEAGPEBG1ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":171424,"/size":16,"@id":"?Release@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@WGI@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":480952,"/size":276,"@id":"?ReparentOutputs@@YAXPEAUSAdapterDesc@@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":447684,"/size":132,"@id":"McTemplateU0ppp_EtwEventWriteTransfer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":158832,"/size":52,"@id":"_ValidateImageBase"}
+{"/cfg_edges":[],"/instructions":[],"/rva":163082,"/size":18,"@id":"__imp_load_GetDesktopWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":482353,"/size":12,"@id":"`CUseCountedObject<CD3D12Resource>::CUseCountedObject<CD3D12Resource>'::`1'::dtor$1"}

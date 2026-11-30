@@ -1,13 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":81768,"/size":120,"@id":"??0?$CComObject@VCDXGIOutput@@@ATL@@QEAA@PEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":327312,"/size":12,"@id":"??1?$vector@GV?$allocator@G@std@@@std@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":491216,"/size":436,"@id":"?EnsureChildDevice@CD3D12Device@@UEAAJPEAUIDXGIAdapter@@W4DXGI_INTERNAL_CHILD_DEVICE_TYPE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":509604,"/size":524,"@id":"?QueryDirectXDatabaseImpl@@YAJPEAVSdbHelper@@W4DX_DATABASE_QUERY_TYPE@@PEBGP6AXJPEBD3H@ZPEAXPEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":172272,"/size":16,"@id":"?Release@?$CComObject@VCDXGIOutput@@@ATL@@W7EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24032,"/size":32,"@id":"?TakeLock@CLockedFactoryChild@@UEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":11568,"/size":116,"@id":"FindIndex<SAdapterDesc,<lambda_27c641f1d697a3e08ea8a260e8c627cb> >"}
-{"/cfg_edges":[],"/instructions":[],"/rva":572292,"/size":192,"@id":"SdbpCaptureCustomSDBInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":496273,"/size":12,"@id":"`CD3D12Device::OpenSharedResource'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":345780,"/size":34,"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::catch$18"}
-{"/cfg_edges":[],"/instructions":[],"/rva":414856,"/size":12,"@id":"`CDXGISwapChain::CreateHybridFSSurfaces'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":384277,"/size":32,"@id":"`std::vector<SOutputDesc,std::allocator<SOutputDesc> >::operator='::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":193088,"/size":12,"@id":"`wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData>::Acquire'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60312,"/size":120,"@id":"??0?$CComObject@VCDXGIOutput@@@ATL@@QEAA@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":326416,"/size":12,"@id":"??1?$vector@GV?$allocator@G@std@@@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":490320,"/size":436,"@id":"?EnsureChildDevice@CD3D12Device@@UEAAJPEAUIDXGIAdapter@@W4DXGI_INTERNAL_CHILD_DEVICE_TYPE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":508708,"/size":524,"@id":"?QueryDirectXDatabaseImpl@@YAJPEAVSdbHelper@@W4DX_DATABASE_QUERY_TYPE@@PEBGP6AXJPEBD3H@ZPEAXPEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":171456,"/size":16,"@id":"?Release@?$CComObject@VCDXGIOutput@@@ATL@@W7EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":115360,"/size":32,"@id":"?TakeLock@CLockedFactoryChild@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12192,"/size":116,"@id":"FindIndex<SAdapterDesc,<lambda_27c641f1d697a3e08ea8a260e8c627cb> >"}
+{"/cfg_edges":[],"/instructions":[],"/rva":570740,"/size":192,"@id":"SdbpCaptureCustomSDBInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":495377,"/size":12,"@id":"`CD3D12Device::OpenSharedResource'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":344884,"/size":34,"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::catch$18"}
+{"/cfg_edges":[],"/instructions":[],"/rva":413960,"/size":12,"@id":"`CDXGISwapChain::CreateHybridFSSurfaces'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":383381,"/size":32,"@id":"`std::vector<SOutputDesc,std::allocator<SOutputDesc> >::operator='::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":192080,"/size":12,"@id":"`wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData>::Acquire'::`1'::dtor$1"}

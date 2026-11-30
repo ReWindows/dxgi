@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":10672,"/size":200,"@id":"?CheckOverlaySupport@CDXGIOutput@@UEAAJW4DXGI_FORMAT@@PEAUIUnknown@@PEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":366176,"/size":36,"@id":"?ReleaseMarshalData@FtmBase@WRL@Microsoft@@UEAAJPEAUIStream@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":153696,"/size":124,"@id":"?_Cache@?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":471168,"/size":227,"@id":"?_Reallocate@?$vector@V?$CComPtr@UIDXGIResource@@@ATL@@V?$allocator@V?$CComPtr@UIDXGIResource@@@ATL@@@std@@@std@@IEAAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":571152,"/size":212,"@id":"SdbTagRefToTagID"}
-{"/cfg_edges":[],"/instructions":[],"/rva":594012,"/size":388,"@id":"SdbpMatchList"}
-{"/cfg_edges":[],"/instructions":[],"/rva":426768,"/size":12,"@id":"`CDXGISwapChain::InitCrossAdapterFence'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":193814,"/size":31,"@id":"`MaximizedWindowedModeFullscreenEnabled'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11296,"/size":200,"@id":"?CheckOverlaySupport@CDXGIOutput@@UEAAJW4DXGI_FORMAT@@PEAUIUnknown@@PEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":365280,"/size":36,"@id":"?ReleaseMarshalData@FtmBase@WRL@Microsoft@@UEAAJPEAUIStream@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":153360,"/size":124,"@id":"?_Cache@?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":470272,"/size":227,"@id":"?_Reallocate@?$vector@V?$CComPtr@UIDXGIResource@@@ATL@@V?$allocator@V?$CComPtr@UIDXGIResource@@@ATL@@@std@@@std@@IEAAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":569600,"/size":212,"@id":"SdbTagRefToTagID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":592460,"/size":388,"@id":"SdbpMatchList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":425872,"/size":12,"@id":"`CDXGISwapChain::InitCrossAdapterFence'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":192842,"/size":31,"@id":"`MaximizedWindowedModeFullscreenEnabled'::`1'::catch$0"}

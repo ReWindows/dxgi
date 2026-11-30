@@ -1,13 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":383516,"/size":56,"@id":"??1CFinalReleaseSentinel@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":409376,"/size":52,"@id":"?AddAppCompatHighDPIAwareRegKey@@YAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":136160,"/size":32,"@id":"?CheckDwmVidPnOwnership@CDXGISwapChainDWMLegacy@@UEAAJPEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":464100,"/size":340,"@id":"?CreateInternalDevice@CDXGILightweightDevice@@IEAAXAEAU?$pair@U_LUID@@_K@std@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":142816,"/size":209,"@id":"?DestroyBackBuffers@CDXGISwapChain@@IEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":514004,"/size":412,"@id":"?InitDatabase@SdbHelper@@QEAAJW4DX_DB_SOURCE@@P6AXJPEBD1H@Z@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":280536,"/size":244,"@id":"?K32GetModuleInformation@details@wil@@YA_NPEAXPEAIPEAD_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":78028,"/size":84,"@id":"?PrepareInfoForTelemetry@EnumAdapterByGpuPreferenceInfo@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":498624,"/size":208,"@id":"?Release@?$CUseCountedObject@VCD3D12Resource@@@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":435676,"/size":84,"@id":"?ReleaseLastIndirectBuffer@CDXGISwapChain@@AEAAJIPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":117844,"/size":146,"@id":"?wil_details_StagingConfig_QueryFeatureState@@YAHPEAUwil_details_StagingConfig@@PEAUwil_FeatureState@@IH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":377716,"/size":140,"@id":"FindIndex<SAdapterDesc,<lambda_e424ac26298f72c174c910a2495b620c> >"}
-{"/cfg_edges":[],"/instructions":[],"/rva":360080,"/size":59,"@id":"Microsoft::WRL::Details::DelegateArgTraits<long (__cdecl Windows::Foundation::ITypedEventHandler_impl<Windows::Foundation::Internal::AggregateType<Windows::UI::Composition::Core::CompositorController *,Windows::UI::Composition::Core::ICompositorController *>,IInspectable *>::*)(Windows::UI::Composition::Core::ICompositorController *,IInspectable *)>::DelegateInvokeHelper<Microsoft::WRL::Implements<Microsoft::WRL::RuntimeClassFlags<2>,Windows::Foundation::ITypedEventHandler<Windows::UI::Composition::Core::CompositorController *,IInspectable *>,Microsoft::WRL::FtmBase>,<lambda_e083218eab63af9c9f1e2ef924ebe9fe> &,-1,Windows::UI::Composition::Core::ICompositorController *,IInspectable *>::`scalar deleting destructor'"}
+{"/cfg_edges":[],"/instructions":[],"/rva":382620,"/size":56,"@id":"??1CFinalReleaseSentinel@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":408480,"/size":52,"@id":"?AddAppCompatHighDPIAwareRegKey@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138752,"/size":32,"@id":"?CheckDwmVidPnOwnership@CDXGISwapChainDWMLegacy@@UEAAJPEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":463204,"/size":340,"@id":"?CreateInternalDevice@CDXGILightweightDevice@@IEAAXAEAU?$pair@U_LUID@@_K@std@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":141772,"/size":209,"@id":"?DestroyBackBuffers@CDXGISwapChain@@IEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":512796,"/size":260,"@id":"?InitDatabase@SdbHelper@@QEAAJW4DX_DB_SOURCE@@P6AXJPEBD1H@Z@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":279640,"/size":244,"@id":"?K32GetModuleInformation@details@wil@@YA_NPEAXPEAIPEAD_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56572,"/size":84,"@id":"?PrepareInfoForTelemetry@EnumAdapterByGpuPreferenceInfo@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":497728,"/size":208,"@id":"?Release@?$CUseCountedObject@VCD3D12Resource@@@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":434780,"/size":84,"@id":"?ReleaseLastIndirectBuffer@CDXGISwapChain@@AEAAJIPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":96548,"/size":146,"@id":"?wil_details_StagingConfig_QueryFeatureState@@YAHPEAUwil_details_StagingConfig@@PEAUwil_FeatureState@@IH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":376820,"/size":140,"@id":"FindIndex<SAdapterDesc,<lambda_e424ac26298f72c174c910a2495b620c> >"}
+{"/cfg_edges":[],"/instructions":[],"/rva":359184,"/size":59,"@id":"Microsoft::WRL::Details::DelegateArgTraits<long (__cdecl Windows::Foundation::ITypedEventHandler_impl<Windows::Foundation::Internal::AggregateType<Windows::UI::Composition::Core::CompositorController *,Windows::UI::Composition::Core::ICompositorController *>,IInspectable *>::*)(Windows::UI::Composition::Core::ICompositorController *,IInspectable *)>::DelegateInvokeHelper<Microsoft::WRL::Implements<Microsoft::WRL::RuntimeClassFlags<2>,Windows::Foundation::ITypedEventHandler<Windows::UI::Composition::Core::CompositorController *,IInspectable *>,Microsoft::WRL::FtmBase>,<lambda_e083218eab63af9c9f1e2ef924ebe9fe> &,-1,Windows::UI::Composition::Core::ICompositorController *,IInspectable *>::`scalar deleting destructor'"}

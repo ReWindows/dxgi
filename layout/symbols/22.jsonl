@@ -1,27 +1,27 @@
-{"/rva":359988,"/size":0,"/vaddr":6442810932,"@id":"??4?$ComPtr@UIDCompositionDevice@@@WRL@Microsoft@@QEAAAEAV012@AEBV012@@Z"}
-{"/rva":622744,"/size":0,"/vaddr":6443073688,"@id":"??_7error_category@std@@6B@"}
-{"/rva":663504,"/size":0,"/vaddr":6443114448,"@id":"??_C@_0BA@HJFBIPMP@?$CIUnknown?3?50x?$CFx?$CJ@"}
+{"/rva":359092,"/size":0,"/vaddr":6442810036,"@id":"??4?$ComPtr@UIDCompositionDevice@@@WRL@Microsoft@@QEAAAEAV012@AEBV012@@Z"}
+{"/rva":635712,"/size":0,"/vaddr":6443086656,"@id":"??_7error_category@std@@6B@"}
+{"/rva":663488,"/size":0,"/vaddr":6443114432,"@id":"??_C@_0BA@HJFBIPMP@?$CIUnknown?3?50x?$CFx?$CJ@"}
 {"/rva":723584,"/size":0,"/vaddr":6443174528,"@id":"??_C@_0CB@GHEHFDAF@AslFileMappingEnsure?5failed?5?$FL?$CFx@"}
 {"/rva":732760,"/size":0,"/vaddr":6443183704,"@id":"??_C@_0CC@CENPHDLK@SdbpGetRegistryMatchingAttribut@"}
-{"/rva":710680,"/size":0,"/vaddr":6443161624,"@id":"??_C@_0M@GMDHMDJJ@?4?4?4_DISCARD@"}
-{"/rva":669096,"/size":0,"/vaddr":6443120040,"@id":"??_C@_1CK@JJEAKADP@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAm?$AAf?$AA?9?$AAp?$AAa?$AAl?$AA?9?$AAl@"}
-{"/rva":717992,"/size":0,"/vaddr":6443168936,"@id":"??_C@_1DA@NDENMJEC@?$AAC?$AAo?$AAm?$AAm?$AAo?$AAn?$AAP?$AAr?$AAo?$AAg?$AAr?$AAa?$AAm?$AAF?$AAi@"}
-{"/rva":385136,"/size":64,"/vaddr":6442836080,"@id":"??_G?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@UEAAPEAXI@Z"}
-{"/rva":13216,"/size":0,"/vaddr":6442464160,"@id":"?CheckPresentDurationSupport@CDXGISwapChain@@UEAAJIPEAI0@Z"}
-{"/rva":488656,"/size":156,"/vaddr":6442939600,"@id":"?CreateInstance@?$CUseCountedObject@VCD3D12Resource@@@@SAXAEBUTConstructorArgs@CD3D12Resource@@PEAUILockOwner@@PEAX2AEBU_GUID@@PEAPEAX@Z"}
-{"/rva":476300,"/size":248,"/vaddr":6442927244,"@id":"?LogCreateSwapChainEvent@CDXGITelemetryHelper@@QEAAXPEAVCDXGIAdapter@@PEAUIUnknown@@PEBUDXGI_SWAP_CHAIN_DESC@@PEAPEAUIDXGISwapChain@@J@Z"}
-{"/rva":133888,"/size":0,"/vaddr":6442584832,"@id":"?SetDisplayMode@CD3D12Device@@UEAAJPEAUIDXGIResource@@@Z"}
-{"/rva":134400,"/size":32,"/vaddr":6442585344,"@id":"?Unlock@CAtlModule@ATL@@UEAAJXZ"}
+{"/rva":710664,"/size":0,"/vaddr":6443161608,"@id":"??_C@_0M@GMDHMDJJ@?4?4?4_DISCARD@"}
+{"/rva":669080,"/size":0,"/vaddr":6443120024,"@id":"??_C@_1CK@JJEAKADP@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAm?$AAf?$AA?9?$AAp?$AAa?$AAl?$AA?9?$AAl@"}
+{"/rva":718056,"/size":0,"/vaddr":6443169000,"@id":"??_C@_1DA@NDENMJEC@?$AAC?$AAo?$AAm?$AAm?$AAo?$AAn?$AAP?$AAr?$AAo?$AAg?$AAr?$AAa?$AAm?$AAF?$AAi@"}
+{"/rva":384240,"/size":64,"/vaddr":6442835184,"@id":"??_G?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@UEAAPEAXI@Z"}
+{"/rva":13840,"/size":0,"/vaddr":6442464784,"@id":"?CheckPresentDurationSupport@CDXGISwapChain@@UEAAJIPEAI0@Z"}
+{"/rva":487760,"/size":156,"/vaddr":6442938704,"@id":"?CreateInstance@?$CUseCountedObject@VCD3D12Resource@@@@SAXAEBUTConstructorArgs@CD3D12Resource@@PEAUILockOwner@@PEAX2AEBU_GUID@@PEAPEAX@Z"}
+{"/rva":475404,"/size":248,"/vaddr":6442926348,"@id":"?LogCreateSwapChainEvent@CDXGITelemetryHelper@@QEAAXPEAVCDXGIAdapter@@PEAUIUnknown@@PEBUDXGI_SWAP_CHAIN_DESC@@PEAPEAUIDXGISwapChain@@J@Z"}
+{"/rva":133600,"/size":0,"/vaddr":6442584544,"@id":"?SetDisplayMode@CD3D12Device@@UEAAJPEAUIDXGIResource@@@Z"}
+{"/rva":134112,"/size":32,"/vaddr":6442585056,"@id":"?Unlock@CAtlModule@ATL@@UEAAJXZ"}
 {"/rva":848809,"/size":0,"/vaddr":6443299753,"@id":"?g_resultMessageCallbackSet@details@wil@@3_NA"}
 {"/procedure_size":25,"/rva":4704,"/size":25,"/vaddr":6442455648,"@id":"ATL::`dynamic initializer for '_AtlBaseModule''"}
-{"/procedure_size":40,"/rva":552368,"/size":40,"/vaddr":6443003312,"@id":"AslpFileMappingGetFileKind$filt$0"}
-{"/rva":581652,"/size":180,"/vaddr":6443032596,"@id":"SdbCheckForChildRuntimePlatform"}
-{"/rva":811240,"/size":0,"/vaddr":6443262184,"@id":"_CT??_R0?AVlength_error@std@@@8??0length_error@std@@QEAA@AEBV01@@Z24"}
-{"/rva":705494,"/size":0,"/vaddr":6443156438,"@id":"_TraceLoggingMetadataEnd"}
-{"/rva":649696,"/size":0,"/vaddr":6443100640,"@id":"__imp_FormatMessageW"}
-{"/procedure_size":12,"/rva":396031,"/size":12,"/vaddr":6442846975,"@id":"`FullscreenWatchdogThreadWorker'::`1'::dtor$0"}
-{"/procedure_size":32,"/rva":187173,"/size":32,"/vaddr":6442638117,"@id":"`std::_Tree_buy<std::pair<_LUID const ,int>,std::allocator<std::pair<_LUID const ,int> > >::_Buynode0'::`1'::catch$0"}
-{"/procedure_size":114,"/rva":70656,"/size":114,"/vaddr":6442521600,"@id":"std::vector<DISPLAYCONFIG_MODE_INFO,std::allocator<DISPLAYCONFIG_MODE_INFO> >::_Reserve"}
-{"/procedure_size":215,"/rva":70248,"/size":215,"/vaddr":6442521192,"@id":"std::vector<DISPLAYCONFIG_PATH_INFO,std::allocator<DISPLAYCONFIG_PATH_INFO> >::resize"}
-{"/procedure_size":211,"/rva":33296,"/size":211,"/vaddr":6442484240,"@id":"wil::details::FeatureImpl<__WilFeatureTraits_Feature_DXGI_eFSE_Enablement_Policy>::GetCachedVariantState"}
+{"/procedure_size":40,"/rva":550816,"/size":40,"/vaddr":6443001760,"@id":"AslpFileMappingGetFileKind$filt$0"}
+{"/rva":580100,"/size":180,"/vaddr":6443031044,"@id":"SdbCheckForChildRuntimePlatform"}
+{"/rva":811152,"/size":0,"/vaddr":6443262096,"@id":"_CT??_R0?AVlength_error@std@@@8??0length_error@std@@QEAA@AEBV01@@Z24"}
+{"/rva":705478,"/size":0,"/vaddr":6443156422,"@id":"_TraceLoggingMetadataEnd"}
+{"/rva":649680,"/size":0,"/vaddr":6443100624,"@id":"__imp_FormatMessageW"}
+{"/procedure_size":12,"/rva":395135,"/size":12,"/vaddr":6442846079,"@id":"`FullscreenWatchdogThreadWorker'::`1'::dtor$0"}
+{"/procedure_size":32,"/rva":188255,"/size":32,"/vaddr":6442639199,"@id":"`std::_Tree_buy<std::pair<_LUID const ,int>,std::allocator<std::pair<_LUID const ,int> > >::_Buynode0'::`1'::catch$0"}
+{"/procedure_size":114,"/rva":48880,"/size":114,"/vaddr":6442499824,"@id":"std::vector<DISPLAYCONFIG_MODE_INFO,std::allocator<DISPLAYCONFIG_MODE_INFO> >::_Reserve"}
+{"/procedure_size":215,"/rva":48472,"/size":215,"/vaddr":6442499416,"@id":"std::vector<DISPLAYCONFIG_PATH_INFO,std::allocator<DISPLAYCONFIG_PATH_INFO> >::resize"}
+{"/procedure_size":211,"/rva":124544,"/size":211,"/vaddr":6442575488,"@id":"wil::details::FeatureImpl<__WilFeatureTraits_Feature_DXGI_eFSE_Enablement_Policy>::GetCachedVariantState"}
 {"/rva":885008,"/size":0,"/vaddr":6443335952,"@id":"api-ms-win-dx-d3dkmt-l1-1-3_NULL_THUNK_DATA_DLA"}

@@ -7,3 +7,4 @@
 {"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$0","symbol_ids":["`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$0"]}
 {"@id":"`CDXGISwapChain::ScenarioResizeBuffers'::`1'::dtor$0","symbol_ids":["`CDXGISwapChain::ScenarioResizeBuffers'::`1'::dtor$0"]}
 {"@id":"`ProxyWindow::PromoteWindowHelper'::`1'::dtor$0","symbol_ids":["`ProxyWindow::PromoteWindowHelper'::`1'::dtor$0"]}
+{"@id":"wil::details::lambda_call<<lambda_630ff704d4f189890a5e76b461bfabba> >::~lambda_call<<lambda_630ff704d4f189890a5e76b461bfabba> >","symbol_ids":["wil::details::lambda_call<<lambda_630ff704d4f189890a5e76b461bfabba> >::~lambda_call<<lambda_630ff704d4f189890a5e76b461bfabba> >"]}
