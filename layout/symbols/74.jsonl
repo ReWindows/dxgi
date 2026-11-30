@@ -16,7 +16,7 @@
 {"/rva":709976,"/size":0,"/vaddr":6443160920,"@id":"IID_IDXGIAdapter"}
 {"/rva":425664,"/size":924,"/vaddr":6442876608,"@id":"McTemplateU0ppppuuPR5ppqqqqqqqqqqptqqtxxPR5PR5pxuquqtqq_EtwEventWriteTransfer"}
 {"/rva":810072,"/size":0,"/vaddr":6443261016,"@id":"_CT??_R0?AVlogic_error@std@@@8??0logic_error@std@@QEAA@AEBV01@@Z24"}
-{"/rva":712904,"/size":0,"/vaddr":6443163848,"@id":"_GUID_a4966eed_76db_44da_84c1_ee9a7afb20a8"}
+{"/rva":713096,"/size":0,"/vaddr":6443164040,"@id":"_GUID_a4966eed_76db_44da_84c1_ee9a7afb20a8"}
 {"/procedure_size":84,"/rva":212492,"/size":84,"/vaddr":6442663436,"@id":"__DllMainCRTStartup$filt$2"}
 {"/rva":881328,"/size":0,"/vaddr":6443332272,"@id":"__imp_PostMessageA"}
 {"/rva":694804,"/size":0,"/vaddr":6443145748,"@id":"__real@461c4000"}

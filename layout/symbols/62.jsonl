@@ -7,7 +7,7 @@
 {"/rva":67952,"/size":0,"/vaddr":6442518896,"@id":"??4SAdapterDesc@@QEAAAEAU0@$$QEAU0@@Z"}
 {"/rva":659056,"/size":0,"/vaddr":6443110000,"@id":"??_7?$CComObject@VCDXGILightweightDevice@@@ATL@@6BCDestructionNotifier@@@"}
 {"/rva":670488,"/size":0,"/vaddr":6443121432,"@id":"??_C@_0BH@GFAEMOML@D3DKMTSetStereoEnabled@"}
-{"/rva":713592,"/size":0,"/vaddr":6443164536,"@id":"??_C@_0N@MCPMONHO@?4?4?4_CENTERED@"}
+{"/rva":713784,"/size":0,"/vaddr":6443164728,"@id":"??_C@_0N@MCPMONHO@?4?4?4_CENTERED@"}
 {"/rva":531712,"/size":0,"/vaddr":6442982656,"@id":"??_E?$CUseCountedObject@VCD3D12Fence@@@@UEAAPEAXI@Z"}
 {"/rva":149584,"/size":0,"/vaddr":6442600528,"@id":"?EnumAdapters@CDXGIFactory@@UEAAJIPEAPEAUIDXGIAdapter@@@Z"}
 {"/rva":198640,"/size":32,"/vaddr":6442649584,"@id":"?GetBuffer@CDXGISwapChain@@WFI@EAAJIAEBU_GUID@@PEAPEAX@Z"}

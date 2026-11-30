@@ -1,7 +1,7 @@
 {"/rva":519936,"/size":200,"/vaddr":6442970880,"@id":"??$Write@U?$_tlgWrapperByVal@$03@@U1@U1@U1@U1@U1@U1@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EtwEventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$03@@333333@Z"}
 {"/rva":573224,"/size":180,"/vaddr":6443024168,"@id":"??1CRenderPassQuad@RenderPassDx11@@QEAA@XZ"}
 {"/rva":673432,"/size":0,"/vaddr":6443124376,"@id":"??_C@_0BD@FIMFKKGN@D3DKMTOpenResource@"}
-{"/rva":713456,"/size":0,"/vaddr":6443164400,"@id":"??_C@_0N@FAPOJBGA@DList?5Escape@"}
+{"/rva":713648,"/size":0,"/vaddr":6443164592,"@id":"??_C@_0N@FAPOJBGA@DList?5Escape@"}
 {"/rva":12688,"/size":0,"/vaddr":6442463632,"@id":"?CreateSwapChainForComposition@CDXGIFactory@@UEAAJPEAUIUnknown@@PEBUDXGI_SWAP_CHAIN_DESC1@@PEAUIDXGIOutput@@PEAPEAUIDXGISwapChain1@@@Z"}
 {"/rva":129696,"/size":0,"/vaddr":6442580640,"@id":"?DestroyFocusProxyWindow@CDXGISwapChain@@QEAAXXZ"}
 {"/rva":32640,"/size":0,"/vaddr":6442483584,"@id":"?RegisterHardwareContentProtectionTeardownStatusEvent@CDXGIAdapter@@UEAAJPEAXPEAK@Z"}

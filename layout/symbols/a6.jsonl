@@ -10,7 +10,7 @@
 {"/rva":143376,"/size":32,"/vaddr":6442594320,"@id":"?ReleaseLock@?$CLockedIndirectFactoryChild@VCDXGIAdapter@@@@UEAAXXZ"}
 {"/rva":518344,"/size":132,"/vaddr":6442969288,"@id":"?_Reserve@?$vector@IV?$allocator@I@std@@@std@@IEAAX_K@Z"}
 {"/procedure_size":298,"/rva":37876,"/size":298,"/vaddr":6442488820,"@id":"CDXGISwapChain::HybridInfo::~HybridInfo"}
-{"/rva":713032,"/size":0,"/vaddr":6443163976,"@id":"_GUID_1ddd77aa_9a4a_4cc8_9e55_98c196bafc8f"}
+{"/rva":713224,"/size":0,"/vaddr":6443164168,"@id":"_GUID_1ddd77aa_9a4a_4cc8_9e55_98c196bafc8f"}
 {"/rva":830856,"/size":0,"/vaddr":6443281800,"@id":"__hmod__api_ms_win_dx_d3dkmt_l1_1_4_dll"}
 {"/rva":662960,"/size":0,"/vaddr":6443113904,"@id":"__imp_EnterCriticalSection"}
 {"/rva":663944,"/size":0,"/vaddr":6443114888,"@id":"__imp_RtlIsMultiSessionSku"}

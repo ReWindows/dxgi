@@ -18,7 +18,7 @@
 {"/rva":683440,"/size":0,"/vaddr":6443134384,"@id":"WNF_DX_DISPLAY_CONFIG_CHANGE_NOTIFICATION"}
 {"/rva":719744,"/size":0,"/vaddr":6443170688,"@id":"_GUID_6102dee4_af59_4b09_b999_b44d73f09b24"}
 {"/rva":676328,"/size":0,"/vaddr":6443127272,"@id":"_GUID_9b7e4a04_342c_4106_a19f_4f2704f689f0"}
-{"/rva":713080,"/size":0,"/vaddr":6443164024,"@id":"_GUID_b14887d9_f537_4af5_b379_7d33031be773"}
+{"/rva":713272,"/size":0,"/vaddr":6443164216,"@id":"_GUID_b14887d9_f537_4af5_b379_7d33031be773"}
 {"/rva":811960,"/size":0,"/vaddr":6443262904,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_core_winrt_error_l1_1_1_dll"}
 {"/rva":664192,"/size":0,"/vaddr":6443115136,"@id":"__imp_VerSetConditionMask"}
 {"/rva":184111,"/size":18,"/vaddr":6442635055,"@id":"__imp_load_GetDisplayConfigBufferSizes"}

@@ -15,7 +15,7 @@
 {"/rva":828224,"/size":0,"/vaddr":6443279168,"@id":"?data@?$_CComChainData@V?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGIFactory7@@@@VCDXGIFactory@@@ATL@@2U_ATL_CHAINDATA@2@A"}
 {"/rva":626420,"/size":140,"/vaddr":6443077364,"@id":"AslpFileHasSecuromWrapper"}
 {"/procedure_size":11,"/rva":162208,"/size":11,"/vaddr":6442613152,"@id":"CETWEvent_IDXGIOutput_ReleaseOwnership::~CETWEvent_IDXGIOutput_ReleaseOwnership"}
-{"/rva":713096,"/size":0,"/vaddr":6443164040,"@id":"_GUID_17426d54_b74a_425d_ac5e_220c7b9e4079"}
+{"/rva":713288,"/size":0,"/vaddr":6443164232,"@id":"_GUID_17426d54_b74a_425d_ac5e_220c7b9e4079"}
 {"/rva":180996,"/size":28,"/vaddr":6442631940,"@id":"__CxxFrameHandler4"}
 {"/rva":812216,"/size":0,"/vaddr":6443263160,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_dwmapidxgi_ext_l1_1_1_dll"}
 {"/procedure_size":12,"/rva":544665,"/size":12,"/vaddr":6442995609,"@id":"`CD3D12Device::PresentExtended'::`1'::dtor$0"}

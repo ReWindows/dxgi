@@ -11,7 +11,7 @@
 {"/rva":678208,"/size":0,"/vaddr":6443129152,"@id":"??_C@_0BD@JPHBMONG@identifier?5removed@"}
 {"/rva":744976,"/size":0,"/vaddr":6443195920,"@id":"??_C@_0CA@NNDPHLIO@FilePath?3?5?8?$CFws?8?5?5Pattern?3?5?8?$CFws?8@"}
 {"/rva":749544,"/size":0,"/vaddr":6443200488,"@id":"??_C@_0CH@FAEAGNAP@AslpFileQueryVersionString?5fail@"}
-{"/rva":713824,"/size":0,"/vaddr":6443164768,"@id":"??_C@_0CL@PMMBPIOK@D3DKMTQueryVidPnExclusiveOwners@"}
+{"/rva":712888,"/size":0,"/vaddr":6443163832,"@id":"??_C@_0CL@PMMBPIOK@D3DKMTQueryVidPnExclusiveOwners@"}
 {"/rva":720544,"/size":0,"/vaddr":6443171488,"@id":"??_C@_0DL@CHKJMHHK@SdbpResolveInitSdbPath?5failed?5t@"}
 {"/rva":501472,"/size":48,"/vaddr":6442952416,"@id":"?GetParent@CDXGISwapChainDWMLegacy@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":346152,"/size":208,"/vaddr":6442797096,"@id":"?InitThread@?$ThreadAffinitizedWorkerThread@W4MUTEX_COMMANDS@@@@IEAAJXZ"}

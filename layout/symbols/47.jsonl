@@ -22,7 +22,7 @@
 {"/rva":709024,"/size":0,"/vaddr":6443159968,"@id":"IDXGISwapChainPartner_GetDestSize_Start"}
 {"/procedure_size":613,"/rva":78464,"/size":613,"/vaddr":6442529408,"@id":"SOutputDesc::SOutputDesc"}
 {"/rva":559664,"/size":156,"/vaddr":6443010608,"@id":"SdbpFindMatcher"}
-{"/rva":712888,"/size":0,"/vaddr":6443163832,"@id":"_GUID_610ee586_4318_4ce1_be1d_b27903eef753"}
+{"/rva":713080,"/size":0,"/vaddr":6443164024,"@id":"_GUID_610ee586_4318_4ce1_be1d_b27903eef753"}
 {"/rva":685320,"/size":0,"/vaddr":6443136264,"@id":"_GUID_6f15aaf2_d208_4e89_9ab4_489535d34f9c"}
 {"/rva":728576,"/size":0,"/vaddr":6443179520,"@id":"_GUID_e865df17_a9ee_46f9_a463_3098315aa2e5"}
 {"/rva":662776,"/size":0,"/vaddr":6443113720,"@id":"__imp_RegQueryValueExA"}

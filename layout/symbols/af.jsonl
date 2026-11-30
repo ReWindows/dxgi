@@ -17,7 +17,7 @@
 {"/rva":401316,"/size":60,"/vaddr":6442852260,"@id":"?gammaToLinear@@YAMM@Z"}
 {"/procedure_size":26,"/rva":33040,"/size":26,"/vaddr":6442483984,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2147942414>,Valid<2289696769>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,DXGIContractHrBase>::operator long"}
 {"/rva":497448,"/size":172,"/vaddr":6442948392,"@id":"McTemplateU0pqppu_EtwEventWriteTransfer"}
-{"/rva":713000,"/size":0,"/vaddr":6443163944,"@id":"_GUID_41e7d1f2_a591_4f7b_a2e5_fa9c843e1c12"}
+{"/rva":713192,"/size":0,"/vaddr":6443164136,"@id":"_GUID_41e7d1f2_a591_4f7b_a2e5_fa9c843e1c12"}
 {"/rva":697128,"/size":0,"/vaddr":6443148072,"@id":"_GUID_dc7dca35_2196_414d_9f53_617884032a60"}
 {"/rva":663136,"/size":0,"/vaddr":6443114080,"@id":"__imp_GetSystemDirectoryW"}
 {"/rva":881688,"/size":0,"/vaddr":6443332632,"@id":"__imp_IsWindowVisible"}

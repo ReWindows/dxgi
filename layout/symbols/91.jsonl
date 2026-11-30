@@ -4,7 +4,7 @@
 {"/rva":38240,"/size":0,"/vaddr":6442489184,"@id":"??1?$CComPtrBase@UIDXGIResourceInternal2@@@ATL@@QEAA@XZ"}
 {"/rva":658816,"/size":0,"/vaddr":6443109760,"@id":"??_7?$TComObject@VCD3D12Device@@@@6BID3D12SwapChainAssistant@@@"}
 {"/rva":676976,"/size":0,"/vaddr":6443127920,"@id":"??_C@_0BC@ENOOLCNF@not?5enough?5memory@"}
-{"/rva":713528,"/size":0,"/vaddr":6443164472,"@id":"??_C@_0BG@LKLLMCFJ@?4?4?4_UPPER_FIELD_FIRST@"}
+{"/rva":713720,"/size":0,"/vaddr":6443164664,"@id":"??_C@_0BG@LKLLMCFJ@?4?4?4_UPPER_FIELD_FIRST@"}
 {"/rva":674832,"/size":0,"/vaddr":6443125776,"@id":"??_C@_0BH@DMMLCMAM@D3DKMTOfferAllocations@"}
 {"/rva":686232,"/size":0,"/vaddr":6443137176,"@id":"??_C@_0BH@IKJNAHKC@SetMaximumFrameLatency@"}
 {"/rva":749616,"/size":0,"/vaddr":6443200560,"@id":"??_C@_0BJ@DLBDCGBP@VersionBlock?5is?5too?5long@"}
@@ -22,7 +22,7 @@
 {"/rva":500712,"/size":132,"/vaddr":6442951656,"@id":"?erase@?$vector@_KV?$allocator@_K@std@@@std@@QEAA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@_K@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@_K@std@@@std@@@2@0@Z"}
 {"/rva":401632,"/size":148,"/vaddr":6442852576,"@id":"?toFloat32_AsUINT32Bits@float16@@QEBAIXZ"}
 {"/rva":697448,"/size":0,"/vaddr":6443148392,"@id":"_GUID_2633066b_4514_4c7a_8fd8_12ea98059d18"}
-{"/rva":712936,"/size":0,"/vaddr":6443163880,"@id":"_GUID_7632e1f5_ee65_4dca_87fd_84cd75f8838d"}
+{"/rva":713128,"/size":0,"/vaddr":6443164072,"@id":"_GUID_7632e1f5_ee65_4dca_87fd_84cd75f8838d"}
 {"/rva":662976,"/size":0,"/vaddr":6443113920,"@id":"__imp_InitializeSRWLock"}
 {"/rva":663992,"/size":0,"/vaddr":6443114936,"@id":"__imp_RtlUnsubscribeWnfStateChangeNotification"}
 {"/rva":191501,"/size":18,"/vaddr":6442642445,"@id":"__imp_load_AttachThreadInput"}

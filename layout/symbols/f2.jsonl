@@ -18,7 +18,7 @@
 {"/rva":631284,"/size":441,"/vaddr":6443082228,"@id":"AslpFileLargeGetCrcChecksum"}
 {"/procedure_size":1507,"/rva":105040,"/size":1507,"/vaddr":6442555984,"@id":"CDXGISwapChain::BindToDwm"}
 {"/rva":569508,"/size":452,"/vaddr":6443020452,"@id":"SdbpCheckAttribute"}
-{"/rva":712968,"/size":0,"/vaddr":6443163912,"@id":"_GUID_25483823_cd46_4c7d_86ca_47aa95b837bd"}
+{"/rva":713160,"/size":0,"/vaddr":6443164104,"@id":"_GUID_25483823_cd46_4c7d_86ca_47aa95b837bd"}
 {"/rva":881968,"/size":0,"/vaddr":6443332912,"@id":"__imp_GetDisplayConfigBufferSizes"}
 {"/rva":191555,"/size":21,"/vaddr":6442642499,"@id":"__imp_load_CoInitializeEx"}
 {"/procedure_size":30,"/rva":193799,"/size":30,"/vaddr":6442644743,"@id":"`CD3D12Device::OpenSharedResource1Extended'::`1'::catch$13"}

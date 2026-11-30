@@ -19,7 +19,7 @@
 {"/rva":709864,"/size":0,"/vaddr":6443160808,"@id":"IDXGISwapChainPartner_PresentBuffer_Stop"}
 {"/rva":810440,"/size":0,"/vaddr":6443261384,"@id":"_CT??_R0?AVexception@@@8??0exception@@QEAA@AEBV0@@Z24"}
 {"/rva":687128,"/size":0,"/vaddr":6443138072,"@id":"_GUID_696442be_a72e_4059_bc79_5b5c98040fad"}
-{"/rva":713064,"/size":0,"/vaddr":6443164008,"@id":"_GUID_ea9dbf1a_c88e_4486_854a_98aa0138f30c"}
+{"/rva":713256,"/size":0,"/vaddr":6443164200,"@id":"_GUID_ea9dbf1a_c88e_4486_854a_98aa0138f30c"}
 {"/procedure_size":618,"/rva":180372,"/size":618,"/vaddr":6442631316,"@id":"__DllMainCRTStartup"}
 {"/rva":881208,"/size":0,"/vaddr":6443332152,"@id":"__imp_SelectObject"}
 {"/rva":185821,"/size":18,"/vaddr":6442636765,"@id":"__imp_load_ReleaseDC"}

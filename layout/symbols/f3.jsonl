@@ -18,7 +18,7 @@
 {"/procedure_size":47,"/rva":29904,"/size":47,"/vaddr":6442480848,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,`CDXGISwapChain::GetMaximumFrameLatency'::`2'::SAPIETWHelper>::operator="}
 {"/rva":551956,"/size":140,"/vaddr":6443002900,"@id":"SdbpCloseLocalDatabaseEx"}
 {"/procedure_size":98,"/rva":104460,"/size":98,"/vaddr":6442555404,"@id":"UpgradeBufferCount"}
-{"/rva":713048,"/size":0,"/vaddr":6443163992,"@id":"_GUID_713f394e_92ca_47e7_ab81_1159c2791e54"}
+{"/rva":713240,"/size":0,"/vaddr":6443164184,"@id":"_GUID_713f394e_92ca_47e7_ab81_1159c2791e54"}
 {"/rva":681888,"/size":0,"/vaddr":6443132832,"@id":"__sz_api_ms_win_service_management_l1_1_0_dll"}
 {"/procedure_size":93,"/rva":27916,"/size":93,"/vaddr":6442478860,"@id":"std::_Tree<std::_Tmap_traits<_LUID,int,std::less<_LUID>,std::allocator<std::pair<_LUID const ,int> >,0> >::_Insert_hint<std::pair<_LUID const ,int> &,std::_Tree_node<std::pair<_LUID const ,int>,void *> *>"}
 {"/rva":817104,"/size":0,"/vaddr":6443268048,"@id":"ext-ms-win-ntuser-private-l1-1-1_NULL_THUNK_DATA_DLB"}

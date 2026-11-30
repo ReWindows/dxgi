@@ -1,7 +1,7 @@
 {"/rva":81568,"/size":0,"/vaddr":6442532512,"@id":"??0?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@QEAA@AEBV01@@Z"}
 {"/rva":336928,"/size":0,"/vaddr":6442787872,"@id":"??1?$CComPtr@UIUnknown@@@ATL@@QEAA@XZ"}
 {"/rva":38240,"/size":0,"/vaddr":6442489184,"@id":"??1?$CComPtrBase@UIDXGIObject@@@ATL@@QEAA@XZ"}
-{"/rva":713608,"/size":0,"/vaddr":6443164552,"@id":"??_C@_08ONNIPCO@?4?4?4_NONE@"}
+{"/rva":713800,"/size":0,"/vaddr":6443164744,"@id":"??_C@_08ONNIPCO@?4?4?4_NONE@"}
 {"/rva":722664,"/size":0,"/vaddr":6443173608,"@id":"??_C@_0BN@KHFLFJPK@Failed?5to?5read?5encoding?5type@"}
 {"/rva":671608,"/size":0,"/vaddr":6443122552,"@id":"??_C@_0CE@CPBPFGKP@D3DKMTOpenAdapterFromGdiDisplay@"}
 {"/rva":677936,"/size":0,"/vaddr":6443128880,"@id":"??_C@_0M@KGHGGJGL@bad?5address@"}

@@ -15,7 +15,7 @@
 {"/procedure_size":46,"/rva":176500,"/size":46,"/vaddr":6442627444,"@id":"DXGI_SDK_MSG"}
 {"/rva":709752,"/size":0,"/vaddr":6443160696,"@id":"IDXGISwapChain_GetMaximumFrameLatency_Start"}
 {"/rva":710168,"/size":0,"/vaddr":6443161112,"@id":"IDXGISwapChain_ResizeTarget_Start"}
-{"/rva":712920,"/size":0,"/vaddr":6443163864,"@id":"_GUID_c1b6694f_ff09_44a9_b03c_77900a0a1d17"}
+{"/rva":713112,"/size":0,"/vaddr":6443164056,"@id":"_GUID_c1b6694f_ff09_44a9_b03c_77900a0a1d17"}
 {"/rva":810792,"/size":0,"/vaddr":6443261736,"@id":"_TI1J"}
 {"/rva":830672,"/size":0,"/vaddr":6443281616,"@id":"__hmod__ext_ms_win_rtcore_ntuser_cursor_l1_1_0_dll"}
 {"/rva":662304,"/size":0,"/vaddr":6443113248,"@id":"__imp_GetLastError"}

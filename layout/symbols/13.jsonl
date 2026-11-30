@@ -2,7 +2,7 @@
 {"/rva":157280,"/size":28,"/vaddr":6442608224,"@id":"??1AutoHRGN@@QEAA@XZ"}
 {"/rva":677200,"/size":0,"/vaddr":6443128144,"@id":"??_C@_0BP@FOJJHMCC@connection_already_in_progress@"}
 {"/rva":723664,"/size":0,"/vaddr":6443174608,"@id":"??_C@_0CC@OFOIMCFC@The?5entry?50x?$CFx?5contains?5NULL?5na@"}
-{"/rva":713512,"/size":0,"/vaddr":6443164456,"@id":"??_C@_0P@BNDAFDPD@?4?4?4_CoreWindow@"}
+{"/rva":713704,"/size":0,"/vaddr":6443164648,"@id":"??_C@_0P@BNDAFDPD@?4?4?4_CoreWindow@"}
 {"/rva":160224,"/size":32,"/vaddr":6442611168,"@id":"?CheckPresentDurationSupport@CD3D12Device@@UEAAJIIPEAI0@Z"}
 {"/rva":581308,"/size":152,"/vaddr":6443032252,"@id":"?Cleanup@CRenderPassQuad@RenderPassDx12@@QEAAXXZ"}
 {"/rva":393680,"/size":656,"/vaddr":6442844624,"@id":"?GetGammaControlCapabilities@CDXGIOutput@@UEAAJPEAUDXGI_GAMMA_CONTROL_CAPABILITIES@@@Z"}
