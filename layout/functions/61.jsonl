@@ -3,19 +3,18 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":81836,"/size":400,"@id":"??0CDXGIFactory@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":361264,"/size":48,"@id":"??1?$_Tree@V?$_Tmap_traits@U_LUID@@HU?$less@U_LUID@@@std@@V?$allocator@U?$pair@$$CBU_LUID@@H@std@@@3@$0A@@std@@@std@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":502876,"/size":100,"@id":"??1CSourceBitsDIBSection@@UEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":542656,"/size":16,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$Implements@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$ITypedEventHandler@PEAVCompositorController@Core@Composition@UI@Windows@@PEAUIInspectable@@@Foundation@Windows@@VFtmBase@23@@23@@Details@WRL@Microsoft@@W7EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":542592,"/size":16,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$Implements@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$ITypedEventHandler@PEAVCompositorController@Core@Composition@UI@Windows@@PEAUIInspectable@@@Foundation@Windows@@VFtmBase@23@@23@@Details@WRL@Microsoft@@W7EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":408632,"/size":776,"@id":"?ETWRundown@CLazyModule@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":507736,"/size":236,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_06_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":474592,"/size":272,"@id":"?GetContextAndNotifyFailure@ThreadFailureCallbackHolder@details@wil@@SAXPEAUFailureInfo@3@PEAD_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":615028,"/size":252,"@id":"?InternalUCQueryInterface@@YAJPEAXPEBU_ATL_INTMAP_ENTRY@ATL@@KAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":640252,"/size":344,"@id":"?LogHybridScanOutInfo@CDXGITelemetryHelper@@QEAAXAEBU_LUID@@AEBUHybridScanOutTelemetryInfo@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":614900,"/size":252,"@id":"?InternalUCQueryInterface@@YAJPEAXPEBU_ATL_INTMAP_ENTRY@ATL@@KAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":640124,"/size":344,"@id":"?LogHybridScanOutInfo@CDXGITelemetryHelper@@QEAAXAEBU_LUID@@AEBUHybridScanOutTelemetryInfo@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":329504,"/size":32,"@id":"?ReleaseLock@?$CLockedIndirectFactoryChild@VCDXGIOutput@@@@UEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":533912,"/size":60,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_ValConf@@@details@wil@@QEAA_NW4ReportingKind@3@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":276108,"/size":352,"@id":"AslStringDuplicate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":448950,"/size":12,"@id":"_initialize_onexit_table"}
 {"/cfg_edges":[],"/instructions":[],"/rva":448962,"/size":14,"@id":"_invalid_parameter_noinfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":789390,"/size":43,"@id":"`CD3D12Device::SPerQueueTypeData::SPerQueueTypeData'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":785671,"/size":93,"@id":"`CDXGIOutput::FindClosestMatchingModeImpl'::`1'::catch$10"}
-{"/cfg_edges":[],"/instructions":[],"/rva":786601,"/size":86,"@id":"`CDXGISwapChain::ScenarioResizeBuffers'::`1'::catch$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":790377,"/size":25,"@id":"`dllmain_crt_process_detach'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":789342,"/size":43,"@id":"`CD3D12Device::SPerQueueTypeData::SPerQueueTypeData'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":785623,"/size":93,"@id":"`CDXGIOutput::FindClosestMatchingModeImpl'::`1'::catch$10"}
+{"/cfg_edges":[],"/instructions":[],"/rva":786553,"/size":86,"@id":"`CDXGISwapChain::ScenarioResizeBuffers'::`1'::catch$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":790329,"/size":25,"@id":"`dllmain_crt_process_detach'::`1'::fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":394272,"/size":12,"@id":"`dynamic atexit destructor for 'g_CompatStringCache''"}

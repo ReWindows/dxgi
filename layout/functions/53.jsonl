@@ -1,13 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":717120,"/size":64,"@id":"??$_Uninitialized_move@PEAV?$unique_ptr@VCShaderRenderPass@SREffectRenderPassDx12@@U?$default_delete@VCShaderRenderPass@SREffectRenderPassDx12@@@std@@@std@@V?$allocator@V?$unique_ptr@VCShaderRenderPass@SREffectRenderPassDx12@@U?$default_delete@VCShaderRenderPass@SREffectRenderPassDx12@@@std@@@std@@@2@@std@@YAPEAV?$unique_ptr@VCShaderRenderPass@SREffectRenderPassDx12@@U?$default_delete@VCShaderRenderPass@SREffectRenderPassDx12@@@std@@@0@QEAV10@0PEAV10@AEAV?$allocator@V?$unique_ptr@VCShaderRenderPass@SREffectRenderPassDx12@@U?$default_delete@VCShaderRenderPass@SREffectRenderPassDx12@@@std@@@std@@@0@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":538752,"/size":48,"@id":"??0exception_ptr@std@@QEAA@AEBV01@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":716992,"/size":64,"@id":"??$_Uninitialized_move@PEAV?$unique_ptr@VCShaderRenderPass@SREffectRenderPassDx12@@U?$default_delete@VCShaderRenderPass@SREffectRenderPassDx12@@@std@@@std@@V?$allocator@V?$unique_ptr@VCShaderRenderPass@SREffectRenderPassDx12@@U?$default_delete@VCShaderRenderPass@SREffectRenderPassDx12@@@std@@@std@@@2@@std@@YAPEAV?$unique_ptr@VCShaderRenderPass@SREffectRenderPassDx12@@U?$default_delete@VCShaderRenderPass@SREffectRenderPassDx12@@@std@@@0@QEAV10@0PEAV10@AEAV?$allocator@V?$unique_ptr@VCShaderRenderPass@SREffectRenderPassDx12@@U?$default_delete@VCShaderRenderPass@SREffectRenderPassDx12@@@std@@@std@@@0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":538688,"/size":48,"@id":"??0exception_ptr@std@@QEAA@AEBV01@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":503376,"/size":64,"@id":"?CheckOverlaySupport@CDXGIHMDEmulatedOutput@@UEAAJW4DXGI_FORMAT@@PEAUIUnknown@@PEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":430848,"/size":392,"@id":"?FinalRelease@CDXGIOutputDuplication@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":589616,"/size":16,"@id":"?GetBackBufferImplicitRotationCount@CDXGISwapChain@@WDA@EAAIXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":686832,"/size":48,"@id":"?GetDesc@CHDRConverter@@UEAA?AUDXGI_EFFECT_DESC@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":589488,"/size":16,"@id":"?GetBackBufferImplicitRotationCount@CDXGISwapChain@@WDA@EAAIXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":686704,"/size":48,"@id":"?GetDesc@CHDRConverter@@UEAA?AUDXGI_EFFECT_DESC@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":380912,"/size":136,"@id":"?IsIndependentFlipSupported@CDXGIOutput@@UEAAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":640724,"/size":260,"@id":"?LogWinSwapEffectUpgradeCompatStatus@CDXGITelemetryHelper@@QEAAXW4WINDOWEDSWAPEFFECTUPGRADE_REASON@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":640596,"/size":260,"@id":"?LogWinSwapEffectUpgradeCompatStatus@CDXGITelemetryHelper@@QEAAXW4WINDOWEDSWAPEFFECTUPGRADE_REASON@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":178612,"/size":104,"@id":"?ModeRotation@CDXGIOutput@@QEAA?AW4DXGI_MODE_ROTATION@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":689712,"/size":16,"@id":"?Reset@CHDRConverter@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":689584,"/size":16,"@id":"?Reset@CHDRConverter@@UEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":428900,"/size":400,"@id":"AslpFileGetExeWrapper"}
-{"/cfg_edges":[],"/instructions":[],"/rva":769480,"/size":620,"@id":"AslpFileGetVersionBlockFromResourceRoot"}
-{"/cfg_edges":[],"/instructions":[],"/rva":781746,"/size":36,"@id":"`std::vector<enum DXGI_DETOUR_CALL_ID,std::allocator<enum DXGI_DETOUR_CALL_ID> >::_Emplace_reallocate<enum DXGI_DETOUR_CALL_ID>'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":769372,"/size":620,"@id":"AslpFileGetVersionBlockFromResourceRoot"}
+{"/cfg_edges":[],"/instructions":[],"/rva":781698,"/size":36,"@id":"`std::vector<enum DXGI_DETOUR_CALL_ID,std::allocator<enum DXGI_DETOUR_CALL_ID> >::_Emplace_reallocate<enum DXGI_DETOUR_CALL_ID>'::`1'::catch$0"}

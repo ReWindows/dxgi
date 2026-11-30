@@ -5,16 +5,16 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":149560,"/size":56,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAF@@@VNoOp@@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@@@@@YAII@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":391972,"/size":108,"@id":"??1CETWEvent_IDXGISwapChain_SetFullscreenState@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":511040,"/size":236,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_04_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":551840,"/size":32,"@id":"?GetGUID@error_info_fallback@impl@winrt@@UEAAHPEAUguid@3@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":638128,"/size":60,"@id":"?LogCreateSwapChainDWMEvent@CDXGITelemetryHelper@@QEAAXPEAVCDXGIAdapter@@PEAUIUnknown@@PEBUDXGI_SWAP_CHAIN_DESC_INTERNAL@@PEAPEAUIDXGISwapChainDWM@@J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":551712,"/size":32,"@id":"?GetGUID@error_info_fallback@impl@winrt@@UEAAHPEAUguid@3@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":638000,"/size":60,"@id":"?LogCreateSwapChainDWMEvent@CDXGITelemetryHelper@@QEAAXPEAVCDXGIAdapter@@PEAUIUnknown@@PEBUDXGI_SWAP_CHAIN_DESC_INTERNAL@@PEAPEAUIDXGISwapChainDWM@@J@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":363888,"/size":260,"@id":"?QueryDxgGameConfigStore@@YA?AUDxgGameConfig@@PEAUIGameConfigStore@ExecutionModel@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":396176,"/size":268,"@id":"?SetRotation@CDXGISwapChain@@UEAAJW4DXGI_MODE_ROTATION@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":655776,"/size":36,"@id":"?WaitCallback@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_WAIT@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":601848,"/size":60,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_DisplayMux_PostGeRtmFixes@@@details@wil@@QEAA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":620968,"/size":152,"@id":"?clear@?$vector_nothrow@VStoredFailureInfo@wil@@@tip2@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":623952,"/size":120,"@id":"?push_node@input_archive@tson@@AEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":655648,"/size":36,"@id":"?WaitCallback@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_WAIT@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":601720,"/size":60,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_DisplayMux_PostGeRtmFixes@@@details@wil@@QEAA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":620840,"/size":152,"@id":"?clear@?$vector_nothrow@VStoredFailureInfo@wil@@@tip2@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":623824,"/size":120,"@id":"?push_node@input_archive@tson@@AEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":454544,"/size":192,"@id":"DetourCodeFromPointer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":460463,"/size":18,"@id":"__imp_load_EnumDisplayMonitors"}
-{"/cfg_edges":[],"/instructions":[],"/rva":796140,"/size":12,"@id":"`CDXGIFactory::ApplyDynamicSwitchPreference'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":780869,"/size":12,"@id":"`CDXGIFactory::FinalConstruct'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":796092,"/size":12,"@id":"`CDXGIFactory::ApplyDynamicSwitchPreference'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":780821,"/size":12,"@id":"`CDXGIFactory::FinalConstruct'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":392688,"/size":12,"@id":"`dynamic initializer for 'g_CompatStringCache''"}

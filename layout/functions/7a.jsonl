@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":500480,"/size":176,"@id":"??$_Pop_heap_unchecked@PEAUCDXGIEnumeratedMode@@U?$less@VCDXGIModeDesc@@@std@@@std@@YAXPEAUCDXGIEnumeratedMode@@0U?$less@VCDXGIModeDesc@@@0@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":117752,"/size":168,"@id":"??0CPrivateData@@QEAA@AEBV0@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":521072,"/size":32,"@id":"?GetDisplaySurfaceData1@CDXGIOutput@@UEAAJPEAUIDXGIResource@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":614064,"/size":32,"@id":"?GetParent@CDXGISwapChain@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":735412,"/size":596,"@id":"?Initialize@CShaderRenderPass@SREffectRenderPassDx12@@QEAAJPEAUID3D12Device4@@PEAUIDSRSuperResUpscaler@@PEAUID3D12CommandQueue@@AEAV?$shared_ptr@VCGrfxPipelineState@SREffectRenderPassDx12@@@std@@AEAV?$shared_ptr@VCShaderResourceBuilder@SREffectRenderPassDx12@@@7@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":595920,"/size":16,"@id":"?QueryInterface@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":613936,"/size":32,"@id":"?GetParent@CDXGISwapChain@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":735284,"/size":596,"@id":"?Initialize@CShaderRenderPass@SREffectRenderPassDx12@@QEAAJPEAUID3D12Device4@@PEAUIDSRSuperResUpscaler@@PEAUID3D12CommandQueue@@AEAV?$shared_ptr@VCGrfxPipelineState@SREffectRenderPassDx12@@@std@@AEAV?$shared_ptr@VCShaderResourceBuilder@SREffectRenderPassDx12@@@7@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":595792,"/size":16,"@id":"?QueryInterface@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":426684,"/size":56,"@id":"?_Fnv1a_append_bytes@std@@YA_K_KQEBE_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":743548,"/size":60,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_DXGI_AutoSRVerticalTearing@@@details@wil@@QEAA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":743420,"/size":60,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_DXGI_AutoSRVerticalTearing@@@details@wil@@QEAA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":468221,"/size":139,"@id":"__imp_load_QueryUserGlobalSettings"}

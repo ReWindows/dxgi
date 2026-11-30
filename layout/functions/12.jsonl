@@ -10,4 +10,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":346272,"/size":39,"@id":"ATL::`dynamic atexit destructor for '_AtlWinModule''"}
 {"/cfg_edges":[],"/instructions":[],"/rva":282468,"/size":252,"@id":"AslRegistryGetUInt32_UStr"}
 {"/cfg_edges":[],"/instructions":[],"/rva":460481,"/size":18,"@id":"__imp_load_EnumDisplaySettingsW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":790428,"/size":54,"@id":"`dllmain_dispatch'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":790380,"/size":54,"@id":"`dllmain_dispatch'::`1'::filt$0"}

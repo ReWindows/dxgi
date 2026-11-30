@@ -10,7 +10,6 @@
 {"@id":"?InternalUCQueryInterface@@YAJPEAXPEBU_ATL_INTMAP_ENTRY@ATL@@KAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?InternalUCQueryInterface@@YAJPEAXPEBU_ATL_INTMAP_ENTRY@ATL@@KAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?LogHybridScanOutInfo@CDXGITelemetryHelper@@QEAAXAEBU_LUID@@AEBUHybridScanOutTelemetryInfo@@@Z","symbol_ids":["?LogHybridScanOutInfo@CDXGITelemetryHelper@@QEAAXAEBU_LUID@@AEBUHybridScanOutTelemetryInfo@@@Z"]}
 {"@id":"?ReleaseLock@?$CLockedIndirectFactoryChild@VCDXGIOutput@@@@UEAAXXZ","symbol_ids":["?ReleaseLock@?$CLockedIndirectFactoryChild@VCDXGIOutput@@@@UEAAXXZ"]}
-{"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_ValConf@@@details@wil@@QEAA_NW4ReportingKind@3@@Z","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_ValConf@@@details@wil@@QEAA_NW4ReportingKind@3@@Z"]}
 {"@id":"AslStringDuplicate","symbol_ids":["AslStringDuplicate"]}
 {"@id":"_initialize_onexit_table","symbol_ids":["_initialize_onexit_table","_o__initialize_onexit_table"]}
 {"@id":"_invalid_parameter_noinfo","symbol_ids":["_invalid_parameter_noinfo","_o__invalid_parameter_noinfo"]}

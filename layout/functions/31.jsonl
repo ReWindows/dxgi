@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":302124,"/size":150,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_OPENRESOURCE *)>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":534868,"/size":80,"@id":"??$As@UIDCompositionDesktopDevicePartner3@@@?$ComPtr@UIDCompositionDevice@@@WRL@Microsoft@@QEBAJV?$ComPtrRef@V?$ComPtr@UIDCompositionDesktopDevicePartner3@@@WRL@Microsoft@@@Details@12@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":534808,"/size":80,"@id":"??$As@UIDCompositionDesktopDevicePartner3@@@?$ComPtr@UIDCompositionDevice@@@WRL@Microsoft@@QEBAJV?$ComPtrRef@V?$ComPtr@UIDCompositionDesktopDevicePartner3@@@WRL@Microsoft@@@Details@12@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":369780,"/size":44,"@id":"??0last_error_context@wil@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":190172,"/size":108,"@id":"??1CETWEvent_IDXGIAdapter_CheckInterfaceSupport@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":580708,"/size":36,"@id":"??1thread@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":580580,"/size":36,"@id":"??1thread@std@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":433180,"/size":88,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAHAAFH@@@V?$Valid@$0IAAHAAAF@@@V?$Valid@$0IIHKAAAE@@@V?$Valid@$0IIHKAACC@@@V?$Valid@$0IIHKAACI@@@V?$Valid@$0IIHKAADC@@@VNoOp@@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@@@VDXGIContractHrBase@@@@QEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":458672,"/size":64,"@id":"?CopyF2@CDetourDis@@IEAAPEAEPEBUCOPYENTRY@1@PEAE1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":352164,"/size":684,"@id":"?EnsureChildDeviceInternal@CDXGISwapChain@@QEAAJPEAUIDXGIAdapter@@W4DXGI_INTERNAL_CHILD_DEVICE_TYPE@@@Z"}
@@ -14,6 +14,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":279108,"/size":192,"@id":"SdbpFindFirstNamedTagHelper"}
 {"/cfg_edges":[],"/instructions":[],"/rva":468360,"/size":18,"@id":"__imp_load_QueryFullPreferenceData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":463416,"/size":18,"@id":"__imp_load_SetForegroundWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":780588,"/size":12,"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":792774,"/size":12,"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":781617,"/size":12,"@id":"`CModule::ClearAllDetours'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":780540,"/size":12,"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":792726,"/size":12,"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":781569,"/size":12,"@id":"`CModule::ClearAllDetours'::`1'::dtor$1"}

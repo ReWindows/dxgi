@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":580000,"/size":40,"@id":"??0bad_any_cast@std@@QEAA@AEBV01@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":579872,"/size":40,"@id":"??0bad_any_cast@std@@QEAA@AEBV01@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":289196,"/size":136,"@id":"??1?$CComObject@VCDXGIAdapter@@@ATL@@UEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":356572,"/size":48,"@id":"??1?$_Tree@V?$_Tmap_traits@U_LUID@@_NU?$less@U_LUID@@@std@@V?$allocator@U?$pair@$$CBU_LUID@@_N@std@@@3@$0A@@std@@@std@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":387348,"/size":12,"@id":"??1?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@QEAA@XZ"}
@@ -9,7 +9,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":168656,"/size":192,"@id":"?Set@AutoHRGN@@QEAAAEAV1@PEBUtagRECT@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":469639,"/size":12,"@id":"CoGetObjectContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":279888,"/size":116,"@id":"SdbFindFirstTag"}
-{"/cfg_edges":[],"/instructions":[],"/rva":658736,"/size":784,"@id":"SdbpCheckApplicationTypeAttributes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":780192,"/size":48,"@id":"`CDXGISwapChain::PresentImplCore'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":786945,"/size":12,"@id":"`CDXGISwapChain::SetFullscreenState'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":789043,"/size":19,"@id":"`CModule::CModule'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":658608,"/size":784,"@id":"SdbpCheckApplicationTypeAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":780144,"/size":48,"@id":"`CDXGISwapChain::PresentImplCore'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":786897,"/size":12,"@id":"`CDXGISwapChain::SetFullscreenState'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":788995,"/size":19,"@id":"`CModule::CModule'::`1'::dtor$2"}

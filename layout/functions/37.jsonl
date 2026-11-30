@@ -1,13 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":603852,"/size":108,"@id":"??$?RV?$nvp@AEAN@tson@@@output_archive@tson@@QEAAAEAV01@$$QEAV?$nvp@AEAN@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":683856,"/size":56,"@id":"??1WaitableFence@RenderPassDx12@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":603724,"/size":108,"@id":"??$?RV?$nvp@AEAN@tson@@@output_archive@tson@@QEAAAEAV01@$$QEAV?$nvp@AEAN@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":683728,"/size":56,"@id":"??1WaitableFence@RenderPassDx12@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":404640,"/size":52,"@id":"?AddRef@?$CUseCountedObject@VCD3D12Fence@@@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":543508,"/size":124,"@id":"?AtlCallTermFunc@ATL@@YAXPEAU_ATL_MODULE70@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":543444,"/size":124,"@id":"?AtlCallTermFunc@ATL@@YAXPEAU_ATL_MODULE70@1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":512692,"/size":236,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_TestConfVar@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":430112,"/size":32,"@id":"?QueryInterface@?$CComObject@VCDXGIOutputDuplication@@@ATL@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":9888,"/size":416,"@id":"?SetColorSpace1@CDXGISwapChain@@UEAAJW4DXGI_COLOR_SPACE_TYPE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":532688,"/size":28,"@id":"?SetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGILightweightDevice@@@@UEAAJAEBU_GUID@@IPEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":360040,"/size":172,"@id":"McTemplateU0pqqZRZRx_EtwEventWriteTransfer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":468378,"/size":139,"@id":"__imp_load_QueryDirectXDatabaseConfig"}
-{"/cfg_edges":[],"/instructions":[],"/rva":796608,"/size":47,"@id":"`CDXGIFactory::OnPrintScreen'::`1'::catch$7"}
-{"/cfg_edges":[],"/instructions":[],"/rva":798889,"/size":12,"@id":"`std::_Tree_temp_node<std::allocator<std::_Tree_node<std::pair<unsigned long const ,std::function<void __cdecl(void)> >,void *> > >::_Tree_temp_node<std::allocator<std::_Tree_node<std::pair<unsigned long const ,std::function<void __cdecl(void)> >,void *> > ><std::pair<unsigned long,std::function<void __cdecl(void)> > >'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":795798,"/size":12,"@id":"`wil::details::apartment_variable_base<0,wil::apartment_variable_platform>::get_or_create<winrt::Windows::Devices::Display::Internal::DisplayMuxAppPreference>'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":796560,"/size":47,"@id":"`CDXGIFactory::OnPrintScreen'::`1'::catch$7"}
+{"/cfg_edges":[],"/instructions":[],"/rva":798841,"/size":12,"@id":"`std::_Tree_temp_node<std::allocator<std::_Tree_node<std::pair<unsigned long const ,std::function<void __cdecl(void)> >,void *> > >::_Tree_temp_node<std::allocator<std::_Tree_node<std::pair<unsigned long const ,std::function<void __cdecl(void)> >,void *> > ><std::pair<unsigned long,std::function<void __cdecl(void)> > >'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":795750,"/size":12,"@id":"`wil::details::apartment_variable_base<0,wil::apartment_variable_platform>::get_or_create<winrt::Windows::Devices::Display::Internal::DisplayMuxAppPreference>'::`1'::dtor$3"}

@@ -1,18 +1,18 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":432224,"/size":184,"@id":"??$WritePixel@$0FJ@@@YAXPEAEPEBM@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":197200,"/size":468,"@id":"??0CDXGIIndirectSwapChain@@QEAA@AEBUTConstructorArgs@0@PEAUILockOwner@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":241900,"/size":48,"@id":"??4?$unique_ptr@XUprocess_heap_deleter@wil@@@wistd@@QEAAAEAV01@$$QEAV01@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":702576,"/size":72,"@id":"??4?$unique_refcntptr@UID3D11InputLayout@@$0A@@@QEAAPEAUID3D11InputLayout@@AEAV?$CComPtr@UID3D11InputLayout@@@ATL@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":607600,"/size":16,"@id":"?CheckMultiPlaneOverlayColorSpaceSupport@CD3D12Device@@UEAAXIW4DXGI_FORMAT@@W4DXGI_COLOR_SPACE_TYPE@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":596432,"/size":16,"@id":"?QueryInterface@?$implements@UApartmentObserver@?1??ensure_current_apartment_variables@?$apartment_variable_base@$0A@Uapartment_variable_platform@wil@@@details@wil@@QEAAPEAUapartment_variable_storage@345@XZ@UIApartmentShutdown@@@winrt@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":702448,"/size":72,"@id":"??4?$unique_refcntptr@UID3D11InputLayout@@$0A@@@QEAAPEAUID3D11InputLayout@@AEAV?$CComPtr@UID3D11InputLayout@@@ATL@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":607472,"/size":16,"@id":"?CheckMultiPlaneOverlayColorSpaceSupport@CD3D12Device@@UEAAXIW4DXGI_FORMAT@@W4DXGI_COLOR_SPACE_TYPE@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":596304,"/size":16,"@id":"?QueryInterface@?$implements@UApartmentObserver@?1??ensure_current_apartment_variables@?$apartment_variable_base@$0A@Uapartment_variable_platform@wil@@@details@wil@@QEAAPEAUapartment_variable_storage@345@XZ@UIApartmentShutdown@@@winrt@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":282932,"/size":232,"@id":"?RemoveFactory@CModule@@QEAAXPEAVCDXGIFactory@@AEA_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":529600,"/size":124,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_04_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":740988,"/size":100,"@id":"?SignalFence@WaitableFence@SREffectRenderPassDx12@@QEAAJPEAUID3D12CommandQueue@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":740860,"/size":100,"@id":"?SignalFence@WaitableFence@SREffectRenderPassDx12@@QEAAJPEAUID3D12CommandQueue@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":104016,"/size":224,"@id":"?UpgradeBufferCount@@YAIW4DXGI_SWAP_EFFECT@@0AEBUDXGI_SWAP_CHAIN_DESC_INTERNAL@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":624172,"/size":212,"@id":"?reserve@write_buffer@tson@@AEAA_N_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":759152,"/size":160,"@id":"AslStringSearchW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":676768,"/size":400,"@id":"SdbpGetPathAppPatchPreRS3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":624044,"/size":212,"@id":"?reserve@write_buffer@tson@@AEAA_N_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":759024,"/size":160,"@id":"AslStringSearchW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":676640,"/size":400,"@id":"SdbpGetPathAppPatchPreRS3"}
 {"/cfg_edges":[],"/instructions":[],"/rva":464809,"/size":18,"@id":"__imp_load_SysFreeString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":447640,"/size":36,"@id":"__scrt_initialize_default_local_stdio_options"}
-{"/cfg_edges":[],"/instructions":[],"/rva":798255,"/size":43,"@id":"`CD3D12Device::PresentExtended'::`1'::catch$11"}
+{"/cfg_edges":[],"/instructions":[],"/rva":798207,"/size":43,"@id":"`CD3D12Device::PresentExtended'::`1'::catch$11"}
 {"/cfg_edges":[],"/instructions":[],"/rva":256348,"/size":148,"@id":"memcpy_s"}
 {"/cfg_edges":[],"/instructions":[],"/rva":370096,"/size":100,"@id":"wil::details::`dynamic initializer for 'g_header_init_WilInitialize_ResultMacros_DesktopOrSystem''"}
