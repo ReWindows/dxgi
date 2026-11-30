@@ -1,17 +1,17 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":317260,"/size":84,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0MAAAAAAN@@@V?$Valid@$0MAAAACLG@@@V?$Valid@$0MABOAAAG@@@V?$Valid@$0MABOAAAF@@@V?$Valid@$0IABOAAAA@@@VNoOp@@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@@@@@YAII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":618140,"/size":60,"@id":"??1?$shared_data@$0A@$0A@$0A@@details@tip2@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":342140,"/size":148,"@id":"?AdjustPresentLimitSemaphore@CD3D12Device@@AEAAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":679836,"/size":624,"@id":"?AttachDetours@@YAJAEBV?$vector@W4DXGI_DETOUR_CALL_ID@@V?$allocator@W4DXGI_DETOUR_CALL_ID@@@std@@@std@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":265764,"/size":468,"@id":"?FinalRelease@CDXGIOutput@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":353120,"/size":304,"@id":"?GetListOfNotPresentingFullscreenSwapChains@CDXGIFactory@@QEAAXPEAV?$list@PEAVCDXGISwapChain@@V?$allocator@PEAVCDXGISwapChain@@@std@@@std@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":280620,"/size":220,"@id":"?SetHybridCrossAdapterFlip@CDXGISwapChain@@AEAAJ_NAEBU_LUID@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":610144,"/size":16,"@id":"?SetPrivateDataInterface@CDXGISwapChain@@WHI@EAAJAEBU_GUID@@PEBUIUnknown@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":677296,"/size":32,"@id":"?UCAddUse@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":780512,"/size":188,"@id":"?WaitForAll@CSREffectDx12@@UEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":825295,"/size":12,"@id":"`CDXGISwapChain::CreateProxyFlipHelper'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":830228,"/size":95,"@id":"`__ArrayUnwind'::`1'::filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":427776,"/size":44,"@id":"`dynamic atexit destructor for 'ProxyWindowClass''#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":821221,"/size":56,"@id":"`std::vector<SAdapterDesc,std::allocator<SAdapterDesc> >::_Emplace_reallocate<SAdapterDesc const &>'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":837092,"/size":40,"@id":"`std::vector<unsigned int,std::allocator<unsigned int> >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":453252,"/size":84,"@id":"swscanf_s"}
-{"/cfg_edges":[],"/instructions":[],"/rva":384208,"/size":16,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeStagingSRUMFeatureReporting''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":317548,"/size":84,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0MAAAAAAN@@@V?$Valid@$0MAAAACLG@@@V?$Valid@$0MABOAAAG@@@V?$Valid@$0MABOAAAF@@@V?$Valid@$0IABOAAAA@@@VNoOp@@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@@@@@YAII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":622028,"/size":60,"@id":"??1?$shared_data@$0A@$0A@$0A@@details@tip2@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":342444,"/size":148,"@id":"?AdjustPresentLimitSemaphore@CD3D12Device@@AEAAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":683932,"/size":624,"@id":"?AttachDetours@@YAJAEBV?$vector@W4DXGI_DETOUR_CALL_ID@@V?$allocator@W4DXGI_DETOUR_CALL_ID@@@std@@@std@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":266052,"/size":468,"@id":"?FinalRelease@CDXGIOutput@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":353424,"/size":304,"@id":"?GetListOfNotPresentingFullscreenSwapChains@CDXGIFactory@@QEAAXPEAV?$list@PEAVCDXGISwapChain@@V?$allocator@PEAVCDXGISwapChain@@@std@@@std@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":280908,"/size":220,"@id":"?SetHybridCrossAdapterFlip@CDXGISwapChain@@AEAAJ_NAEBU_LUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":614176,"/size":16,"@id":"?SetPrivateDataInterface@CDXGISwapChain@@WHI@EAAJAEBU_GUID@@PEBUIUnknown@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":681392,"/size":32,"@id":"?UCAddUse@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":785376,"/size":188,"@id":"?WaitForAll@CSREffectDx12@@UEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":830998,"/size":12,"@id":"`CDXGISwapChain::CreateProxyFlipHelper'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":835100,"/size":95,"@id":"`__ArrayUnwind'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":428208,"/size":44,"@id":"`dynamic atexit destructor for 'ProxyWindowClass''#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":826085,"/size":56,"@id":"`std::vector<SAdapterDesc,std::allocator<SAdapterDesc> >::_Emplace_reallocate<SAdapterDesc const &>'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":841990,"/size":40,"@id":"`std::vector<unsigned int,std::allocator<unsigned int> >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":453684,"/size":84,"@id":"swscanf_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":384704,"/size":16,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeStagingSRUMFeatureReporting''"}

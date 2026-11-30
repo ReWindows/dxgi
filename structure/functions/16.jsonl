@@ -3,6 +3,7 @@
 {"@id":"?GetDesc@CD3D12Resource@@UEAAJPEAUDXGI_SURFACE_DESC@@@Z","symbol_ids":["?GetDesc@CD3D12Resource@@UEAAJPEAUDXGI_SURFACE_DESC@@@Z"]}
 {"@id":"?QIMedia@CDXGISwapChain@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z","symbol_ids":["?QIMedia@CDXGISwapChain@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z"]}
 {"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@WKI@EAAKXZ","symbol_ids":["?Release@?$CComObject@VCDXGIFactory@@@ATL@@WKI@EAAKXZ"]}
+{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_SrWidgetActivation@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_SrWidgetActivation@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"DetourEnumerateModules$filt$0","symbol_ids":["DetourEnumerateModules$filt$0","DetourFindPayload$filt$0","`GetPayloadSectionFromModule'::`1'::filt$0","`detour_is_imported'::`1'::filt$0"]}
 {"@id":"McTemplateU0pqt_EtwEventWriteTransfer","symbol_ids":["McTemplateU0pqt_EtwEventWriteTransfer"]}
 {"@id":"__scrt_is_nonwritable_in_current_image$filt$0","symbol_ids":["__scrt_is_nonwritable_in_current_image$filt$0"]}

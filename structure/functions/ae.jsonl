@@ -8,7 +8,6 @@
 {"@id":"?SetSourceSize@CDXGISwapChain@@UEAAJII@Z","symbol_ids":["?SetSourceSize@CDXGISwapChain@@UEAAJII@Z"]}
 {"@id":"?UpdateHDRConvertCB@CHDRConverterDx11@@UEAAJ_NPEBUHDRConvertCb@@@Z","symbol_ids":["?UpdateHDRConvertCB@CHDRConverterDx11@@UEAAJ_NPEBUHDRConvertCb@@@Z"]}
 {"@id":"?_FailFast_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z","symbol_ids":["?_FailFast_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z"]}
-{"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_TestLabVal@@@details@wil@@QEAA_NW4ReportingKind@3@@Z","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_TestLabVal@@@details@wil@@QEAA_NW4ReportingKind@3@@Z"]}
 {"@id":"?query_interface_common@?$root_implements@Upromise_type@?$coroutine_traits@UIAsyncAction@Foundation@Windows@winrt@@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@experimental@std@@UIAsyncAction@Foundation@Windows@winrt@@UIAsyncInfo@678@@impl@winrt@@AEAAHAEBUguid@3@PEAPEAX@Z","symbol_ids":["?query_interface_common@?$root_implements@Upromise_type@?$coroutine_traits@UIAsyncAction@Foundation@Windows@winrt@@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@experimental@std@@UIAsyncAction@Foundation@Windows@winrt@@UIAsyncInfo@678@@impl@winrt@@AEAAHAEBUguid@3@PEAPEAX@Z"]}
 {"@id":"AslFileNotFound","symbol_ids":["AslFileNotFound"]}
 {"@id":"__imp_load_OpenPackageInfoByFullName","symbol_ids":["__imp_load_OpenPackageInfoByFullName"]}

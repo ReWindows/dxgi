@@ -18,6 +18,7 @@
 {"@id":"SdbpGetMatchingTextAttributes","symbol_ids":["SdbpGetMatchingTextAttributes"]}
 {"@id":"TestUnlockData","symbol_ids":["TestUnlockData"]}
 {"@id":"__imp_load_WriteUserSetting","symbol_ids":["__imp_load_WriteUserSetting"]}
+{"@id":"`CDXGIOutput::CheckOverlaySupport'::`1'::catch$9","symbol_ids":["`CDXGIOutput::CheckOverlaySupport'::`1'::catch$9"]}
 {"@id":"`CDXGISwapChain::PresentMultiplaneOverlayInternal'::`1'::dtor$0","symbol_ids":["`CDXGISwapChain::PresentMultiplaneOverlayInternal'::`1'::dtor$0"]}
 {"@id":"`CMTUseCountedObject<CDXGISwapChainDWMClass<CDXGISwapChainDWMLegacy> >::CMTUseCountedObject<CDXGISwapChainDWMClass<CDXGISwapChainDWMLegacy> >'::`1'::dtor$1","symbol_ids":["`CMTUseCountedObject<CDXGISwapChainDWMClass<CDXGISwapChainDWMLegacy> >::CMTUseCountedObject<CDXGISwapChainDWMClass<CDXGISwapChainDWMLegacy> >'::`1'::dtor$1"]}
 {"@id":"`GameConfigStore::GameConfigStore'::`1'::dtor$0","symbol_ids":["`GameConfigStore::GameConfigStore'::`1'::dtor$0"]}

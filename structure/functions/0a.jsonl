@@ -20,5 +20,5 @@
 {"@id":"__imp_load_DeleteDC","symbol_ids":["__imp_load_DeleteDC"]}
 {"@id":"__scrt_dllmain_exception_filter","symbol_ids":["__scrt_dllmain_exception_filter"]}
 {"@id":"`CDXGISwapChain::InitEffects'::`1'::dtor$1","symbol_ids":["`CDXGISwapChain::InitEffects'::`1'::dtor$1"]}
-{"@id":"`CModule::CModule'::`1'::dtor$8","symbol_ids":["`CModule::CModule'::`1'::dtor$8"]}
+{"@id":"`CModule::CModule'::`1'::dtor$8","symbol_ids":["`CModule::CModule'::`1'::dtor$8","`CModule::ShowNotification'::`1'::dtor$0"]}
 {"@id":"`SAdapterDesc::SAdapterDesc'::`1'::dtor$1","symbol_ids":["`SAdapterDesc::SAdapterDesc'::`1'::dtor$1"]}

@@ -17,7 +17,6 @@
 {"@id":"?Release@?$CUseCountedObject@VCD3D12Resource@@@@UEAAKXZ","symbol_ids":["?Release@?$CUseCountedObject@VCD3D12Resource@@@@UEAAKXZ"]}
 {"@id":"?Release@?$produce_base@Upromise_type@?$coroutine_traits@UIAsyncAction@Foundation@Windows@winrt@@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@experimental@std@@UIAsyncInfo@Foundation@Windows@winrt@@X@impl@winrt@@UEAAIXZ","symbol_ids":["?Release@?$produce_base@Upromise_type@?$coroutine_traits@UIAsyncAction@Foundation@Windows@winrt@@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@experimental@std@@UIAsyncInfo@Foundation@Windows@winrt@@X@impl@winrt@@UEAAIXZ"]}
 {"@id":"?ReleaseLastIndirectBuffer@CDXGISwapChain@@AEAAJIPEAX@Z","symbol_ids":["?ReleaseLastIndirectBuffer@CDXGISwapChain@@AEAAJIPEAX@Z"]}
-{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_PerfImpTest@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_PerfImpTest@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"?ResetCompatValues@CDXGIFactory@@UEAAXXZ","symbol_ids":["?ResetCompatValues@CDXGIFactory@@UEAAXXZ"]}
 {"@id":"?_Destroy@?$_Ref_count_obj2@VCShaderResourceBuilderDx12@RenderPassDx12@@@std@@EEAAXXZ","symbol_ids":["?_Destroy@?$_Ref_count_obj2@VCShaderResourceBuilderDx12@RenderPassDx12@@@std@@EEAAXXZ"]}
 {"@id":"?delete_wnf_subscription_state@details@wil@@YAXPEAUwnf_subscription_state_base@12@@Z","symbol_ids":["?delete_wnf_subscription_state@details@wil@@YAXPEAUwnf_subscription_state_base@12@@Z"]}

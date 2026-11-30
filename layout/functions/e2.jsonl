@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":648012,"/size":208,"@id":"??$_Resize_reallocate@U_Value_init_tag@std@@@?$vector@UPlaneFlipAwaySignal@CDXGISwapChain@@V?$allocator@UPlaneFlipAwaySignal@CDXGISwapChain@@@std@@@std@@AEAAX_KAEBU_Value_init_tag@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":516208,"/size":96,"@id":"?FindClosestMatchingMode1@CDXGIHMDEmulatedOutput@@UEAAJPEBUDXGI_MODE_DESC1@@PEAU2@PEAUIUnknown@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":342624,"/size":40,"@id":"?SetGlobalMetaData@CDXGIIndirectSwapChain@@UEAAJIPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":663520,"/size":104,"@id":"?_Change_array@?$vector@IV?$allocator@I@std@@@std@@AEAAXQEAI_K1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":738972,"/size":676,"@id":"?_Extract@?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBKV?$function@$$A6AXXZ@std@@@std@@@std@@@std@@QEAAPEAU?$_Tree_node@U?$pair@$$CBKV?$function@$$A6AXXZ@std@@@std@@PEAX@2@V?$_Tree_unchecked_const_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBKV?$function@$$A6AXXZ@std@@@std@@@std@@@std@@U_Iterator_base0@2@@2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":685588,"/size":20,"@id":"Feature_CompatPreallocatedVelocity55922053__private_IsEnabledFallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":838714,"/size":43,"@id":"`CD3D12Device::PresentExtended'::`1'::catch$10"}
-{"/cfg_edges":[],"/instructions":[],"/rva":836059,"/size":46,"@id":"`CDXGIFactory::CreateIndirectSwapChainWithLockOwnerImpl'::`1'::catch$5"}
-{"/cfg_edges":[],"/instructions":[],"/rva":834004,"/size":12,"@id":"`winrt::impl::delegate<winrt::Windows::Foundation::AsyncActionCompletedHandler,<lambda_16e90beb890bb5a0f3e760349136ba81> >::Invoke'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":652108,"/size":208,"@id":"??$_Resize_reallocate@U_Value_init_tag@std@@@?$vector@UPlaneFlipAwaySignal@CDXGISwapChain@@V?$allocator@UPlaneFlipAwaySignal@CDXGISwapChain@@@std@@@std@@AEAAX_KAEBU_Value_init_tag@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":515600,"/size":96,"@id":"?FindClosestMatchingMode1@CDXGIHMDEmulatedOutput@@UEAAJPEBUDXGI_MODE_DESC1@@PEAU2@PEAUIUnknown@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":342928,"/size":40,"@id":"?SetGlobalMetaData@CDXGIIndirectSwapChain@@UEAAJIPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":667616,"/size":104,"@id":"?_Change_array@?$vector@IV?$allocator@I@std@@@std@@AEAAXQEAI_K1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":742844,"/size":676,"@id":"?_Extract@?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBKV?$function@$$A6AXXZ@std@@@std@@@std@@@std@@QEAAPEAU?$_Tree_node@U?$pair@$$CBKV?$function@$$A6AXXZ@std@@@std@@PEAX@2@V?$_Tree_unchecked_const_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBKV?$function@$$A6AXXZ@std@@@std@@@std@@@std@@U_Iterator_base0@2@@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":689684,"/size":20,"@id":"Feature_CompatPreallocatedVelocity55922053__private_IsEnabledFallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":843612,"/size":43,"@id":"`CD3D12Device::PresentExtended'::`1'::catch$10"}
+{"/cfg_edges":[],"/instructions":[],"/rva":840957,"/size":46,"@id":"`CDXGIFactory::CreateIndirectSwapChainWithLockOwnerImpl'::`1'::catch$5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":838902,"/size":12,"@id":"`winrt::impl::delegate<winrt::Windows::Foundation::AsyncActionCompletedHandler,<lambda_16e90beb890bb5a0f3e760349136ba81> >::Invoke'::`1'::dtor$0"}

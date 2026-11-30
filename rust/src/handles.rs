@@ -188,6 +188,9 @@ pub struct ATL_CComPtrBase_struct_ID3D12DeviceChild { _opaque: [u8; 0] }
 pub struct ATL_CComPtrBase_struct_ID3D12DeviceDriverDetails_RS5 { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct ATL_CComPtrBase_struct_ID3D12DeviceFactory { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct ATL_CComPtrBase_struct_ID3D12Fence { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -210,6 +213,9 @@ pub struct ATL_CComPtrBase_struct_ID3D12Resource { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct ATL_CComPtrBase_struct_ID3D12RootSignature { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct ATL_CComPtrBase_struct_ID3D12SDKConfiguration1 { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct ATL_CComPtrBase_struct_ID3D12SharingContract { _opaque: [u8; 0] }

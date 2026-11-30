@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 17 member(s).
+// Reconstructed from dxgi.dll by Windissect. 18 member(s).
 class CSREffectDx12 {
 public:
     // Category: Ctor | Source: PDB Internal
@@ -28,6 +28,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?Initialize@CSREffectDx12@@UEAAJAEBUDXGI_EFFECT_DATA_UPSCALER_IN@@AEAUDXGI_EFFECT_DATA_UPSCALER_OUT@@@Z
     virtual long Initialize(DXGI_EFFECT_DATA_UPSCALER_IN const &, DXGI_EFFECT_DATA_UPSCALER_OUT &);
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?IsFallbackSR@CSREffectDx12@@UEBA_NXZ
+    virtual bool IsFallbackSR() const;
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsPassthrough@CSREffectDx12@@UEBA_NXZ
     virtual bool IsPassthrough() const;

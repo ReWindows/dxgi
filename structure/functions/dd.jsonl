@@ -13,6 +13,7 @@
 {"@id":"?Release@?$CUseCountedObject@VCD3D12Resource@@@@WBI@EAAKXZ","symbol_ids":["?Release@?$CUseCountedObject@VCD3D12Resource@@@@WBI@EAAKXZ"]}
 {"@id":"?Release@?$TComObject@VCD3D12Device@@@@W7EAAKXZ","symbol_ids":["?Release@?$TComObject@VCD3D12Device@@@@W7EAAKXZ"]}
 {"@id":"?ShouldActivateGraphicsPerformanceMonitor@CModule@@QEBA_NXZ","symbol_ids":["?ShouldActivateGraphicsPerformanceMonitor@CModule@@QEBA_NXZ"]}
+{"@id":"?_Tidy_deallocate@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEAAXXZ","symbol_ids":["?_Tidy_deallocate@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEAAXXZ"]}
 {"@id":"Feature_CompatMatchingContainment__private_IsEnabledFallback","symbol_ids":["Feature_CompatMatchingContainment__private_IsEnabledFallback"]}
 {"@id":"Feature_CompatPreallocatedVelocity55922077__private_IsEnabledDeviceUsageNoInline","symbol_ids":["Feature_CompatPreallocatedVelocity55922077__private_IsEnabledDeviceUsageNoInline"]}
 {"@id":"McTemplateU0puuPR2ppqqqqtxPR2pxuuqtqqqqqd_EtwEventWriteTransfer","symbol_ids":["McTemplateU0puuPR2ppqqqqtxPR2pxuuqtqqqqqd_EtwEventWriteTransfer"]}

@@ -8,6 +8,7 @@
 {"@id":"AslRegWildcardFindFirst","symbol_ids":["AslRegWildcardFindFirst"]}
 {"@id":"AslpFileGetChecksumAttributes","symbol_ids":["AslpFileGetChecksumAttributes"]}
 {"@id":"AslpFileGetImageCodeSectionHeader","symbol_ids":["AslpFileGetImageCodeSectionHeader"]}
+{"@id":"Feature_MissingMatcherBehaviorIgnoreAndDoNotCache__private_IsEnabledFallback","symbol_ids":["Feature_MissingMatcherBehaviorIgnoreAndDoNotCache__private_IsEnabledFallback"]}
 {"@id":"`CD3D12Device::GetCaps'::`1'::catch$5","symbol_ids":["`CD3D12Device::GetCaps'::`1'::catch$5"]}
 {"@id":"`CDXGIFactory::EnumAdapterByGpuPreference'::`1'::catch$5","symbol_ids":["`CDXGIFactory::EnumAdapterByGpuPreference'::`1'::catch$5"]}
 {"@id":"`CLazyModule::CLazyModule'::`1'::dtor$9","symbol_ids":["`CLazyModule::CLazyModule'::`1'::dtor$9","`wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::apartment_variable_storage::apartment_variable_storage'::`1'::dtor$8"]}

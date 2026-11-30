@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 54 member(s).
+// Reconstructed from dxgi.dll by Windissect. 55 member(s).
 class CModule {
 public:
     class DetourInfo;
@@ -71,6 +71,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?InitPresentEffectsPackageVersion@CModule@@QEAAXXZ
     void InitPresentEffectsPackageVersion();
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?InitVBlankVirtualization@CModule@@QEAAXXZ
+    void InitVBlankVirtualization();
     // Category: Method | Source: PDB Internal
     // Symbol: ?InitWindowedSwapEffectUpgrade@CModule@@QEAAXXZ
     void InitWindowedSwapEffectUpgrade();

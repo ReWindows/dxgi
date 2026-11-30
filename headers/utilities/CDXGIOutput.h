@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 86 member(s).
+// Reconstructed from dxgi.dll by Windissect. 87 member(s).
 class CDXGIOutput {
 public:
     // Category: Ctor | Source: PDB Internal
@@ -166,6 +166,9 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsIndirectOutput@CDXGIOutput@@QEAA_NXZ
     bool IsIndirectOutput();
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?IsInternalTopology@CDXGIOutput@@QEAA_NXZ
+    bool IsInternalTopology();
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsMPOAllowed@CDXGIOutput@@QEAA_NXZ
     bool IsMPOAllowed();

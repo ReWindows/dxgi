@@ -16,7 +16,6 @@
 {"@id":"AslpFileQuery16BitDescription","symbol_ids":["AslpFileQuery16BitDescription"]}
 {"@id":"Feature_CompatPreallocatedVelocity55922065__private_IsEnabledDeviceUsageNoInline","symbol_ids":["Feature_CompatPreallocatedVelocity55922065__private_IsEnabledDeviceUsageNoInline"]}
 {"@id":"`CDXGIFactory::EnumOutputByLuid'::`1'::catch$6","symbol_ids":["`CDXGIFactory::EnumOutputByLuid'::`1'::catch$6"]}
-{"@id":"`CDXGIOutput::CheckOverlaySupport'::`1'::catch$16","symbol_ids":["`CDXGIOutput::CheckOverlaySupport'::`1'::catch$16"]}
 {"@id":"`CDXGISwapChain::FlipHybridPrimary'::`1'::catch$4","symbol_ids":["`CDXGISwapChain::FlipHybridPrimary'::`1'::catch$4"]}
 {"@id":"`CLazyModule::CLazyModule'::`1'::dtor$6","symbol_ids":["`CLazyModule::CLazyModule'::`1'::dtor$6"]}
 {"@id":"`CLazyModule::DCompositionInfo::UpdateComposition'::`1'::dtor$5","symbol_ids":["`CLazyModule::DCompositionInfo::UpdateComposition'::`1'::dtor$5"]}

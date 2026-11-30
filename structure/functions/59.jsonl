@@ -11,6 +11,7 @@
 {"@id":"?Release@?$CComObject@VCDXGIOutput@@@ATL@@W7EAAKXZ","symbol_ids":["?Release@?$CComObject@VCDXGIOutput@@@ATL@@W7EAAKXZ"]}
 {"@id":"?TakeLock@CLockedFactoryChild@@UEAAXXZ","symbol_ids":["?TakeLock@CLockedFactoryChild@@UEAAXXZ"]}
 {"@id":"?UpdateShaderResource@CShaderResourceBuilderDx12@RenderPassDx12@@QEAAX_NPEBUHDRConvertCb@@@Z","symbol_ids":["?UpdateShaderResource@CShaderResourceBuilderDx12@RenderPassDx12@@QEAAX_NPEBUHDRConvertCb@@@Z"]}
+{"@id":"?open_unique_key_nothrow@reg@wil@@YAJPEAUHKEY__@@PEBGAEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAUHKEY__@@P6AJPEAU1@@Z$1?RegCloseKey@@YAJ0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@2@W4key_access@12@@Z","symbol_ids":["?open_unique_key_nothrow@reg@wil@@YAJPEAUHKEY__@@PEBGAEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAUHKEY__@@P6AJPEAU1@@Z$1?RegCloseKey@@YAJ0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@2@W4key_access@12@@Z"]}
 {"@id":"AslStringHasWildcard","symbol_ids":["AslStringHasWildcard"]}
 {"@id":"FindIndex<SAdapterDesc,<lambda_27c641f1d697a3e08ea8a260e8c627cb> >","symbol_ids":["FindIndex<SAdapterDesc,<lambda_27c641f1d697a3e08ea8a260e8c627cb> >"]}
 {"@id":"__scrt_initialize_onexit_tables","symbol_ids":["__scrt_initialize_onexit_tables"]}

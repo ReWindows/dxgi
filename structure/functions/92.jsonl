@@ -18,6 +18,7 @@
 {"@id":"_CxxThrowException","symbol_ids":["_CxxThrowException"]}
 {"@id":"_RTC_Terminate","symbol_ids":["_RTC_Terminate"]}
 {"@id":"__imp_load_GetLayeredWindowAttributes","symbol_ids":["__imp_load_GetLayeredWindowAttributes"]}
+{"@id":"__imp_load_ShellExecuteExW","symbol_ids":["__imp_load_ShellExecuteExW"]}
 {"@id":"__imp_load_UnregisterHotKey","symbol_ids":["__imp_load_UnregisterHotKey"]}
 {"@id":"`My_EnumDisplaySettingsExA'::`1'::dtor$0","symbol_ids":["`My_EnumDisplaySettingsExA'::`1'::dtor$0"]}
 {"@id":"`std::_Tree_temp_node<std::allocator<std::_Tree_node<std::pair<enum DX_DATABASE_QUERY_TYPE const ,DX_DATABASE_SETTING_CHANGE_CALLBACK>,void *> > >::_Tree_temp_node<std::allocator<std::_Tree_node<std::pair<enum DX_DATABASE_QUERY_TYPE const ,DX_DATABASE_SETTING_CHANGE_CALLBACK>,void *> > ><std::piecewise_construct_t const &,std::tuple<enum DX_DATABASE_QUERY_TYPE const &>,std::tuple<> >'::`1'::dtor$1","symbol_ids":["`std::_Tree_temp_node<std::allocator<std::_Tree_node<std::pair<enum DX_DATABASE_QUERY_TYPE const ,DX_DATABASE_SETTING_CHANGE_CALLBACK>,void *> > >::_Tree_temp_node<std::allocator<std::_Tree_node<std::pair<enum DX_DATABASE_QUERY_TYPE const ,DX_DATABASE_SETTING_CHANGE_CALLBACK>,void *> > ><std::piecewise_construct_t const &,std::tuple<enum DX_DATABASE_QUERY_TYPE const &>,std::tuple<> >'::`1'::dtor$1"]}
