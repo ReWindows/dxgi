@@ -1,7 +1,7 @@
 {"/rva":106976,"/size":0,"/vaddr":6442557920,"@id":"??1?$CComPtr@UID3D12LifetimeTracker@@@ATL@@QEAA@XZ"}
 {"/rva":642096,"/size":0,"/vaddr":6443093040,"@id":"??_7?$CComObject@VCDXGIOutput@@@ATL@@6B?$CLockedIndirectFactoryChild@VCDXGIAdapter@@@@@"}
-{"/rva":725872,"/size":0,"/vaddr":6443176816,"@id":"??_C@_0FC@OGNDPHJB@CheckMultiplaneOverlaySupportIn@"}
-{"/rva":752920,"/size":0,"/vaddr":6443203864,"@id":"??_C@_1CC@OPDICBBG@?$AAS?$AAI?$AAG?$AAN?$AA?4?$AAM?$AAE?$AAD?$AAI?$AAA?$AA?$DN?$AA?$CF?$AAX?$AA?5?$AA?$CF@"}
+{"/rva":725904,"/size":0,"/vaddr":6443176848,"@id":"??_C@_0FC@OGNDPHJB@CheckMultiplaneOverlaySupportIn@"}
+{"/rva":752968,"/size":0,"/vaddr":6443203912,"@id":"??_C@_1CC@OPDICBBG@?$AAS?$AAI?$AAG?$AAN?$AA?4?$AAM?$AAE?$AAD?$AAI?$AAA?$AA?$DN?$AA?$CF?$AAX?$AA?5?$AA?$CF@"}
 {"/rva":676320,"/size":0,"/vaddr":6443127264,"@id":"??_C@_1EC@BCDEIFMB@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAn?$AAt?$AAu?$AAs@"}
 {"/rva":154048,"/size":64,"/vaddr":6442604992,"@id":"?AddRef@?$CComCachedTearOffObject@VCDXGISwapChainDWMLegacy@@@ATL@@UEAAKXZ"}
 {"/rva":288056,"/size":0,"/vaddr":6442739000,"@id":"?InternalRelease@?$ComPtr@UICompositorInterop@Composition@UI@Windows@@@WRL@Microsoft@@IEAAKXZ"}
@@ -13,8 +13,8 @@
 {"/rva":552016,"/size":220,"/vaddr":6443002960,"@id":"AslRegWildcardFindFirst"}
 {"/rva":561016,"/size":564,"/vaddr":6443011960,"@id":"AslpFileGetChecksumAttributes"}
 {"/procedure_size":251,"/rva":123888,"/size":251,"/vaddr":6442574832,"@id":"CDXGIOutput::GetDesc"}
-{"/rva":648952,"/size":0,"/vaddr":6443099896,"@id":"Feature_Standalone_24_08_NonSec__private_requiresFeatures"}
-{"/rva":721432,"/size":0,"/vaddr":6443172376,"@id":"IDXGISwapChainPartner_SetTargetRect_Start"}
+{"/rva":649088,"/size":0,"/vaddr":6443100032,"@id":"Feature_Standalone_24_08_NonSec__private_requiresFeatures"}
+{"/rva":721464,"/size":0,"/vaddr":6443172408,"@id":"IDXGISwapChainPartner_SetTargetRect_Start"}
 {"/rva":666424,"/size":0,"/vaddr":6443117368,"@id":"_GUID_2411e7e1_12ac_4ccf_bd14_9798e8534dc0"}
 {"/rva":832084,"/size":0,"/vaddr":6443283028,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-security-base-l1-1-0"}
 {"/rva":163780,"/size":0,"/vaddr":6442614724,"@id":"__tailMerge_api_ms_win_rtcore_ntuser_private_l1_1_7_dll"}

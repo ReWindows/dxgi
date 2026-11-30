@@ -1,9 +1,9 @@
 {"/rva":319340,"/size":0,"/vaddr":6442770284,"@id":"??$StretchScanline@$0BM@$0FH@@@YAXPEAEII0II@Z"}
 {"/rva":137472,"/size":0,"/vaddr":6442588416,"@id":"??1AutoHRGN@@QEAA@XZ"}
-{"/rva":682592,"/size":0,"/vaddr":6443133536,"@id":"??_C@_0BK@NCOKKGAI@SdbInitDatabaseEx?5failed?4@"}
+{"/rva":682712,"/size":0,"/vaddr":6443133656,"@id":"??_C@_0BK@NCOKKGAI@SdbInitDatabaseEx?5failed?4@"}
 {"/rva":673096,"/size":0,"/vaddr":6443124040,"@id":"??_C@_0BP@FOJJHMCC@connection_already_in_progress@"}
-{"/rva":746480,"/size":0,"/vaddr":6443197424,"@id":"??_C@_0CC@OFOIMCFC@The?5entry?50x?$CFx?5contains?5NULL?5na@"}
-{"/rva":724072,"/size":0,"/vaddr":6443175016,"@id":"??_C@_0P@BNDAFDPD@?4?4?4_CoreWindow@"}
+{"/rva":746424,"/size":0,"/vaddr":6443197368,"@id":"??_C@_0CC@OFOIMCFC@The?5entry?50x?$CFx?5contains?5NULL?5na@"}
+{"/rva":724104,"/size":0,"/vaddr":6443175048,"@id":"??_C@_0P@BNDAFDPD@?4?4?4_CoreWindow@"}
 {"/rva":133632,"/size":32,"/vaddr":6442584576,"@id":"?CheckPresentDurationSupport@CD3D12Device@@UEAAJIIPEAI0@Z"}
 {"/rva":354496,"/size":628,"/vaddr":6442805440,"@id":"?GetGammaControlCapabilities@CDXGIOutput@@UEAAJPEAUDXGI_GAMMA_CONTROL_CAPABILITIES@@@Z"}
 {"/rva":112832,"/size":0,"/vaddr":6442563776,"@id":"?GetLastPresentCount@CDXGISwapChain@@UEAAJPEAI@Z"}
@@ -18,7 +18,7 @@
 {"/procedure_size":84,"/rva":143228,"/size":84,"/vaddr":6442594172,"@id":"CDXGISwapChain::DestroyOwnedBuffer"}
 {"/rva":132608,"/size":0,"/vaddr":6442583552,"@id":"DXGID3D10CreateLayeredDevice"}
 {"/rva":679504,"/size":0,"/vaddr":6443130448,"@id":"IDXGIOutput_GetFrameStatistics_Start"}
-{"/rva":720928,"/size":0,"/vaddr":6443171872,"@id":"IDXGISwapChainPartner_SetSourceRect_Stop"}
+{"/rva":720960,"/size":0,"/vaddr":6443171904,"@id":"IDXGISwapChainPartner_SetSourceRect_Stop"}
 {"/rva":574472,"/size":384,"/vaddr":6443025416,"@id":"SdbFindNextLayer"}
 {"/rva":832204,"/size":0,"/vaddr":6443283148,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-string-obsolete-l1-1-0"}
 {"/rva":825752,"/size":0,"/vaddr":6443276696,"@id":"__NULL_DELAY_IMPORT_DESCRIPTOR"}

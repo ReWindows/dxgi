@@ -7,4 +7,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":527764,"/size":684,"@id":"PiiFilterExecute"}
 {"/cfg_edges":[],"/instructions":[],"/rva":156860,"/size":148,"@id":"_onexit"}
 {"/cfg_edges":[],"/instructions":[],"/rva":484010,"/size":12,"@id":"`CDXGITelemetryHelper::LogDXGI2FactoryCreateAttempt'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":171400,"/size":356,"@id":"wil_details_FeatureReporting_RecordUsageInCache"}
+{"/cfg_edges":[],"/instructions":[],"/rva":171400,"/size":360,"@id":"wil_details_FeatureReporting_RecordUsageInCache"}

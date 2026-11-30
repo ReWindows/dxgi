@@ -1,8 +1,8 @@
 {"/rva":365760,"/size":0,"/vaddr":6442816704,"@id":"??1?$ComPtr@UIInspectable@@@WRL@Microsoft@@QEAA@XZ"}
 {"/rva":308016,"/size":16,"/vaddr":6442758960,"@id":"??1?$pair@U_GUID@@VCPrivateData@@@std@@QEAA@XZ"}
 {"/rva":334448,"/size":108,"/vaddr":6442785392,"@id":"??1CETWEvent_IDXGIOutput_GetFrameStatistics@@QEAA@XZ"}
-{"/rva":735800,"/size":0,"/vaddr":6443186744,"@id":"??_C@_0BJ@MDGLKPJG@RtlUShortAdd?5failed?5?$FL?$CFx?$FN@"}
-{"/rva":711288,"/size":0,"/vaddr":6443162232,"@id":"??_C@_0O@PMCEJHGP@R8G8_TYPELESS@"}
+{"/rva":735904,"/size":0,"/vaddr":6443186848,"@id":"??_C@_0BJ@MDGLKPJG@RtlUShortAdd?5failed?5?$FL?$CFx?$FN@"}
+{"/rva":711320,"/size":0,"/vaddr":6443162264,"@id":"??_C@_0O@PMCEJHGP@R8G8_TYPELESS@"}
 {"/rva":182588,"/size":996,"/vaddr":6442633532,"@id":"?CheckOcclusion@CDXGIFactory@@SAJPEAUHWND__@@0PEA_N1@Z"}
 {"/rva":430000,"/size":64,"/vaddr":6442880944,"@id":"?GetFrameStatisticsPartner@CDXGISwapChain@@UEAAJPEAUDXGI_FRAME_STATISTICS_PARTNER@@@Z"}
 {"/rva":146544,"/size":0,"/vaddr":6442597488,"@id":"?PrepUser@CPrepWin32Sentinel@CDXGISwapChain@@AEAAJAEBUDXGI_OUTPUT_DESC@@PEBVCDXGIModeDesc@@@Z"}

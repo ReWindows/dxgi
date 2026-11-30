@@ -1,10 +1,10 @@
 {"/rva":106976,"/size":0,"/vaddr":6442557920,"@id":"??1?$CComPtrEx@VCDXGIOutput@@@@QEAA@XZ"}
 {"/rva":468068,"/size":28,"/vaddr":6442919012,"@id":"??1CLock@CCriticalSection@@QEAA@XZ"}
 {"/rva":666952,"/size":0,"/vaddr":6443117896,"@id":"??_C@_0BA@HDCMPNLF@EnumWARPOutputs@"}
-{"/rva":733384,"/size":0,"/vaddr":6443184328,"@id":"??_C@_0BC@FAHHPEFC@AslRegistryGetKey@"}
-{"/rva":743168,"/size":0,"/vaddr":6443194112,"@id":"??_C@_0BN@JIAHKIEA@InitOnceGetStringTableOffset@"}
-{"/rva":742672,"/size":0,"/vaddr":6443193616,"@id":"??_C@_0P@KECMDAMD@SdbReadWORDTag@"}
-{"/rva":682896,"/size":0,"/vaddr":6443133840,"@id":"??_C@_1BC@OHPDJNJH@?$AAa?$AAp?$AAp?$AAp?$AAa?$AAt?$AAc?$AAh@"}
+{"/rva":733328,"/size":0,"/vaddr":6443184272,"@id":"??_C@_0BC@FAHHPEFC@AslRegistryGetKey@"}
+{"/rva":743080,"/size":0,"/vaddr":6443194024,"@id":"??_C@_0BN@JIAHKIEA@InitOnceGetStringTableOffset@"}
+{"/rva":742688,"/size":0,"/vaddr":6443193632,"@id":"??_C@_0P@KECMDAMD@SdbReadWORDTag@"}
+{"/rva":682832,"/size":0,"/vaddr":6443133776,"@id":"??_C@_1BC@OHPDJNJH@?$AAa?$AAp?$AAp?$AAp?$AAa?$AAt?$AAc?$AAh@"}
 {"/rva":157104,"/size":0,"/vaddr":6442608048,"@id":"??_Etype_info@@UEAAPEAXI@Z"}
 {"/rva":498092,"/size":93,"/vaddr":6442949036,"@id":"?GetAdapterKernelHandle@CD3D12Device@@AEAAJPEAI@Z"}
 {"/rva":133264,"/size":0,"/vaddr":6442584208,"@id":"?GetParent@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGILightweightDevice@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
@@ -20,8 +20,8 @@
 {"/rva":655456,"/size":0,"/vaddr":6443106400,"@id":"?_entries@?1??_GetEntries@CD3D12Resource@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B"}
 {"/rva":847644,"/size":0,"/vaddr":6443298588,"@id":"?m_bInitFailed@CAtlBaseModule@ATL@@2_NA"}
 {"/rva":556696,"/size":452,"/vaddr":6443007640,"@id":"AslFileMappingGetFileKindDetail"}
-{"/rva":720600,"/size":0,"/vaddr":6443171544,"@id":"EventSetColorSpace1"}
-{"/rva":721608,"/size":0,"/vaddr":6443172552,"@id":"IID_IDXGIObject"}
+{"/rva":720632,"/size":0,"/vaddr":6443171576,"@id":"EventSetColorSpace1"}
+{"/rva":721640,"/size":0,"/vaddr":6443172584,"@id":"IID_IDXGIObject"}
 {"/rva":861632,"/size":0,"/vaddr":6443312576,"@id":"Microsoft_Windows_DXGIEnableBits"}
 {"/rva":599688,"/size":116,"/vaddr":6443050632,"@id":"SdbpInitializeMatchers"}
 {"/rva":600976,"/size":212,"/vaddr":6443051920,"@id":"SdbpMatchOne"}

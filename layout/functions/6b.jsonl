@@ -7,7 +7,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":124976,"/size":82,"@id":"?StringCbPrintfW@@YAJPEAG_KPEBGZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":295148,"/size":36,"@id":"?length@?$char_traits@D@std@@SA_KPEBD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":540316,"/size":176,"@id":"AslRegistryOpenKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":178272,"/size":60,"@id":"AslpMemoryCheckBounds"}
+{"/cfg_edges":[],"/instructions":[],"/rva":178276,"/size":60,"@id":"AslpMemoryCheckBounds"}
 {"/cfg_edges":[],"/instructions":[],"/rva":589948,"/size":292,"@id":"SdbpCheckForMatch"}
 {"/cfg_edges":[],"/instructions":[],"/rva":587260,"/size":172,"@id":"SdbpReadStringRef"}
 {"/cfg_edges":[],"/instructions":[],"/rva":155488,"/size":68,"@id":"_DllMainCRTStartup"}

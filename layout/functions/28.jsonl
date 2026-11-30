@@ -8,7 +8,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":132864,"/size":16,"@id":"?_GetEntries@CDXGIOutput@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":378904,"/size":80,"@id":"?_Lrotate@?$_Tree@V?$_Tmap_traits@U?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@U?$less@U?$pair@U_LUID@@_K@std@@@2@V?$allocator@U?$pair@$$CBU?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@@std@@@2@$0A@@std@@@std@@IEAAXPEAU?$_Tree_node@U?$pair@$$CBU?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@@std@@PEAX@2@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":570276,"/size":104,"@id":"AslpFileVerBlockGetValueOffset"}
-{"/cfg_edges":[],"/instructions":[],"/rva":173824,"/size":12,"@id":"Feature_CompatBuildInVb__private_IsEnabledFallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174944,"/size":12,"@id":"Feature_CompatBuildInVb__private_IsEnabledFallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":581124,"/size":264,"@id":"SdbpOpenNthLocalDatabase"}
 {"/cfg_edges":[],"/instructions":[],"/rva":162030,"/size":18,"@id":"__imp_load_RemovePropW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":441998,"/size":12,"@id":"`CDXGISwapChain::ReleaseRedirectionSurface'::`1'::dtor$1"}

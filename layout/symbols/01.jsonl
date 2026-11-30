@@ -1,5 +1,5 @@
-{"/rva":747856,"/size":0,"/vaddr":6443198800,"@id":"??_C@_0CA@IINJBIKG@Failed?5to?5allocate?5DB?5structure@"}
-{"/rva":724432,"/size":0,"/vaddr":6443175376,"@id":"??_C@_0DJ@CAEMBKMJ@Failed?5to?5find?5adapter?5or?5outpu@"}
+{"/rva":747832,"/size":0,"/vaddr":6443198776,"@id":"??_C@_0CA@IINJBIKG@Failed?5to?5allocate?5DB?5structure@"}
+{"/rva":724464,"/size":0,"/vaddr":6443175408,"@id":"??_C@_0DJ@CAEMBKMJ@Failed?5to?5find?5adapter?5or?5outpu@"}
 {"/rva":669264,"/size":0,"/vaddr":6443120208,"@id":"??_C@_0N@JKIEGGBK@D3DKMTEscape@"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"??_E?$CDelegatingUseCountedObject@VCD3D12Resource@@@@UEAAPEAXI@Z"}
 {"/rva":185344,"/size":16,"/vaddr":6442636288,"@id":"?AddRef@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@W7EAAKXZ"}
@@ -13,7 +13,7 @@
 {"/procedure_size":211,"/rva":151664,"/size":211,"/vaddr":6442602608,"@id":"ATL::CComCreator<ATL::CComCachedTearOffObject<CDXGISwapChainDWMLegacy> >::CreateInstance"}
 {"/procedure_size":367,"/rva":17824,"/size":367,"/vaddr":6442468768,"@id":"CDXGIFactory::CreateSwapChainForCompositionSurfaceHandle"}
 {"/procedure_size":48,"/rva":6704,"/size":48,"/vaddr":6442457648,"@id":"DXGIContract<Valid<0>,Valid<2289696769>,Valid<2147942487>,Valid<142213121>,Valid<142213129>,Valid<142213125>,Valid<142213127>,Valid<2289696773>,Valid<2289696810>,Valid<2147942414>,Valid<2289435004>,Valid<2289696772>,Valid<2289696802>,Valid<2289696778>,Valid<142213130>,Valid<142213167>,NoOp,NoOp,NoOp,NoOp>::Validate"}
-{"/rva":856440,"/size":0,"/vaddr":6443307384,"@id":"Feature_Standalone_24_08_NonSec__private_featureState"}
+{"/rva":856488,"/size":0,"/vaddr":6443307432,"@id":"Feature_Standalone_24_08_NonSec__private_featureState"}
 {"/rva":159325,"/size":139,"/vaddr":6442610269,"@id":"__imp_load_GetProcessUIContextInformation"}
 {"/rva":163327,"/size":0,"/vaddr":6442614271,"@id":"__tailMerge_api_ms_win_dx_d3dkmt_l1_1_0_dll"}
 {"/procedure_size":40,"/rva":201734,"/size":40,"/vaddr":6442652678,"@id":"`CDXGIAdapter::CheckInterfaceSupport'::`1'::catch$2"}

@@ -14,4 +14,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":502097,"/size":37,"@id":"`CD3D12Device::OpenSharedResource1'::`1'::catch$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":197431,"/size":12,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIAdapter4>::SetPrivateDataHelper'::`1'::dtor$6"}
 {"/cfg_edges":[],"/instructions":[],"/rva":378326,"/size":12,"@id":"`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$5"}
-{"/cfg_edges":[],"/instructions":[],"/rva":173836,"/size":124,"@id":"wil_details_FeatureReporting_ReportUsageToService"}
+{"/cfg_edges":[],"/instructions":[],"/rva":173268,"/size":124,"@id":"wil_details_FeatureReporting_ReportUsageToService"}

@@ -7,7 +7,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":507200,"/size":144,"@id":"?SetPrivateData@CD3D12Resource@@UEAAJAEBU_GUID@@IPEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":185152,"/size":16,"@id":"?SetPrivateData@CDXGISwapChain@@WGI@EAAJAEBU_GUID@@IPEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":450336,"/size":555,"@id":"?SwapChainWindowEventHook@@YA_JH_K_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":173144,"/size":120,"@id":"?replace@?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?ReleaseSRWLockExclusive@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@IEAAX$$QEAV123@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":173148,"/size":120,"@id":"?replace@?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?ReleaseSRWLockExclusive@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@IEAAX$$QEAV123@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":179408,"/size":296,"@id":"SdbpFreeAppAttributes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":204601,"/size":84,"@id":"__DllMainCRTStartup$filt$3"}
 {"/cfg_edges":[],"/instructions":[],"/rva":160402,"/size":18,"@id":"__imp_load_CreateCompatibleBitmap"}

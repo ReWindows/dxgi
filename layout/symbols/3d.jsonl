@@ -1,8 +1,8 @@
 {"/rva":490504,"/size":208,"/vaddr":6442941448,"@id":"??1?$CUseCountedObject@VCD3D12Fence@@@@UEAA@XZ"}
 {"/rva":388932,"/size":212,"/vaddr":6442839876,"@id":"??1CDXGIAdapter@@QEAA@XZ"}
-{"/rva":731784,"/size":0,"/vaddr":6443182728,"@id":"??_C@_0BB@OHEKBGFD@AslEnvBuildBasic@"}
+{"/rva":731856,"/size":0,"/vaddr":6443182800,"@id":"??_C@_0BB@OHEKBGFD@AslEnvBuildBasic@"}
 {"/rva":672144,"/size":0,"/vaddr":6443123088,"@id":"??_C@_0CA@EBEJMAOC@GetRealPtrPtrCreateDXGIFactory2@"}
-{"/rva":724912,"/size":0,"/vaddr":6443175856,"@id":"??_C@_0FA@HDHAOAHK@GetContainedOutputHwnd?5called?5w@"}
+{"/rva":724944,"/size":0,"/vaddr":6443175888,"@id":"??_C@_0FA@HDHAOAHK@GetContainedOutputHwnd?5called?5w@"}
 {"/rva":185928,"/size":44,"/vaddr":6442636872,"@id":"?CheckIsMSIXPackageImpl@@YAJPEBGPEAH@Z"}
 {"/rva":150388,"/size":320,"/vaddr":6442601332,"@id":"?CreateSwapChainDWMImpl@CDXGIFactory@@IEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC_INTERNAL@@PEAPEAUIDXGISwapChainDWM@@@Z"}
 {"/rva":430368,"/size":80,"/vaddr":6442881312,"@id":"?GetHwnd@CDXGISwapChain@@UEAAJPEAPEAUHWND__@@@Z"}
@@ -17,8 +17,8 @@
 {"/rva":861344,"/size":0,"/vaddr":6443312288,"@id":"?g_ShimmedAppCompatStringBufferLength@@3_KA"}
 {"/rva":861744,"/size":0,"/vaddr":6443312688,"@id":"?g_pfnLoggingCallback@details@wil@@3P6AXAEBUFailureInfo@2@@ZEA"}
 {"/procedure_size":815,"/rva":54812,"/size":815,"/vaddr":6442505756,"@id":"CDXGIOutput::GetDwmDescImpl"}
-{"/rva":708320,"/size":0,"/vaddr":6443159264,"@id":"Feature_Servicing_Dcr_23_03_NonSec_logged_traits"}
-{"/rva":708320,"/size":0,"/vaddr":6443159264,"@id":"Feature_Servicing_Dcr_23_09_NonSec_logged_traits"}
+{"/rva":708304,"/size":0,"/vaddr":6443159248,"@id":"Feature_Servicing_Dcr_23_03_NonSec_logged_traits"}
+{"/rva":708304,"/size":0,"/vaddr":6443159248,"@id":"Feature_Servicing_Dcr_23_09_NonSec_logged_traits"}
 {"/rva":454916,"/size":0,"/vaddr":6442905860,"@id":"McTemplateU0pq_EtwEventWriteTransfer"}
 {"/rva":832364,"/size":0,"/vaddr":6443283308,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-profile-l1-1-0"}
 {"/rva":898000,"/size":0,"/vaddr":6443348944,"@id":"__imp_GetAncestor"}

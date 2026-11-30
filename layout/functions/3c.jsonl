@@ -8,6 +8,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":133008,"/size":16,"@id":"?Rotation@CSourceBits@@UEAA?AW4DXGI_MODE_ROTATION@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":375088,"/size":48,"@id":"?UnmarshalInterface@FtmBase@WRL@Microsoft@@UEAAJPEAUIStream@@AEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":132800,"/size":16,"@id":"?_GetEntries@?$CDXGIDeviceSubObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput6@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":173784,"/size":40,"@id":"Feature_CompatBuildInVb__private_IsEnabledDeviceUsage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174904,"/size":40,"@id":"Feature_CompatBuildInVb__private_IsEnabledDeviceUsage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":159289,"/size":18,"@id":"__imp_load_MonitorFromRect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":343805,"/size":12,"@id":"`CopySrcToStagingSurface'::`1'::dtor$1"}

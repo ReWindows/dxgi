@@ -3,12 +3,12 @@
 {"/rva":365760,"/size":0,"/vaddr":6442816704,"@id":"??1?$ComPtr@UIDCompositionVisual@@@WRL@Microsoft@@QEAA@XZ"}
 {"/rva":652904,"/size":0,"/vaddr":6443103848,"@id":"??_7CSourceBitsDIBSection@@6B@"}
 {"/rva":643848,"/size":0,"/vaddr":6443094792,"@id":"??_7_Generic_error_category@std@@6B@"}
-{"/rva":712496,"/size":0,"/vaddr":6443163440,"@id":"??_C@_0BH@MKCKCMMO@R10G10B10A2_UNORM_SRGB@"}
-{"/rva":747272,"/size":0,"/vaddr":6443198216,"@id":"??_C@_0BH@OMOHPKII@Failed?5to?5get?5root?5tag@"}
+{"/rva":712528,"/size":0,"/vaddr":6443163472,"@id":"??_C@_0BH@MKCKCMMO@R10G10B10A2_UNORM_SRGB@"}
+{"/rva":747296,"/size":0,"/vaddr":6443198240,"@id":"??_C@_0BH@OMOHPKII@Failed?5to?5get?5root?5tag@"}
 {"/rva":672176,"/size":0,"/vaddr":6443123120,"@id":"??_C@_0BM@JGIECGKA@CreateDXGIFactory2Generated@"}
-{"/rva":753032,"/size":0,"/vaddr":6443203976,"@id":"??_C@_0CH@BKGLEDLN@FindFirstFile?5failed?5for?5?$CFws?5?$FLG@"}
-{"/rva":684032,"/size":0,"/vaddr":6443134976,"@id":"??_C@_0CK@DPLOEAPE@AslpFileGetHeaderAttributesPE?5f@"}
-{"/rva":726096,"/size":0,"/vaddr":6443177040,"@id":"??_C@_0EG@BCNNGPPO@CheckMultiplaneOverlaySupportIn@"}
+{"/rva":753008,"/size":0,"/vaddr":6443203952,"@id":"??_C@_0CH@BKGLEDLN@FindFirstFile?5failed?5for?5?$CFws?5?$FLG@"}
+{"/rva":683928,"/size":0,"/vaddr":6443134872,"@id":"??_C@_0CK@DPLOEAPE@AslpFileGetHeaderAttributesPE?5f@"}
+{"/rva":726128,"/size":0,"/vaddr":6443177072,"@id":"??_C@_0EG@BCNNGPPO@CheckMultiplaneOverlaySupportIn@"}
 {"/rva":492112,"/size":0,"/vaddr":6442943056,"@id":"??_E?$CUseCountedObject@VCD3D12Resource@@@@UEAAPEAXI@Z"}
 {"/rva":33584,"/size":160,"/vaddr":6442484528,"@id":"?CreateDXGIFactoryActualImpl@@YAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":37088,"/size":0,"/vaddr":6442488032,"@id":"?FindAppRegKey@@YA_NPEBDPEADPEA_KPEA_N0I@Z"}

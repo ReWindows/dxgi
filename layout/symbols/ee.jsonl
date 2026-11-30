@@ -3,12 +3,12 @@
 {"/rva":366240,"/size":36,"/vaddr":6442817184,"@id":"??1CWriterLock@CSRWLock@@QEAA@XZ"}
 {"/rva":642776,"/size":0,"/vaddr":6443093720,"@id":"??_7?$CComObject@VCDXGIFactory@@@ATL@@6BIDXGIFactoryMedia@@@"}
 {"/rva":655648,"/size":0,"/vaddr":6443106592,"@id":"??_7?$CDelegatingUseCountedObject@VCD3D12Resource@@@@6BIDXGIResourceInternal2@@@"}
-{"/rva":731296,"/size":0,"/vaddr":6443182240,"@id":"??_C@_0BD@FJEPFPIH@AslpEnvResolveVars@"}
+{"/rva":731272,"/size":0,"/vaddr":6443182216,"@id":"??_C@_0BD@FJEPFPIH@AslpEnvResolveVars@"}
 {"/rva":669432,"/size":0,"/vaddr":6443120376,"@id":"??_C@_0BI@FNIANDGB@D3DKMTDestroyAllocation@"}
 {"/rva":667568,"/size":0,"/vaddr":6443118512,"@id":"??_C@_0BI@KPHJHNBJ@D3DKMTDestroyOutputDupl@"}
 {"/rva":667648,"/size":0,"/vaddr":6443118592,"@id":"??_C@_0BN@CGPPDHPJ@D3DKMTCheckMonitorPowerState@"}
 {"/rva":671896,"/size":0,"/vaddr":6443122840,"@id":"??_C@_0BP@PBGODMBF@D3DKMTRegisterTrimNotification@"}
-{"/rva":737040,"/size":0,"/vaddr":6443187984,"@id":"??_C@_0CA@FHIHKCPF@AslFileMappingGetFileKindDetail@"}
+{"/rva":737152,"/size":0,"/vaddr":6443188096,"@id":"??_C@_0CA@FHIHKCPF@AslFileMappingGetFileKindDetail@"}
 {"/rva":748352,"/size":0,"/vaddr":6443199296,"@id":"??_C@_0CF@LECMDEAC@Failed?5to?5allocate?5search?5path?5@"}
 {"/rva":681232,"/size":0,"/vaddr":6443132176,"@id":"??_C@_0CJ@DOCCADHP@QueryAdapterInfo?5for?5AdapterTyp@"}
 {"/rva":308400,"/size":56,"/vaddr":6442759344,"@id":"??_G_com_error@@UEAAPEAXI@Z"}
@@ -18,7 +18,7 @@
 {"/rva":505088,"/size":260,"/vaddr":6442956032,"@id":"?ReturnCreatedResource@CD3D12Device@@AEAAJJPEAUIUnknown@@PEAUIDXGISwapChainInternal@@PEAUIUseCounted2@@_NAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":311168,"/size":48,"/vaddr":6442762112,"@id":"?SetPrivateDataInterface@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput6@@@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"}
 {"/rva":859896,"/size":0,"/vaddr":6443310840,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_DXGI_eFSE_OnByDefaultWithPromotion@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_eFSE_OnByDefaultWithPromotion@@@details@3@XZ@4V453@A"}
-{"/rva":174952,"/size":180,"/vaddr":6442625896,"@id":"AslpFileGetExeWrapperAttribute"}
+{"/rva":174956,"/size":180,"/vaddr":6442625900,"@id":"AslpFileGetExeWrapperAttribute"}
 {"/procedure_size":50,"/rva":13776,"/size":50,"/vaddr":6442464720,"@id":"CMTUseCountedObject<CDXGISwapChainApplicationClass>::AddRef"}
 {"/rva":583976,"/size":76,"/vaddr":6443034920,"@id":"SdbpGetSdbFileFromInitSdbFlags"}
 {"/rva":619104,"/size":32,"/vaddr":6443070048,"@id":"SdbpUserSDBLookupCompareEntries"}

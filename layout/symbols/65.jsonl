@@ -3,10 +3,10 @@
 {"/rva":388868,"/size":12,"/vaddr":6442839812,"@id":"??1?$vector@U_D3DKMT_ADAPTERINFO@@V?$allocator@U_D3DKMT_ADAPTERINFO@@@std@@@std@@QEAA@XZ"}
 {"/rva":413212,"/size":108,"/vaddr":6442864156,"@id":"??1CETWEvent_IDXGISwapChain_ResizeTarget@@QEAA@XZ"}
 {"/rva":28232,"/size":0,"/vaddr":6442479176,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAHAAAO@@@V?$Valid@$0IIHKAAAB@@@V?$Valid@$0IIHKAAAE@@@VNoOp@@V5@V5@V5@V5@V5@V5@V5@V5@V5@V5@V5@V5@V5@V5@V5@@@VDXGIContractHrBase@@@@QEAAJXZ"}
-{"/rva":712268,"/size":0,"/vaddr":6443163212,"@id":"??_C@_02HLJNLEKG@P8@"}
-{"/rva":738456,"/size":0,"/vaddr":6443189400,"@id":"??_C@_0CD@HDIACEIF@AslStringAnsiToUnicode?5failed?5?$FL@"}
-{"/rva":745000,"/size":0,"/vaddr":6443195944,"@id":"??_C@_0CK@OOILAFO@Failed?5to?5get?5processor?5archite@"}
-{"/rva":725336,"/size":0,"/vaddr":6443176280,"@id":"??_C@_0DO@OOMNNHDP@CheckMultiplaneOverlaySupportIn@"}
+{"/rva":712300,"/size":0,"/vaddr":6443163244,"@id":"??_C@_02HLJNLEKG@P8@"}
+{"/rva":738472,"/size":0,"/vaddr":6443189416,"@id":"??_C@_0CD@HDIACEIF@AslStringAnsiToUnicode?5failed?5?$FL@"}
+{"/rva":744968,"/size":0,"/vaddr":6443195912,"@id":"??_C@_0CK@OOILAFO@Failed?5to?5get?5processor?5archite@"}
+{"/rva":725368,"/size":0,"/vaddr":6443176312,"@id":"??_C@_0DO@OOMNNHDP@CheckMultiplaneOverlaySupportIn@"}
 {"/rva":43164,"/size":0,"/vaddr":6442494108,"@id":"?CreateInstance@?$CComObject@VCDXGIOutput@@@ATL@@SAJPEAPEAV12@@Z"}
 {"/rva":424956,"/size":568,"/vaddr":6442875900,"@id":"?ExplicitSynch@CDXGISwapChain@@IEAAXI@Z"}
 {"/rva":133056,"/size":16,"/vaddr":6442584000,"@id":"?GetLockCount@CAtlModule@ATL@@UEAAJXZ"}
@@ -15,7 +15,7 @@
 {"/rva":141328,"/size":0,"/vaddr":6442592272,"@id":"?ResizeBuffers@CDXGISwapChain@@UEAAJIIIW4DXGI_FORMAT@@I@Z"}
 {"/rva":125776,"/size":32,"/vaddr":6442576720,"@id":"?_Eos@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAX_K@Z"}
 {"/rva":844480,"/size":0,"/vaddr":6443295424,"@id":"?data@?$_CComCacheData@V?$CComCreator@V?$CComCachedTearOffObject@VCDXGISwapChainDWMLegacy@@@ATL@@@ATL@@$0OOI@@ATL@@2U_ATL_CACHEDATA@2@A"}
-{"/rva":708320,"/size":0,"/vaddr":6443159264,"@id":"Feature_PerfTestCen2_logged_traits"}
+{"/rva":708304,"/size":0,"/vaddr":6443159248,"@id":"Feature_PerfTestCen2_logged_traits"}
 {"/rva":659240,"/size":0,"/vaddr":6443110184,"@id":"__imp_DeleteCriticalSection"}
 {"/rva":163593,"/size":18,"/vaddr":6442614537,"@id":"__imp_load_D3DKMTAdjustFullscreenGamma"}
 {"/rva":164777,"/size":18,"/vaddr":6442615721,"@id":"__imp_load_D3DKMTQueryVidPnExclusiveOwnership"}

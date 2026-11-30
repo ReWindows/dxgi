@@ -10,5 +10,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":165268,"/size":139,"@id":"__imp_load_XboxGetMultiplaneOverlayPriority"}
 {"/cfg_edges":[],"/instructions":[],"/rva":504326,"/size":43,"@id":"`CD3D12Device::PresentExtended'::`1'::catch$8"}
 {"/cfg_edges":[],"/instructions":[],"/rva":202240,"/size":42,"@id":"`CDXGISwapChain::PresentImplCore'::`1'::dtor$3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":173960,"/size":212,"@id":"wil_details_FeatureReporting_ReportUsageToServiceDirect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":171756,"/size":160,"@id":"wil_details_MapReportingKind"}
+{"/cfg_edges":[],"/instructions":[],"/rva":173392,"/size":212,"@id":"wil_details_FeatureReporting_ReportUsageToServiceDirect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":171760,"/size":160,"@id":"wil_details_MapReportingKind"}

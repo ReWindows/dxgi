@@ -4,10 +4,10 @@
 {"/rva":365376,"/size":64,"/vaddr":6442816320,"@id":"??0DCompositionSprite@CLazyModule@@QEAA@$$QEAU01@@Z"}
 {"/rva":412996,"/size":108,"/vaddr":6442863940,"@id":"??1CETWEvent_IDXGISwapChain_GetContainingOutput@@QEAA@XZ"}
 {"/rva":631896,"/size":0,"/vaddr":6443082840,"@id":"??_7?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@6BIDXGISwapChainTest@@@"}
-{"/rva":712160,"/size":0,"/vaddr":6443163104,"@id":"??_C@_04GMNNCPLK@AYUV@"}
+{"/rva":712192,"/size":0,"/vaddr":6443163136,"@id":"??_C@_04GMNNCPLK@AYUV@"}
 {"/rva":672704,"/size":0,"/vaddr":6443123648,"@id":"??_C@_08GLNPIFBN@io?5error@"}
-{"/rva":749848,"/size":0,"/vaddr":6443200792,"@id":"??_C@_0BF@OKGMJLIO@SdbpGetPathCustomSdb@"}
-{"/rva":681976,"/size":0,"/vaddr":6443132920,"@id":"??_C@_0BK@LKBFBMMP@QueryDListForApplication1@"}
+{"/rva":749840,"/size":0,"/vaddr":6443200784,"@id":"??_C@_0BF@OKGMJLIO@SdbpGetPathCustomSdb@"}
+{"/rva":681872,"/size":0,"/vaddr":6443132816,"@id":"??_C@_0BK@LKBFBMMP@QueryDListForApplication1@"}
 {"/rva":666344,"/size":0,"/vaddr":6443117288,"@id":"??_C@_0M@IOMKABEG@?4?4?4_STRETCH@"}
 {"/rva":732360,"/size":0,"/vaddr":6443183304,"@id":"??_C@_1BG@LEIPKKKH@?$AA?2?$AAS?$AAy?$AAs?$AAN?$AAa?$AAt?$AAi?$AAv?$AAe@"}
 {"/rva":433884,"/size":191,"/vaddr":6442884828,"@id":"?OnPrintScreen@CDXGISwapChain@@QEAAH_K@Z"}

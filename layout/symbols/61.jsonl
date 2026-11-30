@@ -3,9 +3,9 @@
 {"/rva":44400,"/size":544,"/vaddr":6442495344,"@id":"??0CDXGIFactory@@QEAA@XZ"}
 {"/rva":652152,"/size":0,"/vaddr":6443103096,"@id":"??_7?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@6BIDXGIOutputPartner@@@"}
 {"/rva":654968,"/size":0,"/vaddr":6443105912,"@id":"??_7?$CUseCountedObject@VCD3D12Fence@@@@6BIDXGIFenceInternal@@@"}
-{"/rva":719288,"/size":0,"/vaddr":6443170232,"@id":"??_C@_07DCLBNMLN@generic@"}
-{"/rva":732912,"/size":0,"/vaddr":6443183856,"@id":"??_C@_0CD@LDGCFCIP@RtlInitUnicodeStringEx?5failed?5?$FL@"}
-{"/rva":686780,"/size":0,"/vaddr":6443137724,"@id":"??_C@_13JOFGPIOO@?$AA?4@"}
+{"/rva":719320,"/size":0,"/vaddr":6443170264,"@id":"??_C@_07DCLBNMLN@generic@"}
+{"/rva":732904,"/size":0,"/vaddr":6443183848,"@id":"??_C@_0CD@LDGCFCIP@RtlInitUnicodeStringEx?5failed?5?$FL@"}
+{"/rva":686788,"/size":0,"/vaddr":6443137732,"@id":"??_C@_13JOFGPIOO@?$AA?4@"}
 {"/rva":154560,"/size":0,"/vaddr":6442605504,"@id":"??_Eout_of_range@std@@UEAAPEAXI@Z"}
 {"/rva":181312,"/size":12,"/vaddr":6442632256,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$Implements@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$ITypedEventHandler@PEAVCompositorController@Core@Composition@UI@Windows@@PEAUIInspectable@@@Foundation@Windows@@VFtmBase@23@@23@@Details@WRL@Microsoft@@W7EAAKXZ"}
 {"/rva":369028,"/size":663,"/vaddr":6442819972,"@id":"?ETWRundown@CLazyModule@@QEAAXXZ"}
@@ -16,7 +16,7 @@
 {"/rva":311884,"/size":196,"/vaddr":6442762828,"@id":"?_Reserve@?$vector@UCallbackRecord@CDestructionNotifier@@V?$allocator@UCallbackRecord@CDestructionNotifier@@@std@@@std@@IEAAX_K@Z"}
 {"/rva":541960,"/size":376,"/vaddr":6442992904,"@id":"AslStringDuplicate"}
 {"/procedure_size":1415,"/rva":55648,"/size":1415,"/vaddr":6442506592,"@id":"CDXGIFactory::SampleAdaptersWorker"}
-{"/rva":861576,"/size":0,"/vaddr":6443312520,"@id":"Feature_Servicing_Dcr_23_06_NonSec__private_reporting"}
+{"/rva":861600,"/size":0,"/vaddr":6443312544,"@id":"Feature_Servicing_Dcr_23_06_NonSec__private_reporting"}
 {"/rva":157529,"/size":12,"/vaddr":6442608473,"@id":"_XcptFilter"}
 {"/rva":897848,"/size":0,"/vaddr":6443348792,"@id":"__imp_AdjustWindowRectEx"}
 {"/rva":659216,"/size":0,"/vaddr":6443110160,"@id":"__imp_ReleaseSRWLockShared"}

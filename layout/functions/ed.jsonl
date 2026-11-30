@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":171916,"/size":32,"@id":"??$IsSequential@$0A@@CDXGISwapChain@@QEBA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":171920,"/size":32,"@id":"??$IsSequential@$0A@@CDXGISwapChain@@QEBA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":318120,"/size":180,"@id":"??$StretchScanline@$0BI@$0FH@@@YAXPEAEII0II@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":332756,"/size":240,"@id":"??0CETWEvent_IDXGIOutput_SetGammaControl@@QEAA@PEAXPEBUDXGI_GAMMA_CONTROL@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":388276,"/size":100,"@id":"??1?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@UEAA@XZ"}

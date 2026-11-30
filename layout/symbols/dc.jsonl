@@ -6,9 +6,9 @@
 {"/rva":847552,"/size":0,"/vaddr":6443298496,"@id":"?g_pfnThrowResultException@details@wil@@3P6AXAEBUFailureInfo@2@@ZEA"}
 {"/rva":861208,"/size":0,"/vaddr":6443312152,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_DXGIOnDDisplay@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_DXGIOnDDisplay@@@details@3@XZ@4V453@A"}
 {"/rva":626244,"/size":1260,"/vaddr":6443077188,"@id":"AslPathIsTemporaryInternetFile"}
-{"/rva":708320,"/size":0,"/vaddr":6443159264,"@id":"Feature_Servicing_Dcr_24_04_NonSec_logged_traits"}
-{"/rva":861368,"/size":0,"/vaddr":6443312312,"@id":"Feature_TestConfVar__private_reporting"}
-{"/rva":721312,"/size":0,"/vaddr":6443172256,"@id":"IDXGISwapChainPartner_SetColorSpace_Stop"}
+{"/rva":708304,"/size":0,"/vaddr":6443159248,"@id":"Feature_Servicing_Dcr_24_04_NonSec_logged_traits"}
+{"/rva":861520,"/size":0,"/vaddr":6443312464,"@id":"Feature_TestConfVar__private_reporting"}
+{"/rva":721344,"/size":0,"/vaddr":6443172288,"@id":"IDXGISwapChainPartner_SetColorSpace_Stop"}
 {"/procedure_size":101,"/rva":555164,"/size":101,"/vaddr":6443006108,"@id":"RtlUnicodeStringValidateDestWorker"}
 {"/rva":824760,"/size":0,"/vaddr":6443275704,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_rtcore_gdi_object_l1_1_0_dll"}
 {"/procedure_size":16,"/rva":490086,"/size":16,"/vaddr":6442941030,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$4"}

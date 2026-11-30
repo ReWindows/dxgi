@@ -1,8 +1,8 @@
 {"/rva":315904,"/size":0,"/vaddr":6442766848,"@id":"??$Sample@$0FH@@@YAXPEAEPEAM@Z"}
 {"/rva":135588,"/size":0,"/vaddr":6442586532,"@id":"??1HybridInfo@CDXGISwapChain@@QEAA@XZ"}
-{"/rva":711544,"/size":0,"/vaddr":6443162488,"@id":"??_C@_08BLCNBBC@A8_UNORM@"}
-{"/rva":683592,"/size":0,"/vaddr":6443134536,"@id":"??_C@_0CF@FHOJMFII@AslpPathWildcardPeekNode?5failed@"}
-{"/rva":683888,"/size":0,"/vaddr":6443134832,"@id":"??_C@_0CJ@NLHCGEFK@AslpFileGetVersionAttributes?5fa@"}
+{"/rva":711576,"/size":0,"/vaddr":6443162520,"@id":"??_C@_08BLCNBBC@A8_UNORM@"}
+{"/rva":683528,"/size":0,"/vaddr":6443134472,"@id":"??_C@_0CF@FHOJMFII@AslpPathWildcardPeekNode?5failed@"}
+{"/rva":683880,"/size":0,"/vaddr":6443134824,"@id":"??_C@_0CJ@NLHCGEFK@AslpFileGetVersionAttributes?5fa@"}
 {"/rva":670352,"/size":0,"/vaddr":6443121296,"@id":"??_C@_0CM@GCOOPFAM@D3DKMTGetContextInProcessSchedu@"}
 {"/rva":367428,"/size":227,"/vaddr":6442818372,"@id":"?CheckDxgiDebugDll@@YAXXZ"}
 {"/rva":70928,"/size":0,"/vaddr":6442521872,"@id":"?CheckInterfaceSupport@CDXGIAdapter@@UEAAJAEBU_GUID@@PEAT_LARGE_INTEGER@@@Z"}
@@ -12,8 +12,8 @@
 {"/rva":361088,"/size":210,"/vaddr":6442812032,"@id":"?_Reallocate@?$vector@UGpuPreferenceAdapterInfo@@V?$allocator@UGpuPreferenceAdapterInfo@@@std@@@std@@IEAAX_K@Z"}
 {"/rva":558952,"/size":1188,"/vaddr":6443009896,"@id":"AslFileAllocAndGetAttributes"}
 {"/procedure_size":45,"/rva":413980,"/size":45,"/vaddr":6442864924,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,`CDXGISwapChain::SetDestSize'::`2'::SAPIETWHelper>::operator long"}
-{"/rva":708320,"/size":0,"/vaddr":6443159264,"@id":"Feature_Servicing_Dcr_24_06_NonSec_logged_traits"}
-{"/rva":719416,"/size":0,"/vaddr":6443170360,"@id":"IDXGIOutput_SetGammaControl_Stop"}
+{"/rva":708304,"/size":0,"/vaddr":6443159248,"@id":"Feature_Servicing_Dcr_24_06_NonSec_logged_traits"}
+{"/rva":719448,"/size":0,"/vaddr":6443170392,"@id":"IDXGIOutput_SetGammaControl_Stop"}
 {"/rva":411768,"/size":172,"/vaddr":6442862712,"@id":"McTemplateU0ptqqq_EtwEventWriteTransfer"}
 {"/rva":617360,"/size":320,"/vaddr":6443068304,"@id":"SdbpGetPathAppraiser"}
 {"/rva":824792,"/size":0,"/vaddr":6443275736,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_rtcore_gdi_rgn_l1_1_0_dll"}

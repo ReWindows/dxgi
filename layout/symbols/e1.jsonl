@@ -4,10 +4,10 @@
 {"/rva":21732,"/size":0,"/vaddr":6442472676,"@id":"??4?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAB@@@V?$Valid@$0IIHKAAAE@@@VNoOp@@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@@@VDXGIContractHrBase@@@@QEAA?AV0@J@Z"}
 {"/rva":654584,"/size":0,"/vaddr":6443105528,"@id":"??_7?$CComObject@VCDXGILightweightDevice@@@ATL@@6BIDXGILightweightDevice@@@"}
 {"/rva":654464,"/size":0,"/vaddr":6443105408,"@id":"??_7IDXGILightweightDevice@@6B@"}
-{"/rva":731992,"/size":0,"/vaddr":6443182936,"@id":"??_C@_0BM@PIJDJEI@Failed?5to?5open?5reg?5key?5?$FL?$CFx?$FN@"}
-{"/rva":711760,"/size":0,"/vaddr":6443162704,"@id":"??_C@_0P@GNEOLEDB@BC3_UNORM_SRGB@"}
+{"/rva":731896,"/size":0,"/vaddr":6443182840,"@id":"??_C@_0BM@PIJDJEI@Failed?5to?5open?5reg?5key?5?$FL?$CFx?$FN@"}
+{"/rva":711792,"/size":0,"/vaddr":6443162736,"@id":"??_C@_0P@GNEOLEDB@BC3_UNORM_SRGB@"}
 {"/rva":668936,"/size":0,"/vaddr":6443119880,"@id":"??_C@_1BK@CKNJELDA@?$AAs?$AAe?$AAt?$AAu?$AAp?$AAa?$AAp?$AAi?$AA?4?$AAd?$AAl?$AAl@"}
-{"/rva":740016,"/size":0,"/vaddr":6443190960,"@id":"??_C@_1II@GHBLLJNI@?$AA?2?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo@"}
+{"/rva":740000,"/size":0,"/vaddr":6443190944,"@id":"??_C@_1II@GHBLLJNI@?$AA?2?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo@"}
 {"/rva":284704,"/size":0,"/vaddr":6442735648,"@id":"??_Eerror_category@std@@UEAAPEAXI@Z"}
 {"/rva":394208,"/size":432,"/vaddr":6442845152,"@id":"?CreateSwapChain@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC@@PEAPEAUIDXGISwapChain@@@Z"}
 {"/rva":132272,"/size":0,"/vaddr":6442583216,"@id":"?FlushDeletion@CD3D12Device@@UEAAXPEAUIDXGIResource@@PEBQEAU2@IW4DXGI_INTERNAL_FLUSH_DELETION_REASON@@@Z"}
@@ -20,8 +20,8 @@
 {"/rva":861224,"/size":0,"/vaddr":6443312168,"@id":"?g_pfnRtlDisownModuleHeapAllocation@details@wil@@3P6AJPEAX0@ZEA"}
 {"/rva":80256,"/size":112,"/vaddr":6442531200,"@id":"?push_back@heap_buffer@details_abi@wil@@QEAA_NPEBX_K@Z"}
 {"/rva":623512,"/size":676,"/vaddr":6443074456,"@id":"AslPathBuildSignatureForDirectoryFileLongpath"}
-{"/rva":856528,"/size":0,"/vaddr":6443307472,"@id":"Feature_Servicing_Dcr_23_12_NonSec__private_featureState"}
-{"/rva":648920,"/size":0,"/vaddr":6443099864,"@id":"Feature_Standalone_24_10_NonSec__private_requiresFeatures"}
+{"/rva":856544,"/size":0,"/vaddr":6443307488,"@id":"Feature_Servicing_Dcr_23_12_NonSec__private_featureState"}
+{"/rva":649008,"/size":0,"/vaddr":6443099952,"@id":"Feature_Standalone_24_10_NonSec__private_requiresFeatures"}
 {"/rva":456792,"/size":144,"/vaddr":6442907736,"@id":"McTemplateU0puPR1_EtwEventWriteTransfer"}
 {"/rva":180196,"/size":296,"/vaddr":6442631140,"@id":"SdbpCheckUptoStringVersion"}
 {"/rva":668216,"/size":0,"/vaddr":6443119160,"@id":"_GUID_9b7e4c8f_342c_4106_a19f_4f2704f689f0"}

@@ -13,4 +13,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":158515,"/size":21,"@id":"__imp_load_DwmpDxGetWindowSharedSurface"}
 {"/cfg_edges":[],"/instructions":[],"/rva":353099,"/size":12,"@id":"`CDXGIOutput::GetDisplaySurfaceDataForDIB'::`1'::dtor$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":195944,"/size":12,"@id":"`CDXGISwapChain::DestroyFocusProxyWindow'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":174484,"/size":332,"@id":"wil_details_GetCurrentFeatureEnabledState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":173916,"/size":332,"@id":"wil_details_GetCurrentFeatureEnabledState"}
