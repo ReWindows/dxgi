@@ -1,9 +1,9 @@
 {"/rva":316208,"/size":0,"/vaddr":6442767152,"@id":"??$Sample@$0BM@@@YAXPEAEPEAM@Z"}
 {"/rva":667720,"/size":0,"/vaddr":6443118664,"@id":"??_C@_0BK@DCIDCCLM@D3DKMTDestroyDCFromMemory@"}
-{"/rva":745888,"/size":0,"/vaddr":6443196832,"@id":"??_C@_0BM@HFKENLAH@Unknown?5registry?5value?5type@"}
+{"/rva":745920,"/size":0,"/vaddr":6443196864,"@id":"??_C@_0BM@HFKENLAH@Unknown?5registry?5value?5type@"}
 {"/rva":683288,"/size":0,"/vaddr":6443134232,"@id":"??_C@_0CI@MCFPLDAO@RtlFormatCurrentUserKeyPath?5fai@"}
-{"/rva":712192,"/size":0,"/vaddr":6443163136,"@id":"??_C@_0M@EIENNJIE@R32G32_UINT@"}
-{"/rva":730816,"/size":0,"/vaddr":6443181760,"@id":"??_C@_1CO@KLBOBOJN@?$AA_?$AA_?$AAD?$AA3?$AAD?$AAV?$AAi?$AAs?$AAu?$AAa?$AAl?$AAP?$AAr?$AAo?$AAx@"}
+{"/rva":712208,"/size":0,"/vaddr":6443163152,"@id":"??_C@_0M@EIENNJIE@R32G32_UINT@"}
+{"/rva":730832,"/size":0,"/vaddr":6443181776,"@id":"??_C@_1CO@KLBOBOJN@?$AA_?$AA_?$AAD?$AA3?$AAD?$AAV?$AAi?$AAs?$AAu?$AAa?$AAl?$AAP?$AAr?$AAo?$AAx@"}
 {"/rva":358592,"/size":0,"/vaddr":6442809536,"@id":"?QueryInterface@?$CDXGIIUnknownNotifier@VCDXGISwapChain@@VCDXGIFactory@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":137888,"/size":0,"/vaddr":6442588832,"@id":"?Release@?$CDXGIIUnknownNotifier@VCDXGISwapChain@@VCDXGIFactory@@@@UEAAKXZ"}
 {"/rva":82856,"/size":0,"/vaddr":6442533800,"@id":"?TryGetPointer@SemaphoreValue@details_abi@wil@@SAJPEBGPEAPEAX@Z"}
@@ -11,6 +11,6 @@
 {"/procedure_size":183,"/rva":14584,"/size":183,"/vaddr":6442465528,"@id":"CDXGIEnumeratedMode::CDXGIEnumeratedMode"}
 {"/procedure_size":108,"/rva":6092,"/size":108,"/vaddr":6442457036,"@id":"CDXGISwapChain::IsValidSwapChainColorSpace"}
 {"/procedure_size":45,"/rva":414332,"/size":45,"/vaddr":6442865276,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,`CDXGISwapChain::GetMatrixTransform'::`2'::SAPIETWHelper>::operator long"}
-{"/rva":721256,"/size":0,"/vaddr":6443172200,"@id":"EventResizeBuffersStop"}
+{"/rva":721272,"/size":0,"/vaddr":6443172216,"@id":"EventResizeBuffersStop"}
 {"/rva":898064,"/size":0,"/vaddr":6443349008,"@id":"__imp_GetWindowLongPtrA"}
 {"/procedure_size":40,"/rva":364586,"/size":40,"/vaddr":6442815530,"@id":"`std::_Hash<std::_Umap_traits<HWND__ *,CLazyModule::DCompositionInfo,std::_Uhash_compare<HWND__ *,std::hash<HWND__ *>,std::equal_to<HWND__ *> >,std::allocator<std::pair<HWND__ * const,CLazyModule::DCompositionInfo> >,0> >::_Insert<std::pair<HWND__ * const,CLazyModule::DCompositionInfo> &,std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<HWND__ * const,CLazyModule::DCompositionInfo> > > > >'::`1'::catch$0"}

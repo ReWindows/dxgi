@@ -1,8 +1,8 @@
 {"/rva":321392,"/size":276,"/vaddr":6442772336,"@id":"??$StretchScanline@$0FL@$0FL@@@YAXPEAEII0II@Z"}
 {"/rva":106976,"/size":0,"/vaddr":6442557920,"@id":"??1?$CComPtr@VIWarpPrivateAPI@@@ATL@@QEAA@XZ"}
 {"/rva":643200,"/size":0,"/vaddr":6443094144,"@id":"??_7?$CComObject@VCDXGIAdapter@@@ATL@@6BIDXGIAdapterDWM@@@"}
-{"/rva":739944,"/size":0,"/vaddr":6443190888,"@id":"??_C@_0BE@CENIDAKN@AslpFileGetChecksum@"}
-{"/rva":710288,"/size":0,"/vaddr":6443161232,"@id":"??_C@_1CO@KPOKBNLL@?$AAC?$AAa?$AAp?$AAa?$AAb?$AAi?$AAl?$AAi?$AAt?$AAy?$AAA?$AAl?$AAw?$AAa?$AAy@"}
+{"/rva":739968,"/size":0,"/vaddr":6443190912,"@id":"??_C@_0BE@CENIDAKN@AslpFileGetChecksum@"}
+{"/rva":710304,"/size":0,"/vaddr":6443161248,"@id":"??_C@_1CO@KPOKBNLL@?$AAC?$AAa?$AAp?$AAa?$AAb?$AAi?$AAl?$AAi?$AAt?$AAy?$AAA?$AAl?$AAw?$AAa?$AAy@"}
 {"/rva":507792,"/size":68,"/vaddr":6442958736,"@id":"?CreateSharedHandle@CD3D12Fence@@UEAAJPEBU_SECURITY_ATTRIBUTES@@KPEBGPEAPEAX@Z"}
 {"/rva":125888,"/size":76,"/vaddr":6442576832,"@id":"?EnsureRemoteCachedResultIsUptodate@@YAXXZ"}
 {"/rva":288408,"/size":0,"/vaddr":6442739352,"@id":"?InternalRelease@?$ComPtr@UICompositionTargetHostPartner@Composition@UI@Windows@@@WRL@Microsoft@@IEAAKXZ"}
@@ -20,12 +20,12 @@
 {"/rva":313776,"/size":168,"/vaddr":6442764720,"@id":"McTemplateU0ppqpt_EtwEventWriteTransfer"}
 {"/rva":591360,"/size":784,"/vaddr":6443042304,"@id":"SdbpCheckMatchingFiles"}
 {"/rva":622628,"/size":352,"/vaddr":6443073572,"@id":"SdbpGetNextIndexedRecord"}
-{"/rva":832200,"/size":0,"/vaddr":6443283144,"@id":"__IMPORT_DESCRIPTOR_ntdll"}
-{"/rva":832880,"/size":0,"/vaddr":6443283824,"@id":"__NULL_IMPORT_DESCRIPTOR"}
+{"/rva":832232,"/size":0,"/vaddr":6443283176,"@id":"__IMPORT_DESCRIPTOR_ntdll"}
+{"/rva":832912,"/size":0,"/vaddr":6443283856,"@id":"__NULL_IMPORT_DESCRIPTOR"}
 {"/rva":897056,"/size":0,"/vaddr":6443348000,"@id":"__imp_GetCurrentApplicationUserModelId"}
 {"/rva":658864,"/size":0,"/vaddr":6443109808,"@id":"__imp_GetModuleFileNameA"}
 {"/rva":162935,"/size":0,"/vaddr":6442613879,"@id":"__tailMerge_ext_ms_win_rtcore_ntuser_dpi_l1_1_0_dll"}
-{"/rva":708432,"/size":0,"/vaddr":6443159376,"@id":"__xmm@00000001000000010000000100000001"}
+{"/rva":708448,"/size":0,"/vaddr":6443159392,"@id":"__xmm@00000001000000010000000100000001"}
 {"/procedure_size":12,"/rva":197711,"/size":12,"/vaddr":6442648655,"@id":"`CDXGIFactory::FinalConstruct'::`1'::dtor$2"}
 {"/procedure_size":57,"/rva":345378,"/size":57,"/vaddr":6442796322,"@id":"`CDXGIOutput::DuplicateOutputInternal'::`1'::catch$3"}
 {"/procedure_size":12,"/rva":409462,"/size":12,"/vaddr":6442860406,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGIIndirectSwapChain>::SetPrivateDataHelper'::`1'::dtor$3"}

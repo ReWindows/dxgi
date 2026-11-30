@@ -1,12 +1,12 @@
 {"/rva":324460,"/size":0,"/vaddr":6442775404,"@id":"??$StretchScanline@$0FJ@$0FI@@@YAXPEAEII0II@Z"}
 {"/rva":53180,"/size":0,"/vaddr":6442504124,"@id":"??$_Sort@PEAUSAdapterDesc@@_J@std@@YAXPEAUSAdapterDesc@@0_J@Z"}
 {"/rva":669104,"/size":0,"/vaddr":6443120048,"@id":"??_C@_0BC@JCGNABJD@D3D11CreateDevice@"}
-{"/rva":751336,"/size":0,"/vaddr":6443202280,"@id":"??_C@_0BE@MNHDHJED@SdbGetPathCustomSdb@"}
+{"/rva":751368,"/size":0,"/vaddr":6443202312,"@id":"??_C@_0BE@MNHDHJED@SdbGetPathCustomSdb@"}
 {"/rva":671288,"/size":0,"/vaddr":6443122232,"@id":"??_C@_0BO@KINNAICC@D3DKMTUpdateGpuVirtualAddress@"}
-{"/rva":745920,"/size":0,"/vaddr":6443196864,"@id":"??_C@_0CC@LIDIMCMP@Failed?5to?5construct?5full?5key?5pa@"}
-{"/rva":685112,"/size":0,"/vaddr":6443136056,"@id":"??_C@_0CI@DAKONIPI@AslpFileGetVersionBlockFromReso@"}
-{"/rva":731544,"/size":0,"/vaddr":6443182488,"@id":"??_C@_0DO@NADKGCLI@RegOpenKeyExW?5failed?5to?5open?5DX@"}
-{"/rva":736832,"/size":0,"/vaddr":6443187776,"@id":"??_C@_0EI@JIJOEHKO@AslPathCleanUstr?5failed?5with?5so@"}
+{"/rva":745952,"/size":0,"/vaddr":6443196896,"@id":"??_C@_0CC@LIDIMCMP@Failed?5to?5construct?5full?5key?5pa@"}
+{"/rva":684888,"/size":0,"/vaddr":6443135832,"@id":"??_C@_0CI@DAKONIPI@AslpFileGetVersionBlockFromReso@"}
+{"/rva":731560,"/size":0,"/vaddr":6443182504,"@id":"??_C@_0DO@NADKGCLI@RegOpenKeyExW?5failed?5to?5open?5DX@"}
+{"/rva":736736,"/size":0,"/vaddr":6443187680,"@id":"??_C@_0EI@JIJOEHKO@AslPathCleanUstr?5failed?5with?5so@"}
 {"/rva":417592,"/size":52,"/vaddr":6442868536,"@id":"?CheckMonitorPowerAndVidPnOwnership@CDXGISwapChain@@QEAAJXZ"}
 {"/rva":469336,"/size":645,"/vaddr":6442920280,"@id":"?Create@CDXGIIndirectSwapChain@@AEAAXPEBU_SECURITY_ATTRIBUTES@@KPEBGKPEAPEAUIDXGIResource@@PEAX@Z"}
 {"/rva":393868,"/size":595,"/vaddr":6442844812,"@id":"?CreateOutputFromHandle@CDXGIFactory@@QEAAJPEAUIUnknown@@PEAXPEAPEAUIDXGIOutput@@@Z"}
@@ -29,4 +29,4 @@
 {"/procedure_size":12,"/rva":198750,"/size":12,"/vaddr":6442649694,"@id":"`std::_List_buy<std::pair<SGuid const ,CPrivateData>,std::allocator<std::pair<SGuid const ,CPrivateData> > >::_Buynode<std::pair<_GUID,CPrivateData> >'::`1'::dtor$0"}
 {"/procedure_size":12,"/rva":202328,"/size":12,"/vaddr":6442653272,"@id":"`wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData>::Acquire'::`1'::dtor$0"}
 {"/rva":847504,"/size":0,"/vaddr":6443298448,"@id":"g_wil_details_pfnRtlRegisterFeatureConfigurationChangeNotification"}
-{"/rva":826720,"/size":0,"/vaddr":6443277664,"@id":"ext-ms-win-ntuser-keyboard-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":826752,"/size":0,"/vaddr":6443277696,"@id":"ext-ms-win-ntuser-keyboard-l1-1-0_NULL_THUNK_DATA_DLN"}

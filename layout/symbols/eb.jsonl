@@ -2,9 +2,9 @@
 {"/rva":466760,"/size":80,"/vaddr":6442917704,"@id":"??0?$CComObject@VCDXGILightweightDevice@@@ATL@@QEAA@PEAX@Z"}
 {"/rva":333940,"/size":114,"/vaddr":6442784884,"@id":"??0CSourceBitsExistingDXGISurface@@QEAA@PEAUIDXGIResource@@W4DXGI_MODE_ROTATION@@@Z"}
 {"/rva":642704,"/size":0,"/vaddr":6443093648,"@id":"??_7?$CComObject@VCDXGIFactory@@@ATL@@6BIDXGIFactoryDWM2@@@"}
-{"/rva":713968,"/size":0,"/vaddr":6443164912,"@id":"??_C@_09GFJOJLAD@L16_UNORM@"}
-{"/rva":736608,"/size":0,"/vaddr":6443187552,"@id":"??_C@_0BH@EEDNJH@AslStringAnsiToUnicode@"}
-{"/rva":724760,"/size":0,"/vaddr":6443175704,"@id":"??_C@_0CA@FDPHJDKL@D3DKMTGetCachedHybridQueryValue@"}
+{"/rva":713984,"/size":0,"/vaddr":6443164928,"@id":"??_C@_09GFJOJLAD@L16_UNORM@"}
+{"/rva":736568,"/size":0,"/vaddr":6443187512,"@id":"??_C@_0BH@EEDNJH@AslStringAnsiToUnicode@"}
+{"/rva":724776,"/size":0,"/vaddr":6443175720,"@id":"??_C@_0CA@FDPHJDKL@D3DKMTGetCachedHybridQueryValue@"}
 {"/rva":666720,"/size":0,"/vaddr":6443117664,"@id":"??_C@_0CD@BBMPCDPI@D3DKMTGetSharedResourceAdapterL@"}
 {"/rva":30100,"/size":56,"/vaddr":6442481044,"@id":"?NotifyAll@NotificationRegistry@@QEBAXXZ"}
 {"/rva":504800,"/size":32,"/vaddr":6442955744,"@id":"?Release@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@UEAAKXZ"}
@@ -17,10 +17,10 @@
 {"/rva":679448,"/size":0,"/vaddr":6443130392,"@id":"EventCreateAdapter"}
 {"/rva":411964,"/size":156,"/vaddr":6442862908,"@id":"McTemplateU0pqqZRZR_EtwEventWriteTransfer"}
 {"/rva":456956,"/size":188,"/vaddr":6442907900,"@id":"McTemplateU0ptpppuq_EtwEventWriteTransfer"}
-{"/rva":709528,"/size":0,"/vaddr":6443160472,"@id":"_GUID_a8be2ac4_199f_4946_b331_79599fb98de7"}
+{"/rva":709544,"/size":0,"/vaddr":6443160488,"@id":"_GUID_a8be2ac4_199f_4946_b331_79599fb98de7"}
 {"/rva":897592,"/size":0,"/vaddr":6443348536,"@id":"__imp_LoadIconA"}
 {"/rva":660688,"/size":0,"/vaddr":6443111632,"@id":"__imp_RtlCaptureContext"}
 {"/rva":659560,"/size":0,"/vaddr":6443110504,"@id":"__imp_WaitForThreadpoolWaitCallbacks"}
-{"/rva":753936,"/size":0,"/vaddr":6443204880,"@id":"__xmm@00000000000000000000000000000004"}
+{"/rva":753968,"/size":0,"/vaddr":6443204912,"@id":"__xmm@00000000000000000000000000000004"}
 {"/procedure_size":16,"/rva":490454,"/size":16,"/vaddr":6442941398,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$5"}
 {"/procedure_size":27,"/rva":494594,"/size":27,"/vaddr":6442945538,"@id":"`CD3D12Device::CreateFence'::`1'::catch$5"}

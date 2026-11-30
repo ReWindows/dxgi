@@ -1,12 +1,12 @@
 {"/rva":510808,"/size":292,"/vaddr":6442961752,"@id":"??$DirectXDatabaseAccessError@_NHAEAJAEAPEBGIAEAPEBGW4DX_DB_SOURCE@@@DirectXDatabaseHelperTelemetry@@SAX$$QEA_N$$QEAHAEAJAEAPEBG$$QEAI3$$QEAW4DX_DB_SOURCE@@@Z"}
-{"/rva":752792,"/size":0,"/vaddr":6443203736,"@id":"??_C@_0BB@CFJJBGKD@SdbGetEntryFlags@"}
-{"/rva":712328,"/size":0,"/vaddr":6443163272,"@id":"??_C@_0BF@EMHOOJAB@R10G10B10A2_TYPELESS@"}
+{"/rva":752824,"/size":0,"/vaddr":6443203768,"@id":"??_C@_0BB@CFJJBGKD@SdbGetEntryFlags@"}
+{"/rva":712344,"/size":0,"/vaddr":6443163288,"@id":"??_C@_0BF@EMHOOJAB@R10G10B10A2_TYPELESS@"}
 {"/rva":684712,"/size":0,"/vaddr":6443135656,"@id":"??_C@_0BL@FACOOBH@Version?5block?5out?5of?5range@"}
-{"/rva":751496,"/size":0,"/vaddr":6443202440,"@id":"??_C@_0CB@HAJBCKAO@Failed?5to?5get?5database?5type?5?$FL?$CFx@"}
+{"/rva":751528,"/size":0,"/vaddr":6443202472,"@id":"??_C@_0CB@HAJBCKAO@Failed?5to?5get?5database?5type?5?$FL?$CFx@"}
 {"/rva":666776,"/size":0,"/vaddr":6443117720,"@id":"??_C@_0DD@GONHIDAN@SOFTWARE?2Microsoft?2Windows?2Curr@"}
 {"/rva":671504,"/size":0,"/vaddr":6443122448,"@id":"??_C@_0M@ELMKLKEM@D3DKMTLock2@"}
-{"/rva":739008,"/size":0,"/vaddr":6443189952,"@id":"??_C@_1DE@NNMFAEGC@?$AA?2?$AAS?$AAt?$AAr?$AAi?$AAn?$AAg?$AAF?$AAi?$AAl?$AAe?$AAI?$AAn?$AAf?$AAo@"}
-{"/rva":731696,"/size":0,"/vaddr":6443182640,"@id":"??_C@_1FI@NFHHBBKK@?$AA?$CF?$AA0?$AA8?$AAI?$AA3?$AA2?$AAx?$AA?7?$AA?$CF?$AA0?$AA1?$AA6?$AAI?$AA6?$AA4@"}
+{"/rva":739240,"/size":0,"/vaddr":6443190184,"@id":"??_C@_1DE@NNMFAEGC@?$AA?2?$AAS?$AAt?$AAr?$AAi?$AAn?$AAg?$AAF?$AAi?$AAl?$AAe?$AAI?$AAn?$AAf?$AAo@"}
+{"/rva":731712,"/size":0,"/vaddr":6443182656,"@id":"??_C@_1FI@NFHHBBKK@?$AA?$CF?$AA0?$AA8?$AAI?$AA3?$AA2?$AAx?$AA?7?$AA?$CF?$AA0?$AA1?$AA6?$AAI?$AA6?$AA4@"}
 {"/rva":336672,"/size":128,"/vaddr":6442787616,"@id":"?CloserDMF@?$CCloserDMF@$01@@UEBA_NAEBVCDXGIModeDesc@@0@Z"}
 {"/rva":500000,"/size":64,"/vaddr":6442950944,"@id":"?GetGammaCaps@CD3D12Device@@UEAAJPEAUDXGI_GAMMA_CONTROL_CAPABILITIES@@@Z"}
 {"/rva":430800,"/size":308,"/vaddr":6442881744,"@id":"?GetMatrixTransform@CDXGISwapChain@@UEAAJPEAUDXGI_MATRIX_3X2_F@@@Z"}
@@ -17,7 +17,7 @@
 {"/rva":856656,"/size":0,"/vaddr":6443307600,"@id":"Feature_CompatBuildInVb__private_featureState"}
 {"/rva":455384,"/size":156,"/vaddr":6442906328,"@id":"McTemplateU0pqpp_EtwEventWriteTransfer"}
 {"/rva":681464,"/size":0,"/vaddr":6443132408,"@id":"_GUID_0adf7d52_929c_4e61_addb_ffed30de66ef"}
-{"/rva":832780,"/size":0,"/vaddr":6443283724,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-file-l1-1-0"}
+{"/rva":832812,"/size":0,"/vaddr":6443283756,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-file-l1-1-0"}
 {"/rva":658680,"/size":0,"/vaddr":6443109624,"@id":"__imp_GetFileSize"}
 {"/rva":658720,"/size":0,"/vaddr":6443109664,"@id":"__imp_GetHandleInformation"}
 {"/rva":166107,"/size":18,"/vaddr":6442617051,"@id":"__imp_load_GetPackageFamilyName"}

@@ -1,11 +1,11 @@
 {"/rva":511440,"/size":320,"/vaddr":6442962384,"@id":"??$Write@U?$_tlgWrapperByVal@$00@@U1@U?$_tlgWrapperByVal@$03@@U?$_tlgWrapSz@G@@U2@U3@U2@U?$_tlgWrapperByVal@$07@@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$00@@3AEBU?$_tlgWrapperByVal@$03@@AEBU?$_tlgWrapSz@G@@454AEBU?$_tlgWrapperByVal@$07@@@Z"}
 {"/rva":106976,"/size":48,"/vaddr":6442557920,"@id":"??1?$CComQIPtr@UIDXGIResourceInternal@@$1?_GUID_79d2046c_22ef_451b_9e74_2245d9c760ea@@3U__s_GUID@@B@ATL@@QEAA@XZ"}
-{"/rva":739536,"/size":0,"/vaddr":6443190480,"@id":"??_C@_04MBIOBMOF@?4ps4@"}
-{"/rva":714108,"/size":0,"/vaddr":6443165052,"@id":"??_C@_04MCDDAEBE@V408@"}
-{"/rva":714640,"/size":0,"/vaddr":6443165584,"@id":"??_C@_0BE@JKNEJPPI@ASTC_8X6_UNORM_SRGB@"}
+{"/rva":739668,"/size":0,"/vaddr":6443190612,"@id":"??_C@_04MBIOBMOF@?4ps4@"}
+{"/rva":714124,"/size":0,"/vaddr":6443165068,"@id":"??_C@_04MCDDAEBE@V408@"}
+{"/rva":714656,"/size":0,"/vaddr":6443165600,"@id":"??_C@_0BE@JKNEJPPI@ASTC_8X6_UNORM_SRGB@"}
 {"/rva":667752,"/size":0,"/vaddr":6443118696,"@id":"??_C@_0BJ@FJOLBEPH@D3DKMTCreateDCFromMemory@"}
-{"/rva":723488,"/size":0,"/vaddr":6443174432,"@id":"??_C@_0CI@KBIHEJNJ@D3D11CreateDeviceExternalImplem@"}
-{"/rva":713232,"/size":0,"/vaddr":6443164176,"@id":"??_C@_0N@EEACABID@BC3_TYPELESS@"}
+{"/rva":723504,"/size":0,"/vaddr":6443174448,"@id":"??_C@_0CI@KBIHEJNJ@D3D11CreateDeviceExternalImplem@"}
+{"/rva":713248,"/size":0,"/vaddr":6443164192,"@id":"??_C@_0N@EEACABID@BC3_TYPELESS@"}
 {"/rva":185728,"/size":16,"/vaddr":6442636672,"@id":"?AddRef@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@WBI@EAAKXZ"}
 {"/rva":182752,"/size":16,"/vaddr":6442633696,"@id":"?AddRef@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@W7EAAKXZ"}
 {"/rva":403312,"/size":0,"/vaddr":6442854256,"@id":"?GetDevice@?$CDXGIUseCountedDeviceSubObjectImpl@UIDXGIIndirectSwapChain@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"}

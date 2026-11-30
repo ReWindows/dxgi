@@ -1,7 +1,7 @@
 {"/rva":317020,"/size":148,"/vaddr":6442767964,"@id":"??$StretchScanline@$09$0FF@@@YAXPEAEII0II@Z"}
 {"/rva":655264,"/size":0,"/vaddr":6443106208,"@id":"??_7?$CUseCountedObject@VCD3D12Resource@@@@6BIDXGIResource1@@@"}
-{"/rva":687896,"/size":0,"/vaddr":6443138840,"@id":"??_C@_0CM@KNENAJOM@Failed?5to?5find?5Attribute?5to?5use@"}
-{"/rva":751984,"/size":0,"/vaddr":6443202928,"@id":"??_C@_0CP@NDDLDDHN@Failed?5to?5get?5an?5index?5for?5tag?5@"}
+{"/rva":687912,"/size":0,"/vaddr":6443138856,"@id":"??_C@_0CM@KNENAJOM@Failed?5to?5find?5Attribute?5to?5use@"}
+{"/rva":752016,"/size":0,"/vaddr":6443202960,"@id":"??_C@_0CP@NDDLDDHN@Failed?5to?5get?5an?5index?5for?5tag?5@"}
 {"/rva":678136,"/size":0,"/vaddr":6443129080,"@id":"??_C@_1CK@CBPMMHFK@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAm?$AAf?$AA?9?$AAp?$AAa?$AAl?$AA?9?$AAl@"}
 {"/rva":181328,"/size":0,"/vaddr":6442632272,"@id":"?AddRef@?$CComObject@VCDXGIAdapter@@@ATL@@W7EAAKXZ"}
 {"/rva":459648,"/size":144,"/vaddr":6442910592,"@id":"?GetFrontBufferRenderingCapability@CDXGISwapChain@@UEAA?AW4DXGI_FRONT_BUFFER_RENDERING_CAPABILITY@@XZ"}
@@ -10,8 +10,8 @@
 {"/rva":291592,"/size":72,"/vaddr":6442742536,"@id":"?ReportFailure_Hr@details@wil@@YAXPEAXIPEBD110W4FailureType@2@J@Z"}
 {"/rva":21988,"/size":0,"/vaddr":6442472932,"@id":"?ValidFlipFormat@@YA_NW4DXGI_FORMAT@@@Z"}
 {"/rva":86760,"/size":104,"/vaddr":6442537704,"@id":"?reset@?$unique_storage@U?$resource_policy@PEAU_TP_TIMER@@P6AXPEAU1@@Z$1?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAAXPEAU_TP_TIMER@@@Z"}
-{"/rva":721336,"/size":0,"/vaddr":6443172280,"@id":"EventPresentStop"}
-{"/rva":723000,"/size":0,"/vaddr":6443173944,"@id":"IDXGISwapChain_GetFullscreenState_Start"}
+{"/rva":721352,"/size":0,"/vaddr":6443172296,"@id":"EventPresentStop"}
+{"/rva":723016,"/size":0,"/vaddr":6443173960,"@id":"IDXGISwapChain_GetFullscreenState_Start"}
 {"/rva":76436,"/size":64,"/vaddr":6442527380,"@id":"McGenEventRegister_EtwEventRegister"}
 {"/rva":584296,"/size":124,"/vaddr":6443035240,"@id":"SdbpGetCurrentOSKind"}
 {"/rva":680848,"/size":0,"/vaddr":6443131792,"@id":"_GUID_79cf2233_7536_4948_9d36_1e4692dc5760"}

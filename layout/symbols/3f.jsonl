@@ -1,7 +1,7 @@
 {"/rva":106976,"/size":0,"/vaddr":6442557920,"@id":"??1?$CComPtr@UID3D12LifetimeTracker@@@ATL@@QEAA@XZ"}
 {"/rva":642096,"/size":0,"/vaddr":6443093040,"@id":"??_7?$CComObject@VCDXGIOutput@@@ATL@@6B?$CLockedIndirectFactoryChild@VCDXGIAdapter@@@@@"}
-{"/rva":727376,"/size":0,"/vaddr":6443178320,"@id":"??_C@_0FC@OGNDPHJB@CheckMultiplaneOverlaySupportIn@"}
-{"/rva":688960,"/size":0,"/vaddr":6443139904,"@id":"??_C@_1CC@OPDICBBG@?$AAS?$AAI?$AAG?$AAN?$AA?4?$AAM?$AAE?$AAD?$AAI?$AAA?$AA?$DN?$AA?$CF?$AAX?$AA?5?$AA?$CF@"}
+{"/rva":727392,"/size":0,"/vaddr":6443178336,"@id":"??_C@_0FC@OGNDPHJB@CheckMultiplaneOverlaySupportIn@"}
+{"/rva":688976,"/size":0,"/vaddr":6443139920,"@id":"??_C@_1CC@OPDICBBG@?$AAS?$AAI?$AAG?$AAN?$AA?4?$AAM?$AAE?$AAD?$AAI?$AAA?$AA?$DN?$AA?$CF?$AAX?$AA?5?$AA?$CF@"}
 {"/rva":676320,"/size":0,"/vaddr":6443127264,"@id":"??_C@_1EC@BCDEIFMB@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAn?$AAt?$AAu?$AAs@"}
 {"/rva":154048,"/size":64,"/vaddr":6442604992,"@id":"?AddRef@?$CComCachedTearOffObject@VCDXGISwapChainDWMLegacy@@@ATL@@UEAAKXZ"}
 {"/rva":288408,"/size":0,"/vaddr":6442739352,"@id":"?InternalRelease@?$ComPtr@UICompositorInterop@Composition@UI@Windows@@@WRL@Microsoft@@IEAAKXZ"}
@@ -14,9 +14,9 @@
 {"/rva":561412,"/size":564,"/vaddr":6443012356,"@id":"AslpFileGetChecksumAttributes"}
 {"/procedure_size":251,"/rva":123888,"/size":251,"/vaddr":6442574832,"@id":"CDXGIOutput::GetDesc"}
 {"/rva":649104,"/size":0,"/vaddr":6443100048,"@id":"Feature_Standalone_24_08_NonSec__private_requiresFeatures"}
-{"/rva":722936,"/size":0,"/vaddr":6443173880,"@id":"IDXGISwapChainPartner_SetTargetRect_Start"}
+{"/rva":722952,"/size":0,"/vaddr":6443173896,"@id":"IDXGISwapChainPartner_SetTargetRect_Start"}
 {"/rva":666424,"/size":0,"/vaddr":6443117368,"@id":"_GUID_2411e7e1_12ac_4ccf_bd14_9798e8534dc0"}
-{"/rva":832420,"/size":0,"/vaddr":6443283364,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-security-base-l1-1-0"}
+{"/rva":832452,"/size":0,"/vaddr":6443283396,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-security-base-l1-1-0"}
 {"/rva":163780,"/size":0,"/vaddr":6442614724,"@id":"__tailMerge_api_ms_win_rtcore_ntuser_private_l1_1_7_dll"}
 {"/procedure_size":27,"/rva":499218,"/size":27,"/vaddr":6442950162,"@id":"`CD3D12Device::GetCaps'::`1'::catch$5"}
 {"/procedure_size":32,"/rva":204296,"/size":32,"/vaddr":6442655240,"@id":"`std::_Tree_buy<std::pair<_LUID const ,bool>,std::allocator<std::pair<_LUID const ,bool> > >::_Buynode<std::pair<_LUID,bool> >'::`1'::catch$0"}

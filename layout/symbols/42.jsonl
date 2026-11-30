@@ -1,14 +1,14 @@
 {"/rva":316208,"/size":48,"/vaddr":6442767152,"@id":"??$Sample@$0BN@@@YAXPEAEPEAM@Z"}
 {"/rva":71888,"/size":60,"/vaddr":6442522832,"@id":"??0SubscriptionList@details_abi@wil@@QEAA@XZ"}
 {"/rva":631976,"/size":0,"/vaddr":6443082920,"@id":"??_7?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@6BIDXGISwapChainTest@@@"}
-{"/rva":720756,"/size":0,"/vaddr":6443171700,"@id":"??_C@_03KGBNGMMC@wil@"}
-{"/rva":715024,"/size":0,"/vaddr":6443165968,"@id":"??_C@_0BB@CMIBHILE@ASTC_10X10_UNORM@"}
-{"/rva":743736,"/size":0,"/vaddr":6443194680,"@id":"??_C@_0BC@BBKFDOBN@Error?5reading?5tag@"}
+{"/rva":720772,"/size":0,"/vaddr":6443171716,"@id":"??_C@_03KGBNGMMC@wil@"}
+{"/rva":715040,"/size":0,"/vaddr":6443165984,"@id":"??_C@_0BB@CMIBHILE@ASTC_10X10_UNORM@"}
+{"/rva":743768,"/size":0,"/vaddr":6443194712,"@id":"??_C@_0BC@BBKFDOBN@Error?5reading?5tag@"}
 {"/rva":671464,"/size":0,"/vaddr":6443122408,"@id":"??_C@_0BG@CJFKHCEK@D3DKMTInvalidateCache@"}
-{"/rva":749728,"/size":0,"/vaddr":6443200672,"@id":"??_C@_0BH@LGBLGPBK@SdbpCheckAllAttributes@"}
-{"/rva":729856,"/size":0,"/vaddr":6443180800,"@id":"??_C@_0BH@MGNMNMGJ@D3DKMTAcquireSwapChain@"}
+{"/rva":749760,"/size":0,"/vaddr":6443200704,"@id":"??_C@_0BH@LGBLGPBK@SdbpCheckAllAttributes@"}
+{"/rva":729872,"/size":0,"/vaddr":6443180816,"@id":"??_C@_0BH@MGNMNMGJ@D3DKMTAcquireSwapChain@"}
 {"/rva":681584,"/size":0,"/vaddr":6443132528,"@id":"??_C@_0EC@HLIFLNIJ@onecoreuap?2windows?2directx?2dxg?2@"}
-{"/rva":750472,"/size":0,"/vaddr":6443201416,"@id":"??_C@_1CE@DJEJDJMO@?$AAA?$AAu?$AAt?$AAo?$AAr?$AAu?$AAn?$AAs?$AAD?$AAi?$AAs?$AAa?$AAb?$AAl?$AAe@"}
+{"/rva":750504,"/size":0,"/vaddr":6443201448,"@id":"??_C@_1CE@DJEJDJMO@?$AAA?$AAu?$AAt?$AAo?$AAr?$AAu?$AAn?$AAs?$AAD?$AAi?$AAs?$AAa?$AAb?$AAl?$AAe@"}
 {"/rva":156660,"/size":112,"/vaddr":6442607604,"@id":"??_M@YAXPEAX_KHP6AX0@Z@Z"}
 {"/rva":185760,"/size":16,"/vaddr":6442636704,"@id":"?AddRef@?$CUseCountedObject@VCD3D12Resource@@@@W7EAAKXZ"}
 {"/rva":114048,"/size":96,"/vaddr":6442564992,"@id":"?AddRef@CPublicUseCountWatcher@@UEAAKXZ"}
@@ -28,8 +28,8 @@
 {"/rva":541988,"/size":352,"/vaddr":6442992932,"@id":"AslStringAnsiToUnicode"}
 {"/procedure_size":41,"/rva":144888,"/size":41,"/vaddr":6442595832,"@id":"CDXGISwapChain::CCreateFullscreenSentinel::~CCreateFullscreenSentinel"}
 {"/procedure_size":104,"/rva":144776,"/size":104,"/vaddr":6442595720,"@id":"CDXGISwapChain::ResizeWindow"}
-{"/rva":721240,"/size":0,"/vaddr":6443172184,"@id":"IDXGIOutput_SetDisplaySurface_Stop"}
-{"/rva":720968,"/size":0,"/vaddr":6443171912,"@id":"IDXGISwapChain_GetDesc_Stop"}
+{"/rva":721256,"/size":0,"/vaddr":6443172200,"@id":"IDXGIOutput_SetDisplaySurface_Stop"}
+{"/rva":720984,"/size":0,"/vaddr":6443171928,"@id":"IDXGISwapChain_GetDesc_Stop"}
 {"/procedure_size":44,"/rva":371824,"/size":44,"/vaddr":6442822768,"@id":"Microsoft::WRL::Details::DelegateArgTraits<long (__cdecl Windows::Foundation::ITypedEventHandler_impl<Windows::Foundation::Internal::AggregateType<Windows::UI::Composition::Core::CompositorController *,Windows::UI::Composition::Core::ICompositorController *>,IInspectable *>::*)(Windows::UI::Composition::Core::ICompositorController *,IInspectable *)>::DelegateInvokeHelper<Microsoft::WRL::Implements<Microsoft::WRL::RuntimeClassFlags<2>,Windows::Foundation::ITypedEventHandler<Windows::UI::Composition::Core::CompositorController *,IInspectable *>,Microsoft::WRL::FtmBase>,<lambda_e083218eab63af9c9f1e2ef924ebe9fe> &,-1,Windows::UI::Composition::Core::ICompositorController *,IInspectable *>::Invoke"}
 {"/rva":585908,"/size":176,"/vaddr":6443036852,"@id":"SdbGetStringTagPtr"}
 {"/rva":582796,"/size":192,"/vaddr":6443033740,"@id":"SdbGuestTargetPlatformFlagsToRuntimePlatformFlags"}
@@ -38,4 +38,4 @@
 {"/procedure_size":12,"/rva":415157,"/size":12,"/vaddr":6442866101,"@id":"`<lambda_d254e9632de685c8c421165889285038>::operator()'::`1'::dtor$0"}
 {"/procedure_size":16,"/rva":490406,"/size":16,"/vaddr":6442941350,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$2"}
 {"/procedure_size":16,"/rva":205760,"/size":16,"/vaddr":6442656704,"@id":"`dynamic atexit destructor for 'std::_Error_objects<int>::_Generic_object''"}
-{"/rva":830664,"/size":0,"/vaddr":6443281608,"@id":"ext-ms-win-ntuser-window-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":830696,"/size":0,"/vaddr":6443281640,"@id":"ext-ms-win-ntuser-window-l1-1-0_NULL_THUNK_DATA_DLB"}

@@ -6,11 +6,11 @@
 {"/rva":847552,"/size":0,"/vaddr":6443298496,"@id":"?g_pfnThrowResultException@details@wil@@3P6AXAEBUFailureInfo@2@@ZEA"}
 {"/rva":861240,"/size":0,"/vaddr":6443312184,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_DXGIOnDDisplay@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_DXGIOnDDisplay@@@details@3@XZ@4V453@A"}
 {"/rva":626864,"/size":1304,"/vaddr":6443077808,"@id":"AslPathIsTemporaryInternetFile"}
-{"/rva":709760,"/size":0,"/vaddr":6443160704,"@id":"Feature_Servicing_Dcr_24_04_NonSec_logged_traits"}
+{"/rva":709776,"/size":0,"/vaddr":6443160720,"@id":"Feature_Servicing_Dcr_24_04_NonSec_logged_traits"}
 {"/rva":861552,"/size":0,"/vaddr":6443312496,"@id":"Feature_TestConfVar__private_reporting"}
-{"/rva":722816,"/size":0,"/vaddr":6443173760,"@id":"IDXGISwapChainPartner_SetColorSpace_Stop"}
+{"/rva":722832,"/size":0,"/vaddr":6443173776,"@id":"IDXGISwapChainPartner_SetColorSpace_Stop"}
 {"/procedure_size":101,"/rva":555560,"/size":101,"/vaddr":6443006504,"@id":"RtlUnicodeStringValidateDestWorker"}
-{"/rva":825096,"/size":0,"/vaddr":6443276040,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_rtcore_gdi_object_l1_1_0_dll"}
+{"/rva":825128,"/size":0,"/vaddr":6443276072,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_rtcore_gdi_object_l1_1_0_dll"}
 {"/procedure_size":16,"/rva":490438,"/size":16,"/vaddr":6442941382,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$4"}
 {"/procedure_size":19,"/rva":199696,"/size":19,"/vaddr":6442650640,"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$6"}
 {"/procedure_size":12,"/rva":199057,"/size":12,"/vaddr":6442650001,"@id":"`CDXGIFactory::MakeWindowAssociation'::`1'::dtor$2"}
@@ -21,4 +21,4 @@
 {"/procedure_size":20,"/rva":86964,"/size":20,"/vaddr":6442537908,"@id":"wil::details_abi::RawUsageIndex::~RawUsageIndex"}
 {"/procedure_size":309,"/rva":83516,"/size":309,"/vaddr":6442534460,"@id":"wil::details_abi::SemaphoreValue::GetValueFromSemaphore"}
 {"/rva":168832,"/size":788,"/vaddr":6442619776,"@id":"wil_details_StagingConfig_Load"}
-{"/rva":831352,"/size":0,"/vaddr":6443282296,"@id":"ext-ms-win-dwmapidxgi-ext-l1-1-1_NULL_THUNK_DATA_DLB"}
+{"/rva":831384,"/size":0,"/vaddr":6443282328,"@id":"ext-ms-win-dwmapidxgi-ext-l1-1-1_NULL_THUNK_DATA_DLB"}

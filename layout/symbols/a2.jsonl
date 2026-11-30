@@ -3,12 +3,12 @@
 {"/rva":127508,"/size":0,"/vaddr":6442578452,"@id":"??1?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@wil@@QEAA@XZ"}
 {"/rva":138536,"/size":0,"/vaddr":6442589480,"@id":"??1CFinalReleaseSentinel@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@QEAA@XZ"}
 {"/rva":656792,"/size":0,"/vaddr":6443107736,"@id":"??_7CD3D12Resource@@6BIUseCounted@@@"}
-{"/rva":686128,"/size":0,"/vaddr":6443137072,"@id":"??_C@_0BO@DHLGHIEN@AslpFileGetNtHeaderAttributes@"}
-{"/rva":738824,"/size":0,"/vaddr":6443189768,"@id":"??_C@_0BP@PMJGBMEO@LdrResFindResource?5failed?5?$FL?$CFx?$FN@"}
-{"/rva":733496,"/size":0,"/vaddr":6443184440,"@id":"??_C@_0CD@JEFPKOCA@AslPathToSystemPathBuf?5failed?5?$FL@"}
-{"/rva":742824,"/size":0,"/vaddr":6443193768,"@id":"??_C@_0CN@KMKAOPHH@AslPathCombine?5failed?5to?5copy?5f@"}
-{"/rva":689200,"/size":0,"/vaddr":6443140144,"@id":"??_C@_0EG@OJMFCMDO@RtlStringCchPrintfW?5failed?5when@"}
-{"/rva":725504,"/size":0,"/vaddr":6443176448,"@id":"??_C@_0M@PODLMGBA@IDXGIOutput@"}
+{"/rva":686160,"/size":0,"/vaddr":6443137104,"@id":"??_C@_0BO@DHLGHIEN@AslpFileGetNtHeaderAttributes@"}
+{"/rva":738648,"/size":0,"/vaddr":6443189592,"@id":"??_C@_0BP@PMJGBMEO@LdrResFindResource?5failed?5?$FL?$CFx?$FN@"}
+{"/rva":733512,"/size":0,"/vaddr":6443184456,"@id":"??_C@_0CD@JEFPKOCA@AslPathToSystemPathBuf?5failed?5?$FL@"}
+{"/rva":742856,"/size":0,"/vaddr":6443193800,"@id":"??_C@_0CN@KMKAOPHH@AslPathCombine?5failed?5to?5copy?5f@"}
+{"/rva":689216,"/size":0,"/vaddr":6443140160,"@id":"??_C@_0EG@OJMFCMDO@RtlStringCchPrintfW?5failed?5when@"}
+{"/rva":725520,"/size":0,"/vaddr":6443176464,"@id":"??_C@_0M@PODLMGBA@IDXGIOutput@"}
 {"/rva":284992,"/size":0,"/vaddr":6442735936,"@id":"??_EResultException@wil@@UEAAPEAXI@Z"}
 {"/rva":52804,"/size":0,"/vaddr":6442503748,"@id":"?FinalRelease@CDXGIBaseAdapter@@QEAAXXZ"}
 {"/rva":154208,"/size":24,"/vaddr":6442605152,"@id":"?GetDesc@CDXGISwapChainDWMLegacy@@UEAAJPEAUDXGI_SWAP_CHAIN_DESC@@@Z"}
@@ -16,7 +16,7 @@
 {"/rva":154792,"/size":56,"/vaddr":6442605736,"@id":"?_Winerror_map@std@@YAPEBDH@Z"}
 {"/procedure_size":40,"/rva":569831,"/size":40,"/vaddr":6443020775,"@id":"AslpFileQuery16BitModuleName$filt$0"}
 {"/procedure_size":112,"/rva":72652,"/size":112,"/vaddr":6442523596,"@id":"CDXGIBaseAdapter::IsDriverUpdateInProgress"}
-{"/rva":723392,"/size":0,"/vaddr":6443174336,"@id":"_GUID_0aa1ae0a_fa0e_4b84_8644_e05ff8e5acb5"}
+{"/rva":723408,"/size":0,"/vaddr":6443174352,"@id":"_GUID_0aa1ae0a_fa0e_4b84_8644_e05ff8e5acb5"}
 {"/rva":897240,"/size":0,"/vaddr":6443348184,"@id":"__imp_D3DKMTOpenAdapterFromLuid"}
 {"/rva":897400,"/size":0,"/vaddr":6443348344,"@id":"__imp_DCompositionCreateDevice3"}
 {"/rva":659760,"/size":0,"/vaddr":6443110704,"@id":"__imp_GetSidLengthRequired"}

@@ -1,8 +1,8 @@
 {"/rva":366472,"/size":120,"/vaddr":6442817416,"@id":"??1CDriverBlockList@@QEAA@XZ"}
-{"/rva":734336,"/size":0,"/vaddr":6443185280,"@id":"??_C@_0BK@GEIFCLB@AslRegistryGetUInt32_UStr@"}
-{"/rva":748832,"/size":0,"/vaddr":6443199776,"@id":"??_C@_0EO@JEMFMFJL@Trying?5to?5read?5mapped?5data?5past@"}
+{"/rva":734288,"/size":0,"/vaddr":6443185232,"@id":"??_C@_0BK@GEIFCLB@AslRegistryGetUInt32_UStr@"}
+{"/rva":748864,"/size":0,"/vaddr":6443199808,"@id":"??_C@_0EO@JEMFMFJL@Trying?5to?5read?5mapped?5data?5past@"}
 {"/rva":674496,"/size":0,"/vaddr":6443125440,"@id":"??_C@_0N@POEIPGGF@not?5a?5socket@"}
-{"/rva":714624,"/size":0,"/vaddr":6443165568,"@id":"??_C@_0P@BDEHLNFJ@ASTC_8X6_UNORM@"}
+{"/rva":714640,"/size":0,"/vaddr":6443165584,"@id":"??_C@_0P@BDEHLNFJ@ASTC_8X6_UNORM@"}
 {"/rva":133184,"/size":32,"/vaddr":6442584128,"@id":"?CreateSwapPoolInternal@CDXGIFactory@@UEAAJPEAUIUnknown@@PEBXPEAPEAU2@@Z"}
 {"/rva":368544,"/size":0,"/vaddr":6442819488,"@id":"?DXGIDumpJournal@@YAXP6AXPEBD@Z@Z"}
 {"/rva":82236,"/size":128,"/vaddr":6442533180,"@id":"?EnsureSubscribedToStateChangesUnderLock@FeatureStateManager@details@wil@@AEAA_NXZ"}
@@ -17,10 +17,10 @@
 {"/rva":458332,"/size":0,"/vaddr":6442909276,"@id":"?_Reserve@?$vector@PEAXV?$allocator@PEAX@std@@@std@@IEAAX_K@Z"}
 {"/procedure_size":1020,"/rva":75300,"/size":1020,"/vaddr":6442526244,"@id":"CModule::DllMainInt"}
 {"/rva":603256,"/size":2776,"/vaddr":6443054200,"@id":"SdbpRetrievePackageAttributes"}
-{"/rva":730208,"/size":0,"/vaddr":6443181152,"@id":"_GUID_8346a835_a87d_42de_80d3_404471a7989c"}
+{"/rva":730224,"/size":0,"/vaddr":6443181168,"@id":"_GUID_8346a835_a87d_42de_80d3_404471a7989c"}
 {"/rva":897248,"/size":0,"/vaddr":6443348192,"@id":"__imp_D3DKMTSetVidPnSourceHwProtection"}
 {"/rva":660400,"/size":0,"/vaddr":6443111344,"@id":"__imp_RtlGetVersion"}
-{"/rva":753880,"/size":0,"/vaddr":6443204824,"@id":"__real@4019999a"}
+{"/rva":753912,"/size":0,"/vaddr":6443204856,"@id":"__real@4019999a"}
 {"/procedure_size":12,"/rva":204618,"/size":12,"/vaddr":6442655562,"@id":"`ATL::CComCreator<ATL::CComCachedTearOffObject<CDXGISwapChainDWMLegacy> >::CreateInstance'::`1'::dtor$0"}
 {"/procedure_size":12,"/rva":470471,"/size":12,"/vaddr":6442921415,"@id":"`ATL::CComObject<CDXGILightweightDevice>::CreateInstance'::`1'::dtor$0"}
 {"/procedure_size":55,"/rva":200539,"/size":55,"/vaddr":6442651483,"@id":"`CDXGIFactory::EnumAdapterImpl'::`1'::catch$6"}

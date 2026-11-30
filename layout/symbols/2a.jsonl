@@ -3,7 +3,7 @@
 {"/rva":366112,"/size":0,"/vaddr":6442817056,"@id":"??1?$ComPtr@UICompositionBrush@Composition@UI@Windows@@@WRL@Microsoft@@QEAA@XZ"}
 {"/rva":366124,"/size":88,"/vaddr":6442817068,"@id":"??1?$list@PEAVCDXGISwapChain@@V?$allocator@PEAVCDXGISwapChain@@@std@@@std@@QEAA@XZ"}
 {"/rva":308396,"/size":0,"/vaddr":6442759340,"@id":"??1CDXGIHMDEmulatedOutput@@QEAA@XZ"}
-{"/rva":715240,"/size":0,"/vaddr":6443166184,"@id":"??_C@_0BG@CBADNCEE@ASTC_12X12_UNORM_SRGB@"}
+{"/rva":715256,"/size":0,"/vaddr":6443166200,"@id":"??_C@_0BG@CBADNCEE@ASTC_12X12_UNORM_SRGB@"}
 {"/rva":672568,"/size":0,"/vaddr":6443123512,"@id":"??_C@_0BK@GOKCENHA@FreeGameConfigStoreClient@"}
 {"/rva":133152,"/size":32,"/vaddr":6442584096,"@id":"?AddRef@CLockOwner@@UEAAKXZ"}
 {"/rva":39872,"/size":0,"/vaddr":6442490816,"@id":"?ClearAdapters@CDXGIFactory@@AEAAXP6AJPEBU_D3DKMT_CLOSEADAPTER@@@Z@Z"}

@@ -1,7 +1,7 @@
 {"/rva":141900,"/size":0,"/vaddr":6442592844,"@id":"??1CETWEvent_IDXGISwapChain_ResizeBuffers@@QEAA@XZ"}
 {"/rva":632728,"/size":0,"/vaddr":6443083672,"@id":"??_7?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@6BIUseCounted2@@@"}
-{"/rva":724252,"/size":0,"/vaddr":6443175196,"@id":"??_C@_06HCAKHJJK@Height@"}
-{"/rva":753528,"/size":0,"/vaddr":6443204472,"@id":"??_C@_0CO@LGFEAHBJ@AslPathIsOnRemovableMedia?5faile@"}
+{"/rva":724268,"/size":0,"/vaddr":6443175212,"@id":"??_C@_06HCAKHJJK@Height@"}
+{"/rva":753560,"/size":0,"/vaddr":6443204504,"@id":"??_C@_0CO@LGFEAHBJ@AslPathIsOnRemovableMedia?5faile@"}
 {"/rva":284944,"/size":0,"/vaddr":6442735888,"@id":"??_E?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAAPEAXI@Z"}
 {"/rva":72784,"/size":80,"/vaddr":6442523728,"@id":"?CloseKernelHandle@CDXGIAdapter@@UEAAJPEAX@Z"}
 {"/rva":286400,"/size":40,"/vaddr":6442737344,"@id":"?EnsureSubscribedToFeatureConfigurationChanges@details@wil@@YAIXZ"}
@@ -16,12 +16,12 @@
 {"/rva":295664,"/size":64,"/vaddr":6442746608,"@id":"?message@_System_error_category@std@@UEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@2@H@Z"}
 {"/rva":524184,"/size":504,"/vaddr":6442975128,"@id":"AslPackageAliasDecode"}
 {"/procedure_size":126,"/rva":4900,"/size":126,"/vaddr":6442455844,"@id":"CMTUseCountedObject<CDXGISwapChainApplicationClass>::CreateInstance"}
-{"/rva":721128,"/size":0,"/vaddr":6443172072,"@id":"GUID_DRVMAIN_SDB"}
-{"/rva":721992,"/size":0,"/vaddr":6443172936,"@id":"IDXGISwapChainPartner_PresentBuffer_Stop"}
-{"/rva":822856,"/size":0,"/vaddr":6443273800,"@id":"_CT??_R0?AVResultException@wil@@@8??0ResultException@wil@@QEAA@AEBV01@@Z200"}
-{"/rva":822896,"/size":0,"/vaddr":6443273840,"@id":"_CT??_R0?AVexception@@@8??0exception@@QEAA@AEBV0@@Z24"}
+{"/rva":721144,"/size":0,"/vaddr":6443172088,"@id":"GUID_DRVMAIN_SDB"}
+{"/rva":722008,"/size":0,"/vaddr":6443172952,"@id":"IDXGISwapChainPartner_PresentBuffer_Stop"}
+{"/rva":822888,"/size":0,"/vaddr":6443273832,"@id":"_CT??_R0?AVResultException@wil@@@8??0ResultException@wil@@QEAA@AEBV01@@Z200"}
+{"/rva":822928,"/size":0,"/vaddr":6443273872,"@id":"_CT??_R0?AVexception@@@8??0exception@@QEAA@AEBV0@@Z24"}
 {"/rva":681560,"/size":0,"/vaddr":6443132504,"@id":"_GUID_696442be_a72e_4059_bc79_5b5c98040fad"}
-{"/rva":726176,"/size":0,"/vaddr":6443177120,"@id":"_GUID_ea9dbf1a_c88e_4486_854a_98aa0138f30c"}
+{"/rva":726192,"/size":0,"/vaddr":6443177136,"@id":"_GUID_ea9dbf1a_c88e_4486_854a_98aa0138f30c"}
 {"/procedure_size":588,"/rva":155556,"/size":588,"/vaddr":6442606500,"@id":"__DllMainCRTStartup"}
 {"/rva":897520,"/size":0,"/vaddr":6443348464,"@id":"__imp_SelectObject"}
 {"/rva":160909,"/size":18,"/vaddr":6442611853,"@id":"__imp_load_ReleaseDC"}

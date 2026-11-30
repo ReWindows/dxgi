@@ -2,8 +2,8 @@
 {"/rva":297432,"/size":44,"/vaddr":6442748376,"@id":"??1?$CComObjectRootExDxgi@VCComMultiThreadModelDxgi@@@@QEAA@XZ"}
 {"/rva":308556,"/size":48,"/vaddr":6442759500,"@id":"??1CLockedDLLGlobals@@QEAA@XZ"}
 {"/rva":648160,"/size":0,"/vaddr":6443099104,"@id":"??_7DirectXDatabaseHelperLogging@@6B@"}
-{"/rva":746864,"/size":0,"/vaddr":6443197808,"@id":"??_C@_0BP@JNLJBLGM@Failed?5to?5allocate?5temp?5buffer@"}
-{"/rva":752272,"/size":0,"/vaddr":6443203216,"@id":"??_C@_0EB@LJPIIMCB@Too?5many?5indexes?5in?5file?3?5recom@"}
+{"/rva":746896,"/size":0,"/vaddr":6443197840,"@id":"??_C@_0BP@JNLJBLGM@Failed?5to?5allocate?5temp?5buffer@"}
+{"/rva":752304,"/size":0,"/vaddr":6443203248,"@id":"??_C@_0EB@LJPIIMCB@Too?5many?5indexes?5in?5file?3?5recom@"}
 {"/rva":492528,"/size":48,"/vaddr":6442943472,"@id":"?AcquireResource@CD3D12Device@@UEAAXPEAUIDXGIResource@@@Z"}
 {"/rva":367504,"/size":12,"/vaddr":6442818448,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$Implements@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$ITypedEventHandler@PEAVCompositorController@Core@Composition@UI@Windows@@PEAUIInspectable@@@Foundation@Windows@@VFtmBase@23@@23@@Details@WRL@Microsoft@@UEAAKXZ"}
 {"/rva":337072,"/size":28,"/vaddr":6442788016,"@id":"?CloserDMF@?$CCloserDMF@$0A@@@UEBA_NAEBVCDXGIModeDesc@@0@Z"}
@@ -18,11 +18,11 @@
 {"/rva":536184,"/size":768,"/vaddr":6442987128,"@id":"AslpEnvResolveVars"}
 {"/rva":122816,"/size":88,"/vaddr":6442573760,"@id":"CreateDXGIFactory2"}
 {"/procedure_size":132,"/rva":63872,"/size":132,"/vaddr":6442514816,"@id":"NTStatusToHResult"}
-{"/rva":724952,"/size":0,"/vaddr":6443175896,"@id":"_GUID_25297d5c_3ad4_4c9c_b5cf_e36a38512330"}
+{"/rva":724968,"/size":0,"/vaddr":6443175912,"@id":"_GUID_25297d5c_3ad4_4c9c_b5cf_e36a38512330"}
 {"/rva":667232,"/size":0,"/vaddr":6443118176,"@id":"_GUID_29038f61_3839_4626_91fd_086879011a05"}
-{"/rva":722768,"/size":0,"/vaddr":6443173712,"@id":"_GUID_2d75f35a_70a7_4395_ba2d_cef0b18399f9"}
+{"/rva":722784,"/size":0,"/vaddr":6443173728,"@id":"_GUID_2d75f35a_70a7_4395_ba2d_cef0b18399f9"}
 {"/rva":679752,"/size":0,"/vaddr":6443130696,"@id":"_GUID_7abb6563_02bc_47c4_8ef9_acc4795edbcf"}
-{"/rva":753240,"/size":0,"/vaddr":6443204184,"@id":"__ResolveDelayLoadedAPIFlags"}
+{"/rva":753272,"/size":0,"/vaddr":6443204216,"@id":"__ResolveDelayLoadedAPIFlags"}
 {"/rva":658640,"/size":0,"/vaddr":6443109584,"@id":"__imp_GetDriveTypeW"}
 {"/rva":898256,"/size":0,"/vaddr":6443349200,"@id":"__imp_MonitorFromWindow"}
 {"/procedure_size":37,"/rva":360701,"/size":37,"/vaddr":6442811645,"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIOutputDuplication>::SetPrivateDataHelper'::`1'::catch$14"}

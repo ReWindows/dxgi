@@ -1,10 +1,10 @@
 {"/rva":26360,"/size":0,"/vaddr":6442477304,"@id":"??0?$CComPtrBase@VCDXGIAdapter@@@ATL@@IEAA@PEAVCDXGIAdapter@@@Z"}
 {"/rva":41588,"/size":64,"/vaddr":6442492532,"@id":"??0CDXGKernelEnumeration@@QEAA@XZ"}
 {"/rva":642816,"/size":0,"/vaddr":6443093760,"@id":"??_7?$CComObject@VCDXGIFactory@@@ATL@@6BIDXGIFactoryInternal@@@"}
-{"/rva":713000,"/size":0,"/vaddr":6443163944,"@id":"??_C@_08JEPPKPKG@R8_UNORM@"}
-{"/rva":726344,"/size":0,"/vaddr":6443177288,"@id":"??_C@_0CA@DIDMJCOM@DCompositionCreateSurfaceHandle@"}
-{"/rva":683504,"/size":0,"/vaddr":6443134448,"@id":"??_C@_0CD@JCPPHMHK@RtlUpcaseUnicodeString?5failed?5?$FL@"}
-{"/rva":750768,"/size":0,"/vaddr":6443201712,"@id":"??_C@_0CP@DHCDBBNC@RtlStringCchCopyW?5failed?5to?5cop@"}
+{"/rva":713016,"/size":0,"/vaddr":6443163960,"@id":"??_C@_08JEPPKPKG@R8_UNORM@"}
+{"/rva":726360,"/size":0,"/vaddr":6443177304,"@id":"??_C@_0CA@DIDMJCOM@DCompositionCreateSurfaceHandle@"}
+{"/rva":683424,"/size":0,"/vaddr":6443134368,"@id":"??_C@_0CD@JCPPHMHK@RtlUpcaseUnicodeString?5failed?5?$FL@"}
+{"/rva":750800,"/size":0,"/vaddr":6443201744,"@id":"??_C@_0CP@DHCDBBNC@RtlStringCchCopyW?5failed?5to?5cop@"}
 {"/rva":108104,"/size":0,"/vaddr":6442559048,"@id":"?DXGIThrowFailure@@YAXJ@Z"}
 {"/rva":49072,"/size":16,"/vaddr":6442500016,"@id":"?EnumAdapters1@CDXGIFactory@@UEAAJIPEAPEAUIDXGIAdapter1@@@Z"}
 {"/rva":184960,"/size":16,"/vaddr":6442635904,"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@WHI@EAAKXZ"}
@@ -12,7 +12,7 @@
 {"/rva":32752,"/size":112,"/vaddr":6442483696,"@id":"?erase@?$list@UNotificationRecord@NotificationRegistry@@V?$allocator@UNotificationRecord@NotificationRegistry@@@std@@@std@@QEAA?AV?$_List_iterator@V?$_List_val@U?$_List_simple_types@UNotificationRecord@NotificationRegistry@@@std@@@std@@@2@V?$_List_const_iterator@V?$_List_val@U?$_List_simple_types@UNotificationRecord@NotificationRegistry@@@std@@@std@@@2@@Z"}
 {"/rva":856672,"/size":0,"/vaddr":6443307616,"@id":"?machineStoreProbe@?1??IsFeatureConfigured@details@wil@@YA_NPEAUwil_FeatureState@@I_NW4wil_FeatureStore@@PEAH@Z@4Twil_details_FeatureStateCache@@A"}
 {"/rva":174464,"/size":260,"/vaddr":6442625408,"@id":"AslStringPatternMatchExA"}
-{"/rva":721000,"/size":0,"/vaddr":6443171944,"@id":"EventDestroyOutput"}
+{"/rva":721016,"/size":0,"/vaddr":6443171960,"@id":"EventDestroyOutput"}
 {"/procedure_size":16,"/rva":490422,"/size":16,"/vaddr":6442941366,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$3"}
 {"/procedure_size":12,"/rva":406379,"/size":12,"/vaddr":6442857323,"@id":"`CDXGIFactory::OnAltEnter'::`1'::dtor$1"}
 {"/procedure_size":37,"/rva":346618,"/size":37,"/vaddr":6442797562,"@id":"`CDXGIOutput::FindClosestMatchingMode1'::`1'::catch$1"}

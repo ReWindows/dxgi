@@ -1,6 +1,6 @@
 {"/rva":490604,"/size":144,"/vaddr":6442941548,"@id":"??0SPerQueueTypeData@CD3D12Device@@QEAA@XZ"}
 {"/rva":106976,"/size":0,"/vaddr":6442557920,"@id":"??1?$CComPtr@VCDXGIAdapter@@@ATL@@QEAA@XZ"}
-{"/rva":747120,"/size":0,"/vaddr":6443198064,"@id":"??_C@_0BI@KHBGCKAO@SdbpCheckMatchingDevice@"}
+{"/rva":747152,"/size":0,"/vaddr":6443198096,"@id":"??_C@_0BI@KHBGCKAO@SdbpCheckMatchingDevice@"}
 {"/rva":673408,"/size":0,"/vaddr":6443124352,"@id":"??_C@_0N@HPMLKHPL@message_size@"}
 {"/rva":678704,"/size":0,"/vaddr":6443129648,"@id":"??_C@_13LBAGMAIH@?$AA?6@"}
 {"/rva":415860,"/size":560,"/vaddr":6442866804,"@id":"?AddAppCompatPolicy@@YAXPEBDPEBU_EVENT_DESCRIPTOR@@@Z"}
@@ -12,12 +12,12 @@
 {"/rva":186000,"/size":16,"/vaddr":6442636944,"@id":"?Release@?$CUseCountedObject@VCD3D12Resource@@@@WBA@EAAKXZ"}
 {"/rva":518096,"/size":60,"/vaddr":6442969040,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_DList_Reparenting_Decision@@@details@wil@@QEAA_NXZ"}
 {"/rva":859960,"/size":0,"/vaddr":6443310904,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_DXGIEnableFullScreenInRemoteSession@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_DXGIEnableFullScreenInRemoteSession@@@details@3@XZ@4V453@A"}
-{"/rva":709760,"/size":0,"/vaddr":6443160704,"@id":"Feature_Standalone_24_08_NonSec_logged_traits"}
-{"/rva":722512,"/size":0,"/vaddr":6443173456,"@id":"IDXGIOutput_GetDisplayModeList_Start"}
+{"/rva":709776,"/size":0,"/vaddr":6443160720,"@id":"Feature_Standalone_24_08_NonSec_logged_traits"}
+{"/rva":722528,"/size":0,"/vaddr":6443173472,"@id":"IDXGIOutput_GetDisplayModeList_Start"}
 {"/rva":518640,"/size":480,"/vaddr":6442969584,"@id":"QueryDirectXDatabaseConfig"}
 {"/rva":610404,"/size":544,"/vaddr":6443061348,"@id":"SdbOpenDatabaseEx"}
 {"/rva":579124,"/size":136,"/vaddr":6443030068,"@id":"SdbpCleanupForExclusiveMatch"}
-{"/rva":832500,"/size":0,"/vaddr":6443283444,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-version-l1-1-0"}
+{"/rva":832532,"/size":0,"/vaddr":6443283476,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-version-l1-1-0"}
 {"/rva":898312,"/size":0,"/vaddr":6443349256,"@id":"__imp_ChangeDisplaySettingsExW"}
 {"/rva":897288,"/size":0,"/vaddr":6443348232,"@id":"__imp_D3DKMTGetPostCompositionCaps"}
 {"/rva":161922,"/size":18,"/vaddr":6442612866,"@id":"__imp_load_GetWindowDisplayAffinity"}
