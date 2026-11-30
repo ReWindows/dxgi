@@ -1,15 +1,15 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":472120,"/size":40,"@id":"??0bad_alloc@std@@QEAA@AEBV01@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":364208,"/size":40,"@id":"??0bad_alloc@std@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":538800,"/size":32,"@id":"??0hresult_access_denied@winrt@@QEAA@AEBU01@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":362264,"/size":24,"@id":"??1?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":458576,"/size":48,"@id":"?Copy0F@CDetourDis@@IEAAPEAEPEBUCOPYENTRY@1@PEAE1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":691632,"/size":140,"@id":"?CreateEffect@AutoHDR@@YAJIPEAPEAUISwapChainEffect@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":345024,"/size":80,"@id":"?GetFrameMoveRects@CDXGIOutputDuplication@@UEAAJIPEAUDXGI_OUTDUPL_MOVE_RECT@@PEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":223740,"/size":152,"@id":"?PostCommand@?$ThreadAffinitizedWorkerThread@W4ProxyWindowCommands@@@@IEAAJW4ProxyWindowCommands@@PEBX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":488624,"/size":32,"@id":"?Release@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@WIA@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":763288,"/size":352,"@id":"AslDoesDirectoryExistNtPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":281900,"/size":40,"@id":"AslFree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":785654,"/size":58,"@id":"`CDXGIAdapter::EnumOutputsImpl'::`1'::catch$6"}
-{"/cfg_edges":[],"/instructions":[],"/rva":789715,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$17"}
-{"/cfg_edges":[],"/instructions":[],"/rva":794603,"/size":19,"@id":"`CLazyModule::CLazyModule'::`1'::dtor$3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":802472,"/size":41,"@id":"`winrt::impl::promise_base<std::experimental::coroutine_traits<winrt::Windows::Foundation::IAsyncAction,wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *>::promise_type,winrt::Windows::Foundation::IAsyncAction,void>::unhandled_exception'::`1'::catch$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":472808,"/size":40,"@id":"??0bad_alloc@std@@QEAA@AEBV01@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":363792,"/size":40,"@id":"??0bad_alloc@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":546320,"/size":32,"@id":"??0hresult_access_denied@winrt@@QEAA@AEBU01@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":362024,"/size":24,"@id":"??1?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":459264,"/size":48,"@id":"?Copy0F@CDetourDis@@IEAAPEAEPEBUCOPYENTRY@1@PEAE1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":696944,"/size":140,"@id":"?CreateEffect@AutoHDR@@YAJIPEAPEAUISwapChainEffect@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":345376,"/size":80,"@id":"?GetFrameMoveRects@CDXGIOutputDuplication@@UEAAJIPEAUDXGI_OUTDUPL_MOVE_RECT@@PEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":223756,"/size":152,"@id":"?PostCommand@?$ThreadAffinitizedWorkerThread@W4ProxyWindowCommands@@@@IEAAJW4ProxyWindowCommands@@PEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":489312,"/size":32,"@id":"?Release@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@WIA@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":768792,"/size":352,"@id":"AslDoesDirectoryExistNtPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":282252,"/size":40,"@id":"AslFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":791158,"/size":58,"@id":"`CDXGIAdapter::EnumOutputsImpl'::`1'::catch$6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":795219,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$17"}
+{"/cfg_edges":[],"/instructions":[],"/rva":800107,"/size":19,"@id":"`CLazyModule::CLazyModule'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":807985,"/size":41,"@id":"`winrt::impl::promise_base<std::experimental::coroutine_traits<winrt::Windows::Foundation::IAsyncAction,wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *>::promise_type,winrt::Windows::Foundation::IAsyncAction,void>::unhandled_exception'::`1'::catch$3"}

@@ -1,16 +1,16 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":392104,"/size":32,"@id":"??1?$unique_ptr@UID3D11Fence@@U?$unique_usecntptr_deleter@UID3D11Fence@@@@@std@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":580448,"/size":84,"@id":"??1CDXGISurfaceDIBSection@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":219856,"/size":60,"@id":"??_E?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":391320,"/size":32,"@id":"??1?$unique_ptr@UID3D11Fence@@U?$unique_usecntptr_deleter@UID3D11Fence@@@@@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":588048,"/size":84,"@id":"??1CDXGISurfaceDIBSection@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":219872,"/size":60,"@id":"??_E?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@UEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":95388,"/size":244,"@id":"?InsertNotificationRecord@NotificationRegistry@@AEAAJPEAUNotificationRecord@1@_NAEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":620304,"/size":28,"@id":"?QueryInterface@CPublicUseCountWatcher@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":557200,"/size":60,"@id":"?QueryInterface@marshaler@?1??make_marshaler@impl@winrt@@YAHPEAUtype@?$abi@UIUnknown@Foundation@Windows@winrt@@X@34@PEAPEAX@Z@UEAAHAEBUguid@4@1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":408096,"/size":104,"@id":"?_Change_array@?$vector@PEAUHDRConvertCb@@V?$allocator@PEAUHDRConvertCb@@@std@@@std@@AEAAXQEAPEAUHDRConvertCb@@_K1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":571104,"/size":164,"@id":"?resume_apartment_on_threadpool@impl@winrt@@YAXAEBU?$com_ptr@UIContextCallback@impl@winrt@@@2@U?$coroutine_handle@X@experimental@std@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":433396,"/size":176,"@id":"SdbQueryDataEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":463472,"/size":18,"@id":"__imp_load_SetWindowDisplayAffinity"}
-{"/cfg_edges":[],"/instructions":[],"/rva":792417,"/size":12,"@id":"`CDXGIOutput::TakeOwnershipImpl'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":792372,"/size":39,"@id":"`CDXGISwapChain::CreateFullscreenObjects'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":805901,"/size":12,"@id":"`CPaperWhiteBrightnessListener::RegisterCallback'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":805362,"/size":12,"@id":"`std::map<std::basic_string<char,std::char_traits<char>,std::allocator<char> >,std::vector<unsigned long,std::allocator<unsigned long> >,std::less<std::basic_string<char,std::char_traits<char>,std::allocator<char> > >,std::allocator<std::pair<std::basic_string<char,std::char_traits<char>,std::allocator<char> > const ,std::vector<unsigned long,std::allocator<unsigned long> > > > >::_Try_emplace<std::basic_string<char,std::char_traits<char>,std::allocator<char> > const &>'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":800198,"/size":39,"@id":"`std::vector<unsigned short,std::allocator<unsigned short> >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":534516,"/size":228,"@id":"wil_details_FeatureReporting_IncrementOpportunityInCache"}
+{"/cfg_edges":[],"/instructions":[],"/rva":625616,"/size":28,"@id":"?QueryInterface@CPublicUseCountWatcher@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":564800,"/size":60,"@id":"?QueryInterface@marshaler@?1??make_marshaler@impl@winrt@@YAHPEAUtype@?$abi@UIUnknown@Foundation@Windows@winrt@@X@34@PEAPEAX@Z@UEAAHAEBUguid@4@1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":407312,"/size":104,"@id":"?_Change_array@?$vector@PEAUHDRConvertCb@@V?$allocator@PEAUHDRConvertCb@@@std@@@std@@AEAAXQEAPEAUHDRConvertCb@@_K1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":578704,"/size":164,"@id":"?resume_apartment_on_threadpool@impl@winrt@@YAXAEBU?$com_ptr@UIContextCallback@impl@winrt@@@2@U?$coroutine_handle@X@experimental@std@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":434036,"/size":176,"@id":"SdbQueryDataEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":464160,"/size":18,"@id":"__imp_load_SetWindowDisplayAffinity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":797921,"/size":12,"@id":"`CDXGIOutput::TakeOwnershipImpl'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":797876,"/size":39,"@id":"`CDXGISwapChain::CreateFullscreenObjects'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":811414,"/size":12,"@id":"`CPaperWhiteBrightnessListener::RegisterCallback'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":810875,"/size":12,"@id":"`std::map<std::basic_string<char,std::char_traits<char>,std::allocator<char> >,std::vector<unsigned long,std::allocator<unsigned long> >,std::less<std::basic_string<char,std::char_traits<char>,std::allocator<char> > >,std::allocator<std::pair<std::basic_string<char,std::char_traits<char>,std::allocator<char> > const ,std::vector<unsigned long,std::allocator<unsigned long> > > > >::_Try_emplace<std::basic_string<char,std::char_traits<char>,std::allocator<char> > const &>'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":805711,"/size":39,"@id":"`std::vector<unsigned short,std::allocator<unsigned short> >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":542024,"/size":228,"@id":"wil_details_FeatureReporting_IncrementOpportunityInCache"}

@@ -1,22 +1,22 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":301308,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_QUERYRESOURCEINFOFROMNTHANDLE *)>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":657092,"/size":172,"@id":"??$_Construct@$00PEBD@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEAAXQEBD_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":634540,"/size":152,"@id":"??$_Uninitialized_move@PEAUPlaneFlipAwaySignal@CDXGISwapChain@@V?$allocator@UPlaneFlipAwaySignal@CDXGISwapChain@@@std@@@std@@YAPEAUPlaneFlipAwaySignal@CDXGISwapChain@@QEAU12@0PEAU12@AEAV?$allocator@UPlaneFlipAwaySignal@CDXGISwapChain@@@0@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":360036,"/size":44,"@id":"??1CComSafeDeleteCriticalSection@ATL@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":689456,"/size":148,"@id":"??1CHDRConverterDx12@@UEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":301660,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_QUERYRESOURCEINFOFROMNTHANDLE *)>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":662404,"/size":172,"@id":"??$_Construct@$00PEBD@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEAAXQEBD_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":639852,"/size":152,"@id":"??$_Uninitialized_move@PEAUPlaneFlipAwaySignal@CDXGISwapChain@@V?$allocator@UPlaneFlipAwaySignal@CDXGISwapChain@@@std@@@std@@YAPEAUPlaneFlipAwaySignal@CDXGISwapChain@@QEAU12@0PEAU12@AEAV?$allocator@UPlaneFlipAwaySignal@CDXGISwapChain@@@0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":360388,"/size":44,"@id":"??1CComSafeDeleteCriticalSection@ATL@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":694768,"/size":148,"@id":"??1CHDRConverterDx12@@UEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":88148,"/size":44,"@id":"??1SAdapterDesc@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":152856,"/size":92,"@id":"??4?$CComPtr@UID3D12CommandQueue@@@ATL@@QEAAPEAUID3D12CommandQueue@@AEBV01@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":294576,"/size":60,"@id":"??_E?$CComObject@VCDXGIAdapter@@@ATL@@UEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":413584,"/size":848,"@id":"?EmulateScalingNone@CDXGISwapChain@@QEAAXAEAU_D3DKMT_PRESENT@@AEAU_D3DKMT_DIRTYREGIONS@@AEBUtagRECT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":614692,"/size":236,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_DisplayBugBundle_2501@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":515932,"/size":172,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_04_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":140204,"/size":2424,"@id":"?InitEffects@CDXGISwapChain@@AEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":106168,"/size":48,"@id":"?MaximizedWindowedSwapEffectTransitionEnabled@@YA_NAEBUSAdapterDesc@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":152872,"/size":92,"@id":"??4?$CComPtr@UID3D12CommandQueue@@@ATL@@QEAAPEAUID3D12CommandQueue@@AEBV01@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":294928,"/size":60,"@id":"??_E?$CComObject@VCDXGIAdapter@@@ATL@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":413216,"/size":848,"@id":"?EmulateScalingNone@CDXGISwapChain@@QEAAXAEAU_D3DKMT_PRESENT@@AEAU_D3DKMT_DIRTYREGIONS@@AEBUtagRECT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":619444,"/size":236,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_DisplayBugBundle_2501@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":519540,"/size":216,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_04_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":140220,"/size":2424,"@id":"?InitEffects@CDXGISwapChain@@AEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":106184,"/size":48,"@id":"?MaximizedWindowedSwapEffectTransitionEnabled@@YA_NAEBUSAdapterDesc@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":59136,"/size":1328,"@id":"?PresentBuffer@CDXGISwapChain@@UEAAJIII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":598304,"/size":32,"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@WMA@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":530852,"/size":124,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_UxConfTest@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":411000,"/size":280,"@id":"?SetDecodeBuffer@CDXGISwapChain@@IEAAXPEAUIDXGIResource@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":455232,"/size":368,"@id":"DetourTransactionAbort"}
-{"/cfg_edges":[],"/instructions":[],"/rva":360528,"/size":296,"@id":"McGenControlCallbackV2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":466151,"/size":139,"@id":"__imp_load_CloseServiceHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":801927,"/size":12,"@id":"`std::rethrow_exception'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":351360,"/size":89,"@id":"wil::details::`dynamic initializer for 'g_featureStateManager''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":603952,"/size":32,"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@WMA@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":538176,"/size":124,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_UxConfTest@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":410632,"/size":280,"@id":"?SetDecodeBuffer@CDXGISwapChain@@IEAAXPEAUIDXGIResource@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":455920,"/size":368,"@id":"DetourTransactionAbort"}
+{"/cfg_edges":[],"/instructions":[],"/rva":360880,"/size":296,"@id":"McGenControlCallbackV2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":466839,"/size":139,"@id":"__imp_load_CloseServiceHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":807440,"/size":12,"@id":"`std::rethrow_exception'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":351712,"/size":89,"@id":"wil::details::`dynamic initializer for 'g_featureStateManager''"}

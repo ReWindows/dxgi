@@ -1,28 +1,28 @@
-{"/rva":605104,"/size":96,"/vaddr":6443056048,"@id":"??$?RAEAUstring_tag@tson@@@output_archive@tson@@QEAAAEAV01@AEAUstring_tag@1@@Z"}
-{"/rva":860384,"/size":0,"/vaddr":6443311328,"@id":"??_C@_0BF@PGPKKCMN@D3DKMTDestroyContext@"}
-{"/rva":860408,"/size":0,"/vaddr":6443311352,"@id":"??_C@_0BI@PHINGOJ@D3DKMTDestroyKeyedMutex@"}
-{"/rva":923112,"/size":0,"/vaddr":6443374056,"@id":"??_C@_0BL@BGKPALHK@?5?5CopyToInput?50x?$CFp?5?9?$DO?50x?$CFp@"}
-{"/rva":887264,"/size":0,"/vaddr":6443338208,"@id":"??_C@_0CM@EIEFNHPP@Invalid?5state?5data?5for?5stereo?5c@"}
-{"/rva":926848,"/size":0,"/vaddr":6443377792,"@id":"??_C@_0DL@ECPNLKFD@AslpEnvResolveVars?5failed?5to?5fa@"}
-{"/rva":927632,"/size":0,"/vaddr":6443378576,"@id":"??_C@_1BE@JPDJANBF@?$AA?2?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AA3?$AA2@"}
-{"/rva":938352,"/size":0,"/vaddr":6443389296,"@id":"??_R4bad_alloc@std@@6B@"}
-{"/rva":691416,"/size":216,"/vaddr":6443142360,"@id":"?Cleanup@CHDRConverter@@AEAAX_N@Z"}
-{"/rva":215808,"/size":240,"/vaddr":6442666752,"@id":"?ConvertToKMT@CDXGISwapChain@@SAXPEBUDXGI_MULTIPLANE_OVERLAY_ATTRIBUTES@@PEAU_D3DKMT_MULTIPLANE_OVERLAY_ATTRIBUTES3@@@Z"}
-{"/rva":611236,"/size":348,"/vaddr":6443062180,"@id":"?CreateFullscreenProxy@CDXGISwapChain@@IEAAXPEBI@Z"}
-{"/rva":650972,"/size":1620,"/vaddr":6443101916,"@id":"?CreateSurfaceInternalExtended@CD3D12Device@@QEAAJPEAUIDXGISwapChainInternal@@PEAUIUseCounted2@@PEBUDXGI_SURFACE_DESC@@IIIIPEAXPEBIPEAPEAUIDXGIResource@@@Z"}
-{"/rva":613568,"/size":128,"/vaddr":6443064512,"@id":"?GetBackgroundColor@CDXGISwapChain@@UEAAJPEAU_D3DCOLORVALUE@@@Z"}
-{"/rva":594080,"/size":16,"/vaddr":6443045024,"@id":"?GetUMDDeviceSize@CDXGIBaseAdapter@@UEAA_KIII@Z"}
-{"/rva":336820,"/size":44,"/vaddr":6442787764,"@id":"?RecordHRESULT@@YAJJPEBD@Z"}
-{"/rva":325328,"/size":36,"/vaddr":6442776272,"@id":"?UCReleaseUse@CPublicUseCountWatcher@@UEAAKXZ"}
-{"/rva":533904,"/size":60,"/vaddr":6442984848,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_TestConfVar@@@details@wil@@QEAA_NW4ReportingKind@3@@Z"}
-{"/rva":750660,"/size":472,"/vaddr":6443201604,"@id":"AslEnvExpandStrings"}
-{"/rva":840264,"/size":0,"/vaddr":6443291208,"@id":"__imp_?__ExceptionPtrCreate@@YAXPEAX@Z"}
-{"/rva":839472,"/size":0,"/vaddr":6443290416,"@id":"__imp_CloseThreadpoolWait"}
-{"/rva":839600,"/size":0,"/vaddr":6443290544,"@id":"__imp__o__invalid_parameter_noinfo"}
-{"/rva":460326,"/size":18,"/vaddr":6442911270,"@id":"__imp_load_IntersectRect"}
-{"/rva":463454,"/size":18,"/vaddr":6442914398,"@id":"__imp_load_SetWindowPos"}
-{"/rva":1035008,"/size":0,"/vaddr":6443485952,"@id":"__security_cookie"}
-{"/procedure_size":12,"/rva":789808,"/size":12,"/vaddr":6443240752,"@id":"`CD3D12Device::CreateFence'::`1'::dtor$0"}
-{"/procedure_size":30,"/rva":803798,"/size":30,"/vaddr":6443254742,"@id":"`CD3D12Device::OpenSharedResource1Extended'::`1'::catch$11"}
-{"/procedure_size":44,"/rva":797588,"/size":44,"/vaddr":6443248532,"@id":"``eh vector constructor iterator''::`1'::fin$0"}
-{"/procedure_size":20,"/rva":716288,"/size":20,"/vaddr":6443167232,"@id":"wistd::__function::__func<<lambda_48a931fcc893f118b9e5b9b355fe0f6a>,void __cdecl(void)>::__clone"}
+{"/rva":610000,"/size":96,"/vaddr":6443060944,"@id":"??$?RAEAUstring_tag@tson@@@output_archive@tson@@QEAAAEAV01@AEAUstring_tag@1@@Z"}
+{"/rva":868576,"/size":0,"/vaddr":6443319520,"@id":"??_C@_0BF@PGPKKCMN@D3DKMTDestroyContext@"}
+{"/rva":868600,"/size":0,"/vaddr":6443319544,"@id":"??_C@_0BI@PHINGOJ@D3DKMTDestroyKeyedMutex@"}
+{"/rva":931400,"/size":0,"/vaddr":6443382344,"@id":"??_C@_0BL@BGKPALHK@?5?5CopyToInput?50x?$CFp?5?9?$DO?50x?$CFp@"}
+{"/rva":895424,"/size":0,"/vaddr":6443346368,"@id":"??_C@_0CM@EIEFNHPP@Invalid?5state?5data?5for?5stereo?5c@"}
+{"/rva":934984,"/size":0,"/vaddr":6443385928,"@id":"??_C@_0DL@ECPNLKFD@AslpEnvResolveVars?5failed?5to?5fa@"}
+{"/rva":935792,"/size":0,"/vaddr":6443386736,"@id":"??_C@_1BE@JPDJANBF@?$AA?2?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AA3?$AA2@"}
+{"/rva":946544,"/size":0,"/vaddr":6443397488,"@id":"??_R4bad_alloc@std@@6B@"}
+{"/rva":696728,"/size":216,"/vaddr":6443147672,"@id":"?Cleanup@CHDRConverter@@AEAAX_N@Z"}
+{"/rva":215824,"/size":240,"/vaddr":6442666768,"@id":"?ConvertToKMT@CDXGISwapChain@@SAXPEBUDXGI_MULTIPLANE_OVERLAY_ATTRIBUTES@@PEAU_D3DKMT_MULTIPLANE_OVERLAY_ATTRIBUTES3@@@Z"}
+{"/rva":616132,"/size":348,"/vaddr":6443067076,"@id":"?CreateFullscreenProxy@CDXGISwapChain@@IEAAXPEBI@Z"}
+{"/rva":656284,"/size":1620,"/vaddr":6443107228,"@id":"?CreateSurfaceInternalExtended@CD3D12Device@@QEAAJPEAUIDXGISwapChainInternal@@PEAUIUseCounted2@@PEBUDXGI_SURFACE_DESC@@IIIIPEAXPEBIPEAPEAUIDXGIResource@@@Z"}
+{"/rva":618464,"/size":128,"/vaddr":6443069408,"@id":"?GetBackgroundColor@CDXGISwapChain@@UEAAJPEAU_D3DCOLORVALUE@@@Z"}
+{"/rva":599728,"/size":16,"/vaddr":6443050672,"@id":"?GetUMDDeviceSize@CDXGIBaseAdapter@@UEAA_KIII@Z"}
+{"/rva":337172,"/size":44,"/vaddr":6442788116,"@id":"?RecordHRESULT@@YAJJPEBD@Z"}
+{"/rva":325680,"/size":36,"/vaddr":6442776624,"@id":"?UCReleaseUse@CPublicUseCountWatcher@@UEAAKXZ"}
+{"/rva":541352,"/size":60,"/vaddr":6442992296,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_TestConfVar@@@details@wil@@QEAA_NW4ReportingKind@3@@Z"}
+{"/rva":756164,"/size":472,"/vaddr":6443207108,"@id":"AslEnvExpandStrings"}
+{"/rva":848440,"/size":0,"/vaddr":6443299384,"@id":"__imp_?__ExceptionPtrCreate@@YAXPEAX@Z"}
+{"/rva":847648,"/size":0,"/vaddr":6443298592,"@id":"__imp_CloseThreadpoolWait"}
+{"/rva":847776,"/size":0,"/vaddr":6443298720,"@id":"__imp__o__invalid_parameter_noinfo"}
+{"/rva":461014,"/size":18,"/vaddr":6442911958,"@id":"__imp_load_IntersectRect"}
+{"/rva":464142,"/size":18,"/vaddr":6442915086,"@id":"__imp_load_SetWindowPos"}
+{"/rva":1043200,"/size":0,"/vaddr":6443494144,"@id":"__security_cookie"}
+{"/procedure_size":12,"/rva":795312,"/size":12,"/vaddr":6443246256,"@id":"`CD3D12Device::CreateFence'::`1'::dtor$0"}
+{"/procedure_size":30,"/rva":809311,"/size":30,"/vaddr":6443260255,"@id":"`CD3D12Device::OpenSharedResource1Extended'::`1'::catch$11"}
+{"/procedure_size":44,"/rva":803003,"/size":44,"/vaddr":6443253947,"@id":"``eh vector constructor iterator''::`1'::fin$0"}
+{"/procedure_size":20,"/rva":721696,"/size":20,"/vaddr":6443172640,"@id":"wistd::__function::__func<<lambda_48a931fcc893f118b9e5b9b355fe0f6a>,void __cdecl(void)>::__clone"}

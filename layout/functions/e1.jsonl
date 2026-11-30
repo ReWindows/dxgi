@@ -1,17 +1,17 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":299028,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(D3DDDI_UPDATEALLOCPROPERTY *)>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":576164,"/size":76,"@id":"??$any_cast@UDisplayMuxAppPreference@Internal@Display@Devices@Windows@winrt@@@std@@YAPEAUDisplayMuxAppPreference@Internal@Display@Devices@Windows@winrt@@QEAVany@0@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":579832,"/size":40,"@id":"??0bad_any_cast@std@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":472304,"/size":40,"@id":"??0bad_cast@std@@QEAA@AEBV01@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":538868,"/size":68,"@id":"??0hresult_error@winrt@@QEAA@AEBU01@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":539040,"/size":476,"@id":"??0hresult_error@winrt@@QEAA@Uhresult@1@Utake_ownership_from_abi_t@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":369984,"/size":548,"@id":"?CreateSwapChain@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC@@PEAPEAUIDXGISwapChain@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":487680,"/size":32,"@id":"?GetDevice@?$CDXGIDeviceSubObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter4@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":654096,"/size":160,"@id":"?OpenSharedResource@CD3D12Device@@UEAAJPEAXHAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":600832,"/size":32,"@id":"?SetPrivateDataInterface@CDXGISwapChain@@WIA@EAAJAEBU_GUID@@PEBUIUnknown@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":601680,"/size":48,"@id":"?UCReleaseUse@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":257732,"/size":236,"@id":"?push_back@heap_buffer@details_abi@wil@@QEAA_NPEBX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":383416,"/size":152,"@id":"McTemplateU0puPR1_EtwEventWriteTransfer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":686800,"/size":308,"@id":"SdbpCheckUptoStringVersion"}
-{"/cfg_edges":[],"/instructions":[],"/rva":789934,"/size":12,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIAdapter4>::SetPrivateDataHelper'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":788608,"/size":12,"@id":"`SwapChainWindowEventHook'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":798938,"/size":77,"@id":"`wil::details::ResultFromCaughtException_CppWinRt'::`1'::catch$7"}
+{"/cfg_edges":[],"/instructions":[],"/rva":299380,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(D3DDDI_UPDATEALLOCPROPERTY *)>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":583764,"/size":76,"@id":"??$any_cast@UDisplayMuxAppPreference@Internal@Display@Devices@Windows@winrt@@@std@@YAPEAUDisplayMuxAppPreference@Internal@Display@Devices@Windows@winrt@@QEAVany@0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":587432,"/size":40,"@id":"??0bad_any_cast@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":472992,"/size":40,"@id":"??0bad_cast@std@@QEAA@AEBV01@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":546388,"/size":68,"@id":"??0hresult_error@winrt@@QEAA@AEBU01@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":546560,"/size":476,"@id":"??0hresult_error@winrt@@QEAA@Uhresult@1@Utake_ownership_from_abi_t@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":369152,"/size":548,"@id":"?CreateSwapChain@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC@@PEAPEAUIDXGISwapChain@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":488368,"/size":32,"@id":"?GetDevice@?$CDXGIDeviceSubObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter4@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":659408,"/size":160,"@id":"?OpenSharedResource@CD3D12Device@@UEAAJPEAXHAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":605840,"/size":32,"@id":"?SetPrivateDataInterface@CDXGISwapChain@@WIA@EAAJAEBU_GUID@@PEBUIUnknown@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":606688,"/size":48,"@id":"?UCReleaseUse@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":258132,"/size":236,"@id":"?push_back@heap_buffer@details_abi@wil@@QEAA_NPEBX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":382632,"/size":152,"@id":"McTemplateU0puPR1_EtwEventWriteTransfer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":692112,"/size":308,"@id":"SdbpCheckUptoStringVersion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":795438,"/size":12,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIAdapter4>::SetPrivateDataHelper'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":794112,"/size":12,"@id":"`SwapChainWindowEventHook'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":804362,"/size":77,"@id":"`wil::details::ResultFromCaughtException_CppWinRt'::`1'::catch$7"}

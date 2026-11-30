@@ -1,13 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":216048,"/size":752,"@id":"??$_Insertion_sort_unchecked@PEAUCDXGIEnumeratedMode@@U?$less@VCDXGIModeDesc@@@std@@@std@@YAPEAUCDXGIEnumeratedMode@@QEAU1@0U?$less@VCDXGIModeDesc@@@0@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":575476,"/size":188,"@id":"??$_Pop_heap_unchecked@PEAUSAdapterDesc@@U?$less@X@std@@@std@@YAXPEAUSAdapterDesc@@0U?$less@X@0@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":343624,"/size":204,"@id":"??$_Try_emplace@AEBU_LUID@@$$V@?$map@U_LUID@@_NU?$less@U_LUID@@@std@@V?$allocator@U?$pair@$$CBU_LUID@@_N@std@@@3@@std@@AEAA?AU?$pair@PEAU?$_Tree_node@U?$pair@$$CBU_LUID@@_N@std@@PEAX@std@@_N@1@AEBU_LUID@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":538936,"/size":52,"@id":"??0hresult_error@winrt@@QEAA@Uhresult@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":540028,"/size":48,"@id":"??1?$_List_node_emplace_op2@V?$allocator@U?$_List_node@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@PEAX@std@@@std@@@std@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":689788,"/size":292,"@id":"??1CRenderPassQuad@RenderPassDx12@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":241980,"/size":192,"@id":"?GetCurrentVariantState@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_WindowedSwapEffectUpgrade@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":555244,"/size":32,"@id":"?IsPresentEffectsPackagePresent@CModule@@QEBA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":372064,"/size":128,"@id":"?IsValidScanoutFormat@CD3D12Device@@UEAAJW4DXGI_FORMAT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":477900,"/size":36,"@id":"?RecordException@details@wil@@YAHJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":383280,"/size":28,"@id":"?SubscribeFeatureStateCacheToConfigurationChanges@details@wil@@YAXPEATwil_details_FeatureStateCache@@W4wil_FeatureChangeTime@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":799573,"/size":40,"@id":"`CDXGIOutput::FindClosestMatchingMode1'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":806195,"/size":40,"@id":"`std::vector<SRConstantBuffer *,std::allocator<SRConstantBuffer *> >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":216064,"/size":752,"@id":"??$_Insertion_sort_unchecked@PEAUCDXGIEnumeratedMode@@U?$less@VCDXGIModeDesc@@@std@@@std@@YAPEAUCDXGIEnumeratedMode@@QEAU1@0U?$less@VCDXGIModeDesc@@@0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":583076,"/size":188,"@id":"??$_Pop_heap_unchecked@PEAUSAdapterDesc@@U?$less@X@std@@@std@@YAXPEAUSAdapterDesc@@0U?$less@X@0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":343976,"/size":204,"@id":"??$_Try_emplace@AEBU_LUID@@$$V@?$map@U_LUID@@_NU?$less@U_LUID@@@std@@V?$allocator@U?$pair@$$CBU_LUID@@_N@std@@@3@@std@@AEAA?AU?$pair@PEAU?$_Tree_node@U?$pair@$$CBU_LUID@@_N@std@@PEAX@std@@_N@1@AEBU_LUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":546456,"/size":52,"@id":"??0hresult_error@winrt@@QEAA@Uhresult@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":547548,"/size":48,"@id":"??1?$_List_node_emplace_op2@V?$allocator@U?$_List_node@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@PEAX@std@@@std@@@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":695100,"/size":292,"@id":"??1CRenderPassQuad@RenderPassDx12@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":242280,"/size":192,"@id":"?GetCurrentVariantState@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_WindowedSwapEffectUpgrade@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":562844,"/size":32,"@id":"?IsPresentEffectsPackagePresent@CModule@@QEBA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":371232,"/size":128,"@id":"?IsValidScanoutFormat@CD3D12Device@@UEAAJW4DXGI_FORMAT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":478588,"/size":36,"@id":"?RecordException@details@wil@@YAHJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":382496,"/size":28,"@id":"?SubscribeFeatureStateCacheToConfigurationChanges@details@wil@@YAXPEATwil_details_FeatureStateCache@@W4wil_FeatureChangeTime@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":805086,"/size":40,"@id":"`CDXGIOutput::FindClosestMatchingMode1'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":811708,"/size":40,"@id":"`std::vector<SRConstantBuffer *,std::allocator<SRConstantBuffer *> >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$0"}
