@@ -1,17 +1,17 @@
-{"/rva":207516,"/size":104,"/vaddr":6442658460,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0MAAAAAAN@@@V?$Valid@$0MAAAACLG@@@V?$Valid@$0MAAAAABH@@@V?$Valid@$0MAAAAAKL@@@V?$Valid@$0MAAAAACC@@@V?$Valid@$0MAAAAALL@@@V?$Valid@$0IAAAAACF@@@V?$Valid@$0MAAAAHBI@@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@@@@@YAII@Z"}
-{"/rva":118912,"/size":0,"/vaddr":6442569856,"@id":"??1length_error@std@@UEAA@XZ"}
+{"/rva":206892,"/size":104,"/vaddr":6442657836,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0MAAAAAAN@@@V?$Valid@$0MAAAACLG@@@V?$Valid@$0MAAAAABH@@@V?$Valid@$0MAAAAAKL@@@V?$Valid@$0MAAAAACC@@@V?$Valid@$0MAAAAALL@@@V?$Valid@$0IAAAAACF@@@V?$Valid@$0MAAAAHBI@@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@@@@@YAII@Z"}
+{"/rva":121632,"/size":0,"/vaddr":6442572576,"@id":"??1length_error@std@@UEAA@XZ"}
 {"/rva":398080,"/size":0,"/vaddr":6442849024,"@id":"??_7?$CUseCountedObject@V?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@6BIDXGIResource1@@@"}
-{"/rva":443152,"/size":0,"/vaddr":6442894096,"@id":"??_C@_0BD@HBCICEFI@ASTC_10X6_TYPELESS?$AA@"}
-{"/rva":105792,"/size":0,"/vaddr":6442556736,"@id":"?ConvertToKMT@CDXGISwapChain@@SAXPEBUDXGI_MULTIPLANE_OVERLAY_ATTRIBUTES@@PEAU_D3DKMT_MULTIPLANE_OVERLAY_ATTRIBUTES3@@@Z"}
-{"/rva":340080,"/size":84,"/vaddr":6442791024,"@id":"?GetBackgroundColor@CDXGISwapChain@@UEAAJPEAU_D3DCOLORVALUE@@@Z"}
-{"/rva":219840,"/size":97,"/vaddr":6442670784,"@id":"?GetUMDDeviceSize@CDXGIBaseAdapter@@UEAA_KIII@Z"}
-{"/rva":26208,"/size":64,"/vaddr":6442477152,"@id":"?UCReleaseUse@CPublicUseCountWatcher@@UEAAKXZ"}
-{"/rva":96780,"/size":0,"/vaddr":6442547724,"@id":"?Unlock@ObjectLock@CDXGISwapChain@@QEAAXXZ"}
-{"/procedure_size":45,"/rva":99080,"/size":45,"/vaddr":6442550024,"@id":"NotificationRegistry::NotificationRecord::Notify"}
-{"/rva":124800,"/size":32,"/vaddr":6442575744,"@id":"__imp_load_IntersectRect"}
-{"/rva":128320,"/size":32,"/vaddr":6442579264,"@id":"__imp_load_SetWindowPos"}
+{"/rva":443200,"/size":0,"/vaddr":6442894144,"@id":"??_C@_0BD@HBCICEFI@ASTC_10X6_TYPELESS?$AA@"}
+{"/rva":108512,"/size":0,"/vaddr":6442559456,"@id":"?ConvertToKMT@CDXGISwapChain@@SAXPEBUDXGI_MULTIPLANE_OVERLAY_ATTRIBUTES@@PEAU_D3DKMT_MULTIPLANE_OVERLAY_ATTRIBUTES3@@@Z"}
+{"/rva":338656,"/size":84,"/vaddr":6442789600,"@id":"?GetBackgroundColor@CDXGISwapChain@@UEAAJPEAU_D3DCOLORVALUE@@@Z"}
+{"/rva":219008,"/size":97,"/vaddr":6442669952,"@id":"?GetUMDDeviceSize@CDXGIBaseAdapter@@UEAA_KIII@Z"}
+{"/rva":26832,"/size":64,"/vaddr":6442477776,"@id":"?UCReleaseUse@CPublicUseCountWatcher@@UEAAKXZ"}
+{"/rva":100220,"/size":0,"/vaddr":6442551164,"@id":"?Unlock@ObjectLock@CDXGISwapChain@@QEAAXXZ"}
+{"/procedure_size":45,"/rva":101656,"/size":45,"/vaddr":6442552600,"@id":"NotificationRegistry::NotificationRecord::Notify"}
+{"/rva":127520,"/size":32,"/vaddr":6442578464,"@id":"__imp_load_IntersectRect"}
+{"/rva":131040,"/size":32,"/vaddr":6442581984,"@id":"__imp_load_SetWindowPos"}
 {"/rva":516768,"/size":0,"/vaddr":6442967712,"@id":"__security_cookie"}
-{"/procedure_size":12,"/rva":137662,"/size":12,"/vaddr":6442588606,"@id":"`CDXGISwapChain::CreateSurfaceInternalExtended'::`1'::dtor$0"}
-{"/procedure_size":16,"/rva":140632,"/size":16,"/vaddr":6442591576,"@id":"`CDXGISwapChain::PresentImpl'::`1'::dtor$3"}
-{"/procedure_size":44,"/rva":142309,"/size":44,"/vaddr":6442593253,"@id":"``eh vector constructor iterator''::`1'::fin$0"}
-{"/procedure_size":32,"/rva":135005,"/size":32,"/vaddr":6442585949,"@id":"`std::_List_alloc<0,std::_List_base_types<NotificationRegistry::NotificationRecord,std::allocator<NotificationRegistry::NotificationRecord> > >::_Buynode0'::`1'::catch$0"}
+{"/procedure_size":12,"/rva":140424,"/size":12,"/vaddr":6442591368,"@id":"`CDXGISwapChain::CreateSurfaceInternalExtended'::`1'::dtor$0"}
+{"/procedure_size":16,"/rva":143336,"/size":16,"/vaddr":6442594280,"@id":"`CDXGISwapChain::PresentImpl'::`1'::dtor$3"}
+{"/procedure_size":44,"/rva":145013,"/size":44,"/vaddr":6442595957,"@id":"``eh vector constructor iterator''::`1'::fin$0"}
+{"/procedure_size":32,"/rva":137767,"/size":32,"/vaddr":6442588711,"@id":"`std::_List_alloc<0,std::_List_base_types<NotificationRegistry::NotificationRecord,std::allocator<NotificationRegistry::NotificationRecord> > >::_Buynode0'::`1'::catch$0"}

@@ -1,12 +1,12 @@
-{"/rva":131408,"/size":16,"/vaddr":6442582352,"@id":"?AddRef@?$CMTUseCountedObject@VCDXGISwapChain@@@@WBA@EAAKXZ"}
-{"/rva":103612,"/size":68,"/vaddr":6442554556,"@id":"?Combine@AutoHRGN@@QEAAHPEAUHRGN__@@H@Z"}
-{"/rva":133072,"/size":16,"/vaddr":6442584016,"@id":"?SetPrivateData@?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@W7EAAJAEBU_GUID@@IPEBX@Z"}
-{"/rva":271424,"/size":56,"/vaddr":6442722368,"@id":"?Unmap@CSourceBitsExistingDXGISurface@@UEAAXXZ"}
-{"/rva":362384,"/size":64,"/vaddr":6442813328,"@id":"?UnregisterStereoStatusWinRTDisplayPropertiesCB@CDXGIFactory@@UEAAXXZ"}
+{"/rva":134144,"/size":16,"/vaddr":6442585088,"@id":"?AddRef@?$CMTUseCountedObject@VCDXGISwapChain@@@@WBA@EAAKXZ"}
+{"/rva":106188,"/size":68,"/vaddr":6442557132,"@id":"?Combine@AutoHRGN@@QEAAHPEAUHRGN__@@H@Z"}
+{"/rva":135760,"/size":16,"/vaddr":6442586704,"@id":"?SetPrivateData@?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@W7EAAJAEBU_GUID@@IPEBX@Z"}
+{"/rva":269776,"/size":56,"/vaddr":6442720720,"@id":"?Unmap@CSourceBitsExistingDXGISurface@@UEAAXXZ"}
+{"/rva":361168,"/size":64,"/vaddr":6442812112,"@id":"?UnregisterStereoStatusWinRTDisplayPropertiesCB@CDXGIFactory@@UEAAXXZ"}
 {"/rva":411896,"/size":0,"/vaddr":6442862840,"@id":"DXGIEtwProviderGuid"}
-{"/rva":129552,"/size":32,"/vaddr":6442580496,"@id":"__imp_load_GetWindowCompositionAttribute"}
+{"/rva":132272,"/size":32,"/vaddr":6442583216,"@id":"__imp_load_GetWindowCompositionAttribute"}
 {"/rva":415392,"/size":0,"/vaddr":6442866336,"@id":"__sz_ext_ms_win_gdi_draw_l1_1_1_dll"}
-{"/procedure_size":37,"/rva":310190,"/size":37,"/vaddr":6442761134,"@id":"`CDXGIFactory::EnumWarpAdapter'::`1'::catch$0"}
-{"/procedure_size":16,"/rva":324657,"/size":16,"/vaddr":6442775601,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGIIndirectSwapChain>::SetPrivateDataHelper'::`1'::dtor$7"}
-{"/procedure_size":40,"/rva":134228,"/size":40,"/vaddr":6442585172,"@id":"`std::_Hash<std::_Umap_traits<SGuid,CPrivateData,std::_Uhash_compare<SGuid,std::hash<SGuid>,std::equal_to<SGuid> >,std::allocator<std::pair<SGuid const ,CPrivateData> >,0> >::_Insert<std::pair<SGuid const ,CPrivateData> & __ptr64,std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<SGuid const ,CPrivateData> > > > >'::`1'::catch$1"}
-{"/rva":130594,"/size":12,"/vaddr":6442581538,"@id":"memcmp"}
+{"/procedure_size":37,"/rva":308718,"/size":37,"/vaddr":6442759662,"@id":"`CDXGIFactory::EnumWarpAdapter'::`1'::catch$0"}
+{"/procedure_size":16,"/rva":323409,"/size":16,"/vaddr":6442774353,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGIIndirectSwapChain>::SetPrivateDataHelper'::`1'::dtor$7"}
+{"/procedure_size":40,"/rva":136952,"/size":40,"/vaddr":6442587896,"@id":"`std::_Hash<std::_Umap_traits<SGuid,CPrivateData,std::_Uhash_compare<SGuid,std::hash<SGuid>,std::equal_to<SGuid> >,std::allocator<std::pair<SGuid const ,CPrivateData> >,0> >::_Insert<std::pair<SGuid const ,CPrivateData> & __ptr64,std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<SGuid const ,CPrivateData> > > > >'::`1'::catch$1"}
+{"/rva":133314,"/size":12,"/vaddr":6442584258,"@id":"memcmp"}

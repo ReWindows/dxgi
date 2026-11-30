@@ -1,11 +1,11 @@
-{"/rva":24088,"/size":0,"/vaddr":6442475032,"@id":"??$IsCaptureEnabled@$$A6AJAEBU_GUID@@PEAPEAX@Z@DXCapture@@YAP6AJAEBU_GUID@@PEAPEAX@ZP6AJ01@ZPEBD3@Z"}
-{"/rva":114312,"/size":0,"/vaddr":6442565256,"@id":"??0CDDI_PRIMARY_DESC@@QEAA@IAEBUDXGI_MODE_DESC1@@W4DXGI_MODE_ROTATION@@I@Z"}
-{"/rva":244492,"/size":104,"/vaddr":6442695436,"@id":"??1CETWEvent_IDXGIOutput_FindClosestMatchingMode@@QEAA@XZ"}
-{"/rva":410352,"/size":0,"/vaddr":6442861296,"@id":"??_C@_0CA@IKEDNEKH@D3DKMTOpenAdapterFromDeviceName?$AA@"}
-{"/rva":122240,"/size":64,"/vaddr":6442573184,"@id":"??_Gtype_info@@UEAAPEAXI@Z"}
-{"/rva":109952,"/size":0,"/vaddr":6442560896,"@id":"?CreateFullscreenObjects@CDXGISwapChain@@IEAAXPEAVCDXGIOutput@@PEBUCDXGIEnumeratedMode@@IIPEBI@Z"}
-{"/rva":204096,"/size":0,"/vaddr":6442655040,"@id":"?UCEstablishCyclicReferences@CDXGIIndirectSwapChain@@UEAAXXZ"}
-{"/rva":431888,"/size":0,"/vaddr":6442882832,"@id":"WNF_IMSN_IMMERSIVEMONITORCHANGED"}
+{"/rva":24712,"/size":0,"/vaddr":6442475656,"@id":"??$IsCaptureEnabled@$$A6AJAEBU_GUID@@PEAPEAX@Z@DXCapture@@YAP6AJAEBU_GUID@@PEAPEAX@ZP6AJ01@ZPEBD3@Z"}
+{"/rva":117032,"/size":0,"/vaddr":6442567976,"@id":"??0CDDI_PRIMARY_DESC@@QEAA@IAEBUDXGI_MODE_DESC1@@W4DXGI_MODE_ROTATION@@I@Z"}
+{"/rva":243644,"/size":104,"/vaddr":6442694588,"@id":"??1CETWEvent_IDXGIOutput_FindClosestMatchingMode@@QEAA@XZ"}
+{"/rva":410368,"/size":0,"/vaddr":6442861312,"@id":"??_C@_0CA@IKEDNEKH@D3DKMTOpenAdapterFromDeviceName?$AA@"}
+{"/rva":124960,"/size":64,"/vaddr":6442575904,"@id":"??_Gtype_info@@UEAAPEAXI@Z"}
+{"/rva":112672,"/size":0,"/vaddr":6442563616,"@id":"?CreateFullscreenObjects@CDXGISwapChain@@IEAAXPEAVCDXGIOutput@@PEBUCDXGIEnumeratedMode@@IIPEBI@Z"}
+{"/rva":203472,"/size":0,"/vaddr":6442654416,"@id":"?UCEstablishCyclicReferences@CDXGIIndirectSwapChain@@UEAAXXZ"}
+{"/rva":432080,"/size":0,"/vaddr":6442883024,"@id":"WNF_IMSN_IMMERSIVEMONITORCHANGED"}
 {"/rva":549576,"/size":0,"/vaddr":6443000520,"@id":"__imp_EqualRgn"}
 {"/rva":403408,"/size":0,"/vaddr":6442854352,"@id":"__imp_NtBindCompositionSurface"}
-{"/procedure_size":32,"/rva":133964,"/size":32,"/vaddr":6442584908,"@id":"`std::vector<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<SGuid const ,CPrivateData> > > >,std::_Wrap_alloc<std::allocator<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<SGuid const ,CPrivateData> > > > > > >::_Reallocate'::`1'::catch$0"}
+{"/procedure_size":32,"/rva":136646,"/size":32,"/vaddr":6442587590,"@id":"`std::vector<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<SGuid const ,CPrivateData> > > >,std::_Wrap_alloc<std::allocator<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<SGuid const ,CPrivateData> > > > > > >::_Reallocate'::`1'::catch$0"}

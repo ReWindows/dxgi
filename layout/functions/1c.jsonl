@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":17080,"/size":53,"@id":"??4?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAB@@@VNoOp@@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@@@USAPIETWHelper@?1??CheckPresentDurationSupport@CDXGISwapChain@@UEAAJIPEAI0@Z@@@QEAA?AV0@J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":206184,"/size":64,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAB@@@V?$Valid@$0IIHKAAAF@@@V?$Valid@$0IIHKAAAL@@@V?$Valid@$0IIHKAAAE@@@VNoOp@@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@@@VDXGIContractHrBase@@@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41184,"/size":175,"@id":"?GetDesc1@CDXGIAdapter@@UEAAJPEAUDXGI_ADAPTER_DESC1@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":360752,"/size":71,"@id":"?IsStereoEnabledInternal@StereoModuleData@@SA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":132576,"/size":16,"@id":"?Release@?$CComObject@VCDXGIAdapter@@@ATL@@WII@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":128224,"/size":32,"@id":"__imp_load_UnhookWindowsHookEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":139854,"/size":12,"@id":"`CDXGISwapChain::CPrepWin32Sentinel::PrepWin32AndReturnAddRefedOutput'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":288433,"/size":12,"@id":"`std::_Med3<SAdapterDesc * __ptr64>'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205560,"/size":64,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAB@@@V?$Valid@$0IIHKAAAF@@@V?$Valid@$0IIHKAAAL@@@V?$Valid@$0IIHKAAAE@@@VNoOp@@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@@@VDXGIContractHrBase@@@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41904,"/size":175,"@id":"?GetDesc1@CDXGIAdapter@@UEAAJPEAUDXGI_ADAPTER_DESC1@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":359536,"/size":71,"@id":"?IsStereoEnabledInternal@StereoModuleData@@SA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":135264,"/size":16,"@id":"?Release@?$CComObject@VCDXGIAdapter@@@ATL@@WII@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":130944,"/size":32,"@id":"__imp_load_UnhookWindowsHookEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":142568,"/size":12,"@id":"`CDXGISwapChain::CPrepWin32Sentinel::PrepWin32AndReturnAddRefedOutput'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":287009,"/size":12,"@id":"`std::_Med3<SAdapterDesc * __ptr64>'::`1'::dtor$0"}

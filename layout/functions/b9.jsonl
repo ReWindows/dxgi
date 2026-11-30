@@ -1,3 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":64392,"/size":213,"@id":"?RemoveAdapter@CDXGIFactory@@QEAAXPEAVCDXGIAdapter@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":141134,"/size":12,"@id":"`MaximizedWindowedFullscreenGame'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":141411,"/size":12,"@id":"`SwapChainWindowEventHook'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":64808,"/size":213,"@id":"?RemoveAdapter@CDXGIFactory@@QEAAXPEAVCDXGIAdapter@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":143838,"/size":12,"@id":"`MaximizedWindowedFullscreenGame'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":144115,"/size":12,"@id":"`SwapChainWindowEventHook'::`1'::dtor$2"}

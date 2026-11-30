@@ -1568,6 +1568,14 @@ inline void CLockedFactoryChild_vslot_1_ReleaseLock_2(void* self) {
     function_ptr(self);
 }
 
+// Slot 0; identity_ambiguous=true; ABI-equivalent=true.
+[[nodiscard]] inline void* com_error_vslot_0_abi_equivalent(void* self, std::uint32_t p0) {
+    using Fn = void* (*)(void*, std::uint32_t);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[0]));
+    return function_ptr(self, p0);
+}
+
 // Slot 0; identity_ambiguous=false; ABI-equivalent=true.
 inline void ATL__CComObject_class_CDXGIOutputDuplication_vslot_0_TakeLock(void* self) {
     using Fn = void (*)(void*);
@@ -1582,14 +1590,6 @@ inline void ATL__CComObject_class_CDXGIOutputDuplication_vslot_1_ReleaseLock(voi
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[1]));
     function_ptr(self);
-}
-
-// Slot 0; identity_ambiguous=true; ABI-equivalent=true.
-[[nodiscard]] inline void* com_error_vslot_0_abi_equivalent(void* self, std::uint32_t p0) {
-    using Fn = void* (*)(void*, std::uint32_t);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[0]));
-    return function_ptr(self, p0);
 }
 
 // Slot 3; identity_ambiguous=false; ABI-equivalent=true.

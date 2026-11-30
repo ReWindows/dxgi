@@ -1,15 +1,15 @@
-{"/rva":441360,"/size":0,"/vaddr":6442892304,"@id":"??_C@_08BLCNBBC@A8_UNORM?$AA@"}
+{"/rva":441408,"/size":0,"/vaddr":6442892352,"@id":"??_C@_08BLCNBBC@A8_UNORM?$AA@"}
 {"/rva":414088,"/size":0,"/vaddr":6442865032,"@id":"??_C@_0BA@ENLPPKBN@no?5such?5process?$AA@"}
-{"/rva":436296,"/size":0,"/vaddr":6442887240,"@id":"??_C@_0BE@NGOIOOF@LazyAttachToMonitor?$AA@"}
-{"/rva":371296,"/size":0,"/vaddr":6442822240,"@id":"??_E?$CComObject@VCDXGI2Enumeration@@@ATL@@UEAAPEAXI@Z"}
-{"/rva":303744,"/size":304,"/vaddr":6442754688,"@id":"?CreateSwapChainDDA@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC1@@PEAUIDXGIOutput@@PEAPEAUIDXGISwapChainDWM1@@@Z"}
-{"/rva":206940,"/size":524,"/vaddr":6442657884,"@id":"?RotateBackBufferIdentities@?$CRotateBackBufferIdentities@UCDXGISwapChainWrapper@@@@QEAAJ_N@Z"}
-{"/procedure_size":572,"/rva":71328,"/size":572,"/vaddr":6442522272,"@id":"CDXGISwapChain::ComposePartialPresentation"}
-{"/rva":435544,"/size":0,"/vaddr":6442886488,"@id":"_GUID_bbfeb1e3_6f00_4ad0_a003_dc3c98c415e8"}
+{"/rva":436456,"/size":0,"/vaddr":6442887400,"@id":"??_C@_0BE@NGOIOOF@LazyAttachToMonitor?$AA@"}
+{"/rva":370640,"/size":0,"/vaddr":6442821584,"@id":"??_E?$CComObject@VCDXGI2Enumeration@@@ATL@@UEAAPEAXI@Z"}
+{"/rva":302320,"/size":304,"/vaddr":6442753264,"@id":"?CreateSwapChainDDA@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC1@@PEAUIDXGIOutput@@PEAPEAUIDXGISwapChainDWM1@@@Z"}
+{"/rva":206316,"/size":524,"/vaddr":6442657260,"@id":"?RotateBackBufferIdentities@?$CRotateBackBufferIdentities@UCDXGISwapChainWrapper@@@@QEAAJ_N@Z"}
+{"/procedure_size":572,"/rva":72064,"/size":572,"/vaddr":6442523008,"@id":"CDXGISwapChain::ComposePartialPresentation"}
+{"/rva":435704,"/size":0,"/vaddr":6442886648,"@id":"_GUID_bbfeb1e3_6f00_4ad0_a003_dc3c98c415e8"}
 {"/rva":402888,"/size":0,"/vaddr":6442853832,"@id":"__imp_SetSecurityDescriptorDacl"}
-{"/procedure_size":12,"/rva":305583,"/size":12,"/vaddr":6442756527,"@id":"`CDXGIFactory::CreateSwapChainForHwndImpl'::`1'::dtor$3"}
-{"/procedure_size":38,"/rva":314281,"/size":38,"/vaddr":6442765225,"@id":"`CDXGIFactory::GetOutput'::`1'::dtor$1"}
-{"/procedure_size":49,"/rva":138726,"/size":49,"/vaddr":6442589670,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$11"}
-{"/procedure_size":19,"/rva":138813,"/size":19,"/vaddr":6442589757,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$14"}
-{"/procedure_size":12,"/rva":269179,"/size":12,"/vaddr":6442720123,"@id":"`ResolvingNonConvertingCopy'::`1'::dtor$0"}
-{"/procedure_size":62,"/rva":21200,"/size":62,"/vaddr":6442472144,"@id":"std::_Uninit_move<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo> > > > * __ptr64,std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo> > > > * __ptr64,std::_Wrap_alloc<std::allocator<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo> > > > > >,std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo> > > > >"}
+{"/procedure_size":12,"/rva":304159,"/size":12,"/vaddr":6442755103,"@id":"`CDXGIFactory::CreateSwapChainForHwndImpl'::`1'::dtor$3"}
+{"/procedure_size":38,"/rva":312809,"/size":38,"/vaddr":6442763753,"@id":"`CDXGIFactory::GetOutput'::`1'::dtor$1"}
+{"/procedure_size":49,"/rva":141494,"/size":49,"/vaddr":6442592438,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$11"}
+{"/procedure_size":19,"/rva":141581,"/size":19,"/vaddr":6442592525,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$14"}
+{"/procedure_size":12,"/rva":268363,"/size":12,"/vaddr":6442719307,"@id":"`ResolvingNonConvertingCopy'::`1'::dtor$0"}
+{"/procedure_size":62,"/rva":21100,"/size":62,"/vaddr":6442472044,"@id":"std::_Uninit_move<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo> > > > * __ptr64,std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo> > > > * __ptr64,std::_Wrap_alloc<std::allocator<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo> > > > > >,std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo> > > > >"}

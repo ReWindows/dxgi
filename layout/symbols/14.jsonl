@@ -1,20 +1,20 @@
-{"/rva":118680,"/size":40,"/vaddr":6442569624,"@id":"??0length_error@std@@QEAA@AEBV01@@Z"}
-{"/rva":363904,"/size":234,"/vaddr":6442814848,"@id":"??1CDXGILightweightDevice@@IEAA@XZ"}
+{"/rva":121400,"/size":40,"/vaddr":6442572344,"@id":"??0length_error@std@@QEAA@AEBV01@@Z"}
+{"/rva":362688,"/size":234,"/vaddr":6442813632,"@id":"??1CDXGILightweightDevice@@IEAA@XZ"}
 {"/rva":412344,"/size":0,"/vaddr":6442863288,"@id":"??_C@_0BE@JIDOCPHM@directory?5not?5empty?$AA@"}
 {"/rva":409048,"/size":0,"/vaddr":6442859992,"@id":"??_C@_0BH@NOCFIKGL@D3DKMTCreateKeyedMutex?$AA@"}
-{"/rva":297876,"/size":384,"/vaddr":6442748820,"@id":"?CloseAndSubmitCommandList@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@AEAAXIW4QueueType@1@@Z"}
-{"/rva":315008,"/size":16,"/vaddr":6442765952,"@id":"?GetPrivateData@CDXGISwapChain@@UEAAJAEBU_GUID@@PEAIPEAX@Z"}
-{"/rva":101448,"/size":48,"/vaddr":6442552392,"@id":"?_Tidy@?$vector@U_D3DKMT_ADAPTERINFO@@V?$allocator@U_D3DKMT_ADAPTERINFO@@@std@@@std@@IEAAXXZ"}
-{"/procedure_size":114,"/rva":36396,"/size":114,"/vaddr":6442487340,"@id":"ATL::CComObject<CDXGIAdapter>::CreateInstance"}
-{"/rva":128532,"/size":92,"/vaddr":6442579476,"@id":"IsGetClientRectPresent"}
+{"/rva":296452,"/size":384,"/vaddr":6442747396,"@id":"?CloseAndSubmitCommandList@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@AEAAXIW4QueueType@1@@Z"}
+{"/rva":313792,"/size":16,"/vaddr":6442764736,"@id":"?GetPrivateData@CDXGISwapChain@@UEAAJAEBU_GUID@@PEAIPEAX@Z"}
+{"/rva":104024,"/size":48,"/vaddr":6442554968,"@id":"?_Tidy@?$vector@U_D3DKMT_ADAPTERINFO@@V?$allocator@U_D3DKMT_ADAPTERINFO@@@std@@@std@@IEAAXXZ"}
+{"/procedure_size":114,"/rva":37020,"/size":114,"/vaddr":6442487964,"@id":"ATL::CComObject<CDXGIAdapter>::CreateInstance"}
+{"/rva":131252,"/size":92,"/vaddr":6442582196,"@id":"IsGetClientRectPresent"}
 {"/rva":402712,"/size":0,"/vaddr":6442853656,"@id":"__imp_DrvQueryAdapterPopulationUniqueness"}
 {"/rva":402528,"/size":0,"/vaddr":6442853472,"@id":"__imp_ReleaseSemaphore"}
-{"/rva":124896,"/size":32,"/vaddr":6442575840,"@id":"__imp_load_IsRectEmpty"}
+{"/rva":127616,"/size":32,"/vaddr":6442578560,"@id":"__imp_load_IsRectEmpty"}
 {"/rva":403104,"/size":0,"/vaddr":6442854048,"@id":"__imp_time"}
-{"/procedure_size":37,"/rva":136246,"/size":37,"/vaddr":6442587190,"@id":"`CDXGIFactory::SampleAdapters'::`1'::catch$1"}
-{"/procedure_size":27,"/rva":268341,"/size":27,"/vaddr":6442719285,"@id":"`CDXGIOutput::ModifyGammaControl'::`1'::catch$1"}
-{"/procedure_size":16,"/rva":139198,"/size":16,"/vaddr":6442590142,"@id":"`CDXGISwapChain::ObjectLock::~ObjectLock'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":324673,"/size":12,"/vaddr":6442775617,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGIIndirectSwapChain>::SetPrivateDataHelper'::`1'::dtor$1"}
-{"/procedure_size":12,"/rva":134600,"/size":12,"/vaddr":6442585544,"@id":"`CMTUseCountedObject<CDXGISwapChain>::CMTUseCountedObject<CDXGISwapChain>'::`1'::dtor$2"}
-{"/procedure_size":16,"/rva":246083,"/size":16,"/vaddr":6442697027,"@id":"`CSourceBitsExistingDXGISurface::`scalar deleting destructor''::`1'::dtor$1"}
-{"/rva":501656,"/size":0,"/vaddr":6442952600,"@id":"ext-ms-win-ntuser-window-l1-1-1_NULL_THUNK_DATA_DLN"}
+{"/procedure_size":37,"/rva":138990,"/size":37,"/vaddr":6442589934,"@id":"`CDXGIFactory::SampleAdapters'::`1'::catch$1"}
+{"/procedure_size":27,"/rva":267493,"/size":27,"/vaddr":6442718437,"@id":"`CDXGIOutput::ModifyGammaControl'::`1'::catch$1"}
+{"/procedure_size":16,"/rva":141954,"/size":16,"/vaddr":6442592898,"@id":"`CDXGISwapChain::ObjectLock::~ObjectLock'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":323425,"/size":12,"/vaddr":6442774369,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGIIndirectSwapChain>::SetPrivateDataHelper'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":137324,"/size":12,"/vaddr":6442588268,"@id":"`CMTUseCountedObject<CDXGISwapChain>::CMTUseCountedObject<CDXGISwapChain>'::`1'::dtor$2"}
+{"/procedure_size":16,"/rva":245235,"/size":16,"/vaddr":6442696179,"@id":"`CSourceBitsExistingDXGISurface::`scalar deleting destructor''::`1'::dtor$1"}
+{"/rva":501696,"/size":0,"/vaddr":6442952640,"@id":"ext-ms-win-ntuser-window-l1-1-1_NULL_THUNK_DATA_DLN"}

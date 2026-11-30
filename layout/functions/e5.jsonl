@@ -1,13 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":229788,"/size":260,"@id":"??$StretchScanline@$0FI@$0BI@@@YAXPEAEII0II@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":245712,"/size":64,"@id":"??_E?$CComObject@VCDXGIOutputDuplication@@@ATL@@UEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":369132,"/size":220,"@id":"?LogCreateSwapChainDDAEvent@CDXGITelemetryHelper@@QEAAXPEBUDXGI_SWAP_CHAIN_DESC1@@PEAPEAUIDXGISwapChainDWM1@@J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":322224,"/size":32,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":126064,"/size":128,"@id":"__tailMerge_ext_ms_win_gdi_dc_l1_2_0_dll"}
-{"/cfg_edges":[],"/instructions":[],"/rva":124672,"/size":128,"@id":"__tailMerge_ext_ms_win_ntuser_rectangle_ext_l1_1_0_dll"}
-{"/cfg_edges":[],"/instructions":[],"/rva":370977,"/size":12,"@id":"`ATL::CComObject<CDXGI2Enumeration>::~CComObject<CDXGI2Enumeration>'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":136746,"/size":27,"@id":"`CDXGIFactory::FinalConstruct'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":318000,"/size":48,"@id":"`CDXGIFactory::OnAltEnter'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":135189,"/size":12,"@id":"`CDestructionNotifier::Destroy'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":135748,"/size":16,"@id":"`CDriverBlockList::CDriverBlockList'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":283249,"/size":12,"@id":"`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":300667,"/size":12,"@id":"`TComObject<CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList> >::CreateInstance'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":230280,"/size":260,"@id":"??$StretchScanline@$0FI@$0BI@@@YAXPEAEII0II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":244864,"/size":64,"@id":"??_E?$CComObject@VCDXGIOutputDuplication@@@ATL@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":368476,"/size":220,"@id":"?LogCreateSwapChainDDAEvent@CDXGITelemetryHelper@@QEAAXPEBUDXGI_SWAP_CHAIN_DESC1@@PEAPEAUIDXGISwapChainDWM1@@J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":320976,"/size":32,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128784,"/size":128,"@id":"__tailMerge_ext_ms_win_gdi_dc_l1_2_0_dll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127392,"/size":128,"@id":"__tailMerge_ext_ms_win_ntuser_rectangle_ext_l1_1_0_dll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":370321,"/size":12,"@id":"`ATL::CComObject<CDXGI2Enumeration>::~CComObject<CDXGI2Enumeration>'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":139490,"/size":27,"@id":"`CDXGIFactory::FinalConstruct'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":316784,"/size":48,"@id":"`CDXGIFactory::OnAltEnter'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":137951,"/size":12,"@id":"`CDestructionNotifier::Destroy'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138510,"/size":16,"@id":"`CDriverBlockList::CDriverBlockList'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":281601,"/size":12,"@id":"`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":299243,"/size":12,"@id":"`TComObject<CD3D12DeviceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList> >::CreateInstance'::`1'::dtor$0"}

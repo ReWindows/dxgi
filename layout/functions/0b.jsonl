@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":233492,"/size":272,"@id":"??$StretchScanline@$0FH@$0FH@@@YAXPEAEII0II@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29488,"/size":96,"@id":"??1?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGIFactory5@@@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":97652,"/size":56,"@id":"?CopyTo@?$CComPtrBase@UIDXGIResource@@@ATL@@QEAAJPEAPEAUIDXGIResource@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":267706,"/size":12,"@id":"`CDXGIOutput::GetOwnerDevice'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":272097,"/size":32,"@id":"`std::vector<CDXGIEnumeratedMode,std::allocator<CDXGIEnumeratedMode> >::_Reallocate'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":274338,"/size":32,"@id":"`std::vector<DISPLAYCONFIG_PATH_INFO,std::allocator<DISPLAYCONFIG_PATH_INFO> >::resize'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":122550,"/size":12,"@id":"memset"}
+{"/cfg_edges":[],"/instructions":[],"/rva":229504,"/size":272,"@id":"??$StretchScanline@$0FH@$0FH@@@YAXPEAEII0II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30112,"/size":96,"@id":"??1?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGIFactory5@@@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":101092,"/size":56,"@id":"?CopyTo@?$CComPtrBase@UIDXGIResource@@@ATL@@QEAAJPEAPEAUIDXGIResource@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":266858,"/size":12,"@id":"`CDXGIOutput::GetOwnerDevice'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":270449,"/size":32,"@id":"`std::vector<CDXGIEnumeratedMode,std::allocator<CDXGIEnumeratedMode> >::_Reallocate'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":272690,"/size":32,"@id":"`std::vector<DISPLAYCONFIG_PATH_INFO,std::allocator<DISPLAYCONFIG_PATH_INFO> >::resize'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":125270,"/size":12,"@id":"memset"}

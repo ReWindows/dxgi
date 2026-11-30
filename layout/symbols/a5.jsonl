@@ -1,11 +1,11 @@
-{"/rva":232120,"/size":0,"/vaddr":6442683064,"@id":"??$StretchScanline@$0FJ@$0FI@@@YAXPEAEII0II@Z"}
-{"/rva":101988,"/size":0,"/vaddr":6442552932,"@id":"??$_Sort@PEAUSAdapterDesc@@_J@std@@YAXPEAUSAdapterDesc@@0_J@Z"}
-{"/rva":364328,"/size":626,"/vaddr":6442815272,"@id":"?Create@CDXGIIndirectSwapChain@@AEAAXPEBU_SECURITY_ATTRIBUTES@@KPEBGKPEAPEAUIDXGIResource@@PEAX@Z"}
+{"/rva":232612,"/size":0,"/vaddr":6442683556,"@id":"??$StretchScanline@$0FJ@$0FI@@@YAXPEAEII0II@Z"}
+{"/rva":104564,"/size":0,"/vaddr":6442555508,"@id":"??$_Sort@PEAUSAdapterDesc@@_J@std@@YAXPEAUSAdapterDesc@@0_J@Z"}
+{"/rva":363112,"/size":626,"/vaddr":6442814056,"@id":"?Create@CDXGIIndirectSwapChain@@AEAAXPEBU_SECURITY_ATTRIBUTES@@KPEBGKPEAPEAUIDXGIResource@@PEAX@Z"}
 {"/rva":387352,"/size":0,"/vaddr":6442838296,"@id":"?_entries@?1??_GetEntries@?$CDXGIUseCountedDeviceSubObjectImpl@UIDXGISwapChain4@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B"}
 {"/rva":516648,"/size":0,"/vaddr":6442967592,"@id":"?data@?$_CComChainData@V?$CDXGIResourceImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter3@@@@VCDXGIAdapter@@@ATL@@2U_ATL_CHAINDATA@2@A"}
-{"/rva":440032,"/size":0,"/vaddr":6442890976,"@id":"_GUID_4ae63092_6327_4c1b_80ae_bfe12ea32b86"}
-{"/rva":500832,"/size":0,"/vaddr":6442951776,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntuser_keyboard_l1_3_0_dll"}
-{"/rva":505576,"/size":0,"/vaddr":6442956520,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-string-l1-1-0"}
+{"/rva":440080,"/size":0,"/vaddr":6442891024,"@id":"_GUID_4ae63092_6327_4c1b_80ae_bfe12ea32b86"}
+{"/rva":500872,"/size":0,"/vaddr":6442951816,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntuser_keyboard_l1_3_0_dll"}
+{"/rva":505624,"/size":0,"/vaddr":6442956568,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-string-l1-1-0"}
 {"/rva":403312,"/size":0,"/vaddr":6442854256,"@id":"__imp_RtlQueryWnfStateData"}
 {"/rva":402568,"/size":0,"/vaddr":6442853512,"@id":"__imp_TryEnterCriticalSection"}
-{"/procedure_size":28,"/rva":134314,"/size":28,"/vaddr":6442585258,"@id":"`std::_List_buy<std::pair<SGuid const ,CPrivateData>,std::allocator<std::pair<SGuid const ,CPrivateData> > >::_Buynode<std::pair<_GUID,CPrivateData> >'::`1'::dtor$0"}
+{"/procedure_size":28,"/rva":137038,"/size":28,"/vaddr":6442587982,"@id":"`std::_List_buy<std::pair<SGuid const ,CPrivateData>,std::allocator<std::pair<SGuid const ,CPrivateData> > >::_Buynode<std::pair<_GUID,CPrivateData> >'::`1'::dtor$0"}

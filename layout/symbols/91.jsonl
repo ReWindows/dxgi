@@ -1,20 +1,20 @@
-{"/rva":97352,"/size":300,"/vaddr":6442548296,"@id":"??0HybridInfo@CDXGISwapChain@@QEAA@XZ"}
-{"/rva":435952,"/size":0,"/vaddr":6442886896,"@id":"??_C@_0BA@JGONBGBC@DLLMergeDisable?$AA@"}
+{"/rva":100792,"/size":300,"/vaddr":6442551736,"@id":"??0HybridInfo@CDXGISwapChain@@QEAA@XZ"}
+{"/rva":436112,"/size":0,"/vaddr":6442887056,"@id":"??_C@_0BA@JGONBGBC@DLLMergeDisable?$AA@"}
 {"/rva":411912,"/size":0,"/vaddr":6442862856,"@id":"??_C@_0BD@BIHMAAEH@Contract?5breached?$CB?$AA@"}
 {"/rva":407904,"/size":0,"/vaddr":6442858848,"@id":"??_C@_0CB@CBHGJEJA@D3DKMTUnregisterTrimNotification@"}
-{"/rva":245776,"/size":48,"/vaddr":6442696720,"@id":"??_GCSourceBits@@UEAAPEAXI@Z"}
+{"/rva":244928,"/size":48,"/vaddr":6442695872,"@id":"??_GCSourceBits@@UEAAPEAXI@Z"}
 {"/rva":4544,"/size":64,"/vaddr":6442455488,"@id":"?CompositionEnabled@@YA_NXZ"}
-{"/rva":306708,"/size":44,"/vaddr":6442757652,"@id":"?Delete@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@SAXPEAV1@@Z"}
-{"/rva":314528,"/size":48,"/vaddr":6442765472,"@id":"?GetParent@?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":327520,"/size":132,"/vaddr":6442778464,"@id":"?erase@?$vector@_KV?$allocator@_K@std@@@std@@QEAA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@_K@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@_K@std@@@std@@@2@0@Z"}
-{"/rva":274376,"/size":168,"/vaddr":6442725320,"@id":"?toFloat32_AsUINT32Bits@float16@@QEBAIXZ"}
-{"/procedure_size":151,"/rva":38712,"/size":151,"/vaddr":6442489656,"@id":"CDXGIAdapter::NumOutputs"}
-{"/rva":437320,"/size":0,"/vaddr":6442888264,"@id":"_GUID_2633066b_4514_4c7a_8fd8_12ea98059d18"}
-{"/rva":437128,"/size":0,"/vaddr":6442888072,"@id":"_GUID_7632e1f5_ee65_4dca_87fd_84cd75f8838d"}
+{"/rva":305284,"/size":44,"/vaddr":6442756228,"@id":"?Delete@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@SAXPEAV1@@Z"}
+{"/rva":313056,"/size":48,"/vaddr":6442764000,"@id":"?GetParent@?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":326100,"/size":132,"/vaddr":6442777044,"@id":"?erase@?$vector@_KV?$allocator@_K@std@@@std@@QEAA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@_K@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@_K@std@@@std@@@2@0@Z"}
+{"/rva":272728,"/size":168,"/vaddr":6442723672,"@id":"?toFloat32_AsUINT32Bits@float16@@QEBAIXZ"}
+{"/procedure_size":151,"/rva":39432,"/size":151,"/vaddr":6442490376,"@id":"CDXGIAdapter::NumOutputs"}
+{"/rva":437480,"/size":0,"/vaddr":6442888424,"@id":"_GUID_2633066b_4514_4c7a_8fd8_12ea98059d18"}
+{"/rva":437288,"/size":0,"/vaddr":6442888232,"@id":"_GUID_7632e1f5_ee65_4dca_87fd_84cd75f8838d"}
 {"/rva":402584,"/size":0,"/vaddr":6442853528,"@id":"__imp_InitializeSRWLock"}
 {"/rva":403296,"/size":0,"/vaddr":6442854240,"@id":"__imp_RtlUnsubscribeWnfStateChangeNotification"}
-{"/procedure_size":16,"/rva":140568,"/size":16,"/vaddr":6442591512,"@id":"`CDXGISwapChain::GetFrameStatisticsCore'::`1'::dtor$3"}
-{"/procedure_size":81,"/rva":137692,"/size":81,"/vaddr":6442588636,"@id":"`CDXGISwapChain::ScenarioResizeBuffers'::`1'::catch$0"}
-{"/procedure_size":16,"/rva":135732,"/size":16,"/vaddr":6442586676,"@id":"`CDriverBlockList::CDriverBlockList'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":136159,"/size":12,"/vaddr":6442587103,"@id":"`StereoModuleData::EvalAvailability'::`1'::dtor$2"}
-{"/procedure_size":32,"/rva":141037,"/size":32,"/vaddr":6442591981,"@id":"`std::_Tree_alloc<0,std::_Tree_base_types<std::pair<GDIDeviceMapKey const ,SAdapterHandle>,std::allocator<std::pair<GDIDeviceMapKey const ,SAdapterHandle> > > >::_Buyheadnode'::`1'::catch$0"}
+{"/procedure_size":16,"/rva":143272,"/size":16,"/vaddr":6442594216,"@id":"`CDXGISwapChain::GetFrameStatisticsCore'::`1'::dtor$3"}
+{"/procedure_size":81,"/rva":140454,"/size":81,"/vaddr":6442591398,"@id":"`CDXGISwapChain::ScenarioResizeBuffers'::`1'::catch$0"}
+{"/procedure_size":16,"/rva":138494,"/size":16,"/vaddr":6442589438,"@id":"`CDriverBlockList::CDriverBlockList'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":138921,"/size":12,"/vaddr":6442589865,"@id":"`StereoModuleData::EvalAvailability'::`1'::dtor$2"}
+{"/procedure_size":32,"/rva":143741,"/size":32,"/vaddr":6442594685,"@id":"`std::_Tree_alloc<0,std::_Tree_base_types<std::pair<GDIDeviceMapKey const ,SAdapterHandle>,std::allocator<std::pair<GDIDeviceMapKey const ,SAdapterHandle> > > >::_Buyheadnode'::`1'::catch$0"}

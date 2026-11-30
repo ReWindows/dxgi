@@ -1,5 +1,5 @@
 {"@id":"??_ECModule@@UEAAPEAXI@Z","symbol_ids":["??_ECModule@@UEAAPEAXI@Z","??_GCModule@@UEAAPEAXI@Z"]}
-{"@id":"?CreateBuffers@CDXGISwapChain@@IEAAXPEAVCDXGIOutput@@PEBIPEBQEAUIUnknown@@@Z","symbol_ids":["?CreateBuffers@CDXGISwapChain@@IEAAXPEAVCDXGIOutput@@PEBIPEBQEAUIUnknown@@@Z","CDXGISwapChain::CreateBuffers"]}
+{"@id":"?CreateBuffers@CDXGISwapChain@@IEAAXPEAVCDXGIOutput@@PEBIPEBQEAUIUnknown@@@Z","symbol_ids":["?CreateBuffers@CDXGISwapChain@@IEAAXPEAVCDXGIOutput@@PEBIPEBQEAUIUnknown@@@Z"]}
 {"@id":"?CreateHybridFSSurfaces@CDXGISwapChain@@AEAAJIIAEAUBACK_BUFFER_DESC@@AEAVCDDI_PRIMARY_DESC@@@Z","symbol_ids":["?CreateHybridFSSurfaces@CDXGISwapChain@@AEAAJIIAEAUBACK_BUFFER_DESC@@AEAVCDDI_PRIMARY_DESC@@@Z"]}
 {"@id":"?OnAltEnter@CDXGIFactory@@QEAAXXZ","symbol_ids":["?OnAltEnter@CDXGIFactory@@QEAAXXZ"]}
 {"@id":"?QueryInterface@InterfaceAndModuleRef@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@InterfaceAndModuleRef@@UEAAJAEBU_GUID@@PEAPEAX@Z"]}

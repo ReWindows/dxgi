@@ -1,17 +1,17 @@
-{"/rva":227200,"/size":176,"/vaddr":6442678144,"@id":"??$StretchScanline@$0BI@$0BN@@@YAXPEAEII0II@Z"}
-{"/rva":99212,"/size":48,"/vaddr":6442550156,"@id":"??0CLockedDLLGlobals@@QEAA@XZ"}
-{"/rva":206880,"/size":60,"/vaddr":6442657824,"@id":"??1?$CComPtr@UIDXGISwapChain@@@ATL@@QEAA@XZ"}
+{"/rva":226360,"/size":176,"/vaddr":6442677304,"@id":"??$StretchScanline@$0BI@$0BN@@@YAXPEAEII0II@Z"}
+{"/rva":101788,"/size":48,"/vaddr":6442552732,"@id":"??0CLockedDLLGlobals@@QEAA@XZ"}
+{"/rva":206256,"/size":60,"/vaddr":6442657200,"@id":"??1?$CComPtr@UIDXGISwapChain@@@ATL@@QEAA@XZ"}
 {"/rva":414032,"/size":0,"/vaddr":6442864976,"@id":"??_C@_0BE@MKFDAFMP@no?5stream?5resources?$AA@"}
-{"/rva":366928,"/size":0,"/vaddr":6442817872,"@id":"?GetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGILightweightDevice@@@@UEAAJAEBU_GUID@@PEAIPEAX@Z"}
-{"/rva":324912,"/size":44,"/vaddr":6442775856,"@id":"?SetPrivateDataInterface@CDXGIFactory@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"}
-{"/rva":133216,"/size":16,"/vaddr":6442584160,"@id":"?UCAddUse@?$CUseCountedObject@V?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@UEAAKXZ"}
-{"/procedure_size":27,"/rva":114744,"/size":27,"/vaddr":6442565688,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,Valid<2289696802>,Valid<142213128>,Valid<2289696805>,Valid<2289696772>,Valid<2289696770>,Valid<2147942414>,Valid<2147500037>,Valid<2289696773>,Valid<2289435004>,Valid<2289762306>,Valid<2147942487>,Valid<2289436778>,Valid<2289436794>,NoOp,NoOp,NoOp,NoOp,NoOp>,DXGIContractHrBase>::operator long"}
-{"/rva":286096,"/size":88,"/vaddr":6442737040,"@id":"DXGIGetDebugInterface1"}
-{"/rva":433424,"/size":0,"/vaddr":6442884368,"@id":"EventDestroyFactory"}
-{"/rva":434528,"/size":0,"/vaddr":6442885472,"@id":"IDXGIFactory_CreateSoftwareAdapter_Stop"}
-{"/rva":434968,"/size":0,"/vaddr":6442885912,"@id":"_GUID_9d8e1289_d7b3_465f_8126_250e349af85d"}
+{"/rva":313264,"/size":0,"/vaddr":6442764208,"@id":"?GetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGILightweightDevice@@@@UEAAJAEBU_GUID@@PEAIPEAX@Z"}
+{"/rva":323664,"/size":44,"/vaddr":6442774608,"@id":"?SetPrivateDataInterface@CDXGIFactory@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"}
+{"/rva":135904,"/size":16,"/vaddr":6442586848,"@id":"?UCAddUse@?$CUseCountedObject@V?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@UEAAKXZ"}
+{"/procedure_size":27,"/rva":117464,"/size":27,"/vaddr":6442568408,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,Valid<2289696802>,Valid<142213128>,Valid<2289696805>,Valid<2289696772>,Valid<2289696770>,Valid<2147942414>,Valid<2147500037>,Valid<2289696773>,Valid<2289435004>,Valid<2289762306>,Valid<2147942487>,Valid<2289436778>,Valid<2289436794>,NoOp,NoOp,NoOp,NoOp,NoOp>,DXGIContractHrBase>::operator long"}
+{"/rva":284672,"/size":88,"/vaddr":6442735616,"@id":"DXGIGetDebugInterface1"}
+{"/rva":433600,"/size":0,"/vaddr":6442884544,"@id":"EventDestroyFactory"}
+{"/rva":434688,"/size":0,"/vaddr":6442885632,"@id":"IDXGIFactory_CreateSoftwareAdapter_Stop"}
+{"/rva":435128,"/size":0,"/vaddr":6442886072,"@id":"_GUID_9d8e1289_d7b3_465f_8126_250e349af85d"}
 {"/rva":403440,"/size":0,"/vaddr":6442854384,"@id":"__xc_a"}
-{"/procedure_size":37,"/rva":136785,"/size":37,"/vaddr":6442587729,"@id":"`CDXGIFactory::FinalConstruct'::`1'::catch$1"}
-{"/procedure_size":12,"/rva":263141,"/size":12,"/vaddr":6442714085,"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$5"}
-{"/procedure_size":27,"/rva":133715,"/size":27,"/vaddr":6442584659,"@id":"`CLazyModule::InsertSwapChain'::`1'::catch$0"}
-{"/procedure_size":12,"/rva":142544,"/size":12,"/vaddr":6442593488,"@id":"`dynamic atexit destructor for 'g_Module''"}
+{"/procedure_size":37,"/rva":139529,"/size":37,"/vaddr":6442590473,"@id":"`CDXGIFactory::FinalConstruct'::`1'::catch$1"}
+{"/procedure_size":12,"/rva":262293,"/size":12,"/vaddr":6442713237,"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$5"}
+{"/procedure_size":27,"/rva":136435,"/size":27,"/vaddr":6442587379,"@id":"`CLazyModule::InsertSwapChain'::`1'::catch$0"}
+{"/procedure_size":12,"/rva":145248,"/size":12,"/vaddr":6442596192,"@id":"`dynamic atexit destructor for 'g_Module''"}

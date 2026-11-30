@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":223488,"/size":32,"@id":"??$EqualDMF@$03@@YA_NAEBVCDXGIModeDesc@@0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":247040,"/size":144,"@id":"?CloserDMF@?$CCloserDMF@$01@@UEBA_NAEBVCDXGIModeDesc@@0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":341760,"/size":272,"@id":"?GetMatrixTransform@CDXGISwapChain@@UEAAJPEAUDXGI_MATRIX_3X2_F@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":352208,"/size":208,"@id":"?SetHardwareProtection@CDXGISwapChain@@UEAAJH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":140812,"/size":27,"@id":"`CompatString'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":136147,"/size":12,"@id":"`StereoModuleData::EvalAvailability'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":283583,"/size":37,"@id":"`std::basic_string<char,std::char_traits<char>,std::allocator<char> >::_Copy'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":222656,"/size":32,"@id":"??$EqualDMF@$03@@YA_NAEBVCDXGIModeDesc@@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":246192,"/size":144,"@id":"?CloserDMF@?$CCloserDMF@$01@@UEBA_NAEBVCDXGIModeDesc@@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":340336,"/size":272,"@id":"?GetMatrixTransform@CDXGISwapChain@@UEAAJPEAUDXGI_MATRIX_3X2_F@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":350784,"/size":208,"@id":"?SetHardwareProtection@CDXGISwapChain@@UEAAJH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":143516,"/size":27,"@id":"`CompatString'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138909,"/size":12,"@id":"`StereoModuleData::EvalAvailability'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":281935,"/size":37,"@id":"`std::basic_string<char,std::char_traits<char>,std::allocator<char> >::_Copy'::`1'::catch$0"}

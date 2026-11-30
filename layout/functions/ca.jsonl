@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":225696,"/size":96,"@id":"??$Sample@$0FH@@@YAXPEAEPEAM@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":292084,"/size":220,"@id":"??0CD3DX11ON12_RESOURCE_DESC_FROM11@@QEAA@AEBUD3D11_TEXTURE2D_DESC@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":97032,"/size":320,"@id":"??1HybridInfo@CDXGISwapChain@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":278172,"/size":190,"@id":"?CheckDxgiDebugDll@@YAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39232,"/size":720,"@id":"?CheckInterfaceSupport@CDXGIAdapter@@UEAAJAEBU_GUID@@PEAT_LARGE_INTEGER@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":141765,"/size":84,"@id":"__DllMainCRTStartup$filt$4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":137242,"/size":12,"@id":"`CDXGIFactory::MakeWindowAssociation'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":138966,"/size":12,"@id":"`CDXGISwapChain::BindToDwm'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":139266,"/size":19,"@id":"`CDXGISwapChain::HybridInfo::~HybridInfo'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":133627,"/size":12,"@id":"`CLazyModule::CLazyModule'::`1'::dtor$8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":300473,"/size":12,"@id":"`CUseCountedObject<CD3D12ResourceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList> >::CreateInstance'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":134060,"/size":32,"@id":"`std::_List_alloc<0,std::_List_base_types<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo>,std::allocator<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo> > > >::_Buynode0'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":224640,"/size":96,"@id":"??$Sample@$0FH@@@YAXPEAEPEAM@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":290660,"/size":220,"@id":"??0CD3DX11ON12_RESOURCE_DESC_FROM11@@QEAA@AEBUD3D11_TEXTURE2D_DESC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":100472,"/size":320,"@id":"??1HybridInfo@CDXGISwapChain@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":276524,"/size":190,"@id":"?CheckDxgiDebugDll@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39952,"/size":720,"@id":"?CheckInterfaceSupport@CDXGIAdapter@@UEAAJAEBU_GUID@@PEAT_LARGE_INTEGER@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":144469,"/size":84,"@id":"__DllMainCRTStartup$filt$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":139986,"/size":12,"@id":"`CDXGIFactory::MakeWindowAssociation'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":141734,"/size":12,"@id":"`CDXGISwapChain::BindToDwm'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":142022,"/size":19,"@id":"`CDXGISwapChain::HybridInfo::~HybridInfo'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":136347,"/size":12,"@id":"`CLazyModule::CLazyModule'::`1'::dtor$8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":299049,"/size":12,"@id":"`CUseCountedObject<CD3D12ResourceTemplate<ID3D12Device,ID3D12DeviceTest,ID3D12GraphicsCommandList> >::CreateInstance'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":136742,"/size":32,"@id":"`std::_List_alloc<0,std::_List_base_types<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo>,std::allocator<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo> > > >::_Buynode0'::`1'::catch$0"}

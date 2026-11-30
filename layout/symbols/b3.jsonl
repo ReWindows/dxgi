@@ -1,21 +1,21 @@
-{"/rva":206016,"/size":0,"/vaddr":6442656960,"@id":"??1?$CComPtr@UIDXGIOutputDuplication@@@ATL@@QEAA@XZ"}
-{"/rva":38360,"/size":0,"/vaddr":6442489304,"@id":"??1CDestructionNotifier@@QEAA@XZ"}
+{"/rva":205392,"/size":0,"/vaddr":6442656336,"@id":"??1?$CComPtr@UIDXGIOutputDuplication@@@ATL@@QEAA@XZ"}
+{"/rva":39080,"/size":0,"/vaddr":6442490024,"@id":"??1CDestructionNotifier@@QEAA@XZ"}
 {"/rva":408952,"/size":0,"/vaddr":6442859896,"@id":"??_C@_0BI@IDLMPNFO@D3DKMTCreatePagingQueue?$AA@"}
 {"/rva":408616,"/size":0,"/vaddr":6442859560,"@id":"??_C@_0BK@OGDEJGGH@D3DKMTSetStablePowerState?$AA@"}
 {"/rva":414120,"/size":0,"/vaddr":6442865064,"@id":"??_C@_0N@POEIPGGF@not?5a?5socket?$AA@"}
-{"/rva":71328,"/size":0,"/vaddr":6442522272,"@id":"?ComposePartialPresentation@CDXGISwapChain@@QEAAJAEAU_D3DKMT_DIRTYREGIONS@@KAEAIIPEBUtagRECT@@PEBUDXGI_SCROLL_RECT@@@Z"}
-{"/rva":59708,"/size":60,"/vaddr":6442510652,"@id":"?ConvertGraphicsPreemptionEnum@@YA?AW4DXGI_GRAPHICS_PREEMPTION_GRANULARITY@@W4_D3DKMDT_GRAPHICS_PREEMPTION_GRANULARITY@@@Z"}
-{"/rva":365884,"/size":32,"/vaddr":6442816828,"@id":"?DXGICreateLightweightDeviceForAdapter@@YAJPEAUIDXGIAdapter@@PEAPEAUIDXGILightweightDevice@@@Z"}
+{"/rva":72064,"/size":0,"/vaddr":6442523008,"@id":"?ComposePartialPresentation@CDXGISwapChain@@QEAAJAEAU_D3DKMT_DIRTYREGIONS@@KAEAIIPEBUtagRECT@@PEBUDXGI_SCROLL_RECT@@@Z"}
+{"/rva":60428,"/size":60,"/vaddr":6442511372,"@id":"?ConvertGraphicsPreemptionEnum@@YA?AW4DXGI_GRAPHICS_PREEMPTION_GRANULARITY@@W4_D3DKMDT_GRAPHICS_PREEMPTION_GRANULARITY@@@Z"}
+{"/rva":364668,"/size":32,"/vaddr":6442815612,"@id":"?DXGICreateLightweightDeviceForAdapter@@YAJPEAUIDXGIAdapter@@PEAPEAUIDXGILightweightDevice@@@Z"}
 {"/rva":14064,"/size":0,"/vaddr":6442465008,"@id":"?GetDesc1@CDXGISwapChain@@UEAAJPEAUDXGI_SWAP_CHAIN_DESC1@@@Z"}
 {"/rva":14928,"/size":0,"/vaddr":6442465872,"@id":"?GetFrameLatencyWaitableObject@CDXGISwapChain@@UEAAPEAXXZ"}
-{"/rva":267184,"/size":208,"/vaddr":6442718128,"@id":"?GetMonitorRect@CDXGIOutput@@QEAAXPEAUtagRECT@@@Z"}
+{"/rva":266336,"/size":208,"/vaddr":6442717280,"@id":"?GetMonitorRect@CDXGIOutput@@QEAAXPEAUtagRECT@@@Z"}
 {"/rva":7632,"/size":176,"/vaddr":6442458576,"@id":"?IsProcessDWM@@YAHXZ"}
-{"/rva":109748,"/size":0,"/vaddr":6442560692,"@id":"?ReleaseHybridFSSurfaces@CDXGISwapChain@@AEAAXXZ"}
-{"/procedure_size":46,"/rva":97800,"/size":46,"/vaddr":6442548744,"@id":"CETWEvent_IDXGISwapChain_ResizeBuffers::~CETWEvent_IDXGISwapChain_ResizeBuffers"}
+{"/rva":112468,"/size":0,"/vaddr":6442563412,"@id":"?ReleaseHybridFSSurfaces@CDXGISwapChain@@AEAAXXZ"}
+{"/procedure_size":46,"/rva":106944,"/size":46,"/vaddr":6442557888,"@id":"CETWEvent_IDXGISwapChain_ResizeBuffers::~CETWEvent_IDXGISwapChain_ResizeBuffers"}
 {"/rva":402560,"/size":0,"/vaddr":6442853504,"@id":"__imp_CreateSemaphoreExW"}
 {"/rva":402000,"/size":0,"/vaddr":6442852944,"@id":"__imp_GetProcessHeap"}
-{"/procedure_size":37,"/rva":135146,"/size":37,"/vaddr":6442586090,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIAdapter3>::SetPrivateDataHelper'::`1'::catch$1"}
-{"/procedure_size":12,"/rva":279860,"/size":12,"/vaddr":6442730804,"@id":"`CLazyModule::ETWRundown'::`1'::dtor$2"}
-{"/procedure_size":12,"/rva":247916,"/size":12,"/vaddr":6442698860,"@id":"`ConvertingRotatingStretchBlt'::`1'::dtor$0"}
-{"/procedure_size":172,"/rva":101268,"/size":172,"/vaddr":6442552212,"@id":"std::vector<_D3DKMT_ADAPTERINFO,std::allocator<_D3DKMT_ADAPTERINFO> >::_Reserve"}
+{"/procedure_size":37,"/rva":137908,"/size":37,"/vaddr":6442588852,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIAdapter3>::SetPrivateDataHelper'::`1'::catch$1"}
+{"/procedure_size":12,"/rva":278212,"/size":12,"/vaddr":6442729156,"@id":"`CLazyModule::ETWRundown'::`1'::dtor$2"}
+{"/procedure_size":12,"/rva":247068,"/size":12,"/vaddr":6442698012,"@id":"`ConvertingRotatingStretchBlt'::`1'::dtor$0"}
+{"/procedure_size":172,"/rva":103844,"/size":172,"/vaddr":6442554788,"@id":"std::vector<_D3DKMT_ADAPTERINFO,std::allocator<_D3DKMT_ADAPTERINFO> >::_Reserve"}
 {"/rva":402136,"/size":0,"/vaddr":6442853080,"@id":"api-ms-win-core-libraryloader-l1-2-0_NULL_THUNK_DATA"}

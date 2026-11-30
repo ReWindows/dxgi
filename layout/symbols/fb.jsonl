@@ -1,18 +1,18 @@
-{"/rva":288880,"/size":180,"/vaddr":6442739824,"@id":"??$_Push_heap@PEAUSAdapterDesc@@_JU1@@std@@YAXPEAUSAdapterDesc@@_J1$$QEAU1@@Z"}
-{"/rva":206016,"/size":0,"/vaddr":6442656960,"@id":"??1?$CComPtr@UID3D12CommandQueueInternal@@@ATL@@QEAA@XZ"}
-{"/rva":438752,"/size":0,"/vaddr":6442889696,"@id":"??_C@_0BG@OOKBJFEB@D3DKMTGetThunkVersion?$AA@"}
-{"/rva":436640,"/size":0,"/vaddr":6442887584,"@id":"??_C@_0P@GHFPNOJB@bad?5allocation?$AA@"}
-{"/rva":417536,"/size":0,"/vaddr":6442868480,"@id":"??_C@_1EC@PPFEMICF@?$AAU?$AAs?$AAe?$AAr?$AA?1?$AAk?$AAe?$AAr?$AAn?$AAe?$AAl?$AA?9?$AAm?$AAo?$AAd?$AAe?$AA?5?$AAd?$AAr?$AAi?$AAv?$AAe?$AAr?$AA?5?$AAm?$AAi?$AAs?$AAm?$AAa?$AAt?$AAc?$AAh@"}
-{"/rva":131248,"/size":16,"/vaddr":6442582192,"@id":"?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WLI@EAAKXZ"}
-{"/rva":36528,"/size":0,"/vaddr":6442487472,"@id":"?Release@?$CComObject@VCDXGIAdapter@@@ATL@@UEAAKXZ"}
-{"/rva":351840,"/size":224,"/vaddr":6442802784,"@id":"?SetDestSize@CDXGISwapChain@@UEAAJII@Z"}
-{"/rva":352064,"/size":144,"/vaddr":6442803008,"@id":"?SetHDRMetaData@CDXGISwapChain@@UEAAJW4DXGI_HDR_METADATA_TYPE@@IPEAX@Z"}
-{"/rva":204048,"/size":48,"/vaddr":6442654992,"@id":"?SetPrivateDataInterface@CDXGISwapChain@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"}
-{"/procedure_size":5,"/rva":142576,"/size":5,"/vaddr":6442593520,"@id":"ATL::`dynamic atexit destructor for '_AtlBaseModule''"}
+{"/rva":287456,"/size":180,"/vaddr":6442738400,"@id":"??$_Push_heap@PEAUSAdapterDesc@@_JU1@@std@@YAXPEAUSAdapterDesc@@_J1$$QEAU1@@Z"}
+{"/rva":205392,"/size":0,"/vaddr":6442656336,"@id":"??1?$CComPtr@UID3D12CommandQueueInternal@@@ATL@@QEAA@XZ"}
+{"/rva":438912,"/size":0,"/vaddr":6442889856,"@id":"??_C@_0BG@OOKBJFEB@D3DKMTGetThunkVersion?$AA@"}
+{"/rva":436800,"/size":0,"/vaddr":6442887744,"@id":"??_C@_0P@GHFPNOJB@bad?5allocation?$AA@"}
+{"/rva":417680,"/size":0,"/vaddr":6442868624,"@id":"??_C@_1EC@PPFEMICF@?$AAU?$AAs?$AAe?$AAr?$AA?1?$AAk?$AAe?$AAr?$AAn?$AAe?$AAl?$AA?9?$AAm?$AAo?$AAd?$AAe?$AA?5?$AAd?$AAr?$AAi?$AAv?$AAe?$AAr?$AA?5?$AAm?$AAi?$AAs?$AAm?$AAa?$AAt?$AAc?$AAh@"}
+{"/rva":133984,"/size":16,"/vaddr":6442584928,"@id":"?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WLI@EAAKXZ"}
+{"/rva":37152,"/size":0,"/vaddr":6442488096,"@id":"?Release@?$CComObject@VCDXGIAdapter@@@ATL@@UEAAKXZ"}
+{"/rva":350416,"/size":224,"/vaddr":6442801360,"@id":"?SetDestSize@CDXGISwapChain@@UEAAJII@Z"}
+{"/rva":350640,"/size":144,"/vaddr":6442801584,"@id":"?SetHDRMetaData@CDXGISwapChain@@UEAAJW4DXGI_HDR_METADATA_TYPE@@IPEAX@Z"}
+{"/rva":203424,"/size":48,"/vaddr":6442654368,"@id":"?SetPrivateDataInterface@CDXGISwapChain@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"}
+{"/procedure_size":5,"/rva":145280,"/size":5,"/vaddr":6442596224,"@id":"ATL::`dynamic atexit destructor for '_AtlBaseModule''"}
 {"/rva":549176,"/size":0,"/vaddr":6443000120,"@id":"__imp_SetClipboardData"}
-{"/rva":126640,"/size":32,"/vaddr":6442577584,"@id":"__imp_load_DeleteObject"}
-{"/rva":124304,"/size":32,"/vaddr":6442575248,"@id":"__imp_load_DwmpDxGetWindowSharedSurface"}
-{"/procedure_size":12,"/rva":140711,"/size":12,"/vaddr":6442591655,"@id":"`CDXGIFactory::ValidateSwapChainSource'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":264110,"/size":12,"/vaddr":6442715054,"@id":"`CDXGIOutput::GetDisplaySurfaceDataForDIB'::`1'::dtor$1"}
-{"/procedure_size":12,"/rva":139108,"/size":12,"/vaddr":6442590052,"@id":"`CDXGISwapChain::DestroyFocusProxyWindow'::`1'::dtor$0"}
-{"/procedure_size":43,"/rva":365916,"/size":43,"/vaddr":6442816860,"@id":"`DXGICreateLightweightDeviceForAdapter'::`1'::catch$0"}
+{"/rva":129360,"/size":32,"/vaddr":6442580304,"@id":"__imp_load_DeleteObject"}
+{"/rva":127024,"/size":32,"/vaddr":6442577968,"@id":"__imp_load_DwmpDxGetWindowSharedSurface"}
+{"/procedure_size":12,"/rva":143415,"/size":12,"/vaddr":6442594359,"@id":"`CDXGIFactory::ValidateSwapChainSource'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":263262,"/size":12,"/vaddr":6442714206,"@id":"`CDXGIOutput::GetDisplaySurfaceDataForDIB'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":141864,"/size":12,"/vaddr":6442592808,"@id":"`CDXGISwapChain::DestroyFocusProxyWindow'::`1'::dtor$0"}
+{"/procedure_size":43,"/rva":364700,"/size":43,"/vaddr":6442815644,"@id":"`DXGICreateLightweightDeviceForAdapter'::`1'::catch$0"}

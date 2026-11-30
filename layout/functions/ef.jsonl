@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":218332,"/size":172,"@id":"?InitThread@?$ThreadAffinitizedWorkerThread@W4MUTEX_COMMANDS@@@@IEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":317312,"/size":32,"@id":"?LOLeave@CDXGIFactory@@UEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":132512,"/size":16,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChain@@@@WKI@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":106832,"/size":161,"@id":"?RegisterOcclusionStatusEvent@CDXGIFactory@@UEAAJPEAXPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":275336,"/size":240,"@id":"Template_pqqqqqqqq"}
-{"/cfg_edges":[],"/instructions":[],"/rva":370822,"/size":12,"@id":"`ATL::CComObject<CDXGI2Display>::~CComObject<CDXGI2Display>'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":137266,"/size":72,"@id":"`CDXGIFactory::MakeWindowAssociation'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":335339,"/size":12,"@id":"`CDXGISwapChain::CreateHybridFSSurfaces'::`1'::dtor$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":217708,"/size":172,"@id":"?InitThread@?$ThreadAffinitizedWorkerThread@W4MUTEX_COMMANDS@@@@IEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":316096,"/size":32,"@id":"?LOLeave@CDXGIFactory@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":135200,"/size":16,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChain@@@@WKI@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":109552,"/size":161,"@id":"?RegisterOcclusionStatusEvent@CDXGIFactory@@UEAAJPEAXPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":273688,"/size":240,"@id":"Template_pqqqqqqqq"}
+{"/cfg_edges":[],"/instructions":[],"/rva":370166,"/size":12,"@id":"`ATL::CComObject<CDXGI2Display>::~CComObject<CDXGI2Display>'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":140010,"/size":72,"@id":"`CDXGIFactory::MakeWindowAssociation'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":333915,"/size":12,"@id":"`CDXGISwapChain::CreateHybridFSSurfaces'::`1'::dtor$4"}

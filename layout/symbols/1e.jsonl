@@ -1,18 +1,18 @@
-{"/rva":235072,"/size":0,"/vaddr":6442686016,"@id":"??$WritePixel@$0FH@@@YAXPEAEPEBM@Z"}
-{"/rva":205752,"/size":12,"/vaddr":6442656696,"@id":"??1?$vector@_KV?$allocator@_K@std@@@std@@QEAA@XZ"}
-{"/rva":205824,"/size":24,"/vaddr":6442656768,"@id":"??1ProxyWindow@@QEAA@XZ"}
+{"/rva":234224,"/size":0,"/vaddr":6442685168,"@id":"??$WritePixel@$0FH@@@YAXPEAEPEBM@Z"}
+{"/rva":205128,"/size":12,"/vaddr":6442656072,"@id":"??1?$vector@_KV?$allocator@_K@std@@@std@@QEAA@XZ"}
+{"/rva":205200,"/size":24,"/vaddr":6442656144,"@id":"??1ProxyWindow@@QEAA@XZ"}
 {"/rva":396832,"/size":0,"/vaddr":6442847776,"@id":"??_7?$CComObject@VCDXGIOutputDuplication@@@ATL@@6BCDestructionNotifier@@@"}
-{"/rva":436592,"/size":0,"/vaddr":6442887536,"@id":"?EXCLUSIVE_MODE_MUTEX_NAME@CModule@@1QBGB"}
-{"/rva":131712,"/size":16,"/vaddr":6442582656,"@id":"?GetChildDevice@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAPEAUIDXGIDeviceInternal3@@W4DXGI_INTERNAL_CHILD_DEVICE_TYPE@@@Z"}
-{"/rva":132032,"/size":16,"/vaddr":6442582976,"@id":"?GetPrivateData@CDXGISwapChain@@WIA@EAAJAEBU_GUID@@PEAIPEAX@Z"}
-{"/rva":133200,"/size":0,"/vaddr":6442584144,"@id":"?UCAddUse@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@UEAAKXZ"}
-{"/rva":271480,"/size":216,"/vaddr":6442722424,"@id":"?ValidModeDesc@@YA_NPEAUDXGI_MODE_DESC1@@PEAUIDXGIDeviceInternal3@@PEBDPEAUIDXGIFactory@@@Z"}
-{"/rva":327188,"/size":144,"/vaddr":6442778132,"@id":"?_Reserve@?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@IEAAX_K@Z"}
-{"/rva":273200,"/size":108,"/vaddr":6442724144,"@id":"?erase@?$vector@UDISPLAYCONFIG_MODE_INFO@@V?$allocator@UDISPLAYCONFIG_MODE_INFO@@@std@@@std@@QEAA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@UDISPLAYCONFIG_MODE_INFO@@@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@UDISPLAYCONFIG_MODE_INFO@@@std@@@std@@@2@0@Z"}
-{"/procedure_size":27,"/rva":96624,"/size":27,"/vaddr":6442547568,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2147942487>,Valid<2147942414>,Valid<2289696769>,Valid<2289696773>,Valid<2289435004>,Valid<2289762306>,Valid<2289696802>,Valid<2289436778>,Valid<2289436794>,Valid<2289696805>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,DXGIContractHrBase>::operator long"}
+{"/rva":436752,"/size":0,"/vaddr":6442887696,"@id":"?EXCLUSIVE_MODE_MUTEX_NAME@CModule@@1QBGB"}
+{"/rva":134432,"/size":16,"/vaddr":6442585376,"@id":"?GetChildDevice@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAPEAUIDXGIDeviceInternal3@@W4DXGI_INTERNAL_CHILD_DEVICE_TYPE@@@Z"}
+{"/rva":134736,"/size":16,"/vaddr":6442585680,"@id":"?GetPrivateData@CDXGISwapChain@@WIA@EAAJAEBU_GUID@@PEAIPEAX@Z"}
+{"/rva":135888,"/size":0,"/vaddr":6442586832,"@id":"?UCAddUse@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@UEAAKXZ"}
+{"/rva":269832,"/size":216,"/vaddr":6442720776,"@id":"?ValidModeDesc@@YA_NPEAUDXGI_MODE_DESC1@@PEAUIDXGIDeviceInternal3@@PEBDPEAUIDXGIFactory@@@Z"}
+{"/rva":325768,"/size":144,"/vaddr":6442776712,"@id":"?_Reserve@?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@IEAAX_K@Z"}
+{"/rva":271552,"/size":108,"/vaddr":6442722496,"@id":"?erase@?$vector@UDISPLAYCONFIG_MODE_INFO@@V?$allocator@UDISPLAYCONFIG_MODE_INFO@@@std@@@std@@QEAA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@UDISPLAYCONFIG_MODE_INFO@@@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@UDISPLAYCONFIG_MODE_INFO@@@std@@@std@@@2@0@Z"}
+{"/procedure_size":27,"/rva":100064,"/size":27,"/vaddr":6442551008,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2147942487>,Valid<2147942414>,Valid<2289696769>,Valid<2289696773>,Valid<2289435004>,Valid<2289762306>,Valid<2289696802>,Valid<2289436778>,Valid<2289436794>,Valid<2289696805>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,DXGIContractHrBase>::operator long"}
 {"/rva":518592,"/size":0,"/vaddr":6442969536,"@id":"Microsoft_Windows_DXGIHandle"}
 {"/rva":401888,"/size":0,"/vaddr":6442852832,"@id":"__imp_DelayLoadFailureHook"}
 {"/rva":402216,"/size":0,"/vaddr":6442853160,"@id":"__imp_QueryPerformanceFrequency"}
 {"/rva":415472,"/size":0,"/vaddr":6442866416,"@id":"__sz_ext_ms_win_rtcore_gdi_rgn_l1_1_0_dll"}
-{"/rva":122372,"/size":148,"/vaddr":6442573316,"@id":"_onexit"}
+{"/rva":125092,"/size":148,"/vaddr":6442576036,"@id":"_onexit"}
 {"/rva":402048,"/size":0,"/vaddr":6442852992,"@id":"api-ms-win-core-heap-l2-1-0_NULL_THUNK_DATA"}

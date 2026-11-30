@@ -1,16 +1,16 @@
-{"/rva":122360,"/size":12,"/vaddr":6442573304,"@id":"??0exception@@QEAA@AEBV0@@Z"}
-{"/rva":206320,"/size":52,"/vaddr":6442657264,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAB@@@VNoOp@@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@@@USAPIETWHelper@?1??SetTargetRect@CDXGISwapChain@@UEAAJPEBUtagRECT@@@Z@@@QEAAJXZ"}
-{"/rva":443936,"/size":0,"/vaddr":6442894880,"@id":"??_C@_0CG@LJFHJLPH@D3DKMT_ESCAPE_HMD_GET_EDID_BASE_@"}
-{"/rva":131328,"/size":16,"/vaddr":6442582272,"@id":"?AddRef@?$CDelegatingUseCountedObject@V?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@W7EAAKXZ"}
-{"/rva":131424,"/size":16,"/vaddr":6442582368,"@id":"?AddRef@?$CMTUseCountedObject@VCDXGISwapChain@@@@WHI@EAAKXZ"}
-{"/rva":372856,"/size":193,"/vaddr":6442823800,"@id":"?CreateInstance@?$CComObject@VCDXGI2Factory@@@ATL@@SAJPEAPEAV12@@Z"}
-{"/rva":20784,"/size":0,"/vaddr":6442471728,"@id":"?_Insert_n@?$vector@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@@std@@@std@@@std@@U?$_Wrap_alloc@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@@std@@@std@@@std@@@std@@@2@@std@@IEAA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@@std@@@std@@@std@@@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@@std@@@std@@@std@@@std@@@std@@@2@_KAEBV?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@@std@@@std@@@2@@Z"}
-{"/procedure_size":309,"/rva":31968,"/size":309,"/vaddr":6442482912,"@id":"CDXGIOutput::GetMultiplaneOverlayCaps"}
-{"/procedure_size":202,"/rva":69180,"/size":202,"/vaddr":6442520124,"@id":"CDXGISwapChain::CreateSurfaceInternalExtended"}
-{"/procedure_size":177,"/rva":113344,"/size":177,"/vaddr":6442564288,"@id":"CDXGISwapChain::GetFullscreenState"}
-{"/rva":434752,"/size":0,"/vaddr":6442885696,"@id":"EventFindClosestMatchingModeStop"}
-{"/rva":434560,"/size":0,"/vaddr":6442885504,"@id":"EventResizeTargetStart"}
+{"/rva":125080,"/size":12,"/vaddr":6442576024,"@id":"??0exception@@QEAA@AEBV0@@Z"}
+{"/rva":205696,"/size":52,"/vaddr":6442656640,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAB@@@VNoOp@@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@@@USAPIETWHelper@?1??SetTargetRect@CDXGISwapChain@@UEAAJPEBUtagRECT@@@Z@@@QEAAJXZ"}
+{"/rva":443984,"/size":0,"/vaddr":6442894928,"@id":"??_C@_0CG@LJFHJLPH@D3DKMT_ESCAPE_HMD_GET_EDID_BASE_@"}
+{"/rva":134064,"/size":16,"/vaddr":6442585008,"@id":"?AddRef@?$CDelegatingUseCountedObject@V?$CD3D12ResourceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@@@W7EAAKXZ"}
+{"/rva":134160,"/size":16,"/vaddr":6442585104,"@id":"?AddRef@?$CMTUseCountedObject@VCDXGISwapChain@@@@WHI@EAAKXZ"}
+{"/rva":372200,"/size":193,"/vaddr":6442823144,"@id":"?CreateInstance@?$CComObject@VCDXGI2Factory@@@ATL@@SAJPEAPEAV12@@Z"}
+{"/rva":20684,"/size":0,"/vaddr":6442471628,"@id":"?_Insert_n@?$vector@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@@std@@@std@@@std@@U?$_Wrap_alloc@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@@std@@@std@@@std@@@std@@@2@@std@@IEAA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@@std@@@std@@@std@@@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@@std@@@std@@@std@@@std@@@std@@@2@_KAEBV?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@@std@@@std@@@2@@Z"}
+{"/procedure_size":309,"/rva":32592,"/size":309,"/vaddr":6442483536,"@id":"CDXGIOutput::GetMultiplaneOverlayCaps"}
+{"/procedure_size":202,"/rva":69916,"/size":202,"/vaddr":6442520860,"@id":"CDXGISwapChain::CreateSurfaceInternalExtended"}
+{"/procedure_size":177,"/rva":116064,"/size":177,"/vaddr":6442567008,"@id":"CDXGISwapChain::GetFullscreenState"}
+{"/rva":434912,"/size":0,"/vaddr":6442885856,"@id":"EventFindClosestMatchingModeStop"}
+{"/rva":434720,"/size":0,"/vaddr":6442885664,"@id":"EventResizeTargetStart"}
 {"/rva":518408,"/size":0,"/vaddr":6442969352,"@id":"__hmod__ext_ms_win_rtcore_gdi_object_l1_1_0_dll"}
 {"/rva":402168,"/size":0,"/vaddr":6442853112,"@id":"__imp_TerminateProcess"}
 {"/rva":402576,"/size":0,"/vaddr":6442853520,"@id":"__imp_WaitForSingleObject"}
-{"/procedure_size":35,"/rva":133900,"/size":35,"/vaddr":6442584844,"@id":"`std::vector<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo> > > >,std::_Wrap_alloc<std::allocator<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo> > > > > > >::_Insert_n'::`1'::catch$0"}
+{"/procedure_size":35,"/rva":136582,"/size":35,"/vaddr":6442587526,"@id":"`std::vector<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo> > > >,std::_Wrap_alloc<std::allocator<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<HWND__ * __ptr64 const,CLazyModule::DCompositionInfo> > > > > > >::_Insert_n'::`1'::catch$0"}
