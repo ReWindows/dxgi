@@ -6,9 +6,9 @@
 {"/rva":816728,"/size":0,"/vaddr":6443267672,"@id":"??_C@_0BH@FKANNKKJ@EnumDisplaySettingsExW@"}
 {"/rva":784136,"/size":0,"/vaddr":6443235080,"@id":"??_C@_0BJ@HHNMNLEK@BufferUpgradeEnable10Bit@"}
 {"/rva":779008,"/size":0,"/vaddr":6443229952,"@id":"??_C@_0BM@IHHDGEAJ@Software?2Microsoft?2Direct3D@"}
-{"/rva":859184,"/size":0,"/vaddr":6443310128,"@id":"??_C@_0CK@JGKPMHMO@AslpFileGetHeaderAttributesNE?5f@"}
-{"/rva":855872,"/size":0,"/vaddr":6443306816,"@id":"??_C@_0DC@HKCGIOKE@RtlEnsureUnicodeStringBufferSiz@"}
-{"/rva":855016,"/size":0,"/vaddr":6443305960,"@id":"??_C@_0P@HNMKLMPG@AslPathCombine@"}
+{"/rva":859112,"/size":0,"/vaddr":6443310056,"@id":"??_C@_0CK@JGKPMHMO@AslpFileGetHeaderAttributesNE?5f@"}
+{"/rva":855888,"/size":0,"/vaddr":6443306832,"@id":"??_C@_0DC@HKCGIOKE@RtlEnsureUnicodeStringBufferSiz@"}
+{"/rva":855032,"/size":0,"/vaddr":6443305976,"@id":"??_C@_0P@HNMKLMPG@AslPathCombine@"}
 {"/rva":152992,"/size":796,"/vaddr":6442603936,"@id":"?Blt@CD3D12Device@@UEAAJPEAUIDXGIResource@@PEBUtagRECT@@1I01PEBUSUBRESOURCE_BLT_MAP@@_KII@Z"}
 {"/rva":539392,"/size":16,"/vaddr":6442990336,"@id":"?CheckPresentDurationSupport@CDXGISwapChain@@WBI@EAAJIPEAI0@Z"}
 {"/rva":359248,"/size":192,"/vaddr":6442810192,"@id":"?GetFlipExSemaphoreHandle@CD3D12Device@@UEAAPEAXXZ"}

@@ -10,7 +10,7 @@
 {"/rva":785472,"/size":0,"/vaddr":6443236416,"@id":"??_C@_0BA@MLBCOPLJ@SdbpReadTagData@"}
 {"/rva":790400,"/size":0,"/vaddr":6443241344,"@id":"??_C@_0BD@MPBBEOLM@D3DKMTShareObjects@"}
 {"/rva":813808,"/size":0,"/vaddr":6443264752,"@id":"??_C@_0P@NIOINOK@ASTC_6X6_UNORM@"}
-{"/rva":861216,"/size":0,"/vaddr":6443312160,"@id":"??_C@_1BK@OCJLMIBB@?$AAI?$AAn?$AAt?$AAe?$AAr?$AAn?$AAa?$AAl?$AAN?$AAa?$AAm?$AAe@"}
+{"/rva":861192,"/size":0,"/vaddr":6443312136,"@id":"??_C@_1BK@OCJLMIBB@?$AAI?$AAn?$AAt?$AAe?$AAr?$AAn?$AAa?$AAl?$AAN?$AAa?$AAm?$AAe@"}
 {"/rva":387892,"/size":292,"/vaddr":6442838836,"@id":"?CreatePresentLimitSemaphore@@YAJPEAPEAX@Z"}
 {"/rva":92988,"/size":476,"/vaddr":6442543932,"@id":"?DetachDetours@@YAJAEBV?$vector@W4DXGI_DETOUR_CALL_ID@@V?$allocator@W4DXGI_DETOUR_CALL_ID@@@std@@@std@@@Z"}
 {"/rva":368816,"/size":24,"/vaddr":6442819760,"@id":"?GetDevice@CDXGISwapChain@@UEAAJAEBU_GUID@@PEAPEAX@Z"}

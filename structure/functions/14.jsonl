@@ -13,7 +13,6 @@
 {"@id":"McTemplateU0ptttq_EtwEventWriteTransfer","symbol_ids":["McTemplateU0ptttq_EtwEventWriteTransfer"]}
 {"@id":"__imp_load_IsRectEmpty","symbol_ids":["__imp_load_IsRectEmpty"]}
 {"@id":"__stdio_common_vsprintf_s","symbol_ids":["__stdio_common_vsprintf_s","_o___stdio_common_vsprintf_s"]}
-{"@id":"_guard_check_icall_$fo_default$","symbol_ids":["_guard_check_icall_$fo_default$"]}
 {"@id":"`CD3D12Device::CreateSurfaceInternalExtended'::`1'::dtor$0","symbol_ids":["`CD3D12Device::CreateSurfaceInternalExtended'::`1'::dtor$0"]}
 {"@id":"`CDXGIFactory::ApplicationPresentationModeImpl'::`1'::catch$3","symbol_ids":["`CDXGIFactory::ApplicationPresentationModeImpl'::`1'::catch$3"]}
 {"@id":"`CDXGISwapChain::InitializeSwapChainBuffers'::`1'::dtor$0","symbol_ids":["`CDXGISwapChain::InitializeSwapChainBuffers'::`1'::dtor$0","`CDXGISwapChain::InitializeSwapChainDeviceState'::`1'::dtor$0"]}

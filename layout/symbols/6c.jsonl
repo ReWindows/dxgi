@@ -5,9 +5,9 @@
 {"/rva":425632,"/size":0,"/vaddr":6442876576,"@id":"??4?$unique_refcntptr@UID3D11SamplerState@@$0A@@@QEAAPEAUID3D11SamplerState@@PEAU1@@Z"}
 {"/rva":782160,"/size":0,"/vaddr":6443233104,"@id":"??_C@_0BO@ELPFNPMC@D3DKMTGetSetSwapChainMetadata@"}
 {"/rva":788512,"/size":0,"/vaddr":6443239456,"@id":"??_C@_0CJ@KHNLDFLN@D3DKMTSignalSynchronizationObje@"}
-{"/rva":859136,"/size":0,"/vaddr":6443310080,"@id":"??_C@_0CK@CHCIOBLK@AslpFileGetChecksumAttributes?5f@"}
-{"/rva":858944,"/size":0,"/vaddr":6443309888,"@id":"??_C@_0CP@DAOJOCEB@AslpFileGetFileKindDetailAttrib@"}
-{"/rva":855520,"/size":0,"/vaddr":6443306464,"@id":"??_C@_0EC@GIBODBFB@AslpPathWildcardAllocMatchNode?5@"}
+{"/rva":859208,"/size":0,"/vaddr":6443310152,"@id":"??_C@_0CK@CHCIOBLK@AslpFileGetChecksumAttributes?5f@"}
+{"/rva":859016,"/size":0,"/vaddr":6443309960,"@id":"??_C@_0CP@DAOJOCEB@AslpFileGetFileKindDetailAttrib@"}
+{"/rva":855536,"/size":0,"/vaddr":6443306480,"@id":"??_C@_0EC@GIBODBFB@AslpPathWildcardAllocMatchNode?5@"}
 {"/rva":793760,"/size":0,"/vaddr":6443244704,"@id":"??_C@_0O@BKMDNGIM@WilStaging_02@"}
 {"/rva":53232,"/size":484,"/vaddr":6442504176,"@id":"?GetContainedOutputHwnd@@YAJPEAUHWND__@@AEBV?$CComPtr@VCDXGIFactory@@@ATL@@PEAVCDXGIAdapter@@PEAPEAUIDXGIOutput@@@Z"}
 {"/rva":561584,"/size":96,"/vaddr":6443012528,"@id":"?GetCoreWindow@CDXGISwapChain@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
@@ -23,7 +23,7 @@
 {"/rva":522512,"/size":16,"/vaddr":6442973456,"@id":"?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$Implements@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$ITypedEventHandler@PEAVCompositorController@Core@Composition@UI@Windows@@PEAUIInspectable@@@Foundation@Windows@@VFtmBase@23@@23@@Details@WRL@Microsoft@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":224432,"/size":432,"/vaddr":6442675376,"@id":"?Release@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@UEAAKXZ"}
 {"/rva":474416,"/size":32,"/vaddr":6442925360,"@id":"?Rethrow@details@wil@@YAXXZ"}
-{"/rva":953008,"/size":0,"/vaddr":6443403952,"@id":"?g_DetourBehaviors@@3UDetourBehaviors@@A"}
+{"/rva":953000,"/size":0,"/vaddr":6443403944,"@id":"?g_DetourBehaviors@@3UDetourBehaviors@@A"}
 {"/rva":956768,"/size":0,"/vaddr":6443407712,"@id":"?module_@ModuleBase@Details@WRL@Microsoft@@2PEAV1234@EA"}
 {"/rva":507048,"/size":76,"/vaddr":6442957992,"@id":"?wait@?$event_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@QEBA_NKH@Z"}
 {"/procedure_size":109,"/rva":435364,"/size":109,"/vaddr":6442886308,"@id":"FindIndex<SOutputDesc,<lambda_f33ae70e9103600496a5f1a80dfa3201> >"}

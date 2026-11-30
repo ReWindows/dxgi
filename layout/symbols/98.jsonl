@@ -5,7 +5,7 @@
 {"/rva":822224,"/size":0,"/vaddr":6443273168,"@id":"??_C@_0BK@MIPBOPPC@SdbpGetMergeSdbsSupported@"}
 {"/rva":820696,"/size":0,"/vaddr":6443271640,"@id":"??_C@_0BP@CDICMPJK@Failed?5to?5resolve?5matching?5dir@"}
 {"/rva":823104,"/size":0,"/vaddr":6443274048,"@id":"??_C@_0CC@DDHIBMDM@Failed?5to?5get?5full?5path?5size?5?$FL?$CF@"}
-{"/rva":859720,"/size":0,"/vaddr":6443310664,"@id":"??_C@_0CD@MLDHNGPC@LdrResFindResource?5failed?5?$CFls?5?$FL@"}
+{"/rva":859640,"/size":0,"/vaddr":6443310584,"@id":"??_C@_0CD@MLDHNGPC@LdrResFindResource?5failed?5?$CFls?5?$FL@"}
 {"/rva":789536,"/size":0,"/vaddr":6443240480,"@id":"??_C@_0CE@OFJAMHM@D3DKMTWaitForSynchronizationObj@"}
 {"/rva":824800,"/size":0,"/vaddr":6443275744,"@id":"??_C@_0CF@OLEHGKON@SdbpGetProcessHostGuestArchitec@"}
 {"/rva":800592,"/size":0,"/vaddr":6443251536,"@id":"??_C@_1BG@MCLOHHAM@?$AAM?$AAs?$AAg?$AA?3?$AA?$FL?$AA?$CF?$AAw?$AAs?$AA?$FN?$AA?5@"}

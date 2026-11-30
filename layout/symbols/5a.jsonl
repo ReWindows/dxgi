@@ -3,7 +3,7 @@
 {"/rva":217016,"/size":0,"/vaddr":6442667960,"@id":"??$_Uninitialized_value_construct_n@V?$allocator@V?$CComPtr@UID3D12Resource@@@ATL@@@std@@@std@@YAPEAV?$CComPtr@UID3D12Resource@@@ATL@@PEAV12@_KAEAV?$allocator@V?$CComPtr@UID3D12Resource@@@ATL@@@0@@Z"}
 {"/rva":534860,"/size":0,"/vaddr":6442985804,"@id":"??0hresult_class_not_available@winrt@@QEAA@AEBU01@@Z"}
 {"/rva":779036,"/size":0,"/vaddr":6443229980,"@id":"??_C@_04FABLJDN@Name@"}
-{"/rva":853720,"/size":0,"/vaddr":6443304664,"@id":"??_C@_0BE@CKMLBPNK@Created?5SR?5upscaler@"}
+{"/rva":853776,"/size":0,"/vaddr":6443304720,"@id":"??_C@_0BE@CKMLBPNK@Created?5SR?5upscaler@"}
 {"/rva":824840,"/size":0,"/vaddr":6443275784,"@id":"??_C@_0BE@MLFMMAEH@SdbpGetPathAppPatch@"}
 {"/rva":806680,"/size":0,"/vaddr":6443257624,"@id":"??_C@_0CG@CKDLDGKN@?$CIcont?4?$CJ?5Occluder?5PID?3?5?$CFd?0?5currP@"}
 {"/rva":803584,"/size":0,"/vaddr":6443254528,"@id":"??_C@_0DF@IDMGEJIG@No?5mode?5found?5within?5allowed?5de@"}

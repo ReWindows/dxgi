@@ -6,7 +6,7 @@
 {"/rva":400600,"/size":0,"/vaddr":6442851544,"@id":"??1?$CComPtr@UID3D11DeviceContext@@@ATL@@QEAA@XZ"}
 {"/rva":796332,"/size":0,"/vaddr":6443247276,"@id":"??_C@_01DCLJPIOD@?$CB@"}
 {"/rva":782264,"/size":0,"/vaddr":6443233208,"@id":"??_C@_0BH@MOPODJFJ@D3DKMTReleaseSwapChain@"}
-{"/rva":856832,"/size":0,"/vaddr":6443307776,"@id":"??_C@_0BM@KEFFJNP@ZwCreateSection?5failed?5?$FL?$CFx?$FN@"}
+{"/rva":856848,"/size":0,"/vaddr":6443307792,"@id":"??_C@_0BM@KEFFJNP@ZwCreateSection?5failed?5?$FL?$CFx?$FN@"}
 {"/rva":807928,"/size":0,"/vaddr":6443258872,"@id":"??_C@_0DP@PJDNEILM@CheckMultiplaneOverlaySupportIn@"}
 {"/rva":811328,"/size":0,"/vaddr":6443262272,"@id":"??_C@_0P@KMOKKPAH@R32G32B32_UINT@"}
 {"/rva":335216,"/size":0,"/vaddr":6442786160,"@id":"?AddRef@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@UEAAKXZ"}

@@ -4,8 +4,8 @@
 {"/rva":395496,"/size":12,"/vaddr":6442846440,"@id":"??1?$CComPtrEx@VCDXGIOutput@@@@QEAA@XZ"}
 {"/rva":359456,"/size":24,"/vaddr":6442810400,"@id":"??1CLock@CCriticalSection@@QEAA@XZ"}
 {"/rva":778120,"/size":0,"/vaddr":6443229064,"@id":"??_C@_0BA@HDCMPNLF@EnumWARPOutputs@"}
-{"/rva":856736,"/size":0,"/vaddr":6443307680,"@id":"??_C@_0BC@FAHHPEFC@AslRegistryGetKey@"}
-{"/rva":826408,"/size":0,"/vaddr":6443277352,"@id":"??_C@_0BN@JIAHKIEA@InitOnceGetStringTableOffset@"}
+{"/rva":856752,"/size":0,"/vaddr":6443307696,"@id":"??_C@_0BC@FAHHPEFC@AslRegistryGetKey@"}
+{"/rva":826528,"/size":0,"/vaddr":6443277472,"@id":"??_C@_0BN@JIAHKIEA@InitOnceGetStringTableOffset@"}
 {"/rva":807472,"/size":0,"/vaddr":6443258416,"@id":"??_C@_0BN@JPBHHFJC@RoOriginateLanguageException@"}
 {"/rva":827920,"/size":0,"/vaddr":6443278864,"@id":"??_C@_0EM@BCHIMNNC@onecoreuap?2windows?2directx?2dxg?2@"}
 {"/rva":444944,"/size":0,"/vaddr":6442895888,"@id":"??_Etype_info@@UEAAPEAXI@Z"}

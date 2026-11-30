@@ -6,8 +6,8 @@
 {"/rva":814208,"/size":0,"/vaddr":6443265152,"@id":"??_C@_0BA@PAADOLKL@ASTC_10X6_UNORM@"}
 {"/rva":833952,"/size":0,"/vaddr":6443284896,"@id":"??_C@_0BG@EOMJEIFA@vector?$DMbool?$DO?5too?5long@"}
 {"/rva":776784,"/size":0,"/vaddr":6443227728,"@id":"??_C@_0BH@KJKPNIBA@D3DKMTQueryAdapterInfo@"}
-{"/rva":854936,"/size":0,"/vaddr":6443305880,"@id":"??_C@_0BN@EJJJFBGC@An?5RtlString?5API?5failed?5?$FL?$CFx?$FN@"}
-{"/rva":859904,"/size":0,"/vaddr":6443310848,"@id":"??_C@_0CC@FIOCDOON@AslpFileGetImageCodeSectionHead@"}
+{"/rva":854952,"/size":0,"/vaddr":6443305896,"@id":"??_C@_0BN@EJJJFBGC@An?5RtlString?5API?5failed?5?$FL?$CFx?$FN@"}
+{"/rva":860040,"/size":0,"/vaddr":6443310984,"@id":"??_C@_0CC@FIOCDOON@AslpFileGetImageCodeSectionHead@"}
 {"/rva":825576,"/size":0,"/vaddr":6443276520,"@id":"??_C@_0CF@LLIEGPED@SdbpGetSystemSdbFilePath?5failed@"}
 {"/rva":778672,"/size":0,"/vaddr":6443229616,"@id":"??_C@_0CM@OEADJJDC@Device?5removed?5while?5querying?5U@"}
 {"/rva":821336,"/size":0,"/vaddr":6443272280,"@id":"??_C@_0CO@NOJNGJCN@The?5entry?50x?$CFx?5contains?5bad?5bin@"}

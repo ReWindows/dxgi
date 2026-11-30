@@ -6,9 +6,9 @@
 {"/rva":756240,"/size":0,"/vaddr":6443207184,"@id":"??_7?$CUseCountedObject@VCD3D12Resource@@@@6BIDXGIResource1@@@"}
 {"/rva":763656,"/size":0,"/vaddr":6443214600,"@id":"??_7SwapChainAssistant@@6B@"}
 {"/rva":784408,"/size":0,"/vaddr":6443235352,"@id":"??_C@_0CC@GPOPDIOA@WindowedSwapEffectUpgradeOverri@"}
-{"/rva":851456,"/size":0,"/vaddr":6443302400,"@id":"??_C@_0CK@FANPPCPL@?$CFs?3?5arbitrary?5resources?5not?5sup@"}
+{"/rva":851424,"/size":0,"/vaddr":6443302368,"@id":"??_C@_0CK@FANPPCPL@?$CFs?3?5arbitrary?5resources?5not?5sup@"}
 {"/rva":820896,"/size":0,"/vaddr":6443271840,"@id":"??_C@_0CM@KNENAJOM@Failed?5to?5find?5Attribute?5to?5use@"}
-{"/rva":851792,"/size":0,"/vaddr":6443302736,"@id":"??_C@_0DA@HNDLLBOB@Model?5package?5version?5requireme@"}
+{"/rva":851960,"/size":0,"/vaddr":6443302904,"@id":"??_C@_0DA@HNDLLBOB@Model?5package?5version?5requireme@"}
 {"/rva":799896,"/size":0,"/vaddr":6443250840,"@id":"??_C@_1CK@CBPMMHFK@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAm?$AAf?$AA?9?$AAp?$AAa?$AAl?$AA?9?$AAl@"}
 {"/rva":481232,"/size":0,"/vaddr":6442932176,"@id":"?AddRef@?$CComObject@VCDXGIAdapter@@@ATL@@W7EAAKXZ"}
 {"/rva":401584,"/size":128,"/vaddr":6442852528,"@id":"?GetFrontBufferRenderingCapability@CDXGISwapChain@@UEAA?AW4DXGI_FRONT_BUFFER_RENDERING_CAPABILITY@@XZ"}
@@ -29,7 +29,7 @@
 {"/rva":1007880,"/size":0,"/vaddr":6443458824,"@id":"__imp_D3DKMTQueryVidPnExclusiveOwnership"}
 {"/rva":769568,"/size":0,"/vaddr":6443220512,"@id":"__imp___C_specific_handler"}
 {"/rva":464366,"/size":139,"/vaddr":6442915310,"@id":"__imp_load_OpenSCManagerA"}
-{"/rva":864688,"/size":0,"/vaddr":6443315632,"@id":"__xmm@3f800000000000000000000000000000"}
+{"/rva":864736,"/size":0,"/vaddr":6443315680,"@id":"__xmm@3f800000000000000000000000000000"}
 {"/procedure_size":12,"/rva":719787,"/size":12,"/vaddr":6443170731,"@id":"`CDXGIFactory::CreateSwapChainImpl'::`1'::dtor$1"}
 {"/procedure_size":12,"/rva":719478,"/size":12,"/vaddr":6443170422,"@id":"`CDXGIFactory::OnAltEnter'::`1'::dtor$3"}
 {"/procedure_size":12,"/rva":718738,"/size":12,"/vaddr":6443169682,"@id":"`CDXGIFactory::SampleAdapters'::`1'::dtor$0"}

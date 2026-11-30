@@ -8,7 +8,7 @@
 {"/rva":792032,"/size":0,"/vaddr":6443242976,"@id":"??_C@_0BP@IFGNNDCL@GetRealPtrPtrCreateDXGIFactory@"}
 {"/rva":795248,"/size":0,"/vaddr":6443246192,"@id":"??_C@_0CI@LIDONEJP@DXGIDisableVBlankVirtualization@"}
 {"/rva":776416,"/size":0,"/vaddr":6443227360,"@id":"??_C@_0CJ@MDAFCIPD@QueryAdapterInfo?5for?5segment?5si@"}
-{"/rva":859088,"/size":0,"/vaddr":6443310032,"@id":"??_C@_0CN@FLLFNPAO@AslpFileGetPeExportNameAttribut@"}
+{"/rva":859064,"/size":0,"/vaddr":6443310008,"@id":"??_C@_0CN@FLLFNPAO@AslpFileGetPeExportNameAttribut@"}
 {"/rva":823472,"/size":0,"/vaddr":6443274416,"@id":"??_C@_0FA@ICPFAKIO@Merge?5target?5is?5too?5high?5of?5a?5v@"}
 {"/rva":537200,"/size":32,"/vaddr":6442988144,"@id":"?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WLI@EAAKXZ"}
 {"/rva":274016,"/size":80,"/vaddr":6442724960,"@id":"?AddRef@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@UEAAKXZ"}

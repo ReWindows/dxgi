@@ -2,7 +2,7 @@
 {"/rva":432356,"/size":140,"/vaddr":6442883300,"@id":"??$?0AEBUpiecewise_construct_t@std@@V?$tuple@AEBU_LUID@@@1@V?$tuple@$$V@1@@?$_Tree_temp_node@V?$allocator@U?$_Tree_node@U?$pair@$$CBU_LUID@@_N@std@@PEAX@std@@@std@@@std@@QEAA@AEAV?$allocator@U?$_Tree_node@U?$pair@$$CBU_LUID@@_N@std@@PEAX@std@@@1@PEAU?$_Tree_node@U?$pair@$$CBU_LUID@@_N@std@@PEAX@1@AEBUpiecewise_construct_t@1@$$QEAV?$tuple@AEBU_LUID@@@1@$$QEAV?$tuple@$$V@1@@Z"}
 {"/rva":4104,"/size":164,"/vaddr":6442455048,"@id":"??$Write@U?$_tlgWrapperByVal@$03@@U1@U1@U1@U1@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EtwEventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$03@@3333@Z"}
 {"/rva":377228,"/size":112,"/vaddr":6442828172,"@id":"??1CETWEvent_IDXGIFactory_CreateSwapChain@@QEAA@XZ"}
-{"/rva":851308,"/size":0,"/vaddr":6443302252,"@id":"??_C@_01EEMJAFIK@?6@"}
+{"/rva":851232,"/size":0,"/vaddr":6443302176,"@id":"??_C@_01EEMJAFIK@?6@"}
 {"/rva":776912,"/size":0,"/vaddr":6443227856,"@id":"??_C@_0BD@PLCHLNIL@D3DKMTSetGammaRamp@"}
 {"/rva":794408,"/size":0,"/vaddr":6443245352,"@id":"??_C@_0BO@DLJEGHCI@MaximizedWindowedHwndOverride@"}
 {"/rva":556000,"/size":32,"/vaddr":6443006944,"@id":"?AddRef@?$TComObject@VCD3D12Device@@@@UEAAKXZ"}

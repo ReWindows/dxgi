@@ -6,9 +6,9 @@
 {"/rva":813944,"/size":0,"/vaddr":6443264888,"@id":"??_C@_0BC@FKDIPMFO@ASTC_8X6_TYPELESS@"}
 {"/rva":813624,"/size":0,"/vaddr":6443264568,"@id":"??_C@_0BC@IEPGPKCB@ASTC_5X5_TYPELESS@"}
 {"/rva":807640,"/size":0,"/vaddr":6443258584,"@id":"??_C@_0BJ@NAJOHCJH@UnBindCompositionSurface@"}
-{"/rva":858640,"/size":0,"/vaddr":6443309584,"@id":"??_C@_0BL@BKIMFMMM@AslpFileMappingGetFileKind@"}
+{"/rva":858728,"/size":0,"/vaddr":6443309672,"@id":"??_C@_0BL@BKIMFMMM@AslpFileMappingGetFileKind@"}
 {"/rva":826168,"/size":0,"/vaddr":6443277112,"@id":"??_C@_0CE@HLHNCJNF@Failed?5to?5get?5runtime?5platform?5@"}
-{"/rva":852424,"/size":0,"/vaddr":6443303368,"@id":"??_C@_0DN@JLKIHJFA@?5?5Shader?5pass?5SRC?50x?$CFp?5?$CFlldx?$CFd?5@"}
+{"/rva":852552,"/size":0,"/vaddr":6443303496,"@id":"??_C@_0DN@JLKIHJFA@?5?5Shader?5pass?5SRC?50x?$CFp?5?$CFlldx?$CFd?5@"}
 {"/rva":469744,"/size":0,"/vaddr":6442920688,"@id":"??_E?$__base@$$A6AXAEBUDXGI_EFFECT_CONFIG@@@Z@__function@wistd@@UEAAPEAXI@Z"}
 {"/rva":421660,"/size":388,"/vaddr":6442872604,"@id":"?ApplyModeChangeOnLaunch@CModule@@QEAAJXZ"}
 {"/rva":659108,"/size":348,"/vaddr":6443110052,"@id":"?CacheExtensionDllPath@CDSRProvider@SREffectRenderPassDx12@@IEAAXXZ"}

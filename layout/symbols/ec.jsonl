@@ -2,7 +2,7 @@
 {"/rva":359652,"/size":32,"/vaddr":6442810596,"@id":"??1LockOwnerLock@@QEAA@XZ"}
 {"/rva":818304,"/size":0,"/vaddr":6443269248,"@id":"??_C@_0BF@JOEMLKFM@ShimExceptionHandler@"}
 {"/rva":792992,"/size":0,"/vaddr":6443243936,"@id":"??_C@_0BKF@JJCHIOL@DXGI_SWAP_CHAIN_DESC?$HL?5SwapChain@"}
-{"/rva":859320,"/size":0,"/vaddr":6443310264,"@id":"??_C@_0BN@FFFIIJNI@AslpFileGetVersionAttributes@"}
+{"/rva":859256,"/size":0,"/vaddr":6443310200,"@id":"??_C@_0BN@FFFIIJNI@AslpFileGetVersionAttributes@"}
 {"/rva":411008,"/size":192,"/vaddr":6442861952,"@id":"?CreateFence@CD3D12Device@@UEAAJ_KIPEAPEAUIDXGIFenceInternal@@@Z"}
 {"/rva":678736,"/size":64,"/vaddr":6443129680,"@id":"?Log_GetLastErrorIfFalseMsg@in1diag3@details@wil@@YA_NPEAXIPEBD_N1ZZ"}
 {"/rva":130248,"/size":868,"/vaddr":6442581192,"@id":"?SetPrivateDataHelper@?$CDXGIUseCountedObjectImpl@UILockOwner@@UIDXGISwapChain4@@@@IEAAJAEBU_GUID@@IPEBXI@Z"}

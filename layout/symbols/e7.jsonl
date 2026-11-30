@@ -3,12 +3,12 @@
 {"/rva":50024,"/size":120,"/vaddr":6442500968,"@id":"??$fill@PEAV?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@@std@@@std@@@std@@V12@@std@@YAXQEAV?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@@std@@@std@@@0@0AEBV10@@Z"}
 {"/rva":533476,"/size":76,"/vaddr":6442984420,"@id":"??$get_activation_factory@UIDisplayMuxAppPreferenceFactory@Internal@Display@Devices@Windows@winrt@@@winrt@@YA?AUIDisplayMuxAppPreferenceFactory@Internal@Display@Devices@Windows@0@AEBUhstring@param@0@@Z"}
 {"/rva":197144,"/size":196,"/vaddr":6442648088,"@id":"??0CDXGIModeDesc@@QEAA@AEBU_devicemodeW@@@Z"}
-{"/rva":851360,"/size":0,"/vaddr":6443302304,"@id":"??_C@_01KICIPPFI@?2@"}
-{"/rva":826680,"/size":0,"/vaddr":6443277624,"@id":"??_C@_0BD@EDJAJPBP@SdbpCheckAttribute@"}
+{"/rva":851236,"/size":0,"/vaddr":6443302180,"@id":"??_C@_01KICIPPFI@?2@"}
+{"/rva":826712,"/size":0,"/vaddr":6443277656,"@id":"??_C@_0BD@EDJAJPBP@SdbpCheckAttribute@"}
 {"/rva":800704,"/size":0,"/vaddr":6443251648,"@id":"??_C@_0BH@EEDPADAA@RaiseFailFastException@"}
-{"/rva":852872,"/size":0,"/vaddr":6443303816,"@id":"??_C@_0BJ@CBDCCFPE@?5?5SS?5R?5copy?50x?$CFp?5?9?$DO?50x?$CFp@"}
-{"/rva":856288,"/size":0,"/vaddr":6443307232,"@id":"??_C@_0BL@DFNMDNKJ@AslpPathWildcardMakeLeaves@"}
-{"/rva":859280,"/size":0,"/vaddr":6443310224,"@id":"??_C@_0CE@JDNKILHD@AslpFileGetVersionBlock?5failed?5@"}
+{"/rva":852944,"/size":0,"/vaddr":6443303888,"@id":"??_C@_0BJ@CBDCCFPE@?5?5SS?5R?5copy?50x?$CFp?5?9?$DO?50x?$CFp@"}
+{"/rva":856304,"/size":0,"/vaddr":6443307248,"@id":"??_C@_0BL@DFNMDNKJ@AslpPathWildcardMakeLeaves@"}
+{"/rva":859384,"/size":0,"/vaddr":6443310328,"@id":"??_C@_0CE@JDNKILHD@AslpFileGetVersionBlock?5failed?5@"}
 {"/rva":793744,"/size":0,"/vaddr":6443244688,"@id":"??_C@_0O@NKNMEGII@list?5too?5long@"}
 {"/rva":537072,"/size":32,"/vaddr":6442988016,"@id":"?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WJI@EAAKXZ"}
 {"/rva":379568,"/size":64,"/vaddr":6442830512,"@id":"?CreateCompositionSurface@CDXGISwapChain@@IEAAJPEAPEAX@Z"}

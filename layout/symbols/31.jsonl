@@ -22,7 +22,7 @@
 {"/rva":504768,"/size":216,"/vaddr":6442955712,"@id":"?SetDisplaySurface@CDXGIOutput@@UEAAJPEAUIDXGISurface@@@Z"}
 {"/rva":478308,"/size":156,"/vaddr":6442929252,"@id":"?WarpEndSystemMemoryCreation@CDXGIOutputDuplication@@AEAAXPEAVIWarpPrivateAPI@@J@Z"}
 {"/rva":463080,"/size":0,"/vaddr":6442914024,"@id":"FormatMessageW"}
-{"/procedure_size":283,"/rva":447936,"/size":283,"/vaddr":6442898880,"@id":"GetPayloadSectionFromModule"}
+{"/procedure_size":289,"/rva":447936,"/size":289,"/vaddr":6442898880,"@id":"GetPayloadSectionFromModule"}
 {"/rva":287056,"/size":192,"/vaddr":6442738000,"@id":"SdbpFindFirstNamedTagHelper"}
 {"/rva":795632,"/size":0,"/vaddr":6443246576,"@id":"_GUID_ca4f6eec_aeea_43ae_9a6f_9b56c56ffe2d"}
 {"/rva":466608,"/size":18,"/vaddr":6442917552,"@id":"__imp_load_QueryFullPreferenceData"}

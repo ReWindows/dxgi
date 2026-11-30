@@ -11,7 +11,7 @@
 {"/rva":457200,"/size":64,"/vaddr":6442908144,"@id":"?CopyF3@CDetourDis@@IEAAPEAEPEBUCOPYENTRY@1@PEAE1@Z"}
 {"/rva":423216,"/size":88,"/vaddr":6442874160,"@id":"?IsPresentEffectsDeviceApplicable@CModule@@QEAA_NW4DXGI_EFFECT_TYPE@@@Z"}
 {"/rva":339840,"/size":16,"/vaddr":6442790784,"@id":"?RecordJournal@@YAXIPEBD_N@Z"}
-{"/rva":953004,"/size":0,"/vaddr":6443403948,"@id":"?s_telemetryId@ThreadFailureCallbackHolder@details@wil@@0JC"}
+{"/rva":952996,"/size":0,"/vaddr":6443403940,"@id":"?s_telemetryId@ThreadFailureCallbackHolder@details@wil@@0JC"}
 {"/rva":454144,"/size":1520,"/vaddr":6442905088,"@id":"DetourTransactionCommitEx"}
 {"/rva":802496,"/size":0,"/vaddr":6443253440,"@id":"EventCreateFactory"}
 {"/rva":281368,"/size":140,"/vaddr":6442732312,"@id":"RtlDownlevelGetNtSystemRoot"}

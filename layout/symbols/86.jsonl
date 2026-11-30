@@ -11,7 +11,7 @@
 {"/rva":777448,"/size":0,"/vaddr":6443228392,"@id":"??_C@_0BF@EOCIKFLL@D3DKMTGetDeviceState@"}
 {"/rva":789456,"/size":0,"/vaddr":6443240400,"@id":"??_C@_0BI@NEPPDKDM@D3DKMTCreateAllocation2@"}
 {"/rva":792064,"/size":0,"/vaddr":6443243008,"@id":"??_C@_0BL@HOPAKHIE@CreateDXGIFactoryGenerated@"}
-{"/rva":860320,"/size":0,"/vaddr":6443311264,"@id":"??_C@_0DD@NHFFGDOI@Found?5resource?5directory?5entry?5@"}
+{"/rva":860432,"/size":0,"/vaddr":6443311376,"@id":"??_C@_0DD@NHFFGDOI@Found?5resource?5directory?5entry?5@"}
 {"/rva":803232,"/size":0,"/vaddr":6443254176,"@id":"??_C@_1DG@EKCCNPEM@?$AAD?$AAX?$AAA?$AAL?$AAL?$AAO?$AAW?$AAM?$AAO?$AAD?$AAE?$AAC?$AAH?$AAA?$AAN@"}
 {"/rva":585424,"/size":48,"/vaddr":6443036368,"@id":"?CheckDirectFlipSupport@CD3D12Device@@UEAAJIPEAUIDXGIResource@@0PEAH@Z"}
 {"/rva":57976,"/size":172,"/vaddr":6442508920,"@id":"?DriverSupportsKernelOverlayCaps@CDXGIOutput@@QEAA_NXZ"}

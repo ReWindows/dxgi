@@ -3,7 +3,7 @@
 {"/rva":819688,"/size":0,"/vaddr":6443270632,"@id":"??_C@_0BK@HKIGDGDG@SdbpCheckMatchingRegistry@"}
 {"/rva":788128,"/size":0,"/vaddr":6443239072,"@id":"??_C@_0BM@FDHGAEJK@D3DKMTQueryClockCalibration@"}
 {"/rva":819912,"/size":0,"/vaddr":6443270856,"@id":"??_C@_0CB@NCGBPGGF@Failed?5to?5get?5text?5to?5match?5blo@"}
-{"/rva":860144,"/size":0,"/vaddr":6443311088,"@id":"??_C@_0CK@MHACPEJP@Image?5encountered?5without?5a?5?4te@"}
+{"/rva":860080,"/size":0,"/vaddr":6443311024,"@id":"??_C@_0CK@MHACPEJP@Image?5encountered?5without?5a?5?4te@"}
 {"/rva":355312,"/size":364,"/vaddr":6442806256,"@id":"?CreateSwapChainDDA@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC1@@PEAUIDXGIOutput@@PEAPEAUIDXGISwapChainDWM1@@@Z"}
 {"/rva":395552,"/size":64,"/vaddr":6442846496,"@id":"?GetAdapterRole@CDXGIAdapter@@UEAA?AW4DXGI_INTERNAL_ADAPTER_ROLES@@XZ"}
 {"/rva":671400,"/size":96,"/vaddr":6443122344,"@id":"?GetInputResNoRef@CShaderResourceBuilder@SREffectRenderPassDx12@@QEAAJIIPEAPEAUID3D12Resource@@@Z"}

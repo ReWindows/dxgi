@@ -8,10 +8,10 @@
 {"/rva":119980,"/size":0,"/vaddr":6442570924,"@id":"??1CProtectFinalConstruct@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@QEAA@XZ"}
 {"/rva":813068,"/size":0,"/vaddr":6443264012,"@id":"??_C@_04HOBABLIG@YUY2@"}
 {"/rva":805128,"/size":0,"/vaddr":6443256072,"@id":"??_C@_0BB@FPEPEIFM@DXGI_SDK_MESSAGE@"}
-{"/rva":854792,"/size":0,"/vaddr":6443305736,"@id":"??_C@_0BB@KLMGJDCP@AslPathCleanUstr@"}
+{"/rva":854816,"/size":0,"/vaddr":6443305760,"@id":"??_C@_0BB@KLMGJDCP@AslPathCleanUstr@"}
 {"/rva":780416,"/size":0,"/vaddr":6443231360,"@id":"??_C@_0BN@EEJAPFPM@GetActivePathAndMode?5failed?4@"}
 {"/rva":819008,"/size":0,"/vaddr":6443269952,"@id":"??_C@_0CE@KBJLHDOO@Failed?5to?5get?5TAG_REG_VALUE_DAT@"}
-{"/rva":853536,"/size":0,"/vaddr":6443304480,"@id":"??_C@_0CG@HIBAOMFJ@AR?5rect?5adjust?5?$HL?$CFd?5x?5?$CFd?$HN?5to?5?$HL?$CFd@"}
+{"/rva":853648,"/size":0,"/vaddr":6443304592,"@id":"??_C@_0CG@HIBAOMFJ@AR?5rect?5adjust?5?$HL?$CFd?5x?5?$CFd?$HN?5to?5?$HL?$CFd@"}
 {"/rva":957560,"/size":0,"/vaddr":6443408504,"@id":"?IDHOT_CTRL_SNAPDESKTOP@@3GB"}
 {"/rva":546720,"/size":12,"/vaddr":6442997664,"@id":"?LoadEffects@CDXGIFactory@@UEAAJPEBG@Z"}
 {"/rva":349548,"/size":0,"/vaddr":6442800492,"@id":"?_Lrotate@?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V?$vector@KV?$allocator@K@std@@@2@@std@@@std@@@std@@QEAAXPEAU?$_Tree_node@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V?$vector@KV?$allocator@K@std@@@2@@std@@PEAX@2@@Z"}
@@ -22,7 +22,7 @@
 {"/rva":927296,"/size":0,"/vaddr":6443378240,"@id":"_CT??_R0?AVexception@std@@@8??0exception@std@@QEAA@AEBV01@@Z24"}
 {"/rva":447270,"/size":0,"/vaddr":6442898214,"@id":"__stdio_common_vsprintf"}
 {"/rva":796784,"/size":0,"/vaddr":6443247728,"@id":"__sz_ext_ms_onecore_dcomp_l1_1_0_dll"}
-{"/rva":864592,"/size":0,"/vaddr":6443315536,"@id":"__xmm@00000001000000010000000200000001"}
+{"/rva":864640,"/size":0,"/vaddr":6443315584,"@id":"__xmm@00000001000000010000000200000001"}
 {"/procedure_size":12,"/rva":728968,"/size":12,"/vaddr":6443179912,"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$4"}
 {"/procedure_size":19,"/rva":720944,"/size":19,"/vaddr":6443171888,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$13"}
 {"/rva":936568,"/size":0,"/vaddr":6443387512,"@id":"api-ms-win-core-winrt-l1-1-0_NULL_THUNK_DATA_DLB"}

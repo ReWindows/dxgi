@@ -12,7 +12,7 @@
 {"/rva":806336,"/size":0,"/vaddr":6443257280,"@id":"??_C@_0O@DDGAJDPF@?4?4?4_STRETCHED@"}
 {"/rva":814008,"/size":0,"/vaddr":6443264952,"@id":"??_C@_0P@GJKFCKDN@ASTC_8X6_FLOAT@"}
 {"/rva":807544,"/size":0,"/vaddr":6443258488,"@id":"??_C@_1BK@NNIGABMA@?$AAH?$AAI?$AAG?$AAH?$AAD?$AAP?$AAI?$AAA?$AAW?$AAA?$AAR?$AAE@"}
-{"/rva":859544,"/size":0,"/vaddr":6443310488,"@id":"??_C@_1M@BJJCOFPH@?$AAF?$AAo?$AAu?$AAn?$AAd@"}
+{"/rva":859480,"/size":0,"/vaddr":6443310424,"@id":"??_C@_1M@BJJCOFPH@?$AAF?$AAo?$AAu?$AAn?$AAd@"}
 {"/rva":403488,"/size":116,"/vaddr":6442854432,"@id":"?DriverSupportsOverlays@CD3D12Device@@UEAAHXZ"}
 {"/rva":543520,"/size":184,"/vaddr":6442994464,"@id":"?EnumWarpAdapter@CDXGIFactory@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":498896,"/size":48,"/vaddr":6442949840,"@id":"?GetDesc@CSourceBitsExistingDXGISurface@@UEAAXPEAUDXGI_SURFACE_DESC@@@Z"}

@@ -5,7 +5,7 @@
 {"/rva":813108,"/size":0,"/vaddr":6443264052,"@id":"??_C@_04NHNOLDDJ@IA44@"}
 {"/rva":812496,"/size":0,"/vaddr":6443263440,"@id":"??_C@_09KPMHEJPK@BC1_UNORM@"}
 {"/rva":796208,"/size":0,"/vaddr":6443247152,"@id":"??_C@_0BF@HDEFKILG@ImagehlpApiVersionEx@"}
-{"/rva":834024,"/size":0,"/vaddr":6443284968,"@id":"??_C@_0BM@FFPIANAM@D3D12SerializeRootSignature@"}
+{"/rva":834040,"/size":0,"/vaddr":6443284984,"@id":"??_C@_0BM@FFPIANAM@D3D12SerializeRootSignature@"}
 {"/rva":780016,"/size":0,"/vaddr":6443230960,"@id":"??_C@_0CD@LPDCHOLJ@DisplayConfigGetDeviceInfo?5fail@"}
 {"/rva":811344,"/size":0,"/vaddr":6443262288,"@id":"??_C@_0P@CDKKFKKH@R32G32B32_SINT@"}
 {"/rva":539832,"/size":168,"/vaddr":6442990776,"@id":"?CreateInstance2@?$consume_Windows_Devices_Display_Internal_IDisplayMuxAppPreferenceFactory@UIDisplayMuxAppPreferenceFactory@Internal@Display@Devices@Windows@winrt@@@impl@winrt@@QEBA@AEBUguid@3@AEBUhstring@param@3@AEBW4DisplayMuxAppPreferenceKind@Internal@Display@Devices@Windows@3@AEBW4DisplayMuxAppPreferenceOptions@89Devices@Windows@3@AEBV?$duration@_JU?$ratio@$00$0JIJGIA@@std@@@chrono@std@@@Z"}

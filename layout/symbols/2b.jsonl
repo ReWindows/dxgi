@@ -1,7 +1,7 @@
 {"/rva":494780,"/size":184,"/vaddr":6442945724,"@id":"??0CETWEvent_IDXGIOutput_GetDisplaySurfaceData@@QEAA@PEAXPEAUIDXGISurface@@@Z"}
 {"/rva":54236,"/size":0,"/vaddr":6442505180,"@id":"??1?$CComPtrBase@UID3D12Heap@@@ATL@@QEAA@XZ"}
 {"/rva":783936,"/size":0,"/vaddr":6443234880,"@id":"??_C@_0BI@OBHODKML@MaxFrameLatencyIncrease@"}
-{"/rva":851840,"/size":0,"/vaddr":6443302784,"@id":"??_C@_0EE@FNFDLKEJ@Package?5preference?5data?3?5Versio@"}
+{"/rva":851776,"/size":0,"/vaddr":6443302720,"@id":"??_C@_0EE@FNFDLKEJ@Package?5preference?5data?3?5Versio@"}
 {"/rva":457296,"/size":32,"/vaddr":6442908240,"@id":"?CopyF7@CDetourDis@@IEAAPEAEPEBUCOPYENTRY@1@PEAE1@Z"}
 {"/rva":17568,"/size":624,"/vaddr":6442468512,"@id":"?FillModeDescFromDesktopWithKernel@CDXGIOutput@@QEAAXPEAUDXGI_MODE_DESC1@@PEAW4DXGI_MODE_ROTATION@@@Z"}
 {"/rva":545392,"/size":16,"/vaddr":6442996336,"@id":"?GetFrameStatistics@CDXGISwapChain@@WHI@EAAJPEAUDXGI_FRAME_STATISTICS@@@Z"}

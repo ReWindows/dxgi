@@ -7,7 +7,7 @@
 {"/rva":812840,"/size":0,"/vaddr":6443263784,"@id":"??_C@_0BE@NKFFAFPE@B8G8R8A8_UNORM_SRGB@"}
 {"/rva":795896,"/size":0,"/vaddr":6443246840,"@id":"??_C@_0BF@NPHHEHP@NtUpdateWnfStateData@"}
 {"/rva":814664,"/size":0,"/vaddr":6443265608,"@id":"??_C@_0CI@CPLLMKLL@SAMPLER_FEEDBACK_MIP_REGION_USE@"}
-{"/rva":851536,"/size":0,"/vaddr":6443302480,"@id":"??_C@_0DH@IHFIAGPL@?5?5Writing?5resource?5row?5by?5row?5?$CI@"}
+{"/rva":851608,"/size":0,"/vaddr":6443302552,"@id":"??_C@_0DH@IHFIAGPL@?5?5Writing?5resource?5row?5by?5row?5?$CI@"}
 {"/rva":824352,"/size":0,"/vaddr":6443275296,"@id":"??_C@_0DP@MOGONKPB@SdbpOpenCompressedDatabase?5fail@"}
 {"/rva":826944,"/size":0,"/vaddr":6443277888,"@id":"??_C@_0EO@JMMLLMHM@SdbpOpenCompressedDatabase?5fail@"}
 {"/rva":778256,"/size":0,"/vaddr":6443229200,"@id":"??_C@_0LN@OOPNEPDE@CreateDXGIFactory2?5failed?5becau@"}

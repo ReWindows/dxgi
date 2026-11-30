@@ -1,11 +1,11 @@
 {"/rva":336048,"/size":0,"/vaddr":6442786992,"@id":"??1?$CComPtr@UIDXGIOutputDuplication@@@ATL@@QEAA@XZ"}
 {"/rva":238960,"/size":108,"/vaddr":6442689904,"@id":"??1CDestructionNotifier@@QEAA@XZ"}
 {"/rva":761992,"/size":0,"/vaddr":6443212936,"@id":"??_7ResultException@wil@@6B@"}
-{"/rva":858136,"/size":0,"/vaddr":6443309080,"@id":"??_C@_0BA@KEOLBOEM@AslGuidToString@"}
+{"/rva":858240,"/size":0,"/vaddr":6443309184,"@id":"??_C@_0BA@KEOLBOEM@AslGuidToString@"}
 {"/rva":816656,"/size":0,"/vaddr":6443267600,"@id":"??_C@_0BF@FCDNOPBA@EnumDisplaySettingsA@"}
-{"/rva":855480,"/size":0,"/vaddr":6443306424,"@id":"??_C@_0BO@EGIGDNGO@RtlStringCbCopyNW?5failed?5?$FL?$CFx?$FN@"}
-{"/rva":860832,"/size":0,"/vaddr":6443311776,"@id":"??_C@_0GB@MMKKBIEE@AslpFileGetVersionBlockFromReso@"}
-{"/rva":859512,"/size":0,"/vaddr":6443310456,"@id":"??_C@_1BK@GKLIJHC@?$AAD?$AAi?$AAd?$AA?5?$AAn?$AAo?$AAt?$AA?5?$AAf?$AAi?$AAn?$AAd@"}
+{"/rva":855496,"/size":0,"/vaddr":6443306440,"@id":"??_C@_0BO@EGIGDNGO@RtlStringCbCopyNW?5failed?5?$FL?$CFx?$FN@"}
+{"/rva":860688,"/size":0,"/vaddr":6443311632,"@id":"??_C@_0GB@MMKKBIEE@AslpFileGetVersionBlockFromReso@"}
+{"/rva":859608,"/size":0,"/vaddr":6443310552,"@id":"??_C@_1BK@GKLIJHC@?$AAD?$AAi?$AAd?$AA?5?$AAn?$AAo?$AAt?$AA?5?$AAf?$AAi?$AAn?$AAd@"}
 {"/rva":807144,"/size":0,"/vaddr":6443258088,"@id":"??_C@_1DC@HCLBMGIA@?$AA?2?$AAV?$AAa?$AAr?$AAF?$AAi?$AAl?$AAe?$AAI?$AAn?$AAf?$AAo?$AA?2?$AAT?$AAr@"}
 {"/rva":481248,"/size":0,"/vaddr":6442932192,"@id":"?AddRef@?$CComObject@VCDXGIAdapter@@@ATL@@WIA@EAAKXZ"}
 {"/rva":585360,"/size":16,"/vaddr":6443036304,"@id":"?AddRef@?$CUseCountedObject@VCD3D12Fence@@@@W7EAAKXZ"}
@@ -26,7 +26,7 @@
 {"/rva":769336,"/size":0,"/vaddr":6443220280,"@id":"__imp__o_terminate"}
 {"/rva":769560,"/size":0,"/vaddr":6443220504,"@id":"__imp_wcsstr"}
 {"/rva":462386,"/size":0,"/vaddr":6442913330,"@id":"__tailMerge_ext_ms_win_ntuser_keyboard_l1_1_0_dll"}
-{"/rva":864624,"/size":0,"/vaddr":6443315568,"@id":"__xmm@00000003000000030000000300000000"}
+{"/rva":864672,"/size":0,"/vaddr":6443315616,"@id":"__xmm@00000003000000030000000300000000"}
 {"/procedure_size":47,"/rva":722506,"/size":47,"/vaddr":6443173450,"@id":"`CDXGISwapChain::CreateBuffers'::`1'::catch$5"}
 {"/procedure_size":12,"/rva":716358,"/size":12,"/vaddr":6443167302,"@id":"`CDXGISwapChain::GetDirectFlipAddRefedOutput'::`1'::dtor$2"}
 {"/procedure_size":12,"/rva":727582,"/size":12,"/vaddr":6443178526,"@id":"`CLazyModule::ETWRundown'::`1'::dtor$2"}

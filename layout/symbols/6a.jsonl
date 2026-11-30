@@ -8,7 +8,7 @@
 {"/rva":816848,"/size":0,"/vaddr":6443267792,"@id":"??_C@_0CL@DJOBGDJB@DetourTransactionAbort?5failed?5u@"}
 {"/rva":804432,"/size":0,"/vaddr":6443255376,"@id":"??_C@_0CO@FPJBFKIG@Unexpected?5failure?5for?5per?9app?5@"}
 {"/rva":776480,"/size":0,"/vaddr":6443227424,"@id":"??_C@_0DH@GCFOKFCL@QueryAdapterInfo?5for?5paravirtua@"}
-{"/rva":860008,"/size":0,"/vaddr":6443310952,"@id":"??_C@_0DL@IBDCENAN@Encountered?5section?5in?5image?5wi@"}
+{"/rva":860128,"/size":0,"/vaddr":6443311072,"@id":"??_C@_0DL@IBDCENAN@Encountered?5section?5in?5image?5wi@"}
 {"/rva":511040,"/size":192,"/vaddr":6442961984,"@id":"?AddAppCompatPolicyForModeChangeOnLaunch@@YAXXZ"}
 {"/rva":512560,"/size":196,"/vaddr":6442963504,"@id":"?DXGIGetDebugInterface1Impl@@YAJIAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":477888,"/size":16,"/vaddr":6442928832,"@id":"?Error@_com_error@@QEBAJXZ"}

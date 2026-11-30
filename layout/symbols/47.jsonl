@@ -5,10 +5,10 @@
 {"/rva":335936,"/size":112,"/vaddr":6442786880,"@id":"??1CETWEvent_IDXGIFactory_EnumAdapters@@QEAA@XZ"}
 {"/rva":793984,"/size":0,"/vaddr":6443244928,"@id":"??_C@_08FDDGNCOD@D3D10Ref@"}
 {"/rva":812032,"/size":0,"/vaddr":6443262976,"@id":"??_C@_08LBEIECFA@R32_SINT@"}
-{"/rva":853808,"/size":0,"/vaddr":6443304752,"@id":"??_C@_0BL@JLFODMA@AslEnvVarQuery?5failed?5?$FL?$CFx?$FN@"}
-{"/rva":851736,"/size":0,"/vaddr":6443302680,"@id":"??_C@_0BM@FKBEHMMD@AutoSR?4ModelPkgPrefOverride@"}
+{"/rva":853856,"/size":0,"/vaddr":6443304800,"@id":"??_C@_0BL@JLFODMA@AslEnvVarQuery?5failed?5?$FL?$CFx?$FN@"}
+{"/rva":851848,"/size":0,"/vaddr":6443302792,"@id":"??_C@_0BM@FKBEHMMD@AutoSR?4ModelPkgPrefOverride@"}
 {"/rva":780056,"/size":0,"/vaddr":6443231000,"@id":"??_C@_0CA@NCDIPAAD@DisplayConfigGetDeviceInfo?5GLE?4@"}
-{"/rva":856016,"/size":0,"/vaddr":6443306960,"@id":"??_C@_0CJ@BHOLMBGC@RtlAssignUnicodeStringBuffer?5fa@"}
+{"/rva":856032,"/size":0,"/vaddr":6443306976,"@id":"??_C@_0CJ@BHOLMBGC@RtlAssignUnicodeStringBuffer?5fa@"}
 {"/rva":823240,"/size":0,"/vaddr":6443274184,"@id":"??_C@_0CM@HIAKJOGF@Failed?5to?5alloc?5and?5cat?5file?5to@"}
 {"/rva":808312,"/size":0,"/vaddr":6443259256,"@id":"??_C@_0DI@NDIHEMGO@SetForegroundWindow?5failed?5to?5s@"}
 {"/rva":822096,"/size":0,"/vaddr":6443273040,"@id":"??_C@_0DJ@PJIHKOPL@MajorVersion?5mismatch?0?5MajorVer@"}

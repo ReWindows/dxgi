@@ -2,9 +2,9 @@
 {"/rva":811720,"/size":0,"/vaddr":6443262664,"@id":"??_C@_0BB@GDFFGCHG@R10G10B10A2_UINT@"}
 {"/rva":812888,"/size":0,"/vaddr":6443263832,"@id":"??_C@_0BE@BCLBMGNI@B8G8R8X8_UNORM_SRGB@"}
 {"/rva":790536,"/size":0,"/vaddr":6443241480,"@id":"??_C@_0BP@GCDLJBNC@D3DKMTPresentMultiPlaneOverlay@"}
-{"/rva":854816,"/size":0,"/vaddr":6443305760,"@id":"??_C@_0CC@GHFNBBNG@AslpPathGetFormatInfo?5failed?5?$FL?$CF@"}
-{"/rva":855440,"/size":0,"/vaddr":6443306384,"@id":"??_C@_0CC@NDNNDPAJ@Failed?5to?5split?5the?5wildcard?5pa@"}
-{"/rva":859592,"/size":0,"/vaddr":6443310536,"@id":"??_C@_0DB@HCBHNBKL@?$CFls?5version?5block?5after?5re?9mapp@"}
+{"/rva":854840,"/size":0,"/vaddr":6443305784,"@id":"??_C@_0CC@GHFNBBNG@AslpPathGetFormatInfo?5failed?5?$FL?$CF@"}
+{"/rva":855456,"/size":0,"/vaddr":6443306400,"@id":"??_C@_0CC@NDNNDPAJ@Failed?5to?5split?5the?5wildcard?5pa@"}
+{"/rva":859552,"/size":0,"/vaddr":6443310496,"@id":"??_C@_0DB@HCBHNBKL@?$CFls?5version?5block?5after?5re?9mapp@"}
 {"/rva":793704,"/size":0,"/vaddr":6443244648,"@id":"??_C@_1CI@KAMDABIN@?$AAD?$AAX?$AAC?$AAa?$AAp?$AAt?$AAu?$AAr?$AAe?$AAR?$AAe?$AAp?$AAl?$AAa?$AAy@"}
 {"/rva":623872,"/size":64,"/vaddr":6443074816,"@id":"??_GCHDRConverterImpl@@UEAAPEAXI@Z"}
 {"/rva":951720,"/size":0,"/vaddr":6443402664,"@id":"??_R0?AVCAtlException@ATL@@@8"}
@@ -25,7 +25,7 @@
 {"/rva":768432,"/size":0,"/vaddr":6443219376,"@id":"__imp_GetCurrentThreadId"}
 {"/rva":769280,"/size":0,"/vaddr":6443220224,"@id":"__imp__o_ceil"}
 {"/rva":769344,"/size":0,"/vaddr":6443220288,"@id":"__imp_tolower"}
-{"/rva":864608,"/size":0,"/vaddr":6443315552,"@id":"__xmm@00000001000000020000000000000000"}
+{"/rva":864656,"/size":0,"/vaddr":6443315600,"@id":"__xmm@00000001000000020000000000000000"}
 {"/procedure_size":12,"/rva":719586,"/size":12,"/vaddr":6443170530,"@id":"`CDXGISwapChain::CreateProxyFlipHelper'::`1'::dtor$2"}
 {"/procedure_size":95,"/rva":728163,"/size":95,"/vaddr":6443179107,"@id":"`__ArrayUnwind'::`1'::filt$0"}
 {"/procedure_size":12,"/rva":402064,"/size":12,"/vaddr":6442853008,"@id":"`dynamic atexit destructor for 'ProxyWindowClass''#1"}

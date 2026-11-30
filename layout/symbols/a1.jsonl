@@ -22,7 +22,7 @@
 {"/rva":928424,"/size":0,"/vaddr":6443379368,"@id":"_TI2?AUhresult_class_not_available@winrt@@"}
 {"/rva":447596,"/size":12,"/vaddr":6442898540,"@id":"__current_exception"}
 {"/rva":770184,"/size":0,"/vaddr":6443221128,"@id":"__imp_RtlDosPathNameToNtPathName_U_WithStatus"}
-{"/rva":864540,"/size":0,"/vaddr":6443315484,"@id":"__real@414eb852"}
+{"/rva":864588,"/size":0,"/vaddr":6443315532,"@id":"__real@414eb852"}
 {"/rva":800000,"/size":0,"/vaddr":6443250944,"@id":"__sz_ext_ms_win_dx_dxdbhelper_l1_1_0_dll"}
 {"/procedure_size":30,"/rva":719496,"/size":30,"/vaddr":6443170440,"@id":"`CDXGIAdapter::RegisterHardwareContentProtectionTeardownStatusEvent'::`1'::catch$7"}
 {"/procedure_size":12,"/rva":718128,"/size":12,"/vaddr":6443169072,"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$0"}

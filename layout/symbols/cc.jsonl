@@ -3,10 +3,10 @@
 {"/rva":757264,"/size":0,"/vaddr":6443208208,"@id":"??_7CD3D12Fence@@6BIUseCounted@@@"}
 {"/rva":824920,"/size":0,"/vaddr":6443275864,"@id":"??_C@_0BK@CIBBJEAE@SdbpGetPathAppPatchPreRS3@"}
 {"/rva":781784,"/size":0,"/vaddr":6443232728,"@id":"??_C@_0BL@NPJFDGEO@OsThunkDDIQueryAdapterInfo@"}
-{"/rva":861808,"/size":0,"/vaddr":6443312752,"@id":"??_C@_0BO@FEHNCFDG@AslpFileGetHeaderAttributesPE@"}
-{"/rva":854552,"/size":0,"/vaddr":6443305496,"@id":"??_C@_0CF@JNLAFGMK@AslEnvGetSysNativeDirPathForGue@"}
-{"/rva":862992,"/size":0,"/vaddr":6443313936,"@id":"??_C@_0CH@IMNOHDMD@AslpFileGetCrcChecksumBoot?5fail@"}
-{"/rva":854968,"/size":0,"/vaddr":6443305912,"@id":"??_C@_0CJ@NIIDMMGD@Failed?5to?5get?5system?5root?5direc@"}
+{"/rva":861928,"/size":0,"/vaddr":6443312872,"@id":"??_C@_0BO@FEHNCFDG@AslpFileGetHeaderAttributesPE@"}
+{"/rva":854504,"/size":0,"/vaddr":6443305448,"@id":"??_C@_0CF@JNLAFGMK@AslEnvGetSysNativeDirPathForGue@"}
+{"/rva":862952,"/size":0,"/vaddr":6443313896,"@id":"??_C@_0CH@IMNOHDMD@AslpFileGetCrcChecksumBoot?5fail@"}
+{"/rva":854984,"/size":0,"/vaddr":6443305928,"@id":"??_C@_0CJ@NIIDMMGD@Failed?5to?5get?5system?5root?5direc@"}
 {"/rva":825992,"/size":0,"/vaddr":6443276936,"@id":"??_C@_0CK@GLDLKMG@Failed?5to?5allocate?5?$CFld?5bytes?5fo@"}
 {"/rva":783040,"/size":0,"/vaddr":6443233984,"@id":"??_C@_0EM@IIBHLKDA@CheckMultiplaneOverlaySupportIn@"}
 {"/rva":811936,"/size":0,"/vaddr":6443262880,"@id":"??_C@_0N@IBFMNEBD@R16G16_SNORM@"}

@@ -20,7 +20,7 @@
 {"/rva":603760,"/size":300,"/vaddr":6443054704,"@id":"SdbpCheckMatchingText"}
 {"/rva":784784,"/size":0,"/vaddr":6443235728,"@id":"_GUID_30961379_4609_4a41_998e_54fe567ee0c1"}
 {"/rva":769040,"/size":0,"/vaddr":6443219984,"@id":"__imp_WaitForThreadpoolTimerCallbacks"}
-{"/rva":864536,"/size":0,"/vaddr":6443315480,"@id":"__real@40a00000"}
+{"/rva":864584,"/size":0,"/vaddr":6443315528,"@id":"__real@40a00000"}
 {"/rva":799952,"/size":0,"/vaddr":6443250896,"@id":"__sz_ext_ms_mf_pal_l2_1_0_dll"}
 {"/rva":800048,"/size":0,"/vaddr":6443250992,"@id":"__sz_ext_ms_win_dx_dxdbhelper_l1_1_2_dll"}
 {"/rva":936344,"/size":0,"/vaddr":6443387288,"@id":"OLEAUT32_NULL_THUNK_DATA_DLB"}

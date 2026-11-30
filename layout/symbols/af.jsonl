@@ -29,5 +29,5 @@
 {"/procedure_size":46,"/rva":725166,"/size":46,"/vaddr":6443176110,"@id":"`CDXGIOutputDuplication::Initialize'::`1'::dtor$4"}
 {"/procedure_size":26,"/rva":373128,"/size":26,"/vaddr":6442824072,"@id":"`CDXGISwapChain::PresentBuffer'::`2'::SAPIETWHelper::~SAPIETWHelper"}
 {"/procedure_size":12,"/rva":719787,"/size":12,"/vaddr":6443170731,"@id":"`CDXGISwapChainWrapper::Convert'::`1'::dtor$0"}
-{"/rva":967472,"/size":0,"/vaddr":6443418416,"@id":"g_ExpectedAlgorithm"}
+{"/rva":967464,"/size":0,"/vaddr":6443418408,"@id":"g_ExpectedAlgorithm"}
 {"/rva":956064,"/size":0,"/vaddr":6443407008,"@id":"g_wil_details_pfnRtlNotifyFeatureUsage"}

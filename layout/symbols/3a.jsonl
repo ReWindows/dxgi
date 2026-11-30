@@ -3,7 +3,7 @@
 {"/rva":741848,"/size":0,"/vaddr":6443192792,"@id":"??_7?$CComObject@VCDXGIAdapter@@@ATL@@6BCLockedFactoryChild@@@"}
 {"/rva":762848,"/size":0,"/vaddr":6443213792,"@id":"??_7?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$Implements@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$ITypedEventHandler@PEAVCompositorController@Core@Composition@UI@Windows@@PEAUIInspectable@@@Foundation@Windows@@VFtmBase@23@@23@@WRL@Microsoft@@6B?$ITypedEventHandler@PEAVCompositorController@Core@Composition@UI@Windows@@PEAUIInspectable@@@Foundation@Windows@@@"}
 {"/rva":813032,"/size":0,"/vaddr":6443263976,"@id":"??_C@_04PIKBGFGC@NV12@"}
-{"/rva":862544,"/size":0,"/vaddr":6443313488,"@id":"??_C@_0BF@KONLMBL@File?5mapping?5invalid@"}
+{"/rva":862656,"/size":0,"/vaddr":6443313600,"@id":"??_C@_0BF@KONLMBL@File?5mapping?5invalid@"}
 {"/rva":815912,"/size":0,"/vaddr":6443266856,"@id":"??_C@_0BK@NAPJEBPJ@D3DKMTOpenAdapterFromLuid@"}
 {"/rva":783232,"/size":0,"/vaddr":6443234176,"@id":"??_C@_0HB@JCFNLBKN@CheckMultiplaneOverlaySupportIn@"}
 {"/rva":8464,"/size":320,"/vaddr":6442459408,"@id":"?EnumOutputs2@CDXGIAdapter@@UEAAJIIPEAPEAUIDXGIOutput@@@Z"}

@@ -11,7 +11,7 @@
 {"/rva":824504,"/size":0,"/vaddr":6443275448,"@id":"??_C@_0BB@HMGGCEBG@Invalid?5argument@"}
 {"/rva":790328,"/size":0,"/vaddr":6443241272,"@id":"??_C@_0BJ@OLGCIBFB@D3DKMTReclaimAllocations@"}
 {"/rva":818976,"/size":0,"/vaddr":6443269920,"@id":"??_C@_0BK@MDCFFDEG@Failed?5to?5read?5value?5data@"}
-{"/rva":826496,"/size":0,"/vaddr":6443277440,"@id":"??_C@_0EA@EKDDGMOF@No?5return?5context?5was?5supplied?5@"}
+{"/rva":826464,"/size":0,"/vaddr":6443277408,"@id":"??_C@_0EA@EKDDGMOF@No?5return?5context?5was?5supplied?5@"}
 {"/rva":796184,"/size":0,"/vaddr":6443247128,"@id":"??_C@_1BI@HFOADCMA@?$AAd?$AAb?$AAg?$AAh?$AAe?$AAl?$AAp?$AA?4?$AAd?$AAl?$AAl@"}
 {"/rva":556064,"/size":96,"/vaddr":6443007008,"@id":"?AddUseBuffer@CDXGISwapChain@@KAXPEAUIUnknown@@@Z"}
 {"/rva":497836,"/size":376,"/vaddr":6442948780,"@id":"?CopySrcToStagingSurface@@YAPEAVCSourceBits@@PEAUIDXGIDeviceInternal3@@PEAUIDXGIResource@@PEAUDXGI_SURFACE_DESC@@IPEBUSUBRESOURCE_BLT_MAP@@W4DXGI_MODE_ROTATION@@@Z"}

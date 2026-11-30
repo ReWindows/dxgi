@@ -1,11 +1,11 @@
 {"/rva":85200,"/size":76,"/vaddr":6442536144,"@id":"??$_Uninitialized_move@PEAUSAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@YAPEAUSAdapterDesc@@QEAU1@0PEAU1@AEAV?$allocator@USAdapterDesc@@@0@@Z"}
 {"/rva":494964,"/size":240,"/vaddr":6442945908,"@id":"??0CETWEvent_IDXGIOutput_GetGammaControl@@QEAA@PEAXPEBUDXGI_GAMMA_CONTROL@@@Z"}
 {"/rva":336048,"/size":0,"/vaddr":6442786992,"@id":"??1?$CComPtr@UID3D11On12ResourceInternal@@@ATL@@QEAA@XZ"}
-{"/rva":856216,"/size":0,"/vaddr":6443307160,"@id":"??_C@_0BI@LPPODAJD@Failed?5to?5open?5dir?5?$FL?$CFx?$FN@"}
+{"/rva":856232,"/size":0,"/vaddr":6443307176,"@id":"??_C@_0BI@LPPODAJD@Failed?5to?5open?5dir?5?$FL?$CFx?$FN@"}
 {"/rva":849048,"/size":0,"/vaddr":6443299992,"@id":"??_C@_0CC@HLHEDBHE@Failed?5to?5subscribe?5to?5slider?5W@"}
 {"/rva":789576,"/size":0,"/vaddr":6443240520,"@id":"??_C@_0CC@IOHNCFKB@D3DKMTCreateSynchronizationObje@"}
-{"/rva":863880,"/size":0,"/vaddr":6443314824,"@id":"??_C@_0CE@GMBEPIJD@AslpFileLargeEnsureLargeFileMap@"}
-{"/rva":859376,"/size":0,"/vaddr":6443310320,"@id":"??_C@_0DA@JAHKPBMF@AslpFileMakeStringVersionAttrib@"}
+{"/rva":864024,"/size":0,"/vaddr":6443314968,"@id":"??_C@_0CE@GMBEPIJD@AslpFileLargeEnsureLargeFileMap@"}
+{"/rva":859336,"/size":0,"/vaddr":6443310280,"@id":"??_C@_0DA@JAHKPBMF@AslpFileMakeStringVersionAttrib@"}
 {"/rva":807864,"/size":0,"/vaddr":6443258808,"@id":"??_C@_0DO@CABHNGJK@CheckMultiplaneOverlaySupportIn@"}
 {"/rva":335216,"/size":0,"/vaddr":6442786160,"@id":"?AddRef@?$CComObject@VCDXGIAdapter@@@ATL@@UEAAKXZ"}
 {"/rva":624176,"/size":392,"/vaddr":6443075120,"@id":"?CheckSupport@CHDRConverter@@SAJPEAUDXGI_EFFECT_DATA_TONEMAPPER_IN@@PEAUDXGI_EFFECT_DATA_TONEMAPPER_OUT@@PEAI@Z"}
