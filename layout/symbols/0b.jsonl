@@ -1,18 +1,17 @@
-{"/rva":361968,"/size":0,"/vaddr":6442812912,"@id":"??$StretchScanline@$0FH@$0FH@@@YAXPEAEII0II@Z"}
+{"/rva":361264,"/size":0,"/vaddr":6442812208,"@id":"??$StretchScanline@$0FH@$0FH@@@YAXPEAEII0II@Z"}
 {"/rva":45552,"/size":40,"/vaddr":6442496496,"@id":"??1?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?ReleaseSRWLockShared@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@IEAA@XZ"}
 {"/rva":658248,"/size":0,"/vaddr":6443109192,"@id":"??_7CLockOwner@@6B@"}
 {"/rva":645808,"/size":0,"/vaddr":6443096752,"@id":"??_7_Iostream_error_category@std@@6B@"}
-{"/rva":685432,"/size":0,"/vaddr":6443136376,"@id":"??_C@_0BA@DGGOEOBA@Snapped?5Desktop@"}
+{"/rva":685496,"/size":0,"/vaddr":6443136440,"@id":"??_C@_0BA@DGGOEOBA@Snapped?5Desktop@"}
 {"/rva":711816,"/size":0,"/vaddr":6443162760,"@id":"??_C@_0BH@KJGIKKIM@OsThunkDDISetGammaRamp@"}
 {"/rva":724648,"/size":0,"/vaddr":6443175592,"@id":"??_C@_0BO@BKONLPA@Failed?5to?5get?5the?5database?5id@"}
-{"/rva":193732,"/size":64,"/vaddr":6442644676,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_CASODX12FixSyncOpen@@@details@wil@@QEAA_NXZ"}
-{"/rva":336024,"/size":120,"/vaddr":6442786968,"@id":"?wil_RtlStagingConfig_RecordFeatureUsage@@YAJIIH@Z"}
-{"/procedure_size":158,"/rva":175008,"/size":158,"/vaddr":6442625952,"@id":"CDXGISwapChain::ReleaseHybridFSSurfaces"}
-{"/rva":613008,"/size":120,"/vaddr":6443063952,"@id":"RtlStringCbCopyNW"}
+{"/rva":335320,"/size":120,"/vaddr":6442786264,"@id":"?wil_RtlStagingConfig_RecordFeatureUsage@@YAJIIH@Z"}
+{"/procedure_size":158,"/rva":174944,"/size":158,"/vaddr":6442625888,"@id":"CDXGISwapChain::ReleaseHybridFSSurfaces"}
+{"/rva":612192,"/size":120,"/vaddr":6443063136,"@id":"RtlStringCbCopyNW"}
 {"/rva":810592,"/size":0,"/vaddr":6443261536,"@id":"_CTA2?AVbad_alloc@std@@"}
 {"/rva":818820,"/size":0,"/vaddr":6443269764,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-util-l1-1-0"}
 {"/rva":830632,"/size":0,"/vaddr":6443281576,"@id":"__hmod__ext_ms_win_rtcore_gdi_rgn_l1_1_0_dll"}
 {"/rva":880640,"/size":0,"/vaddr":6443331584,"@id":"__imp_CoCreateInstance"}
-{"/procedure_size":12,"/rva":396900,"/size":12,"/vaddr":6442847844,"@id":"`CDXGIOutput::GetOwnerDevice'::`1'::dtor$0"}
-{"/procedure_size":32,"/rva":401634,"/size":32,"/vaddr":6442852578,"@id":"`std::vector<CDXGIEnumeratedMode,std::allocator<CDXGIEnumeratedMode> >::_Reallocate'::`1'::catch$0"}
-{"/rva":195078,"/size":12,"/vaddr":6442646022,"@id":"memset"}
+{"/procedure_size":12,"/rva":396196,"/size":12,"/vaddr":6442847140,"@id":"`CDXGIOutput::GetOwnerDevice'::`1'::dtor$0"}
+{"/procedure_size":32,"/rva":400930,"/size":32,"/vaddr":6442851874,"@id":"`std::vector<CDXGIEnumeratedMode,std::allocator<CDXGIEnumeratedMode> >::_Reallocate'::`1'::catch$0"}
+{"/rva":194422,"/size":12,"/vaddr":6442645366,"@id":"memset"}

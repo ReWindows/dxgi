@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":12320,"/size":354,"@id":"?CheckOverlaySupport@CDXGIOutput@@UEAAJW4DXGI_FORMAT@@PEAUIUnknown@@PEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":575524,"/size":332,"@id":"?Cleanup@CHDRConverter@@AEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":415376,"/size":48,"@id":"?ReleaseMarshalData@FtmBase@WRL@Microsoft@@UEAAJPEAUIStream@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":130880,"/size":224,"@id":"?_Cache@?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":518912,"/size":207,"@id":"?_Reallocate@?$vector@V?$CComPtr@UIDXGIResource@@@ATL@@V?$allocator@V?$CComPtr@UIDXGIResource@@@ATL@@@std@@@std@@IEAAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":574708,"/size":332,"@id":"?Cleanup@CHDRConverter@@AEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":414240,"/size":48,"@id":"?ReleaseMarshalData@FtmBase@WRL@Microsoft@@UEAAJPEAUIStream@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":130832,"/size":224,"@id":"?_Cache@?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":518096,"/size":207,"@id":"?_Reallocate@?$vector@V?$CComPtr@UIDXGIResource@@@ATL@@V?$allocator@V?$CComPtr@UIDXGIResource@@@ATL@@@std@@@std@@IEAAX_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":18956,"/size":160,"@id":"SdbTagRefToTagID"}
-{"/cfg_edges":[],"/instructions":[],"/rva":562580,"/size":396,"@id":"SdbpMatchList"}
-{"/cfg_edges":[],"/instructions":[],"/rva":351919,"/size":40,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIOutput6>::SetPrivateDataHelper'::`1'::catch$18"}
-{"/cfg_edges":[],"/instructions":[],"/rva":478447,"/size":12,"@id":"`CDXGISwapChain::InitCrossAdapterFence'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":561764,"/size":396,"@id":"SdbpMatchList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":351215,"/size":40,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIOutput6>::SetPrivateDataHelper'::`1'::catch$18"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477551,"/size":12,"@id":"`CDXGISwapChain::InitCrossAdapterFence'::`1'::dtor$0"}

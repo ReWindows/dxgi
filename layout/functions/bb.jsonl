@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":169152,"/size":252,"@id":"??$Write@U?$_tlgWrapperByVal@$07@@U?$_tlgWrapperByVal@$03@@U?$_tlgWrapperByVal@$00@@U1@U1@U2@U2@U2@U2@U2@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EtwEventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$07@@AEBU?$_tlgWrapperByVal@$03@@AEBU?$_tlgWrapperByVal@$00@@3344444@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":156560,"/size":48,"@id":"?AddRef@?$CComContainedObject@VCDXGISwapChainDWMLegacy@@@ATL@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":448144,"/size":32,"@id":"?GetSummaryInfoQueueMessageID@CDXGIFactory@@UEAAXPEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":579092,"/size":660,"@id":"?OnPaperWhiteBrightnessChange@CHDRConverter@@AEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":169088,"/size":252,"@id":"??$Write@U?$_tlgWrapperByVal@$07@@U?$_tlgWrapperByVal@$03@@U?$_tlgWrapperByVal@$00@@U1@U1@U2@U2@U2@U2@U2@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EtwEventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$07@@AEBU?$_tlgWrapperByVal@$03@@AEBU?$_tlgWrapperByVal@$00@@3344444@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":156512,"/size":48,"@id":"?AddRef@?$CComContainedObject@VCDXGISwapChainDWMLegacy@@@ATL@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":446880,"/size":32,"@id":"?GetSummaryInfoQueueMessageID@CDXGIFactory@@UEAAXPEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":578276,"/size":660,"@id":"?OnPaperWhiteBrightnessChange@CHDRConverter@@AEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":40224,"/size":120,"@id":"?ProcessHeapAlloc@details@wil@@YAPEAXK_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":195840,"/size":32,"@id":"?QueryInterface@?$CComObject@VCDXGIOutputDuplication@@@ATL@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":202176,"/size":32,"@id":"?ResizeBuffers@CDXGISwapChain@@WFI@EAAJIIIW4DXGI_FORMAT@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":502816,"/size":48,"@id":"?SetHardwareProtection@CDXGISwapChainDWMLegacy@@UEAAJH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":150764,"/size":51,"@id":"?_Erase@?$_Tree@V?$_Tmap_traits@KV?$function@$$A6AXXZ@std@@U?$less@K@2@V?$allocator@U?$pair@$$CBKV?$function@$$A6AXXZ@std@@@std@@@2@$0A@@std@@@std@@IEAAXPEAU?$_Tree_node@U?$pair@$$CBKV?$function@$$A6AXXZ@std@@@std@@PEAX@2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":205888,"/size":19,"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":160928,"/size":6,"@id":"std::_Func_impl<std::_Callable_obj<<lambda_a5ad325909a9b604f5c4c7fe2f01ae01>,0>,std::allocator<std::_Func_class<void,std::_Nil,std::_Nil,std::_Nil,std::_Nil,std::_Nil,std::_Nil,std::_Nil> >,void,std::_Nil,std::_Nil,std::_Nil,std::_Nil,std::_Nil,std::_Nil,std::_Nil>::_Get"}
+{"/cfg_edges":[],"/instructions":[],"/rva":195184,"/size":32,"@id":"?QueryInterface@?$CComObject@VCDXGIOutputDuplication@@@ATL@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":201520,"/size":32,"@id":"?ResizeBuffers@CDXGISwapChain@@WFI@EAAJIIIW4DXGI_FORMAT@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":502000,"/size":48,"@id":"?SetHardwareProtection@CDXGISwapChainDWMLegacy@@UEAAJH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":150716,"/size":51,"@id":"?_Erase@?$_Tree@V?$_Tmap_traits@KV?$function@$$A6AXXZ@std@@U?$less@K@2@V?$allocator@U?$pair@$$CBKV?$function@$$A6AXXZ@std@@@std@@@2@$0A@@std@@@std@@IEAAXPEAU?$_Tree_node@U?$pair@$$CBKV?$function@$$A6AXXZ@std@@@std@@PEAX@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205232,"/size":19,"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":160864,"/size":6,"@id":"std::_Func_impl<std::_Callable_obj<<lambda_a5ad325909a9b604f5c4c7fe2f01ae01>,0>,std::allocator<std::_Func_class<void,std::_Nil,std::_Nil,std::_Nil,std::_Nil,std::_Nil,std::_Nil,std::_Nil> >,void,std::_Nil,std::_Nil,std::_Nil,std::_Nil,std::_Nil,std::_Nil,std::_Nil>::_Get"}

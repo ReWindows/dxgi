@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":33040,"/size":26,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAHAAAO@@@V?$Valid@$0IIHKAAAB@@@VNoOp@@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@@@VDXGIContractHrBase@@@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":581856,"/size":268,"@id":"?Cleanup@CHDRConverterDx12@@UEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":163872,"/size":206,"@id":"?CreateInstance@?$CComCreator@V?$CComCachedTearOffObject@VCDXGISwapChainDWMLegacy@@@ATL@@@ATL@@SAJPEAXAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":542644,"/size":128,"@id":"?MarkPresent@CD3D12Device@@QEAAXPEBUDXGI_PRESENTSURFACE@@IPEBU_D3DKMT_PRESENT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":398424,"/size":88,"@id":"?Refine@CClosestMMHelper@@QEAAXW4EDispModeField@@AEBUCDXGIEnumeratedMode@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":581040,"/size":268,"@id":"?Cleanup@CHDRConverterDx12@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":163808,"/size":206,"@id":"?CreateInstance@?$CComCreator@V?$CComCachedTearOffObject@VCDXGISwapChainDWMLegacy@@@ATL@@@ATL@@SAJPEAXAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":541828,"/size":128,"@id":"?MarkPresent@CD3D12Device@@QEAAXPEBUDXGI_PRESENTSURFACE@@IPEBU_D3DKMT_PRESENT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":397720,"/size":88,"@id":"?Refine@CClosestMMHelper@@QEAAXW4EDispModeField@@AEBUCDXGIEnumeratedMode@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":59016,"/size":232,"@id":"?RemoveOutput@CDXGIAdapter@@QEAAXPEAVCDXGIOutput@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":159072,"/size":16,"@id":"?Unmap@CSourceBitsDIBSection@@UEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":418175,"/size":12,"@id":"`CLazyModule::DCompositionInfo::SetSwapChain'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":214368,"/size":16,"@id":"`dynamic atexit destructor for 'g_Telemetry''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":159024,"/size":16,"@id":"?Unmap@CSourceBitsDIBSection@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":416911,"/size":12,"@id":"`CLazyModule::DCompositionInfo::SetSwapChain'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213712,"/size":16,"@id":"`dynamic atexit destructor for 'g_Telemetry''"}

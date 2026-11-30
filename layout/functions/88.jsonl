@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":359728,"/size":180,"@id":"??$StretchScanline@$0BM@$0BM@@@YAXPEAEII0II@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":157000,"/size":47,"@id":"??1CETWEvent_IDXGISwapChain_GetDesc@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":324992,"/size":48,"@id":"??1heap_buffer@details_abi@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":514276,"/size":28,"@id":"?IsNonSequenceConsumer@CDXGIIndirectSwapChain@@AEAA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":335152,"/size":64,"@id":"?message@_Generic_error_category@std@@UEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@2@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":359024,"/size":180,"@id":"??$StretchScanline@$0BM@$0BM@@@YAXPEAEII0II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":156952,"/size":47,"@id":"??1CETWEvent_IDXGISwapChain_GetDesc@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":324336,"/size":48,"@id":"??1heap_buffer@details_abi@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513460,"/size":28,"@id":"?IsNonSequenceConsumer@CDXGIIndirectSwapChain@@AEAA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":334448,"/size":64,"@id":"?message@_Generic_error_category@std@@UEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@2@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":28816,"/size":132,"@id":"SdbGuestHostArchsToRuntimePlatformFlag"}
-{"/cfg_edges":[],"/instructions":[],"/rva":213697,"/size":35,"@id":"__DllMainCRTStartup$fin$8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":204992,"/size":30,"@id":"`ATL::CComObject<CDXGIOutput>::CreateInstance'::`1'::catch$4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":431669,"/size":12,"@id":"`CMTUseCountedObject<CDXGIIndirectSwapChain>::CMTUseCountedObject<CDXGIIndirectSwapChain>'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":333552,"/size":52,"@id":"`std::basic_string<char,std::char_traits<char>,std::allocator<char> >::_Copy'::`1'::catch$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213041,"/size":35,"@id":"__DllMainCRTStartup$fin$8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204336,"/size":30,"@id":"`ATL::CComObject<CDXGIOutput>::CreateInstance'::`1'::catch$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":430405,"/size":12,"@id":"`CMTUseCountedObject<CDXGIIndirectSwapChain>::CMTUseCountedObject<CDXGIIndirectSwapChain>'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":332848,"/size":52,"@id":"`std::basic_string<char,std::char_traits<char>,std::allocator<char> >::_Copy'::`1'::catch$1"}

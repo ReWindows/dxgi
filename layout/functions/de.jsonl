@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":55836,"/size":245,"@id":"?GetCachedVariantState@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_BufferUpgrades@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":394080,"/size":304,"@id":"?GetGammaControl@CDXGIOutput@@UEAAJPEAUDXGI_GAMMA_CONTROL@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":329664,"/size":80,"@id":"?LogStringPrintf@details@wil@@YAPEAGPEAGPEBG1ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":195616,"/size":32,"@id":"?Release@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@WGI@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":528620,"/size":276,"@id":"?ReparentOutputs@@YAXPEAUSAdapterDesc@@0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":600420,"/size":40,"@id":"?_Destroy_if_not_nil@?$_Tree@V?$_Tmap_traits@KV?$function@$$A6AXXZ@std@@U?$less@K@2@V?$allocator@U?$pair@$$CBKV?$function@$$A6AXXZ@std@@@std@@@2@$0A@@std@@@std@@IEAAXPEAU?$_Tree_node@U?$pair@$$CBKV?$function@$$A6AXXZ@std@@@std@@PEAX@2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":497720,"/size":132,"@id":"McTemplateU0ppp_EtwEventWriteTransfer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":182688,"/size":52,"@id":"_ValidateImageBase"}
-{"/cfg_edges":[],"/instructions":[],"/rva":186970,"/size":18,"@id":"__imp_load_GetDesktopWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":530134,"/size":12,"@id":"`CUseCountedObject<CD3D12Resource>::CUseCountedObject<CD3D12Resource>'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":210667,"/size":32,"@id":"`std::vector<unsigned char,std::allocator<unsigned char> >::resize'::`1'::catch$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":393376,"/size":304,"@id":"?GetGammaControl@CDXGIOutput@@UEAAJPEAUDXGI_GAMMA_CONTROL@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":328960,"/size":80,"@id":"?LogStringPrintf@details@wil@@YAPEAGPEAGPEBG1ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":194960,"/size":32,"@id":"?Release@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@WGI@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":527804,"/size":276,"@id":"?ReparentOutputs@@YAXPEAUSAdapterDesc@@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":599604,"/size":40,"@id":"?_Destroy_if_not_nil@?$_Tree@V?$_Tmap_traits@KV?$function@$$A6AXXZ@std@@U?$less@K@2@V?$allocator@U?$pair@$$CBKV?$function@$$A6AXXZ@std@@@std@@@2@$0A@@std@@@std@@IEAAXPEAU?$_Tree_node@U?$pair@$$CBKV?$function@$$A6AXXZ@std@@@std@@PEAX@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":496904,"/size":132,"@id":"McTemplateU0ppp_EtwEventWriteTransfer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":182624,"/size":52,"@id":"_ValidateImageBase"}
+{"/cfg_edges":[],"/instructions":[],"/rva":186906,"/size":18,"@id":"__imp_load_GetDesktopWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":529318,"/size":12,"@id":"`CUseCountedObject<CD3D12Resource>::CUseCountedObject<CD3D12Resource>'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210011,"/size":32,"@id":"`std::vector<unsigned char,std::allocator<unsigned char> >::resize'::`1'::catch$2"}

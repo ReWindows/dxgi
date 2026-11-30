@@ -1,17 +1,17 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":367724,"/size":244,"@id":"??$_Push_heap@PEAUCDXGIEnumeratedMode@@_JU1@U?$less@VCDXGIModeDesc@@@std@@@std@@YAXPEAUCDXGIEnumeratedMode@@_J1$$QEAU1@U?$less@VCDXGIModeDesc@@@0@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":100796,"/size":48,"@id":"??1?$function@$$A6AXAEBUAUTOHDR_STRENGTH_WNF@@@Z@wistd@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":157356,"/size":76,"@id":"?BlitOcclusionWarn@CLazyModule@@QEAAXPEAVCDXGIFactory@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":113444,"/size":336,"@id":"?CreateAdditionalBackBuffer@CDXGISwapChain@@IEAAXPEBI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":342192,"/size":36,"@id":"?GetParent@CDXGIOutputDuplication@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":367020,"/size":244,"@id":"??$_Push_heap@PEAUCDXGIEnumeratedMode@@_JU1@U?$less@VCDXGIModeDesc@@@std@@@std@@YAXPEAUCDXGIEnumeratedMode@@_J1$$QEAU1@U?$less@VCDXGIModeDesc@@@0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":100780,"/size":48,"@id":"??1?$function@$$A6AXAEBUAUTOHDR_STRENGTH_WNF@@@Z@wistd@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":157308,"/size":76,"@id":"?BlitOcclusionWarn@CLazyModule@@QEAAXPEAVCDXGIFactory@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":113412,"/size":336,"@id":"?CreateAdditionalBackBuffer@CDXGISwapChain@@IEAAXPEBI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":341488,"/size":36,"@id":"?GetParent@CDXGIOutputDuplication@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":30680,"/size":238,"@id":"?IsAdapterDriverVersionBlocked@CDriverBlockList@@AEBA_NAEBUSAdapterDesc@@PEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":581100,"/size":112,"@id":"?reset@?$unique_storage@U?$resource_policy@PEAU_WNF_USER_SUBSCRIPTION@@P6AJPEAU1@@Z$1?RtlUnsubscribeWnfNotificationWaitForCompletion@@YAJ0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAAXPEAU_WNF_USER_SUBSCRIPTION@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":126544,"/size":112,"@id":"DXGIDeclareAdapterRemovalSupport"}
-{"/cfg_edges":[],"/instructions":[],"/rva":560480,"/size":156,"@id":"SdbpFindMatcher"}
-{"/cfg_edges":[],"/instructions":[],"/rva":185360,"/size":18,"@id":"__imp_load_BitBlt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":186700,"/size":18,"@id":"__imp_load_GetClientRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":181984,"/size":12,"@id":"_purecall"}
-{"/cfg_edges":[],"/instructions":[],"/rva":530896,"/size":16,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":212357,"/size":12,"@id":"`CDXGISwapChain::ValidateResizeBuffers'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":421946,"/size":12,"@id":"`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$6"}
-{"/cfg_edges":[],"/instructions":[],"/rva":204642,"/size":30,"@id":"`EnumAdapterByGpuPreferenceInfo::PrepareInfoForTelemetry'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":206640,"/size":39,"@id":"`std::_Uninit_def_fill_n<_D3DKMT_ADAPTERINFO *,unsigned __int64,std::allocator<_D3DKMT_ADAPTERINFO>,_D3DKMT_ADAPTERINFO>'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":580284,"/size":112,"@id":"?reset@?$unique_storage@U?$resource_policy@PEAU_WNF_USER_SUBSCRIPTION@@P6AJPEAU1@@Z$1?RtlUnsubscribeWnfNotificationWaitForCompletion@@YAJ0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAAXPEAU_WNF_USER_SUBSCRIPTION@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":126496,"/size":112,"@id":"DXGIDeclareAdapterRemovalSupport"}
+{"/cfg_edges":[],"/instructions":[],"/rva":559664,"/size":156,"@id":"SdbpFindMatcher"}
+{"/cfg_edges":[],"/instructions":[],"/rva":185296,"/size":18,"@id":"__imp_load_BitBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":186636,"/size":18,"@id":"__imp_load_GetClientRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":181920,"/size":12,"@id":"_purecall"}
+{"/cfg_edges":[],"/instructions":[],"/rva":530080,"/size":16,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211701,"/size":12,"@id":"`CDXGISwapChain::ValidateResizeBuffers'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":420682,"/size":12,"@id":"`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203986,"/size":30,"@id":"`EnumAdapterByGpuPreferenceInfo::PrepareInfoForTelemetry'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205984,"/size":39,"@id":"`std::_Uninit_def_fill_n<_D3DKMT_ADAPTERINFO *,unsigned __int64,std::allocator<_D3DKMT_ADAPTERINFO>,_D3DKMT_ADAPTERINFO>'::`1'::catch$0"}

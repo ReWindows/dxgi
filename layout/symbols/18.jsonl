@@ -4,26 +4,26 @@
 {"/rva":673968,"/size":0,"/vaddr":6443124912,"@id":"??_C@_0BE@NOCLIMDO@D3DKMTOpenResource2@"}
 {"/rva":719064,"/size":0,"/vaddr":6443170008,"@id":"??_C@_0BM@BLGEFGIO@D3DKMTAddSurfaceToSwapChain@"}
 {"/rva":673480,"/size":0,"/vaddr":6443124424,"@id":"??_C@_0BM@IGGAAJEF@D3DKMTSetAllocationPriority@"}
-{"/rva":747424,"/size":0,"/vaddr":6443198368,"@id":"??_C@_0BO@JIGJHMGC@SIZE_T?5arithmetic?5failed?5?$FL?$CFx?$FN@"}
+{"/rva":747480,"/size":0,"/vaddr":6443198424,"@id":"??_C@_0BO@JIGJHMGC@SIZE_T?5arithmetic?5failed?5?$FL?$CFx?$FN@"}
 {"/rva":674888,"/size":0,"/vaddr":6443125832,"@id":"??_C@_0BP@PCJPDKH@D3DKMTUpdateAllocationProperty@"}
 {"/rva":678256,"/size":0,"/vaddr":6443129200,"@id":"??_C@_0CD@BNPLBMNA@inappropriate?5io?5control?5operat@"}
 {"/rva":677552,"/size":0,"/vaddr":6443128496,"@id":"??_C@_0N@FCPALPJK@network_down@"}
 {"/rva":33952,"/size":0,"/vaddr":6442484896,"@id":"?GetMaximumFrameLatency@CDXGISwapChain@@UEAAJPEAI@Z"}
-{"/rva":109752,"/size":36,"/vaddr":6442560696,"@id":"?IsYUVSwapChain@CDXGISwapChain@@QEBA_NXZ"}
-{"/rva":200864,"/size":32,"/vaddr":6442651808,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WGA@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":545744,"/size":224,"/vaddr":6442996688,"@id":"?Release@?$CUseCountedObject@VCD3D12Fence@@@@UEAAKXZ"}
-{"/procedure_size":147,"/rva":129744,"/size":147,"/vaddr":6442580688,"@id":"CDXGISwapChain::DestroyFocusProxyWindow"}
+{"/rva":109720,"/size":36,"/vaddr":6442560664,"@id":"?IsYUVSwapChain@CDXGISwapChain@@QEBA_NXZ"}
+{"/rva":200208,"/size":32,"/vaddr":6442651152,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WGA@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":544928,"/size":224,"/vaddr":6442995872,"@id":"?Release@?$CUseCountedObject@VCD3D12Fence@@@@UEAAKXZ"}
+{"/procedure_size":147,"/rva":129696,"/size":147,"/vaddr":6442580640,"@id":"CDXGISwapChain::DestroyFocusProxyWindow"}
 {"/rva":670568,"/size":0,"/vaddr":6443121512,"@id":"GUID_ATLVer70"}
-{"/procedure_size":68,"/rva":145196,"/size":68,"/vaddr":6442596140,"@id":"ThreadAffinitizedWorkerThread<enum MUTEX_COMMANDS>::CleanupThread"}
+{"/procedure_size":68,"/rva":145148,"/size":68,"/vaddr":6442596092,"@id":"ThreadAffinitizedWorkerThread<enum MUTEX_COMMANDS>::CleanupThread"}
 {"/rva":683440,"/size":0,"/vaddr":6443134384,"@id":"WNF_DX_DISPLAY_CONFIG_CHANGE_NOTIFICATION"}
 {"/rva":719744,"/size":0,"/vaddr":6443170688,"@id":"_GUID_6102dee4_af59_4b09_b999_b44d73f09b24"}
 {"/rva":676328,"/size":0,"/vaddr":6443127272,"@id":"_GUID_9b7e4a04_342c_4106_a19f_4f2704f689f0"}
-{"/rva":713960,"/size":0,"/vaddr":6443164904,"@id":"_GUID_b14887d9_f537_4af5_b379_7d33031be773"}
+{"/rva":713080,"/size":0,"/vaddr":6443164024,"@id":"_GUID_b14887d9_f537_4af5_b379_7d33031be773"}
 {"/rva":811960,"/size":0,"/vaddr":6443262904,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_core_winrt_error_l1_1_1_dll"}
 {"/rva":664192,"/size":0,"/vaddr":6443115136,"@id":"__imp_VerSetConditionMask"}
-{"/rva":184175,"/size":18,"/vaddr":6442635119,"@id":"__imp_load_GetDisplayConfigBufferSizes"}
-{"/rva":752264,"/size":0,"/vaddr":6443203208,"@id":"__real@3b4d2e1c"}
-{"/procedure_size":12,"/rva":437175,"/size":12,"/vaddr":6442888119,"@id":"`CDXGIFactory::CreateIndirectSwapChainImpl'::`1'::dtor$0"}
-{"/procedure_size":22,"/rva":74952,"/size":22,"/vaddr":6442525896,"@id":"std::_Uninit_move<_D3DKMT_ADAPTERINFO *,_D3DKMT_ADAPTERINFO *,std::allocator<_D3DKMT_ADAPTERINFO>,_D3DKMT_ADAPTERINFO>"}
-{"/procedure_size":545,"/rva":76368,"/size":545,"/vaddr":6442527312,"@id":"std::vector<SOutputDesc,std::allocator<SOutputDesc> >::_Insert_n"}
+{"/rva":184111,"/size":18,"/vaddr":6442635055,"@id":"__imp_load_GetDisplayConfigBufferSizes"}
+{"/rva":752268,"/size":0,"/vaddr":6443203212,"@id":"__real@3b4d2e1c"}
+{"/procedure_size":12,"/rva":435911,"/size":12,"/vaddr":6442886855,"@id":"`CDXGIFactory::CreateIndirectSwapChainImpl'::`1'::dtor$0"}
+{"/procedure_size":22,"/rva":74936,"/size":22,"/vaddr":6442525880,"@id":"std::_Uninit_move<_D3DKMT_ADAPTERINFO *,_D3DKMT_ADAPTERINFO *,std::allocator<_D3DKMT_ADAPTERINFO>,_D3DKMT_ADAPTERINFO>"}
+{"/procedure_size":545,"/rva":76352,"/size":545,"/vaddr":6442527296,"@id":"std::vector<SOutputDesc,std::allocator<SOutputDesc> >::_Insert_n"}
 {"/rva":813040,"/size":0,"/vaddr":6443263984,"@id":"ext-ms-win-ntuser-misc-l1-2-0_NULL_THUNK_DATA_DLN"}

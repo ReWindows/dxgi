@@ -1,15 +1,15 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":520752,"/size":200,"@id":"??$Write@U?$_tlgWrapperByVal@$03@@U1@U1@U1@U1@U1@U1@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EtwEventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$03@@333333@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":574040,"/size":180,"@id":"??1CRenderPassQuad@RenderPassDx11@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":519936,"/size":200,"@id":"??$Write@U?$_tlgWrapperByVal@$03@@U1@U1@U1@U1@U1@U1@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EtwEventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$03@@333333@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":573224,"/size":180,"@id":"??1CRenderPassQuad@RenderPassDx11@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":12688,"/size":334,"@id":"?CreateSwapChainForComposition@CDXGIFactory@@UEAAJPEAUIUnknown@@PEBUDXGI_SWAP_CHAIN_DESC1@@PEAUIDXGIOutput@@PEAPEAUIDXGISwapChain1@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":129744,"/size":147,"@id":"?DestroyFocusProxyWindow@CDXGISwapChain@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129696,"/size":147,"@id":"?DestroyFocusProxyWindow@CDXGISwapChain@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":32640,"/size":391,"@id":"?RegisterHardwareContentProtectionTeardownStatusEvent@CDXGIAdapter@@UEAAJPEAXPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":201536,"/size":32,"@id":"?Release@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WBA@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":398656,"/size":16,"@id":"?ReleaseOwnership@CDXGIOutput@@UEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":331116,"/size":52,"@id":"?ResultStringSize@details@wil@@YA_KPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":422604,"/size":160,"@id":"?_Init@?$_Hash@V?$_Umap_traits@PEAUHWND__@@UDCompositionInfo@CLazyModule@@V?$_Uhash_compare@PEAUHWND__@@U?$hash@PEAUHWND__@@@std@@U?$equal_to@PEAUHWND__@@@3@@std@@V?$allocator@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@@5@$0A@@std@@@std@@IEAAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":613916,"/size":76,"@id":"AslComputeCrc32"}
-{"/cfg_edges":[],"/instructions":[],"/rva":613168,"/size":124,"@id":"RtlUnicodeStringCatString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":185535,"/size":139,"@id":"__imp_load_CreateRectRgnIndirect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":340371,"/size":12,"@id":"`CDXGIOutputDuplication::AcquireNextFrame'::`1'::dtor$4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":530146,"/size":12,"@id":"`CUseCountedObject<CD3D12Resource>::CUseCountedObject<CD3D12Resource>'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":205296,"/size":32,"@id":"`std::vector<SAdapterDesc,std::allocator<SAdapterDesc> >::_Reallocate'::`1'::catch$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200880,"/size":32,"@id":"?Release@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WBA@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":397952,"/size":16,"@id":"?ReleaseOwnership@CDXGIOutput@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":330412,"/size":52,"@id":"?ResultStringSize@details@wil@@YA_KPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":421340,"/size":160,"@id":"?_Init@?$_Hash@V?$_Umap_traits@PEAUHWND__@@UDCompositionInfo@CLazyModule@@V?$_Uhash_compare@PEAUHWND__@@U?$hash@PEAUHWND__@@@std@@U?$equal_to@PEAUHWND__@@@3@@std@@V?$allocator@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@@5@$0A@@std@@@std@@IEAAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":613100,"/size":76,"@id":"AslComputeCrc32"}
+{"/cfg_edges":[],"/instructions":[],"/rva":612352,"/size":124,"@id":"RtlUnicodeStringCatString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":185471,"/size":139,"@id":"__imp_load_CreateRectRgnIndirect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":339667,"/size":12,"@id":"`CDXGIOutputDuplication::AcquireNextFrame'::`1'::dtor$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":529330,"/size":12,"@id":"`CUseCountedObject<CD3D12Resource>::CUseCountedObject<CD3D12Resource>'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204640,"/size":32,"@id":"`std::vector<SAdapterDesc,std::allocator<SAdapterDesc> >::_Reallocate'::`1'::catch$1"}

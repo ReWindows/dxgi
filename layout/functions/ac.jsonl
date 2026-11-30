@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":548384,"/size":64,"@id":"?CreateSharedHandleInternal@CD3D12Resource@@UEAAJPEBU_SECURITY_ATTRIBUTES@@KPEBGPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":199584,"/size":32,"@id":"?GetLastPresentCount@CDXGISwapChain@@WFI@EAAJPEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":547568,"/size":64,"@id":"?CreateSharedHandleInternal@CD3D12Resource@@UEAAJPEBU_SECURITY_ATTRIBUTES@@KPEBGPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198928,"/size":32,"@id":"?GetLastPresentCount@CDXGISwapChain@@WFI@EAAJPEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":29584,"/size":282,"@id":"?SetMaximumFrameLatency@CDXGISwapChain@@UEAAJI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":350536,"/size":680,"@id":"?SetOrdinalAndTakeRef@CDXGIAdapter@@QEAAXIPEAVCDXGIFactory@@PEAUHINSTANCE__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":335840,"/size":184,"@id":"?what@ResultException@wil@@UEBAPEBDXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":569472,"/size":132,"@id":"SdbpGetMappedTagData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":349832,"/size":680,"@id":"?SetOrdinalAndTakeRef@CDXGIAdapter@@QEAAXIPEAVCDXGIFactory@@PEAUHINSTANCE__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":335136,"/size":184,"@id":"?what@ResultException@wil@@UEBAPEBDXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":568656,"/size":132,"@id":"SdbpGetMappedTagData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":14768,"/size":208,"@id":"SdbpGetPathAppPatch"}
-{"/cfg_edges":[],"/instructions":[],"/rva":184121,"/size":18,"@id":"__imp_load_GetMonitorInfoW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":184057,"/size":18,"@id":"__imp_load_GetMonitorInfoW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4800,"/size":25,"@id":"`dynamic initializer for 'g_Module''"}
-{"/cfg_edges":[],"/instructions":[],"/rva":519119,"/size":32,"@id":"`std::vector<ATL::CComPtr<IDXGIResource>,std::allocator<ATL::CComPtr<IDXGIResource> > >::_Reallocate'::`1'::catch$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":518303,"/size":32,"@id":"`std::vector<ATL::CComPtr<IDXGIResource>,std::allocator<ATL::CComPtr<IDXGIResource> > >::_Reallocate'::`1'::catch$1"}

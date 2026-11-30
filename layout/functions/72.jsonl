@@ -1,15 +1,15 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":363784,"/size":260,"@id":"??$StretchScanline@$0FI@$0FH@@@YAXPEAEII0II@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":373000,"/size":208,"@id":"??0CETWEvent_IDXGIOutput_TakeOwnership@@QEAA@PEAXPEBUIUnknown@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":457396,"/size":12,"@id":"??1?$unique_any_t@V?$unique_storage@U?$handle_null_resource_policy@P6AHPEAX@Z$1?CloseHandle@@YAH0@Z@details@wil@@@details@wil@@@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":435088,"/size":96,"@id":"?AddRef@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":407248,"/size":600,"@id":"?ApplyCompatResolutionQuirking@@YAXPEAI0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":145152,"/size":35,"@id":"?DestroyMutex@CDXGIMutexInSeparateThread@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":326048,"/size":96,"@id":"?FormatNtStatusMsg@details@wil@@YAXJPEAGK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":199648,"/size":32,"@id":"?GetParent@CDXGISwapChain@@WFI@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":453592,"/size":80,"@id":"?_Destroy@?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@IEAAXPEAUSAdapterDesc@@0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":159248,"/size":32,"@id":"?_GetEntries@CDXGISwapChain@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":423652,"/size":84,"@id":"?_Rrotate@?$_Tree@V?$_Tmap_traits@KV?$function@$$A6AXXZ@std@@U?$less@K@2@V?$allocator@U?$pair@$$CBKV?$function@$$A6AXXZ@std@@@std@@@2@$0A@@std@@@std@@IEAAXPEAU?$_Tree_node@U?$pair@$$CBKV?$function@$$A6AXXZ@std@@@std@@PEAX@2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":567200,"/size":384,"@id":"SdbpGetPathCustomSdbPreRS3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":205028,"/size":12,"@id":"`ATL::CComObject<CDXGIFactory>::CreateInstance'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":386617,"/size":40,"@id":"`CDXGIOutput::FindClosestMatchingModeFromDesktop'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":508404,"/size":48,"@id":"`std::_Uninit_move<ATL::CComPtr<IDXGIResource> *,ATL::CComPtr<IDXGIResource> *,std::allocator<ATL::CComPtr<IDXGIResource> >,ATL::CComPtr<IDXGIResource> >'::`1'::catch$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":363080,"/size":260,"@id":"??$StretchScanline@$0FI@$0FH@@@YAXPEAEII0II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":372296,"/size":208,"@id":"??0CETWEvent_IDXGIOutput_TakeOwnership@@QEAA@PEAXPEBUIUnknown@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":456132,"/size":12,"@id":"??1?$unique_any_t@V?$unique_storage@U?$handle_null_resource_policy@P6AHPEAX@Z$1?CloseHandle@@YAH0@Z@details@wil@@@details@wil@@@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":433824,"/size":96,"@id":"?AddRef@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":406544,"/size":600,"@id":"?ApplyCompatResolutionQuirking@@YAXPEAI0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":145104,"/size":35,"@id":"?DestroyMutex@CDXGIMutexInSeparateThread@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":325344,"/size":96,"@id":"?FormatNtStatusMsg@details@wil@@YAXJPEAGK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198992,"/size":32,"@id":"?GetParent@CDXGISwapChain@@WFI@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":452328,"/size":80,"@id":"?_Destroy@?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@IEAAXPEAUSAdapterDesc@@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":159200,"/size":32,"@id":"?_GetEntries@CDXGISwapChain@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":422388,"/size":84,"@id":"?_Rrotate@?$_Tree@V?$_Tmap_traits@KV?$function@$$A6AXXZ@std@@U?$less@K@2@V?$allocator@U?$pair@$$CBKV?$function@$$A6AXXZ@std@@@std@@@2@$0A@@std@@@std@@IEAAXPEAU?$_Tree_node@U?$pair@$$CBKV?$function@$$A6AXXZ@std@@@std@@PEAX@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":566384,"/size":384,"@id":"SdbpGetPathCustomSdbPreRS3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204372,"/size":12,"@id":"`ATL::CComObject<CDXGIFactory>::CreateInstance'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":385913,"/size":40,"@id":"`CDXGIOutput::FindClosestMatchingModeFromDesktop'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":507588,"/size":48,"@id":"`std::_Uninit_move<ATL::CComPtr<IDXGIResource> *,ATL::CComPtr<IDXGIResource> *,std::allocator<ATL::CComPtr<IDXGIResource> >,ATL::CComPtr<IDXGIResource> >'::`1'::catch$2"}

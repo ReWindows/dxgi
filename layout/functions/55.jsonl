@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":366496,"/size":192,"@id":"??$WritePixel@$0FJ@@@YAXPEAEPEBM@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":529636,"/size":60,"@id":"??0?$CComPtrBase@UID3D12LifetimeTracker@@@ATL@@IEAA@PEAUID3D12LifetimeTracker@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":508460,"/size":552,"@id":"??0CDXGIIndirectSwapChain@@QEAA@AEBUTConstructorArgs@0@PEAUILockOwner@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":159920,"/size":32,"@id":"?CheckMultiPlaneOverlayColorSpaceSupport@CD3D12Device@@UEAAXIW4DXGI_FORMAT@@W4DXGI_COLOR_SPACE_TYPE@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":104492,"/size":98,"@id":"?UpgradeBufferCount@@YAIW4DXGI_SWAP_EFFECT@@0AEBUDXGI_SWAP_CHAIN_DESC_INTERNAL@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":617072,"/size":156,"@id":"AslStringSearchW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":566208,"/size":400,"@id":"SdbpGetPathAppPatchPreRS3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":365792,"/size":192,"@id":"??$WritePixel@$0FJ@@@YAXPEAEPEBM@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":528820,"/size":60,"@id":"??0?$CComPtrBase@UID3D12LifetimeTracker@@@ATL@@IEAA@PEAUID3D12LifetimeTracker@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":507644,"/size":552,"@id":"??0CDXGIIndirectSwapChain@@QEAA@AEBUTConstructorArgs@0@PEAUILockOwner@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":159856,"/size":32,"@id":"?CheckMultiPlaneOverlayColorSpaceSupport@CD3D12Device@@UEAAXIW4DXGI_FORMAT@@W4DXGI_COLOR_SPACE_TYPE@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":104460,"/size":98,"@id":"?UpgradeBufferCount@@YAIW4DXGI_SWAP_EFFECT@@0AEBUDXGI_SWAP_CHAIN_DESC_INTERNAL@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":616256,"/size":156,"@id":"AslStringSearchW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":565392,"/size":400,"@id":"SdbpGetPathAppPatchPreRS3"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4528,"/size":100,"@id":"wil::details::`dynamic initializer for 'g_header_init_WilInitialize_ResultMacros_DesktopOrSystem''"}

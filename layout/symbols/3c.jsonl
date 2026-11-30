@@ -1,28 +1,28 @@
-{"/rva":354960,"/size":32,"/vaddr":6442805904,"@id":"??$EqualDMF@$01@@YA_NAEBUCDXGIEnumeratedMode@@0@Z"}
-{"/rva":337632,"/size":0,"/vaddr":6442788576,"@id":"??1?$CComPtr@UIUseCounted2@@@ATL@@QEAA@XZ"}
-{"/rva":324808,"/size":84,"/vaddr":6442775752,"@id":"??1FeatureStateData@details_abi@wil@@QEAA@XZ"}
+{"/rva":354256,"/size":32,"/vaddr":6442805200,"@id":"??$EqualDMF@$01@@YA_NAEBUCDXGIEnumeratedMode@@0@Z"}
+{"/rva":336928,"/size":0,"/vaddr":6442787872,"@id":"??1?$CComPtr@UIUseCounted2@@@ATL@@QEAA@XZ"}
+{"/rva":324152,"/size":84,"/vaddr":6442775096,"@id":"??1FeatureStateData@details_abi@wil@@QEAA@XZ"}
 {"/rva":13384,"/size":120,"/vaddr":6442464328,"@id":"??R?$unique_usecntptr_deleter@UIDXGIFenceInternal@@@@QEBAXPEAUIDXGIFenceInternal@@@Z"}
 {"/rva":637544,"/size":0,"/vaddr":6443088488,"@id":"??_7?$CComObject@VCDXGIAdapter@@@ATL@@6BIDXGIAdapter4@@@"}
 {"/rva":675544,"/size":0,"/vaddr":6443126488,"@id":"??_C@_0BJ@IANLECAO@D3DKMTDestroyPagingQueue@"}
-{"/rva":713088,"/size":0,"/vaddr":6443164032,"@id":"??_C@_0DN@HLLAFLFA@Factory?5creation?5failed?3?5DXGIDe@"}
+{"/rva":713328,"/size":0,"/vaddr":6443164272,"@id":"??_C@_0DN@HLLAFLFA@Factory?5creation?5failed?3?5DXGIDe@"}
 {"/rva":700248,"/size":0,"/vaddr":6443151192,"@id":"??_C@_0O@FNPAAKMJ@R8G8B8A8_UINT@"}
-{"/rva":102876,"/size":116,"/vaddr":6442553820,"@id":"?AtlComPtrAssign@ATL@@YAPEAUIUnknown@@PEAPEAU2@PEAU2@@Z"}
+{"/rva":102860,"/size":116,"/vaddr":6442553804,"@id":"?AtlComPtrAssign@ATL@@YAPEAUIUnknown@@PEAPEAU2@PEAU2@@Z"}
 {"/rva":62128,"/size":48,"/vaddr":6442513072,"@id":"?Init@CComCriticalSection@ATL@@QEAAJXZ"}
-{"/rva":342228,"/size":2032,"/vaddr":6442793172,"@id":"?Initialize@CDXGIOutputDuplication@@QEAAJPEAUIUnknown@@PEAVCDXGIBaseAdapter@@PEAVCDXGIOutput@@AEBUDXGI_OUTDUPL_DESC@@IPEBW4DXGI_FORMAT@@I@Z"}
-{"/rva":526444,"/size":132,"/vaddr":6442977388,"@id":"?LogTakeOwnershipCall@CDXGITelemetryHelper@@QEAAXXZ"}
-{"/rva":480640,"/size":1664,"/vaddr":6442931584,"@id":"?PrepareWindowedBltPresent@CDXGISwapChain@@QEAA?AW4PresentPath@1@_N0IAEAV?$DXGITrack@J@@AEA_K@Z"}
-{"/rva":159024,"/size":16,"/vaddr":6442609968,"@id":"?Rotation@CSourceBits@@UEAA?AW4DXGI_MODE_ROTATION@@XZ"}
-{"/rva":418256,"/size":56,"/vaddr":6442869200,"@id":"?UnmarshalInterface@FtmBase@WRL@Microsoft@@UEAAJPEAUIStream@@AEBU_GUID@@PEAPEAX@Z"}
-{"/rva":158736,"/size":32,"/vaddr":6442609680,"@id":"?_GetEntries@?$CDXGIDeviceSubObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput6@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ"}
+{"/rva":341524,"/size":2032,"/vaddr":6442792468,"@id":"?Initialize@CDXGIOutputDuplication@@QEAAJPEAUIUnknown@@PEAVCDXGIBaseAdapter@@PEAVCDXGIOutput@@AEBUDXGI_OUTDUPL_DESC@@IPEBW4DXGI_FORMAT@@I@Z"}
+{"/rva":525628,"/size":132,"/vaddr":6442976572,"@id":"?LogTakeOwnershipCall@CDXGITelemetryHelper@@QEAAXXZ"}
+{"/rva":479696,"/size":1664,"/vaddr":6442930640,"@id":"?PrepareWindowedBltPresent@CDXGISwapChain@@QEAA?AW4PresentPath@1@_N0IAEAV?$DXGITrack@J@@AEA_K@Z"}
+{"/rva":158976,"/size":16,"/vaddr":6442609920,"@id":"?Rotation@CSourceBits@@UEAA?AW4DXGI_MODE_ROTATION@@XZ"}
+{"/rva":416992,"/size":56,"/vaddr":6442867936,"@id":"?UnmarshalInterface@FtmBase@WRL@Microsoft@@UEAAJPEAUIStream@@AEBU_GUID@@PEAPEAX@Z"}
+{"/rva":158688,"/size":32,"/vaddr":6442609632,"@id":"?_GetEntries@?$CDXGIDeviceSubObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput6@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ"}
 {"/rva":829086,"/size":0,"/vaddr":6443280030,"@id":"?defer_lock@std@@3Udefer_lock_t@1@B"}
 {"/rva":683864,"/size":0,"/vaddr":6443134808,"@id":"WNF_DX_AUTOHDR_LEVEL_CHANGED"}
 {"/rva":881072,"/size":0,"/vaddr":6443332016,"@id":"__imp_DwmpDxGetWindowSharedSurface"}
-{"/rva":184265,"/size":18,"/vaddr":6442635209,"@id":"__imp_load_MonitorFromRect"}
-{"/rva":185408,"/size":0,"/vaddr":6442636352,"@id":"__tailMerge_ext_ms_win_rtcore_gdi_object_l1_1_0_dll"}
-{"/procedure_size":40,"/rva":344390,"/size":40,"/vaddr":6442795334,"@id":"`CDXGIOutputDuplication::Initialize'::`1'::catch$23"}
-{"/procedure_size":12,"/rva":383755,"/size":12,"/vaddr":6442834699,"@id":"`CopySrcToStagingSurface'::`1'::dtor$1"}
-{"/procedure_size":32,"/rva":423267,"/size":32,"/vaddr":6442874211,"@id":"`std::vector<IDXGIResource *,std::allocator<IDXGIResource *> >::_Reallocate'::`1'::catch$0"}
-{"/procedure_size":98,"/rva":127296,"/size":98,"/vaddr":6442578240,"@id":"std::_List_alloc<0,std::_List_base_types<NotificationRegistry::NotificationRecord,std::allocator<NotificationRegistry::NotificationRecord> > >::_Buynode0"}
-{"/procedure_size":22,"/rva":100680,"/size":22,"/vaddr":6442551624,"@id":"std::_Uninit_move<DISPLAYCONFIG_PATH_INFO *,DISPLAYCONFIG_PATH_INFO *,std::allocator<DISPLAYCONFIG_PATH_INFO>,DISPLAYCONFIG_PATH_INFO>"}
+{"/rva":184201,"/size":18,"/vaddr":6442635145,"@id":"__imp_load_MonitorFromRect"}
+{"/rva":185344,"/size":0,"/vaddr":6442636288,"@id":"__tailMerge_ext_ms_win_rtcore_gdi_object_l1_1_0_dll"}
+{"/procedure_size":40,"/rva":343686,"/size":40,"/vaddr":6442794630,"@id":"`CDXGIOutputDuplication::Initialize'::`1'::catch$23"}
+{"/procedure_size":12,"/rva":383051,"/size":12,"/vaddr":6442833995,"@id":"`CopySrcToStagingSurface'::`1'::dtor$1"}
+{"/procedure_size":32,"/rva":422003,"/size":32,"/vaddr":6442872947,"@id":"`std::vector<IDXGIResource *,std::allocator<IDXGIResource *> >::_Reallocate'::`1'::catch$0"}
+{"/procedure_size":98,"/rva":127248,"/size":98,"/vaddr":6442578192,"@id":"std::_List_alloc<0,std::_List_base_types<NotificationRegistry::NotificationRecord,std::allocator<NotificationRegistry::NotificationRecord> > >::_Buynode0"}
+{"/procedure_size":22,"/rva":100664,"/size":22,"/vaddr":6442551608,"@id":"std::_Uninit_move<DISPLAYCONFIG_PATH_INFO *,DISPLAYCONFIG_PATH_INFO *,std::allocator<DISPLAYCONFIG_PATH_INFO>,DISPLAYCONFIG_PATH_INFO>"}
 {"/procedure_size":133,"/rva":44828,"/size":133,"/vaddr":6442495772,"@id":"wil::details_abi::UsageIndexes::Record"}
-{"/procedure_size":20,"/rva":580992,"/size":20,"/vaddr":6443031936,"@id":"wistd::__function::__func<<lambda_db6af2a3a6cbd5d9d4627e39375bab36>,void __cdecl(AUTOHDR_STRENGTH_WNF const &)>::__clone"}
+{"/procedure_size":20,"/rva":580176,"/size":20,"/vaddr":6443031120,"@id":"wistd::__function::__func<<lambda_db6af2a3a6cbd5d9d4627e39375bab36>,void __cdecl(AUTOHDR_STRENGTH_WNF const &)>::__clone"}

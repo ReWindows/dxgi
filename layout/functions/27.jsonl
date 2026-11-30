@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":157192,"/size":40,"@id":"??1UniqueHMODULE@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":70112,"/size":898,"@id":"?EnumAdapterImpl@CDXGIFactory@@QEAAJIPEAPEAUIDXGIAdapter1@@_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":154568,"/size":64,"@id":"?HasAnyHdrOutput@CModule@@QEAA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":350096,"/size":192,"@id":"?RegisterDestructionCallback@CDestructionNotifier@@UEAAJP6AXPEAX@Z0PEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":150016,"/size":32,"@id":"?ReleaseLock@CLockedFactoryChild@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":157144,"/size":40,"@id":"??1UniqueHMODULE@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":70096,"/size":898,"@id":"?EnumAdapterImpl@CDXGIFactory@@QEAAJIPEAPEAUIDXGIAdapter1@@_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":154520,"/size":64,"@id":"?HasAnyHdrOutput@CModule@@QEAA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":349392,"/size":192,"@id":"?RegisterDestructionCallback@CDestructionNotifier@@UEAAJP6AXPEAX@Z0PEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149968,"/size":32,"@id":"?ReleaseLock@CLockedFactoryChild@@UEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":21472,"/size":48,"@id":"AslLogCallPrintf"}
 {"/cfg_edges":[],"/instructions":[],"/rva":20272,"/size":456,"@id":"RtlFileMapMapView"}
