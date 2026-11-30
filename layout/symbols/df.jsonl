@@ -1,27 +1,27 @@
-{"/rva":319332,"/size":270,"/vaddr":6442770276,"@id":"??0CDXGIOutputDuplication@@QEAA@XZ"}
-{"/rva":689472,"/size":0,"/vaddr":6443140416,"@id":"??_C@_0BG@HNCABHDM@BufferUpgradeOverride@"}
-{"/rva":692808,"/size":0,"/vaddr":6443143752,"@id":"??_C@_0BN@MLHCIMAI@D3DKMTPinDirectFlipResources@"}
-{"/rva":693424,"/size":0,"/vaddr":6443144368,"@id":"??_C@_0CD@NLDCMNCK@D3DKMTSignalSynchronizationObje@"}
-{"/rva":394784,"/size":0,"/vaddr":6442845728,"@id":"??_E?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$Implements@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$ITypedEventHandler@PEAVCompositorController@Core@Composition@UI@Windows@@PEAUIInspectable@@@Foundation@Windows@@VFtmBase@23@@23@@WRL@Microsoft@@UEAAPEAXI@Z"}
-{"/rva":184576,"/size":32,"/vaddr":6442635520,"@id":"?AddRef@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@WBA@EAAKXZ"}
-{"/rva":132608,"/size":32,"/vaddr":6442583552,"@id":"?AddRef@SwapChainAssistant@@UEAAKXZ"}
-{"/rva":11572,"/size":0,"/vaddr":6442462516,"@id":"?GetDeviceFlipExSemaphoreHandle@CDXGISwapChain@@QEAAPEAXXZ"}
-{"/rva":469504,"/size":192,"/vaddr":6442920448,"@id":"?GetSourceRect@CDXGISwapChain@@UEAAJPEAUtagRECT@@@Z"}
-{"/rva":174980,"/size":92,"/vaddr":6442625924,"@id":"?InitializeDX12InterfaceSupport@CDXGISwapChain@@AEAAXXZ"}
-{"/rva":188448,"/size":32,"/vaddr":6442639392,"@id":"?Release@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WKI@EAAKXZ"}
-{"/rva":219408,"/size":144,"/vaddr":6442670352,"@id":"?SetMetaData@CDXGIIndirectSwapChain@@UEAAJIPEAXH@Z"}
-{"/rva":318152,"/size":164,"/vaddr":6442769096,"@id":"?wil_details_NtUpdateWnfStateData@@YAJPEBU__WIL__WNF_STATE_NAME@@PEBXKPEBU__WIL__WNF_TYPE_ID@@1KK@Z"}
-{"/rva":621912,"/size":56,"/vaddr":6443072856,"@id":"AslPathGetFileNamePart"}
-{"/procedure_size":177,"/rva":24844,"/size":177,"/vaddr":6442475788,"@id":"CDXGISwapChain::InitBufferConverter"}
-{"/procedure_size":59,"/rva":209208,"/size":59,"/vaddr":6442660152,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,`CDXGISwapChain::CheckPresentDurationSupport'::`2'::SAPIETWHelper>::operator="}
-{"/procedure_size":28,"/rva":129340,"/size":28,"/vaddr":6442580284,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,Valid<2147942487>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,DXGIContractHrBase>::operator long"}
-{"/rva":724528,"/size":0,"/vaddr":6443175472,"@id":"IDXGIOutput_GetDisplaySurfaceData_Stop"}
-{"/procedure_size":83,"/rva":553616,"/size":83,"/vaddr":6443004560,"@id":"RtlStringCopyWorkerW"}
-{"/rva":629600,"/size":40,"/vaddr":6443080544,"@id":"RtlUShortAdd"}
-{"/rva":691072,"/size":0,"/vaddr":6443142016,"@id":"_GUID_54ec77fa_1377_44e6_8c32_88fd5f44c84c"}
-{"/rva":830032,"/size":0,"/vaddr":6443280976,"@id":"_TI1?AV_com_error@@"}
-{"/rva":897928,"/size":0,"/vaddr":6443348872,"@id":"__imp_DestroyWindow"}
-{"/rva":166710,"/size":139,"/vaddr":6442617654,"@id":"__imp_load_SelectObject"}
-{"/procedure_size":12,"/rva":432153,"/size":12,"/vaddr":6442883097,"@id":"`CDXGIFactory::EnumOutputByLuid'::`1'::dtor$1"}
-{"/procedure_size":40,"/rva":391604,"/size":40,"/vaddr":6442842548,"@id":"`std::vector<unsigned short,std::allocator<unsigned short> >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$11"}
-{"/rva":836792,"/size":0,"/vaddr":6443287736,"@id":"api-ms-win-core-winrt-error-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":316756,"/size":270,"/vaddr":6442767700,"@id":"??0CDXGIOutputDuplication@@QEAA@XZ"}
+{"/rva":685360,"/size":0,"/vaddr":6443136304,"@id":"??_C@_0BG@HNCABHDM@BufferUpgradeOverride@"}
+{"/rva":688696,"/size":0,"/vaddr":6443139640,"@id":"??_C@_0BN@MLHCIMAI@D3DKMTPinDirectFlipResources@"}
+{"/rva":689312,"/size":0,"/vaddr":6443140256,"@id":"??_C@_0CD@NLDCMNCK@D3DKMTSignalSynchronizationObje@"}
+{"/rva":392208,"/size":0,"/vaddr":6442843152,"@id":"??_E?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$Implements@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$ITypedEventHandler@PEAVCompositorController@Core@Composition@UI@Windows@@PEAUIInspectable@@@Foundation@Windows@@VFtmBase@23@@23@@WRL@Microsoft@@UEAAPEAXI@Z"}
+{"/rva":182048,"/size":32,"/vaddr":6442632992,"@id":"?AddRef@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@WBA@EAAKXZ"}
+{"/rva":132576,"/size":32,"/vaddr":6442583520,"@id":"?AddRef@SwapChainAssistant@@UEAAKXZ"}
+{"/rva":11540,"/size":0,"/vaddr":6442462484,"@id":"?GetDeviceFlipExSemaphoreHandle@CDXGISwapChain@@QEAAPEAXXZ"}
+{"/rva":466928,"/size":192,"/vaddr":6442917872,"@id":"?GetSourceRect@CDXGISwapChain@@UEAAJPEAUtagRECT@@@Z"}
+{"/rva":174948,"/size":92,"/vaddr":6442625892,"@id":"?InitializeDX12InterfaceSupport@CDXGISwapChain@@AEAAXXZ"}
+{"/rva":185920,"/size":32,"/vaddr":6442636864,"@id":"?Release@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WKI@EAAKXZ"}
+{"/rva":216880,"/size":144,"/vaddr":6442667824,"@id":"?SetMetaData@CDXGIIndirectSwapChain@@UEAAJIPEAXH@Z"}
+{"/rva":315576,"/size":164,"/vaddr":6442766520,"@id":"?wil_details_NtUpdateWnfStateData@@YAJPEBU__WIL__WNF_STATE_NAME@@PEBXKPEBU__WIL__WNF_TYPE_ID@@1KK@Z"}
+{"/rva":619320,"/size":56,"/vaddr":6443070264,"@id":"AslPathGetFileNamePart"}
+{"/procedure_size":177,"/rva":24812,"/size":177,"/vaddr":6442475756,"@id":"CDXGISwapChain::InitBufferConverter"}
+{"/procedure_size":59,"/rva":206680,"/size":59,"/vaddr":6442657624,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,`CDXGISwapChain::CheckPresentDurationSupport'::`2'::SAPIETWHelper>::operator="}
+{"/procedure_size":28,"/rva":129308,"/size":28,"/vaddr":6442580252,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,Valid<2147942487>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,DXGIContractHrBase>::operator long"}
+{"/rva":720456,"/size":0,"/vaddr":6443171400,"@id":"IDXGIOutput_GetDisplaySurfaceData_Stop"}
+{"/procedure_size":83,"/rva":551024,"/size":83,"/vaddr":6443001968,"@id":"RtlStringCopyWorkerW"}
+{"/rva":627008,"/size":40,"/vaddr":6443077952,"@id":"RtlUShortAdd"}
+{"/rva":686960,"/size":0,"/vaddr":6443137904,"@id":"_GUID_54ec77fa_1377_44e6_8c32_88fd5f44c84c"}
+{"/rva":825800,"/size":0,"/vaddr":6443276744,"@id":"_TI1?AV_com_error@@"}
+{"/rva":893832,"/size":0,"/vaddr":6443344776,"@id":"__imp_DestroyWindow"}
+{"/rva":166678,"/size":139,"/vaddr":6442617622,"@id":"__imp_load_SelectObject"}
+{"/procedure_size":12,"/rva":429577,"/size":12,"/vaddr":6442880521,"@id":"`CDXGIFactory::EnumOutputByLuid'::`1'::dtor$1"}
+{"/procedure_size":40,"/rva":389028,"/size":40,"/vaddr":6442839972,"@id":"`std::vector<unsigned short,std::allocator<unsigned short> >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$11"}
+{"/rva":832512,"/size":0,"/vaddr":6443283456,"@id":"api-ms-win-core-winrt-error-l1-1-0_NULL_THUNK_DATA_DLB"}

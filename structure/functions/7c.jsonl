@@ -13,4 +13,3 @@
 {"@id":"__imp_load_PeekMessageA","symbol_ids":["__imp_load_PeekMessageA"]}
 {"@id":"__imp_load_QueryUserSettings","symbol_ids":["__imp_load_QueryUserSettings"]}
 {"@id":"__security_check_cookie","symbol_ids":["__security_check_cookie"]}
-{"@id":"wil_RtlStagingConfig_QueryFeatureState","symbol_ids":["wil_RtlStagingConfig_QueryFeatureState"]}

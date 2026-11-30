@@ -1,13 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":302600,"/size":72,"@id":"??$ReportFailure_Base@$01$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":350608,"/size":286,"@id":"??$_Emplace_reallocate@UCDXGIEnumeratedMode@@@?$vector@UCDXGIEnumeratedMode@@V?$allocator@UCDXGIEnumeratedMode@@@std@@@std@@QEAAPEAUCDXGIEnumeratedMode@@QEAU2@$$QEAU2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":144916,"/size":120,"@id":"??0?$CComCachedTearOffObject@VCDXGISwapChainDWMLegacy@@@ATL@@QEAA@PEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":131260,"/size":40,"@id":"??1?$CComPtrBase@VCDXGIOutput@@@ATL@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":61600,"/size":684,"@id":"??4SAdapterDesc@@QEAAAEAU0@$$QEAU0@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":531488,"/size":64,"@id":"??_E?$CUseCountedObject@VCD3D12Fence@@@@UEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":125616,"/size":154,"@id":"?EnumAdapters@CDXGIFactory@@UEAAJIPEAPEAUIDXGIAdapter@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":151208,"/size":380,"@id":"?LogSetFullscreenState@CDXGITelemetryHelper@@QEAAXPEBVCDXGISwapChain@@AEBU_LUID@@_NAEBUSetFullscreenStateTelemetryInfo@@AEBUDXGI_SWAP_CHAIN_DESC_INTERNAL@@J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":9812,"/size":88,"@id":"?OnTimer@EnabledStateManager@details@wil@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":495872,"/size":32,"@id":"?QueryInterface@?$TComObject@VCD3D12Device@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":336644,"/size":136,"@id":"?_Change_array@?$vector@UCallbackRecord@CDestructionNotifier@@V?$allocator@UCallbackRecord@CDestructionNotifier@@@std@@@std@@AEAAXQEAUCallbackRecord@CDestructionNotifier@@_K1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":412548,"/size":312,"@id":"?_Insert_node@?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBKV?$function@$$A6AXXZ@std@@@std@@@std@@@std@@QEAAPEAU?$_Tree_node@U?$pair@$$CBKV?$function@$$A6AXXZ@std@@@std@@PEAX@2@U?$_Tree_id@PEAU?$_Tree_node@U?$pair@$$CBKV?$function@$$A6AXXZ@std@@@std@@PEAX@std@@@2@QEAU32@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":196640,"/size":47,"@id":"`std::vector<_D3DKMT_ADAPTERINFO,std::allocator<_D3DKMT_ADAPTERINFO> >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$11"}
+{"/cfg_edges":[],"/instructions":[],"/rva":300072,"/size":72,"@id":"??$ReportFailure_Base@$01$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":348032,"/size":286,"@id":"??$_Emplace_reallocate@UCDXGIEnumeratedMode@@@?$vector@UCDXGIEnumeratedMode@@V?$allocator@UCDXGIEnumeratedMode@@@std@@@std@@QEAAPEAUCDXGIEnumeratedMode@@QEAU2@$$QEAU2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":144884,"/size":120,"@id":"??0?$CComCachedTearOffObject@VCDXGISwapChainDWMLegacy@@@ATL@@QEAA@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":131228,"/size":40,"@id":"??1?$CComPtrBase@VCDXGIOutput@@@ATL@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":61568,"/size":684,"@id":"??4SAdapterDesc@@QEAAAEAU0@$$QEAU0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":528912,"/size":64,"@id":"??_E?$CUseCountedObject@VCD3D12Fence@@@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":125584,"/size":154,"@id":"?EnumAdapters@CDXGIFactory@@UEAAJIPEAPEAUIDXGIAdapter@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":151176,"/size":380,"@id":"?LogSetFullscreenState@CDXGITelemetryHelper@@QEAAXPEBVCDXGISwapChain@@AEBU_LUID@@_NAEBUSetFullscreenStateTelemetryInfo@@AEBUDXGI_SWAP_CHAIN_DESC_INTERNAL@@J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9780,"/size":88,"@id":"?OnTimer@EnabledStateManager@details@wil@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":493296,"/size":32,"@id":"?QueryInterface@?$TComObject@VCD3D12Device@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":334068,"/size":136,"@id":"?_Change_array@?$vector@UCallbackRecord@CDestructionNotifier@@V?$allocator@UCallbackRecord@CDestructionNotifier@@@std@@@std@@AEAAXQEAUCallbackRecord@CDestructionNotifier@@_K1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":409972,"/size":312,"@id":"?_Insert_node@?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBKV?$function@$$A6AXXZ@std@@@std@@@std@@@std@@QEAAPEAU?$_Tree_node@U?$pair@$$CBKV?$function@$$A6AXXZ@std@@@std@@PEAX@2@U?$_Tree_id@PEAU?$_Tree_node@U?$pair@$$CBKV?$function@$$A6AXXZ@std@@@std@@PEAX@std@@@2@QEAU32@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":194112,"/size":47,"@id":"`std::vector<_D3DKMT_ADAPTERINFO,std::allocator<_D3DKMT_ADAPTERINFO> >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$11"}

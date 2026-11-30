@@ -14,5 +14,3 @@
 {"@id":"`CPaperWhiteBrightnessListener::RegisterCallback'::`1'::catch$24","symbol_ids":["`CPaperWhiteBrightnessListener::RegisterCallback'::`1'::catch$24"]}
 {"@id":"`std::vector<DISPLAYCONFIG_MODE_INFO,std::allocator<DISPLAYCONFIG_MODE_INFO> >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$10","symbol_ids":["`std::vector<DISPLAYCONFIG_MODE_INFO,std::allocator<DISPLAYCONFIG_MODE_INFO> >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$10"]}
 {"@id":"`wil::details::wnf_subscription_state<AUTOHDR_STRENGTH_WNF>::wnf_subscription_state<AUTOHDR_STRENGTH_WNF>'::`1'::dtor$0","symbol_ids":["`wil::details::wnf_subscription_state<AUTOHDR_STRENGTH_WNF>::wnf_subscription_state<AUTOHDR_STRENGTH_WNF>'::`1'::dtor$0","`wil::details::wnf_subscription_state<wil::details::empty_wnf_state>::wnf_subscription_state<wil::details::empty_wnf_state>'::`1'::dtor$0"]}
-{"@id":"wil_details_FeatureReporting_ReportUsageToServiceDirect","symbol_ids":["wil_details_FeatureReporting_ReportUsageToServiceDirect"]}
-{"@id":"wil_details_MapReportingKind","symbol_ids":["wil_details_MapReportingKind"]}

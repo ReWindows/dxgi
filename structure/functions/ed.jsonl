@@ -5,7 +5,6 @@
 {"@id":"??1?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@UEAA@XZ","symbol_ids":["??1?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@UEAA@XZ"]}
 {"@id":"??1CProtectFinalConstruct@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@QEAA@XZ","symbol_ids":["??1CProtectFinalConstruct@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@QEAA@XZ","??1CProtectFinalConstruct@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@QEAA@XZ","??1CProtectFinalConstruct@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@QEAA@XZ"]}
 {"@id":"AslpPathWildcardFreeMatchNode","symbol_ids":["AslpPathWildcardFreeMatchNode"]}
-{"@id":"Feature_Servicing_MergeStubPathLeak__private_IsEnabled","symbol_ids":["Feature_Servicing_MergeStubPathLeak__private_IsEnabled"]}
 {"@id":"__stdio_common_vsprintf","symbol_ids":["__stdio_common_vsprintf","_o___stdio_common_vsprintf"]}
 {"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$4","symbol_ids":["`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$4"]}
 {"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$13","symbol_ids":["`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$13"]}

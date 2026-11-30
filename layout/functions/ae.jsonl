@@ -1,16 +1,16 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":394568,"/size":24,"@id":"??1ObjectLock@?$CMTUseCountedObjectRootEx@UILockOwner@@@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":531904,"/size":834,"@id":"?Blt@CD3D12Device@@UEAAJPEAUIDXGIResource@@PEBUtagRECT@@1I01PEBUSUBRESOURCE_BLT_MAP@@_KII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":185712,"/size":32,"@id":"?CheckPresentDurationSupport@CDXGISwapChain@@WBI@EAAJIPEAI0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":140276,"/size":108,"@id":"?DescToDesc1@CDXGISwapChain@@SAXPEBUDXGI_SWAP_CHAIN_DESC@@PEAUDXGI_SWAP_CHAIN_DESC1@@PEAUDXGI_SWAP_CHAIN_FULLSCREEN_DESC@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":185840,"/size":32,"@id":"?GetContainingOutput@CDXGISwapChain@@WKI@EAAJPEAPEAUIDXGIOutput@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":538800,"/size":176,"@id":"?GetFlipExSemaphoreHandle@CD3D12Device@@UEAAPEAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":186064,"/size":32,"@id":"?GetLastPresentCount@CDXGISwapChain@@WKI@EAAJPEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":102412,"/size":2276,"@id":"?InitializeSwapChainState@CDXGISwapChain@@QEAAXAEBUTConstructorArgs@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":124016,"/size":48,"@id":"?IsWARP@CDXGIBaseAdapter@@UEAA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":486016,"/size":384,"@id":"?SetSourceSize@CDXGISwapChain@@UEAAJII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":613856,"/size":160,"@id":"?UpdateHDRConvertCB@CHDRConverterDx11@@UEAAJ_NPEBUHDRConvertCb@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":412004,"/size":40,"@id":"?_FailFast_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":630960,"/size":44,"@id":"AslFileNotFound"}
-{"/cfg_edges":[],"/instructions":[],"/rva":494636,"/size":528,"@id":"McTemplateU0puuPR2ppqqqqtxPR2pxuuqtqq_EtwEventWriteTransfer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":195759,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$18"}
-{"/cfg_edges":[],"/instructions":[],"/rva":390547,"/size":40,"@id":"`std::vector<CDXGISwapChain *,std::allocator<CDXGISwapChain *> >::_Emplace_reallocate<CDXGISwapChain * const &>'::`1'::catch$21"}
+{"/cfg_edges":[],"/instructions":[],"/rva":391992,"/size":24,"@id":"??1ObjectLock@?$CMTUseCountedObjectRootEx@UILockOwner@@@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":529328,"/size":834,"@id":"?Blt@CD3D12Device@@UEAAJPEAUIDXGIResource@@PEBUtagRECT@@1I01PEBUSUBRESOURCE_BLT_MAP@@_KII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":183184,"/size":32,"@id":"?CheckPresentDurationSupport@CDXGISwapChain@@WBI@EAAJIPEAI0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":140244,"/size":108,"@id":"?DescToDesc1@CDXGISwapChain@@SAXPEBUDXGI_SWAP_CHAIN_DESC@@PEAUDXGI_SWAP_CHAIN_DESC1@@PEAUDXGI_SWAP_CHAIN_FULLSCREEN_DESC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":183312,"/size":32,"@id":"?GetContainingOutput@CDXGISwapChain@@WKI@EAAJPEAPEAUIDXGIOutput@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":536224,"/size":176,"@id":"?GetFlipExSemaphoreHandle@CD3D12Device@@UEAAPEAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":183536,"/size":32,"@id":"?GetLastPresentCount@CDXGISwapChain@@WKI@EAAJPEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":102380,"/size":2276,"@id":"?InitializeSwapChainState@CDXGISwapChain@@QEAAXAEBUTConstructorArgs@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":123984,"/size":48,"@id":"?IsWARP@CDXGIBaseAdapter@@UEAA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":483440,"/size":384,"@id":"?SetSourceSize@CDXGISwapChain@@UEAAJII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":611264,"/size":160,"@id":"?UpdateHDRConvertCB@CHDRConverterDx11@@UEAAJ_NPEBUHDRConvertCb@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":409428,"/size":40,"@id":"?_FailFast_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":628368,"/size":44,"@id":"AslFileNotFound"}
+{"/cfg_edges":[],"/instructions":[],"/rva":492060,"/size":528,"@id":"McTemplateU0puuPR2ppqqqqtxPR2pxuuqtqq_EtwEventWriteTransfer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":193231,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$18"}
+{"/cfg_edges":[],"/instructions":[],"/rva":387971,"/size":40,"@id":"`std::vector<CDXGISwapChain *,std::allocator<CDXGISwapChain *> >::_Emplace_reallocate<CDXGISwapChain * const &>'::`1'::catch$21"}

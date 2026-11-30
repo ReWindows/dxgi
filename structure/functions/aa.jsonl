@@ -13,4 +13,3 @@
 {"@id":"`CDXGISwapChain::SetupIndirectSwapChain'::`1'::dtor$1","symbol_ids":["`CDXGISwapChain::SetupIndirectSwapChain'::`1'::dtor$1"]}
 {"@id":"`wil::details::FeatureStateManager::SubscribeToUsageFlush'::`1'::dtor$0","symbol_ids":["`wil::details::FeatureStateManager::SubscribeToUsageFlush'::`1'::dtor$0","`wil::details::WilApiImpl_SubscribeFeatureStateChangeNotification'::`1'::dtor$0"]}
 {"@id":"memcpy","symbol_ids":["memcpy"]}
-{"@id":"wil_details_FeatureReporting_IncrementUsageInCache","symbol_ids":["wil_details_FeatureReporting_IncrementUsageInCache"]}

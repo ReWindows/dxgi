@@ -14,4 +14,3 @@
 {"@id":"`CDXGIAdapter::SetOrdinalAndTakeRef'::`1'::dtor$1","symbol_ids":["`CDXGIAdapter::SetOrdinalAndTakeRef'::`1'::dtor$1"]}
 {"@id":"`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$5","symbol_ids":["`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$5"]}
 {"@id":"`std::vector<IDXGIResource *,std::allocator<IDXGIResource *> >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$11","symbol_ids":["`std::vector<IDXGIResource *,std::allocator<IDXGIResource *> >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$11"]}
-{"@id":"wil_details_FeatureReporting_ReportUsageToService","symbol_ids":["wil_details_FeatureReporting_ReportUsageToService"]}
