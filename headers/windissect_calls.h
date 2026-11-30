@@ -20,7 +20,7 @@ if (base == nullptr) return nullptr;
 const auto pe = *reinterpret_cast<const std::uint32_t*>(base + 0x3c);
 const auto live_timestamp = *reinterpret_cast<const std::uint32_t*>(base + pe + 8);
 const auto image_size = *reinterpret_cast<const std::uint32_t*>(base + pe + 80);
-if (live_timestamp != 2661252058U || rva >= image_size) return nullptr;
+if (live_timestamp != 3574237653U || rva >= image_size) return nullptr;
 return base + rva;
 }
 inline ResolveRva resolver = nullptr; // Explicit identity/lifetime-validating resolver required.
@@ -34,7 +34,7 @@ const void* address = resolver(rva);
 if (address == nullptr) std::abort();
 return address;
 }
-namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "3d5e1837b2bef695e777e0b4b4c1fd662d2bab70b5a1f982f53d63bf03849ada"; }
+namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "5b8e838e12f2f4c890c8bd9b6973d5f7d7fd968333dc9ef1b995b681623608f4"; }
 
 // RVA 0x11E8; ??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAB@@@V?$Valid@$0IIHKAAAF@@@V?$Valid@$0IIHKAAAL@@@V?$Valid@$0IIHKAAAE@@@VNoOp@@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@@@VDXGIContractHrBase@@@@QEAAJXZ; PDB internal.
 [[nodiscard]] inline std::int32_t DXGIContractHr_class_DXGIContract_class_Valid_0___class_Valid_-2005270527___cla_20989e01904ae708(void* self) {
@@ -5804,17 +5804,17 @@ inline void CFlipPresentToDWM_struct_CDXGISwapChainWrapper__MSAAResolveBlit(void
     return target(self, p0, p1, p2);
 }
 
-// RVA 0x579B0; ?PresentViaGDI@CDXGISwapChain@@QEAAJPEBUtagRECT@@I0@Z; PDB internal.
+// RVA 0x579A8; ?PresentViaGDI@CDXGISwapChain@@QEAAJPEBUtagRECT@@I0@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CDXGISwapChain_PresentViaGDI(void* self, const void* p0, std::uint32_t p1, const void* p2) {
     using Fn = std::int32_t (*)(void*, const void*, std::uint32_t, const void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x579B0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x579A8U)));
     return target(self, p0, p1, p2);
 }
 
-// RVA 0x57BAC; ?ProxyFlipBufferIndex@?$CFlipPresentToDWM@UCDXGISwapChainWrapper@@@@QEAAIXZ; PDB internal.
+// RVA 0x57BA4; ?ProxyFlipBufferIndex@?$CFlipPresentToDWM@UCDXGISwapChainWrapper@@@@QEAAIXZ; PDB internal.
 [[nodiscard]] inline std::uint32_t CFlipPresentToDWM_struct_CDXGISwapChainWrapper__ProxyFlipBufferIndex(void* self) {
     using Fn = std::uint32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x57BACU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x57BA4U)));
     return target(self);
 }
 

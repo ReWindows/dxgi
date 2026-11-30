@@ -7,7 +7,7 @@
 {"/rva":36384,"/size":0,"/vaddr":6442487328,"@id":"??_E?$CComObject@VCDXGIAdapter@@@ATL@@UEAAPEAXI@Z"}
 {"/rva":259104,"/size":112,"/vaddr":6442710048,"@id":"??_GCSourceBitsDIBSection@@UEAAPEAXI@Z"}
 {"/rva":349948,"/size":772,"/vaddr":6442800892,"@id":"?EmulateScalingNone@CDXGISwapChain@@QEAAXAEAU_D3DKMT_PRESENT@@AEAU_D3DKMT_DIRTYREGIONS@@AEBUtagRECT@@@Z"}
-{"/rva":358256,"/size":576,"/vaddr":6442809200,"@id":"?PresentBuffer@CDXGISwapChain@@UEAAJIII@Z"}
+{"/rva":358256,"/size":568,"/vaddr":6442809200,"@id":"?PresentBuffer@CDXGISwapChain@@UEAAJIII@Z"}
 {"/rva":103856,"/size":0,"/vaddr":6442554800,"@id":"?PresentMultiplaneOverlay@?$CD3D12DeviceTemplate@UID3D12Device@@UID3D12DeviceTest@@UID3D12GraphicsCommandList@@@@UEAAJPEAUIDXGIResource@@IPEBU_DXGI_PRESENT_MULTIPLANE_OVERLAY@@PEAX@Z"}
 {"/rva":128096,"/size":16,"/vaddr":6442579040,"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@WMA@EAAKXZ"}
 {"/rva":364756,"/size":220,"/vaddr":6442815700,"@id":"?SetDecodeBuffer@CDXGISwapChain@@IEAAXPEAUIDXGIResource@@@Z"}

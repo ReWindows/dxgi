@@ -7705,7 +7705,7 @@ pub unsafe fn CDXGISwapChain_PresentBuffer(this: *mut CDXGISwapChain, p0: u32, p
 
 /// Method | PDB Internal | ABI __cdecl | ?PresentViaGDI@CDXGISwapChain@@QEAAJPEBUtagRECT@@I0@Z
 pub unsafe fn CDXGISwapChain_PresentViaGDI(this: *mut CDXGISwapChain, p0: *mut ::core::ffi::c_void, p1: u32, p2: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x579b0);
+    let address = crate::resolve(0x579a8);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CDXGISwapChain, *mut ::core::ffi::c_void, u32, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -7713,7 +7713,7 @@ pub unsafe fn CDXGISwapChain_PresentViaGDI(this: *mut CDXGISwapChain, p0: *mut :
 
 /// Method | PDB Internal | ABI __cdecl | ?ProxyFlipBufferIndex@?$CFlipPresentToDWM@UCDXGISwapChainWrapper@@@@QEAAIXZ
 pub unsafe fn CFlipPresentToDWM_struct_CDXGISwapChainWrapper_ProxyFlipBufferIndex(this: *mut CFlipPresentToDWM_struct_CDXGISwapChainWrapper) -> u32 {
-    let address = crate::resolve(0x57bac);
+    let address = crate::resolve(0x57ba4);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CFlipPresentToDWM_struct_CDXGISwapChainWrapper) -> u32 = ::core::mem::transmute(address);
     f(this)

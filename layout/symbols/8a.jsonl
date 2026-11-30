@@ -6,7 +6,7 @@
 {"/rva":423144,"/size":0,"/vaddr":6442874088,"@id":"??_C@_0BP@MBHJHMEC@D3DKMTReserveGpuVirtualAddress?$AA@"}
 {"/rva":27376,"/size":0,"/vaddr":6442478320,"@id":"?CompatValue@@YAHPEBDPEA_K@Z"}
 {"/rva":58656,"/size":336,"/vaddr":6442509600,"@id":"?IsStereoEnabled@CDXGIFactory@@UEAAHXZ"}
-{"/rva":358832,"/size":508,"/vaddr":6442809776,"@id":"?PresentViaGDI@CDXGISwapChain@@QEAAJPEBUtagRECT@@I0@Z"}
+{"/rva":358824,"/size":508,"/vaddr":6442809768,"@id":"?PresentViaGDI@CDXGISwapChain@@QEAAJPEBUtagRECT@@I0@Z"}
 {"/rva":24708,"/size":144,"/vaddr":6442475652,"@id":"?RemoveSwapChain@CLazyModule@@QEAAXPEAVCDXGISwapChain@@@Z"}
 {"/rva":381488,"/size":20,"/vaddr":6442832432,"@id":"?_Break@CComObjectRootBase@ATL@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z"}
 {"/rva":447368,"/size":0,"/vaddr":6442898312,"@id":"EventDestroySwapChain"}

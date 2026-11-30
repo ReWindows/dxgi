@@ -11,7 +11,7 @@
 {"/rva":532936,"/size":0,"/vaddr":6442983880,"@id":"??_R0?AVlength_error@std@@@8"}
 {"/rva":125632,"/size":0,"/vaddr":6442576576,"@id":"?AddRef@?$CComObject@VCDXGIOutput@@@ATL@@W7EAAKXZ"}
 {"/rva":277864,"/size":264,"/vaddr":6442728808,"@id":"?GetFrameStatisticsImpl@CDXGIOutput@@QEAAJPEAUDXGI_FRAME_STATISTICS@@@Z"}
-{"/rva":359340,"/size":52,"/vaddr":6442810284,"@id":"?ProxyFlipBufferIndex@?$CFlipPresentToDWM@UCDXGISwapChainWrapper@@@@QEAAIXZ"}
+{"/rva":359332,"/size":60,"/vaddr":6442810276,"@id":"?ProxyFlipBufferIndex@?$CFlipPresentToDWM@UCDXGISwapChainWrapper@@@@QEAAIXZ"}
 {"/rva":400080,"/size":0,"/vaddr":6442851024,"@id":"?_entries@?1??_GetEntries@?$CDXGIUseCountedObjectImpl@UILockOwner@@UIDXGISwapChain4@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B"}
 {"/rva":99504,"/size":212,"/vaddr":6442550448,"@id":"?resize@?$vector@U_D3DKMT_ADAPTERINFO@@V?$allocator@U_D3DKMT_ADAPTERINFO@@@std@@@std@@QEAAX_K@Z"}
 {"/rva":447496,"/size":0,"/vaddr":6442898440,"@id":"EventCreateOutput"}

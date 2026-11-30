@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":383460,"/size":128,"@id":"??0?$CComObject@VCDXGI2Enumeration@@@ATL@@QEAA@PEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":27376,"/size":144,"@id":"?CompatValue@@YAHPEBDPEA_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":58656,"/size":336,"@id":"?IsStereoEnabled@CDXGIFactory@@UEAAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":358832,"/size":508,"@id":"?PresentViaGDI@CDXGISwapChain@@QEAAJPEBUtagRECT@@I0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":358824,"/size":508,"@id":"?PresentViaGDI@CDXGISwapChain@@QEAAJPEBUtagRECT@@I0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":24708,"/size":144,"@id":"?RemoveSwapChain@CLazyModule@@QEAAXPEAVCDXGISwapChain@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":381488,"/size":20,"@id":"?_Break@CComObjectRootBase@ATL@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":121144,"/size":12,"@id":"__imp_load_OffsetRect"}
