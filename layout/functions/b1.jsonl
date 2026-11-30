@@ -2,9 +2,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":338096,"/size":64,"@id":"??0bad_alloc@std@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":277580,"/size":12,"@id":"??1?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":270832,"/size":80,"@id":"?GetFrameMoveRects@CDXGIOutputDuplication@@UEAAJIPEAUDXGI_OUTDUPL_MOVE_RECT@@PEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":140500,"/size":28,"@id":"?HasTransparency@@YA_NW4DXGI_ALPHA_MODE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":140628,"/size":28,"@id":"?HasTransparency@@YA_NW4DXGI_ALPHA_MODE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":282020,"/size":192,"@id":"?_Reserve@?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@IEAAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":158164,"/size":12,"@id":"`CDXGIFactory::CreateSwapChainValidate'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":166147,"/size":12,"@id":"`CDXGIOutput::TakeOwnershipImpl'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":164439,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$17"}
-{"/cfg_edges":[],"/instructions":[],"/rva":163386,"/size":19,"@id":"`CLazyModule::CLazyModule'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":158292,"/size":12,"@id":"`CDXGIFactory::CreateSwapChainValidate'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":166275,"/size":12,"@id":"`CDXGIOutput::TakeOwnershipImpl'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":164567,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$17"}
+{"/cfg_edges":[],"/instructions":[],"/rva":163514,"/size":19,"@id":"`CLazyModule::CLazyModule'::`1'::dtor$3"}

@@ -5,4 +5,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":117200,"/size":16,"@id":"?CreateSubresourceSurface@CD3D12Resource@@UEAAJIPEAPEAUIDXGISurface2@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":255056,"/size":60,"@id":"?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAXPEAU_TP_TIMER@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":442656,"/size":272,"@id":"?UCQueryInterface@CDXGIIndirectSwapChain@@UEAAJKAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":164389,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$15"}
+{"/cfg_edges":[],"/instructions":[],"/rva":164517,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$15"}

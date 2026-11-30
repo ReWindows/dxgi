@@ -6,4 +6,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":120780,"/size":205,"@id":"?GetCachedFeatureEnabledState@?$Feature@U__WilFeatureTraits_Feature_DXGIOnDDisplay@@@wil@@CA?AW4wil_details_CachedFeatureEnabledState@@_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":384446,"/size":12,"@id":"`<lambda_d66ecc6b308e33561f76389817559174>::operator()'::`1'::dtor$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":324834,"/size":12,"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":164306,"/size":52,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$13"}
+{"/cfg_edges":[],"/instructions":[],"/rva":164434,"/size":52,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$13"}

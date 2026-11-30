@@ -1,5 +1,5 @@
 {"/rva":267716,"/size":60,"/vaddr":6442718660,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAACG@@@V?$Valid@$0IIHKAAAB@@@VNoOp@@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@@@VDXGIContractHrBase@@@@QEAAJXZ"}
-{"/rva":514456,"/size":0,"/vaddr":6442965400,"@id":"??_C@_0BB@DHFDFGDM@host?5unreachable?$AA@"}
+{"/rva":514384,"/size":0,"/vaddr":6442965328,"@id":"??_C@_0BB@DHFDFGDM@host?5unreachable?$AA@"}
 {"/rva":512472,"/size":0,"/vaddr":6442963416,"@id":"??_C@_0BG@CDNFDJGI@Non?9zero?5return?5value?$AA@"}
 {"/rva":508296,"/size":0,"/vaddr":6442959240,"@id":"??_C@_0O@BKMDNGIM@WilStaging_02?$AA@"}
 {"/rva":253808,"/size":0,"/vaddr":6442704752,"@id":"??_G_Generic_error_category@std@@UEAAPEAXI@Z"}
@@ -17,6 +17,6 @@
 {"/procedure_size":57,"/rva":383132,"/size":57,"/vaddr":6442834076,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,`CDXGISwapChain::GetMatrixTransform'::`2'::SAPIETWHelper>::operator="}
 {"/rva":684816,"/size":0,"/vaddr":6443135760,"@id":"__imp_GetClassNameA"}
 {"/rva":501632,"/size":0,"/vaddr":6442952576,"@id":"__imp_GetFileVersionInfoSizeExW"}
-{"/rva":150798,"/size":18,"/vaddr":6442601742,"@id":"__imp_load_RemovePropW"}
+{"/rva":150926,"/size":18,"/vaddr":6442601870,"@id":"__imp_load_RemovePropW"}
 {"/procedure_size":12,"/rva":411249,"/size":12,"/vaddr":6442862193,"@id":"`CDXGISwapChain::ReleaseRedirectionSurface'::`1'::dtor$1"}
 {"/procedure_size":130,"/rva":37236,"/size":130,"/vaddr":6442488180,"@id":"std::_Hash<std::_Umap_traits<SGuid,CPrivateData,std::_Uhash_compare<SGuid,std::hash<SGuid>,std::equal_to<SGuid> >,std::allocator<std::pair<SGuid const ,CPrivateData> >,0> >::insert<std::pair<_GUID,CPrivateData> >"}

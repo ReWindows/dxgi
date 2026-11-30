@@ -1,12 +1,12 @@
-{"/rva":544652,"/size":0,"/vaddr":6442995596,"@id":"??_C@_04HOBABLIG@YUY2?$AA@"}
-{"/rva":521152,"/size":0,"/vaddr":6442972096,"@id":"??_C@_1FM@JHEACII@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAD?$AAi?$AAr?$AAe?$AAc?$AAt?$AAX?$AA?2?$AAU?$AAs?$AAe?$AAr?$AAG@"}
+{"/rva":544748,"/size":0,"/vaddr":6442995692,"@id":"??_C@_04HOBABLIG@YUY2?$AA@"}
+{"/rva":521248,"/size":0,"/vaddr":6442972192,"@id":"??_C@_1FM@JHEACII@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAD?$AAi?$AAr?$AAe?$AAc?$AAt?$AAX?$AA?2?$AAU?$AAs?$AAe?$AAr?$AAG@"}
 {"/rva":117616,"/size":0,"/vaddr":6442568560,"@id":"?DoNothingWnfCallbackFn@WNFHelper@@YAJU_WNF_STATE_NAME@@KPEAU_WNF_TYPE_ID@@PEAXPEBXK@Z"}
 {"/rva":118224,"/size":32,"/vaddr":6442569168,"@id":"?GetLUID@CD3D12Device@@UEAA?AU_LUID@@XZ"}
 {"/rva":111956,"/size":48,"/vaddr":6442562900,"@id":"?InternalGetAdapterDesc@CDXGIBaseAdapter@@QEAAAEBUSAdapterDesc@@XZ"}
 {"/rva":15464,"/size":0,"/vaddr":6442466408,"@id":"?IsHwndBinding@CDXGISwapChain@@QEBA_NXZ"}
 {"/rva":98992,"/size":0,"/vaddr":6442549936,"@id":"?QIFactory@CDXGIFactory@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z"}
-{"/rva":154416,"/size":16,"/vaddr":6442605360,"@id":"?QueryInterface@?$CComObject@VCDXGIFactory@@@ATL@@WNI@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":151648,"/size":16,"/vaddr":6442602592,"@id":"?Release@?$CComObject@VCDXGIOutput@@@ATL@@WII@EAAKXZ"}
+{"/rva":154544,"/size":16,"/vaddr":6442605488,"@id":"?QueryInterface@?$CComObject@VCDXGIFactory@@@ATL@@WNI@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":151776,"/size":16,"/vaddr":6442602720,"@id":"?Release@?$CComObject@VCDXGIOutput@@@ATL@@WII@EAAKXZ"}
 {"/rva":117712,"/size":16,"/vaddr":6442568656,"@id":"?ShouldExitThread@?$ThreadAffinitizedWorkerThread@W4ProxyWindowCommands@@@@MEAA_NXZ"}
 {"/rva":276976,"/size":208,"/vaddr":6442727920,"@id":"?WorkerThread@?$ThreadAffinitizedWorkerThread@W4ProxyWindowCommands@@@@KAKPEAX@Z"}
 {"/rva":492416,"/size":0,"/vaddr":6442943360,"@id":"?_entries@?1??_GetEntries@CDXGISwapChain@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B"}

@@ -5,6 +5,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":465712,"/size":1875,"@id":"?Present@CD3D12Device@@UEAAJPEBUDXGI_PRESENTSURFACE@@IPEAUIDXGIResource@@PEAXIIPEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":77312,"/size":617,"@id":"?QueryMaximizedWindowedFullscreen@CModule@@AEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":39808,"/size":160,"@id":"CreateDXGIFactory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":165084,"/size":12,"@id":"`AdapterEnumWnfCallback'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":165212,"/size":12,"@id":"`AdapterEnumWnfCallback'::`1'::dtor$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":403393,"/size":12,"@id":"`CDXGISwapChain::OnPrintScreen'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":300296,"/size":135,"@id":"std::remove_if<std::_Vector_iterator<std::_Vector_val<std::_Simple_types<CDXGIEnumeratedMode> > >,<lambda_bec204ad8990658612c367a265bb9869> >"}

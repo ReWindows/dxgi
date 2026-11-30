@@ -4,8 +4,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":117088,"/size":112,"@id":"?GetAdapterCapabilities@CDXGIBaseAdapter@@UEAAXPEAUDXGI_ADAPTER_CAPABILITIES@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":322420,"/size":2366,"@id":"?GetDisplaySurfaceDataCore@CDXGIOutput@@AEAAJW4DXGI_GETDISPLAYSURFACEDATA_VERSION@@IPEAUIDXGIResource@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":118112,"/size":16,"@id":"?GetHardwareProtectionCaps@CD3D12Device@@UEAAXPEAH0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":128536,"/size":32,"@id":"?IsMaximizedWindowedUpgradesEnabled@CDXGISwapChain@@QEBA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128664,"/size":32,"@id":"?IsMaximizedWindowedUpgradesEnabled@CDXGISwapChain@@QEBA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":111704,"/size":150,"@id":"?MaximizedWindowedModeFullscreenEnabledForGameDVR@CModule@@QEBA_NAEBUSAdapterDesc@@_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":27880,"/size":64,"@id":"?ProcessShutdownInProgress@wil@@YA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":160508,"/size":27,"@id":"`ATL::CComObject<CDXGIOutput>::CreateInstance'::`1'::catch$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":160636,"/size":27,"@id":"`ATL::CComObject<CDXGIOutput>::CreateInstance'::`1'::catch$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":379157,"/size":12,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGIIndirectSwapChain>::SetPrivateDataHelper'::`1'::dtor$0"}

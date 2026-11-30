@@ -9,7 +9,7 @@
 {"/rva":431136,"/size":208,"/vaddr":6442882080,"@id":"?RegisterOcclusionStatusWindow@CDXGIFactory@@UEAAJPEAUHWND__@@IPEAK@Z"}
 {"/rva":471764,"/size":176,"/vaddr":6442922708,"@id":"?WaitWorker@@YAXPEAVCRegistryWatcher@@PEAU_TP_WAIT@@@Z"}
 {"/rva":501944,"/size":0,"/vaddr":6442952888,"@id":"__imp_??0exception@@QEAA@AEBQEBD@Z"}
-{"/rva":150225,"/size":143,"/vaddr":6442601169,"@id":"__imp_load_ConvertStringSecurityDescriptorToSecurityDescriptorW"}
-{"/procedure_size":27,"/rva":165820,"/size":27,"/vaddr":6442616764,"@id":"`CDXGISwapChain::CCreateFullscreenSentinel::~CCreateFullscreenSentinel'::`1'::catch$2"}
+{"/rva":150353,"/size":143,"/vaddr":6442601297,"@id":"__imp_load_ConvertStringSecurityDescriptorToSecurityDescriptorW"}
+{"/procedure_size":27,"/rva":165948,"/size":27,"/vaddr":6442616892,"@id":"`CDXGISwapChain::CCreateFullscreenSentinel::~CCreateFullscreenSentinel'::`1'::catch$2"}
 {"/procedure_size":37,"/rva":379260,"/size":37,"/vaddr":6442830204,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGIIndirectSwapChain>::SetPrivateDataHelper'::`1'::catch$14"}
-{"/procedure_size":32,"/rva":160908,"/size":32,"/vaddr":6442611852,"@id":"`std::_List_buy<CDXGIFactory * __ptr64,std::allocator<CDXGIFactory * __ptr64> >::_Buynode<CDXGIFactory * __ptr64 const & __ptr64>'::`1'::catch$0"}
+{"/procedure_size":32,"/rva":161036,"/size":32,"/vaddr":6442611980,"@id":"`std::_List_buy<CDXGIFactory * __ptr64,std::allocator<CDXGIFactory * __ptr64> >::_Buynode<CDXGIFactory * __ptr64 const & __ptr64>'::`1'::catch$0"}

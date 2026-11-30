@@ -2,8 +2,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":382560,"/size":96,"@id":"??0CMapHelper@@QEAA@PEAUIDXGIDeviceInternal3@@PEAUIDXGIResource@@II@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":321744,"/size":48,"@id":"?GetDesc1@CDXGIHMDEmulatedOutput@@UEAAJPEAUDXGI_OUTPUT_DESC1@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":374520,"/size":200,"@id":"?GetOutputFromWindow@CDXGIFactory@@QEAAPEAVCDXGIOutput@@PEAUHWND__@@AEAV?$list@PEAVCDXGIOutput@@V?$allocator@PEAVCDXGIOutput@@@std@@@std@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":155792,"/size":16,"@id":"?Release@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@WBA@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":155920,"/size":16,"@id":"?Release@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@WBA@EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":29320,"/size":164,"@id":"?SubscribeToEnabledStateChanges@FeatureStateManager@details@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":335384,"/size":220,"@id":"McTemplateU0pqqqqqqq"}
 {"/cfg_edges":[],"/instructions":[],"/rva":362762,"/size":12,"@id":"`CDXGIFactory::ApplicationPresentationModeImpl'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":163824,"/size":41,"@id":"`CDXGISwapChain::PresentImplCore'::`1'::dtor$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":163952,"/size":41,"@id":"`CDXGISwapChain::PresentImplCore'::`1'::dtor$4"}

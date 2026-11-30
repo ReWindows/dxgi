@@ -1,11 +1,11 @@
 {"/rva":285808,"/size":48,"/vaddr":6442736752,"@id":"??$Sample@$0BN@@@YAXPEAEPEAM@Z"}
 {"/rva":253164,"/size":56,"/vaddr":6442704108,"@id":"??0SubscriptionList@details_abi@wil@@QEAA@XZ"}
 {"/rva":478040,"/size":0,"/vaddr":6442928984,"@id":"??_7?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@6BIDXGISwapChainTest@@@"}
-{"/rva":552816,"/size":0,"/vaddr":6443003760,"@id":"??_C@_0CM@OEADJJDC@Device?5removed?5while?5querying?5UM@"}
-{"/rva":557680,"/size":0,"/vaddr":6443008624,"@id":"??_C@_0M@JDNPPALH@minuser?4dll?$AA@"}
-{"/rva":553664,"/size":0,"/vaddr":6443004608,"@id":"??_C@_1CG@NEADDFAC@?$AA?$CF?$AAh?$AAu?$AA?4?$AA?$CF?$AAh?$AAu?$AA?4?$AA?$CF?$AAh?$AAu?$AA?4?$AA?$CF?$AAh?$AAu?$AA?5?$AA?$CF?$AAc?$AA?$AA@"}
-{"/rva":142884,"/size":112,"/vaddr":6442593828,"@id":"??_M@YAXPEAX_KHP6AX0@Z@Z"}
-{"/rva":155616,"/size":16,"/vaddr":6442606560,"@id":"?AddRef@?$CUseCountedObject@VCD3D12Resource@@@@W7EAAKXZ"}
+{"/rva":552912,"/size":0,"/vaddr":6443003856,"@id":"??_C@_0CM@OEADJJDC@Device?5removed?5while?5querying?5UM@"}
+{"/rva":557776,"/size":0,"/vaddr":6443008720,"@id":"??_C@_0M@JDNPPALH@minuser?4dll?$AA@"}
+{"/rva":553760,"/size":0,"/vaddr":6443004704,"@id":"??_C@_1CG@NEADDFAC@?$AA?$CF?$AAh?$AAu?$AA?4?$AA?$CF?$AAh?$AAu?$AA?4?$AA?$CF?$AAh?$AAu?$AA?4?$AA?$CF?$AAh?$AAu?$AA?5?$AA?$CF?$AAc?$AA?$AA@"}
+{"/rva":143012,"/size":112,"/vaddr":6442593956,"@id":"??_M@YAXPEAX_KHP6AX0@Z@Z"}
+{"/rva":155744,"/size":16,"/vaddr":6442606688,"@id":"?AddRef@?$CUseCountedObject@VCD3D12Resource@@@@W7EAAKXZ"}
 {"/rva":24544,"/size":96,"/vaddr":6442475488,"@id":"?AddRef@CPublicUseCountWatcher@@UEAAKXZ"}
 {"/rva":92744,"/size":116,"/vaddr":6442543688,"@id":"?Class@SAdapterDesc@@QEBA?AW4ADAPTER_CLASS@@XZ"}
 {"/rva":60260,"/size":0,"/vaddr":6442511204,"@id":"?CreateProxiesAndActivateFlip@CDXGISwapChain@@IEAAXPEBI_N1@Z"}
@@ -15,12 +15,12 @@
 {"/rva":13520,"/size":0,"/vaddr":6442464464,"@id":"?SetMatrixTransform@CDXGISwapChain@@UEAAJPEBUDXGI_MATRIX_3X2_F@@@Z"}
 {"/rva":429360,"/size":32,"/vaddr":6442880304,"@id":"?SetPrivateData@CDXGISwapChainDWMLegacy@@UEAAJAEBU_GUID@@IPEBX@Z"}
 {"/rva":280348,"/size":585,"/vaddr":6442731292,"@id":"?SetPrivateDataHelper@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput6@@@@IEAAJAEBU_GUID@@IPEBXI@Z"}
-{"/rva":137260,"/size":116,"/vaddr":6442588204,"@id":"?_Cache@CComObjectRootBase@ATL@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z"}
-{"/procedure_size":40,"/rva":128764,"/size":40,"/vaddr":6442579708,"@id":"CDXGISwapChain::CCreateFullscreenSentinel::~CCreateFullscreenSentinel"}
-{"/procedure_size":103,"/rva":128652,"/size":103,"/vaddr":6442579596,"@id":"CDXGISwapChain::ResizeWindow"}
-{"/rva":550408,"/size":0,"/vaddr":6443001352,"@id":"IDXGIOutput_SetDisplaySurface_Stop"}
-{"/rva":550152,"/size":0,"/vaddr":6443001096,"@id":"IDXGISwapChain_GetDesc_Stop"}
+{"/rva":137388,"/size":116,"/vaddr":6442588332,"@id":"?_Cache@CComObjectRootBase@ATL@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z"}
+{"/procedure_size":40,"/rva":128892,"/size":40,"/vaddr":6442579836,"@id":"CDXGISwapChain::CCreateFullscreenSentinel::~CCreateFullscreenSentinel"}
+{"/procedure_size":103,"/rva":128780,"/size":103,"/vaddr":6442579724,"@id":"CDXGISwapChain::ResizeWindow"}
+{"/rva":550504,"/size":0,"/vaddr":6443001448,"@id":"IDXGIOutput_SetDisplaySurface_Stop"}
+{"/rva":550248,"/size":0,"/vaddr":6443001192,"@id":"IDXGISwapChain_GetDesc_Stop"}
 {"/rva":684392,"/size":0,"/vaddr":6443135336,"@id":"__imp_RegisterHotKey"}
 {"/procedure_size":16,"/rva":453882,"/size":16,"/vaddr":6442904826,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$2"}
-{"/procedure_size":15,"/rva":167408,"/size":15,"/vaddr":6442618352,"@id":"`dynamic atexit destructor for 'std::_Error_objects<int>::_Generic_object''"}
-{"/rva":628400,"/size":0,"/vaddr":6443079344,"@id":"ext-ms-win-ntuser-window-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/procedure_size":15,"/rva":167536,"/size":15,"/vaddr":6442618480,"@id":"`dynamic atexit destructor for 'std::_Error_objects<int>::_Generic_object''"}
+{"/rva":628376,"/size":0,"/vaddr":6443079320,"@id":"ext-ms-win-ntuser-window-l1-1-0_NULL_THUNK_DATA_DLB"}

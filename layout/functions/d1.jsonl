@@ -4,8 +4,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":341280,"/size":36,"@id":"?DisconnectObject@FtmBase@WRL@Microsoft@@UEAAJK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":471196,"/size":312,"@id":"?EvaluatePathCandidate@@YA?AW4PATH_CANDIDATE_EVALUATION@@PEBD0PEA_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":54032,"/size":278,"@id":"?GetDesc@CDXGIBaseAdapter@@UEAAJPEAUDXGI_ADAPTER_DESC@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":155248,"/size":16,"@id":"?Release@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WJI@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":155376,"/size":16,"@id":"?Release@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WJI@EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":331408,"/size":160,"@id":"?SetGamma@CDXGIOutput@@IEAAJI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":283672,"/size":104,"@id":"McTemplateU0q"}
 {"/cfg_edges":[],"/instructions":[],"/rva":365019,"/size":12,"@id":"`CDXGIFactory::CreateOutputFromHandle'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":164023,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":164151,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$3"}

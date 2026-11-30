@@ -8,5 +8,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":443136,"/size":28,"@id":"?_Break@CComObjectRootBase@ATL@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":430208,"/size":132,"@id":"McTemplateU0pqt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":424680,"/size":220,"@id":"McTemplateU0pqtpppuq"}
-{"/cfg_edges":[],"/instructions":[],"/rva":145094,"/size":18,"@id":"__imp_load_OffsetRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":145222,"/size":18,"@id":"__imp_load_OffsetRect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":460375,"/size":41,"@id":"`CD3D12Device::CreateSurfaceInternalExtended'::`1'::dtor$3"}

@@ -4,9 +4,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":339708,"/size":60,"@id":"?Attach@?$CComPtrBase@UIDXGIResource@@@ATL@@QEAAXPEAUIDXGIResource@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":122880,"/size":45,"@id":"?DXGI_SDK_MSG@@YAXPEAVCDXGIFactory@@W4DXGI_Message_Id@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":278668,"/size":116,"@id":"?IsDesktopAccessible@CDXGIAdapter@@QEBAHI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":130672,"/size":550,"@id":"?PrepWin32AndReturnAddRefedOutput@CPrepWin32Sentinel@CDXGISwapChain@@AEAAXPEAVCDXGIOutput@@PEBUDXGI_MODE_DESC1@@PEAUCDXGIEnumeratedMode@@II_NPEAPEAV3@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":130800,"/size":550,"@id":"?PrepWin32AndReturnAddRefedOutput@CPrepWin32Sentinel@CDXGISwapChain@@AEAAXPEAVCDXGIOutput@@PEBUDXGI_MODE_DESC1@@PEAUCDXGIEnumeratedMode@@II_NPEAPEAV3@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":259440,"/size":16,"@id":"?RecordSRUMFeatureUsage@details@wil@@YAXIII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":155328,"/size":16,"@id":"?SetPrivateData@CDXGISwapChain@@WHI@EAAJAEBU_GUID@@IPEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":155456,"/size":16,"@id":"?SetPrivateData@CDXGISwapChain@@WHI@EAAJAEBU_GUID@@IPEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":420044,"/size":56,"@id":"?SyncIntervalToDDIFlipInterval@@YA?AW4D3DDDI_FLIPINTERVAL_TYPE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":334476,"/size":192,"@id":"?push_back@?$vector@UCDXGIEnumeratedMode@@V?$allocator@UCDXGIEnumeratedMode@@@std@@@std@@QEAAX$$QEAUCDXGIEnumeratedMode@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":453121,"/size":12,"@id":"`CUseCountedObject<CD3D12Resource>::CUseCountedObject<CD3D12Resource>'::`1'::dtor$0"}

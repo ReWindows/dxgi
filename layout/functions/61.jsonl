@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":288208,"/size":176,"@id":"??$StretchScanline@$0BI@$0FJ@@@YAXPEAEII0II@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":78640,"/size":496,"@id":"??0CDXGIFactory@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":151776,"/size":12,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$Implements@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$ITypedEventHandler@PEAVCompositorController@Core@Composition@UI@Windows@@PEAUIInspectable@@@Foundation@Windows@@VFtmBase@23@@23@@Details@WRL@Microsoft@@W7EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":151904,"/size":12,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$Implements@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$ITypedEventHandler@PEAVCompositorController@Core@Composition@UI@Windows@@PEAUIInspectable@@@Foundation@Windows@@VFtmBase@23@@23@@Details@WRL@Microsoft@@W7EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":341316,"/size":656,"@id":"?ETWRundown@CLazyModule@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":255224,"/size":248,"@id":"?GetContextAndNotifyFailure@ThreadFailureCallbackHolder@details@wil@@SAXPEAUFailureInfo@3@PEAD_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":274496,"/size":32,"@id":"?ReleaseLock@?$CLockedIndirectFactoryChild@VCDXGIOutput@@@@UEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":281828,"/size":192,"@id":"?_Reserve@?$vector@UCallbackRecord@CDestructionNotifier@@V?$allocator@UCallbackRecord@CDestructionNotifier@@@std@@@std@@IEAAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":143725,"/size":12,"@id":"_XcptFilter"}
-{"/cfg_edges":[],"/instructions":[],"/rva":160003,"/size":12,"@id":"`RetrieveKMTHandle'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":167552,"/size":12,"@id":"`dynamic atexit destructor for 'g_CompatStringCache''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":143853,"/size":12,"@id":"_XcptFilter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":160131,"/size":12,"@id":"`RetrieveKMTHandle'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":167680,"/size":12,"@id":"`dynamic atexit destructor for 'g_CompatStringCache''"}

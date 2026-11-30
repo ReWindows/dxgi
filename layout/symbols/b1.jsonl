@@ -2,23 +2,23 @@
 {"/rva":338056,"/size":40,"/vaddr":6442789000,"@id":"??0bad_alloc@std@@QEAA@AEBV01@@Z"}
 {"/rva":338096,"/size":64,"/vaddr":6442789040,"@id":"??0bad_alloc@std@@QEAA@XZ"}
 {"/rva":277580,"/size":12,"/vaddr":6442728524,"@id":"??1?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@QEAA@XZ"}
-{"/rva":554624,"/size":0,"/vaddr":6443005568,"@id":"??_C@_07OEMBLKFN@?4?4?4_DDA?$AA@"}
+{"/rva":554720,"/size":0,"/vaddr":6443005664,"@id":"??_C@_07OEMBLKFN@?4?4?4_DDA?$AA@"}
 {"/rva":512360,"/size":0,"/vaddr":6442963304,"@id":"??_C@_0BD@BIKEOMAO@D3DKMTMakeResident?$AA@"}
 {"/rva":509936,"/size":0,"/vaddr":6442960880,"@id":"??_C@_0BD@FIMFKKGN@D3DKMTOpenResource?$AA@"}
-{"/rva":513896,"/size":0,"/vaddr":6442964840,"@id":"??_C@_0BD@JHIHCGKP@no_protocol_option?$AA@"}
-{"/rva":516000,"/size":0,"/vaddr":6442966944,"@id":"??_C@_1EA@MAKNBBCG@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAg?$AAd?$AAi?$AA?9?$AAd?$AAc?$AA?9?$AAc?$AAr?$AAe?$AAa?$AAt?$AAe?$AA?9?$AAl?$AA1?$AA?9?$AA1?$AA?9?$AA0?$AA?$AA@"}
+{"/rva":513824,"/size":0,"/vaddr":6442964768,"@id":"??_C@_0BD@JHIHCGKP@no_protocol_option?$AA@"}
+{"/rva":515936,"/size":0,"/vaddr":6442966880,"@id":"??_C@_1EA@MAKNBBCG@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAg?$AAd?$AAi?$AA?9?$AAd?$AAc?$AA?9?$AAc?$AAr?$AAe?$AAa?$AAt?$AAe?$AA?9?$AAl?$AA1?$AA?9?$AA1?$AA?9?$AA0?$AA?$AA@"}
 {"/rva":270832,"/size":80,"/vaddr":6442721776,"@id":"?GetFrameMoveRects@CDXGIOutputDuplication@@UEAAJIPEAUDXGI_OUTDUPL_MOVE_RECT@@PEAI@Z"}
-{"/rva":140500,"/size":28,"/vaddr":6442591444,"@id":"?HasTransparency@@YA_NW4DXGI_ALPHA_MODE@@@Z"}
+{"/rva":140628,"/size":28,"/vaddr":6442591572,"@id":"?HasTransparency@@YA_NW4DXGI_ALPHA_MODE@@@Z"}
 {"/rva":282020,"/size":192,"/vaddr":6442732964,"@id":"?_Reserve@?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@IEAAX_K@Z"}
 {"/rva":492784,"/size":0,"/vaddr":6442943728,"@id":"?_entries@?1??_GetEntries@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter4@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B"}
 {"/rva":495872,"/size":0,"/vaddr":6442946816,"@id":"?_entries@?1??_GetEntries@CDXGISwapChainDWMLegacy@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B"}
 {"/rva":651072,"/size":0,"/vaddr":6443102016,"@id":"?id@?$num_put@GV?$back_insert_iterator@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@std@@@std@@2V0locale@2@A"}
 {"/rva":502192,"/size":0,"/vaddr":6442953136,"@id":"__imp__purecall"}
-{"/rva":517888,"/size":0,"/vaddr":6442968832,"@id":"__sz_api_ms_win_rtcore_ntuser_private_l1_1_7_dll"}
-{"/rva":517504,"/size":0,"/vaddr":6442968448,"@id":"__sz_ext_ms_win_ntuser_private_l1_1_1_dll"}
-{"/procedure_size":12,"/rva":158164,"/size":12,"/vaddr":6442609108,"@id":"`CDXGIFactory::CreateSwapChainValidate'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":166147,"/size":12,"/vaddr":6442617091,"@id":"`CDXGIOutput::TakeOwnershipImpl'::`1'::dtor$0"}
-{"/procedure_size":19,"/rva":164439,"/size":19,"/vaddr":6442615383,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$17"}
-{"/procedure_size":19,"/rva":163386,"/size":19,"/vaddr":6442614330,"@id":"`CLazyModule::CLazyModule'::`1'::dtor$3"}
-{"/procedure_size":35,"/rva":160291,"/size":35,"/vaddr":6442611235,"@id":"`std::_Tree<std::_Tmap_traits<_LUID,int,std::less<_LUID>,std::allocator<std::pair<_LUID const ,int> >,0> >::_Insert_hint<std::pair<_LUID const ,int> & __ptr64,std::_Tree_node<std::pair<_LUID const ,int>,void * __ptr64> * __ptr64>'::`1'::catch$0"}
+{"/rva":517824,"/size":0,"/vaddr":6442968768,"@id":"__sz_api_ms_win_rtcore_ntuser_private_l1_1_7_dll"}
+{"/rva":517440,"/size":0,"/vaddr":6442968384,"@id":"__sz_ext_ms_win_ntuser_private_l1_1_1_dll"}
+{"/procedure_size":12,"/rva":158292,"/size":12,"/vaddr":6442609236,"@id":"`CDXGIFactory::CreateSwapChainValidate'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":166275,"/size":12,"/vaddr":6442617219,"@id":"`CDXGIOutput::TakeOwnershipImpl'::`1'::dtor$0"}
+{"/procedure_size":19,"/rva":164567,"/size":19,"/vaddr":6442615511,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$17"}
+{"/procedure_size":19,"/rva":163514,"/size":19,"/vaddr":6442614458,"@id":"`CLazyModule::CLazyModule'::`1'::dtor$3"}
+{"/procedure_size":35,"/rva":160419,"/size":35,"/vaddr":6442611363,"@id":"`std::_Tree<std::_Tmap_traits<_LUID,int,std::less<_LUID>,std::allocator<std::pair<_LUID const ,int> >,0> >::_Insert_hint<std::pair<_LUID const ,int> & __ptr64,std::_Tree_node<std::pair<_LUID const ,int>,void * __ptr64> * __ptr64>'::`1'::catch$0"}
 {"/rva":500760,"/size":0,"/vaddr":6442951704,"@id":"api-ms-win-core-errorhandling-l1-1-2_NULL_THUNK_DATA"}

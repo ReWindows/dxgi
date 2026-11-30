@@ -2,7 +2,7 @@
 {"/rva":267104,"/size":0,"/vaddr":6442718048,"@id":"??1?$CComPtr@UIDXGIIndirectSwapChain@@@ATL@@QEAA@XZ"}
 {"/rva":471704,"/size":24,"/vaddr":6442922648,"@id":"??1CRegistryWatcher@@QEAA@XZ"}
 {"/rva":510808,"/size":0,"/vaddr":6442961752,"@id":"??_C@_0BP@GCDLJBNC@D3DKMTPresentMultiPlaneOverlay?$AA@"}
-{"/rva":559336,"/size":0,"/vaddr":6443010280,"@id":"??_C@_1DO@FGKBOGGE@?$AAI?$AAn?$AAt?$AAe?$AAr?$AAn?$AAa?$AAl?$AA?5?$AAD?$AAX?$AAG?$AAI?$AA?5?$AAC?$AAo?$AAm?$AAm?$AAa?$AAn?$AAd?$AAA?$AAl?$AAl?$AAo?$AAc?$AAa?$AAt?$AAo?$AAr?$AA?$AA@"}
+{"/rva":559352,"/size":0,"/vaddr":6443010296,"@id":"??_C@_1DO@FGKBOGGE@?$AAI?$AAn?$AAt?$AAe?$AAr?$AAn?$AAa?$AAl?$AA?5?$AAD?$AAX?$AAG?$AAI?$AA?5?$AAC?$AAo?$AAm?$AAm?$AAa?$AAn?$AAd?$AAA?$AAl?$AAl?$AAo?$AAc?$AAa?$AAt?$AAo?$AAr?$AA?$AA@"}
 {"/rva":117488,"/size":16,"/vaddr":6442568432,"@id":"?AddRef@?$CDXGIIUnknownNotifier@XVCDXGIOutput@@@@UEAAKXZ"}
 {"/rva":385568,"/size":97,"/vaddr":6442836512,"@id":"?AddUse@?$unique_usecntptr@UIDXGIResource@@@@AEAAXPEAUIDXGIResource@@@Z"}
 {"/rva":118208,"/size":0,"/vaddr":6442569152,"@id":"?GetEvictionPriority@CD3D12Resource@@UEAAJPEAI@Z"}
@@ -15,7 +15,7 @@
 {"/rva":39808,"/size":160,"/vaddr":6442490752,"@id":"CreateDXGIFactory"}
 {"/rva":501792,"/size":0,"/vaddr":6442952736,"@id":"__imp_GetCurrentDpiInfo"}
 {"/rva":500752,"/size":0,"/vaddr":6442951696,"@id":"__imp_RaiseFailFastException"}
-{"/procedure_size":12,"/rva":165084,"/size":12,"/vaddr":6442616028,"@id":"`AdapterEnumWnfCallback'::`1'::dtor$2"}
+{"/procedure_size":12,"/rva":165212,"/size":12,"/vaddr":6442616156,"@id":"`AdapterEnumWnfCallback'::`1'::dtor$2"}
 {"/procedure_size":12,"/rva":403393,"/size":12,"/vaddr":6442854337,"@id":"`CDXGISwapChain::OnPrintScreen'::`1'::dtor$0"}
 {"/procedure_size":135,"/rva":300296,"/size":135,"/vaddr":6442751240,"@id":"std::remove_if<std::_Vector_iterator<std::_Vector_val<std::_Simple_types<CDXGIEnumeratedMode> > >,<lambda_bec204ad8990658612c367a265bb9869> >"}
 {"/procedure_size":71,"/rva":31252,"/size":71,"/vaddr":6442482196,"@id":"wil_details_StagingConfig_AreAnyFeaturesConfigured"}

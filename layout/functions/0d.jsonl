@@ -9,5 +9,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":62388,"/size":323,"@id":"?UnbindFromDwm@CDXGISwapChain@@QEAAX_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":333532,"/size":209,"@id":"?_Reallocate@?$vector@UCDXGIEnumeratedMode@@V?$allocator@UCDXGIEnumeratedMode@@@std@@@std@@IEAAX_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":368353,"/size":12,"@id":"`CDXGIFactory::CreateSwapChainForHwndImpl'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":166309,"/size":41,"@id":"`CDXGISwapChain::GetContainingOutputImpl'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":158406,"/size":12,"@id":"`wil::details_abi::RawUsageIndex::Iterate'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":166437,"/size":41,"@id":"`CDXGISwapChain::GetContainingOutputImpl'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":158534,"/size":12,"@id":"`wil::details_abi::RawUsageIndex::Iterate'::`1'::dtor$0"}

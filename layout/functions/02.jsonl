@@ -5,13 +5,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":383496,"/size":108,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAB@@@V?$Valid@$0IHKAAAI@@@V?$Valid@$0IIHKAAAF@@@V?$Valid@$0IIHGABHM@@@V?$Valid@$0IIHLAAAC@@@V?$Valid@$0IIHKAACC@@@V?$Valid@$0IIHGAIGK@@@V?$Valid@$0IIHGAIHK@@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@@@VDXGIContractHrBase@@@@QEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":305296,"/size":140,"@id":"??_ECSourceBitsExistingDXGISurface@@UEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":305600,"/size":64,"@id":"?CheckOverlayColorSpaceSupport@CDXGIHMDEmulatedOutput@@UEAAJW4DXGI_FORMAT@@W4DXGI_COLOR_SPACE_TYPE@@PEAUIUnknown@@PEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":140592,"/size":84,"@id":"?Construct@?$manually_managed_shutdown_aware_object@VEnabledStateManager@details@wil@@@wil@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":140720,"/size":84,"@id":"?Construct@?$manually_managed_shutdown_aware_object@VEnabledStateManager@details@wil@@@wil@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":316560,"/size":112,"@id":"?DestroyAllDuplicateOutputKernelContexts@CDXGIOutput@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":13116,"/size":220,"@id":"?LogCreateSwapChainForCompositionSurfaceHandleEvent@CDXGITelemetryHelper@@QEAAXPEAVCDXGIAdapter@@PEAUIUnknown@@PEBUDXGI_SWAP_CHAIN_DESC1@@PEAPEAUIDXGISwapChain1@@J@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10864,"/size":58,"@id":"?QIDecode@CDXGISwapChain@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":24640,"/size":96,"@id":"?Release@CPublicUseCountWatcher@@UEAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":13336,"/size":171,"@id":"?ValidateSwapChainSource@CDXGIFactory@@QEAAJPEAUIUnknown@@PEAUSWAP_CHAIN_CREATION_SOURCE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":145431,"/size":18,"@id":"__imp_load_ChangeDisplaySettingsExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":145559,"/size":18,"@id":"__imp_load_ChangeDisplaySettingsExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":397251,"/size":12,"@id":"`CDXGISwapChain::FlipHybridPrimary'::`1'::dtor$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":358225,"/size":23,"@id":"`std::_Uninit_copy<SOutputDesc * __ptr64,SOutputDesc * __ptr64,std::allocator<SOutputDesc> >'::`1'::catch$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":277238,"/size":23,"@id":"`std::_Uninit_move<CDestructionNotifier::CallbackRecord * __ptr64,CDestructionNotifier::CallbackRecord * __ptr64,std::allocator<CDestructionNotifier::CallbackRecord>,CDestructionNotifier::CallbackRecord>'::`1'::catch$0"}

@@ -2,5 +2,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":305184,"/size":112,"@id":"??_ECSourceBitsDIBSection@@UEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":117488,"/size":16,"@id":"?AddRef@?$CDXGIIUnknownNotifier@VCDXGISwapChain@@VCDXGIFactory@@@@UEAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":264752,"/size":88,"@id":"?reset@?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAX$0A@$$T@details@wil@@@details@wil@@QEAAXPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":143988,"/size":219,"@id":"__security_init_cookie"}
-{"/cfg_edges":[],"/instructions":[],"/rva":157799,"/size":24,"@id":"`QueryUserGPUPreferenceForCurrentProcessImpl'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":144116,"/size":219,"@id":"__security_init_cookie"}
+{"/cfg_edges":[],"/instructions":[],"/rva":157927,"/size":24,"@id":"`QueryUserGPUPreferenceForCurrentProcessImpl'::`1'::dtor$0"}

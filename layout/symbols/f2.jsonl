@@ -7,12 +7,12 @@
 {"/rva":12736,"/size":0,"/vaddr":6442463680,"@id":"?CreateSwapChainForCompositionSurfaceHandle@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAXPEBUDXGI_SWAP_CHAIN_DESC1@@PEAUIDXGIOutput@@PEAPEAUIDXGISwapChain1@@@Z"}
 {"/rva":19056,"/size":0,"/vaddr":6442470000,"@id":"?FlipPresentToDWM@CDXGISwapChain@@IEAAJPEBU?$SPresentArgsCore@UCDXGISwapChainWrapper@@@@IIAEAIIPEBUtagRECT@@PEBUDXGI_SCROLL_RECT@@AEBUDXGI_INTERNAL_CONTENT_PROTECTION@@@Z"}
 {"/rva":333328,"/size":204,"/vaddr":6442784272,"@id":"?WaitForVBlankOrObjects@CDXGIOutput@@UEAAJIPEBQEAX@Z"}
-{"/rva":125328,"/size":184,"/vaddr":6442576272,"@id":"?_Reallocate@?$vector@UDISPLAYCONFIG_MODE_INFO@@V?$allocator@UDISPLAYCONFIG_MODE_INFO@@@std@@@std@@IEAAX_K@Z"}
+{"/rva":125456,"/size":184,"/vaddr":6442576400,"@id":"?_Reallocate@?$vector@UDISPLAYCONFIG_MODE_INFO@@V?$allocator@UDISPLAYCONFIG_MODE_INFO@@@std@@@std@@IEAAX_K@Z"}
 {"/rva":651184,"/size":0,"/vaddr":6443102128,"@id":"?g_bCompatStringExists@@3HA"}
 {"/procedure_size":1448,"/rva":60728,"/size":1448,"/vaddr":6442511672,"@id":"CDXGISwapChain::BindToDwm"}
-{"/rva":555400,"/size":0,"/vaddr":6443006344,"@id":"_GUID_25483823_cd46_4c7d_86ca_47aa95b837bd"}
+{"/rva":555496,"/size":0,"/vaddr":6443006440,"@id":"_GUID_25483823_cd46_4c7d_86ca_47aa95b837bd"}
 {"/rva":685096,"/size":0,"/vaddr":6443136040,"@id":"__imp_GetDisplayConfigBufferSizes"}
-{"/procedure_size":12,"/rva":159544,"/size":12,"/vaddr":6442610488,"@id":"`CDXGIFactory::GetDeviceAdapter'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":159672,"/size":12,"/vaddr":6442610616,"@id":"`CDXGIFactory::GetDeviceAdapter'::`1'::dtor$0"}
 {"/procedure_size":12,"/rva":332471,"/size":12,"/vaddr":6442783415,"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIFactory7>::SetPrivateDataHelper'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":163552,"/size":12,"/vaddr":6442614496,"@id":"`CDXGISwapChain::PresentImpl'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":163680,"/size":12,"/vaddr":6442614624,"@id":"`CDXGISwapChain::PresentImpl'::`1'::dtor$0"}
 {"/rva":502448,"/size":0,"/vaddr":6442953392,"@id":"ntdll_NULL_THUNK_DATA"}

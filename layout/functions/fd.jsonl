@@ -9,12 +9,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":32752,"/size":71,"@id":"?RetrieveUsageUnderLock@FeatureStateData@details_abi@wil@@AEAAXAEAUUsageIndexes@23@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":25248,"/size":32,"@id":"?TakeLock@?$CLockedIndirectFactoryChild@VCDXGIAdapter@@@@UEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":420764,"/size":404,"@id":"?TransitionBackBuffer0ForProtection@CDXGISwapChain@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":144641,"/size":19,"@id":"__imp_load_DwmpDxUpdateWindowSharedSurface"}
-{"/cfg_edges":[],"/instructions":[],"/rva":145040,"/size":18,"@id":"__imp_load_EqualRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":161392,"/size":19,"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$9"}
+{"/cfg_edges":[],"/instructions":[],"/rva":144769,"/size":19,"@id":"__imp_load_DwmpDxUpdateWindowSharedSurface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":145168,"/size":18,"@id":"__imp_load_EqualRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":161520,"/size":19,"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$9"}
 {"/cfg_edges":[],"/instructions":[],"/rva":365043,"/size":51,"@id":"`CDXGIFactory::CreateOutputFromHandle'::`1'::catch$6"}
-{"/cfg_edges":[],"/instructions":[],"/rva":162948,"/size":12,"@id":"`CDXGIFactory::FinalRelease'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":163076,"/size":12,"@id":"`CDXGIFactory::FinalRelease'::`1'::dtor$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":319177,"/size":12,"@id":"`CDXGIOutput::FindClosestMatchingMode'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":167424,"/size":15,"@id":"`dynamic atexit destructor for 'std::_Error_objects<int>::_Iostream_object''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":167552,"/size":15,"@id":"`dynamic atexit destructor for 'std::_Error_objects<int>::_Iostream_object''"}
 {"/cfg_edges":[],"/instructions":[],"/rva":299759,"/size":23,"@id":"`std::_Uninit_move<CDXGIEnumeratedMode * __ptr64,CDXGIEnumeratedMode * __ptr64,std::allocator<CDXGIEnumeratedMode>,CDXGIEnumeratedMode>'::`1'::catch$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":444773,"/size":32,"@id":"`std::vector<IDXGIResource * __ptr64,std::allocator<IDXGIResource * __ptr64> >::resize'::`1'::catch$0"}

@@ -21,4 +21,4 @@
 {"/rva":500736,"/size":0,"/vaddr":6442951680,"@id":"__imp_UnhandledExceptionFilter"}
 {"/procedure_size":27,"/rva":465160,"/size":27,"/vaddr":6442916104,"@id":"`CD3D12Device::OpenFence'::`1'::catch$5"}
 {"/procedure_size":12,"/rva":350348,"/size":12,"/vaddr":6442801292,"@id":"`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$10"}
-{"/procedure_size":35,"/rva":162016,"/size":35,"/vaddr":6442612960,"@id":"`std::vector<SOutputDesc,std::allocator<SOutputDesc> >::_Insert_n'::`1'::catch$0"}
+{"/procedure_size":35,"/rva":162144,"/size":35,"/vaddr":6442613088,"@id":"`std::vector<SOutputDesc,std::allocator<SOutputDesc> >::_Insert_n'::`1'::catch$0"}

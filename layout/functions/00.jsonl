@@ -3,5 +3,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":118304,"/size":16,"@id":"?GetDDIHandle@CD3D12Resource@@UEAAJPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":433152,"/size":144,"@id":"?UnregisterVideoMemoryBudgetChangeNotification@CDXGIAdapter@@UEAAXK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":14368,"/size":108,"@id":"_TlgEnableCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":149808,"/size":139,"@id":"__imp_load_SetRestrictedErrorInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149936,"/size":139,"@id":"__imp_load_SetRestrictedErrorInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":269781,"/size":98,"@id":"`CDXGIOutputDuplication::AcquireNextFrame'::`1'::catch$25"}

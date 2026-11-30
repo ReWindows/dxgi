@@ -4,23 +4,23 @@
 {"/rva":338204,"/size":0,"/vaddr":6442789148,"@id":"??1?$ComPtr@UICompositionBrush@Composition@UI@Windows@@@WRL@Microsoft@@QEAA@XZ"}
 {"/rva":338216,"/size":88,"/vaddr":6442789160,"@id":"??1?$list@PEAVCDXGISwapChain@@V?$allocator@PEAVCDXGISwapChain@@@std@@@std@@QEAA@XZ"}
 {"/rva":277592,"/size":0,"/vaddr":6442728536,"@id":"??1CDXGIHMDEmulatedOutput@@QEAA@XZ"}
-{"/rva":555208,"/size":0,"/vaddr":6443006152,"@id":"??_C@_0BM@DLMFPGCO@DList?5query?5returned?5false?4?$AA@"}
+{"/rva":555304,"/size":0,"/vaddr":6443006248,"@id":"??_C@_0BM@DLMFPGCO@DList?5query?5returned?5false?4?$AA@"}
 {"/rva":510976,"/size":0,"/vaddr":6442961920,"@id":"??_C@_0BP@HCMJMLEA@D3DKMTUnpinDirectFlipResources?$AA@"}
 {"/rva":508752,"/size":0,"/vaddr":6442959696,"@id":"??_C@_0CD@BFMAEDII@D3DKMTChangeVideoMemoryReservati@"}
 {"/rva":97772,"/size":0,"/vaddr":6442548716,"@id":"?ClearAdapters@CDXGIFactory@@AEAAXP6AJPEBU_D3DKMT_CLOSEADAPTER@@@Z@Z"}
 {"/rva":470320,"/size":80,"/vaddr":6442921264,"@id":"?CreateSharedHandle@CD3D12Resource@@UEAAJPEBU_SECURITY_ATTRIBUTES@@KPEBGPEAPEAX@Z"}
-{"/rva":151788,"/size":190,"/vaddr":6442602732,"@id":"?FindGameConfigFromStoreAndFeatures@@YA?AUDxgGameConfig@@XZ"}
+{"/rva":151916,"/size":190,"/vaddr":6442602860,"@id":"?FindGameConfigFromStoreAndFeatures@@YA?AUDxgGameConfig@@XZ"}
 {"/rva":21440,"/size":0,"/vaddr":6442472384,"@id":"?FlipPresentCore@?$CFlipPresentToDWM@UCDXGISwapChainWrapper@@@@QEAAJXZ"}
-{"/rva":155056,"/size":16,"/vaddr":6442606000,"@id":"?Release@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WJA@EAAKXZ"}
-{"/rva":155136,"/size":16,"/vaddr":6442606080,"@id":"?Release@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@WBA@EAAKXZ"}
-{"/rva":155152,"/size":16,"/vaddr":6442606096,"@id":"?Release@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@W7EAAKXZ"}
-{"/rva":133460,"/size":104,"/vaddr":6442584404,"@id":"?SetPrimarySurfacePrivateData@@YAXPEAUIDXGIResource@@IAEBVCDDI_PRIMARY_DESC@@@Z"}
+{"/rva":155184,"/size":16,"/vaddr":6442606128,"@id":"?Release@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WJA@EAAKXZ"}
+{"/rva":155264,"/size":16,"/vaddr":6442606208,"@id":"?Release@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@WBA@EAAKXZ"}
+{"/rva":155280,"/size":16,"/vaddr":6442606224,"@id":"?Release@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@W7EAAKXZ"}
+{"/rva":133588,"/size":104,"/vaddr":6442584532,"@id":"?SetPrimarySurfacePrivateData@@YAXPEAUIDXGIResource@@IAEBVCDDI_PRIMARY_DESC@@@Z"}
 {"/rva":36004,"/size":0,"/vaddr":6442486948,"@id":"?SetPrivateDataHelper@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter4@@@@IEAAJAEBU_GUID@@IPEBXI@Z"}
 {"/rva":494800,"/size":0,"/vaddr":6442945744,"@id":"?_entries@?1??_GetEntries@CDXGIAdapter@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B"}
 {"/procedure_size":120,"/rva":26384,"/size":120,"/vaddr":6442477328,"@id":"ApplyCompatResolutionQuirking"}
 {"/rva":684712,"/size":0,"/vaddr":6443135656,"@id":"__imp_GetWindowInfo"}
-{"/rva":516480,"/size":0,"/vaddr":6442967424,"@id":"__sz_ext_ms_win_ntuser_message_l1_1_0_dll"}
-{"/rva":145142,"/size":0,"/vaddr":6442596086,"@id":"__tailMerge_ext_ms_win_rtcore_ntuser_sysparams_l1_1_0_dll"}
-{"/procedure_size":12,"/rva":161074,"/size":12,"/vaddr":6442612018,"@id":"`ATL::CComObject<CDXGIFactory>::CComObject<CDXGIFactory>'::`1'::dtor$0"}
+{"/rva":516416,"/size":0,"/vaddr":6442967360,"@id":"__sz_ext_ms_win_ntuser_message_l1_1_0_dll"}
+{"/rva":145270,"/size":0,"/vaddr":6442596214,"@id":"__tailMerge_ext_ms_win_rtcore_ntuser_sysparams_l1_1_0_dll"}
+{"/procedure_size":12,"/rva":161202,"/size":12,"/vaddr":6442612146,"@id":"`ATL::CComObject<CDXGIFactory>::CComObject<CDXGIFactory>'::`1'::dtor$0"}
 {"/procedure_size":12,"/rva":350252,"/size":12,"/vaddr":6442801196,"@id":"`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$0"}
-{"/procedure_size":5,"/rva":167664,"/size":5,"/vaddr":6442618608,"@id":"`dynamic atexit destructor for 'ProxyWindowClass''"}
+{"/procedure_size":5,"/rva":167792,"/size":5,"/vaddr":6442618736,"@id":"`dynamic atexit destructor for 'ProxyWindowClass''"}

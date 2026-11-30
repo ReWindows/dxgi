@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":301896,"/size":232,"@id":"??0CETWEvent_IDXGIOutput_GetGammaControl@@QEAA@PEAXPEBUDXGI_GAMMA_CONTROL@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":117056,"/size":32,"@id":"?AddRef@?$CComObject@VCDXGIAdapter@@@ATL@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":154016,"/size":16,"@id":"?GetLastPresentCount@CDXGISwapChain@@WHI@EAAJPEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":154592,"/size":16,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":154144,"/size":16,"@id":"?GetLastPresentCount@CDXGISwapChain@@WHI@EAAJPEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":154720,"/size":16,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":421572,"/size":716,"@id":"?UpdateDirectScanoutEligibilityInfo@CDXGISwapChain@@IEAAXUtagRECT@@W4DXGI_MODE_ROTATION@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":140968,"/size":48,"@id":"?_Syserror_map@std@@YAPEBDH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":161610,"/size":86,"@id":"`CDXGIFactory::SampleAdaptersWorker'::`1'::catch$8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":157888,"/size":12,"@id":"`CDXGISwapChain::GetFrameStatisticsCore'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":158848,"/size":32,"@id":"`std::_List_buy<std::pair<SGuid const ,CPrivateData>,std::allocator<std::pair<SGuid const ,CPrivateData> > >::_Buynode<std::pair<_GUID,CPrivateData> >'::`1'::catch$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":141096,"/size":48,"@id":"?_Syserror_map@std@@YAPEBDH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":161738,"/size":86,"@id":"`CDXGIFactory::SampleAdaptersWorker'::`1'::catch$8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":158016,"/size":12,"@id":"`CDXGISwapChain::GetFrameStatisticsCore'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":158976,"/size":32,"@id":"`std::_List_buy<std::pair<SGuid const ,CPrivateData>,std::allocator<std::pair<SGuid const ,CPrivateData> > >::_Buynode<std::pair<_GUID,CPrivateData> >'::`1'::catch$2"}

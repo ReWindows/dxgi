@@ -5,10 +5,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":111884,"/size":19,"@id":"?IsSoftware@SAdapterDesc@@QEBA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":117232,"/size":16,"@id":"?RetireUsage@CDXGIBaseAdapter@@UEAAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":383132,"/size":57,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,`CDXGISwapChain::GetLastPresentCount'::`2'::SAPIETWHelper>::operator="}
-{"/cfg_edges":[],"/instructions":[],"/rva":149011,"/size":139,"@id":"__imp_load_GetProcessDpiAwarenessInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149139,"/size":139,"@id":"__imp_load_GetProcessDpiAwarenessInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":461560,"/size":12,"@id":"`CD3D12Device::GetAdapterKernelHandle'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":465377,"/size":37,"@id":"`CD3D12Device::OpenSharedResource1'::`1'::catch$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":158568,"/size":12,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIAdapter4>::SetPrivateDataHelper'::`1'::dtor$6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":158696,"/size":12,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIAdapter4>::SetPrivateDataHelper'::`1'::dtor$6"}
 {"/cfg_edges":[],"/instructions":[],"/rva":350288,"/size":12,"@id":"`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$5"}
-{"/cfg_edges":[],"/instructions":[],"/rva":160096,"/size":32,"@id":"`std::_List_alloc<0,std::_List_base_types<CDXGIAdapter * __ptr64,std::allocator<CDXGIAdapter * __ptr64> > >::_Buynode0'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":160224,"/size":32,"@id":"`std::_List_alloc<0,std::_List_base_types<CDXGIAdapter * __ptr64,std::allocator<CDXGIAdapter * __ptr64> > >::_Buynode0'::`1'::catch$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":351153,"/size":32,"@id":"`std::vector<CDXGIFactory * __ptr64,std::allocator<CDXGIFactory * __ptr64> >::_Reallocate'::`1'::catch$0"}

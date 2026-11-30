@@ -4,4 +4,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":279104,"/size":160,"@id":"?RegisterDestructionCallback@CDestructionNotifier@@UEAAJP6AXPEAX@Z0PEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":42384,"/size":24,"@id":"?ReleaseLock@CLockedFactoryChild@@UEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":437244,"/size":27,"@id":"`ATL::CComObject<CDXGILightweightDevice>::CreateInstance'::`1'::catch$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":162930,"/size":12,"@id":"`CDXGIFactory::FinalRelease'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":163058,"/size":12,"@id":"`CDXGIFactory::FinalRelease'::`1'::dtor$0"}

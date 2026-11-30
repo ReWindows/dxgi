@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":286168,"/size":136,"@id":"??$StretchScanline@$09$09@@YAXPEAEII0II@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":338628,"/size":32,"@id":"??1CWriterLock@CSRWLock@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":152624,"/size":16,"@id":"?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WKA@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":152752,"/size":16,"@id":"?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WKA@EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":31856,"/size":164,"@id":"?EnsureSubscribedToStateChangesUnderLock@FeatureStateManager@details@wil@@CAXAEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU__WIL__WNF_USER_SUBSCRIPTION@@P6AXPEAU1@@Z$1?UnsubscribeWilWnf@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@$0A@$$T@details@wil@@@details@wil@@@3@U__WIL__WNF_STATE_NAME@@PEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":154352,"/size":16,"@id":"?QueryInterface@?$CComObject@VCDXGIFactory@@@ATL@@WLI@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":154544,"/size":16,"@id":"?QueryInterface@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WKA@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":154480,"/size":16,"@id":"?QueryInterface@?$CComObject@VCDXGIFactory@@@ATL@@WLI@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":154672,"/size":16,"@id":"?QueryInterface@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WKA@EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":468720,"/size":260,"@id":"?ReturnCreatedResource@CD3D12Device@@AEAAJJPEAUIUnknown@@PEAUIDXGISwapChainInternal@@PEAUIUseCounted2@@_NAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":281088,"/size":48,"@id":"?SetPrivateDataInterface@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput6@@@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":411495,"/size":12,"@id":"`CDXGISwapChain::ReleaseUseBuffer'::`1'::dtor$0"}

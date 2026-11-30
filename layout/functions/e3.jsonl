@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":286896,"/size":148,"@id":"??$StretchScanline@$09$0FH@@@YAXPEAEII0II@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":18704,"/size":343,"@id":"?Present@CDXGISwapChain@@UEAAJII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":155840,"/size":16,"@id":"?Release@?$CUseCountedObject@VCD3D12Resource@@@@W7EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":155968,"/size":16,"@id":"?Release@?$CUseCountedObject@VCD3D12Resource@@@@W7EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":117920,"/size":16,"@id":"?_GetEntries@?$CDXGIUseCountedDeviceSubObjectImpl@UIDXGISwapChain4@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":25344,"/size":234,"@id":"?lower_bound@?$_Hash@V?$_Umap_traits@USGuid@@VCPrivateData@@V?$_Uhash_compare@USGuid@@V?$hash@USGuid@@@std@@U?$equal_to@USGuid@@@3@@std@@V?$allocator@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@4@$0A@@std@@@std@@QEAA?AV?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@2@AEBUSGuid@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":166869,"/size":102,"@id":"__DllMainCRTStartup$filt$6"}
-{"/cfg_edges":[],"/instructions":[],"/rva":146822,"/size":18,"@id":"__imp_load_SetRectRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":158635,"/size":37,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIAdapter4>::SetPrivateDataHelper'::`1'::catch$14"}
+{"/cfg_edges":[],"/instructions":[],"/rva":166997,"/size":102,"@id":"__DllMainCRTStartup$filt$6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":146950,"/size":18,"@id":"__imp_load_SetRectRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":158763,"/size":37,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIAdapter4>::SetPrivateDataHelper'::`1'::catch$14"}

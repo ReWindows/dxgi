@@ -8,9 +8,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":281280,"/size":176,"@id":"?UnregisterDestructionCallback@CDestructionNotifier@@UEAAJI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":117360,"/size":16,"@id":"?_GetEntries@?$CDXGIDeviceSubObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter4@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":337244,"/size":121,"@id":"Microsoft::WRL::Details::DelegateArgTraits<long (__cdecl Windows::Foundation::ITypedEventHandler_impl<Windows::Foundation::Internal::AggregateType<Windows::UI::Composition::Core::CompositorController * __ptr64,Windows::UI::Composition::Core::ICompositorController * __ptr64>,IInspectable * __ptr64>::*)(Windows::UI::Composition::Core::ICompositorController * __ptr64,IInspectable * __ptr64) __ptr64>::DelegateInvokeHelper<Microsoft::WRL::Implements<Microsoft::WRL::RuntimeClassFlags<2>,Windows::Foundation::ITypedEventHandler<Windows::UI::Composition::Core::CompositorController * __ptr64,IInspectable * __ptr64>,Microsoft::WRL::FtmBase>,<lambda_72679b7fa6259225fd816e3b814ae44b> & __ptr64,-1,Windows::UI::Composition::Core::ICompositorController * __ptr64,IInspectable * __ptr64>::DelegateInvokeHelper<Microsoft::WRL::Implements<Microsoft::WRL::RuntimeClassFlags<2>,Windows::Foundation::ITypedEventHandler<Windows::UI::Composition::Core::CompositorController * __ptr64,IInspectable * __ptr64>,Microsoft::WRL::FtmBase>,<lambda_72679b7fa6259225fd816e3b814ae44b> & __ptr64,-1,Windows::UI::Composition::Core::ICompositorController * __ptr64,IInspectable * __ptr64>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":147938,"/size":18,"@id":"__imp_load_SetWindowsHookExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":158128,"/size":12,"@id":"`CDXGIAdapter::EnumOutputsImpl'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":160656,"/size":27,"@id":"`CDXGIFactory::FinalConstruct'::`1'::catch$6"}
-{"/cfg_edges":[],"/instructions":[],"/rva":164938,"/size":37,"@id":"`CDXGIOutput::CheckOverlayColorSpaceSupport'::`1'::catch$4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":152002,"/size":51,"@id":"`FindGameConfigFromStoreAndFeatures'::`1'::catch$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":148066,"/size":18,"@id":"__imp_load_SetWindowsHookExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":158256,"/size":12,"@id":"`CDXGIAdapter::EnumOutputsImpl'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":160784,"/size":27,"@id":"`CDXGIFactory::FinalConstruct'::`1'::catch$6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":165066,"/size":37,"@id":"`CDXGIOutput::CheckOverlayColorSpaceSupport'::`1'::catch$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":152130,"/size":51,"@id":"`FindGameConfigFromStoreAndFeatures'::`1'::catch$4"}
 {"/cfg_edges":[],"/instructions":[],"/rva":444961,"/size":32,"@id":"`std::vector<ATL::CComPtr<IDXGIResource>,std::allocator<ATL::CComPtr<IDXGIResource> > >::resize'::`1'::catch$0"}

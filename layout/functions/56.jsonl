@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":152592,"/size":16,"@id":"?AddRef@?$CComObject@VCDXGIAdapter@@@ATL@@WEHI@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":152832,"/size":16,"@id":"?AddRef@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WJA@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":152720,"/size":16,"@id":"?AddRef@?$CComObject@VCDXGIAdapter@@@ATL@@WEHI@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":152960,"/size":16,"@id":"?AddRef@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WJA@EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":306256,"/size":128,"@id":"?CloserDMF@?$CCloserDMF@$03@@UEBA_NAEBVCDXGIModeDesc@@0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":366032,"/size":304,"@id":"?CreateSwapChainDWM@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC1@@PEAUDXGI_SWAP_CHAIN_FULLSCREEN_DESC@@PEAUIDXGIOutput@@PEAPEAUIDXGISwapChainDWM@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":78112,"/size":290,"@id":"?GetAppCompatString@@YAHPEA_KPEAD_N@Z"}
@@ -7,7 +7,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":422664,"/size":264,"@id":"?UpdatePrintScreenHandling@CDXGISwapChain@@IEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":34828,"/size":172,"@id":"?Write@UsageIndexProperty@details_abi@wil@@QEBA_NAEAPEAEPEAE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":429744,"/size":464,"@id":"McTemplateU0ppqqqqqqqqqqqqqqqqq"}
-{"/cfg_edges":[],"/instructions":[],"/rva":148082,"/size":18,"@id":"__imp_load_GetForegroundWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":151328,"/size":32,"@id":"_guard_dispatch_icall_nop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":148210,"/size":18,"@id":"__imp_load_GetForegroundWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":151456,"/size":32,"@id":"_guard_dispatch_icall_nop"}
 {"/cfg_edges":[],"/instructions":[],"/rva":364297,"/size":12,"@id":"`CDXGIFactory::CreateIndirectSwapChainImpl'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":167319,"/size":47,"@id":"``eh vector copy constructor iterator''::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":167447,"/size":47,"@id":"``eh vector copy constructor iterator''::`1'::fin$0"}

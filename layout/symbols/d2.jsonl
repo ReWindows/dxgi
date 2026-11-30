@@ -3,7 +3,7 @@
 {"/rva":338204,"/size":0,"/vaddr":6442789148,"@id":"??1?$ComPtr@UIDCompositionVisual@@@WRL@Microsoft@@QEAA@XZ"}
 {"/rva":496728,"/size":0,"/vaddr":6442947672,"@id":"??_7CSourceBitsDIBSection@@6B@"}
 {"/rva":475288,"/size":0,"/vaddr":6442926232,"@id":"??_7_Generic_error_category@std@@6B@"}
-{"/rva":545112,"/size":0,"/vaddr":6442996056,"@id":"??_C@_0P@DBLMMNMO@ASTC_4X4_FLOAT?$AA@"}
+{"/rva":545208,"/size":0,"/vaddr":6442996152,"@id":"??_C@_0P@DBLMMNMO@ASTC_4X4_FLOAT?$AA@"}
 {"/rva":455872,"/size":0,"/vaddr":6442906816,"@id":"??_E?$CUseCountedObject@VCD3D12Resource@@@@UEAAPEAXI@Z"}
 {"/rva":71136,"/size":148,"/vaddr":6442522080,"@id":"?CreateDXGIFactoryActualImpl@@YAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":67952,"/size":0,"/vaddr":6442518896,"@id":"?FindAppRegKey@@YA_NPEBDPEADPEA_KPEA_N0I@Z"}
@@ -12,7 +12,7 @@
 {"/rva":56720,"/size":0,"/vaddr":6442507664,"@id":"?RetrieveKMTHandle@@YAIPEAUIUnknown@@@Z"}
 {"/procedure_size":205,"/rva":67552,"/size":205,"/vaddr":6442518496,"@id":"CreateDXGIFactoryActualImpl2"}
 {"/rva":638976,"/size":0,"/vaddr":6443089920,"@id":"DXGIEtwProviderGuid_Context"}
-{"/rva":623704,"/size":0,"/vaddr":6443074648,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_rtcore_ntuser_sysparams_l1_1_0_dll"}
+{"/rva":623680,"/size":0,"/vaddr":6443074624,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_rtcore_ntuser_sysparams_l1_1_0_dll"}
 {"/rva":641512,"/size":0,"/vaddr":6443092456,"@id":"__hmod__ext_ms_win_ntuser_gui_l1_1_0_dll"}
-{"/procedure_size":39,"/rva":165241,"/size":39,"/vaddr":6442616185,"@id":"`std::_Uninit_def_fill_n<DISPLAYCONFIG_MODE_INFO * __ptr64,unsigned __int64,std::allocator<DISPLAYCONFIG_MODE_INFO>,DISPLAYCONFIG_MODE_INFO>'::`1'::catch$0"}
+{"/procedure_size":39,"/rva":165369,"/size":39,"/vaddr":6442616313,"@id":"`std::_Uninit_def_fill_n<DISPLAYCONFIG_MODE_INFO * __ptr64,unsigned __int64,std::allocator<DISPLAYCONFIG_MODE_INFO>,DISPLAYCONFIG_MODE_INFO>'::`1'::catch$0"}
 {"/rva":500784,"/size":0,"/vaddr":6442951728,"@id":"api-ms-win-core-file-l1-1-0_NULL_THUNK_DATA"}

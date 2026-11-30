@@ -3,7 +3,7 @@
 {"/rva":302712,"/size":200,"/vaddr":6442753656,"@id":"??0CETWEvent_IDXGIOutput_TakeOwnership@@QEAA@PEAXPEBUIUnknown@@H@Z"}
 {"/rva":359592,"/size":36,"/vaddr":6442810536,"@id":"??1?$unique_any_t@V?$unique_storage@U?$handle_null_resource_policy@P6AHPEAX@Z$1?CloseHandle@@YAH0@Z@details@wil@@@details@wil@@@wil@@QEAA@XZ"}
 {"/rva":478472,"/size":0,"/vaddr":6442929416,"@id":"??_7?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@6BIDXGISwapChainDWM1@@@"}
-{"/rva":521352,"/size":0,"/vaddr":6442972296,"@id":"??_C@_0DF@ECCJELJO@RegQueryValueExW?5failed?5to?5get?5u@"}
+{"/rva":521448,"/size":0,"/vaddr":6442972392,"@id":"??_C@_0DF@ECCJELJO@RegQueryValueExW?5failed?5to?5get?5u@"}
 {"/rva":362160,"/size":80,"/vaddr":6442813104,"@id":"?AddRef@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@UEAAKXZ"}
 {"/rva":26384,"/size":0,"/vaddr":6442477328,"@id":"?ApplyCompatResolutionQuirking@@YAXPEAI0@Z"}
 {"/rva":70788,"/size":0,"/vaddr":6442521732,"@id":"?DestroyMutex@CDXGIMutexInSeparateThread@@QEAAXXZ"}
@@ -15,8 +15,8 @@
 {"/rva":651480,"/size":0,"/vaddr":6443102424,"@id":"?g_wil_details_apiGetFeatureEnabledState@@3P6A?AW4FEATURE_ENABLED_STATE@@IW4FEATURE_CHANGE_TIME@@@ZEA"}
 {"/rva":651440,"/size":0,"/vaddr":6443102384,"@id":"?g_wil_details_apiGetFeatureVariant@@3P6AIIW4FEATURE_CHANGE_TIME@@PEAIPEAH@ZEA"}
 {"/rva":650256,"/size":0,"/vaddr":6443101200,"@id":"?s_cErrorCount@?1??RecordReturn@details@wil@@YAHJ@Z@4JC"}
-{"/rva":552184,"/size":0,"/vaddr":6443003128,"@id":"IDXGISwapChainPartner_GetSourceRect_Stop"}
+{"/rva":552280,"/size":0,"/vaddr":6443003224,"@id":"IDXGISwapChainPartner_GetSourceRect_Stop"}
 {"/rva":501600,"/size":0,"/vaddr":6442952544,"@id":"__imp_EncodePointer"}
-{"/rva":146224,"/size":0,"/vaddr":6442597168,"@id":"__tailMerge_ext_ms_win_gdi_draw_l1_1_0_dll"}
-{"/procedure_size":12,"/rva":160541,"/size":12,"/vaddr":6442611485,"@id":"`ATL::CComObject<CDXGIFactory>::CreateInstance'::`1'::dtor$0"}
+{"/rva":146352,"/size":0,"/vaddr":6442597296,"@id":"__tailMerge_ext_ms_win_gdi_draw_l1_1_0_dll"}
+{"/procedure_size":12,"/rva":160669,"/size":12,"/vaddr":6442611613,"@id":"`ATL::CComObject<CDXGIFactory>::CreateInstance'::`1'::dtor$0"}
 {"/procedure_size":27,"/rva":460428,"/size":27,"/vaddr":6442911372,"@id":"`CD3D12Device::CreateSurfaceInternalExtended'::`1'::catch$10"}

@@ -5,5 +5,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":446152,"/size":695,"@id":"?LogDXGI2FactoryCreateAttempt@CDXGITelemetryHelper@@QEAAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":344480,"/size":224,"@id":"?RecordHRESULTAlwaysLongWideMessage@@YAJJPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":111392,"/size":28,"@id":"?SwapEffectSequential@@YA_NW4DXGI_SWAP_EFFECT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":147974,"/size":18,"@id":"__imp_load_DefWindowProcA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":160824,"/size":78,"@id":"`std::_Uninit_move<SAdapterDesc * __ptr64,SAdapterDesc * __ptr64,std::allocator<SAdapterDesc>,SAdapterDesc>'::`1'::catch$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":148102,"/size":18,"@id":"__imp_load_DefWindowProcA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":160952,"/size":78,"@id":"`std::_Uninit_move<SAdapterDesc * __ptr64,SAdapterDesc * __ptr64,std::allocator<SAdapterDesc>,SAdapterDesc>'::`1'::catch$1"}

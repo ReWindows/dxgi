@@ -7,14 +7,14 @@
 {"/rva":429328,"/size":32,"/vaddr":6442880272,"@id":"?SetLatencyHint@CDXGISwapChainDWMLegacy@@UEAAJW4DXGI_LATENCY_HINT@@@Z"}
 {"/rva":350972,"/size":0,"/vaddr":6442801916,"@id":"?_Reallocate@?$vector@PEAVCDXGIFactory@@V?$allocator@PEAVCDXGIFactory@@@std@@@std@@IEAAX_K@Z"}
 {"/rva":263480,"/size":56,"/vaddr":6442714424,"@id":"?assign@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAAEAV12@PEBD@Z"}
-{"/rva":540976,"/size":0,"/vaddr":6442991920,"@id":"WNF_DX_STEREO_CONFIG"}
-{"/rva":622976,"/size":0,"/vaddr":6443073920,"@id":"_TI3?AVlength_error@std@@"}
-{"/rva":147190,"/size":18,"/vaddr":6442598134,"@id":"__imp_load_TranslateMessage"}
+{"/rva":541072,"/size":0,"/vaddr":6442992016,"@id":"WNF_DX_STEREO_CONFIG"}
+{"/rva":622952,"/size":0,"/vaddr":6443073896,"@id":"_TI3?AVlength_error@std@@"}
+{"/rva":147318,"/size":18,"/vaddr":6442598262,"@id":"__imp_load_TranslateMessage"}
 {"/rva":502136,"/size":0,"/vaddr":6442953080,"@id":"__imp_malloc"}
-{"/rva":560016,"/size":0,"/vaddr":6443010960,"@id":"__real@437f0000"}
-{"/rva":146085,"/size":0,"/vaddr":6442597029,"@id":"__tailMerge_ext_ms_win_rtcore_gdi_devcaps_l1_1_0_dll"}
+{"/rva":560032,"/size":0,"/vaddr":6443010976,"@id":"__real@437f0000"}
+{"/rva":146213,"/size":0,"/vaddr":6442597157,"@id":"__tailMerge_ext_ms_win_rtcore_gdi_devcaps_l1_1_0_dll"}
 {"/procedure_size":41,"/rva":435988,"/size":41,"/vaddr":6442886932,"@id":"`CDXGIIndirectSwapChain::AddBuffer'::`1'::catch$4"}
 {"/procedure_size":59,"/rva":274431,"/size":59,"/vaddr":6442725375,"@id":"`CDXGIOutputDuplication::ReleaseFrame'::`1'::catch$4"}
-{"/procedure_size":12,"/rva":159363,"/size":12,"/vaddr":6442610307,"@id":"`CMTUseCountedObject<CDXGISwapChainApplicationClass>::CMTUseCountedObject<CDXGISwapChainApplicationClass>'::`1'::dtor$2"}
+{"/procedure_size":12,"/rva":159491,"/size":12,"/vaddr":6442610435,"@id":"`CMTUseCountedObject<CDXGISwapChainApplicationClass>::CMTUseCountedObject<CDXGISwapChainApplicationClass>'::`1'::dtor$2"}
 {"/procedure_size":12,"/rva":356010,"/size":12,"/vaddr":6442806954,"@id":"`std::_Med3<SAdapterDesc * __ptr64>'::`1'::dtor$4"}
-{"/procedure_size":23,"/rva":158710,"/size":23,"/vaddr":6442609654,"@id":"`std::vector<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<SGuid const ,CPrivateData> > > >,std::_Wrap_alloc<std::allocator<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<SGuid const ,CPrivateData> > > > > > >::_Insert_n'::`1'::catch$1"}
+{"/procedure_size":23,"/rva":158838,"/size":23,"/vaddr":6442609782,"@id":"`std::vector<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<SGuid const ,CPrivateData> > > >,std::_Wrap_alloc<std::allocator<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<SGuid const ,CPrivateData> > > > > > >::_Insert_n'::`1'::catch$1"}

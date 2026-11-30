@@ -3,5 +3,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":399888,"/size":300,"@id":"?GetMatrixTransform@CDXGISwapChain@@UEAAJPEAUDXGI_MATRIX_3X2_F@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":446880,"/size":1204,"@id":"?LogFullscreenPresentInfo@CDXGITelemetryHelper@@QEAAXU_LUID@@AEBUFullscreenPresentInfo@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":429024,"/size":240,"@id":"?SetHardwareProtection@CDXGISwapChain@@UEAAJH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":163039,"/size":34,"@id":"`CDXGIAdapter::CheckInterfaceSupport'::`1'::catch$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":163167,"/size":34,"@id":"`CDXGIAdapter::CheckInterfaceSupport'::`1'::catch$3"}
 {"/cfg_edges":[],"/instructions":[],"/rva":262939,"/size":37,"@id":"`std::basic_string<char,std::char_traits<char>,std::allocator<char> >::_Copy'::`1'::catch$0"}

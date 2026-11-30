@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":439728,"/size":28,"@id":"?IsNonSequenceConsumer@CDXGIIndirectSwapChain@@AEAA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":264512,"/size":64,"@id":"?message@_Generic_error_category@std@@UEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@2@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":335184,"/size":200,"@id":"McTemplateU0pqqqqqq"}
-{"/cfg_edges":[],"/instructions":[],"/rva":167073,"/size":35,"@id":"__DllMainCRTStartup$fin$8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":167201,"/size":35,"@id":"__DllMainCRTStartup$fin$8"}
 {"/cfg_edges":[],"/instructions":[],"/rva":321354,"/size":87,"@id":"`CDXGIOutput::FindClosestMatchingModeImpl'::`1'::catch$23"}
 {"/cfg_edges":[],"/instructions":[],"/rva":358783,"/size":12,"@id":"`CMTUseCountedObject<CDXGIIndirectSwapChain>::CMTUseCountedObject<CDXGIIndirectSwapChain>'::`1'::dtor$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":262890,"/size":49,"@id":"`std::basic_string<char,std::char_traits<char>,std::allocator<char> >::_Copy'::`1'::catch$1"}

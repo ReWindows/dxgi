@@ -3,6 +3,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":427760,"/size":64,"@id":"?CheckMultiplaneOverlaySupport@CDXGISwapChainDWMLegacy@@UEAAJIPEBUDXGI_CHECK_MULTIPLANEOVERLAYSUPPORT_PLANE_INFO@@PEAH1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":445468,"/size":220,"@id":"?LogCreateSwapChainForCompositionEvent@CDXGITelemetryHelper@@QEAAXPEAVCDXGIAdapter@@PEAUIUnknown@@PEBUDXGI_SWAP_CHAIN_DESC1@@PEAPEAUIDXGISwapChain1@@J@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":350716,"/size":36,"@id":"?_Min@?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBU_LUID@@H@std@@@std@@@std@@SAPEAU?$_Tree_node@U?$pair@$$CBU_LUID@@H@std@@PEAX@2@PEAU32@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":150380,"/size":20,"@id":"__imp_load_ConvertStringSidToSidW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":149669,"/size":139,"@id":"__imp_load_WindowsCreateStringReference"}
-{"/cfg_edges":[],"/instructions":[],"/rva":162882,"/size":12,"@id":"`std::_Sort<SAdapterDesc * __ptr64,__int64>'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":150508,"/size":20,"@id":"__imp_load_ConvertStringSidToSidW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149797,"/size":139,"@id":"__imp_load_WindowsCreateStringReference"}
+{"/cfg_edges":[],"/instructions":[],"/rva":163010,"/size":12,"@id":"`std::_Sort<SAdapterDesc * __ptr64,__int64>'::`1'::dtor$0"}

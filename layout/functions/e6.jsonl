@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":339296,"/size":64,"@id":"??_Ebad_alloc@std@@UEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":132708,"/size":744,"@id":"?CreateDriverCompatiblePrimary@CDXGISwapChain@@IEAAPEAUIDXGIResource@@PEAVCDXGIOutput@@PEBUCDXGIEnumeratedMode@@IIAEAUBACK_BUFFER_DESC@@AEAVCDDI_PRIMARY_DESC@@PEBI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132836,"/size":744,"@id":"?CreateDriverCompatiblePrimary@CDXGISwapChain@@IEAAPEAUIDXGIResource@@PEAVCDXGIOutput@@PEBUCDXGIEnumeratedMode@@IIAEAUBACK_BUFFER_DESC@@AEAVCDDI_PRIMARY_DESC@@PEBI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":364004,"/size":281,"@id":"?CreateIndirectSwapChainImpl@CDXGIFactory@@AEAAJPEAUIDXGIDevice@@AEBUTConstructorArgs@CDXGIIndirectSwapChain@@PEAPEAV4@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":342176,"/size":516,"@id":"?ETWWrite@CDXGISwapChain@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":154048,"/size":16,"@id":"?GetParent@CDXGISwapChain@@WHI@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":154176,"/size":16,"@id":"?GetParent@CDXGISwapChain@@WHI@EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":111652,"/size":52,"@id":"?MaximizedWindowedModeFullscreenEnabled@CModule@@QEBA_NAEBUSAdapterDesc@@_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":378512,"/size":32,"@id":"?SetPrivateData@?$CDXGIUseCountedObjectImpl@UILockOwner@@UIDXGIIndirectSwapChain@@@@UEAAJAEBU_GUID@@IPEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":28800,"/size":52,"@id":"?WilApiImpl_SubscribeFeatureStateChangeNotification@details@wil@@YAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":159802,"/size":55,"@id":"`CDXGIFactory::CreateSwapChainImpl'::`1'::catch$9"}
+{"/cfg_edges":[],"/instructions":[],"/rva":159930,"/size":55,"@id":"`CDXGIFactory::CreateSwapChainImpl'::`1'::catch$9"}
 {"/cfg_edges":[],"/instructions":[],"/rva":285397,"/size":12,"@id":"`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC>'::`1'::dtor$1"}

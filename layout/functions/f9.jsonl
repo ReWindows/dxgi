@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":131448,"/size":92,"@id":"??0CDXGIModeDesc@@QEAA@AEBUDXGI_MODE_DESC1@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":131576,"/size":92,"@id":"??0CDXGIModeDesc@@QEAA@AEBUDXGI_MODE_DESC1@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":75408,"/size":174,"@id":"?CreateDXGIFactoryImpl@@YAJIPEAPEAUIDXGIFactory1@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":462768,"/size":32,"@id":"?GetDeviceRemovedReason@CD3D12Device@@UEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":371520,"/size":1311,"@id":"FullscreenWatchdogThreadWorker"}

@@ -5,8 +5,8 @@
 {"/rva":436088,"/size":644,"/vaddr":6442887032,"@id":"?Create@CDXGIIndirectSwapChain@@AEAAXPEBU_SECURITY_ATTRIBUTES@@KPEBGKPEAPEAUIDXGIResource@@PEAX@Z"}
 {"/rva":364400,"/size":607,"/vaddr":6442815344,"@id":"?CreateOutputFromHandle@CDXGIFactory@@QEAAJPEAUIUnknown@@PEAXPEAPEAUIDXGIOutput@@@Z"}
 {"/rva":43280,"/size":160,"/vaddr":6442494224,"@id":"?MonitorEnumProc@CDXGIOutput@@CAHPEAUHMONITOR__@@PEAUHDC__@@PEAUtagRECT@@_J@Z"}
-{"/rva":154624,"/size":16,"/vaddr":6442605568,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":125548,"/size":0,"/vaddr":6442576492,"@id":"?_Tidy@?$vector@PEAUIDXGIResource@@V?$allocator@PEAUIDXGIResource@@@std@@@std@@IEAAXXZ"}
+{"/rva":154752,"/size":16,"/vaddr":6442605696,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":125676,"/size":0,"/vaddr":6442576620,"@id":"?_Tidy@?$vector@PEAUIDXGIResource@@V?$allocator@PEAUIDXGIResource@@@std@@@std@@IEAAXXZ"}
 {"/rva":492368,"/size":0,"/vaddr":6442943312,"@id":"?_entries@?1??_GetEntries@?$CDXGIUseCountedDeviceSubObjectImpl@UIDXGISwapChain4@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B"}
 {"/procedure_size":44,"/rva":383604,"/size":44,"/vaddr":6442834548,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,`CDXGISwapChain::GetSourceRect'::`2'::SAPIETWHelper>::operator long"}
 {"/rva":502384,"/size":0,"/vaddr":6442953328,"@id":"__imp_RtlQueryWnfStateData"}
@@ -14,5 +14,5 @@
 {"/rva":501280,"/size":0,"/vaddr":6442952224,"@id":"__imp_TryEnterCriticalSection"}
 {"/procedure_size":48,"/rva":376531,"/size":48,"/vaddr":6442827475,"@id":"`CDXGIFactory::OnAltEnter'::`1'::catch$6"}
 {"/procedure_size":12,"/rva":446859,"/size":12,"/vaddr":6442897803,"@id":"`CDXGITelemetryHelper::LogDXGI2FactoryCreateAttempt'::`1'::dtor$1"}
-{"/procedure_size":12,"/rva":158886,"/size":12,"/vaddr":6442609830,"@id":"`std::_List_buy<std::pair<SGuid const ,CPrivateData>,std::allocator<std::pair<SGuid const ,CPrivateData> > >::_Buynode<std::pair<_GUID,CPrivateData> >'::`1'::dtor$0"}
-{"/rva":625096,"/size":0,"/vaddr":6443076040,"@id":"ext-ms-win-ntuser-keyboard-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/procedure_size":12,"/rva":159014,"/size":12,"/vaddr":6442609958,"@id":"`std::_List_buy<std::pair<SGuid const ,CPrivateData>,std::allocator<std::pair<SGuid const ,CPrivateData> > >::_Buynode<std::pair<_GUID,CPrivateData> >'::`1'::dtor$0"}
+{"/rva":625072,"/size":0,"/vaddr":6443076016,"@id":"ext-ms-win-ntuser-keyboard-l1-1-0_NULL_THUNK_DATA_DLN"}

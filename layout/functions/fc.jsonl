@@ -6,4 +6,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":432010,"/size":12,"@id":"`CDXGIAdapter::RegisterVideoMemoryBudgetChangeNotificationEvent'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":436029,"/size":50,"@id":"`CDXGIIndirectSwapChain::AddBuffer'::`1'::catch$5"}
 {"/cfg_edges":[],"/instructions":[],"/rva":452682,"/size":12,"@id":"`CUseCountedObject<CD3D12Fence>::CUseCountedObject<CD3D12Fence>'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":167440,"/size":15,"@id":"`dynamic atexit destructor for 'std::_Error_objects<int>::_System_object''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":167568,"/size":15,"@id":"`dynamic atexit destructor for 'std::_Error_objects<int>::_System_object''"}

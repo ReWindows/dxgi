@@ -3,12 +3,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":365536,"/size":352,"@id":"?CreateSwapChainDDA@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC1@@PEAUIDXGIOutput@@PEAPEAUIDXGISwapChainDWM1@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":27828,"/size":52,"@id":"?Destroy@?$manually_managed_shutdown_aware_object@VEnabledStateManager@details@wil@@@wil@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":278320,"/size":64,"@id":"?GetAdapterRole@CDXGIAdapter@@UEAA?AW4DXGI_INTERNAL_ADAPTER_ROLES@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":151676,"/size":68,"@id":"?IsGetDescCacheDirty@CDXGIOutput@@SA_NKKAEAUDXGI_OUTPUT_DESC1@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":155104,"/size":16,"@id":"?Release@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WKI@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":151804,"/size":68,"@id":"?IsGetDescCacheDirty@CDXGIOutput@@SA_NKKAEAUDXGI_OUTPUT_DESC1@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":155232,"/size":16,"@id":"?Release@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WKI@EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":412908,"/size":688,"@id":"?RotateBackBufferIdentities@?$CRotateBackBufferIdentities@UCDXGISwapChainWrapper@@@@QEAAJ_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":368389,"/size":12,"@id":"`CDXGIFactory::CreateSwapChainForHwndImpl'::`1'::dtor$3"}
 {"/cfg_edges":[],"/instructions":[],"/rva":374474,"/size":38,"@id":"`CDXGIFactory::GetOutput'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":164223,"/size":52,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$11"}
-{"/cfg_edges":[],"/instructions":[],"/rva":164364,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$14"}
-{"/cfg_edges":[],"/instructions":[],"/rva":165853,"/size":83,"@id":"`CDXGISwapChain::ScenarioResizeBuffers'::`1'::catch$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":164351,"/size":52,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$11"}
+{"/cfg_edges":[],"/instructions":[],"/rva":164492,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$14"}
+{"/cfg_edges":[],"/instructions":[],"/rva":165981,"/size":83,"@id":"`CDXGISwapChain::ScenarioResizeBuffers'::`1'::catch$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":331144,"/size":12,"@id":"`ResolvingNonConvertingCopy'::`1'::dtor$0"}

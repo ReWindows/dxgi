@@ -5,5 +5,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":120108,"/size":196,"@id":"?FinalConstruct@?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@QEAAXAEBUTConstructorArgs@CDXGISwapChain@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":70452,"/size":188,"@id":"?LogDllAttachEvent@CTelemetryHelper@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":26512,"/size":387,"@id":"?RecordWnfUsageIndex@details_abi@wil@@YAXPEBU__WIL__WNF_STATE_NAME@@_KAEBVRawUsageIndex@12@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":131724,"/size":681,"@id":"?TakeOwnershipImpl@CDXGIOutput@@QEAAJPEAUIUnknown@@PEAVCDXGISwapChain@@W4Ownership@1@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":131852,"/size":681,"@id":"?TakeOwnershipImpl@CDXGIOutput@@QEAAJPEAUIUnknown@@PEAVCDXGISwapChain@@W4Ownership@1@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":111420,"/size":151,"@id":"?UpgradeSwapEffect@@YA?AW4DXGI_SWAP_EFFECT@@_NAEBUDXGI_SWAP_CHAIN_DESC_INTERNAL@@V?$CComPtr@VCDXGIAdapter@@@ATL@@@Z"}

@@ -7,8 +7,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":394960,"/size":524,"@id":"?ExplicitSynch@CDXGISwapChain@@IEAAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":117664,"/size":16,"@id":"?GetLockCount@CAtlModule@ATL@@UEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":401792,"/size":20,"@id":"?HasProxyFrontBufferSurface@CDXGISwapChain@@UEAAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":140240,"/size":24,"@id":"?QueryInterface@?$CComContainedObject@VCDXGISwapChainDWMLegacy@@@ATL@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":126528,"/size":489,"@id":"?ResizeBuffers@CDXGISwapChain@@UEAAJIIIW4DXGI_FORMAT@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":140368,"/size":24,"@id":"?QueryInterface@?$CComContainedObject@VCDXGISwapChainDWMLegacy@@@ATL@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":126656,"/size":489,"@id":"?ResizeBuffers@CDXGISwapChain@@UEAAJIIIW4DXGI_FORMAT@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":45464,"/size":28,"@id":"?_Eos@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAX_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":270811,"/size":12,"@id":"`CDXGIOutputDuplication::GetFrameMetaData'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4112,"/size":12,"@id":"`dynamic initializer for 'std::_Error_objects<int>::_Iostream_object''"}

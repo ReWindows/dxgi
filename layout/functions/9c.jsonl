@@ -9,5 +9,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":370585,"/size":40,"@id":"`CDXGIFactory::EnumAdapterByGpuPreference'::`1'::catch$3"}
 {"/cfg_edges":[],"/instructions":[],"/rva":332483,"/size":12,"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIFactory7>::SetPrivateDataHelper'::`1'::dtor$6"}
 {"/cfg_edges":[],"/instructions":[],"/rva":318262,"/size":12,"@id":"`CDXGIOutput::FillModeDescFromDesktopWithQDC'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":159399,"/size":12,"@id":"`CMTUseCountedObject<CDXGISwapChainApplicationClass>::CMTUseCountedObject<CDXGISwapChainApplicationClass>'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":159527,"/size":12,"@id":"`CMTUseCountedObject<CDXGISwapChainApplicationClass>::CMTUseCountedObject<CDXGISwapChainApplicationClass>'::`1'::dtor$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":356428,"/size":12,"@id":"`std::_Pop_heap_0<SAdapterDesc * __ptr64,SAdapterDesc>'::`1'::dtor$0"}

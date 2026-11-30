@@ -8,12 +8,12 @@
 {"/rva":422588,"/size":76,"/vaddr":6442873532,"@id":"?UpdateMaxMinRect@FullscreenPresentInfo@@QEAAX_NAEAUtagRECT@@AEBU2@@Z"}
 {"/rva":498448,"/size":0,"/vaddr":6442949392,"@id":"?_entries@?1??_GetEntries@CDXGILightweightDevice@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B"}
 {"/procedure_size":43,"/rva":17344,"/size":43,"/vaddr":6442468288,"@id":"CMTUseCountedObject<CDXGISwapChainApplicationClass>::`scalar deleting destructor'"}
-{"/rva":623736,"/size":0,"/vaddr":6443074680,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntuser_uicontext_ext_l1_1_0_dll"}
+{"/rva":623712,"/size":0,"/vaddr":6443074656,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntuser_uicontext_ext_l1_1_0_dll"}
 {"/rva":684864,"/size":0,"/vaddr":6443135808,"@id":"__imp_GetDeviceCaps"}
-{"/rva":559948,"/size":0,"/vaddr":6443010892,"@id":"__real@3d000000"}
-{"/rva":148884,"/size":0,"/vaddr":6442599828,"@id":"__tailMerge_ext_ms_win_ntuser_private_l1_1_1_dll"}
+{"/rva":559964,"/size":0,"/vaddr":6443010908,"@id":"__real@3d000000"}
+{"/rva":149012,"/size":0,"/vaddr":6442599956,"@id":"__tailMerge_ext_ms_win_ntuser_private_l1_1_1_dll"}
 {"/procedure_size":12,"/rva":432010,"/size":12,"/vaddr":6442882954,"@id":"`CDXGIAdapter::RegisterVideoMemoryBudgetChangeNotificationEvent'::`1'::dtor$0"}
 {"/procedure_size":50,"/rva":436029,"/size":50,"/vaddr":6442886973,"@id":"`CDXGIIndirectSwapChain::AddBuffer'::`1'::catch$5"}
 {"/procedure_size":12,"/rva":452682,"/size":12,"/vaddr":6442903626,"@id":"`CUseCountedObject<CD3D12Fence>::CUseCountedObject<CD3D12Fence>'::`1'::dtor$0"}
-{"/procedure_size":15,"/rva":167440,"/size":15,"/vaddr":6442618384,"@id":"`dynamic atexit destructor for 'std::_Error_objects<int>::_System_object''"}
+{"/procedure_size":15,"/rva":167568,"/size":15,"/vaddr":6442618512,"@id":"`dynamic atexit destructor for 'std::_Error_objects<int>::_System_object''"}
 {"/procedure_size":213,"/rva":37760,"/size":213,"/vaddr":6442488704,"@id":"std::_Hash<std::_Umap_traits<SGuid,CPrivateData,std::_Uhash_compare<SGuid,std::hash<SGuid>,std::equal_to<SGuid> >,std::allocator<std::pair<SGuid const ,CPrivateData> >,0> >::_Insert<std::pair<SGuid const ,CPrivateData> & __ptr64,std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<SGuid const ,CPrivateData> > > > >"}

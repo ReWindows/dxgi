@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":267324,"/size":12,"@id":"??1?$vector@EV?$allocator@E@std@@@std@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":154096,"/size":16,"@id":"?GetPrivateData@CDXGISwapChain@@WHI@EAAJAEBU_GUID@@PEAIPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":154224,"/size":16,"@id":"?GetPrivateData@CDXGISwapChain@@WHI@EAAJAEBU_GUID@@PEAIPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":58576,"/size":203,"@id":"?InsertSwapChain@CLazyModule@@QEAAJPEAVCDXGISwapChain@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":23632,"/size":160,"@id":"?IsCurrent@CDXGIFactory@@UEAAHXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":258340,"/size":276,"@id":"?MakeAndInitialize@?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@CAJPEBG$$QEAV?$unique_any_t@V?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@@3@PEAPEAV123@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":273984,"/size":435,"@id":"?ReleaseFrame@CDXGIOutputDuplication@@UEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":30876,"/size":176,"@id":"?reserve@heap_buffer@details_abi@wil@@QEAA_N_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":161200,"/size":19,"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":161328,"/size":19,"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$3"}

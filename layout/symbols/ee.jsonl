@@ -4,13 +4,13 @@
 {"/rva":480424,"/size":0,"/vaddr":6442931368,"@id":"??_7?$CComObject@VCDXGIFactory@@@ATL@@6BIDXGIFactoryMedia@@@"}
 {"/rva":499296,"/size":0,"/vaddr":6442950240,"@id":"??_7?$CDelegatingUseCountedObject@VCD3D12Resource@@@@6BIDXGIResourceInternal2@@@"}
 {"/rva":277904,"/size":56,"/vaddr":6442728848,"@id":"??_G_com_error@@UEAAPEAXI@Z"}
-{"/rva":152624,"/size":16,"/vaddr":6442603568,"@id":"?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WKA@EAAKXZ"}
+{"/rva":152752,"/size":16,"/vaddr":6442603696,"@id":"?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WKA@EAAKXZ"}
 {"/rva":31856,"/size":164,"/vaddr":6442482800,"@id":"?EnsureSubscribedToStateChangesUnderLock@FeatureStateManager@details@wil@@CAXAEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU__WIL__WNF_USER_SUBSCRIPTION@@P6AXPEAU1@@Z$1?UnsubscribeWilWnf@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@$0A@$$T@details@wil@@@details@wil@@@3@U__WIL__WNF_STATE_NAME@@PEAX@Z"}
-{"/rva":154352,"/size":16,"/vaddr":6442605296,"@id":"?QueryInterface@?$CComObject@VCDXGIFactory@@@ATL@@WLI@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":154544,"/size":16,"/vaddr":6442605488,"@id":"?QueryInterface@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WKA@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":154480,"/size":16,"/vaddr":6442605424,"@id":"?QueryInterface@?$CComObject@VCDXGIFactory@@@ATL@@WLI@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":154672,"/size":16,"/vaddr":6442605616,"@id":"?QueryInterface@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WKA@EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":468720,"/size":260,"/vaddr":6442919664,"@id":"?ReturnCreatedResource@CD3D12Device@@AEAAJJPEAUIUnknown@@PEAUIDXGISwapChainInternal@@PEAUIUseCounted2@@_NAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":281088,"/size":48,"/vaddr":6442732032,"@id":"?SetPrivateDataInterface@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput6@@@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"}
 {"/procedure_size":49,"/rva":9552,"/size":49,"/vaddr":6442460496,"@id":"CMTUseCountedObject<CDXGISwapChainApplicationClass>::AddRef"}
 {"/rva":501208,"/size":0,"/vaddr":6442952152,"@id":"__imp_lstrcmpiW"}
 {"/procedure_size":12,"/rva":411495,"/size":12,"/vaddr":6442862439,"@id":"`CDXGISwapChain::ReleaseUseBuffer'::`1'::dtor$0"}
-{"/rva":625552,"/size":0,"/vaddr":6443076496,"@id":"ext-ms-win-ntuser-windowclass-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":625528,"/size":0,"/vaddr":6443076472,"@id":"ext-ms-win-ntuser-windowclass-l1-1-0_NULL_THUNK_DATA_DLN"}

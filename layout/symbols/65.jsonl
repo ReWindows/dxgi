@@ -8,14 +8,14 @@
 {"/rva":394960,"/size":524,"/vaddr":6442845904,"@id":"?ExplicitSynch@CDXGISwapChain@@IEAAXI@Z"}
 {"/rva":117664,"/size":16,"/vaddr":6442568608,"@id":"?GetLockCount@CAtlModule@ATL@@UEAAJXZ"}
 {"/rva":401792,"/size":20,"/vaddr":6442852736,"@id":"?HasProxyFrontBufferSurface@CDXGISwapChain@@UEAAHXZ"}
-{"/rva":140240,"/size":24,"/vaddr":6442591184,"@id":"?QueryInterface@?$CComContainedObject@VCDXGISwapChainDWMLegacy@@@ATL@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":126528,"/size":0,"/vaddr":6442577472,"@id":"?ResizeBuffers@CDXGISwapChain@@UEAAJIIIW4DXGI_FORMAT@@I@Z"}
+{"/rva":140368,"/size":24,"/vaddr":6442591312,"@id":"?QueryInterface@?$CComContainedObject@VCDXGISwapChainDWMLegacy@@@ATL@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":126656,"/size":0,"/vaddr":6442577600,"@id":"?ResizeBuffers@CDXGISwapChain@@UEAAJIIIW4DXGI_FORMAT@@I@Z"}
 {"/rva":45464,"/size":28,"/vaddr":6442496408,"@id":"?_Eos@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAX_K@Z"}
 {"/rva":651216,"/size":0,"/vaddr":6443102160,"@id":"?g_wil_details_recordFeatureUsage@@3P6AXIW4wil_details_ServiceReportingKind@@IPEATwil_details_FeaturePropertyCache@@PEAUwil_details_RecordUsageResult@@@ZEA"}
 {"/rva":501424,"/size":0,"/vaddr":6442952368,"@id":"__imp_DeleteCriticalSection"}
 {"/procedure_size":12,"/rva":270811,"/size":12,"/vaddr":6442721755,"@id":"`CDXGIOutputDuplication::GetFrameMetaData'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":159963,"/size":12,"/vaddr":6442610907,"@id":"`CDXGISwapChain::ValidateResizeBuffers'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":160091,"/size":12,"/vaddr":6442611035,"@id":"`CDXGISwapChain::ValidateResizeBuffers'::`1'::dtor$0"}
 {"/procedure_size":12,"/rva":4112,"/size":12,"/vaddr":6442455056,"@id":"`dynamic initializer for 'std::_Error_objects<int>::_Iostream_object''"}
 {"/procedure_size":45,"/rva":262608,"/size":45,"/vaddr":6442713552,"@id":"wistd::_Func_impl<wistd::_Callable_obj<<lambda_2f784ef15c303f2c8d3bec493a729414>,0>,wistd::details::function_allocator<wistd::_Func_class<bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil> >,bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil>::_Copy"}
 {"/rva":501736,"/size":0,"/vaddr":6442952680,"@id":"api-ms-win-dx-d3dkmt-l1-1-1_NULL_THUNK_DATA"}
-{"/rva":628864,"/size":0,"/vaddr":6443079808,"@id":"api-ms-win-security-sddl-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":628840,"/size":0,"/vaddr":6443079784,"@id":"api-ms-win-security-sddl-l1-1-0_NULL_THUNK_DATA_DLB"}

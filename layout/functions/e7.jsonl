@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":300796,"/size":200,"@id":"??0CDXGIModeDesc@@QEAA@AEBU_devicemodeW@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":152608,"/size":16,"@id":"?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WJI@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":152736,"/size":16,"@id":"?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WJI@EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":388636,"/size":56,"@id":"?CreateCompositionSurface@CDXGISwapChain@@IEAAJPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":460512,"/size":48,"@id":"?Delete@?$CUseCountedObject@VCD3D12Fence@@@@SAXPEAV1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":278136,"/size":184,"@id":"?ETWWrite@CDXGIAdapter@@QEAAXXZ"}
@@ -8,6 +8,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":26964,"/size":269,"@id":"?SetBuffer@RawUsageIndex@details_abi@wil@@QEAAXPEAX_K1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":332624,"/size":44,"@id":"?SetPrivateDataInterface@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGILightweightDevice@@@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":443164,"/size":181,"@id":"?_Reallocate@?$vector@IV?$allocator@I@std@@@std@@IEAAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":148576,"/size":139,"@id":"__imp_load_RegisterHotKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":164541,"/size":19,"@id":"`CDXGISwapChain::HybridInfo::HybridInfo'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":148704,"/size":139,"@id":"__imp_load_RegisterHotKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":164669,"/size":19,"@id":"`CDXGISwapChain::HybridInfo::HybridInfo'::`1'::dtor$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":379233,"/size":27,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGIIndirectSwapChain>::SetPrivateDataHelper'::`1'::catch$13"}

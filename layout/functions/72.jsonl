@@ -7,5 +7,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":32504,"/size":28,"@id":"?WilApi_GetFeatureEnabledState@details@wil@@YA?AW4FEATURE_ENABLED_STATE@@IW4FEATURE_CHANGE_TIME@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":379936,"/size":80,"@id":"?_Destroy@?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@IEAAXPEAUSAdapterDesc@@0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":117952,"/size":16,"@id":"?_GetEntries@CDXGISwapChain@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":160541,"/size":12,"@id":"`ATL::CComObject<CDXGIFactory>::CreateInstance'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":160669,"/size":12,"@id":"`ATL::CComObject<CDXGIFactory>::CreateInstance'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":460428,"/size":27,"@id":"`CD3D12Device::CreateSurfaceInternalExtended'::`1'::catch$10"}

@@ -3,9 +3,9 @@
 {"/rva":430544,"/size":80,"/vaddr":6442881488,"@id":"??1?$map@U_LUID@@HU?$less@U_LUID@@@std@@V?$allocator@U?$pair@$$CBU_LUID@@H@std@@@3@@std@@QEAA@XZ"}
 {"/rva":510048,"/size":0,"/vaddr":6442960992,"@id":"??_C@_0BD@CCEDDPFJ@D3DKMTCreateDevice?$AA@"}
 {"/rva":339024,"/size":0,"/vaddr":6442789968,"@id":"??_G?$DelegateInvokeHelper@U?$Implements@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$ITypedEventHandler@PEAVCompositorController@Core@Composition@UI@Windows@@PEAUIInspectable@@@Foundation@Windows@@VFtmBase@23@@WRL@Microsoft@@AEAV<lambda_72679b7fa6259225fd816e3b814ae44b>@@$0?0PEAUICompositorController@Core@Composition@UI@Windows@@PEAUIInspectable@@@?$DelegateArgTraits@P8?$ITypedEventHandler_impl@U?$AggregateType@PEAVCompositorController@Core@Composition@UI@Windows@@PEAUICompositorController@2345@@Internal@Foundation@Windows@@PEAUIInspectable@@@Foundation@Windows@@EAAJPEAUICompositorController@Core@Composition@UI@3@PEAUIInspectable@@@Z@Details@WRL@Microsoft@@UEAAPEAXI@Z"}
-{"/rva":140464,"/size":36,"/vaddr":6442591408,"@id":"?GetHardwareProtection@CDXGISwapChain@@UEAAJPEAH@Z"}
-{"/rva":154064,"/size":16,"/vaddr":6442605008,"@id":"?GetParent@CDXGISwapChain@@WIA@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":151616,"/size":16,"/vaddr":6442602560,"@id":"?Release@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@WJA@EAAKXZ"}
+{"/rva":140592,"/size":36,"/vaddr":6442591536,"@id":"?GetHardwareProtection@CDXGISwapChain@@UEAAJPEAH@Z"}
+{"/rva":154192,"/size":16,"/vaddr":6442605136,"@id":"?GetParent@CDXGISwapChain@@WIA@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":151744,"/size":16,"/vaddr":6442602688,"@id":"?Release@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@WJA@EAAKXZ"}
 {"/rva":121440,"/size":96,"/vaddr":6442572384,"@id":"?ReportUsageToService@?$Feature@U__WilFeatureTraits_Feature_DXGIOnDDisplay@@@wil@@CAX_NW4ReportingKind@2@_K@Z"}
 {"/procedure_size":153,"/rva":42496,"/size":153,"/vaddr":6442493440,"@id":"CDXGIFactory::EnumAdapters"}
 {"/procedure_size":185,"/rva":14800,"/size":185,"/vaddr":6442465744,"@id":"CDXGIOutput::CheckOverlaySupport"}

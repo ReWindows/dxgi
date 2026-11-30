@@ -8,8 +8,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":97996,"/size":101,"@id":"?LogGpuPreferenceInfo@CDXGITelemetryHelper@@QEAAXAEBUEnumAdapterByGpuPreferenceInfo@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":25056,"/size":128,"@id":"?PresentDWM@CDXGISwapChainDWMLegacy@@UEAAJIIIPEBUtagRECT@@IPEBUDXGI_SCROLL_RECT@@PEAUIDXGIResource@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":43604,"/size":264,"@id":"?RecordCachedUsageUnderLock@EnabledStateManager@details@wil@@AEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":129888,"/size":496,"@id":"?SetDisplaySurfaceInternal@CDXGIOutput@@QEAAJPEAUIDXGIResource@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":130016,"/size":496,"@id":"?SetDisplaySurfaceInternal@CDXGIOutput@@QEAAJPEAUIDXGIResource@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":351560,"/size":184,"@id":"?append@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAAEAV12@_KD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":48376,"/size":64,"@id":"?clear@?$list@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@V?$allocator@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@@2@@std@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":325668,"/size":12,"@id":"`CDXGIOutput::GetDisplaySurfaceDataForDIB'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":163937,"/size":12,"@id":"`UpgradeSwapEffect'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":164065,"/size":12,"@id":"`UpgradeSwapEffect'::`1'::dtor$0"}

@@ -1,7 +1,7 @@
 {"/rva":75140,"/size":204,"/vaddr":6442526084,"@id":"??0CDXGIOutput@@QEAA@XZ"}
-{"/rva":553560,"/size":0,"/vaddr":6443004504,"@id":"??_C@_0CA@GKEEKOLD@DXGIGetDebugInterface1Generated?$AA@"}
+{"/rva":553656,"/size":0,"/vaddr":6443004600,"@id":"??_C@_0CA@GKEEKOLD@DXGIGetDebugInterface1Generated?$AA@"}
 {"/rva":512648,"/size":0,"/vaddr":6442963592,"@id":"??_C@_0L@NCHPIEFJ@?4?4?4_IGNORE?$AA@"}
-{"/rva":553400,"/size":0,"/vaddr":6443004344,"@id":"??_C@_0N@FDJGKJEO@D3DBehaviors?$AA@"}
+{"/rva":553496,"/size":0,"/vaddr":6443004440,"@id":"??_C@_0N@FDJGKJEO@D3DBehaviors?$AA@"}
 {"/rva":33876,"/size":204,"/vaddr":6442484820,"@id":"?LowerBound@RawUsageIndex@details_abi@wil@@AEAAPEAEPEAE_KPEAX1@Z"}
 {"/rva":429712,"/size":32,"/vaddr":6442880656,"@id":"?SwapBuffers@CDXGISwapChainDWMLegacy@@UEAAJII@Z"}
 {"/rva":262304,"/size":96,"/vaddr":6442713248,"@id":"?WilDynamicLoadRaiseFailFastException@details@wil@@YAXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z"}
@@ -13,4 +13,4 @@
 {"/rva":501504,"/size":0,"/vaddr":6442952448,"@id":"__imp_GlobalMemoryStatusEx"}
 {"/procedure_size":12,"/rva":464234,"/size":12,"/vaddr":6442915178,"@id":"`CD3D12Device::InitCommandList'::`1'::dtor$2"}
 {"/procedure_size":12,"/rva":420026,"/size":12,"/vaddr":6442870970,"@id":"`SwapChainWindowEventHook'::`1'::dtor$2"}
-{"/procedure_size":24,"/rva":167456,"/size":24,"/vaddr":6442618400,"@id":"wil::details::`dynamic atexit destructor for 'g_enabledStateManager''"}
+{"/procedure_size":24,"/rva":167584,"/size":24,"/vaddr":6442618528,"@id":"wil::details::`dynamic atexit destructor for 'g_enabledStateManager''"}

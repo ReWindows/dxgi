@@ -9,9 +9,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":65816,"/size":120,"@id":"?ResetBlitParameters@CDXGISwapChain@@IEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":352660,"/size":72,"@id":"?find@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEBA_KPEBD_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":13824,"/size":144,"@id":"?isfinitematrix@@YA_NAEBUDXGI_MATRIX_3X2_F@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":149391,"/size":139,"@id":"__imp_load_IsOneCoreTransformMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149519,"/size":139,"@id":"__imp_load_IsOneCoreTransformMode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":462182,"/size":27,"@id":"`CD3D12Device::GetCaps'::`1'::catch$4"}
 {"/cfg_edges":[],"/instructions":[],"/rva":369291,"/size":37,"@id":"`CDXGIFactory::DumpObject'::`1'::catch$6"}
 {"/cfg_edges":[],"/instructions":[],"/rva":280957,"/size":16,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIOutput6>::SetPrivateDataHelper'::`1'::dtor$7"}
-{"/cfg_edges":[],"/instructions":[],"/rva":157856,"/size":12,"@id":"`CDXGISwapChain::GetFrameStatisticsCore'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":157984,"/size":12,"@id":"`CDXGISwapChain::GetFrameStatisticsCore'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":415380,"/size":12,"@id":"`CDXGISwapChain::ScenarioResizeTarget'::`1'::dtor$4"}

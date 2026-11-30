@@ -5,5 +5,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":428048,"/size":128,"@id":"?GetLogicalSurfaceHandle@CDXGISwapChain@@UEAAJPEA_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":352440,"/size":220,"@id":"?find@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEBA_KPEBD_K1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":355004,"/size":12,"@id":"_TlgDefineProvider_annotation__Tlgg_hDXGITraceLoggingProviderProv"}
-{"/cfg_edges":[],"/instructions":[],"/rva":149530,"/size":139,"@id":"__imp_load_RoGetActivationFactory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149658,"/size":139,"@id":"__imp_load_RoGetActivationFactory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":266999,"/size":19,"@id":"`CDXGIOutputDuplication::CDXGIOutputDuplication'::`1'::dtor$1"}

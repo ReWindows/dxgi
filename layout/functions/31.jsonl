@@ -8,8 +8,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":274740,"/size":148,"@id":"?WarpEndSystemMemoryCreation@CDXGIOutputDuplication@@AEAAXPEAVIWarpPrivateAPI@@J@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":48340,"/size":27,"@id":"?_Tidy@?$vector@EV?$allocator@E@std@@@std@@IEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":283516,"/size":156,"@id":"McTemplateU0pqqp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":148100,"/size":18,"@id":"__imp_load_SetForegroundWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":148228,"/size":18,"@id":"__imp_load_SetForegroundWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":465414,"/size":27,"@id":"`CD3D12Device::OpenSharedResource1'::`1'::catch$3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":161104,"/size":12,"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":161232,"/size":12,"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":324810,"/size":12,"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":164776,"/size":49,"@id":"`CDXGISwapChain::HybridInfo::HybridInfo'::`1'::dtor$8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":164904,"/size":49,"@id":"`CDXGISwapChain::HybridInfo::HybridInfo'::`1'::dtor$8"}

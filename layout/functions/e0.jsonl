@@ -6,5 +6,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":32312,"/size":48,"@id":"?wil_details_GetNtDllModuleHandle@@YAPEAUHINSTANCE__@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":369279,"/size":12,"@id":"`CDXGIFactory::DumpObject'::`1'::dtor$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":273401,"/size":12,"@id":"`CDXGIOutputDuplication::Initialize'::`1'::dtor$6"}
-{"/cfg_edges":[],"/instructions":[],"/rva":161977,"/size":32,"@id":"`std::vector<SOutputDesc,std::allocator<SOutputDesc> >::_Reallocate'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":143232,"/size":32,"@id":"atexit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":162105,"/size":32,"@id":"`std::vector<SOutputDesc,std::allocator<SOutputDesc> >::_Reallocate'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":143360,"/size":32,"@id":"atexit"}

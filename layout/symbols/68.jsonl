@@ -2,7 +2,7 @@
 {"/rva":267104,"/size":0,"/vaddr":6442718048,"@id":"??1?$CComPtr@UIUnknown@@@ATL@@QEAA@XZ"}
 {"/rva":476968,"/size":0,"/vaddr":6442927912,"@id":"??_7CDXGISwapChainApplicationClass@@6BIDXGIDecodeSwapChain@@@"}
 {"/rva":511456,"/size":0,"/vaddr":6442962400,"@id":"??_C@_0BI@OLBBIHPI@D3DKMTMarkDeviceAsError?$AA@"}
-{"/rva":521480,"/size":0,"/vaddr":6442972424,"@id":"??_C@_0CB@NCCINHNK@LoadLibrary?5for?5DListDLL?5failed?4@"}
+{"/rva":521576,"/size":0,"/vaddr":6442972520,"@id":"??_C@_0CB@NCCINHNK@LoadLibrary?5for?5DListDLL?5failed?4@"}
 {"/rva":253696,"/size":0,"/vaddr":6442704640,"@id":"??_E?$_Func_base@_NPEAX_KPEAX_KIU_Nil@wistd@@U12@@wistd@@UEAAPEAXI@Z"}
 {"/rva":267776,"/size":1840,"/vaddr":6442718720,"@id":"?AcquireNextFrame@CDXGIOutputDuplication@@UEAAJIPEAUDXGI_OUTDUPL_FRAME_INFO@@PEAPEAUIDXGIResource@@@Z"}
 {"/rva":342692,"/size":395,"/vaddr":6442793636,"@id":"?EnsureSprite@DCompositionInfo@CLazyModule@@AEAAJ_N@Z"}
@@ -16,8 +16,8 @@
 {"/procedure_size":1813,"/rva":63180,"/size":1813,"/vaddr":6442514124,"@id":"CDXGISwapChain::CreateBuffers"}
 {"/rva":502304,"/size":0,"/vaddr":6442953248,"@id":"__imp_EtwEventWriteTransfer"}
 {"/rva":684992,"/size":0,"/vaddr":6443135936,"@id":"__imp_GetProcessDpiAwarenessInternal"}
-{"/procedure_size":12,"/rva":160559,"/size":12,"/vaddr":6442611503,"@id":"`ATL::CComObject<CDXGIOutput>::CComObject<CDXGIOutput>'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":160687,"/size":12,"/vaddr":6442611631,"@id":"`ATL::CComObject<CDXGIOutput>::CComObject<CDXGIOutput>'::`1'::dtor$0"}
 {"/procedure_size":12,"/rva":332535,"/size":12,"/vaddr":6442783479,"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIFactory7>::SetPrivateDataHelper'::`1'::dtor$3"}
 {"/procedure_size":12,"/rva":391983,"/size":12,"/vaddr":6442842927,"@id":"`CDXGISwapChain::CreateProxyFlipHelper'::`1'::dtor$1"}
 {"/procedure_size":12,"/rva":340046,"/size":12,"/vaddr":6442790990,"@id":"`CheckDxgiDebugDll'::`1'::dtor$0"}
-{"/procedure_size":19,"/rva":161794,"/size":19,"/vaddr":6442612738,"@id":"`SAdapterDesc::SAdapterDesc'::`1'::dtor$0#1"}
+{"/procedure_size":19,"/rva":161922,"/size":19,"/vaddr":6442612866,"@id":"`SAdapterDesc::SAdapterDesc'::`1'::dtor$0#1"}

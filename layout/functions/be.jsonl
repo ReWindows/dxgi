@@ -4,5 +4,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":275836,"/size":340,"@id":"?InitMutex@CDXGIMutexInSeparateThread@@QEAAJPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":55404,"/size":128,"@id":"?InitializeSwapChainBuffers@CDXGISwapChain@@QEAAXAEBUTConstructorArgs@1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":264736,"/size":16,"@id":"?name@_System_error_category@std@@UEBAPEBDXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":145672,"/size":139,"@id":"__imp_load_CreateCompatibleDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":145800,"/size":139,"@id":"__imp_load_CreateCompatibleDC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":273308,"/size":12,"@id":"`CDXGIOutputDuplication::Initialize'::`1'::dtor$1"}

@@ -1,19 +1,19 @@
 {"/rva":480144,"/size":0,"/vaddr":6442931088,"@id":"??_7?$CComObject@VCDXGIFactory@@@ATL@@6BIDXGIFactoryTest@@@"}
 {"/rva":512520,"/size":0,"/vaddr":6442963464,"@id":"??_C@_0CD@BBMPCDPI@D3DKMTGetSharedResourceAdapterLu@"}
-{"/rva":552864,"/size":0,"/vaddr":6443003808,"@id":"??_C@_0DL@EGPMHODO@Failed?5loading?5the?5UMD?5while?5dri@"}
+{"/rva":552960,"/size":0,"/vaddr":6443003904,"@id":"??_C@_0DL@EGPMHODO@Failed?5loading?5the?5UMD?5while?5dri@"}
 {"/rva":16048,"/size":0,"/vaddr":6442466992,"@id":"?GetMaximumFrameLatency@CDXGISwapChain@@UEAAJPEAI@Z"}
 {"/rva":65032,"/size":36,"/vaddr":6442515976,"@id":"?IsYUVSwapChain@CDXGISwapChain@@QEBA_NXZ"}
 {"/rva":468112,"/size":208,"/vaddr":6442919056,"@id":"?Release@?$CUseCountedObject@VCD3D12Fence@@@@UEAAKXZ"}
 {"/procedure_size":113,"/rva":52000,"/size":113,"/vaddr":6442502944,"@id":"CDXGISwapChain::DestroyFocusProxyWindow"}
 {"/rva":508312,"/size":0,"/vaddr":6442959256,"@id":"GUID_ATLVer70"}
 {"/procedure_size":67,"/rva":47268,"/size":67,"/vaddr":6442498212,"@id":"ThreadAffinitizedWorkerThread<enum MUTEX_COMMANDS>::CleanupThread"}
-{"/rva":559584,"/size":0,"/vaddr":6443010528,"@id":"_GUID_6102dee4_af59_4b09_b999_b44d73f09b24"}
+{"/rva":559600,"/size":0,"/vaddr":6443010544,"@id":"_GUID_6102dee4_af59_4b09_b999_b44d73f09b24"}
 {"/rva":507656,"/size":0,"/vaddr":6442958600,"@id":"_GUID_9b7e4a04_342c_4106_a19f_4f2704f689f0"}
-{"/rva":555512,"/size":0,"/vaddr":6443006456,"@id":"_GUID_b14887d9_f537_4af5_b379_7d33031be773"}
-{"/rva":624504,"/size":0,"/vaddr":6443075448,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_core_winrt_error_l1_1_1_dll"}
-{"/rva":145323,"/size":18,"/vaddr":6442596267,"@id":"__imp_load_GetDisplayConfigBufferSizes"}
-{"/rva":559944,"/size":0,"/vaddr":6443010888,"@id":"__real@3b4d2e1c"}
+{"/rva":555608,"/size":0,"/vaddr":6443006552,"@id":"_GUID_b14887d9_f537_4af5_b379_7d33031be773"}
+{"/rva":624480,"/size":0,"/vaddr":6443075424,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_core_winrt_error_l1_1_1_dll"}
+{"/rva":145451,"/size":18,"/vaddr":6442596395,"@id":"__imp_load_GetDisplayConfigBufferSizes"}
+{"/rva":559960,"/size":0,"/vaddr":6443010904,"@id":"__real@3b4d2e1c"}
 {"/procedure_size":12,"/rva":364285,"/size":12,"/vaddr":6442815229,"@id":"`CDXGIFactory::CreateIndirectSwapChainImpl'::`1'::dtor$0"}
 {"/procedure_size":12,"/rva":4816,"/size":12,"/vaddr":6442455760,"@id":"`dynamic initializer for 'ProxyWindowClass''"}
 {"/procedure_size":559,"/rva":86224,"/size":559,"/vaddr":6442537168,"@id":"std::vector<SOutputDesc,std::allocator<SOutputDesc> >::_Insert_n"}
-{"/rva":625184,"/size":0,"/vaddr":6443076128,"@id":"ext-ms-win-ntuser-misc-l1-2-0_NULL_THUNK_DATA_DLN"}
+{"/rva":625160,"/size":0,"/vaddr":6443076104,"@id":"ext-ms-win-ntuser-misc-l1-2-0_NULL_THUNK_DATA_DLN"}

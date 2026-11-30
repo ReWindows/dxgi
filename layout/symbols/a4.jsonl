@@ -4,9 +4,9 @@
 {"/rva":507472,"/size":0,"/vaddr":6442958416,"@id":"??_C@_1EM@HAHCIFAE@?$AAD?$AAX?$AAG?$AA?3?$AAP?$AAC?$AAI?$AA_?$AAV?$AAE?$AAN?$AA_?$AA?$CF?$AA0?$AA4?$AAX?$AA?$CG?$AAD?$AAE?$AAV?$AA_?$AA?$CF?$AA0?$AA4?$AAX?$AA?$CG?$AAS?$AAU?$AAB?$AAS?$AAY?$AAS@"}
 {"/rva":29916,"/size":0,"/vaddr":6442480860,"@id":"?GetCachedVariantState@?$Feature@U__WilFeatureTraits_Feature_DXGI_eFSE_Enablement_Policy@@@wil@@CA?AW4Variant_DXGI_eFSE_Enablement_Policy@@XZ"}
 {"/rva":40176,"/size":0,"/vaddr":6442491120,"@id":"?QueryInterface@?$CComObject@VCDXGIAdapter@@@ATL@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":154336,"/size":16,"/vaddr":6442605280,"@id":"?QueryInterface@?$CComObject@VCDXGIFactory@@@ATL@@WLA@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":154464,"/size":16,"/vaddr":6442605408,"@id":"?QueryInterface@?$CComObject@VCDXGIFactory@@@ATL@@WLA@EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":332668,"/size":148,"/vaddr":6442783612,"@id":"?SetStretchSupported@CDXGIOutput@@QEBAX_N@Z"}
-{"/rva":551784,"/size":0,"/vaddr":6443002728,"@id":"IDXGISwapChain_GetFrameLatencyWaitableObject_Start"}
+{"/rva":551880,"/size":0,"/vaddr":6443002824,"@id":"IDXGISwapChain_GetFrameLatencyWaitableObject_Start"}
 {"/rva":641528,"/size":0,"/vaddr":6443092472,"@id":"__hmod__ext_ms_win_rtcore_ntuser_dpi_l1_1_0_dll"}
 {"/rva":501288,"/size":0,"/vaddr":6442952232,"@id":"__imp_AcquireSRWLockShared"}
 {"/rva":502416,"/size":0,"/vaddr":6442953360,"@id":"__imp_RtlIsCriticalSectionLockedByThread"}
@@ -18,4 +18,4 @@
 {"/procedure_size":12,"/rva":372937,"/size":12,"/vaddr":6442823881,"@id":"`FullscreenWatchdogThreadWorker'::`1'::dtor$3"}
 {"/procedure_size":12,"/rva":329741,"/size":12,"/vaddr":6442780685,"@id":"`IsCompatibleWithDevice'::`1'::dtor$1"}
 {"/procedure_size":12,"/rva":4128,"/size":12,"/vaddr":6442455072,"@id":"`dynamic initializer for 'std::_Error_objects<int>::_System_object''"}
-{"/rva":628768,"/size":0,"/vaddr":6443079712,"@id":"api-ms-win-rtcore-ntuser-private-l1-1-7_NULL_THUNK_DATA_DLB"}
+{"/rva":628744,"/size":0,"/vaddr":6443079688,"@id":"api-ms-win-rtcore-ntuser-private-l1-1-7_NULL_THUNK_DATA_DLB"}

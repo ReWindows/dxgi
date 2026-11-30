@@ -5,5 +5,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":420420,"/size":344,"@id":"?TransformDirtyRegions@CDXGISwapChain@@QEAAXAEAU_D3DKMT_DIRTYREGIONS@@PEBUtagRECT@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":332547,"/size":27,"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIFactory7>::SetPrivateDataHelper'::`1'::catch$13"}
 {"/cfg_edges":[],"/instructions":[],"/rva":398509,"/size":12,"@id":"`GetContainedOutputHwnd'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":151254,"/size":12,"@id":"ceilf"}
-{"/cfg_edges":[],"/instructions":[],"/rva":143713,"/size":12,"@id":"memmove"}
+{"/cfg_edges":[],"/instructions":[],"/rva":151382,"/size":12,"@id":"ceilf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":143841,"/size":12,"@id":"memmove"}

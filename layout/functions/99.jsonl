@@ -6,6 +6,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":343328,"/size":84,"@id":"?GetMarshalSizeMax@FtmBase@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAXK1KPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":278632,"/size":36,"@id":"?IsD3D10Level9@@YA_NPEAUHINSTANCE__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":365031,"/size":12,"@id":"`CDXGIFactory::CreateOutputFromHandle'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":158216,"/size":37,"@id":"`CDXGIOutput::CheckOverlaySupport'::`1'::catch$7"}
+{"/cfg_edges":[],"/instructions":[],"/rva":158344,"/size":37,"@id":"`CDXGIOutput::CheckOverlaySupport'::`1'::catch$7"}
 {"/cfg_edges":[],"/instructions":[],"/rva":372843,"/size":12,"@id":"`FullscreenWatchdogThreadWorker'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":157993,"/size":12,"@id":"`StereoModuleData::EvalAvailability'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":158121,"/size":12,"@id":"`StereoModuleData::EvalAvailability'::`1'::dtor$0"}

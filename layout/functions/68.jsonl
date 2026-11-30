@@ -9,8 +9,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":411528,"/size":104,"@id":"?ReportUsageToService@?$Feature@U__WilFeatureTraits_Feature_DXGI_WindowAndDisplayMismatchShim@@@wil@@CAX_NW4ReportingKind@2@_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":49664,"/size":99,"@id":"?UnregisterOcclusionStatus@CDXGIFactory@@UEAAXK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":350504,"/size":44,"@id":"?_End@?$_Hash@V?$_Umap_traits@PEAUHWND__@@UDCompositionInfo@CLazyModule@@V?$_Uhash_compare@PEAUHWND__@@U?$hash@PEAUHWND__@@@std@@U?$equal_to@PEAUHWND__@@@3@@std@@V?$allocator@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@@5@$0A@@std@@@std@@IEAA?AV?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@@std@@@std@@@2@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":160559,"/size":12,"@id":"`ATL::CComObject<CDXGIOutput>::CComObject<CDXGIOutput>'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":160687,"/size":12,"@id":"`ATL::CComObject<CDXGIOutput>::CComObject<CDXGIOutput>'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":332535,"/size":12,"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIFactory7>::SetPrivateDataHelper'::`1'::dtor$3"}
 {"/cfg_edges":[],"/instructions":[],"/rva":391983,"/size":12,"@id":"`CDXGISwapChain::CreateProxyFlipHelper'::`1'::dtor$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":340046,"/size":12,"@id":"`CheckDxgiDebugDll'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":161920,"/size":19,"@id":"`SAdapterDesc::SAdapterDesc'::`1'::dtor$0#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":162048,"/size":19,"@id":"`SAdapterDesc::SAdapterDesc'::`1'::dtor$0#1"}

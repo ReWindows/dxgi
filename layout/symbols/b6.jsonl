@@ -1,4 +1,4 @@
-{"/rva":513224,"/size":0,"/vaddr":6442964168,"@id":"??_C@_0BC@NJECKMKE@no?5lock?5available?$AA@"}
+{"/rva":513152,"/size":0,"/vaddr":6442964096,"@id":"??_C@_0BC@NJECKMKE@no?5lock?5available?$AA@"}
 {"/rva":305984,"/size":128,"/vaddr":6442756928,"@id":"?CloserDMF@?$CCloserDMF@$01@@UEBA_NAEBVCDXGIModeDesc@@0@Z"}
 {"/rva":462960,"/size":64,"/vaddr":6442913904,"@id":"?GetGammaCaps@CD3D12Device@@UEAAJPEAUDXGI_GAMMA_CONTROL_CAPABILITIES@@@Z"}
 {"/rva":399888,"/size":300,"/vaddr":6442850832,"@id":"?GetMatrixTransform@CDXGISwapChain@@UEAAJPEAUDXGI_MATRIX_3X2_F@@@Z"}
@@ -6,11 +6,11 @@
 {"/rva":429024,"/size":240,"/vaddr":6442879968,"@id":"?SetHardwareProtection@CDXGISwapChain@@UEAAJH@Z"}
 {"/rva":492784,"/size":0,"/vaddr":6442943728,"@id":"?_entries@?1??_GetEntries@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGIOutputDuplication@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B"}
 {"/procedure_size":49,"/rva":51404,"/size":49,"/vaddr":6442502348,"@id":"CDXGISwapChain::MakeWindowAssociation"}
-{"/rva":520808,"/size":0,"/vaddr":6442971752,"@id":"_GUID_0adf7d52_929c_4e61_addb_ffed30de66ef"}
-{"/rva":630332,"/size":0,"/vaddr":6443081276,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-file-l1-1-0"}
+{"/rva":520904,"/size":0,"/vaddr":6442971848,"@id":"_GUID_0adf7d52_929c_4e61_addb_ffed30de66ef"}
+{"/rva":630300,"/size":0,"/vaddr":6443081244,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-file-l1-1-0"}
 {"/rva":500768,"/size":0,"/vaddr":6442951712,"@id":"__imp_GetFileSize"}
 {"/rva":500792,"/size":0,"/vaddr":6442951736,"@id":"__imp_GetHandleInformation"}
-{"/rva":149542,"/size":0,"/vaddr":6442600486,"@id":"__tailMerge_api_ms_win_core_winrt_l1_1_0_dll"}
-{"/procedure_size":34,"/rva":163039,"/size":34,"/vaddr":6442613983,"@id":"`CDXGIAdapter::CheckInterfaceSupport'::`1'::catch$3"}
-{"/procedure_size":12,"/rva":158016,"/size":12,"/vaddr":6442608960,"@id":"`StereoModuleData::EvalAvailability'::`1'::dtor$1"}
+{"/rva":149670,"/size":0,"/vaddr":6442600614,"@id":"__tailMerge_api_ms_win_core_winrt_l1_1_0_dll"}
+{"/procedure_size":34,"/rva":163167,"/size":34,"/vaddr":6442614111,"@id":"`CDXGIAdapter::CheckInterfaceSupport'::`1'::catch$3"}
+{"/procedure_size":12,"/rva":158144,"/size":12,"/vaddr":6442609088,"@id":"`StereoModuleData::EvalAvailability'::`1'::dtor$1"}
 {"/procedure_size":37,"/rva":262939,"/size":37,"/vaddr":6442713883,"@id":"`std::basic_string<char,std::char_traits<char>,std::allocator<char> >::_Copy'::`1'::catch$0"}

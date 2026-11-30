@@ -1,10 +1,10 @@
 {"/rva":508264,"/size":0,"/vaddr":6442959208,"@id":"??_C@_09HMABHLGO@ForceWARP?$AA@"}
-{"/rva":558840,"/size":0,"/vaddr":6443009784,"@id":"??_C@_0BE@FBLJBPKC@D3DKMTOpenSwapChain?$AA@"}
-{"/rva":513976,"/size":0,"/vaddr":6442964920,"@id":"??_C@_0BH@KAPBAIJF@protocol_not_supported?$AA@"}
+{"/rva":558856,"/size":0,"/vaddr":6443009800,"@id":"??_C@_0BE@FBLJBPKC@D3DKMTOpenSwapChain?$AA@"}
+{"/rva":513904,"/size":0,"/vaddr":6442964848,"@id":"??_C@_0BH@KAPBAIJF@protocol_not_supported?$AA@"}
 {"/rva":509984,"/size":0,"/vaddr":6442960928,"@id":"??_C@_0BM@IGGAAJEF@D3DKMTSetAllocationPriority?$AA@"}
-{"/rva":515112,"/size":0,"/vaddr":6442966056,"@id":"??_C@_0BO@BJBOMOEJ@resource?5deadlock?5would?5occur?$AA@"}
-{"/rva":152592,"/size":16,"/vaddr":6442603536,"@id":"?AddRef@?$CComObject@VCDXGIAdapter@@@ATL@@WEHI@EAAKXZ"}
-{"/rva":152832,"/size":0,"/vaddr":6442603776,"@id":"?AddRef@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WJA@EAAKXZ"}
+{"/rva":515040,"/size":0,"/vaddr":6442965984,"@id":"??_C@_0BO@BJBOMOEJ@resource?5deadlock?5would?5occur?$AA@"}
+{"/rva":152720,"/size":16,"/vaddr":6442603664,"@id":"?AddRef@?$CComObject@VCDXGIAdapter@@@ATL@@WEHI@EAAKXZ"}
+{"/rva":152960,"/size":0,"/vaddr":6442603904,"@id":"?AddRef@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WJA@EAAKXZ"}
 {"/rva":306256,"/size":128,"/vaddr":6442757200,"@id":"?CloserDMF@?$CCloserDMF@$03@@UEBA_NAEBVCDXGIModeDesc@@0@Z"}
 {"/rva":366032,"/size":304,"/vaddr":6442816976,"@id":"?CreateSwapChainDWM@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC1@@PEAUDXGI_SWAP_CHAIN_FULLSCREEN_DESC@@PEAUIDXGIOutput@@PEAPEAUIDXGISwapChainDWM@@@Z"}
 {"/rva":78112,"/size":0,"/vaddr":6442529056,"@id":"?GetAppCompatString@@YAHPEA_KPEAD_N@Z"}
@@ -13,14 +13,14 @@
 {"/rva":34828,"/size":0,"/vaddr":6442485772,"@id":"?Write@UsageIndexProperty@details_abi@wil@@QEBA_NAEAPEAEPEAE@Z"}
 {"/rva":641768,"/size":0,"/vaddr":6443092712,"@id":"?g_wil_details_ntdllModuleHandle@@3PEAUHINSTANCE__@@EA"}
 {"/rva":651456,"/size":0,"/vaddr":6443102400,"@id":"?userStoreProbe@?1??IsFeatureConfigured@details@wil@@YA_NPEAUwil_FeatureState@@I_NW4wil_FeatureStore@@@Z@4Twil_details_FeaturePropertyCache@@A"}
-{"/rva":550488,"/size":0,"/vaddr":6443001432,"@id":"IDXGISwapChainPartner_PresentBuffer_Start"}
+{"/rva":550584,"/size":0,"/vaddr":6443001528,"@id":"IDXGISwapChainPartner_PresentBuffer_Start"}
 {"/rva":429744,"/size":464,"/vaddr":6442880688,"@id":"McTemplateU0ppqqqqqqqqqqqqqqqqq"}
-{"/rva":630092,"/size":0,"/vaddr":6443081036,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-sysinfo-l1-1-0"}
+{"/rva":630060,"/size":0,"/vaddr":6443081004,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-sysinfo-l1-1-0"}
 {"/rva":501320,"/size":0,"/vaddr":6442952264,"@id":"__imp_CreateMutexW"}
 {"/rva":684912,"/size":0,"/vaddr":6443135856,"@id":"__imp_SetRectRgn"}
-{"/rva":148082,"/size":18,"/vaddr":6442599026,"@id":"__imp_load_GetForegroundWindow"}
-{"/rva":151328,"/size":32,"/vaddr":6442602272,"@id":"_guard_dispatch_icall_nop"}
+{"/rva":148210,"/size":18,"/vaddr":6442599154,"@id":"__imp_load_GetForegroundWindow"}
+{"/rva":151456,"/size":32,"/vaddr":6442602400,"@id":"_guard_dispatch_icall_nop"}
 {"/procedure_size":12,"/rva":364297,"/size":12,"/vaddr":6442815241,"@id":"`CDXGIFactory::CreateIndirectSwapChainImpl'::`1'::dtor$1"}
-{"/procedure_size":12,"/rva":159712,"/size":12,"/vaddr":6442610656,"@id":"`CDXGISwapChain::InitializeSwapChainCompositionState'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":159544,"/size":12,"/vaddr":6442610488,"@id":"`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::dtor$0"}
-{"/procedure_size":47,"/rva":167319,"/size":47,"/vaddr":6442618263,"@id":"``eh vector copy constructor iterator''::`1'::fin$0"}
+{"/procedure_size":12,"/rva":159840,"/size":12,"/vaddr":6442610784,"@id":"`CDXGISwapChain::InitializeSwapChainCompositionState'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":159672,"/size":12,"/vaddr":6442610616,"@id":"`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::dtor$0"}
+{"/procedure_size":47,"/rva":167447,"/size":47,"/vaddr":6442618391,"@id":"``eh vector copy constructor iterator''::`1'::fin$0"}

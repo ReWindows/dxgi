@@ -10,6 +10,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":347072,"/size":44,"@id":"?UnmarshalInterface@FtmBase@WRL@Microsoft@@UEAAJPEAUIStream@@AEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":117376,"/size":16,"@id":"?_GetEntries@?$CDXGIDeviceSubObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput6@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":28852,"/size":52,"@id":"?__private_GetVariant@?$Feature@U__WilFeatureTraits_Feature_DXGI_eFSE_Enablement_Policy@@@wil@@SA?AW4Variant_DXGI_eFSE_Enablement_Policy@@W4VariantReportingKind@2@_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":145413,"/size":18,"@id":"__imp_load_MonitorFromRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":145541,"/size":18,"@id":"__imp_load_MonitorFromRect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":397263,"/size":12,"@id":"`CDXGISwapChain::FlipHybridPrimary'::`1'::dtor$3"}
 {"/cfg_edges":[],"/instructions":[],"/rva":316260,"/size":12,"@id":"`CopySrcToStagingSurface'::`1'::dtor$1"}

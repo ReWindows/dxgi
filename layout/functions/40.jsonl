@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":277564,"/size":16,"@id":"??1?$pair@U_GUID@@VCPrivateData@@@std@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":304120,"/size":104,"@id":"??1CETWEvent_IDXGIOutput_GetFrameStatistics@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":152924,"/size":916,"@id":"?CheckOcclusion@CDXGIFactory@@SAJPEAUHWND__@@0PEA_N1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":153052,"/size":916,"@id":"?CheckOcclusion@CDXGIFactory@@SAJPEAUHWND__@@0PEA_N1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":399456,"/size":64,"@id":"?GetFrameStatisticsPartner@CDXGISwapChain@@UEAAJPEAUDXGI_FRAME_STATISTICS_PARTNER@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":131228,"/size":97,"@id":"?PrepUser@CPrepWin32Sentinel@CDXGISwapChain@@AEAAJAEBUDXGI_OUTPUT_DESC@@PEBVCDXGIModeDesc@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":156636,"/size":1163,"@id":"?QueryUserGPUPreferenceForCurrentProcessImpl@@YA?AW4GENERAL_GPU_PREFERENCE@@P6AXJPEBD0H@Z@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":131356,"/size":97,"@id":"?PrepUser@CPrepWin32Sentinel@CDXGISwapChain@@AEAAJAEBUDXGI_OUTPUT_DESC@@PEBVCDXGIModeDesc@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":156764,"/size":1163,"@id":"?QueryUserGPUPreferenceForCurrentProcessImpl@@YA?AW4GENERAL_GPU_PREFERENCE@@P6AXJPEBD0H@Z@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":473560,"/size":28,"@id":"GetValidGpuPreference"}
-{"/cfg_edges":[],"/instructions":[],"/rva":149168,"/size":84,"@id":"IsShell_IsLockedPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":166776,"/size":93,"@id":"__DllMainCRTStartup$filt$5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149296,"/size":84,"@id":"IsShell_IsLockedPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":166904,"/size":93,"@id":"__DllMainCRTStartup$filt$5"}
 {"/cfg_edges":[],"/instructions":[],"/rva":436732,"/size":12,"@id":"`CDXGIIndirectSwapChain::Create'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":444577,"/size":32,"@id":"`std::vector<unsigned int,std::allocator<unsigned int> >::resize'::`1'::catch$0"}
