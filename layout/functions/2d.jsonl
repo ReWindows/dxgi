@@ -1,21 +1,21 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":294444,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_SIGNALSYNCHRONIZATIONOBJECTFROMGPU2 const *)>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":588292,"/size":124,"@id":"??$make_unique_hlocal_nothrow@$$BY0A@G@wil@@YA?AV?$unique_ptr@$$BY0A@GU?$function_deleter@P6APEAXPEAX@Z$1?LocalFree@@YAPEAX0@Z@wil@@@wistd@@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":588788,"/size":36,"@id":"??0?$producer_convert@UApartmentObserver@?1??ensure_current_apartment_variables@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@QEAAPEAUapartment_variable_storage@345@XZ@UIApartmentShutdown@@X@impl@winrt@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":472060,"/size":40,"@id":"??1SemaphoreValue@details_abi@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":756304,"/size":160,"@id":"?CreateEffect@SREffect@@YAJIPEAPEAUISwapChainEffect@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":207448,"/size":84,"@id":"?DestroyPrimarySurface@CDXGISwapChain@@IEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":354720,"/size":208,"@id":"?Execute@CHDRConverter@@UEAAJPEBUDXGI_EFFECT_EXECUTE_PARAMS@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":487776,"/size":32,"@id":"?GetDevice@?$CDXGIDeviceSubObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter5@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":14184,"/size":540,"@id":"?InitThunks@CDXGIIndirectSwapChain@@AEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":13056,"/size":112,"@id":"?QueryInterface@?$CComCachedTearOffObject@VCDXGISwapChainDWMLegacy@@@ATL@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":760128,"/size":76,"@id":"?Release@CSREffect@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":563092,"/size":124,"@id":"?RemoveComposition@DCompositionInfo@CLazyModule@@QEAAJ_NPEA_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":465833,"/size":12,"@id":"CoCreateFreeThreadedMarshaler"}
-{"/cfg_edges":[],"/instructions":[],"/rva":707804,"/size":244,"@id":"SdbpCheckMatchingWildcardRegistryEntry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":837770,"/size":19,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$6"}
-{"/cfg_edges":[],"/instructions":[],"/rva":856904,"/size":30,"@id":"`CD3D12Device::CreateSurfaceInternalExtended'::`1'::catch$24"}
-{"/cfg_edges":[],"/instructions":[],"/rva":851720,"/size":12,"@id":"`CD3D12Device::CreateSurfaceInternalExtended'::`1'::dtor$6"}
-{"/cfg_edges":[],"/instructions":[],"/rva":361152,"/size":105,"@id":"`dynamic initializer for 'CPaperWhiteBrightnessListener::s_Singleton''"}
-{"/cfg_edges":[],"/instructions":[],"/rva":850132,"/size":85,"@id":"`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":733936,"/size":9,"@id":"std::_Func_impl_no_alloc<<lambda_118ec12306b1fd365d32913d80dcee15>,void>::_Target_type"}
-{"/cfg_edges":[],"/instructions":[],"/rva":422024,"/size":58,"@id":"wil::details::lambda_call<<lambda_b460c24b2bb26aefceb3ff2377f03601> >::~lambda_call<<lambda_b460c24b2bb26aefceb3ff2377f03601> >"}
+{"/cfg_edges":[],"/instructions":[],"/rva":289244,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_SIGNALSYNCHRONIZATIONOBJECTFROMGPU2 const *)>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":584704,"/size":124,"@id":"??$make_unique_hlocal_nothrow@$$BY0A@G@wil@@YA?AV?$unique_ptr@$$BY0A@GU?$function_deleter@P6APEAXPEAX@Z$1?LocalFree@@YAPEAX0@Z@wil@@@wistd@@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":585348,"/size":36,"@id":"??0?$producer_convert@UApartmentObserver@?1??ensure_current_apartment_variables@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@QEAAPEAUapartment_variable_storage@345@XZ@UIApartmentShutdown@@X@impl@winrt@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":468700,"/size":40,"@id":"??1SemaphoreValue@details_abi@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":748624,"/size":160,"@id":"?CreateEffect@SREffect@@YAJIPEAPEAUISwapChainEffect@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":116132,"/size":84,"@id":"?DestroyPrimarySurface@CDXGISwapChain@@IEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":349248,"/size":208,"@id":"?Execute@CHDRConverter@@UEAAJPEBUDXGI_EFFECT_EXECUTE_PARAMS@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":484432,"/size":32,"@id":"?GetDevice@?$CDXGIDeviceSubObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter5@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":147676,"/size":540,"@id":"?InitThunks@CDXGIIndirectSwapChain@@AEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":145072,"/size":112,"@id":"?QueryInterface@?$CComCachedTearOffObject@VCDXGISwapChainDWMLegacy@@@ATL@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":751600,"/size":76,"@id":"?Release@CSREffect@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":558660,"/size":124,"@id":"?RemoveComposition@DCompositionInfo@CLazyModule@@QEAAJ_NPEA_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":462473,"/size":12,"@id":"CoCreateFreeThreadedMarshaler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":700108,"/size":244,"@id":"SdbpCheckMatchingWildcardRegistryEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":836737,"/size":19,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":844896,"/size":30,"@id":"`CD3D12Device::CreateSurfaceInternalExtended'::`1'::catch$24"}
+{"/cfg_edges":[],"/instructions":[],"/rva":839784,"/size":12,"@id":"`CD3D12Device::CreateSurfaceInternalExtended'::`1'::dtor$6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":355392,"/size":105,"@id":"`dynamic initializer for 'CPaperWhiteBrightnessListener::s_Singleton''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":838196,"/size":85,"@id":"`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":726256,"/size":9,"@id":"std::_Func_impl_no_alloc<<lambda_118ec12306b1fd365d32913d80dcee15>,void>::_Target_type"}
+{"/cfg_edges":[],"/instructions":[],"/rva":419000,"/size":58,"@id":"wil::details::lambda_call<<lambda_b460c24b2bb26aefceb3ff2377f03601> >::~lambda_call<<lambda_b460c24b2bb26aefceb3ff2377f03601> >"}

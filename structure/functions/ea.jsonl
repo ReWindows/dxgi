@@ -1,3 +1,4 @@
+{"@id":"<lambda_87ee263a8f242531fe88d87186f66bd1>::operator()","symbol_ids":["<lambda_87ee263a8f242531fe88d87186f66bd1>::operator()"]}
 {"@id":"??0CDXGISwapChainApplicationClass@@QEAA@AEBUTConstructorArgs@CDXGISwapChain@@PEAUILockOwner@@@Z","symbol_ids":["??0CDXGISwapChainApplicationClass@@QEAA@AEBUTConstructorArgs@CDXGISwapChain@@PEAUILockOwner@@@Z"]}
 {"@id":"??1CETWEvent_IDXGISwapChain_GetFrameStatistics@@QEAA@XZ","symbol_ids":["??1CETWEvent_IDXGISwapChain_GetFrameStatistics@@QEAA@XZ"]}
 {"@id":"??8@YA_NAEBUDXGI_DDI_MODE_DESC@@0@Z","symbol_ids":["??8@YA_NAEBUDXGI_DDI_MODE_DESC@@0@Z"]}
@@ -5,6 +6,7 @@
 {"@id":"?CreateCBSRDescriptor@CShaderRenderPass@SREffectRenderPassDx12@@AEAAJXZ","symbol_ids":["?CreateCBSRDescriptor@CShaderRenderPass@SREffectRenderPassDx12@@AEAAJXZ"]}
 {"@id":"?DeviceSupportsCrossAdapterRT@@YA_NPEAUID3D12Device@@@Z","symbol_ids":["?DeviceSupportsCrossAdapterRT@@YA_NPEAUID3D12Device@@@Z"]}
 {"@id":"?GetAdapterHandle@CDXGIOutput@@QEBAIXZ","symbol_ids":["?GetAdapterHandle@CDXGIOutput@@QEBAIXZ"]}
+{"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_TestLoc03@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_TestLoc03@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
 {"@id":"?GetFailureLogString@wil@@YAJPEAG_KAEBUFailureInfo@1@@Z","symbol_ids":["?GetFailureLogString@wil@@YAJPEAG_KAEBUFailureInfo@1@@Z"]}
 {"@id":"?IsFullscreenDDAAllowed@CDXGISwapChain@@IEAA_NXZ","symbol_ids":["?IsFullscreenDDAAllowed@CDXGISwapChain@@IEAA_NXZ"]}
 {"@id":"?IsWindowCloaked@@YAHPEAUHWND__@@@Z","symbol_ids":["?IsWindowCloaked@@YAHPEAUHWND__@@@Z"]}
@@ -15,7 +17,6 @@
 {"@id":"?_Unchecked_erase@?$_Hash@V?$_Umap_traits@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@Vany@std@@V?$_Uhash_compare@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@U?$hash@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@std@@U?$equal_to@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@5@@5@V?$allocator@U?$pair@QEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@Vany@std@@@std@@@5@$0A@@std@@@std@@AEAAPEAU?$_List_node@U?$pair@QEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@Vany@std@@@std@@PEAX@2@PEAU32@QEAU32@@Z","symbol_ids":["?_Unchecked_erase@?$_Hash@V?$_Umap_traits@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@Vany@std@@V?$_Uhash_compare@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@U?$hash@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@std@@U?$equal_to@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@5@@5@V?$allocator@U?$pair@QEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@Vany@std@@@std@@@5@$0A@@std@@@std@@AEAAPEAU?$_List_node@U?$pair@QEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@Vany@std@@@std@@PEAX@2@PEAU32@QEAU32@@Z"]}
 {"@id":"McTemplateU0qdqs_EtwEventWriteTransfer","symbol_ids":["McTemplateU0qdqs_EtwEventWriteTransfer"]}
 {"@id":"_o__seh_filter_dll","symbol_ids":["_o__seh_filter_dll","_seh_filter_dll"]}
-{"@id":"`<lambda_5ba781288c6404e3e8a0f12cc20d39a7>::operator()'::`1'::dtor$4","symbol_ids":["`<lambda_5ba781288c6404e3e8a0f12cc20d39a7>::operator()'::`1'::dtor$4"]}
 {"@id":"`CD3D12Device::CreateSurfaceInternalExtended'::`1'::catch$25","symbol_ids":["`CD3D12Device::CreateSurfaceInternalExtended'::`1'::catch$25"]}
 {"@id":"`CDXGIOutputDuplication::AcquireNextFrame'::`1'::dtor$0","symbol_ids":["`CDXGIOutputDuplication::AcquireNextFrame'::`1'::dtor$0","`CDXGIOutputDuplication::AcquireNextFrame'::`1'::dtor$2"]}
 {"@id":"`SAdapterDesc::SAdapterDesc'::`1'::dtor$0","symbol_ids":["`SAdapterDesc::SAdapterDesc'::`1'::dtor$0"]}

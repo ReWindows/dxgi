@@ -17,5 +17,6 @@
 {"@id":"`CDXGIAdapter::EnumOutputsImpl'::`1'::dtor$0","symbol_ids":["`CDXGIAdapter::EnumOutputsImpl'::`1'::dtor$0"]}
 {"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$2","symbol_ids":["`CDXGIFactory::CDXGIFactory'::`1'::dtor$2"]}
 {"@id":"`CDXGISwapChain::HybridInfo::HybridInfo'::`1'::dtor$6","symbol_ids":["`CDXGISwapChain::HybridInfo::HybridInfo'::`1'::dtor$6"]}
+{"@id":"`CModule::IsSystemOrNonGameProcess'::`1'::dtor$0","symbol_ids":["`CModule::IsSystemOrNonGameProcess'::`1'::dtor$0"]}
 {"@id":"`wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::clear_all_apartments_async'::`1'::dtor$0","symbol_ids":["`wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::clear_all_apartments_async'::`1'::dtor$0"]}
 {"@id":"wil_RtlStagingConfig_RecordFeatureUsage","symbol_ids":["wil_RtlStagingConfig_RecordFeatureUsage"]}

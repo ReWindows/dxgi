@@ -1,7 +1,6 @@
 {"@id":"<lambda_071a04d8bb0df081b0465a6044f50b74>::operator()","symbol_ids":["<lambda_071a04d8bb0df081b0465a6044f50b74>::operator()"]}
 {"@id":"??$IsCaptureEnabled@$$A6AJIAEBU_GUID@@PEAPEAX@Z@DXCapture@@YAP6AJIAEBU_GUID@@PEAPEAX@ZP6AJI01@ZPEBD3@Z","symbol_ids":["??$IsCaptureEnabled@$$A6AJIAEBU_GUID@@PEAPEAX@Z@DXCapture@@YAP6AJIAEBU_GUID@@PEAPEAX@ZP6AJI01@ZPEBD3@Z"]}
 {"@id":"??0CETWEvent_IDXGIFactory_GetWindowAssociation@@QEAA@PEAXPEBQEAUHWND__@@@Z","symbol_ids":["??0CETWEvent_IDXGIFactory_GetWindowAssociation@@QEAA@PEAXPEBQEAUHWND__@@@Z"]}
-{"@id":"?CreateInstance2@?$consume_Windows_Devices_Display_Internal_IDisplayMuxAppPreferenceFactory@UIDisplayMuxAppPreferenceFactory@Internal@Display@Devices@Windows@winrt@@@impl@winrt@@QEBA@AEBUguid@3@AEBUhstring@param@3@AEBW4DisplayMuxAppPreferenceKind@Internal@Display@Devices@Windows@3@AEBW4DisplayMuxAppPreferenceOptions@89Devices@Windows@3@AEBV?$duration@_JU?$ratio@$00$0JIJGIA@@std@@@chrono@std@@@Z","symbol_ids":["?CreateInstance2@?$consume_Windows_Devices_Display_Internal_IDisplayMuxAppPreferenceFactory@UIDisplayMuxAppPreferenceFactory@Internal@Display@Devices@Windows@winrt@@@impl@winrt@@QEBA@AEBUguid@3@AEBUhstring@param@3@AEBW4DisplayMuxAppPreferenceKind@Internal@Display@Devices@Windows@3@AEBW4DisplayMuxAppPreferenceOptions@89Devices@Windows@3@AEBV?$duration@_JU?$ratio@$00$0JIJGIA@@std@@@chrono@std@@@Z"]}
 {"@id":"?IsDriverUpdateInProgress@CDXGIBaseAdapter@@QEAAJAEA_N@Z","symbol_ids":["?IsDriverUpdateInProgress@CDXGIBaseAdapter@@QEAAJAEA_N@Z"]}
 {"@id":"?Register@CDXGITelemetryHelper@@UEAAJXZ","symbol_ids":["?Register@CDXGITelemetryHelper@@UEAAJXZ"]}
 {"@id":"?RemoveAllComposition@DCompositionInfo@CLazyModule@@QEAAXXZ","symbol_ids":["?RemoveAllComposition@DCompositionInfo@CLazyModule@@QEAAXXZ"]}
@@ -13,6 +12,7 @@
 {"@id":"McTemplateU0ppppuuPR5ppqqqqqqqqqqptqqtxxPR5PR5pxuquqtqqqqqdqttuu_EtwEventWriteTransfer","symbol_ids":["McTemplateU0ppppuuPR5ppqqqqqqqqqqptqqtxxPR5PR5pxuquqtqqqqqdqttuu_EtwEventWriteTransfer"]}
 {"@id":"__imp_load_DwmpDxgiIsThreadDesktopComposited","symbol_ids":["__imp_load_DwmpDxgiIsThreadDesktopComposited"]}
 {"@id":"__imp_load_SystemParametersInfoA","symbol_ids":["__imp_load_SystemParametersInfoA"]}
+{"@id":"`<lambda_90af1088b8d25291c5793fec8f4e12c6>::operator()'::`1'::catch$16","symbol_ids":["`<lambda_90af1088b8d25291c5793fec8f4e12c6>::operator()'::`1'::catch$16"]}
 {"@id":"`CAdjustEnumForHybrid<CDXGIFactoryWrapper>::AdjustEnumForHybrid'::`1'::dtor$0","symbol_ids":["`CAdjustEnumForHybrid<CDXGIFactoryWrapper>::AdjustEnumForHybrid'::`1'::dtor$0"]}
 {"@id":"`CDXGIIndirectSwapChain::FlushDevice'::`1'::dtor$0","symbol_ids":["`CDXGIIndirectSwapChain::FlushDevice'::`1'::dtor$0","`CDXGISwapChain::CreateFocusProxyWindow'::`1'::dtor$0","`CDXGISwapChain::DestroyFocusProxyWindow'::`1'::dtor$0","`CDXGISwapChain::MakeWindowAssociation'::`1'::dtor$0","`CDXGISwapChain::OnPrintScreen'::`1'::dtor$0"]}
 {"@id":"`CDXGIOutput::FindClosestMatchingModeImpl'::`1'::dtor$1","symbol_ids":["`CDXGIOutput::FindClosestMatchingModeImpl'::`1'::dtor$1"]}

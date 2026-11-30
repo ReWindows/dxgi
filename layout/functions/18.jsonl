@@ -1,17 +1,17 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":392336,"/size":12,"@id":"?<lambda_invoker_cdecl>@<lambda_fee8cea507d2413a58be13acfb66740a>@@CA@PEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":585000,"/size":344,"@id":"??$call@AEAV<lambda_2b6b73cfd91c91eaad749609250e50a8>@@@?$factory_cache_entry@UProcessHandle@Internal@Handles@Foundation@Windows@winrt@@UIActivationFactory@456@@impl@winrt@@QEAA?A_PAEAV<lambda_2b6b73cfd91c91eaad749609250e50a8>@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":471812,"/size":16,"@id":"??1?$pair@$$CB_KUapartment_variable_storage@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@std@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":593104,"/size":32,"@id":"?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WPI@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":270248,"/size":1492,"@id":"?AdjustEnumForHybrid@?$CAdjustEnumForHybrid@UCDXGIFactoryWrapper@@@@QEAA?AW4DXGI_GPU_PREFERENCE@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":372864,"/size":500,"@id":"?GetMaximumFrameLatency@CDXGISwapChain@@UEAAJPEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":217920,"/size":36,"@id":"?IsYUVSwapChain@CDXGISwapChain@@QEBA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":386272,"/size":208,"@id":"?Release@?$CUseCountedObject@VCD3D12Fence@@@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":659152,"/size":124,"@id":"?_Change_array@?$vector@UPlaneFlipAwaySignal@CDXGISwapChain@@V?$allocator@UPlaneFlipAwaySignal@CDXGISwapChain@@@std@@@std@@AEAAXQEAUPlaneFlipAwaySignal@CDXGISwapChain@@_K1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":468667,"/size":12,"@id":"CoGetApartmentType"}
-{"/cfg_edges":[],"/instructions":[],"/rva":697632,"/size":52,"@id":"Feature_CompatPreallocatedVelocity55922054__private_IsEnabledDeviceUsageNoInline"}
-{"/cfg_edges":[],"/instructions":[],"/rva":697756,"/size":20,"@id":"Feature_CompatPreallocatedVelocity55922055__private_IsEnabledFallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":458987,"/size":18,"@id":"__imp_load_GetDisplayConfigBufferSizes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":837460,"/size":12,"@id":"`CDXGIFactory::CreateIndirectSwapChainImpl'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":387208,"/size":26,"@id":"`CDXGISwapChain::GetMaximumFrameLatency'::`2'::SAPIETWHelper::~SAPIETWHelper"}
-{"/cfg_edges":[],"/instructions":[],"/rva":840368,"/size":30,"@id":"`CompatString'::`1'::catch$6"}
-{"/cfg_edges":[],"/instructions":[],"/rva":10896,"/size":12,"@id":"`dynamic initializer for 'ProxyWindowClass''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":386240,"/size":12,"@id":"?<lambda_invoker_cdecl>@<lambda_fee8cea507d2413a58be13acfb66740a>@@CA@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":581764,"/size":344,"@id":"??$call@AEAV<lambda_2b6b73cfd91c91eaad749609250e50a8>@@@?$factory_cache_entry@UProcessHandle@Internal@Handles@Foundation@Windows@winrt@@UIActivationFactory@456@@impl@winrt@@QEAA?A_PAEAV<lambda_2b6b73cfd91c91eaad749609250e50a8>@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":468452,"/size":16,"@id":"??1?$pair@$$CB_KUapartment_variable_storage@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":588928,"/size":32,"@id":"?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WPI@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":157384,"/size":1492,"@id":"?AdjustEnumForHybrid@?$CAdjustEnumForHybrid@UCDXGIFactoryWrapper@@@@QEAA?AW4DXGI_GPU_PREFERENCE@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":143872,"/size":500,"@id":"?GetMaximumFrameLatency@CDXGISwapChain@@UEAAJPEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":93360,"/size":36,"@id":"?IsYUVSwapChain@CDXGISwapChain@@QEBA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":379552,"/size":208,"@id":"?Release@?$CUseCountedObject@VCD3D12Fence@@@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":651920,"/size":124,"@id":"?_Change_array@?$vector@UPlaneFlipAwaySignal@CDXGISwapChain@@V?$allocator@UPlaneFlipAwaySignal@CDXGISwapChain@@@std@@@std@@AEAAXQEAUPlaneFlipAwaySignal@CDXGISwapChain@@_K1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":465307,"/size":12,"@id":"CoGetApartmentType"}
+{"/cfg_edges":[],"/instructions":[],"/rva":689936,"/size":52,"@id":"Feature_CompatPreallocatedVelocity55922054__private_IsEnabledDeviceUsageNoInline"}
+{"/cfg_edges":[],"/instructions":[],"/rva":690060,"/size":20,"@id":"Feature_CompatPreallocatedVelocity55922055__private_IsEnabledFallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":455627,"/size":18,"@id":"__imp_load_GetDisplayConfigBufferSizes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":825969,"/size":12,"@id":"`CDXGIFactory::CreateIndirectSwapChainImpl'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":381432,"/size":26,"@id":"`CDXGISwapChain::GetMaximumFrameLatency'::`2'::SAPIETWHelper::~SAPIETWHelper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":832624,"/size":30,"@id":"`CompatString'::`1'::catch$6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10384,"/size":12,"@id":"`dynamic initializer for 'ProxyWindowClass''"}

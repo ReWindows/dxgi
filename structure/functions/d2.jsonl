@@ -4,7 +4,6 @@
 {"@id":"?CreateDXGIFactoryActualImpl@@YAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?CreateDXGIFactoryActualImpl@@YAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?CreateIndirectSwapChain12@CDXGIFactory@@UEAAJPEAUID3D12Device@@KPEAPEAUID3D12Resource@@PEAXW4DXGI_INTERNAL_INDIRECT_SWAP_CHAIN_FLAG@@PEBU_SECURITY_ATTRIBUTES@@KPEBGPEAPEAXPEAPEAUIDXGIIndirectSwapChain@@@Z","symbol_ids":["?CreateIndirectSwapChain12@CDXGIFactory@@UEAAJPEAUID3D12Device@@KPEAPEAUID3D12Resource@@PEAXW4DXGI_INTERNAL_INDIRECT_SWAP_CHAIN_FLAG@@PEBU_SECURITY_ATTRIBUTES@@KPEBGPEAPEAXPEAPEAUIDXGIIndirectSwapChain@@@Z"]}
 {"@id":"?FindAppRegKey@@YA_NPEBDPEADPEA_KPEA_N0I@Z","symbol_ids":["?FindAppRegKey@@YA_NPEBDPEADPEA_KPEA_N0I@Z"]}
-{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_DisplayBugBundle_2509@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_DisplayBugBundle_2509@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
 {"@id":"?GetFrameStatistics@CDXGISwapChainDWMLegacy@@UEAAJPEAUDXGI_FRAME_STATISTICS@@@Z","symbol_ids":["?GetFrameStatistics@CDXGISwapChainDWMLegacy@@UEAAJPEAUDXGI_FRAME_STATISTICS@@@Z"]}
 {"@id":"?RetrieveKMTHandle@@YAIPEAUIUnknown@@@Z","symbol_ids":["?RetrieveKMTHandle@@YAIPEAUIUnknown@@@Z"]}
 {"@id":"?SetEffectsPassthrough@CDXGISwapChain@@AEAAX_N@Z","symbol_ids":["?SetEffectsPassthrough@CDXGISwapChain@@AEAAX_N@Z"]}
@@ -14,4 +13,3 @@
 {"@id":"__scrt_dllmain_uninitialize_critical","symbol_ids":["__scrt_dllmain_uninitialize_critical"]}
 {"@id":"`ATL::CComObject<CDXGIOutputDuplication>::CreateInstance'::`1'::catch$2","symbol_ids":["`ATL::CComObject<CDXGIOutputDuplication>::CreateInstance'::`1'::catch$2"]}
 {"@id":"`CDXGISwapChain::EffectsInfo::EffectsInfo'::`1'::dtor$0","symbol_ids":["`CDXGISwapChain::EffectsInfo::EffectsInfo'::`1'::dtor$0"]}
-{"@id":"wil::details::lambda_call<<lambda_1028541a4df2e7c7c5bd43875c6ad6b3> >::~lambda_call<<lambda_1028541a4df2e7c7c5bd43875c6ad6b3> >","symbol_ids":["wil::details::lambda_call<<lambda_1028541a4df2e7c7c5bd43875c6ad6b3> >::~lambda_call<<lambda_1028541a4df2e7c7c5bd43875c6ad6b3> >"]}

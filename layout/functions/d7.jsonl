@@ -1,14 +1,14 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":295964,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_PRESENT_MULTIPLANE_OVERLAY2 const *)>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":317936,"/size":272,"@id":"??$_Resize_reallocate@U_Value_init_tag@std@@@?$vector@UDISPLAYCONFIG_PATH_INFO@@V?$allocator@UDISPLAYCONFIG_PATH_INFO@@@std@@@std@@AEAAX_KAEBU_Value_init_tag@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":345060,"/size":60,"@id":"??$_Uninitialized_value_construct_n@V?$allocator@UDISPLAYCONFIG_MODE_INFO@@@std@@@std@@YAPEAUDISPLAYCONFIG_MODE_INFO@@PEAU1@_KAEAV?$allocator@UDISPLAYCONFIG_MODE_INFO@@@0@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":439144,"/size":12,"@id":"??1?$CDXGIUseCountedDeviceSubObjectImpl@UIDXGISwapChain5@@@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":385940,"/size":332,"@id":"?Convert@CD3D12Device@@QEAAJPEAUIDXGIResource@@II0PEAUID3D12Fence@@_KPEAUISwapChainEffect@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":362404,"/size":6444,"@id":"?ConvertingRotatingStretchBltImpl@@YAXAEBUDXGI_MAPPED_RECT@@AEBUDXGI_SURFACE_DESC@@W4DXGI_MODE_ROTATION@@01PEAUIDXGIFactory@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":250288,"/size":64,"@id":"?GetFrameStatisticsMedia@CDXGISwapChain@@UEAAJPEAUDXGI_FRAME_STATISTICS_MEDIA@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":267648,"/size":48,"@id":"?ReleaseMutex@details@wil@@YAXPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":564872,"/size":88,"@id":"?SetBufferUpgradeNotificationShown@CModule@@QEAAX_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":646324,"/size":256,"@id":"?UnregisterSettingsChangedCallbacks@CDXGISwapChain@@AEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":268120,"/size":160,"@id":"?Unsubscribe@SubscriptionList@details_abi@wil@@QEAAXAEAVsrwlock@3@PEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":423436,"/size":376,"@id":"?WaitForLinkConfigDone@CDXGIOutput@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":733904,"/size":9,"@id":"std::_Func_impl_no_alloc<<lambda_118ec12306b1fd365d32913d80dcee15>,void>::_Do_call"}
-{"/cfg_edges":[],"/instructions":[],"/rva":354272,"/size":96,"@id":"wil_StagingConfig_LogStagedFeatureUsage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":290764,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_PRESENT_MULTIPLANE_OVERLAY2 const *)>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":312736,"/size":272,"@id":"??$_Resize_reallocate@U_Value_init_tag@std@@@?$vector@UDISPLAYCONFIG_PATH_INFO@@V?$allocator@UDISPLAYCONFIG_PATH_INFO@@@std@@@std@@AEAAX_KAEBU_Value_init_tag@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":336756,"/size":60,"@id":"??$_Uninitialized_value_construct_n@V?$allocator@UDISPLAYCONFIG_MODE_INFO@@@std@@@std@@YAPEAUDISPLAYCONFIG_MODE_INFO@@PEAU1@_KAEAV?$allocator@UDISPLAYCONFIG_MODE_INFO@@@0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":435772,"/size":12,"@id":"??1?$CDXGIUseCountedDeviceSubObjectImpl@UIDXGISwapChain5@@@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":217748,"/size":332,"@id":"?Convert@CD3D12Device@@QEAAJPEAUIDXGIResource@@II0PEAUID3D12Fence@@_KPEAUISwapChainEffect@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":357304,"/size":6444,"@id":"?ConvertingRotatingStretchBltImpl@@YAXAEBUDXGI_MAPPED_RECT@@AEBUDXGI_SURFACE_DESC@@W4DXGI_MODE_ROTATION@@01PEAUIDXGIFactory@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":249344,"/size":64,"@id":"?GetFrameStatisticsMedia@CDXGISwapChain@@UEAAJPEAUDXGI_FRAME_STATISTICS_MEDIA@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":254104,"/size":48,"@id":"?ReleaseMutex@details@wil@@YAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":638980,"/size":256,"@id":"?UnregisterSettingsChangedCallbacks@CDXGISwapChain@@AEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":269784,"/size":160,"@id":"?Unsubscribe@SubscriptionList@details_abi@wil@@QEAAXAEAVsrwlock@3@PEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":420412,"/size":376,"@id":"?WaitForLinkConfigDone@CDXGIOutput@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":726224,"/size":9,"@id":"std::_Func_impl_no_alloc<<lambda_118ec12306b1fd365d32913d80dcee15>,void>::_Do_call"}
+{"/cfg_edges":[],"/instructions":[],"/rva":620624,"/size":26,"@id":"wil::details::lambda_call<<lambda_b865bd6ae9b6efab070b947e0cdf4eba> >::~lambda_call<<lambda_b865bd6ae9b6efab070b947e0cdf4eba> >"}
+{"/cfg_edges":[],"/instructions":[],"/rva":348800,"/size":96,"@id":"wil_StagingConfig_LogStagedFeatureUsage"}

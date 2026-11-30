@@ -24,5 +24,4 @@
 {"@id":"`CDXGISwapChain::CreateProxyFlipHelper'::`1'::dtor$6","symbol_ids":["`CDXGISwapChain::CreateProxyFlipHelper'::`1'::dtor$6"]}
 {"@id":"`My_EnumDisplaySettingsExA'::`1'::dtor$1","symbol_ids":["`My_EnumDisplaySettingsExA'::`1'::dtor$1","`My_EnumDisplaySettingsExW'::`1'::dtor$1"]}
 {"@id":"`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$1","symbol_ids":["`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$1"]}
-{"@id":"std::thread::_Invoke<std::tuple<<lambda_5ba781288c6404e3e8a0f12cc20d39a7> >,0>","symbol_ids":["std::thread::_Invoke<std::tuple<<lambda_5ba781288c6404e3e8a0f12cc20d39a7> >,0>"]}
 {"@id":"strcmp","symbol_ids":["strcmp"]}

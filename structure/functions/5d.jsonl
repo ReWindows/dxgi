@@ -22,6 +22,5 @@
 {"@id":"SdbpCheckRuntimePlatform","symbol_ids":["SdbpCheckRuntimePlatform"]}
 {"@id":"_guard_dispatch_icall$thunk$10345483385596137414","symbol_ids":["_guard_dispatch_icall$thunk$10345483385596137414"]}
 {"@id":"`CModule::CModule'::`1'::dtor$3","symbol_ids":["`CModule::CModule'::`1'::dtor$3"]}
-{"@id":"`CSREffectDx12::InitializeCommon'::`1'::catch$2","symbol_ids":["`CSREffectDx12::InitializeCommon'::`1'::catch$2"]}
 {"@id":"`CUseCountedObject<CD3D12Resource>::CUseCountedObject<CD3D12Resource>'::`1'::dtor$0","symbol_ids":["`CUseCountedObject<CD3D12Resource>::CUseCountedObject<CD3D12Resource>'::`1'::dtor$0"]}
 {"@id":"`wil::details::ResultFromCaughtException_CppWinRt'::`1'::catch$3","symbol_ids":["`wil::details::ResultFromCaughtException_CppWinRt'::`1'::catch$3"]}

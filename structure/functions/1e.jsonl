@@ -18,5 +18,6 @@
 {"@id":"SdbInitDatabaseEx$filt$1","symbol_ids":["SdbInitDatabaseEx$filt$1"]}
 {"@id":"SdbpMatchEquality","symbol_ids":["SdbpMatchEquality"]}
 {"@id":"_onexit","symbol_ids":["_onexit"]}
+{"@id":"`<lambda_90af1088b8d25291c5793fec8f4e12c6>::operator()'::`1'::dtor$5","symbol_ids":["`<lambda_90af1088b8d25291c5793fec8f4e12c6>::operator()'::`1'::dtor$5"]}
 {"@id":"`WrapProcessHandle'::`1'::dtor$2","symbol_ids":["`WrapProcessHandle'::`1'::dtor$2"]}
 {"@id":"wil_details_FeatureReporting_RecordUsageInCache","symbol_ids":["wil_details_FeatureReporting_RecordUsageInCache"]}

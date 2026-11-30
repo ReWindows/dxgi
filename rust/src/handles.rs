@@ -1067,9 +1067,6 @@ pub struct IDXGILightweightDevice { _opaque: [u8; 0] }
 pub struct LockOwnerLock { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct MODEL_PACKAGE_PREFERENCE { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct Microsoft_WRL_ComPtr_struct_IActivationFactory { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -1322,9 +1319,6 @@ pub struct lambda_5035b992506f4af81a770c5842624510 { _opaque: [u8; 0] }
 pub struct lambda_5a9d584c5c1711b0b2473a68e2a5f072 { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct lambda_930bbcfd942319ce1be20bd9a1fa45c9 { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct lambda_aa194dc0bf891154933407eb98fb868a { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -1440,9 +1434,6 @@ pub struct winrt_Windows_Devices_Display_Internal_DisplayMuxAppPreference { _opa
 
 #[repr(C)]
 pub struct winrt_Windows_Devices_Display_Internal_IDisplayMuxAppPreference { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct winrt_Windows_Devices_Display_Internal_IDisplayMuxAppPreferenceFactory { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct winrt_Windows_Devices_Display_Internal_IDisplayMuxAppPreferenceFactory2 { _opaque: [u8; 0] }

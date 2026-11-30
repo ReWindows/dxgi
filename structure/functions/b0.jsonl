@@ -15,4 +15,5 @@
 {"@id":"AslpFileIsArm64XBinary","symbol_ids":["AslpFileIsArm64XBinary"]}
 {"@id":"IsXboxGetMultiplaneOverlayPriorityPresent","symbol_ids":["IsXboxGetMultiplaneOverlayPriorityPresent"]}
 {"@id":"`CD3D12Device::OpenSharedResource1'::`1'::catch$5","symbol_ids":["`CD3D12Device::OpenSharedResource1'::`1'::catch$5"]}
+{"@id":"`CModule::IsSystemOrNonGameProcess'::`1'::dtor$5","symbol_ids":["`CModule::IsSystemOrNonGameProcess'::`1'::dtor$5"]}
 {"@id":"`DoModeChangeOnLaunch'::`1'::dtor$1","symbol_ids":["`DoModeChangeOnLaunch'::`1'::dtor$1"]}

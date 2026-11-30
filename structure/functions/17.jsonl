@@ -18,4 +18,3 @@
 {"@id":"CDXGISwapChain::WithChildDevice<long,<lambda_72ebb1e61c294d7c0a349f4bd1d25456> >","symbol_ids":["CDXGISwapChain::WithChildDevice<long,<lambda_72ebb1e61c294d7c0a349f4bd1d25456> >"]}
 {"@id":"RtlStringLengthWorkerW","symbol_ids":["RtlStringLengthWorkerW"]}
 {"@id":"__scrt_dllmain_before_initialize_c","symbol_ids":["__scrt_dllmain_before_initialize_c"]}
-{"@id":"`CModule::IsPresentEffectsBlocked'::`1'::dtor$8","symbol_ids":["`CModule::IsPresentEffectsBlocked'::`1'::dtor$8"]}

@@ -15,5 +15,6 @@
 {"@id":"FindIndex<SAdapterDesc,<lambda_27c641f1d697a3e08ea8a260e8c627cb> >","symbol_ids":["FindIndex<SAdapterDesc,<lambda_27c641f1d697a3e08ea8a260e8c627cb> >"]}
 {"@id":"__scrt_initialize_onexit_tables","symbol_ids":["__scrt_initialize_onexit_tables"]}
 {"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::catch$18","symbol_ids":["`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::catch$18"]}
+{"@id":"`std::thread::_Start<<lambda_90af1088b8d25291c5793fec8f4e12c6> >'::`1'::dtor$0","symbol_ids":["`std::thread::_Start<<lambda_90af1088b8d25291c5793fec8f4e12c6> >'::`1'::dtor$0"]}
 {"@id":"`wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::get_or_create<winrt::Windows::Devices::Display::Internal::DisplayMuxAppPreference>'::`1'::dtor$1","symbol_ids":["`wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::get_or_create<winrt::Windows::Devices::Display::Internal::DisplayMuxAppPreference>'::`1'::dtor$1"]}
 {"@id":"detour_alloc_region_from_lo","symbol_ids":["detour_alloc_region_from_lo"]}

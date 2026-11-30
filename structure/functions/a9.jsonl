@@ -14,7 +14,7 @@
 {"@id":"SdbpGetPathSystem","symbol_ids":["SdbpGetPathSystem"]}
 {"@id":"__imp_load_D3DKMTSetVidPnSourceHwProtection","symbol_ids":["__imp_load_D3DKMTSetVidPnSourceHwProtection"]}
 {"@id":"__imp_load_GetProcessDpiAwarenessInternal","symbol_ids":["__imp_load_GetProcessDpiAwarenessInternal"]}
-{"@id":"`CD3D12Device::GetAdapterKernelHandle'::`1'::dtor$0","symbol_ids":["`CD3D12Device::GetAdapterKernelHandle'::`1'::dtor$0","`CSREffectDx12::InitializeSREngine'::`1'::dtor$1","`SREffectRenderPassDx12::CDSRProvider::GetSRDesc'::`1'::dtor$0"]}
+{"@id":"`CD3D12Device::GetAdapterKernelHandle'::`1'::dtor$0","symbol_ids":["`CD3D12Device::GetAdapterKernelHandle'::`1'::dtor$0","`CSREffectDx12::InitializeSREngine'::`1'::dtor$1"]}
 {"@id":"`CDXGIAdapter::RegisterHardwareContentProtectionTeardownStatusEvent'::`1'::dtor$4","symbol_ids":["`CDXGIAdapter::RegisterHardwareContentProtectionTeardownStatusEvent'::`1'::dtor$4"]}
 {"@id":"`CDXGIAdapter::SetOrdinalAndTakeRef'::`1'::dtor$1","symbol_ids":["`CDXGIAdapter::SetOrdinalAndTakeRef'::`1'::dtor$1"]}
 {"@id":"detour_is_imported","symbol_ids":["detour_is_imported"]}

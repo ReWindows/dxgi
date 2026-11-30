@@ -11,6 +11,5 @@
 {"@id":"?reserve@heap_buffer@details_abi@wil@@QEAA_N_K@Z","symbol_ids":["?reserve@heap_buffer@details_abi@wil@@QEAA_N_K@Z"]}
 {"@id":"McTemplateU0pqqqq_EtwEventWriteTransfer","symbol_ids":["McTemplateU0pqqqq_EtwEventWriteTransfer"]}
 {"@id":"SdbpGetProcessHistory","symbol_ids":["SdbpGetProcessHistory"]}
-{"@id":"`<lambda_5ba781288c6404e3e8a0f12cc20d39a7>::operator()'::`1'::dtor$0","symbol_ids":["`<lambda_5ba781288c6404e3e8a0f12cc20d39a7>::operator()'::`1'::dtor$0"]}
 {"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$3","symbol_ids":["`CDXGIFactory::CDXGIFactory'::`1'::dtor$3"]}
 {"@id":"`CDXGISwapChain::ComposePartialPresentation'::`1'::catch$8","symbol_ids":["`CDXGISwapChain::ComposePartialPresentation'::`1'::catch$8"]}

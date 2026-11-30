@@ -21,4 +21,4 @@
 {"@id":"SdbReadDWORDTag","symbol_ids":["SdbReadDWORDTag"]}
 {"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$16","symbol_ids":["`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$16"]}
 {"@id":"`CDXGITelemetryHelper::LogCreateSwapChainEvent_Worker'::`1'::dtor$0","symbol_ids":["`CDXGITelemetryHelper::LogCreateSwapChainEvent_Worker'::`1'::dtor$0","`CDXGITelemetryHelper::LogCreateSwapChainEvent_Worker'::`1'::dtor$1"]}
-{"@id":"`CDXGITelemetryHelper::LogEffectCreation'::`1'::dtor$2","symbol_ids":["`CDXGITelemetryHelper::LogEffectCreation'::`1'::dtor$2","`CDXGITelemetryHelper::LogEffectCreation'::`1'::dtor$4"]}
+{"@id":"`CDXGITelemetryHelper::LogEffectCreation'::`1'::dtor$2","symbol_ids":["`CDXGITelemetryHelper::LogEffectCreation'::`1'::dtor$2"]}

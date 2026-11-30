@@ -38,11 +38,11 @@ public:
     // Symbol: ?CreateSoftwareAdapter@CDXGIFactory@@UEAAJPEAUHINSTANCE__@@PEAPEAUIDXGIAdapter@@@Z
     virtual long CreateSoftwareAdapter(HINSTANCE__*, IDXGIAdapter * *);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?CreateSwapChain@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC@@PEAUIDXGIOutput@@PEAPEAUIDXGISwapChainDWM@@@Z
-    virtual long CreateSwapChain(IUnknown *, DXGI_SWAP_CHAIN_DESC *, IDXGIOutput *, IDXGISwapChainDWM * *);
-    // Category: Method | Source: PDB Internal
     // Symbol: ?CreateSwapChain@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC@@PEAPEAUIDXGISwapChain@@@Z
     virtual long CreateSwapChain(IUnknown *, DXGI_SWAP_CHAIN_DESC *, IDXGISwapChain * *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?CreateSwapChain@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC@@PEAUIDXGIOutput@@PEAPEAUIDXGISwapChainDWM@@@Z
+    virtual long CreateSwapChain(IUnknown *, DXGI_SWAP_CHAIN_DESC *, IDXGIOutput *, IDXGISwapChainDWM * *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?CreateSwapChainDDA@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC1@@PEAUIDXGIOutput@@PEAPEAUIDXGISwapChainDWM1@@@Z
     virtual long CreateSwapChainDDA(IUnknown *, DXGI_SWAP_CHAIN_DESC1*, IDXGIOutput *, IDXGISwapChainDWM1* *);

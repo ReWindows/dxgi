@@ -12,4 +12,3 @@
 {"@id":"__imp_load_PropVariantClear","symbol_ids":["__imp_load_PropVariantClear"]}
 {"@id":"`CDXGISwapChain::InitDirectFlip'::`1'::catch$10","symbol_ids":["`CDXGISwapChain::InitDirectFlip'::`1'::catch$10"]}
 {"@id":"`CUseCountedObject<CD3D12Resource>::CUseCountedObject<CD3D12Resource>'::`1'::dtor$1","symbol_ids":["`CUseCountedObject<CD3D12Resource>::CUseCountedObject<CD3D12Resource>'::`1'::dtor$1"]}
-{"@id":"`std::thread::_Start<<lambda_5ba781288c6404e3e8a0f12cc20d39a7> >'::`1'::dtor$0","symbol_ids":["`std::thread::_Start<<lambda_5ba781288c6404e3e8a0f12cc20d39a7> >'::`1'::dtor$0"]}
