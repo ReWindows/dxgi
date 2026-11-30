@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":444248,"/size":36,"@id":"??1AutoSecurityDescriptor@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":370320,"/size":96,"@id":"?FindClosestMatchingMode1@CDXGIHMDEmulatedOutput@@UEAAJPEBUDXGI_MODE_DESC1@@PEAU2@PEAUIUnknown@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":220560,"/size":64,"@id":"?SetGlobalMetaData@CDXGIIndirectSwapChain@@UEAAJIPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":515184,"/size":104,"@id":"?_Change_array@?$vector@IV?$allocator@I@std@@@std@@AEAAXQEAI_K1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":515612,"/size":684,"@id":"?_Extract@?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBKV?$function@$$A6AXXZ@std@@@std@@@std@@@std@@QEAAPEAU?$_Tree_node@U?$pair@$$CBKV?$function@$$A6AXXZ@std@@@std@@PEAX@2@V?$_Tree_unchecked_const_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBKV?$function@$$A6AXXZ@std@@@std@@@std@@@std@@U_Iterator_base0@2@@2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":194688,"/size":87,"@id":"`CDXGIFactory::MakeWindowAssociation'::`1'::catch$51"}
-{"/cfg_edges":[],"/instructions":[],"/rva":381516,"/size":32,"@id":"`CDXGIOutput::GetModeList'::`1'::catch$41"}
-{"/cfg_edges":[],"/instructions":[],"/rva":447649,"/size":12,"@id":"`unique_usecntptr<IDXGIResource>::AddUse'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":444280,"/size":36,"@id":"??1AutoSecurityDescriptor@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":370352,"/size":96,"@id":"?FindClosestMatchingMode1@CDXGIHMDEmulatedOutput@@UEAAJPEBUDXGI_MODE_DESC1@@PEAU2@PEAUIUnknown@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":220608,"/size":64,"@id":"?SetGlobalMetaData@CDXGIIndirectSwapChain@@UEAAJIPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":515216,"/size":104,"@id":"?_Change_array@?$vector@IV?$allocator@I@std@@@std@@AEAAXQEAI_K1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":515644,"/size":684,"@id":"?_Extract@?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBKV?$function@$$A6AXXZ@std@@@std@@@std@@@std@@QEAAPEAU?$_Tree_node@U?$pair@$$CBKV?$function@$$A6AXXZ@std@@@std@@PEAX@2@V?$_Tree_unchecked_const_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBKV?$function@$$A6AXXZ@std@@@std@@@std@@@std@@U_Iterator_base0@2@@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":194736,"/size":87,"@id":"`CDXGIFactory::MakeWindowAssociation'::`1'::catch$51"}
+{"/cfg_edges":[],"/instructions":[],"/rva":381548,"/size":32,"@id":"`CDXGIOutput::GetModeList'::`1'::catch$41"}
+{"/cfg_edges":[],"/instructions":[],"/rva":447681,"/size":12,"@id":"`unique_usecntptr<IDXGIResource>::AddUse'::`1'::dtor$0"}

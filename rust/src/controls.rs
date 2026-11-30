@@ -65,7 +65,7 @@ pub unsafe fn CPaperWhiteBrightnessListener_CPaperWhiteBrightnessListener(this: 
 
 /// Ctor | PDB Internal | ABI __cdecl | ??0CPaperWhiteBrightnessListener@@AEAA@XZ
 pub unsafe fn CPaperWhiteBrightnessListener_CPaperWhiteBrightnessListener_2() -> () {
-    let address = crate::resolve(0xddc0);
+    let address = crate::resolve(0xdd90);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn() -> () = ::core::mem::transmute(address);
     f()
@@ -73,7 +73,7 @@ pub unsafe fn CPaperWhiteBrightnessListener_CPaperWhiteBrightnessListener_2() ->
 
 /// Accessor | PDB Internal | ABI __cdecl | ?IsAdapterBlocked@CDriverBlockList@@QEAA_NAEBUSAdapterDesc@@PEAPEAX@Z
 pub unsafe fn CDriverBlockList_IsAdapterBlocked(this: *mut CDriverBlockList, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> bool {
-    let address = crate::resolve(0x15c5c);
+    let address = crate::resolve(0x15c2c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CDriverBlockList, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> bool = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -81,7 +81,7 @@ pub unsafe fn CDriverBlockList_IsAdapterBlocked(this: *mut CDriverBlockList, p0:
 
 /// Dtor | PDB Internal | ABI __cdecl | ??1?$CComPtr@UID3D11Texture2D@@@ATL@@QEAA@XZ
 pub unsafe fn ATL_CComPtr_struct_ID3D11Texture2D_CComPtr_struct_ID3D11Texture2D(this: *mut ATL_CComPtr_struct_ID3D11Texture2D) -> () {
-    let address = crate::resolve(0x195f0);
+    let address = crate::resolve(0x195c0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ATL_CComPtr_struct_ID3D11Texture2D) -> () = ::core::mem::transmute(address);
     f(this)
@@ -89,7 +89,7 @@ pub unsafe fn ATL_CComPtr_struct_ID3D11Texture2D_CComPtr_struct_ID3D11Texture2D(
 
 /// Dtor | PDB Internal | ABI __cdecl | ??1?$CComPtr@UID3D12CommandListPresent_RS5@@@ATL@@QEAA@XZ
 pub unsafe fn ATL_CComPtr_struct_ID3D12CommandListPresent_RS5_CComPtr_struct_ID3D12CommandListPresent_RS5(this: *mut ATL_CComPtr_struct_ID3D12CommandListPresent_RS5) -> () {
-    let address = crate::resolve(0x195f0);
+    let address = crate::resolve(0x195c0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ATL_CComPtr_struct_ID3D12CommandListPresent_RS5) -> () = ::core::mem::transmute(address);
     f(this)
@@ -97,7 +97,7 @@ pub unsafe fn ATL_CComPtr_struct_ID3D12CommandListPresent_RS5_CComPtr_struct_ID3
 
 /// Dtor | PDB Internal | ABI __cdecl | ??1CETWEvent_IDXGIOutput_GetDisplayModeList@@QEAA@XZ
 pub unsafe fn CETWEvent_IDXGIOutput_GetDisplayModeList_CETWEvent_IDXGIOutput_GetDisplayModeList(this: *mut CETWEvent_IDXGIOutput_GetDisplayModeList) -> () {
-    let address = crate::resolve(0x579fc);
+    let address = crate::resolve(0x57a1c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CETWEvent_IDXGIOutput_GetDisplayModeList) -> () = ::core::mem::transmute(address);
     f(this)
@@ -105,7 +105,7 @@ pub unsafe fn CETWEvent_IDXGIOutput_GetDisplayModeList_CETWEvent_IDXGIOutput_Get
 
 /// Dtor | PDB Internal | ABI __cdecl | ??1CDriverBlockList@@QEAA@XZ
 pub unsafe fn CDriverBlockList_CDriverBlockList(this: *mut CDriverBlockList) -> () {
-    let address = crate::resolve(0x6032c);
+    let address = crate::resolve(0x6034c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CDriverBlockList) -> () = ::core::mem::transmute(address);
     f(this)
@@ -113,7 +113,7 @@ pub unsafe fn CDriverBlockList_CDriverBlockList(this: *mut CDriverBlockList) -> 
 
 /// Accessor | PDB Internal | ABI __cdecl | ?IsAdapterDriverVersionBlocked@CDriverBlockList@@AEBA_NAEBUSAdapterDesc@@PEAX@Z
 pub unsafe fn CDriverBlockList_IsAdapterDriverVersionBlocked(this: *const CDriverBlockList, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> bool {
-    let address = crate::resolve(0x6226c);
+    let address = crate::resolve(0x6228c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*const CDriverBlockList, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> bool = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -121,7 +121,7 @@ pub unsafe fn CDriverBlockList_IsAdapterDriverVersionBlocked(this: *const CDrive
 
 /// Method | PDB Internal | ABI __cdecl | ?QueryBlockListDatabase@CDriverBlockList@@AEBA_NPEBGQEAGPEAKPEAX@Z
 pub unsafe fn CDriverBlockList_QueryBlockListDatabase(this: *const CDriverBlockList, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void) -> bool {
-    let address = crate::resolve(0x6263c);
+    let address = crate::resolve(0x6265c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*const CDriverBlockList, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> bool = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3)
@@ -129,7 +129,7 @@ pub unsafe fn CDriverBlockList_QueryBlockListDatabase(this: *const CDriverBlockL
 
 /// Dtor | PDB Internal | ABI __cdecl | ??1?$unique_refcntptr@UID3D11Texture2D@@$0A@@@QEAA@XZ
 pub unsafe fn unique_refcntptr_struct_ID3D11Texture2D__0_unique_refcntptr_struct_ID3D11Texture2D__0(this: *mut unique_refcntptr_struct_ID3D11Texture2D__0) -> () {
-    let address = crate::resolve(0x8d8b8);
+    let address = crate::resolve(0x8d8d8);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut unique_refcntptr_struct_ID3D11Texture2D__0) -> () = ::core::mem::transmute(address);
     f(this)
@@ -137,7 +137,7 @@ pub unsafe fn unique_refcntptr_struct_ID3D11Texture2D__0_unique_refcntptr_struct
 
 /// Operator | PDB Internal | ABI __cdecl | ??4?$unique_refcntptr@UID3D11RenderTargetView@@$0A@@@QEAAPEAUID3D11RenderTargetView@@AEAV?$CComPtr@UID3D11RenderTargetView@@@ATL@@@Z
 pub unsafe fn unique_refcntptr_struct_ID3D11RenderTargetView__0_operator(this: *mut unique_refcntptr_struct_ID3D11RenderTargetView__0, p0: *mut ::core::ffi::c_void) -> *mut ::core::ffi::c_void {
-    let address = crate::resolve(0x93d5c);
+    let address = crate::resolve(0x93d7c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut unique_refcntptr_struct_ID3D11RenderTargetView__0, *mut ::core::ffi::c_void) -> *mut ::core::ffi::c_void = ::core::mem::transmute(address);
     f(this, p0)
@@ -145,7 +145,7 @@ pub unsafe fn unique_refcntptr_struct_ID3D11RenderTargetView__0_operator(this: *
 
 /// Operator | PDB Internal | ABI __cdecl | ??4?$unique_refcntptr@UID3D11ShaderResourceView@@$0A@@@QEAAPEAUID3D11ShaderResourceView@@AEAV?$CComPtr@UID3D11ShaderResourceView@@@ATL@@@Z
 pub unsafe fn unique_refcntptr_struct_ID3D11ShaderResourceView__0_operator(this: *mut unique_refcntptr_struct_ID3D11ShaderResourceView__0, p0: *mut ::core::ffi::c_void) -> *mut ::core::ffi::c_void {
-    let address = crate::resolve(0x93e10);
+    let address = crate::resolve(0x93e30);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut unique_refcntptr_struct_ID3D11ShaderResourceView__0, *mut ::core::ffi::c_void) -> *mut ::core::ffi::c_void = ::core::mem::transmute(address);
     f(this, p0)
@@ -153,7 +153,7 @@ pub unsafe fn unique_refcntptr_struct_ID3D11ShaderResourceView__0_operator(this:
 
 /// Operator | PDB Internal | ABI __cdecl | ??4?$unique_refcntptr@UID3D11Texture2D@@$0A@@@QEAAPEAUID3D11Texture2D@@PEAU1@@Z
 pub unsafe fn unique_refcntptr_struct_ID3D11Texture2D__0_operator(this: *mut unique_refcntptr_struct_ID3D11Texture2D__0, p0: *mut ::core::ffi::c_void) -> *mut ::core::ffi::c_void {
-    let address = crate::resolve(0x93e54);
+    let address = crate::resolve(0x93e74);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut unique_refcntptr_struct_ID3D11Texture2D__0, *mut ::core::ffi::c_void) -> *mut ::core::ffi::c_void = ::core::mem::transmute(address);
     f(this, p0)
@@ -161,7 +161,7 @@ pub unsafe fn unique_refcntptr_struct_ID3D11Texture2D__0_operator(this: *mut uni
 
 /// Operator | PDB Internal | ABI __cdecl | ??4?$unique_refcntptr@UID3D11Texture3D@@$0A@@@QEAAPEAUID3D11Texture3D@@AEAV?$CComPtr@UID3D11Texture3D@@@ATL@@@Z
 pub unsafe fn unique_refcntptr_struct_ID3D11Texture3D__0_operator(this: *mut unique_refcntptr_struct_ID3D11Texture3D__0, p0: *mut ::core::ffi::c_void) -> *mut ::core::ffi::c_void {
-    let address = crate::resolve(0x93e80);
+    let address = crate::resolve(0x93ea0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut unique_refcntptr_struct_ID3D11Texture3D__0, *mut ::core::ffi::c_void) -> *mut ::core::ffi::c_void = ::core::mem::transmute(address);
     f(this, p0)
@@ -169,7 +169,7 @@ pub unsafe fn unique_refcntptr_struct_ID3D11Texture3D__0_operator(this: *mut uni
 
 /// Method | PDB Internal | ABI __cdecl | ?UnregisterCallback@CPaperWhiteBrightnessListener@@AEAAXK@Z
 pub unsafe fn CPaperWhiteBrightnessListener_UnregisterCallback(this: *mut CPaperWhiteBrightnessListener, p0: u32) -> () {
-    let address = crate::resolve(0x9639c);
+    let address = crate::resolve(0x963bc);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CPaperWhiteBrightnessListener, u32) -> () = ::core::mem::transmute(address);
     f(this, p0)

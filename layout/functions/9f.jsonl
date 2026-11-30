@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":34000,"/size":32,"@id":"??0?$CComPtr@UID3D12CommandAllocator@@@ATL@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":443624,"/size":204,"@id":"??0CETWEvent_IDXGISwapChain_GetFrameStatistics@@QEAA@PEAXPEBUDXGI_FRAME_STATISTICS@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":393396,"/size":36,"@id":"??1?$_Alloc_construct_ptr@V?$allocator@U?$_List_node@UNotificationRecord@NotificationRegistry@@PEAX@std@@@std@@@std@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49848,"/size":346,"@id":"??1CLazyModule@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":183968,"/size":32,"@id":"?AddRef@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@WLI@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":443656,"/size":204,"@id":"??0CETWEvent_IDXGISwapChain_GetFrameStatistics@@QEAA@PEAXPEBUDXGI_FRAME_STATISTICS@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":393428,"/size":36,"@id":"??1?$_Alloc_construct_ptr@V?$allocator@U?$_List_node@UNotificationRecord@NotificationRegistry@@PEAX@std@@@std@@@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49800,"/size":346,"@id":"??1CLazyModule@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":184016,"/size":32,"@id":"?AddRef@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@WLI@EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":27352,"/size":68,"@id":"?CleanupThread@?$ThreadAffinitizedWorkerThread@W4MUTEX_COMMANDS@@@@IEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":461856,"/size":88,"@id":"?GetColorSpace@CDXGISwapChain@@UEAA?AW4DXGI_MULTIPLANE_OVERLAY_YCbCr_FLAGS@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":461888,"/size":88,"@id":"?GetColorSpace@CDXGISwapChain@@UEAA?AW4DXGI_MULTIPLANE_OVERLAY_YCbCr_FLAGS@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":39216,"/size":188,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_BufferUpgrades_DX12LDA@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":333072,"/size":144,"@id":"?GetPrimaryVidPnSourceId@CDXGIBaseAdapter@@UEAAIXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":326491,"/size":12,"@id":"`CDXGIOutputDuplication::Initialize'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":333104,"/size":144,"@id":"?GetPrimaryVidPnSourceId@CDXGIBaseAdapter@@UEAAIXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":326523,"/size":12,"@id":"`CDXGIOutputDuplication::Initialize'::`1'::dtor$2"}

@@ -3,22 +3,22 @@
 {"/rva":701040,"/size":0,"/vaddr":6443151984,"@id":"??_C@_0GP@KINIHHLG@Unexpected?5failure?5during?5Query@"}
 {"/rva":741776,"/size":0,"/vaddr":6443192720,"@id":"??_C@_1LG@BFHGLIHL@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
 {"/rva":727760,"/size":0,"/vaddr":6443178704,"@id":"?CHECK_EXCLUSIVE_MODE_MUTEX_NAME@CModule@@1QBGB"}
-{"/rva":64544,"/size":0,"/vaddr":6442515488,"@id":"?InitWindowedSwapEffectUpgrade@CModule@@QEAAXXZ"}
-{"/rva":402992,"/size":0,"/vaddr":6442853936,"@id":"?PIXGetCaptureState@@YAIXZ"}
-{"/rva":191376,"/size":0,"/vaddr":6442642320,"@id":"?QueryInterface@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":189552,"/size":32,"/vaddr":6442640496,"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@WBAA@EAAKXZ"}
-{"/rva":600668,"/size":1564,"/vaddr":6443051612,"@id":"?Render@CRenderPassQuad@RenderPassDx12@@QEAAJPEAUID3D12CommandQueue@@PEAUID3D12Resource@@II1@Z"}
+{"/rva":64496,"/size":0,"/vaddr":6442515440,"@id":"?InitWindowedSwapEffectUpgrade@CModule@@QEAAXXZ"}
+{"/rva":403024,"/size":0,"/vaddr":6442853968,"@id":"?PIXGetCaptureState@@YAIXZ"}
+{"/rva":191424,"/size":0,"/vaddr":6442642368,"@id":"?QueryInterface@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":189600,"/size":32,"/vaddr":6442640544,"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@WBAA@EAAKXZ"}
+{"/rva":600700,"/size":1564,"/vaddr":6443051644,"@id":"?Render@CRenderPassQuad@RenderPassDx12@@QEAAJPEAUID3D12CommandQueue@@PEAUID3D12Resource@@II1@Z"}
 {"/rva":42048,"/size":32,"/vaddr":6442492992,"@id":"?SetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter4@@@@UEAAJAEBU_GUID@@IPEBX@Z"}
 {"/rva":860928,"/size":0,"/vaddr":6443311872,"@id":"?g_featureStateManager@details@wil@@3V?$shutdown_aware_object@VFeatureStateManager@details@wil@@@2@A"}
-{"/procedure_size":84,"/rva":89180,"/size":84,"/vaddr":6442540124,"@id":"CDriverBlockList::IsAdapterBlocked"}
-{"/procedure_size":159,"/rva":128832,"/size":159,"/vaddr":6442579776,"@id":"CModule::MaximizedWindowedModeFullscreenEnabledForGameDVR"}
-{"/rva":837692,"/size":0,"/vaddr":6443288636,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-synch-l1-1-0"}
+{"/procedure_size":84,"/rva":89132,"/size":84,"/vaddr":6442540076,"@id":"CDriverBlockList::IsAdapterBlocked"}
+{"/procedure_size":159,"/rva":128784,"/size":159,"/vaddr":6442579728,"@id":"CModule::MaximizedWindowedModeFullscreenEnabledForGameDVR"}
+{"/rva":837676,"/size":0,"/vaddr":6443288620,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-synch-l1-1-0"}
 {"/rva":684464,"/size":0,"/vaddr":6443135408,"@id":"__guard_fids_table"}
 {"/rva":682744,"/size":0,"/vaddr":6443133688,"@id":"__imp_AddAccessAllowedAce"}
 {"/rva":897328,"/size":0,"/vaddr":6443348272,"@id":"__imp_ConvertStringSidToSidW"}
 {"/rva":681688,"/size":0,"/vaddr":6443132632,"@id":"__imp_RegOpenKeyExW"}
-{"/procedure_size":12,"/rva":438980,"/size":12,"/vaddr":6442889924,"@id":"`CDXGIFactory::OnPrintScreen'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":385944,"/size":12,"/vaddr":6442836888,"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGILightweightDevice>::SetPrivateDataHelper'::`1'::dtor$1"}
-{"/procedure_size":12,"/rva":454603,"/size":12,"/vaddr":6442905547,"@id":"`CDXGISwapChain::CreateProxyFlipHelper'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":458579,"/size":12,"/vaddr":6442909523,"@id":"`CDXGISwapChain::EnsureChildDeviceInternal'::`1'::dtor$0"}
-{"/procedure_size":9,"/rva":614432,"/size":9,"/vaddr":6443065376,"@id":"wistd::__function::__func<<lambda_48a931fcc893f118b9e5b9b355fe0f6a>,void __cdecl(void)>::operator()"}
+{"/procedure_size":12,"/rva":439012,"/size":12,"/vaddr":6442889956,"@id":"`CDXGIFactory::OnPrintScreen'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":385976,"/size":12,"/vaddr":6442836920,"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGILightweightDevice>::SetPrivateDataHelper'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":454635,"/size":12,"/vaddr":6442905579,"@id":"`CDXGISwapChain::CreateProxyFlipHelper'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":458611,"/size":12,"/vaddr":6442909555,"@id":"`CDXGISwapChain::EnsureChildDeviceInternal'::`1'::dtor$0"}
+{"/procedure_size":9,"/rva":614464,"/size":9,"/vaddr":6443065408,"@id":"wistd::__function::__func<<lambda_48a931fcc893f118b9e5b9b355fe0f6a>,void __cdecl(void)>::operator()"}

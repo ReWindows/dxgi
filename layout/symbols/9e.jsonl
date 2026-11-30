@@ -7,21 +7,21 @@
 {"/rva":736392,"/size":0,"/vaddr":6443187336,"@id":"??_C@_0BJ@NKGOACBA@AslPathClean?5failed?5?$FL?$CFx?$FN@"}
 {"/rva":694336,"/size":0,"/vaddr":6443145280,"@id":"??_C@_0BP@LAFDDJJA@D3DKMTGetDWMVerticalBlankEvent@"}
 {"/rva":743728,"/size":0,"/vaddr":6443194672,"@id":"??_C@_0CF@CMDDMCKF@Expand?5callback?5failed?5to?5expan@"}
-{"/rva":706120,"/size":0,"/vaddr":6443157064,"@id":"??_C@_19MJCDBCKE@?$AA?2?$AA?2?$AA?$DP?$AA?2@"}
-{"/rva":494544,"/size":0,"/vaddr":6442945488,"@id":"??_E?$TComObject@VCD3D12Device@@@@UEAAPEAXI@Z"}
-{"/rva":547104,"/size":108,"/vaddr":6442998048,"@id":"?RegDWORD@@YA_NPEAUHKEY__@@PEBDPEAK@Z"}
-{"/rva":79600,"/size":0,"/vaddr":6442530544,"@id":"?SampleAdaptersWorker@CDXGIFactory@@AEAAJP6AJPEBU_D3DKMT_CLOSEADAPTER@@@ZP6AJPEBU_D3DKMT_ENUMADAPTERS2@@@ZP6AJPEBU_D3DKMT_QUERYADAPTERINFO@@@ZP6AJPEAU_D3DKMT_QUERYVIDEOMEMORYINFO@@@ZPEAPEAX@Z"}
+{"/rva":706104,"/size":0,"/vaddr":6443157048,"@id":"??_C@_19MJCDBCKE@?$AA?2?$AA?2?$AA?$DP?$AA?2@"}
+{"/rva":494576,"/size":0,"/vaddr":6442945520,"@id":"??_E?$TComObject@VCD3D12Device@@@@UEAAPEAXI@Z"}
+{"/rva":547136,"/size":108,"/vaddr":6442998080,"@id":"?RegDWORD@@YA_NPEAUHKEY__@@PEBDPEAK@Z"}
+{"/rva":79552,"/size":0,"/vaddr":6442530496,"@id":"?SampleAdaptersWorker@CDXGIFactory@@AEAAJP6AJPEBU_D3DKMT_CLOSEADAPTER@@@ZP6AJPEBU_D3DKMT_ENUMADAPTERS2@@@ZP6AJPEBU_D3DKMT_QUERYADAPTERINFO@@@ZP6AJPEAU_D3DKMT_QUERYVIDEOMEMORYINFO@@@ZPEAPEAX@Z"}
 {"/procedure_size":28,"/rva":42260,"/size":28,"/vaddr":6442493204,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2147942414>,Valid<2289696769>,Valid<2289696772>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,DXGIContractHrBase>::operator long"}
 {"/rva":723528,"/size":0,"/vaddr":6443174472,"@id":"IDXGISwapChain_SetFullscreenState_Start"}
-{"/procedure_size":96,"/rva":444044,"/size":96,"/vaddr":6442894988,"@id":"ScopeExit<<lambda_79ce777087515479c6e1a642acdc8fa0> >::~ScopeExit<<lambda_79ce777087515479c6e1a642acdc8fa0> >"}
+{"/procedure_size":96,"/rva":444076,"/size":96,"/vaddr":6442895020,"@id":"ScopeExit<<lambda_79ce777087515479c6e1a642acdc8fa0> >::~ScopeExit<<lambda_79ce777087515479c6e1a642acdc8fa0> >"}
 {"/rva":851376,"/size":0,"/vaddr":6443302320,"@id":"__hmod__ext_ms_win_ntuser_keyboard_l1_1_0_dll"}
 {"/rva":851352,"/size":0,"/vaddr":6443302296,"@id":"__hmod__ext_ms_win_ntuser_window_l1_1_1_dll"}
 {"/rva":682808,"/size":0,"/vaddr":6443133752,"@id":"__imp_FreeSid"}
 {"/rva":898232,"/size":0,"/vaddr":6443349176,"@id":"__imp_GetRegionData"}
 {"/rva":774568,"/size":0,"/vaddr":6443225512,"@id":"__real@3f870a3d"}
-{"/rva":171994,"/size":0,"/vaddr":6442622938,"@id":"__tailMerge_api_ms_win_gdi_dpiinfo_l1_1_0_dll"}
-{"/procedure_size":12,"/rva":193283,"/size":12,"/vaddr":6442644227,"@id":"`CDXGIFactory::CreateSwapChainValidate'::`1'::dtor$1"}
-{"/procedure_size":30,"/rva":193772,"/size":30,"/vaddr":6442644716,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIAdapter4>::SetPrivateDataHelper'::`1'::catch$33"}
-{"/procedure_size":12,"/rva":200235,"/size":12,"/vaddr":6442651179,"@id":"`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::dtor$8"}
-{"/procedure_size":12,"/rva":410757,"/size":12,"/vaddr":6442861701,"@id":"`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$8"}
+{"/rva":171946,"/size":0,"/vaddr":6442622890,"@id":"__tailMerge_api_ms_win_gdi_dpiinfo_l1_1_0_dll"}
+{"/procedure_size":12,"/rva":193331,"/size":12,"/vaddr":6442644275,"@id":"`CDXGIFactory::CreateSwapChainValidate'::`1'::dtor$1"}
+{"/procedure_size":30,"/rva":193820,"/size":30,"/vaddr":6442644764,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIAdapter4>::SetPrivateDataHelper'::`1'::catch$33"}
+{"/procedure_size":12,"/rva":200283,"/size":12,"/vaddr":6442651227,"@id":"`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::dtor$8"}
+{"/procedure_size":12,"/rva":410789,"/size":12,"/vaddr":6442861733,"@id":"`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$8"}
 {"/procedure_size":210,"/rva":7364,"/size":210,"/vaddr":6442458308,"@id":"std::vector<unsigned char,std::allocator<unsigned char> >::_Resize_reallocate<std::_Value_init_tag>"}
