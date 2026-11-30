@@ -3,5 +3,6 @@
 {"@id":"?ReleaseLock@?$CLockedIndirectFactoryChild@VCDXGIAdapter@@@@UEAAXXZ","symbol_ids":["?ReleaseLock@?$CLockedIndirectFactoryChild@VCDXGIAdapter@@@@UEAAXXZ"]}
 {"@id":"?ResizeBuffers@CDXGISwapChain@@WHI@EAAJIIIW4DXGI_FORMAT@@I@Z","symbol_ids":["?ResizeBuffers@CDXGISwapChain@@WHI@EAAJIIIW4DXGI_FORMAT@@I@Z"]}
 {"@id":"?_Reserve@?$vector@IV?$allocator@I@std@@@std@@IEAAX_K@Z","symbol_ids":["?_Reserve@?$vector@IV?$allocator@I@std@@@std@@IEAAX_K@Z"]}
+{"@id":"?__private_IsEnabled@?$Feature@U__WilFeatureTraits_Feature_DXGI_DList_Reparenting_Decision@@@wil@@SA_NXZ","symbol_ids":["?__private_IsEnabled@?$Feature@U__WilFeatureTraits_Feature_DXGI_DList_Reparenting_Decision@@@wil@@SA_NXZ"]}
 {"@id":"`IsCompatibleWithDevice'::`1'::dtor$0","symbol_ids":["`IsCompatibleWithDevice'::`1'::dtor$0"]}
 {"@id":"pow","symbol_ids":["pow"]}

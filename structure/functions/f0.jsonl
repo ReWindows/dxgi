@@ -9,4 +9,5 @@
 {"@id":"McGenControlCallbackV2","symbol_ids":["McGenControlCallbackV2"]}
 {"@id":"SdbFindFirstTagRef","symbol_ids":["SdbFindFirstTagRef"]}
 {"@id":"TraceLoggingUnregister","symbol_ids":["TraceLoggingUnregister"]}
+{"@id":"`CDXGIFactory::SampleAdaptersWorker'::`1'::catch$6","symbol_ids":["`CDXGIFactory::SampleAdaptersWorker'::`1'::catch$6"]}
 {"@id":"wil::details::`dynamic initializer for 'g_featureStateManager''","symbol_ids":["wil::details::`dynamic initializer for 'g_featureStateManager''"]}

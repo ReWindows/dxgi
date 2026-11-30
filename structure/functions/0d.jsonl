@@ -4,6 +4,7 @@
 {"@id":"?DisplayConfigGetDeviceInfo@CDXGKernelEnumeration@@UEAAJPEAUDISPLAYCONFIG_DEVICE_INFO_HEADER@@@Z","symbol_ids":["?DisplayConfigGetDeviceInfo@CDXGKernelEnumeration@@UEAAJPEAUDISPLAYCONFIG_DEVICE_INFO_HEADER@@@Z"]}
 {"@id":"?GetDesc@CDXGISwapChain@@UEAAJPEAUDXGI_SWAP_CHAIN_DESC@@@Z","symbol_ids":["?GetDesc@CDXGISwapChain@@UEAAJPEAUDXGI_SWAP_CHAIN_DESC@@@Z","CDXGISwapChain::GetDesc"]}
 {"@id":"?PresentMultiplaneOverlay@CDXGISwapChain@@UEAAJIIW4DXGI_HDR_METADATA_TYPE@@PEBXIPEBU_DXGI_PRESENT_MULTIPLANE_OVERLAY@@@Z","symbol_ids":["?PresentMultiplaneOverlay@CDXGISwapChain@@UEAAJIIW4DXGI_HDR_METADATA_TYPE@@PEBXIPEBU_DXGI_PRESENT_MULTIPLANE_OVERLAY@@@Z"]}
+{"@id":"?Provider@DirectXDatabaseHelperLogging@@SAQEBU_TlgProvider_t@@XZ","symbol_ids":["?Provider@DirectXDatabaseHelperLogging@@SAQEBU_TlgProvider_t@@XZ"]}
 {"@id":"?RtlNtStatusToDosErrorNoTeb@details@wil@@YAKJ@Z","symbol_ids":["?RtlNtStatusToDosErrorNoTeb@details@wil@@YAKJ@Z"]}
 {"@id":"?UCReleaseUse@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@UEAAKXZ","symbol_ids":["?UCReleaseUse@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@UEAAKXZ"]}
 {"@id":"?UnbindFromDwm@CDXGISwapChain@@QEAAX_N@Z","symbol_ids":["?UnbindFromDwm@CDXGISwapChain@@QEAAX_N@Z","CDXGISwapChain::UnbindFromDwm"]}

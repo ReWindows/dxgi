@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":311396,"/size":9088,"@id":"?ConvertingRotatingStretchBltImpl@@YAXAEBUDXGI_MAPPED_RECT@@AEBUDXGI_SURFACE_DESC@@W4DXGI_MODE_ROTATION@@01PEAUIDXGIFactory@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":5280,"/size":64,"@id":"?GetFrameStatisticsMedia@CDXGISwapChain@@UEAAJPEAUDXGI_FRAME_STATISTICS_MEDIA@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44632,"/size":23,"@id":"?ReleaseMutex@details@wil@@YAXPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":13608,"/size":148,"@id":"?Unsubscribe@SubscriptionList@details_abi@wil@@QEAAXAEAVsrwlock@3@PEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":385761,"/size":12,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGIIndirectSwapChain>::SetPrivateDataHelper'::`1'::dtor$6"}
-{"/cfg_edges":[],"/instructions":[],"/rva":441872,"/size":61,"@id":"`std::_Uninit_def_fill_n<ATL::CComPtr<IDXGIResource> *,unsigned __int64,std::allocator<ATL::CComPtr<IDXGIResource> >,ATL::CComPtr<IDXGIResource> >'::`1'::catch$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":315844,"/size":9088,"@id":"?ConvertingRotatingStretchBltImpl@@YAXAEBUDXGI_MAPPED_RECT@@AEBUDXGI_SURFACE_DESC@@W4DXGI_MODE_ROTATION@@01PEAUIDXGIFactory@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5312,"/size":64,"@id":"?GetFrameStatisticsMedia@CDXGISwapChain@@UEAAJPEAUDXGI_FRAME_STATISTICS_MEDIA@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127172,"/size":23,"@id":"?ReleaseMutex@details@wil@@YAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14328,"/size":148,"@id":"?Unsubscribe@SubscriptionList@details_abi@wil@@QEAAXAEAVsrwlock@3@PEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":390337,"/size":12,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGIIndirectSwapChain>::SetPrivateDataHelper'::`1'::dtor$6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":446700,"/size":61,"@id":"`std::_Uninit_def_fill_n<ATL::CComPtr<IDXGIResource> *,unsigned __int64,std::allocator<ATL::CComPtr<IDXGIResource> >,ATL::CComPtr<IDXGIResource> >'::`1'::catch$1"}

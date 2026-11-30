@@ -5,6 +5,7 @@
 {"@id":"??_G?$CComCachedTearOffObject@VCDXGISwapChainDWMLegacy@@@ATL@@QEAAPEAXI@Z","symbol_ids":["??_G?$CComCachedTearOffObject@VCDXGISwapChainDWMLegacy@@@ATL@@QEAAPEAXI@Z"]}
 {"@id":"?CreateFocusProxyWindow@CDXGISwapChain@@QEAAXAEBUtagRECT@@@Z","symbol_ids":["?CreateFocusProxyWindow@CDXGISwapChain@@QEAAXAEBUtagRECT@@@Z"]}
 {"@id":"?GetDesc@CDXGISwapChain@@WHI@EAAJPEAUDXGI_SWAP_CHAIN_DESC@@@Z","symbol_ids":["?GetDesc@CDXGISwapChain@@WHI@EAAJPEAUDXGI_SWAP_CHAIN_DESC@@@Z"]}
+{"@id":"?GetDirectXDatabaseFullPath@SdbHelper@@AEAAJW4DX_DB_SOURCE@@PEAGIP6AXJPEBD2H@Z@Z","symbol_ids":["?GetDirectXDatabaseFullPath@SdbHelper@@AEAAJW4DX_DB_SOURCE@@PEAGIP6AXJPEBD2H@Z@Z"]}
 {"@id":"?RecordFeatureUsage@FeatureStateManager@details@wil@@QEAAXIW4wil_details_ServiceReportingKind@@_K@Z","symbol_ids":["?RecordFeatureUsage@FeatureStateManager@details@wil@@QEAAXIW4wil_details_ServiceReportingKind@@_K@Z"]}
 {"@id":"?assign@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAAEAV12@PEBD_K@Z","symbol_ids":["?assign@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAAEAV12@PEBD_K@Z"]}
 {"@id":"AslpFileMakeBinVersionAttributes","symbol_ids":["AslpFileMakeBinVersionAttributes"]}

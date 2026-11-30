@@ -1,3 +1,4 @@
+{"@id":"??0_com_error@@QEAA@JPEAUIErrorInfo@@_N@Z","symbol_ids":["??0_com_error@@QEAA@JPEAUIErrorInfo@@_N@Z"]}
 {"@id":"?EnumAdapterByGpuPreference@CDXGIFactory@@UEAAJIW4DXGI_GPU_PREFERENCE@@AEBU_GUID@@PEAPEAX@Z","symbol_ids":["?EnumAdapterByGpuPreference@CDXGIFactory@@UEAAJIW4DXGI_GPU_PREFERENCE@@AEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?GetPrivateData@CD3D12Resource@@W7EAAJAEBU_GUID@@PEAIPEAX@Z","symbol_ids":["?GetPrivateData@CD3D12Resource@@W7EAAJAEBU_GUID@@PEAIPEAX@Z"]}
 {"@id":"?InsertImplicitSync@CD3D12Device@@UEAAJXZ","symbol_ids":["?InsertImplicitSync@CD3D12Device@@UEAAJXZ"]}
@@ -9,6 +10,7 @@
 {"@id":"?StringCchCopyA@@YAJPEAD_KPEBD@Z","symbol_ids":["?StringCchCopyA@@YAJPEAD_KPEBD@Z","StringCchCopyA"]}
 {"@id":"?_Copy@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAX_K0@Z","symbol_ids":["?_Copy@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAX_K0@Z"]}
 {"@id":"?gammaToLinear@@YAMM@Z","symbol_ids":["?gammaToLinear@@YAMM@Z"]}
+{"@id":"?lower_bound@?$_Tree@V?$_Tmap_traits@U_LUID@@HU?$less@U_LUID@@@std@@V?$allocator@U?$pair@$$CBU_LUID@@H@std@@@3@$0A@@std@@@std@@QEAA?AV?$_Tree_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBU_LUID@@H@std@@@std@@@std@@@2@AEBU_LUID@@@Z","symbol_ids":["?lower_bound@?$_Tree@V?$_Tmap_traits@U_LUID@@HU?$less@U_LUID@@@std@@V?$allocator@U?$pair@$$CBU_LUID@@H@std@@@3@$0A@@std@@@std@@QEAA?AV?$_Tree_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBU_LUID@@H@std@@@std@@@std@@@2@AEBU_LUID@@@Z"]}
 {"@id":"SdbpFindLocalDatabaseByPDB","symbol_ids":["SdbpFindLocalDatabaseByPDB"]}
 {"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$0","symbol_ids":["`CD3D12Device::CD3D12Device'::`1'::dtor$0"]}
 {"@id":"`CD3D12Device::SetCurrentSwapchainBuffer'::`1'::dtor$0","symbol_ids":["`CD3D12Device::SetCurrentSwapchainBuffer'::`1'::dtor$0"]}

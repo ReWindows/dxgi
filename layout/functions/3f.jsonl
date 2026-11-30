@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":149344,"/size":32,"@id":"?AddRef@?$CComCachedTearOffObject@VCDXGISwapChainDWMLegacy@@@ATL@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":286112,"/size":124,"@id":"?_Buy@?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@IEAA_N_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":516284,"/size":212,"@id":"AslRegWildcardFindFirst"}
-{"/cfg_edges":[],"/instructions":[],"/rva":524664,"/size":416,"@id":"AslpFileGetChecksumAttributes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":470709,"/size":27,"@id":"`CD3D12Device::GetCaps'::`1'::catch$5"}
-{"/cfg_edges":[],"/instructions":[],"/rva":172212,"/size":16,"@id":"`CLazyModule::CLazyModule'::`1'::dtor$9"}
-{"/cfg_edges":[],"/instructions":[],"/rva":175884,"/size":32,"@id":"`std::_Tree_buy<std::pair<_LUID const ,bool>,std::allocator<std::pair<_LUID const ,bool> > >::_Buynode<std::pair<_LUID,bool> >'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":150896,"/size":32,"@id":"?AddRef@?$CComCachedTearOffObject@VCDXGISwapChainDWMLegacy@@@ATL@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":290560,"/size":124,"@id":"?_Buy@?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@IEAA_N_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":519864,"/size":212,"@id":"AslRegWildcardFindFirst"}
+{"/cfg_edges":[],"/instructions":[],"/rva":528244,"/size":416,"@id":"AslpFileGetChecksumAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":475525,"/size":27,"@id":"`CD3D12Device::GetCaps'::`1'::catch$5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":179440,"/size":16,"@id":"`CLazyModule::CLazyModule'::`1'::dtor$9"}
+{"/cfg_edges":[],"/instructions":[],"/rva":181913,"/size":32,"@id":"`std::_Tree_buy<std::pair<_LUID const ,bool>,std::allocator<std::pair<_LUID const ,bool> > >::_Buynode<std::pair<_LUID,bool> >'::`1'::catch$0"}

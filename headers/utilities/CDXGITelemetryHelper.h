@@ -38,8 +38,8 @@ public:
     // Symbol: ?LogFullscreenPresentInfo@CDXGITelemetryHelper@@QEAAXAEBU_LUID@@AEBUFullscreenPresentInfo@@@Z
     void LogFullscreenPresentInfo(_LUID const &, FullscreenPresentInfo const &);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?LogGpuPreferenceInfo@CDXGITelemetryHelper@@QEAAXAEBUEnumAdapterByGpuPreferenceInfo@@@Z
-    void LogGpuPreferenceInfo(EnumAdapterByGpuPreferenceInfo const &);
+    // Symbol: ?LogGpuPreferenceInfo@CDXGITelemetryHelper@@QEAAXAEBUEnumAdapterByGpuPreferenceInfo@@W4ADAPTER_ENUM_ORDER@@W4DXGI_GPU_PREFERENCE_DECIDING_FACTOR@@@Z
+    void LogGpuPreferenceInfo(EnumAdapterByGpuPreferenceInfo const &, int, int);
     // Category: Method | Source: PDB Internal
     // Symbol: ?LogMultiSwapChainPresentEvent@CDXGITelemetryHelper@@QEAAXXZ
     void LogMultiSwapChainPresentEvent();

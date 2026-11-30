@@ -1,17 +1,19 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":374976,"/size":513,"@id":"?EnumAdapterByGpuPreference@CDXGIFactory@@UEAAJIW4DXGI_GPU_PREFERENCE@@AEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":167904,"/size":16,"@id":"?GetPrivateData@CD3D12Resource@@W7EAAJAEBU_GUID@@PEAIPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":472768,"/size":288,"@id":"?InsertImplicitSync@CD3D12Device@@UEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":58636,"/size":28,"@id":"?IsMaximizedWindowedSwapEffectTransitionEnabled@CDXGISwapChain@@QEBA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":409944,"/size":96,"@id":"?IsRectInSize@@YA_NPEBUtagRECT@@II@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":381824,"/size":32,"@id":"?LOEnter@CLockOwner@@UEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":58196,"/size":56,"@id":"?Notify@NotificationRecord@NotificationRegistry@@QEBA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":492244,"/size":236,"@id":"?ReplaceStringStartInPlace@@YAJPEAG_KPEBG1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":78336,"/size":108,"@id":"?StringCchCopyA@@YAJPEAD_KPEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":267448,"/size":230,"@id":"?_Copy@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAX_K0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":339092,"/size":60,"@id":"?gammaToLinear@@YAMM@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":546660,"/size":68,"@id":"SdbpFindLocalDatabaseByPDB"}
-{"/cfg_edges":[],"/instructions":[],"/rva":462256,"/size":16,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":477313,"/size":12,"@id":"`CD3D12Device::SetCurrentSwapchainBuffer'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":169539,"/size":12,"@id":"`CDXGIFactory::CreateSwapChainDWMImpl'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":278055,"/size":45,"@id":"`CDXGIOutputDuplication::Initialize'::`1'::dtor$4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":122976,"/size":95,"@id":"wistd::__function::__func<<lambda_8db0ce862824541f40dfb767113f1e28>,bool __cdecl(void *,unsigned __int64,void *,unsigned __int64,unsigned int)>::operator()"}
+{"/cfg_edges":[],"/instructions":[],"/rva":368764,"/size":36,"@id":"??0_com_error@@QEAA@JPEAUIErrorInfo@@_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":379472,"/size":513,"@id":"?EnumAdapterByGpuPreference@CDXGIFactory@@UEAAJIW4DXGI_GPU_PREFERENCE@@AEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":173296,"/size":16,"@id":"?GetPrivateData@CD3D12Resource@@W7EAAJAEBU_GUID@@PEAIPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477584,"/size":288,"@id":"?InsertImplicitSync@CD3D12Device@@UEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":94240,"/size":28,"@id":"?IsMaximizedWindowedSwapEffectTransitionEnabled@CDXGISwapChain@@QEBA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":414696,"/size":96,"@id":"?IsRectInSize@@YA_NPEBUtagRECT@@II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":386464,"/size":32,"@id":"?LOEnter@CLockOwner@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":94868,"/size":56,"@id":"?Notify@NotificationRecord@NotificationRegistry@@QEBA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":495824,"/size":236,"@id":"?ReplaceStringStartInPlace@@YAJPEAG_KPEBG1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":116380,"/size":108,"@id":"?StringCchCopyA@@YAJPEAD_KPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":271896,"/size":230,"@id":"?_Copy@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAX_K0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":343540,"/size":60,"@id":"?gammaToLinear@@YAMM@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":446568,"/size":76,"@id":"?lower_bound@?$_Tree@V?$_Tmap_traits@U_LUID@@HU?$less@U_LUID@@@std@@V?$allocator@U?$pair@$$CBU_LUID@@H@std@@@3@$0A@@std@@@std@@QEAA?AV?$_Tree_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBU_LUID@@H@std@@@std@@@std@@@2@AEBU_LUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":550240,"/size":68,"@id":"SdbpFindLocalDatabaseByPDB"}
+{"/cfg_edges":[],"/instructions":[],"/rva":467072,"/size":16,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":482129,"/size":12,"@id":"`CD3D12Device::SetCurrentSwapchainBuffer'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":175643,"/size":12,"@id":"`CDXGIFactory::CreateSwapChainDWMImpl'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":282503,"/size":45,"@id":"`CDXGIOutputDuplication::Initialize'::`1'::dtor$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25056,"/size":95,"@id":"wistd::__function::__func<<lambda_8db0ce862824541f40dfb767113f1e28>,bool __cdecl(void *,unsigned __int64,void *,unsigned __int64,unsigned int)>::operator()"}

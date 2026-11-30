@@ -4,4 +4,3 @@
 {"@id":"?GetParent@CDXGISwapChain@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?GetParent@CDXGISwapChain@@UEAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?QueryInterface@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"`CD3D12Device::EnsureCommandList'::`1'::dtor$0","symbol_ids":["`CD3D12Device::EnsureCommandList'::`1'::dtor$0"]}
-{"@id":"`CDXGIFactory::SampleAdaptersWorker'::`1'::catch$9","symbol_ids":["`CDXGIFactory::SampleAdaptersWorker'::`1'::catch$9"]}

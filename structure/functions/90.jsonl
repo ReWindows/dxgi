@@ -11,4 +11,5 @@
 {"@id":"?wil_details_StagingConfig_AreAnyFeaturesConfigured@@YAHPEAUwil_details_StagingConfig@@@Z","symbol_ids":["?wil_details_StagingConfig_AreAnyFeaturesConfigured@@YAHPEAUwil_details_StagingConfig@@@Z","wil_details_StagingConfig_AreAnyFeaturesConfigured"]}
 {"@id":"SdbGetMatchingExeEx","symbol_ids":["SdbGetMatchingExeEx"]}
 {"@id":"`CDXGIFactory::CreateIndirectSwapChainImpl'::`1'::catch$7","symbol_ids":["`CDXGIFactory::CreateIndirectSwapChainImpl'::`1'::catch$7"]}
+{"@id":"`CDXGIFactory::SampleAdaptersWorker'::`1'::catch$5","symbol_ids":["`CDXGIFactory::SampleAdaptersWorker'::`1'::catch$5"]}
 {"@id":"`std::vector<SOutputDesc,std::allocator<SOutputDesc> >::_Insert_n'::`1'::catch$1","symbol_ids":["`std::vector<SOutputDesc,std::allocator<SOutputDesc> >::_Insert_n'::`1'::catch$1"]}

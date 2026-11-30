@@ -7,6 +7,7 @@
 {"@id":"?NodeIndexFromQueue@@YAIPEAUID3D12CommandQueue@@@Z","symbol_ids":["?NodeIndexFromQueue@@YAIPEAUID3D12CommandQueue@@@Z"]}
 {"@id":"?PromoteWindowHelper@ProxyWindow@@AEAAJPEAUHWND__@@@Z","symbol_ids":["?PromoteWindowHelper@ProxyWindow@@AEAAJPEAUHWND__@@@Z"]}
 {"@id":"?RemoveBuffer@CDXGIIndirectSwapChain@@UEAAJPEAUIDXGIResource@@@Z","symbol_ids":["?RemoveBuffer@CDXGIIndirectSwapChain@@UEAAJPEAUIDXGIResource@@@Z"]}
+{"@id":"?ReportUsageToService@?$Feature@U__WilFeatureTraits_Feature_DXGI_DxDb_Reparenting_Custom@@@wil@@CAX_NW4ReportingKind@2@_K@Z","symbol_ids":["?ReportUsageToService@?$Feature@U__WilFeatureTraits_Feature_DXGI_DxDb_Reparenting_Custom@@@wil@@CAX_NW4ReportingKind@2@_K@Z"]}
 {"@id":"__imp_load_GetProcessUIContextInformation","symbol_ids":["__imp_load_GetProcessUIContextInformation"]}
 {"@id":"`CDXGIAdapter::CheckInterfaceSupport'::`1'::catch$2","symbol_ids":["`CDXGIAdapter::CheckInterfaceSupport'::`1'::catch$2"]}
 {"@id":"`CDXGIFactory::SampleAdapters'::`1'::dtor$1","symbol_ids":["`CDXGIFactory::SampleAdapters'::`1'::dtor$1"]}

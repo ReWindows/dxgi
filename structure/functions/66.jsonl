@@ -3,7 +3,7 @@
 {"@id":"??1DCompositionSprite@CLazyModule@@QEAA@XZ","symbol_ids":["??1DCompositionSprite@CLazyModule@@QEAA@XZ"]}
 {"@id":"??1TraceLoggingProvider@wil@@MEAA@XZ","symbol_ids":["??1TraceLoggingProvider@wil@@MEAA@XZ"]}
 {"@id":"??__C@YAXPEAX0_K1P6AX00@ZP6AX0@Z@Z","symbol_ids":["??__C@YAXPEAX0_K1P6AX00@ZP6AX0@Z@Z"]}
-{"@id":"?GetCurrentFeatureEnabledState@?$Feature@U__WilFeatureTraits_Feature_DXGI_eFSE_OnByDefaultWithPromotion@@@wil@@CA?AW4wil_details_CachedFeatureEnabledState@@_NPEAW4wil_details_CachedHasNotificationState@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$Feature@U__WilFeatureTraits_Feature_DXGI_eFSE_OnByDefaultWithPromotion@@@wil@@CA?AW4wil_details_CachedFeatureEnabledState@@_NPEAW4wil_details_CachedHasNotificationState@@PEAH@Z"]}
+{"@id":"?GetCurrentFeatureEnabledState@?$Feature@U__WilFeatureTraits_Feature_DXGI_eFSE_OnByDefaultWithPromotion@@@wil@@CA?AW4wil_details_CachedFeatureEnabledState@@_NPEAW4wil_details_CachedHasNotificationState@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$Feature@U__WilFeatureTraits_Feature_DXGI_eFSE_OnByDefaultWithPromotion@@@wil@@CA?AW4wil_details_CachedFeatureEnabledState@@_NPEAW4wil_details_CachedHasNotificationState@@PEAH@Z","wil::Feature<__WilFeatureTraits_Feature_DXGI_eFSE_OnByDefaultWithPromotion>::GetCurrentFeatureEnabledState"]}
 {"@id":"?IsRemoteXddmOutput@CDXGIOutput@@QEAA_NXZ","symbol_ids":["?IsRemoteXddmOutput@CDXGIOutput@@QEAA_NXZ"]}
 {"@id":"?NumOutputs@CDXGIAdapter@@QEAAII@Z","symbol_ids":["?NumOutputs@CDXGIAdapter@@QEAAII@Z"]}
 {"@id":"?ResultStringSize@details@wil@@YA_KPEBD@Z","symbol_ids":["?ResultStringSize@details@wil@@YA_KPEBD@Z"]}
