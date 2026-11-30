@@ -20,7 +20,7 @@
 {"/rva":129720,"/size":0,"/vaddr":6442580664,"@id":"?_Tidy@?$vector@UGpuPreferenceAdapterInfo@@V?$allocator@UGpuPreferenceAdapterInfo@@@std@@@std@@IEAAXXZ"}
 {"/rva":861968,"/size":0,"/vaddr":6443312912,"@id":"?g_pDXGIMessage@@3P6AXPEAXW4DXGI_Message_Id@@PEAD@ZEA"}
 {"/rva":625892,"/size":352,"/vaddr":6443076836,"@id":"AslPathIsOnRemovableMedia"}
-{"/rva":708312,"/size":0,"/vaddr":6443159256,"@id":"Feature_UxConfTest_logged_traits"}
+{"/rva":708320,"/size":0,"/vaddr":6443159264,"@id":"Feature_UxConfTest_logged_traits"}
 {"/rva":719912,"/size":0,"/vaddr":6443170856,"@id":"IDXGISwapChainPartner_SetDestSize_Start"}
 {"/rva":579976,"/size":468,"/vaddr":6443030920,"@id":"SdbpGetPermLayersInternal"}
 {"/rva":822584,"/size":0,"/vaddr":6443273528,"@id":"_CTA3?AVout_of_range@std@@"}
