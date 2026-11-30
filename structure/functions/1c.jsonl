@@ -4,7 +4,6 @@
 {"@id":"?GetDesc1@CDXGIAdapter@@UEAAJPEAUDXGI_ADAPTER_DESC1@@@Z","symbol_ids":["?GetDesc1@CDXGIAdapter@@UEAAJPEAUDXGI_ADAPTER_DESC1@@@Z"]}
 {"@id":"?InitCommandList@CD3D12Device@@AEAAXIW4QueueType@1@@Z","symbol_ids":["?InitCommandList@CD3D12Device@@AEAAXIW4QueueType@1@@Z"]}
 {"@id":"?IsStereoEnabledInternal@StereoModuleData@@SA_NXZ","symbol_ids":["?IsStereoEnabledInternal@StereoModuleData@@SA_NXZ"]}
-{"@id":"?UpdateWindowedSwapEffectUpgrade@CModule@@QEAAXPEAUHWND__@@@Z","symbol_ids":["?UpdateWindowedSwapEffectUpgrade@CModule@@QEAAXPEAUHWND__@@@Z"]}
 {"@id":"?WilFailFast@details@wil@@YAXAEBUFailureInfo@2@@Z","symbol_ids":["?WilFailFast@details@wil@@YAXAEBUFailureInfo@2@@Z"]}
 {"@id":"?evaluate@?$merged_data@U_tip_DxgiEffectsTipTest@DxgiTipTests@@U12@@details@tip2@@EEAAXXZ","symbol_ids":["?evaluate@?$merged_data@U_tip_DxgiEffectsTipTest@DxgiTipTests@@U12@@details@tip2@@EEAAXXZ"]}
 {"@id":"?throw_hresult@winrt@@YAXUhresult@1@AEBUslim_source_location@impl@1@@Z","symbol_ids":["?throw_hresult@winrt@@YAXUhresult@1@AEBUslim_source_location@impl@1@@Z"]}

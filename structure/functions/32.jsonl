@@ -3,7 +3,6 @@
 {"@id":"??1?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput6@@@@QEAA@XZ","symbol_ids":["??1?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput6@@@@QEAA@XZ"]}
 {"@id":"??1factory_count_guard@impl@winrt@@QEAA@XZ","symbol_ids":["??1factory_count_guard@impl@winrt@@QEAA@XZ"]}
 {"@id":"?FreeTableSlot@CDXGIIndirectSwapChain@@AEAAXI@Z","symbol_ids":["?FreeTableSlot@CDXGIIndirectSwapChain@@AEAAXI@Z"]}
-{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_25_09_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_25_09_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
 {"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_BufferUpgrades@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_BufferUpgrades@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
 {"@id":"?GetDisplayModeList1@CDXGIOutput@@UEAAJW4DXGI_FORMAT@@IPEAIPEAUDXGI_MODE_DESC1@@@Z","symbol_ids":["?GetDisplayModeList1@CDXGIOutput@@UEAAJW4DXGI_FORMAT@@IPEAIPEAUDXGI_MODE_DESC1@@@Z"]}
 {"@id":"?GetUMDFileNameInfo@CDXGIBaseAdapter@@QEAAJW4_KMTUMDVERSION@@_NPEAU_D3DKMT_UMDFILENAMEINFO@@@Z","symbol_ids":["?GetUMDFileNameInfo@CDXGIBaseAdapter@@QEAAJW4_KMTUMDVERSION@@_NPEAU_D3DKMT_UMDFILENAMEINFO@@@Z"]}
@@ -12,7 +11,6 @@
 {"@id":"?Release@?$CUseCountedObject@VCD3D12Resource@@@@WBA@EAAKXZ","symbol_ids":["?Release@?$CUseCountedObject@VCD3D12Resource@@@@WBA@EAAKXZ"]}
 {"@id":"?TakeLock@?$CThreadLock@$0A@@@QEAAXXZ","symbol_ids":["?TakeLock@?$CThreadLock@$0A@@@QEAAXXZ"]}
 {"@id":"?WilApi_RecordFeatureUsage@details@wil@@YAXIIIPEBD@Z","symbol_ids":["?WilApi_RecordFeatureUsage@details@wil@@YAXIIIPEBD@Z"]}
-{"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_IndependentResLimit@@@details@wil@@QEAA_NXZ","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_IndependentResLimit@@@details@wil@@QEAA_NXZ"]}
 {"@id":"SdbOpenDatabaseEx","symbol_ids":["SdbOpenDatabaseEx"]}
 {"@id":"__imp_load_GetWindowDisplayAffinity","symbol_ids":["__imp_load_GetWindowDisplayAffinity"]}
 {"@id":"`CDXGIFactory::CreateSoftwareAdapter'::`1'::dtor$1","symbol_ids":["`CDXGIFactory::CreateSoftwareAdapter'::`1'::dtor$1","`CDXGIOutput::GetDwmDescImpl'::`1'::dtor$1","`CDXGIOutputDuplication::ReleaseFrame'::`1'::dtor$0"]}

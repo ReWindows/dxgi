@@ -1,16 +1,16 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":475784,"/size":40,"@id":"??0bad_alloc@std@@QEAA@AEBV01@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":355280,"/size":40,"@id":"??0bad_alloc@std@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":533640,"/size":32,"@id":"??0hresult_access_denied@winrt@@QEAA@AEBU01@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":353096,"/size":24,"@id":"??1?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":461440,"/size":64,"@id":"?Copy0F@CDetourDis@@IEAAPEAEPEBUCOPYENTRY@1@PEAE1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":725856,"/size":140,"@id":"?CreateEffect@AutoHDR@@YAJIPEAPEAUISwapChainEffect@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":548948,"/size":236,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_DisplayBugBundle_2506@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":334656,"/size":80,"@id":"?GetFrameMoveRects@CDXGIOutputDuplication@@UEAAJIPEAUDXGI_OUTDUPL_MOVE_RECT@@PEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":160488,"/size":152,"@id":"?PostCommand@?$ThreadAffinitizedWorkerThread@W4ProxyWindowCommands@@@@IEAAJW4ProxyWindowCommands@@PEBX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":501536,"/size":32,"@id":"?Release@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@WIA@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":805852,"/size":352,"@id":"AslDoesDirectoryExistNtPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":274812,"/size":40,"@id":"AslFree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":828358,"/size":58,"@id":"`CDXGIAdapter::EnumOutputsImpl'::`1'::catch$6"}
-{"/cfg_edges":[],"/instructions":[],"/rva":834964,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$17"}
-{"/cfg_edges":[],"/instructions":[],"/rva":829058,"/size":19,"@id":"`CLazyModule::CLazyModule'::`1'::dtor$3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":845490,"/size":41,"@id":"`winrt::impl::promise_base<std::experimental::coroutine_traits<winrt::Windows::Foundation::IAsyncAction,wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *>::promise_type,winrt::Windows::Foundation::IAsyncAction,void>::unhandled_exception'::`1'::catch$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":475208,"/size":40,"@id":"??0bad_alloc@std@@QEAA@AEBV01@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":354816,"/size":40,"@id":"??0bad_alloc@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":529624,"/size":32,"@id":"??0hresult_access_denied@winrt@@QEAA@AEBU01@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":352568,"/size":24,"@id":"??1?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":460864,"/size":64,"@id":"?Copy0F@CDetourDis@@IEAAPEAEPEBUCOPYENTRY@1@PEAE1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":716144,"/size":140,"@id":"?CreateEffect@AutoHDR@@YAJIPEAPEAUISwapChainEffect@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":543988,"/size":236,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_DisplayBugBundle_2506@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":334144,"/size":80,"@id":"?GetFrameMoveRects@CDXGIOutputDuplication@@UEAAJIPEAUDXGI_OUTDUPL_MOVE_RECT@@PEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":160312,"/size":152,"@id":"?PostCommand@?$ThreadAffinitizedWorkerThread@W4ProxyWindowCommands@@@@IEAAJW4ProxyWindowCommands@@PEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":497728,"/size":32,"@id":"?Release@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@WIA@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":799256,"/size":352,"@id":"AslDoesDirectoryExistNtPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":274316,"/size":40,"@id":"AslFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":821750,"/size":58,"@id":"`CDXGIAdapter::EnumOutputsImpl'::`1'::catch$6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":828356,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$17"}
+{"/cfg_edges":[],"/instructions":[],"/rva":822450,"/size":19,"@id":"`CLazyModule::CLazyModule'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":838885,"/size":41,"@id":"`winrt::impl::promise_base<std::experimental::coroutine_traits<winrt::Windows::Foundation::IAsyncAction,wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *>::promise_type,winrt::Windows::Foundation::IAsyncAction,void>::unhandled_exception'::`1'::catch$3"}

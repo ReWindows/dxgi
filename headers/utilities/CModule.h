@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 59 member(s).
+// Reconstructed from dxgi.dll by Windissect. 60 member(s).
 class CModule {
 public:
     class DetourInfo;
@@ -47,6 +47,9 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetBufferUpgradeNotificationShown@CModule@@QEBA_NXZ
     bool GetBufferUpgradeNotificationShown() const;
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?GetEffectsConfig@CModule@@QEAA?AUDXGI_EFFECT_CONFIG@@XZ
+    DXGI_EFFECT_CONFIG GetEffectsConfig();
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetUsersAppGPUPreference@CModule@@SA?AW4DXGI_GPU_PREFERENCE@@XZ
     static int GetUsersAppGPUPreference();
@@ -105,6 +108,9 @@ public:
     // Symbol: ?IsPresentEffectsValidPowerState@CModule@@QEAA_NW4DXGI_EFFECT_TYPE@@@Z
     bool IsPresentEffectsValidPowerState(int);
     // Category: Accessor | Source: PDB Internal
+    // Symbol: ?IsSelfhostModeEnabled@CModule@@QEAA_NXZ
+    bool IsSelfhostModeEnabled();
+    // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsStartInPassthroughEnabled@CModule@@QEAA_NW4DXGI_EFFECT_TYPE@@@Z
     bool IsStartInPassthroughEnabled(int);
     // Category: Accessor | Source: PDB Internal
@@ -158,9 +164,6 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?UpdateSystemPowerStatus@CModule@@QEAAJXZ
     long UpdateSystemPowerStatus();
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?UpdateWindowedSwapEffectUpgrade@CModule@@QEAAXPEAUHWND__@@@Z
-    void UpdateWindowedSwapEffectUpgrade(HWND__*);
     // Category: Method | Source: PDB Internal
     // Symbol: ?WindowedSwapEffectUpgradePerAppDisabled@CModule@@QEBA_NXZ
     bool WindowedSwapEffectUpgradePerAppDisabled() const;
