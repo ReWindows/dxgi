@@ -4,6 +4,7 @@
 {"@id":"?AddRef@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WOA@EAAKXZ","symbol_ids":["?AddRef@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WOA@EAAKXZ"]}
 {"@id":"?DestroyProxyWindowImpl@ProxyWindow@@AEAAXXZ","symbol_ids":["?DestroyProxyWindowImpl@ProxyWindow@@AEAAXXZ"]}
 {"@id":"?EmulateXBOXBehavior@CDXGISwapChain@@UEAAXH@Z","symbol_ids":["?EmulateXBOXBehavior@CDXGISwapChain@@UEAAXH@Z"]}
+{"@id":"?Execute@CSREffectDx12@@UEAAJPEBUDXGI_EFFECT_EXECUTE_PARAMS@@AEBUSRModeRequest@@@Z","symbol_ids":["?Execute@CSREffectDx12@@UEAAJPEBUDXGI_EFFECT_EXECUTE_PARAMS@@AEBUSRModeRequest@@@Z"]}
 {"@id":"?GetAllFrontBuffers@CDXGIFactory@@QEAAJPEAUHDC__@@0PEAUtagRECT@@AEAV?$list@PEAVCDXGIOutput@@V?$allocator@PEAVCDXGIOutput@@@std@@@std@@@Z","symbol_ids":["?GetAllFrontBuffers@CDXGIFactory@@QEAAJPEAUHDC__@@0PEAUtagRECT@@AEAV?$list@PEAVCDXGIOutput@@V?$allocator@PEAVCDXGIOutput@@@std@@@std@@@Z"]}
 {"@id":"?GetCompensatedMaxLuminance@CHDRConverter@@AEAAJAEAM@Z","symbol_ids":["?GetCompensatedMaxLuminance@CHDRConverter@@AEAAJAEAM@Z"]}
 {"@id":"?GetCurrentBackBufferIndex@CDXGISwapChain@@WKI@EAAIXZ","symbol_ids":["?GetCurrentBackBufferIndex@CDXGISwapChain@@WKI@EAAIXZ"]}

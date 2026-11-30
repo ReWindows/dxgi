@@ -4,7 +4,6 @@
 {"@id":"?Release@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@WBA@EAAKXZ","symbol_ids":["?Release@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@WBA@EAAKXZ"]}
 {"@id":"?SubscribeToEnabledStateChanges@FeatureStateManager@details@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z","symbol_ids":["?SubscribeToEnabledStateChanges@FeatureStateManager@details@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z"]}
 {"@id":"?WindowedSwapEffectUpgradeWriteApplicableFlag@CModule@@QEAAXXZ","symbol_ids":["?WindowedSwapEffectUpgradeWriteApplicableFlag@CModule@@QEAAXXZ"]}
-{"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_IdSwapChainUserModeSync@@@details@wil@@QEAA_NXZ","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_IdSwapChainUserModeSync@@@details@wil@@QEAA_NXZ"]}
 {"@id":"__imp_load_D3DKMTGetMultiPlaneOverlayCaps","symbol_ids":["__imp_load_D3DKMTGetMultiPlaneOverlayCaps"]}
 {"@id":"__imp_load_RoActivateInstance","symbol_ids":["__imp_load_RoActivateInstance"]}
 {"@id":"`CDXGIFactory::ApplicationPresentationModeImpl'::`1'::dtor$0","symbol_ids":["`CDXGIFactory::ApplicationPresentationModeImpl'::`1'::dtor$0","`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$1","`CDXGISwapChain::CreateProxyFlipHelper'::`1'::dtor$7"]}

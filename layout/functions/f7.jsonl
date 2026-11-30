@@ -1,15 +1,16 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":290928,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_SIGNALSYNCHRONIZATIONOBJECT const *)>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":299360,"/size":112,"@id":"??1?$unique_usecntptr@UIDXGIResource@@@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":110204,"/size":676,"@id":"??RAdapterPerfSorter@@QEBA_NAEBU?$pair@PEBUSAdapterDesc@@I@std@@0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":164876,"/size":1300,"@id":"?CreateProxyFlipHelper@CDXGISwapChain@@AEAAJPEBUDXGI_SURFACE_DESC@@IIIIIPEAXPEBIPEAPEAUIDXGIResource@@_N4@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":386320,"/size":256,"@id":"?EvaluateBufferUpgradeEligibility@CModule@@QEAA_N_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":299600,"/size":112,"@id":"?GetAdapterCapabilities@CDXGIBaseAdapter@@UEAAXPEAUDXGI_ADAPTER_CAPABILITIES@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":438464,"/size":2320,"@id":"?GetDisplaySurfaceDataCore@CDXGIOutput@@AEAAJW4DXGI_GETDISPLAYSURFACEDATA_VERSION@@IPEAUIDXGIResource@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":630944,"/size":24,"@id":"?GetHardwareProtectionCaps@CD3D12Device@@UEAAXPEAH0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":176576,"/size":96,"@id":"?IsMaximizedWindowedUpgradesEnabled@CDXGISwapChain@@QEBA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":245016,"/size":56,"@id":"?ProcessShutdownInProgress@wil@@YA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":792348,"/size":420,"@id":"AslpPathWildcardMakeLeaves"}
-{"/cfg_edges":[],"/instructions":[],"/rva":464896,"/size":384,"@id":"DetourDetach"}
-{"/cfg_edges":[],"/instructions":[],"/rva":409708,"/size":216,"@id":"SdbGetNextChild"}
-{"/cfg_edges":[],"/instructions":[],"/rva":819214,"/size":30,"@id":"`ATL::CComObject<CDXGIOutput>::CreateInstance'::`1'::catch$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":828962,"/size":30,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGIIndirectSwapChain>::SetPrivateDataHelper'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":294208,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_SIGNALSYNCHRONIZATIONOBJECT const *)>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":302640,"/size":112,"@id":"??1?$unique_usecntptr@UIDXGIResource@@@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":258140,"/size":676,"@id":"??RAdapterPerfSorter@@QEBA_NAEBU?$pair@PEBUSAdapterDesc@@I@std@@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":329412,"/size":1300,"@id":"?CreateProxyFlipHelper@CDXGISwapChain@@AEAAJPEBUDXGI_SURFACE_DESC@@IIIIIPEAXPEBIPEAPEAUIDXGIResource@@_N4@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":387756,"/size":260,"@id":"?EvaluateBufferUpgradeEligibility@CModule@@QEAA_N_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":302880,"/size":112,"@id":"?GetAdapterCapabilities@CDXGIBaseAdapter@@UEAAXPEAUDXGI_ADAPTER_CAPABILITIES@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":437088,"/size":2320,"@id":"?GetDisplaySurfaceDataCore@CDXGIOutput@@AEAAJW4DXGI_GETDISPLAYSURFACEDATA_VERSION@@IPEAUIDXGIResource@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":630288,"/size":24,"@id":"?GetHardwareProtectionCaps@CD3D12Device@@UEAAXPEAH0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":191908,"/size":92,"@id":"?IsMaximizedWindowedUpgradesEnabled@CDXGISwapChain@@QEBA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":239960,"/size":56,"@id":"?ProcessShutdownInProgress@wil@@YA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":802220,"/size":420,"@id":"AslpPathWildcardMakeLeaves"}
+{"/cfg_edges":[],"/instructions":[],"/rva":463312,"/size":384,"@id":"DetourDetach"}
+{"/cfg_edges":[],"/instructions":[],"/rva":687060,"/size":52,"@id":"Feature_CompatPreallocatedVelocity64251963__private_IsEnabledDeviceUsageNoInline"}
+{"/cfg_edges":[],"/instructions":[],"/rva":409116,"/size":216,"@id":"SdbGetNextChild"}
+{"/cfg_edges":[],"/instructions":[],"/rva":828474,"/size":30,"@id":"`ATL::CComObject<CDXGIOutput>::CreateInstance'::`1'::catch$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":838721,"/size":30,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGIIndirectSwapChain>::SetPrivateDataHelper'::`1'::dtor$0"}

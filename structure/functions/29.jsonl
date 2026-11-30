@@ -30,6 +30,7 @@
 {"@id":"?winrt_throw_hresult@wil@@YAXIPEBD0PEAXUhresult@winrt@@@Z","symbol_ids":["?winrt_throw_hresult@wil@@YAXIPEBD0PEAXUhresult@winrt@@@Z"]}
 {"@id":"DetourAttachEx","symbol_ids":["DetourAttachEx"]}
 {"@id":"Feature_3625346361__private_IsEnabledDeviceUsageNoInline","symbol_ids":["Feature_3625346361__private_IsEnabledDeviceUsageNoInline"]}
+{"@id":"Feature_CompatPreallocatedVelocity64251953__private_IsEnabledFallback","symbol_ids":["Feature_CompatPreallocatedVelocity64251953__private_IsEnabledFallback"]}
 {"@id":"__imp_load_CoGetObjectContext","symbol_ids":["__imp_load_CoGetObjectContext"]}
 {"@id":"_configure_narrow_argv","symbol_ids":["_configure_narrow_argv","_o__configure_narrow_argv"]}
 {"@id":"`CDXGIFactory::MakeWindowAssociation'::`1'::catch$8","symbol_ids":["`CDXGIFactory::MakeWindowAssociation'::`1'::catch$8"]}

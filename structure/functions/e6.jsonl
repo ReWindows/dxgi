@@ -6,6 +6,7 @@
 {"@id":"?DetermineNodeIndexFromCommandQueue@@YAIPEAUID3D12Device4@@PEAUID3D12CommandQueue@@@Z","symbol_ids":["?DetermineNodeIndexFromCommandQueue@@YAIPEAUID3D12Device4@@PEAUID3D12CommandQueue@@@Z"]}
 {"@id":"?DxSecurityAttributesRelease@@YAXPEAU_DX_SECURITY_ATTRIBUTES@@@Z","symbol_ids":["?DxSecurityAttributesRelease@@YAXPEAU_DX_SECURITY_ATTRIBUTES@@@Z"]}
 {"@id":"?ETWWrite@CDXGISwapChain@@QEAAXXZ","symbol_ids":["?ETWWrite@CDXGISwapChain@@QEAAXXZ"]}
+{"@id":"?PublishModeRequest@CShaderRenderPass@SREffectRenderPassDx12@@AEAA_NPEAUID3D12Resource@@AEAUDIRECTSR_EXT_MODE_REQUEST@@@Z","symbol_ids":["?PublishModeRequest@CShaderRenderPass@SREffectRenderPassDx12@@AEAA_NPEAUID3D12Resource@@AEAUDIRECTSR_EXT_MODE_REQUEST@@@Z"]}
 {"@id":"?Release@CHDRConverter@@UEAAKXZ","symbol_ids":["?Release@CHDRConverter@@UEAAKXZ"]}
 {"@id":"?RemoveGlobalDCompositionInfo@CLazyModule@@QEAAXPEBVCDXGISwapChain@@@Z","symbol_ids":["?RemoveGlobalDCompositionInfo@CLazyModule@@QEAAXPEBVCDXGISwapChain@@@Z"]}
 {"@id":"?SetPrivateData@?$CDXGIUseCountedObjectImpl@UILockOwner@@UIDXGIIndirectSwapChain@@@@UEAAJAEBU_GUID@@IPEBX@Z","symbol_ids":["?SetPrivateData@?$CDXGIUseCountedObjectImpl@UILockOwner@@UIDXGIIndirectSwapChain@@@@UEAAJAEBU_GUID@@IPEBX@Z"]}

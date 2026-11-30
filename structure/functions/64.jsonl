@@ -14,11 +14,12 @@
 {"@id":"?SafeAddUse@?$CMTUseCountedObjectRootEx@UILockOwner@@@@QEAAHXZ","symbol_ids":["?SafeAddUse@?$CMTUseCountedObjectRootEx@UILockOwner@@@@QEAAHXZ"]}
 {"@id":"?SkipValues@RawUsageIndex@details_abi@wil@@AEAAPEAEAEAUUsageIndexProperty@23@PEAE@Z","symbol_ids":["?SkipValues@RawUsageIndex@details_abi@wil@@AEAAPEAEAEAUUsageIndexProperty@23@PEAE@Z"]}
 {"@id":"?UnregisterDestructionCallback@CDestructionNotifier@@UEAAJI@Z","symbol_ids":["?UnregisterDestructionCallback@CDestructionNotifier@@UEAAJI@Z"]}
-{"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_IddCx_1_11_D3d12@@@details@wil@@QEAA_NXZ","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_IddCx_1_11_D3d12@@@details@wil@@QEAA_NXZ"]}
+{"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_AutoSR_PerfMode@@@details@wil@@QEAA_NW4ReportingKind@3@@Z","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_AutoSR_PerfMode@@@details@wil@@QEAA_NW4ReportingKind@3@@Z"]}
 {"@id":"?reset@?$com_ptr_t@V?$merged_data@U_tip_DxgiEffectsTipTest@DxgiTipTests@@U12@@details@tip2@@Uerr_returncode_policy@wil@@@wil@@QEAAXXZ","symbol_ids":["?reset@?$com_ptr_t@V?$merged_data@U_tip_DxgiEffectsTipTest@DxgiTipTests@@U12@@details@tip2@@Uerr_returncode_policy@wil@@@wil@@QEAAXXZ"]}
 {"@id":"__imp_load_SetWindowsHookExW","symbol_ids":["__imp_load_SetWindowsHookExW"]}
 {"@id":"`CDXGIAdapter::EnumOutputsImpl'::`1'::dtor$1","symbol_ids":["`CDXGIAdapter::EnumOutputsImpl'::`1'::dtor$1","`CDXGIFactory::CreateOutputFromHandle'::`1'::dtor$0","`CDXGIFactory::CreateSwapChainValidate'::`1'::dtor$0","`CDXGIFactory::EnumAdapterByGpuPreference'::`1'::dtor$1","`CDXGIFactory::ValidateSwapChainSource'::`1'::dtor$0","`CSREffect::UpdateStatusCB'::`1'::dtor$0"]}
 {"@id":"`CDXGIFactory::FinalConstruct'::`1'::catch$6","symbol_ids":["`CDXGIFactory::FinalConstruct'::`1'::catch$6"]}
+{"@id":"`CDXGIOutput::CheckOverlayColorSpaceSupport'::`1'::catch$4","symbol_ids":["`CDXGIOutput::CheckOverlayColorSpaceSupport'::`1'::catch$4"]}
 {"@id":"`CDXGISwapChain::CreateProxyFlipHelper'::`1'::dtor$6","symbol_ids":["`CDXGISwapChain::CreateProxyFlipHelper'::`1'::dtor$6"]}
 {"@id":"`My_EnumDisplaySettingsExA'::`1'::dtor$1","symbol_ids":["`My_EnumDisplaySettingsExA'::`1'::dtor$1","`My_EnumDisplaySettingsExW'::`1'::dtor$1"]}
 {"@id":"`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$1","symbol_ids":["`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$1"]}

@@ -1,27 +1,26 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":292752,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_ACQUIREKEYEDMUTEX2 *)>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":583120,"/size":48,"@id":"??$_Copy_impl@UDisplayMuxAppPreference@Internal@Display@Devices@Windows@winrt@@@_Any_small_RTTI@std@@SAXQEAXQEBX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":655256,"/size":48,"@id":"??$_Get_size_of_n@$03@std@@YA_K_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":350620,"/size":52,"@id":"??0?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":537788,"/size":80,"@id":"??0?$weak_ref@$00$00@impl@winrt@@QEAA@PEAUtype@?$abi@UIUnknown@Foundation@Windows@winrt@@X@12@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":117444,"/size":48,"@id":"??1?$CDXGIUseCountedObjectImpl@UILockOwner@@UIDXGIIndirectSwapChain@@@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":371372,"/size":56,"@id":"??1?$CDelegatingUseCountedObject@VCD3D12Resource@@@@UEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":736328,"/size":36,"@id":"??1?$_Alloc_construct_ptr@V?$allocator@U?$_Tree_node@U?$pair@$$CBKV?$function@$$A6AXXZ@std@@@std@@PEAX@std@@@std@@@std@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":713412,"/size":32,"@id":"??1?$unique_ptr@VCRenderPassQuad@RenderPassDx11@@U?$default_delete@VCRenderPassQuad@RenderPassDx11@@@std@@@std@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":539548,"/size":12,"@id":"??1?$vector@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V?$allocator@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@@std@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":100616,"/size":144,"@id":"??1AdapterNotificationData@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":540496,"/size":64,"@id":"??_E?$implements@Upromise_type@?$coroutine_traits@UIAsyncAction@Foundation@Windows@winrt@@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@experimental@std@@UIAsyncAction@Foundation@Windows@winrt@@UIAsyncInfo@678@@winrt@@UEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":592544,"/size":32,"@id":"?AddRef@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WMA@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":752820,"/size":280,"@id":"?CreateRenderTargetDescriptor@CShaderRenderPass@SREffectRenderPassDx12@@AEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":360784,"/size":48,"@id":"?GetHardwareProtection@CDXGISwapChain@@UEAAJPEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":67000,"/size":224,"@id":"?IsHdrEnabled@CDXGIOutput@@QEAA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":609488,"/size":32,"@id":"?QueryInterface@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WNA@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":272420,"/size":2536,"@id":"?Render@CRenderPassQuad@RenderPassDx11@@QEAAJPEAUID3D11DeviceContext1@@PEAUID3D11Resource@@II1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":529384,"/size":100,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_ConfAccImp@@@details@wil@@QEAA_NW4ReportingKind@3@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":529684,"/size":100,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_26_11_NonSec@@@details@wil@@QEAA_NW4ReportingKind@3@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":646204,"/size":176,"@id":"?evaluate_flags@details@tip2@@YA_NAEBVtest_state@2@PEBUtest_requirement@2@11@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":407880,"/size":80,"@id":"?find@?$_Hash@V?$_Umap_traits@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@Vany@std@@V?$_Uhash_compare@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@U?$hash@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@std@@U?$equal_to@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@5@@5@V?$allocator@U?$pair@QEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@Vany@std@@@std@@@5@$0A@@std@@@std@@QEAA?AV?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@Vany@std@@@std@@@std@@@std@@@2@AEBQEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":798416,"/size":24,"@id":"AslFileMappingGetViewBase"}
-{"/cfg_edges":[],"/instructions":[],"/rva":475135,"/size":133,"@id":"GetProcessHeap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":825531,"/size":30,"@id":"`CDXGIFactory::CreateIndirectSwapChainImpl'::`1'::catch$9"}
-{"/cfg_edges":[],"/instructions":[],"/rva":825052,"/size":67,"@id":"`CDXGIFactory::CreateSwapChainImpl'::`1'::catch$20"}
-{"/cfg_edges":[],"/instructions":[],"/rva":832626,"/size":12,"@id":"`winrt::impl::invoke<winrt::Windows::Foundation::AsyncActionCompletedHandler,winrt::impl::promise_base<std::experimental::coroutine_traits<winrt::Windows::Foundation::IAsyncAction,wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *>::promise_type,winrt::Windows::Foundation::IAsyncAction,void>,enum winrt::Windows::Foundation::AsyncStatus>'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":296032,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_ACQUIREKEYEDMUTEX2 *)>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":584592,"/size":48,"@id":"??$_Copy_impl@UDisplayMuxAppPreference@Internal@Display@Devices@Windows@winrt@@@_Any_small_RTTI@std@@SAXQEAXQEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":654280,"/size":48,"@id":"??$_Get_size_of_n@$03@std@@YA_K_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":350268,"/size":52,"@id":"??0?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":536752,"/size":80,"@id":"??0?$weak_ref@$00$00@impl@winrt@@QEAA@PEAUtype@?$abi@UIUnknown@Foundation@Windows@winrt@@X@12@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":79572,"/size":48,"@id":"??1?$CDXGIUseCountedObjectImpl@UILockOwner@@UIDXGIIndirectSwapChain@@@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":370812,"/size":56,"@id":"??1?$CDelegatingUseCountedObject@VCD3D12Resource@@@@UEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":736392,"/size":36,"@id":"??1?$_Alloc_construct_ptr@V?$allocator@U?$_Tree_node@U?$pair@$$CBKV?$function@$$A6AXXZ@std@@@std@@PEAX@std@@@std@@@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":712452,"/size":32,"@id":"??1?$unique_ptr@VCRenderPassQuad@RenderPassDx11@@U?$default_delete@VCRenderPassQuad@RenderPassDx11@@@std@@@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":538508,"/size":12,"@id":"??1?$vector@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V?$allocator@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":153416,"/size":144,"@id":"??1AdapterNotificationData@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":539456,"/size":64,"@id":"??_E?$implements@Upromise_type@?$coroutine_traits@UIAsyncAction@Foundation@Windows@winrt@@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@experimental@std@@UIAsyncAction@Foundation@Windows@winrt@@UIAsyncInfo@678@@winrt@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":594016,"/size":32,"@id":"?AddRef@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WMA@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":756952,"/size":280,"@id":"?CreateRenderTargetDescriptor@CShaderRenderPass@SREffectRenderPassDx12@@AEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":361120,"/size":48,"@id":"?GetHardwareProtection@CDXGISwapChain@@UEAAJPEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":169384,"/size":224,"@id":"?IsHdrEnabled@CDXGIOutput@@QEAA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":610464,"/size":32,"@id":"?QueryInterface@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WNA@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":274584,"/size":2536,"@id":"?Render@CRenderPassQuad@RenderPassDx11@@QEAAJPEAUID3D11DeviceContext1@@PEAUID3D11Resource@@II1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":528236,"/size":100,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_ConfAccImp@@@details@wil@@QEAA_NW4ReportingKind@3@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":645228,"/size":176,"@id":"?evaluate_flags@details@tip2@@YA_NAEBVtest_state@2@PEBUtest_requirement@2@11@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":407320,"/size":80,"@id":"?find@?$_Hash@V?$_Umap_traits@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@Vany@std@@V?$_Uhash_compare@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@U?$hash@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@std@@U?$equal_to@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@5@@5@V?$allocator@U?$pair@QEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@Vany@std@@@std@@@5@$0A@@std@@@std@@QEAA?AV?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@Vany@std@@@std@@@std@@@std@@@2@AEBQEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":808288,"/size":24,"@id":"AslFileMappingGetViewBase"}
+{"/cfg_edges":[],"/instructions":[],"/rva":473551,"/size":133,"@id":"GetProcessHeap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":835774,"/size":30,"@id":"`CDXGIFactory::CreateIndirectSwapChainImpl'::`1'::catch$9"}
+{"/cfg_edges":[],"/instructions":[],"/rva":827522,"/size":67,"@id":"`CDXGIFactory::CreateSwapChainImpl'::`1'::catch$20"}
+{"/cfg_edges":[],"/instructions":[],"/rva":842427,"/size":12,"@id":"`winrt::impl::invoke<winrt::Windows::Foundation::AsyncActionCompletedHandler,winrt::impl::promise_base<std::experimental::coroutine_traits<winrt::Windows::Foundation::IAsyncAction,wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *>::promise_type,winrt::Windows::Foundation::IAsyncAction,void>,enum winrt::Windows::Foundation::AsyncStatus>'::`1'::dtor$0"}

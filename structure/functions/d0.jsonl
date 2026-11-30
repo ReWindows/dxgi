@@ -12,7 +12,6 @@
 {"@id":"?get_if@?$apartment_variable@UDisplayMuxAppPreference@Internal@Display@Devices@Windows@winrt@@$00Uapartment_variable_platform@wil@@@wil@@QEAAPEAUDisplayMuxAppPreference@Internal@Display@Devices@Windows@winrt@@XZ","symbol_ids":["?get_if@?$apartment_variable@UDisplayMuxAppPreference@Internal@Display@Devices@Windows@winrt@@$00Uapartment_variable_platform@wil@@@wil@@QEAAPEAUDisplayMuxAppPreference@Internal@Display@Devices@Windows@winrt@@XZ"]}
 {"@id":"?resize@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAX_KD@Z","symbol_ids":["?resize@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAX_KD@Z"]}
 {"@id":"AslRegWildcardFindClose","symbol_ids":["AslRegWildcardFindClose"]}
-{"@id":"Feature_CompatPreallocatedVelocity55922057__private_IsEnabledFallback","symbol_ids":["Feature_CompatPreallocatedVelocity55922057__private_IsEnabledFallback"]}
 {"@id":"__imp_load_DCompositionCreateDevice3","symbol_ids":["__imp_load_DCompositionCreateDevice3"]}
 {"@id":"__imp_load_StretchBlt","symbol_ids":["__imp_load_StretchBlt"]}
 {"@id":"`CDXGIFactory::EnumAdapterByLuid'::`1'::dtor$0","symbol_ids":["`CDXGIFactory::EnumAdapterByLuid'::`1'::dtor$0","`CDXGIFactory::EnumWarpAdapter'::`1'::dtor$0","`CDXGIOutputDuplication::Initialize'::`1'::dtor$2","`CreateDXGIFactoryActualImpl'::`1'::dtor$0","`CreateDXGIFactoryActualImpl1'::`1'::dtor$0","`CreateDXGIFactoryActualImpl2'::`1'::dtor$1","`StereoModuleData::EvalAvailability'::`1'::dtor$0"]}

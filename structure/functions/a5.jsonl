@@ -8,6 +8,7 @@
 {"@id":"?SetPrivateDataInterface@CDXGISwapChain@@WLA@EAAJAEBU_GUID@@PEBUIUnknown@@@Z","symbol_ids":["?SetPrivateDataInterface@CDXGISwapChain@@WLA@EAAJAEBU_GUID@@PEBUIUnknown@@@Z"]}
 {"@id":"?_Delete_this@?$_Ref_count_obj2@VCGrfxPipelineState@RenderPassDx12@@@std@@EEAAXXZ","symbol_ids":["?_Delete_this@?$_Ref_count_obj2@VCGrfxPipelineState@RenderPassDx12@@@std@@EEAAXXZ","?_Delete_this@?$_Ref_count_obj2@VCGrfxPipelineState@SREffectRenderPassDx12@@@std@@EEAAXXZ","?_Delete_this@?$_Ref_count_obj2@VCShaderResourceBuilder@SREffectRenderPassDx12@@@std@@EEAAXXZ","?_Delete_this@?$_Ref_count_obj2@VCShaderResourceBuilderDx12@RenderPassDx12@@@std@@EEAAXXZ"]}
 {"@id":"AslFileMappingGetImageTypeEx$filt$0","symbol_ids":["AslFileMappingGetImageTypeEx$filt$0"]}
+{"@id":"Feature_CompatPreallocatedVelocity64251957__private_IsEnabledFallback","symbol_ids":["Feature_CompatPreallocatedVelocity64251957__private_IsEnabledFallback"]}
 {"@id":"SdbpResolveMatchingFile","symbol_ids":["SdbpResolveMatchingFile"]}
 {"@id":"_initialize_narrow_environment","symbol_ids":["_initialize_narrow_environment","_o__initialize_narrow_environment"]}
 {"@id":"`CDXGIFactory::EnumAdapterImpl'::`1'::catch$7","symbol_ids":["`CDXGIFactory::EnumAdapterImpl'::`1'::catch$7"]}

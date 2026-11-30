@@ -1,23 +1,23 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":363476,"/size":300,"@id":"??$_Resize_reallocate@U_Value_init_tag@std@@@?$vector@V?$CComPtr@UIDXGIResource@@@ATL@@V?$allocator@V?$CComPtr@UIDXGIResource@@@ATL@@@std@@@std@@AEAAX_KAEBU_Value_init_tag@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":455988,"/size":12,"@id":"??3@YAXPEAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":748064,"/size":60,"@id":"??C?$tip_test@V?$merged_data@U_tip_DxgiSrPerfModeTest@DxgiTipTests@@U12@@details@tip2@@@tip2@@QEAA?AV?$test_data_control@V?$merged_data@U_tip_DxgiSrPerfModeTest@DxgiTipTests@@U12@@details@tip2@@@1@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":75344,"/size":484,"@id":"?GetContainedOutputHwnd@@YAJPEAUHWND__@@AEBV?$CComPtr@VCDXGIFactory@@@ATL@@PEAVCDXGIAdapter@@PEAPEAUIDXGIOutput@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":629056,"/size":88,"@id":"?GetCoreWindow@CDXGISwapChain@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":277104,"/size":384,"@id":"?GetCurrentResourceAndCommandQueue@CD3D12Device@@UEAAJAEBU_GUID@@PEAPEAX01@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":523624,"/size":776,"@id":"?GetDisplaySurfaceDataForDIB@CDXGIOutput@@QEAAJPEAVCDXGISurfaceDIBSection@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":337248,"/size":200,"@id":"?GetWindowAssociation@CDXGIFactory@@UEAAJPEAPEAUHWND__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":559996,"/size":492,"@id":"?IsDriverVersionInBlockListVersionString@CDriverBlockList@@AEBA_N_KPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":66028,"/size":72,"@id":"?IsIndirectDisplay@CDXGISwapChain@@QEBA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":277680,"/size":288,"@id":"?QueryInterface@?$CComObject@VCDXGIFactory@@@ATL@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":609616,"/size":16,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":211792,"/size":352,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":563664,"/size":16,"@id":"?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$Implements@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$ITypedEventHandler@PEAVCompositorController@Core@Composition@UI@Windows@@PEAUIInspectable@@@Foundation@Windows@@VFtmBase@23@@23@@Details@WRL@Microsoft@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":212144,"/size":448,"@id":"?Release@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":489152,"/size":32,"@id":"?Rethrow@details@wil@@YAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":643148,"/size":100,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_AutoSR_AppStatusResFix@@@details@wil@@QEAA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":581068,"/size":92,"@id":"?to_hresult@winrt@@YA?AUhresult@1@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":530460,"/size":76,"@id":"?wait@?$event_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@QEBA_NKH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":428100,"/size":109,"@id":"FindIndex<SOutputDesc,<lambda_f33ae70e9103600496a5f1a80dfa3201> >"}
-{"/cfg_edges":[],"/instructions":[],"/rva":827960,"/size":43,"@id":"`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC1>'::`1'::catch$4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":818565,"/size":16,"@id":"`std::_Hash<std::_Umap_traits<SGuid,CPrivateData,std::_Uhash_compare<SGuid,std::hash<SGuid>,std::equal_to<SGuid> >,std::allocator<std::pair<SGuid const ,CPrivateData> >,0> >::_Hash<std::_Umap_traits<SGuid,CPrivateData,std::_Uhash_compare<SGuid,std::hash<SGuid>,std::equal_to<SGuid> >,std::allocator<std::pair<SGuid const ,CPrivateData> >,0> >'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":589796,"/size":28,"@id":"std::unique_ptr<std::tuple<<lambda_90af1088b8d25291c5793fec8f4e12c6> >,std::default_delete<std::tuple<<lambda_90af1088b8d25291c5793fec8f4e12c6> > > >::~unique_ptr<std::tuple<<lambda_90af1088b8d25291c5793fec8f4e12c6> >,std::default_delete<std::tuple<<lambda_90af1088b8d25291c5793fec8f4e12c6> > > >"}
+{"/cfg_edges":[],"/instructions":[],"/rva":362804,"/size":300,"@id":"??$_Resize_reallocate@U_Value_init_tag@std@@@?$vector@V?$CComPtr@UIDXGIResource@@@ATL@@V?$allocator@V?$CComPtr@UIDXGIResource@@@ATL@@@std@@@std@@AEAAX_KAEBU_Value_init_tag@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":454404,"/size":12,"@id":"??3@YAXPEAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":751072,"/size":60,"@id":"??C?$tip_test@V?$merged_data@U_tip_DxgiSrPerfModeTest@DxgiTipTests@@U12@@details@tip2@@@tip2@@QEAA?AV?$test_data_control@V?$merged_data@U_tip_DxgiSrPerfModeTest@DxgiTipTests@@U12@@details@tip2@@@1@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38976,"/size":484,"@id":"?GetContainedOutputHwnd@@YAJPEAUHWND__@@AEBV?$CComPtr@VCDXGIFactory@@@ATL@@PEAVCDXGIAdapter@@PEAPEAUIDXGIOutput@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":629008,"/size":88,"@id":"?GetCoreWindow@CDXGISwapChain@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":279136,"/size":384,"@id":"?GetCurrentResourceAndCommandQueue@CD3D12Device@@UEAAJAEBU_GUID@@PEAPEAX01@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":521960,"/size":776,"@id":"?GetDisplaySurfaceDataForDIB@CDXGIOutput@@QEAAJPEAVCDXGISurfaceDIBSection@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":337200,"/size":200,"@id":"?GetWindowAssociation@CDXGIFactory@@UEAAJPEAPEAUHWND__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":560364,"/size":492,"@id":"?IsDriverVersionInBlockListVersionString@CDriverBlockList@@AEBA_N_KPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":171696,"/size":72,"@id":"?IsIndirectDisplay@CDXGISwapChain@@QEBA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":280960,"/size":288,"@id":"?QueryInterface@?$CComObject@VCDXGIFactory@@@ATL@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":610592,"/size":16,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":221616,"/size":352,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":564176,"/size":16,"@id":"?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$Implements@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$ITypedEventHandler@PEAVCompositorController@Core@Composition@UI@Windows@@PEAUIInspectable@@@Foundation@Windows@@VFtmBase@23@@23@@Details@WRL@Microsoft@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":59520,"/size":448,"@id":"?Release@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":487568,"/size":32,"@id":"?Rethrow@details@wil@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":642372,"/size":100,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_AutoSR_AppStatusResFix@@@details@wil@@QEAA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":582540,"/size":92,"@id":"?to_hresult@winrt@@YA?AUhresult@1@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":529212,"/size":76,"@id":"?wait@?$event_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@QEBA_NKH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":426932,"/size":109,"@id":"FindIndex<SOutputDesc,<lambda_f33ae70e9103600496a5f1a80dfa3201> >"}
+{"/cfg_edges":[],"/instructions":[],"/rva":837630,"/size":43,"@id":"`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC1>'::`1'::catch$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":827893,"/size":16,"@id":"`std::_Hash<std::_Umap_traits<SGuid,CPrivateData,std::_Uhash_compare<SGuid,std::hash<SGuid>,std::equal_to<SGuid> >,std::allocator<std::pair<SGuid const ,CPrivateData> >,0> >::_Hash<std::_Umap_traits<SGuid,CPrivateData,std::_Uhash_compare<SGuid,std::hash<SGuid>,std::equal_to<SGuid> >,std::allocator<std::pair<SGuid const ,CPrivateData> >,0> >'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":591268,"/size":28,"@id":"std::unique_ptr<std::tuple<<lambda_90af1088b8d25291c5793fec8f4e12c6> >,std::default_delete<std::tuple<<lambda_90af1088b8d25291c5793fec8f4e12c6> > > >::~unique_ptr<std::tuple<<lambda_90af1088b8d25291c5793fec8f4e12c6> >,std::default_delete<std::tuple<<lambda_90af1088b8d25291c5793fec8f4e12c6> > > >"}

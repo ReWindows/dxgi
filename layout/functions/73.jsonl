@@ -1,19 +1,18 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":112784,"/size":197,"@id":"<lambda_f64cec922c4038b7541aaa25ba1fc1b0>::operator()"}
-{"/cfg_edges":[],"/instructions":[],"/rva":278120,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_EVICT *)>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":346836,"/size":180,"@id":"??$StretchScanline@$0BM@$0FJ@@@YAXPEAEII0II@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":537036,"/size":68,"@id":"??0?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAA@AEBV01@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":537424,"/size":36,"@id":"??0?$produce@Upromise_type@?$coroutine_traits@UIAsyncAction@Foundation@Windows@winrt@@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@experimental@std@@UIAsyncInfo@Foundation@Windows@winrt@@@impl@winrt@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":89896,"/size":200,"@id":"?CompatValueImpl@@YAHPEBDPEA_K_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":685180,"/size":88,"@id":"?CreateProxyWindow@ProxyWindow@@QEAAJPEAUHWND__@@AEBUtagRECT@@W4ProxyWindowBehavior@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":606544,"/size":32,"@id":"?GetDevice@CDXGISwapChain@@WLI@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":194072,"/size":164,"@id":"?InsertSwapChain@CDXGIFactory@@QEAAXPEAVCDXGISwapChain@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":423824,"/size":164,"@id":"?RegisterOcclusionStatusWindow@CDXGIFactory@@UEAAJPEAUHWND__@@IPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":684964,"/size":216,"@id":"?WaitWorker@@YAXPEAVCRegistryWatcher@@PEAU_TP_WAIT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":577372,"/size":80,"@id":"?compare@?$_WChar_traits@G@std@@SAHQEBG0_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":813600,"/size":188,"@id":"AslpFileVerStringBlockGetValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":687692,"/size":52,"@id":"Feature_CompatPreallocatedVelocity55922053__private_IsEnabledDeviceUsageNoInline"}
-{"/cfg_edges":[],"/instructions":[],"/rva":540336,"/size":64,"@id":"Microsoft::WRL::Details::DelegateArgTraits<long (__cdecl Windows::Foundation::ITypedEventHandler_impl<Windows::Foundation::Internal::AggregateType<Windows::UI::Composition::Core::CompositorController *,Windows::UI::Composition::Core::ICompositorController *>,IInspectable *>::*)(Windows::UI::Composition::Core::ICompositorController *,IInspectable *)>::DelegateInvokeHelper<Microsoft::WRL::Implements<Microsoft::WRL::RuntimeClassFlags<2>,Windows::Foundation::ITypedEventHandler<Windows::UI::Composition::Core::CompositorController *,IInspectable *>,Microsoft::WRL::FtmBase>,<lambda_2fb88d9e1efb7a932300a94effb7b3bb> &,-1,Windows::UI::Composition::Core::ICompositorController *,IInspectable *>::`scalar deleting destructor'"}
-{"/cfg_edges":[],"/instructions":[],"/rva":263436,"/size":1036,"@id":"SdbpGetManifestedMergeStubAlloc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":478039,"/size":18,"@id":"__imp_load_ConvertStringSecurityDescriptorToSecurityDescriptorW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":824808,"/size":30,"@id":"`CDXGISwapChain::CCreateFullscreenSentinel::~CCreateFullscreenSentinel'::`1'::catch$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":831272,"/size":95,"@id":"`wil::details::ResultFromCaughtException_CppWinRt'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":258816,"/size":197,"@id":"<lambda_f64cec922c4038b7541aaa25ba1fc1b0>::operator()"}
+{"/cfg_edges":[],"/instructions":[],"/rva":281400,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_EVICT *)>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":345924,"/size":180,"@id":"??$StretchScanline@$0BM@$0FJ@@@YAXPEAEII0II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":536000,"/size":68,"@id":"??0?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAA@AEBV01@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":536388,"/size":36,"@id":"??0?$produce@Upromise_type@?$coroutine_traits@UIAsyncAction@Foundation@Windows@winrt@@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@experimental@std@@UIAsyncInfo@Foundation@Windows@winrt@@@impl@winrt@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":53528,"/size":200,"@id":"?CompatValueImpl@@YAHPEBDPEA_K_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":682460,"/size":88,"@id":"?CreateProxyWindow@ProxyWindow@@QEAAJPEAUHWND__@@AEBUtagRECT@@W4ProxyWindowBehavior@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":607520,"/size":32,"@id":"?GetDevice@CDXGISwapChain@@WLI@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29800,"/size":164,"@id":"?InsertSwapChain@CDXGIFactory@@QEAAXPEAVCDXGISwapChain@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":422944,"/size":164,"@id":"?RegisterOcclusionStatusWindow@CDXGIFactory@@UEAAJPEAUHWND__@@IPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":682244,"/size":216,"@id":"?WaitWorker@@YAXPEAVCRegistryWatcher@@PEAU_TP_WAIT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":578844,"/size":80,"@id":"?compare@?$_WChar_traits@G@std@@SAHQEBG0_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":823472,"/size":188,"@id":"AslpFileVerStringBlockGetValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":539296,"/size":64,"@id":"Microsoft::WRL::Details::DelegateArgTraits<long (__cdecl Windows::Foundation::ITypedEventHandler_impl<Windows::Foundation::Internal::AggregateType<Windows::UI::Composition::Core::CompositorController *,Windows::UI::Composition::Core::ICompositorController *>,IInspectable *>::*)(Windows::UI::Composition::Core::ICompositorController *,IInspectable *)>::DelegateInvokeHelper<Microsoft::WRL::Implements<Microsoft::WRL::RuntimeClassFlags<2>,Windows::Foundation::ITypedEventHandler<Windows::UI::Composition::Core::CompositorController *,IInspectable *>,Microsoft::WRL::FtmBase>,<lambda_2fb88d9e1efb7a932300a94effb7b3bb> &,-1,Windows::UI::Composition::Core::ICompositorController *,IInspectable *>::`scalar deleting destructor'"}
+{"/cfg_edges":[],"/instructions":[],"/rva":262780,"/size":1036,"@id":"SdbpGetManifestedMergeStubAlloc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":476455,"/size":18,"@id":"__imp_load_ConvertStringSecurityDescriptorToSecurityDescriptorW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":834206,"/size":30,"@id":"`CDXGISwapChain::CCreateFullscreenSentinel::~CCreateFullscreenSentinel'::`1'::catch$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":840984,"/size":95,"@id":"`wil::details::ResultFromCaughtException_CppWinRt'::`1'::catch$0"}

@@ -1070,6 +1070,9 @@ pub struct IDXGILightweightDevice { _opaque: [u8; 0] }
 pub struct LockOwnerLock { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct MODEL_PACKAGE_PREFERENCE { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct Microsoft_WRL_ComPtr_struct_IActivationFactory { _opaque: [u8; 0] }
 
 #[repr(C)]

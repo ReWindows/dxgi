@@ -1,27 +1,27 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":282984,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_SIGNALSYNCHRONIZATIONOBJECTFROMCPU const *)>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":507360,"/size":236,"@id":"??$StretchScanline@$0FI@$0BM@@@YAXPEAEII0II@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":720696,"/size":196,"@id":"??$_Fill_vbool@V?$_Vb_iterator@U?$_Wrap_alloc@V?$allocator@I@std@@@std@@@std@@@std@@YAXV?$_Vb_iterator@U?$_Wrap_alloc@V?$allocator@I@std@@@std@@@0@V10@_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":173704,"/size":76,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAAEAAB@@@V?$Valid@$0IAAHAAFH@@@V?$Valid@$0IIHKAAAF@@@V?$Valid@$0IIHKAAAB@@@VNoOp@@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@@@@@YAII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":589280,"/size":80,"@id":"??0hstring@param@winrt@@QEAA@AEBV?$basic_string_view@GU?$char_traits@G@std@@@std@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":406116,"/size":16,"@id":"??R?$_Conditionally_enabled_hash@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@$00@std@@SA_KAEBQEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":100948,"/size":44,"@id":"??_G?$unordered_map@USGuid@@VCPrivateData@@V?$hash@USGuid@@@std@@U?$equal_to@USGuid@@@4@V?$allocator@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@4@@std@@QEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":467696,"/size":608,"@id":"?CopyBytes@CDetourDis@@IEAAPEAEPEBUCOPYENTRY@1@PEAE1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":253772,"/size":428,"@id":"?GetValueFromSemaphore@SemaphoreValue@details_abi@wil@@CAJPEAXPEAJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":732732,"/size":2164,"@id":"?Initialize@CRenderPassQuad@RenderPassDx11@@QEAAJ_NW4DXGI_FORMAT@@1PEAUID3D11Device1@@_KPEBE34@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":494880,"/size":60,"@id":"?WarpBeginSystemMemoryCreation@CDXGIOutputDuplication@@AEAAXPEAVIWarpPrivateAPI@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":491092,"/size":68,"@id":"?assign@shared_buffer@details@wil@@AEAAXPEAJ_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":649296,"/size":132,"@id":"?serialize@?$merged_data@U_tip_DxgiEffectsTipTest@DxgiTipTests@@U12@@details@tip2@@EEAAXAEAVoutput_archive@tson@@W4serialize_options@23@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":785792,"/size":356,"@id":"AslPathCombine"}
-{"/cfg_edges":[],"/instructions":[],"/rva":801608,"/size":428,"@id":"AslpFileGetClrVersion"}
-{"/cfg_edges":[],"/instructions":[],"/rva":71712,"/size":96,"@id":"McTemplateU0q_EtwEventWriteTransfer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":538936,"/size":28,"@id":"Microsoft::WRL::Details::MakeAllocator<Microsoft::WRL::Details::DelegateArgTraits<long (__cdecl Windows::Foundation::ITypedEventHandler_impl<Windows::Foundation::Internal::AggregateType<Windows::UI::Composition::Core::CompositorController *,Windows::UI::Composition::Core::ICompositorController *>,IInspectable *>::*)(Windows::UI::Composition::Core::ICompositorController *,IInspectable *)>::DelegateInvokeHelper<Microsoft::WRL::Implements<Microsoft::WRL::RuntimeClassFlags<2>,Windows::Foundation::ITypedEventHandler<Windows::UI::Composition::Core::CompositorController *,IInspectable *>,Microsoft::WRL::FtmBase>,<lambda_2fb88d9e1efb7a932300a94effb7b3bb> &,-1,Windows::UI::Composition::Core::ICompositorController *,IInspectable *> >::~MakeAllocator<Microsoft::WRL::Details::DelegateArgTraits<long (__cdecl Windows::Foundation::ITypedEventHandler_impl<Windows::Foundation::Internal::AggregateType<Windows::UI::Composition::Core::CompositorController *,Windows::UI::Composition::Core::ICompositorController *>,IInspectable *>::*)(Windows::UI::Composition::Core::ICompositorController *,IInspectable *)>::DelegateInvokeHelper<Microsoft::WRL::Implements<Microsoft::WRL::RuntimeClassFlags<2>,Windows::Foundation::ITypedEventHandler<Windows::UI::Composition::Core::CompositorController *,IInspectable *>,Microsoft::WRL::FtmBase>,<lambda_2fb88d9e1efb7a932300a94effb7b3bb> &,-1,Windows::UI::Composition::Core::ICompositorController *,IInspectable *> >"}
-{"/cfg_edges":[],"/instructions":[],"/rva":458774,"/size":12,"@id":"__C_specific_handler"}
-{"/cfg_edges":[],"/instructions":[],"/rva":473959,"/size":18,"@id":"__imp_load_GetClassNameA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":480403,"/size":18,"@id":"__imp_load_GetErrorInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":455044,"/size":64,"@id":"__scrt_acquire_startup_lock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":828630,"/size":19,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$7"}
-{"/cfg_edges":[],"/instructions":[],"/rva":836745,"/size":48,"@id":"`CD3D12Device::CreateSurfaceInternalExtended'::`1'::dtor$4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":818502,"/size":39,"@id":"`CDXGISwapChain::GetDirectFlipAddRefedOutput'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":819978,"/size":16,"@id":"`CLazyModule::CLazyModule'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":352512,"/size":50,"@id":"`dynamic initializer for 'g_DetourCacheInfo''"}
-{"/cfg_edges":[],"/instructions":[],"/rva":835136,"/size":12,"@id":"`wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::apartment_variable_storage::apartment_variable_storage'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":286264,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_SIGNALSYNCHRONIZATIONOBJECTFROMCPU const *)>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504560,"/size":236,"@id":"??$StretchScanline@$0FI@$0BM@@@YAXPEAEII0II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":719912,"/size":196,"@id":"??$_Fill_vbool@V?$_Vb_iterator@U?$_Wrap_alloc@V?$allocator@I@std@@@std@@@std@@@std@@YAXV?$_Vb_iterator@U?$_Wrap_alloc@V?$allocator@I@std@@@std@@@0@V10@_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200708,"/size":76,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAAEAAB@@@V?$Valid@$0IAAHAAFH@@@V?$Valid@$0IIHKAAAF@@@V?$Valid@$0IIHKAAAB@@@VNoOp@@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@@@@@YAII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":590752,"/size":80,"@id":"??0hstring@param@winrt@@QEAA@AEBV?$basic_string_view@GU?$char_traits@G@std@@@std@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":405556,"/size":16,"@id":"??R?$_Conditionally_enabled_hash@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@$00@std@@SA_KAEBQEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":153708,"/size":44,"@id":"??_G?$unordered_map@USGuid@@VCPrivateData@@V?$hash@USGuid@@@std@@U?$equal_to@USGuid@@@4@V?$allocator@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@4@@std@@QEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":466112,"/size":608,"@id":"?CopyBytes@CDetourDis@@IEAAPEAEPEBUCOPYENTRY@1@PEAE1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":248716,"/size":428,"@id":"?GetValueFromSemaphore@SemaphoreValue@details_abi@wil@@CAJPEAXPEAJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":732796,"/size":2164,"@id":"?Initialize@CRenderPassQuad@RenderPassDx11@@QEAAJ_NW4DXGI_FORMAT@@1PEAUID3D11Device1@@_KPEBE34@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":493296,"/size":60,"@id":"?WarpBeginSystemMemoryCreation@CDXGIOutputDuplication@@AEAAXPEAVIWarpPrivateAPI@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":489508,"/size":68,"@id":"?assign@shared_buffer@details@wil@@AEAAXPEAJ_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":648320,"/size":132,"@id":"?serialize@?$merged_data@U_tip_DxgiEffectsTipTest@DxgiTipTests@@U12@@details@tip2@@EEAAXAEAVoutput_archive@tson@@W4serialize_options@23@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":795664,"/size":356,"@id":"AslPathCombine"}
+{"/cfg_edges":[],"/instructions":[],"/rva":811480,"/size":428,"@id":"AslpFileGetClrVersion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35344,"/size":96,"@id":"McTemplateU0q_EtwEventWriteTransfer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":537896,"/size":28,"@id":"Microsoft::WRL::Details::MakeAllocator<Microsoft::WRL::Details::DelegateArgTraits<long (__cdecl Windows::Foundation::ITypedEventHandler_impl<Windows::Foundation::Internal::AggregateType<Windows::UI::Composition::Core::CompositorController *,Windows::UI::Composition::Core::ICompositorController *>,IInspectable *>::*)(Windows::UI::Composition::Core::ICompositorController *,IInspectable *)>::DelegateInvokeHelper<Microsoft::WRL::Implements<Microsoft::WRL::RuntimeClassFlags<2>,Windows::Foundation::ITypedEventHandler<Windows::UI::Composition::Core::CompositorController *,IInspectable *>,Microsoft::WRL::FtmBase>,<lambda_2fb88d9e1efb7a932300a94effb7b3bb> &,-1,Windows::UI::Composition::Core::ICompositorController *,IInspectable *> >::~MakeAllocator<Microsoft::WRL::Details::DelegateArgTraits<long (__cdecl Windows::Foundation::ITypedEventHandler_impl<Windows::Foundation::Internal::AggregateType<Windows::UI::Composition::Core::CompositorController *,Windows::UI::Composition::Core::ICompositorController *>,IInspectable *>::*)(Windows::UI::Composition::Core::ICompositorController *,IInspectable *)>::DelegateInvokeHelper<Microsoft::WRL::Implements<Microsoft::WRL::RuntimeClassFlags<2>,Windows::Foundation::ITypedEventHandler<Windows::UI::Composition::Core::CompositorController *,IInspectable *>,Microsoft::WRL::FtmBase>,<lambda_2fb88d9e1efb7a932300a94effb7b3bb> &,-1,Windows::UI::Composition::Core::ICompositorController *,IInspectable *> >"}
+{"/cfg_edges":[],"/instructions":[],"/rva":457190,"/size":12,"@id":"__C_specific_handler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":472375,"/size":18,"@id":"__imp_load_GetClassNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":478819,"/size":18,"@id":"__imp_load_GetErrorInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":453460,"/size":64,"@id":"__scrt_acquire_startup_lock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":838389,"/size":19,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$7"}
+{"/cfg_edges":[],"/instructions":[],"/rva":846499,"/size":48,"@id":"`CD3D12Device::CreateSurfaceInternalExtended'::`1'::dtor$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":832966,"/size":39,"@id":"`CDXGISwapChain::GetDirectFlipAddRefedOutput'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":832207,"/size":16,"@id":"`CLazyModule::CLazyModule'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":352128,"/size":50,"@id":"`dynamic initializer for 'g_DetourCacheInfo''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":844944,"/size":12,"@id":"`wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::apartment_variable_storage::apartment_variable_storage'::`1'::dtor$0"}

@@ -1,19 +1,18 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":316576,"/size":197,"@id":"<lambda_7f06873cfc7caffe38a265eafd58a136>::operator()<long (__cdecl*)(_D3DKMT_SETDISPLAYMODE const *)>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":620280,"/size":188,"@id":"??$process@V?$nvp@AEAUansistring_tag@tson@@@tson@@V?$nvp@AEAI@2@V?$nvp@AEAUstring_tag@tson@@@2@V12@@output_archive@tson@@AEAAX$$QEAV?$nvp@AEAUansistring_tag@tson@@@1@$$QEAV?$nvp@AEAI@1@$$QEAV?$nvp@AEAUstring_tag@tson@@@1@0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":483060,"/size":108,"@id":"??1?$ThreadLocalStorage@UThreadLocalData@details_abi@wil@@@details_abi@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":497192,"/size":32,"@id":"??1?$_Clear_guard@V?$_Hash@V?$_Umap_traits@USGuid@@VCPrivateData@@V?$_Uhash_compare@USGuid@@V?$hash@USGuid@@@std@@U?$equal_to@USGuid@@@3@@std@@V?$allocator@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@4@$0A@@std@@@std@@@std@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":621908,"/size":12,"@id":"??1?$tip_test@V?$merged_data@U_tip_DxgiEffectsTipTest@DxgiTipTests@@U12@@details@tip2@@@tip2@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42832,"/size":1904,"@id":"?FillInDesc@SAdapterDesc@@AEAAXAEBU_DISPLAYCONFIG_GET_DISPLAY_INFO@@AEBU_D3DKMT_ADAPTERINFO@@P6AJPEBU_D3DKMT_QUERYADAPTERINFO@@@ZP6AJPEAU_D3DKMT_QUERYVIDEOMEMORYINFO@@@Z@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":522224,"/size":208,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_26_11_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":19760,"/size":184,"@id":"?HRESULTFromNTSTATUS@@YAJJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":771404,"/size":2012,"@id":"?Initialize@CShaderResourceBuilder@SREffectRenderPassDx12@@QEAAJPEAUID3D12Device4@@PEAUID3D12CommandQueue@@PEAXW4DXGI_FORMAT@@3IAEBUDSR_SIZE@@4@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36192,"/size":480,"@id":"?RecordJournalImpl@CModule@@QEAAXIPEBD_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":611104,"/size":32,"@id":"?Release@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WOI@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":611424,"/size":32,"@id":"?Release@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WNI@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":641012,"/size":1828,"@id":"?ValidateResizeBuffers@CDXGISwapChain@@QEBAJW4EResizeEntryPoint@@IIIW4DXGI_FORMAT@@IPEBIPEBQEAUIUnknown@@W4DXGI_COLOR_SPACE_TYPE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":462864,"/size":80,"@id":"?detour_gen_brk@@YAPEAEPEAE0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":646720,"/size":260,"@id":"?finishNode@output_archive@tson@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":799004,"/size":160,"@id":"AslHashFree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":478566,"/size":18,"@id":"__imp_load_DCompositionGetFrameId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":479960,"/size":18,"@id":"__imp_load_DwmpUpdateProxyWindowForCapture"}
-{"/cfg_edges":[],"/instructions":[],"/rva":822968,"/size":12,"@id":"`<lambda_d254e9632de685c8c421165889285038>::operator()'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":314160,"/size":197,"@id":"<lambda_7f06873cfc7caffe38a265eafd58a136>::operator()<long (__cdecl*)(_D3DKMT_SETDISPLAYMODE const *)>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":621224,"/size":188,"@id":"??$process@V?$nvp@AEAUansistring_tag@tson@@@tson@@V?$nvp@AEAI@2@V?$nvp@AEAUstring_tag@tson@@@2@V12@@output_archive@tson@@AEAAX$$QEAV?$nvp@AEAUansistring_tag@tson@@@1@$$QEAV?$nvp@AEAI@1@$$QEAV?$nvp@AEAUstring_tag@tson@@@1@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":481476,"/size":108,"@id":"??1?$ThreadLocalStorage@UThreadLocalData@details_abi@wil@@@details_abi@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":495608,"/size":32,"@id":"??1?$_Clear_guard@V?$_Hash@V?$_Umap_traits@USGuid@@VCPrivateData@@V?$_Uhash_compare@USGuid@@V?$hash@USGuid@@@std@@U?$equal_to@USGuid@@@3@@std@@V?$allocator@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@4@$0A@@std@@@std@@@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":622852,"/size":12,"@id":"??1?$tip_test@V?$merged_data@U_tip_DxgiEffectsTipTest@DxgiTipTests@@U12@@details@tip2@@@tip2@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":134928,"/size":1904,"@id":"?FillInDesc@SAdapterDesc@@AEAAXAEBU_DISPLAYCONFIG_GET_DISPLAY_INFO@@AEBU_D3DKMT_ADAPTERINFO@@P6AJPEBU_D3DKMT_QUERYADAPTERINFO@@@ZP6AJPEAU_D3DKMT_QUERYVIDEOMEMORYINFO@@@Z@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":520524,"/size":128,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_26_11_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198656,"/size":184,"@id":"?HRESULTFromNTSTATUS@@YAJJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128288,"/size":480,"@id":"?RecordJournalImpl@CModule@@QEAAXIPEBD_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":612080,"/size":32,"@id":"?Release@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WOI@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":612400,"/size":32,"@id":"?Release@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WNI@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":640236,"/size":1828,"@id":"?ValidateResizeBuffers@CDXGISwapChain@@QEBAJW4EResizeEntryPoint@@IIIW4DXGI_FORMAT@@IPEBIPEBQEAUIUnknown@@W4DXGI_COLOR_SPACE_TYPE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":461280,"/size":80,"@id":"?detour_gen_brk@@YAPEAEPEAE0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":645744,"/size":260,"@id":"?finishNode@output_archive@tson@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":808876,"/size":160,"@id":"AslHashFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":476982,"/size":18,"@id":"__imp_load_DCompositionGetFrameId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":478376,"/size":18,"@id":"__imp_load_DwmpUpdateProxyWindowForCapture"}
+{"/cfg_edges":[],"/instructions":[],"/rva":827857,"/size":12,"@id":"`<lambda_d254e9632de685c8c421165889285038>::operator()'::`1'::dtor$1"}

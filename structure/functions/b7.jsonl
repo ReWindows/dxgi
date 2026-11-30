@@ -6,6 +6,7 @@
 {"@id":"?ReleaseMarshalData@marshaler@?1??make_marshaler@impl@winrt@@YAHPEAUtype@?$abi@UIUnknown@Foundation@Windows@winrt@@X@34@PEAPEAX@Z@UEAAHPEAX@Z","symbol_ids":["?ReleaseMarshalData@marshaler@?1??make_marshaler@impl@winrt@@YAHPEAUtype@?$abi@UIUnknown@Foundation@Windows@winrt@@X@34@PEAPEAX@Z@UEAAHPEAX@Z"]}
 {"@id":"?UCAddUse@?$CUseCountedObject@VCD3D12Fence@@@@UEAAKXZ","symbol_ids":["?UCAddUse@?$CUseCountedObject@VCD3D12Fence@@@@UEAAKXZ"]}
 {"@id":"?linearToGamma@@YAMM@Z","symbol_ids":["?linearToGamma@@YAMM@Z"]}
+{"@id":"Feature_CompatPreallocatedVelocity64251975__private_IsEnabledDeviceUsageNoInline","symbol_ids":["Feature_CompatPreallocatedVelocity64251975__private_IsEnabledDeviceUsageNoInline"]}
 {"@id":"__imp_load_D3DKMTSetProperties","symbol_ids":["__imp_load_D3DKMTSetProperties"]}
 {"@id":"`CDXGISwapChain::CreateBuffers'::`1'::catch$8","symbol_ids":["`CDXGISwapChain::CreateBuffers'::`1'::catch$8"]}
 {"@id":"`CDXGISwapChain::GetContainingOutputImpl'::`1'::dtor$3","symbol_ids":["`CDXGISwapChain::GetContainingOutputImpl'::`1'::dtor$3"]}

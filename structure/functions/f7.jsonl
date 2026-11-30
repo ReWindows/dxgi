@@ -10,6 +10,7 @@
 {"@id":"?ProcessShutdownInProgress@wil@@YA_NXZ","symbol_ids":["?ProcessShutdownInProgress@wil@@YA_NXZ"]}
 {"@id":"AslpPathWildcardMakeLeaves","symbol_ids":["AslpPathWildcardMakeLeaves"]}
 {"@id":"DetourDetach","symbol_ids":["DetourDetach"]}
+{"@id":"Feature_CompatPreallocatedVelocity64251963__private_IsEnabledDeviceUsageNoInline","symbol_ids":["Feature_CompatPreallocatedVelocity64251963__private_IsEnabledDeviceUsageNoInline"]}
 {"@id":"SdbGetNextChild","symbol_ids":["SdbGetNextChild"]}
 {"@id":"`ATL::CComObject<CDXGIOutput>::CreateInstance'::`1'::catch$1","symbol_ids":["`ATL::CComObject<CDXGIOutput>::CreateInstance'::`1'::catch$1"]}
 {"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGIIndirectSwapChain>::SetPrivateDataHelper'::`1'::dtor$0","symbol_ids":["`CDXGIUseCountedObjectImpl<ILockOwner,IDXGIIndirectSwapChain>::SetPrivateDataHelper'::`1'::dtor$0"]}

@@ -1,10 +1,10 @@
 {"@id":"??0CDXGIModeDesc@@QEAA@AEBUDXGI_MODE_DESC1@@@Z","symbol_ids":["??0CDXGIModeDesc@@QEAA@AEBUDXGI_MODE_DESC1@@@Z"]}
 {"@id":"??1_Reallocation_guard2@?$vector@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V?$allocator@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@@std@@QEAA@XZ","symbol_ids":["??1_Reallocation_guard2@?$vector@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V?$allocator@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@@std@@QEAA@XZ"]}
 {"@id":"?CreateDXGIFactoryImpl@@YAJIPEAPEAUIDXGIFactory1@@@Z","symbol_ids":["?CreateDXGIFactoryImpl@@YAJIPEAPEAUIDXGIFactory1@@@Z"]}
-{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_IddCx_1_11_D3d12@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_IddCx_1_11_D3d12@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
 {"@id":"?GetDeviceRemovedReason@CD3D12Device@@UEAAJXZ","symbol_ids":["?GetDeviceRemovedReason@CD3D12Device@@UEAAJXZ"]}
 {"@id":"?IsBlockedOutput@CDXGIOutput@@QEAA_NXZ","symbol_ids":["?IsBlockedOutput@CDXGIOutput@@QEAA_NXZ"]}
 {"@id":"?Release@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WNI@EAAKXZ","symbol_ids":["?Release@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WNI@EAAKXZ"]}
+{"@id":"?ReportModeSwitchResult@CSREffectDx12@@UEAAXAEBUDIRECTSR_EXT_MODE_RESULT@@@Z","symbol_ids":["?ReportModeSwitchResult@CSREffectDx12@@UEAAXAEBUDIRECTSR_EXT_MODE_RESULT@@@Z"]}
 {"@id":"?SetPlaneFlipAwaySignals@CDXGISwapChain@@UEAAJIPEBU_DXGI_PRESENT_PLANE_FLIP_AWAY_SIGNAL@@@Z","symbol_ids":["?SetPlaneFlipAwaySignals@CDXGISwapChain@@UEAAJIPEBU_DXGI_PRESENT_PLANE_FLIP_AWAY_SIGNAL@@@Z"]}
 {"@id":"?_Change_array@?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@AEAAXQEAUSAdapterDesc@@_K1@Z","symbol_ids":["?_Change_array@?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@AEAAXQEAUSAdapterDesc@@_K1@Z"]}
 {"@id":"FullscreenWatchdogThreadWorker","symbol_ids":["FullscreenWatchdogThreadWorker"]}

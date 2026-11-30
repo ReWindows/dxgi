@@ -11,6 +11,7 @@
 {"@id":"?MakeWindowAssociation@CDXGISwapChain@@QEAAXI@Z","symbol_ids":["?MakeWindowAssociation@CDXGISwapChain@@QEAAXI@Z"]}
 {"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@UEAAKXZ","symbol_ids":["?Release@?$CComObject@VCDXGIFactory@@@ATL@@UEAAKXZ"]}
 {"@id":"?Release@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WMA@EAAKXZ","symbol_ids":["?Release@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WMA@EAAKXZ"]}
+{"@id":"?SnapshotModeRequestState@CSREffect@@AEAA?AUSRModeRequest@@XZ","symbol_ids":["?SnapshotModeRequestState@CSREffect@@AEAA?AUSRModeRequest@@XZ"]}
 {"@id":"?WilRaiseFailFastException@details@wil@@YAXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z","symbol_ids":["?WilRaiseFailFastException@details@wil@@YAXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z"]}
 {"@id":"?_GetEntries@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput6@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ","symbol_ids":["?_GetEntries@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput6@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ"]}
 {"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_SynchronizedLayoutPublicApi@@@details@wil@@QEAA_NXZ","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_SynchronizedLayoutPublicApi@@@details@wil@@QEAA_NXZ"]}

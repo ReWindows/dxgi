@@ -11,6 +11,7 @@
 {"@id":"?get_current_apartment_variable_storage@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@SAPEAUapartment_variable_storage@123@XZ","symbol_ids":["?get_current_apartment_variable_storage@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@SAPEAUapartment_variable_storage@123@XZ"]}
 {"@id":"?reserve@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAX_K@Z","symbol_ids":["?reserve@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAX_K@Z"]}
 {"@id":"AslpFileGet16BitModuleName","symbol_ids":["AslpFileGet16BitModuleName"]}
+{"@id":"Feature_CompatPreallocatedVelocity64251965__private_IsEnabledFallback","symbol_ids":["Feature_CompatPreallocatedVelocity64251965__private_IsEnabledFallback"]}
 {"@id":"Feature_SdbValidateRootTagsOnOpen__private_IsEnabledFallback","symbol_ids":["Feature_SdbValidateRootTagsOnOpen__private_IsEnabledFallback"]}
 {"@id":"SdbpCheckAllAttributes","symbol_ids":["SdbpCheckAllAttributes"]}
 {"@id":"SdbpCheckMatchingDir","symbol_ids":["SdbpCheckMatchingDir"]}

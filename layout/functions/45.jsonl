@@ -1,26 +1,26 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":748224,"/size":148,"@id":"<lambda_4227485823bd5686702917ffcaf1e373>::operator()"}
-{"/cfg_edges":[],"/instructions":[],"/rva":286864,"/size":152,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_CREATEALLOCATION *)>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":279184,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_GETALLOCATIONPRIORITY const *)>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":290472,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_SETDISPLAYPRIVATEDRIVERFORMAT const *)>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":294376,"/size":104,"@id":"??$_Find_last@USGuid@@@?$_Hash@V?$_Umap_traits@USGuid@@VCPrivateData@@V?$_Uhash_compare@USGuid@@V?$hash@USGuid@@@std@@U?$equal_to@USGuid@@@3@@std@@V?$allocator@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@4@$0A@@std@@@std@@IEBA?AU?$_Hash_find_last_result@PEAU?$_List_node@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@PEAX@std@@@1@AEBUSGuid@@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":584156,"/size":292,"@id":"??$_Pop_heap_hole_by_index@PEAUSAdapterDesc@@U1@U?$less@X@std@@@std@@YAXPEAUSAdapterDesc@@_J1$$QEAU1@U?$less@X@0@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":441048,"/size":32,"@id":"??1?$unique_ptr@VCHDRConverterImpl@@U?$default_delete@VCHDRConverterImpl@@@std@@@std@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":713528,"/size":80,"@id":"??1?$wnf_subscription_state@UAUTOHDR_STRENGTH_WNF@@@details@wil@@UEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":739040,"/size":64,"@id":"??_ECSREffectDx12@@UEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":123224,"/size":36,"@id":"?BitsOfDeepestColorChannel@CDXGIFormat@@SAIW4DXGI_FORMAT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":232896,"/size":1264,"@id":"?CheckMultiplaneOverlaySupport@CDXGISwapChain@@UEAAJIPEBUDXGI_CHECK_MULTIPLANEOVERLAYSUPPORT_PLANE_INFO@@PEAH1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":685268,"/size":92,"@id":"?DwmUpdateProxyWindow@@YAXPEAUHWND__@@0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":555552,"/size":96,"@id":"?GetGITPtr@CAtlModule@ATL@@UEAAJPEAPEAUIGlobalInterfaceTable@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":609872,"/size":32,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WNA@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":216896,"/size":400,"@id":"?SetColorSpace@CDXGISwapChain@@UEAAJW4DXGI_MULTIPLANE_OVERLAY_YCbCr_FLAGS@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":428008,"/size":92,"@id":"?UCUseAddReferenceCounter@@YAXPEAUIUnknown@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":643848,"/size":100,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_WebColorSpaces@@@details@wil@@QEAA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":719056,"/size":84,"@id":"?reset@?$unique_storage@U?$resource_policy@PEAUwnf_subscription_state_base@details@wil@@P6AXPEAU123@@Z$1?delete_wnf_subscription_state@23@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAU123@PEAU123@$0A@$$T@details@wil@@@details@wil@@QEAAXPEAUwnf_subscription_state_base@23@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":580032,"/size":112,"@id":"?resume_apartment_sync@impl@winrt@@YA_NAEBU?$com_ptr@UIContextCallback@impl@winrt@@@2@U?$coroutine_handle@X@experimental@std@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":812208,"/size":556,"@id":"AslpFileQueryVersionString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":480361,"/size":12,"@id":"RoTransformError"}
-{"/cfg_edges":[],"/instructions":[],"/rva":269000,"/size":592,"@id":"SdbGetTagDataSize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":474188,"/size":18,"@id":"__imp_load_SetClipboardData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":822116,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$9"}
-{"/cfg_edges":[],"/instructions":[],"/rva":307524,"/size":102,"@id":"`CDXGISwapChain::CheckPresentDurationSupport'::`2'::SAPIETWHelper::~SAPIETWHelper"}
-{"/cfg_edges":[],"/instructions":[],"/rva":834114,"/size":39,"@id":"`wil::reg::create_unique_key'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":290144,"/size":152,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_CREATEALLOCATION *)>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":282464,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_GETALLOCATIONPRIORITY const *)>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":293752,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_SETDISPLAYPRIVATEDRIVERFORMAT const *)>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":297656,"/size":104,"@id":"??$_Find_last@USGuid@@@?$_Hash@V?$_Umap_traits@USGuid@@VCPrivateData@@V?$_Uhash_compare@USGuid@@V?$hash@USGuid@@@std@@U?$equal_to@USGuid@@@3@@std@@V?$allocator@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@4@$0A@@std@@@std@@IEBA?AU?$_Hash_find_last_result@PEAU?$_List_node@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@PEAX@std@@@1@AEBUSGuid@@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":585628,"/size":292,"@id":"??$_Pop_heap_hole_by_index@PEAUSAdapterDesc@@U1@U?$less@X@std@@@std@@YAXPEAUSAdapterDesc@@_J1$$QEAU1@U?$less@X@0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":439672,"/size":32,"@id":"??1?$unique_ptr@VCHDRConverterImpl@@U?$default_delete@VCHDRConverterImpl@@@std@@@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":712568,"/size":80,"@id":"??1?$wnf_subscription_state@UAUTOHDR_STRENGTH_WNF@@@details@wil@@UEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":739312,"/size":64,"@id":"??_ECSREffectDx12@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":81960,"/size":36,"@id":"?BitsOfDeepestColorChannel@CDXGIFormat@@SAIW4DXGI_FORMAT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":227840,"/size":1264,"@id":"?CheckMultiplaneOverlaySupport@CDXGISwapChain@@UEAAJIPEBUDXGI_CHECK_MULTIPLANEOVERLAYSUPPORT_PLANE_INFO@@PEAH1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":682548,"/size":92,"@id":"?DwmUpdateProxyWindow@@YAXPEAUHWND__@@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":555872,"/size":96,"@id":"?GetGITPtr@CAtlModule@ATL@@UEAAJPEAPEAUIGlobalInterfaceTable@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":610848,"/size":32,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WNA@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":399496,"/size":160,"@id":"?QueueNotification@EffectsInfo@CDXGISwapChain@@QEAAXK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31344,"/size":400,"@id":"?SetColorSpace@CDXGISwapChain@@UEAAJW4DXGI_MULTIPLANE_OVERLAY_YCbCr_FLAGS@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":426840,"/size":92,"@id":"?UCUseAddReferenceCounter@@YAXPEAUIUnknown@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":642872,"/size":100,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_WebColorSpaces@@@details@wil@@QEAA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":718272,"/size":84,"@id":"?reset@?$unique_storage@U?$resource_policy@PEAUwnf_subscription_state_base@details@wil@@P6AXPEAU123@@Z$1?delete_wnf_subscription_state@23@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAU123@PEAU123@$0A@$$T@details@wil@@@details@wil@@QEAAXPEAUwnf_subscription_state_base@23@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":581504,"/size":112,"@id":"?resume_apartment_sync@impl@winrt@@YA_NAEBU?$com_ptr@UIContextCallback@impl@winrt@@@2@U?$coroutine_handle@X@experimental@std@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":822080,"/size":556,"@id":"AslpFileQueryVersionString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":478777,"/size":12,"@id":"RoTransformError"}
+{"/cfg_edges":[],"/instructions":[],"/rva":268344,"/size":592,"@id":"SdbGetTagDataSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":472604,"/size":18,"@id":"__imp_load_SetClipboardData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":834876,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$9"}
+{"/cfg_edges":[],"/instructions":[],"/rva":307924,"/size":102,"@id":"`CDXGISwapChain::CheckPresentDurationSupport'::`2'::SAPIETWHelper::~SAPIETWHelper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":843922,"/size":39,"@id":"`wil::reg::create_unique_key'::`1'::dtor$0"}

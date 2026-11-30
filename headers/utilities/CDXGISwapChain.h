@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 283 member(s).
+// Reconstructed from dxgi.dll by Windissect. 282 member(s).
 class CDXGISwapChain {
 public:
     class CCreateFullscreenSentinel;
@@ -322,11 +322,11 @@ public:
     // Symbol: ?IsTemporaryMonoSupportedImpl@CDXGISwapChain@@QEAAHXZ
     int IsTemporaryMonoSupportedImpl();
     // Category: Accessor | Source: PDB Internal
-    // Symbol: ?IsValidSwapChainColorSpace@CDXGISwapChain@@SA_NW4DXGI_FORMAT@@W4DXGI_COLOR_SPACE_TYPE@@@Z
-    static bool IsValidSwapChainColorSpace(int, int);
-    // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsValidSwapChainColorSpace@CDXGISwapChain@@SA_NW4DXGI_COLOR_SPACE_TYPE@@@Z
     static bool IsValidSwapChainColorSpace(int);
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?IsValidSwapChainColorSpace@CDXGISwapChain@@SA_NW4DXGI_FORMAT@@W4DXGI_COLOR_SPACE_TYPE@@@Z
+    static bool IsValidSwapChainColorSpace(int, int);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsWaitForQueuedPresentPending@CDXGISwapChain@@QEAA_NXZ
     bool IsWaitForQueuedPresentPending();
@@ -746,9 +746,6 @@ private:
     // Category: Method | Source: PDB Internal
     // Symbol: ?ShouldTerminateOnIndirectStall@CDXGISwapChain@@AEAA_NXZ
     bool ShouldTerminateOnIndirectStall();
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?ShowNotification@CDXGISwapChain@@AEAAXK@Z
-    void ShowNotification(unsigned long);
     // Category: Method | Source: PDB Internal
     // Symbol: ?UnregisterSettingsChangedCallbacks@CDXGISwapChain@@AEAAXXZ
     void UnregisterSettingsChangedCallbacks();

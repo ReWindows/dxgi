@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 64 member(s).
+// Reconstructed from dxgi.dll by Windissect. 65 member(s).
 class CModule {
 public:
     class DetourInfo;
@@ -99,8 +99,8 @@ public:
     // Symbol: ?IsPresentEffectsAdapterApplicable@CModule@@QEAA_NW4DXGI_EFFECT_TYPE@@PEAVCDXGIAdapter@@@Z
     bool IsPresentEffectsAdapterApplicable(int, CDXGIAdapter *);
     // Category: Accessor | Source: PDB Internal
-    // Symbol: ?IsPresentEffectsDeviceApplicable@CModule@@QEAA_NW4DXGI_EFFECT_TYPE@@@Z
-    bool IsPresentEffectsDeviceApplicable(int);
+    // Symbol: ?IsPresentEffectsDeviceApplicable@CModule@@QEAA_NW4DXGI_EFFECT_TYPE@@PEA_N@Z
+    bool IsPresentEffectsDeviceApplicable(int, bool *);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsPresentEffectsDisabledByPreference@CModule@@QEAA_NW4DXGI_EFFECT_TYPE@@@Z
     bool IsPresentEffectsDisabledByPreference(int);
@@ -167,6 +167,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?TryTakeModeChangeLock@CModule@@QEAA_NXZ
     bool TryTakeModeChangeLock();
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?UpdatePresentEffectsPerAppState@CModule@@QEAAXUDXGI_EFFECT_STATE@@@Z
+    void UpdatePresentEffectsPerAppState(DXGI_EFFECT_STATE);
     // Category: Method | Source: PDB Internal
     // Symbol: ?UpdateSystemPowerStatus@CModule@@QEAAJXZ
     long UpdateSystemPowerStatus();

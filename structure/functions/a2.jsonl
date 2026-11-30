@@ -3,11 +3,13 @@
 {"@id":"??E?$_Tree_unchecked_const_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBU?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@@std@@@std@@@std@@U_Iterator_base0@2@@std@@QEAAAEAV01@XZ","symbol_ids":["??E?$_Tree_unchecked_const_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBU?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@@std@@@std@@@std@@U_Iterator_base0@2@@std@@QEAAAEAV01@XZ"]}
 {"@id":"??_EResultException@wil@@UEAAPEAXI@Z","symbol_ids":["??_EResultException@wil@@UEAAPEAXI@Z","??_GResultException@wil@@UEAAPEAXI@Z"]}
 {"@id":"?FinalRelease@CDXGIBaseAdapter@@QEAAXXZ","symbol_ids":["?FinalRelease@CDXGIBaseAdapter@@QEAAXXZ"]}
+{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_AutoSR_AutoHDR@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_AutoSR_AutoHDR@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
 {"@id":"?GetDesc@CDXGISwapChainDWMLegacy@@UEAAJPEAUDXGI_SWAP_CHAIN_DESC@@@Z","symbol_ids":["?GetDesc@CDXGISwapChainDWMLegacy@@UEAAJPEAUDXGI_SWAP_CHAIN_DESC@@@Z"]}
 {"@id":"?GetParent@CDXGISwapChain@@WKI@EAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?GetParent@CDXGISwapChain@@WKI@EAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?IsPresentEffectsAdapterApplicable@CModule@@QEAA_NW4DXGI_EFFECT_TYPE@@PEAVCDXGIAdapter@@@Z","symbol_ids":["?IsPresentEffectsAdapterApplicable@CModule@@QEAA_NW4DXGI_EFFECT_TYPE@@PEAVCDXGIAdapter@@@Z"]}
 {"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_AutoSR_PerfMode@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_AutoSR_PerfMode@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"?clear@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@QEAAXXZ","symbol_ids":["?clear@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@QEAAXXZ"]}
+{"@id":"Feature_CompatPreallocatedVelocity64251950__private_IsEnabledFallback","symbol_ids":["Feature_CompatPreallocatedVelocity64251950__private_IsEnabledFallback"]}
 {"@id":"__imp_load_XboxGetMultiplaneOverlayPriority","symbol_ids":["__imp_load_XboxGetMultiplaneOverlayPriority"]}
 {"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$20","symbol_ids":["`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$20"]}
 {"@id":"`CDXGISwapChain::PresentImplCore'::`1'::dtor$3","symbol_ids":["`CDXGISwapChain::PresentImplCore'::`1'::dtor$3"]}

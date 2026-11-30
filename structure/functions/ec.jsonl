@@ -9,8 +9,7 @@
 {"@id":"?SetPrivateDataInterface@?$CDXGIUseCountedObjectImpl@UILockOwner@@UIDXGIIndirectSwapChain@@@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z","symbol_ids":["?SetPrivateDataInterface@?$CDXGIUseCountedObjectImpl@UILockOwner@@UIDXGIIndirectSwapChain@@@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"]}
 {"@id":"?_FailFast_GetLastError@in1diag3@details@wil@@YAXPEAXIPEBD@Z","symbol_ids":["?_FailFast_GetLastError@in1diag3@details@wil@@YAXPEAXIPEBD@Z"]}
 {"@id":"DetourAttach","symbol_ids":["DetourAttach"]}
-{"@id":"Feature_CompatPreallocatedVelocity55922055__private_IsEnabledDeviceUsageNoInline","symbol_ids":["Feature_CompatPreallocatedVelocity55922055__private_IsEnabledDeviceUsageNoInline"]}
-{"@id":"Feature_CompatPreallocatedVelocity55922056__private_IsEnabledFallback","symbol_ids":["Feature_CompatPreallocatedVelocity55922056__private_IsEnabledFallback"]}
+{"@id":"Feature_CompatPreallocatedVelocity64251962__private_IsEnabledFallback","symbol_ids":["Feature_CompatPreallocatedVelocity64251962__private_IsEnabledFallback"]}
 {"@id":"_aligned_malloc","symbol_ids":["_aligned_malloc","_o__aligned_malloc"]}
 {"@id":"`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::catch$27","symbol_ids":["`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::catch$27"]}
 {"@id":"`CMTUseCountedObject<CDXGIIndirectSwapChain>::CMTUseCountedObject<CDXGIIndirectSwapChain>'::`1'::dtor$0","symbol_ids":["`CMTUseCountedObject<CDXGIIndirectSwapChain>::CMTUseCountedObject<CDXGIIndirectSwapChain>'::`1'::dtor$0"]}

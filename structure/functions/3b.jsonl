@@ -15,6 +15,7 @@
 {"@id":"?UnOrderedPresent12@CDXGIIndirectSwapChain@@UEAAJPEAUID3D12Resource@@IPEAX1_K@Z","symbol_ids":["?UnOrderedPresent12@CDXGIIndirectSwapChain@@UEAAJPEAUID3D12Resource@@IPEAX1_K@Z"]}
 {"@id":"?_Destroy@?$_Ref_count_obj2@VCGrfxPipelineState@SREffectRenderPassDx12@@@std@@EEAAXXZ","symbol_ids":["?_Destroy@?$_Ref_count_obj2@VCGrfxPipelineState@SREffectRenderPassDx12@@@std@@EEAAXXZ"]}
 {"@id":"?clear@?$vector@UPlaneFlipAwaySignal@CDXGISwapChain@@V?$allocator@UPlaneFlipAwaySignal@CDXGISwapChain@@@std@@@std@@QEAAXXZ","symbol_ids":["?clear@?$vector@UPlaneFlipAwaySignal@CDXGISwapChain@@V?$allocator@UPlaneFlipAwaySignal@CDXGISwapChain@@@std@@@std@@QEAAXXZ"]}
+{"@id":"Feature_CompatPreallocatedVelocity64251982__private_IsEnabledDeviceUsageNoInline","symbol_ids":["Feature_CompatPreallocatedVelocity64251982__private_IsEnabledDeviceUsageNoInline"]}
 {"@id":"InterlockedPushEntrySList","symbol_ids":["InterlockedPushEntrySList","WINRT_IMPL_InterlockedPushEntrySList"]}
 {"@id":"McTemplateU0ppD4_EtwEventWriteTransfer","symbol_ids":["McTemplateU0ppD4_EtwEventWriteTransfer"]}
 {"@id":"RtlULongLongMult","symbol_ids":["RtlULongLongMult"]}

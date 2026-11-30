@@ -8,6 +8,7 @@
 {"@id":"?join@thread@std@@QEAAXXZ","symbol_ids":["?join@thread@std@@QEAAXXZ"]}
 {"@id":"?startNode@output_archive@tson@@QEAAXXZ","symbol_ids":["?startNode@output_archive@tson@@QEAAXXZ"]}
 {"@id":"AslStringDuplicate$filt$0","symbol_ids":["AslStringDuplicate$filt$0","AslpFileGetChecksum$filt$0","AslpFileGetClrVersion$filt$0","AslpFileGetExeWrapper$filt$0","AslpFileGetImageNtHeader$filt$0","AslpFileGetNtHeaderAttributes$filt$0","AslpFileGetVersionBlockImageOnly$filt$0","AslpFileHasActiveMarkWrapper$filt$0","AslpFileLargeGetChecksum$filt$0","AslpFileQuery16BitDescription$filt$0","AslpFileQuery16BitModuleName$filt$0","AslpFileQueryExportName$filt$0"]}
+{"@id":"Feature_CompatPreallocatedVelocity64251963__private_IsEnabledFallback","symbol_ids":["Feature_CompatPreallocatedVelocity64251963__private_IsEnabledFallback"]}
 {"@id":"SdbGuestHostArchsToRuntimePlatformFlag","symbol_ids":["SdbGuestHostArchsToRuntimePlatformFlag"]}
 {"@id":"SysStringLen","symbol_ids":["SysStringLen","WINRT_IMPL_SysStringLen"]}
 {"@id":"__scrt_stub_for_is_c_termination_complete","symbol_ids":["__scrt_stub_for_is_c_termination_complete","_is_c_termination_complete"]}

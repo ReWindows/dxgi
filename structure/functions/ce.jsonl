@@ -10,6 +10,7 @@
 {"@id":"?QueryInterface@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?RtlDllShutdownInProgress@details@wil@@YAEXZ","symbol_ids":["?RtlDllShutdownInProgress@details@wil@@YAEXZ"]}
 {"@id":"?UnregisterHardwareContentProtectionTeardownStatus@CDXGIAdapter@@UEAAXK@Z","symbol_ids":["?UnregisterHardwareContentProtectionTeardownStatus@CDXGIAdapter@@UEAAXK@Z"]}
+{"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_CompositionColorSpaceQuery@@@details@wil@@QEAA_NXZ","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_CompositionColorSpaceQuery@@@details@wil@@QEAA_NXZ"]}
 {"@id":"AslpFileGetHeaderAttributesNE","symbol_ids":["AslpFileGetHeaderAttributesNE"]}
 {"@id":"`CD3D12Device::OpenFence'::`1'::catch$6","symbol_ids":["`CD3D12Device::OpenFence'::`1'::catch$6"]}
 {"@id":"`CLazyModule::DCompositionInfo::RemoveAllComposition'::`1'::dtor$0","symbol_ids":["`CLazyModule::DCompositionInfo::RemoveAllComposition'::`1'::dtor$0","`CLazyModule::DCompositionInfo::UpdateComposition'::`1'::dtor$7","`CLazyModule::RemoveGlobalDCompositionInfo'::`1'::dtor$0","`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$8"]}

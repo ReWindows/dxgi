@@ -14,6 +14,6 @@
 {"@id":"?Reset@CHDRConverter@@UEAAXXZ","symbol_ids":["?Reset@CHDRConverter@@UEAAXXZ"]}
 {"@id":"AslpFileGetExeWrapper","symbol_ids":["AslpFileGetExeWrapper"]}
 {"@id":"AslpFileGetVersionBlockFromResourceRoot","symbol_ids":["AslpFileGetVersionBlockFromResourceRoot"]}
-{"@id":"Feature_CompatPreallocatedVelocity55922054__private_IsEnabledFallback","symbol_ids":["Feature_CompatPreallocatedVelocity55922054__private_IsEnabledFallback"]}
+{"@id":"Feature_CompatPreallocatedVelocity64251948__private_IsEnabledDeviceUsageNoInline","symbol_ids":["Feature_CompatPreallocatedVelocity64251948__private_IsEnabledDeviceUsageNoInline"]}
 {"@id":"`CDXGIFactory::CreateSwapChainValidate'::`1'::dtor$2","symbol_ids":["`CDXGIFactory::CreateSwapChainValidate'::`1'::dtor$2","`CDXGIFactory::EnumOutputByLuid'::`1'::dtor$0","`CDXGIFactory::ValidateSwapChainSource'::`1'::dtor$1","`CDXGISwapChain::EnsureChildDeviceInternal'::`1'::dtor$0","`CDXGISwapChain::EnsureChildDeviceInternal'::`1'::dtor$1","`CDXGISwapChain::EnsureChildDeviceInternal'::`1'::dtor$3","`CDXGISwapChain::GetDirectFlipAddRefedOutput'::`1'::dtor$1","`CDXGISwapChain::GetDirectFlipAddRefedOutput'::`1'::dtor$2","`CDXGISwapChain::GetMonitorRect'::`1'::dtor$0","`CSREffect::UpdateStatusCB'::`1'::dtor$1","`GetContainedOutputHwnd'::`1'::dtor$0"]}
 {"@id":"`SREffectRenderPassDx12::CShaderResourceBuilder::MakeSysMemHeapAndResource'::`1'::dtor$1","symbol_ids":["`SREffectRenderPassDx12::CShaderResourceBuilder::MakeSysMemHeapAndResource'::`1'::dtor$1"]}

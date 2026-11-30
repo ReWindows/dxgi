@@ -14,5 +14,5 @@
 {"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_DesktopDWMCursor@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_DesktopDWMCursor@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"IsShell_IsLockedPresent","symbol_ids":["IsShell_IsLockedPresent"]}
 {"@id":"`CDXGIIndirectSwapChain::AddBuffer12'::`1'::catch$0","symbol_ids":["`CDXGIIndirectSwapChain::AddBuffer12'::`1'::catch$0"]}
-{"@id":"`CDXGIIndirectSwapChain::Create'::`1'::dtor$0","symbol_ids":["`CDXGIIndirectSwapChain::Create'::`1'::dtor$0","`CDXGIIndirectSwapChain::Create'::`1'::dtor$1"]}
+{"@id":"`CDXGIIndirectSwapChain::Create'::`1'::dtor$0","symbol_ids":["`CDXGIIndirectSwapChain::Create'::`1'::dtor$0"]}
 {"@id":"`CDXGIOutput::DuplicateOutputInternal'::`1'::catch$5","symbol_ids":["`CDXGIOutput::DuplicateOutputInternal'::`1'::catch$5"]}

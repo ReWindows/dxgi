@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":506564,"/size":176,"@id":"??$StretchScanline@$0FH@$0FH@@@YAXPEAEII0II@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":543712,"/size":96,"@id":"?CreateReference@HStringReference@Wrappers@WRL@Microsoft@@AEAAXPEBGII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":59696,"/size":32,"@id":"?IsIndirectOutput@CDXGIOutput@@QEAA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":570432,"/size":52,"@id":"?UnmarshalInterface@marshaler@?1??make_marshaler@impl@winrt@@YAHPEAUtype@?$abi@UIUnknown@Foundation@Windows@winrt@@X@34@PEAPEAX@Z@UEAAHPEAXAEBUguid@4@1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":579904,"/size":16,"@id":"?query_interface_tearoff@?$root_implements@UApartmentObserver@?1??ensure_current_apartment_variables@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@QEAAPEAUapartment_variable_storage@345@XZ@UIApartmentShutdown@@@impl@winrt@@MEBAHAEBUguid@3@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":793160,"/size":116,"@id":"RtlStringCbCopyNW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":453200,"/size":380,"@id":"__std_rotate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":330992,"/size":55,"@id":"`dynamic initializer for 's_ConstantBuffer''"}
-{"/cfg_edges":[],"/instructions":[],"/rva":459184,"/size":12,"@id":"memset"}
+{"/cfg_edges":[],"/instructions":[],"/rva":503764,"/size":176,"@id":"??$StretchScanline@$0FH@$0FH@@@YAXPEAEII0II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":542688,"/size":96,"@id":"?CreateReference@HStringReference@Wrappers@WRL@Microsoft@@AEAAXPEBGII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":112480,"/size":32,"@id":"?IsIndirectOutput@CDXGIOutput@@QEAA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":571472,"/size":52,"@id":"?UnmarshalInterface@marshaler@?1??make_marshaler@impl@winrt@@YAHPEAUtype@?$abi@UIUnknown@Foundation@Windows@winrt@@X@34@PEAPEAX@Z@UEAAHPEAXAEBUguid@4@1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":581376,"/size":16,"@id":"?query_interface_tearoff@?$root_implements@UApartmentObserver@?1??ensure_current_apartment_variables@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@QEAAPEAUapartment_variable_storage@345@XZ@UIApartmentShutdown@@@impl@winrt@@MEBAHAEBUguid@3@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":803032,"/size":116,"@id":"RtlStringCbCopyNW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":451616,"/size":380,"@id":"__std_rotate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":327664,"/size":55,"@id":"`dynamic initializer for 's_ConstantBuffer''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":457600,"/size":12,"@id":"memset"}

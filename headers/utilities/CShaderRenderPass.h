@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 9 member(s).
+// Reconstructed from dxgi.dll by Windissect. 11 member(s).
 namespace SREffectRenderPassDx12 {
 class CShaderRenderPass {
 public:
@@ -33,5 +33,11 @@ private:
     // Category: Method | Source: PDB Internal
     // Symbol: ?LogOnceRenderMode@CShaderRenderPass@SREffectRenderPassDx12@@AEAAXW4AUTOSR_RENDER_MODE@2@@Z
     void LogOnceRenderMode(int);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?PublishModeRequest@CShaderRenderPass@SREffectRenderPassDx12@@AEAA_NPEAUID3D12Resource@@AEAUDIRECTSR_EXT_MODE_REQUEST@@@Z
+    bool PublishModeRequest(ID3D12Resource *, DIRECTSR_EXT_MODE_REQUEST &);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?ReadModeSwitchResult@CShaderRenderPass@SREffectRenderPassDx12@@AEAAXPEAUID3D12Resource@@AEBUDIRECTSR_EXT_MODE_REQUEST@@@Z
+    void ReadModeSwitchResult(ID3D12Resource *, DIRECTSR_EXT_MODE_REQUEST const &);
 };
 } // namespace SREffectRenderPassDx12

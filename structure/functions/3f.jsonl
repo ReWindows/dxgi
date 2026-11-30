@@ -1,10 +1,10 @@
 {"@id":"??1promise_type@?$coroutine_traits@UIAsyncAction@Foundation@Windows@winrt@@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@experimental@std@@UEAA@XZ","symbol_ids":["??1promise_type@?$coroutine_traits@UIAsyncAction@Foundation@Windows@winrt@@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@experimental@std@@UEAA@XZ"]}
 {"@id":"?AddRef@?$CComCachedTearOffObject@VCDXGISwapChainDWMLegacy@@@ATL@@UEAAKXZ","symbol_ids":["?AddRef@?$CComCachedTearOffObject@VCDXGISwapChainDWMLegacy@@@ATL@@UEAAKXZ"]}
+{"@id":"?SetQualityMode@SREffect@@YAJPEAUISwapChainEffect@@W4DXGI_EFFECT_QUALITY_MODE@@@Z","symbol_ids":["?SetQualityMode@SREffect@@YAJPEAUISwapChainEffect@@W4DXGI_EFFECT_QUALITY_MODE@@@Z"]}
 {"@id":"?UpdateConstantBuffer@CSREffectDx12@@UEAAJPEBUSRConstantBuffer@@@Z","symbol_ids":["?UpdateConstantBuffer@CSREffectDx12@@UEAAJPEBUSRConstantBuffer@@@Z"]}
 {"@id":"?__clone@?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEBAXPEAV?$__base@$$A6A_NPEAX_K01I@Z@23@@Z","symbol_ids":["?__clone@?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEBAXPEAV?$__base@$$A6A_NPEAX_K01I@Z@23@@Z","?__move@?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAAXPEAV?$__base@$$A6A_NPEAX_K01I@Z@23@@Z"]}
 {"@id":"AslRegWildcardFindFirst","symbol_ids":["AslRegWildcardFindFirst"]}
 {"@id":"AslpFileGetChecksumAttributes","symbol_ids":["AslpFileGetChecksumAttributes"]}
-{"@id":"Feature_MissingMatcherBehaviorIgnoreAndDoNotCache__private_IsEnabledFallback","symbol_ids":["Feature_MissingMatcherBehaviorIgnoreAndDoNotCache__private_IsEnabledFallback"]}
 {"@id":"`CD3D12Device::GetCaps'::`1'::catch$5","symbol_ids":["`CD3D12Device::GetCaps'::`1'::catch$5"]}
 {"@id":"`CDXGIFactory::EnumAdapterByGpuPreference'::`1'::catch$5","symbol_ids":["`CDXGIFactory::EnumAdapterByGpuPreference'::`1'::catch$5"]}
 {"@id":"`CLazyModule::CLazyModule'::`1'::dtor$9","symbol_ids":["`CLazyModule::CLazyModule'::`1'::dtor$9"]}

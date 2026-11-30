@@ -9,5 +9,4 @@
 {"@id":"__imp_load_CoUninitialize","symbol_ids":["__imp_load_CoUninitialize"]}
 {"@id":"__imp_load_TranslateMessage","symbol_ids":["__imp_load_TranslateMessage"]}
 {"@id":"`CDXGIOutput::GetModeList'::`1'::catch$0","symbol_ids":["`CDXGIOutput::GetModeList'::`1'::catch$0"]}
-{"@id":"`CDXGISwapChain::IsColorSpaceSupported'::`1'::catch$1","symbol_ids":["`CDXGISwapChain::IsColorSpaceSupported'::`1'::catch$1"]}
 {"@id":"wil_details_IsEnabledFallback","symbol_ids":["wil_details_IsEnabledFallback"]}
