@@ -1,12 +1,15 @@
-{"@id":"sub_000046D0","symbol_ids":["sub_000046D0"]}
-{"@id":"sub_0003ECD4","symbol_ids":["sub_0003ECD4"]}
-{"@id":"sub_000401AC","symbol_ids":["sub_000401AC"]}
-{"@id":"sub_00040578","symbol_ids":["sub_00040578"]}
-{"@id":"sub_0004C234","symbol_ids":["sub_0004C234"]}
-{"@id":"sub_0005D22C","symbol_ids":["sub_0005D22C"]}
-{"@id":"sub_00083300","symbol_ids":["sub_00083300"]}
-{"@id":"sub_00091A00","symbol_ids":["sub_00091A00"]}
-{"@id":"sub_00095F10","symbol_ids":["sub_00095F10"]}
-{"@id":"sub_000B2290","symbol_ids":["sub_000B2290"]}
-{"@id":"sub_000BA3C0","symbol_ids":["sub_000BA3C0"]}
-{"@id":"sub_000D1526","symbol_ids":["sub_000D1526"]}
+{"@id":"??0RawUsageIndex@details_abi@wil@@QEAA@GGW4CountSize@12@G0@Z","symbol_ids":["??0RawUsageIndex@details_abi@wil@@QEAA@GGW4CountSize@12@G0@Z"]}
+{"@id":"??1WaitableFence@RenderPassDx12@@QEAA@XZ","symbol_ids":["??1WaitableFence@RenderPassDx12@@QEAA@XZ"]}
+{"@id":"?AddRef@?$CUseCountedObject@VCD3D12Fence@@@@UEAAKXZ","symbol_ids":["?AddRef@?$CUseCountedObject@VCD3D12Fence@@@@UEAAKXZ"]}
+{"@id":"?AtlCallTermFunc@ATL@@YAXPEAU_ATL_MODULE70@1@@Z","symbol_ids":["?AtlCallTermFunc@ATL@@YAXPEAU_ATL_MODULE70@1@@Z"]}
+{"@id":"?FindTableSlot12@CDXGIIndirectSwapChain@@AEAA_NPEAUID3D12Resource@@PEAI@Z","symbol_ids":["?FindTableSlot12@CDXGIIndirectSwapChain@@AEAA_NPEAUID3D12Resource@@PEAI@Z"]}
+{"@id":"?QueryInterface@?$CComObject@VCDXGIOutputDuplication@@@ATL@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@?$CComObject@VCDXGIOutputDuplication@@@ATL@@UEAAJAEBU_GUID@@PEAPEAX@Z"]}
+{"@id":"?SetColorSpace1@CDXGISwapChain@@UEAAJW4DXGI_COLOR_SPACE_TYPE@@@Z","symbol_ids":["?SetColorSpace1@CDXGISwapChain@@UEAAJW4DXGI_COLOR_SPACE_TYPE@@@Z"]}
+{"@id":"?SetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGILightweightDevice@@@@UEAAJAEBU_GUID@@IPEBX@Z","symbol_ids":["?SetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGILightweightDevice@@@@UEAAJAEBU_GUID@@IPEBX@Z","?SetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGIOutputDuplication@@@@UEAAJAEBU_GUID@@IPEBX@Z","?SetPrivateData@CDXGIFactory@@UEAAJAEBU_GUID@@IPEBX@Z"]}
+{"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_AutoSR_2603@@@details@wil@@QEAA_NW4ReportingKind@3@@Z","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_AutoSR_2603@@@details@wil@@QEAA_NW4ReportingKind@3@@Z"]}
+{"@id":"McTemplateU0pqqZRZRx_EtwEventWriteTransfer","symbol_ids":["McTemplateU0pqqZRZRx_EtwEventWriteTransfer"]}
+{"@id":"__imp_load_QueryDirectXDatabaseConfig","symbol_ids":["__imp_load_QueryDirectXDatabaseConfig"]}
+{"@id":"`CDXGIFactory::OnPrintScreen'::`1'::catch$7","symbol_ids":["`CDXGIFactory::OnPrintScreen'::`1'::catch$7"]}
+{"@id":"`std::_Hash<std::_Umap_traits<wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *,std::any,std::_Uhash_compare<wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *,std::hash<wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *>,std::equal_to<wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *> >,std::allocator<std::pair<wil::details::apartment_variable_base<1,wil::apartment_variable_platform> * const,std::any> >,0> >::emplace<std::pair<wil::details::apartment_variable_base<1,wil::apartment_variable_platform> * const,std::any> >'::`1'::dtor$0","symbol_ids":["`std::_Hash<std::_Umap_traits<wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *,std::any,std::_Uhash_compare<wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *,std::hash<wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *>,std::equal_to<wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *> >,std::allocator<std::pair<wil::details::apartment_variable_base<1,wil::apartment_variable_platform> * const,std::any> >,0> >::emplace<std::pair<wil::details::apartment_variable_base<1,wil::apartment_variable_platform> * const,std::any> >'::`1'::dtor$0"]}
+{"@id":"`std::_Tree_temp_node<std::allocator<std::_Tree_node<std::pair<unsigned long const ,std::function<void __cdecl(void)> >,void *> > >::_Tree_temp_node<std::allocator<std::_Tree_node<std::pair<unsigned long const ,std::function<void __cdecl(void)> >,void *> > ><std::pair<unsigned long,std::function<void __cdecl(void)> > >'::`1'::dtor$1","symbol_ids":["`std::_Tree_temp_node<std::allocator<std::_Tree_node<std::pair<unsigned long const ,std::function<void __cdecl(void)> >,void *> > >::_Tree_temp_node<std::allocator<std::_Tree_node<std::pair<unsigned long const ,std::function<void __cdecl(void)> >,void *> > ><std::pair<unsigned long,std::function<void __cdecl(void)> > >'::`1'::dtor$1"]}
+{"@id":"`wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::clear_all_apartments_async$_ResumeCoro$1'::`1'::catch$11","symbol_ids":["`wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::clear_all_apartments_async$_ResumeCoro$1'::`1'::catch$11"]}

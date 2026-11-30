@@ -1,17 +1,19 @@
-{"@id":"sub_00026780","symbol_ids":["sub_00026780"]}
-{"@id":"sub_00033F9C","symbol_ids":["sub_00033F9C"]}
-{"@id":"sub_000493FC","symbol_ids":["sub_000493FC"]}
-{"@id":"sub_0004BBF4","symbol_ids":["sub_0004BBF4"]}
-{"@id":"sub_00063DD8","symbol_ids":["sub_00063DD8"]}
-{"@id":"sub_0006A438","symbol_ids":["sub_0006A438"]}
-{"@id":"sub_0006D4A4","symbol_ids":["sub_0006D4A4"]}
-{"@id":"sub_000704B3","symbol_ids":["sub_000704B3"]}
-{"@id":"sub_0007261C","symbol_ids":["sub_0007261C"]}
-{"@id":"sub_00078E40","symbol_ids":["sub_00078E40"]}
-{"@id":"sub_0008F838","symbol_ids":["sub_0008F838"]}
-{"@id":"sub_000924E8","symbol_ids":["sub_000924E8"]}
-{"@id":"sub_00094474","symbol_ids":["sub_00094474"]}
-{"@id":"sub_00094720","symbol_ids":["sub_00094720"]}
-{"@id":"sub_00095998","symbol_ids":["sub_00095998"]}
-{"@id":"sub_000B416C","symbol_ids":["sub_000B416C"]}
-{"@id":"sub_000CE7F0","symbol_ids":["sub_000CE7F0"]}
+{"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(D3DDDI_MAPGPUVIRTUALADDRESS *)>","symbol_ids":["<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(D3DDDI_MAPGPUVIRTUALADDRESS *)>"]}
+{"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_CREATEPAGINGQUEUE *)>","symbol_ids":["<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_CREATEPAGINGQUEUE *)>"]}
+{"@id":"??0apartment_variable_storage@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@QEAA@$$QEAU0123@@Z","symbol_ids":["??0apartment_variable_storage@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@QEAA@$$QEAU0123@@Z"]}
+{"@id":"??1CETWEvent_IDXGIOutput_GetGammaControl@@QEAA@XZ","symbol_ids":["??1CETWEvent_IDXGIOutput_GetGammaControl@@QEAA@XZ"]}
+{"@id":"?CopyVex3@CDetourDis@@IEAAPEAEPEBUCOPYENTRY@1@PEAE1@Z","symbol_ids":["?CopyVex3@CDetourDis@@IEAAPEAEPEBUCOPYENTRY@1@PEAE1@Z"]}
+{"@id":"?EnumOutputs@CDXGIAdapter@@UEAAJIPEAPEAUIDXGIOutput@@@Z","symbol_ids":["?EnumOutputs@CDXGIAdapter@@UEAAJIPEAPEAUIDXGIOutput@@@Z"]}
+{"@id":"?FillOutThunks@CDXGIBaseAdapter@@QEBA?AUDXGI_THUNKS_WIN9@@W4DXGI_THUNKS_VERSION@@@Z","symbol_ids":["?FillOutThunks@CDXGIBaseAdapter@@QEBA?AUDXGI_THUNKS_WIN9@@W4DXGI_THUNKS_VERSION@@@Z"]}
+{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_DisplayBugBundle_2507@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_DisplayBugBundle_2507@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
+{"@id":"?GetCurrentOverlay@CShaderRenderPass@SREffectRenderPassDx12@@AEAAPEBUDDSData@@XZ","symbol_ids":["?GetCurrentOverlay@CShaderRenderPass@SREffectRenderPassDx12@@AEAAPEBUDDSData@@XZ"]}
+{"@id":"?Init@VideoMemoryBudgetModuleData@@QEAAJXZ","symbol_ids":["?Init@VideoMemoryBudgetModuleData@@QEAAJXZ"]}
+{"@id":"?IsWinComp@CLazyModule@@QEAA_NPEAUIUnknown@@@Z","symbol_ids":["?IsWinComp@CLazyModule@@QEAA_NPEAUIUnknown@@@Z"]}
+{"@id":"?RegisterWindowMessageA@NotificationRegistry@@QEAAJPEAUHWND__@@IPEAK@Z","symbol_ids":["?RegisterWindowMessageA@NotificationRegistry@@QEAAJPEAUHWND__@@IPEAK@Z"]}
+{"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_DisplayBugBundle_2508@@@details@wil@@QEAA_NW4ReportingKind@3@@Z","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_DisplayBugBundle_2508@@@details@wil@@QEAA_NW4ReportingKind@3@@Z"]}
+{"@id":"?end_update@?$shared_data@$0A@$0A@$0A@@details@tip2@@AEAAXXZ","symbol_ids":["?end_update@?$shared_data@$0A@$0A@$0A@@details@tip2@@AEAAXXZ"]}
+{"@id":"?isfinitematrix@@YA_NAEBUDXGI_MATRIX_3X2_F@@@Z","symbol_ids":["?isfinitematrix@@YA_NAEBUDXGI_MATRIX_3X2_F@@@Z"]}
+{"@id":"__imp_load_IsOneCoreTransformMode","symbol_ids":["__imp_load_IsOneCoreTransformMode"]}
+{"@id":"`CDXGISwapChain::GetFrameStatisticsCore'::`1'::dtor$0","symbol_ids":["`CDXGISwapChain::GetFrameStatisticsCore'::`1'::dtor$0"]}
+{"@id":"`CDXGISwapChain::ScenarioResizeTarget'::`1'::dtor$4","symbol_ids":["`CDXGISwapChain::ScenarioResizeTarget'::`1'::dtor$4"]}
+{"@id":"`std::function<void __cdecl(void)>::function<void __cdecl(void)>'::`1'::dtor$0","symbol_ids":["`std::function<void __cdecl(void)>::function<void __cdecl(void)>'::`1'::dtor$0"]}

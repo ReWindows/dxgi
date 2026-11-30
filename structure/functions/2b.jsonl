@@ -1,16 +1,15 @@
-{"@id":"sub_000444DC","symbol_ids":["sub_000444DC"]}
-{"@id":"sub_0004ECB4","symbol_ids":["sub_0004ECB4"]}
-{"@id":"sub_00055E70","symbol_ids":["sub_00055E70"]}
-{"@id":"sub_00056220","symbol_ids":["sub_00056220"]}
-{"@id":"sub_000629F8","symbol_ids":["sub_000629F8"]}
-{"@id":"sub_00063B14","symbol_ids":["sub_00063B14"]}
-{"@id":"sub_0006C474","symbol_ids":["sub_0006C474"]}
-{"@id":"sub_0006D3D6","symbol_ids":["sub_0006D3D6"]}
-{"@id":"sub_0007ADE4","symbol_ids":["sub_0007ADE4"]}
-{"@id":"sub_00083D50","symbol_ids":["sub_00083D50"]}
-{"@id":"sub_00089D40","symbol_ids":["sub_00089D40"]}
-{"@id":"sub_0008F3B8","symbol_ids":["sub_0008F3B8"]}
-{"@id":"sub_00098420","symbol_ids":["sub_00098420"]}
-{"@id":"sub_000B43E0","symbol_ids":["sub_000B43E0"]}
-{"@id":"sub_000CF88E","symbol_ids":["sub_000CF88E"]}
-{"@id":"sub_000D0DBC","symbol_ids":["sub_000D0DBC"]}
+{"@id":"<lambda_7f06873cfc7caffe38a265eafd58a136>::operator()<long (__cdecl*)(_D3DKMT_SETGAMMARAMP const *)>","symbol_ids":["<lambda_7f06873cfc7caffe38a265eafd58a136>::operator()<long (__cdecl*)(_D3DKMT_SETGAMMARAMP const *)>"]}
+{"@id":"??$_Erase_tree@V?$allocator@U?$_Tree_node@U?$pair@$$CBW4DX_DATABASE_QUERY_TYPE@@UDX_DATABASE_SETTING_CHANGE_CALLBACK@@@std@@PEAX@std@@@std@@@?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBW4DX_DATABASE_QUERY_TYPE@@UDX_DATABASE_SETTING_CHANGE_CALLBACK@@@std@@@std@@@std@@QEAAXAEAV?$allocator@U?$_Tree_node@U?$pair@$$CBW4DX_DATABASE_QUERY_TYPE@@UDX_DATABASE_SETTING_CHANGE_CALLBACK@@@std@@PEAX@std@@@1@PEAU?$_Tree_node@U?$pair@$$CBW4DX_DATABASE_QUERY_TYPE@@UDX_DATABASE_SETTING_CHANGE_CALLBACK@@@std@@PEAX@1@@Z","symbol_ids":["??$_Erase_tree@V?$allocator@U?$_Tree_node@U?$pair@$$CBW4DX_DATABASE_QUERY_TYPE@@UDX_DATABASE_SETTING_CHANGE_CALLBACK@@@std@@PEAX@std@@@std@@@?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBW4DX_DATABASE_QUERY_TYPE@@UDX_DATABASE_SETTING_CHANGE_CALLBACK@@@std@@@std@@@std@@QEAAXAEAV?$allocator@U?$_Tree_node@U?$pair@$$CBW4DX_DATABASE_QUERY_TYPE@@UDX_DATABASE_SETTING_CHANGE_CALLBACK@@@std@@PEAX@std@@@1@PEAU?$_Tree_node@U?$pair@$$CBW4DX_DATABASE_QUERY_TYPE@@UDX_DATABASE_SETTING_CHANGE_CALLBACK@@@std@@PEAX@1@@Z"]}
+{"@id":"??0CETWEvent_IDXGIOutput_GetDisplaySurfaceData@@QEAA@PEAXPEAUIDXGISurface@@@Z","symbol_ids":["??0CETWEvent_IDXGIOutput_GetDisplaySurfaceData@@QEAA@PEAXPEAUIDXGISurface@@@Z"]}
+{"@id":"??R<lambda_3064d8def775c34a153ac9d1100e8714>@@QEBA@AEBUIDisplayMuxAppPreferenceFactory2@Internal@Display@Devices@Windows@winrt@@@Z","symbol_ids":["??R<lambda_3064d8def775c34a153ac9d1100e8714>@@QEBA@AEBUIDisplayMuxAppPreferenceFactory2@Internal@Display@Devices@Windows@winrt@@@Z"]}
+{"@id":"?CopyF7@CDetourDis@@IEAAPEAEPEBUCOPYENTRY@1@PEAE1@Z","symbol_ids":["?CopyF7@CDetourDis@@IEAAPEAEPEBUCOPYENTRY@1@PEAE1@Z"]}
+{"@id":"?FillModeDescFromDesktopWithKernel@CDXGIOutput@@QEAAXPEAUDXGI_MODE_DESC1@@PEAW4DXGI_MODE_ROTATION@@@Z","symbol_ids":["?FillModeDescFromDesktopWithKernel@CDXGIOutput@@QEAAXPEAUDXGI_MODE_DESC1@@PEAW4DXGI_MODE_ROTATION@@@Z"]}
+{"@id":"?GetPathId@CDXGIOutput@@QEAAIXZ","symbol_ids":["?GetPathId@CDXGIOutput@@QEAAIXZ"]}
+{"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@WMI@EAAKXZ","symbol_ids":["?Release@?$CComObject@VCDXGIFactory@@@ATL@@WMI@EAAKXZ"]}
+{"@id":"?WaitForVBlank@CDXGIOutput@@UEAAJXZ","symbol_ids":["?WaitForVBlank@CDXGIOutput@@UEAAJXZ"]}
+{"@id":"?WorkerThread@?$ThreadAffinitizedWorkerThread@W4MUTEX_COMMANDS@@@@KAKPEAX@Z","symbol_ids":["?WorkerThread@?$ThreadAffinitizedWorkerThread@W4MUTEX_COMMANDS@@@@KAKPEAX@Z","?WorkerThread@?$ThreadAffinitizedWorkerThread@W4ProxyWindowCommands@@@@KAKPEAX@Z"]}
+{"@id":"?what@bad_any_cast@std@@UEBAPEBDXZ","symbol_ids":["?what@bad_any_cast@std@@UEBAPEBDXZ"]}
+{"@id":"?wil_details_GetKernelBaseProcAddress@@YAP6A_JXZPEBD@Z","symbol_ids":["?wil_details_GetKernelBaseProcAddress@@YAP6A_JXZPEBD@Z"]}
+{"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIAdapter5>::SetPrivateDataHelper'::`1'::dtor$2","symbol_ids":["`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIAdapter5>::SetPrivateDataHelper'::`1'::dtor$2","`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIOutput6>::SetPrivateDataHelper'::`1'::dtor$2","`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIFactory8>::SetPrivateDataHelper'::`1'::dtor$2","`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGILightweightDevice>::SetPrivateDataHelper'::`1'::dtor$2","`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIOutputDuplication>::SetPrivateDataHelper'::`1'::dtor$2","`CDXGIUseCountedObjectImpl<ILockOwner,IDXGIIndirectSwapChain>::SetPrivateDataHelper'::`1'::dtor$2","`CDXGIUseCountedObjectImpl<ILockOwner,IDXGISwapChain5>::SetPrivateDataHelper'::`1'::dtor$2"]}
+{"@id":"`CSREffectDx12::InitializeSREngine'::`1'::dtor$0","symbol_ids":["`CSREffectDx12::InitializeSREngine'::`1'::dtor$0"]}
+{"@id":"`anonymous namespace'::__std_find_trivial_impl<`anonymous namespace'::_Find_traits_1,unsigned char>","symbol_ids":["`anonymous namespace'::__std_find_trivial_impl<`anonymous namespace'::_Find_traits_1,unsigned char>"]}

@@ -1,15 +1,21 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":117052,"/size":70,"@id":"sub_0001C93C"}
-{"/cfg_edges":[],"/instructions":[],"/rva":263912,"/size":23,"@id":"sub_000406E8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":278704,"/size":26,"@id":"sub_000440B0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":397616,"/size":7,"@id":"sub_00061130"}
-{"/cfg_edges":[],"/instructions":[],"/rva":426840,"/size":178,"@id":"sub_00068358"}
-{"/cfg_edges":[],"/instructions":[],"/rva":437472,"/size":34,"@id":"sub_0006ACE0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":463702,"/size":6,"@id":"sub_00071356"}
-{"/cfg_edges":[],"/instructions":[],"/rva":487264,"/size":115,"@id":"sub_00076F60"}
-{"/cfg_edges":[],"/instructions":[],"/rva":496480,"/size":54,"@id":"sub_00079360"}
-{"/cfg_edges":[],"/instructions":[],"/rva":534092,"/size":28,"@id":"sub_0008264C"}
-{"/cfg_edges":[],"/instructions":[],"/rva":546464,"/size":316,"@id":"sub_000856A0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":552228,"/size":242,"@id":"sub_00086D24"}
-{"/cfg_edges":[],"/instructions":[],"/rva":654112,"/size":418,"@id":"sub_0009FB20"}
-{"/cfg_edges":[],"/instructions":[],"/rva":732336,"/size":44,"@id":"sub_000B2CB0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":846016,"/size":30,"@id":"sub_000CE8C0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":191032,"/size":112,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0MAAAAAAN@@@V?$Valid@$0MAAAACLG@@@V?$Valid@$0MAAAAABH@@@V?$Valid@$0MAAAAAKL@@@V?$Valid@$0MAAAAACC@@@V?$Valid@$0MAAAAALL@@@V?$Valid@$0IAAAAACF@@@V?$Valid@$0MAAAAHBI@@@V?$Valid@$0MABOADED@@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@@@@@YAII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":589852,"/size":96,"@id":"??1?$_List_node_emplace_op2@V?$allocator@U?$_List_node@U?$pair@QEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@Vany@std@@@std@@PEAX@std@@@std@@@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":425656,"/size":176,"@id":"??1CDXGIOutputDuplication@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":533640,"/size":40,"@id":"??1_Reallocation_guard@?$vector@GV?$allocator@G@std@@@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":547724,"/size":204,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_AutoSR_2511D@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":317344,"/size":116,"@id":"?_Tidy@?$vector@UDISPLAYCONFIG_MODE_INFO@@V?$allocator@UDISPLAYCONFIG_MODE_INFO@@@std@@@std@@AEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":351232,"/size":12,"@id":"ATL::`dynamic atexit destructor for '_AtlComModule''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":821476,"/size":212,"@id":"AslpFileGetChecksum"}
+{"/cfg_edges":[],"/instructions":[],"/rva":698568,"/size":52,"@id":"Feature_CompatPreallocatedVelocity55922069__private_IsEnabledDeviceUsageNoInline"}
+{"/cfg_edges":[],"/instructions":[],"/rva":698640,"/size":52,"@id":"Feature_CompatPreallocatedVelocity55922070__private_IsEnabledDeviceUsageNoInline"}
+{"/cfg_edges":[],"/instructions":[],"/rva":275264,"/size":160,"@id":"SdbReadQWORDTag"}
+{"/cfg_edges":[],"/instructions":[],"/rva":280304,"/size":400,"@id":"SdbpGetStringTableItemFromStringRef"}
+{"/cfg_edges":[],"/instructions":[],"/rva":458529,"/size":139,"@id":"__imp_load_DCompositionCreateSurfaceHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":459858,"/size":139,"@id":"__imp_load_GetDeviceCaps"}
+{"/cfg_edges":[],"/instructions":[],"/rva":443300,"/size":64,"@id":"__scrt_initialize_crt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":855294,"/size":54,"@id":"`CDXGIFactory::CreateOutputFromHandle'::`1'::catch$9"}
+{"/cfg_edges":[],"/instructions":[],"/rva":855500,"/size":12,"@id":"`CDXGIFactory::OnAltEnter'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":837384,"/size":12,"@id":"`CMTUseCountedObject<CDXGISwapChainDWMClass<CDXGISwapChainDWMLegacy> >::CMTUseCountedObject<CDXGISwapChainDWMClass<CDXGISwapChainDWMLegacy> >'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":847913,"/size":19,"@id":"`CModule::CModule'::`1'::dtor$7"}
+{"/cfg_edges":[],"/instructions":[],"/rva":838754,"/size":39,"@id":"`GetSwapChainFromHwnd'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":856315,"/size":12,"@id":"`std::_Tree<std::_Tmap_traits<std::pair<_LUID,unsigned __int64>,IDXGILightweightDevice *,std::less<std::pair<_LUID,unsigned __int64> >,std::allocator<std::pair<std::pair<_LUID,unsigned __int64> const ,IDXGILightweightDevice *> >,0> >::_Emplace<std::pair<std::pair<_LUID,unsigned __int64>,IDXGILightweightDevice *> >'::`1'::dtor$2"}

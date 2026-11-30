@@ -1,0 +1,1 @@
+{"@id":"ATL::CComObject<class CDXGIHMDEmulatedOutput>","confidence":"certain","evidence_symbol":"?CreateInstance@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@SAJPEAPEAV12@@Z","identity":"vftable","kind":"allocation-size-evidence","name":"ATL::CComObject<class CDXGIHMDEmulatedOutput>","size":12904,"source":"pe-allocation-vftable-dataflow"}

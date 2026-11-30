@@ -1,14 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":418528,"/size":208,"@id":"sub_000662E0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":419620,"/size":84,"@id":"sub_00066724"}
-{"/cfg_edges":[],"/instructions":[],"/rva":471584,"/size":41,"@id":"sub_00073220"}
-{"/cfg_edges":[],"/instructions":[],"/rva":488768,"/size":51,"@id":"sub_00077540"}
-{"/cfg_edges":[],"/instructions":[],"/rva":494272,"/size":12,"@id":"sub_00078AC0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":496836,"/size":120,"@id":"sub_000794C4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":535508,"/size":78,"@id":"sub_00082BD4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":562384,"/size":84,"@id":"sub_000894D0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":567664,"/size":494,"@id":"sub_0008A970"}
-{"/cfg_edges":[],"/instructions":[],"/rva":625044,"/size":236,"@id":"sub_00098994"}
-{"/cfg_edges":[],"/instructions":[],"/rva":693120,"/size":61,"@id":"sub_000A9380"}
-{"/cfg_edges":[],"/instructions":[],"/rva":728796,"/size":63,"@id":"sub_000B1EDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":728868,"/size":285,"@id":"sub_000B1F24"}
-{"/cfg_edges":[],"/instructions":[],"/rva":849739,"/size":42,"@id":"sub_000CF74B"}
+{"/cfg_edges":[],"/instructions":[],"/rva":497184,"/size":276,"@id":"??$StretchScanline@$0FH@$0FH@@@YAXPEAEII0II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":391416,"/size":184,"@id":"??0?$object_without_destructor_on_shutdown@V?$unordered_map@_KUapartment_variable_storage@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@U?$hash@_K@std@@U?$equal_to@_K@6@V?$allocator@U?$pair@$$CB_KUapartment_variable_storage@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@std@@@6@@std@@@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":538056,"/size":88,"@id":"?CreateReference@HStringReference@Wrappers@WRL@Microsoft@@AEAAXPEBGII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":115616,"/size":32,"@id":"?IsIndirectOutput@CDXGIOutput@@QEAA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":567088,"/size":52,"@id":"?UnmarshalInterface@marshaler@?1??make_marshaler@impl@winrt@@YAHPEAUtype@?$abi@UIUnknown@Foundation@Windows@winrt@@X@34@PEAPEAX@Z@UEAAHPEAXAEBUguid@4@1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":578624,"/size":16,"@id":"?query_interface_tearoff@?$root_implements@UApartmentObserver@?1??ensure_current_apartment_variables@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@QEAAPEAUapartment_variable_storage@345@XZ@UIApartmentShutdown@@@impl@winrt@@MEBAHAEBUguid@3@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":813500,"/size":120,"@id":"RtlStringCbCopyNW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":841453,"/size":12,"@id":"`CDXGIOutput::GetOwnerDevice'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":353344,"/size":55,"@id":"`dynamic initializer for 's_ConstantBuffer''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":447476,"/size":12,"@id":"memset"}

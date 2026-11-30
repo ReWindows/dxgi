@@ -1,15 +1,21 @@
-{"@id":"sub_00030960","symbol_ids":["sub_00030960"]}
-{"@id":"sub_000418F8","symbol_ids":["sub_000418F8"]}
-{"@id":"sub_00048194","symbol_ids":["sub_00048194"]}
-{"@id":"sub_000485BC","symbol_ids":["sub_000485BC"]}
-{"@id":"sub_0006D498","symbol_ids":["sub_0006D498"]}
-{"@id":"sub_0006F8A0","symbol_ids":["sub_0006F8A0"]}
-{"@id":"sub_000715A6","symbol_ids":["sub_000715A6"]}
-{"@id":"sub_00074B2C","symbol_ids":["sub_00074B2C"]}
-{"@id":"sub_00074B50","symbol_ids":["sub_00074B50"]}
-{"@id":"sub_0007CF20","symbol_ids":["sub_0007CF20"]}
-{"@id":"sub_0008B1F4","symbol_ids":["sub_0008B1F4"]}
-{"@id":"sub_000A0D5C","symbol_ids":["sub_000A0D5C"]}
-{"@id":"sub_000A4F70","symbol_ids":["sub_000A4F70"]}
-{"@id":"sub_000A7798","symbol_ids":["sub_000A7798"]}
-{"@id":"sub_000B6E20","symbol_ids":["sub_000B6E20"]}
+{"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_LOCK *)>","symbol_ids":["<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_LOCK *)>"]}
+{"@id":"??_E?$wnf_subscription_state@UAUTOHDR_STRENGTH_WNF@@@details@wil@@UEAAPEAXI@Z","symbol_ids":["??_E?$wnf_subscription_state@UAUTOHDR_STRENGTH_WNF@@@details@wil@@UEAAPEAXI@Z","??_E?$wnf_subscription_state@UDXGI_EFFECT_CONFIG@@@details@wil@@UEAAPEAXI@Z","??_E?$wnf_subscription_state@Uempty_wnf_state@details@wil@@@details@wil@@UEAAPEAXI@Z","??_G?$wnf_subscription_state@UAUTOHDR_STRENGTH_WNF@@@details@wil@@UEAAPEAXI@Z","??_G?$wnf_subscription_state@UDXGI_EFFECT_CONFIG@@@details@wil@@UEAAPEAXI@Z","??_G?$wnf_subscription_state@Uempty_wnf_state@details@wil@@@details@wil@@UEAAPEAXI@Z"]}
+{"@id":"?Acquire@?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@SAJPEBDPEAPEAV123@@Z","symbol_ids":["?Acquire@?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@SAJPEBDPEAPEAV123@@Z"]}
+{"@id":"?AddCommonRGSReplacements@?$CAtlModuleT@VCModule@@@ATL@@UEAAJPEAUIRegistrarBase@@@Z","symbol_ids":["?AddCommonRGSReplacements@?$CAtlModuleT@VCModule@@@ATL@@UEAAJPEAUIRegistrarBase@@@Z"]}
+{"@id":"?CheckSupport@SREffect@@YAJIQEAX_KPEAX1@Z","symbol_ids":["?CheckSupport@SREffect@@YAJIQEAX_KPEAX1@Z"]}
+{"@id":"?CreateSwapChain@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC@@PEAUIDXGIOutput@@PEAPEAUIDXGISwapChainDWM@@@Z","symbol_ids":["?CreateSwapChain@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC@@PEAUIDXGIOutput@@PEAPEAUIDXGISwapChainDWM@@@Z"]}
+{"@id":"?IntermediateProxyFlipBlit@?$CFlipPresentToDWM@UCDXGISwapChainWrapper@@@@QEAAXXZ","symbol_ids":["?IntermediateProxyFlipBlit@?$CFlipPresentToDWM@UCDXGISwapChainWrapper@@@@QEAAXXZ"]}
+{"@id":"?IsSelfhostModeEnabled@CModule@@QEAA_NXZ","symbol_ids":["?IsSelfhostModeEnabled@CModule@@QEAA_NXZ"]}
+{"@id":"?IsTemporaryMonoSupportedImpl@CDXGISwapChain@@QEAAHXZ","symbol_ids":["?IsTemporaryMonoSupportedImpl@CDXGISwapChain@@QEAAHXZ"]}
+{"@id":"?OnUninitialize@ApartmentObserver@?1??ensure_current_apartment_variables@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@QEAAPEAUapartment_variable_storage@345@XZ@UEAAX_K@Z","symbol_ids":["?OnUninitialize@ApartmentObserver@?1??ensure_current_apartment_variables@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@QEAAPEAUapartment_variable_storage@345@XZ@UEAAX_K@Z"]}
+{"@id":"?PrepareResizeBuffers@CDXGISwapChain@@QEAAXIIIW4DXGI_FORMAT@@@Z","symbol_ids":["?PrepareResizeBuffers@CDXGISwapChain@@QEAAXIIIW4DXGI_FORMAT@@@Z"]}
+{"@id":"?ProcessVideoMemoryReporting@@YAXP6AJPEAU_D3DKMT_QUERYVIDEOMEMORYINFO@@@ZIPEAU_D3DKMT_SEGMENTSIZEINFO@@@Z","symbol_ids":["?ProcessVideoMemoryReporting@@YAXP6AJPEAU_D3DKMT_QUERYVIDEOMEMORYINFO@@@ZIPEAU_D3DKMT_SEGMENTSIZEINFO@@@Z"]}
+{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_ValLabTest@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_ValLabTest@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
+{"@id":"CoTaskMemAlloc","symbol_ids":["CoTaskMemAlloc","WINRT_IMPL_CoTaskMemAlloc"]}
+{"@id":"__imp_load_GetAncestor","symbol_ids":["__imp_load_GetAncestor"]}
+{"@id":"`ATL::CComObject<CDXGIFactory>::CreateInstance'::`1'::catch$1","symbol_ids":["`ATL::CComObject<CDXGIFactory>::CreateInstance'::`1'::catch$1"]}
+{"@id":"`CDXGIIndirectSwapChain::Open'::`1'::dtor$0","symbol_ids":["`CDXGIIndirectSwapChain::Open'::`1'::dtor$0"]}
+{"@id":"`CDXGIOutput::CheckOverlayColorSpaceSupport'::`1'::catch$6","symbol_ids":["`CDXGIOutput::CheckOverlayColorSpaceSupport'::`1'::catch$6"]}
+{"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$7","symbol_ids":["`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$7"]}
+{"@id":"`std::_Hash<std::_Umap_traits<HWND__ *,CLazyModule::DCompositionInfo,std::_Uhash_compare<HWND__ *,std::hash<HWND__ *>,std::equal_to<HWND__ *> >,std::allocator<std::pair<HWND__ * const,CLazyModule::DCompositionInfo> >,0> >::emplace<HWND__ * &,CLazyModule::DCompositionInfo>'::`1'::dtor$0","symbol_ids":["`std::_Hash<std::_Umap_traits<HWND__ *,CLazyModule::DCompositionInfo,std::_Uhash_compare<HWND__ *,std::hash<HWND__ *>,std::equal_to<HWND__ *> >,std::allocator<std::pair<HWND__ * const,CLazyModule::DCompositionInfo> >,0> >::emplace<HWND__ * &,CLazyModule::DCompositionInfo>'::`1'::dtor$0"]}
+{"@id":"`wil::details::ResultFromCaughtException_CppWinRt'::`1'::catch$11","symbol_ids":["`wil::details::ResultFromCaughtException_CppWinRt'::`1'::catch$11"]}

@@ -1,15 +1,13 @@
-{"@id":"sub_00013690","symbol_ids":["sub_00013690"]}
-{"@id":"sub_00015910","symbol_ids":["sub_00015910"]}
-{"@id":"sub_00043C34","symbol_ids":["sub_00043C34"]}
-{"@id":"sub_0004DC0C","symbol_ids":["sub_0004DC0C"]}
-{"@id":"sub_0006B134","symbol_ids":["sub_0006B134"]}
-{"@id":"sub_0006BDDC","symbol_ids":["sub_0006BDDC"]}
-{"@id":"sub_0007B668","symbol_ids":["sub_0007B668"]}
-{"@id":"sub_0007C650","symbol_ids":["sub_0007C650"]}
-{"@id":"sub_0008274C","symbol_ids":["sub_0008274C"]}
-{"@id":"sub_00082B50","symbol_ids":["sub_00082B50"]}
-{"@id":"sub_0008D90C","symbol_ids":["sub_0008D90C"]}
-{"@id":"sub_00090AB4","symbol_ids":["sub_00090AB4"]}
-{"@id":"sub_000916E0","symbol_ids":["sub_000916E0"]}
-{"@id":"sub_00098A88","symbol_ids":["sub_00098A88"]}
-{"@id":"sub_000A7828","symbol_ids":["sub_000A7828"]}
+{"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_QUERYALLOCATIONRESIDENCY const *)>","symbol_ids":["<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_QUERYALLOCATIONRESIDENCY const *)>"]}
+{"@id":"??$process@V?$nvp@AEAV?$vector_nothrow@VStoredFailureInfo@wil@@@tip2@@@tson@@V?$nvp@AEAV?$vector_nothrow@Utest_flag@tip2@@@tip2@@@2@@output_archive@tson@@AEAAX$$QEAV?$nvp@AEAV?$vector_nothrow@VStoredFailureInfo@wil@@@tip2@@@1@$$QEAV?$nvp@AEAV?$vector_nothrow@Utest_flag@tip2@@@tip2@@@1@@Z","symbol_ids":["??$process@V?$nvp@AEAV?$vector_nothrow@VStoredFailureInfo@wil@@@tip2@@@tson@@V?$nvp@AEAV?$vector_nothrow@Utest_flag@tip2@@@tip2@@@2@@output_archive@tson@@AEAAX$$QEAV?$nvp@AEAV?$vector_nothrow@VStoredFailureInfo@wil@@@tip2@@@1@$$QEAV?$nvp@AEAV?$vector_nothrow@Utest_flag@tip2@@@tip2@@@1@@Z"]}
+{"@id":"?AddRef@?$CUseCountedObject@VCD3D12Resource@@@@UEAAKXZ","symbol_ids":["?AddRef@?$CUseCountedObject@VCD3D12Resource@@@@UEAAKXZ"]}
+{"@id":"?Completed@?$promise_base@Upromise_type@?$coroutine_traits@UIAsyncAction@Foundation@Windows@winrt@@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@experimental@std@@UIAsyncAction@Foundation@Windows@winrt@@X@impl@winrt@@QEAAXAEBUAsyncActionCompletedHandler@Foundation@Windows@3@@Z","symbol_ids":["?Completed@?$promise_base@Upromise_type@?$coroutine_traits@UIAsyncAction@Foundation@Windows@winrt@@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@experimental@std@@UIAsyncAction@Foundation@Windows@winrt@@X@impl@winrt@@QEAAXAEBUAsyncActionCompletedHandler@Foundation@Windows@3@@Z"]}
+{"@id":"?GetFrameStatistics@CDXGIOutput@@UEAAJPEAUDXGI_FRAME_STATISTICS@@@Z","symbol_ids":["?GetFrameStatistics@CDXGIOutput@@UEAAJPEAUDXGI_FRAME_STATISTICS@@@Z"]}
+{"@id":"?QueryInterfaceTest@@YA_NPEAUIUnknown@@AEBU_GUID@@@Z","symbol_ids":["?QueryInterfaceTest@@YA_NPEAUIUnknown@@AEBU_GUID@@@Z"]}
+{"@id":"?RecordLog@details@wil@@YAHJ@Z","symbol_ids":["?RecordLog@details@wil@@YAHJ@Z"]}
+{"@id":"?RestoreOriginalMode@CModule@@QEAAXXZ","symbol_ids":["?RestoreOriginalMode@CModule@@QEAAXXZ"]}
+{"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_DisplayBugBundle_2506@@@details@wil@@QEAA_NW4ReportingKind@3@@Z","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_DisplayBugBundle_2506@@@details@wil@@QEAA_NW4ReportingKind@3@@Z"]}
+{"@id":"__scrt_uninitialize_thread_safe_statics","symbol_ids":["__scrt_uninitialize_thread_safe_statics"]}
+{"@id":"`CDXGIAdapter::RegisterHardwareContentProtectionTeardownStatusEvent'::`1'::dtor$0","symbol_ids":["`CDXGIAdapter::RegisterHardwareContentProtectionTeardownStatusEvent'::`1'::dtor$0","`CDXGISwapChain::InitializeSwapChainCompositionState'::`1'::dtor$0","`CDXGISwapChain::RegisterSwapChainInGlobalModule'::`1'::dtor$0","`CLazyModule::ETWRundown'::`1'::dtor$3","`CModule::ClearAllDetours'::`1'::dtor$0","`CModule::ClearDetour'::`1'::dtor$0","`CModule::EnsureDetour'::`1'::dtor$0","`CheckDxgiDebugDll'::`1'::dtor$0","`DxDbSettingChangedCallbackHandler'::`1'::dtor$0","`StereoModuleData::IsStereoEnabledInternal'::`1'::dtor$0","`SubsequentConfigCallback'::`1'::dtor$0"]}
+{"@id":"`CLazyModule::CLazyModule'::`1'::dtor$1","symbol_ids":["`CLazyModule::CLazyModule'::`1'::dtor$1"]}
+{"@id":"`dynamic atexit destructor for 'g_DXGKernel''","symbol_ids":["`dynamic atexit destructor for 'g_DXGKernel''"]}

@@ -1,12 +1,12 @@
-{"@id":"sub_000031F0","symbol_ids":["sub_000031F0"]}
-{"@id":"sub_0000A224","symbol_ids":["sub_0000A224"]}
-{"@id":"sub_00026D28","symbol_ids":["sub_00026D28"]}
-{"@id":"sub_00045FAC","symbol_ids":["sub_00045FAC"]}
-{"@id":"sub_0005CD08","symbol_ids":["sub_0005CD08"]}
-{"@id":"sub_00078AA0","symbol_ids":["sub_00078AA0"]}
-{"@id":"sub_00082E70","symbol_ids":["sub_00082E70"]}
-{"@id":"sub_0008A6A4","symbol_ids":["sub_0008A6A4"]}
-{"@id":"sub_000A2D40","symbol_ids":["sub_000A2D40"]}
-{"@id":"sub_000A495C","symbol_ids":["sub_000A495C"]}
-{"@id":"sub_000A80D8","symbol_ids":["sub_000A80D8"]}
-{"@id":"sub_000B343C","symbol_ids":["sub_000B343C"]}
+{"@id":"<lambda_7f06873cfc7caffe38a265eafd58a136>::operator()<long (__cdecl*)(_D3DKMT_WAITFORVERTICALBLANKEVENT const *)>","symbol_ids":["<lambda_7f06873cfc7caffe38a265eafd58a136>::operator()<long (__cdecl*)(_D3DKMT_WAITFORVERTICALBLANKEVENT const *)>"]}
+{"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_OPENKEYEDMUTEX2 *)>","symbol_ids":["<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_OPENKEYEDMUTEX2 *)>"]}
+{"@id":"??$StretchScanline@$0BI@$0BI@@@YAXPEAEII0II@Z","symbol_ids":["??$StretchScanline@$0BI@$0BI@@@YAXPEAEII0II@Z"]}
+{"@id":"??4?$unique_refcntptr@UID3D11PixelShader@@$0A@@@QEAAPEAUID3D11PixelShader@@PEAU1@@Z","symbol_ids":["??4?$unique_refcntptr@UID3D11PixelShader@@$0A@@@QEAAPEAUID3D11PixelShader@@PEAU1@@Z","??4?$unique_refcntptr@UID3D11SamplerState@@$0A@@@QEAAPEAUID3D11SamplerState@@PEAU1@@Z","??4?$unique_refcntptr@UID3D11Texture2D@@$0A@@@QEAAPEAUID3D11Texture2D@@PEAU1@@Z","??4?$unique_refcntptr@UID3D11VertexShader@@$0A@@@QEAAPEAUID3D11VertexShader@@PEAU1@@Z"]}
+{"@id":"?CheckPowerState@CDXGIOutput@@QEAAJPEA_N@Z","symbol_ids":["?CheckPowerState@CDXGIOutput@@QEAAJPEA_N@Z"]}
+{"@id":"?DetermineOutputFormat@CHDRConverter@@AEAAJAEAU_LUID@@IPEAUIUnknown@@AEBW4DXGI_FORMAT@@AEBW4DXGI_COLOR_SPACE_TYPE@@AEAW44@AEAW45@@Z","symbol_ids":["?DetermineOutputFormat@CHDRConverter@@AEAAJAEAU_LUID@@IPEAUIUnknown@@AEBW4DXGI_FORMAT@@AEBW4DXGI_COLOR_SPACE_TYPE@@AEAW44@AEAW45@@Z"]}
+{"@id":"?QueryInterface@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@W7EAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@W7EAAJAEBU_GUID@@PEAPEAX@Z","?QueryInterface@?$CUseCountedObject@VCD3D12Resource@@@@W7EAAJAEBU_GUID@@PEAPEAX@Z"]}
+{"@id":"__imp_load_D3DKMTGetPostCompositionCaps","symbol_ids":["__imp_load_D3DKMTGetPostCompositionCaps"]}
+{"@id":"__imp_load_RoGetApartmentIdentifier","symbol_ids":["__imp_load_RoGetApartmentIdentifier"]}
+{"@id":"`CDXGISwapChain::RecreateWindowedBuffers'::`1'::dtor$0","symbol_ids":["`CDXGISwapChain::RecreateWindowedBuffers'::`1'::dtor$0"]}
+{"@id":"`FindOutputCounts'::`1'::dtor$0","symbol_ids":["`FindOutputCounts'::`1'::dtor$0"]}
+{"@id":"`dynamic initializer for 'IDHOT_CTRL_SNAPDESKTOP''","symbol_ids":["`dynamic initializer for 'IDHOT_CTRL_SNAPDESKTOP''"]}

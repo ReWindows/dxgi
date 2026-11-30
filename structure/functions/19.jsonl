@@ -1,19 +1,17 @@
-{"@id":"sub_00006D08","symbol_ids":["sub_00006D08"]}
-{"@id":"sub_0003F6D4","symbol_ids":["sub_0003F6D4"]}
-{"@id":"sub_0003FBC4","symbol_ids":["sub_0003FBC4"]}
-{"@id":"sub_000486EC","symbol_ids":["sub_000486EC"]}
-{"@id":"sub_00067120","symbol_ids":["sub_00067120"]}
-{"@id":"sub_000676BC","symbol_ids":["sub_000676BC"]}
-{"@id":"sub_0006D2E0","symbol_ids":["sub_0006D2E0"]}
-{"@id":"sub_00073A84","symbol_ids":["sub_00073A84"]}
-{"@id":"sub_00074BA0","symbol_ids":["sub_00074BA0"]}
-{"@id":"sub_0007C678","symbol_ids":["sub_0007C678"]}
-{"@id":"sub_000827D8","symbol_ids":["sub_000827D8"]}
-{"@id":"sub_00090B2C","symbol_ids":["sub_00090B2C"]}
-{"@id":"sub_0009C630","symbol_ids":["sub_0009C630"]}
-{"@id":"sub_000A9160","symbol_ids":["sub_000A9160"]}
-{"@id":"sub_000B09A0","symbol_ids":["sub_000B09A0"]}
-{"@id":"sub_000BD568","symbol_ids":["sub_000BD568"]}
-{"@id":"sub_000C3820","symbol_ids":["sub_000C3820"]}
-{"@id":"sub_000CCA64","symbol_ids":["sub_000CCA64"]}
-{"@id":"sub_000CF9D7","symbol_ids":["sub_000CF9D7"]}
+{"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_ACQUIREKEYEDMUTEX *)>","symbol_ids":["<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_ACQUIREKEYEDMUTEX *)>"]}
+{"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_CREATEKEYEDMUTEX *)>","symbol_ids":["<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_CREATEKEYEDMUTEX *)>"]}
+{"@id":"??$_Uninitialized_value_construct_n@V?$allocator@UDISPLAYCONFIG_PATH_INFO@@@std@@@std@@YAPEAUDISPLAYCONFIG_PATH_INFO@@PEAU1@_KAEAV?$allocator@UDISPLAYCONFIG_PATH_INFO@@@0@@Z","symbol_ids":["??$_Uninitialized_value_construct_n@V?$allocator@UDISPLAYCONFIG_PATH_INFO@@@std@@@std@@YAPEAUDISPLAYCONFIG_PATH_INFO@@PEAU1@_KAEAV?$allocator@UDISPLAYCONFIG_PATH_INFO@@@0@@Z"]}
+{"@id":"??1CETWEvent_IDXGIAdapter_GetDesc@@QEAA@XZ","symbol_ids":["??1CETWEvent_IDXGIAdapter_GetDesc@@QEAA@XZ"]}
+{"@id":"??1SafeHANDLE@@QEAA@XZ","symbol_ids":["??1SafeHANDLE@@QEAA@XZ"]}
+{"@id":"?AddAppCompatPolicy@@YAXPEBGPEBU_EVENT_DESCRIPTOR@@0@Z","symbol_ids":["?AddAppCompatPolicy@@YAXPEBGPEBU_EVENT_DESCRIPTOR@@0@Z"]}
+{"@id":"?New@?$CDXGIIUnknownNotifier@VCDXGISwapChain@@VCDXGIFactory@@@@SAPEAV1@PEAVCDXGISwapChain@@PEAVCDXGIFactory@@P6AX10@Z@Z","symbol_ids":["?New@?$CDXGIIUnknownNotifier@VCDXGISwapChain@@VCDXGIFactory@@@@SAPEAV1@PEAVCDXGISwapChain@@PEAVCDXGIFactory@@P6AX10@Z@Z"]}
+{"@id":"?Release@?$CComObject@VCDXGIOutputDuplication@@@ATL@@W7EAAKXZ","symbol_ids":["?Release@?$CComObject@VCDXGIOutputDuplication@@@ATL@@W7EAAKXZ"]}
+{"@id":"?Retrieve@CPrivateData@@QEBAXPEAX@Z","symbol_ids":["?Retrieve@CPrivateData@@QEBAXPEAX@Z"]}
+{"@id":"?get_local_iids@?$implements@Upromise_type@?$coroutine_traits@UIAsyncAction@Foundation@Windows@winrt@@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@experimental@std@@UIAsyncAction@Foundation@Windows@winrt@@UIAsyncInfo@678@@winrt@@UEBA?AU?$pair@IPEBUguid@winrt@@@std@@XZ","symbol_ids":["?get_local_iids@?$implements@Upromise_type@?$coroutine_traits@UIAsyncAction@Foundation@Windows@winrt@@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@experimental@std@@UIAsyncAction@Foundation@Windows@winrt@@UIAsyncInfo@678@@winrt@@UEBA?AU?$pair@IPEBUguid@winrt@@@std@@XZ"]}
+{"@id":"AslFileFreeAttributes","symbol_ids":["AslFileFreeAttributes"]}
+{"@id":"SdbpRemoveSDBLookupEntry","symbol_ids":["SdbpRemoveSDBLookupEntry"]}
+{"@id":"_Init_thread_header","symbol_ids":["_Init_thread_header"]}
+{"@id":"__scrt_dllmain_crt_thread_attach","symbol_ids":["__scrt_dllmain_crt_thread_attach"]}
+{"@id":"`<lambda_5ba781288c6404e3e8a0f12cc20d39a7>::operator()'::`1'::dtor$7","symbol_ids":["`<lambda_5ba781288c6404e3e8a0f12cc20d39a7>::operator()'::`1'::dtor$7"]}
+{"@id":"`CDXGIFactory::EnumAdapterImpl'::`1'::catch$10","symbol_ids":["`CDXGIFactory::EnumAdapterImpl'::`1'::catch$10"]}
+{"@id":"`CDXGISwapChain::EffectsInfo::WaitForIdle'::`1'::dtor$0","symbol_ids":["`CDXGISwapChain::EffectsInfo::WaitForIdle'::`1'::dtor$0"]}

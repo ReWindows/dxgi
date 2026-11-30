@@ -1,14 +1,17 @@
-{"@id":"sub_00045D8C","symbol_ids":["sub_00045D8C"]}
-{"@id":"sub_00054218","symbol_ids":["sub_00054218"]}
-{"@id":"sub_0005D250","symbol_ids":["sub_0005D250"]}
-{"@id":"sub_0006D480","symbol_ids":["sub_0006D480"]}
-{"@id":"sub_0006FC10","symbol_ids":["sub_0006FC10"]}
-{"@id":"sub_00074BF0","symbol_ids":["sub_00074BF0"]}
-{"@id":"sub_0007F1FC","symbol_ids":["sub_0007F1FC"]}
-{"@id":"sub_00082120","symbol_ids":["sub_00082120"]}
-{"@id":"sub_0008D53C","symbol_ids":["sub_0008D53C"]}
-{"@id":"sub_0008DD94","symbol_ids":["sub_0008DD94"]}
-{"@id":"sub_00097780","symbol_ids":["sub_00097780"]}
-{"@id":"sub_000AA9F4","symbol_ids":["sub_000AA9F4"]}
-{"@id":"sub_000B5790","symbol_ids":["sub_000B5790"]}
-{"@id":"sub_000BBAA0","symbol_ids":["sub_000BBAA0"]}
+{"@id":"<lambda_7f06873cfc7caffe38a265eafd58a136>::operator()<long (__cdecl*)(_D3DKMT_GETDISPLAYMODELIST *)>","symbol_ids":["<lambda_7f06873cfc7caffe38a265eafd58a136>::operator()<long (__cdecl*)(_D3DKMT_GETDISPLAYMODELIST *)>"]}
+{"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DDDI_GETRESOURCEPRESENTPRIVATEDRIVERDATA *)>","symbol_ids":["<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DDDI_GETRESOURCEPRESENTPRIVATEDRIVERDATA *)>"]}
+{"@id":"??0CSREffectDx12@@QEAA@_N@Z","symbol_ids":["??0CSREffectDx12@@QEAA@_N@Z"]}
+{"@id":"??1?$_Hash@V?$_Umap_traits@PEAUHWND__@@UDCompositionInfo@CLazyModule@@V?$_Uhash_compare@PEAUHWND__@@U?$hash@PEAUHWND__@@@std@@U?$equal_to@PEAUHWND__@@@3@@std@@V?$allocator@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@@5@$0A@@std@@@std@@QEAA@XZ","symbol_ids":["??1?$_Hash@V?$_Umap_traits@PEAUHWND__@@UDCompositionInfo@CLazyModule@@V?$_Uhash_compare@PEAUHWND__@@U?$hash@PEAUHWND__@@@std@@U?$equal_to@PEAUHWND__@@@3@@std@@V?$allocator@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@@5@$0A@@std@@@std@@QEAA@XZ"]}
+{"@id":"??_E_com_error@@UEAAPEAXI@Z","symbol_ids":["??_E_com_error@@UEAAPEAXI@Z","??_G_com_error@@UEAAPEAXI@Z"]}
+{"@id":"?CacheVariantInfo@CDSRProvider@SREffectRenderPassDx12@@IEAAJPEAUIDSRDevice@@@Z","symbol_ids":["?CacheVariantInfo@CDSRProvider@SREffectRenderPassDx12@@IEAAJPEAUIDSRDevice@@@Z"]}
+{"@id":"?CreateSwapChainImpl@CDXGIFactory@@IEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC_INTERNAL@@_NPEAVCDXGIOutput@@PEAUIDXGIResource@@AEBU_GUID@@PEAPEAX@Z","symbol_ids":["?CreateSwapChainImpl@CDXGIFactory@@IEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC_INTERNAL@@_NPEAVCDXGIOutput@@PEAUIDXGIResource@@AEBU_GUID@@PEAPEAX@Z"]}
+{"@id":"?EnumAdapterByLuid@CDXGIFactory@@UEAAJU_LUID@@AEBU_GUID@@PEAPEAX@Z","symbol_ids":["?EnumAdapterByLuid@CDXGIFactory@@UEAAJU_LUID@@AEBU_GUID@@PEAPEAX@Z"]}
+{"@id":"?GetFrontBufferRenderingCapability@CDXGISwapChainDWMLegacy@@UEAA?AW4DXGI_FRONT_BUFFER_RENDERING_CAPABILITY@@XZ","symbol_ids":["?GetFrontBufferRenderingCapability@CDXGISwapChainDWMLegacy@@UEAA?AW4DXGI_FRONT_BUFFER_RENDERING_CAPABILITY@@XZ"]}
+{"@id":"?PreferPhysicallyContiguous@CDXGIOutput@@QEAA_NXZ","symbol_ids":["?PreferPhysicallyContiguous@CDXGIOutput@@QEAA_NXZ"]}
+{"@id":"?RecordWnfUsageIndex@details_abi@wil@@YAXPEBU__WIL__WNF_STATE_NAME@@_KAEBVRawUsageIndex@12@@Z","symbol_ids":["?RecordWnfUsageIndex@details_abi@wil@@YAXPEBU__WIL__WNF_STATE_NAME@@_KAEBVRawUsageIndex@12@@Z"]}
+{"@id":"?TakeOwnershipImpl@CDXGIOutput@@QEAAJPEAUIUnknown@@PEAVCDXGISwapChain@@W4Ownership@1@H@Z","symbol_ids":["?TakeOwnershipImpl@CDXGIOutput@@QEAAJPEAUIUnknown@@PEAVCDXGISwapChain@@W4Ownership@1@H@Z"]}
+{"@id":"?UnOrderedPresent@CDXGIIndirectSwapChain@@UEAAJPEAUIDXGIResource@@IPEAX1_K@Z","symbol_ids":["?UnOrderedPresent@CDXGIIndirectSwapChain@@UEAAJPEAUIDXGIResource@@IPEAX1_K@Z"]}
+{"@id":"?UpgradeSwapEffect@@YA?AW4DXGI_SWAP_EFFECT@@_NAEBUDXGI_SWAP_CHAIN_DESC_INTERNAL@@V?$CComPtr@VCDXGIAdapter@@@ATL@@@Z","symbol_ids":["?UpgradeSwapEffect@@YA?AW4DXGI_SWAP_EFFECT@@_NAEBUDXGI_SWAP_CHAIN_DESC_INTERNAL@@V?$CComPtr@VCDXGIAdapter@@@ATL@@@Z"]}
+{"@id":"McGenEventWrite_EtwEventWriteTransfer","symbol_ids":["McGenEventWrite_EtwEventWriteTransfer"]}
+{"@id":"SdbpCreateSearchPathPartsFromPath","symbol_ids":["SdbpCreateSearchPathPartsFromPath"]}
+{"@id":"`CDXGIFactory::GetListOfNotPresentingFullscreenSwapChains'::`1'::catch$3","symbol_ids":["`CDXGIFactory::GetListOfNotPresentingFullscreenSwapChains'::`1'::catch$3"]}

@@ -1,14 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":287300,"/size":662,"@id":"sub_00046244"}
-{"/cfg_edges":[],"/instructions":[],"/rva":310784,"/size":98,"@id":"sub_0004BE00"}
-{"/cfg_edges":[],"/instructions":[],"/rva":363388,"/size":30,"@id":"sub_00058B7C"}
-{"/cfg_edges":[],"/instructions":[],"/rva":436004,"/size":120,"@id":"sub_0006A724"}
-{"/cfg_edges":[],"/instructions":[],"/rva":438624,"/size":54,"@id":"sub_0006B160"}
-{"/cfg_edges":[],"/instructions":[],"/rva":441876,"/size":8,"@id":"sub_0006BE14"}
-{"/cfg_edges":[],"/instructions":[],"/rva":464747,"/size":119,"@id":"sub_0007176B"}
-{"/cfg_edges":[],"/instructions":[],"/rva":490300,"/size":485,"@id":"sub_00077B3C"}
-{"/cfg_edges":[],"/instructions":[],"/rva":540688,"/size":27,"@id":"sub_00084010"}
-{"/cfg_edges":[],"/instructions":[],"/rva":614368,"/size":12,"@id":"sub_00095FE0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":620448,"/size":12,"@id":"sub_000977A0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":718144,"/size":204,"@id":"sub_000AF540"}
-{"/cfg_edges":[],"/instructions":[],"/rva":854930,"/size":80,"@id":"sub_000D0B92"}
-{"/cfg_edges":[],"/instructions":[],"/rva":858841,"/size":158,"@id":"sub_000D1AD9"}
+{"/cfg_edges":[],"/instructions":[],"/rva":249248,"/size":288,"@id":"??$_Resize_reallocate@U_Value_init_tag@std@@@?$vector@EV?$allocator@E@std@@@std@@AEAAX_KAEBU_Value_init_tag@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":472100,"/size":72,"@id":"??1any@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":533800,"/size":12,"@id":"??1hresult_access_denied@winrt@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":630160,"/size":60,"@id":"??_E?$TComObject@VCD3D12Device@@@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":694392,"/size":128,"@id":"?RegDWORD@@YA_NPEAUHKEY__@@PEBDPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":815536,"/size":80,"@id":"AslRegistryOpenKey_UStr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":236872,"/size":108,"@id":"ScopeExit<<lambda_79ce777087515479c6e1a642acdc8fa0> >::~ScopeExit<<lambda_79ce777087515479c6e1a642acdc8fa0> >"}
+{"/cfg_edges":[],"/instructions":[],"/rva":845245,"/size":12,"@id":"`CDXGISwapChain::ScenarioEnterOrLeaveFullscreen'::`1'::dtor$8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":853004,"/size":12,"@id":"`CModule::IsPresentEffectsBlocked'::`1'::dtor$2"}

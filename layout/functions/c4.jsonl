@@ -1,16 +1,23 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":68424,"/size":308,"@id":"sub_00010B48"}
-{"/cfg_edges":[],"/instructions":[],"/rva":166144,"/size":149,"@id":"sub_00028900"}
-{"/cfg_edges":[],"/instructions":[],"/rva":244208,"/size":551,"@id":"sub_0003B9F0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":259052,"/size":101,"@id":"sub_0003F3EC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":268580,"/size":325,"@id":"sub_00041924"}
-{"/cfg_edges":[],"/instructions":[],"/rva":312428,"/size":50,"@id":"sub_0004C46C"}
-{"/cfg_edges":[],"/instructions":[],"/rva":370832,"/size":180,"@id":"sub_0005A890"}
-{"/cfg_edges":[],"/instructions":[],"/rva":430652,"/size":54,"@id":"sub_0006923C"}
-{"/cfg_edges":[],"/instructions":[],"/rva":447736,"/size":6,"@id":"sub_0006D4F8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":467748,"/size":119,"@id":"sub_00072324"}
-{"/cfg_edges":[],"/instructions":[],"/rva":536300,"/size":635,"@id":"sub_00082EEC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":561176,"/size":700,"@id":"sub_00089018"}
-{"/cfg_edges":[],"/instructions":[],"/rva":563008,"/size":34,"@id":"sub_00089740"}
-{"/cfg_edges":[],"/instructions":[],"/rva":680716,"/size":58,"@id":"sub_000A630C"}
-{"/cfg_edges":[],"/instructions":[],"/rva":852651,"/size":43,"@id":"sub_000D02AB"}
-{"/cfg_edges":[],"/instructions":[],"/rva":856071,"/size":40,"@id":"sub_000D1007"}
+{"/cfg_edges":[],"/instructions":[],"/rva":301988,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_QUERYRESOURCEINFO *)>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":297788,"/size":145,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_SETCONTEXTINPROCESSSCHEDULINGPRIORITY const *)>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":499252,"/size":260,"@id":"??$StretchScanline@$0FI@$0FJ@@@YAXPEAEII0II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35924,"/size":44,"@id":"??$_Freenode@V?$allocator@U?$_List_node@UNotificationRecord@NotificationRegistry@@PEAX@std@@@std@@@?$_List_node@UNotificationRecord@NotificationRegistry@@PEAX@std@@SAXAEAV?$allocator@U?$_List_node@UNotificationRecord@NotificationRegistry@@PEAX@std@@@1@PEAU01@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207396,"/size":52,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAF@@@VNoOp@@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@@@@@YAII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":248580,"/size":108,"@id":"??1CETWEvent_IDXGISwapChain_SetFullscreenState@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":766316,"/size":40,"@id":"??1_Reallocation_guard@?$vector@USRVariantInfo@SREffectRenderPassDx12@@V?$allocator@USRVariantInfo@SREffectRenderPassDx12@@@std@@@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":593072,"/size":32,"@id":"?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WPA@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":550208,"/size":136,"@id":"?GetEffectsConfig@CModule@@QEAA?AUDXGI_EFFECT_CONFIG@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":676876,"/size":64,"@id":"?LogCreateSwapChainDWMEvent@CDXGITelemetryHelper@@QEAAXPEAVCDXGIAdapter@@PEAUIUnknown@@PEBUDXGI_SWAP_CHAIN_DESC_INTERNAL@@PEAPEAUIDXGISwapChainDWM@@J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":559492,"/size":420,"@id":"?LogEffectCreationTelemetryHelper@@YAXAEBU_LUID@@AEBUDXGI_EFFECT_DESC@@QEAX_K23AEAUSysConfigTelemetryInfo@@J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":356188,"/size":252,"@id":"?QueryDxgGameConfigStore@@YA?AUDxgGameConfig@@PEAUIGameConfigStore@ExecutionModel@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":616016,"/size":32,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WMA@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197456,"/size":268,"@id":"?SetRotation@CDXGISwapChain@@UEAAJW4DXGI_MODE_ROTATION@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":694640,"/size":36,"@id":"?WaitCallback@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_WAIT@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":649748,"/size":160,"@id":"?clear@?$vector_nothrow@VStoredFailureInfo@wil@@@tip2@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":452928,"/size":192,"@id":"DetourCodeFromPointer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":834364,"/size":52,"@id":"Feature_EnsureVerBlockCanHoldFixedInfo__private_IsEnabledDeviceUsageNoInline"}
+{"/cfg_edges":[],"/instructions":[],"/rva":701808,"/size":256,"@id":"SdbpCheckContainment"}
+{"/cfg_edges":[],"/instructions":[],"/rva":458951,"/size":18,"@id":"__imp_load_EnumDisplayMonitors"}
+{"/cfg_edges":[],"/instructions":[],"/rva":855188,"/size":12,"@id":"`CDXGIFactory::ApplyDynamicSwitchPreference'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":840196,"/size":12,"@id":"`CDXGIFactory::FinalConstruct'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":380976,"/size":12,"@id":"`dynamic initializer for 'g_CompatStringCache''"}

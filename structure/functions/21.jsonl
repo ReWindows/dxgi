@@ -1,16 +1,15 @@
-{"@id":"sub_00001314","symbol_ids":["sub_00001314"]}
-{"@id":"sub_00005C10","symbol_ids":["sub_00005C10"]}
-{"@id":"sub_0000CCB8","symbol_ids":["sub_0000CCB8"]}
-{"@id":"sub_0000ED34","symbol_ids":["sub_0000ED34"]}
-{"@id":"sub_00015D70","symbol_ids":["sub_00015D70"]}
-{"@id":"sub_0002E3C0","symbol_ids":["sub_0002E3C0"]}
-{"@id":"sub_0003E44C","symbol_ids":["sub_0003E44C"]}
-{"@id":"sub_000539C8","symbol_ids":["sub_000539C8"]}
-{"@id":"sub_0008ACD4","symbol_ids":["sub_0008ACD4"]}
-{"@id":"sub_0009DCB8","symbol_ids":["sub_0009DCB8"]}
-{"@id":"sub_0009E630","symbol_ids":["sub_0009E630"]}
-{"@id":"sub_000A1BC0","symbol_ids":["sub_000A1BC0"]}
-{"@id":"sub_000A9C48","symbol_ids":["sub_000A9C48"]}
-{"@id":"sub_000B270C","symbol_ids":["sub_000B270C"]}
-{"@id":"sub_000B9814","symbol_ids":["sub_000B9814"]}
-{"@id":"sub_000BC4F0","symbol_ids":["sub_000BC4F0"]}
+{"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_SETQUEUEDLIMIT const *)>","symbol_ids":["<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_SETQUEUEDLIMIT const *)>"]}
+{"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAHAAAO@@@V?$Valid@$0IIHKAAAB@@@VNoOp@@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@@@VDXGIContractHrBase@@@@QEAAJXZ","symbol_ids":["??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAHAAAO@@@V?$Valid@$0IIHKAAAB@@@VNoOp@@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@@@VDXGIContractHrBase@@@@QEAAJXZ"]}
+{"@id":"?AcquireBuffer12@CDXGIIndirectSwapChain@@UEAAJPEAIPEAPEAUID3D12Resource@@PEAPEAUID3D12Fence@@PEA_K3@Z","symbol_ids":["?AcquireBuffer12@CDXGIIndirectSwapChain@@UEAAJPEAIPEAPEAUID3D12Resource@@PEAPEAUID3D12Fence@@PEA_K3@Z"]}
+{"@id":"?CreateInstance@?$CComCreator@V?$CComCachedTearOffObject@VCDXGISwapChainDWMLegacy@@@ATL@@@ATL@@SAJPEAXAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?CreateInstance@?$CComCreator@V?$CComCachedTearOffObject@VCDXGISwapChainDWMLegacy@@@ATL@@@ATL@@SAJPEAXAEBU_GUID@@PEAPEAX@Z"]}
+{"@id":"?FormatExists@CD3D11FormatHelper@@SA_NW4DXGI_FORMAT@@W4D3D_FEATURE_LEVEL@@W4eExtendedFormatFeatures@1@@Z","symbol_ids":["?FormatExists@CD3D11FormatHelper@@SA_NW4DXGI_FORMAT@@W4D3D_FEATURE_LEVEL@@W4eExtendedFormatFeatures@1@@Z"]}
+{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_AutoSR_2511D@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_AutoSR_2511D@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
+{"@id":"?MarkPresent@CD3D12Device@@QEAAXPEBUDXGI_PRESENTSURFACE@@IPEBU_D3DKMT_PRESENT@@@Z","symbol_ids":["?MarkPresent@CD3D12Device@@QEAAXPEBUDXGI_PRESENTSURFACE@@IPEBU_D3DKMT_PRESENT@@@Z"]}
+{"@id":"?QueryInterface@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WKI@EAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WKI@EAAJAEBU_GUID@@PEAPEAX@Z"]}
+{"@id":"?RemoveOutput@CDXGIAdapter@@QEAAXPEAVCDXGIOutput@@@Z","symbol_ids":["?RemoveOutput@CDXGIAdapter@@QEAAXPEAVCDXGIOutput@@@Z"]}
+{"@id":"?_Check_grow_by_1@?$_Tree@V?$_Tmap_traits@K_NU?$less@K@std@@V?$allocator@U?$pair@$$CBK_N@std@@@2@$0A@@std@@@std@@IEAAXXZ","symbol_ids":["?_Check_grow_by_1@?$_Tree@V?$_Tmap_traits@K_NU?$less@K@std@@V?$allocator@U?$pair@$$CBK_N@std@@@2@$0A@@std@@@std@@IEAAXXZ"]}
+{"@id":"`CLazyModule::DCompositionInfo::SetSwapChain'::`1'::dtor$2","symbol_ids":["`CLazyModule::DCompositionInfo::SetSwapChain'::`1'::dtor$2","`CLazyModule::DCompositionInfo::UpdateComposition'::`1'::dtor$4","`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$4"]}
+{"@id":"`SREffectRenderPassDx12::CDSRProvider::GetDSRDevice'::`1'::dtor$3","symbol_ids":["`SREffectRenderPassDx12::CDSRProvider::GetDSRDevice'::`1'::dtor$3","`StereoModuleData::EvalAvailability'::`1'::dtor$1"]}
+{"@id":"`dynamic atexit destructor for 'g_Telemetry''","symbol_ids":["`dynamic atexit destructor for 'g_Telemetry''"]}
+{"@id":"`std::map<HWND__ *,bool,std::less<HWND__ *>,std::allocator<std::pair<HWND__ * const,bool> > >::_Try_emplace<HWND__ * const &>'::`1'::dtor$2","symbol_ids":["`std::map<HWND__ *,bool,std::less<HWND__ *>,std::allocator<std::pair<HWND__ * const,bool> > >::_Try_emplace<HWND__ * const &>'::`1'::dtor$2"]}
+{"@id":"initialize_msvcrt_compatibility","symbol_ids":["initialize_msvcrt_compatibility"]}

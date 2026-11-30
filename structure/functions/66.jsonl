@@ -1,18 +1,23 @@
-{"@id":"sub_00008C48","symbol_ids":["sub_00008C48"]}
-{"@id":"sub_0004C420","symbol_ids":["sub_0004C420"]}
-{"@id":"sub_000529F4","symbol_ids":["sub_000529F4"]}
-{"@id":"sub_0005D1F0","symbol_ids":["sub_0005D1F0"]}
-{"@id":"sub_0007099A","symbol_ids":["sub_0007099A"]}
-{"@id":"sub_00072513","symbol_ids":["sub_00072513"]}
-{"@id":"sub_00074AC0","symbol_ids":["sub_00074AC0"]}
-{"@id":"sub_00086388","symbol_ids":["sub_00086388"]}
-{"@id":"sub_00089C40","symbol_ids":["sub_00089C40"]}
-{"@id":"sub_0009D550","symbol_ids":["sub_0009D550"]}
-{"@id":"sub_000AB818","symbol_ids":["sub_000AB818"]}
-{"@id":"sub_000AF0C4","symbol_ids":["sub_000AF0C4"]}
-{"@id":"sub_000B23B0","symbol_ids":["sub_000B23B0"]}
-{"@id":"sub_000B5260","symbol_ids":["sub_000B5260"]}
-{"@id":"sub_000C77EC","symbol_ids":["sub_000C77EC"]}
-{"@id":"sub_000CB7D4","symbol_ids":["sub_000CB7D4"]}
-{"@id":"sub_000CCC48","symbol_ids":["sub_000CCC48"]}
-{"@id":"sub_000D1630","symbol_ids":["sub_000D1630"]}
+{"@id":"??$?0V?$tuple@AEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@std@@V?$tuple@$$V@1@$0A@$$Z$S@?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V?$vector@KV?$allocator@K@std@@@2@@std@@AEAA@AEAV?$tuple@AEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@1@AEAV?$tuple@$$V@1@U?$integer_sequence@_K$0A@@1@U?$integer_sequence@_K$S@1@@Z","symbol_ids":["??$?0V?$tuple@AEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@std@@V?$tuple@$$V@1@$0A@$$Z$S@?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V?$vector@KV?$allocator@K@std@@@2@@std@@AEAA@AEAV?$tuple@AEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@1@AEAV?$tuple@$$V@1@U?$integer_sequence@_K$0A@@1@U?$integer_sequence@_K$S@1@@Z"]}
+{"@id":"??$Sample@$0FI@@@YAXPEAEPEAM@Z","symbol_ids":["??$Sample@$0FI@@@YAXPEAEPEAM@Z"]}
+{"@id":"??$_Emplace_reallocate@AEBUapartment_context@winrt@@@?$vector@Uapartment_context@winrt@@V?$allocator@Uapartment_context@winrt@@@std@@@std@@AEAAPEAUapartment_context@winrt@@QEAU23@AEBU23@@Z","symbol_ids":["??$_Emplace_reallocate@AEBUapartment_context@winrt@@@?$vector@Uapartment_context@winrt@@V?$allocator@Uapartment_context@winrt@@@std@@@std@@AEAAPEAUapartment_context@winrt@@QEAU23@AEBU23@@Z"]}
+{"@id":"??0CETWEvent_IDXGISwapChain_SetFullscreenState@@QEAA@PEAXHPEAUIDXGIOutput@@@Z","symbol_ids":["??0CETWEvent_IDXGISwapChain_SetFullscreenState@@QEAA@PEAXHPEAUIDXGIOutput@@@Z"]}
+{"@id":"??1DCompositionSprite@CLazyModule@@QEAA@XZ","symbol_ids":["??1DCompositionSprite@CLazyModule@@QEAA@XZ"]}
+{"@id":"??__C@YAXPEAX0_K1P6AX00@ZP6AX0@Z@Z","symbol_ids":["??__C@YAXPEAX0_K1P6AX00@ZP6AX0@Z@Z"]}
+{"@id":"?CheckMultiplaneOverlaySupportInternal@CDXGISwapChain@@QEAAJPEAUIDXGIDeviceInternal3@@IPEBUDXGI_CHECK_MULTIPLANEOVERLAYSUPPORT_PLANE_INFO@@PEAH22@Z","symbol_ids":["?CheckMultiplaneOverlaySupportInternal@CDXGISwapChain@@QEAAJPEAUIDXGIDeviceInternal3@@IPEBUDXGI_CHECK_MULTIPLANEOVERLAYSUPPORT_PLANE_INFO@@PEAH22@Z"]}
+{"@id":"?GetPrivateData@CDXGISwapChain@@WKI@EAAJAEBU_GUID@@PEAIPEAX@Z","symbol_ids":["?GetPrivateData@CDXGISwapChain@@WKI@EAAJAEBU_GUID@@PEAIPEAX@Z"]}
+{"@id":"?IsRemoteXddmOutput@CDXGIOutput@@QEAA_NXZ","symbol_ids":["?IsRemoteXddmOutput@CDXGIOutput@@QEAA_NXZ"]}
+{"@id":"?LoadEffects@CModule@@QEAAJPEBG@Z","symbol_ids":["?LoadEffects@CModule@@QEAAJPEBG@Z"]}
+{"@id":"?NumOutputs@CDXGIAdapter@@QEAAII@Z","symbol_ids":["?NumOutputs@CDXGIAdapter@@QEAAII@Z"]}
+{"@id":"?Release@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WNA@EAAKXZ","symbol_ids":["?Release@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WNA@EAAKXZ"]}
+{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_DisplayBugBundle_2508@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_DisplayBugBundle_2508@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
+{"@id":"?ResultStringSize@details@wil@@YA_KPEBD@Z","symbol_ids":["?ResultStringSize@details@wil@@YA_KPEBD@Z"]}
+{"@id":"McTemplateU0pqqqqqq_EtwEventWriteTransfer","symbol_ids":["McTemplateU0pqqqqqq_EtwEventWriteTransfer"]}
+{"@id":"ScopeExit<<lambda_cb495fc412b160a1037eb8bc6b3a731b> >::~ScopeExit<<lambda_cb495fc412b160a1037eb8bc6b3a731b> >","symbol_ids":["ScopeExit<<lambda_cb495fc412b160a1037eb8bc6b3a731b> >::~ScopeExit<<lambda_cb495fc412b160a1037eb8bc6b3a731b> >"]}
+{"@id":"__imp_load_EnumDisplayDevicesW","symbol_ids":["__imp_load_EnumDisplayDevicesW"]}
+{"@id":"__scrt_get_dyn_tls_init_callback","symbol_ids":["__scrt_get_dyn_tls_init_callback"]}
+{"@id":"`CD3D12Device::GetCaps'::`1'::dtor$1","symbol_ids":["`CD3D12Device::GetCaps'::`1'::dtor$1"]}
+{"@id":"`CDXGISwapChain::CPrepWin32Sentinel::~CPrepWin32Sentinel'::`1'::catch$2","symbol_ids":["`CDXGISwapChain::CPrepWin32Sentinel::~CPrepWin32Sentinel'::`1'::catch$2"]}
+{"@id":"`std::_Hash<std::_Umap_traits<SGuid,CPrivateData,std::_Uhash_compare<SGuid,std::hash<SGuid>,std::equal_to<SGuid> >,std::allocator<std::pair<SGuid const ,CPrivateData> >,0> >::emplace<std::pair<_GUID,CPrivateData> >'::`1'::dtor$1","symbol_ids":["`std::_Hash<std::_Umap_traits<SGuid,CPrivateData,std::_Uhash_compare<SGuid,std::hash<SGuid>,std::equal_to<SGuid> >,std::allocator<std::pair<SGuid const ,CPrivateData> >,0> >::emplace<std::pair<_GUID,CPrivateData> >'::`1'::dtor$1"]}
+{"@id":"`std::_Hash<std::_Umap_traits<wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *,std::any,std::_Uhash_compare<wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *,std::hash<wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *>,std::equal_to<wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *> >,std::allocator<std::pair<wil::details::apartment_variable_base<1,wil::apartment_variable_platform> * const,std::any> >,0> >::emplace<std::pair<wil::details::apartment_variable_base<1,wil::apartment_variable_platform> * const,std::any> >'::`1'::dtor$1","symbol_ids":["`std::_Hash<std::_Umap_traits<wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *,std::any,std::_Uhash_compare<wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *,std::hash<wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *>,std::equal_to<wil::details::apartment_variable_base<1,wil::apartment_variable_platform> *> >,std::allocator<std::pair<wil::details::apartment_variable_base<1,wil::apartment_variable_platform> * const,std::any> >,0> >::emplace<std::pair<wil::details::apartment_variable_base<1,wil::apartment_variable_platform> * const,std::any> >'::`1'::dtor$1"]}
+{"@id":"std::transform<std::_String_iterator<std::_String_val<std::_Simple_types<unsigned short> > >,std::_String_iterator<std::_String_val<std::_Simple_types<unsigned short> > >,<lambda_17620d1a0258e654013ea8133b7d9f8e> >","symbol_ids":["std::transform<std::_String_iterator<std::_String_val<std::_Simple_types<unsigned short> > >,std::_String_iterator<std::_String_val<std::_Simple_types<unsigned short> > >,<lambda_17620d1a0258e654013ea8133b7d9f8e> >","std::transform<std::_String_iterator<std::_String_val<std::_Simple_types<unsigned short> > >,std::_String_iterator<std::_String_val<std::_Simple_types<unsigned short> > >,<lambda_8fdabccc2b78180c6007a08a3e58dd44> >"]}
