@@ -16,7 +16,7 @@
 {"/rva":35296,"/size":0,"/vaddr":6442486240,"@id":"?WilApi_RecordFeatureUsage@details@wil@@YAXIIIPEBD@Z"}
 {"/rva":724720,"/size":0,"/vaddr":6443175664,"@id":"IDXGIOutput_GetDisplayModeList_Start"}
 {"/rva":566352,"/size":708,"/vaddr":6443017296,"@id":"SdbOpenDatabaseEx"}
-{"/rva":838108,"/size":0,"/vaddr":6443289052,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-version-l1-1-0"}
+{"/rva":838124,"/size":0,"/vaddr":6443289068,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-version-l1-1-0"}
 {"/rva":898344,"/size":0,"/vaddr":6443349288,"@id":"__imp_ChangeDisplaySettingsExW"}
 {"/rva":897216,"/size":0,"/vaddr":6443348160,"@id":"__imp_D3DKMTGetPostCompositionCaps"}
 {"/rva":168358,"/size":18,"/vaddr":6442619302,"@id":"__imp_load_GetWindowDisplayAffinity"}

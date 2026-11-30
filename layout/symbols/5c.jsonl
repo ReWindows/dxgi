@@ -23,7 +23,7 @@
 {"/procedure_size":59,"/rva":210264,"/size":59,"/vaddr":6442661208,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2147942487>,Valid<2147942414>,Valid<2289696770>,Valid<2289696802>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,`CDXGIAdapter::EnumOutputs2'::`2'::SAPIETWHelper>::operator="}
 {"/rva":699944,"/size":0,"/vaddr":6443150888,"@id":"IDXGISwapChain_GetBuffer_Stop"}
 {"/rva":897264,"/size":0,"/vaddr":6443348208,"@id":"__imp_D3DKMTSetProperties"}
-{"/rva":774656,"/size":0,"/vaddr":6443225600,"@id":"__real@5f000000"}
+{"/rva":774680,"/size":0,"/vaddr":6443225624,"@id":"__real@5f000000"}
 {"/rva":697680,"/size":0,"/vaddr":6443148624,"@id":"__sz_ext_ms_win_ntuser_keyboard_l1_1_0_dll"}
 {"/procedure_size":43,"/rva":532310,"/size":43,"/vaddr":6442983254,"@id":"`CD3D12Device::Convert'::`1'::catch$1"}
 {"/rva":183584,"/size":12,"/vaddr":6442634528,"@id":"memchr"}

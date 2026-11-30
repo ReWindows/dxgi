@@ -32,5 +32,5 @@
 {"/procedure_size":33,"/rva":196320,"/size":33,"/vaddr":6442647264,"@id":"`ATL::CComObject<CDXGIAdapter>::CreateInstance'::`1'::dtor$0"}
 {"/procedure_size":12,"/rva":501538,"/size":12,"/vaddr":6442952482,"@id":"`NotificationRegistry::RegisterWindowMessageA'::`1'::dtor$0"}
 {"/procedure_size":48,"/rva":444004,"/size":48,"/vaddr":6442894948,"@id":"wil::details::lambda_call<<lambda_935c178b36fb44754034cb3e78593c84> >::~lambda_call<<lambda_935c178b36fb44754034cb3e78593c84> >"}
-{"/rva":831840,"/size":0,"/vaddr":6443282784,"@id":"api-ms-win-gdi-dpiinfo-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":831856,"/size":0,"/vaddr":6443282800,"@id":"api-ms-win-gdi-dpiinfo-l1-1-0_NULL_THUNK_DATA_DLN"}
 {"/rva":897800,"/size":0,"/vaddr":6443348744,"@id":"ext-ms-win-ntuser-misc-l1-2-0_NULL_THUNK_DATA_DLA"}

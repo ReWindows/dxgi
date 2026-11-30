@@ -5,8 +5,8 @@
 {"/rva":605380,"/size":44,"/vaddr":6443056324,"@id":"??4?$unique_refcntptr@UID3D11SamplerState@@$0A@@@QEAAPEAUID3D11SamplerState@@PEAU1@@Z"}
 {"/rva":734144,"/size":0,"/vaddr":6443185088,"@id":"??_C@_0BO@ELPFNPMC@D3DKMTGetSetSwapChainMetadata@"}
 {"/rva":691808,"/size":0,"/vaddr":6443142752,"@id":"??_C@_0CJ@KHNLDFLN@D3DKMTSignalSynchronizationObje@"}
-{"/rva":770640,"/size":0,"/vaddr":6443221584,"@id":"??_C@_0CK@CHCIOBLK@AslpFileGetChecksumAttributes?5f@"}
-{"/rva":770496,"/size":0,"/vaddr":6443221440,"@id":"??_C@_0CP@DAOJOCEB@AslpFileGetFileKindDetailAttrib@"}
+{"/rva":770696,"/size":0,"/vaddr":6443221640,"@id":"??_C@_0CK@CHCIOBLK@AslpFileGetChecksumAttributes?5f@"}
+{"/rva":770456,"/size":0,"/vaddr":6443221400,"@id":"??_C@_0CP@DAOJOCEB@AslpFileGetFileKindDetailAttrib@"}
 {"/rva":766912,"/size":0,"/vaddr":6443217856,"@id":"??_C@_0EC@GIBODBFB@AslpPathWildcardAllocMatchNode?5@"}
 {"/rva":692400,"/size":0,"/vaddr":6443143344,"@id":"??_C@_0O@BKMDNGIM@WilStaging_02@"}
 {"/rva":461800,"/size":450,"/vaddr":6442912744,"@id":"?GetContainedOutputHwnd@@YAJPEAUHWND__@@AEBV?$CComPtr@VCDXGIFactory@@@ATL@@PEAVCDXGIAdapter@@PEAPEAUIDXGIOutput@@@Z"}
@@ -27,9 +27,9 @@
 {"/procedure_size":1332,"/rva":60048,"/size":1332,"/vaddr":6442510992,"@id":"CDXGIFactory::FinalRelease"}
 {"/procedure_size":346,"/rva":49784,"/size":346,"/vaddr":6442500728,"@id":"CLazyModule::~CLazyModule"}
 {"/rva":497244,"/size":464,"/vaddr":6442948188,"@id":"McTemplateU0ppqqqqqqqqqqqqqqqqq_EtwEventWriteTransfer"}
-{"/rva":838268,"/size":0,"/vaddr":6443289212,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-psapi-l1-1-0"}
+{"/rva":838284,"/size":0,"/vaddr":6443289228,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-psapi-l1-1-0"}
 {"/rva":682288,"/size":0,"/vaddr":6443133232,"@id":"__imp__register_onexit_function"}
 {"/procedure_size":16,"/rva":193723,"/size":16,"/vaddr":6442644667,"@id":"`std::_Hash<std::_Umap_traits<SGuid,CPrivateData,std::_Uhash_compare<SGuid,std::hash<SGuid>,std::equal_to<SGuid> >,std::allocator<std::pair<SGuid const ,CPrivateData> >,0> >::_Hash<std::_Umap_traits<SGuid,CPrivateData,std::_Uhash_compare<SGuid,std::hash<SGuid>,std::equal_to<SGuid> >,std::allocator<std::pair<SGuid const ,CPrivateData> >,0> >'::`1'::dtor$0"}
 {"/rva":861656,"/size":0,"/vaddr":6443312600,"@id":"g_pfnResultLoggingCallback"}
 {"/rva":681608,"/size":0,"/vaddr":6443132552,"@id":"api-ms-win-core-processthreads-l1-1-1_NULL_THUNK_DATA"}
-{"/rva":831872,"/size":0,"/vaddr":6443282816,"@id":"api-ms-win-rtcore-ntuser-synch-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":831888,"/size":0,"/vaddr":6443282832,"@id":"api-ms-win-rtcore-ntuser-synch-l1-1-0_NULL_THUNK_DATA_DLN"}

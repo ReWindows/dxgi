@@ -24,7 +24,7 @@
 {"/procedure_size":517,"/rva":61472,"/size":517,"/vaddr":6442512416,"@id":"CModule::InitBufferUpgradeEligibility"}
 {"/rva":725200,"/size":0,"/vaddr":6443176144,"@id":"IDXGISwapChainPartner_GetSourceRect_Stop"}
 {"/rva":571280,"/size":384,"/vaddr":6443022224,"@id":"SdbpGetPathCustomSdbPreRS3"}
-{"/rva":829624,"/size":0,"/vaddr":6443280568,"@id":"_CTA3?AVbad_array_new_length@std@@"}
+{"/rva":829640,"/size":0,"/vaddr":6443280584,"@id":"_CTA3?AVbad_array_new_length@std@@"}
 {"/rva":682184,"/size":0,"/vaddr":6443133128,"@id":"__imp_EncodePointer"}
 {"/rva":166536,"/size":0,"/vaddr":6442617480,"@id":"__tailMerge_ext_ms_win_gdi_draw_l1_1_0_dll"}
 {"/rva":173436,"/size":0,"/vaddr":6442624380,"@id":"__vcrt_thread_attach"}

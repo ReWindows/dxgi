@@ -33,5 +33,5 @@
 {"/procedure_size":19,"/rva":198505,"/size":19,"/vaddr":6442649449,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$6"}
 {"/procedure_size":12,"/rva":460489,"/size":12,"/vaddr":6442911433,"@id":"`CDXGISwapChain::FlipHybridPrimary'::`1'::dtor$0"}
 {"/procedure_size":114,"/rva":4320,"/size":114,"/vaddr":6442455264,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeStagingHeaderInternalApi''"}
-{"/rva":832104,"/size":0,"/vaddr":6443283048,"@id":"ext-ms-win-dx-dxdbhelper-l1-1-1_NULL_THUNK_DATA_DLN"}
-{"/rva":832432,"/size":0,"/vaddr":6443283376,"@id":"ext-ms-win-ntuser-rectangle-ext-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":832120,"/size":0,"/vaddr":6443283064,"@id":"ext-ms-win-dx-dxdbhelper-l1-1-1_NULL_THUNK_DATA_DLN"}
+{"/rva":832448,"/size":0,"/vaddr":6443283392,"@id":"ext-ms-win-ntuser-rectangle-ext-l1-1-0_NULL_THUNK_DATA_DLN"}

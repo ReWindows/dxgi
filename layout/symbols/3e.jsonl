@@ -27,5 +27,5 @@
 {"/rva":163854,"/size":12,"/vaddr":6442614798,"@id":"_o___std_exception_destroy"}
 {"/procedure_size":19,"/rva":195104,"/size":19,"/vaddr":6442646048,"@id":"`ATL::CComObject<CDXGIFactory>::CreateInstance'::`1'::dtor$12"}
 {"/procedure_size":12,"/rva":196736,"/size":12,"/vaddr":6442647680,"@id":"`CDXGIFactory::SampleAdaptersWorker'::`1'::dtor$0"}
-{"/rva":832616,"/size":0,"/vaddr":6443283560,"@id":"ext-ms-win-ntuser-window-l1-1-0_NULL_THUNK_DATA_DLN"}
-{"/rva":832856,"/size":0,"/vaddr":6443283800,"@id":"ext-ms-win-rtcore-ntuser-dc-access-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":832632,"/size":0,"/vaddr":6443283576,"@id":"ext-ms-win-ntuser-window-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":832872,"/size":0,"/vaddr":6443283816,"@id":"ext-ms-win-rtcore-ntuser-dc-access-l1-1-0_NULL_THUNK_DATA_DLN"}

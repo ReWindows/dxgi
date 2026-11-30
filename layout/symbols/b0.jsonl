@@ -8,7 +8,7 @@
 {"/rva":711832,"/size":0,"/vaddr":6443162776,"@id":"??_C@_0BD@JFOHDLOO@R9G9B9E5_SHAREDEXP@"}
 {"/rva":706304,"/size":0,"/vaddr":6443157248,"@id":"??_C@_0BJ@GPOAMCLL@AslpPathWildcardPeekNode@"}
 {"/rva":726552,"/size":0,"/vaddr":6443177496,"@id":"??_C@_0CL@GIBMBHCG@Software?2Microsoft?2Shell?2Logica@"}
-{"/rva":773200,"/size":0,"/vaddr":6443224144,"@id":"??_C@_0FA@BMENCCAD@AslpFileGetChecksumAttributes?5c@"}
+{"/rva":773280,"/size":0,"/vaddr":6443224224,"@id":"??_C@_0FA@BMENCCAD@AslpFileGetChecksumAttributes?5c@"}
 {"/rva":696832,"/size":0,"/vaddr":6443147776,"@id":"??_C@_1EC@IBCKCP@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAn?$AAt?$AAu?$AAs@"}
 {"/rva":590288,"/size":64,"/vaddr":6443041232,"@id":"??_G?$_Ref_count_obj2@VCGrfxPipelineState@RenderPassDx12@@@std@@UEAAPEAXI@Z"}
 {"/rva":848144,"/size":0,"/vaddr":6443299088,"@id":"??_R0?AVbad_alloc@std@@@8"}

@@ -23,7 +23,7 @@
 {"/rva":710096,"/size":0,"/vaddr":6443161040,"@id":"Microsoft_Windows_DXGILevels"}
 {"/rva":725496,"/size":0,"/vaddr":6443176440,"@id":"_GUID_05008617_fbfd_4051_a790_144884b4f6a9"}
 {"/rva":744704,"/size":0,"/vaddr":6443195648,"@id":"_GUID_a737fca6_9e73_48f0_a04d_6075c44d6ef4"}
-{"/rva":837748,"/size":0,"/vaddr":6443288692,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-crt-math-l1-1-0"}
+{"/rva":837764,"/size":0,"/vaddr":6443288708,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-crt-math-l1-1-0"}
 {"/rva":683312,"/size":0,"/vaddr":6443134256,"@id":"__imp_RtlVerifyVersionInfo"}
 {"/procedure_size":12,"/rva":431468,"/size":12,"/vaddr":6442882412,"@id":"`CDXGIFactory::EnumWarpAdapter'::`1'::dtor$0"}
 {"/procedure_size":12,"/rva":192892,"/size":12,"/vaddr":6442643836,"@id":"`CDXGIOutput::ReleaseOwnershipImpl'::`1'::dtor$0"}

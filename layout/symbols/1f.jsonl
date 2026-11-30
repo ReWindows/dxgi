@@ -22,4 +22,4 @@
 {"/procedure_size":12,"/rva":397490,"/size":12,"/vaddr":6442848434,"@id":"`CLazyModule::DCompositionInfo::DestroySprite'::`1'::dtor$0"}
 {"/procedure_size":12,"/rva":192948,"/size":12,"/vaddr":6442643892,"@id":"`CreateDXGIFactoryActualImpl2'::`1'::dtor$1"}
 {"/rva":173556,"/size":36,"/vaddr":6442624500,"@id":"wil_QueryFeatureState"}
-{"/rva":832120,"/size":0,"/vaddr":6443283064,"@id":"ext-ms-win-dx-dxdbhelper-l1-1-2_NULL_THUNK_DATA_DLN"}
+{"/rva":832136,"/size":0,"/vaddr":6443283080,"@id":"ext-ms-win-dx-dxdbhelper-l1-1-2_NULL_THUNK_DATA_DLN"}

@@ -23,8 +23,8 @@
 {"/procedure_size":126,"/rva":17696,"/size":126,"/vaddr":6442468640,"@id":"CDXGISwapChain::GetBackBufferImplicitRotationCount"}
 {"/procedure_size":59,"/rva":210264,"/size":59,"/vaddr":6442661208,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,Valid<2147942487>,Valid<142213121>,Valid<142213129>,Valid<142213125>,Valid<142213127>,Valid<2289696773>,Valid<2289696810>,Valid<2147942414>,Valid<2289435004>,Valid<2289696772>,Valid<2289696802>,Valid<2289696778>,Valid<142213130>,Valid<142213167>,NoOp,NoOp,NoOp,NoOp>,`CDXGISwapChain::PresentBuffer'::`2'::SAPIETWHelper>::operator="}
 {"/rva":559984,"/size":80,"/vaddr":6443010928,"@id":"SdbpCheckOSKind"}
-{"/rva":831096,"/size":0,"/vaddr":6443282040,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_core_winrt_l1_1_0_dll"}
-{"/rva":830712,"/size":0,"/vaddr":6443281656,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntuser_keyboard_l1_1_0_dll"}
+{"/rva":831112,"/size":0,"/vaddr":6443282056,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_core_winrt_l1_1_0_dll"}
+{"/rva":830728,"/size":0,"/vaddr":6443281672,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntuser_keyboard_l1_1_0_dll"}
 {"/rva":898224,"/size":0,"/vaddr":6443349168,"@id":"__imp_EqualRgn"}
 {"/rva":683368,"/size":0,"/vaddr":6443134312,"@id":"__imp_NtBindCompositionSurface"}
 {"/procedure_size":12,"/rva":196640,"/size":12,"/vaddr":6442647584,"@id":"`CAdjustEnumForHybrid<CDXGIFactoryWrapper>::AdjustEnumForHybrid'::`1'::dtor$14"}

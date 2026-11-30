@@ -24,4 +24,4 @@
 {"/procedure_size":34,"/rva":445084,"/size":34,"/vaddr":6442896028,"@id":"`CDXGISwapChain::SetSourceSize'::`2'::SAPIETWHelper::~SAPIETWHelper"}
 {"/procedure_size":40,"/rva":440986,"/size":40,"/vaddr":6442891930,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGIIndirectSwapChain>::SetPrivateDataHelper'::`1'::catch$34"}
 {"/procedure_size":387,"/rva":77968,"/size":387,"/vaddr":6442528912,"@id":"std::vector<std::pair<SAdapterDesc const *,unsigned int>,std::allocator<std::pair<SAdapterDesc const *,unsigned int> > >::_Emplace_reallocate<std::pair<SAdapterDesc const *,unsigned int> >"}
-{"/rva":836416,"/size":0,"/vaddr":6443287360,"@id":"ext-ms-win-ntuser-private-l1-1-1_NULL_THUNK_DATA_DLB"}
+{"/rva":836432,"/size":0,"/vaddr":6443287376,"@id":"ext-ms-win-ntuser-private-l1-1-1_NULL_THUNK_DATA_DLB"}

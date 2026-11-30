@@ -6,7 +6,7 @@
 {"/rva":689848,"/size":0,"/vaddr":6443140792,"@id":"??_C@_0BF@KNHPOBCO@D3DKMTOpenKeyedMutex@"}
 {"/rva":703656,"/size":0,"/vaddr":6443154600,"@id":"??_C@_0CA@OPLIPDLF@Unable?5to?5open?5main?5database?5?$CFS@"}
 {"/rva":750720,"/size":0,"/vaddr":6443201664,"@id":"??_C@_0L@ONEFIAAO@LAYERINDEX@"}
-{"/rva":772112,"/size":0,"/vaddr":6443223056,"@id":"??_C@_1DI@IKFJEGJK@?$AA?2?$AAS?$AAt?$AAr?$AAi?$AAn?$AAg?$AAF?$AAi?$AAl?$AAe?$AAI?$AAn?$AAf?$AAo@"}
+{"/rva":772192,"/size":0,"/vaddr":6443223136,"@id":"??_C@_1DI@IKFJEGJK@?$AA?2?$AAS?$AAt?$AAr?$AAi?$AAn?$AAg?$AAF?$AAi?$AAl?$AAe?$AAI?$AAn?$AAf?$AAo@"}
 {"/rva":580976,"/size":0,"/vaddr":6443031920,"@id":"??_G?$wnf_subscription_state@UAUTOHDR_STRENGTH_WNF@@@details@wil@@UEAAPEAXI@Z"}
 {"/rva":162252,"/size":128,"/vaddr":6442613196,"@id":"??_L@YAXPEAX_K1P6AX0@Z2@Z"}
 {"/rva":15716,"/size":104,"/vaddr":6442466660,"@id":"?FinalConstruct@CDXGISwapChainApplicationClass@@QEAAXAEBUTConstructorArgs@CDXGISwapChain@@@Z"}
@@ -27,4 +27,4 @@
 {"/rva":695400,"/size":0,"/vaddr":6443146344,"@id":"_pRawDllMain"}
 {"/rva":861856,"/size":0,"/vaddr":6443312800,"@id":"g_wil_details_apiGetFeatureEnabledState"}
 {"/procedure_size":25,"/rva":47824,"/size":25,"/vaddr":6442498768,"@id":"wil::details::NtStatusToHr"}
-{"/rva":832168,"/size":0,"/vaddr":6443283112,"@id":"ext-ms-win-gdi-dc-l1-2-0_NULL_THUNK_DATA_DLN"}
+{"/rva":832184,"/size":0,"/vaddr":6443283128,"@id":"ext-ms-win-gdi-dc-l1-2-0_NULL_THUNK_DATA_DLN"}

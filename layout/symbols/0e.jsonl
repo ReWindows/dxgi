@@ -6,7 +6,7 @@
 {"/rva":319864,"/size":0,"/vaddr":6442770808,"@id":"??4?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IHKAAAB@@@V?$Valid@$0IIHKAAAB@@@V?$Valid@$0IIHKAAAF@@@V?$Valid@$0IIHKAAAL@@@V?$Valid@$0IIHKAAAE@@@VNoOp@@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@@@VDXGIContractHrBase@@@@QEAA?AV0@J@Z"}
 {"/rva":675736,"/size":0,"/vaddr":6443126680,"@id":"??_7?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@6BCDestructionNotifier@@@"}
 {"/rva":738192,"/size":0,"/vaddr":6443189136,"@id":"??_C@_0CM@BLDCDNK@The?5entry?50x?$CFx?5does?5not?5appear?5@"}
-{"/rva":772056,"/size":0,"/vaddr":6443223000,"@id":"??_C@_1DE@EMJBEPGN@?$AA?2?$AAS?$AAt?$AAr?$AAi?$AAn?$AAg?$AAF?$AAi?$AAl?$AAe?$AAI?$AAn?$AAf?$AAo@"}
+{"/rva":771952,"/size":0,"/vaddr":6443222896,"@id":"??_C@_1DE@EMJBEPGN@?$AA?2?$AAS?$AAt?$AAr?$AAi?$AAn?$AAg?$AAF?$AAi?$AAl?$AAe?$AAI?$AAn?$AAf?$AAo@"}
 {"/rva":423456,"/size":304,"/vaddr":6442874400,"@id":"?CreateExclusiveWindowlessSwapChain@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC1@@PEAUDXGI_SWAP_CHAIN_FULLSCREEN_DESC@@PEAUIDXGIOutput@@PEAPEAUIDXGISwapChainDWM@@@Z"}
 {"/rva":461416,"/size":280,"/vaddr":6442912360,"@id":"?GetCachedVariantState@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_CrossAdapterScanOut@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
 {"/rva":498592,"/size":156,"/vaddr":6442949536,"@id":"?HardwareContentProtectionTeardownCallback@@YAJU_WNF_STATE_NAME@@KPEAU_WNF_TYPE_ID@@PEAXPEBXK@Z"}
@@ -16,7 +16,7 @@
 {"/rva":132880,"/size":16,"/vaddr":6442583824,"@id":"?SetTransitionalPrimaryResource@CD3D12Device@@UEAAXPEAUIDXGIResource@@@Z"}
 {"/rva":848000,"/size":0,"/vaddr":6443298944,"@id":"?g_processLocalData@details@wil@@3V?$ProcessLocalStorage@UProcessLocalData@details_abi@wil@@@details_abi@2@A"}
 {"/rva":642484,"/size":343,"/vaddr":6443093428,"@id":"AslpFileGetNtHeaderAttributes"}
-{"/rva":829992,"/size":0,"/vaddr":6443280936,"@id":"Feature_Mercury_App_Backup_V2__private_descriptor"}
+{"/rva":830008,"/size":0,"/vaddr":6443280952,"@id":"Feature_Mercury_App_Backup_V2__private_descriptor"}
 {"/rva":724456,"/size":0,"/vaddr":6443175400,"@id":"IDXGIFactory_CreateSoftwareAdapter_Start"}
 {"/rva":555868,"/size":516,"/vaddr":6443006812,"@id":"SdbpCheckMatchingRegistryEntry"}
 {"/rva":725096,"/size":0,"/vaddr":6443176040,"@id":"WNF_DX_VIDMM_BUDGETCHANGE_NOTIFICATION"}

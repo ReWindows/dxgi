@@ -29,4 +29,4 @@
 {"/procedure_size":12,"/rva":520192,"/size":12,"/vaddr":6442971136,"@id":"`CDXGITelemetryHelper::LogDXGI2FactoryCreateAttempt'::`1'::dtor$1"}
 {"/procedure_size":12,"/rva":194007,"/size":12,"/vaddr":6442644951,"@id":"`wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData>::Acquire'::`1'::dtor$0"}
 {"/rva":851792,"/size":0,"/vaddr":6443302736,"@id":"g_wil_details_pfnRtlRegisterFeatureConfigurationChangeNotification"}
-{"/rva":832264,"/size":0,"/vaddr":6443283208,"@id":"ext-ms-win-ntuser-keyboard-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":832280,"/size":0,"/vaddr":6443283224,"@id":"ext-ms-win-ntuser-keyboard-l1-1-0_NULL_THUNK_DATA_DLN"}

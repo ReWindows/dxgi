@@ -14,9 +14,9 @@
 {"/procedure_size":38,"/rva":37596,"/size":38,"/vaddr":6442488540,"@id":"CDXGISwapChain::InitializeSwapChainWindowState"}
 {"/procedure_size":982,"/rva":87376,"/size":982,"/vaddr":6442538320,"@id":"SAdapterDesc::SAdapterDesc"}
 {"/rva":734432,"/size":0,"/vaddr":6443185376,"@id":"_GUID_77db970f_6276_48ba_ba28_070143b4392c"}
-{"/rva":830904,"/size":0,"/vaddr":6443281848,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_dx_d3dkmt_l1_1_1_dll"}
-{"/rva":831032,"/size":0,"/vaddr":6443281976,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_service_winsvc_l1_1_0_dll"}
-{"/rva":830488,"/size":0,"/vaddr":6443281432,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_rtcore_ntuser_dc_access_l1_1_0_dll"}
+{"/rva":830920,"/size":0,"/vaddr":6443281864,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_dx_d3dkmt_l1_1_1_dll"}
+{"/rva":831048,"/size":0,"/vaddr":6443281992,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_service_winsvc_l1_1_0_dll"}
+{"/rva":830504,"/size":0,"/vaddr":6443281448,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_rtcore_ntuser_dc_access_l1_1_0_dll"}
 {"/rva":683024,"/size":0,"/vaddr":6443133968,"@id":"__imp_EtwEventUnregister"}
 {"/rva":681160,"/size":0,"/vaddr":6443132104,"@id":"__imp_OutputDebugStringA"}
 {"/rva":682464,"/size":0,"/vaddr":6443133408,"@id":"__imp__o___std_exception_destroy"}

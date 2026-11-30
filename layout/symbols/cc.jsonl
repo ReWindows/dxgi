@@ -2,7 +2,7 @@
 {"/rva":679048,"/size":0,"/vaddr":6443129992,"@id":"??_7CD3D12Fence@@6BIUseCounted@@@"}
 {"/rva":740968,"/size":0,"/vaddr":6443191912,"@id":"??_C@_0BK@CIBBJEAE@SdbpGetPathAppPatchPreRS3@"}
 {"/rva":700512,"/size":0,"/vaddr":6443151456,"@id":"??_C@_0BL@NPJFDGEO@OsThunkDDIQueryAdapterInfo@"}
-{"/rva":772200,"/size":0,"/vaddr":6443223144,"@id":"??_C@_0BO@FEHNCFDG@AslpFileGetHeaderAttributesPE@"}
+{"/rva":772280,"/size":0,"/vaddr":6443223224,"@id":"??_C@_0BO@FEHNCFDG@AslpFileGetHeaderAttributesPE@"}
 {"/rva":766224,"/size":0,"/vaddr":6443217168,"@id":"??_C@_0CF@JNLAFGMK@AslEnvGetSysNativeDirPathForGue@"}
 {"/rva":766568,"/size":0,"/vaddr":6443217512,"@id":"??_C@_0CJ@NIIDMMGD@Failed?5to?5get?5system?5root?5direc@"}
 {"/rva":741728,"/size":0,"/vaddr":6443192672,"@id":"??_C@_0CK@GLDLKMG@Failed?5to?5allocate?5?$CFld?5bytes?5fo@"}
@@ -13,7 +13,7 @@
 {"/rva":437508,"/size":1328,"/vaddr":6442888452,"@id":"?OnPrintScreen@CDXGIFactory@@QEAAH_KPEAUHWND__@@@Z"}
 {"/rva":513520,"/size":108,"/vaddr":6442964464,"@id":"?ReleaseFromSwapChain@CDXGILightweightDevice@@UEAAXXZ"}
 {"/rva":861264,"/size":0,"/vaddr":6443312208,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_DXGI_BufferUpgrades_DX12LDA@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_BufferUpgrades_DX12LDA@@@details@3@XZ@4V453@A"}
-{"/rva":830136,"/size":0,"/vaddr":6443281080,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_onecore_dcomp_l1_1_0_dll"}
+{"/rva":830152,"/size":0,"/vaddr":6443281096,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_onecore_dcomp_l1_1_0_dll"}
 {"/rva":851160,"/size":0,"/vaddr":6443302104,"@id":"__hmod__ext_ms_onecore_dcomp_l1_1_0_dll"}
 {"/rva":897232,"/size":0,"/vaddr":6443348176,"@id":"__imp_D3DKMTSetProcessDeviceRemovalSupport"}
 {"/rva":897376,"/size":0,"/vaddr":6443348320,"@id":"__imp_OpenSCManagerA"}
@@ -22,4 +22,4 @@
 {"/rva":848984,"/size":0,"/vaddr":6443299928,"@id":"__memcpy_nt_iters"}
 {"/procedure_size":12,"/rva":191701,"/size":12,"/vaddr":6442642645,"@id":"`CDXGISwapChainDWMClass<CDXGISwapChainDWMLegacy>::ApplySwapChainCreationStateFullScreen'::`1'::dtor$0"}
 {"/procedure_size":16,"/rva":392840,"/size":16,"/vaddr":6442843784,"@id":"`CLazyModule::DCompositionInfo::DCompositionInfo'::`1'::dtor$7"}
-{"/rva":831912,"/size":0,"/vaddr":6443282856,"@id":"api-ms-win-service-management-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":831928,"/size":0,"/vaddr":6443282872,"@id":"api-ms-win-service-management-l1-1-0_NULL_THUNK_DATA_DLN"}

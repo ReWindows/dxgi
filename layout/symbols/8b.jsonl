@@ -3,8 +3,8 @@
 {"/rva":36432,"/size":0,"/vaddr":6442487376,"@id":"??1?$CComPtr@UID3D11On12ResourceInternal@@@ATL@@QEAA@XZ"}
 {"/rva":767608,"/size":0,"/vaddr":6443218552,"@id":"??_C@_0BI@LPPODAJD@Failed?5to?5open?5dir?5?$FL?$CFx?$FN@"}
 {"/rva":691248,"/size":0,"/vaddr":6443142192,"@id":"??_C@_0CC@IOHNCFKB@D3DKMTCreateSynchronizationObje@"}
-{"/rva":774040,"/size":0,"/vaddr":6443224984,"@id":"??_C@_0CE@GMBEPIJD@AslpFileLargeEnsureLargeFileMap@"}
-{"/rva":770776,"/size":0,"/vaddr":6443221720,"@id":"??_C@_0DA@JAHKPBMF@AslpFileMakeStringVersionAttrib@"}
+{"/rva":773952,"/size":0,"/vaddr":6443224896,"@id":"??_C@_0CE@GMBEPIJD@AslpFileLargeEnsureLargeFileMap@"}
+{"/rva":770840,"/size":0,"/vaddr":6443221784,"@id":"??_C@_0DA@JAHKPBMF@AslpFileMakeStringVersionAttrib@"}
 {"/rva":729864,"/size":0,"/vaddr":6443180808,"@id":"??_C@_0DO@CABHNGJK@CheckMultiplaneOverlaySupportIn@"}
 {"/rva":131264,"/size":0,"/vaddr":6442582208,"@id":"?AddRef@?$CComObject@VCDXGIAdapter@@@ATL@@UEAAKXZ"}
 {"/rva":115712,"/size":0,"/vaddr":6442566656,"@id":"?DisableBufferConverter@CDXGISwapChain@@AEAAXXZ"}

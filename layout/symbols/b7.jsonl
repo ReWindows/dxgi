@@ -20,5 +20,5 @@
 {"/rva":697584,"/size":0,"/vaddr":6443148528,"@id":"__sz_ext_ms_win_ntuser_windowclass_l1_1_0_dll"}
 {"/procedure_size":47,"/rva":198142,"/size":47,"/vaddr":6442649086,"@id":"`CDXGISwapChain::CreateBuffers'::`1'::catch$8"}
 {"/procedure_size":12,"/rva":462967,"/size":12,"/vaddr":6442913911,"@id":"`CDXGISwapChain::GetContainingOutputImpl'::`1'::dtor$3"}
-{"/rva":832000,"/size":0,"/vaddr":6443282944,"@id":"ext-ms-onecore-dcomp-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":832016,"/size":0,"/vaddr":6443282960,"@id":"ext-ms-onecore-dcomp-l1-1-0_NULL_THUNK_DATA_DLN"}
 {"/rva":897712,"/size":0,"/vaddr":6443348656,"@id":"ext-ms-win-ntuser-keyboard-l1-1-0_NULL_THUNK_DATA_DLA"}

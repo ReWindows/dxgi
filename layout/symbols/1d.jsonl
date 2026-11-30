@@ -32,4 +32,4 @@
 {"/procedure_size":12,"/rva":535371,"/size":12,"/vaddr":6442986315,"@id":"`CD3D12Device::CreateSurfaceInternalExtended'::`1'::dtor$4"}
 {"/procedure_size":39,"/rva":197684,"/size":39,"/vaddr":6442648628,"@id":"`CDXGISwapChain::GetDirectFlipAddRefedOutput'::`1'::dtor$0"}
 {"/procedure_size":16,"/rva":194112,"/size":16,"/vaddr":6442645056,"@id":"`CLazyModule::CLazyModule'::`1'::dtor$0"}
-{"/rva":836288,"/size":0,"/vaddr":6443287232,"@id":"ext-ms-win-ntuser-windowclass-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":836304,"/size":0,"/vaddr":6443287248,"@id":"ext-ms-win-ntuser-windowclass-l1-1-0_NULL_THUNK_DATA_DLB"}

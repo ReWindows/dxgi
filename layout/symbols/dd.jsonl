@@ -28,4 +28,4 @@
 {"/procedure_size":12,"/rva":614903,"/size":12,"/vaddr":6443065847,"@id":"`CPaperWhiteBrightnessListener::RegisterCallback'::`1'::dtor$1"}
 {"/procedure_size":59,"/rva":504860,"/size":59,"/vaddr":6442955804,"@id":"`std::vector<ATL::CComPtr<IDXGIResource>,std::allocator<ATL::CComPtr<IDXGIResource> > >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$1"}
 {"/rva":681184,"/size":0,"/vaddr":6443132128,"@id":"api-ms-win-core-delayload-l1-1-0_NULL_THUNK_DATA"}
-{"/rva":835960,"/size":0,"/vaddr":6443286904,"@id":"ext-ms-win-rtcore-gdi-rgn-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":835976,"/size":0,"/vaddr":6443286920,"@id":"ext-ms-win-rtcore-gdi-rgn-l1-1-0_NULL_THUNK_DATA_DLB"}

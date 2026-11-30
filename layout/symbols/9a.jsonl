@@ -5,7 +5,7 @@
 {"/rva":738240,"/size":0,"/vaddr":6443189184,"@id":"??_C@_0BE@BDIMHFPA@SdbQueryDataExTagID@"}
 {"/rva":713552,"/size":0,"/vaddr":6443164496,"@id":"??_C@_0BF@PJEMCFEG@ASTC_10X5_UNORM_SRGB@"}
 {"/rva":704616,"/size":0,"/vaddr":6443155560,"@id":"??_C@_0BL@BHDEBEEE@Failed?5to?5query?5reg?5value?4@"}
-{"/rva":770016,"/size":0,"/vaddr":6443220960,"@id":"??_C@_0BN@BGNMOAPO@AslFileMappingGetImageTypeEx@"}
+{"/rva":769984,"/size":0,"/vaddr":6443220928,"@id":"??_C@_0BN@BGNMOAPO@AslFileMappingGetImageTypeEx@"}
 {"/rva":14576,"/size":0,"/vaddr":6442465520,"@id":"?FlipPresentHandleTransform@CDXGISwapChain@@IEAAXAEAU_D3DKMT_FLIPMODEL_PRESENTHISTORYTOKEN@@@Z"}
 {"/rva":434544,"/size":519,"/vaddr":6442885488,"@id":"?GetOutput@CDXGIFactory@@AEAA?AV?$CComPtr@UIDXGIOutput@@@ATL@@AEBU_LUID@@I@Z"}
 {"/rva":176736,"/size":16,"/vaddr":6442627680,"@id":"?GetSwapChainObject@SwapChainAssistant@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
@@ -19,9 +19,9 @@
 {"/procedure_size":903,"/rva":100336,"/size":903,"/vaddr":6442551280,"@id":"CDXGISwapChain::ValidatePresent"}
 {"/procedure_size":44,"/rva":212876,"/size":44,"/vaddr":6442663820,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,`CDXGISwapChain::SetColorSpace'::`2'::SAPIETWHelper>::operator long"}
 {"/rva":564208,"/size":136,"/vaddr":6443015152,"@id":"ShimExceptionHandler"}
-{"/rva":831448,"/size":0,"/vaddr":6443282392,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_dx_dxdbhelper_l1_1_2_dll"}
+{"/rva":831464,"/size":0,"/vaddr":6443282408,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_dx_dxdbhelper_l1_1_2_dll"}
 {"/rva":851448,"/size":0,"/vaddr":6443302392,"@id":"__hmod__api_ms_win_dx_d3dkmt_l1_1_7_dll"}
 {"/rva":173310,"/size":18,"/vaddr":6442624254,"@id":"__imp_load_DestroyWindow"}
 {"/rva":169081,"/size":139,"/vaddr":6442620025,"@id":"__imp_load_LoadIconA"}
-{"/rva":774640,"/size":0,"/vaddr":6443225584,"@id":"__real@43fa0000"}
+{"/rva":774664,"/size":0,"/vaddr":6443225608,"@id":"__real@43fa0000"}
 {"/rva":680584,"/size":0,"/vaddr":6443131528,"@id":"g_ustrDatabaseType"}

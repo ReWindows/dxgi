@@ -23,4 +23,4 @@
 {"/rva":898024,"/size":0,"/vaddr":6443348968,"@id":"__imp_RemovePropW"}
 {"/procedure_size":12,"/rva":193408,"/size":12,"/vaddr":6442644352,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIAdapter4>::SetPrivateDataHelper'::`1'::dtor$1"}
 {"/procedure_size":12,"/rva":215795,"/size":12,"/vaddr":6442666739,"@id":"`SwapChainWindowEventHook'::`1'::dtor$0"}
-{"/rva":831608,"/size":0,"/vaddr":6443282552,"@id":"api-ms-win-core-com-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":831624,"/size":0,"/vaddr":6443282568,"@id":"api-ms-win-core-com-l1-1-0_NULL_THUNK_DATA_DLN"}

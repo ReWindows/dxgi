@@ -22,7 +22,7 @@
 {"/rva":723824,"/size":0,"/vaddr":6443174768,"@id":"GUID_DISPLAY_DEVICE_ARRIVAL"}
 {"/rva":708704,"/size":0,"/vaddr":6443159648,"@id":"_GUID_3d585d5a_bd4a_489e_b1f4_3dbcb6452ffb"}
 {"/rva":165352,"/size":18,"/vaddr":6442616296,"@id":"__imp_load_EqualRect"}
-{"/rva":774648,"/size":0,"/vaddr":6443225592,"@id":"__real@447fc000"}
+{"/rva":774672,"/size":0,"/vaddr":6443225616,"@id":"__real@447fc000"}
 {"/rva":164824,"/size":0,"/vaddr":6442615768,"@id":"__tailMerge_ext_ms_win_dwmapidxgi_ext_l1_1_0_dll"}
 {"/procedure_size":40,"/rva":431480,"/size":40,"/vaddr":6442882424,"@id":"`CDXGIFactory::EnumWarpAdapter'::`1'::catch$3"}
 {"/procedure_size":12,"/rva":194704,"/size":12,"/vaddr":6442645648,"@id":"`CDXGIFactory::FinalRelease'::`1'::dtor$1"}
@@ -30,4 +30,4 @@
 {"/procedure_size":12,"/rva":370911,"/size":12,"/vaddr":6442821855,"@id":"`CDXGIOutput::FindClosestMatchingMode'::`1'::dtor$0"}
 {"/procedure_size":12,"/rva":194064,"/size":12,"/vaddr":6442645008,"@id":"`wil::details_abi::SubscriptionList::SubscribeUnderLock'::`1'::dtor$0"}
 {"/rva":681408,"/size":0,"/vaddr":6443132352,"@id":"api-ms-win-core-interlocked-l1-1-0_NULL_THUNK_DATA"}
-{"/rva":836760,"/size":0,"/vaddr":6443287704,"@id":"api-ms-win-gdi-dpiinfo-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":836776,"/size":0,"/vaddr":6443287720,"@id":"api-ms-win-gdi-dpiinfo-l1-1-0_NULL_THUNK_DATA_DLB"}

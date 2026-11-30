@@ -6,7 +6,7 @@
 {"/rva":713752,"/size":0,"/vaddr":6443164696,"@id":"??_C@_0BE@DPIIPLBM@ASTC_10X10_TYPELESS@"}
 {"/rva":767024,"/size":0,"/vaddr":6443217968,"@id":"??_C@_0BI@KNFLDNF@AslPathWildcardFindNext@"}
 {"/rva":704536,"/size":0,"/vaddr":6443155480,"@id":"??_C@_0BJ@DKBPALBH@SdbpGetMergeSdbsDisabled@"}
-{"/rva":773360,"/size":0,"/vaddr":6443224304,"@id":"??_C@_0BO@PDLAAKIB@AslpFileGetChecksumAttributes@"}
+{"/rva":773240,"/size":0,"/vaddr":6443224184,"@id":"??_C@_0BO@PDLAAKIB@AslpFileGetChecksumAttributes@"}
 {"/rva":701344,"/size":0,"/vaddr":6443152288,"@id":"??_C@_0CH@HNMBICKB@SetProcessDeviceRemovalSupport?5@"}
 {"/rva":711592,"/size":0,"/vaddr":6443162536,"@id":"??_C@_0L@HCIJEIOO@R8G8_SNORM@"}
 {"/rva":446336,"/size":460,"/vaddr":6442897280,"@id":"?AcquireNextIndirectBuffer@CDXGISwapChain@@AEAAJXZ"}
@@ -25,11 +25,11 @@
 {"/rva":165671,"/size":18,"/vaddr":6442616615,"@id":"__imp_load_DisplayConfigGetDeviceInfo"}
 {"/rva":168484,"/size":18,"/vaddr":6442619428,"@id":"__imp_load_SetPropW"}
 {"/rva":848976,"/size":0,"/vaddr":6443299920,"@id":"__isa_available"}
-{"/rva":774552,"/size":0,"/vaddr":6443225496,"@id":"__real@3d6147ae"}
+{"/rva":774572,"/size":0,"/vaddr":6443225516,"@id":"__real@3d6147ae"}
 {"/procedure_size":16,"/rva":355614,"/size":16,"/vaddr":6442806558,"@id":"`CClosestMMHelper::CClosestMMHelper'::`1'::dtor$0"}
 {"/procedure_size":133,"/rva":191940,"/size":133,"/vaddr":6442642884,"@id":"`CDXGIFactory::CreateSoftwareAdapter'::`1'::catch$5"}
 {"/procedure_size":46,"/rva":429982,"/size":46,"/vaddr":6442880926,"@id":"`CDXGIFactory::DumpProducer'::`1'::catch$0"}
 {"/procedure_size":12,"/rva":614915,"/size":12,"/vaddr":6443065859,"@id":"`CPaperWhiteBrightnessListener::RegisterCallback'::`1'::dtor$6"}
 {"/rva":861824,"/size":0,"/vaddr":6443312768,"@id":"g_wil_details_apiGetFeatureVariant"}
-{"/rva":835808,"/size":0,"/vaddr":6443286752,"@id":"ext-ms-win-ntuser-uicontext-ext-l1-1-0_NULL_THUNK_DATA_DLB"}
-{"/rva":835712,"/size":0,"/vaddr":6443286656,"@id":"ext-ms-win-rtcore-ntuser-sysparams-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":835824,"/size":0,"/vaddr":6443286768,"@id":"ext-ms-win-ntuser-uicontext-ext-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":835728,"/size":0,"/vaddr":6443286672,"@id":"ext-ms-win-rtcore-ntuser-sysparams-l1-1-0_NULL_THUNK_DATA_DLB"}

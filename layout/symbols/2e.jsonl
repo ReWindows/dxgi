@@ -14,7 +14,7 @@
 {"/rva":692192,"/size":0,"/vaddr":6443143136,"@id":"DXGIEtwProviderGuid"}
 {"/rva":573632,"/size":116,"/vaddr":6443024576,"@id":"SdbGetBinaryTagData"}
 {"/rva":703480,"/size":0,"/vaddr":6443154424,"@id":"_GUID_8b4f173b_2fea_4b80_8f58_4307191ab95d"}
-{"/rva":831384,"/size":0,"/vaddr":6443282328,"@id":"__DELAY_IMPORT_DESCRIPTOR_dcomp_dll"}
+{"/rva":831400,"/size":0,"/vaddr":6443282344,"@id":"__DELAY_IMPORT_DESCRIPTOR_dcomp_dll"}
 {"/rva":169220,"/size":139,"/vaddr":6442620164,"@id":"__imp_load_GetWindowCompositionAttribute"}
 {"/rva":682440,"/size":0,"/vaddr":6443133384,"@id":"__imp_wcschr"}
 {"/rva":849008,"/size":0,"/vaddr":6443299952,"@id":"__scrt_ucrt_dll_is_in_use"}
@@ -22,4 +22,4 @@
 {"/procedure_size":12,"/rva":198124,"/size":12,"/vaddr":6442649068,"@id":"`CDXGISwapChain::CreateBuffers'::`1'::dtor$1"}
 {"/procedure_size":25,"/rva":4704,"/size":25,"/vaddr":6442455648,"@id":"`dynamic initializer for 'g_DXGKernel''"}
 {"/rva":183596,"/size":12,"/vaddr":6442634540,"@id":"memcmp"}
-{"/rva":832152,"/size":0,"/vaddr":6443283096,"@id":"ext-ms-win-gdi-dc-create-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":832168,"/size":0,"/vaddr":6443283112,"@id":"ext-ms-win-gdi-dc-create-l1-1-0_NULL_THUNK_DATA_DLN"}

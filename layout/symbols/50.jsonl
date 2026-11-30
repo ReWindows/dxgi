@@ -18,7 +18,7 @@
 {"/rva":167780,"/size":84,"/vaddr":6442618724,"@id":"IsIsWindowPresent"}
 {"/rva":635952,"/size":124,"/vaddr":6443086896,"@id":"RtlFileMapFree"}
 {"/rva":725464,"/size":0,"/vaddr":6443176408,"@id":"_GUID_9d8e1289_d7b3_465f_8126_250e349af85d"}
-{"/rva":830680,"/size":0,"/vaddr":6443281624,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntuser_misc_l1_2_0_dll"}
+{"/rva":830696,"/size":0,"/vaddr":6443281640,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntuser_misc_l1_2_0_dll"}
 {"/rva":682504,"/size":0,"/vaddr":6443133448,"@id":"__imp__configure_narrow_argv"}
 {"/rva":683432,"/size":0,"/vaddr":6443134376,"@id":"__xc_a"}
 {"/procedure_size":12,"/rva":196432,"/size":12,"/vaddr":6442647376,"@id":"`ATL::CComObject<CDXGIAdapter>::CreateInstance'::`1'::dtor$15"}

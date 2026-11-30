@@ -30,5 +30,5 @@
 {"/procedure_size":288,"/rva":159640,"/size":288,"/vaddr":6442610584,"@id":"dllmain_crt_process_attach"}
 {"/procedure_size":131,"/rva":31552,"/size":131,"/vaddr":6442482496,"@id":"wil::details::EnabledStateManager::RecordCachedUsageUnderLock"}
 {"/rva":681200,"/size":0,"/vaddr":6443132144,"@id":"api-ms-win-core-delayload-l1-1-1_NULL_THUNK_DATA"}
-{"/rva":831776,"/size":0,"/vaddr":6443282720,"@id":"api-ms-win-dx-d3dkmt-l1-1-3_NULL_THUNK_DATA_DLN"}
+{"/rva":831792,"/size":0,"/vaddr":6443282736,"@id":"api-ms-win-dx-d3dkmt-l1-1-3_NULL_THUNK_DATA_DLN"}
 {"/rva":898304,"/size":0,"/vaddr":6443349248,"@id":"ext-ms-win-rtcore-ntuser-dc-access-l1-1-0_NULL_THUNK_DATA_DLA"}

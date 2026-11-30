@@ -11,7 +11,7 @@
 {"/rva":29400,"/size":0,"/vaddr":6442480344,"@id":"?_Tidy@?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@AEAAXXZ"}
 {"/procedure_size":40,"/rva":638866,"/size":40,"/vaddr":6443089810,"@id":"AslpFileGetChecksum$filt$0"}
 {"/rva":626180,"/size":552,"/vaddr":6443077124,"@id":"AslpPathWildcardAllocMatchNode"}
-{"/rva":830360,"/size":0,"/vaddr":6443281304,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_draw_l1_1_0_dll"}
+{"/rva":830376,"/size":0,"/vaddr":6443281320,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_draw_l1_1_0_dll"}
 {"/rva":682512,"/size":0,"/vaddr":6443133456,"@id":"__imp__o__cexit"}
 {"/rva":165653,"/size":18,"/vaddr":6442616597,"@id":"__imp_load_QueryDisplayConfig"}
 {"/rva":161524,"/size":56,"/vaddr":6442612468,"@id":"__scrt_dllmain_uninitialize_c"}

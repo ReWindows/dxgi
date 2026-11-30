@@ -21,4 +21,4 @@
 {"/procedure_size":30,"/rva":193462,"/size":30,"/vaddr":6442644406,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGISwapChain4>::SetPrivateDataHelper'::`1'::catch$33"}
 {"/procedure_size":12,"/rva":382626,"/size":12,"/vaddr":6442833570,"@id":"`IsCompatibleWithDevice'::`1'::dtor$0"}
 {"/rva":164156,"/size":12,"/vaddr":6442615100,"@id":"pow"}
-{"/rva":831856,"/size":0,"/vaddr":6443282800,"@id":"api-ms-win-rtcore-ntuser-private-l1-1-7_NULL_THUNK_DATA_DLN"}
+{"/rva":831872,"/size":0,"/vaddr":6443282816,"@id":"api-ms-win-rtcore-ntuser-private-l1-1-7_NULL_THUNK_DATA_DLN"}

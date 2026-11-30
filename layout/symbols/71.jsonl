@@ -29,4 +29,4 @@
 {"/procedure_size":12,"/rva":199244,"/size":12,"/vaddr":6442650188,"@id":"`CDXGITelemetryHelper::LogCreateSwapChainEvent_Worker'::`1'::dtor$0"}
 {"/procedure_size":40,"/rva":412756,"/size":40,"/vaddr":6442863700,"@id":"`std::vector<CDXGISwapChain *,std::allocator<CDXGISwapChain *> >::_Reallocate_exactly'::`1'::catch$7"}
 {"/rva":851632,"/size":0,"/vaddr":6443302576,"@id":"g_ExpandCallback"}
-{"/rva":831800,"/size":0,"/vaddr":6443282744,"@id":"api-ms-win-dx-d3dkmt-l1-1-4_NULL_THUNK_DATA_DLN"}
+{"/rva":831816,"/size":0,"/vaddr":6443282760,"@id":"api-ms-win-dx-d3dkmt-l1-1-4_NULL_THUNK_DATA_DLN"}

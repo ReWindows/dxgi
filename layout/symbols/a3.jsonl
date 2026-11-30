@@ -13,7 +13,7 @@
 {"/rva":314232,"/size":56,"/vaddr":6442765176,"@id":"?ResultStringSize@details@wil@@YA_KPEBG@Z"}
 {"/rva":628888,"/size":60,"/vaddr":6443079832,"@id":"AslComputeCrc32"}
 {"/rva":628144,"/size":124,"/vaddr":6443079088,"@id":"RtlUnicodeStringCatString"}
-{"/rva":837928,"/size":0,"/vaddr":6443288872,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-threadpool-l1-2-0"}
+{"/rva":837944,"/size":0,"/vaddr":6443288888,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-threadpool-l1-2-0"}
 {"/rva":166995,"/size":139,"/vaddr":6442617939,"@id":"__imp_load_CreateRectRgnIndirect"}
 {"/rva":707360,"/size":0,"/vaddr":6443158304,"@id":"__real@35800000"}
 {"/rva":163842,"/size":0,"/vaddr":6442614786,"@id":"__std_exception_copy"}

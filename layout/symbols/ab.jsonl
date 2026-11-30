@@ -22,4 +22,4 @@
 {"/procedure_size":86,"/rva":199510,"/size":86,"/vaddr":6442650454,"@id":"`CDXGISwapChain::ScenarioResizeBuffers'::`1'::catch$2"}
 {"/procedure_size":12,"/rva":384418,"/size":12,"/vaddr":6442835362,"@id":"`ResolvingNonConvertingCopy'::`1'::dtor$0"}
 {"/rva":851784,"/size":0,"/vaddr":6443302728,"@id":"g_wil_details_pfnRtlQueryFeatureConfiguration"}
-{"/rva":836696,"/size":0,"/vaddr":6443287640,"@id":"api-ms-win-core-winrt-error-l1-1-1_NULL_THUNK_DATA_DLB"}
+{"/rva":836712,"/size":0,"/vaddr":6443287656,"@id":"api-ms-win-core-winrt-error-l1-1-1_NULL_THUNK_DATA_DLB"}

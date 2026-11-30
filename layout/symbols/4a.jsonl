@@ -16,4 +16,4 @@
 {"/procedure_size":12,"/rva":194082,"/size":12,"/vaddr":6442645026,"@id":"`CPaperWhiteBrightnessListener::CPaperWhiteBrightnessListener'::`1'::dtor$0"}
 {"/procedure_size":12,"/rva":201264,"/size":12,"/vaddr":6442652208,"@id":"`dynamic atexit destructor for 'CPaperWhiteBrightnessListener::s_Singleton''"}
 {"/procedure_size":44,"/rva":350494,"/size":44,"/vaddr":6442801438,"@id":"`std::vector<CDXGIEnumeratedMode,std::allocator<CDXGIEnumeratedMode> >::_Emplace_reallocate<CDXGIEnumeratedMode>'::`1'::catch$2"}
-{"/rva":832808,"/size":0,"/vaddr":6443283752,"@id":"ext-ms-win-rtcore-gdi-rgn-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":832824,"/size":0,"/vaddr":6443283768,"@id":"ext-ms-win-rtcore-gdi-rgn-l1-1-0_NULL_THUNK_DATA_DLN"}

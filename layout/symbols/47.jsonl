@@ -38,4 +38,4 @@
 {"/procedure_size":16,"/rva":528568,"/size":16,"/vaddr":6442979512,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$1"}
 {"/procedure_size":12,"/rva":199692,"/size":12,"/vaddr":6442650636,"@id":"`CDXGISwapChain::ValidateResizeBuffers'::`1'::dtor$1"}
 {"/procedure_size":12,"/rva":410589,"/size":12,"/vaddr":6442861533,"@id":"`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$6"}
-{"/rva":836008,"/size":0,"/vaddr":6443286952,"@id":"ext-ms-win-rtcore-ntuser-dc-access-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":836024,"/size":0,"/vaddr":6443286968,"@id":"ext-ms-win-rtcore-ntuser-dc-access-l1-1-0_NULL_THUNK_DATA_DLB"}

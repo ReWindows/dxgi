@@ -11,8 +11,8 @@
 {"/rva":313588,"/size":32,"/vaddr":6442764532,"@id":"?RecordLog@details@wil@@YAHJ@Z"}
 {"/rva":189232,"/size":32,"/vaddr":6442640176,"@id":"?Release@?$CComObject@VCDXGIAdapter@@@ATL@@WEPI@EAAKXZ"}
 {"/rva":861728,"/size":0,"/vaddr":6443312672,"@id":"?depth@?4??SetLastError@wil@@YAXAEBUFailureInfo@2@@Z@4JC"}
-{"/rva":830328,"/size":0,"/vaddr":6443281272,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_rtcore_gdi_devcaps_l1_1_0_dll"}
-{"/rva":837768,"/size":0,"/vaddr":6443288712,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-crt-runtime-l1-1-0"}
+{"/rva":830344,"/size":0,"/vaddr":6443281288,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_rtcore_gdi_devcaps_l1_1_0_dll"}
+{"/rva":837784,"/size":0,"/vaddr":6443288728,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-crt-runtime-l1-1-0"}
 {"/rva":897776,"/size":0,"/vaddr":6443348720,"@id":"__imp_AttachThreadInput"}
 {"/rva":681360,"/size":0,"/vaddr":6443132304,"@id":"__imp_HeapReAlloc"}
 {"/rva":683128,"/size":0,"/vaddr":6443134072,"@id":"__imp_RtlInitUnicodeString"}

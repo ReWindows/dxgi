@@ -24,7 +24,7 @@
 {"/procedure_size":164,"/rva":87200,"/size":164,"/vaddr":6442538144,"@id":"CDXGISwapChain::IncrementPresentCount"}
 {"/rva":413472,"/size":160,"/vaddr":6442864416,"@id":"DXGIDisableVBlankVirtualization"}
 {"/rva":491628,"/size":124,"/vaddr":6442942572,"@id":"McTemplateU0pqq_EtwEventWriteTransfer"}
-{"/rva":830392,"/size":0,"/vaddr":6443281336,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_draw_l1_1_1_dll"}
+{"/rva":830408,"/size":0,"/vaddr":6443281352,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_draw_l1_1_1_dll"}
 {"/rva":681272,"/size":0,"/vaddr":6443132216,"@id":"__imp_CreateFileA"}
 {"/rva":898040,"/size":0,"/vaddr":6443348984,"@id":"__imp_GetForegroundWindow"}
 {"/rva":682800,"/size":0,"/vaddr":6443133744,"@id":"__imp_SetSecurityDescriptorSacl"}

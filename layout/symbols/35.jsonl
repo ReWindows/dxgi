@@ -6,7 +6,7 @@
 {"/rva":689728,"/size":0,"/vaddr":6443140672,"@id":"??_C@_0BE@LBBDPMPA@D3DKMTCreateContext@"}
 {"/rva":711520,"/size":0,"/vaddr":6443162464,"@id":"??_C@_0BF@KLOKFMAP@X24_TYPELESS_G8_UINT@"}
 {"/rva":732032,"/size":0,"/vaddr":6443182976,"@id":"??_C@_0EL@PCOAAALI@GetWindowInfo?5failed?5or?5returne@"}
-{"/rva":771456,"/size":0,"/vaddr":6443222400,"@id":"??_C@_1CC@CHBCEHAO@?$AAO?$AAr?$AAi?$AAg?$AAi?$AAn?$AAa?$AAl?$AAF?$AAi?$AAl?$AAe?$AAn?$AAa?$AAm@"}
+{"/rva":771520,"/size":0,"/vaddr":6443222464,"@id":"??_C@_1CC@CHBCEHAO@?$AAO?$AAr?$AAi?$AAg?$AAi?$AAn?$AAa?$AAl?$AAF?$AAi?$AAl?$AAe?$AAn?$AAa?$AAm@"}
 {"/rva":727056,"/size":0,"/vaddr":6443178000,"@id":"??_C@_1CG@NEADDFAC@?$AA?$CF?$AAh?$AAu?$AA?4?$AA?$CF?$AAh?$AAu?$AA?4?$AA?$CF?$AAh?$AAu?$AA?4?$AA?$CF?$AAh?$AAu@"}
 {"/rva":733968,"/size":0,"/vaddr":6443184912,"@id":"??_C@_1FA@MGCKOOGO@?$AAT?$AAe?$AAr?$AAm?$AAi?$AAn?$AAa?$AAt?$AAe?$AAI?$AAn?$AAd?$AAi?$AAr?$AAe@"}
 {"/rva":219398,"/size":128,"/vaddr":6442670342,"@id":"?FlushDevice@CDXGIIndirectSwapChain@@AEAAXXZ"}
@@ -17,7 +17,7 @@
 {"/rva":724080,"/size":0,"/vaddr":6443175024,"@id":"IDXGISwapChain_GetMaximumFrameLatency_Start"}
 {"/rva":724536,"/size":0,"/vaddr":6443175480,"@id":"IDXGISwapChain_ResizeTarget_Start"}
 {"/rva":727912,"/size":0,"/vaddr":6443178856,"@id":"_GUID_c1b6694f_ff09_44a9_b03c_77900a0a1d17"}
-{"/rva":829888,"/size":0,"/vaddr":6443280832,"@id":"_TI1J"}
+{"/rva":829904,"/size":0,"/vaddr":6443280848,"@id":"_TI1J"}
 {"/rva":851304,"/size":0,"/vaddr":6443302248,"@id":"__hmod__ext_ms_win_rtcore_ntuser_cursor_l1_1_0_dll"}
 {"/rva":681216,"/size":0,"/vaddr":6443132160,"@id":"__imp_GetLastError"}
 {"/rva":897544,"/size":0,"/vaddr":6443348488,"@id":"__imp_WriteUserSetting"}
@@ -26,4 +26,4 @@
 {"/procedure_size":12,"/rva":385860,"/size":12,"/vaddr":6442836804,"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGILightweightDevice>::SetPrivateDataHelper'::`1'::dtor$2"}
 {"/procedure_size":40,"/rva":191655,"/size":40,"/vaddr":6442642599,"@id":"`CDXGIOutput::CheckOverlayColorSpaceSupport'::`1'::catch$5"}
 {"/rva":897472,"/size":0,"/vaddr":6443348416,"@id":"ext-ms-win-dwmapidxgi-ext-l1-1-0_NULL_THUNK_DATA_DLA"}
-{"/rva":832744,"/size":0,"/vaddr":6443283688,"@id":"ext-ms-win-rtcore-gdi-devcaps-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":832760,"/size":0,"/vaddr":6443283704,"@id":"ext-ms-win-rtcore-gdi-devcaps-l1-1-0_NULL_THUNK_DATA_DLN"}

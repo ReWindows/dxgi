@@ -15,7 +15,7 @@
 {"/rva":861504,"/size":0,"/vaddr":6443312448,"@id":"?g_ShimmedAppCompatStringBufferLength@@3_KA"}
 {"/procedure_size":1053,"/rva":148124,"/size":1053,"/vaddr":6442599068,"@id":"CDXGIOutput::GetDwmDescImpl"}
 {"/rva":216288,"/size":128,"/vaddr":6442667232,"@id":"McTemplateU0pq_EtwEventWriteTransfer"}
-{"/rva":838168,"/size":0,"/vaddr":6443289112,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-profile-l1-1-0"}
+{"/rva":838184,"/size":0,"/vaddr":6443289128,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-profile-l1-1-0"}
 {"/rva":898104,"/size":0,"/vaddr":6443349048,"@id":"__imp_GetAncestor"}
 {"/rva":897952,"/size":0,"/vaddr":6443348896,"@id":"__imp_SetWindowPos"}
 {"/procedure_size":58,"/rva":196112,"/size":58,"/vaddr":6442647056,"@id":"`CDXGIFactory::EnumAdapterImpl'::`1'::catch$25"}

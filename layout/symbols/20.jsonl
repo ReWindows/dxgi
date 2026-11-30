@@ -26,4 +26,4 @@
 {"/procedure_size":12,"/rva":525498,"/size":12,"/vaddr":6442976442,"@id":"`SAdapterDesc::GetAdapterIndexByGpuPreference'::`1'::dtor$0"}
 {"/procedure_size":44,"/rva":350158,"/size":44,"/vaddr":6442801102,"@id":"`std::vector<CDXGIEnumeratedMode,std::allocator<CDXGIEnumeratedMode> >::_Emplace_reallocate<CDXGIEnumeratedMode const &>'::`1'::catch$2"}
 {"/rva":849024,"/size":0,"/vaddr":6443299968,"@id":"g_header_init_InitializeStagingSRUMFeatureReporting"}
-{"/rva":831656,"/size":0,"/vaddr":6443282600,"@id":"api-ms-win-core-winrt-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":831672,"/size":0,"/vaddr":6443282616,"@id":"api-ms-win-core-winrt-l1-1-0_NULL_THUNK_DATA_DLN"}

@@ -11,7 +11,7 @@
 {"/rva":514848,"/size":36,"/vaddr":6442965792,"@id":"?_Break@CComObjectRootBase@ATL@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z"}
 {"/rva":699112,"/size":0,"/vaddr":6443150056,"@id":"CLSID_ImmersiveShell"}
 {"/rva":723744,"/size":0,"/vaddr":6443174688,"@id":"EventDestroySwapChain"}
-{"/rva":830872,"/size":0,"/vaddr":6443281816,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_dx_d3dkmt_l1_1_0_dll"}
+{"/rva":830888,"/size":0,"/vaddr":6443281832,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_dx_d3dkmt_l1_1_0_dll"}
 {"/rva":683008,"/size":0,"/vaddr":6443133952,"@id":"__imp_ZwClose"}
 {"/rva":165406,"/size":18,"/vaddr":6442616350,"@id":"__imp_load_OffsetRect"}
 {"/procedure_size":42,"/rva":535329,"/size":42,"/vaddr":6442986273,"@id":"`CD3D12Device::CreateSurfaceInternalExtended'::`1'::dtor$3"}

@@ -24,7 +24,7 @@
 {"/rva":724848,"/size":0,"/vaddr":6443175792,"@id":"IDXGIOutput_TakeOwnership_Start"}
 {"/rva":560192,"/size":88,"/vaddr":6443011136,"@id":"SdbpCheckRuntimePlatform"}
 {"/rva":734976,"/size":0,"/vaddr":6443185920,"@id":"_GUID_3fd03d36_4eb1_424a_a582_494ecb8ba813"}
-{"/rva":774584,"/size":0,"/vaddr":6443225528,"@id":"__real@4059000000000000"}
+{"/rva":774608,"/size":0,"/vaddr":6443225552,"@id":"__real@4059000000000000"}
 {"/procedure_size":12,"/rva":501411,"/size":12,"/vaddr":6442952355,"@id":"`CDXGIAdapter::RegisterVideoMemoryBudgetChangeNotificationEvent'::`1'::dtor$6"}
 {"/procedure_size":12,"/rva":527794,"/size":12,"/vaddr":6442978738,"@id":"`CUseCountedObject<CD3D12Resource>::CUseCountedObject<CD3D12Resource>'::`1'::dtor$0"}
 {"/procedure_size":12,"/rva":368303,"/size":12,"/vaddr":6442819247,"@id":"`CopySrcToStagingSurface'::`1'::dtor$0"}

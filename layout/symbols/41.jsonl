@@ -19,10 +19,10 @@
 {"/procedure_size":261,"/rva":144076,"/size":261,"/vaddr":6442595020,"@id":"CDXGISwapChain::ScenarioResizeBuffers"}
 {"/procedure_size":38,"/rva":8960,"/size":38,"/vaddr":6442459904,"@id":"CMTUseCountedObject<CDXGISwapChainApplicationClass>::UCReleaseUse"}
 {"/rva":724984,"/size":0,"/vaddr":6443175928,"@id":"EventSetFullscreenStateStop"}
-{"/rva":829784,"/size":0,"/vaddr":6443280728,"@id":"_CTA1?AV_com_error@@"}
+{"/rva":829800,"/size":0,"/vaddr":6443280744,"@id":"_CTA1?AV_com_error@@"}
 {"/rva":851392,"/size":0,"/vaddr":6443302336,"@id":"__hmod__ext_ms_win_ntuser_private_l1_1_1_dll"}
 {"/rva":897912,"/size":0,"/vaddr":6443348856,"@id":"__imp_IsWindow"}
 {"/rva":681736,"/size":0,"/vaddr":6443132680,"@id":"__imp_RegSetValueExA"}
-{"/rva":776704,"/size":0,"/vaddr":6443227648,"@id":"__rtc_izz"}
+{"/rva":776720,"/size":0,"/vaddr":6443227664,"@id":"__rtc_izz"}
 {"/rva":849000,"/size":0,"/vaddr":6443299944,"@id":"__security_cookie_complement"}
 {"/rva":897600,"/size":0,"/vaddr":6443348544,"@id":"ext-ms-win-gdi-dc-create-l1-1-0_NULL_THUNK_DATA_DLA"}
