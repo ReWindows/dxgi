@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":537312,"/size":112,"@id":"?GetBaseAdapter@CD3D12Device@@AEAAJAEAV?$CComPtr@UIDXGIAdapter@@@ATL@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":140016,"/size":32,"@id":"?ReleaseLock@?$CLockedIndirectFactoryChild@VCDXGIAdapter@@@@UEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":517432,"/size":132,"@id":"?_Reserve@?$vector@IV?$allocator@I@std@@@std@@IEAAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":395778,"/size":12,"@id":"`IsCompatibleWithDevice'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":190674,"/size":12,"@id":"pow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":539040,"/size":112,"@id":"?GetBaseAdapter@CD3D12Device@@AEAAJAEAV?$CComPtr@UIDXGIAdapter@@@ATL@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":143424,"/size":32,"@id":"?ReleaseLock@?$CLockedIndirectFactoryChild@VCDXGIAdapter@@@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":519160,"/size":132,"@id":"?_Reserve@?$vector@IV?$allocator@I@std@@@std@@IEAAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":397490,"/size":12,"@id":"`IsCompatibleWithDevice'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":195090,"/size":12,"@id":"pow"}

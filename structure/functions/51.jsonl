@@ -7,5 +7,6 @@
 {"@id":"?SubscribeFeatureStateCacheToConfigurationChanges@EnabledStateManager@details@wil@@QEAAXPEATwil_details_FeatureStateCache@@W4wil_FeatureChangeTime@@I@Z","symbol_ids":["?SubscribeFeatureStateCacheToConfigurationChanges@EnabledStateManager@details@wil@@QEAAXPEATwil_details_FeatureStateCache@@W4wil_FeatureChangeTime@@I@Z","wil::details::EnabledStateManager::SubscribeFeatureStateCacheToConfigurationChanges"]}
 {"@id":"SdbGetFirstChild","symbol_ids":["SdbGetFirstChild"]}
 {"@id":"__imp_load_OpenClipboard","symbol_ids":["__imp_load_OpenClipboard"]}
+{"@id":"`CD3D12Device::OpenSharedResource1Extended'::`1'::dtor$2","symbol_ids":["`CD3D12Device::OpenSharedResource1Extended'::`1'::dtor$2"]}
 {"@id":"`CDXGIFactory::OnPrintScreen'::`1'::catch$14","symbol_ids":["`CDXGIFactory::OnPrintScreen'::`1'::catch$14"]}
 {"@id":"`CDXGIOutput::GetDisplaySurfaceDataForDIB'::`1'::catch$10","symbol_ids":["`CDXGIOutput::GetDisplaySurfaceDataForDIB'::`1'::catch$10"]}

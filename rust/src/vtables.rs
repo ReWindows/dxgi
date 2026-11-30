@@ -10,1488 +10,1496 @@ pub struct VTableInfo { pub name: &'static str, pub rva: u32, pub first_slot: us
 pub struct VTableSlot { pub table_rva: u32, pub slot: u32, pub byte_offset: u32, pub target_rva: u32, pub target_id: Option<&'static str>, pub target_name: Option<&'static str>, pub ambiguous: bool, pub this_adjustment: Option<i32> }
 
 pub static VTABLES: &[VTableInfo] = &[
-    VTableInfo { name: "const wistd::__function::__func<class <lambda_8db0ce862824541f40dfb767113f1e28>, bool __cdecl (void *, uint64_t, class <lambda_8db0ce862824541f40dfb767113f1e28>, void *, unsigned int)>::`vftable'", rva: 0x9B000, first_slot: 0, slot_count: 5, confidence: "likely" },
-    VTableInfo { name: "const ThreadAffinitizedWorkerThread<enum MUTEX_COMMANDS>::`vftable'", rva: 0x9B028, first_slot: 5, slot_count: 2, confidence: "likely" },
-    VTableInfo { name: "const CModule::`vftable'", rva: 0x9B038, first_slot: 7, slot_count: 6, confidence: "likely" },
-    VTableInfo { name: "const CDXGIMutexInSeparateThread::`vftable'", rva: 0x9B068, first_slot: 13, slot_count: 2, confidence: "likely" },
-    VTableInfo { name: "const ATL::CComObject<class CDXGIAdapter>::`vftable'{for `IDXGIAdapterPartner'}", rva: 0x9B078, first_slot: 15, slot_count: 4, confidence: "likely" },
-    VTableInfo { name: "const ATL::CComObject<class CDXGIAdapter>::`vftable'{for `IDXGIAdapterDWM'}", rva: 0x9B098, first_slot: 19, slot_count: 6, confidence: "likely" },
-    VTableInfo { name: "const ATL::CComObject<class CDXGIAdapter>::`vftable'{for `IDXGIAdapterInternal2'}", rva: 0x9B0C8, first_slot: 25, slot_count: 14, confidence: "likely" },
-    VTableInfo { name: "const ATL::CComObject<class CDXGIAdapter>::`vftable'{for `CLockedFactoryChild'}", rva: 0x9B138, first_slot: 39, slot_count: 2, confidence: "likely" },
-    VTableInfo { name: "const ATL::CComObject<class CDXGIAdapter>::`vftable'{for `CDestructionNotifier'}", rva: 0x9B148, first_slot: 41, slot_count: 5, confidence: "likely" },
-    VTableInfo { name: "const ATL::CComObject<class CDXGIAdapter>::`vftable'{for `IDXGIAdapter4'}", rva: 0x9B170, first_slot: 46, slot_count: 25, confidence: "likely" },
-    VTableInfo { name: "const ATL::CComObject<class CDXGIFactory>::`vftable'{for `CLockedObject'}", rva: 0x9B238, first_slot: 71, slot_count: 2, confidence: "likely" },
-    VTableInfo { name: "const ATL::CComObject<class CDXGIFactory>::`vftable'{for `ILockOwner'}", rva: 0x9B248, first_slot: 73, slot_count: 6, confidence: "likely" },
-    VTableInfo { name: "const ATL::CComObject<class CDXGIFactory>::`vftable'{for `IDXGIFactoryTest'}", rva: 0x9B278, first_slot: 79, slot_count: 4, confidence: "likely" },
-    VTableInfo { name: "const ATL::CComObject<class CDXGIFactory>::`vftable'{for `IDXGIFactoryPartner'}", rva: 0x9B298, first_slot: 83, slot_count: 7, confidence: "likely" },
-    VTableInfo { name: "const ATL::CComObject<class CDXGIFactory>::`vftable'{for `IDXGIDisplayControl'}", rva: 0x9B2D0, first_slot: 90, slot_count: 5, confidence: "likely" },
-    VTableInfo { name: "const ATL::CComObject<class CDXGIFactory>::`vftable'{for `IDXGIDebugProducer'}", rva: 0x9B2F8, first_slot: 95, slot_count: 6, confidence: "likely" },
-    VTableInfo { name: "const ATL::CComObject<class CDXGIFactory>::`vftable'{for `IDXGIFactoryDWM'}", rva: 0x9B328, first_slot: 101, slot_count: 4, confidence: "likely" },
-    VTableInfo { name: "const ATL::CComObject<class CDXGIFactory>::`vftable'{for `IDXGIFactoryDWM2'}", rva: 0x9B348, first_slot: 105, slot_count: 9, confidence: "likely" },
-    VTableInfo { name: "const ATL::CComObject<class CDXGIFactory>::`vftable'{for `IDXGIFactoryMedia'}", rva: 0x9B390, first_slot: 114, slot_count: 5, confidence: "likely" },
-    VTableInfo { name: "const ATL::CComObject<class CDXGIFactory>::`vftable'{for `IDXGIFactoryInternal'}", rva: 0x9B3B8, first_slot: 119, slot_count: 6, confidence: "likely" },
-    VTableInfo { name: "const ATL::CComObject<class CDXGIFactory>::`vftable'{for `CDestructionNotifier'}", rva: 0x9B3E8, first_slot: 125, slot_count: 5, confidence: "likely" },
-    VTableInfo { name: "const ATL::CComObject<class CDXGIFactory>::`vftable'{for `IDXGIFactory7'}", rva: 0x9B410, first_slot: 130, slot_count: 33, confidence: "likely" },
-    VTableInfo { name: "const CDXGKernelEnumeration::`vftable'", rva: 0x9B518, first_slot: 163, slot_count: 5, confidence: "likely" },
-    VTableInfo { name: "const CDXGIIUnknownNotifier<class CDXGISwapChain, class CDXGIFactory>::`vftable'", rva: 0x9D2C8, first_slot: 168, slot_count: 3, confidence: "likely" },
-    VTableInfo { name: "const CDXGISwapChain::`vftable'{for `IDXGISwapChainTest'}", rva: 0x9D2E0, first_slot: 171, slot_count: 11, confidence: "likely" },
-    VTableInfo { name: "const CDXGISwapChain::`vftable'{for `IDXGIDecodeSwapChain'}", rva: 0x9D338, first_slot: 182, slot_count: 12, confidence: "likely" },
-    VTableInfo { name: "const CDXGISwapChain::`vftable'{for `IDXGISwapChainInternal'}", rva: 0x9D398, first_slot: 194, slot_count: 6, confidence: "likely" },
-    VTableInfo { name: "const CDXGISwapChain::`vftable'{for `IDXGISwapChainMedia'}", rva: 0x9D3C8, first_slot: 200, slot_count: 6, confidence: "likely" },
-    VTableInfo { name: "const CDXGISwapChain::`vftable'{for `IDXGISwapChainPartner'}", rva: 0x9D3F8, first_slot: 206, slot_count: 12, confidence: "likely" },
-    VTableInfo { name: "const CDXGISwapChain::`vftable'{for `IDXGISwapChainXAML'}", rva: 0x9D458, first_slot: 218, slot_count: 8, confidence: "likely" },
-    VTableInfo { name: "const CDXGISwapChain::`vftable'{for `IDXGISwapChainDWM1'}", rva: 0x9D498, first_slot: 226, slot_count: 35, confidence: "likely" },
-    VTableInfo { name: "const CDXGISwapChain::`vftable'{for `CDestructionNotifier'}", rva: 0x9D5B0, first_slot: 261, slot_count: 5, confidence: "likely" },
-    VTableInfo { name: "const CDXGISwapChain::`vftable'{for `IUseCounted2'}", rva: 0x9D5D8, first_slot: 266, slot_count: 9, confidence: "likely" },
-    VTableInfo { name: "const CDXGISwapChain::`vftable'{for `IDXGISwapChain4'}", rva: 0x9D620, first_slot: 275, slot_count: 42, confidence: "likely" },
-    VTableInfo { name: "const std::_System_error_category::`vftable'", rva: 0x9D8B0, first_slot: 317, slot_count: 6, confidence: "likely" },
-    VTableInfo { name: "const std::_Iostream_error_category::`vftable'", rva: 0x9D8E0, first_slot: 323, slot_count: 6, confidence: "likely" },
-    VTableInfo { name: "const ProxyWindow::`vftable'", rva: 0x9D910, first_slot: 329, slot_count: 2, confidence: "likely" },
-    VTableInfo { name: "const CDXGITelemetryHelper::`vftable'", rva: 0x9D920, first_slot: 331, slot_count: 2, confidence: "likely" },
-    VTableInfo { name: "const std::_Generic_error_category::`vftable'", rva: 0x9DA38, first_slot: 333, slot_count: 6, confidence: "likely" },
-    VTableInfo { name: "const std::error_category::`vftable'", rva: 0x9DA68, first_slot: 339, slot_count: 6, confidence: "likely" },
-    VTableInfo { name: "const CMTUseCountedObject<class CDXGISwapChainApplicationClass>::`vftable'{for `IDXGISwapChainTest'}", rva: 0x9DA98, first_slot: 345, slot_count: 11, confidence: "likely" },
-    VTableInfo { name: "const CMTUseCountedObject<class CDXGISwapChainApplicationClass>::`vftable'{for `IDXGIDecodeSwapChain'}", rva: 0x9DAF0, first_slot: 356, slot_count: 12, confidence: "likely" },
-    VTableInfo { name: "const CMTUseCountedObject<class CDXGISwapChainApplicationClass>::`vftable'{for `IDXGISwapChainInternal'}", rva: 0x9DB50, first_slot: 368, slot_count: 6, confidence: "likely" },
-    VTableInfo { name: "const CMTUseCountedObject<class CDXGISwapChainApplicationClass>::`vftable'{for `IDXGISwapChainMedia'}", rva: 0x9DB80, first_slot: 374, slot_count: 6, confidence: "likely" },
-    VTableInfo { name: "const CMTUseCountedObject<class CDXGISwapChainApplicationClass>::`vftable'{for `IDXGISwapChainPartner'}", rva: 0x9DBB0, first_slot: 380, slot_count: 12, confidence: "likely" },
-    VTableInfo { name: "const CMTUseCountedObject<class CDXGISwapChainApplicationClass>::`vftable'{for `IDXGISwapChainXAML'}", rva: 0x9DC10, first_slot: 392, slot_count: 8, confidence: "likely" },
-    VTableInfo { name: "const CMTUseCountedObject<class CDXGISwapChainApplicationClass>::`vftable'{for `IDXGISwapChainDWM1'}", rva: 0x9DC50, first_slot: 400, slot_count: 35, confidence: "likely" },
-    VTableInfo { name: "const CMTUseCountedObject<class CDXGISwapChainApplicationClass>::`vftable'{for `CDestructionNotifier'}", rva: 0x9DD68, first_slot: 435, slot_count: 5, confidence: "likely" },
-    VTableInfo { name: "const CMTUseCountedObject<class CDXGISwapChainApplicationClass>::`vftable'{for `IUseCounted2'}", rva: 0x9DD90, first_slot: 440, slot_count: 9, confidence: "likely" },
-    VTableInfo { name: "const CMTUseCountedObject<class CDXGISwapChainApplicationClass>::`vftable'{for `IDXGISwapChain4'}", rva: 0x9DDD8, first_slot: 449, slot_count: 46, confidence: "likely" },
-    VTableInfo { name: "const CMTUseCountedObject<class CDXGISwapChainDWMClass<class CDXGISwapChainDWMLegacy> >::`vftable'{for `IDXGISwapChainTest'}", rva: 0x9DF48, first_slot: 495, slot_count: 11, confidence: "likely" },
-    VTableInfo { name: "const CMTUseCountedObject<class CDXGISwapChainDWMClass<class CDXGISwapChainDWMLegacy> >::`vftable'{for `IDXGIDecodeSwapChain'}", rva: 0x9DFA0, first_slot: 506, slot_count: 12, confidence: "likely" },
-    VTableInfo { name: "const CMTUseCountedObject<class CDXGISwapChainDWMClass<class CDXGISwapChainDWMLegacy> >::`vftable'{for `IDXGISwapChainInternal'}", rva: 0x9E000, first_slot: 518, slot_count: 6, confidence: "likely" },
-    VTableInfo { name: "const CMTUseCountedObject<class CDXGISwapChainDWMClass<class CDXGISwapChainDWMLegacy> >::`vftable'{for `IDXGISwapChainMedia'}", rva: 0x9E030, first_slot: 524, slot_count: 6, confidence: "likely" },
-    VTableInfo { name: "const CMTUseCountedObject<class CDXGISwapChainDWMClass<class CDXGISwapChainDWMLegacy> >::`vftable'{for `IDXGISwapChainPartner'}", rva: 0x9E060, first_slot: 530, slot_count: 12, confidence: "likely" },
-    VTableInfo { name: "const CMTUseCountedObject<class CDXGISwapChainDWMClass<class CDXGISwapChainDWMLegacy> >::`vftable'{for `IDXGISwapChainXAML'}", rva: 0x9E0C0, first_slot: 542, slot_count: 8, confidence: "likely" },
-    VTableInfo { name: "const CMTUseCountedObject<class CDXGISwapChainDWMClass<class CDXGISwapChainDWMLegacy> >::`vftable'{for `IDXGISwapChainDWM1'}", rva: 0x9E100, first_slot: 550, slot_count: 35, confidence: "likely" },
-    VTableInfo { name: "const CMTUseCountedObject<class CDXGISwapChainDWMClass<class CDXGISwapChainDWMLegacy> >::`vftable'{for `CDestructionNotifier'}", rva: 0x9E218, first_slot: 585, slot_count: 5, confidence: "likely" },
-    VTableInfo { name: "const CMTUseCountedObject<class CDXGISwapChainDWMClass<class CDXGISwapChainDWMLegacy> >::`vftable'{for `IUseCounted2'}", rva: 0x9E240, first_slot: 590, slot_count: 9, confidence: "likely" },
-    VTableInfo { name: "const CMTUseCountedObject<class CDXGISwapChainDWMClass<class CDXGISwapChainDWMLegacy> >::`vftable'{for `IDXGISwapChain4'}", rva: 0x9E288, first_slot: 599, slot_count: 46, confidence: "likely" },
-    VTableInfo { name: "const ATL::CComContainedObject<class CDXGISwapChainDWMLegacy>::`vftable'", rva: 0x9E3F8, first_slot: 645, slot_count: 35, confidence: "likely" },
-    VTableInfo { name: "const ATL::CComCachedTearOffObject<class CDXGISwapChainDWMLegacy>::`vftable'", rva: 0x9E510, first_slot: 680, slot_count: 3, confidence: "likely" },
-    VTableInfo { name: "const CDXGIIUnknownNotifier<void, class CDXGIOutput>::`vftable'", rva: 0x9E528, first_slot: 683, slot_count: 3, confidence: "likely" },
-    VTableInfo { name: "const ATL::CComObject<class CDXGIOutput>::`vftable'{for `IDXGIOutputPartner'}", rva: 0x9E540, first_slot: 686, slot_count: 4, confidence: "likely" },
-    VTableInfo { name: "const ATL::CComObject<class CDXGIOutput>::`vftable'{for `IDXGIOutputDWM'}", rva: 0x9E560, first_slot: 690, slot_count: 13, confidence: "likely" },
-    VTableInfo { name: "const ATL::CComObject<class CDXGIOutput>::`vftable'{for `CLockedIndirectFactoryChild<class CDXGIAdapter>'}", rva: 0x9E5C8, first_slot: 703, slot_count: 2, confidence: "likely" },
-    VTableInfo { name: "const ATL::CComObject<class CDXGIOutput>::`vftable'{for `CDestructionNotifier'}", rva: 0x9E5D8, first_slot: 705, slot_count: 5, confidence: "likely" },
-    VTableInfo { name: "const ATL::CComObject<class CDXGIOutput>::`vftable'{for `IDXGIOutput6'}", rva: 0x9E600, first_slot: 710, slot_count: 35, confidence: "likely" },
-    VTableInfo { name: "const std::length_error::`vftable'", rva: 0x9E718, first_slot: 745, slot_count: 2, confidence: "likely" },
-    VTableInfo { name: "const std::bad_function_call::`vftable'", rva: 0x9E728, first_slot: 747, slot_count: 2, confidence: "likely" },
-    VTableInfo { name: "const type_info::`vftable'", rva: 0x9F0F0, first_slot: 749, slot_count: 1, confidence: "likely" },
-    VTableInfo { name: "const wistd::__function::__base<void __cdecl (struct AUTOHDR_STRENGTH_WNF const &)>::`vftable'", rva: 0x9F278, first_slot: 750, slot_count: 5, confidence: "likely" },
-    VTableInfo { name: "const CSourceBits::`vftable'", rva: 0x9F360, first_slot: 755, slot_count: 5, confidence: "likely" },
-    VTableInfo { name: "const std::bad_alloc::`vftable'", rva: 0x9F528, first_slot: 760, slot_count: 2, confidence: "likely" },
-    VTableInfo { name: "const CTelemetryHelper::`vftable'", rva: 0x9F568, first_slot: 762, slot_count: 2, confidence: "likely" },
-    VTableInfo { name: "const std::_Func_base<void, struct std::_Nil, struct std::_Nil, struct std::_Nil, struct std::_Nil, struct std::_Nil, struct std::_Nil, struct std::_Nil>::`vftable'", rva: 0x9F578, first_slot: 764, slot_count: 19, confidence: "likely" },
-    VTableInfo { name: "const CHDRConverterImpl::`vftable'", rva: 0x9F610, first_slot: 783, slot_count: 6, confidence: "likely" },
-    VTableInfo { name: "const wil::details::wnf_subscription_state_base::`vftable'", rva: 0x9F640, first_slot: 789, slot_count: 6, confidence: "likely" },
-    VTableInfo { name: "const CLockedFactoryChild::`vftable'", rva: 0x9FFF0, first_slot: 795, slot_count: 2, confidence: "likely" },
-    VTableInfo { name: "const CLockedObject::`vftable'", rva: 0xA0000, first_slot: 797, slot_count: 2, confidence: "likely" },
-    VTableInfo { name: "const CPublicUseCountWatcher::`vftable'", rva: 0xA0010, first_slot: 799, slot_count: 9, confidence: "likely" },
-    VTableInfo { name: "const wil::ResultException::`vftable'", rva: 0xA0468, first_slot: 808, slot_count: 2, confidence: "likely" },
-    VTableInfo { name: "const ATL::CComObject<class CDXGIOutputDuplication>::`vftable'", rva: 0xA0478, first_slot: 810, slot_count: 2, confidence: "likely" },
-    VTableInfo { name: "const ATL::CComObject<class CDXGIHMDEmulatedOutput>::`vftable'{for `CLockedIndirectFactoryChild<class CDXGIAdapter>'}", rva: 0xA0488, first_slot: 812, slot_count: 2, confidence: "likely" },
-    VTableInfo { name: "const ATL::CComObject<class CDXGIHMDEmulatedOutput>::`vftable'{for `IDXGIOutputPartner'}", rva: 0xA0498, first_slot: 814, slot_count: 4, confidence: "likely" },
-    VTableInfo { name: "const ATL::CComObject<class CDXGIHMDEmulatedOutput>::`vftable'{for `IDXGIOutputDWM'}", rva: 0xA04B8, first_slot: 818, slot_count: 13, confidence: "likely" },
-    VTableInfo { name: "const ATL::CComObject<class CDXGIHMDEmulatedOutput>::`vftable'{for `CDestructionNotifier'}", rva: 0xA0520, first_slot: 831, slot_count: 5, confidence: "likely" },
-    VTableInfo { name: "const ATL::CComObject<class CDXGIHMDEmulatedOutput>::`vftable'{for `IDXGIOutput6'}", rva: 0xA0548, first_slot: 836, slot_count: 35, confidence: "likely" },
-    VTableInfo { name: "const _com_error::`vftable'", rva: 0xA0690, first_slot: 871, slot_count: 1, confidence: "likely" },
-    VTableInfo { name: "const ATL::CComObject<class CDXGIOutputDuplication>::`vftable'{for `CDestructionNotifier'}", rva: 0xA0698, first_slot: 872, slot_count: 5, confidence: "likely" },
-    VTableInfo { name: "const ATL::CComObject<class CDXGIOutputDuplication>::`vftable'{for `IDXGIOutputDuplication'}", rva: 0xA06C0, first_slot: 877, slot_count: 16, confidence: "likely" },
-    VTableInfo { name: "const CSourceBitsDIBSection::`vftable'", rva: 0xA0788, first_slot: 893, slot_count: 5, confidence: "likely" },
-    VTableInfo { name: "const CSourceBitsExistingDXGISurface::`vftable'", rva: 0xA07B0, first_slot: 898, slot_count: 5, confidence: "likely" },
-    VTableInfo { name: "const CCloserDMF<4>::`vftable'", rva: 0xA07D8, first_slot: 903, slot_count: 1, confidence: "likely" },
-    VTableInfo { name: "const CCloserDMF<3>::`vftable'", rva: 0xA07E0, first_slot: 904, slot_count: 1, confidence: "likely" },
-    VTableInfo { name: "const CCloserDMF<2>::`vftable'", rva: 0xA07E8, first_slot: 905, slot_count: 1, confidence: "likely" },
-    VTableInfo { name: "const CCloserDMF<1>::`vftable'", rva: 0xA07F0, first_slot: 906, slot_count: 1, confidence: "likely" },
-    VTableInfo { name: "const CCloserDMF<0>::`vftable'", rva: 0xA07F8, first_slot: 907, slot_count: 16, confidence: "likely" },
-    VTableInfo { name: "const Windows::Foundation::ITypedEventHandler<class Windows::UI::Composition::Core::CompositorController *, struct IInspectable *>::`vftable'", rva: 0xA0878, first_slot: 923, slot_count: 4, confidence: "likely" },
-    VTableInfo { name: "const Microsoft::WRL::FtmBase::`vftable'", rva: 0xA0898, first_slot: 927, slot_count: 9, confidence: "likely" },
-    VTableInfo { name: "const Microsoft::WRL::RuntimeClass<struct Microsoft::WRL::RuntimeClassFlags<2>, struct Microsoft::WRL::Implements<struct Microsoft::WRL::RuntimeClassFlags<2>, struct Windows::Foundation::ITypedEventHandler<class Windows::UI::Composition::Core::CompositorController *, struct IInspectable *>, class Microsoft::WRL::FtmBase> >::`vftable'{for `Microsoft::WRL::Details::ImplementsHelper<struct Microsoft::WRL::RuntimeClassFlags<2>, 1, struct Microsoft::WRL::Details::ImplementsMarker<class Microsoft::WRL::FtmBase> >'}", rva: 0xA08E0, first_slot: 936, slot_count: 9, confidence: "likely" },
-    VTableInfo { name: "const Microsoft::WRL::RuntimeClass<struct Microsoft::WRL::RuntimeClassFlags<2>, struct Microsoft::WRL::Implements<struct Microsoft::WRL::RuntimeClassFlags<2>, struct Windows::Foundation::ITypedEventHandler<class Windows::UI::Composition::Core::CompositorController *, struct IInspectable *>, class Microsoft::WRL::FtmBase> >::`vftable'{for `Windows::Foundation::ITypedEventHandler<class Windows::UI::Composition::Core::CompositorController *, struct IInspectable *>'}", rva: 0xA0928, first_slot: 945, slot_count: 10, confidence: "likely" },
-    VTableInfo { name: "const CMTUseCountedObject<class CDXGIIndirectSwapChain>::`vftable'", rva: 0xA09F8, first_slot: 955, slot_count: 8, confidence: "likely" },
-    VTableInfo { name: "const CMTUseCountedObject<class CDXGIIndirectSwapChain>::`vftable'{for `CDestructionNotifier'}", rva: 0xA0A38, first_slot: 963, slot_count: 5, confidence: "likely" },
-    VTableInfo { name: "const CMTUseCountedObject<class CDXGIIndirectSwapChain>::`vftable'{for `IUseCounted2'}", rva: 0xA0A60, first_slot: 968, slot_count: 9, confidence: "likely" },
-    VTableInfo { name: "const CMTUseCountedObject<class CDXGIIndirectSwapChain>::`vftable'{for `IDXGIIndirectSwapChain'}", rva: 0xA0AA8, first_slot: 977, slot_count: 20, confidence: "likely" },
-    VTableInfo { name: "const CLockOwner::`vftable'", rva: 0xA0B48, first_slot: 997, slot_count: 6, confidence: "likely" },
-    VTableInfo { name: "const TComObject<class CD3D12Device>::`vftable'{for `IDXGIDeviceInternal3'}", rva: 0xA0B78, first_slot: 1003, slot_count: 52, confidence: "likely" },
-    VTableInfo { name: "const TComObject<class CD3D12Device>::`vftable'{for `ID3D12LifetimeOwner'}", rva: 0xA0D18, first_slot: 1055, slot_count: 4, confidence: "likely" },
-    VTableInfo { name: "const TComObject<class CD3D12Device>::`vftable'{for `ID3D12SwapChainAssistant'}", rva: 0xA0D38, first_slot: 1059, slot_count: 7, confidence: "likely" },
-    VTableInfo { name: "const IDXGILightweightDevice::`vftable'", rva: 0xA0DD0, first_slot: 1066, slot_count: 10, confidence: "likely" },
-    VTableInfo { name: "const ATL::CComObject<class CDXGILightweightDevice>::`vftable'{for `CDestructionNotifier'}", rva: 0xA0E20, first_slot: 1076, slot_count: 5, confidence: "likely" },
-    VTableInfo { name: "const ATL::CComObject<class CDXGILightweightDevice>::`vftable'{for `IDXGILightweightDevice'}", rva: 0xA0E48, first_slot: 1081, slot_count: 11, confidence: "likely" },
-    VTableInfo { name: "const CDXGILightweightDevice::`vftable'{for `CDestructionNotifier'}", rva: 0xA0EA0, first_slot: 1092, slot_count: 5, confidence: "likely" },
-    VTableInfo { name: "const CDXGILightweightDevice::`vftable'{for `IDXGILightweightDevice'}", rva: 0xA0EC8, first_slot: 1097, slot_count: 10, confidence: "likely" },
-    VTableInfo { name: "const CUseCountedObject<class CD3D12Fence>::`vftable'{for `IDXGIFenceInternal'}", rva: 0xA0FC8, first_slot: 1107, slot_count: 5, confidence: "likely" },
-    VTableInfo { name: "const CUseCountedObject<class CD3D12Fence>::`vftable'{for `IUseCounted'}", rva: 0xA0FF0, first_slot: 1112, slot_count: 11, confidence: "likely" },
-    VTableInfo { name: "const CUseCountedObject<class CD3D12Resource>::`vftable'{for `IDXGIResourceInternal2'}", rva: 0xA1048, first_slot: 1123, slot_count: 9, confidence: "likely" },
-    VTableInfo { name: "const CUseCountedObject<class CD3D12Resource>::`vftable'{for `IDXGISurface'}", rva: 0xA1090, first_slot: 1132, slot_count: 11, confidence: "likely" },
-    VTableInfo { name: "const CUseCountedObject<class CD3D12Resource>::`vftable'{for `IDXGIResource1'}", rva: 0xA10E8, first_slot: 1143, slot_count: 14, confidence: "likely" },
-    VTableInfo { name: "const CUseCountedObject<class CD3D12Resource>::`vftable'{for `IUseCounted'}", rva: 0xA1158, first_slot: 1157, slot_count: 11, confidence: "likely" },
-    VTableInfo { name: "const CDelegatingUseCountedObject<class CD3D12Resource>::`vftable'{for `IDXGIResourceInternal2'}", rva: 0xA1270, first_slot: 1168, slot_count: 9, confidence: "likely" },
-    VTableInfo { name: "const CDelegatingUseCountedObject<class CD3D12Resource>::`vftable'{for `IDXGISurface'}", rva: 0xA12B8, first_slot: 1177, slot_count: 11, confidence: "likely" },
-    VTableInfo { name: "const CDelegatingUseCountedObject<class CD3D12Resource>::`vftable'{for `IDXGIResource1'}", rva: 0xA1310, first_slot: 1188, slot_count: 14, confidence: "likely" },
-    VTableInfo { name: "const CDelegatingUseCountedObject<class CD3D12Resource>::`vftable'{for `IUseCounted'}", rva: 0xA1380, first_slot: 1202, slot_count: 11, confidence: "likely" },
-    VTableInfo { name: "const CD3D12Device::`vftable'{for `ID3D12SwapChainAssistant'}", rva: 0xA13D8, first_slot: 1213, slot_count: 7, confidence: "likely" },
-    VTableInfo { name: "const CD3D12Device::`vftable'{for `ID3D12LifetimeOwner'}", rva: 0xA1410, first_slot: 1220, slot_count: 4, confidence: "likely" },
-    VTableInfo { name: "const CD3D12Device::`vftable'{for `IDXGIDeviceInternal3'}", rva: 0xA1430, first_slot: 1224, slot_count: 51, confidence: "likely" },
-    VTableInfo { name: "const CD3D12Resource::`vftable'{for `IDXGIResourceInternal2'}", rva: 0xA15C8, first_slot: 1275, slot_count: 9, confidence: "likely" },
-    VTableInfo { name: "const CD3D12Resource::`vftable'{for `IDXGISurface'}", rva: 0xA1610, first_slot: 1284, slot_count: 11, confidence: "likely" },
-    VTableInfo { name: "const CD3D12Resource::`vftable'{for `IDXGIResource1'}", rva: 0xA1668, first_slot: 1295, slot_count: 14, confidence: "likely" },
-    VTableInfo { name: "const CD3D12Fence::`vftable'{for `IUseCounted'}", rva: 0xA16D8, first_slot: 1309, slot_count: 8, confidence: "likely" },
-    VTableInfo { name: "const CD3D12Fence::`vftable'{for `IDXGIFenceInternal'}", rva: 0xA1718, first_slot: 1317, slot_count: 5, confidence: "likely" },
-    VTableInfo { name: "const wil::details::wnf_subscription_state<struct AUTOHDR_STRENGTH_WNF>::`vftable'", rva: 0xA1740, first_slot: 1322, slot_count: 1, confidence: "likely" },
-    VTableInfo { name: "const CHDRConverterDx11::`vftable'", rva: 0xA1748, first_slot: 1323, slot_count: 6, confidence: "likely" },
-    VTableInfo { name: "const CHDRConverterDx12::`vftable'", rva: 0xA1778, first_slot: 1329, slot_count: 6, confidence: "likely" },
-    VTableInfo { name: "const CHDRConverter::`vftable'", rva: 0xA17A8, first_slot: 1335, slot_count: 7, confidence: "likely" },
+    VTableInfo { name: "const ThreadAffinitizedWorkerThread<enum MUTEX_COMMANDS>::`vftable'", rva: 0x9B000, first_slot: 0, slot_count: 2, confidence: "likely" },
+    VTableInfo { name: "const CDXGISwapChain::`vftable'{for `IDXGISwapChainTest'}", rva: 0x9B010, first_slot: 2, slot_count: 11, confidence: "likely" },
+    VTableInfo { name: "const CDXGISwapChain::`vftable'{for `IDXGIDecodeSwapChain'}", rva: 0x9B068, first_slot: 13, slot_count: 12, confidence: "likely" },
+    VTableInfo { name: "const CDXGISwapChain::`vftable'{for `IDXGISwapChainInternal'}", rva: 0x9B0C8, first_slot: 25, slot_count: 6, confidence: "likely" },
+    VTableInfo { name: "const CDXGISwapChain::`vftable'{for `IDXGISwapChainMedia'}", rva: 0x9B0F8, first_slot: 31, slot_count: 6, confidence: "likely" },
+    VTableInfo { name: "const CDXGISwapChain::`vftable'{for `IDXGISwapChainPartner'}", rva: 0x9B128, first_slot: 37, slot_count: 12, confidence: "likely" },
+    VTableInfo { name: "const CDXGISwapChain::`vftable'{for `IDXGISwapChainXAML'}", rva: 0x9B188, first_slot: 49, slot_count: 8, confidence: "likely" },
+    VTableInfo { name: "const CDXGISwapChain::`vftable'{for `IDXGISwapChainDWM1'}", rva: 0x9B1C8, first_slot: 57, slot_count: 35, confidence: "likely" },
+    VTableInfo { name: "const CDXGISwapChain::`vftable'{for `CDestructionNotifier'}", rva: 0x9B2E0, first_slot: 92, slot_count: 5, confidence: "likely" },
+    VTableInfo { name: "const CDXGISwapChain::`vftable'{for `IUseCounted2'}", rva: 0x9B308, first_slot: 97, slot_count: 9, confidence: "likely" },
+    VTableInfo { name: "const CDXGISwapChain::`vftable'{for `IDXGISwapChain4'}", rva: 0x9B350, first_slot: 106, slot_count: 42, confidence: "likely" },
+    VTableInfo { name: "const CDXGIIUnknownNotifier<class CDXGISwapChain, class CDXGIFactory>::`vftable'", rva: 0x9B4A0, first_slot: 148, slot_count: 3, confidence: "likely" },
+    VTableInfo { name: "const ATL::CComObject<class CDXGIOutput>::`vftable'{for `IDXGIOutputPartner'}", rva: 0x9B4B8, first_slot: 151, slot_count: 4, confidence: "likely" },
+    VTableInfo { name: "const ATL::CComObject<class CDXGIOutput>::`vftable'{for `IDXGIOutputDWM'}", rva: 0x9B4D8, first_slot: 155, slot_count: 13, confidence: "likely" },
+    VTableInfo { name: "const ATL::CComObject<class CDXGIOutput>::`vftable'{for `CLockedIndirectFactoryChild<class CDXGIAdapter>'}", rva: 0x9B540, first_slot: 168, slot_count: 2, confidence: "likely" },
+    VTableInfo { name: "const ATL::CComObject<class CDXGIOutput>::`vftable'{for `CDestructionNotifier'}", rva: 0x9B550, first_slot: 170, slot_count: 5, confidence: "likely" },
+    VTableInfo { name: "const ATL::CComObject<class CDXGIOutput>::`vftable'{for `IDXGIOutput6'}", rva: 0x9B578, first_slot: 175, slot_count: 35, confidence: "likely" },
+    VTableInfo { name: "const ATL::CComObject<class CDXGIFactory>::`vftable'{for `CLockedObject'}", rva: 0x9B690, first_slot: 210, slot_count: 2, confidence: "likely" },
+    VTableInfo { name: "const ATL::CComObject<class CDXGIFactory>::`vftable'{for `ILockOwner'}", rva: 0x9B6A0, first_slot: 212, slot_count: 6, confidence: "likely" },
+    VTableInfo { name: "const ATL::CComObject<class CDXGIFactory>::`vftable'{for `IDXGIFactoryTest'}", rva: 0x9B6D0, first_slot: 218, slot_count: 4, confidence: "likely" },
+    VTableInfo { name: "const ATL::CComObject<class CDXGIFactory>::`vftable'{for `IDXGIFactoryPartner'}", rva: 0x9B6F0, first_slot: 222, slot_count: 7, confidence: "likely" },
+    VTableInfo { name: "const ATL::CComObject<class CDXGIFactory>::`vftable'{for `IDXGIDisplayControl'}", rva: 0x9B728, first_slot: 229, slot_count: 5, confidence: "likely" },
+    VTableInfo { name: "const ATL::CComObject<class CDXGIFactory>::`vftable'{for `IDXGIDebugProducer'}", rva: 0x9B750, first_slot: 234, slot_count: 6, confidence: "likely" },
+    VTableInfo { name: "const ATL::CComObject<class CDXGIFactory>::`vftable'{for `IDXGIFactoryDWM'}", rva: 0x9B780, first_slot: 240, slot_count: 4, confidence: "likely" },
+    VTableInfo { name: "const ATL::CComObject<class CDXGIFactory>::`vftable'{for `IDXGIFactoryDWM2'}", rva: 0x9B7A0, first_slot: 244, slot_count: 9, confidence: "likely" },
+    VTableInfo { name: "const ATL::CComObject<class CDXGIFactory>::`vftable'{for `IDXGIFactoryMedia'}", rva: 0x9B7E8, first_slot: 253, slot_count: 5, confidence: "likely" },
+    VTableInfo { name: "const ATL::CComObject<class CDXGIFactory>::`vftable'{for `IDXGIFactoryInternal'}", rva: 0x9B810, first_slot: 258, slot_count: 6, confidence: "likely" },
+    VTableInfo { name: "const ATL::CComObject<class CDXGIFactory>::`vftable'{for `CDestructionNotifier'}", rva: 0x9B840, first_slot: 264, slot_count: 5, confidence: "likely" },
+    VTableInfo { name: "const ATL::CComObject<class CDXGIFactory>::`vftable'{for `IDXGIFactory7'}", rva: 0x9B868, first_slot: 269, slot_count: 33, confidence: "likely" },
+    VTableInfo { name: "const ATL::CComObject<class CDXGIAdapter>::`vftable'{for `IDXGIAdapterPartner'}", rva: 0x9B970, first_slot: 302, slot_count: 4, confidence: "likely" },
+    VTableInfo { name: "const ATL::CComObject<class CDXGIAdapter>::`vftable'{for `IDXGIAdapterDWM'}", rva: 0x9B990, first_slot: 306, slot_count: 6, confidence: "likely" },
+    VTableInfo { name: "const ATL::CComObject<class CDXGIAdapter>::`vftable'{for `IDXGIAdapterInternal2'}", rva: 0x9B9C0, first_slot: 312, slot_count: 14, confidence: "likely" },
+    VTableInfo { name: "const ATL::CComObject<class CDXGIAdapter>::`vftable'{for `CLockedFactoryChild'}", rva: 0x9BA30, first_slot: 326, slot_count: 2, confidence: "likely" },
+    VTableInfo { name: "const ATL::CComObject<class CDXGIAdapter>::`vftable'{for `CDestructionNotifier'}", rva: 0x9BA40, first_slot: 328, slot_count: 5, confidence: "likely" },
+    VTableInfo { name: "const ATL::CComObject<class CDXGIAdapter>::`vftable'{for `IDXGIAdapter4'}", rva: 0x9BA68, first_slot: 333, slot_count: 25, confidence: "likely" },
+    VTableInfo { name: "const wistd::__function::__func<class <lambda_8db0ce862824541f40dfb767113f1e28>, bool __cdecl (void *, uint64_t, class <lambda_8db0ce862824541f40dfb767113f1e28>, void *, unsigned int)>::`vftable'", rva: 0x9BB30, first_slot: 358, slot_count: 5, confidence: "likely" },
+    VTableInfo { name: "const ProxyWindow::`vftable'", rva: 0x9D8E8, first_slot: 363, slot_count: 2, confidence: "likely" },
+    VTableInfo { name: "const CDXGIMutexInSeparateThread::`vftable'", rva: 0x9DA40, first_slot: 365, slot_count: 2, confidence: "likely" },
+    VTableInfo { name: "const CModule::`vftable'", rva: 0x9DA50, first_slot: 367, slot_count: 6, confidence: "likely" },
+    VTableInfo { name: "const std::_System_error_category::`vftable'", rva: 0x9DA80, first_slot: 373, slot_count: 6, confidence: "likely" },
+    VTableInfo { name: "const std::_Iostream_error_category::`vftable'", rva: 0x9DAB0, first_slot: 379, slot_count: 6, confidence: "likely" },
+    VTableInfo { name: "const CDXGITelemetryHelper::`vftable'", rva: 0x9DAE0, first_slot: 385, slot_count: 2, confidence: "likely" },
+    VTableInfo { name: "const std::_Generic_error_category::`vftable'", rva: 0x9DBF8, first_slot: 387, slot_count: 6, confidence: "likely" },
+    VTableInfo { name: "const std::error_category::`vftable'", rva: 0x9DC28, first_slot: 393, slot_count: 6, confidence: "likely" },
+    VTableInfo { name: "const CDXGKernelEnumeration::`vftable'", rva: 0x9DC58, first_slot: 399, slot_count: 5, confidence: "likely" },
+    VTableInfo { name: "const CMTUseCountedObject<class CDXGISwapChainApplicationClass>::`vftable'{for `IDXGISwapChainTest'}", rva: 0x9DC80, first_slot: 404, slot_count: 11, confidence: "likely" },
+    VTableInfo { name: "const CMTUseCountedObject<class CDXGISwapChainApplicationClass>::`vftable'{for `IDXGIDecodeSwapChain'}", rva: 0x9DCD8, first_slot: 415, slot_count: 12, confidence: "likely" },
+    VTableInfo { name: "const CMTUseCountedObject<class CDXGISwapChainApplicationClass>::`vftable'{for `IDXGISwapChainInternal'}", rva: 0x9DD38, first_slot: 427, slot_count: 6, confidence: "likely" },
+    VTableInfo { name: "const CMTUseCountedObject<class CDXGISwapChainApplicationClass>::`vftable'{for `IDXGISwapChainMedia'}", rva: 0x9DD68, first_slot: 433, slot_count: 6, confidence: "likely" },
+    VTableInfo { name: "const CMTUseCountedObject<class CDXGISwapChainApplicationClass>::`vftable'{for `IDXGISwapChainPartner'}", rva: 0x9DD98, first_slot: 439, slot_count: 12, confidence: "likely" },
+    VTableInfo { name: "const CMTUseCountedObject<class CDXGISwapChainApplicationClass>::`vftable'{for `IDXGISwapChainXAML'}", rva: 0x9DDF8, first_slot: 451, slot_count: 8, confidence: "likely" },
+    VTableInfo { name: "const CMTUseCountedObject<class CDXGISwapChainApplicationClass>::`vftable'{for `IDXGISwapChainDWM1'}", rva: 0x9DE38, first_slot: 459, slot_count: 35, confidence: "likely" },
+    VTableInfo { name: "const CMTUseCountedObject<class CDXGISwapChainApplicationClass>::`vftable'{for `CDestructionNotifier'}", rva: 0x9DF50, first_slot: 494, slot_count: 5, confidence: "likely" },
+    VTableInfo { name: "const CMTUseCountedObject<class CDXGISwapChainApplicationClass>::`vftable'{for `IUseCounted2'}", rva: 0x9DF78, first_slot: 499, slot_count: 9, confidence: "likely" },
+    VTableInfo { name: "const CMTUseCountedObject<class CDXGISwapChainApplicationClass>::`vftable'{for `IDXGISwapChain4'}", rva: 0x9DFC0, first_slot: 508, slot_count: 46, confidence: "likely" },
+    VTableInfo { name: "const CMTUseCountedObject<class CDXGISwapChainDWMClass<class CDXGISwapChainDWMLegacy> >::`vftable'{for `IDXGISwapChainTest'}", rva: 0x9E130, first_slot: 554, slot_count: 11, confidence: "likely" },
+    VTableInfo { name: "const CMTUseCountedObject<class CDXGISwapChainDWMClass<class CDXGISwapChainDWMLegacy> >::`vftable'{for `IDXGIDecodeSwapChain'}", rva: 0x9E188, first_slot: 565, slot_count: 12, confidence: "likely" },
+    VTableInfo { name: "const CMTUseCountedObject<class CDXGISwapChainDWMClass<class CDXGISwapChainDWMLegacy> >::`vftable'{for `IDXGISwapChainInternal'}", rva: 0x9E1E8, first_slot: 577, slot_count: 6, confidence: "likely" },
+    VTableInfo { name: "const CMTUseCountedObject<class CDXGISwapChainDWMClass<class CDXGISwapChainDWMLegacy> >::`vftable'{for `IDXGISwapChainMedia'}", rva: 0x9E218, first_slot: 583, slot_count: 6, confidence: "likely" },
+    VTableInfo { name: "const CMTUseCountedObject<class CDXGISwapChainDWMClass<class CDXGISwapChainDWMLegacy> >::`vftable'{for `IDXGISwapChainPartner'}", rva: 0x9E248, first_slot: 589, slot_count: 12, confidence: "likely" },
+    VTableInfo { name: "const CMTUseCountedObject<class CDXGISwapChainDWMClass<class CDXGISwapChainDWMLegacy> >::`vftable'{for `IDXGISwapChainXAML'}", rva: 0x9E2A8, first_slot: 601, slot_count: 8, confidence: "likely" },
+    VTableInfo { name: "const CMTUseCountedObject<class CDXGISwapChainDWMClass<class CDXGISwapChainDWMLegacy> >::`vftable'{for `IDXGISwapChainDWM1'}", rva: 0x9E2E8, first_slot: 609, slot_count: 35, confidence: "likely" },
+    VTableInfo { name: "const CMTUseCountedObject<class CDXGISwapChainDWMClass<class CDXGISwapChainDWMLegacy> >::`vftable'{for `CDestructionNotifier'}", rva: 0x9E400, first_slot: 644, slot_count: 5, confidence: "likely" },
+    VTableInfo { name: "const CMTUseCountedObject<class CDXGISwapChainDWMClass<class CDXGISwapChainDWMLegacy> >::`vftable'{for `IUseCounted2'}", rva: 0x9E428, first_slot: 649, slot_count: 9, confidence: "likely" },
+    VTableInfo { name: "const CMTUseCountedObject<class CDXGISwapChainDWMClass<class CDXGISwapChainDWMLegacy> >::`vftable'{for `IDXGISwapChain4'}", rva: 0x9E470, first_slot: 658, slot_count: 46, confidence: "likely" },
+    VTableInfo { name: "const ATL::CComContainedObject<class CDXGISwapChainDWMLegacy>::`vftable'", rva: 0x9E5E0, first_slot: 704, slot_count: 35, confidence: "likely" },
+    VTableInfo { name: "const ATL::CComCachedTearOffObject<class CDXGISwapChainDWMLegacy>::`vftable'", rva: 0x9E6F8, first_slot: 739, slot_count: 3, confidence: "likely" },
+    VTableInfo { name: "const CDXGIIUnknownNotifier<void, class CDXGIOutput>::`vftable'", rva: 0x9E710, first_slot: 742, slot_count: 3, confidence: "likely" },
+    VTableInfo { name: "const std::length_error::`vftable'", rva: 0x9E728, first_slot: 745, slot_count: 2, confidence: "likely" },
+    VTableInfo { name: "const std::bad_function_call::`vftable'", rva: 0x9E738, first_slot: 747, slot_count: 2, confidence: "likely" },
+    VTableInfo { name: "const type_info::`vftable'", rva: 0x9F100, first_slot: 749, slot_count: 1, confidence: "likely" },
+    VTableInfo { name: "const wistd::__function::__base<void __cdecl (struct AUTOHDR_STRENGTH_WNF const &)>::`vftable'", rva: 0x9F288, first_slot: 750, slot_count: 5, confidence: "likely" },
+    VTableInfo { name: "const CSourceBits::`vftable'", rva: 0x9F370, first_slot: 755, slot_count: 5, confidence: "likely" },
+    VTableInfo { name: "const std::bad_alloc::`vftable'", rva: 0x9F538, first_slot: 760, slot_count: 2, confidence: "likely" },
+    VTableInfo { name: "const CTelemetryHelper::`vftable'", rva: 0x9F578, first_slot: 762, slot_count: 2, confidence: "likely" },
+    VTableInfo { name: "const SwapChainAssistant::`vftable'", rva: 0x9F588, first_slot: 764, slot_count: 7, confidence: "likely" },
+    VTableInfo { name: "const std::_Func_base<void, struct std::_Nil, struct std::_Nil, struct std::_Nil, struct std::_Nil, struct std::_Nil, struct std::_Nil, struct std::_Nil>::`vftable'", rva: 0x9F5C0, first_slot: 771, slot_count: 19, confidence: "likely" },
+    VTableInfo { name: "const CHDRConverterImpl::`vftable'", rva: 0x9F658, first_slot: 790, slot_count: 6, confidence: "likely" },
+    VTableInfo { name: "const wil::details::wnf_subscription_state_base::`vftable'", rva: 0x9F688, first_slot: 796, slot_count: 6, confidence: "likely" },
+    VTableInfo { name: "const CLockedObject::`vftable'", rva: 0xA0040, first_slot: 802, slot_count: 2, confidence: "likely" },
+    VTableInfo { name: "const CLockedFactoryChild::`vftable'", rva: 0xA0050, first_slot: 804, slot_count: 2, confidence: "likely" },
+    VTableInfo { name: "const wil::ResultException::`vftable'", rva: 0xA0468, first_slot: 806, slot_count: 2, confidence: "likely" },
+    VTableInfo { name: "const ATL::CComObject<class CDXGIOutputDuplication>::`vftable'", rva: 0xA0478, first_slot: 808, slot_count: 2, confidence: "likely" },
+    VTableInfo { name: "const ATL::CComObject<class CDXGIHMDEmulatedOutput>::`vftable'{for `CLockedIndirectFactoryChild<class CDXGIAdapter>'}", rva: 0xA0488, first_slot: 810, slot_count: 2, confidence: "likely" },
+    VTableInfo { name: "const ATL::CComObject<class CDXGIHMDEmulatedOutput>::`vftable'{for `IDXGIOutputPartner'}", rva: 0xA0498, first_slot: 812, slot_count: 4, confidence: "likely" },
+    VTableInfo { name: "const ATL::CComObject<class CDXGIHMDEmulatedOutput>::`vftable'{for `IDXGIOutputDWM'}", rva: 0xA04B8, first_slot: 816, slot_count: 13, confidence: "likely" },
+    VTableInfo { name: "const ATL::CComObject<class CDXGIHMDEmulatedOutput>::`vftable'{for `CDestructionNotifier'}", rva: 0xA0520, first_slot: 829, slot_count: 5, confidence: "likely" },
+    VTableInfo { name: "const ATL::CComObject<class CDXGIHMDEmulatedOutput>::`vftable'{for `IDXGIOutput6'}", rva: 0xA0548, first_slot: 834, slot_count: 35, confidence: "likely" },
+    VTableInfo { name: "const _com_error::`vftable'", rva: 0xA0690, first_slot: 869, slot_count: 1, confidence: "likely" },
+    VTableInfo { name: "const ATL::CComObject<class CDXGIOutputDuplication>::`vftable'{for `CDestructionNotifier'}", rva: 0xA0698, first_slot: 870, slot_count: 5, confidence: "likely" },
+    VTableInfo { name: "const ATL::CComObject<class CDXGIOutputDuplication>::`vftable'{for `IDXGIOutputDuplication'}", rva: 0xA06C0, first_slot: 875, slot_count: 16, confidence: "likely" },
+    VTableInfo { name: "const CSourceBitsDIBSection::`vftable'", rva: 0xA0788, first_slot: 891, slot_count: 5, confidence: "likely" },
+    VTableInfo { name: "const CSourceBitsExistingDXGISurface::`vftable'", rva: 0xA07B0, first_slot: 896, slot_count: 5, confidence: "likely" },
+    VTableInfo { name: "const CCloserDMF<4>::`vftable'", rva: 0xA07D8, first_slot: 901, slot_count: 1, confidence: "likely" },
+    VTableInfo { name: "const CCloserDMF<3>::`vftable'", rva: 0xA07E0, first_slot: 902, slot_count: 1, confidence: "likely" },
+    VTableInfo { name: "const CCloserDMF<2>::`vftable'", rva: 0xA07E8, first_slot: 903, slot_count: 1, confidence: "likely" },
+    VTableInfo { name: "const CCloserDMF<1>::`vftable'", rva: 0xA07F0, first_slot: 904, slot_count: 1, confidence: "likely" },
+    VTableInfo { name: "const CCloserDMF<0>::`vftable'", rva: 0xA07F8, first_slot: 905, slot_count: 16, confidence: "likely" },
+    VTableInfo { name: "const Windows::Foundation::ITypedEventHandler<class Windows::UI::Composition::Core::CompositorController *, struct IInspectable *>::`vftable'", rva: 0xA0878, first_slot: 921, slot_count: 4, confidence: "likely" },
+    VTableInfo { name: "const Microsoft::WRL::FtmBase::`vftable'", rva: 0xA0898, first_slot: 925, slot_count: 9, confidence: "likely" },
+    VTableInfo { name: "const Microsoft::WRL::RuntimeClass<struct Microsoft::WRL::RuntimeClassFlags<2>, struct Microsoft::WRL::Implements<struct Microsoft::WRL::RuntimeClassFlags<2>, struct Windows::Foundation::ITypedEventHandler<class Windows::UI::Composition::Core::CompositorController *, struct IInspectable *>, class Microsoft::WRL::FtmBase> >::`vftable'{for `Microsoft::WRL::Details::ImplementsHelper<struct Microsoft::WRL::RuntimeClassFlags<2>, 1, struct Microsoft::WRL::Details::ImplementsMarker<class Microsoft::WRL::FtmBase> >'}", rva: 0xA08E0, first_slot: 934, slot_count: 9, confidence: "likely" },
+    VTableInfo { name: "const Microsoft::WRL::RuntimeClass<struct Microsoft::WRL::RuntimeClassFlags<2>, struct Microsoft::WRL::Implements<struct Microsoft::WRL::RuntimeClassFlags<2>, struct Windows::Foundation::ITypedEventHandler<class Windows::UI::Composition::Core::CompositorController *, struct IInspectable *>, class Microsoft::WRL::FtmBase> >::`vftable'{for `Windows::Foundation::ITypedEventHandler<class Windows::UI::Composition::Core::CompositorController *, struct IInspectable *>'}", rva: 0xA0928, first_slot: 943, slot_count: 10, confidence: "likely" },
+    VTableInfo { name: "const CMTUseCountedObject<class CDXGIIndirectSwapChain>::`vftable'", rva: 0xA09F8, first_slot: 953, slot_count: 8, confidence: "likely" },
+    VTableInfo { name: "const CMTUseCountedObject<class CDXGIIndirectSwapChain>::`vftable'{for `CDestructionNotifier'}", rva: 0xA0A38, first_slot: 961, slot_count: 5, confidence: "likely" },
+    VTableInfo { name: "const CMTUseCountedObject<class CDXGIIndirectSwapChain>::`vftable'{for `IUseCounted2'}", rva: 0xA0A60, first_slot: 966, slot_count: 9, confidence: "likely" },
+    VTableInfo { name: "const CMTUseCountedObject<class CDXGIIndirectSwapChain>::`vftable'{for `IDXGIIndirectSwapChain'}", rva: 0xA0AA8, first_slot: 975, slot_count: 20, confidence: "likely" },
+    VTableInfo { name: "const CLockOwner::`vftable'", rva: 0xA0B48, first_slot: 995, slot_count: 6, confidence: "likely" },
+    VTableInfo { name: "const CPublicUseCountWatcher::`vftable'", rva: 0xA0B78, first_slot: 1001, slot_count: 9, confidence: "likely" },
+    VTableInfo { name: "const TComObject<class CD3D12Device>::`vftable'{for `IDXGIDeviceInternal3'}", rva: 0xA0BC0, first_slot: 1010, slot_count: 52, confidence: "likely" },
+    VTableInfo { name: "const TComObject<class CD3D12Device>::`vftable'{for `ID3D12LifetimeOwner'}", rva: 0xA0D60, first_slot: 1062, slot_count: 4, confidence: "likely" },
+    VTableInfo { name: "const TComObject<class CD3D12Device>::`vftable'{for `ID3D12SwapChainAssistant'}", rva: 0xA0D80, first_slot: 1066, slot_count: 7, confidence: "likely" },
+    VTableInfo { name: "const IDXGILightweightDevice::`vftable'", rva: 0xA0E20, first_slot: 1073, slot_count: 10, confidence: "likely" },
+    VTableInfo { name: "const ATL::CComObject<class CDXGILightweightDevice>::`vftable'{for `CDestructionNotifier'}", rva: 0xA0E70, first_slot: 1083, slot_count: 5, confidence: "likely" },
+    VTableInfo { name: "const ATL::CComObject<class CDXGILightweightDevice>::`vftable'{for `IDXGILightweightDevice'}", rva: 0xA0E98, first_slot: 1088, slot_count: 11, confidence: "likely" },
+    VTableInfo { name: "const CDXGILightweightDevice::`vftable'{for `CDestructionNotifier'}", rva: 0xA0EF0, first_slot: 1099, slot_count: 5, confidence: "likely" },
+    VTableInfo { name: "const CDXGILightweightDevice::`vftable'{for `IDXGILightweightDevice'}", rva: 0xA0F18, first_slot: 1104, slot_count: 10, confidence: "likely" },
+    VTableInfo { name: "const CUseCountedObject<class CD3D12Fence>::`vftable'{for `IDXGIFenceInternal'}", rva: 0xA1018, first_slot: 1114, slot_count: 5, confidence: "likely" },
+    VTableInfo { name: "const CUseCountedObject<class CD3D12Fence>::`vftable'{for `IUseCounted'}", rva: 0xA1040, first_slot: 1119, slot_count: 11, confidence: "likely" },
+    VTableInfo { name: "const CUseCountedObject<class CD3D12Resource>::`vftable'{for `IDXGIResourceInternal2'}", rva: 0xA1098, first_slot: 1130, slot_count: 9, confidence: "likely" },
+    VTableInfo { name: "const CUseCountedObject<class CD3D12Resource>::`vftable'{for `IDXGISurface'}", rva: 0xA10E0, first_slot: 1139, slot_count: 11, confidence: "likely" },
+    VTableInfo { name: "const CUseCountedObject<class CD3D12Resource>::`vftable'{for `IDXGIResource1'}", rva: 0xA1138, first_slot: 1150, slot_count: 14, confidence: "likely" },
+    VTableInfo { name: "const CUseCountedObject<class CD3D12Resource>::`vftable'{for `IUseCounted'}", rva: 0xA11A8, first_slot: 1164, slot_count: 11, confidence: "likely" },
+    VTableInfo { name: "const CDelegatingUseCountedObject<class CD3D12Resource>::`vftable'{for `IDXGIResourceInternal2'}", rva: 0xA12C0, first_slot: 1175, slot_count: 9, confidence: "likely" },
+    VTableInfo { name: "const CDelegatingUseCountedObject<class CD3D12Resource>::`vftable'{for `IDXGISurface'}", rva: 0xA1308, first_slot: 1184, slot_count: 11, confidence: "likely" },
+    VTableInfo { name: "const CDelegatingUseCountedObject<class CD3D12Resource>::`vftable'{for `IDXGIResource1'}", rva: 0xA1360, first_slot: 1195, slot_count: 14, confidence: "likely" },
+    VTableInfo { name: "const CDelegatingUseCountedObject<class CD3D12Resource>::`vftable'{for `IUseCounted'}", rva: 0xA13D0, first_slot: 1209, slot_count: 11, confidence: "likely" },
+    VTableInfo { name: "const CD3D12Device::`vftable'{for `ID3D12SwapChainAssistant'}", rva: 0xA1428, first_slot: 1220, slot_count: 7, confidence: "likely" },
+    VTableInfo { name: "const CD3D12Device::`vftable'{for `ID3D12LifetimeOwner'}", rva: 0xA1460, first_slot: 1227, slot_count: 4, confidence: "likely" },
+    VTableInfo { name: "const CD3D12Device::`vftable'{for `IDXGIDeviceInternal3'}", rva: 0xA1480, first_slot: 1231, slot_count: 51, confidence: "likely" },
+    VTableInfo { name: "const CD3D12Resource::`vftable'{for `IDXGIResourceInternal2'}", rva: 0xA1618, first_slot: 1282, slot_count: 9, confidence: "likely" },
+    VTableInfo { name: "const CD3D12Resource::`vftable'{for `IDXGISurface'}", rva: 0xA1660, first_slot: 1291, slot_count: 11, confidence: "likely" },
+    VTableInfo { name: "const CD3D12Resource::`vftable'{for `IDXGIResource1'}", rva: 0xA16B8, first_slot: 1302, slot_count: 14, confidence: "likely" },
+    VTableInfo { name: "const CD3D12Fence::`vftable'{for `IUseCounted'}", rva: 0xA1728, first_slot: 1316, slot_count: 8, confidence: "likely" },
+    VTableInfo { name: "const CD3D12Fence::`vftable'{for `IDXGIFenceInternal'}", rva: 0xA1768, first_slot: 1324, slot_count: 5, confidence: "likely" },
+    VTableInfo { name: "const wil::details::wnf_subscription_state<struct AUTOHDR_STRENGTH_WNF>::`vftable'", rva: 0xA1790, first_slot: 1329, slot_count: 1, confidence: "likely" },
+    VTableInfo { name: "const CHDRConverterDx11::`vftable'", rva: 0xA1798, first_slot: 1330, slot_count: 6, confidence: "likely" },
+    VTableInfo { name: "const CHDRConverterDx12::`vftable'", rva: 0xA17C8, first_slot: 1336, slot_count: 6, confidence: "likely" },
+    VTableInfo { name: "const CHDRConverter::`vftable'", rva: 0xA17F8, first_slot: 1342, slot_count: 7, confidence: "likely" },
 ];
 
 pub static VTABLE_SLOTS: &[VTableSlot] = &[
-    VTableSlot { table_rva: 0x9B000, slot: 0, byte_offset: 0, target_rva: 0x4EF30, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B000, slot: 1, byte_offset: 8, target_rva: 0x51190, target_id: Some("?__clone@?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEBAXPEAV?$__base@$$A6A_NPEAX_K01I@Z@23@@Z"), target_name: Some("public: virtual void __cdecl wistd::__function::__func<class <lambda_8db0ce862824541f40dfb767113f1e28>, bool __cdecl (void *, uint64_t, class <lambda_8db0ce862824541f40dfb767113f1e28>, void *, unsigned int)>::__clone(class wistd::__function::__base<bool __cdecl (void *, uint64_t, void *, uint64_t, unsigned int)> *) const"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B000, slot: 2, byte_offset: 16, target_rva: 0x511C0, target_id: Some("?__move@?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAAXPEAV?$__base@$$A6A_NPEAX_K01I@Z@23@@Z"), target_name: Some("public: virtual void __cdecl wistd::__function::__func<class <lambda_8db0ce862824541f40dfb767113f1e28>, bool __cdecl (void *, uint64_t, class <lambda_8db0ce862824541f40dfb767113f1e28>, void *, unsigned int)>::__move(class wistd::__function::__base<bool __cdecl (void *, uint64_t, void *, uint64_t, unsigned int)> *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B000, slot: 3, byte_offset: 24, target_rva: 0x26050, target_id: Some("?destroy@?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl wistd::__function::__func<class <lambda_8db0ce862824541f40dfb767113f1e28>, bool __cdecl (void *, uint64_t, class <lambda_8db0ce862824541f40dfb767113f1e28>, void *, unsigned int)>::destroy(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B000, slot: 4, byte_offset: 32, target_rva: 0xC340, target_id: Some("??R?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAA_N$$QEAPEAX$$QEA_K01$$QEAI@Z"), target_name: Some("public: virtual bool __cdecl wistd::__function::__func<class <lambda_8db0ce862824541f40dfb767113f1e28>, bool __cdecl (void *, uint64_t, class <lambda_8db0ce862824541f40dfb767113f1e28>, void *, unsigned int)>::operator()(void * &&, uint64_t &&, void * &&, uint64_t &&, unsigned int &&)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B028, slot: 0, byte_offset: 0, target_rva: 0x2BC20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B028, slot: 1, byte_offset: 8, target_rva: 0x263B0, target_id: Some("?ShouldExitThread@?$ThreadAffinitizedWorkerThread@W4MUTEX_COMMANDS@@@@MEAA_NXZ"), target_name: Some("protected: virtual bool __cdecl ThreadAffinitizedWorkerThread<enum MUTEX_COMMANDS>::ShouldExitThread(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B038, slot: 0, byte_offset: 0, target_rva: 0x62E80, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B038, slot: 1, byte_offset: 8, target_rva: 0x26390, target_id: Some("?Lock@CAtlModule@ATL@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl ATL::CAtlModule::Lock(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B038, slot: 2, byte_offset: 16, target_rva: 0x263C0, target_id: Some("?Unlock@CAtlModule@ATL@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl ATL::CAtlModule::Unlock(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B038, slot: 3, byte_offset: 24, target_rva: 0x26380, target_id: Some("?GetLockCount@CAtlModule@ATL@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl ATL::CAtlModule::GetLockCount(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B038, slot: 4, byte_offset: 32, target_rva: 0x64470, target_id: Some("?GetGITPtr@CAtlModule@ATL@@UEAAJPEAPEAUIGlobalInterfaceTable@@@Z"), target_name: Some("public: virtual long __cdecl ATL::CAtlModule::GetGITPtr(struct IGlobalInterfaceTable * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B038, slot: 5, byte_offset: 40, target_rva: 0x62FC0, target_id: Some("?AddCommonRGSReplacements@?$CAtlModuleT@VCModule@@@ATL@@UEAAJPEAUIRegistrarBase@@@Z"), target_name: Some("public: virtual long __cdecl ATL::CAtlModuleT<class CModule>::AddCommonRGSReplacements(struct IRegistrarBase *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B068, slot: 0, byte_offset: 0, target_rva: 0x545B0, target_id: Some("?ProcessCommand@CDXGIMutexInSeparateThread@@MEAAJW4MUTEX_COMMANDS@@@Z"), target_name: Some("protected: virtual long __cdecl CDXGIMutexInSeparateThread::ProcessCommand(enum MUTEX_COMMANDS)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B068, slot: 1, byte_offset: 8, target_rva: 0x263B0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B078, slot: 0, byte_offset: 0, target_rva: 0x2FC00, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B078, slot: 1, byte_offset: 8, target_rva: 0x2F0F0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B078, slot: 2, byte_offset: 16, target_rva: 0x30060, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B078, slot: 3, byte_offset: 24, target_rva: 0x54E50, target_id: Some("?GetAdapterRole@CDXGIAdapter@@UEAA?AW4DXGI_INTERNAL_ADAPTER_ROLES@@XZ"), target_name: Some("public: virtual enum DXGI_INTERNAL_ADAPTER_ROLES __cdecl CDXGIAdapter::GetAdapterRole(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B098, slot: 0, byte_offset: 0, target_rva: 0x2FBE0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B098, slot: 1, byte_offset: 8, target_rva: 0x2F0D0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B098, slot: 2, byte_offset: 16, target_rva: 0x30040, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B098, slot: 3, byte_offset: 24, target_rva: 0x24BD0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B098, slot: 4, byte_offset: 32, target_rva: 0x25020, target_id: Some("?CloseKernelHandle@CDXGIAdapter@@UEAAJPEAX@Z"), target_name: Some("public: virtual long __cdecl CDXGIAdapter::CloseKernelHandle(void *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B098, slot: 5, byte_offset: 40, target_rva: 0x25830, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B0C8, slot: 0, byte_offset: 0, target_rva: 0x2FC20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B0C8, slot: 1, byte_offset: 8, target_rva: 0x2E9C0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B0C8, slot: 2, byte_offset: 16, target_rva: 0x30080, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B0C8, slot: 3, byte_offset: 24, target_rva: 0x26500, target_id: Some("?GetUMDDeviceSize@CDXGIBaseAdapter@@UEAA_KIII@Z"), target_name: Some("public: virtual uint64_t __cdecl CDXGIBaseAdapter::GetUMDDeviceSize(unsigned int, unsigned int, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B0C8, slot: 4, byte_offset: 32, target_rva: 0x23010, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B0C8, slot: 5, byte_offset: 40, target_rva: 0x209B0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B0C8, slot: 6, byte_offset: 48, target_rva: 0x26170, target_id: Some("?RetireUsage@CDXGIBaseAdapter@@UEAAXI@Z"), target_name: Some("public: virtual void __cdecl CDXGIBaseAdapter::RetireUsage(unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B0C8, slot: 7, byte_offset: 56, target_rva: 0x26190, target_id: Some("?SetAdapterCapabilities@CDXGIBaseAdapter@@UEAAXPEAUDXGI_ADAPTER_CAPABILITIES@@@Z"), target_name: Some("public: virtual void __cdecl CDXGIBaseAdapter::SetAdapterCapabilities(struct DXGI_ADAPTER_CAPABILITIES *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B0C8, slot: 8, byte_offset: 64, target_rva: 0x260B0, target_id: Some("?GetAdapterCapabilities@CDXGIBaseAdapter@@UEAAXPEAUDXGI_ADAPTER_CAPABILITIES@@@Z"), target_name: Some("public: virtual void __cdecl CDXGIBaseAdapter::GetAdapterCapabilities(struct DXGI_ADAPTER_CAPABILITIES *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B0C8, slot: 9, byte_offset: 72, target_rva: 0x228E0, target_id: Some("?IsWARP@CDXGIBaseAdapter@@UEAA_NXZ"), target_name: Some("public: virtual bool __cdecl CDXGIBaseAdapter::IsWARP(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B0C8, slot: 10, byte_offset: 80, target_rva: 0x8780, target_id: Some("?GetPrimaryVidPnSourceId@CDXGIBaseAdapter@@UEAAIXZ"), target_name: Some("public: virtual unsigned int __cdecl CDXGIBaseAdapter::GetPrimaryVidPnSourceId(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B0C8, slot: 11, byte_offset: 88, target_rva: 0x1B390, target_id: Some("?WddmVersion@CDXGIBaseAdapter@@UEAA?AW4_QAI_DRIVERVERSION@@XZ"), target_name: Some("public: virtual enum _QAI_DRIVERVERSION __cdecl CDXGIBaseAdapter::WddmVersion(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B0C8, slot: 12, byte_offset: 96, target_rva: 0x55000, target_id: Some("?MismatchedVendorLda@CDXGIBaseAdapter@@UEAA_NXZ"), target_name: Some("public: virtual bool __cdecl CDXGIBaseAdapter::MismatchedVendorLda(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B0C8, slot: 13, byte_offset: 104, target_rva: 0x54FD0, target_id: Some("?IsLda@CDXGIBaseAdapter@@UEAA_NXZ"), target_name: Some("public: virtual bool __cdecl CDXGIBaseAdapter::IsLda(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B138, slot: 0, byte_offset: 0, target_rva: 0x20990, target_id: Some("?TakeLock@CLockedFactoryChild@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CLockedFactoryChild::TakeLock(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B138, slot: 1, byte_offset: 8, target_rva: 0x233C0, target_id: Some("?ReleaseLock@CLockedFactoryChild@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CLockedFactoryChild::ReleaseLock(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B148, slot: 0, byte_offset: 0, target_rva: 0x2FBC0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B148, slot: 1, byte_offset: 8, target_rva: 0x2E9A0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B148, slot: 2, byte_offset: 16, target_rva: 0x30020, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B148, slot: 3, byte_offset: 24, target_rva: 0x550E0, target_id: Some("?RegisterDestructionCallback@CDestructionNotifier@@UEAAJP6AXPEAX@Z0PEAI@Z"), target_name: Some("public: virtual long __cdecl CDestructionNotifier::RegisterDestructionCallback(void (__cdecl *)(void *), void *, unsigned int *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B148, slot: 4, byte_offset: 32, target_rva: 0x558D0, target_id: Some("?UnregisterDestructionCallback@CDestructionNotifier@@UEAAJI@Z"), target_name: Some("public: virtual long __cdecl CDestructionNotifier::UnregisterDestructionCallback(unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B170, slot: 0, byte_offset: 0, target_rva: 0x22490, target_id: Some("?QueryInterface@?$CComObject@VCDXGIAdapter@@@ATL@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl ATL::CComObject<class CDXGIAdapter>::QueryInterface(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B170, slot: 1, byte_offset: 8, target_rva: 0x26090, target_id: Some("?AddRef@?$CComObject@VCDXGIAdapter@@@ATL@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl ATL::CComObject<class CDXGIAdapter>::AddRef(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B170, slot: 2, byte_offset: 16, target_rva: 0x223F0, target_id: Some("?Release@?$CComObject@VCDXGIAdapter@@@ATL@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl ATL::CComObject<class CDXGIAdapter>::Release(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B170, slot: 3, byte_offset: 24, target_rva: 0x18150, target_id: Some("?SetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter4@@@@UEAAJAEBU_GUID@@IPEBX@Z"), target_name: Some("public: virtual long __cdecl CDXGIObjectImpl<class ATL::CComMultiThreadModelNoCS, struct IDXGIAdapter4>::SetPrivateData(struct _GUID const &, unsigned int, void const *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B170, slot: 4, byte_offset: 32, target_rva: 0x6DFE0, target_id: Some("?SetPrivateDataInterface@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter4@@@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIObjectImpl<class ATL::CComMultiThreadModelNoCS, struct IDXGIAdapter4>::SetPrivateDataInterface(struct _GUID const &, struct IUnknown const *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B170, slot: 5, byte_offset: 40, target_rva: 0x20860, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B170, slot: 6, byte_offset: 48, target_rva: 0x233E0, target_id: Some("?GetParent@CDXGIBaseAdapter@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CDXGIBaseAdapter::GetParent(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B170, slot: 7, byte_offset: 56, target_rva: 0x25910, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B170, slot: 8, byte_offset: 64, target_rva: 0x1CC90, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B170, slot: 9, byte_offset: 72, target_rva: 0x1B550, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B170, slot: 10, byte_offset: 80, target_rva: 0x22770, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B170, slot: 11, byte_offset: 88, target_rva: 0x24480, target_id: Some("?GetDesc2@CDXGIAdapter@@UEAAJPEAUDXGI_ADAPTER_DESC2@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIAdapter::GetDesc2(struct DXGI_ADAPTER_DESC2*)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B170, slot: 12, byte_offset: 96, target_rva: 0x7EB0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B170, slot: 13, byte_offset: 104, target_rva: 0x7B4A0, target_id: Some("?UnregisterHardwareContentProtectionTeardownStatus@CDXGIAdapter@@UEAAXK@Z"), target_name: Some("public: virtual void __cdecl CDXGIAdapter::UnregisterHardwareContentProtectionTeardownStatus(unsigned long)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B170, slot: 14, byte_offset: 112, target_rva: 0x88B0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B170, slot: 15, byte_offset: 120, target_rva: 0x55860, target_id: Some("?SetVideoMemoryReservation@CDXGIAdapter@@UEAAJIW4DXGI_MEMORY_SEGMENT_GROUP@@_K@Z"), target_name: Some("public: virtual long __cdecl CDXGIAdapter::SetVideoMemoryReservation(unsigned int, enum DXGI_MEMORY_SEGMENT_GROUP, uint64_t)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B170, slot: 16, byte_offset: 128, target_rva: 0x7AFC0, target_id: Some("?RegisterVideoMemoryBudgetChangeNotificationEvent@CDXGIAdapter@@UEAAJPEAXPEAK@Z"), target_name: Some("public: virtual long __cdecl CDXGIAdapter::RegisterVideoMemoryBudgetChangeNotificationEvent(void *, unsigned long *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B170, slot: 17, byte_offset: 136, target_rva: 0x7B5F0, target_id: Some("?UnregisterVideoMemoryBudgetChangeNotification@CDXGIAdapter@@UEAAXK@Z"), target_name: Some("public: virtual void __cdecl CDXGIAdapter::UnregisterVideoMemoryBudgetChangeNotification(unsigned long)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B170, slot: 18, byte_offset: 144, target_rva: 0x224B0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B170, slot: 19, byte_offset: 152, target_rva: 0x26130, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B170, slot: 20, byte_offset: 160, target_rva: 0x26150, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B170, slot: 21, byte_offset: 168, target_rva: 0x26120, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B170, slot: 22, byte_offset: 176, target_rva: 0x26160, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B170, slot: 23, byte_offset: 184, target_rva: 0x264F0, target_id: Some("?GetRdpAdapter@CDXGIAdapter@@UEAAPEAUIDXGIAdapter1@@XZ"), target_name: Some("public: virtual struct IDXGIAdapter1* __cdecl CDXGIAdapter::GetRdpAdapter(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B170, slot: 24, byte_offset: 192, target_rva: 0x12600, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B238, slot: 0, byte_offset: 0, target_rva: 0x222D0, target_id: Some("?TakeLock@CDXGIFactory@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CDXGIFactory::TakeLock(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B238, slot: 1, byte_offset: 8, target_rva: 0x22750, target_id: Some("?ReleaseLock@CDXGIFactory@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CDXGIFactory::ReleaseLock(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B248, slot: 0, byte_offset: 0, target_rva: 0x2FD60, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B248, slot: 1, byte_offset: 8, target_rva: 0x2F210, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B248, slot: 2, byte_offset: 16, target_rva: 0x301C0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B248, slot: 3, byte_offset: 24, target_rva: 0x6D050, target_id: Some("?LOEnter@CDXGIFactory@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CDXGIFactory::LOEnter(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B248, slot: 4, byte_offset: 32, target_rva: 0x6D090, target_id: Some("?LOLeave@CDXGIFactory@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CDXGIFactory::LOLeave(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B248, slot: 5, byte_offset: 40, target_rva: 0x6D0D0, target_id: Some("?LOTryEnter@CDXGIFactory@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl CDXGIFactory::LOTryEnter(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B278, slot: 0, byte_offset: 0, target_rva: 0x2FD40, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B278, slot: 1, byte_offset: 8, target_rva: 0x2F1F0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B278, slot: 2, byte_offset: 16, target_rva: 0x301A0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B278, slot: 3, byte_offset: 24, target_rva: 0x26510, target_id: Some("?GetVidPnSourceId@CDXGIFactory@@UEAAIPEAUIDXGIOutput@@@Z"), target_name: Some("public: virtual unsigned int __cdecl CDXGIFactory::GetVidPnSourceId(struct IDXGIOutput *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B298, slot: 0, byte_offset: 0, target_rva: 0x2FD20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B298, slot: 1, byte_offset: 8, target_rva: 0x2F1D0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B298, slot: 2, byte_offset: 16, target_rva: 0x30180, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B298, slot: 3, byte_offset: 24, target_rva: 0x6A070, target_id: Some("?CreateIndirectSwapChain@CDXGIFactory@@UEAAJPEAUIDXGIDevice@@KPEAPEAUIDXGIResource@@PEAXW4DXGI_INTERNAL_INDIRECT_SWAP_CHAIN_FLAG@@PEBU_SECURITY_ATTRIBUTES@@KPEBGPEAPEAXPEAPEAUIDXGIIndirectSwapChain@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIFactory::CreateIndirectSwapChain(struct IDXGIDevice *, unsigned long, struct IDXGIResource * *, void *, enum DXGI_INTERNAL_INDIRECT_SWAP_CHAIN_FLAG, struct _SECURITY_ATTRIBUTES const *, unsigned long, unsigned short const *, void * *, struct IDXGIIndirectSwapChain * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B298, slot: 4, byte_offset: 32, target_rva: 0x6D820, target_id: Some("?OpenIndirectSwapChainFromHandle@CDXGIFactory@@UEAAJPEAUIDXGIDevice@@PEAX1W4DXGI_INTERNAL_INDIRECT_SWAP_CHAIN_FLAG@@KPEAPEAUIDXGIIndirectSwapChain@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIFactory::OpenIndirectSwapChainFromHandle(struct IDXGIDevice *, void *, void *, enum DXGI_INTERNAL_INDIRECT_SWAP_CHAIN_FLAG, unsigned long, struct IDXGIIndirectSwapChain * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B298, slot: 5, byte_offset: 40, target_rva: 0x6D8D0, target_id: Some("?OpenIndirectSwapChainFromName@CDXGIFactory@@UEAAJPEAUIDXGIDevice@@KHPEBGPEAXW4DXGI_INTERNAL_INDIRECT_SWAP_CHAIN_FLAG@@KPEAPEAUIDXGIIndirectSwapChain@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIFactory::OpenIndirectSwapChainFromName(struct IDXGIDevice *, unsigned long, int, unsigned short const *, void *, enum DXGI_INTERNAL_INDIRECT_SWAP_CHAIN_FLAG, unsigned long, struct IDXGIIndirectSwapChain * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B298, slot: 6, byte_offset: 48, target_rva: 0x69AB0, target_id: Some("?ApplicationPresentationMode@CDXGIFactory@@UEAAJPEAUHWND__@@PEAXPEAW4DXGI_APPLICATION_PRESENT_MODE@@AEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CDXGIFactory::ApplicationPresentationMode(struct HWND__*, void *, enum DXGI_APPLICATION_PRESENT_MODE *, struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B2D0, slot: 0, byte_offset: 0, target_rva: 0x2FD00, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B2D0, slot: 1, byte_offset: 8, target_rva: 0x2F1B0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B2D0, slot: 2, byte_offset: 16, target_rva: 0x30160, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B2D0, slot: 3, byte_offset: 24, target_rva: 0x1E290, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B2D0, slot: 4, byte_offset: 32, target_rva: 0x7B1D0, target_id: Some("?SetStereoEnabled@CDXGIFactory@@UEAAXH@Z"), target_name: Some("public: virtual void __cdecl CDXGIFactory::SetStereoEnabled(int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B2F8, slot: 0, byte_offset: 0, target_rva: 0x2FCE0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B2F8, slot: 1, byte_offset: 8, target_rva: 0x2F190, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B2F8, slot: 2, byte_offset: 16, target_rva: 0x30140, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B2F8, slot: 3, byte_offset: 24, target_rva: 0x6B4E0, target_id: Some("?DumpProducer@CDXGIFactory@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl CDXGIFactory::DumpProducer(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B2F8, slot: 4, byte_offset: 32, target_rva: 0x6B0F0, target_id: Some("?DumpObject@CDXGIFactory@@UEAAJPEAUIUnknown@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIFactory::DumpObject(struct IUnknown *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B2F8, slot: 5, byte_offset: 40, target_rva: 0x6CD50, target_id: Some("?GetSummaryInfoQueueMessageID@CDXGIFactory@@UEAAXPEAH@Z"), target_name: Some("public: virtual void __cdecl CDXGIFactory::GetSummaryInfoQueueMessageID(int *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B328, slot: 0, byte_offset: 0, target_rva: 0x2FCC0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B328, slot: 1, byte_offset: 8, target_rva: 0x2F170, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B328, slot: 2, byte_offset: 16, target_rva: 0x30120, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B328, slot: 3, byte_offset: 24, target_rva: 0x270C0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B348, slot: 0, byte_offset: 0, target_rva: 0x2FCA0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B348, slot: 1, byte_offset: 8, target_rva: 0x2F150, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B348, slot: 2, byte_offset: 16, target_rva: 0x30100, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B348, slot: 3, byte_offset: 24, target_rva: 0x6A940, target_id: Some("?CreateSwapChainDWM@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC1@@PEAUDXGI_SWAP_CHAIN_FULLSCREEN_DESC@@PEAUIDXGIOutput@@PEAPEAUIDXGISwapChainDWM@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIFactory::CreateSwapChainDWM(struct IUnknown *, struct DXGI_SWAP_CHAIN_DESC1*, struct DXGI_SWAP_CHAIN_FULLSCREEN_DESC *, struct IDXGIOutput *, struct IDXGISwapChainDWM * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B348, slot: 4, byte_offset: 32, target_rva: 0x6A750, target_id: Some("?CreateSwapChainDDA@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC1@@PEAUIDXGIOutput@@PEAPEAUIDXGISwapChainDWM1@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIFactory::CreateSwapChainDDA(struct IUnknown *, struct DXGI_SWAP_CHAIN_DESC1*, struct IDXGIOutput *, struct IDXGISwapChainDWM1* *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B348, slot: 5, byte_offset: 40, target_rva: 0x6AA70, target_id: Some("?CreateSwapChainDWMFromHandle@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC1@@PEAUDXGI_SWAP_CHAIN_FULLSCREEN_DESC@@PEAXPEAPEAUIDXGISwapChainDWM@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIFactory::CreateSwapChainDWMFromHandle(struct IUnknown *, struct DXGI_SWAP_CHAIN_DESC1*, struct DXGI_SWAP_CHAIN_FULLSCREEN_DESC *, void *, struct IDXGISwapChainDWM * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B348, slot: 6, byte_offset: 48, target_rva: 0x6A8B0, target_id: Some("?CreateSwapChainDDAFromHandle@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC1@@PEAXPEAPEAUIDXGISwapChainDWM1@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIFactory::CreateSwapChainDDAFromHandle(struct IUnknown *, struct DXGI_SWAP_CHAIN_DESC1*, void *, struct IDXGISwapChainDWM1* *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B348, slot: 7, byte_offset: 56, target_rva: 0x6BA70, target_id: Some("?EnumOutputByLuid@CDXGIFactory@@UEAAJU_LUID@@AEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CDXGIFactory::EnumOutputByLuid(struct _LUID, struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B348, slot: 8, byte_offset: 64, target_rva: 0x69F40, target_id: Some("?CreateExclusiveWindowlessSwapChain@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC1@@PEAUDXGI_SWAP_CHAIN_FULLSCREEN_DESC@@PEAUIDXGIOutput@@PEAPEAUIDXGISwapChainDWM@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIFactory::CreateExclusiveWindowlessSwapChain(struct IUnknown *, struct DXGI_SWAP_CHAIN_DESC1*, struct DXGI_SWAP_CHAIN_FULLSCREEN_DESC *, struct IDXGIOutput *, struct IDXGISwapChainDWM * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B390, slot: 0, byte_offset: 0, target_rva: 0x2FC80, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B390, slot: 1, byte_offset: 8, target_rva: 0x2F130, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B390, slot: 2, byte_offset: 16, target_rva: 0x300E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B390, slot: 3, byte_offset: 24, target_rva: 0x2AA0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B390, slot: 4, byte_offset: 32, target_rva: 0x69D80, target_id: Some("?CreateDecodeSwapChainForCompositionSurfaceHandle@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAXPEAUDXGI_DECODE_SWAP_CHAIN_DESC@@PEAUIDXGIResource@@PEAUIDXGIOutput@@PEAPEAUIDXGIDecodeSwapChain@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIFactory::CreateDecodeSwapChainForCompositionSurfaceHandle(struct IUnknown *, void *, struct DXGI_DECODE_SWAP_CHAIN_DESC *, struct IDXGIResource *, struct IDXGIOutput *, struct IDXGIDecodeSwapChain * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B3B8, slot: 0, byte_offset: 0, target_rva: 0x2FC60, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B3B8, slot: 1, byte_offset: 8, target_rva: 0x2F110, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B3B8, slot: 2, byte_offset: 16, target_rva: 0x300C0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B3B8, slot: 3, byte_offset: 24, target_rva: 0x26460, target_id: Some("?CreateSwapPoolInternal@CDXGIFactory@@UEAAJPEAUIUnknown@@PEBXPEAPEAU2@@Z"), target_name: Some("public: virtual long __cdecl CDXGIFactory::CreateSwapPoolInternal(struct IUnknown *, void const *, struct IUnknown * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B3B8, slot: 4, byte_offset: 32, target_rva: 0x7AE90, target_id: Some("?RegisterStereoStatusWinRTDisplayPropertiesCB@CDXGIFactory@@UEAAXPEAX0@Z"), target_name: Some("public: virtual void __cdecl CDXGIFactory::RegisterStereoStatusWinRTDisplayPropertiesCB(void *, void *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B3B8, slot: 5, byte_offset: 40, target_rva: 0x7B5A0, target_id: Some("?UnregisterStereoStatusWinRTDisplayPropertiesCB@CDXGIFactory@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CDXGIFactory::UnregisterStereoStatusWinRTDisplayPropertiesCB(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B3E8, slot: 0, byte_offset: 0, target_rva: 0x2FC40, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B3E8, slot: 1, byte_offset: 8, target_rva: 0x2E9A0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B3E8, slot: 2, byte_offset: 16, target_rva: 0x300A0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B3E8, slot: 3, byte_offset: 24, target_rva: 0x550E0, target_id: Some("?RegisterDestructionCallback@CDestructionNotifier@@UEAAJP6AXPEAX@Z0PEAI@Z"), target_name: Some("public: virtual long __cdecl CDestructionNotifier::RegisterDestructionCallback(void (__cdecl *)(void *), void *, unsigned int *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B3E8, slot: 4, byte_offset: 32, target_rva: 0x558D0, target_id: Some("?UnregisterDestructionCallback@CDestructionNotifier@@UEAAJI@Z"), target_name: Some("public: virtual long __cdecl CDestructionNotifier::UnregisterDestructionCallback(unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B410, slot: 0, byte_offset: 0, target_rva: 0x23B30, target_id: Some("?QueryInterface@?$CComObject@VCDXGIFactory@@@ATL@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl ATL::CComObject<class CDXGIFactory>::QueryInterface(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B410, slot: 1, byte_offset: 8, target_rva: 0x26090, target_id: Some("?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl ATL::CComObject<class CDXGIFactory>::AddRef(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B410, slot: 2, byte_offset: 16, target_rva: 0x22AD0, target_id: Some("?Release@?$CComObject@VCDXGIFactory@@@ATL@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl ATL::CComObject<class CDXGIFactory>::Release(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B410, slot: 3, byte_offset: 24, target_rva: 0x613B0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B410, slot: 4, byte_offset: 32, target_rva: 0x6E040, target_id: Some("?SetPrivateDataInterface@CDXGIFactory@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIFactory::SetPrivateDataInterface(struct _GUID const &, struct IUnknown const *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B410, slot: 5, byte_offset: 40, target_rva: 0x6CC80, target_id: Some("?GetPrivateData@CDXGIFactory@@UEAAJAEBU_GUID@@PEAIPEAX@Z"), target_name: Some("public: virtual long __cdecl CDXGIFactory::GetPrivateData(struct _GUID const &, unsigned int *, void *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B410, slot: 6, byte_offset: 48, target_rva: 0x264D0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B410, slot: 7, byte_offset: 56, target_rva: 0x23240, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B410, slot: 8, byte_offset: 64, target_rva: 0x163B0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B410, slot: 9, byte_offset: 72, target_rva: 0x6CD70, target_id: Some("?GetWindowAssociation@CDXGIFactory@@UEAAJPEAPEAUHWND__@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIFactory::GetWindowAssociation(struct HWND__* *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B410, slot: 10, byte_offset: 80, target_rva: 0x6A5B0, target_id: Some("?CreateSwapChain@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC@@PEAPEAUIDXGISwapChain@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIFactory::CreateSwapChain(struct IUnknown *, struct DXGI_SWAP_CHAIN_DESC *, struct IDXGISwapChain * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B410, slot: 11, byte_offset: 88, target_rva: 0x23DE0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B410, slot: 12, byte_offset: 96, target_rva: 0x127B0, target_id: Some("?EnumAdapters1@CDXGIFactory@@UEAAJIPEAPEAUIDXGIAdapter1@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIFactory::EnumAdapters1(unsigned int, struct IDXGIAdapter1* *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B410, slot: 13, byte_offset: 104, target_rva: 0x22310, target_id: Some("?IsCurrent@CDXGIFactory@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl CDXGIFactory::IsCurrent(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B410, slot: 14, byte_offset: 112, target_rva: 0x7BF0, target_id: Some("?IsWindowedStereoEnabled@CDXGIFactory@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl CDXGIFactory::IsWindowedStereoEnabled(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B410, slot: 15, byte_offset: 120, target_rva: 0x6ACD0, target_id: Some("?CreateSwapChainForHwnd@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAUHWND__@@PEBUDXGI_SWAP_CHAIN_DESC1@@PEBUDXGI_SWAP_CHAIN_FULLSCREEN_DESC@@PEAUIDXGIOutput@@PEAPEAUIDXGISwapChain1@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIFactory::CreateSwapChainForHwnd(struct IUnknown *, struct HWND__*, struct DXGI_SWAP_CHAIN_DESC1const *, struct DXGI_SWAP_CHAIN_FULLSCREEN_DESC const *, struct IDXGIOutput *, struct IDXGISwapChain1* *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B410, slot: 16, byte_offset: 128, target_rva: 0x6AB00, target_id: Some("?CreateSwapChainForCoreWindow@CDXGIFactory@@UEAAJPEAUIUnknown@@0PEBUDXGI_SWAP_CHAIN_DESC1@@PEAUIDXGIOutput@@PEAPEAUIDXGISwapChain1@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIFactory::CreateSwapChainForCoreWindow(struct IUnknown *, struct IUnknown *, struct DXGI_SWAP_CHAIN_DESC1const *, struct IDXGIOutput *, struct IDXGISwapChain1* *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B410, slot: 17, byte_offset: 136, target_rva: 0x6CCA0, target_id: Some("?GetSharedResourceAdapterLuid@CDXGIFactory@@UEAAJPEAXPEAU_LUID@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIFactory::GetSharedResourceAdapterLuid(void *, struct _LUID *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B410, slot: 18, byte_offset: 144, target_rva: 0x7AF10, target_id: Some("?RegisterStereoStatusWindow@CDXGIFactory@@UEAAJPEAUHWND__@@IPEAK@Z"), target_name: Some("public: virtual long __cdecl CDXGIFactory::RegisterStereoStatusWindow(struct HWND__*, unsigned int, unsigned long *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B410, slot: 19, byte_offset: 152, target_rva: 0x7ADE0, target_id: Some("?RegisterStereoStatusEvent@CDXGIFactory@@UEAAJPEAXPEAK@Z"), target_name: Some("public: virtual long __cdecl CDXGIFactory::RegisterStereoStatusEvent(void *, unsigned long *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B410, slot: 20, byte_offset: 160, target_rva: 0x7B530, target_id: Some("?UnregisterStereoStatus@CDXGIFactory@@UEAAXK@Z"), target_name: Some("public: virtual void __cdecl CDXGIFactory::UnregisterStereoStatus(unsigned long)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B410, slot: 21, byte_offset: 168, target_rva: 0x7AD10, target_id: Some("?RegisterOcclusionStatusWindow@CDXGIFactory@@UEAAJPEAUHWND__@@IPEAK@Z"), target_name: Some("public: virtual long __cdecl CDXGIFactory::RegisterOcclusionStatusWindow(struct HWND__*, unsigned int, unsigned long *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B410, slot: 22, byte_offset: 176, target_rva: 0x1DDD0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B410, slot: 23, byte_offset: 184, target_rva: 0x6810, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B410, slot: 24, byte_offset: 192, target_rva: 0x2770, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B410, slot: 25, byte_offset: 200, target_rva: 0x264A0, target_id: Some("?GetCreationFlags@CDXGIFactory@@UEAAIXZ"), target_name: Some("public: virtual unsigned int __cdecl CDXGIFactory::GetCreationFlags(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B410, slot: 26, byte_offset: 208, target_rva: 0x24140, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B410, slot: 27, byte_offset: 216, target_rva: 0x6BC30, target_id: Some("?EnumWarpAdapter@CDXGIFactory@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CDXGIFactory::EnumWarpAdapter(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B410, slot: 28, byte_offset: 224, target_rva: 0x8290, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B410, slot: 29, byte_offset: 232, target_rva: 0x6B800, target_id: Some("?EnumAdapterByGpuPreference@CDXGIFactory@@UEAAJIW4DXGI_GPU_PREFERENCE@@AEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CDXGIFactory::EnumAdapterByGpuPreference(unsigned int, enum DXGI_GPU_PREFERENCE, struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B410, slot: 30, byte_offset: 240, target_rva: 0x2A9D0, target_id: Some("?RegisterAdaptersChangedEvent@CDXGIFactory@@UEAAJPEAXPEAK@Z"), target_name: Some("public: virtual long __cdecl CDXGIFactory::RegisterAdaptersChangedEvent(void *, unsigned long *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B410, slot: 31, byte_offset: 248, target_rva: 0x7B420, target_id: Some("?UnregisterAdaptersChangedEvent@CDXGIFactory@@UEAAJK@Z"), target_name: Some("public: virtual long __cdecl CDXGIFactory::UnregisterAdaptersChangedEvent(unsigned long)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B410, slot: 32, byte_offset: 256, target_rva: 0x15FC0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B518, slot: 0, byte_offset: 0, target_rva: 0x24350, target_id: Some("?DisplayConfigGetDeviceInfo@CDXGKernelEnumeration@@UEAAJPEAUDISPLAYCONFIG_DEVICE_INFO_HEADER@@@Z"), target_name: Some("public: virtual long __cdecl CDXGKernelEnumeration::DisplayConfigGetDeviceInfo(struct DISPLAYCONFIG_DEVICE_INFO_HEADER *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B518, slot: 1, byte_offset: 8, target_rva: 0x635F0, target_id: Some("?D3DKMTEscape@CDXGKernelEnumeration@@UEAAJPEBU_D3DKMT_ESCAPE@@@Z"), target_name: Some("public: virtual long __cdecl CDXGKernelEnumeration::D3DKMTEscape(struct _D3DKMT_ESCAPE const *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B518, slot: 2, byte_offset: 16, target_rva: 0x63610, target_id: Some("?D3DKMTGetCachedHybridQueryValue@CDXGKernelEnumeration@@UEAAJPEAU_D3DKMT_HYBRID_LIST@@@Z"), target_name: Some("public: virtual long __cdecl CDXGKernelEnumeration::D3DKMTGetCachedHybridQueryValue(struct _D3DKMT_HYBRID_LIST *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B518, slot: 3, byte_offset: 24, target_rva: 0x635A0, target_id: Some("?D3DKMTCacheHybridQueryValue@CDXGKernelEnumeration@@UEAAJPEAU_D3DKMT_HYBRID_LIST@@@Z"), target_name: Some("public: virtual long __cdecl CDXGKernelEnumeration::D3DKMTCacheHybridQueryValue(struct _D3DKMT_HYBRID_LIST *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9B518, slot: 4, byte_offset: 32, target_rva: 0x63660, target_id: Some("?D3DKMTQueryAdapterInfo@CDXGKernelEnumeration@@UEAAJPEBU_D3DKMT_QUERYADAPTERINFO@@@Z"), target_name: Some("public: virtual long __cdecl CDXGKernelEnumeration::D3DKMTQueryAdapterInfo(struct _D3DKMT_QUERYADAPTERINFO const *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D2C8, slot: 0, byte_offset: 0, target_rva: 0x60D90, target_id: Some("?QueryInterface@?$CDXGIIUnknownNotifier@VCDXGISwapChain@@VCDXGIFactory@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CDXGIIUnknownNotifier<class CDXGISwapChain, class CDXGIFactory>::QueryInterface(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D2C8, slot: 1, byte_offset: 8, target_rva: 0x262D0, target_id: Some("?AddRef@?$CDXGIIUnknownNotifier@VCDXGISwapChain@@VCDXGIFactory@@@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CDXGIIUnknownNotifier<class CDXGISwapChain, class CDXGIFactory>::AddRef(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D2C8, slot: 2, byte_offset: 16, target_rva: 0x256C0, target_id: Some("?Release@?$CDXGIIUnknownNotifier@VCDXGISwapChain@@VCDXGIFactory@@@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CDXGIIUnknownNotifier<class CDXGISwapChain, class CDXGIFactory>::Release(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D2E0, slot: 0, byte_offset: 0, target_rva: 0x2BC20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D2E0, slot: 1, byte_offset: 8, target_rva: 0x2BC20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D2E0, slot: 2, byte_offset: 16, target_rva: 0x2BC20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D2E0, slot: 3, byte_offset: 24, target_rva: 0x74470, target_id: Some("?HasProxyFrontBufferSurface@CDXGISwapChain@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl CDXGISwapChain::HasProxyFrontBufferSurface(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D2E0, slot: 4, byte_offset: 32, target_rva: 0x73C60, target_id: Some("?GetFrameStatisticsTest@CDXGISwapChain@@UEAAJPEAUDXGI_FRAME_STATISTICS_TEST@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetFrameStatisticsTest(struct DXGI_FRAME_STATISTICS_TEST *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D2E0, slot: 5, byte_offset: 40, target_rva: 0x71F60, target_id: Some("?EmulateXBOXBehavior@CDXGISwapChain@@UEAAXH@Z"), target_name: Some("public: virtual void __cdecl CDXGISwapChain::EmulateXBOXBehavior(int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D2E0, slot: 6, byte_offset: 48, target_rva: 0x73060, target_id: Some("?GetColorSpace1@CDXGISwapChain@@UEAA?AW4DXGI_COLOR_SPACE_TYPE@@XZ"), target_name: Some("public: virtual enum DXGI_COLOR_SPACE_TYPE __cdecl CDXGISwapChain::GetColorSpace1(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D2E0, slot: 7, byte_offset: 56, target_rva: 0x72B40, target_id: Some("?GetBufferLayoutInfoTest@CDXGISwapChain@@UEAAXPEAUDXGI_BUFFER_LAYOUT_INFO_TEST@@@Z"), target_name: Some("public: virtual void __cdecl CDXGISwapChain::GetBufferLayoutInfoTest(struct DXGI_BUFFER_LAYOUT_INFO_TEST *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D2E0, slot: 8, byte_offset: 64, target_rva: 0x264B0, target_id: Some("?GetDFlipOutput@CDXGISwapChain@@UEAAPEAUIDXGIOutput@@XZ"), target_name: Some("public: virtual struct IDXGIOutput * __cdecl CDXGISwapChain::GetDFlipOutput(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D2E0, slot: 9, byte_offset: 72, target_rva: 0x2F920, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D2E0, slot: 10, byte_offset: 80, target_rva: 0x72AF0, target_id: Some("?GetBufferConverterInfo@CDXGISwapChain@@UEAAXPEAUDXGI_BUFFER_CONVERTER_INFO@@@Z"), target_name: Some("public: virtual void __cdecl CDXGISwapChain::GetBufferConverterInfo(struct DXGI_BUFFER_CONVERTER_INFO *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D338, slot: 0, byte_offset: 0, target_rva: 0x2BC20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D338, slot: 1, byte_offset: 8, target_rva: 0x2BC20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D338, slot: 2, byte_offset: 16, target_rva: 0x2BC20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D338, slot: 3, byte_offset: 24, target_rva: 0x75470, target_id: Some("?PresentBuffer@CDXGISwapChain@@UEAAJIII@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::PresentBuffer(unsigned int, unsigned int, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D338, slot: 4, byte_offset: 32, target_rva: 0x77970, target_id: Some("?SetSourceRect@CDXGISwapChain@@UEAAJPEBUtagRECT@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::SetSourceRect(struct tagRECT const *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D338, slot: 5, byte_offset: 40, target_rva: 0x77A50, target_id: Some("?SetTargetRect@CDXGISwapChain@@UEAAJPEBUtagRECT@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::SetTargetRect(struct tagRECT const *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D338, slot: 6, byte_offset: 48, target_rva: 0x776F0, target_id: Some("?SetDestSize@CDXGISwapChain@@UEAAJII@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::SetDestSize(unsigned int, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D338, slot: 7, byte_offset: 56, target_rva: 0x741D0, target_id: Some("?GetSourceRect@CDXGISwapChain@@UEAAJPEAUtagRECT@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetSourceRect(struct tagRECT *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D338, slot: 8, byte_offset: 64, target_rva: 0x743B0, target_id: Some("?GetTargetRect@CDXGISwapChain@@UEAAJPEAUtagRECT@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetTargetRect(struct tagRECT *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D338, slot: 9, byte_offset: 72, target_rva: 0x73AF0, target_id: Some("?GetDestSize@CDXGISwapChain@@UEAAJPEAI0@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetDestSize(unsigned int *, unsigned int *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D338, slot: 10, byte_offset: 80, target_rva: 0x774C0, target_id: Some("?SetColorSpace@CDXGISwapChain@@UEAAJW4DXGI_MULTIPLANE_OVERLAY_YCbCr_FLAGS@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::SetColorSpace(enum DXGI_MULTIPLANE_OVERLAY_YCbCr_FLAGS)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D338, slot: 11, byte_offset: 88, target_rva: 0x73070, target_id: Some("?GetColorSpace@CDXGISwapChain@@UEAA?AW4DXGI_MULTIPLANE_OVERLAY_YCbCr_FLAGS@@XZ"), target_name: Some("public: virtual enum DXGI_MULTIPLANE_OVERLAY_YCbCr_FLAGS __cdecl CDXGISwapChain::GetColorSpace(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D398, slot: 0, byte_offset: 0, target_rva: 0x2BC20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D398, slot: 1, byte_offset: 8, target_rva: 0x2BC20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D398, slot: 2, byte_offset: 16, target_rva: 0x2BC20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D398, slot: 3, byte_offset: 24, target_rva: 0x5690, target_id: Some("?AcquireBuffer@CDXGISwapChain@@UEAAJPEAUIDXGIResource@@I@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::AcquireBuffer(struct IDXGIResource *, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D398, slot: 4, byte_offset: 32, target_rva: 0x25080, target_id: Some("?GetResourceParent@CDXGISwapChain@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetResourceParent(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D398, slot: 5, byte_offset: 40, target_rva: 0x736B0, target_id: Some("?GetCurrentCommandQueue@CDXGISwapChain@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetCurrentCommandQueue(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D3C8, slot: 0, byte_offset: 0, target_rva: 0x2BC20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D3C8, slot: 1, byte_offset: 8, target_rva: 0x2BC20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D3C8, slot: 2, byte_offset: 16, target_rva: 0x2BC20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D3C8, slot: 3, byte_offset: 24, target_rva: 0x8E40, target_id: Some("?GetFrameStatisticsMedia@CDXGISwapChain@@UEAAJPEAUDXGI_FRAME_STATISTICS_MEDIA@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetFrameStatisticsMedia(struct DXGI_FRAME_STATISTICS_MEDIA *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D3C8, slot: 4, byte_offset: 32, target_rva: 0x77880, target_id: Some("?SetPresentDuration@CDXGISwapChain@@UEAAJI@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::SetPresentDuration(unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D3C8, slot: 5, byte_offset: 40, target_rva: 0x2F900, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D3F8, slot: 0, byte_offset: 0, target_rva: 0x2BC20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D3F8, slot: 1, byte_offset: 8, target_rva: 0x2BC20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D3F8, slot: 2, byte_offset: 16, target_rva: 0x2BC20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D3F8, slot: 3, byte_offset: 24, target_rva: 0x30500, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D3F8, slot: 4, byte_offset: 32, target_rva: 0x30560, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D3F8, slot: 5, byte_offset: 40, target_rva: 0x2FB40, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D3F8, slot: 6, byte_offset: 48, target_rva: 0x2FAE0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D3F8, slot: 7, byte_offset: 56, target_rva: 0x2FA20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D3F8, slot: 8, byte_offset: 64, target_rva: 0x2F960, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D3F8, slot: 9, byte_offset: 72, target_rva: 0x77330, target_id: Some("?SetAlphaMode@CDXGISwapChain@@UEAAXW4DXGI_ALPHA_MODE@@@Z"), target_name: Some("public: virtual void __cdecl CDXGISwapChain::SetAlphaMode(enum DXGI_ALPHA_MODE)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D3F8, slot: 10, byte_offset: 80, target_rva: 0x73C20, target_id: Some("?GetFrameStatisticsPartner@CDXGISwapChain@@UEAAJPEAUDXGI_FRAME_STATISTICS_PARTNER@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetFrameStatisticsPartner(struct DXGI_FRAME_STATISTICS_PARTNER *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D3F8, slot: 11, byte_offset: 88, target_rva: 0x2FA80, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D458, slot: 0, byte_offset: 0, target_rva: 0x2BC20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D458, slot: 1, byte_offset: 8, target_rva: 0x2BC20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D458, slot: 2, byte_offset: 16, target_rva: 0x2BC20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D458, slot: 3, byte_offset: 24, target_rva: 0x304E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D458, slot: 4, byte_offset: 32, target_rva: 0x30540, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D458, slot: 5, byte_offset: 40, target_rva: 0x2FB20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D458, slot: 6, byte_offset: 48, target_rva: 0x2FAC0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D458, slot: 7, byte_offset: 56, target_rva: 0x2FA00, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D498, slot: 0, byte_offset: 0, target_rva: 0x2BC20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D498, slot: 1, byte_offset: 8, target_rva: 0x2BC20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D498, slot: 2, byte_offset: 16, target_rva: 0x2BC20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D498, slot: 3, byte_offset: 24, target_rva: 0x304C0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D498, slot: 4, byte_offset: 32, target_rva: 0x30520, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D498, slot: 5, byte_offset: 40, target_rva: 0x2FB00, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D498, slot: 6, byte_offset: 48, target_rva: 0x2FAA0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D498, slot: 7, byte_offset: 56, target_rva: 0x2F9E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D498, slot: 8, byte_offset: 64, target_rva: 0x2FBA0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D498, slot: 9, byte_offset: 72, target_rva: 0x2F940, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D498, slot: 10, byte_offset: 80, target_rva: 0x2F9C0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D498, slot: 11, byte_offset: 88, target_rva: 0x30480, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D498, slot: 12, byte_offset: 96, target_rva: 0x304A0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D498, slot: 13, byte_offset: 104, target_rva: 0x2F980, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D498, slot: 14, byte_offset: 112, target_rva: 0x2FA40, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D498, slot: 15, byte_offset: 120, target_rva: 0x2FA60, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D498, slot: 16, byte_offset: 128, target_rva: 0xCFA0, target_id: Some("?PresentDWM@CDXGISwapChain@@UEAAJIIIPEBUtagRECT@@IPEBUDXGI_SCROLL_RECT@@PEAUIDXGIResource@@I@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::PresentDWM(unsigned int, unsigned int, unsigned int, struct tagRECT const *, unsigned int, struct DXGI_SCROLL_RECT const *, struct IDXGIResource *, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D498, slot: 17, byte_offset: 136, target_rva: 0x6B50, target_id: Some("?GetLogicalSurfaceHandle@CDXGISwapChain@@UEAAJPEA_K@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetLogicalSurfaceHandle(uint64_t *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D498, slot: 18, byte_offset: 144, target_rva: 0x85F0, target_id: Some("?CheckDirectFlipSupport@CDXGISwapChain@@UEAAJIPEAUIDXGIResource@@PEAH@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::CheckDirectFlipSupport(unsigned int, struct IDXGIResource *, int *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D498, slot: 19, byte_offset: 152, target_rva: 0x7A230, target_id: Some("?GetCompositionSurface@CDXGISwapChain@@UEAAJPEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetCompositionSurface(void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D498, slot: 20, byte_offset: 160, target_rva: 0xEF50, target_id: Some("?GetFrameStatisticsDWM@CDXGISwapChain@@UEAAJPEAUDXGI_FRAME_STATISTICS_DWM@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetFrameStatisticsDWM(struct DXGI_FRAME_STATISTICS_DWM *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D498, slot: 21, byte_offset: 168, target_rva: 0x25130, target_id: Some("?GetMultiplaneOverlayCaps@CDXGISwapChain@@UEAAJPEAUDXGI_MULTIPLANE_OVERLAY_CAPS@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetMultiplaneOverlayCaps(struct DXGI_MULTIPLANE_OVERLAY_CAPS *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D498, slot: 22, byte_offset: 176, target_rva: 0x60F0, target_id: Some("?CheckMultiplaneOverlaySupport@CDXGISwapChain@@UEAAJIPEBUDXGI_CHECK_MULTIPLANEOVERLAYSUPPORT_PLANE_INFO@@PEAH1@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::CheckMultiplaneOverlaySupport(unsigned int, struct DXGI_CHECK_MULTIPLANEOVERLAYSUPPORT_PLANE_INFO const *, int *, int *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D498, slot: 23, byte_offset: 184, target_rva: 0xCD70, target_id: Some("?PresentMultiplaneOverlay@CDXGISwapChain@@UEAAJIIW4DXGI_HDR_METADATA_TYPE@@PEBXIPEBU_DXGI_PRESENT_MULTIPLANE_OVERLAY@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::PresentMultiplaneOverlay(unsigned int, unsigned int, enum DXGI_HDR_METADATA_TYPE, void const *, unsigned int, struct _DXGI_PRESENT_MULTIPLANE_OVERLAY const *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D498, slot: 24, byte_offset: 192, target_rva: 0x7630, target_id: Some("?CheckPresentDurationSupport@CDXGISwapChain@@UEAAJIPEAI0@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::CheckPresentDurationSupport(unsigned int, unsigned int *, unsigned int *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D498, slot: 25, byte_offset: 200, target_rva: 0x26710, target_id: Some("?SetPrivateFrameDuration@CDXGISwapChain@@UEAAJII@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::SetPrivateFrameDuration(unsigned int, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D498, slot: 26, byte_offset: 208, target_rva: 0x7A460, target_id: Some("?SetHardwareProtection@CDXGISwapChain@@UEAAJH@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::SetHardwareProtection(int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D498, slot: 27, byte_offset: 216, target_rva: 0x25500, target_id: Some("?GetHardwareProtection@CDXGISwapChain@@UEAAJPEAH@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetHardwareProtection(int *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D498, slot: 28, byte_offset: 224, target_rva: 0x7A590, target_id: Some("?SetLatencyHint@CDXGISwapChain@@UEAAJW4DXGI_LATENCY_HINT@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::SetLatencyHint(enum DXGI_LATENCY_HINT)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D498, slot: 29, byte_offset: 232, target_rva: 0x7A680, target_id: Some("?SwapBuffers@CDXGISwapChain@@UEAAJII@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::SwapBuffers(unsigned int, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D498, slot: 30, byte_offset: 240, target_rva: 0x26CE0, target_id: Some("?CheckDwmVidPnOwnership@CDXGISwapChain@@UEAAJPEAH@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::CheckDwmVidPnOwnership(int *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D498, slot: 31, byte_offset: 248, target_rva: 0x2F9A0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D498, slot: 32, byte_offset: 256, target_rva: 0x20460, target_id: Some("?GetBackBufferImplicitRotationCount@CDXGISwapChain@@UEAAIXZ"), target_name: Some("public: virtual unsigned int __cdecl CDXGISwapChain::GetBackBufferImplicitRotationCount(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D498, slot: 33, byte_offset: 264, target_rva: 0x2AE10, target_id: Some("?GetFrontBufferRenderingCapability@CDXGISwapChain@@UEAA?AW4DXGI_FRONT_BUFFER_RENDERING_CAPABILITY@@XZ"), target_name: Some("public: virtual enum DXGI_FRONT_BUFFER_RENDERING_CAPABILITY __cdecl CDXGISwapChain::GetFrontBufferRenderingCapability(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D498, slot: 34, byte_offset: 272, target_rva: 0x26540, target_id: Some("?SetFrontBufferRenderingMode@CDXGISwapChain@@UEAAJH@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::SetFrontBufferRenderingMode(int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D5B0, slot: 0, byte_offset: 0, target_rva: 0x2BC20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D5B0, slot: 1, byte_offset: 8, target_rva: 0x2BC20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D5B0, slot: 2, byte_offset: 16, target_rva: 0x2BC20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D5B0, slot: 3, byte_offset: 24, target_rva: 0x550E0, target_id: Some("?RegisterDestructionCallback@CDestructionNotifier@@UEAAJP6AXPEAX@Z0PEAI@Z"), target_name: Some("public: virtual long __cdecl CDestructionNotifier::RegisterDestructionCallback(void (__cdecl *)(void *), void *, unsigned int *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D5B0, slot: 4, byte_offset: 32, target_rva: 0x558D0, target_id: Some("?UnregisterDestructionCallback@CDestructionNotifier@@UEAAJI@Z"), target_name: Some("public: virtual long __cdecl CDestructionNotifier::UnregisterDestructionCallback(unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D5D8, slot: 0, byte_offset: 0, target_rva: 0x2BC20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D5D8, slot: 1, byte_offset: 8, target_rva: 0x2BC20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D5D8, slot: 2, byte_offset: 16, target_rva: 0x2BC20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D5D8, slot: 3, byte_offset: 24, target_rva: 0x2BC20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D5D8, slot: 4, byte_offset: 32, target_rva: 0x2BC20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D5D8, slot: 5, byte_offset: 40, target_rva: 0x257E0, target_id: Some("?UCBreakCyclicReferences@CDXGISwapChain@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CDXGISwapChain::UCBreakCyclicReferences(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D5D8, slot: 6, byte_offset: 48, target_rva: 0x78650, target_id: Some("?UCEstablishCyclicReferences@CDXGISwapChain@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CDXGISwapChain::UCEstablishCyclicReferences(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D5D8, slot: 7, byte_offset: 56, target_rva: 0x2BC20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D5D8, slot: 8, byte_offset: 64, target_rva: 0x786B0, target_id: Some("?UCQueryInterface@CDXGISwapChain@@UEAAJKAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::UCQueryInterface(unsigned long, struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D620, slot: 0, byte_offset: 0, target_rva: 0x2BC20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D620, slot: 1, byte_offset: 8, target_rva: 0x2BC20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D620, slot: 2, byte_offset: 16, target_rva: 0x2BC20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D620, slot: 3, byte_offset: 24, target_rva: 0x6DCF0, target_id: Some("?SetPrivateData@CDXGISwapChain@@UEAAJAEBU_GUID@@IPEBX@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::SetPrivateData(struct _GUID const &, unsigned int, void const *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D620, slot: 4, byte_offset: 32, target_rva: 0x6E070, target_id: Some("?SetPrivateDataInterface@CDXGISwapChain@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::SetPrivateDataInterface(struct _GUID const &, struct IUnknown const *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D620, slot: 5, byte_offset: 40, target_rva: 0x6CC90, target_id: Some("?GetPrivateData@CDXGISwapChain@@UEAAJAEBU_GUID@@PEAIPEAX@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetPrivateData(struct _GUID const &, unsigned int *, void *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D620, slot: 6, byte_offset: 48, target_rva: 0x74040, target_id: Some("?GetParent@CDXGISwapChain@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetParent(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D620, slot: 7, byte_offset: 56, target_rva: 0x73BC0, target_id: Some("?GetDevice@CDXGISwapChain@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetDevice(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D620, slot: 8, byte_offset: 64, target_rva: 0x14C0, target_id: Some("?Present@CDXGISwapChain@@UEAAJII@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::Present(unsigned int, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D620, slot: 9, byte_offset: 72, target_rva: 0x20220, target_id: Some("?GetBuffer@CDXGISwapChain@@UEAAJIAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetBuffer(unsigned int, struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D620, slot: 10, byte_offset: 80, target_rva: 0x28320, target_id: Some("?SetFullscreenState@CDXGISwapChain@@UEAAJHPEAUIDXGIOutput@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::SetFullscreenState(int, struct IDXGIOutput *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D620, slot: 11, byte_offset: 88, target_rva: 0x2A1F0, target_id: Some("?GetFullscreenState@CDXGISwapChain@@UEAAJPEAHPEAPEAUIDXGIOutput@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetFullscreenState(int *, struct IDXGIOutput * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D620, slot: 12, byte_offset: 96, target_rva: 0x252C0, target_id: Some("?GetDesc@CDXGISwapChain@@UEAAJPEAUDXGI_SWAP_CHAIN_DESC@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetDesc(struct DXGI_SWAP_CHAIN_DESC *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D620, slot: 13, byte_offset: 104, target_rva: 0x27760, target_id: Some("?ResizeBuffers@CDXGISwapChain@@UEAAJIIIW4DXGI_FORMAT@@I@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::ResizeBuffers(unsigned int, unsigned int, unsigned int, enum DXGI_FORMAT, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D620, slot: 14, byte_offset: 112, target_rva: 0x76AB0, target_id: Some("?ResizeTarget@CDXGISwapChain@@UEAAJPEBUDXGI_MODE_DESC@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::ResizeTarget(struct DXGI_MODE_DESC const *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D620, slot: 15, byte_offset: 120, target_rva: 0x732A0, target_id: Some("?GetContainingOutput@CDXGISwapChain@@UEAAJPEAPEAUIDXGIOutput@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetContainingOutput(struct IDXGIOutput * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D620, slot: 16, byte_offset: 128, target_rva: 0x73BF0, target_id: Some("?GetFrameStatistics@CDXGISwapChain@@UEAAJPEAUDXGI_FRAME_STATISTICS@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetFrameStatistics(struct DXGI_FRAME_STATISTICS *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D620, slot: 17, byte_offset: 136, target_rva: 0x20090, target_id: Some("?GetLastPresentCount@CDXGISwapChain@@UEAAJPEAI@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetLastPresentCount(unsigned int *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D620, slot: 18, byte_offset: 144, target_rva: 0x35960, target_id: Some("?GetDesc1@CDXGISwapChain@@UEAAJPEAUDXGI_SWAP_CHAIN_DESC1@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetDesc1(struct DXGI_SWAP_CHAIN_DESC1*)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D620, slot: 19, byte_offset: 152, target_rva: 0x73CA0, target_id: Some("?GetFullscreenDesc@CDXGISwapChain@@UEAAJPEAUDXGI_SWAP_CHAIN_FULLSCREEN_DESC@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetFullscreenDesc(struct DXGI_SWAP_CHAIN_FULLSCREEN_DESC *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D620, slot: 20, byte_offset: 160, target_rva: 0x73D90, target_id: Some("?GetHwnd@CDXGISwapChain@@UEAAJPEAPEAUHWND__@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetHwnd(struct HWND__* *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D620, slot: 21, byte_offset: 168, target_rva: 0x73550, target_id: Some("?GetCoreWindow@CDXGISwapChain@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetCoreWindow(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D620, slot: 22, byte_offset: 176, target_rva: 0x1630, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D620, slot: 23, byte_offset: 184, target_rva: 0x74780, target_id: Some("?IsTemporaryMonoSupported@CDXGISwapChain@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl CDXGISwapChain::IsTemporaryMonoSupported(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D620, slot: 24, byte_offset: 192, target_rva: 0x74090, target_id: Some("?GetRestrictToOutput@CDXGISwapChain@@UEAAJPEAPEAUIDXGIOutput@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetRestrictToOutput(struct IDXGIOutput * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D620, slot: 25, byte_offset: 200, target_rva: 0x77350, target_id: Some("?SetBackgroundColor@CDXGISwapChain@@UEAAJPEBU_D3DCOLORVALUE@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::SetBackgroundColor(struct _D3DCOLORVALUE const *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D620, slot: 26, byte_offset: 208, target_rva: 0x72A60, target_id: Some("?GetBackgroundColor@CDXGISwapChain@@UEAAJPEAU_D3DCOLORVALUE@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetBackgroundColor(struct _D3DCOLORVALUE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D620, slot: 27, byte_offset: 216, target_rva: 0x8490, target_id: Some("?SetRotation@CDXGISwapChain@@UEAAJW4DXGI_MODE_ROTATION@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::SetRotation(enum DXGI_MODE_ROTATION)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D620, slot: 28, byte_offset: 224, target_rva: 0x740E0, target_id: Some("?GetRotation@CDXGISwapChain@@UEAAJPEAW4DXGI_MODE_ROTATION@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetRotation(enum DXGI_MODE_ROTATION *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D620, slot: 29, byte_offset: 232, target_rva: 0x82C0, target_id: Some("?SetSourceSize@CDXGISwapChain@@UEAAJII@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::SetSourceSize(unsigned int, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D620, slot: 30, byte_offset: 240, target_rva: 0x74290, target_id: Some("?GetSourceSize@CDXGISwapChain@@UEAAJPEAI0@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetSourceSize(unsigned int *, unsigned int *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D620, slot: 31, byte_offset: 248, target_rva: 0x7380, target_id: Some("?SetMaximumFrameLatency@CDXGISwapChain@@UEAAJI@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::SetMaximumFrameLatency(unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D620, slot: 32, byte_offset: 256, target_rva: 0x83D0, target_id: Some("?GetMaximumFrameLatency@CDXGISwapChain@@UEAAJPEAI@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetMaximumFrameLatency(unsigned int *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D620, slot: 33, byte_offset: 264, target_rva: 0x58E0, target_id: Some("?GetFrameLatencyWaitableObject@CDXGISwapChain@@UEAAPEAXXZ"), target_name: Some("public: virtual void * __cdecl CDXGISwapChain::GetFrameLatencyWaitableObject(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D620, slot: 34, byte_offset: 272, target_rva: 0x80A0, target_id: Some("?SetMatrixTransform@CDXGISwapChain@@UEAAJPEBUDXGI_MATRIX_3X2_F@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::SetMatrixTransform(struct DXGI_MATRIX_3X2_F const *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D620, slot: 35, byte_offset: 280, target_rva: 0x73DE0, target_id: Some("?GetMatrixTransform@CDXGISwapChain@@UEAAJPEAUDXGI_MATRIX_3X2_F@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetMatrixTransform(struct DXGI_MATRIX_3X2_F *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D620, slot: 36, byte_offset: 288, target_rva: 0x73640, target_id: Some("?GetCurrentBackBufferIndex@CDXGISwapChain@@UEAAIXZ"), target_name: Some("public: virtual unsigned int __cdecl CDXGISwapChain::GetCurrentBackBufferIndex(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D620, slot: 37, byte_offset: 296, target_rva: 0x70220, target_id: Some("?CheckColorSpaceSupport@CDXGISwapChain@@UEAAJW4DXGI_COLOR_SPACE_TYPE@@PEAI@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::CheckColorSpaceSupport(enum DXGI_COLOR_SPACE_TYPE, unsigned int *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D620, slot: 38, byte_offset: 304, target_rva: 0x8530, target_id: Some("?SetColorSpace1@CDXGISwapChain@@UEAAJW4DXGI_COLOR_SPACE_TYPE@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::SetColorSpace1(enum DXGI_COLOR_SPACE_TYPE)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D620, slot: 39, byte_offset: 312, target_rva: 0x765E0, target_id: Some("?ResizeBuffers1@CDXGISwapChain@@UEAAJIIIW4DXGI_FORMAT@@IPEBIPEBQEAUIUnknown@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::ResizeBuffers1(unsigned int, unsigned int, unsigned int, enum DXGI_FORMAT, unsigned int, unsigned int const *, struct IUnknown * const *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D620, slot: 40, byte_offset: 320, target_rva: 0x8940, target_id: Some("?SetHDRMetaData@CDXGISwapChain@@UEAAJW4DXGI_HDR_METADATA_TYPE@@IPEAX@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::SetHDRMetaData(enum DXGI_HDR_METADATA_TYPE, unsigned int, void *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D620, slot: 41, byte_offset: 328, target_rva: 0x2BC20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D8B0, slot: 0, byte_offset: 0, target_rva: 0x4EFA0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D8B0, slot: 1, byte_offset: 8, target_rva: 0x51780, target_id: Some("?name@_System_error_category@std@@UEBAPEBDXZ"), target_name: Some("public: virtual char const * __cdecl std::_System_error_category::name(void) const"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D8B0, slot: 2, byte_offset: 16, target_rva: 0x51700, target_id: Some("?message@_System_error_category@std@@UEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@2@H@Z"), target_name: Some("public: virtual class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char> > __cdecl std::_System_error_category::message(int) const"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D8B0, slot: 3, byte_offset: 24, target_rva: 0x51490, target_id: Some("?default_error_condition@_System_error_category@std@@UEBA?AVerror_condition@2@H@Z"), target_name: Some("public: virtual class std::error_condition __cdecl std::_System_error_category::default_error_condition(int) const"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D8B0, slot: 4, byte_offset: 32, target_rva: 0x51500, target_id: Some("?equivalent@error_category@std@@UEBA_NAEBVerror_code@2@H@Z"), target_name: Some("public: virtual bool __cdecl std::error_category::equivalent(class std::error_code const &, int) const"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D8B0, slot: 5, byte_offset: 40, target_rva: 0x51520, target_id: Some("?equivalent@error_category@std@@UEBA_NHAEBVerror_condition@2@@Z"), target_name: Some("public: virtual bool __cdecl std::error_category::equivalent(int, class std::error_condition const &) const"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D8E0, slot: 0, byte_offset: 0, target_rva: 0x4EFA0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D8E0, slot: 1, byte_offset: 8, target_rva: 0x51760, target_id: Some("?name@_Iostream_error_category@std@@UEBAPEBDXZ"), target_name: Some("public: virtual char const * __cdecl std::_Iostream_error_category::name(void) const"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D8E0, slot: 2, byte_offset: 16, target_rva: 0x516C0, target_id: Some("?message@_Iostream_error_category@std@@UEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@2@H@Z"), target_name: Some("public: virtual class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char> > __cdecl std::_Iostream_error_category::message(int) const"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D8E0, slot: 3, byte_offset: 24, target_rva: 0x514E0, target_id: Some("?default_error_condition@error_category@std@@UEBA?AVerror_condition@2@H@Z"), target_name: Some("public: virtual class std::error_condition __cdecl std::error_category::default_error_condition(int) const"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D8E0, slot: 4, byte_offset: 32, target_rva: 0x51500, target_id: Some("?equivalent@error_category@std@@UEBA_NAEBVerror_code@2@H@Z"), target_name: Some("public: virtual bool __cdecl std::error_category::equivalent(class std::error_code const &, int) const"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D8E0, slot: 5, byte_offset: 40, target_rva: 0x51520, target_id: Some("?equivalent@error_category@std@@UEBA_NHAEBVerror_condition@2@@Z"), target_name: Some("public: virtual bool __cdecl std::error_category::equivalent(int, class std::error_condition const &) const"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D910, slot: 0, byte_offset: 0, target_rva: 0x86390, target_id: Some("?ProcessCommand@ProxyWindow@@UEAAJW4ProxyWindowCommands@@@Z"), target_name: Some("public: virtual long __cdecl ProxyWindow::ProcessCommand(enum ProxyWindowCommands)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D910, slot: 1, byte_offset: 8, target_rva: 0x86670, target_id: Some("?ShouldExitThread@ProxyWindow@@UEAA_NXZ"), target_name: Some("public: virtual bool __cdecl ProxyWindow::ShouldExitThread(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D920, slot: 0, byte_offset: 0, target_rva: 0x80230, target_id: Some("?Register@CDXGITelemetryHelper@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl CDXGITelemetryHelper::Register(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9D920, slot: 1, byte_offset: 8, target_rva: 0x65890, target_id: Some("?UnRegister@CTelemetryHelper@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CTelemetryHelper::UnRegister(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DA38, slot: 0, byte_offset: 0, target_rva: 0x4EFA0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DA38, slot: 1, byte_offset: 8, target_rva: 0x51740, target_id: Some("?name@_Generic_error_category@std@@UEBAPEBDXZ"), target_name: Some("public: virtual char const * __cdecl std::_Generic_error_category::name(void) const"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DA38, slot: 2, byte_offset: 16, target_rva: 0x51680, target_id: Some("?message@_Generic_error_category@std@@UEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@2@H@Z"), target_name: Some("public: virtual class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char> > __cdecl std::_Generic_error_category::message(int) const"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DA38, slot: 3, byte_offset: 24, target_rva: 0x514E0, target_id: Some("?default_error_condition@error_category@std@@UEBA?AVerror_condition@2@H@Z"), target_name: Some("public: virtual class std::error_condition __cdecl std::error_category::default_error_condition(int) const"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DA38, slot: 4, byte_offset: 32, target_rva: 0x51500, target_id: Some("?equivalent@error_category@std@@UEBA_NAEBVerror_code@2@H@Z"), target_name: Some("public: virtual bool __cdecl std::error_category::equivalent(class std::error_code const &, int) const"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DA38, slot: 5, byte_offset: 40, target_rva: 0x51520, target_id: Some("?equivalent@error_category@std@@UEBA_NHAEBVerror_condition@2@@Z"), target_name: Some("public: virtual bool __cdecl std::error_category::equivalent(int, class std::error_condition const &) const"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DA68, slot: 0, byte_offset: 0, target_rva: 0x4EFA0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DA68, slot: 1, byte_offset: 8, target_rva: 0x2BC20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DA68, slot: 2, byte_offset: 16, target_rva: 0x2BC20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DA68, slot: 3, byte_offset: 24, target_rva: 0x514E0, target_id: Some("?default_error_condition@error_category@std@@UEBA?AVerror_condition@2@H@Z"), target_name: Some("public: virtual class std::error_condition __cdecl std::error_category::default_error_condition(int) const"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DA68, slot: 4, byte_offset: 32, target_rva: 0x51500, target_id: Some("?equivalent@error_category@std@@UEBA_NAEBVerror_code@2@H@Z"), target_name: Some("public: virtual bool __cdecl std::error_category::equivalent(class std::error_code const &, int) const"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DA68, slot: 5, byte_offset: 40, target_rva: 0x51520, target_id: Some("?equivalent@error_category@std@@UEBA_NHAEBVerror_condition@2@@Z"), target_name: Some("public: virtual bool __cdecl std::error_category::equivalent(int, class std::error_condition const &) const"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DA98, slot: 0, byte_offset: 0, target_rva: 0x30000, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DA98, slot: 1, byte_offset: 8, target_rva: 0x2F4B0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DA98, slot: 2, byte_offset: 16, target_rva: 0x30460, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DA98, slot: 3, byte_offset: 24, target_rva: 0x74470, target_id: Some("?HasProxyFrontBufferSurface@CDXGISwapChain@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl CDXGISwapChain::HasProxyFrontBufferSurface(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DA98, slot: 4, byte_offset: 32, target_rva: 0x73C60, target_id: Some("?GetFrameStatisticsTest@CDXGISwapChain@@UEAAJPEAUDXGI_FRAME_STATISTICS_TEST@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetFrameStatisticsTest(struct DXGI_FRAME_STATISTICS_TEST *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DA98, slot: 5, byte_offset: 40, target_rva: 0x71F60, target_id: Some("?EmulateXBOXBehavior@CDXGISwapChain@@UEAAXH@Z"), target_name: Some("public: virtual void __cdecl CDXGISwapChain::EmulateXBOXBehavior(int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DA98, slot: 6, byte_offset: 48, target_rva: 0x73060, target_id: Some("?GetColorSpace1@CDXGISwapChain@@UEAA?AW4DXGI_COLOR_SPACE_TYPE@@XZ"), target_name: Some("public: virtual enum DXGI_COLOR_SPACE_TYPE __cdecl CDXGISwapChain::GetColorSpace1(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DA98, slot: 7, byte_offset: 56, target_rva: 0x72B40, target_id: Some("?GetBufferLayoutInfoTest@CDXGISwapChain@@UEAAXPEAUDXGI_BUFFER_LAYOUT_INFO_TEST@@@Z"), target_name: Some("public: virtual void __cdecl CDXGISwapChain::GetBufferLayoutInfoTest(struct DXGI_BUFFER_LAYOUT_INFO_TEST *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DA98, slot: 8, byte_offset: 64, target_rva: 0x264B0, target_id: Some("?GetDFlipOutput@CDXGISwapChain@@UEAAPEAUIDXGIOutput@@XZ"), target_name: Some("public: virtual struct IDXGIOutput * __cdecl CDXGISwapChain::GetDFlipOutput(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DA98, slot: 9, byte_offset: 72, target_rva: 0x2F920, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DA98, slot: 10, byte_offset: 80, target_rva: 0x72AF0, target_id: Some("?GetBufferConverterInfo@CDXGISwapChain@@UEAAXPEAUDXGI_BUFFER_CONVERTER_INFO@@@Z"), target_name: Some("public: virtual void __cdecl CDXGISwapChain::GetBufferConverterInfo(struct DXGI_BUFFER_CONVERTER_INFO *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DAF0, slot: 0, byte_offset: 0, target_rva: 0x2FFE0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DAF0, slot: 1, byte_offset: 8, target_rva: 0x2F490, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DAF0, slot: 2, byte_offset: 16, target_rva: 0x30440, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DAF0, slot: 3, byte_offset: 24, target_rva: 0x75470, target_id: Some("?PresentBuffer@CDXGISwapChain@@UEAAJIII@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::PresentBuffer(unsigned int, unsigned int, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DAF0, slot: 4, byte_offset: 32, target_rva: 0x77970, target_id: Some("?SetSourceRect@CDXGISwapChain@@UEAAJPEBUtagRECT@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::SetSourceRect(struct tagRECT const *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DAF0, slot: 5, byte_offset: 40, target_rva: 0x77A50, target_id: Some("?SetTargetRect@CDXGISwapChain@@UEAAJPEBUtagRECT@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::SetTargetRect(struct tagRECT const *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DAF0, slot: 6, byte_offset: 48, target_rva: 0x776F0, target_id: Some("?SetDestSize@CDXGISwapChain@@UEAAJII@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::SetDestSize(unsigned int, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DAF0, slot: 7, byte_offset: 56, target_rva: 0x741D0, target_id: Some("?GetSourceRect@CDXGISwapChain@@UEAAJPEAUtagRECT@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetSourceRect(struct tagRECT *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DAF0, slot: 8, byte_offset: 64, target_rva: 0x743B0, target_id: Some("?GetTargetRect@CDXGISwapChain@@UEAAJPEAUtagRECT@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetTargetRect(struct tagRECT *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DAF0, slot: 9, byte_offset: 72, target_rva: 0x73AF0, target_id: Some("?GetDestSize@CDXGISwapChain@@UEAAJPEAI0@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetDestSize(unsigned int *, unsigned int *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DAF0, slot: 10, byte_offset: 80, target_rva: 0x774C0, target_id: Some("?SetColorSpace@CDXGISwapChain@@UEAAJW4DXGI_MULTIPLANE_OVERLAY_YCbCr_FLAGS@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::SetColorSpace(enum DXGI_MULTIPLANE_OVERLAY_YCbCr_FLAGS)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DAF0, slot: 11, byte_offset: 88, target_rva: 0x73070, target_id: Some("?GetColorSpace@CDXGISwapChain@@UEAA?AW4DXGI_MULTIPLANE_OVERLAY_YCbCr_FLAGS@@XZ"), target_name: Some("public: virtual enum DXGI_MULTIPLANE_OVERLAY_YCbCr_FLAGS __cdecl CDXGISwapChain::GetColorSpace(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DB50, slot: 0, byte_offset: 0, target_rva: 0x2FFC0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DB50, slot: 1, byte_offset: 8, target_rva: 0x2F470, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DB50, slot: 2, byte_offset: 16, target_rva: 0x30420, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DB50, slot: 3, byte_offset: 24, target_rva: 0x5690, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DB50, slot: 4, byte_offset: 32, target_rva: 0x25080, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DB50, slot: 5, byte_offset: 40, target_rva: 0x736B0, target_id: Some("?GetCurrentCommandQueue@CDXGISwapChain@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetCurrentCommandQueue(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DB80, slot: 0, byte_offset: 0, target_rva: 0x2FFA0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DB80, slot: 1, byte_offset: 8, target_rva: 0x2F450, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DB80, slot: 2, byte_offset: 16, target_rva: 0x30400, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DB80, slot: 3, byte_offset: 24, target_rva: 0x8E40, target_id: Some("?GetFrameStatisticsMedia@CDXGISwapChain@@UEAAJPEAUDXGI_FRAME_STATISTICS_MEDIA@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetFrameStatisticsMedia(struct DXGI_FRAME_STATISTICS_MEDIA *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DB80, slot: 4, byte_offset: 32, target_rva: 0x77880, target_id: Some("?SetPresentDuration@CDXGISwapChain@@UEAAJI@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::SetPresentDuration(unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DB80, slot: 5, byte_offset: 40, target_rva: 0x2F900, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DBB0, slot: 0, byte_offset: 0, target_rva: 0x2FF80, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DBB0, slot: 1, byte_offset: 8, target_rva: 0x2F430, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DBB0, slot: 2, byte_offset: 16, target_rva: 0x303E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DBB0, slot: 3, byte_offset: 24, target_rva: 0x30500, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DBB0, slot: 4, byte_offset: 32, target_rva: 0x30560, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DBB0, slot: 5, byte_offset: 40, target_rva: 0x2FB40, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DBB0, slot: 6, byte_offset: 48, target_rva: 0x2FAE0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DBB0, slot: 7, byte_offset: 56, target_rva: 0x2FA20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DBB0, slot: 8, byte_offset: 64, target_rva: 0x2F960, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DBB0, slot: 9, byte_offset: 72, target_rva: 0x77330, target_id: Some("?SetAlphaMode@CDXGISwapChain@@UEAAXW4DXGI_ALPHA_MODE@@@Z"), target_name: Some("public: virtual void __cdecl CDXGISwapChain::SetAlphaMode(enum DXGI_ALPHA_MODE)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DBB0, slot: 10, byte_offset: 80, target_rva: 0x73C20, target_id: Some("?GetFrameStatisticsPartner@CDXGISwapChain@@UEAAJPEAUDXGI_FRAME_STATISTICS_PARTNER@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetFrameStatisticsPartner(struct DXGI_FRAME_STATISTICS_PARTNER *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DBB0, slot: 11, byte_offset: 88, target_rva: 0x2FA80, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DC10, slot: 0, byte_offset: 0, target_rva: 0x2FF60, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DC10, slot: 1, byte_offset: 8, target_rva: 0x2F410, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DC10, slot: 2, byte_offset: 16, target_rva: 0x303C0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DC10, slot: 3, byte_offset: 24, target_rva: 0x304E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DC10, slot: 4, byte_offset: 32, target_rva: 0x30540, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DC10, slot: 5, byte_offset: 40, target_rva: 0x2FB20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DC10, slot: 6, byte_offset: 48, target_rva: 0x2FAC0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DC10, slot: 7, byte_offset: 56, target_rva: 0x2FA00, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DC50, slot: 0, byte_offset: 0, target_rva: 0x2FF40, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DC50, slot: 1, byte_offset: 8, target_rva: 0x2F3F0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DC50, slot: 2, byte_offset: 16, target_rva: 0x303A0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DC50, slot: 3, byte_offset: 24, target_rva: 0x304C0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DC50, slot: 4, byte_offset: 32, target_rva: 0x30520, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DC50, slot: 5, byte_offset: 40, target_rva: 0x2FB00, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DC50, slot: 6, byte_offset: 48, target_rva: 0x2FAA0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DC50, slot: 7, byte_offset: 56, target_rva: 0x2F9E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DC50, slot: 8, byte_offset: 64, target_rva: 0x2FBA0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DC50, slot: 9, byte_offset: 72, target_rva: 0x2F940, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DC50, slot: 10, byte_offset: 80, target_rva: 0x2F9C0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DC50, slot: 11, byte_offset: 88, target_rva: 0x30480, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DC50, slot: 12, byte_offset: 96, target_rva: 0x304A0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DC50, slot: 13, byte_offset: 104, target_rva: 0x2F980, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DC50, slot: 14, byte_offset: 112, target_rva: 0x2FA40, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DC50, slot: 15, byte_offset: 120, target_rva: 0x2FA60, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DC50, slot: 16, byte_offset: 128, target_rva: 0xCFA0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DC50, slot: 17, byte_offset: 136, target_rva: 0x6B50, target_id: Some("?GetLogicalSurfaceHandle@CDXGISwapChain@@UEAAJPEA_K@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetLogicalSurfaceHandle(uint64_t *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DC50, slot: 18, byte_offset: 144, target_rva: 0x85F0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DC50, slot: 19, byte_offset: 152, target_rva: 0x7A230, target_id: Some("?GetCompositionSurface@CDXGISwapChain@@UEAAJPEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetCompositionSurface(void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DC50, slot: 20, byte_offset: 160, target_rva: 0xEF50, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DC50, slot: 21, byte_offset: 168, target_rva: 0x25130, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DC50, slot: 22, byte_offset: 176, target_rva: 0x60F0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DC50, slot: 23, byte_offset: 184, target_rva: 0xCD70, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DC50, slot: 24, byte_offset: 192, target_rva: 0x7630, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DC50, slot: 25, byte_offset: 200, target_rva: 0x26710, target_id: Some("?SetPrivateFrameDuration@CDXGISwapChain@@UEAAJII@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::SetPrivateFrameDuration(unsigned int, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DC50, slot: 26, byte_offset: 208, target_rva: 0x7A460, target_id: Some("?SetHardwareProtection@CDXGISwapChain@@UEAAJH@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::SetHardwareProtection(int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DC50, slot: 27, byte_offset: 216, target_rva: 0x25500, target_id: Some("?GetHardwareProtection@CDXGISwapChain@@UEAAJPEAH@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetHardwareProtection(int *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DC50, slot: 28, byte_offset: 224, target_rva: 0x7A590, target_id: Some("?SetLatencyHint@CDXGISwapChain@@UEAAJW4DXGI_LATENCY_HINT@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::SetLatencyHint(enum DXGI_LATENCY_HINT)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DC50, slot: 29, byte_offset: 232, target_rva: 0x7A680, target_id: Some("?SwapBuffers@CDXGISwapChain@@UEAAJII@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::SwapBuffers(unsigned int, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DC50, slot: 30, byte_offset: 240, target_rva: 0x26CE0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DC50, slot: 31, byte_offset: 248, target_rva: 0x2F9A0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DC50, slot: 32, byte_offset: 256, target_rva: 0x20460, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DC50, slot: 33, byte_offset: 264, target_rva: 0x2AE10, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DC50, slot: 34, byte_offset: 272, target_rva: 0x26540, target_id: Some("?SetFrontBufferRenderingMode@CDXGISwapChain@@UEAAJH@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::SetFrontBufferRenderingMode(int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DD68, slot: 0, byte_offset: 0, target_rva: 0x2FF20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DD68, slot: 1, byte_offset: 8, target_rva: 0x2F3D0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DD68, slot: 2, byte_offset: 16, target_rva: 0x30380, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DD68, slot: 3, byte_offset: 24, target_rva: 0x550E0, target_id: Some("?RegisterDestructionCallback@CDestructionNotifier@@UEAAJP6AXPEAX@Z0PEAI@Z"), target_name: Some("public: virtual long __cdecl CDestructionNotifier::RegisterDestructionCallback(void (__cdecl *)(void *), void *, unsigned int *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DD68, slot: 4, byte_offset: 32, target_rva: 0x558D0, target_id: Some("?UnregisterDestructionCallback@CDestructionNotifier@@UEAAJI@Z"), target_name: Some("public: virtual long __cdecl CDestructionNotifier::UnregisterDestructionCallback(unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DD90, slot: 0, byte_offset: 0, target_rva: 0x2FF00, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DD90, slot: 1, byte_offset: 8, target_rva: 0x2F3B0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DD90, slot: 2, byte_offset: 16, target_rva: 0x30360, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DD90, slot: 3, byte_offset: 24, target_rva: 0x26550, target_id: Some("?UCAddUse@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CMTUseCountedObject<class CDXGISwapChainApplicationClass>::UCAddUse(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DD90, slot: 4, byte_offset: 32, target_rva: 0x60C0, target_id: Some("?UCReleaseUse@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CMTUseCountedObject<class CDXGISwapChainApplicationClass>::UCReleaseUse(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DD90, slot: 5, byte_offset: 40, target_rva: 0x257E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DD90, slot: 6, byte_offset: 48, target_rva: 0x78650, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DD90, slot: 7, byte_offset: 56, target_rva: 0x6E1E0, target_id: Some("?UCDestroy@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CMTUseCountedObject<class CDXGISwapChainApplicationClass>::UCDestroy(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DD90, slot: 8, byte_offset: 64, target_rva: 0x786B0, target_id: Some("?UCQueryInterface@CDXGISwapChain@@UEAAJKAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::UCQueryInterface(unsigned long, struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DDD8, slot: 0, byte_offset: 0, target_rva: 0x8D40, target_id: Some("?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CMTUseCountedObject<class CDXGISwapChainApplicationClass>::QueryInterface(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DDD8, slot: 1, byte_offset: 8, target_rva: 0x57A0, target_id: Some("?AddRef@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CMTUseCountedObject<class CDXGISwapChainApplicationClass>::AddRef(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DDD8, slot: 2, byte_offset: 16, target_rva: 0x5530, target_id: Some("?Release@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CMTUseCountedObject<class CDXGISwapChainApplicationClass>::Release(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DDD8, slot: 3, byte_offset: 24, target_rva: 0x6DCF0, target_id: Some("?SetPrivateData@CDXGISwapChain@@UEAAJAEBU_GUID@@IPEBX@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::SetPrivateData(struct _GUID const &, unsigned int, void const *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DDD8, slot: 4, byte_offset: 32, target_rva: 0x6E070, target_id: Some("?SetPrivateDataInterface@CDXGISwapChain@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::SetPrivateDataInterface(struct _GUID const &, struct IUnknown const *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DDD8, slot: 5, byte_offset: 40, target_rva: 0x6CC90, target_id: Some("?GetPrivateData@CDXGISwapChain@@UEAAJAEBU_GUID@@PEAIPEAX@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetPrivateData(struct _GUID const &, unsigned int *, void *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DDD8, slot: 6, byte_offset: 48, target_rva: 0x74040, target_id: Some("?GetParent@CDXGISwapChain@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetParent(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DDD8, slot: 7, byte_offset: 56, target_rva: 0x73BC0, target_id: Some("?GetDevice@CDXGISwapChain@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetDevice(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DDD8, slot: 8, byte_offset: 64, target_rva: 0x14C0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DDD8, slot: 9, byte_offset: 72, target_rva: 0x20220, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DDD8, slot: 10, byte_offset: 80, target_rva: 0x28320, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DDD8, slot: 11, byte_offset: 88, target_rva: 0x2A1F0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DDD8, slot: 12, byte_offset: 96, target_rva: 0x252C0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DDD8, slot: 13, byte_offset: 104, target_rva: 0x27760, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DDD8, slot: 14, byte_offset: 112, target_rva: 0x76AB0, target_id: Some("?ResizeTarget@CDXGISwapChain@@UEAAJPEBUDXGI_MODE_DESC@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::ResizeTarget(struct DXGI_MODE_DESC const *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DDD8, slot: 15, byte_offset: 120, target_rva: 0x732A0, target_id: Some("?GetContainingOutput@CDXGISwapChain@@UEAAJPEAPEAUIDXGIOutput@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetContainingOutput(struct IDXGIOutput * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DDD8, slot: 16, byte_offset: 128, target_rva: 0x73BF0, target_id: Some("?GetFrameStatistics@CDXGISwapChain@@UEAAJPEAUDXGI_FRAME_STATISTICS@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetFrameStatistics(struct DXGI_FRAME_STATISTICS *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DDD8, slot: 17, byte_offset: 136, target_rva: 0x20090, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DDD8, slot: 18, byte_offset: 144, target_rva: 0x35960, target_id: Some("?GetDesc1@CDXGISwapChain@@UEAAJPEAUDXGI_SWAP_CHAIN_DESC1@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetDesc1(struct DXGI_SWAP_CHAIN_DESC1*)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DDD8, slot: 19, byte_offset: 152, target_rva: 0x73CA0, target_id: Some("?GetFullscreenDesc@CDXGISwapChain@@UEAAJPEAUDXGI_SWAP_CHAIN_FULLSCREEN_DESC@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetFullscreenDesc(struct DXGI_SWAP_CHAIN_FULLSCREEN_DESC *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DDD8, slot: 20, byte_offset: 160, target_rva: 0x73D90, target_id: Some("?GetHwnd@CDXGISwapChain@@UEAAJPEAPEAUHWND__@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetHwnd(struct HWND__* *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DDD8, slot: 21, byte_offset: 168, target_rva: 0x73550, target_id: Some("?GetCoreWindow@CDXGISwapChain@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetCoreWindow(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DDD8, slot: 22, byte_offset: 176, target_rva: 0x1630, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DDD8, slot: 23, byte_offset: 184, target_rva: 0x74780, target_id: Some("?IsTemporaryMonoSupported@CDXGISwapChain@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl CDXGISwapChain::IsTemporaryMonoSupported(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DDD8, slot: 24, byte_offset: 192, target_rva: 0x74090, target_id: Some("?GetRestrictToOutput@CDXGISwapChain@@UEAAJPEAPEAUIDXGIOutput@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetRestrictToOutput(struct IDXGIOutput * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DDD8, slot: 25, byte_offset: 200, target_rva: 0x77350, target_id: Some("?SetBackgroundColor@CDXGISwapChain@@UEAAJPEBU_D3DCOLORVALUE@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::SetBackgroundColor(struct _D3DCOLORVALUE const *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DDD8, slot: 26, byte_offset: 208, target_rva: 0x72A60, target_id: Some("?GetBackgroundColor@CDXGISwapChain@@UEAAJPEAU_D3DCOLORVALUE@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetBackgroundColor(struct _D3DCOLORVALUE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DDD8, slot: 27, byte_offset: 216, target_rva: 0x8490, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DDD8, slot: 28, byte_offset: 224, target_rva: 0x740E0, target_id: Some("?GetRotation@CDXGISwapChain@@UEAAJPEAW4DXGI_MODE_ROTATION@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetRotation(enum DXGI_MODE_ROTATION *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DDD8, slot: 29, byte_offset: 232, target_rva: 0x82C0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DDD8, slot: 30, byte_offset: 240, target_rva: 0x74290, target_id: Some("?GetSourceSize@CDXGISwapChain@@UEAAJPEAI0@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetSourceSize(unsigned int *, unsigned int *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DDD8, slot: 31, byte_offset: 248, target_rva: 0x7380, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DDD8, slot: 32, byte_offset: 256, target_rva: 0x83D0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DDD8, slot: 33, byte_offset: 264, target_rva: 0x58E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DDD8, slot: 34, byte_offset: 272, target_rva: 0x80A0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DDD8, slot: 35, byte_offset: 280, target_rva: 0x73DE0, target_id: Some("?GetMatrixTransform@CDXGISwapChain@@UEAAJPEAUDXGI_MATRIX_3X2_F@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetMatrixTransform(struct DXGI_MATRIX_3X2_F *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DDD8, slot: 36, byte_offset: 288, target_rva: 0x73640, target_id: Some("?GetCurrentBackBufferIndex@CDXGISwapChain@@UEAAIXZ"), target_name: Some("public: virtual unsigned int __cdecl CDXGISwapChain::GetCurrentBackBufferIndex(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DDD8, slot: 37, byte_offset: 296, target_rva: 0x70220, target_id: Some("?CheckColorSpaceSupport@CDXGISwapChain@@UEAAJW4DXGI_COLOR_SPACE_TYPE@@PEAI@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::CheckColorSpaceSupport(enum DXGI_COLOR_SPACE_TYPE, unsigned int *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DDD8, slot: 38, byte_offset: 304, target_rva: 0x8530, target_id: Some("?SetColorSpace1@CDXGISwapChain@@UEAAJW4DXGI_COLOR_SPACE_TYPE@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::SetColorSpace1(enum DXGI_COLOR_SPACE_TYPE)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DDD8, slot: 39, byte_offset: 312, target_rva: 0x765E0, target_id: Some("?ResizeBuffers1@CDXGISwapChain@@UEAAJIIIW4DXGI_FORMAT@@IPEBIPEBQEAUIUnknown@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::ResizeBuffers1(unsigned int, unsigned int, unsigned int, enum DXGI_FORMAT, unsigned int, unsigned int const *, struct IUnknown * const *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DDD8, slot: 40, byte_offset: 320, target_rva: 0x8940, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DDD8, slot: 41, byte_offset: 328, target_rva: 0x79DF0, target_id: Some("?ApplySwapChainCreationStateFullScreen@CDXGISwapChainApplicationClass@@UEAAJPEAUDXGI_SWAP_CHAIN_DESC_INTERNAL@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChainApplicationClass::ApplySwapChainCreationStateFullScreen(struct DXGI_SWAP_CHAIN_DESC_INTERNAL *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DDD8, slot: 42, byte_offset: 336, target_rva: 0x26490, target_id: Some("?GetControllingUnknown@CDXGISwapChainApplicationClass@@UEAAPEAUIUnknown@@XZ"), target_name: Some("public: virtual struct IUnknown * __cdecl CDXGISwapChainApplicationClass::GetControllingUnknown(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DDD8, slot: 43, byte_offset: 344, target_rva: 0x8AC0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DDD8, slot: 44, byte_offset: 352, target_rva: 0x26530, target_id: Some("?LUCCompleteLayerConstruction@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl CMTUseCountedObject<class CDXGISwapChainApplicationClass>::LUCCompleteLayerConstruction(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DDD8, slot: 45, byte_offset: 360, target_rva: 0x26520, target_id: Some("?LUCBeginLayerDestruction@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CMTUseCountedObject<class CDXGISwapChainApplicationClass>::LUCBeginLayerDestruction(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DF48, slot: 0, byte_offset: 0, target_rva: 0x2FE80, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DF48, slot: 1, byte_offset: 8, target_rva: 0x2F330, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DF48, slot: 2, byte_offset: 16, target_rva: 0x302E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DF48, slot: 3, byte_offset: 24, target_rva: 0x74470, target_id: Some("?HasProxyFrontBufferSurface@CDXGISwapChain@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl CDXGISwapChain::HasProxyFrontBufferSurface(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DF48, slot: 4, byte_offset: 32, target_rva: 0x73C60, target_id: Some("?GetFrameStatisticsTest@CDXGISwapChain@@UEAAJPEAUDXGI_FRAME_STATISTICS_TEST@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetFrameStatisticsTest(struct DXGI_FRAME_STATISTICS_TEST *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DF48, slot: 5, byte_offset: 40, target_rva: 0x71F60, target_id: Some("?EmulateXBOXBehavior@CDXGISwapChain@@UEAAXH@Z"), target_name: Some("public: virtual void __cdecl CDXGISwapChain::EmulateXBOXBehavior(int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DF48, slot: 6, byte_offset: 48, target_rva: 0x73060, target_id: Some("?GetColorSpace1@CDXGISwapChain@@UEAA?AW4DXGI_COLOR_SPACE_TYPE@@XZ"), target_name: Some("public: virtual enum DXGI_COLOR_SPACE_TYPE __cdecl CDXGISwapChain::GetColorSpace1(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DF48, slot: 7, byte_offset: 56, target_rva: 0x72B40, target_id: Some("?GetBufferLayoutInfoTest@CDXGISwapChain@@UEAAXPEAUDXGI_BUFFER_LAYOUT_INFO_TEST@@@Z"), target_name: Some("public: virtual void __cdecl CDXGISwapChain::GetBufferLayoutInfoTest(struct DXGI_BUFFER_LAYOUT_INFO_TEST *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DF48, slot: 8, byte_offset: 64, target_rva: 0x264B0, target_id: Some("?GetDFlipOutput@CDXGISwapChain@@UEAAPEAUIDXGIOutput@@XZ"), target_name: Some("public: virtual struct IDXGIOutput * __cdecl CDXGISwapChain::GetDFlipOutput(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DF48, slot: 9, byte_offset: 72, target_rva: 0x2F920, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DF48, slot: 10, byte_offset: 80, target_rva: 0x72AF0, target_id: Some("?GetBufferConverterInfo@CDXGISwapChain@@UEAAXPEAUDXGI_BUFFER_CONVERTER_INFO@@@Z"), target_name: Some("public: virtual void __cdecl CDXGISwapChain::GetBufferConverterInfo(struct DXGI_BUFFER_CONVERTER_INFO *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DFA0, slot: 0, byte_offset: 0, target_rva: 0x2FE60, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DFA0, slot: 1, byte_offset: 8, target_rva: 0x2F310, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DFA0, slot: 2, byte_offset: 16, target_rva: 0x302C0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DFA0, slot: 3, byte_offset: 24, target_rva: 0x75470, target_id: Some("?PresentBuffer@CDXGISwapChain@@UEAAJIII@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::PresentBuffer(unsigned int, unsigned int, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DFA0, slot: 4, byte_offset: 32, target_rva: 0x77970, target_id: Some("?SetSourceRect@CDXGISwapChain@@UEAAJPEBUtagRECT@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::SetSourceRect(struct tagRECT const *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DFA0, slot: 5, byte_offset: 40, target_rva: 0x77A50, target_id: Some("?SetTargetRect@CDXGISwapChain@@UEAAJPEBUtagRECT@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::SetTargetRect(struct tagRECT const *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DFA0, slot: 6, byte_offset: 48, target_rva: 0x776F0, target_id: Some("?SetDestSize@CDXGISwapChain@@UEAAJII@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::SetDestSize(unsigned int, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DFA0, slot: 7, byte_offset: 56, target_rva: 0x741D0, target_id: Some("?GetSourceRect@CDXGISwapChain@@UEAAJPEAUtagRECT@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetSourceRect(struct tagRECT *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DFA0, slot: 8, byte_offset: 64, target_rva: 0x743B0, target_id: Some("?GetTargetRect@CDXGISwapChain@@UEAAJPEAUtagRECT@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetTargetRect(struct tagRECT *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DFA0, slot: 9, byte_offset: 72, target_rva: 0x73AF0, target_id: Some("?GetDestSize@CDXGISwapChain@@UEAAJPEAI0@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetDestSize(unsigned int *, unsigned int *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DFA0, slot: 10, byte_offset: 80, target_rva: 0x774C0, target_id: Some("?SetColorSpace@CDXGISwapChain@@UEAAJW4DXGI_MULTIPLANE_OVERLAY_YCbCr_FLAGS@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::SetColorSpace(enum DXGI_MULTIPLANE_OVERLAY_YCbCr_FLAGS)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9DFA0, slot: 11, byte_offset: 88, target_rva: 0x73070, target_id: Some("?GetColorSpace@CDXGISwapChain@@UEAA?AW4DXGI_MULTIPLANE_OVERLAY_YCbCr_FLAGS@@XZ"), target_name: Some("public: virtual enum DXGI_MULTIPLANE_OVERLAY_YCbCr_FLAGS __cdecl CDXGISwapChain::GetColorSpace(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E000, slot: 0, byte_offset: 0, target_rva: 0x2FE40, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E000, slot: 1, byte_offset: 8, target_rva: 0x2F2F0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E000, slot: 2, byte_offset: 16, target_rva: 0x302A0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E000, slot: 3, byte_offset: 24, target_rva: 0x5690, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E000, slot: 4, byte_offset: 32, target_rva: 0x25080, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E000, slot: 5, byte_offset: 40, target_rva: 0x736B0, target_id: Some("?GetCurrentCommandQueue@CDXGISwapChain@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetCurrentCommandQueue(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E030, slot: 0, byte_offset: 0, target_rva: 0x2FE20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E030, slot: 1, byte_offset: 8, target_rva: 0x2F2D0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E030, slot: 2, byte_offset: 16, target_rva: 0x30280, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E030, slot: 3, byte_offset: 24, target_rva: 0x8E40, target_id: Some("?GetFrameStatisticsMedia@CDXGISwapChain@@UEAAJPEAUDXGI_FRAME_STATISTICS_MEDIA@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetFrameStatisticsMedia(struct DXGI_FRAME_STATISTICS_MEDIA *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E030, slot: 4, byte_offset: 32, target_rva: 0x77880, target_id: Some("?SetPresentDuration@CDXGISwapChain@@UEAAJI@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::SetPresentDuration(unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E030, slot: 5, byte_offset: 40, target_rva: 0x2F900, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E060, slot: 0, byte_offset: 0, target_rva: 0x2FE00, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E060, slot: 1, byte_offset: 8, target_rva: 0x2F2B0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E060, slot: 2, byte_offset: 16, target_rva: 0x30260, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E060, slot: 3, byte_offset: 24, target_rva: 0x30500, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E060, slot: 4, byte_offset: 32, target_rva: 0x30560, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E060, slot: 5, byte_offset: 40, target_rva: 0x2FB40, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E060, slot: 6, byte_offset: 48, target_rva: 0x2FAE0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E060, slot: 7, byte_offset: 56, target_rva: 0x2FA20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E060, slot: 8, byte_offset: 64, target_rva: 0x2F960, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E060, slot: 9, byte_offset: 72, target_rva: 0x77330, target_id: Some("?SetAlphaMode@CDXGISwapChain@@UEAAXW4DXGI_ALPHA_MODE@@@Z"), target_name: Some("public: virtual void __cdecl CDXGISwapChain::SetAlphaMode(enum DXGI_ALPHA_MODE)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E060, slot: 10, byte_offset: 80, target_rva: 0x73C20, target_id: Some("?GetFrameStatisticsPartner@CDXGISwapChain@@UEAAJPEAUDXGI_FRAME_STATISTICS_PARTNER@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetFrameStatisticsPartner(struct DXGI_FRAME_STATISTICS_PARTNER *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E060, slot: 11, byte_offset: 88, target_rva: 0x2FA80, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E0C0, slot: 0, byte_offset: 0, target_rva: 0x2FDE0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E0C0, slot: 1, byte_offset: 8, target_rva: 0x2F290, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E0C0, slot: 2, byte_offset: 16, target_rva: 0x30240, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E0C0, slot: 3, byte_offset: 24, target_rva: 0x304E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E0C0, slot: 4, byte_offset: 32, target_rva: 0x30540, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E0C0, slot: 5, byte_offset: 40, target_rva: 0x2FB20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E0C0, slot: 6, byte_offset: 48, target_rva: 0x2FAC0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E0C0, slot: 7, byte_offset: 56, target_rva: 0x2FA00, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E100, slot: 0, byte_offset: 0, target_rva: 0x2FDC0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E100, slot: 1, byte_offset: 8, target_rva: 0x2F270, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E100, slot: 2, byte_offset: 16, target_rva: 0x30220, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E100, slot: 3, byte_offset: 24, target_rva: 0x304C0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E100, slot: 4, byte_offset: 32, target_rva: 0x30520, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E100, slot: 5, byte_offset: 40, target_rva: 0x2FB00, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E100, slot: 6, byte_offset: 48, target_rva: 0x2FAA0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E100, slot: 7, byte_offset: 56, target_rva: 0x2F9E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E100, slot: 8, byte_offset: 64, target_rva: 0x2FBA0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E100, slot: 9, byte_offset: 72, target_rva: 0x2F940, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E100, slot: 10, byte_offset: 80, target_rva: 0x2F9C0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E100, slot: 11, byte_offset: 88, target_rva: 0x30480, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E100, slot: 12, byte_offset: 96, target_rva: 0x304A0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E100, slot: 13, byte_offset: 104, target_rva: 0x2F980, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E100, slot: 14, byte_offset: 112, target_rva: 0x2FA40, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E100, slot: 15, byte_offset: 120, target_rva: 0x2FA60, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E100, slot: 16, byte_offset: 128, target_rva: 0xCFA0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E100, slot: 17, byte_offset: 136, target_rva: 0x6B50, target_id: Some("?GetLogicalSurfaceHandle@CDXGISwapChain@@UEAAJPEA_K@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetLogicalSurfaceHandle(uint64_t *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E100, slot: 18, byte_offset: 144, target_rva: 0x85F0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E100, slot: 19, byte_offset: 152, target_rva: 0x7A230, target_id: Some("?GetCompositionSurface@CDXGISwapChain@@UEAAJPEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetCompositionSurface(void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E100, slot: 20, byte_offset: 160, target_rva: 0xEF50, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E100, slot: 21, byte_offset: 168, target_rva: 0x25130, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E100, slot: 22, byte_offset: 176, target_rva: 0x60F0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E100, slot: 23, byte_offset: 184, target_rva: 0xCD70, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E100, slot: 24, byte_offset: 192, target_rva: 0x7630, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E100, slot: 25, byte_offset: 200, target_rva: 0x26710, target_id: Some("?SetPrivateFrameDuration@CDXGISwapChain@@UEAAJII@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::SetPrivateFrameDuration(unsigned int, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E100, slot: 26, byte_offset: 208, target_rva: 0x7A460, target_id: Some("?SetHardwareProtection@CDXGISwapChain@@UEAAJH@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::SetHardwareProtection(int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E100, slot: 27, byte_offset: 216, target_rva: 0x25500, target_id: Some("?GetHardwareProtection@CDXGISwapChain@@UEAAJPEAH@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetHardwareProtection(int *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E100, slot: 28, byte_offset: 224, target_rva: 0x7A590, target_id: Some("?SetLatencyHint@CDXGISwapChain@@UEAAJW4DXGI_LATENCY_HINT@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::SetLatencyHint(enum DXGI_LATENCY_HINT)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E100, slot: 29, byte_offset: 232, target_rva: 0x7A680, target_id: Some("?SwapBuffers@CDXGISwapChain@@UEAAJII@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::SwapBuffers(unsigned int, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E100, slot: 30, byte_offset: 240, target_rva: 0x26CE0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E100, slot: 31, byte_offset: 248, target_rva: 0x2F9A0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E100, slot: 32, byte_offset: 256, target_rva: 0x20460, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E100, slot: 33, byte_offset: 264, target_rva: 0x2AE10, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E100, slot: 34, byte_offset: 272, target_rva: 0x6DC20, target_id: Some("?SetFrontBufferRenderingMode@?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@UEAAJH@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChainDWMClass<class CDXGISwapChainDWMLegacy>::SetFrontBufferRenderingMode(int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E218, slot: 0, byte_offset: 0, target_rva: 0x2FDA0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E218, slot: 1, byte_offset: 8, target_rva: 0x2F250, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E218, slot: 2, byte_offset: 16, target_rva: 0x30200, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E218, slot: 3, byte_offset: 24, target_rva: 0x550E0, target_id: Some("?RegisterDestructionCallback@CDestructionNotifier@@UEAAJP6AXPEAX@Z0PEAI@Z"), target_name: Some("public: virtual long __cdecl CDestructionNotifier::RegisterDestructionCallback(void (__cdecl *)(void *), void *, unsigned int *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E218, slot: 4, byte_offset: 32, target_rva: 0x558D0, target_id: Some("?UnregisterDestructionCallback@CDestructionNotifier@@UEAAJI@Z"), target_name: Some("public: virtual long __cdecl CDestructionNotifier::UnregisterDestructionCallback(unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E240, slot: 0, byte_offset: 0, target_rva: 0x2FD80, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E240, slot: 1, byte_offset: 8, target_rva: 0x2F230, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E240, slot: 2, byte_offset: 16, target_rva: 0x301E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E240, slot: 3, byte_offset: 24, target_rva: 0x26550, target_id: Some("?UCAddUse@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CMTUseCountedObject<class CDXGISwapChainDWMClass<class CDXGISwapChainDWMLegacy> >::UCAddUse(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E240, slot: 4, byte_offset: 32, target_rva: 0x25220, target_id: Some("?UCReleaseUse@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CMTUseCountedObject<class CDXGISwapChainDWMClass<class CDXGISwapChainDWMLegacy> >::UCReleaseUse(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E240, slot: 5, byte_offset: 40, target_rva: 0x257E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E240, slot: 6, byte_offset: 48, target_rva: 0x78650, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E240, slot: 7, byte_offset: 56, target_rva: 0x6E1E0, target_id: Some("?UCDestroy@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CMTUseCountedObject<class CDXGISwapChainDWMClass<class CDXGISwapChainDWMLegacy> >::UCDestroy(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E240, slot: 8, byte_offset: 64, target_rva: 0x786B0, target_id: Some("?UCQueryInterface@CDXGISwapChain@@UEAAJKAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::UCQueryInterface(unsigned long, struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E288, slot: 0, byte_offset: 0, target_rva: 0x25810, target_id: Some("?QueryInterface@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CMTUseCountedObject<class CDXGISwapChainDWMClass<class CDXGISwapChainDWMLegacy> >::QueryInterface(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E288, slot: 1, byte_offset: 8, target_rva: 0x24EF0, target_id: Some("?AddRef@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CMTUseCountedObject<class CDXGISwapChainDWMClass<class CDXGISwapChainDWMLegacy> >::AddRef(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E288, slot: 2, byte_offset: 16, target_rva: 0x244E0, target_id: Some("?Release@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CMTUseCountedObject<class CDXGISwapChainDWMClass<class CDXGISwapChainDWMLegacy> >::Release(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E288, slot: 3, byte_offset: 24, target_rva: 0x6DCF0, target_id: Some("?SetPrivateData@CDXGISwapChain@@UEAAJAEBU_GUID@@IPEBX@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::SetPrivateData(struct _GUID const &, unsigned int, void const *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E288, slot: 4, byte_offset: 32, target_rva: 0x6E070, target_id: Some("?SetPrivateDataInterface@CDXGISwapChain@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::SetPrivateDataInterface(struct _GUID const &, struct IUnknown const *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E288, slot: 5, byte_offset: 40, target_rva: 0x6CC90, target_id: Some("?GetPrivateData@CDXGISwapChain@@UEAAJAEBU_GUID@@PEAIPEAX@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetPrivateData(struct _GUID const &, unsigned int *, void *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E288, slot: 6, byte_offset: 48, target_rva: 0x74040, target_id: Some("?GetParent@CDXGISwapChain@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetParent(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E288, slot: 7, byte_offset: 56, target_rva: 0x73BC0, target_id: Some("?GetDevice@CDXGISwapChain@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetDevice(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E288, slot: 8, byte_offset: 64, target_rva: 0x14C0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E288, slot: 9, byte_offset: 72, target_rva: 0x20220, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E288, slot: 10, byte_offset: 80, target_rva: 0x28320, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E288, slot: 11, byte_offset: 88, target_rva: 0x2A1F0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E288, slot: 12, byte_offset: 96, target_rva: 0x252C0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E288, slot: 13, byte_offset: 104, target_rva: 0x27760, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E288, slot: 14, byte_offset: 112, target_rva: 0x76AB0, target_id: Some("?ResizeTarget@CDXGISwapChain@@UEAAJPEBUDXGI_MODE_DESC@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::ResizeTarget(struct DXGI_MODE_DESC const *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E288, slot: 15, byte_offset: 120, target_rva: 0x732A0, target_id: Some("?GetContainingOutput@CDXGISwapChain@@UEAAJPEAPEAUIDXGIOutput@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetContainingOutput(struct IDXGIOutput * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E288, slot: 16, byte_offset: 128, target_rva: 0x73BF0, target_id: Some("?GetFrameStatistics@CDXGISwapChain@@UEAAJPEAUDXGI_FRAME_STATISTICS@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetFrameStatistics(struct DXGI_FRAME_STATISTICS *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E288, slot: 17, byte_offset: 136, target_rva: 0x20090, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E288, slot: 18, byte_offset: 144, target_rva: 0x35960, target_id: Some("?GetDesc1@CDXGISwapChain@@UEAAJPEAUDXGI_SWAP_CHAIN_DESC1@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetDesc1(struct DXGI_SWAP_CHAIN_DESC1*)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E288, slot: 19, byte_offset: 152, target_rva: 0x73CA0, target_id: Some("?GetFullscreenDesc@CDXGISwapChain@@UEAAJPEAUDXGI_SWAP_CHAIN_FULLSCREEN_DESC@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetFullscreenDesc(struct DXGI_SWAP_CHAIN_FULLSCREEN_DESC *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E288, slot: 20, byte_offset: 160, target_rva: 0x73D90, target_id: Some("?GetHwnd@CDXGISwapChain@@UEAAJPEAPEAUHWND__@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetHwnd(struct HWND__* *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E288, slot: 21, byte_offset: 168, target_rva: 0x73550, target_id: Some("?GetCoreWindow@CDXGISwapChain@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetCoreWindow(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E288, slot: 22, byte_offset: 176, target_rva: 0x1630, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E288, slot: 23, byte_offset: 184, target_rva: 0x74780, target_id: Some("?IsTemporaryMonoSupported@CDXGISwapChain@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl CDXGISwapChain::IsTemporaryMonoSupported(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E288, slot: 24, byte_offset: 192, target_rva: 0x74090, target_id: Some("?GetRestrictToOutput@CDXGISwapChain@@UEAAJPEAPEAUIDXGIOutput@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetRestrictToOutput(struct IDXGIOutput * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E288, slot: 25, byte_offset: 200, target_rva: 0x77350, target_id: Some("?SetBackgroundColor@CDXGISwapChain@@UEAAJPEBU_D3DCOLORVALUE@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::SetBackgroundColor(struct _D3DCOLORVALUE const *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E288, slot: 26, byte_offset: 208, target_rva: 0x72A60, target_id: Some("?GetBackgroundColor@CDXGISwapChain@@UEAAJPEAU_D3DCOLORVALUE@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetBackgroundColor(struct _D3DCOLORVALUE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E288, slot: 27, byte_offset: 216, target_rva: 0x8490, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E288, slot: 28, byte_offset: 224, target_rva: 0x740E0, target_id: Some("?GetRotation@CDXGISwapChain@@UEAAJPEAW4DXGI_MODE_ROTATION@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetRotation(enum DXGI_MODE_ROTATION *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E288, slot: 29, byte_offset: 232, target_rva: 0x82C0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E288, slot: 30, byte_offset: 240, target_rva: 0x74290, target_id: Some("?GetSourceSize@CDXGISwapChain@@UEAAJPEAI0@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetSourceSize(unsigned int *, unsigned int *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E288, slot: 31, byte_offset: 248, target_rva: 0x7380, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E288, slot: 32, byte_offset: 256, target_rva: 0x83D0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E288, slot: 33, byte_offset: 264, target_rva: 0x58E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E288, slot: 34, byte_offset: 272, target_rva: 0x80A0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E288, slot: 35, byte_offset: 280, target_rva: 0x73DE0, target_id: Some("?GetMatrixTransform@CDXGISwapChain@@UEAAJPEAUDXGI_MATRIX_3X2_F@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetMatrixTransform(struct DXGI_MATRIX_3X2_F *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E288, slot: 36, byte_offset: 288, target_rva: 0x73640, target_id: Some("?GetCurrentBackBufferIndex@CDXGISwapChain@@UEAAIXZ"), target_name: Some("public: virtual unsigned int __cdecl CDXGISwapChain::GetCurrentBackBufferIndex(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E288, slot: 37, byte_offset: 296, target_rva: 0x70220, target_id: Some("?CheckColorSpaceSupport@CDXGISwapChain@@UEAAJW4DXGI_COLOR_SPACE_TYPE@@PEAI@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::CheckColorSpaceSupport(enum DXGI_COLOR_SPACE_TYPE, unsigned int *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E288, slot: 38, byte_offset: 304, target_rva: 0x8530, target_id: Some("?SetColorSpace1@CDXGISwapChain@@UEAAJW4DXGI_COLOR_SPACE_TYPE@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::SetColorSpace1(enum DXGI_COLOR_SPACE_TYPE)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E288, slot: 39, byte_offset: 312, target_rva: 0x765E0, target_id: Some("?ResizeBuffers1@CDXGISwapChain@@UEAAJIIIW4DXGI_FORMAT@@IPEBIPEBQEAUIUnknown@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::ResizeBuffers1(unsigned int, unsigned int, unsigned int, enum DXGI_FORMAT, unsigned int, unsigned int const *, struct IUnknown * const *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E288, slot: 40, byte_offset: 320, target_rva: 0x8940, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E288, slot: 41, byte_offset: 328, target_rva: 0x27280, target_id: Some("?ApplySwapChainCreationStateFullScreen@?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@UEAAJPEAUDXGI_SWAP_CHAIN_DESC_INTERNAL@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChainDWMClass<class CDXGISwapChainDWMLegacy>::ApplySwapChainCreationStateFullScreen(struct DXGI_SWAP_CHAIN_DESC_INTERNAL *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E288, slot: 42, byte_offset: 336, target_rva: 0x26480, target_id: Some("?GetControllingUnknown@?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@UEAAPEAUIUnknown@@XZ"), target_name: Some("public: virtual struct IUnknown * __cdecl CDXGISwapChainDWMClass<class CDXGISwapChainDWMLegacy>::GetControllingUnknown(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E288, slot: 43, byte_offset: 344, target_rva: 0x26A10, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E288, slot: 44, byte_offset: 352, target_rva: 0x26530, target_id: Some("?LUCCompleteLayerConstruction@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl CMTUseCountedObject<class CDXGISwapChainDWMClass<class CDXGISwapChainDWMLegacy> >::LUCCompleteLayerConstruction(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E288, slot: 45, byte_offset: 360, target_rva: 0x26520, target_id: Some("?LUCBeginLayerDestruction@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CMTUseCountedObject<class CDXGISwapChainDWMClass<class CDXGISwapChainDWMLegacy> >::LUCBeginLayerDestruction(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E3F8, slot: 0, byte_offset: 0, target_rva: 0x2AF70, target_id: Some("?QueryInterface@?$CComContainedObject@VCDXGISwapChainDWMLegacy@@@ATL@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl ATL::CComContainedObject<class CDXGISwapChainDWMLegacy>::QueryInterface(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E3F8, slot: 1, byte_offset: 8, target_rva: 0x25260, target_id: Some("?AddRef@?$CComContainedObject@VCDXGISwapChainDWMLegacy@@@ATL@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl ATL::CComContainedObject<class CDXGISwapChainDWMLegacy>::AddRef(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E3F8, slot: 2, byte_offset: 16, target_rva: 0x25290, target_id: Some("?Release@?$CComContainedObject@VCDXGISwapChainDWMLegacy@@@ATL@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl ATL::CComContainedObject<class CDXGISwapChainDWMLegacy>::Release(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E3F8, slot: 3, byte_offset: 24, target_rva: 0x7A5E0, target_id: Some("?SetPrivateData@CDXGISwapChainDWMLegacy@@UEAAJAEBU_GUID@@IPEBX@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChainDWMLegacy::SetPrivateData(struct _GUID const &, unsigned int, void const *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E3F8, slot: 4, byte_offset: 32, target_rva: 0x7A610, target_id: Some("?SetPrivateDataInterface@CDXGISwapChainDWMLegacy@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChainDWMLegacy::SetPrivateDataInterface(struct _GUID const &, struct IUnknown const *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E3F8, slot: 5, byte_offset: 40, target_rva: 0x7A380, target_id: Some("?GetPrivateData@CDXGISwapChainDWMLegacy@@UEAAJAEBU_GUID@@PEAIPEAX@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChainDWMLegacy::GetPrivateData(struct _GUID const &, unsigned int *, void *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E3F8, slot: 6, byte_offset: 48, target_rva: 0x7A350, target_id: Some("?GetParent@CDXGISwapChainDWMLegacy@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChainDWMLegacy::GetParent(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E3F8, slot: 7, byte_offset: 56, target_rva: 0x7A2C0, target_id: Some("?GetDevice@CDXGISwapChainDWMLegacy@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChainDWMLegacy::GetDevice(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E3F8, slot: 8, byte_offset: 64, target_rva: 0x7A3B0, target_id: Some("?Present@CDXGISwapChainDWMLegacy@@UEAAJII@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChainDWMLegacy::Present(unsigned int, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E3F8, slot: 9, byte_offset: 72, target_rva: 0x2AFA0, target_id: Some("?GetBuffer@CDXGISwapChainDWMLegacy@@UEAAJIAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChainDWMLegacy::GetBuffer(unsigned int, struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E3F8, slot: 10, byte_offset: 80, target_rva: 0x2B0C0, target_id: Some("?GetDesc@CDXGISwapChainDWMLegacy@@UEAAJPEAUDXGI_SWAP_CHAIN_DESC@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChainDWMLegacy::GetDesc(struct DXGI_SWAP_CHAIN_DESC *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E3F8, slot: 11, byte_offset: 88, target_rva: 0x7A3E0, target_id: Some("?ResizeBuffers@CDXGISwapChainDWMLegacy@@UEAAJIIIW4DXGI_FORMAT@@I@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChainDWMLegacy::ResizeBuffers(unsigned int, unsigned int, unsigned int, enum DXGI_FORMAT, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E3F8, slot: 12, byte_offset: 96, target_rva: 0x7A400, target_id: Some("?ResizeTarget@CDXGISwapChainDWMLegacy@@UEAAJPEBUDXGI_MODE_DESC@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChainDWMLegacy::ResizeTarget(struct DXGI_MODE_DESC const *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E3F8, slot: 13, byte_offset: 104, target_rva: 0x7A290, target_id: Some("?GetContainingOutput@CDXGISwapChainDWMLegacy@@UEAAJPEAPEAUIDXGIOutput@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChainDWMLegacy::GetContainingOutput(struct IDXGIOutput * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E3F8, slot: 14, byte_offset: 112, target_rva: 0x7A2F0, target_id: Some("?GetFrameStatistics@CDXGISwapChainDWMLegacy@@UEAAJPEAUDXGI_FRAME_STATISTICS@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChainDWMLegacy::GetFrameStatistics(struct DXGI_FRAME_STATISTICS *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E3F8, slot: 15, byte_offset: 120, target_rva: 0x223C0, target_id: Some("?GetLastPresentCount@CDXGISwapChainDWMLegacy@@UEAAJPEAI@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChainDWMLegacy::GetLastPresentCount(unsigned int *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E3F8, slot: 16, byte_offset: 128, target_rva: 0x21B30, target_id: Some("?PresentDWM@CDXGISwapChainDWMLegacy@@UEAAJIIIPEBUtagRECT@@IPEBUDXGI_SCROLL_RECT@@PEAUIDXGIResource@@I@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChainDWMLegacy::PresentDWM(unsigned int, unsigned int, unsigned int, struct tagRECT const *, unsigned int, struct DXGI_SCROLL_RECT const *, struct IDXGIResource *, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E3F8, slot: 17, byte_offset: 136, target_rva: 0x7A320, target_id: Some("?GetLogicalSurfaceHandle@CDXGISwapChainDWMLegacy@@UEAAJPEA_K@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChainDWMLegacy::GetLogicalSurfaceHandle(uint64_t *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E3F8, slot: 18, byte_offset: 144, target_rva: 0x8A80, target_id: Some("?CheckDirectFlipSupport@CDXGISwapChainDWMLegacy@@UEAAJIPEAUIDXGIResource@@PEAH@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChainDWMLegacy::CheckDirectFlipSupport(unsigned int, struct IDXGIResource *, int *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E3F8, slot: 19, byte_offset: 152, target_rva: 0x7A260, target_id: Some("?GetCompositionSurface@CDXGISwapChainDWMLegacy@@UEAAJPEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChainDWMLegacy::GetCompositionSurface(void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E3F8, slot: 20, byte_offset: 160, target_rva: 0x21BF0, target_id: Some("?GetFrameStatisticsDWM@CDXGISwapChainDWMLegacy@@UEAAJPEAUDXGI_FRAME_STATISTICS_DWM@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChainDWMLegacy::GetFrameStatisticsDWM(struct DXGI_FRAME_STATISTICS_DWM *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E3F8, slot: 21, byte_offset: 168, target_rva: 0x25110, target_id: Some("?GetMultiplaneOverlayCaps@CDXGISwapChainDWMLegacy@@UEAAJPEAUDXGI_MULTIPLANE_OVERLAY_CAPS@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChainDWMLegacy::GetMultiplaneOverlayCaps(struct DXGI_MULTIPLANE_OVERLAY_CAPS *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E3F8, slot: 22, byte_offset: 176, target_rva: 0x7E70, target_id: Some("?CheckMultiplaneOverlaySupport@CDXGISwapChainDWMLegacy@@UEAAJIPEBUDXGI_CHECK_MULTIPLANEOVERLAYSUPPORT_PLANE_INFO@@PEAH1@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChainDWMLegacy::CheckMultiplaneOverlaySupport(unsigned int, struct DXGI_CHECK_MULTIPLANEOVERLAYSUPPORT_PLANE_INFO const *, int *, int *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E3F8, slot: 23, byte_offset: 184, target_rva: 0xCD50, target_id: Some("?PresentMultiplaneOverlay@CDXGISwapChainDWMLegacy@@UEAAJIIW4DXGI_HDR_METADATA_TYPE@@PEBXIPEBU_DXGI_PRESENT_MULTIPLANE_OVERLAY@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChainDWMLegacy::PresentMultiplaneOverlay(unsigned int, unsigned int, enum DXGI_HDR_METADATA_TYPE, void const *, unsigned int, struct _DXGI_PRESENT_MULTIPLANE_OVERLAY const *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E3F8, slot: 24, byte_offset: 192, target_rva: 0x7A1F0, target_id: Some("?CheckPresentDurationSupport@CDXGISwapChainDWMLegacy@@UEAAJIPEAI0@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChainDWMLegacy::CheckPresentDurationSupport(unsigned int, unsigned int *, unsigned int *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E3F8, slot: 25, byte_offset: 200, target_rva: 0x7A650, target_id: Some("?SetPrivateFrameDuration@CDXGISwapChainDWMLegacy@@UEAAJII@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChainDWMLegacy::SetPrivateFrameDuration(unsigned int, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E3F8, slot: 26, byte_offset: 208, target_rva: 0x7A560, target_id: Some("?SetHardwareProtection@CDXGISwapChainDWMLegacy@@UEAAJH@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChainDWMLegacy::SetHardwareProtection(int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E3F8, slot: 27, byte_offset: 216, target_rva: 0x25530, target_id: Some("?GetHardwareProtection@CDXGISwapChainDWMLegacy@@UEAAJPEAH@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChainDWMLegacy::GetHardwareProtection(int *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E3F8, slot: 28, byte_offset: 224, target_rva: 0x7A5B0, target_id: Some("?SetLatencyHint@CDXGISwapChainDWMLegacy@@UEAAJW4DXGI_LATENCY_HINT@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChainDWMLegacy::SetLatencyHint(enum DXGI_LATENCY_HINT)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E3F8, slot: 29, byte_offset: 232, target_rva: 0x7A780, target_id: Some("?SwapBuffers@CDXGISwapChainDWMLegacy@@UEAAJII@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChainDWMLegacy::SwapBuffers(unsigned int, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E3F8, slot: 30, byte_offset: 240, target_rva: 0x26F40, target_id: Some("?CheckDwmVidPnOwnership@CDXGISwapChainDWMLegacy@@UEAAJPEAH@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChainDWMLegacy::CheckDwmVidPnOwnership(int *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E3F8, slot: 31, byte_offset: 248, target_rva: 0x26700, target_id: Some("?GetCurrentBackBufferIndex@CDXGISwapChainDWMLegacy@@UEAAIXZ"), target_name: Some("public: virtual unsigned int __cdecl CDXGISwapChainDWMLegacy::GetCurrentBackBufferIndex(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E3F8, slot: 32, byte_offset: 256, target_rva: 0x226C0, target_id: Some("?GetBackBufferImplicitRotationCount@CDXGISwapChainDWMLegacy@@UEAAIXZ"), target_name: Some("public: virtual unsigned int __cdecl CDXGISwapChainDWMLegacy::GetBackBufferImplicitRotationCount(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E3F8, slot: 33, byte_offset: 264, target_rva: 0x2B090, target_id: Some("?GetFrontBufferRenderingCapability@CDXGISwapChainDWMLegacy@@UEAA?AW4DXGI_FRONT_BUFFER_RENDERING_CAPABILITY@@XZ"), target_name: Some("public: virtual enum DXGI_FRONT_BUFFER_RENDERING_CAPABILITY __cdecl CDXGISwapChainDWMLegacy::GetFrontBufferRenderingCapability(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E3F8, slot: 34, byte_offset: 272, target_rva: 0x7A430, target_id: Some("?SetFrontBufferRenderingMode@CDXGISwapChainDWMLegacy@@UEAAJH@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChainDWMLegacy::SetFrontBufferRenderingMode(int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E510, slot: 0, byte_offset: 0, target_rva: 0x24C90, target_id: Some("?QueryInterface@?$CComCachedTearOffObject@VCDXGISwapChainDWMLegacy@@@ATL@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl ATL::CComCachedTearOffObject<class CDXGISwapChainDWMLegacy>::QueryInterface(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E510, slot: 1, byte_offset: 8, target_rva: 0x2B040, target_id: Some("?AddRef@?$CComCachedTearOffObject@VCDXGISwapChainDWMLegacy@@@ATL@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl ATL::CComCachedTearOffObject<class CDXGISwapChainDWMLegacy>::AddRef(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E510, slot: 2, byte_offset: 16, target_rva: 0x26B50, target_id: Some("?Release@?$CComCachedTearOffObject@VCDXGISwapChainDWMLegacy@@@ATL@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl ATL::CComCachedTearOffObject<class CDXGISwapChainDWMLegacy>::Release(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E528, slot: 0, byte_offset: 0, target_rva: 0x60D90, target_id: Some("?QueryInterface@?$CDXGIIUnknownNotifier@XVCDXGIOutput@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CDXGIIUnknownNotifier<void, class CDXGIOutput>::QueryInterface(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E528, slot: 1, byte_offset: 8, target_rva: 0x262D0, target_id: Some("?AddRef@?$CDXGIIUnknownNotifier@XVCDXGIOutput@@@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CDXGIIUnknownNotifier<void, class CDXGIOutput>::AddRef(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E528, slot: 2, byte_offset: 16, target_rva: 0x2AD30, target_id: Some("?Release@?$CDXGIIUnknownNotifier@XVCDXGIOutput@@@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CDXGIIUnknownNotifier<void, class CDXGIOutput>::Release(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E540, slot: 0, byte_offset: 0, target_rva: 0x2EAA0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E540, slot: 1, byte_offset: 8, target_rva: 0x2E9E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E540, slot: 2, byte_offset: 16, target_rva: 0x2EB60, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E540, slot: 3, byte_offset: 24, target_rva: 0x60A90, target_id: Some("?ModifyGammaControl@CDXGIOutput@@UEAAJPEBUDXGI_RGB@@0@Z"), target_name: Some("public: virtual long __cdecl CDXGIOutput::ModifyGammaControl(struct DXGI_RGB const *, struct DXGI_RGB const *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E560, slot: 0, byte_offset: 0, target_rva: 0x2EA80, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E560, slot: 1, byte_offset: 8, target_rva: 0x2E9C0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E560, slot: 2, byte_offset: 16, target_rva: 0x2EB40, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E560, slot: 3, byte_offset: 24, target_rva: 0x608E0, target_id: Some("?HasDDAClient@CDXGIOutput@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl CDXGIOutput::HasDDAClient(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E560, slot: 4, byte_offset: 32, target_rva: 0x1F860, target_id: Some("?GetDesc@CDXGIOutput@@UEAAJPEAUDXGI_OUTPUT_DWM_DESC@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIOutput::GetDesc(struct DXGI_OUTPUT_DWM_DESC *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E560, slot: 5, byte_offset: 40, target_rva: 0x5DEF0, target_id: Some("?FindClosestMatchingModeFromDesktop@CDXGIOutput@@UEAAJPEBUDXGI_MODE_DESC1@@PEAU2@PEAUIUnknown@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIOutput::FindClosestMatchingModeFromDesktop(struct DXGI_MODE_DESC1const *, struct DXGI_MODE_DESC1*, struct IUnknown *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E560, slot: 6, byte_offset: 48, target_rva: 0x26C00, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E560, slot: 7, byte_offset: 56, target_rva: 0x204F0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E560, slot: 8, byte_offset: 64, target_rva: 0x5F900, target_id: Some("?GetFrameStatisticsDWM@CDXGIOutput@@UEAAJPEAUDXGI_FRAME_STATISTICS_DWM@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIOutput::GetFrameStatisticsDWM(struct DXGI_FRAME_STATISTICS_DWM *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E560, slot: 9, byte_offset: 72, target_rva: 0x2AEA0, target_id: Some("?GetVBlankEvent@CDXGIOutput@@UEAAJPEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CDXGIOutput::GetVBlankEvent(void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E560, slot: 10, byte_offset: 80, target_rva: 0x2AC80, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E560, slot: 11, byte_offset: 88, target_rva: 0x1A900, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E560, slot: 12, byte_offset: 96, target_rva: 0x89D0, target_id: Some("?GetStereoCaps@CDXGIOutput@@UEAAJPEAK@Z"), target_name: Some("public: virtual long __cdecl CDXGIOutput::GetStereoCaps(unsigned long *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E5C8, slot: 0, byte_offset: 0, target_rva: 0x21BC0, target_id: Some("?TakeLock@?$CLockedIndirectFactoryChild@VCDXGIAdapter@@@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CLockedIndirectFactoryChild<class CDXGIAdapter>::TakeLock(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E5C8, slot: 1, byte_offset: 8, target_rva: 0x222F0, target_id: Some("?ReleaseLock@?$CLockedIndirectFactoryChild@VCDXGIAdapter@@@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CLockedIndirectFactoryChild<class CDXGIAdapter>::ReleaseLock(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E5D8, slot: 0, byte_offset: 0, target_rva: 0x2EA60, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E5D8, slot: 1, byte_offset: 8, target_rva: 0x2E9A0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E5D8, slot: 2, byte_offset: 16, target_rva: 0x2EB20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E5D8, slot: 3, byte_offset: 24, target_rva: 0x550E0, target_id: Some("?RegisterDestructionCallback@CDestructionNotifier@@UEAAJP6AXPEAX@Z0PEAI@Z"), target_name: Some("public: virtual long __cdecl CDestructionNotifier::RegisterDestructionCallback(void (__cdecl *)(void *), void *, unsigned int *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E5D8, slot: 4, byte_offset: 32, target_rva: 0x558D0, target_id: Some("?UnregisterDestructionCallback@CDestructionNotifier@@UEAAJI@Z"), target_name: Some("public: virtual long __cdecl CDestructionNotifier::UnregisterDestructionCallback(unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E600, slot: 0, byte_offset: 0, target_rva: 0x24A30, target_id: Some("?QueryInterface@?$CComObject@VCDXGIOutput@@@ATL@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl ATL::CComObject<class CDXGIOutput>::QueryInterface(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E600, slot: 1, byte_offset: 8, target_rva: 0x26090, target_id: Some("?AddRef@?$CComObject@VCDXGIOutput@@@ATL@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl ATL::CComObject<class CDXGIOutput>::AddRef(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E600, slot: 2, byte_offset: 16, target_rva: 0x232F0, target_id: Some("?Release@?$CComObject@VCDXGIOutput@@@ATL@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl ATL::CComObject<class CDXGIOutput>::Release(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E600, slot: 3, byte_offset: 24, target_rva: 0x55540, target_id: Some("?SetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput6@@@@UEAAJAEBU_GUID@@IPEBX@Z"), target_name: Some("public: virtual long __cdecl CDXGIObjectImpl<class ATL::CComMultiThreadModelNoCS, struct IDXGIOutput6>::SetPrivateData(struct _GUID const &, unsigned int, void const *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E600, slot: 4, byte_offset: 32, target_rva: 0x55830, target_id: Some("?SetPrivateDataInterface@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput6@@@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIObjectImpl<class ATL::CComMultiThreadModelNoCS, struct IDXGIOutput6>::SetPrivateDataInterface(struct _GUID const &, struct IUnknown const *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E600, slot: 5, byte_offset: 40, target_rva: 0x54E90, target_id: Some("?GetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput6@@@@UEAAJAEBU_GUID@@PEAIPEAX@Z"), target_name: Some("public: virtual long __cdecl CDXGIObjectImpl<class ATL::CComMultiThreadModelNoCS, struct IDXGIOutput6>::GetPrivateData(struct _GUID const &, unsigned int *, void *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E600, slot: 6, byte_offset: 48, target_rva: 0x25730, target_id: Some("?GetParent@CDXGIOutput@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CDXGIOutput::GetParent(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E600, slot: 7, byte_offset: 56, target_rva: 0x22910, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E600, slot: 8, byte_offset: 64, target_rva: 0x5E8F0, target_id: Some("?GetDisplayModeList@CDXGIOutput@@UEAAJW4DXGI_FORMAT@@IPEAIPEAUDXGI_MODE_DESC@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIOutput::GetDisplayModeList(enum DXGI_FORMAT, unsigned int, unsigned int *, struct DXGI_MODE_DESC *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E600, slot: 9, byte_offset: 72, target_rva: 0x5DD20, target_id: Some("?FindClosestMatchingMode@CDXGIOutput@@UEAAJPEBUDXGI_MODE_DESC@@PEAU2@PEAUIUnknown@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIOutput::FindClosestMatchingMode(struct DXGI_MODE_DESC const *, struct DXGI_MODE_DESC *, struct IUnknown *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E600, slot: 10, byte_offset: 80, target_rva: 0x20700, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E600, slot: 11, byte_offset: 88, target_rva: 0x61770, target_id: Some("?TakeOwnership@CDXGIOutput@@UEAAJPEAUIUnknown@@H@Z"), target_name: Some("public: virtual long __cdecl CDXGIOutput::TakeOwnership(struct IUnknown *, int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E600, slot: 12, byte_offset: 96, target_rva: 0x60E90, target_id: Some("?ReleaseOwnership@CDXGIOutput@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CDXGIOutput::ReleaseOwnership(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E600, slot: 13, byte_offset: 104, target_rva: 0x5FDE0, target_id: Some("?GetGammaControlCapabilities@CDXGIOutput@@UEAAJPEAUDXGI_GAMMA_CONTROL_CAPABILITIES@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIOutput::GetGammaControlCapabilities(struct DXGI_GAMMA_CONTROL_CAPABILITIES *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E600, slot: 14, byte_offset: 112, target_rva: 0x61250, target_id: Some("?SetGammaControl@CDXGIOutput@@UEAAJPEBUDXGI_GAMMA_CONTROL@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIOutput::SetGammaControl(struct DXGI_GAMMA_CONTROL const *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E600, slot: 15, byte_offset: 120, target_rva: 0x5FCB0, target_id: Some("?GetGammaControl@CDXGIOutput@@UEAAJPEAUDXGI_GAMMA_CONTROL@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIOutput::GetGammaControl(struct DXGI_GAMMA_CONTROL *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E600, slot: 16, byte_offset: 128, target_rva: 0x610C0, target_id: Some("?SetDisplaySurface@CDXGIOutput@@UEAAJPEAUIDXGISurface@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIOutput::SetDisplaySurface(struct IDXGISurface *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E600, slot: 17, byte_offset: 136, target_rva: 0x5E9B0, target_id: Some("?GetDisplaySurfaceData@CDXGIOutput@@UEAAJPEAUIDXGISurface@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIOutput::GetDisplaySurfaceData(struct IDXGISurface *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E600, slot: 18, byte_offset: 144, target_rva: 0x5F7F0, target_id: Some("?GetFrameStatistics@CDXGIOutput@@UEAAJPEAUDXGI_FRAME_STATISTICS@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIOutput::GetFrameStatistics(struct DXGI_FRAME_STATISTICS *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E600, slot: 19, byte_offset: 152, target_rva: 0x5E890, target_id: Some("?GetDisplayModeList1@CDXGIOutput@@UEAAJW4DXGI_FORMAT@@IPEAIPEAUDXGI_MODE_DESC1@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIOutput::GetDisplayModeList1(enum DXGI_FORMAT, unsigned int, unsigned int *, struct DXGI_MODE_DESC1*)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E600, slot: 20, byte_offset: 160, target_rva: 0x5DC50, target_id: Some("?FindClosestMatchingMode1@CDXGIOutput@@UEAAJPEBUDXGI_MODE_DESC1@@PEAU2@PEAUIUnknown@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIOutput::FindClosestMatchingMode1(struct DXGI_MODE_DESC1const *, struct DXGI_MODE_DESC1*, struct IUnknown *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E600, slot: 21, byte_offset: 168, target_rva: 0x5E990, target_id: Some("?GetDisplaySurfaceData1@CDXGIOutput@@UEAAJPEAUIDXGIResource@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIOutput::GetDisplaySurfaceData1(struct IDXGIResource *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E600, slot: 22, byte_offset: 176, target_rva: 0x5D600, target_id: Some("?DuplicateOutput@CDXGIOutput@@UEAAJPEAUIUnknown@@PEAPEAUIDXGIOutputDuplication@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIOutput::DuplicateOutput(struct IUnknown *, struct IDXGIOutputDuplication * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E600, slot: 23, byte_offset: 184, target_rva: 0x8540, target_id: Some("?SupportsOverlays@CDXGIOutput@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl CDXGIOutput::SupportsOverlays(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E600, slot: 24, byte_offset: 192, target_rva: 0x2600, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E600, slot: 25, byte_offset: 200, target_rva: 0x5D30, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E600, slot: 26, byte_offset: 208, target_rva: 0x5D5D0, target_id: Some("?DuplicateOutput1@CDXGIOutput@@UEAAJPEAUIUnknown@@IIPEBW4DXGI_FORMAT@@PEAPEAUIDXGIOutputDuplication@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIOutput::DuplicateOutput1(struct IUnknown *, unsigned int, unsigned int, enum DXGI_FORMAT const *, struct IDXGIOutputDuplication * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E600, slot: 27, byte_offset: 216, target_rva: 0x21FE0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E600, slot: 28, byte_offset: 224, target_rva: 0x6930, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E600, slot: 29, byte_offset: 232, target_rva: 0x26130, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E600, slot: 30, byte_offset: 240, target_rva: 0x26150, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E600, slot: 31, byte_offset: 248, target_rva: 0x26120, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E600, slot: 32, byte_offset: 256, target_rva: 0x26160, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E600, slot: 33, byte_offset: 264, target_rva: 0x2AFD0, target_id: Some("?GetHMonitor@CDXGIOutput@@UEAAPEAUHMONITOR__@@XZ"), target_name: Some("public: virtual struct HMONITOR__* __cdecl CDXGIOutput::GetHMonitor(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E600, slot: 34, byte_offset: 272, target_rva: 0x12480, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E718, slot: 0, byte_offset: 0, target_rva: 0x2B1E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E718, slot: 1, byte_offset: 8, target_rva: 0x2BD40, target_id: Some("?what@exception@@UEBAPEBDXZ"), target_name: Some("public: virtual char const * __cdecl exception::what(void) const"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E728, slot: 0, byte_offset: 0, target_rva: 0x2B1E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9E728, slot: 1, byte_offset: 8, target_rva: 0x2B2C0, target_id: Some("?what@bad_function_call@std@@UEBAPEBDXZ"), target_name: Some("public: virtual char const * __cdecl std::bad_function_call::what(void) const"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9F0F0, slot: 0, byte_offset: 0, target_rva: 0x2BC70, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9F278, slot: 0, byte_offset: 0, target_rva: 0x4EF30, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9F278, slot: 1, byte_offset: 8, target_rva: 0x2BC20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9F278, slot: 2, byte_offset: 16, target_rva: 0x2BC20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9F278, slot: 3, byte_offset: 24, target_rva: 0x2BC20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9F278, slot: 4, byte_offset: 32, target_rva: 0x2BC20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9F360, slot: 0, byte_offset: 0, target_rva: 0x5B400, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9F360, slot: 1, byte_offset: 8, target_rva: 0x2BC20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9F360, slot: 2, byte_offset: 16, target_rva: 0x2BC20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9F360, slot: 3, byte_offset: 24, target_rva: 0x2BC20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9F360, slot: 4, byte_offset: 32, target_rva: 0x26340, target_id: Some("?Rotation@CSourceBits@@UEAA?AW4DXGI_MODE_ROTATION@@XZ"), target_name: Some("public: virtual enum DXGI_MODE_ROTATION __cdecl CSourceBits::Rotation(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9F528, slot: 0, byte_offset: 0, target_rva: 0x62EC0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9F528, slot: 1, byte_offset: 8, target_rva: 0x2BD40, target_id: Some("?what@exception@@UEBAPEBDXZ"), target_name: Some("public: virtual char const * __cdecl exception::what(void) const"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9F568, slot: 0, byte_offset: 0, target_rva: 0xBDC0, target_id: Some("?Register@CTelemetryHelper@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl CTelemetryHelper::Register(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9F568, slot: 1, byte_offset: 8, target_rva: 0x65890, target_id: Some("?UnRegister@CTelemetryHelper@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CTelemetryHelper::UnRegister(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9F578, slot: 0, byte_offset: 0, target_rva: 0x2BC20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9F578, slot: 1, byte_offset: 8, target_rva: 0x2BC20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9F578, slot: 2, byte_offset: 16, target_rva: 0x2BC20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9F578, slot: 3, byte_offset: 24, target_rva: 0x2BC20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9F578, slot: 4, byte_offset: 32, target_rva: 0x2BC20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9F578, slot: 5, byte_offset: 40, target_rva: 0x8BDC0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9F578, slot: 6, byte_offset: 48, target_rva: 0x2BC20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9F578, slot: 7, byte_offset: 56, target_rva: 0x8D570, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9F578, slot: 8, byte_offset: 64, target_rva: 0x8D630, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9F578, slot: 9, byte_offset: 72, target_rva: 0x8D610, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9F578, slot: 10, byte_offset: 80, target_rva: 0x269F0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9F578, slot: 11, byte_offset: 88, target_rva: 0x8D5C0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9F578, slot: 12, byte_offset: 96, target_rva: 0x8BDF0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9F578, slot: 13, byte_offset: 104, target_rva: 0x269E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9F578, slot: 14, byte_offset: 112, target_rva: 0x8BE20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9F578, slot: 15, byte_offset: 120, target_rva: 0x8D6C0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9F578, slot: 16, byte_offset: 128, target_rva: 0x8D6E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9F578, slot: 17, byte_offset: 136, target_rva: 0x26050, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9F578, slot: 18, byte_offset: 144, target_rva: 0x8BD40, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9F610, slot: 0, byte_offset: 0, target_rva: 0x8BF10, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9F610, slot: 1, byte_offset: 8, target_rva: 0x2BC20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9F610, slot: 2, byte_offset: 16, target_rva: 0x2BC20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9F610, slot: 3, byte_offset: 24, target_rva: 0x2BC20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9F610, slot: 4, byte_offset: 32, target_rva: 0x2BC20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9F610, slot: 5, byte_offset: 40, target_rva: 0x2BC20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9F640, slot: 0, byte_offset: 0, target_rva: 0x8BF40, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9F640, slot: 1, byte_offset: 8, target_rva: 0x8BE20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9F640, slot: 2, byte_offset: 16, target_rva: 0x92330, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9F640, slot: 3, byte_offset: 24, target_rva: 0x92350, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9F640, slot: 4, byte_offset: 32, target_rva: 0x26050, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9F640, slot: 5, byte_offset: 40, target_rva: 0x91E40, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x9FFF0, slot: 0, byte_offset: 0, target_rva: 0x20990, target_id: Some("?TakeLock@CLockedFactoryChild@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CLockedFactoryChild::TakeLock(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x9FFF0, slot: 1, byte_offset: 8, target_rva: 0x233C0, target_id: Some("?ReleaseLock@CLockedFactoryChild@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CLockedFactoryChild::ReleaseLock(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0000, slot: 0, byte_offset: 0, target_rva: 0x2BC20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0000, slot: 1, byte_offset: 8, target_rva: 0x2BC20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0010, slot: 0, byte_offset: 0, target_rva: 0x75940, target_id: Some("?QueryInterface@CPublicUseCountWatcher@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CPublicUseCountWatcher::QueryInterface(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0010, slot: 1, byte_offset: 8, target_rva: 0x20140, target_id: Some("?AddRef@CPublicUseCountWatcher@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CPublicUseCountWatcher::AddRef(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0010, slot: 2, byte_offset: 16, target_rva: 0x201B0, target_id: Some("?Release@CPublicUseCountWatcher@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CPublicUseCountWatcher::Release(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0010, slot: 3, byte_offset: 24, target_rva: 0x22830, target_id: Some("?UCAddUse@CPublicUseCountWatcher@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CPublicUseCountWatcher::UCAddUse(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0010, slot: 4, byte_offset: 32, target_rva: 0x22860, target_id: Some("?UCReleaseUse@CPublicUseCountWatcher@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CPublicUseCountWatcher::UCReleaseUse(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0010, slot: 5, byte_offset: 40, target_rva: 0x78620, target_id: Some("?UCBreakCyclicReferences@CPublicUseCountWatcher@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CPublicUseCountWatcher::UCBreakCyclicReferences(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0010, slot: 6, byte_offset: 48, target_rva: 0x78680, target_id: Some("?UCEstablishCyclicReferences@CPublicUseCountWatcher@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CPublicUseCountWatcher::UCEstablishCyclicReferences(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0010, slot: 7, byte_offset: 56, target_rva: 0x265A0, target_id: Some("?UCDestroy@CPublicUseCountWatcher@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CPublicUseCountWatcher::UCDestroy(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0010, slot: 8, byte_offset: 64, target_rva: 0x787F0, target_id: Some("?UCQueryInterface@CPublicUseCountWatcher@@UEAAJKAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CPublicUseCountWatcher::UCQueryInterface(unsigned long, struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0468, slot: 0, byte_offset: 0, target_rva: 0x4EF60, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0468, slot: 1, byte_offset: 8, target_rva: 0x51930, target_id: Some("?what@ResultException@wil@@UEBAPEBDXZ"), target_name: Some("public: virtual char const * __cdecl wil::ResultException::what(void) const"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0478, slot: 0, byte_offset: 0, target_rva: 0x21BC0, target_id: Some("?TakeLock@?$CLockedIndirectFactoryChild@VCDXGIOutput@@@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CLockedIndirectFactoryChild<class CDXGIOutput>::TakeLock(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0478, slot: 1, byte_offset: 8, target_rva: 0x351B0, target_id: Some("?ReleaseLock@?$CLockedIndirectFactoryChild@VCDXGIOutput@@@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CLockedIndirectFactoryChild<class CDXGIOutput>::ReleaseLock(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0488, slot: 0, byte_offset: 0, target_rva: 0x21BC0, target_id: Some("?TakeLock@?$CLockedIndirectFactoryChild@VCDXGIAdapter@@@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CLockedIndirectFactoryChild<class CDXGIAdapter>::TakeLock(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0488, slot: 1, byte_offset: 8, target_rva: 0x222F0, target_id: Some("?ReleaseLock@?$CLockedIndirectFactoryChild@VCDXGIAdapter@@@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CLockedIndirectFactoryChild<class CDXGIAdapter>::ReleaseLock(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0498, slot: 0, byte_offset: 0, target_rva: 0x2EA40, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0498, slot: 1, byte_offset: 8, target_rva: 0x2E9E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0498, slot: 2, byte_offset: 16, target_rva: 0x2EB00, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0498, slot: 3, byte_offset: 24, target_rva: 0x60A90, target_id: Some("?ModifyGammaControl@CDXGIOutput@@UEAAJPEBUDXGI_RGB@@0@Z"), target_name: Some("public: virtual long __cdecl CDXGIOutput::ModifyGammaControl(struct DXGI_RGB const *, struct DXGI_RGB const *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA04B8, slot: 0, byte_offset: 0, target_rva: 0x2EA20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA04B8, slot: 1, byte_offset: 8, target_rva: 0x2E9C0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA04B8, slot: 2, byte_offset: 16, target_rva: 0x2EAE0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA04B8, slot: 3, byte_offset: 24, target_rva: 0x608E0, target_id: Some("?HasDDAClient@CDXGIOutput@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl CDXGIOutput::HasDDAClient(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA04B8, slot: 4, byte_offset: 32, target_rva: 0x1F860, target_id: Some("?GetDesc@CDXGIOutput@@UEAAJPEAUDXGI_OUTPUT_DWM_DESC@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIOutput::GetDesc(struct DXGI_OUTPUT_DWM_DESC *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA04B8, slot: 5, byte_offset: 40, target_rva: 0x5DEF0, target_id: Some("?FindClosestMatchingModeFromDesktop@CDXGIOutput@@UEAAJPEBUDXGI_MODE_DESC1@@PEAU2@PEAUIUnknown@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIOutput::FindClosestMatchingModeFromDesktop(struct DXGI_MODE_DESC1const *, struct DXGI_MODE_DESC1*, struct IUnknown *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA04B8, slot: 6, byte_offset: 48, target_rva: 0x26C00, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA04B8, slot: 7, byte_offset: 56, target_rva: 0x204F0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA04B8, slot: 8, byte_offset: 64, target_rva: 0x5F900, target_id: Some("?GetFrameStatisticsDWM@CDXGIOutput@@UEAAJPEAUDXGI_FRAME_STATISTICS_DWM@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIOutput::GetFrameStatisticsDWM(struct DXGI_FRAME_STATISTICS_DWM *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA04B8, slot: 9, byte_offset: 72, target_rva: 0x2AEA0, target_id: Some("?GetVBlankEvent@CDXGIOutput@@UEAAJPEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CDXGIOutput::GetVBlankEvent(void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA04B8, slot: 10, byte_offset: 80, target_rva: 0x2AC80, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA04B8, slot: 11, byte_offset: 88, target_rva: 0x1A900, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA04B8, slot: 12, byte_offset: 96, target_rva: 0x89D0, target_id: Some("?GetStereoCaps@CDXGIOutput@@UEAAJPEAK@Z"), target_name: Some("public: virtual long __cdecl CDXGIOutput::GetStereoCaps(unsigned long *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0520, slot: 0, byte_offset: 0, target_rva: 0x2EA00, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0520, slot: 1, byte_offset: 8, target_rva: 0x2E9A0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0520, slot: 2, byte_offset: 16, target_rva: 0x2EAC0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0520, slot: 3, byte_offset: 24, target_rva: 0x550E0, target_id: Some("?RegisterDestructionCallback@CDestructionNotifier@@UEAAJP6AXPEAX@Z0PEAI@Z"), target_name: Some("public: virtual long __cdecl CDestructionNotifier::RegisterDestructionCallback(void (__cdecl *)(void *), void *, unsigned int *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0520, slot: 4, byte_offset: 32, target_rva: 0x558D0, target_id: Some("?UnregisterDestructionCallback@CDestructionNotifier@@UEAAJI@Z"), target_name: Some("public: virtual long __cdecl CDestructionNotifier::UnregisterDestructionCallback(unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0548, slot: 0, byte_offset: 0, target_rva: 0x550C0, target_id: Some("?QueryInterface@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl ATL::CComObject<class CDXGIHMDEmulatedOutput>::QueryInterface(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0548, slot: 1, byte_offset: 8, target_rva: 0x26090, target_id: Some("?AddRef@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl ATL::CComObject<class CDXGIHMDEmulatedOutput>::AddRef(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0548, slot: 2, byte_offset: 16, target_rva: 0x551A0, target_id: Some("?Release@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl ATL::CComObject<class CDXGIHMDEmulatedOutput>::Release(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0548, slot: 3, byte_offset: 24, target_rva: 0x55540, target_id: Some("?SetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput6@@@@UEAAJAEBU_GUID@@IPEBX@Z"), target_name: Some("public: virtual long __cdecl CDXGIObjectImpl<class ATL::CComMultiThreadModelNoCS, struct IDXGIOutput6>::SetPrivateData(struct _GUID const &, unsigned int, void const *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0548, slot: 4, byte_offset: 32, target_rva: 0x55830, target_id: Some("?SetPrivateDataInterface@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput6@@@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIObjectImpl<class ATL::CComMultiThreadModelNoCS, struct IDXGIOutput6>::SetPrivateDataInterface(struct _GUID const &, struct IUnknown const *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0548, slot: 5, byte_offset: 40, target_rva: 0x54E90, target_id: Some("?GetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput6@@@@UEAAJAEBU_GUID@@PEAIPEAX@Z"), target_name: Some("public: virtual long __cdecl CDXGIObjectImpl<class ATL::CComMultiThreadModelNoCS, struct IDXGIOutput6>::GetPrivateData(struct _GUID const &, unsigned int *, void *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0548, slot: 6, byte_offset: 48, target_rva: 0x25730, target_id: Some("?GetParent@CDXGIOutput@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CDXGIOutput::GetParent(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0548, slot: 7, byte_offset: 56, target_rva: 0x5E820, target_id: Some("?GetDesc@CDXGIHMDEmulatedOutput@@UEAAJPEAUDXGI_OUTPUT_DESC@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIHMDEmulatedOutput::GetDesc(struct DXGI_OUTPUT_DESC *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0548, slot: 8, byte_offset: 64, target_rva: 0x5E8F0, target_id: Some("?GetDisplayModeList@CDXGIOutput@@UEAAJW4DXGI_FORMAT@@IPEAIPEAUDXGI_MODE_DESC@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIOutput::GetDisplayModeList(enum DXGI_FORMAT, unsigned int, unsigned int *, struct DXGI_MODE_DESC *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0548, slot: 9, byte_offset: 72, target_rva: 0x5DD20, target_id: Some("?FindClosestMatchingMode@CDXGIOutput@@UEAAJPEBUDXGI_MODE_DESC@@PEAU2@PEAUIUnknown@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIOutput::FindClosestMatchingMode(struct DXGI_MODE_DESC const *, struct DXGI_MODE_DESC *, struct IUnknown *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0548, slot: 10, byte_offset: 80, target_rva: 0x20700, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0548, slot: 11, byte_offset: 88, target_rva: 0x61770, target_id: Some("?TakeOwnership@CDXGIOutput@@UEAAJPEAUIUnknown@@H@Z"), target_name: Some("public: virtual long __cdecl CDXGIOutput::TakeOwnership(struct IUnknown *, int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0548, slot: 12, byte_offset: 96, target_rva: 0x60E90, target_id: Some("?ReleaseOwnership@CDXGIOutput@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CDXGIOutput::ReleaseOwnership(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0548, slot: 13, byte_offset: 104, target_rva: 0x5FDE0, target_id: Some("?GetGammaControlCapabilities@CDXGIOutput@@UEAAJPEAUDXGI_GAMMA_CONTROL_CAPABILITIES@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIOutput::GetGammaControlCapabilities(struct DXGI_GAMMA_CONTROL_CAPABILITIES *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0548, slot: 14, byte_offset: 112, target_rva: 0x61250, target_id: Some("?SetGammaControl@CDXGIOutput@@UEAAJPEBUDXGI_GAMMA_CONTROL@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIOutput::SetGammaControl(struct DXGI_GAMMA_CONTROL const *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0548, slot: 15, byte_offset: 120, target_rva: 0x5FCB0, target_id: Some("?GetGammaControl@CDXGIOutput@@UEAAJPEAUDXGI_GAMMA_CONTROL@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIOutput::GetGammaControl(struct DXGI_GAMMA_CONTROL *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0548, slot: 16, byte_offset: 128, target_rva: 0x610C0, target_id: Some("?SetDisplaySurface@CDXGIOutput@@UEAAJPEAUIDXGISurface@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIOutput::SetDisplaySurface(struct IDXGISurface *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0548, slot: 17, byte_offset: 136, target_rva: 0x5E9B0, target_id: Some("?GetDisplaySurfaceData@CDXGIOutput@@UEAAJPEAUIDXGISurface@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIOutput::GetDisplaySurfaceData(struct IDXGISurface *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0548, slot: 18, byte_offset: 144, target_rva: 0x5F7F0, target_id: Some("?GetFrameStatistics@CDXGIOutput@@UEAAJPEAUDXGI_FRAME_STATISTICS@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIOutput::GetFrameStatistics(struct DXGI_FRAME_STATISTICS *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0548, slot: 19, byte_offset: 152, target_rva: 0x5E890, target_id: Some("?GetDisplayModeList1@CDXGIOutput@@UEAAJW4DXGI_FORMAT@@IPEAIPEAUDXGI_MODE_DESC1@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIOutput::GetDisplayModeList1(enum DXGI_FORMAT, unsigned int, unsigned int *, struct DXGI_MODE_DESC1*)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0548, slot: 20, byte_offset: 160, target_rva: 0x5DBF0, target_id: Some("?FindClosestMatchingMode1@CDXGIHMDEmulatedOutput@@UEAAJPEBUDXGI_MODE_DESC1@@PEAU2@PEAUIUnknown@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIHMDEmulatedOutput::FindClosestMatchingMode1(struct DXGI_MODE_DESC1const *, struct DXGI_MODE_DESC1*, struct IUnknown *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0548, slot: 21, byte_offset: 168, target_rva: 0x5E990, target_id: Some("?GetDisplaySurfaceData1@CDXGIOutput@@UEAAJPEAUIDXGIResource@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIOutput::GetDisplaySurfaceData1(struct IDXGIResource *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0548, slot: 22, byte_offset: 176, target_rva: 0x5D600, target_id: Some("?DuplicateOutput@CDXGIOutput@@UEAAJPEAUIUnknown@@PEAPEAUIDXGIOutputDuplication@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIOutput::DuplicateOutput(struct IUnknown *, struct IDXGIOutputDuplication * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0548, slot: 23, byte_offset: 184, target_rva: 0x26360, target_id: Some("?SupportsOverlays@CDXGIHMDEmulatedOutput@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl CDXGIHMDEmulatedOutput::SupportsOverlays(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0548, slot: 24, byte_offset: 192, target_rva: 0x5B5A0, target_id: Some("?CheckOverlaySupport@CDXGIHMDEmulatedOutput@@UEAAJW4DXGI_FORMAT@@PEAUIUnknown@@PEAI@Z"), target_name: Some("public: virtual long __cdecl CDXGIHMDEmulatedOutput::CheckOverlaySupport(enum DXGI_FORMAT, struct IUnknown *, unsigned int *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0548, slot: 25, byte_offset: 200, target_rva: 0x5B560, target_id: Some("?CheckOverlayColorSpaceSupport@CDXGIHMDEmulatedOutput@@UEAAJW4DXGI_FORMAT@@W4DXGI_COLOR_SPACE_TYPE@@PEAUIUnknown@@PEAI@Z"), target_name: Some("public: virtual long __cdecl CDXGIHMDEmulatedOutput::CheckOverlayColorSpaceSupport(enum DXGI_FORMAT, enum DXGI_COLOR_SPACE_TYPE, struct IUnknown *, unsigned int *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0548, slot: 26, byte_offset: 208, target_rva: 0x5D5D0, target_id: Some("?DuplicateOutput1@CDXGIOutput@@UEAAJPEAUIUnknown@@IIPEBW4DXGI_FORMAT@@PEAPEAUIDXGIOutputDuplication@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIOutput::DuplicateOutput1(struct IUnknown *, unsigned int, unsigned int, enum DXGI_FORMAT const *, struct IDXGIOutputDuplication * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0548, slot: 27, byte_offset: 216, target_rva: 0x5E7F0, target_id: Some("?GetDesc1@CDXGIHMDEmulatedOutput@@UEAAJPEAUDXGI_OUTPUT_DESC1@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIHMDEmulatedOutput::GetDesc1(struct DXGI_OUTPUT_DESC1*)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0548, slot: 28, byte_offset: 224, target_rva: 0x6930, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0548, slot: 29, byte_offset: 232, target_rva: 0x26130, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0548, slot: 30, byte_offset: 240, target_rva: 0x26150, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0548, slot: 31, byte_offset: 248, target_rva: 0x26120, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0548, slot: 32, byte_offset: 256, target_rva: 0x26160, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0548, slot: 33, byte_offset: 264, target_rva: 0x26310, target_id: Some("?GetHMonitor@CDXGIHMDEmulatedOutput@@UEAAPEAUHMONITOR__@@XZ"), target_name: Some("public: virtual struct HMONITOR__* __cdecl CDXGIHMDEmulatedOutput::GetHMonitor(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0548, slot: 34, byte_offset: 272, target_rva: 0x54C90, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0690, slot: 0, byte_offset: 0, target_rva: 0x54CD0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0698, slot: 0, byte_offset: 0, target_rva: 0x2EBC0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0698, slot: 1, byte_offset: 8, target_rva: 0x2E9A0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0698, slot: 2, byte_offset: 16, target_rva: 0x2EBE0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0698, slot: 3, byte_offset: 24, target_rva: 0x550E0, target_id: Some("?RegisterDestructionCallback@CDestructionNotifier@@UEAAJP6AXPEAX@Z0PEAI@Z"), target_name: Some("public: virtual long __cdecl CDestructionNotifier::RegisterDestructionCallback(void (__cdecl *)(void *), void *, unsigned int *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0698, slot: 4, byte_offset: 32, target_rva: 0x558D0, target_id: Some("?UnregisterDestructionCallback@CDestructionNotifier@@UEAAJI@Z"), target_name: Some("public: virtual long __cdecl CDestructionNotifier::UnregisterDestructionCallback(unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA06C0, slot: 0, byte_offset: 0, target_rva: 0x60D70, target_id: Some("?QueryInterface@?$CComObject@VCDXGIOutputDuplication@@@ATL@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl ATL::CComObject<class CDXGIOutputDuplication>::QueryInterface(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA06C0, slot: 1, byte_offset: 8, target_rva: 0x26090, target_id: Some("?AddRef@?$CComObject@VCDXGIOutputDuplication@@@ATL@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl ATL::CComObject<class CDXGIOutputDuplication>::AddRef(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA06C0, slot: 2, byte_offset: 16, target_rva: 0x60E00, target_id: Some("?Release@?$CComObject@VCDXGIOutputDuplication@@@ATL@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl ATL::CComObject<class CDXGIOutputDuplication>::Release(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA06C0, slot: 3, byte_offset: 24, target_rva: 0x613B0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA06C0, slot: 4, byte_offset: 32, target_rva: 0x616A0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA06C0, slot: 5, byte_offset: 40, target_rva: 0x607D0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA06C0, slot: 6, byte_offset: 48, target_rva: 0x53200, target_id: Some("?GetParent@CDXGIOutputDuplication@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CDXGIOutputDuplication::GetParent(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA06C0, slot: 7, byte_offset: 56, target_rva: 0x26060, target_id: Some("?GetDesc@CDXGIOutputDuplication@@UEAAXPEAUDXGI_OUTDUPL_DESC@@@Z"), target_name: Some("public: virtual void __cdecl CDXGIOutputDuplication::GetDesc(struct DXGI_OUTDUPL_DESC *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA06C0, slot: 8, byte_offset: 64, target_rva: 0x522D0, target_id: Some("?AcquireNextFrame@CDXGIOutputDuplication@@UEAAJIPEAUDXGI_OUTDUPL_FRAME_INFO@@PEAPEAUIDXGIResource@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIOutputDuplication::AcquireNextFrame(unsigned int, struct DXGI_OUTDUPL_FRAME_INFO *, struct IDXGIResource * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA06C0, slot: 9, byte_offset: 72, target_rva: 0x52E70, target_id: Some("?GetFrameDirtyRects@CDXGIOutputDuplication@@UEAAJIPEAUtagRECT@@PEAI@Z"), target_name: Some("public: virtual long __cdecl CDXGIOutputDuplication::GetFrameDirtyRects(unsigned int, struct tagRECT *, unsigned int *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA06C0, slot: 10, byte_offset: 80, target_rva: 0x53010, target_id: Some("?GetFrameMoveRects@CDXGIOutputDuplication@@UEAAJIPEAUDXGI_OUTDUPL_MOVE_RECT@@PEAI@Z"), target_name: Some("public: virtual long __cdecl CDXGIOutputDuplication::GetFrameMoveRects(unsigned int, struct DXGI_OUTDUPL_MOVE_RECT *, unsigned int *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA06C0, slot: 11, byte_offset: 88, target_rva: 0x53060, target_id: Some("?GetFramePointerShape@CDXGIOutputDuplication@@UEAAJIPEAXPEAIPEAUDXGI_OUTDUPL_POINTER_SHAPE_INFO@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIOutputDuplication::GetFramePointerShape(unsigned int, void *, unsigned int *, struct DXGI_OUTDUPL_POINTER_SHAPE_INFO *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA06C0, slot: 12, byte_offset: 96, target_rva: 0x53B70, target_id: Some("?MapDesktopSurface@CDXGIOutputDuplication@@UEAAJPEAUDXGI_MAPPED_RECT@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIOutputDuplication::MapDesktopSurface(struct DXGI_MAPPED_RECT *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA06C0, slot: 13, byte_offset: 104, target_rva: 0x53F20, target_id: Some("?UnMapDesktopSurface@CDXGIOutputDuplication@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl CDXGIOutputDuplication::UnMapDesktopSurface(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA06C0, slot: 14, byte_offset: 112, target_rva: 0x53CE0, target_id: Some("?ReleaseFrame@CDXGIOutputDuplication@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl CDXGIOutputDuplication::ReleaseFrame(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA06C0, slot: 15, byte_offset: 120, target_rva: 0x5B3C0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0788, slot: 0, byte_offset: 0, target_rva: 0x5B430, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0788, slot: 1, byte_offset: 8, target_rva: 0x26320, target_id: Some("?Map@CSourceBitsDIBSection@@UEAAXIPEAUDXGI_MAPPED_RECT@@@Z"), target_name: Some("public: virtual void __cdecl CSourceBitsDIBSection::Map(unsigned int, struct DXGI_MAPPED_RECT *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0788, slot: 2, byte_offset: 16, target_rva: 0x26370, target_id: Some("?Unmap@CSourceBitsDIBSection@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CSourceBitsDIBSection::Unmap(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0788, slot: 3, byte_offset: 24, target_rva: 0x262F0, target_id: Some("?GetDesc@CSourceBitsDIBSection@@UEAAXPEAUDXGI_SURFACE_DESC@@@Z"), target_name: Some("public: virtual void __cdecl CSourceBitsDIBSection::GetDesc(struct DXGI_SURFACE_DESC *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0788, slot: 4, byte_offset: 32, target_rva: 0x26340, target_id: Some("?Rotation@CSourceBits@@UEAA?AW4DXGI_MODE_ROTATION@@XZ"), target_name: Some("public: virtual enum DXGI_MODE_ROTATION __cdecl CSourceBits::Rotation(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA07B0, slot: 0, byte_offset: 0, target_rva: 0x5B470, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA07B0, slot: 1, byte_offset: 8, target_rva: 0x60A30, target_id: Some("?Map@CSourceBitsExistingDXGISurface@@UEAAXIPEAUDXGI_MAPPED_RECT@@@Z"), target_name: Some("public: virtual void __cdecl CSourceBitsExistingDXGISurface::Map(unsigned int, struct DXGI_MAPPED_RECT *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA07B0, slot: 2, byte_offset: 16, target_rva: 0x61860, target_id: Some("?Unmap@CSourceBitsExistingDXGISurface@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CSourceBitsExistingDXGISurface::Unmap(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA07B0, slot: 3, byte_offset: 24, target_rva: 0x5E850, target_id: Some("?GetDesc@CSourceBitsExistingDXGISurface@@UEAAXPEAUDXGI_SURFACE_DESC@@@Z"), target_name: Some("public: virtual void __cdecl CSourceBitsExistingDXGISurface::GetDesc(struct DXGI_SURFACE_DESC *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA07B0, slot: 4, byte_offset: 32, target_rva: 0x26350, target_id: Some("?Rotation@CSourceBitsExistingDXGISurface@@UEAA?AW4DXGI_MODE_ROTATION@@XZ"), target_name: Some("public: virtual enum DXGI_MODE_ROTATION __cdecl CSourceBitsExistingDXGISurface::Rotation(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA07D8, slot: 0, byte_offset: 0, target_rva: 0x5B7D0, target_id: Some("?CloserDMF@?$CCloserDMF@$03@@UEBA_NAEBVCDXGIModeDesc@@0@Z"), target_name: Some("public: virtual bool __cdecl CCloserDMF<4>::CloserDMF(class CDXGIModeDesc const &, class CDXGIModeDesc const &) const"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA07E0, slot: 0, byte_offset: 0, target_rva: 0x5B740, target_id: Some("?CloserDMF@?$CCloserDMF@$02@@UEBA_NAEBVCDXGIModeDesc@@0@Z"), target_name: Some("public: virtual bool __cdecl CCloserDMF<3>::CloserDMF(class CDXGIModeDesc const &, class CDXGIModeDesc const &) const"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA07E8, slot: 0, byte_offset: 0, target_rva: 0x5B6C0, target_id: Some("?CloserDMF@?$CCloserDMF@$01@@UEBA_NAEBVCDXGIModeDesc@@0@Z"), target_name: Some("public: virtual bool __cdecl CCloserDMF<2>::CloserDMF(class CDXGIModeDesc const &, class CDXGIModeDesc const &) const"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA07F0, slot: 0, byte_offset: 0, target_rva: 0x5B6A0, target_id: Some("?CloserDMF@?$CCloserDMF@$00@@UEBA_NAEBVCDXGIModeDesc@@0@Z"), target_name: Some("public: virtual bool __cdecl CCloserDMF<1>::CloserDMF(class CDXGIModeDesc const &, class CDXGIModeDesc const &) const"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA07F8, slot: 0, byte_offset: 0, target_rva: 0x5B850, target_id: Some("?CloserDMF@?$CCloserDMF@$0A@@@UEBA_NAEBVCDXGIModeDesc@@0@Z"), target_name: Some("public: virtual bool __cdecl CCloserDMF<0>::CloserDMF(class CDXGIModeDesc const &, class CDXGIModeDesc const &) const"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA07F8, slot: 1, byte_offset: 8, target_rva: 0x58CE0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA07F8, slot: 2, byte_offset: 16, target_rva: 0x58C70, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA07F8, slot: 3, byte_offset: 24, target_rva: 0x58C90, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA07F8, slot: 4, byte_offset: 32, target_rva: 0x58CB0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA07F8, slot: 5, byte_offset: 40, target_rva: 0x58CC0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA07F8, slot: 6, byte_offset: 48, target_rva: 0x56450, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA07F8, slot: 7, byte_offset: 56, target_rva: 0x563C0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA07F8, slot: 8, byte_offset: 64, target_rva: 0x563E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA07F8, slot: 9, byte_offset: 72, target_rva: 0x56400, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA07F8, slot: 10, byte_offset: 80, target_rva: 0x56420, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA07F8, slot: 11, byte_offset: 88, target_rva: 0x563A0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA07F8, slot: 12, byte_offset: 96, target_rva: 0x56340, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA07F8, slot: 13, byte_offset: 104, target_rva: 0x56350, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA07F8, slot: 14, byte_offset: 112, target_rva: 0x56360, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA07F8, slot: 15, byte_offset: 120, target_rva: 0x56380, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0878, slot: 0, byte_offset: 0, target_rva: 0x2BC20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0878, slot: 1, byte_offset: 8, target_rva: 0x2BC20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0878, slot: 2, byte_offset: 16, target_rva: 0x2BC20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0878, slot: 3, byte_offset: 24, target_rva: 0x2BC20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0898, slot: 0, byte_offset: 0, target_rva: 0x2BC20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0898, slot: 1, byte_offset: 8, target_rva: 0x2BC20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0898, slot: 2, byte_offset: 16, target_rva: 0x2BC20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0898, slot: 3, byte_offset: 24, target_rva: 0x64840, target_id: Some("?GetUnmarshalClass@FtmBase@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAXK1KPEAU4@@Z"), target_name: Some("public: virtual long __cdecl Microsoft::WRL::FtmBase::GetUnmarshalClass(struct _GUID const &, void *, unsigned long, void *, unsigned long, struct _GUID *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0898, slot: 4, byte_offset: 32, target_rva: 0x644D0, target_id: Some("?GetMarshalSizeMax@FtmBase@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAXK1KPEAK@Z"), target_name: Some("public: virtual long __cdecl Microsoft::WRL::FtmBase::GetMarshalSizeMax(struct _GUID const &, void *, unsigned long, void *, unsigned long, unsigned long *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0898, slot: 5, byte_offset: 40, target_rva: 0x64BE0, target_id: Some("?MarshalInterface@FtmBase@WRL@Microsoft@@UEAAJPEAUIStream@@AEBU_GUID@@PEAXK2K@Z"), target_name: Some("public: virtual long __cdecl Microsoft::WRL::FtmBase::MarshalInterface(struct IStream *, struct _GUID const &, void *, unsigned long, void *, unsigned long)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0898, slot: 6, byte_offset: 48, target_rva: 0x658C0, target_id: Some("?UnmarshalInterface@FtmBase@WRL@Microsoft@@UEAAJPEAUIStream@@AEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl Microsoft::WRL::FtmBase::UnmarshalInterface(struct IStream *, struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0898, slot: 7, byte_offset: 56, target_rva: 0x64E00, target_id: Some("?ReleaseMarshalData@FtmBase@WRL@Microsoft@@UEAAJPEAUIStream@@@Z"), target_name: Some("public: virtual long __cdecl Microsoft::WRL::FtmBase::ReleaseMarshalData(struct IStream *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0898, slot: 8, byte_offset: 64, target_rva: 0x63A00, target_id: Some("?DisconnectObject@FtmBase@WRL@Microsoft@@UEAAJK@Z"), target_name: Some("public: virtual long __cdecl Microsoft::WRL::FtmBase::DisconnectObject(unsigned long)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA08E0, slot: 0, byte_offset: 0, target_rva: 0x2F090, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA08E0, slot: 1, byte_offset: 8, target_rva: 0x2EC00, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA08E0, slot: 2, byte_offset: 16, target_rva: 0x2F0B0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA08E0, slot: 3, byte_offset: 24, target_rva: 0x64840, target_id: Some("?GetUnmarshalClass@FtmBase@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAXK1KPEAU4@@Z"), target_name: Some("public: virtual long __cdecl Microsoft::WRL::FtmBase::GetUnmarshalClass(struct _GUID const &, void *, unsigned long, void *, unsigned long, struct _GUID *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA08E0, slot: 4, byte_offset: 32, target_rva: 0x644D0, target_id: Some("?GetMarshalSizeMax@FtmBase@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAXK1KPEAK@Z"), target_name: Some("public: virtual long __cdecl Microsoft::WRL::FtmBase::GetMarshalSizeMax(struct _GUID const &, void *, unsigned long, void *, unsigned long, unsigned long *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA08E0, slot: 5, byte_offset: 40, target_rva: 0x64BE0, target_id: Some("?MarshalInterface@FtmBase@WRL@Microsoft@@UEAAJPEAUIStream@@AEBU_GUID@@PEAXK2K@Z"), target_name: Some("public: virtual long __cdecl Microsoft::WRL::FtmBase::MarshalInterface(struct IStream *, struct _GUID const &, void *, unsigned long, void *, unsigned long)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA08E0, slot: 6, byte_offset: 48, target_rva: 0x658C0, target_id: Some("?UnmarshalInterface@FtmBase@WRL@Microsoft@@UEAAJPEAUIStream@@AEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl Microsoft::WRL::FtmBase::UnmarshalInterface(struct IStream *, struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA08E0, slot: 7, byte_offset: 56, target_rva: 0x64E00, target_id: Some("?ReleaseMarshalData@FtmBase@WRL@Microsoft@@UEAAJPEAUIStream@@@Z"), target_name: Some("public: virtual long __cdecl Microsoft::WRL::FtmBase::ReleaseMarshalData(struct IStream *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA08E0, slot: 8, byte_offset: 64, target_rva: 0x63A00, target_id: Some("?DisconnectObject@FtmBase@WRL@Microsoft@@UEAAJK@Z"), target_name: Some("public: virtual long __cdecl Microsoft::WRL::FtmBase::DisconnectObject(unsigned long)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0928, slot: 0, byte_offset: 0, target_rva: 0x64C80, target_id: Some("?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$Implements@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$ITypedEventHandler@PEAVCompositorController@Core@Composition@UI@Windows@@PEAUIInspectable@@@Foundation@Windows@@VFtmBase@23@@23@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl Microsoft::WRL::Details::RuntimeClassImpl<struct Microsoft::WRL::RuntimeClassFlags<2>, 1, 0, 0, struct Microsoft::WRL::Implements<struct Microsoft::WRL::RuntimeClassFlags<2>, struct Windows::Foundation::ITypedEventHandler<class Windows::UI::Composition::Core::CompositorController *, struct IInspectable *>, class Microsoft::WRL::FtmBase> >::QueryInterface(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0928, slot: 1, byte_offset: 8, target_rva: 0x63000, target_id: Some("?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$Implements@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$ITypedEventHandler@PEAVCompositorController@Core@Composition@UI@Windows@@PEAUIInspectable@@@Foundation@Windows@@VFtmBase@23@@23@@Details@WRL@Microsoft@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl Microsoft::WRL::Details::RuntimeClassImpl<struct Microsoft::WRL::RuntimeClassFlags<2>, 1, 0, 0, struct Microsoft::WRL::Implements<struct Microsoft::WRL::RuntimeClassFlags<2>, struct Windows::Foundation::ITypedEventHandler<class Windows::UI::Composition::Core::CompositorController *, struct IInspectable *>, class Microsoft::WRL::FtmBase> >::AddRef(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0928, slot: 2, byte_offset: 16, target_rva: 0x64D90, target_id: Some("?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$Implements@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$ITypedEventHandler@PEAVCompositorController@Core@Composition@UI@Windows@@PEAUIInspectable@@@Foundation@Windows@@VFtmBase@23@@23@@Details@WRL@Microsoft@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl Microsoft::WRL::Details::RuntimeClassImpl<struct Microsoft::WRL::RuntimeClassFlags<2>, 1, 0, 0, struct Microsoft::WRL::Implements<struct Microsoft::WRL::RuntimeClassFlags<2>, struct Windows::Foundation::ITypedEventHandler<class Windows::UI::Composition::Core::CompositorController *, struct IInspectable *>, class Microsoft::WRL::FtmBase> >::Release(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0928, slot: 3, byte_offset: 24, target_rva: 0x2BC20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0928, slot: 4, byte_offset: 32, target_rva: 0x62E30, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0928, slot: 5, byte_offset: 40, target_rva: 0x64C80, target_id: Some("?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$Implements@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$ITypedEventHandler@PEAVCompositorController@Core@Composition@UI@Windows@@PEAUIInspectable@@@Foundation@Windows@@VFtmBase@23@@23@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl Microsoft::WRL::Details::RuntimeClassImpl<struct Microsoft::WRL::RuntimeClassFlags<2>, 1, 0, 0, struct Microsoft::WRL::Implements<struct Microsoft::WRL::RuntimeClassFlags<2>, struct Windows::Foundation::ITypedEventHandler<class Windows::UI::Composition::Core::CompositorController *, struct IInspectable *>, class Microsoft::WRL::FtmBase> >::QueryInterface(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0928, slot: 6, byte_offset: 48, target_rva: 0x63000, target_id: Some("?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$Implements@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$ITypedEventHandler@PEAVCompositorController@Core@Composition@UI@Windows@@PEAUIInspectable@@@Foundation@Windows@@VFtmBase@23@@23@@Details@WRL@Microsoft@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl Microsoft::WRL::Details::RuntimeClassImpl<struct Microsoft::WRL::RuntimeClassFlags<2>, 1, 0, 0, struct Microsoft::WRL::Implements<struct Microsoft::WRL::RuntimeClassFlags<2>, struct Windows::Foundation::ITypedEventHandler<class Windows::UI::Composition::Core::CompositorController *, struct IInspectable *>, class Microsoft::WRL::FtmBase> >::AddRef(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0928, slot: 7, byte_offset: 56, target_rva: 0x64D90, target_id: Some("?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$Implements@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$ITypedEventHandler@PEAVCompositorController@Core@Composition@UI@Windows@@PEAUIInspectable@@@Foundation@Windows@@VFtmBase@23@@23@@Details@WRL@Microsoft@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl Microsoft::WRL::Details::RuntimeClassImpl<struct Microsoft::WRL::RuntimeClassFlags<2>, 1, 0, 0, struct Microsoft::WRL::Implements<struct Microsoft::WRL::RuntimeClassFlags<2>, struct Windows::Foundation::ITypedEventHandler<class Windows::UI::Composition::Core::CompositorController *, struct IInspectable *>, class Microsoft::WRL::FtmBase> >::Release(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0928, slot: 8, byte_offset: 64, target_rva: 0x64960, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0928, slot: 9, byte_offset: 72, target_rva: 0x62DE0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA09F8, slot: 0, byte_offset: 0, target_rva: 0x2FEE0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA09F8, slot: 1, byte_offset: 8, target_rva: 0x2F390, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA09F8, slot: 2, byte_offset: 16, target_rva: 0x30340, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA09F8, slot: 3, byte_offset: 24, target_rva: 0x7C130, target_id: Some("?Abandon@CDXGIIndirectSwapChain@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl CDXGIIndirectSwapChain::Abandon(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA09F8, slot: 4, byte_offset: 32, target_rva: 0x26740, target_id: Some("?GetHandle@CDXGIIndirectSwapChain@@UEAAPEAXXZ"), target_name: Some("public: virtual void * __cdecl CDXGIIndirectSwapChain::GetHandle(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA09F8, slot: 5, byte_offset: 40, target_rva: 0x36220, target_id: Some("?SetMetaData@CDXGIIndirectSwapChain@@UEAAJIPEAXH@Z"), target_name: Some("public: virtual long __cdecl CDXGIIndirectSwapChain::SetMetaData(unsigned int, void *, int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA09F8, slot: 6, byte_offset: 48, target_rva: 0x7DE60, target_id: Some("?SetForOutput@CDXGIIndirectSwapChain@@UEAAJIII@Z"), target_name: Some("public: virtual long __cdecl CDXGIIndirectSwapChain::SetForOutput(unsigned int, unsigned int, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA09F8, slot: 7, byte_offset: 56, target_rva: 0x7DF20, target_id: Some("?StopIndirectDisplaySession@CDXGIIndirectSwapChain@@UEAAXPEAUIDXGIOutput@@PEAUIUnknown@@@Z"), target_name: Some("public: virtual void __cdecl CDXGIIndirectSwapChain::StopIndirectDisplaySession(struct IDXGIOutput *, struct IUnknown *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0A38, slot: 0, byte_offset: 0, target_rva: 0x2FEC0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0A38, slot: 1, byte_offset: 8, target_rva: 0x2F370, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0A38, slot: 2, byte_offset: 16, target_rva: 0x30320, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0A38, slot: 3, byte_offset: 24, target_rva: 0x550E0, target_id: Some("?RegisterDestructionCallback@CDestructionNotifier@@UEAAJP6AXPEAX@Z0PEAI@Z"), target_name: Some("public: virtual long __cdecl CDestructionNotifier::RegisterDestructionCallback(void (__cdecl *)(void *), void *, unsigned int *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0A38, slot: 4, byte_offset: 32, target_rva: 0x558D0, target_id: Some("?UnregisterDestructionCallback@CDestructionNotifier@@UEAAJI@Z"), target_name: Some("public: virtual long __cdecl CDestructionNotifier::UnregisterDestructionCallback(unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0A60, slot: 0, byte_offset: 0, target_rva: 0x2FEA0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0A60, slot: 1, byte_offset: 8, target_rva: 0x2F350, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0A60, slot: 2, byte_offset: 16, target_rva: 0x30300, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0A60, slot: 3, byte_offset: 24, target_rva: 0x26550, target_id: Some("?UCAddUse@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CMTUseCountedObject<class CDXGIIndirectSwapChain>::UCAddUse(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0A60, slot: 4, byte_offset: 32, target_rva: 0x6E200, target_id: Some("?UCReleaseUse@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CMTUseCountedObject<class CDXGIIndirectSwapChain>::UCReleaseUse(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0A60, slot: 5, byte_offset: 40, target_rva: 0x257E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0A60, slot: 6, byte_offset: 48, target_rva: 0x78650, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0A60, slot: 7, byte_offset: 56, target_rva: 0x6E1E0, target_id: Some("?UCDestroy@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CMTUseCountedObject<class CDXGIIndirectSwapChain>::UCDestroy(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0A60, slot: 8, byte_offset: 64, target_rva: 0x7DFB0, target_id: Some("?UCQueryInterface@CDXGIIndirectSwapChain@@UEAAJKAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CDXGIIndirectSwapChain::UCQueryInterface(unsigned long, struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0AA8, slot: 0, byte_offset: 0, target_rva: 0x6D990, target_id: Some("?QueryInterface@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CMTUseCountedObject<class CDXGIIndirectSwapChain>::QueryInterface(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0AA8, slot: 1, byte_offset: 8, target_rva: 0x69A50, target_id: Some("?AddRef@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CMTUseCountedObject<class CDXGIIndirectSwapChain>::AddRef(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0AA8, slot: 2, byte_offset: 16, target_rva: 0x6DAA0, target_id: Some("?Release@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CMTUseCountedObject<class CDXGIIndirectSwapChain>::Release(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0AA8, slot: 3, byte_offset: 24, target_rva: 0x6DCD0, target_id: Some("?SetPrivateData@?$CDXGIUseCountedObjectImpl@UILockOwner@@UIDXGIIndirectSwapChain@@@@UEAAJAEBU_GUID@@IPEBX@Z"), target_name: Some("public: virtual long __cdecl CDXGIUseCountedObjectImpl<struct ILockOwner, struct IDXGIIndirectSwapChain>::SetPrivateData(struct _GUID const &, unsigned int, void const *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0AA8, slot: 4, byte_offset: 32, target_rva: 0x6E010, target_id: Some("?SetPrivateDataInterface@?$CDXGIUseCountedObjectImpl@UILockOwner@@UIDXGIIndirectSwapChain@@@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIUseCountedObjectImpl<struct ILockOwner, struct IDXGIIndirectSwapChain>::SetPrivateDataInterface(struct _GUID const &, struct IUnknown const *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0AA8, slot: 5, byte_offset: 40, target_rva: 0x6CB70, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0AA8, slot: 6, byte_offset: 48, target_rva: 0x7CF80, target_id: Some("?GetParent@?QIDXGIIndirectSwapChain@@CDXGIIndirectSwapChain@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CDXGIIndirectSwapChain::[IDXGIIndirectSwapChain]::GetParent(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0AA8, slot: 7, byte_offset: 56, target_rva: 0x36030, target_id: Some("?AcquireBuffer@CDXGIIndirectSwapChain@@UEAAJPEAIPEAPEAUIDXGIResource@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIIndirectSwapChain::AcquireBuffer(unsigned int *, struct IDXGIResource * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0AA8, slot: 8, byte_offset: 64, target_rva: 0x7DA00, target_id: Some("?ReleaseBuffer@CDXGIIndirectSwapChain@@UEAAJIPEAX@Z"), target_name: Some("public: virtual long __cdecl CDXGIIndirectSwapChain::ReleaseBuffer(unsigned int, void *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0AA8, slot: 9, byte_offset: 72, target_rva: 0x7D7E0, target_id: Some("?ReleaseAndAcquireBuffer@CDXGIIndirectSwapChain@@UEAAJIPEAXPEAIPEAPEAUIDXGIResource@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIIndirectSwapChain::ReleaseAndAcquireBuffer(unsigned int, void *, unsigned int *, struct IDXGIResource * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0AA8, slot: 10, byte_offset: 80, target_rva: 0x7CF60, target_id: Some("?GetMetaData@CDXGIIndirectSwapChain@@UEAAJIPEAXPEAI@Z"), target_name: Some("public: virtual long __cdecl CDXGIIndirectSwapChain::GetMetaData(unsigned int, void *, unsigned int *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0AA8, slot: 11, byte_offset: 88, target_rva: 0x7CF40, target_id: Some("?GetGlobalMetaData@CDXGIIndirectSwapChain@@UEAAJIPEAXPEAI@Z"), target_name: Some("public: virtual long __cdecl CDXGIIndirectSwapChain::GetGlobalMetaData(unsigned int, void *, unsigned int *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0AA8, slot: 12, byte_offset: 96, target_rva: 0x7DEE0, target_id: Some("?SetGlobalMetaData@CDXGIIndirectSwapChain@@UEAAJIPEAX@Z"), target_name: Some("public: virtual long __cdecl CDXGIIndirectSwapChain::SetGlobalMetaData(unsigned int, void *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0AA8, slot: 13, byte_offset: 104, target_rva: 0x7C180, target_id: Some("?AddBuffer@CDXGIIndirectSwapChain@@UEAAJPEAUIDXGIResource@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIIndirectSwapChain::AddBuffer(struct IDXGIResource *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0AA8, slot: 14, byte_offset: 112, target_rva: 0x7DCF0, target_id: Some("?RemoveBuffer@CDXGIIndirectSwapChain@@UEAAJPEAUIDXGIResource@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIIndirectSwapChain::RemoveBuffer(struct IDXGIResource *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0AA8, slot: 15, byte_offset: 120, target_rva: 0x7E0F0, target_id: Some("?UnOrderedPresent@CDXGIIndirectSwapChain@@UEAAJPEAUIDXGIResource@@IPEAX1_K@Z"), target_name: Some("public: virtual long __cdecl CDXGIIndirectSwapChain::UnOrderedPresent(struct IDXGIResource *, unsigned int, void *, void *, uint64_t)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0AA8, slot: 16, byte_offset: 128, target_rva: 0x6C6B0, target_id: Some("?GetDevice@?$CDXGIUseCountedDeviceSubObjectImpl@UIDXGIIndirectSwapChain@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CDXGIUseCountedDeviceSubObjectImpl<struct IDXGIIndirectSwapChain>::GetDevice(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0AA8, slot: 17, byte_offset: 136, target_rva: 0x69A10, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0AA8, slot: 18, byte_offset: 144, target_rva: 0x26530, target_id: Some("?LUCCompleteLayerConstruction@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl CMTUseCountedObject<class CDXGIIndirectSwapChain>::LUCCompleteLayerConstruction(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0AA8, slot: 19, byte_offset: 152, target_rva: 0x26520, target_id: Some("?LUCBeginLayerDestruction@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CMTUseCountedObject<class CDXGIIndirectSwapChain>::LUCBeginLayerDestruction(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0B48, slot: 0, byte_offset: 0, target_rva: 0x6D9B0, target_id: Some("?QueryInterface@CLockOwner@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CLockOwner::QueryInterface(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0B48, slot: 1, byte_offset: 8, target_rva: 0x26440, target_id: Some("?AddRef@CLockOwner@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CLockOwner::AddRef(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0B48, slot: 2, byte_offset: 16, target_rva: 0x6DBD0, target_id: Some("?Release@CLockOwner@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CLockOwner::Release(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0B48, slot: 3, byte_offset: 24, target_rva: 0x6D070, target_id: Some("?LOEnter@CLockOwner@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CLockOwner::LOEnter(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0B48, slot: 4, byte_offset: 32, target_rva: 0x6D0B0, target_id: Some("?LOLeave@CLockOwner@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CLockOwner::LOLeave(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0B48, slot: 5, byte_offset: 40, target_rva: 0x6D0F0, target_id: Some("?LOTryEnter@CLockOwner@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl CLockOwner::LOTryEnter(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0B78, slot: 0, byte_offset: 0, target_rva: 0x79F10, target_id: Some("?QueryInterface@?$TComObject@VCD3D12Device@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl TComObject<class CD3D12Device>::QueryInterface(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0B78, slot: 1, byte_offset: 8, target_rva: 0x265B0, target_id: Some("?AddRef@?$TComObject@VCD3D12Device@@@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl TComObject<class CD3D12Device>::AddRef(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0B78, slot: 2, byte_offset: 16, target_rva: 0x79F30, target_id: Some("?Release@?$TComObject@VCD3D12Device@@@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl TComObject<class CD3D12Device>::Release(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0B78, slot: 3, byte_offset: 24, target_rva: 0x844C0, target_id: Some("?Present@CD3D12Device@@UEAAJPEBUDXGI_PRESENTSURFACE@@IPEAUIDXGIResource@@PEAXIIPEAI@Z"), target_name: Some("public: virtual long __cdecl CD3D12Device::Present(struct DXGI_PRESENTSURFACE const *, unsigned int, struct IDXGIResource *, void *, unsigned int, unsigned int, unsigned int *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0B78, slot: 4, byte_offset: 32, target_rva: 0x266C0, target_id: Some("?RotateResourceIdentities@CD3D12Device@@UEAAJPEAUIDXGIResource@@PEBQEAU2@I@Z"), target_name: Some("public: virtual long __cdecl CD3D12Device::RotateResourceIdentities(struct IDXGIResource *, struct IDXGIResource * const *, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0B78, slot: 5, byte_offset: 40, target_rva: 0x26650, target_id: Some("?GetContextResolver@CD3D12Device@@UEAAJPEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CD3D12Device::GetContextResolver(void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0B78, slot: 6, byte_offset: 48, target_rva: 0x82600, target_id: Some("?CreateSurfaceInternal@CD3D12Device@@UEAAJPEAUIDXGISwapChainInternal@@PEAUIUseCounted2@@PEAXPEBUDXGI_SURFACE_DESC@@IIII2PEAPEAUIDXGIResource@@@Z"), target_name: Some("public: virtual long __cdecl CD3D12Device::CreateSurfaceInternal(struct IDXGISwapChainInternal *, struct IUseCounted2*, void *, struct DXGI_SURFACE_DESC const *, unsigned int, unsigned int, unsigned int, unsigned int, void *, struct IDXGIResource * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0B78, slot: 7, byte_offset: 56, target_rva: 0x81B80, target_id: Some("?Blt@CD3D12Device@@UEAAJPEAUIDXGIResource@@PEBUtagRECT@@1I01PEBUSUBRESOURCE_BLT_MAP@@_KII@Z"), target_name: Some("public: virtual long __cdecl CD3D12Device::Blt(struct IDXGIResource *, struct tagRECT const *, struct tagRECT const *, unsigned int, struct IDXGIResource *, struct tagRECT const *, struct SUBRESOURCE_BLT_MAP const *, uint64_t, unsigned int, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0B78, slot: 8, byte_offset: 64, target_rva: 0x268D0, target_id: Some("?SetDisplayMode@CD3D12Device@@UEAAJPEAUIDXGIResource@@@Z"), target_name: Some("public: virtual long __cdecl CD3D12Device::SetDisplayMode(struct IDXGIResource *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0B78, slot: 9, byte_offset: 72, target_rva: 0x838D0, target_id: Some("?GetGammaCaps@CD3D12Device@@UEAAJPEAUDXGI_GAMMA_CONTROL_CAPABILITIES@@@Z"), target_name: Some("public: virtual long __cdecl CD3D12Device::GetGammaCaps(struct DXGI_GAMMA_CONTROL_CAPABILITIES *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0B78, slot: 10, byte_offset: 80, target_rva: 0x843D0, target_id: Some("?OpenSharedResource@CD3D12Device@@UEAAJPEAXHAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CD3D12Device::OpenSharedResource(void *, int, struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0B78, slot: 11, byte_offset: 88, target_rva: 0x83FB0, target_id: Some("?IsValidScanoutFormat@CD3D12Device@@UEAAJW4DXGI_FORMAT@@@Z"), target_name: Some("public: virtual long __cdecl CD3D12Device::IsValidScanoutFormat(enum DXGI_FORMAT)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0B78, slot: 12, byte_offset: 96, target_rva: 0x26640, target_id: Some("?FlushDeletion@CD3D12Device@@UEAAXPEAUIDXGIResource@@PEBQEAU2@IW4DXGI_INTERNAL_FLUSH_DELETION_REASON@@@Z"), target_name: Some("public: virtual void __cdecl CD3D12Device::FlushDeletion(struct IDXGIResource *, struct IDXGIResource * const *, unsigned int, enum DXGI_INTERNAL_FLUSH_DELETION_REASON)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0B78, slot: 13, byte_offset: 104, target_rva: 0x835D0, target_id: Some("?GetContentProtection@CD3D12Device@@UEAA?AUDXGI_INTERNAL_CONTENT_PROTECTION@@XZ"), target_name: Some("public: virtual struct DXGI_INTERNAL_CONTENT_PROTECTION __cdecl CD3D12Device::GetContentProtection(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0B78, slot: 14, byte_offset: 112, target_rva: 0x83210, target_id: Some("?Flush@CD3D12Device@@UEAAHI@Z"), target_name: Some("public: virtual int __cdecl CD3D12Device::Flush(unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0B78, slot: 15, byte_offset: 120, target_rva: 0x819F0, target_id: Some("?AcquireResource@CD3D12Device@@UEAAXPEAUIDXGIResource@@@Z"), target_name: Some("public: virtual void __cdecl CD3D12Device::AcquireResource(struct IDXGIResource *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0B78, slot: 16, byte_offset: 128, target_rva: 0x268C0, target_id: Some("?ReleaseResource@CD3D12Device@@UEAAXPEAUIDXGIResource@@@Z"), target_name: Some("public: virtual void __cdecl CD3D12Device::ReleaseResource(struct IDXGIResource *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0B78, slot: 17, byte_offset: 136, target_rva: 0x83350, target_id: Some("?GetCaps@CD3D12Device@@UEAA?AUDXGI_INTERNAL_DEVICE_CAPS@@XZ"), target_name: Some("public: virtual struct DXGI_INTERNAL_DEVICE_CAPS __cdecl CD3D12Device::GetCaps(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0B78, slot: 18, byte_offset: 144, target_rva: 0x83740, target_id: Some("?GetDesc@CD3D12Device@@UEAAJPEAUIDXGIResource@@PEAUDXGI_SURFACE_DESC@@PEAI@Z"), target_name: Some("public: virtual long __cdecl CD3D12Device::GetDesc(struct IDXGIResource *, struct DXGI_SURFACE_DESC *, unsigned int *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0B78, slot: 19, byte_offset: 152, target_rva: 0x26690, target_id: Some("?Map@CD3D12Device@@UEAAJPEAUIDXGIResource@@IPEAUDXGI_MAPPED_RECT@@I@Z"), target_name: Some("public: virtual long __cdecl CD3D12Device::Map(struct IDXGIResource *, unsigned int, struct DXGI_MAPPED_RECT *, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0B78, slot: 20, byte_offset: 160, target_rva: 0x266F0, target_id: Some("?Unmap@CD3D12Device@@UEAAXPEAUIDXGIResource@@I@Z"), target_name: Some("public: virtual void __cdecl CD3D12Device::Unmap(struct IDXGIResource *, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0B78, slot: 21, byte_offset: 168, target_rva: 0x81F00, target_id: Some("?CheckDirectFlipSupport@CD3D12Device@@UEAAJIPEAUIDXGIResource@@0PEAH@Z"), target_name: Some("public: virtual long __cdecl CD3D12Device::CheckDirectFlipSupport(unsigned int, struct IDXGIResource *, struct IDXGIResource *, int *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0B78, slot: 22, byte_offset: 176, target_rva: 0x837F0, target_id: Some("?GetDeviceRemovedReason@CD3D12Device@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl CD3D12Device::GetDeviceRemovedReason(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0B78, slot: 23, byte_offset: 184, target_rva: 0x83820, target_id: Some("?GetFlipExSemaphoreHandle@CD3D12Device@@UEAAPEAXXZ"), target_name: Some("public: virtual void * __cdecl CD3D12Device::GetFlipExSemaphoreHandle(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0B78, slot: 24, byte_offset: 192, target_rva: 0x26990, target_id: Some("?ValidateGetDisplaySurfaceDataDest@CD3D12Device@@UEAAJPEAUIDXGIDebugProducer@@W4DXGI_GETDISPLAYSURFACEDATA_VERSION@@PEAUIDXGIResource@@@Z"), target_name: Some("public: virtual long __cdecl CD3D12Device::ValidateGetDisplaySurfaceDataDest(struct IDXGIDebugProducer *, enum DXGI_GETDISPLAYSURFACEDATA_VERSION, struct IDXGIResource *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0B78, slot: 25, byte_offset: 200, target_rva: 0x82F40, target_id: Some("?EnsureChildDevice@CD3D12Device@@UEAAJPEAUIDXGIAdapter@@W4DXGI_INTERNAL_CHILD_DEVICE_TYPE@@@Z"), target_name: Some("public: virtual long __cdecl CD3D12Device::EnsureChildDevice(struct IDXGIAdapter *, enum DXGI_INTERNAL_CHILD_DEVICE_TYPE)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0B78, slot: 26, byte_offset: 208, target_rva: 0x26790, target_id: Some("?GetChildDevice@CD3D12Device@@UEAAPEAUIDXGIDeviceInternal3@@W4DXGI_INTERNAL_CHILD_DEVICE_TYPE@@@Z"), target_name: Some("public: virtual struct IDXGIDeviceInternal3* __cdecl CD3D12Device::GetChildDevice(enum DXGI_INTERNAL_CHILD_DEVICE_TYPE)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0B78, slot: 27, byte_offset: 216, target_rva: 0x83910, target_id: Some("?GetMultiplaneOverlayCaps@CD3D12Device@@UEAAJIPEAUDXGI_MULTIPLANE_OVERLAY_CAPS@@PEAH@Z"), target_name: Some("public: virtual long __cdecl CD3D12Device::GetMultiplaneOverlayCaps(unsigned int, struct DXGI_MULTIPLANE_OVERLAY_CAPS *, int *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0B78, slot: 28, byte_offset: 224, target_rva: 0x83950, target_id: Some("?GetMultiplaneOverlayGroupCaps@CD3D12Device@@UEAAJIIPEAUDXGI_INTERNAL_MULTIPLANE_OVERLAY_GROUP_CAPS@@@Z"), target_name: Some("public: virtual long __cdecl CD3D12Device::GetMultiplaneOverlayGroupCaps(unsigned int, unsigned int, struct DXGI_INTERNAL_MULTIPLANE_OVERLAY_GROUP_CAPS *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0B78, slot: 29, byte_offset: 232, target_rva: 0x26610, target_id: Some("?CheckMultiplaneOverlaySupport@CD3D12Device@@UEAAJPEAUIDXGIResource@@IPEBUDXGI_CHECK_MULTIPLANEOVERLAYSUPPORT_PLANE_INFO@@PEAH2PEAX@Z"), target_name: Some("public: virtual long __cdecl CD3D12Device::CheckMultiplaneOverlaySupport(struct IDXGIResource *, unsigned int, struct DXGI_CHECK_MULTIPLANEOVERLAYSUPPORT_PLANE_INFO const *, int *, int *, void *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0B78, slot: 30, byte_offset: 240, target_rva: 0x266A0, target_id: Some("?PresentMultiplaneOverlay@CD3D12Device@@UEAAJPEAUIDXGIResource@@IPEBU_DXGI_PRESENT_MULTIPLANE_OVERLAY@@PEAX@Z"), target_name: Some("public: virtual long __cdecl CD3D12Device::PresentMultiplaneOverlay(struct IDXGIResource *, unsigned int, struct _DXGI_PRESENT_MULTIPLANE_OVERLAY const *, void *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0B78, slot: 31, byte_offset: 248, target_rva: 0x842D0, target_id: Some("?OpenSharedResource1@CD3D12Device@@UEAAJPEAXAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CD3D12Device::OpenSharedResource1(void *, struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0B78, slot: 32, byte_offset: 256, target_rva: 0x26760, target_id: Some("?CheckPresentDurationSupport@CD3D12Device@@UEAAJIIPEAI0@Z"), target_name: Some("public: virtual long __cdecl CD3D12Device::CheckPresentDurationSupport(unsigned int, unsigned int, unsigned int *, unsigned int *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0B78, slot: 33, byte_offset: 264, target_rva: 0x84ED0, target_id: Some("?RemoveDevice@CD3D12Device@@UEAAXJ@Z"), target_name: Some("public: virtual void __cdecl CD3D12Device::RemoveDevice(long)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0B78, slot: 34, byte_offset: 272, target_rva: 0x268F0, target_id: Some("?SetMarkerIfRenderInstrumentationEnabled@CD3D12Device@@UEAAXW4DXGI_INTERNAL_MARKER_OP@@@Z"), target_name: Some("public: virtual void __cdecl CD3D12Device::SetMarkerIfRenderInstrumentationEnabled(enum DXGI_INTERNAL_MARKER_OP)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0B78, slot: 35, byte_offset: 280, target_rva: 0x268A0, target_id: Some("?LogDroppedAPICallIfEnabled@CD3D12Device@@UEAAXW4DXGI_INTERNAL_MARKER_OP@@@Z"), target_name: Some("public: virtual void __cdecl CD3D12Device::LogDroppedAPICallIfEnabled(enum DXGI_INTERNAL_MARKER_OP)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0B78, slot: 36, byte_offset: 288, target_rva: 0x82ED0, target_id: Some("?DriverSupportsOverlays@CD3D12Device@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl CD3D12Device::DriverSupportsOverlays(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0B78, slot: 37, byte_offset: 296, target_rva: 0x26630, target_id: Some("?DeviceCompletedHWNDFullscreenTransition@CD3D12Device@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CD3D12Device::DeviceCompletedHWNDFullscreenTransition(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0B78, slot: 38, byte_offset: 304, target_rva: 0x266D0, target_id: Some("?SetHardwareProtection@CD3D12Device@@UEAAJPEAUIDXGIResource@@H@Z"), target_name: Some("public: virtual long __cdecl CD3D12Device::SetHardwareProtection(struct IDXGIResource *, int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0B78, slot: 39, byte_offset: 312, target_rva: 0x265D0, target_id: Some("?CheckCompositionColorSpaceSupport@CD3D12Device@@UEAAXW4DXGI_FORMAT@@W4DXGI_COLOR_SPACE_TYPE@@01PEAH@Z"), target_name: Some("public: virtual void __cdecl CD3D12Device::CheckCompositionColorSpaceSupport(enum DXGI_FORMAT, enum DXGI_COLOR_SPACE_TYPE, enum DXGI_FORMAT, enum DXGI_COLOR_SPACE_TYPE, int *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0B78, slot: 40, byte_offset: 320, target_rva: 0x265F0, target_id: Some("?CheckMultiPlaneOverlayColorSpaceSupport@CD3D12Device@@UEAAXIW4DXGI_FORMAT@@W4DXGI_COLOR_SPACE_TYPE@@PEAH@Z"), target_name: Some("public: virtual void __cdecl CD3D12Device::CheckMultiPlaneOverlayColorSpaceSupport(unsigned int, enum DXGI_FORMAT, enum DXGI_COLOR_SPACE_TYPE, int *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0B78, slot: 41, byte_offset: 328, target_rva: 0x84030, target_id: Some("?IsXBOX@CD3D12Device@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl CD3D12Device::IsXBOX(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0B78, slot: 42, byte_offset: 336, target_rva: 0x26660, target_id: Some("?GetHardwareProtectionCaps@CD3D12Device@@UEAAXPEAH0@Z"), target_name: Some("public: virtual void __cdecl CD3D12Device::GetHardwareProtectionCaps(int *, int *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0B78, slot: 43, byte_offset: 344, target_rva: 0x266E0, target_id: Some("?SetTransitionalPrimaryResource@CD3D12Device@@UEAAXPEAUIDXGIResource@@@Z"), target_name: Some("public: virtual void __cdecl CD3D12Device::SetTransitionalPrimaryResource(struct IDXGIResource *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0B78, slot: 44, byte_offset: 352, target_rva: 0x79F90, target_id: Some("?ResolveSharedResource@CD3D12Device@@UEAAXPEAUIDXGIResource@@@Z"), target_name: Some("public: virtual void __cdecl CD3D12Device::ResolveSharedResource(struct IDXGIResource *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0B78, slot: 45, byte_offset: 360, target_rva: 0x26680, target_id: Some("?IsMaximumFrameLatencyReached@CD3D12Device@@UEAAHI@Z"), target_name: Some("public: virtual int __cdecl CD3D12Device::IsMaximumFrameLatencyReached(unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0B78, slot: 46, byte_offset: 368, target_rva: 0x822A0, target_id: Some("?CreateFence@CD3D12Device@@UEAAJ_KIPEAPEAUIDXGIFenceInternal@@@Z"), target_name: Some("public: virtual long __cdecl CD3D12Device::CreateFence(uint64_t, unsigned int, struct IDXGIFenceInternal * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0B78, slot: 47, byte_offset: 376, target_rva: 0x841E0, target_id: Some("?OpenFence@CD3D12Device@@UEAAJPEAXPEAPEAUIDXGIFenceInternal@@@Z"), target_name: Some("public: virtual long __cdecl CD3D12Device::OpenFence(void *, struct IDXGIFenceInternal * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0B78, slot: 48, byte_offset: 384, target_rva: 0x85380, target_id: Some("?WaitForFence@CD3D12Device@@UEAAJPEAUIDXGIFenceInternal@@_KI@Z"), target_name: Some("public: virtual long __cdecl CD3D12Device::WaitForFence(struct IDXGIFenceInternal *, uint64_t, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0B78, slot: 49, byte_offset: 392, target_rva: 0x851E0, target_id: Some("?SetPresentPostSignal@CD3D12Device@@UEAAXPEAUIDXGIFenceInternal@@_KH@Z"), target_name: Some("public: virtual void __cdecl CD3D12Device::SetPresentPostSignal(struct IDXGIFenceInternal *, uint64_t, int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0B78, slot: 50, byte_offset: 400, target_rva: 0x266B0, target_id: Some("?QueryScanoutCaps@CD3D12Device@@UEAAJPEAUIDXGIResource@@IIIPEAW4DXGI_INTERNAL_SCANOUT_FLAGS@@@Z"), target_name: Some("public: virtual long __cdecl CD3D12Device::QueryScanoutCaps(struct IDXGIResource *, unsigned int, unsigned int, unsigned int, enum DXGI_INTERNAL_SCANOUT_FLAGS *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0B78, slot: 51, byte_offset: 408, target_rva: 0x79DB0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0D18, slot: 0, byte_offset: 0, target_rva: 0x305C0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0D18, slot: 1, byte_offset: 8, target_rva: 0x30580, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0D18, slot: 2, byte_offset: 16, target_rva: 0x30600, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0D18, slot: 3, byte_offset: 24, target_rva: 0x840A0, target_id: Some("?LifetimeStateUpdated@CD3D12Device@@UEAAXW4D3D12_LIFETIME_STATE@@@Z"), target_name: Some("public: virtual void __cdecl CD3D12Device::LifetimeStateUpdated(enum D3D12_LIFETIME_STATE)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0D38, slot: 0, byte_offset: 0, target_rva: 0x305E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0D38, slot: 1, byte_offset: 8, target_rva: 0x305A0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0D38, slot: 2, byte_offset: 16, target_rva: 0x30620, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0D38, slot: 3, byte_offset: 24, target_rva: 0x267D0, target_id: Some("?GetLUID@CD3D12Device@@UEAA?AU_LUID@@XZ"), target_name: Some("public: virtual struct _LUID __cdecl CD3D12Device::GetLUID(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0D38, slot: 4, byte_offset: 32, target_rva: 0x83970, target_id: Some("?GetSwapChainObject@CD3D12Device@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CD3D12Device::GetSwapChainObject(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0D38, slot: 5, byte_offset: 40, target_rva: 0x83610, target_id: Some("?GetCurrentResourceAndCommandQueue@CD3D12Device@@UEAAJAEBU_GUID@@PEAPEAX01@Z"), target_name: Some("public: virtual long __cdecl CD3D12Device::GetCurrentResourceAndCommandQueue(struct _GUID const &, void * *, struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0D38, slot: 6, byte_offset: 48, target_rva: 0x83E80, target_id: Some("?InsertImplicitSync@CD3D12Device@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl CD3D12Device::InsertImplicitSync(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0DD0, slot: 0, byte_offset: 0, target_rva: 0x2BC20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0DD0, slot: 1, byte_offset: 8, target_rva: 0x2BC20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0DD0, slot: 2, byte_offset: 16, target_rva: 0x2BC20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0DD0, slot: 3, byte_offset: 24, target_rva: 0x2BC20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0DD0, slot: 4, byte_offset: 32, target_rva: 0x2BC20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0DD0, slot: 5, byte_offset: 40, target_rva: 0x2BC20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0DD0, slot: 6, byte_offset: 48, target_rva: 0x2BC20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0DD0, slot: 7, byte_offset: 56, target_rva: 0x2BC20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0DD0, slot: 8, byte_offset: 64, target_rva: 0x2BC20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0DD0, slot: 9, byte_offset: 72, target_rva: 0x2BC20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0E20, slot: 0, byte_offset: 0, target_rva: 0x30640, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0E20, slot: 1, byte_offset: 8, target_rva: 0x2E9A0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0E20, slot: 2, byte_offset: 16, target_rva: 0x30660, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0E20, slot: 3, byte_offset: 24, target_rva: 0x550E0, target_id: Some("?RegisterDestructionCallback@CDestructionNotifier@@UEAAJP6AXPEAX@Z0PEAI@Z"), target_name: Some("public: virtual long __cdecl CDestructionNotifier::RegisterDestructionCallback(void (__cdecl *)(void *), void *, unsigned int *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0E20, slot: 4, byte_offset: 32, target_rva: 0x558D0, target_id: Some("?UnregisterDestructionCallback@CDestructionNotifier@@UEAAJI@Z"), target_name: Some("public: virtual long __cdecl CDestructionNotifier::UnregisterDestructionCallback(unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0E48, slot: 0, byte_offset: 0, target_rva: 0x7D730, target_id: Some("?QueryInterface@?$CComObject@VCDXGILightweightDevice@@@ATL@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl ATL::CComObject<class CDXGILightweightDevice>::QueryInterface(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0E48, slot: 1, byte_offset: 8, target_rva: 0x26090, target_id: Some("?AddRef@?$CComObject@VCDXGILightweightDevice@@@ATL@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl ATL::CComObject<class CDXGILightweightDevice>::AddRef(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0E48, slot: 2, byte_offset: 16, target_rva: 0x7D750, target_id: Some("?Release@?$CComObject@VCDXGILightweightDevice@@@ATL@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl ATL::CComObject<class CDXGILightweightDevice>::Release(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0E48, slot: 3, byte_offset: 24, target_rva: 0x613B0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0E48, slot: 4, byte_offset: 32, target_rva: 0x616A0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0E48, slot: 5, byte_offset: 40, target_rva: 0x607D0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0E48, slot: 6, byte_offset: 48, target_rva: 0x264D0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0E48, slot: 7, byte_offset: 56, target_rva: 0x7CE90, target_id: Some("?GetDeviceRemovedReason@CDXGILightweightDevice@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl CDXGILightweightDevice::GetDeviceRemovedReason(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0E48, slot: 8, byte_offset: 64, target_rva: 0x26750, target_id: Some("?GetKernelContextHandle@CDXGILightweightDevice@@UEAAPEAXXZ"), target_name: Some("public: virtual void * __cdecl CDXGILightweightDevice::GetKernelContextHandle(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0E48, slot: 9, byte_offset: 72, target_rva: 0x7DBE0, target_id: Some("?ReleaseFromSwapChain@CDXGILightweightDevice@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CDXGILightweightDevice::ReleaseFromSwapChain(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0E48, slot: 10, byte_offset: 80, target_rva: 0x7C0F0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0EA0, slot: 0, byte_offset: 0, target_rva: 0x2BC20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0EA0, slot: 1, byte_offset: 8, target_rva: 0x2BC20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0EA0, slot: 2, byte_offset: 16, target_rva: 0x2BC20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0EA0, slot: 3, byte_offset: 24, target_rva: 0x550E0, target_id: Some("?RegisterDestructionCallback@CDestructionNotifier@@UEAAJP6AXPEAX@Z0PEAI@Z"), target_name: Some("public: virtual long __cdecl CDestructionNotifier::RegisterDestructionCallback(void (__cdecl *)(void *), void *, unsigned int *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0EA0, slot: 4, byte_offset: 32, target_rva: 0x558D0, target_id: Some("?UnregisterDestructionCallback@CDestructionNotifier@@UEAAJI@Z"), target_name: Some("public: virtual long __cdecl CDestructionNotifier::UnregisterDestructionCallback(unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0EC8, slot: 0, byte_offset: 0, target_rva: 0x2BC20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0EC8, slot: 1, byte_offset: 8, target_rva: 0x2BC20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0EC8, slot: 2, byte_offset: 16, target_rva: 0x2BC20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0EC8, slot: 3, byte_offset: 24, target_rva: 0x613B0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0EC8, slot: 4, byte_offset: 32, target_rva: 0x616A0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0EC8, slot: 5, byte_offset: 40, target_rva: 0x607D0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0EC8, slot: 6, byte_offset: 48, target_rva: 0x264D0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0EC8, slot: 7, byte_offset: 56, target_rva: 0x7CE90, target_id: Some("?GetDeviceRemovedReason@CDXGILightweightDevice@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl CDXGILightweightDevice::GetDeviceRemovedReason(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0EC8, slot: 8, byte_offset: 64, target_rva: 0x26750, target_id: Some("?GetKernelContextHandle@CDXGILightweightDevice@@UEAAPEAXXZ"), target_name: Some("public: virtual void * __cdecl CDXGILightweightDevice::GetKernelContextHandle(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0EC8, slot: 9, byte_offset: 72, target_rva: 0x7DBE0, target_id: Some("?ReleaseFromSwapChain@CDXGILightweightDevice@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CDXGILightweightDevice::ReleaseFromSwapChain(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0FC8, slot: 0, byte_offset: 0, target_rva: 0x30820, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0FC8, slot: 1, byte_offset: 8, target_rva: 0x306E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0FC8, slot: 2, byte_offset: 16, target_rva: 0x308A0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0FC8, slot: 3, byte_offset: 24, target_rva: 0x85A30, target_id: Some("?CreateSharedHandle@CD3D12Fence@@UEAAJPEBU_SECURITY_ATTRIBUTES@@KPEBGPEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CD3D12Fence::CreateSharedHandle(struct _SECURITY_ATTRIBUTES const *, unsigned long, unsigned short const *, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0FC8, slot: 4, byte_offset: 32, target_rva: 0x26910, target_id: Some("?SetVSyncInterruptControlData@CD3D12Fence@@UEAAJU_LUID@@@Z"), target_name: Some("public: virtual long __cdecl CD3D12Fence::SetVSyncInterruptControlData(struct _LUID)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0FF0, slot: 0, byte_offset: 0, target_rva: 0x84CC0, target_id: Some("?QueryInterface@?$CUseCountedObject@VCD3D12Fence@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CUseCountedObject<class CD3D12Fence>::QueryInterface(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0FF0, slot: 1, byte_offset: 8, target_rva: 0x81A60, target_id: Some("?AddRef@?$CUseCountedObject@VCD3D12Fence@@@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CUseCountedObject<class CD3D12Fence>::AddRef(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0FF0, slot: 2, byte_offset: 16, target_rva: 0x84D10, target_id: Some("?Release@?$CUseCountedObject@VCD3D12Fence@@@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CUseCountedObject<class CD3D12Fence>::Release(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0FF0, slot: 3, byte_offset: 24, target_rva: 0x26920, target_id: Some("?UCAddUse@?$CUseCountedObject@VCD3D12Fence@@@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CUseCountedObject<class CD3D12Fence>::UCAddUse(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0FF0, slot: 4, byte_offset: 32, target_rva: 0x85300, target_id: Some("?UCReleaseUse@?$CUseCountedObject@VCD3D12Fence@@@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CUseCountedObject<class CD3D12Fence>::UCReleaseUse(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0FF0, slot: 5, byte_offset: 40, target_rva: 0x26960, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0FF0, slot: 6, byte_offset: 48, target_rva: 0x26970, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0FF0, slot: 7, byte_offset: 56, target_rva: 0x852B0, target_id: Some("?UCDestroy@?$CUseCountedObject@VCD3D12Fence@@@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CUseCountedObject<class CD3D12Fence>::UCDestroy(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0FF0, slot: 8, byte_offset: 64, target_rva: 0x81970, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0FF0, slot: 9, byte_offset: 72, target_rva: 0x26890, target_id: Some("?LUCCompleteLayerConstruction@?$CUseCountedObject@VCD3D12Fence@@@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl CUseCountedObject<class CD3D12Fence>::LUCCompleteLayerConstruction(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA0FF0, slot: 10, byte_offset: 80, target_rva: 0x26870, target_id: Some("?LUCBeginLayerDestruction@?$CUseCountedObject@VCD3D12Fence@@@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CUseCountedObject<class CD3D12Fence>::LUCBeginLayerDestruction(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1048, slot: 0, byte_offset: 0, target_rva: 0x30800, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1048, slot: 1, byte_offset: 8, target_rva: 0x30740, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1048, slot: 2, byte_offset: 16, target_rva: 0x30900, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1048, slot: 3, byte_offset: 24, target_rva: 0x269A0, target_id: Some("?GetDDIHandle@CD3D12Resource@@UEAAJPEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CD3D12Resource::GetDDIHandle(void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1048, slot: 4, byte_offset: 32, target_rva: 0x267F0, target_id: Some("?GetPrimaryDesc@CD3D12Resource@@UEAAJPEAXPEA_K@Z"), target_name: Some("public: virtual long __cdecl CD3D12Resource::GetPrimaryDesc(void *, uint64_t *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1048, slot: 5, byte_offset: 40, target_rva: 0x26850, target_id: Some("?IsDCOutstanding@CD3D12Resource@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl CD3D12Resource::IsDCOutstanding(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1048, slot: 6, byte_offset: 48, target_rva: 0x26820, target_id: Some("?GetSharedHandleInternal@CD3D12Resource@@UEAAPEAXXZ"), target_name: Some("public: virtual void * __cdecl CD3D12Resource::GetSharedHandleInternal(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1048, slot: 7, byte_offset: 56, target_rva: 0x85760, target_id: Some("?CreateSharedHandleInternal@CD3D12Resource@@UEAAJPEBU_SECURITY_ATTRIBUTES@@KPEBGPEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CD3D12Resource::CreateSharedHandleInternal(struct _SECURITY_ATTRIBUTES const *, unsigned long, unsigned short const *, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1048, slot: 8, byte_offset: 64, target_rva: 0x26900, target_id: Some("?SetSwapChainInternal@CD3D12Resource@@UEAAJPEAUIDXGISwapChainInternal@@@Z"), target_name: Some("public: virtual long __cdecl CD3D12Resource::SetSwapChainInternal(struct IDXGISwapChainInternal *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1090, slot: 0, byte_offset: 0, target_rva: 0x307E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1090, slot: 1, byte_offset: 8, target_rva: 0x30720, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1090, slot: 2, byte_offset: 16, target_rva: 0x308E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1090, slot: 3, byte_offset: 24, target_rva: 0x30920, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1090, slot: 4, byte_offset: 32, target_rva: 0x30940, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1090, slot: 5, byte_offset: 40, target_rva: 0x307A0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1090, slot: 6, byte_offset: 48, target_rva: 0x30780, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1090, slot: 7, byte_offset: 56, target_rva: 0x30760, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1090, slot: 8, byte_offset: 64, target_rva: 0x857A0, target_id: Some("?GetDesc@CD3D12Resource@@UEAAJPEAUDXGI_SURFACE_DESC@@@Z"), target_name: Some("public: virtual long __cdecl CD3D12Resource::GetDesc(struct DXGI_SURFACE_DESC *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1090, slot: 9, byte_offset: 72, target_rva: 0x268B0, target_id: Some("?Map@CD3D12Resource@@UEAAJPEAUDXGI_MAPPED_RECT@@I@Z"), target_name: Some("public: virtual long __cdecl CD3D12Resource::Map(struct DXGI_MAPPED_RECT *, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1090, slot: 10, byte_offset: 80, target_rva: 0x26980, target_id: Some("?Unmap@CD3D12Resource@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl CD3D12Resource::Unmap(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA10E8, slot: 0, byte_offset: 0, target_rva: 0x307C0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA10E8, slot: 1, byte_offset: 8, target_rva: 0x30700, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA10E8, slot: 2, byte_offset: 16, target_rva: 0x308C0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA10E8, slot: 3, byte_offset: 24, target_rva: 0x85950, target_id: Some("?SetPrivateData@CD3D12Resource@@UEAAJAEBU_GUID@@IPEBX@Z"), target_name: Some("public: virtual long __cdecl CD3D12Resource::SetPrivateData(struct _GUID const &, unsigned int, void const *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA10E8, slot: 4, byte_offset: 32, target_rva: 0x859E0, target_id: Some("?SetPrivateDataInterface@CD3D12Resource@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"), target_name: Some("public: virtual long __cdecl CD3D12Resource::SetPrivateDataInterface(struct _GUID const &, struct IUnknown const *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA10E8, slot: 5, byte_offset: 40, target_rva: 0x858A0, target_id: Some("?GetPrivateData@CD3D12Resource@@UEAAJAEBU_GUID@@PEAIPEAX@Z"), target_name: Some("public: virtual long __cdecl CD3D12Resource::GetPrivateData(struct _GUID const &, unsigned int *, void *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA10E8, slot: 6, byte_offset: 48, target_rva: 0x85850, target_id: Some("?GetParent@CD3D12Resource@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CD3D12Resource::GetParent(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA10E8, slot: 7, byte_offset: 56, target_rva: 0x85820, target_id: Some("?GetDevice@CD3D12Resource@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CD3D12Resource::GetDevice(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA10E8, slot: 8, byte_offset: 64, target_rva: 0x26800, target_id: Some("?GetSharedHandle@CD3D12Resource@@UEAAJPEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CD3D12Resource::GetSharedHandle(void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA10E8, slot: 9, byte_offset: 72, target_rva: 0x26830, target_id: Some("?GetUsage@CD3D12Resource@@UEAAJPEAI@Z"), target_name: Some("public: virtual long __cdecl CD3D12Resource::GetUsage(unsigned int *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA10E8, slot: 10, byte_offset: 80, target_rva: 0x268E0, target_id: Some("?SetEvictionPriority@CD3D12Resource@@UEAAJI@Z"), target_name: Some("public: virtual long __cdecl CD3D12Resource::SetEvictionPriority(unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA10E8, slot: 11, byte_offset: 88, target_rva: 0x267B0, target_id: Some("?GetEvictionPriority@CD3D12Resource@@UEAAJPEAI@Z"), target_name: Some("public: virtual long __cdecl CD3D12Resource::GetEvictionPriority(unsigned int *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA10E8, slot: 12, byte_offset: 96, target_rva: 0x26780, target_id: Some("?CreateSubresourceSurface@CD3D12Resource@@UEAAJIPEAPEAUIDXGISurface2@@@Z"), target_name: Some("public: virtual long __cdecl CD3D12Resource::CreateSubresourceSurface(unsigned int, struct IDXGISurface2* *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA10E8, slot: 13, byte_offset: 104, target_rva: 0x85700, target_id: Some("?CreateSharedHandle@CD3D12Resource@@UEAAJPEBU_SECURITY_ATTRIBUTES@@KPEBGPEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CD3D12Resource::CreateSharedHandle(struct _SECURITY_ATTRIBUTES const *, unsigned long, unsigned short const *, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1158, slot: 0, byte_offset: 0, target_rva: 0x84CA0, target_id: Some("?QueryInterface@?$CUseCountedObject@VCD3D12Resource@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CUseCountedObject<class CD3D12Resource>::QueryInterface(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1158, slot: 1, byte_offset: 8, target_rva: 0x81AA0, target_id: Some("?AddRef@?$CUseCountedObject@VCD3D12Resource@@@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CUseCountedObject<class CD3D12Resource>::AddRef(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1158, slot: 2, byte_offset: 16, target_rva: 0x84DF0, target_id: Some("?Release@?$CUseCountedObject@VCD3D12Resource@@@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CUseCountedObject<class CD3D12Resource>::Release(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1158, slot: 3, byte_offset: 24, target_rva: 0x26940, target_id: Some("?UCAddUse@?$CUseCountedObject@VCD3D12Resource@@@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CUseCountedObject<class CD3D12Resource>::UCAddUse(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1158, slot: 4, byte_offset: 32, target_rva: 0x85340, target_id: Some("?UCReleaseUse@?$CUseCountedObject@VCD3D12Resource@@@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CUseCountedObject<class CD3D12Resource>::UCReleaseUse(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1158, slot: 5, byte_offset: 40, target_rva: 0x26960, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1158, slot: 6, byte_offset: 48, target_rva: 0x26970, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1158, slot: 7, byte_offset: 56, target_rva: 0x852B0, target_id: Some("?UCDestroy@?$CUseCountedObject@VCD3D12Resource@@@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CUseCountedObject<class CD3D12Resource>::UCDestroy(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1158, slot: 8, byte_offset: 64, target_rva: 0x819B0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1158, slot: 9, byte_offset: 72, target_rva: 0x26890, target_id: Some("?LUCCompleteLayerConstruction@?$CUseCountedObject@VCD3D12Resource@@@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl CUseCountedObject<class CD3D12Resource>::LUCCompleteLayerConstruction(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1158, slot: 10, byte_offset: 80, target_rva: 0x26870, target_id: Some("?LUCBeginLayerDestruction@?$CUseCountedObject@VCD3D12Resource@@@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CUseCountedObject<class CD3D12Resource>::LUCBeginLayerDestruction(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1270, slot: 0, byte_offset: 0, target_rva: 0x30800, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1270, slot: 1, byte_offset: 8, target_rva: 0x306C0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1270, slot: 2, byte_offset: 16, target_rva: 0x30880, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1270, slot: 3, byte_offset: 24, target_rva: 0x269A0, target_id: Some("?GetDDIHandle@CD3D12Resource@@UEAAJPEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CD3D12Resource::GetDDIHandle(void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1270, slot: 4, byte_offset: 32, target_rva: 0x267F0, target_id: Some("?GetPrimaryDesc@CD3D12Resource@@UEAAJPEAXPEA_K@Z"), target_name: Some("public: virtual long __cdecl CD3D12Resource::GetPrimaryDesc(void *, uint64_t *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1270, slot: 5, byte_offset: 40, target_rva: 0x26850, target_id: Some("?IsDCOutstanding@CD3D12Resource@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl CD3D12Resource::IsDCOutstanding(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1270, slot: 6, byte_offset: 48, target_rva: 0x26820, target_id: Some("?GetSharedHandleInternal@CD3D12Resource@@UEAAPEAXXZ"), target_name: Some("public: virtual void * __cdecl CD3D12Resource::GetSharedHandleInternal(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1270, slot: 7, byte_offset: 56, target_rva: 0x85760, target_id: Some("?CreateSharedHandleInternal@CD3D12Resource@@UEAAJPEBU_SECURITY_ATTRIBUTES@@KPEBGPEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CD3D12Resource::CreateSharedHandleInternal(struct _SECURITY_ATTRIBUTES const *, unsigned long, unsigned short const *, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1270, slot: 8, byte_offset: 64, target_rva: 0x26900, target_id: Some("?SetSwapChainInternal@CD3D12Resource@@UEAAJPEAUIDXGISwapChainInternal@@@Z"), target_name: Some("public: virtual long __cdecl CD3D12Resource::SetSwapChainInternal(struct IDXGISwapChainInternal *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA12B8, slot: 0, byte_offset: 0, target_rva: 0x307E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA12B8, slot: 1, byte_offset: 8, target_rva: 0x306A0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA12B8, slot: 2, byte_offset: 16, target_rva: 0x30860, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA12B8, slot: 3, byte_offset: 24, target_rva: 0x30920, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA12B8, slot: 4, byte_offset: 32, target_rva: 0x30940, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA12B8, slot: 5, byte_offset: 40, target_rva: 0x307A0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA12B8, slot: 6, byte_offset: 48, target_rva: 0x30780, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA12B8, slot: 7, byte_offset: 56, target_rva: 0x30760, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA12B8, slot: 8, byte_offset: 64, target_rva: 0x857A0, target_id: Some("?GetDesc@CD3D12Resource@@UEAAJPEAUDXGI_SURFACE_DESC@@@Z"), target_name: Some("public: virtual long __cdecl CD3D12Resource::GetDesc(struct DXGI_SURFACE_DESC *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA12B8, slot: 9, byte_offset: 72, target_rva: 0x268B0, target_id: Some("?Map@CD3D12Resource@@UEAAJPEAUDXGI_MAPPED_RECT@@I@Z"), target_name: Some("public: virtual long __cdecl CD3D12Resource::Map(struct DXGI_MAPPED_RECT *, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA12B8, slot: 10, byte_offset: 80, target_rva: 0x26980, target_id: Some("?Unmap@CD3D12Resource@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl CD3D12Resource::Unmap(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1310, slot: 0, byte_offset: 0, target_rva: 0x307C0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1310, slot: 1, byte_offset: 8, target_rva: 0x30680, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1310, slot: 2, byte_offset: 16, target_rva: 0x30840, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1310, slot: 3, byte_offset: 24, target_rva: 0x85950, target_id: Some("?SetPrivateData@CD3D12Resource@@UEAAJAEBU_GUID@@IPEBX@Z"), target_name: Some("public: virtual long __cdecl CD3D12Resource::SetPrivateData(struct _GUID const &, unsigned int, void const *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1310, slot: 4, byte_offset: 32, target_rva: 0x859E0, target_id: Some("?SetPrivateDataInterface@CD3D12Resource@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"), target_name: Some("public: virtual long __cdecl CD3D12Resource::SetPrivateDataInterface(struct _GUID const &, struct IUnknown const *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1310, slot: 5, byte_offset: 40, target_rva: 0x858A0, target_id: Some("?GetPrivateData@CD3D12Resource@@UEAAJAEBU_GUID@@PEAIPEAX@Z"), target_name: Some("public: virtual long __cdecl CD3D12Resource::GetPrivateData(struct _GUID const &, unsigned int *, void *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1310, slot: 6, byte_offset: 48, target_rva: 0x85850, target_id: Some("?GetParent@CD3D12Resource@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CD3D12Resource::GetParent(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1310, slot: 7, byte_offset: 56, target_rva: 0x85820, target_id: Some("?GetDevice@CD3D12Resource@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CD3D12Resource::GetDevice(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1310, slot: 8, byte_offset: 64, target_rva: 0x26800, target_id: Some("?GetSharedHandle@CD3D12Resource@@UEAAJPEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CD3D12Resource::GetSharedHandle(void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1310, slot: 9, byte_offset: 72, target_rva: 0x26830, target_id: Some("?GetUsage@CD3D12Resource@@UEAAJPEAI@Z"), target_name: Some("public: virtual long __cdecl CD3D12Resource::GetUsage(unsigned int *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1310, slot: 10, byte_offset: 80, target_rva: 0x268E0, target_id: Some("?SetEvictionPriority@CD3D12Resource@@UEAAJI@Z"), target_name: Some("public: virtual long __cdecl CD3D12Resource::SetEvictionPriority(unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1310, slot: 11, byte_offset: 88, target_rva: 0x267B0, target_id: Some("?GetEvictionPriority@CD3D12Resource@@UEAAJPEAI@Z"), target_name: Some("public: virtual long __cdecl CD3D12Resource::GetEvictionPriority(unsigned int *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1310, slot: 12, byte_offset: 96, target_rva: 0x26780, target_id: Some("?CreateSubresourceSurface@CD3D12Resource@@UEAAJIPEAPEAUIDXGISurface2@@@Z"), target_name: Some("public: virtual long __cdecl CD3D12Resource::CreateSubresourceSurface(unsigned int, struct IDXGISurface2* *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1310, slot: 13, byte_offset: 104, target_rva: 0x85700, target_id: Some("?CreateSharedHandle@CD3D12Resource@@UEAAJPEBU_SECURITY_ATTRIBUTES@@KPEBGPEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CD3D12Resource::CreateSharedHandle(struct _SECURITY_ATTRIBUTES const *, unsigned long, unsigned short const *, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1380, slot: 0, byte_offset: 0, target_rva: 0x84CA0, target_id: Some("?QueryInterface@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CDelegatingUseCountedObject<class CD3D12Resource>::QueryInterface(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1380, slot: 1, byte_offset: 8, target_rva: 0x81A30, target_id: Some("?AddRef@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CDelegatingUseCountedObject<class CD3D12Resource>::AddRef(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1380, slot: 2, byte_offset: 16, target_rva: 0x84CE0, target_id: Some("?Release@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CDelegatingUseCountedObject<class CD3D12Resource>::Release(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1380, slot: 3, byte_offset: 24, target_rva: 0x85240, target_id: Some("?UCAddUse@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CDelegatingUseCountedObject<class CD3D12Resource>::UCAddUse(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1380, slot: 4, byte_offset: 32, target_rva: 0x852D0, target_id: Some("?UCReleaseUse@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CDelegatingUseCountedObject<class CD3D12Resource>::UCReleaseUse(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1380, slot: 5, byte_offset: 40, target_rva: 0x26960, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1380, slot: 6, byte_offset: 48, target_rva: 0x26970, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1380, slot: 7, byte_offset: 56, target_rva: 0x85270, target_id: Some("?UCDestroy@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CDelegatingUseCountedObject<class CD3D12Resource>::UCDestroy(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1380, slot: 8, byte_offset: 64, target_rva: 0x81930, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1380, slot: 9, byte_offset: 72, target_rva: 0x26880, target_id: Some("?LUCCompleteLayerConstruction@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl CDelegatingUseCountedObject<class CD3D12Resource>::LUCCompleteLayerConstruction(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1380, slot: 10, byte_offset: 80, target_rva: 0x26860, target_id: Some("?LUCBeginLayerDestruction@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CDelegatingUseCountedObject<class CD3D12Resource>::LUCBeginLayerDestruction(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA13D8, slot: 0, byte_offset: 0, target_rva: 0x2BC20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA13D8, slot: 1, byte_offset: 8, target_rva: 0x2BC20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA13D8, slot: 2, byte_offset: 16, target_rva: 0x2BC20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA13D8, slot: 3, byte_offset: 24, target_rva: 0x267D0, target_id: Some("?GetLUID@CD3D12Device@@UEAA?AU_LUID@@XZ"), target_name: Some("public: virtual struct _LUID __cdecl CD3D12Device::GetLUID(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA13D8, slot: 4, byte_offset: 32, target_rva: 0x83970, target_id: Some("?GetSwapChainObject@CD3D12Device@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CD3D12Device::GetSwapChainObject(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA13D8, slot: 5, byte_offset: 40, target_rva: 0x83610, target_id: Some("?GetCurrentResourceAndCommandQueue@CD3D12Device@@UEAAJAEBU_GUID@@PEAPEAX01@Z"), target_name: Some("public: virtual long __cdecl CD3D12Device::GetCurrentResourceAndCommandQueue(struct _GUID const &, void * *, struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA13D8, slot: 6, byte_offset: 48, target_rva: 0x83E80, target_id: Some("?InsertImplicitSync@CD3D12Device@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl CD3D12Device::InsertImplicitSync(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1410, slot: 0, byte_offset: 0, target_rva: 0x2BC20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1410, slot: 1, byte_offset: 8, target_rva: 0x2BC20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1410, slot: 2, byte_offset: 16, target_rva: 0x2BC20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1410, slot: 3, byte_offset: 24, target_rva: 0x840A0, target_id: Some("?LifetimeStateUpdated@CD3D12Device@@UEAAXW4D3D12_LIFETIME_STATE@@@Z"), target_name: Some("public: virtual void __cdecl CD3D12Device::LifetimeStateUpdated(enum D3D12_LIFETIME_STATE)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1430, slot: 0, byte_offset: 0, target_rva: 0x2BC20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1430, slot: 1, byte_offset: 8, target_rva: 0x2BC20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1430, slot: 2, byte_offset: 16, target_rva: 0x2BC20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1430, slot: 3, byte_offset: 24, target_rva: 0x844C0, target_id: Some("?Present@CD3D12Device@@UEAAJPEBUDXGI_PRESENTSURFACE@@IPEAUIDXGIResource@@PEAXIIPEAI@Z"), target_name: Some("public: virtual long __cdecl CD3D12Device::Present(struct DXGI_PRESENTSURFACE const *, unsigned int, struct IDXGIResource *, void *, unsigned int, unsigned int, unsigned int *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1430, slot: 4, byte_offset: 32, target_rva: 0x266C0, target_id: Some("?RotateResourceIdentities@CD3D12Device@@UEAAJPEAUIDXGIResource@@PEBQEAU2@I@Z"), target_name: Some("public: virtual long __cdecl CD3D12Device::RotateResourceIdentities(struct IDXGIResource *, struct IDXGIResource * const *, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1430, slot: 5, byte_offset: 40, target_rva: 0x26650, target_id: Some("?GetContextResolver@CD3D12Device@@UEAAJPEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CD3D12Device::GetContextResolver(void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1430, slot: 6, byte_offset: 48, target_rva: 0x82600, target_id: Some("?CreateSurfaceInternal@CD3D12Device@@UEAAJPEAUIDXGISwapChainInternal@@PEAUIUseCounted2@@PEAXPEBUDXGI_SURFACE_DESC@@IIII2PEAPEAUIDXGIResource@@@Z"), target_name: Some("public: virtual long __cdecl CD3D12Device::CreateSurfaceInternal(struct IDXGISwapChainInternal *, struct IUseCounted2*, void *, struct DXGI_SURFACE_DESC const *, unsigned int, unsigned int, unsigned int, unsigned int, void *, struct IDXGIResource * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1430, slot: 7, byte_offset: 56, target_rva: 0x81B80, target_id: Some("?Blt@CD3D12Device@@UEAAJPEAUIDXGIResource@@PEBUtagRECT@@1I01PEBUSUBRESOURCE_BLT_MAP@@_KII@Z"), target_name: Some("public: virtual long __cdecl CD3D12Device::Blt(struct IDXGIResource *, struct tagRECT const *, struct tagRECT const *, unsigned int, struct IDXGIResource *, struct tagRECT const *, struct SUBRESOURCE_BLT_MAP const *, uint64_t, unsigned int, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1430, slot: 8, byte_offset: 64, target_rva: 0x268D0, target_id: Some("?SetDisplayMode@CD3D12Device@@UEAAJPEAUIDXGIResource@@@Z"), target_name: Some("public: virtual long __cdecl CD3D12Device::SetDisplayMode(struct IDXGIResource *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1430, slot: 9, byte_offset: 72, target_rva: 0x838D0, target_id: Some("?GetGammaCaps@CD3D12Device@@UEAAJPEAUDXGI_GAMMA_CONTROL_CAPABILITIES@@@Z"), target_name: Some("public: virtual long __cdecl CD3D12Device::GetGammaCaps(struct DXGI_GAMMA_CONTROL_CAPABILITIES *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1430, slot: 10, byte_offset: 80, target_rva: 0x843D0, target_id: Some("?OpenSharedResource@CD3D12Device@@UEAAJPEAXHAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CD3D12Device::OpenSharedResource(void *, int, struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1430, slot: 11, byte_offset: 88, target_rva: 0x83FB0, target_id: Some("?IsValidScanoutFormat@CD3D12Device@@UEAAJW4DXGI_FORMAT@@@Z"), target_name: Some("public: virtual long __cdecl CD3D12Device::IsValidScanoutFormat(enum DXGI_FORMAT)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1430, slot: 12, byte_offset: 96, target_rva: 0x26640, target_id: Some("?FlushDeletion@CD3D12Device@@UEAAXPEAUIDXGIResource@@PEBQEAU2@IW4DXGI_INTERNAL_FLUSH_DELETION_REASON@@@Z"), target_name: Some("public: virtual void __cdecl CD3D12Device::FlushDeletion(struct IDXGIResource *, struct IDXGIResource * const *, unsigned int, enum DXGI_INTERNAL_FLUSH_DELETION_REASON)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1430, slot: 13, byte_offset: 104, target_rva: 0x835D0, target_id: Some("?GetContentProtection@CD3D12Device@@UEAA?AUDXGI_INTERNAL_CONTENT_PROTECTION@@XZ"), target_name: Some("public: virtual struct DXGI_INTERNAL_CONTENT_PROTECTION __cdecl CD3D12Device::GetContentProtection(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1430, slot: 14, byte_offset: 112, target_rva: 0x83210, target_id: Some("?Flush@CD3D12Device@@UEAAHI@Z"), target_name: Some("public: virtual int __cdecl CD3D12Device::Flush(unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1430, slot: 15, byte_offset: 120, target_rva: 0x819F0, target_id: Some("?AcquireResource@CD3D12Device@@UEAAXPEAUIDXGIResource@@@Z"), target_name: Some("public: virtual void __cdecl CD3D12Device::AcquireResource(struct IDXGIResource *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1430, slot: 16, byte_offset: 128, target_rva: 0x268C0, target_id: Some("?ReleaseResource@CD3D12Device@@UEAAXPEAUIDXGIResource@@@Z"), target_name: Some("public: virtual void __cdecl CD3D12Device::ReleaseResource(struct IDXGIResource *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1430, slot: 17, byte_offset: 136, target_rva: 0x83350, target_id: Some("?GetCaps@CD3D12Device@@UEAA?AUDXGI_INTERNAL_DEVICE_CAPS@@XZ"), target_name: Some("public: virtual struct DXGI_INTERNAL_DEVICE_CAPS __cdecl CD3D12Device::GetCaps(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1430, slot: 18, byte_offset: 144, target_rva: 0x83740, target_id: Some("?GetDesc@CD3D12Device@@UEAAJPEAUIDXGIResource@@PEAUDXGI_SURFACE_DESC@@PEAI@Z"), target_name: Some("public: virtual long __cdecl CD3D12Device::GetDesc(struct IDXGIResource *, struct DXGI_SURFACE_DESC *, unsigned int *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1430, slot: 19, byte_offset: 152, target_rva: 0x26690, target_id: Some("?Map@CD3D12Device@@UEAAJPEAUIDXGIResource@@IPEAUDXGI_MAPPED_RECT@@I@Z"), target_name: Some("public: virtual long __cdecl CD3D12Device::Map(struct IDXGIResource *, unsigned int, struct DXGI_MAPPED_RECT *, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1430, slot: 20, byte_offset: 160, target_rva: 0x266F0, target_id: Some("?Unmap@CD3D12Device@@UEAAXPEAUIDXGIResource@@I@Z"), target_name: Some("public: virtual void __cdecl CD3D12Device::Unmap(struct IDXGIResource *, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1430, slot: 21, byte_offset: 168, target_rva: 0x81F00, target_id: Some("?CheckDirectFlipSupport@CD3D12Device@@UEAAJIPEAUIDXGIResource@@0PEAH@Z"), target_name: Some("public: virtual long __cdecl CD3D12Device::CheckDirectFlipSupport(unsigned int, struct IDXGIResource *, struct IDXGIResource *, int *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1430, slot: 22, byte_offset: 176, target_rva: 0x837F0, target_id: Some("?GetDeviceRemovedReason@CD3D12Device@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl CD3D12Device::GetDeviceRemovedReason(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1430, slot: 23, byte_offset: 184, target_rva: 0x83820, target_id: Some("?GetFlipExSemaphoreHandle@CD3D12Device@@UEAAPEAXXZ"), target_name: Some("public: virtual void * __cdecl CD3D12Device::GetFlipExSemaphoreHandle(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1430, slot: 24, byte_offset: 192, target_rva: 0x26990, target_id: Some("?ValidateGetDisplaySurfaceDataDest@CD3D12Device@@UEAAJPEAUIDXGIDebugProducer@@W4DXGI_GETDISPLAYSURFACEDATA_VERSION@@PEAUIDXGIResource@@@Z"), target_name: Some("public: virtual long __cdecl CD3D12Device::ValidateGetDisplaySurfaceDataDest(struct IDXGIDebugProducer *, enum DXGI_GETDISPLAYSURFACEDATA_VERSION, struct IDXGIResource *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1430, slot: 25, byte_offset: 200, target_rva: 0x82F40, target_id: Some("?EnsureChildDevice@CD3D12Device@@UEAAJPEAUIDXGIAdapter@@W4DXGI_INTERNAL_CHILD_DEVICE_TYPE@@@Z"), target_name: Some("public: virtual long __cdecl CD3D12Device::EnsureChildDevice(struct IDXGIAdapter *, enum DXGI_INTERNAL_CHILD_DEVICE_TYPE)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1430, slot: 26, byte_offset: 208, target_rva: 0x26790, target_id: Some("?GetChildDevice@CD3D12Device@@UEAAPEAUIDXGIDeviceInternal3@@W4DXGI_INTERNAL_CHILD_DEVICE_TYPE@@@Z"), target_name: Some("public: virtual struct IDXGIDeviceInternal3* __cdecl CD3D12Device::GetChildDevice(enum DXGI_INTERNAL_CHILD_DEVICE_TYPE)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1430, slot: 27, byte_offset: 216, target_rva: 0x83910, target_id: Some("?GetMultiplaneOverlayCaps@CD3D12Device@@UEAAJIPEAUDXGI_MULTIPLANE_OVERLAY_CAPS@@PEAH@Z"), target_name: Some("public: virtual long __cdecl CD3D12Device::GetMultiplaneOverlayCaps(unsigned int, struct DXGI_MULTIPLANE_OVERLAY_CAPS *, int *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1430, slot: 28, byte_offset: 224, target_rva: 0x83950, target_id: Some("?GetMultiplaneOverlayGroupCaps@CD3D12Device@@UEAAJIIPEAUDXGI_INTERNAL_MULTIPLANE_OVERLAY_GROUP_CAPS@@@Z"), target_name: Some("public: virtual long __cdecl CD3D12Device::GetMultiplaneOverlayGroupCaps(unsigned int, unsigned int, struct DXGI_INTERNAL_MULTIPLANE_OVERLAY_GROUP_CAPS *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1430, slot: 29, byte_offset: 232, target_rva: 0x26610, target_id: Some("?CheckMultiplaneOverlaySupport@CD3D12Device@@UEAAJPEAUIDXGIResource@@IPEBUDXGI_CHECK_MULTIPLANEOVERLAYSUPPORT_PLANE_INFO@@PEAH2PEAX@Z"), target_name: Some("public: virtual long __cdecl CD3D12Device::CheckMultiplaneOverlaySupport(struct IDXGIResource *, unsigned int, struct DXGI_CHECK_MULTIPLANEOVERLAYSUPPORT_PLANE_INFO const *, int *, int *, void *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1430, slot: 30, byte_offset: 240, target_rva: 0x266A0, target_id: Some("?PresentMultiplaneOverlay@CD3D12Device@@UEAAJPEAUIDXGIResource@@IPEBU_DXGI_PRESENT_MULTIPLANE_OVERLAY@@PEAX@Z"), target_name: Some("public: virtual long __cdecl CD3D12Device::PresentMultiplaneOverlay(struct IDXGIResource *, unsigned int, struct _DXGI_PRESENT_MULTIPLANE_OVERLAY const *, void *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1430, slot: 31, byte_offset: 248, target_rva: 0x842D0, target_id: Some("?OpenSharedResource1@CD3D12Device@@UEAAJPEAXAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CD3D12Device::OpenSharedResource1(void *, struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1430, slot: 32, byte_offset: 256, target_rva: 0x26760, target_id: Some("?CheckPresentDurationSupport@CD3D12Device@@UEAAJIIPEAI0@Z"), target_name: Some("public: virtual long __cdecl CD3D12Device::CheckPresentDurationSupport(unsigned int, unsigned int, unsigned int *, unsigned int *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1430, slot: 33, byte_offset: 264, target_rva: 0x84ED0, target_id: Some("?RemoveDevice@CD3D12Device@@UEAAXJ@Z"), target_name: Some("public: virtual void __cdecl CD3D12Device::RemoveDevice(long)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1430, slot: 34, byte_offset: 272, target_rva: 0x268F0, target_id: Some("?SetMarkerIfRenderInstrumentationEnabled@CD3D12Device@@UEAAXW4DXGI_INTERNAL_MARKER_OP@@@Z"), target_name: Some("public: virtual void __cdecl CD3D12Device::SetMarkerIfRenderInstrumentationEnabled(enum DXGI_INTERNAL_MARKER_OP)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1430, slot: 35, byte_offset: 280, target_rva: 0x268A0, target_id: Some("?LogDroppedAPICallIfEnabled@CD3D12Device@@UEAAXW4DXGI_INTERNAL_MARKER_OP@@@Z"), target_name: Some("public: virtual void __cdecl CD3D12Device::LogDroppedAPICallIfEnabled(enum DXGI_INTERNAL_MARKER_OP)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1430, slot: 36, byte_offset: 288, target_rva: 0x82ED0, target_id: Some("?DriverSupportsOverlays@CD3D12Device@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl CD3D12Device::DriverSupportsOverlays(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1430, slot: 37, byte_offset: 296, target_rva: 0x26630, target_id: Some("?DeviceCompletedHWNDFullscreenTransition@CD3D12Device@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CD3D12Device::DeviceCompletedHWNDFullscreenTransition(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1430, slot: 38, byte_offset: 304, target_rva: 0x266D0, target_id: Some("?SetHardwareProtection@CD3D12Device@@UEAAJPEAUIDXGIResource@@H@Z"), target_name: Some("public: virtual long __cdecl CD3D12Device::SetHardwareProtection(struct IDXGIResource *, int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1430, slot: 39, byte_offset: 312, target_rva: 0x265D0, target_id: Some("?CheckCompositionColorSpaceSupport@CD3D12Device@@UEAAXW4DXGI_FORMAT@@W4DXGI_COLOR_SPACE_TYPE@@01PEAH@Z"), target_name: Some("public: virtual void __cdecl CD3D12Device::CheckCompositionColorSpaceSupport(enum DXGI_FORMAT, enum DXGI_COLOR_SPACE_TYPE, enum DXGI_FORMAT, enum DXGI_COLOR_SPACE_TYPE, int *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1430, slot: 40, byte_offset: 320, target_rva: 0x265F0, target_id: Some("?CheckMultiPlaneOverlayColorSpaceSupport@CD3D12Device@@UEAAXIW4DXGI_FORMAT@@W4DXGI_COLOR_SPACE_TYPE@@PEAH@Z"), target_name: Some("public: virtual void __cdecl CD3D12Device::CheckMultiPlaneOverlayColorSpaceSupport(unsigned int, enum DXGI_FORMAT, enum DXGI_COLOR_SPACE_TYPE, int *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1430, slot: 41, byte_offset: 328, target_rva: 0x84030, target_id: Some("?IsXBOX@CD3D12Device@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl CD3D12Device::IsXBOX(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1430, slot: 42, byte_offset: 336, target_rva: 0x26660, target_id: Some("?GetHardwareProtectionCaps@CD3D12Device@@UEAAXPEAH0@Z"), target_name: Some("public: virtual void __cdecl CD3D12Device::GetHardwareProtectionCaps(int *, int *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1430, slot: 43, byte_offset: 344, target_rva: 0x266E0, target_id: Some("?SetTransitionalPrimaryResource@CD3D12Device@@UEAAXPEAUIDXGIResource@@@Z"), target_name: Some("public: virtual void __cdecl CD3D12Device::SetTransitionalPrimaryResource(struct IDXGIResource *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1430, slot: 44, byte_offset: 352, target_rva: 0x79F90, target_id: Some("?ResolveSharedResource@CD3D12Device@@UEAAXPEAUIDXGIResource@@@Z"), target_name: Some("public: virtual void __cdecl CD3D12Device::ResolveSharedResource(struct IDXGIResource *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1430, slot: 45, byte_offset: 360, target_rva: 0x26680, target_id: Some("?IsMaximumFrameLatencyReached@CD3D12Device@@UEAAHI@Z"), target_name: Some("public: virtual int __cdecl CD3D12Device::IsMaximumFrameLatencyReached(unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1430, slot: 46, byte_offset: 368, target_rva: 0x822A0, target_id: Some("?CreateFence@CD3D12Device@@UEAAJ_KIPEAPEAUIDXGIFenceInternal@@@Z"), target_name: Some("public: virtual long __cdecl CD3D12Device::CreateFence(uint64_t, unsigned int, struct IDXGIFenceInternal * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1430, slot: 47, byte_offset: 376, target_rva: 0x841E0, target_id: Some("?OpenFence@CD3D12Device@@UEAAJPEAXPEAPEAUIDXGIFenceInternal@@@Z"), target_name: Some("public: virtual long __cdecl CD3D12Device::OpenFence(void *, struct IDXGIFenceInternal * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1430, slot: 48, byte_offset: 384, target_rva: 0x85380, target_id: Some("?WaitForFence@CD3D12Device@@UEAAJPEAUIDXGIFenceInternal@@_KI@Z"), target_name: Some("public: virtual long __cdecl CD3D12Device::WaitForFence(struct IDXGIFenceInternal *, uint64_t, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1430, slot: 49, byte_offset: 392, target_rva: 0x851E0, target_id: Some("?SetPresentPostSignal@CD3D12Device@@UEAAXPEAUIDXGIFenceInternal@@_KH@Z"), target_name: Some("public: virtual void __cdecl CD3D12Device::SetPresentPostSignal(struct IDXGIFenceInternal *, uint64_t, int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1430, slot: 50, byte_offset: 400, target_rva: 0x266B0, target_id: Some("?QueryScanoutCaps@CD3D12Device@@UEAAJPEAUIDXGIResource@@IIIPEAW4DXGI_INTERNAL_SCANOUT_FLAGS@@@Z"), target_name: Some("public: virtual long __cdecl CD3D12Device::QueryScanoutCaps(struct IDXGIResource *, unsigned int, unsigned int, unsigned int, enum DXGI_INTERNAL_SCANOUT_FLAGS *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA15C8, slot: 0, byte_offset: 0, target_rva: 0x2BC20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA15C8, slot: 1, byte_offset: 8, target_rva: 0x2BC20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA15C8, slot: 2, byte_offset: 16, target_rva: 0x2BC20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA15C8, slot: 3, byte_offset: 24, target_rva: 0x269A0, target_id: Some("?GetDDIHandle@CD3D12Resource@@UEAAJPEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CD3D12Resource::GetDDIHandle(void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA15C8, slot: 4, byte_offset: 32, target_rva: 0x267F0, target_id: Some("?GetPrimaryDesc@CD3D12Resource@@UEAAJPEAXPEA_K@Z"), target_name: Some("public: virtual long __cdecl CD3D12Resource::GetPrimaryDesc(void *, uint64_t *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA15C8, slot: 5, byte_offset: 40, target_rva: 0x26850, target_id: Some("?IsDCOutstanding@CD3D12Resource@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl CD3D12Resource::IsDCOutstanding(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA15C8, slot: 6, byte_offset: 48, target_rva: 0x26820, target_id: Some("?GetSharedHandleInternal@CD3D12Resource@@UEAAPEAXXZ"), target_name: Some("public: virtual void * __cdecl CD3D12Resource::GetSharedHandleInternal(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA15C8, slot: 7, byte_offset: 56, target_rva: 0x85760, target_id: Some("?CreateSharedHandleInternal@CD3D12Resource@@UEAAJPEBU_SECURITY_ATTRIBUTES@@KPEBGPEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CD3D12Resource::CreateSharedHandleInternal(struct _SECURITY_ATTRIBUTES const *, unsigned long, unsigned short const *, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA15C8, slot: 8, byte_offset: 64, target_rva: 0x26900, target_id: Some("?SetSwapChainInternal@CD3D12Resource@@UEAAJPEAUIDXGISwapChainInternal@@@Z"), target_name: Some("public: virtual long __cdecl CD3D12Resource::SetSwapChainInternal(struct IDXGISwapChainInternal *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1610, slot: 0, byte_offset: 0, target_rva: 0x2BC20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1610, slot: 1, byte_offset: 8, target_rva: 0x2BC20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1610, slot: 2, byte_offset: 16, target_rva: 0x2BC20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1610, slot: 3, byte_offset: 24, target_rva: 0x30920, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1610, slot: 4, byte_offset: 32, target_rva: 0x30940, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1610, slot: 5, byte_offset: 40, target_rva: 0x307A0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1610, slot: 6, byte_offset: 48, target_rva: 0x30780, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1610, slot: 7, byte_offset: 56, target_rva: 0x30760, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1610, slot: 8, byte_offset: 64, target_rva: 0x857A0, target_id: Some("?GetDesc@CD3D12Resource@@UEAAJPEAUDXGI_SURFACE_DESC@@@Z"), target_name: Some("public: virtual long __cdecl CD3D12Resource::GetDesc(struct DXGI_SURFACE_DESC *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1610, slot: 9, byte_offset: 72, target_rva: 0x268B0, target_id: Some("?Map@CD3D12Resource@@UEAAJPEAUDXGI_MAPPED_RECT@@I@Z"), target_name: Some("public: virtual long __cdecl CD3D12Resource::Map(struct DXGI_MAPPED_RECT *, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1610, slot: 10, byte_offset: 80, target_rva: 0x26980, target_id: Some("?Unmap@CD3D12Resource@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl CD3D12Resource::Unmap(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1668, slot: 0, byte_offset: 0, target_rva: 0x2BC20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1668, slot: 1, byte_offset: 8, target_rva: 0x2BC20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1668, slot: 2, byte_offset: 16, target_rva: 0x2BC20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1668, slot: 3, byte_offset: 24, target_rva: 0x85950, target_id: Some("?SetPrivateData@CD3D12Resource@@UEAAJAEBU_GUID@@IPEBX@Z"), target_name: Some("public: virtual long __cdecl CD3D12Resource::SetPrivateData(struct _GUID const &, unsigned int, void const *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1668, slot: 4, byte_offset: 32, target_rva: 0x859E0, target_id: Some("?SetPrivateDataInterface@CD3D12Resource@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"), target_name: Some("public: virtual long __cdecl CD3D12Resource::SetPrivateDataInterface(struct _GUID const &, struct IUnknown const *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1668, slot: 5, byte_offset: 40, target_rva: 0x858A0, target_id: Some("?GetPrivateData@CD3D12Resource@@UEAAJAEBU_GUID@@PEAIPEAX@Z"), target_name: Some("public: virtual long __cdecl CD3D12Resource::GetPrivateData(struct _GUID const &, unsigned int *, void *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1668, slot: 6, byte_offset: 48, target_rva: 0x85850, target_id: Some("?GetParent@CD3D12Resource@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CD3D12Resource::GetParent(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1668, slot: 7, byte_offset: 56, target_rva: 0x85820, target_id: Some("?GetDevice@CD3D12Resource@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CD3D12Resource::GetDevice(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1668, slot: 8, byte_offset: 64, target_rva: 0x26800, target_id: Some("?GetSharedHandle@CD3D12Resource@@UEAAJPEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CD3D12Resource::GetSharedHandle(void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1668, slot: 9, byte_offset: 72, target_rva: 0x26830, target_id: Some("?GetUsage@CD3D12Resource@@UEAAJPEAI@Z"), target_name: Some("public: virtual long __cdecl CD3D12Resource::GetUsage(unsigned int *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1668, slot: 10, byte_offset: 80, target_rva: 0x268E0, target_id: Some("?SetEvictionPriority@CD3D12Resource@@UEAAJI@Z"), target_name: Some("public: virtual long __cdecl CD3D12Resource::SetEvictionPriority(unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1668, slot: 11, byte_offset: 88, target_rva: 0x267B0, target_id: Some("?GetEvictionPriority@CD3D12Resource@@UEAAJPEAI@Z"), target_name: Some("public: virtual long __cdecl CD3D12Resource::GetEvictionPriority(unsigned int *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1668, slot: 12, byte_offset: 96, target_rva: 0x26780, target_id: Some("?CreateSubresourceSurface@CD3D12Resource@@UEAAJIPEAPEAUIDXGISurface2@@@Z"), target_name: Some("public: virtual long __cdecl CD3D12Resource::CreateSubresourceSurface(unsigned int, struct IDXGISurface2* *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1668, slot: 13, byte_offset: 104, target_rva: 0x85700, target_id: Some("?CreateSharedHandle@CD3D12Resource@@UEAAJPEBU_SECURITY_ATTRIBUTES@@KPEBGPEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CD3D12Resource::CreateSharedHandle(struct _SECURITY_ATTRIBUTES const *, unsigned long, unsigned short const *, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA16D8, slot: 0, byte_offset: 0, target_rva: 0x2BC20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA16D8, slot: 1, byte_offset: 8, target_rva: 0x2BC20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA16D8, slot: 2, byte_offset: 16, target_rva: 0x2BC20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA16D8, slot: 3, byte_offset: 24, target_rva: 0x2BC20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA16D8, slot: 4, byte_offset: 32, target_rva: 0x2BC20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA16D8, slot: 5, byte_offset: 40, target_rva: 0x26960, target_id: Some("?UCBreakCyclicReferences@CD3D12Fence@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CD3D12Fence::UCBreakCyclicReferences(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA16D8, slot: 6, byte_offset: 48, target_rva: 0x26970, target_id: Some("?UCEstablishCyclicReferences@CD3D12Fence@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CD3D12Fence::UCEstablishCyclicReferences(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA16D8, slot: 7, byte_offset: 56, target_rva: 0x2BC20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1718, slot: 0, byte_offset: 0, target_rva: 0x2BC20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1718, slot: 1, byte_offset: 8, target_rva: 0x2BC20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1718, slot: 2, byte_offset: 16, target_rva: 0x2BC20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1718, slot: 3, byte_offset: 24, target_rva: 0x85A30, target_id: Some("?CreateSharedHandle@CD3D12Fence@@UEAAJPEBU_SECURITY_ATTRIBUTES@@KPEBGPEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CD3D12Fence::CreateSharedHandle(struct _SECURITY_ATTRIBUTES const *, unsigned long, unsigned short const *, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1718, slot: 4, byte_offset: 32, target_rva: 0x26910, target_id: Some("?SetVSyncInterruptControlData@CD3D12Fence@@UEAAJU_LUID@@@Z"), target_name: Some("public: virtual long __cdecl CD3D12Fence::SetVSyncInterruptControlData(struct _LUID)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1740, slot: 0, byte_offset: 0, target_rva: 0x8BE50, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1748, slot: 0, byte_offset: 0, target_rva: 0x8BE90, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1748, slot: 1, byte_offset: 8, target_rva: 0x907F0, target_id: Some("?Initialize@CHDRConverterDx11@@UEAAJ_NPEAUIUnknown@@PEAUID3D12CommandQueue@@AEBW4DXGI_FORMAT@@3I_KPEBE45@Z"), target_name: Some("public: virtual long __cdecl CHDRConverterDx11::Initialize(bool, struct IUnknown *, struct ID3D12CommandQueue *, enum DXGI_FORMAT const &, enum DXGI_FORMAT const &, unsigned int, uint64_t, unsigned char const *, uint64_t, unsigned char const *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1748, slot: 2, byte_offset: 16, target_rva: 0x90630, target_id: Some("?Convert@CHDRConverterDx11@@UEAAJPEAUID3D12CommandQueue@@PEAUIDXGIResource@@II1@Z"), target_name: Some("public: virtual long __cdecl CHDRConverterDx11::Convert(struct ID3D12CommandQueue *, struct IDXGIResource *, unsigned int, unsigned int, struct IDXGIResource *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1748, slot: 3, byte_offset: 24, target_rva: 0x91690, target_id: Some("?UpdateHDRConvertCB@CHDRConverterDx11@@UEAAJ_NPEBUHDRConvertCb@@@Z"), target_name: Some("public: virtual long __cdecl CHDRConverterDx11::UpdateHDRConvertCB(bool, struct HDRConvertCb const *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1748, slot: 4, byte_offset: 32, target_rva: 0x91730, target_id: Some("?WaitForAll@CHDRConverterDx11@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl CHDRConverterDx11::WaitForAll(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1748, slot: 5, byte_offset: 40, target_rva: 0x90440, target_id: Some("?Cleanup@CHDRConverterDx11@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CHDRConverterDx11::Cleanup(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1778, slot: 0, byte_offset: 0, target_rva: 0x8BED0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1778, slot: 1, byte_offset: 8, target_rva: 0x8EC70, target_id: Some("?Initialize@CHDRConverterDx12@@UEAAJ_NPEAUIUnknown@@PEAUID3D12CommandQueue@@AEBW4DXGI_FORMAT@@3I_KPEBE45@Z"), target_name: Some("public: virtual long __cdecl CHDRConverterDx12::Initialize(bool, struct IUnknown *, struct ID3D12CommandQueue *, enum DXGI_FORMAT const &, enum DXGI_FORMAT const &, unsigned int, uint64_t, unsigned char const *, uint64_t, unsigned char const *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1778, slot: 2, byte_offset: 16, target_rva: 0x8DC20, target_id: Some("?Convert@CHDRConverterDx12@@UEAAJPEAUID3D12CommandQueue@@PEAUIDXGIResource@@II1@Z"), target_name: Some("public: virtual long __cdecl CHDRConverterDx12::Convert(struct ID3D12CommandQueue *, struct IDXGIResource *, unsigned int, unsigned int, struct IDXGIResource *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1778, slot: 3, byte_offset: 24, target_rva: 0x8FDB0, target_id: Some("?UpdateHDRConvertCB@CHDRConverterDx12@@UEAAJ_NPEBUHDRConvertCb@@@Z"), target_name: Some("public: virtual long __cdecl CHDRConverterDx12::UpdateHDRConvertCB(bool, struct HDRConvertCb const *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1778, slot: 4, byte_offset: 32, target_rva: 0x8FEA0, target_id: Some("?WaitForAll@CHDRConverterDx12@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl CHDRConverterDx12::WaitForAll(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA1778, slot: 5, byte_offset: 40, target_rva: 0x8DA20, target_id: Some("?Cleanup@CHDRConverterDx12@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CHDRConverterDx12::Cleanup(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA17A8, slot: 0, byte_offset: 0, target_rva: 0x8D280, target_id: Some("?QueryInterface@CHDRConverter@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CHDRConverter::QueryInterface(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA17A8, slot: 1, byte_offset: 8, target_rva: 0x269C0, target_id: Some("?AddRef@CHDRConverter@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CHDRConverter::AddRef(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA17A8, slot: 2, byte_offset: 16, target_rva: 0x8D3F0, target_id: Some("?Release@CHDRConverter@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CHDRConverter::Release(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA17A8, slot: 3, byte_offset: 24, target_rva: 0x8BF90, target_id: Some("?CheckSupport@CHDRConverter@@UEAAJAEAU_LUID@@IPEAUIUnknown@@AEBW4DXGI_FORMAT@@AEBW4DXGI_COLOR_SPACE_TYPE@@AEAW44@AEAW45@@Z"), target_name: Some("public: virtual long __cdecl CHDRConverter::CheckSupport(struct _LUID &, unsigned int, struct IUnknown *, enum DXGI_FORMAT const &, enum DXGI_COLOR_SPACE_TYPE const &, enum DXGI_FORMAT &, enum DXGI_COLOR_SPACE_TYPE &)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA17A8, slot: 4, byte_offset: 32, target_rva: 0x8C970, target_id: Some("?Initialize@CHDRConverter@@UEAAJPEAUIUnknown@@PEAUID3D12CommandQueue@@AEBW4DXGI_FORMAT@@2I@Z"), target_name: Some("public: virtual long __cdecl CHDRConverter::Initialize(struct IUnknown *, struct ID3D12CommandQueue *, enum DXGI_FORMAT const &, enum DXGI_FORMAT const &, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA17A8, slot: 5, byte_offset: 40, target_rva: 0x8C2B0, target_id: Some("?Convert@CHDRConverter@@UEAAJPEAUIUnknown@@PEAUID3D12CommandQueue@@PEAUIDXGIResource@@II2@Z"), target_name: Some("public: virtual long __cdecl CHDRConverter::Convert(struct IUnknown *, struct ID3D12CommandQueue *, struct IDXGIResource *, unsigned int, unsigned int, struct IDXGIResource *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xA17A8, slot: 6, byte_offset: 48, target_rva: 0x8D530, target_id: Some("?Reset@CHDRConverter@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CHDRConverter::Reset(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B000, slot: 0, byte_offset: 0, target_rva: 0x2C6E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B000, slot: 1, byte_offset: 8, target_rva: 0x26DA0, target_id: Some("?ShouldExitThread@?$ThreadAffinitizedWorkerThread@W4MUTEX_COMMANDS@@@@MEAA_NXZ"), target_name: Some("protected: virtual bool __cdecl ThreadAffinitizedWorkerThread<enum MUTEX_COMMANDS>::ShouldExitThread(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B010, slot: 0, byte_offset: 0, target_rva: 0x2C6E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B010, slot: 1, byte_offset: 8, target_rva: 0x2C6E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B010, slot: 2, byte_offset: 16, target_rva: 0x2C6E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B010, slot: 3, byte_offset: 24, target_rva: 0x74BF0, target_id: Some("?HasProxyFrontBufferSurface@CDXGISwapChain@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl CDXGISwapChain::HasProxyFrontBufferSurface(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B010, slot: 4, byte_offset: 32, target_rva: 0x743E0, target_id: Some("?GetFrameStatisticsTest@CDXGISwapChain@@UEAAJPEAUDXGI_FRAME_STATISTICS_TEST@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetFrameStatisticsTest(struct DXGI_FRAME_STATISTICS_TEST *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B010, slot: 5, byte_offset: 40, target_rva: 0x72890, target_id: Some("?EmulateXBOXBehavior@CDXGISwapChain@@UEAAXH@Z"), target_name: Some("public: virtual void __cdecl CDXGISwapChain::EmulateXBOXBehavior(int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B010, slot: 6, byte_offset: 48, target_rva: 0x738B0, target_id: Some("?GetColorSpace1@CDXGISwapChain@@UEAA?AW4DXGI_COLOR_SPACE_TYPE@@XZ"), target_name: Some("public: virtual enum DXGI_COLOR_SPACE_TYPE __cdecl CDXGISwapChain::GetColorSpace1(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B010, slot: 7, byte_offset: 56, target_rva: 0x73470, target_id: Some("?GetBufferLayoutInfoTest@CDXGISwapChain@@UEAAXPEAUDXGI_BUFFER_LAYOUT_INFO_TEST@@@Z"), target_name: Some("public: virtual void __cdecl CDXGISwapChain::GetBufferLayoutInfoTest(struct DXGI_BUFFER_LAYOUT_INFO_TEST *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B010, slot: 8, byte_offset: 64, target_rva: 0x26EA0, target_id: Some("?GetDFlipOutput@CDXGISwapChain@@UEAAPEAUIDXGIOutput@@XZ"), target_name: Some("public: virtual struct IDXGIOutput * __cdecl CDXGISwapChain::GetDFlipOutput(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B010, slot: 9, byte_offset: 72, target_rva: 0x30A60, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B010, slot: 10, byte_offset: 80, target_rva: 0x73420, target_id: Some("?GetBufferConverterInfo@CDXGISwapChain@@UEAAXPEAUDXGI_BUFFER_CONVERTER_INFO@@@Z"), target_name: Some("public: virtual void __cdecl CDXGISwapChain::GetBufferConverterInfo(struct DXGI_BUFFER_CONVERTER_INFO *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B068, slot: 0, byte_offset: 0, target_rva: 0x2C6E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B068, slot: 1, byte_offset: 8, target_rva: 0x2C6E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B068, slot: 2, byte_offset: 16, target_rva: 0x2C6E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B068, slot: 3, byte_offset: 24, target_rva: 0x75C30, target_id: Some("?PresentBuffer@CDXGISwapChain@@UEAAJIII@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::PresentBuffer(unsigned int, unsigned int, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B068, slot: 4, byte_offset: 32, target_rva: 0x77FF0, target_id: Some("?SetSourceRect@CDXGISwapChain@@UEAAJPEBUtagRECT@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::SetSourceRect(struct tagRECT const *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B068, slot: 5, byte_offset: 40, target_rva: 0x780D0, target_id: Some("?SetTargetRect@CDXGISwapChain@@UEAAJPEBUtagRECT@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::SetTargetRect(struct tagRECT const *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B068, slot: 6, byte_offset: 48, target_rva: 0x77E30, target_id: Some("?SetDestSize@CDXGISwapChain@@UEAAJII@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::SetDestSize(unsigned int, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B068, slot: 7, byte_offset: 56, target_rva: 0x74950, target_id: Some("?GetSourceRect@CDXGISwapChain@@UEAAJPEAUtagRECT@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetSourceRect(struct tagRECT *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B068, slot: 8, byte_offset: 64, target_rva: 0x74B30, target_id: Some("?GetTargetRect@CDXGISwapChain@@UEAAJPEAUtagRECT@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetTargetRect(struct tagRECT *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B068, slot: 9, byte_offset: 72, target_rva: 0x74270, target_id: Some("?GetDestSize@CDXGISwapChain@@UEAAJPEAI0@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetDestSize(unsigned int *, unsigned int *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B068, slot: 10, byte_offset: 80, target_rva: 0x77C00, target_id: Some("?SetColorSpace@CDXGISwapChain@@UEAAJW4DXGI_MULTIPLANE_OVERLAY_YCbCr_FLAGS@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::SetColorSpace(enum DXGI_MULTIPLANE_OVERLAY_YCbCr_FLAGS)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B068, slot: 11, byte_offset: 88, target_rva: 0x738C0, target_id: Some("?GetColorSpace@CDXGISwapChain@@UEAA?AW4DXGI_MULTIPLANE_OVERLAY_YCbCr_FLAGS@@XZ"), target_name: Some("public: virtual enum DXGI_MULTIPLANE_OVERLAY_YCbCr_FLAGS __cdecl CDXGISwapChain::GetColorSpace(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B0C8, slot: 0, byte_offset: 0, target_rva: 0x2C6E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B0C8, slot: 1, byte_offset: 8, target_rva: 0x2C6E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B0C8, slot: 2, byte_offset: 16, target_rva: 0x2C6E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B0C8, slot: 3, byte_offset: 24, target_rva: 0x5570, target_id: Some("?AcquireBuffer@CDXGISwapChain@@UEAAJPEAUIDXGIResource@@I@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::AcquireBuffer(struct IDXGIResource *, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B0C8, slot: 4, byte_offset: 32, target_rva: 0x261B0, target_id: Some("?GetResourceParent@CDXGISwapChain@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetResourceParent(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B0C8, slot: 5, byte_offset: 40, target_rva: 0x73F00, target_id: Some("?GetCurrentCommandQueue@CDXGISwapChain@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetCurrentCommandQueue(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B0F8, slot: 0, byte_offset: 0, target_rva: 0x2C6E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B0F8, slot: 1, byte_offset: 8, target_rva: 0x2C6E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B0F8, slot: 2, byte_offset: 16, target_rva: 0x2C6E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B0F8, slot: 3, byte_offset: 24, target_rva: 0x8F70, target_id: Some("?GetFrameStatisticsMedia@CDXGISwapChain@@UEAAJPEAUDXGI_FRAME_STATISTICS_MEDIA@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetFrameStatisticsMedia(struct DXGI_FRAME_STATISTICS_MEDIA *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B0F8, slot: 4, byte_offset: 32, target_rva: 0x77F00, target_id: Some("?SetPresentDuration@CDXGISwapChain@@UEAAJI@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::SetPresentDuration(unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B0F8, slot: 5, byte_offset: 40, target_rva: 0x30A40, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B128, slot: 0, byte_offset: 0, target_rva: 0x2C6E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B128, slot: 1, byte_offset: 8, target_rva: 0x2C6E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B128, slot: 2, byte_offset: 16, target_rva: 0x2C6E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B128, slot: 3, byte_offset: 24, target_rva: 0x31640, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B128, slot: 4, byte_offset: 32, target_rva: 0x316A0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B128, slot: 5, byte_offset: 40, target_rva: 0x30C80, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B128, slot: 6, byte_offset: 48, target_rva: 0x30C20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B128, slot: 7, byte_offset: 56, target_rva: 0x30B60, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B128, slot: 8, byte_offset: 64, target_rva: 0x30AA0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B128, slot: 9, byte_offset: 72, target_rva: 0x77A70, target_id: Some("?SetAlphaMode@CDXGISwapChain@@UEAAXW4DXGI_ALPHA_MODE@@@Z"), target_name: Some("public: virtual void __cdecl CDXGISwapChain::SetAlphaMode(enum DXGI_ALPHA_MODE)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B128, slot: 10, byte_offset: 80, target_rva: 0x743A0, target_id: Some("?GetFrameStatisticsPartner@CDXGISwapChain@@UEAAJPEAUDXGI_FRAME_STATISTICS_PARTNER@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetFrameStatisticsPartner(struct DXGI_FRAME_STATISTICS_PARTNER *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B128, slot: 11, byte_offset: 88, target_rva: 0x30BC0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B188, slot: 0, byte_offset: 0, target_rva: 0x2C6E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B188, slot: 1, byte_offset: 8, target_rva: 0x2C6E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B188, slot: 2, byte_offset: 16, target_rva: 0x2C6E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B188, slot: 3, byte_offset: 24, target_rva: 0x31620, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B188, slot: 4, byte_offset: 32, target_rva: 0x31680, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B188, slot: 5, byte_offset: 40, target_rva: 0x30C60, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B188, slot: 6, byte_offset: 48, target_rva: 0x30C00, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B188, slot: 7, byte_offset: 56, target_rva: 0x30B40, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B1C8, slot: 0, byte_offset: 0, target_rva: 0x2C6E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B1C8, slot: 1, byte_offset: 8, target_rva: 0x2C6E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B1C8, slot: 2, byte_offset: 16, target_rva: 0x2C6E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B1C8, slot: 3, byte_offset: 24, target_rva: 0x31600, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B1C8, slot: 4, byte_offset: 32, target_rva: 0x31660, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B1C8, slot: 5, byte_offset: 40, target_rva: 0x30C40, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B1C8, slot: 6, byte_offset: 48, target_rva: 0x30BE0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B1C8, slot: 7, byte_offset: 56, target_rva: 0x30B20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B1C8, slot: 8, byte_offset: 64, target_rva: 0x30CE0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B1C8, slot: 9, byte_offset: 72, target_rva: 0x30A80, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B1C8, slot: 10, byte_offset: 80, target_rva: 0x30B00, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B1C8, slot: 11, byte_offset: 88, target_rva: 0x315C0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B1C8, slot: 12, byte_offset: 96, target_rva: 0x315E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B1C8, slot: 13, byte_offset: 104, target_rva: 0x30AC0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B1C8, slot: 14, byte_offset: 112, target_rva: 0x30B80, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B1C8, slot: 15, byte_offset: 120, target_rva: 0x30BA0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B1C8, slot: 16, byte_offset: 128, target_rva: 0x14BE0, target_id: Some("?PresentDWM@CDXGISwapChain@@UEAAJIIIPEBUtagRECT@@IPEBUDXGI_SCROLL_RECT@@PEAUIDXGIResource@@I@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::PresentDWM(unsigned int, unsigned int, unsigned int, struct tagRECT const *, unsigned int, struct DXGI_SCROLL_RECT const *, struct IDXGIResource *, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B1C8, slot: 17, byte_offset: 136, target_rva: 0x6A30, target_id: Some("?GetLogicalSurfaceHandle@CDXGISwapChain@@UEAAJPEA_K@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetLogicalSurfaceHandle(uint64_t *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B1C8, slot: 18, byte_offset: 144, target_rva: 0x86C0, target_id: Some("?CheckDirectFlipSupport@CDXGISwapChain@@UEAAJIPEAUIDXGIResource@@PEAH@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::CheckDirectFlipSupport(unsigned int, struct IDXGIResource *, int *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B1C8, slot: 19, byte_offset: 152, target_rva: 0x7A8F0, target_id: Some("?GetCompositionSurface@CDXGISwapChain@@UEAAJPEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetCompositionSurface(void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B1C8, slot: 20, byte_offset: 160, target_rva: 0x16B90, target_id: Some("?GetFrameStatisticsDWM@CDXGISwapChain@@UEAAJPEAUDXGI_FRAME_STATISTICS_DWM@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetFrameStatisticsDWM(struct DXGI_FRAME_STATISTICS_DWM *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B1C8, slot: 21, byte_offset: 168, target_rva: 0x26260, target_id: Some("?GetMultiplaneOverlayCaps@CDXGISwapChain@@UEAAJPEAUDXGI_MULTIPLANE_OVERLAY_CAPS@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetMultiplaneOverlayCaps(struct DXGI_MULTIPLANE_OVERLAY_CAPS *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B1C8, slot: 22, byte_offset: 176, target_rva: 0x5FD0, target_id: Some("?CheckMultiplaneOverlaySupport@CDXGISwapChain@@UEAAJIPEBUDXGI_CHECK_MULTIPLANEOVERLAYSUPPORT_PLANE_INFO@@PEAH1@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::CheckMultiplaneOverlaySupport(unsigned int, struct DXGI_CHECK_MULTIPLANEOVERLAYSUPPORT_PLANE_INFO const *, int *, int *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B1C8, slot: 23, byte_offset: 184, target_rva: 0x149B0, target_id: Some("?PresentMultiplaneOverlay@CDXGISwapChain@@UEAAJIIW4DXGI_HDR_METADATA_TYPE@@PEBXIPEBU_DXGI_PRESENT_MULTIPLANE_OVERLAY@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::PresentMultiplaneOverlay(unsigned int, unsigned int, enum DXGI_HDR_METADATA_TYPE, void const *, unsigned int, struct _DXGI_PRESENT_MULTIPLANE_OVERLAY const *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B1C8, slot: 24, byte_offset: 192, target_rva: 0x7640, target_id: Some("?CheckPresentDurationSupport@CDXGISwapChain@@UEAAJIPEAI0@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::CheckPresentDurationSupport(unsigned int, unsigned int *, unsigned int *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B1C8, slot: 25, byte_offset: 200, target_rva: 0x271D0, target_id: Some("?SetPrivateFrameDuration@CDXGISwapChain@@UEAAJII@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::SetPrivateFrameDuration(unsigned int, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B1C8, slot: 26, byte_offset: 208, target_rva: 0x7AB20, target_id: Some("?SetHardwareProtection@CDXGISwapChain@@UEAAJH@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::SetHardwareProtection(int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B1C8, slot: 27, byte_offset: 216, target_rva: 0x26630, target_id: Some("?GetHardwareProtection@CDXGISwapChain@@UEAAJPEAH@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetHardwareProtection(int *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B1C8, slot: 28, byte_offset: 224, target_rva: 0x7AC50, target_id: Some("?SetLatencyHint@CDXGISwapChain@@UEAAJW4DXGI_LATENCY_HINT@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::SetLatencyHint(enum DXGI_LATENCY_HINT)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B1C8, slot: 29, byte_offset: 232, target_rva: 0x7AD40, target_id: Some("?SwapBuffers@CDXGISwapChain@@UEAAJII@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::SwapBuffers(unsigned int, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B1C8, slot: 30, byte_offset: 240, target_rva: 0x277A0, target_id: Some("?CheckDwmVidPnOwnership@CDXGISwapChain@@UEAAJPEAH@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::CheckDwmVidPnOwnership(int *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B1C8, slot: 31, byte_offset: 248, target_rva: 0x30AE0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B1C8, slot: 32, byte_offset: 256, target_rva: 0x20630, target_id: Some("?GetBackBufferImplicitRotationCount@CDXGISwapChain@@UEAAIXZ"), target_name: Some("public: virtual unsigned int __cdecl CDXGISwapChain::GetBackBufferImplicitRotationCount(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B1C8, slot: 33, byte_offset: 264, target_rva: 0x2B8D0, target_id: Some("?GetFrontBufferRenderingCapability@CDXGISwapChain@@UEAA?AW4DXGI_FRONT_BUFFER_RENDERING_CAPABILITY@@XZ"), target_name: Some("public: virtual enum DXGI_FRONT_BUFFER_RENDERING_CAPABILITY __cdecl CDXGISwapChain::GetFrontBufferRenderingCapability(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B1C8, slot: 34, byte_offset: 272, target_rva: 0x26F30, target_id: Some("?SetFrontBufferRenderingMode@CDXGISwapChain@@UEAAJH@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::SetFrontBufferRenderingMode(int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B2E0, slot: 0, byte_offset: 0, target_rva: 0x2C6E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B2E0, slot: 1, byte_offset: 8, target_rva: 0x2C6E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B2E0, slot: 2, byte_offset: 16, target_rva: 0x2C6E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B2E0, slot: 3, byte_offset: 24, target_rva: 0x55790, target_id: Some("?RegisterDestructionCallback@CDestructionNotifier@@UEAAJP6AXPEAX@Z0PEAI@Z"), target_name: Some("public: virtual long __cdecl CDestructionNotifier::RegisterDestructionCallback(void (__cdecl *)(void *), void *, unsigned int *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B2E0, slot: 4, byte_offset: 32, target_rva: 0x55F80, target_id: Some("?UnregisterDestructionCallback@CDestructionNotifier@@UEAAJI@Z"), target_name: Some("public: virtual long __cdecl CDestructionNotifier::UnregisterDestructionCallback(unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B308, slot: 0, byte_offset: 0, target_rva: 0x2C6E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B308, slot: 1, byte_offset: 8, target_rva: 0x2C6E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B308, slot: 2, byte_offset: 16, target_rva: 0x2C6E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B308, slot: 3, byte_offset: 24, target_rva: 0x2C6E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B308, slot: 4, byte_offset: 32, target_rva: 0x2C6E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B308, slot: 5, byte_offset: 40, target_rva: 0x268F0, target_id: Some("?UCBreakCyclicReferences@CDXGISwapChain@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CDXGISwapChain::UCBreakCyclicReferences(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B308, slot: 6, byte_offset: 48, target_rva: 0x78CD0, target_id: Some("?UCEstablishCyclicReferences@CDXGISwapChain@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CDXGISwapChain::UCEstablishCyclicReferences(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B308, slot: 7, byte_offset: 56, target_rva: 0x2C6E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B308, slot: 8, byte_offset: 64, target_rva: 0x78D30, target_id: Some("?UCQueryInterface@CDXGISwapChain@@UEAAJKAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::UCQueryInterface(unsigned long, struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B350, slot: 0, byte_offset: 0, target_rva: 0x2C6E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B350, slot: 1, byte_offset: 8, target_rva: 0x2C6E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B350, slot: 2, byte_offset: 16, target_rva: 0x2C6E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B350, slot: 3, byte_offset: 24, target_rva: 0x6E630, target_id: Some("?SetPrivateData@CDXGISwapChain@@UEAAJAEBU_GUID@@IPEBX@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::SetPrivateData(struct _GUID const &, unsigned int, void const *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B350, slot: 4, byte_offset: 32, target_rva: 0x6E9B0, target_id: Some("?SetPrivateDataInterface@CDXGISwapChain@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::SetPrivateDataInterface(struct _GUID const &, struct IUnknown const *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B350, slot: 5, byte_offset: 40, target_rva: 0x6D5D0, target_id: Some("?GetPrivateData@CDXGISwapChain@@UEAAJAEBU_GUID@@PEAIPEAX@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetPrivateData(struct _GUID const &, unsigned int *, void *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B350, slot: 6, byte_offset: 48, target_rva: 0x747C0, target_id: Some("?GetParent@CDXGISwapChain@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetParent(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B350, slot: 7, byte_offset: 56, target_rva: 0x74340, target_id: Some("?GetDevice@CDXGISwapChain@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetDevice(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B350, slot: 8, byte_offset: 64, target_rva: 0x14C0, target_id: Some("?Present@CDXGISwapChain@@UEAAJII@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::Present(unsigned int, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B350, slot: 9, byte_offset: 72, target_rva: 0x203F0, target_id: Some("?GetBuffer@CDXGISwapChain@@UEAAJIAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetBuffer(unsigned int, struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B350, slot: 10, byte_offset: 80, target_rva: 0x28DE0, target_id: Some("?SetFullscreenState@CDXGISwapChain@@UEAAJHPEAUIDXGIOutput@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::SetFullscreenState(int, struct IDXGIOutput *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B350, slot: 11, byte_offset: 88, target_rva: 0x2ACB0, target_id: Some("?GetFullscreenState@CDXGISwapChain@@UEAAJPEAHPEAPEAUIDXGIOutput@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetFullscreenState(int *, struct IDXGIOutput * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B350, slot: 12, byte_offset: 96, target_rva: 0x263F0, target_id: Some("?GetDesc@CDXGISwapChain@@UEAAJPEAUDXGI_SWAP_CHAIN_DESC@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetDesc(struct DXGI_SWAP_CHAIN_DESC *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B350, slot: 13, byte_offset: 104, target_rva: 0x28220, target_id: Some("?ResizeBuffers@CDXGISwapChain@@UEAAJIIIW4DXGI_FORMAT@@I@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::ResizeBuffers(unsigned int, unsigned int, unsigned int, enum DXGI_FORMAT, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B350, slot: 14, byte_offset: 112, target_rva: 0x771F0, target_id: Some("?ResizeTarget@CDXGISwapChain@@UEAAJPEBUDXGI_MODE_DESC@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::ResizeTarget(struct DXGI_MODE_DESC const *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B350, slot: 15, byte_offset: 120, target_rva: 0x73AF0, target_id: Some("?GetContainingOutput@CDXGISwapChain@@UEAAJPEAPEAUIDXGIOutput@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetContainingOutput(struct IDXGIOutput * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B350, slot: 16, byte_offset: 128, target_rva: 0x74370, target_id: Some("?GetFrameStatistics@CDXGISwapChain@@UEAAJPEAUDXGI_FRAME_STATISTICS@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetFrameStatistics(struct DXGI_FRAME_STATISTICS *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B350, slot: 17, byte_offset: 136, target_rva: 0x20260, target_id: Some("?GetLastPresentCount@CDXGISwapChain@@UEAAJPEAI@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetLastPresentCount(unsigned int *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B350, slot: 18, byte_offset: 144, target_rva: 0x36A90, target_id: Some("?GetDesc1@CDXGISwapChain@@UEAAJPEAUDXGI_SWAP_CHAIN_DESC1@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetDesc1(struct DXGI_SWAP_CHAIN_DESC1*)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B350, slot: 19, byte_offset: 152, target_rva: 0x74420, target_id: Some("?GetFullscreenDesc@CDXGISwapChain@@UEAAJPEAUDXGI_SWAP_CHAIN_FULLSCREEN_DESC@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetFullscreenDesc(struct DXGI_SWAP_CHAIN_FULLSCREEN_DESC *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B350, slot: 20, byte_offset: 160, target_rva: 0x74510, target_id: Some("?GetHwnd@CDXGISwapChain@@UEAAJPEAPEAUHWND__@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetHwnd(struct HWND__* *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B350, slot: 21, byte_offset: 168, target_rva: 0x73DA0, target_id: Some("?GetCoreWindow@CDXGISwapChain@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetCoreWindow(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B350, slot: 22, byte_offset: 176, target_rva: 0x1630, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B350, slot: 23, byte_offset: 184, target_rva: 0x74F40, target_id: Some("?IsTemporaryMonoSupported@CDXGISwapChain@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl CDXGISwapChain::IsTemporaryMonoSupported(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B350, slot: 24, byte_offset: 192, target_rva: 0x74810, target_id: Some("?GetRestrictToOutput@CDXGISwapChain@@UEAAJPEAPEAUIDXGIOutput@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetRestrictToOutput(struct IDXGIOutput * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B350, slot: 25, byte_offset: 200, target_rva: 0x77A90, target_id: Some("?SetBackgroundColor@CDXGISwapChain@@UEAAJPEBU_D3DCOLORVALUE@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::SetBackgroundColor(struct _D3DCOLORVALUE const *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B350, slot: 26, byte_offset: 208, target_rva: 0x73390, target_id: Some("?GetBackgroundColor@CDXGISwapChain@@UEAAJPEAU_D3DCOLORVALUE@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetBackgroundColor(struct _D3DCOLORVALUE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B350, slot: 27, byte_offset: 216, target_rva: 0x8560, target_id: Some("?SetRotation@CDXGISwapChain@@UEAAJW4DXGI_MODE_ROTATION@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::SetRotation(enum DXGI_MODE_ROTATION)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B350, slot: 28, byte_offset: 224, target_rva: 0x74860, target_id: Some("?GetRotation@CDXGISwapChain@@UEAAJPEAW4DXGI_MODE_ROTATION@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetRotation(enum DXGI_MODE_ROTATION *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B350, slot: 29, byte_offset: 232, target_rva: 0x8390, target_id: Some("?SetSourceSize@CDXGISwapChain@@UEAAJII@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::SetSourceSize(unsigned int, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B350, slot: 30, byte_offset: 240, target_rva: 0x74A10, target_id: Some("?GetSourceSize@CDXGISwapChain@@UEAAJPEAI0@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetSourceSize(unsigned int *, unsigned int *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B350, slot: 31, byte_offset: 248, target_rva: 0x7390, target_id: Some("?SetMaximumFrameLatency@CDXGISwapChain@@UEAAJI@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::SetMaximumFrameLatency(unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B350, slot: 32, byte_offset: 256, target_rva: 0x84A0, target_id: Some("?GetMaximumFrameLatency@CDXGISwapChain@@UEAAJPEAI@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetMaximumFrameLatency(unsigned int *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B350, slot: 33, byte_offset: 264, target_rva: 0x57C0, target_id: Some("?GetFrameLatencyWaitableObject@CDXGISwapChain@@UEAAPEAXXZ"), target_name: Some("public: virtual void * __cdecl CDXGISwapChain::GetFrameLatencyWaitableObject(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B350, slot: 34, byte_offset: 272, target_rva: 0x8170, target_id: Some("?SetMatrixTransform@CDXGISwapChain@@UEAAJPEBUDXGI_MATRIX_3X2_F@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::SetMatrixTransform(struct DXGI_MATRIX_3X2_F const *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B350, slot: 35, byte_offset: 280, target_rva: 0x74560, target_id: Some("?GetMatrixTransform@CDXGISwapChain@@UEAAJPEAUDXGI_MATRIX_3X2_F@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetMatrixTransform(struct DXGI_MATRIX_3X2_F *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B350, slot: 36, byte_offset: 288, target_rva: 0x73E90, target_id: Some("?GetCurrentBackBufferIndex@CDXGISwapChain@@UEAAIXZ"), target_name: Some("public: virtual unsigned int __cdecl CDXGISwapChain::GetCurrentBackBufferIndex(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B350, slot: 37, byte_offset: 296, target_rva: 0x70B60, target_id: Some("?CheckColorSpaceSupport@CDXGISwapChain@@UEAAJW4DXGI_COLOR_SPACE_TYPE@@PEAI@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::CheckColorSpaceSupport(enum DXGI_COLOR_SPACE_TYPE, unsigned int *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B350, slot: 38, byte_offset: 304, target_rva: 0x8600, target_id: Some("?SetColorSpace1@CDXGISwapChain@@UEAAJW4DXGI_COLOR_SPACE_TYPE@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::SetColorSpace1(enum DXGI_COLOR_SPACE_TYPE)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B350, slot: 39, byte_offset: 312, target_rva: 0x76D20, target_id: Some("?ResizeBuffers1@CDXGISwapChain@@UEAAJIIIW4DXGI_FORMAT@@IPEBIPEBQEAUIUnknown@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::ResizeBuffers1(unsigned int, unsigned int, unsigned int, enum DXGI_FORMAT, unsigned int, unsigned int const *, struct IUnknown * const *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B350, slot: 40, byte_offset: 320, target_rva: 0x8A10, target_id: Some("?SetHDRMetaData@CDXGISwapChain@@UEAAJW4DXGI_HDR_METADATA_TYPE@@IPEAX@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::SetHDRMetaData(enum DXGI_HDR_METADATA_TYPE, unsigned int, void *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B350, slot: 41, byte_offset: 328, target_rva: 0x2C6E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B4A0, slot: 0, byte_offset: 0, target_rva: 0x61440, target_id: Some("?QueryInterface@?$CDXGIIUnknownNotifier@VCDXGISwapChain@@VCDXGIFactory@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CDXGIIUnknownNotifier<class CDXGISwapChain, class CDXGIFactory>::QueryInterface(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B4A0, slot: 1, byte_offset: 8, target_rva: 0x26CC0, target_id: Some("?AddRef@?$CDXGIIUnknownNotifier@VCDXGISwapChain@@VCDXGIFactory@@@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CDXGIIUnknownNotifier<class CDXGISwapChain, class CDXGIFactory>::AddRef(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B4A0, slot: 2, byte_offset: 16, target_rva: 0x9890, target_id: Some("?Release@?$CDXGIIUnknownNotifier@VCDXGISwapChain@@VCDXGIFactory@@@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CDXGIIUnknownNotifier<class CDXGISwapChain, class CDXGIFactory>::Release(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B4B8, slot: 0, byte_offset: 0, target_rva: 0x2FBE0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B4B8, slot: 1, byte_offset: 8, target_rva: 0x2FB20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B4B8, slot: 2, byte_offset: 16, target_rva: 0x2FCA0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B4B8, slot: 3, byte_offset: 24, target_rva: 0x61140, target_id: Some("?ModifyGammaControl@CDXGIOutput@@UEAAJPEBUDXGI_RGB@@0@Z"), target_name: Some("public: virtual long __cdecl CDXGIOutput::ModifyGammaControl(struct DXGI_RGB const *, struct DXGI_RGB const *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B4D8, slot: 0, byte_offset: 0, target_rva: 0x2FBC0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B4D8, slot: 1, byte_offset: 8, target_rva: 0x2FB00, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B4D8, slot: 2, byte_offset: 16, target_rva: 0x2FC80, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B4D8, slot: 3, byte_offset: 24, target_rva: 0x60F90, target_id: Some("?HasDDAClient@CDXGIOutput@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl CDXGIOutput::HasDDAClient(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B4D8, slot: 4, byte_offset: 32, target_rva: 0x20F00, target_id: Some("?GetDesc@CDXGIOutput@@UEAAJPEAUDXGI_OUTPUT_DWM_DESC@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIOutput::GetDesc(struct DXGI_OUTPUT_DWM_DESC *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B4D8, slot: 5, byte_offset: 40, target_rva: 0x5E5A0, target_id: Some("?FindClosestMatchingModeFromDesktop@CDXGIOutput@@UEAAJPEBUDXGI_MODE_DESC1@@PEAU2@PEAUIUnknown@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIOutput::FindClosestMatchingModeFromDesktop(struct DXGI_MODE_DESC1const *, struct DXGI_MODE_DESC1*, struct IUnknown *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B4D8, slot: 6, byte_offset: 48, target_rva: 0x276C0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B4D8, slot: 7, byte_offset: 56, target_rva: 0x206C0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B4D8, slot: 8, byte_offset: 64, target_rva: 0x5FFB0, target_id: Some("?GetFrameStatisticsDWM@CDXGIOutput@@UEAAJPEAUDXGI_FRAME_STATISTICS_DWM@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIOutput::GetFrameStatisticsDWM(struct DXGI_FRAME_STATISTICS_DWM *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B4D8, slot: 9, byte_offset: 72, target_rva: 0x2B960, target_id: Some("?GetVBlankEvent@CDXGIOutput@@UEAAJPEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CDXGIOutput::GetVBlankEvent(void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B4D8, slot: 10, byte_offset: 80, target_rva: 0x2B740, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B4D8, slot: 11, byte_offset: 88, target_rva: 0x18C00, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B4D8, slot: 12, byte_offset: 96, target_rva: 0x8AA0, target_id: Some("?GetStereoCaps@CDXGIOutput@@UEAAJPEAK@Z"), target_name: Some("public: virtual long __cdecl CDXGIOutput::GetStereoCaps(unsigned long *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B540, slot: 0, byte_offset: 0, target_rva: 0x22910, target_id: Some("?TakeLock@?$CLockedIndirectFactoryChild@VCDXGIAdapter@@@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CLockedIndirectFactoryChild<class CDXGIAdapter>::TakeLock(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B540, slot: 1, byte_offset: 8, target_rva: 0x23040, target_id: Some("?ReleaseLock@?$CLockedIndirectFactoryChild@VCDXGIAdapter@@@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CLockedIndirectFactoryChild<class CDXGIAdapter>::ReleaseLock(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B550, slot: 0, byte_offset: 0, target_rva: 0x2FBA0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B550, slot: 1, byte_offset: 8, target_rva: 0x2FAE0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B550, slot: 2, byte_offset: 16, target_rva: 0x2FC60, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B550, slot: 3, byte_offset: 24, target_rva: 0x55790, target_id: Some("?RegisterDestructionCallback@CDestructionNotifier@@UEAAJP6AXPEAX@Z0PEAI@Z"), target_name: Some("public: virtual long __cdecl CDestructionNotifier::RegisterDestructionCallback(void (__cdecl *)(void *), void *, unsigned int *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B550, slot: 4, byte_offset: 32, target_rva: 0x55F80, target_id: Some("?UnregisterDestructionCallback@CDestructionNotifier@@UEAAJI@Z"), target_name: Some("public: virtual long __cdecl CDestructionNotifier::UnregisterDestructionCallback(unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B578, slot: 0, byte_offset: 0, target_rva: 0x25BB0, target_id: Some("?QueryInterface@?$CComObject@VCDXGIOutput@@@ATL@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl ATL::CComObject<class CDXGIOutput>::QueryInterface(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B578, slot: 1, byte_offset: 8, target_rva: 0x26A80, target_id: Some("?AddRef@?$CComObject@VCDXGIOutput@@@ATL@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl ATL::CComObject<class CDXGIOutput>::AddRef(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B578, slot: 2, byte_offset: 16, target_rva: 0x24930, target_id: Some("?Release@?$CComObject@VCDXGIOutput@@@ATL@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl ATL::CComObject<class CDXGIOutput>::Release(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B578, slot: 3, byte_offset: 24, target_rva: 0x55BF0, target_id: Some("?SetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput6@@@@UEAAJAEBU_GUID@@IPEBX@Z"), target_name: Some("public: virtual long __cdecl CDXGIObjectImpl<class ATL::CComMultiThreadModelNoCS, struct IDXGIOutput6>::SetPrivateData(struct _GUID const &, unsigned int, void const *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B578, slot: 4, byte_offset: 32, target_rva: 0x55EE0, target_id: Some("?SetPrivateDataInterface@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput6@@@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIObjectImpl<class ATL::CComMultiThreadModelNoCS, struct IDXGIOutput6>::SetPrivateDataInterface(struct _GUID const &, struct IUnknown const *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B578, slot: 5, byte_offset: 40, target_rva: 0x55540, target_id: Some("?GetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput6@@@@UEAAJAEBU_GUID@@PEAIPEAX@Z"), target_name: Some("public: virtual long __cdecl CDXGIObjectImpl<class ATL::CComMultiThreadModelNoCS, struct IDXGIOutput6>::GetPrivateData(struct _GUID const &, unsigned int *, void *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B578, slot: 6, byte_offset: 48, target_rva: 0x26840, target_id: Some("?GetParent@CDXGIOutput@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CDXGIOutput::GetParent(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B578, slot: 7, byte_offset: 56, target_rva: 0x23D20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B578, slot: 8, byte_offset: 64, target_rva: 0x5EFA0, target_id: Some("?GetDisplayModeList@CDXGIOutput@@UEAAJW4DXGI_FORMAT@@IPEAIPEAUDXGI_MODE_DESC@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIOutput::GetDisplayModeList(enum DXGI_FORMAT, unsigned int, unsigned int *, struct DXGI_MODE_DESC *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B578, slot: 9, byte_offset: 72, target_rva: 0x5E3D0, target_id: Some("?FindClosestMatchingMode@CDXGIOutput@@UEAAJPEBUDXGI_MODE_DESC@@PEAU2@PEAUIUnknown@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIOutput::FindClosestMatchingMode(struct DXGI_MODE_DESC const *, struct DXGI_MODE_DESC *, struct IUnknown *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B578, slot: 10, byte_offset: 80, target_rva: 0x208D0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B578, slot: 11, byte_offset: 88, target_rva: 0x61E20, target_id: Some("?TakeOwnership@CDXGIOutput@@UEAAJPEAUIUnknown@@H@Z"), target_name: Some("public: virtual long __cdecl CDXGIOutput::TakeOwnership(struct IUnknown *, int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B578, slot: 12, byte_offset: 96, target_rva: 0x61540, target_id: Some("?ReleaseOwnership@CDXGIOutput@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CDXGIOutput::ReleaseOwnership(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B578, slot: 13, byte_offset: 104, target_rva: 0x60490, target_id: Some("?GetGammaControlCapabilities@CDXGIOutput@@UEAAJPEAUDXGI_GAMMA_CONTROL_CAPABILITIES@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIOutput::GetGammaControlCapabilities(struct DXGI_GAMMA_CONTROL_CAPABILITIES *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B578, slot: 14, byte_offset: 112, target_rva: 0x61900, target_id: Some("?SetGammaControl@CDXGIOutput@@UEAAJPEBUDXGI_GAMMA_CONTROL@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIOutput::SetGammaControl(struct DXGI_GAMMA_CONTROL const *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B578, slot: 15, byte_offset: 120, target_rva: 0x60360, target_id: Some("?GetGammaControl@CDXGIOutput@@UEAAJPEAUDXGI_GAMMA_CONTROL@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIOutput::GetGammaControl(struct DXGI_GAMMA_CONTROL *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B578, slot: 16, byte_offset: 128, target_rva: 0x61770, target_id: Some("?SetDisplaySurface@CDXGIOutput@@UEAAJPEAUIDXGISurface@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIOutput::SetDisplaySurface(struct IDXGISurface *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B578, slot: 17, byte_offset: 136, target_rva: 0x5F060, target_id: Some("?GetDisplaySurfaceData@CDXGIOutput@@UEAAJPEAUIDXGISurface@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIOutput::GetDisplaySurfaceData(struct IDXGISurface *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B578, slot: 18, byte_offset: 144, target_rva: 0x5FEA0, target_id: Some("?GetFrameStatistics@CDXGIOutput@@UEAAJPEAUDXGI_FRAME_STATISTICS@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIOutput::GetFrameStatistics(struct DXGI_FRAME_STATISTICS *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B578, slot: 19, byte_offset: 152, target_rva: 0x5EF40, target_id: Some("?GetDisplayModeList1@CDXGIOutput@@UEAAJW4DXGI_FORMAT@@IPEAIPEAUDXGI_MODE_DESC1@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIOutput::GetDisplayModeList1(enum DXGI_FORMAT, unsigned int, unsigned int *, struct DXGI_MODE_DESC1*)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B578, slot: 20, byte_offset: 160, target_rva: 0x5E300, target_id: Some("?FindClosestMatchingMode1@CDXGIOutput@@UEAAJPEBUDXGI_MODE_DESC1@@PEAU2@PEAUIUnknown@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIOutput::FindClosestMatchingMode1(struct DXGI_MODE_DESC1const *, struct DXGI_MODE_DESC1*, struct IUnknown *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B578, slot: 21, byte_offset: 168, target_rva: 0x5F040, target_id: Some("?GetDisplaySurfaceData1@CDXGIOutput@@UEAAJPEAUIDXGIResource@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIOutput::GetDisplaySurfaceData1(struct IDXGIResource *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B578, slot: 22, byte_offset: 176, target_rva: 0x5DCB0, target_id: Some("?DuplicateOutput@CDXGIOutput@@UEAAJPEAUIUnknown@@PEAPEAUIDXGIOutputDuplication@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIOutput::DuplicateOutput(struct IUnknown *, struct IDXGIOutputDuplication * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B578, slot: 23, byte_offset: 184, target_rva: 0x8610, target_id: Some("?SupportsOverlays@CDXGIOutput@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl CDXGIOutput::SupportsOverlays(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B578, slot: 24, byte_offset: 192, target_rva: 0x3020, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B578, slot: 25, byte_offset: 200, target_rva: 0x5C10, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B578, slot: 26, byte_offset: 208, target_rva: 0x5DC80, target_id: Some("?DuplicateOutput1@CDXGIOutput@@UEAAJPEAUIUnknown@@IIPEBW4DXGI_FORMAT@@PEAPEAUIDXGIOutputDuplication@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIOutput::DuplicateOutput1(struct IUnknown *, unsigned int, unsigned int, enum DXGI_FORMAT const *, struct IDXGIOutputDuplication * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B578, slot: 27, byte_offset: 216, target_rva: 0x22D30, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B578, slot: 28, byte_offset: 224, target_rva: 0x6810, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B578, slot: 29, byte_offset: 232, target_rva: 0x26B20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B578, slot: 30, byte_offset: 240, target_rva: 0x26B40, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B578, slot: 31, byte_offset: 248, target_rva: 0x26B10, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B578, slot: 32, byte_offset: 256, target_rva: 0x26B50, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B578, slot: 33, byte_offset: 264, target_rva: 0x2BA90, target_id: Some("?GetHMonitor@CDXGIOutput@@UEAAPEAUHMONITOR__@@XZ"), target_name: Some("public: virtual struct HMONITOR__* __cdecl CDXGIOutput::GetHMonitor(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B578, slot: 34, byte_offset: 272, target_rva: 0x10EA0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B690, slot: 0, byte_offset: 0, target_rva: 0x23020, target_id: Some("?TakeLock@CDXGIFactory@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CDXGIFactory::TakeLock(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B690, slot: 1, byte_offset: 8, target_rva: 0x23B60, target_id: Some("?ReleaseLock@CDXGIFactory@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CDXGIFactory::ReleaseLock(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B6A0, slot: 0, byte_offset: 0, target_rva: 0x30EA0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B6A0, slot: 1, byte_offset: 8, target_rva: 0x30350, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B6A0, slot: 2, byte_offset: 16, target_rva: 0x31300, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B6A0, slot: 3, byte_offset: 24, target_rva: 0x6D990, target_id: Some("?LOEnter@CDXGIFactory@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CDXGIFactory::LOEnter(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B6A0, slot: 4, byte_offset: 32, target_rva: 0x6D9D0, target_id: Some("?LOLeave@CDXGIFactory@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CDXGIFactory::LOLeave(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B6A0, slot: 5, byte_offset: 40, target_rva: 0x6DA10, target_id: Some("?LOTryEnter@CDXGIFactory@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl CDXGIFactory::LOTryEnter(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B6D0, slot: 0, byte_offset: 0, target_rva: 0x30E80, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B6D0, slot: 1, byte_offset: 8, target_rva: 0x30330, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B6D0, slot: 2, byte_offset: 16, target_rva: 0x312E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B6D0, slot: 3, byte_offset: 24, target_rva: 0x26F00, target_id: Some("?GetVidPnSourceId@CDXGIFactory@@UEAAIPEAUIDXGIOutput@@@Z"), target_name: Some("public: virtual unsigned int __cdecl CDXGIFactory::GetVidPnSourceId(struct IDXGIOutput *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B6F0, slot: 0, byte_offset: 0, target_rva: 0x30E60, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B6F0, slot: 1, byte_offset: 8, target_rva: 0x30310, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B6F0, slot: 2, byte_offset: 16, target_rva: 0x312C0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B6F0, slot: 3, byte_offset: 24, target_rva: 0x6A9B0, target_id: Some("?CreateIndirectSwapChain@CDXGIFactory@@UEAAJPEAUIDXGIDevice@@KPEAPEAUIDXGIResource@@PEAXW4DXGI_INTERNAL_INDIRECT_SWAP_CHAIN_FLAG@@PEBU_SECURITY_ATTRIBUTES@@KPEBGPEAPEAXPEAPEAUIDXGIIndirectSwapChain@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIFactory::CreateIndirectSwapChain(struct IDXGIDevice *, unsigned long, struct IDXGIResource * *, void *, enum DXGI_INTERNAL_INDIRECT_SWAP_CHAIN_FLAG, struct _SECURITY_ATTRIBUTES const *, unsigned long, unsigned short const *, void * *, struct IDXGIIndirectSwapChain * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B6F0, slot: 4, byte_offset: 32, target_rva: 0x6E160, target_id: Some("?OpenIndirectSwapChainFromHandle@CDXGIFactory@@UEAAJPEAUIDXGIDevice@@PEAX1W4DXGI_INTERNAL_INDIRECT_SWAP_CHAIN_FLAG@@KPEAPEAUIDXGIIndirectSwapChain@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIFactory::OpenIndirectSwapChainFromHandle(struct IDXGIDevice *, void *, void *, enum DXGI_INTERNAL_INDIRECT_SWAP_CHAIN_FLAG, unsigned long, struct IDXGIIndirectSwapChain * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B6F0, slot: 5, byte_offset: 40, target_rva: 0x6E210, target_id: Some("?OpenIndirectSwapChainFromName@CDXGIFactory@@UEAAJPEAUIDXGIDevice@@KHPEBGPEAXW4DXGI_INTERNAL_INDIRECT_SWAP_CHAIN_FLAG@@KPEAPEAUIDXGIIndirectSwapChain@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIFactory::OpenIndirectSwapChainFromName(struct IDXGIDevice *, unsigned long, int, unsigned short const *, void *, enum DXGI_INTERNAL_INDIRECT_SWAP_CHAIN_FLAG, unsigned long, struct IDXGIIndirectSwapChain * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B6F0, slot: 6, byte_offset: 48, target_rva: 0x6A3F0, target_id: Some("?ApplicationPresentationMode@CDXGIFactory@@UEAAJPEAUHWND__@@PEAXPEAW4DXGI_APPLICATION_PRESENT_MODE@@AEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CDXGIFactory::ApplicationPresentationMode(struct HWND__*, void *, enum DXGI_APPLICATION_PRESENT_MODE *, struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B728, slot: 0, byte_offset: 0, target_rva: 0x30E40, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B728, slot: 1, byte_offset: 8, target_rva: 0x302F0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B728, slot: 2, byte_offset: 16, target_rva: 0x312A0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B728, slot: 3, byte_offset: 24, target_rva: 0x1F380, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B728, slot: 4, byte_offset: 32, target_rva: 0x7B890, target_id: Some("?SetStereoEnabled@CDXGIFactory@@UEAAXH@Z"), target_name: Some("public: virtual void __cdecl CDXGIFactory::SetStereoEnabled(int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B750, slot: 0, byte_offset: 0, target_rva: 0x30E20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B750, slot: 1, byte_offset: 8, target_rva: 0x302D0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B750, slot: 2, byte_offset: 16, target_rva: 0x31280, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B750, slot: 3, byte_offset: 24, target_rva: 0x6BE20, target_id: Some("?DumpProducer@CDXGIFactory@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl CDXGIFactory::DumpProducer(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B750, slot: 4, byte_offset: 32, target_rva: 0x6BA30, target_id: Some("?DumpObject@CDXGIFactory@@UEAAJPEAUIUnknown@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIFactory::DumpObject(struct IUnknown *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B750, slot: 5, byte_offset: 40, target_rva: 0x6D690, target_id: Some("?GetSummaryInfoQueueMessageID@CDXGIFactory@@UEAAXPEAH@Z"), target_name: Some("public: virtual void __cdecl CDXGIFactory::GetSummaryInfoQueueMessageID(int *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B780, slot: 0, byte_offset: 0, target_rva: 0x30E00, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B780, slot: 1, byte_offset: 8, target_rva: 0x302B0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B780, slot: 2, byte_offset: 16, target_rva: 0x31260, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B780, slot: 3, byte_offset: 24, target_rva: 0x27B80, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B7A0, slot: 0, byte_offset: 0, target_rva: 0x30DE0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B7A0, slot: 1, byte_offset: 8, target_rva: 0x30290, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B7A0, slot: 2, byte_offset: 16, target_rva: 0x31240, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B7A0, slot: 3, byte_offset: 24, target_rva: 0x6B280, target_id: Some("?CreateSwapChainDWM@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC1@@PEAUDXGI_SWAP_CHAIN_FULLSCREEN_DESC@@PEAUIDXGIOutput@@PEAPEAUIDXGISwapChainDWM@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIFactory::CreateSwapChainDWM(struct IUnknown *, struct DXGI_SWAP_CHAIN_DESC1*, struct DXGI_SWAP_CHAIN_FULLSCREEN_DESC *, struct IDXGIOutput *, struct IDXGISwapChainDWM * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B7A0, slot: 4, byte_offset: 32, target_rva: 0x6B090, target_id: Some("?CreateSwapChainDDA@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC1@@PEAUIDXGIOutput@@PEAPEAUIDXGISwapChainDWM1@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIFactory::CreateSwapChainDDA(struct IUnknown *, struct DXGI_SWAP_CHAIN_DESC1*, struct IDXGIOutput *, struct IDXGISwapChainDWM1* *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B7A0, slot: 5, byte_offset: 40, target_rva: 0x6B3B0, target_id: Some("?CreateSwapChainDWMFromHandle@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC1@@PEAUDXGI_SWAP_CHAIN_FULLSCREEN_DESC@@PEAXPEAPEAUIDXGISwapChainDWM@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIFactory::CreateSwapChainDWMFromHandle(struct IUnknown *, struct DXGI_SWAP_CHAIN_DESC1*, struct DXGI_SWAP_CHAIN_FULLSCREEN_DESC *, void *, struct IDXGISwapChainDWM * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B7A0, slot: 6, byte_offset: 48, target_rva: 0x6B1F0, target_id: Some("?CreateSwapChainDDAFromHandle@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC1@@PEAXPEAPEAUIDXGISwapChainDWM1@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIFactory::CreateSwapChainDDAFromHandle(struct IUnknown *, struct DXGI_SWAP_CHAIN_DESC1*, void *, struct IDXGISwapChainDWM1* *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B7A0, slot: 7, byte_offset: 56, target_rva: 0x6C3B0, target_id: Some("?EnumOutputByLuid@CDXGIFactory@@UEAAJU_LUID@@AEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CDXGIFactory::EnumOutputByLuid(struct _LUID, struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B7A0, slot: 8, byte_offset: 64, target_rva: 0x6A880, target_id: Some("?CreateExclusiveWindowlessSwapChain@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC1@@PEAUDXGI_SWAP_CHAIN_FULLSCREEN_DESC@@PEAUIDXGIOutput@@PEAPEAUIDXGISwapChainDWM@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIFactory::CreateExclusiveWindowlessSwapChain(struct IUnknown *, struct DXGI_SWAP_CHAIN_DESC1*, struct DXGI_SWAP_CHAIN_FULLSCREEN_DESC *, struct IDXGIOutput *, struct IDXGISwapChainDWM * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B7E8, slot: 0, byte_offset: 0, target_rva: 0x30DC0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B7E8, slot: 1, byte_offset: 8, target_rva: 0x30270, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B7E8, slot: 2, byte_offset: 16, target_rva: 0x31220, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B7E8, slot: 3, byte_offset: 24, target_rva: 0x34C0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B7E8, slot: 4, byte_offset: 32, target_rva: 0x6A6C0, target_id: Some("?CreateDecodeSwapChainForCompositionSurfaceHandle@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAXPEAUDXGI_DECODE_SWAP_CHAIN_DESC@@PEAUIDXGIResource@@PEAUIDXGIOutput@@PEAPEAUIDXGIDecodeSwapChain@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIFactory::CreateDecodeSwapChainForCompositionSurfaceHandle(struct IUnknown *, void *, struct DXGI_DECODE_SWAP_CHAIN_DESC *, struct IDXGIResource *, struct IDXGIOutput *, struct IDXGIDecodeSwapChain * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B810, slot: 0, byte_offset: 0, target_rva: 0x30DA0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B810, slot: 1, byte_offset: 8, target_rva: 0x30250, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B810, slot: 2, byte_offset: 16, target_rva: 0x31200, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B810, slot: 3, byte_offset: 24, target_rva: 0x26E50, target_id: Some("?CreateSwapPoolInternal@CDXGIFactory@@UEAAJPEAUIUnknown@@PEBXPEAPEAU2@@Z"), target_name: Some("public: virtual long __cdecl CDXGIFactory::CreateSwapPoolInternal(struct IUnknown *, void const *, struct IUnknown * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B810, slot: 4, byte_offset: 32, target_rva: 0x7B550, target_id: Some("?RegisterStereoStatusWinRTDisplayPropertiesCB@CDXGIFactory@@UEAAXPEAX0@Z"), target_name: Some("public: virtual void __cdecl CDXGIFactory::RegisterStereoStatusWinRTDisplayPropertiesCB(void *, void *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B810, slot: 5, byte_offset: 40, target_rva: 0x7BC60, target_id: Some("?UnregisterStereoStatusWinRTDisplayPropertiesCB@CDXGIFactory@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CDXGIFactory::UnregisterStereoStatusWinRTDisplayPropertiesCB(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B840, slot: 0, byte_offset: 0, target_rva: 0x30D80, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B840, slot: 1, byte_offset: 8, target_rva: 0x2FAE0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B840, slot: 2, byte_offset: 16, target_rva: 0x311E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B840, slot: 3, byte_offset: 24, target_rva: 0x55790, target_id: Some("?RegisterDestructionCallback@CDestructionNotifier@@UEAAJP6AXPEAX@Z0PEAI@Z"), target_name: Some("public: virtual long __cdecl CDestructionNotifier::RegisterDestructionCallback(void (__cdecl *)(void *), void *, unsigned int *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B840, slot: 4, byte_offset: 32, target_rva: 0x55F80, target_id: Some("?UnregisterDestructionCallback@CDestructionNotifier@@UEAAJI@Z"), target_name: Some("public: virtual long __cdecl CDestructionNotifier::UnregisterDestructionCallback(unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B868, slot: 0, byte_offset: 0, target_rva: 0x24E30, target_id: Some("?QueryInterface@?$CComObject@VCDXGIFactory@@@ATL@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl ATL::CComObject<class CDXGIFactory>::QueryInterface(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B868, slot: 1, byte_offset: 8, target_rva: 0x26A80, target_id: Some("?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl ATL::CComObject<class CDXGIFactory>::AddRef(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B868, slot: 2, byte_offset: 16, target_rva: 0x24110, target_id: Some("?Release@?$CComObject@VCDXGIFactory@@@ATL@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl ATL::CComObject<class CDXGIFactory>::Release(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B868, slot: 3, byte_offset: 24, target_rva: 0x61A60, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B868, slot: 4, byte_offset: 32, target_rva: 0x6E980, target_id: Some("?SetPrivateDataInterface@CDXGIFactory@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIFactory::SetPrivateDataInterface(struct _GUID const &, struct IUnknown const *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B868, slot: 5, byte_offset: 40, target_rva: 0x6D5C0, target_id: Some("?GetPrivateData@CDXGIFactory@@UEAAJAEBU_GUID@@PEAIPEAX@Z"), target_name: Some("public: virtual long __cdecl CDXGIFactory::GetPrivateData(struct _GUID const &, unsigned int *, void *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B868, slot: 6, byte_offset: 48, target_rva: 0x26EC0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B868, slot: 7, byte_offset: 56, target_rva: 0x24880, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B868, slot: 8, byte_offset: 64, target_rva: 0xD2E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B868, slot: 9, byte_offset: 72, target_rva: 0x6D6B0, target_id: Some("?GetWindowAssociation@CDXGIFactory@@UEAAJPEAPEAUHWND__@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIFactory::GetWindowAssociation(struct HWND__* *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B868, slot: 10, byte_offset: 80, target_rva: 0x6AEF0, target_id: Some("?CreateSwapChain@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC@@PEAPEAUIDXGISwapChain@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIFactory::CreateSwapChain(struct IUnknown *, struct DXGI_SWAP_CHAIN_DESC *, struct IDXGISwapChain * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B868, slot: 11, byte_offset: 88, target_rva: 0x25180, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B868, slot: 12, byte_offset: 96, target_rva: 0x111D0, target_id: Some("?EnumAdapters1@CDXGIFactory@@UEAAJIPEAPEAUIDXGIAdapter1@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIFactory::EnumAdapters1(unsigned int, struct IDXGIAdapter1* *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B868, slot: 13, byte_offset: 104, target_rva: 0x23060, target_id: Some("?IsCurrent@CDXGIFactory@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl CDXGIFactory::IsCurrent(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B868, slot: 14, byte_offset: 112, target_rva: 0x7CC0, target_id: Some("?IsWindowedStereoEnabled@CDXGIFactory@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl CDXGIFactory::IsWindowedStereoEnabled(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B868, slot: 15, byte_offset: 120, target_rva: 0x6B610, target_id: Some("?CreateSwapChainForHwnd@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAUHWND__@@PEBUDXGI_SWAP_CHAIN_DESC1@@PEBUDXGI_SWAP_CHAIN_FULLSCREEN_DESC@@PEAUIDXGIOutput@@PEAPEAUIDXGISwapChain1@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIFactory::CreateSwapChainForHwnd(struct IUnknown *, struct HWND__*, struct DXGI_SWAP_CHAIN_DESC1const *, struct DXGI_SWAP_CHAIN_FULLSCREEN_DESC const *, struct IDXGIOutput *, struct IDXGISwapChain1* *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B868, slot: 16, byte_offset: 128, target_rva: 0x6B440, target_id: Some("?CreateSwapChainForCoreWindow@CDXGIFactory@@UEAAJPEAUIUnknown@@0PEBUDXGI_SWAP_CHAIN_DESC1@@PEAUIDXGIOutput@@PEAPEAUIDXGISwapChain1@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIFactory::CreateSwapChainForCoreWindow(struct IUnknown *, struct IUnknown *, struct DXGI_SWAP_CHAIN_DESC1const *, struct IDXGIOutput *, struct IDXGISwapChain1* *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B868, slot: 17, byte_offset: 136, target_rva: 0x6D5E0, target_id: Some("?GetSharedResourceAdapterLuid@CDXGIFactory@@UEAAJPEAXPEAU_LUID@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIFactory::GetSharedResourceAdapterLuid(void *, struct _LUID *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B868, slot: 18, byte_offset: 144, target_rva: 0x7B5D0, target_id: Some("?RegisterStereoStatusWindow@CDXGIFactory@@UEAAJPEAUHWND__@@IPEAK@Z"), target_name: Some("public: virtual long __cdecl CDXGIFactory::RegisterStereoStatusWindow(struct HWND__*, unsigned int, unsigned long *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B868, slot: 19, byte_offset: 152, target_rva: 0x7B4A0, target_id: Some("?RegisterStereoStatusEvent@CDXGIFactory@@UEAAJPEAXPEAK@Z"), target_name: Some("public: virtual long __cdecl CDXGIFactory::RegisterStereoStatusEvent(void *, unsigned long *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B868, slot: 20, byte_offset: 160, target_rva: 0x7BBF0, target_id: Some("?UnregisterStereoStatus@CDXGIFactory@@UEAAXK@Z"), target_name: Some("public: virtual void __cdecl CDXGIFactory::UnregisterStereoStatus(unsigned long)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B868, slot: 21, byte_offset: 168, target_rva: 0x7B3D0, target_id: Some("?RegisterOcclusionStatusWindow@CDXGIFactory@@UEAAJPEAUHWND__@@IPEAK@Z"), target_name: Some("public: virtual long __cdecl CDXGIFactory::RegisterOcclusionStatusWindow(struct HWND__*, unsigned int, unsigned long *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B868, slot: 22, byte_offset: 176, target_rva: 0x1EEC0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B868, slot: 23, byte_offset: 184, target_rva: 0x66F0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B868, slot: 24, byte_offset: 192, target_rva: 0x3190, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B868, slot: 25, byte_offset: 200, target_rva: 0x26E90, target_id: Some("?GetCreationFlags@CDXGIFactory@@UEAAIXZ"), target_name: Some("public: virtual unsigned int __cdecl CDXGIFactory::GetCreationFlags(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B868, slot: 26, byte_offset: 208, target_rva: 0x255B0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B868, slot: 27, byte_offset: 216, target_rva: 0x6C570, target_id: Some("?EnumWarpAdapter@CDXGIFactory@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CDXGIFactory::EnumWarpAdapter(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B868, slot: 28, byte_offset: 224, target_rva: 0x8360, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B868, slot: 29, byte_offset: 232, target_rva: 0x6C140, target_id: Some("?EnumAdapterByGpuPreference@CDXGIFactory@@UEAAJIW4DXGI_GPU_PREFERENCE@@AEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CDXGIFactory::EnumAdapterByGpuPreference(unsigned int, enum DXGI_GPU_PREFERENCE, struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B868, slot: 30, byte_offset: 240, target_rva: 0x2B490, target_id: Some("?RegisterAdaptersChangedEvent@CDXGIFactory@@UEAAJPEAXPEAK@Z"), target_name: Some("public: virtual long __cdecl CDXGIFactory::RegisterAdaptersChangedEvent(void *, unsigned long *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B868, slot: 31, byte_offset: 248, target_rva: 0x7BAE0, target_id: Some("?UnregisterAdaptersChangedEvent@CDXGIFactory@@UEAAJK@Z"), target_name: Some("public: virtual long __cdecl CDXGIFactory::UnregisterAdaptersChangedEvent(unsigned long)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B868, slot: 32, byte_offset: 256, target_rva: 0xDB20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B970, slot: 0, byte_offset: 0, target_rva: 0x30D40, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B970, slot: 1, byte_offset: 8, target_rva: 0x30230, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B970, slot: 2, byte_offset: 16, target_rva: 0x311A0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B970, slot: 3, byte_offset: 24, target_rva: 0x55500, target_id: Some("?GetAdapterRole@CDXGIAdapter@@UEAA?AW4DXGI_INTERNAL_ADAPTER_ROLES@@XZ"), target_name: Some("public: virtual enum DXGI_INTERNAL_ADAPTER_ROLES __cdecl CDXGIAdapter::GetAdapterRole(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B990, slot: 0, byte_offset: 0, target_rva: 0x30D20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B990, slot: 1, byte_offset: 8, target_rva: 0x30210, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B990, slot: 2, byte_offset: 16, target_rva: 0x31180, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B990, slot: 3, byte_offset: 24, target_rva: 0x25D10, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B990, slot: 4, byte_offset: 32, target_rva: 0x26150, target_id: Some("?CloseKernelHandle@CDXGIAdapter@@UEAAJPEAX@Z"), target_name: Some("public: virtual long __cdecl CDXGIAdapter::CloseKernelHandle(void *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B990, slot: 5, byte_offset: 40, target_rva: 0x26940, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B9C0, slot: 0, byte_offset: 0, target_rva: 0x30D60, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B9C0, slot: 1, byte_offset: 8, target_rva: 0x2FB00, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B9C0, slot: 2, byte_offset: 16, target_rva: 0x311C0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B9C0, slot: 3, byte_offset: 24, target_rva: 0x26EF0, target_id: Some("?GetUMDDeviceSize@CDXGIBaseAdapter@@UEAA_KIII@Z"), target_name: Some("public: virtual uint64_t __cdecl CDXGIBaseAdapter::GetUMDDeviceSize(unsigned int, unsigned int, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B9C0, slot: 4, byte_offset: 32, target_rva: 0x24650, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B9C0, slot: 5, byte_offset: 40, target_rva: 0x21700, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B9C0, slot: 6, byte_offset: 48, target_rva: 0x26B60, target_id: Some("?RetireUsage@CDXGIBaseAdapter@@UEAAXI@Z"), target_name: Some("public: virtual void __cdecl CDXGIBaseAdapter::RetireUsage(unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B9C0, slot: 7, byte_offset: 56, target_rva: 0x26B80, target_id: Some("?SetAdapterCapabilities@CDXGIBaseAdapter@@UEAAXPEAUDXGI_ADAPTER_CAPABILITIES@@@Z"), target_name: Some("public: virtual void __cdecl CDXGIBaseAdapter::SetAdapterCapabilities(struct DXGI_ADAPTER_CAPABILITIES *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B9C0, slot: 8, byte_offset: 64, target_rva: 0x26AA0, target_id: Some("?GetAdapterCapabilities@CDXGIBaseAdapter@@UEAAXPEAUDXGI_ADAPTER_CAPABILITIES@@@Z"), target_name: Some("public: virtual void __cdecl CDXGIBaseAdapter::GetAdapterCapabilities(struct DXGI_ADAPTER_CAPABILITIES *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B9C0, slot: 9, byte_offset: 72, target_rva: 0x23CF0, target_id: Some("?IsWARP@CDXGIBaseAdapter@@UEAA_NXZ"), target_name: Some("public: virtual bool __cdecl CDXGIBaseAdapter::IsWARP(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B9C0, slot: 10, byte_offset: 80, target_rva: 0x8850, target_id: Some("?GetPrimaryVidPnSourceId@CDXGIBaseAdapter@@UEAAIXZ"), target_name: Some("public: virtual unsigned int __cdecl CDXGIBaseAdapter::GetPrimaryVidPnSourceId(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B9C0, slot: 11, byte_offset: 88, target_rva: 0x1B330, target_id: Some("?WddmVersion@CDXGIBaseAdapter@@UEAA?AW4_QAI_DRIVERVERSION@@XZ"), target_name: Some("public: virtual enum _QAI_DRIVERVERSION __cdecl CDXGIBaseAdapter::WddmVersion(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B9C0, slot: 12, byte_offset: 96, target_rva: 0x556B0, target_id: Some("?MismatchedVendorLda@CDXGIBaseAdapter@@UEAA_NXZ"), target_name: Some("public: virtual bool __cdecl CDXGIBaseAdapter::MismatchedVendorLda(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9B9C0, slot: 13, byte_offset: 104, target_rva: 0x55680, target_id: Some("?IsLda@CDXGIBaseAdapter@@UEAA_NXZ"), target_name: Some("public: virtual bool __cdecl CDXGIBaseAdapter::IsLda(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9BA30, slot: 0, byte_offset: 0, target_rva: 0x216E0, target_id: Some("?TakeLock@CLockedFactoryChild@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CLockedFactoryChild::TakeLock(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9BA30, slot: 1, byte_offset: 8, target_rva: 0x24A00, target_id: Some("?ReleaseLock@CLockedFactoryChild@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CLockedFactoryChild::ReleaseLock(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9BA40, slot: 0, byte_offset: 0, target_rva: 0x30D00, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9BA40, slot: 1, byte_offset: 8, target_rva: 0x2FAE0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9BA40, slot: 2, byte_offset: 16, target_rva: 0x31160, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9BA40, slot: 3, byte_offset: 24, target_rva: 0x55790, target_id: Some("?RegisterDestructionCallback@CDestructionNotifier@@UEAAJP6AXPEAX@Z0PEAI@Z"), target_name: Some("public: virtual long __cdecl CDestructionNotifier::RegisterDestructionCallback(void (__cdecl *)(void *), void *, unsigned int *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9BA40, slot: 4, byte_offset: 32, target_rva: 0x55F80, target_id: Some("?UnregisterDestructionCallback@CDestructionNotifier@@UEAAJI@Z"), target_name: Some("public: virtual long __cdecl CDestructionNotifier::UnregisterDestructionCallback(unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9BA68, slot: 0, byte_offset: 0, target_rva: 0x231E0, target_id: Some("?QueryInterface@?$CComObject@VCDXGIAdapter@@@ATL@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl ATL::CComObject<class CDXGIAdapter>::QueryInterface(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9BA68, slot: 1, byte_offset: 8, target_rva: 0x26A80, target_id: Some("?AddRef@?$CComObject@VCDXGIAdapter@@@ATL@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl ATL::CComObject<class CDXGIAdapter>::AddRef(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9BA68, slot: 2, byte_offset: 16, target_rva: 0x23140, target_id: Some("?Release@?$CComObject@VCDXGIAdapter@@@ATL@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl ATL::CComObject<class CDXGIAdapter>::Release(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9BA68, slot: 3, byte_offset: 24, target_rva: 0x9FF0, target_id: Some("?SetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter4@@@@UEAAJAEBU_GUID@@IPEBX@Z"), target_name: Some("public: virtual long __cdecl CDXGIObjectImpl<class ATL::CComMultiThreadModelNoCS, struct IDXGIAdapter4>::SetPrivateData(struct _GUID const &, unsigned int, void const *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9BA68, slot: 4, byte_offset: 32, target_rva: 0x6E920, target_id: Some("?SetPrivateDataInterface@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter4@@@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIObjectImpl<class ATL::CComMultiThreadModelNoCS, struct IDXGIAdapter4>::SetPrivateDataInterface(struct _GUID const &, struct IUnknown const *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9BA68, slot: 5, byte_offset: 40, target_rva: 0x215B0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9BA68, slot: 6, byte_offset: 48, target_rva: 0x24A20, target_id: Some("?GetParent@CDXGIBaseAdapter@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CDXGIBaseAdapter::GetParent(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9BA68, slot: 7, byte_offset: 56, target_rva: 0xE770, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9BA68, slot: 8, byte_offset: 64, target_rva: 0x1E250, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9BA68, slot: 9, byte_offset: 72, target_rva: 0x1B4F0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9BA68, slot: 10, byte_offset: 80, target_rva: 0x23B80, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9BA68, slot: 11, byte_offset: 88, target_rva: 0x25800, target_id: Some("?GetDesc2@CDXGIAdapter@@UEAAJPEAUDXGI_ADAPTER_DESC2@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIAdapter::GetDesc2(struct DXGI_ADAPTER_DESC2*)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9BA68, slot: 12, byte_offset: 96, target_rva: 0x7F80, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9BA68, slot: 13, byte_offset: 104, target_rva: 0x7BB60, target_id: Some("?UnregisterHardwareContentProtectionTeardownStatus@CDXGIAdapter@@UEAAXK@Z"), target_name: Some("public: virtual void __cdecl CDXGIAdapter::UnregisterHardwareContentProtectionTeardownStatus(unsigned long)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9BA68, slot: 14, byte_offset: 112, target_rva: 0x8980, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9BA68, slot: 15, byte_offset: 120, target_rva: 0x55F10, target_id: Some("?SetVideoMemoryReservation@CDXGIAdapter@@UEAAJIW4DXGI_MEMORY_SEGMENT_GROUP@@_K@Z"), target_name: Some("public: virtual long __cdecl CDXGIAdapter::SetVideoMemoryReservation(unsigned int, enum DXGI_MEMORY_SEGMENT_GROUP, uint64_t)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9BA68, slot: 16, byte_offset: 128, target_rva: 0x7B680, target_id: Some("?RegisterVideoMemoryBudgetChangeNotificationEvent@CDXGIAdapter@@UEAAJPEAXPEAK@Z"), target_name: Some("public: virtual long __cdecl CDXGIAdapter::RegisterVideoMemoryBudgetChangeNotificationEvent(void *, unsigned long *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9BA68, slot: 17, byte_offset: 136, target_rva: 0x7BCB0, target_id: Some("?UnregisterVideoMemoryBudgetChangeNotification@CDXGIAdapter@@UEAAXK@Z"), target_name: Some("public: virtual void __cdecl CDXGIAdapter::UnregisterVideoMemoryBudgetChangeNotification(unsigned long)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9BA68, slot: 18, byte_offset: 144, target_rva: 0x238C0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9BA68, slot: 19, byte_offset: 152, target_rva: 0x26B20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9BA68, slot: 20, byte_offset: 160, target_rva: 0x26B40, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9BA68, slot: 21, byte_offset: 168, target_rva: 0x26B10, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9BA68, slot: 22, byte_offset: 176, target_rva: 0x26B50, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9BA68, slot: 23, byte_offset: 184, target_rva: 0x26EE0, target_id: Some("?GetRdpAdapter@CDXGIAdapter@@UEAAPEAUIDXGIAdapter1@@XZ"), target_name: Some("public: virtual struct IDXGIAdapter1* __cdecl CDXGIAdapter::GetRdpAdapter(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9BA68, slot: 24, byte_offset: 192, target_rva: 0x11020, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9BB30, slot: 0, byte_offset: 0, target_rva: 0x4F5B0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9BB30, slot: 1, byte_offset: 8, target_rva: 0x51840, target_id: Some("?__clone@?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEBAXPEAV?$__base@$$A6A_NPEAX_K01I@Z@23@@Z"), target_name: Some("public: virtual void __cdecl wistd::__function::__func<class <lambda_8db0ce862824541f40dfb767113f1e28>, bool __cdecl (void *, uint64_t, class <lambda_8db0ce862824541f40dfb767113f1e28>, void *, unsigned int)>::__clone(class wistd::__function::__base<bool __cdecl (void *, uint64_t, void *, uint64_t, unsigned int)> *) const"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9BB30, slot: 2, byte_offset: 16, target_rva: 0x51870, target_id: Some("?__move@?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAAXPEAV?$__base@$$A6A_NPEAX_K01I@Z@23@@Z"), target_name: Some("public: virtual void __cdecl wistd::__function::__func<class <lambda_8db0ce862824541f40dfb767113f1e28>, bool __cdecl (void *, uint64_t, class <lambda_8db0ce862824541f40dfb767113f1e28>, void *, unsigned int)>::__move(class wistd::__function::__base<bool __cdecl (void *, uint64_t, void *, uint64_t, unsigned int)> *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9BB30, slot: 3, byte_offset: 24, target_rva: 0x26A40, target_id: Some("?destroy@?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl wistd::__function::__func<class <lambda_8db0ce862824541f40dfb767113f1e28>, bool __cdecl (void *, uint64_t, class <lambda_8db0ce862824541f40dfb767113f1e28>, void *, unsigned int)>::destroy(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9BB30, slot: 4, byte_offset: 32, target_rva: 0x23E40, target_id: Some("??R?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAA_N$$QEAPEAX$$QEA_K01$$QEAI@Z"), target_name: Some("public: virtual bool __cdecl wistd::__function::__func<class <lambda_8db0ce862824541f40dfb767113f1e28>, bool __cdecl (void *, uint64_t, class <lambda_8db0ce862824541f40dfb767113f1e28>, void *, unsigned int)>::operator()(void * &&, uint64_t &&, void * &&, uint64_t &&, unsigned int &&)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9D8E8, slot: 0, byte_offset: 0, target_rva: 0x86A50, target_id: Some("?ProcessCommand@ProxyWindow@@UEAAJW4ProxyWindowCommands@@@Z"), target_name: Some("public: virtual long __cdecl ProxyWindow::ProcessCommand(enum ProxyWindowCommands)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9D8E8, slot: 1, byte_offset: 8, target_rva: 0x86D30, target_id: Some("?ShouldExitThread@ProxyWindow@@UEAA_NXZ"), target_name: Some("public: virtual bool __cdecl ProxyWindow::ShouldExitThread(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DA40, slot: 0, byte_offset: 0, target_rva: 0x54C60, target_id: Some("?ProcessCommand@CDXGIMutexInSeparateThread@@MEAAJW4MUTEX_COMMANDS@@@Z"), target_name: Some("protected: virtual long __cdecl CDXGIMutexInSeparateThread::ProcessCommand(enum MUTEX_COMMANDS)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DA40, slot: 1, byte_offset: 8, target_rva: 0x26DA0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DA50, slot: 0, byte_offset: 0, target_rva: 0x63530, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DA50, slot: 1, byte_offset: 8, target_rva: 0x26D80, target_id: Some("?Lock@CAtlModule@ATL@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl ATL::CAtlModule::Lock(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DA50, slot: 2, byte_offset: 16, target_rva: 0x26DB0, target_id: Some("?Unlock@CAtlModule@ATL@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl ATL::CAtlModule::Unlock(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DA50, slot: 3, byte_offset: 24, target_rva: 0x26D70, target_id: Some("?GetLockCount@CAtlModule@ATL@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl ATL::CAtlModule::GetLockCount(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DA50, slot: 4, byte_offset: 32, target_rva: 0x64D00, target_id: Some("?GetGITPtr@CAtlModule@ATL@@UEAAJPEAPEAUIGlobalInterfaceTable@@@Z"), target_name: Some("public: virtual long __cdecl ATL::CAtlModule::GetGITPtr(struct IGlobalInterfaceTable * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DA50, slot: 5, byte_offset: 40, target_rva: 0x63670, target_id: Some("?AddCommonRGSReplacements@?$CAtlModuleT@VCModule@@@ATL@@UEAAJPEAUIRegistrarBase@@@Z"), target_name: Some("public: virtual long __cdecl ATL::CAtlModuleT<class CModule>::AddCommonRGSReplacements(struct IRegistrarBase *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DA80, slot: 0, byte_offset: 0, target_rva: 0x4F620, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DA80, slot: 1, byte_offset: 8, target_rva: 0x51E30, target_id: Some("?name@_System_error_category@std@@UEBAPEBDXZ"), target_name: Some("public: virtual char const * __cdecl std::_System_error_category::name(void) const"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DA80, slot: 2, byte_offset: 16, target_rva: 0x51DB0, target_id: Some("?message@_System_error_category@std@@UEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@2@H@Z"), target_name: Some("public: virtual class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char> > __cdecl std::_System_error_category::message(int) const"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DA80, slot: 3, byte_offset: 24, target_rva: 0x51B40, target_id: Some("?default_error_condition@_System_error_category@std@@UEBA?AVerror_condition@2@H@Z"), target_name: Some("public: virtual class std::error_condition __cdecl std::_System_error_category::default_error_condition(int) const"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DA80, slot: 4, byte_offset: 32, target_rva: 0x51BB0, target_id: Some("?equivalent@error_category@std@@UEBA_NAEBVerror_code@2@H@Z"), target_name: Some("public: virtual bool __cdecl std::error_category::equivalent(class std::error_code const &, int) const"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DA80, slot: 5, byte_offset: 40, target_rva: 0x51BD0, target_id: Some("?equivalent@error_category@std@@UEBA_NHAEBVerror_condition@2@@Z"), target_name: Some("public: virtual bool __cdecl std::error_category::equivalent(int, class std::error_condition const &) const"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DAB0, slot: 0, byte_offset: 0, target_rva: 0x4F620, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DAB0, slot: 1, byte_offset: 8, target_rva: 0x51E10, target_id: Some("?name@_Iostream_error_category@std@@UEBAPEBDXZ"), target_name: Some("public: virtual char const * __cdecl std::_Iostream_error_category::name(void) const"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DAB0, slot: 2, byte_offset: 16, target_rva: 0x51D70, target_id: Some("?message@_Iostream_error_category@std@@UEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@2@H@Z"), target_name: Some("public: virtual class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char> > __cdecl std::_Iostream_error_category::message(int) const"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DAB0, slot: 3, byte_offset: 24, target_rva: 0x51B90, target_id: Some("?default_error_condition@error_category@std@@UEBA?AVerror_condition@2@H@Z"), target_name: Some("public: virtual class std::error_condition __cdecl std::error_category::default_error_condition(int) const"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DAB0, slot: 4, byte_offset: 32, target_rva: 0x51BB0, target_id: Some("?equivalent@error_category@std@@UEBA_NAEBVerror_code@2@H@Z"), target_name: Some("public: virtual bool __cdecl std::error_category::equivalent(class std::error_code const &, int) const"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DAB0, slot: 5, byte_offset: 40, target_rva: 0x51BD0, target_id: Some("?equivalent@error_category@std@@UEBA_NHAEBVerror_condition@2@@Z"), target_name: Some("public: virtual bool __cdecl std::error_category::equivalent(int, class std::error_condition const &) const"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DAE0, slot: 0, byte_offset: 0, target_rva: 0x808F0, target_id: Some("?Register@CDXGITelemetryHelper@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl CDXGITelemetryHelper::Register(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DAE0, slot: 1, byte_offset: 8, target_rva: 0x661A0, target_id: Some("?UnRegister@CTelemetryHelper@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CTelemetryHelper::UnRegister(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DBF8, slot: 0, byte_offset: 0, target_rva: 0x4F620, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DBF8, slot: 1, byte_offset: 8, target_rva: 0x51DF0, target_id: Some("?name@_Generic_error_category@std@@UEBAPEBDXZ"), target_name: Some("public: virtual char const * __cdecl std::_Generic_error_category::name(void) const"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DBF8, slot: 2, byte_offset: 16, target_rva: 0x51D30, target_id: Some("?message@_Generic_error_category@std@@UEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@2@H@Z"), target_name: Some("public: virtual class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char> > __cdecl std::_Generic_error_category::message(int) const"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DBF8, slot: 3, byte_offset: 24, target_rva: 0x51B90, target_id: Some("?default_error_condition@error_category@std@@UEBA?AVerror_condition@2@H@Z"), target_name: Some("public: virtual class std::error_condition __cdecl std::error_category::default_error_condition(int) const"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DBF8, slot: 4, byte_offset: 32, target_rva: 0x51BB0, target_id: Some("?equivalent@error_category@std@@UEBA_NAEBVerror_code@2@H@Z"), target_name: Some("public: virtual bool __cdecl std::error_category::equivalent(class std::error_code const &, int) const"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DBF8, slot: 5, byte_offset: 40, target_rva: 0x51BD0, target_id: Some("?equivalent@error_category@std@@UEBA_NHAEBVerror_condition@2@@Z"), target_name: Some("public: virtual bool __cdecl std::error_category::equivalent(int, class std::error_condition const &) const"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DC28, slot: 0, byte_offset: 0, target_rva: 0x4F620, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DC28, slot: 1, byte_offset: 8, target_rva: 0x2C6E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DC28, slot: 2, byte_offset: 16, target_rva: 0x2C6E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DC28, slot: 3, byte_offset: 24, target_rva: 0x51B90, target_id: Some("?default_error_condition@error_category@std@@UEBA?AVerror_condition@2@H@Z"), target_name: Some("public: virtual class std::error_condition __cdecl std::error_category::default_error_condition(int) const"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DC28, slot: 4, byte_offset: 32, target_rva: 0x51BB0, target_id: Some("?equivalent@error_category@std@@UEBA_NAEBVerror_code@2@H@Z"), target_name: Some("public: virtual bool __cdecl std::error_category::equivalent(class std::error_code const &, int) const"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DC28, slot: 5, byte_offset: 40, target_rva: 0x51BD0, target_id: Some("?equivalent@error_category@std@@UEBA_NHAEBVerror_condition@2@@Z"), target_name: Some("public: virtual bool __cdecl std::error_category::equivalent(int, class std::error_condition const &) const"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DC58, slot: 0, byte_offset: 0, target_rva: 0x256D0, target_id: Some("?DisplayConfigGetDeviceInfo@CDXGKernelEnumeration@@UEAAJPEAUDISPLAYCONFIG_DEVICE_INFO_HEADER@@@Z"), target_name: Some("public: virtual long __cdecl CDXGKernelEnumeration::DisplayConfigGetDeviceInfo(struct DISPLAYCONFIG_DEVICE_INFO_HEADER *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DC58, slot: 1, byte_offset: 8, target_rva: 0x63CD0, target_id: Some("?D3DKMTEscape@CDXGKernelEnumeration@@UEAAJPEBU_D3DKMT_ESCAPE@@@Z"), target_name: Some("public: virtual long __cdecl CDXGKernelEnumeration::D3DKMTEscape(struct _D3DKMT_ESCAPE const *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DC58, slot: 2, byte_offset: 16, target_rva: 0x63CF0, target_id: Some("?D3DKMTGetCachedHybridQueryValue@CDXGKernelEnumeration@@UEAAJPEAU_D3DKMT_HYBRID_LIST@@@Z"), target_name: Some("public: virtual long __cdecl CDXGKernelEnumeration::D3DKMTGetCachedHybridQueryValue(struct _D3DKMT_HYBRID_LIST *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DC58, slot: 3, byte_offset: 24, target_rva: 0x63C80, target_id: Some("?D3DKMTCacheHybridQueryValue@CDXGKernelEnumeration@@UEAAJPEAU_D3DKMT_HYBRID_LIST@@@Z"), target_name: Some("public: virtual long __cdecl CDXGKernelEnumeration::D3DKMTCacheHybridQueryValue(struct _D3DKMT_HYBRID_LIST *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DC58, slot: 4, byte_offset: 32, target_rva: 0x63D40, target_id: Some("?D3DKMTQueryAdapterInfo@CDXGKernelEnumeration@@UEAAJPEBU_D3DKMT_QUERYADAPTERINFO@@@Z"), target_name: Some("public: virtual long __cdecl CDXGKernelEnumeration::D3DKMTQueryAdapterInfo(struct _D3DKMT_QUERYADAPTERINFO const *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DC80, slot: 0, byte_offset: 0, target_rva: 0x31140, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DC80, slot: 1, byte_offset: 8, target_rva: 0x305F0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DC80, slot: 2, byte_offset: 16, target_rva: 0x315A0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DC80, slot: 3, byte_offset: 24, target_rva: 0x74BF0, target_id: Some("?HasProxyFrontBufferSurface@CDXGISwapChain@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl CDXGISwapChain::HasProxyFrontBufferSurface(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DC80, slot: 4, byte_offset: 32, target_rva: 0x743E0, target_id: Some("?GetFrameStatisticsTest@CDXGISwapChain@@UEAAJPEAUDXGI_FRAME_STATISTICS_TEST@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetFrameStatisticsTest(struct DXGI_FRAME_STATISTICS_TEST *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DC80, slot: 5, byte_offset: 40, target_rva: 0x72890, target_id: Some("?EmulateXBOXBehavior@CDXGISwapChain@@UEAAXH@Z"), target_name: Some("public: virtual void __cdecl CDXGISwapChain::EmulateXBOXBehavior(int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DC80, slot: 6, byte_offset: 48, target_rva: 0x738B0, target_id: Some("?GetColorSpace1@CDXGISwapChain@@UEAA?AW4DXGI_COLOR_SPACE_TYPE@@XZ"), target_name: Some("public: virtual enum DXGI_COLOR_SPACE_TYPE __cdecl CDXGISwapChain::GetColorSpace1(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DC80, slot: 7, byte_offset: 56, target_rva: 0x73470, target_id: Some("?GetBufferLayoutInfoTest@CDXGISwapChain@@UEAAXPEAUDXGI_BUFFER_LAYOUT_INFO_TEST@@@Z"), target_name: Some("public: virtual void __cdecl CDXGISwapChain::GetBufferLayoutInfoTest(struct DXGI_BUFFER_LAYOUT_INFO_TEST *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DC80, slot: 8, byte_offset: 64, target_rva: 0x26EA0, target_id: Some("?GetDFlipOutput@CDXGISwapChain@@UEAAPEAUIDXGIOutput@@XZ"), target_name: Some("public: virtual struct IDXGIOutput * __cdecl CDXGISwapChain::GetDFlipOutput(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DC80, slot: 9, byte_offset: 72, target_rva: 0x30A60, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DC80, slot: 10, byte_offset: 80, target_rva: 0x73420, target_id: Some("?GetBufferConverterInfo@CDXGISwapChain@@UEAAXPEAUDXGI_BUFFER_CONVERTER_INFO@@@Z"), target_name: Some("public: virtual void __cdecl CDXGISwapChain::GetBufferConverterInfo(struct DXGI_BUFFER_CONVERTER_INFO *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DCD8, slot: 0, byte_offset: 0, target_rva: 0x31120, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DCD8, slot: 1, byte_offset: 8, target_rva: 0x305D0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DCD8, slot: 2, byte_offset: 16, target_rva: 0x31580, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DCD8, slot: 3, byte_offset: 24, target_rva: 0x75C30, target_id: Some("?PresentBuffer@CDXGISwapChain@@UEAAJIII@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::PresentBuffer(unsigned int, unsigned int, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DCD8, slot: 4, byte_offset: 32, target_rva: 0x77FF0, target_id: Some("?SetSourceRect@CDXGISwapChain@@UEAAJPEBUtagRECT@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::SetSourceRect(struct tagRECT const *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DCD8, slot: 5, byte_offset: 40, target_rva: 0x780D0, target_id: Some("?SetTargetRect@CDXGISwapChain@@UEAAJPEBUtagRECT@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::SetTargetRect(struct tagRECT const *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DCD8, slot: 6, byte_offset: 48, target_rva: 0x77E30, target_id: Some("?SetDestSize@CDXGISwapChain@@UEAAJII@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::SetDestSize(unsigned int, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DCD8, slot: 7, byte_offset: 56, target_rva: 0x74950, target_id: Some("?GetSourceRect@CDXGISwapChain@@UEAAJPEAUtagRECT@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetSourceRect(struct tagRECT *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DCD8, slot: 8, byte_offset: 64, target_rva: 0x74B30, target_id: Some("?GetTargetRect@CDXGISwapChain@@UEAAJPEAUtagRECT@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetTargetRect(struct tagRECT *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DCD8, slot: 9, byte_offset: 72, target_rva: 0x74270, target_id: Some("?GetDestSize@CDXGISwapChain@@UEAAJPEAI0@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetDestSize(unsigned int *, unsigned int *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DCD8, slot: 10, byte_offset: 80, target_rva: 0x77C00, target_id: Some("?SetColorSpace@CDXGISwapChain@@UEAAJW4DXGI_MULTIPLANE_OVERLAY_YCbCr_FLAGS@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::SetColorSpace(enum DXGI_MULTIPLANE_OVERLAY_YCbCr_FLAGS)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DCD8, slot: 11, byte_offset: 88, target_rva: 0x738C0, target_id: Some("?GetColorSpace@CDXGISwapChain@@UEAA?AW4DXGI_MULTIPLANE_OVERLAY_YCbCr_FLAGS@@XZ"), target_name: Some("public: virtual enum DXGI_MULTIPLANE_OVERLAY_YCbCr_FLAGS __cdecl CDXGISwapChain::GetColorSpace(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DD38, slot: 0, byte_offset: 0, target_rva: 0x31100, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DD38, slot: 1, byte_offset: 8, target_rva: 0x305B0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DD38, slot: 2, byte_offset: 16, target_rva: 0x31560, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DD38, slot: 3, byte_offset: 24, target_rva: 0x5570, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DD38, slot: 4, byte_offset: 32, target_rva: 0x261B0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DD38, slot: 5, byte_offset: 40, target_rva: 0x73F00, target_id: Some("?GetCurrentCommandQueue@CDXGISwapChain@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetCurrentCommandQueue(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DD68, slot: 0, byte_offset: 0, target_rva: 0x310E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DD68, slot: 1, byte_offset: 8, target_rva: 0x30590, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DD68, slot: 2, byte_offset: 16, target_rva: 0x31540, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DD68, slot: 3, byte_offset: 24, target_rva: 0x8F70, target_id: Some("?GetFrameStatisticsMedia@CDXGISwapChain@@UEAAJPEAUDXGI_FRAME_STATISTICS_MEDIA@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetFrameStatisticsMedia(struct DXGI_FRAME_STATISTICS_MEDIA *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DD68, slot: 4, byte_offset: 32, target_rva: 0x77F00, target_id: Some("?SetPresentDuration@CDXGISwapChain@@UEAAJI@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::SetPresentDuration(unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DD68, slot: 5, byte_offset: 40, target_rva: 0x30A40, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DD98, slot: 0, byte_offset: 0, target_rva: 0x310C0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DD98, slot: 1, byte_offset: 8, target_rva: 0x30570, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DD98, slot: 2, byte_offset: 16, target_rva: 0x31520, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DD98, slot: 3, byte_offset: 24, target_rva: 0x31640, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DD98, slot: 4, byte_offset: 32, target_rva: 0x316A0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DD98, slot: 5, byte_offset: 40, target_rva: 0x30C80, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DD98, slot: 6, byte_offset: 48, target_rva: 0x30C20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DD98, slot: 7, byte_offset: 56, target_rva: 0x30B60, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DD98, slot: 8, byte_offset: 64, target_rva: 0x30AA0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DD98, slot: 9, byte_offset: 72, target_rva: 0x77A70, target_id: Some("?SetAlphaMode@CDXGISwapChain@@UEAAXW4DXGI_ALPHA_MODE@@@Z"), target_name: Some("public: virtual void __cdecl CDXGISwapChain::SetAlphaMode(enum DXGI_ALPHA_MODE)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DD98, slot: 10, byte_offset: 80, target_rva: 0x743A0, target_id: Some("?GetFrameStatisticsPartner@CDXGISwapChain@@UEAAJPEAUDXGI_FRAME_STATISTICS_PARTNER@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetFrameStatisticsPartner(struct DXGI_FRAME_STATISTICS_PARTNER *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DD98, slot: 11, byte_offset: 88, target_rva: 0x30BC0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DDF8, slot: 0, byte_offset: 0, target_rva: 0x310A0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DDF8, slot: 1, byte_offset: 8, target_rva: 0x30550, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DDF8, slot: 2, byte_offset: 16, target_rva: 0x31500, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DDF8, slot: 3, byte_offset: 24, target_rva: 0x31620, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DDF8, slot: 4, byte_offset: 32, target_rva: 0x31680, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DDF8, slot: 5, byte_offset: 40, target_rva: 0x30C60, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DDF8, slot: 6, byte_offset: 48, target_rva: 0x30C00, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DDF8, slot: 7, byte_offset: 56, target_rva: 0x30B40, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DE38, slot: 0, byte_offset: 0, target_rva: 0x31080, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DE38, slot: 1, byte_offset: 8, target_rva: 0x30530, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DE38, slot: 2, byte_offset: 16, target_rva: 0x314E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DE38, slot: 3, byte_offset: 24, target_rva: 0x31600, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DE38, slot: 4, byte_offset: 32, target_rva: 0x31660, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DE38, slot: 5, byte_offset: 40, target_rva: 0x30C40, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DE38, slot: 6, byte_offset: 48, target_rva: 0x30BE0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DE38, slot: 7, byte_offset: 56, target_rva: 0x30B20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DE38, slot: 8, byte_offset: 64, target_rva: 0x30CE0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DE38, slot: 9, byte_offset: 72, target_rva: 0x30A80, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DE38, slot: 10, byte_offset: 80, target_rva: 0x30B00, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DE38, slot: 11, byte_offset: 88, target_rva: 0x315C0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DE38, slot: 12, byte_offset: 96, target_rva: 0x315E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DE38, slot: 13, byte_offset: 104, target_rva: 0x30AC0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DE38, slot: 14, byte_offset: 112, target_rva: 0x30B80, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DE38, slot: 15, byte_offset: 120, target_rva: 0x30BA0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DE38, slot: 16, byte_offset: 128, target_rva: 0x14BE0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DE38, slot: 17, byte_offset: 136, target_rva: 0x6A30, target_id: Some("?GetLogicalSurfaceHandle@CDXGISwapChain@@UEAAJPEA_K@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetLogicalSurfaceHandle(uint64_t *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DE38, slot: 18, byte_offset: 144, target_rva: 0x86C0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DE38, slot: 19, byte_offset: 152, target_rva: 0x7A8F0, target_id: Some("?GetCompositionSurface@CDXGISwapChain@@UEAAJPEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetCompositionSurface(void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DE38, slot: 20, byte_offset: 160, target_rva: 0x16B90, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DE38, slot: 21, byte_offset: 168, target_rva: 0x26260, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DE38, slot: 22, byte_offset: 176, target_rva: 0x5FD0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DE38, slot: 23, byte_offset: 184, target_rva: 0x149B0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DE38, slot: 24, byte_offset: 192, target_rva: 0x7640, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DE38, slot: 25, byte_offset: 200, target_rva: 0x271D0, target_id: Some("?SetPrivateFrameDuration@CDXGISwapChain@@UEAAJII@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::SetPrivateFrameDuration(unsigned int, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DE38, slot: 26, byte_offset: 208, target_rva: 0x7AB20, target_id: Some("?SetHardwareProtection@CDXGISwapChain@@UEAAJH@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::SetHardwareProtection(int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DE38, slot: 27, byte_offset: 216, target_rva: 0x26630, target_id: Some("?GetHardwareProtection@CDXGISwapChain@@UEAAJPEAH@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetHardwareProtection(int *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DE38, slot: 28, byte_offset: 224, target_rva: 0x7AC50, target_id: Some("?SetLatencyHint@CDXGISwapChain@@UEAAJW4DXGI_LATENCY_HINT@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::SetLatencyHint(enum DXGI_LATENCY_HINT)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DE38, slot: 29, byte_offset: 232, target_rva: 0x7AD40, target_id: Some("?SwapBuffers@CDXGISwapChain@@UEAAJII@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::SwapBuffers(unsigned int, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DE38, slot: 30, byte_offset: 240, target_rva: 0x277A0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DE38, slot: 31, byte_offset: 248, target_rva: 0x30AE0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DE38, slot: 32, byte_offset: 256, target_rva: 0x20630, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DE38, slot: 33, byte_offset: 264, target_rva: 0x2B8D0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DE38, slot: 34, byte_offset: 272, target_rva: 0x26F30, target_id: Some("?SetFrontBufferRenderingMode@CDXGISwapChain@@UEAAJH@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::SetFrontBufferRenderingMode(int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DF50, slot: 0, byte_offset: 0, target_rva: 0x31060, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DF50, slot: 1, byte_offset: 8, target_rva: 0x30510, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DF50, slot: 2, byte_offset: 16, target_rva: 0x314C0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DF50, slot: 3, byte_offset: 24, target_rva: 0x55790, target_id: Some("?RegisterDestructionCallback@CDestructionNotifier@@UEAAJP6AXPEAX@Z0PEAI@Z"), target_name: Some("public: virtual long __cdecl CDestructionNotifier::RegisterDestructionCallback(void (__cdecl *)(void *), void *, unsigned int *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DF50, slot: 4, byte_offset: 32, target_rva: 0x55F80, target_id: Some("?UnregisterDestructionCallback@CDestructionNotifier@@UEAAJI@Z"), target_name: Some("public: virtual long __cdecl CDestructionNotifier::UnregisterDestructionCallback(unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DF78, slot: 0, byte_offset: 0, target_rva: 0x31040, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DF78, slot: 1, byte_offset: 8, target_rva: 0x304F0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DF78, slot: 2, byte_offset: 16, target_rva: 0x314A0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DF78, slot: 3, byte_offset: 24, target_rva: 0x26F40, target_id: Some("?UCAddUse@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CMTUseCountedObject<class CDXGISwapChainApplicationClass>::UCAddUse(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DF78, slot: 4, byte_offset: 32, target_rva: 0x5FA0, target_id: Some("?UCReleaseUse@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CMTUseCountedObject<class CDXGISwapChainApplicationClass>::UCReleaseUse(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DF78, slot: 5, byte_offset: 40, target_rva: 0x268F0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DF78, slot: 6, byte_offset: 48, target_rva: 0x78CD0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DF78, slot: 7, byte_offset: 56, target_rva: 0x6EB20, target_id: Some("?UCDestroy@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CMTUseCountedObject<class CDXGISwapChainApplicationClass>::UCDestroy(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DF78, slot: 8, byte_offset: 64, target_rva: 0x78D30, target_id: Some("?UCQueryInterface@CDXGISwapChain@@UEAAJKAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::UCQueryInterface(unsigned long, struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DFC0, slot: 0, byte_offset: 0, target_rva: 0x8E70, target_id: Some("?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CMTUseCountedObject<class CDXGISwapChainApplicationClass>::QueryInterface(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DFC0, slot: 1, byte_offset: 8, target_rva: 0x5680, target_id: Some("?AddRef@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CMTUseCountedObject<class CDXGISwapChainApplicationClass>::AddRef(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DFC0, slot: 2, byte_offset: 16, target_rva: 0x5410, target_id: Some("?Release@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CMTUseCountedObject<class CDXGISwapChainApplicationClass>::Release(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DFC0, slot: 3, byte_offset: 24, target_rva: 0x6E630, target_id: Some("?SetPrivateData@CDXGISwapChain@@UEAAJAEBU_GUID@@IPEBX@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::SetPrivateData(struct _GUID const &, unsigned int, void const *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DFC0, slot: 4, byte_offset: 32, target_rva: 0x6E9B0, target_id: Some("?SetPrivateDataInterface@CDXGISwapChain@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::SetPrivateDataInterface(struct _GUID const &, struct IUnknown const *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DFC0, slot: 5, byte_offset: 40, target_rva: 0x6D5D0, target_id: Some("?GetPrivateData@CDXGISwapChain@@UEAAJAEBU_GUID@@PEAIPEAX@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetPrivateData(struct _GUID const &, unsigned int *, void *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DFC0, slot: 6, byte_offset: 48, target_rva: 0x747C0, target_id: Some("?GetParent@CDXGISwapChain@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetParent(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DFC0, slot: 7, byte_offset: 56, target_rva: 0x74340, target_id: Some("?GetDevice@CDXGISwapChain@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetDevice(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DFC0, slot: 8, byte_offset: 64, target_rva: 0x14C0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DFC0, slot: 9, byte_offset: 72, target_rva: 0x203F0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DFC0, slot: 10, byte_offset: 80, target_rva: 0x28DE0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DFC0, slot: 11, byte_offset: 88, target_rva: 0x2ACB0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DFC0, slot: 12, byte_offset: 96, target_rva: 0x263F0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DFC0, slot: 13, byte_offset: 104, target_rva: 0x28220, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DFC0, slot: 14, byte_offset: 112, target_rva: 0x771F0, target_id: Some("?ResizeTarget@CDXGISwapChain@@UEAAJPEBUDXGI_MODE_DESC@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::ResizeTarget(struct DXGI_MODE_DESC const *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DFC0, slot: 15, byte_offset: 120, target_rva: 0x73AF0, target_id: Some("?GetContainingOutput@CDXGISwapChain@@UEAAJPEAPEAUIDXGIOutput@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetContainingOutput(struct IDXGIOutput * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DFC0, slot: 16, byte_offset: 128, target_rva: 0x74370, target_id: Some("?GetFrameStatistics@CDXGISwapChain@@UEAAJPEAUDXGI_FRAME_STATISTICS@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetFrameStatistics(struct DXGI_FRAME_STATISTICS *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DFC0, slot: 17, byte_offset: 136, target_rva: 0x20260, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DFC0, slot: 18, byte_offset: 144, target_rva: 0x36A90, target_id: Some("?GetDesc1@CDXGISwapChain@@UEAAJPEAUDXGI_SWAP_CHAIN_DESC1@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetDesc1(struct DXGI_SWAP_CHAIN_DESC1*)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DFC0, slot: 19, byte_offset: 152, target_rva: 0x74420, target_id: Some("?GetFullscreenDesc@CDXGISwapChain@@UEAAJPEAUDXGI_SWAP_CHAIN_FULLSCREEN_DESC@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetFullscreenDesc(struct DXGI_SWAP_CHAIN_FULLSCREEN_DESC *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DFC0, slot: 20, byte_offset: 160, target_rva: 0x74510, target_id: Some("?GetHwnd@CDXGISwapChain@@UEAAJPEAPEAUHWND__@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetHwnd(struct HWND__* *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DFC0, slot: 21, byte_offset: 168, target_rva: 0x73DA0, target_id: Some("?GetCoreWindow@CDXGISwapChain@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetCoreWindow(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DFC0, slot: 22, byte_offset: 176, target_rva: 0x1630, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DFC0, slot: 23, byte_offset: 184, target_rva: 0x74F40, target_id: Some("?IsTemporaryMonoSupported@CDXGISwapChain@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl CDXGISwapChain::IsTemporaryMonoSupported(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DFC0, slot: 24, byte_offset: 192, target_rva: 0x74810, target_id: Some("?GetRestrictToOutput@CDXGISwapChain@@UEAAJPEAPEAUIDXGIOutput@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetRestrictToOutput(struct IDXGIOutput * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DFC0, slot: 25, byte_offset: 200, target_rva: 0x77A90, target_id: Some("?SetBackgroundColor@CDXGISwapChain@@UEAAJPEBU_D3DCOLORVALUE@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::SetBackgroundColor(struct _D3DCOLORVALUE const *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DFC0, slot: 26, byte_offset: 208, target_rva: 0x73390, target_id: Some("?GetBackgroundColor@CDXGISwapChain@@UEAAJPEAU_D3DCOLORVALUE@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetBackgroundColor(struct _D3DCOLORVALUE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DFC0, slot: 27, byte_offset: 216, target_rva: 0x8560, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DFC0, slot: 28, byte_offset: 224, target_rva: 0x74860, target_id: Some("?GetRotation@CDXGISwapChain@@UEAAJPEAW4DXGI_MODE_ROTATION@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetRotation(enum DXGI_MODE_ROTATION *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DFC0, slot: 29, byte_offset: 232, target_rva: 0x8390, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DFC0, slot: 30, byte_offset: 240, target_rva: 0x74A10, target_id: Some("?GetSourceSize@CDXGISwapChain@@UEAAJPEAI0@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetSourceSize(unsigned int *, unsigned int *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DFC0, slot: 31, byte_offset: 248, target_rva: 0x7390, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DFC0, slot: 32, byte_offset: 256, target_rva: 0x84A0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DFC0, slot: 33, byte_offset: 264, target_rva: 0x57C0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DFC0, slot: 34, byte_offset: 272, target_rva: 0x8170, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DFC0, slot: 35, byte_offset: 280, target_rva: 0x74560, target_id: Some("?GetMatrixTransform@CDXGISwapChain@@UEAAJPEAUDXGI_MATRIX_3X2_F@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetMatrixTransform(struct DXGI_MATRIX_3X2_F *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DFC0, slot: 36, byte_offset: 288, target_rva: 0x73E90, target_id: Some("?GetCurrentBackBufferIndex@CDXGISwapChain@@UEAAIXZ"), target_name: Some("public: virtual unsigned int __cdecl CDXGISwapChain::GetCurrentBackBufferIndex(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DFC0, slot: 37, byte_offset: 296, target_rva: 0x70B60, target_id: Some("?CheckColorSpaceSupport@CDXGISwapChain@@UEAAJW4DXGI_COLOR_SPACE_TYPE@@PEAI@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::CheckColorSpaceSupport(enum DXGI_COLOR_SPACE_TYPE, unsigned int *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DFC0, slot: 38, byte_offset: 304, target_rva: 0x8600, target_id: Some("?SetColorSpace1@CDXGISwapChain@@UEAAJW4DXGI_COLOR_SPACE_TYPE@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::SetColorSpace1(enum DXGI_COLOR_SPACE_TYPE)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DFC0, slot: 39, byte_offset: 312, target_rva: 0x76D20, target_id: Some("?ResizeBuffers1@CDXGISwapChain@@UEAAJIIIW4DXGI_FORMAT@@IPEBIPEBQEAUIUnknown@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::ResizeBuffers1(unsigned int, unsigned int, unsigned int, enum DXGI_FORMAT, unsigned int, unsigned int const *, struct IUnknown * const *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DFC0, slot: 40, byte_offset: 320, target_rva: 0x8A10, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DFC0, slot: 41, byte_offset: 328, target_rva: 0x7A4B0, target_id: Some("?ApplySwapChainCreationStateFullScreen@CDXGISwapChainApplicationClass@@UEAAJPEAUDXGI_SWAP_CHAIN_DESC_INTERNAL@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChainApplicationClass::ApplySwapChainCreationStateFullScreen(struct DXGI_SWAP_CHAIN_DESC_INTERNAL *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DFC0, slot: 42, byte_offset: 336, target_rva: 0x26E80, target_id: Some("?GetControllingUnknown@CDXGISwapChainApplicationClass@@UEAAPEAUIUnknown@@XZ"), target_name: Some("public: virtual struct IUnknown * __cdecl CDXGISwapChainApplicationClass::GetControllingUnknown(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DFC0, slot: 43, byte_offset: 344, target_rva: 0x8BF0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DFC0, slot: 44, byte_offset: 352, target_rva: 0x26F20, target_id: Some("?LUCCompleteLayerConstruction@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl CMTUseCountedObject<class CDXGISwapChainApplicationClass>::LUCCompleteLayerConstruction(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9DFC0, slot: 45, byte_offset: 360, target_rva: 0x26F10, target_id: Some("?LUCBeginLayerDestruction@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CMTUseCountedObject<class CDXGISwapChainApplicationClass>::LUCBeginLayerDestruction(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E130, slot: 0, byte_offset: 0, target_rva: 0x30FC0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E130, slot: 1, byte_offset: 8, target_rva: 0x30470, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E130, slot: 2, byte_offset: 16, target_rva: 0x31420, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E130, slot: 3, byte_offset: 24, target_rva: 0x74BF0, target_id: Some("?HasProxyFrontBufferSurface@CDXGISwapChain@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl CDXGISwapChain::HasProxyFrontBufferSurface(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E130, slot: 4, byte_offset: 32, target_rva: 0x743E0, target_id: Some("?GetFrameStatisticsTest@CDXGISwapChain@@UEAAJPEAUDXGI_FRAME_STATISTICS_TEST@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetFrameStatisticsTest(struct DXGI_FRAME_STATISTICS_TEST *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E130, slot: 5, byte_offset: 40, target_rva: 0x72890, target_id: Some("?EmulateXBOXBehavior@CDXGISwapChain@@UEAAXH@Z"), target_name: Some("public: virtual void __cdecl CDXGISwapChain::EmulateXBOXBehavior(int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E130, slot: 6, byte_offset: 48, target_rva: 0x738B0, target_id: Some("?GetColorSpace1@CDXGISwapChain@@UEAA?AW4DXGI_COLOR_SPACE_TYPE@@XZ"), target_name: Some("public: virtual enum DXGI_COLOR_SPACE_TYPE __cdecl CDXGISwapChain::GetColorSpace1(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E130, slot: 7, byte_offset: 56, target_rva: 0x73470, target_id: Some("?GetBufferLayoutInfoTest@CDXGISwapChain@@UEAAXPEAUDXGI_BUFFER_LAYOUT_INFO_TEST@@@Z"), target_name: Some("public: virtual void __cdecl CDXGISwapChain::GetBufferLayoutInfoTest(struct DXGI_BUFFER_LAYOUT_INFO_TEST *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E130, slot: 8, byte_offset: 64, target_rva: 0x26EA0, target_id: Some("?GetDFlipOutput@CDXGISwapChain@@UEAAPEAUIDXGIOutput@@XZ"), target_name: Some("public: virtual struct IDXGIOutput * __cdecl CDXGISwapChain::GetDFlipOutput(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E130, slot: 9, byte_offset: 72, target_rva: 0x30A60, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E130, slot: 10, byte_offset: 80, target_rva: 0x73420, target_id: Some("?GetBufferConverterInfo@CDXGISwapChain@@UEAAXPEAUDXGI_BUFFER_CONVERTER_INFO@@@Z"), target_name: Some("public: virtual void __cdecl CDXGISwapChain::GetBufferConverterInfo(struct DXGI_BUFFER_CONVERTER_INFO *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E188, slot: 0, byte_offset: 0, target_rva: 0x30FA0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E188, slot: 1, byte_offset: 8, target_rva: 0x30450, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E188, slot: 2, byte_offset: 16, target_rva: 0x31400, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E188, slot: 3, byte_offset: 24, target_rva: 0x75C30, target_id: Some("?PresentBuffer@CDXGISwapChain@@UEAAJIII@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::PresentBuffer(unsigned int, unsigned int, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E188, slot: 4, byte_offset: 32, target_rva: 0x77FF0, target_id: Some("?SetSourceRect@CDXGISwapChain@@UEAAJPEBUtagRECT@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::SetSourceRect(struct tagRECT const *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E188, slot: 5, byte_offset: 40, target_rva: 0x780D0, target_id: Some("?SetTargetRect@CDXGISwapChain@@UEAAJPEBUtagRECT@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::SetTargetRect(struct tagRECT const *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E188, slot: 6, byte_offset: 48, target_rva: 0x77E30, target_id: Some("?SetDestSize@CDXGISwapChain@@UEAAJII@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::SetDestSize(unsigned int, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E188, slot: 7, byte_offset: 56, target_rva: 0x74950, target_id: Some("?GetSourceRect@CDXGISwapChain@@UEAAJPEAUtagRECT@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetSourceRect(struct tagRECT *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E188, slot: 8, byte_offset: 64, target_rva: 0x74B30, target_id: Some("?GetTargetRect@CDXGISwapChain@@UEAAJPEAUtagRECT@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetTargetRect(struct tagRECT *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E188, slot: 9, byte_offset: 72, target_rva: 0x74270, target_id: Some("?GetDestSize@CDXGISwapChain@@UEAAJPEAI0@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetDestSize(unsigned int *, unsigned int *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E188, slot: 10, byte_offset: 80, target_rva: 0x77C00, target_id: Some("?SetColorSpace@CDXGISwapChain@@UEAAJW4DXGI_MULTIPLANE_OVERLAY_YCbCr_FLAGS@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::SetColorSpace(enum DXGI_MULTIPLANE_OVERLAY_YCbCr_FLAGS)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E188, slot: 11, byte_offset: 88, target_rva: 0x738C0, target_id: Some("?GetColorSpace@CDXGISwapChain@@UEAA?AW4DXGI_MULTIPLANE_OVERLAY_YCbCr_FLAGS@@XZ"), target_name: Some("public: virtual enum DXGI_MULTIPLANE_OVERLAY_YCbCr_FLAGS __cdecl CDXGISwapChain::GetColorSpace(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E1E8, slot: 0, byte_offset: 0, target_rva: 0x30F80, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E1E8, slot: 1, byte_offset: 8, target_rva: 0x30430, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E1E8, slot: 2, byte_offset: 16, target_rva: 0x313E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E1E8, slot: 3, byte_offset: 24, target_rva: 0x5570, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E1E8, slot: 4, byte_offset: 32, target_rva: 0x261B0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E1E8, slot: 5, byte_offset: 40, target_rva: 0x73F00, target_id: Some("?GetCurrentCommandQueue@CDXGISwapChain@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetCurrentCommandQueue(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E218, slot: 0, byte_offset: 0, target_rva: 0x30F60, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E218, slot: 1, byte_offset: 8, target_rva: 0x30410, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E218, slot: 2, byte_offset: 16, target_rva: 0x313C0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E218, slot: 3, byte_offset: 24, target_rva: 0x8F70, target_id: Some("?GetFrameStatisticsMedia@CDXGISwapChain@@UEAAJPEAUDXGI_FRAME_STATISTICS_MEDIA@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetFrameStatisticsMedia(struct DXGI_FRAME_STATISTICS_MEDIA *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E218, slot: 4, byte_offset: 32, target_rva: 0x77F00, target_id: Some("?SetPresentDuration@CDXGISwapChain@@UEAAJI@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::SetPresentDuration(unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E218, slot: 5, byte_offset: 40, target_rva: 0x30A40, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E248, slot: 0, byte_offset: 0, target_rva: 0x30F40, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E248, slot: 1, byte_offset: 8, target_rva: 0x303F0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E248, slot: 2, byte_offset: 16, target_rva: 0x313A0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E248, slot: 3, byte_offset: 24, target_rva: 0x31640, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E248, slot: 4, byte_offset: 32, target_rva: 0x316A0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E248, slot: 5, byte_offset: 40, target_rva: 0x30C80, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E248, slot: 6, byte_offset: 48, target_rva: 0x30C20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E248, slot: 7, byte_offset: 56, target_rva: 0x30B60, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E248, slot: 8, byte_offset: 64, target_rva: 0x30AA0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E248, slot: 9, byte_offset: 72, target_rva: 0x77A70, target_id: Some("?SetAlphaMode@CDXGISwapChain@@UEAAXW4DXGI_ALPHA_MODE@@@Z"), target_name: Some("public: virtual void __cdecl CDXGISwapChain::SetAlphaMode(enum DXGI_ALPHA_MODE)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E248, slot: 10, byte_offset: 80, target_rva: 0x743A0, target_id: Some("?GetFrameStatisticsPartner@CDXGISwapChain@@UEAAJPEAUDXGI_FRAME_STATISTICS_PARTNER@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetFrameStatisticsPartner(struct DXGI_FRAME_STATISTICS_PARTNER *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E248, slot: 11, byte_offset: 88, target_rva: 0x30BC0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E2A8, slot: 0, byte_offset: 0, target_rva: 0x30F20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E2A8, slot: 1, byte_offset: 8, target_rva: 0x303D0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E2A8, slot: 2, byte_offset: 16, target_rva: 0x31380, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E2A8, slot: 3, byte_offset: 24, target_rva: 0x31620, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E2A8, slot: 4, byte_offset: 32, target_rva: 0x31680, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E2A8, slot: 5, byte_offset: 40, target_rva: 0x30C60, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E2A8, slot: 6, byte_offset: 48, target_rva: 0x30C00, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E2A8, slot: 7, byte_offset: 56, target_rva: 0x30B40, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E2E8, slot: 0, byte_offset: 0, target_rva: 0x30F00, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E2E8, slot: 1, byte_offset: 8, target_rva: 0x303B0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E2E8, slot: 2, byte_offset: 16, target_rva: 0x31360, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E2E8, slot: 3, byte_offset: 24, target_rva: 0x31600, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E2E8, slot: 4, byte_offset: 32, target_rva: 0x31660, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E2E8, slot: 5, byte_offset: 40, target_rva: 0x30C40, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E2E8, slot: 6, byte_offset: 48, target_rva: 0x30BE0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E2E8, slot: 7, byte_offset: 56, target_rva: 0x30B20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E2E8, slot: 8, byte_offset: 64, target_rva: 0x30CE0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E2E8, slot: 9, byte_offset: 72, target_rva: 0x30A80, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E2E8, slot: 10, byte_offset: 80, target_rva: 0x30B00, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E2E8, slot: 11, byte_offset: 88, target_rva: 0x315C0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E2E8, slot: 12, byte_offset: 96, target_rva: 0x315E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E2E8, slot: 13, byte_offset: 104, target_rva: 0x30AC0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E2E8, slot: 14, byte_offset: 112, target_rva: 0x30B80, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E2E8, slot: 15, byte_offset: 120, target_rva: 0x30BA0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E2E8, slot: 16, byte_offset: 128, target_rva: 0x14BE0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E2E8, slot: 17, byte_offset: 136, target_rva: 0x6A30, target_id: Some("?GetLogicalSurfaceHandle@CDXGISwapChain@@UEAAJPEA_K@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetLogicalSurfaceHandle(uint64_t *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E2E8, slot: 18, byte_offset: 144, target_rva: 0x86C0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E2E8, slot: 19, byte_offset: 152, target_rva: 0x7A8F0, target_id: Some("?GetCompositionSurface@CDXGISwapChain@@UEAAJPEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetCompositionSurface(void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E2E8, slot: 20, byte_offset: 160, target_rva: 0x16B90, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E2E8, slot: 21, byte_offset: 168, target_rva: 0x26260, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E2E8, slot: 22, byte_offset: 176, target_rva: 0x5FD0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E2E8, slot: 23, byte_offset: 184, target_rva: 0x149B0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E2E8, slot: 24, byte_offset: 192, target_rva: 0x7640, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E2E8, slot: 25, byte_offset: 200, target_rva: 0x271D0, target_id: Some("?SetPrivateFrameDuration@CDXGISwapChain@@UEAAJII@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::SetPrivateFrameDuration(unsigned int, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E2E8, slot: 26, byte_offset: 208, target_rva: 0x7AB20, target_id: Some("?SetHardwareProtection@CDXGISwapChain@@UEAAJH@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::SetHardwareProtection(int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E2E8, slot: 27, byte_offset: 216, target_rva: 0x26630, target_id: Some("?GetHardwareProtection@CDXGISwapChain@@UEAAJPEAH@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetHardwareProtection(int *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E2E8, slot: 28, byte_offset: 224, target_rva: 0x7AC50, target_id: Some("?SetLatencyHint@CDXGISwapChain@@UEAAJW4DXGI_LATENCY_HINT@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::SetLatencyHint(enum DXGI_LATENCY_HINT)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E2E8, slot: 29, byte_offset: 232, target_rva: 0x7AD40, target_id: Some("?SwapBuffers@CDXGISwapChain@@UEAAJII@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::SwapBuffers(unsigned int, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E2E8, slot: 30, byte_offset: 240, target_rva: 0x277A0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E2E8, slot: 31, byte_offset: 248, target_rva: 0x30AE0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E2E8, slot: 32, byte_offset: 256, target_rva: 0x20630, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E2E8, slot: 33, byte_offset: 264, target_rva: 0x2B8D0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E2E8, slot: 34, byte_offset: 272, target_rva: 0x6E560, target_id: Some("?SetFrontBufferRenderingMode@?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@UEAAJH@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChainDWMClass<class CDXGISwapChainDWMLegacy>::SetFrontBufferRenderingMode(int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E400, slot: 0, byte_offset: 0, target_rva: 0x30EE0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E400, slot: 1, byte_offset: 8, target_rva: 0x30390, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E400, slot: 2, byte_offset: 16, target_rva: 0x31340, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E400, slot: 3, byte_offset: 24, target_rva: 0x55790, target_id: Some("?RegisterDestructionCallback@CDestructionNotifier@@UEAAJP6AXPEAX@Z0PEAI@Z"), target_name: Some("public: virtual long __cdecl CDestructionNotifier::RegisterDestructionCallback(void (__cdecl *)(void *), void *, unsigned int *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E400, slot: 4, byte_offset: 32, target_rva: 0x55F80, target_id: Some("?UnregisterDestructionCallback@CDestructionNotifier@@UEAAJI@Z"), target_name: Some("public: virtual long __cdecl CDestructionNotifier::UnregisterDestructionCallback(unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E428, slot: 0, byte_offset: 0, target_rva: 0x30EC0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E428, slot: 1, byte_offset: 8, target_rva: 0x30370, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E428, slot: 2, byte_offset: 16, target_rva: 0x31320, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E428, slot: 3, byte_offset: 24, target_rva: 0x26F40, target_id: Some("?UCAddUse@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CMTUseCountedObject<class CDXGISwapChainDWMClass<class CDXGISwapChainDWMLegacy> >::UCAddUse(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E428, slot: 4, byte_offset: 32, target_rva: 0x26350, target_id: Some("?UCReleaseUse@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CMTUseCountedObject<class CDXGISwapChainDWMClass<class CDXGISwapChainDWMLegacy> >::UCReleaseUse(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E428, slot: 5, byte_offset: 40, target_rva: 0x268F0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E428, slot: 6, byte_offset: 48, target_rva: 0x78CD0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E428, slot: 7, byte_offset: 56, target_rva: 0x6EB20, target_id: Some("?UCDestroy@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CMTUseCountedObject<class CDXGISwapChainDWMClass<class CDXGISwapChainDWMLegacy> >::UCDestroy(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E428, slot: 8, byte_offset: 64, target_rva: 0x78D30, target_id: Some("?UCQueryInterface@CDXGISwapChain@@UEAAJKAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::UCQueryInterface(unsigned long, struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E470, slot: 0, byte_offset: 0, target_rva: 0x26920, target_id: Some("?QueryInterface@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CMTUseCountedObject<class CDXGISwapChainDWMClass<class CDXGISwapChainDWMLegacy> >::QueryInterface(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E470, slot: 1, byte_offset: 8, target_rva: 0x26030, target_id: Some("?AddRef@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CMTUseCountedObject<class CDXGISwapChainDWMClass<class CDXGISwapChainDWMLegacy> >::AddRef(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E470, slot: 2, byte_offset: 16, target_rva: 0x25860, target_id: Some("?Release@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CMTUseCountedObject<class CDXGISwapChainDWMClass<class CDXGISwapChainDWMLegacy> >::Release(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E470, slot: 3, byte_offset: 24, target_rva: 0x6E630, target_id: Some("?SetPrivateData@CDXGISwapChain@@UEAAJAEBU_GUID@@IPEBX@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::SetPrivateData(struct _GUID const &, unsigned int, void const *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E470, slot: 4, byte_offset: 32, target_rva: 0x6E9B0, target_id: Some("?SetPrivateDataInterface@CDXGISwapChain@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::SetPrivateDataInterface(struct _GUID const &, struct IUnknown const *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E470, slot: 5, byte_offset: 40, target_rva: 0x6D5D0, target_id: Some("?GetPrivateData@CDXGISwapChain@@UEAAJAEBU_GUID@@PEAIPEAX@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetPrivateData(struct _GUID const &, unsigned int *, void *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E470, slot: 6, byte_offset: 48, target_rva: 0x747C0, target_id: Some("?GetParent@CDXGISwapChain@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetParent(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E470, slot: 7, byte_offset: 56, target_rva: 0x74340, target_id: Some("?GetDevice@CDXGISwapChain@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetDevice(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E470, slot: 8, byte_offset: 64, target_rva: 0x14C0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E470, slot: 9, byte_offset: 72, target_rva: 0x203F0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E470, slot: 10, byte_offset: 80, target_rva: 0x28DE0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E470, slot: 11, byte_offset: 88, target_rva: 0x2ACB0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E470, slot: 12, byte_offset: 96, target_rva: 0x263F0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E470, slot: 13, byte_offset: 104, target_rva: 0x28220, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E470, slot: 14, byte_offset: 112, target_rva: 0x771F0, target_id: Some("?ResizeTarget@CDXGISwapChain@@UEAAJPEBUDXGI_MODE_DESC@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::ResizeTarget(struct DXGI_MODE_DESC const *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E470, slot: 15, byte_offset: 120, target_rva: 0x73AF0, target_id: Some("?GetContainingOutput@CDXGISwapChain@@UEAAJPEAPEAUIDXGIOutput@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetContainingOutput(struct IDXGIOutput * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E470, slot: 16, byte_offset: 128, target_rva: 0x74370, target_id: Some("?GetFrameStatistics@CDXGISwapChain@@UEAAJPEAUDXGI_FRAME_STATISTICS@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetFrameStatistics(struct DXGI_FRAME_STATISTICS *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E470, slot: 17, byte_offset: 136, target_rva: 0x20260, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E470, slot: 18, byte_offset: 144, target_rva: 0x36A90, target_id: Some("?GetDesc1@CDXGISwapChain@@UEAAJPEAUDXGI_SWAP_CHAIN_DESC1@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetDesc1(struct DXGI_SWAP_CHAIN_DESC1*)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E470, slot: 19, byte_offset: 152, target_rva: 0x74420, target_id: Some("?GetFullscreenDesc@CDXGISwapChain@@UEAAJPEAUDXGI_SWAP_CHAIN_FULLSCREEN_DESC@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetFullscreenDesc(struct DXGI_SWAP_CHAIN_FULLSCREEN_DESC *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E470, slot: 20, byte_offset: 160, target_rva: 0x74510, target_id: Some("?GetHwnd@CDXGISwapChain@@UEAAJPEAPEAUHWND__@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetHwnd(struct HWND__* *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E470, slot: 21, byte_offset: 168, target_rva: 0x73DA0, target_id: Some("?GetCoreWindow@CDXGISwapChain@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetCoreWindow(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E470, slot: 22, byte_offset: 176, target_rva: 0x1630, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E470, slot: 23, byte_offset: 184, target_rva: 0x74F40, target_id: Some("?IsTemporaryMonoSupported@CDXGISwapChain@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl CDXGISwapChain::IsTemporaryMonoSupported(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E470, slot: 24, byte_offset: 192, target_rva: 0x74810, target_id: Some("?GetRestrictToOutput@CDXGISwapChain@@UEAAJPEAPEAUIDXGIOutput@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetRestrictToOutput(struct IDXGIOutput * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E470, slot: 25, byte_offset: 200, target_rva: 0x77A90, target_id: Some("?SetBackgroundColor@CDXGISwapChain@@UEAAJPEBU_D3DCOLORVALUE@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::SetBackgroundColor(struct _D3DCOLORVALUE const *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E470, slot: 26, byte_offset: 208, target_rva: 0x73390, target_id: Some("?GetBackgroundColor@CDXGISwapChain@@UEAAJPEAU_D3DCOLORVALUE@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetBackgroundColor(struct _D3DCOLORVALUE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E470, slot: 27, byte_offset: 216, target_rva: 0x8560, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E470, slot: 28, byte_offset: 224, target_rva: 0x74860, target_id: Some("?GetRotation@CDXGISwapChain@@UEAAJPEAW4DXGI_MODE_ROTATION@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetRotation(enum DXGI_MODE_ROTATION *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E470, slot: 29, byte_offset: 232, target_rva: 0x8390, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E470, slot: 30, byte_offset: 240, target_rva: 0x74A10, target_id: Some("?GetSourceSize@CDXGISwapChain@@UEAAJPEAI0@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetSourceSize(unsigned int *, unsigned int *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E470, slot: 31, byte_offset: 248, target_rva: 0x7390, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E470, slot: 32, byte_offset: 256, target_rva: 0x84A0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E470, slot: 33, byte_offset: 264, target_rva: 0x57C0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E470, slot: 34, byte_offset: 272, target_rva: 0x8170, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E470, slot: 35, byte_offset: 280, target_rva: 0x74560, target_id: Some("?GetMatrixTransform@CDXGISwapChain@@UEAAJPEAUDXGI_MATRIX_3X2_F@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::GetMatrixTransform(struct DXGI_MATRIX_3X2_F *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E470, slot: 36, byte_offset: 288, target_rva: 0x73E90, target_id: Some("?GetCurrentBackBufferIndex@CDXGISwapChain@@UEAAIXZ"), target_name: Some("public: virtual unsigned int __cdecl CDXGISwapChain::GetCurrentBackBufferIndex(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E470, slot: 37, byte_offset: 296, target_rva: 0x70B60, target_id: Some("?CheckColorSpaceSupport@CDXGISwapChain@@UEAAJW4DXGI_COLOR_SPACE_TYPE@@PEAI@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::CheckColorSpaceSupport(enum DXGI_COLOR_SPACE_TYPE, unsigned int *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E470, slot: 38, byte_offset: 304, target_rva: 0x8600, target_id: Some("?SetColorSpace1@CDXGISwapChain@@UEAAJW4DXGI_COLOR_SPACE_TYPE@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::SetColorSpace1(enum DXGI_COLOR_SPACE_TYPE)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E470, slot: 39, byte_offset: 312, target_rva: 0x76D20, target_id: Some("?ResizeBuffers1@CDXGISwapChain@@UEAAJIIIW4DXGI_FORMAT@@IPEBIPEBQEAUIUnknown@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChain::ResizeBuffers1(unsigned int, unsigned int, unsigned int, enum DXGI_FORMAT, unsigned int, unsigned int const *, struct IUnknown * const *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E470, slot: 40, byte_offset: 320, target_rva: 0x8A10, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E470, slot: 41, byte_offset: 328, target_rva: 0x27D40, target_id: Some("?ApplySwapChainCreationStateFullScreen@?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@UEAAJPEAUDXGI_SWAP_CHAIN_DESC_INTERNAL@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChainDWMClass<class CDXGISwapChainDWMLegacy>::ApplySwapChainCreationStateFullScreen(struct DXGI_SWAP_CHAIN_DESC_INTERNAL *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E470, slot: 42, byte_offset: 336, target_rva: 0x26E70, target_id: Some("?GetControllingUnknown@?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@UEAAPEAUIUnknown@@XZ"), target_name: Some("public: virtual struct IUnknown * __cdecl CDXGISwapChainDWMClass<class CDXGISwapChainDWMLegacy>::GetControllingUnknown(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E470, slot: 43, byte_offset: 344, target_rva: 0x274D0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E470, slot: 44, byte_offset: 352, target_rva: 0x26F20, target_id: Some("?LUCCompleteLayerConstruction@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl CMTUseCountedObject<class CDXGISwapChainDWMClass<class CDXGISwapChainDWMLegacy> >::LUCCompleteLayerConstruction(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E470, slot: 45, byte_offset: 360, target_rva: 0x26F10, target_id: Some("?LUCBeginLayerDestruction@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CMTUseCountedObject<class CDXGISwapChainDWMClass<class CDXGISwapChainDWMLegacy> >::LUCBeginLayerDestruction(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E5E0, slot: 0, byte_offset: 0, target_rva: 0x2BA30, target_id: Some("?QueryInterface@?$CComContainedObject@VCDXGISwapChainDWMLegacy@@@ATL@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl ATL::CComContainedObject<class CDXGISwapChainDWMLegacy>::QueryInterface(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E5E0, slot: 1, byte_offset: 8, target_rva: 0x26390, target_id: Some("?AddRef@?$CComContainedObject@VCDXGISwapChainDWMLegacy@@@ATL@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl ATL::CComContainedObject<class CDXGISwapChainDWMLegacy>::AddRef(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E5E0, slot: 2, byte_offset: 16, target_rva: 0x263C0, target_id: Some("?Release@?$CComContainedObject@VCDXGISwapChainDWMLegacy@@@ATL@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl ATL::CComContainedObject<class CDXGISwapChainDWMLegacy>::Release(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E5E0, slot: 3, byte_offset: 24, target_rva: 0x7ACA0, target_id: Some("?SetPrivateData@CDXGISwapChainDWMLegacy@@UEAAJAEBU_GUID@@IPEBX@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChainDWMLegacy::SetPrivateData(struct _GUID const &, unsigned int, void const *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E5E0, slot: 4, byte_offset: 32, target_rva: 0x7ACD0, target_id: Some("?SetPrivateDataInterface@CDXGISwapChainDWMLegacy@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChainDWMLegacy::SetPrivateDataInterface(struct _GUID const &, struct IUnknown const *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E5E0, slot: 5, byte_offset: 40, target_rva: 0x7AA40, target_id: Some("?GetPrivateData@CDXGISwapChainDWMLegacy@@UEAAJAEBU_GUID@@PEAIPEAX@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChainDWMLegacy::GetPrivateData(struct _GUID const &, unsigned int *, void *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E5E0, slot: 6, byte_offset: 48, target_rva: 0x7AA10, target_id: Some("?GetParent@CDXGISwapChainDWMLegacy@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChainDWMLegacy::GetParent(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E5E0, slot: 7, byte_offset: 56, target_rva: 0x7A980, target_id: Some("?GetDevice@CDXGISwapChainDWMLegacy@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChainDWMLegacy::GetDevice(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E5E0, slot: 8, byte_offset: 64, target_rva: 0x7AA70, target_id: Some("?Present@CDXGISwapChainDWMLegacy@@UEAAJII@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChainDWMLegacy::Present(unsigned int, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E5E0, slot: 9, byte_offset: 72, target_rva: 0x2BA60, target_id: Some("?GetBuffer@CDXGISwapChainDWMLegacy@@UEAAJIAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChainDWMLegacy::GetBuffer(unsigned int, struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E5E0, slot: 10, byte_offset: 80, target_rva: 0x2BB80, target_id: Some("?GetDesc@CDXGISwapChainDWMLegacy@@UEAAJPEAUDXGI_SWAP_CHAIN_DESC@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChainDWMLegacy::GetDesc(struct DXGI_SWAP_CHAIN_DESC *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E5E0, slot: 11, byte_offset: 88, target_rva: 0x7AAA0, target_id: Some("?ResizeBuffers@CDXGISwapChainDWMLegacy@@UEAAJIIIW4DXGI_FORMAT@@I@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChainDWMLegacy::ResizeBuffers(unsigned int, unsigned int, unsigned int, enum DXGI_FORMAT, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E5E0, slot: 12, byte_offset: 96, target_rva: 0x7AAC0, target_id: Some("?ResizeTarget@CDXGISwapChainDWMLegacy@@UEAAJPEBUDXGI_MODE_DESC@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChainDWMLegacy::ResizeTarget(struct DXGI_MODE_DESC const *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E5E0, slot: 13, byte_offset: 104, target_rva: 0x7A950, target_id: Some("?GetContainingOutput@CDXGISwapChainDWMLegacy@@UEAAJPEAPEAUIDXGIOutput@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChainDWMLegacy::GetContainingOutput(struct IDXGIOutput * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E5E0, slot: 14, byte_offset: 112, target_rva: 0x7A9B0, target_id: Some("?GetFrameStatistics@CDXGISwapChainDWMLegacy@@UEAAJPEAUDXGI_FRAME_STATISTICS@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChainDWMLegacy::GetFrameStatistics(struct DXGI_FRAME_STATISTICS *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E5E0, slot: 15, byte_offset: 120, target_rva: 0x23110, target_id: Some("?GetLastPresentCount@CDXGISwapChainDWMLegacy@@UEAAJPEAI@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChainDWMLegacy::GetLastPresentCount(unsigned int *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E5E0, slot: 16, byte_offset: 128, target_rva: 0x22880, target_id: Some("?PresentDWM@CDXGISwapChainDWMLegacy@@UEAAJIIIPEBUtagRECT@@IPEBUDXGI_SCROLL_RECT@@PEAUIDXGIResource@@I@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChainDWMLegacy::PresentDWM(unsigned int, unsigned int, unsigned int, struct tagRECT const *, unsigned int, struct DXGI_SCROLL_RECT const *, struct IDXGIResource *, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E5E0, slot: 17, byte_offset: 136, target_rva: 0x7A9E0, target_id: Some("?GetLogicalSurfaceHandle@CDXGISwapChainDWMLegacy@@UEAAJPEA_K@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChainDWMLegacy::GetLogicalSurfaceHandle(uint64_t *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E5E0, slot: 18, byte_offset: 144, target_rva: 0x8BB0, target_id: Some("?CheckDirectFlipSupport@CDXGISwapChainDWMLegacy@@UEAAJIPEAUIDXGIResource@@PEAH@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChainDWMLegacy::CheckDirectFlipSupport(unsigned int, struct IDXGIResource *, int *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E5E0, slot: 19, byte_offset: 152, target_rva: 0x7A920, target_id: Some("?GetCompositionSurface@CDXGISwapChainDWMLegacy@@UEAAJPEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChainDWMLegacy::GetCompositionSurface(void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E5E0, slot: 20, byte_offset: 160, target_rva: 0x22940, target_id: Some("?GetFrameStatisticsDWM@CDXGISwapChainDWMLegacy@@UEAAJPEAUDXGI_FRAME_STATISTICS_DWM@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChainDWMLegacy::GetFrameStatisticsDWM(struct DXGI_FRAME_STATISTICS_DWM *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E5E0, slot: 21, byte_offset: 168, target_rva: 0x26240, target_id: Some("?GetMultiplaneOverlayCaps@CDXGISwapChainDWMLegacy@@UEAAJPEAUDXGI_MULTIPLANE_OVERLAY_CAPS@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChainDWMLegacy::GetMultiplaneOverlayCaps(struct DXGI_MULTIPLANE_OVERLAY_CAPS *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E5E0, slot: 22, byte_offset: 176, target_rva: 0x7F40, target_id: Some("?CheckMultiplaneOverlaySupport@CDXGISwapChainDWMLegacy@@UEAAJIPEBUDXGI_CHECK_MULTIPLANEOVERLAYSUPPORT_PLANE_INFO@@PEAH1@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChainDWMLegacy::CheckMultiplaneOverlaySupport(unsigned int, struct DXGI_CHECK_MULTIPLANEOVERLAYSUPPORT_PLANE_INFO const *, int *, int *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E5E0, slot: 23, byte_offset: 184, target_rva: 0x14990, target_id: Some("?PresentMultiplaneOverlay@CDXGISwapChainDWMLegacy@@UEAAJIIW4DXGI_HDR_METADATA_TYPE@@PEBXIPEBU_DXGI_PRESENT_MULTIPLANE_OVERLAY@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChainDWMLegacy::PresentMultiplaneOverlay(unsigned int, unsigned int, enum DXGI_HDR_METADATA_TYPE, void const *, unsigned int, struct _DXGI_PRESENT_MULTIPLANE_OVERLAY const *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E5E0, slot: 24, byte_offset: 192, target_rva: 0x7A8B0, target_id: Some("?CheckPresentDurationSupport@CDXGISwapChainDWMLegacy@@UEAAJIPEAI0@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChainDWMLegacy::CheckPresentDurationSupport(unsigned int, unsigned int *, unsigned int *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E5E0, slot: 25, byte_offset: 200, target_rva: 0x7AD10, target_id: Some("?SetPrivateFrameDuration@CDXGISwapChainDWMLegacy@@UEAAJII@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChainDWMLegacy::SetPrivateFrameDuration(unsigned int, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E5E0, slot: 26, byte_offset: 208, target_rva: 0x7AC20, target_id: Some("?SetHardwareProtection@CDXGISwapChainDWMLegacy@@UEAAJH@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChainDWMLegacy::SetHardwareProtection(int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E5E0, slot: 27, byte_offset: 216, target_rva: 0x26660, target_id: Some("?GetHardwareProtection@CDXGISwapChainDWMLegacy@@UEAAJPEAH@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChainDWMLegacy::GetHardwareProtection(int *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E5E0, slot: 28, byte_offset: 224, target_rva: 0x7AC70, target_id: Some("?SetLatencyHint@CDXGISwapChainDWMLegacy@@UEAAJW4DXGI_LATENCY_HINT@@@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChainDWMLegacy::SetLatencyHint(enum DXGI_LATENCY_HINT)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E5E0, slot: 29, byte_offset: 232, target_rva: 0x7AE40, target_id: Some("?SwapBuffers@CDXGISwapChainDWMLegacy@@UEAAJII@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChainDWMLegacy::SwapBuffers(unsigned int, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E5E0, slot: 30, byte_offset: 240, target_rva: 0x27A00, target_id: Some("?CheckDwmVidPnOwnership@CDXGISwapChainDWMLegacy@@UEAAJPEAH@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChainDWMLegacy::CheckDwmVidPnOwnership(int *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E5E0, slot: 31, byte_offset: 248, target_rva: 0x271C0, target_id: Some("?GetCurrentBackBufferIndex@CDXGISwapChainDWMLegacy@@UEAAIXZ"), target_name: Some("public: virtual unsigned int __cdecl CDXGISwapChainDWMLegacy::GetCurrentBackBufferIndex(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E5E0, slot: 32, byte_offset: 256, target_rva: 0x23AD0, target_id: Some("?GetBackBufferImplicitRotationCount@CDXGISwapChainDWMLegacy@@UEAAIXZ"), target_name: Some("public: virtual unsigned int __cdecl CDXGISwapChainDWMLegacy::GetBackBufferImplicitRotationCount(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E5E0, slot: 33, byte_offset: 264, target_rva: 0x2BB50, target_id: Some("?GetFrontBufferRenderingCapability@CDXGISwapChainDWMLegacy@@UEAA?AW4DXGI_FRONT_BUFFER_RENDERING_CAPABILITY@@XZ"), target_name: Some("public: virtual enum DXGI_FRONT_BUFFER_RENDERING_CAPABILITY __cdecl CDXGISwapChainDWMLegacy::GetFrontBufferRenderingCapability(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E5E0, slot: 34, byte_offset: 272, target_rva: 0x7AAF0, target_id: Some("?SetFrontBufferRenderingMode@CDXGISwapChainDWMLegacy@@UEAAJH@Z"), target_name: Some("public: virtual long __cdecl CDXGISwapChainDWMLegacy::SetFrontBufferRenderingMode(int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E6F8, slot: 0, byte_offset: 0, target_rva: 0x25DD0, target_id: Some("?QueryInterface@?$CComCachedTearOffObject@VCDXGISwapChainDWMLegacy@@@ATL@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl ATL::CComCachedTearOffObject<class CDXGISwapChainDWMLegacy>::QueryInterface(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E6F8, slot: 1, byte_offset: 8, target_rva: 0x2BB00, target_id: Some("?AddRef@?$CComCachedTearOffObject@VCDXGISwapChainDWMLegacy@@@ATL@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl ATL::CComCachedTearOffObject<class CDXGISwapChainDWMLegacy>::AddRef(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E6F8, slot: 2, byte_offset: 16, target_rva: 0x27610, target_id: Some("?Release@?$CComCachedTearOffObject@VCDXGISwapChainDWMLegacy@@@ATL@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl ATL::CComCachedTearOffObject<class CDXGISwapChainDWMLegacy>::Release(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E710, slot: 0, byte_offset: 0, target_rva: 0x61440, target_id: Some("?QueryInterface@?$CDXGIIUnknownNotifier@XVCDXGIOutput@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CDXGIIUnknownNotifier<void, class CDXGIOutput>::QueryInterface(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E710, slot: 1, byte_offset: 8, target_rva: 0x26CC0, target_id: Some("?AddRef@?$CDXGIIUnknownNotifier@XVCDXGIOutput@@@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CDXGIIUnknownNotifier<void, class CDXGIOutput>::AddRef(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E710, slot: 2, byte_offset: 16, target_rva: 0x2B7F0, target_id: Some("?Release@?$CDXGIIUnknownNotifier@XVCDXGIOutput@@@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CDXGIIUnknownNotifier<void, class CDXGIOutput>::Release(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E728, slot: 0, byte_offset: 0, target_rva: 0x2BCA0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E728, slot: 1, byte_offset: 8, target_rva: 0x2C800, target_id: Some("?what@exception@@UEBAPEBDXZ"), target_name: Some("public: virtual char const * __cdecl exception::what(void) const"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E738, slot: 0, byte_offset: 0, target_rva: 0x2BCA0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9E738, slot: 1, byte_offset: 8, target_rva: 0x2BD80, target_id: Some("?what@bad_function_call@std@@UEBAPEBDXZ"), target_name: Some("public: virtual char const * __cdecl std::bad_function_call::what(void) const"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9F100, slot: 0, byte_offset: 0, target_rva: 0x2C730, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9F288, slot: 0, byte_offset: 0, target_rva: 0x4F5B0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9F288, slot: 1, byte_offset: 8, target_rva: 0x2C6E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9F288, slot: 2, byte_offset: 16, target_rva: 0x2C6E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9F288, slot: 3, byte_offset: 24, target_rva: 0x2C6E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9F288, slot: 4, byte_offset: 32, target_rva: 0x2C6E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9F370, slot: 0, byte_offset: 0, target_rva: 0x5BAB0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9F370, slot: 1, byte_offset: 8, target_rva: 0x2C6E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9F370, slot: 2, byte_offset: 16, target_rva: 0x2C6E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9F370, slot: 3, byte_offset: 24, target_rva: 0x2C6E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9F370, slot: 4, byte_offset: 32, target_rva: 0x26D30, target_id: Some("?Rotation@CSourceBits@@UEAA?AW4DXGI_MODE_ROTATION@@XZ"), target_name: Some("public: virtual enum DXGI_MODE_ROTATION __cdecl CSourceBits::Rotation(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9F538, slot: 0, byte_offset: 0, target_rva: 0x63570, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9F538, slot: 1, byte_offset: 8, target_rva: 0x2C800, target_id: Some("?what@exception@@UEBAPEBDXZ"), target_name: Some("public: virtual char const * __cdecl exception::what(void) const"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9F578, slot: 0, byte_offset: 0, target_rva: 0x235C0, target_id: Some("?Register@CTelemetryHelper@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl CTelemetryHelper::Register(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9F578, slot: 1, byte_offset: 8, target_rva: 0x661A0, target_id: Some("?UnRegister@CTelemetryHelper@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CTelemetryHelper::UnRegister(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9F588, slot: 0, byte_offset: 0, target_rva: 0x2F7C0, target_id: Some("?QueryInterface@SwapChainAssistant@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl SwapChainAssistant::QueryInterface(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9F588, slot: 1, byte_offset: 8, target_rva: 0x26E30, target_id: Some("?AddRef@SwapChainAssistant@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl SwapChainAssistant::AddRef(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9F588, slot: 2, byte_offset: 16, target_rva: 0x2F830, target_id: Some("?Release@SwapChainAssistant@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl SwapChainAssistant::Release(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9F588, slot: 3, byte_offset: 24, target_rva: 0x2F570, target_id: Some("?GetLUID@SwapChainAssistant@@UEAA?AU_LUID@@XZ"), target_name: Some("public: virtual struct _LUID __cdecl SwapChainAssistant::GetLUID(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9F588, slot: 4, byte_offset: 32, target_rva: 0x2F590, target_id: Some("?GetSwapChainObject@SwapChainAssistant@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl SwapChainAssistant::GetSwapChainObject(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9F588, slot: 5, byte_offset: 40, target_rva: 0x2F560, target_id: Some("?GetCurrentResourceAndCommandQueue@SwapChainAssistant@@UEAAJAEBU_GUID@@PEAPEAX01@Z"), target_name: Some("public: virtual long __cdecl SwapChainAssistant::GetCurrentResourceAndCommandQueue(struct _GUID const &, void * *, struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9F588, slot: 6, byte_offset: 48, target_rva: 0x2F5A0, target_id: Some("?InsertImplicitSync@SwapChainAssistant@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl SwapChainAssistant::InsertImplicitSync(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x9F5C0, slot: 0, byte_offset: 0, target_rva: 0x2C6E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9F5C0, slot: 1, byte_offset: 8, target_rva: 0x2C6E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9F5C0, slot: 2, byte_offset: 16, target_rva: 0x2C6E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9F5C0, slot: 3, byte_offset: 24, target_rva: 0x2C6E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9F5C0, slot: 4, byte_offset: 32, target_rva: 0x2C6E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9F5C0, slot: 5, byte_offset: 40, target_rva: 0x8C480, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9F5C0, slot: 6, byte_offset: 48, target_rva: 0x2C6E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9F5C0, slot: 7, byte_offset: 56, target_rva: 0x8DC30, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9F5C0, slot: 8, byte_offset: 64, target_rva: 0x8DCF0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9F5C0, slot: 9, byte_offset: 72, target_rva: 0x8DCD0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9F5C0, slot: 10, byte_offset: 80, target_rva: 0x274B0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9F5C0, slot: 11, byte_offset: 88, target_rva: 0x8DC80, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9F5C0, slot: 12, byte_offset: 96, target_rva: 0x8C4B0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9F5C0, slot: 13, byte_offset: 104, target_rva: 0x274A0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9F5C0, slot: 14, byte_offset: 112, target_rva: 0x8C4E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9F5C0, slot: 15, byte_offset: 120, target_rva: 0x8DD80, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9F5C0, slot: 16, byte_offset: 128, target_rva: 0x8DDA0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9F5C0, slot: 17, byte_offset: 136, target_rva: 0x26A40, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9F5C0, slot: 18, byte_offset: 144, target_rva: 0x8C400, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9F658, slot: 0, byte_offset: 0, target_rva: 0x8C5D0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9F658, slot: 1, byte_offset: 8, target_rva: 0x2C6E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9F658, slot: 2, byte_offset: 16, target_rva: 0x2C6E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9F658, slot: 3, byte_offset: 24, target_rva: 0x2C6E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9F658, slot: 4, byte_offset: 32, target_rva: 0x2C6E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9F658, slot: 5, byte_offset: 40, target_rva: 0x2C6E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9F688, slot: 0, byte_offset: 0, target_rva: 0x8C600, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9F688, slot: 1, byte_offset: 8, target_rva: 0x8C4E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9F688, slot: 2, byte_offset: 16, target_rva: 0x929F0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9F688, slot: 3, byte_offset: 24, target_rva: 0x92A10, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9F688, slot: 4, byte_offset: 32, target_rva: 0x26A40, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x9F688, slot: 5, byte_offset: 40, target_rva: 0x92500, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0040, slot: 0, byte_offset: 0, target_rva: 0x2C6E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0040, slot: 1, byte_offset: 8, target_rva: 0x2C6E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0050, slot: 0, byte_offset: 0, target_rva: 0x216E0, target_id: Some("?TakeLock@CLockedFactoryChild@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CLockedFactoryChild::TakeLock(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0050, slot: 1, byte_offset: 8, target_rva: 0x24A00, target_id: Some("?ReleaseLock@CLockedFactoryChild@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CLockedFactoryChild::ReleaseLock(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0468, slot: 0, byte_offset: 0, target_rva: 0x4F5E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0468, slot: 1, byte_offset: 8, target_rva: 0x51FE0, target_id: Some("?what@ResultException@wil@@UEBAPEBDXZ"), target_name: Some("public: virtual char const * __cdecl wil::ResultException::what(void) const"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0478, slot: 0, byte_offset: 0, target_rva: 0x22910, target_id: Some("?TakeLock@?$CLockedIndirectFactoryChild@VCDXGIOutput@@@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CLockedIndirectFactoryChild<class CDXGIOutput>::TakeLock(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0478, slot: 1, byte_offset: 8, target_rva: 0x362E0, target_id: Some("?ReleaseLock@?$CLockedIndirectFactoryChild@VCDXGIOutput@@@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CLockedIndirectFactoryChild<class CDXGIOutput>::ReleaseLock(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0488, slot: 0, byte_offset: 0, target_rva: 0x22910, target_id: Some("?TakeLock@?$CLockedIndirectFactoryChild@VCDXGIAdapter@@@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CLockedIndirectFactoryChild<class CDXGIAdapter>::TakeLock(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0488, slot: 1, byte_offset: 8, target_rva: 0x23040, target_id: Some("?ReleaseLock@?$CLockedIndirectFactoryChild@VCDXGIAdapter@@@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CLockedIndirectFactoryChild<class CDXGIAdapter>::ReleaseLock(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0498, slot: 0, byte_offset: 0, target_rva: 0x2FB80, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0498, slot: 1, byte_offset: 8, target_rva: 0x2FB20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0498, slot: 2, byte_offset: 16, target_rva: 0x2FC40, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0498, slot: 3, byte_offset: 24, target_rva: 0x61140, target_id: Some("?ModifyGammaControl@CDXGIOutput@@UEAAJPEBUDXGI_RGB@@0@Z"), target_name: Some("public: virtual long __cdecl CDXGIOutput::ModifyGammaControl(struct DXGI_RGB const *, struct DXGI_RGB const *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA04B8, slot: 0, byte_offset: 0, target_rva: 0x2FB60, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA04B8, slot: 1, byte_offset: 8, target_rva: 0x2FB00, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA04B8, slot: 2, byte_offset: 16, target_rva: 0x2FC20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA04B8, slot: 3, byte_offset: 24, target_rva: 0x60F90, target_id: Some("?HasDDAClient@CDXGIOutput@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl CDXGIOutput::HasDDAClient(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA04B8, slot: 4, byte_offset: 32, target_rva: 0x20F00, target_id: Some("?GetDesc@CDXGIOutput@@UEAAJPEAUDXGI_OUTPUT_DWM_DESC@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIOutput::GetDesc(struct DXGI_OUTPUT_DWM_DESC *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA04B8, slot: 5, byte_offset: 40, target_rva: 0x5E5A0, target_id: Some("?FindClosestMatchingModeFromDesktop@CDXGIOutput@@UEAAJPEBUDXGI_MODE_DESC1@@PEAU2@PEAUIUnknown@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIOutput::FindClosestMatchingModeFromDesktop(struct DXGI_MODE_DESC1const *, struct DXGI_MODE_DESC1*, struct IUnknown *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA04B8, slot: 6, byte_offset: 48, target_rva: 0x276C0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA04B8, slot: 7, byte_offset: 56, target_rva: 0x206C0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA04B8, slot: 8, byte_offset: 64, target_rva: 0x5FFB0, target_id: Some("?GetFrameStatisticsDWM@CDXGIOutput@@UEAAJPEAUDXGI_FRAME_STATISTICS_DWM@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIOutput::GetFrameStatisticsDWM(struct DXGI_FRAME_STATISTICS_DWM *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA04B8, slot: 9, byte_offset: 72, target_rva: 0x2B960, target_id: Some("?GetVBlankEvent@CDXGIOutput@@UEAAJPEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CDXGIOutput::GetVBlankEvent(void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA04B8, slot: 10, byte_offset: 80, target_rva: 0x2B740, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA04B8, slot: 11, byte_offset: 88, target_rva: 0x18C00, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA04B8, slot: 12, byte_offset: 96, target_rva: 0x8AA0, target_id: Some("?GetStereoCaps@CDXGIOutput@@UEAAJPEAK@Z"), target_name: Some("public: virtual long __cdecl CDXGIOutput::GetStereoCaps(unsigned long *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0520, slot: 0, byte_offset: 0, target_rva: 0x2FB40, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0520, slot: 1, byte_offset: 8, target_rva: 0x2FAE0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0520, slot: 2, byte_offset: 16, target_rva: 0x2FC00, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0520, slot: 3, byte_offset: 24, target_rva: 0x55790, target_id: Some("?RegisterDestructionCallback@CDestructionNotifier@@UEAAJP6AXPEAX@Z0PEAI@Z"), target_name: Some("public: virtual long __cdecl CDestructionNotifier::RegisterDestructionCallback(void (__cdecl *)(void *), void *, unsigned int *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0520, slot: 4, byte_offset: 32, target_rva: 0x55F80, target_id: Some("?UnregisterDestructionCallback@CDestructionNotifier@@UEAAJI@Z"), target_name: Some("public: virtual long __cdecl CDestructionNotifier::UnregisterDestructionCallback(unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0548, slot: 0, byte_offset: 0, target_rva: 0x55770, target_id: Some("?QueryInterface@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl ATL::CComObject<class CDXGIHMDEmulatedOutput>::QueryInterface(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0548, slot: 1, byte_offset: 8, target_rva: 0x26A80, target_id: Some("?AddRef@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl ATL::CComObject<class CDXGIHMDEmulatedOutput>::AddRef(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0548, slot: 2, byte_offset: 16, target_rva: 0x55850, target_id: Some("?Release@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl ATL::CComObject<class CDXGIHMDEmulatedOutput>::Release(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0548, slot: 3, byte_offset: 24, target_rva: 0x55BF0, target_id: Some("?SetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput6@@@@UEAAJAEBU_GUID@@IPEBX@Z"), target_name: Some("public: virtual long __cdecl CDXGIObjectImpl<class ATL::CComMultiThreadModelNoCS, struct IDXGIOutput6>::SetPrivateData(struct _GUID const &, unsigned int, void const *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0548, slot: 4, byte_offset: 32, target_rva: 0x55EE0, target_id: Some("?SetPrivateDataInterface@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput6@@@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIObjectImpl<class ATL::CComMultiThreadModelNoCS, struct IDXGIOutput6>::SetPrivateDataInterface(struct _GUID const &, struct IUnknown const *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0548, slot: 5, byte_offset: 40, target_rva: 0x55540, target_id: Some("?GetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput6@@@@UEAAJAEBU_GUID@@PEAIPEAX@Z"), target_name: Some("public: virtual long __cdecl CDXGIObjectImpl<class ATL::CComMultiThreadModelNoCS, struct IDXGIOutput6>::GetPrivateData(struct _GUID const &, unsigned int *, void *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0548, slot: 6, byte_offset: 48, target_rva: 0x26840, target_id: Some("?GetParent@CDXGIOutput@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CDXGIOutput::GetParent(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0548, slot: 7, byte_offset: 56, target_rva: 0x5EED0, target_id: Some("?GetDesc@CDXGIHMDEmulatedOutput@@UEAAJPEAUDXGI_OUTPUT_DESC@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIHMDEmulatedOutput::GetDesc(struct DXGI_OUTPUT_DESC *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0548, slot: 8, byte_offset: 64, target_rva: 0x5EFA0, target_id: Some("?GetDisplayModeList@CDXGIOutput@@UEAAJW4DXGI_FORMAT@@IPEAIPEAUDXGI_MODE_DESC@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIOutput::GetDisplayModeList(enum DXGI_FORMAT, unsigned int, unsigned int *, struct DXGI_MODE_DESC *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0548, slot: 9, byte_offset: 72, target_rva: 0x5E3D0, target_id: Some("?FindClosestMatchingMode@CDXGIOutput@@UEAAJPEBUDXGI_MODE_DESC@@PEAU2@PEAUIUnknown@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIOutput::FindClosestMatchingMode(struct DXGI_MODE_DESC const *, struct DXGI_MODE_DESC *, struct IUnknown *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0548, slot: 10, byte_offset: 80, target_rva: 0x208D0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0548, slot: 11, byte_offset: 88, target_rva: 0x61E20, target_id: Some("?TakeOwnership@CDXGIOutput@@UEAAJPEAUIUnknown@@H@Z"), target_name: Some("public: virtual long __cdecl CDXGIOutput::TakeOwnership(struct IUnknown *, int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0548, slot: 12, byte_offset: 96, target_rva: 0x61540, target_id: Some("?ReleaseOwnership@CDXGIOutput@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CDXGIOutput::ReleaseOwnership(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0548, slot: 13, byte_offset: 104, target_rva: 0x60490, target_id: Some("?GetGammaControlCapabilities@CDXGIOutput@@UEAAJPEAUDXGI_GAMMA_CONTROL_CAPABILITIES@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIOutput::GetGammaControlCapabilities(struct DXGI_GAMMA_CONTROL_CAPABILITIES *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0548, slot: 14, byte_offset: 112, target_rva: 0x61900, target_id: Some("?SetGammaControl@CDXGIOutput@@UEAAJPEBUDXGI_GAMMA_CONTROL@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIOutput::SetGammaControl(struct DXGI_GAMMA_CONTROL const *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0548, slot: 15, byte_offset: 120, target_rva: 0x60360, target_id: Some("?GetGammaControl@CDXGIOutput@@UEAAJPEAUDXGI_GAMMA_CONTROL@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIOutput::GetGammaControl(struct DXGI_GAMMA_CONTROL *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0548, slot: 16, byte_offset: 128, target_rva: 0x61770, target_id: Some("?SetDisplaySurface@CDXGIOutput@@UEAAJPEAUIDXGISurface@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIOutput::SetDisplaySurface(struct IDXGISurface *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0548, slot: 17, byte_offset: 136, target_rva: 0x5F060, target_id: Some("?GetDisplaySurfaceData@CDXGIOutput@@UEAAJPEAUIDXGISurface@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIOutput::GetDisplaySurfaceData(struct IDXGISurface *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0548, slot: 18, byte_offset: 144, target_rva: 0x5FEA0, target_id: Some("?GetFrameStatistics@CDXGIOutput@@UEAAJPEAUDXGI_FRAME_STATISTICS@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIOutput::GetFrameStatistics(struct DXGI_FRAME_STATISTICS *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0548, slot: 19, byte_offset: 152, target_rva: 0x5EF40, target_id: Some("?GetDisplayModeList1@CDXGIOutput@@UEAAJW4DXGI_FORMAT@@IPEAIPEAUDXGI_MODE_DESC1@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIOutput::GetDisplayModeList1(enum DXGI_FORMAT, unsigned int, unsigned int *, struct DXGI_MODE_DESC1*)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0548, slot: 20, byte_offset: 160, target_rva: 0x5E2A0, target_id: Some("?FindClosestMatchingMode1@CDXGIHMDEmulatedOutput@@UEAAJPEBUDXGI_MODE_DESC1@@PEAU2@PEAUIUnknown@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIHMDEmulatedOutput::FindClosestMatchingMode1(struct DXGI_MODE_DESC1const *, struct DXGI_MODE_DESC1*, struct IUnknown *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0548, slot: 21, byte_offset: 168, target_rva: 0x5F040, target_id: Some("?GetDisplaySurfaceData1@CDXGIOutput@@UEAAJPEAUIDXGIResource@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIOutput::GetDisplaySurfaceData1(struct IDXGIResource *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0548, slot: 22, byte_offset: 176, target_rva: 0x5DCB0, target_id: Some("?DuplicateOutput@CDXGIOutput@@UEAAJPEAUIUnknown@@PEAPEAUIDXGIOutputDuplication@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIOutput::DuplicateOutput(struct IUnknown *, struct IDXGIOutputDuplication * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0548, slot: 23, byte_offset: 184, target_rva: 0x26D50, target_id: Some("?SupportsOverlays@CDXGIHMDEmulatedOutput@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl CDXGIHMDEmulatedOutput::SupportsOverlays(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0548, slot: 24, byte_offset: 192, target_rva: 0x5BC50, target_id: Some("?CheckOverlaySupport@CDXGIHMDEmulatedOutput@@UEAAJW4DXGI_FORMAT@@PEAUIUnknown@@PEAI@Z"), target_name: Some("public: virtual long __cdecl CDXGIHMDEmulatedOutput::CheckOverlaySupport(enum DXGI_FORMAT, struct IUnknown *, unsigned int *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0548, slot: 25, byte_offset: 200, target_rva: 0x5BC10, target_id: Some("?CheckOverlayColorSpaceSupport@CDXGIHMDEmulatedOutput@@UEAAJW4DXGI_FORMAT@@W4DXGI_COLOR_SPACE_TYPE@@PEAUIUnknown@@PEAI@Z"), target_name: Some("public: virtual long __cdecl CDXGIHMDEmulatedOutput::CheckOverlayColorSpaceSupport(enum DXGI_FORMAT, enum DXGI_COLOR_SPACE_TYPE, struct IUnknown *, unsigned int *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0548, slot: 26, byte_offset: 208, target_rva: 0x5DC80, target_id: Some("?DuplicateOutput1@CDXGIOutput@@UEAAJPEAUIUnknown@@IIPEBW4DXGI_FORMAT@@PEAPEAUIDXGIOutputDuplication@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIOutput::DuplicateOutput1(struct IUnknown *, unsigned int, unsigned int, enum DXGI_FORMAT const *, struct IDXGIOutputDuplication * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0548, slot: 27, byte_offset: 216, target_rva: 0x5EEA0, target_id: Some("?GetDesc1@CDXGIHMDEmulatedOutput@@UEAAJPEAUDXGI_OUTPUT_DESC1@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIHMDEmulatedOutput::GetDesc1(struct DXGI_OUTPUT_DESC1*)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0548, slot: 28, byte_offset: 224, target_rva: 0x6810, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0548, slot: 29, byte_offset: 232, target_rva: 0x26B20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0548, slot: 30, byte_offset: 240, target_rva: 0x26B40, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0548, slot: 31, byte_offset: 248, target_rva: 0x26B10, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0548, slot: 32, byte_offset: 256, target_rva: 0x26B50, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0548, slot: 33, byte_offset: 264, target_rva: 0x26D00, target_id: Some("?GetHMonitor@CDXGIHMDEmulatedOutput@@UEAAPEAUHMONITOR__@@XZ"), target_name: Some("public: virtual struct HMONITOR__* __cdecl CDXGIHMDEmulatedOutput::GetHMonitor(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0548, slot: 34, byte_offset: 272, target_rva: 0x55340, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0690, slot: 0, byte_offset: 0, target_rva: 0x55380, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0698, slot: 0, byte_offset: 0, target_rva: 0x2FD00, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0698, slot: 1, byte_offset: 8, target_rva: 0x2FAE0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0698, slot: 2, byte_offset: 16, target_rva: 0x2FD20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0698, slot: 3, byte_offset: 24, target_rva: 0x55790, target_id: Some("?RegisterDestructionCallback@CDestructionNotifier@@UEAAJP6AXPEAX@Z0PEAI@Z"), target_name: Some("public: virtual long __cdecl CDestructionNotifier::RegisterDestructionCallback(void (__cdecl *)(void *), void *, unsigned int *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0698, slot: 4, byte_offset: 32, target_rva: 0x55F80, target_id: Some("?UnregisterDestructionCallback@CDestructionNotifier@@UEAAJI@Z"), target_name: Some("public: virtual long __cdecl CDestructionNotifier::UnregisterDestructionCallback(unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA06C0, slot: 0, byte_offset: 0, target_rva: 0x61420, target_id: Some("?QueryInterface@?$CComObject@VCDXGIOutputDuplication@@@ATL@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl ATL::CComObject<class CDXGIOutputDuplication>::QueryInterface(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA06C0, slot: 1, byte_offset: 8, target_rva: 0x26A80, target_id: Some("?AddRef@?$CComObject@VCDXGIOutputDuplication@@@ATL@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl ATL::CComObject<class CDXGIOutputDuplication>::AddRef(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA06C0, slot: 2, byte_offset: 16, target_rva: 0x614B0, target_id: Some("?Release@?$CComObject@VCDXGIOutputDuplication@@@ATL@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl ATL::CComObject<class CDXGIOutputDuplication>::Release(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA06C0, slot: 3, byte_offset: 24, target_rva: 0x61A60, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA06C0, slot: 4, byte_offset: 32, target_rva: 0x61D50, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA06C0, slot: 5, byte_offset: 40, target_rva: 0x60E80, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA06C0, slot: 6, byte_offset: 48, target_rva: 0x538B0, target_id: Some("?GetParent@CDXGIOutputDuplication@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CDXGIOutputDuplication::GetParent(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA06C0, slot: 7, byte_offset: 56, target_rva: 0x26A50, target_id: Some("?GetDesc@CDXGIOutputDuplication@@UEAAXPEAUDXGI_OUTDUPL_DESC@@@Z"), target_name: Some("public: virtual void __cdecl CDXGIOutputDuplication::GetDesc(struct DXGI_OUTDUPL_DESC *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA06C0, slot: 8, byte_offset: 64, target_rva: 0x52980, target_id: Some("?AcquireNextFrame@CDXGIOutputDuplication@@UEAAJIPEAUDXGI_OUTDUPL_FRAME_INFO@@PEAPEAUIDXGIResource@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIOutputDuplication::AcquireNextFrame(unsigned int, struct DXGI_OUTDUPL_FRAME_INFO *, struct IDXGIResource * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA06C0, slot: 9, byte_offset: 72, target_rva: 0x53520, target_id: Some("?GetFrameDirtyRects@CDXGIOutputDuplication@@UEAAJIPEAUtagRECT@@PEAI@Z"), target_name: Some("public: virtual long __cdecl CDXGIOutputDuplication::GetFrameDirtyRects(unsigned int, struct tagRECT *, unsigned int *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA06C0, slot: 10, byte_offset: 80, target_rva: 0x536C0, target_id: Some("?GetFrameMoveRects@CDXGIOutputDuplication@@UEAAJIPEAUDXGI_OUTDUPL_MOVE_RECT@@PEAI@Z"), target_name: Some("public: virtual long __cdecl CDXGIOutputDuplication::GetFrameMoveRects(unsigned int, struct DXGI_OUTDUPL_MOVE_RECT *, unsigned int *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA06C0, slot: 11, byte_offset: 88, target_rva: 0x53710, target_id: Some("?GetFramePointerShape@CDXGIOutputDuplication@@UEAAJIPEAXPEAIPEAUDXGI_OUTDUPL_POINTER_SHAPE_INFO@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIOutputDuplication::GetFramePointerShape(unsigned int, void *, unsigned int *, struct DXGI_OUTDUPL_POINTER_SHAPE_INFO *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA06C0, slot: 12, byte_offset: 96, target_rva: 0x54220, target_id: Some("?MapDesktopSurface@CDXGIOutputDuplication@@UEAAJPEAUDXGI_MAPPED_RECT@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIOutputDuplication::MapDesktopSurface(struct DXGI_MAPPED_RECT *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA06C0, slot: 13, byte_offset: 104, target_rva: 0x545D0, target_id: Some("?UnMapDesktopSurface@CDXGIOutputDuplication@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl CDXGIOutputDuplication::UnMapDesktopSurface(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA06C0, slot: 14, byte_offset: 112, target_rva: 0x54390, target_id: Some("?ReleaseFrame@CDXGIOutputDuplication@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl CDXGIOutputDuplication::ReleaseFrame(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA06C0, slot: 15, byte_offset: 120, target_rva: 0x5BA70, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0788, slot: 0, byte_offset: 0, target_rva: 0x5BAE0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0788, slot: 1, byte_offset: 8, target_rva: 0x26D10, target_id: Some("?Map@CSourceBitsDIBSection@@UEAAXIPEAUDXGI_MAPPED_RECT@@@Z"), target_name: Some("public: virtual void __cdecl CSourceBitsDIBSection::Map(unsigned int, struct DXGI_MAPPED_RECT *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0788, slot: 2, byte_offset: 16, target_rva: 0x26D60, target_id: Some("?Unmap@CSourceBitsDIBSection@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CSourceBitsDIBSection::Unmap(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0788, slot: 3, byte_offset: 24, target_rva: 0x26CE0, target_id: Some("?GetDesc@CSourceBitsDIBSection@@UEAAXPEAUDXGI_SURFACE_DESC@@@Z"), target_name: Some("public: virtual void __cdecl CSourceBitsDIBSection::GetDesc(struct DXGI_SURFACE_DESC *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0788, slot: 4, byte_offset: 32, target_rva: 0x26D30, target_id: Some("?Rotation@CSourceBits@@UEAA?AW4DXGI_MODE_ROTATION@@XZ"), target_name: Some("public: virtual enum DXGI_MODE_ROTATION __cdecl CSourceBits::Rotation(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA07B0, slot: 0, byte_offset: 0, target_rva: 0x5BB20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA07B0, slot: 1, byte_offset: 8, target_rva: 0x610E0, target_id: Some("?Map@CSourceBitsExistingDXGISurface@@UEAAXIPEAUDXGI_MAPPED_RECT@@@Z"), target_name: Some("public: virtual void __cdecl CSourceBitsExistingDXGISurface::Map(unsigned int, struct DXGI_MAPPED_RECT *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA07B0, slot: 2, byte_offset: 16, target_rva: 0x61F10, target_id: Some("?Unmap@CSourceBitsExistingDXGISurface@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CSourceBitsExistingDXGISurface::Unmap(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA07B0, slot: 3, byte_offset: 24, target_rva: 0x5EF00, target_id: Some("?GetDesc@CSourceBitsExistingDXGISurface@@UEAAXPEAUDXGI_SURFACE_DESC@@@Z"), target_name: Some("public: virtual void __cdecl CSourceBitsExistingDXGISurface::GetDesc(struct DXGI_SURFACE_DESC *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA07B0, slot: 4, byte_offset: 32, target_rva: 0x26D40, target_id: Some("?Rotation@CSourceBitsExistingDXGISurface@@UEAA?AW4DXGI_MODE_ROTATION@@XZ"), target_name: Some("public: virtual enum DXGI_MODE_ROTATION __cdecl CSourceBitsExistingDXGISurface::Rotation(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA07D8, slot: 0, byte_offset: 0, target_rva: 0x5BE80, target_id: Some("?CloserDMF@?$CCloserDMF@$03@@UEBA_NAEBVCDXGIModeDesc@@0@Z"), target_name: Some("public: virtual bool __cdecl CCloserDMF<4>::CloserDMF(class CDXGIModeDesc const &, class CDXGIModeDesc const &) const"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA07E0, slot: 0, byte_offset: 0, target_rva: 0x5BDF0, target_id: Some("?CloserDMF@?$CCloserDMF@$02@@UEBA_NAEBVCDXGIModeDesc@@0@Z"), target_name: Some("public: virtual bool __cdecl CCloserDMF<3>::CloserDMF(class CDXGIModeDesc const &, class CDXGIModeDesc const &) const"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA07E8, slot: 0, byte_offset: 0, target_rva: 0x5BD70, target_id: Some("?CloserDMF@?$CCloserDMF@$01@@UEBA_NAEBVCDXGIModeDesc@@0@Z"), target_name: Some("public: virtual bool __cdecl CCloserDMF<2>::CloserDMF(class CDXGIModeDesc const &, class CDXGIModeDesc const &) const"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA07F0, slot: 0, byte_offset: 0, target_rva: 0x5BD50, target_id: Some("?CloserDMF@?$CCloserDMF@$00@@UEBA_NAEBVCDXGIModeDesc@@0@Z"), target_name: Some("public: virtual bool __cdecl CCloserDMF<1>::CloserDMF(class CDXGIModeDesc const &, class CDXGIModeDesc const &) const"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA07F8, slot: 0, byte_offset: 0, target_rva: 0x5BF00, target_id: Some("?CloserDMF@?$CCloserDMF@$0A@@@UEBA_NAEBVCDXGIModeDesc@@0@Z"), target_name: Some("public: virtual bool __cdecl CCloserDMF<0>::CloserDMF(class CDXGIModeDesc const &, class CDXGIModeDesc const &) const"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA07F8, slot: 1, byte_offset: 8, target_rva: 0x59390, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA07F8, slot: 2, byte_offset: 16, target_rva: 0x59320, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA07F8, slot: 3, byte_offset: 24, target_rva: 0x59340, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA07F8, slot: 4, byte_offset: 32, target_rva: 0x59360, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA07F8, slot: 5, byte_offset: 40, target_rva: 0x59370, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA07F8, slot: 6, byte_offset: 48, target_rva: 0x56B00, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA07F8, slot: 7, byte_offset: 56, target_rva: 0x56A70, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA07F8, slot: 8, byte_offset: 64, target_rva: 0x56A90, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA07F8, slot: 9, byte_offset: 72, target_rva: 0x56AB0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA07F8, slot: 10, byte_offset: 80, target_rva: 0x56AD0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA07F8, slot: 11, byte_offset: 88, target_rva: 0x56A50, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA07F8, slot: 12, byte_offset: 96, target_rva: 0x569F0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA07F8, slot: 13, byte_offset: 104, target_rva: 0x56A00, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA07F8, slot: 14, byte_offset: 112, target_rva: 0x56A10, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA07F8, slot: 15, byte_offset: 120, target_rva: 0x56A30, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0878, slot: 0, byte_offset: 0, target_rva: 0x2C6E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0878, slot: 1, byte_offset: 8, target_rva: 0x2C6E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0878, slot: 2, byte_offset: 16, target_rva: 0x2C6E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0878, slot: 3, byte_offset: 24, target_rva: 0x2C6E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0898, slot: 0, byte_offset: 0, target_rva: 0x2C6E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0898, slot: 1, byte_offset: 8, target_rva: 0x2C6E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0898, slot: 2, byte_offset: 16, target_rva: 0x2C6E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0898, slot: 3, byte_offset: 24, target_rva: 0x650D0, target_id: Some("?GetUnmarshalClass@FtmBase@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAXK1KPEAU4@@Z"), target_name: Some("public: virtual long __cdecl Microsoft::WRL::FtmBase::GetUnmarshalClass(struct _GUID const &, void *, unsigned long, void *, unsigned long, struct _GUID *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0898, slot: 4, byte_offset: 32, target_rva: 0x64D60, target_id: Some("?GetMarshalSizeMax@FtmBase@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAXK1KPEAK@Z"), target_name: Some("public: virtual long __cdecl Microsoft::WRL::FtmBase::GetMarshalSizeMax(struct _GUID const &, void *, unsigned long, void *, unsigned long, unsigned long *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0898, slot: 5, byte_offset: 40, target_rva: 0x65470, target_id: Some("?MarshalInterface@FtmBase@WRL@Microsoft@@UEAAJPEAUIStream@@AEBU_GUID@@PEAXK2K@Z"), target_name: Some("public: virtual long __cdecl Microsoft::WRL::FtmBase::MarshalInterface(struct IStream *, struct _GUID const &, void *, unsigned long, void *, unsigned long)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0898, slot: 6, byte_offset: 48, target_rva: 0x661D0, target_id: Some("?UnmarshalInterface@FtmBase@WRL@Microsoft@@UEAAJPEAUIStream@@AEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl Microsoft::WRL::FtmBase::UnmarshalInterface(struct IStream *, struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0898, slot: 7, byte_offset: 56, target_rva: 0x65690, target_id: Some("?ReleaseMarshalData@FtmBase@WRL@Microsoft@@UEAAJPEAUIStream@@@Z"), target_name: Some("public: virtual long __cdecl Microsoft::WRL::FtmBase::ReleaseMarshalData(struct IStream *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0898, slot: 8, byte_offset: 64, target_rva: 0x640E0, target_id: Some("?DisconnectObject@FtmBase@WRL@Microsoft@@UEAAJK@Z"), target_name: Some("public: virtual long __cdecl Microsoft::WRL::FtmBase::DisconnectObject(unsigned long)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA08E0, slot: 0, byte_offset: 0, target_rva: 0x301D0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA08E0, slot: 1, byte_offset: 8, target_rva: 0x2FD40, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA08E0, slot: 2, byte_offset: 16, target_rva: 0x301F0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA08E0, slot: 3, byte_offset: 24, target_rva: 0x650D0, target_id: Some("?GetUnmarshalClass@FtmBase@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAXK1KPEAU4@@Z"), target_name: Some("public: virtual long __cdecl Microsoft::WRL::FtmBase::GetUnmarshalClass(struct _GUID const &, void *, unsigned long, void *, unsigned long, struct _GUID *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA08E0, slot: 4, byte_offset: 32, target_rva: 0x64D60, target_id: Some("?GetMarshalSizeMax@FtmBase@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAXK1KPEAK@Z"), target_name: Some("public: virtual long __cdecl Microsoft::WRL::FtmBase::GetMarshalSizeMax(struct _GUID const &, void *, unsigned long, void *, unsigned long, unsigned long *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA08E0, slot: 5, byte_offset: 40, target_rva: 0x65470, target_id: Some("?MarshalInterface@FtmBase@WRL@Microsoft@@UEAAJPEAUIStream@@AEBU_GUID@@PEAXK2K@Z"), target_name: Some("public: virtual long __cdecl Microsoft::WRL::FtmBase::MarshalInterface(struct IStream *, struct _GUID const &, void *, unsigned long, void *, unsigned long)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA08E0, slot: 6, byte_offset: 48, target_rva: 0x661D0, target_id: Some("?UnmarshalInterface@FtmBase@WRL@Microsoft@@UEAAJPEAUIStream@@AEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl Microsoft::WRL::FtmBase::UnmarshalInterface(struct IStream *, struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA08E0, slot: 7, byte_offset: 56, target_rva: 0x65690, target_id: Some("?ReleaseMarshalData@FtmBase@WRL@Microsoft@@UEAAJPEAUIStream@@@Z"), target_name: Some("public: virtual long __cdecl Microsoft::WRL::FtmBase::ReleaseMarshalData(struct IStream *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA08E0, slot: 8, byte_offset: 64, target_rva: 0x640E0, target_id: Some("?DisconnectObject@FtmBase@WRL@Microsoft@@UEAAJK@Z"), target_name: Some("public: virtual long __cdecl Microsoft::WRL::FtmBase::DisconnectObject(unsigned long)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0928, slot: 0, byte_offset: 0, target_rva: 0x65510, target_id: Some("?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$Implements@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$ITypedEventHandler@PEAVCompositorController@Core@Composition@UI@Windows@@PEAUIInspectable@@@Foundation@Windows@@VFtmBase@23@@23@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl Microsoft::WRL::Details::RuntimeClassImpl<struct Microsoft::WRL::RuntimeClassFlags<2>, 1, 0, 0, struct Microsoft::WRL::Implements<struct Microsoft::WRL::RuntimeClassFlags<2>, struct Windows::Foundation::ITypedEventHandler<class Windows::UI::Composition::Core::CompositorController *, struct IInspectable *>, class Microsoft::WRL::FtmBase> >::QueryInterface(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0928, slot: 1, byte_offset: 8, target_rva: 0x636B0, target_id: Some("?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$Implements@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$ITypedEventHandler@PEAVCompositorController@Core@Composition@UI@Windows@@PEAUIInspectable@@@Foundation@Windows@@VFtmBase@23@@23@@Details@WRL@Microsoft@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl Microsoft::WRL::Details::RuntimeClassImpl<struct Microsoft::WRL::RuntimeClassFlags<2>, 1, 0, 0, struct Microsoft::WRL::Implements<struct Microsoft::WRL::RuntimeClassFlags<2>, struct Windows::Foundation::ITypedEventHandler<class Windows::UI::Composition::Core::CompositorController *, struct IInspectable *>, class Microsoft::WRL::FtmBase> >::AddRef(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0928, slot: 2, byte_offset: 16, target_rva: 0x65620, target_id: Some("?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$Implements@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$ITypedEventHandler@PEAVCompositorController@Core@Composition@UI@Windows@@PEAUIInspectable@@@Foundation@Windows@@VFtmBase@23@@23@@Details@WRL@Microsoft@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl Microsoft::WRL::Details::RuntimeClassImpl<struct Microsoft::WRL::RuntimeClassFlags<2>, 1, 0, 0, struct Microsoft::WRL::Implements<struct Microsoft::WRL::RuntimeClassFlags<2>, struct Windows::Foundation::ITypedEventHandler<class Windows::UI::Composition::Core::CompositorController *, struct IInspectable *>, class Microsoft::WRL::FtmBase> >::Release(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0928, slot: 3, byte_offset: 24, target_rva: 0x2C6E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0928, slot: 4, byte_offset: 32, target_rva: 0x634E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0928, slot: 5, byte_offset: 40, target_rva: 0x65510, target_id: Some("?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$Implements@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$ITypedEventHandler@PEAVCompositorController@Core@Composition@UI@Windows@@PEAUIInspectable@@@Foundation@Windows@@VFtmBase@23@@23@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl Microsoft::WRL::Details::RuntimeClassImpl<struct Microsoft::WRL::RuntimeClassFlags<2>, 1, 0, 0, struct Microsoft::WRL::Implements<struct Microsoft::WRL::RuntimeClassFlags<2>, struct Windows::Foundation::ITypedEventHandler<class Windows::UI::Composition::Core::CompositorController *, struct IInspectable *>, class Microsoft::WRL::FtmBase> >::QueryInterface(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0928, slot: 6, byte_offset: 48, target_rva: 0x636B0, target_id: Some("?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$Implements@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$ITypedEventHandler@PEAVCompositorController@Core@Composition@UI@Windows@@PEAUIInspectable@@@Foundation@Windows@@VFtmBase@23@@23@@Details@WRL@Microsoft@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl Microsoft::WRL::Details::RuntimeClassImpl<struct Microsoft::WRL::RuntimeClassFlags<2>, 1, 0, 0, struct Microsoft::WRL::Implements<struct Microsoft::WRL::RuntimeClassFlags<2>, struct Windows::Foundation::ITypedEventHandler<class Windows::UI::Composition::Core::CompositorController *, struct IInspectable *>, class Microsoft::WRL::FtmBase> >::AddRef(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0928, slot: 7, byte_offset: 56, target_rva: 0x65620, target_id: Some("?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$Implements@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$ITypedEventHandler@PEAVCompositorController@Core@Composition@UI@Windows@@PEAUIInspectable@@@Foundation@Windows@@VFtmBase@23@@23@@Details@WRL@Microsoft@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl Microsoft::WRL::Details::RuntimeClassImpl<struct Microsoft::WRL::RuntimeClassFlags<2>, 1, 0, 0, struct Microsoft::WRL::Implements<struct Microsoft::WRL::RuntimeClassFlags<2>, struct Windows::Foundation::ITypedEventHandler<class Windows::UI::Composition::Core::CompositorController *, struct IInspectable *>, class Microsoft::WRL::FtmBase> >::Release(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0928, slot: 8, byte_offset: 64, target_rva: 0x651F0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0928, slot: 9, byte_offset: 72, target_rva: 0x63490, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA09F8, slot: 0, byte_offset: 0, target_rva: 0x31020, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA09F8, slot: 1, byte_offset: 8, target_rva: 0x304D0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA09F8, slot: 2, byte_offset: 16, target_rva: 0x31480, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA09F8, slot: 3, byte_offset: 24, target_rva: 0x7C7F0, target_id: Some("?Abandon@CDXGIIndirectSwapChain@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl CDXGIIndirectSwapChain::Abandon(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA09F8, slot: 4, byte_offset: 32, target_rva: 0x27200, target_id: Some("?GetHandle@CDXGIIndirectSwapChain@@UEAAPEAXXZ"), target_name: Some("public: virtual void * __cdecl CDXGIIndirectSwapChain::GetHandle(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA09F8, slot: 5, byte_offset: 40, target_rva: 0x37350, target_id: Some("?SetMetaData@CDXGIIndirectSwapChain@@UEAAJIPEAXH@Z"), target_name: Some("public: virtual long __cdecl CDXGIIndirectSwapChain::SetMetaData(unsigned int, void *, int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA09F8, slot: 6, byte_offset: 48, target_rva: 0x7E520, target_id: Some("?SetForOutput@CDXGIIndirectSwapChain@@UEAAJIII@Z"), target_name: Some("public: virtual long __cdecl CDXGIIndirectSwapChain::SetForOutput(unsigned int, unsigned int, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA09F8, slot: 7, byte_offset: 56, target_rva: 0x7E5E0, target_id: Some("?StopIndirectDisplaySession@CDXGIIndirectSwapChain@@UEAAXPEAUIDXGIOutput@@PEAUIUnknown@@@Z"), target_name: Some("public: virtual void __cdecl CDXGIIndirectSwapChain::StopIndirectDisplaySession(struct IDXGIOutput *, struct IUnknown *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0A38, slot: 0, byte_offset: 0, target_rva: 0x31000, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0A38, slot: 1, byte_offset: 8, target_rva: 0x304B0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0A38, slot: 2, byte_offset: 16, target_rva: 0x31460, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0A38, slot: 3, byte_offset: 24, target_rva: 0x55790, target_id: Some("?RegisterDestructionCallback@CDestructionNotifier@@UEAAJP6AXPEAX@Z0PEAI@Z"), target_name: Some("public: virtual long __cdecl CDestructionNotifier::RegisterDestructionCallback(void (__cdecl *)(void *), void *, unsigned int *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0A38, slot: 4, byte_offset: 32, target_rva: 0x55F80, target_id: Some("?UnregisterDestructionCallback@CDestructionNotifier@@UEAAJI@Z"), target_name: Some("public: virtual long __cdecl CDestructionNotifier::UnregisterDestructionCallback(unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0A60, slot: 0, byte_offset: 0, target_rva: 0x30FE0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0A60, slot: 1, byte_offset: 8, target_rva: 0x30490, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0A60, slot: 2, byte_offset: 16, target_rva: 0x31440, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0A60, slot: 3, byte_offset: 24, target_rva: 0x26F40, target_id: Some("?UCAddUse@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CMTUseCountedObject<class CDXGIIndirectSwapChain>::UCAddUse(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0A60, slot: 4, byte_offset: 32, target_rva: 0x6EB40, target_id: Some("?UCReleaseUse@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CMTUseCountedObject<class CDXGIIndirectSwapChain>::UCReleaseUse(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0A60, slot: 5, byte_offset: 40, target_rva: 0x268F0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0A60, slot: 6, byte_offset: 48, target_rva: 0x78CD0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0A60, slot: 7, byte_offset: 56, target_rva: 0x6EB20, target_id: Some("?UCDestroy@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CMTUseCountedObject<class CDXGIIndirectSwapChain>::UCDestroy(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0A60, slot: 8, byte_offset: 64, target_rva: 0x7E670, target_id: Some("?UCQueryInterface@CDXGIIndirectSwapChain@@UEAAJKAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CDXGIIndirectSwapChain::UCQueryInterface(unsigned long, struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0AA8, slot: 0, byte_offset: 0, target_rva: 0x6E2D0, target_id: Some("?QueryInterface@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CMTUseCountedObject<class CDXGIIndirectSwapChain>::QueryInterface(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0AA8, slot: 1, byte_offset: 8, target_rva: 0x6A390, target_id: Some("?AddRef@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CMTUseCountedObject<class CDXGIIndirectSwapChain>::AddRef(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0AA8, slot: 2, byte_offset: 16, target_rva: 0x6E3E0, target_id: Some("?Release@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CMTUseCountedObject<class CDXGIIndirectSwapChain>::Release(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0AA8, slot: 3, byte_offset: 24, target_rva: 0x6E610, target_id: Some("?SetPrivateData@?$CDXGIUseCountedObjectImpl@UILockOwner@@UIDXGIIndirectSwapChain@@@@UEAAJAEBU_GUID@@IPEBX@Z"), target_name: Some("public: virtual long __cdecl CDXGIUseCountedObjectImpl<struct ILockOwner, struct IDXGIIndirectSwapChain>::SetPrivateData(struct _GUID const &, unsigned int, void const *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0AA8, slot: 4, byte_offset: 32, target_rva: 0x6E950, target_id: Some("?SetPrivateDataInterface@?$CDXGIUseCountedObjectImpl@UILockOwner@@UIDXGIIndirectSwapChain@@@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIUseCountedObjectImpl<struct ILockOwner, struct IDXGIIndirectSwapChain>::SetPrivateDataInterface(struct _GUID const &, struct IUnknown const *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0AA8, slot: 5, byte_offset: 40, target_rva: 0x6D4B0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0AA8, slot: 6, byte_offset: 48, target_rva: 0x7D640, target_id: Some("?GetParent@?QIDXGIIndirectSwapChain@@CDXGIIndirectSwapChain@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CDXGIIndirectSwapChain::[IDXGIIndirectSwapChain]::GetParent(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0AA8, slot: 7, byte_offset: 56, target_rva: 0x37160, target_id: Some("?AcquireBuffer@CDXGIIndirectSwapChain@@UEAAJPEAIPEAPEAUIDXGIResource@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIIndirectSwapChain::AcquireBuffer(unsigned int *, struct IDXGIResource * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0AA8, slot: 8, byte_offset: 64, target_rva: 0x7E0C0, target_id: Some("?ReleaseBuffer@CDXGIIndirectSwapChain@@UEAAJIPEAX@Z"), target_name: Some("public: virtual long __cdecl CDXGIIndirectSwapChain::ReleaseBuffer(unsigned int, void *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0AA8, slot: 9, byte_offset: 72, target_rva: 0x7DEA0, target_id: Some("?ReleaseAndAcquireBuffer@CDXGIIndirectSwapChain@@UEAAJIPEAXPEAIPEAPEAUIDXGIResource@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIIndirectSwapChain::ReleaseAndAcquireBuffer(unsigned int, void *, unsigned int *, struct IDXGIResource * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0AA8, slot: 10, byte_offset: 80, target_rva: 0x7D620, target_id: Some("?GetMetaData@CDXGIIndirectSwapChain@@UEAAJIPEAXPEAI@Z"), target_name: Some("public: virtual long __cdecl CDXGIIndirectSwapChain::GetMetaData(unsigned int, void *, unsigned int *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0AA8, slot: 11, byte_offset: 88, target_rva: 0x7D600, target_id: Some("?GetGlobalMetaData@CDXGIIndirectSwapChain@@UEAAJIPEAXPEAI@Z"), target_name: Some("public: virtual long __cdecl CDXGIIndirectSwapChain::GetGlobalMetaData(unsigned int, void *, unsigned int *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0AA8, slot: 12, byte_offset: 96, target_rva: 0x7E5A0, target_id: Some("?SetGlobalMetaData@CDXGIIndirectSwapChain@@UEAAJIPEAX@Z"), target_name: Some("public: virtual long __cdecl CDXGIIndirectSwapChain::SetGlobalMetaData(unsigned int, void *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0AA8, slot: 13, byte_offset: 104, target_rva: 0x7C840, target_id: Some("?AddBuffer@CDXGIIndirectSwapChain@@UEAAJPEAUIDXGIResource@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIIndirectSwapChain::AddBuffer(struct IDXGIResource *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0AA8, slot: 14, byte_offset: 112, target_rva: 0x7E3B0, target_id: Some("?RemoveBuffer@CDXGIIndirectSwapChain@@UEAAJPEAUIDXGIResource@@@Z"), target_name: Some("public: virtual long __cdecl CDXGIIndirectSwapChain::RemoveBuffer(struct IDXGIResource *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0AA8, slot: 15, byte_offset: 120, target_rva: 0x7E7B0, target_id: Some("?UnOrderedPresent@CDXGIIndirectSwapChain@@UEAAJPEAUIDXGIResource@@IPEAX1_K@Z"), target_name: Some("public: virtual long __cdecl CDXGIIndirectSwapChain::UnOrderedPresent(struct IDXGIResource *, unsigned int, void *, void *, uint64_t)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0AA8, slot: 16, byte_offset: 128, target_rva: 0x6CFF0, target_id: Some("?GetDevice@?$CDXGIUseCountedDeviceSubObjectImpl@UIDXGIIndirectSwapChain@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CDXGIUseCountedDeviceSubObjectImpl<struct IDXGIIndirectSwapChain>::GetDevice(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0AA8, slot: 17, byte_offset: 136, target_rva: 0x6A350, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0AA8, slot: 18, byte_offset: 144, target_rva: 0x26F20, target_id: Some("?LUCCompleteLayerConstruction@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl CMTUseCountedObject<class CDXGIIndirectSwapChain>::LUCCompleteLayerConstruction(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0AA8, slot: 19, byte_offset: 152, target_rva: 0x26F10, target_id: Some("?LUCBeginLayerDestruction@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CMTUseCountedObject<class CDXGIIndirectSwapChain>::LUCBeginLayerDestruction(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0B48, slot: 0, byte_offset: 0, target_rva: 0x6E2F0, target_id: Some("?QueryInterface@CLockOwner@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CLockOwner::QueryInterface(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0B48, slot: 1, byte_offset: 8, target_rva: 0x26E30, target_id: Some("?AddRef@CLockOwner@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CLockOwner::AddRef(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0B48, slot: 2, byte_offset: 16, target_rva: 0x6E510, target_id: Some("?Release@CLockOwner@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CLockOwner::Release(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0B48, slot: 3, byte_offset: 24, target_rva: 0x6D9B0, target_id: Some("?LOEnter@CLockOwner@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CLockOwner::LOEnter(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0B48, slot: 4, byte_offset: 32, target_rva: 0x6D9F0, target_id: Some("?LOLeave@CLockOwner@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CLockOwner::LOLeave(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0B48, slot: 5, byte_offset: 40, target_rva: 0x6DA30, target_id: Some("?LOTryEnter@CLockOwner@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl CLockOwner::LOTryEnter(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0B78, slot: 0, byte_offset: 0, target_rva: 0x76100, target_id: Some("?QueryInterface@CPublicUseCountWatcher@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CPublicUseCountWatcher::QueryInterface(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0B78, slot: 1, byte_offset: 8, target_rva: 0x20310, target_id: Some("?AddRef@CPublicUseCountWatcher@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CPublicUseCountWatcher::AddRef(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0B78, slot: 2, byte_offset: 16, target_rva: 0x20380, target_id: Some("?Release@CPublicUseCountWatcher@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CPublicUseCountWatcher::Release(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0B78, slot: 3, byte_offset: 24, target_rva: 0x23C40, target_id: Some("?UCAddUse@CPublicUseCountWatcher@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CPublicUseCountWatcher::UCAddUse(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0B78, slot: 4, byte_offset: 32, target_rva: 0x23C70, target_id: Some("?UCReleaseUse@CPublicUseCountWatcher@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CPublicUseCountWatcher::UCReleaseUse(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0B78, slot: 5, byte_offset: 40, target_rva: 0x78CA0, target_id: Some("?UCBreakCyclicReferences@CPublicUseCountWatcher@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CPublicUseCountWatcher::UCBreakCyclicReferences(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0B78, slot: 6, byte_offset: 48, target_rva: 0x78D00, target_id: Some("?UCEstablishCyclicReferences@CPublicUseCountWatcher@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CPublicUseCountWatcher::UCEstablishCyclicReferences(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0B78, slot: 7, byte_offset: 56, target_rva: 0x27060, target_id: Some("?UCDestroy@CPublicUseCountWatcher@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CPublicUseCountWatcher::UCDestroy(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0B78, slot: 8, byte_offset: 64, target_rva: 0x78E70, target_id: Some("?UCQueryInterface@CPublicUseCountWatcher@@UEAAJKAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CPublicUseCountWatcher::UCQueryInterface(unsigned long, struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0BC0, slot: 0, byte_offset: 0, target_rva: 0x7A5D0, target_id: Some("?QueryInterface@?$TComObject@VCD3D12Device@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl TComObject<class CD3D12Device>::QueryInterface(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0BC0, slot: 1, byte_offset: 8, target_rva: 0x27070, target_id: Some("?AddRef@?$TComObject@VCD3D12Device@@@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl TComObject<class CD3D12Device>::AddRef(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0BC0, slot: 2, byte_offset: 16, target_rva: 0x7A5F0, target_id: Some("?Release@?$TComObject@VCD3D12Device@@@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl TComObject<class CD3D12Device>::Release(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0BC0, slot: 3, byte_offset: 24, target_rva: 0x84B80, target_id: Some("?Present@CD3D12Device@@UEAAJPEBUDXGI_PRESENTSURFACE@@IPEAUIDXGIResource@@PEAXIIPEAI@Z"), target_name: Some("public: virtual long __cdecl CD3D12Device::Present(struct DXGI_PRESENTSURFACE const *, unsigned int, struct IDXGIResource *, void *, unsigned int, unsigned int, unsigned int *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0BC0, slot: 4, byte_offset: 32, target_rva: 0x27180, target_id: Some("?RotateResourceIdentities@CD3D12Device@@UEAAJPEAUIDXGIResource@@PEBQEAU2@I@Z"), target_name: Some("public: virtual long __cdecl CD3D12Device::RotateResourceIdentities(struct IDXGIResource *, struct IDXGIResource * const *, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0BC0, slot: 5, byte_offset: 40, target_rva: 0x27110, target_id: Some("?GetContextResolver@CD3D12Device@@UEAAJPEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CD3D12Device::GetContextResolver(void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0BC0, slot: 6, byte_offset: 48, target_rva: 0x82CC0, target_id: Some("?CreateSurfaceInternal@CD3D12Device@@UEAAJPEAUIDXGISwapChainInternal@@PEAUIUseCounted2@@PEAXPEBUDXGI_SURFACE_DESC@@IIII2PEAPEAUIDXGIResource@@@Z"), target_name: Some("public: virtual long __cdecl CD3D12Device::CreateSurfaceInternal(struct IDXGISwapChainInternal *, struct IUseCounted2*, void *, struct DXGI_SURFACE_DESC const *, unsigned int, unsigned int, unsigned int, unsigned int, void *, struct IDXGIResource * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0BC0, slot: 7, byte_offset: 56, target_rva: 0x82240, target_id: Some("?Blt@CD3D12Device@@UEAAJPEAUIDXGIResource@@PEBUtagRECT@@1I01PEBUSUBRESOURCE_BLT_MAP@@_KII@Z"), target_name: Some("public: virtual long __cdecl CD3D12Device::Blt(struct IDXGIResource *, struct tagRECT const *, struct tagRECT const *, unsigned int, struct IDXGIResource *, struct tagRECT const *, struct SUBRESOURCE_BLT_MAP const *, uint64_t, unsigned int, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0BC0, slot: 8, byte_offset: 64, target_rva: 0x27390, target_id: Some("?SetDisplayMode@CD3D12Device@@UEAAJPEAUIDXGIResource@@@Z"), target_name: Some("public: virtual long __cdecl CD3D12Device::SetDisplayMode(struct IDXGIResource *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0BC0, slot: 9, byte_offset: 72, target_rva: 0x83F90, target_id: Some("?GetGammaCaps@CD3D12Device@@UEAAJPEAUDXGI_GAMMA_CONTROL_CAPABILITIES@@@Z"), target_name: Some("public: virtual long __cdecl CD3D12Device::GetGammaCaps(struct DXGI_GAMMA_CONTROL_CAPABILITIES *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0BC0, slot: 10, byte_offset: 80, target_rva: 0x84A90, target_id: Some("?OpenSharedResource@CD3D12Device@@UEAAJPEAXHAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CD3D12Device::OpenSharedResource(void *, int, struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0BC0, slot: 11, byte_offset: 88, target_rva: 0x84670, target_id: Some("?IsValidScanoutFormat@CD3D12Device@@UEAAJW4DXGI_FORMAT@@@Z"), target_name: Some("public: virtual long __cdecl CD3D12Device::IsValidScanoutFormat(enum DXGI_FORMAT)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0BC0, slot: 12, byte_offset: 96, target_rva: 0x27100, target_id: Some("?FlushDeletion@CD3D12Device@@UEAAXPEAUIDXGIResource@@PEBQEAU2@IW4DXGI_INTERNAL_FLUSH_DELETION_REASON@@@Z"), target_name: Some("public: virtual void __cdecl CD3D12Device::FlushDeletion(struct IDXGIResource *, struct IDXGIResource * const *, unsigned int, enum DXGI_INTERNAL_FLUSH_DELETION_REASON)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0BC0, slot: 13, byte_offset: 104, target_rva: 0x83C90, target_id: Some("?GetContentProtection@CD3D12Device@@UEAA?AUDXGI_INTERNAL_CONTENT_PROTECTION@@XZ"), target_name: Some("public: virtual struct DXGI_INTERNAL_CONTENT_PROTECTION __cdecl CD3D12Device::GetContentProtection(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0BC0, slot: 14, byte_offset: 112, target_rva: 0x838D0, target_id: Some("?Flush@CD3D12Device@@UEAAHI@Z"), target_name: Some("public: virtual int __cdecl CD3D12Device::Flush(unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0BC0, slot: 15, byte_offset: 120, target_rva: 0x820B0, target_id: Some("?AcquireResource@CD3D12Device@@UEAAXPEAUIDXGIResource@@@Z"), target_name: Some("public: virtual void __cdecl CD3D12Device::AcquireResource(struct IDXGIResource *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0BC0, slot: 16, byte_offset: 128, target_rva: 0x27380, target_id: Some("?ReleaseResource@CD3D12Device@@UEAAXPEAUIDXGIResource@@@Z"), target_name: Some("public: virtual void __cdecl CD3D12Device::ReleaseResource(struct IDXGIResource *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0BC0, slot: 17, byte_offset: 136, target_rva: 0x83A10, target_id: Some("?GetCaps@CD3D12Device@@UEAA?AUDXGI_INTERNAL_DEVICE_CAPS@@XZ"), target_name: Some("public: virtual struct DXGI_INTERNAL_DEVICE_CAPS __cdecl CD3D12Device::GetCaps(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0BC0, slot: 18, byte_offset: 144, target_rva: 0x83E00, target_id: Some("?GetDesc@CD3D12Device@@UEAAJPEAUIDXGIResource@@PEAUDXGI_SURFACE_DESC@@PEAI@Z"), target_name: Some("public: virtual long __cdecl CD3D12Device::GetDesc(struct IDXGIResource *, struct DXGI_SURFACE_DESC *, unsigned int *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0BC0, slot: 19, byte_offset: 152, target_rva: 0x27150, target_id: Some("?Map@CD3D12Device@@UEAAJPEAUIDXGIResource@@IPEAUDXGI_MAPPED_RECT@@I@Z"), target_name: Some("public: virtual long __cdecl CD3D12Device::Map(struct IDXGIResource *, unsigned int, struct DXGI_MAPPED_RECT *, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0BC0, slot: 20, byte_offset: 160, target_rva: 0x271B0, target_id: Some("?Unmap@CD3D12Device@@UEAAXPEAUIDXGIResource@@I@Z"), target_name: Some("public: virtual void __cdecl CD3D12Device::Unmap(struct IDXGIResource *, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0BC0, slot: 21, byte_offset: 168, target_rva: 0x825C0, target_id: Some("?CheckDirectFlipSupport@CD3D12Device@@UEAAJIPEAUIDXGIResource@@0PEAH@Z"), target_name: Some("public: virtual long __cdecl CD3D12Device::CheckDirectFlipSupport(unsigned int, struct IDXGIResource *, struct IDXGIResource *, int *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0BC0, slot: 22, byte_offset: 176, target_rva: 0x83EB0, target_id: Some("?GetDeviceRemovedReason@CD3D12Device@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl CD3D12Device::GetDeviceRemovedReason(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0BC0, slot: 23, byte_offset: 184, target_rva: 0x83EE0, target_id: Some("?GetFlipExSemaphoreHandle@CD3D12Device@@UEAAPEAXXZ"), target_name: Some("public: virtual void * __cdecl CD3D12Device::GetFlipExSemaphoreHandle(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0BC0, slot: 24, byte_offset: 192, target_rva: 0x27450, target_id: Some("?ValidateGetDisplaySurfaceDataDest@CD3D12Device@@UEAAJPEAUIDXGIDebugProducer@@W4DXGI_GETDISPLAYSURFACEDATA_VERSION@@PEAUIDXGIResource@@@Z"), target_name: Some("public: virtual long __cdecl CD3D12Device::ValidateGetDisplaySurfaceDataDest(struct IDXGIDebugProducer *, enum DXGI_GETDISPLAYSURFACEDATA_VERSION, struct IDXGIResource *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0BC0, slot: 25, byte_offset: 200, target_rva: 0x83600, target_id: Some("?EnsureChildDevice@CD3D12Device@@UEAAJPEAUIDXGIAdapter@@W4DXGI_INTERNAL_CHILD_DEVICE_TYPE@@@Z"), target_name: Some("public: virtual long __cdecl CD3D12Device::EnsureChildDevice(struct IDXGIAdapter *, enum DXGI_INTERNAL_CHILD_DEVICE_TYPE)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0BC0, slot: 26, byte_offset: 208, target_rva: 0x27250, target_id: Some("?GetChildDevice@CD3D12Device@@UEAAPEAUIDXGIDeviceInternal3@@W4DXGI_INTERNAL_CHILD_DEVICE_TYPE@@@Z"), target_name: Some("public: virtual struct IDXGIDeviceInternal3* __cdecl CD3D12Device::GetChildDevice(enum DXGI_INTERNAL_CHILD_DEVICE_TYPE)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0BC0, slot: 27, byte_offset: 216, target_rva: 0x83FD0, target_id: Some("?GetMultiplaneOverlayCaps@CD3D12Device@@UEAAJIPEAUDXGI_MULTIPLANE_OVERLAY_CAPS@@PEAH@Z"), target_name: Some("public: virtual long __cdecl CD3D12Device::GetMultiplaneOverlayCaps(unsigned int, struct DXGI_MULTIPLANE_OVERLAY_CAPS *, int *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0BC0, slot: 28, byte_offset: 224, target_rva: 0x84010, target_id: Some("?GetMultiplaneOverlayGroupCaps@CD3D12Device@@UEAAJIIPEAUDXGI_INTERNAL_MULTIPLANE_OVERLAY_GROUP_CAPS@@@Z"), target_name: Some("public: virtual long __cdecl CD3D12Device::GetMultiplaneOverlayGroupCaps(unsigned int, unsigned int, struct DXGI_INTERNAL_MULTIPLANE_OVERLAY_GROUP_CAPS *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0BC0, slot: 29, byte_offset: 232, target_rva: 0x270D0, target_id: Some("?CheckMultiplaneOverlaySupport@CD3D12Device@@UEAAJPEAUIDXGIResource@@IPEBUDXGI_CHECK_MULTIPLANEOVERLAYSUPPORT_PLANE_INFO@@PEAH2PEAX@Z"), target_name: Some("public: virtual long __cdecl CD3D12Device::CheckMultiplaneOverlaySupport(struct IDXGIResource *, unsigned int, struct DXGI_CHECK_MULTIPLANEOVERLAYSUPPORT_PLANE_INFO const *, int *, int *, void *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0BC0, slot: 30, byte_offset: 240, target_rva: 0x27160, target_id: Some("?PresentMultiplaneOverlay@CD3D12Device@@UEAAJPEAUIDXGIResource@@IPEBU_DXGI_PRESENT_MULTIPLANE_OVERLAY@@PEAX@Z"), target_name: Some("public: virtual long __cdecl CD3D12Device::PresentMultiplaneOverlay(struct IDXGIResource *, unsigned int, struct _DXGI_PRESENT_MULTIPLANE_OVERLAY const *, void *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0BC0, slot: 31, byte_offset: 248, target_rva: 0x84990, target_id: Some("?OpenSharedResource1@CD3D12Device@@UEAAJPEAXAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CD3D12Device::OpenSharedResource1(void *, struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0BC0, slot: 32, byte_offset: 256, target_rva: 0x27220, target_id: Some("?CheckPresentDurationSupport@CD3D12Device@@UEAAJIIPEAI0@Z"), target_name: Some("public: virtual long __cdecl CD3D12Device::CheckPresentDurationSupport(unsigned int, unsigned int, unsigned int *, unsigned int *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0BC0, slot: 33, byte_offset: 264, target_rva: 0x85590, target_id: Some("?RemoveDevice@CD3D12Device@@UEAAXJ@Z"), target_name: Some("public: virtual void __cdecl CD3D12Device::RemoveDevice(long)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0BC0, slot: 34, byte_offset: 272, target_rva: 0x273B0, target_id: Some("?SetMarkerIfRenderInstrumentationEnabled@CD3D12Device@@UEAAXW4DXGI_INTERNAL_MARKER_OP@@@Z"), target_name: Some("public: virtual void __cdecl CD3D12Device::SetMarkerIfRenderInstrumentationEnabled(enum DXGI_INTERNAL_MARKER_OP)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0BC0, slot: 35, byte_offset: 280, target_rva: 0x27360, target_id: Some("?LogDroppedAPICallIfEnabled@CD3D12Device@@UEAAXW4DXGI_INTERNAL_MARKER_OP@@@Z"), target_name: Some("public: virtual void __cdecl CD3D12Device::LogDroppedAPICallIfEnabled(enum DXGI_INTERNAL_MARKER_OP)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0BC0, slot: 36, byte_offset: 288, target_rva: 0x83590, target_id: Some("?DriverSupportsOverlays@CD3D12Device@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl CD3D12Device::DriverSupportsOverlays(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0BC0, slot: 37, byte_offset: 296, target_rva: 0x270F0, target_id: Some("?DeviceCompletedHWNDFullscreenTransition@CD3D12Device@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CD3D12Device::DeviceCompletedHWNDFullscreenTransition(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0BC0, slot: 38, byte_offset: 304, target_rva: 0x27190, target_id: Some("?SetHardwareProtection@CD3D12Device@@UEAAJPEAUIDXGIResource@@H@Z"), target_name: Some("public: virtual long __cdecl CD3D12Device::SetHardwareProtection(struct IDXGIResource *, int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0BC0, slot: 39, byte_offset: 312, target_rva: 0x27090, target_id: Some("?CheckCompositionColorSpaceSupport@CD3D12Device@@UEAAXW4DXGI_FORMAT@@W4DXGI_COLOR_SPACE_TYPE@@01PEAH@Z"), target_name: Some("public: virtual void __cdecl CD3D12Device::CheckCompositionColorSpaceSupport(enum DXGI_FORMAT, enum DXGI_COLOR_SPACE_TYPE, enum DXGI_FORMAT, enum DXGI_COLOR_SPACE_TYPE, int *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0BC0, slot: 40, byte_offset: 320, target_rva: 0x270B0, target_id: Some("?CheckMultiPlaneOverlayColorSpaceSupport@CD3D12Device@@UEAAXIW4DXGI_FORMAT@@W4DXGI_COLOR_SPACE_TYPE@@PEAH@Z"), target_name: Some("public: virtual void __cdecl CD3D12Device::CheckMultiPlaneOverlayColorSpaceSupport(unsigned int, enum DXGI_FORMAT, enum DXGI_COLOR_SPACE_TYPE, int *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0BC0, slot: 41, byte_offset: 328, target_rva: 0x846F0, target_id: Some("?IsXBOX@CD3D12Device@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl CD3D12Device::IsXBOX(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0BC0, slot: 42, byte_offset: 336, target_rva: 0x27120, target_id: Some("?GetHardwareProtectionCaps@CD3D12Device@@UEAAXPEAH0@Z"), target_name: Some("public: virtual void __cdecl CD3D12Device::GetHardwareProtectionCaps(int *, int *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0BC0, slot: 43, byte_offset: 344, target_rva: 0x271A0, target_id: Some("?SetTransitionalPrimaryResource@CD3D12Device@@UEAAXPEAUIDXGIResource@@@Z"), target_name: Some("public: virtual void __cdecl CD3D12Device::SetTransitionalPrimaryResource(struct IDXGIResource *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0BC0, slot: 44, byte_offset: 352, target_rva: 0x7A650, target_id: Some("?ResolveSharedResource@CD3D12Device@@UEAAXPEAUIDXGIResource@@@Z"), target_name: Some("public: virtual void __cdecl CD3D12Device::ResolveSharedResource(struct IDXGIResource *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0BC0, slot: 45, byte_offset: 360, target_rva: 0x27140, target_id: Some("?IsMaximumFrameLatencyReached@CD3D12Device@@UEAAHI@Z"), target_name: Some("public: virtual int __cdecl CD3D12Device::IsMaximumFrameLatencyReached(unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0BC0, slot: 46, byte_offset: 368, target_rva: 0x82960, target_id: Some("?CreateFence@CD3D12Device@@UEAAJ_KIPEAPEAUIDXGIFenceInternal@@@Z"), target_name: Some("public: virtual long __cdecl CD3D12Device::CreateFence(uint64_t, unsigned int, struct IDXGIFenceInternal * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0BC0, slot: 47, byte_offset: 376, target_rva: 0x848A0, target_id: Some("?OpenFence@CD3D12Device@@UEAAJPEAXPEAPEAUIDXGIFenceInternal@@@Z"), target_name: Some("public: virtual long __cdecl CD3D12Device::OpenFence(void *, struct IDXGIFenceInternal * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0BC0, slot: 48, byte_offset: 384, target_rva: 0x85A40, target_id: Some("?WaitForFence@CD3D12Device@@UEAAJPEAUIDXGIFenceInternal@@_KI@Z"), target_name: Some("public: virtual long __cdecl CD3D12Device::WaitForFence(struct IDXGIFenceInternal *, uint64_t, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0BC0, slot: 49, byte_offset: 392, target_rva: 0x858A0, target_id: Some("?SetPresentPostSignal@CD3D12Device@@UEAAXPEAUIDXGIFenceInternal@@_KH@Z"), target_name: Some("public: virtual void __cdecl CD3D12Device::SetPresentPostSignal(struct IDXGIFenceInternal *, uint64_t, int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0BC0, slot: 50, byte_offset: 400, target_rva: 0x27170, target_id: Some("?QueryScanoutCaps@CD3D12Device@@UEAAJPEAUIDXGIResource@@IIIPEAW4DXGI_INTERNAL_SCANOUT_FLAGS@@@Z"), target_name: Some("public: virtual long __cdecl CD3D12Device::QueryScanoutCaps(struct IDXGIResource *, unsigned int, unsigned int, unsigned int, enum DXGI_INTERNAL_SCANOUT_FLAGS *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0BC0, slot: 51, byte_offset: 408, target_rva: 0x7A470, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0D60, slot: 0, byte_offset: 0, target_rva: 0x31700, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0D60, slot: 1, byte_offset: 8, target_rva: 0x316C0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0D60, slot: 2, byte_offset: 16, target_rva: 0x31740, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0D60, slot: 3, byte_offset: 24, target_rva: 0x84760, target_id: Some("?LifetimeStateUpdated@CD3D12Device@@UEAAXW4D3D12_LIFETIME_STATE@@@Z"), target_name: Some("public: virtual void __cdecl CD3D12Device::LifetimeStateUpdated(enum D3D12_LIFETIME_STATE)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0D80, slot: 0, byte_offset: 0, target_rva: 0x31720, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0D80, slot: 1, byte_offset: 8, target_rva: 0x316E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0D80, slot: 2, byte_offset: 16, target_rva: 0x31760, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0D80, slot: 3, byte_offset: 24, target_rva: 0x27290, target_id: Some("?GetLUID@CD3D12Device@@UEAA?AU_LUID@@XZ"), target_name: Some("public: virtual struct _LUID __cdecl CD3D12Device::GetLUID(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0D80, slot: 4, byte_offset: 32, target_rva: 0x84030, target_id: Some("?GetSwapChainObject@CD3D12Device@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CD3D12Device::GetSwapChainObject(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0D80, slot: 5, byte_offset: 40, target_rva: 0x83CD0, target_id: Some("?GetCurrentResourceAndCommandQueue@CD3D12Device@@UEAAJAEBU_GUID@@PEAPEAX01@Z"), target_name: Some("public: virtual long __cdecl CD3D12Device::GetCurrentResourceAndCommandQueue(struct _GUID const &, void * *, struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0D80, slot: 6, byte_offset: 48, target_rva: 0x84540, target_id: Some("?InsertImplicitSync@CD3D12Device@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl CD3D12Device::InsertImplicitSync(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0E20, slot: 0, byte_offset: 0, target_rva: 0x2C6E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0E20, slot: 1, byte_offset: 8, target_rva: 0x2C6E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0E20, slot: 2, byte_offset: 16, target_rva: 0x2C6E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0E20, slot: 3, byte_offset: 24, target_rva: 0x2C6E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0E20, slot: 4, byte_offset: 32, target_rva: 0x2C6E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0E20, slot: 5, byte_offset: 40, target_rva: 0x2C6E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0E20, slot: 6, byte_offset: 48, target_rva: 0x2C6E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0E20, slot: 7, byte_offset: 56, target_rva: 0x2C6E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0E20, slot: 8, byte_offset: 64, target_rva: 0x2C6E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0E20, slot: 9, byte_offset: 72, target_rva: 0x2C6E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0E70, slot: 0, byte_offset: 0, target_rva: 0x31780, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0E70, slot: 1, byte_offset: 8, target_rva: 0x2FAE0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0E70, slot: 2, byte_offset: 16, target_rva: 0x317A0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0E70, slot: 3, byte_offset: 24, target_rva: 0x55790, target_id: Some("?RegisterDestructionCallback@CDestructionNotifier@@UEAAJP6AXPEAX@Z0PEAI@Z"), target_name: Some("public: virtual long __cdecl CDestructionNotifier::RegisterDestructionCallback(void (__cdecl *)(void *), void *, unsigned int *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0E70, slot: 4, byte_offset: 32, target_rva: 0x55F80, target_id: Some("?UnregisterDestructionCallback@CDestructionNotifier@@UEAAJI@Z"), target_name: Some("public: virtual long __cdecl CDestructionNotifier::UnregisterDestructionCallback(unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0E98, slot: 0, byte_offset: 0, target_rva: 0x7DDF0, target_id: Some("?QueryInterface@?$CComObject@VCDXGILightweightDevice@@@ATL@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl ATL::CComObject<class CDXGILightweightDevice>::QueryInterface(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0E98, slot: 1, byte_offset: 8, target_rva: 0x26A80, target_id: Some("?AddRef@?$CComObject@VCDXGILightweightDevice@@@ATL@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl ATL::CComObject<class CDXGILightweightDevice>::AddRef(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0E98, slot: 2, byte_offset: 16, target_rva: 0x7DE10, target_id: Some("?Release@?$CComObject@VCDXGILightweightDevice@@@ATL@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl ATL::CComObject<class CDXGILightweightDevice>::Release(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0E98, slot: 3, byte_offset: 24, target_rva: 0x61A60, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0E98, slot: 4, byte_offset: 32, target_rva: 0x61D50, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0E98, slot: 5, byte_offset: 40, target_rva: 0x60E80, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0E98, slot: 6, byte_offset: 48, target_rva: 0x26EC0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0E98, slot: 7, byte_offset: 56, target_rva: 0x7D550, target_id: Some("?GetDeviceRemovedReason@CDXGILightweightDevice@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl CDXGILightweightDevice::GetDeviceRemovedReason(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0E98, slot: 8, byte_offset: 64, target_rva: 0x27210, target_id: Some("?GetKernelContextHandle@CDXGILightweightDevice@@UEAAPEAXXZ"), target_name: Some("public: virtual void * __cdecl CDXGILightweightDevice::GetKernelContextHandle(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0E98, slot: 9, byte_offset: 72, target_rva: 0x7E2A0, target_id: Some("?ReleaseFromSwapChain@CDXGILightweightDevice@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CDXGILightweightDevice::ReleaseFromSwapChain(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0E98, slot: 10, byte_offset: 80, target_rva: 0x7C7B0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0EF0, slot: 0, byte_offset: 0, target_rva: 0x2C6E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0EF0, slot: 1, byte_offset: 8, target_rva: 0x2C6E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0EF0, slot: 2, byte_offset: 16, target_rva: 0x2C6E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0EF0, slot: 3, byte_offset: 24, target_rva: 0x55790, target_id: Some("?RegisterDestructionCallback@CDestructionNotifier@@UEAAJP6AXPEAX@Z0PEAI@Z"), target_name: Some("public: virtual long __cdecl CDestructionNotifier::RegisterDestructionCallback(void (__cdecl *)(void *), void *, unsigned int *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0EF0, slot: 4, byte_offset: 32, target_rva: 0x55F80, target_id: Some("?UnregisterDestructionCallback@CDestructionNotifier@@UEAAJI@Z"), target_name: Some("public: virtual long __cdecl CDestructionNotifier::UnregisterDestructionCallback(unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0F18, slot: 0, byte_offset: 0, target_rva: 0x2C6E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0F18, slot: 1, byte_offset: 8, target_rva: 0x2C6E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0F18, slot: 2, byte_offset: 16, target_rva: 0x2C6E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0F18, slot: 3, byte_offset: 24, target_rva: 0x61A60, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0F18, slot: 4, byte_offset: 32, target_rva: 0x61D50, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0F18, slot: 5, byte_offset: 40, target_rva: 0x60E80, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0F18, slot: 6, byte_offset: 48, target_rva: 0x26EC0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0F18, slot: 7, byte_offset: 56, target_rva: 0x7D550, target_id: Some("?GetDeviceRemovedReason@CDXGILightweightDevice@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl CDXGILightweightDevice::GetDeviceRemovedReason(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0F18, slot: 8, byte_offset: 64, target_rva: 0x27210, target_id: Some("?GetKernelContextHandle@CDXGILightweightDevice@@UEAAPEAXXZ"), target_name: Some("public: virtual void * __cdecl CDXGILightweightDevice::GetKernelContextHandle(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA0F18, slot: 9, byte_offset: 72, target_rva: 0x7E2A0, target_id: Some("?ReleaseFromSwapChain@CDXGILightweightDevice@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CDXGILightweightDevice::ReleaseFromSwapChain(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1018, slot: 0, byte_offset: 0, target_rva: 0x31960, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1018, slot: 1, byte_offset: 8, target_rva: 0x31820, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1018, slot: 2, byte_offset: 16, target_rva: 0x319E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1018, slot: 3, byte_offset: 24, target_rva: 0x860F0, target_id: Some("?CreateSharedHandle@CD3D12Fence@@UEAAJPEBU_SECURITY_ATTRIBUTES@@KPEBGPEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CD3D12Fence::CreateSharedHandle(struct _SECURITY_ATTRIBUTES const *, unsigned long, unsigned short const *, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1018, slot: 4, byte_offset: 32, target_rva: 0x273D0, target_id: Some("?SetVSyncInterruptControlData@CD3D12Fence@@UEAAJU_LUID@@@Z"), target_name: Some("public: virtual long __cdecl CD3D12Fence::SetVSyncInterruptControlData(struct _LUID)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1040, slot: 0, byte_offset: 0, target_rva: 0x85380, target_id: Some("?QueryInterface@?$CUseCountedObject@VCD3D12Fence@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CUseCountedObject<class CD3D12Fence>::QueryInterface(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1040, slot: 1, byte_offset: 8, target_rva: 0x82120, target_id: Some("?AddRef@?$CUseCountedObject@VCD3D12Fence@@@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CUseCountedObject<class CD3D12Fence>::AddRef(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1040, slot: 2, byte_offset: 16, target_rva: 0x853D0, target_id: Some("?Release@?$CUseCountedObject@VCD3D12Fence@@@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CUseCountedObject<class CD3D12Fence>::Release(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1040, slot: 3, byte_offset: 24, target_rva: 0x273E0, target_id: Some("?UCAddUse@?$CUseCountedObject@VCD3D12Fence@@@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CUseCountedObject<class CD3D12Fence>::UCAddUse(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1040, slot: 4, byte_offset: 32, target_rva: 0x859C0, target_id: Some("?UCReleaseUse@?$CUseCountedObject@VCD3D12Fence@@@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CUseCountedObject<class CD3D12Fence>::UCReleaseUse(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1040, slot: 5, byte_offset: 40, target_rva: 0x27420, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1040, slot: 6, byte_offset: 48, target_rva: 0x27430, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1040, slot: 7, byte_offset: 56, target_rva: 0x85970, target_id: Some("?UCDestroy@?$CUseCountedObject@VCD3D12Fence@@@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CUseCountedObject<class CD3D12Fence>::UCDestroy(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1040, slot: 8, byte_offset: 64, target_rva: 0x82030, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1040, slot: 9, byte_offset: 72, target_rva: 0x27350, target_id: Some("?LUCCompleteLayerConstruction@?$CUseCountedObject@VCD3D12Fence@@@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl CUseCountedObject<class CD3D12Fence>::LUCCompleteLayerConstruction(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1040, slot: 10, byte_offset: 80, target_rva: 0x27330, target_id: Some("?LUCBeginLayerDestruction@?$CUseCountedObject@VCD3D12Fence@@@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CUseCountedObject<class CD3D12Fence>::LUCBeginLayerDestruction(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1098, slot: 0, byte_offset: 0, target_rva: 0x31940, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1098, slot: 1, byte_offset: 8, target_rva: 0x31880, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1098, slot: 2, byte_offset: 16, target_rva: 0x31A40, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1098, slot: 3, byte_offset: 24, target_rva: 0x27460, target_id: Some("?GetDDIHandle@CD3D12Resource@@UEAAJPEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CD3D12Resource::GetDDIHandle(void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1098, slot: 4, byte_offset: 32, target_rva: 0x272B0, target_id: Some("?GetPrimaryDesc@CD3D12Resource@@UEAAJPEAXPEA_K@Z"), target_name: Some("public: virtual long __cdecl CD3D12Resource::GetPrimaryDesc(void *, uint64_t *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1098, slot: 5, byte_offset: 40, target_rva: 0x27310, target_id: Some("?IsDCOutstanding@CD3D12Resource@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl CD3D12Resource::IsDCOutstanding(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1098, slot: 6, byte_offset: 48, target_rva: 0x272E0, target_id: Some("?GetSharedHandleInternal@CD3D12Resource@@UEAAPEAXXZ"), target_name: Some("public: virtual void * __cdecl CD3D12Resource::GetSharedHandleInternal(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1098, slot: 7, byte_offset: 56, target_rva: 0x85E20, target_id: Some("?CreateSharedHandleInternal@CD3D12Resource@@UEAAJPEBU_SECURITY_ATTRIBUTES@@KPEBGPEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CD3D12Resource::CreateSharedHandleInternal(struct _SECURITY_ATTRIBUTES const *, unsigned long, unsigned short const *, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1098, slot: 8, byte_offset: 64, target_rva: 0x273C0, target_id: Some("?SetSwapChainInternal@CD3D12Resource@@UEAAJPEAUIDXGISwapChainInternal@@@Z"), target_name: Some("public: virtual long __cdecl CD3D12Resource::SetSwapChainInternal(struct IDXGISwapChainInternal *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA10E0, slot: 0, byte_offset: 0, target_rva: 0x31920, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA10E0, slot: 1, byte_offset: 8, target_rva: 0x31860, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA10E0, slot: 2, byte_offset: 16, target_rva: 0x31A20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA10E0, slot: 3, byte_offset: 24, target_rva: 0x31A60, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA10E0, slot: 4, byte_offset: 32, target_rva: 0x31A80, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA10E0, slot: 5, byte_offset: 40, target_rva: 0x318E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA10E0, slot: 6, byte_offset: 48, target_rva: 0x318C0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA10E0, slot: 7, byte_offset: 56, target_rva: 0x318A0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA10E0, slot: 8, byte_offset: 64, target_rva: 0x85E60, target_id: Some("?GetDesc@CD3D12Resource@@UEAAJPEAUDXGI_SURFACE_DESC@@@Z"), target_name: Some("public: virtual long __cdecl CD3D12Resource::GetDesc(struct DXGI_SURFACE_DESC *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA10E0, slot: 9, byte_offset: 72, target_rva: 0x27370, target_id: Some("?Map@CD3D12Resource@@UEAAJPEAUDXGI_MAPPED_RECT@@I@Z"), target_name: Some("public: virtual long __cdecl CD3D12Resource::Map(struct DXGI_MAPPED_RECT *, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA10E0, slot: 10, byte_offset: 80, target_rva: 0x27440, target_id: Some("?Unmap@CD3D12Resource@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl CD3D12Resource::Unmap(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1138, slot: 0, byte_offset: 0, target_rva: 0x31900, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1138, slot: 1, byte_offset: 8, target_rva: 0x31840, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1138, slot: 2, byte_offset: 16, target_rva: 0x31A00, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1138, slot: 3, byte_offset: 24, target_rva: 0x86010, target_id: Some("?SetPrivateData@CD3D12Resource@@UEAAJAEBU_GUID@@IPEBX@Z"), target_name: Some("public: virtual long __cdecl CD3D12Resource::SetPrivateData(struct _GUID const &, unsigned int, void const *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1138, slot: 4, byte_offset: 32, target_rva: 0x860A0, target_id: Some("?SetPrivateDataInterface@CD3D12Resource@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"), target_name: Some("public: virtual long __cdecl CD3D12Resource::SetPrivateDataInterface(struct _GUID const &, struct IUnknown const *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1138, slot: 5, byte_offset: 40, target_rva: 0x85F60, target_id: Some("?GetPrivateData@CD3D12Resource@@UEAAJAEBU_GUID@@PEAIPEAX@Z"), target_name: Some("public: virtual long __cdecl CD3D12Resource::GetPrivateData(struct _GUID const &, unsigned int *, void *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1138, slot: 6, byte_offset: 48, target_rva: 0x85F10, target_id: Some("?GetParent@CD3D12Resource@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CD3D12Resource::GetParent(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1138, slot: 7, byte_offset: 56, target_rva: 0x85EE0, target_id: Some("?GetDevice@CD3D12Resource@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CD3D12Resource::GetDevice(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1138, slot: 8, byte_offset: 64, target_rva: 0x272C0, target_id: Some("?GetSharedHandle@CD3D12Resource@@UEAAJPEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CD3D12Resource::GetSharedHandle(void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1138, slot: 9, byte_offset: 72, target_rva: 0x272F0, target_id: Some("?GetUsage@CD3D12Resource@@UEAAJPEAI@Z"), target_name: Some("public: virtual long __cdecl CD3D12Resource::GetUsage(unsigned int *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1138, slot: 10, byte_offset: 80, target_rva: 0x273A0, target_id: Some("?SetEvictionPriority@CD3D12Resource@@UEAAJI@Z"), target_name: Some("public: virtual long __cdecl CD3D12Resource::SetEvictionPriority(unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1138, slot: 11, byte_offset: 88, target_rva: 0x27270, target_id: Some("?GetEvictionPriority@CD3D12Resource@@UEAAJPEAI@Z"), target_name: Some("public: virtual long __cdecl CD3D12Resource::GetEvictionPriority(unsigned int *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1138, slot: 12, byte_offset: 96, target_rva: 0x27240, target_id: Some("?CreateSubresourceSurface@CD3D12Resource@@UEAAJIPEAPEAUIDXGISurface2@@@Z"), target_name: Some("public: virtual long __cdecl CD3D12Resource::CreateSubresourceSurface(unsigned int, struct IDXGISurface2* *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1138, slot: 13, byte_offset: 104, target_rva: 0x85DC0, target_id: Some("?CreateSharedHandle@CD3D12Resource@@UEAAJPEBU_SECURITY_ATTRIBUTES@@KPEBGPEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CD3D12Resource::CreateSharedHandle(struct _SECURITY_ATTRIBUTES const *, unsigned long, unsigned short const *, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA11A8, slot: 0, byte_offset: 0, target_rva: 0x85360, target_id: Some("?QueryInterface@?$CUseCountedObject@VCD3D12Resource@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CUseCountedObject<class CD3D12Resource>::QueryInterface(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA11A8, slot: 1, byte_offset: 8, target_rva: 0x82160, target_id: Some("?AddRef@?$CUseCountedObject@VCD3D12Resource@@@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CUseCountedObject<class CD3D12Resource>::AddRef(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA11A8, slot: 2, byte_offset: 16, target_rva: 0x854B0, target_id: Some("?Release@?$CUseCountedObject@VCD3D12Resource@@@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CUseCountedObject<class CD3D12Resource>::Release(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA11A8, slot: 3, byte_offset: 24, target_rva: 0x27400, target_id: Some("?UCAddUse@?$CUseCountedObject@VCD3D12Resource@@@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CUseCountedObject<class CD3D12Resource>::UCAddUse(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA11A8, slot: 4, byte_offset: 32, target_rva: 0x85A00, target_id: Some("?UCReleaseUse@?$CUseCountedObject@VCD3D12Resource@@@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CUseCountedObject<class CD3D12Resource>::UCReleaseUse(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA11A8, slot: 5, byte_offset: 40, target_rva: 0x27420, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA11A8, slot: 6, byte_offset: 48, target_rva: 0x27430, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA11A8, slot: 7, byte_offset: 56, target_rva: 0x85970, target_id: Some("?UCDestroy@?$CUseCountedObject@VCD3D12Resource@@@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CUseCountedObject<class CD3D12Resource>::UCDestroy(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA11A8, slot: 8, byte_offset: 64, target_rva: 0x82070, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA11A8, slot: 9, byte_offset: 72, target_rva: 0x27350, target_id: Some("?LUCCompleteLayerConstruction@?$CUseCountedObject@VCD3D12Resource@@@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl CUseCountedObject<class CD3D12Resource>::LUCCompleteLayerConstruction(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA11A8, slot: 10, byte_offset: 80, target_rva: 0x27330, target_id: Some("?LUCBeginLayerDestruction@?$CUseCountedObject@VCD3D12Resource@@@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CUseCountedObject<class CD3D12Resource>::LUCBeginLayerDestruction(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA12C0, slot: 0, byte_offset: 0, target_rva: 0x31940, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA12C0, slot: 1, byte_offset: 8, target_rva: 0x31800, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA12C0, slot: 2, byte_offset: 16, target_rva: 0x319C0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA12C0, slot: 3, byte_offset: 24, target_rva: 0x27460, target_id: Some("?GetDDIHandle@CD3D12Resource@@UEAAJPEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CD3D12Resource::GetDDIHandle(void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA12C0, slot: 4, byte_offset: 32, target_rva: 0x272B0, target_id: Some("?GetPrimaryDesc@CD3D12Resource@@UEAAJPEAXPEA_K@Z"), target_name: Some("public: virtual long __cdecl CD3D12Resource::GetPrimaryDesc(void *, uint64_t *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA12C0, slot: 5, byte_offset: 40, target_rva: 0x27310, target_id: Some("?IsDCOutstanding@CD3D12Resource@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl CD3D12Resource::IsDCOutstanding(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA12C0, slot: 6, byte_offset: 48, target_rva: 0x272E0, target_id: Some("?GetSharedHandleInternal@CD3D12Resource@@UEAAPEAXXZ"), target_name: Some("public: virtual void * __cdecl CD3D12Resource::GetSharedHandleInternal(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA12C0, slot: 7, byte_offset: 56, target_rva: 0x85E20, target_id: Some("?CreateSharedHandleInternal@CD3D12Resource@@UEAAJPEBU_SECURITY_ATTRIBUTES@@KPEBGPEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CD3D12Resource::CreateSharedHandleInternal(struct _SECURITY_ATTRIBUTES const *, unsigned long, unsigned short const *, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA12C0, slot: 8, byte_offset: 64, target_rva: 0x273C0, target_id: Some("?SetSwapChainInternal@CD3D12Resource@@UEAAJPEAUIDXGISwapChainInternal@@@Z"), target_name: Some("public: virtual long __cdecl CD3D12Resource::SetSwapChainInternal(struct IDXGISwapChainInternal *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1308, slot: 0, byte_offset: 0, target_rva: 0x31920, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1308, slot: 1, byte_offset: 8, target_rva: 0x317E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1308, slot: 2, byte_offset: 16, target_rva: 0x319A0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1308, slot: 3, byte_offset: 24, target_rva: 0x31A60, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1308, slot: 4, byte_offset: 32, target_rva: 0x31A80, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1308, slot: 5, byte_offset: 40, target_rva: 0x318E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1308, slot: 6, byte_offset: 48, target_rva: 0x318C0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1308, slot: 7, byte_offset: 56, target_rva: 0x318A0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1308, slot: 8, byte_offset: 64, target_rva: 0x85E60, target_id: Some("?GetDesc@CD3D12Resource@@UEAAJPEAUDXGI_SURFACE_DESC@@@Z"), target_name: Some("public: virtual long __cdecl CD3D12Resource::GetDesc(struct DXGI_SURFACE_DESC *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1308, slot: 9, byte_offset: 72, target_rva: 0x27370, target_id: Some("?Map@CD3D12Resource@@UEAAJPEAUDXGI_MAPPED_RECT@@I@Z"), target_name: Some("public: virtual long __cdecl CD3D12Resource::Map(struct DXGI_MAPPED_RECT *, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1308, slot: 10, byte_offset: 80, target_rva: 0x27440, target_id: Some("?Unmap@CD3D12Resource@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl CD3D12Resource::Unmap(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1360, slot: 0, byte_offset: 0, target_rva: 0x31900, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1360, slot: 1, byte_offset: 8, target_rva: 0x317C0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1360, slot: 2, byte_offset: 16, target_rva: 0x31980, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1360, slot: 3, byte_offset: 24, target_rva: 0x86010, target_id: Some("?SetPrivateData@CD3D12Resource@@UEAAJAEBU_GUID@@IPEBX@Z"), target_name: Some("public: virtual long __cdecl CD3D12Resource::SetPrivateData(struct _GUID const &, unsigned int, void const *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1360, slot: 4, byte_offset: 32, target_rva: 0x860A0, target_id: Some("?SetPrivateDataInterface@CD3D12Resource@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"), target_name: Some("public: virtual long __cdecl CD3D12Resource::SetPrivateDataInterface(struct _GUID const &, struct IUnknown const *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1360, slot: 5, byte_offset: 40, target_rva: 0x85F60, target_id: Some("?GetPrivateData@CD3D12Resource@@UEAAJAEBU_GUID@@PEAIPEAX@Z"), target_name: Some("public: virtual long __cdecl CD3D12Resource::GetPrivateData(struct _GUID const &, unsigned int *, void *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1360, slot: 6, byte_offset: 48, target_rva: 0x85F10, target_id: Some("?GetParent@CD3D12Resource@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CD3D12Resource::GetParent(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1360, slot: 7, byte_offset: 56, target_rva: 0x85EE0, target_id: Some("?GetDevice@CD3D12Resource@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CD3D12Resource::GetDevice(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1360, slot: 8, byte_offset: 64, target_rva: 0x272C0, target_id: Some("?GetSharedHandle@CD3D12Resource@@UEAAJPEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CD3D12Resource::GetSharedHandle(void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1360, slot: 9, byte_offset: 72, target_rva: 0x272F0, target_id: Some("?GetUsage@CD3D12Resource@@UEAAJPEAI@Z"), target_name: Some("public: virtual long __cdecl CD3D12Resource::GetUsage(unsigned int *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1360, slot: 10, byte_offset: 80, target_rva: 0x273A0, target_id: Some("?SetEvictionPriority@CD3D12Resource@@UEAAJI@Z"), target_name: Some("public: virtual long __cdecl CD3D12Resource::SetEvictionPriority(unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1360, slot: 11, byte_offset: 88, target_rva: 0x27270, target_id: Some("?GetEvictionPriority@CD3D12Resource@@UEAAJPEAI@Z"), target_name: Some("public: virtual long __cdecl CD3D12Resource::GetEvictionPriority(unsigned int *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1360, slot: 12, byte_offset: 96, target_rva: 0x27240, target_id: Some("?CreateSubresourceSurface@CD3D12Resource@@UEAAJIPEAPEAUIDXGISurface2@@@Z"), target_name: Some("public: virtual long __cdecl CD3D12Resource::CreateSubresourceSurface(unsigned int, struct IDXGISurface2* *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1360, slot: 13, byte_offset: 104, target_rva: 0x85DC0, target_id: Some("?CreateSharedHandle@CD3D12Resource@@UEAAJPEBU_SECURITY_ATTRIBUTES@@KPEBGPEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CD3D12Resource::CreateSharedHandle(struct _SECURITY_ATTRIBUTES const *, unsigned long, unsigned short const *, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA13D0, slot: 0, byte_offset: 0, target_rva: 0x85360, target_id: Some("?QueryInterface@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CDelegatingUseCountedObject<class CD3D12Resource>::QueryInterface(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA13D0, slot: 1, byte_offset: 8, target_rva: 0x820F0, target_id: Some("?AddRef@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CDelegatingUseCountedObject<class CD3D12Resource>::AddRef(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA13D0, slot: 2, byte_offset: 16, target_rva: 0x853A0, target_id: Some("?Release@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CDelegatingUseCountedObject<class CD3D12Resource>::Release(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA13D0, slot: 3, byte_offset: 24, target_rva: 0x85900, target_id: Some("?UCAddUse@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CDelegatingUseCountedObject<class CD3D12Resource>::UCAddUse(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA13D0, slot: 4, byte_offset: 32, target_rva: 0x85990, target_id: Some("?UCReleaseUse@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CDelegatingUseCountedObject<class CD3D12Resource>::UCReleaseUse(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA13D0, slot: 5, byte_offset: 40, target_rva: 0x27420, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA13D0, slot: 6, byte_offset: 48, target_rva: 0x27430, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA13D0, slot: 7, byte_offset: 56, target_rva: 0x85930, target_id: Some("?UCDestroy@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CDelegatingUseCountedObject<class CD3D12Resource>::UCDestroy(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA13D0, slot: 8, byte_offset: 64, target_rva: 0x81FF0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA13D0, slot: 9, byte_offset: 72, target_rva: 0x27340, target_id: Some("?LUCCompleteLayerConstruction@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl CDelegatingUseCountedObject<class CD3D12Resource>::LUCCompleteLayerConstruction(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA13D0, slot: 10, byte_offset: 80, target_rva: 0x27320, target_id: Some("?LUCBeginLayerDestruction@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CDelegatingUseCountedObject<class CD3D12Resource>::LUCBeginLayerDestruction(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1428, slot: 0, byte_offset: 0, target_rva: 0x2C6E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1428, slot: 1, byte_offset: 8, target_rva: 0x2C6E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1428, slot: 2, byte_offset: 16, target_rva: 0x2C6E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1428, slot: 3, byte_offset: 24, target_rva: 0x27290, target_id: Some("?GetLUID@CD3D12Device@@UEAA?AU_LUID@@XZ"), target_name: Some("public: virtual struct _LUID __cdecl CD3D12Device::GetLUID(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1428, slot: 4, byte_offset: 32, target_rva: 0x84030, target_id: Some("?GetSwapChainObject@CD3D12Device@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CD3D12Device::GetSwapChainObject(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1428, slot: 5, byte_offset: 40, target_rva: 0x83CD0, target_id: Some("?GetCurrentResourceAndCommandQueue@CD3D12Device@@UEAAJAEBU_GUID@@PEAPEAX01@Z"), target_name: Some("public: virtual long __cdecl CD3D12Device::GetCurrentResourceAndCommandQueue(struct _GUID const &, void * *, struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1428, slot: 6, byte_offset: 48, target_rva: 0x84540, target_id: Some("?InsertImplicitSync@CD3D12Device@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl CD3D12Device::InsertImplicitSync(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1460, slot: 0, byte_offset: 0, target_rva: 0x2C6E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1460, slot: 1, byte_offset: 8, target_rva: 0x2C6E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1460, slot: 2, byte_offset: 16, target_rva: 0x2C6E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1460, slot: 3, byte_offset: 24, target_rva: 0x84760, target_id: Some("?LifetimeStateUpdated@CD3D12Device@@UEAAXW4D3D12_LIFETIME_STATE@@@Z"), target_name: Some("public: virtual void __cdecl CD3D12Device::LifetimeStateUpdated(enum D3D12_LIFETIME_STATE)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1480, slot: 0, byte_offset: 0, target_rva: 0x2C6E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1480, slot: 1, byte_offset: 8, target_rva: 0x2C6E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1480, slot: 2, byte_offset: 16, target_rva: 0x2C6E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1480, slot: 3, byte_offset: 24, target_rva: 0x84B80, target_id: Some("?Present@CD3D12Device@@UEAAJPEBUDXGI_PRESENTSURFACE@@IPEAUIDXGIResource@@PEAXIIPEAI@Z"), target_name: Some("public: virtual long __cdecl CD3D12Device::Present(struct DXGI_PRESENTSURFACE const *, unsigned int, struct IDXGIResource *, void *, unsigned int, unsigned int, unsigned int *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1480, slot: 4, byte_offset: 32, target_rva: 0x27180, target_id: Some("?RotateResourceIdentities@CD3D12Device@@UEAAJPEAUIDXGIResource@@PEBQEAU2@I@Z"), target_name: Some("public: virtual long __cdecl CD3D12Device::RotateResourceIdentities(struct IDXGIResource *, struct IDXGIResource * const *, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1480, slot: 5, byte_offset: 40, target_rva: 0x27110, target_id: Some("?GetContextResolver@CD3D12Device@@UEAAJPEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CD3D12Device::GetContextResolver(void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1480, slot: 6, byte_offset: 48, target_rva: 0x82CC0, target_id: Some("?CreateSurfaceInternal@CD3D12Device@@UEAAJPEAUIDXGISwapChainInternal@@PEAUIUseCounted2@@PEAXPEBUDXGI_SURFACE_DESC@@IIII2PEAPEAUIDXGIResource@@@Z"), target_name: Some("public: virtual long __cdecl CD3D12Device::CreateSurfaceInternal(struct IDXGISwapChainInternal *, struct IUseCounted2*, void *, struct DXGI_SURFACE_DESC const *, unsigned int, unsigned int, unsigned int, unsigned int, void *, struct IDXGIResource * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1480, slot: 7, byte_offset: 56, target_rva: 0x82240, target_id: Some("?Blt@CD3D12Device@@UEAAJPEAUIDXGIResource@@PEBUtagRECT@@1I01PEBUSUBRESOURCE_BLT_MAP@@_KII@Z"), target_name: Some("public: virtual long __cdecl CD3D12Device::Blt(struct IDXGIResource *, struct tagRECT const *, struct tagRECT const *, unsigned int, struct IDXGIResource *, struct tagRECT const *, struct SUBRESOURCE_BLT_MAP const *, uint64_t, unsigned int, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1480, slot: 8, byte_offset: 64, target_rva: 0x27390, target_id: Some("?SetDisplayMode@CD3D12Device@@UEAAJPEAUIDXGIResource@@@Z"), target_name: Some("public: virtual long __cdecl CD3D12Device::SetDisplayMode(struct IDXGIResource *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1480, slot: 9, byte_offset: 72, target_rva: 0x83F90, target_id: Some("?GetGammaCaps@CD3D12Device@@UEAAJPEAUDXGI_GAMMA_CONTROL_CAPABILITIES@@@Z"), target_name: Some("public: virtual long __cdecl CD3D12Device::GetGammaCaps(struct DXGI_GAMMA_CONTROL_CAPABILITIES *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1480, slot: 10, byte_offset: 80, target_rva: 0x84A90, target_id: Some("?OpenSharedResource@CD3D12Device@@UEAAJPEAXHAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CD3D12Device::OpenSharedResource(void *, int, struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1480, slot: 11, byte_offset: 88, target_rva: 0x84670, target_id: Some("?IsValidScanoutFormat@CD3D12Device@@UEAAJW4DXGI_FORMAT@@@Z"), target_name: Some("public: virtual long __cdecl CD3D12Device::IsValidScanoutFormat(enum DXGI_FORMAT)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1480, slot: 12, byte_offset: 96, target_rva: 0x27100, target_id: Some("?FlushDeletion@CD3D12Device@@UEAAXPEAUIDXGIResource@@PEBQEAU2@IW4DXGI_INTERNAL_FLUSH_DELETION_REASON@@@Z"), target_name: Some("public: virtual void __cdecl CD3D12Device::FlushDeletion(struct IDXGIResource *, struct IDXGIResource * const *, unsigned int, enum DXGI_INTERNAL_FLUSH_DELETION_REASON)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1480, slot: 13, byte_offset: 104, target_rva: 0x83C90, target_id: Some("?GetContentProtection@CD3D12Device@@UEAA?AUDXGI_INTERNAL_CONTENT_PROTECTION@@XZ"), target_name: Some("public: virtual struct DXGI_INTERNAL_CONTENT_PROTECTION __cdecl CD3D12Device::GetContentProtection(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1480, slot: 14, byte_offset: 112, target_rva: 0x838D0, target_id: Some("?Flush@CD3D12Device@@UEAAHI@Z"), target_name: Some("public: virtual int __cdecl CD3D12Device::Flush(unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1480, slot: 15, byte_offset: 120, target_rva: 0x820B0, target_id: Some("?AcquireResource@CD3D12Device@@UEAAXPEAUIDXGIResource@@@Z"), target_name: Some("public: virtual void __cdecl CD3D12Device::AcquireResource(struct IDXGIResource *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1480, slot: 16, byte_offset: 128, target_rva: 0x27380, target_id: Some("?ReleaseResource@CD3D12Device@@UEAAXPEAUIDXGIResource@@@Z"), target_name: Some("public: virtual void __cdecl CD3D12Device::ReleaseResource(struct IDXGIResource *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1480, slot: 17, byte_offset: 136, target_rva: 0x83A10, target_id: Some("?GetCaps@CD3D12Device@@UEAA?AUDXGI_INTERNAL_DEVICE_CAPS@@XZ"), target_name: Some("public: virtual struct DXGI_INTERNAL_DEVICE_CAPS __cdecl CD3D12Device::GetCaps(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1480, slot: 18, byte_offset: 144, target_rva: 0x83E00, target_id: Some("?GetDesc@CD3D12Device@@UEAAJPEAUIDXGIResource@@PEAUDXGI_SURFACE_DESC@@PEAI@Z"), target_name: Some("public: virtual long __cdecl CD3D12Device::GetDesc(struct IDXGIResource *, struct DXGI_SURFACE_DESC *, unsigned int *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1480, slot: 19, byte_offset: 152, target_rva: 0x27150, target_id: Some("?Map@CD3D12Device@@UEAAJPEAUIDXGIResource@@IPEAUDXGI_MAPPED_RECT@@I@Z"), target_name: Some("public: virtual long __cdecl CD3D12Device::Map(struct IDXGIResource *, unsigned int, struct DXGI_MAPPED_RECT *, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1480, slot: 20, byte_offset: 160, target_rva: 0x271B0, target_id: Some("?Unmap@CD3D12Device@@UEAAXPEAUIDXGIResource@@I@Z"), target_name: Some("public: virtual void __cdecl CD3D12Device::Unmap(struct IDXGIResource *, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1480, slot: 21, byte_offset: 168, target_rva: 0x825C0, target_id: Some("?CheckDirectFlipSupport@CD3D12Device@@UEAAJIPEAUIDXGIResource@@0PEAH@Z"), target_name: Some("public: virtual long __cdecl CD3D12Device::CheckDirectFlipSupport(unsigned int, struct IDXGIResource *, struct IDXGIResource *, int *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1480, slot: 22, byte_offset: 176, target_rva: 0x83EB0, target_id: Some("?GetDeviceRemovedReason@CD3D12Device@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl CD3D12Device::GetDeviceRemovedReason(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1480, slot: 23, byte_offset: 184, target_rva: 0x83EE0, target_id: Some("?GetFlipExSemaphoreHandle@CD3D12Device@@UEAAPEAXXZ"), target_name: Some("public: virtual void * __cdecl CD3D12Device::GetFlipExSemaphoreHandle(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1480, slot: 24, byte_offset: 192, target_rva: 0x27450, target_id: Some("?ValidateGetDisplaySurfaceDataDest@CD3D12Device@@UEAAJPEAUIDXGIDebugProducer@@W4DXGI_GETDISPLAYSURFACEDATA_VERSION@@PEAUIDXGIResource@@@Z"), target_name: Some("public: virtual long __cdecl CD3D12Device::ValidateGetDisplaySurfaceDataDest(struct IDXGIDebugProducer *, enum DXGI_GETDISPLAYSURFACEDATA_VERSION, struct IDXGIResource *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1480, slot: 25, byte_offset: 200, target_rva: 0x83600, target_id: Some("?EnsureChildDevice@CD3D12Device@@UEAAJPEAUIDXGIAdapter@@W4DXGI_INTERNAL_CHILD_DEVICE_TYPE@@@Z"), target_name: Some("public: virtual long __cdecl CD3D12Device::EnsureChildDevice(struct IDXGIAdapter *, enum DXGI_INTERNAL_CHILD_DEVICE_TYPE)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1480, slot: 26, byte_offset: 208, target_rva: 0x27250, target_id: Some("?GetChildDevice@CD3D12Device@@UEAAPEAUIDXGIDeviceInternal3@@W4DXGI_INTERNAL_CHILD_DEVICE_TYPE@@@Z"), target_name: Some("public: virtual struct IDXGIDeviceInternal3* __cdecl CD3D12Device::GetChildDevice(enum DXGI_INTERNAL_CHILD_DEVICE_TYPE)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1480, slot: 27, byte_offset: 216, target_rva: 0x83FD0, target_id: Some("?GetMultiplaneOverlayCaps@CD3D12Device@@UEAAJIPEAUDXGI_MULTIPLANE_OVERLAY_CAPS@@PEAH@Z"), target_name: Some("public: virtual long __cdecl CD3D12Device::GetMultiplaneOverlayCaps(unsigned int, struct DXGI_MULTIPLANE_OVERLAY_CAPS *, int *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1480, slot: 28, byte_offset: 224, target_rva: 0x84010, target_id: Some("?GetMultiplaneOverlayGroupCaps@CD3D12Device@@UEAAJIIPEAUDXGI_INTERNAL_MULTIPLANE_OVERLAY_GROUP_CAPS@@@Z"), target_name: Some("public: virtual long __cdecl CD3D12Device::GetMultiplaneOverlayGroupCaps(unsigned int, unsigned int, struct DXGI_INTERNAL_MULTIPLANE_OVERLAY_GROUP_CAPS *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1480, slot: 29, byte_offset: 232, target_rva: 0x270D0, target_id: Some("?CheckMultiplaneOverlaySupport@CD3D12Device@@UEAAJPEAUIDXGIResource@@IPEBUDXGI_CHECK_MULTIPLANEOVERLAYSUPPORT_PLANE_INFO@@PEAH2PEAX@Z"), target_name: Some("public: virtual long __cdecl CD3D12Device::CheckMultiplaneOverlaySupport(struct IDXGIResource *, unsigned int, struct DXGI_CHECK_MULTIPLANEOVERLAYSUPPORT_PLANE_INFO const *, int *, int *, void *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1480, slot: 30, byte_offset: 240, target_rva: 0x27160, target_id: Some("?PresentMultiplaneOverlay@CD3D12Device@@UEAAJPEAUIDXGIResource@@IPEBU_DXGI_PRESENT_MULTIPLANE_OVERLAY@@PEAX@Z"), target_name: Some("public: virtual long __cdecl CD3D12Device::PresentMultiplaneOverlay(struct IDXGIResource *, unsigned int, struct _DXGI_PRESENT_MULTIPLANE_OVERLAY const *, void *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1480, slot: 31, byte_offset: 248, target_rva: 0x84990, target_id: Some("?OpenSharedResource1@CD3D12Device@@UEAAJPEAXAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CD3D12Device::OpenSharedResource1(void *, struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1480, slot: 32, byte_offset: 256, target_rva: 0x27220, target_id: Some("?CheckPresentDurationSupport@CD3D12Device@@UEAAJIIPEAI0@Z"), target_name: Some("public: virtual long __cdecl CD3D12Device::CheckPresentDurationSupport(unsigned int, unsigned int, unsigned int *, unsigned int *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1480, slot: 33, byte_offset: 264, target_rva: 0x85590, target_id: Some("?RemoveDevice@CD3D12Device@@UEAAXJ@Z"), target_name: Some("public: virtual void __cdecl CD3D12Device::RemoveDevice(long)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1480, slot: 34, byte_offset: 272, target_rva: 0x273B0, target_id: Some("?SetMarkerIfRenderInstrumentationEnabled@CD3D12Device@@UEAAXW4DXGI_INTERNAL_MARKER_OP@@@Z"), target_name: Some("public: virtual void __cdecl CD3D12Device::SetMarkerIfRenderInstrumentationEnabled(enum DXGI_INTERNAL_MARKER_OP)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1480, slot: 35, byte_offset: 280, target_rva: 0x27360, target_id: Some("?LogDroppedAPICallIfEnabled@CD3D12Device@@UEAAXW4DXGI_INTERNAL_MARKER_OP@@@Z"), target_name: Some("public: virtual void __cdecl CD3D12Device::LogDroppedAPICallIfEnabled(enum DXGI_INTERNAL_MARKER_OP)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1480, slot: 36, byte_offset: 288, target_rva: 0x83590, target_id: Some("?DriverSupportsOverlays@CD3D12Device@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl CD3D12Device::DriverSupportsOverlays(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1480, slot: 37, byte_offset: 296, target_rva: 0x270F0, target_id: Some("?DeviceCompletedHWNDFullscreenTransition@CD3D12Device@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CD3D12Device::DeviceCompletedHWNDFullscreenTransition(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1480, slot: 38, byte_offset: 304, target_rva: 0x27190, target_id: Some("?SetHardwareProtection@CD3D12Device@@UEAAJPEAUIDXGIResource@@H@Z"), target_name: Some("public: virtual long __cdecl CD3D12Device::SetHardwareProtection(struct IDXGIResource *, int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1480, slot: 39, byte_offset: 312, target_rva: 0x27090, target_id: Some("?CheckCompositionColorSpaceSupport@CD3D12Device@@UEAAXW4DXGI_FORMAT@@W4DXGI_COLOR_SPACE_TYPE@@01PEAH@Z"), target_name: Some("public: virtual void __cdecl CD3D12Device::CheckCompositionColorSpaceSupport(enum DXGI_FORMAT, enum DXGI_COLOR_SPACE_TYPE, enum DXGI_FORMAT, enum DXGI_COLOR_SPACE_TYPE, int *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1480, slot: 40, byte_offset: 320, target_rva: 0x270B0, target_id: Some("?CheckMultiPlaneOverlayColorSpaceSupport@CD3D12Device@@UEAAXIW4DXGI_FORMAT@@W4DXGI_COLOR_SPACE_TYPE@@PEAH@Z"), target_name: Some("public: virtual void __cdecl CD3D12Device::CheckMultiPlaneOverlayColorSpaceSupport(unsigned int, enum DXGI_FORMAT, enum DXGI_COLOR_SPACE_TYPE, int *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1480, slot: 41, byte_offset: 328, target_rva: 0x846F0, target_id: Some("?IsXBOX@CD3D12Device@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl CD3D12Device::IsXBOX(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1480, slot: 42, byte_offset: 336, target_rva: 0x27120, target_id: Some("?GetHardwareProtectionCaps@CD3D12Device@@UEAAXPEAH0@Z"), target_name: Some("public: virtual void __cdecl CD3D12Device::GetHardwareProtectionCaps(int *, int *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1480, slot: 43, byte_offset: 344, target_rva: 0x271A0, target_id: Some("?SetTransitionalPrimaryResource@CD3D12Device@@UEAAXPEAUIDXGIResource@@@Z"), target_name: Some("public: virtual void __cdecl CD3D12Device::SetTransitionalPrimaryResource(struct IDXGIResource *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1480, slot: 44, byte_offset: 352, target_rva: 0x7A650, target_id: Some("?ResolveSharedResource@CD3D12Device@@UEAAXPEAUIDXGIResource@@@Z"), target_name: Some("public: virtual void __cdecl CD3D12Device::ResolveSharedResource(struct IDXGIResource *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1480, slot: 45, byte_offset: 360, target_rva: 0x27140, target_id: Some("?IsMaximumFrameLatencyReached@CD3D12Device@@UEAAHI@Z"), target_name: Some("public: virtual int __cdecl CD3D12Device::IsMaximumFrameLatencyReached(unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1480, slot: 46, byte_offset: 368, target_rva: 0x82960, target_id: Some("?CreateFence@CD3D12Device@@UEAAJ_KIPEAPEAUIDXGIFenceInternal@@@Z"), target_name: Some("public: virtual long __cdecl CD3D12Device::CreateFence(uint64_t, unsigned int, struct IDXGIFenceInternal * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1480, slot: 47, byte_offset: 376, target_rva: 0x848A0, target_id: Some("?OpenFence@CD3D12Device@@UEAAJPEAXPEAPEAUIDXGIFenceInternal@@@Z"), target_name: Some("public: virtual long __cdecl CD3D12Device::OpenFence(void *, struct IDXGIFenceInternal * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1480, slot: 48, byte_offset: 384, target_rva: 0x85A40, target_id: Some("?WaitForFence@CD3D12Device@@UEAAJPEAUIDXGIFenceInternal@@_KI@Z"), target_name: Some("public: virtual long __cdecl CD3D12Device::WaitForFence(struct IDXGIFenceInternal *, uint64_t, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1480, slot: 49, byte_offset: 392, target_rva: 0x858A0, target_id: Some("?SetPresentPostSignal@CD3D12Device@@UEAAXPEAUIDXGIFenceInternal@@_KH@Z"), target_name: Some("public: virtual void __cdecl CD3D12Device::SetPresentPostSignal(struct IDXGIFenceInternal *, uint64_t, int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1480, slot: 50, byte_offset: 400, target_rva: 0x27170, target_id: Some("?QueryScanoutCaps@CD3D12Device@@UEAAJPEAUIDXGIResource@@IIIPEAW4DXGI_INTERNAL_SCANOUT_FLAGS@@@Z"), target_name: Some("public: virtual long __cdecl CD3D12Device::QueryScanoutCaps(struct IDXGIResource *, unsigned int, unsigned int, unsigned int, enum DXGI_INTERNAL_SCANOUT_FLAGS *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1618, slot: 0, byte_offset: 0, target_rva: 0x2C6E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1618, slot: 1, byte_offset: 8, target_rva: 0x2C6E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1618, slot: 2, byte_offset: 16, target_rva: 0x2C6E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1618, slot: 3, byte_offset: 24, target_rva: 0x27460, target_id: Some("?GetDDIHandle@CD3D12Resource@@UEAAJPEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CD3D12Resource::GetDDIHandle(void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1618, slot: 4, byte_offset: 32, target_rva: 0x272B0, target_id: Some("?GetPrimaryDesc@CD3D12Resource@@UEAAJPEAXPEA_K@Z"), target_name: Some("public: virtual long __cdecl CD3D12Resource::GetPrimaryDesc(void *, uint64_t *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1618, slot: 5, byte_offset: 40, target_rva: 0x27310, target_id: Some("?IsDCOutstanding@CD3D12Resource@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl CD3D12Resource::IsDCOutstanding(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1618, slot: 6, byte_offset: 48, target_rva: 0x272E0, target_id: Some("?GetSharedHandleInternal@CD3D12Resource@@UEAAPEAXXZ"), target_name: Some("public: virtual void * __cdecl CD3D12Resource::GetSharedHandleInternal(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1618, slot: 7, byte_offset: 56, target_rva: 0x85E20, target_id: Some("?CreateSharedHandleInternal@CD3D12Resource@@UEAAJPEBU_SECURITY_ATTRIBUTES@@KPEBGPEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CD3D12Resource::CreateSharedHandleInternal(struct _SECURITY_ATTRIBUTES const *, unsigned long, unsigned short const *, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1618, slot: 8, byte_offset: 64, target_rva: 0x273C0, target_id: Some("?SetSwapChainInternal@CD3D12Resource@@UEAAJPEAUIDXGISwapChainInternal@@@Z"), target_name: Some("public: virtual long __cdecl CD3D12Resource::SetSwapChainInternal(struct IDXGISwapChainInternal *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1660, slot: 0, byte_offset: 0, target_rva: 0x2C6E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1660, slot: 1, byte_offset: 8, target_rva: 0x2C6E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1660, slot: 2, byte_offset: 16, target_rva: 0x2C6E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1660, slot: 3, byte_offset: 24, target_rva: 0x31A60, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1660, slot: 4, byte_offset: 32, target_rva: 0x31A80, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1660, slot: 5, byte_offset: 40, target_rva: 0x318E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1660, slot: 6, byte_offset: 48, target_rva: 0x318C0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1660, slot: 7, byte_offset: 56, target_rva: 0x318A0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1660, slot: 8, byte_offset: 64, target_rva: 0x85E60, target_id: Some("?GetDesc@CD3D12Resource@@UEAAJPEAUDXGI_SURFACE_DESC@@@Z"), target_name: Some("public: virtual long __cdecl CD3D12Resource::GetDesc(struct DXGI_SURFACE_DESC *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1660, slot: 9, byte_offset: 72, target_rva: 0x27370, target_id: Some("?Map@CD3D12Resource@@UEAAJPEAUDXGI_MAPPED_RECT@@I@Z"), target_name: Some("public: virtual long __cdecl CD3D12Resource::Map(struct DXGI_MAPPED_RECT *, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1660, slot: 10, byte_offset: 80, target_rva: 0x27440, target_id: Some("?Unmap@CD3D12Resource@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl CD3D12Resource::Unmap(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA16B8, slot: 0, byte_offset: 0, target_rva: 0x2C6E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA16B8, slot: 1, byte_offset: 8, target_rva: 0x2C6E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA16B8, slot: 2, byte_offset: 16, target_rva: 0x2C6E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA16B8, slot: 3, byte_offset: 24, target_rva: 0x86010, target_id: Some("?SetPrivateData@CD3D12Resource@@UEAAJAEBU_GUID@@IPEBX@Z"), target_name: Some("public: virtual long __cdecl CD3D12Resource::SetPrivateData(struct _GUID const &, unsigned int, void const *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA16B8, slot: 4, byte_offset: 32, target_rva: 0x860A0, target_id: Some("?SetPrivateDataInterface@CD3D12Resource@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"), target_name: Some("public: virtual long __cdecl CD3D12Resource::SetPrivateDataInterface(struct _GUID const &, struct IUnknown const *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA16B8, slot: 5, byte_offset: 40, target_rva: 0x85F60, target_id: Some("?GetPrivateData@CD3D12Resource@@UEAAJAEBU_GUID@@PEAIPEAX@Z"), target_name: Some("public: virtual long __cdecl CD3D12Resource::GetPrivateData(struct _GUID const &, unsigned int *, void *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA16B8, slot: 6, byte_offset: 48, target_rva: 0x85F10, target_id: Some("?GetParent@CD3D12Resource@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CD3D12Resource::GetParent(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA16B8, slot: 7, byte_offset: 56, target_rva: 0x85EE0, target_id: Some("?GetDevice@CD3D12Resource@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CD3D12Resource::GetDevice(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA16B8, slot: 8, byte_offset: 64, target_rva: 0x272C0, target_id: Some("?GetSharedHandle@CD3D12Resource@@UEAAJPEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CD3D12Resource::GetSharedHandle(void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA16B8, slot: 9, byte_offset: 72, target_rva: 0x272F0, target_id: Some("?GetUsage@CD3D12Resource@@UEAAJPEAI@Z"), target_name: Some("public: virtual long __cdecl CD3D12Resource::GetUsage(unsigned int *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA16B8, slot: 10, byte_offset: 80, target_rva: 0x273A0, target_id: Some("?SetEvictionPriority@CD3D12Resource@@UEAAJI@Z"), target_name: Some("public: virtual long __cdecl CD3D12Resource::SetEvictionPriority(unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA16B8, slot: 11, byte_offset: 88, target_rva: 0x27270, target_id: Some("?GetEvictionPriority@CD3D12Resource@@UEAAJPEAI@Z"), target_name: Some("public: virtual long __cdecl CD3D12Resource::GetEvictionPriority(unsigned int *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA16B8, slot: 12, byte_offset: 96, target_rva: 0x27240, target_id: Some("?CreateSubresourceSurface@CD3D12Resource@@UEAAJIPEAPEAUIDXGISurface2@@@Z"), target_name: Some("public: virtual long __cdecl CD3D12Resource::CreateSubresourceSurface(unsigned int, struct IDXGISurface2* *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA16B8, slot: 13, byte_offset: 104, target_rva: 0x85DC0, target_id: Some("?CreateSharedHandle@CD3D12Resource@@UEAAJPEBU_SECURITY_ATTRIBUTES@@KPEBGPEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CD3D12Resource::CreateSharedHandle(struct _SECURITY_ATTRIBUTES const *, unsigned long, unsigned short const *, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1728, slot: 0, byte_offset: 0, target_rva: 0x2C6E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1728, slot: 1, byte_offset: 8, target_rva: 0x2C6E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1728, slot: 2, byte_offset: 16, target_rva: 0x2C6E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1728, slot: 3, byte_offset: 24, target_rva: 0x2C6E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1728, slot: 4, byte_offset: 32, target_rva: 0x2C6E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1728, slot: 5, byte_offset: 40, target_rva: 0x27420, target_id: Some("?UCBreakCyclicReferences@CD3D12Fence@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CD3D12Fence::UCBreakCyclicReferences(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1728, slot: 6, byte_offset: 48, target_rva: 0x27430, target_id: Some("?UCEstablishCyclicReferences@CD3D12Fence@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CD3D12Fence::UCEstablishCyclicReferences(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1728, slot: 7, byte_offset: 56, target_rva: 0x2C6E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1768, slot: 0, byte_offset: 0, target_rva: 0x2C6E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1768, slot: 1, byte_offset: 8, target_rva: 0x2C6E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1768, slot: 2, byte_offset: 16, target_rva: 0x2C6E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1768, slot: 3, byte_offset: 24, target_rva: 0x860F0, target_id: Some("?CreateSharedHandle@CD3D12Fence@@UEAAJPEBU_SECURITY_ATTRIBUTES@@KPEBGPEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CD3D12Fence::CreateSharedHandle(struct _SECURITY_ATTRIBUTES const *, unsigned long, unsigned short const *, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1768, slot: 4, byte_offset: 32, target_rva: 0x273D0, target_id: Some("?SetVSyncInterruptControlData@CD3D12Fence@@UEAAJU_LUID@@@Z"), target_name: Some("public: virtual long __cdecl CD3D12Fence::SetVSyncInterruptControlData(struct _LUID)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1790, slot: 0, byte_offset: 0, target_rva: 0x8C510, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1798, slot: 0, byte_offset: 0, target_rva: 0x8C550, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1798, slot: 1, byte_offset: 8, target_rva: 0x90EB0, target_id: Some("?Initialize@CHDRConverterDx11@@UEAAJ_NPEAUIUnknown@@PEAUID3D12CommandQueue@@AEBW4DXGI_FORMAT@@3I_KPEBE45@Z"), target_name: Some("public: virtual long __cdecl CHDRConverterDx11::Initialize(bool, struct IUnknown *, struct ID3D12CommandQueue *, enum DXGI_FORMAT const &, enum DXGI_FORMAT const &, unsigned int, uint64_t, unsigned char const *, uint64_t, unsigned char const *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1798, slot: 2, byte_offset: 16, target_rva: 0x90CF0, target_id: Some("?Convert@CHDRConverterDx11@@UEAAJPEAUID3D12CommandQueue@@PEAUIDXGIResource@@II1@Z"), target_name: Some("public: virtual long __cdecl CHDRConverterDx11::Convert(struct ID3D12CommandQueue *, struct IDXGIResource *, unsigned int, unsigned int, struct IDXGIResource *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1798, slot: 3, byte_offset: 24, target_rva: 0x91D50, target_id: Some("?UpdateHDRConvertCB@CHDRConverterDx11@@UEAAJ_NPEBUHDRConvertCb@@@Z"), target_name: Some("public: virtual long __cdecl CHDRConverterDx11::UpdateHDRConvertCB(bool, struct HDRConvertCb const *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1798, slot: 4, byte_offset: 32, target_rva: 0x91DF0, target_id: Some("?WaitForAll@CHDRConverterDx11@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl CHDRConverterDx11::WaitForAll(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA1798, slot: 5, byte_offset: 40, target_rva: 0x90B00, target_id: Some("?Cleanup@CHDRConverterDx11@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CHDRConverterDx11::Cleanup(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA17C8, slot: 0, byte_offset: 0, target_rva: 0x8C590, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xA17C8, slot: 1, byte_offset: 8, target_rva: 0x8F330, target_id: Some("?Initialize@CHDRConverterDx12@@UEAAJ_NPEAUIUnknown@@PEAUID3D12CommandQueue@@AEBW4DXGI_FORMAT@@3I_KPEBE45@Z"), target_name: Some("public: virtual long __cdecl CHDRConverterDx12::Initialize(bool, struct IUnknown *, struct ID3D12CommandQueue *, enum DXGI_FORMAT const &, enum DXGI_FORMAT const &, unsigned int, uint64_t, unsigned char const *, uint64_t, unsigned char const *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA17C8, slot: 2, byte_offset: 16, target_rva: 0x8E2E0, target_id: Some("?Convert@CHDRConverterDx12@@UEAAJPEAUID3D12CommandQueue@@PEAUIDXGIResource@@II1@Z"), target_name: Some("public: virtual long __cdecl CHDRConverterDx12::Convert(struct ID3D12CommandQueue *, struct IDXGIResource *, unsigned int, unsigned int, struct IDXGIResource *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA17C8, slot: 3, byte_offset: 24, target_rva: 0x90470, target_id: Some("?UpdateHDRConvertCB@CHDRConverterDx12@@UEAAJ_NPEBUHDRConvertCb@@@Z"), target_name: Some("public: virtual long __cdecl CHDRConverterDx12::UpdateHDRConvertCB(bool, struct HDRConvertCb const *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA17C8, slot: 4, byte_offset: 32, target_rva: 0x90560, target_id: Some("?WaitForAll@CHDRConverterDx12@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl CHDRConverterDx12::WaitForAll(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA17C8, slot: 5, byte_offset: 40, target_rva: 0x8E0E0, target_id: Some("?Cleanup@CHDRConverterDx12@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CHDRConverterDx12::Cleanup(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA17F8, slot: 0, byte_offset: 0, target_rva: 0x8D940, target_id: Some("?QueryInterface@CHDRConverter@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CHDRConverter::QueryInterface(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA17F8, slot: 1, byte_offset: 8, target_rva: 0x27480, target_id: Some("?AddRef@CHDRConverter@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CHDRConverter::AddRef(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA17F8, slot: 2, byte_offset: 16, target_rva: 0x8DAB0, target_id: Some("?Release@CHDRConverter@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CHDRConverter::Release(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA17F8, slot: 3, byte_offset: 24, target_rva: 0x8C650, target_id: Some("?CheckSupport@CHDRConverter@@UEAAJAEAU_LUID@@IPEAUIUnknown@@AEBW4DXGI_FORMAT@@AEBW4DXGI_COLOR_SPACE_TYPE@@AEAW44@AEAW45@@Z"), target_name: Some("public: virtual long __cdecl CHDRConverter::CheckSupport(struct _LUID &, unsigned int, struct IUnknown *, enum DXGI_FORMAT const &, enum DXGI_COLOR_SPACE_TYPE const &, enum DXGI_FORMAT &, enum DXGI_COLOR_SPACE_TYPE &)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA17F8, slot: 4, byte_offset: 32, target_rva: 0x8D030, target_id: Some("?Initialize@CHDRConverter@@UEAAJPEAUIUnknown@@PEAUID3D12CommandQueue@@AEBW4DXGI_FORMAT@@2I@Z"), target_name: Some("public: virtual long __cdecl CHDRConverter::Initialize(struct IUnknown *, struct ID3D12CommandQueue *, enum DXGI_FORMAT const &, enum DXGI_FORMAT const &, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA17F8, slot: 5, byte_offset: 40, target_rva: 0x8C970, target_id: Some("?Convert@CHDRConverter@@UEAAJPEAUIUnknown@@PEAUID3D12CommandQueue@@PEAUIDXGIResource@@II2@Z"), target_name: Some("public: virtual long __cdecl CHDRConverter::Convert(struct IUnknown *, struct ID3D12CommandQueue *, struct IDXGIResource *, unsigned int, unsigned int, struct IDXGIResource *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xA17F8, slot: 6, byte_offset: 48, target_rva: 0x8DBF0, target_id: Some("?Reset@CHDRConverter@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CHDRConverter::Reset(void)"), ambiguous: false, this_adjustment: None },
 ];
 
 /// Reads a raw function pointer from an object's primary vftable.
@@ -1508,66 +1516,6 @@ let target = unsafe { *table.add(slot) };
 (!target.is_null()).then_some(target)
 }
 
-/// Slot 0: multiple names share this proven ABI signature
-/// Identity ambiguity: true; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn wistd____function____func_class__lambda_8db0ce862824541f40dfb767113f1e28___bool___cdecl__void____uint64_t__class__lambda_8db0ce862824541f40dfb767113f1e28___void____unsigned_int_vslot_0_abi_equivalent(this: *mut c_void, p0: u32) -> *mut ::core::ffi::c_void {
-    let target = unsafe { raw_object_slot(this.cast(), 0) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, u32) -> *mut ::core::ffi::c_void = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0) }
-}
-
-/// Slot 1: public: virtual void __cdecl wistd::__function::__func<class <lambda_8db0ce862824541f40dfb767113f1e28>, bool __cdecl (void *, uint64_t, class <lambda_8db0ce862824541f40dfb767113f1e28>, void *, unsigned int)>::__clone(class wistd::__function::__base<bool __cdecl (void *, uint64_t, void *, uint64_t, unsigned int)> *) const
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn wistd____function____func_class__lambda_8db0ce862824541f40dfb767113f1e28___bool___cdecl__void____uint64_t__class__lambda_8db0ce862824541f40dfb767113f1e28___void____unsigned_int_vslot_1_clone(this: *const c_void, p0: *mut ::core::ffi::c_void) -> () {
-    let target = unsafe { raw_object_slot(this.cast(), 1) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*const c_void, *mut ::core::ffi::c_void) -> () = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0) }
-}
-
-/// Slot 2: public: virtual void __cdecl wistd::__function::__func<class <lambda_8db0ce862824541f40dfb767113f1e28>, bool __cdecl (void *, uint64_t, class <lambda_8db0ce862824541f40dfb767113f1e28>, void *, unsigned int)>::__move(class wistd::__function::__base<bool __cdecl (void *, uint64_t, void *, uint64_t, unsigned int)> *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn wistd____function____func_class__lambda_8db0ce862824541f40dfb767113f1e28___bool___cdecl__void____uint64_t__class__lambda_8db0ce862824541f40dfb767113f1e28___void____unsigned_int_vslot_2_move_(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> () {
-    let target = unsafe { raw_object_slot(this.cast(), 2) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> () = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0) }
-}
-
-/// Slot 3: public: virtual void __cdecl wistd::__function::__func<class <lambda_8db0ce862824541f40dfb767113f1e28>, bool __cdecl (void *, uint64_t, class <lambda_8db0ce862824541f40dfb767113f1e28>, void *, unsigned int)>::destroy(void)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn wistd____function____func_class__lambda_8db0ce862824541f40dfb767113f1e28___bool___cdecl__void____uint64_t__class__lambda_8db0ce862824541f40dfb767113f1e28___void____unsigned_int_vslot_3_destroy(this: *mut c_void) -> () {
-    let target = unsafe { raw_object_slot(this.cast(), 3) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void) -> () = unsafe { core::mem::transmute(target) };
-    unsafe { function(this) }
-}
-
-/// Slot 4: public: virtual bool __cdecl wistd::__function::__func<class <lambda_8db0ce862824541f40dfb767113f1e28>, bool __cdecl (void *, uint64_t, class <lambda_8db0ce862824541f40dfb767113f1e28>, void *, unsigned int)>::operator()(void * &&, uint64_t &&, void * &&, uint64_t &&, unsigned int &&)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn wistd____function____func_class__lambda_8db0ce862824541f40dfb767113f1e28___bool___cdecl__void____uint64_t__class__lambda_8db0ce862824541f40dfb767113f1e28___void____unsigned_int_vslot_4_operator(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void, p4: *mut ::core::ffi::c_void) -> bool {
-    let target = unsafe { raw_object_slot(this.cast(), 4) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> bool = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0, p1, p2, p3, p4) }
-}
-
 /// Slot 1: protected: virtual bool __cdecl ThreadAffinitizedWorkerThread<enum MUTEX_COMMANDS>::ShouldExitThread(void)
 /// Identity ambiguity: false; ABI-equivalent candidates: true.
 ///
@@ -1577,990 +1525,6 @@ pub unsafe fn wistd____function____func_class__lambda_8db0ce862824541f40dfb76711
 pub unsafe fn ThreadAffinitizedWorkerThread_enum_MUTEX_COMMANDS_vslot_1_ShouldExitThread(this: *mut c_void) -> bool {
     let target = unsafe { raw_object_slot(this.cast(), 1) }.expect("null object or vftable slot");
     let function: unsafe extern "C" fn(*mut c_void) -> bool = unsafe { core::mem::transmute(target) };
-    unsafe { function(this) }
-}
-
-/// Slot 0: multiple names share this proven ABI signature
-/// Identity ambiguity: true; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn CModule_vslot_0_abi_equivalent(this: *mut c_void, p0: u32) -> *mut ::core::ffi::c_void {
-    let target = unsafe { raw_object_slot(this.cast(), 0) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, u32) -> *mut ::core::ffi::c_void = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0) }
-}
-
-/// Slot 1: public: virtual long __cdecl ATL::CAtlModule::Lock(void)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn CModule_vslot_1_Lock(this: *mut c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 1) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this) }
-}
-
-/// Slot 2: public: virtual long __cdecl ATL::CAtlModule::Unlock(void)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn CModule_vslot_2_Unlock(this: *mut c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 2) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this) }
-}
-
-/// Slot 3: public: virtual long __cdecl ATL::CAtlModule::GetLockCount(void)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn CModule_vslot_3_GetLockCount(this: *mut c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 3) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this) }
-}
-
-/// Slot 4: public: virtual long __cdecl ATL::CAtlModule::GetGITPtr(struct IGlobalInterfaceTable * *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn CModule_vslot_4_GetGITPtr(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 4) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0) }
-}
-
-/// Slot 5: public: virtual long __cdecl ATL::CAtlModuleT<class CModule>::AddCommonRGSReplacements(struct IRegistrarBase *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn CModule_vslot_5_AddCommonRGSReplacements(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 5) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0) }
-}
-
-/// Slot 4: public: virtual long __cdecl CDXGIAdapter::CloseKernelHandle(void *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IDXGIAdapterDWM_vslot_4_CloseKernelHandle(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 4) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0) }
-}
-
-/// Slot 6: public: virtual void __cdecl CDXGIBaseAdapter::RetireUsage(unsigned int)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IDXGIAdapterInternal2_vslot_6_RetireUsage(this: *mut c_void, p0: u32) -> () {
-    let target = unsafe { raw_object_slot(this.cast(), 6) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, u32) -> () = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0) }
-}
-
-/// Slot 7: public: virtual void __cdecl CDXGIBaseAdapter::SetAdapterCapabilities(struct DXGI_ADAPTER_CAPABILITIES *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IDXGIAdapterInternal2_vslot_7_SetAdapterCapabilities(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> () {
-    let target = unsafe { raw_object_slot(this.cast(), 7) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> () = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0) }
-}
-
-/// Slot 8: public: virtual void __cdecl CDXGIBaseAdapter::GetAdapterCapabilities(struct DXGI_ADAPTER_CAPABILITIES *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IDXGIAdapterInternal2_vslot_8_GetAdapterCapabilities(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> () {
-    let target = unsafe { raw_object_slot(this.cast(), 8) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> () = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0) }
-}
-
-/// Slot 9: public: virtual bool __cdecl CDXGIBaseAdapter::IsWARP(void)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IDXGIAdapterInternal2_vslot_9_IsWARP(this: *mut c_void) -> bool {
-    let target = unsafe { raw_object_slot(this.cast(), 9) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void) -> bool = unsafe { core::mem::transmute(target) };
-    unsafe { function(this) }
-}
-
-/// Slot 10: public: virtual unsigned int __cdecl CDXGIBaseAdapter::GetPrimaryVidPnSourceId(void)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IDXGIAdapterInternal2_vslot_10_GetPrimaryVidPnSourceId(this: *mut c_void) -> u32 {
-    let target = unsafe { raw_object_slot(this.cast(), 10) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void) -> u32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this) }
-}
-
-/// Slot 12: public: virtual bool __cdecl CDXGIBaseAdapter::MismatchedVendorLda(void)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IDXGIAdapterInternal2_vslot_12_MismatchedVendorLda(this: *mut c_void) -> bool {
-    let target = unsafe { raw_object_slot(this.cast(), 12) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void) -> bool = unsafe { core::mem::transmute(target) };
-    unsafe { function(this) }
-}
-
-/// Slot 13: public: virtual bool __cdecl CDXGIBaseAdapter::IsLda(void)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IDXGIAdapterInternal2_vslot_13_IsLda(this: *mut c_void) -> bool {
-    let target = unsafe { raw_object_slot(this.cast(), 13) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void) -> bool = unsafe { core::mem::transmute(target) };
-    unsafe { function(this) }
-}
-
-/// Slot 0: public: virtual void __cdecl CLockedFactoryChild::TakeLock(void)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn CLockedFactoryChild_vslot_0_TakeLock(this: *mut c_void) -> () {
-    let target = unsafe { raw_object_slot(this.cast(), 0) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void) -> () = unsafe { core::mem::transmute(target) };
-    unsafe { function(this) }
-}
-
-/// Slot 1: public: virtual void __cdecl CLockedFactoryChild::ReleaseLock(void)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn CLockedFactoryChild_vslot_1_ReleaseLock(this: *mut c_void) -> () {
-    let target = unsafe { raw_object_slot(this.cast(), 1) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void) -> () = unsafe { core::mem::transmute(target) };
-    unsafe { function(this) }
-}
-
-/// Slot 3: public: virtual long __cdecl CDestructionNotifier::RegisterDestructionCallback(void (__cdecl *)(void *), void *, unsigned int *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn CDestructionNotifier_vslot_3_RegisterDestructionCallback(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 3) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0, p1, p2) }
-}
-
-/// Slot 4: public: virtual long __cdecl CDestructionNotifier::UnregisterDestructionCallback(unsigned int)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn CDestructionNotifier_vslot_4_UnregisterDestructionCallback(this: *mut c_void, p0: u32) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 4) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, u32) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0) }
-}
-
-/// Slot 0: public: virtual long __cdecl ATL::CComObject<class CDXGIAdapter>::QueryInterface(struct _GUID const &, void * *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IDXGIAdapter4_vslot_0_QueryInterface(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 0) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0, p1) }
-}
-
-/// Slot 1: public: virtual unsigned long __cdecl ATL::CComObject<class CDXGIAdapter>::AddRef(void)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IDXGIAdapter4_vslot_1_AddRef(this: *mut c_void) -> u32 {
-    let target = unsafe { raw_object_slot(this.cast(), 1) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void) -> u32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this) }
-}
-
-/// Slot 2: public: virtual unsigned long __cdecl ATL::CComObject<class CDXGIAdapter>::Release(void)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IDXGIAdapter4_vslot_2_Release(this: *mut c_void) -> u32 {
-    let target = unsafe { raw_object_slot(this.cast(), 2) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void) -> u32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this) }
-}
-
-/// Slot 3: public: virtual long __cdecl CDXGIObjectImpl<class ATL::CComMultiThreadModelNoCS, struct IDXGIAdapter4>::SetPrivateData(struct _GUID const &, unsigned int, void const *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IDXGIAdapter4_vslot_3_SetPrivateData(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: u32, p2: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 3) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, u32, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0, p1, p2) }
-}
-
-/// Slot 4: public: virtual long __cdecl CDXGIObjectImpl<class ATL::CComMultiThreadModelNoCS, struct IDXGIAdapter4>::SetPrivateDataInterface(struct _GUID const &, struct IUnknown const *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IDXGIAdapter4_vslot_4_SetPrivateDataInterface(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 4) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0, p1) }
-}
-
-/// Slot 6: public: virtual long __cdecl CDXGIBaseAdapter::GetParent(struct _GUID const &, void * *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IDXGIAdapter4_vslot_6_GetParent(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 6) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0, p1) }
-}
-
-/// Slot 11: public: virtual long __cdecl CDXGIAdapter::GetDesc2(struct DXGI_ADAPTER_DESC2*)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IDXGIAdapter4_vslot_11_GetDesc2(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 11) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0) }
-}
-
-/// Slot 13: public: virtual void __cdecl CDXGIAdapter::UnregisterHardwareContentProtectionTeardownStatus(unsigned long)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IDXGIAdapter4_vslot_13_UnregisterHardwareContentProtectionTeardownStatus(this: *mut c_void, p0: u32) -> () {
-    let target = unsafe { raw_object_slot(this.cast(), 13) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, u32) -> () = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0) }
-}
-
-/// Slot 16: public: virtual long __cdecl CDXGIAdapter::RegisterVideoMemoryBudgetChangeNotificationEvent(void *, unsigned long *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IDXGIAdapter4_vslot_16_RegisterVideoMemoryBudgetChangeNotificationEvent(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 16) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0, p1) }
-}
-
-/// Slot 17: public: virtual void __cdecl CDXGIAdapter::UnregisterVideoMemoryBudgetChangeNotification(unsigned long)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IDXGIAdapter4_vslot_17_UnregisterVideoMemoryBudgetChangeNotification(this: *mut c_void, p0: u32) -> () {
-    let target = unsafe { raw_object_slot(this.cast(), 17) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, u32) -> () = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0) }
-}
-
-/// Slot 23: public: virtual struct IDXGIAdapter1* __cdecl CDXGIAdapter::GetRdpAdapter(void)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IDXGIAdapter4_vslot_23_GetRdpAdapter(this: *mut c_void) -> *mut ::core::ffi::c_void {
-    let target = unsafe { raw_object_slot(this.cast(), 23) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void) -> *mut ::core::ffi::c_void = unsafe { core::mem::transmute(target) };
-    unsafe { function(this) }
-}
-
-/// Slot 24: multiple names share this proven ABI signature
-/// Identity ambiguity: true; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IDXGIAdapter4_vslot_24_abi_equivalent(this: *mut c_void, p0: u32) -> *mut ::core::ffi::c_void {
-    let target = unsafe { raw_object_slot(this.cast(), 24) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, u32) -> *mut ::core::ffi::c_void = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0) }
-}
-
-/// Slot 0: public: virtual void __cdecl CDXGIFactory::TakeLock(void)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn CLockedObject_vslot_0_TakeLock(this: *mut c_void) -> () {
-    let target = unsafe { raw_object_slot(this.cast(), 0) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void) -> () = unsafe { core::mem::transmute(target) };
-    unsafe { function(this) }
-}
-
-/// Slot 1: public: virtual void __cdecl CDXGIFactory::ReleaseLock(void)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn CLockedObject_vslot_1_ReleaseLock(this: *mut c_void) -> () {
-    let target = unsafe { raw_object_slot(this.cast(), 1) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void) -> () = unsafe { core::mem::transmute(target) };
-    unsafe { function(this) }
-}
-
-/// Slot 3: public: virtual void __cdecl CDXGIFactory::LOEnter(void)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn ILockOwner_vslot_3_LOEnter(this: *mut c_void) -> () {
-    let target = unsafe { raw_object_slot(this.cast(), 3) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void) -> () = unsafe { core::mem::transmute(target) };
-    unsafe { function(this) }
-}
-
-/// Slot 4: public: virtual void __cdecl CDXGIFactory::LOLeave(void)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn ILockOwner_vslot_4_LOLeave(this: *mut c_void) -> () {
-    let target = unsafe { raw_object_slot(this.cast(), 4) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void) -> () = unsafe { core::mem::transmute(target) };
-    unsafe { function(this) }
-}
-
-/// Slot 5: public: virtual int __cdecl CDXGIFactory::LOTryEnter(void)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn ILockOwner_vslot_5_LOTryEnter(this: *mut c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 5) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this) }
-}
-
-/// Slot 3: public: virtual unsigned int __cdecl CDXGIFactory::GetVidPnSourceId(struct IDXGIOutput *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IDXGIFactoryTest_vslot_3_GetVidPnSourceId(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> u32 {
-    let target = unsafe { raw_object_slot(this.cast(), 3) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> u32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0) }
-}
-
-/// Slot 6: public: virtual long __cdecl CDXGIFactory::ApplicationPresentationMode(struct HWND__*, void *, enum DXGI_APPLICATION_PRESENT_MODE *, struct _GUID const &, void * *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IDXGIFactoryPartner_vslot_6_ApplicationPresentationMode(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void, p4: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 6) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0, p1, p2, p3, p4) }
-}
-
-/// Slot 4: public: virtual void __cdecl CDXGIFactory::SetStereoEnabled(int)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IDXGIDisplayControl_vslot_4_SetStereoEnabled(this: *mut c_void, p0: i32) -> () {
-    let target = unsafe { raw_object_slot(this.cast(), 4) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, i32) -> () = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0) }
-}
-
-/// Slot 3: public: virtual long __cdecl CDXGIFactory::DumpProducer(void)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IDXGIDebugProducer_vslot_3_DumpProducer(this: *mut c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 3) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this) }
-}
-
-/// Slot 4: public: virtual long __cdecl CDXGIFactory::DumpObject(struct IUnknown *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IDXGIDebugProducer_vslot_4_DumpObject(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 4) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0) }
-}
-
-/// Slot 5: public: virtual void __cdecl CDXGIFactory::GetSummaryInfoQueueMessageID(int *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IDXGIDebugProducer_vslot_5_GetSummaryInfoQueueMessageID(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> () {
-    let target = unsafe { raw_object_slot(this.cast(), 5) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> () = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0) }
-}
-
-/// Slot 3: public: virtual long __cdecl CDXGIFactory::CreateSwapChainDWM(struct IUnknown *, struct DXGI_SWAP_CHAIN_DESC1*, struct DXGI_SWAP_CHAIN_FULLSCREEN_DESC *, struct IDXGIOutput *, struct IDXGISwapChainDWM * *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IDXGIFactoryDWM2_vslot_3_CreateSwapChainDWM(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void, p4: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 3) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0, p1, p2, p3, p4) }
-}
-
-/// Slot 4: public: virtual long __cdecl CDXGIFactory::CreateSwapChainDDA(struct IUnknown *, struct DXGI_SWAP_CHAIN_DESC1*, struct IDXGIOutput *, struct IDXGISwapChainDWM1* *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IDXGIFactoryDWM2_vslot_4_CreateSwapChainDDA(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 4) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0, p1, p2, p3) }
-}
-
-/// Slot 5: public: virtual long __cdecl CDXGIFactory::CreateSwapChainDWMFromHandle(struct IUnknown *, struct DXGI_SWAP_CHAIN_DESC1*, struct DXGI_SWAP_CHAIN_FULLSCREEN_DESC *, void *, struct IDXGISwapChainDWM * *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IDXGIFactoryDWM2_vslot_5_CreateSwapChainDWMFromHandle(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void, p4: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 5) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0, p1, p2, p3, p4) }
-}
-
-/// Slot 6: public: virtual long __cdecl CDXGIFactory::CreateSwapChainDDAFromHandle(struct IUnknown *, struct DXGI_SWAP_CHAIN_DESC1*, void *, struct IDXGISwapChainDWM1* *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IDXGIFactoryDWM2_vslot_6_CreateSwapChainDDAFromHandle(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 6) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0, p1, p2, p3) }
-}
-
-/// Slot 8: public: virtual long __cdecl CDXGIFactory::CreateExclusiveWindowlessSwapChain(struct IUnknown *, struct DXGI_SWAP_CHAIN_DESC1*, struct DXGI_SWAP_CHAIN_FULLSCREEN_DESC *, struct IDXGIOutput *, struct IDXGISwapChainDWM * *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IDXGIFactoryDWM2_vslot_8_CreateExclusiveWindowlessSwapChain(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void, p4: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 8) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0, p1, p2, p3, p4) }
-}
-
-/// Slot 4: public: virtual long __cdecl CDXGIFactory::CreateDecodeSwapChainForCompositionSurfaceHandle(struct IUnknown *, void *, struct DXGI_DECODE_SWAP_CHAIN_DESC *, struct IDXGIResource *, struct IDXGIOutput *, struct IDXGIDecodeSwapChain * *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IDXGIFactoryMedia_vslot_4_CreateDecodeSwapChainForCompositionSurfaceHandle(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void, p4: *mut ::core::ffi::c_void, p5: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 4) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0, p1, p2, p3, p4, p5) }
-}
-
-/// Slot 3: public: virtual long __cdecl CDXGIFactory::CreateSwapPoolInternal(struct IUnknown *, void const *, struct IUnknown * *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IDXGIFactoryInternal_vslot_3_CreateSwapPoolInternal(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 3) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0, p1, p2) }
-}
-
-/// Slot 4: public: virtual void __cdecl CDXGIFactory::RegisterStereoStatusWinRTDisplayPropertiesCB(void *, void *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IDXGIFactoryInternal_vslot_4_RegisterStereoStatusWinRTDisplayPropertiesCB(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> () {
-    let target = unsafe { raw_object_slot(this.cast(), 4) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> () = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0, p1) }
-}
-
-/// Slot 5: public: virtual void __cdecl CDXGIFactory::UnregisterStereoStatusWinRTDisplayPropertiesCB(void)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IDXGIFactoryInternal_vslot_5_UnregisterStereoStatusWinRTDisplayPropertiesCB(this: *mut c_void) -> () {
-    let target = unsafe { raw_object_slot(this.cast(), 5) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void) -> () = unsafe { core::mem::transmute(target) };
-    unsafe { function(this) }
-}
-
-/// Slot 3: public: virtual long __cdecl CDestructionNotifier::RegisterDestructionCallback(void (__cdecl *)(void *), void *, unsigned int *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn CDestructionNotifier_vslot_3_RegisterDestructionCallback_2(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 3) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0, p1, p2) }
-}
-
-/// Slot 4: public: virtual long __cdecl CDestructionNotifier::UnregisterDestructionCallback(unsigned int)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn CDestructionNotifier_vslot_4_UnregisterDestructionCallback_2(this: *mut c_void, p0: u32) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 4) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, u32) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0) }
-}
-
-/// Slot 0: public: virtual long __cdecl ATL::CComObject<class CDXGIFactory>::QueryInterface(struct _GUID const &, void * *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IDXGIFactory7_vslot_0_QueryInterface(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 0) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0, p1) }
-}
-
-/// Slot 1: public: virtual unsigned long __cdecl ATL::CComObject<class CDXGIFactory>::AddRef(void)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IDXGIFactory7_vslot_1_AddRef(this: *mut c_void) -> u32 {
-    let target = unsafe { raw_object_slot(this.cast(), 1) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void) -> u32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this) }
-}
-
-/// Slot 2: public: virtual unsigned long __cdecl ATL::CComObject<class CDXGIFactory>::Release(void)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IDXGIFactory7_vslot_2_Release(this: *mut c_void) -> u32 {
-    let target = unsafe { raw_object_slot(this.cast(), 2) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void) -> u32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this) }
-}
-
-/// Slot 4: public: virtual long __cdecl CDXGIFactory::SetPrivateDataInterface(struct _GUID const &, struct IUnknown const *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IDXGIFactory7_vslot_4_SetPrivateDataInterface(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 4) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0, p1) }
-}
-
-/// Slot 5: public: virtual long __cdecl CDXGIFactory::GetPrivateData(struct _GUID const &, unsigned int *, void *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IDXGIFactory7_vslot_5_GetPrivateData(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 5) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0, p1, p2) }
-}
-
-/// Slot 9: public: virtual long __cdecl CDXGIFactory::GetWindowAssociation(struct HWND__* *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IDXGIFactory7_vslot_9_GetWindowAssociation(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 9) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0) }
-}
-
-/// Slot 10: public: virtual long __cdecl CDXGIFactory::CreateSwapChain(struct IUnknown *, struct DXGI_SWAP_CHAIN_DESC *, struct IDXGISwapChain * *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IDXGIFactory7_vslot_10_CreateSwapChain(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 10) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0, p1, p2) }
-}
-
-/// Slot 12: public: virtual long __cdecl CDXGIFactory::EnumAdapters1(unsigned int, struct IDXGIAdapter1* *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IDXGIFactory7_vslot_12_EnumAdapters1(this: *mut c_void, p0: u32, p1: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 12) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, u32, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0, p1) }
-}
-
-/// Slot 13: public: virtual int __cdecl CDXGIFactory::IsCurrent(void)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IDXGIFactory7_vslot_13_IsCurrent(this: *mut c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 13) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this) }
-}
-
-/// Slot 14: public: virtual int __cdecl CDXGIFactory::IsWindowedStereoEnabled(void)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IDXGIFactory7_vslot_14_IsWindowedStereoEnabled(this: *mut c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 14) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this) }
-}
-
-/// Slot 15: public: virtual long __cdecl CDXGIFactory::CreateSwapChainForHwnd(struct IUnknown *, struct HWND__*, struct DXGI_SWAP_CHAIN_DESC1const *, struct DXGI_SWAP_CHAIN_FULLSCREEN_DESC const *, struct IDXGIOutput *, struct IDXGISwapChain1* *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IDXGIFactory7_vslot_15_CreateSwapChainForHwnd(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void, p4: *mut ::core::ffi::c_void, p5: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 15) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0, p1, p2, p3, p4, p5) }
-}
-
-/// Slot 16: public: virtual long __cdecl CDXGIFactory::CreateSwapChainForCoreWindow(struct IUnknown *, struct IUnknown *, struct DXGI_SWAP_CHAIN_DESC1const *, struct IDXGIOutput *, struct IDXGISwapChain1* *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IDXGIFactory7_vslot_16_CreateSwapChainForCoreWindow(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void, p4: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 16) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0, p1, p2, p3, p4) }
-}
-
-/// Slot 17: public: virtual long __cdecl CDXGIFactory::GetSharedResourceAdapterLuid(void *, struct _LUID *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IDXGIFactory7_vslot_17_GetSharedResourceAdapterLuid(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 17) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0, p1) }
-}
-
-/// Slot 18: public: virtual long __cdecl CDXGIFactory::RegisterStereoStatusWindow(struct HWND__*, unsigned int, unsigned long *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IDXGIFactory7_vslot_18_RegisterStereoStatusWindow(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: u32, p2: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 18) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, u32, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0, p1, p2) }
-}
-
-/// Slot 19: public: virtual long __cdecl CDXGIFactory::RegisterStereoStatusEvent(void *, unsigned long *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IDXGIFactory7_vslot_19_RegisterStereoStatusEvent(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 19) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0, p1) }
-}
-
-/// Slot 20: public: virtual void __cdecl CDXGIFactory::UnregisterStereoStatus(unsigned long)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IDXGIFactory7_vslot_20_UnregisterStereoStatus(this: *mut c_void, p0: u32) -> () {
-    let target = unsafe { raw_object_slot(this.cast(), 20) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, u32) -> () = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0) }
-}
-
-/// Slot 21: public: virtual long __cdecl CDXGIFactory::RegisterOcclusionStatusWindow(struct HWND__*, unsigned int, unsigned long *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IDXGIFactory7_vslot_21_RegisterOcclusionStatusWindow(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: u32, p2: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 21) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, u32, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0, p1, p2) }
-}
-
-/// Slot 25: public: virtual unsigned int __cdecl CDXGIFactory::GetCreationFlags(void)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IDXGIFactory7_vslot_25_GetCreationFlags(this: *mut c_void) -> u32 {
-    let target = unsafe { raw_object_slot(this.cast(), 25) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void) -> u32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this) }
-}
-
-/// Slot 27: public: virtual long __cdecl CDXGIFactory::EnumWarpAdapter(struct _GUID const &, void * *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IDXGIFactory7_vslot_27_EnumWarpAdapter(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 27) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0, p1) }
-}
-
-/// Slot 30: public: virtual long __cdecl CDXGIFactory::RegisterAdaptersChangedEvent(void *, unsigned long *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IDXGIFactory7_vslot_30_RegisterAdaptersChangedEvent(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 30) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0, p1) }
-}
-
-/// Slot 31: public: virtual long __cdecl CDXGIFactory::UnregisterAdaptersChangedEvent(unsigned long)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IDXGIFactory7_vslot_31_UnregisterAdaptersChangedEvent(this: *mut c_void, p0: u32) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 31) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, u32) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0) }
-}
-
-/// Slot 32: multiple names share this proven ABI signature
-/// Identity ambiguity: true; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IDXGIFactory7_vslot_32_abi_equivalent(this: *mut c_void, p0: u32) -> *mut ::core::ffi::c_void {
-    let target = unsafe { raw_object_slot(this.cast(), 32) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, u32) -> *mut ::core::ffi::c_void = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0) }
-}
-
-/// Slot 0: public: virtual long __cdecl CDXGKernelEnumeration::DisplayConfigGetDeviceInfo(struct DISPLAYCONFIG_DEVICE_INFO_HEADER *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn CDXGKernelEnumeration_vslot_0_DisplayConfigGetDeviceInfo(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 0) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0) }
-}
-
-/// Slot 1: public: virtual long __cdecl CDXGKernelEnumeration::D3DKMTEscape(struct _D3DKMT_ESCAPE const *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn CDXGKernelEnumeration_vslot_1_D3DKMTEscape(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 1) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0) }
-}
-
-/// Slot 2: public: virtual long __cdecl CDXGKernelEnumeration::D3DKMTGetCachedHybridQueryValue(struct _D3DKMT_HYBRID_LIST *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn CDXGKernelEnumeration_vslot_2_D3DKMTGetCachedHybridQueryValue(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 2) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0) }
-}
-
-/// Slot 3: public: virtual long __cdecl CDXGKernelEnumeration::D3DKMTCacheHybridQueryValue(struct _D3DKMT_HYBRID_LIST *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn CDXGKernelEnumeration_vslot_3_D3DKMTCacheHybridQueryValue(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 3) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0) }
-}
-
-/// Slot 4: public: virtual long __cdecl CDXGKernelEnumeration::D3DKMTQueryAdapterInfo(struct _D3DKMT_QUERYADAPTERINFO const *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn CDXGKernelEnumeration_vslot_4_D3DKMTQueryAdapterInfo(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 4) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0) }
-}
-
-/// Slot 0: public: virtual long __cdecl CDXGIIUnknownNotifier<class CDXGISwapChain, class CDXGIFactory>::QueryInterface(struct _GUID const &, void * *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn CDXGIIUnknownNotifier_class_CDXGISwapChain__class_CDXGIFactory_vslot_0_QueryInterface(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 0) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0, p1) }
-}
-
-/// Slot 1: public: virtual unsigned long __cdecl CDXGIIUnknownNotifier<class CDXGISwapChain, class CDXGIFactory>::AddRef(void)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn CDXGIIUnknownNotifier_class_CDXGISwapChain__class_CDXGIFactory_vslot_1_AddRef(this: *mut c_void) -> u32 {
-    let target = unsafe { raw_object_slot(this.cast(), 1) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void) -> u32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this) }
-}
-
-/// Slot 2: public: virtual unsigned long __cdecl CDXGIIUnknownNotifier<class CDXGISwapChain, class CDXGIFactory>::Release(void)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn CDXGIIUnknownNotifier_class_CDXGISwapChain__class_CDXGIFactory_vslot_2_Release(this: *mut c_void) -> u32 {
-    let target = unsafe { raw_object_slot(this.cast(), 2) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void) -> u32 = unsafe { core::mem::transmute(target) };
     unsafe { function(this) }
 }
 
@@ -2978,7 +1942,7 @@ pub unsafe fn IDXGISwapChainDWM1_vslot_34_SetFrontBufferRenderingMode(this: *mut
 /// # Safety
 /// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
 #[inline]
-pub unsafe fn CDestructionNotifier_vslot_3_RegisterDestructionCallback_3(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void) -> i32 {
+pub unsafe fn CDestructionNotifier_vslot_3_RegisterDestructionCallback(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void) -> i32 {
     let target = unsafe { raw_object_slot(this.cast(), 3) }.expect("null object or vftable slot");
     let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
     unsafe { function(this, p0, p1, p2) }
@@ -2990,7 +1954,7 @@ pub unsafe fn CDestructionNotifier_vslot_3_RegisterDestructionCallback_3(this: *
 /// # Safety
 /// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
 #[inline]
-pub unsafe fn CDestructionNotifier_vslot_4_UnregisterDestructionCallback_3(this: *mut c_void, p0: u32) -> i32 {
+pub unsafe fn CDestructionNotifier_vslot_4_UnregisterDestructionCallback(this: *mut c_void, p0: u32) -> i32 {
     let target = unsafe { raw_object_slot(this.cast(), 4) }.expect("null object or vftable slot");
     let function: unsafe extern "C" fn(*mut c_void, u32) -> i32 = unsafe { core::mem::transmute(target) };
     unsafe { function(this, p0) }
@@ -3404,6 +2368,1410 @@ pub unsafe fn IDXGISwapChain4_vslot_36_GetCurrentBackBufferIndex(this: *mut c_vo
     unsafe { function(this) }
 }
 
+/// Slot 0: public: virtual long __cdecl CDXGIIUnknownNotifier<class CDXGISwapChain, class CDXGIFactory>::QueryInterface(struct _GUID const &, void * *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn CDXGIIUnknownNotifier_class_CDXGISwapChain__class_CDXGIFactory_vslot_0_QueryInterface(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 0) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0, p1) }
+}
+
+/// Slot 1: public: virtual unsigned long __cdecl CDXGIIUnknownNotifier<class CDXGISwapChain, class CDXGIFactory>::AddRef(void)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn CDXGIIUnknownNotifier_class_CDXGISwapChain__class_CDXGIFactory_vslot_1_AddRef(this: *mut c_void) -> u32 {
+    let target = unsafe { raw_object_slot(this.cast(), 1) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void) -> u32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this) }
+}
+
+/// Slot 2: public: virtual unsigned long __cdecl CDXGIIUnknownNotifier<class CDXGISwapChain, class CDXGIFactory>::Release(void)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn CDXGIIUnknownNotifier_class_CDXGISwapChain__class_CDXGIFactory_vslot_2_Release(this: *mut c_void) -> u32 {
+    let target = unsafe { raw_object_slot(this.cast(), 2) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void) -> u32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this) }
+}
+
+/// Slot 3: public: virtual long __cdecl CDXGIOutput::ModifyGammaControl(struct DXGI_RGB const *, struct DXGI_RGB const *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IDXGIOutputPartner_vslot_3_ModifyGammaControl(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 3) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0, p1) }
+}
+
+/// Slot 3: public: virtual int __cdecl CDXGIOutput::HasDDAClient(void)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IDXGIOutputDWM_vslot_3_HasDDAClient(this: *mut c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 3) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this) }
+}
+
+/// Slot 4: public: virtual long __cdecl CDXGIOutput::GetDesc(struct DXGI_OUTPUT_DWM_DESC *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IDXGIOutputDWM_vslot_4_GetDesc(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 4) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0) }
+}
+
+/// Slot 5: public: virtual long __cdecl CDXGIOutput::FindClosestMatchingModeFromDesktop(struct DXGI_MODE_DESC1const *, struct DXGI_MODE_DESC1*, struct IUnknown *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IDXGIOutputDWM_vslot_5_FindClosestMatchingModeFromDesktop(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 5) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0, p1, p2) }
+}
+
+/// Slot 8: public: virtual long __cdecl CDXGIOutput::GetFrameStatisticsDWM(struct DXGI_FRAME_STATISTICS_DWM *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IDXGIOutputDWM_vslot_8_GetFrameStatisticsDWM(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 8) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0) }
+}
+
+/// Slot 9: public: virtual long __cdecl CDXGIOutput::GetVBlankEvent(void * *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IDXGIOutputDWM_vslot_9_GetVBlankEvent(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 9) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0) }
+}
+
+/// Slot 12: public: virtual long __cdecl CDXGIOutput::GetStereoCaps(unsigned long *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IDXGIOutputDWM_vslot_12_GetStereoCaps(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 12) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0) }
+}
+
+/// Slot 0: public: virtual void __cdecl CLockedIndirectFactoryChild<class CDXGIAdapter>::TakeLock(void)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn CLockedIndirectFactoryChild_class_CDXGIAdapter_vslot_0_TakeLock(this: *mut c_void) -> () {
+    let target = unsafe { raw_object_slot(this.cast(), 0) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void) -> () = unsafe { core::mem::transmute(target) };
+    unsafe { function(this) }
+}
+
+/// Slot 1: public: virtual void __cdecl CLockedIndirectFactoryChild<class CDXGIAdapter>::ReleaseLock(void)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn CLockedIndirectFactoryChild_class_CDXGIAdapter_vslot_1_ReleaseLock(this: *mut c_void) -> () {
+    let target = unsafe { raw_object_slot(this.cast(), 1) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void) -> () = unsafe { core::mem::transmute(target) };
+    unsafe { function(this) }
+}
+
+/// Slot 3: public: virtual long __cdecl CDestructionNotifier::RegisterDestructionCallback(void (__cdecl *)(void *), void *, unsigned int *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn CDestructionNotifier_vslot_3_RegisterDestructionCallback_2(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 3) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0, p1, p2) }
+}
+
+/// Slot 4: public: virtual long __cdecl CDestructionNotifier::UnregisterDestructionCallback(unsigned int)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn CDestructionNotifier_vslot_4_UnregisterDestructionCallback_2(this: *mut c_void, p0: u32) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 4) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, u32) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0) }
+}
+
+/// Slot 0: public: virtual long __cdecl ATL::CComObject<class CDXGIOutput>::QueryInterface(struct _GUID const &, void * *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IDXGIOutput6_vslot_0_QueryInterface(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 0) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0, p1) }
+}
+
+/// Slot 1: public: virtual unsigned long __cdecl ATL::CComObject<class CDXGIOutput>::AddRef(void)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IDXGIOutput6_vslot_1_AddRef(this: *mut c_void) -> u32 {
+    let target = unsafe { raw_object_slot(this.cast(), 1) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void) -> u32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this) }
+}
+
+/// Slot 2: public: virtual unsigned long __cdecl ATL::CComObject<class CDXGIOutput>::Release(void)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IDXGIOutput6_vslot_2_Release(this: *mut c_void) -> u32 {
+    let target = unsafe { raw_object_slot(this.cast(), 2) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void) -> u32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this) }
+}
+
+/// Slot 3: public: virtual long __cdecl CDXGIObjectImpl<class ATL::CComMultiThreadModelNoCS, struct IDXGIOutput6>::SetPrivateData(struct _GUID const &, unsigned int, void const *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IDXGIOutput6_vslot_3_SetPrivateData(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: u32, p2: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 3) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, u32, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0, p1, p2) }
+}
+
+/// Slot 4: public: virtual long __cdecl CDXGIObjectImpl<class ATL::CComMultiThreadModelNoCS, struct IDXGIOutput6>::SetPrivateDataInterface(struct _GUID const &, struct IUnknown const *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IDXGIOutput6_vslot_4_SetPrivateDataInterface(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 4) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0, p1) }
+}
+
+/// Slot 5: public: virtual long __cdecl CDXGIObjectImpl<class ATL::CComMultiThreadModelNoCS, struct IDXGIOutput6>::GetPrivateData(struct _GUID const &, unsigned int *, void *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IDXGIOutput6_vslot_5_GetPrivateData(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 5) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0, p1, p2) }
+}
+
+/// Slot 6: public: virtual long __cdecl CDXGIOutput::GetParent(struct _GUID const &, void * *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IDXGIOutput6_vslot_6_GetParent(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 6) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0, p1) }
+}
+
+/// Slot 9: public: virtual long __cdecl CDXGIOutput::FindClosestMatchingMode(struct DXGI_MODE_DESC const *, struct DXGI_MODE_DESC *, struct IUnknown *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IDXGIOutput6_vslot_9_FindClosestMatchingMode(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 9) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0, p1, p2) }
+}
+
+/// Slot 11: public: virtual long __cdecl CDXGIOutput::TakeOwnership(struct IUnknown *, int)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IDXGIOutput6_vslot_11_TakeOwnership(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: i32) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 11) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, i32) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0, p1) }
+}
+
+/// Slot 12: public: virtual void __cdecl CDXGIOutput::ReleaseOwnership(void)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IDXGIOutput6_vslot_12_ReleaseOwnership(this: *mut c_void) -> () {
+    let target = unsafe { raw_object_slot(this.cast(), 12) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void) -> () = unsafe { core::mem::transmute(target) };
+    unsafe { function(this) }
+}
+
+/// Slot 13: public: virtual long __cdecl CDXGIOutput::GetGammaControlCapabilities(struct DXGI_GAMMA_CONTROL_CAPABILITIES *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IDXGIOutput6_vslot_13_GetGammaControlCapabilities(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 13) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0) }
+}
+
+/// Slot 14: public: virtual long __cdecl CDXGIOutput::SetGammaControl(struct DXGI_GAMMA_CONTROL const *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IDXGIOutput6_vslot_14_SetGammaControl(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 14) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0) }
+}
+
+/// Slot 15: public: virtual long __cdecl CDXGIOutput::GetGammaControl(struct DXGI_GAMMA_CONTROL *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IDXGIOutput6_vslot_15_GetGammaControl(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 15) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0) }
+}
+
+/// Slot 16: public: virtual long __cdecl CDXGIOutput::SetDisplaySurface(struct IDXGISurface *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IDXGIOutput6_vslot_16_SetDisplaySurface(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 16) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0) }
+}
+
+/// Slot 17: public: virtual long __cdecl CDXGIOutput::GetDisplaySurfaceData(struct IDXGISurface *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IDXGIOutput6_vslot_17_GetDisplaySurfaceData(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 17) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0) }
+}
+
+/// Slot 18: public: virtual long __cdecl CDXGIOutput::GetFrameStatistics(struct DXGI_FRAME_STATISTICS *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IDXGIOutput6_vslot_18_GetFrameStatistics(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 18) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0) }
+}
+
+/// Slot 20: public: virtual long __cdecl CDXGIOutput::FindClosestMatchingMode1(struct DXGI_MODE_DESC1const *, struct DXGI_MODE_DESC1*, struct IUnknown *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IDXGIOutput6_vslot_20_FindClosestMatchingMode1(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 20) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0, p1, p2) }
+}
+
+/// Slot 21: public: virtual long __cdecl CDXGIOutput::GetDisplaySurfaceData1(struct IDXGIResource *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IDXGIOutput6_vslot_21_GetDisplaySurfaceData1(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 21) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0) }
+}
+
+/// Slot 22: public: virtual long __cdecl CDXGIOutput::DuplicateOutput(struct IUnknown *, struct IDXGIOutputDuplication * *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IDXGIOutput6_vslot_22_DuplicateOutput(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 22) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0, p1) }
+}
+
+/// Slot 23: public: virtual int __cdecl CDXGIOutput::SupportsOverlays(void)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IDXGIOutput6_vslot_23_SupportsOverlays(this: *mut c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 23) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this) }
+}
+
+/// Slot 26: public: virtual long __cdecl CDXGIOutput::DuplicateOutput1(struct IUnknown *, unsigned int, unsigned int, enum DXGI_FORMAT const *, struct IDXGIOutputDuplication * *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IDXGIOutput6_vslot_26_DuplicateOutput1(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: u32, p2: u32, p3: *mut ::core::ffi::c_void, p4: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 26) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, u32, u32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0, p1, p2, p3, p4) }
+}
+
+/// Slot 33: public: virtual struct HMONITOR__* __cdecl CDXGIOutput::GetHMonitor(void)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IDXGIOutput6_vslot_33_GetHMonitor(this: *mut c_void) -> *mut ::core::ffi::c_void {
+    let target = unsafe { raw_object_slot(this.cast(), 33) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void) -> *mut ::core::ffi::c_void = unsafe { core::mem::transmute(target) };
+    unsafe { function(this) }
+}
+
+/// Slot 34: multiple names share this proven ABI signature
+/// Identity ambiguity: true; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IDXGIOutput6_vslot_34_abi_equivalent(this: *mut c_void, p0: u32) -> *mut ::core::ffi::c_void {
+    let target = unsafe { raw_object_slot(this.cast(), 34) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, u32) -> *mut ::core::ffi::c_void = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0) }
+}
+
+/// Slot 0: public: virtual void __cdecl CDXGIFactory::TakeLock(void)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn CLockedObject_vslot_0_TakeLock(this: *mut c_void) -> () {
+    let target = unsafe { raw_object_slot(this.cast(), 0) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void) -> () = unsafe { core::mem::transmute(target) };
+    unsafe { function(this) }
+}
+
+/// Slot 1: public: virtual void __cdecl CDXGIFactory::ReleaseLock(void)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn CLockedObject_vslot_1_ReleaseLock(this: *mut c_void) -> () {
+    let target = unsafe { raw_object_slot(this.cast(), 1) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void) -> () = unsafe { core::mem::transmute(target) };
+    unsafe { function(this) }
+}
+
+/// Slot 3: public: virtual void __cdecl CDXGIFactory::LOEnter(void)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn ILockOwner_vslot_3_LOEnter(this: *mut c_void) -> () {
+    let target = unsafe { raw_object_slot(this.cast(), 3) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void) -> () = unsafe { core::mem::transmute(target) };
+    unsafe { function(this) }
+}
+
+/// Slot 4: public: virtual void __cdecl CDXGIFactory::LOLeave(void)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn ILockOwner_vslot_4_LOLeave(this: *mut c_void) -> () {
+    let target = unsafe { raw_object_slot(this.cast(), 4) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void) -> () = unsafe { core::mem::transmute(target) };
+    unsafe { function(this) }
+}
+
+/// Slot 5: public: virtual int __cdecl CDXGIFactory::LOTryEnter(void)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn ILockOwner_vslot_5_LOTryEnter(this: *mut c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 5) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this) }
+}
+
+/// Slot 3: public: virtual unsigned int __cdecl CDXGIFactory::GetVidPnSourceId(struct IDXGIOutput *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IDXGIFactoryTest_vslot_3_GetVidPnSourceId(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> u32 {
+    let target = unsafe { raw_object_slot(this.cast(), 3) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> u32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0) }
+}
+
+/// Slot 6: public: virtual long __cdecl CDXGIFactory::ApplicationPresentationMode(struct HWND__*, void *, enum DXGI_APPLICATION_PRESENT_MODE *, struct _GUID const &, void * *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IDXGIFactoryPartner_vslot_6_ApplicationPresentationMode(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void, p4: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 6) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0, p1, p2, p3, p4) }
+}
+
+/// Slot 4: public: virtual void __cdecl CDXGIFactory::SetStereoEnabled(int)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IDXGIDisplayControl_vslot_4_SetStereoEnabled(this: *mut c_void, p0: i32) -> () {
+    let target = unsafe { raw_object_slot(this.cast(), 4) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, i32) -> () = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0) }
+}
+
+/// Slot 3: public: virtual long __cdecl CDXGIFactory::DumpProducer(void)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IDXGIDebugProducer_vslot_3_DumpProducer(this: *mut c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 3) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this) }
+}
+
+/// Slot 4: public: virtual long __cdecl CDXGIFactory::DumpObject(struct IUnknown *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IDXGIDebugProducer_vslot_4_DumpObject(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 4) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0) }
+}
+
+/// Slot 5: public: virtual void __cdecl CDXGIFactory::GetSummaryInfoQueueMessageID(int *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IDXGIDebugProducer_vslot_5_GetSummaryInfoQueueMessageID(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> () {
+    let target = unsafe { raw_object_slot(this.cast(), 5) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> () = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0) }
+}
+
+/// Slot 3: public: virtual long __cdecl CDXGIFactory::CreateSwapChainDWM(struct IUnknown *, struct DXGI_SWAP_CHAIN_DESC1*, struct DXGI_SWAP_CHAIN_FULLSCREEN_DESC *, struct IDXGIOutput *, struct IDXGISwapChainDWM * *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IDXGIFactoryDWM2_vslot_3_CreateSwapChainDWM(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void, p4: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 3) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0, p1, p2, p3, p4) }
+}
+
+/// Slot 4: public: virtual long __cdecl CDXGIFactory::CreateSwapChainDDA(struct IUnknown *, struct DXGI_SWAP_CHAIN_DESC1*, struct IDXGIOutput *, struct IDXGISwapChainDWM1* *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IDXGIFactoryDWM2_vslot_4_CreateSwapChainDDA(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 4) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0, p1, p2, p3) }
+}
+
+/// Slot 5: public: virtual long __cdecl CDXGIFactory::CreateSwapChainDWMFromHandle(struct IUnknown *, struct DXGI_SWAP_CHAIN_DESC1*, struct DXGI_SWAP_CHAIN_FULLSCREEN_DESC *, void *, struct IDXGISwapChainDWM * *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IDXGIFactoryDWM2_vslot_5_CreateSwapChainDWMFromHandle(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void, p4: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 5) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0, p1, p2, p3, p4) }
+}
+
+/// Slot 6: public: virtual long __cdecl CDXGIFactory::CreateSwapChainDDAFromHandle(struct IUnknown *, struct DXGI_SWAP_CHAIN_DESC1*, void *, struct IDXGISwapChainDWM1* *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IDXGIFactoryDWM2_vslot_6_CreateSwapChainDDAFromHandle(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 6) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0, p1, p2, p3) }
+}
+
+/// Slot 8: public: virtual long __cdecl CDXGIFactory::CreateExclusiveWindowlessSwapChain(struct IUnknown *, struct DXGI_SWAP_CHAIN_DESC1*, struct DXGI_SWAP_CHAIN_FULLSCREEN_DESC *, struct IDXGIOutput *, struct IDXGISwapChainDWM * *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IDXGIFactoryDWM2_vslot_8_CreateExclusiveWindowlessSwapChain(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void, p4: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 8) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0, p1, p2, p3, p4) }
+}
+
+/// Slot 4: public: virtual long __cdecl CDXGIFactory::CreateDecodeSwapChainForCompositionSurfaceHandle(struct IUnknown *, void *, struct DXGI_DECODE_SWAP_CHAIN_DESC *, struct IDXGIResource *, struct IDXGIOutput *, struct IDXGIDecodeSwapChain * *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IDXGIFactoryMedia_vslot_4_CreateDecodeSwapChainForCompositionSurfaceHandle(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void, p4: *mut ::core::ffi::c_void, p5: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 4) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0, p1, p2, p3, p4, p5) }
+}
+
+/// Slot 3: public: virtual long __cdecl CDXGIFactory::CreateSwapPoolInternal(struct IUnknown *, void const *, struct IUnknown * *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IDXGIFactoryInternal_vslot_3_CreateSwapPoolInternal(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 3) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0, p1, p2) }
+}
+
+/// Slot 4: public: virtual void __cdecl CDXGIFactory::RegisterStereoStatusWinRTDisplayPropertiesCB(void *, void *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IDXGIFactoryInternal_vslot_4_RegisterStereoStatusWinRTDisplayPropertiesCB(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> () {
+    let target = unsafe { raw_object_slot(this.cast(), 4) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> () = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0, p1) }
+}
+
+/// Slot 5: public: virtual void __cdecl CDXGIFactory::UnregisterStereoStatusWinRTDisplayPropertiesCB(void)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IDXGIFactoryInternal_vslot_5_UnregisterStereoStatusWinRTDisplayPropertiesCB(this: *mut c_void) -> () {
+    let target = unsafe { raw_object_slot(this.cast(), 5) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void) -> () = unsafe { core::mem::transmute(target) };
+    unsafe { function(this) }
+}
+
+/// Slot 3: public: virtual long __cdecl CDestructionNotifier::RegisterDestructionCallback(void (__cdecl *)(void *), void *, unsigned int *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn CDestructionNotifier_vslot_3_RegisterDestructionCallback_3(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 3) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0, p1, p2) }
+}
+
+/// Slot 4: public: virtual long __cdecl CDestructionNotifier::UnregisterDestructionCallback(unsigned int)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn CDestructionNotifier_vslot_4_UnregisterDestructionCallback_3(this: *mut c_void, p0: u32) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 4) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, u32) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0) }
+}
+
+/// Slot 0: public: virtual long __cdecl ATL::CComObject<class CDXGIFactory>::QueryInterface(struct _GUID const &, void * *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IDXGIFactory7_vslot_0_QueryInterface(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 0) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0, p1) }
+}
+
+/// Slot 1: public: virtual unsigned long __cdecl ATL::CComObject<class CDXGIFactory>::AddRef(void)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IDXGIFactory7_vslot_1_AddRef(this: *mut c_void) -> u32 {
+    let target = unsafe { raw_object_slot(this.cast(), 1) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void) -> u32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this) }
+}
+
+/// Slot 2: public: virtual unsigned long __cdecl ATL::CComObject<class CDXGIFactory>::Release(void)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IDXGIFactory7_vslot_2_Release(this: *mut c_void) -> u32 {
+    let target = unsafe { raw_object_slot(this.cast(), 2) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void) -> u32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this) }
+}
+
+/// Slot 4: public: virtual long __cdecl CDXGIFactory::SetPrivateDataInterface(struct _GUID const &, struct IUnknown const *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IDXGIFactory7_vslot_4_SetPrivateDataInterface(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 4) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0, p1) }
+}
+
+/// Slot 5: public: virtual long __cdecl CDXGIFactory::GetPrivateData(struct _GUID const &, unsigned int *, void *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IDXGIFactory7_vslot_5_GetPrivateData(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 5) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0, p1, p2) }
+}
+
+/// Slot 9: public: virtual long __cdecl CDXGIFactory::GetWindowAssociation(struct HWND__* *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IDXGIFactory7_vslot_9_GetWindowAssociation(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 9) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0) }
+}
+
+/// Slot 10: public: virtual long __cdecl CDXGIFactory::CreateSwapChain(struct IUnknown *, struct DXGI_SWAP_CHAIN_DESC *, struct IDXGISwapChain * *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IDXGIFactory7_vslot_10_CreateSwapChain(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 10) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0, p1, p2) }
+}
+
+/// Slot 12: public: virtual long __cdecl CDXGIFactory::EnumAdapters1(unsigned int, struct IDXGIAdapter1* *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IDXGIFactory7_vslot_12_EnumAdapters1(this: *mut c_void, p0: u32, p1: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 12) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, u32, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0, p1) }
+}
+
+/// Slot 13: public: virtual int __cdecl CDXGIFactory::IsCurrent(void)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IDXGIFactory7_vslot_13_IsCurrent(this: *mut c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 13) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this) }
+}
+
+/// Slot 14: public: virtual int __cdecl CDXGIFactory::IsWindowedStereoEnabled(void)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IDXGIFactory7_vslot_14_IsWindowedStereoEnabled(this: *mut c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 14) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this) }
+}
+
+/// Slot 15: public: virtual long __cdecl CDXGIFactory::CreateSwapChainForHwnd(struct IUnknown *, struct HWND__*, struct DXGI_SWAP_CHAIN_DESC1const *, struct DXGI_SWAP_CHAIN_FULLSCREEN_DESC const *, struct IDXGIOutput *, struct IDXGISwapChain1* *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IDXGIFactory7_vslot_15_CreateSwapChainForHwnd(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void, p4: *mut ::core::ffi::c_void, p5: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 15) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0, p1, p2, p3, p4, p5) }
+}
+
+/// Slot 16: public: virtual long __cdecl CDXGIFactory::CreateSwapChainForCoreWindow(struct IUnknown *, struct IUnknown *, struct DXGI_SWAP_CHAIN_DESC1const *, struct IDXGIOutput *, struct IDXGISwapChain1* *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IDXGIFactory7_vslot_16_CreateSwapChainForCoreWindow(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void, p4: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 16) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0, p1, p2, p3, p4) }
+}
+
+/// Slot 17: public: virtual long __cdecl CDXGIFactory::GetSharedResourceAdapterLuid(void *, struct _LUID *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IDXGIFactory7_vslot_17_GetSharedResourceAdapterLuid(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 17) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0, p1) }
+}
+
+/// Slot 18: public: virtual long __cdecl CDXGIFactory::RegisterStereoStatusWindow(struct HWND__*, unsigned int, unsigned long *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IDXGIFactory7_vslot_18_RegisterStereoStatusWindow(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: u32, p2: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 18) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, u32, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0, p1, p2) }
+}
+
+/// Slot 19: public: virtual long __cdecl CDXGIFactory::RegisterStereoStatusEvent(void *, unsigned long *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IDXGIFactory7_vslot_19_RegisterStereoStatusEvent(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 19) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0, p1) }
+}
+
+/// Slot 20: public: virtual void __cdecl CDXGIFactory::UnregisterStereoStatus(unsigned long)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IDXGIFactory7_vslot_20_UnregisterStereoStatus(this: *mut c_void, p0: u32) -> () {
+    let target = unsafe { raw_object_slot(this.cast(), 20) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, u32) -> () = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0) }
+}
+
+/// Slot 21: public: virtual long __cdecl CDXGIFactory::RegisterOcclusionStatusWindow(struct HWND__*, unsigned int, unsigned long *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IDXGIFactory7_vslot_21_RegisterOcclusionStatusWindow(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: u32, p2: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 21) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, u32, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0, p1, p2) }
+}
+
+/// Slot 25: public: virtual unsigned int __cdecl CDXGIFactory::GetCreationFlags(void)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IDXGIFactory7_vslot_25_GetCreationFlags(this: *mut c_void) -> u32 {
+    let target = unsafe { raw_object_slot(this.cast(), 25) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void) -> u32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this) }
+}
+
+/// Slot 27: public: virtual long __cdecl CDXGIFactory::EnumWarpAdapter(struct _GUID const &, void * *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IDXGIFactory7_vslot_27_EnumWarpAdapter(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 27) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0, p1) }
+}
+
+/// Slot 30: public: virtual long __cdecl CDXGIFactory::RegisterAdaptersChangedEvent(void *, unsigned long *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IDXGIFactory7_vslot_30_RegisterAdaptersChangedEvent(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 30) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0, p1) }
+}
+
+/// Slot 31: public: virtual long __cdecl CDXGIFactory::UnregisterAdaptersChangedEvent(unsigned long)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IDXGIFactory7_vslot_31_UnregisterAdaptersChangedEvent(this: *mut c_void, p0: u32) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 31) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, u32) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0) }
+}
+
+/// Slot 32: multiple names share this proven ABI signature
+/// Identity ambiguity: true; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IDXGIFactory7_vslot_32_abi_equivalent(this: *mut c_void, p0: u32) -> *mut ::core::ffi::c_void {
+    let target = unsafe { raw_object_slot(this.cast(), 32) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, u32) -> *mut ::core::ffi::c_void = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0) }
+}
+
+/// Slot 4: public: virtual long __cdecl CDXGIAdapter::CloseKernelHandle(void *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IDXGIAdapterDWM_vslot_4_CloseKernelHandle(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 4) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0) }
+}
+
+/// Slot 6: public: virtual void __cdecl CDXGIBaseAdapter::RetireUsage(unsigned int)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IDXGIAdapterInternal2_vslot_6_RetireUsage(this: *mut c_void, p0: u32) -> () {
+    let target = unsafe { raw_object_slot(this.cast(), 6) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, u32) -> () = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0) }
+}
+
+/// Slot 7: public: virtual void __cdecl CDXGIBaseAdapter::SetAdapterCapabilities(struct DXGI_ADAPTER_CAPABILITIES *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IDXGIAdapterInternal2_vslot_7_SetAdapterCapabilities(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> () {
+    let target = unsafe { raw_object_slot(this.cast(), 7) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> () = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0) }
+}
+
+/// Slot 8: public: virtual void __cdecl CDXGIBaseAdapter::GetAdapterCapabilities(struct DXGI_ADAPTER_CAPABILITIES *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IDXGIAdapterInternal2_vslot_8_GetAdapterCapabilities(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> () {
+    let target = unsafe { raw_object_slot(this.cast(), 8) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> () = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0) }
+}
+
+/// Slot 9: public: virtual bool __cdecl CDXGIBaseAdapter::IsWARP(void)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IDXGIAdapterInternal2_vslot_9_IsWARP(this: *mut c_void) -> bool {
+    let target = unsafe { raw_object_slot(this.cast(), 9) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void) -> bool = unsafe { core::mem::transmute(target) };
+    unsafe { function(this) }
+}
+
+/// Slot 10: public: virtual unsigned int __cdecl CDXGIBaseAdapter::GetPrimaryVidPnSourceId(void)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IDXGIAdapterInternal2_vslot_10_GetPrimaryVidPnSourceId(this: *mut c_void) -> u32 {
+    let target = unsafe { raw_object_slot(this.cast(), 10) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void) -> u32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this) }
+}
+
+/// Slot 12: public: virtual bool __cdecl CDXGIBaseAdapter::MismatchedVendorLda(void)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IDXGIAdapterInternal2_vslot_12_MismatchedVendorLda(this: *mut c_void) -> bool {
+    let target = unsafe { raw_object_slot(this.cast(), 12) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void) -> bool = unsafe { core::mem::transmute(target) };
+    unsafe { function(this) }
+}
+
+/// Slot 13: public: virtual bool __cdecl CDXGIBaseAdapter::IsLda(void)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IDXGIAdapterInternal2_vslot_13_IsLda(this: *mut c_void) -> bool {
+    let target = unsafe { raw_object_slot(this.cast(), 13) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void) -> bool = unsafe { core::mem::transmute(target) };
+    unsafe { function(this) }
+}
+
+/// Slot 0: public: virtual void __cdecl CLockedFactoryChild::TakeLock(void)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn CLockedFactoryChild_vslot_0_TakeLock(this: *mut c_void) -> () {
+    let target = unsafe { raw_object_slot(this.cast(), 0) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void) -> () = unsafe { core::mem::transmute(target) };
+    unsafe { function(this) }
+}
+
+/// Slot 1: public: virtual void __cdecl CLockedFactoryChild::ReleaseLock(void)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn CLockedFactoryChild_vslot_1_ReleaseLock(this: *mut c_void) -> () {
+    let target = unsafe { raw_object_slot(this.cast(), 1) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void) -> () = unsafe { core::mem::transmute(target) };
+    unsafe { function(this) }
+}
+
+/// Slot 3: public: virtual long __cdecl CDestructionNotifier::RegisterDestructionCallback(void (__cdecl *)(void *), void *, unsigned int *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn CDestructionNotifier_vslot_3_RegisterDestructionCallback_4(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 3) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0, p1, p2) }
+}
+
+/// Slot 4: public: virtual long __cdecl CDestructionNotifier::UnregisterDestructionCallback(unsigned int)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn CDestructionNotifier_vslot_4_UnregisterDestructionCallback_4(this: *mut c_void, p0: u32) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 4) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, u32) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0) }
+}
+
+/// Slot 0: public: virtual long __cdecl ATL::CComObject<class CDXGIAdapter>::QueryInterface(struct _GUID const &, void * *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IDXGIAdapter4_vslot_0_QueryInterface(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 0) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0, p1) }
+}
+
+/// Slot 1: public: virtual unsigned long __cdecl ATL::CComObject<class CDXGIAdapter>::AddRef(void)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IDXGIAdapter4_vslot_1_AddRef(this: *mut c_void) -> u32 {
+    let target = unsafe { raw_object_slot(this.cast(), 1) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void) -> u32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this) }
+}
+
+/// Slot 2: public: virtual unsigned long __cdecl ATL::CComObject<class CDXGIAdapter>::Release(void)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IDXGIAdapter4_vslot_2_Release(this: *mut c_void) -> u32 {
+    let target = unsafe { raw_object_slot(this.cast(), 2) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void) -> u32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this) }
+}
+
+/// Slot 3: public: virtual long __cdecl CDXGIObjectImpl<class ATL::CComMultiThreadModelNoCS, struct IDXGIAdapter4>::SetPrivateData(struct _GUID const &, unsigned int, void const *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IDXGIAdapter4_vslot_3_SetPrivateData(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: u32, p2: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 3) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, u32, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0, p1, p2) }
+}
+
+/// Slot 4: public: virtual long __cdecl CDXGIObjectImpl<class ATL::CComMultiThreadModelNoCS, struct IDXGIAdapter4>::SetPrivateDataInterface(struct _GUID const &, struct IUnknown const *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IDXGIAdapter4_vslot_4_SetPrivateDataInterface(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 4) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0, p1) }
+}
+
+/// Slot 6: public: virtual long __cdecl CDXGIBaseAdapter::GetParent(struct _GUID const &, void * *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IDXGIAdapter4_vslot_6_GetParent(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 6) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0, p1) }
+}
+
+/// Slot 11: public: virtual long __cdecl CDXGIAdapter::GetDesc2(struct DXGI_ADAPTER_DESC2*)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IDXGIAdapter4_vslot_11_GetDesc2(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 11) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0) }
+}
+
+/// Slot 13: public: virtual void __cdecl CDXGIAdapter::UnregisterHardwareContentProtectionTeardownStatus(unsigned long)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IDXGIAdapter4_vslot_13_UnregisterHardwareContentProtectionTeardownStatus(this: *mut c_void, p0: u32) -> () {
+    let target = unsafe { raw_object_slot(this.cast(), 13) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, u32) -> () = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0) }
+}
+
+/// Slot 16: public: virtual long __cdecl CDXGIAdapter::RegisterVideoMemoryBudgetChangeNotificationEvent(void *, unsigned long *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IDXGIAdapter4_vslot_16_RegisterVideoMemoryBudgetChangeNotificationEvent(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 16) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0, p1) }
+}
+
+/// Slot 17: public: virtual void __cdecl CDXGIAdapter::UnregisterVideoMemoryBudgetChangeNotification(unsigned long)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IDXGIAdapter4_vslot_17_UnregisterVideoMemoryBudgetChangeNotification(this: *mut c_void, p0: u32) -> () {
+    let target = unsafe { raw_object_slot(this.cast(), 17) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, u32) -> () = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0) }
+}
+
+/// Slot 23: public: virtual struct IDXGIAdapter1* __cdecl CDXGIAdapter::GetRdpAdapter(void)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IDXGIAdapter4_vslot_23_GetRdpAdapter(this: *mut c_void) -> *mut ::core::ffi::c_void {
+    let target = unsafe { raw_object_slot(this.cast(), 23) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void) -> *mut ::core::ffi::c_void = unsafe { core::mem::transmute(target) };
+    unsafe { function(this) }
+}
+
+/// Slot 24: multiple names share this proven ABI signature
+/// Identity ambiguity: true; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IDXGIAdapter4_vslot_24_abi_equivalent(this: *mut c_void, p0: u32) -> *mut ::core::ffi::c_void {
+    let target = unsafe { raw_object_slot(this.cast(), 24) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, u32) -> *mut ::core::ffi::c_void = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0) }
+}
+
+/// Slot 0: multiple names share this proven ABI signature
+/// Identity ambiguity: true; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn wistd____function____func_class__lambda_8db0ce862824541f40dfb767113f1e28___bool___cdecl__void____uint64_t__class__lambda_8db0ce862824541f40dfb767113f1e28___void____unsigned_int_vslot_0_abi_equivalent(this: *mut c_void, p0: u32) -> *mut ::core::ffi::c_void {
+    let target = unsafe { raw_object_slot(this.cast(), 0) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, u32) -> *mut ::core::ffi::c_void = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0) }
+}
+
+/// Slot 1: public: virtual void __cdecl wistd::__function::__func<class <lambda_8db0ce862824541f40dfb767113f1e28>, bool __cdecl (void *, uint64_t, class <lambda_8db0ce862824541f40dfb767113f1e28>, void *, unsigned int)>::__clone(class wistd::__function::__base<bool __cdecl (void *, uint64_t, void *, uint64_t, unsigned int)> *) const
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn wistd____function____func_class__lambda_8db0ce862824541f40dfb767113f1e28___bool___cdecl__void____uint64_t__class__lambda_8db0ce862824541f40dfb767113f1e28___void____unsigned_int_vslot_1_clone(this: *const c_void, p0: *mut ::core::ffi::c_void) -> () {
+    let target = unsafe { raw_object_slot(this.cast(), 1) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*const c_void, *mut ::core::ffi::c_void) -> () = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0) }
+}
+
+/// Slot 2: public: virtual void __cdecl wistd::__function::__func<class <lambda_8db0ce862824541f40dfb767113f1e28>, bool __cdecl (void *, uint64_t, class <lambda_8db0ce862824541f40dfb767113f1e28>, void *, unsigned int)>::__move(class wistd::__function::__base<bool __cdecl (void *, uint64_t, void *, uint64_t, unsigned int)> *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn wistd____function____func_class__lambda_8db0ce862824541f40dfb767113f1e28___bool___cdecl__void____uint64_t__class__lambda_8db0ce862824541f40dfb767113f1e28___void____unsigned_int_vslot_2_move_(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> () {
+    let target = unsafe { raw_object_slot(this.cast(), 2) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> () = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0) }
+}
+
+/// Slot 3: public: virtual void __cdecl wistd::__function::__func<class <lambda_8db0ce862824541f40dfb767113f1e28>, bool __cdecl (void *, uint64_t, class <lambda_8db0ce862824541f40dfb767113f1e28>, void *, unsigned int)>::destroy(void)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn wistd____function____func_class__lambda_8db0ce862824541f40dfb767113f1e28___bool___cdecl__void____uint64_t__class__lambda_8db0ce862824541f40dfb767113f1e28___void____unsigned_int_vslot_3_destroy(this: *mut c_void) -> () {
+    let target = unsafe { raw_object_slot(this.cast(), 3) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void) -> () = unsafe { core::mem::transmute(target) };
+    unsafe { function(this) }
+}
+
+/// Slot 4: public: virtual bool __cdecl wistd::__function::__func<class <lambda_8db0ce862824541f40dfb767113f1e28>, bool __cdecl (void *, uint64_t, class <lambda_8db0ce862824541f40dfb767113f1e28>, void *, unsigned int)>::operator()(void * &&, uint64_t &&, void * &&, uint64_t &&, unsigned int &&)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn wistd____function____func_class__lambda_8db0ce862824541f40dfb767113f1e28___bool___cdecl__void____uint64_t__class__lambda_8db0ce862824541f40dfb767113f1e28___void____unsigned_int_vslot_4_operator(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void, p4: *mut ::core::ffi::c_void) -> bool {
+    let target = unsafe { raw_object_slot(this.cast(), 4) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> bool = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0, p1, p2, p3, p4) }
+}
+
+/// Slot 1: public: virtual bool __cdecl ProxyWindow::ShouldExitThread(void)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn ProxyWindow_vslot_1_ShouldExitThread(this: *mut c_void) -> bool {
+    let target = unsafe { raw_object_slot(this.cast(), 1) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void) -> bool = unsafe { core::mem::transmute(target) };
+    unsafe { function(this) }
+}
+
+/// Slot 0: multiple names share this proven ABI signature
+/// Identity ambiguity: true; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn CModule_vslot_0_abi_equivalent(this: *mut c_void, p0: u32) -> *mut ::core::ffi::c_void {
+    let target = unsafe { raw_object_slot(this.cast(), 0) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, u32) -> *mut ::core::ffi::c_void = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0) }
+}
+
+/// Slot 1: public: virtual long __cdecl ATL::CAtlModule::Lock(void)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn CModule_vslot_1_Lock(this: *mut c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 1) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this) }
+}
+
+/// Slot 2: public: virtual long __cdecl ATL::CAtlModule::Unlock(void)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn CModule_vslot_2_Unlock(this: *mut c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 2) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this) }
+}
+
+/// Slot 3: public: virtual long __cdecl ATL::CAtlModule::GetLockCount(void)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn CModule_vslot_3_GetLockCount(this: *mut c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 3) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this) }
+}
+
+/// Slot 4: public: virtual long __cdecl ATL::CAtlModule::GetGITPtr(struct IGlobalInterfaceTable * *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn CModule_vslot_4_GetGITPtr(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 4) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0) }
+}
+
+/// Slot 5: public: virtual long __cdecl ATL::CAtlModuleT<class CModule>::AddCommonRGSReplacements(struct IRegistrarBase *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn CModule_vslot_5_AddCommonRGSReplacements(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 5) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0) }
+}
+
 /// Slot 0: multiple names share this proven ABI signature
 /// Identity ambiguity: true; ABI-equivalent candidates: true.
 ///
@@ -3498,18 +3866,6 @@ pub unsafe fn std___Iostream_error_category_vslot_5_equivalent(this: *const c_vo
     let target = unsafe { raw_object_slot(this.cast(), 5) }.expect("null object or vftable slot");
     let function: unsafe extern "C" fn(*const c_void, i32, *mut ::core::ffi::c_void) -> bool = unsafe { core::mem::transmute(target) };
     unsafe { function(this, p0, p1) }
-}
-
-/// Slot 1: public: virtual bool __cdecl ProxyWindow::ShouldExitThread(void)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn ProxyWindow_vslot_1_ShouldExitThread(this: *mut c_void) -> bool {
-    let target = unsafe { raw_object_slot(this.cast(), 1) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void) -> bool = unsafe { core::mem::transmute(target) };
-    unsafe { function(this) }
 }
 
 /// Slot 0: public: virtual long __cdecl CDXGITelemetryHelper::Register(void)
@@ -3618,6 +3974,66 @@ pub unsafe fn std__error_category_vslot_5_equivalent(this: *const c_void, p0: i3
     let target = unsafe { raw_object_slot(this.cast(), 5) }.expect("null object or vftable slot");
     let function: unsafe extern "C" fn(*const c_void, i32, *mut ::core::ffi::c_void) -> bool = unsafe { core::mem::transmute(target) };
     unsafe { function(this, p0, p1) }
+}
+
+/// Slot 0: public: virtual long __cdecl CDXGKernelEnumeration::DisplayConfigGetDeviceInfo(struct DISPLAYCONFIG_DEVICE_INFO_HEADER *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn CDXGKernelEnumeration_vslot_0_DisplayConfigGetDeviceInfo(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 0) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0) }
+}
+
+/// Slot 1: public: virtual long __cdecl CDXGKernelEnumeration::D3DKMTEscape(struct _D3DKMT_ESCAPE const *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn CDXGKernelEnumeration_vslot_1_D3DKMTEscape(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 1) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0) }
+}
+
+/// Slot 2: public: virtual long __cdecl CDXGKernelEnumeration::D3DKMTGetCachedHybridQueryValue(struct _D3DKMT_HYBRID_LIST *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn CDXGKernelEnumeration_vslot_2_D3DKMTGetCachedHybridQueryValue(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 2) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0) }
+}
+
+/// Slot 3: public: virtual long __cdecl CDXGKernelEnumeration::D3DKMTCacheHybridQueryValue(struct _D3DKMT_HYBRID_LIST *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn CDXGKernelEnumeration_vslot_3_D3DKMTCacheHybridQueryValue(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 3) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0) }
+}
+
+/// Slot 4: public: virtual long __cdecl CDXGKernelEnumeration::D3DKMTQueryAdapterInfo(struct _D3DKMT_QUERYADAPTERINFO const *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn CDXGKernelEnumeration_vslot_4_D3DKMTQueryAdapterInfo(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 4) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0) }
 }
 
 /// Slot 3: public: virtual int __cdecl CDXGISwapChain::HasProxyFrontBufferSurface(void)
@@ -3914,7 +4330,7 @@ pub unsafe fn IDXGISwapChainDWM1_vslot_34_SetFrontBufferRenderingMode_2(this: *m
 /// # Safety
 /// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
 #[inline]
-pub unsafe fn CDestructionNotifier_vslot_3_RegisterDestructionCallback_4(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void) -> i32 {
+pub unsafe fn CDestructionNotifier_vslot_3_RegisterDestructionCallback_5(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void) -> i32 {
     let target = unsafe { raw_object_slot(this.cast(), 3) }.expect("null object or vftable slot");
     let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
     unsafe { function(this, p0, p1, p2) }
@@ -3926,7 +4342,7 @@ pub unsafe fn CDestructionNotifier_vslot_3_RegisterDestructionCallback_4(this: *
 /// # Safety
 /// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
 #[inline]
-pub unsafe fn CDestructionNotifier_vslot_4_UnregisterDestructionCallback_4(this: *mut c_void, p0: u32) -> i32 {
+pub unsafe fn CDestructionNotifier_vslot_4_UnregisterDestructionCallback_5(this: *mut c_void, p0: u32) -> i32 {
     let target = unsafe { raw_object_slot(this.cast(), 4) }.expect("null object or vftable slot");
     let function: unsafe extern "C" fn(*mut c_void, u32) -> i32 = unsafe { core::mem::transmute(target) };
     unsafe { function(this, p0) }
@@ -4610,7 +5026,7 @@ pub unsafe fn IDXGISwapChainDWM1_vslot_34_SetFrontBufferRenderingMode_3(this: *m
 /// # Safety
 /// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
 #[inline]
-pub unsafe fn CDestructionNotifier_vslot_3_RegisterDestructionCallback_5(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void) -> i32 {
+pub unsafe fn CDestructionNotifier_vslot_3_RegisterDestructionCallback_6(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void) -> i32 {
     let target = unsafe { raw_object_slot(this.cast(), 3) }.expect("null object or vftable slot");
     let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
     unsafe { function(this, p0, p1, p2) }
@@ -4622,7 +5038,7 @@ pub unsafe fn CDestructionNotifier_vslot_3_RegisterDestructionCallback_5(this: *
 /// # Safety
 /// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
 #[inline]
-pub unsafe fn CDestructionNotifier_vslot_4_UnregisterDestructionCallback_5(this: *mut c_void, p0: u32) -> i32 {
+pub unsafe fn CDestructionNotifier_vslot_4_UnregisterDestructionCallback_6(this: *mut c_void, p0: u32) -> i32 {
     let target = unsafe { raw_object_slot(this.cast(), 4) }.expect("null object or vftable slot");
     let function: unsafe extern "C" fn(*mut c_void, u32) -> i32 = unsafe { core::mem::transmute(target) };
     unsafe { function(this, p0) }
@@ -5456,414 +5872,6 @@ pub unsafe fn CDXGIIUnknownNotifier_void__class_CDXGIOutput_vslot_2_Release(this
     unsafe { function(this) }
 }
 
-/// Slot 3: public: virtual long __cdecl CDXGIOutput::ModifyGammaControl(struct DXGI_RGB const *, struct DXGI_RGB const *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IDXGIOutputPartner_vslot_3_ModifyGammaControl(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 3) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0, p1) }
-}
-
-/// Slot 3: public: virtual int __cdecl CDXGIOutput::HasDDAClient(void)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IDXGIOutputDWM_vslot_3_HasDDAClient(this: *mut c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 3) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this) }
-}
-
-/// Slot 4: public: virtual long __cdecl CDXGIOutput::GetDesc(struct DXGI_OUTPUT_DWM_DESC *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IDXGIOutputDWM_vslot_4_GetDesc(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 4) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0) }
-}
-
-/// Slot 5: public: virtual long __cdecl CDXGIOutput::FindClosestMatchingModeFromDesktop(struct DXGI_MODE_DESC1const *, struct DXGI_MODE_DESC1*, struct IUnknown *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IDXGIOutputDWM_vslot_5_FindClosestMatchingModeFromDesktop(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 5) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0, p1, p2) }
-}
-
-/// Slot 8: public: virtual long __cdecl CDXGIOutput::GetFrameStatisticsDWM(struct DXGI_FRAME_STATISTICS_DWM *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IDXGIOutputDWM_vslot_8_GetFrameStatisticsDWM(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 8) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0) }
-}
-
-/// Slot 9: public: virtual long __cdecl CDXGIOutput::GetVBlankEvent(void * *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IDXGIOutputDWM_vslot_9_GetVBlankEvent(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 9) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0) }
-}
-
-/// Slot 12: public: virtual long __cdecl CDXGIOutput::GetStereoCaps(unsigned long *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IDXGIOutputDWM_vslot_12_GetStereoCaps(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 12) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0) }
-}
-
-/// Slot 0: public: virtual void __cdecl CLockedIndirectFactoryChild<class CDXGIAdapter>::TakeLock(void)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn CLockedIndirectFactoryChild_class_CDXGIAdapter_vslot_0_TakeLock(this: *mut c_void) -> () {
-    let target = unsafe { raw_object_slot(this.cast(), 0) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void) -> () = unsafe { core::mem::transmute(target) };
-    unsafe { function(this) }
-}
-
-/// Slot 1: public: virtual void __cdecl CLockedIndirectFactoryChild<class CDXGIAdapter>::ReleaseLock(void)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn CLockedIndirectFactoryChild_class_CDXGIAdapter_vslot_1_ReleaseLock(this: *mut c_void) -> () {
-    let target = unsafe { raw_object_slot(this.cast(), 1) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void) -> () = unsafe { core::mem::transmute(target) };
-    unsafe { function(this) }
-}
-
-/// Slot 3: public: virtual long __cdecl CDestructionNotifier::RegisterDestructionCallback(void (__cdecl *)(void *), void *, unsigned int *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn CDestructionNotifier_vslot_3_RegisterDestructionCallback_6(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 3) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0, p1, p2) }
-}
-
-/// Slot 4: public: virtual long __cdecl CDestructionNotifier::UnregisterDestructionCallback(unsigned int)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn CDestructionNotifier_vslot_4_UnregisterDestructionCallback_6(this: *mut c_void, p0: u32) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 4) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, u32) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0) }
-}
-
-/// Slot 0: public: virtual long __cdecl ATL::CComObject<class CDXGIOutput>::QueryInterface(struct _GUID const &, void * *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IDXGIOutput6_vslot_0_QueryInterface(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 0) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0, p1) }
-}
-
-/// Slot 1: public: virtual unsigned long __cdecl ATL::CComObject<class CDXGIOutput>::AddRef(void)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IDXGIOutput6_vslot_1_AddRef(this: *mut c_void) -> u32 {
-    let target = unsafe { raw_object_slot(this.cast(), 1) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void) -> u32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this) }
-}
-
-/// Slot 2: public: virtual unsigned long __cdecl ATL::CComObject<class CDXGIOutput>::Release(void)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IDXGIOutput6_vslot_2_Release(this: *mut c_void) -> u32 {
-    let target = unsafe { raw_object_slot(this.cast(), 2) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void) -> u32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this) }
-}
-
-/// Slot 3: public: virtual long __cdecl CDXGIObjectImpl<class ATL::CComMultiThreadModelNoCS, struct IDXGIOutput6>::SetPrivateData(struct _GUID const &, unsigned int, void const *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IDXGIOutput6_vslot_3_SetPrivateData(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: u32, p2: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 3) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, u32, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0, p1, p2) }
-}
-
-/// Slot 4: public: virtual long __cdecl CDXGIObjectImpl<class ATL::CComMultiThreadModelNoCS, struct IDXGIOutput6>::SetPrivateDataInterface(struct _GUID const &, struct IUnknown const *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IDXGIOutput6_vslot_4_SetPrivateDataInterface(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 4) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0, p1) }
-}
-
-/// Slot 5: public: virtual long __cdecl CDXGIObjectImpl<class ATL::CComMultiThreadModelNoCS, struct IDXGIOutput6>::GetPrivateData(struct _GUID const &, unsigned int *, void *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IDXGIOutput6_vslot_5_GetPrivateData(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 5) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0, p1, p2) }
-}
-
-/// Slot 6: public: virtual long __cdecl CDXGIOutput::GetParent(struct _GUID const &, void * *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IDXGIOutput6_vslot_6_GetParent(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 6) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0, p1) }
-}
-
-/// Slot 9: public: virtual long __cdecl CDXGIOutput::FindClosestMatchingMode(struct DXGI_MODE_DESC const *, struct DXGI_MODE_DESC *, struct IUnknown *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IDXGIOutput6_vslot_9_FindClosestMatchingMode(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 9) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0, p1, p2) }
-}
-
-/// Slot 11: public: virtual long __cdecl CDXGIOutput::TakeOwnership(struct IUnknown *, int)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IDXGIOutput6_vslot_11_TakeOwnership(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: i32) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 11) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, i32) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0, p1) }
-}
-
-/// Slot 12: public: virtual void __cdecl CDXGIOutput::ReleaseOwnership(void)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IDXGIOutput6_vslot_12_ReleaseOwnership(this: *mut c_void) -> () {
-    let target = unsafe { raw_object_slot(this.cast(), 12) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void) -> () = unsafe { core::mem::transmute(target) };
-    unsafe { function(this) }
-}
-
-/// Slot 13: public: virtual long __cdecl CDXGIOutput::GetGammaControlCapabilities(struct DXGI_GAMMA_CONTROL_CAPABILITIES *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IDXGIOutput6_vslot_13_GetGammaControlCapabilities(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 13) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0) }
-}
-
-/// Slot 14: public: virtual long __cdecl CDXGIOutput::SetGammaControl(struct DXGI_GAMMA_CONTROL const *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IDXGIOutput6_vslot_14_SetGammaControl(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 14) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0) }
-}
-
-/// Slot 15: public: virtual long __cdecl CDXGIOutput::GetGammaControl(struct DXGI_GAMMA_CONTROL *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IDXGIOutput6_vslot_15_GetGammaControl(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 15) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0) }
-}
-
-/// Slot 16: public: virtual long __cdecl CDXGIOutput::SetDisplaySurface(struct IDXGISurface *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IDXGIOutput6_vslot_16_SetDisplaySurface(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 16) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0) }
-}
-
-/// Slot 17: public: virtual long __cdecl CDXGIOutput::GetDisplaySurfaceData(struct IDXGISurface *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IDXGIOutput6_vslot_17_GetDisplaySurfaceData(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 17) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0) }
-}
-
-/// Slot 18: public: virtual long __cdecl CDXGIOutput::GetFrameStatistics(struct DXGI_FRAME_STATISTICS *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IDXGIOutput6_vslot_18_GetFrameStatistics(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 18) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0) }
-}
-
-/// Slot 20: public: virtual long __cdecl CDXGIOutput::FindClosestMatchingMode1(struct DXGI_MODE_DESC1const *, struct DXGI_MODE_DESC1*, struct IUnknown *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IDXGIOutput6_vslot_20_FindClosestMatchingMode1(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 20) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0, p1, p2) }
-}
-
-/// Slot 21: public: virtual long __cdecl CDXGIOutput::GetDisplaySurfaceData1(struct IDXGIResource *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IDXGIOutput6_vslot_21_GetDisplaySurfaceData1(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 21) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0) }
-}
-
-/// Slot 22: public: virtual long __cdecl CDXGIOutput::DuplicateOutput(struct IUnknown *, struct IDXGIOutputDuplication * *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IDXGIOutput6_vslot_22_DuplicateOutput(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 22) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0, p1) }
-}
-
-/// Slot 23: public: virtual int __cdecl CDXGIOutput::SupportsOverlays(void)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IDXGIOutput6_vslot_23_SupportsOverlays(this: *mut c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 23) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this) }
-}
-
-/// Slot 26: public: virtual long __cdecl CDXGIOutput::DuplicateOutput1(struct IUnknown *, unsigned int, unsigned int, enum DXGI_FORMAT const *, struct IDXGIOutputDuplication * *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IDXGIOutput6_vslot_26_DuplicateOutput1(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: u32, p2: u32, p3: *mut ::core::ffi::c_void, p4: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 26) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, u32, u32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0, p1, p2, p3, p4) }
-}
-
-/// Slot 33: public: virtual struct HMONITOR__* __cdecl CDXGIOutput::GetHMonitor(void)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IDXGIOutput6_vslot_33_GetHMonitor(this: *mut c_void) -> *mut ::core::ffi::c_void {
-    let target = unsafe { raw_object_slot(this.cast(), 33) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void) -> *mut ::core::ffi::c_void = unsafe { core::mem::transmute(target) };
-    unsafe { function(this) }
-}
-
-/// Slot 34: multiple names share this proven ABI signature
-/// Identity ambiguity: true; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IDXGIOutput6_vslot_34_abi_equivalent(this: *mut c_void, p0: u32) -> *mut ::core::ffi::c_void {
-    let target = unsafe { raw_object_slot(this.cast(), 34) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, u32) -> *mut ::core::ffi::c_void = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0) }
-}
-
 /// Slot 0: multiple names share this proven ABI signature
 /// Identity ambiguity: true; ABI-equivalent candidates: true.
 ///
@@ -5996,6 +6004,78 @@ pub unsafe fn CTelemetryHelper_vslot_1_UnRegister(this: *mut c_void) -> () {
     unsafe { function(this) }
 }
 
+/// Slot 0: public: virtual long __cdecl SwapChainAssistant::QueryInterface(struct _GUID const &, void * *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn SwapChainAssistant_vslot_0_QueryInterface(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 0) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0, p1) }
+}
+
+/// Slot 1: public: virtual unsigned long __cdecl SwapChainAssistant::AddRef(void)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn SwapChainAssistant_vslot_1_AddRef(this: *mut c_void) -> u32 {
+    let target = unsafe { raw_object_slot(this.cast(), 1) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void) -> u32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this) }
+}
+
+/// Slot 2: public: virtual unsigned long __cdecl SwapChainAssistant::Release(void)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn SwapChainAssistant_vslot_2_Release(this: *mut c_void) -> u32 {
+    let target = unsafe { raw_object_slot(this.cast(), 2) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void) -> u32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this) }
+}
+
+/// Slot 4: public: virtual long __cdecl SwapChainAssistant::GetSwapChainObject(struct _GUID const &, void * *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn SwapChainAssistant_vslot_4_GetSwapChainObject(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 4) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0, p1) }
+}
+
+/// Slot 5: public: virtual long __cdecl SwapChainAssistant::GetCurrentResourceAndCommandQueue(struct _GUID const &, void * *, struct _GUID const &, void * *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn SwapChainAssistant_vslot_5_GetCurrentResourceAndCommandQueue(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 5) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0, p1, p2, p3) }
+}
+
+/// Slot 6: public: virtual long __cdecl SwapChainAssistant::InsertImplicitSync(void)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn SwapChainAssistant_vslot_6_InsertImplicitSync(this: *mut c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 6) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this) }
+}
+
 /// Slot 5: multiple names share this proven ABI signature
 /// Identity ambiguity: true; ABI-equivalent candidates: true.
 ///
@@ -6054,114 +6134,6 @@ pub unsafe fn CLockedFactoryChild_vslot_1_ReleaseLock_2(this: *mut c_void) -> ()
     let target = unsafe { raw_object_slot(this.cast(), 1) }.expect("null object or vftable slot");
     let function: unsafe extern "C" fn(*mut c_void) -> () = unsafe { core::mem::transmute(target) };
     unsafe { function(this) }
-}
-
-/// Slot 0: public: virtual long __cdecl CPublicUseCountWatcher::QueryInterface(struct _GUID const &, void * *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn CPublicUseCountWatcher_vslot_0_QueryInterface(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 0) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0, p1) }
-}
-
-/// Slot 1: public: virtual unsigned long __cdecl CPublicUseCountWatcher::AddRef(void)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn CPublicUseCountWatcher_vslot_1_AddRef(this: *mut c_void) -> u32 {
-    let target = unsafe { raw_object_slot(this.cast(), 1) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void) -> u32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this) }
-}
-
-/// Slot 2: public: virtual unsigned long __cdecl CPublicUseCountWatcher::Release(void)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn CPublicUseCountWatcher_vslot_2_Release(this: *mut c_void) -> u32 {
-    let target = unsafe { raw_object_slot(this.cast(), 2) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void) -> u32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this) }
-}
-
-/// Slot 3: public: virtual unsigned long __cdecl CPublicUseCountWatcher::UCAddUse(void)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn CPublicUseCountWatcher_vslot_3_UCAddUse(this: *mut c_void) -> u32 {
-    let target = unsafe { raw_object_slot(this.cast(), 3) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void) -> u32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this) }
-}
-
-/// Slot 4: public: virtual unsigned long __cdecl CPublicUseCountWatcher::UCReleaseUse(void)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn CPublicUseCountWatcher_vslot_4_UCReleaseUse(this: *mut c_void) -> u32 {
-    let target = unsafe { raw_object_slot(this.cast(), 4) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void) -> u32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this) }
-}
-
-/// Slot 5: public: virtual void __cdecl CPublicUseCountWatcher::UCBreakCyclicReferences(void)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn CPublicUseCountWatcher_vslot_5_UCBreakCyclicReferences(this: *mut c_void) -> () {
-    let target = unsafe { raw_object_slot(this.cast(), 5) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void) -> () = unsafe { core::mem::transmute(target) };
-    unsafe { function(this) }
-}
-
-/// Slot 6: public: virtual void __cdecl CPublicUseCountWatcher::UCEstablishCyclicReferences(void)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn CPublicUseCountWatcher_vslot_6_UCEstablishCyclicReferences(this: *mut c_void) -> () {
-    let target = unsafe { raw_object_slot(this.cast(), 6) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void) -> () = unsafe { core::mem::transmute(target) };
-    unsafe { function(this) }
-}
-
-/// Slot 7: public: virtual void __cdecl CPublicUseCountWatcher::UCDestroy(void)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn CPublicUseCountWatcher_vslot_7_UCDestroy(this: *mut c_void) -> () {
-    let target = unsafe { raw_object_slot(this.cast(), 7) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void) -> () = unsafe { core::mem::transmute(target) };
-    unsafe { function(this) }
-}
-
-/// Slot 8: public: virtual long __cdecl CPublicUseCountWatcher::UCQueryInterface(unsigned long, struct _GUID const &, void * *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn CPublicUseCountWatcher_vslot_8_UCQueryInterface(this: *mut c_void, p0: u32, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 8) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, u32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0, p1, p2) }
 }
 
 /// Slot 0: multiple names share this proven ABI signature
@@ -7638,6 +7610,114 @@ pub unsafe fn CLockOwner_vslot_5_LOTryEnter(this: *mut c_void) -> i32 {
     let target = unsafe { raw_object_slot(this.cast(), 5) }.expect("null object or vftable slot");
     let function: unsafe extern "C" fn(*mut c_void) -> i32 = unsafe { core::mem::transmute(target) };
     unsafe { function(this) }
+}
+
+/// Slot 0: public: virtual long __cdecl CPublicUseCountWatcher::QueryInterface(struct _GUID const &, void * *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn CPublicUseCountWatcher_vslot_0_QueryInterface(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 0) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0, p1) }
+}
+
+/// Slot 1: public: virtual unsigned long __cdecl CPublicUseCountWatcher::AddRef(void)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn CPublicUseCountWatcher_vslot_1_AddRef(this: *mut c_void) -> u32 {
+    let target = unsafe { raw_object_slot(this.cast(), 1) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void) -> u32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this) }
+}
+
+/// Slot 2: public: virtual unsigned long __cdecl CPublicUseCountWatcher::Release(void)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn CPublicUseCountWatcher_vslot_2_Release(this: *mut c_void) -> u32 {
+    let target = unsafe { raw_object_slot(this.cast(), 2) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void) -> u32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this) }
+}
+
+/// Slot 3: public: virtual unsigned long __cdecl CPublicUseCountWatcher::UCAddUse(void)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn CPublicUseCountWatcher_vslot_3_UCAddUse(this: *mut c_void) -> u32 {
+    let target = unsafe { raw_object_slot(this.cast(), 3) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void) -> u32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this) }
+}
+
+/// Slot 4: public: virtual unsigned long __cdecl CPublicUseCountWatcher::UCReleaseUse(void)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn CPublicUseCountWatcher_vslot_4_UCReleaseUse(this: *mut c_void) -> u32 {
+    let target = unsafe { raw_object_slot(this.cast(), 4) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void) -> u32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this) }
+}
+
+/// Slot 5: public: virtual void __cdecl CPublicUseCountWatcher::UCBreakCyclicReferences(void)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn CPublicUseCountWatcher_vslot_5_UCBreakCyclicReferences(this: *mut c_void) -> () {
+    let target = unsafe { raw_object_slot(this.cast(), 5) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void) -> () = unsafe { core::mem::transmute(target) };
+    unsafe { function(this) }
+}
+
+/// Slot 6: public: virtual void __cdecl CPublicUseCountWatcher::UCEstablishCyclicReferences(void)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn CPublicUseCountWatcher_vslot_6_UCEstablishCyclicReferences(this: *mut c_void) -> () {
+    let target = unsafe { raw_object_slot(this.cast(), 6) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void) -> () = unsafe { core::mem::transmute(target) };
+    unsafe { function(this) }
+}
+
+/// Slot 7: public: virtual void __cdecl CPublicUseCountWatcher::UCDestroy(void)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn CPublicUseCountWatcher_vslot_7_UCDestroy(this: *mut c_void) -> () {
+    let target = unsafe { raw_object_slot(this.cast(), 7) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void) -> () = unsafe { core::mem::transmute(target) };
+    unsafe { function(this) }
+}
+
+/// Slot 8: public: virtual long __cdecl CPublicUseCountWatcher::UCQueryInterface(unsigned long, struct _GUID const &, void * *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn CPublicUseCountWatcher_vslot_8_UCQueryInterface(this: *mut c_void, p0: u32, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 8) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, u32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0, p1, p2) }
 }
 
 /// Slot 0: public: virtual long __cdecl TComObject<class CD3D12Device>::QueryInterface(struct _GUID const &, void * *)

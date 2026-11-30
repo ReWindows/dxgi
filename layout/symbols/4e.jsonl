@@ -1,19 +1,19 @@
-{"/rva":699720,"/size":0,"/vaddr":6443150664,"@id":"??_C@_0BC@HELPDOMD@D24_UNORM_S8_UINT@"}
-{"/rva":678240,"/size":0,"/vaddr":6443129184,"@id":"??_C@_0BE@MPJPGCEO@bad?5file?5descriptor@"}
-{"/rva":721016,"/size":0,"/vaddr":6443171960,"@id":"??_C@_0BK@FFANNGGM@Failed?5to?5read?5value?5type@"}
-{"/rva":750440,"/size":0,"/vaddr":6443201384,"@id":"??_C@_0BO@GDMLKCJC@AslpFileQuery16BitDescription@"}
-{"/rva":744640,"/size":0,"/vaddr":6443195584,"@id":"??_C@_0CH@FEFABNLE@RtlNtPathNameToDosPathName?5fail@"}
-{"/rva":433408,"/size":128,"/vaddr":6442884352,"@id":"?CloseAdapters@CDXGIFactory@@AEAAXAEAU_D3DKMT_ENUMADAPTERS2@@P6AJPEBU_D3DKMT_CLOSEADAPTER@@@Z@Z"}
-{"/rva":70260,"/size":0,"/vaddr":6442521204,"@id":"?NTStatusToHResult@@YAJJ@Z"}
-{"/rva":144696,"/size":244,"/vaddr":6442595640,"@id":"?NonCachedIsRemoteDevice@@YA_JXZ"}
-{"/rva":398284,"/size":0,"/vaddr":6442849228,"@id":"?SetPrivateDataHelper@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGIFactory7@@@@IEAAJAEBU_GUID@@IPEBXI@Z"}
-{"/rva":492308,"/size":344,"/vaddr":6442943252,"@id":"?TransformDirtyRegions@CDXGISwapChain@@QEAAXAEAU_D3DKMT_DIRTYREGIONS@@PEBUtagRECT@@@Z"}
+{"/rva":700488,"/size":0,"/vaddr":6443151432,"@id":"??_C@_0BC@HELPDOMD@D24_UNORM_S8_UINT@"}
+{"/rva":677952,"/size":0,"/vaddr":6443128896,"@id":"??_C@_0BE@MPJPGCEO@bad?5file?5descriptor@"}
+{"/rva":721512,"/size":0,"/vaddr":6443172456,"@id":"??_C@_0BK@FFANNGGM@Failed?5to?5read?5value?5type@"}
+{"/rva":750936,"/size":0,"/vaddr":6443201880,"@id":"??_C@_0BO@GDMLKCJC@AslpFileQuery16BitDescription@"}
+{"/rva":745136,"/size":0,"/vaddr":6443196080,"@id":"??_C@_0CH@FEFABNLE@RtlNtPathNameToDosPathName?5fail@"}
+{"/rva":435776,"/size":128,"/vaddr":6442886720,"@id":"?CloseAdapters@CDXGIFactory@@AEAAXAEAU_D3DKMT_ENUMADAPTERS2@@P6AJPEBU_D3DKMT_CLOSEADAPTER@@@Z@Z"}
+{"/rva":80580,"/size":0,"/vaddr":6442531524,"@id":"?NTStatusToHResult@@YAJJ@Z"}
+{"/rva":150392,"/size":244,"/vaddr":6442601336,"@id":"?NonCachedIsRemoteDevice@@YA_JXZ"}
+{"/rva":399996,"/size":0,"/vaddr":6442850940,"@id":"?SetPrivateDataHelper@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGIFactory7@@@@IEAAJAEBU_GUID@@IPEBXI@Z"}
+{"/rva":493972,"/size":344,"/vaddr":6442944916,"@id":"?TransformDirtyRegions@CDXGISwapChain@@QEAAXAEAU_D3DKMT_DIRTYREGIONS@@PEBUtagRECT@@@Z"}
 {"/rva":840744,"/size":0,"/vaddr":6443291688,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_DXGI_BufferUpgrades_Optimizations@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_BufferUpgrades_Optimizations@@@details@3@XZ@4V453@A"}
-{"/procedure_size":68,"/rva":151856,"/size":68,"/vaddr":6442602800,"@id":"CDXGISwapChain::GetMultiplaneOverlayCaps"}
-{"/procedure_size":129,"/rva":83552,"/size":129,"/vaddr":6442534496,"@id":"CompatValue"}
-{"/rva":709160,"/size":0,"/vaddr":6443160104,"@id":"IDXGISwapChain_GetDesc_Start"}
-{"/rva":663344,"/size":0,"/vaddr":6443114288,"@id":"__imp_ceil"}
-{"/procedure_size":12,"/rva":471686,"/size":12,"/vaddr":6442922630,"@id":"`GetContainedOutputHwnd'::`1'::dtor$0"}
-{"/procedure_size":78,"/rva":201686,"/size":78,"/vaddr":6442652630,"@id":"`std::_Uninit_move<SAdapterDesc *,SAdapterDesc *,std::allocator<SAdapterDesc>,SAdapterDesc>'::`1'::catch$1"}
-{"/rva":190626,"/size":12,"/vaddr":6442641570,"@id":"ceilf"}
-{"/rva":179719,"/size":12,"/vaddr":6442630663,"@id":"memmove"}
+{"/procedure_size":68,"/rva":156256,"/size":68,"/vaddr":6442607200,"@id":"CDXGISwapChain::GetMultiplaneOverlayCaps"}
+{"/procedure_size":129,"/rva":64192,"/size":129,"/vaddr":6442515136,"@id":"CompatValue"}
+{"/rva":709912,"/size":0,"/vaddr":6443160856,"@id":"IDXGISwapChain_GetDesc_Start"}
+{"/rva":663424,"/size":0,"/vaddr":6443114368,"@id":"__imp_ceil"}
+{"/procedure_size":12,"/rva":473814,"/size":12,"/vaddr":6442924758,"@id":"`GetContainedOutputHwnd'::`1'::dtor$0"}
+{"/procedure_size":78,"/rva":205334,"/size":78,"/vaddr":6442656278,"@id":"`std::_Uninit_move<SAdapterDesc *,SAdapterDesc *,std::allocator<SAdapterDesc>,SAdapterDesc>'::`1'::catch$1"}
+{"/rva":195042,"/size":12,"/vaddr":6442645986,"@id":"ceilf"}
+{"/rva":182471,"/size":12,"/vaddr":6442633415,"@id":"memmove"}

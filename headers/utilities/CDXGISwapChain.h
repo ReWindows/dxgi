@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 253 member(s).
+// Reconstructed from dxgi.dll by Windissect. 254 member(s).
 class CDXGISwapChain {
 public:
     class BufferConverterInfo;
@@ -652,6 +652,9 @@ private:
     // Category: Method | Source: PDB Internal
     // Symbol: ?InitCrossAdapterFence@CDXGISwapChain@@AEAAJAEAUCrossAdapterFence@1@@Z
     long InitCrossAdapterFence(WindissectOpaque &);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?InitializeDX12InterfaceSupport@CDXGISwapChain@@AEAAXXZ
+    void InitializeDX12InterfaceSupport();
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsDWMPlane@CDXGISwapChain@@AEBA_NI@Z
     bool IsDWMPlane(unsigned int) const;

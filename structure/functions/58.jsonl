@@ -7,6 +7,7 @@
 {"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_WindowAndDisplayMismatchShim@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_WindowAndDisplayMismatchShim@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"?SetPrivateData@CD3D12Resource@@W7EAAJAEBU_GUID@@IPEBX@Z","symbol_ids":["?SetPrivateData@CD3D12Resource@@W7EAAJAEBU_GUID@@IPEBX@Z"]}
 {"@id":"?UpdateGlobalDCompositionInfo@CLazyModule@@QEAAXPEBVCDXGISwapChain@@@Z","symbol_ids":["?UpdateGlobalDCompositionInfo@CLazyModule@@QEAAXPEBVCDXGISwapChain@@@Z"]}
+{"@id":"?reset@?$unique_ptr@UIDXGIResource@@U?$unique_usecntptr_deleter@UIDXGIResource@@@@@std@@QEAAXPEAUIDXGIResource@@@Z","symbol_ids":["?reset@?$unique_ptr@UIDXGIResource@@U?$unique_usecntptr_deleter@UIDXGIResource@@@@@std@@QEAAXPEAUIDXGIResource@@@Z"]}
 {"@id":"AslpFileLargeGetChecksumAttributes","symbol_ids":["AslpFileLargeGetChecksumAttributes"]}
 {"@id":"SdbpGetCustomSdbFileName","symbol_ids":["SdbpGetCustomSdbFileName"]}
 {"@id":"StringVPrintfWorkerW","symbol_ids":["StringVPrintfWorkerW"]}

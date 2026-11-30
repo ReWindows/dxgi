@@ -4,7 +4,7 @@
 {"@id":"?AddUse@?$unique_usecntptr@UIDXGIResource@@@@AEAAXPEAUIDXGIResource@@@Z","symbol_ids":["?AddUse@?$unique_usecntptr@UIDXGIResource@@@@AEAAXPEAUIDXGIResource@@@Z"]}
 {"@id":"?GetEvictionPriority@CD3D12Resource@@UEAAJPEAI@Z","symbol_ids":["?GetEvictionPriority@CD3D12Resource@@UEAAJPEAI@Z"]}
 {"@id":"?Present@CD3D12Device@@UEAAJPEBUDXGI_PRESENTSURFACE@@IPEAUIDXGIResource@@PEAXIIPEAI@Z","symbol_ids":["?Present@CD3D12Device@@UEAAJPEBUDXGI_PRESENTSURFACE@@IPEAUIDXGIResource@@PEAXIIPEAI@Z"]}
-{"@id":"?QueryMaximizedWindowedFullscreen@CModule@@AEAAXXZ","symbol_ids":["?QueryMaximizedWindowedFullscreen@CModule@@AEAAXXZ","CModule::QueryMaximizedWindowedFullscreen"]}
+{"@id":"?QueryMaximizedWindowedFullscreen@CModule@@AEAAXXZ","symbol_ids":["?QueryMaximizedWindowedFullscreen@CModule@@AEAAXXZ"]}
 {"@id":"?UpdateHDRConvertCB@CHDRConverterDx12@@UEAAJ_NPEBUHDRConvertCb@@@Z","symbol_ids":["?UpdateHDRConvertCB@CHDRConverterDx12@@UEAAJ_NPEBUHDRConvertCb@@@Z"]}
 {"@id":"?_Reallocate@?$vector@V?$unique_ptr@VCRenderPassQuad@RenderPassDx12@@U?$default_delete@VCRenderPassQuad@RenderPassDx12@@@std@@@std@@V?$allocator@V?$unique_ptr@VCRenderPassQuad@RenderPassDx12@@U?$default_delete@VCRenderPassQuad@RenderPassDx12@@@std@@@std@@@2@@std@@IEAAX_K@Z","symbol_ids":["?_Reallocate@?$vector@V?$unique_ptr@VCRenderPassQuad@RenderPassDx12@@U?$default_delete@VCRenderPassQuad@RenderPassDx12@@@std@@@std@@V?$allocator@V?$unique_ptr@VCRenderPassQuad@RenderPassDx12@@U?$default_delete@VCRenderPassQuad@RenderPassDx12@@@std@@@std@@@2@@std@@IEAAX_K@Z"]}
 {"@id":"CreateDXGIFactory","symbol_ids":["CreateDXGIFactory"]}

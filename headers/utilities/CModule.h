@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 19 member(s).
+// Reconstructed from dxgi.dll by Windissect. 20 member(s).
 class CModule {
 public:
     // Category: Method | Source: PDB Internal
@@ -28,6 +28,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?InitWindowedSwapEffectUpgrade@CModule@@QEAAXXZ
     void InitWindowedSwapEffectUpgrade();
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?IsCASOForceDisabled@CModule@@QEBA_NXZ
+    bool IsCASOForceDisabled() const;
     // Category: Method | Source: PDB Internal
     // Symbol: ?MaximizedWindowedModeFullscreenEnabled@CModule@@QEBA_NAEBUSAdapterDesc@@_N@Z
     bool MaximizedWindowedModeFullscreenEnabled(SAdapterDesc const &, bool) const;

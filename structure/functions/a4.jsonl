@@ -5,6 +5,7 @@
 {"@id":"?QueryInterface@?$CComObject@VCDXGIFactory@@@ATL@@WLA@EAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@?$CComObject@VCDXGIFactory@@@ATL@@WLA@EAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?SetStretchSupported@CDXGIOutput@@QEBAX_N@Z","symbol_ids":["?SetStretchSupported@CDXGIOutput@@QEBAX_N@Z"]}
 {"@id":"`CD3D12Device::InitCommandList'::`1'::dtor$1","symbol_ids":["`CD3D12Device::InitCommandList'::`1'::dtor$1"]}
+{"@id":"`CD3D12Device::OpenSharedResource1Extended'::`1'::dtor$3","symbol_ids":["`CD3D12Device::OpenSharedResource1Extended'::`1'::dtor$3"]}
 {"@id":"`CDXGISwapChain::CreateHybridFSSurfaces'::`1'::dtor$1","symbol_ids":["`CDXGISwapChain::CreateHybridFSSurfaces'::`1'::dtor$1"]}
 {"@id":"`CLazyModule::DCompositionInfo::ConfigureRelativeSize'::`1'::dtor$0","symbol_ids":["`CLazyModule::DCompositionInfo::ConfigureRelativeSize'::`1'::dtor$0"]}
 {"@id":"`CModule::SDKLoadLibraryW'::`1'::dtor$0","symbol_ids":["`CModule::SDKLoadLibraryW'::`1'::dtor$0"]}
