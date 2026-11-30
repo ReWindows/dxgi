@@ -1,10 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":603344,"/size":352,"@id":"?EnumOutputByLuid@CDXGIFactory@@UEAAJU_LUID@@AEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37028,"/size":240,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_BufferUpgrades_DX12LDA@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27956,"/size":192,"@id":"?GetCurrentVariantState@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_PresentationEffects@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":670584,"/size":136,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_IdSwapChainUserModeSync@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":224120,"/size":64,"@id":"?ThrowFailure@@YAXJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28704,"/size":160,"@id":"?WilApiImpl_GetFeatureVariant@details@wil@@YAIIW4FEATURE_CHANGE_TIME@@PEAIPEAH2@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27628,"/size":72,"@id":"?__private_GetVariant@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_PresentationEffects@@@details@wil@@QEAA?AW4Variant_DXGI_PresentationEffects@@W4VariantReportingKind@3@_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":213536,"/size":3096,"@id":"DXGIReportAdapterConfiguration"}
-{"/cfg_edges":[],"/instructions":[],"/rva":235980,"/size":109,"@id":"GetSwapChainFromHwnd"}
-{"/cfg_edges":[],"/instructions":[],"/rva":441252,"/size":140,"@id":"McTemplateU0ppF6_EtwEventWriteTransfer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":597712,"/size":352,"@id":"?EnumOutputByLuid@CDXGIFactory@@UEAAJU_LUID@@AEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":663336,"/size":152,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_IdSwapChainUserModeSync@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138264,"/size":64,"@id":"?ThrowFailure@@YAXJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":251744,"/size":160,"@id":"?WilApiImpl_GetFeatureVariant@details@wil@@YAIIW4FEATURE_CHANGE_TIME@@PEAIPEAH2@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":104960,"/size":3096,"@id":"DXGIReportAdapterConfiguration"}
+{"/cfg_edges":[],"/instructions":[],"/rva":220252,"/size":109,"@id":"GetSwapChainFromHwnd"}
+{"/cfg_edges":[],"/instructions":[],"/rva":434780,"/size":140,"@id":"McTemplateU0ppF6_EtwEventWriteTransfer"}

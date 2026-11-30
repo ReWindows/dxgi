@@ -1,14 +1,14 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":149620,"/size":72,"@id":"??$_Allocate_manually_vector_aligned@U_Default_allocate_traits@std@@@std@@YAPEAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":357404,"/size":24,"@id":"??1?$lock_guard@Vmutex@std@@@std@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":107312,"/size":96,"@id":"?Combine@AutoHRGN@@QEAAHPEAUHRGN__@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":782928,"/size":288,"@id":"?Initialize@CSREffectDx12@@UEAAJAEBUDXGI_EFFECT_DATA_COMMON_IN@@AEAUDXGI_EFFECT_DATA_COMMON_OUT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":445992,"/size":40,"@id":"?Return_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":530224,"/size":56,"@id":"?Unmap@CSourceBitsExistingDXGISurface@@UEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":660160,"/size":64,"@id":"?UnregisterStereoStatusWinRTDisplayPropertiesCB@CDXGIFactory@@UEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":221920,"/size":304,"@id":"?WaitForFence@CD3D12Device@@UEAAJPEAUIDXGIFenceInternal@@_KI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":577180,"/size":64,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_AutoSR_2602@@@details@wil@@QEAA_NW4ReportingKind@3@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":448732,"/size":116,"@id":"SdbGetBinaryTagData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":470353,"/size":139,"@id":"__imp_load_GetWindowCompositionAttribute"}
-{"/cfg_edges":[],"/instructions":[],"/rva":832248,"/size":12,"@id":"`CDXGISwapChain::CreateBuffers'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":377168,"/size":46,"@id":"`dynamic initializer for 'g_DXGKernel''"}
-{"/cfg_edges":[],"/instructions":[],"/rva":829424,"/size":12,"@id":"memcmp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":171580,"/size":72,"@id":"??$_Allocate_manually_vector_aligned@U_Default_allocate_traits@std@@@std@@YAPEAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":350728,"/size":24,"@id":"??1?$lock_guard@Vmutex@std@@@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":80048,"/size":96,"@id":"?Combine@AutoHRGN@@QEAAHPEAUHRGN__@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":774368,"/size":288,"@id":"?Initialize@CSREffectDx12@@UEAAJAEBUDXGI_EFFECT_DATA_COMMON_IN@@AEAUDXGI_EFFECT_DATA_COMMON_OUT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":439012,"/size":40,"@id":"?Return_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":522176,"/size":56,"@id":"?Unmap@CSourceBitsExistingDXGISurface@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":652896,"/size":64,"@id":"?UnregisterStereoStatusWinRTDisplayPropertiesCB@CDXGIFactory@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":136064,"/size":304,"@id":"?WaitForFence@CD3D12Device@@UEAAJPEAUIDXGIFenceInternal@@_KI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":522232,"/size":64,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_AutoSR_2602@@@details@wil@@QEAA_NW4ReportingKind@3@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":441756,"/size":116,"@id":"SdbGetBinaryTagData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":463377,"/size":139,"@id":"__imp_load_GetWindowCompositionAttribute"}
+{"/cfg_edges":[],"/instructions":[],"/rva":825513,"/size":12,"@id":"`CDXGISwapChain::CreateBuffers'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":369856,"/size":46,"@id":"`dynamic initializer for 'g_DXGKernel''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":820688,"/size":12,"@id":"memcmp"}

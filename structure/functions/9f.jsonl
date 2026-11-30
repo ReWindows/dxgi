@@ -4,7 +4,6 @@
 {"@id":"??_ECSREffectImpl@@UEAAPEAXI@Z","symbol_ids":["??_ECSREffectImpl@@UEAAPEAXI@Z","??_GCSREffectImpl@@UEAAPEAXI@Z"]}
 {"@id":"?CleanupThread@?$ThreadAffinitizedWorkerThread@W4MUTEX_COMMANDS@@@@IEAAXXZ","symbol_ids":["?CleanupThread@?$ThreadAffinitizedWorkerThread@W4MUTEX_COMMANDS@@@@IEAAXXZ"]}
 {"@id":"?GetColorSpace@CDXGISwapChain@@UEAA?AW4DXGI_MULTIPLANE_OVERLAY_YCbCr_FLAGS@@XZ","symbol_ids":["?GetColorSpace@CDXGISwapChain@@UEAA?AW4DXGI_MULTIPLANE_OVERLAY_YCbCr_FLAGS@@XZ"]}
-{"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_BufferUpgrades_DX12LDA@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_BufferUpgrades_DX12LDA@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
 {"@id":"?GetPrimaryVidPnSourceId@CDXGIBaseAdapter@@UEAAIXZ","symbol_ids":["?GetPrimaryVidPnSourceId@CDXGIBaseAdapter@@UEAAIXZ"]}
 {"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WJA@EAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WJA@EAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Ten2Loc@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Ten2Loc@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}

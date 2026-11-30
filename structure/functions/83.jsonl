@@ -6,7 +6,6 @@
 {"@id":"??_ECSourceBits@@UEAAPEAXI@Z","symbol_ids":["??_ECSourceBits@@UEAAPEAXI@Z","??_GCSourceBits@@UEAAPEAXI@Z"]}
 {"@id":"??_M@YAXPEAX_K1P6AX0@Z@Z","symbol_ids":["??_M@YAXPEAX_K1P6AX0@Z@Z"]}
 {"@id":"?AttachHelper@@YAJPEBD0PEAPEAXPEAX@Z","symbol_ids":["?AttachHelper@@YAJPEBD0PEAPEAXPEAX@Z"]}
-{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_BufferUpgrades@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_BufferUpgrades@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
 {"@id":"?SetPresentDuration@CDXGISwapChain@@UEAAJI@Z","symbol_ids":["?SetPresentDuration@CDXGISwapChain@@UEAAJI@Z"]}
 {"@id":"?SupportsDeferredWait@EffectsInfo@CDXGISwapChain@@QEAA_NXZ","symbol_ids":["?SupportsDeferredWait@EffectsInfo@CDXGISwapChain@@QEAA_NXZ"]}
 {"@id":"InitOnceGetStringTableOffset","symbol_ids":["InitOnceGetStringTableOffset"]}

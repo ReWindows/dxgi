@@ -1,12 +1,15 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 26 member(s).
+// Reconstructed from dxgi.dll by Windissect. 27 member(s).
 class CDXGITelemetryHelper {
 public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?LogCompatShimModeChangeInfo@CDXGITelemetryHelper@@QEAAXAEBUCompatShimModeChangeInfo@@@Z
     void LogCompatShimModeChangeInfo(CompatShimModeChangeInfo const &);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?LogCompatString@CDXGITelemetryHelper@@QEAAXPEBD@Z
+    void LogCompatString(char const *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?LogCreateSwapChainDDAEvent@CDXGITelemetryHelper@@QEAAXPEAVCDXGIAdapter@@PEAUIUnknown@@PEBUDXGI_SWAP_CHAIN_DESC1@@PEAPEAUIDXGISwapChainDWM1@@J@Z
     void LogCreateSwapChainDDAEvent(CDXGIAdapter *, IUnknown *, DXGI_SWAP_CHAIN_DESC1const *, IDXGISwapChainDWM1* *, long);

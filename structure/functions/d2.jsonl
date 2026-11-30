@@ -15,3 +15,4 @@
 {"@id":"`ATL::CComObject<CDXGIOutputDuplication>::CreateInstance'::`1'::catch$2","symbol_ids":["`ATL::CComObject<CDXGIOutputDuplication>::CreateInstance'::`1'::catch$2"]}
 {"@id":"`CDXGISwapChain::CreateEffectsD3D12DeviceAndQueue'::`1'::dtor$11","symbol_ids":["`CDXGISwapChain::CreateEffectsD3D12DeviceAndQueue'::`1'::dtor$11","`CDXGISwapChain::CreateProxyFlipHelper'::`1'::dtor$1","`CDXGISwapChain::PresentFullscreenFlip'::`1'::dtor$0"]}
 {"@id":"`CDXGISwapChain::EffectsInfo::EffectsInfo'::`1'::dtor$0","symbol_ids":["`CDXGISwapChain::EffectsInfo::EffectsInfo'::`1'::dtor$0"]}
+{"@id":"wil::details::lambda_call<<lambda_1028541a4df2e7c7c5bd43875c6ad6b3> >::~lambda_call<<lambda_1028541a4df2e7c7c5bd43875c6ad6b3> >","symbol_ids":["wil::details::lambda_call<<lambda_1028541a4df2e7c7c5bd43875c6ad6b3> >::~lambda_call<<lambda_1028541a4df2e7c7c5bd43875c6ad6b3> >"]}

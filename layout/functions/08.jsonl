@@ -1,15 +1,16 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":314088,"/size":40,"@id":"??$?RUSGuid@@@?$_Uhash_compare@USGuid@@V?$hash@USGuid@@@std@@U?$equal_to@USGuid@@@3@@std@@QEBA_KAEBUSGuid@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":398952,"/size":12,"@id":"??1CRegistryWatcher@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":663856,"/size":64,"@id":"?Abandon@CDXGIIndirectSwapChain@@UEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":683184,"/size":16,"@id":"?GetEvictionPriority@CD3D12Resource@@UEAAJPEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":690832,"/size":80,"@id":"?My_GetDC@@YAPEAUHDC__@@PEAUHWND__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":684224,"/size":76,"@id":"?Present@CD3D12Device@@UEAAJPEBUDXGI_PRESENTSURFACE@@IPEAUIDXGIResource@@PEAXIIPEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":166812,"/size":1076,"@id":"?QueryMaximizedWindowedFullscreen@CModule@@AEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":737408,"/size":128,"@id":"?UpdateHDRConvertCB@CHDRConverterDx12@@UEAAJ_NPEBUHDRConvertCb@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":228100,"/size":300,"@id":"?_InternalQueryInterface@CDXGIOutput@@QEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":327472,"/size":108,"@id":"CreateDXGIFactory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":388472,"/size":240,"@id":"McTemplateU0pqqqqqqqq_EtwEventWriteTransfer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":717344,"/size":188,"@id":"SdbReadBinaryTag"}
-{"/cfg_edges":[],"/instructions":[],"/rva":454956,"/size":104,"@id":"_vsnwprintf"}
-{"/cfg_edges":[],"/instructions":[],"/rva":831489,"/size":12,"@id":"`AdapterEnumWnfCallback'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":211168,"/size":172,"@id":"std::remove_if<std::_Vector_iterator<std::_Vector_val<std::_Simple_types<CDXGIEnumeratedMode> > >,<lambda_bec204ad8990658612c367a265bb9869> >"}
+{"/cfg_edges":[],"/instructions":[],"/rva":309996,"/size":52,"@id":"??$?RUSGuid@@@?$_Uhash_compare@USGuid@@V?$hash@USGuid@@@std@@U?$equal_to@USGuid@@@3@@std@@QEBA_KAEBUSGuid@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":388568,"/size":12,"@id":"??1CRegistryWatcher@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":656592,"/size":64,"@id":"?Abandon@CDXGIIndirectSwapChain@@UEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":676112,"/size":16,"@id":"?GetEvictionPriority@CD3D12Resource@@UEAAJPEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":683744,"/size":80,"@id":"?My_GetDC@@YAPEAUHDC__@@PEAUHWND__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":677152,"/size":76,"@id":"?Present@CD3D12Device@@UEAAJPEBUDXGI_PRESENTSURFACE@@IPEAUIDXGIResource@@PEAXIIPEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":411080,"/size":1176,"@id":"?QueryMaximizedWindowedFullscreen@CModule@@AEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":559532,"/size":76,"@id":"?ReapplyLaunchMode@CModule@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":730400,"/size":128,"@id":"?UpdateHDRConvertCB@CHDRConverterDx12@@UEAAJ_NPEBUHDRConvertCb@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210900,"/size":300,"@id":"?_InternalQueryInterface@CDXGIOutput@@QEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":317904,"/size":108,"@id":"CreateDXGIFactory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":379416,"/size":240,"@id":"McTemplateU0pqqqqqqqq_EtwEventWriteTransfer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":710336,"/size":188,"@id":"SdbReadBinaryTag"}
+{"/cfg_edges":[],"/instructions":[],"/rva":447980,"/size":104,"@id":"_vsnwprintf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":825897,"/size":12,"@id":"`AdapterEnumWnfCallback'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":102592,"/size":172,"@id":"std::remove_if<std::_Vector_iterator<std::_Vector_val<std::_Simple_types<CDXGIEnumeratedMode> > >,<lambda_bec204ad8990658612c367a265bb9869> >"}

@@ -1,17 +1,17 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":477796,"/size":116,"@id":"??$WriteResultString@PEBD@details@wil@@YAPEAEPEAE0PEBDPEAPEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":152340,"/size":164,"@id":"??0?$CComObject@VCDXGIAdapter@@@ATL@@QEAA@PEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":480036,"/size":44,"@id":"??_G?$pair@$$CB_KUapartment_variable_storage@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@std@@QEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":552428,"/size":304,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_AutoSR_v2@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":610928,"/size":16,"@id":"?GetLogicalSurfaceHandle@CDXGISwapChain@@WBA@EAAJPEA_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":94592,"/size":704,"@id":"?MaximizedWindowedModeFullscreenEnabled@@YA_NAEBUSAdapterDesc@@PEAVCDXGIFactory@@PEBU_LUID@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":615600,"/size":32,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WIA@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":443356,"/size":148,"@id":"?ReportJournal@CModule@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":17968,"/size":112,"@id":"?UnregisterAdaptersChangedEvent@CDXGIFactory@@UEAAJK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":709912,"/size":260,"@id":"SdbReleaseDatabase"}
-{"/cfg_edges":[],"/instructions":[],"/rva":713832,"/size":928,"@id":"SdbResolveDatabaseEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":441632,"/size":132,"@id":"SdbpGetBinaryRuntimePlatform"}
-{"/cfg_edges":[],"/instructions":[],"/rva":469918,"/size":139,"@id":"__imp_load_CloseClipboard"}
-{"/cfg_edges":[],"/instructions":[],"/rva":850847,"/size":47,"@id":"`CD3D12Device::Flush'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":838543,"/size":12,"@id":"`CDXGISwapChain::GetContainingOutputImpl'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":845733,"/size":12,"@id":"`CLazyModule::DCompositionInfo::EnsureSprite'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":847867,"/size":12,"@id":"`std::_Hash<std::_Umap_traits<unsigned __int64,wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::apartment_variable_storage,std::_Uhash_compare<unsigned __int64,std::hash<unsigned __int64>,std::equal_to<unsigned __int64> >,std::allocator<std::pair<unsigned __int64 const ,wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::apartment_variable_storage> >,0> >::emplace<std::pair<unsigned __int64 const ,wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::apartment_variable_storage> >'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":470820,"/size":116,"@id":"??$WriteResultString@PEBD@details@wil@@YAPEAEPEAE0PEBDPEAPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174292,"/size":164,"@id":"??0?$CComObject@VCDXGIAdapter@@@ATL@@QEAA@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":473060,"/size":44,"@id":"??_G?$pair@$$CB_KUapartment_variable_storage@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@std@@QEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":544668,"/size":308,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_AutoSR_v2@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":605344,"/size":16,"@id":"?GetLogicalSurfaceHandle@CDXGISwapChain@@WBA@EAAJPEA_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":67328,"/size":704,"@id":"?MaximizedWindowedModeFullscreenEnabled@@YA_NAEBUSAdapterDesc@@PEAVCDXGIFactory@@PEBU_LUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":610016,"/size":32,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WIA@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":436748,"/size":148,"@id":"?ReportJournal@CModule@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":123088,"/size":112,"@id":"?UnregisterAdaptersChangedEvent@CDXGIFactory@@UEAAJK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":702908,"/size":260,"@id":"SdbReleaseDatabase"}
+{"/cfg_edges":[],"/instructions":[],"/rva":706828,"/size":928,"@id":"SdbResolveDatabaseEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":435024,"/size":132,"@id":"SdbpGetBinaryRuntimePlatform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":462942,"/size":139,"@id":"__imp_load_CloseClipboard"}
+{"/cfg_edges":[],"/instructions":[],"/rva":842148,"/size":47,"@id":"`CD3D12Device::Flush'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":821516,"/size":12,"@id":"`CDXGISwapChain::GetContainingOutputImpl'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":836949,"/size":12,"@id":"`CLazyModule::DCompositionInfo::EnsureSprite'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":839168,"/size":12,"@id":"`std::_Hash<std::_Umap_traits<unsigned __int64,wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::apartment_variable_storage,std::_Uhash_compare<unsigned __int64,std::hash<unsigned __int64>,std::equal_to<unsigned __int64> >,std::allocator<std::pair<unsigned __int64 const ,wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::apartment_variable_storage> >,0> >::emplace<std::pair<unsigned __int64 const ,wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::apartment_variable_storage> >'::`1'::dtor$1"}

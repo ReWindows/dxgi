@@ -7,7 +7,6 @@
 {"@id":"??1slim_lock_guard@winrt@@QEAA@XZ","symbol_ids":["??1slim_lock_guard@winrt@@QEAA@XZ"]}
 {"@id":"?CloseHandle@details@wil@@YAXPEAX@Z","symbol_ids":["?CloseHandle@details@wil@@YAXPEAX@Z"]}
 {"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_TestGateImp@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_TestGateImp@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
-{"@id":"?GetModuleInfo@@YA_NPEADPEA_K1@Z","symbol_ids":["?GetModuleInfo@@YA_NPEADPEA_K1@Z"]}
 {"@id":"?Read@UsageIndexProperty@details_abi@wil@@QEAA_NAEAPEAEPEAE@Z","symbol_ids":["?Read@UsageIndexProperty@details_abi@wil@@QEAA_NAEAPEAEPEAE@Z"]}
 {"@id":"?Release@?$CComObject@VCDXGIAdapter@@@ATL@@WIA@EAAKXZ","symbol_ids":["?Release@?$CComObject@VCDXGIAdapter@@@ATL@@WIA@EAAKXZ"]}
 {"@id":"?WilApiImpl_RecordFeatureUsage@details@wil@@YAXIIIPEBD@Z","symbol_ids":["?WilApiImpl_RecordFeatureUsage@details@wil@@YAXIIIPEBD@Z"]}

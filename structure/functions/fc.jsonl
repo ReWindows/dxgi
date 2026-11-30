@@ -15,7 +15,7 @@
 {"@id":"TrySubmitThreadpoolCallback","symbol_ids":["TrySubmitThreadpoolCallback","WINRT_IMPL_TrySubmitThreadpoolCallback"]}
 {"@id":"__imp_load_GetPackagesByPackageFamily","symbol_ids":["__imp_load_GetPackagesByPackageFamily"]}
 {"@id":"`<lambda_5ba781288c6404e3e8a0f12cc20d39a7>::operator()'::`1'::dtor$1","symbol_ids":["`<lambda_5ba781288c6404e3e8a0f12cc20d39a7>::operator()'::`1'::dtor$1"]}
-{"@id":"`CDXGIAdapter::RegisterVideoMemoryBudgetChangeNotificationEvent'::`1'::dtor$0","symbol_ids":["`CDXGIAdapter::RegisterVideoMemoryBudgetChangeNotificationEvent'::`1'::dtor$0","`CDXGIFactory::TryCreateWatchdogThread'::`1'::dtor$0","`CDXGIOutput::ReleaseOwnershipImpl'::`1'::dtor$2","`GetAppCompatString'::`1'::dtor$0"]}
+{"@id":"`CDXGIAdapter::RegisterVideoMemoryBudgetChangeNotificationEvent'::`1'::dtor$0","symbol_ids":["`CDXGIAdapter::RegisterVideoMemoryBudgetChangeNotificationEvent'::`1'::dtor$0","`CDXGIFactory::TryCreateWatchdogThread'::`1'::dtor$0","`CDXGIOutput::ReleaseOwnershipImpl'::`1'::dtor$2"]}
 {"@id":"`CDXGIIndirectSwapChain::AddBuffer'::`1'::catch$5","symbol_ids":["`CDXGIIndirectSwapChain::AddBuffer'::`1'::catch$5"]}
 {"@id":"`CUseCountedObject<CD3D12Fence>::CUseCountedObject<CD3D12Fence>'::`1'::dtor$0","symbol_ids":["`CUseCountedObject<CD3D12Fence>::CUseCountedObject<CD3D12Fence>'::`1'::dtor$0"]}
 {"@id":"`std::vector<SOutputDesc,std::allocator<SOutputDesc> >::_Emplace_reallocate<SOutputDesc>'::`1'::catch$0","symbol_ids":["`std::vector<SOutputDesc,std::allocator<SOutputDesc> >::_Emplace_reallocate<SOutputDesc>'::`1'::catch$0"]}

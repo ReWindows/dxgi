@@ -9,6 +9,7 @@
 {"@id":"??4?$com_ptr@UIRestrictedErrorInfo@impl@winrt@@@winrt@@QEAAAEAU01@$$QEAU01@@Z","symbol_ids":["??4?$com_ptr@UIRestrictedErrorInfo@impl@winrt@@@winrt@@QEAAAEAU01@$$QEAU01@@Z","??4IUnknown@Foundation@Windows@winrt@@QEAAAEAU0123@$$QEAU0123@@Z"]}
 {"@id":"?Acquire@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@SAJPEBDPEAPEAV123@@Z","symbol_ids":["?Acquire@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@SAJPEBDPEAPEAV123@@Z"]}
 {"@id":"?Copy0F78@CDetourDis@@IEAAPEAEPEBUCOPYENTRY@1@PEAE1@Z","symbol_ids":["?Copy0F78@CDetourDis@@IEAAPEAEPEBUCOPYENTRY@1@PEAE1@Z"]}
+{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_TestUex12@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_TestUex12@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
 {"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_IdSwapChainUserModeSync@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_IdSwapChainUserModeSync@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
 {"@id":"?GetDisplayModeList@CDXGIOutput@@UEAAJW4DXGI_FORMAT@@IPEAIPEAUDXGI_MODE_DESC@@@Z","symbol_ids":["?GetDisplayModeList@CDXGIOutput@@UEAAJW4DXGI_FORMAT@@IPEAIPEAUDXGI_MODE_DESC@@@Z"]}
 {"@id":"?IsDWMPlane@CDXGISwapChain@@AEBA_NI@Z","symbol_ids":["?IsDWMPlane@CDXGISwapChain@@AEBA_NI@Z"]}
@@ -17,7 +18,6 @@
 {"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WII@EAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WII@EAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_GatePerf@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_GatePerf@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"?_Tidy@?$_Func_class@X$$V@std@@IEAAXXZ","symbol_ids":["?_Tidy@?$_Func_class@X$$V@std@@IEAAXXZ"]}
-{"@id":"?__private_GetVariant@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_SwapEffectUpgradeCompatTracking@@@details@wil@@QEAA?AW4Variant_DXGI_SwapEffectUpgradeCompatTracking@@W4VariantReportingKind@3@_N@Z","symbol_ids":["?__private_GetVariant@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_SwapEffectUpgradeCompatTracking@@@details@wil@@QEAA?AW4Variant_DXGI_SwapEffectUpgradeCompatTracking@@W4VariantReportingKind@3@_N@Z"]}
 {"@id":"?write_string_bytes@output_archive@tson@@AEAAX_KPEAX0@Z","symbol_ids":["?write_string_bytes@output_archive@tson@@AEAAX_KPEAX0@Z"]}
 {"@id":"RtlUnicodeStringValidateWorker","symbol_ids":["RtlUnicodeStringValidateWorker"]}
 {"@id":"SdbpCheckMatchingTextEntry","symbol_ids":["SdbpCheckMatchingTextEntry"]}

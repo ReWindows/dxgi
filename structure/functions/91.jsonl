@@ -8,7 +8,6 @@
 {"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_Future@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_Future@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
 {"@id":"?InitializeSwapChainDeviceState@CDXGISwapChain@@QEAAXXZ","symbol_ids":["?InitializeSwapChainDeviceState@CDXGISwapChain@@QEAAXXZ"]}
 {"@id":"?RectCoversResource@@YA_NAEBUtagRECT@@AEBUD3D12_RESOURCE_DESC@@H@Z","symbol_ids":["?RectCoversResource@@YA_NAEBUtagRECT@@AEBUD3D12_RESOURCE_DESC@@H@Z"]}
-{"@id":"?__private_IsEnabledPreCheck@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_CDSVirtualMode@@@details@wil@@QEAA_NXZ","symbol_ids":["?__private_IsEnabledPreCheck@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_CDSVirtualMode@@@details@wil@@QEAA_NXZ"]}
 {"@id":"?current_exception@std@@YA?AVexception_ptr@1@XZ","symbol_ids":["?current_exception@std@@YA?AVexception_ptr@1@XZ"]}
 {"@id":"?toFloat32_AsUINT32Bits@float16@@QEBAIXZ","symbol_ids":["?toFloat32_AsUINT32Bits@float16@@QEBAIXZ"]}
 {"@id":"__imp_load_AttachThreadInput","symbol_ids":["__imp_load_AttachThreadInput"]}

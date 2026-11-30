@@ -5,7 +5,6 @@
 {"@id":"??1?$vector@GV?$allocator@G@std@@@std@@QEAA@XZ","symbol_ids":["??1?$vector@GV?$allocator@G@std@@@std@@QEAA@XZ"]}
 {"@id":"?AddRef@?$implements@UApartmentObserver@?1??ensure_current_apartment_variables@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@QEAAPEAUapartment_variable_storage@345@XZ@UIApartmentShutdown@@@winrt@@UEAAKXZ","symbol_ids":["?AddRef@?$implements@UApartmentObserver@?1??ensure_current_apartment_variables@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@QEAAPEAUapartment_variable_storage@345@XZ@UIApartmentShutdown@@@winrt@@UEAAKXZ"]}
 {"@id":"?EnsureChildDevice@CD3D12Device@@UEAAJPEAUIDXGIAdapter@@W4DXGI_INTERNAL_CHILD_DEVICE_TYPE@@@Z","symbol_ids":["?EnsureChildDevice@CD3D12Device@@UEAAJPEAUIDXGIAdapter@@W4DXGI_INTERNAL_CHILD_DEVICE_TYPE@@@Z"]}
-{"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_WindowedSwapEffectUpgradeToggle@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_WindowedSwapEffectUpgradeToggle@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
 {"@id":"?GetRequiredIndirectDisplayUsage@CDXGISwapChain@@QEBAIXZ","symbol_ids":["?GetRequiredIndirectDisplayUsage@CDXGISwapChain@@QEBAIXZ"]}
 {"@id":"?QueryInterface@CHDRConverter@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@CHDRConverter@@UEAAJAEBU_GUID@@PEAPEAX@Z","?QueryInterface@CSREffect@@UEAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?Release@?$CComObject@VCDXGIOutput@@@ATL@@W7EAAKXZ","symbol_ids":["?Release@?$CComObject@VCDXGIOutput@@@ATL@@W7EAAKXZ"]}
@@ -18,4 +17,3 @@
 {"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::catch$18","symbol_ids":["`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::catch$18"]}
 {"@id":"`wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::get_or_create<winrt::Windows::Devices::Display::Internal::DisplayMuxAppPreference>'::`1'::dtor$1","symbol_ids":["`wil::details::apartment_variable_base<1,wil::apartment_variable_platform>::get_or_create<winrt::Windows::Devices::Display::Internal::DisplayMuxAppPreference>'::`1'::dtor$1"]}
 {"@id":"detour_alloc_region_from_lo","symbol_ids":["detour_alloc_region_from_lo"]}
-{"@id":"wil::details::lambda_call<<lambda_0daaf17215a085b86011e430352821c6> >::~lambda_call<<lambda_0daaf17215a085b86011e430352821c6> >","symbol_ids":["wil::details::lambda_call<<lambda_0daaf17215a085b86011e430352821c6> >::~lambda_call<<lambda_0daaf17215a085b86011e430352821c6> >"]}

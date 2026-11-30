@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 60 member(s).
+// Reconstructed from dxgi.dll by Windissect. 64 member(s).
 class CModule {
 public:
     class DetourInfo;
@@ -50,6 +50,9 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetEffectsConfig@CModule@@QEAA?AUDXGI_EFFECT_CONFIG@@XZ
     DXGI_EFFECT_CONFIG GetEffectsConfig();
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?GetSRExtProps@CModule@@QEAA?AUDIRECTSR_EXT_PROPS@@XZ
+    DIRECTSR_EXT_PROPS GetSRExtProps();
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetUsersAppGPUPreference@CModule@@SA?AW4DXGI_GPU_PREFERENCE@@XZ
     static int GetUsersAppGPUPreference();
@@ -114,6 +117,9 @@ public:
     // Symbol: ?IsStartInPassthroughEnabled@CModule@@QEAA_NW4DXGI_EFFECT_TYPE@@@Z
     bool IsStartInPassthroughEnabled(int);
     // Category: Accessor | Source: PDB Internal
+    // Symbol: ?IsUwpApp@CModule@@QEAA_NXZ
+    bool IsUwpApp();
+    // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsWindowedSwapEffectUpgradeRequired@CModule@@QEAA_NXZ
     bool IsWindowedSwapEffectUpgradeRequired();
     // Category: Method | Source: PDB Internal
@@ -122,6 +128,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?MaximizedWindowedSwapEffectTransition@CModule@@QEBA_NAEBUSAdapterDesc@@@Z
     bool MaximizedWindowedSwapEffectTransition(SAdapterDesc const &) const;
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?ReapplyLaunchMode@CModule@@QEAAJXZ
+    long ReapplyLaunchMode();
     // Category: Method | Source: PDB Internal
     // Symbol: ?RecordJournalImpl@CModule@@QEAAXIPEBD_N@Z
     void RecordJournalImpl(unsigned int, char const *, bool);
@@ -180,6 +189,9 @@ private:
     // Category: Method | Source: PDB Internal
     // Symbol: ?CompatShimExists@CModule@@AEAA_NPEBD@Z
     bool CompatShimExists(char const *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?CompatShimLoggingEnabled@CModule@@AEAA_NXZ
+    bool CompatShimLoggingEnabled();
     // Category: Method | Source: PDB Internal
     // Symbol: ?QueryMaximizedWindowedFullscreen@CModule@@AEAAXXZ
     void QueryMaximizedWindowedFullscreen();

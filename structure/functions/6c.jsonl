@@ -9,7 +9,6 @@
 {"@id":"?GetWindowAssociation@CDXGIFactory@@UEAAJPEAPEAUHWND__@@@Z","symbol_ids":["?GetWindowAssociation@CDXGIFactory@@UEAAJPEAPEAUHWND__@@@Z"]}
 {"@id":"?IsDriverVersionInBlockListVersionString@CDriverBlockList@@AEBA_N_KPEBG@Z","symbol_ids":["?IsDriverVersionInBlockListVersionString@CDriverBlockList@@AEBA_N_KPEBG@Z"]}
 {"@id":"?IsIndirectDisplay@CDXGISwapChain@@QEBA_NXZ","symbol_ids":["?IsIndirectDisplay@CDXGISwapChain@@QEBA_NXZ"]}
-{"@id":"?OpenAppRegKey@@YAPEAUHKEY__@@PEBD@Z","symbol_ids":["?OpenAppRegKey@@YAPEAUHKEY__@@PEBD@Z"]}
 {"@id":"?QueryInterface@?$CComObject@VCDXGIFactory@@@ATL@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@?$CComObject@VCDXGIFactory@@@ATL@@UEAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@W7EAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@W7EAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"]}

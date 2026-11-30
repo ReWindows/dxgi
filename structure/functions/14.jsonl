@@ -17,4 +17,4 @@
 {"@id":"__stdio_common_vsprintf_s","symbol_ids":["__stdio_common_vsprintf_s","_o___stdio_common_vsprintf_s"]}
 {"@id":"`CD3D12Device::CreateSurfaceInternalExtended'::`1'::dtor$0","symbol_ids":["`CD3D12Device::CreateSurfaceInternalExtended'::`1'::dtor$0"]}
 {"@id":"`CDXGIFactory::ApplicationPresentationModeImpl'::`1'::catch$3","symbol_ids":["`CDXGIFactory::ApplicationPresentationModeImpl'::`1'::catch$3"]}
-{"@id":"`CDXGISwapChain::InitializeSwapChainBuffers'::`1'::dtor$0","symbol_ids":["`CDXGISwapChain::InitializeSwapChainBuffers'::`1'::dtor$0","`CDXGISwapChain::InitializeSwapChainDeviceState'::`1'::dtor$0"]}
+{"@id":"`CDXGISwapChain::InitializeSwapChainBuffers'::`1'::dtor$0","symbol_ids":["`CDXGISwapChain::InitializeSwapChainBuffers'::`1'::dtor$0","`CDXGISwapChain::InitializeSwapChainDeviceState'::`1'::dtor$0","`CDXGISwapChain::PresentImpl'::`1'::dtor$0"]}
