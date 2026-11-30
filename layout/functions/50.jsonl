@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":348448,"/size":268,"@id":"?GetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput6@@@@UEAAJAEBU_GUID@@PEAIPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":347792,"/size":268,"@id":"?GetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIOutput6@@@@UEAAJAEBU_GUID@@PEAIPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":113508,"/size":24,"@id":"?IsGameConfigStoreApplication@@YA_NUDxgGameConfig@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":451280,"/size":48,"@id":"?SetPrivateDataInterface@CDXGIFactory@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":424848,"/size":112,"@id":"DXGIGetDebugInterface1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":450624,"/size":48,"@id":"?SetPrivateDataInterface@CDXGIFactory@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":424192,"/size":112,"@id":"DXGIGetDebugInterface1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":21576,"/size":124,"@id":"RtlFileMapFree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":200800,"/size":12,"@id":"`CAdjustEnumForHybrid<CDXGIFactoryWrapper>::AdjustEnumForHybrid'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":390788,"/size":12,"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$5"}
-{"/cfg_edges":[],"/instructions":[],"/rva":205723,"/size":30,"@id":"`CLazyModule::InsertSwapChain'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":210512,"/size":12,"@id":"`dynamic atexit destructor for 'g_Module''"}
-{"/cfg_edges":[],"/instructions":[],"/rva":453198,"/size":32,"@id":"`std::vector<GpuPreferenceAdapterInfo,std::allocator<GpuPreferenceAdapterInfo> >::_Reallocate'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200192,"/size":12,"@id":"`CAdjustEnumForHybrid<CDXGIFactoryWrapper>::AdjustEnumForHybrid'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":390132,"/size":12,"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205115,"/size":30,"@id":"`CLazyModule::InsertSwapChain'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209904,"/size":12,"@id":"`dynamic atexit destructor for 'g_Module''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":452542,"/size":32,"@id":"`std::vector<GpuPreferenceAdapterInfo,std::allocator<GpuPreferenceAdapterInfo> >::_Reallocate'::`1'::catch$0"}

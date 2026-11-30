@@ -1,5 +1,4 @@
 {"@id":"?EnumAdapterByGpuPreference@CDXGIFactory@@UEAAJIW4DXGI_GPU_PREFERENCE@@AEBU_GUID@@PEAPEAX@Z","symbol_ids":["?EnumAdapterByGpuPreference@CDXGIFactory@@UEAAJIW4DXGI_GPU_PREFERENCE@@AEBU_GUID@@PEAPEAX@Z"]}
-{"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_AutoHDRHybridRender@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_AutoHDRHybridRender@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
 {"@id":"?GetPrivateData@CD3D12Resource@@W7EAAJAEBU_GUID@@PEAIPEAX@Z","symbol_ids":["?GetPrivateData@CD3D12Resource@@W7EAAJAEBU_GUID@@PEAIPEAX@Z"]}
 {"@id":"?InsertImplicitSync@CD3D12Device@@UEAAJXZ","symbol_ids":["?InsertImplicitSync@CD3D12Device@@UEAAJXZ"]}
 {"@id":"?IsMaximizedWindowedSwapEffectTransitionEnabled@CDXGISwapChain@@QEBA_NXZ","symbol_ids":["?IsMaximizedWindowedSwapEffectTransitionEnabled@CDXGISwapChain@@QEBA_NXZ","CDXGISwapChain::IsMaximizedWindowedSwapEffectTransitionEnabled"]}

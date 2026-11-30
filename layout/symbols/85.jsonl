@@ -1,11 +1,11 @@
-{"/rva":356540,"/size":148,"/vaddr":6442807484,"@id":"??$StretchScanline@$09$0FF@@@YAXPEAEII0II@Z"}
-{"/rva":573272,"/size":48,"/vaddr":6443024216,"@id":"??1SyncLockExclusive@Details@Wrappers@WRL@Microsoft@@QEAA@XZ"}
-{"/rva":374180,"/size":20,"/vaddr":6442825124,"@id":"??A?$vector@UDISPLAYCONFIG_PATH_INFO@@V?$allocator@UDISPLAYCONFIG_PATH_INFO@@@std@@@std@@QEAAAEAUDISPLAYCONFIG_PATH_INFO@@_K@Z"}
+{"/rva":355884,"/size":148,"/vaddr":6442806828,"@id":"??$StretchScanline@$09$0FF@@@YAXPEAEII0II@Z"}
+{"/rva":572600,"/size":48,"/vaddr":6443023544,"@id":"??1SyncLockExclusive@Details@Wrappers@WRL@Microsoft@@QEAA@XZ"}
+{"/rva":373524,"/size":20,"/vaddr":6442824468,"@id":"??A?$vector@UDISPLAYCONFIG_PATH_INFO@@V?$allocator@UDISPLAYCONFIG_PATH_INFO@@@std@@@std@@QEAAAEAUDISPLAYCONFIG_PATH_INFO@@_K@Z"}
 {"/rva":659688,"/size":0,"/vaddr":6443110632,"@id":"??_7?$CUseCountedObject@VCD3D12Resource@@@@6BIDXGIResource1@@@"}
 {"/rva":671392,"/size":0,"/vaddr":6443122336,"@id":"??_C@_0CC@GPOPDIOA@WindowedSwapEffectUpgradeOverri@"}
 {"/rva":722968,"/size":0,"/vaddr":6443173912,"@id":"??_C@_0CM@KNENAJOM@Failed?5to?5find?5Attribute?5to?5use@"}
 {"/rva":682712,"/size":0,"/vaddr":6443133656,"@id":"??_C@_1CK@CBPMMHFK@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAm?$AAf?$AA?9?$AAp?$AAa?$AAl?$AA?9?$AAl@"}
-{"/rva":191488,"/size":0,"/vaddr":6442642432,"@id":"?AddRef@?$CComObject@VCDXGIAdapter@@@ATL@@W7EAAKXZ"}
+{"/rva":190880,"/size":0,"/vaddr":6442641824,"@id":"?AddRef@?$CComObject@VCDXGIAdapter@@@ATL@@W7EAAKXZ"}
 {"/rva":175632,"/size":0,"/vaddr":6442626576,"@id":"?GetFrontBufferRenderingCapability@CDXGISwapChain@@UEAA?AW4DXGI_FRONT_BUFFER_RENDERING_CAPABILITY@@XZ"}
 {"/rva":31816,"/size":0,"/vaddr":6442482760,"@id":"?Init@StereoModuleData@@QEAAXPEA_N0@Z"}
 {"/rva":29944,"/size":0,"/vaddr":6442480888,"@id":"?LogSetMaximumFrameLatency@CDXGITelemetryHelper@@QEAAXAEBU_LUID@@II@Z"}
@@ -19,7 +19,7 @@
 {"/rva":880784,"/size":0,"/vaddr":6443331728,"@id":"__imp_D3DKMTQueryVidPnExclusiveOwnership"}
 {"/rva":663512,"/size":0,"/vaddr":6443114456,"@id":"__imp___C_specific_handler"}
 {"/rva":186451,"/size":18,"/vaddr":6442637395,"@id":"__imp_load_OpenSCManagerA"}
-{"/procedure_size":12,"/rva":205532,"/size":12,"/vaddr":6442656476,"@id":"`CDXGIFactory::CreateSwapChainImpl'::`1'::dtor$1"}
-{"/procedure_size":12,"/rva":201245,"/size":12,"/vaddr":6442652189,"@id":"`CDXGIFactory::SampleAdapters'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":418475,"/size":12,"/vaddr":6442869419,"@id":"`CLazyModule::DCompositionInfo::UpdateComposition'::`1'::dtor$6"}
+{"/procedure_size":12,"/rva":204924,"/size":12,"/vaddr":6442655868,"@id":"`CDXGIFactory::CreateSwapChainImpl'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":200637,"/size":12,"/vaddr":6442651581,"@id":"`CDXGIFactory::SampleAdapters'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":417819,"/size":12,"/vaddr":6442868763,"@id":"`CLazyModule::DCompositionInfo::UpdateComposition'::`1'::dtor$6"}
 {"/rva":663072,"/size":0,"/vaddr":6443114016,"@id":"api-ms-win-core-sysinfo-l1-1-0_NULL_THUNK_DATA"}

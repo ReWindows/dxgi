@@ -2,9 +2,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":149964,"/size":100,"@id":"??1GameConfigStore@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":111152,"/size":88,"@id":"?GetAdapterLuid@CDXGIOutput@@QEBA?AU_LUID@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":158112,"/size":32,"@id":"?GetDDIHandle@CD3D12Resource@@UEAAJPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":506000,"/size":144,"@id":"?UnregisterVideoMemoryBudgetChangeNotification@CDXGIAdapter@@UEAAXK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":599436,"/size":100,"@id":"?_Reset@?$_Func_class@XU_Nil@std@@U12@U12@U12@U12@U12@U12@@std@@IEAAXAEBV12@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":560176,"/size":804,"@id":"SdbpGetRegistryMatchingAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":505328,"/size":144,"@id":"?UnregisterVideoMemoryBudgetChangeNotification@CDXGIAdapter@@UEAAXK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":598732,"/size":100,"@id":"?_Reset@?$_Func_class@XU_Nil@std@@U12@U12@U12@U12@U12@U12@@std@@IEAAXAEBV12@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":559504,"/size":804,"@id":"SdbpGetRegistryMatchingAttributes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":187025,"/size":139,"@id":"__imp_load_SetRestrictedErrorInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":383876,"/size":65,"@id":"`CDXGIOutput::DuplicateOutputInternal'::`1'::catch$4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":207076,"/size":12,"@id":"`CDXGISwapChain::InitializeSwapChainDeviceState'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":383220,"/size":65,"@id":"`CDXGIOutput::DuplicateOutputInternal'::`1'::catch$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206468,"/size":12,"@id":"`CDXGISwapChain::InitializeSwapChainDeviceState'::`1'::dtor$0"}

@@ -1,6 +1,6 @@
-{"/rva":357632,"/size":180,"/vaddr":6442808576,"@id":"??$StretchScanline@$0BI@$0FF@@@YAXPEAEII0II@Z"}
-{"/rva":358352,"/size":0,"/vaddr":6442809296,"@id":"??$StretchScanline@$0BM@$09@@YAXPEAEII0II@Z"}
-{"/rva":431176,"/size":16,"/vaddr":6442882120,"@id":"??1BufferConverterInfo@CDXGISwapChain@@QEAA@XZ"}
+{"/rva":356976,"/size":180,"/vaddr":6442807920,"@id":"??$StretchScanline@$0BI@$0FF@@@YAXPEAEII0II@Z"}
+{"/rva":357696,"/size":0,"/vaddr":6442808640,"@id":"??$StretchScanline@$0BM@$09@@YAXPEAEII0II@Z"}
+{"/rva":430520,"/size":16,"/vaddr":6442881464,"@id":"??1BufferConverterInfo@CDXGISwapChain@@QEAA@XZ"}
 {"/rva":126340,"/size":0,"/vaddr":6442577284,"@id":"??1CDXGIEnumeratedMode@@QEAA@XZ"}
 {"/rva":656520,"/size":0,"/vaddr":6443107464,"@id":"??_7?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@6B?$CLockedIndirectFactoryChild@VCDXGIAdapter@@@@@"}
 {"/rva":645392,"/size":0,"/vaddr":6443096336,"@id":"??_7ProxyWindow@@6B@"}
@@ -9,19 +9,19 @@
 {"/rva":672240,"/size":0,"/vaddr":6443123184,"@id":"??_C@_0BM@FNIPHCMK@CreateGameConfigStoreClient@"}
 {"/rva":684872,"/size":0,"/vaddr":6443135816,"@id":"??_C@_0DB@EJBOAPKJ@onecoreuap?2windows?2directx?2dxg?2@"}
 {"/rva":713480,"/size":0,"/vaddr":6443164424,"@id":"??_C@_0N@EALDBIFB@HIGHDPIAWARE@"}
-{"/rva":743624,"/size":0,"/vaddr":6443194568,"@id":"??_C@_1BE@GAOKLHBG@?$AA?2?$AAS?$AAy?$AAs?$AAA?$AAR?$AAM?$AA3?$AA2@"}
+{"/rva":743592,"/size":0,"/vaddr":6443194536,"@id":"??_C@_1BE@GAOKLHBG@?$AA?2?$AAS?$AAy?$AAs?$AAA?$AAR?$AAM?$AA3?$AA2@"}
 {"/rva":90048,"/size":0,"/vaddr":6442540992,"@id":"??_E?$CComObject@VCDXGIFactory@@@ATL@@UEAAPEAXI@Z"}
 {"/rva":23856,"/size":0,"/vaddr":6442474800,"@id":"?CheckOverlayColorSpaceSupport@CDXGIOutput@@UEAAJW4DXGI_FORMAT@@W4DXGI_COLOR_SPACE_TYPE@@PEAUIUnknown@@PEAI@Z"}
-{"/rva":437648,"/size":464,"/vaddr":6442888592,"@id":"?CreateSwapChainForCoreWindow@CDXGIFactory@@UEAAJPEAUIUnknown@@0PEBUDXGI_SWAP_CHAIN_DESC1@@PEAUIDXGIOutput@@PEAPEAUIDXGISwapChain1@@@Z"}
+{"/rva":436992,"/size":464,"/vaddr":6442887936,"@id":"?CreateSwapChainForCoreWindow@CDXGIFactory@@UEAAJPEAUIUnknown@@0PEBUDXGI_SWAP_CHAIN_DESC1@@PEAUIDXGIOutput@@PEAPEAUIDXGISwapChain1@@@Z"}
 {"/rva":156880,"/size":32,"/vaddr":6442607824,"@id":"?GetParent@CDXGIFactory@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":327480,"/size":0,"/vaddr":6442778424,"@id":"?InternalRelease@?$ComPtr@UIDCompositionDevice@@@WRL@Microsoft@@IEAAKXZ"}
-{"/rva":348816,"/size":32,"/vaddr":6442799760,"@id":"?MismatchedVendorLda@CDXGIBaseAdapter@@UEAA_NXZ"}
-{"/rva":501376,"/size":32,"/vaddr":6442952320,"@id":"?ResizeBuffers@CDXGISwapChainDWMLegacy@@UEAAJIIIW4DXGI_FORMAT@@I@Z"}
-{"/rva":330316,"/size":336,"/vaddr":6442781260,"@id":"?Set@ThreadLocalFailureInfo@details_abi@wil@@QEAAXAEBUFailureInfo@3@I@Z"}
+{"/rva":326824,"/size":0,"/vaddr":6442777768,"@id":"?InternalRelease@?$ComPtr@UIDCompositionDevice@@@WRL@Microsoft@@IEAAKXZ"}
+{"/rva":348160,"/size":32,"/vaddr":6442799104,"@id":"?MismatchedVendorLda@CDXGIBaseAdapter@@UEAA_NXZ"}
+{"/rva":500704,"/size":32,"/vaddr":6442951648,"@id":"?ResizeBuffers@CDXGISwapChainDWMLegacy@@UEAAJIIIW4DXGI_FORMAT@@I@Z"}
+{"/rva":329660,"/size":336,"/vaddr":6442780604,"@id":"?Set@ThreadLocalFailureInfo@details_abi@wil@@QEAAXAEBUFailureInfo@3@I@Z"}
 {"/procedure_size":44,"/rva":167920,"/size":44,"/vaddr":6442618864,"@id":"CDXGISwapChain::CPrepWin32Sentinel::~CPrepWin32Sentinel"}
 {"/procedure_size":155,"/rva":142512,"/size":155,"/vaddr":6442593456,"@id":"DXCapture::IsCaptureEnabled<long __cdecl(unsigned int,_GUID const &,void * *)>"}
 {"/rva":719280,"/size":0,"/vaddr":6443170224,"@id":"_GUID_ea828e37_ef99_4da2_88cd_ce3bcaffa576"}
 {"/rva":810112,"/size":0,"/vaddr":6443261056,"@id":"_TI2?AVResultException@wil@@"}
 {"/rva":751872,"/size":0,"/vaddr":6443202816,"@id":"__real@459c4000"}
-{"/procedure_size":32,"/rva":200992,"/size":32,"/vaddr":6442651936,"@id":"`std::vector<SOutputDesc,std::allocator<SOutputDesc> >::_Insert_n'::`1'::catch$1"}
+{"/procedure_size":32,"/rva":200384,"/size":32,"/vaddr":6442651328,"@id":"`std::vector<SOutputDesc,std::allocator<SOutputDesc> >::_Insert_n'::`1'::catch$1"}
 {"/rva":881792,"/size":0,"/vaddr":6443332736,"@id":"ext-ms-win-rtcore-gdi-devcaps-l1-1-0_NULL_THUNK_DATA_DLA"}

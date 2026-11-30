@@ -1,7 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":336992,"/size":12,"@id":"??1SafeHANDLE@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":336336,"/size":12,"@id":"??1SafeHANDLE@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":119544,"/size":136,"@id":"?New@?$CDXGIIUnknownNotifier@VCDXGISwapChain@@VCDXGIFactory@@@@SAPEAV1@PEAVCDXGISwapChain@@PEAVCDXGIFactory@@P6AX10@Z@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":192064,"/size":32,"@id":"?Release@?$CComObject@VCDXGIOutputDuplication@@@ATL@@W7EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":190644,"/size":124,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_AutoHDRHybridRender@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":349376,"/size":104,"@id":"?Retrieve@CPrivateData@@QEBAXPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":619004,"/size":136,"@id":"AslFileFreeAttributes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":456136,"/size":34,"@id":"`CDXGISwapChain::GetLastPresentCount'::`2'::SAPIETWHelper::~SAPIETWHelper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":191456,"/size":32,"@id":"?Release@?$CComObject@VCDXGIOutputDuplication@@@ATL@@W7EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":348720,"/size":104,"@id":"?Retrieve@CPrivateData@@QEBAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":618300,"/size":136,"@id":"AslFileFreeAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":455480,"/size":34,"@id":"`CDXGISwapChain::GetLastPresentCount'::`2'::SAPIETWHelper::~SAPIETWHelper"}

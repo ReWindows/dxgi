@@ -1,16 +1,16 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":79744,"/size":290,"@id":"??$_Sort@PEAUSAdapterDesc@@_J@std@@YAXPEAUSAdapterDesc@@0_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":460672,"/size":52,"@id":"?CheckMonitorPowerAndVidPnOwnership@CDXGISwapChain@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":509516,"/size":692,"@id":"?Create@CDXGIIndirectSwapChain@@AEAAXPEBU_SECURITY_ATTRIBUTES@@KPEBGKPEAPEAUIDXGIResource@@PEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":435584,"/size":597,"@id":"?CreateOutputFromHandle@CDXGIFactory@@QEAAJPEAUIUnknown@@PEAXPEAPEAUIDXGIOutput@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":473172,"/size":140,"@id":"?GetCrossAdapterFenceFlags@CDXGISwapChain@@AEAAIXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":460016,"/size":52,"@id":"?CheckMonitorPowerAndVidPnOwnership@CDXGISwapChain@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":508844,"/size":692,"@id":"?Create@CDXGIIndirectSwapChain@@AEAAXPEBU_SECURITY_ATTRIBUTES@@KPEBGKPEAPEAUIDXGIResource@@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":434928,"/size":597,"@id":"?CreateOutputFromHandle@CDXGIFactory@@QEAAJPEAUIUnknown@@PEAXPEAPEAUIDXGIOutput@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":472500,"/size":140,"@id":"?GetCrossAdapterFenceFlags@CDXGISwapChain@@AEAAIXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":145712,"/size":164,"@id":"?MonitorEnumProc@CDXGIOutput@@CAHPEAUHMONITOR__@@PEAUHDC__@@PEAUtagRECT@@_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":196992,"/size":32,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196384,"/size":32,"@id":"?QueryInterface@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":95528,"/size":104,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_eFSE_OnByDefaultWithPromotion@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":155728,"/size":4,"@id":"?destroy@?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":617755,"/size":40,"@id":"AslFileMappingGetImageTypeEx$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":562072,"/size":820,"@id":"SdbpResolveMatchingFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":544492,"/size":12,"@id":"`CD3D12Device::PresentExtended'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":201552,"/size":58,"@id":"`CDXGIFactory::EnumAdapterImpl'::`1'::catch$7"}
-{"/cfg_edges":[],"/instructions":[],"/rva":523336,"/size":12,"@id":"`CDXGITelemetryHelper::LogDXGI2FactoryCreateAttempt'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":203802,"/size":12,"@id":"`std::_List_buy<std::pair<SGuid const ,CPrivateData>,std::allocator<std::pair<SGuid const ,CPrivateData> > >::_Buynode<std::pair<_GUID,CPrivateData> >'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":199672,"/size":12,"@id":"`wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData>::Acquire'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":617051,"/size":40,"@id":"AslFileMappingGetImageTypeEx$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":561400,"/size":820,"@id":"SdbpResolveMatchingFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":543820,"/size":12,"@id":"`CD3D12Device::PresentExtended'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200944,"/size":58,"@id":"`CDXGIFactory::EnumAdapterImpl'::`1'::catch$7"}
+{"/cfg_edges":[],"/instructions":[],"/rva":522664,"/size":12,"@id":"`CDXGITelemetryHelper::LogDXGI2FactoryCreateAttempt'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203194,"/size":12,"@id":"`std::_List_buy<std::pair<SGuid const ,CPrivateData>,std::allocator<std::pair<SGuid const ,CPrivateData> > >::_Buynode<std::pair<_GUID,CPrivateData> >'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":199064,"/size":12,"@id":"`wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData>::Acquire'::`1'::dtor$0"}

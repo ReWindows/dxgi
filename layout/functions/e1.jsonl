@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":427500,"/size":200,"@id":"??$_Rotate@PEAW4DXGI_GPU_PREFERENCE@@_JW41@@std@@YAXPEAW4DXGI_GPU_PREFERENCE@@00PEA_J0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":436288,"/size":416,"@id":"?CreateSwapChain@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC@@PEAPEAUIDXGISwapChain@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":426844,"/size":200,"@id":"??$_Rotate@PEAW4DXGI_GPU_PREFERENCE@@_JW41@@std@@YAXPEAW4DXGI_GPU_PREFERENCE@@00PEA_J0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":435632,"/size":416,"@id":"?CreateSwapChain@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC@@PEAPEAUIDXGISwapChain@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":157248,"/size":16,"@id":"?FlushDeletion@CD3D12Device@@UEAAXPEAUIDXGIResource@@PEBQEAU2@IW4DXGI_INTERNAL_FLUSH_DELETION_REASON@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":155952,"/size":32,"@id":"?GetDevice@?$CDXGIDeviceSubObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter4@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":157312,"/size":16,"@id":"?IsMaximumFrameLatencyReached@CD3D12Device@@UEAAHI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":542320,"/size":150,"@id":"?OpenSharedResource@CD3D12Device@@UEAAJPEAXHAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":451728,"/size":48,"@id":"?UCReleaseUse@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":334368,"/size":104,"@id":"?push_back@heap_buffer@details_abi@wil@@QEAA_NPEBX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":499036,"/size":144,"@id":"McTemplateU0puPR1_EtwEventWriteTransfer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":203544,"/size":12,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIAdapter4>::SetPrivateDataHelper'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":541648,"/size":150,"@id":"?OpenSharedResource@CD3D12Device@@UEAAJPEAXHAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":451072,"/size":48,"@id":"?UCReleaseUse@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":333712,"/size":104,"@id":"?push_back@heap_buffer@details_abi@wil@@QEAA_NPEBX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":498364,"/size":144,"@id":"McTemplateU0puPR1_EtwEventWriteTransfer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202936,"/size":12,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIAdapter4>::SetPrivateDataHelper'::`1'::dtor$1"}

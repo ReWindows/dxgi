@@ -2,7 +2,6 @@
 {"@id":"??1CDxgiEtwProfilePair@@QEAA@XZ","symbol_ids":["??1CDxgiEtwProfilePair@@QEAA@XZ","CDxgiEtwProfilePair::~CDxgiEtwProfilePair"]}
 {"@id":"??4SAdapterDesc@@QEAAAEAU0@AEBU0@@Z","symbol_ids":["??4SAdapterDesc@@QEAAAEAU0@AEBU0@@Z"]}
 {"@id":"?AddRef@?$CComObject@VCDXGIAdapter@@@ATL@@WGI@EAAKXZ","symbol_ids":["?AddRef@?$CComObject@VCDXGIAdapter@@@ATL@@WGI@EAAKXZ","?AddRef@?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@WGI@EAAKXZ","?AddRef@?$CComObject@VCDXGIOutput@@@ATL@@WGI@EAAKXZ"]}
-{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_AutoHDRHybridRender@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_AutoHDRHybridRender@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
 {"@id":"?IsEqualObject@?$CComPtrBase@UIDXGISurface@@@ATL@@QEAA_NPEAUIUnknown@@@Z","symbol_ids":["?IsEqualObject@?$CComPtrBase@UIDXGISurface@@@ATL@@QEAA_NPEAUIUnknown@@@Z"]}
 {"@id":"?IsSoftware@SAdapterDesc@@QEBA_NXZ","symbol_ids":["?IsSoftware@SAdapterDesc@@QEBA_NXZ","SAdapterDesc::IsSoftware"]}
 {"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_BufferUpgrades_Notifications@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_BufferUpgrades_Notifications@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}

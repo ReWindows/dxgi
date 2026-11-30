@@ -1,13 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":368928,"/size":52,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAE@@@VNoOp@@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@@@@@YAII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":368272,"/size":52,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAE@@@VNoOp@@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@@@@@YAII@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":44352,"/size":32,"@id":"??1?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@IEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":531536,"/size":64,"@id":"??_E?$CUseCountedObject@VCD3D12Resource@@@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":530864,"/size":64,"@id":"??_E?$CUseCountedObject@VCD3D12Resource@@@@UEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":98672,"/size":128,"@id":"?CreateDXGIFactoryActualImpl@@YAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":93352,"/size":278,"@id":"?FindAppRegKey@@YA_NPEBDPEADPEA_KPEA_N0I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":501136,"/size":48,"@id":"?GetFrameStatistics@CDXGISwapChainDWMLegacy@@UEAAJPEAUDXGI_FRAME_STATISTICS@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":195904,"/size":32,"@id":"?GetParent@CDXGISwapChain@@WGI@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":500464,"/size":48,"@id":"?GetFrameStatistics@CDXGISwapChainDWMLegacy@@UEAAJPEAUDXGI_FRAME_STATISTICS@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":195296,"/size":32,"@id":"?GetParent@CDXGISwapChain@@WGI@EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":146056,"/size":150,"@id":"?RetrieveKMTHandle@@YAIPEAUIUnknown@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":616508,"/size":208,"@id":"AslFileMappingEnsure"}
-{"/cfg_edges":[],"/instructions":[],"/rva":609844,"/size":156,"@id":"AslpAllocMatchNode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":629148,"/size":540,"@id":"AslpFileVerQueryBlock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":580318,"/size":65,"@id":"`std::_Uninit_move<std::unique_ptr<RenderPassDx12::CRenderPassQuad,std::default_delete<RenderPassDx12::CRenderPassQuad> > *,std::unique_ptr<RenderPassDx12::CRenderPassQuad,std::default_delete<RenderPassDx12::CRenderPassQuad> > *,std::allocator<std::unique_ptr<RenderPassDx12::CRenderPassQuad,std::default_delete<RenderPassDx12::CRenderPassQuad> > >,std::unique_ptr<RenderPassDx12::CRenderPassQuad,std::default_delete<RenderPassDx12::CRenderPassQuad> > >'::`1'::catch$4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":452931,"/size":57,"@id":"`std::vector<SAdapterDesc,std::allocator<SAdapterDesc> >::_Insert_n'::`1'::catch$8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":615804,"/size":208,"@id":"AslFileMappingEnsure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":609140,"/size":156,"@id":"AslpAllocMatchNode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":628444,"/size":540,"@id":"AslpFileVerQueryBlock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":579646,"/size":65,"@id":"`std::_Uninit_move<std::unique_ptr<RenderPassDx12::CRenderPassQuad,std::default_delete<RenderPassDx12::CRenderPassQuad> > *,std::unique_ptr<RenderPassDx12::CRenderPassQuad,std::default_delete<RenderPassDx12::CRenderPassQuad> > *,std::allocator<std::unique_ptr<RenderPassDx12::CRenderPassQuad,std::default_delete<RenderPassDx12::CRenderPassQuad> > >,std::unique_ptr<RenderPassDx12::CRenderPassQuad,std::default_delete<RenderPassDx12::CRenderPassQuad> > >'::`1'::catch$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":452275,"/size":57,"@id":"`std::vector<SAdapterDesc,std::allocator<SAdapterDesc> >::_Insert_n'::`1'::catch$8"}

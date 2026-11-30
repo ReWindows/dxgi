@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":71648,"/size":144,"@id":"??$_Uninit_copy@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@USOutputDesc@@@std@@@std@@@std@@PEAUSOutputDesc@@V?$allocator@USOutputDesc@@@2@@std@@YAPEAUSOutputDesc@@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@USOutputDesc@@@std@@@std@@@0@0PEAU1@AEAU?$_Wrap_alloc@V?$allocator@USOutputDesc@@@std@@@0@U_Nonscalar_ptr_iterator_tag@0@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":179544,"/size":127,"@id":"??__C@YAXPEAX0_KHP6AX00@ZP6AX0@Z@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":441600,"/size":365,"@id":"?EnumOutputByLuid@CDXGIFactory@@UEAAJU_LUID@@AEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":440944,"/size":365,"@id":"?EnumOutputByLuid@CDXGIFactory@@UEAAJU_LUID@@AEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":109516,"/size":438,"@id":"?GetActivePathAndMode@CDXGIOutput@@AEAAJAEAUDISPLAYCONFIG_PATH_INFO@@AEAUDISPLAYCONFIG_MODE_INFO@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":157360,"/size":16,"@id":"?QueryScanoutCaps@CD3D12Device@@UEAAJPEAUIDXGIResource@@IIIPEAW4DXGI_INTERNAL_SCANOUT_FLAGS@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":492580,"/size":180,"@id":"?StringCbCatA@@YAJPEAD_KPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":491908,"/size":180,"@id":"?StringCbCatA@@YAJPEAD_KPEBD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":45344,"/size":112,"@id":"?WilApiImpl_GetFeatureVariant@details@wil@@YAIIW4FEATURE_CHANGE_TIME@@PEAIPEAH2@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":400616,"/size":156,"@id":"?_Reserve@?$vector@UCDXGIEnumeratedMode@@V?$allocator@UCDXGIEnumeratedMode@@@std@@@std@@IEAAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":399960,"/size":156,"@id":"?_Reserve@?$vector@UCDXGIEnumeratedMode@@V?$allocator@UCDXGIEnumeratedMode@@@std@@@std@@IEAAX_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11536,"/size":2592,"@id":"DXGIReportAdapterConfiguration"}
-{"/cfg_edges":[],"/instructions":[],"/rva":496420,"/size":140,"@id":"McTemplateU0ppF6_EtwEventWriteTransfer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":395358,"/size":32,"@id":"`CDXGIOutput::GetModeList'::`1'::catch$6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":495748,"/size":140,"@id":"McTemplateU0ppF6_EtwEventWriteTransfer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":394702,"/size":32,"@id":"`CDXGIOutput::GetModeList'::`1'::catch$6"}

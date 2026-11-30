@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":83120,"/size":418,"@id":"?InitWindowedSwapEffectUpgrade@CModule@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":413440,"/size":16,"@id":"?PIXGetCaptureState@@YAIXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":199232,"/size":32,"@id":"?QueryInterface@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":587120,"/size":1496,"@id":"?Render@CRenderPassQuad@RenderPassDx12@@QEAAJPEAUID3D12CommandQueue@@PEAUID3D12Resource@@II1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":412784,"/size":16,"@id":"?PIXGetCaptureState@@YAIXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198624,"/size":32,"@id":"?QueryInterface@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":586448,"/size":1512,"@id":"?Render@CRenderPassQuad@RenderPassDx12@@QEAAJPEAUID3D12CommandQueue@@PEAUID3D12Resource@@II1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":98640,"/size":32,"@id":"?SetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter4@@@@UEAAJAEBU_GUID@@IPEBX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":518804,"/size":172,"@id":"?find@?$_Tree@V?$_Tmap_traits@U?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@U?$less@U?$pair@U_LUID@@_K@std@@@2@V?$allocator@U?$pair@$$CBU?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@@std@@@2@$0A@@std@@@std@@QEAA?AV?$_Tree_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBU?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@@std@@@std@@@std@@@2@AEBU?$pair@U_LUID@@_K@2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":208976,"/size":40,"@id":"`CDXGIAdapter::EnumOutputsImpl'::`1'::catch$5"}
-{"/cfg_edges":[],"/instructions":[],"/rva":449104,"/size":12,"@id":"`CDXGIFactory::OnPrintScreen'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":464043,"/size":12,"@id":"`CDXGISwapChain::CreateProxyFlipHelper'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":468132,"/size":12,"@id":"`CDXGISwapChain::EnsureChildDeviceInternal'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":598272,"/size":9,"@id":"wistd::__function::__func<<lambda_48a931fcc893f118b9e5b9b355fe0f6a>,void __cdecl(void)>::operator()"}
+{"/cfg_edges":[],"/instructions":[],"/rva":518132,"/size":172,"@id":"?find@?$_Tree@V?$_Tmap_traits@U?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@U?$less@U?$pair@U_LUID@@_K@std@@@2@V?$allocator@U?$pair@$$CBU?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@@std@@@2@$0A@@std@@@std@@QEAA?AV?$_Tree_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBU?$pair@U_LUID@@_K@std@@PEAUIDXGILightweightDevice@@@std@@@std@@@std@@@2@AEBU?$pair@U_LUID@@_K@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208368,"/size":40,"@id":"`CDXGIAdapter::EnumOutputsImpl'::`1'::catch$5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":448448,"/size":12,"@id":"`CDXGIFactory::OnPrintScreen'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":463387,"/size":12,"@id":"`CDXGISwapChain::CreateProxyFlipHelper'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":467460,"/size":12,"@id":"`CDXGISwapChain::EnsureChildDeviceInternal'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":597568,"/size":9,"@id":"wistd::__function::__func<<lambda_48a931fcc893f118b9e5b9b355fe0f6a>,void __cdecl(void)>::operator()"}

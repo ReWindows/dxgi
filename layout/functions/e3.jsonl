@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":356836,"/size":148,"@id":"??$StretchScanline@$09$0FH@@@YAXPEAEII0II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":356180,"/size":148,"@id":"??$StretchScanline@$09$0FH@@@YAXPEAEII0II@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5312,"/size":352,"@id":"?Present@CDXGISwapChain@@UEAAJII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":199456,"/size":32,"@id":"?Release@?$CUseCountedObject@VCD3D12Resource@@@@W7EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198848,"/size":32,"@id":"?Release@?$CUseCountedObject@VCD3D12Resource@@@@W7EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":156640,"/size":32,"@id":"?_GetEntries@?$CDXGIUseCountedDeviceSubObjectImpl@UIDXGISwapChain4@@@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":132000,"/size":174,"@id":"?lower_bound@?$_Hash@V?$_Umap_traits@USGuid@@VCPrivateData@@V?$_Uhash_compare@USGuid@@V?$hash@USGuid@@@std@@U?$equal_to@USGuid@@@3@@std@@V?$allocator@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@4@$0A@@std@@@std@@QEAA?AV?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@2@AEBUSGuid@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":612780,"/size":103,"@id":"RtlWideCharArrayCopyStringWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":209671,"/size":102,"@id":"__DllMainCRTStartup$filt$6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":612076,"/size":103,"@id":"RtlWideCharArrayCopyStringWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209063,"/size":102,"@id":"__DllMainCRTStartup$filt$6"}
 {"/cfg_edges":[],"/instructions":[],"/rva":182922,"/size":18,"@id":"__imp_load_SetRectRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":205223,"/size":12,"@id":"`CDXGIFactory::GetDeviceAdapter'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":510503,"/size":12,"@id":"`CDXGILightweightDevice::CreateForAdapter'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204615,"/size":12,"@id":"`CDXGIFactory::GetDeviceAdapter'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":509831,"/size":12,"@id":"`CDXGILightweightDevice::CreateForAdapter'::`1'::dtor$1"}

@@ -6,14 +6,14 @@
 {"/rva":686736,"/size":0,"/vaddr":6443137680,"@id":"??_C@_0EN@ELOPGLPH@Attempt?5to?5read?5past?5the?5end?5of@"}
 {"/rva":678584,"/size":0,"/vaddr":6443129528,"@id":"??_C@_0N@OHAFKDEK@invalid?5seek@"}
 {"/rva":152160,"/size":48,"/vaddr":6442603104,"@id":"?AddRef@?$CComContainedObject@VCDXGISwapChainDWMLegacy@@@ATL@@UEAAKXZ"}
-{"/rva":536876,"/size":68,"/vaddr":6442987820,"@id":"?Delete@?$CUseCountedObject@VCD3D12Resource@@@@SAXPEAV1@@Z"}
-{"/rva":446432,"/size":32,"/vaddr":6442897376,"@id":"?GetSummaryInfoQueueMessageID@CDXGIFactory@@UEAAXPEAH@Z"}
-{"/rva":578036,"/size":660,"/vaddr":6443028980,"@id":"?OnPaperWhiteBrightnessChange@CHDRConverter@@AEAAJXZ"}
+{"/rva":536204,"/size":68,"/vaddr":6442987148,"@id":"?Delete@?$CUseCountedObject@VCD3D12Resource@@@@SAXPEAV1@@Z"}
+{"/rva":445776,"/size":32,"/vaddr":6442896720,"@id":"?GetSummaryInfoQueueMessageID@CDXGIFactory@@UEAAXPEAH@Z"}
+{"/rva":577364,"/size":660,"/vaddr":6443028308,"@id":"?OnPaperWhiteBrightnessChange@CHDRConverter@@AEAAJXZ"}
 {"/rva":40420,"/size":120,"/vaddr":6442491364,"@id":"?ProcessHeapAlloc@details@wil@@YAPEAXK_K@Z"}
-{"/rva":192032,"/size":32,"/vaddr":6442642976,"@id":"?QueryInterface@?$CComObject@VCDXGIOutputDuplication@@@ATL@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":397344,"/size":24,"/vaddr":6442848288,"@id":"?QueryInterface@?$CDXGIIUnknownNotifier@XVCDXGIOutput@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":198368,"/size":32,"/vaddr":6442649312,"@id":"?ResizeBuffers@CDXGISwapChain@@WFI@EAAJIIIW4DXGI_FORMAT@@I@Z"}
-{"/rva":501760,"/size":48,"/vaddr":6442952704,"@id":"?SetHardwareProtection@CDXGISwapChainDWMLegacy@@UEAAJH@Z"}
+{"/rva":191424,"/size":32,"/vaddr":6442642368,"@id":"?QueryInterface@?$CComObject@VCDXGIOutputDuplication@@@ATL@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":396688,"/size":24,"/vaddr":6442847632,"@id":"?QueryInterface@?$CDXGIIUnknownNotifier@XVCDXGIOutput@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":197760,"/size":32,"/vaddr":6442648704,"@id":"?ResizeBuffers@CDXGISwapChain@@WFI@EAAJIIIW4DXGI_FORMAT@@I@Z"}
+{"/rva":501088,"/size":48,"/vaddr":6442952032,"@id":"?SetHardwareProtection@CDXGISwapChainDWMLegacy@@UEAAJH@Z"}
 {"/rva":145068,"/size":0,"/vaddr":6442596012,"@id":"?_Erase@?$_Tree@V?$_Tmap_traits@KV?$function@$$A6AXXZ@std@@U?$less@K@2@V?$allocator@U?$pair@$$CBKV?$function@$$A6AXXZ@std@@@std@@@2@$0A@@std@@@std@@IEAAXPEAU?$_Tree_node@U?$pair@$$CBKV?$function@$$A6AXXZ@std@@@std@@PEAX@2@@Z"}
 {"/procedure_size":898,"/rva":75712,"/size":898,"/vaddr":6442526656,"@id":"CDXGIFactory::EnumAdapterImpl"}
 {"/procedure_size":210,"/rva":158720,"/size":210,"/vaddr":6442609664,"@id":"CDXGIOutput::WaitForVBlankOrObjects"}
@@ -21,8 +21,8 @@
 {"/rva":686552,"/size":0,"/vaddr":6443137496,"@id":"_GUID_5c4feebc_cd7d_4938_bc9d_d99064d06442"}
 {"/rva":662648,"/size":0,"/vaddr":6443113592,"@id":"__imp_RegGetValueA"}
 {"/rva":663936,"/size":0,"/vaddr":6443114880,"@id":"__imp_RtlGetDeviceFamilyInfoEnum"}
-{"/procedure_size":19,"/rva":202800,"/size":19,"/vaddr":6442653744,"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$8"}
-{"/procedure_size":12,"/rva":399561,"/size":12,"/vaddr":6442850505,"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIOutputDuplication>::SetPrivateDataHelper'::`1'::dtor$2"}
+{"/procedure_size":19,"/rva":202192,"/size":19,"/vaddr":6442653136,"@id":"`CDXGIFactory::CDXGIFactory'::`1'::dtor$8"}
+{"/procedure_size":12,"/rva":398905,"/size":12,"/vaddr":6442849849,"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIOutputDuplication>::SetPrivateDataHelper'::`1'::dtor$2"}
 {"/procedure_size":6,"/rva":158176,"/size":6,"/vaddr":6442609120,"@id":"std::_Func_impl<std::_Callable_obj<<lambda_a5ad325909a9b604f5c4c7fe2f01ae01>,0>,std::allocator<std::_Func_class<void,std::_Nil,std::_Nil,std::_Nil,std::_Nil,std::_Nil,std::_Nil,std::_Nil> >,void,std::_Nil,std::_Nil,std::_Nil,std::_Nil,std::_Nil,std::_Nil,std::_Nil>::_Get"}
 {"/procedure_size":104,"/rva":95352,"/size":104,"/vaddr":6442546296,"@id":"wil::details::FeatureImpl<__WilFeatureTraits_Feature_DXGI_BufferUpgrades>::ReportUsage"}
 {"/rva":816808,"/size":0,"/vaddr":6443267752,"@id":"api-ms-win-dx-d3dkmt-l1-1-3_NULL_THUNK_DATA_DLB"}

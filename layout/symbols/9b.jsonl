@@ -1,27 +1,27 @@
 {"/rva":176356,"/size":40,"/vaddr":6442627300,"@id":"??1CDXGKernelEnumeration@@QEAA@XZ"}
 {"/rva":671960,"/size":0,"/vaddr":6443122904,"@id":"??_C@_0BP@GOIKHBAA@DisableVrrSyncIntervalOverride@"}
-{"/rva":744392,"/size":0,"/vaddr":6443195336,"@id":"??_C@_0CH@BDEDLPO@Node?5on?5the?5stack?5with?5invalid?5@"}
+{"/rva":744296,"/size":0,"/vaddr":6443195240,"@id":"??_C@_0CH@BDEDLPO@Node?5on?5the?5stack?5with?5invalid?5@"}
 {"/rva":676840,"/size":0,"/vaddr":6443127784,"@id":"??_C@_0L@NCHPIEFJ@?4?4?4_IGNORE@"}
 {"/rva":686600,"/size":0,"/vaddr":6443137544,"@id":"??_C@_15GAHNKDFA@?$AAL?$AAW@"}
-{"/rva":693700,"/size":0,"/vaddr":6443144644,"@id":"??_C@_15LEKKCGMK@?$AA?2?$AA?2@"}
+{"/rva":693716,"/size":0,"/vaddr":6443144660,"@id":"??_C@_15LEKKCGMK@?$AA?2?$AA?2@"}
 {"/rva":724984,"/size":0,"/vaddr":6443175928,"@id":"??_C@_19GNHEEAFN@?$AA?4?$AAs?$AAd?$AAb@"}
-{"/rva":348000,"/size":0,"/vaddr":6442798944,"@id":"??_E_com_error@@UEAAPEAXI@Z"}
+{"/rva":347344,"/size":0,"/vaddr":6442798288,"@id":"??_E_com_error@@UEAAPEAXI@Z"}
 {"/rva":118196,"/size":0,"/vaddr":6442569140,"@id":"?CreateSwapChainImpl@CDXGIFactory@@IEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC_INTERNAL@@_NPEAVCDXGIOutput@@PEAUIDXGIResource@@AEBU_GUID@@PEAPEAX@Z"}
 {"/rva":147776,"/size":0,"/vaddr":6442598720,"@id":"?EnumAdapterByLuid@CDXGIFactory@@UEAAJU_LUID@@AEBU_GUID@@PEAPEAX@Z"}
 {"/rva":160944,"/size":176,"/vaddr":6442611888,"@id":"?FinalConstruct@?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@QEAAXAEBUTConstructorArgs@CDXGISwapChain@@@Z"}
 {"/rva":176272,"/size":48,"/vaddr":6442627216,"@id":"?GetFrontBufferRenderingCapability@CDXGISwapChainDWMLegacy@@UEAA?AW4DXGI_FRONT_BUFFER_RENDERING_CAPABILITY@@XZ"}
-{"/rva":397188,"/size":124,"/vaddr":6442848132,"@id":"?PreferPhysicallyContiguous@CDXGIOutput@@QEAA_NXZ"}
+{"/rva":396532,"/size":124,"/vaddr":6442847476,"@id":"?PreferPhysicallyContiguous@CDXGIOutput@@QEAA_NXZ"}
 {"/rva":39224,"/size":0,"/vaddr":6442490168,"@id":"?RecordWnfUsageIndex@details_abi@wil@@YAXPEBU__WIL__WNF_STATE_NAME@@_KAEBVRawUsageIndex@12@@Z"}
 {"/rva":171296,"/size":0,"/vaddr":6442622240,"@id":"?TakeOwnershipImpl@CDXGIOutput@@QEAAJPEAUIUnknown@@PEAVCDXGISwapChain@@W4Ownership@1@H@Z"}
-{"/rva":517008,"/size":224,"/vaddr":6442967952,"@id":"?UnOrderedPresent@CDXGIIndirectSwapChain@@UEAAJPEAUIDXGIResource@@IPEAX1_K@Z"}
+{"/rva":516336,"/size":224,"/vaddr":6442967280,"@id":"?UnOrderedPresent@CDXGIIndirectSwapChain@@UEAAJPEAUIDXGIResource@@IPEAX1_K@Z"}
 {"/rva":111332,"/size":0,"/vaddr":6442562276,"@id":"?UpgradeSwapEffect@@YA?AW4DXGI_SWAP_EFFECT@@_NAEBUDXGI_SWAP_CHAIN_DESC_INTERNAL@@V?$CComPtr@VCDXGIAdapter@@@ATL@@@Z"}
 {"/rva":827656,"/size":0,"/vaddr":6443278600,"@id":"?data@?$_CComChainData@V?$CDXGIUseCountedDeviceSubObjectImpl@UIDXGISwapChain4@@@@VCDXGISwapChain@@@ATL@@2U_ATL_CHAINDATA@2@A"}
 {"/procedure_size":425,"/rva":108028,"/size":425,"/vaddr":6442558972,"@id":"CDXGISwapChain::GetDirectFlipAddRefedOutput"}
 {"/rva":708176,"/size":0,"/vaddr":6443159120,"@id":"IDXGISwapChainPartner_SetPresentDuration_Stop"}
 {"/rva":708904,"/size":0,"/vaddr":6443159848,"@id":"IDXGISwapChain_GetMatrixTransform_Start"}
-{"/rva":353224,"/size":100,"/vaddr":6442804168,"@id":"McGenEventWrite_EtwEventWriteTransfer"}
-{"/rva":563068,"/size":356,"/vaddr":6443014012,"@id":"SdbpCreateSearchPathPartsFromPath"}
+{"/rva":352568,"/size":100,"/vaddr":6442803512,"@id":"McGenEventWrite_EtwEventWriteTransfer"}
+{"/rva":562396,"/size":356,"/vaddr":6443013340,"@id":"SdbpCreateSearchPathPartsFromPath"}
 {"/rva":663544,"/size":0,"/vaddr":6443114488,"@id":"__imp_memmove_s"}
 {"/rva":682576,"/size":0,"/vaddr":6443133520,"@id":"__sz_api_ms_win_gdi_dpiinfo_l1_1_0_dll"}
-{"/procedure_size":12,"/rva":203562,"/size":12,"/vaddr":6442654506,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGISwapChain4>::SetPrivateDataHelper'::`1'::dtor$2"}
-{"/procedure_size":12,"/rva":207474,"/size":12,"/vaddr":6442658418,"@id":"`CMTUseCountedObject<CDXGISwapChainDWMClass<CDXGISwapChainDWMLegacy> >::CreateInstance'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":202954,"/size":12,"/vaddr":6442653898,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGISwapChain4>::SetPrivateDataHelper'::`1'::dtor$2"}
+{"/procedure_size":12,"/rva":206866,"/size":12,"/vaddr":6442657810,"@id":"`CMTUseCountedObject<CDXGISwapChainDWMClass<CDXGISwapChainDWMLegacy> >::CreateInstance'::`1'::dtor$0"}
