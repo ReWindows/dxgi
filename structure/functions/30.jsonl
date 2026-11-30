@@ -11,3 +11,4 @@
 {"@id":"`CDXGIOutput::TakeOwnershipImpl'::`1'::dtor$1","symbol_ids":["`CDXGIOutput::TakeOwnershipImpl'::`1'::dtor$1"]}
 {"@id":"`CDXGISwapChain::CreateFullscreenObjects'::`1'::dtor$2","symbol_ids":["`CDXGISwapChain::CreateFullscreenObjects'::`1'::dtor$2"]}
 {"@id":"`CPaperWhiteBrightnessListener::RegisterCallback'::`1'::dtor$0","symbol_ids":["`CPaperWhiteBrightnessListener::RegisterCallback'::`1'::dtor$0"]}
+{"@id":"wil_details_FeatureReporting_IncrementOpportunityInCache","symbol_ids":["wil_details_FeatureReporting_IncrementOpportunityInCache"]}

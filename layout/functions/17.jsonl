@@ -1,18 +1,18 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":422600,"/size":60,"@id":"??1?$vector@U?$pair@PEBUSAdapterDesc@@I@std@@V?$allocator@U?$pair@PEBUSAdapterDesc@@I@std@@@2@@std@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":213234,"/size":58,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAB@@@V?$Valid@$0IIHKAAAE@@@VNoOp@@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@@@VDXGIContractHrBase@@@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":550036,"/size":124,"@id":"?DestroyProxyWindowImpl@ProxyWindow@@AEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":459392,"/size":20,"@id":"?EmulateXBOXBehavior@CDXGISwapChain@@UEAAXH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":435044,"/size":626,"@id":"?GetAllFrontBuffers@CDXGIFactory@@QEAAJPEAUHDC__@@0PEAUtagRECT@@AEAV?$list@PEAVCDXGIOutput@@V?$allocator@PEAVCDXGIOutput@@@std@@@std@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":584756,"/size":300,"@id":"?GetCompensatedMaxLuminance@CHDRConverter@@AEAAJAEAM@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":187424,"/size":32,"@id":"?GetCurrentBackBufferIndex@CDXGISwapChain@@WKI@EAAIXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":133312,"/size":16,"@id":"?GetVidPnSourceId@CDXGIFactory@@UEAAIPEAUIDXGIOutput@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":107600,"/size":81,"@id":"?RegisterSwapChainInGlobalModule@CDXGISwapChain@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":486944,"/size":224,"@id":"?SetTargetRect@CDXGISwapChain@@UEAAJPEBUtagRECT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":546192,"/size":64,"@id":"?UCReleaseUse@?$CUseCountedObject@VCD3D12Fence@@@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":158576,"/size":64,"@id":"?flip_compatible@CDDI_PRIMARY_DESC@@QEBA_NAEBV1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":338964,"/size":152,"@id":"?next@OutputEnumerator@@QEAAPEBGXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":444072,"/size":243,"@id":"CDXGISwapChain::WithChildDevice<long,<lambda_72ebb1e61c294d7c0a349f4bd1d25456> >"}
-{"/cfg_edges":[],"/instructions":[],"/rva":162252,"/size":28,"@id":"__scrt_dllmain_before_initialize_c"}
-{"/cfg_edges":[],"/instructions":[],"/rva":378242,"/size":12,"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":195947,"/size":30,"@id":"`CDriverBlockList::IsAdapterBlocked'::`1'::catch$12"}
-{"/cfg_edges":[],"/instructions":[],"/rva":588336,"/size":9,"@id":"std::_Func_impl_no_alloc<<lambda_a5ad325909a9b604f5c4c7fe2f01ae01>,void>::_Do_call"}
+{"/cfg_edges":[],"/instructions":[],"/rva":420968,"/size":60,"@id":"??1?$vector@U?$pair@PEBUSAdapterDesc@@I@std@@V?$allocator@U?$pair@PEBUSAdapterDesc@@I@std@@@2@@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212754,"/size":58,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAB@@@V?$Valid@$0IIHKAAAE@@@VNoOp@@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@@@VDXGIContractHrBase@@@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":548276,"/size":124,"@id":"?DestroyProxyWindowImpl@ProxyWindow@@AEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":457760,"/size":20,"@id":"?EmulateXBOXBehavior@CDXGISwapChain@@UEAAXH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":433412,"/size":626,"@id":"?GetAllFrontBuffers@CDXGIFactory@@QEAAJPEAUHDC__@@0PEAUtagRECT@@AEAV?$list@PEAVCDXGIOutput@@V?$allocator@PEAVCDXGIOutput@@@std@@@std@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":582996,"/size":300,"@id":"?GetCompensatedMaxLuminance@CHDRConverter@@AEAAJAEAM@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":187520,"/size":32,"@id":"?GetCurrentBackBufferIndex@CDXGISwapChain@@WKI@EAAIXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132416,"/size":16,"@id":"?GetVidPnSourceId@CDXGIFactory@@UEAAIPEAUIDXGIOutput@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":130008,"/size":81,"@id":"?RegisterSwapChainInGlobalModule@CDXGISwapChain@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":485184,"/size":224,"@id":"?SetTargetRect@CDXGISwapChain@@UEAAJPEBUtagRECT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":544432,"/size":64,"@id":"?UCReleaseUse@?$CUseCountedObject@VCD3D12Fence@@@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":157632,"/size":64,"@id":"?flip_compatible@CDDI_PRIMARY_DESC@@QEBA_NAEBV1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":337380,"/size":152,"@id":"?next@OutputEnumerator@@QEAAPEBGXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":442440,"/size":243,"@id":"CDXGISwapChain::WithChildDevice<long,<lambda_72ebb1e61c294d7c0a349f4bd1d25456> >"}
+{"/cfg_edges":[],"/instructions":[],"/rva":161308,"/size":28,"@id":"__scrt_dllmain_before_initialize_c"}
+{"/cfg_edges":[],"/instructions":[],"/rva":376658,"/size":12,"@id":"`CDXGIOutput::GetDisplaySurfaceDataCore'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197163,"/size":30,"@id":"`CDriverBlockList::IsAdapterBlocked'::`1'::catch$12"}
+{"/cfg_edges":[],"/instructions":[],"/rva":586496,"/size":9,"@id":"std::_Func_impl_no_alloc<<lambda_a5ad325909a9b604f5c4c7fe2f01ae01>,void>::_Do_call"}

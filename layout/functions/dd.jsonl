@@ -1,13 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":29344,"/size":120,"@id":"??0?$_Hash@V?$_Umap_traits@USGuid@@VCPrivateData@@V?$_Uhash_compare@USGuid@@V?$hash@USGuid@@@std@@U?$equal_to@USGuid@@@3@@std@@V?$allocator@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@4@$0A@@std@@@std@@IEAA@AEBV?$_Uhash_compare@USGuid@@V?$hash@USGuid@@@std@@U?$equal_to@USGuid@@@3@@1@AEBV?$allocator@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":531900,"/size":68,"@id":"??1SwapChainAssistantLocals@CD3D12Device@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":86152,"/size":24,"@id":"??8?$DXGITrack@J@@QEAA_NJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":309404,"/size":68,"@id":"?FlushUsage@FeatureStateManager@details@wil@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":93548,"/size":185,"@id":"?GetDeviceAdapter@CDXGIFactory@@QEAA?AV?$CComPtr@VCDXGIAdapter@@@ATL@@PEAUIUnknown@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":472904,"/size":767,"@id":"?PrepareWindowedBltCrossAdapterSurface@CDXGISwapChain@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":548732,"/size":96,"@id":"?RegDWORDPresentAndNonZero@@YA_NPEAUHKEY__@@PEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":156896,"/size":155,"@id":"?RegisterAdaptersChangedEvent@CDXGIFactory@@UEAAJPEAXPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":191376,"/size":32,"@id":"?Release@?$CUseCountedObject@VCD3D12Resource@@@@WBI@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":190608,"/size":32,"@id":"?Release@?$TComObject@VCD3D12Device@@@@W7EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":328049,"/size":12,"@id":"`CDXGIOutputDuplication::Initialize'::`1'::dtor$5"}
-{"/cfg_edges":[],"/instructions":[],"/rva":616743,"/size":12,"@id":"`CPaperWhiteBrightnessListener::RegisterCallback'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":506620,"/size":59,"@id":"`std::vector<ATL::CComPtr<IDXGIResource>,std::allocator<ATL::CComPtr<IDXGIResource> > >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44092,"/size":120,"@id":"??0?$_Hash@V?$_Umap_traits@USGuid@@VCPrivateData@@V?$_Uhash_compare@USGuid@@V?$hash@USGuid@@@std@@U?$equal_to@USGuid@@@3@@std@@V?$allocator@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@4@$0A@@std@@@std@@IEAA@AEBV?$_Uhash_compare@USGuid@@V?$hash@USGuid@@@std@@U?$equal_to@USGuid@@@3@@1@AEBV?$allocator@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":530140,"/size":68,"@id":"??1SwapChainAssistantLocals@CD3D12Device@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":100312,"/size":24,"@id":"??8?$DXGITrack@J@@QEAA_NJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":308316,"/size":84,"@id":"?FlushUsage@FeatureStateManager@details@wil@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":107708,"/size":185,"@id":"?GetDeviceAdapter@CDXGIFactory@@QEAA?AV?$CComPtr@VCDXGIAdapter@@@ATL@@PEAUIUnknown@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":471096,"/size":767,"@id":"?PrepareWindowedBltCrossAdapterSurface@CDXGISwapChain@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":546972,"/size":96,"@id":"?RegDWORDPresentAndNonZero@@YA_NPEAUHKEY__@@PEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":156016,"/size":155,"@id":"?RegisterAdaptersChangedEvent@CDXGIFactory@@UEAAJPEAXPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":191472,"/size":32,"@id":"?Release@?$CUseCountedObject@VCD3D12Resource@@@@WBI@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":190704,"/size":32,"@id":"?Release@?$TComObject@VCD3D12Device@@@@W7EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":326465,"/size":12,"@id":"`CDXGIOutputDuplication::Initialize'::`1'::dtor$5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":614903,"/size":12,"@id":"`CPaperWhiteBrightnessListener::RegisterCallback'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504860,"/size":59,"@id":"`std::vector<ATL::CComPtr<IDXGIResource>,std::allocator<ATL::CComPtr<IDXGIResource> > >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$1"}

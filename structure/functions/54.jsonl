@@ -7,6 +7,7 @@
 {"@id":"?RecordHRESULT@@YAJJPEBD@Z","symbol_ids":["?RecordHRESULT@@YAJJPEBD@Z"]}
 {"@id":"?UCReleaseUse@CPublicUseCountWatcher@@UEAAKXZ","symbol_ids":["?UCReleaseUse@CPublicUseCountWatcher@@UEAAKXZ"]}
 {"@id":"AslEnvExpandStrings","symbol_ids":["AslEnvExpandStrings"]}
+{"@id":"Feature_Servicing_MercuryNewSdbTagsForBackup__private_IsEnabledDeviceUsage","symbol_ids":["Feature_Servicing_MercuryNewSdbTagsForBackup__private_IsEnabledDeviceUsage"]}
 {"@id":"__imp_load_IntersectRect","symbol_ids":["__imp_load_IntersectRect"]}
 {"@id":"__imp_load_SetWindowPos","symbol_ids":["__imp_load_SetWindowPos"]}
 {"@id":"`CD3D12Device::CreateFence'::`1'::dtor$0","symbol_ids":["`CD3D12Device::CreateFence'::`1'::dtor$0"]}

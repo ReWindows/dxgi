@@ -6,3 +6,4 @@
 {"@id":"?Unsubscribe@SubscriptionList@details_abi@wil@@QEAAXAEAVsrwlock@3@PEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z","symbol_ids":["?Unsubscribe@SubscriptionList@details_abi@wil@@QEAAXAEAVsrwlock@3@PEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z"]}
 {"@id":"?WaitForLinkConfigDone@CDXGIOutput@@QEAAJXZ","symbol_ids":["?WaitForLinkConfigDone@CDXGIOutput@@QEAAJXZ"]}
 {"@id":"`std::vector<CDXGIFactory *,std::allocator<CDXGIFactory *> >::_Reallocate_exactly'::`1'::catch$7","symbol_ids":["`std::vector<CDXGIFactory *,std::allocator<CDXGIFactory *> >::_Reallocate_exactly'::`1'::catch$7"]}
+{"@id":"wil_StagingConfig_LogStagedFeatureUsage","symbol_ids":["wil_StagingConfig_LogStagedFeatureUsage"]}

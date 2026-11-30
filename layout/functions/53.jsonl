@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":362016,"/size":64,"@id":"?CheckOverlaySupport@CDXGIHMDEmulatedOutput@@UEAAJW4DXGI_FORMAT@@PEAUIUnknown@@PEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":324512,"/size":480,"@id":"?FinalRelease@CDXGIOutputDuplication@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":187296,"/size":32,"@id":"?GetBackBufferImplicitRotationCount@CDXGISwapChain@@WDA@EAAIXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":159312,"/size":161,"@id":"?IsIndependentFlipSupported@CDXGIOutput@@UEAAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":588144,"/size":16,"@id":"?Reset@CHDRConverter@@UEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":642252,"/size":388,"@id":"AslpFileGetExeWrapper"}
-{"/cfg_edges":[],"/instructions":[],"/rva":196513,"/size":12,"@id":"`CDXGIFactory::CreateSwapChainValidate'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":360432,"/size":64,"@id":"?CheckOverlaySupport@CDXGIHMDEmulatedOutput@@UEAAJW4DXGI_FORMAT@@PEAUIUnknown@@PEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":322928,"/size":480,"@id":"?FinalRelease@CDXGIOutputDuplication@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":187392,"/size":32,"@id":"?GetBackBufferImplicitRotationCount@CDXGISwapChain@@WDA@EAAIXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":158368,"/size":161,"@id":"?IsIndependentFlipSupported@CDXGIOutput@@UEAAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":586304,"/size":16,"@id":"?Reset@CHDRConverter@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":640412,"/size":388,"@id":"AslpFileGetExeWrapper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":193109,"/size":12,"@id":"`CDXGIFactory::CreateSwapChainValidate'::`1'::dtor$2"}

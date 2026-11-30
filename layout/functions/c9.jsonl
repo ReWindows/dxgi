@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":30200,"/size":347,"@id":"??$emplace@U?$pair@U_GUID@@VCPrivateData@@@std@@@?$_Hash@V?$_Umap_traits@USGuid@@VCPrivateData@@V?$_Uhash_compare@USGuid@@V?$hash@USGuid@@@std@@U?$equal_to@USGuid@@@3@@std@@V?$allocator@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@4@$0A@@std@@@std@@QEAA?AU?$pair@V?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@std@@_N@1@$$QEAU?$pair@U_GUID@@VCPrivateData@@@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":420744,"/size":84,"@id":"??$rotate@PEAW4DXGI_GPU_PREFERENCE@@@std@@YAPEAW4DXGI_GPU_PREFERENCE@@PEAW41@00@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":529596,"/size":716,"@id":"??0CD3D12Device@@QEAA@AEBUTConstructorArgs@0@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":185616,"/size":32,"@id":"?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WNA@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":153220,"/size":135,"@id":"?ApplyHighDPIAwareShim@@YA_NPEAUHMONITOR__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":496752,"/size":176,"@id":"?CheckDirectFlipSupport@CDXGISwapChain@@UEAAJIPEAUIDXGIResource@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":398096,"/size":80,"@id":"?D3DKMTGetCachedHybridQueryValue@CDXGKernelEnumeration@@UEAAJPEAU_D3DKMT_HYBRID_LIST@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":313792,"/size":220,"@id":"?MicrosoftInternalNotifyFailure@details@wil@@YAXPEAUFailureInfo@2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":133712,"/size":16,"@id":"?PresentMultiplaneOverlay@CD3D12Device@@UEAAJPEAUIDXGIResource@@IPEBU_DXGI_PRESENT_MULTIPLANE_OVERLAY@@PEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":407568,"/size":64,"@id":"?SetAppCompatStringPointer@@YAX_KPEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":193824,"/size":19,"@id":"`ATL::CComObject<CDXGIFactory>::CreateInstance'::`1'::dtor$10"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44948,"/size":347,"@id":"??$emplace@U?$pair@U_GUID@@VCPrivateData@@@std@@@?$_Hash@V?$_Umap_traits@USGuid@@VCPrivateData@@V?$_Uhash_compare@USGuid@@V?$hash@USGuid@@@std@@U?$equal_to@USGuid@@@3@@std@@V?$allocator@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@4@$0A@@std@@@std@@QEAA?AU?$pair@V?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBUSGuid@@VCPrivateData@@@std@@@std@@@std@@@std@@_N@1@$$QEAU?$pair@U_GUID@@VCPrivateData@@@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":419112,"/size":84,"@id":"??$rotate@PEAW4DXGI_GPU_PREFERENCE@@@std@@YAPEAW4DXGI_GPU_PREFERENCE@@PEAW41@00@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":527836,"/size":716,"@id":"??0CD3D12Device@@QEAA@AEBUTConstructorArgs@0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":185712,"/size":32,"@id":"?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WNA@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":151284,"/size":135,"@id":"?ApplyHighDPIAwareShim@@YA_NPEAUHMONITOR__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":494992,"/size":176,"@id":"?CheckDirectFlipSupport@CDXGISwapChain@@UEAAJIPEAUIDXGIResource@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":396512,"/size":80,"@id":"?D3DKMTGetCachedHybridQueryValue@CDXGKernelEnumeration@@UEAAJPEAU_D3DKMT_HYBRID_LIST@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":312720,"/size":220,"@id":"?MicrosoftInternalNotifyFailure@details@wil@@YAXPEAUFailureInfo@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132816,"/size":16,"@id":"?PresentMultiplaneOverlay@CD3D12Device@@UEAAJPEAUIDXGIResource@@IPEBU_DXGI_PRESENT_MULTIPLANE_OVERLAY@@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":405936,"/size":64,"@id":"?SetAppCompatStringPointer@@YAX_KPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":195040,"/size":19,"@id":"`ATL::CComObject<CDXGIFactory>::CreateInstance'::`1'::dtor$10"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4640,"/size":12,"@id":"wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''"}

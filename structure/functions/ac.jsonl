@@ -4,7 +4,6 @@
 {"@id":"?SetMaximumFrameLatency@CDXGISwapChain@@UEAAJI@Z","symbol_ids":["?SetMaximumFrameLatency@CDXGISwapChain@@UEAAJI@Z"]}
 {"@id":"?SetOrdinalAndTakeRef@CDXGIAdapter@@QEAAXIPEAVCDXGIFactory@@PEAUHINSTANCE__@@@Z","symbol_ids":["?SetOrdinalAndTakeRef@CDXGIAdapter@@QEAAXIPEAVCDXGIFactory@@PEAUHINSTANCE__@@@Z"]}
 {"@id":"?what@ResultException@wil@@UEBAPEBDXZ","symbol_ids":["?what@ResultException@wil@@UEBAPEBDXZ"]}
-{"@id":"Feature_Mercury_App_Backup_V2__private_IsEnabled","symbol_ids":["Feature_Mercury_App_Backup_V2__private_IsEnabled"]}
 {"@id":"SdbpGetMappedTagData","symbol_ids":["SdbpGetMappedTagData"]}
 {"@id":"SdbpGetPathAppPatch","symbol_ids":["SdbpGetPathAppPatch"]}
 {"@id":"__imp_load_GetMonitorInfoW","symbol_ids":["__imp_load_GetMonitorInfoW"]}

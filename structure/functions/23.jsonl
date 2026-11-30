@@ -7,6 +7,7 @@
 {"@id":"?GetTargetRect@CDXGISwapChain@@UEAAJPEAUtagRECT@@@Z","symbol_ids":["?GetTargetRect@CDXGISwapChain@@UEAAJPEAUtagRECT@@@Z"]}
 {"@id":"?MaximizedWindowedSwapEffectTransition@CModule@@QEBA_NAEBUSAdapterDesc@@@Z","symbol_ids":["?MaximizedWindowedSwapEffectTransition@CModule@@QEBA_NAEBUSAdapterDesc@@@Z","CModule::MaximizedWindowedSwapEffectTransition"]}
 {"@id":"?_Calculate_growth@?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@AEBA_K_K@Z","symbol_ids":["?_Calculate_growth@?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@AEBA_K_K@Z"]}
+{"@id":"Feature_Servicing_MercuryNewSdbTagsForBackup__private_IsEnabledFallback","symbol_ids":["Feature_Servicing_MercuryNewSdbTagsForBackup__private_IsEnabledFallback"]}
 {"@id":"SdbpCheckMatchingDevice","symbol_ids":["SdbpCheckMatchingDevice"]}
 {"@id":"__imp_load_GetWindowThreadProcessId","symbol_ids":["__imp_load_GetWindowThreadProcessId"]}
 {"@id":"__local_stdio_scanf_options","symbol_ids":["__local_stdio_scanf_options"]}

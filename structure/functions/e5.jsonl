@@ -12,3 +12,4 @@
 {"@id":"`CDestructionNotifier::Destroy'::`1'::dtor$0","symbol_ids":["`CDestructionNotifier::Destroy'::`1'::dtor$0"]}
 {"@id":"`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$3","symbol_ids":["`CLazyModule::UpdateGlobalDCompositionInfo'::`1'::dtor$3"]}
 {"@id":"`FullscreenWatchdogThreadWorker'::`1'::catch$61","symbol_ids":["`FullscreenWatchdogThreadWorker'::`1'::catch$61"]}
+{"@id":"wil_details_RtlRegisterFeatureConfigurationChangeNotification","symbol_ids":["wil_details_RtlRegisterFeatureConfigurationChangeNotification"]}

@@ -8,7 +8,6 @@
 {"@id":"?IsHDREnabled@CDXGISwapChain@@QEAA_NXZ","symbol_ids":["?IsHDREnabled@CDXGISwapChain@@QEAA_NXZ","CDXGISwapChain::IsHDREnabled"]}
 {"@id":"?IsProcessDWM@@YAHXZ","symbol_ids":["?IsProcessDWM@@YAHXZ"]}
 {"@id":"?ReleaseHybridFSSurfaces@CDXGISwapChain@@AEAAXXZ","symbol_ids":["?ReleaseHybridFSSurfaces@CDXGISwapChain@@AEAAXXZ","CDXGISwapChain::ReleaseHybridFSSurfaces"]}
-{"@id":"?wil_details_RecordCachedUsage@@YAXIPEAUwil_details_FeatureReportingCache@@P6AXIIIPEBD@Z@Z","symbol_ids":["?wil_details_RecordCachedUsage@@YAXIPEAUwil_details_FeatureReportingCache@@P6AXIIIPEBD@Z@Z","wil_details_RecordCachedUsage"]}
 {"@id":"AslStringSearchA","symbol_ids":["AslStringSearchA"]}
 {"@id":"`CLazyModule::ETWRundown'::`1'::dtor$2","symbol_ids":["`CLazyModule::ETWRundown'::`1'::dtor$2"]}
 {"@id":"`ConvertingRotatingStretchBlt'::`1'::dtor$0","symbol_ids":["`ConvertingRotatingStretchBlt'::`1'::dtor$0"]}

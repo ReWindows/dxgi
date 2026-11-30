@@ -20,3 +20,4 @@
 {"@id":"`CDXGIFactory::CreateSwapChainImpl'::`1'::catch$19","symbol_ids":["`CDXGIFactory::CreateSwapChainImpl'::`1'::catch$19"]}
 {"@id":"`CDXGISwapChain::InitBufferConverter'::`1'::dtor$0","symbol_ids":["`CDXGISwapChain::InitBufferConverter'::`1'::dtor$0"]}
 {"@id":"`TComObject<CD3D12Device>::CreateInstance'::`1'::dtor$2","symbol_ids":["`TComObject<CD3D12Device>::CreateInstance'::`1'::dtor$2"]}
+{"@id":"wil_details_FeatureStateCache_TryEnableDeviceUsageFastPath","symbol_ids":["wil_details_FeatureStateCache_TryEnableDeviceUsageFastPath"]}

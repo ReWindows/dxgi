@@ -6,7 +6,6 @@
 {"@id":"?Release@?$CComObject@VCDXGIOutput@@@ATL@@UEAAKXZ","symbol_ids":["?Release@?$CComObject@VCDXGIOutput@@@ATL@@UEAAKXZ"]}
 {"@id":"?SetDisplaySurface@CDXGIOutput@@UEAAJPEAUIDXGISurface@@@Z","symbol_ids":["?SetDisplaySurface@CDXGIOutput@@UEAAJPEAUIDXGISurface@@@Z"]}
 {"@id":"?WarpEndSystemMemoryCreation@CDXGIOutputDuplication@@AEAAXPEAVIWarpPrivateAPI@@J@Z","symbol_ids":["?WarpEndSystemMemoryCreation@CDXGIOutputDuplication@@AEAAXPEAVIWarpPrivateAPI@@J@Z"]}
-{"@id":"?wil_RtlStagingConfig_QueryFeatureState@@YAHPEAUwil_FeatureState@@IHPEAH@Z","symbol_ids":["?wil_RtlStagingConfig_QueryFeatureState@@YAHPEAUwil_FeatureState@@IHPEAH@Z","wil_RtlStagingConfig_QueryFeatureState"]}
 {"@id":"SdbpFindFirstNamedTagHelper","symbol_ids":["SdbpFindFirstNamedTagHelper"]}
 {"@id":"__imp_load_QueryFullPreferenceData","symbol_ids":["__imp_load_QueryFullPreferenceData"]}
 {"@id":"__imp_load_SetForegroundWindow","symbol_ids":["__imp_load_SetForegroundWindow"]}

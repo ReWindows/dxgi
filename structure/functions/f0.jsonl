@@ -8,7 +8,6 @@
 {"@id":"?PresentBuffer@CDXGISwapChain@@UEAAJIII@Z","symbol_ids":["?PresentBuffer@CDXGISwapChain@@UEAAJIII@Z"]}
 {"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@WMA@EAAKXZ","symbol_ids":["?Release@?$CComObject@VCDXGIFactory@@@ATL@@WMA@EAAKXZ"]}
 {"@id":"?SetDecodeBuffer@CDXGISwapChain@@IEAAXPEAUIDXGIResource@@@Z","symbol_ids":["?SetDecodeBuffer@CDXGISwapChain@@IEAAXPEAUIDXGIResource@@@Z"]}
-{"@id":"?wil_details_NtQueryWnfStateData@@YAJPEBU__WIL__WNF_STATE_NAME@@PEBU__WIL__WNF_TYPE_ID@@PEBXPEAKPEAX3@Z","symbol_ids":["?wil_details_NtQueryWnfStateData@@YAJPEBU__WIL__WNF_STATE_NAME@@PEBU__WIL__WNF_TYPE_ID@@PEBXPEAKPEAX3@Z"]}
 {"@id":"McGenControlCallbackV2","symbol_ids":["McGenControlCallbackV2"]}
 {"@id":"__imp_load_CloseServiceHandle","symbol_ids":["__imp_load_CloseServiceHandle"]}
 {"@id":"`DXGICreateLightweightDeviceForAdapter'::`1'::catch$4","symbol_ids":["`DXGICreateLightweightDeviceForAdapter'::`1'::catch$4"]}

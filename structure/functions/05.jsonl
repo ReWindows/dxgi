@@ -14,3 +14,4 @@
 {"@id":"`AdapterEnumWnfCallback'::`1'::dtor$0","symbol_ids":["`AdapterEnumWnfCallback'::`1'::dtor$0"]}
 {"@id":"`CDXGIFactory::EnumAdapterByGpuPreference'::`1'::dtor$0","symbol_ids":["`CDXGIFactory::EnumAdapterByGpuPreference'::`1'::dtor$0"]}
 {"@id":"`CHDRConverterDx11::Initialize'::`1'::dtor$0","symbol_ids":["`CHDRConverterDx11::Initialize'::`1'::dtor$0"]}
+{"@id":"wil_details_NtUpdateWnfStateData","symbol_ids":["wil_details_NtUpdateWnfStateData"]}

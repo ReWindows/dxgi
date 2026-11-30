@@ -13,3 +13,4 @@
 {"@id":"`CDXGISwapChain::FlipHybridPrimary'::`1'::catch$3","symbol_ids":["`CDXGISwapChain::FlipHybridPrimary'::`1'::catch$3"]}
 {"@id":"`CDXGISwapChain::PresentFullscreenFlip'::`1'::dtor$0","symbol_ids":["`CDXGISwapChain::PresentFullscreenFlip'::`1'::dtor$0"]}
 {"@id":"`CLazyModule::DCompositionInfo::DestroySprite'::`1'::dtor$0","symbol_ids":["`CLazyModule::DCompositionInfo::DestroySprite'::`1'::dtor$0"]}
+{"@id":"wil_QueryFeatureState","symbol_ids":["wil_QueryFeatureState"]}

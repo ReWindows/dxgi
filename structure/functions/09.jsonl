@@ -8,7 +8,7 @@
 {"@id":"?GetSharedHandle@CD3D12Resource@@UEAAJPEAPEAX@Z","symbol_ids":["?GetSharedHandle@CD3D12Resource@@UEAAJPEAPEAX@Z"]}
 {"@id":"?LOTryEnter@CDXGIFactory@@UEAAHXZ","symbol_ids":["?LOTryEnter@CDXGIFactory@@UEAAHXZ"]}
 {"@id":"?ScenarioEnterOrLeaveFullscreen@CDXGISwapChain@@QEAAJPEAVCDXGIOutput@@_N@Z","symbol_ids":["?ScenarioEnterOrLeaveFullscreen@CDXGISwapChain@@QEAAJPEAVCDXGIOutput@@_N@Z","CDXGISwapChain::ScenarioEnterOrLeaveFullscreen"]}
-{"@id":"?UpdateCount@UsageIndexProperty@details_abi@wil@@QEAAXI@Z","symbol_ids":["?UpdateCount@UsageIndexProperty@details_abi@wil@@QEAAXI@Z"]}
+{"@id":"?UpdateCount@UsageIndexProperty@details_abi@wil@@QEAAXI@Z","symbol_ids":["?UpdateCount@UsageIndexProperty@details_abi@wil@@QEAAXI@Z","wil::details_abi::UsageIndexProperty::UpdateCount"]}
 {"@id":"AslpFileStringTokenize","symbol_ids":["AslpFileStringTokenize"]}
 {"@id":"McTemplateU0qqqqx_EtwEventWriteTransfer","symbol_ids":["McTemplateU0qqqqx_EtwEventWriteTransfer"]}
 {"@id":"SdbInitDatabaseEx$filt$0","symbol_ids":["SdbInitDatabaseEx$filt$0"]}
