@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":219474,"/size":92,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAHAAAO@@@V?$Valid@$0IIHKAAAF@@@V?$Valid@$0IHKAAAG@@@V?$Valid@$0IHKAAAH@@@V?$Valid@$0IIHKAAAK@@@V?$Valid@$0IHKAAAB@@@V?$Valid@$0IHKAAAK@@@V?$Valid@$0IHKAACP@@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@@@@@YAII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":153736,"/size":40,"@id":"??1UniqueHMODULE@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":220114,"/size":92,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAHAAAO@@@V?$Valid@$0IIHKAAAF@@@V?$Valid@$0IHKAAAG@@@V?$Valid@$0IHKAAAH@@@V?$Valid@$0IIHKAAAK@@@V?$Valid@$0IHKAAAB@@@V?$Valid@$0IHKAAAK@@@V?$Valid@$0IHKAACP@@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@VNoOp@@@@@@YAII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":153752,"/size":40,"@id":"??1UniqueHMODULE@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":76208,"/size":898,"@id":"?EnumAdapterImpl@CDXGIFactory@@QEAAJIPEAPEAUIDXGIAdapter1@@_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":96696,"/size":64,"@id":"?HasAnyHdrOutput@CModule@@QEAA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":349360,"/size":192,"@id":"?RegisterDestructionCallback@CDestructionNotifier@@UEAAJP6AXPEAX@Z0PEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":145312,"/size":32,"@id":"?ReleaseLock@CLockedFactoryChild@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":350048,"/size":192,"@id":"?RegisterDestructionCallback@CDestructionNotifier@@UEAAJP6AXPEAX@Z0PEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":145328,"/size":32,"@id":"?ReleaseLock@CLockedFactoryChild@@UEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":21776,"/size":48,"@id":"AslLogCallPrintf"}
 {"/cfg_edges":[],"/instructions":[],"/rva":20576,"/size":456,"@id":"RtlFileMapMapView"}

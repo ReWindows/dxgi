@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":177200,"/size":44,"@id":"?AddRef@?$CComCachedTearOffObject@VCDXGISwapChainDWMLegacy@@@ATL@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":158032,"/size":16,"@id":"?UCDestroy@CPublicUseCountWatcher@@UEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":351588,"/size":124,"@id":"?_Buy@?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@IEAA_N_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":333152,"/size":48,"@id":"?__clone@?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEBAXPEAV?$__base@$$A6A_NPEAX_K01I@Z@23@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":609520,"/size":216,"@id":"AslRegWildcardFindFirst"}
-{"/cfg_edges":[],"/instructions":[],"/rva":619872,"/size":420,"@id":"AslpFileGetChecksumAttributes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":539238,"/size":30,"@id":"`CD3D12Device::GetCaps'::`1'::catch$5"}
-{"/cfg_edges":[],"/instructions":[],"/rva":442106,"/size":43,"@id":"`CDXGIFactory::EnumAdapterByGpuPreference'::`1'::catch$5"}
-{"/cfg_edges":[],"/instructions":[],"/rva":205216,"/size":32,"@id":"`std::_Tree_buy<std::pair<_LUID const ,bool>,std::allocator<std::pair<_LUID const ,bool> > >::_Buynode<std::pair<_LUID,bool> >'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":506923,"/size":32,"@id":"`std::_Tree_buy<std::pair<std::pair<_LUID,unsigned __int64> const ,IDXGILightweightDevice *>,std::allocator<std::pair<std::pair<_LUID,unsigned __int64> const ,IDXGILightweightDevice *> > >::_Buynode<std::pair<std::pair<_LUID,unsigned __int64>,IDXGILightweightDevice *> >'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":177248,"/size":44,"@id":"?AddRef@?$CComCachedTearOffObject@VCDXGISwapChainDWMLegacy@@@ATL@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":158048,"/size":16,"@id":"?UCDestroy@CPublicUseCountWatcher@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":352276,"/size":124,"@id":"?_Buy@?$vector@USOutputDesc@@V?$allocator@USOutputDesc@@@std@@@std@@IEAA_N_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":333840,"/size":48,"@id":"?__clone@?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEBAXPEAV?$__base@$$A6A_NPEAX_K01I@Z@23@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":610272,"/size":216,"@id":"AslRegWildcardFindFirst"}
+{"/cfg_edges":[],"/instructions":[],"/rva":620624,"/size":420,"@id":"AslpFileGetChecksumAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":539990,"/size":30,"@id":"`CD3D12Device::GetCaps'::`1'::catch$5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":442794,"/size":43,"@id":"`CDXGIFactory::EnumAdapterByGpuPreference'::`1'::catch$5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205856,"/size":32,"@id":"`std::_Tree_buy<std::pair<_LUID const ,bool>,std::allocator<std::pair<_LUID const ,bool> > >::_Buynode<std::pair<_LUID,bool> >'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":507675,"/size":32,"@id":"`std::_Tree_buy<std::pair<std::pair<_LUID,unsigned __int64> const ,IDXGILightweightDevice *>,std::allocator<std::pair<std::pair<_LUID,unsigned __int64> const ,IDXGILightweightDevice *> > >::_Buynode<std::pair<std::pair<_LUID,unsigned __int64>,IDXGILightweightDevice *> >'::`1'::catch$0"}

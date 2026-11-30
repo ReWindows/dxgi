@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":145280,"/size":32,"@id":"??0?$CComPtr@UID3D12CommandAllocator@@@ATL@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":145296,"/size":32,"@id":"??0?$CComPtr@UID3D12CommandAllocator@@@ATL@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":96984,"/size":332,"@id":"??1CLazyModule@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":49316,"/size":68,"@id":"?CleanupThread@?$ThreadAffinitizedWorkerThread@W4MUTEX_COMMANDS@@@@IEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":472368,"/size":84,"@id":"?GetColorSpace@CDXGISwapChain@@UEAA?AW4DXGI_MULTIPLANE_OVERLAY_YCbCr_FLAGS@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":473056,"/size":84,"@id":"?GetColorSpace@CDXGISwapChain@@UEAA?AW4DXGI_MULTIPLANE_OVERLAY_YCbCr_FLAGS@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":34704,"/size":132,"@id":"?GetPrimaryVidPnSourceId@CDXGIBaseAdapter@@UEAAIXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":343548,"/size":12,"@id":"`CDXGIOutputDuplication::Initialize'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":593321,"/size":30,"@id":"`CHDRConverterDx11::Initialize'::`1'::catch$31"}
-{"/cfg_edges":[],"/instructions":[],"/rva":511940,"/size":30,"@id":"`DXGICreateLightweightDeviceForAdapter'::`1'::catch$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":202491,"/size":32,"@id":"`std::vector<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<HWND__ * const,CLazyModule::DCompositionInfo> > > >,std::_Wrap_alloc<std::allocator<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<HWND__ * const,CLazyModule::DCompositionInfo> > > > > > >::_Reallocate'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":344236,"/size":12,"@id":"`CDXGIOutputDuplication::Initialize'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":594073,"/size":30,"@id":"`CHDRConverterDx11::Initialize'::`1'::catch$31"}
+{"/cfg_edges":[],"/instructions":[],"/rva":512692,"/size":30,"@id":"`DXGICreateLightweightDeviceForAdapter'::`1'::catch$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203131,"/size":32,"@id":"`std::vector<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<HWND__ * const,CLazyModule::DCompositionInfo> > > >,std::_Wrap_alloc<std::allocator<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<HWND__ * const,CLazyModule::DCompositionInfo> > > > > > >::_Reallocate'::`1'::catch$0"}

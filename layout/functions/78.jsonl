@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":520600,"/size":284,"@id":"??$Write@U?$_tlgWrapperByVal@$03@@U?$_tlgWrapperByVal@$00@@U1@U1@U1@U_tlgWrapperPtrSize@@U3@U3@U3@U3@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EtwEventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$03@@AEBU?$_tlgWrapperByVal@$00@@333AEBU_tlgWrapperPtrSize@@5555@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":151032,"/size":124,"@id":"??0CDestructionNotifier@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":374784,"/size":64,"@id":"??_ECSourceBitsDIBSection@@UEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":157312,"/size":32,"@id":"?AddRef@?$CDXGIIUnknownNotifier@VCDXGISwapChain@@VCDXGIFactory@@@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":189896,"/size":16,"@id":"?RecordJournal@@YAXIPEBD_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":521352,"/size":284,"@id":"??$Write@U?$_tlgWrapperByVal@$03@@U?$_tlgWrapperByVal@$00@@U1@U1@U1@U_tlgWrapperPtrSize@@U3@U3@U3@U3@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EtwEventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$03@@AEBU?$_tlgWrapperByVal@$00@@333AEBU_tlgWrapperPtrSize@@5555@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":151048,"/size":124,"@id":"??0CDestructionNotifier@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":375472,"/size":64,"@id":"??_ECSourceBitsDIBSection@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":157328,"/size":32,"@id":"?AddRef@?$CDXGIIUnknownNotifier@VCDXGISwapChain@@VCDXGIFactory@@@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":189944,"/size":16,"@id":"?RecordJournal@@YAXIPEBD_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5168,"/size":160,"@id":"RtlDownlevelGetNtSystemRoot"}
-{"/cfg_edges":[],"/instructions":[],"/rva":180996,"/size":218,"@id":"__security_init_cookie"}
+{"/cfg_edges":[],"/instructions":[],"/rva":181044,"/size":218,"@id":"__security_init_cookie"}

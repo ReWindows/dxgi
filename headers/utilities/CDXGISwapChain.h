@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from dxgi.dll by Windissect. 252 member(s).
+// Reconstructed from dxgi.dll by Windissect. 253 member(s).
 class CDXGISwapChain {
 public:
     class BufferConverterInfo;
@@ -299,6 +299,9 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsMaximizedWindowedUpgradesEnabled@CDXGISwapChain@@QEBA_NXZ
     bool IsMaximizedWindowedUpgradesEnabled() const;
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?IsRotationExplicit@CDXGISwapChain@@QEBA_NXZ
+    bool IsRotationExplicit() const;
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsTemporaryMonoSupported@CDXGISwapChain@@UEAAHXZ
     virtual int IsTemporaryMonoSupported();
