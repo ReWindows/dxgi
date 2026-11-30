@@ -16,4 +16,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":609888,"/size":84,"@id":"SdbGetTagFromTagID"}
 {"/cfg_edges":[],"/instructions":[],"/rva":414829,"/size":12,"@id":"`<lambda_d254e9632de685c8c421165889285038>::operator()'::`1'::dtor$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":457773,"/size":12,"@id":"`TComObject<CD3D12Device>::CreateInstance'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":173848,"/size":68,"@id":"wil_details_FeatureStateCache_TryEnableDeviceUsageFastPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174420,"/size":68,"@id":"wil_details_FeatureStateCache_TryEnableDeviceUsageFastPath"}

@@ -1,5 +1,5 @@
-{"/rva":719384,"/size":0,"/vaddr":6443170328,"@id":"??_C@_06FHFOAHML@system@"}
-{"/rva":745760,"/size":0,"/vaddr":6443196704,"@id":"??_C@_0BG@IFOMCLGM@Unknown?5file?5encoding@"}
+{"/rva":719352,"/size":0,"/vaddr":6443170296,"@id":"??_C@_06FHFOAHML@system@"}
+{"/rva":745784,"/size":0,"/vaddr":6443196728,"@id":"??_C@_0BG@IFOMCLGM@Unknown?5file?5encoding@"}
 {"/rva":730952,"/size":0,"/vaddr":6443181896,"@id":"??_C@_0BP@FBDBOKFK@AslpEnvResolveVars?5failed?5?$FL?$CFx?$FN@"}
 {"/rva":668032,"/size":0,"/vaddr":6443118976,"@id":"??_C@_0CA@IKEDNEKH@D3DKMTOpenAdapterFromDeviceName@"}
 {"/rva":492320,"/size":52,"/vaddr":6442943264,"@id":"?AddRef@?$CUseCountedObject@VCD3D12Resource@@@@UEAAKXZ"}
@@ -12,10 +12,10 @@
 {"/rva":184736,"/size":16,"/vaddr":6442635680,"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@WLI@EAAKXZ"}
 {"/rva":861792,"/size":0,"/vaddr":6443312736,"@id":"?depth@?4??SetLastError@wil@@YAXAEBUFailureInfo@2@@Z@4JC"}
 {"/rva":477972,"/size":124,"/vaddr":6442928916,"@id":"?erase@?$vector@IV?$allocator@I@std@@@std@@QEAA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@I@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@I@std@@@std@@@2@0@Z"}
-{"/rva":824040,"/size":0,"/vaddr":6443274984,"@id":"Feature_Servicing_Dcr_24_02_NonSec__private_descriptor"}
+{"/rva":824008,"/size":0,"/vaddr":6443274952,"@id":"Feature_Servicing_Dcr_24_02_NonSec__private_descriptor"}
 {"/rva":861424,"/size":0,"/vaddr":6443312368,"@id":"Feature_Standalone_24_10_NonSec__private_reporting"}
 {"/rva":544540,"/size":36,"/vaddr":6442995484,"@id":"RtlULongLongAdd"}
-{"/rva":824664,"/size":0,"/vaddr":6443275608,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_rtcore_gdi_devcaps_l1_1_0_dll"}
+{"/rva":824632,"/size":0,"/vaddr":6443275576,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_rtcore_gdi_devcaps_l1_1_0_dll"}
 {"/rva":897672,"/size":0,"/vaddr":6443348616,"@id":"__imp_AttachThreadInput"}
 {"/rva":658768,"/size":0,"/vaddr":6443109712,"@id":"__imp_HeapReAlloc"}
 {"/rva":660704,"/size":0,"/vaddr":6443111648,"@id":"__imp_RtlInitUnicodeString"}

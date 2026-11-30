@@ -13,7 +13,7 @@
 {"/rva":861248,"/size":0,"/vaddr":6443312192,"@id":"?g_pfnRaiseFailFastException@details@wil@@3P6AXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@ZEA"}
 {"/rva":583148,"/size":100,"/vaddr":6443034092,"@id":"SdbpCleanupLocalDatabaseSupport"}
 {"/rva":666392,"/size":0,"/vaddr":6443117336,"@id":"_GUID_189819f1_1db6_4b57_be54_1821339b85f7"}
-{"/rva":824856,"/size":0,"/vaddr":6443275800,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntuser_message_l1_1_0_dll"}
+{"/rva":824824,"/size":0,"/vaddr":6443275768,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntuser_message_l1_1_0_dll"}
 {"/rva":897104,"/size":0,"/vaddr":6443348048,"@id":"__imp_CoUninitialize"}
 {"/rva":660600,"/size":0,"/vaddr":6443111544,"@id":"__imp_ZwEnumerateKey"}
 {"/rva":659912,"/size":0,"/vaddr":6443110856,"@id":"__imp___CxxFrameHandler3"}

@@ -9,4 +9,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":468874,"/size":47,"@id":"`CDXGIIndirectSwapChain::AddBuffer'::`1'::catch$4"}
 {"/cfg_edges":[],"/instructions":[],"/rva":304406,"/size":59,"@id":"`CDXGIOutputDuplication::ReleaseFrame'::`1'::catch$4"}
 {"/cfg_edges":[],"/instructions":[],"/rva":195777,"/size":12,"@id":"`CMTUseCountedObject<CDXGISwapChainApplicationClass>::CMTUseCountedObject<CDXGISwapChainApplicationClass>'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":174248,"/size":136,"@id":"wil_details_IsEnabledFallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174820,"/size":136,"@id":"wil_details_IsEnabledFallback"}

@@ -2,12 +2,12 @@
 {"/rva":319520,"/size":180,"/vaddr":6442770464,"@id":"??$StretchScanline@$0BN@$0FJ@@@YAXPEAEII0II@Z"}
 {"/rva":130536,"/size":0,"/vaddr":6442581480,"@id":"??1CETWEvent_IDXGISwapChain_GetDesc@@QEAA@XZ"}
 {"/rva":86992,"/size":0,"/vaddr":6442537936,"@id":"??1heap_buffer@details_abi@wil@@QEAA@XZ"}
-{"/rva":711496,"/size":0,"/vaddr":6443162440,"@id":"??_C@_08HCCGBDO@R16_SINT@"}
+{"/rva":711464,"/size":0,"/vaddr":6443162408,"@id":"??_C@_08HCCGBDO@R16_SINT@"}
 {"/rva":678392,"/size":0,"/vaddr":6443129336,"@id":"??_C@_08KFPKLAKH@ReturnHr@"}
 {"/rva":673424,"/size":0,"/vaddr":6443124368,"@id":"??_C@_0BC@LEEIKBAL@filename_too_long@"}
 {"/rva":674632,"/size":0,"/vaddr":6443125576,"@id":"??_C@_0BG@OEMDKMEE@operation?5would?5block@"}
-{"/rva":684024,"/size":0,"/vaddr":6443134968,"@id":"??_C@_0CO@JIHIPGME@AslpFileGetPeExportNameExeWrapp@"}
-{"/rva":724784,"/size":0,"/vaddr":6443175728,"@id":"??_C@_0ED@IODECFCH@Software?2Microsoft?2Windows?5NT?2C@"}
+{"/rva":684120,"/size":0,"/vaddr":6443135064,"@id":"??_C@_0CO@JIHIPGME@AslpFileGetPeExportNameExeWrapp@"}
+{"/rva":724752,"/size":0,"/vaddr":6443175696,"@id":"??_C@_0ED@IODECFCH@Software?2Microsoft?2Windows?5NT?2C@"}
 {"/rva":676672,"/size":0,"/vaddr":6443127616,"@id":"??_C@_1EA@PGANHBFF@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAn?$AAt?$AAu?$AAs@"}
 {"/rva":472760,"/size":28,"/vaddr":6442923704,"@id":"?IsNonSequenceConsumer@CDXGIIndirectSwapChain@@AEAA_NXZ"}
 {"/rva":295184,"/size":64,"/vaddr":6442746128,"@id":"?message@_Generic_error_category@std@@UEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@2@H@Z"}
@@ -15,7 +15,7 @@
 {"/procedure_size":125,"/rva":149664,"/size":125,"/vaddr":6442600608,"@id":"CDXGISwapChain::PrepareResizeBuffers"}
 {"/rva":649072,"/size":0,"/vaddr":6443100016,"@id":"Feature_Servicing_Dcr_23_11_NonSec__private_requiresFeatures"}
 {"/rva":582180,"/size":172,"/vaddr":6443033124,"@id":"SdbGuestHostArchsToRuntimePlatformFlag"}
-{"/rva":822976,"/size":0,"/vaddr":6443273920,"@id":"_CTA1J"}
+{"/rva":822944,"/size":0,"/vaddr":6443273888,"@id":"_CTA1J"}
 {"/procedure_size":35,"/rva":205066,"/size":35,"/vaddr":6442656010,"@id":"__DllMainCRTStartup$fin$8"}
 {"/procedure_size":12,"/rva":199095,"/size":12,"/vaddr":6442650039,"@id":"`ATL::CComObject<CDXGIOutput>::CreateInstance'::`1'::dtor$0"}
 {"/procedure_size":87,"/rva":348825,"/size":87,"/vaddr":6442799769,"@id":"`CDXGIOutput::FindClosestMatchingModeImpl'::`1'::catch$23"}

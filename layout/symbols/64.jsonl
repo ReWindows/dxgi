@@ -1,11 +1,11 @@
 {"/rva":67860,"/size":56,"/vaddr":6442518804,"@id":"??$_Uninit_move@PEAU?$pair@PEBUSAdapterDesc@@I@std@@PEAU12@V?$allocator@U?$pair@PEBUSAdapterDesc@@I@std@@@2@U12@@std@@YAPEAU?$pair@PEBUSAdapterDesc@@I@0@PEAU10@00AEAU?$_Wrap_alloc@V?$allocator@U?$pair@PEBUSAdapterDesc@@I@std@@@std@@@0@0U_Nonscalar_ptr_iterator_tag@0@@Z"}
 {"/rva":333856,"/size":0,"/vaddr":6442784800,"@id":"??1?$vector@UDISPLAYCONFIG_MODE_INFO@@V?$allocator@UDISPLAYCONFIG_MODE_INFO@@@std@@@std@@QEAA@XZ"}
-{"/rva":710424,"/size":0,"/vaddr":6443161368,"@id":"??_C@_0BC@EHMDNOME@R32G32B32A32_UINT@"}
-{"/rva":719288,"/size":0,"/vaddr":6443170232,"@id":"??_C@_0BL@JCIJNLFN@RtlNtStatusToDosErrorNoTeb@"}
-{"/rva":751648,"/size":0,"/vaddr":6443202592,"@id":"??_C@_0BO@JAPFOBDN@AslRegistryGetKey?5failed?5?$FL?$CFx?$FN@"}
-{"/rva":739304,"/size":0,"/vaddr":6443190248,"@id":"??_C@_0CD@ODGCHBAF@AslpFileLargeGetChecksumAttribu@"}
-{"/rva":733352,"/size":0,"/vaddr":6443184296,"@id":"??_C@_0DA@HFFCFNMM@AslRegistryBuildMachinePath?5fai@"}
-{"/rva":749888,"/size":0,"/vaddr":6443200832,"@id":"??_C@_1CA@JIADDLNO@?$AAC?$AAu?$AAs?$AAt?$AAo?$AAm?$AA?2?$AAC?$AAu?$AAs?$AAt?$AAo?$AAm?$AA6?$AA4@"}
+{"/rva":710392,"/size":0,"/vaddr":6443161336,"@id":"??_C@_0BC@EHMDNOME@R32G32B32A32_UINT@"}
+{"/rva":719256,"/size":0,"/vaddr":6443170200,"@id":"??_C@_0BL@JCIJNLFN@RtlNtStatusToDosErrorNoTeb@"}
+{"/rva":751592,"/size":0,"/vaddr":6443202536,"@id":"??_C@_0BO@JAPFOBDN@AslRegistryGetKey?5failed?5?$FL?$CFx?$FN@"}
+{"/rva":739192,"/size":0,"/vaddr":6443190136,"@id":"??_C@_0CD@ODGCHBAF@AslpFileLargeGetChecksumAttribu@"}
+{"/rva":733312,"/size":0,"/vaddr":6443184256,"@id":"??_C@_0DA@HFFCFNMM@AslRegistryBuildMachinePath?5fai@"}
+{"/rva":749904,"/size":0,"/vaddr":6443200848,"@id":"??_C@_1CA@JIADDLNO@?$AAC?$AAu?$AAs?$AAt?$AAo?$AAm?$AA?2?$AAC?$AAu?$AAs?$AAt?$AAo?$AAm?$AA6?$AA4@"}
 {"/rva":844192,"/size":0,"/vaddr":6443295136,"@id":"??_R0?AVResultException@wil@@@8"}
 {"/rva":395456,"/size":160,"/vaddr":6442846400,"@id":"?CreateSwapChainDWMFromHandle@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC1@@PEAUDXGI_SWAP_CHAIN_FULLSCREEN_DESC@@PEAXPEAPEAUIDXGISwapChainDWM@@@Z"}
 {"/rva":132284,"/size":48,"/vaddr":6442583228,"@id":"?DXGI_SDK_MSG_SWAPCHAIN@@YAXPEAUIDXGIDebugProducer@@W4DXGI_Message_Id@@ZZ"}

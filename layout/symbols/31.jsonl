@@ -9,12 +9,12 @@
 {"/rva":335276,"/size":88,"/vaddr":6442786220,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAHAAFH@@@V?$Valid@$0IAAHAAAF@@@V?$Valid@$0IIHKAAAE@@@V?$Valid@$0IIHKAACC@@@V?$Valid@$0IIHKAACI@@@V?$Valid@$0IIHKAADC@@@VNoOp@@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@@@VDXGIContractHrBase@@@@QEAAJXZ"}
 {"/rva":643376,"/size":0,"/vaddr":6443094320,"@id":"??_7?$CComObject@VCDXGIAdapter@@@ATL@@6BCDestructionNotifier@@@"}
 {"/rva":655920,"/size":0,"/vaddr":6443106864,"@id":"??_7?$CDelegatingUseCountedObject@VCD3D12Resource@@@@6BIUseCounted@@@"}
-{"/rva":743168,"/size":0,"/vaddr":6443194112,"@id":"??_C@_0BF@BCCGBNAE@No?5stringtable?5in?5DB@"}
-{"/rva":742152,"/size":0,"/vaddr":6443193096,"@id":"??_C@_0BG@LDNEOIAO@Can?8t?5convert?5tag?5ref@"}
+{"/rva":743240,"/size":0,"/vaddr":6443194184,"@id":"??_C@_0BF@BCCGBNAE@No?5stringtable?5in?5DB@"}
+{"/rva":742168,"/size":0,"/vaddr":6443193112,"@id":"??_C@_0BG@LDNEOIAO@Can?8t?5convert?5tag?5ref@"}
 {"/rva":680352,"/size":0,"/vaddr":6443131296,"@id":"??_C@_0BH@EEHHNMDB@Shell_SecondaryTrayWnd@"}
 {"/rva":670832,"/size":0,"/vaddr":6443121776,"@id":"??_C@_0BM@HDDGNAAE@D3DKMTGetAllocationPriority@"}
 {"/rva":670312,"/size":0,"/vaddr":6443121256,"@id":"??_C@_0CB@CLBOFFJO@D3DKMTOpenSyncObjectFromNtHandl@"}
-{"/rva":711744,"/size":0,"/vaddr":6443162688,"@id":"??_C@_0P@LANIGNLE@BC2_UNORM_SRGB@"}
+{"/rva":711712,"/size":0,"/vaddr":6443162656,"@id":"??_C@_0P@LANIGNLE@BC2_UNORM_SRGB@"}
 {"/rva":182256,"/size":16,"/vaddr":6442633200,"@id":"?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WHI@EAAKXZ"}
 {"/rva":424276,"/size":626,"/vaddr":6442875220,"@id":"?EnsureChildDeviceInternal@CDXGISwapChain@@QEAAJPEAUIDXGIAdapter@@W4DXGI_INTERNAL_CHILD_DEVICE_TYPE@@@Z"}
 {"/rva":126208,"/size":132,"/vaddr":6442577152,"@id":"?Release@?$CComObject@VCDXGIOutput@@@ATL@@UEAAKXZ"}
@@ -23,7 +23,7 @@
 {"/rva":69776,"/size":0,"/vaddr":6442520720,"@id":"?_Buynode0@?$_List_alloc@$0A@U?$_List_base_types@PEAVCDXGIOutput@@V?$allocator@PEAVCDXGIOutput@@@std@@@std@@@std@@QEAAPEAU?$_List_node@PEAVCDXGIOutput@@PEAX@2@PEAU32@0@Z"}
 {"/rva":129720,"/size":0,"/vaddr":6442580664,"@id":"?_Tidy@?$vector@EV?$allocator@E@std@@@std@@IEAAXXZ"}
 {"/procedure_size":98,"/rva":39028,"/size":98,"/vaddr":6442489972,"@id":"CRegistryWatcher::SetDWORDWatch"}
-{"/rva":847424,"/size":0,"/vaddr":6443298368,"@id":"HotPatchSpareGlobal6"}
+{"/rva":847432,"/size":0,"/vaddr":6443298376,"@id":"HotPatchSpareGlobal6"}
 {"/rva":576580,"/size":408,"/vaddr":6443027524,"@id":"SdbParseLayerString"}
 {"/rva":161976,"/size":18,"/vaddr":6442612920,"@id":"__imp_load_SetForegroundWindow"}
 {"/procedure_size":27,"/rva":502134,"/size":27,"/vaddr":6442953078,"@id":"`CD3D12Device::OpenSharedResource1'::`1'::catch$3"}

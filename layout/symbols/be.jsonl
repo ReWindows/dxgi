@@ -2,11 +2,11 @@
 {"/rva":507368,"/size":72,"/vaddr":6442958312,"@id":"??1CD3D12Fence@@QEAA@XZ"}
 {"/rva":334664,"/size":108,"/vaddr":6442785608,"@id":"??1CETWEvent_IDXGIOutput_GetGammaControlCapabilities@@QEAA@XZ"}
 {"/rva":673984,"/size":0,"/vaddr":6443124928,"@id":"??_C@_0BB@IECNJNOI@connection?5reset@"}
-{"/rva":744856,"/size":0,"/vaddr":6443195800,"@id":"??_C@_0BF@JLNLEIIN@Failed?5to?5read?5value@"}
+{"/rva":744736,"/size":0,"/vaddr":6443195680,"@id":"??_C@_0BF@JLNLEIIN@Failed?5to?5read?5value@"}
 {"/rva":670128,"/size":0,"/vaddr":6443121072,"@id":"??_C@_0CA@MFMGDCBA@D3DKMTOpenSynchronizationObject@"}
 {"/rva":683056,"/size":0,"/vaddr":6443134000,"@id":"??_C@_0EB@BCFHLMIL@QueryDirectXDatabaseForConfigIm@"}
 {"/rva":673720,"/size":0,"/vaddr":6443124664,"@id":"??_C@_0P@LDMLAFHI@address?5in?5use@"}
-{"/rva":748480,"/size":0,"/vaddr":6443199424,"@id":"??_C@_1BI@LCMGNPAJ@?$AAf?$AAr?$AAx?$AAm?$AAa?$AAi?$AAn?$AA?4?$AAs?$AAd?$AAb@"}
+{"/rva":748496,"/size":0,"/vaddr":6443199440,"@id":"??_C@_1BI@LCMGNPAJ@?$AAf?$AAr?$AAx?$AAm?$AAa?$AAi?$AAn?$AA?4?$AAs?$AAd?$AAb@"}
 {"/rva":38640,"/size":40,"/vaddr":6442489584,"@id":"?DoesProcessHaveAnyAdapterBlockList@@YAHXZ"}
 {"/rva":306092,"/size":284,"/vaddr":6442757036,"@id":"?InitMutex@CDXGIMutexInSeparateThread@@QEAAJPEBG@Z"}
 {"/rva":108964,"/size":0,"/vaddr":6442559908,"@id":"?InitializeSwapChainBuffers@CDXGISwapChain@@QEAAXAEBUTConstructorArgs@1@@Z"}
@@ -17,7 +17,7 @@
 {"/rva":295408,"/size":16,"/vaddr":6442746352,"@id":"?name@_System_error_category@std@@UEBAPEBDXZ"}
 {"/procedure_size":280,"/rva":16304,"/size":280,"/vaddr":6442467248,"@id":"CDXGISwapChain::SetMaximumFrameLatency"}
 {"/rva":679248,"/size":0,"/vaddr":6443130192,"@id":"EventDWMRedirectionChange"}
-{"/rva":721120,"/size":0,"/vaddr":6443172064,"@id":"IDXGIFactory_MakeWindowAssociation_Start"}
+{"/rva":721088,"/size":0,"/vaddr":6443172032,"@id":"IDXGIFactory_MakeWindowAssociation_Start"}
 {"/rva":159548,"/size":139,"/vaddr":6442610492,"@id":"__imp_load_CreateCompatibleDC"}
 {"/procedure_size":27,"/rva":470131,"/size":27,"/vaddr":6442921075,"@id":"`ATL::CComObject<CDXGILightweightDevice>::CreateInstance'::`1'::catch$1"}
 {"/procedure_size":12,"/rva":303286,"/size":12,"/vaddr":6442754230,"@id":"`CDXGIOutputDuplication::Initialize'::`1'::dtor$1"}

@@ -3,19 +3,19 @@
 {"/rva":26360,"/size":0,"/vaddr":6442477304,"@id":"??0?$CComPtrBase@UID3D12LifetimeTracker@@@ATL@@IEAA@PEAUID3D12LifetimeTracker@@@Z"}
 {"/rva":466508,"/size":544,"/vaddr":6442917452,"@id":"??0CDXGIIndirectSwapChain@@QEAA@AEBUTConstructorArgs@0@PEAUILockOwner@@@Z"}
 {"/rva":106976,"/size":0,"/vaddr":6442557920,"@id":"??1?$CComPtr@UIDXGILightweightDevice@@@ATL@@QEAA@XZ"}
-{"/rva":712200,"/size":0,"/vaddr":6443163144,"@id":"??_C@_04IJHIHDPK@Y410@"}
+{"/rva":712168,"/size":0,"/vaddr":6443163112,"@id":"??_C@_04IJHIHDPK@Y410@"}
 {"/rva":674336,"/size":0,"/vaddr":6443125280,"@id":"??_C@_07PLECNNKG@no?5link@"}
-{"/rva":713720,"/size":0,"/vaddr":6443164664,"@id":"??_C@_0BE@IGIKIGHA@ASTC_12X12_TYPELESS@"}
-{"/rva":752352,"/size":0,"/vaddr":6443203296,"@id":"??_C@_0BK@MJABDLLC@AslPathIsOnRemovableMedia@"}
+{"/rva":713688,"/size":0,"/vaddr":6443164632,"@id":"??_C@_0BE@IGIKIGHA@ASTC_12X12_TYPELESS@"}
+{"/rva":752328,"/size":0,"/vaddr":6443203272,"@id":"??_C@_0BK@MJABDLLC@AslPathIsOnRemovableMedia@"}
 {"/rva":683408,"/size":0,"/vaddr":6443134352,"@id":"??_C@_1BC@MAMPPFNN@?$AA?2?$AA?$DP?$AA?$DP?$AA?2?$AAU?$AAN?$AAC?$AA?2@"}
-{"/rva":748920,"/size":0,"/vaddr":6443199864,"@id":"??_C@_1BC@OEIIADGE@?$AA?2?$AAL?$AAa?$AAy?$AAe?$AAr?$AAs?$AA?2@"}
-{"/rva":731064,"/size":0,"/vaddr":6443182008,"@id":"??_C@_1CM@JBIGCHCD@?$AA?$CF?$AAs?$AAy?$AAs?$AAt?$AAe?$AAm?$AAr?$AAo?$AAo?$AAt?$AA?$CF?$AA?2?$AAs?$AAy@"}
+{"/rva":749080,"/size":0,"/vaddr":6443200024,"@id":"??_C@_1BC@OEIIADGE@?$AA?2?$AAL?$AAa?$AAy?$AAe?$AAr?$AAs?$AA?2@"}
+{"/rva":730984,"/size":0,"/vaddr":6443181928,"@id":"??_C@_1CM@JBIGCHCD@?$AA?$CF?$AAs?$AAy?$AAs?$AAt?$AAe?$AAm?$AAr?$AAo?$AAo?$AAt?$AA?$CF?$AA?2?$AAs?$AAy@"}
 {"/rva":133520,"/size":16,"/vaddr":6442584464,"@id":"?CheckMultiPlaneOverlayColorSpaceSupport@CD3D12Device@@UEAAXIW4DXGI_FORMAT@@W4DXGI_COLOR_SPACE_TYPE@@PEAH@Z"}
 {"/rva":185520,"/size":16,"/vaddr":6442636464,"@id":"?QueryInterface@?$CUseCountedObject@VCD3D12Resource@@@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":104856,"/size":0,"/vaddr":6442555800,"@id":"?UpgradeBufferCount@@YAIW4DXGI_SWAP_EFFECT@@0AEBUDXGI_SWAP_CHAIN_DESC_INTERNAL@@@Z"}
 {"/rva":859960,"/size":0,"/vaddr":6443310904,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_DXGI_2DListQueries@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_2DListQueries@@@details@3@XZ@4V453@A"}
 {"/rva":543180,"/size":156,"/vaddr":6442994124,"@id":"AslStringSearchW"}
 {"/procedure_size":140,"/rva":19760,"/size":140,"/vaddr":6442470704,"@id":"CDXGISwapChain::SetRotation"}
-{"/rva":720904,"/size":0,"/vaddr":6443171848,"@id":"IDXGISwapChainPartner_SetColorSpace_Start"}
+{"/rva":720872,"/size":0,"/vaddr":6443171816,"@id":"IDXGISwapChainPartner_SetColorSpace_Start"}
 {"/rva":616976,"/size":384,"/vaddr":6443067920,"@id":"SdbpGetPathAppPatchPreRS3"}
 {"/procedure_size":86,"/rva":4416,"/size":86,"/vaddr":6442455360,"@id":"wil::details::`dynamic initializer for 'g_header_init_WilInitialize_ResultMacros_DesktopOrSystem''"}
