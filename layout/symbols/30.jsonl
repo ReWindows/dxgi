@@ -1,28 +1,28 @@
-{"/procedure_size":30,"/rva":261136,"/size":30,"/vaddr":6442712080,"@id":"<lambda_81e364be9007e0d67239f6892a75acdf>::<lambda_invoker_cdecl>"}
-{"/rva":364132,"/size":64,"/vaddr":6442815076,"@id":"??1CDXGISurfaceDIBSection@@QEAA@XZ"}
+{"/procedure_size":30,"/rva":262240,"/size":30,"/vaddr":6442713184,"@id":"<lambda_81e364be9007e0d67239f6892a75acdf>::<lambda_invoker_cdecl>"}
+{"/rva":365236,"/size":64,"/vaddr":6442816180,"@id":"??1CDXGISurfaceDIBSection@@QEAA@XZ"}
 {"/rva":613648,"/size":0,"/vaddr":6443064592,"@id":"??_7?$CUseCountedObject@VCD3D12Resource@@@@6BIDXGIResourceInternal2@@@"}
-{"/rva":669664,"/size":0,"/vaddr":6443120608,"@id":"??_C@_04HCDDPBNL@TRUE@"}
-{"/rva":637272,"/size":0,"/vaddr":6443088216,"@id":"??_C@_0CB@DNCHCCOL@Occluder?5wnd?5?$CI?8Code?8?5is?5HWND?$CJ?3?$CF@"}
+{"/rva":670176,"/size":0,"/vaddr":6443121120,"@id":"??_C@_04HCDDPBNL@TRUE@"}
+{"/rva":637288,"/size":0,"/vaddr":6443088232,"@id":"??_C@_0CB@DNCHCCOL@Occluder?5wnd?5?$CI?8Code?8?5is?5HWND?$CJ?3?$CF@"}
 {"/rva":624496,"/size":0,"/vaddr":6443075440,"@id":"??_C@_0CD@FFEDGJNA@D3DKMTSetContextSchedulingPrior@"}
-{"/rva":639808,"/size":0,"/vaddr":6443090752,"@id":"??_C@_0CN@BKAMMBMC@SDB?5Handle?5count?5was?5decremente@"}
-{"/rva":698736,"/size":0,"/vaddr":6443149680,"@id":"??_C@_0N@LMENPNMJ@SdbpSearchDB@"}
-{"/rva":130848,"/size":0,"/vaddr":6442581792,"@id":"??_E?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@UEAAPEAXI@Z"}
-{"/rva":53668,"/size":0,"/vaddr":6442504612,"@id":"?InsertNotificationRecord@NotificationRegistry@@AEAAJPEAUNotificationRecord@1@_NAEAK@Z"}
-{"/rva":415680,"/size":28,"/vaddr":6442866624,"@id":"?QueryInterface@CPublicUseCountWatcher@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":640408,"/size":0,"/vaddr":6443091352,"@id":"??_C@_0CN@BKAMMBMC@SDB?5Handle?5count?5was?5decremente@"}
+{"/rva":698712,"/size":0,"/vaddr":6443149656,"@id":"??_C@_0N@LMENPNMJ@SdbpSearchDB@"}
+{"/rva":131056,"/size":0,"/vaddr":6442582000,"@id":"??_E?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@UEAAPEAXI@Z"}
+{"/rva":52948,"/size":0,"/vaddr":6442503892,"@id":"?InsertNotificationRecord@NotificationRegistry@@AEAAJPEAUNotificationRecord@1@_NAEAK@Z"}
+{"/rva":416800,"/size":28,"/vaddr":6442867744,"@id":"?QueryInterface@CPublicUseCountWatcher@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":811712,"/size":0,"/vaddr":6443262656,"@id":"?g_wil_details_preventOnDemandStagingConfigReads@@3HA"}
-{"/rva":527148,"/size":292,"/vaddr":6442978092,"@id":"AslpFileGetPeExportNameExeWrapper"}
+{"/rva":528480,"/size":292,"/vaddr":6442979424,"@id":"AslpFileGetPeExportNameExeWrapper"}
 {"/procedure_size":3353,"/rva":23984,"/size":3353,"/vaddr":6442474928,"@id":"CDXGIBaseAdapter::FillOutThunks"}
-{"/procedure_size":86,"/rva":49148,"/size":86,"/vaddr":6442500092,"@id":"CETWEvent_IDXGISwapChain_ResizeBuffers::CETWEvent_IDXGISwapChain_ResizeBuffers"}
-{"/procedure_size":154,"/rva":59024,"/size":154,"/vaddr":6442509968,"@id":"RetrieveKMTHandle"}
-{"/rva":547252,"/size":176,"/vaddr":6442998196,"@id":"SdbQueryDataEx"}
+{"/procedure_size":86,"/rva":48428,"/size":86,"/vaddr":6442499372,"@id":"CETWEvent_IDXGISwapChain_ResizeBuffers::CETWEvent_IDXGISwapChain_ResizeBuffers"}
+{"/procedure_size":154,"/rva":58304,"/size":154,"/vaddr":6442509248,"@id":"RetrieveKMTHandle"}
+{"/rva":548584,"/size":176,"/vaddr":6442999528,"@id":"SdbQueryDataEx"}
 {"/rva":617248,"/size":0,"/vaddr":6443068192,"@id":"__imp_RegNotifyChangeKeyValue"}
 {"/rva":618200,"/size":0,"/vaddr":6443069144,"@id":"__imp__wcsicmp"}
-{"/rva":157356,"/size":18,"/vaddr":6442608300,"@id":"__imp_load_SetWindowDisplayAffinity"}
-{"/procedure_size":12,"/rva":171344,"/size":12,"/vaddr":6442622288,"@id":"`ATL::CComObject<CDXGIAdapter>::CreateInstance'::`1'::dtor$4"}
-{"/procedure_size":12,"/rva":167205,"/size":12,"/vaddr":6442618149,"@id":"`CDXGIFactory::CreateSwapChainImpl'::`1'::dtor$3"}
-{"/procedure_size":12,"/rva":174059,"/size":12,"/vaddr":6442625003,"@id":"`CDXGIOutput::TakeOwnershipImpl'::`1'::dtor$1"}
-{"/procedure_size":12,"/rva":167187,"/size":12,"/vaddr":6442618131,"@id":"`CDXGISwapChain::BindToDwm'::`1'::dtor$2"}
-{"/procedure_size":38,"/rva":174220,"/size":38,"/vaddr":6442625164,"@id":"`CDXGISwapChain::CreateFullscreenObjects'::`1'::dtor$2"}
-{"/procedure_size":32,"/rva":168034,"/size":32,"/vaddr":6442618978,"@id":"`std::_List_alloc<0,std::_List_base_types<std::pair<HWND__ * const,CLazyModule::DCompositionInfo>,std::allocator<std::pair<HWND__ * const,CLazyModule::DCompositionInfo> > > >::_Buynode0'::`1'::catch$0"}
-{"/procedure_size":23,"/rva":167728,"/size":23,"/vaddr":6442618672,"@id":"`std::_Uninit_move<SOutputDesc *,SOutputDesc *,std::allocator<SOutputDesc>,SOutputDesc>'::`1'::catch$0"}
-{"/procedure_size":34,"/rva":70748,"/size":34,"/vaddr":6442521692,"@id":"wil::details::WilApi_RecordFeatureUsage"}
+{"/rva":157564,"/size":18,"/vaddr":6442608508,"@id":"__imp_load_SetWindowDisplayAffinity"}
+{"/procedure_size":12,"/rva":173696,"/size":12,"/vaddr":6442624640,"@id":"`ATL::CComObject<CDXGIAdapter>::CreateInstance'::`1'::dtor$4"}
+{"/procedure_size":12,"/rva":169557,"/size":12,"/vaddr":6442620501,"@id":"`CDXGIFactory::CreateSwapChainImpl'::`1'::dtor$3"}
+{"/procedure_size":12,"/rva":176411,"/size":12,"/vaddr":6442627355,"@id":"`CDXGIOutput::TakeOwnershipImpl'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":169539,"/size":12,"/vaddr":6442620483,"@id":"`CDXGISwapChain::BindToDwm'::`1'::dtor$2"}
+{"/procedure_size":38,"/rva":176572,"/size":38,"/vaddr":6442627516,"@id":"`CDXGISwapChain::CreateFullscreenObjects'::`1'::dtor$2"}
+{"/procedure_size":32,"/rva":170386,"/size":32,"/vaddr":6442621330,"@id":"`std::_List_alloc<0,std::_List_base_types<std::pair<HWND__ * const,CLazyModule::DCompositionInfo>,std::allocator<std::pair<HWND__ * const,CLazyModule::DCompositionInfo> > > >::_Buynode0'::`1'::catch$0"}
+{"/procedure_size":23,"/rva":170080,"/size":23,"/vaddr":6442621024,"@id":"`std::_Uninit_move<SOutputDesc *,SOutputDesc *,std::allocator<SOutputDesc>,SOutputDesc>'::`1'::catch$0"}
+{"/procedure_size":34,"/rva":70028,"/size":34,"/vaddr":6442520972,"@id":"wil::details::WilApi_RecordFeatureUsage"}

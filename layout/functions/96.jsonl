@@ -1,13 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":463312,"/size":52,"@id":"?AddRef@?$CUseCountedObject@VCD3D12Resource@@@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":68112,"/size":155,"@id":"?CreateSurfaceInternalExtended@CDXGISwapChain@@QEAAJPEAUIDXGISwapChainInternal@@PEAUIUseCounted2@@PEBUDXGI_SURFACE_DESC@@IIIIPEAXPEBIPEAPEAUIDXGIResource@@_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":377728,"/size":236,"@id":"?GetCachedFeatureEnabledState@?$Feature@U__WilFeatureTraits_Feature_DXGI_DList_Reparenting_Decision@@@wil@@CA?AW4wil_details_CachedFeatureEnabledState@@_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":329264,"/size":272,"@id":"?GetFrameStatistics@CDXGIOutput@@UEAAJPEAUDXGI_FRAME_STATISTICS@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":61152,"/size":80,"@id":"?QueryInterfaceTest@@YA_NPEAUIUnknown@@AEBU_GUID@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":264196,"/size":28,"@id":"?RecordLog@details@wil@@YAHJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":164736,"/size":16,"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@WLI@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":451404,"/size":124,"@id":"?erase@?$vector@IV?$allocator@I@std@@@std@@QEAA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@I@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@I@std@@@std@@@2@0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":280986,"/size":12,"@id":"`ATL::CComObject<CDXGIHMDEmulatedOutput>::CComObject<CDXGIHMDEmulatedOutput>'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":167331,"/size":12,"@id":"`CDXGIAdapter::RegisterHardwareContentProtectionTeardownStatusEvent'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":336319,"/size":16,"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIFactory7>::SetPrivateDataHelper'::`1'::dtor$7"}
-{"/cfg_edges":[],"/instructions":[],"/rva":169748,"/size":16,"@id":"`CLazyModule::CLazyModule'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":176496,"/size":5,"@id":"`dynamic atexit destructor for 'g_DXGKernel''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":464480,"/size":52,"@id":"?AddRef@?$CUseCountedObject@VCD3D12Resource@@@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":67392,"/size":155,"@id":"?CreateSurfaceInternalExtended@CDXGISwapChain@@QEAAJPEAUIDXGISwapChainInternal@@PEAUIUseCounted2@@PEBUDXGI_SURFACE_DESC@@IIIIPEAXPEBIPEAPEAUIDXGIResource@@_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":378832,"/size":236,"@id":"?GetCachedFeatureEnabledState@?$Feature@U__WilFeatureTraits_Feature_DXGI_DList_Reparenting_Decision@@@wil@@CA?AW4wil_details_CachedFeatureEnabledState@@_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":330368,"/size":272,"@id":"?GetFrameStatistics@CDXGIOutput@@UEAAJPEAUDXGI_FRAME_STATISTICS@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60432,"/size":80,"@id":"?QueryInterfaceTest@@YA_NPEAUIUnknown@@AEBU_GUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":265300,"/size":28,"@id":"?RecordLog@details@wil@@YAHJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":167088,"/size":16,"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@WLI@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":452540,"/size":124,"@id":"?erase@?$vector@IV?$allocator@I@std@@@std@@QEAA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@I@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@I@std@@@std@@@2@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":282090,"/size":12,"@id":"`ATL::CComObject<CDXGIHMDEmulatedOutput>::CComObject<CDXGIHMDEmulatedOutput>'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":169683,"/size":12,"@id":"`CDXGIAdapter::RegisterHardwareContentProtectionTeardownStatusEvent'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":337423,"/size":16,"@id":"`CDXGIObjectImpl<CComMultiThreadModelDxgi,IDXGIFactory7>::SetPrivateDataHelper'::`1'::dtor$7"}
+{"/cfg_edges":[],"/instructions":[],"/rva":172100,"/size":16,"@id":"`CLazyModule::CLazyModule'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":178848,"/size":5,"@id":"`dynamic atexit destructor for 'g_DXGKernel''"}

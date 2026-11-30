@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":457492,"/size":200,"@id":"??$_Median@PEAU?$pair@PEBUSAdapterDesc@@I@std@@VAdapterPerfSorter@@@std@@YAXPEAU?$pair@PEBUSAdapterDesc@@I@0@00VAdapterPerfSorter@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":144908,"/size":30,"@id":"??$_Uninit_move@PEAUDISPLAYCONFIG_PATH_INFO@@PEAU1@V?$allocator@UDISPLAYCONFIG_PATH_INFO@@@std@@U1@@std@@YAPEAUDISPLAYCONFIG_PATH_INFO@@PEAU1@00AEAU?$_Wrap_alloc@V?$allocator@UDISPLAYCONFIG_PATH_INFO@@@std@@@0@0U_Nonscalar_ptr_iterator_tag@0@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":344836,"/size":112,"@id":"?DXGI_SDK_MSG_CORE@@YAXPEAUIDXGIDebugProducer@@W4DXGI_Message_Id@@PEAD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":82332,"/size":496,"@id":"?FinalRelease@CDXGIFactory@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":380496,"/size":192,"@id":"?IsWindowTransparent@@YAHPEAUHWND__@@PEAUtagWINDOWINFO@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":517620,"/size":156,"@id":"RtlUnicodeStringCbCatStringN"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45424,"/size":64,"@id":"__delayLoadHelper2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":157729,"/size":18,"@id":"__imp_load_UnregisterClassA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":171579,"/size":23,"@id":"`std::_Uninit_move<_D3DKMT_ADAPTERINFO *,_D3DKMT_ADAPTERINFO *,std::allocator<_D3DKMT_ADAPTERINFO>,_D3DKMT_ADAPTERINFO>'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":167686,"/size":23,"@id":"`std::vector<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<HWND__ * const,CLazyModule::DCompositionInfo> > > >,std::_Wrap_alloc<std::allocator<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<HWND__ * const,CLazyModule::DCompositionInfo> > > > > > >::_Insert_n'::`1'::catch$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":150384,"/size":52,"@id":"pre_c_init"}
+{"/cfg_edges":[],"/instructions":[],"/rva":458628,"/size":200,"@id":"??$_Median@PEAU?$pair@PEBUSAdapterDesc@@I@std@@VAdapterPerfSorter@@@std@@YAXPEAU?$pair@PEBUSAdapterDesc@@I@0@00VAdapterPerfSorter@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":145116,"/size":30,"@id":"??$_Uninit_move@PEAUDISPLAYCONFIG_PATH_INFO@@PEAU1@V?$allocator@UDISPLAYCONFIG_PATH_INFO@@@std@@U1@@std@@YAPEAUDISPLAYCONFIG_PATH_INFO@@PEAU1@00AEAU?$_Wrap_alloc@V?$allocator@UDISPLAYCONFIG_PATH_INFO@@@std@@@0@0U_Nonscalar_ptr_iterator_tag@0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":345940,"/size":112,"@id":"?DXGI_SDK_MSG_CORE@@YAXPEAUIDXGIDebugProducer@@W4DXGI_Message_Id@@PEAD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":81612,"/size":496,"@id":"?FinalRelease@CDXGIFactory@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":381600,"/size":192,"@id":"?IsWindowTransparent@@YAHPEAUHWND__@@PEAUtagWINDOWINFO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":518952,"/size":156,"@id":"RtlUnicodeStringCbCatStringN"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44672,"/size":64,"@id":"__delayLoadHelper2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":157937,"/size":18,"@id":"__imp_load_UnregisterClassA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":173931,"/size":23,"@id":"`std::_Uninit_move<_D3DKMT_ADAPTERINFO *,_D3DKMT_ADAPTERINFO *,std::allocator<_D3DKMT_ADAPTERINFO>,_D3DKMT_ADAPTERINFO>'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":170038,"/size":23,"@id":"`std::vector<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<HWND__ * const,CLazyModule::DCompositionInfo> > > >,std::_Wrap_alloc<std::allocator<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<HWND__ * const,CLazyModule::DCompositionInfo> > > > > > >::_Insert_n'::`1'::catch$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":150592,"/size":52,"@id":"pre_c_init"}

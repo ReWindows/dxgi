@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":298816,"/size":208,"@id":"??$WritePixel@$0FH@@@YAXPEAEPEBM@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":478900,"/size":24,"@id":"??1ProxyWindow@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":299920,"/size":208,"@id":"??$WritePixel@$0FH@@@YAXPEAEPEBM@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":480068,"/size":24,"@id":"??1ProxyWindow@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":16668,"/size":125,"@id":"?CreateInstance@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@SAXAEBUTConstructorArgs@CDXGISwapChain@@PEAUILockOwner@@PEAX2AEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":163920,"/size":16,"@id":"?GetPrivateData@CDXGISwapChain@@WIA@EAAJAEBU_GUID@@PEAIPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":336952,"/size":200,"@id":"?ValidModeDesc@@YA_NPEAUDXGI_MODE_DESC1@@PEAUIDXGIDeviceInternal3@@PEBDPEAUIDXGIFactory@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":386664,"/size":192,"@id":"?_Reserve@?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@IEAAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":491444,"/size":652,"@id":"PiiFilterExecute"}
-{"/cfg_edges":[],"/instructions":[],"/rva":152396,"/size":148,"@id":"_onexit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":454628,"/size":12,"@id":"`CDXGITelemetryHelper::LogDXGI2FactoryCreateAttempt'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":166272,"/size":16,"@id":"?GetPrivateData@CDXGISwapChain@@WIA@EAAJAEBU_GUID@@PEAIPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":338056,"/size":200,"@id":"?ValidModeDesc@@YA_NPEAUDXGI_MODE_DESC1@@PEAUIDXGIDeviceInternal3@@PEBDPEAUIDXGIFactory@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":387768,"/size":192,"@id":"?_Reserve@?$vector@USAdapterDesc@@V?$allocator@USAdapterDesc@@@std@@@std@@IEAAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":492776,"/size":652,"@id":"PiiFilterExecute"}
+{"/cfg_edges":[],"/instructions":[],"/rva":152604,"/size":148,"@id":"_onexit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":455764,"/size":12,"@id":"`CDXGITelemetryHelper::LogDXGI2FactoryCreateAttempt'::`1'::dtor$0"}

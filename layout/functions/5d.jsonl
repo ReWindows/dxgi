@@ -1,18 +1,18 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":41248,"/size":32,"@id":"<lambda_13f119b44549d7aec2177494846f39c3>::<lambda_invoker_cdecl>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":293128,"/size":236,"@id":"??$StretchScanline@$0FH@$09@@YAXPEAEII0II@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":363712,"/size":52,"@id":"??1AutoHSDB@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":343548,"/size":60,"@id":"?Attach@?$CComPtrBase@UIDXGIResource@@@ATL@@QEAAXPEAUIDXGIResource@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":144568,"/size":45,"@id":"?DXGI_SDK_MSG@@YAXPEAVCDXGIFactory@@W4DXGI_Message_Id@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":282444,"/size":116,"@id":"?IsDesktopAccessible@CDXGIAdapter@@QEBAHI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":136216,"/size":550,"@id":"?PrepWin32AndReturnAddRefedOutput@CPrepWin32Sentinel@CDXGISwapChain@@AEAAXPEAVCDXGIOutput@@PEBUDXGI_MODE_DESC1@@PEAUCDXGIEnumeratedMode@@II_NPEAPEAV3@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":264224,"/size":16,"@id":"?RecordSRUMFeatureUsage@details@wil@@YAXIII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":435824,"/size":32,"@id":"?SetFrontBufferRenderingMode@CDXGISwapChainDWMLegacy@@UEAAJH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":165184,"/size":16,"@id":"?SetPrivateData@CDXGISwapChain@@WHI@EAAJAEBU_GUID@@IPEBX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":426476,"/size":56,"@id":"?SyncIntervalToDDIFlipInterval@@YA?AW4D3DDDI_FLIPINTERVAL_TYPE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":433736,"/size":36,"@id":"?ULongLongMult@@YAJ_K0PEA_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":338300,"/size":192,"@id":"?push_back@?$vector@UCDXGIEnumeratedMode@@V?$allocator@UCDXGIEnumeratedMode@@@std@@@std@@QEAAX$$QEAUCDXGIEnumeratedMode@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":533216,"/size":116,"@id":"AslpImageRvaToVa"}
-{"/cfg_edges":[],"/instructions":[],"/rva":555792,"/size":88,"@id":"SdbpCheckRuntimePlatform"}
-{"/cfg_edges":[],"/instructions":[],"/rva":460368,"/size":12,"@id":"`CUseCountedObject<CD3D12Resource>::CUseCountedObject<CD3D12Resource>'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":319720,"/size":12,"@id":"`CopySrcToStagingSurface'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":167964,"/size":46,"@id":"`std::_Hash<std::_Umap_traits<SGuid,CPrivateData,std::_Uhash_compare<SGuid,std::hash<SGuid>,std::equal_to<SGuid> >,std::allocator<std::pair<SGuid const ,CPrivateData> >,0> >::_Insert<std::pair<SGuid const ,CPrivateData> &,std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<SGuid const ,CPrivateData> > > > >'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40496,"/size":32,"@id":"<lambda_13f119b44549d7aec2177494846f39c3>::<lambda_invoker_cdecl>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":294232,"/size":236,"@id":"??$StretchScanline@$0FH@$09@@YAXPEAEII0II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":364816,"/size":52,"@id":"??1AutoHSDB@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":344652,"/size":60,"@id":"?Attach@?$CComPtrBase@UIDXGIResource@@@ATL@@QEAAXPEAUIDXGIResource@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":144776,"/size":45,"@id":"?DXGI_SDK_MSG@@YAXPEAVCDXGIFactory@@W4DXGI_Message_Id@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":283548,"/size":116,"@id":"?IsDesktopAccessible@CDXGIAdapter@@QEBAHI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":136424,"/size":550,"@id":"?PrepWin32AndReturnAddRefedOutput@CPrepWin32Sentinel@CDXGISwapChain@@AEAAXPEAVCDXGIOutput@@PEBUDXGI_MODE_DESC1@@PEAUCDXGIEnumeratedMode@@II_NPEAPEAV3@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":265328,"/size":16,"@id":"?RecordSRUMFeatureUsage@details@wil@@YAXIII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":436960,"/size":32,"@id":"?SetFrontBufferRenderingMode@CDXGISwapChainDWMLegacy@@UEAAJH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":167536,"/size":16,"@id":"?SetPrivateData@CDXGISwapChain@@WHI@EAAJAEBU_GUID@@IPEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":427596,"/size":56,"@id":"?SyncIntervalToDDIFlipInterval@@YA?AW4D3DDDI_FLIPINTERVAL_TYPE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":434872,"/size":36,"@id":"?ULongLongMult@@YAJ_K0PEA_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":339404,"/size":192,"@id":"?push_back@?$vector@UCDXGIEnumeratedMode@@V?$allocator@UCDXGIEnumeratedMode@@@std@@@std@@QEAAX$$QEAUCDXGIEnumeratedMode@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":534548,"/size":116,"@id":"AslpImageRvaToVa"}
+{"/cfg_edges":[],"/instructions":[],"/rva":557120,"/size":88,"@id":"SdbpCheckRuntimePlatform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":461528,"/size":12,"@id":"`CUseCountedObject<CD3D12Resource>::CUseCountedObject<CD3D12Resource>'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":320824,"/size":12,"@id":"`CopySrcToStagingSurface'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":170316,"/size":46,"@id":"`std::_Hash<std::_Umap_traits<SGuid,CPrivateData,std::_Uhash_compare<SGuid,std::hash<SGuid>,std::equal_to<SGuid> >,std::allocator<std::pair<SGuid const ,CPrivateData> >,0> >::_Insert<std::pair<SGuid const ,CPrivateData> &,std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<SGuid const ,CPrivateData> > > > >'::`1'::catch$0"}

@@ -1,26 +1,26 @@
-{"/rva":342028,"/size":0,"/vaddr":6442792972,"@id":"??1?$ComPtr@UICompositionSurfaceBrush@Composition@UI@Windows@@@WRL@Microsoft@@QEAA@XZ"}
+{"/rva":343132,"/size":0,"/vaddr":6442794076,"@id":"??1?$ComPtr@UICompositionSurfaceBrush@Composition@UI@Windows@@@WRL@Microsoft@@QEAA@XZ"}
 {"/rva":6276,"/size":76,"/vaddr":6442457220,"@id":"??4?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAACG@@@V?$Valid@$0IIHKAAAB@@@VNoOp@@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@@@VDXGIContractHrBase@@@@QEAA?AV0@J@Z"}
 {"/rva":631656,"/size":0,"/vaddr":6443082600,"@id":"??_C@_0BD@PJLIIJEL@connection?5refused@"}
-{"/rva":683192,"/size":0,"/vaddr":6443134136,"@id":"??_C@_0BL@IPDIPDIN@AslPathCombine?5failed?5?$FL?$CFx?$FN@"}
+{"/rva":683232,"/size":0,"/vaddr":6443134176,"@id":"??_C@_0BL@IPDIPDIN@AslPathCombine?5failed?5?$FL?$CFx?$FN@"}
 {"/rva":625928,"/size":0,"/vaddr":6443076872,"@id":"??_C@_0CF@LGEFNLIA@D3DKMTCheckMultiPlaneOverlaySup@"}
-{"/rva":344464,"/size":211,"/vaddr":6442795408,"@id":"?DXGIGetDebugInterface1Impl@@YAJIAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":273648,"/size":12,"/vaddr":6442724592,"@id":"?Error@_com_error@@QEBAJXZ"}
-{"/rva":329800,"/size":208,"/vaddr":6442780744,"@id":"?GetFrameStatisticsDWMImpl@CDXGIOutput@@QEAAJPEAUDXGI_FRAME_STATISTICS_DWM@@@Z"}
-{"/rva":131536,"/size":0,"/vaddr":6442582480,"@id":"?LogDroppedAPICallIfEnabled@CD3D12Device@@UEAAXW4DXGI_INTERNAL_MARKER_OP@@@Z"}
-{"/rva":446852,"/size":675,"/vaddr":6442897796,"@id":"?Open@CDXGIIndirectSwapChain@@AEAAXPEAXKHPEBG0K@Z"}
-{"/rva":165600,"/size":0,"/vaddr":6442616544,"@id":"?QueryInterface@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@WBI@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":48404,"/size":0,"/vaddr":6442499348,"@id":"?ReleaseDatabase@SdbHelper@@QEAAXXZ"}
-{"/rva":72992,"/size":116,"/vaddr":6442523936,"@id":"?ReportVariantUsageToService@?$Feature@U__WilFeatureTraits_Feature_DXGI_eFSE_Enablement_Policy@@@wil@@CAX_NW4Variant_DXGI_eFSE_Enablement_Policy@@W4VariantReportingKind@2@_K@Z"}
-{"/rva":65396,"/size":0,"/vaddr":6442516340,"@id":"?SetBufferUsage@CDXGISwapChain@@IEAAXW4DXGI_SWAP_EFFECT@@PEBVCDDI_PRIMARY_DESC@@_NAEAUBufferUsageInfo@1@@Z"}
-{"/rva":425684,"/size":124,"/vaddr":6442876628,"@id":"?StringCbPrintfA@@YAJPEAD_KPEBDZZ"}
-{"/rva":425860,"/size":60,"/vaddr":6442876804,"@id":"?SwapChainProxyIndexToPresent@?$CFlipPresentToDWM@UCDXGISwapChainWrapper@@@@QEAAIXZ"}
+{"/rva":345568,"/size":211,"/vaddr":6442796512,"@id":"?DXGIGetDebugInterface1Impl@@YAJIAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":274752,"/size":12,"/vaddr":6442725696,"@id":"?Error@_com_error@@QEBAJXZ"}
+{"/rva":330904,"/size":208,"/vaddr":6442781848,"@id":"?GetFrameStatisticsDWMImpl@CDXGIOutput@@QEAAJPEAUDXGI_FRAME_STATISTICS_DWM@@@Z"}
+{"/rva":131744,"/size":0,"/vaddr":6442582688,"@id":"?LogDroppedAPICallIfEnabled@CD3D12Device@@UEAAXW4DXGI_INTERNAL_MARKER_OP@@@Z"}
+{"/rva":447988,"/size":675,"/vaddr":6442898932,"@id":"?Open@CDXGIIndirectSwapChain@@AEAAXPEAXKHPEBG0K@Z"}
+{"/rva":167952,"/size":0,"/vaddr":6442618896,"@id":"?QueryInterface@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@WBI@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":47684,"/size":0,"/vaddr":6442498628,"@id":"?ReleaseDatabase@SdbHelper@@QEAAXXZ"}
+{"/rva":72272,"/size":116,"/vaddr":6442523216,"@id":"?ReportVariantUsageToService@?$Feature@U__WilFeatureTraits_Feature_DXGI_eFSE_Enablement_Policy@@@wil@@CAX_NW4Variant_DXGI_eFSE_Enablement_Policy@@W4VariantReportingKind@2@_K@Z"}
+{"/rva":64676,"/size":0,"/vaddr":6442515620,"@id":"?SetBufferUsage@CDXGISwapChain@@IEAAXW4DXGI_SWAP_EFFECT@@PEBVCDDI_PRIMARY_DESC@@_NAEAUBufferUsageInfo@1@@Z"}
+{"/rva":426804,"/size":124,"/vaddr":6442877748,"@id":"?StringCbPrintfA@@YAJPEAD_KPEBDZZ"}
+{"/rva":426980,"/size":60,"/vaddr":6442877924,"@id":"?SwapChainProxyIndexToPresent@?$CFlipPresentToDWM@UCDXGISwapChainWrapper@@@@QEAAIXZ"}
 {"/rva":811769,"/size":0,"/vaddr":6443262713,"@id":"?g_bAttemptedDXGIDebugDLLLoad@@3_NA"}
-{"/procedure_size":40,"/rva":533993,"/size":40,"/vaddr":6442984937,"@id":"AslpFileLargeGetChecksum$filt$0"}
-{"/procedure_size":776,"/rva":57040,"/size":776,"/vaddr":6442507984,"@id":"CDXGIFactory::CreateSwapChainImpl"}
-{"/procedure_size":392,"/rva":79232,"/size":392,"/vaddr":6442530176,"@id":"CDXGIFactory::MakeWindowAssociation"}
-{"/rva":430804,"/size":148,"/vaddr":6442881748,"@id":"McTemplateU0pqqq"}
-{"/rva":673920,"/size":0,"/vaddr":6443124864,"@id":"_GUID_00000035_0000_0000_c000_000000000046"}
-{"/procedure_size":12,"/rva":170608,"/size":12,"/vaddr":6442621552,"@id":"`CompatString'::`1'::dtor$0"}
-{"/procedure_size":32,"/rva":355069,"/size":32,"/vaddr":6442806013,"@id":"`std::vector<CDXGIFactory *,std::allocator<CDXGIFactory *> >::_Reallocate'::`1'::catch$0"}
-{"/procedure_size":32,"/rva":285341,"/size":32,"/vaddr":6442736285,"@id":"`std::vector<CDestructionNotifier::CallbackRecord,std::allocator<CDestructionNotifier::CallbackRecord> >::_Reallocate'::`1'::catch$0"}
-{"/procedure_size":251,"/rva":111384,"/size":251,"/vaddr":6442562328,"@id":"std::vector<SOutputDesc,std::allocator<SOutputDesc> >::_Reallocate"}
+{"/procedure_size":40,"/rva":535325,"/size":40,"/vaddr":6442986269,"@id":"AslpFileLargeGetChecksum$filt$0"}
+{"/procedure_size":776,"/rva":56320,"/size":776,"/vaddr":6442507264,"@id":"CDXGIFactory::CreateSwapChainImpl"}
+{"/procedure_size":392,"/rva":78512,"/size":392,"/vaddr":6442529456,"@id":"CDXGIFactory::MakeWindowAssociation"}
+{"/rva":431936,"/size":148,"/vaddr":6442882880,"@id":"McTemplateU0pqqq"}
+{"/rva":674408,"/size":0,"/vaddr":6443125352,"@id":"_GUID_00000035_0000_0000_c000_000000000046"}
+{"/procedure_size":12,"/rva":172960,"/size":12,"/vaddr":6442623904,"@id":"`CompatString'::`1'::dtor$0"}
+{"/procedure_size":32,"/rva":356173,"/size":32,"/vaddr":6442807117,"@id":"`std::vector<CDXGIFactory *,std::allocator<CDXGIFactory *> >::_Reallocate'::`1'::catch$0"}
+{"/procedure_size":32,"/rva":286445,"/size":32,"/vaddr":6442737389,"@id":"`std::vector<CDestructionNotifier::CallbackRecord,std::allocator<CDestructionNotifier::CallbackRecord> >::_Reallocate'::`1'::catch$0"}
+{"/procedure_size":251,"/rva":111592,"/size":251,"/vaddr":6442562536,"@id":"std::vector<SOutputDesc,std::allocator<SOutputDesc> >::_Reallocate"}

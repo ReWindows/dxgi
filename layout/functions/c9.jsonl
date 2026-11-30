@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":362292,"/size":72,"@id":"??$rotate@PEAW4DXGI_GPU_PREFERENCE@@@std@@YAPEAW4DXGI_GPU_PREFERENCE@@PEAW41@00@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":460412,"/size":684,"@id":"??0CD3D12Device@@QEAA@AEBUTConstructorArgs@0@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":162512,"/size":16,"@id":"?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WNA@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":137084,"/size":128,"@id":"?ApplyHighDPIAwareShim@@YA_NPEAUHMONITOR__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":363396,"/size":72,"@id":"??$rotate@PEAW4DXGI_GPU_PREFERENCE@@@std@@YAPEAW4DXGI_GPU_PREFERENCE@@PEAW41@00@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":461572,"/size":684,"@id":"??0CD3D12Device@@QEAA@AEBUTConstructorArgs@0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":164864,"/size":16,"@id":"?AddRef@?$CComObject@VCDXGIFactory@@@ATL@@WNA@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":137292,"/size":128,"@id":"?ApplyHighDPIAwareShim@@YA_NPEAUHMONITOR__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":15664,"/size":140,"@id":"?CheckDirectFlipSupport@CDXGISwapChain@@UEAAJIPEAUIDXGIResource@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":344240,"/size":48,"@id":"?D3DKMTGetCachedHybridQueryValue@CDXGKernelEnumeration@@UEAAJPEAU_D3DKMT_HYBRID_LIST@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":74572,"/size":196,"@id":"?QueueBackgroundUsageReporting@EnabledStateManager@details@wil@@QEAAXIAEATwil_details_FeaturePropertyCache@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":383524,"/size":96,"@id":"?ReportUsageToService@?$Feature@U__WilFeatureTraits_Feature_DXGI_2DListQueries@@@wil@@CAX_NW4ReportingKind@2@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":487336,"/size":296,"@id":"?SearchStringForValueName@@YAHPEBG0PEA_KPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":350400,"/size":64,"@id":"?SetAppCompatStringPointer@@YAX_KPEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":568552,"/size":204,"@id":"SdbFindFirstNamedTag"}
-{"/cfg_edges":[],"/instructions":[],"/rva":176464,"/size":5,"@id":"wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":345344,"/size":48,"@id":"?D3DKMTGetCachedHybridQueryValue@CDXGKernelEnumeration@@UEAAJPEAU_D3DKMT_HYBRID_LIST@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":73852,"/size":196,"@id":"?QueueBackgroundUsageReporting@EnabledStateManager@details@wil@@QEAAXIAEATwil_details_FeaturePropertyCache@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":384628,"/size":96,"@id":"?ReportUsageToService@?$Feature@U__WilFeatureTraits_Feature_DXGI_2DListQueries@@@wil@@CAX_NW4ReportingKind@2@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":488668,"/size":296,"@id":"?SearchStringForValueName@@YAHPEBG0PEA_KPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":351504,"/size":64,"@id":"?SetAppCompatStringPointer@@YAX_KPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":569880,"/size":204,"@id":"SdbFindFirstNamedTag"}
+{"/cfg_edges":[],"/instructions":[],"/rva":178816,"/size":5,"@id":"wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''"}

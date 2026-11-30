@@ -1,22 +1,22 @@
-{"/rva":305024,"/size":176,"/vaddr":6442755968,"@id":"??0CETWEvent_IDXGIOutput_GetDisplaySurfaceData@@QEAA@PEAXPEAUIDXGISurface@@@Z"}
-{"/rva":698928,"/size":0,"/vaddr":6443149872,"@id":"??_C@_0BH@KAMGBCKK@SdbpSearchDbForPackage@"}
+{"/rva":306128,"/size":176,"/vaddr":6442757072,"@id":"??0CETWEvent_IDXGIOutput_GetDisplaySurfaceData@@QEAA@PEAXPEAUIDXGISurface@@@Z"}
+{"/rva":698952,"/size":0,"/vaddr":6443149896,"@id":"??_C@_0BH@KAMGBCKK@SdbpSearchDbForPackage@"}
 {"/rva":630520,"/size":0,"/vaddr":6443081464,"@id":"??_C@_0BH@KEFGLDAF@function?5not?5supported@"}
 {"/rva":623584,"/size":0,"/vaddr":6443074528,"@id":"??_C@_0BI@OBHODKML@MaxFrameLatencyIncrease@"}
-{"/rva":696280,"/size":0,"/vaddr":6443147224,"@id":"??_C@_0CJ@GFAHPFCA@Failed?5to?5read?5TAG_EXE_ID?5for?5t@"}
+{"/rva":696168,"/size":0,"/vaddr":6443147112,"@id":"??_C@_0CJ@GFAHPFCA@Failed?5to?5read?5TAG_EXE_ID?5for?5t@"}
 {"/rva":6872,"/size":0,"/vaddr":6442457816,"@id":"?FillModeDescFromDesktopWithKernel@CDXGIOutput@@QEAAXPEAUDXGI_MODE_DESC1@@PEAW4DXGI_MODE_ROTATION@@@Z"}
-{"/rva":163808,"/size":16,"/vaddr":6442614752,"@id":"?GetFrameStatistics@CDXGISwapChain@@WHI@EAAJPEAUDXGI_FRAME_STATISTICS@@@Z"}
-{"/rva":164768,"/size":16,"/vaddr":6442615712,"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@WMI@EAAKXZ"}
+{"/rva":166160,"/size":16,"/vaddr":6442617104,"@id":"?GetFrameStatistics@CDXGISwapChain@@WHI@EAAJPEAUDXGI_FRAME_STATISTICS@@@Z"}
+{"/rva":167120,"/size":16,"/vaddr":6442618064,"@id":"?Release@?$CComObject@VCDXGIFactory@@@ATL@@WMI@EAAKXZ"}
 {"/rva":23392,"/size":0,"/vaddr":6442474336,"@id":"?WaitForVBlank@CDXGIOutput@@UEAAJXZ"}
-{"/rva":280576,"/size":0,"/vaddr":6442731520,"@id":"?WorkerThread@?$ThreadAffinitizedWorkerThread@W4MUTEX_COMMANDS@@@@KAKPEAX@Z"}
-{"/rva":267888,"/size":64,"/vaddr":6442718832,"@id":"?equivalent@error_category@std@@UEBA_NHAEBVerror_condition@2@@Z"}
+{"/rva":281680,"/size":0,"/vaddr":6442732624,"@id":"?WorkerThread@?$ThreadAffinitizedWorkerThread@W4MUTEX_COMMANDS@@@@KAKPEAX@Z"}
+{"/rva":268992,"/size":64,"/vaddr":6442719936,"@id":"?equivalent@error_category@std@@UEBA_NHAEBVerror_condition@2@@Z"}
 {"/procedure_size":105,"/rva":34544,"/size":105,"/vaddr":6442485488,"@id":"AdapterEnumModuleData::DeInit"}
-{"/rva":671384,"/size":0,"/vaddr":6443122328,"@id":"_GUID_1ae27891_516c_4b9e_8018_b5f8d846685e"}
-{"/rva":659280,"/size":0,"/vaddr":6443110224,"@id":"_GUID_94d99bdb_f1f8_4ab0_b236_7da0170edab1"}
-{"/rva":457024,"/size":64,"/vaddr":6442907968,"@id":"_TlgCreateWsz"}
-{"/rva":775288,"/size":0,"/vaddr":6443226232,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_rtcore_ntuser_private_l1_1_7_dll"}
+{"/rva":671888,"/size":0,"/vaddr":6443122832,"@id":"_GUID_1ae27891_516c_4b9e_8018_b5f8d846685e"}
+{"/rva":659800,"/size":0,"/vaddr":6443110744,"@id":"_GUID_94d99bdb_f1f8_4ab0_b236_7da0170edab1"}
+{"/rva":458160,"/size":64,"/vaddr":6442909104,"@id":"_TlgCreateWsz"}
+{"/rva":775112,"/size":0,"/vaddr":6443226056,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_rtcore_ntuser_private_l1_1_7_dll"}
 {"/rva":616952,"/size":0,"/vaddr":6443067896,"@id":"__imp_GetModuleFileNameW"}
 {"/rva":616608,"/size":0,"/vaddr":6443067552,"@id":"__imp_GlobalAddAtomA"}
-{"/rva":160274,"/size":0,"/vaddr":6442611218,"@id":"__tailMerge_ext_ms_win_shell32_shellfolders_l1_1_0_dll"}
-{"/procedure_size":23,"/rva":280838,"/size":23,"/vaddr":6442731782,"@id":"`std::_Uninit_move<CDestructionNotifier::CallbackRecord *,CDestructionNotifier::CallbackRecord *,std::allocator<CDestructionNotifier::CallbackRecord>,CDestructionNotifier::CallbackRecord>'::`1'::catch$0"}
-{"/procedure_size":466,"/rva":36628,"/size":466,"/vaddr":6442487572,"@id":"wil::details::LogFailure"}
-{"/procedure_size":174,"/rva":119176,"/size":174,"/vaddr":6442570120,"@id":"wil::details_abi::UsageIndexProperty::Read"}
+{"/rva":160482,"/size":0,"/vaddr":6442611426,"@id":"__tailMerge_ext_ms_win_shell32_shellfolders_l1_1_0_dll"}
+{"/procedure_size":23,"/rva":281942,"/size":23,"/vaddr":6442732886,"@id":"`std::_Uninit_move<CDestructionNotifier::CallbackRecord *,CDestructionNotifier::CallbackRecord *,std::allocator<CDestructionNotifier::CallbackRecord>,CDestructionNotifier::CallbackRecord>'::`1'::catch$0"}
+{"/procedure_size":466,"/rva":39332,"/size":466,"/vaddr":6442490276,"@id":"wil::details::LogFailure"}
+{"/procedure_size":174,"/rva":119384,"/size":174,"/vaddr":6442570328,"@id":"wil::details_abi::UsageIndexProperty::Read"}
