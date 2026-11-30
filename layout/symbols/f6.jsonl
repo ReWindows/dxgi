@@ -5,7 +5,7 @@
 {"/rva":691944,"/size":0,"/vaddr":6443142888,"@id":"??_C@_0BM@GCKMCCHH@GetAdvancedColorInfo?5failed@"}
 {"/rva":733760,"/size":0,"/vaddr":6443184704,"@id":"??_C@_0FG@DPHNKGCF@GetDisplayConfigBufferSizes?5fai@"}
 {"/rva":713056,"/size":0,"/vaddr":6443164000,"@id":"??_C@_0P@KEJMDBJE@ASTC_5X4_UNORM@"}
-{"/rva":771424,"/size":0,"/vaddr":6443222368,"@id":"??_C@_1CA@JGBAIPOO@?$AAF?$AAi?$AAl?$AAe?$AAD?$AAe?$AAs?$AAc?$AAr?$AAi?$AAp?$AAt?$AAi?$AAo?$AAn@"}
+{"/rva":771376,"/size":0,"/vaddr":6443222320,"@id":"??_C@_1CA@JGBAIPOO@?$AAF?$AAi?$AAl?$AAe?$AAD?$AAe?$AAs?$AAc?$AAr?$AAi?$AAp?$AAt?$AAi?$AAo?$AAn@"}
 {"/rva":185760,"/size":0,"/vaddr":6442636704,"@id":"?AddRef@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WMA@EAAKXZ"}
 {"/rva":427680,"/size":144,"/vaddr":6442878624,"@id":"?CreateSwapChainDDAFromHandle@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC1@@PEAXPEAPEAUIDXGISwapChainDWM1@@@Z"}
 {"/rva":211536,"/size":22,"/vaddr":6442662480,"@id":"?D3DKMTEscape@CDXGKernelEnumeration@@UEAAJPEBU_D3DKMT_ESCAPE@@@Z"}
@@ -23,8 +23,8 @@
 {"/procedure_size":114,"/rva":107032,"/size":114,"/vaddr":6442557976,"@id":"CDestructionNotifier::Destroy"}
 {"/procedure_size":47,"/rva":129344,"/size":47,"/vaddr":6442580288,"@id":"CETWEvent_IDXGISwapChain_GetDesc::~CETWEvent_IDXGISwapChain_GetDesc"}
 {"/rva":554572,"/size":1476,"/vaddr":6443005516,"@id":"SdbQueryDataExTagID"}
-{"/rva":839152,"/size":0,"/vaddr":6443290096,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-apiquery-l1-1-0"}
-{"/rva":838832,"/size":0,"/vaddr":6443289776,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-l2-1-0"}
+{"/rva":839168,"/size":0,"/vaddr":6443290112,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-apiquery-l1-1-0"}
+{"/rva":838848,"/size":0,"/vaddr":6443289792,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-l2-1-0"}
 {"/rva":682496,"/size":0,"/vaddr":6443133440,"@id":"__imp__CxxThrowException"}
 {"/rva":682296,"/size":0,"/vaddr":6443133240,"@id":"__imp__finite"}
 {"/rva":164414,"/size":12,"/vaddr":6442615358,"@id":"_o__execute_onexit_table"}

@@ -2,9 +2,9 @@
 {"/rva":679112,"/size":0,"/vaddr":6443130056,"@id":"??_7CD3D12Fence@@6BIUseCounted@@@"}
 {"/rva":740968,"/size":0,"/vaddr":6443191912,"@id":"??_C@_0BK@CIBBJEAE@SdbpGetPathAppPatchPreRS3@"}
 {"/rva":700592,"/size":0,"/vaddr":6443151536,"@id":"??_C@_0BL@NPJFDGEO@OsThunkDDIQueryAdapterInfo@"}
-{"/rva":772200,"/size":0,"/vaddr":6443223144,"@id":"??_C@_0BO@FEHNCFDG@AslpFileGetHeaderAttributesPE@"}
-{"/rva":766224,"/size":0,"/vaddr":6443217168,"@id":"??_C@_0CF@JNLAFGMK@AslEnvGetSysNativeDirPathForGue@"}
-{"/rva":766616,"/size":0,"/vaddr":6443217560,"@id":"??_C@_0CJ@NIIDMMGD@Failed?5to?5get?5system?5root?5direc@"}
+{"/rva":772280,"/size":0,"/vaddr":6443223224,"@id":"??_C@_0BO@FEHNCFDG@AslpFileGetHeaderAttributesPE@"}
+{"/rva":766144,"/size":0,"/vaddr":6443217088,"@id":"??_C@_0CF@JNLAFGMK@AslEnvGetSysNativeDirPathForGue@"}
+{"/rva":766568,"/size":0,"/vaddr":6443217512,"@id":"??_C@_0CJ@NIIDMMGD@Failed?5to?5get?5system?5root?5direc@"}
 {"/rva":741728,"/size":0,"/vaddr":6443192672,"@id":"??_C@_0CK@GLDLKMG@Failed?5to?5allocate?5?$CFld?5bytes?5fo@"}
 {"/rva":729536,"/size":0,"/vaddr":6443180480,"@id":"??_C@_0EM@IIBHLKDA@CheckMultiplaneOverlaySupportIn@"}
 {"/rva":711424,"/size":0,"/vaddr":6443162368,"@id":"??_C@_0N@IBFMNEBD@R16G16_SNORM@"}
@@ -13,7 +13,7 @@
 {"/rva":439300,"/size":1328,"/vaddr":6442890244,"@id":"?OnPrintScreen@CDXGIFactory@@QEAAH_KPEAUHWND__@@@Z"}
 {"/rva":515440,"/size":108,"/vaddr":6442966384,"@id":"?ReleaseFromSwapChain@CDXGILightweightDevice@@UEAAXXZ"}
 {"/rva":865424,"/size":0,"/vaddr":6443316368,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_DXGI_BufferUpgrades_DX12LDA@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_BufferUpgrades_DX12LDA@@@details@3@XZ@4V453@A"}
-{"/rva":830920,"/size":0,"/vaddr":6443281864,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_onecore_dcomp_l1_1_0_dll"}
+{"/rva":830936,"/size":0,"/vaddr":6443281880,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_onecore_dcomp_l1_1_0_dll"}
 {"/rva":855256,"/size":0,"/vaddr":6443306200,"@id":"__hmod__ext_ms_onecore_dcomp_l1_1_0_dll"}
 {"/rva":901328,"/size":0,"/vaddr":6443352272,"@id":"__imp_D3DKMTSetProcessDeviceRemovalSupport"}
 {"/rva":901472,"/size":0,"/vaddr":6443352416,"@id":"__imp_OpenSCManagerA"}
@@ -22,4 +22,4 @@
 {"/rva":853080,"/size":0,"/vaddr":6443304024,"@id":"__memcpy_nt_iters"}
 {"/procedure_size":12,"/rva":191284,"/size":12,"/vaddr":6442642228,"@id":"`CDXGISwapChainDWMClass<CDXGISwapChainDWMLegacy>::ApplySwapChainCreationStateFullScreen'::`1'::dtor$0"}
 {"/procedure_size":16,"/rva":394584,"/size":16,"/vaddr":6442845528,"@id":"`CLazyModule::DCompositionInfo::DCompositionInfo'::`1'::dtor$7"}
-{"/rva":832696,"/size":0,"/vaddr":6443283640,"@id":"api-ms-win-service-management-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":832712,"/size":0,"/vaddr":6443283656,"@id":"api-ms-win-service-management-l1-1-0_NULL_THUNK_DATA_DLN"}

@@ -17,7 +17,7 @@
 {"/rva":865552,"/size":0,"/vaddr":6443316496,"@id":"?g_pfnRaiseFailFastException@details@wil@@3P6AXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@ZEA"}
 {"/rva":552916,"/size":100,"/vaddr":6443003860,"@id":"SdbpCleanupLocalDatabaseSupport"}
 {"/rva":691552,"/size":0,"/vaddr":6443142496,"@id":"_GUID_189819f1_1db6_4b57_be54_1821339b85f7"}
-{"/rva":831304,"/size":0,"/vaddr":6443282248,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntuser_message_l1_1_0_dll"}
+{"/rva":831320,"/size":0,"/vaddr":6443282264,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntuser_message_l1_1_0_dll"}
 {"/rva":901144,"/size":0,"/vaddr":6443352088,"@id":"__imp_CoUninitialize"}
 {"/rva":683288,"/size":0,"/vaddr":6443134232,"@id":"__imp_ZwEnumerateKey"}
 {"/rva":698464,"/size":0,"/vaddr":6443149408,"@id":"__sz_api_ms_win_dx_d3dkmt_l1_1_1_dll"}

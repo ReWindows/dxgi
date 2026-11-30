@@ -19,4 +19,4 @@
 {"/procedure_size":12,"/rva":442724,"/size":12,"/vaddr":6442893668,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGIIndirectSwapChain>::SetPrivateDataHelper'::`1'::dtor$2"}
 {"/procedure_size":25,"/rva":5072,"/size":25,"/vaddr":6442456016,"@id":"`dynamic initializer for 'CPaperWhiteBrightnessListener::s_Singleton''"}
 {"/procedure_size":36,"/rva":123928,"/size":36,"/vaddr":6442574872,"@id":"std::_Deallocate<16,0>"}
-{"/rva":833664,"/size":0,"/vaddr":6443284608,"@id":"ext-ms-win-rtcore-ntuser-dpi-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":833680,"/size":0,"/vaddr":6443284624,"@id":"ext-ms-win-rtcore-ntuser-dpi-l1-1-0_NULL_THUNK_DATA_DLN"}

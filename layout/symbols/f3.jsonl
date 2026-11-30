@@ -25,4 +25,4 @@
 {"/procedure_size":40,"/rva":442778,"/size":40,"/vaddr":6442893722,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGIIndirectSwapChain>::SetPrivateDataHelper'::`1'::catch$34"}
 {"/procedure_size":387,"/rva":63344,"/size":387,"/vaddr":6442514288,"@id":"std::vector<std::pair<SAdapterDesc const *,unsigned int>,std::allocator<std::pair<SAdapterDesc const *,unsigned int> > >::_Emplace_reallocate<std::pair<SAdapterDesc const *,unsigned int> >"}
 {"/procedure_size":147,"/rva":130028,"/size":147,"/vaddr":6442580972,"@id":"wil::details::EnabledStateManager::QueueBackgroundUsageReporting"}
-{"/rva":837200,"/size":0,"/vaddr":6443288144,"@id":"ext-ms-win-ntuser-private-l1-1-1_NULL_THUNK_DATA_DLB"}
+{"/rva":837216,"/size":0,"/vaddr":6443288160,"@id":"ext-ms-win-ntuser-private-l1-1-1_NULL_THUNK_DATA_DLB"}

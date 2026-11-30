@@ -16,10 +16,10 @@
 {"/rva":415216,"/size":16,"/vaddr":6442866160,"@id":"DXGID3D10CreateLayeredDevice"}
 {"/rva":725064,"/size":0,"/vaddr":6443176008,"@id":"IDXGIOutput_GetFrameStatistics_Start"}
 {"/rva":724640,"/size":0,"/vaddr":6443175584,"@id":"IDXGISwapChainPartner_SetSourceRect_Stop"}
-{"/rva":829992,"/size":0,"/vaddr":6443280936,"@id":"_CT??_R0?AVResultException@wil@@@8??0ResultException@wil@@QEAA@AEBV01@@Z208"}
-{"/rva":830064,"/size":0,"/vaddr":6443281008,"@id":"_CT??_R0?AVbad_array_new_length@std@@@8??0bad_array_new_length@std@@QEAA@AEBV01@@Z24"}
-{"/rva":838932,"/size":0,"/vaddr":6443289876,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-string-obsolete-l1-1-0"}
-{"/rva":832328,"/size":0,"/vaddr":6443283272,"@id":"__NULL_DELAY_IMPORT_DESCRIPTOR"}
+{"/rva":830008,"/size":0,"/vaddr":6443280952,"@id":"_CT??_R0?AVResultException@wil@@@8??0ResultException@wil@@QEAA@AEBV01@@Z208"}
+{"/rva":830080,"/size":0,"/vaddr":6443281024,"@id":"_CT??_R0?AVbad_array_new_length@std@@@8??0bad_array_new_length@std@@QEAA@AEBV01@@Z24"}
+{"/rva":838948,"/size":0,"/vaddr":6443289892,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-string-obsolete-l1-1-0"}
+{"/rva":832344,"/size":0,"/vaddr":6443283288,"@id":"__NULL_DELAY_IMPORT_DESCRIPTOR"}
 {"/procedure_size":40,"/rva":341313,"/size":40,"/vaddr":6442792257,"@id":"`CDXGIOutput::GetDisplayModeListImpl<DXGI_MODE_DESC>'::`1'::catch$16"}
 {"/procedure_size":12,"/rva":199130,"/size":12,"/vaddr":6442650074,"@id":"`CDXGIOutput::ReleaseOwnershipImpl'::`1'::dtor$2"}
 {"/procedure_size":30,"/rva":586881,"/size":30,"/vaddr":6443037825,"@id":"`CHDRConverter::Initialize'::`1'::catch$23"}

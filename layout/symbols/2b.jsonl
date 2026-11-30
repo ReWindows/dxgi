@@ -8,7 +8,7 @@
 {"/procedure_size":28,"/rva":212672,"/size":28,"/vaddr":6442663616,"@id":"ScopeExit<<lambda_a06ba5e1be42e3d6206d9103905196a3> >::~ScopeExit<<lambda_a06ba5e1be42e3d6206d9103905196a3> >"}
 {"/rva":724608,"/size":0,"/vaddr":6443175552,"@id":"_GUID_1ae27891_516c_4b9e_8018_b5f8d846685e"}
 {"/rva":708808,"/size":0,"/vaddr":6443159752,"@id":"_GUID_94d99bdb_f1f8_4ab0_b236_7da0170edab1"}
-{"/rva":831848,"/size":0,"/vaddr":6443282792,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_rtcore_ntuser_private_l1_1_7_dll"}
+{"/rva":831864,"/size":0,"/vaddr":6443282808,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_rtcore_ntuser_private_l1_1_7_dll"}
 {"/rva":681544,"/size":0,"/vaddr":6443132488,"@id":"__imp_GetModuleFileNameW"}
 {"/rva":681184,"/size":0,"/vaddr":6443132128,"@id":"__imp_GlobalAddAtomA"}
 {"/rva":173852,"/size":0,"/vaddr":6442624796,"@id":"__scrt_stub_for_acrt_thread_detach"}

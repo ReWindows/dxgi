@@ -2,7 +2,7 @@
 {"/rva":142844,"/size":0,"/vaddr":6442593788,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0MAAAAAAN@@@V?$Valid@$0MAAAACLG@@@V?$Valid@$0MAAAAACC@@@V?$Valid@$0MABOADAE@@@V?$Valid@$0MABOADEC@@@V?$Valid@$0MABOADDJ@@@VNoOp@@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@@@@@YAII@Z"}
 {"/rva":727744,"/size":0,"/vaddr":6443178688,"@id":"??_C@_0BA@CICCADIC@GraphicsPerfSvc@"}
 {"/rva":694896,"/size":0,"/vaddr":6443145840,"@id":"??_C@_0CA@GKGEJDCB@GetRealPtrPtrCreateDXGIFactory1@"}
-{"/rva":766696,"/size":0,"/vaddr":6443217640,"@id":"??_C@_0CL@PCLGBFJ@Failed?5to?5convert?5dos?5path?5to?5n@"}
+{"/rva":766720,"/size":0,"/vaddr":6443217664,"@id":"??_C@_0CL@PCLGBFJ@Failed?5to?5convert?5dos?5path?5to?5n@"}
 {"/rva":185888,"/size":32,"/vaddr":6442636832,"@id":"?AddRef@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@W7EAAKXZ"}
 {"/rva":442832,"/size":48,"/vaddr":6442893776,"@id":"?SetPrivateDataInterface@?$CDXGIObjectImpl@VCComMultiThreadModelNoCS@ATL@@UIDXGIAdapter4@@@@UEAAJAEBU_GUID@@PEBUIUnknown@@@Z"}
 {"/rva":724768,"/size":0,"/vaddr":6443175712,"@id":"IDXGIAdapter_EnumOutputs2_Start"}
@@ -16,4 +16,4 @@
 {"/procedure_size":12,"/rva":192585,"/size":12,"/vaddr":6442643529,"@id":"`CPaperWhiteBrightnessListener::CPaperWhiteBrightnessListener'::`1'::dtor$0"}
 {"/procedure_size":12,"/rva":200912,"/size":12,"/vaddr":6442651856,"@id":"`dynamic atexit destructor for 'CPaperWhiteBrightnessListener::s_Singleton''"}
 {"/procedure_size":44,"/rva":352238,"/size":44,"/vaddr":6442803182,"@id":"`std::vector<CDXGIEnumeratedMode,std::allocator<CDXGIEnumeratedMode> >::_Emplace_reallocate<CDXGIEnumeratedMode>'::`1'::catch$2"}
-{"/rva":833592,"/size":0,"/vaddr":6443284536,"@id":"ext-ms-win-rtcore-gdi-rgn-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":833608,"/size":0,"/vaddr":6443284552,"@id":"ext-ms-win-rtcore-gdi-rgn-l1-1-0_NULL_THUNK_DATA_DLN"}

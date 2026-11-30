@@ -23,7 +23,7 @@
 {"/procedure_size":40,"/rva":652170,"/size":40,"/vaddr":6443103114,"@id":"AslpFileLargeGetChecksum$filt$0"}
 {"/procedure_size":728,"/rva":19152,"/size":728,"/vaddr":6442470096,"@id":"CDXGIFactory::CreateSwapChainImpl"}
 {"/procedure_size":504,"/rva":43760,"/size":504,"/vaddr":6442494704,"@id":"CDXGIFactory::MakeWindowAssociation"}
-{"/rva":830744,"/size":0,"/vaddr":6443281688,"@id":"Feature_MTestUx14__private_descriptor"}
+{"/rva":830760,"/size":0,"/vaddr":6443281704,"@id":"Feature_MTestUx14__private_descriptor"}
 {"/rva":493672,"/size":148,"/vaddr":6442944616,"@id":"McTemplateU0pqqq_EtwEventWriteTransfer"}
 {"/rva":579640,"/size":168,"/vaddr":6443030584,"@id":"MicrosoftTelemetryAssertTriggeredNoArgs"}
 {"/rva":727728,"/size":0,"/vaddr":6443178672,"@id":"_GUID_00000035_0000_0000_c000_000000000046"}

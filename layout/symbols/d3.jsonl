@@ -16,7 +16,7 @@
 {"/rva":723808,"/size":0,"/vaddr":6443174752,"@id":"EventCheckMultiplaneOverlaySupportStart"}
 {"/rva":865064,"/size":0,"/vaddr":6443316008,"@id":"Feature_Mercury_App_Backup__private_featureState"}
 {"/rva":404624,"/size":16,"/vaddr":6442855568,"@id":"PIXBeginCapture"}
-{"/rva":831400,"/size":0,"/vaddr":6443282344,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntuser_window_l1_1_1_dll"}
+{"/rva":831416,"/size":0,"/vaddr":6443282360,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntuser_window_l1_1_1_dll"}
 {"/rva":182792,"/size":100,"/vaddr":6442633736,"@id":"__GSHandlerCheckCommon"}
 {"/rva":173708,"/size":18,"/vaddr":6442624652,"@id":"__imp_load_GetPropW"}
 {"/rva":173027,"/size":0,"/vaddr":6442623971,"@id":"__tailMerge_ext_ms_win_dx_dxdbhelper_l1_1_2_dll"}
@@ -25,4 +25,4 @@
 {"/procedure_size":25,"/rva":184246,"/size":25,"/vaddr":6442635190,"@id":"`FindGameConfigFromStoreAndFeatures'::`1'::dtor$0"}
 {"/procedure_size":30,"/rva":602192,"/size":30,"/vaddr":6443053136,"@id":"`RenderPassDx12::CShaderResourceBuilderDx12::Initialize'::`1'::catch$18"}
 {"/rva":682304,"/size":0,"/vaddr":6443133248,"@id":"api-ms-win-crt-math-l1-1-0_NULL_THUNK_DATA"}
-{"/rva":836672,"/size":0,"/vaddr":6443287616,"@id":"ext-ms-win-gdi-draw-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":836688,"/size":0,"/vaddr":6443287632,"@id":"ext-ms-win-gdi-draw-l1-1-0_NULL_THUNK_DATA_DLB"}

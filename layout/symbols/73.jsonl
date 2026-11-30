@@ -3,7 +3,7 @@
 {"/rva":422424,"/size":0,"/vaddr":6442873368,"@id":"??1?$CComPtr@VCDXGIFactory@@@ATL@@QEAA@XZ"}
 {"/rva":711896,"/size":0,"/vaddr":6443162840,"@id":"??_C@_08ILLALEIN@R1_UNORM@"}
 {"/rva":690032,"/size":0,"/vaddr":6443140976,"@id":"??_C@_0BE@PADOFNGG@VrrOverrideEligible@"}
-{"/rva":769832,"/size":0,"/vaddr":6443220776,"@id":"??_C@_0CK@IADOKJDF@AslpFileMappingGetFileKind?5fail@"}
+{"/rva":769840,"/size":0,"/vaddr":6443220784,"@id":"??_C@_0CK@IADOKJDF@AslpFileMappingGetFileKind?5fail@"}
 {"/rva":731280,"/size":0,"/vaddr":6443182224,"@id":"??_C@_0EK@BABOHNAK@Indirect?5FS?5transition?3?5indirec@"}
 {"/rva":308096,"/size":0,"/vaddr":6442759040,"@id":"??_Gbad_array_new_length@std@@UEAAPEAXI@Z"}
 {"/rva":397760,"/size":184,"/vaddr":6442848704,"@id":"?CompatValueImpl@@YAHPEBDPEA_K_N@Z"}
@@ -16,7 +16,7 @@
 {"/rva":650820,"/size":180,"/vaddr":6443101764,"@id":"AslpFileVerStringBlockGetValue"}
 {"/procedure_size":64,"/rva":396048,"/size":64,"/vaddr":6442846992,"@id":"Microsoft::WRL::Details::DelegateArgTraits<long (__cdecl Windows::Foundation::ITypedEventHandler_impl<Windows::Foundation::Internal::AggregateType<Windows::UI::Composition::Core::CompositorController *,Windows::UI::Composition::Core::ICompositorController *>,IInspectable *>::*)(Windows::UI::Composition::Core::ICompositorController *,IInspectable *)>::DelegateInvokeHelper<Microsoft::WRL::Implements<Microsoft::WRL::RuntimeClassFlags<2>,Windows::Foundation::ITypedEventHandler<Windows::UI::Composition::Core::CompositorController *,IInspectable *>,Microsoft::WRL::FtmBase>,<lambda_2fb88d9e1efb7a932300a94effb7b3bb> &,-1,Windows::UI::Composition::Core::ICompositorController *,IInspectable *>::`scalar deleting destructor'"}
 {"/rva":180180,"/size":1024,"/vaddr":6442631124,"@id":"SdbpGetManifestedMergeStubAlloc"}
-{"/rva":838512,"/size":0,"/vaddr":6443289456,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-crt-string-l1-1-0"}
+{"/rva":838528,"/size":0,"/vaddr":6443289472,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-crt-string-l1-1-0"}
 {"/rva":681464,"/size":0,"/vaddr":6443132408,"@id":"__imp_InitializeSListHead"}
 {"/rva":172281,"/size":139,"/vaddr":6442623225,"@id":"__imp_load_ConvertStringSecurityDescriptorToSecurityDescriptorW"}
 {"/procedure_size":30,"/rva":199848,"/size":30,"/vaddr":6442650792,"@id":"`CDXGISwapChain::CCreateFullscreenSentinel::~CCreateFullscreenSentinel'::`1'::catch$2"}

@@ -3,8 +3,8 @@
 {"/rva":127920,"/size":0,"/vaddr":6442578864,"@id":"??1?$vector@UDISPLAYCONFIG_MODE_INFO@@V?$allocator@UDISPLAYCONFIG_MODE_INFO@@@std@@@std@@QEAA@XZ"}
 {"/rva":710728,"/size":0,"/vaddr":6443161672,"@id":"??_C@_0BC@EHMDNOME@R32G32B32A32_UINT@"}
 {"/rva":723080,"/size":0,"/vaddr":6443174024,"@id":"??_C@_0BL@JCIJNLFN@RtlNtStatusToDosErrorNoTeb@"}
-{"/rva":774288,"/size":0,"/vaddr":6443225232,"@id":"??_C@_0CD@ODGCHBAF@AslpFileLargeGetChecksumAttribu@"}
-{"/rva":768072,"/size":0,"/vaddr":6443219016,"@id":"??_C@_0DA@HFFCFNMM@AslRegistryBuildMachinePath?5fai@"}
+{"/rva":774224,"/size":0,"/vaddr":6443225168,"@id":"??_C@_0CD@ODGCHBAF@AslpFileLargeGetChecksumAttribu@"}
+{"/rva":768096,"/size":0,"/vaddr":6443219040,"@id":"??_C@_0DA@HFFCFNMM@AslRegistryBuildMachinePath?5fai@"}
 {"/rva":702240,"/size":0,"/vaddr":6443153184,"@id":"??_C@_0DL@GDANLEAF@Driver?5flag?5reported?5NO_SCANOUT@"}
 {"/rva":741176,"/size":0,"/vaddr":6443192120,"@id":"??_C@_1CA@JIADDLNO@?$AAC?$AAu?$AAs?$AAt?$AAo?$AAm?$AA?2?$AAC?$AAu?$AAs?$AAt?$AAo?$AAm?$AA6?$AA4@"}
 {"/rva":308096,"/size":0,"/vaddr":6442759040,"@id":"??_Ebad_array_new_length@std@@UEAAPEAXI@Z"}
@@ -29,7 +29,7 @@
 {"/procedure_size":92,"/rva":105564,"/size":92,"/vaddr":6442556508,"@id":"MaximizedWindowedModeFullscreenEnabled"}
 {"/rva":168666,"/size":18,"/vaddr":6442619610,"@id":"__imp_load_SetWindowsHookExW"}
 {"/rva":682688,"/size":0,"/vaddr":6443133632,"@id":"__imp_memcpy"}
-{"/rva":774752,"/size":0,"/vaddr":6443225696,"@id":"__xmm@00000003000000030000001500000005"}
+{"/rva":774768,"/size":0,"/vaddr":6443225712,"@id":"__xmm@00000003000000030000001500000005"}
 {"/procedure_size":12,"/rva":194400,"/size":12,"/vaddr":6442645344,"@id":"`CDXGIAdapter::EnumOutputsImpl'::`1'::dtor$1"}
 {"/procedure_size":37,"/rva":197877,"/size":37,"/vaddr":6442648821,"@id":"`CDXGIOutput::CheckOverlayColorSpaceSupport'::`1'::catch$4"}
 {"/procedure_size":16,"/rva":394520,"/size":16,"/vaddr":6442845464,"@id":"`CLazyModule::DCompositionInfo::DCompositionInfo'::`1'::dtor$3"}

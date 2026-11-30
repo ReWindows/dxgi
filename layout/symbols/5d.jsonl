@@ -8,7 +8,7 @@
 {"/rva":713152,"/size":0,"/vaddr":6443164096,"@id":"??_C@_0BE@NLBAIBDK@ASTC_5X5_UNORM_SRGB@"}
 {"/rva":741664,"/size":0,"/vaddr":6443192608,"@id":"??_C@_0BF@OLFGCMLN@SdbResolveDatabaseEx@"}
 {"/rva":726064,"/size":0,"/vaddr":6443177008,"@id":"??_C@_0BK@OGNNAFAB@invalid?5hash?5bucket?5count@"}
-{"/rva":767496,"/size":0,"/vaddr":6443218440,"@id":"??_C@_0CB@ICACCOAC@RtlUnicodeStringCopy?5failed?5?$FL?$CFx@"}
+{"/rva":767568,"/size":0,"/vaddr":6443218512,"@id":"??_C@_0CB@ICACCOAC@RtlUnicodeStringCopy?5failed?5?$FL?$CFx@"}
 {"/rva":449708,"/size":84,"/vaddr":6442900652,"@id":"?Attach@?$CComPtrBase@UIDXGIResource@@@ATL@@QEAAXPEAUIDXGIResource@@@Z"}
 {"/rva":141012,"/size":0,"/vaddr":6442591956,"@id":"?DXGI_SDK_MSG@@YAXPEAVCDXGIFactory@@W4DXGI_Message_Id@@ZZ"}
 {"/rva":41400,"/size":0,"/vaddr":6442492344,"@id":"?GetCurrentVariantState@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_BufferUpgrades@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
@@ -24,7 +24,7 @@
 {"/rva":724848,"/size":0,"/vaddr":6443175792,"@id":"IDXGIOutput_TakeOwnership_Start"}
 {"/rva":562144,"/size":88,"/vaddr":6443013088,"@id":"SdbpCheckRuntimePlatform"}
 {"/rva":734976,"/size":0,"/vaddr":6443185920,"@id":"_GUID_3fd03d36_4eb1_424a_a582_494ecb8ba813"}
-{"/rva":774592,"/size":0,"/vaddr":6443225536,"@id":"__real@4059000000000000"}
+{"/rva":774600,"/size":0,"/vaddr":6443225544,"@id":"__real@4059000000000000"}
 {"/procedure_size":12,"/rva":503331,"/size":12,"/vaddr":6442954275,"@id":"`CDXGIAdapter::RegisterVideoMemoryBudgetChangeNotificationEvent'::`1'::dtor$6"}
 {"/procedure_size":12,"/rva":529714,"/size":12,"/vaddr":6442980658,"@id":"`CUseCountedObject<CD3D12Resource>::CUseCountedObject<CD3D12Resource>'::`1'::dtor$0"}
 {"/procedure_size":12,"/rva":370047,"/size":12,"/vaddr":6442820991,"@id":"`CopySrcToStagingSurface'::`1'::dtor$0"}

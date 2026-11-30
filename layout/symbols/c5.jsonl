@@ -19,7 +19,7 @@
 {"/rva":559264,"/size":312,"/vaddr":6443010208,"@id":"SdbpCheckMatchingText"}
 {"/rva":725448,"/size":0,"/vaddr":6443176392,"@id":"_GUID_30961379_4609_4a41_998e_54fe567ee0c1"}
 {"/rva":682184,"/size":0,"/vaddr":6443133128,"@id":"__imp_WaitForThreadpoolTimerCallbacks"}
-{"/rva":774616,"/size":0,"/vaddr":6443225560,"@id":"__real@40a00000"}
+{"/rva":774624,"/size":0,"/vaddr":6443225568,"@id":"__real@40a00000"}
 {"/rva":699152,"/size":0,"/vaddr":6443150096,"@id":"__sz_ext_ms_mf_pal_l2_1_0_dll"}
 {"/rva":699248,"/size":0,"/vaddr":6443150192,"@id":"__sz_ext_ms_win_dx_dxdbhelper_l1_1_2_dll"}
 {"/procedure_size":37,"/rva":198110,"/size":37,"/vaddr":6442649054,"@id":"`NotificationRegistry::InsertNotificationRecord'::`1'::catch$54"}

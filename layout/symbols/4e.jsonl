@@ -1,8 +1,8 @@
 {"/rva":616016,"/size":66,"/vaddr":6443066960,"@id":"??0?$function@$$A6AXXZ@std@@QEAA@AEBV01@@Z"}
 {"/rva":711552,"/size":0,"/vaddr":6443162496,"@id":"??_C@_0BC@HELPDOMD@D24_UNORM_S8_UINT@"}
 {"/rva":736520,"/size":0,"/vaddr":6443187464,"@id":"??_C@_0BK@FFANNGGM@Failed?5to?5read?5value?5type@"}
-{"/rva":773144,"/size":0,"/vaddr":6443224088,"@id":"??_C@_0BO@GDMLKCJC@AslpFileQuery16BitDescription@"}
-{"/rva":767408,"/size":0,"/vaddr":6443218352,"@id":"??_C@_0CH@FEFABNLE@RtlNtPathNameToDosPathName?5fail@"}
+{"/rva":773208,"/size":0,"/vaddr":6443224152,"@id":"??_C@_0BO@GDMLKCJC@AslpFileQuery16BitDescription@"}
+{"/rva":767488,"/size":0,"/vaddr":6443218432,"@id":"??_C@_0CH@FEFABNLE@RtlNtPathNameToDosPathName?5fail@"}
 {"/rva":424684,"/size":116,"/vaddr":6442875628,"@id":"?CloseAdapters@CDXGIFactory@@AEAAXAEAU_D3DKMT_ENUMADAPTERS2@@P6AJPEBU_D3DKMT_CLOSEADAPTER@@@Z@Z"}
 {"/rva":75888,"/size":0,"/vaddr":6442526832,"@id":"?NTStatusToHResult@@YAJJ@Z"}
 {"/rva":139456,"/size":0,"/vaddr":6442590400,"@id":"?NonCachedIsRemoteDevice@@YA_JXZ"}

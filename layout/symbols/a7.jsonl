@@ -1,7 +1,7 @@
 {"/rva":529168,"/size":60,"/vaddr":6442980112,"@id":"??0?$CComPtrBase@UID3D12CommandQueue@@@ATL@@IEAA@PEAUID3D12CommandQueue@@@Z"}
 {"/rva":5276,"/size":0,"/vaddr":6442456220,"@id":"??1?$CComPtrBase@UILockOwner@@@ATL@@QEAA@XZ"}
 {"/rva":29664,"/size":0,"/vaddr":6442480608,"@id":"??1FeatureStateManager@details@wil@@QEAA@XZ"}
-{"/rva":773768,"/size":0,"/vaddr":6443224712,"@id":"??_C@_0CN@BPAIAFGD@AslFileMappingGetFileKindDetail@"}
+{"/rva":773864,"/size":0,"/vaddr":6443224808,"@id":"??_C@_0CN@BPAIAFGD@AslFileMappingGetFileKindDetail@"}
 {"/rva":133984,"/size":32,"/vaddr":6442584928,"@id":"?AddRef@CHDRConverter@@UEAAKXZ"}
 {"/rva":47376,"/size":0,"/vaddr":6442498320,"@id":"?CreateInstance@?$CComObject@VCDXGIFactory@@@ATL@@SAJPEAPEAV12@@Z"}
 {"/rva":595872,"/size":432,"/vaddr":6443046816,"@id":"?EnsureRenderResourceForNode@CRenderPassQuad@RenderPassDx12@@AEAAJPEAUID3D12CommandQueue@@PEAPEAUID3D12GraphicsCommandList@@PEAPEAUID3D12DescriptorHeap@@2@Z"}
@@ -17,7 +17,7 @@
 {"/procedure_size":210,"/rva":107292,"/size":210,"/vaddr":6442558236,"@id":"CLazyModule::InsertSwapChain"}
 {"/rva":562724,"/size":596,"/vaddr":6443013668,"@id":"SdbpGetMatchingTextAttributes"}
 {"/rva":750856,"/size":0,"/vaddr":6443201800,"@id":"_GUID_765a30f3_f624_4c6f_a828_ace948622445"}
-{"/rva":832200,"/size":0,"/vaddr":6443283144,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_dx_dxdbhelper_l1_1_0_dll"}
+{"/rva":832216,"/size":0,"/vaddr":6443283160,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_dx_dxdbhelper_l1_1_0_dll"}
 {"/rva":683336,"/size":0,"/vaddr":6443134280,"@id":"__imp_RtlAnsiStringToUnicodeString"}
 {"/rva":173154,"/size":139,"/vaddr":6442624098,"@id":"__imp_load_WriteUserSetting"}
 {"/rva":698384,"/size":0,"/vaddr":6443149328,"@id":"__sz_api_ms_win_rtcore_ntuser_synch_l1_1_0_dll"}

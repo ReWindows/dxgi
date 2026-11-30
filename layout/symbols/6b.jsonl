@@ -13,12 +13,12 @@
 {"/rva":675040,"/size":0,"/vaddr":6443125984,"@id":"?_entries@?1??_GetEntries@CDXGIOutputDuplication@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B"}
 {"/rva":733488,"/size":0,"/vaddr":6443184432,"@id":"AE_LOG"}
 {"/rva":671712,"/size":0,"/vaddr":6443122656,"@id":"Feature_MTestUx15__private_requiresFeatures"}
-{"/rva":830648,"/size":0,"/vaddr":6443281592,"@id":"Feature_WOSFixes__private_descriptor"}
+{"/rva":830664,"/size":0,"/vaddr":6443281608,"@id":"Feature_WOSFixes__private_descriptor"}
 {"/rva":724688,"/size":0,"/vaddr":6443175632,"@id":"IDXGISwapChainPartner_SetDestSize_Stop"}
 {"/rva":577224,"/size":172,"/vaddr":6443028168,"@id":"SdbpReadStringRef"}
 {"/rva":160848,"/size":80,"/vaddr":6442611792,"@id":"_DllMainCRTStartup"}
 {"/rva":724144,"/size":0,"/vaddr":6443175088,"@id":"_GUID_79b9d5f2_879e_4b89_b798_79e47598030c"}
-{"/rva":838992,"/size":0,"/vaddr":6443289936,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-registry-l1-1-0"}
+{"/rva":839008,"/size":0,"/vaddr":6443289952,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-registry-l1-1-0"}
 {"/rva":127552,"/size":100,"/vaddr":6442578496,"@id":"_tlgEnableCallback"}
 {"/procedure_size":12,"/rva":191923,"/size":12,"/vaddr":6442642867,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGISwapChain4>::SetPrivateDataHelper'::`1'::dtor$3"}
 {"/procedure_size":80,"/rva":159968,"/size":80,"/vaddr":6442610912,"@id":"dllmain_crt_dispatch"}

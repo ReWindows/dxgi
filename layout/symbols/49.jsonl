@@ -12,7 +12,7 @@
 {"/rva":865104,"/size":0,"/vaddr":6443316048,"@id":"?g_featureStateManager@details@wil@@3V?$shutdown_aware_object@VFeatureStateManager@details@wil@@@2@A"}
 {"/procedure_size":84,"/rva":74380,"/size":84,"/vaddr":6442525324,"@id":"CDriverBlockList::IsAdapterBlocked"}
 {"/procedure_size":159,"/rva":105712,"/size":159,"/vaddr":6442556656,"@id":"CModule::MaximizedWindowedModeFullscreenEnabledForGameDVR"}
-{"/rva":838652,"/size":0,"/vaddr":6443289596,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-synch-l1-1-0"}
+{"/rva":838668,"/size":0,"/vaddr":6443289612,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-synch-l1-1-0"}
 {"/rva":684544,"/size":0,"/vaddr":6443135488,"@id":"__guard_fids_table"}
 {"/rva":682824,"/size":0,"/vaddr":6443133768,"@id":"__imp_AddAccessAllowedAce"}
 {"/rva":901424,"/size":0,"/vaddr":6443352368,"@id":"__imp_ConvertStringSidToSidW"}

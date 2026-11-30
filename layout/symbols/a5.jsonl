@@ -3,7 +3,7 @@
 {"/rva":741608,"/size":0,"/vaddr":6443192552,"@id":"??_C@_0BE@MNHDHJED@SdbGetPathCustomSdb@"}
 {"/rva":693272,"/size":0,"/vaddr":6443144216,"@id":"??_C@_0BO@KINNAICC@D3DKMTUpdateGpuVirtualAddress@"}
 {"/rva":737000,"/size":0,"/vaddr":6443187944,"@id":"??_C@_0CC@LIDIMCMP@Failed?5to?5construct?5full?5key?5pa@"}
-{"/rva":766448,"/size":0,"/vaddr":6443217392,"@id":"??_C@_0EI@JIJOEHKO@AslPathCleanUstr?5failed?5with?5so@"}
+{"/rva":766464,"/size":0,"/vaddr":6443217408,"@id":"??_C@_0EI@JIJOEHKO@AslPathCleanUstr?5failed?5with?5so@"}
 {"/rva":135868,"/size":60,"/vaddr":6442586812,"@id":"?CheckMonitorPowerAndVidPnOwnership@CDXGISwapChain@@QEAAJXZ"}
 {"/rva":509412,"/size":724,"/vaddr":6442960356,"@id":"?Create@CDXGIIndirectSwapChain@@AEAAXPEBU_SECURITY_ATTRIBUTES@@KPEBGKPEAPEAUIDXGIResource@@PEAX@Z"}
 {"/rva":426196,"/size":597,"/vaddr":6442877140,"@id":"?CreateOutputFromHandle@CDXGIFactory@@QEAAJPEAUIUnknown@@PEAXPEAPEAUIDXGIOutput@@@Z"}
@@ -29,4 +29,4 @@
 {"/procedure_size":12,"/rva":522112,"/size":12,"/vaddr":6442973056,"@id":"`CDXGITelemetryHelper::LogDXGI2FactoryCreateAttempt'::`1'::dtor$1"}
 {"/procedure_size":12,"/rva":192549,"/size":12,"/vaddr":6442643493,"@id":"`wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData>::Acquire'::`1'::dtor$0"}
 {"/rva":855888,"/size":0,"/vaddr":6443306832,"@id":"g_wil_details_pfnRtlRegisterFeatureConfigurationChangeNotification"}
-{"/rva":833048,"/size":0,"/vaddr":6443283992,"@id":"ext-ms-win-ntuser-keyboard-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":833064,"/size":0,"/vaddr":6443284008,"@id":"ext-ms-win-ntuser-keyboard-l1-1-0_NULL_THUNK_DATA_DLN"}

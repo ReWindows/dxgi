@@ -1,7 +1,7 @@
 {"/rva":664200,"/size":0,"/vaddr":6443115144,"@id":"??_7?$CComObject@VCDXGIAdapter@@@ATL@@6BCLockedFactoryChild@@@"}
 {"/rva":675528,"/size":0,"/vaddr":6443126472,"@id":"??_7?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$Implements@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$ITypedEventHandler@PEAVCompositorController@Core@Composition@UI@Windows@@PEAUIInspectable@@@Foundation@Windows@@VFtmBase@23@@23@@WRL@Microsoft@@6B?$ITypedEventHandler@PEAVCompositorController@Core@Composition@UI@Windows@@PEAUIInspectable@@@Foundation@Windows@@@"}
 {"/rva":712520,"/size":0,"/vaddr":6443163464,"@id":"??_C@_04PIKBGFGC@NV12@"}
-{"/rva":773176,"/size":0,"/vaddr":6443224120,"@id":"??_C@_0BF@KONLMBL@File?5mapping?5invalid@"}
+{"/rva":773120,"/size":0,"/vaddr":6443224064,"@id":"??_C@_0BF@KONLMBL@File?5mapping?5invalid@"}
 {"/rva":734336,"/size":0,"/vaddr":6443185280,"@id":"??_C@_0BK@NAPJEBPJ@D3DKMTOpenAdapterFromLuid@"}
 {"/rva":730336,"/size":0,"/vaddr":6443181280,"@id":"??_C@_0HB@JCFNLBKN@CheckMultiplaneOverlaySupportIn@"}
 {"/rva":154832,"/size":0,"/vaddr":6442605776,"@id":"?EnumOutputs2@CDXGIAdapter@@UEAAJIIPEAPEAUIDXGIOutput@@@Z"}
@@ -17,8 +17,8 @@
 {"/rva":682192,"/size":0,"/vaddr":6443133136,"@id":"__imp_CreateThreadpoolWait"}
 {"/rva":681880,"/size":0,"/vaddr":6443132824,"@id":"__imp_ResetEvent"}
 {"/rva":682736,"/size":0,"/vaddr":6443133680,"@id":"__imp_wcsspn"}
-{"/rva":774600,"/size":0,"/vaddr":6443225544,"@id":"__real@408f400000000000"}
-{"/rva":774608,"/size":0,"/vaddr":6443225552,"@id":"__real@409f400000000000"}
+{"/rva":774608,"/size":0,"/vaddr":6443225552,"@id":"__real@408f400000000000"}
+{"/rva":774616,"/size":0,"/vaddr":6443225560,"@id":"__real@409f400000000000"}
 {"/procedure_size":12,"/rva":408337,"/size":12,"/vaddr":6442859281,"@id":"`CLazyModule::DCompositionInfo::SetSwapChain'::`1'::dtor$1"}
 {"/procedure_size":56,"/rva":589878,"/size":56,"/vaddr":6443040822,"@id":"`std::vector<std::unique_ptr<RenderPassDx12::CRenderPassQuad,std::default_delete<RenderPassDx12::CRenderPassQuad> >,std::allocator<std::unique_ptr<RenderPassDx12::CRenderPassQuad,std::default_delete<RenderPassDx12::CRenderPassQuad> > > >::_Emplace_reallocate<std::unique_ptr<RenderPassDx12::CRenderPassQuad,std::default_delete<RenderPassDx12::CRenderPassQuad> > >'::`1'::catch$11"}
-{"/rva":836392,"/size":0,"/vaddr":6443287336,"@id":"ext-ms-win-dwmapidxgi-ext-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":836408,"/size":0,"/vaddr":6443287352,"@id":"ext-ms-win-dwmapidxgi-ext-l1-1-0_NULL_THUNK_DATA_DLB"}

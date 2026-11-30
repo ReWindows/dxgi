@@ -15,12 +15,12 @@
 {"/rva":12256,"/size":16,"/vaddr":6442463200,"@id":"?SetColorSpace1@CDXGISwapChain@@UEAAJW4DXGI_COLOR_SPACE_TYPE@@@Z"}
 {"/rva":386992,"/size":0,"/vaddr":6442837936,"@id":"?SetPrivateData@?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGILightweightDevice@@@@UEAAJAEBU_GUID@@IPEBX@Z"}
 {"/procedure_size":1311,"/rva":58496,"/size":1311,"/vaddr":6442509440,"@id":"CDXGIBaseAdapter::LoadThunks"}
-{"/rva":830368,"/size":0,"/vaddr":6443281312,"@id":"_CT??_R0J@84"}
+{"/rva":830384,"/size":0,"/vaddr":6443281328,"@id":"_CT??_R0J@84"}
 {"/rva":855536,"/size":0,"/vaddr":6443306480,"@id":"__hmod__api_ms_win_dx_d3dkmt_l1_1_1_dll"}
 {"/rva":682144,"/size":0,"/vaddr":6443133088,"@id":"__imp_GetSystemTimeAsFileTime"}
 {"/rva":173852,"/size":0,"/vaddr":6442624796,"@id":"__scrt_stub_for_acrt_initialize"}
 {"/rva":170028,"/size":0,"/vaddr":6442620972,"@id":"__tailMerge_api_ms_win_rtcore_ntuser_synch_l1_1_0_dll"}
 {"/procedure_size":12,"/rva":439221,"/size":12,"/vaddr":6442890165,"@id":"`CDXGIFactory::OnAltEnter'::`1'::dtor$15"}
 {"/procedure_size":12,"/rva":615105,"/size":12,"/vaddr":6443066049,"@id":"`std::_Tree_temp_node<std::allocator<std::_Tree_node<std::pair<unsigned long const ,std::function<void __cdecl(void)> >,void *> > >::_Tree_temp_node<std::allocator<std::_Tree_node<std::pair<unsigned long const ,std::function<void __cdecl(void)> >,void *> > ><std::pair<unsigned long,std::function<void __cdecl(void)> > >'::`1'::dtor$1"}
-{"/rva":837120,"/size":0,"/vaddr":6443288064,"@id":"ext-ms-win-ntuser-misc-l1-2-0_NULL_THUNK_DATA_DLB"}
-{"/rva":836656,"/size":0,"/vaddr":6443287600,"@id":"ext-ms-win-rtcore-gdi-devcaps-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":837136,"/size":0,"/vaddr":6443288080,"@id":"ext-ms-win-ntuser-misc-l1-2-0_NULL_THUNK_DATA_DLB"}
+{"/rva":836672,"/size":0,"/vaddr":6443287616,"@id":"ext-ms-win-rtcore-gdi-devcaps-l1-1-0_NULL_THUNK_DATA_DLB"}

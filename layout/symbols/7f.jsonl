@@ -1,7 +1,7 @@
 {"/rva":320516,"/size":84,"/vaddr":6442771460,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0MAAAAAAN@@@V?$Valid@$0MAAAACLG@@@V?$Valid@$0MAAAACCF@@@V?$Valid@$0MAAAAAAB@@@V?$Valid@$0MAAAAALL@@@VNoOp@@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@V7@@@@@YAII@Z"}
 {"/rva":393384,"/size":384,"/vaddr":6442844328,"@id":"??$emplace@AEAPEAUHWND__@@UDCompositionInfo@CLazyModule@@@?$_Hash@V?$_Umap_traits@PEAUHWND__@@UDCompositionInfo@CLazyModule@@V?$_Uhash_compare@PEAUHWND__@@U?$hash@PEAUHWND__@@@std@@U?$equal_to@PEAUHWND__@@@3@@std@@V?$allocator@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@@5@$0A@@std@@@std@@QEAA?AU?$pair@V?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAUHWND__@@UDCompositionInfo@CLazyModule@@@std@@@std@@@std@@@std@@_N@1@AEAPEAUHWND__@@$$QEAUDCompositionInfo@CLazyModule@@@Z"}
 {"/rva":742392,"/size":0,"/vaddr":6443193336,"@id":"??_C@_0BA@IECPOOGF@SdbReadQWORDTag@"}
-{"/rva":768040,"/size":0,"/vaddr":6443218984,"@id":"??_C@_0BM@HODODFBC@AslRegistryBuildMachinePath@"}
+{"/rva":767992,"/size":0,"/vaddr":6443218936,"@id":"??_C@_0BM@HODODFBC@AslRegistryBuildMachinePath@"}
 {"/rva":690496,"/size":0,"/vaddr":6443141440,"@id":"??_C@_1BE@BCGFHNLP@?$AAg?$AAd?$AAi?$AA3?$AA2?$AA?4?$AAd?$AAl?$AAl@"}
 {"/rva":708968,"/size":0,"/vaddr":6443159912,"@id":"??_C@_1BI@JHMHELHE@?$AAs?$AAy?$AAs?$AAm?$AAa?$AAi?$AAn?$AA?4?$AAs?$AAd?$AAb@"}
 {"/rva":134496,"/size":0,"/vaddr":6442585440,"@id":"?AdapterEnumWnfCallback@@YAJU_WNF_STATE_NAME@@KPEAU_WNF_TYPE_ID@@PEAXPEBXK@Z"}
@@ -18,7 +18,7 @@
 {"/rva":724168,"/size":0,"/vaddr":6443175112,"@id":"IDXGISwapChain_GetFullscreenState_Stop"}
 {"/rva":734416,"/size":0,"/vaddr":6443185360,"@id":"_GUID_6007896c_3244_4afd_bf18_a6d3beda5023"}
 {"/rva":163980,"/size":76,"/vaddr":6442614924,"@id":"_RTC_Initialize"}
-{"/rva":838612,"/size":0,"/vaddr":6443289556,"@id":"__IMPORT_DESCRIPTOR_win32u"}
+{"/rva":838628,"/size":0,"/vaddr":6443289572,"@id":"__IMPORT_DESCRIPTOR_win32u"}
 {"/rva":682976,"/size":0,"/vaddr":6443133920,"@id":"__imp_RtlReAllocateHeap"}
 {"/procedure_size":12,"/rva":195792,"/size":12,"/vaddr":6442646736,"@id":"`CDXGISwapChain::PresentImpl'::`1'::dtor$1"}
 {"/procedure_size":16,"/rva":394488,"/size":16,"/vaddr":6442845432,"@id":"`CLazyModule::DCompositionInfo::DCompositionInfo'::`1'::dtor$1"}

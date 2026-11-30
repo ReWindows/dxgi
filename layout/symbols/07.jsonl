@@ -3,7 +3,7 @@
 {"/rva":212934,"/size":58,"/vaddr":6442663878,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IHKAAAF@@@V?$Valid@$0IHKAAAB@@@VNoOp@@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@V4@@@VDXGIContractHrBase@@@@QEAAJXZ"}
 {"/rva":701656,"/size":0,"/vaddr":6443152600,"@id":"??_C@_0BD@GFFFIPKB@Lock?5screen?5active@"}
 {"/rva":690320,"/size":0,"/vaddr":6443141264,"@id":"??_C@_0CG@BJKEIKMJ@MaximizedWindowedSwapEffectTran@"}
-{"/rva":772720,"/size":0,"/vaddr":6443223664,"@id":"??_C@_0FJ@OHHJCKPF@Export?5directory?5pointer?5invali@"}
+{"/rva":772864,"/size":0,"/vaddr":6443223808,"@id":"??_C@_0FJ@OHHJCKPF@Export?5directory?5pointer?5invali@"}
 {"/rva":138532,"/size":44,"/vaddr":6442589476,"@id":"??_G?$CComCachedTearOffObject@VCDXGISwapChainDWMLegacy@@@ATL@@QEAAPEAXI@Z"}
 {"/rva":185280,"/size":32,"/vaddr":6442636224,"@id":"?AddRef@?$CComObject@VCDXGIAdapter@@@ATL@@WFAA@EAAKXZ"}
 {"/rva":533992,"/size":238,"/vaddr":6442984936,"@id":"?Convert@CD3D12Device@@QEAAJPEAUIDXGIResource@@II0PEAUISwapChainBufferConverter@@@Z"}

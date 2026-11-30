@@ -9,7 +9,7 @@
 {"/rva":714024,"/size":0,"/vaddr":6443164968,"@id":"??_C@_0BE@IGIKIGHA@ASTC_12X12_TYPELESS@"}
 {"/rva":731472,"/size":0,"/vaddr":6443182416,"@id":"??_C@_0DL@MMAFFE@m_pDirectFlipOutput?9?$DOGetDesc?5fa@"}
 {"/rva":706192,"/size":0,"/vaddr":6443157136,"@id":"??_C@_1BC@MAMPPFNN@?$AA?2?$AA?$DP?$AA?$DP?$AA?2?$AAU?$AAN?$AAC?$AA?2@"}
-{"/rva":765688,"/size":0,"/vaddr":6443216632,"@id":"??_C@_1CM@JBIGCHCD@?$AA?$CF?$AAs?$AAy?$AAs?$AAt?$AAe?$AAm?$AAr?$AAo?$AAo?$AAt?$AA?$CF?$AA?2?$AAs?$AAy@"}
+{"/rva":765728,"/size":0,"/vaddr":6443216672,"@id":"??_C@_1CM@JBIGCHCD@?$AA?$CF?$AAs?$AAy?$AAs?$AAt?$AAe?$AAm?$AAr?$AAo?$AAo?$AAt?$AA?$CF?$AA?2?$AAs?$AAy@"}
 {"/rva":133008,"/size":32,"/vaddr":6442583952,"@id":"?CheckMultiPlaneOverlayColorSpaceSupport@CD3D12Device@@UEAAXIW4DXGI_FORMAT@@W4DXGI_COLOR_SPACE_TYPE@@PEAH@Z"}
 {"/rva":190880,"/size":32,"/vaddr":6442641824,"@id":"?QueryInterface@?$CUseCountedObject@VCD3D12Resource@@@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":21188,"/size":0,"/vaddr":6442472132,"@id":"?UpgradeBufferCount@@YAIW4DXGI_SWAP_EFFECT@@0AEBUDXGI_SWAP_CHAIN_DESC_INTERNAL@@@Z"}

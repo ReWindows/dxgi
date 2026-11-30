@@ -6,8 +6,8 @@
 {"/rva":319228,"/size":120,"/vaddr":6442770172,"@id":"?wil_RtlStagingConfig_RecordFeatureUsage@@YAJIIH@Z"}
 {"/procedure_size":158,"/rva":155360,"/size":158,"/vaddr":6442606304,"@id":"CDXGISwapChain::ReleaseHybridFSSurfaces"}
 {"/rva":630064,"/size":120,"/vaddr":6443081008,"@id":"RtlStringCbCopyNW"}
-{"/rva":830208,"/size":0,"/vaddr":6443281152,"@id":"_CTA2?AVbad_alloc@std@@"}
-{"/rva":839072,"/size":0,"/vaddr":6443290016,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-util-l1-1-0"}
+{"/rva":830224,"/size":0,"/vaddr":6443281168,"@id":"_CTA2?AVbad_alloc@std@@"}
+{"/rva":839088,"/size":0,"/vaddr":6443290032,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-util-l1-1-0"}
 {"/rva":855360,"/size":0,"/vaddr":6443306304,"@id":"__hmod__ext_ms_win_rtcore_gdi_rgn_l1_1_0_dll"}
 {"/rva":901120,"/size":0,"/vaddr":6443352064,"@id":"__imp_CoCreateInstance"}
 {"/procedure_size":12,"/rva":383667,"/size":12,"/vaddr":6442834611,"@id":"`CDXGIOutput::GetOwnerDevice'::`1'::dtor$0"}

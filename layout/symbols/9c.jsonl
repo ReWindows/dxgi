@@ -26,5 +26,5 @@
 {"/rva":162412,"/size":44,"/vaddr":6442613356,"@id":"__scrt_release_startup_lock"}
 {"/rva":167423,"/size":0,"/vaddr":6442618367,"@id":"__tailMerge_ext_ms_win_rtcore_gdi_rgn_l1_1_0_dll"}
 {"/procedure_size":12,"/rva":198736,"/size":12,"/vaddr":6442649680,"@id":"`CMTUseCountedObject<CDXGISwapChainApplicationClass>::CMTUseCountedObject<CDXGISwapChainApplicationClass>'::`1'::dtor$1"}
-{"/rva":837184,"/size":0,"/vaddr":6443288128,"@id":"ext-ms-win-ntuser-gui-l1-1-0_NULL_THUNK_DATA_DLB"}
-{"/rva":837216,"/size":0,"/vaddr":6443288160,"@id":"ext-ms-win-rtcore-ntuser-dpi-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":837200,"/size":0,"/vaddr":6443288144,"@id":"ext-ms-win-ntuser-gui-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":837232,"/size":0,"/vaddr":6443288176,"@id":"ext-ms-win-rtcore-ntuser-dpi-l1-1-0_NULL_THUNK_DATA_DLB"}

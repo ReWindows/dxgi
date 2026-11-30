@@ -3,7 +3,7 @@
 {"/rva":5276,"/size":0,"/vaddr":6442456220,"@id":"??1?$CComPtrBase@UID3D11Device@@@ATL@@QEAA@XZ"}
 {"/rva":212706,"/size":108,"/vaddr":6442663650,"@id":"??1CETWEvent_IDXGISwapChain_Present@@QEAA@XZ"}
 {"/rva":712144,"/size":0,"/vaddr":6443163088,"@id":"??_C@_09DBHOKEID@BC4_SNORM@"}
-{"/rva":770320,"/size":0,"/vaddr":6443221264,"@id":"??_C@_0DA@KDDLGLDA@AslpFileLargeEnsureLargeFileMap@"}
+{"/rva":770360,"/size":0,"/vaddr":6443221304,"@id":"??_C@_0DA@KDDLGLDA@AslpFileLargeEnsureLargeFileMap@"}
 {"/rva":131632,"/size":0,"/vaddr":6442582576,"@id":"?AddRef@?$CComObject@VCDXGIOutput@@@ATL@@UEAAKXZ"}
 {"/rva":185600,"/size":0,"/vaddr":6442636544,"@id":"?AddRef@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@W7EAAKXZ"}
 {"/rva":104992,"/size":0,"/vaddr":6442555936,"@id":"?CreateDXGIFactoryActualImpl2@@YAJIAEBU_GUID@@PEAPEAX@Z"}
@@ -25,5 +25,5 @@
 {"/procedure_size":337,"/rva":160492,"/size":337,"/vaddr":6442611436,"@id":"dllmain_dispatch"}
 {"/procedure_size":195,"/rva":40848,"/size":195,"/vaddr":6442491792,"@id":"wil::details::FeatureImpl<__WilFeatureTraits_Feature_DXGI_WindowedSwapEffectUpgrade>::GetCachedFeatureEnabledState"}
 {"/rva":681392,"/size":0,"/vaddr":6443132336,"@id":"api-ms-win-core-handle-l1-1-0_NULL_THUNK_DATA"}
-{"/rva":833088,"/size":0,"/vaddr":6443284032,"@id":"ext-ms-win-ntuser-message-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":833104,"/size":0,"/vaddr":6443284048,"@id":"ext-ms-win-ntuser-message-l1-1-0_NULL_THUNK_DATA_DLN"}
 {"/rva":901912,"/size":0,"/vaddr":6443352856,"@id":"ext-ms-win-ntuser-private-l1-1-1_NULL_THUNK_DATA_DLA"}

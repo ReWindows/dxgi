@@ -29,4 +29,4 @@
 {"/procedure_size":12,"/rva":460988,"/size":12,"/vaddr":6442911932,"@id":"`CDXGISwapChain::ExplicitSynch'::`1'::dtor$0"}
 {"/rva":853376,"/size":0,"/vaddr":6443304320,"@id":"g_rgAttributeTags"}
 {"/rva":901168,"/size":0,"/vaddr":6443352112,"@id":"api-ms-win-core-winrt-error-l1-1-0_NULL_THUNK_DATA_DLA"}
-{"/rva":837240,"/size":0,"/vaddr":6443288184,"@id":"api-ms-win-rtcore-ntuser-synch-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":837256,"/size":0,"/vaddr":6443288200,"@id":"api-ms-win-rtcore-ntuser-synch-l1-1-0_NULL_THUNK_DATA_DLB"}

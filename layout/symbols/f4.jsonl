@@ -14,7 +14,7 @@
 {"/rva":173798,"/size":18,"/vaddr":6442624742,"@id":"__imp_load_CoUninitialize"}
 {"/rva":167918,"/size":18,"/vaddr":6442618862,"@id":"__imp_load_TranslateMessage"}
 {"/rva":682432,"/size":0,"/vaddr":6443133376,"@id":"__imp_malloc"}
-{"/rva":774640,"/size":0,"/vaddr":6443225584,"@id":"__real@437f0000"}
+{"/rva":774648,"/size":0,"/vaddr":6443225592,"@id":"__real@437f0000"}
 {"/rva":166813,"/size":0,"/vaddr":6442617757,"@id":"__tailMerge_ext_ms_win_rtcore_gdi_devcaps_l1_1_0_dll"}
 {"/procedure_size":62,"/rva":329342,"/size":62,"/vaddr":6442780286,"@id":"`CDXGIOutputDuplication::ReleaseFrame'::`1'::catch$4"}
 {"/procedure_size":12,"/rva":198700,"/size":12,"/vaddr":6442649644,"@id":"`CMTUseCountedObject<CDXGISwapChainApplicationClass>::CMTUseCountedObject<CDXGISwapChainApplicationClass>'::`1'::dtor$2"}

@@ -15,10 +15,10 @@
 {"/rva":631908,"/size":188,"/vaddr":6443082852,"@id":"AslRegistryEnumKey"}
 {"/rva":644312,"/size":205,"/vaddr":6443095256,"@id":"AslpFileGetImageNtHeader"}
 {"/procedure_size":761,"/rva":106264,"/size":761,"/vaddr":6442557208,"@id":"CDXGISwapChain::FinalRelease"}
-{"/rva":832136,"/size":0,"/vaddr":6443283080,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_mf_pal_l2_1_0_dll"}
+{"/rva":832152,"/size":0,"/vaddr":6443283096,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_mf_pal_l2_1_0_dll"}
 {"/rva":682792,"/size":0,"/vaddr":6443133736,"@id":"__imp_CheckTokenMembership"}
 {"/rva":901736,"/size":0,"/vaddr":6443352680,"@id":"__imp_CreateDIBSection"}
-{"/rva":774552,"/size":0,"/vaddr":6443225496,"@id":"__real@3d25aee6"}
+{"/rva":774564,"/size":0,"/vaddr":6443225508,"@id":"__real@3d25aee6"}
 {"/rva":695856,"/size":0,"/vaddr":6443146800,"@id":"__sz_ext_ms_win_dwmapidxgi_ext_l1_1_0_dll"}
 {"/procedure_size":19,"/rva":193376,"/size":19,"/vaddr":6442644320,"@id":"`ATL::CComObject<CDXGIFactory>::CreateInstance'::`1'::dtor$4"}
 {"/procedure_size":47,"/rva":197128,"/size":47,"/vaddr":6442648072,"@id":"`CDXGISwapChain::HybridInfo::HybridInfo'::`1'::dtor$0"}

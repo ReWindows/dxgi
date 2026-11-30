@@ -1,7 +1,7 @@
 {"/rva":359920,"/size":116,"/vaddr":6442810864,"@id":"??0CSourceBitsExistingDXGISurface@@QEAA@PEAUIDXGIResource@@W4DXGI_MODE_ROTATION@@@Z"}
 {"/rva":663392,"/size":0,"/vaddr":6443114336,"@id":"??_7?$CComObject@VCDXGIFactory@@@ATL@@6BIDXGIFactoryDWM2@@@"}
 {"/rva":712800,"/size":0,"/vaddr":6443163744,"@id":"??_C@_09GFJOJLAD@L16_UNORM@"}
-{"/rva":769560,"/size":0,"/vaddr":6443220504,"@id":"??_C@_0BH@EEDNJH@AslStringAnsiToUnicode@"}
+{"/rva":769664,"/size":0,"/vaddr":6443220608,"@id":"??_C@_0BH@EEDNJH@AslStringAnsiToUnicode@"}
 {"/rva":727384,"/size":0,"/vaddr":6443178328,"@id":"??_C@_0CA@FDPHJDKL@D3DKMTGetCachedHybridQueryValue@"}
 {"/rva":689960,"/size":0,"/vaddr":6443140904,"@id":"??_C@_0CD@BBMPCDPI@D3DKMTGetSharedResourceAdapterL@"}
 {"/rva":122772,"/size":56,"/vaddr":6442573716,"@id":"?NotifyAll@NotificationRegistry@@QEBAXXZ"}
@@ -17,6 +17,6 @@
 {"/rva":901776,"/size":0,"/vaddr":6443352720,"@id":"__imp_LoadIconA"}
 {"/rva":683208,"/size":0,"/vaddr":6443134152,"@id":"__imp_RtlCaptureContext"}
 {"/rva":682200,"/size":0,"/vaddr":6443133144,"@id":"__imp_WaitForThreadpoolWaitCallbacks"}
-{"/rva":774672,"/size":0,"/vaddr":6443225616,"@id":"__xmm@00000000000000000000000000000004"}
+{"/rva":774688,"/size":0,"/vaddr":6443225632,"@id":"__xmm@00000000000000000000000000000004"}
 {"/procedure_size":16,"/rva":530552,"/size":16,"/vaddr":6442981496,"@id":"`CD3D12Device::CD3D12Device'::`1'::dtor$5"}
 {"/procedure_size":34,"/rva":446436,"/size":34,"/vaddr":6442897380,"@id":"`CDXGISwapChain::GetDestSize'::`2'::SAPIETWHelper::~SAPIETWHelper"}
