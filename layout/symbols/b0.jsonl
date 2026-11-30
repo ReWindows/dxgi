@@ -6,9 +6,9 @@
 {"/rva":18132,"/size":92,"/vaddr":6442469076,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IAAHAAFH@@@V?$Valid@$0IIHKAACG@@@V?$Valid@$0IIHKAAAD@@@V?$Valid@$0IIHKAAAB@@@VNoOp@@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@V6@@@VDXGIContractHrBase@@@@QEAAJXZ"}
 {"/rva":714980,"/size":44,"/vaddr":6443165924,"@id":"??R?$default_delete@VCSREffectImpl@@@std@@QEBAXPEAVCSREffectImpl@@@Z"}
 {"/rva":859840,"/size":0,"/vaddr":6443310784,"@id":"??_7?$CLockedIndirectFactoryChild@VCDXGIOutput@@@@6B@"}
-{"/rva":928128,"/size":0,"/vaddr":6443379072,"@id":"??_C@_09IMKHJLEA@R32_FLOAT@"}
-{"/rva":928552,"/size":0,"/vaddr":6443379496,"@id":"??_C@_0BD@JFOHDLOO@R9G9B9E5_SHAREDEXP@"}
-{"/rva":989080,"/size":0,"/vaddr":6443440024,"@id":"??_C@_0BJ@GPOAMCLL@AslpPathWildcardPeekNode@"}
+{"/rva":928112,"/size":0,"/vaddr":6443379056,"@id":"??_C@_09IMKHJLEA@R32_FLOAT@"}
+{"/rva":928536,"/size":0,"/vaddr":6443379480,"@id":"??_C@_0BD@JFOHDLOO@R9G9B9E5_SHAREDEXP@"}
+{"/rva":989024,"/size":0,"/vaddr":6443439968,"@id":"??_C@_0BJ@GPOAMCLL@AslpPathWildcardPeekNode@"}
 {"/rva":918192,"/size":0,"/vaddr":6443369136,"@id":"??_C@_0BL@CIAOMKLH@Effects?5blocked?5in?5process@"}
 {"/rva":915176,"/size":0,"/vaddr":6443366120,"@id":"??_C@_0CL@GIBMBHCG@Software?2Microsoft?2Shell?2Logica@"}
 {"/rva":996752,"/size":0,"/vaddr":6443447696,"@id":"??_C@_0FA@BMENCCAD@AslpFileGetChecksumAttributes?5c@"}
@@ -28,7 +28,7 @@
 {"/rva":1111688,"/size":0,"/vaddr":6443562632,"@id":"?s_Singleton@CPaperWhiteBrightnessListener@@0V1@A"}
 {"/rva":813648,"/size":444,"/vaddr":6443264592,"@id":"AslpFileIsArm64XBinary"}
 {"/rva":1075144,"/size":0,"/vaddr":6443526088,"@id":"Feature_DXGIEnableFullScreenInRemoteSession__descriptor"}
-{"/rva":937904,"/size":0,"/vaddr":6443388848,"@id":"Feature_Servicing_MercuryNewSdbTagsForBackup_logged_traits"}
+{"/rva":937912,"/size":0,"/vaddr":6443388856,"@id":"Feature_Servicing_MercuryNewSdbTagsForBackup_logged_traits"}
 {"/rva":466904,"/size":205,"/vaddr":6442917848,"@id":"IsXboxGetMultiplaneOverlayPriorityPresent"}
 {"/rva":463684,"/size":12,"/vaddr":6442914628,"@id":"WINRT_IMPL_AcquireSRWLockExclusive"}
 {"/rva":893560,"/size":0,"/vaddr":6443344504,"@id":"WNF_DX_HARDWARE_CONTENT_PROTECTION_TILT_NOTIFICATION"}

@@ -6,7 +6,7 @@
 {"/rva":369196,"/size":108,"/vaddr":6442820140,"@id":"??1CETWEvent_IDXGISwapChain_ResizeBuffers@@QEAA@XZ"}
 {"/rva":864680,"/size":0,"/vaddr":6443315624,"@id":"??_7?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@6BIUseCounted2@@@"}
 {"/rva":915220,"/size":0,"/vaddr":6443366164,"@id":"??_C@_06HCAKHJJK@Height@"}
-{"/rva":990336,"/size":0,"/vaddr":6443441280,"@id":"??_C@_0BH@OPOBNJHD@AslDoesFileExistNtPath@"}
+{"/rva":990256,"/size":0,"/vaddr":6443441200,"@id":"??_C@_0BH@OPOBNJHD@AslDoesFileExistNtPath@"}
 {"/rva":917840,"/size":0,"/vaddr":6443368784,"@id":"??_C@_0BL@NAPBLCNA@PresentFx?4ForceComposeDx11@"}
 {"/rva":915592,"/size":0,"/vaddr":6443366536,"@id":"??_C@_0CD@LHLBBGDM@Failed?5to?5acquire?5mode?5change?5l@"}
 {"/rva":967344,"/size":0,"/vaddr":6443418288,"@id":"??_C@_0EG@IMLMNFLM@Enumerated?5variant?5?$CFd?3?5ID?5?$CFd?0?5R@"}

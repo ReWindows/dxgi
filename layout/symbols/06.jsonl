@@ -2,8 +2,8 @@
 {"/rva":530752,"/size":0,"/vaddr":6442981696,"@id":"??0DCompositionSprite@CLazyModule@@QEAA@XZ"}
 {"/rva":437800,"/size":48,"/vaddr":6442888744,"@id":"??0ScopedD3D12InternalDeviceChildCreation@@QEAA@PEAUID3D12DebugDeviceInternal@@@Z"}
 {"/rva":351272,"/size":48,"/vaddr":6442802216,"@id":"??1?$_Tree@V?$_Tmap_traits@KV?$function@$$A6AXXZ@std@@U?$less@K@2@V?$allocator@U?$pair@$$CBKV?$function@$$A6AXXZ@std@@@std@@@2@$0A@@std@@@std@@QEAA@XZ"}
-{"/rva":930576,"/size":0,"/vaddr":6443381520,"@id":"??_C@_0BE@NOOGDPLB@ASTC_12X10_TYPELESS@"}
-{"/rva":936224,"/size":0,"/vaddr":6443387168,"@id":"??_C@_0BN@CECBNFLP@Failed?5to?5read?5text?5encoding@"}
+{"/rva":930544,"/size":0,"/vaddr":6443381488,"@id":"??_C@_0BE@NOOGDPLB@ASTC_12X10_TYPELESS@"}
+{"/rva":936160,"/size":0,"/vaddr":6443387104,"@id":"??_C@_0BN@CECBNFLP@Failed?5to?5read?5text?5encoding@"}
 {"/rva":900120,"/size":0,"/vaddr":6443351064,"@id":"??_C@_0CC@PKOMPEGH@D3DKMTOpenSyncObjectFromNtHandl@"}
 {"/rva":997168,"/size":0,"/vaddr":6443448112,"@id":"??_C@_0EI@MMHECNLL@Overflow?1underflow?5encountered?5@"}
 {"/rva":895904,"/size":0,"/vaddr":6443346848,"@id":"??_C@_0GF@NKGMICKB@CheckMultiplaneOverlaySupportIn@"}

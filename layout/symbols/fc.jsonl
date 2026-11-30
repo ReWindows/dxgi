@@ -24,7 +24,7 @@
 {"/rva":572432,"/size":164,"/vaddr":6443023376,"@id":"?await_suspend@final_suspend_awaiter@?$promise_base@Upromise_type@?$coroutine_traits@UIAsyncAction@Foundation@Windows@winrt@@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@experimental@std@@UIAsyncAction@Foundation@Windows@winrt@@X@impl@winrt@@QEBA_NU?$coroutine_handle@X@experimental@std@@@Z"}
 {"/rva":575580,"/size":76,"/vaddr":6443026524,"@id":"?get_apartment_type@impl@winrt@@YA?AU?$pair@HH@std@@XZ"}
 {"/rva":1120064,"/size":0,"/vaddr":6443571008,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_Standalone_Future@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_Future@@@details@3@XZ@4V453@A"}
-{"/rva":937896,"/size":0,"/vaddr":6443388840,"@id":"Feature_CompatMatchingContainment_logged_traits"}
+{"/rva":937904,"/size":0,"/vaddr":6443388848,"@id":"Feature_CompatMatchingContainment_logged_traits"}
 {"/rva":1119976,"/size":0,"/vaddr":6443570920,"@id":"Feature_SdbValidateRootTagsOnOpen__private_reporting"}
 {"/rva":465598,"/size":0,"/vaddr":6442916542,"@id":"RoGetActivationFactory"}
 {"/rva":469163,"/size":0,"/vaddr":6442920107,"@id":"TrySubmitThreadpoolCallback"}

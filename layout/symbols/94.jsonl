@@ -4,7 +4,7 @@
 {"/rva":359872,"/size":16,"/vaddr":6442810816,"@id":"??1?$CComObjectRootExDxgi@VCComMultiThreadModelDxgi@@@@QEAA@XZ"}
 {"/rva":22340,"/size":0,"/vaddr":6442473284,"@id":"??1?$CComPtrBase@UID3D12SwapChainAssistant@@@ATL@@QEAA@XZ"}
 {"/rva":151364,"/size":60,"/vaddr":6442602308,"@id":"??1CLockedDLLGlobals@@QEAA@XZ"}
-{"/rva":936424,"/size":0,"/vaddr":6443387368,"@id":"??_C@_0BP@JNLJBLGM@Failed?5to?5allocate?5temp?5buffer@"}
+{"/rva":936376,"/size":0,"/vaddr":6443387320,"@id":"??_C@_0BP@JNLJBLGM@Failed?5to?5allocate?5temp?5buffer@"}
 {"/rva":723056,"/size":0,"/vaddr":6443174000,"@id":"??_E?$_Ref_count_obj2@VCGrfxPipelineState@RenderPassDx12@@@std@@UEAAPEAXI@Z"}
 {"/rva":330448,"/size":48,"/vaddr":6442781392,"@id":"?AcquireResource@CD3D12Device@@UEAAXPEAUIDXGIResource@@@Z"}
 {"/rva":535712,"/size":16,"/vaddr":6442986656,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$Implements@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$ITypedEventHandler@PEAVCompositorController@Core@Composition@UI@Windows@@PEAUIInspectable@@@Foundation@Windows@@VFtmBase@23@@23@@Details@WRL@Microsoft@@UEAAKXZ"}

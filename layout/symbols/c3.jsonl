@@ -3,7 +3,7 @@
 {"/rva":680776,"/size":312,"/vaddr":6443131720,"@id":"??$_Try_emplace@AEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@$$V@?$map@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V?$vector@KV?$allocator@K@std@@@2@U?$less@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@V?$allocator@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V?$vector@KV?$allocator@K@std@@@2@@std@@@2@@std@@AEAA?AU?$pair@PEAU?$_Tree_node@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V?$vector@KV?$allocator@K@std@@@2@@std@@PEAX@std@@_N@1@AEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@1@@Z"}
 {"/rva":869408,"/size":0,"/vaddr":6443320352,"@id":"??_7?$CComContainedObject@VCDXGISwapChainDWMLegacy@@@ATL@@6B@"}
 {"/rva":860352,"/size":0,"/vaddr":6443311296,"@id":"??_7?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@6BIDXGISwapChainXAML@@@"}
-{"/rva":928640,"/size":0,"/vaddr":6443379584,"@id":"??_C@_09CBEIEOBJ@BC2_UNORM@"}
+{"/rva":928688,"/size":0,"/vaddr":6443379632,"@id":"??_C@_09CBEIEOBJ@BC2_UNORM@"}
 {"/rva":922000,"/size":0,"/vaddr":6443372944,"@id":"??_C@_0BA@DABIIJOB@?4?4?4_Composition@"}
 {"/rva":967824,"/size":0,"/vaddr":6443418768,"@id":"??_C@_0DG@MDKLAOOD@Execute?$CI?$CJ?3?5pSource12?50x?$CFp?5?$CI?$CFd?$CJ?5@"}
 {"/rva":916896,"/size":0,"/vaddr":6443367840,"@id":"??_C@_0GH@CMNNFCJM@Unexpected?5failure?5during?5Query@"}
@@ -14,7 +14,7 @@
 {"/rva":675968,"/size":128,"/vaddr":6443126912,"@id":"?GetDesc@CD3D12Device@@UEAAJPEAUIDXGIResource@@PEAUDXGI_SURFACE_DESC@@PEAI@Z"}
 {"/rva":865824,"/size":0,"/vaddr":6443316768,"@id":"?_entries@?1??_GetEntries@CDXGISwapChainApplicationClass@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B"}
 {"/rva":797192,"/size":244,"/vaddr":6443248136,"@id":"AslpPathWildcardFreeFindContext"}
-{"/rva":937888,"/size":0,"/vaddr":6443388832,"@id":"Feature_UxAccOptimization_logged_traits"}
+{"/rva":937896,"/size":0,"/vaddr":6443388840,"@id":"Feature_UxAccOptimization_logged_traits"}
 {"/rva":428040,"/size":652,"/vaddr":6442878984,"@id":"McTemplateU0pquuPR3ppqqqqtxPR3pxuuqtqqqqqd_EtwEventWriteTransfer"}
 {"/rva":1074288,"/size":0,"/vaddr":6443525232,"@id":"_CT??_R0?AUhresult_canceled@winrt@@@8??0hresult_canceled@winrt@@QEAA@AEBU01@@Z24"}
 {"/rva":891152,"/size":0,"/vaddr":6443342096,"@id":"_GUID_cbe8c719_71a3_40ed_a3ad_a05161dcb833"}

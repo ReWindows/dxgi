@@ -9,8 +9,8 @@
 {"/rva":174068,"/size":112,"/vaddr":6442625012,"@id":"??2@YAPEAX_K@Z"}
 {"/rva":996368,"/size":0,"/vaddr":6443447312,"@id":"??_C@_0BI@CIECNOJK@AslpFileQueryExportName@"}
 {"/rva":939904,"/size":0,"/vaddr":6443390848,"@id":"??_C@_0BP@DKOOEOKM@Failed?5to?5check?5timestamp?5?$FL?$CFx?$FN@"}
-{"/rva":934816,"/size":0,"/vaddr":6443385760,"@id":"??_C@_0CB@LHPEPCLM@AslEnvExpandStrings2?5failed?5?$FL?$CFx@"}
-{"/rva":929392,"/size":0,"/vaddr":6443380336,"@id":"??_C@_0P@IADADCBB@B5G5R5X1_UNORM@"}
+{"/rva":934760,"/size":0,"/vaddr":6443385704,"@id":"??_C@_0CB@LHPEPCLM@AslEnvExpandStrings2?5failed?5?$FL?$CFx@"}
+{"/rva":929368,"/size":0,"/vaddr":6443380312,"@id":"??_C@_0P@IADADCBB@B5G5R5X1_UNORM@"}
 {"/rva":426948,"/size":0,"/vaddr":6442877892,"@id":"?InternalRelease@?$ComPtr@UICompositionBrush@Composition@UI@Windows@@@WRL@Microsoft@@IEAAKXZ"}
 {"/rva":228272,"/size":292,"/vaddr":6442679216,"@id":"?IsEnabled@?$CTelemetryThrottler@$01@@QEAA_NI@Z"}
 {"/rva":220504,"/size":528,"/vaddr":6442671448,"@id":"?LogDXGI2FactoryCreateAttempt@CDXGITelemetryHelper@@QEAAXI@Z"}

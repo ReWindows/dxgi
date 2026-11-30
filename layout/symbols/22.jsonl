@@ -5,7 +5,7 @@
 {"/rva":533920,"/size":0,"/vaddr":6442984864,"@id":"??4?$ComPtr@UIDCompositionDevice@@@WRL@Microsoft@@QEAAAEAV012@AEBV012@@Z"}
 {"/rva":894144,"/size":0,"/vaddr":6443345088,"@id":"??_C@_0BA@HJFBIPMP@?$CIUnknown?3?50x?$CFx?$CJ@"}
 {"/rva":906984,"/size":0,"/vaddr":6443357928,"@id":"??_C@_0CB@GHEHFDAF@AslFileMappingEnsure?5failed?5?$FL?$CFx@"}
-{"/rva":934976,"/size":0,"/vaddr":6443385920,"@id":"??_C@_0CC@CENPHDLK@SdbpGetRegistryMatchingAttribut@"}
+{"/rva":935040,"/size":0,"/vaddr":6443385984,"@id":"??_C@_0CC@CENPHDLK@SdbpGetRegistryMatchingAttribut@"}
 {"/rva":969768,"/size":0,"/vaddr":6443420712,"@id":"??_C@_0CG@EJAIDPCP@Extension?5provided?5engine?5handl@"}
 {"/rva":925784,"/size":0,"/vaddr":6443376728,"@id":"??_C@_0DA@NMDPBHAE@Failed?5to?5register?5for?5settings@"}
 {"/rva":922176,"/size":0,"/vaddr":6443373120,"@id":"??_C@_0M@GMDHMDJJ@?4?4?4_DISCARD@"}

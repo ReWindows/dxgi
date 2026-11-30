@@ -4,7 +4,7 @@
 {"/rva":531000,"/size":0,"/vaddr":6442981944,"@id":"??0hresult_illegal_state_change@winrt@@QEAA@AEBU01@@Z"}
 {"/rva":862072,"/size":0,"/vaddr":6443313016,"@id":"??_7?$CComObject@VCDXGIHMDEmulatedOutput@@@ATL@@6B?$CLockedIndirectFactoryChild@VCDXGIAdapter@@@@@"}
 {"/rva":869320,"/size":0,"/vaddr":6443320264,"@id":"??_7ProxyWindow@@6B@"}
-{"/rva":927568,"/size":0,"/vaddr":6443378512,"@id":"??_C@_0BC@OLEGDMK@R16G16B16A16_SINT@"}
+{"/rva":927624,"/size":0,"/vaddr":6443378568,"@id":"??_C@_0BC@OLEGDMK@R16G16B16A16_SINT@"}
 {"/rva":892520,"/size":0,"/vaddr":6443343464,"@id":"??_C@_0BL@GOGGAKFH@D3DKMTQueryVideoMemoryInfo@"}
 {"/rva":904672,"/size":0,"/vaddr":6443355616,"@id":"??_C@_0BM@FNIPHCMK@CreateGameConfigStoreClient@"}
 {"/rva":925416,"/size":0,"/vaddr":6443376360,"@id":"??_C@_0CE@CHLLEPFL@Failed?5to?5start?5in?5passthrough?5@"}

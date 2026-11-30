@@ -9,10 +9,10 @@
 {"/rva":995800,"/size":0,"/vaddr":6443446744,"@id":"??_C@_0BO@FEHNCFDG@AslpFileGetHeaderAttributesPE@"}
 {"/rva":988440,"/size":0,"/vaddr":6443439384,"@id":"??_C@_0CF@JNLAFGMK@AslEnvGetSysNativeDirPathForGue@"}
 {"/rva":996864,"/size":0,"/vaddr":6443447808,"@id":"??_C@_0CH@IMNOHDMD@AslpFileGetCrcChecksumBoot?5fail@"}
-{"/rva":988808,"/size":0,"/vaddr":6443439752,"@id":"??_C@_0CJ@NIIDMMGD@Failed?5to?5get?5system?5root?5direc@"}
+{"/rva":988792,"/size":0,"/vaddr":6443439736,"@id":"??_C@_0CJ@NIIDMMGD@Failed?5to?5get?5system?5root?5direc@"}
 {"/rva":942512,"/size":0,"/vaddr":6443393456,"@id":"??_C@_0CK@GLDLKMG@Failed?5to?5allocate?5?$CFld?5bytes?5fo@"}
 {"/rva":895584,"/size":0,"/vaddr":6443346528,"@id":"??_C@_0EM@IIBHLKDA@CheckMultiplaneOverlaySupportIn@"}
-{"/rva":928064,"/size":0,"/vaddr":6443379008,"@id":"??_C@_0N@IBFMNEBD@R16G16_SNORM@"}
+{"/rva":928048,"/size":0,"/vaddr":6443378992,"@id":"??_C@_0N@IBFMNEBD@R16G16_SNORM@"}
 {"/rva":473616,"/size":192,"/vaddr":6442924560,"@id":"?Clear@ThreadLocalData@details_abi@wil@@QEAAXXZ"}
 {"/rva":627392,"/size":208,"/vaddr":6443078336,"@id":"?DxDbSettingChangedCallbackHandler@@YAXUDX_DATABASE_SETTING_CHANGE_PAYLOAD@@@Z"}
 {"/rva":352944,"/size":96,"/vaddr":6442803888,"@id":"?ExecuteInternal@CHDRConverter@@AEAAJPEAUIUnknown@@PEAUIDXGIResource@@II1@Z"}

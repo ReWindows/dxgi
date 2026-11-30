@@ -3,7 +3,7 @@
 {"/rva":387736,"/size":0,"/vaddr":6442838680,"@id":"??1?$_Alloc_construct_ptr@V?$allocator@U?$_List_node@UNotificationRecord@NotificationRegistry@@PEAX@std@@@std@@@std@@QEAA@XZ"}
 {"/rva":285628,"/size":260,"/vaddr":6442736572,"@id":"??1CLazyModule@@QEAA@XZ"}
 {"/rva":916752,"/size":0,"/vaddr":6443367696,"@id":"??_C@_0BK@ICJOOGDA@WindowedSwapEffectUpgrade@"}
-{"/rva":935552,"/size":0,"/vaddr":6443386496,"@id":"??_C@_0BP@PPALAHKM@SdbpCheckMatchingRegistryEntry@"}
+{"/rva":935648,"/size":0,"/vaddr":6443386592,"@id":"??_C@_0BP@PPALAHKM@SdbpCheckMatchingRegistryEntry@"}
 {"/rva":894352,"/size":0,"/vaddr":6443345296,"@id":"??_C@_0CH@DLHFNNLE@RtlSubscribeWnfStateChangeNotif@"}
 {"/rva":741024,"/size":0,"/vaddr":6443191968,"@id":"??_ECSREffectImpl@@UEAAPEAXI@Z"}
 {"/rva":999240,"/size":0,"/vaddr":6443450184,"@id":"??_R1A@?0A@EA@exception@std@@8"}

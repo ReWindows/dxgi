@@ -1,8 +1,8 @@
 {"/rva":492800,"/size":0,"/vaddr":6442943744,"@id":"??$Sample@$0FH@@@YAXPEAEPEAM@Z"}
 {"/rva":586368,"/size":100,"/vaddr":6443037312,"@id":"??$make@UApartmentObserver@?1??ensure_current_apartment_variables@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@QEAAPEAUapartment_variable_storage@345@XZ@$$V@winrt@@YA?A_PXZ"}
 {"/rva":123612,"/size":300,"/vaddr":6442574556,"@id":"??1HybridInfo@CDXGISwapChain@@QEAA@XZ"}
-{"/rva":928520,"/size":0,"/vaddr":6443379464,"@id":"??_C@_08BLCNBBC@A8_UNORM@"}
-{"/rva":989112,"/size":0,"/vaddr":6443440056,"@id":"??_C@_0CF@FHOJMFII@AslpPathWildcardPeekNode?5failed@"}
+{"/rva":928512,"/size":0,"/vaddr":6443379456,"@id":"??_C@_08BLCNBBC@A8_UNORM@"}
+{"/rva":989136,"/size":0,"/vaddr":6443440080,"@id":"??_C@_0CF@FHOJMFII@AslpPathWildcardPeekNode?5failed@"}
 {"/rva":992776,"/size":0,"/vaddr":6443443720,"@id":"??_C@_0CJ@NLHCGEFK@AslpFileGetVersionAttributes?5fa@"}
 {"/rva":901872,"/size":0,"/vaddr":6443352816,"@id":"??_C@_0CM@GCOOPFAM@D3DKMTGetContextInProcessSchedu@"}
 {"/rva":439432,"/size":212,"/vaddr":6442890376,"@id":"?CheckDxgiDebugDll@@YAXXZ"}

@@ -7,11 +7,11 @@
 {"/rva":893256,"/size":0,"/vaddr":6443344200,"@id":"??_C@_0BF@HGPLDPEG@EnumAdapters?5failed?4@"}
 {"/rva":994824,"/size":0,"/vaddr":6443445768,"@id":"??_C@_0CB@NEGKOCKL@AslpFileGetVersionBlockImageOnl@"}
 {"/rva":996504,"/size":0,"/vaddr":6443447448,"@id":"??_C@_0CK@NDCMLJOK@AslpFileQuery16BitDescription?5f@"}
-{"/rva":928096,"/size":0,"/vaddr":6443379040,"@id":"??_C@_0N@BFMBPJGN@R32_TYPELESS@"}
-{"/rva":928656,"/size":0,"/vaddr":6443379600,"@id":"??_C@_0N@IFIMNOED@BC2_TYPELESS@"}
+{"/rva":928080,"/size":0,"/vaddr":6443379024,"@id":"??_C@_0N@BFMBPJGN@R32_TYPELESS@"}
+{"/rva":928640,"/size":0,"/vaddr":6443379584,"@id":"??_C@_0N@IFIMNOED@BC2_TYPELESS@"}
 {"/rva":994984,"/size":0,"/vaddr":6443445928,"@id":"??_C@_1BI@KBKGFMKH@?$AAC?$AAo?$AAm?$AAp?$AAa?$AAn?$AAy?$AAN?$AAa?$AAm?$AAe@"}
 {"/rva":987952,"/size":0,"/vaddr":6443438896,"@id":"??_C@_1BK@JEOALCGP@?$AA?$CF?$AAs?$AAy?$AAs?$AAt?$AAe?$AAm?$AAr?$AAo?$AAo?$AAt?$AA?$CF@"}
-{"/rva":937568,"/size":0,"/vaddr":6443388512,"@id":"??_C@_1EM@CBGMHAB@?$AAT?$AAa?$AAg?$AA_?$AAM?$AAA?$AAT?$AAC?$AAH?$AAI?$AAN?$AAG?$AA_?$AAS?$AAD@"}
+{"/rva":937744,"/size":0,"/vaddr":6443388688,"@id":"??_C@_1EM@CBGMHAB@?$AAT?$AAa?$AAg?$AA_?$AAM?$AAA?$AAT?$AAC?$AAH?$AAI?$AAN?$AAG?$AA_?$AAS?$AAD@"}
 {"/rva":147160,"/size":88,"/vaddr":6442598104,"@id":"?ExecuteObjectMain@CAtlComModule@ATL@@QEAAX_N@Z"}
 {"/rva":676352,"/size":32,"/vaddr":6443127296,"@id":"?GetSwapChainObject@CD3D12Device@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":29936,"/size":112,"/vaddr":6442480880,"@id":"?New@?$CDXGIIUnknownNotifier@XVCDXGIOutput@@@@SAPEAV1@PEAXPEAVCDXGIOutput@@P6AX10@Z@Z"}
@@ -24,7 +24,7 @@
 {"/rva":578064,"/size":28,"/vaddr":6443029008,"@id":"?resume_background_callback@impl@winrt@@YAXPEAX0@Z"}
 {"/procedure_size":40,"/rva":843899,"/size":40,"/vaddr":6443294843,"@id":"AslpFileGetVersionBlockImageOnly$filt$0"}
 {"/rva":1074968,"/size":0,"/vaddr":6443525912,"@id":"Feature_DXGI_VendorId_Shim__descriptor"}
-{"/rva":937896,"/size":0,"/vaddr":6443388840,"@id":"Feature_DisableCrcChecksumBoot_logged_traits"}
+{"/rva":937904,"/size":0,"/vaddr":6443388848,"@id":"Feature_DisableCrcChecksumBoot_logged_traits"}
 {"/rva":889096,"/size":0,"/vaddr":6443340040,"@id":"IDXGISwapChain_GetContainingOutput_Start"}
 {"/rva":464312,"/size":0,"/vaddr":6442915256,"@id":"LoadLibraryExW"}
 {"/rva":912808,"/size":0,"/vaddr":6443363752,"@id":"_GUID_ab0d7608_30c0_40e9_b568_b60a6bd1fb46"}

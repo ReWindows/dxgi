@@ -5,7 +5,7 @@
 {"/rva":869232,"/size":0,"/vaddr":6443320176,"@id":"??_7CDXGKernelEnumeration@@6B@"}
 {"/rva":894160,"/size":0,"/vaddr":6443345104,"@id":"??_C@_05MAJJAKPI@FALSE@"}
 {"/rva":943000,"/size":0,"/vaddr":6443393944,"@id":"??_C@_0BE@GPAGCIPD@Invalid?5tagid?50x?$CFlx@"}
-{"/rva":929304,"/size":0,"/vaddr":6443380248,"@id":"??_C@_0BH@IMMEGKOO@R10G10B10_6E4_A2_FLOAT@"}
+{"/rva":929272,"/size":0,"/vaddr":6443380216,"@id":"??_C@_0BH@IMMEGKOO@R10G10B10_6E4_A2_FLOAT@"}
 {"/rva":998192,"/size":0,"/vaddr":6443449136,"@id":"??_C@_0DK@GKAIOMFA@ZwMapViewOfSection?5failed?5to?5ma@"}
 {"/rva":968528,"/size":0,"/vaddr":6443419472,"@id":"??_C@_0EF@NBFFCGIE@Frame?5capture?5?9?5format?5mismatch@"}
 {"/rva":940096,"/size":0,"/vaddr":6443391040,"@id":"??_C@_0HC@MNLFHPFM@Handled?5Error?3?5MergeSdb?5staged?5@"}
@@ -20,7 +20,7 @@
 {"/rva":575788,"/size":220,"/vaddr":6443026732,"@id":"?get_marshaler@marshaler@?1??make_marshaler@impl@winrt@@YAHPEAUtype@?$abi@UIUnknown@Foundation@Windows@winrt@@X@34@PEAPEAX@Z@CA?AU?$com_ptr@UIMarshal@impl@winrt@@@4@XZ"}
 {"/rva":481760,"/size":96,"/vaddr":6442932704,"@id":"?reset@shared_buffer@details@wil@@QEAAXXZ"}
 {"/rva":820124,"/size":108,"/vaddr":6443271068,"@id":"AslpFileLargeMapDelete"}
-{"/rva":937904,"/size":0,"/vaddr":6443388848,"@id":"Feature_ImplVal_logged_traits"}
+{"/rva":937912,"/size":0,"/vaddr":6443388856,"@id":"Feature_ImplVal_logged_traits"}
 {"/rva":912096,"/size":0,"/vaddr":6443363040,"@id":"IDXGIFactory_CreateSwapChain_Start"}
 {"/rva":969840,"/size":0,"/vaddr":6443420784,"@id":"_GUID_6b3b2502_6e51_45b3_90ee_9884265e8df3"}
 {"/rva":890536,"/size":0,"/vaddr":6443341480,"@id":"_GUID_9b7e4c0f_342c_4106_a19f_4f2704f689f0"}

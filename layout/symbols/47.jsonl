@@ -5,14 +5,14 @@
 {"/rva":263844,"/size":0,"/vaddr":6442714788,"@id":"??1?$function@$$A6AXAEBUAUTOHDR_STRENGTH_WNF@@@Z@wistd@@QEAA@XZ"}
 {"/rva":319984,"/size":112,"/vaddr":6442770928,"@id":"??1CETWEvent_IDXGIFactory_EnumAdapters@@QEAA@XZ"}
 {"/rva":905168,"/size":0,"/vaddr":6443356112,"@id":"??_C@_08FDDGNCOD@D3D10Ref@"}
-{"/rva":928160,"/size":0,"/vaddr":6443379104,"@id":"??_C@_08LBEIECFA@R32_SINT@"}
+{"/rva":928144,"/size":0,"/vaddr":6443379088,"@id":"??_C@_08LBEIECFA@R32_SINT@"}
 {"/rva":987760,"/size":0,"/vaddr":6443438704,"@id":"??_C@_0BL@JLFODMA@AslEnvVarQuery?5failed?5?$FL?$CFx?$FN@"}
 {"/rva":967088,"/size":0,"/vaddr":6443418032,"@id":"??_C@_0BM@FKBEHMMD@AutoSR?4ModelPkgPrefOverride@"}
 {"/rva":891712,"/size":0,"/vaddr":6443342656,"@id":"??_C@_0CA@NCDIPAAD@DisplayConfigGetDeviceInfo?5GLE?4@"}
-{"/rva":989896,"/size":0,"/vaddr":6443440840,"@id":"??_C@_0CJ@BHOLMBGC@RtlAssignUnicodeStringBuffer?5fa@"}
+{"/rva":989728,"/size":0,"/vaddr":6443440672,"@id":"??_C@_0CJ@BHOLMBGC@RtlAssignUnicodeStringBuffer?5fa@"}
 {"/rva":939576,"/size":0,"/vaddr":6443390520,"@id":"??_C@_0CM@HIAKJOGF@Failed?5to?5alloc?5and?5cat?5file?5to@"}
 {"/rva":923624,"/size":0,"/vaddr":6443374568,"@id":"??_C@_0DI@NDIHEMGO@SetForegroundWindow?5failed?5to?5s@"}
-{"/rva":928576,"/size":0,"/vaddr":6443379520,"@id":"??_C@_0N@BMGOLIEC@BC1_TYPELESS@"}
+{"/rva":928624,"/size":0,"/vaddr":6443379568,"@id":"??_C@_0N@BMGOLIEC@BC1_TYPELESS@"}
 {"/rva":473008,"/size":52,"/vaddr":6442923952,"@id":"??_G?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAAPEAXI@Z"}
 {"/rva":440180,"/size":32,"/vaddr":6442891124,"@id":"?AtlThrowImpl@ATL@@YAXJ@Z"}
 {"/rva":125348,"/size":76,"/vaddr":6442576292,"@id":"?BlitOcclusionWarn@CLazyModule@@QEAAXPEAVCDXGIFactory@@@Z"}
@@ -27,7 +27,7 @@
 {"/rva":905664,"/size":0,"/vaddr":6443356608,"@id":"EventDXGIBindBackBuffersToDwm"}
 {"/rva":912712,"/size":0,"/vaddr":6443363656,"@id":"EventResizeTargetStop"}
 {"/rva":688040,"/size":20,"/vaddr":6443138984,"@id":"Feature_CompatPreallocatedVelocity55922068__private_IsEnabledFallback"}
-{"/rva":937904,"/size":0,"/vaddr":6443388848,"@id":"Feature_UxLabTest_logged_traits"}
+{"/rva":937912,"/size":0,"/vaddr":6443388856,"@id":"Feature_UxLabTest_logged_traits"}
 {"/rva":904120,"/size":0,"/vaddr":6443355064,"@id":"IDXGIFactory_EnumAdapters_Stop"}
 {"/rva":895112,"/size":0,"/vaddr":6443346056,"@id":"IDXGISwapChainPartner_GetDestSize_Start"}
 {"/rva":696368,"/size":152,"/vaddr":6443147312,"@id":"SdbpFindMatcher"}

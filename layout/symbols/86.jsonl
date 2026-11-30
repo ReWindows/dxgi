@@ -10,7 +10,7 @@
 {"/rva":472804,"/size":48,"/vaddr":6442923748,"@id":"??1apartment_variable_storage@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@QEAA@XZ"}
 {"/rva":867448,"/size":0,"/vaddr":6443318392,"@id":"??_7CD3D12Resource@@6BIDXGISurface@@@"}
 {"/rva":926104,"/size":0,"/vaddr":6443377048,"@id":"??_C@_05GECEPKB@flags@"}
-{"/rva":930552,"/size":0,"/vaddr":6443381496,"@id":"??_C@_0BB@HEONMBHF@ASTC_12X10_UNORM@"}
+{"/rva":930616,"/size":0,"/vaddr":6443381560,"@id":"??_C@_0BB@HEONMBHF@ASTC_12X10_UNORM@"}
 {"/rva":893032,"/size":0,"/vaddr":6443343976,"@id":"??_C@_0BF@EOCIKFLL@D3DKMTGetDeviceState@"}
 {"/rva":901136,"/size":0,"/vaddr":6443352080,"@id":"??_C@_0BI@NEPPDKDM@D3DKMTCreateAllocation2@"}
 {"/rva":903808,"/size":0,"/vaddr":6443354752,"@id":"??_C@_0BL@HOPAKHIE@CreateDXGIFactoryGenerated@"}

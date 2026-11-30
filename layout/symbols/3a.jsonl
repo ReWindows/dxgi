@@ -1,9 +1,9 @@
 {"/procedure_size":145,"/rva":303908,"/size":145,"/vaddr":6442754852,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_CREATESYNCHRONIZATIONOBJECT *)>"}
 {"/rva":862400,"/size":0,"/vaddr":6443313344,"@id":"??_7?$CComObject@VCDXGIAdapter@@@ATL@@6BCLockedFactoryChild@@@"}
 {"/rva":873280,"/size":0,"/vaddr":6443324224,"@id":"??_7?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$Implements@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$ITypedEventHandler@PEAVCompositorController@Core@Composition@UI@Windows@@PEAUIInspectable@@@Foundation@Windows@@VFtmBase@23@@23@@WRL@Microsoft@@6B?$ITypedEventHandler@PEAVCompositorController@Core@Composition@UI@Windows@@PEAUIInspectable@@@Foundation@Windows@@@"}
-{"/rva":929152,"/size":0,"/vaddr":6443380096,"@id":"??_C@_04PIKBGFGC@NV12@"}
+{"/rva":929148,"/size":0,"/vaddr":6443380092,"@id":"??_C@_04PIKBGFGC@NV12@"}
 {"/rva":996648,"/size":0,"/vaddr":6443447592,"@id":"??_C@_0BF@KONLMBL@File?5mapping?5invalid@"}
-{"/rva":932024,"/size":0,"/vaddr":6443382968,"@id":"??_C@_0BK@NAPJEBPJ@D3DKMTOpenAdapterFromLuid@"}
+{"/rva":932088,"/size":0,"/vaddr":6443383032,"@id":"??_C@_0BK@NAPJEBPJ@D3DKMTOpenAdapterFromLuid@"}
 {"/rva":895776,"/size":0,"/vaddr":6443346720,"@id":"??_C@_0HB@JCFNLBKN@CheckMultiplaneOverlaySupportIn@"}
 {"/rva":907552,"/size":0,"/vaddr":6443358496,"@id":"??_C@_1EC@JIJBPKFM@?$AAa?$AAp?$AAi?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAc?$AAo?$AAr?$AAe@"}
 {"/rva":333440,"/size":320,"/vaddr":6442784384,"@id":"?EnumOutputs2@CDXGIAdapter@@UEAAJIIPEAPEAUIDXGIOutput@@@Z"}

@@ -1,9 +1,9 @@
 {"/rva":619844,"/size":84,"/vaddr":6443070788,"@id":"??$_Find_lower_bound@W4DX_DATABASE_QUERY_TYPE@@@?$_Tree@V?$_Tmap_traits@W4DX_DATABASE_QUERY_TYPE@@UDX_DATABASE_SETTING_CHANGE_CALLBACK@@U?$less@W4DX_DATABASE_QUERY_TYPE@@@std@@V?$allocator@U?$pair@$$CBW4DX_DATABASE_QUERY_TYPE@@UDX_DATABASE_SETTING_CHANGE_CALLBACK@@@std@@@4@$0A@@std@@@std@@IEBA?AU?$_Tree_find_result@PEAU?$_Tree_node@U?$pair@$$CBW4DX_DATABASE_QUERY_TYPE@@UDX_DATABASE_SETTING_CHANGE_CALLBACK@@@std@@PEAX@std@@@1@AEBW4DX_DATABASE_QUERY_TYPE@@@Z"}
 {"/rva":345808,"/size":48,"/vaddr":6442796752,"@id":"??1CFinalReleaseSentinel@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@QEAA@XZ"}
 {"/rva":533732,"/size":0,"/vaddr":6442984676,"@id":"??1hresult_canceled@winrt@@QEAA@XZ"}
-{"/rva":935816,"/size":0,"/vaddr":6443386760,"@id":"??_C@_0BK@HKIGDGDG@SdbpCheckMatchingRegistry@"}
+{"/rva":935904,"/size":0,"/vaddr":6443386848,"@id":"??_C@_0BK@HKIGDGDG@SdbpCheckMatchingRegistry@"}
 {"/rva":899808,"/size":0,"/vaddr":6443350752,"@id":"??_C@_0BM@FDHGAEJK@D3DKMTQueryClockCalibration@"}
-{"/rva":936040,"/size":0,"/vaddr":6443386984,"@id":"??_C@_0CB@NCGBPGGF@Failed?5to?5get?5text?5to?5match?5blo@"}
+{"/rva":936120,"/size":0,"/vaddr":6443387064,"@id":"??_C@_0CB@NCGBPGGF@Failed?5to?5get?5text?5to?5match?5blo@"}
 {"/rva":994016,"/size":0,"/vaddr":6443444960,"@id":"??_C@_0CK@MHACPEJP@Image?5encountered?5without?5a?5?4te@"}
 {"/rva":206112,"/size":364,"/vaddr":6442657056,"@id":"?CreateSwapChainDDA@CDXGIFactory@@UEAAJPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC1@@PEAUIDXGIOutput@@PEAPEAUIDXGISwapChainDWM1@@@Z"}
 {"/rva":378192,"/size":64,"/vaddr":6442829136,"@id":"?GetAdapterRole@CDXGIAdapter@@UEAA?AW4DXGI_INTERNAL_ADAPTER_ROLES@@XZ"}
@@ -14,7 +14,7 @@
 {"/rva":63312,"/size":288,"/vaddr":6442514256,"@id":"?UseProxyFlipCore@CDXGISwapChain@@AEBA_NPEBVCDDI_PRIMARY_DESC@@@Z"}
 {"/rva":574952,"/size":68,"/vaddr":6443025896,"@id":"?find@?$_Tree@V?$_Tmap_traits@PEAUHWND__@@_NU?$less@PEAUHWND__@@@std@@V?$allocator@U?$pair@QEAUHWND__@@_N@std@@@3@$0A@@std@@@std@@QEAA?AV?$_Tree_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAUHWND__@@_N@std@@@std@@@std@@@2@AEBQEAUHWND__@@@Z"}
 {"/rva":913416,"/size":0,"/vaddr":6443364360,"@id":"EventDXGIUnBindBackBuffersFromDwm"}
-{"/rva":937904,"/size":0,"/vaddr":6443388848,"@id":"Feature_TestConfVar_logged_traits"}
+{"/rva":937912,"/size":0,"/vaddr":6443388856,"@id":"Feature_TestConfVar_logged_traits"}
 {"/rva":1077280,"/size":0,"/vaddr":6443528224,"@id":"Feature_UxAccOptimization__private_descriptor"}
 {"/rva":894920,"/size":0,"/vaddr":6443345864,"@id":"_GUID_bbfeb1e3_6f00_4ad0_a003_dc3c98c415e8"}
 {"/rva":881520,"/size":0,"/vaddr":6443332464,"@id":"__imp_SetSecurityDescriptorDacl"}

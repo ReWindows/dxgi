@@ -7,11 +7,11 @@
 {"/rva":862456,"/size":0,"/vaddr":6443313400,"@id":"??_7CDXGISwapChain@@6BIUseCounted2@@@"}
 {"/rva":873024,"/size":0,"/vaddr":6443323968,"@id":"??_7CSourceBits@@6B@"}
 {"/rva":874360,"/size":0,"/vaddr":6443325304,"@id":"??_7bad_any_cast@std@@6B@"}
-{"/rva":930504,"/size":0,"/vaddr":6443381448,"@id":"??_C@_0BB@FGGDOPNA@ASTC_10X10_FLOAT@"}
-{"/rva":989024,"/size":0,"/vaddr":6443439968,"@id":"??_C@_0BI@JOOHLFOI@AslpPathWildcardPopNode@"}
+{"/rva":930568,"/size":0,"/vaddr":6443381512,"@id":"??_C@_0BB@FGGDOPNA@ASTC_10X10_FLOAT@"}
+{"/rva":989176,"/size":0,"/vaddr":6443440120,"@id":"??_C@_0BI@JOOHLFOI@AslpPathWildcardPopNode@"}
 {"/rva":922848,"/size":0,"/vaddr":6443373792,"@id":"??_C@_0CC@GFFHJOOL@Private?5data?5swapchain?5is?5inval@"}
 {"/rva":942088,"/size":0,"/vaddr":6443393032,"@id":"??_C@_0DG@DODPIDEF@SdbFileDetails?5missing?5array?5it@"}
-{"/rva":943424,"/size":0,"/vaddr":6443394368,"@id":"??_C@_0DG@GGNJABMO@PDB?5was?5not?5supplied?5for?5InitOn@"}
+{"/rva":943392,"/size":0,"/vaddr":6443394336,"@id":"??_C@_0DG@GGNJABMO@PDB?5was?5not?5supplied?5for?5InitOn@"}
 {"/rva":889456,"/size":0,"/vaddr":6443340400,"@id":"??_C@_1DE@OPMJNNKG@?$AA_?$AAD?$AA3?$AAD?$AAF?$AAu?$AAl?$AAl?$AAs?$AAc?$AAr?$AAe?$AAe?$AAn?$AAW@"}
 {"/rva":918312,"/size":0,"/vaddr":6443369256,"@id":"??_C@_1DG@CHLGGBIF@?$AAA?$AAu?$AAt?$AAo?$AAS?$AAR?$AAL?$AAa?$AAs?$AAt?$AAN?$AAo?$AAt?$AAi?$AAf@"}
 {"/rva":908136,"/size":0,"/vaddr":6443359080,"@id":"??_C@_1DK@MKHOJKEG@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAd?$AAw?$AAm?$AAa@"}
@@ -33,7 +33,7 @@
 {"/rva":463636,"/size":0,"/vaddr":6442914580,"@id":"HeapFree"}
 {"/rva":912504,"/size":0,"/vaddr":6443363448,"@id":"IDXGIFactory_GetWindowAssociation_Stop"}
 {"/rva":894344,"/size":0,"/vaddr":6443345288,"@id":"WNF_DX_OCCLUSION_CHANGE_NOTIFICATION"}
-{"/rva":933416,"/size":0,"/vaddr":6443384360,"@id":"_GUID_6d5140c1_7436_11ce_8034_00aa006009fa"}
+{"/rva":933432,"/size":0,"/vaddr":6443384376,"@id":"_GUID_6d5140c1_7436_11ce_8034_00aa006009fa"}
 {"/rva":1078304,"/size":0,"/vaddr":6443529248,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntuser_windowclass_l1_1_0_dll"}
 {"/rva":882560,"/size":0,"/vaddr":6443333504,"@id":"__xp_z"}
 {"/procedure_size":25,"/rva":836752,"/size":25,"/vaddr":6443287696,"@id":"`<lambda_071a04d8bb0df081b0465a6044f50b74>::operator()'::`1'::dtor$0"}

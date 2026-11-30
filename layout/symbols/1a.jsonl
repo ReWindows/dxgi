@@ -2,9 +2,9 @@
 {"/rva":441872,"/size":0,"/vaddr":6442892816,"@id":"??1?$ComPtr@UICompositorDesktopInterop@Desktop@Composition@UI@Windows@@@WRL@Microsoft@@QEAA@XZ"}
 {"/rva":587812,"/size":0,"/vaddr":6443038756,"@id":"??1?$com_ptr_t@UIProcessHandle@Internal@Handles@Foundation@Windows@@Uerr_exception_policy@wil@@@wil@@QEAA@XZ"}
 {"/rva":324828,"/size":52,"/vaddr":6442775772,"@id":"??B?$DXGIContractHr@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0IIHKAAAB@@@VNoOp@@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@V3@@@VDXGIContractHrBase@@@@QEAAJXZ"}
-{"/rva":928456,"/size":0,"/vaddr":6443379400,"@id":"??_C@_07FJLGOKKM@R8_UINT@"}
+{"/rva":928504,"/size":0,"/vaddr":6443379448,"@id":"??_C@_07FJLGOKKM@R8_UINT@"}
 {"/rva":988952,"/size":0,"/vaddr":6443439896,"@id":"??_C@_0BK@PABECCHN@Failed?5to?5cat?5string?5?$FL?$CFx?$FN@"}
-{"/rva":937528,"/size":0,"/vaddr":6443388472,"@id":"??_C@_0CB@GDMDDNIA@The?5entry?50x?$CFx?5contains?5no?5valu@"}
+{"/rva":937488,"/size":0,"/vaddr":6443388432,"@id":"??_C@_0CB@GDMDDNIA@The?5entry?50x?$CFx?5contains?5no?5valu@"}
 {"/rva":918856,"/size":0,"/vaddr":6443369800,"@id":"??_C@_0CH@FJOBCFMJ@Failed?5to?5register?5WdDiag?5ETW?5p@"}
 {"/rva":924224,"/size":0,"/vaddr":6443375168,"@id":"??_C@_0CO@NKGDHHJH@CheckMPOSupportInternal?5failed?5@"}
 {"/rva":941640,"/size":0,"/vaddr":6443392584,"@id":"??_C@_0DB@LPCMCBIC@SdbpGetProcessHostGuestArchitec@"}
@@ -20,7 +20,7 @@
 {"/rva":613124,"/size":540,"/vaddr":6443064068,"@id":"?SetPrivateDataHelper@?$CDXGIUseCountedObjectImpl@UILockOwner@@UIDXGIIndirectSwapChain@@@@IEAAJAEBU_GUID@@IPEBXI@Z"}
 {"/rva":383516,"/size":132,"/vaddr":6442834460,"@id":"?_Change_array@?$vector@V?$CComPtr@UIDXGIResource@@@ATL@@V?$allocator@V?$CComPtr@UIDXGIResource@@@ATL@@@std@@@std@@AEAAXQEAV?$CComPtr@UIDXGIResource@@@ATL@@_K1@Z"}
 {"/rva":1109040,"/size":0,"/vaddr":6443559984,"@id":"Feature_AutoSR_2601__private_cppFeatureState"}
-{"/rva":937888,"/size":0,"/vaddr":6443388832,"@id":"Feature_CompatPreallocatedVelocity55922075_logged_traits"}
+{"/rva":937896,"/size":0,"/vaddr":6443388840,"@id":"Feature_CompatPreallocatedVelocity55922075_logged_traits"}
 {"/rva":1077392,"/size":0,"/vaddr":6443528336,"@id":"Feature_UxLabTest__private_descriptor"}
 {"/rva":618496,"/size":120,"/vaddr":6443069440,"@id":"McTemplateU0tq_EtwEventWriteTransfer"}
 {"/rva":698772,"/size":180,"/vaddr":6443149716,"@id":"SdbpIsSdbCapabilityPresent"}

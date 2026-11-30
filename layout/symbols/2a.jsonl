@@ -7,7 +7,7 @@
 {"/rva":387736,"/size":0,"/vaddr":6442838680,"@id":"??1?$_Alloc_construct_ptr@V?$allocator@U?$_Tree_node@U?$pair@$$CBU_LUID@@H@std@@PEAX@std@@@std@@@std@@QEAA@XZ"}
 {"/rva":186212,"/size":84,"/vaddr":6442637156,"@id":"??1?$list@PEAVCDXGISwapChain@@V?$allocator@PEAVCDXGISwapChain@@@std@@@std@@QEAA@XZ"}
 {"/rva":713868,"/size":0,"/vaddr":6443164812,"@id":"??1?$wnf_subscription_state@UDXGI_EFFECT_CONFIG@@@details@wil@@UEAA@XZ"}
-{"/rva":930720,"/size":0,"/vaddr":6443381664,"@id":"??_C@_0BG@CBADNCEE@ASTC_12X12_UNORM_SRGB@"}
+{"/rva":930688,"/size":0,"/vaddr":6443381632,"@id":"??_C@_0BG@CBADNCEE@ASTC_12X12_UNORM_SRGB@"}
 {"/rva":905888,"/size":0,"/vaddr":6443356832,"@id":"??_C@_0BK@GOKCENHA@FreeGameConfigStoreClient@"}
 {"/rva":377328,"/size":0,"/vaddr":6442828272,"@id":"?AddRef@CLockOwner@@UEAAKXZ"}
 {"/rva":329104,"/size":176,"/vaddr":6442780048,"@id":"?ClearAdapters@CDXGIFactory@@AEAAXP6AJPEBU_D3DKMT_CLOSEADAPTER@@@Z@Z"}

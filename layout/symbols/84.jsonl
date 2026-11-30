@@ -2,12 +2,12 @@
 {"/rva":335940,"/size":548,"/vaddr":6442786884,"@id":"??$IsCaptureEnabled@$$A6AJIAEBU_GUID@@PEAPEAX@Z@DXCapture@@YAP6AJIAEBU_GUID@@PEAPEAX@ZP6AJI01@ZPEBD3@Z"}
 {"/rva":81840,"/size":208,"/vaddr":6442532784,"@id":"??0CETWEvent_IDXGIFactory_GetWindowAssociation@@QEAA@PEAXPEBQEAUHWND__@@@Z"}
 {"/rva":22340,"/size":0,"/vaddr":6442473284,"@id":"??1?$CComPtrBase@UIDXGIAdapter1@@@ATL@@QEAA@XZ"}
-{"/rva":929212,"/size":0,"/vaddr":6443380156,"@id":"??_C@_04NHNOLDDJ@IA44@"}
-{"/rva":928624,"/size":0,"/vaddr":6443379568,"@id":"??_C@_09KPMHEJPK@BC1_UNORM@"}
+{"/rva":929240,"/size":0,"/vaddr":6443380184,"@id":"??_C@_04NHNOLDDJ@IA44@"}
+{"/rva":928608,"/size":0,"/vaddr":6443379552,"@id":"??_C@_09KPMHEJPK@BC1_UNORM@"}
 {"/rva":907760,"/size":0,"/vaddr":6443358704,"@id":"??_C@_0BF@HDEFKILG@ImagehlpApiVersionEx@"}
-{"/rva":951288,"/size":0,"/vaddr":6443402232,"@id":"??_C@_0BM@FFPIANAM@D3D12SerializeRootSignature@"}
+{"/rva":951272,"/size":0,"/vaddr":6443402216,"@id":"??_C@_0BM@FFPIANAM@D3D12SerializeRootSignature@"}
 {"/rva":891672,"/size":0,"/vaddr":6443342616,"@id":"??_C@_0CD@LPDCHOLJ@DisplayConfigGetDeviceInfo?5fail@"}
-{"/rva":927440,"/size":0,"/vaddr":6443378384,"@id":"??_C@_0P@CDKKFKKH@R32G32B32_SINT@"}
+{"/rva":927496,"/size":0,"/vaddr":6443378440,"@id":"??_C@_0P@CDKKFKKH@R32G32B32_SINT@"}
 {"/rva":594364,"/size":200,"/vaddr":6443045308,"@id":"?CreateInstance2@?$consume_Windows_Devices_Display_Internal_IDisplayMuxAppPreferenceFactory@UIDisplayMuxAppPreferenceFactory@Internal@Display@Devices@Windows@winrt@@@impl@winrt@@QEBA@AEBUguid@3@AEBUhstring@param@3@AEBW4DisplayMuxAppPreferenceKind@Internal@Display@Devices@Windows@3@AEBW4DisplayMuxAppPreferenceOptions@89Devices@Windows@3@AEBV?$duration@_JU?$ratio@$00$0JIJGIA@@std@@@chrono@std@@@Z"}
 {"/rva":322168,"/size":136,"/vaddr":6442773112,"@id":"?IsDriverUpdateInProgress@CDXGIBaseAdapter@@QEAAJAEA_N@Z"}
 {"/rva":113968,"/size":48,"/vaddr":6442564912,"@id":"?Register@CDXGITelemetryHelper@@UEAAJXZ"}

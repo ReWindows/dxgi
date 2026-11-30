@@ -6,9 +6,9 @@
 {"/rva":351644,"/size":0,"/vaddr":6442802588,"@id":"??1?$CComPtrBase@VCDXGIFactory@@@ATL@@QEAA@XZ"}
 {"/rva":254856,"/size":48,"/vaddr":6442705800,"@id":"??4?$unique_ptr@XUprocess_heap_deleter@wil@@@wistd@@QEAAAEAV01@$$QEAV01@@Z"}
 {"/rva":732576,"/size":0,"/vaddr":6443183520,"@id":"??4?$unique_refcntptr@UID3D11InputLayout@@$0A@@@QEAAPEAUID3D11InputLayout@@AEAV?$CComPtr@UID3D11InputLayout@@@ATL@@@Z"}
-{"/rva":929136,"/size":0,"/vaddr":6443380080,"@id":"??_C@_04IJHIHDPK@Y410@"}
+{"/rva":929132,"/size":0,"/vaddr":6443380076,"@id":"??_C@_04IJHIHDPK@Y410@"}
 {"/rva":914528,"/size":0,"/vaddr":6443365472,"@id":"??_C@_09HIPAFLCL@TestClose@"}
-{"/rva":930672,"/size":0,"/vaddr":6443381616,"@id":"??_C@_0BE@IGIKIGHA@ASTC_12X12_TYPELESS@"}
+{"/rva":930640,"/size":0,"/vaddr":6443381584,"@id":"??_C@_0BE@IGIKIGHA@ASTC_12X12_TYPELESS@"}
 {"/rva":924272,"/size":0,"/vaddr":6443375216,"@id":"??_C@_0DL@MMAFFE@m_pDirectFlipOutput?9?$DOGetDesc?5fa@"}
 {"/rva":907816,"/size":0,"/vaddr":6443358760,"@id":"??_C@_0O@KGBKFDLO@SymGetOptions@"}
 {"/rva":966128,"/size":0,"/vaddr":6443417072,"@id":"??_C@_0P@BPELODD@AutoSR?4MinVRes@"}
@@ -27,8 +27,8 @@
 {"/rva":577376,"/size":72,"/vaddr":6443028320,"@id":"?report_failed_invoke@impl@winrt@@YA_NXZ"}
 {"/rva":643968,"/size":212,"/vaddr":6443094912,"@id":"?reserve@write_buffer@tson@@AEAA_N_K@Z"}
 {"/rva":801888,"/size":160,"/vaddr":6443252832,"@id":"AslStringSearchW"}
-{"/rva":937896,"/size":0,"/vaddr":6443388840,"@id":"Feature_Arm64XMatching_logged_traits"}
-{"/rva":937888,"/size":0,"/vaddr":6443388832,"@id":"Feature_CompatPreallocatedVelocity55922070_logged_traits"}
+{"/rva":937904,"/size":0,"/vaddr":6443388848,"@id":"Feature_Arm64XMatching_logged_traits"}
+{"/rva":937896,"/size":0,"/vaddr":6443388840,"@id":"Feature_CompatPreallocatedVelocity55922070_logged_traits"}
 {"/rva":895264,"/size":0,"/vaddr":6443346208,"@id":"IDXGISwapChainPartner_SetColorSpace_Start"}
 {"/rva":707904,"/size":400,"/vaddr":6443158848,"@id":"SdbpGetPathAppPatchPreRS3"}
 {"/rva":881016,"/size":0,"/vaddr":6443331960,"@id":"__imp__o_iswspace"}

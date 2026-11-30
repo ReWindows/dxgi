@@ -4,7 +4,7 @@
 {"/rva":533156,"/size":32,"/vaddr":6442984100,"@id":"??1?$root_implements@Upromise_type@?$coroutine_traits@UIAsyncAction@Foundation@Windows@winrt@@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@experimental@std@@UIAsyncAction@Foundation@Windows@winrt@@UIAsyncInfo@678@@impl@winrt@@MEAA@XZ"}
 {"/rva":966096,"/size":0,"/vaddr":6443417040,"@id":"??_C@_0BA@IJDOFLGG@AutoSR?4DebugLog@"}
 {"/rva":914776,"/size":0,"/vaddr":6443365720,"@id":"??_C@_0BL@GOIGLPKN@unordered_map?1set?5too?5long@"}
-{"/rva":933576,"/size":0,"/vaddr":6443384520,"@id":"??_C@_0DC@EODMJGNB@SdbGuestTargetPlatformFlagsToRu@"}
+{"/rva":933552,"/size":0,"/vaddr":6443384496,"@id":"??_C@_0DC@EODMJGNB@SdbGuestTargetPlatformFlagsToRu@"}
 {"/rva":969064,"/size":0,"/vaddr":6443420008,"@id":"??_C@_0DJ@HHEJMICO@Extension?5allocator?5failed?0?5fal@"}
 {"/rva":914424,"/size":0,"/vaddr":6443365368,"@id":"??_C@_1DE@FGOLBAGE@?$AAw?$AAi?$AAn?$AAr?$AAt?$AA?3?$AA?3?$AAh?$AAr?$AAe?$AAs?$AAu?$AAl?$AAt?$AA_@"}
 {"/rva":909600,"/size":0,"/vaddr":6443360544,"@id":"??_C@_1EA@EOLBBGDA@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAn?$AAt?$AAu?$AAs@"}

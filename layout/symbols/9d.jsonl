@@ -8,7 +8,7 @@
 {"/rva":992264,"/size":0,"/vaddr":6443443208,"@id":"??_C@_0BN@NCPOMDCI@AslFileMappingEnsureMappedAs@"}
 {"/rva":917528,"/size":0,"/vaddr":6443368472,"@id":"??_C@_0BP@CMAHBMJP@PresentFx?4DeviceConfigOverride@"}
 {"/rva":925904,"/size":0,"/vaddr":6443376848,"@id":"??_C@_0DC@OANICCBL@Failed?5to?5unregister?5for?5settin@"}
-{"/rva":930016,"/size":0,"/vaddr":6443380960,"@id":"??_C@_0P@OHCKCNNO@ASTC_8X5_FLOAT@"}
+{"/rva":930080,"/size":0,"/vaddr":6443381024,"@id":"??_C@_0P@OHCKCNNO@ASTC_8X5_FLOAT@"}
 {"/rva":898332,"/size":0,"/vaddr":6443349276,"@id":"??_C@_11LOCGONAA@@"}
 {"/rva":918656,"/size":0,"/vaddr":6443369600,"@id":"??_C@_1BI@FALHNGCJ@?$AAu?$AAn?$AAa?$AAv?$AAa?$AAi?$AAl?$AAa?$AAb?$AAl?$AAe@"}
 {"/rva":999040,"/size":0,"/vaddr":6443449984,"@id":"??_R4type_info@@6B@"}
@@ -20,7 +20,7 @@
 {"/rva":1105288,"/size":0,"/vaddr":6443556232,"@id":"?g_CompatStringCache@@3V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@A"}
 {"/rva":878232,"/size":0,"/vaddr":6443329176,"@id":"Feature_CompatPreallocatedVelocity55922067__private_requiresFeatures"}
 {"/rva":1108552,"/size":0,"/vaddr":6443559496,"@id":"Feature_ImplVal__private_cppFeatureState"}
-{"/rva":933120,"/size":0,"/vaddr":6443384064,"@id":"_GUID_45d64a29_a63e_4cb6_b498_5781d298cb4f"}
+{"/rva":933136,"/size":0,"/vaddr":6443384080,"@id":"_GUID_45d64a29_a63e_4cb6_b498_5781d298cb4f"}
 {"/rva":1078880,"/size":0,"/vaddr":6443529824,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_core_com_l1_1_0_dll"}
 {"/rva":882024,"/size":0,"/vaddr":6443332968,"@id":"__imp_RtlLookupFunctionEntry"}
 {"/rva":464759,"/size":139,"/vaddr":6442915703,"@id":"__imp_load_D3DKMTGetPostCompositionCaps"}

@@ -7,7 +7,7 @@
 {"/rva":395228,"/size":20,"/vaddr":6442846172,"@id":"??1DetourInfo@CModule@@QEAA@XZ"}
 {"/rva":941552,"/size":0,"/vaddr":6443392496,"@id":"??_C@_0BN@IGBCHOAA@RtlStringCchCatW?5failed?5?$FL?$CFx?$FN@"}
 {"/rva":996968,"/size":0,"/vaddr":6443447912,"@id":"??_C@_0DJ@KBKBPDLO@AslpFileGetImageNtHeader?5failed@"}
-{"/rva":928280,"/size":0,"/vaddr":6443379224,"@id":"??_C@_0L@KENAKLPD@R8G8_UNORM@"}
+{"/rva":928264,"/size":0,"/vaddr":6443379208,"@id":"??_C@_0L@KENAKLPD@R8G8_UNORM@"}
 {"/rva":356816,"/size":12,"/vaddr":6442807760,"@id":"??_FAutoHRGN@@QEAAXXZ"}
 {"/rva":417136,"/size":248,"/vaddr":6442868080,"@id":"?AcquireBuffer@CDXGIIndirectSwapChain@@UEAAJPEAIPEAPEAUIDXGIResource@@@Z"}
 {"/rva":484308,"/size":448,"/vaddr":6442935252,"@id":"?DxSecurityAttributesCreate@@YAXPEAU_DX_SECURITY_ATTRIBUTES@@@Z"}

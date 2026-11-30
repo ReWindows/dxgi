@@ -7,7 +7,7 @@
 {"/rva":926120,"/size":0,"/vaddr":6443377064,"@id":"??_C@_07ONPBMBOP@message@"}
 {"/rva":941840,"/size":0,"/vaddr":6443392784,"@id":"??_C@_0BC@FMFCMILN@SdbpGetPathSystem@"}
 {"/rva":907280,"/size":0,"/vaddr":6443358224,"@id":"??_C@_0BC@GINBKFJJ@ResQuirksOverride@"}
-{"/rva":990408,"/size":0,"/vaddr":6443441352,"@id":"??_C@_0BG@KMCFDHP@AslRegistryOpenSubKey@"}
+{"/rva":990360,"/size":0,"/vaddr":6443441304,"@id":"??_C@_0BG@KMCFDHP@AslRegistryOpenSubKey@"}
 {"/rva":996616,"/size":0,"/vaddr":6443447560,"@id":"??_C@_0BL@EJPFEEEP@AslpFileGet16BitModuleName@"}
 {"/rva":995888,"/size":0,"/vaddr":6443446832,"@id":"??_C@_0BO@ECMFKLEM@AslpFileGetHeaderAttributesNE@"}
 {"/rva":989864,"/size":0,"/vaddr":6443440808,"@id":"??_C@_0BP@NAHNFMLD@AslpPathWildcardAllocMatchNode@"}

@@ -6,11 +6,11 @@
 {"/rva":22340,"/size":0,"/vaddr":6442473284,"@id":"??1?$CComPtrBase@UID3D12DeviceChild@@@ATL@@QEAA@XZ"}
 {"/rva":265772,"/size":68,"/vaddr":6442716716,"@id":"??1?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGIFactory7@@@@QEAA@XZ"}
 {"/rva":533504,"/size":40,"/vaddr":6442984448,"@id":"??1DCompositionSprite@CLazyModule@@QEAA@XZ"}
-{"/rva":929172,"/size":0,"/vaddr":6443380116,"@id":"??_C@_04FNFACBFK@P016@"}
+{"/rva":929164,"/size":0,"/vaddr":6443380108,"@id":"??_C@_04FNFACBFK@P016@"}
 {"/rva":969224,"/size":0,"/vaddr":6443420168,"@id":"??_C@_0BD@NDHAMIDL@DSRExFreeDeviceMem@"}
-{"/rva":921512,"/size":0,"/vaddr":6443372456,"@id":"??_C@_0BE@KIFAHOHK@CoIncrementMTAUsage@"}
+{"/rva":921536,"/size":0,"/vaddr":6443372480,"@id":"??_C@_0BE@KIFAHOHK@CoIncrementMTAUsage@"}
 {"/rva":919128,"/size":0,"/vaddr":6443370072,"@id":"??_C@_0BG@KOFFNKGF@DXGIGetDebugInterface@"}
-{"/rva":990360,"/size":0,"/vaddr":6443441304,"@id":"??_C@_0CL@KEPLONEJ@AslRegistryOpenSubKey?5passed?5ba@"}
+{"/rva":990384,"/size":0,"/vaddr":6443441328,"@id":"??_C@_0CL@KEPLONEJ@AslRegistryOpenSubKey?5passed?5ba@"}
 {"/rva":896704,"/size":0,"/vaddr":6443347648,"@id":"??_C@_0FL@PFCBBLEF@Unexpected?5failure?5to?5EnsureChi@"}
 {"/rva":921000,"/size":0,"/vaddr":6443371944,"@id":"??_C@_13HOIJIPNN@?$AA?5@"}
 {"/rva":445540,"/size":116,"/vaddr":6442896484,"@id":"??__C@YAXPEAX0_K1P6AX00@ZP6AX0@Z@Z"}

@@ -5,13 +5,13 @@
 {"/rva":441872,"/size":0,"/vaddr":6442892816,"@id":"??1?$ComPtr@UIVisual@Composition@UI@Windows@@@WRL@Microsoft@@QEAA@XZ"}
 {"/rva":317632,"/size":40,"/vaddr":6442768576,"@id":"??1SPerNodeData@SPerQueueTypeData@CD3D12Device@@QEAA@XZ"}
 {"/rva":588724,"/size":56,"/vaddr":6443039668,"@id":"??4?$unique_ptr@$$BY0A@GU?$function_deleter@P6APEAXPEAX@Z$1?LocalFree@@YAPEAX0@Z@wil@@@wistd@@QEAAAEAV01@$$QEAV01@@Z"}
-{"/rva":927352,"/size":0,"/vaddr":6443378296,"@id":"??_C@_0BC@MIIDCLGE@R32G32B32A32_SINT@"}
+{"/rva":927416,"/size":0,"/vaddr":6443378360,"@id":"??_C@_0BC@MIIDCLGE@R32G32B32A32_SINT@"}
 {"/rva":907656,"/size":0,"/vaddr":6443358600,"@id":"??_C@_0BJ@JEBJOJFJ@SleepConditionVariableCS@"}
 {"/rva":988312,"/size":0,"/vaddr":6443439256,"@id":"??_C@_0BM@NMMIKIII@AslEnvGetSystem32DirPathBuf@"}
 {"/rva":987920,"/size":0,"/vaddr":6443438864,"@id":"??_C@_0CA@IDIOIIBO@AslEnvExpandStrings?5failed?5?$FL?$CFx?$FN@"}
 {"/rva":901544,"/size":0,"/vaddr":6443352488,"@id":"??_C@_0CC@EBNDKNKK@D3DKMTSignalSynchronizationObje@"}
-{"/rva":933504,"/size":0,"/vaddr":6443384448,"@id":"??_C@_0CH@COPFLLI@SdbGuestHostArchsToRuntimePlatf@"}
-{"/rva":927984,"/size":0,"/vaddr":6443378928,"@id":"??_C@_0N@CNOHKAGK@R16G16_FLOAT@"}
+{"/rva":933608,"/size":0,"/vaddr":6443384552,"@id":"??_C@_0CH@COPFLLI@SdbGuestHostArchsToRuntimePlatf@"}
+{"/rva":928032,"/size":0,"/vaddr":6443378976,"@id":"??_C@_0N@CNOHKAGK@R16G16_FLOAT@"}
 {"/rva":590800,"/size":32,"/vaddr":6443041744,"@id":"?AddRef@?$CComObject@VCDXGIAdapter@@@ATL@@WEMI@EAAKXZ"}
 {"/rva":24816,"/size":144,"/vaddr":6442475760,"@id":"?CheckExclusiveOwnership@CDXGIOutput@@QEAAJXZ"}
 {"/rva":725588,"/size":368,"/vaddr":6443176532,"@id":"?CreateRootSignatureHelper@@YAJPEAUID3D12Device4@@AEAUCD3DX12_VERSIONED_ROOT_SIGNATURE_DESC@@PEAPEAUID3D12RootSignature@@@Z"}

@@ -4,7 +4,7 @@
 {"/rva":533072,"/size":16,"/vaddr":6442984016,"@id":"??1?$producer_ref@UIAsyncAction@Foundation@Windows@winrt@@@impl@winrt@@QEAA@XZ"}
 {"/rva":873648,"/size":0,"/vaddr":6443324592,"@id":"??_7?$produce@Upromise_type@?$coroutine_traits@UIAsyncAction@Foundation@Windows@winrt@@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@experimental@std@@UIAsyncInfo@Foundation@Windows@winrt@@@impl@winrt@@6B@"}
 {"/rva":872944,"/size":0,"/vaddr":6443323888,"@id":"??_7CSourceBitsDIBSection@@6B@"}
-{"/rva":929440,"/size":0,"/vaddr":6443380384,"@id":"??_C@_0BH@MKCKCMMO@R10G10B10A2_UNORM_SRGB@"}
+{"/rva":929496,"/size":0,"/vaddr":6443380440,"@id":"??_C@_0BH@MKCKCMMO@R10G10B10A2_UNORM_SRGB@"}
 {"/rva":938104,"/size":0,"/vaddr":6443389048,"@id":"??_C@_0BH@OMOHPKII@Failed?5to?5get?5root?5tag@"}
 {"/rva":904912,"/size":0,"/vaddr":6443355856,"@id":"??_C@_0BM@JGIECGKA@CreateDXGIFactory2Generated@"}
 {"/rva":992992,"/size":0,"/vaddr":6443443936,"@id":"??_C@_0CK@DPLOEAPE@AslpFileGetHeaderAttributesPE?5f@"}

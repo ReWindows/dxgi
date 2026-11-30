@@ -6,12 +6,12 @@
 {"/rva":348788,"/size":108,"/vaddr":6442799732,"@id":"??1CETWEvent_IDXGIFactory_CreateSoftwareAdapter@@QEAA@XZ"}
 {"/rva":873136,"/size":0,"/vaddr":6443324080,"@id":"??_7FtmBase@WRL@Microsoft@@6B@"}
 {"/rva":969128,"/size":0,"/vaddr":6443420072,"@id":"??_C@_0BF@CGAJECKF@Ext?5allocator?5failed@"}
-{"/rva":928176,"/size":0,"/vaddr":6443379120,"@id":"??_C@_0BG@IOKCKKBD@R24_UNORM_X8_TYPELESS@"}
+{"/rva":928240,"/size":0,"/vaddr":6443379184,"@id":"??_C@_0BG@IOKCKKBD@R24_UNORM_X8_TYPELESS@"}
 {"/rva":899960,"/size":0,"/vaddr":6443350904,"@id":"??_C@_0BL@BLCGBHPH@D3DKMTFlushHeapTransitions@"}
 {"/rva":938072,"/size":0,"/vaddr":6443389016,"@id":"??_C@_0BL@NBLFIGNK@Can?8t?5read?5database?5header@"}
 {"/rva":890776,"/size":0,"/vaddr":6443341720,"@id":"??_C@_0CO@OPHEEHK@Unexpected?5result?5from?5WaitForM@"}
-{"/rva":934120,"/size":0,"/vaddr":6443385064,"@id":"??_C@_0DH@CFOOECN@Database?5?$CC?$CFws?$CC?5is?5not?5of?5the?5sa@"}
-{"/rva":928424,"/size":0,"/vaddr":6443379368,"@id":"??_C@_0M@FJOOIDFJ@R8_TYPELESS@"}
+{"/rva":934072,"/size":0,"/vaddr":6443385016,"@id":"??_C@_0DH@CFOOECN@Database?5?$CC?$CFws?$CC?5is?5not?5of?5the?5sa@"}
+{"/rva":928472,"/size":0,"/vaddr":6443379416,"@id":"??_C@_0M@FJOOIDFJ@R8_TYPELESS@"}
 {"/rva":901664,"/size":0,"/vaddr":6443352608,"@id":"??_C@_0N@DNFCPEFC@D3DKMTRender@"}
 {"/rva":898936,"/size":0,"/vaddr":6443349880,"@id":"??_C@_1BK@JFLACEOC@?$AAs?$AAy?$AAs?$AAM?$AAe?$AAr?$AAg?$AAe?$AA?4?$AAs?$AAd?$AAb@"}
 {"/rva":351972,"/size":72,"/vaddr":6442802916,"@id":"?DestroyFullscreenProxy@CDXGISwapChain@@IEAAXXZ"}
@@ -23,7 +23,7 @@
 {"/rva":561452,"/size":156,"/vaddr":6443012396,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_AutoSR_2511D@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
 {"/procedure_size":40,"/rva":833089,"/size":40,"/vaddr":6443284033,"@id":"AslpFileGetClrVersion$filt$0"}
 {"/rva":1076720,"/size":0,"/vaddr":6443527664,"@id":"Feature_CompatPreallocatedVelocity55922055__private_descriptor"}
-{"/rva":937888,"/size":0,"/vaddr":6443388832,"@id":"Feature_CompatPreallocatedVelocity55922073_logged_traits"}
+{"/rva":937896,"/size":0,"/vaddr":6443388840,"@id":"Feature_CompatPreallocatedVelocity55922073_logged_traits"}
 {"/rva":1121248,"/size":0,"/vaddr":6443572192,"@id":"Feature_CompatPreallocatedVelocity55922074__private_featureState"}
 {"/rva":895200,"/size":0,"/vaddr":6443346144,"@id":"IDXGISwapChainPartner_SetPresentDuration_Start"}
 {"/rva":711972,"/size":72,"/vaddr":6443162916,"@id":"SdbpCheckUptoVersion"}

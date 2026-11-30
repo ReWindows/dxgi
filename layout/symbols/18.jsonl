@@ -3,14 +3,14 @@
 {"/rva":22340,"/size":0,"/vaddr":6442473284,"@id":"??1?$CComPtrBase@UIDXGISurface2@@@ATL@@QEAA@XZ"}
 {"/rva":472452,"/size":16,"/vaddr":6442923396,"@id":"??1?$pair@$$CB_KUapartment_variable_storage@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@std@@QEAA@XZ"}
 {"/rva":861480,"/size":0,"/vaddr":6443312424,"@id":"??_7?$CComObject@VCDXGIFactory@@@ATL@@6BIDXGIFactoryTest@@@"}
-{"/rva":928952,"/size":0,"/vaddr":6443379896,"@id":"??_C@_0BC@IEBKMPEL@B8G8R8X8_TYPELESS@"}
+{"/rva":929016,"/size":0,"/vaddr":6443379960,"@id":"??_C@_0BC@IEBKMPEL@B8G8R8X8_TYPELESS@"}
 {"/rva":901496,"/size":0,"/vaddr":6443352440,"@id":"??_C@_0BE@NOCLIMDO@D3DKMTOpenResource2@"}
 {"/rva":906224,"/size":0,"/vaddr":6443357168,"@id":"??_C@_0BM@BLGEFGIO@D3DKMTAddSurfaceToSwapChain@"}
 {"/rva":916424,"/size":0,"/vaddr":6443367368,"@id":"??_C@_0BM@GDAHHKAL@Test?5package?5blocked?5in?5UWP@"}
 {"/rva":901632,"/size":0,"/vaddr":6443352576,"@id":"??_C@_0BM@IGGAAJEF@D3DKMTSetAllocationPriority@"}
 {"/rva":897840,"/size":0,"/vaddr":6443348784,"@id":"??_C@_0BO@JIGJHMGC@SIZE_T?5arithmetic?5failed?5?$FL?$CFx?$FN@"}
 {"/rva":900240,"/size":0,"/vaddr":6443351184,"@id":"??_C@_0BP@PCJPDKH@D3DKMTUpdateAllocationProperty@"}
-{"/rva":937080,"/size":0,"/vaddr":6443388024,"@id":"??_C@_0CD@JMEIMFB@SdbpCheckApplicationTypeAttribu@"}
+{"/rva":937136,"/size":0,"/vaddr":6443388080,"@id":"??_C@_0CD@JMEIMFB@SdbpCheckApplicationTypeAttribu@"}
 {"/rva":966432,"/size":0,"/vaddr":6443417376,"@id":"??_C@_0EJ@JMDPEMGC@onecoreuap?2windows?2directx?2dxg?2@"}
 {"/rva":591488,"/size":16,"/vaddr":6443042432,"@id":"?AddRef@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@WHI@EAAKXZ"}
 {"/rva":159944,"/size":1468,"/vaddr":6442610888,"@id":"?AdjustEnumForHybrid@?$CAdjustEnumForHybrid@UCDXGIFactoryWrapper@@@@QEAA?AW4DXGI_GPU_PREFERENCE@@XZ"}

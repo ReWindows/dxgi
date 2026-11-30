@@ -2,9 +2,9 @@
 {"/rva":320096,"/size":0,"/vaddr":6442771040,"@id":"??1?$CComPtr@UIDXGIObject@@@ATL@@QEAA@XZ"}
 {"/rva":722948,"/size":40,"/vaddr":6443173892,"@id":"??4?$_Vb_reference@U?$_Wrap_alloc@V?$allocator@I@std@@@std@@@std@@QEAAAEAV01@_N@Z"}
 {"/rva":996016,"/size":0,"/vaddr":6443446960,"@id":"??_C@_0BG@HGDCKIPM@AslpFileGetExeWrapper@"}
-{"/rva":943024,"/size":0,"/vaddr":6443393968,"@id":"??_C@_0BK@BHKCJLNO@Can?8t?5get?5the?5name?5string@"}
+{"/rva":943040,"/size":0,"/vaddr":6443393984,"@id":"??_C@_0BK@BHKCJLNO@Can?8t?5get?5the?5name?5string@"}
 {"/rva":906184,"/size":0,"/vaddr":6443357128,"@id":"??_C@_0CB@HBKKKJEC@D3DKMTRemoveSurfaceFromSwapChai@"}
-{"/rva":936888,"/size":0,"/vaddr":6443387832,"@id":"??_C@_0CF@BEDMFANE@Failed?5to?5check?5file?5attributes@"}
+{"/rva":936952,"/size":0,"/vaddr":6443387896,"@id":"??_C@_0CF@BEDMFANE@Failed?5to?5check?5file?5attributes@"}
 {"/rva":997264,"/size":0,"/vaddr":6443448208,"@id":"??_C@_0DE@HBNFIFHD@AslpFileGetVersionBlockFromReso@"}
 {"/rva":905392,"/size":0,"/vaddr":6443356336,"@id":"??_C@_0EM@LJEEEFBC@onecoreuap?2windows?2directx?2dxg?2@"}
 {"/rva":941696,"/size":0,"/vaddr":6443392640,"@id":"??_C@_1BG@OGGJFFOD@?$AAA?$AAp?$AAp?$AAP?$AAa?$AAt?$AAc?$AAh?$AA6?$AA4@"}
@@ -24,7 +24,7 @@
 {"/rva":1179656,"/size":0,"/vaddr":6443630600,"@id":"?s_pbModuleEnd@CDetourDis@@1PEAEEA"}
 {"/rva":1075224,"/size":0,"/vaddr":6443526168,"@id":"Feature_CompSwapchainRenderAndPresentSync__descriptor"}
 {"/rva":1075824,"/size":0,"/vaddr":6443526768,"@id":"Feature_CompatPreallocatedVelocity55922073__private_descriptor"}
-{"/rva":937896,"/size":0,"/vaddr":6443388840,"@id":"Feature_SdbValidateRootTagsOnOpen_logged_traits"}
+{"/rva":937904,"/size":0,"/vaddr":6443388848,"@id":"Feature_SdbValidateRootTagsOnOpen_logged_traits"}
 {"/rva":1073752,"/size":0,"/vaddr":6443524696,"@id":"_CTA2?AUhresult_class_not_available@winrt@@"}
 {"/procedure_size":30,"/rva":842247,"/size":30,"/vaddr":6443293191,"@id":"`CD3D12Device::OpenSharedResource1Extended'::`1'::dtor$1"}
 {"/procedure_size":12,"/rva":823533,"/size":12,"/vaddr":6443274477,"@id":"`CDXGISwapChain::ScenarioResizeTarget'::`1'::dtor$2"}

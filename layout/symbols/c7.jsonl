@@ -11,8 +11,8 @@
 {"/rva":918224,"/size":0,"/vaddr":6443369168,"@id":"??_C@_0BG@EBKKFOAJ@DedicatedMemoryForUMA@"}
 {"/rva":906792,"/size":0,"/vaddr":6443357736,"@id":"??_C@_0BJ@PNILLELB@AslpFileGetImageNtHeader@"}
 {"/rva":915504,"/size":0,"/vaddr":6443366448,"@id":"??_C@_0DA@KBENFHKE@GetDisplayConfigBufferSizes?5fai@"}
-{"/rva":928752,"/size":0,"/vaddr":6443379696,"@id":"??_C@_0N@GNDJBEAA@BC4_TYPELESS@"}
-{"/rva":929088,"/size":0,"/vaddr":6443380032,"@id":"??_C@_0N@PENLHCAB@BC7_TYPELESS@"}
+{"/rva":928736,"/size":0,"/vaddr":6443379680,"@id":"??_C@_0N@GNDJBEAA@BC4_TYPELESS@"}
+{"/rva":929072,"/size":0,"/vaddr":6443380016,"@id":"??_C@_0N@PENLHCAB@BC7_TYPELESS@"}
 {"/rva":188128,"/size":1808,"/vaddr":6442639072,"@id":"?CreateSwapChainValidate@CDXGIFactory@@IEAAXPEAUIUnknown@@PEAUDXGI_SWAP_CHAIN_DESC_INTERNAL@@PEAVCDXGIOutput@@_NPEAPEAX@Z"}
 {"/rva":546208,"/size":328,"/vaddr":6442997152,"@id":"?GetCachedVariantState@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_CompatShimLogging@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
 {"/rva":121168,"/size":636,"/vaddr":6442572112,"@id":"?Init@AdapterEnumModuleData@@QEAAJXZ"}

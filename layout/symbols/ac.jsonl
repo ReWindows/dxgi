@@ -2,12 +2,12 @@
 {"/rva":926264,"/size":0,"/vaddr":6443377208,"@id":"??_C@_0BB@LGFGPJAA@reason?3?3canceled@"}
 {"/rva":897816,"/size":0,"/vaddr":6443348760,"@id":"??_C@_0BD@NJPGHOHJ@AslStringDuplicate@"}
 {"/rva":940768,"/size":0,"/vaddr":6443391712,"@id":"??_C@_0BJ@GELLJEDM@SdbpOpenDatabaseInMemory@"}
-{"/rva":935512,"/size":0,"/vaddr":6443386456,"@id":"??_C@_0CB@NOENIKHC@Unknown?5registry?5value?5data?5typ@"}
+{"/rva":935448,"/size":0,"/vaddr":6443386392,"@id":"??_C@_0CB@NOENIKHC@Unknown?5registry?5value?5data?5typ@"}
 {"/rva":890824,"/size":0,"/vaddr":6443341768,"@id":"??_C@_0CF@IFOGLCOI@IDXGIOutput?3?3FindClosestMatchin@"}
 {"/rva":996672,"/size":0,"/vaddr":6443447616,"@id":"??_C@_0CJ@NGKNMDF@AslFileMappingEnsureMappedAs?5fa@"}
 {"/rva":905336,"/size":0,"/vaddr":6443356280,"@id":"??_C@_0CL@LAPHCBKP@Failed?5to?5find?5an?5output?5for?5th@"}
 {"/rva":892160,"/size":0,"/vaddr":6443343104,"@id":"??_C@_0HB@JOMGHDED@Unexpected?5failure?5during?5Query@"}
-{"/rva":937696,"/size":0,"/vaddr":6443388640,"@id":"??_C@_1EI@MMDFHAEK@?$AAT?$AAa?$AAg?$AA_?$AAM?$AAA?$AAT?$AAC?$AAH?$AAI?$AAN?$AAG?$AA_?$AAC?$AAO@"}
+{"/rva":937824,"/size":0,"/vaddr":6443388768,"@id":"??_C@_1EI@MMDFHAEK@?$AAT?$AAa?$AAg?$AA_?$AAM?$AAA?$AAT?$AAC?$AAH?$AAI?$AAN?$AAG?$AA_?$AAC?$AAO@"}
 {"/rva":537176,"/size":136,"/vaddr":6442988120,"@id":"?ClearResolutionFilterQuirks@CModule@@QEAAJXZ"}
 {"/rva":593980,"/size":148,"/vaddr":6443044924,"@id":"?CreateIndirectSwapChainWithLockOwnerImpl@CDXGIFactory@@AEAAJPEAUILockOwner@@AEBUTConstructorArgs@CDXGIIndirectSwapChain@@PEAPEAV4@@Z"}
 {"/rva":679264,"/size":48,"/vaddr":6443130208,"@id":"?CreateSharedHandleInternal@CD3D12Resource@@UEAAJPEBU_SECURITY_ATTRIBUTES@@KPEBGPEAPEAX@Z"}
@@ -19,7 +19,7 @@
 {"/rva":454528,"/size":16,"/vaddr":6442905472,"@id":"DetourTransactionCommit"}
 {"/rva":1108504,"/size":0,"/vaddr":6443559448,"@id":"Feature_AutoSR_2603__private_cppFeatureState"}
 {"/rva":687836,"/size":20,"/vaddr":6443138780,"@id":"Feature_CompatPreallocatedVelocity55922064__private_IsEnabledFallback"}
-{"/rva":937888,"/size":0,"/vaddr":6443388832,"@id":"Feature_CompatPreallocatedVelocity55922065_logged_traits"}
+{"/rva":937896,"/size":0,"/vaddr":6443388840,"@id":"Feature_CompatPreallocatedVelocity55922065_logged_traits"}
 {"/rva":1108536,"/size":0,"/vaddr":6443559480,"@id":"Feature_DXGI_VendorId_Shim__private_cppFeatureState"}
 {"/rva":283756,"/size":132,"/vaddr":6442734700,"@id":"SdbpGetMappedTagData"}
 {"/rva":394112,"/size":256,"/vaddr":6442845056,"@id":"SdbpGetPathAppPatch"}

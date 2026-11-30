@@ -5,9 +5,9 @@
 {"/rva":747372,"/size":36,"/vaddr":6443198316,"@id":"??$_Emplace_back@V?$unique_ptr@XUvirtualalloc_deleter@wil@@@wistd@@@?$_Uninitialized_backout_al@V?$allocator@V?$unique_ptr@XUvirtualalloc_deleter@wil@@@wistd@@@std@@@std@@QEAAX$$QEAV?$unique_ptr@XUvirtualalloc_deleter@wil@@@wistd@@@Z"}
 {"/rva":320096,"/size":0,"/vaddr":6442771040,"@id":"??1?$CComPtr@UID3D12DebugDeviceInternal@@@ATL@@QEAA@XZ"}
 {"/rva":504976,"/size":80,"/vaddr":6442955920,"@id":"??1CSourceBitsExistingDXGISurface@@UEAA@XZ"}
-{"/rva":935888,"/size":0,"/vaddr":6443386832,"@id":"??_C@_0CG@JELBPBFJ@Failed?5to?5get?5MATCHING_TEXT?5fil@"}
+{"/rva":935968,"/size":0,"/vaddr":6443386912,"@id":"??_C@_0CG@JELBPBFJ@Failed?5to?5get?5MATCHING_TEXT?5fil@"}
 {"/rva":967584,"/size":0,"/vaddr":6443418528,"@id":"??_C@_0EP@GMBLPIJH@Invalid?5source?5size?5settings?5?$HL?5@"}
-{"/rva":929776,"/size":0,"/vaddr":6443380720,"@id":"??_C@_0P@BCNEKGGO@ASTC_5X5_FLOAT@"}
+{"/rva":929840,"/size":0,"/vaddr":6443380784,"@id":"??_C@_0P@BCNEKGGO@ASTC_5X5_FLOAT@"}
 {"/rva":919272,"/size":0,"/vaddr":6443370216,"@id":"??_C@_17CLBJPDGM@?$AA?5?$AA?7?$AA?6@"}
 {"/rva":908200,"/size":0,"/vaddr":6443359144,"@id":"??_C@_1DK@HCMCPNCD@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAd?$AAw?$AAm?$AAa@"}
 {"/rva":351152,"/size":32,"/vaddr":6442802096,"@id":"?AddRef@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@UEAAKXZ"}
@@ -21,7 +21,7 @@
 {"/rva":265216,"/size":388,"/vaddr":6442716160,"@id":"?TransitionBackBuffer0ForProtection@CDXGISwapChain@@QEAAJXZ"}
 {"/rva":331192,"/size":80,"/vaddr":6442782136,"@id":"?_Lrotate@?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBU_LUID@@H@std@@@std@@@std@@QEAAXPEAU?$_Tree_node@U?$pair@$$CBU_LUID@@H@std@@PEAX@2@@Z"}
 {"/rva":1108272,"/size":0,"/vaddr":6443559216,"@id":"?g_pfnRtlNtStatusToDosErrorNoTeb@details@wil@@3P6AKJ@_EEA"}
-{"/rva":937888,"/size":0,"/vaddr":6443388832,"@id":"Feature_CompatPreallocatedVelocity55922060_logged_traits"}
+{"/rva":937896,"/size":0,"/vaddr":6443388840,"@id":"Feature_CompatPreallocatedVelocity55922060_logged_traits"}
 {"/rva":1075448,"/size":0,"/vaddr":6443526392,"@id":"Feature_DisplayBugBundle_2507__descriptor"}
 {"/rva":890456,"/size":0,"/vaddr":6443341400,"@id":"GUID_DISPLAY_DEVICE_ARRIVAL"}
 {"/rva":903392,"/size":0,"/vaddr":6443354336,"@id":"_GUID_3d585d5a_bd4a_489e_b1f4_3dbcb6452ffb"}

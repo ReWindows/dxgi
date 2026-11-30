@@ -8,7 +8,7 @@
 {"/rva":900192,"/size":0,"/vaddr":6443351136,"@id":"??_C@_0CJ@KHNLDFLN@D3DKMTSignalSynchronizationObje@"}
 {"/rva":993088,"/size":0,"/vaddr":6443444032,"@id":"??_C@_0CK@CHCIOBLK@AslpFileGetChecksumAttributes?5f@"}
 {"/rva":992944,"/size":0,"/vaddr":6443443888,"@id":"??_C@_0CP@DAOJOCEB@AslpFileGetFileKindDetailAttrib@"}
-{"/rva":989344,"/size":0,"/vaddr":6443440288,"@id":"??_C@_0EC@GIBODBFB@AslpPathWildcardAllocMatchNode?5@"}
+{"/rva":989328,"/size":0,"/vaddr":6443440272,"@id":"??_C@_0EC@GIBODBFB@AslpPathWildcardAllocMatchNode?5@"}
 {"/rva":905032,"/size":0,"/vaddr":6443355976,"@id":"??_C@_0O@BKMDNGIM@WilStaging_02@"}
 {"/rva":600792,"/size":308,"/vaddr":6443051736,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_DisplayBugBundle_2511@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
 {"/rva":21088,"/size":484,"/vaddr":6442472032,"@id":"?GetContainedOutputHwnd@@YAJPEAUHWND__@@AEBV?$CComPtr@VCDXGIFactory@@@ATL@@PEAVCDXGIAdapter@@PEAPEAUIDXGIOutput@@@Z"}

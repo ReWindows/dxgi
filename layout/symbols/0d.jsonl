@@ -14,7 +14,7 @@
 {"/rva":996392,"/size":0,"/vaddr":6443447336,"@id":"??_C@_0BM@MCOOAJNA@AslpFileGet16BitDescription@"}
 {"/rva":995376,"/size":0,"/vaddr":6443446320,"@id":"??_C@_0CE@OAAMAOIJ@AslpFileMakeStringVersionAttrib@"}
 {"/rva":940720,"/size":0,"/vaddr":6443391664,"@id":"??_C@_0CK@IMGMBCDN@Magic?5does?5not?5match?5a?5valid?5va@"}
-{"/rva":921536,"/size":0,"/vaddr":6443372480,"@id":"??_C@_1BI@IDAOOPDH@?$AAc?$AAo?$AAm?$AAb?$AAa?$AAs?$AAe?$AA?4?$AAd?$AAl?$AAl@"}
+{"/rva":921512,"/size":0,"/vaddr":6443372456,"@id":"??_C@_1BI@IDAOOPDH@?$AAc?$AAo?$AAm?$AAb?$AAa?$AAs?$AAe?$AA?4?$AAd?$AAl?$AAl@"}
 {"/rva":487088,"/size":32,"/vaddr":6442938032,"@id":"?AddRef@?$CComObject@VCDXGIOutput@@@ATL@@WIA@EAAKXZ"}
 {"/rva":355552,"/size":24,"/vaddr":6442806496,"@id":"?DisplayConfigGetDeviceInfo@CDXGKernelEnumeration@@UEAAJPEAUDISPLAYCONFIG_DEVICE_INFO_HEADER@@@Z"}
 {"/rva":510292,"/size":308,"/vaddr":6442961236,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_ValLabTest@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}

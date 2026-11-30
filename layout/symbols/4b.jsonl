@@ -1,7 +1,7 @@
 {"/rva":523576,"/size":44,"/vaddr":6442974520,"@id":"??$ReportFailure_Base@$0A@$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"}
 {"/rva":392088,"/size":244,"/vaddr":6442843032,"@id":"??$ReportFailure_Return@$00@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"}
 {"/rva":163736,"/size":60,"/vaddr":6442614680,"@id":"??$_Destroy_range@V?$allocator@USAdapterDesc@@@std@@@std@@YAXPEAUSAdapterDesc@@QEAU1@AEAV?$allocator@USAdapterDesc@@@0@@Z"}
-{"/rva":921376,"/size":0,"/vaddr":6443372320,"@id":"??$guid_v@UIDisplayMuxAppPreferenceFactory2@Internal@Display@Devices@Windows@winrt@@@impl@winrt@@3Uguid@2@B"}
+{"/rva":921368,"/size":0,"/vaddr":6443372312,"@id":"??$guid_v@UIDisplayMuxAppPreferenceFactory2@Internal@Display@Devices@Windows@winrt@@@impl@winrt@@3Uguid@2@B"}
 {"/rva":337412,"/size":48,"/vaddr":6442788356,"@id":"??0?$CComPtrBase@VCDXGIOutput@@@ATL@@IEAA@PEAVCDXGIOutput@@@Z"}
 {"/rva":367516,"/size":276,"/vaddr":6442818460,"@id":"??0CETWEvent_IDXGIOutput_GetDisplayModeList@@QEAA@PEAXW4DXGI_FORMAT@@IPEBIPEBUDXGI_MODE_DESC@@@Z"}
 {"/rva":320096,"/size":0,"/vaddr":6442771040,"@id":"??1?$CComPtr@UID3D11Fence@@@ATL@@QEAA@XZ"}
@@ -11,7 +11,7 @@
 {"/rva":427044,"/size":0,"/vaddr":6442877988,"@id":"??1?$unique_refcntptr@UID3D11InputLayout@@$0A@@@QEAA@XZ"}
 {"/rva":897440,"/size":0,"/vaddr":6443348384,"@id":"??_C@_0BA@MLBCOPLJ@SdbpReadTagData@"}
 {"/rva":902080,"/size":0,"/vaddr":6443353024,"@id":"??_C@_0BD@MPBBEOLM@D3DKMTShareObjects@"}
-{"/rva":929896,"/size":0,"/vaddr":6443380840,"@id":"??_C@_0P@NIOINOK@ASTC_6X6_UNORM@"}
+{"/rva":929960,"/size":0,"/vaddr":6443380904,"@id":"??_C@_0P@NIOINOK@ASTC_6X6_UNORM@"}
 {"/rva":995128,"/size":0,"/vaddr":6443446072,"@id":"??_C@_1BK@OCJLMIBB@?$AAI?$AAn?$AAt?$AAe?$AAr?$AAn?$AAa?$AAl?$AAN?$AAa?$AAm?$AAe@"}
 {"/rva":368728,"/size":292,"/vaddr":6442819672,"@id":"?CreatePresentLimitSemaphore@@YAJPEAPEAX@Z"}
 {"/rva":115220,"/size":460,"/vaddr":6442566164,"@id":"?DetachDetours@@YAJAEBV?$vector@W4DXGI_DETOUR_CALL_ID@@V?$allocator@W4DXGI_DETOUR_CALL_ID@@@std@@@std@@@Z"}

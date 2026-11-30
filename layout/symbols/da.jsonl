@@ -6,7 +6,7 @@
 {"/rva":867800,"/size":0,"/vaddr":6443318744,"@id":"??_7?$CComObject@VCDXGIAdapter@@@ATL@@6BIDXGIAdapterDWM@@@"}
 {"/rva":996904,"/size":0,"/vaddr":6443447848,"@id":"??_C@_0BE@CENIDAKN@AslpFileGetChecksum@"}
 {"/rva":969040,"/size":0,"/vaddr":6443419984,"@id":"??_C@_0BH@CFACNGCL@DSRExAllocateDeviceMem@"}
-{"/rva":937648,"/size":0,"/vaddr":6443388592,"@id":"??_C@_1CO@KPOKBNLL@?$AAC?$AAa?$AAp?$AAa?$AAb?$AAi?$AAl?$AAi?$AAt?$AAy?$AAA?$AAl?$AAw?$AAa?$AAy@"}
+{"/rva":937576,"/size":0,"/vaddr":6443388520,"@id":"??_C@_1CO@KPOKBNLL@?$AAC?$AAa?$AAp?$AAa?$AAb?$AAi?$AAl?$AAi?$AAt?$AAy?$AAA?$AAl?$AAw?$AAa?$AAy@"}
 {"/rva":389776,"/size":68,"/vaddr":6442840720,"@id":"?CreateSharedHandle@CD3D12Fence@@UEAAJPEBU_SECURITY_ATTRIBUTES@@KPEBGPEAPEAX@Z"}
 {"/rva":426948,"/size":0,"/vaddr":6442877892,"@id":"?InternalRelease@?$ComPtr@UICompositionTargetHostPartner@Composition@UI@Windows@@@WRL@Microsoft@@IEAAKXZ"}
 {"/rva":426948,"/size":0,"/vaddr":6442877892,"@id":"?InternalRelease@?$ComPtr@UIContainerVisual@Composition@UI@Windows@@@WRL@Microsoft@@IEAAKXZ"}

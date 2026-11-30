@@ -1,14 +1,14 @@
 {"/procedure_size":145,"/rva":301676,"/size":145,"/vaddr":6442752620,"@id":"<lambda_f93aa6c630286660b09bacfb3e5cb883>::operator()<long (__cdecl*)(_D3DKMT_QUERYALLOCATIONRESIDENCY const *)>"}
 {"/rva":620676,"/size":260,"/vaddr":6443071620,"@id":"??$process@V?$nvp@AEAV?$vector_nothrow@VStoredFailureInfo@wil@@@tip2@@@tson@@V?$nvp@AEAV?$vector_nothrow@Utest_flag@tip2@@@tip2@@@2@@output_archive@tson@@AEAAX$$QEAV?$nvp@AEAV?$vector_nothrow@VStoredFailureInfo@wil@@@tip2@@@1@$$QEAV?$nvp@AEAV?$vector_nothrow@Utest_flag@tip2@@@tip2@@@1@@Z"}
 {"/rva":389712,"/size":0,"/vaddr":6442840656,"@id":"??1IActivationFactory@Foundation@Windows@winrt@@QEAA@XZ"}
-{"/rva":926336,"/size":0,"/vaddr":6443377280,"@id":"??_C@_07BDLBONAD@metrics@"}
-{"/rva":936496,"/size":0,"/vaddr":6443387440,"@id":"??_C@_0BG@IFOMCLGM@Unknown?5file?5encoding@"}
+{"/rva":926344,"/size":0,"/vaddr":6443377288,"@id":"??_C@_07BDLBONAD@metrics@"}
+{"/rva":936432,"/size":0,"/vaddr":6443387376,"@id":"??_C@_0BG@IFOMCLGM@Unknown?5file?5encoding@"}
 {"/rva":921576,"/size":0,"/vaddr":6443372520,"@id":"??_C@_0BI@CBEEAIL@DllGetActivationFactory@"}
 {"/rva":968416,"/size":0,"/vaddr":6443419360,"@id":"??_C@_0BM@GICOJGDL@?5?5CopyToOutput?50x?$CFp?5?9?$DO?50x?$CFp@"}
 {"/rva":987888,"/size":0,"/vaddr":6443438832,"@id":"??_C@_0BP@FBDBOKFK@AslpEnvResolveVars?5failed?5?$FL?$CFx?$FN@"}
 {"/rva":892784,"/size":0,"/vaddr":6443343728,"@id":"??_C@_0CA@IKEDNEKH@D3DKMTOpenAdapterFromDeviceName@"}
 {"/rva":925640,"/size":0,"/vaddr":6443376584,"@id":"??_C@_0CO@MNOJOKLH@Passthrough?5only?5supported?5for?5@"}
-{"/rva":936704,"/size":0,"/vaddr":6443387648,"@id":"??_C@_17KHHJGCKA@?$AAK?$AAI?$AAR@"}
+{"/rva":936784,"/size":0,"/vaddr":6443387728,"@id":"??_C@_17KHHJGCKA@?$AAK?$AAI?$AAR@"}
 {"/rva":966752,"/size":0,"/vaddr":6443417696,"@id":"??_C@_19HKLPDE@?$AA?4?$AAb?$AAm?$AAp@"}
 {"/rva":351888,"/size":64,"/vaddr":6442802832,"@id":"?AddRef@?$CUseCountedObject@VCD3D12Resource@@@@UEAAKXZ"}
 {"/rva":535816,"/size":56,"/vaddr":6442986760,"@id":"?AddRef@?$root_implements@Upromise_type@?$coroutine_traits@UIAsyncAction@Foundation@Windows@winrt@@PEAU?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@experimental@std@@UIAsyncAction@Foundation@Windows@winrt@@UIAsyncInfo@678@@impl@winrt@@QEAAIXZ"}

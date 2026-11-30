@@ -4,9 +4,9 @@
 {"/rva":530984,"/size":16,"/vaddr":6442981928,"@id":"??0hresult@winrt@@QEAA@H@Z"}
 {"/rva":532648,"/size":60,"/vaddr":6442983592,"@id":"??1?$ScopedDxDbUserSetting@$0BC@UDXDB_APP_STATUS@@@@QEAA@XZ"}
 {"/rva":427044,"/size":0,"/vaddr":6442877988,"@id":"??1?$unique_refcntptr@UID3D11Texture3D@@$0A@@@QEAA@XZ"}
-{"/rva":929672,"/size":0,"/vaddr":6443380616,"@id":"??_C@_0BC@EFHICFOB@ASTC_5X4_TYPELESS@"}
-{"/rva":927592,"/size":0,"/vaddr":6443378536,"@id":"??_C@_0BD@DAHJGJEC@R16G16B16A16_SNORM@"}
-{"/rva":927728,"/size":0,"/vaddr":6443378672,"@id":"??_C@_0BI@DANKEMNP@X32_TYPELESS_G8X24_UINT@"}
+{"/rva":929656,"/size":0,"/vaddr":6443380600,"@id":"??_C@_0BC@EFHICFOB@ASTC_5X4_TYPELESS@"}
+{"/rva":927560,"/size":0,"/vaddr":6443378504,"@id":"??_C@_0BD@DAHJGJEC@R16G16B16A16_SNORM@"}
+{"/rva":927800,"/size":0,"/vaddr":6443378744,"@id":"??_C@_0BI@DANKEMNP@X32_TYPELESS_G8X24_UINT@"}
 {"/rva":938224,"/size":0,"/vaddr":6443389168,"@id":"??_C@_0EN@ELOPGLPH@Attempt?5to?5read?5past?5the?5end?5of@"}
 {"/rva":918176,"/size":0,"/vaddr":6443369120,"@id":"??_C@_1BA@OFHNBEOI@?$AAd?$AAw?$AAm?$AA?4?$AAe?$AAx?$AAe@"}
 {"/rva":751440,"/size":52,"/vaddr":6443202384,"@id":"??_G?$_Ref_count_obj2@VCShaderResourceBuilder@SREffectRenderPassDx12@@@std@@UEAAPEAXI@Z"}

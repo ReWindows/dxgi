@@ -8,7 +8,7 @@
 {"/rva":941800,"/size":0,"/vaddr":6443392744,"@id":"??_C@_0CI@KLEGFALM@AslEnvGetSystem32DirPathBuf?5fai@"}
 {"/rva":994424,"/size":0,"/vaddr":6443445368,"@id":"??_C@_0CO@FENABNDG@Found?5resource?5data?5entry?5out?5o@"}
 {"/rva":924336,"/size":0,"/vaddr":6443375280,"@id":"??_C@_0DP@FLODIKMP@SetColorSpace?5called?5when?5an?5ef@"}
-{"/rva":928344,"/size":0,"/vaddr":6443379288,"@id":"??_C@_0N@EJCDBEHA@R16_TYPELESS@"}
+{"/rva":928328,"/size":0,"/vaddr":6443379272,"@id":"??_C@_0N@EJCDBEHA@R16_TYPELESS@"}
 {"/rva":536756,"/size":60,"/vaddr":6442987700,"@id":"?Attach@?$ComPtr@UIDCompositionVisual@@@WRL@Microsoft@@QEAAXPEAUIDCompositionVisual@@@Z"}
 {"/rva":310512,"/size":116,"/vaddr":6442761456,"@id":"?GetCurrentBackBufferIndex@CDXGISwapChain@@UEAAIXZ"}
 {"/rva":679312,"/size":96,"/vaddr":6443130256,"@id":"?GetDesc@CD3D12Resource@@UEAAJPEAUDXGI_SURFACE_DESC@@@Z"}

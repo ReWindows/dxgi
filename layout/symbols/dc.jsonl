@@ -5,8 +5,8 @@
 {"/rva":740808,"/size":56,"/vaddr":6443191752,"@id":"??1WaitableFence@SREffectRenderPassDx12@@QEAA@XZ"}
 {"/rva":714804,"/size":60,"/vaddr":6443165748,"@id":"??4?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAUwnf_subscription_state_base@details@wil@@P6AXPEAU123@@Z$1?delete_wnf_subscription_state@23@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAU123@PEAU123@$0A@$$T@details@wil@@@details@wil@@@wil@@QEAAAEAV01@$$QEAV01@@Z"}
 {"/rva":589148,"/size":180,"/vaddr":6443040092,"@id":"??R<lambda_5a9d584c5c1711b0b2473a68e2a5f072>@@QEBA@XZ"}
-{"/rva":930784,"/size":0,"/vaddr":6443381728,"@id":"??_C@_0CA@JCNLIN@SAMPLER_FEEDBACK_MIN_MIP_OPAQUE@"}
-{"/rva":944240,"/size":0,"/vaddr":6443395184,"@id":"??_C@_0CE@DGMAGOMO@MicrosoftTelemetryAssertTrigger@"}
+{"/rva":930736,"/size":0,"/vaddr":6443381680,"@id":"??_C@_0CA@JCNLIN@SAMPLER_FEEDBACK_MIN_MIP_OPAQUE@"}
+{"/rva":944248,"/size":0,"/vaddr":6443395192,"@id":"??_C@_0CE@DGMAGOMO@MicrosoftTelemetryAssertTrigger@"}
 {"/rva":1103488,"/size":0,"/vaddr":6443554432,"@id":"??_R0?AUhresult_access_denied@winrt@@@8"}
 {"/rva":489376,"/size":32,"/vaddr":6442940320,"@id":"?QueryInterface@?$CComObject@VCDXGIOutput@@@ATL@@WII@EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":639136,"/size":32,"/vaddr":6443090080,"@id":"?UCEstablishCyclicReferences@CPublicUseCountWatcher@@UEAAXXZ"}
@@ -17,7 +17,7 @@
 {"/rva":1108768,"/size":0,"/vaddr":6443559712,"@id":"?winrt_to_hresult_handler@@3P6AHPEAX@_EEA"}
 {"/rva":1119912,"/size":0,"/vaddr":6443570856,"@id":"Feature_CompatPreallocatedVelocity55922055__private_reporting"}
 {"/rva":1076160,"/size":0,"/vaddr":6443527104,"@id":"Feature_CompatPreallocatedVelocity55922067__private_descriptor"}
-{"/rva":937888,"/size":0,"/vaddr":6443388832,"@id":"Feature_CompatPreallocatedVelocity55922067_logged_traits"}
+{"/rva":937896,"/size":0,"/vaddr":6443388840,"@id":"Feature_CompatPreallocatedVelocity55922067_logged_traits"}
 {"/rva":1120032,"/size":0,"/vaddr":6443570976,"@id":"Feature_TestConfVar__private_reporting"}
 {"/rva":895232,"/size":0,"/vaddr":6443346176,"@id":"IDXGISwapChainPartner_SetColorSpace_Stop"}
 {"/procedure_size":101,"/rva":798920,"/size":101,"/vaddr":6443249864,"@id":"RtlUnicodeStringValidateDestWorker"}

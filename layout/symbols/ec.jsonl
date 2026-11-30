@@ -3,7 +3,7 @@
 {"/rva":587852,"/size":36,"/vaddr":6443038796,"@id":"??1?$_Alloc_construct_ptr@V?$allocator@U?$_List_node@U?$pair@$$CB_KUapartment_variable_storage@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@@std@@PEAX@std@@@std@@@std@@QEAA@XZ"}
 {"/rva":340756,"/size":32,"/vaddr":6442791700,"@id":"??1LockOwnerLock@@QEAA@XZ"}
 {"/rva":980200,"/size":0,"/vaddr":6443431144,"@id":"??_C@_0BA@CIHHHNOK@D3D12SDKVersion@"}
-{"/rva":934432,"/size":0,"/vaddr":6443385376,"@id":"??_C@_0BF@JOEMLKFM@ShimExceptionHandler@"}
+{"/rva":934544,"/size":0,"/vaddr":6443385488,"@id":"??_C@_0BF@JOEMLKFM@ShimExceptionHandler@"}
 {"/rva":893696,"/size":0,"/vaddr":6443344640,"@id":"??_C@_0BKF@JJCHIOL@DXGI_SWAP_CHAIN_DESC?$HL?5SwapChain@"}
 {"/rva":993232,"/size":0,"/vaddr":6443444176,"@id":"??_C@_0BN@FFFIIJNI@AslpFileGetVersionAttributes@"}
 {"/rva":391808,"/size":192,"/vaddr":6442842752,"@id":"?CreateFence@CD3D12Device@@UEAAJ_KIPEAPEAUIDXGIFenceInternal@@@Z"}

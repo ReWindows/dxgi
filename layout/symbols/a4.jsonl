@@ -9,12 +9,12 @@
 {"/rva":737752,"/size":24,"/vaddr":6443188696,"@id":"??1?$pair@KV?$function@$$A6AXXZ@std@@@std@@QEAA@XZ"}
 {"/rva":389712,"/size":0,"/vaddr":6442840656,"@id":"??1IDisplayMuxAppPreferenceFactory2@Internal@Display@Devices@Windows@winrt@@QEAA@XZ"}
 {"/rva":533732,"/size":0,"/vaddr":6442984676,"@id":"??1hresult_changed_state@winrt@@QEAA@XZ"}
-{"/rva":927328,"/size":0,"/vaddr":6443378272,"@id":"??_C@_0BG@CMFJKBCJ@R32G32B32A32_TYPELESS@"}
+{"/rva":927312,"/size":0,"/vaddr":6443378256,"@id":"??_C@_0BG@CMFJKBCJ@R32G32B32A32_TYPELESS@"}
 {"/rva":900944,"/size":0,"/vaddr":6443351888,"@id":"??_C@_0BO@KEICCEKA@D3DKMTConfigureSharedResource@"}
 {"/rva":967664,"/size":0,"/vaddr":6443418608,"@id":"??_C@_0DB@ILLMLLDK@Failed?5to?5load?5the?5extension?5DL@"}
 {"/rva":993960,"/size":0,"/vaddr":6443444904,"@id":"??_C@_0DC@KHINOBN@Exception?5retrieving?5version?5bl@"}
 {"/rva":920632,"/size":0,"/vaddr":6443371576,"@id":"??_C@_0DP@FJCBNDAH@onecore?2internal?2sdk?2inc?2wil?2op@"}
-{"/rva":929816,"/size":0,"/vaddr":6443380760,"@id":"??_C@_0P@IDABIKAJ@ASTC_6X5_UNORM@"}
+{"/rva":929880,"/size":0,"/vaddr":6443380824,"@id":"??_C@_0P@IDABIKAJ@ASTC_6X5_UNORM@"}
 {"/rva":913936,"/size":0,"/vaddr":6443364880,"@id":"??_C@_1DC@MFHOKFOG@?$AA?$CF?$AAh?$AAs?$AA?$CI?$AA?$CF?$AAd?$AA?$CJ?$AA?5?$AAt?$AAi?$AAd?$AA?$CI?$AA?$CF?$AAx?$AA?$CJ@"}
 {"/rva":908784,"/size":0,"/vaddr":6443359728,"@id":"??_C@_1EA@GKKENJKN@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAg?$AAd?$AAi?$AA?9@"}
 {"/rva":590736,"/size":0,"/vaddr":6443041680,"@id":"??_E?$heap_implements@UApartmentObserver@?1??ensure_current_apartment_variables@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@QEAAPEAUapartment_variable_storage@345@XZ@@impl@winrt@@UEAAPEAXI@Z"}

@@ -36,7 +36,7 @@
 {"/rva":1109128,"/size":0,"/vaddr":6443560072,"@id":"?winrt_throw_hresult_handler@@3P6AXIPEBD0PEAXUhresult@winrt@@@_EEA"}
 {"/rva":452368,"/size":1040,"/vaddr":6442903312,"@id":"DetourAttachEx"}
 {"/rva":911944,"/size":0,"/vaddr":6443362888,"@id":"FOLDERID_Pictures"}
-{"/rva":937888,"/size":0,"/vaddr":6443388832,"@id":"Feature_CompatPreallocatedVelocity55922063_logged_traits"}
+{"/rva":937896,"/size":0,"/vaddr":6443388840,"@id":"Feature_CompatPreallocatedVelocity55922063_logged_traits"}
 {"/rva":1073200,"/size":0,"/vaddr":6443524144,"@id":"_TI2?AUhresult_access_denied@winrt@@"}
 {"/rva":1165000,"/size":0,"/vaddr":6443615944,"@id":"__imp_EnumDisplayMonitors"}
 {"/rva":881088,"/size":0,"/vaddr":6443332032,"@id":"__imp__o_wcstombs_s"}

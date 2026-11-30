@@ -7,13 +7,13 @@
 {"/rva":174456,"/size":208,"/vaddr":6442625400,"@id":"??0CDXGIOutput@@QEAA@XZ"}
 {"/rva":383000,"/size":0,"/vaddr":6442833944,"@id":"??1?$CComPtr@UID3D11Device5@@@ATL@@QEAA@XZ"}
 {"/rva":22340,"/size":0,"/vaddr":6442473284,"@id":"??1?$CComPtrBase@UID3D12Resource@@@ATL@@QEAA@XZ"}
-{"/rva":930432,"/size":0,"/vaddr":6443381376,"@id":"??_C@_0BF@LOGAEFDI@ASTC_10X8_UNORM_SRGB@"}
+{"/rva":930416,"/size":0,"/vaddr":6443381360,"@id":"??_C@_0BF@LOGAEFDI@ASTC_10X8_UNORM_SRGB@"}
 {"/rva":914976,"/size":0,"/vaddr":6443365920,"@id":"??_C@_0BK@KCCCKDGG@IsInternalTopology?5failed@"}
-{"/rva":933544,"/size":0,"/vaddr":6443384488,"@id":"??_C@_0BN@HINDECJ@SdbpGetBinaryRuntimePlatform@"}
+{"/rva":933448,"/size":0,"/vaddr":6443384392,"@id":"??_C@_0BN@HINDECJ@SdbpGetBinaryRuntimePlatform@"}
 {"/rva":890568,"/size":0,"/vaddr":6443341512,"@id":"??_C@_0BN@OEIKNGKM@OsThunkDDIGetDisplayModeList@"}
 {"/rva":942360,"/size":0,"/vaddr":6443393304,"@id":"??_C@_0BP@KPCJCHPL@AslStringDuplicate?5failed?5?$FL?$CFx?$FN@"}
 {"/rva":914344,"/size":0,"/vaddr":6443365288,"@id":"??_C@_0CH@HELKHJEI@onecore?2internal?2sdk?2inc?2wil?1St@"}
-{"/rva":935360,"/size":0,"/vaddr":6443386304,"@id":"??_C@_1CM@EHGFELKK@?$AAd?$AAb?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AAD?$AAe?$AAf?$AAa?$AAu@"}
+{"/rva":935304,"/size":0,"/vaddr":6443386248,"@id":"??_C@_1CM@EHGFELKK@?$AAd?$AAb?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AAD?$AAe?$AAf?$AAa?$AAu@"}
 {"/rva":741024,"/size":64,"/vaddr":6443191968,"@id":"??_GCSREffectImpl@@UEAAPEAXI@Z"}
 {"/rva":535816,"/size":0,"/vaddr":6442986760,"@id":"?AddRef@?$root_implements@UApartmentObserver@?1??ensure_current_apartment_variables@?$apartment_variable_base@$00Uapartment_variable_platform@wil@@@details@wil@@QEAAPEAUapartment_variable_storage@345@XZ@UIApartmentShutdown@@@impl@winrt@@QEAAIXZ"}
 {"/rva":457072,"/size":80,"/vaddr":6442908016,"@id":"?CopyBytesSegment@CDetourDis@@IEAAPEAEPEBUCOPYENTRY@1@PEAE1@Z"}

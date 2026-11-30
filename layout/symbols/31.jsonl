@@ -17,7 +17,7 @@
 {"/rva":899776,"/size":0,"/vaddr":6443350720,"@id":"??_C@_0BM@HDDGNAAE@D3DKMTGetAllocationPriority@"}
 {"/rva":902040,"/size":0,"/vaddr":6443352984,"@id":"??_C@_0CB@CLBOFFJO@D3DKMTOpenSyncObjectFromNtHandl@"}
 {"/rva":915552,"/size":0,"/vaddr":6443366496,"@id":"??_C@_0CH@DOEBJMDJ@QueryDisplayConfig?5failed?5unexp@"}
-{"/rva":928688,"/size":0,"/vaddr":6443379632,"@id":"??_C@_0P@LANIGNLE@BC2_UNORM_SRGB@"}
+{"/rva":928672,"/size":0,"/vaddr":6443379616,"@id":"??_C@_0P@LANIGNLE@BC2_UNORM_SRGB@"}
 {"/rva":457632,"/size":80,"/vaddr":6442908576,"@id":"?CopyF2@CDetourDis@@IEAAPEAEPEBUCOPYENTRY@1@PEAE1@Z"}
 {"/rva":272536,"/size":676,"/vaddr":6442723480,"@id":"?EnsureChildDeviceInternal@CDXGISwapChain@@QEAAJPEAUIDXGIAdapter@@W4DXGI_INTERNAL_CHILD_DEVICE_TYPE@@@Z"}
 {"/rva":509676,"/size":308,"/vaddr":6442960620,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_UxLabTest@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
