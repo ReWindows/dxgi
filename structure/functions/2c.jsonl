@@ -3,7 +3,7 @@
 {"@id":"?GetDesc@CDXGIOutput@@UEAAJPEAUDXGI_OUTPUT_DWM_DESC@@@Z","symbol_ids":["?GetDesc@CDXGIOutput@@UEAAJPEAUDXGI_OUTPUT_DWM_DESC@@@Z"]}
 {"@id":"?Swap@RawUsageIndex@details_abi@wil@@QEAAXAEAV123@@Z","symbol_ids":["?Swap@RawUsageIndex@details_abi@wil@@QEAAXAEAV123@@Z"]}
 {"@id":"?TakeRef@CDXGIOutput@@QEAAXAEBUSOutputDesc@@PEAVCDXGIAdapter@@@Z","symbol_ids":["?TakeRef@CDXGIOutput@@QEAAXAEBUSOutputDesc@@PEAVCDXGIAdapter@@@Z","CDXGIOutput::TakeRef"]}
-{"@id":"?_FailFastImmediate_Unexpected@in1diag3@details@wil@@YAXXZ","symbol_ids":["?_FailFastImmediate_Unexpected@in1diag3@details@wil@@YAXXZ"]}
+{"@id":"?_FailFastImmediate_Unexpected@in1diag3@details@wil@@YAXXZ","symbol_ids":["?_FailFastImmediate_Unexpected@in1diag3@details@wil@@YAXXZ","?__throw_bad_function_call@wistd@@YAXXZ"]}
 {"@id":"AslGuidToString_UStr","symbol_ids":["AslGuidToString_UStr"]}
 {"@id":"AslRegistryGetUInt32","symbol_ids":["AslRegistryGetUInt32"]}
 {"@id":"SdbpCheckMatchingRegistryValue","symbol_ids":["SdbpCheckMatchingRegistryValue"]}

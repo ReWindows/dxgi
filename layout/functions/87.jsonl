@@ -4,8 +4,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":11028,"/size":74,"@id":"?HRESULTFromNTSTATUS@@YAJJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":18848,"/size":438,"@id":"?RecordJournalImpl@CModule@@QEAAXIPEBD_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":190528,"/size":32,"@id":"?Release@?$CMTUseCountedObject@VCDXGISwapChainApplicationClass@@@@WNI@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":441760,"/size":32,"@id":"?UCDestroy@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@UEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":637096,"/size":208,"@id":"AslHashFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":441792,"/size":32,"@id":"?UCDestroy@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":637224,"/size":208,"@id":"AslHashFree"}
 {"/cfg_edges":[],"/instructions":[],"/rva":173343,"/size":139,"@id":"__imp_load_DwmpUpdateProxyWindowForCapture"}
-{"/cfg_edges":[],"/instructions":[],"/rva":446482,"/size":12,"@id":"`<lambda_d254e9632de685c8c421165889285038>::operator()'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":459372,"/size":12,"@id":"`CDXGISwapChain::ExplicitSynch'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":446514,"/size":12,"@id":"`<lambda_d254e9632de685c8c421165889285038>::operator()'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":459404,"/size":12,"@id":"`CDXGISwapChain::ExplicitSynch'::`1'::dtor$0"}

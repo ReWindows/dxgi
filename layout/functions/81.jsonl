@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":428592,"/size":909,"@id":"?DumpObject@CDXGIFactory@@UEAAJPEAUIUnknown@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":400144,"/size":104,"@id":"?GenerateBlockListAdapterString@CDriverBlockList@@AEBAXAEBUSAdapterDesc@@_NPEAG_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":479540,"/size":144,"@id":"?RestoreDesktopMode@CPrepWin32Sentinel@CDXGISwapChain@@AEAAXPEAVCDXGIOutput@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":612736,"/size":72,"@id":"?WaitForAll@CHDRConverterDx11@@UEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":428624,"/size":909,"@id":"?DumpObject@CDXGIFactory@@UEAAJPEAUIUnknown@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":400176,"/size":104,"@id":"?GenerateBlockListAdapterString@CDriverBlockList@@AEBAXAEBUSAdapterDesc@@_NPEAG_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":479572,"/size":144,"@id":"?RestoreDesktopMode@CPrepWin32Sentinel@CDXGISwapChain@@AEAAXPEAVCDXGIOutput@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":612864,"/size":72,"@id":"?WaitForAll@CHDRConverterDx11@@UEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":163990,"/size":12,"@id":"_initterm"}
-{"/cfg_edges":[],"/instructions":[],"/rva":458635,"/size":12,"@id":"`CDXGISwapChain::EnsureChildDeviceInternal'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":458667,"/size":12,"@id":"`CDXGISwapChain::EnsureChildDeviceInternal'::`1'::dtor$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4800,"/size":25,"@id":"`dynamic initializer for 'g_Telemetry''"}

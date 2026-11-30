@@ -5,7 +5,7 @@
 {"@id":"??_E?$CComObject@VCDXGILightweightDevice@@@ATL@@UEAAPEAXI@Z","symbol_ids":["??_E?$CComObject@VCDXGILightweightDevice@@@ATL@@UEAAPEAXI@Z","??_G?$CComObject@VCDXGILightweightDevice@@@ATL@@UEAAPEAXI@Z"]}
 {"@id":"?AcquireBuffer@CDXGISwapChain@@UEAAJPEAUIDXGIResource@@I@Z","symbol_ids":["?AcquireBuffer@CDXGISwapChain@@UEAAJPEAUIDXGIResource@@I@Z","CDXGISwapChain::AcquireBuffer"]}
 {"@id":"?CreateCBSRDescriptor@CRenderPassQuad@RenderPassDx12@@AEAAJXZ","symbol_ids":["?CreateCBSRDescriptor@CRenderPassQuad@RenderPassDx12@@AEAAJXZ"]}
-{"@id":"?FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z","symbol_ids":["?FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z","?_FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z"]}
+{"@id":"?FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z","symbol_ids":["?FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z"]}
 {"@id":"?QueryInterface@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?RtlDllShutdownInProgress@details@wil@@YAEXZ","symbol_ids":["?RtlDllShutdownInProgress@details@wil@@YAEXZ"]}
 {"@id":"?UnregisterHardwareContentProtectionTeardownStatus@CDXGIAdapter@@UEAAXK@Z","symbol_ids":["?UnregisterHardwareContentProtectionTeardownStatus@CDXGIAdapter@@UEAAXK@Z"]}

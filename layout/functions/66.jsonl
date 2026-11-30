@@ -1,21 +1,21 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":340240,"/size":96,"@id":"??$Sample@$0FI@@@YAXPEAEPEAM@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":340288,"/size":96,"@id":"??$Sample@$0FI@@@YAXPEAEPEAM@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":59908,"/size":186,"@id":"??1?$CDXGIObjectImpl@VCComMultiThreadModelDxgi@@UIDXGIFactory7@@@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":394256,"/size":40,"@id":"??1DCompositionSprite@CLazyModule@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":394288,"/size":40,"@id":"??1DCompositionSprite@CLazyModule@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":162588,"/size":132,"@id":"??__C@YAXPEAX0_K1P6AX00@ZP6AX0@Z@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":448912,"/size":1680,"@id":"?CheckMultiplaneOverlaySupportInternal@CDXGISwapChain@@QEAAJPEAUIDXGIDeviceInternal3@@IPEBUDXGI_CHECK_MULTIPLANEOVERLAYSUPPORT_PLANE_INFO@@PEAH22@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":448944,"/size":1680,"@id":"?CheckMultiplaneOverlaySupportInternal@CDXGISwapChain@@QEAAJPEAUIDXGIDeviceInternal3@@IPEBUDXGI_CHECK_MULTIPLANEOVERLAYSUPPORT_PLANE_INFO@@PEAH22@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":188112,"/size":32,"@id":"?GetPrivateData@CDXGISwapChain@@WKI@EAAJAEBU_GUID@@PEAIPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":106800,"/size":32,"@id":"?IsRemoteXddmOutput@CDXGIOutput@@QEAA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":333604,"/size":156,"@id":"?NumOutputs@CDXGIAdapter@@QEAAII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":333652,"/size":156,"@id":"?NumOutputs@CDXGIAdapter@@QEAAII@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":190112,"/size":32,"@id":"?Release@?$CMTUseCountedObject@V?$CDXGISwapChainDWMClass@VCDXGISwapChainDWMLegacy@@@@@@WNA@EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":314328,"/size":44,"@id":"?ResultStringSize@details@wil@@YA_KPEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":603144,"/size":116,"@id":"?_Change_array@?$vector@V?$CComPtr@UID3D12DescriptorHeap@@@ATL@@V?$allocator@V?$CComPtr@UID3D12DescriptorHeap@@@ATL@@@std@@@std@@AEAAXQEAV?$CComPtr@UID3D12DescriptorHeap@@@ATL@@_K1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":388448,"/size":200,"@id":"McTemplateU0pqqqqqq_EtwEventWriteTransfer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":492692,"/size":552,"@id":"McTemplateU0pquuPR3ppqqqqtxPR3pxuuqtqq_EtwEventWriteTransfer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":529596,"/size":84,"@id":"ScopeExit<<lambda_cb495fc412b160a1037eb8bc6b3a731b> >::~ScopeExit<<lambda_cb495fc412b160a1037eb8bc6b3a731b> >"}
+{"/cfg_edges":[],"/instructions":[],"/rva":603284,"/size":116,"@id":"?_Change_array@?$vector@V?$CComPtr@UID3D12DescriptorHeap@@@ATL@@V?$allocator@V?$CComPtr@UID3D12DescriptorHeap@@@ATL@@@std@@@std@@AEAAXQEAV?$CComPtr@UID3D12DescriptorHeap@@@ATL@@_K1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":388492,"/size":200,"@id":"McTemplateU0pqqqqqq_EtwEventWriteTransfer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":492724,"/size":552,"@id":"McTemplateU0pquuPR3ppqqqqtxPR3pxuuqtqq_EtwEventWriteTransfer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":529628,"/size":84,"@id":"ScopeExit<<lambda_cb495fc412b160a1037eb8bc6b3a731b> >::~ScopeExit<<lambda_cb495fc412b160a1037eb8bc6b3a731b> >"}
 {"/cfg_edges":[],"/instructions":[],"/rva":165650,"/size":139,"@id":"__imp_load_EnumDisplayDevicesW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":163400,"/size":16,"@id":"__scrt_get_dyn_tls_init_callback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":196608,"/size":12,"@id":"`ATL::CComObject<CDXGIAdapter>::CreateInstance'::`1'::dtor$3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":537538,"/size":12,"@id":"`CD3D12Device::GetCaps'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":447807,"/size":12,"@id":"`CDXGISwapChain::AddUseBuffer'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":537570,"/size":12,"@id":"`CD3D12Device::GetCaps'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":447839,"/size":12,"@id":"`CDXGISwapChain::AddUseBuffer'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":200522,"/size":30,"@id":"`CDXGISwapChain::CPrepWin32Sentinel::~CPrepWin32Sentinel'::`1'::catch$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":194025,"/size":12,"@id":"`std::_Hash<std::_Umap_traits<SGuid,CPrivateData,std::_Uhash_compare<SGuid,std::hash<SGuid>,std::equal_to<SGuid> >,std::allocator<std::pair<SGuid const ,CPrivateData> >,0> >::emplace<std::pair<_GUID,CPrivateData> >'::`1'::dtor$1"}

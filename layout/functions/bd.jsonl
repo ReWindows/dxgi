@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":345832,"/size":224,"@id":"??$StretchScanline@$0FI@$09@@YAXPEAEII0II@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":354752,"/size":92,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0MAAAAAAN@@@V?$Valid@$0MABOADAE@@@V?$Valid@$0MABOADDD@@@V?$Valid@$0MAAAACLG@@@V?$Valid@$0MABOAAAC@@@V?$Valid@$0MABOADEB@@@VNoOp@@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@@@@@YAII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":605496,"/size":68,"@id":"??4?$unique_refcntptr@UID3D11Query@@$0A@@@QEAAPEAUID3D11Query@@AEAV?$CComPtr@UID3D11Query@@@ATL@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":345880,"/size":224,"@id":"??$StretchScanline@$0FI@$09@@YAXPEAEII0II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":354800,"/size":92,"@id":"??$dxgi_check@V?$DXGIContract@V?$Valid@$0A@@@V?$Valid@$0MAAAAAAN@@@V?$Valid@$0MABOADAE@@@V?$Valid@$0MABOADDD@@@V?$Valid@$0MAAAACLG@@@V?$Valid@$0MABOAAAC@@@V?$Valid@$0MABOADEB@@@VNoOp@@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@V8@@@@@YAII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":605624,"/size":68,"@id":"??4?$unique_refcntptr@UID3D11Query@@$0A@@@QEAAPEAUID3D11Query@@AEAV?$CComPtr@UID3D11Query@@@ATL@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":133184,"/size":16,"@id":"?CreateSubresourceSurface@CD3D12Resource@@UEAAJIPEAPEAUIDXGISurface2@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8876,"/size":84,"@id":"?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAXPEAU_TP_TIMER@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":401884,"/size":116,"@id":"?IdempotentInitialze@GPMHelper@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":514576,"/size":320,"@id":"?UCQueryInterface@CDXGIIndirectSwapChain@@UEAAJKAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":636380,"/size":224,"@id":"RtlFileMapInitializeByNtPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":401916,"/size":116,"@id":"?IdempotentInitialze@GPMHelper@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514608,"/size":320,"@id":"?UCQueryInterface@CDXGIIndirectSwapChain@@UEAAJKAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":636508,"/size":224,"@id":"RtlFileMapInitializeByNtPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":199032,"/size":19,"@id":"`CDXGISwapChain::CDXGISwapChain'::`1'::dtor$15"}
-{"/cfg_edges":[],"/instructions":[],"/rva":445100,"/size":34,"@id":"`CDXGISwapChain::SetColorSpace'::`2'::SAPIETWHelper::~SAPIETWHelper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":445132,"/size":34,"@id":"`CDXGISwapChain::SetColorSpace'::`2'::SAPIETWHelper::~SAPIETWHelper"}

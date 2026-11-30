@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":338000,"/size":16,"@id":"??$CopyDMF@$00@@YAXAEAVCDXGIModeDesc@@AEBV0@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":390008,"/size":267,"@id":"??$_Emplace_reallocate@AEBQEAVCDXGISwapChain@@@?$vector@PEAVCDXGISwapChain@@V?$allocator@PEAVCDXGISwapChain@@@std@@@std@@QEAAPEAPEAVCDXGISwapChain@@QEAPEAV2@AEBQEAV2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":373632,"/size":48,"@id":"?GetDesc1@CDXGIHMDEmulatedOutput@@UEAAJPEAUDXGI_OUTPUT_DESC1@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":435296,"/size":240,"@id":"?GetOutputFromWindow@CDXGIFactory@@QEAAPEAVCDXGIOutput@@PEAUHWND__@@AEAV?$list@PEAVCDXGIOutput@@V?$allocator@PEAVCDXGIOutput@@@std@@@std@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":338048,"/size":16,"@id":"??$CopyDMF@$00@@YAXAEAVCDXGIModeDesc@@AEBV0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":390040,"/size":267,"@id":"??$_Emplace_reallocate@AEBQEAVCDXGISwapChain@@@?$vector@PEAVCDXGISwapChain@@V?$allocator@PEAVCDXGISwapChain@@@std@@@std@@QEAAPEAPEAVCDXGISwapChain@@QEAPEAV2@AEBQEAV2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":373680,"/size":48,"@id":"?GetDesc1@CDXGIHMDEmulatedOutput@@UEAAJPEAUDXGI_OUTPUT_DESC1@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":435328,"/size":240,"@id":"?GetOutputFromWindow@CDXGIFactory@@QEAAPEAVCDXGIOutput@@PEAUHWND__@@AEAV?$list@PEAVCDXGIOutput@@V?$allocator@PEAVCDXGIOutput@@@std@@@std@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":191552,"/size":32,"@id":"?Release@?$CDelegatingUseCountedObject@VCD3D12Resource@@@@WBA@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":411080,"/size":144,"@id":"?WindowedSwapEffectUpgradeWriteApplicableFlag@CModule@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":490684,"/size":72,"@id":"?__private_GetVariant@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_CrossAdapterScanOut@@@details@wil@@QEAA?AW4Variant_DXGI_CrossAdapterScanOut@@W4VariantReportingKind@3@_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":411112,"/size":144,"@id":"?WindowedSwapEffectUpgradeWriteApplicableFlag@CModule@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":490716,"/size":72,"@id":"?__private_GetVariant@?$FeatureImpl@U__WilFeatureTraits_Feature_DXGI_CrossAdapterScanOut@@@details@wil@@QEAA?AW4Variant_DXGI_CrossAdapterScanOut@@W4VariantReportingKind@3@_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":170382,"/size":139,"@id":"__imp_load_D3DKMTGetMultiPlaneOverlayCaps"}
 {"/cfg_edges":[],"/instructions":[],"/rva":212023,"/size":12,"@id":"`CDXGIFactory::ApplicationPresentationModeImpl'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":197760,"/size":48,"@id":"`CDXGISwapChain::PresentImplCore'::`1'::dtor$4"}

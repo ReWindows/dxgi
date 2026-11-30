@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":516900,"/size":284,"@id":"??$Write@U?$_tlgWrapperByVal@$03@@U?$_tlgWrapperByVal@$00@@U1@U1@U1@U_tlgWrapperPtrSize@@U3@U3@U3@U3@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EtwEventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$03@@AEBU?$_tlgWrapperByVal@$00@@333AEBU_tlgWrapperPtrSize@@5555@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":516932,"/size":284,"@id":"??$Write@U?$_tlgWrapperByVal@$03@@U?$_tlgWrapperByVal@$00@@U1@U1@U1@U_tlgWrapperPtrSize@@U3@U3@U3@U3@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EtwEventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$03@@AEBU?$_tlgWrapperByVal@$00@@333AEBU_tlgWrapperPtrSize@@5555@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":122448,"/size":68,"@id":"??0CDestructionNotifier@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":360368,"/size":64,"@id":"??_ECSourceBitsDIBSection@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":360416,"/size":64,"@id":"??_ECSourceBitsDIBSection@@UEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":131984,"/size":32,"@id":"?AddRef@?$CDXGIIUnknownNotifier@VCDXGISwapChain@@VCDXGIFactory@@@@UEAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":175324,"/size":16,"@id":"?RecordJournal@@YAXIPEBD_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":441960,"/size":136,"@id":"?_Change_array@?$vector@UGpuPreferenceAdapterInfo@@V?$allocator@UGpuPreferenceAdapterInfo@@@std@@@std@@AEAAXQEAUGpuPreferenceAdapterInfo@@_K1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":649596,"/size":152,"@id":"RtlDownlevelGetNtSystemRoot"}
+{"/cfg_edges":[],"/instructions":[],"/rva":441992,"/size":136,"@id":"?_Change_array@?$vector@UGpuPreferenceAdapterInfo@@V?$allocator@UGpuPreferenceAdapterInfo@@@std@@@std@@AEAAXQEAUGpuPreferenceAdapterInfo@@_K1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":649724,"/size":152,"@id":"RtlDownlevelGetNtSystemRoot"}
 {"/cfg_edges":[],"/instructions":[],"/rva":163144,"/size":180,"@id":"__security_init_cookie"}

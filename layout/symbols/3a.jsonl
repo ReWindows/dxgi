@@ -1,13 +1,13 @@
 {"/rva":661256,"/size":0,"/vaddr":6443112200,"@id":"??_7?$CComObject@VCDXGIAdapter@@@ATL@@6BCLockedFactoryChild@@@"}
 {"/rva":675448,"/size":0,"/vaddr":6443126392,"@id":"??_7?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$Implements@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$ITypedEventHandler@PEAVCompositorController@Core@Composition@UI@Windows@@PEAUIInspectable@@@Foundation@Windows@@VFtmBase@23@@23@@WRL@Microsoft@@6B?$ITypedEventHandler@PEAVCompositorController@Core@Composition@UI@Windows@@PEAUIInspectable@@@Foundation@Windows@@@"}
-{"/rva":712424,"/size":0,"/vaddr":6443163368,"@id":"??_C@_04PIKBGFGC@NV12@"}
+{"/rva":712504,"/size":0,"/vaddr":6443163448,"@id":"??_C@_04PIKBGFGC@NV12@"}
 {"/rva":773104,"/size":0,"/vaddr":6443224048,"@id":"??_C@_0BF@KONLMBL@File?5mapping?5invalid@"}
 {"/rva":734336,"/size":0,"/vaddr":6443185280,"@id":"??_C@_0BK@NAPJEBPJ@D3DKMTOpenAdapterFromLuid@"}
 {"/rva":730336,"/size":0,"/vaddr":6443181280,"@id":"??_C@_0HB@JCFNLBKN@CheckMultiplaneOverlaySupportIn@"}
 {"/rva":153568,"/size":0,"/vaddr":6442604512,"@id":"?EnumOutputs2@CDXGIAdapter@@UEAAJIIPEAPEAUIDXGIOutput@@@Z"}
-{"/rva":489656,"/size":316,"/vaddr":6442940600,"@id":"?UpdateEmulatedFrameStatistics@CDXGISwapChain@@QEAAJPEAUDXGI_FRAME_STATISTICS@@@Z"}
-{"/rva":626028,"/size":128,"/vaddr":6443076972,"@id":"AslRegWildcardFindNext"}
-{"/procedure_size":40,"/rva":643131,"/size":40,"/vaddr":6443094075,"@id":"AslpFileGetNtHeaderAttributes$filt$0"}
+{"/rva":489688,"/size":316,"/vaddr":6442940632,"@id":"?UpdateEmulatedFrameStatistics@CDXGISwapChain@@QEAAJPEAUDXGI_FRAME_STATISTICS@@@Z"}
+{"/rva":626156,"/size":128,"/vaddr":6443077100,"@id":"AslRegWildcardFindNext"}
+{"/procedure_size":40,"/rva":643259,"/size":40,"/vaddr":6443094203,"@id":"AslpFileGetNtHeaderAttributes$filt$0"}
 {"/procedure_size":128,"/rva":135860,"/size":128,"/vaddr":6442586804,"@id":"CDXGIOutput::CheckExclusiveOwnership"}
 {"/procedure_size":522,"/rva":17840,"/size":522,"/vaddr":6442468784,"@id":"CDXGIOutput::SetSyncRefreshCountWaitTarget"}
 {"/procedure_size":44,"/rva":213084,"/size":44,"/vaddr":6442664028,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,`CDXGISwapChain::SetMaximumFrameLatency'::`2'::SAPIETWHelper>::operator long"}
@@ -19,7 +19,7 @@
 {"/rva":682656,"/size":0,"/vaddr":6443133600,"@id":"__imp_wcsspn"}
 {"/rva":774600,"/size":0,"/vaddr":6443225544,"@id":"__real@408f400000000000"}
 {"/rva":774608,"/size":0,"/vaddr":6443225552,"@id":"__real@409f400000000000"}
-{"/procedure_size":12,"/rva":406721,"/size":12,"/vaddr":6442857665,"@id":"`CLazyModule::DCompositionInfo::SetSwapChain'::`1'::dtor$1"}
-{"/procedure_size":56,"/rva":588118,"/size":56,"/vaddr":6443039062,"@id":"`std::vector<std::unique_ptr<RenderPassDx12::CRenderPassQuad,std::default_delete<RenderPassDx12::CRenderPassQuad> >,std::allocator<std::unique_ptr<RenderPassDx12::CRenderPassQuad,std::default_delete<RenderPassDx12::CRenderPassQuad> > > >::_Emplace_reallocate<std::unique_ptr<RenderPassDx12::CRenderPassQuad,std::default_delete<RenderPassDx12::CRenderPassQuad> > >'::`1'::catch$11"}
+{"/procedure_size":12,"/rva":406753,"/size":12,"/vaddr":6442857697,"@id":"`CLazyModule::DCompositionInfo::SetSwapChain'::`1'::dtor$1"}
+{"/procedure_size":56,"/rva":588262,"/size":56,"/vaddr":6443039206,"@id":"`std::vector<std::unique_ptr<RenderPassDx12::CRenderPassQuad,std::default_delete<RenderPassDx12::CRenderPassQuad> >,std::allocator<std::unique_ptr<RenderPassDx12::CRenderPassQuad,std::default_delete<RenderPassDx12::CRenderPassQuad> > > >::_Emplace_reallocate<std::unique_ptr<RenderPassDx12::CRenderPassQuad,std::default_delete<RenderPassDx12::CRenderPassQuad> > >'::`1'::catch$11"}
 {"/rva":861832,"/size":0,"/vaddr":6443312776,"@id":"g_wil_details_apiSubscribeFeatureStateChangeNotification"}
-{"/rva":835408,"/size":0,"/vaddr":6443286352,"@id":"ext-ms-win-dwmapidxgi-ext-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":835456,"/size":0,"/vaddr":6443286400,"@id":"ext-ms-win-dwmapidxgi-ext-l1-1-0_NULL_THUNK_DATA_DLB"}

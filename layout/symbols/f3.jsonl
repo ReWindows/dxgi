@@ -1,10 +1,10 @@
 {"/rva":58064,"/size":132,"/vaddr":6442509008,"@id":"??0CAtlComModule@ATL@@QEAA@XZ"}
 {"/rva":10664,"/size":0,"/vaddr":6442461608,"@id":"??1?$CComPtrBase@UIDXGIDevice1@@@ATL@@QEAA@XZ"}
 {"/rva":38280,"/size":52,"/vaddr":6442489224,"@id":"??1?$CComPtrBase@UIDXGIResource@@@ATL@@QEAA@XZ"}
-{"/rva":319964,"/size":0,"/vaddr":6442770908,"@id":"??1bad_alloc@std@@UEAA@XZ"}
-{"/rva":590540,"/size":68,"/vaddr":6443041484,"@id":"??4?$shared_ptr@VCShaderResourceBuilderDx12@RenderPassDx12@@@std@@QEAAAEAV01@$$QEAV01@@Z"}
+{"/rva":320012,"/size":0,"/vaddr":6442770956,"@id":"??1bad_alloc@std@@UEAA@XZ"}
+{"/rva":590684,"/size":68,"/vaddr":6443041628,"@id":"??4?$shared_ptr@VCShaderResourceBuilderDx12@RenderPassDx12@@@std@@QEAAAEAV01@$$QEAV01@@Z"}
 {"/rva":657432,"/size":0,"/vaddr":6443108376,"@id":"??_7CDXGISwapChainApplicationClass@@6BIDXGISwapChain4@@@"}
-{"/rva":710576,"/size":0,"/vaddr":6443161520,"@id":"??_C@_07NFANNNEC@UNKNOWN@"}
+{"/rva":710656,"/size":0,"/vaddr":6443161600,"@id":"??_C@_07NFANNNEC@UNKNOWN@"}
 {"/rva":742432,"/size":0,"/vaddr":6443193376,"@id":"??_C@_0BC@NKFEAICB@SdbGetTagDataSize@"}
 {"/rva":725736,"/size":0,"/vaddr":6443176680,"@id":"??_C@_0CE@HHOBGNNA@OsThunkDDIOpenAdapterFromDevice@"}
 {"/rva":697280,"/size":0,"/vaddr":6443148224,"@id":"??_C@_1EA@MBNDIBGH@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAn?$AAt?$AAu?$AAs@"}
@@ -12,16 +12,16 @@
 {"/rva":54916,"/size":0,"/vaddr":6442505860,"@id":"?EnsureSubscribedToFeatureConfigurationChangesImpl@EnabledStateManager@details@wil@@AEAAIXZ"}
 {"/rva":41672,"/size":0,"/vaddr":6442492616,"@id":"?Init@OcclusionModuleData@@QEAAXXZ"}
 {"/rva":190176,"/size":32,"/vaddr":6442641120,"@id":"?Release@?$CMTUseCountedObject@VCDXGIIndirectSwapChain@@@@W7EAAKXZ"}
-{"/rva":651172,"/size":560,"/vaddr":6443102116,"@id":"AslpFileLargeMapCreate"}
-{"/procedure_size":40,"/rva":647592,"/size":40,"/vaddr":6443098536,"@id":"AslpFileQueryExportName$filt$0"}
+{"/rva":651300,"/size":560,"/vaddr":6443102244,"@id":"AslpFileLargeMapCreate"}
+{"/procedure_size":40,"/rva":647720,"/size":40,"/vaddr":6443098664,"@id":"AslpFileQueryExportName$filt$0"}
 {"/procedure_size":161,"/rva":158576,"/size":161,"/vaddr":6442609520,"@id":"CDXGIOutput::IsIndependentFlipSupported"}
 {"/procedure_size":143,"/rva":6920,"/size":143,"/vaddr":6442457864,"@id":"CDXGISwapChain::DeviceInternalPresent"}
 {"/procedure_size":59,"/rva":210472,"/size":59,"/vaddr":6442661416,"@id":"DXGIContractHr<DXGIContract<Valid<0>,Valid<2289696769>,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp,NoOp>,`CDXGISwapChain::GetMaximumFrameLatency'::`2'::SAPIETWHelper>::operator="}
-{"/rva":551368,"/size":148,"/vaddr":6443002312,"@id":"SdbpCloseLocalDatabaseEx"}
+{"/rva":551400,"/size":148,"/vaddr":6443002344,"@id":"SdbpCloseLocalDatabaseEx"}
 {"/procedure_size":144,"/rva":108696,"/size":144,"/vaddr":6442559640,"@id":"UpgradeBufferCount"}
 {"/rva":728040,"/size":0,"/vaddr":6443178984,"@id":"_GUID_713f394e_92ca_47e7_ab81_1159c2791e54"}
 {"/rva":698272,"/size":0,"/vaddr":6443149216,"@id":"__sz_api_ms_win_service_management_l1_1_0_dll"}
-{"/procedure_size":34,"/rva":445260,"/size":34,"/vaddr":6442896204,"@id":"`CDXGISwapChain::SetSourceSize'::`2'::SAPIETWHelper::~SAPIETWHelper"}
-{"/procedure_size":40,"/rva":441162,"/size":40,"/vaddr":6442892106,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGIIndirectSwapChain>::SetPrivateDataHelper'::`1'::catch$34"}
+{"/procedure_size":34,"/rva":445292,"/size":34,"/vaddr":6442896236,"@id":"`CDXGISwapChain::SetSourceSize'::`2'::SAPIETWHelper::~SAPIETWHelper"}
+{"/procedure_size":40,"/rva":441194,"/size":40,"/vaddr":6442892138,"@id":"`CDXGIUseCountedObjectImpl<ILockOwner,IDXGIIndirectSwapChain>::SetPrivateDataHelper'::`1'::catch$34"}
 {"/procedure_size":387,"/rva":78112,"/size":387,"/vaddr":6442529056,"@id":"std::vector<std::pair<SAdapterDesc const *,unsigned int>,std::allocator<std::pair<SAdapterDesc const *,unsigned int> > >::_Emplace_reallocate<std::pair<SAdapterDesc const *,unsigned int> >"}
-{"/rva":836216,"/size":0,"/vaddr":6443287160,"@id":"ext-ms-win-ntuser-private-l1-1-1_NULL_THUNK_DATA_DLB"}
+{"/rva":836264,"/size":0,"/vaddr":6443287208,"@id":"ext-ms-win-ntuser-private-l1-1-1_NULL_THUNK_DATA_DLB"}

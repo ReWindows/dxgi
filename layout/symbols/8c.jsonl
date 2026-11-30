@@ -1,12 +1,12 @@
-{"/rva":338292,"/size":596,"/vaddr":6442789236,"@id":"??$GetDisplayModeListImpl@UDXGI_MODE_DESC1@@@CDXGIOutput@@QEAAJW4DXGI_FORMAT@@IPEAIPEAUDXGI_MODE_DESC1@@_N@Z"}
-{"/rva":529528,"/size":68,"/vaddr":6442980472,"@id":"??1?$CUseCountedObject@VCD3D12Resource@@@@UEAA@XZ"}
+{"/rva":338340,"/size":596,"/vaddr":6442789284,"@id":"??$GetDisplayModeListImpl@UDXGI_MODE_DESC1@@@CDXGIOutput@@QEAAJW4DXGI_FORMAT@@IPEAIPEAUDXGI_MODE_DESC1@@_N@Z"}
+{"/rva":529560,"/size":68,"/vaddr":6442980504,"@id":"??1?$CUseCountedObject@VCD3D12Resource@@@@UEAA@XZ"}
 {"/rva":173140,"/size":84,"/vaddr":6442624084,"@id":"??2@YAPEAX_KW4align_val_t@std@@@Z"}
 {"/rva":693920,"/size":0,"/vaddr":6443144864,"@id":"??_C@_0BF@LHPGOMGF@D3DKMTSetDisplayMode@"}
 {"/rva":766688,"/size":0,"/vaddr":6443217632,"@id":"??_C@_0BJ@POLBNGJH@AslPathWildcardFindFirst@"}
 {"/rva":732216,"/size":0,"/vaddr":6443183160,"@id":"??_C@_0CD@NACOHKJH@Failed?5to?5find?5a?5containing?5out@"}
-{"/rva":712720,"/size":0,"/vaddr":6443163664,"@id":"??_C@_0L@CLEKDNLE@L8A8_UNORM@"}
-{"/rva":713160,"/size":0,"/vaddr":6443164104,"@id":"??_C@_0P@PJODBNGN@ASTC_6X5_FLOAT@"}
-{"/rva":494576,"/size":64,"/vaddr":6442945520,"@id":"??_G?$TComObject@VCD3D12Device@@@@UEAAPEAXI@Z"}
+{"/rva":712800,"/size":0,"/vaddr":6443163744,"@id":"??_C@_0L@CLEKDNLE@L8A8_UNORM@"}
+{"/rva":713240,"/size":0,"/vaddr":6443164184,"@id":"??_C@_0P@PJODBNGN@ASTC_6X5_FLOAT@"}
+{"/rva":494608,"/size":64,"/vaddr":6442945552,"@id":"??_G?$TComObject@VCD3D12Device@@@@UEAAPEAXI@Z"}
 {"/rva":191264,"/size":32,"/vaddr":6442642208,"@id":"?AddRef@?$CUseCountedObject@VCD3D12Resource@@@@WBI@EAAKXZ"}
 {"/rva":310476,"/size":88,"/vaddr":6442761420,"@id":"?GetThreadLocalDataCache@details_abi@wil@@YAPEAUThreadLocalData@12@_N@Z"}
 {"/rva":45932,"/size":0,"/vaddr":6442496876,"@id":"?Iterate@RawUsageIndex@details_abi@wil@@QEBA_NV?$function@$$A6A_NPEAX_K01I@Z@wistd@@@Z"}
@@ -24,6 +24,6 @@
 {"/rva":681928,"/size":0,"/vaddr":6443132872,"@id":"__imp_WaitForSingleObject"}
 {"/rva":170569,"/size":0,"/vaddr":6442621513,"@id":"__tailMerge_api_ms_win_service_management_l1_1_0_dll"}
 {"/rva":168084,"/size":0,"/vaddr":6442619028,"@id":"__tailMerge_ext_ms_win_ntuser_window_l1_1_0_dll"}
-{"/procedure_size":40,"/rva":335914,"/size":40,"/vaddr":6442786858,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIOutput6>::SetPrivateDataHelper'::`1'::catch$34"}
+{"/procedure_size":40,"/rva":335962,"/size":40,"/vaddr":6442786906,"@id":"`CDXGIObjectImpl<ATL::CComMultiThreadModelNoCS,IDXGIOutput6>::SetPrivateDataHelper'::`1'::catch$34"}
 {"/procedure_size":12,"/rva":307425,"/size":12,"/vaddr":6442758369,"@id":"`wil::details_abi::ProcessLocalStorageData<wil::details_abi::ProcessLocalData>::Acquire'::`1'::dtor$0"}
 {"/rva":861736,"/size":0,"/vaddr":6443312680,"@id":"g_wil_details_apiRecordFeatureUsage"}
